@@ -5,6 +5,7 @@
 // prices or routes.
 
 import type { CoopHit, ResultOption, Results } from "./assistant";
+import { bandFor, countWord, offContractLimit, type RuleSet } from "./buying-rules";
 import type { CatalogPick, Listing, Request } from "./types";
 import { verificationSummary } from "./verification";
 import { stateLabel, TRX_PROGRAM } from "./trx";
@@ -39,7 +40,8 @@ export interface PlanLine {
   amount: number;
 }
 
-export type PlanPayment = "pcard" | "po" | "needs_contract" | "coop_site" | "quote";
+/** "three_quotes": off contract, over the quote threshold and under the bid threshold. */
+export type PlanPayment = "pcard" | "po" | "three_quotes" | "needs_contract" | "coop_site" | "quote";
 
 export interface PlanRoute {
   kind: "priced" | "member" | "join" | "coops";
@@ -89,7 +91,8 @@ export function shopperCandidates(results: Results): ResultOption[] {
 export const CLEAR_MATCH_FIT = 80;
 export function clearMatch(results: Results) {
   const top = shopperCandidates(results)[0];
-  return Boolean(top && top.fit >= CLEAR_MATCH_FIT);
+  // A catalog product the server put forward (getResults) is squarely the thing asked for.
+  return Boolean(top ? top.fit >= CLEAR_MATCH_FIT : results.request.pick);
 }
 
 const NOT_A_COOP = "gsa_mas";
@@ -100,7 +103,7 @@ const anyHits = (r: Results) => (r.buyer ? [] : r.coops.hits.filter((h) => h.coo
 
 /** Whether the shopper has anything to plan with for this request. */
 export function shopperApplies(results: Results) {
-  return shopperCandidates(results).length > 0 || memberHits(results).length > 0 || joinHits(results).length > 0 || anyHits(results).length > 0;
+  return shopperCandidates(results).length > 0 || Boolean(results.request.pick) || memberHits(results).length > 0 || joinHits(results).length > 0 || anyHits(results).length > 0;
 }
 
 /** Reference numbers for the results the plan can cite. They don't depend on the buyer's selection. */
@@ -130,18 +133,21 @@ export function shopperAddOns(listings: Listing[], results: Results, chosen: Res
 
 export function defaultSelection(results: Results, request: Request): ShopperSelection {
   if (request.shopper) return { listing_id: request.shopper.listing_id, quantity: request.parsed.quantity, add_ons: request.shopper.add_ons, pick: request.shopper.listing_id ? null : (request.pick ?? null) };
-  return { listing_id: shopperCandidates(results)[0]?.listing.id ?? null, quantity: request.parsed.quantity, add_ons: [] };
+  // With no listing to lead, the catalog product the server suggested (getResults).
+  const lead = shopperCandidates(results)[0]?.listing.id ?? null;
+  return { listing_id: lead, quantity: request.parsed.quantity, add_ons: [], pick: lead ? null : (results.request.pick ?? null) };
 }
 
-/** The plan for one order. `agencyName` is the agency whose quick-buy limit Agora holds. */
-export function buildPlan(args: { results: Results; listings: Listing[]; limit: number; agencyName: string; selection: ShopperSelection }): Plan {
-  const { results, listings, limit, selection } = args;
+/** The plan for one order, by the buying rules that apply to it (lib/buying-rules.ts). */
+export function buildPlan(args: { results: Results; listings: Listing[]; rules: RuleSet; selection: ShopperSelection }): Plan {
+  const { results, listings, rules, selection } = args;
+  const limit = rules.quick_buy_limit;
   const refs = shopperRefs(results);
   const refOf = (key: string) => refs.find((r) => r.key === key)?.n;
   const refNums = (keys: string[]) => keys.map(refOf).filter((n): n is number => n !== undefined);
   const buyer = results.buyer;
   const who = buyer?.name ?? "your agency";
-  const limit_phrase = buyer && buyer.name === args.agencyName ? `${buyer.name}'s ${usd(limit)} quick-buy limit` : `a typical ${usd(limit)} quick-buy limit`;
+  const limit_phrase = buyer && rules.basis !== "typical" ? `${buyer.name}'s ${usd(limit)} quick-buy limit` : `a typical ${usd(limit)} quick-buy limit`;
   const qty = Math.max(1, Math.floor(selection.quantity || 1));
 
   const chosen = shopperCandidates(results).find((o) => o.listing.id === selection.listing_id);
@@ -171,7 +177,7 @@ export function buildPlan(args: { results: Results; listings: Listing[]; limit: 
   else if (chosen && total !== null) {
     if (chosen.link_out) payment = "coop_site";
     else if (total < limit) payment = "pcard";
-    else payment = chosen.listing.source === "no_approval" ? "needs_contract" : "po";
+    else payment = chosen.listing.source === "no_approval" && total >= offContractLimit(rules) ? (total < rules.bid_threshold ? "three_quotes" : "needs_contract") : "po";
   }
   const gap = total === null ? 0 : round2(Math.abs(limit - total));
   const max_units = chosen && perSet > 0 ? Math.max(0, Math.ceil(limit / perSet) - 1) : 0;
@@ -184,6 +190,9 @@ export function buildPlan(args: { results: Results; listings: Listing[]; limit: 
   const coopNames = (hs: CoopHit[]) => list([...new Set(hs.map((h) => h.coop))]);
   const hitNames = (hs: CoopHit[]) => list(hs.map((h) => `${h.supplier} (${h.coop} ${h.contract_number})`));
   const noPrices = (hs: CoopHit[]) => hs.every((h) => h.products === 0);
+
+  const quotesNeeded = `${countWord(rules.quotes_required)} quote${rules.quotes_required === 1 ? "" : "s"}`;
+  const QuotesNeeded = `${quotesNeeded[0].toUpperCase()}${quotesNeeded.slice(1)}`;
 
   // ---- the written plan (also the fallback when the model isn't available)
   let headline: string;
@@ -202,9 +211,12 @@ export function buildPlan(args: { results: Results; listings: Listing[]; limit: 
     summary =
       `${supplier} lists ${orderIs} at a published price: **${usd(total!)} in all**. That is ${gap === 0 ? "right at" : `${usd(gap)} over`} ${limit_phrase}, so it needs a PO and approval.` +
       (max_units > 0 ? ` Up to ${max_units} would fit on a P-card, but splitting one need into several orders to stay under a limit is usually not allowed. Ask purchasing before you do.` : "");
+  } else if (payment === "three_quotes") {
+    headline = `This needs ${quotesNeeded} first.`;
+    summary = `${possessive(supplier!)} price isn't on a contract: **${usd(total!)} in all**. ${bandFor(total, rules, false).text} This price can be one of them.`;
   } else if (payment === "needs_contract") {
     headline = "This is too large to buy off contract.";
-    summary = `${possessive(supplier!)} price isn't on a contract, and **${usd(total!)}** is over ${limit_phrase}. An order this size needs a contract or a solicitation.`;
+    summary = `${possessive(supplier!)} price isn't on a contract, and **${usd(total!)}** is at or over the ${usd(rules.bid_threshold)} formal-bid threshold. An order this size needs a contract or a solicitation.`;
   } else if (payment === "coop_site" && picked) {
     headline = `${picked.price_note}, but not open to this agency yet.`;
     summary = `${supplier} has this on ${pickedOn}: **${usd(total!)} in all** (${picked.price_note.toLowerCase()}${picked.vintage ? `, ${picked.vintage}` : ""}). ${picked.access ?? "The contract isn't open to this agency yet"}, so it can't go in the cart. Purchasing can say whether the agency can join.`;
@@ -230,7 +242,7 @@ export function buildPlan(args: { results: Results; listings: Listing[]; limit: 
   const routes: PlanRoute[] = [];
   if (chosen) {
     const title =
-      payment === "pcard" ? "Buy today on a P-card" : payment === "po" ? `Buy from ${supplier} with a PO` : payment === "coop_site" ? `Order on ${chosen.link_out!.coop}'s site` : "Needs a contract first";
+      payment === "pcard" ? "Buy today on a P-card" : payment === "po" ? `Buy from ${supplier} with a PO` : payment === "coop_site" ? `Order on ${chosen.link_out!.coop}'s site` : payment === "three_quotes" ? `Get ${quotesNeeded}` : "Needs a contract first";
     const what = list(lines.map((l) => `${l.quantity} × ${l.title}`));
     const then =
       payment === "pcard"
@@ -239,7 +251,9 @@ export function buildPlan(args: { results: Results; listings: Listing[]; limit: 
           ? "Over the quick-buy limit, so the cart will route it for approval."
           : payment === "coop_site"
             ? "Agora links to the contract page and records the visit."
-            : "Too large for an off-contract purchase.";
+            : payment === "three_quotes"
+              ? `No contract covers it, so ${quotesNeeded} come first. ${possessive(supplier!)} published price can be one.`
+              : "Too large for an off-contract purchase.";
     routes.push({ kind: "priced", recommended: payment !== "needs_contract", title, body: `${what}. ${usd(total!)} in all. ${then}`, refs: refNums([`listing:${chosen.listing.id}`]), hits: [] });
   }
   if (picked)
@@ -339,6 +353,8 @@ export function buildPlan(args: { results: Results; listings: Listing[]; limit: 
           ? `${supplier}, by purchase order`
           : payment === "coop_site"
             ? `${supplier}, ordered on ${chosen!.link_out!.coop}'s contract page`
+            : payment === "three_quotes"
+              ? `${QuotesNeeded}, then a purchase order to the supplier chosen`
             : payment === "needs_contract"
               ? "None yet: needs a contract or a solicitation"
               : members.length
@@ -363,7 +379,7 @@ export function buildPlan(args: { results: Results; listings: Listing[]; limit: 
           : total !== null
             ? "Purchasing's answer on joining"
             : "A quote from the supplier"
-      : payment === "pcard" ? "Nothing. Ready to buy." : payment === "po" ? "A PO and approval" : payment === "coop_site" ? "The order, placed on the co-op's site" : payment === "needs_contract" ? "A contract or a solicitation" : members.length ? "Quotes from the suppliers" : "Purchasing's answer",
+      : payment === "pcard" ? "Nothing. Ready to buy." : payment === "po" ? "A PO and approval" : payment === "coop_site" ? "The order, placed on the co-op's site" : payment === "three_quotes" ? QuotesNeeded : payment === "needs_contract" ? "A contract or a solicitation" : members.length ? "Quotes from the suppliers" : "Purchasing's answer",
   };
 
   return { lines, total, limit, limit_phrase, payment, gap, max_units, supplier, headline, summary, routes, unknowns, refs, file };

@@ -1,9 +1,11 @@
 "use client";
 
+import { rulesFor } from "@/lib/buying-rules";
 import Link from "next/link";
 import { useState } from "react";
 import type { ResultOption } from "@/lib/assistant";
 import type { Buyer } from "@/lib/types";
+import { ContractCheck, FeeLine, useFees } from "@/components/ContractCheck";
 import { AddToCart } from "@/components/AddToCart";
 import { CoopLink } from "@/components/CoopLink";
 import { FitPill } from "@/components/CoopSection";
@@ -36,6 +38,7 @@ export function eligibilityFact(o: ResultOption, buyer: Buyer | null): Fact {
 export function requirementFact(o: ResultOption, payment: "pcard" | "po"): Fact {
   if (o.quote_route) return { text: "Quote", note: "Supplier quotes off list" };
   if (o.link_out) return { text: "Co-op order", note: `Placed on ${o.link_out.coop}'s site` };
+  if (o.group === "no_approval" && payment === "po") return { text: "Quotes first", note: "Off contract, over the quick-buy limit" };
   return payment === "pcard" ? { text: "P-card", note: "Under the quick-buy limit" } : { text: "Purchase order", note: "Over the quick-buy limit" };
 }
 
@@ -59,9 +62,30 @@ function earnsFor(o: ResultOption, payment: "pcard" | "po") {
 
 /** Every priced option for the request, side by side, in ranked order. One row each; details on demand. */
 export function OptionsTable({ options, qty, requestId, recommendedId, refs, buyer, footer }: { options: ResultOption[]; qty: number; requestId: string; recommendedId?: string; refs: Record<string, number>; buyer: Buyer | null; footer?: React.ReactNode }) {
+  const [sort, setSort] = useState<"ranked" | "price" | "fee">("ranked");
+  const fees = useFees(options.map((o) => o.listing.contract_id));
   if (!options.length) return null;
+  const rate = (o: ResultOption) => fees[o.listing.contract_id ?? ""]?.rate ?? null;
+  const known = options.filter((o) => rate(o) !== null).length;
+  // Options whose fee isn't known go last, in ranked order: a missing fee isn't a fee of zero.
+  const shown = sort === "ranked" ? options : [...options].sort((a, b) => (sort === "price" ? Number(Boolean(a.quote_route)) - Number(Boolean(b.quote_route)) || a.total - b.total : (rate(a) ?? Infinity) === (rate(b) ?? Infinity) ? 0 : (rate(a) ?? Infinity) - (rate(b) ?? Infinity)));
   return (
     <div className="border border-base-light bg-white">
+      {options.length > 1 && (
+        <div className="flex flex-wrap items-center gap-x-3 gap-y-1 border-b border-base-lighter px-5 py-2 text-ui-2xs text-base-darker">
+          <label htmlFor="options-sort">Sort by</label>
+          <select id="options-sort" value={sort} onChange={(e) => setSort(e.target.value as typeof sort)} className="!py-1 text-xs">
+            <option value="ranked">Agora's ranking</option>
+            <option value="price">Total, lowest first</option>
+            <option value="fee">Contract fee, lowest first</option>
+          </select>
+          {sort === "fee" && (
+            <span>
+              The fee is known for {known} of {options.length}. The rest follow, as ranked.
+            </span>
+          )}
+        </div>
+      )}
       <div className={`hidden gap-x-4 border-b border-base-light bg-base-lightest px-5 py-2.5 text-base-darker lg:grid ${cols} ${label}`}>
         <div>Route</div>
         <div>Supplier and item</div>
@@ -73,7 +97,7 @@ export function OptionsTable({ options, qty, requestId, recommendedId, refs, buy
         <div />
       </div>
       <div id="options" className="scroll-mt-24">
-        {options.map((o) => (
+        {shown.map((o) => (
           <OptionRow key={o.listing.id} o={o} qty={qty} requestId={requestId} recommended={o.listing.id === recommendedId} refN={refs[o.listing.id]} buyer={buyer} />
         ))}
       </div>
@@ -103,7 +127,7 @@ function OptionRow({ o, qty, requestId, recommended, refN, buyer }: { o: ResultO
   const l = o.variants.find((v) => v.id === chosen) ?? o.listing;
   const tiered = o.variants.length > 1;
   const total = Math.round(l.unit_price * qty * 100) / 100;
-  const limit = db?.agency.quick_buy_threshold ?? 10_000;
+  const limit = db ? rulesFor(db, buyer).quick_buy_limit : 10_000;
   // The rule was worked out for the first tier; another tier is re-tested against the same limit.
   const payment: "pcard" | "po" = l.id === o.listing.id || qr ? o.rule.payment : total < limit ? "pcard" : "po";
   const title = tiered ? l.title.replace(/\s*\([^)]*\)\s*$/, "") : l.title;
@@ -205,6 +229,8 @@ function OptionRow({ o, qty, requestId, recommended, refN, buyer }: { o: ResultO
             ) : (
               <div className="text-ui-xs text-ink">{qr ? `${qr.reference} isn't open to this agency. The supplier quotes a discount off list under ${qr.vehicle} ${qr.contract_number}.${qr.research_note ? ` ${qr.research_note}.` : ""}` : "No contract: an off-contract purchase within the quick-buy limit."}</div>
             )}
+            <FeeLine contractId={l.contract_id} />
+            {l.contract_id && <ContractCheck contractId={l.contract_id} heading="h3" folded />}
           </div>
           <div className="min-w-0 flex-[1_1_220px] space-y-1.5">
             <div className={`${label} text-base-dark`}>Supplier and match</div>

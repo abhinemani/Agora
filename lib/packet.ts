@@ -1,0 +1,90 @@
+// The purchase packet: one page a department can hand to purchasing, or keep with the order. It gathers what the results
+// page already worked out (the verdict, the rule, the route, the sources, the contract check and the drafts) into one
+// value, so the page, the printed copy and the shared link all show the same thing. Rules only; the wording of a draft
+// can be tidied by the model from the page (lib/paperwork-ai.ts), and says so when it is. Server-only.
+
+import type { Results } from "./assistant";
+import { countWord, rulesFor } from "./buying-rules";
+import { contractCheck } from "./contract-check";
+import { packetKinds, paperworkTemplate, PAPERWORK_LABEL, type Paperwork, type PaperworkAuthor } from "./paperwork";
+import { shopperCandidates, usd, type Plan } from "./shopper";
+import type { ContractCheck, Db, FundingAnswer } from "./types";
+import { resultsOthers, resultsVerdict, type RankedOther, type Verdict } from "./verdict";
+
+export interface Packet {
+  request: { id: string; words: string; item: string; quantity: number; needed_by: string | null; department: string | null; made_at: string; funding: FundingAnswer | null };
+  agency: { name: string; state: string } | null;
+  /** The signed-in person who made the request, or null. */
+  made_by: string | null;
+  verdict: Verdict;
+  route: { headline: string; title: string; why: string; needed: string; supplier: string | null; contract: string | null; total: number | null; lines: { title: string; sku: string; quantity: number; unit: string; unit_price: number; amount: number }[] };
+  others: RankedOther[];
+  /** The agency's bands, one line each. */
+  rules: { label: string; text: string }[];
+  rules_basis: string;
+  sources: { n: number | null; label: string; href: string | null }[];
+  unknowns: string[];
+  check: ContractCheck | null;
+  drafts: (Paperwork & { label: string })[];
+  /** Agora's records are dated: when this copy was put together. */
+  built_at: string;
+}
+
+/** The contract the leading route rests on, for the check: a contract in Agora's store or the co-op catalog. */
+export function leadContract(results: Results, plan: Plan): string | null {
+  const o = shopperCandidates(results).find((x) => x.listing.id === plan.lines[0]?.listing_id);
+  if (o) return o.listing.contract_id ?? null;
+  if (results.request.pick) return results.request.pick.contract_id;
+  if (results.own_contracts[0]) return results.own_contracts[0].contract_id;
+  const lead = plan.routes.find((r) => r.recommended && r.hits.length);
+  return lead?.hits[0].contract_id ?? results.contract_leads.find((c) => c.eligible)?.contract_id ?? null;
+}
+
+export async function buildPacket(db: Db, results: Results, plan: Plan, author: PaperworkAuthor | null): Promise<Packet> {
+  const { request, buyer } = results;
+  const rules = rulesFor(db, buyer);
+  const verdict = resultsVerdict(results, plan, rules, request.funding);
+  const contractId = verdict.cover === "none" || verdict.cover === "off_contract" ? null : leadContract(results, plan);
+  const check = contractId ? await contractCheck(db, contractId) : null;
+  const lead = plan.routes.find((r) => r.recommended) ?? plan.routes[0];
+  const bare = !lead || verdict.cover === "none";
+  const n = rules.quotes_required;
+  const band = (from: number, to: number) => `${usd(from)} to ${usd(to)}`;
+  const start = Math.max(rules.quote_threshold, rules.quick_buy_limit);
+  const listingHref = (key: string) => (key.startsWith("contract:") ? `/contracts/${key.slice(9)}` : null);
+  const sources: Packet["sources"] = plan.refs.map((r) => ({ n: r.n, label: r.label, href: listingHref(r.key) }));
+  if (check && !sources.some((s) => s.href === `/contracts/${check.contract_id}` || s.label.includes(check.contract))) sources.push({ n: null, label: `${check.contract} · ${check.supplier}`, href: `/contracts/${check.contract_id}` });
+  for (const w of verdict.state_warnings) sources.push({ n: null, label: `State rule: ${w.source}`, href: "/data" });
+  if (!sources.length) sources.push({ n: null, label: `Agora's contract records, searched ${new Date().toLocaleDateString("en-US", { month: "long", day: "numeric", year: "numeric" })}. Nothing in them covers this request.`, href: "/data" });
+
+  return {
+    request: { id: request.id, words: request.raw_text, item: request.parsed.item, quantity: request.parsed.quantity, needed_by: request.parsed.deadline ?? null, department: request.parsed.department ?? null, made_at: request.created_at, funding: request.funding ?? null },
+    agency: buyer ? { name: buyer.name, state: buyer.state } : null,
+    made_by: author?.name ?? null,
+    verdict,
+    route: {
+      headline: bare ? "No route in Agora covers this yet" : plan.headline,
+      title: bare ? "A new solicitation" : (lead.title ?? plan.file.route),
+      why: bare ? verdict.reason : plan.file.why,
+      needed: bare ? "Purchasing's go-ahead, and a scope for the solicitation." : plan.file.needed,
+      supplier: check?.supplier ?? plan.supplier,
+      contract: check?.contract ?? null,
+      total: plan.total,
+      lines: plan.lines.map((l) => ({ title: l.title, sku: l.sku, quantity: l.quantity, unit: l.unit, unit_price: l.unit_price, amount: l.amount })),
+    },
+    others: resultsOthers(results, plan, verdict),
+    rules: [
+      { label: `Under ${usd(rules.quick_buy_limit)}`, text: `Quick buy, no quotes. ${rules.approvers.quick_buy}.` },
+      ...(rules.quote_threshold > rules.quick_buy_limit ? [{ label: band(rules.quick_buy_limit, rules.quote_threshold), text: `Purchase order, no quotes. ${rules.approvers.quotes}.` }] : []),
+      ...(rules.bid_threshold > start ? [{ label: band(start, rules.bid_threshold), text: `${countWord(n).replace(/^./, (c) => c.toUpperCase())} quote${n === 1 ? "" : "s"}, or a purchase order on a contract in place. ${rules.approvers.quotes}.` }] : []),
+      { label: `${usd(rules.bid_threshold)} and up`, text: `Formal bid. ${rules.approvers.formal}.` },
+      ...(rules.coop_signoff ? [{ label: "Co-op contracts", text: "Purchasing signs off first." }] : []),
+    ],
+    rules_basis: verdict.rule_basis,
+    sources,
+    unknowns: plan.unknowns.length ? plan.unknowns : ["Nothing flagged."],
+    check,
+    drafts: packetKinds(verdict).map((k) => ({ ...paperworkTemplate(results, plan, k, author, verdict), label: PAPERWORK_LABEL[k] })),
+    built_at: new Date().toISOString(),
+  };
+}

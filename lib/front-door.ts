@@ -3,7 +3,9 @@
 // through /api/act; this file decides what kind of request it is, how an order of a given size is
 // bought, and which way out to recommend when nothing on the shortlist fits.
 
+import { bandFor, countWord, offContractLimit, rulesOwner, type RuleSet } from "./buying-rules";
 import type { DiveFilter, DiveState } from "./dive";
+import type { FundingAnswer } from "./types";
 
 /** Requests for software, services and construction are bought under contracts and priced by quote: the product
  * shortlist doesn't fit them, so they go straight to the results page and its contract sections. */
@@ -12,25 +14,26 @@ const CONTRACT_SHAPED =
 
 /** The homepage's examples: products open the guided search, contract-shaped requests go to the results page. Each one
  * returns priced or fitting results for any buyer, with or without an agency, and each shows something the others
- * don't. "A police SUV" has the fit judge set sedans and civilian SUVs aside, with the same vehicle on several contracts.
- * "Crew cab pickups, no diesel" is read into a filter and a ruled-out word. "6 picnic tables" puts a quantity against the
- * P-card limit, some under it and some over. "Computer-aided dispatch" and "Permitting software" have priced options
- * on co-op contracts. "Elevator maintenance" has state contracts that lead for New York, New Jersey and Oregon buyers,
- * and co-op contracts for everyone else. The eval case "front-door.guard.examples" runs each one as several states. */
-export const EXAMPLES = ["A police SUV", "Crew cab pickups, no diesel", "6 picnic tables for the park", "Computer-aided dispatch", "Permitting software", "Elevator maintenance"];
+ * don't. "40 folding tables" is an everyday order that lands above the P-card limit. "A box of pencils" is a small one well
+ * under it. "6 picnic tables" puts a quantity against the limit, some under it and some over. "Computer-aided dispatch" and
+ * "Permitting software" have priced options on co-op contracts. "Elevator maintenance" has state contracts that lead for
+ * New York, New Jersey and Oregon buyers, and co-op contracts for everyone else. The eval case
+ * "front-door.guard.examples" runs each one as several states, and fails when a contract behind one of them ends. */
+export const EXAMPLES = ["40 folding tables for the rec center", "A box of pencils for the front desk", "6 picnic tables for the park", "Computer-aided dispatch", "Permitting software", "Elevator maintenance"];
 
 export type RequestKind = "product" | "contract";
 export function requestKind(text: string): RequestKind {
   return CONTRACT_SHAPED.test(text) ? "contract" : "product";
 }
 
-export type Route = "pcard" | "po" | "quote";
-/** How an order is paid for, by its total against the quick-buy limit (the same rule as the buying plan in lib/shopper.ts). */
-export function routeFor(total: number | null, limit: number): Route {
-  if (total == null) return "quote";
-  return total < limit ? "pcard" : "po";
+export type Route = "pcard" | "po" | "quotes" | "bid" | "quote";
+/** How an order is paid for, and the agency's rule that decides it (lib/buying-rules.ts). */
+export function routeFor(total: number | null, rules: RuleSet, opts: { onContract: boolean }): { route: Route; rule: string } {
+  const b = bandFor(total, rules, opts.onContract);
+  const route: Record<typeof b.band, Route> = { quick_buy: "pcard", contract_po: "po", po: "po", quotes: "quotes", formal: "bid", quote_first: "quote" };
+  return { route: route[b.band], rule: b.text };
 }
-export const ROUTE_LABEL: Record<Route, string> = { pcard: "P-card", po: "Purchase order", quote: "Price by quote" };
+export const ROUTE_LABEL: Record<Route, string> = { pcard: "P-card", po: "Purchase order", quotes: "Needs quotes", bid: "Purchasing", quote: "Price by quote" };
 
 export type OffRampPath = "contract_quote" | "informal_quotes" | "solicitation";
 
@@ -48,7 +51,7 @@ const usd = (n: number) => `$${Math.round(n).toLocaleString("en-US")}`;
 
 /** Which way out to recommend. A quote under a contract the buyer can already use is the least work; without one,
  * a small order is quoted informally and a large one is solicited. */
-export function offRamp(state: Pick<DiveState, "matched" | "pay_range" | "by_quote" | "items">, quantity: number, limit: number): OffRamp {
+export function offRamp(state: Pick<DiveState, "matched" | "pay_range" | "by_quote" | "items">, quantity: number, rules: RuleSet): OffRamp {
   const q = Math.max(1, quantity);
   const total = state.pay_range ? { min: state.pay_range.min * q, max: state.pay_range.max * q } : null;
   const usableQuote = state.by_quote.filter((c) => c.usable);
@@ -62,17 +65,23 @@ export function offRamp(state: Pick<DiveState, "matched" | "pay_range" | "by_quo
       loud,
     };
   const lowest = total && total.max > total.min ? "The lowest total" : "The total";
-  if (!total || total.min < limit)
+  const limit = offContractLimit(rules);
+  const who = rulesOwner(rules);
+  if (!total || total.min < rules.bid_threshold)
     return {
       total,
       recommended: "informal_quotes",
-      because: total ? `${lowest}, ${usd(total.min)}, is under the ${usd(limit)} quick-buy limit, so quotes from a few suppliers are usually enough.` : "Nothing here has a price, so quotes from a few suppliers set one.",
+      because: total
+        ? total.min < limit
+          ? `${lowest}, ${usd(total.min)}, is under ${usd(limit)}, where ${who} starts to require quotes. A few suppliers' prices are enough.`
+          : `${lowest}, ${usd(total.min)}, is in the range where ${who} requires ${countWord(rules.quotes_required)} quote${rules.quotes_required === 1 ? "" : "s"}.`
+        : "Nothing here has a price, so quotes from a few suppliers set one.",
       loud,
     };
   return {
     total,
     recommended: "solicitation",
-    because: `${total.max > total.min ? "Even the lowest total" : "The total"}, ${usd(total.min)}, is over the ${usd(limit)} quick-buy limit, and no contract open to this agency prices it by quote.`,
+    because: `${total.max > total.min ? "Even the lowest total" : "The total"}, ${usd(total.min)}, is at or over ${usd(rules.bid_threshold)}, where ${who} requires a formal bid, and no contract open to this agency prices it by quote.`,
     loud,
   };
 }
@@ -85,6 +94,7 @@ export interface FrontDoorUrl {
   query?: string;
   filters?: DiveFilter[];
   quantity?: number;
+  funding?: FundingAnswer;
 }
 
 const b64 = (s: string) => btoa(unescape(encodeURIComponent(s))).replace(/\+/g, "-").replace(/\//g, "_").replace(/=+$/, "");
@@ -96,6 +106,7 @@ export function toSearch(u: FrontDoorUrl): string {
   if (u.query && u.query !== u.need) p.set("item", u.query);
   if (u.quantity && u.quantity > 1) p.set("n", String(u.quantity));
   if (u.filters?.length) p.set("f", b64(JSON.stringify(u.filters)));
+  if (u.funding) p.set("fund", u.funding);
   return `?${p.toString()}`;
 }
 
@@ -112,5 +123,6 @@ export function fromSearch(search: string): FrontDoorUrl | null {
     filters = undefined;
   }
   const n = Number(p.get("n"));
-  return { need: need.slice(0, 300), query: p.get("item")?.slice(0, 200) || undefined, filters, quantity: Number.isFinite(n) && n >= 1 ? Math.floor(n) : undefined };
+  const fund = p.get("fund");
+  return { need: need.slice(0, 300), query: p.get("item")?.slice(0, 200) || undefined, filters, quantity: Number.isFinite(n) && n >= 1 ? Math.floor(n) : undefined, funding: fund === "yes" || fund === "no" || fund === "not_sure" ? fund : undefined };
 }

@@ -12,7 +12,11 @@ import { Shopper } from "@/components/Shopper";
 import { Fold, FoldGroup } from "@/components/results/Fold";
 import { OptionsTable } from "@/components/results/OptionsTable";
 import { RequestSummary } from "@/components/results/RequestSummary";
-import { shopperApplies, shopperRefs } from "@/lib/shopper";
+import { buildPlan, clearMatch, defaultSelection, shopperApplies, shopperCandidates, shopperRefs } from "@/lib/shopper";
+import { rulesFor } from "@/lib/buying-rules";
+import { resultsOthers, resultsVerdict } from "@/lib/verdict";
+import { VerdictCard } from "@/components/VerdictCard";
+import type { FundingAnswer } from "@/lib/types";
 import { useStore } from "@/components/store";
 import { Lock, People, Plus } from "@/components/icons";
 import { Badge, Button, Card, Checkbox, ErrorNote, Eyebrow, IconCircle, Loading, RevenueTags, Stars, money } from "@/components/ui";
@@ -116,6 +120,12 @@ export default function RequestResults() {
   const who = buyer?.name ?? "this agency";
   const counts = priced ? `${all.length} priced option${all.length === 1 ? "" : "s"} on ${sources} kind${sources === 1 ? "" : "s"} of contract` : null;
   const dateOf = (d: string) => new Date(d).toLocaleDateString("en-US", { month: "long", year: "numeric" });
+
+  // One verdict on the request, from the same plan and rules the recommended route and the packet use.
+  const rules = rulesFor(db, results?.buyer);
+  const plan = results ? buildPlan({ results, listings: db.listings, rules, selection: defaultSelection(results, request) }) : null;
+  const verdict = results && plan ? resultsVerdict(results, plan, rules, request.funding) : null;
+  const settled = Boolean(request.shopper) || (results ? clearMatch(results) || !shopperCandidates(results).length : false);
 
   // Everything under the recommended route: every priced option, then the other sources, folded.
   const main = results && (
@@ -323,6 +333,21 @@ export default function RequestResults() {
 
       <ErrorNote message={error} />
       {!needsBuyer && !needsAnswer && !results && !error && <Loading label={buyer ? `Checking every contract ${buyer.name} can use` : "Checking every contract in Agora"} />}
+
+      {results && plan && verdict && (
+        <VerdictCard
+          verdict={verdict}
+          provisional={settled ? null : "This holds if the item below is the right one. Confirm it to settle the verdict."}
+          others={resultsOthers(results, plan, verdict)}
+          funding={request.funding ?? null}
+          onFunding={(answer: FundingAnswer) => void act("setFunding", { requestId: id, answer }).catch((e) => setError((e as Error).message))}
+        >
+          <Link href={`/request/${id}/packet`} className="inline-flex min-h-[44px] items-center rounded-md bg-primary px-4 text-ui-xs font-bold leading-none text-white no-underline hover:bg-primary-dark">
+            Open the purchase packet
+          </Link>
+          <span className="text-ui-2xs text-base-darker">The verdict, the rule, the sources and the drafts on one page, to print or share.</span>
+        </VerdictCard>
+      )}
 
       {results &&
         (shopperApplies(results) ? (

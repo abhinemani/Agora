@@ -16,7 +16,7 @@
 import { readFileSync } from "node:fs";
 import { join } from "node:path";
 import { gunzipSync } from "node:zlib";
-import { fitScoreSets, kindMatch, namePhrase, requestTokens, SAME_AS, tokens, type CoopHit, type Weights } from "./assistant";
+import { fitScoreSets, hintCategory, kindMatch, namePhrase, requestTokens, SAME_AS, tokens, type CoopHit, type Weights } from "./assistant";
 import type { Specs } from "./specs";
 import { isMember, normalizeDomain } from "./coops";
 import type { DocumentHit } from "./doc-store";
@@ -301,6 +301,53 @@ function candidates(index: Map<string, number[]>, words: string[]): Set<number> 
   return out;
 }
 
+// ------------------------------------------------------------------ what a request is about
+
+/** What kind of purchase a request is, from evidence that doesn't come from a passing mention: the category its words
+ * suggest, and the categories and NIGP classes of the contracts whose titles are about it. A contract or product found
+ * some other way (a word deep in a price sheet, a word in a long description) has to agree with it. */
+export interface Subject {
+  categories: Set<string>;
+  nigp: Set<string>;
+}
+/** A category or class counts when at least this share of the title matches carry it, so one odd contract doesn't widen it. */
+const SUBJECT_SHARE = 0.2;
+
+export function subjectOf(item: string, category?: string | null): Subject {
+  const idx = load();
+  const words = requestTokens(item);
+  const fits = [...candidates(idx.cIndex, words)].map((i) => ({ c: idx.contracts[i], fit: fitScoreSets(words, idx.cTitle[i], idx.cScope[i], idx.cWeights) }));
+  // The contracts named for the whole request; for a request no contract is named for ("crew cab pickups"), the nearest.
+  const peers = [85, 60, 45].map((min) => fits.filter((f) => f.fit >= min)).find((f) => f.length) ?? [];
+  const categories = new Map<string, number>();
+  const nigp = new Map<string, number>();
+  for (const { c } of peers) {
+    if (c.category && c.category !== "Other") categories.set(c.category, (categories.get(c.category) ?? 0) + 1);
+    for (const n of c.nigp?.classes ?? []) nigp.set(n, (nigp.get(n) ?? 0) + 1);
+  }
+  const common = (m: Map<string, number>) => new Set([...m].filter(([, n]) => n >= Math.max(1, peers.length * SUBJECT_SHARE)).map(([k]) => k));
+  const out = { categories: common(categories), nigp: common(nigp) };
+  for (const c of [category, hintCategory(item)]) if (c && c !== "Other") out.categories.add(c);
+  return out;
+}
+
+/** A contract whose own title and scope carry this much of the request (by word weight) is about it, whatever its category. */
+const OWN_WORDS = 30;
+
+/** Whether a contract found only through its documents is about the same kind of thing as the request. A drug list, a
+ * nurse-aide manual or a department's whole commodity list can contain the words of almost any request. */
+export function agreesWith(subject: Subject, c: CatalogContract, item: string, hit?: DocumentHit): boolean {
+  const idx = load();
+  const i = idx.contractIndex.get(c.id);
+  if (i != null && fitScoreSets(requestTokens(item), idx.cTitle[i], idx.cScope[i], idx.cWeights) >= OWN_WORDS) return true;
+  if ((c.nigp?.classes ?? []).some((n) => subject.nigp.has(n))) return true;
+  if (c.category && subject.categories.size) return subject.categories.has(c.category);
+  if (subject.categories.size || subject.nigp.size) return false;
+  // Nothing says what the request is about: only the request's own phrase, word for word, is evidence enough.
+  const phrase = tokens(item);
+  return Boolean(hit && phrase.length > 1 && ` ${tokens(hit.snippet).join(" ")} `.includes(` ${phrase.join(" ")} `));
+}
+
 // ------------------------------------------------------------------ access: may this agency use it?
 
 /** Is the agency on this contract's co-op, and is the contract open to it? */
@@ -380,11 +427,13 @@ export function catalogCoopHits(db: Db, item: string, buyer: Buyer | null, opts:
     const i = idx.contractIndex.get(id);
     if (i != null) pool_.add(i);
   }
+  const subject = docHits.size ? subjectOf(item, opts.category) : null;
   for (const i of pool_) {
     const c = idx.contracts[i];
     if (expired(c) || seeded.has(c.id)) continue;
     const titleFit = fitScoreSets(itemTokens, idx.cTitle[i], idx.cScope[i], idx.cWeights);
-    const docRank = docOrder.get(c.id);
+    // A document match counts only on a contract about the same kind of thing (agreesWith).
+    const docRank = subject && docOrder.has(c.id) && agreesWith(subject, c, item, docHits.get(c.id)) ? docOrder.get(c.id) : undefined;
     const fit = docRank == null ? titleFit : Math.max(titleFit, Math.max(minFit, 72 - Math.floor(docRank / 4)));
     if (fit < minFit) continue;
     // A request with a clear category ("24 inch monitors" is IT hardware) drops partial matches from other categories.
@@ -578,7 +627,25 @@ export function catalogProducts(db: Db, item: string, buyer: Buyer | null, limit
   // The product that is the thing asked for first (a swing before a swing hanger), then fit, then whole items before
   // parts and accessories, then the name that says it most squarely.
   const whole = (h: CatalogProductHit) => (h.role === "part" || h.role === "accessory" ? 0 : 1);
-  const hits = [...merged.values()]
+  // A product that is coded as something else, matched only by a passing word (a laptop table for "laptops", a table
+  // bundle with a "pencil drawer" for "pencils"), stays only when its contract is for the kind of purchase asked for.
+  const subject = subjectOf(item);
+  const kindPhrases = new Map(found.map(({ i }) => [idx.products[i].id, idx.pKinds[i]]));
+  const synonym = itemTokens.some((w) => SAME_AS[w]);
+  const inSubject = (h: CatalogProductHit) => {
+    if (!h.kind || !subject.categories.size) return true;
+    // Matched by the request's own word for it. A synonym alone isn't enough: a steno "notebook" is not a laptop.
+    if (h.kind_match > 0 && (!synonym || h.kind_match === 1 && chosen.has(h.kind.toLowerCase()) || kindMatch(itemTokens, kindPhrases.get(h.product_id) ?? [], false) > 0)) return true;
+    const cats = h.routes.map((r) => idx.contractById.get(r.contract_id)?.category).filter(Boolean) as string[];
+    return !cats.length || cats.some((c) => subject.categories.has(c));
+  };
+  const inKind = [...merged.values()].filter(inSubject);
+  // Once something here is the kind of thing asked for, a product called something else altogether goes: a pallet jack
+  // that runs on batteries, for "batteries". One that shares a word stays, further down: a whiteboard eraser.
+  const exact = inKind.some((h) => h.kind_match > 0);
+  const words = new Set(itemTokens);
+  const hits = inKind
+    .filter((h) => !exact || h.kind_match > 0 || tokens(h.kind ?? namePhrase(h.name)).some((w) => words.has(w)))
     .sort((a, b) => b.kind_match - a.kind_match || b.fit - a.fit || whole(b) - whole(a) || b.coverage - a.coverage || priced(b) - priced(a) || b.routes.length - a.routes.length || a.name.localeCompare(b.name));
   return { hits: hits.slice(0, limit), total: hits.length };
 }

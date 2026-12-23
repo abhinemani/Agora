@@ -43,6 +43,8 @@ export const GET = withSession(
     referrals: db.referrals.filter((r) => ours(r.agency)),
     // A claimant's email is theirs and Sovra's: other visitors see the claim without it.
     suppliers: db.suppliers.map((x) => (x.claim && !(admin || (s?.user && x.claim.user_id === s.user.id)) ? { ...x, claim: { ...x.claim, email: "" } } : x)),
+    // Read one at a time, by whoever holds the link.
+    shares: [],
     // Counted in `ops` instead.
     clicks: [],
     impressions: [],

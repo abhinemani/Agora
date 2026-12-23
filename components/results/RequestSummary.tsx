@@ -32,6 +32,7 @@ export function RequestSummary({ request, buyer, counts, onAgency, changing }: {
         <Field name="Needed by" value={p.deadline ? p.deadline.charAt(0).toUpperCase() + p.deadline.slice(1) : "Not specified"} missing={!p.deadline} />
         {p.department && <Field name="Department" value={p.department} />}
         <Field name="Estimated total" value={p.est_total ? `About ${money(p.est_total, false)}` : "Not priced"} missing={!p.est_total} note={request.preference_answer === "yes" ? "Local and MBE preference applied" : undefined} />
+        {request.funding && <Field name="Grant or federal money" value={request.funding === "yes" ? "Yes" : request.funding === "no" ? "No" : "Not sure"} note={request.funding === "not_sure" ? "Sent to purchasing" : undefined} />}
         <Field name="Agency" value={buyer ? buyer.name : "Not selected"} note={buyer ? buyer.state : "Required to check eligibility"} flagged={!buyer} />
       </dl>
       <div className="mt-3 flex flex-wrap items-center gap-x-5 gap-y-2">

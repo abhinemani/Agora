@@ -9,6 +9,7 @@ import { AccessTag, shortDate } from "@/components/ContractBits";
 import { Mark } from "@/components/blueprint";
 import { ContractMap } from "@/components/contracts/ContractMap";
 import { splitTitle } from "@/components/contracts/Nest";
+import { ContractCheck } from "@/components/ContractCheck";
 import { StateRuleNote } from "@/components/StateRuleNote";
 import { post, useStore } from "@/components/store";
 import { Alert, Badge, ErrorNote, Loading, money } from "@/components/ui";
@@ -109,6 +110,7 @@ export default function ContractPage() {
       <div className="grid items-start gap-10 lg:grid-cols-[minmax(0,1fr)_320px]">
         <div className="min-w-0 space-y-10">
           <ContractMap c={c} onAsk={(q) => setAsking((x) => ({ q, n: (x?.n ?? 0) + 1 }))} />
+          <ContractCheck contractId={c.id} />
           <section aria-labelledby="how-to-buy">
             <h2 id="how-to-buy" className="font-heading text-heading-md font-bold text-ink">
               How to buy under it

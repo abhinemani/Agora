@@ -312,6 +312,22 @@ export interface Impression {
 }
 
 /** Per-agency setup: plan, free-tier usage and whether staff see sponsored placements. */
+/** How an agency buys, by size (lib/buying-rules.ts). */
+export interface BuyingRules {
+  /** Staff buy on their own under this. */
+  quick_buy_limit: number;
+  /** Quotes are required from this amount, for a purchase no contract covers. */
+  quote_threshold: number;
+  quotes_required: number;
+  /** A formal bid is required from this amount. */
+  bid_threshold: number;
+  approvers: { quick_buy: string; quotes: string; formal: string };
+  /** Co-op purchases need purchasing's sign-off first. */
+  coop_signoff: boolean;
+  /** The federal micro-purchase threshold the agency applies, or null when it hasn't confirmed one. */
+  federal_micro_purchase: number | null;
+}
+
 export interface AgencySettings {
   agency: string;
   plan: "free" | "paid";
@@ -321,7 +337,13 @@ export interface AgencySettings {
   rfp_used: number;
   /** Hide sponsored placements from staff (paid plans only). */
   ad_free: boolean;
+  /** The agency's own buying rules, once set in /procurement/setup. */
+  rules?: BuyingRules;
 }
+
+/** "Is this paid for with grant or federal money?" */
+export type FundingAnswer = "yes" | "no" | "not_sure";
+
 
 /** A requester asked the agency's purchasing admin to finish setup. */
 export interface Invite {
@@ -473,6 +495,12 @@ export interface Request {
   /** A co-op or state contract product the buyer chose on the homepage, read from the catalog on the server. It stands
    * for the item in the purchase file until another item is confirmed. */
   pick?: CatalogPick;
+  /** Whether grant or federal money pays for it. Absent until asked. */
+  funding?: FundingAnswer;
+  /** The agency the request was made for. */
+  agency?: string | null;
+  /** When the funding question went to purchasing, because the requester wasn't sure. */
+  sent_to_purchasing?: string;
 }
 
 /** A catalog product chosen for a request. `price` is a price the buyer would pay, never a list price. */
@@ -738,6 +766,8 @@ export interface Db {
   expiring: ExpiringContract[];
   attention: AttentionItem[];
   quotes: QuoteRequest[];
+  /** Purchase packets shared by link. Never sent to the browser with the state (app/api/state). */
+  shares: PacketShare[];
   apps: PartnerApp[];
   recent: { title: string; supplier: string; date: string; qty: number; listing_id: string }[];
   session: {
@@ -791,4 +821,53 @@ export interface PriceListRead {
   supplier: string;
   message: string;
   at: string;
+}
+
+// ------------------------------------------------------------------ "Can we use this?" (lib/contract-check.ts)
+
+export type CheckAnswer = "yes" | "no" | "unconfirmed";
+export interface CheckSource {
+  label: string;
+  url: string | null;
+  /** The words it rests on, copied from the source. */
+  quote: string | null;
+}
+export interface CheckLine {
+  id: "open" | "competed" | "shared" | "term" | "state";
+  label: string;
+  answer: CheckAnswer;
+  text: string;
+  source: CheckSource | null;
+}
+/** The fee on a contract: who pays the program that runs it, from the contract's own document. */
+export interface ContractFee {
+  status: "published" | "demo" | "not_published";
+  text: string;
+  detail: string | null;
+  /** In percent, for sorting. */
+  rate: number | null;
+  source: CheckSource | null;
+}
+export interface ContractCheck {
+  contract_id: string;
+  contract: string;
+  supplier: string;
+  /** Documents on file that could be read. */
+  documents: number;
+  lines: CheckLine[];
+  fee: ContractFee;
+}
+
+// ------------------------------------------------------------------ the purchase packet (lib/packet.ts)
+
+/** A packet as it was when shared: a frozen copy, so the link shows only what the sharer saw. */
+export interface PacketShare {
+  /** The token in the link. */
+  id: string;
+  request_id: string;
+  agency: string | null;
+  shared_by: { id: string; name: string };
+  created_at: string;
+  expires_at: string;
+  packet: unknown;
 }

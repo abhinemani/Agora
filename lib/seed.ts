@@ -534,6 +534,7 @@ export function seed(): Db {
       { title: "Safety vest, hi-vis, Class 2", supplier: "Patriot Safety & Uniform", date: "2026-09-30", qty: 40, listing_id: "lst_031" },
       { title: "First aid kit, 50-person", supplier: "Patriot Safety & Uniform", date: "2026-09-22", qty: 6, listing_id: "lst_034" },
     ],
+    shares: [],
     quotes: [],
     coops: SEED_COOPS.map(withRosterCount),
     clicks: [],

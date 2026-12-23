@@ -1,6 +1,7 @@
 "use client";
 
 import { BuyerPicker } from "@/components/BuyerPicker";
+import { BuyingRulesCard } from "@/components/BuyingRulesCard";
 import { ContractRegister } from "@/components/ContractRegister";
 import { CoopMemberships } from "@/components/CoopMemberships";
 import { Check } from "@/components/icons";
@@ -78,6 +79,8 @@ export default function AgencySetup() {
           </div>
         </Step>
       </Card>
+
+      <BuyingRulesCard />
 
       <ContractRegister />
 

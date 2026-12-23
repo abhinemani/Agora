@@ -4,7 +4,9 @@ Where Agora stands as of November 14, 2026, what's waiting, and what was decided
 
 ## What's live
 
-Everything below is merged to `main` and deployed on Railway. Each batch passed typecheck, build and the rehearsal (17 steps since the front door).
+Everything below is merged to `main` and deployed on Railway. Each batch passed typecheck, build and the rehearsal (17 steps since the front door, 23 since the easy button).
+
+**The easy button, batch 1** (December 23, 2026; on its branch, not yet merged). From the interviews: an agency's buying rules, the grant-money question, one verdict on every request, a packet to print or share, the five-line contract check with its fee, and off-target matches fixed in ranking (README, **Buying rules, the verdict and the purchase packet**). The verdict made loose matches matter: "desk lamps" had matched a desk, and "fire extinguishers" dispatch software. A listing now has to carry the word for the thing itself, and a contract found only through its documents has to be about the same kind of purchase. Batch 2 follows: purchasing's inbox, quotes sent and recorded, the federal-terms check, participation agreements and similar solicitations.
 
 **The co-op directory.** It holds 121,810 governments, one record each. 60,227 are on at least one co-op roster, and 45,574 are tied to a permanent federal ID (Census, NCES district or IPEDS college). The rosters come from Sourcewell, HGACBuy, E&I, COSTARS, BuyBoard (Texas and National), Mohave, Choice Partners and 1GPA (an August 2023 snapshot). County offices point to their county.
 
@@ -96,6 +98,8 @@ Otherwise nothing. Burke's price list and 1GPA's roster arrived as manual downlo
 - **Professional services stay thin** by design. GSA's labor-rate documents and services benchmarks were deliberately not pursued.
 - **The price-list queue isn't a price source.** GSA's linked "price lists" are mostly contract terms and labor rates, and HGACBuy's bundles are executed contracts. Reading them in bulk wouldn't yield item prices.
 - **State rules don't change routing.** They're shown as reference, and the agency's own quick-buy limit still decides.
+  *Waiting on the product owner (December 23, 2026).* The interviews ask for an agency's quote and bid thresholds to route requests, and the easy-button batch built them (`lib/buying-rules.ts`): the agency's own quick-buy limit, quote threshold and bid threshold now pick the verdict. State rules still don't. A state figure stricter than the agency's draws a warning with its source flag and moves nothing. If the owner wants the old behavior, `decide()` in `lib/verdict.ts` is the one place that reads the two new thresholds.
+- **The federal micro-purchase threshold is not seeded.** One county cited $15,000, which nobody has confirmed. `FEDERAL_MICRO_PURCHASE` in `lib/buying-rules.ts` is null until the owner confirms a figure, so a grant-funded purchase goes to purchasing unless the agency enters its own.
 
 ## The next big things
 

@@ -1,14 +1,15 @@
-// Paperwork drafted from the purchase file: the justification memo, a quote
-// request under a co-op contract, and the note asking purchasing to get the
-// agency onto a co-op. The templates here are rule-based and complete on their
+// Paperwork drafted from the purchase file: the justification memo, a requisition,
+// a quote request (under a contract, or to several suppliers off one), the note
+// asking purchasing to get the agency onto a co-op, and a brief for a solicitation. The templates here are rule-based and complete on their
 // own, and safe to import in the browser. With an API key the model tidies the
 // wording (lib/paperwork-ai.ts), and its version is kept only if every figure
 // and contract number still matches.
 
 import type { Results } from "./assistant";
 import { usd, type Plan } from "./shopper";
+import type { Verdict } from "./verdict";
 
-export type PaperworkKind = "memo" | "quote_request" | "join_note";
+export type PaperworkKind = "requisition" | "memo" | "quote_request" | "join_note" | "solicitation_brief";
 
 export interface Paperwork {
   kind: PaperworkKind;
@@ -20,17 +21,27 @@ export interface Paperwork {
 }
 
 export const PAPERWORK_LABEL: Record<PaperworkKind, string> = {
+  requisition: "Requisition",
   memo: "Justification memo",
   quote_request: "Quote request to the supplier",
   join_note: "Note to purchasing",
+  solicitation_brief: "Solicitation brief",
 };
 
-/** Which drafts make sense for this plan. */
-export function paperworkKinds(plan: Plan): PaperworkKind[] {
-  const kinds: PaperworkKind[] = ["memo"];
+/** What the packet holds for a verdict: the document that moves it forward, then the memo. */
+export function packetKinds(v: Pick<Verdict, "kind" | "cover" | "total">): PaperworkKind[] {
+  if (v.kind === "quotes") return ["quote_request", "memo"];
+  if (v.kind === "act_first" && v.cover === "join") return ["join_note", "memo"];
+  if (v.cover === "none" || (v.kind === "purchasing" && v.cover === "off_contract")) return ["solicitation_brief", "memo"];
+  return [v.total === null ? "quote_request" : "requisition", "memo"];
+}
+
+/** Every draft that makes sense for this plan. */
+export function paperworkKinds(plan: Plan, verdict: Pick<Verdict, "kind" | "cover" | "total">): PaperworkKind[] {
+  const kinds = packetKinds(verdict);
   if (plan.routes.some((r) => r.kind === "member")) kinds.push("quote_request");
   if (plan.routes.some((r) => r.kind === "join")) kinds.push("join_note");
-  return kinds;
+  return [...new Set(kinds)];
 }
 
 const today = () => new Date().toLocaleDateString("en-US", { year: "numeric", month: "long", day: "numeric" });
@@ -41,15 +52,47 @@ export interface PaperworkAuthor {
   department?: string | null;
 }
 
-export function paperworkTemplate(results: Results, plan: Plan, kind: PaperworkKind, author?: PaperworkAuthor | null): Paperwork {
-  const draft = blankTemplate(results, plan, kind);
+export function paperworkTemplate(results: Results, plan: Plan, kind: PaperworkKind, author: PaperworkAuthor | null | undefined, verdict: Verdict): Paperwork {
+  const draft = blankTemplate(results, plan, kind, verdict);
   const name = author?.name?.trim();
   if (!name) return draft;
   const dept = author?.department?.trim();
   return { ...draft, text: draft.text.replaceAll("[Your name, department]", dept ? `${name}, ${dept}` : `${name}, [department]`).replaceAll("[Your name]", name) };
 }
 
-function blankTemplate(results: Results, plan: Plan, kind: PaperworkKind): Paperwork {
+/** Suppliers on this request besides the leading one, so a quote request goes further than the usual names. */
+export function otherSuppliers(results: Results, lead: string | null, max = 5): { name: string; from: string }[] {
+  const out: { name: string; from: string }[] = [];
+  const add = (name: string, from: string) => {
+    if (name && name !== lead && out.length < max && !out.some((x) => x.name.toLowerCase() === name.toLowerCase())) out.push({ name, from });
+  };
+  for (const s of results.local_suppliers?.hits ?? []) add(s.name, "local supplier");
+  for (const o of results.groups.flatMap((g) => g.options)) add(o.supplier.name, o.contract_number ? `holds ${o.vehicle ?? "a contract"} ${o.contract_number}` : "sells it off contract");
+  for (const h of results.coops.hits) add(h.supplier, `holds ${h.coop} ${h.contract_number}`);
+  for (const p of results.catalog_products?.hits ?? []) for (const r of p.routes) add(r.supplier, `sells it on ${r.coop}`);
+  return out;
+}
+
+const FUNDING = { yes: "Yes", no: "No", not_sure: "Not sure. Purchasing to confirm." } as const;
+
+/** Where Agora looked, and what it found: for a brief on something nothing covers. */
+function routesChecked(results: Results): string[] {
+  const n = (x: number, one: string, many = `${one}s`) => `${x} ${x === 1 ? one : many}`;
+  const priced = results.groups.reduce((s, g) => s + g.options.length, 0);
+  const state = results.coops.hits.filter((h) => h.program === "state").length;
+  const coop = results.coops.hits.length - state;
+  const why = results.coops.hits.find((h) => !h.eligible)?.reason;
+  return [
+    `  - The agency's own contracts: ${results.own_contracts.length ? n(results.own_contracts.length, "match", "matches") : "none covers it"}`,
+    `  - Priced products and suppliers in Agora: ${priced ? n(priced, "match", "matches") : "none matches"}`,
+    `  - State contracts: ${state ? n(state, "match", "matches") : "none covers it"}`,
+    `  - Co-op contracts: ${coop ? `${n(coop, "match", "matches")}${why ? `, not open today (${why})` : ""}` : "none covers it"}`,
+    `  - Contracts closed to the agency: ${results.unavailable.length ? results.unavailable.map((u) => `${u.vehicle} ${u.contract_number} (${u.reason})`).join("; ") : "none found"}`,
+    `  - Local suppliers: ${results.local_suppliers?.hits.length ? n(results.local_suppliers.hits.length, "found", "found") : "none on file for it"}`,
+  ];
+}
+
+function blankTemplate(results: Results, plan: Plan, kind: PaperworkKind, verdict: Verdict): Paperwork {
   const agency = results.buyer ? `${results.buyer.name}, ${results.buyer.state}` : "[Agency]";
   const need = results.request.raw_text;
   const itemLines = plan.lines.length
@@ -58,6 +101,130 @@ function blankTemplate(results: Results, plan: Plan, kind: PaperworkKind): Paper
   const sources = plan.refs.map((r) => `  Ref ${r.n}: ${r.label}`);
   const member = plan.routes.find((r) => r.kind === "member");
   const join = plan.routes.find((r) => r.kind === "join");
+
+  if (kind === "requisition") {
+    const pick = results.request.pick;
+    const chosen = results.groups.flatMap((g) => g.options).find((o) => o.listing.id === plan.lines[0]?.listing_id);
+    const contract = pick ? `${pick.program} ${pick.contract_number}` : chosen?.contract_number ? `${chosen.vehicle ?? ""} ${chosen.contract_number}`.trim() : "None. Bought off contract.";
+    return {
+      kind,
+      written_by: "template",
+      title: "Requisition",
+      text: [
+        "REQUISITION",
+        "",
+        `Agency: ${agency}`,
+        `Requested by: [Your name, department]`,
+        `Date: ${today()}`,
+        `Needed by: ${results.request.parsed.deadline ?? "[Date]"}`,
+        "Deliver to: [Address]",
+        "",
+        "Items",
+        ...itemLines,
+        `  Total: ${plan.total !== null ? usd(plan.total) : "to be set by quote"}`,
+        "",
+        `Supplier: ${plan.supplier ?? "[Supplier]"}`,
+        `Contract: ${contract}`,
+        `Price basis: ${pick?.price_note ?? (chosen?.contract_number ? "Contract price in Agora" : plan.total !== null ? "The supplier's published price in Agora" : "By quote")}`,
+        `Paid from grant or federal money: ${results.request.funding ? FUNDING[results.request.funding] : "[Yes / No]"}`,
+        "Account code: [Account code]",
+        "",
+        `Rule: ${verdict.rule}`,
+        `Approver: ${verdict.approver}`,
+        "",
+        "Requested by (signature): ____________________    Date: __________",
+        "Approved by (signature):  ____________________    Date: __________",
+      ].join("\n"),
+    };
+  }
+
+  if (kind === "solicitation_brief") {
+    const p = results.request.parsed;
+    const similar = results.similar_solicitation;
+    return {
+      kind,
+      written_by: "template",
+      title: `Solicitation brief: ${p.item}`,
+      text: [
+        `To: Purchasing`,
+        `From: [Your name, department]`,
+        `Date: ${today()}`,
+        `Subject: Request for a solicitation: ${p.item}`,
+        "",
+        "1. What is needed",
+        `  In the requester's words: "${need}"`,
+        `  Item: ${p.item}`,
+        `  Quantity: ${p.quantity}`,
+        `  Needed by: ${p.deadline ?? "[Date]"}`,
+        `  Used by: ${p.department ?? "[Department]"}`,
+        "",
+        "2. Answers so far",
+        `  Paid from grant or federal money: ${results.request.funding ? FUNDING[results.request.funding] : "Not asked yet"}`,
+        `  Estimated total: ${plan.total !== null ? usd(plan.total) : p.est_total ? `about ${usd(p.est_total)}, from Agora's prices` : "not known. Agora holds no price for this"}`,
+        ...(results.request.preference_answer === "yes" ? ["  Local and certified suppliers: preferred for this request"] : []),
+        "",
+        "3. Routes checked",
+        ...routesChecked(results),
+        "",
+        "4. For purchasing to settle",
+        "  - What it must do, and what would rule a product out: [Must-haves]",
+        "  - Delivery, installation, training and warranty: [Terms]",
+        "  - How bids will be compared: [Price only, or price with other factors]",
+        `  - Whether other public agencies may use the award: [Yes / No]`,
+        "",
+        similar ? `Closest past solicitation in Agora: ${similar.title}. A draft can start from it.` : "No past solicitation in Agora is close to this one.",
+        `Rule: ${verdict.rule}`,
+      ].join("\n"),
+    };
+  }
+
+  // Off contract, or with the agency's own contract: the request goes to more than one supplier, or to the one that holds it.
+  if (kind === "quote_request" && (!member || verdict.cover === "off_contract")) {
+    const others = otherSuppliers(results, plan.supplier);
+    const under = verdict.cover === "open";
+    const own = results.own_contracts[0];
+    return {
+      kind,
+      written_by: "template",
+      title: under ? "Quote request under the contract" : `Quote request: ${results.request.parsed.item}`,
+      text: [
+        `To: ${under ? (own?.vendor ?? plan.supplier ?? "[Supplier]") : "[Supplier]"}`,
+        `From: [Your name], ${agency}`,
+        `Date: ${today()}`,
+        `Subject: Request for a quote: ${results.request.parsed.quantity} × ${results.request.parsed.item}`,
+        "",
+        `${results.buyer?.name ?? "Our agency"} would like a quote for the following${own && under ? `, under contract ${own.contract_number}` : ""}.`,
+        "",
+        ...(plan.lines.length ? plan.lines.map((l) => `  - ${l.quantity} × ${l.title}, or your equivalent`) : [`  - ${plan.file.items}`]),
+        `  Our request, in our own words: "${need}"`,
+        "",
+        "Please include:",
+        "  - The unit price, the total, and delivery cost",
+        "  - The make and model, if it is an equivalent",
+        "  - Lead time, warranty, and how long the quote is valid",
+        "",
+        "Deliver to: [Address]",
+        `Needed by: ${results.request.parsed.deadline ?? "[Date]"}`,
+        "Reply by: [Date]",
+        "",
+        ...(under
+          ? []
+          : [
+              "Suppliers to ask (not part of the message):",
+              ...(plan.supplier ? [`  - ${plan.supplier}: the price on file`] : []),
+              ...others.map((s) => `  - ${s.name}: ${s.from}`),
+              ...(others.length ? [] : ["  - [A supplier the agency hasn't used before]"]),
+              "",
+              "Quotes received (fill in as they come):",
+              "  Supplier | Unit price | Total | Date",
+              ...Array.from({ length: 3 }, () => "  ________ | ________ | ________ | ________"),
+              "",
+            ]),
+        "Thank you,",
+        "[Your name, title, phone, email]",
+      ].join("\n"),
+    };
+  }
 
   if (kind === "quote_request") {
     const h = member!.hits[0];

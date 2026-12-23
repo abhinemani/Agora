@@ -1,12 +1,15 @@
 "use client";
 
+import { rulesFor } from "@/lib/buying-rules";
 import Link from "next/link";
 import { useEffect, useMemo, useRef, useState } from "react";
 import type { ResultOption, Results } from "@/lib/assistant";
 import { goHref } from "@/lib/coops";
 import { buildPlan, clearMatch, defaultSelection, purchaseFileText, shopperAddOns, shopperCandidates, usd, type Plan, type PlanRoute, type ShopperSelection } from "@/lib/shopper";
 import type { ShopperText } from "@/lib/shopper-ai";
+import { ContractCheck, FeeLine } from "./ContractCheck";
 import { Feedback } from "./Feedback";
+import { resultsVerdict } from "@/lib/verdict";
 import { PAPERWORK_LABEL, paperworkKinds, type Paperwork, type PaperworkKind } from "@/lib/paperwork";
 import { Annotation, BestFit, Mark, RefTag, TickFrame } from "./blueprint";
 import { useStore } from "./store";
@@ -81,8 +84,8 @@ export function Shopper({ results, requestId, onChanged, options, children }: { 
   const listings = db?.listings ?? [];
   const addOns = useMemo(() => shopperAddOns(listings, results, chosen), [listings, results, chosen]);
   const plan = useMemo(
-    () => buildPlan({ results, listings, limit: db?.agency.quick_buy_threshold ?? 10_000, agencyName: db?.agency.name ?? "", selection: sel }),
-    [results, listings, db?.agency.quick_buy_threshold, db?.agency.name, sel],
+    () => buildPlan({ results, listings, rules: rulesFor(db ?? { agency_settings: [] }, results.buyer), selection: sel }),
+    [results, listings, db, sel],
   );
 
   // Once the route is shown, ask the model to word the summary. The rule-based wording shows meanwhile, and stays if this fails.
@@ -132,7 +135,7 @@ export function Shopper({ results, requestId, onChanged, options, children }: { 
 
   const pct = plan.total === null ? 0 : Math.min(100, (plan.total / (plan.limit * 3)) * 100);
   const under = plan.total !== null && plan.total < plan.limit;
-  const meterNote = plan.total === null ? "Total unknown until quoted" : plan.payment === "coop_site" ? "Ordered on the co-op's site" : under ? "Within the P-card limit" : plan.payment === "needs_contract" ? "Over the limit: requires a contract" : "Over the limit: requires a purchase order";
+  const meterNote = plan.total === null ? "Total unknown until quoted" : plan.payment === "coop_site" ? "Ordered on the co-op's site" : under ? "Within the P-card limit" : plan.payment === "three_quotes" ? "Off contract: requires quotes" : plan.payment === "needs_contract" ? "Over the limit: requires a contract" : "Over the limit: requires a purchase order";
 
   // The route's four facts, and a cheaper option when one exists (single-item orders only: add-ons aren't comparable).
   const priced = plan.routes.find((r) => r.kind === "priced");
@@ -143,7 +146,9 @@ export function Shopper({ results, requestId, onChanged, options, children }: { 
       ? { text: "P-card", note: `${usd(plan.gap)} under ${plan.limit_phrase}` }
       : plan.payment === "po"
         ? { text: "Purchase order", note: plan.gap === 0 ? `At ${plan.limit_phrase}` : `${usd(plan.gap)} over ${plan.limit_phrase}` }
-        : plan.payment === "needs_contract"
+        : plan.payment === "three_quotes"
+          ? { text: "Quotes first", note: `Off contract, over ${plan.limit_phrase}` }
+          : plan.payment === "needs_contract"
           ? { text: "Contract or solicitation", note: `Over ${plan.limit_phrase}` }
           : chosen
             ? requirementFact(chosen, "po")
@@ -386,6 +391,12 @@ export function Shopper({ results, requestId, onChanged, options, children }: { 
                 <PricedActions plan={plan} requestId={requestId} />
               </div>
             )}
+            {(chosen?.listing.contract_id ?? sel.pick?.contract_id) && (
+              <div className="border-t border-base-lighter px-5 py-3">
+                <FeeLine contractId={chosen?.listing.contract_id ?? sel.pick?.contract_id} />
+                <ContractCheck contractId={(chosen?.listing.contract_id ?? sel.pick?.contract_id)!} heading="h3" folded />
+              </div>
+            )}
 
             {otherRoutes.length > 0 && (
               <div className="border-t border-base-lighter px-5 py-4">
@@ -418,7 +429,7 @@ export function Shopper({ results, requestId, onChanged, options, children }: { 
 
       <aside className="order-last min-w-0 space-y-4 lg:order-none lg:col-start-2 lg:row-start-1">
         <PurchaseFile results={results} plan={plan} confirmedAt={confirmedAt} shown={showPlan} />
-        {showPlan && <PaperworkCard plan={plan} requestId={requestId} />}
+        {showPlan && <PaperworkCard plan={plan} results={results} requestId={requestId} />}
         <AskBox plan={plan} requestId={requestId} enabled={llm} supplier={chosen?.supplier.name ?? null} />
       </aside>
 
@@ -524,6 +535,8 @@ function RouteCard({ route, requestId }: { route: PlanRoute; requestId: string }
       </div>
       <div className="text-body-sm font-bold text-ink">{route.title}</div>
       <p className="text-ui-xs leading-relaxed text-base-darker">{route.body}</p>
+      {hit && <FeeLine contractId={hit.contract_id} />}
+      {hit && <ContractCheck contractId={hit.contract_id} heading="h3" folded />}
       <div className="mt-auto flex flex-wrap items-center gap-x-4 gap-y-1 pt-1">
         {(route.kind === "member" || route.kind === "coops") && (
           <a href={route.hits.every((h) => h.program === "state") ? "#state-contracts" : "#coops"} className={textLink}>
@@ -714,8 +727,9 @@ function AskBox({ plan, requestId, enabled, supplier }: { plan: Plan; requestId:
 }
 
 /** Documents drafted from the purchase file. The requester edits, then copies or downloads; nothing is sent from here. */
-function PaperworkCard({ plan, requestId }: { plan: Plan; requestId: string }) {
-  const { act } = useStore();
+function PaperworkCard({ plan, results, requestId }: { plan: Plan; results: Results; requestId: string }) {
+  const { db, act } = useStore();
+  const verdict = resultsVerdict(results, plan, rulesFor(db ?? { agency_settings: [] }, results.buyer), db?.requests.find((r) => r.id === requestId)?.funding);
   const [doc, setDoc] = useState<Paperwork | null>(null);
   const [text, setText] = useState("");
   const [busy, setBusy] = useState<PaperworkKind | null>(null);
@@ -751,7 +765,11 @@ function PaperworkCard({ plan, requestId }: { plan: Plan; requestId: string }) {
         <Annotation className="text-base-dark">Drafted from the purchase file</Annotation>
       </div>
       <div className="px-5 pt-1">
-        {paperworkKinds(plan).map((k) => (
+        <Link href={`/request/${requestId}/packet`} className="flex min-h-[44px] w-full items-center justify-between gap-3 border-b border-base-lighter text-sm font-bold text-primary no-underline hover:text-primary-dark">
+          <span>Open the purchase packet</span>
+          <span aria-hidden>→</span>
+        </Link>
+        {paperworkKinds(plan, verdict).map((k) => (
           <button key={k} type="button" disabled={busy !== null} onClick={() => draft(k)} className="flex min-h-[44px] w-full items-center justify-between gap-3 border-b border-base-lighter text-left text-sm font-semibold text-primary last:border-b-0 hover:text-primary-dark disabled:opacity-60">
             <span>{busy === k ? "Drafting" : `Draft the ${PAPERWORK_LABEL[k].charAt(0).toLowerCase()}${PAPERWORK_LABEL[k].slice(1)}`}</span>
             <span aria-hidden>→</span>

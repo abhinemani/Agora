@@ -1,7 +1,9 @@
 // Every state change in the demo goes through here, so revenue events fire in
 // exactly one place per action.
 
-import { buildResults, estimateTotal, finishCoopSection, findSimilarSolicitation, mentionsPreference, parseRequest, ruleFor, type Results } from "./assistant";
+import { randomBytes } from "node:crypto";
+import { offContractLimit, rulesFor, rulesProblem } from "./buying-rules";
+import { buildResults, estimateTotal, finishCoopSection, kindMatch, namePhrase, requestTokens, tokens, findSimilarSolicitation, mentionsPreference, offlineParse, parseRequest, ruleFor, type Results } from "./assistant";
 import { catalogAccess, catalogContract, catalogCoopHits, catalogIndex, catalogKindCandidates, catalogOffering, catalogProducts, catalogRetrieved, catalogStateRetrieved, catalogSupplierById, materializeSupplier, type CatalogProductHit } from "./catalog";
 import { stateRuleFor } from "./state-rules";
 import { currentScope, getDb, nextId, resetDb } from "./db";
@@ -21,6 +23,7 @@ import {
 import { CATEGORIES } from "./types";
 import type { SupplierPlan } from "./types";
 import type { CertificationKind, PastWork, SupplierService } from "./types";
+import type { BuyingRules, FundingAnswer, PacketShare } from "./types";
 import type { Buyer, Cart, CatalogLine, Category, Contract, Coop, CoopMember, Order, OrderStatus, ContractDocument, ContractHeader, Db, EdgeTier, ExtractedItem, Listing, Request, Role, Solicitation } from "./types";
 import { BUYER_PRESETS, checkEligibility, STATES } from "./vehicles";
 import { FREE_RFP_LIMIT, settingsFor } from "./agency";
@@ -31,15 +34,18 @@ import { parseMemberList } from "./members";
 import { findGovernment, getGovernment, matchGovernment, stateCounties } from "./directory";
 import { CERTIFICATION_KINDS, countyKey, regionIn, serviceFit, servesCounties, splitCounties, type LocalSupplierHit } from "./service-listing";
 import { checkTexasCertification } from "./tx-cmbl";
-import { buildPlan, defaultSelection, shopperAddOns, shopperCandidates, type ShopperSelection } from "./shopper";
+import { buildPlan, CLEAR_MATCH_FIT, defaultSelection, shopperAddOns, shopperCandidates, type ShopperSelection } from "./shopper";
 import { answerQuestion, shopperFacts, writeBrief, type ShopperTurn } from "./shopper-ai";
+import { contractCheck, contractFee } from "./contract-check";
+import { buildPacket, type Packet } from "./packet";
+import { leadItem, resultsVerdict } from "./verdict";
 import { paperworkKinds, paperworkTemplate, type PaperworkKind } from "./paperwork";
 import { polish } from "./paperwork-ai";
 import { tellPurchasing, tellRequester } from "./notify";
 import { askDocument, contractBrief, readableContracts } from "./docs";
 import { searchDocuments, type DocumentHit } from "./doc-store";
 import { hasDatabase } from "./pg";
-import { applyFit, diveItems, priceNote, diveSearch, diveVerdict, diveWordCounts, offlineDiveFilters, type DiveFilter, type DiveReading, type FitVerdict } from "./dive";
+import { applyFit, diveItems, priceNote, diveSearch, diveVerdict, diveWordCounts, offlineDiveFilters, type DiveFilter, type DiveItem, type DiveReading, type FitVerdict } from "./dive";
 import { askNeed, checkNeed, judgeFit, readDiveMessage, writeVerdict, type FitInput } from "./dive-ai";
 import { fitNow, loadFits, loadReading, readingNow, saveFits, saveReading } from "./dive-memo";
 import { isSpecKey } from "./specs";
@@ -59,7 +65,7 @@ export class ActionError extends Error {}
 
 // ---------------------------------------------------------------- buyer
 
-export async function createRequest(text: string) {
+export async function createRequest(text: string, funding?: unknown) {
   const db = getDb();
   const raw = text.trim();
   if (!raw) fail("Tell me what you need.");
@@ -70,6 +76,7 @@ export async function createRequest(text: string) {
     parsed: { ...parsed, est_total: estimateTotal(db, parsed.item, parsed.quantity) },
     parse_mode: mode,
     preference_answer: null,
+    agency: db.session.buyer?.name ?? null,
     created_at: now(),
     outcome: null,
     owner: currentScope()?.user?.id ?? (currentScope()?.visitor ? `v:${currentScope()!.visitor}` : undefined),
@@ -85,8 +92,32 @@ export async function createRequest(text: string) {
   else if (remembered === "yes" || remembered === "no") request.preference_answer = remembered;
   else needsPreference = hasPolicy;
 
+  if (isFunding(funding)) applyFunding(request, funding);
   db.requests.unshift(request);
   return { request, needsPreference, needsBuyer: !db.session.buyer };
+}
+
+const isFunding = (v: unknown): v is FundingAnswer => v === "yes" || v === "no" || v === "not_sure";
+function applyFunding(request: Request, answer: FundingAnswer) {
+  request.funding = answer;
+  // "Not sure" goes to purchasing with the request.
+  if (answer === "not_sure") request.sent_to_purchasing ??= now();
+  else delete request.sent_to_purchasing;
+}
+
+/** Whether grant or federal money pays for the request. */
+export function setFunding(args: { requestId: string; answer: unknown }) {
+  const request = myRequest(args.requestId);
+  if (!isFunding(args.answer)) fail("Answer yes, no or not sure.");
+  applyFunding(request, args.answer);
+  return request;
+}
+
+/** A request this visitor made, or a seeded one: what /api/state shows them. */
+function myRequest(id: string) {
+  const s = currentScope();
+  const mine = [s?.user?.id, s?.visitor ? `v:${s.visitor}` : undefined];
+  return getDb().requests.find((r) => r.id === id && (!r.owner || mine.includes(r.owner))) ?? fail("Request not found");
 }
 
 export function setBuyer(buyer: Buyer) {
@@ -229,6 +260,16 @@ export function getResults(requestId: string) {
   const { products, pending } = resultProducts(db, request);
   if (products) results.catalog_products = products;
   results.catalog_pending = pending;
+  // A listing that is only near the request (a folding table for "picnic tables") steps aside when the catalog holds the thing itself.
+  const asked = requestTokens(request.parsed.item);
+  if (products?.hits.some((h) => h.kind_match === 1 && h.fit >= 90))
+    results.groups = results.groups.map((g) => ({ ...g, options: g.options.filter((o) => o.fit >= CLEAR_MATCH_FIT || kindMatch(asked, [tokens(namePhrase(o.listing.title))]) === 1) })).filter((g) => g.options.length);
+  // With no listing to lead, the priced catalog product the home page would recommend does, when this buyer may use it.
+  if (db.session.buyer && !request.shopper && !request.pick && !shopperCandidates(results).length) {
+    const lead = leadItem(diveSearch(db, request.parsed.item, []).items, true);
+    const pick = lead?.usable && lead.offering_id ? pickFrom(db, lead.offering_id) : null;
+    if (pick?.usable && pick.price != null) results.request = { ...request, pick };
+  }
   const local = localSuppliers(db, request);
   if (local.hits.length) results.local_suppliers = local;
 
@@ -304,20 +345,16 @@ export function confirmPick(args: { requestId: string; listingId: string; quanti
   }
 }
 
-/** The front door's handoff for a co-op or state contract product: the purchase file records that product, read
- * from the catalog here so its price and contract come from the data, not the page. */
-export function pickOffering(args: { requestId: string; offeringId: string; quantity: number }) {
-  const db = getDb();
-  const request = db.requests.find((r) => r.id === args.requestId) ?? fail("Request not found");
-  const o = catalogOffering(String(args.offeringId ?? "")) ?? fail("That product isn't in the catalog.");
-  const c = catalogContract(o.contract) ?? fail("That product's contract isn't in the catalog.");
-  const quantity = Math.floor(Number(args.quantity) || request.parsed.quantity || 1);
-  if (quantity < 1 || quantity > 100_000) fail("Enter how many you need.");
+/** A catalog product as the purchase file records it: its price and contract from the data, and whether this buyer may use it. */
+function pickFrom(db: Db, offeringId: string): NonNullable<Request["pick"]> | null {
+  const o = catalogOffering(offeringId);
+  const c = o && catalogContract(o.contract);
+  if (!o || !c) return null;
   const product = catalogIndex().productById.get(o.product);
   const buyer = db.session.buyer;
   const access = catalogAccess(db, buyer, c);
   const notOnCoop = Boolean(buyer && !access.member && !c.state_contract && c.coop_id !== "gsa_mas");
-  request.pick = {
+  return {
     offering_id: o.id,
     contract_id: c.id,
     name: product?.name ?? o.sku ?? "Catalog product",
@@ -332,7 +369,18 @@ export function pickOffering(args: { requestId: string; offeringId: string; quan
     usable: access.eligible && !notOnCoop,
     access: !access.eligible ? `Not open to ${buyer?.name ?? "this agency"}: ${access.reason}` : notOnCoop ? `${buyer!.name} isn't on ${c.coop} yet` : access.reason,
   };
-  request.parsed = { ...request.parsed, quantity, est_total: o.price != null ? Math.round(o.price * quantity * 100) / 100 : request.parsed.est_total };
+}
+
+/** The front door's handoff for a co-op or state contract product: the purchase file records that product, read
+ * from the catalog here so its price and contract come from the data, not the page. */
+export function pickOffering(args: { requestId: string; offeringId: string; quantity: number }) {
+  const db = getDb();
+  const request = db.requests.find((r) => r.id === args.requestId) ?? fail("Request not found");
+  const pick = pickFrom(db, String(args.offeringId ?? "")) ?? fail("That product isn't in the catalog.");
+  const quantity = Math.floor(Number(args.quantity) || request.parsed.quantity || 1);
+  if (quantity < 1 || quantity > 100_000) fail("Enter how many you need.");
+  request.pick = pick;
+  request.parsed = { ...request.parsed, quantity, est_total: pick.price != null ? Math.round(pick.price * quantity * 100) / 100 : request.parsed.est_total };
   request.shopper = { listing_id: null, add_ons: [], confirmed_at: now() };
   return request;
 }
@@ -350,7 +398,7 @@ function shopperContext(requestId: string) {
   const request = db.requests.find((r) => r.id === requestId) ?? fail("Request not found");
   const results = getResults(request.id);
   const selection: ShopperSelection = defaultSelection(results, request);
-  const plan = buildPlan({ results, listings: db.listings, limit: db.agency.quick_buy_threshold, agencyName: db.agency.name, selection });
+  const plan = buildPlan({ results, listings: db.listings, rules: rulesFor(db, results.buyer), selection });
   return { db, results, plan };
 }
 
@@ -372,10 +420,85 @@ export async function askShopper(args: { requestId: string; question: string; hi
 /** A document drafted from the purchase file. The template is complete on its own; the model only tidies its wording. */
 export async function draftPaperwork(args: { requestId: string; kind: PaperworkKind }) {
   const { db, results, plan } = shopperContext(args.requestId);
-  if (!paperworkKinds(plan).includes(args.kind)) fail("That document doesn't apply to this purchase.");
+  const verdict = resultsVerdict(results, plan, rulesFor(db, results.buyer), results.request.funding);
+  if (!paperworkKinds(plan, verdict).includes(args.kind)) fail("That document doesn't apply to this purchase.");
   const person = currentScope()?.user;
   const author = person ? { name: person.name, department: results.request.parsed.department } : null;
-  return polish(paperworkTemplate(results, plan, args.kind, author), shopperFacts(db, results, plan), plan.refs.map((r) => r.n));
+  return polish(paperworkTemplate(results, plan, args.kind, author, verdict), shopperFacts(db, results, plan), plan.refs.map((r) => r.n));
+}
+
+// ---------------------------------------------------------------- the purchase packet
+
+/** Everything about one purchase in one place: the verdict, the rule behind it, the route, the sources and the drafts. */
+export async function purchasePacket(args: { requestId: string }): Promise<Packet> {
+  const db = getDb();
+  const s = currentScope();
+  const id = String(args.requestId ?? "");
+  // The person who made it, or a signed-in person at the agency it was sent to purchasing for.
+  const sent = db.requests.find((r) => r.id === id && r.sent_to_purchasing && r.agency && r.agency === db.session.buyer?.name && s?.user);
+  const request = sent ?? myRequest(id);
+  await prepareResults(request.id);
+  const { results, plan } = shopperContext(request.id);
+  const mine = Boolean(s?.user && request.owner === s.user.id);
+  return buildPacket(db, results, plan, mine ? { name: s!.user!.name, department: request.parsed.department } : null);
+}
+
+const SHARE_DAYS = 30;
+const DRAFT_MAX = 12_000;
+
+/** A read-only link to the packet as it stands, for 30 days. `drafts` carries the requester's own edits to the wording. */
+export async function sharePacket(args: { requestId: string; drafts?: { kind: string; text: string }[] }) {
+  const user = currentScope()?.user ?? fail("Sign in to share a packet.");
+  const packet = await purchasePacket(args);
+  for (const d of Array.isArray(args.drafts) ? args.drafts.slice(0, 6) : []) {
+    const own = packet.drafts.find((x) => x.kind === d?.kind);
+    if (own && typeof d.text === "string" && d.text.trim()) own.text = d.text.slice(0, DRAFT_MAX);
+  }
+  const db = getDb();
+  const at = now();
+  // Expired links are cleared as new ones are made.
+  db.shares = db.shares.filter((x) => x.expires_at > at);
+  const share: PacketShare = {
+    id: randomBytes(18).toString("base64url"),
+    request_id: args.requestId,
+    agency: packet.agency?.name ?? null,
+    shared_by: { id: user.id, name: user.name },
+    created_at: at,
+    expires_at: new Date(Date.now() + SHARE_DAYS * 864e5).toISOString(),
+    packet: { ...packet, made_by: packet.made_by ?? user.name },
+  };
+  db.shares.unshift(share);
+  return { token: share.id, expires_at: share.expires_at };
+}
+
+/** A shared packet, by its link. No account needed; nothing but the frozen copy is returned. */
+export function sharedPacket(args: { token: string }) {
+  const share = getDb().shares.find((x) => x.id === String(args.token ?? ""));
+  if (!share || share.expires_at <= now()) fail("That link has expired, or it was never one of ours. Ask the person who sent it for a new one.");
+  return { packet: share.packet as Packet, shared_by: share.shared_by.name, shared_at: share.created_at, expires_at: share.expires_at };
+}
+
+/** Requests at this agency whose funding question went to purchasing. */
+export function purchasingInbox() {
+  const db = getDb();
+  const agency = db.session.buyer?.name;
+  if (!agency) return [];
+  return db.requests
+    .filter((r) => r.sent_to_purchasing && r.agency === agency)
+    .slice(0, 50)
+    .map((r) => ({ id: r.id, text: r.raw_text, sent_at: r.sent_to_purchasing! }));
+}
+
+/** "Can we use this?", for one contract, with the fee on it. Read-only. */
+export async function checkContract(args: { contractId: string }) {
+  return (await contractCheck(getDb(), String(args.contractId ?? ""))) ?? fail("That contract isn't in Agora.");
+}
+
+/** The fee on each of several contracts, for the options table and the route. Read-only. */
+export async function contractFees(args: { contractIds: string[] }) {
+  const db = getDb();
+  const ids = [...new Set((Array.isArray(args.contractIds) ? args.contractIds : []).map(String))].slice(0, 60);
+  return Object.fromEntries(await Promise.all(ids.map(async (id) => [id, await contractFee(db, id)] as const)));
 }
 
 /** A thumbs up or down on something the model wrote, with an optional note on what was wrong. One vote per browser. */
@@ -432,15 +555,14 @@ function cleanFilters(input: unknown): DiveFilter[] {
   return out.filter((f, i) => (f.kind === "spec" ? lastSpec(f.key) === i : !["price", "maker", "usable", "priced"].includes(f.kind) || lastOf(f.kind) === i));
 }
 
-/** What the front door needs beside the shortlist to show how a purchase would be bought: the agency's quick-buy
- * limit and, for the buyer's state, the research finding on quotes and formal bids with its source. */
+/** What the front door needs beside the shortlist to show how a purchase would be bought: the agency's buying
+ * rules and, for the buyer's state, the research finding on quotes and formal bids with its source. */
 function buyingContext(db: ReturnType<typeof getDb>, need: string) {
   const buyer = db.session.buyer;
   const rule = stateRuleFor(buyer, need);
   return {
-    limit: db.agency.quick_buy_threshold,
-    // The limit Agora holds is the home agency's; for anyone else it stands in as a typical one.
-    limit_is_theirs: Boolean(buyer && buyer.name === db.agency.name),
+    // The agency's own rules, a demo set for a fictional agency, or a typical set, labelled as one.
+    rules: rulesFor(db, buyer),
     rule: rule ? { state: rule.code, quotes: rule.quotes, formal_bid: rule.formal_bid, source: rule.threshold_source, researched: rule.researched } : null,
   };
 }
@@ -508,7 +630,18 @@ export async function dive(args: { need?: string; query?: string; filters?: unkn
   state = fits.size ? applyFit(state, fits, !db.session.buyer) : { ...state, items: state.items.slice(0, 12) };
   state.reading = reading ? { read_as: reading.read_as, kinds: reading.kinds, terms: reading.terms, log_id: reading.log_id } : null;
   state.fit_log = fits.size ? fitLog : null;
-  return { state, said, quantity, context: buyingContext(db, String(args.need ?? query)), fit_pending: !judging && unjudged.length > 0 && modelOn() };
+  return { state, said, quantity, context: { ...buyingContext(db, String(args.need ?? query)), open: openContract(db, query, state.items) }, fit_pending: !judging && unjudged.length > 0 && modelOn() };
+}
+
+/** When nothing on a shortlist can be bought by this agency today, the contract it is already on that covers the item by
+ * quote: the one the results page would lead with. */
+export function openContract(db: Db, item: string, items: DiveItem[]): { supplier: string; program: string; contract_number: string } | null {
+  if (!db.session.buyer || leadItem(items, true)?.usable) return null;
+  const parsed = offlineParse(item, db);
+  const request: Request = { id: "dive", raw_text: item, parsed: { ...parsed, item, est_total: 0 }, parse_mode: "offline", preference_answer: null, created_at: "", outcome: null };
+  const cat = catalogCoopHits(db, item, db.session.buyer, { category: parsed.category, docHits: docHitCache.get(docHitKey(item))?.hits });
+  const h = finishCoopSection(db, [...buildResults(db, request).coops.hits, ...cat.hits], db.session.buyer.name).hits.find((x) => x.member && x.eligible);
+  return h ? { supplier: h.supplier, program: h.coop, contract_number: h.contract_number } : null;
 }
 
 /** Check the model's reading of a request against the catalog (lib/dive-ai.ts checkNeed), remember it by the request's
@@ -660,7 +793,8 @@ function createOrder(
   }
   const qty = args.quantity;
   const total = Math.round((catalog ? catalog.unit_price : unitPrice(db, listing, qty)) * qty * 100) / 100;
-  if (listing.source === "no_approval" && total >= db.agency.quick_buy_threshold) fail("Off-contract purchases must stay under the quick-buy limit.");
+  const rules = rulesFor(db, db.session.buyer);
+  if (listing.source === "no_approval" && total >= offContractLimit(rules)) fail(`Off-contract purchases need quotes from $${offContractLimit(rules).toLocaleString("en-US")}.`);
 
   const n = (db.counters.order = (db.counters.order ?? 0) + 1);
   const status: OrderStatus = args.payment === "po" ? (args.preApproved ? "approved" : "pending_approval") : "placed";
@@ -1483,6 +1617,39 @@ export function setPlan(plan: "free" | "paid") {
   const s = saveSettings(db, currentAgency(db));
   s.plan = plan;
   if (plan === "free") s.ad_free = false;
+  return s;
+}
+
+/** The agency's own buying rules, which decide the route of every request its staff make. */
+export function setBuyingRules(args: { rules: Partial<BuyingRules> | null }) {
+  const db = getDb();
+  const agency = currentAgency(db);
+  if (args.rules === null) {
+    const s = saveSettings(db, agency);
+    delete s.rules;
+    return s;
+  }
+  const r = (args.rules ?? {}) as Partial<BuyingRules>;
+  const base = rulesFor(db, db.session.buyer);
+  const amount = (v: unknown) => (v === "" || v === null || v === undefined ? NaN : Number(v));
+  const who = (v: unknown, or: string) => (typeof v === "string" && v.trim() ? v.trim().slice(0, 80) : or);
+  const rules: BuyingRules = {
+    quick_buy_limit: amount(r.quick_buy_limit),
+    quote_threshold: amount(r.quote_threshold),
+    quotes_required: amount(r.quotes_required),
+    bid_threshold: amount(r.bid_threshold),
+    approvers: {
+      quick_buy: who(r.approvers?.quick_buy, base.approvers.quick_buy),
+      quotes: who(r.approvers?.quotes, base.approvers.quotes),
+      formal: who(r.approvers?.formal, base.approvers.formal),
+    },
+    coop_signoff: Boolean(r.coop_signoff),
+    federal_micro_purchase: Number.isNaN(amount(r.federal_micro_purchase)) ? null : amount(r.federal_micro_purchase),
+  };
+  const problem = rulesProblem(rules);
+  if (problem) fail(problem);
+  const s = saveSettings(db, agency);
+  s.rules = rules;
   return s;
 }
 

@@ -20,7 +20,10 @@ import { specText } from "@/lib/specs";
 import { goHref } from "@/lib/coops";
 import type { DiveFilter, DiveItem, DiveQuestion, DiveState } from "@/lib/dive";
 import { offRamp, routeFor, ROUTE_LABEL, toSearch, type FrontDoorUrl, type OffRampPath, type Route } from "@/lib/front-door";
-import type { Request } from "@/lib/types";
+import type { FundingAnswer, Request } from "@/lib/types";
+import { rulesFor, type RuleSet } from "@/lib/buying-rules";
+import { decide, itemFacts, itemOthers, leadItem, type Verdict } from "@/lib/verdict";
+import { VerdictCard } from "./VerdictCard";
 
 const label = "font-mono text-[11px] uppercase tracking-[0.14em]";
 const linkBtn = "inline-flex min-h-[44px] items-center text-ui-xs font-bold text-primary hover:text-primary-dark disabled:opacity-60";
@@ -33,8 +36,9 @@ const chip = (f: DiveFilter) =>
 const QUANTITIES = [1, 10, 25, 50, 100];
 
 interface Context {
-  limit: number;
-  limit_is_theirs: boolean;
+  /** A contract the agency is already on that covers the item by quote, when nothing on the shortlist can be bought today. */
+  open: { supplier: string; program: string; contract_number: string } | null;
+  rules: RuleSet;
   rule: { state: string; quotes: string; formal_bid: string; source: string; researched: string } | null;
 }
 interface DiveResponse {
@@ -53,6 +57,8 @@ interface Turn {
 const ROUTE_TONE: Record<Route, string> = {
   pcard: "border-success-dark text-success-darker",
   po: "border-warning-dark bg-warning-lighter text-warning-darker",
+  quotes: "border-warning-dark bg-warning-lighter text-warning-darker",
+  bid: "border-primary-darker bg-primary-lighter text-primary-darker",
   quote: "border-primary-darker text-primary-darker",
 };
 function RoutePill({ route }: { route: Route }) {
@@ -88,6 +94,7 @@ export function FrontDoor({ initial, onNewSearch }: { initial: FrontDoorUrl; onN
   const [turns, setTurns] = useState<Turn[]>([]);
   const [qty, setQty] = useState<number | null>(initial.quantity ?? null);
   const [qtyStated, setQtyStated] = useState(Boolean(initial.quantity));
+  const [funding, setFunding] = useState<FundingAnswer | null>(initial.funding ?? null);
   const [qtyDraft, setQtyDraft] = useState("");
   const [skipped, setSkipped] = useState<string[]>([]);
   const [picking, setPicking] = useState(false);
@@ -107,10 +114,10 @@ export function FrontDoor({ initial, onNewSearch }: { initial: FrontDoorUrl; onN
   // The address keeps the shortlist, so refresh, back and a shared link come back to it. Replaced, not pushed:
   // the back button leaves the guided search rather than undoing one answer at a time.
   const remember = useCallback(
-    (s: DiveState, n: number | null) => {
-      window.history.replaceState(window.history.state, "", `/${toSearch({ need, query: s.query, filters: s.filters, quantity: n ?? undefined })}`);
+    (s: DiveState, n: number | null, f: FundingAnswer | null = funding) => {
+      window.history.replaceState(window.history.state, "", `/${toSearch({ need, query: s.query, filters: s.filters, quantity: n ?? undefined, funding: f ?? undefined })}`);
     },
-    [need],
+    [need, funding],
   );
 
   const summary = (s: DiveState) =>
@@ -125,7 +132,7 @@ export function FrontDoor({ initial, onNewSearch }: { initial: FrontDoorUrl; onN
     try {
       // The quantity chosen here goes into the request's own words when the buyer didn't type one.
       const words = qty && qty > 1 && !qtyStated ? `${qty} ${need}` : need;
-      const { request, needsPreference } = await act<{ request: Request; needsPreference: boolean }>("createRequest", { text: words });
+      const { request, needsPreference } = await act<{ request: Request; needsPreference: boolean }>("createRequest", { text: words, funding });
       if (opts.listingId) {
         // Agora's own listings can be confirmed, so the results page opens on the buying plan. If the results don't
         // offer this listing for the request, the page opens on the confirm step instead.
@@ -209,26 +216,43 @@ export function FrontDoor({ initial, onNewSearch }: { initial: FrontDoorUrl; onN
     if (state) remember(state, n);
   };
 
+  const answerFunding = (f: FundingAnswer) => {
+    setFunding(f);
+    if (state) remember(state, qty, f);
+  };
+
   // The current question: how many, then the product dive's own questions. The agency is a chip above the list, not a question.
   type Ask = { kind: "quantity" } | { kind: "dive"; q: DiveQuestion };
   const diveQ = state?.questions.find((q) => !skipped.includes(q.id));
   const ask: Ask | null = !state || picked ? null : qty == null ? { kind: "quantity" } : diveQ ? { kind: "dive", q: diveQ } : null;
 
   const n = qty ?? 1;
-  const limit = ctx?.limit ?? db?.agency.quick_buy_threshold ?? 10_000;
-  const ramp = state ? offRamp(state, n, limit) : null;
+  const rules = ctx?.rules ?? rulesFor(db ?? { agency_settings: [] }, buyer);
+  const limit = rules.quick_buy_limit;
+  const ramp = state ? offRamp(state, n, rules) : null;
   const topFit = Math.max(0, ...(state?.items ?? []).map((i) => i.fit));
   const rampLoud = Boolean(ramp?.loud);
-  // The answer first: the lowest-priced close fit the agency can use, else the best fit, as long as it has a price
-  // and the model didn't judge it wrong for the request.
-  // Among close fits with a price: one the model judged a full fit, then one the agency can use (with no agency,
-  // one not limited to a single state's buyers), then the lowest price.
-  const verdictRank = (i: DiveItem) => (i.fit_verdict === "fits" ? 0 : i.fit_verdict ? 2 : 1);
-  const openRank = (i: DiveItem) => (buyer ? (i.usable ? 0 : 1) : i.state ? 1 : 0);
-  const rec =
-    [...(state?.items ?? [])]
-      .filter((i) => i.price != null && i.fit_verdict !== "no" && i.fit >= topFit - 10)
-      .sort((x, y) => verdictRank(x) - verdictRank(y) || openRank(x) - openRank(y) || x.price! - y.price!)[0] ?? null;
+  // The answer first, chosen as the results page chooses it (leadItem in lib/verdict.ts).
+  const rec = leadItem(state?.items ?? [], Boolean(buyer));
+
+  // The verdict on the leading route: the product picked, the one recommended, or a contract open to the agency that sells
+  // a match by quote. The same rules answer on the results page and in the packet.
+  const open = ctx?.open ?? state?.by_quote.find((c) => c.usable) ?? null;
+  const verdictFor = (item: DiveItem | null): Verdict | null => {
+    if (!state) return null;
+    return decide(itemFacts(item, { rules, buyer, query: state.query, quantity: n, funding, state: ctx?.rule ?? null, open: item && item === picked ? null : open }));
+  };
+  const verdict = verdictFor(picked ?? rec);
+  const verdictCard = verdict && (
+    <VerdictCard
+      verdict={verdict}
+      provisional={qty == null ? "This is the answer for one. It follows the quantity." : null}
+      others={picked || !state ? [] : itemOthers(state.items, rec, n)}
+      funding={funding}
+      onFunding={answerFunding}
+      busy={busy || leaving}
+    />
+  );
 
   const question = (where: "panel" | "sheet") => {
     if (!ask || busy) return null;
@@ -390,7 +414,8 @@ export function FrontDoor({ initial, onNewSearch }: { initial: FrontDoorUrl; onN
           {!state && working && <div className="border border-dashed border-base-light bg-white px-5 py-8 text-sm text-base-darker">Reading the request and checking the catalog.</div>}
 
           {/* The agency picker needs the wide column: it lists the agencies as cards. */}
-          {state && picked && <RouteStage item={picked} quantity={n} limit={limit} limitIsTheirs={Boolean(ctx?.limit_is_theirs)} busy={working} onBack={() => setPicked(null)} onPlan={openRequest} />}
+          {state && picked && verdictCard}
+          {state && picked && <RouteStage item={picked} quantity={n} rules={rules} busy={working} onBack={() => setPicked(null)} onPlan={openRequest} />}
 
           {state && !picked && (
             <>
@@ -441,12 +466,13 @@ export function FrontDoor({ initial, onNewSearch }: { initial: FrontDoorUrl; onN
                 </div>
               )}
 
+              {verdictCard}
               {rec && (
                 <Recommended
                   item={rec}
                   quantity={n}
                   quantityKnown={qty != null}
-                  limit={limit}
+                  rules={rules}
                   buyer={buyer ? `${buyer.name}` : null}
                   busy={working}
                   onChoose={() => setPicked(rec)}
@@ -466,7 +492,7 @@ export function FrontDoor({ initial, onNewSearch }: { initial: FrontDoorUrl; onN
 
               {state.items.filter((i) => i !== rec).map((i) => {
                 const total = i.price != null ? i.price * n : null;
-                const route = routeFor(total, limit);
+                const { route } = routeFor(total, rules, { onContract: Boolean(i.contract_id) });
                 return (
                   <article key={i.id} className={`grid grid-cols-[minmax(0,1fr)_auto] gap-x-4 gap-y-2 border border-base-lighter px-4 py-3.5 ${i.fit_verdict === "no" ? "bg-base-lightest" : "bg-white"}`}>
                     <div className="flex min-w-0 flex-col gap-1.5">
@@ -499,7 +525,7 @@ export function FrontDoor({ initial, onNewSearch }: { initial: FrontDoorUrl; onN
                           <>
                             {n > 1 && `${n.toLocaleString()} × ${usd(i.price!)} = `}
                             <strong className="tabular-nums text-ink">{usd(total)}</strong>
-                            {route === "pcard" ? `, under the ${usd(limit)} quick-buy limit` : `, ${total === limit ? "at" : `${usd(total - limit)} over`} the ${usd(limit)} quick-buy limit`}
+                            {total < limit ? `, under the ${usd(limit)} quick-buy limit` : `, ${total === limit ? "at" : `${usd(total - limit)} over`} the ${usd(limit)} quick-buy limit`}
                           </>
                         ) : (
                           "The total comes from the supplier's quote."
@@ -558,7 +584,7 @@ function Recommended({
   item,
   quantity,
   quantityKnown,
-  limit,
+  rules,
   buyer,
   busy,
   onChoose,
@@ -567,7 +593,7 @@ function Recommended({
   item: DiveItem;
   quantity: number;
   quantityKnown: boolean;
-  limit: number;
+  rules: RuleSet;
   buyer: string | null;
   busy: boolean;
   onChoose: () => void;
@@ -575,11 +601,7 @@ function Recommended({
 }) {
   const price = item.price!;
   const total = price * quantity;
-  const route = routeFor(total, limit);
-  const how =
-    route === "pcard"
-      ? `Under the ${usd(limit)} quick-buy limit, so a P-card covers it.`
-      : `Over the ${usd(limit)} quick-buy limit, so it needs a purchase order.`;
+  const { route } = routeFor(total, rules, { onContract: Boolean(item.contract_id) });
   return (
     <article aria-label="Recommended" className="border-2 border-[#162E51] bg-white">
       <div className="flex flex-wrap items-center justify-between gap-2 bg-[#162E51] px-4 py-2">
@@ -605,7 +627,7 @@ function Recommended({
               <span className="tabular-nums">
                 {quantity.toLocaleString()} × {usd(price)} = {usd(total)}
               </span>
-              . {how}
+              .
             </>
           ) : (
             `${usd(price)} ${item.unit ? `per ${item.unit}` : "each"}. Say how many to see how it's bought.`
@@ -735,7 +757,7 @@ function OffRampPanel({
         </div>
       </div>
       <p className="border-t border-base-lighter px-4 py-2.5 text-ui-3xs text-base-dark">
-        {ctx?.limit_is_theirs ? "The quick-buy limit is this agency's own." : "The quick-buy limit shown is a typical one; the agency's own may differ."}{" "}
+        {!ctx || ctx.rules.basis === "typical" ? "The limits shown are typical ones; the agency's own may differ." : ctx.rules.basis === "demo" ? "The limits are a demo set for a fictional agency." : "The limits are this agency's own."}{" "}
         {ctx?.rule ? `State rules are research findings from ${ctx.rule.researched}, not legal advice.` : "Select an agency to see its state's rules on quotes and formal bids."}
       </p>
     </section>
@@ -746,16 +768,14 @@ function OffRampPanel({
 function RouteStage({
   item,
   quantity,
-  limit,
-  limitIsTheirs,
+  rules,
   busy,
   onBack,
   onPlan,
 }: {
   item: DiveItem;
   quantity: number;
-  limit: number;
-  limitIsTheirs: boolean;
+  rules: RuleSet;
   busy: boolean;
   onBack: () => void;
   onPlan: (o?: { hash?: string; listingId?: string | null; offeringId?: string | null }) => void;
@@ -775,7 +795,7 @@ function RouteStage({
     }
   };
   const total = item.price != null ? item.price * quantity : null;
-  const route = routeFor(total, limit);
+  const { route } = routeFor(total, rules, { onContract: Boolean(item.contract_id) });
   // A co-op or state contract product with a contract price this agency can use goes in the cart like any other.
   const cartable = item.price != null && (Boolean(item.listing_id) || Boolean(item.offering_id && (item.usable || item.state)));
   const cartButton =
@@ -788,15 +808,12 @@ function RouteStage({
         Add {quantity.toLocaleString()} to the cart
       </button>
     );
-  const limitWords = `${limitIsTheirs ? "the agency's" : "a typical"} ${usd(limit)} quick-buy limit`;
   const why =
     total == null
       ? item.list != null
         ? `Only a list price is on file (${usd(item.list)}, before the contract discount), so the total comes from a quote under the contract.`
         : "No price is on file, so the total comes from a quote under the contract."
-      : route === "pcard"
-        ? `${usd(total)} is under ${limitWords}, so a P-card covers it.`
-        : `${usd(total)} is ${total === limit ? "at" : `${usd(total - limit)} over`} ${limitWords}, so it needs a purchase order and approval.`;
+      : null;
   return (
     <section id="route-stage" aria-label="Route" className="scroll-mt-24 border border-primary-darker bg-white">
       <div className="border-b border-base-lighter px-5 pb-3 pt-4">
@@ -831,7 +848,7 @@ function RouteStage({
           <dd className={`mt-1 text-ui-3xs ${item.usable ? "text-success-darker" : "text-base-dark"}`}>{item.access}</dd>
         </div>
       </dl>
-      <p className="px-5 pt-4 text-sm text-ink">{why}</p>
+      {why && <p className="px-5 pt-4 text-sm text-ink">{why}</p>}
       <div className="flex flex-wrap items-center gap-3 px-5 pb-5 pt-4">
         {item.listing_id ? (
           <>

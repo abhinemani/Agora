@@ -224,6 +224,27 @@ async function pagesOf(doc: Doc): Promise<Page[]> {
   return pages;
 }
 
+/** Pages of a contract's documents that are already on file: text held in the repository, or stored on the server.
+ * Nothing is fetched and nothing is sent to a model. With a database, `about` finds the pages that bear on it. */
+export async function pagesOnFile(db: Db, contractId: string, about: string[]): Promise<{ label: string; url: string | null; page: number; text: string }[]> {
+  const entry = entryFor(db, contractId);
+  const out: { label: string; url: string | null; page: number; text: string }[] = [];
+  const seen = new Set<string>();
+  const add = (label: string, url: string | null, p: Page) => {
+    const k = `${url ?? label}|${p.num}|${p.text.length}`;
+    if (!seen.has(k)) (seen.add(k), out.push({ label, url, page: p.num, text: p.text }));
+  };
+  for (const d of entry?.docs ?? []) for (const p of (d.url ? textFor(d.url)?.pages : null) ?? cache.get(d.id) ?? []) add(d.label, d.url ?? null, p);
+  if (hasDatabase()) {
+    const id = db.contracts.find((c) => c.id === contractId)?.catalog_id ?? contractId;
+    for (const pages of await Promise.all(about.map((q) => contractPages(id, q, 6)))) for (const p of pages) add(p.label, p.url, { num: p.num, text: p.text });
+  }
+  return out;
+}
+
+/** A contract's brief, only if it has already been written. */
+export const writtenBrief = (contractId: string): ContractBrief | null => briefs.get(`${contractId}|ai`) ?? null;
+
 const STOP = new Set("the and for are does did this that with from have has any can will what when where which who how its not but you your our their there about into under contract agreement".split(" "));
 const stem = (w: string) => w.replace(/(ations?|ing|ed|es|s)$/, "");
 const words = (text: string) => (text.toLowerCase().match(/[a-z][a-z0-9]{2,}/g) ?? []).filter((w) => !STOP.has(w)).map(stem);
@@ -381,7 +402,7 @@ const BriefSchema = z.object({
 
 /** Officials' and sales reps' contact details stay out of what Agora shows: a line with an email address or phone number is dropped whole, since it usually carries a name too. */
 const CONTACT = /[\w.+-]+@[\w-]+(\.[\w-]+)+|(\+?1[\s.-]?)?\(?\b\d{3}\)?[\s.-]\d{3}[\s.-]\d{4}\b/;
-const mask = (t: string) =>
+export const mask = (t: string) =>
   t
     .split("\n")
     .map((line) => (CONTACT.test(line) ? "[contact details removed]" : line))

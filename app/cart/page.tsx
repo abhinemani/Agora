@@ -1,5 +1,6 @@
 "use client";
 
+import { rulesFor } from "@/lib/buying-rules";
 import { useState } from "react";
 import { useStore } from "@/components/store";
 import { CartSummary, SupplierGroup } from "@/components/CartParts";
@@ -30,7 +31,7 @@ export default function CartPage() {
     <div className="space-y-6">
       <PageTitle title={user ? `${agency}'s carts` : "Your cart"}>
         Collect everything for a purchase in one cart. Agora splits it by supplier and pays each share the right way: P-card under the{" "}
-        {money(db.agency.quick_buy_threshold, false)} quick-buy limit, a PO at or over it.
+        {money(rulesFor(db, db.session.buyer).quick_buy_limit, false)} quick-buy limit, a PO at or over it.
       </PageTitle>
 
       <div className="flex flex-wrap border-b border-base-lighter" role="tablist">
@@ -130,7 +131,7 @@ function DraftCart({ cart }: { cart: Cart }) {
           </div>
           <p className="mt-3 text-xs text-slate">
             {approval
-              ? `${groups.filter((g) => g.payment === "po").map((g) => g.supplier.name).join(" and ")} ${groups.filter((g) => g.payment === "po").length === 1 ? "comes" : "come"} to ${money(db.agency.quick_buy_threshold, false)} or more, so this cart goes to ${PURCHASER} in Purchasing before anything is ordered.`
+              ? `${groups.filter((g) => g.payment === "po").map((g) => g.supplier.name).join(" and ")} ${groups.filter((g) => g.payment === "po").length === 1 ? "comes" : "come"} to ${money(rulesFor(db, db.session.buyer).quick_buy_limit, false)} or more, so this cart goes to ${PURCHASER} in Purchasing before anything is ordered.`
               : "Every supplier's share is under the quick-buy limit, so this orders right away on the P-card."}
           </p>
           <ErrorNote message={blocked?.blocked ?? error} />

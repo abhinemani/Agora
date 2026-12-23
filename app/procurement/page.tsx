@@ -6,6 +6,7 @@ import { Upload } from "@/components/icons";
 import { useEffect } from "react";
 import { useStore } from "@/components/store";
 import { goHref } from "@/lib/coops";
+import { FundingInbox } from "@/components/FundingInbox";
 import { CartSummary } from "@/components/CartParts";
 import { Badge, Button, Card, IconCircle, LinkButton, Loading, PageTitle, RevenueTags, SourcePill, money } from "@/components/ui";
 
@@ -66,6 +67,8 @@ export default function ProcurementHome() {
           </div>
         </section>
       )}
+
+      <FundingInbox />
 
       {db.referrals.length > 0 && (
         <section>

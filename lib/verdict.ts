@@ -136,8 +136,8 @@ export function decide(f: VerdictFacts): Verdict {
   // Federal or grant money, and money nobody has traced yet.
   if (f.funding === "yes") {
     const micro = rules.federal_micro_purchase;
-    if (kind === "staff" && band.band === "quick_buy" && micro != null && total! < micro) {
-      notes.push(`Federal or grant money pays for this. ${cost} is under the ${usd(micro)} federal micro-purchase threshold ${rulesOwner(rules)} applies, so it can go ahead. Keep the grant's own terms with the packet.`);
+    if (kind === "staff" && micro != null && total != null && total < micro) {
+      notes.push(`Federal or grant money pays for this. ${cost} is under the ${usd(micro)} federal micro-purchase threshold, so it can go ahead. Keep the grant's own terms with the packet.`);
     } else if (kind === "staff" || (kind === "quotes" && f.cover === "open") || kind === "act_first") {
       const joined = f.cover === "join";
       kind = "act_first";
@@ -148,7 +148,7 @@ export function decide(f: VerdictFacts): Verdict {
     } else {
       notes.push("Federal or grant money pays for this, so the quotes or the bid have to meet the federal procurement standard as well as the agency's.");
     }
-    if (micro == null) notes.push("The federal micro-purchase threshold isn't set for this agency. Purchasing confirms the figure that applies.");
+    if (micro != null && rules.federal_assumed && total != null && (kind === "staff" || total >= micro)) notes.push(`The ${usd(micro)} federal micro-purchase threshold is Agora's working figure and is still to be confirmed. The agency can enter its own in setup.`);
   } else if (f.funding === "not_sure" && kind !== "purchasing") {
     if (kind !== "act_first") {
       reason = `Nobody has confirmed whether federal or grant money pays for this. ${reason}`;

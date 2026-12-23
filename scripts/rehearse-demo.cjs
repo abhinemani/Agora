@@ -268,7 +268,13 @@ require('fs').mkdirSync(OUT, { recursive: true });
     finally { await call({ action: 'setBuyingRules', rules: null }); }
     return `${note}; ${rules} Raised from ${was} to 20000: staff can buy`;
   });
-  await step(21, 'EB-4: the tables on grant money, purchasing first', () => easy('40 folding tables for the rec center', /Purchasing needs to act first[\s\S]*Federal or grant money[\s\S]*Coming:/, { funding: 'Yes', packet: [/Paid from grant or federal money: Yes/] }));
+  await step(21, 'EB-4: the tables on grant money: a warning under the federal threshold, purchasing first over it', async () => {
+    const note = await easy('40 folding tables for the rec center', /Staff can buy this[\s\S]*Federal or grant money[\s\S]*\$15,000 federal micro-purchase threshold[\s\S]*still to be confirmed/, { funding: 'Yes', packet: [/Paid from grant or federal money: Yes/, /still to be confirmed/] });
+    const { request } = (await call({ action: 'createRequest', text: '60 folding tables for the rec center', funding: 'yes' })).result;
+    await p.goto(B + '/request/' + request.id); const card = p.locator('[data-verdict]').first(); await card.waitFor({ timeout: 60000 }); const said = await card.innerText();
+    if (!/Purchasing needs to act first[\s\S]*Federal or grant money[\s\S]*Coming:/.test(said)) throw new Error('60 tables: ' + said.slice(0, 200));
+    return `${note}; 60 tables: purchasing first`;
+  });
   await step(22, 'EB-5: nothing covers it, to purchasing with a draft, and a link anyone can read', async () => {
     const note = await easy('a submersible drone for dam inspections', /Goes to purchasing[\s\S]*Coming: contracts for the same thing/, { packet: [/SOLICITATION/i] });
     await p.locator('button:has-text("Share by link")').click(); const a = p.locator('a[data-share]'); await a.waitFor({ timeout: 30000 });
@@ -287,4 +293,6 @@ require('fs').mkdirSync(OUT, { recursive: true });
 
   console.log('page errors:', [...new Set(errors)].slice(0, 8));
   await b.close();
+  // CI reads the exit code: a failed step or a page error fails the run.
+  if (errors.length || results.some((r) => r.startsWith('FAIL'))) process.exit(1);
 })();

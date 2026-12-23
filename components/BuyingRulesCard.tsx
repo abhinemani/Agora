@@ -3,7 +3,7 @@
 import { useState } from "react";
 import { useStore } from "./store";
 import { Button, Card, Checkbox, ErrorNote } from "./ui";
-import { rulesFor } from "@/lib/buying-rules";
+import { FEDERAL_MICRO_PURCHASE, rulesFor } from "@/lib/buying-rules";
 import type { BuyingRules } from "@/lib/types";
 
 const BASIS = {
@@ -29,7 +29,7 @@ export function BuyingRulesCard() {
     quote_threshold: String(current.quote_threshold),
     quotes_required: String(current.quotes_required),
     bid_threshold: String(current.bid_threshold),
-    federal_micro_purchase: current.federal_micro_purchase === null ? "" : String(current.federal_micro_purchase),
+    federal_micro_purchase: current.federal_assumed || current.federal_micro_purchase === null ? "" : String(current.federal_micro_purchase),
     a_quick: current.approvers.quick_buy,
     a_quotes: current.approvers.quotes,
     a_formal: current.approvers.formal,
@@ -94,7 +94,7 @@ export function BuyingRulesCard() {
           {field("a_quick", "Who approves a quick buy", undefined, false)}
           {field("a_quotes", "Who approves above it", undefined, false)}
           {field("a_formal", "Who approves a formal bid", undefined, false)}
-          {field("federal_micro_purchase", "Federal micro-purchase threshold", "For grant or federal money. Left blank, purchasing confirms the figure each time.")}
+          {field("federal_micro_purchase", "Federal micro-purchase threshold", `For grant or federal money. Left blank, Agora uses $${FEDERAL_MICRO_PURCHASE.toLocaleString("en-US")}, a figure still to be confirmed.`)}
         </div>
         <div className="mt-4">
           <Checkbox checked={signoff ?? current.coop_signoff} onChange={(on) => (setSaved(false), setSignoff(on))} label="Purchasing signs off before anyone buys on a co-op contract" />

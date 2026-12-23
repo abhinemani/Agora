@@ -14,11 +14,14 @@ export interface RuleSet extends BuyingRules {
   basis: RulesBasis;
   /** The agency they belong to, or null for a visitor with no agency. */
   agency: string | null;
+  /** True when the federal micro-purchase threshold is Agora's assumed figure, not one the agency entered. */
+  federal_assumed: boolean;
 }
 
-/** The federal micro-purchase threshold. Not set: the figure has to be confirmed before Agora states one, so a purchase
- * with federal money goes to purchasing to confirm it. An agency can enter its own in setup. */
-export const FEDERAL_MICRO_PURCHASE: number | null = null;
+/** The federal micro-purchase threshold Agora assumes where an agency hasn't entered its own. TO CONFIRM: a county cited
+ * this figure and the product owner chose to use it (December 2026), but it hasn't been checked against the regulation
+ * (2 CFR 200.320 and the FAR), so wherever it decides something the page says it is still to be confirmed. */
+export const FEDERAL_MICRO_PURCHASE = 15_000;
 
 const TYPICAL: BuyingRules = {
   quick_buy_limit: 10_000,
@@ -27,7 +30,7 @@ const TYPICAL: BuyingRules = {
   bid_threshold: 50_000,
   approvers: { quick_buy: "Any staff member with a P-card", quotes: "Department head", formal: "Purchasing" },
   coop_signoff: false,
-  federal_micro_purchase: FEDERAL_MICRO_PURCHASE,
+  federal_micro_purchase: FEDERAL_MICRO_PURCHASE as number | null,
 };
 
 /** Made-up rules for the made-up agencies. */
@@ -40,9 +43,9 @@ export const DEMO_RULES: Record<string, BuyingRules> = {
 export function rulesFor(db: Pick<Db, "agency_settings">, buyer: Pick<Buyer, "name"> | null | undefined): RuleSet {
   const name = buyer?.name ?? null;
   const own = name ? db.agency_settings.find((s: AgencySettings) => s.agency === name)?.rules : undefined;
-  if (own) return { ...own, basis: "agency", agency: name };
-  if (name && DEMO_RULES[name]) return { ...DEMO_RULES[name], basis: "demo", agency: name };
-  return { ...TYPICAL, basis: "typical", agency: name };
+  if (own) return { ...own, federal_micro_purchase: own.federal_micro_purchase ?? FEDERAL_MICRO_PURCHASE, federal_assumed: own.federal_micro_purchase == null, basis: "agency", agency: name };
+  if (name && DEMO_RULES[name]) return { ...DEMO_RULES[name], federal_assumed: true, basis: "demo", agency: name };
+  return { ...TYPICAL, federal_assumed: true, basis: "typical", agency: name };
 }
 
 const money = (n: number) => `$${n.toLocaleString("en-US", { maximumFractionDigits: 2 })}`;

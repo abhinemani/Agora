@@ -1303,12 +1303,13 @@ export const CASES: Case[] = [
         "EB-2": await of("a box of pencils for the front desk"),
         "EB-3": await of("400 desk fans for the cooling centers"),
         "EB-4": await of("40 folding tables for the rec center", "yes"),
+        "EB-4, over the federal threshold": await of("60 folding tables for the rec center", "yes"),
         "EB-5": await of("a submersible drone for dam inspections"),
         "EB-6": await of("LED retrofit for the ice rink"),
       };
     },
     expect: [
-      is<Record<string, { kind: string; drafts: string }>>("staff, staff, quotes, act first, purchasing, act first, with their drafts", (v) => JSON.stringify(Object.values(v).map((x) => `${x.kind}:${x.drafts}`)) === JSON.stringify(["staff:requisition,memo", "staff:requisition,memo", "quotes:quote_request,memo", "act_first:requisition,memo", "purchasing:solicitation_brief,memo", "act_first:join_note,memo"])),
+      is<Record<string, { kind: string; drafts: string }>>("staff, staff, quotes, staff (act first over the federal threshold), purchasing, act first, with their drafts", (v) => JSON.stringify(Object.values(v).map((x) => `${x.kind}:${x.drafts}`)) === JSON.stringify(["staff:requisition,memo", "staff:requisition,memo", "quotes:quote_request,memo", "staff:requisition,memo", "act_first:requisition,memo", "purchasing:solicitation_brief,memo", "act_first:join_note,memo"])),
       is<Record<string, { empty: string[] }>>("no empty section", (v) => Object.values(v).every((x) => x.empty.length === 0)),
     ],
   },
@@ -1369,11 +1370,11 @@ export const CASES: Case[] = [
     run: async () => {
       const rules = rulesFor(getDb(), { name: "City of Riverbend" });
       const facts = (x: Partial<VerdictFacts>): VerdictFacts => ({ rules, buyer: getDb().session.buyer, item: "tables", total: 4_000, cover: "off_contract", contract: null, supplier: "A supplier", coop: null, funding: "yes", state: null, ...x });
-      const set = { ...rules, federal_micro_purchase: 2_000 };
-      const high = { ...rules, federal_micro_purchase: 9_000 };
-      return [decide(facts({})), decide(facts({ rules: set })), decide(facts({ rules: high })), decide(facts({ total: 12_000, cover: "open", contract: "A contract" })), decide(facts({ total: null, cover: "open", contract: "A contract" })), decide(facts({ funding: "not_sure" })), decide(facts({ funding: "no" }))].map((v) => v.kind);
+      const set = { ...rules, federal_micro_purchase: 2_000, federal_assumed: false };
+      const high = { ...rules, federal_micro_purchase: 9_000, federal_assumed: false };
+      return [decide(facts({})), decide(facts({ rules: set })), decide(facts({ rules: high })), decide(facts({ total: 12_000, cover: "open", contract: "A contract" })), decide(facts({ total: 16_000, cover: "open", contract: "A contract" })), decide(facts({ total: null, cover: "open", contract: "A contract" })), decide(facts({ funding: "not_sure" })), decide(facts({ funding: "no" }))].map((v) => `${v.kind}${v.notes.some((n) => n.includes("still to be confirmed")) ? "?" : ""}`);
     },
-    expect: [is<string[]>("only the purchase under a threshold the agency set, or with no federal money, goes ahead", (v) => v.join() === "act_first,act_first,staff,act_first,act_first,act_first,staff")],
+    expect: [is<string[]>("only a purchase under the federal threshold goes ahead, and the assumed $15,000 is marked as unconfirmed wherever it is used", (v) => v.join() === "staff?,act_first,staff,staff?,act_first?,act_first,act_first,staff")],
   },
   {
     id: "rules.guard.state-warning",

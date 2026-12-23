@@ -3,6 +3,7 @@
 // PO orders: pending approval → approved → shipped → delivered → invoiced → reconciled
 // (three-way match of PO, receipt and invoice, then paid and closed).
 
+import { offContractLimit, rulesFor } from "./buying-rules";
 import { linksOut } from "./coops";
 import type { Cart, CartLine, CatalogLine, Db, Listing, Order, OrderStatus, Supplier } from "./types";
 import { checkEligibility } from "./vehicles";
@@ -114,7 +115,8 @@ export interface CartGroup {
 /** A cart split by supplier. Each supplier's share is paid one way: P-card under the
  * quick-buy limit, a PO at or over it. */
 export function cartGroups(db: Db, cart: Pick<Cart, "lines">): CartGroup[] {
-  const limit = db.agency.quick_buy_threshold;
+  const rules = rulesFor(db, db.session.buyer);
+  const limit = rules.quick_buy_limit;
   const bySupplier = new Map<string, CartGroup>();
   for (const line of cart.lines) {
     if (line.catalog) {
@@ -149,8 +151,8 @@ export function cartGroups(db: Db, cart: Pick<Cart, "lines">): CartGroup[] {
   }
   for (const g of bySupplier.values()) {
     g.payment = g.total >= limit ? "po" : "pcard";
-    if (!g.blocked && g.lines.some((l) => l.listing.source === "no_approval") && g.payment === "po")
-      g.blocked = "Off-contract purchases from one supplier must stay under the quick-buy limit";
+    if (!g.blocked && g.lines.some((l) => l.listing.source === "no_approval") && g.total >= offContractLimit(rules))
+      g.blocked = `Off-contract purchases from one supplier need quotes from $${offContractLimit(rules).toLocaleString("en-US")}`;
   }
   return [...bySupplier.values()];
 }

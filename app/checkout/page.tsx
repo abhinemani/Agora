@@ -1,5 +1,6 @@
 "use client";
 
+import { offContractLimit, rulesFor } from "@/lib/buying-rules";
 import Link from "next/link";
 import { useRouter, useSearchParams } from "next/navigation";
 import { Suspense, useState } from "react";
@@ -51,9 +52,10 @@ function Checkout() {
   const tier = [...tiers].sort((a, b) => b.min_qty - a.min_qty).find((t) => qty >= t.min_qty);
   const unit = tier?.unit_price ?? listing.unit_price;
   const total = Math.round(unit * qty * 100) / 100;
-  const limit = db.agency.quick_buy_threshold;
+  const rules = rulesFor(db, db.session.buyer);
+  const limit = rules.quick_buy_limit;
   const po = total >= limit;
-  const blocked = listing.source === "no_approval" && po;
+  const blocked = listing.source === "no_approval" && total >= offContractLimit(rules);
 
   const place = async () => {
     setBusy(true);
@@ -160,7 +162,7 @@ function Checkout() {
         </Card>
       </div>
 
-      <ErrorNote message={blocked ? "This off-contract option only works under the quick-buy limit. Lower the quantity or choose a contract option." : error} />
+      <ErrorNote message={blocked ? `Off-contract purchases of ${money(offContractLimit(rules), false)} or more need quotes first. Choose a contract option, or get the quotes.` : error} />
       <div className="flex flex-wrap items-center justify-end gap-4">
         <span className="flex items-center gap-2 text-xs text-slate">
           <RevenueTags

@@ -5,6 +5,7 @@ import type { LocalSupplierHit } from "./service-listing";
 import * as z from "zod/v4";
 import { kept, structured } from "./llm";
 import { CATEGORIES } from "./types";
+import { countWord, offContractLimit, rulesFor } from "./buying-rules";
 import type { Buyer, Category, Contract, Db, Listing, ParsedRequest, PeerPurchase, Request, Solicitation, Source, Supplier } from "./types";
 import type { CatalogProductHit } from "./catalog";
 import { checkEligibility, defaultVariant, familyOf, SOURCEWELL_TYLER_NOTES } from "./vehicles";
@@ -76,8 +77,8 @@ export function namePhrase(name: string): string {
 /** How squarely a product is the thing asked for, 0 to 1. Each phrase is a way to say what the product is (its kind,
  * then other names buyers use); a phrase counts only when its head word, the last one, is in the request, so a
  * "swing hanger" is not a swing, and then by the share of its words the request names. The best phrase decides. */
-export function kindMatch(itemTokens: string[], phrases: string[][]): number {
-  const asked = new Set(itemTokens.flatMap((w) => [w, ...(SAME_AS[w] ?? [])]));
+export function kindMatch(itemTokens: string[], phrases: string[][], synonyms = true): number {
+  const asked = new Set(itemTokens.flatMap((w) => [w, ...(synonyms ? (SAME_AS[w] ?? []) : [])]));
   let best = 0;
   for (const p of phrases) {
     if (!p.length || !asked.has(p[p.length - 1])) continue;
@@ -209,6 +210,9 @@ const CATEGORY_HINTS: [RegExp, Category][] = [
   [/\b(consult|engineering|design services|audit|inspection)/i, "Professional services"],
 ];
 
+/** The category a request's own words suggest, or null. */
+export const hintCategory = (item: string): Category | null => CATEGORY_HINTS.find(([re]) => re.test(expand(item)))?.[1] ?? null;
+
 const WORD_NUMBERS: Record<string, number> = { a: 1, an: 1, one: 1, two: 2, three: 3, four: 4, five: 5, six: 6, ten: 10, twelve: 12, dozen: 12, twenty: 20 };
 
 /** The noun phrase before any purpose / delivery clause: "40 folding tables". */
@@ -235,7 +239,7 @@ export function offlineParse(text: string, db: Db): Omit<ParsedRequest, "est_tot
 
   const department = DEPARTMENT_HINTS.find(([re]) => re.test(text))?.[1] ?? db.agency.departments[0].name;
   const item = itemPhrase(text) || text;
-  const category = CATEGORY_HINTS.find(([re]) => re.test(expand(item)))?.[1] ?? null;
+  const category = hintCategory(item);
   return { item, quantity: Math.max(1, quantity), deadline, department, category };
 }
 
@@ -287,14 +291,20 @@ export interface RuleLine {
   payment: "pcard" | "po";
 }
 
+/** "$10K", "$7.5K", "$2,500": short enough for a table cell. */
+const shortMoney = (n: number) => (n >= 1000 && n % 500 === 0 ? `$${n / 1000}K` : `$${n.toLocaleString("en-US")}`);
+
 export function ruleFor(db: Db, listing: Listing, quantity: number): RuleLine {
   const total = listing.unit_price * quantity;
-  const limit = db.agency.quick_buy_threshold;
-  const k = `$${Math.round(limit / 1000)}K`;
+  const rules = rulesFor(db, db.session.buyer);
+  const limit = rules.quick_buy_limit;
+  const k = shortMoney(limit);
   if (listing.source === "no_approval") {
-    return total < limit
-      ? { text: "Small purchase, no contract required · P-card OK", payment: "pcard" }
-      : { text: `Over ${k}: needs a contract or a solicitation`, payment: "po" };
+    if (total < limit) return { text: "Small purchase, no contract required · P-card OK", payment: "pcard" };
+    if (total < offContractLimit(rules)) return { text: `Needs PO · over ${k}, no contract required`, payment: "po" };
+    return total < rules.bid_threshold
+      ? { text: `Needs ${countWord(rules.quotes_required)} quote${rules.quotes_required === 1 ? "" : "s"}: ${shortMoney(rules.quote_threshold)} to ${shortMoney(rules.bid_threshold)}, no contract`, payment: "po" }
+      : { text: `Over ${shortMoney(rules.bid_threshold)}: needs a contract or a solicitation`, payment: "po" };
   }
   const contract = db.contracts.find((c) => c.id === listing.contract_id);
   const via =
@@ -496,7 +506,7 @@ function ownContracts(db: Db, itemTokens: string[], buyer: Buyer | null) {
   const expired: Unavailable[] = [];
   for (const c of db.contracts.filter((c) => c.register_of === buyer.name)) {
     const fit = fitScore(itemTokens, c.title, c.scope ?? "", weights);
-    if (fit < 50) continue;
+    if (fit < 50 || !namesThing(itemTokens, `${c.title} ${c.scope ?? ""}`, fit)) continue;
     const vendor = db.suppliers.find((s) => s.id === c.supplier_id)?.name ?? "";
     if (isExpired(c)) {
       expired.push({ master_agreement: null, vehicle: buyer.name, contract_number: c.contract_number, owner: vendor, reason: checkEligibility(c, buyer).reason, products: 0, examples: [c.title] });
@@ -633,18 +643,32 @@ const expand = (item: string) => item.replace(/computer[- ]aided[- ]dispatch/gi,
 /** The words a request is matched on. Phrases written two ways are folded to one by tokens(). */
 export const requestTokens = (item: string) => tokens(item);
 
+/** Whether a loose match (under a fit of 80) at least carries the word for the thing itself, the request's last one: a
+ * police uniform contract is no answer to "police SUV". */
+function namesThing(itemTokens: string[], text: string, fit: number): boolean {
+  const thing = itemTokens[itemTokens.length - 1];
+  return fit >= 80 || !thing || kindMatch(tokens(text), [[thing]]) > 0;
+}
+
 export function buildResults(db: Db, request: Request): Results {
   const { parsed } = request;
   const itemTokens = tokens(parsed.item);
   const nameTokens = itemTokens;
   const favor = request.preference_answer === "yes";
-  const limit = db.agency.quick_buy_threshold;
+  const rules = rulesFor(db, db.session.buyer);
+  const limit = rules.quick_buy_limit;
 
   // Agora searches every listing; a city marketplace is a view onto the same catalog.
   // Off-contract listings appear only while the supplier's listing fee is current.
   const catalog = db.listings.filter((l) => listingVisible(db, l));
   const weights = idf(db.listings, listingText);
-  const { rows: found } = bestMatches(itemTokens, catalog, listingText, weights);
+  const { rows } = bestMatches(itemTokens, catalog, listingText, weights);
+  // A listing with less than half of the request in it has to carry at least the word for the thing itself, the last
+  // one: a desk is no answer to "desk lamps", nor dispatch software to "fire extinguishers". The verdict stands on these.
+  const found = rows.filter((l) => {
+    const fit = fitScore(itemTokens, l.title, l.keywords ?? "", weights);
+    return fit >= 50 || namesThing(itemTokens, listingText(l), fit);
+  });
   // When the request implies a category and some matches are in it, keep those:
   // "24 inch monitors" means hardware, not monitoring software.
   const inCategory = parsed.category ? found.filter((l) => l.category === parsed.category) : [];
@@ -724,7 +748,7 @@ export function buildResults(db: Db, request: Request): Results {
     };
   };
   const options: ResultOption[] = [
-    ...matched.filter((l) => l.source !== "no_approval" || l.unit_price * parsed.quantity < limit).map(optionFor),
+    ...matched.filter((l) => l.source !== "no_approval" || l.unit_price * parsed.quantity < rules.bid_threshold).map(optionFor),
     ...viaQuote.map(quoteOptionFor),
   ];
 
@@ -815,8 +839,8 @@ export function buildResults(db: Db, request: Request): Results {
     const est = parsed.est_total;
     explanation.push(
       est >= limit
-        ? `At about $${Math.round(est).toLocaleString()}, this is over ${db.session.buyer ? "your" : "a typical"} $${(limit / 1000).toFixed(0)}K quick-buy limit, so it needs a PO and an approval. Off-contract small-purchase options are hidden.`
-        : `At about $${Math.round(est).toLocaleString()}, this is under ${db.session.buyer ? "your" : "a typical"} $${(limit / 1000).toFixed(0)}K quick-buy limit, so a P-card works on any source.`,
+        ? `At about $${Math.round(est).toLocaleString()}, this is over ${db.session.buyer ? "your" : "a typical"} ${shortMoney(limit)} quick-buy limit, so it needs a PO and an approval.${est >= offContractLimit(rules) ? " Off-contract options need quotes first." : ""}`
+        : `At about $${Math.round(est).toLocaleString()}, this is under ${db.session.buyer ? "your" : "a typical"} ${shortMoney(limit)} quick-buy limit, so a P-card works on any source.`,
     );
     if (peer) explanation.push(`${peer.agency_name} bought something comparable recently, so it's shown as a peer pick.`);
   }

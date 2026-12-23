@@ -79,6 +79,16 @@ function Question({ q, children }: { q: string; children: React.ReactNode }) {
 
 const link = "font-bold text-primary";
 
+/** The six requests the rehearsal walks (scripts/rehearse-demo.cjs, steps 18 to 23), with the answer each ends in. */
+const SIX: [string, string, string][] = [
+  ["40 folding tables for the rec center", "Staff can buy this", "The city's own office supply contract covers them, so a purchase order goes to the department head and no quotes are needed."],
+  ["A box of pencils for the front desk", "Staff can buy this", "It is under the city's quick-buy limit, so a P-card is enough."],
+  ["400 desk fans for the cooling centers", "Needs quotes", "No contract covers them, and the total falls in the range where the city's rules ask for three. The request for quotes is drafted."],
+  ["The folding tables again, paid for with a grant", "Staff can buy this", "The total is under the $15,000 federal micro-purchase threshold, a figure still to be confirmed, and the answer says so. Ask for 60 and purchasing needs to act first: over the threshold, it confirms the contract carries the federal terms."],
+  ["A submersible drone for dam inspections", "Goes to purchasing", "Nothing on file covers it, so the packet starts the scope for a solicitation."],
+  ["LED retrofit for the ice rink", "Purchasing needs to act first", "A co-op contract fits, but the city isn't on that co-op. The note asking purchasing about it is drafted."],
+];
+
 export default function GuidePage() {
   const rules = allStateRules();
   const tiers = [5, 4, 3, 2, 1].map((t) => ({ t, count: rules.filter((r) => r.tier === t).length, label: rules.find((r) => r.tier === t)?.tier_label ?? "" }));
@@ -95,7 +105,7 @@ export default function GuidePage() {
       "Answer a few questions",
       <>
         For a product, Agora asks who is buying, how many, and then what separates the products it found: a price band, a maker, a spec such as “Which cab?”. Each answer narrows the
-        shortlist, and what the request already says is read into filters that can be removed: “{EXAMPLES.find((e) => /\bno\b/i.test(e)) ?? "crew cab pickups, no diesel"}” rules diesel
+        shortlist, and what the request already says is read into filters that can be removed: “crew cab pickups, no diesel” rules diesel
         out. Software, services and construction skip this and go straight to results. Naming the agency is optional, but without one Agora shows who each contract is open to and marks
         eligibility “Not checked”.
       </>,
@@ -109,9 +119,16 @@ export default function GuidePage() {
       </>,
     ],
     [
+      "Read the verdict",
+      <>
+        Every request ends in one of four answers: <b>Staff can buy this</b>, <b>Needs quotes</b>, <b>Purchasing needs to act first</b> or <b>Goes to purchasing</b>. The card says why, names
+        the rule that decided it and lists what happens next. It also asks whether grant or federal money pays for the purchase, because that can change the answer.
+      </>,
+    ],
+    [
       "Read the recommended route",
       <>
-        The results page opens with the request as fields, then one recommended route: the supplier, the contract it is bought under, the price, whether the agency may use it, how it is
+        Below the verdict is one recommended route: the supplier, the contract it is bought under, the price, whether the agency may use it, how it is
         paid for, and the lead time. A “Not known” line says what the data does not hold.
       </>,
     ],
@@ -138,8 +155,8 @@ export default function GuidePage() {
         <h1 className="font-heading text-heading-xl font-bold text-ink">Guide</h1>
         <div className="mt-3 max-w-[68ex] space-y-3 text-body-md text-base-darker">
           <p>
-            Agora answers one question for a local government: what is the easiest lawful way to buy this? It searches the agency&apos;s own contracts, its state&apos;s contracts and the
-            national co-ops together, and says which of them the agency may use.
+            Agora answers one question for a local government: what is the easiest lawful way to buy this? It checks the agency&apos;s own contracts, its state&apos;s contracts and the
+            national co-ops against the agency&apos;s buying rules, and ends every request in one of four answers.
           </p>
           <p>
             This page explains how to use it, what its words mean, where its contracts and prices come from, and what it does not know. Agora is a prototype, so the last part matters.
@@ -148,6 +165,7 @@ export default function GuidePage() {
         <nav className="mt-5 flex flex-wrap gap-x-4 gap-y-1 text-ui-xs" aria-label="On this page">
           {[
             ["#how", "How to use Agora"],
+            ["#six", "Six requests to try"],
             ["#terms", "What the terms mean"],
             ["#sources", "Where the data comes from"],
             ["#questions", "Questions"],
@@ -162,7 +180,7 @@ export default function GuidePage() {
       <Section
         id="how"
         title="How to use Agora"
-        intro={<p>A purchase takes six steps, and most of the work is in the first. The clearer the request, the fewer options there are to weigh.</p>}
+        intro={<p>A purchase takes {["", "", "", "", "", "five", "six", "seven", "eight", "nine"][steps.length]} steps, and most of the work is in the first. The clearer the request, the fewer options there are to weigh.</p>}
       >
         <ol className="border border-base-light bg-white">
           {steps.map(([title, body], i) => (
@@ -182,6 +200,28 @@ export default function GuidePage() {
           <Link href="/quote-check" className={link}>Check a quote</Link> compares a vendor&apos;s quote line by line with the prices on file, and{" "}
           <Link href="/ask" className={link}>Ask a contract</Link> answers a question from a contract&apos;s own documents.
         </p>
+      </Section>
+
+      <Section
+        id="six"
+        title="Six requests to try"
+        intro={
+          <p>
+            Between them these show every way a request can end. The answers are the ones Riverbend gets, a fictional city with demo rules, so set the agency to City of Riverbend to follow
+            along. Another agency&apos;s contracts and rules give it answers of its own.
+          </p>
+        }
+      >
+        <dl className="border border-base-light bg-white">
+          {SIX.map(([ask, answer, why]) => (
+            <div key={ask} className="grid gap-x-5 gap-y-1 border-b border-base-lighter px-4 py-3 last:border-b-0 md:grid-cols-[17rem_minmax(0,1fr)]">
+              <dt className="text-body-sm font-bold text-ink">“{ask}”</dt>
+              <dd className="text-ui-xs text-base-darker">
+                <b className="text-ink">{answer}.</b> {why}
+              </dd>
+            </div>
+          ))}
+        </dl>
       </Section>
 
       <Section
@@ -440,6 +480,18 @@ export default function GuidePage() {
               Not to search, set an agency, use the Shopper tools, draft paperwork or fill a cart. The cart is kept in the browser until checkout, which asks for an account and moves the
               cart to it. An account is needed for anything that keeps a record for a person or an agency: orders, quote requests, asking purchasing about a co-op, solicitations, uploads,
               and the purchasing and supplier pages.
+            </p>
+          </Question>
+          <Question q="What is a purchase packet?">
+            <p>
+              One purchase on about two pages: the verdict and its rule, the route, a five-line check of the contract, its fee, what is not known, the sources and the drafts the route needs.
+              Anyone can open and print one. A signed-in person can share it by a link that opens without an account, shows that packet and nothing else, and ends after 30 days.
+            </p>
+          </Question>
+          <Question q="Whose rules decide the answer?">
+            <p>
+              The agency&apos;s, from its setup page. An agency that has not entered any gets typical figures, labelled as typical. State law is shown beside them, and a warning appears when the
+              agency&apos;s figures look looser than the state&apos;s, but it does not change the answer.
             </p>
           </Question>
           <Question q="Does “Eligible” mean the agency is cleared to buy?">

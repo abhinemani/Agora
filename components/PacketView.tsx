@@ -1,0 +1,164 @@
+"use client";
+
+// The purchase packet, as a page and as a printed copy. The same view serves the requester (who can edit the drafts) and
+// a shared link (read-only).
+
+import Link from "next/link";
+import type { ReactNode } from "react";
+import { CheckLines, FeeText } from "./ContractCheck";
+import { VerdictCard } from "./VerdictCard";
+import { money } from "./ui";
+import type { Packet } from "@/lib/packet";
+
+const label = "font-mono text-[10.5px] uppercase tracking-[0.12em]";
+export const longDate = (d: string) => new Date(d).toLocaleDateString("en-US", { month: "long", day: "numeric", year: "numeric" });
+
+function Section({ title, children, className = "" }: { title: string; children: ReactNode; className?: string }) {
+  return (
+    <section aria-label={title} className={`packet-section ${className}`}>
+      <h2 className="mb-2 font-heading text-heading-md font-bold text-ink">{title}</h2>
+      {children}
+    </section>
+  );
+}
+
+export function PacketView({ packet: p, byline, tools, drafts }: { packet: Packet; byline: ReactNode; tools?: ReactNode; drafts?: ReactNode }) {
+  const r = p.route;
+  return (
+    <article className="packet space-y-7" aria-label="Purchase packet">
+      <header className="border-b-2 border-[#162E51] pb-4">
+        <div className={`${label} text-primary`}>Purchase packet</div>
+        <h1 className="mt-1 font-heading text-heading-xl font-bold leading-tight text-ink">
+          {p.request.quantity.toLocaleString("en-US")} × {p.request.item}
+        </h1>
+        <p className="mt-1 text-sm text-base-darker">
+          {p.agency ? `${p.agency.name}, ${p.agency.state}. ` : ""}Entered as “{p.request.words}”
+          {p.request.needed_by ? `, needed ${p.request.needed_by}` : ""}
+          {p.request.department ? `, for ${p.request.department}` : ""}.
+        </p>
+        <p className="mt-1 text-ui-2xs text-base-dark">{byline}</p>
+        {tools && <div className="mt-3 flex flex-wrap items-center gap-3 print:hidden">{tools}</div>}
+      </header>
+
+      <VerdictCard verdict={p.verdict} funding={p.request.funding} others={p.others.map(({ label, why }) => ({ label, why }))} />
+
+      <Section title="The route">
+        <p className="text-body-sm font-bold text-ink">{r.title}</p>
+        <p className="mt-1 max-w-[75ch] text-sm text-ink">{r.why}</p>
+        {r.lines.length > 0 && (
+          <table className="mt-3 w-full text-left text-sm">
+            <thead>
+              <tr className="border-b border-base-light text-ui-3xs text-base-dark">
+                <th className="py-1.5 pr-3 font-normal">Item</th>
+                <th className="py-1.5 pr-3 text-right font-normal">Quantity</th>
+                <th className="py-1.5 pr-3 text-right font-normal">Price</th>
+                <th className="py-1.5 text-right font-normal">Amount</th>
+              </tr>
+            </thead>
+            <tbody>
+              {r.lines.map((l) => (
+                <tr key={l.sku + l.title} className="border-b border-base-lighter">
+                  <td className="py-1.5 pr-3">
+                    {l.title} <span className="font-mono text-ui-3xs text-base-dark">{l.sku}</span>
+                  </td>
+                  <td className="py-1.5 pr-3 text-right tabular-nums">{l.quantity}</td>
+                  <td className="py-1.5 pr-3 text-right tabular-nums">
+                    {money(l.unit_price)} / {l.unit}
+                  </td>
+                  <td className="py-1.5 text-right tabular-nums">{money(l.amount)}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        )}
+        <dl className="mt-3 grid gap-x-8 gap-y-1.5 text-sm sm:grid-cols-2">
+          <div>
+            <dt className="inline text-base-dark">Total: </dt>
+            <dd className="inline font-bold text-ink">{r.total === null ? "Not known until quoted" : money(r.total)}</dd>
+          </div>
+          <div>
+            <dt className="inline text-base-dark">Supplier: </dt>
+            <dd className="inline font-bold text-ink">{r.supplier ?? "None yet"}</dd>
+          </div>
+          <div>
+            <dt className="inline text-base-dark">Contract: </dt>
+            <dd className="inline font-bold text-ink">{r.contract ?? "None"}</dd>
+          </div>
+          <div>
+            <dt className="inline text-base-dark">Still needed: </dt>
+            <dd className="inline text-ink">{r.needed}</dd>
+          </div>
+        </dl>
+      </Section>
+
+      {p.check ? (
+        <Section title="Can we use this contract?">
+          <CheckLines check={p.check} />
+          <div className="mt-2">
+            <FeeText fee={p.check.fee} />
+          </div>
+        </Section>
+      ) : (
+        <Section title="Can we use a contract?">
+          <p className="text-sm text-ink">This route doesn't rest on a contract, so there is none to check.</p>
+        </Section>
+      )}
+
+      <div className="grid gap-7 md:grid-cols-2 print:grid-cols-2 print:gap-4">
+        <Section title={p.agency ? `${p.agency.name}'s rules` : "Buying rules"}>
+          <dl className="space-y-1 text-ui-2xs">
+            {p.rules.map((x) => (
+              <div key={x.label}>
+                <dt className="inline font-bold text-ink">{x.label}: </dt>
+                <dd className="inline text-base-darker">{x.text}</dd>
+              </div>
+            ))}
+          </dl>
+          <p className="mt-1.5 text-ui-3xs text-base-dark">{p.rules_basis}</p>
+        </Section>
+        <Section title="Not known">
+          <ul className="list-disc space-y-1 pl-4 text-ui-2xs text-base-darker">
+            {p.unknowns.map((u) => (
+              <li key={u}>{u}</li>
+            ))}
+          </ul>
+        </Section>
+      </div>
+
+      <Section title="Sources">
+        <ul className="grid gap-x-8 gap-y-1 text-ui-2xs text-ink sm:grid-cols-2 print:grid-cols-2">
+          {p.sources.map((s) => (
+            <li key={`${s.n}-${s.label}`}>
+              {s.n !== null && <span className="font-mono font-bold">Ref {s.n}. </span>}
+              {s.href ? (
+                <Link href={s.href} className="text-ink underline decoration-base-light underline-offset-2 hover:text-primary">
+                  {s.label}
+                </Link>
+              ) : (
+                s.label
+              )}
+            </li>
+          ))}
+        </ul>
+      </Section>
+
+      <Section title="Drafts" className="packet-drafts">
+        <p className="mb-3 text-ui-2xs text-base-darker">These are drafts. Fill the [bracketed] blanks and read them before they go anywhere. Agora doesn't send them.</p>
+        {drafts ?? p.drafts.map((d) => <DraftText key={d.kind} title={`Draft: ${d.label}`} text={d.text} />)}
+      </Section>
+
+      <p className="text-ui-3xs text-base-dark">
+        Put together by Agora on {longDate(p.built_at)} from its contract records. Prices and eligibility are as of that date. State rules are research findings, not legal advice.
+      </p>
+    </article>
+  );
+}
+
+export function DraftText({ title, text }: { title: string; text: string }) {
+  return (
+    <div className="packet-draft mb-5 border border-base-light bg-white px-4 py-3">
+      <h3 className="mb-2 text-sm font-bold text-ink">{title}</h3>
+      <pre className="whitespace-pre-wrap font-mono text-[12px] leading-relaxed text-ink">{text}</pre>
+    </div>
+  );
+}

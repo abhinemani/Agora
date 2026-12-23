@@ -122,10 +122,10 @@ export default function Home() {
       <section className="relative -mt-8 mx-[calc(50%-50vw)] overflow-hidden bg-[#0F3D73] px-8 pb-48 pt-16 text-center sm:pt-24 md:px-5 md:pb-32">
         <BlueprintBackdrop contracts={contractCount} suppliers={suppliers} products={products} vehicles={programs} priceRange={priceRange} />
         <div className="relative mx-auto max-w-3xl">
-          <h1 className="mx-auto max-w-3xl font-heading text-[clamp(2rem,4.4vw,3.4rem)] font-bold leading-[1.12] text-[#fff]">
-            Procure faster
+          <h1 className="mx-auto max-w-3xl font-heading text-balance text-[clamp(2rem,4.4vw,3.4rem)] font-bold leading-[1.12] text-[#fff]">
+            The easiest lawful way to buy it
             <span className="mt-3 block text-[clamp(1.25rem,2.4vw,1.85rem)] font-normal leading-snug text-[#D3E3F6]">
-              Contracts your agency can <em className="text-[#fff]">already use</em>
+              Say what the agency needs. Agora says <em className="text-[#fff]">who can buy it</em>, under which contract, and what happens next.
             </span>
           </h1>
           <div className="mx-auto mt-12 max-w-3xl">

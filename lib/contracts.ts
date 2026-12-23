@@ -9,7 +9,7 @@
 // the documents say comes from lib/docs.ts, quoted.
 
 import { fitScoreSets, requestTokens, SAME_AS, tokens } from "./assistant";
-import { catalogAccess, catalogIndex, isTrxContract, type CatalogContract, type CatalogOffering } from "./catalog";
+import { agreesWith, catalogAccess, catalogIndex, subjectOf, isTrxContract, type CatalogContract, type CatalogOffering } from "./catalog";
 import type { DocumentHit } from "./doc-store";
 import { addendaOf, awardByKey, awardOf, groupDocuments, masterOf, type DocGroup } from "./contract-family";
 import { coopOf, goHref, isContractLevelUrl, onCoopContract } from "./coops";
@@ -188,6 +188,7 @@ function scan(db: Db, buyer: Buyer | null, q: string, docHits: Map<string, Docum
     wanted = set;
   }
   const accessCache = new Map<string, ReturnType<typeof catalogAccess>>();
+  const subject = docHits.size ? subjectOf(query) : null;
   for (const i of wanted) {
     const c = idx.contracts[i];
     if (seeded.has(c.id) || (c.end && c.end < now)) continue;
@@ -195,9 +196,10 @@ function scan(db: Db, buyer: Buyer | null, q: string, docHits: Map<string, Docum
     if (query) {
       const byNumber = (numberLike.length >= 3 && c.number.toLowerCase().replace(/\s+/g, "").includes(numberLike)) || hasNigp(c) || Boolean(nigpQ && c.number.includes(nigpQ));
       fit = byNumber ? 100 : words.length ? fitScoreSets(words, idx.cTitle[i], idx.cScope[i], idx.cWeights) : 0;
-      // A contract found only through its documents sits below the title matches.
-      if (fit < 50 && docHits.has(c.id)) fit = 50;
-      if (fit < 50) continue;
+      // A contract found only through its documents sits below the title matches, and one about something else entirely
+      // sits below those: the explorer still lists it, with where the words are.
+      if (fit < 50 && docHits.has(c.id)) fit = subject && agreesWith(subject, c, query, docHits.get(c.id)) ? 50 : 30;
+      if (fit < 30 || (fit < 50 && !docHits.has(c.id))) continue;
     }
     const k = `${c.coop_id}|${c.states === "any" ? "*" : c.states.join(",")}|${(c.coop_sins ?? []).map((x) => x.code).join(",")}|${c.state_contract ? JSON.stringify([c.state_contract.locals, c.state_contract.participants, c.state_contract.use, c.state_contract.preferred, c.state_contract.owner]) : ""}`;
     let a = accessCache.get(k);

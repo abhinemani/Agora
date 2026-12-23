@@ -167,3 +167,29 @@ button:focus-visible {
 .nest-root > li::after {
   display: none;
 }
+
+/* The purchase packet on paper (components/PacketView.tsx): the packet alone, small and tight, on white. */
+@media print {
+  @page { size: letter; margin: 0.5in; }
+  body > header, body > div > header, footer, .bp-ruler, .bp-fade, .print\:hidden { display: none !important; }
+  body { background: #fff !important; font-size: 9.5pt; }
+  .packet { --tw-space-y-reverse: 0; font-size: 9pt; line-height: 1.3; }
+  .packet > * + * { margin-top: 8pt !important; }
+  .packet h1 { font-size: 14pt !important; line-height: 1.15; }
+  .packet h2 { font-size: 10.5pt !important; line-height: 1.2; margin-bottom: 2pt !important; }
+  .packet p, .packet li, .packet dt, .packet dd, .packet td, .packet span, .packet a { font-size: 8.5pt !important; line-height: 1.3 !important; }
+  .packet td, .packet th { padding-top: 1pt !important; padding-bottom: 1pt !important; }
+  .packet section[data-verdict] > * { padding: 4pt 8pt !important; }
+  .packet section[data-verdict] dl { margin-top: 4pt !important; }
+  .packet li[data-check] { padding: 2pt 0 !important; }
+  main, main > div { padding: 0 !important; margin-top: 0 !important; max-width: none !important; }
+  .packet header { padding-bottom: 4pt !important; }
+  .packet dl > * + *, .packet ul > * + *, .packet ol > * + * { margin-top: 1pt !important; }
+  .packet li[data-check] div > div { display: inline; margin: 0 0 0 3pt !important; }
+  .packet pre { font-size: 7pt !important; line-height: 1.2 !important; }
+  .packet-draft { padding: 5pt 8pt !important; margin-bottom: 6pt !important; }
+  .packet-section h2, .packet-draft h3 { break-after: avoid; }
+  /* The drafts go side by side, so a purchase prints on two pages. */
+  .packet-drafts { display: grid; grid-template-columns: 1fr 1fr; gap: 6pt 10pt; align-items: start; }
+  .packet-drafts > h2, .packet-drafts > p { grid-column: 1 / -1; margin: 0 !important; }
+}

@@ -5,7 +5,7 @@
 // every answer is a real filter. The model only helps read free text and word
 // the comparison (lib/dive-ai.ts). Server-only: it reads the co-op catalog.
 
-import { buildResults, coverage, kindMatch, namePhrase, requestTokens, tokens } from "./assistant";
+import { buildResults, SOURCE_ORDER, coverage, kindMatch, namePhrase, requestTokens, tokens } from "./assistant";
 import { catalogProducts } from "./catalog";
 import { SPEC_KEYS, SPEC_QUESTION, specText, type SpecKey, type Specs } from "./specs";
 import type { Db, Request } from "./types";
@@ -57,6 +57,10 @@ export interface DiveItem {
   /** How the model judged the product against the request (lib/dive-ai.ts), with its reason, when it judged it. */
   fit_verdict?: FitVerdict;
   fit_reason?: string;
+  /** On a co-op's contract, rather than the agency's, a state's or none. */
+  coop: boolean;
+  /** Where its contract stands in the order routes are preferred (SOURCE_ORDER): the agency's own first, then a state's, then a co-op's. */
+  tier: number;
   /** Sold only under a state program's contract (NJSTART, Hawaii SPO, …): open to that state's buyers. */
   state: boolean;
   routes: number;
@@ -180,6 +184,8 @@ function gatherAll(db: Db, query: string, opts: DiveSearchOptions = {}): DiveIte
       kind_match: kindMatch(asked, [tokens(namePhrase(l.title))]),
       kind: null,
       part: false,
+      coop: o.group === "coop_contract",
+      tier: SOURCE_ORDER.indexOf(o.group),
       state: false,
       routes: 1,
     });
@@ -220,6 +226,8 @@ function gatherAll(db: Db, query: string, opts: DiveSearchOptions = {}): DiveIte
       kind: h.kind,
       ...(h.specs ? { specs: h.specs } : {}),
       part: h.role === "part" || h.role === "accessory",
+      coop: !r.trx && r.coop_id !== "gsa_mas",
+      tier: SOURCE_ORDER.indexOf(r.trx ? "state_contract" : r.coop_id === "gsa_mas" ? "gsa" : "coop_contract"),
       state: r.trx,
       routes: h.routes.length,
     });

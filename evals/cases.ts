@@ -26,11 +26,17 @@ import type { Request } from "../lib/types";
 import { getDb } from "../lib/db";
 import { conflictsWith, diveSearch, type DiveItem, type DiveState } from "../lib/dive";
 
-import { catalogAwardedPrices, catalogCoopHits } from "../lib/catalog";
+import { catalogAwardedPrices, catalogCoopHits, catalogIndex } from "../lib/catalog";
+import { rulesFor, rulesProblem, stateCheck } from "../lib/buying-rules";
+import { checkLines, contractCheck, contractFee, feeIn, saysCompeted, saysShared } from "../lib/contract-check";
+import { contractDetail } from "../lib/contracts";
+import { heldPages } from "../lib/docs";
+import type { Packet } from "../lib/packet";
+import { decide, itemFacts, leadItem, type VerdictFacts } from "../lib/verdict";
 import { offColumn } from "../lib/price-check";
 import { fitKey } from "../lib/dive-memo";
 import { gunzipSync } from "node:zlib";
-import { EXAMPLES, requestKind } from "../lib/front-door";
+import { EXAMPLES, foldVariants, requestKind, sizeOf } from "../lib/front-door";
 import type { ContractAnswer, ContractBrief } from "../lib/docs";
 import type { Paperwork } from "../lib/paperwork";
 import { extractFile, parseContract, UPLOAD_DIR, type ExtractedFile } from "../lib/parser";
@@ -234,6 +240,16 @@ const ask = (fx: Fixtures, id: keyof Pick<Fixtures, "tables" | "manyTables" | "p
 const narrow = (state: DiveState, message: string) => A.dive({ query: state.query, filters: [], message, judge: false });
 /** A dive started from the buyer's words, judged in the same turn. */
 const start = (need: string) => A.dive({ need, judge: true });
+/** The same, for a New Jersey buyer: police vehicles are on a current state contract there. Riverbend's own came from a
+ * co-op award that ended on November 30, 2026, and an ended contract's products leave the shortlist. */
+const inNewJersey = async <T>(run: () => Promise<T>): Promise<T> => {
+  A.setBuyer({ name: "Harmon Lake Township", state: "NJ", entity_type: "municipality", population: null });
+  try {
+    return await run();
+  } finally {
+    A.setBuyer({ name: "City of Riverbend", state: "OR", entity_type: "municipality", population: null });
+  }
+};
 type DiveTurn = { state: DiveState };
 const reading = (v: unknown) => (v as DiveTurn).state.reading;
 const shown = (v: unknown) => (v as DiveTurn).state.items;
@@ -595,6 +611,34 @@ export const CASES: Case[] = [
     expect: [is<string[]>("no example that comes up empty", (v) => v.length === 0)],
   },
   {
+    id: "front-door.guard.size-variants",
+    task: "dive_read",
+    title: "Size variants of one product fold into one card, and nothing else does",
+    canned: {},
+    run: async () => {
+      const it = (name: string, supplier = "Corcraft", contract_number: string | null = "1100162226") => ({ name, supplier, contract_number });
+      const fold = (xs: ReturnType<typeof it>[]) => foldVariants(xs).map((g) => `${g.base} [${g.sizes.join(" | ")}]`);
+      return {
+        tables: fold([it("Folding table, 72W x 18D x 30H (F031854D00)"), it("Round folding table, 42 in diameter (F031854G00)"), it("Folding table, 60W x 30D x 30H (F031854B00)"), it("Round folding table, 48 in diameter (F031854J00)")]),
+        picnic: fold([it("Burke Picnic Table 6ft", "Burke", "R220201"), it("Burke Picnic Table 8ft", "Burke", "R220201"), it("Burke Picnic Table Hd 6ft", "Burke", "R220201")]),
+        suppliers: fold([it("Folding table, 6 ft, commercial", "National Furniture Co.", "WSPC-FN-0923"), it("Folding table, 8 ft, commercial", "Cascade", "PA-5120-FN")]),
+        same_size: fold([it("Copy paper, 8.5 x 11", "A", "1"), it("Copy paper, 8.5 x 11", "A", "1")]),
+        paper: sizeOf('Recycled copy paper, 20 lb, 8 1/2" x 11"'),
+        watts: sizeOf("LED troffer 2x4 40W"),
+        no_size: sizeOf("Ford Explorer Police Interceptor 4WD"),
+      };
+    },
+    expect: [
+      is<{ tables: string[] }>("rectangular and round tables fold apart, in rank order", (v) => v.tables.join(" / ") === "Folding table [72W x 18D x 30H | 60W x 30D x 30H] / Round folding table [42 in diameter | 48 in diameter]"),
+      is<{ picnic: string[] }>("6 ft and 8 ft fold; the heavy-duty one stays its own", (v) => v.picnic.join(" / ") === "Burke Picnic Table [6ft | 8ft] / Burke Picnic Table Hd 6ft []"),
+      is<{ suppliers: string[] }>("two suppliers never fold", (v) => v.suppliers.length === 2),
+      is<{ same_size: string[] }>("two of the same size aren't variants", (v) => v.same_size.length === 2),
+      is<{ paper: { base: string; size: string } }>("a mixed number is one size", (v) => v.paper.size === '8 1/2" x 11"' && v.paper.base === "Recycled copy paper, 20 lb"),
+      is<{ watts: { base: string; size: string } }>("watts are not a size", (v) => v.watts.size === "2x4" && v.watts.base === "LED troffer 40W"),
+      is<{ no_size: { base: string; size: string } }>("a name with no size is left alone", (v) => v.no_size.size === ""),
+    ],
+  },
+  {
     id: "dive-read.guard.toner-not-ton",
     task: "dive_read",
     title: "The shortlist for toner holds toner, and no one-ton truck (the stemmer keeps four letters)",
@@ -698,7 +742,7 @@ export const CASES: Case[] = [
     task: "dive_fit",
     title: "Verdicts with plain reasons are shown on every product judged",
     canned: cannedFits(() => ({ fit: "fits", reason: "A police SUV, as asked" })),
-    run: () => start("A police SUV"),
+    run: () => inNewJersey(() => start("A police SUV")),
     expect: [outcome("kept"), is("every shown product judged", (v) => shown(v).length > 0 && shown(v).every((i) => i.fit_verdict === "fits" && i.fit_reason === "A police SUV, as asked"))],
   },
   {
@@ -706,7 +750,7 @@ export const CASES: Case[] = [
     task: "dive_fit",
     title: "A reason with a price, or a figure that isn't in the product or the request, is dropped",
     canned: cannedFits((n) => ({ fit: "fits", reason: n === 1 ? "A police SUV for $45,000" : n === 2 ? "A police SUV with 900 horsepower" : "A police SUV, as asked" })),
-    run: () => start("A police SUV"),
+    run: () => inNewJersey(() => start("A police SUV")),
     expect: [outcome("partial"), is("no reason with the price or the stray figure", (v) => shown(v).some((i) => i.fit_reason) && !shown(v).some((i) => /\$|900 horsepower/.test(i.fit_reason ?? "")))],
   },
   {
@@ -714,18 +758,18 @@ export const CASES: Case[] = [
     task: "dive_fit",
     title: "A product judged not to fit moves below those that do",
     canned: cannedFits((n) => (n === 1 ? { fit: "no", reason: "Not what was asked" } : { fit: "fits", reason: "As asked" })),
-    run: async () => {
+    run: () => inNewJersey(async () => {
       const before = await A.dive({ need: "A police SUV", judge: false });
       const after = await A.dive({ query: before.state.query, filters: before.state.filters, judge: true });
       return { first: before.state.items[0]?.id, after: after.state.items.map((i) => i.id), verdicts: after.state.items.map((i) => i.fit_verdict) };
-    },
+    }),
     expect: [outcome("kept"), is<{ first: string; after: string[]; verdicts: string[] }>("the rules' first product now after every fitting one", (v) => v.after.indexOf(v.first) === -1 || v.verdicts.slice(0, v.after.indexOf(v.first)).every((f) => f === "fits") && v.verdicts[v.after.indexOf(v.first)] === "no")],
   },
   {
     id: "dive-fit.live.suv-not-sedan",
     task: "dive_fit",
     title: "Judges police SUVs to fit and a sedan or a pickup not to",
-    run: () => start("A police SUV"),
+    run: () => inNewJersey(() => start("A police SUV")),
     expect: [
       survived,
       is("at least three police SUVs judged to fit", (v) => shown(v).filter((i) => i.fit_verdict === "fits").length >= 3),
@@ -778,12 +822,12 @@ export const CASES: Case[] = [
     task: "dive_fit",
     title: "On the results page, a product judged not to fit is set aside and the rest carry their verdicts",
     canned: cannedFits((n) => (n === 1 ? { fit: "no", reason: "Not what was asked" } : { fit: "fits", reason: "As asked" })),
-    run: async () => {
+    run: () => inNewJersey(async () => {
       const { request } = await A.createRequest("a police SUV");
       const before = A.getResults(request.id).catalog_products?.hits ?? [];
       const after = (await A.judgeResultProducts({ requestId: request.id })).catalog_products;
       return { first: before[0]?.product_id, hits: after?.hits ?? [], aside: after?.set_aside ?? [] };
-    },
+    }),
     expect: [
       outcome("kept"),
       is<{ first: string; hits: { product_id: string; fit_verdict?: string }[]; aside: { product_id: string }[] }>(
@@ -796,10 +840,10 @@ export const CASES: Case[] = [
     id: "results-fit.live.police-suv",
     task: "dive_fit",
     title: "On the results page, police SUVs are judged to fit and pickups are not",
-    run: async () => {
+    run: () => inNewJersey(async () => {
       const { request } = await A.createRequest("A police SUV");
       return (await A.judgeResultProducts({ requestId: request.id })).catalog_products;
-    },
+    }),
     expect: [
       survived,
       is<{ hits: { name: string; fit_verdict?: string }[] } | null>("at least three judged to fit, and no pickup among them", (v) => (v?.hits ?? []).filter((h) => h.fit_verdict === "fits").length >= 3 && !(v?.hits ?? []).some((h) => /silverado|ram \d|f-150/i.test(h.name) && h.fit_verdict === "fits")),
@@ -1245,4 +1289,269 @@ export const CASES: Case[] = [
     run: () => readPriceSheet(`${PRICE_SHEET}\n21  Carpenter  PCNT   13331.67`, "Price Schedule"),
     expect: [outcome("partial"), pieces(1, 2), because(/a markup or percentage/), is<SheetRows>("only the rock salt row", (v) => v.rows.length === 1 && v.rows[0].price === 68.4)],
   },
+
+  // ---- How a request is bought: the verdict, the agency's rules and the packet
+  {
+    id: "verdict.guard.easy-buttons",
+    task: "dive_read",
+    title: "The six easy-button requests each end in the right verdict for Riverbend, with a packet that has no empty part",
+    canned: {},
+    run: async () => {
+      const of = async (text: string, funding?: string) => packetOf(await A.createRequest(text, funding).then((r) => A.purchasePacket({ requestId: r.request.id })));
+      return {
+        "EB-1": await of("40 folding tables for the rec center"),
+        "EB-2": await of("a box of pencils for the front desk"),
+        "EB-3": await of("400 desk fans for the cooling centers"),
+        "EB-4": await of("40 folding tables for the rec center", "yes"),
+        "EB-4, over the federal threshold": await of("60 folding tables for the rec center", "yes"),
+        "EB-5": await of("a submersible drone for dam inspections"),
+        "EB-6": await of("LED retrofit for the ice rink"),
+      };
+    },
+    expect: [
+      is<Record<string, { kind: string; drafts: string }>>("staff, staff, quotes, staff (act first over the federal threshold), purchasing, act first, with their drafts", (v) => JSON.stringify(Object.values(v).map((x) => `${x.kind}:${x.drafts}`)) === JSON.stringify(["staff:requisition,memo", "staff:requisition,memo", "quotes:quote_request,memo", "staff:requisition,memo", "act_first:requisition,memo", "purchasing:solicitation_brief,memo", "act_first:join_note,memo"])),
+      is<Record<string, { empty: string[] }>>("no empty section", (v) => Object.values(v).every((x) => x.empty.length === 0)),
+    ],
+  },
+  {
+    id: "verdict.guard.same-on-both-pages",
+    task: "dive_read",
+    title: "The home page and the results page give the same verdict on the same request, from the same supplier",
+    canned: {},
+    run: async () => {
+      const db = getDb();
+      const rules = rulesFor(db, db.session.buyer);
+      const out: string[] = [];
+      for (const [q] of EVERYDAY) {
+        const { request } = await A.createRequest(q);
+        const there = await A.purchasePacket({ requestId: request.id });
+        const state = diveSearch(db, request.parsed.item, []);
+        const lead = leadItem(state.items, true);
+        const open = A.openContract(db, state.query, state.items);
+        if (!lead && !open) continue;
+        const here = decide(itemFacts(lead, { rules, buyer: db.session.buyer, query: state.query, quantity: request.parsed.quantity, funding: null, state: null, open }));
+        const from = lead?.usable ? lead.supplier : (open?.supplier ?? lead?.supplier);
+        if (here.kind !== there.verdict.kind || from !== there.route.supplier) out.push(`${q}: ${here.kind} from ${from}, then ${there.verdict.kind} from ${there.route.supplier}`);
+      }
+      return out;
+    },
+    expect: [is<string[]>("no request answered two ways", (v) => v.length === 0)],
+  },
+  {
+    id: "verdict.guard.threshold-changes-it",
+    task: "dive_read",
+    title: "Changing the agency's threshold changes the verdict on the same request, and the verdict names the rule",
+    canned: {},
+    run: async () => {
+      const { request } = await A.createRequest("400 desk fans for the cooling centers");
+      const verdict = async () => (await A.purchasePacket({ requestId: request.id })).verdict;
+      const before = await verdict();
+      const db = getDb();
+      const rules = rulesFor(db, db.session.buyer);
+      try {
+        A.setBuyingRules({ rules: { ...rules, quote_threshold: 20_000, quick_buy_limit: 10_000 } });
+        const higher = await verdict();
+        A.setBuyingRules({ rules: { ...rules, bid_threshold: 12_000 } });
+        return { before, higher, lower: await verdict() };
+      } finally {
+        A.setBuyingRules({ rules: null });
+      }
+    },
+    expect: [
+      is<Record<string, { kind: string; rule: string }>>("quotes, then staff, then purchasing", (v) => v.before.kind === "quotes" && v.higher.kind === "staff" && v.lower.kind === "purchasing"),
+      is<Record<string, { rule: string }>>("the rule in words", (v) => v.before.rule === "Riverbend requires three quotes from $10,000 to $50,000."),
+    ],
+  },
+  {
+    id: "verdict.guard.federal-money",
+    task: "dive_read",
+    title: "Federal money never leaves a contract or a purchase over the federal threshold as ready to buy",
+    canned: {},
+    run: async () => {
+      const rules = rulesFor(getDb(), { name: "City of Riverbend" });
+      const facts = (x: Partial<VerdictFacts>): VerdictFacts => ({ rules, buyer: getDb().session.buyer, item: "tables", total: 4_000, cover: "off_contract", contract: null, supplier: "A supplier", coop: null, funding: "yes", state: null, ...x });
+      const set = { ...rules, federal_micro_purchase: 2_000, federal_assumed: false };
+      const high = { ...rules, federal_micro_purchase: 9_000, federal_assumed: false };
+      return [decide(facts({})), decide(facts({ rules: set })), decide(facts({ rules: high })), decide(facts({ total: 12_000, cover: "open", contract: "A contract" })), decide(facts({ total: 16_000, cover: "open", contract: "A contract" })), decide(facts({ total: null, cover: "open", contract: "A contract" })), decide(facts({ funding: "not_sure" })), decide(facts({ funding: "no" }))].map((v) => `${v.kind}${v.notes.some((n) => n.includes("still to be confirmed")) ? "?" : ""}`);
+    },
+    expect: [is<string[]>("only a purchase under the federal threshold goes ahead, and the assumed $15,000 is marked as unconfirmed wherever it is used", (v) => v.join() === "staff?,act_first,staff,staff?,act_first?,act_first,act_first,staff")],
+  },
+  {
+    id: "rules.guard.state-warning",
+    task: "dive_read",
+    title: "An agency's rules looser than the state's draw a warning with the state's words and source, and never move the route",
+    canned: {},
+    run: async () => {
+      const rules = rulesFor(getDb(), { name: "City of Riverbend" });
+      const state = (quotes: string, formal_bid: string) => ({ state: "Example", quotes, formal_bid, source: "Example Code 1.2 [secondary]" });
+      return {
+        looser: stateCheck(rules, state("$5,000 and up", "$25,000 and up"), "municipality"),
+        stricter: stateCheck(rules, state("$25,000 and up", "$150,000 and up"), "municipality"),
+        unsure: stateCheck(rules, state("$5,000 for construction", "$20,000 (unverified)"), "municipality"),
+        kind: decide({ rules, buyer: getDb().session.buyer, item: "x", total: 7_000, cover: "off_contract", contract: null, supplier: "A supplier", coop: null, state: state("$5,000 and up", "$25,000 and up") }).kind,
+        bad: rulesProblem({ ...rules, quote_threshold: 60_000 }),
+      };
+    },
+    expect: [is<{ looser: { source: string }[]; stricter: unknown[]; unsure: unknown[]; kind: string; bad: string | null }>("two warnings with the flag kept, none when stricter or unsure, the route unmoved, and rules out of order refused", (v) => v.looser.length === 2 && v.looser.every((w) => w.source.includes("[secondary]")) && !v.stricter.length && !v.unsure.length && v.kind === "staff" && Boolean(v.bad))],
+  },
+
+  // ---- "Can we use this?" and the fee on a contract
+  {
+    id: "contract-check.guard.words",
+    task: "contract_answer",
+    title: "Only words about this contract count as evidence that it was competed or may be shared",
+    canned: {},
+    run: async () => ({
+      competed: [
+        "A request for competitive sealed proposals was issued on behalf of the cooperative and contracts were awarded to six qualified vendors.",
+        "Short Description: RFB-2666 INDUSTRIAL AND COMMERCIAL SUPPLIES",
+        "This contract was awarded pursuant to Invitation for Bids 24-118.",
+      ].map((x) => saysCompeted(x) !== null),
+      not_competed: [
+        "Purchases from preferred sources are exempt from the competitive bidding requirements.",
+        "This is a multiple award, non-competitive procurement.",
+        "The procurement rules apply to purchases by using the applicable method of procurement, such as competitive sealed bids.",
+        "The terms of a request for proposals are defined in the glossary.",
+      ].map((x) => saysCompeted(x) !== null),
+      shared: ["Participating jurisdictions listed below have signed a cooperative agreement and are authorized to utilize this price list contract.", "Other public agencies may purchase under the terms of this agreement with the Contractor's consent."].map((x) => saysShared(x) !== null),
+      not_shared: ["Other public agencies may not purchase under this agreement.", "Volume discounts may be applied per purchase order, cumulatively per authorized user."].map((x) => saysShared(x) !== null),
+    }),
+    expect: [is<Record<string, boolean[]>>("every true statement found and no other", (v) => v.competed.every(Boolean) && !v.not_competed.some(Boolean) && v.shared.every(Boolean) && !v.not_shared.some(Boolean))],
+  },
+  {
+    id: "contract-check.guard.sourced",
+    task: "contract_answer",
+    title: "Across the catalog no line says Yes without a source, and with no document the lines that need one say Not confirmed",
+    canned: {},
+    run: async () => {
+      const db = getDb();
+      const all = [...db.contracts.map((c) => c.id), ...catalogIndex().contracts.filter((_, i) => i % 60 === 0).map((c) => c.id)];
+      const bad: string[] = [];
+      for (const id of all) {
+        const c = await contractCheck(db, id);
+        if (!c) continue;
+        if (c.lines.length !== 5) bad.push(`${id}: ${c.lines.length} lines`);
+        for (const l of c.lines) if (l.answer === "yes" && !l.source) bad.push(`${id} ${l.id}`);
+        const bare = checkLines(db, contractDetail(db, id)!, []);
+        if (bare.find((l) => l.id === "competed")!.answer === "yes") bad.push(`${id} competed without a document`);
+      }
+      return { checked: all.length, bad };
+    },
+    expect: [is<{ checked: number; bad: string[] }>("no unsourced Yes in at least 100 contracts", (v) => v.checked >= 100 && v.bad.length === 0)],
+  },
+  {
+    id: "contract-fee.guard.words",
+    task: "contract_answer",
+    title: "An administrative fee is read with its payer; an audit clause, a price schedule and a card surcharge are not taken for one",
+    canned: {},
+    run: async () => ({
+      ny: feeIn("The awarded Contractor(s) are required to pay OGS, directly or through an agent, an Administrative Fee in the amount of one-quarter of one percent (0.25%) of all sales generated from this Contract."),
+      bare: feeIn("The NASPO administrative fee is 0.25%."),
+      others: [
+        "If, as a result of any such audit, Administrative Fees are determined to have been underpaid by more than five percent (5%) for the period audited, Contractor shall pay the costs.",
+        "Position Category Administrative Fee % Hourly Rate Office and Clerical 30% $29.06",
+        "Vendors may impose a transaction fee, not to exceed 4%, for pCard transactions.",
+        "Total Cost= $100 Administrative fee= 15% $100 + $15 = $115",
+      ].map((x) => feeIn(x)),
+    }),
+    expect: [is<{ ny: { payer: string | null } | null; bare: { payer: string | null } | null; others: unknown[] }>("two fees, one with its payer, and nothing from the rest", (v) => v.ny?.payer === "supplier" && v.bare?.payer === null && v.bare !== null && v.others.every((x) => x === null))],
+  },
+  {
+    id: "contract-fee.guard.in-the-text",
+    task: "contract_answer",
+    title: "Every published fee's words are in a document on file, and demo contracts' fees are labelled demo",
+    canned: {},
+    run: async () => {
+      const db = getDb();
+      const flat = (t: string) => t.replace(/\s+/g, " ");
+      const bad: string[] = [];
+      let published = 0;
+      for (const c of catalogIndex().contracts.filter((x) => x.state_contract)) {
+        const fee = await contractFee(db, c.id);
+        if (fee.status !== "published") continue;
+        published++;
+        const words = flat(fee.source?.quote ?? "").replace(/^…|…$/g, "");
+        if (!words || !(heldPages(fee.source?.url ?? "") ?? []).some((p) => flat(p.text).includes(words))) bad.push(c.id);
+      }
+      for (const c of db.contracts) {
+        const fee = await contractFee(db, c.id);
+        if (c.verification === "demo" ? fee.status === "published" || (fee.status === "demo" && !/demo/.test(fee.text)) : fee.status === "demo") bad.push(c.id);
+      }
+      return { published, bad };
+    },
+    expect: [is<{ published: number; bad: string[] }>("published fees found, every one in its document", (v) => v.published > 0 && v.bad.length === 0)],
+  },
+
+  // ---- Matches from an unrelated category
+  {
+    id: "off-target.guard.documents",
+    task: "dive_read",
+    title: "A word found deep in an unrelated contract's documents doesn't make that contract a match",
+    canned: {},
+    run: async () => {
+      const db = getDb();
+      const ny = { name: "Test city, NY", state: "NY", entity_type: "municipality" as const, population: null };
+      const current = catalogIndex().contracts.filter((c) => c.state_contract?.state === "NY" && !(c.end && c.end < new Date().toISOString().slice(0, 10)));
+      const strays = current.filter((c) => /voting system|breath alcohol|bus(es)?\b|pharmac|elevator/i.test(c.title)).slice(0, 12);
+      const out: string[] = [];
+      for (const item of ["printer paper", "bottled water", "fire extinguishers", "hand soap", "batteries"]) {
+        const docHits = new Map(strays.map((c) => [c.id, { contract_id: c.id, label: "Price list", url: "https://ogs.ny.gov/x", page: 40, snippet: `also carries ${item} for the unit` }] as const));
+        for (const h of catalogCoopHits(db, item, ny, { docHits: docHits as never }).hits) if (h.found_in && strays.some((c) => c.id === h.contract_id)) out.push(`${item}: ${h.title}`);
+      }
+      return { strays: strays.length, out };
+    },
+    expect: [is<{ strays: number; out: string[] }>("no stray contract offered", (v) => v.strays > 2 && v.out.length === 0)],
+  },
+  {
+    id: "off-target.guard.everyday",
+    task: "dive_read",
+    title: "The homepage's products and twenty everyday requests show nothing from an unrelated category in the top five",
+    canned: {},
+    run: async () => {
+      const bad: string[] = [];
+      for (const [q, ok] of EVERYDAY) {
+        const item = offlineParse(q, getDb()).item || q;
+        const dive = diveSearch(getDb(), item, []).items.slice(0, 5).map((i) => i.name);
+        // And the listings the results page's verdict is drawn from: a $389 desk once answered "desk lamps".
+        const { request } = await A.createRequest(q);
+        const listed = A.getResults(request.id).groups.flatMap((g) => g.options).slice(0, 5).map((o) => o.listing.title);
+        for (const name of [...dive, ...listed]) if (!ok.test(name)) bad.push(`${q}: ${name}`);
+      }
+      return bad;
+    },
+    expect: [is<string[]>("every product to be the kind of thing asked for", (v) => v.length === 0)],
+  },
+];
+
+/** A packet's verdict, its drafts, and any part of it that came out empty. */
+function packetOf(p: Packet) {
+  const parts: Record<string, unknown> = { reason: p.verdict.reason, rule: p.verdict.rule, next: p.verdict.next.join(), others: p.others.map((o) => o.why).join(), route: p.route.title && p.route.why && p.route.needed, rules: p.rules.length, sources: p.sources.length, unknowns: p.unknowns.length, drafts: p.drafts.every((d) => d.text.trim().length > 200) };
+  return { kind: p.verdict.kind, drafts: p.drafts.map((d) => d.kind).join(), empty: Object.entries(parts).filter(([, v]) => !v).map(([k]) => k) };
+}
+
+/** Everyday requests, each with the words a right answer's name would carry. */
+const EVERYDAY: [string, RegExp][] = [
+  ["40 folding tables for the rec center", /table/i],
+  ["A box of pencils for the front desk", /pencil/i],
+  ["6 picnic tables for the park", /table/i],
+  ["office chairs", /chair|stool/i],
+  ["laptops", /laptop|notebook comp/i],
+  ["24 inch monitors", /monitor/i],
+  ["printer paper", /paper/i],
+  ["hand soap", /soap/i],
+  ["trash bags", /bags|liners/i],
+  ["light bulbs", /lamp|bulb/i],
+  ["batteries", /batter/i],
+  ["first aid kits", /first aid/i],
+  ["traffic cones", /cone/i],
+  ["road salt", /salt/i],
+  ["safety vests", /vest/i],
+  ["coffee", /coffee/i],
+  ["bottled water", /water/i],
+  ["fire extinguishers", /extinguisher/i],
+  ["lawn mower", /mower/i],
+  ["paper towels", /towel/i],
+  ["filing cabinets", /cabinet/i],
+  ["whiteboards", /white ?board/i],
+  ["desk lamps", /lamp/i],
 ];

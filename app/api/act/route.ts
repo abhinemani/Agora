@@ -14,7 +14,15 @@ export const dynamic = "force-dynamic";
 type Handler = (body: any) => unknown | Promise<unknown>;
 
 const handlers: Record<string, Handler> = {
-  createRequest: (b) => A.createRequest(b.text),
+  createRequest: (b) => A.createRequest(b.text, b.funding),
+  setFunding: (b) => A.setFunding(b),
+  purchasePacket: (b) => A.purchasePacket(b),
+  sharePacket: (b) => A.sharePacket(b),
+  sharedPacket: (b) => A.sharedPacket(b),
+  purchasingInbox: () => A.purchasingInbox(),
+  checkContract: (b) => A.checkContract(b),
+  contractFees: (b) => A.contractFees(b),
+  setBuyingRules: (b) => A.setBuyingRules(b),
   setPreference: (b) => A.setPreference(b.requestId, b.answer),
   setBuyer: (b) => A.setBuyer(b.buyer),
   clearBuyer: () => A.clearBuyer(),
@@ -93,11 +101,13 @@ const handlers: Record<string, Handler> = {
 // What anyone can do without an account: search, set an agency, and everything public that uses the AI (the buying plan and
 // its questions, paperwork drafts, the product dive, Ask a contract and the brief), and filling a cart, which is kept for this
 // browser until checking out or handing it off asks them to sign in (it then moves to the account: app/api/auth/route.ts).
-const OPEN = new Set(["createRequest", "setPreference", "setBuyer", "clearBuyer", "getResults", "judgeResultProducts", "confirmItems", "confirmPick", "pickOffering", "editItems", "shopperBrief", "askShopper", "draftPaperwork", "addToCart", "addCatalogToCart", "updateCartLine", "dive", "diveCompare", "contractsToAsk", "askContract", "briefContract", "rateAnswer"]);
+const OPEN = new Set(["createRequest", "setFunding", "purchasePacket", "sharedPacket", "checkContract", "contractFees", "setPreference", "setBuyer", "clearBuyer", "getResults", "judgeResultProducts", "confirmItems", "confirmPick", "pickOffering", "editItems", "shopperBrief", "askShopper", "draftPaperwork", "addToCart", "addCatalogToCart", "updateCartLine", "dive", "diveCompare", "contractsToAsk", "askContract", "briefContract", "rateAnswer"]);
 // Everything else needs a signed-in person. The phrase finishes "Sign in or create a free account to ...".
 const WHY: [RegExp, string][] = [
   [/cart/i, "check out or hand off this cart. Your cart comes with you"],
   [/order/i, "place and track orders"],
+  [/rules/i, "set an agency's buying rules"],
+  [/packet/i, "share this packet by link"],
   [/quote/i, "request a quote"],
   [/join|invite|membership|coop/i, "work with purchasing on co-ops"],
   [/solicitation|award|renewal|rfp/i, "build a solicitation"],

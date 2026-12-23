@@ -21,7 +21,7 @@ const usd = (n: number) => `$${n.toLocaleString("en-US", { maximumFractionDigits
 const chip = (f: DiveFilter) =>
   f.kind === "price" ? (f.min === undefined ? `Up to ${usd(f.max!)}` : f.max === undefined ? `${usd(f.min)} and up` : `${usd(f.min)} to ${usd(f.max)}`) : f.kind === "word" ? f.value : f.kind === "not_word" ? `Not ${f.value}` : f.kind === "maker" ? f.value : f.kind === "usable" ? "Can buy today" : f.kind === "spec" ? specText(f.key, f.value) : "Has a price";
 
-const STARTERS = ["A swing set for a neighborhood park", "Task chairs for the clerk's office", "A police SUV", "Folding tables for the rec center"];
+const STARTERS = ["A swing set for a neighborhood park", "Task chairs for the clerk's office", "A picnic table for the park", "Folding tables for the rec center"];
 
 interface Turn {
   who: "you" | "shopper";

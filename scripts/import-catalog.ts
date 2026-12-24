@@ -954,7 +954,7 @@ if (!INCLUDE_STASHED) {
   const firstReason = new Map<string, StashReason>();
   for (const o of offerings) {
     const p = productOf.get(o.product);
-    const why = p ? stashReason(o, { ...(p as typeof p & { role?: KindRole }), doubtful_role: doubtfulRoles[productKindKey(p.name)], package: packageVerdicts[productKindKey(p.name)] }, titleOf.get(o.contract) ?? "") : null;
+    const why = p ? stashReason({ ...o, from_sheet: o.id.startsWith("off_dp_") }, { ...(p as typeof p & { role?: KindRole }), doubtful_role: doubtfulRoles[productKindKey(p.name)], package: packageVerdicts[productKindKey(p.name)] }, titleOf.get(o.contract) ?? "") : null;
     if (!why) {
       keptOfferings.push(o);
       keptProducts.add(o.product);

@@ -168,7 +168,10 @@ if (wanted("product-kind")) {
   for (const f of readdirSync(OUT).filter((f) => /^product-kind-\d+\.jsonl$/.test(f)))
     for (const l of readFileSync(join(OUT, f), "utf8").split("\n").filter(Boolean)) queued.add(String(JSON.parse(l).id));
   const fresh = new Map<string, Item>();
+  // AGORA_KIND_CONTRACTS=id,id queues only what those contracts offer, for a source too long to review whole.
+  const only = new Set((process.env.AGORA_KIND_CONTRACTS ?? "").split(",").filter(Boolean));
   for (const p of catalog.products) {
+    if (only.size && !(offersByProduct.get(p.id) ?? []).some((o) => only.has(o.contract))) continue;
     const key = productKindKey(p.name);
     if (fresh.has(key) || (decided[key] && decided[key].confidence !== "low")) continue;
     // A low-confidence answer is asked again only when AGORA_REASK_LOW=1, and an unanswered one only with it too.

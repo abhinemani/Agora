@@ -14,6 +14,8 @@ export interface StashOffering {
   list: number | null;
   unit: string | null;
   category: string | null;
+  /** Read by the server from a state program's price sheet (npm run import:doc-prices). */
+  from_sheet?: boolean;
 }
 export interface StashProduct {
   name: string;
@@ -41,6 +43,7 @@ export const STASH_REASONS = {
   reviewed_services: "Rates and services, by the AI review: hourly and per-unit rates, installation, training, a study",
   not_a_package: "Service lines that are not a fixed package, by the packaged-service review: time-based rates, goods mixed with labor, and one agency's own project line items",
   reviewed_doubtful: "Products the AI review thought, without confidence, were a part, an accessory, a rate or a service (doubt keeps a product out; it never lets one in)",
+  unreviewed_sheet: "Lines the server read from the state programs' price sheets that the AI review has not coded yet: mostly plumbing parts, uniform sizes and lab supplies",
 } as const;
 export type StashReason = keyof typeof STASH_REASONS;
 
@@ -78,12 +81,16 @@ export function stashReason(o: StashOffering, p: StashProduct, contractTitle: st
     if (!ok) return "not_a_package";
     if (p.package.sure) return null;
   }
+  // A price sheet lists every fitting and size on a contract, so nothing read from one is served until it is coded. Lines
+  // the supplier has withdrawn, and a second price column read as another product, are never served.
+  if (o.from_sheet && ((!p.role && !p.doubtful_role) || /\b(discontinued|do not use|price column|upcharge)\b/i.test(p.name))) return "unreviewed_sheet";
   // Awards that are services through and through (fares, moving, staffing): out unless the review found a package.
   if (SERVICE_AWARD.test(contractTitle)) return "rates";
   if (p.role === "item" || p.role === "consumable") return null;
   if (p.role === "part" || p.role === "accessory") return "reviewed_parts";
   if (p.role === "rate" || p.role === "service") return "reviewed_services";
   if (!p.role && p.doubtful_role && p.doubtful_role !== "item" && p.doubtful_role !== "consumable") return "reviewed_doubtful";
+  // A price sheet lists every fitting and size on a contract, so nothing read from one is served until it is coded.
   if (o.coop === "OMNIA Partners" && /burke/i.test(p.maker ?? "")) {
     // Burke numbers its parts by family: under 200 are bolts, posts and panels; 200 to 549 and 600 up are pieces of a
     // play structure; 550 to 599 stand on their own (swings, spinners, benches, tables, bike racks, ball games).

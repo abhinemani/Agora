@@ -61,7 +61,9 @@ function collect(task: string, check: (item: Item, a: any) => any | null) {
     return;
   }
   const ans = answers(task);
-  const out: Record<string, unknown> = {};
+  // product-kind is reviewed in batches over time, and earlier batches needn't be on disk: their answers stay.
+  const kept = join(DECISIONS, `${task}.json`);
+  const out: Record<string, unknown> = task === "product-kind" && existsSync(kept) ? JSON.parse(readFileSync(kept, "utf8")) : {};
   const s = { items: its.size, answered: 0, kept: 0, invalid: 0, missing: 0, high: 0, medium: 0, low: 0, picked: 0, low_picked: 0 };
   for (const [id, item] of its) {
     const a = ans.get(id);

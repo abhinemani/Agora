@@ -71,6 +71,8 @@ export interface Plan {
   unknowns: string[];
   refs: PlanRef[];
   file: { items: string; route: string; why: string; needed: string };
+  /** Set when the route is a chosen quote (lib/quotes.ts), with the contract it was asked for under, if any. */
+  quoted?: { contract: string | null; at: string };
 }
 
 const round2 = (n: number) => Math.round(n * 100) / 100;

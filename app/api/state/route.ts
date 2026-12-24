@@ -45,6 +45,8 @@ export const GET = withSession(
     suppliers: db.suppliers.map((x) => (x.claim && !(admin || (s?.user && x.claim.user_id === s.user.id)) ? { ...x, claim: { ...x.claim, email: "" } } : x)),
     // Read one at a time, by whoever holds the link.
     shares: [],
+    // Asked for by request, by whoever made it (quoteRound): they hold each supplier's link.
+    quote_rounds: [],
     // Counted in `ops` instead.
     clicks: [],
     impressions: [],

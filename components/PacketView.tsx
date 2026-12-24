@@ -7,6 +7,7 @@ import Link from "next/link";
 import type { ReactNode } from "react";
 import { CheckLines, FeeText, Source } from "./ContractCheck";
 import { longDate, PurchasingStatus } from "./PurchasingReview";
+import { QuotesTable } from "./Quotes";
 import { VerdictCard } from "./VerdictCard";
 import { money } from "./ui";
 import type { Packet } from "@/lib/packet";
@@ -106,6 +107,12 @@ export function PacketView({ packet: p, byline, tools, drafts, review }: { packe
       ) : (
         <Section title="Can we use a contract?">
           <p className="text-sm text-ink">This route doesn't rest on a contract, so there is none to check.</p>
+        </Section>
+      )}
+
+      {p.quotes && (
+        <Section title="Quotes">
+          <QuotesTable round={p.quotes} />
         </Section>
       )}
 

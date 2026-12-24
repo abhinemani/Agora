@@ -482,6 +482,12 @@ export default function GuidePage() {
               and the purchasing and supplier pages.
             </p>
           </Question>
+          <Question q="How do quotes work?">
+            <p>
+              When a purchase needs quotes, the requester names the suppliers to ask and Agora makes each one a private link to answer with. The requester sends the links. Suppliers need no account and never see each other&apos;s
+              answers. A quote that comes by phone or email can be written down. Choosing one that isn&apos;t the lowest, or before enough are in, takes a reason, and the packet keeps every quote.
+            </p>
+          </Question>
           <Question q="What is a purchase packet?">
             <p>
               One purchase on about two pages: the verdict and its rule, the route, a five-line check of the contract, its fee, what is not known, the sources and the drafts the route needs.

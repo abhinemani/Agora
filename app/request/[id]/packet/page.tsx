@@ -7,7 +7,7 @@ import { Feedback } from "@/components/Feedback";
 import { DraftText, longDate, PacketView } from "@/components/PacketView";
 import { PurchasingForm } from "@/components/PurchasingReview";
 import { useStore } from "@/components/store";
-import { Button, ErrorNote, Loading } from "@/components/ui";
+import { Button, ErrorNote, LinkButton, Loading } from "@/components/ui";
 import type { Packet } from "@/lib/packet";
 import type { Paperwork, PaperworkKind } from "@/lib/paperwork";
 
@@ -76,6 +76,11 @@ export default function PacketPage() {
         tools={
           <>
             <Button onClick={() => window.print()}>Print or save as PDF</Button>
+            {mine && (packet.verdict.kind === "quotes" || packet.quotes) && (
+              <LinkButton variant="secondary" href={`/request/${id}/quotes`}>
+                {packet.quotes ? "See the quotes" : "Ask for quotes"}
+              </LinkButton>
+            )}
             <Button variant="secondary" disabled={busy !== null} onClick={share}>
               {busy === "share" ? "Making the link" : link ? "Make a new link" : "Share by link"}
             </Button>

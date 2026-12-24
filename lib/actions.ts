@@ -23,7 +23,7 @@ import {
 import { CATEGORIES } from "./types";
 import type { SupplierPlan } from "./types";
 import type { CertificationKind, PastWork, SupplierService } from "./types";
-import type { BuyingRules, FundingAnswer, PacketShare, RouteSnapshot } from "./types";
+import type { BuyingRules, FundingAnswer, PacketShare, QuoteAnswer, QuoteAsk, QuoteRound, RouteSnapshot } from "./types";
 import type { Buyer, Cart, CatalogLine, Category, Contract, Coop, CoopMember, Order, OrderStatus, ContractDocument, ContractHeader, Db, EdgeTier, ExtractedItem, Listing, Request, Role, Solicitation } from "./types";
 import { BUYER_PRESETS, checkEligibility, STATES } from "./vehicles";
 import { FREE_RFP_LIMIT, settingsFor } from "./agency";
@@ -38,8 +38,9 @@ import { buildPlan, CLEAR_MATCH_FIT, defaultSelection, shopperAddOns, shopperCan
 import { answerQuestion, shopperFacts, writeBrief, type ShopperTurn } from "./shopper-ai";
 import { contractCheck, contractFee } from "./contract-check";
 import { buildPacket, type Packet } from "./packet";
+import { isOpen, MAX_SUPPLIERS, mustExplain, pricedAsks, summarize, withQuote } from "./quotes";
 import { decide, leadItem, resultsFacts, resultsVerdict, routeOf } from "./verdict";
-import { paperworkKinds, paperworkTemplate, type PaperworkKind } from "./paperwork";
+import { otherSuppliers, paperworkKinds, paperworkTemplate, type PaperworkKind } from "./paperwork";
 import { polish } from "./paperwork-ai";
 import { tellPurchasing, tellRequester } from "./notify";
 import { askDocument, contractBrief, readableContracts } from "./docs";
@@ -421,8 +422,10 @@ export async function askShopper(args: { requestId: string; question: string; hi
 
 /** A document drafted from the purchase file. The template is complete on its own; the model only tidies its wording. */
 export async function draftPaperwork(args: { requestId: string; kind: PaperworkKind }) {
-  const { db, results, plan } = shopperContext(args.requestId);
-  const verdict = resultsVerdict(results, plan, rulesFor(db, results.buyer), results.request.funding);
+  const { db, results, plan: found } = shopperContext(args.requestId);
+  const facts = resultsFacts(results, found, rulesFor(db, results.buyer), results.request.funding);
+  const verdict = decide(facts);
+  const plan = withQuote(found, results.request, facts.contract);
   if (!paperworkKinds(plan, verdict).includes(args.kind)) fail("That document doesn't apply to this purchase.");
   const person = currentScope()?.user;
   const author = person ? { name: person.name, department: results.request.parsed.department } : null;
@@ -478,6 +481,198 @@ export function sharedPacket(args: { token: string }) {
   const share = getDb().shares.find((x) => x.id === String(args.token ?? ""));
   if (!share || share.expires_at <= now()) fail("That link has expired, or it was never one of ours. Ask the person who sent it for a new one.");
   return { packet: share.packet as Packet, shared_by: share.shared_by.name, shared_at: share.created_at, expires_at: share.expires_at };
+}
+
+// ---------------------------------------------------------------- quotes for a request
+
+const roundFor = (requestId: string) => getDb().quote_rounds.find((r) => r.request_id === requestId);
+const day = (at = Date.now()) => new Date(at).toISOString().slice(0, 10);
+const clean = (v: string | null | undefined, max = 300) => v?.trim().slice(0, max) || null;
+
+function dueDate(due: string): string {
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(due) || Number.isNaN(Date.parse(due))) fail("Pick the last day suppliers can answer.");
+  // Yesterday in UTC can still be today in Hawaii.
+  if (due < day(Date.now() - 864e5) || due > day(Date.now() + 366 * 864e5)) fail("Pick a day from today to a year from now.");
+  return due;
+}
+
+/** The suppliers' links go only to whoever asked for the quotes: a seeded request can be opened by anyone. */
+const runs = (round: QuoteRound, request: Request) => {
+  const id = currentScope()?.user?.id;
+  return Boolean(id) && (round.created_by.id === id || request.owner === id);
+};
+
+type NewAsk = { name: string; isNew?: boolean | null };
+function newAsks(suppliers: NewAsk[], already: QuoteAsk[]): QuoteAsk[] {
+  const key = (n: string) => n.toLowerCase().replace(/[^a-z0-9]/g, "");
+  const seen = new Set(already.map((a) => key(a.supplier)));
+  const out: QuoteAsk[] = [];
+  for (const s of suppliers) {
+    const name = clean(s.name, 160);
+    if (!name || seen.has(key(name))) continue;
+    seen.add(key(name));
+    out.push({ id: `ask_${randomBytes(6).toString("hex")}`, token: randomBytes(18).toString("base64url"), supplier: name, new_to_agency: Boolean(s.isNew), answer: null });
+  }
+  if (already.length + out.length > MAX_SUPPLIERS) fail(`Ask up to ${MAX_SUPPLIERS} suppliers.`);
+  return out;
+}
+
+/** The quotes page for a request: the round if there is one, and who could be asked. For the person who made the request. */
+export async function quoteRound(args: { requestId: string }) {
+  const request = myRequest(args.requestId);
+  await prepareResults(request.id);
+  const { db, results, plan } = shopperContext(request.id);
+  const rules = rulesFor(db, results.buyer);
+  const facts = resultsFacts(results, plan, rules, request.funding);
+  const verdict = decide(facts);
+  const round = roundFor(request.id) ?? null;
+  const on_contract = round?.on_contract ?? facts.cover === "open";
+  const suggestions = on_contract ? (facts.supplier ? [{ name: facts.supplier, from: `holds ${facts.contract_name ?? "the contract"}` }] : []) : [...(plan.supplier ? [{ name: plan.supplier, from: "has a price on file" }] : []), ...otherSuppliers(results, plan.supplier, 8)];
+  return {
+    item: request.parsed.item,
+    quantity: request.parsed.quantity,
+    words: request.raw_text,
+    agency: results.buyer?.name ?? null,
+    round: round && runs(round, request) ? round : null,
+    /** Someone else asked for these quotes. */
+    taken: Boolean(round && !runs(round, request)),
+    required: on_contract ? 1 : rules.quotes_required,
+    on_contract,
+    suggestions,
+    can_start: verdict.kind === "quotes",
+    verdict: verdict.label,
+  };
+}
+
+function roundToChange(requestId: string) {
+  const user = currentScope()?.user ?? fail("Sign in to work on quotes.");
+  const request = myRequest(requestId);
+  const round = roundFor(request.id) ?? fail("No quotes have been asked for on this request.");
+  if (!runs(round, request)) fail("Only the person who asked for these quotes can change them.");
+  return { user, request, round };
+}
+const keep = (request: Request, round: QuoteRound) => {
+  request.quotes = summarize(round);
+  return round;
+};
+
+/** Ask suppliers for quotes on a request. Each gets a link of its own, which the buyer sends: Agora emails no supplier. */
+export async function startQuotes(args: { requestId: string; suppliers: NewAsk[]; due: string; details?: string | null; deliverTo?: string | null }) {
+  const user = currentScope()?.user ?? fail("Sign in to ask for quotes.");
+  const db = getDb();
+  const agency = db.session.buyer?.name ?? fail("Select an agency first, so suppliers know who is asking.");
+  const request = myRequest(args.requestId);
+  if (request.agency && request.agency !== agency) fail(`This request was made for ${request.agency}. Switch to that agency to ask for quotes.`);
+  if (roundFor(request.id)) fail("Quotes have already been asked for on this request. Add suppliers to that round instead.");
+  const ready = await quoteRound({ requestId: request.id });
+  if (!ready.can_start) fail(`The verdict on this request is "${ready.verdict}", so it doesn't go out for quotes.`);
+  const due = dueDate(args.due);
+  // Under a contract only its holder can quote the contract's price.
+  const suppliers = ready.on_contract && ready.suggestions.length ? ready.suggestions.map((s) => ({ name: s.name, isNew: false })) : args.suppliers;
+  const asks = newAsks(suppliers, []);
+  if (!asks.length) fail("Name at least one supplier to ask.");
+  // The results were read above with awaits in between: another tab may have started the round.
+  if (roundFor(request.id)) fail("Quotes have already been asked for on this request.");
+  request.agency = agency;
+  const round: QuoteRound = {
+    id: nextId(db, "quote_round", "RQ", 4).replace("_", "-"),
+    request_id: request.id,
+    agency,
+    created_by: { id: user.id, name: user.name },
+    created_at: now(),
+    due,
+    item: request.parsed.item,
+    quantity: request.parsed.quantity,
+    details: clean(args.details, 2_000) ?? request.raw_text,
+    deliver_to: clean(args.deliverTo),
+    needed_by: request.parsed.deadline,
+    on_contract: ready.on_contract,
+    asks,
+    chosen: null,
+  };
+  db.quote_rounds.unshift(round);
+  return keep(request, round);
+}
+
+/** More suppliers, or a later day to answer. */
+export function updateQuotes(args: { requestId: string; suppliers?: NewAsk[] | null; due?: string | null }) {
+  const { request, round } = roundToChange(args.requestId);
+  if (round.chosen) fail("A quote has been chosen. Undo that before changing the round.");
+  if (args.suppliers?.length && round.on_contract) fail("This quote is under a contract, so only its holder can give one.");
+  const due = args.due ? dueDate(args.due) : round.due;
+  round.asks.push(...newAsks(args.suppliers ?? [], round.asks));
+  round.due = due;
+  return keep(request, round);
+}
+
+type AnswerInput = { declined?: boolean | null; unitPrice?: number | null; delivery?: number | null; offering?: string | null; leadTime?: string | null; validUntil?: string | null; note?: string | null };
+function readAnswer(a: AnswerInput, via: QuoteAnswer["via"], by: string, before: QuoteAnswer | null): QuoteAnswer {
+  const declined = Boolean(a.declined);
+  if (!declined && !(Number(a.unitPrice) > 0)) fail("Enter a unit price above zero, or say no quote will be given.");
+  if (a.validUntil && (!/^\d{4}-\d{2}-\d{2}$/.test(a.validUntil) || Number.isNaN(Date.parse(a.validUntil)))) fail("Enter the date the quote is valid until, or leave it blank.");
+  return {
+    declined,
+    unit_price: declined ? null : Math.round(Number(a.unitPrice) * 100) / 100,
+    delivery: declined ? null : Math.round(Number(a.delivery ?? 0) * 100) / 100,
+    offering: declined ? null : clean(a.offering),
+    lead_time: declined ? null : clean(a.leadTime),
+    valid_until: declined ? null : a.validUntil || null,
+    note: clean(a.note, 2_000),
+    via,
+    by,
+    at: now(),
+    revised: before ? before.revised + 1 : 0,
+  };
+}
+
+/** Write down an answer that came by email or phone. An answer the supplier gave itself can't be written over. */
+export function recordQuote(args: { requestId: string; askId: string } & AnswerInput) {
+  const { user, request, round } = roundToChange(args.requestId);
+  if (round.chosen) fail("A quote has been chosen. Undo that before changing an answer.");
+  const ask = round.asks.find((a) => a.id === args.askId) ?? fail("That supplier isn't in this round.");
+  if (ask.answer?.via === "link") fail(`${ask.supplier} answered through its own link, so only it can change the answer.`);
+  ask.answer = readAnswer(args, "recorded", user.name, ask.answer);
+  return keep(request, round);
+}
+
+/** Choose a quote, or undo the choice. Choosing one that isn't the lowest, or with too few in, needs a reason. */
+export function chooseQuote(args: { requestId: string; askId: string | null; reason?: string | null }) {
+  const { user, request, round } = roundToChange(args.requestId);
+  if (!args.askId) round.chosen = null;
+  else {
+    if (!pricedAsks(round).some((p) => p.ask.id === args.askId)) fail("Choose a quote that has a price.");
+    const reason = clean(args.reason, 1_000);
+    const db = getDb();
+    const why = mustExplain(round, args.askId, round.on_contract ? 1 : rulesFor(db, { name: round.agency }).quotes_required);
+    if (why && !reason) fail(`Say why this one: ${why}.`);
+    round.chosen = { ask_id: args.askId, reason, by: user.name, at: now() };
+  }
+  return keep(request, round);
+}
+
+function byToken(token: string) {
+  for (const round of getDb().quote_rounds) for (const ask of round.asks) if (ask.token === token) return { round, ask };
+  return fail("That link doesn't lead to a quote request. Ask the agency for a new one.");
+}
+
+/** What a supplier sees at its link: the request and its own answer, and nothing about anyone else's. */
+export function supplierQuote(args: { token: string }) {
+  const { round, ask } = byToken(args.token);
+  return { supplier: ask.supplier, agency: round.agency, asked_by: round.created_by.name, item: round.item, quantity: round.quantity, details: round.details, deliver_to: round.deliver_to, needed_by: round.needed_by, due: round.due, open: isOpen(round), answer: ask.answer };
+}
+
+const MAX_REVISIONS = 10;
+export function answerQuote(args: { token: string; name: string } & AnswerInput) {
+  const { round, ask } = byToken(args.token);
+  if (!isOpen(round)) fail(`${round.agency} is no longer taking answers on this request.`);
+  const name = clean(args.name, 160) ?? fail("Enter your name.");
+  if ((ask.answer?.revised ?? 0) >= MAX_REVISIONS) fail("This answer has been changed too many times. Contact the agency.");
+  const first = ask.answer?.via !== "link";
+  ask.answer = readAnswer(args, "link", name, first ? null : ask.answer);
+  const request = getDb().requests.find((r) => r.id === round.request_id);
+  if (request) keep(request, round);
+  if (first) tellRequester(round.created_by.id, null, { subject: `${ask.supplier} answered your quote request: ${round.item}`, lines: [ask.answer.declined ? `${ask.supplier} won't be quoting on ${round.item}.` : `${ask.supplier} sent a quote for ${round.quantity} × ${round.item}.`], path: `/request/${round.request_id}/quotes`, label: "See the quotes" });
+  return supplierQuote(args);
 }
 
 /** The route a request takes now, by its own agency's rules. */

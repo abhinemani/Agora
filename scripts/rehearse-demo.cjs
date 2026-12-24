@@ -3,7 +3,7 @@ const args = process.argv.slice(2);
 const B = args.find((a) => !a.startsWith('--')) || 'http://localhost:3000';
 // --easy runs only the three-minute demo: EB-1, EB-3 and EB-5 (steps 18, 20 and 22).
 const ONLY = args.includes('--easy') ? new Set([18, 20, 22]) : null;
-// Runs the README demo path (steps 1–24) in a real browser against a running
+// Runs the README demo path (steps 1–25) in a real browser against a running
 // server and reports PASS/FAIL per step. Usage: npm run build && npm start, then
 // node scripts/rehearse-demo.cjs [base-url]. Failure screenshots go to ./rehearsal/.
 const OUT = require('path').join(process.cwd(), 'rehearsal') + '/';
@@ -258,7 +258,7 @@ require('fs').mkdirSync(OUT, { recursive: true });
   await step(18, 'EB-1: 40 folding tables, staff can buy', () => easy('40 folding tables for the rec center', /Staff can buy this[\s\S]*\$10,560 from Riverside Office Supply under Riverbend RB-2024-117/, { packet: [/REQUISITION/, /\[Account code\]/, /Fee on this contract/, /demo/i], pages: 2 }));
   await step(19, 'EB-2: a box of pencils, a quick buy', () => easy('a box of pencils for the front desk', /Staff can buy this[\s\S]*Riverbend lets staff buy under \$10,000[\s\S]*P-card/));
   await step(20, 'EB-3: between the thresholds, three quotes, and a changed threshold changes the verdict', async () => {
-    const note = await easy('400 desk fans for the cooling centers', /Needs quotes[\s\S]*Riverbend requires three quotes from \$10,000 to \$50,000[\s\S]*Coming:/, { packet: [/QUOTE/i, /hasn't used before/i] });
+    const note = await easy('400 desk fans for the cooling centers', /Needs quotes[\s\S]*Riverbend requires three quotes from \$10,000 to \$50,000[\s\S]*asked and compared/, { packet: [/QUOTE/i, /hasn't used before/i] });
     const url = p.url().replace(/\/packet$/, '');
     await p.goto(B + '/procurement/setup'); await p.locator('#buying-rules').waitFor({ timeout: 30000 });
     const rules = (await call({ action: 'purchasePacket', requestId: url.split('/').pop() })).result.verdict.rule;
@@ -307,6 +307,31 @@ require('fs').mkdirSync(OUT, { recursive: true });
     const again = (await call({ action: 'purchasePacket', requestId: request.id })).result.purchasing;
     if (again.decision) throw new Error('a new answer on who pays kept the old approval');
     return 'sent, answered and read back; a new funding answer reopened it';
+  });
+
+  await step(25, 'EB-8: quotes from three suppliers, two by their own links and one written down, then one chosen', async () => {
+    const { request } = (await call({ action: 'createRequest', text: '400 desk fans for the cooling centers', funding: 'no' })).result;
+    await p.goto(B + `/request/${request.id}/quotes`); await p.locator('input[name=supplier]').waitFor({ timeout: 60000 });
+    for (const box of await p.locator('ul input[type=checkbox]:checked').all()) await box.uncheck({ force: true });
+    for (const name of ['Rehearsal Fans', 'Rehearsal Air', 'Rehearsal Breeze']) { await p.locator('input[name=supplier]').fill(name); await p.keyboard.press('Enter'); }
+    await p.locator('button:has-text("Make the suppliers")').click(); await p.locator('[data-link]').first().waitFor({ timeout: 30000 });
+    const links = await p.locator('[data-link]').evaluateAll((xs) => xs.map((x) => x.dataset.link));
+    if (links.length !== 3) throw new Error(`${links.length} links for three suppliers`);
+    const guest = await b.newContext(); const q = await guest.newPage(); q.on('pageerror', (e) => errors.push(e.message));
+    try {
+      for (const [i, price] of [[0, '31'], [1, '29.50']]) {
+        await q.goto(links[i]); await q.locator('input[name=unitPrice]').fill(price); await q.locator('input[name=name]').fill('Sam Seller'); await q.locator('button:has-text("Send the quote")').click();
+        await q.locator('text=Your quote is in').waitFor({ timeout: 30000 });
+        if (/Rehearsal Fans/.test(await q.locator('main').innerText()) && i) throw new Error("a supplier can see another's name");
+      }
+    } finally { await guest.close(); }
+    await p.reload(); await p.locator('tr[data-ask="Rehearsal Breeze"] button:has-text("Write down a quote")').click();
+    await p.locator('input[name=unitPrice]').fill('33'); await p.locator('button:has-text("Save the quote")').click();
+    await p.locator('text=3 of 3 quotes in').waitFor({ timeout: 30000 });
+    await p.locator('tr[data-ask="Rehearsal Air"] button:text-is("Choose")').click(); await p.locator('button:has-text("Choose this quote")').click();
+    await p.locator('a:has-text("Open the purchase packet")').click(); await p.locator('.packet').waitFor({ timeout: 60000 }); const text = await p.locator('.packet').innerText();
+    for (const re of [/Staff can buy this/, /Three quotes are in with a price, and Rehearsal Air's comes to \$11,800/, /Rehearsal Breeze/, /Supplier: Rehearsal Air/, /None\. Bought on quotes/]) if (!re.test(text)) throw new Error(`the packet is missing ${re}`);
+    return 'three answers compared, the lowest chosen, and the requisition names it';
   });
 
   console.log('page errors:', [...new Set(errors)].slice(0, 8));

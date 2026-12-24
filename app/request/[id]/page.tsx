@@ -15,6 +15,8 @@ import { RequestSummary } from "@/components/results/RequestSummary";
 import { buildPlan, clearMatch, defaultSelection, shopperApplies, shopperCandidates, shopperRefs } from "@/lib/shopper";
 import { rulesFor } from "@/lib/buying-rules";
 import { decide, resultsFacts, resultsOthers, routeOf, sameRoute } from "@/lib/verdict";
+import { QuotesLine } from "@/components/Quotes";
+import { currentQuotes } from "@/lib/quotes";
 import { PurchasingStatus } from "@/components/PurchasingReview";
 import { VerdictCard } from "@/components/VerdictCard";
 import type { FundingAnswer } from "@/lib/types";
@@ -348,16 +350,23 @@ export default function RequestResults() {
           <Link href={`/request/${id}/packet`} className="inline-flex min-h-[44px] items-center rounded-md bg-primary px-4 text-ui-xs font-bold leading-none text-white no-underline hover:bg-primary-dark">
             Open the purchase packet
           </Link>
+          {(verdict.kind === "quotes" || request.quotes) && (
+            <Link href={`/request/${id}/quotes`} className="inline-flex min-h-[44px] items-center rounded-md border-2 border-primary px-4 text-ui-xs font-bold leading-none text-primary no-underline hover:bg-primary-lighter/40">
+              {request.quotes ? "See the quotes" : "Ask for quotes"}
+            </Link>
+          )}
           <span className="text-ui-2xs text-base-darker">The verdict, the rule, the sources and the drafts on one page, to print, share or send to purchasing.</span>
         </VerdictCard>
       )}
+
+      {request.quotes && <QuotesLine quotes={request.quotes} quantity={request.parsed.quantity} />}
 
       {verdict && request.sent_to_purchasing && (
         <PurchasingStatus review={request.review} sentAt={request.sent_to_purchasing} changed={route && request.review?.decision && !sameRoute(request.review.decision.route, route) ? route : null} />
       )}
 
       {results &&
-        (shopperApplies(results) ? (
+        (shopperApplies(results) && !currentQuotes(results.request)?.chosen ? (
           <Shopper results={results} requestId={id} onChanged={() => setResults(null)} options={all}>
             {main}
           </Shopper>

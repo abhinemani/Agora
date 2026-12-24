@@ -96,7 +96,7 @@ function blankTemplate(results: Results, plan: Plan, kind: PaperworkKind, verdic
   const agency = results.buyer ? `${results.buyer.name}, ${results.buyer.state}` : "[Agency]";
   const need = results.request.raw_text;
   const itemLines = plan.lines.length
-    ? plan.lines.map((l) => `  - ${l.quantity} × ${l.title} (${l.sku}) at ${usd(l.unit_price)} / ${l.unit}: ${usd(l.amount)}`)
+    ? plan.lines.map((l) => `  - ${l.quantity} × ${l.title}${l.sku ? ` (${l.sku})` : ""} at ${usd(l.unit_price)} / ${l.unit}: ${usd(l.amount)}`)
     : [`  - ${plan.file.items}`];
   const sources = plan.refs.map((r) => `  Ref ${r.n}: ${r.label}`);
   const member = plan.routes.find((r) => r.kind === "member");
@@ -105,7 +105,7 @@ function blankTemplate(results: Results, plan: Plan, kind: PaperworkKind, verdic
   if (kind === "requisition") {
     const pick = results.request.pick;
     const chosen = results.groups.flatMap((g) => g.options).find((o) => o.listing.id === plan.lines[0]?.listing_id);
-    const contract = pick ? `${pick.program} ${pick.contract_number}` : chosen?.contract_number ? `${chosen.vehicle ?? ""} ${chosen.contract_number}`.trim() : "None. Bought off contract.";
+    const contract = plan.quoted ? (plan.quoted.contract ?? "None. Bought on quotes.") : pick ? `${pick.program} ${pick.contract_number}` : chosen?.contract_number ? `${chosen.vehicle ?? ""} ${chosen.contract_number}`.trim() : "None. Bought off contract.";
     return {
       kind,
       written_by: "template",
@@ -125,7 +125,7 @@ function blankTemplate(results: Results, plan: Plan, kind: PaperworkKind, verdic
         "",
         `Supplier: ${plan.supplier ?? "[Supplier]"}`,
         `Contract: ${contract}`,
-        `Price basis: ${pick?.price_note ?? (chosen?.contract_number ? "Contract price in Agora" : plan.total !== null ? "The supplier's published price in Agora" : "By quote")}`,
+        `Price basis: ${plan.quoted ? `The supplier's quote of ${new Date(plan.quoted.at).toLocaleDateString("en-US", { year: "numeric", month: "long", day: "numeric" })}` : pick?.price_note ?? (chosen?.contract_number ? "Contract price in Agora" : plan.total !== null ? "The supplier's published price in Agora" : "By quote")}`,
         `Paid from grant or federal money: ${results.request.funding ? FUNDING[results.request.funding] : "[Yes / No]"}`,
         "Account code: [Account code]",
         "",

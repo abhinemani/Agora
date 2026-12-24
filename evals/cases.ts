@@ -34,6 +34,8 @@ import { heldPages } from "../lib/docs";
 import type { Packet } from "../lib/packet";
 import { decide, itemFacts, leadItem, type VerdictFacts } from "../lib/verdict";
 import { federalTermsIn } from "../lib/federal-terms";
+import { mustExplain, pricedAsks } from "../lib/quotes";
+import type { QuoteAnswer } from "../lib/types";
 import { offColumn } from "../lib/price-check";
 import { fitKey } from "../lib/dive-memo";
 import { gunzipSync } from "node:zlib";
@@ -1382,6 +1384,32 @@ export const CASES: Case[] = [
       return [decide(facts({})), decide(facts({ rules: set })), decide(facts({ rules: high })), decide(facts({ total: 12_000, cover: "open", contract: "A contract" })), decide(facts({ total: 15_000, cover: "open", contract: "A contract" })), decide(facts({ total: 16_000, cover: "open", contract: "A contract" })), decide(facts({ total: null, cover: "open", contract: "A contract" })), decide(facts({ funding: "not_sure" })), decide(facts({ funding: "no" }))].map((v) => `${v.kind}${v.notes.some((n) => n.includes("FAR 2.101")) ? "?" : ""}`);
     },
     expect: [is<string[]>("only a purchase within the federal threshold goes ahead, and the $15,000 carries its source and its lower limits wherever it is used", (v) => v.join() === "staff?,act_first,staff,staff?,staff?,act_first?,act_first,act_first,staff")],
+  },
+  {
+    id: "quotes.guard.chosen",
+    task: "dive_read",
+    title: "A chosen quote settles the verdict only when enough came in, and any choice but the lowest is explained",
+    canned: {},
+    run: async () => {
+      const rules = rulesFor(getDb(), { name: "City of Riverbend" });
+      const answer = (unit_price: number | null, delivery = 0): QuoteAnswer => ({ declined: unit_price === null, unit_price, delivery, offering: null, lead_time: null, valid_until: null, note: null, via: "link", by: "A person", at: "2026-12-24T00:00:00Z", revised: 0 });
+      const round = (...answers: (QuoteAnswer | null)[]) => ({ quantity: 400, asks: answers.map((a, i) => ({ id: `a${i}`, token: "t", supplier: `Supplier ${i}`, new_to_agency: false, answer: a })) });
+      const chosen = (priced: number, total: number, extra = {}) => ({ quantity: 400, on_contract: false, due: "2099-01-01", asked: 3, priced, chosen: { supplier: "Supplier 0", total, unit_price: total / 400, delivery: 0, offering: null, valid_until: null, quoted_at: "2026-12-24T00:00:00Z", lowest: true, reason: null, ...extra } });
+      const verdict = (quotes: VerdictFacts["quotes"], funding: VerdictFacts["funding"] = "no") => decide({ rules, buyer: getDb().session.buyer, item: "fans", total: quotes?.chosen?.total ?? 12_000, cover: "off_contract", contract: null, supplier: "Supplier 0", coop: null, funding, state: null, quotes });
+      const full = round(answer(30), answer(28, 1_000), answer(31));
+      return {
+        verdicts: [verdict(null), verdict({ ...chosen(1, 1), chosen: null }), verdict(chosen(3, 12_000)), verdict(chosen(2, 12_000)), verdict(chosen(3, 60_000)), verdict(chosen(3, 20_000), "yes"), verdict(chosen(1, 9_000))].map((v) => v.kind).join(),
+        order: pricedAsks(full).map((p) => `${p.ask.id}:${p.total}`).join(),
+        lowest: mustExplain(full, "a0", 3),
+        dearer: mustExplain(full, "a2", 3),
+        few: mustExplain(round(answer(30), answer(null), null), "a0", 3),
+      };
+    },
+    expect: [
+      is<Record<string, unknown>>("quotes until one is chosen, then staff; purchasing first with too few or federal money; a bid over the bid threshold", (v) => v.verdicts === "quotes,quotes,staff,act_first,purchasing,act_first,staff"),
+      is<Record<string, unknown>>("delivery counts toward the lowest total", (v) => v.order === "a0:12000,a1:12200,a2:12400" && v.lowest === null),
+      is<Record<string, unknown>>("a dearer quote and a short round need a reason", (v) => /\$400 more/.test(String(v.dearer)) && /1 of the 3/.test(String(v.few))),
+    ],
   },
   {
     id: "federal.guard.clauses",

@@ -11,7 +11,8 @@ import type { ResultOption, Results } from "./assistant";
 import { FEDERAL_NOTE, bandFor, countWord, rulesOwner, stateCheck, type RuleSet, type StateText, type StateWarning } from "./buying-rules";
 import type { DiveItem } from "./dive";
 import { shopperCandidates, usd, type Plan } from "./shopper";
-import type { Buyer, FundingAnswer, RouteSnapshot } from "./types";
+import type { Buyer, FundingAnswer, QuoteSummary, RouteSnapshot } from "./types";
+import { currentQuotes } from "./quotes";
 
 export type VerdictKind = "staff" | "quotes" | "act_first" | "purchasing";
 export const VERDICT_LABEL: Record<VerdictKind, string> = {
@@ -44,6 +45,8 @@ export interface VerdictFacts {
   state: StateText | null;
   /** The priced item, when it is only the closest thing on file to the request ("Work gloves" for "nitrile gloves"). */
   closest?: string | null;
+  /** The quotes gathered so far. Once one is chosen, `total` and `supplier` are that quote's. */
+  quotes?: QuoteSummary | null;
 }
 
 export interface Verdict {
@@ -68,7 +71,6 @@ export interface Verdict {
 /** Steps the interviews asked for that aren't built yet. Shown where they would apply, as coming. */
 export const COMING = {
   agreement: "Coming: the participation agreement, drafted here and recorded once it is signed.",
-  quotes: "Coming: one request sent to several suppliers from here, with each answer recorded.",
   similar: "Coming: contracts for the same thing held by other agencies, nearest first.",
 } as const;
 
@@ -109,6 +111,19 @@ export function decide(f: VerdictFacts): Verdict {
     reason = onContract ? `${cost} is over the amount staff can order on their own. ${cap(f.contract ?? "A contract")} covers it, so purchasing may not need a new bid.` : `${cost} is over the amount that can be bought without a formal bid, and no contract covers it.`;
     next.push(onContract ? "Purchasing confirms the contract can carry an order this size, then places it." : "Purchasing reviews the packet and starts the solicitation.");
     if (!onContract) next.push(COMING.similar);
+  } else if (f.quotes?.chosen && !onContract && band.band === "quotes") {
+    const n = f.quotes.priced;
+    const enough = n >= rules.quotes_required;
+    const came = `${cap(countWord(n))} quote${n === 1 ? " is" : "s are"} in with a price`;
+    kind = enough ? "staff" : "act_first";
+    reason = enough ? `${came}, and ${whose(f.supplier ?? "the supplier")} comes to ${cost}.` : `${came}, and the agency's rules ask for ${countWord(rules.quotes_required)}. The one chosen is ${whose(f.supplier ?? "the supplier")}, at ${cost}.`;
+    if (!enough) approver = "Purchasing";
+    next.push(enough ? `The purchase order goes to ${article(band.approver)} for approval. The requisition is drafted in the packet.` : "Send the packet to purchasing, which decides whether fewer quotes are enough.", "Keep the packet with the order: it shows every quote and why this one was chosen.");
+  } else if (f.quotes && !f.quotes.chosen && (band.band === "quotes" || band.band === "quote_first")) {
+    const want = onContract ? 1 : rules.quotes_required;
+    kind = "quotes";
+    reason = `${cap(countWord(f.quotes.priced))} of the ${countWord(want)} quote${want === 1 ? "" : "s"} needed ${f.quotes.priced === 1 ? "is" : "are"} in with a price. ${f.quotes.asked} supplier${f.quotes.asked === 1 ? " was" : "s were"} asked.`;
+    next.push(f.quotes.priced < want ? "Record the answers as they come in, or ask another supplier." : "Compare the quotes and choose one.", `${approver} approves the one chosen.`);
   } else if (band.band === "quote_first") {
     kind = "quotes";
     reason = onContract ? `${cap(f.contract ?? "A contract")} covers this with no price on file, so the price comes by quote under that contract.` : `Nothing here has a price on file, so quotes set one.`;
@@ -116,7 +131,7 @@ export function decide(f: VerdictFacts): Verdict {
   } else if (band.band === "quotes") {
     kind = "quotes";
     reason = `No contract covers this, and ${cost} is in the range that needs ${nQuotes}.`;
-    next.push(`Collect ${nQuotes}, with at least one supplier ${rules.basis === "typical" ? "the agency" : rulesOwner(rules)} hasn't used before. The request is drafted in the packet.`, COMING.quotes, `${approver} approves the one chosen.`);
+    next.push(`Collect ${nQuotes}, with at least one supplier ${rules.basis === "typical" ? "the agency" : rulesOwner(rules)} hasn't used before. They can be asked and compared from here.`, `${approver} approves the one chosen.`);
   } else {
     kind = "staff";
     reason = band.band === "quick_buy" ? `${cost} from ${f.supplier ?? "the supplier"}${under} is a quick buy.` : onContract ? `${cost} from ${f.supplier ?? "the supplier"}${under} is already on contract, so no new quotes are needed.` : `${cost} from ${f.supplier ?? "the supplier"} is under the amount that needs quotes.`;
@@ -158,6 +173,7 @@ export function decide(f: VerdictFacts): Verdict {
     } else next.push("Purchasing also answers whether federal or grant money pays for it.");
   } else if (f.funding === "not_sure") next.push("Purchasing also answers whether federal or grant money pays for it.");
 
+  if (f.quotes?.chosen?.valid_until && f.quotes.chosen.valid_until < new Date().toISOString().slice(0, 10)) notes.push(`${whose(f.supplier ?? "The supplier")} quote was valid until ${f.quotes.chosen.valid_until}. Ask for a new one before ordering.`);
   if (f.closest) notes.push(`The closest item on file is “${f.closest}”. Confirm it is what is needed before buying.`);
   if (!f.buyer) notes.push("No agency is selected. These are typical limits, and which contracts are open depends on the agency.");
   return { kind, label: VERDICT_LABEL[kind], cover: f.cover, total, reason, rule, rule_basis: BASIS[rules.basis], approver, next, notes, state_warnings: stateCheck(rules, f.state, f.buyer?.entity_type ?? "municipality") };
@@ -190,6 +206,14 @@ export function resultsVerdict(results: Results, plan: Plan, rules: RuleSet, fun
 }
 
 export function resultsFacts(results: Results, plan: Plan, rules: RuleSet, funding?: FundingAnswer | null): VerdictFacts {
+  const facts = routeFacts(results, plan, rules, funding);
+  const quotes = currentQuotes(results.request);
+  if (!quotes?.chosen) return { ...facts, quotes };
+  const { supplier, total } = quotes.chosen;
+  return quotes.on_contract ? { ...facts, quotes, supplier, total, closest: null } : { ...facts, quotes, supplier, total, closest: null, cover: "off_contract", contract: null, contract_name: null, coop: null };
+}
+
+function routeFacts(results: Results, plan: Plan, rules: RuleSet, funding?: FundingAnswer | null): VerdictFacts {
   const base = { rules, buyer: results.buyer, item: results.request.parsed.item, funding: funding ?? null, state: stateText(results) };
   const none: VerdictFacts = { ...base, total: null, cover: "none", contract: null, supplier: null, coop: null };
   const first = plan.lines[0];
@@ -235,6 +259,8 @@ const round = (n: number) => Math.round(n * 100) / 100;
 
 /** The second and third options on the results page, each with why it ranks lower. */
 export function resultsOthers(results: Results, plan: Plan, verdict: Pick<Verdict, "kind" | "cover">): RankedOther[] {
+  // Once a quote is chosen the comparison is between quotes, and the packet shows them all.
+  if (currentQuotes(results.request)?.chosen) return [];
   const chosen = shopperCandidates(results).find((o) => o.listing.id === plan.lines[0]?.listing_id);
   const out: RankedOther[] = [];
   for (const o of results.groups.flatMap((g) => g.options)) {

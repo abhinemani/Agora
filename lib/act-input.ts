@@ -70,6 +70,10 @@ const item = z.looseObject({
   status: z.enum(["pending", "accepted", "rejected", "unresolved", "do_not_list"]),
 });
 
+const asked = z.array(z.object({ name: line, isNew: maybe(z.boolean()) })).max(50);
+/** A quote, from the supplier's own link or written down by the buyer. */
+const answer = { declined: maybe(z.boolean()), unitPrice: maybe(amount), delivery: maybe(amount), offering: maybe(line), leadTime: maybe(line), validUntil: maybe(line), note: maybe(words) };
+
 const ACT_INPUT = {
   createRequest: { text: words, funding: z.unknown().optional() },
   setFunding: { ...request, answer: z.unknown().optional() },
@@ -77,6 +81,13 @@ const ACT_INPUT = {
   sharePacket: { ...request, drafts: maybe(z.array(z.object({ kind: line, text: long })).max(20)) },
   sharedPacket: { token: id },
   purchasingInbox: none,
+  quoteRound: request,
+  startQuotes: { ...request, suppliers: asked, due: line, details: maybe(words), deliverTo: maybe(line) },
+  updateQuotes: { ...request, suppliers: maybe(asked), due: maybe(line) },
+  recordQuote: { ...request, askId: id, ...answer },
+  chooseQuote: { ...request, askId: id.nullable(), reason: maybe(words) },
+  supplierQuote: { token: id },
+  answerQuote: { token: id, name: line, ...answer },
   sendToPurchasing: { ...request, note: maybe(words) },
   decideRequest: { ...request, answer: z.enum(["approved", "returned"]), reply: maybe(words), funding: maybe(z.enum(["yes", "no"])) },
   checkContract: { contractId: id },

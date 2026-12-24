@@ -41270,7 +41270,7 @@
   "confidence": "medium"
  },
  "burke burke racecar (part 570-0766)": {
-  "kind": "racecar",
+  "kind": "rider",
   "role": "item",
   "aliases": [
    "spring rider",
@@ -41279,7 +41279,7 @@
   "confidence": "medium"
  },
  "burke 2-seat fire truck (part 570-0767)": {
-  "kind": "fire truck",
+  "kind": "rider",
   "role": "item",
   "aliases": [
    "spring rider",
@@ -41288,7 +41288,7 @@
   "confidence": "medium"
  },
  "burke motorcycle rock n ride (part 570-0769)": {
-  "kind": "motorcycle",
+  "kind": "rider",
   "role": "item",
   "aliases": [
    "spring rider",

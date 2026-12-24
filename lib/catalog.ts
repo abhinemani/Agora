@@ -349,6 +349,9 @@ export function agreesWith(subject: Subject, c: CatalogContract, item: string, h
   return Boolean(hit && phrase.length > 1 && ` ${tokens(hit.snippet).join(" ")} `.includes(` ${phrase.join(" ")} `));
 }
 
+/** A contract this much named for a request sells what was asked for, whatever its products are called. */
+const NAMED_FOR = 50;
+
 /** How well a contract awarded the brand a request names fits it: above a partial title match, below a full one. */
 export const BRAND_FIT = 75;
 /** Contracts awarded a brand the request names, when they're about the rest of the request ("Dell laptops" isn't Dell on a
@@ -661,7 +664,20 @@ export function catalogProducts(db: Db, item: string, buyer: Buyer | null, limit
     const cats = h.routes.map((r) => idx.contractById.get(r.contract_id)?.category).filter(Boolean) as string[];
     return !cats.length || cats.some((c) => subject.categories.has(c));
   };
-  const inKind = [...merged.values()].filter(inSubject);
+  // The request's word can sit in a name in passing: gasoline "delivered to ... Ambulance Station" is no ambulance. A
+  // product coded as something else, sharing no word with what was asked, stays only when a contract that sells it is
+  // named for the request ("office furniture" sells chairs).
+  const wanted = new Set(itemTokens);
+  const inPassing = (h: CatalogProductHit) => {
+    // Work done on the thing isn't the thing: embroidery for "uniforms".
+    if (h.role === "service" && h.kind_match === 0) return true;
+    if (!h.kind || h.kind_match > 0 || (kindPhrases.get(h.product_id) ?? []).some((p) => p.some((w) => wanted.has(w)))) return false;
+    return !h.routes.some((r) => {
+      const at = idx.contractIndex.get(r.contract_id);
+      return at != null && fitScoreSets(itemTokens, idx.cTitle[at], idx.cScope[at], idx.cWeights) >= NAMED_FOR;
+    });
+  };
+  const inKind = [...merged.values()].filter((h) => inSubject(h) && !inPassing(h));
   // Once something here is the kind of thing asked for, a product called something else altogether goes: a pallet jack
   // that runs on batteries, for "batteries". One that shares a word stays, further down: a whiteboard eraser.
   const exact = inKind.some((h) => h.kind_match > 0);

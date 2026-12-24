@@ -747,6 +747,28 @@ export const CASES: Case[] = [
     expect: [is<string[]>("no example that comes up empty or ends somewhere else", (v) => v.length === 0)],
   },
   {
+    id: "front-door.guard.passing-words",
+    task: "dive_read",
+    title: "A product that only mentions the thing asked for isn't offered for it, and the search goes on to the contracts",
+    canned: {},
+    run: async () => {
+      getDb().session.buyer = null;
+      const n = (q: string) => diveSearch(getDb(), q, []).pool;
+      const out = {
+        strays: ["ambulances", "2 ambulances for the fire department", "fire trucks", "fire engine", "motorcycles", "uniforms", "golf carts"].filter((q) => n(q) > 0),
+        lost: ["school buses", "office furniture", "playground equipment", "copiers", "body armor", "folding tables", "street lights"].filter((q) => !n(q)),
+        uncovered: ["ambulances", "fire trucks", "uniforms"].filter((q) => !catalogCoopHits(getDb(), q, null, {}).hits.some((h) => h.fit >= 70)),
+      };
+      A.setBuyer({ name: "City of Riverbend", state: "OR", entity_type: "municipality", population: null });
+      return out;
+    },
+    expect: [
+      is<{ strays: string[] }>("no gasoline sold as an ambulance, or toy as a fire truck", (v) => v.strays.length === 0),
+      is<{ lost: string[] }>("real matches kept", (v) => v.lost.length === 0),
+      is<{ uncovered: string[] }>("contracts found instead", (v) => v.uncovered.length === 0),
+    ],
+  },
+  {
     id: "front-door.guard.size-variants",
     task: "dive_read",
     title: "Size variants of one product fold into one card, and nothing else does",

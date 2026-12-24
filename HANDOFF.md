@@ -4,11 +4,13 @@ Where Agora stands as of November 14, 2026, what's waiting, and what was decided
 
 ## What's live
 
-Everything below is merged to `main` and deployed on Railway. Each batch passed typecheck, build and the rehearsal (17 steps since the front door, 23 since the easy button, 24 since purchasing's inbox, 25 since quotes, 26 since the spend check).
+Everything below is merged to `main` and deployed on Railway. Each batch passed typecheck, build and the rehearsal (17 steps since the front door, 23 since the easy button, 24 since purchasing's inbox, 25 since quotes, 26 since the spend check, 27 since computed prices).
 
 **The easy button, batch 1** (December 23, 2026). From the interviews: an agency's buying rules, the grant-money question, one verdict on every request, a packet to print or share, the five-line contract check with its fee, and off-target matches fixed in ranking (README, **Buying rules, the verdict and the purchase packet**). The verdict made loose matches matter: "desk lamps" had matched a desk, and "fire extinguishers" dispatch software. A listing now has to carry the word for the thing itself, and a contract found only through its documents has to be about the same kind of purchase. Batch 2 is under way (above).
 
 **The easy button, batch 2, first half** (December 24, 2026). A request can be sent to purchasing with its packet and a note, and purchasing approves it or sends it back from the inbox on `/procurement`. On grant or federal money the packet lists the clauses in Appendix II to 2 CFR Part 200 and which ones the contract's own text carries. Few contract texts on file carry any: in a sample of about 2,200 contracts with text, at least nine in ten carried none (the live site also reads its stored documents, so it may find more), so expect "not found" to be the usual answer. 
+
+**Computed prices** (December 24, 2026). 370 products that showed only a list price now show what the contract charges: the list less the discount NJSTART states for that brand. They cover bike racks, planters, backstops, police rainwear, lubricants and lock boxes on five New Jersey contracts. Discounts are on file for 22 contracts (`npm run fetch:njstart-discounts`) and fit 9,372 of the 13,036 list prices the server has read, so most of the gain waits on reading the long price sheets again (item 2 below). README, Computed prices.
 
 **The rest of batch 2, the spend check and the renewal radar** (December 24, 2026). The packet drafts a participation agreement and purchasing records the signed one, which opens the co-op's contracts; a request headed for a solicitation lists other governments' contracts for the same thing; past spending can be checked against usable contracts; and `/procurement` lists contracts ending within a year with what already covers them (README, the sections of those names). Nothing in the verdict says "Coming" any more. Matching is by title words, tuned to leave out loose matches, so it misses contracts under another name ("custodial" for "janitorial"). Only five states' contracts are on file, so other governments' contracts are thin elsewhere.
 
@@ -102,7 +104,7 @@ Otherwise nothing. Burke's price list and 1GPA's roster arrived as manual downlo
 
 ## Decisions made
 
-- **Discounts are tabled.** (See item 2 under The next big things for a proposal.) Most co-ops publish discounts off list, not item prices. Until there's a decision on how to show them, no discount data goes in. Two sources are ready for that decision:
+- **Discounts show as computed prices** (product owner, December 24, 2026). List price less the contract's discount, labelled as computed, with both figures and their sources, and only when both come from the same contract (`lib/discounts.ts`; README, Computed prices). Sources still to use:
   - Sourcewell: 881 price-file links across 867 contracts, saved in `seed/catalog/source/sourcewell-price-links.json`.
   - BuyBoard: discount award reports by brand, about 10,000 awarded rows, the best discount data found. The reports: [760-25 technology](https://assets-us-01.kc-usercontent.com/37044744-256f-009a-8039-e00bdaabaf39/46bfb6a1-97b9-4ee7-bf3e-c86f57dbaf8a/760-25.pdf), [767-25 furniture](https://assets-us-01.kc-usercontent.com/37044744-256f-009a-8039-e00bdaabaf39/33bd2f18-21c3-4c65-93a4-2c3850eb374b/767-25.pdf), [747-24 janitorial](https://assets-us-01.kc-usercontent.com/37044744-256f-009a-8039-e00bdaabaf39/05613264-1eea-4b58-aaf2-e88c01a3e8b5/747-24-Award-Tabulation-Report.pdf) and [781-25 playground](https://assets-us-01.kc-usercontent.com/37044744-256f-009a-8039-e00bdaabaf39/6b0462a9-cc45-4c59-a78d-81057662e4ff/781-25.pdf).
 - **Professional services stay thin** by design. GSA's labor-rate documents and services benchmarks were deliberately not pursued.
@@ -127,15 +129,16 @@ Today an account is a person who typed an agency's name. Nothing checks that the
 
 Pilots aren't being planned (product owner, December 23, 2026).
 
-### 2. Price depth: decide discounts, then load the next price files
+### 2. Price depth: load the next price files
 
 The shopper, the dive and the quote check are only as good as the prices Agora holds. After the product stash that is 8,832 priced offerings, spread across the state programs (NJSTART 2,504, New York 2,433, Hawaii 1,235), Burke (1,373), Canon (573) and the vehicle awards. It is thin where governments buy most: a search for laptops finds no priced item. This is the ceiling on the whole product, and no amount of AI raises it.
 
-- **Make the discount decision.** It has been tabled (see Decisions made). Most co-ops publish a discount off list, not a price. The proposal: show "list price less the contract discount" as a computed contract price, labelled as computed, with both inputs and their sources shown, and never where either input is missing. The quote check already treats a list price as a ceiling, so it is ready for this.
-- **Load what is already found.** Sourcewell's 881 price-file links and BuyBoard's discount award reports (about 10,000 rows across technology, furniture, janitorial and playground) are waiting on that decision.
+- **Read the long price sheets again.** The biggest gain ready to take. The server read 38,438 rows from the state programs' price sheets, but 35,820 came from long sheets read before the column headings went with every part, so the importer leaves them out. About 12,300 of those are list prices, many on contracts whose discount is now on file. Set `AGORA_PRICE_SHEETS=all` on the server (it costs API calls), watch `price_sheets` on `/api/docs/status`, then run `import:doc-prices` and `import:catalog-coops`. New products then need the `product-kind` review.
+- **Load what is already found.** Sourcewell's 881 price-file links and BuyBoard's discount award reports (about 10,000 rows across technology, furniture, janitorial and playground) come next. A BuyBoard discount needs a list price from the same contract before it can show as a price.
+- **SitOnIt's current list.** NASPO MA3964 gives 52% off list on orders up to $50,000 (54% to $150,000, 56% above), so 318 served chairs and tables could show a computed price. The contract moved to SitOnIt's June 16, 2025 price book on February 1, 2026, and NASPO's page still posts the November 2024 one. Get the current book from SitOnIt or Utah's purchasing division, then read it in place of the old one.
 - **Scale the reader.** Loading price files is still one importer per file. Turn the contract reader plus the review loop into a pipeline: a queue of files, Claude proposes the column mapping, every price is checked against its line as now, a person audits a sample. The target is the ten categories governments buy most, not completeness.
 
-Needs from the user: the discount decision.
+Needs from the user: a go-ahead to run the price-sheet reader on the live server.
 
 ### 3. Proactive buying: what is left
 

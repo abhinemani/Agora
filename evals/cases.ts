@@ -17,6 +17,7 @@
 // anyone has done in the app. When a prompt or a check changes, add a case
 // here for whatever it was changed to fix.
 
+import { discountFor, isComputed, lessDiscount, readDiscountLine } from "../lib/discounts";
 import { readFileSync, rmSync } from "node:fs";
 import { join } from "node:path";
 import * as A from "../lib/actions";
@@ -1478,6 +1479,38 @@ export const CASES: Case[] = [
       is<Record<string, unknown>>("a supplier with a usable contract, and a line that names one", (v) => v.first === "supplier" && v.named === 100),
       is<Record<string, unknown>>("one price difference: the tenfold one is a different unit", (v) => v.prices === "2:389:22"),
       is<Record<string, unknown>>("cardholder names are never read, and a file without the columns is refused", (v) => v.leaked === false && /vendor column/.test(String(v.refused))),
+    ],
+  },
+  {
+    id: "discounts.guard.match",
+    task: "dive_read",
+    title: "A price is computed only when one stated discount fits the price list, and every computed price in the catalog adds up",
+    canned: {},
+    run: async () => {
+      const line = (n: number, brand: string, percent: number, extra = "") => readDiscountLine("con_x", String(n), `Price Line ${n} from the State-Supplied Price Sheet\nBrand: ${brand}\n${extra}`, percent, "https://example.gov");
+      const lines = [line(7, "Kay Park Recreation", 1), line(9, "Beretta", 24.75), line(23, "Beretta", 17.75), line(6, "Winchester (All Types and Calibers)", 49, "Primary Vendor"), line(3, "Hologic", 0), line(4, "Smith & Wesson", -5)].filter((l) => l !== null);
+      const off = (label: string) => discountFor(label, lines)?.percent ?? null;
+      const idx = catalogIndex();
+      const offers = [...idx.offeringsByContract.values()].flat();
+      const computed = offers.filter((o) => isComputed(o.vintage));
+      const verdict = decide({ rules: rulesFor(getDb(), { name: "City of Riverbend" }), buyer: getDb().session.buyer, item: "vests", total: 500, cover: "open", contract: "A supplier's contract 1", supplier: "A supplier", coop: null, funding: "no", state: null, computed: true });
+      return {
+        fits: [off("Price Line 7 Ash Urns - Kay Park Price List.pdf"), off("T0106 Price Line 6 - 2026 Winchester Price List.xlsx"), off("T0106 Price Line 9 - Beretta Price List")],
+        none: [off("Price Line 8 Backstops - Kay Park Price List"), off("T0106 Price Line 9 and 23 - 2026 Beretta Price List"), off("2026 Beretta Price List"), off("Hologic Price List"), off("Smith and Wesson Price List"), off("Price List 2026")],
+        markup: readDiscountLine("con_x", "1", "Percentage Mark-Up\nBrand: Acme", 10, ""),
+        cents: [lessDiscount(187, 30), lessDiscount(15.88, 44), lessDiscount(119.95, 15.2)],
+        computed: computed.length,
+        wrong: computed.filter((o) => o.list == null || o.discount == null || o.price !== lessDiscount(o.list, o.discount) || !/less [\d.]+% for .+ \(contract line \d+\)/.test(o.vintage ?? "")).length,
+        next: verdict.next[0],
+        kind: verdict.kind,
+        note: verdict.notes.join(" "),
+      };
+    },
+    expect: [
+      is<Record<string, unknown>>("the brand and the price line pick the discount", (v) => JSON.stringify(v.fits) === "[1,49,24.75]"),
+      is<Record<string, unknown>>("no price line, two discounts, no discount, a markup or no brand: nothing is computed", (v) => (v.none as unknown[]).every((x) => x === null) && v.markup === null),
+      is<Record<string, unknown>>("to the cent, and every one in the catalog is its list price less its discount", (v) => JSON.stringify(v.cents) === "[130.9,8.89,101.72]" && (v.computed as number) > 200 && v.wrong === 0),
+      is<Record<string, unknown>>("staff can buy on it, and confirming the price comes first", (v) => v.kind === "staff" && /confirm the price/.test(String(v.next)) && /computed/.test(String(v.note))),
     ],
   },
   {

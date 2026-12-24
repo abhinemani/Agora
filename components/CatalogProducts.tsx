@@ -15,7 +15,7 @@ import { Badge, money } from "./ui";
 function priceLine(r: CatalogRoute): { text: string; tone: string } {
   if (r.price != null)
     return {
-      text: `${money(r.price)}${r.unit && r.unit !== "each" ? ` / ${r.unit}` : ""}${r.list ? ` (list ${money(r.list)}${r.discount != null ? `, ${Math.round(r.discount)}% off` : ""})` : ""}`,
+      text: `${money(r.price)}${r.unit && r.unit !== "each" ? ` / ${r.unit}` : ""}${r.list ? ` (list ${money(r.list)}${r.discount != null ? `, ${r.discount}% off` : ""})` : ""}`,
       tone: "text-ink font-bold",
     };
   if (r.list != null) return { text: `List ${money(r.list)}${r.unit && r.unit !== "each" ? ` / ${r.unit}` : ""} · before the contract discount`, tone: "text-ink font-bold" };
@@ -189,7 +189,7 @@ function ProductCard({ h, requestId }: { h: CatalogProductHit; requestId: string
           All {h.routes.length} contracts
         </button>
       )}
-      {vintage && <p className="mt-2 text-ui-4xs text-slate">{/^(NJSTART|Hawaii SPO|Arkansas OSP|NYS OGS|Empire Procure Connect|NY Preferred Source|OregonBuys)/.test(vintage) ? `${vintage}.` : `Prices from the ${vintage} price file.`}</p>}
+      {vintage && <p className="mt-2 text-ui-4xs text-slate">{/^(NJSTART|Hawaii SPO|Arkansas OSP|NYS OGS|Empire Procure Connect|NY Preferred Source|OregonBuys|Computed:)/.test(vintage) ? `${vintage}.` : `Prices from the ${vintage} price file.`}</p>}
     </li>
   );
 }

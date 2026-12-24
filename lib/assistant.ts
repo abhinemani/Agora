@@ -244,7 +244,7 @@ export function offlineParse(text: string, db: Db): Omit<ParsedRequest, "est_tot
 }
 
 const ParsedSchema = z.object({
-  item: z.string().describe("The thing being bought, as a short noun phrase without quantity, e.g. 'folding table'"),
+  item: z.string().describe("The thing being bought, as a short noun phrase a catalog would use, e.g. 'folding table'. Leave out the quantity and the place, building or people it is for: 'new boilers at the high school' is 'boiler'. Keep every word that says what kind of thing it is, as in 'gym mat' or 'police uniform'."),
   quantity: z.number().int().describe("How many units. 1 if unstated."),
   deadline: z.string().nullable().describe("Delivery constraint in the buyer's words, e.g. 'before March', or null"),
   department: z.string().describe("Which agency department this is for"),

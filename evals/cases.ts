@@ -108,7 +108,7 @@ export async function fixtures(): Promise<Fixtures> {
     return r.id;
   };
   const chairs = (await A.dive({ need: "office chairs" })).state;
-  const vans = (await A.dive({ need: "cargo vans" })).state;
+  const vans = (await inNewJersey(() => A.dive({ need: "cargo vans" }))).state;
   const tables = (await A.dive({ need: "folding tables" })).state;
   const quote = sampleQuote();
   const quoteLines = (await checkQuote(getDb(), quote)).lines.map(({ part_number, description, quantity, unit_price }) => ({ part_number, description, quantity, unit_price }));
@@ -249,7 +249,7 @@ const ask = (fx: Fixtures, id: keyof Pick<Fixtures, "tables" | "manyTables" | "p
 const narrow = (state: DiveState, message: string) => A.dive({ query: state.query, filters: [], message, judge: false });
 /** A dive started from the buyer's words, judged in the same turn. */
 const start = (need: string) => A.dive({ need, judge: true });
-/** The same, for a New Jersey buyer: police vehicles are on a current state contract there. Riverbend's own came from a
+/** The same, for a New Jersey buyer: police vehicles, pickups and vans are on current state contracts there. Riverbend's own came from a
  * co-op award that ended on November 30, 2026, and an ended contract's products leave the shortlist. */
 const inNewJersey = async <T>(run: () => Promise<T>): Promise<T> => {
   A.setBuyer({ name: "Harmon Lake Township", state: "NJ", entity_type: "municipality", population: null });
@@ -378,6 +378,23 @@ export const CASES: Case[] = [
     title: "Doesn't invent a quantity or a deadline that wasn't stated",
     run: () => parseRequest("a new pickup truck for the police department", getDb()),
     expect: [is<{ parsed: { quantity: number; deadline: string | null; department: string } }>("one truck, no deadline, Police", (v) => v.parsed.quantity === 1 && v.parsed.deadline === null && v.parsed.department === "Police")],
+  },
+  {
+    id: "request.live.place-left-out",
+    task: "request_parse",
+    title: "Names the thing without the place it's for, so a contract for lighting retrofits is still found",
+    run: async () => {
+      const { request } = await A.createRequest("LED retrofit for the ice rink");
+      return { item: request.parsed.item, found: A.getResults(request.id).coops.hits.map((h) => h.contract_number) };
+    },
+    expect: [is<{ item: string; found: string[] }>("no rink in the item, and Equalis Group's lighting contract found", (v) => !/rink/i.test(v.item) && v.found.includes("R10-1170A"))],
+  },
+  {
+    id: "request.live.kind-kept",
+    task: "request_parse",
+    title: "Keeps a word that says what kind of thing it is, even when it names a place or a group",
+    run: async () => Promise.all(["30 gym mats for the rec center", "police uniforms for 12 new officers", "toner for the copier"].map(async (t) => (await parseRequest(t, getDb())).parsed.item)),
+    expect: [is<string[]>("gym mat, police uniform, and toner", (v) => /gym.*mat/i.test(v[0]) && /police.*uniform/i.test(v[1]) && /toner/i.test(v[2]))],
   },
 
   // ---- Writing the buying plan
@@ -573,7 +590,7 @@ export const CASES: Case[] = [
     id: "dive-read.live.model-code",
     task: "dive_read",
     title: "Reads a model code and an exclusion from the shortlist's words",
-    run: (fx) => narrow(fx.vans, "T-250 only, not the ProMaster"),
+    run: (fx) => inNewJersey(() => narrow(fx.vans, "T-250 only, not the ProMaster")),
     expect: [survived, is("t-250 required, promaster excluded", (v) => filters(v).some((f) => f.kind === "word" && f.value === "t-250") && filters(v).some((f) => f.kind === "not_word" && f.value === "promaster"))],
   },
   {
@@ -773,7 +790,7 @@ export const CASES: Case[] = [
     id: "dive-understand.live.requirements",
     task: "dive_understand",
     title: "Turns a stated requirement and an exclusion into filters",
-    run: () => start("a crew cab pickup, not diesel"),
+    run: () => inNewJersey(() => start("a crew cab pickup, not diesel")),
     expect: [survived, is("crew required, diesel ruled out", (v) => filters(v).some((f) => f.kind === "word" && f.value === "crew") && filters(v).some((f) => f.kind === "not_word" && f.value === "diesel"))],
   },
   {
@@ -869,7 +886,7 @@ export const CASES: Case[] = [
     id: "dive-specs.live.fuel",
     task: "dive_fit",
     title: "With specs in view, a pickup read as diesel is not judged to fit a request that rules diesel out",
-    run: () => start("a crew cab pickup, not diesel"),
+    run: () => inNewJersey(() => start("a crew cab pickup, not diesel")),
     expect: [survived, is("no diesel pickup judged to fit", (v) => !shown(v).some((i) => i.specs?.fuel?.value === "diesel" && i.fit_verdict === "fits") && shown(v).some((i) => i.fit_verdict === "fits"))],
   },
 

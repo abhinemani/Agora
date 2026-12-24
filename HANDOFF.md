@@ -4,11 +4,15 @@ Where Agora stands as of November 14, 2026, what's waiting, and what was decided
 
 ## What's live
 
-Everything below is merged to `main` and deployed on Railway. Each batch passed typecheck, build and the rehearsal (17 steps since the front door, 23 since the easy button, 24 since purchasing's inbox).
+Everything below is merged to `main` and deployed on Railway. Each batch passed typecheck, build and the rehearsal (17 steps since the front door, 23 since the easy button, 24 since purchasing's inbox, 25 since quotes, 26 since the spend check).
 
 **The easy button, batch 1** (December 23, 2026). From the interviews: an agency's buying rules, the grant-money question, one verdict on every request, a packet to print or share, the five-line contract check with its fee, and off-target matches fixed in ranking (README, **Buying rules, the verdict and the purchase packet**). The verdict made loose matches matter: "desk lamps" had matched a desk, and "fire extinguishers" dispatch software. A listing now has to carry the word for the thing itself, and a contract found only through its documents has to be about the same kind of purchase. Batch 2 is under way (above).
 
-**The easy button, batch 2, first half** (December 24, 2026). A request can be sent to purchasing with its packet and a note, and purchasing approves it or sends it back from the inbox on `/procurement`. On grant or federal money the packet lists the clauses in Appendix II to 2 CFR Part 200 and which ones the contract's own text carries. Few contract texts on file carry any: in a sample of about 2,200 contracts with text, at least nine in ten carried none (the live site also reads its stored documents, so it may find more), so expect "not found" to be the usual answer. Still to build from batch 2: quotes sent to several suppliers and recorded, participation agreements, and other agencies' contracts for the same thing. The verdict still shows those as "Coming".
+**The easy button, batch 2, first half** (December 24, 2026). A request can be sent to purchasing with its packet and a note, and purchasing approves it or sends it back from the inbox on `/procurement`. On grant or federal money the packet lists the clauses in Appendix II to 2 CFR Part 200 and which ones the contract's own text carries. Few contract texts on file carry any: in a sample of about 2,200 contracts with text, at least nine in ten carried none (the live site also reads its stored documents, so it may find more), so expect "not found" to be the usual answer. 
+
+**The rest of batch 2, the spend check and the renewal radar** (December 24, 2026). The packet drafts a participation agreement and purchasing records the signed one, which opens the co-op's contracts; a request headed for a solicitation lists other governments' contracts for the same thing; past spending can be checked against usable contracts; and `/procurement` lists contracts ending within a year with what already covers them (README, the sections of those names). Nothing in the verdict says "Coming" any more. Matching is by title words, tuned to leave out loose matches, so it misses contracts under another name ("custodial" for "janitorial"). Only five states' contracts are on file, so other governments' contracts are thin elsewhere.
+
+**The easy button, quotes** (December 24, 2026). One request goes to several suppliers, each through its own private link, and every answer is recorded, compared and chosen from (README, **Quotes**). Agora doesn't email suppliers itself: the contact details are stripped from the data, and an open sign-up that can email any address from Agora's domain would be abused. Revisit that once agency accounts are verified.
 
 **One contract count, checked input and upload limits** (December 24, 2026). The home page, the footer and the Contracts page now show the same number, `searchableContracts()` in `lib/contracts.ts`: current contracts, each once, with an agency's own register counted only for that agency. The Contracts page used to count expired ones it can't show, and the home page counted some twice. `/api/act` checks every action's arguments (`lib/act-input.ts`), files are capped at 15 MB (`lib/uploads.ts`), and `xlsx` moved to the patched 0.20.3.
 
@@ -133,12 +137,13 @@ The shopper, the dive and the quote check are only as good as the prices Agora h
 
 Needs from the user: the discount decision.
 
-### 3. Proactive buying: spend check and renewal radar
+### 3. Proactive buying: what is left
 
-Everything so far waits for a buyer to search. The stronger pitch to a purchasing director is Agora telling them something they didn't know. It is also the natural reason to pay for a city marketplace.
+The spend check and the renewal radar are built (above). Left to do:
 
-- **Spend check.** The agency uploads last year's purchase orders or P-card export. Agora matches each line to contracts the agency can already use and reports what was bought off contract, what a contract price would have been where one is loaded, and which co-op memberships the agency isn't using. The register reader and the quote checker already do most of the matching.
-- **Renewal radar.** Each contract in the agency's register, as it nears its end date, is matched to co-op contracts that cover the same thing, with the purchase file and justification memo drafted. The renewal trigger exists for one demo contract; this makes it work for every register row. Email is in place to deliver it.
+- **Renewals by email.** The radar shows on `/procurement` only. Email is in place to send it, once agency accounts say who purchasing is.
+- **A renewal's paperwork.** It starts a solicitation; it doesn't yet draft the purchase file and memo for moving to a contract already in place.
+- **Spending matched by commodity code.** The spend check reads words. Matching NIGP or merchant category codes would catch coded descriptions.
 - **Saved searches.** "Tell me when a contract for this appears", which also turns unmet demand into a list suppliers can act on.
 
 Gets much better with the prices from item 2.

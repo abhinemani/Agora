@@ -6,6 +6,7 @@ import { Upload } from "@/components/icons";
 import { useEffect } from "react";
 import { useStore } from "@/components/store";
 import { goHref } from "@/lib/coops";
+import { RenewalRadar } from "@/components/RenewalRadar";
 import { PurchasingInbox } from "@/components/PurchasingInbox";
 import { CartSummary } from "@/components/CartParts";
 import { Badge, Button, Card, IconCircle, LinkButton, Loading, PageTitle, RevenueTags, SourcePill, money } from "@/components/ui";
@@ -29,6 +30,7 @@ export default function ProcurementHome() {
       </PageTitle>
 
       <PurchasingInbox />
+      <RenewalRadar />
 
       <div className="grid gap-4 md:grid-cols-3">
         <Card accent="maroon" className="flex gap-4 p-6 md:col-span-2">

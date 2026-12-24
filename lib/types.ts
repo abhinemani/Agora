@@ -268,6 +268,32 @@ export interface CoopMember {
 export type MembershipEvidence = "list" | "roster" | "agency" | "purchase";
 
 /** An agency's membership in a co-op: detected from a member list, or added by the agency. */
+/** A signed participation agreement, as purchasing recorded it. */
+export interface MembershipAgreement {
+  /** YYYY-MM-DD. */
+  signed_on: string;
+  reference: string | null;
+  recorded_by: string;
+  recorded_at: string;
+}
+
+/** A published contract another government holds for the same thing, not open to this agency. */
+export interface SimilarContract {
+  id: string;
+  /** The state, or the county that let it. */
+  holder: string;
+  program: string;
+  number: string;
+  title: string;
+  supplier: string;
+  end: string | null;
+  where: "same_state" | "next_state" | "farther";
+  state: string;
+  others_on_award: number;
+  /** Where its own text speaks of other agencies using it, when a document on file does. */
+  shared: CheckSource | null;
+}
+
 export interface CoopMembership {
   agency: string;
   coop_id: string;
@@ -280,6 +306,7 @@ export interface CoopMembership {
   source_url?: string;
   /** The purchasing admin has confirmed it. Detected memberships count before confirmation. */
   confirmed: boolean;
+  agreement?: MembershipAgreement;
 }
 
 /** A requester asked purchasing to get the agency onto a co-op contract. */
@@ -503,6 +530,64 @@ export interface Request {
   sent_to_purchasing?: string;
   /** What was sent and what purchasing said. Absent when only the funding question went. */
   review?: PurchasingReview;
+  /** Where its quotes stand. The round itself, with the suppliers' links, stays on the server. */
+  quotes?: QuoteSummary;
+}
+
+/** A supplier's answer, by its own link or written down by the buyer from an email or a call. */
+export interface QuoteAnswer {
+  declined: boolean;
+  unit_price: number | null;
+  /** Delivery for the whole order. */
+  delivery: number | null;
+  /** Make and model, or what is offered. */
+  offering: string | null;
+  lead_time: string | null;
+  valid_until: string | null;
+  note: string | null;
+  via: "link" | "recorded";
+  /** Who answered, or who wrote the answer down. */
+  by: string;
+  at: string;
+  /** How many times the supplier has changed it. */
+  revised: number;
+}
+
+export interface QuoteAsk {
+  id: string;
+  /** The secret in the supplier's link. Sent only to the person who asked. */
+  token: string;
+  supplier: string;
+  new_to_agency: boolean;
+  answer: QuoteAnswer | null;
+}
+
+export interface QuoteRound {
+  id: string;
+  request_id: string;
+  agency: string;
+  created_by: { id: string; name: string };
+  created_at: string;
+  /** Last day to answer, YYYY-MM-DD. */
+  due: string;
+  item: string;
+  quantity: number;
+  details: string;
+  deliver_to: string | null;
+  needed_by: string | null;
+  /** The quote is for a price under a contract already in place, so its holder is the only one asked. */
+  on_contract: boolean;
+  asks: QuoteAsk[];
+  chosen: { ask_id: string; reason: string | null; by: string; at: string } | null;
+}
+
+export interface QuoteSummary {
+  quantity: number;
+  on_contract: boolean;
+  due: string;
+  asked: number;
+  priced: number;
+  chosen: { supplier: string; total: number; unit_price: number; delivery: number; offering: string | null; valid_until: string | null; quoted_at: string; lowest: boolean; reason: string | null } | null;
 }
 
 /** What a request would buy and how, as it stood at one moment: enough to tell when it has changed. */
@@ -539,6 +624,8 @@ export interface CatalogPick {
   usable?: boolean;
   /** Who may use the contract, or why this agency can't yet. */
   access?: string;
+  /** The co-op the agency would join to use it, when joining is all it takes. */
+  join?: string;
 }
 
 export type OrderStatus = "placed" | "pending_approval" | "approved" | "shipped" | "delivered" | "invoiced" | "reconciled";
@@ -784,6 +871,8 @@ export interface Db {
   expiring: ExpiringContract[];
   attention: AttentionItem[];
   quotes: QuoteRequest[];
+  /** Quotes gathered for a request. Never sent to the browser with the state: they hold the suppliers' links. */
+  quote_rounds: QuoteRound[];
   /** Purchase packets shared by link. Never sent to the browser with the state (app/api/state). */
   shares: PacketShare[];
   apps: PartnerApp[];

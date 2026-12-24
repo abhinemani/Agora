@@ -197,6 +197,7 @@ export default function GuidePage() {
           There are other ways in. <Link href="/browse" className={link}>Browse</Link> lists the catalog by category. <Link href="/programs" className={link}>Programs</Link> has a page
           for each of the {programCount} purchasing programs Agora holds, state programs first. <Link href="/contracts" className={link}>Contracts</Link> searches every contract, each with
           its own page: who can use it, how to buy under it, and what its documents say. <Link href="/storefronts" className={link}>Storefronts</Link> lists every supplier. Under Shopper,{" "}
+          <Link href="/spend-check" className={link}>Check past spending</Link> finds purchases a contract could have covered,{" "}
           <Link href="/quote-check" className={link}>Check a quote</Link> compares a vendor&apos;s quote line by line with the prices on file, and{" "}
           <Link href="/ask" className={link}>Ask a contract</Link> answers a question from a contract&apos;s own documents.
         </p>
@@ -480,6 +481,12 @@ export default function GuidePage() {
               Not to search, set an agency, use the Shopper tools, draft paperwork or fill a cart. The cart is kept in the browser until checkout, which asks for an account and moves the
               cart to it. An account is needed for anything that keeps a record for a person or an agency: orders, quote requests, asking purchasing about a co-op, solicitations, uploads,
               and the purchasing and supplier pages.
+            </p>
+          </Question>
+          <Question q="How do quotes work?">
+            <p>
+              When a purchase needs quotes, the requester names the suppliers to ask and Agora makes each one a private link to answer with. The requester sends the links. Suppliers need no account and never see each other&apos;s
+              answers. A quote that comes by phone or email can be written down. Choosing one that isn&apos;t the lowest, or before enough are in, takes a reason, and the packet keeps every quote.
             </p>
           </Question>
           <Question q="What is a purchase packet?">

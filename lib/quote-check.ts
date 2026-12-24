@@ -97,6 +97,8 @@ function pricesFor(db: Db, part: string): PriceRow[] {
   }
   return out;
 }
+/** Prices a buyer would pay for a part number: never a list price or a base model's bid. */
+export const contractPrices = (db: Db, part: string) => (norm(part).length < 4 ? [] : pricesFor(db, part).filter((r) => r.number && (r.basis === "net_price" || r.basis === "published_price")));
 const known = (db: Db, token: string) => norm(token).length >= 3 && pricesFor(db, token).length > 0;
 
 const MONEY = /\$?\s?(\d{1,3}(?:,\d{3})+(?:\.\d{1,2})?|\d+\.\d{2})(?![\d%])/g;

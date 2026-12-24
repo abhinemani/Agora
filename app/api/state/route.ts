@@ -43,8 +43,12 @@ export const GET = withSession(
     referrals: db.referrals.filter((r) => ours(r.agency)),
     // A claimant's email is theirs and Sovra's: other visitors see the claim without it.
     suppliers: db.suppliers.map((x) => (x.claim && !(admin || (s?.user && x.claim.user_id === s.user.id)) ? { ...x, claim: { ...x.claim, email: "" } } : x)),
+    // Which co-ops an agency is on is public; who recorded its agreement, and its number, are its own.
+    memberships: db.memberships.map((m) => (m.agreement && !(s?.user && m.agency === home) ? { ...m, agreement: undefined } : m)),
     // Read one at a time, by whoever holds the link.
     shares: [],
+    // Asked for by request, by whoever made it (quoteRound): they hold each supplier's link.
+    quote_rounds: [],
     // Counted in `ops` instead.
     clicks: [],
     impressions: [],

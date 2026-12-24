@@ -21,7 +21,7 @@ import { readFileSync, rmSync } from "node:fs";
 import { join } from "node:path";
 import * as A from "../lib/actions";
 import type { AiRecord, Outcome, Task } from "../lib/ai-log";
-import { buildResults, offlineParse, parseRequest, tokens } from "../lib/assistant";
+import { buildResults, offlineParse, parseRequest, tokens, titleNames } from "../lib/assistant";
 import type { Request } from "../lib/types";
 import { getDb } from "../lib/db";
 import { conflictsWith, diveSearch, type DiveItem, type DiveState } from "../lib/dive";
@@ -34,6 +34,11 @@ import { heldPages } from "../lib/docs";
 import type { Packet } from "../lib/packet";
 import { decide, itemFacts, leadItem, type VerdictFacts } from "../lib/verdict";
 import { federalTermsIn } from "../lib/federal-terms";
+import { mustExplain, pricedAsks } from "../lib/quotes";
+import { packetKinds } from "../lib/paperwork";
+import { nearness, similarContracts } from "../lib/similar";
+import { checkSpend, readSpend } from "../lib/spend-check";
+import type { Buyer, QuoteAnswer } from "../lib/types";
 import { offColumn } from "../lib/price-check";
 import { fitKey } from "../lib/dive-memo";
 import { gunzipSync } from "node:zlib";
@@ -1316,7 +1321,7 @@ export const CASES: Case[] = [
       };
     },
     expect: [
-      is<Record<string, { kind: string; drafts: string }>>("staff, staff, quotes, staff (act first over the federal threshold), purchasing, act first, with their drafts", (v) => JSON.stringify(Object.values(v).map((x) => `${x.kind}:${x.drafts}`)) === JSON.stringify(["staff:requisition,memo", "staff:requisition,memo", "quotes:quote_request,memo", "staff:requisition,memo", "act_first:requisition,memo", "purchasing:solicitation_brief,memo", "act_first:join_note,memo"])),
+      is<Record<string, { kind: string; drafts: string }>>("staff, staff, quotes, staff (act first over the federal threshold), purchasing, act first, with their drafts", (v) => JSON.stringify(Object.values(v).map((x) => `${x.kind}:${x.drafts}`)) === JSON.stringify(["staff:requisition,memo", "staff:requisition,memo", "quotes:quote_request,memo", "staff:requisition,memo", "act_first:requisition,memo", "purchasing:solicitation_brief,memo", "act_first:join_note,participation,memo"])),
       is<Record<string, { empty: string[] }>>("no empty section", (v) => Object.values(v).every((x) => x.empty.length === 0)),
     ],
   },
@@ -1382,6 +1387,98 @@ export const CASES: Case[] = [
       return [decide(facts({})), decide(facts({ rules: set })), decide(facts({ rules: high })), decide(facts({ total: 12_000, cover: "open", contract: "A contract" })), decide(facts({ total: 15_000, cover: "open", contract: "A contract" })), decide(facts({ total: 16_000, cover: "open", contract: "A contract" })), decide(facts({ total: null, cover: "open", contract: "A contract" })), decide(facts({ funding: "not_sure" })), decide(facts({ funding: "no" }))].map((v) => `${v.kind}${v.notes.some((n) => n.includes("FAR 2.101")) ? "?" : ""}`);
     },
     expect: [is<string[]>("only a purchase within the federal threshold goes ahead, and the $15,000 carries its source and its lower limits wherever it is used", (v) => v.join() === "staff?,act_first,staff,staff?,staff?,act_first?,act_first,act_first,staff")],
+  },
+  {
+    id: "quotes.guard.chosen",
+    task: "dive_read",
+    title: "A chosen quote settles the verdict only when enough came in, and any choice but the lowest is explained",
+    canned: {},
+    run: async () => {
+      const rules = rulesFor(getDb(), { name: "City of Riverbend" });
+      const answer = (unit_price: number | null, delivery = 0): QuoteAnswer => ({ declined: unit_price === null, unit_price, delivery, offering: null, lead_time: null, valid_until: null, note: null, via: "link", by: "A person", at: "2026-12-24T00:00:00Z", revised: 0 });
+      const round = (...answers: (QuoteAnswer | null)[]) => ({ quantity: 400, asks: answers.map((a, i) => ({ id: `a${i}`, token: "t", supplier: `Supplier ${i}`, new_to_agency: false, answer: a })) });
+      const chosen = (priced: number, total: number, extra = {}) => ({ quantity: 400, on_contract: false, due: "2099-01-01", asked: 3, priced, chosen: { supplier: "Supplier 0", total, unit_price: total / 400, delivery: 0, offering: null, valid_until: null, quoted_at: "2026-12-24T00:00:00Z", lowest: true, reason: null, ...extra } });
+      const verdict = (quotes: VerdictFacts["quotes"], funding: VerdictFacts["funding"] = "no") => decide({ rules, buyer: getDb().session.buyer, item: "fans", total: quotes?.chosen?.total ?? 12_000, cover: "off_contract", contract: null, supplier: "Supplier 0", coop: null, funding, state: null, quotes });
+      const full = round(answer(30), answer(28, 1_000), answer(31));
+      return {
+        verdicts: [verdict(null), verdict({ ...chosen(1, 1), chosen: null }), verdict(chosen(3, 12_000)), verdict(chosen(2, 12_000)), verdict(chosen(3, 60_000)), verdict(chosen(3, 20_000), "yes"), verdict(chosen(1, 9_000))].map((v) => v.kind).join(),
+        order: pricedAsks(full).map((p) => `${p.ask.id}:${p.total}`).join(),
+        lowest: mustExplain(full, "a0", 3),
+        dearer: mustExplain(full, "a2", 3),
+        few: mustExplain(round(answer(30), answer(null), null), "a0", 3),
+      };
+    },
+    expect: [
+      is<Record<string, unknown>>("quotes until one is chosen, then staff; purchasing first with too few or federal money; a bid over the bid threshold", (v) => v.verdicts === "quotes,quotes,staff,act_first,purchasing,act_first,staff"),
+      is<Record<string, unknown>>("delivery counts toward the lowest total", (v) => v.order === "a0:12000,a1:12200,a2:12400" && v.lowest === null),
+      is<Record<string, unknown>>("a dearer quote and a short round need a reason", (v) => /\$400 more/.test(String(v.dearer)) && /1 of the 3/.test(String(v.few))),
+    ],
+  },
+  {
+    id: "agreement.guard.verdict",
+    task: "dive_read",
+    title: "A co-op the agency could join gets a draft agreement; a contract closed for another reason doesn't",
+    canned: {},
+    run: async () => {
+      const buyer = getDb().session.buyer;
+      const verdict = (join: VerdictFacts["join"]) => decide({ rules: rulesFor(getDb(), { name: "City of Riverbend" }), buyer, item: "LED lighting", total: 12_000, cover: "join", contract: "A supplier's Example Co-op 1", supplier: "A supplier", coop: "Example Co-op", funding: "no", state: null, join });
+      const [open, closed] = [verdict({ coop_id: "coop_x", coop: "Example Co-op" }), verdict(null)];
+      return { open: packetKinds(open).join(), closed: packetKinds(closed).join(), said: open.next.join(" "), quiet: closed.next.join(" "), near: [nearness("OR", "OR"), nearness("CT", "NY"), nearness("CT", "OR")].join() };
+    },
+    expect: [
+      is<Record<string, unknown>>("the draft and the step that records it come together", (v) => v.open === "join_note,participation,memo" && /purchasing records it/.test(String(v.said))),
+      is<Record<string, unknown>>("neither appears when joining isn't what it takes", (v) => v.closed === "join_note,memo" && !/agreement/.test(String(v.quiet))),
+      is<Record<string, unknown>>("nearest first: the same state, then one it touches", (v) => v.near === "same_state,next_state,farther"),
+    ],
+  },
+  {
+    id: "similar.guard.titles",
+    task: "dive_read",
+    title: "A contract counts as covering something only when its title names it",
+    canned: {},
+    run: async () => {
+      const buyer = { name: "Town of Example", state: "CT", entity_type: "municipality" as const };
+      const find = async (item: string) => (await similarContracts(getDb(), buyer as Buyer, item, null)).map((c) => ({ title: c.title, where: c.where }));
+      return { buses: await find("school buses"), dispatch: await find("dispatch software"), work: titleNames("elevator maintenance", "Vehicle Maintenance and Repair"), thing: titleNames("elevator maintenance", "Elevator Repair") };
+    },
+    expect: [
+      is<Record<string, unknown>>("school buses finds New York's, next door, and no playgrounds", (v) => (v.buses as { title: string; where: string }[]).length > 0 && (v.buses as { title: string; where: string }[]).every((c) => /bus/i.test(c.title)) && (v.buses as { where: string }[])[0].where === "next_state"),
+      is<Record<string, unknown>>("no armored cars for dispatch software, and maintenance alone isn't a match", (v) => (v.dispatch as { title: string }[]).every((c) => /dispatch|software/i.test(c.title)) && v.work === false && v.thing === true),
+    ],
+  },
+  {
+    id: "spend.guard.groups",
+    task: "dive_read",
+    title: "Past spending is read by its columns, and a price is compared only on a contract the agency can use",
+    canned: {},
+    run: async () => {
+      const db = getDb();
+      const buyer = { name: "City of Riverbend", state: "OR", entity_type: "municipality" as const } as Buyer;
+      const head = ["Vendor", "Description", "Part Number", "Quantity", "Unit Price", "Amount", "Contract Number", "Cardholder"];
+      const r = checkSpend(db, buyer, [
+        ["Purchases 2026"],
+        head,
+        ["Riverside Office Supply, Inc.", "Folding tables", "", "", "", "$5,000.00", "", "Pat Private"],
+        ["Somebody Else", "Desk", "RVS-DK60", "2", "400.00", "800", "", ""],
+        ["Pack Seller", "Desk", "RVS-DK60", "1", "4000.00", "4000", "", ""],
+        ["Named Vendor", "Mops", "", "", "", "100", "AB-12", ""],
+        ["Refunder", "Return", "", "", "", "(50.00)", "", ""],
+        ["Grand Total", "", "", "", "", "9900", "", ""],
+      ]);
+      let refused = "";
+      try {
+        readSpend([["Name", "Notes"], ["a", "b"]]);
+      } catch (e) {
+        refused = (e as Error).message;
+      }
+      return { lines: r.lines, total: r.total, first: r.items.find((x) => /Riverside/.test(x.vendor))?.group, named: r.groups.find((g) => g.id === "named")!.amount, prices: r.prices.map((p) => `${p.quantity}:${p.price}:${p.difference}`).join(), skipped: r.skipped.map((s) => s.reason).join(), leaked: JSON.stringify(r).includes("Pat Private"), refused };
+    },
+    expect: [
+      is<Record<string, unknown>>("credits and totals are left out and counted", (v) => v.lines === 4 && v.total === 9900 && v.skipped === "a credit or refund,a total line"),
+      is<Record<string, unknown>>("a supplier with a usable contract, and a line that names one", (v) => v.first === "supplier" && v.named === 100),
+      is<Record<string, unknown>>("one price difference: the tenfold one is a different unit", (v) => v.prices === "2:389:22"),
+      is<Record<string, unknown>>("cardholder names are never read, and a file without the columns is refused", (v) => v.leaked === false && /vendor column/.test(String(v.refused))),
+    ],
   },
   {
     id: "federal.guard.clauses",

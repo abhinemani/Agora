@@ -536,6 +536,7 @@ export function seed(): Db {
     ],
     shares: [],
     quotes: [],
+    quote_rounds: [],
     coops: SEED_COOPS.map(withRosterCount),
     clicks: [],
     // Riverbend runs a city marketplace, so its setup is already done.

@@ -9,7 +9,7 @@ import type { Results } from "./assistant";
 import { usd, type Plan } from "./shopper";
 import type { Verdict } from "./verdict";
 
-export type PaperworkKind = "requisition" | "memo" | "quote_request" | "join_note" | "solicitation_brief";
+export type PaperworkKind = "requisition" | "memo" | "quote_request" | "join_note" | "participation" | "solicitation_brief";
 
 export interface Paperwork {
   kind: PaperworkKind;
@@ -25,19 +25,20 @@ export const PAPERWORK_LABEL: Record<PaperworkKind, string> = {
   memo: "Justification memo",
   quote_request: "Quote request to the supplier",
   join_note: "Note to purchasing",
+  participation: "Participation agreement",
   solicitation_brief: "Solicitation brief",
 };
 
 /** What the packet holds for a verdict: the document that moves it forward, then the memo. */
-export function packetKinds(v: Pick<Verdict, "kind" | "cover" | "total">): PaperworkKind[] {
+export function packetKinds(v: Pick<Verdict, "kind" | "cover" | "total" | "join">): PaperworkKind[] {
   if (v.kind === "quotes") return ["quote_request", "memo"];
-  if (v.kind === "act_first" && v.cover === "join") return ["join_note", "memo"];
+  if (v.kind === "act_first" && v.cover === "join") return ["join_note", ...(v.join ? (["participation"] as const) : []), "memo"];
   if (v.cover === "none" || (v.kind === "purchasing" && v.cover === "off_contract")) return ["solicitation_brief", "memo"];
   return [v.total === null ? "quote_request" : "requisition", "memo"];
 }
 
 /** Every draft that makes sense for this plan. */
-export function paperworkKinds(plan: Plan, verdict: Pick<Verdict, "kind" | "cover" | "total">): PaperworkKind[] {
+export function paperworkKinds(plan: Plan, verdict: Pick<Verdict, "kind" | "cover" | "total" | "join">): PaperworkKind[] {
   const kinds = packetKinds(verdict);
   if (plan.routes.some((r) => r.kind === "member")) kinds.push("quote_request");
   if (plan.routes.some((r) => r.kind === "join")) kinds.push("join_note");
@@ -96,7 +97,7 @@ function blankTemplate(results: Results, plan: Plan, kind: PaperworkKind, verdic
   const agency = results.buyer ? `${results.buyer.name}, ${results.buyer.state}` : "[Agency]";
   const need = results.request.raw_text;
   const itemLines = plan.lines.length
-    ? plan.lines.map((l) => `  - ${l.quantity} × ${l.title} (${l.sku}) at ${usd(l.unit_price)} / ${l.unit}: ${usd(l.amount)}`)
+    ? plan.lines.map((l) => `  - ${l.quantity} × ${l.title}${l.sku ? ` (${l.sku})` : ""} at ${usd(l.unit_price)} / ${l.unit}: ${usd(l.amount)}`)
     : [`  - ${plan.file.items}`];
   const sources = plan.refs.map((r) => `  Ref ${r.n}: ${r.label}`);
   const member = plan.routes.find((r) => r.kind === "member");
@@ -105,7 +106,7 @@ function blankTemplate(results: Results, plan: Plan, kind: PaperworkKind, verdic
   if (kind === "requisition") {
     const pick = results.request.pick;
     const chosen = results.groups.flatMap((g) => g.options).find((o) => o.listing.id === plan.lines[0]?.listing_id);
-    const contract = pick ? `${pick.program} ${pick.contract_number}` : chosen?.contract_number ? `${chosen.vehicle ?? ""} ${chosen.contract_number}`.trim() : "None. Bought off contract.";
+    const contract = plan.quoted ? (plan.quoted.contract ?? "None. Bought on quotes.") : pick ? `${pick.program} ${pick.contract_number}` : chosen?.contract_number ? `${chosen.vehicle ?? ""} ${chosen.contract_number}`.trim() : "None. Bought off contract.";
     return {
       kind,
       written_by: "template",
@@ -125,7 +126,7 @@ function blankTemplate(results: Results, plan: Plan, kind: PaperworkKind, verdic
         "",
         `Supplier: ${plan.supplier ?? "[Supplier]"}`,
         `Contract: ${contract}`,
-        `Price basis: ${pick?.price_note ?? (chosen?.contract_number ? "Contract price in Agora" : plan.total !== null ? "The supplier's published price in Agora" : "By quote")}`,
+        `Price basis: ${plan.quoted ? `The supplier's quote of ${new Date(plan.quoted.at).toLocaleDateString("en-US", { year: "numeric", month: "long", day: "numeric" })}` : pick?.price_note ?? (chosen?.contract_number ? "Contract price in Agora" : plan.total !== null ? "The supplier's published price in Agora" : "By quote")}`,
         `Paid from grant or federal money: ${results.request.funding ? FUNDING[results.request.funding] : "[Yes / No]"}`,
         "Account code: [Account code]",
         "",
@@ -255,6 +256,53 @@ function blankTemplate(results: Results, plan: Plan, kind: PaperworkKind, verdic
         "",
         "Thank you,",
         "[Your name, title, phone, email]",
+      ].join("\n"),
+    };
+  }
+
+  if (kind === "participation") {
+    const coop = verdict.join!.coop;
+    const agency = results.buyer?.name ?? "[Agency]";
+    const law = results.coops.state_rule;
+    return {
+      kind,
+      written_by: "template",
+      title: `Participation agreement with ${coop}`,
+      text: [
+        "PARTICIPATION AGREEMENT (DRAFT)",
+        "",
+        `Between: ${agency} (the Agency)`,
+        `And: ${coop} (the Program)`,
+        `Date: [Date]`,
+        "",
+        `If ${coop} has its own agreement or registration, use that one. This draft is then a list of points to check in it.`,
+        "",
+        "1. Purpose",
+        `  The Agency wants to buy under contracts the Program has competed and made available to public agencies. The first purchase it has in mind: ${results.request.parsed.quantity} × ${results.request.parsed.item}.`,
+        "",
+        "2. What the Agency may do",
+        "  The Agency may order from the Program's contracts, on their terms, directly from the suppliers that hold them. The Agency is responsible for its own orders, payments and records.",
+        "",
+        "3. No duty to buy",
+        "  Joining does not commit the Agency to any purchase, and the Agency may keep buying by any other lawful route.",
+        "",
+        "4. Cost",
+        "  Fee to the Agency for taking part: [None / amount]",
+        "",
+        "5. State law",
+        `  ${law ? `What Agora's research says ${law.state} asks for: ${law.agreement.replace(/\.?$/, ".")} A research finding, not legal advice.` : "[What the Agency's state requires]"}`,
+        "  Authority to sign: [Ordinance, resolution or policy]",
+        "",
+        "6. Term",
+        "  This agreement starts when both sides have signed and lasts until [date, or until either side ends it with [number] days' notice]. Ending it does not affect orders already placed.",
+        "",
+        `For ${agency}: ____________________    Date: __________`,
+        "[Name, title]",
+        "",
+        `For ${coop}: ____________________    Date: __________`,
+        "[Name, title]",
+        "",
+        "Have the Agency's attorney read this before anyone signs.",
       ].join("\n"),
     };
   }

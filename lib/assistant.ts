@@ -641,6 +641,12 @@ export function estimateTotal(db: Db, item: string, quantity: number) {
 /** Requests for phrases catalogs abbreviate read as the abbreviation too, for the category hints. */
 const expand = (item: string) => item.replace(/computer[- ]aided[- ]dispatch/gi, "CAD $&");
 /** The words a request is matched on. Phrases written two ways are folded to one by tokens(). */
+/** Whether a contract's title names the thing itself, not only the kind of work or a word its scope happens to share. */
+export function titleNames(item: string, title: string): boolean {
+  const have = new Set(tokens(title));
+  return tokens(item).some((w) => !WORK_WORDS.has(w) && w.length > 2 && !/^\d+$/.test(w) && (have.has(w) || (SAME_AS[w] ?? []).some((x) => have.has(x))));
+}
+
 export const requestTokens = (item: string) => tokens(item);
 
 /** Whether a loose match (under a fit of 80) at least carries the word for the thing itself, the request's last one: a

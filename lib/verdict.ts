@@ -11,7 +11,8 @@ import type { ResultOption, Results } from "./assistant";
 import { FEDERAL_NOTE, bandFor, countWord, rulesOwner, stateCheck, type RuleSet, type StateText, type StateWarning } from "./buying-rules";
 import type { DiveItem } from "./dive";
 import { shopperCandidates, usd, type Plan } from "./shopper";
-import type { Buyer, FundingAnswer, RouteSnapshot } from "./types";
+import type { Buyer, FundingAnswer, QuoteSummary, RouteSnapshot } from "./types";
+import { currentQuotes } from "./quotes";
 
 export type VerdictKind = "staff" | "quotes" | "act_first" | "purchasing";
 export const VERDICT_LABEL: Record<VerdictKind, string> = {
@@ -41,9 +42,13 @@ export interface VerdictFacts {
   /** For a contract the agency isn't on: who can use it, as Agora's record puts it. */
   access?: string | null;
   funding?: FundingAnswer | null;
+  /** The co-op the agency would sign up with to use the contract, when that is all it takes. */
+  join?: { coop_id: string; coop: string } | null;
   state: StateText | null;
   /** The priced item, when it is only the closest thing on file to the request ("Work gloves" for "nitrile gloves"). */
   closest?: string | null;
+  /** The quotes gathered so far. Once one is chosen, `total` and `supplier` are that quote's. */
+  quotes?: QuoteSummary | null;
 }
 
 export interface Verdict {
@@ -63,14 +68,11 @@ export interface Verdict {
   /** Things to check that don't change the verdict. */
   notes: string[];
   state_warnings: StateWarning[];
+  /** The co-op a participation agreement would be with. */
+  join: { coop_id: string; coop: string } | null;
 }
 
-/** Steps the interviews asked for that aren't built yet. Shown where they would apply, as coming. */
-export const COMING = {
-  agreement: "Coming: the participation agreement, drafted here and recorded once it is signed.",
-  quotes: "Coming: one request sent to several suppliers from here, with each answer recorded.",
-  similar: "Coming: contracts for the same thing held by other agencies, nearest first.",
-} as const;
+const SIMILAR = "The packet lists contracts other governments hold for the same thing, nearest first, where Agora has any on file.";
 
 const BASIS: Record<RuleSet["basis"], string> = {
   agency: "Set by the agency in Agency setup.",
@@ -97,18 +99,32 @@ export function decide(f: VerdictFacts): Verdict {
     kind = "purchasing";
     reason = `No contract open to ${who} covers this request, and Agora holds no price the agency could buy at.`;
     approver = rules.approvers.formal;
-    next.push("Purchasing reviews the packet, which starts the scope for a solicitation.", `If a supplier's price comes in under ${usd(rules.quick_buy_limit)}, staff can buy it without one.`, COMING.similar);
+    next.push("Purchasing reviews the packet, which starts the scope for a solicitation.", `If a supplier's price comes in under ${usd(rules.quick_buy_limit)}, staff can buy it without one.`, SIMILAR);
   } else if (f.cover === "join") {
     kind = "act_first";
     reason = `The contract that fits is ${f.contract}, and it isn't open to ${who} yet.`;
     rule = `A shared contract can be used only by the agencies it is open to. ${f.access ? `Agora's record for this one: ${f.access.replace(/\.$/, "")}.` : ""}`.trim();
     approver = "Purchasing";
-    next.push(`Purchasing decides whether ${who} can use ${f.coop ?? "the program"}. The note asking is drafted in the packet.`, COMING.agreement);
+    next.push(`Purchasing decides whether ${who} can use ${f.coop ?? "the program"}. The note asking is drafted in the packet.`);
+    if (f.join) next.push(`A participation agreement is drafted there too. Once ${f.join.coop} and the agency sign one, purchasing records it in the packet and the verdict updates.`);
   } else if (band.band === "formal") {
     kind = "purchasing";
     reason = onContract ? `${cost} is over the amount staff can order on their own. ${cap(f.contract ?? "A contract")} covers it, so purchasing may not need a new bid.` : `${cost} is over the amount that can be bought without a formal bid, and no contract covers it.`;
     next.push(onContract ? "Purchasing confirms the contract can carry an order this size, then places it." : "Purchasing reviews the packet and starts the solicitation.");
-    if (!onContract) next.push(COMING.similar);
+    if (!onContract) next.push(SIMILAR);
+  } else if (f.quotes?.chosen && !onContract && band.band === "quotes") {
+    const n = f.quotes.priced;
+    const enough = n >= rules.quotes_required;
+    const came = `${cap(countWord(n))} quote${n === 1 ? " is" : "s are"} in with a price`;
+    kind = enough ? "staff" : "act_first";
+    reason = enough ? `${came}, and ${whose(f.supplier ?? "the supplier")} comes to ${cost}.` : `${came}, and the agency's rules ask for ${countWord(rules.quotes_required)}. The one chosen is ${whose(f.supplier ?? "the supplier")}, at ${cost}.`;
+    if (!enough) approver = "Purchasing";
+    next.push(enough ? `The purchase order goes to ${article(band.approver)} for approval. The requisition is drafted in the packet.` : "Send the packet to purchasing, which decides whether fewer quotes are enough.", "Keep the packet with the order: it shows every quote and why this one was chosen.");
+  } else if (f.quotes && !f.quotes.chosen && (band.band === "quotes" || band.band === "quote_first")) {
+    const want = onContract ? 1 : rules.quotes_required;
+    kind = "quotes";
+    reason = `${cap(countWord(f.quotes.priced))} of the ${countWord(want)} quote${want === 1 ? "" : "s"} needed ${f.quotes.priced === 1 ? "is" : "are"} in with a price. ${f.quotes.asked} supplier${f.quotes.asked === 1 ? " was" : "s were"} asked.`;
+    next.push(f.quotes.priced < want ? "Record the answers as they come in, or ask another supplier." : "Compare the quotes and choose one.", `${approver} approves the one chosen.`);
   } else if (band.band === "quote_first") {
     kind = "quotes";
     reason = onContract ? `${cap(f.contract ?? "A contract")} covers this with no price on file, so the price comes by quote under that contract.` : `Nothing here has a price on file, so quotes set one.`;
@@ -116,7 +132,7 @@ export function decide(f: VerdictFacts): Verdict {
   } else if (band.band === "quotes") {
     kind = "quotes";
     reason = `No contract covers this, and ${cost} is in the range that needs ${nQuotes}.`;
-    next.push(`Collect ${nQuotes}, with at least one supplier ${rules.basis === "typical" ? "the agency" : rulesOwner(rules)} hasn't used before. The request is drafted in the packet.`, COMING.quotes, `${approver} approves the one chosen.`);
+    next.push(`Collect ${nQuotes}, with at least one supplier ${rules.basis === "typical" ? "the agency" : rulesOwner(rules)} hasn't used before. They can be asked and compared from here.`, `${approver} approves the one chosen.`);
   } else {
     kind = "staff";
     reason = band.band === "quick_buy" ? `${cost} from ${f.supplier ?? "the supplier"}${under} is a quick buy.` : onContract ? `${cost} from ${f.supplier ?? "the supplier"}${under} is already on contract, so no new quotes are needed.` : `${cost} from ${f.supplier ?? "the supplier"} is under the amount that needs quotes.`;
@@ -143,7 +159,7 @@ export function decide(f: VerdictFacts): Verdict {
       reason = `Federal or grant money pays for this. ${f.contract ? `Agora has not confirmed that ${f.contract} carries the federal procurement terms, so it doesn't count as ready.` : micro != null ? `${cost} is over the ${usd(micro)} federal micro-purchase threshold, so more than a price is needed.` : "The federal rules may ask for more than this route does."}${joined ? ` It also isn't open to ${who} yet.` : ""}`;
       rule = micro != null && total != null && total > micro ? `Federal money brings the federal procurement standard, above a ${usd(micro)} micro-purchase threshold.` : "Federal money brings the federal procurement standard: a contract counts only when its own text carries the federal terms.";
       approver = "Purchasing";
-      next.splice(0, next.length, f.contract ? "Send the packet to purchasing. It lists which federal clauses the contract's own text carries." : "Send the packet to purchasing, which decides how the federal rules apply.", "Purchasing confirms the federal terms before anything is ordered.", ...(joined ? [COMING.agreement] : []));
+      next.splice(0, next.length, f.contract ? "Send the packet to purchasing. It lists which federal clauses the contract's own text carries." : "Send the packet to purchasing, which decides how the federal rules apply.", "Purchasing confirms the federal terms before anything is ordered.", ...(joined && f.join ? [`A participation agreement with ${f.join.coop} is drafted in the packet, to record once it is signed.`] : []));
     } else {
       notes.push("Federal or grant money pays for this, so the quotes or the bid have to meet the federal procurement standard as well as the agency's.");
     }
@@ -158,9 +174,10 @@ export function decide(f: VerdictFacts): Verdict {
     } else next.push("Purchasing also answers whether federal or grant money pays for it.");
   } else if (f.funding === "not_sure") next.push("Purchasing also answers whether federal or grant money pays for it.");
 
+  if (f.quotes?.chosen?.valid_until && f.quotes.chosen.valid_until < new Date().toISOString().slice(0, 10)) notes.push(`${whose(f.supplier ?? "The supplier")} quote was valid until ${f.quotes.chosen.valid_until}. Ask for a new one before ordering.`);
   if (f.closest) notes.push(`The closest item on file is “${f.closest}”. Confirm it is what is needed before buying.`);
   if (!f.buyer) notes.push("No agency is selected. These are typical limits, and which contracts are open depends on the agency.");
-  return { kind, label: VERDICT_LABEL[kind], cover: f.cover, total, reason, rule, rule_basis: BASIS[rules.basis], approver, next, notes, state_warnings: stateCheck(rules, f.state, f.buyer?.entity_type ?? "municipality") };
+  return { kind, label: VERDICT_LABEL[kind], join: (f.cover === "join" && f.join) || null, cover: f.cover, total, reason, rule, rule_basis: BASIS[rules.basis], approver, next, notes, state_warnings: stateCheck(rules, f.state, f.buyer?.entity_type ?? "municipality") };
 }
 
 /** The request's route in one value, kept with what was sent to purchasing so a later change shows. */
@@ -190,6 +207,14 @@ export function resultsVerdict(results: Results, plan: Plan, rules: RuleSet, fun
 }
 
 export function resultsFacts(results: Results, plan: Plan, rules: RuleSet, funding?: FundingAnswer | null): VerdictFacts {
+  const facts = routeFacts(results, plan, rules, funding);
+  const quotes = currentQuotes(results.request);
+  if (!quotes?.chosen) return { ...facts, quotes };
+  const { supplier, total } = quotes.chosen;
+  return quotes.on_contract ? { ...facts, quotes, supplier, total, closest: null } : { ...facts, quotes, supplier, total, closest: null, cover: "off_contract", contract: null, contract_name: null, coop: null };
+}
+
+function routeFacts(results: Results, plan: Plan, rules: RuleSet, funding?: FundingAnswer | null): VerdictFacts {
   const base = { rules, buyer: results.buyer, item: results.request.parsed.item, funding: funding ?? null, state: stateText(results) };
   const none: VerdictFacts = { ...base, total: null, cover: "none", contract: null, supplier: null, coop: null };
   const first = plan.lines[0];
@@ -199,14 +224,14 @@ export function resultsFacts(results: Results, plan: Plan, rules: RuleSet, fundi
   }
   const pick = results.request.pick;
   if (pick && plan.routes.some((r) => r.kind === "priced"))
-    return { ...base, total: plan.total, cover: pick.usable === false ? "join" : "open", contract: `${whose(pick.supplier)} ${pick.program} ${pick.contract_number}`, contract_name: `${pick.program} ${pick.contract_number}`, supplier: pick.supplier, coop: pick.program, access: pick.access ?? null };
+    return { ...base, total: plan.total, cover: pick.usable === false ? "join" : "open", contract: `${whose(pick.supplier)} ${pick.program} ${pick.contract_number}`, contract_name: `${pick.program} ${pick.contract_number}`, supplier: pick.supplier, coop: pick.program, access: pick.access ?? null, join: pick.join ? { coop_id: pick.join, coop: pick.program } : null };
   // The agency's own contract, priced by its own terms, comes before anyone else's.
   const own = results.own_contracts[0];
   if (own) return { ...none, cover: "open", contract: `${own.vendor}'s contract ${own.contract_number}`, supplier: own.vendor };
   const lead = plan.routes.find((r) => r.recommended && r.hits.length);
   if (lead) {
     const h = lead.hits[0];
-    return { ...none, cover: lead.kind === "join" ? "join" : "open", contract: `${whose(h.supplier)} ${[h.coop, h.contract_number].filter(Boolean).join(" ")}${h.contract_number ? "" : " contract"}`, supplier: h.supplier, coop: h.program === "state" ? null : h.coop, access: h.reason };
+    return { ...none, cover: lead.kind === "join" ? "join" : "open", contract: `${whose(h.supplier)} ${[h.coop, h.contract_number].filter(Boolean).join(" ")}${h.contract_number ? "" : " contract"}`, supplier: h.supplier, coop: h.program === "state" ? null : h.coop, access: h.reason, join: lead.kind === "join" && h.program !== "state" && h.coop_id !== "coop_naspo" ? { coop_id: h.coop_id, coop: h.coop } : null };
   }
   const open = results.contract_leads.find((c) => c.eligible);
   if (open) return { ...none, cover: "open", contract: `${whose(open.supplier)} ${open.vehicle} ${open.contract_number}`, supplier: open.supplier };
@@ -235,6 +260,8 @@ const round = (n: number) => Math.round(n * 100) / 100;
 
 /** The second and third options on the results page, each with why it ranks lower. */
 export function resultsOthers(results: Results, plan: Plan, verdict: Pick<Verdict, "kind" | "cover">): RankedOther[] {
+  // Once a quote is chosen the comparison is between quotes, and the packet shows them all.
+  if (currentQuotes(results.request)?.chosen) return [];
   const chosen = shopperCandidates(results).find((o) => o.listing.id === plan.lines[0]?.listing_id);
   const out: RankedOther[] = [];
   for (const o of results.groups.flatMap((g) => g.options)) {

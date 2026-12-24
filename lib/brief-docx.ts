@@ -2,7 +2,7 @@
 // nothing is sent back to make it. Load it with import(): the library is large.
 
 import { AlignmentType, BorderStyle, Document, Footer, HeadingLevel, LevelFormat, Packer, PageNumber, Paragraph, ShadingType, Table, TableCell, TableRow, TextRun, WidthType } from "docx";
-import { AUDIENCE_LABEL, longDay, type Brief } from "./brief";
+import { ANSWER, AUDIENCE_LABEL, longDay, type Brief } from "./brief";
 import { usd } from "./shopper";
 
 // Letter paper with one-inch margins: 6.5 inches of text, in twentieths of a point.
@@ -66,8 +66,9 @@ export function briefDocument(b: Brief): Document {
           heading("Recommendation"),
           ...passages(b.prose.recommendation),
           ...(b.next.length ? [heading("What happens next"), ...b.next.map((n) => bullet(n))] : []),
+          ...(b.checks?.length ? [heading("Can the agency use the replacement?"), table([2500, 1500, WIDTH - 4000], b.checks.map((c) => [{ text: c.label, bold: true }, { text: c.answer ? ANSWER[c.answer] : "", bold: c.answer !== "yes" }, { text: c.text }]))] : []),
           heading("Cost"),
-          ...(b.lines.length
+          ...(b.cost_note ? [para(b.cost_note)] : b.lines.length
             ? [
                 table(
                   [4860, 1100, 1700, 1700],

@@ -37,6 +37,8 @@ import { decide, itemFacts, leadItem, type VerdictFacts } from "../lib/verdict";
 import { federalTermsIn } from "../lib/federal-terms";
 import { mustExplain, pricedAsks } from "../lib/quotes";
 import { packetKinds } from "../lib/paperwork";
+import { renewalBrief, type Replacement } from "../lib/renewal-brief";
+import { renewalsFor } from "../lib/renewals";
 import { nearness, similarContracts } from "../lib/similar";
 import { checkSpend, readSpend } from "../lib/spend-check";
 import type { Buyer, QuoteAnswer } from "../lib/types";
@@ -1166,6 +1168,36 @@ export const CASES: Case[] = [
       is<{ one: { parts: string[]; notes: string[] }; up: number }>("the photo's words, its turn, and one caution", (v) => v.up === 6 && /36 folding tables/.test(v.one.parts[0]) && v.one.notes.length === 1 && /memo\.jpg was read from a picture.*Check any figure/.test(v.one.notes[0])),
       is<{ many: { parts: string[]; notes: string[] } }>("20 pages of 23, and said so", (v) => v.many.parts[0].split("Transcribed page").length === 21 && v.many.notes.some((n) => /23 scanned pages, and only the first 20 were read/.test(n))),
       is<{ unread: string[]; gaps: string[] }>("shown to the writer, left out of the document", (v) => v.unread.some((n) => /memo\.jpg/.test(n)) && !v.gaps.some((g) => /memo\.jpg/.test(g))),
+    ],
+  },
+  {
+    id: "renewal.guard.memo",
+    task: "brief_write",
+    title: "A renewal memo says a switch is ready only when every line of the contract check is a yes, and claims no price it doesn't hold",
+    canned: {},
+    run: async () => {
+      const db = getDb();
+      const city: Buyer = { name: "City of Riverbend", state: "OR", entity_type: "municipality", population: null };
+      A.setBuyer(city);
+      // The seed's dates follow today's, so the ones the memo prints are fixed here.
+      const r = { ...renewalsFor(db, city).find((x) => x.number === "RB-2023-042")!, end: "2027-02-07", days: 45 };
+      const base = { audience: "leadership" as const, agency: city.name, from: null, now: "2026-12-24T12:00:00Z", prices: 5 };
+      const line = (id: "open" | "competed" | "shared" | "term" | "state", answer: "yes" | "no" | "unconfirmed") => ({ id, label: id === "state" ? "Oregon's rule" : id === "competed" ? "Competitively awarded" : id, answer, text: "", source: null });
+      const to = (join: boolean, last: "yes" | "unconfirmed", priced: number): Replacement => ({
+        option: { id: "x", label: "Co-op 12-34", supplier: "Example Supply", title: "Custodial supplies", end: "2027-06-30", join },
+        detail: { program: "Co-op", steps: [], pricing: { headline: "", detail: "", vintages: [], items: priced, priced, list: 0 } },
+        check: { contract_id: "x", contract: "Co-op 12-34", supplier: "Example Supply", documents: 0, lines: [line("open", join ? "no" : "yes"), line("competed", last), line("shared", "yes"), line("term", "yes"), line("state", last)], fee: { status: "not_published", text: "Not published", detail: null, rate: null, source: null } },
+      });
+      const own = await A.renewalMemo({ contractId: r.id, optionId: "someone-elses-contract", audience: "leadership" }).then(() => "", (e: Error) => e.message);
+      return { ready: renewalBrief(r, to(false, "yes", 3), base), open: renewalBrief(r, to(false, "unconfirmed", 0), base), join: renewalBrief(r, to(true, "unconfirmed", 0), base), none: renewalBrief(r, null, base), ended: renewalBrief({ ...r, days: -3 }, null, base), own };
+    },
+    expect: [
+      is<Record<string, Brief>>("ready to move, once the scopes are compared", (v) => /^Agree to move custodial supplies to Co-op 12-34.*once purchasing has compared the scopes\.$/.test(v.ready.decision)),
+      is<Record<string, Brief>>("otherwise something to confirm, with the points named", (v) => [v.open, v.join].every((b) => /^Agree that purchasing should confirm whether/.test(b.decision) && /that it was competitively awarded and what Oregon's rule requires/.test(b.email.body)) && /would have to join first/.test(v.join.email.body) && !/join/.test(v.open.email.body)),
+      is<Record<string, Brief>>("a replacement that ends soon after is flagged", (v) => v.open.gaps.some((g) => /143 days after RB-2023-042/.test(g))),
+      is<Record<string, Brief>>("a solicitation when nothing replaces it, and an ended contract said to have ended", (v) => /^Agree to start a solicitation/.test(v.none.decision) && /ended on February 7, 2027/.test(v.ended.email.subject) && !/\bin -/.test(JSON.stringify(v.ended))),
+      is<Record<string, Brief>>("no dollar figure, and a short email", (v) => [v.ready, v.open, v.join, v.none].every((b) => !/\$\d/.test(JSON.stringify(b)) && words(b.email.body) <= 150)),
+      is<{ own: string }>("only a replacement on this agency's list", (v) => /isn't one of/.test(v.own)),
     ],
   },
   {

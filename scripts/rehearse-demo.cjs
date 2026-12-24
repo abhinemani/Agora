@@ -354,8 +354,15 @@ require('fs').mkdirSync(OUT, { recursive: true });
     if (/Sample Person/.test(said)) throw new Error('a cardholder name reached the page');
     await p.goto(B + '/procurement'); const radar = p.locator('[data-renewals]'); await radar.waitFor({ timeout: 60000 });
     if (!/RB-2023-042/.test(await radar.innerText())) throw new Error("Riverbend's custodial contract is not among the renewals");
+    // The email and the memo for the first of them, for a replacement and then for a solicitation.
+    await radar.locator('a:has-text("Write the email and the memo")').first().click(); const memo = p.locator('[data-brief]'); await memo.waitFor({ timeout: 60000 });
+    const subject = memo.locator('input').first(); if (!/^Decision needed: .* contract ends on /.test(await subject.inputValue())) throw new Error('the renewal email has no subject');
+    for (const re of [/RB-2023-042/, /Can the agency use the replacement\?/, /Not confirmed/, /the scopes have not been compared/]) if (!re.test(await memo.innerText())) throw new Error(`the renewal memo is missing ${re}`);
+    const [doc] = await Promise.all([p.waitForEvent('download', { timeout: 60000 }), memo.locator('button:has-text("Download for Word")').click()]);
+    if (!/Can the agency use the replacement\?[\s\S]*Competitively awarded/.test((await require('mammoth').extractRawText({ path: await doc.path() })).value)) throw new Error('the renewal document is missing the check');
+    await p.locator('label:has-text("A new solicitation") input').check(); await p.locator('h1:has-text("Agree to start a solicitation")').waitFor({ timeout: 60000 });
     await role('Buyer');
-    return 'spending grouped, one price compared, renewals listed';
+    return 'spending grouped, one price compared, renewals listed, and a memo written for one';
   });
 
   await step(27, 'PB-2: a computed price: list less the contract discount, said to be computed, with the supplier to confirm it first', async () => {

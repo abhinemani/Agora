@@ -141,6 +141,7 @@
     "quote.live.messy-layout": "pass",
     "quote.live.sample": "pass",
     "quotes.guard.chosen": "pass",
+    "renewal.guard.memo": "pass",
     "request.guard.logged": "pass",
     "request.guard.unknown-department": "pass",
     "request.live.dozen": "pass",

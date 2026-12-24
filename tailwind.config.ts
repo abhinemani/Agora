@@ -24,9 +24,10 @@ export default {
       // Every color is a CSS variable from app/theme.css, so light and dark both come
       // from the generated palette. The <alpha-value> keeps opacity modifiers working.
       // brand and onbrand are the exception: the navy bands stay navy in dark mode, so their text stays light with them.
+      // sky, sand and box are the home page's other fields (USWDS accent tints), fixed the same way, with brand-deep text on them.
       colors: {
         ...toVars(us.palette),
-        brand: { DEFAULT: "rgb(15 61 115 / <alpha-value>)", deep: "rgb(22 46 81 / <alpha-value>)", line: "rgb(74 108 155 / <alpha-value>)" },
+        brand: { DEFAULT: "rgb(15 61 115 / <alpha-value>)", deep: "rgb(22 46 81 / <alpha-value>)", line: "rgb(74 108 155 / <alpha-value>)", sky: "rgb(151 212 234 / <alpha-value>)", sand: "rgb(242 228 212 / <alpha-value>)", box: "rgb(255 188 120 / <alpha-value>)" },
         onbrand: { DEFAULT: "rgb(255 255 255 / <alpha-value>)", soft: "rgb(211 227 246 / <alpha-value>)" },
       },
       fontFamily: {

@@ -6,13 +6,12 @@ import { useEffect, useRef, useState } from "react";
 import { BlueprintBackdrop, SearchFrame } from "@/components/BlueprintBackdrop";
 import { BuyerPicker } from "@/components/BuyerPicker";
 import { FrontDoor } from "@/components/FrontDoor";
-import { EXAMPLE_REQUEST, HeroPreview } from "@/components/HeroPreview";
+import { HomeStory } from "@/components/HomeStory";
 import { Arrow, Search } from "@/components/icons";
 import { useStore } from "@/components/store";
 import { useTotals } from "@/components/totals";
 import { ErrorNote, Loading } from "@/components/ui";
 import type { Request } from "@/lib/types";
-import { CATEGORIES } from "@/lib/types";
 import { EXAMPLES, fromSearch, requestKind, toSearch, type FrontDoorUrl } from "@/lib/front-door";
 
 export default function Home() {
@@ -84,10 +83,6 @@ export default function Home() {
       />
     );
 
-  const categories = CATEGORIES.map((c) => ({ c, count: new Set(db.listings.filter((l) => l.category === c).map((l) => l.family ?? l.id)).size + (totals?.categories.find((x) => x.name === c)?.products ?? 0) }))
-    .filter((x) => x.count > 0 && x.c !== "Other")
-    .sort((a, b) => b.count - a.count)
-    .slice(0, 6);
   const buyer = db.session.buyer;
 
   return (
@@ -169,38 +164,17 @@ export default function Home() {
         </div>
       </section>
 
-      {/* What comes back, shown rather than told. */}
-      <section className="mt-14 grid grid-cols-1 items-center gap-10 md:grid-cols-[minmax(0,1fr)_minmax(0,1.1fr)] md:gap-14">
-        <div>
-          <h2 className="text-heading-xl font-bold leading-tight text-ink">One request in. The answer and the paperwork out.</h2>
-          <p className="mt-3 text-body-sm leading-relaxed text-base-darker">
-            Agora reads the request, checks the agency&apos;s buying rules and the contracts it can use, and drafts what the purchase needs.
-          </p>
-          <p className="mt-3 text-body-sm leading-relaxed text-base-darker">When purchasing has to step in, the request reaches them with the details already filled in.</p>
-          <Link href="/guide#verdict" className="mt-3 inline-flex min-h-[44px] items-center gap-1 text-ui-xs font-bold text-primary hover:underline">
-            See the four possible answers <Arrow className="h-4 w-4" />
-          </Link>
-        </div>
-        <HeroPreview db={db} onRun={() => submit(EXAMPLE_REQUEST)} />
-      </section>
-
-      {/* For anyone who would rather look around: one row. */}
-      <section className="mt-14">
-        <div className="flex items-end justify-between gap-4">
-          <h2 className="text-heading-lg font-bold text-ink">Browse by category</h2>
-          <Link href="/browse" className="text-ui-xs font-bold text-primary hover:underline">
-            See everything
-          </Link>
-        </div>
-        <div className="mt-4 grid grid-cols-2 border-l border-t border-base-lighter sm:grid-cols-3 lg:grid-cols-6">
-          {categories.map(({ c, count }) => (
-            <Link key={c} href={`/browse?cat=${encodeURIComponent(c)}`} className="group border-b border-r border-base-lighter bg-white px-4 py-3.5 no-underline hover:bg-primary-lighter/40">
-              <span className="block text-ui-2xs font-bold text-ink group-hover:text-primary">{c}</span>
-              <span className="block text-ui-3xs tabular-nums text-base-dark">{count.toLocaleString()} products</span>
-            </Link>
-          ))}
-        </div>
-      </section>
+      <HomeStory
+        db={db}
+        onSearch={(q) => {
+          setText(q);
+          void submit(q);
+        }}
+        onTop={() => {
+          window.scrollTo(0, 0);
+          input.current?.focus({ preventScroll: true });
+        }}
+      />
     </div>
   );
 }

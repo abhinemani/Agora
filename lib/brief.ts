@@ -5,7 +5,7 @@
 
 import type { Packet } from "./packet";
 import { usd } from "./shopper";
-import type { FundingAnswer } from "./types";
+import type { CheckAnswer, FundingAnswer } from "./types";
 
 export const AUDIENCES = ["leadership", "council", "finance", "purchasing"] as const;
 export type Audience = (typeof AUDIENCES)[number];
@@ -56,7 +56,8 @@ export interface BriefProse {
 }
 
 export interface Brief {
-  request_id: string;
+  /** Null for a brief about a contract that is ending, which has no request and no packet. */
+  request_id: string | null;
   audience: Audience;
   agency: string | null;
   from: string | null;
@@ -70,6 +71,10 @@ export interface Brief {
   lines: { title: string; quantity: number; unit: string; unit_price: number; amount: number }[];
   total: number | null;
   price_basis: string;
+  /** Said in place of the cost table, where there is nothing to add up. */
+  cost_note?: string;
+  /** The contract check, line by line, for a contract that would replace another. */
+  checks?: { label: string; answer: CheckAnswer | null; text: string }[];
   options: { label: string; why: string }[];
   next: string[];
   gaps: string[];
@@ -81,6 +86,8 @@ export interface Brief {
   log_id?: string;
   built_at: string;
 }
+
+export const ANSWER: Record<CheckAnswer, string> = { yes: "Yes", no: "No", unconfirmed: "Not confirmed" };
 
 /** An email stays short enough to be read on a phone. */
 export const EMAIL_WORDS = 150;

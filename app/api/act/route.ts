@@ -72,6 +72,7 @@ const handlers: Record<ActionName, Handler> = {
   draftSolicitation: (b) => A.draftSolicitation(b.requestId),
   publishSolicitation: (b) => A.publishSolicitation(b.draft),
   renewals: () => A.renewals(),
+  renewalMemo: (b) => A.renewalMemo(b),
   startRenewal: (b) => A.startRenewal(b.contractId),
   listAward: (b) => A.listAward(b.solicitationId),
   publishContract: (b) => A.publishContract(b),
@@ -126,6 +127,7 @@ const WHY: [RegExp, string][] = [
   [/packet/i, "share this packet by link"],
   [/quote/i, "ask for quotes"],
   [/join|invite|membership|coop/i, "work with purchasing on co-ops"],
+  [/renewalMemo/, "plan for a contract that is ending"],
   [/solicitation|award|renewal|rfp/i, "build a solicitation"],
   [/reset/i, "reset the demo"],
 ];

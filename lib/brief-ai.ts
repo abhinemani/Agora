@@ -38,6 +38,12 @@ export interface Reading {
 
 const flat = (s: string) => s.toLowerCase().replace(/[\u2018\u2019]/g, "'").replace(/[\u201c\u201d]/g, '"').replace(/[\u2010-\u2015]/g, "-").replace(/\s+/g, " ").trim();
 const figures = (s: string) => [...s.matchAll(/\d[\d,]*(?:\.\d+)?/g)].map((m) => m[0].replace(/,/g, "").replace(/\.$/, ""));
+/** Notes with their short amounts also written out, so "$15k" and "$15,000" are the same figure to every check. */
+const spelledOut = (s: string) =>
+  s.replace(/(\$\s?)?(\d[\d,]*(?:\.\d+)?)\s?(k|thousand|m|mm|million)\b/gi, (all, dollar: string | undefined, n: string, size: string) => {
+    const full = Math.round(Number(n.replace(/,/g, "")) * (/^(k|thousand)$/i.test(size) ? 1_000 : 1_000_000));
+    return `${all} (${dollar ? "$" : ""}${full.toLocaleString("en-US")})`;
+  });
 const ONES = "zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen".split(" ");
 const TENS = "twenty thirty forty fifty sixty seventy eighty ninety".split(" ");
 const GROUPS: Record<string, number> = { couple: 2, pair: 2, pairs: 2, dozen: 12, hundred: 100, thousand: 1000 };
@@ -100,13 +106,13 @@ export async function readMaterial(material: string, departments: string[]): Pro
     discarded(out, "The answer was empty", shown);
     return null;
   }
-  const loose = figures(`${out.need} ${out.item}`).find((n) => !figures(material).includes(n));
+  const loose = figures(`${out.need} ${out.item}`).find((n) => !figures(spelledOut(material)).includes(n));
   if (loose && loose !== String(out.quantity)) {
     discarded(out, `figure ${loose} isn't in the material`, shown);
     return null;
   }
   const asked = out.said.slice(0, 8);
-  const said = asked.filter((s) => holds(s.quote) && s.point.trim() && figures(s.point).every((n) => figures(s.quote).includes(n)));
+  const said = asked.filter((s) => holds(s.quote) && s.point.trim() && figures(spelledOut(s.point)).every((n) => figures(spelledOut(s.quote)).includes(n)));
   const quantity = out.quantity && out.quantity > 0 && quantitiesIn(material).has(out.quantity) ? out.quantity : null;
   const deadline = out.deadline && holds(out.deadline) ? out.deadline.trim() : null;
   const funding = out.funding && holds(out.funding_quote) ? out.funding : null;
@@ -156,7 +162,7 @@ export function briefProblem(o: { subject: string; email: string; situation: str
   if (!o.subject.trim() || !o.email.trim() || !o.situation.trim() || !o.recommendation.trim()) return "a part was empty";
   if (words(o.email) > EMAIL_WORDS + 10) return `the email ran to ${words(o.email)} words`;
   const { said, ...records } = draft;
-  const quotes = said.map((s) => `${s.point} ${s.quote}`).join("\n");
+  const quotes = spelledOut(said.map((s) => `${s.point} ${s.quote}`).join("\n"));
   const off = ungrounded(all, [], { records, quotes }, []);
   if (off) return off;
   // A figure only the person gave has to be said to be theirs, in the sentence that uses it.

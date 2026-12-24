@@ -10,7 +10,7 @@
 // linked to more than one contract is passed over, since its rows can't be pinned to one supplier.
 //
 // It runs on the server when AGORA_PRICE_SHEETS is set: "sample" reads 25 NJSTART and 15 OregonBuys sheets and reports
-// the yield; "all" reads every one not read yet; a number ("500") reads that many not read yet, then stops. Rows go to the doc_prices table, /api/docs/status reports progress
+// the yield; "long" reads again only the long sheets read before each part carried the headings; "all" reads every one not read yet; a number ("500") reads that many not read yet, then stops. Rows go to the doc_prices table, /api/docs/status reports progress
 // under price_sheets, and /api/docs/prices exports the rows for npm run import:doc-prices. Server-only.
 
 import * as z from "zod/v4";
@@ -234,10 +234,10 @@ async function schema(): Promise<boolean> {
   return true;
 }
 
-/** Start the price-sheet reading if AGORA_PRICE_SHEETS asks for it ("sample", "all", "restore" or a number of sheets). */
+/** Start the price-sheet reading if AGORA_PRICE_SHEETS asks for it ("sample", "long", "all", "restore" or a number of sheets). */
 export function startPriceSheets(): void {
   const mode = process.env.AGORA_PRICE_SHEETS ?? "";
-  if (!(["sample", "all", "restore"].includes(mode) || /^\d+$/.test(mode)) || state.phase !== "off" || !pool()) return;
+  if (!(["sample", "long", "all", "restore"].includes(mode) || /^\d+$/.test(mode)) || state.phase !== "off" || !pool()) return;
   state.mode = mode;
   state.phase = "waiting";
   setTimeout(() => {
@@ -255,8 +255,9 @@ interface Sheet { url: string; contract_id: string; program: string; label: stri
 /** "sample", "all", a number of sheets not yet read ("500"), after which the run stops, or "restore": the unread
  * sheets that come before the last sheet read in the reading order (md5 of the URL). Every run takes sheets in that
  * order, so those are sheets whose rows were cleared and never read again (on November 15 a re-read was stopped after
- * it had cleared 159 sheets). */
-type Mode = "sample" | "all" | "restore" | `${number}`;
+ * it had cleared 159 sheets). "long" reads no new sheets: only those whose stored rows came from a long sheet read
+ * without its headings, which the importer leaves out. */
+type Mode = "sample" | "long" | "all" | "restore" | `${number}`;
 export async function runPriceSheets(mode: Mode): Promise<void> {
   if (!modelOn()) {
     state.phase = "off";
@@ -280,10 +281,19 @@ export async function runPriceSheets(mode: Mode): Promise<void> {
   ).rows;
   const fresh = found.filter((s) => isPriceSheet(s.label));
   // Sheets read before list prices were kept, whose list prices were dropped: read again, ahead of the rest and not
-  // counted against a number of sheets. Each one's old rows are cleared just before it is read (readOne), so a run
-  // stopped part way loses nothing.
+  // counted against a number of sheets. Each one's old rows are replaced in one transaction once it is read (readOne),
+  // so a run stopped part way loses nothing.
   const LIST_DROPPED = "a list price, not what a buyer pays";
-  const again = (await p.query<{ url: string }>(`select url from doc_price_reads where dropped ? $1`, [LIST_DROPPED])).rows.map((r) => r.url);
+  const again = (
+    mode === "long"
+      ? await p.query<{ url: string }>(
+          `select u.url from doc_urls u join doc_pages d on d.hash = u.hash
+           where u.url in (select url from doc_prices group by url having not bool_or(headed))
+           group by u.url having sum(length(d.text)) + count(*) - 1 > $1`,
+          [CHUNK],
+        )
+      : await p.query<{ url: string }>(`select url from doc_price_reads where dropped ? $1`, [LIST_DROPPED])
+  ).rows.map((r) => r.url);
   let reread: Sheet[] = [];
   if (again.length) {
     reread = (
@@ -293,11 +303,11 @@ export async function runPriceSheets(mode: Mode): Promise<void> {
         [again],
       )
     ).rows;
-    console.log(`[prices] reading ${reread.length} sheets again for their list prices`);
+    console.log(`[prices] reading ${reread.length} sheets again (${mode === "long" ? "long sheets, with their headings" : "for their list prices"})`);
   }
   const all = fresh;
   const sheets =
-    [...reread, ...(mode === "restore" ? all.filter((s) => s.before_last) : mode === "sample" ? [...all.filter((s) => s.program === "NJSTART").slice(0, 25), ...all.filter((s) => s.program === "OregonBuys").slice(0, 15)] : mode === "all" ? all : all.slice(0, Number(mode)))];
+    mode === "long" ? reread : [...reread, ...(mode === "restore" ? all.filter((s) => s.before_last) : mode === "sample" ? [...all.filter((s) => s.program === "NJSTART").slice(0, 25), ...all.filter((s) => s.program === "OregonBuys").slice(0, 15)] : mode === "all" ? all : all.slice(0, Number(mode)))];
   state.planned = sheets.length;
   state.phase = "reading";
   console.log(`[prices] reading ${sheets.length} price sheets (${mode})`);
@@ -319,10 +329,8 @@ export async function runPriceSheets(mode: Mode): Promise<void> {
 
 async function readOne(s: Sheet, sample: boolean, again = false): Promise<void> {
   const p = pool()!;
-  // A sheet read again: its old rows go just before it is read, so the new reading replaces them.
-  if (again) await p.query(`delete from doc_prices where url = $1`, [s.url]);
-  const record = (fields: { rows?: number; proposed?: number; dropped?: Record<string, number>; error?: string }) =>
-    p.query(
+  const record = (fields: { rows?: number; proposed?: number; dropped?: Record<string, number>; error?: string }, q: Pick<typeof p, "query"> = p) =>
+    q.query(
       `insert into doc_price_reads (url, contract_id, program, label, sample, rows, proposed, dropped, error) values ($1, $2, $3, $4, $5, $6, $7, $8, $9)
        on conflict (url) do update set rows = excluded.rows, proposed = excluded.proposed, dropped = excluded.dropped, error = excluded.error, read_at = now()`,
       [s.url, s.contract_id, s.program, s.label, sample, fields.rows ?? 0, fields.proposed ?? 0, JSON.stringify(fields.dropped ?? {}), fields.error ?? null],
@@ -355,18 +363,33 @@ async function readOne(s: Sheet, sample: boolean, again = false): Promise<void> 
   const off = offColumn(got.rows, catalogAwardedPrices(s.contract_id));
   if (off) {
     state.off_column++;
+    await p.query(`delete from doc_prices where url = $1`, [s.url]);
     await record({ proposed: got.proposed, error: `read the wrong column: ${off.item} at ${off.price} against the award's ${off.awarded}` });
     return;
   }
+  // No part answered (the API is down or out of credit): the old rows stay, and the next run finds the sheet again.
+  if (again && !got.rows.length && got.failed_runs) throw new Error(`${s.label}: ${got.failed_runs} part(s) unanswered, none read`);
   state.proposed += got.proposed;
   for (const [k, v] of Object.entries(got.dropped)) state.dropped[k] = (state.dropped[k] ?? 0) + v;
-  for (const [n, r] of got.rows.entries())
-    await p.query(
-      `insert into doc_prices (url, contract_id, program, label, n, item, sku, unit, price, basis, note, line, model, headed) values ($1, $2, $3, $4, $5, $6, $7, $8, $9, $10, $11, $12, $13, true) on conflict (url, n) do nothing`,
-      [s.url, s.contract_id, s.program, s.label, n, r.item, r.sku, r.unit, r.price, r.basis, r.note, r.line, SCAN_MODEL],
-    );
+  // The new rows replace the old in one transaction, so a restart leaves a sheet with one reading or the other.
+  const c = await p.connect();
+  try {
+    await c.query("begin");
+    await c.query(`delete from doc_prices where url = $1`, [s.url]);
+    for (const [n, r] of got.rows.entries())
+      await c.query(
+        `insert into doc_prices (url, contract_id, program, label, n, item, sku, unit, price, basis, note, line, model, headed) values ($1, $2, $3, $4, $5, $6, $7, $8, $9, $10, $11, $12, $13, true) on conflict (url, n) do nothing`,
+        [s.url, s.contract_id, s.program, s.label, n, r.item, r.sku, r.unit, r.price, r.basis, r.note, r.line, SCAN_MODEL],
+      );
+    await record({ rows: got.rows.length, proposed: got.proposed, dropped: got.dropped, error: got.failed_runs ? `${got.failed_runs} part(s) unanswered` : undefined }, c);
+    await c.query("commit");
+  } catch (e) {
+    await c.query("rollback").catch(() => undefined);
+    throw e;
+  } finally {
+    c.release();
+  }
   state.rows += got.rows.length;
-  await record({ rows: got.rows.length, proposed: got.proposed, dropped: got.dropped, error: got.failed_runs ? `${got.failed_runs} part(s) unanswered` : undefined });
 }
 
 /** Progress and yield, for /api/docs/status. */

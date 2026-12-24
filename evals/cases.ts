@@ -17,7 +17,7 @@
 // anyone has done in the app. When a prompt or a check changes, add a case
 // here for whatever it was changed to fix.
 
-import { discountFor, isComputed, lessDiscount, readDiscountLine } from "../lib/discounts";
+import { discountFor, isComputed, lessDiscount, readDiscountLine, sheetPriceIs } from "../lib/discounts";
 import { readFileSync, rmSync } from "node:fs";
 import { join } from "node:path";
 import * as A from "../lib/actions";
@@ -40,7 +40,7 @@ import { packetKinds } from "../lib/paperwork";
 import { nearness, similarContracts } from "../lib/similar";
 import { checkSpend, readSpend } from "../lib/spend-check";
 import type { Buyer, QuoteAnswer } from "../lib/types";
-import { offColumn } from "../lib/price-check";
+import { notAPrice, offColumn } from "../lib/price-check";
 import { fitKey } from "../lib/dive-memo";
 import { gunzipSync } from "node:zlib";
 import { EXAMPLES, foldVariants, requestKind, sizeOf } from "../lib/front-door";
@@ -1747,6 +1747,45 @@ export const CASES: Case[] = [
       is<Record<string, unknown>>("no price line, two discounts, no discount, a markup or no brand: nothing is computed", (v) => (v.none as unknown[]).every((x) => x === null) && v.markup === null),
       is<Record<string, unknown>>("to the cent, and every one in the catalog is its list price less its discount", (v) => JSON.stringify(v.cents) === "[130.9,8.89,101.72]" && (v.computed as number) > 200 && v.wrong === 0),
       is<Record<string, unknown>>("staff can buy on it, and confirming the price comes first", (v) => v.kind === "staff" && /confirm the price/.test(String(v.next)) && /computed/.test(String(v.note))),
+    ],
+  },
+  {
+    id: "discounts.guard.sheet-basis",
+    task: "dive_read",
+    title: "A price list isn't shown as contract prices where the contract takes a discount off it or adds a markup, and a markup or a quote isn't shown as a price",
+    canned: {},
+    run: async () => {
+      const line = (n: number, brand: string, percent: number, extra = "") => readDiscountLine("con_x", String(n), `Price Line ${n} from the State-Supplied Price Sheet\nBrand: ${brand}\n${extra}`, percent, "https://example.gov");
+      const markup = line(13, "Paris", -30, "Please note that the price listed in the Discount % column is a markup. As such, please apply a 30% markup to the price list pricing.");
+      const lines = [line(20, "Ultrasite", 2), line(7, "Kay Park Recreation", 0), line(8, "Hologic", 5), markup].filter((l) => l !== null);
+      const row = { item: "Bench", note: null, unit: null, line: "62SG $490.00 2 LEG BENCH", basis: "contract_price" };
+      const offers = [...catalogIndex().offeringsByContract.entries()];
+      const sheets = (c: string) => offers.filter(([id]) => id === c).flatMap(([, o]) => o).filter((o) => o.id.startsWith("off_dp_"));
+      return {
+        markup: markup?.percent,
+        is: [
+          sheetPriceIs("Price Line 20 - Fire Rings.xlsx", lines),
+          sheetPriceIs("Price Line 20 - Fire Rings.xlsx", lines, "list"),
+          sheetPriceIs("Price Line 13 Bollards - Paris Price List 2026.pdf", lines),
+          sheetPriceIs("2026 Hologic Price List.pdf", lines),
+          sheetPriceIs("Price Line 7 Kay Park Price Sheet.pdf", lines),
+          sheetPriceIs("NJ Hologic Contract Pricing 2024.xlsx", lines),
+        ],
+        not: [
+          notAPrice(row),
+          notAPrice({ ...row, line: "6BCRRP $1,375.00 QUOTE TABLE FRAME" }),
+          notAPrice({ ...row, item: "Unleaded gasoline", note: "Truck & Trailer Delivery, Portland rack", unit: "Gallon", line: "Gallon PORTLAND 0.029" }),
+          notAPrice({ ...row, basis: "ceiling" }),
+          notAPrice({ ...row, basis: "ceiling", line: "Customization, not to exceed $157.50" }),
+        ],
+        marturano: sheets("con_nj_24-FOOD-118177"),
+        gone: [...sheets("con_nj_24-FOOD-118181"), ...sheets("con_or_9518")].length,
+      };
+    },
+    expect: [
+      is<Record<string, unknown>>("a discount or a markup on the sheet's price line or brand keeps its prices out, unless the sheet was read as a list or says it is contract pricing", (v) => v.markup === -30 && JSON.stringify(v.is) === '["unknown","list","unknown","unknown","price","price"]'),
+      is<Record<string, unknown>>("a quote, a markup over the rack and an unsaid not-to-exceed rate aren't prices", (v) => JSON.stringify(v.not) === "[false,true,true,true,false]"),
+      is<Record<string, unknown>>("in the catalog, the commercial price list shows as computed prices and the markup sheets don't show", (v) => (v.marturano as { vintage: string | null }[]).length > 200 && (v.marturano as { vintage: string | null }[]).every((o) => isComputed(o.vintage)) && v.gone === 0),
     ],
   },
   {

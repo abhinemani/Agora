@@ -28,7 +28,8 @@ const brandWords = (brand: string) => {
 /** What one contract line says: its price line, brand and discount. Null when it names no brand or isn't a discount off a list. */
 export function readDiscountLine(contract: string, item: string, description: string, percent: number, source_url: string): DiscountLine | null {
   const text = description.replace(/[ \t\u00a0]+/g, " ").trim();
-  if (!Number.isFinite(percent) || /mark ?-?up/i.test(text)) return null;
+  // A markup on the price list is kept as a negative percent; a markup on a job's materials is not about a price list.
+  if (!Number.isFinite(percent) || (/mark ?-?up/i.test(text) && !(percent < 0 && /\bmark ?-?up to the price list\b/i.test(text)))) return null;
   const brand = text.match(/\bBrand(?: Name)?s?\s*:?\s+([^\n]+?)\s*(?=\n|$|Region Served|Price List Date|Delivery|Primary Vendor|Secondary Vendor|Volume Discount|Please refer)/i)?.[1]?.trim();
   if (!brand || brand.length > 80) return null;
   const line = text.match(/\bPrice Line\s*(?:\/ ?Category)?\s*#?\s*(\d+)/i)?.[1];
@@ -43,15 +44,30 @@ export function sheetPriceLines(label: string): number[] {
 
 /** The one discount that applies to a price sheet, or null. The sheet's name has to carry the line's brand and, where
  * the name gives price lines, one of them; and every line that fits has to state the same discount. */
-export function discountFor(label: string, lines: DiscountLine[]): DiscountLine | null {
-  const have = new Set(words(label));
+export function discountFor(label: string, lines: DiscountLine[], row = ""): DiscountLine | null {
   const at = sheetPriceLines(label);
+  // A sheet for one numbered price line can carry several brands, each named on its own rows.
+  const have = new Set(words(at.length === 1 ? `${label} ${row}` : label));
   const fits = lines.filter((l) => brandWords(l.brand).every((w) => have.has(w)) && (!at.length || (l.price_line != null && at.includes(l.price_line))));
   // Each price line the sheet covers needs its own stated discount.
   if (at.some((n) => !fits.some((l) => l.price_line === n))) return null;
   const percents = new Set(fits.map((l) => l.percent));
   if (percents.size !== 1) return null;
   return fits[0].percent > 0 && fits[0].percent < 90 ? fits[0] : null;
+}
+
+/** What a price the sheet reader called a contract price can be shown as, on a contract that prices by a percentage of a
+ * price list. "price" when nothing on the contract says otherwise. "list" when a person read the sheet's heading and it
+ * is a list price. "unknown" when the contract takes a discount off this sheet's price line or brand, or adds a markup
+ * to price lists, and nothing shows whether the sheet has it in: that price is not shown at all. */
+export function sheetPriceIs(label: string, lines: DiscountLine[], readAs?: "list"): "price" | "list" | "unknown" {
+  if (readAs) return readAs;
+  // A sheet that says it is the contract's own pricing is taken at its word.
+  if (/\b(contract|net) pric|includes? .*discount/i.test(label)) return "price";
+  const have = new Set(words(label));
+  const at = sheetPriceLines(label);
+  const off = lines.some((l) => l.percent !== 0 && (at.length ? l.price_line != null && at.includes(l.price_line) : brandWords(l.brand).every((w) => have.has(w))));
+  return off ? "unknown" : "price";
 }
 
 /** What a computed price is called wherever one shows. Its vintage opens with "Computed:", which is how pages tell. */

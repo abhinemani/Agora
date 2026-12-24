@@ -1,16 +1,16 @@
 {
  "retrieved": "2026-11-13",
  "served": {
-  "products": 8141,
-  "offerings": 10020
+  "products": 10706,
+  "offerings": 12538
  },
  "before": {
-  "products": 59336,
-  "offerings": 69217,
-  "priced_offerings": 32221
+  "products": 94854,
+  "offerings": 105143,
+  "priced_offerings": 59742
  },
- "products": 51195,
- "offerings": 59197,
+ "products": 84148,
+ "offerings": 92605,
  "by_reason": {
   "peppm": {
    "products": 21413,
@@ -37,24 +37,28 @@
    "offerings": 1635
   },
   "rates": {
-   "products": 3292,
-   "offerings": 6066
+   "products": 4549,
+   "offerings": 7342
   },
   "reviewed_parts": {
-   "products": 4538,
-   "offerings": 4620
+   "products": 5059,
+   "offerings": 5141
   },
   "reviewed_services": {
-   "products": 288,
-   "offerings": 383
+   "products": 290,
+   "offerings": 385
   },
   "not_a_package": {
    "products": 419,
    "offerings": 443
   },
   "reviewed_doubtful": {
-   "products": 552,
-   "offerings": 564
+   "products": 578,
+   "offerings": 590
+  },
+  "unreviewed_sheet": {
+   "products": 31147,
+   "offerings": 31583
   }
  },
  "by_program": {
@@ -71,8 +75,8 @@
    "stashed": 2455
   },
   "NJSTART": {
-   "kept": 2251,
-   "stashed": 3020
+   "kept": 4602,
+   "stashed": 33930
   },
   "Hawaii SPO": {
    "kept": 857,
@@ -103,8 +107,8 @@
    "stashed": 0
   },
   "OregonBuys": {
-   "kept": 282,
-   "stashed": 298
+   "kept": 496,
+   "stashed": 2341
   }
  },
  "reasons": {
@@ -118,6 +122,7 @@
   "reviewed_parts": "Parts and accessories, by the AI review: a component or an add-on of something else (a swing hanger, a copier finisher, a vehicle option)",
   "reviewed_services": "Rates and services, by the AI review: hourly and per-unit rates, installation, training, a study",
   "not_a_package": "Service lines that are not a fixed package, by the packaged-service review: time-based rates, goods mixed with labor, and one agency's own project line items",
-  "reviewed_doubtful": "Products the AI review thought, without confidence, were a part, an accessory, a rate or a service (doubt keeps a product out; it never lets one in)"
+  "reviewed_doubtful": "Products the AI review thought, without confidence, were a part, an accessory, a rate or a service (doubt keeps a product out; it never lets one in)",
+  "unreviewed_sheet": "Lines the server read from the state programs' price sheets that the AI review has not coded yet: mostly plumbing parts, uniform sizes and lab supplies"
  }
 }

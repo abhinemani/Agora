@@ -5,7 +5,7 @@
 //
 //   npm run fetch:njstart-discounts
 //
-// Writes seed/catalog/source/discounts/njstart.json. Lines that state no discount, or a markup, are kept: they stop a
+// Writes seed/catalog/source/discounts/njstart.json. Lines that state no discount, or a markup (a negative percent), are kept: they stop a
 // computed price where two lines for a brand disagree (lib/discounts.ts).
 
 import { readFileSync, writeFileSync } from "node:fs";
@@ -32,7 +32,7 @@ export function linesOf(html: string): Row[] {
   return out;
 }
 
-async function page(number: string, n: number): Promise<string> {
+export async function page(number: string, n: number): Promise<string> {
   for (let tries = 0; ; tries++) {
     const res = await fetch(`${BASE}?docId=${encodeURIComponent(number)}&releaseNbr=0&external=true&parentUrl=close&currentPage=${n}`, { signal: AbortSignal.timeout(60_000) }).catch(() => null);
     if (res?.ok) return res.text();

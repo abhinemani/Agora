@@ -16,6 +16,15 @@ export function sameItem(a: string, b: string): boolean {
  * contract, or null. One such row means the sheet read the wrong column (a quantity or a square footage as the price):
  * NJSTART's "T2580 Price Schedule.xlsx" was read at $31,000 a square foot to shampoo carpet, against the award's $0.25.
  * List prices are skipped: they sit above what the contract pays by design. */
+/** A figure on a price sheet that isn't the item's price, whatever the reader called it: a markup over a fuel terminal's
+ * daily rack price ($0.029 "for" a gallon of gasoline), a figure the sheet itself marks for a quote, or a
+ * not-to-exceed rate on a line that never says so. */
+export function notAPrice(r: { item: string; note?: string | null; unit?: string | null; line: string; basis: string }): boolean {
+  if (/^gal/i.test(r.unit ?? "") && /\brack\b/i.test(`${r.item} ${r.note ?? ""}`)) return true;
+  if (/\$\s*[\d,]+(?:\.\d+)?\s*QUOTE/.test(r.line)) return true;
+  return r.basis === "ceiling" && !/not[ -]to[ -]exceed|\bNTE\b|maximum|ceiling|up to/i.test(`${r.item} ${r.note ?? ""} ${r.line}`);
+}
+
 export function offColumn(
   rows: { item: string; price: number; basis?: string | null }[],
   awarded: { name: string; price: number }[],

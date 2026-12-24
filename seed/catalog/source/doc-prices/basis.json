@@ -1,0 +1,30 @@
+{
+ "https://www.njstart.gov/bso/external/purchaseorder/poSummary.sda?docId=24-FOOD-118177&releaseNbr=0&external=true&mode=download&downloadFileNbr=1255367": {
+  "contract": "con_nj_24-FOOD-118177",
+  "label": "Price Line 20 - Fire Rings.xlsx",
+  "basis": "list",
+  "said": "2025 Commercial Price",
+  "checked": "2026-12-24"
+ },
+ "https://www.njstart.gov/bso/external/purchaseorder/poSummary.sda?docId=24-FOOD-118177&releaseNbr=0&external=true&mode=download&downloadFileNbr=1255368": {
+  "contract": "con_nj_24-FOOD-118177",
+  "label": "Price Line 23 - Game and Physical Fitness Courses.xlsx",
+  "basis": "list",
+  "said": "2025 Commercial Price",
+  "checked": "2026-12-24"
+ },
+ "https://www.njstart.gov/bso/external/purchaseorder/poSummary.sda?docId=24-FOOD-118177&releaseNbr=0&external=true&mode=download&downloadFileNbr=1255404": {
+  "contract": "con_nj_24-FOOD-118177",
+  "label": "Price Line 44 - Umbrellas.xlsx",
+  "basis": "list",
+  "said": "2025 Commercial Price",
+  "checked": "2026-12-24"
+ },
+ "https://www.njstart.gov/bso/external/purchaseorder/poSummary.sda?docId=24-FOOD-118178&releaseNbr=0&external=true&mode=download&downloadFileNbr=1243591": {
+  "contract": "con_nj_24-FOOD-118178",
+  "label": "Price Line 37 Playground Equip 6-23mo - KOMPAN Price List 2025.pdf",
+  "basis": "list",
+  "said": "KOMPAN Price List 2025, under the heading \"Price\"; the contract takes 9% off",
+  "checked": "2026-12-24"
+ }
+}

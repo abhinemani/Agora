@@ -90,7 +90,6 @@ export function stashReason(o: StashOffering, p: StashProduct, contractTitle: st
   if (p.role === "part" || p.role === "accessory") return "reviewed_parts";
   if (p.role === "rate" || p.role === "service") return "reviewed_services";
   if (!p.role && p.doubtful_role && p.doubtful_role !== "item" && p.doubtful_role !== "consumable") return "reviewed_doubtful";
-  // A price sheet lists every fitting and size on a contract, so nothing read from one is served until it is coded.
   if (o.coop === "OMNIA Partners" && /burke/i.test(p.maker ?? "")) {
     // Burke numbers its parts by family: under 200 are bolts, posts and panels; 200 to 549 and 600 up are pieces of a
     // play structure; 550 to 599 stand on their own (swings, spinners, benches, tables, bike racks, ball games).

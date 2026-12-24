@@ -27,8 +27,8 @@ import { STATES } from "../lib/vehicles";
 import { STASH_REASONS, stashReason, type StashReason } from "./product-stash";
 import { productKindKey, type KindRole } from "./product-kind";
 import type { Specs } from "./product-specs";
-import { offColumn as offColumnCheck } from "../lib/price-check";
-import { computedVintage, discountFor, lessDiscount, type DiscountLine } from "../lib/discounts";
+import { notAPrice, offColumn as offColumnCheck } from "../lib/price-check";
+import { computedVintage, discountFor, lessDiscount, sheetPriceIs, type DiscountLine } from "../lib/discounts";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const SRC = join(ROOT, "seed/catalog/source");
@@ -753,7 +753,7 @@ const priceFileStats = { rows: 0, attached: 0, unmatched: [] as string[] };
 // contract's sheets print different prices for one item, the latest amendment's price stands (by the amendment,
 // revision and date in the sheets' names), and when the names can't say which is latest the item stays out. A row whose
 // contract has the same price on file for an item of the same name (NJSTART's line items) is the same offering.
-const docPriceStats = { rows: 0, attached: 0, list_prices: 0, computed: 0, duplicates: 0, superseded: 0, unclear: 0, rejected: 0, no_contract: 0, read_in_parts: 0, mixed_sheets: 0, mixed_rows: 0, off_column_sheets: 0, off_column_rows: 0 };
+const docPriceStats = { rows: 0, attached: 0, list_prices: 0, computed: 0, duplicates: 0, superseded: 0, unclear: 0, rejected: 0, no_contract: 0, read_in_parts: 0, mixed_sheets: 0, mixed_rows: 0, off_column_sheets: 0, off_column_rows: 0, not_a_price: 0, corrected_to_list: 0, unsettled: 0 };
 {
   const file = join(SRC, "doc-prices/rows.json.gz");
   const doc: { retrieved: string; rows: { url: string; contract_id: string; program: string; label: string; n: number; item: string; sku: string | null; unit: string | null; price: number; basis: string; note: string | null; line: string; read_on: string; headed?: boolean; whole?: boolean }[] } | null = existsSync(file)
@@ -856,9 +856,28 @@ const docPriceStats = { rows: 0, attached: 0, list_prices: 0, computed: 0, dupli
   const discountLines = new Map<string, DiscountLine[]>();
   for (const l of existsSync(discountFile) ? (JSON.parse(readFileSync(discountFile, "utf8")) as { lines: DiscountLine[] }).lines : [])
     (discountLines.get(l.contract) ?? discountLines.set(l.contract, []).get(l.contract)!).push(l);
+  // The sheets whose headings a person has read, with the words that say what their price is.
+  const basisFile = join(SRC, "doc-prices/basis.json");
+  const readBasis: Record<string, { basis: "list" }> = existsSync(basisFile) ? JSON.parse(readFileSync(basisFile, "utf8")) : {};
+  const cents = (n: number) => (n < 1 ? n : Math.round(n * 100) / 100);
   const productIds = new Map<string, string>();
   for (const r of standing) {
     const c = contractById.get(r.contract_id)!;
+    if (notAPrice(r)) {
+      docPriceStats.not_a_price++;
+      continue;
+    }
+    if (r.basis === "contract_price") {
+      const is = sheetPriceIs(r.label, discountLines.get(c.id) ?? [], readBasis[r.url]?.basis);
+      if (is === "unknown") {
+        docPriceStats.unsettled++;
+        continue;
+      }
+      if (is === "list") {
+        r.basis = "list_price";
+        docPriceStats.corrected_to_list++;
+      }
+    }
     // Most of the words of both names shared: the same item, not a neighbouring zone or size at the same price.
     const mine = new Set(words(`${r.item} ${r.note ?? ""}`));
     const alike = (name: string) => {
@@ -879,7 +898,7 @@ const docPriceStats = { rows: 0, attached: 0, list_prices: 0, computed: 0, dupli
       productIds.set(pkey, pid);
       products.push({ id: pid, name, maker: null, mpn: r.sku, review: false });
     }
-    const off = isList ? discountFor(r.label, discountLines.get(c.id) ?? []) : null;
+    const off = isList ? discountFor(r.label, discountLines.get(c.id) ?? [], r.line) : null;
     offerings.push({
       id: `off_dp_${createHash("sha1").update(`${r.url}|${r.n}`).digest("hex").slice(0, 16)}`,
       product: pid,
@@ -887,8 +906,9 @@ const docPriceStats = { rows: 0, attached: 0, list_prices: 0, computed: 0, dupli
       contract: c.id,
       coop: c.coop,
       sku: r.sku,
-      price: off ? lessDiscount(r.price, off.percent) : isList ? null : r.price,
-      list: isList ? r.price : null,
+      // Some sheets keep a formula's long decimals (94.05756…): money is shown and compared to the cent.
+      price: off ? lessDiscount(r.price, off.percent) : isList ? null : cents(r.price),
+      list: isList ? cents(r.price) : null,
       discount: off?.percent ?? null,
       unit: r.unit,
       status: "published_price",
@@ -1110,6 +1130,7 @@ const perCoop = Object.keys(COOP_ID).map((co) => {
   };
 });
 const multiCoop = suppliers.filter((s) => s.coops.filter((c) => c !== "GSA MAS" && !STATE_PROGRAMS.has(c)).length >= 2);
+const sheetServed = offerings.filter((o) => o.id.startsWith("off_dp_"));
 const insights = {
   retrieved: RETRIEVED,
   // The 13 co-ops' capture alone; the state programs' counts are under njstart and hawaii.
@@ -1141,9 +1162,14 @@ const insights = {
     price_file_offerings: priceFileStats.attached,
     price_file_unmatched: priceFileStats.unmatched,
     doc_price_rows: docPriceStats.rows,
-    doc_price_offerings: docPriceStats.attached,
-    doc_price_computed: docPriceStats.computed,
-    doc_price_list_prices: docPriceStats.list_prices,
+    // What is served, after the stash.
+    doc_price_offerings: sheetServed.length,
+    doc_price_computed: sheetServed.filter((o) => o.price != null && o.list != null && /^Computed:/.test(o.vintage ?? "")).length,
+    doc_price_list_prices: sheetServed.filter((o) => o.price == null).length,
+    doc_price_stashed: docPriceStats.attached - sheetServed.length,
+    doc_price_corrected_to_list: docPriceStats.corrected_to_list,
+    doc_price_unsettled: docPriceStats.unsettled,
+    doc_price_not_a_price: docPriceStats.not_a_price,
     doc_price_read_in_parts: docPriceStats.read_in_parts,
     doc_price_mixed_sheets: docPriceStats.mixed_sheets,
     doc_price_mixed_rows: docPriceStats.mixed_rows,

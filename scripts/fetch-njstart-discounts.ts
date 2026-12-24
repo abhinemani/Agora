@@ -1,10 +1,11 @@
 // Read the discounts off list that NJSTART prints on its contracts' lines ("Discount %"), for the contracts whose price
-// lists Agora has read (seed/catalog/source/doc-prices). The export held in seed/catalog/source/njstart has each
+// sheets Agora has read (seed/catalog/source/doc-prices). Every one is read, not only those with list prices: a contract
+// that states discounts is how the importer tells a list price the sheet reader took for a contract price. The export held in seed/catalog/source/njstart has each
 // contract's first ten lines only, so this reads every page of lines, one at a time.
 //
 //   npm run fetch:njstart-discounts
 //
-// Writes seed/catalog/source/discounts/njstart.json. Lines that state no discount, or a markup, are kept: they stop a
+// Writes seed/catalog/source/discounts/njstart.json. Lines that state no discount, or a markup (a negative percent), are kept: they stop a
 // computed price where two lines for a brand disagree (lib/discounts.ts).
 
 import { readFileSync, writeFileSync } from "node:fs";
@@ -31,7 +32,7 @@ export function linesOf(html: string): Row[] {
   return out;
 }
 
-async function page(number: string, n: number): Promise<string> {
+export async function page(number: string, n: number): Promise<string> {
   for (let tries = 0; ; tries++) {
     const res = await fetch(`${BASE}?docId=${encodeURIComponent(number)}&releaseNbr=0&external=true&parentUrl=close&currentPage=${n}`, { signal: AbortSignal.timeout(60_000) }).catch(() => null);
     if (res?.ok) return res.text();
@@ -42,7 +43,7 @@ async function page(number: string, n: number): Promise<string> {
 
 async function main() {
   const doc = JSON.parse(gunzipSync(readFileSync(`${SRC}/doc-prices/rows.json.gz`)).toString("utf8")) as { rows: { contract_id: string; basis: string }[] };
-  const numbers = [...new Set(doc.rows.filter((r) => r.basis === "list_price" && r.contract_id.startsWith("con_nj_")).map((r) => r.contract_id.slice(7)))].sort();
+  const numbers = [...new Set(doc.rows.filter((r) => r.contract_id.startsWith("con_nj_")).map((r) => r.contract_id.slice(7)))].sort();
   const lines: DiscountLine[] = [];
   const contracts: Record<string, { lines: number; read: number }> = {};
   for (const number of numbers) {

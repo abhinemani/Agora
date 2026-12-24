@@ -1,5 +1,5 @@
 {
-  "saved": "2026-12-24T13:36:28.549Z",
+  "saved": "2026-12-24T14:38:05.982Z",
   "model": "claude-sonnet-5-5",
   "prompts": {
     "request_parse": "cebcf585",
@@ -84,6 +84,7 @@
     "contract-parse.live.furniture": "pass",
     "contract-parse.live.janitorial": "pass",
     "discounts.guard.match": "pass",
+    "discounts.guard.sheet-basis": "pass",
     "dive-fit.guard.figures": "pass",
     "dive-fit.guard.kept": "pass",
     "dive-fit.guard.order": "pass",

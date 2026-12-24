@@ -2,7 +2,7 @@
 // the app carries on: accounts still work, and people simply don't get the
 // confirmation, reset or approval messages. Server-only.
 
-const FROM = () => process.env.EMAIL_FROM || "Agora <no-reply@agora.ethoslabs.us>";
+const FROM = () => process.env.EMAIL_FROM || "Agora <no-reply@ethoslabs.us>";
 
 export const canSendEmail = () => Boolean(process.env.RESEND_API_KEY);
 

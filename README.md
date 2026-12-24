@@ -43,7 +43,7 @@ State is kept in memory while the app runs and, when `DATABASE_URL` is set, save
 
 **Accounts.** Email and password (`lib/auth.ts`, `/api/auth`). Passwords are stored as salted scrypt hashes and session tokens as SHA-256 hashes, so neither can be read back. The session is an HttpOnly cookie that lasts 30 days. Five wrong passwords for one email pause sign-in for ten minutes. An account has a name, an email, what the person does (buyer, purchasing or supplier, which sets the side of Agora they start on) and their agency. The account's role doesn't restrict what a signed-in person can open: the **View the demo as** switcher still works for everyone.
 
-**Email.** With `RESEND_API_KEY` set, Agora sends mail through Resend from `EMAIL_FROM` (`lib/email.ts`, `lib/notify.ts`). Without the key nothing is sent and accounts still work.
+**Email.** With `RESEND_API_KEY` set, Agora sends mail through Resend from `EMAIL_FROM`, or from `no-reply@ethoslabs.us` when that isn't set (`lib/email.ts`, `lib/notify.ts`). The domain has to be verified in Resend, or every message is refused. Without the key nothing is sent and accounts still work.
 
 - **Confirming an address.** Signing up sends a link that works once and lasts three days (`/verify`). An unconfirmed account works as normal; the account menu offers to send the link again.
 - **Resetting a password.** **Forgot your password?** in the sign-in dialog sends a link that works once and lasts an hour (`/reset`). The form answers the same way whether or not the email has an account. Choosing a new password signs the account out everywhere else and confirms the address.

@@ -16,12 +16,12 @@ export const compact = (n: number) =>
   n >= 1_000_000 ? `$${(n / 1_000_000).toFixed(2)}M` : n >= 1000 ? `$${Math.round(n / 1000)}K` : money(n, false);
 
 const SOURCE_STYLE: Record<Source, { label: string; cls: string; dot: string }> = {
-  own_contract: { label: "Agency contract", cls: "bg-src-own-lighter text-src-own-darker", dot: "bg-src-own" },
-  state_contract: { label: "State contract", cls: "bg-src-state-lighter text-src-state-darker", dot: "bg-src-state" },
-  coop_contract: { label: "Co-op contract", cls: "bg-src-coop-lighter text-src-coop-darker", dot: "bg-src-coop" },
-  reseller: { label: "Reseller", cls: "bg-src-other-lighter text-src-other-darker", dot: "bg-src-other" },
-  gsa: { label: "GSA schedule", cls: "bg-src-other-lighter text-src-other-darker", dot: "bg-src-other" },
-  no_approval: { label: "No approval needed", cls: "bg-src-small-lighter text-src-small-darker", dot: "bg-src-small" },
+  own_contract: { label: "Agency contract", cls: "bg-base-lighter text-ink", dot: "bg-src-own" },
+  state_contract: { label: "State contract", cls: "bg-base-lighter text-ink", dot: "bg-src-state" },
+  coop_contract: { label: "Co-op contract", cls: "bg-base-lighter text-ink", dot: "bg-src-coop" },
+  reseller: { label: "Reseller", cls: "bg-base-lighter text-ink", dot: "bg-src-other" },
+  gsa: { label: "GSA schedule", cls: "bg-base-lighter text-ink", dot: "bg-src-other" },
+  no_approval: { label: "No approval needed", cls: "bg-base-lighter text-ink", dot: "bg-src-small" },
 };
 
 /** The route colors (USWDS system colors) as CSS variables, so inline uses follow light and dark mode. */
@@ -103,7 +103,7 @@ export function Card({ children, className = "", accent }: { children: React.Rea
 export function RevenueTags({ options, size = "sm", force }: { options: readonly number[]; size?: "sm" | "md"; force?: boolean }) {
   const { showEarn } = useStore();
   if ((!showEarn && !force) || !options.length) return null;
-  const dim = size === "md" ? "h-7 min-w-7 text-xs" : "h-5 min-w-5 text-[10px]";
+  const dim = size === "md" ? "h-7 min-w-7 text-xs" : "h-5 min-w-5 text-ui-4xs";
   return (
     <span className="inline-flex items-center gap-0.5 align-middle">
       {options.map((o) => (

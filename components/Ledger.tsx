@@ -35,7 +35,7 @@ export function Ledger() {
 
   return (
     <div className="fixed inset-0 z-50 flex justify-end">
-      <button aria-label="Close ledger" className="absolute inset-0 bg-[#000]/50" onClick={() => setLedgerOpen(false)} />
+      <button aria-label="Close ledger" className="absolute inset-0 bg-[rgb(0_0_0/0.5)]" onClick={() => setLedgerOpen(false)} />
       <aside className="relative flex h-full w-full max-w-xl flex-col bg-white shadow-5">
         <div className="border-b border-line px-5 py-4">
           <div className="flex items-start justify-between">
@@ -73,7 +73,7 @@ export function Ledger() {
                       <span className={`text-sm font-semibold tabular-nums ${e.amount < 0 ? "text-emerald-700" : "text-navy"}`}>{money(e.amount)}</span>
                     </div>
                     <div className="text-xs text-slate">{e.trigger}</div>
-                    <div className="mt-0.5 text-[11px] text-steel">
+                    <div className="mt-0.5 text-ui-4xs text-steel">
                       {PAYER_LABEL[e.payer]} pays · {new Date(e.created_at).toLocaleTimeString([], { hour: "numeric", minute: "2-digit", second: "2-digit" })}
                     </div>
                   </div>
@@ -90,7 +90,7 @@ export function Ledger() {
                       <span className="w-3 text-rose">{i ? "+" : ""}</span>
                       <span className="flex-1">
                         <span className="text-navy">{w.label}</span>
-                        <span className="block text-[11px] text-slate">options {w.options.join(", ")}</span>
+                        <span className="block text-ui-4xs text-slate">options {w.options.join(", ")}</span>
                       </span>
                       <span className="font-semibold tabular-nums">{money(sumOf(w.options))}</span>
                     </div>
@@ -110,9 +110,9 @@ export function Ledger() {
                         <td className="py-2">
                           <div className="font-semibold">
                             {o.def.name}
-                            {EDGE_TIER[o.opt] && <span className="ml-1.5 rounded bg-navy-50 px-1 py-px text-[10px] font-semibold text-navy">Edge {EDGE_TIER[o.opt]}</span>}
+                            {EDGE_TIER[o.opt] && <span className="ml-1.5 rounded bg-navy-50 px-1 py-px text-ui-4xs font-semibold text-navy">Edge {EDGE_TIER[o.opt]}</span>}
                           </div>
-                          <div className="text-[11px] text-slate">{o.def.rule}</div>
+                          <div className="text-ui-4xs text-slate">{o.def.rule}</div>
                         </td>
                         <td className="py-2 text-right text-xs">{o.count}×</td>
                         <td className="py-2 text-right font-semibold tabular-nums">{money(o.amount)}</td>
@@ -203,13 +203,13 @@ function CoopTraffic() {
               <div className="flex items-start justify-between gap-3">
                 <div className="min-w-0">
                   <div className="text-sm font-semibold text-navy">{coop.name}</div>
-                  <div className="text-[11px] text-slate">
+                  <div className="text-ui-4xs text-slate">
                     {contracts.length} contract{contracts.length === 1 ? "" : "s"} · {LIST_STATUS[coop.member_list_status]}
                     {coop.member_list_source === "demo" && " (demo)"}
                     {coop.roster_count ? ` · ${coop.roster_count.toLocaleString()} in the directory` : ""} · {db.memberships.filter((m) => m.coop_id === coop.id).length} agencies matched
                     {missing > 0 && <span className="text-amber-700"> · {missing} without a contract-level link</span>}
                   </div>
-                  <div className="mt-1 text-[11px] text-steel">{coop.note}</div>
+                  <div className="mt-1 text-ui-4xs text-steel">{coop.note}</div>
                 </div>
                 <div className="flex gap-4 text-right">
                   {(
@@ -221,7 +221,7 @@ function CoopTraffic() {
                   ).map(([n, label]) => (
                     <div key={label}>
                       <div className="text-xl font-semibold tabular-nums text-navy">{n}</div>
-                      <div className="text-[10px] text-slate">{label}</div>
+                      <div className="text-ui-4xs text-slate">{label}</div>
                     </div>
                   ))}
                 </div>
@@ -255,7 +255,7 @@ function CoopTraffic() {
                 <li key={k.id} className="flex justify-between gap-3 py-2">
                   <span className="min-w-0 text-navy">
                     {c?.vehicle} {c?.contract_number}
-                    <span className="block text-[11px] text-slate">{k.buyer_name ?? "No agency set"}</span>
+                    <span className="block text-ui-4xs text-slate">{k.buyer_name ?? "No agency set"}</span>
                   </span>
                   <span className="shrink-0 text-slate">{new Date(k.created_at).toLocaleTimeString([], { hour: "numeric", minute: "2-digit" })}</span>
                 </li>

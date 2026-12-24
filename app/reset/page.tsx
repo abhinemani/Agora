@@ -33,9 +33,9 @@ export default function Reset() {
 
   return (
     <div className="mx-auto max-w-xl border border-primary-darker bg-white">
-      <div className="flex items-center gap-3 bg-[#0F3D73] px-5 py-4">
+      <div className="flex items-center gap-3 bg-brand px-5 py-4">
         <Mark className="h-8 w-8" onDark working={busy} />
-        <h1 className="font-heading text-lg font-bold text-white">{done ? "Your password is changed" : "Choose a new password"}</h1>
+        <h1 className="font-heading text-lg font-bold text-onbrand">{done ? "Your password is changed" : "Choose a new password"}</h1>
       </div>
       {done ? (
         <div className="space-y-3 px-5 py-5">

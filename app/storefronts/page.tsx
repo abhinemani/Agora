@@ -24,7 +24,7 @@ export default function Storefronts() {
   return (
     <div className="space-y-12 pb-8">
       <div className="max-w-2xl pt-6">
-        <div className="text-[11px] font-extrabold uppercase text-maroon/80">Storefronts</div>
+        <div className="eyebrow text-primary">Storefronts</div>
         <h1 className="mt-3 text-[clamp(2rem,4vw,2.8rem)] font-extrabold leading-[1.1] text-navy">Every supplier, and everything they sell.</h1>
         <p className="mt-3 text-base leading-relaxed text-slate">
           A storefront is a supplier's own page in Agora: its catalog, the contracts you can buy it through, its certifications, and what other agencies say about it.
@@ -39,10 +39,10 @@ export default function Storefronts() {
             className="flex min-h-[230px] flex-col rounded-2xl border border-line bg-white p-5 transition hover:border-base-dark hover:shadow-2"
           >
             <div className="flex items-start justify-between gap-3">
-              <span className="grid h-11 w-11 place-items-center rounded-xl text-lg font-extrabold text-[#fff]" style={{ background: color }}>
+              <span className="grid h-11 w-11 place-items-center rounded-xl text-lg font-extrabold text-onbrand" style={{ background: color }}>
                 {s.name[0]}
               </span>
-              {s.edge_tier === "position" && <span className="rounded-md bg-success-lighter px-2 py-1 text-[10px] font-bold text-success-darker">Featured storefront</span>}
+              {s.edge_tier === "position" && <span className="rounded-md bg-success-lighter px-2 py-1 text-ui-4xs font-bold text-success-darker">Featured storefront</span>}
             </div>
             <div className="mt-4 text-lg font-bold tracking-tight text-navy">{s.name}</div>
             <div className="text-xs text-slate">{s.city ? `${s.city}, ${s.state}` : (s.website ?? "")}</div>

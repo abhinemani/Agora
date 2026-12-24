@@ -101,7 +101,7 @@ export function DirectorySearch({
               <div className="text-sm font-semibold text-navy">
                 {g.name}, {g.state}
               </div>
-              <div className="text-[11px] text-slate">
+              <div className="text-ui-4xs text-slate">
                 {ENTITY_LABEL[g.entity_type]}
                 {g.city && g.city !== g.name ? ` · ${g.city}` : ""}
                 {` · ${g.coops.length ? `${g.coops.length} co-op${g.coops.length === 1 ? "" : "s"} on file` : "no co-ops on file"}`}

@@ -35,7 +35,7 @@ function Tag({ o, fired }: { o: number | "E"; fired: boolean }) {
   return (
     <span
       title={`${name}${fired ? " · fired this session" : " · not yet fired"}`}
-      className={`inline-flex h-6 min-w-6 items-center justify-center rounded-full px-1 text-[11px] font-bold ring-2 ring-white transition ${
+      className={`inline-flex h-6 min-w-6 items-center justify-center rounded-full px-1 text-ui-4xs font-bold ring-2 ring-white transition ${
         fired ? "bg-maroon text-white" : "border border-dashed border-maroon/60 bg-white text-maroon"
       }`}
     >
@@ -62,9 +62,9 @@ function Node({ k, title, sub, opts = [], fired, dashed, accent }: { k?: string;
       }`}
     >
       {opts.length > 0 && <Tags opts={opts} fired={fired} />}
-      {k && <div className="text-[10px] font-semibold text-slate">{k}</div>}
+      {k && <div className="text-ui-4xs font-semibold text-slate">{k}</div>}
       <div className="text-sm font-semibold text-navy">{title}</div>
-      {sub && <div className="text-[11px] text-slate">{sub}</div>}
+      {sub && <div className="text-ui-4xs text-slate">{sub}</div>}
     </div>
   );
 }
@@ -104,8 +104,8 @@ export default function Model() {
       {/* Hero */}
       <section className="pt-4">
         <div>
-          <h1 className="text-[2.1rem] font-semibold tracking-tight text-navy">How Agora earns</h1>
-          <p className="mt-2 max-w-2xl text-[17px] text-slate">
+          <h1 className="text-heading-xl font-semibold tracking-tight text-navy">How Agora earns</h1>
+          <p className="mt-2 max-w-2xl text-body-md text-slate">
             One marketplace any agency can search, two products sold on top of it (city marketplaces for agencies, storefronts for suppliers), and ten ways to earn beyond SaaS. Every diagram below reflects what has happened in this demo session.
           </p>
           <div className="mt-8 grid gap-4 sm:grid-cols-3">
@@ -166,7 +166,7 @@ export default function Model() {
                 <Node title="GSA and resellers" sub="approved vendors" opts={[2]} fired={fired} />
                 <Node title="No approval needed" sub="a box of pencils" opts={[5]} fired={fired} />
               </div>
-              <div className="mt-2 text-center text-[10px] font-semibold text-slate">In the marketplace</div>
+              <div className="mt-2 text-center text-ui-4xs font-semibold text-slate">In the marketplace</div>
             </div>
             <Flow />
             <Node k="Buy" title="Checkout" sub="PO or P-card" opts={[9]} fired={fired} />
@@ -273,7 +273,7 @@ export default function Model() {
         <h2 className="text-xl font-semibold tracking-tight text-navy">Ten ways to earn, and four fit inside Edge</h2>
         <Card className="mt-6 overflow-x-auto">
           <table className="w-full min-w-[760px] text-sm">
-            <thead className="bg-tint text-left text-[11px] text-slate">
+            <thead className="bg-tint text-left text-ui-4xs text-slate">
               <tr>
                 <th className="px-4 py-3">#</th>
                 <th className="px-4 py-3">Option</th>
@@ -300,7 +300,7 @@ export default function Model() {
                     <td className="px-4 py-3 text-slate">{EDGE_TIER[o] ?? "—"}</td>
                     <td className="px-4 py-3 text-right tabular-nums">
                       <span className="font-semibold text-navy">{money(evts.reduce((n, e) => n + e.amount, 0))}</span>
-                      <div className="text-[11px] text-slate">{evts.length} event{evts.length === 1 ? "" : "s"}</div>
+                      <div className="text-ui-4xs text-slate">{evts.length} event{evts.length === 1 ? "" : "s"}</div>
                     </td>
                     <td className="px-4 py-3">
                       <Link href={TRY[o].href} className="text-xs font-semibold text-maroon hover:underline">
@@ -352,9 +352,9 @@ function RevBox({ kind = "Revenue", title, sub, amount, opts, fired, credit }: {
 function Mini({ step, label, value }: { step: string; label: string; value: string | number }) {
   return (
     <div className="rounded-lg bg-white p-3 text-center shadow-card">
-      <div className="text-[10px] font-semibold text-rose">{step}</div>
+      <div className="text-ui-4xs font-semibold text-rose">{step}</div>
       <div className="mt-1 text-xl font-light text-navy tabular-nums">{value}</div>
-      <div className="text-[11px] text-slate">{label}</div>
+      <div className="text-ui-4xs text-slate">{label}</div>
     </div>
   );
 }

@@ -13,7 +13,7 @@ export function StateRuleNote({ rule }: { rule: BuyerStateRule }) {
     <div className="mt-3 rounded-lg border border-base-lighter px-3 py-2.5 text-xs text-ink" data-testid="state-rule">
       <div className="flex flex-wrap items-center gap-2">
         <span className="font-bold text-navy">State law: {rule.state}</span>
-        <span className={`rounded-full px-2 py-px text-[11px] font-bold ${tierTone(rule.tier)}`} title="How plainly state law opens the door to co-op contracts, 1 to 5. The analyst's grading, not a legal classification.">
+        <span className={`rounded-full px-2 py-px text-ui-4xs font-bold ${tierTone(rule.tier)}`} title="How plainly state law opens the door to co-op contracts, 1 to 5. The analyst's grading, not a legal classification.">
           {rule.tier_label.split(":")[0]} · {rule.tier}/5
         </span>
       </div>
@@ -58,7 +58,7 @@ export function StateRuleNote({ rule }: { rule: BuyerStateRule }) {
           )}
         </dd>
       </dl>
-      <p className="mt-1.5 text-[11px] text-slate">
+      <p className="mt-1.5 text-ui-4xs text-slate">
         From Agora's 50-state research of {new Date(rule.researched + "T12:00:00").toLocaleDateString("en-US", { month: "long", day: "numeric", year: "numeric" })}. Not legal advice; confirm flagged items against the code.{" "}
         <Link href={`/data#state-${rule.code}`} className="font-semibold text-navy underline">
           Sources for {rule.state}

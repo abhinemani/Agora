@@ -7,7 +7,7 @@ export function Flagged({ text }: { text: string }) {
     <>
       {parts.map((p, i) =>
         /^\[[^\]]+\]$/.test(p) ? (
-          <span key={i} className="whitespace-nowrap text-[10px] font-semibold uppercase tracking-wide text-slate" title={FLAG_HELP[p.slice(1, -1).split(/[;,]/)[0].trim()] ?? "A note from the research"}>
+          <span key={i} className="whitespace-nowrap eyebrow text-slate" title={FLAG_HELP[p.slice(1, -1).split(/[;,]/)[0].trim()] ?? "A note from the research"}>
             {p}
           </span>
         ) : (

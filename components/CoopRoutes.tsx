@@ -49,14 +49,14 @@ export function CoopRoutesSection({ data, name }: { data: CatalogStorefront; nam
           <Card key={c.id} className="p-4">
             <div className="flex flex-wrap items-center gap-1.5">
               <span className="text-sm font-semibold text-navy">{c.coop_name}</span>
-              <span className="font-mono text-[11px] text-slate">{c.number}</span>
+              <span className="font-mono text-ui-4xs text-slate">{c.number}</span>
               {buyer && c.member && <Badge tone="green">Your co-op</Badge>}
               {buyer && !c.member && c.coop_id !== "gsa_mas" && <Badge tone="maroon">Join to use</Badge>}
             </div>
             <Link href={`/contracts/${c.id}`} className="mt-1 block text-xs text-navy underline decoration-base-light underline-offset-2 hover:text-maroon">
               {c.title}
             </Link>
-            <div className={`mt-1 text-[11px] ${c.eligible ? "text-slate" : "text-maroon"}`}>
+            <div className={`mt-1 text-ui-4xs ${c.eligible ? "text-slate" : "text-maroon"}`}>
               {c.eligible ? c.reason : `Not open to you: ${c.reason}`}
               {c.end ? ` · through ${date(c.end)}` : " · end date not published"}
             </div>
@@ -120,7 +120,7 @@ export function CatalogStorefrontPage({ id }: { id: string }) {
   return (
     <div className="space-y-10 pb-8">
       <div className="pt-6">
-        <div className="text-[11px] font-extrabold uppercase text-maroon/80">Storefront</div>
+        <div className="eyebrow text-primary">Storefront</div>
         <h1 className="mt-2 text-[clamp(1.8rem,4vw,2.6rem)] font-extrabold leading-[1.1] text-navy">{s.name}</h1>
         <p className="mt-2 text-sm text-slate">
           {s.websites[0] ? (
@@ -193,7 +193,7 @@ export function CatalogSupplierSearch() {
             <li key={s.id}>
               <Link href={`/storefronts/${s.id}`} className="flex flex-wrap items-baseline justify-between gap-2 px-4 py-2.5 no-underline hover:bg-base-lightest">
                 <span className="text-sm font-semibold text-navy">{s.name}</span>
-                <span className="text-[11px] text-slate">
+                <span className="text-ui-4xs text-slate">
                   {s.contracts} contract{s.contracts === 1 ? "" : "s"} · {s.coops.slice(0, 4).join(", ")}
                   {s.coops.length > 4 ? ` +${s.coops.length - 4}` : ""}
                 </span>

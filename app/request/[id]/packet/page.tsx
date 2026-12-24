@@ -106,7 +106,7 @@ export default function PacketPage() {
                     <label htmlFor={`draft-${d.kind}`} className="mb-2 block text-sm font-bold text-ink">
                       Draft: {d.label}
                     </label>
-                    <textarea id={`draft-${d.kind}`} rows={18} value={text[d.kind]} onChange={(e) => setText((t) => ({ ...t, [d.kind]: e.target.value }))} className="w-full font-mono text-[12px] leading-relaxed" />
+                    <textarea id={`draft-${d.kind}`} rows={18} value={text[d.kind]} onChange={(e) => setText((t) => ({ ...t, [d.kind]: e.target.value }))} className="w-full font-mono text-ui-4xs leading-relaxed" />
                   </div>
                 ) : (
                   <DraftText title={`Draft: ${d.label}`} text={text[d.kind] ?? d.text} />

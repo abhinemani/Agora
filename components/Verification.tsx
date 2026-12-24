@@ -20,13 +20,13 @@ export function VerificationList({ supplier }: { supplier: Supplier }) {
         const m = MARK[c.status];
         return (
           <li key={`${c.id}-${i}`} className="flex gap-3 py-2.5">
-            <span aria-label={m.label} className={`mt-0.5 grid h-5 w-5 shrink-0 place-items-center rounded-full text-[11px] font-bold ${m.cls}`}>
+            <span aria-label={m.label} className={`mt-0.5 grid h-5 w-5 shrink-0 place-items-center rounded-full text-ui-4xs font-bold ${m.cls}`}>
               {m.glyph}
             </span>
             <div className="min-w-0 flex-1">
               <div className="flex flex-wrap items-baseline justify-between gap-x-3">
                 <span className="text-ui-xs font-bold text-ink">{c.label}</span>
-                <span className="text-[11px] text-slate">{c.checked_at ? `Checked ${c.checked_at}` : "Never checked"}</span>
+                <span className="text-ui-4xs text-slate">{c.checked_at ? `Checked ${c.checked_at}` : "Never checked"}</span>
               </div>
               <div className={`text-ui-2xs ${c.status === "fail" ? "text-error-dark" : c.status === "expiring" ? "text-warning-darker" : "text-base-dark"}`}>{c.detail}</div>
               <div className="text-ui-3xs text-base-dark">{c.source}</div>
@@ -68,7 +68,7 @@ export function VerifyBadge({ supplier }: { supplier: Supplier }) {
       </button>
       {open && (
         <div className="fixed inset-0 z-50 grid place-items-center p-4" role="dialog" aria-modal="true" aria-label={`${supplier.name} verification`}>
-          <button aria-label="Close" className="absolute inset-0 cursor-default bg-[#000]/50" onClick={() => setOpen(false)} />
+          <button aria-label="Close" className="absolute inset-0 cursor-default bg-[rgb(0_0_0/0.5)]" onClick={() => setOpen(false)} />
           <div className="relative w-full max-w-lg rounded-lg bg-white p-8 shadow-4">
             <div className="flex items-start justify-between gap-3">
               <div>

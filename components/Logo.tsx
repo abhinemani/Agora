@@ -7,7 +7,7 @@ export function Logo({ withName = true }: { withName?: boolean }) {
   return (
     <span className="flex items-center gap-2.5">
       <Mark />
-      {withName && <span className="relative top-[0.15em] font-logo text-[1.6rem] font-semibold leading-none tracking-[-0.015em] text-ink">Agora</span>}
+      {withName && <span className="relative top-[0.15em] font-logo text-heading-xl font-semibold leading-none tracking-[-0.015em] text-ink">Agora</span>}
     </span>
   );
 }

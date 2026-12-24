@@ -62,7 +62,7 @@ export default function ProgramPageView() {
           <div className="relative h-28 overflow-hidden" style={{ background: `linear-gradient(120deg, ${color}, ${color}aa)` }}>
             <div className="absolute inset-y-0 right-0 hidden items-center gap-2 pr-8 opacity-90 sm:flex">
               {p.categories.slice(0, 5).map((c) => (
-                <span key={c.name} className="max-w-[14rem] truncate rounded-full bg-[#fff]/15 px-3 py-1 text-[11px] font-semibold text-[#fff] ring-1 ring-[#fff]/25">
+                <span key={c.name} className="max-w-[14rem] truncate rounded-full bg-onbrand/15 px-3 py-1 text-ui-4xs font-semibold text-onbrand ring-1 ring-onbrand/25">
                   {c.name}
                 </span>
               ))}
@@ -71,14 +71,14 @@ export default function ProgramPageView() {
           <div className="flex flex-wrap items-end justify-between gap-6 px-6 pb-6 sm:px-8">
             <div className="relative z-10 -mt-9 min-w-0 max-w-2xl">
               <ProgramMark p={p} size="lg" />
-              <div className="mt-3 flex items-center gap-2 text-[11px] font-extrabold uppercase text-maroon/80">
+              <div className="mt-3 flex items-center gap-2 eyebrow text-primary">
                 Program
                 <span className="normal-case tracking-normal">
                   <ProgramKindTag p={p} />
                 </span>
               </div>
-              <h1 className="mt-1 text-[2.1rem] font-extrabold leading-tight text-navy">{p.name}</h1>
-              <p className="mt-1 text-[15px] text-slate">{p.tagline}</p>
+              <h1 className="mt-1 text-heading-xl font-extrabold leading-tight text-navy">{p.name}</h1>
+              <p className="mt-1 text-ui-xs text-slate">{p.tagline}</p>
               {p.website && (
                 <a href={p.website} target="_blank" rel="noreferrer" className="mt-2 inline-flex items-center gap-1 text-sm text-maroon hover:underline">
                   <Globe className="h-3.5 w-3.5" /> {p.website.replace(/^https?:\/\/(www\.)?/, "").replace(/\/.*$/, "")}
@@ -118,8 +118,8 @@ export default function ProgramPageView() {
           <h2 className="text-xl font-extrabold tracking-tight text-navy">How to buy through {p.name}</h2>
           <ol className="mt-3 space-y-3">
             {p.steps.map((s, i) => (
-              <li key={i} className="flex gap-3 text-[15px] leading-relaxed text-slate">
-                <span className="mt-0.5 grid h-6 w-6 shrink-0 place-items-center rounded-full text-xs font-extrabold text-[#fff]" style={{ background: color }}>
+              <li key={i} className="flex gap-3 text-ui-xs leading-relaxed text-slate">
+                <span className="mt-0.5 grid h-6 w-6 shrink-0 place-items-center rounded-full text-xs font-extrabold text-onbrand" style={{ background: color }}>
                   {i + 1}
                 </span>
                 <span>{s}</span>
@@ -144,7 +144,7 @@ export default function ProgramPageView() {
                 <button key={c.name} onClick={() => pick(c.name)} className="rounded-xl border border-line bg-white p-3 text-left transition hover:-translate-y-0.5 hover:border-base-dark">
                   <span className="block h-1.5 w-8 rounded-full" style={{ background: color, opacity: 1 - Math.min(i, 8) * 0.08 }} />
                   <span className="mt-2 line-clamp-2 block text-sm font-semibold leading-snug text-navy">{c.name}</span>
-                  <span className="block text-[11px] text-slate">{n(c.count, "contract")}</span>
+                  <span className="block text-ui-4xs text-slate">{n(c.count, "contract")}</span>
                 </button>
               ))}
             </div>
@@ -163,7 +163,7 @@ export default function ProgramPageView() {
           <div className="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
             {p.products_sample.map((x) => (
               <Link key={x.product_id} href={contractHref(x.contract_id)} className="flex min-w-0 flex-col rounded-2xl border border-line bg-white p-4 no-underline transition hover:border-base-dark">
-                <div className="line-clamp-2 break-words text-[15px] font-bold leading-snug text-navy">{x.name}</div>
+                <div className="line-clamp-2 break-words text-ui-xs font-bold leading-snug text-navy">{x.name}</div>
                 <div className="mt-1 truncate text-xs text-slate">
                   {x.maker ? `${x.maker} · ` : ""}
                   {x.supplier}
@@ -172,12 +172,12 @@ export default function ProgramPageView() {
                   {x.price != null ? (
                     <div className="text-lg font-extrabold tabular-nums text-navy">
                       {money(x.price)}
-                      {x.unit && <span className="text-[11px] font-medium text-slate"> / {x.unit}</span>}
+                      {x.unit && <span className="text-ui-4xs font-medium text-slate"> / {x.unit}</span>}
                     </div>
                   ) : (
                     <div className="text-sm font-bold tabular-nums text-navy">List {money(x.list!)}</div>
                   )}
-                  <div className="mt-0.5 flex items-baseline justify-between gap-2 text-[11px] text-slate">
+                  <div className="mt-0.5 flex items-baseline justify-between gap-2 text-ui-4xs text-slate">
                     <span>{x.note}</span>
                     <span className="shrink-0 font-mono">{x.contract_number}</span>
                   </div>
@@ -197,7 +197,7 @@ export default function ProgramPageView() {
               <span className="grid h-8 w-8 shrink-0 place-items-center rounded-lg bg-base-lighter text-sm font-extrabold text-navy">{s.name[0]}</span>
               <span className="min-w-0">
                 <span className="block truncate text-sm font-semibold text-navy">{s.name}</span>
-                <span className="block text-[11px] text-slate">
+                <span className="block text-ui-4xs text-slate">
                   {n(s.contracts, "contract")}
                   {s.products ? ` · ${n(s.products, "product")}` : ""}
                 </span>

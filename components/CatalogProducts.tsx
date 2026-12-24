@@ -57,7 +57,7 @@ function CartButton({ r, requestId }: { r: CatalogRoute; requestId: string }) {
       >
         Add {qty > 1 ? `${qty.toLocaleString()} ` : ""}to cart
       </button>
-      {error && <span className="mt-1 max-w-[16rem] text-right text-[11px] text-error-dark">{error}</span>}
+      {error && <span className="mt-1 max-w-[16rem] text-right text-ui-4xs text-error-dark">{error}</span>}
     </span>
   );
 }
@@ -101,7 +101,7 @@ export function CatalogProducts({ data, requestId }: { data: Results["catalog_pr
       <div className="mt-3 space-y-2">
         <SetAside items={(data.set_aside ?? []).map((h) => ({ id: h.product_id, name: h.name, fit_reason: h.fit_reason }))} />
         {data.fit_log && (
-          <p className="flex flex-wrap items-center gap-x-3 gap-y-1 text-[11px] text-slate">
+          <p className="flex flex-wrap items-center gap-x-3 gap-y-1 text-ui-4xs text-slate">
             <span>Fit is judged by AI from each product's name and kind. Prices and who can buy come from the contracts.</span>
             <Feedback id={data.fit_log} />
           </p>
@@ -122,7 +122,7 @@ function ProductCard({ h, requestId }: { h: CatalogProductHit; requestId: string
       <div className="flex items-start justify-between gap-3">
         <div className="min-w-0">
           <div className="text-sm font-semibold text-navy">{h.name}</div>
-          <div className="mt-0.5 text-[11px] text-slate">
+          <div className="mt-0.5 text-ui-4xs text-slate">
             {[h.maker, h.mpn && h.mpn !== h.name ? `MPN ${h.mpn}` : null].filter(Boolean).join(" · ")}
             {h.routes.length > 1 && ` · on ${h.routes.length} contracts`}
           </div>
@@ -147,7 +147,7 @@ function ProductCard({ h, requestId }: { h: CatalogProductHit; requestId: string
           const p = priceLine(r);
           return (
             <li key={r.offering_id} className="flex flex-wrap items-center justify-between gap-2 py-2">
-              <div className="min-w-0 text-[11px]">
+              <div className="min-w-0 text-ui-4xs">
                 <div>
                   <span className="font-semibold text-navy">{r.coop}</span>{" "}
                   <Link href={`/contracts/${r.contract_id}`} className="font-mono text-slate underline decoration-base-light underline-offset-2 hover:text-maroon" title="Contract details">
@@ -185,11 +185,11 @@ function ProductCard({ h, requestId }: { h: CatalogProductHit; requestId: string
         })}
       </ul>
       {h.routes.length > routes.length && (
-        <button onClick={() => setOpen(true)} className="mt-1 text-[11px] font-semibold text-maroon hover:underline">
+        <button onClick={() => setOpen(true)} className="mt-1 text-ui-4xs font-semibold text-maroon hover:underline">
           All {h.routes.length} contracts
         </button>
       )}
-      {vintage && <p className="mt-2 text-[11px] text-slate">{/^(NJSTART|Hawaii SPO|Arkansas OSP|NYS OGS|Empire Procure Connect|NY Preferred Source|OregonBuys)/.test(vintage) ? `${vintage}.` : `Prices from the ${vintage} price file.`}</p>}
+      {vintage && <p className="mt-2 text-ui-4xs text-slate">{/^(NJSTART|Hawaii SPO|Arkansas OSP|NYS OGS|Empire Procure Connect|NY Preferred Source|OregonBuys)/.test(vintage) ? `${vintage}.` : `Prices from the ${vintage} price file.`}</p>}
     </li>
   );
 }

@@ -66,7 +66,7 @@ export function BuyerPicker({ onDone, onClose, compact = false }: { onDone?: (b:
               className={`rounded-lg border p-3 text-left transition hover:border-navy/40 ${!current ? "border-primary bg-primary-lighter" : "border-line bg-white"}`}
             >
               <div className="text-sm font-semibold text-navy">Any agency</div>
-              <div className="text-[11px] text-slate">Every contract in Agora</div>
+              <div className="text-ui-4xs text-slate">Every contract in Agora</div>
             </button>
             {BUYER_PRESETS.map(({ buyer }) => {
               const active = current?.name === buyer.name && current?.state === buyer.state;
@@ -80,7 +80,7 @@ export function BuyerPicker({ onDone, onClose, compact = false }: { onDone?: (b:
                   <div className="text-sm font-semibold text-navy">
                     {buyer.name}, {buyer.state}
                   </div>
-                  <div className="text-[11px] text-slate">
+                  <div className="text-ui-4xs text-slate">
                     {ENTITY_LABEL[buyer.entity_type]}
                     {buyer.population ? ` · pop. ${buyer.population.toLocaleString()}` : ""}
                   </div>

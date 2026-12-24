@@ -7,7 +7,7 @@ import { useEffect, useState } from "react";
 import { post, useStore } from "./store";
 import type { CheckAnswer, CheckSource, ContractCheck as Check, ContractFee } from "@/lib/types";
 
-const label = "font-mono text-[10.5px] uppercase tracking-[0.12em]";
+const label = "eyebrow";
 const ANSWER: Record<CheckAnswer, { text: string; tone: string }> = {
   yes: { text: "Yes", tone: "bg-success-lighter text-success-darker" },
   no: { text: "No", tone: "bg-error-lighter text-error-darker" },

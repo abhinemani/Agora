@@ -198,7 +198,7 @@ function CoopCard({ coop }: { coop: Coop }) {
             {report.filename}: {report.imported} government{report.imported === 1 ? "" : "s"} {report.mode === "replace" ? "now make up the list" : "read"}, {report.total} on the list in all
             {report.issues.length ? `, ${report.issues.length} rows skipped` : ""}
           </div>
-          <div className="mt-1 flex flex-wrap gap-1.5 text-[11px] text-slate">
+          <div className="mt-1 flex flex-wrap gap-1.5 text-ui-4xs text-slate">
             Columns found:
             {Object.entries(report.columns).map(([f, h]) => (
               <Badge key={f}>
@@ -215,7 +215,7 @@ function CoopCard({ coop }: { coop: Coop }) {
               {report.issues.map((i) => (
                 <li key={i.row}>
                   <span className="font-semibold text-navy">Row {i.row}:</span> <span className="text-maroon">{i.problem}</span>
-                  <span className="block truncate text-[11px] text-slate">{i.text}</span>
+                  <span className="block truncate text-ui-4xs text-slate">{i.text}</span>
                 </li>
               ))}
             </ul>

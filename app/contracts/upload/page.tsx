@@ -172,7 +172,7 @@ function Upload() {
                 <p className="mt-2 text-sm text-slate">{s.blurb}</p>
                 <div className="mt-3 space-y-1">
                   {s.files.map((f) => (
-                    <div key={f} className="truncate font-mono text-[11px] text-slate">
+                    <div key={f} className="truncate font-mono text-ui-4xs text-slate">
                       {f}
                     </div>
                   ))}
@@ -186,7 +186,7 @@ function Upload() {
         <Card className="divide-y divide-navy/5">
           {TEST_FILES.map((t) => (
             <div key={t.file} className="flex flex-wrap items-center gap-4 p-4">
-              <span className="w-12 shrink-0 rounded bg-tint py-1 text-center font-mono text-[11px] font-semibold text-navy">{t.format}</span>
+              <span className="w-12 shrink-0 rounded bg-tint py-1 text-center font-mono text-ui-4xs font-semibold text-navy">{t.format}</span>
               <div className="min-w-0 flex-1">
                 <div className="text-sm font-semibold text-navy">{t.title}</div>
                 <div className="text-xs text-slate">{t.tests}</div>
@@ -208,7 +208,7 @@ function Upload() {
           <ul className="mt-4 space-y-3">
             {STEPS.map((s, i) => (
               <li key={s} className="flex items-center gap-3 text-sm">
-                <span className={`flex h-5 w-5 items-center justify-center rounded-full text-[10px] ${i < tick ? "bg-primary-lighter text-primary-darker" : i === tick ? "animate-pulse bg-maroon text-white" : "bg-tint text-steel"}`}>
+                <span className={`flex h-5 w-5 items-center justify-center rounded-full text-ui-4xs ${i < tick ? "bg-primary-lighter text-primary-darker" : i === tick ? "animate-pulse bg-maroon text-white" : "bg-tint text-steel"}`}>
                   {i < tick ? "✓" : i + 1}
                 </span>
                 <span className={i <= tick ? "text-navy" : "text-steel"}>{s}</span>
@@ -381,7 +381,7 @@ function Review(props: {
           {items.length} rows found in {result.files.length} file{result.files.length > 1 ? "s" : ""} in {(result.duration_ms / 1000).toFixed(1)}s.{" "}
           Low-confidence rows are highlighted and sorted to the top. Nothing is listed until you accept it.
         </PageTitle>
-        <span className="mb-6 rounded border border-steel/60 px-2 py-0.5 text-[10px] text-slate">
+        <span className="mb-6 rounded border border-steel/60 px-2 py-0.5 text-ui-4xs text-slate">
           {result.mode === "llm" ? "Structured by Claude" : "Offline parsing"}
         </span>
       </div>
@@ -453,7 +453,7 @@ function Review(props: {
           </div>
           <Card className="overflow-x-auto">
             <table className="w-full min-w-[700px] text-sm">
-              <thead className="bg-tint text-left text-[11px] text-slate">
+              <thead className="bg-tint text-left text-ui-4xs text-slate">
                 <tr>
                   <th className="px-3 py-2">SKU · Description</th>
                   <th className="px-3 py-2">Unit</th>
@@ -532,7 +532,7 @@ function Review(props: {
 function HField({ label, children }: { label: string; children: React.ReactElement }) {
   return (
     <label className="block">
-      <span className="mb-1 block text-[11px] font-semibold text-slate">{label}</span>
+      <span className="mb-1 block text-ui-4xs font-semibold text-slate">{label}</span>
       <span className="block [&>*]:w-full">{children}</span>
     </label>
   );
@@ -548,7 +548,7 @@ function Row({ it, selected, onSelect, update }: { it: ExtractedItem; selected: 
         className={`cursor-pointer border-t border-navy/5 align-top ${selected ? "bg-navy-50" : low ? "bg-amber-50/70" : ""} ${gone ? "opacity-50" : ""}`}
       >
         <td className="px-3 py-2">
-          <div className="mb-0.5 font-mono text-[10px] text-slate">{it.sku ?? "No SKU"}</div>
+          <div className="mb-0.5 font-mono text-ui-4xs text-slate">{it.sku ?? "No SKU"}</div>
           <input value={it.description} onChange={(e) => update({ description: e.target.value })} className={`w-full min-w-[220px] !px-2 !py-1 ${gone ? "line-through" : ""}`} />
         </td>
         <td className="px-3 py-2">
@@ -563,7 +563,7 @@ function Row({ it, selected, onSelect, update }: { it: ExtractedItem; selected: 
             className={`w-20 !px-2 !py-1 text-right ${low ? "border-amber-400" : ""}`}
           />
           {it.tier_pricing && it.tier_pricing.length > 1 && (
-            <div className="mt-1 whitespace-nowrap text-[10px] text-slate">{it.tier_pricing.map((t) => `${t.min_qty}+ ${money(t.unit_price)}`).join(" · ")}</div>
+            <div className="mt-1 whitespace-nowrap text-ui-4xs text-slate">{it.tier_pricing.map((t) => `${t.min_qty}+ ${money(t.unit_price)}`).join(" · ")}</div>
           )}
         </td>
         <td className="px-3 py-2">
@@ -692,7 +692,7 @@ function Confidence({ value }: { value: number }) {
       <span className="h-1.5 w-8 rounded bg-tint">
         <span className={`block h-1.5 rounded ${color}`} style={{ width: `${pct}%` }} />
       </span>
-      <span className="text-[11px] tabular-nums text-slate">{pct}</span>
+      <span className="text-ui-4xs tabular-nums text-slate">{pct}</span>
     </span>
   );
 }
@@ -719,13 +719,13 @@ function SourceViewer({ item, files }: { item: ExtractedItem | null; files: Pars
     <Card className="p-4">
       <div className="flex items-center justify-between">
         <div className="text-sm font-semibold text-navy">Where this came from</div>
-        <span className="font-mono text-[10px] text-slate">
+        <span className="font-mono text-ui-4xs text-slate">
           {item.source_file}
           {item.source_page ? ` · p.${item.source_page}` : ""}
         </span>
       </div>
       {at >= 0 ? (
-        <pre className="mt-2 max-h-72 overflow-auto whitespace-pre-wrap rounded bg-tint p-3 font-mono text-[11px] leading-relaxed text-slate">
+        <pre className="mt-2 max-h-72 overflow-auto whitespace-pre-wrap rounded bg-tint p-3 font-mono text-ui-4xs leading-relaxed text-slate">
           {lo > 0 && "…"}
           {text.slice(lo, at)}
           <mark className="rounded bg-rose/30 px-0.5 text-navy">{text.slice(at, at + len)}</mark>

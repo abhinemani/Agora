@@ -74,7 +74,7 @@ function Product() {
             {l.path && <div className="mt-1 text-xs text-slate">{l.path}</div>}
           </div>
         </div>
-        {l.detail && <p className="mt-4 text-[15px] leading-relaxed text-slate">{l.detail}</p>}
+        {l.detail && <p className="mt-4 text-ui-xs leading-relaxed text-slate">{l.detail}</p>}
         <dl className="mt-5 grid gap-x-6 gap-y-3 border-t border-line pt-5 text-sm sm:grid-cols-4">
           <div>
             <dt className="text-xs text-slate">Category</dt>
@@ -121,14 +121,14 @@ function Product() {
             <div className="text-2xl font-semibold text-navy">
               {money(l.unit_price)} <span className="text-sm font-normal text-slate">/ {l.unit}</span>
             </div>
-            <div className="mt-1 font-mono text-[11px] text-slate">SKU {l.sku}</div>
+            <div className="mt-1 font-mono text-ui-4xs text-slate">SKU {l.sku}</div>
           </div>
           <div className="text-right">
             <div className="text-xs text-slate">
               {qty.toLocaleString()} × {money(l.unit_price)}
             </div>
             <div className="text-lg font-semibold text-navy">{money(l.unit_price * qty)}</div>
-            {usage && <div className="max-w-xs text-[11px] text-slate">Usage-based: the total depends on the hours or volume you estimate.</div>}
+            {usage && <div className="max-w-xs text-ui-4xs text-slate">Usage-based: the total depends on the hours or volume you estimate.</div>}
           </div>
         </div>
       </Card>
@@ -229,7 +229,7 @@ function RouteCard({ r, productId, qty, requestId }: { r: Route; productId: stri
           {out && (
             <>
               <CoopLink contractId={c.id} coop={out.name} hasLink={isContractLevelUrl(c.source_url)} listingId={productId} requestId={requestId} size="md" disabled={!open} />
-              <span className="max-w-[13rem] text-right text-[11px] text-slate">
+              <span className="max-w-[13rem] text-right text-ui-4xs text-slate">
                 {r.action === "quote" ? "Request your quote" : "Order"} on {out.name}'s contract page.
               </span>
             </>

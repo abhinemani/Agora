@@ -16,7 +16,7 @@ import { useStore } from "./store";
 import { ErrorNote, sourceLabel } from "./ui";
 import { eligibilityFact, leadTimeFact, requirementFact, type Fact } from "./results/OptionsTable";
 
-const label = "font-mono text-[11px] uppercase tracking-[0.14em]";
+const label = "eyebrow";
 const primaryBtn = "inline-flex min-h-[44px] items-center rounded-md bg-primary px-4 text-ui-xs font-bold leading-none text-white no-underline hover:bg-primary-dark disabled:opacity-60";
 const outlineBtn = "inline-flex min-h-[44px] items-center rounded-md bg-white px-4 text-ui-xs font-bold leading-none text-primary no-underline shadow-[inset_0_0_0_2px_theme(colors.primary.DEFAULT)] hover:text-primary-dark disabled:opacity-60";
 const textLink = "inline-flex min-h-[44px] items-center text-ui-xs font-bold text-primary hover:text-primary-dark";
@@ -54,7 +54,7 @@ function routePhrase(o: ResultOption, buyerName: string | null) {
 function Tile({ name, fact, big = false }: { name: string; fact: Fact; big?: boolean }) {
   return (
     <div className="flex flex-col gap-0.5 bg-white px-5 py-3.5">
-      <dt className={`${label} !text-[10.5px] text-base-dark`}>{name}</dt>
+      <dt className={`${label} !text-ui-4xs text-base-dark`}>{name}</dt>
       <dd className={`${big ? "text-heading-lg" : "text-body-md"} font-bold leading-snug ${fact.tone ?? "text-ink"}`}>{fact.text}</dd>
       {fact.note && <dd className="text-ui-3xs text-base-dark">{fact.note}</dd>}
     </div>
@@ -177,14 +177,14 @@ export function Shopper({ results, requestId, onChanged, options, children }: { 
                   const refN = plan.refs.find((r) => r.key === `listing:${o.listing.id}`)?.n;
                   return (
                     <label key={o.listing.id} className={`flex cursor-pointer flex-wrap items-start gap-x-3.5 gap-y-2 border px-4 py-3.5 ${on ? "border-primary-darker bg-primary-lighter/40" : "border-base-lighter bg-white"}`}>
-                      <input type="radio" name={`item-${requestId}`} checked={on} onChange={() => pick(o.listing.id)} className="mt-0.5 h-5 w-5 accent-[#162E51]" />
+                      <input type="radio" name={`item-${requestId}`} checked={on} onChange={() => pick(o.listing.id)} className="mt-0.5 h-5 w-5 accent-primary" />
                       <span className="flex min-w-0 flex-[1_1_300px] flex-col gap-1.5">
                         <span className="flex flex-wrap items-center gap-2">
                           <span className="text-body-md font-bold text-ink">{o.listing.title}</span>
                           {i === 0 && candidates.length > 1 && <BestFit />}
                         </span>
                         <span className="flex flex-wrap items-center gap-x-2.5 gap-y-1.5 text-ui-2xs text-base-darker">
-                          <span className="border border-base-light bg-white px-1.5 py-px font-mono text-[11px] tracking-[0.1em]">SKU {o.listing.sku}</span>
+                          <span className="border border-base-light bg-white px-1.5 py-px font-mono text-ui-4xs tracking-[0.1em]">SKU {o.listing.sku}</span>
                           <span>{o.supplier.name}</span>
                           <span>{[o.vehicle, o.contract_number].filter(Boolean).join(" ") || "No contract needed"}</span>
                           <span>{o.listing.lead_time_days}-day lead time</span>
@@ -208,7 +208,7 @@ export function Shopper({ results, requestId, onChanged, options, children }: { 
                 })}
                 {quoteHits.length > 0 && (
                   <label className={`flex cursor-pointer flex-wrap items-start gap-x-3.5 gap-y-2 border px-4 py-3.5 ${sel.listing_id === null ? "border-primary-darker bg-primary-lighter/40" : "border-base-lighter bg-white"}`}>
-                    <input type="radio" name={`item-${requestId}`} checked={sel.listing_id === null} onChange={() => pick(null)} className="mt-0.5 h-5 w-5 accent-[#162E51]" />
+                    <input type="radio" name={`item-${requestId}`} checked={sel.listing_id === null} onChange={() => pick(null)} className="mt-0.5 h-5 w-5 accent-primary" />
                     <span className="flex min-w-0 flex-[1_1_300px] flex-col gap-1.5">
                       <span className="text-body-md font-bold text-ink">{candidates.length ? "A different item, or a specific make or model" : `${request.parsed.item}, by quote`}</span>
                       <span className="flex flex-wrap items-center gap-x-2.5 gap-y-1.5 text-ui-2xs text-base-darker">
@@ -239,9 +239,9 @@ export function Shopper({ results, requestId, onChanged, options, children }: { 
                     return (
                       <div key={l.id} className="flex min-h-[44px] flex-wrap items-center gap-x-3 gap-y-1 border-b border-dashed border-primary-light/60 py-1.5 last:border-b-0">
                         <label className="flex min-w-0 flex-1 cursor-pointer items-center gap-3 text-sm text-ink">
-                          <input type="checkbox" checked={q !== undefined} onChange={() => toggleAddOn(l.id)} className="h-5 w-5 accent-[#162E51]" />
+                          <input type="checkbox" checked={q !== undefined} onChange={() => toggleAddOn(l.id)} className="h-5 w-5 accent-primary" />
                           <span className="min-w-0">
-                            {l.title} <span className="font-mono text-[11px] tracking-[0.1em] text-base-dark">{l.sku}</span>
+                            {l.title} <span className="font-mono text-ui-4xs tracking-[0.1em] text-base-dark">{l.sku}</span>
                           </span>
                         </label>
                         {q !== undefined && (
@@ -280,7 +280,7 @@ export function Shopper({ results, requestId, onChanged, options, children }: { 
                       min={1}
                       value={sel.quantity}
                       onChange={(e) => setQty(Number(e.target.value))}
-                      className="-mx-px h-11 w-20 !rounded-none border border-[#162E51] !bg-[#162E51] text-center text-lg font-bold !text-white [appearance:textfield] [&::-webkit-inner-spin-button]:appearance-none"
+                      className="-mx-px h-11 w-20 !rounded-none border border-primary !bg-primary text-center text-lg font-bold !text-white [appearance:textfield] [&::-webkit-inner-spin-button]:appearance-none"
                     />
                     <button type="button" aria-label="One more" onClick={() => setQty(sel.quantity + 1)} className="h-11 w-11 border border-base-light bg-white text-xl font-semibold text-ink">
                       +
@@ -292,7 +292,7 @@ export function Shopper({ results, requestId, onChanged, options, children }: { 
                     {plan.lines.map((l) => (
                       <div key={l.listing_id} className="flex items-baseline gap-3 py-1 text-sm text-ink">
                         <span className="min-w-0 flex-1">
-                          {l.quantity} × {l.title} <span className="font-mono text-[11px] tracking-[0.1em] text-base-dark">{l.sku}</span>
+                          {l.quantity} × {l.title} <span className="font-mono text-ui-4xs tracking-[0.1em] text-base-dark">{l.sku}</span>
                         </span>
                         <span className="whitespace-nowrap font-semibold tabular-nums">{usd(l.amount)}</span>
                       </div>
@@ -309,7 +309,7 @@ export function Shopper({ results, requestId, onChanged, options, children }: { 
                   </div>
                   <div>
                     <div className="relative h-3 border border-base-light bg-white" role="img" aria-label={`${plan.total === null ? "No total yet" : usd(plan.total)} against a ${usd(plan.limit)} quick-buy limit`}>
-                      <div className={`h-full ${under ? "bg-primary-light" : "bg-[#162E51]"}`} style={{ width: `${pct}%` }} />
+                      <div className={`h-full ${under ? "bg-primary-light" : "bg-primary-darker"}`} style={{ width: `${pct}%` }} />
                       <span aria-hidden className="absolute -bottom-1 -top-1 left-1/3 border-l-2 border-primary-darker" />
                     </div>
                     <div className="mt-1.5 flex flex-wrap justify-between gap-x-3 gap-y-1 text-ui-2xs text-base-darker">
@@ -374,7 +374,7 @@ export function Shopper({ results, requestId, onChanged, options, children }: { 
 
             {cheaper && (
               <div className="flex flex-wrap items-baseline gap-x-4 gap-y-1.5 border-b border-warning-light bg-warning-lighter px-5 py-3.5">
-                <span className={`${label} !text-[10.5px] text-warning-darker`}>Lower-cost option</span>
+                <span className={`${label} !text-ui-4xs text-warning-darker`}>Lower-cost option</span>
                 <span className="min-w-0 flex-[1_1_360px] text-ui-xs text-ink">
                   {cheaper.supplier.name}, {routePhrase(cheaper, results.buyer?.name ?? null)}: {usd(cheaper.total)} in all, {usd(Math.round((plan.total! - cheaper.total) * 100) / 100)} less. {requirementFact(cheaper, cheaper.rule.payment).text}
                   {cheaper.member === false ? "; membership required" : ""}
@@ -439,7 +439,7 @@ export function Shopper({ results, requestId, onChanged, options, children }: { 
         <a href="#purchase-file" className="flex min-h-[44px] flex-1 items-center justify-center border border-base-light text-ui-xs font-bold text-ink no-underline">
           Purchase file
         </a>
-        <a href="#questions" className="flex min-h-[44px] flex-1 items-center justify-center bg-[#162E51] text-ui-xs font-bold text-white no-underline">
+        <a href="#questions" className="flex min-h-[44px] flex-1 items-center justify-center bg-primary text-ui-xs font-bold text-white no-underline hover:bg-primary-dark">
           Ask a question
         </a>
       </nav>
@@ -663,7 +663,7 @@ function AskBox({ plan, requestId, enabled, supplier }: { plan: Plan; requestId:
                 </div>
               </div>
               <div className="flex items-start gap-3.5">
-                <span aria-hidden className="relative mt-1 h-[9px] w-[9px] shrink-0 bg-[#162E51] shadow-[0_0_0_5px_rgb(var(--us-white))]" />
+                <span aria-hidden className="relative mt-1 h-[9px] w-[9px] shrink-0 bg-primary-darker shadow-[0_0_0_5px_rgb(var(--us-white))]" />
                 <div className="min-w-0 flex-1 space-y-2">
                   <div className={`${label} text-primary`}>Agora</div>
                   {t.status === "pending" && (
@@ -711,7 +711,7 @@ function AskBox({ plan, requestId, enabled, supplier }: { plan: Plan; requestId:
                 Question about this purchase
                 </label>
                 <input id={`ask-${requestId}`} type="text" value={text} onChange={(e) => setText(e.target.value)} maxLength={500} placeholder="Ask about a supplier or a contract" className="h-11 min-w-0 flex-1 !rounded-none !border-0 bg-transparent px-3.5 text-sm text-ink !shadow-none outline-none" />
-                <button type="submit" disabled={waiting || !text.trim()} className="h-11 bg-[#162E51] px-4 text-sm font-bold text-white disabled:opacity-60">
+                <button type="submit" disabled={waiting || !text.trim()} className="h-11 bg-primary px-4 text-sm font-bold text-white hover:bg-primary-dark active:bg-primary-darker disabled:opacity-60">
                   Ask
                 </button>
               </form>
@@ -784,7 +784,7 @@ function PaperworkCard({ plan, results, requestId }: { plan: Plan; results: Resu
           <label htmlFor={`paperwork-${requestId}`} className="block text-sm font-bold text-ink">
             {doc.title}
           </label>
-          <textarea id={`paperwork-${requestId}`} value={text} onChange={(e) => setText(e.target.value)} rows={16} className="w-full font-mono text-[12px] leading-relaxed" />
+          <textarea id={`paperwork-${requestId}`} value={text} onChange={(e) => setText(e.target.value)} rows={16} className="w-full font-mono text-ui-4xs leading-relaxed" />
           <div className="flex flex-wrap items-center gap-x-4 gap-y-2">
             <button
               type="button"

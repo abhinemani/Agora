@@ -2,52 +2,54 @@
 
 import Link from "next/link";
 import { Mark } from "./blueprint";
-import { useStore } from "./store";
+import { useTotals } from "./totals";
 
-/** The site footer as a drawing's title block: the mark, the catalog's real counts, and
- * where the prices come from. Every number is computed from the data, never typed in. */
+const COLUMNS: { title: string; links: [href: string, label: string][] }[] = [
+  { title: "Buying", links: [["/dive", "Shopper tools"], ["/browse", "Browse products"], ["/programs", "Programs"], ["/guide", "Guide"]] },
+  { title: "For agencies", links: [["/marketplaces", "City marketplaces"], ["/marketplaces/riverbend", "Riverbend's marketplace (demo)"], ["/procurement/setup", "Buying rules"]] },
+  { title: "For suppliers", links: [["/storefronts", "Storefronts"], ["/contracts/upload?as=supplier", "Add a contract"]] },
+];
+
+/** The site footer: the pages the main menu leaves out, what Agora holds, and where the prices come from.
+ * Every number is computed from the data, never typed in, and matches the home page's (useTotals). */
 export function SiteFooter() {
-  const { db } = useStore();
-  const cells: [string, string][] = db
-    ? [
-        ["Contracts", db.contracts.length.toLocaleString()],
-        ["Suppliers", new Set(db.listings.map((l) => l.supplier_id)).size.toLocaleString()],
-        ["Products", new Set(db.listings.map((l) => l.family ?? l.id)).size.toLocaleString()],
-        ["Vehicles", new Set(db.contracts.map((c) => c.vehicle).filter((v) => !!v && v !== "Reseller")).size.toLocaleString()],
-      ]
-    : [];
+  const t = useTotals();
   return (
-    <footer className="mt-10 border-t border-base-lighter bg-base-lightest px-4 py-8">
-      <div className="mx-auto max-w-6xl">
-        <div className="grid grid-cols-2 border border-base-light bg-white sm:grid-cols-[minmax(0,1.6fr)_repeat(4,minmax(0,1fr))]">
-          <div className="col-span-2 flex items-center gap-3 border-b border-base-light p-4 sm:col-span-1 sm:border-b-0">
-            <Mark className="h-8 w-8" />
-            <div className="min-w-0">
-              <div className="font-logo text-[1.15rem] font-semibold leading-tight tracking-[-0.015em] text-ink">Agora</div>
-              <div className="font-mono text-[11px] uppercase tracking-[0.14em] text-base-dark">Sheet A-01 · Cooperative purchasing concept</div>
+    <footer className="mt-10 border-t border-base-lighter bg-base-lightest py-10">
+      <div className="mx-auto max-w-6xl px-4">
+        <div className="grid grid-cols-2 gap-x-6 gap-y-8 md:grid-cols-[minmax(0,1.5fr)_repeat(3,minmax(0,1fr))]">
+          <div className="col-span-2 md:col-span-1">
+            <div className="flex items-center gap-2.5">
+              <Mark className="h-8 w-8" />
+              <span className="font-logo text-body-lg font-semibold leading-tight tracking-[-0.015em] text-ink">Agora</span>
             </div>
+            <p className="mt-2 max-w-[34ch] text-ui-2xs text-base-darker">A cooperative purchasing concept. Searching is free.</p>
+            {t && (
+              <p className="mt-2 max-w-[34ch] text-ui-3xs tabular-nums text-base-dark">
+                {t.contracts.toLocaleString()} current contracts, {t.suppliers.toLocaleString()} suppliers, {t.products.toLocaleString()} products and {t.programs} programs.
+              </p>
+            )}
           </div>
-          {cells.map(([label, n], i) => (
-            <div key={label} className={`p-4 ${i % 2 ? "border-l border-base-light" : ""} ${i < 2 ? "border-b border-base-light sm:border-b-0" : ""} ${i % 2 === 0 ? "sm:border-l sm:border-base-light" : ""}`}>
-              <div className="font-mono text-[11px] uppercase tracking-[0.14em] text-base-dark">{label}</div>
-              <div className="mt-1 text-xl font-bold tabular-nums text-ink">{n}</div>
-            </div>
+          {COLUMNS.map((c) => (
+            <nav key={c.title} aria-label={c.title}>
+              <h2 className="eyebrow text-ink">{c.title}</h2>
+              <ul className="mt-1">
+                {c.links.map(([href, label]) => (
+                  <li key={href}>
+                    <Link href={href} className="inline-flex min-h-[40px] items-center text-ui-2xs text-primary hover:underline">
+                      {label}
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </nav>
           ))}
         </div>
-        <p className="mt-4 text-ui-3xs leading-relaxed text-base-dark">
-          Tyler and Maximus prices from NASPO ValuePoint and NJSTART price files · NASPO awards from naspovaluepoint.org · Sourcewell prices require a vendor quote
-        </p>
-        <p className="mt-2 text-ui-3xs text-base-dark">
-          <Link href="/guide" className="font-bold text-primary">
-            Guide
-          </Link>
-          : how to use Agora, what its terms mean and where its data comes from.
-        </p>
-        <p className="mt-2 text-ui-3xs text-base-dark">
-          <Link href="/admin" className="font-bold text-primary">
+        <p className="mt-6 border-t border-base-lighter pt-4 text-ui-3xs leading-relaxed text-base-dark">
+          Tyler and Maximus prices from NASPO ValuePoint and NJSTART price files · NASPO awards from naspovaluepoint.org · Sourcewell prices require a vendor quote ·{" "}
+          <Link href="/admin" className="text-primary hover:underline">
             Site admin
           </Link>
-          : accounts, supplier claims and the demo, for Agora&apos;s admins.
         </p>
       </div>
     </footer>

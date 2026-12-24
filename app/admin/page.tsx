@@ -43,7 +43,7 @@ const ROLES: [AccountRole, string][] = [
   ["supplier", "Supplier"],
 ];
 
-const label = "font-mono text-[11px] uppercase tracking-[0.14em]";
+const label = "eyebrow";
 const n = (x: number) => x.toLocaleString("en-US");
 const when = (iso: string | null) => (iso ? new Date(iso).toLocaleString("en-US", { month: "short", day: "numeric", year: "numeric", hour: "numeric", minute: "2-digit" }) : "–");
 const ago = (iso: string | null) => {

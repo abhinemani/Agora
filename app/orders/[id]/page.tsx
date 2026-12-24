@@ -27,7 +27,7 @@ export default function OrderConfirmation() {
             <Check />
           </IconCircle>
           <div>
-            <div className="text-[11px] font-semibold text-maroon">{ORDER_STATUS[order.status].label}</div>
+            <div className="text-ui-4xs font-semibold text-maroon">{ORDER_STATUS[order.status].label}</div>
             <h1 className="mt-1 text-3xl font-semibold tracking-tight text-navy">Order {order.id}</h1>
             <p className="mt-1 text-sm text-slate">
               {order.quantity} ×{" "}

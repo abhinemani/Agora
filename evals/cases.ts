@@ -589,15 +589,21 @@ export const CASES: Case[] = [
   {
     id: "front-door.guard.examples",
     task: "dive_read",
-    title: "Every homepage example finds something for a visitor with no agency and for buyers in four states",
+    title: "Every homepage example finds something, or ends where it is meant to, for a visitor with no agency and for buyers in four states",
     canned: {},
     run: async () => {
       const buyers = [null, ...["OR", "TX", "NY", "OH"].map((state) => ({ name: `Test city, ${state}`, state, entity_type: "municipality" as const, population: null }))];
+      const ends: Record<string, string> = { "A box of pencils for the front desk": "staff", "400 desk fans for the cooling centers": "quotes", "A submersible drone for dam inspections": "purchasing" };
       const empty: string[] = [];
       for (const e of EXAMPLES)
         for (const b of buyers) {
           if (b) A.setBuyer(b);
           else getDb().session.buyer = null;
+          if (ends[e]) {
+            const { verdict } = await A.purchasePacket({ requestId: (await A.createRequest(e)).request.id });
+            if (verdict.kind !== ends[e]) empty.push(`${e} as ${b?.state ?? "no agency"} ends in ${verdict.kind}`);
+            if (ends[e] === "purchasing") continue;
+          }
           const found =
             requestKind(e) === "product"
               ? // The front door searches the item it reads from the request ("crew cab pickups"), as offline parsing reads it.
@@ -608,7 +614,7 @@ export const CASES: Case[] = [
       A.setBuyer({ name: "City of Riverbend", state: "OR", entity_type: "municipality", population: null });
       return empty;
     },
-    expect: [is<string[]>("no example that comes up empty", (v) => v.length === 0)],
+    expect: [is<string[]>("no example that comes up empty or ends somewhere else", (v) => v.length === 0)],
   },
   {
     id: "front-door.guard.size-variants",

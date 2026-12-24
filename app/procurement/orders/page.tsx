@@ -138,22 +138,22 @@ export default function OrdersOversight() {
                     <Link href={`/orders/${o.id}`} className="font-semibold text-navy hover:text-maroon hover:underline">
                       {o.id}
                     </Link>
-                    <div className="text-[11px] text-slate">{new Date(o.created_at).toLocaleDateString("en-US", { month: "short", day: "numeric" })}</div>
+                    <div className="text-ui-4xs text-slate">{new Date(o.created_at).toLocaleDateString("en-US", { month: "short", day: "numeric" })}</div>
                   </td>
                   <td className="max-w-[16rem] px-4 py-3">
                     <div className="truncate text-navy">
                       {o.quantity} × {listing?.title}
                     </div>
-                    <div className="truncate text-[11px] text-slate">{supplier?.name}</div>
+                    <div className="truncate text-ui-4xs text-slate">{supplier?.name}</div>
                   </td>
                   <td className="px-4 py-3 text-navy">{o.requester ?? "—"}</td>
                   <td className="px-4 py-3">
                     <div className="text-navy">{o.department}</div>
-                    <div className="text-[11px] text-slate">{o.gl_code}</div>
+                    <div className="text-ui-4xs text-slate">{o.gl_code}</div>
                   </td>
                   <td className="px-4 py-3 text-right">
                     <div className="font-semibold tabular-nums text-navy">{money(o.total)}</div>
-                    <div className="text-[11px] text-slate">{o.payment === "pcard" ? "P-card" : "PO"}</div>
+                    <div className="text-ui-4xs text-slate">{o.payment === "pcard" ? "P-card" : "PO"}</div>
                   </td>
                   <td className="px-4 py-3">
                     <div className="flex gap-0.5" aria-hidden>

@@ -9,7 +9,7 @@ import { useStore } from "@/components/store";
 import { ErrorNote, PageTitle } from "@/components/ui";
 import type { Quality, TaskQuality } from "@/lib/ai-log";
 
-const label = "font-mono text-[11px] uppercase tracking-[0.14em]";
+const label = "eyebrow";
 const n = (x: number) => x.toLocaleString("en-US");
 const pct = (a: number, b: number) => (b ? `${Math.round((100 * a) / b)}%` : "–");
 const when = (iso: string) => new Date(iso).toLocaleString("en-US", { month: "short", day: "numeric", hour: "numeric", minute: "2-digit" });

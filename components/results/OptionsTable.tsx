@@ -15,7 +15,7 @@ import { useStore } from "@/components/store";
 import { ErrorNote, RevenueTags, Stars, SupplierBadges, money, sourceLabel } from "@/components/ui";
 import { TRANSACTION_FEE_SOURCES } from "@/lib/revenue_rules";
 
-const label = "font-mono text-[10.5px] uppercase tracking-[0.1em]";
+const label = "eyebrow";
 const cols = "lg:grid-cols-[132px_minmax(0,1.5fr)_84px_96px_minmax(0,1fr)_minmax(0,1fr)_88px_200px]";
 const primaryLink = "inline-flex min-h-[44px] items-center justify-center rounded-md bg-primary px-4 text-ui-xs font-bold leading-none text-white no-underline hover:bg-primary-dark";
 const outlineLink = "inline-flex min-h-[44px] items-center justify-center rounded-md bg-white px-4 text-ui-xs font-bold leading-none text-primary no-underline shadow-[inset_0_0_0_2px_theme(colors.primary.DEFAULT)] hover:text-primary-dark";
@@ -140,7 +140,7 @@ function OptionRow({ o, qty, requestId, recommended, refN, buyer }: { o: ResultO
       <div className={`grid grid-cols-3 gap-x-4 gap-y-3 px-5 py-4 ${cols} lg:items-start`}>
         <div className="col-span-3 flex flex-wrap items-center gap-x-2 gap-y-1 lg:col-span-1 lg:flex-col lg:items-start">
           <span className="text-ui-xs font-bold text-ink">{sourceLabel(o.group)}</span>
-          {o.contract_number && <span className="font-mono text-[11.5px] text-base-dark">{o.contract_number}</span>}
+          {o.contract_number && <span className="font-mono text-ui-4xs text-base-dark">{o.contract_number}</span>}
           {recommended && <span className="bg-primary-darker px-1.5 py-0.5 text-ui-3xs font-bold text-white">Recommended</span>}
           {refN !== undefined && <RefTag n={refN} />}
         </div>

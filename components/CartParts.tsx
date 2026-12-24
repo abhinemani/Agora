@@ -20,7 +20,7 @@ export function SupplierGroup({ g, editable }: { g: CartGroup; editable?: boolea
           <SupplierBadges supplier={g.supplier} />
         </div>
         <div className="flex items-center gap-3 text-sm">
-          <span className={`rounded-full px-2 py-0.5 text-[11px] font-bold ${g.payment === "po" ? "bg-amber-50 text-amber-800" : "bg-emerald-50 text-emerald-800"}`}>
+          <span className={`rounded-full px-2 py-0.5 text-ui-4xs font-bold ${g.payment === "po" ? "bg-amber-50 text-amber-800" : "bg-emerald-50 text-emerald-800"}`}>
             {g.payment === "po" ? "PO, needs approval" : "P-card"}
           </span>
           <span className="font-bold tabular-nums text-navy">{money(g.total)}</span>

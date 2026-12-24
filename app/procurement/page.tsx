@@ -6,7 +6,7 @@ import { Upload } from "@/components/icons";
 import { useEffect } from "react";
 import { useStore } from "@/components/store";
 import { goHref } from "@/lib/coops";
-import { FundingInbox } from "@/components/FundingInbox";
+import { PurchasingInbox } from "@/components/PurchasingInbox";
 import { CartSummary } from "@/components/CartParts";
 import { Badge, Button, Card, IconCircle, LinkButton, Loading, PageTitle, RevenueTags, SourcePill, money } from "@/components/ui";
 
@@ -27,6 +27,8 @@ export default function ProcurementHome() {
       <PageTitle eyebrow="Purchasing" title="Good morning, Marcus">
         Approvals waiting on you, contracts to bring into Riverbend's marketplace, and where Riverbend's money is going.
       </PageTitle>
+
+      <PurchasingInbox />
 
       <div className="grid gap-4 md:grid-cols-3">
         <Card accent="maroon" className="flex gap-4 p-6 md:col-span-2">
@@ -67,8 +69,6 @@ export default function ProcurementHome() {
           </div>
         </section>
       )}
-
-      <FundingInbox />
 
       {db.referrals.length > 0 && (
         <section>

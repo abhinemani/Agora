@@ -143,6 +143,10 @@ These four pieces turn a list of options into an answer a clerk can act on. They
 
 **The purchase packet** (`/request/[id]/packet`, `lib/packet.ts`) puts one purchase on about two printed pages: verdict and rule, route, contract check, fee, what is not known, sources and the drafts. Anyone can open and print one. A signed-in person can share it at `/packet/[token]`: a frozen, read-only copy that says who made the request and when, opens without an account and ends after 30 days. Shares never leave the server in `/api/state`.
 
+**Sending it to purchasing** (`sendToPurchasing` and `decideRequest` in `lib/actions.ts`, `components/PurchasingReview.tsx`). A signed-in requester sends the packet with a note, and it appears at the top of `/procurement` for the same agency's signed-in people (`components/PurchasingInbox.tsx`), with an email to purchasing staff whose address is confirmed. A request whose requester wasn't sure who pays goes there on its own. Purchasing approves it or sends it back with a reason, and has to say whether grant or federal money pays before approving one nobody was sure about. The answer is kept with the route it was given for (`RouteSnapshot`), so a later change to the total, contract or supplier is flagged as not covered, and a new answer on who pays reopens the request. An approval is a record: it doesn't change the verdict or place an order. As with orders and carts, any signed-in person at the agency can answer, because Agora doesn't yet check who works in purchasing.
+
+**The federal clauses** (`lib/federal-terms.ts`). When grant or federal money pays, or nobody is sure, the packet lists the twelve kinds of provision in Appendix II to 2 CFR Part 200 (read December 24, 2026) and which of them the contract's own text carries, each with the sentence and page. The rest are listed as not found in the text on file, which isn't the same as missing from the contract. The check is rules only, and never makes a contract ready by itself: purchasing confirms.
+
 ## Contracts: the explorer and a page per contract
 
 For most requests the best Agora can surface is a contract a buyer may use, not an item with a price: the co-op catalog holds 31,930 contracts, and item prices come from a handful of them. So the contract is a record in its own right.
@@ -446,7 +450,7 @@ USWDS doesn't define a dark theme, so `scripts/uswds-theme.mjs` builds one. It m
 
 ## Rehearsing the demo
 
-`npm run build && npm start`, then `npm run rehearse` (or `node scripts/rehearse-demo.cjs <url>` against a deployed copy) walks the demo path below, steps 1 to 23, in a real browser. `npm run rehearse -- --easy` runs only the three-minute demo (steps 18, 20 and 22). It reports PASS or FAIL for each step and saves a screenshot of any failure to `rehearsal/`. Run it before a demo.
+`npm run build && npm start`, then `npm run rehearse` (or `node scripts/rehearse-demo.cjs <url>` against a deployed copy) walks the demo path below, steps 1 to 24, in a real browser. `npm run rehearse -- --easy` runs only the three-minute demo (steps 18, 20 and 22). It reports PASS or FAIL for each step and saves a screenshot of any failure to `rehearsal/`. Run it before a demo.
 
 The rehearsal signs in, resets the demo and places orders, so it is for a local or throwaway copy. For the live site use `npm run smoke -- https://agora.ethoslabs.us` (`scripts/smoke.cjs`): it runs one search as a visitor with no agency and opens the three shopper tools, without signing in, resetting or buying anything. Run it after each deploy.
 
@@ -505,6 +509,7 @@ The prototype supports section 8 of the spec end to end. Switch roles with the B
 21. **Easy button, grant money:** the folding tables again, answering **Yes** to the grant question. **Staff can buy this**, with a warning: the total is within the $15,000 federal micro-purchase threshold, with its source and its exceptions. 60 tables go over it, and **Purchasing needs to act first**.
 22. **Easy button, nothing covers it:** "a submersible drone for dam inspections". **Goes to purchasing**, with a solicitation brief. Share the packet by link and open it in a private window.
 23. **Easy button, a co-op to join:** "LED retrofit for the ice rink". **Purchasing needs to act first**: an Equalis contract fits, and the city isn't on Equalis. The note to purchasing is drafted.
+24. **Easy button, purchasing answers:** 60 folding tables on grant money. Open the packet, add a note and **Send to purchasing**. Switch to Procurement: the request is at the top of Approvals. Open it, reply and **Approve**. The requester sees the answer on the results page and the packet. Changing who pays reopens it.
 
 **The three-minute demo** is steps 18, 20 and 22: one request staff can buy, one that needs quotes, one that goes to purchasing. Set the agency to City of Riverbend first.
 

@@ -77,6 +77,8 @@ const ACT_INPUT = {
   sharePacket: { ...request, drafts: maybe(z.array(z.object({ kind: line, text: long })).max(20)) },
   sharedPacket: { token: id },
   purchasingInbox: none,
+  sendToPurchasing: { ...request, note: maybe(words) },
+  decideRequest: { ...request, answer: z.enum(["approved", "returned"]), reply: maybe(words), funding: maybe(z.enum(["yes", "no"])) },
   checkContract: { contractId: id },
   contractFees: { contractIds: z.array(id).max(500) },
   setBuyingRules: { rules: z.record(z.string(), z.unknown()).nullable() },

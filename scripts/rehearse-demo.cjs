@@ -3,7 +3,7 @@ const args = process.argv.slice(2);
 const B = args.find((a) => !a.startsWith('--')) || 'http://localhost:3000';
 // --easy runs only the three-minute demo: EB-1, EB-3 and EB-5 (steps 18, 20 and 22).
 const ONLY = args.includes('--easy') ? new Set([18, 20, 22]) : null;
-// Runs the README demo path (steps 1–23) in a real browser against a running
+// Runs the README demo path (steps 1–24) in a real browser against a running
 // server and reports PASS/FAIL per step. Usage: npm run build && npm start, then
 // node scripts/rehearse-demo.cjs [base-url]. Failure screenshots go to ./rehearsal/.
 const OUT = require('path').join(process.cwd(), 'rehearsal') + '/';
@@ -272,7 +272,7 @@ require('fs').mkdirSync(OUT, { recursive: true });
     const note = await easy('40 folding tables for the rec center', /Staff can buy this[\s\S]*Federal or grant money[\s\S]*\$15,000 federal micro-purchase threshold[\s\S]*FAR 2\.101/, { funding: 'Yes', packet: [/Paid from grant or federal money: Yes/, /FAR 2\.101/] });
     const { request } = (await call({ action: 'createRequest', text: '60 folding tables for the rec center', funding: 'yes' })).result;
     await p.goto(B + '/request/' + request.id); const card = p.locator('[data-verdict]').first(); await card.waitFor({ timeout: 60000 }); const said = await card.innerText();
-    if (!/Purchasing needs to act first[\s\S]*Federal or grant money[\s\S]*Coming:/.test(said)) throw new Error('60 tables: ' + said.slice(0, 200));
+    if (!/Purchasing needs to act first[\s\S]*Federal or grant money[\s\S]*federal clauses/.test(said)) throw new Error('60 tables: ' + said.slice(0, 200));
     return `${note}; 60 tables: purchasing first`;
   });
   await step(22, 'EB-5: nothing covers it, to purchasing with a draft, and a link anyone can read', async () => {
@@ -290,6 +290,24 @@ require('fs').mkdirSync(OUT, { recursive: true });
     return note + '; shared link read without an account';
   });
   await step(23, 'EB-6: a co-op Riverbend is not on, purchasing joins first', () => easy('LED retrofit for the ice rink', /Purchasing needs to act first[\s\S]*Equalis Group[\s\S]*Coming: the participation agreement/, { packet: [/Note to purchasing/, /memo/i] }));
+
+  await step(24, 'EB-7: a grant purchase sent to purchasing, approved from the inbox, and reopened when who pays changes', async () => {
+    const { request } = (await call({ action: 'createRequest', text: '60 folding tables for the rec center', funding: 'yes' })).result;
+    await p.goto(B + `/request/${request.id}/packet`); await p.locator('.packet').waitFor({ timeout: 30000 });
+    if (!/Federal clauses in the contract/.test(await p.locator('.packet').innerText())) throw new Error('the packet has no federal clauses section');
+    await p.locator('textarea[name=purchasing-note]').fill('The grant closes in March.'); await p.locator('button:has-text("Send to purchasing")').click();
+    await p.locator('[data-review=waiting]').waitFor({ timeout: 30000 });
+    await p.goto(B + '/procurement'); const row = p.locator('[data-inbox] >> text=The grant closes in March.'); await row.first().waitFor({ timeout: 30000 });
+    await p.locator(`[data-inbox] a[href="/request/${request.id}/packet"]`).click();
+    await p.locator('textarea[name=purchasing-note]').fill('Terms confirmed with the supplier.'); await p.locator('button:text-is("Approve")').click();
+    await p.locator('[data-review=approved]').waitFor({ timeout: 30000 });
+    await p.goto(B + '/request/' + request.id); const said = p.locator('[data-review=approved]'); await said.waitFor({ timeout: 60000 });
+    if (!/Terms confirmed with the supplier/.test(await said.innerText())) throw new Error('the requester does not see the reply');
+    await call({ action: 'setFunding', requestId: request.id, answer: 'no' });
+    const again = (await call({ action: 'purchasePacket', requestId: request.id })).result.purchasing;
+    if (again.decision) throw new Error('a new answer on who pays kept the old approval');
+    return 'sent, answered and read back; a new funding answer reopened it';
+  });
 
   console.log('page errors:', [...new Set(errors)].slice(0, 8));
   await b.close();

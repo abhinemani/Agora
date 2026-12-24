@@ -23,7 +23,7 @@ import {
 import { CATEGORIES } from "./types";
 import type { SupplierPlan } from "./types";
 import type { CertificationKind, PastWork, SupplierService } from "./types";
-import type { BuyingRules, FundingAnswer, PacketShare } from "./types";
+import type { BuyingRules, FundingAnswer, PacketShare, RouteSnapshot } from "./types";
 import type { Buyer, Cart, CatalogLine, Category, Contract, Coop, CoopMember, Order, OrderStatus, ContractDocument, ContractHeader, Db, EdgeTier, ExtractedItem, Listing, Request, Role, Solicitation } from "./types";
 import { BUYER_PRESETS, checkEligibility, STATES } from "./vehicles";
 import { FREE_RFP_LIMIT, settingsFor } from "./agency";
@@ -38,7 +38,7 @@ import { buildPlan, CLEAR_MATCH_FIT, defaultSelection, shopperAddOns, shopperCan
 import { answerQuestion, shopperFacts, writeBrief, type ShopperTurn } from "./shopper-ai";
 import { contractCheck, contractFee } from "./contract-check";
 import { buildPacket, type Packet } from "./packet";
-import { leadItem, resultsVerdict } from "./verdict";
+import { decide, leadItem, resultsFacts, resultsVerdict, routeOf } from "./verdict";
 import { paperworkKinds, paperworkTemplate, type PaperworkKind } from "./paperwork";
 import { polish } from "./paperwork-ai";
 import { tellPurchasing, tellRequester } from "./notify";
@@ -99,10 +99,12 @@ export async function createRequest(text: string, funding?: unknown) {
 
 const isFunding = (v: unknown): v is FundingAnswer => v === "yes" || v === "no" || v === "not_sure";
 function applyFunding(request: Request, answer: FundingAnswer) {
+  // An answer from the requester that changes who pays reopens what purchasing decided.
+  if (request.review?.decision && request.funding !== answer) request.review.decision = null;
   request.funding = answer;
-  // "Not sure" goes to purchasing with the request.
+  // "Not sure" goes to purchasing with the request. Anything the requester sent themselves stays sent.
   if (answer === "not_sure") request.sent_to_purchasing ??= now();
-  else delete request.sent_to_purchasing;
+  else if (!request.review) delete request.sent_to_purchasing;
 }
 
 /** Whether grant or federal money pays for the request. */
@@ -478,15 +480,60 @@ export function sharedPacket(args: { token: string }) {
   return { packet: share.packet as Packet, shared_by: share.shared_by.name, shared_at: share.created_at, expires_at: share.expires_at };
 }
 
-/** Requests at this agency whose funding question went to purchasing. */
+/** The route a request takes now, by its own agency's rules. */
+async function routeNow(request: Request): Promise<RouteSnapshot> {
+  await prepareResults(request.id);
+  const { results, plan } = shopperContext(request.id);
+  const facts = resultsFacts(results, plan, rulesFor(getDb(), results.buyer), request.funding);
+  return routeOf(facts, decide(facts));
+}
+
+const REPLY_MAX = 2_000;
+
+/** Send a request to purchasing with its packet and a note. Sending it again asks for a new decision. */
+export async function sendToPurchasing(args: { requestId: string; note?: string | null }) {
+  const user = currentScope()?.user ?? fail("Sign in to send this to purchasing.");
+  const agency = getDb().session.buyer?.name ?? fail("Select an agency first, so Agora knows whose purchasing office to send this to.");
+  const request = myRequest(String(args.requestId ?? ""));
+  if (request.agency && request.agency !== agency) fail(`This request was made for ${request.agency}. Switch to that agency to send it.`);
+  const route = await routeNow(request);
+  const note = args.note?.trim().slice(0, REPLY_MAX) || null;
+  request.agency = agency;
+  request.sent_to_purchasing = now();
+  request.review = { sent_by: user.name, note, route, decision: null };
+  tellPurchasing(agency, user, { subject: `A purchase for you to look at: ${request.parsed.item}`, lines: [`${user.name} sent a request to purchasing: "${request.raw_text}".`, `${route.label}.`, ...(note ? [`Their note: "${note}"`] : [])], path: `/request/${request.id}/packet`, label: "Open the packet" });
+  return request;
+}
+
+/** Purchasing's answer: go ahead or send it back, with who pays settled first where nobody was sure. */
+export async function decideRequest(args: { requestId: string; answer: "approved" | "returned"; reply?: string | null; funding?: "yes" | "no" | null }) {
+  const db = getDb();
+  const user = currentScope()?.user ?? fail("Sign in to answer for purchasing.");
+  const agency = db.session.buyer?.name;
+  const request = db.requests.find((r) => r.id === args.requestId && r.sent_to_purchasing && r.agency && r.agency === agency) ?? fail("That request isn't waiting on this agency's purchasing office.");
+  if (request.review?.decision) fail("Purchasing has already answered this request.");
+  const reply = args.reply?.trim().slice(0, REPLY_MAX) || null;
+  if (args.answer === "returned" && !reply) fail("Say why, so the requester can fix it.");
+  if (args.answer === "approved" && request.funding === "not_sure" && !args.funding) fail("Say whether grant or federal money pays for this first.");
+  if (args.funding) request.funding = args.funding;
+  const route = await routeNow(request);
+  const decision = { answer: args.answer, reply, by: user.name, at: now(), route };
+  request.review = { ...(request.review ?? { sent_by: null, note: null, route: null }), decision };
+  const said = args.answer === "approved" ? "approved" : "sent back";
+  tellRequester(request.owner, user, { subject: `Purchasing ${said} your request: ${request.parsed.item}`, lines: [`${user.name} ${said} "${request.raw_text}".`, ...(reply ? [`Their note: "${reply}"`] : [])], path: `/request/${request.id}/packet`, label: "Open the packet" });
+  return request;
+}
+
+/** Requests sent to this agency's purchasing office: the ones waiting first, then the latest answered. */
 export function purchasingInbox() {
   const db = getDb();
   const agency = db.session.buyer?.name;
   if (!agency) return [];
   return db.requests
     .filter((r) => r.sent_to_purchasing && r.agency === agency)
-    .slice(0, 50)
-    .map((r) => ({ id: r.id, text: r.raw_text, sent_at: r.sent_to_purchasing! }));
+    .map((r) => ({ id: r.id, text: r.raw_text, sent_at: r.sent_to_purchasing!, funding: r.funding ?? null, review: r.review ?? null }))
+    .sort((a, b) => Number(Boolean(a.review?.decision)) - Number(Boolean(b.review?.decision)) || b.sent_at.localeCompare(a.sent_at))
+    .slice(0, 50);
 }
 
 /** "Can we use this?", for one contract, with the fee on it. Read-only. */

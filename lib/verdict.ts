@@ -11,7 +11,7 @@ import type { ResultOption, Results } from "./assistant";
 import { FEDERAL_NOTE, bandFor, countWord, rulesOwner, stateCheck, type RuleSet, type StateText, type StateWarning } from "./buying-rules";
 import type { DiveItem } from "./dive";
 import { shopperCandidates, usd, type Plan } from "./shopper";
-import type { Buyer, FundingAnswer } from "./types";
+import type { Buyer, FundingAnswer, RouteSnapshot } from "./types";
 
 export type VerdictKind = "staff" | "quotes" | "act_first" | "purchasing";
 export const VERDICT_LABEL: Record<VerdictKind, string> = {
@@ -67,7 +67,6 @@ export interface Verdict {
 
 /** Steps the interviews asked for that aren't built yet. Shown where they would apply, as coming. */
 export const COMING = {
-  federal: "Coming: a check of the contract's own text for the federal procurement terms.",
   agreement: "Coming: the participation agreement, drafted here and recorded once it is signed.",
   quotes: "Coming: one request sent to several suppliers from here, with each answer recorded.",
   similar: "Coming: contracts for the same thing held by other agencies, nearest first.",
@@ -144,7 +143,7 @@ export function decide(f: VerdictFacts): Verdict {
       reason = `Federal or grant money pays for this. ${f.contract ? `Agora has not confirmed that ${f.contract} carries the federal procurement terms, so it doesn't count as ready.` : micro != null ? `${cost} is over the ${usd(micro)} federal micro-purchase threshold, so more than a price is needed.` : "The federal rules may ask for more than this route does."}${joined ? ` It also isn't open to ${who} yet.` : ""}`;
       rule = micro != null && total != null && total > micro ? `Federal money brings the federal procurement standard, above a ${usd(micro)} micro-purchase threshold.` : "Federal money brings the federal procurement standard: a contract counts only when its own text carries the federal terms.";
       approver = "Purchasing";
-      next.splice(0, next.length, "Purchasing confirms the federal terms with the contract's text before anything is ordered.", COMING.federal, ...(joined ? [COMING.agreement] : []));
+      next.splice(0, next.length, f.contract ? "Send the packet to purchasing. It lists which federal clauses the contract's own text carries." : "Send the packet to purchasing, which decides how the federal rules apply.", "Purchasing confirms the federal terms before anything is ordered.", ...(joined ? [COMING.agreement] : []));
     } else {
       notes.push("Federal or grant money pays for this, so the quotes or the bid have to meet the federal procurement standard as well as the agency's.");
     }
@@ -163,6 +162,13 @@ export function decide(f: VerdictFacts): Verdict {
   if (!f.buyer) notes.push("No agency is selected. These are typical limits, and which contracts are open depends on the agency.");
   return { kind, label: VERDICT_LABEL[kind], cover: f.cover, total, reason, rule, rule_basis: BASIS[rules.basis], approver, next, notes, state_warnings: stateCheck(rules, f.state, f.buyer?.entity_type ?? "municipality") };
 }
+
+/** The request's route in one value, kept with what was sent to purchasing so a later change shows. */
+export function routeOf(f: VerdictFacts, v: Verdict): RouteSnapshot {
+  return { kind: v.kind, label: v.label, total: v.total, contract: f.contract, supplier: f.supplier };
+}
+/** Whether a request would still buy the same thing the same way. */
+export const sameRoute = (a: RouteSnapshot, b: RouteSnapshot) => a.kind === b.kind && a.total === b.total && a.contract === b.contract && a.supplier === b.supplier;
 
 const cap = (s: string) => s.charAt(0).toUpperCase() + s.slice(1);
 /** "Department head" as "the department head"; "Purchasing" stays as it is. */

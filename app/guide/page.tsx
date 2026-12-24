@@ -488,6 +488,12 @@ export default function GuidePage() {
               Anyone can open and print one. A signed-in person can share it by a link that opens without an account, shows that packet and nothing else, and ends after 30 days.
             </p>
           </Question>
+          <Question q="How does a request get to purchasing?">
+            <p>
+              From its packet, with a note. It appears in the agency&apos;s purchasing inbox, where purchasing approves it or sends it back with a reason, and the requester sees the answer on the
+              request. When grant or federal money pays, the packet also lists the federal clauses and which of them the contract&apos;s own text carries.
+            </p>
+          </Question>
           <Question q="Whose rules decide the answer?">
             <p>
               The agency&apos;s, from its setup page. An agency that has not entered any gets typical figures, labelled as typical. State law is shown beside them, and a warning appears when the

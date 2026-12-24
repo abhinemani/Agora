@@ -9,12 +9,12 @@ npm install
 npm run dev            # http://localhost:3000
 npm run typecheck      # tsc --noEmit
 npm run build
-npm run rehearse       # 23-step demo walkthrough in Playwright (-- --easy runs the three-minute demo); needs a server on :3000. It resets the demo: never run it against the live site
+npm run rehearse       # 24-step demo walkthrough in Playwright (-- --easy runs the three-minute demo); needs a server on :3000. It resets the demo: never run it against the live site
 npm run smoke          # read-only check of search and the shopper tools; safe on the live site (npm run smoke -- <url>)
 npm run eval           # the fixed test set for the prompts and their checks (evals/cases.ts)
 ```
 
-Run `rehearse` against a production build: `npm run build`, then `npx next start -p 3000`, then `npm run rehearse`. All 23 steps must pass, with no page errors, before anything merges. Run it once per merge, on the branch's final state, not once per commit. CI (`.github/workflows/gate.yml`) runs typecheck, build, the guard evals and the rehearsal on every PR; one that changes only root-level Markdown skips the last two. To stop the server, run `pkill -f next-server` (`pkill -f "next start"` doesn't stop it).
+Run `rehearse` against a production build: `npm run build`, then `npx next start -p 3000`, then `npm run rehearse`. All 24 steps must pass, with no page errors, before anything merges. Run it once per merge, on the branch's final state, not once per commit. CI (`.github/workflows/gate.yml`) runs typecheck, build, the guard evals and the rehearsal on every PR; one that changes only root-level Markdown skips the last two. To stop the server, run `pkill -f next-server` (`pkill -f "next start"` doesn't stop it).
 
 ## How the app is built
 

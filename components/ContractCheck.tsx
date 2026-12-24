@@ -14,7 +14,7 @@ const ANSWER: Record<CheckAnswer, { text: string; tone: string }> = {
   unconfirmed: { text: "Not confirmed", tone: "bg-base-lighter text-base-darker" },
 };
 
-function Source({ s }: { s: CheckSource }) {
+export function Source({ s }: { s: CheckSource }) {
   return (
     <div className="mt-0.5 text-ui-3xs leading-relaxed text-base-dark">
       {s.quote && <span className="text-base-darker">“{s.quote}” </span>}

@@ -137,6 +137,7 @@ const ACT_INPUT = {
   draftSolicitation: request,
   publishSolicitation: { draft: solicitation },
   renewals: {},
+  renewalMemo: { contractId: id, optionId: maybe(id), audience: z.enum(AUDIENCES) },
   startRenewal: { contractId: id },
   listAward: { solicitationId: id },
   publishContract: { documentIds: z.array(id).max(100), header, items: z.array(item).max(20_000), marketplaceIds: z.array(id).max(100), role: z.enum(["buyer", "procurement", "supplier"]) },

@@ -37,8 +37,10 @@ import { checkTexasCertification } from "./tx-cmbl";
 import { buildPlan, CLEAR_MATCH_FIT, defaultSelection, shopperAddOns, shopperCandidates, type ShopperSelection } from "./shopper";
 import { answerQuestion, shopperFacts, writeBrief, type ShopperTurn } from "./shopper-ai";
 import { contractCheck, contractFee } from "./contract-check";
+import { contractDetail } from "./contracts";
 import { buildPacket, type Packet } from "./packet";
 import { isOpen, MAX_SUPPLIERS, mustExplain, pricedAsks, summarize, withQuote } from "./quotes";
+import { renewalBrief } from "./renewal-brief";
 import { renewalsFor } from "./renewals";
 import { decide, leadItem, resultsFacts, resultsVerdict, routeOf } from "./verdict";
 import { askedFor, briefTemplate, neededBy, needSentence, questionFor, type Audience, type Brief, type BriefStart, type Said } from "./brief";
@@ -1486,6 +1488,27 @@ export function draftSolicitation(requestId: string) {
 
 /** The agency's contracts that are ending, with what already covers the same thing. */
 export const renewals = () => renewalsFor(getDb(), getDb().session.buyer);
+
+/** The email and the memo for one of them: move to a contract already in place, or start a solicitation (no `optionId`). */
+export async function renewalMemo(args: { contractId: string; optionId?: string | null; audience: Audience }) {
+  const db = getDb();
+  const buyer = db.session.buyer ?? fail("Select an agency first.");
+  const renewal = renewalsFor(db, buyer).find((r) => r.id === args.contractId) ?? fail("That contract isn't one of the agency's that end within a year.");
+  const option = args.optionId ? (renewal.options.find((o) => o.id === args.optionId) ?? fail("That contract isn't one of the replacements on file.")) : null;
+  const [detail, check] = option ? [contractDetail(db, option.id), await contractCheck(db, option.id)] : [null, null];
+  if (option && (!detail || !check)) fail("That contract isn't in Agora.");
+  return {
+    renewal,
+    brief: renewalBrief(renewal, option && detail && check ? { option, detail, check } : null, {
+      audience: args.audience,
+      agency: buyer.name,
+      from: currentScope()?.user?.name ?? null,
+      now: now(),
+      ceiling: db.contracts.find((c) => c.id === renewal.id)?.ceiling ?? null,
+      prices: contractDetail(db, renewal.id)?.pricing.priced ?? 0,
+    }),
+  };
+}
 
 /** Proactive buying: an expiring contract becomes a request that goes straight
  * to an early solicitation draft, before anyone has to notice the lapse. */

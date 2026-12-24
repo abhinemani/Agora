@@ -66,9 +66,14 @@ export function RenewalRadar() {
             ) : (
               <p className="mt-2 text-base-darker">No contract on file for this agency covers the same thing and outlasts it.</p>
             )}
-            <button type="button" onClick={() => start(r.id)} className={`${link} mt-1 min-h-[44px]`}>
-              Start a solicitation
-            </button>
+            <div className="mt-1 flex flex-wrap items-center gap-x-5">
+              <Link href={`/procurement/renewals/${encodeURIComponent(r.id)}`} className={`${link} inline-flex min-h-[44px] items-center`}>
+                Write the email and the memo
+              </Link>
+              <button type="button" onClick={() => start(r.id)} className={`${link} min-h-[44px]`}>
+                Start a solicitation
+              </button>
+            </div>
           </div>
         ))}
       </Card>

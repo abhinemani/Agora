@@ -1,13 +1,13 @@
 "use client";
 
-// Everything under the home page's search: what comes back, what is already under contract, why to believe it, who is behind it
+// Everything under the home page's search: what one button does, what is already under contract, why to believe it, who is behind it
 // and what to do next. Designed at phone width first. It all arrives with the page (lib/story.ts): nothing here waits for the
 // store or draws itself later. Counts come from the data; an invented record says so.
 
 import Link from "next/link";
 import { useRef, useState } from "react";
 import type { Shelf, Story } from "@/lib/story";
-import { HeroPreview } from "./HeroPreview";
+import { OneButton } from "./OneButton";
 import { Arrow } from "./icons";
 import type { Totals } from "./totals";
 import { Button } from "./ui";
@@ -19,7 +19,7 @@ const LEAD = "max-w-[34em] text-body-md leading-relaxed";
  * is 87.1 hours". Read December 24, 2026. */
 const STUDY = "https://rothiams.com/wp-content/uploads/2024/10/Tracking-the-Cost-of-an-RFP_FINAL_08.2024-1-1.pdf";
 const INTRO =
-  "Type what your agency needs to buy, and Agora says who can buy it and under which contract. It's free, and still early, so check its answers with purchasing: agora.ethoslabs.us";
+  "Type what your agency needs to buy. Agora finds the contract, writes the paperwork and sets up the order. It's free, and still early, so check its answers with purchasing: agora.ethoslabs.us";
 
 /** Signed by the product owner, who approved these words on December 24, 2026. Don't reword it without the owner's yes. */
 const LETTER = [
@@ -34,7 +34,7 @@ const LETTER = [
 export function HomeStory({ story, totals, onSearch, onTop }: { story: Story; totals: Totals; onSearch: (request: string) => void; onTop: () => void }) {
   return (
     <div data-story>
-      <Answer story={story} onSearch={onSearch} />
+      <Easy story={story} onSearch={onSearch} />
       <Contracts shelves={story.shelves} totals={totals} onSearch={onSearch} />
       <Proof />
       <Maker />
@@ -43,32 +43,18 @@ export function HomeStory({ story, totals, onSearch, onTop }: { story: Story; to
   );
 }
 
-/** What comes back: the product, straight after the search. */
-function Answer({ story, onSearch }: { story: Story; onSearch: (request: string) => void }) {
+/** The easy button: one press, the legwork done, and three ways it can end. */
+function Easy({ story, onSearch }: { story: Story; onSearch: (request: string) => void }) {
   return (
     <section className={`${BAND} bg-white text-ink`}>
-      <div className="mx-auto grid max-w-6xl gap-8 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.05fr)] lg:items-center lg:gap-x-20 lg:gap-y-0">
-        <div className="lg:self-end">
-          <h2 className={H2}>Ask in plain words. Get one answer.</h2>
+      <div className="mx-auto grid max-w-6xl gap-7 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.05fr)] lg:items-center lg:gap-20">
+        <div>
+          <h2 className={H2}>
+            <span className="block text-balance">Press one button.</span> <span className="block text-balance">Agora does the legwork.</span>
+          </h2>
+          <p className={`${LEAD} mt-4 text-base-darker`}>It finds the contract, then writes the paperwork. A person makes the call.</p>
         </div>
-        {story.worked && (
-          <div className="lg:col-start-2 lg:row-span-2 lg:row-start-1">
-            <HeroPreview worked={story.worked} onRun={() => onSearch(story.worked!.request)} />
-          </div>
-        )}
-        <div className="lg:mt-8 lg:self-start">
-          <ul className="space-y-2 text-body-md font-bold">
-            {["Follows the agency's rules", "Drafts the paperwork", "Leaves the decision to a person"].map((t) => (
-              <li key={t} className="flex items-center gap-3">
-                <span aria-hidden="true" className="h-2.5 w-2.5 shrink-0 bg-primary" />
-                {t}
-              </li>
-            ))}
-          </ul>
-          <Link href="/guide#verdict" className="mt-4 inline-flex min-h-[44px] items-center gap-1.5 text-ui-xs font-bold text-primary hover:underline">
-            See the four possible answers <Arrow className="h-4 w-4" />
-          </Link>
-        </div>
+        <OneButton endings={story.endings} onRun={onSearch} />
       </div>
     </section>
   );
@@ -92,7 +78,7 @@ function Contracts({ shelves, totals, onSearch }: { shelves: Shelf[]; totals: To
               <span className="block text-balance">There&apos;s often a contract already.</span> <span className="block text-balance">Finding it is the hard part.</span>
             </h2>
             <p className={`${LEAD} mt-4`}>
-              Agora checks <b>{totals.programs} programs</b> in one search.
+              Agora checks <b>{totals.contracts.toLocaleString()} contracts</b> from {totals.programs} programs in one search.
             </p>
           </div>
           {s && (
@@ -244,7 +230,7 @@ function Next({ onTop }: { onTop: () => void }) {
             <h2 className={H2}>Start with the next thing on the list.</h2>
             <p className={`${LEAD} mt-3`}>Free, and no account needed.</p>
             <Button className="mt-6 min-h-[52px] px-7" onClick={onTop}>
-              Find how to buy it
+              Get it bought
             </Button>
           </div>
           <div className="bg-onbrand p-6 sm:p-9">

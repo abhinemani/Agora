@@ -1,9 +1,10 @@
-// What the home page's story shows from the data, worked out on the server so the page arrives with it: one request with its
-// answer, and what's under contract for a few things governments buy, program by program. Server-only.
+// What the home page's story shows from the data, worked out on the server so the page arrives with it: three requests with
+// what Agora does for each, and what's under contract for a few things governments buy, program by program. Server-only.
 
 import { fitScoreSets, requestTokens, titleNames } from "./assistant";
 import { rulesFor } from "./buying-rules";
 import { catalogIndex } from "./catalog";
+import { EXAMPLES } from "./front-door";
 import { packetKinds, PAPERWORK_LABEL } from "./paperwork";
 import { usd } from "./shopper";
 import { stateName } from "./vehicles";
@@ -17,14 +18,19 @@ export interface Shelf {
   /** Every program with one, most contracts first. `state` is set for a state's own contracts. */
   programs: { name: string; contracts: number; state: string | null }[];
 }
-export interface Worked {
+export interface Ending {
+  tab: string;
   request: string;
-  label: string;
-  rows: [string, string][];
+  done: string[];
+  /** The one step a person takes. */
+  left: string;
+  note: string;
+  /** Whether to point to the brief, which makes an email and a Word document from notes or files. */
+  brief?: boolean;
 }
 export interface Story {
   shelves: Shelf[];
-  worked: Worked | null;
+  endings: Ending[];
 }
 
 // Each is also a search the page offers. Run a new one as a buyer first: it must come back with a sensible answer.
@@ -55,14 +61,16 @@ function shelves(): Shelf[] {
   return out;
 }
 
-const REQUEST = "40 folding tables for the rec center";
 const QUANTITY = 40;
 const LISTING = "lst_001";
 const RIVERBEND: Buyer = { name: "City of Riverbend", state: "OR", entity_type: "municipality", population: null };
+const NOTE = "An example from Riverbend, a fictional city.";
+/** The packet's documents for an answer, as they read in a sentence: "requisition and justification memo". */
+const papers = (v: Parameters<typeof packetKinds>[0]) => packetKinds(v).map((k) => PAPERWORK_LABEL[k].toLowerCase()).join(" and ");
 
-/** The worked example's answer, from the listing, the contract and the rules Agora holds for Riverbend. The verdict is
- * decide()'s own, so the home page can't promise an answer the product doesn't give. Null if the listing is gone. */
-function worked(db: Db): Worked | null {
+/** The order, from the listing, the contract and the rules Agora holds for Riverbend. The verdict is decide()'s own, so the
+ * home page can't promise an answer the product doesn't give. Null if the listing is gone or staff can't buy it. */
+function order(db: Db): Ending | null {
   const listing = db.listings.find((l) => l.id === LISTING);
   const contract = listing && db.contracts.find((c) => c.id === listing.contract_id);
   const supplier = listing && db.suppliers.find((s) => s.id === listing.supplier_id);
@@ -70,17 +78,32 @@ function worked(db: Db): Worked | null {
   const total = listing.unit_price * QUANTITY;
   const name = `Riverbend ${contract.contract_number}`;
   const verdict = decide({ rules: rulesFor({ agency_settings: [] }, RIVERBEND), buyer: RIVERBEND, item: "folding tables", total, cover: "open", contract: name, contract_name: name, supplier: supplier.name, coop: null, funding: null, state: null });
+  if (verdict.kind !== "staff") return null;
   return {
-    request: REQUEST,
-    label: verdict.label,
-    rows: [
-      ["Buy from", supplier.name],
-      ["Under", `${name}, the city's own contract`],
-      ["Total", `${QUANTITY} × ${usd(listing.unit_price)} = ${usd(total)}`],
-      ["Approved by", verdict.approver],
-      ["Drafted", packetKinds(verdict).map((k) => PAPERWORK_LABEL[k]).join(" and ").replace(/ and (.)/g, (_, c: string) => ` and ${c.toLowerCase()}`)],
-    ],
+    tab: "Order it",
+    request: EXAMPLES[0],
+    done: [`Found the contract: ${supplier.name}, ${contract.contract_number}`, `Priced it: ${usd(total)}`, `Wrote the ${papers(verdict)}`],
+    left: "Place the order",
+    note: `${NOTE} The ${verdict.approver.toLowerCase()} approves it. Some contracts are ordered on the supplier's or co-op's own site, and Agora links there.`,
   };
 }
 
-export const homeStory = (db: Db): Story => ({ shelves: shelves(), worked: worked(db) });
+/** The other two are the homepage examples that end in quotes and at purchasing; the eval case "front-door.guard.examples"
+ * holds each to that answer. */
+const QUOTES: Ending = {
+  tab: "Get quotes",
+  request: EXAMPLES[2],
+  done: ["Checked the rule: three quotes needed", "Suggested suppliers to ask", "Wrote the quote request, with a link for each to answer"],
+  left: "Pick the winner",
+  note: `${NOTE} The buyer sends the links, and Agora compares the answers.`,
+};
+const DIRECTOR: Ending = {
+  tab: "Ask the director",
+  request: EXAMPLES[5],
+  done: ["Checked the contracts: none covers it", `Wrote the ${papers({ kind: "purchasing", cover: "none", total: null, join: null })}`, "Put it all in one packet, with sources"],
+  left: "Send it to purchasing",
+  note: `${NOTE} Purchasing can approve it, or send it back with a reason.`,
+  brief: true,
+};
+
+export const homeStory = (db: Db): Story => ({ shelves: shelves(), endings: [order(db), QUOTES, DIRECTOR].filter((e): e is Ending => e !== null) });

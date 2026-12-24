@@ -111,7 +111,7 @@ export function Home({ asked, held, story }: { asked: boolean; held: Totals; sto
         <div className="relative mx-auto max-w-3xl">
           <h1 className="text-balance text-center font-heading text-heading-2xl font-bold leading-[1.12] text-onbrand sm:text-heading-3xl">The easiest compliant way to buy it</h1>
           <p className="mx-auto mt-4 max-w-2xl text-balance text-center text-body-md leading-relaxed text-onbrand-soft sm:text-body-lg">
-            Say what the agency needs. Agora says who can buy it, under which contract, and what happens next.
+            Say what the agency needs. Agora finds the contract, writes the paperwork and sets up the order.
           </p>
           <div className="mt-6 sm:mt-10">
             {/* The agency decides the answer, so it sits with the question. Optional, and kept in this browser. */}
@@ -149,7 +149,7 @@ export function Home({ asked, held, story }: { asked: boolean; held: Totals; sto
                   disabled={busy}
                   className="inline-flex shrink-0 items-center justify-center gap-1.5 self-stretch bg-primary px-5 py-3.5 text-ui-xs font-bold text-white transition hover:bg-primary-dark active:bg-primary-darker disabled:opacity-70 sm:px-6 sm:py-0"
                 >
-                  {busy ? "Checking…" : "Find how to buy it"} <Arrow className="hidden h-4 w-4 sm:block" />
+                  {busy ? "Checking…" : "Get it bought"} <Arrow className="hidden h-4 w-4 sm:block" />
                 </button>
               </form>
             </SearchFrame>
@@ -159,7 +159,7 @@ export function Home({ asked, held, story }: { asked: boolean; held: Totals; sto
                 Turn them into an email and a document to send
               </Link>
             </p>
-            <p className="mt-1 text-center text-ui-3xs tabular-nums text-onbrand-soft">Checks {totals.contracts.toLocaleString()} current contracts from {totals.suppliers.toLocaleString()} suppliers</p>
+            <p className="mt-1 text-center text-ui-3xs tabular-nums text-onbrand-soft">Nothing is ordered until you say so.</p>
           </div>
           {picking && (
             <div className="mt-4 text-left">

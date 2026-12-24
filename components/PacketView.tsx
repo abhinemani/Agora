@@ -5,13 +5,15 @@
 
 import Link from "next/link";
 import type { ReactNode } from "react";
-import { CheckLines, FeeText } from "./ContractCheck";
+import { CheckLines, FeeText, Source } from "./ContractCheck";
+import { longDate, PurchasingStatus } from "./PurchasingReview";
 import { VerdictCard } from "./VerdictCard";
 import { money } from "./ui";
 import type { Packet } from "@/lib/packet";
+import type { FederalTerms } from "@/lib/types";
 
 const label = "eyebrow";
-export const longDate = (d: string) => new Date(d).toLocaleDateString("en-US", { month: "long", day: "numeric", year: "numeric" });
+export { longDate };
 
 function Section({ title, children, className = "" }: { title: string; children: ReactNode; className?: string }) {
   return (
@@ -22,7 +24,7 @@ function Section({ title, children, className = "" }: { title: string; children:
   );
 }
 
-export function PacketView({ packet: p, byline, tools, drafts }: { packet: Packet; byline: ReactNode; tools?: ReactNode; drafts?: ReactNode }) {
+export function PacketView({ packet: p, byline, tools, drafts, review }: { packet: Packet; byline: ReactNode; tools?: ReactNode; drafts?: ReactNode; review?: ReactNode }) {
   const r = p.route;
   return (
     <article className="packet space-y-7" aria-label="Purchase packet">
@@ -41,6 +43,9 @@ export function PacketView({ packet: p, byline, tools, drafts }: { packet: Packe
       </header>
 
       <VerdictCard verdict={p.verdict} funding={p.request.funding} others={p.others.map(({ label, why }) => ({ label, why }))} />
+
+      {p.purchasing && <PurchasingStatus review={p.purchasing} sentAt={p.purchasing.sent_at} changed={p.purchasing.changed} />}
+      {review}
 
       <Section title="The route">
         <p className="text-body-sm font-bold text-ink">{r.title}</p>
@@ -104,6 +109,8 @@ export function PacketView({ packet: p, byline, tools, drafts }: { packet: Packe
         </Section>
       )}
 
+      {p.federal && <FederalSection terms={p.federal} />}
+
       <div className="grid gap-7 md:grid-cols-2 print:grid-cols-2 print:gap-4">
         <Section title={p.agency ? `${p.agency.name}'s rules` : "Buying rules"}>
           <dl className="space-y-1 text-ui-2xs">
@@ -151,6 +158,49 @@ export function PacketView({ packet: p, byline, tools, drafts }: { packet: Packe
         Put together by Agora on {longDate(p.built_at)} from its contract records. Prices and eligibility are as of that date. State rules are research findings, not legal advice.
       </p>
     </article>
+  );
+}
+
+/** The federal provisions, found and not found. A provision that isn't in the text on file may be in a document Agora doesn't hold. */
+function FederalSection({ terms: t }: { terms: FederalTerms }) {
+  const found = t.clauses.filter((c) => c.source);
+  const missing = t.clauses.filter((c) => !c.source);
+  const items = (list: FederalTerms["clauses"]) =>
+    list.map((c) => (
+      <li key={c.id} data-clause={c.id} className="py-2 text-sm text-ink">
+        <span className="font-bold">{c.label}.</span> <span className="text-base-darker">Asked for: {c.when.charAt(0).toLowerCase() + c.when.slice(1)}.</span>
+        {c.source && <Source s={c.source} />}
+      </li>
+    ));
+  return (
+    <Section title="Federal clauses in the contract">
+      <p className="max-w-[75ch] text-sm text-ink">
+        {t.documents
+          ? `Federal money asks for up to ${t.clauses.length} provisions in a contract, depending on the purchase. ${found.length ? `${found.length} of them turned up` : "None of them turned up"} in the ${t.documents} document${t.documents === 1 ? "" : "s"} on file.`
+          : "No document on file for this contract could be read, so none of the federal provisions could be looked for."}{" "}
+        {t.documents ? "Purchasing decides which ones apply, and can ask the supplier to sign the missing ones as an addendum." : "Purchasing has to read the contract itself."}
+      </p>
+      {t.refers && (
+        <div className="mt-2 text-sm text-ink">
+          The contract refers to the federal rules (2 CFR Part 200).
+          <Source s={t.refers} />
+        </div>
+      )}
+      {found.length > 0 && <ul className="mt-2 divide-y divide-base-lighter border-y border-base-lighter">{items(found)}</ul>}
+      {t.documents > 0 && missing.length > 0 && (
+        <>
+          <h3 className="mt-3 text-sm font-bold text-ink">Not found in the text on file</h3>
+          <ul className="divide-y divide-base-lighter">{items(missing)}</ul>
+        </>
+      )}
+      <p className="mt-1.5 text-ui-3xs text-base-dark">
+        The list is{" "}
+        <a href="https://www.ecfr.gov/current/title-2/part-200/appendix-Appendix%20II%20to%20Part%20200" target="_blank" rel="noreferrer" className="underline underline-offset-2 hover:text-primary">
+          Appendix II to 2 CFR Part 200
+        </a>
+        . A mention isn't a finding that the clause is complete. Not legal advice.
+      </p>
+    </Section>
   );
 }
 

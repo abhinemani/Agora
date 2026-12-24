@@ -324,7 +324,7 @@ export interface BuyingRules {
   approvers: { quick_buy: string; quotes: string; formal: string };
   /** Co-op purchases need purchasing's sign-off first. */
   coop_signoff: boolean;
-  /** The federal micro-purchase threshold the agency applies, or null to use Agora's assumed figure (FEDERAL_MICRO_PURCHASE in lib/buying-rules.ts). */
+  /** The federal micro-purchase threshold the agency applies, or null to use the federal figure (FEDERAL_MICRO_PURCHASE in lib/buying-rules.ts). */
   federal_micro_purchase: number | null;
 }
 
@@ -499,8 +499,26 @@ export interface Request {
   funding?: FundingAnswer;
   /** The agency the request was made for. */
   agency?: string | null;
-  /** When the funding question went to purchasing, because the requester wasn't sure. */
+  /** When it went to purchasing: sent by the requester, or on its own because they weren't sure who pays. */
   sent_to_purchasing?: string;
+  /** What was sent and what purchasing said. Absent when only the funding question went. */
+  review?: PurchasingReview;
+}
+
+/** What a request would buy and how, as it stood at one moment: enough to tell when it has changed. */
+export interface RouteSnapshot {
+  kind: "staff" | "quotes" | "act_first" | "purchasing";
+  label: string;
+  total: number | null;
+  contract: string | null;
+  supplier: string | null;
+}
+
+export interface PurchasingReview {
+  sent_by: string | null;
+  note: string | null;
+  route: RouteSnapshot | null;
+  decision: { answer: "approved" | "returned"; reply: string | null; by: string; at: string; route: RouteSnapshot } | null;
 }
 
 /** A catalog product chosen for a request. `price` is a price the buyer would pay, never a list price. */
@@ -778,6 +796,14 @@ export interface Db {
     buyer: Buyer | null;
   };
   counters: Record<string, number>;
+}
+
+/** The provisions 2 CFR 200's Appendix II lists, each with the sentence in the contract's own text that carries it. */
+export interface FederalTerms {
+  documents: number;
+  /** Where the text refers to 2 CFR Part 200 as a whole. */
+  refers: CheckSource | null;
+  clauses: { id: string; label: string; when: string; source: CheckSource | null }[];
 }
 
 /** One government in Agora's co-op directory (lib/directory.ts), as the browser sees it. */

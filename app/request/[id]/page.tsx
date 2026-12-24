@@ -14,7 +14,8 @@ import { OptionsTable } from "@/components/results/OptionsTable";
 import { RequestSummary } from "@/components/results/RequestSummary";
 import { buildPlan, clearMatch, defaultSelection, shopperApplies, shopperCandidates, shopperRefs } from "@/lib/shopper";
 import { rulesFor } from "@/lib/buying-rules";
-import { resultsOthers, resultsVerdict } from "@/lib/verdict";
+import { decide, resultsFacts, resultsOthers, routeOf, sameRoute } from "@/lib/verdict";
+import { PurchasingStatus } from "@/components/PurchasingReview";
 import { VerdictCard } from "@/components/VerdictCard";
 import type { FundingAnswer } from "@/lib/types";
 import { useStore } from "@/components/store";
@@ -124,7 +125,9 @@ export default function RequestResults() {
   // One verdict on the request, from the same plan and rules the recommended route and the packet use.
   const rules = rulesFor(db, results?.buyer);
   const plan = results ? buildPlan({ results, listings: db.listings, rules, selection: defaultSelection(results, request) }) : null;
-  const verdict = results && plan ? resultsVerdict(results, plan, rules, request.funding) : null;
+  const facts = results && plan ? resultsFacts(results, plan, rules, request.funding) : null;
+  const verdict = facts && decide(facts);
+  const route = facts && verdict && routeOf(facts, verdict);
   const settled = Boolean(request.shopper) || (results ? clearMatch(results) || !shopperCandidates(results).length : false);
 
   // Everything under the recommended route: every priced option, then the other sources, folded.
@@ -345,8 +348,12 @@ export default function RequestResults() {
           <Link href={`/request/${id}/packet`} className="inline-flex min-h-[44px] items-center rounded-md bg-primary px-4 text-ui-xs font-bold leading-none text-white no-underline hover:bg-primary-dark">
             Open the purchase packet
           </Link>
-          <span className="text-ui-2xs text-base-darker">The verdict, the rule, the sources and the drafts on one page, to print or share.</span>
+          <span className="text-ui-2xs text-base-darker">The verdict, the rule, the sources and the drafts on one page, to print, share or send to purchasing.</span>
         </VerdictCard>
+      )}
+
+      {verdict && request.sent_to_purchasing && (
+        <PurchasingStatus review={request.review} sentAt={request.sent_to_purchasing} changed={route && request.review?.decision && !sameRoute(request.review.decision.route, route) ? route : null} />
       )}
 
       {results &&

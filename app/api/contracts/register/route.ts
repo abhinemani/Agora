@@ -6,6 +6,7 @@ import { join } from "node:path";
 import { NextResponse } from "next/server";
 import { withSession } from "@/lib/session";
 import { ActionError, importRegister } from "@/lib/actions";
+import { UploadError, uploadForm } from "@/lib/uploads";
 import { extractFile, ParseError, type InputFile } from "@/lib/parser";
 import { RegisterError } from "@/lib/register";
 
@@ -21,7 +22,7 @@ export const POST = withSession(async (req: Request) => {
       if (!body.sample) return NextResponse.json({ error: "Choose a file or the sample register." }, { status: 400 });
       file = { filename: SAMPLE_REGISTER, buffer: readFileSync(join(process.cwd(), "public", "test-contracts", SAMPLE_REGISTER)) };
     } else {
-      const entry = (await req.formData()).get("file");
+      const entry = (await uploadForm(req)).get("file");
       if (entry instanceof File) file = { filename: entry.name, buffer: Buffer.from(await entry.arrayBuffer()) };
     }
     if (!file) return NextResponse.json({ error: "Choose a CSV or XLSX file." }, { status: 400 });
@@ -29,6 +30,7 @@ export const POST = withSession(async (req: Request) => {
     const extracted = await extractFile(file);
     return NextResponse.json({ result: importRegister(extracted.rows ?? [], file.filename) });
   } catch (err) {
+    if (err instanceof UploadError) return NextResponse.json({ error: err.message }, { status: err.code });
     if (err instanceof ParseError || err instanceof ActionError || err instanceof RegisterError) return NextResponse.json({ error: err.message }, { status: 422 });
     console.error(err);
     return NextResponse.json({ error: "Could not read that file." }, { status: 500 });

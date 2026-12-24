@@ -5,6 +5,7 @@ import { useParams } from "next/navigation";
 import { useCallback, useEffect, useState } from "react";
 import { Feedback } from "@/components/Feedback";
 import { DraftText, longDate, PacketView } from "@/components/PacketView";
+import { PurchasingForm } from "@/components/PurchasingReview";
 import { useStore } from "@/components/store";
 import { Button, ErrorNote, Loading } from "@/components/ui";
 import type { Packet } from "@/lib/packet";
@@ -20,6 +21,7 @@ export default function PacketPage() {
   const [editing, setEditing] = useState<string | null>(null);
   const [busy, setBusy] = useState<string | null>(null);
   const [link, setLink] = useState<{ url: string; until: string } | null>(null);
+  const mine = Boolean(db?.requests.some((r) => r.id === id));
   const [copied, setCopied] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const ready = Boolean(db);
@@ -69,6 +71,7 @@ export default function PacketPage() {
       </Link>
       <PacketView
         packet={packet}
+        review={<PurchasingForm requestId={id} mine={mine} funding={packet.request.funding} review={packet.purchasing} onDone={() => void load()} />}
         byline={`Requested ${longDate(packet.request.made_at)}${packet.made_by ? ` by ${packet.made_by}` : ""}.`}
         tools={
           <>
@@ -115,7 +118,7 @@ export default function PacketPage() {
                   <button type="button" onClick={() => setEditing(editing === d.kind ? null : d.kind)} className="min-h-[40px] font-bold text-primary">
                     {editing === d.kind ? "Done editing" : "Edit"}
                   </button>
-                  {llm && (
+                  {llm && mine && (
                     <button type="button" disabled={busy !== null} onClick={() => tidy(d.kind)} className="min-h-[40px] font-bold text-primary disabled:opacity-60">
                       {busy === d.kind ? "Rewording" : "Reword with AI"}
                     </button>

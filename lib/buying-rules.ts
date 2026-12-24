@@ -14,14 +14,18 @@ export interface RuleSet extends BuyingRules {
   basis: RulesBasis;
   /** The agency they belong to, or null for a visitor with no agency. */
   agency: string | null;
-  /** True when the federal micro-purchase threshold is Agora's assumed figure, not one the agency entered. */
+  /** True when the federal micro-purchase threshold is the federal government's own figure, not one the agency entered. */
   federal_assumed: boolean;
 }
 
-/** The federal micro-purchase threshold Agora assumes where an agency hasn't entered its own. TO CONFIRM: a county cited
- * this figure and the product owner chose to use it (December 2026), but it hasn't been checked against the regulation
- * (2 CFR 200.320 and the FAR), so wherever it decides something the page says it is still to be confirmed. */
+/** The federal micro-purchase threshold Agora uses where an agency hasn't entered its own. Read at the source on December
+ * 24, 2026: FAR 2.101 sets $15,000 (90 FR 41872 and following, FAR Case 2024-001, effective October 1, 2025), and 2 CFR
+ * 200.1 applies the FAR's figure to purchases under a grant, "at or below" which 200.320(a)(1) lets one go ahead without
+ * quotes. An agency documents its own threshold (200.320(a)(1)(iii)), which may be lower, or higher up to $50,000 by
+ * self-certifying each year, so the note goes wherever the federal figure stands in for it. */
 export const FEDERAL_MICRO_PURCHASE = 15_000;
+export const FEDERAL_NOTE =
+  "$15,000 is the federal micro-purchase threshold (FAR 2.101, applied to grants by 2 CFR 200.1). An agency's own documented threshold applies where it is lower, and it can be entered in setup. Construction under federal wage rules ($2,000) and services under federal labor standards ($2,500) have lower limits.";
 
 const TYPICAL: BuyingRules = {
   quick_buy_limit: 10_000,

@@ -33,6 +33,7 @@ import { contractDetail } from "../lib/contracts";
 import { heldPages } from "../lib/docs";
 import type { Packet } from "../lib/packet";
 import { decide, itemFacts, leadItem, type VerdictFacts } from "../lib/verdict";
+import { federalTermsIn } from "../lib/federal-terms";
 import { offColumn } from "../lib/price-check";
 import { fitKey } from "../lib/dive-memo";
 import { gunzipSync } from "node:zlib";
@@ -1378,9 +1379,33 @@ export const CASES: Case[] = [
       const facts = (x: Partial<VerdictFacts>): VerdictFacts => ({ rules, buyer: getDb().session.buyer, item: "tables", total: 4_000, cover: "off_contract", contract: null, supplier: "A supplier", coop: null, funding: "yes", state: null, ...x });
       const set = { ...rules, federal_micro_purchase: 2_000, federal_assumed: false };
       const high = { ...rules, federal_micro_purchase: 9_000, federal_assumed: false };
-      return [decide(facts({})), decide(facts({ rules: set })), decide(facts({ rules: high })), decide(facts({ total: 12_000, cover: "open", contract: "A contract" })), decide(facts({ total: 16_000, cover: "open", contract: "A contract" })), decide(facts({ total: null, cover: "open", contract: "A contract" })), decide(facts({ funding: "not_sure" })), decide(facts({ funding: "no" }))].map((v) => `${v.kind}${v.notes.some((n) => n.includes("still to be confirmed")) ? "?" : ""}`);
+      return [decide(facts({})), decide(facts({ rules: set })), decide(facts({ rules: high })), decide(facts({ total: 12_000, cover: "open", contract: "A contract" })), decide(facts({ total: 15_000, cover: "open", contract: "A contract" })), decide(facts({ total: 16_000, cover: "open", contract: "A contract" })), decide(facts({ total: null, cover: "open", contract: "A contract" })), decide(facts({ funding: "not_sure" })), decide(facts({ funding: "no" }))].map((v) => `${v.kind}${v.notes.some((n) => n.includes("FAR 2.101")) ? "?" : ""}`);
     },
-    expect: [is<string[]>("only a purchase under the federal threshold goes ahead, and the assumed $15,000 is marked as unconfirmed wherever it is used", (v) => v.join() === "staff?,act_first,staff,staff?,act_first?,act_first,act_first,staff")],
+    expect: [is<string[]>("only a purchase within the federal threshold goes ahead, and the $15,000 carries its source and its lower limits wherever it is used", (v) => v.join() === "staff?,act_first,staff,staff?,staff?,act_first?,act_first,act_first,staff")],
+  },
+  {
+    id: "federal.guard.clauses",
+    task: "dive_read",
+    title: "A federal clause counts as found only when the contract's own text carries it, never from a look-alike",
+    canned: {},
+    run: async () => {
+      const found = (...text: string[]) => federalTermsIn([{ label: "Terms", url: null, page: 1, text: text.join(" ") }]).clauses.filter((c) => c.source).map((c) => c.id).join();
+      return {
+        real: found("Contractor certifies that it is not debarred, suspended or excluded from federal programs under Executive Order 12549.", "Contractor shall comply with the Byrd Anti-Lobbying Amendment and file the required certification.", "The Contractor agrees to comply with the Clean Air Act and the Federal Water Pollution Control Act."),
+        both: found("The State may terminate this contract for convenience on thirty days written notice.", "The State may terminate this contract if the Contractor is in default of any material term."),
+        half: found("The State may terminate this contract for convenience on thirty days written notice."),
+        air_only: found("Vehicles must meet the emissions standards set under the Clean Air Act at delivery."),
+        state_debarment: found("The Contractor has not been debarred from doing business with the State or its agencies."),
+        suspended_contract: found("Any federal or State determination of a violation may be grounds for suspension or termination of Contract."),
+        service_levels: found("This table outlines the corresponding remedies available to the Client for any failure to meet these standards."),
+        set_aside: found("The Davis-Bacon Act does not apply to purchases made under this price agreement."),
+        nothing: federalTermsIn([]).documents,
+      };
+    },
+    expect: [
+      is<Record<string, unknown>>("the clauses that are there", (v) => v.real === "clean-air-water,debarment,lobbying" && v.both === "termination"),
+      is<Record<string, unknown>>("none from half a clause, a state's own clause, or one set aside", (v) => ["half", "air_only", "state_debarment", "suspended_contract", "service_levels", "set_aside"].every((k) => v[k] === "") && v.nothing === 0),
+    ],
   },
   {
     id: "rules.guard.state-warning",

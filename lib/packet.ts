@@ -8,8 +8,9 @@ import { countWord, rulesFor } from "./buying-rules";
 import { contractCheck } from "./contract-check";
 import { packetKinds, paperworkTemplate, PAPERWORK_LABEL, type Paperwork, type PaperworkAuthor } from "./paperwork";
 import { shopperCandidates, usd, type Plan } from "./shopper";
-import type { ContractCheck, Db, FundingAnswer } from "./types";
-import { resultsOthers, resultsVerdict, type RankedOther, type Verdict } from "./verdict";
+import { federalTerms } from "./federal-terms";
+import type { ContractCheck, Db, FederalTerms, FundingAnswer, PurchasingReview, RouteSnapshot } from "./types";
+import { decide, resultsFacts, resultsOthers, routeOf, sameRoute, type RankedOther, type Verdict } from "./verdict";
 
 export interface Packet {
   request: { id: string; words: string; item: string; quantity: number; needed_by: string | null; department: string | null; made_at: string; funding: FundingAnswer | null };
@@ -25,9 +26,19 @@ export interface Packet {
   sources: { n: number | null; label: string; href: string | null }[];
   unknowns: string[];
   check: ContractCheck | null;
+  /** The provisions federal money asks for, looked for in the contract's text. Null when no grant or federal money is in question. */
+  federal: FederalTerms | null;
+  /** What was sent to purchasing and what it said. Null until sent. */
+  purchasing: PacketReview | null;
   drafts: (Paperwork & { label: string })[];
   /** Agora's records are dated: when this copy was put together. */
   built_at: string;
+}
+
+export interface PacketReview extends PurchasingReview {
+  sent_at: string;
+  /** The route now, when it is no longer the one purchasing decided on. */
+  changed: RouteSnapshot | null;
 }
 
 /** The contract the leading route rests on, for the check: a contract in Agora's store or the co-op catalog. */
@@ -43,7 +54,10 @@ export function leadContract(results: Results, plan: Plan): string | null {
 export async function buildPacket(db: Db, results: Results, plan: Plan, author: PaperworkAuthor | null): Promise<Packet> {
   const { request, buyer } = results;
   const rules = rulesFor(db, buyer);
-  const verdict = resultsVerdict(results, plan, rules, request.funding);
+  const facts = resultsFacts(results, plan, rules, request.funding);
+  const verdict = decide(facts);
+  const route = routeOf(facts, verdict);
+  const review = request.review ?? { sent_by: null, note: null, route: null, decision: null };
   const contractId = verdict.cover === "none" || verdict.cover === "off_contract" ? null : leadContract(results, plan);
   const check = contractId ? await contractCheck(db, contractId) : null;
   const lead = plan.routes.find((r) => r.recommended) ?? plan.routes[0];
@@ -84,6 +98,8 @@ export async function buildPacket(db: Db, results: Results, plan: Plan, author: 
     sources,
     unknowns: plan.unknowns.length ? plan.unknowns : ["Nothing flagged."],
     check,
+    federal: contractId && (request.funding === "yes" || request.funding === "not_sure") ? await federalTerms(db, contractId) : null,
+    purchasing: request.sent_to_purchasing ? { ...review, sent_at: request.sent_to_purchasing, changed: review.decision && !sameRoute(review.decision.route, route) ? route : null } : null,
     drafts: packetKinds(verdict).map((k) => ({ ...paperworkTemplate(results, plan, k, author, verdict), label: PAPERWORK_LABEL[k] })),
     built_at: new Date().toISOString(),
   };

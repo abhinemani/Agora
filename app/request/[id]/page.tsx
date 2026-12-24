@@ -2,7 +2,7 @@
 
 import { LocalSuppliers } from "@/components/results/LocalSuppliers";
 import Link from "next/link";
-import { useParams, useSearchParams } from "next/navigation";
+import { useParams, useRouter, useSearchParams } from "next/navigation";
 import { useCallback, useEffect, useState } from "react";
 import { BuyerPicker } from "@/components/BuyerPicker";
 import { CatalogProducts } from "@/components/CatalogProducts";
@@ -17,6 +17,7 @@ import { rulesFor } from "@/lib/buying-rules";
 import { decide, resultsFacts, resultsOthers, routeOf, sameRoute } from "@/lib/verdict";
 import { QuotesLine } from "@/components/Quotes";
 import { currentQuotes } from "@/lib/quotes";
+import { legwork } from "@/lib/legwork";
 import { PurchasingStatus } from "@/components/PurchasingReview";
 import { VerdictCard } from "@/components/VerdictCard";
 import type { FundingAnswer } from "@/lib/types";
@@ -58,6 +59,9 @@ export default function RequestResults() {
   const [why, setWhy] = useState(false);
   const [verifiedOnly, setVerifiedOnly] = useState(false);
   const [changing, setChanging] = useState(false);
+  const [stepping, setStepping] = useState(false);
+  const [stepError, setStepError] = useState<string | null>(null);
+  const router = useRouter();
 
   const request = db?.requests.find((r) => r.id === id);
   const buyer = db?.session.buyer ?? null;
@@ -133,6 +137,40 @@ export default function RequestResults() {
   const uncovered = results?.no_match && !(verdict?.cover === "open" && verdict.total != null);
   const route = facts && verdict && routeOf(facts, verdict);
   const settled = Boolean(request.shopper) || (results ? clearMatch(results) || !shopperCandidates(results).length : false);
+
+  // What Agora has done and the one step left, as the guided search shows it.
+  const quoted = Boolean(results && currentQuotes(results.request)?.chosen);
+  const chosen = results && !quoted ? shopperCandidates(results).find((o) => o.listing.id === plan?.lines[0]?.listing_id) : undefined;
+  const pick = !chosen && !quoted && verdict?.total != null ? (request.pick ?? null) : null;
+  const away = chosen?.link_out?.has_link ? chosen.link_out : null;
+  const work =
+    verdict &&
+    facts &&
+    legwork(verdict, {
+      supplier: facts.supplier,
+      computed: facts.computed,
+      order: away ? "site" : (chosen && !chosen.link_out && !chosen.quote_route) || pick?.usable ? "cart" : null,
+      site: away?.coop,
+      agency: Boolean(buyer),
+      settled,
+      asked: Boolean(request.quotes),
+      purchasing: !request.sent_to_purchasing ? null : request.review?.decision ? "answered" : "waiting",
+    });
+  const step = work?.step.to;
+  const stepHref =
+    step === "site" ? goHref(chosen!.listing.contract_id!, { listing: chosen!.listing.id, request: id }) : step === "quotes" ? `/request/${id}/quotes` : step === "packet" ? `/request/${id}/packet` : step === "send" ? `/request/${id}/packet#purchasing` : step === "confirm" ? "#purchase-file" : undefined;
+  const toCart = async () => {
+    if (step === "agency") return void (setChanging(true), window.scrollTo(0, 0));
+    setStepping(true);
+    setStepError(null);
+    try {
+      await (chosen ? act("addToCart", { listingId: chosen.listing.id, quantity: plan!.lines[0].quantity, requestId: id }) : act("addCatalogToCart", { offeringId: pick!.offering_id, quantity: p.quantity, requestId: id }));
+      router.push("/cart");
+    } catch (e) {
+      setStepError((e as Error).message);
+      setStepping(false);
+    }
+  };
 
   // Everything under the recommended route: every priced option, then the other sources, folded.
   const main = results && (
@@ -312,7 +350,7 @@ export default function RequestResults() {
 
       {needsAnswer && !changing && (
         <Card accent="maroon" className="flex flex-wrap items-center gap-4 p-5">
-          <div className="min-w-0 flex-1">
+          <div className="min-w-0 flex-[1_1_18rem]">
             <div className="font-semibold text-navy">Riverbend has a local-vendor preference. Favor local and MBE-certified suppliers for this request?</div>
           </div>
           <div className="flex gap-2">
@@ -348,16 +386,17 @@ export default function RequestResults() {
           others={resultsOthers(results, plan, verdict)}
           funding={request.funding ?? null}
           onFunding={(answer: FundingAnswer) => void act("setFunding", { requestId: id, answer }).catch((e) => setError((e as Error).message))}
+          busy={stepping}
+          work={{ ...work!, href: stepHref, onStep: () => void toCart(), onPaper: (kind) => router.push(`/request/${id}/packet#draft-${kind}`), error: stepError }}
         >
-          <Link href={`/request/${id}/packet`} className="inline-flex min-h-[44px] items-center rounded-md bg-primary px-4 text-ui-xs font-bold leading-none text-white no-underline hover:bg-primary-dark">
+          <Link href={`/request/${id}/packet`} className="inline-flex min-h-[44px] items-center text-ui-xs font-bold text-primary hover:underline">
             Open the purchase packet
           </Link>
-          {(verdict.kind === "quotes" || request.quotes) && (
-            <Link href={`/request/${id}/quotes`} className="inline-flex min-h-[44px] items-center rounded-md border-2 border-primary px-4 text-ui-xs font-bold leading-none text-primary no-underline hover:bg-primary-lighter/40">
-              {request.quotes ? "See the quotes" : "Ask for quotes"}
+          {request.quotes && work!.step.to !== "quotes" && (
+            <Link href={`/request/${id}/quotes`} className="inline-flex min-h-[44px] items-center text-ui-xs font-bold text-primary hover:underline">
+              See the quotes
             </Link>
           )}
-          <span className="text-ui-2xs text-base-darker">The verdict, the rule, the sources and the drafts on one page, to print, share or send to purchasing.</span>
         </VerdictCard>
       )}
 

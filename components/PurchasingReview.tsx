@@ -65,7 +65,7 @@ export function PurchasingForm({ requestId, mine, funding, review, onDone }: { r
   };
   const label = answering ? "Note to the requester" : "Note to purchasing";
   return (
-    <section aria-label={answering ? "Answer for purchasing" : "Send to purchasing"} className="space-y-3 border border-base-light bg-white px-4 py-4 print:hidden">
+    <section id="purchasing" aria-label={answering ? "Answer for purchasing" : "Send to purchasing"} className="scroll-mt-24 space-y-3 border border-base-light bg-white px-4 py-4 print:hidden">
       <h2 className="font-heading text-heading-md font-bold text-ink">{answering ? "Answer this request" : review ? "Send it again" : "Send this to purchasing"}</h2>
       {answering && funding === "not_sure" && (
         <fieldset className="flex flex-wrap items-center gap-x-5 gap-y-1 text-sm text-ink">

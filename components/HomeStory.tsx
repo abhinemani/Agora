@@ -31,10 +31,10 @@ const LETTER = [
   "That’s Agora. Tell it what you need to buy, and it shows you the contracts that cover it and what your rules ask for. When it doesn’t have a price, it says so. If it gets something wrong, I’d like to know.",
 ];
 
-export function HomeStory({ story, totals, onSearch, onTop }: { story: Story; totals: Totals; onSearch: (request: string) => void; onTop: () => void }) {
+export function HomeStory({ story, totals, asCity, onSearch, onTry, onTop }: { story: Story; totals: Totals; asCity: boolean; onTry: (request: string) => void; onSearch: (request: string) => void; onTop: () => void }) {
   return (
     <div data-story>
-      <Easy story={story} onSearch={onSearch} />
+      <Easy story={story} asCity={asCity} onTry={onTry} />
       <Contracts shelves={story.shelves} totals={totals} onSearch={onSearch} />
       <Proof />
       <Maker />
@@ -44,7 +44,7 @@ export function HomeStory({ story, totals, onSearch, onTop }: { story: Story; to
 }
 
 /** The easy button: one press, the legwork done, and three ways it can end. */
-function Easy({ story, onSearch }: { story: Story; onSearch: (request: string) => void }) {
+function Easy({ story, asCity, onTry }: { story: Story; asCity: boolean; onTry: (request: string) => void }) {
   return (
     <section className={`${BAND} bg-white text-ink`}>
       <div className="mx-auto grid max-w-6xl gap-7 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.05fr)] lg:items-center lg:gap-20">
@@ -54,7 +54,7 @@ function Easy({ story, onSearch }: { story: Story; onSearch: (request: string) =
           </h2>
           <p className={`${LEAD} mt-4 text-base-darker`}>It finds the contract, then writes the paperwork. A person makes the call.</p>
         </div>
-        <OneButton endings={story.endings} onRun={onSearch} />
+        <OneButton endings={story.endings} asCity={asCity} onRun={onTry} />
       </div>
     </section>
   );

@@ -1071,6 +1071,18 @@ export const CASES: Case[] = [
     expect: [outcome("kept"), is<Brief>("the second version", (v) => v.written_by === "llm" && v.prose.situation.includes("$9,800") && !v.prose.recommendation.includes("1,250"))],
   },
   {
+    id: "brief.guard.short-amount",
+    task: "brief_write",
+    title: 'An amount the notes shorten ("$15k") can be written that way or in full, and another one can\'t',
+    canned: (c: Call) => ({ ...briefIn(c.user), situation: "The budget office wants it under $15k. The office said $15,000 is the limit." }),
+    run: async () => {
+      const start = await A.startBrief({ material: "40 folding tables for the rec center" });
+      const said: Said[] = [{ kind: "money", point: "The budget office wants it under $15k.", quote: "Budget office says keep it under $15k" }];
+      return A.writeUp({ requestId: start.request_id, audience: "council", said, also: [], notes: [] });
+    },
+    expect: [outcome("kept"), is<Brief>("the model's wording", (v) => v.written_by === "llm")],
+  },
+  {
     id: "brief.guard.notes-as-fact",
     task: "brief_write",
     title: "A figure from the notes given as if Agora knew it is thrown away",

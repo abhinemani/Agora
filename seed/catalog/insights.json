@@ -512,7 +512,7 @@
    "with_end": 1411,
    "expired": 0,
    "with_states": 1411,
-   "offerings": 1870
+   "offerings": 1861
   },
   {
    "coop": "NY Preferred Source",
@@ -718,12 +718,12 @@
    "corcraft_on_approved_records": 994
   },
   "suppliers": 1313,
-  "priced_lines": 6881,
+  "priced_lines": 6596,
   "prices": {
-   "rule": 3036,
+   "rule": 2751,
    "reviewed": 2699,
    "by_basis": {
-    "net_price": 3036,
+    "net_price": 2751,
     "contract_price": 1580,
     "ceiling": 396,
     "index_adjusted": 723
@@ -846,11 +846,11 @@
  "stash": {
   "before": {
    "products": 59336,
-   "offerings": 69502,
-   "priced_offerings": 32506
+   "offerings": 69217,
+   "priced_offerings": 32221
   },
   "products": 51195,
-  "offerings": 59473,
+  "offerings": 59197,
   "by_reason": {
    "peppm": {
     "products": 21413,
@@ -870,7 +870,7 @@
    },
    "crash_parts": {
     "products": 76,
-    "offerings": 77
+    "offerings": 76
    },
    "canon_extras": {
     "products": 1634,
@@ -882,7 +882,7 @@
    },
    "reviewed_parts": {
     "products": 4538,
-    "offerings": 4893
+    "offerings": 4620
    },
    "reviewed_services": {
     "products": 288,
@@ -894,7 +894,7 @@
    },
    "reviewed_doubtful": {
     "products": 552,
-    "offerings": 566
+    "offerings": 564
    }
   },
   "by_program": {
@@ -963,9 +963,9 @@
  },
  "products": {
   "products": 8141,
-  "offerings": 10029,
+  "offerings": 10020,
   "by_status": {
-   "published_price": 10029
+   "published_price": 10020
   },
   "by_status_coops": {
    "published_price": 3257

@@ -7,6 +7,7 @@ import { NextResponse } from "next/server";
 import { withSession } from "@/lib/session";
 import { ActionError, importMembers } from "@/lib/actions";
 import { MemberListError } from "@/lib/members";
+import { UploadError, uploadForm } from "@/lib/uploads";
 import { extractFile, ParseError, type InputFile } from "@/lib/parser";
 
 export const dynamic = "force-dynamic";
@@ -24,7 +25,7 @@ export const POST = withSession(async (req: Request) => {
       mode = body.mode === "replace" ? "replace" : "merge";
       if (body.sample) file = { filename: SAMPLE, buffer: readFileSync(join(process.cwd(), "public", "test-contracts", SAMPLE)) };
     } else {
-      const form = await req.formData();
+      const form = await uploadForm(req);
       coopId = String(form.get("coopId") ?? "");
       mode = form.get("mode") === "replace" ? "replace" : "merge";
       const entry = form.get("file");
@@ -35,6 +36,7 @@ export const POST = withSession(async (req: Request) => {
     const extracted = await extractFile(file);
     return NextResponse.json({ result: importMembers({ coopId, table: extracted.rows ?? [], mode, filename: file.filename }) });
   } catch (err) {
+    if (err instanceof UploadError) return NextResponse.json({ error: err.message }, { status: err.code });
     if (err instanceof ParseError || err instanceof ActionError || err instanceof MemberListError) return NextResponse.json({ error: err.message }, { status: 422 });
     console.error(err);
     return NextResponse.json({ error: "Could not read that file." }, { status: 500 });

@@ -1,4 +1,5 @@
-// Single dispatch route for demo actions: POST { action, ...args }.
+// Single dispatch route for demo actions: POST { action, ...args }. What each action accepts is in lib/act-input.ts;
+// a new action needs an entry there as well as here.
 
 import { NextResponse } from "next/server";
 import { withSession } from "@/lib/session";
@@ -8,12 +9,13 @@ import { needsAccount } from "@/lib/session";
 import { isAdmin } from "@/lib/admin";
 import { logAdmin } from "@/lib/admin-log";
 import { getDb } from "@/lib/db";
+import { type ActionName, bodyLimit, MAX_BODY, readInput } from "@/lib/act-input";
 
 export const dynamic = "force-dynamic";
 
 type Handler = (body: any) => unknown | Promise<unknown>;
 
-const handlers: Record<string, Handler> = {
+const handlers: Record<ActionName, Handler> = {
   createRequest: (b) => A.createRequest(b.text, b.funding),
   setFunding: (b) => A.setFunding(b),
   purchasePacket: (b) => A.purchasePacket(b),
@@ -118,13 +120,25 @@ const WHY: [RegExp, string][] = [
 const ADMIN = new Set(["reset", "approveClaim"]);
 
 export const POST = withSession(async (req: Request) => {
-  const body = await req.json().catch(() => ({}));
-  const handler = handlers[body?.action];
-  if (!handler) return NextResponse.json({ error: `Unknown action: ${body?.action}` }, { status: 400 });
+  const tooLarge = () => NextResponse.json({ error: "That is too much to send at once." }, { status: 413 });
+  if (Number(req.headers.get("content-length")) > MAX_BODY) return tooLarge();
+  const raw = await req.text();
+  let body: any = null;
+  try {
+    body = JSON.parse(raw);
+  } catch {
+    // Left null: answered below as an unknown action.
+  }
+  const action = typeof body?.action === "string" ? body.action : "";
+  if (!Object.hasOwn(handlers, action)) return NextResponse.json({ error: "Unknown action." }, { status: 400 });
+  const handler = handlers[action as ActionName];
+  if (raw.length > bodyLimit(action)) return tooLarge();
   if (!OPEN.has(body.action) && !currentScope()?.user) return needsAccount(WHY.find(([re]) => re.test(body.action))?.[1] ?? "do that");
   if (ADMIN.has(body.action) && !isAdmin(currentScope()?.user)) return NextResponse.json({ error: "Only a Sovra admin can do that on the live site." }, { status: 403 });
+  const read = readInput(action, body);
+  if ("problem" in read) return NextResponse.json({ error: read.problem }, { status: 400 });
   try {
-    const result = await handler(body);
+    const result = await handler(read.input);
     if (ADMIN.has(body.action)) await logAdmin(currentScope()?.user, body.action === "reset" ? "Reset the demo" : "Approved a supplier claim", body.action === "approveClaim" ? (getDb().suppliers.find((x) => x.id === body.supplierId)?.name ?? body.supplierId) : null);
     return NextResponse.json({ result });
   } catch (err) {

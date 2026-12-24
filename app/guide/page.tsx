@@ -84,7 +84,7 @@ const SIX: [string, string, string][] = [
   ["40 folding tables for the rec center", "Staff can buy this", "The city's own office supply contract covers them, so a purchase order goes to the department head and no quotes are needed."],
   ["A box of pencils for the front desk", "Staff can buy this", "It is under the city's quick-buy limit, so a P-card is enough."],
   ["400 desk fans for the cooling centers", "Needs quotes", "No contract covers them, and the total falls in the range where the city's rules ask for three. The request for quotes is drafted."],
-  ["The folding tables again, paid for with a grant", "Staff can buy this", "The total is under the $15,000 federal micro-purchase threshold, a figure still to be confirmed, and the answer says so. Ask for 60 and purchasing needs to act first: over the threshold, it confirms the contract carries the federal terms."],
+  ["The folding tables again, paid for with a grant", "Staff can buy this", "The total is within the $15,000 federal micro-purchase threshold, and the answer says where that figure comes from and when a lower one applies. Ask for 60 and purchasing needs to act first: over the threshold, it confirms the contract carries the federal terms."],
   ["A submersible drone for dam inspections", "Goes to purchasing", "Nothing on file covers it, so the packet starts the scope for a solicitation."],
   ["LED retrofit for the ice rink", "Purchasing needs to act first", "A co-op contract fits, but the city isn't on that co-op. The note asking purchasing about it is drafted."],
 ];

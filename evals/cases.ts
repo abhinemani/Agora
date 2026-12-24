@@ -1378,9 +1378,9 @@ export const CASES: Case[] = [
       const facts = (x: Partial<VerdictFacts>): VerdictFacts => ({ rules, buyer: getDb().session.buyer, item: "tables", total: 4_000, cover: "off_contract", contract: null, supplier: "A supplier", coop: null, funding: "yes", state: null, ...x });
       const set = { ...rules, federal_micro_purchase: 2_000, federal_assumed: false };
       const high = { ...rules, federal_micro_purchase: 9_000, federal_assumed: false };
-      return [decide(facts({})), decide(facts({ rules: set })), decide(facts({ rules: high })), decide(facts({ total: 12_000, cover: "open", contract: "A contract" })), decide(facts({ total: 16_000, cover: "open", contract: "A contract" })), decide(facts({ total: null, cover: "open", contract: "A contract" })), decide(facts({ funding: "not_sure" })), decide(facts({ funding: "no" }))].map((v) => `${v.kind}${v.notes.some((n) => n.includes("still to be confirmed")) ? "?" : ""}`);
+      return [decide(facts({})), decide(facts({ rules: set })), decide(facts({ rules: high })), decide(facts({ total: 12_000, cover: "open", contract: "A contract" })), decide(facts({ total: 15_000, cover: "open", contract: "A contract" })), decide(facts({ total: 16_000, cover: "open", contract: "A contract" })), decide(facts({ total: null, cover: "open", contract: "A contract" })), decide(facts({ funding: "not_sure" })), decide(facts({ funding: "no" }))].map((v) => `${v.kind}${v.notes.some((n) => n.includes("FAR 2.101")) ? "?" : ""}`);
     },
-    expect: [is<string[]>("only a purchase under the federal threshold goes ahead, and the assumed $15,000 is marked as unconfirmed wherever it is used", (v) => v.join() === "staff?,act_first,staff,staff?,act_first?,act_first,act_first,staff")],
+    expect: [is<string[]>("only a purchase within the federal threshold goes ahead, and the $15,000 carries its source and its lower limits wherever it is used", (v) => v.join() === "staff?,act_first,staff,staff?,staff?,act_first?,act_first,act_first,staff")],
   },
   {
     id: "rules.guard.state-warning",

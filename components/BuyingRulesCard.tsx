@@ -94,7 +94,7 @@ export function BuyingRulesCard() {
           {field("a_quick", "Who approves a quick buy", undefined, false)}
           {field("a_quotes", "Who approves above it", undefined, false)}
           {field("a_formal", "Who approves a formal bid", undefined, false)}
-          {field("federal_micro_purchase", "Federal micro-purchase threshold", `For grant or federal money. Left blank, Agora uses $${FEDERAL_MICRO_PURCHASE.toLocaleString("en-US")}, a figure still to be confirmed.`)}
+          {field("federal_micro_purchase", "Federal micro-purchase threshold", `For grant or federal money. Left blank, Agora uses $${FEDERAL_MICRO_PURCHASE.toLocaleString("en-US")}, the federal figure (FAR 2.101).`)}
         </div>
         <div className="mt-4">
           <Checkbox checked={signoff ?? current.coop_signoff} onChange={(on) => (setSaved(false), setSignoff(on))} label="Purchasing signs off before anyone buys on a co-op contract" />

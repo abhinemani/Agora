@@ -160,6 +160,16 @@ interface Scan {
   universe: number;
 }
 
+/** How many contracts this buyer can search: the same ones scan() goes through. Current ones only; a contract Agora holds
+ * itself is counted once, not again in the catalog; and an agency's own register counts only for that agency. The home page,
+ * the footer and the explorer all show this number. */
+export function searchableContracts(db: Db, buyer: Buyer | null): number {
+  const now = today();
+  const seeded = new Set(db.contracts.map((c) => c.catalog_id).filter(Boolean));
+  const catalog = catalogIndex().contracts.filter((c) => !seeded.has(c.id) && !(c.end && c.end < now)).length;
+  return catalog + db.contracts.filter((c) => !(c.register_of && c.register_of !== buyer?.name) && !(c.end && c.end < now)).length;
+}
+
 /** Every current contract as a row, for one buyer and one query. */
 function scan(db: Db, buyer: Buyer | null, q: string, docHits: Map<string, DocumentHit> = new Map()): Scan {
   const idx = catalogIndex();
@@ -273,7 +283,7 @@ function scan(db: Db, buyer: Buyer | null, q: string, docHits: Map<string, Docum
       fit,
     });
   });
-  return { rows, universe: idx.contracts.length + db.contracts.filter((c) => !c.catalog_id).length };
+  return { rows, universe: searchableContracts(db, buyer) };
 }
 
 const awardTag = (id: string): { award?: ContractRow["award"] } => {

@@ -13,6 +13,7 @@ import { ActionError, parseUpload } from "@/lib/actions";
 import { ParseError, type InputFile } from "@/lib/parser";
 import { catalogDocument } from "@/lib/catalog";
 import { catalogHint, fetchCatalogDocument, recordRead } from "@/lib/pricelists";
+import { MAX_FILES, UploadError, uploadForm } from "@/lib/uploads";
 import { SAMPLE_CONTRACTS } from "@/lib/samples";
 import type { Role } from "@/lib/types";
 
@@ -21,6 +22,7 @@ export const maxDuration = 120;
 
 /** What a failed read tells the person: the parser's own message when it has one. */
 const failure = (err: unknown) => {
+  if (err instanceof UploadError) return { error: err.message, code: err.code };
   if (err instanceof ParseError || err instanceof ActionError) return { error: err.message, code: 422 };
   console.error(err);
   return { error: "Could not read that file.", code: 500 };
@@ -47,7 +49,7 @@ export const POST = withSession(async (req: Request) => {
         files = sample.files.map((f) => ({ filename: f, buffer: readFileSync(join(process.cwd(), "seed", "contracts", f)) }));
       }
     } else {
-      const form = await req.formData();
+      const form = await uploadForm(req, MAX_FILES);
       role = (form.get("role") as Role) ?? role;
       for (const entry of form.getAll("files")) {
         if (entry instanceof File) files.push({ filename: entry.name, buffer: Buffer.from(await entry.arrayBuffer()) });

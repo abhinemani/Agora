@@ -324,7 +324,7 @@ export interface BuyingRules {
   approvers: { quick_buy: string; quotes: string; formal: string };
   /** Co-op purchases need purchasing's sign-off first. */
   coop_signoff: boolean;
-  /** The federal micro-purchase threshold the agency applies, or null to use Agora's assumed figure (FEDERAL_MICRO_PURCHASE in lib/buying-rules.ts). */
+  /** The federal micro-purchase threshold the agency applies, or null to use the federal figure (FEDERAL_MICRO_PURCHASE in lib/buying-rules.ts). */
   federal_micro_purchase: number | null;
 }
 

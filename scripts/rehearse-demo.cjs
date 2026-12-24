@@ -269,7 +269,7 @@ require('fs').mkdirSync(OUT, { recursive: true });
     return `${note}; ${rules} Raised from ${was} to 20000: staff can buy`;
   });
   await step(21, 'EB-4: the tables on grant money: a warning under the federal threshold, purchasing first over it', async () => {
-    const note = await easy('40 folding tables for the rec center', /Staff can buy this[\s\S]*Federal or grant money[\s\S]*\$15,000 federal micro-purchase threshold[\s\S]*still to be confirmed/, { funding: 'Yes', packet: [/Paid from grant or federal money: Yes/, /still to be confirmed/] });
+    const note = await easy('40 folding tables for the rec center', /Staff can buy this[\s\S]*Federal or grant money[\s\S]*\$15,000 federal micro-purchase threshold[\s\S]*FAR 2\.101/, { funding: 'Yes', packet: [/Paid from grant or federal money: Yes/, /FAR 2\.101/] });
     const { request } = (await call({ action: 'createRequest', text: '60 folding tables for the rec center', funding: 'yes' })).result;
     await p.goto(B + '/request/' + request.id); const card = p.locator('[data-verdict]').first(); await card.waitFor({ timeout: 60000 }); const said = await card.innerText();
     if (!/Purchasing needs to act first[\s\S]*Federal or grant money[\s\S]*Coming:/.test(said)) throw new Error('60 tables: ' + said.slice(0, 200));

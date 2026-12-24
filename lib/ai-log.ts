@@ -21,6 +21,8 @@ export const TASKS = {
   dive_understand: "Reading what a buyer wants",
   dive_fit: "Judging how products fit",
   paperwork: "Wording paperwork",
+  brief_read: "Reading notes for a brief",
+  brief_write: "Writing a brief",
   quote_read: "Reading a quote",
   contract_answer: "Answering from a contract",
   contract_brief: "Briefing a contract",

@@ -138,7 +138,13 @@ export default function Home() {
                 </button>
               </form>
             </SearchFrame>
-            {totals && <p className="mt-4 text-center text-ui-3xs tabular-nums text-onbrand-soft">Checks {totals.contracts.toLocaleString()} current contracts from {totals.suppliers.toLocaleString()} suppliers</p>}
+            <p className="mt-3 text-center text-ui-2xs text-onbrand-soft">
+              Have a long email or files?{" "}
+              <Link href="/brief" className="inline-flex min-h-[44px] items-center font-bold text-onbrand underline underline-offset-4 hover:no-underline">
+                Turn them into an email and a document to send
+              </Link>
+            </p>
+            {totals && <p className="mt-1 text-center text-ui-3xs tabular-nums text-onbrand-soft">Checks {totals.contracts.toLocaleString()} current contracts from {totals.suppliers.toLocaleString()} suppliers</p>}
           </div>
           {picking && (
             <div className="mt-4 text-left">

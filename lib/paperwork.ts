@@ -93,6 +93,13 @@ function routesChecked(results: Results): string[] {
   ];
 }
 
+/** What the price rests on, in a few words: a quote, a contract, a published price, or a price Agora worked out. */
+export function priceBasis(results: Results, plan: Plan): string {
+  if (plan.quoted) return `The supplier's quote of ${new Date(plan.quoted.at).toLocaleDateString("en-US", { year: "numeric", month: "long", day: "numeric" })}`;
+  const chosen = results.groups.flatMap((g) => g.options).find((o) => o.listing.id === plan.lines[0]?.listing_id);
+  return results.request.pick?.price_note ?? (chosen?.contract_number ? "Contract price in Agora" : plan.total !== null ? "The supplier's published price in Agora" : "By quote");
+}
+
 function blankTemplate(results: Results, plan: Plan, kind: PaperworkKind, verdict: Verdict): Paperwork {
   const agency = results.buyer ? `${results.buyer.name}, ${results.buyer.state}` : "[Agency]";
   const need = results.request.raw_text;
@@ -126,7 +133,7 @@ function blankTemplate(results: Results, plan: Plan, kind: PaperworkKind, verdic
         "",
         `Supplier: ${plan.supplier ?? "[Supplier]"}`,
         `Contract: ${contract}`,
-        `Price basis: ${plan.quoted ? `The supplier's quote of ${new Date(plan.quoted.at).toLocaleDateString("en-US", { year: "numeric", month: "long", day: "numeric" })}` : pick?.price_note ?? (chosen?.contract_number ? "Contract price in Agora" : plan.total !== null ? "The supplier's published price in Agora" : "By quote")}`,
+        `Price basis: ${priceBasis(results, plan)}`,
         `Paid from grant or federal money: ${results.request.funding ? FUNDING[results.request.funding] : "[Yes / No]"}`,
         "Account code: [Account code]",
         "",
@@ -153,7 +160,7 @@ function blankTemplate(results: Results, plan: Plan, kind: PaperworkKind, verdic
         `Subject: Request for a solicitation: ${p.item}`,
         "",
         "1. What is needed",
-        `  In the requester's words: "${need}"`,
+        `  The request: "${need}"`,
         `  Item: ${p.item}`,
         `  Quantity: ${p.quantity}`,
         `  Needed by: ${p.deadline ?? "[Date]"}`,

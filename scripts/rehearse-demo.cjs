@@ -6,7 +6,7 @@ const B = args.find((a) => !a.startsWith('--')) || 'http://localhost:3000';
 const range = (args.find((a) => a.startsWith('--steps=')) || '').match(/=(\d+)-(\d+)$/);
 if (!range && args.some((a) => a.startsWith('--steps'))) { console.error('Write the range as --steps=18-25.'); process.exit(1); }
 const ONLY = args.includes('--easy') ? new Set([18, 20, 22]) : range ? { has: (n) => n >= +range[1] && n <= +range[2] } : null;
-// Runs the README demo path (steps 1–27) in a real browser against a running
+// Runs the README demo path (steps 1–28) in a real browser against a running
 // server and reports PASS/FAIL per step. Usage: npm run build && npm start, then
 // node scripts/rehearse-demo.cjs [base-url]. Failure screenshots go to ./rehearsal/.
 const OUT = require('path').join(process.cwd(), 'rehearsal') + '/';
@@ -368,6 +368,28 @@ require('fs').mkdirSync(OUT, { recursive: true });
       if (/No contract covers this yet/.test(said)) throw new Error('the page says no contract covers it, under a verdict that says one does');
       return 'bought on a computed price, with both figures shown';
     } finally { await call({ action: 'setBuyer', buyer: RIVERBEND }); }
+  });
+
+  await step(28, 'PB-3: notes in, an email and a Word document out, rewritten for another reader', async () => {
+    await p.goto(B + '/'); await p.locator('a:has-text("Turn them into an email")').click(); await p.locator('#brief-notes').waitFor({ timeout: 60000 });
+    await p.locator('#brief-notes').fill('Following up from Tuesday.\nThe rec center needs folding tables before the June camps. The old ones are cracked.');
+    await p.locator('input[type=file]').setInputFiles({ name: 'budget.txt', mimeType: 'text/plain', buffer: Buffer.from('Parks set aside money for tables this year.') });
+    await p.locator('button:has-text("Write the email and document"):not([disabled])').click();
+    await p.locator('[data-question=quantity] input').waitFor({ timeout: 90000 }); await p.locator('[data-question=quantity] input').fill('40'); await p.locator('button:has-text("Continue"):not([disabled])').click();
+    const brief = p.locator('[data-brief]'); await brief.waitFor({ timeout: 90000 });
+    const email = p.locator('section[aria-label=Email]'); const body = await email.locator('textarea').inputValue();
+    for (const re of [/\$10,560/, /\[Your name|Rehearsal|Thank/]) if (!re.test(body)) throw new Error(`the email is missing ${re}`);
+    if (body.split(/\s+/).length > 160) throw new Error('the email is too long');
+    const link = await email.locator('a:has-text("Open in an email app")').getAttribute('href');
+    if (!link.startsWith('mailto:?subject=') || !decodeURIComponent(link).includes('$10,560')) throw new Error('the email app would open without the email');
+    await p.locator('textarea[aria-label=Situation]').fill('The rec center opens its June camps with tables it can trust.');
+    const [file] = await Promise.all([p.waitForEvent('download', { timeout: 60000 }), p.locator('button:has-text("Download for Word")').click()]);
+    const { value: doc } = await require('mammoth').extractRawText({ path: await file.path() });
+    for (const re of [/decision brief/, /tables it can trust/, /\$10,560/, /RB-2024-117/, /What is not known/, /Sources/]) if (!re.test(doc)) throw new Error(`the document is missing ${re}`);
+    await p.locator('button:has-text("Finance")').click(); await p.locator('button[aria-pressed=true]:has-text("Finance")').waitFor({ timeout: 90000 });
+    await p.locator('[data-brief] h1:has-text("Confirm the money is available")').waitFor({ timeout: 30000 });
+    await p.reload(); await p.locator('[data-brief]').waitFor({ timeout: 60000 });
+    return 'one question asked, an email with the cost, a Word file with an edit in it, and a rewrite for finance';
   });
 
   console.log('page errors:', [...new Set(errors)].slice(0, 8));

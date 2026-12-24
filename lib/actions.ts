@@ -41,7 +41,9 @@ import { buildPacket, type Packet } from "./packet";
 import { isOpen, MAX_SUPPLIERS, mustExplain, pricedAsks, summarize, withQuote } from "./quotes";
 import { renewalsFor } from "./renewals";
 import { decide, leadItem, resultsFacts, resultsVerdict, routeOf } from "./verdict";
-import { otherSuppliers, paperworkKinds, paperworkTemplate, type PaperworkKind } from "./paperwork";
+import { askedFor, briefTemplate, neededBy, needSentence, questionFor, type Audience, type Brief, type BriefStart, type Said } from "./brief";
+import { readMaterial, wordBrief } from "./brief-ai";
+import { otherSuppliers, priceBasis, paperworkKinds, paperworkTemplate, type PaperworkKind } from "./paperwork";
 import { polish } from "./paperwork-ai";
 import { tellPurchasing, tellRequester } from "./notify";
 import { askDocument, contractBrief, readableContracts } from "./docs";
@@ -72,6 +74,12 @@ export async function createRequest(text: string, funding?: unknown) {
   const raw = text.trim();
   if (!raw) fail("Tell me what you need.");
   const { parsed, mode } = await parseRequest(raw, db);
+  return addRequest(raw, parsed, mode, funding);
+}
+
+/** Put a request that has been read on file, as this visitor's. */
+function addRequest(raw: string, parsed: Omit<Request["parsed"], "est_total">, mode: Request["parse_mode"], funding?: unknown) {
+  const db = getDb();
   const request: Request = {
     id: nextId(db, "request", "req"),
     raw_text: raw,
@@ -508,6 +516,72 @@ export async function recordAgreement(args: { requestId: string; signedOn: strin
     if (route.kind === "staff" && route.contract === decision.route.contract && route.total === decision.route.total) decision.route = route;
   }
   return { coop: join.coop, agreement };
+}
+
+// ---------------------------------------------------------------- a brief: an email and a document from anything
+
+const ASSUMED_ONE = "The notes don't say how many are needed. The figures here are for one.";
+
+/** Read whatever a person handed over and put the purchase in it on file. The material is used here and not kept. */
+export async function startBrief(args: { material: string; notes?: string[] }): Promise<BriefStart> {
+  const db = getDb();
+  if (!db.session.buyer) fail("Select an agency first: the route depends on who is buying.");
+  const material = args.material.trim();
+  if (!material) fail("Type or paste something, or attach a file.");
+  const notes = [...(args.notes ?? [])];
+  const reading = await readMaterial(material, db.agency.departments.map((d) => d.name));
+  // Something short is the request as typed. Anything longer is put in a sentence.
+  const short = material.length <= 300 && !material.includes("\n") ? material : null;
+  let request: Request;
+  let quantityStated: boolean;
+  if (reading) {
+    quantityStated = reading.quantity !== null;
+    const { item, deadline, department, category } = reading;
+    request = addRequest(short ?? reading.need, { item, quantity: reading.quantity ?? 1, deadline, department, category }, "llm", reading.funding).request;
+  } else {
+    const need = short ?? needSentence(material);
+    quantityStated = /\d|\b(an?|one|two|three|four|five|six|ten|twelve|twenty|dozen)\b/i.test(need);
+    const parsed = offlineParse(askedFor(need), db);
+    request = addRequest(need, { ...parsed, deadline: parsed.deadline ?? neededBy(need) }, "offline").request;
+    if (!short) notes.push("The notes were read by simple rules, so only the main request was taken from them.");
+  }
+  // The same fit check the results page makes, so both lead with the same product.
+  if (modelOn()) await judgeResultProducts({ requestId: request.id }).catch((e) => console.warn("[brief] no fit check:", (e as Error).message));
+  await prepareResults(request.id);
+  const { results, plan } = shopperContext(request.id);
+  if (!quantityStated) notes.push(plan.total !== null ? ASSUMED_ONE : "The notes don't say how many are needed.");
+  const given = (funding: FundingAnswer | null) => decide(resultsFacts(results, plan, rulesFor(db, results.buyer), funding));
+  const [granted, own] = [given("yes"), given("no")];
+  const verdict = given(request.funding ?? null);
+  return {
+    request_id: request.id,
+    need: request.raw_text,
+    quantity: request.parsed.quantity,
+    said: reading?.said ?? [],
+    also: reading?.also ?? [],
+    notes,
+    audience: reading?.audience ?? (verdict.kind === "act_first" || verdict.kind === "purchasing" ? "purchasing" : "leadership"),
+    question: questionFor({ quantityStated, priced: plan.total !== null, fundingStated: Boolean(request.funding), fundingChangesIt: granted.kind !== own.kind || granted.approver !== own.approver }),
+  };
+}
+
+/** The email and the document for a request made by startBrief. The person's statements come back from the page, which
+ * is the only place they are held; the figures and the route are worked out again here. */
+export async function writeUp(args: { requestId: string; audience: Audience; said?: Said[] | null; also?: string[] | null; notes?: string[] | null; quantity?: number | null; funding?: "yes" | "no" | null }): Promise<Brief> {
+  const db = getDb();
+  const request = myRequest(args.requestId);
+  let notes = args.notes ?? [];
+  if (args.quantity) {
+    if (!Number.isInteger(args.quantity) || args.quantity < 1) fail("Enter a whole number, one or more.");
+    request.parsed.quantity = args.quantity;
+    request.parsed.est_total = estimateTotal(db, request.parsed.item, args.quantity);
+    delete request.shopper;
+    notes = notes.filter((n) => n !== ASSUMED_ONE);
+  }
+  if (args.funding) applyFunding(request, args.funding);
+  const packet = await purchasePacket({ requestId: request.id });
+  const { results, plan } = shopperContext(request.id);
+  return wordBrief(briefTemplate(packet, { said: args.said ?? [], also: args.also ?? [], notes }, args.audience, priceBasis(results, withQuote(plan, results.request, packet.route.contract))));
 }
 
 // ---------------------------------------------------------------- quotes for a request

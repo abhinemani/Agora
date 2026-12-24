@@ -10,12 +10,15 @@ import type { Db } from "@/lib/types";
 import { Mark } from "./blueprint";
 import { EXAMPLE_REQUEST, HeroPreview } from "./HeroPreview";
 import { Arrow } from "./icons";
-import { useTotals } from "./totals";
+import type { Totals } from "./totals";
 import { Button } from "./ui";
 
 const BAND = "relative mx-[calc(50%-50vw)] px-5 py-16 sm:py-24";
 const H2 = "text-balance font-heading text-heading-xl font-bold leading-[1.12] sm:text-heading-2xl";
 const LEAD = "max-w-[34em] text-body-md leading-relaxed";
+/** NCPP RFP Tracking Project, August 16, 2024, page 8: "the average amount of personnel hours that it takes to complete a project
+ * is 87.1 hours". Read December 24, 2026. */
+const STUDY = "https://rothiams.com/wp-content/uploads/2024/10/Tracking-the-Cost-of-an-RFP_FINAL_08.2024-1-1.pdf";
 const INTRO =
   "Take a look at Agora: agora.ethoslabs.us. Type what your agency needs to buy, and it says who can buy it, under which contract and what happens next. Searching is free and needs no account. It is still early, so check its answers with purchasing.";
 
@@ -38,10 +41,10 @@ const CAREER = [
   { place: "Agora", role: "Founder", years: "Now" },
 ];
 
-export function HomeStory({ db, onSearch, onTop }: { db: Db; onSearch: (request: string) => void; onTop: () => void }) {
+export function HomeStory({ db, totals, onSearch, onTop }: { db: Db | null; totals: Totals; onSearch: (request: string) => void; onTop: () => void }) {
   return (
     <div data-story>
-      <Contracts />
+      <Contracts totals={totals} />
       <Waiting onSearch={onSearch} />
       <Works db={db} onSearch={onSearch} />
       <Proof />
@@ -52,10 +55,9 @@ export function HomeStory({ db, onSearch, onTop }: { db: Db; onSearch: (request:
 }
 
 /** One mark per current contract, and one lit: the contract that fits. */
-function Contracts() {
-  const totals = useTotals();
+function Contracts({ totals }: { totals: Totals }) {
   const canvas = useRef<HTMLCanvasElement>(null);
-  const count = totals?.contracts ?? 0;
+  const count = totals.contracts;
   useEffect(() => {
     const el = canvas.current;
     if (!el || !count) return;
@@ -83,19 +85,29 @@ function Contracts() {
           <p className={LEAD}>Governments share contracts, so one city can often buy on a deal another has already bid out. But those deals sit in separate programs, each with its own site and its own rules about who may use them.</p>
         </div>
         <div className="relative mt-12 sm:mt-16">
-          <canvas ref={canvas} role="img" aria-label={count ? `A field of ${count.toLocaleString()} small marks, one for each current contract. One of them is lit.` : "A field of small marks, one for each current contract."} className="block h-64 w-full sm:h-80" />
+          <canvas ref={canvas} role="img" aria-label={`A field of ${count.toLocaleString()} small marks, one for each current contract. One of them is lit.`} className="block h-64 w-full sm:h-80" />
           <span aria-hidden="true" className="absolute left-[64%] top-[38%] bg-brand-deep p-3 sm:p-4">
             <Mark onDark className="h-10 w-10 sm:h-14 sm:w-14" />
           </span>
         </div>
         <div className="mt-7 grid gap-8 md:grid-cols-2 md:gap-14">
           <p className="max-w-[30em] text-body-sm">
-            <b className="block font-heading text-heading-3xl font-bold leading-none tabular-nums">{count ? count.toLocaleString() : "Thousands"}</b>
-            <span className="mt-2 block">current contracts{totals ? `, from ${totals.programs} programs` : ""}. Every mark above is one. Some are open to a given agency, and many are not.</span>
+            <b className="block font-heading text-heading-3xl font-bold leading-none tabular-nums">{count.toLocaleString()}</b>
+            <span className="mt-2 block">current contracts, from {totals.programs} programs. Every mark above is one. Some are open to a given agency, and many are not.</span>
           </p>
           <p className="max-w-[30em] text-body-sm">
             <b className="block font-heading text-heading-3xl font-bold leading-none">1</b>
             <span className="mt-2 block">is often all a purchase needs. Agora looks for it, and says so when there isn&apos;t one.</span>
+          </p>
+        </div>
+        <div className="mt-14 grid gap-6 border-t-2 border-brand-deep/25 pt-10 md:grid-cols-2 md:gap-14">
+          <p className="max-w-[22em] text-balance font-heading text-heading-lg font-bold leading-snug sm:text-heading-xl">A new bid takes about 87 hours of staff time.</p>
+          <p className="max-w-[36em] text-body-sm leading-relaxed">
+            That is the average across 39 bids and requests for proposals that public agencies volunteered to track, from the first draft to the award. The{" "}
+            <a href={STUDY} className="font-bold underline underline-offset-4 hover:no-underline">
+              2024 study
+            </a>{" "}
+            was sponsored by an association for cooperative purchasing. Sometimes a new bid is still the right call. It helps to know first whether a contract is already there.
           </p>
         </div>
       </div>
@@ -159,7 +171,7 @@ function Points({ items }: { items: [string, string][] }) {
   );
 }
 
-function Works({ db, onSearch }: { db: Db; onSearch: (request: string) => void }) {
+function Works({ db, onSearch }: { db: Db | null; onSearch: (request: string) => void }) {
   return (
     <section className={`${BAND} bg-white text-ink`}>
       <div className="mx-auto grid max-w-6xl items-center gap-12 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.05fr)] lg:gap-20">
@@ -178,7 +190,8 @@ function Works({ db, onSearch }: { db: Db; onSearch: (request: string) => void }
             See the four possible answers <Arrow className="h-4 w-4" />
           </Link>
         </div>
-        <HeroPreview db={db} onRun={() => onSearch(EXAMPLE_REQUEST)} />
+        {/* The example is worked out from the listings, which load after the page. Its place is held so nothing jumps. */}
+        <div className="min-h-[29rem]">{db && <HeroPreview db={db} onRun={() => onSearch(EXAMPLE_REQUEST)} />}</div>
       </div>
     </section>
   );
@@ -275,34 +288,16 @@ function Next({ onTop }: { onTop: () => void }) {
     }
     setTimeout(() => setCopied(null), 2500);
   };
-  const ways: { title: string; text: string; href: string; link: string }[] = [
-    { title: "In a department", text: "Paste the email thread or attach the files. Agora writes the message and the document that ask for a decision.", href: "/brief", link: "Turn notes into a request" },
-    { title: "In purchasing", text: "Set the agency's limits once, and every answer follows them. Or upload past spending and see what a contract would have covered.", href: "/spend-check", link: "Check past spending" },
-    { title: "Selling to governments", text: "See the contracts and prices Agora holds for a company, and correct what's out of date.", href: "/storefronts", link: "Find a storefront" },
-  ];
   return (
     <section className={`${BAND} -mb-[6.5rem] bg-brand-sky text-brand-deep`}>
       <div className="mx-auto max-w-6xl">
-        <div className="grid items-end gap-6 md:grid-cols-2 md:gap-14">
-          <h2 className={H2}>Start with the next thing on the list.</h2>
+        <div className="grid items-center gap-12 md:grid-cols-2 md:gap-14">
           <div>
-            <p className={LEAD}>Searching is free and needs no account.</p>
-            <Button className="mt-4 min-h-[48px]" onClick={onTop}>
+            <h2 className={H2}>Start with the next thing on the list.</h2>
+            <p className={`${LEAD} mt-5`}>Type one thing the agency has to buy this month. Searching is free and needs no account.</p>
+            <Button className="mt-6 min-h-[52px] px-7" onClick={onTop}>
               Find how to buy it
             </Button>
-          </div>
-        </div>
-        <div className="mt-12 grid items-start gap-10 md:grid-cols-2 md:gap-14">
-          <div className="space-y-7">
-            {ways.map((w) => (
-              <div key={w.title}>
-                <h3 className="font-heading text-heading-md font-bold">{w.title}</h3>
-                <p className="mt-1.5 max-w-[32em] text-body-sm leading-relaxed">{w.text}</p>
-                <Link href={w.href} className="inline-flex min-h-[44px] items-center gap-1.5 text-ui-xs font-bold underline underline-offset-4 hover:no-underline">
-                  {w.link} <Arrow className="h-4 w-4" />
-                </Link>
-              </div>
-            ))}
           </div>
           <div className="bg-onbrand p-6 sm:p-9">
             <h3 className="font-heading text-heading-md font-bold">Know someone who buys for a city?</h3>

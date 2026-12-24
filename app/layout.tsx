@@ -4,11 +4,19 @@ import { Header } from "@/components/Header";
 import { Ledger } from "@/components/Ledger";
 import { SiteFooter } from "@/components/SiteFooter";
 import { StoreProvider } from "@/components/store";
+import { SITE } from "@/lib/site";
 import "./globals.css";
 
+const TITLE = "Agora: the easiest compliant way to buy it";
+const ABOUT = "Say what your city, county or district needs to buy. Agora says who can buy it, under which contract, and what happens next. Searching is free.";
+
+// The title, words and picture (app/opengraph-image.tsx) a shared link shows, for every page that doesn't set its own.
 export const metadata: Metadata = {
-  title: "Agora: find what your agency needs",
-  description: "Agora: one marketplace where any city, county, or district can search state and cooperative contracts, see which it may use, and buy.",
+  metadataBase: new URL(SITE),
+  title: TITLE,
+  description: ABOUT,
+  openGraph: { type: "website", siteName: "Agora", title: TITLE, description: ABOUT },
+  twitter: { card: "summary_large_image" },
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {

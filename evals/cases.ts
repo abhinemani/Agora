@@ -30,6 +30,7 @@ import { conflictsWith, diveSearch, type DiveItem, type DiveState } from "../lib
 import { catalogAwardedPrices, catalogCoopHits, catalogIndex } from "../lib/catalog";
 import { rulesFor, rulesProblem, stateCheck } from "../lib/buying-rules";
 import { checkLines, contractCheck, contractFee, feeIn, saysCompeted, saysShared } from "../lib/contract-check";
+import { brandsOn } from "../lib/brands";
 import { contractDetail } from "../lib/contracts";
 import { heldPages } from "../lib/docs";
 import type { Packet } from "../lib/packet";
@@ -2112,6 +2113,44 @@ export const CASES: Case[] = [
       return bad;
     },
     expect: [is<string[]>("every product to be the kind of thing asked for", (v) => v.length === 0)],
+  },
+  {
+    id: "brand-awards.guard.found",
+    task: "dive_read",
+    title: "A brand finds the contracts awarded it, for the right kind of thing, and never for an ordinary word",
+    canned: {},
+    run: async () => {
+      const db = getDb();
+      const hits = (q: string) => catalogCoopHits(db, q, null, { perSide: 50 }).hits.filter((h) => h.brand);
+      return {
+        dell: hits("Dell laptops").map((h) => h.brand!),
+        chairs: hits("Dell chairs").length,
+        plain: ["laptops", "label printers", "grass seed", "office chairs", "shade structures", "apple juice", "road salt"].filter((q) => hits(q).length),
+        state: catalogCoopHits(db, "Dell laptops", null).state_total,
+      };
+    },
+    expect: [
+      is<{ dell: { catalog: string; for: string }[] }>("Dell's price list, for computers", (v) => v.dell.length > 2 && v.dell.every((b) => /dell/i.test(b.catalog) && /computer|all other/i.test(b.for))),
+      is<{ dell: { catalog: string }[] }>("a laptop price list over a desktop one", (v) => v.dell.some((b) => /laptops/i.test(b.catalog)) && !v.dell.some((b) => /desktops/i.test(b.catalog))),
+      is<{ chairs: number; plain: string[] }>("nothing for chairs or everyday words", (v) => v.chairs === 0 && v.plain.length === 0),
+      is<{ state: number }>("state contracts to keep their place", (v) => v.state > 0),
+    ],
+  },
+  {
+    id: "brand-awards.guard.never-a-price",
+    task: "dive_read",
+    title: "A discount awarded with no list price on file stays a discount: no item, no price, and the page says so",
+    canned: {},
+    run: async () => {
+      const db = getDb();
+      const with_ = catalogIndex().contracts.filter((c) => brandsOn(c.id));
+      const wrong = with_.flatMap((c) => {
+        const d = contractDetail(db, c.id, "")!;
+        return d.pricing.priced || d.pricing.list || d.items.length || !d.discounts?.total || !/discount off list/.test(d.pricing.headline) || !/no list prices/.test(d.pricing.detail) ? [d.supplier] : [];
+      });
+      return { contracts: with_.length, wrong };
+    },
+    expect: [is<{ contracts: number; wrong: string[] }>("no price on any of them", (v) => v.contracts > 200 && v.wrong.length === 0)],
   },
 ];
 

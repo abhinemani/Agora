@@ -1,6 +1,7 @@
 // The "ask, don't browse" layer: parse a plain-language request, match it to
 // listings from every source, rank them, and apply the agency's buying rules.
 
+import type { BrandHit } from "./brands";
 import type { LocalSupplierHit } from "./service-listing";
 import * as z from "zod/v4";
 import { kept, structured } from "./llm";
@@ -44,7 +45,7 @@ function singular(w: string) {
 /** Words whose suffix is part of the meaning: "customer" is not "custom". */
 const NO_STEM = new Set(["customer", "customers", "center", "centers", "water", "paper", "computer", "computers", "printer", "printers", "monitor", "monitors"]);
 
-function stem(w: string) {
+export function stem(w: string) {
   if (w.length <= 4 || NO_STEM.has(w)) return w;
   let s = w.replace(/(ments|ment|ings|ing|ions|ion|ers|er|ed)$/, "");
   // A stem keeps at least four letters: cut shorter, "toner" is "ton" (a one-ton truck) and "tower" is "tow".
@@ -403,6 +404,8 @@ export interface CoopHit {
   preferred?: "approved" | "agency" | "not_approved";
   /** The contract's documents mention what was asked for: where, with a few words around it (lib/doc-store.ts). */
   found_in?: { label: string; page: number; snippet: string };
+  /** The contract was awarded a brand the request names, at a discount off that brand's price list (lib/brands.ts). */
+  brand?: BrandHit;
 }
 
 export interface CoopSection {

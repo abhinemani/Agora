@@ -21,6 +21,7 @@ import type { Specs } from "./specs";
 import { isMember, normalizeDomain } from "./coops";
 import type { DocumentHit } from "./doc-store";
 import { orcppMember } from "./orcpp";
+import { brandHits, type BrandHit } from "./brands";
 import { isTrxState, stateContractAccess, TRX_MARGIN } from "./trx";
 import type { Buyer, Db, Supplier as AgoraSupplier } from "./types";
 import { stateName } from "./vehicles";
@@ -348,6 +349,22 @@ export function agreesWith(subject: Subject, c: CatalogContract, item: string, h
   return Boolean(hit && phrase.length > 1 && ` ${tokens(hit.snippet).join(" ")} `.includes(` ${phrase.join(" ")} `));
 }
 
+/** How well a contract awarded the brand a request names fits it: above a partial title match, below a full one. */
+export const BRAND_FIT = 75;
+/** Contracts awarded a brand the request names, when they're about the rest of the request ("Dell laptops" isn't Dell on a
+ * furniture award). A request that is only a brand's name takes every contract awarded it. */
+export function brandContracts(item: string, category?: string | null): Map<string, BrandHit> {
+  const { hits, rest } = brandHits(item);
+  if (!hits.size || !requestTokens(rest).length) return hits;
+  const subject = subjectOf(rest, category);
+  // Nothing says what "firewall" is: the brand is the evidence.
+  if (!subject.categories.size && !subject.nigp.size) return hits;
+  return new Map([...hits].filter(([id]) => {
+    const c = load().contractById.get(id);
+    return c && agreesWith(subject, c, rest);
+  }));
+}
+
 // ------------------------------------------------------------------ access: may this agency use it?
 
 /** Is the agency on this contract's co-op, and is the contract open to it? */
@@ -417,7 +434,8 @@ export function catalogCoopHits(db: Db, item: string, buyer: Buyer | null, opts:
     return a;
   };
   const minFit = opts.minFit ?? 60;
-  const scored: { c: CatalogContract; fit: number; access: ReturnType<typeof catalogAccess> }[] = [];
+  // `fit` counts a brand the contract was awarded; `own` doesn't, so a brand never costs a state contract its place.
+  const scored: { c: CatalogContract; fit: number; own: number; access: ReturnType<typeof catalogAccess> }[] = [];
   // Contracts whose documents contain every word of the request (lib/doc-store.ts) are candidates too. A document
   // match alone fits in the 60s, by its rank among the matches, so a contract whose title says it still leads.
   const docHits = opts.docHits ?? new Map<string, DocumentHit>();
@@ -427,6 +445,8 @@ export function catalogCoopHits(db: Db, item: string, buyer: Buyer | null, opts:
     const i = idx.contractIndex.get(id);
     if (i != null) pool_.add(i);
   }
+  const brands = brandContracts(item, opts.category);
+  for (const id of brands.keys()) pool_.add(idx.contractIndex.get(id)!);
   const subject = docHits.size ? subjectOf(item, opts.category) : null;
   for (const i of pool_) {
     const c = idx.contracts[i];
@@ -434,14 +454,15 @@ export function catalogCoopHits(db: Db, item: string, buyer: Buyer | null, opts:
     const titleFit = fitScoreSets(itemTokens, idx.cTitle[i], idx.cScope[i], idx.cWeights);
     // A document match counts only on a contract about the same kind of thing (agreesWith).
     const docRank = subject && docOrder.has(c.id) && agreesWith(subject, c, item, docHits.get(c.id)) ? docOrder.get(c.id) : undefined;
-    const fit = docRank == null ? titleFit : Math.max(titleFit, Math.max(minFit, 72 - Math.floor(docRank / 4)));
+    const own = docRank == null ? titleFit : Math.max(titleFit, Math.max(minFit, 72 - Math.floor(docRank / 4)));
+    const fit = brands.has(c.id) ? Math.max(own, BRAND_FIT) : own;
     if (fit < minFit) continue;
     // A request with a clear category ("24 inch monitors" is IT hardware) drops partial matches from other categories.
     if (opts.category && c.category && c.category !== opts.category && fit < 85) continue;
     const a = access(c);
     // Another state's contracts are noise for this buyer, as are a state's own-agency contracts for its locals.
     if (c.state_contract && buyer && !a.eligible) continue;
-    scored.push({ c, fit, access: a });
+    scored.push({ c, fit, own, access: a });
   }
   // One card per supplier per co-op: TIPS lists some suppliers on a dozen overlapping awards.
   const best = new Map<string, (typeof scored)[number]>();
@@ -452,7 +473,7 @@ export function catalogCoopHits(db: Db, item: string, buyer: Buyer | null, opts:
   const matchingPriced = (c: CatalogContract) =>
     (idx.offeringsByContract.get(c.id) ?? []).filter((o) => o.price != null && tokens(idx.productById.get(o.product)?.name ?? "").some((w) => asked.has(w))).length;
   const rank = (x: (typeof scored)[number]) =>
-    x.fit * 10 + (x.c.url ? 3 : 0) + (x.c.end ? 1 : 0) + (x.access.eligible ? 5 : 0) + (opts.category && x.c.category === opts.category ? 8 : 0) + (pricedOn(x.c) ? 4 : 0) +
+    x.fit * 10 + Math.min(9, (brands.get(x.c.id)?.percent ?? 0) / 5) + (x.c.url ? 3 : 0) + (x.c.end ? 1 : 0) + (x.access.eligible ? 5 : 0) + (opts.category && x.c.category === opts.category ? 8 : 0) + (pricedOn(x.c) ? 4 : 0) +
     // New York law puts an approved preferred source ahead of a contract; a listed-but-not-approved one goes last.
     (x.c.state_contract?.preferred === "approved" ? 60 : x.c.state_contract?.preferred === "not_approved" ? -60 : 0);
   for (const x of scored) {
@@ -465,7 +486,7 @@ export function catalogCoopHits(db: Db, item: string, buyer: Buyer | null, opts:
   // TRX state contracts get their own lane, ahead of every co-op, for the buyers they're open to (with no
   // agency set, the ones open to local governments). The preference settles close calls: a state contract
   // leads when it fits within TRX_MARGIN of the best co-op contract, and a much closer co-op fit still wins.
-  const bestCoop = Math.max(0, ...all.filter((x) => !x.c.state_contract && x.c.coop_id !== "gsa_mas" && x.access.eligible).map((x) => x.fit));
+  const bestCoop = Math.max(0, ...all.filter((x) => !x.c.state_contract && x.c.coop_id !== "gsa_mas" && x.access.eligible).map((x) => x.own));
   const state = all.filter((x) => isTrxContract(x.c) && (buyer ? x.access.eligible : x.c.state_contract!.locals) && x.fit >= bestCoop - TRX_MARGIN);
   const coops = all.filter((x) => x.c.coop_id !== "gsa_mas" && x.c.coop_id && !x.c.state_contract);
   const member = coops.filter((x) => x.access.member);
@@ -491,6 +512,7 @@ export function catalogCoopHits(db: Db, item: string, buyer: Buyer | null, opts:
     end: x.c.end,
     directory_url: x.c.directory,
     ...(x.c.state_contract ? { program: "state" as const, trx: isTrxContract(x.c), solicitation: x.c.state_contract.solicitation, state: x.c.state_contract.state, ...(x.c.state_contract.preferred ? { preferred: x.c.state_contract.preferred } : {}) } : {}),
+    ...(brands.has(x.c.id) ? { brand: brands.get(x.c.id)! } : {}),
     ...(docHits.has(x.c.id) ? { found_in: { label: docHits.get(x.c.id)!.label, page: docHits.get(x.c.id)!.page, snippet: docHits.get(x.c.id)!.snippet } } : {}),
   });
   const statePer = opts.state ?? 6;

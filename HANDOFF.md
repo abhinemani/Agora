@@ -4,7 +4,7 @@ Where Agora stands as of November 14, 2026, what's waiting, and what was decided
 
 ## What's live
 
-Everything below is merged to `main` and deployed on Railway. Each batch passed typecheck, build and the rehearsal (17 steps since the front door, 23 since the easy button, 24 since purchasing's inbox, 25 since quotes, 26 since the spend check, 27 since computed prices).
+Everything below is merged to `main` and deployed on Railway. Each batch passed typecheck, build and the rehearsal (17 steps since the front door, 23 since the easy button, 24 since purchasing's inbox, 25 since quotes, 26 since the spend check, 27 since computed prices, 28 since the brief).
 
 **The easy button, batch 1** (December 23, 2026). From the interviews: an agency's buying rules, the grant-money question, one verdict on every request, a packet to print or share, the five-line contract check with its fee, and off-target matches fixed in ranking (README, **Buying rules, the verdict and the purchase packet**). The verdict made loose matches matter: "desk lamps" had matched a desk, and "fire extinguishers" dispatch software. A listing now has to carry the word for the thing itself, and a contract found only through its documents has to be about the same kind of purchase. Batch 2 is under way (above).
 
@@ -13,6 +13,8 @@ Everything below is merged to `main` and deployed on Railway. Each batch passed 
 **Offering ids** (December 24, 2026). Two New York traffic paints, in a drum and in a tote, shared an id, so choosing one could put the other in the cart. Each now has its own, 285 exact repeats of New York price lines are gone, and `import:catalog-coops` stops if an id repeats.
 
 **Computed prices** (December 24, 2026). 370 products that showed only a list price now show what the contract charges: the list less the discount NJSTART states for that brand. They cover bike racks, planters, backstops, police rainwear, lubricants and lock boxes on five New Jersey contracts. Discounts are on file for 22 contracts (`npm run fetch:njstart-discounts`) and fit 9,372 of the 13,036 list prices the server has read, so most of the gain waits on reading the long price sheets again (item 2 below). README, Computed prices.
+
+**A brief from notes** (December 24, 2026). `/brief` takes anything a person pastes or attaches and gives back an email and a Word document, for leadership, the council, finance or purchasing. Its two prompts have guard cases but have never been run against the live model: run the `evals` workflow once the key is set, and read a few real briefs. Scanned PDFs and photos aren't read there yet, and the email can't carry the attachment by itself.
 
 **The rest of batch 2, the spend check and the renewal radar** (December 24, 2026). The packet drafts a participation agreement and purchasing records the signed one, which opens the co-op's contracts; a request headed for a solicitation lists other governments' contracts for the same thing; past spending can be checked against usable contracts; and `/procurement` lists contracts ending within a year with what already covers them (README, the sections of those names). Nothing in the verdict says "Coming" any more. Matching is by title words, tuned to leave out loose matches, so it misses contracts under another name ("custodial" for "janitorial"). Only five states' contracts are on file, so other governments' contracts are thin elsewhere.
 

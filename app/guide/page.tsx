@@ -199,7 +199,8 @@ export default function GuidePage() {
           its own page: who can use it, how to buy under it, and what its documents say. <Link href="/storefronts" className={link}>Storefronts</Link> lists every supplier. Under Shopper,{" "}
           <Link href="/spend-check" className={link}>Check past spending</Link> finds purchases a contract could have covered,{" "}
           <Link href="/quote-check" className={link}>Check a quote</Link> compares a vendor&apos;s quote line by line with the prices on file, and{" "}
-          <Link href="/ask" className={link}>Ask a contract</Link> answers a question from a contract&apos;s own documents.
+          <Link href="/ask" className={link}>Ask a contract</Link> answers a question from a contract&apos;s own documents. With a long email or a few files in hand,{" "}
+          <Link href="/brief" className={link}>a brief</Link> turns them into an email and a document to send.
         </p>
       </Section>
 

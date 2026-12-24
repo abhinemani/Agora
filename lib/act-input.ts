@@ -3,6 +3,7 @@
 // doesn't know are dropped. Server-only.
 
 import * as z from "zod/v4";
+import { AUDIENCES, SAID_KINDS } from "./brief";
 import { CATEGORIES } from "./types";
 
 const id = z.string().min(1).max(300);
@@ -107,6 +108,15 @@ const ACT_INPUT = {
   shopperBrief: request,
   askShopper: { ...request, question: words, history: maybe(z.array(z.unknown()).max(100)) },
   draftPaperwork: { ...request, kind: line },
+  writeUp: {
+    ...request,
+    audience: z.enum(AUDIENCES),
+    said: maybe(z.array(z.object({ kind: z.enum(SAID_KINDS), point: line, quote: line })).max(8)),
+    also: maybe(z.array(line).max(5)),
+    notes: maybe(z.array(text).max(10)),
+    quantity: maybe(z.number().int().min(1).max(10_000_000)),
+    funding: maybe(z.enum(["yes", "no"])),
+  },
   contractsToAsk: none,
   rateAnswer: { id, vote: z.enum(["up", "down"]).nullable(), note: maybe(text) },
   askContract: { contractId: id, question: words },

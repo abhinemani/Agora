@@ -213,6 +213,10 @@ The whole set also runs on GitHub, for when no working key is to hand (the Claud
 
 **Procurement → Setup** (`/procurement/setup`) is where a purchasing admin configures an agency once, so staff never have to. It shows a three-step checklist (state, the agency's own contracts, co-op memberships), the membership strip, the contract register and the plan.
 
+**A brief from notes** (`/brief`, `lib/brief.ts`). Paste an email thread, type what is known, or attach up to six files (PDF, Word, Excel, CSV or text). Agora finds the purchase in it, asks at most one question (how many, or whether grant money pays, and only when the answer changes the outcome), then writes an email of about 150 words and a one- or two-page Word document. Both are written for a chosen reader: leadership, the council, finance or purchasing. Both can be edited on the page.
+
+The AI writes the prose and never the facts. Each point taken from the notes must quote them word for word. The cost table, the options, the open points and the sources are laid out by rules from the purchase packet. A figure, contract number, date or name in the AI's writing that isn't on file is a reason to throw that writing away and show the rule-based version, and a figure only the notes give must be said to be theirs. The pasted text and files are read in memory and not kept; the request made from them is, and so is the finished wording, in the log behind `/quality`. The Word file is made in the browser. Agora sends nothing: the email opens in the person's own mail app, or can be copied.
+
 **Check past spending** (`/spend-check`, `lib/spend-check.ts`). Upload a year of purchase orders or a P-card export (CSV or XLSX, up to 10,000 rows) and each purchase lands in one group: bought on a named contract, bought from a supplier whose contract the agency can use, covered by another supplier's contract, covered by a co-op the agency isn't on, or covered by nothing on file. Totals are what was spent, never presented as savings. A price difference is shown only where a part number matches a contract price the agency can buy at, and one more than three times off is dropped as a different unit. It is all rules, needs an agency but no account, and keeps nothing: the file is read in memory, and only the columns it uses are read.
 
 **Contracts ending within a year** (`/procurement`, `lib/renewals.ts`). The agency's own contracts, its register's included, that end within a year or ended in the last 90 days, each with up to three contracts for the same kind of thing that outlast it, and a button to start a solicitation.
@@ -525,6 +529,7 @@ The prototype supports section 8 of the spec end to end. Switch roles with the B
 25. **Easy button, quotes:** the desk fans again. **Ask for quotes**, name three suppliers and make their links. Open two in a private window and answer; write the third down. Choose the lowest: **Staff can buy this**, and the packet lists all three.
 26. **Past spending:** open **Check past spending** (`/spend-check`) and try the sample purchases. Then open Procurement: **Contracts ending within a year** lists the custodial contract with what already covers it.
 27. **A computed price:** as Harmon Lake Township, search for ten commercial bike racks. The verdict is **Staff can buy this**, on a price Agora worked out from the maker's list and the discount the New Jersey contract states. It says so, and asks the supplier to confirm it first.
+28. **A brief:** from the home page, open **Turn them into an email and a document to send** and paste a few lines about folding tables without a number. Agora asks how many. Answer 40, edit the email, download the Word document, then switch the reader to Finance.
 
 **The three-minute demo** is steps 18, 20 and 22: one request staff can buy, one that needs quotes, one that goes to purchasing. Set the agency to City of Riverbend first.
 
@@ -546,6 +551,7 @@ Two more to show by hand, which the rehearsal doesn't walk:
 | `lib/packet.ts`, `components/PacketView.tsx`, `app/request/[id]/packet/`, `app/packet/` | The purchase packet, its printed form and its 30-day read-only link |
 | `lib/quotes.ts`, `components/Quotes.tsx`, `app/request/[id]/quotes/`, `app/quote/` | Quotes for a request: who was asked, their private links and answers, and the choice |
 | `lib/similar.ts`, `components/Agreement.tsx` | Contracts other governments hold for the same thing, and recording a signed co-op agreement |
+| `lib/brief.ts`, `lib/brief-ai.ts`, `lib/brief-docx.ts`, `app/brief/`, `app/api/brief/` | An email and a Word document written from pasted notes and files |
 | `lib/spend-check.ts`, `app/spend-check/`, `lib/renewals.ts`, `components/RenewalRadar.tsx` | Past spending checked against usable contracts, and the agency's contracts that are ending |
 | `lib/auth.ts`, `lib/session.ts`, `lib/persist.ts`, `lib/pg.ts`, `components/Account.tsx` | Accounts and sessions, what each request knows about who is asking, saving the store to Postgres, and the sign-in dialog and account gate |
 | `lib/admin.ts`, `lib/admin-log.ts`, `app/admin/`, `app/api/admin/` | Who is an admin, the log of admin actions, and the Site admin pages |

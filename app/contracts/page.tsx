@@ -4,7 +4,7 @@ import Link from "next/link";
 import { useRouter, useSearchParams } from "next/navigation";
 import { Suspense, useEffect, useState } from "react";
 import { BuyerPicker } from "@/components/BuyerPicker";
-import { AccessTag, contractHref, shortDate } from "@/components/ContractBits";
+import { awardPeriod, BrandLine, offList, AccessTag, contractHref, shortDate } from "@/components/ContractBits";
 import { letBy, Nest, NodeTag, splitTitle, Twig } from "@/components/contracts/Nest";
 import { useStore } from "@/components/store";
 import { Badge, Checkbox, ErrorNote, Loading, PageTitle } from "@/components/ui";
@@ -362,6 +362,11 @@ function Group({ g }: { g: AwardGroup }) {
               <span className="font-semibold text-ink group-hover:underline">{r.supplier || "Unnamed supplier"}</span>
               <span className="font-mono text-ui-2xs text-base-darker">{r.number}</span>
               {r.title !== g.title && <span className="min-w-0 truncate text-ui-2xs text-base-darker">{splitTitle(r.title).head}</span>}
+              {r.brand && (
+                <span className="text-ui-2xs text-base-darker" title={`Awarded for ${r.brand.for}, ${awardPeriod(r.brand)}. A discount, not a price.`}>
+                  {r.brand.catalog}: {offList(r.brand.percent).toLowerCase()}
+                </span>
+              )}
               <span className="ml-auto flex items-center gap-2">
                 <span className="hidden text-ui-3xs text-base-dark md:inline">{onFileLine(r)}</span>
                 <AccessTag access={r.access} />
@@ -411,6 +416,7 @@ function Row({ r, inAward }: { r: ContractRow; inAward?: boolean }) {
           <div className="mt-0.5 text-ui-2xs text-base-darker">
             {inAward ? (r.end ? `Through ${shortDate(r.end)}` : "End date not published") : `${r.supplier}${r.end ? ` · through ${shortDate(r.end)}` : " · end date not published"}`}
           </div>
+          {r.brand && <BrandLine brand={r.brand} className="text-ui-2xs text-base-darker" />}
           {r.found_in && (
             <div className="mt-1 text-ui-2xs text-base-darker">
               In {r.found_in.label}

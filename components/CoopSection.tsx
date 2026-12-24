@@ -5,7 +5,7 @@ import { useState } from "react";
 import type { CoopHit, CoopSection as Section } from "@/lib/assistant";
 import { goHref } from "@/lib/coops";
 import { stateLabel, TRX_PROGRAM, TRX_PROGRAM_BY_NAME } from "@/lib/trx";
-import { contractHref } from "./ContractBits";
+import { BrandLine, contractHref } from "./ContractBits";
 import { CoopLink } from "./CoopLink";
 import { CoopMemberships } from "./CoopMemberships";
 import { StateRuleNote } from "./StateRuleNote";
@@ -295,6 +295,7 @@ function Hit({ h, requestId, refN }: { h: CoopHit; requestId: string; refN?: num
             {h.products > 0 && ` · ${h.products} matching product${h.products === 1 ? "" : "s"} in Agora`}
             {h.end && ` · through ${new Date(`${h.end}T12:00:00Z`).toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric" })}`}
           </div>
+          {h.brand && <BrandLine brand={h.brand} className="text-ui-4xs text-slate" />}
           {h.found_in && (
             <div className="mt-1 text-ui-4xs text-slate">
               Found in {h.found_in.label}

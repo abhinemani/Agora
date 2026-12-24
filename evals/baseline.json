@@ -121,6 +121,8 @@
     "front-door.guard.size-variants": "pass",
     "off-target.guard.documents": "pass",
     "off-target.guard.everyday": "pass",
+    "brand-awards.guard.found": "pass",
+    "brand-awards.guard.never-a-price": "pass",
     "paperwork.guard.dropped-number": "pass",
     "paperwork.guard.filled-blank": "pass",
     "paperwork.guard.new-figure": "pass",

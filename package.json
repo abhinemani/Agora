@@ -30,6 +30,7 @@
     "fetch:njstart-discounts": "tsx scripts/fetch-njstart-discounts.ts",
     "fetch:oregon": "NODE_USE_ENV_PROXY=1 tsx scripts/fetch-oregon.ts",
     "import:price-files": "tsx scripts/import-price-files.ts",
+    "import:brand-awards": "tsx scripts/import-brand-awards.ts",
     "import:state-rules": "tsx scripts/import-state-rules.ts"
   },
   "dependencies": {

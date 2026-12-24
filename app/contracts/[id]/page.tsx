@@ -5,7 +5,7 @@ import Link from "next/link";
 import { useParams } from "next/navigation";
 import { useEffect, useState } from "react";
 import { BuyerPicker } from "@/components/BuyerPicker";
-import { AccessTag, shortDate } from "@/components/ContractBits";
+import { AccessTag, awardPeriod, offList, shortDate } from "@/components/ContractBits";
 import { Mark } from "@/components/blueprint";
 import { ContractMap } from "@/components/contracts/ContractMap";
 import { splitTitle } from "@/components/contracts/Nest";
@@ -147,6 +147,7 @@ export default function ContractPage() {
 
           <Covers c={c} />
           <Items c={c} />
+          <Discounts c={c} />
           <Documents c={c} asking={asking} />
         </div>
 
@@ -347,6 +348,74 @@ function Items({ c }: { c: ContractDetail }) {
             </p>
           )}
         </div>
+      )}
+    </section>
+  );
+}
+
+/** The price lists a co-op awarded this contract, and the discount off each. No list price is on file, so none is a price. */
+function Discounts({ c }: { c: ContractDetail }) {
+  const [find, setFind] = useState("");
+  const [found, setFound] = useState<ContractDetail["discounts"]>(null);
+  useEffect(() => {
+    const q = find.trim();
+    if (!q) {
+      setFound(null);
+      return;
+    }
+    let live = true;
+    const t = setTimeout(() => {
+      fetch(`/api/catalog/contracts?id=${encodeURIComponent(c.id)}&items=${encodeURIComponent(q)}`)
+        .then((r) => r.json())
+        .then((j) => live && j.contract && setFound(j.contract.discounts))
+        .catch(() => {});
+    }, 200);
+    return () => {
+      live = false;
+      clearTimeout(t);
+    };
+  }, [find, c.id]);
+  if (!c.discounts) return null;
+  const d = found ?? c.discounts;
+  const rows = found ? d.awards : d.awards.slice(0, 10);
+  return (
+    <section aria-labelledby="discounts">
+      <h2 id="discounts" className="font-heading text-heading-md font-bold text-ink">
+        Discounts by price list
+      </h2>
+      <p className="mt-1 max-w-[75ch] text-body-sm text-base-darker">
+        What {c.program} awarded for {awardPeriod(c.discounts)}, from its{" "}
+        <a href={c.discounts.url} target="_blank" rel="noreferrer" className="text-primary underline">
+          award report
+        </a>
+        , read {shortDate(c.discounts.read)}. A discount can change when a contract renews, so confirm it with the supplier. Where a list&apos;s name gives a range, the discount shown is the one awarded.
+      </p>
+      {c.discounts.total > 10 && (
+        <>
+          <label htmlFor="find-list" className="sr-only">
+            Search this contract&apos;s price lists
+          </label>
+          <input id="find-list" type="search" value={find} onChange={(e) => setFind(e.target.value)} placeholder={`Search ${c.discounts.total.toLocaleString()} discounts by brand or kind`} className="mt-4 w-full max-w-md text-sm" />
+        </>
+      )}
+      <ul className="mt-3 divide-y divide-base-lighter border-y border-base-lighter bg-white">
+        {rows.map((a, i) => (
+          <li key={`${a.catalog}-${a.for}-${a.percent}-${i}`} className="grid gap-x-4 gap-y-0.5 px-3 py-2.5 sm:grid-cols-[minmax(0,1fr)_auto]">
+            <div className="min-w-0">
+              <div className="text-body-sm text-ink">{a.catalog}</div>
+              <div className="text-ui-3xs text-base-dark">
+                {a.for} · page {a.page}
+              </div>
+            </div>
+            <div className="text-body-sm tabular-nums text-base-darker sm:text-right">{offList(a.percent)}</div>
+          </li>
+        ))}
+      </ul>
+      {!rows.length && <p className="mt-2 text-ui-xs text-base-darker">No price list on this contract matches that.</p>}
+      {d.matched > rows.length && (
+        <p className="mt-2 text-ui-2xs text-base-dark">
+          Showing {rows.length} of {d.matched.toLocaleString()}. Search to narrow them.
+        </p>
       )}
     </section>
   );

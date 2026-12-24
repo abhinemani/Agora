@@ -8,9 +8,10 @@
 // is priced come from the catalog record, the listings and the price rows; what
 // the documents say comes from lib/docs.ts, quoted.
 
+import { brandsOn, type BrandAward, type BrandHit } from "./brands";
 import { COMPUTED_NOTE, isComputed } from "./discounts";
 import { fitScoreSets, requestTokens, SAME_AS, titleNames, tokens } from "./assistant";
-import { agreesWith, catalogAccess, catalogIndex, subjectOf, isTrxContract, type CatalogContract, type CatalogOffering } from "./catalog";
+import { agreesWith, BRAND_FIT, brandContracts, catalogAccess, catalogIndex, subjectOf, isTrxContract, type CatalogContract, type CatalogOffering } from "./catalog";
 import type { DocumentHit } from "./doc-store";
 import { addendaOf, awardByKey, awardOf, groupDocuments, masterOf, type DocGroup } from "./contract-family";
 import { coopOf, goHref, isContractLevelUrl, onCoopContract } from "./coops";
@@ -61,6 +62,8 @@ export interface ContractRow {
   nigp_source: "published" | "reviewed" | null;
   /** Its documents mention the query: where, with a few words around it (lib/doc-store.ts). */
   found_in?: { label: string; page: number; snippet: string };
+  /** It was awarded a brand the query names, at a discount off that brand's price list (lib/brands.ts). */
+  brand?: BrandHit;
   /** The award it shares with other suppliers (lib/contract-family.ts). */
   award?: { key: string; label: string; size: number };
 }
@@ -184,6 +187,8 @@ function scan(db: Db, buyer: Buyer | null, q: string, docHits: Map<string, Docum
   const seeded = new Set(db.contracts.map((c) => c.catalog_id).filter(Boolean));
   const rows: Scan["rows"] = [];
 
+  const brands = query ? brandContracts(query) : new Map<string, BrandHit>();
+
   // Which catalog contracts to look at: all of them, or the ones sharing a word (or number) with the query.
   let wanted: Iterable<number>;
   if (!query) wanted = idx.contracts.keys();
@@ -192,7 +197,7 @@ function scan(db: Db, buyer: Buyer | null, q: string, docHits: Map<string, Docum
     for (const w of words) for (const x of [w, ...(SAME_AS[w] ?? [])]) for (const i of idx.cIndex.get(x) ?? []) set.add(i);
     if (numberLike.length >= 3) idx.contracts.forEach((c, i) => c.number.toLowerCase().replace(/\s+/g, "").includes(numberLike) && set.add(i));
     if (nigpQ) idx.contracts.forEach((c, i) => (hasNigp(c) || c.number.includes(nigpQ)) && set.add(i));
-    for (const id of docHits.keys()) {
+    for (const id of [...docHits.keys(), ...brands.keys()]) {
       const i = idx.contractIndex.get(id);
       if (i != null) set.add(i);
     }
@@ -210,6 +215,7 @@ function scan(db: Db, buyer: Buyer | null, q: string, docHits: Map<string, Docum
       // A contract found only through its documents sits below the title matches, and one about something else entirely
       // sits below those: the explorer still lists it, with where the words are.
       if (fit < 50 && docHits.has(c.id)) fit = subject && agreesWith(subject, c, query, docHits.get(c.id)) ? 50 : 30;
+      if (brands.has(c.id)) fit = Math.max(fit, BRAND_FIT);
       if (fit < 30 || (fit < 50 && !docHits.has(c.id))) continue;
     }
     const k = `${c.coop_id}|${c.states === "any" ? "*" : c.states.join(",")}|${(c.coop_sins ?? []).map((x) => x.code).join(",")}|${c.state_contract ? JSON.stringify([c.state_contract.locals, c.state_contract.participants, c.state_contract.use, c.state_contract.preferred, c.state_contract.owner]) : ""}`;
@@ -240,6 +246,7 @@ function scan(db: Db, buyer: Buyer | null, q: string, docHits: Map<string, Docum
       readable: docs.some(readableCatalogDocument),
       in_agora: false,
       fit,
+      ...(brands.has(c.id) ? { brand: brands.get(c.id)! } : {}),
       ...(docHits.has(c.id) ? { found_in: { label: docHits.get(c.id)!.label, page: docHits.get(c.id)!.page, snippet: docHits.get(c.id)!.snippet } } : {}),
       ...awardTag(c.id),
     });
@@ -337,6 +344,7 @@ export function exploreContracts(db: Db, opts: ExploreOptions = {}): ExploreResu
       Number(b.priced > 0) - Number(a.priced > 0) ||
       Number(b.readable) - Number(a.readable) ||
       (b.fit ?? 0) - (a.fit ?? 0) ||
+      (b.brand?.percent ?? 0) - (a.brand?.percent ?? 0) ||
       a.program.localeCompare(b.program) ||
       a.supplier.localeCompare(b.supplier),
   );
@@ -444,6 +452,8 @@ export interface ContractDetail {
   requires: string | null;
   state_rule: BuyerStateRule | null;
   pricing: { headline: string; detail: string; vintages: string[]; items: number; priced: number; list: number };
+  /** The price lists this contract was awarded and the discount off each, from the co-op's award report. Terms, not prices. */
+  discounts: { awards: BrandAward[]; matched: number; total: number; from: string; to: string; url: string; read: string } | null;
   items: ContractItem[];
   items_total: number;
   documents: { label: string; url: string; host: string; readable: boolean }[];
@@ -566,6 +576,7 @@ function catalogDetail(db: Db, c: CatalogContract, itemQuery: string): ContractD
   const notes = [...new Set(priced.map(offeringNote))];
 
   const n = (x: number, word: string) => `${x.toLocaleString("en-US")} ${word}${x === 1 ? "" : "s"}`;
+  const awarded = brandsOn(c.id);
   let headline: string;
   let detail: string;
   if (priced.length && c.state_contract?.preferred) {
@@ -589,6 +600,9 @@ function catalogDetail(db: Db, c: CatalogContract, itemQuery: string): ContractD
   } else if (offers.some((o) => o.status === "member_login")) {
     headline = "Prices behind the co-op's member login";
     detail = `The co-op lists ${n(offers.length, "product")} under this contract, and shows prices to signed-in members only.`;
+  } else if (awarded) {
+    headline = "Priced as a discount off list";
+    detail = `${program} awarded ${supplier || "this supplier"} a discount off ${awarded.awards.length === 1 ? "one price list" : `each of the price lists below`}. The report gives no list prices, so ask the supplier for the current list price and check that the quote takes the discount off it.`;
   } else if (c.state_contract) {
     headline = "No item prices on file";
     detail = `${program} doesn't list this contract's prices as line items. They're in its price sheet, among the documents below; the supplier quotes from it.`;
@@ -600,6 +614,7 @@ function catalogDetail(db: Db, c: CatalogContract, itemQuery: string): ContractD
   const q = itemQuery.trim().toLowerCase();
   const withNames = offers.map((o) => ({ o, p: idx.productById.get(o.product) })).filter((x) => x.p);
   const matching = q ? withNames.filter(({ p }) => `${p!.name} ${p!.maker ?? ""} ${p!.mpn ?? ""}`.toLowerCase().includes(q)) : withNames;
+  const lists = (awarded?.awards ?? []).filter((x) => !q || `${x.catalog} ${x.for}`.toLowerCase().includes(q));
   const items: ContractItem[] = [...matching]
     .sort((x, y) => Number(payable(y.o)) - Number(payable(x.o)) || x.p!.name.localeCompare(y.p!.name))
     .slice(0, 25)
@@ -652,6 +667,7 @@ function catalogDetail(db: Db, c: CatalogContract, itemQuery: string): ContractD
     requires: null,
     state_rule: kind === "coop" ? stateRuleFor(buyer, c.title) : null,
     pricing: { headline, detail, vintages, items: offers.length, priced: priced.length, list: listed.length },
+    discounts: awarded ? { awards: lists.slice(0, 25), matched: lists.length, total: awarded.awards.length, from: awarded.report.from, to: awarded.report.to, url: awarded.report.url, read: awarded.read } : null,
     items,
     items_total: matching.length,
     documents: docs.map((d) => ({ label: d.label, url: d.url, host: host(d.url), readable: readableCatalogDocument(d) })),
@@ -730,6 +746,7 @@ function agoraDetail(db: Db, c: Contract, itemQuery: string): ContractDetail {
       priced: listings.length,
       list: 0,
     },
+    discounts: null,
     items: matching.slice(0, 25).map((l) => ({ id: l.id, name: l.title, maker: null, sku: l.sku, price: l.unit_price, list: null, note: "Published contract price", unit: l.unit, href: `/product/${l.id}`, external: false })),
     items_total: matching.length,
     documents: (c.documents ?? []).map((d) => ({ label: d.label, url: d.url, host: host(d.url), readable: false })),

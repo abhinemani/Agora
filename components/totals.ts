@@ -4,6 +4,8 @@ import { useEffect, useState } from "react";
 import { useStore } from "./store";
 
 type Catalog = { contracts: number; suppliers: number; products: number; programs: number; categories: { name: string; products: number }[] };
+/** The counts the home page shows. The server sends its own first (lib/totals.ts). */
+export type Totals = Pick<Catalog, "contracts" | "suppliers" | "programs">;
 /** One request per agency: an agency's own contract register counts for that agency only. */
 let asked: { agency: string; totals: Promise<Catalog> } | null = null;
 

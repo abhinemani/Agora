@@ -4,13 +4,15 @@
 // the pages sent, appear once, and carry text; anything else is dropped. The text goes into the
 // document store marked as read from a scan (lib/doc-ingest.ts). Server-only.
 
-import { PDFDocument } from "pdf-lib";
+import { degrees, PDFDocument } from "pdf-lib";
 import * as z from "zod/v4";
 import type { Page } from "./docs";
 import { pieces, SCAN_MODEL, structured } from "./llm";
 
 /** Pages per request: enough to keep the request count down, few enough that a dense run of price tables fits the answer. */
 const RUN = 10;
+/** And while a person waits. */
+const SHORT_RUN = 4;
 const MAX_PAGES = 600;
 
 const SYSTEM =
@@ -35,6 +37,8 @@ export interface ScanReading {
   /** Pages in the file, and how many of them came back with text. */
   page_count: number;
   read: number;
+  /** Pages in the whole file, when only some of them were asked for. */
+  total?: number;
   /** Runs the model didn't answer (a failed call, an answer too long). */
   failed_runs: number;
 }
@@ -109,18 +113,39 @@ async function readRun(src: PDFDocument | Buffer, label: string, from: number, c
   out.read += kept.length;
 }
 
+/** The EXIF orientation of a JPG: 1 is upright, and also the answer when it doesn't say. */
+export function orientation(b: Buffer): number {
+  for (let at = 2; at + 10 < b.length && b[at] === 0xff; at += 2 + b.readUInt16BE(at + 2)) {
+    if (b[at + 1] === 0xda) break;
+    if (b[at + 1] !== 0xe1 || b.toString("latin1", at + 4, at + 8) !== "Exif") continue;
+    const tiff = b.subarray(at + 10, at + 2 + b.readUInt16BE(at + 2));
+    const little = tiff.toString("latin1", 0, 2) === "II";
+    const u16 = (i: number) => (i + 2 > tiff.length ? 0 : little ? tiff.readUInt16LE(i) : tiff.readUInt16BE(i));
+    const ifd = tiff.length < 8 ? 0 : little ? tiff.readUInt32LE(4) : tiff.readUInt32BE(4);
+    for (let i = 0; i < u16(ifd); i++) if (u16(ifd + 2 + i * 12) === 0x0112) return u16(ifd + 10 + i * 12) || 1;
+    return 1;
+  }
+  return 1;
+}
+
 /** An image of a page (a JPG or PNG attachment) as a one-page PDF, so the scan reader can read it like any scan. */
 export async function imageToPdf(buffer: Buffer, filename: string): Promise<Buffer> {
   const doc = await PDFDocument.create();
-  const img = /\.png$/i.test(filename) ? await doc.embedPng(new Uint8Array(buffer)) : await doc.embedJpg(new Uint8Array(buffer));
+  // By its first bytes, since a screenshot is often named for the wrong one.
+  const png = buffer.length > 8 ? buffer.readUInt32BE(0) === 0x89504e47 : /\.png$/i.test(filename);
+  const img = png ? await doc.embedPng(new Uint8Array(buffer)) : await doc.embedJpg(new Uint8Array(buffer));
   const page = doc.addPage([img.width, img.height]);
   page.drawImage(img, { x: 0, y: 0, width: img.width, height: img.height });
+  // A phone stores a photo the way its sensor lay and notes which way is up; a PDF viewer doesn't read that note.
+  const turn = png ? 0 : { 3: 180, 6: 90, 8: 270 }[orientation(buffer)];
+  if (turn) page.setRotation(degrees(turn));
   return Buffer.from(await doc.save());
 }
 
-/** Transcribe a scanned PDF. Throws when the file can't be opened as a PDF. */
-/** Transcribe a scanned PDF with the scan model, or another (the main model re-reads scanned price sheets). */
-export async function readScan(buffer: Buffer, label: string, model = SCAN_MODEL): Promise<ScanReading> {
+/** Transcribe a scanned PDF with the scan model, or another (the main model re-reads scanned price sheets). Throws when
+ * the file can't be opened as a PDF. With `some`, a person is waiting: `pages` says how many of the file's pages to read,
+ * and they are read in short runs at once. */
+export async function readScan(buffer: Buffer, label: string, model = SCAN_MODEL, some?: { pages: (total: number) => number }): Promise<ScanReading> {
   let src: PDFDocument | Buffer;
   let total: number;
   try {
@@ -142,7 +167,11 @@ export async function readScan(buffer: Buffer, label: string, model = SCAN_MODEL
     return out;
   }
   const out: ScanReading = { pages: [], page_count: total, read: 0, failed_runs: 0 };
-  for (let from = 0; from < total; from += RUN) await readRun(src, label, from, Math.min(RUN, total - from), out, model);
+  if (some) {
+    out.total = total;
+    out.page_count = total = some.pages(total);
+    await Promise.all(Array.from({ length: Math.ceil(total / SHORT_RUN) }, (_, i) => readRun(src, label, i * SHORT_RUN, Math.min(SHORT_RUN, total - i * SHORT_RUN), out, model)));
+  } else for (let from = 0; from < total; from += RUN) await readRun(src, label, from, Math.min(RUN, total - from), out, model);
   out.pages.sort((a, b) => a.num - b.num);
   return out;
 }

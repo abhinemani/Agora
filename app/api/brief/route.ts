@@ -3,23 +3,16 @@
 
 import { NextResponse } from "next/server";
 import { ActionError, startBrief } from "@/lib/actions";
-import { extractFile, ParseError } from "@/lib/parser";
+import { EACH, readBriefFiles } from "@/lib/brief-files";
+import { getDb } from "@/lib/db";
+import { ParseError } from "@/lib/parser";
 import { withSession } from "@/lib/session";
 import { MAX_FILES, UploadError, uploadForm } from "@/lib/uploads";
 
 export const dynamic = "force-dynamic";
 export const maxDuration = 120;
 
-/** About sixty pages. More is cut, and the brief says so. */
-const EACH = 60_000;
 const ALL = 150_000;
-
-async function textOf(file: File): Promise<string> {
-  if (/\.(txt|text|md)$/i.test(file.name)) return file.text();
-  if (!/\.(pdf|docx|csv|xlsx|xls)$/i.test(file.name)) throw new ParseError(`${file.name} can't be read here. Attach a PDF, Word, Excel, CSV or text file, or paste what it says.`);
-  const doc = await extractFile({ filename: file.name, buffer: Buffer.from(await file.arrayBuffer()), keep: false });
-  return doc.rows?.length ? doc.rows.map((r) => r.map((c) => String(c ?? "")).join("  ")).join("\n") : doc.pages.map((p) => p.text).join("\n");
-}
 
 export const POST = withSession(async (req: Request) => {
   try {
@@ -28,15 +21,15 @@ export const POST = withSession(async (req: Request) => {
     const notes: string[] = [];
     if (parts[0].length > EACH) notes.push("The pasted text was long, so only its first part was read.");
     parts[0] = parts[0].slice(0, EACH);
-    for (const f of form.getAll("file").filter((v): v is File => v instanceof File && v.size > 0)) {
-      const text = (await textOf(f)).trim();
-      if (!text) throw new ParseError(`${f.name} has no text to read. Paste what it says instead.`);
-      if (text.length > EACH) notes.push(`${f.name} is long, so only its first part was read.`);
-      parts.push(`File: ${f.name}\n${text.slice(0, EACH)}`);
-    }
+    const files = form.getAll("file").filter((v): v is File => v instanceof File && v.size > 0);
+    // Checked before a page is read: without an agency there is no brief to write.
+    if (files.length && !getDb().session.buyer) throw new ActionError("Select an agency first: the route depends on who is buying.");
+    const read = await readBriefFiles(await Promise.all(files.map(async (f) => ({ name: f.name, data: Buffer.from(await f.arrayBuffer()) }))));
+    parts.push(...read.parts);
+    notes.push(...read.notes);
     const all = parts.filter(Boolean).join("\n\n");
     if (all.length > ALL) notes.push("The files are long together, so the last of them were not read in full.");
-    return NextResponse.json({ result: await startBrief({ material: all.slice(0, ALL), notes }) });
+    return NextResponse.json({ result: await startBrief({ material: all.slice(0, ALL), notes: notes.slice(0, 8) }) });
   } catch (err) {
     if (err instanceof UploadError) return NextResponse.json({ error: err.message }, { status: err.code });
     if (err instanceof ParseError) return NextResponse.json({ error: err.message }, { status: 422 });

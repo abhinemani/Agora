@@ -134,10 +134,12 @@ export function briefTemplate(p: Packet, start: Pick<BriefStart, "said" | "notes
   const who = p.agency?.name ?? "The agency";
   const why = start.said.filter((s) => s.kind === "need" || s.kind === "constraint" || s.kind === "deadline").slice(0, 3);
   const under = p.route.contract ? `${p.route.contract}${p.route.supplier ? `, held by ${p.route.supplier}` : ""}` : null;
+  // Off contract, a supplier with a price on file is one to ask, not the one chosen.
+  const unchosen = p.verdict.kind === "quotes" && !p.route.contract;
   const facts = [
     { label: "Decision", value: decision },
     { label: "Cost", value: cost ?? "To be set by quote" },
-    { label: "Supplier", value: p.route.supplier ?? "Not chosen" },
+    { label: "Supplier", value: unchosen ? "To be chosen from the quotes" : (p.route.supplier ?? "Not chosen") },
     { label: "Contract", value: p.route.contract ?? "None" },
     { label: "When needed", value: p.request.needed_by?.replace(/^./, (c) => c.toUpperCase()) ?? "Not given" },
     { label: "Paid from", value: p.request.funding ? FUNDED[p.request.funding] : "Not given" },

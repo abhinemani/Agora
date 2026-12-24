@@ -60,7 +60,7 @@ export function VerdictCard({
             <dd className="mt-1">
               <ol className="list-decimal space-y-1 pl-4 text-sm text-ink">
                 {v.next.map((x) => (
-                  <li key={x} className={x.startsWith("Coming:") ? "text-base-dark" : ""}>
+                  <li key={x}>
                     {x}
                   </li>
                 ))}

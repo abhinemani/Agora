@@ -2,8 +2,11 @@ const { chromium } = require('playwright');
 const args = process.argv.slice(2);
 const B = args.find((a) => !a.startsWith('--')) || 'http://localhost:3000';
 // --easy runs only the three-minute demo: EB-1, EB-3 and EB-5 (steps 18, 20 and 22).
-const ONLY = args.includes('--easy') ? new Set([18, 20, 22]) : null;
-// Runs the README demo path (steps 1–25) in a real browser against a running
+// --steps=18-25 runs a range. Steps 1–17 build on each other; 18 onward stand alone, so the two halves can run at once on two servers.
+const range = (args.find((a) => a.startsWith('--steps=')) || '').match(/=(\d+)-(\d+)$/);
+if (!range && args.some((a) => a.startsWith('--steps'))) { console.error('Write the range as --steps=18-25.'); process.exit(1); }
+const ONLY = args.includes('--easy') ? new Set([18, 20, 22]) : range ? { has: (n) => n >= +range[1] && n <= +range[2] } : null;
+// Runs the README demo path (steps 1–26) in a real browser against a running
 // server and reports PASS/FAIL per step. Usage: npm run build && npm start, then
 // node scripts/rehearse-demo.cjs [base-url]. Failure screenshots go to ./rehearsal/.
 const OUT = require('path').join(process.cwd(), 'rehearsal') + '/';
@@ -276,7 +279,7 @@ require('fs').mkdirSync(OUT, { recursive: true });
     return `${note}; 60 tables: purchasing first`;
   });
   await step(22, 'EB-5: nothing covers it, to purchasing with a draft, and a link anyone can read', async () => {
-    const note = await easy('a submersible drone for dam inspections', /Goes to purchasing[\s\S]*Coming: contracts for the same thing/, { packet: [/SOLICITATION/i] });
+    const note = await easy('a submersible drone for dam inspections', /Goes to purchasing[\s\S]*contracts other governments hold/, { packet: [/SOLICITATION/i, /Contracts other governments hold for this/i] });
     await p.locator('button:has-text("Share by link")').click(); const a = p.locator('a[data-share]'); await a.waitFor({ timeout: 30000 });
     const guest = await b.newContext(); const q = await guest.newPage();
     try {
@@ -289,7 +292,17 @@ require('fs').mkdirSync(OUT, { recursive: true });
     } finally { await guest.close(); }
     return note + '; shared link read without an account';
   });
-  await step(23, 'EB-6: a co-op Riverbend is not on, purchasing joins first', () => easy('LED retrofit for the ice rink', /Purchasing needs to act first[\s\S]*Equalis Group[\s\S]*Coming: the participation agreement/, { packet: [/Note to purchasing/, /memo/i] }));
+  await step(23, 'EB-6: a co-op Riverbend is not on, purchasing joins first', async () => {
+    const note = await easy('LED retrofit for the ice rink', /Purchasing needs to act first[\s\S]*Equalis Group[\s\S]*participation agreement/, { packet: [/Note to purchasing/, /PARTICIPATION AGREEMENT/, /memo/i] });
+    const url = p.url();
+    await role('Procurement'); await p.goto(url); await p.locator('input[name=signedOn]').waitFor({ timeout: 60000 });
+    try {
+      await p.locator('input[name=signedOn]').fill('2026-12-01'); await p.locator('input[name=reference]').fill('EQ-100'); await p.locator('button:has-text("Record the agreement")').click();
+      await p.locator('[data-agreement]').waitFor({ timeout: 60000 }); const said = await p.locator('.packet').innerText();
+      if (!/agreement with Equalis Group is on file/i.test(said) || /isn't open to/.test(said)) throw new Error('the signed agreement did not open the contract: ' + said.slice(0, 200));
+    } finally { await call({ action: 'setMembership', coopId: (await p.evaluate(() => fetch('/api/state').then((r) => r.json()).then((j) => j.db.coops.find((c) => c.name === 'Equalis Group').id))), op: 'remove' }); await role('Buyer'); }
+    return note + '; the signed agreement opened the contract';
+  });
 
   await step(24, 'EB-7: a grant purchase sent to purchasing, approved from the inbox, and reopened when who pays changes', async () => {
     const { request } = (await call({ action: 'createRequest', text: '60 folding tables for the rec center', funding: 'yes' })).result;
@@ -332,6 +345,17 @@ require('fs').mkdirSync(OUT, { recursive: true });
     await p.locator('a:has-text("Open the purchase packet")').click(); await p.locator('.packet').waitFor({ timeout: 60000 }); const text = await p.locator('.packet').innerText();
     for (const re of [/Staff can buy this/, /Three quotes are in with a price, and Rehearsal Air's comes to \$11,800/, /Rehearsal Breeze/, /Supplier: Rehearsal Air/, /None\. Bought on quotes/]) if (!re.test(text)) throw new Error(`the packet is missing ${re}`);
     return 'three answers compared, the lowest chosen, and the requisition names it';
+  });
+
+  await step(26, 'PB-1: past spending checked against usable contracts, and the contracts ending within a year', async () => {
+    await p.goto(B + '/spend-check'); await p.locator('button:has-text("Try sample purchases"):not([disabled])').click();
+    const report = p.locator('[data-spend]'); await report.waitFor({ timeout: 60000 }); const said = await report.innerText();
+    for (const re of [/no contract named/, /Another supplier has a contract for this/, /Paid more than a contract price on file/, /Riverside Office Supply/, /a credit or refund/]) if (!re.test(said)) throw new Error(`the report is missing ${re}`);
+    if (/Sample Person/.test(said)) throw new Error('a cardholder name reached the page');
+    await p.goto(B + '/procurement'); const radar = p.locator('[data-renewals]'); await radar.waitFor({ timeout: 60000 });
+    if (!/RB-2023-042/.test(await radar.innerText())) throw new Error("Riverbend's custodial contract is not among the renewals");
+    await role('Buyer');
+    return 'spending grouped, one price compared, renewals listed';
   });
 
   console.log('page errors:', [...new Set(errors)].slice(0, 8));

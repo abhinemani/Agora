@@ -8,7 +8,7 @@
 // is priced come from the catalog record, the listings and the price rows; what
 // the documents say comes from lib/docs.ts, quoted.
 
-import { fitScoreSets, requestTokens, SAME_AS, tokens } from "./assistant";
+import { fitScoreSets, requestTokens, SAME_AS, titleNames, tokens } from "./assistant";
 import { agreesWith, catalogAccess, catalogIndex, subjectOf, isTrxContract, type CatalogContract, type CatalogOffering } from "./catalog";
 import type { DocumentHit } from "./doc-store";
 import { addendaOf, awardByKey, awardOf, groupDocuments, masterOf, type DocGroup } from "./contract-family";
@@ -292,6 +292,23 @@ const awardTag = (id: string): { award?: ContractRow["award"] } => {
 };
 
 const KIND_RANK: Record<ContractKind, number> = { agency: 0, state: 1, coop: 2, reseller: 3, federal: 4 };
+
+/** A title that is a list of categories names a little of everything, so it says less about any one thing. */
+const isList = (title: string) => title.split(";").length > 3;
+const about = (db: Db, buyer: Buyer, item: string) => scan(db, buyer, item.slice(0, 120)).rows.filter((r) => (r.fit ?? 0) >= 70 && titleNames(item, r.title));
+
+/** Published state and county contracts for this item that aren't open to the agency (lib/similar.ts). */
+export const closedContracts = (db: Db, buyer: Buyer, item: string): ContractRow[] => about(db, buyer, item).filter((r) => r.kind === "state" && r.access === "closed");
+
+/** Contracts for this item the agency can use, or could by joining a co-op, best first. Federal schedules are left out:
+ * only some of their categories are open to local governments. */
+export const matchingContracts = (db: Db, buyer: Buyer, item: string): ContractRow[] =>
+  about(db, buyer, item)
+    .filter((r) => r.kind !== "federal" && (r.access === "open" || r.access === "join"))
+    .sort((a, b) => ACCESS_RANK[a.access] - ACCESS_RANK[b.access] || Number(isList(a.title)) - Number(isList(b.title)) || KIND_RANK[a.kind] - KIND_RANK[b.kind] || (b.fit ?? 0) - (a.fit ?? 0));
+
+/** Every contract the agency can use today, federal schedules aside. */
+export const usableContracts = (db: Db, buyer: Buyer): ContractRow[] => scan(db, buyer, "").rows.filter((r) => r.kind !== "federal" && r.access === "open").sort((a, b) => KIND_RANK[a.kind] - KIND_RANK[b.kind]);
 
 /** Search and filter every contract. The agency's own contracts come first, then state, then co-op, as a buyer would check them. */
 export function exploreContracts(db: Db, opts: ExploreOptions = {}): ExploreResult {

@@ -197,6 +197,7 @@ export default function GuidePage() {
           There are other ways in. <Link href="/browse" className={link}>Browse</Link> lists the catalog by category. <Link href="/programs" className={link}>Programs</Link> has a page
           for each of the {programCount} purchasing programs Agora holds, state programs first. <Link href="/contracts" className={link}>Contracts</Link> searches every contract, each with
           its own page: who can use it, how to buy under it, and what its documents say. <Link href="/storefronts" className={link}>Storefronts</Link> lists every supplier. Under Shopper,{" "}
+          <Link href="/spend-check" className={link}>Check past spending</Link> finds purchases a contract could have covered,{" "}
           <Link href="/quote-check" className={link}>Check a quote</Link> compares a vendor&apos;s quote line by line with the prices on file, and{" "}
           <Link href="/ask" className={link}>Ask a contract</Link> answers a question from a contract&apos;s own documents.
         </p>

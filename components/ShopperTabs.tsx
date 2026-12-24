@@ -4,10 +4,11 @@ import { Mark } from "./blueprint";
 const TABS = [
   { id: "dive", href: "/dive", label: "Find a product" },
   { id: "quote", href: "/quote-check", label: "Check a quote" },
+  { id: "spend", href: "/spend-check", label: "Check past spending" },
   { id: "ask", href: "/ask", label: "Ask a contract" },
 ] as const;
 
-/** The header shared by the shopper's three tools. */
+/** The header shared by the shopper's tools. */
 export function ShopperTabs({ active, title, lead, working = false }: { active: (typeof TABS)[number]["id"]; title: string; lead: string; working?: boolean }) {
   return (
     <div className="border border-primary-darker bg-white">

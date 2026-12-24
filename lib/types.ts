@@ -268,6 +268,32 @@ export interface CoopMember {
 export type MembershipEvidence = "list" | "roster" | "agency" | "purchase";
 
 /** An agency's membership in a co-op: detected from a member list, or added by the agency. */
+/** A signed participation agreement, as purchasing recorded it. */
+export interface MembershipAgreement {
+  /** YYYY-MM-DD. */
+  signed_on: string;
+  reference: string | null;
+  recorded_by: string;
+  recorded_at: string;
+}
+
+/** A published contract another government holds for the same thing, not open to this agency. */
+export interface SimilarContract {
+  id: string;
+  /** The state, or the county that let it. */
+  holder: string;
+  program: string;
+  number: string;
+  title: string;
+  supplier: string;
+  end: string | null;
+  where: "same_state" | "next_state" | "farther";
+  state: string;
+  others_on_award: number;
+  /** Where its own text speaks of other agencies using it, when a document on file does. */
+  shared: CheckSource | null;
+}
+
 export interface CoopMembership {
   agency: string;
   coop_id: string;
@@ -280,6 +306,7 @@ export interface CoopMembership {
   source_url?: string;
   /** The purchasing admin has confirmed it. Detected memberships count before confirmation. */
   confirmed: boolean;
+  agreement?: MembershipAgreement;
 }
 
 /** A requester asked purchasing to get the agency onto a co-op contract. */
@@ -597,6 +624,8 @@ export interface CatalogPick {
   usable?: boolean;
   /** Who may use the contract, or why this agency can't yet. */
   access?: string;
+  /** The co-op the agency would join to use it, when joining is all it takes. */
+  join?: string;
 }
 
 export type OrderStatus = "placed" | "pending_approval" | "approved" | "shipped" | "delivered" | "invoiced" | "reconciled";

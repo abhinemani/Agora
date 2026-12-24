@@ -7,6 +7,7 @@ import { Feedback } from "@/components/Feedback";
 import { DraftText, longDate, PacketView } from "@/components/PacketView";
 import { PurchasingForm } from "@/components/PurchasingReview";
 import { useStore } from "@/components/store";
+import { AgreementForm } from "@/components/Agreement";
 import { Button, ErrorNote, LinkButton, Loading } from "@/components/ui";
 import type { Packet } from "@/lib/packet";
 import type { Paperwork, PaperworkKind } from "@/lib/paperwork";
@@ -14,7 +15,7 @@ import type { Paperwork, PaperworkKind } from "@/lib/paperwork";
 /** One purchase, ready to hand over: printed, or shared by a read-only link. */
 export default function PacketPage() {
   const { id } = useParams<{ id: string }>();
-  const { db, act, llm } = useStore();
+  const { db, act, llm, role } = useStore();
   const [packet, setPacket] = useState<Packet | null>(null);
   const [text, setText] = useState<Record<string, string>>({});
   const [worded, setWorded] = useState<Record<string, string | undefined>>({});
@@ -71,7 +72,12 @@ export default function PacketPage() {
       </Link>
       <PacketView
         packet={packet}
-        review={<PurchasingForm requestId={id} mine={mine} funding={packet.request.funding} review={packet.purchasing} onDone={() => void load()} />}
+        review={
+          <>
+            {packet.agreement && !packet.agreement.on_file && role === "procurement" && <AgreementForm requestId={id} coop={packet.agreement.coop} onDone={() => void load()} />}
+            <PurchasingForm requestId={id} mine={mine} funding={packet.request.funding} review={packet.purchasing} onDone={() => void load()} />
+          </>
+        }
         byline={`Requested ${longDate(packet.request.made_at)}${packet.made_by ? ` by ${packet.made_by}` : ""}.`}
         tools={
           <>

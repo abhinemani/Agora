@@ -9,8 +9,11 @@ import { contractCheck } from "./contract-check";
 import { packetKinds, paperworkTemplate, PAPERWORK_LABEL, type Paperwork, type PaperworkAuthor } from "./paperwork";
 import { shopperCandidates, usd, type Plan } from "./shopper";
 import { federalTerms } from "./federal-terms";
-import type { ContractCheck, Db, FederalTerms, FundingAnswer, PurchasingReview, QuoteAsk, QuoteRound, RouteSnapshot } from "./types";
+import type { ContractCheck, Db, FederalTerms, FundingAnswer, MembershipAgreement, PurchasingReview, QuoteAsk, QuoteRound, RouteSnapshot, SimilarContract } from "./types";
+import { catalogContract } from "./catalog";
+import { membershipsFor } from "./coops";
 import { withQuote } from "./quotes";
+import { similarContracts } from "./similar";
 import { decide, resultsFacts, resultsOthers, routeOf, sameRoute, type RankedOther, type Verdict } from "./verdict";
 
 export interface Packet {
@@ -29,6 +32,10 @@ export interface Packet {
   check: ContractCheck | null;
   /** The provisions federal money asks for, looked for in the contract's text. Null when no grant or federal money is in question. */
   federal: FederalTerms | null;
+  /** Contracts other governments hold for the same thing, nearest first. Null when the request doesn't need them. */
+  similar: SimilarContract[] | null;
+  /** The co-op agreement the route waits on, or the one on file for its contract. */
+  agreement: { coop: string; on_file: MembershipAgreement | null } | null;
   /** Every quote gathered, without the suppliers' links. Null when none were asked for. */
   quotes: PublicRound | null;
   /** What was sent to purchasing and what it said. Null until sent. */
@@ -68,6 +75,10 @@ export async function buildPacket(db: Db, results: Results, found: Plan, author:
   const review = request.review ?? { sent_by: null, note: null, route: null, decision: null };
   const contractId = verdict.cover === "none" || verdict.cover === "off_contract" ? null : leadContract(results, found);
   const check = contractId ? await contractCheck(db, contractId) : null;
+  const coopId = contractId && (catalogContract(contractId)?.coop_id ?? db.contracts.find((c) => c.id === contractId)?.coop_id);
+  const member = coopId && buyer ? membershipsFor(db, buyer.name).find((m) => m.coop_id === coopId) : null;
+  const agreement = verdict.join ? { coop: verdict.join.coop, on_file: null } : member?.agreement ? { coop: db.coops.find((c) => c.id === coopId)?.name ?? "the co-op", on_file: member.agreement } : null;
+  const starting = verdict.cover === "none" || (verdict.kind === "purchasing" && verdict.cover === "off_contract");
   const lead = plan.routes.find((r) => r.recommended) ?? plan.routes[0];
   const bare = !lead || verdict.cover === "none";
   const n = rules.quotes_required;
@@ -108,6 +119,8 @@ export async function buildPacket(db: Db, results: Results, found: Plan, author:
     check,
     federal: contractId && (request.funding === "yes" || request.funding === "not_sure") ? await federalTerms(db, contractId) : null,
     purchasing: request.sent_to_purchasing ? { ...review, sent_at: request.sent_to_purchasing, changed: review.decision && !sameRoute(review.decision.route, route) ? route : null } : null,
+    similar: starting && buyer ? await similarContracts(db, buyer, request.parsed.item, request.parsed.category) : null,
+    agreement,
     quotes: round ? publicRound(round) : null,
     drafts: packetKinds(verdict).map((k) => ({ ...paperworkTemplate(results, plan, k, author, verdict), label: PAPERWORK_LABEL[k] })),
     built_at: new Date().toISOString(),

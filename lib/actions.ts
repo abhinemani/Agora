@@ -39,6 +39,7 @@ import { answerQuestion, shopperFacts, writeBrief, type ShopperTurn } from "./sh
 import { contractCheck, contractFee } from "./contract-check";
 import { buildPacket, type Packet } from "./packet";
 import { isOpen, MAX_SUPPLIERS, mustExplain, pricedAsks, summarize, withQuote } from "./quotes";
+import { renewalsFor } from "./renewals";
 import { decide, leadItem, resultsFacts, resultsVerdict, routeOf } from "./verdict";
 import { otherSuppliers, paperworkKinds, paperworkTemplate, type PaperworkKind } from "./paperwork";
 import { polish } from "./paperwork-ai";
@@ -370,6 +371,7 @@ function pickFrom(db: Db, offeringId: string): NonNullable<Request["pick"]> | nu
     unit: o.unit,
     vintage: o.vintage,
     usable: access.eligible && !notOnCoop,
+    ...(notOnCoop && access.eligible && c.coop_id !== "coop_naspo" ? { join: c.coop_id } : {}),
     access: !access.eligible ? `Not open to ${buyer?.name ?? "this agency"}: ${access.reason}` : notOnCoop ? `${buyer!.name} isn't on ${c.coop} yet` : access.reason,
   };
 }
@@ -481,6 +483,31 @@ export function sharedPacket(args: { token: string }) {
   const share = getDb().shares.find((x) => x.id === String(args.token ?? ""));
   if (!share || share.expires_at <= now()) fail("That link has expired, or it was never one of ours. Ask the person who sent it for a new one.");
   return { packet: share.packet as Packet, shared_by: share.shared_by.name, shared_at: share.created_at, expires_at: share.expires_at };
+}
+
+/** Purchasing records a signed participation agreement: the agency is then on the co-op, for every request. */
+export async function recordAgreement(args: { requestId: string; signedOn: string; reference?: string | null }) {
+  const user = currentScope()?.user ?? fail("Sign in to record an agreement.");
+  const packet = await purchasePacket({ requestId: args.requestId });
+  const db = getDb();
+  const agency = db.session.buyer?.name ?? fail("Select an agency first.");
+  const request = db.requests.find((r) => r.id === args.requestId)!;
+  if (request.agency && request.agency !== agency) fail(`This request was made for ${request.agency}. Switch to that agency to record its agreement.`);
+  const join = packet.verdict.join ?? fail("This request isn't waiting on a co-op agreement.");
+  const signed_on = args.signedOn;
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(signed_on) || Number.isNaN(Date.parse(signed_on)) || signed_on > day() || signed_on < "1970") fail("Enter the date it was signed, today or earlier.");
+  const agreement = { signed_on, reference: clean(args.reference, 120), recorded_by: user.name, recorded_at: now() };
+  const existing = db.memberships.find((m) => m.agency === agency && m.coop_id === join.coop_id);
+  if (existing) Object.assign(existing, { confirmed: true, agreement });
+  else db.memberships.push({ agency, coop_id: join.coop_id, source: "manual", confirmed: true, agreement });
+  if (request.pick) request.pick = pickFrom(db, request.pick.offering_id) ?? request.pick;
+  // An approval already given for this contract was for joining, which has now happened: it carries over when staff can buy.
+  const decision = request.review?.decision;
+  if (decision?.answer === "approved") {
+    const route = await routeNow(request);
+    if (route.kind === "staff" && route.contract === decision.route.contract && route.total === decision.route.total) decision.route = route;
+  }
+  return { coop: join.coop, agreement };
 }
 
 // ---------------------------------------------------------------- quotes for a request
@@ -1383,11 +1410,15 @@ export function draftSolicitation(requestId: string) {
   return { draft, basedOn: base };
 }
 
+/** The agency's contracts that are ending, with what already covers the same thing. */
+export const renewals = () => renewalsFor(getDb(), getDb().session.buyer);
+
 /** Proactive buying: an expiring contract becomes a request that goes straight
  * to an early solicitation draft, before anyone has to notice the lapse. */
 export function startRenewal(contractId: string) {
   const db = getDb();
-  const c = db.contracts.find((c) => c.id === contractId) ?? fail("Contract not found");
+  // Another agency's register isn't this one's to read or renew.
+  const c = db.contracts.find((c) => c.id === contractId && (!c.register_of || c.register_of === db.session.buyer?.name)) ?? fail("Contract not found");
   const category = (db.listings.find((l) => l.contract_id === c.id)?.category ?? "Other") as Category;
   const request: Request = {
     id: nextId(db, "request", "req"),

@@ -8,7 +8,7 @@ import { SITE } from "@/lib/site";
 import "./globals.css";
 
 const TITLE = "Agora: the easiest compliant way to buy it";
-const ABOUT = "Say what your city, county or district needs to buy. Agora says who can buy it, under which contract, and what happens next. Searching is free.";
+const ABOUT = "Say what your city, county or district needs to buy. Agora finds the contract, writes the paperwork and sets up the order. Searching is free.";
 
 // The title, words and picture (app/opengraph-image.tsx) a shared link shows, for every page that doesn't set its own.
 export const metadata: Metadata = {

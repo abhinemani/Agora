@@ -1,0 +1,93 @@
+name: evals
+
+# The full test set for the prompts (npm run eval), with real model calls. It is
+# started by hand, because each run is billed to the key: Actions, evals, Run
+# workflow, then pick the branch to test. It needs a repository secret named
+# ANTHROPIC_API_KEY. The guard cases also run on every pull request (gate.yml).
+#
+# The repository is public, so a run's log and files are too. They hold only the
+# fixed test inputs and the model's answers to them. The key goes to the eval
+# step alone.
+
+on:
+  workflow_dispatch:
+    inputs:
+      runs:
+        description: Times to run each live case (a case passes only if every run does)
+        type: choice
+        options: ["1", "3"]
+        default: "1"
+      only:
+        description: Only cases whose id or task contains this text (blank for all)
+        type: string
+        default: ""
+      save:
+        description: Make a new baseline.json to download and commit
+        type: boolean
+        default: false
+
+concurrency:
+  group: evals-${{ github.ref }}
+
+permissions:
+  contents: read
+
+jobs:
+  evals:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - run: npm ci
+
+      - name: Evals
+        # Named so a failed eval isn't hidden by the pipe to tee (this sets pipefail).
+        shell: bash
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          RUNS: ${{ inputs.runs }}
+          ONLY: ${{ inputs.only }}
+          SAVE: ${{ inputs.save }}
+        run: |
+          # Without a key the runner skips the live cases and still passes.
+          if [ -z "$ANTHROPIC_API_KEY" ]; then
+            echo "::error::Add a repository secret named ANTHROPIC_API_KEY (Settings, Secrets and variables, Actions)."
+            exit 1
+          fi
+          args=(--runs "$RUNS")
+          if [ -n "$ONLY" ]; then args+=(--only "$ONLY"); fi
+          if [ "$SAVE" = "true" ]; then args+=(--save); fi
+          npm run eval -- "${args[@]}" 2>&1 | tee eval.log
+
+      - name: Put the results on the run's page
+        if: always() && hashFiles('eval.log') != ''
+        run: |
+          {
+            echo '```'
+            sed -n '/^By task/,$p;/^Stopped:/p' eval.log
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Keep the results
+        if: always() && hashFiles('evals/last-run.json') != ''
+        uses: actions/upload-artifact@v4
+        with:
+          name: eval-results
+          path: |
+            eval.log
+            evals/last-run.json
+
+      - name: Keep the new baseline
+        if: success() && inputs.save
+        uses: actions/upload-artifact@v4
+        with:
+          name: baseline
+          path: evals/baseline.json

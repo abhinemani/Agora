@@ -25,7 +25,7 @@ import { rulesFor, type RuleSet } from "@/lib/buying-rules";
 import { decide, itemFacts, itemOthers, leadItem, type Verdict } from "@/lib/verdict";
 import { VerdictCard } from "./VerdictCard";
 
-const label = "font-mono text-[11px] uppercase tracking-[0.14em]";
+const label = "eyebrow";
 const linkBtn = "inline-flex min-h-[44px] items-center text-ui-xs font-bold text-primary hover:text-primary-dark disabled:opacity-60";
 const primaryBtn = "inline-flex min-h-[44px] items-center rounded-md bg-primary px-4 text-ui-xs font-bold leading-none text-white no-underline hover:bg-primary-dark disabled:opacity-60";
 const outlineBtn =
@@ -56,24 +56,24 @@ interface Turn {
 
 const ROUTE_TONE: Record<Route, string> = {
   pcard: "border-success-dark text-success-darker",
-  po: "border-warning-dark bg-warning-lighter text-warning-darker",
+  po: "border-success-dark text-success-darker",
   quotes: "border-warning-dark bg-warning-lighter text-warning-darker",
   bid: "border-primary-darker bg-primary-lighter text-primary-darker",
   quote: "border-primary-darker text-primary-darker",
 };
 function RoutePill({ route }: { route: Route }) {
-  return <span className={`border px-1.5 py-1 font-mono text-[10.5px] font-bold uppercase leading-none tracking-[0.1em] ${ROUTE_TONE[route]}`}>{ROUTE_LABEL[route]}</span>;
+  return <span className={`border px-1.5 py-1 eyebrow leading-none ${ROUTE_TONE[route]}`}>{ROUTE_LABEL[route]}</span>;
 }
 
 const STAGES = ["Describe", "Narrow", "Route", "Plan"] as const;
 function Stages({ at }: { at: 1 | 2 }) {
   return (
-    <ol aria-label="Steps" className="flex font-mono text-[10.5px] font-bold uppercase leading-none tracking-[0.12em]">
+    <ol aria-label="Steps" className="flex eyebrow leading-none">
       {STAGES.map((s, i) => (
         <li
           key={s}
           aria-current={i === at ? "step" : undefined}
-          className={`-ml-px border px-2.5 py-2 first:ml-0 ${i === at ? "border-white bg-white text-[#0F3D73]" : i < at ? "border-[rgba(255,255,255,0.35)] text-white" : "border-[rgba(255,255,255,0.35)] text-[#BFD5EE]"}`}
+          className={`-ml-px border px-2.5 py-2 first:ml-0 ${i === at ? "border-onbrand bg-onbrand text-brand" : i < at ? "border-onbrand/35 text-onbrand" : "border-onbrand/35 text-onbrand-soft"}`}
         >
           {i < at ? "✓ " : ""}
           {s}
@@ -331,7 +331,7 @@ export function FrontDoor({ initial, onNewSearch }: { initial: FrontDoorUrl; onN
   return (
     <div className="pb-8">
       {/* The hero, folded into the request: the words stay editable, and the steps say where the buyer is. */}
-      <section className="relative -mt-8 mx-[calc(50%-50vw)] bg-[#0F3D73] px-5 py-5 [background-image:linear-gradient(rgba(255,255,255,0.06)_1px,transparent_1px),linear-gradient(90deg,rgba(255,255,255,0.06)_1px,transparent_1px)] [background-size:16px_16px]">
+      <section className="relative -mt-8 mx-[calc(50%-50vw)] bg-brand px-5 py-5 [background-image:linear-gradient(rgba(255,255,255,0.06)_1px,transparent_1px),linear-gradient(90deg,rgba(255,255,255,0.06)_1px,transparent_1px)] [background-size:16px_16px]">
         <div className="mx-auto flex max-w-6xl flex-wrap items-center gap-x-5 gap-y-3">
           <form
             className="flex min-w-0 flex-[1_1_420px] bg-white focus-within:outline focus-within:outline-4 focus-within:outline-focus"
@@ -347,14 +347,14 @@ export function FrontDoor({ initial, onNewSearch }: { initial: FrontDoorUrl; onN
               id="fd-need"
               value={draft}
               onChange={(e) => setDraft(e.target.value)}
-              className="min-w-0 flex-1 !border-0 !bg-white px-4 py-3 text-body-sm font-semibold !text-[#1B1B1B] !shadow-none !outline-none"
+              className="min-w-0 flex-1 !border-0 !bg-white px-4 py-3 text-body-sm font-semibold !text-ink !shadow-none !outline-none"
             />
-            <button type="submit" disabled={working || draft.trim() === need} className="shrink-0 bg-[#13294B] px-4 text-ui-xs font-bold text-white disabled:opacity-60">
+            <button type="submit" disabled={working || draft.trim() === need} className="shrink-0 bg-primary px-4 text-ui-xs font-bold text-white hover:bg-primary-dark active:bg-primary-darker disabled:opacity-60">
               Search again
             </button>
           </form>
           <Stages at={picked ? 2 : 1} />
-          <button type="button" disabled={working} onClick={() => openRequest()} className="inline-flex min-h-[44px] items-center gap-1 text-ui-xs font-bold text-white hover:underline disabled:opacity-60">
+          <button type="button" disabled={working} onClick={() => openRequest()} className="inline-flex min-h-[44px] items-center gap-1 text-ui-xs font-bold text-onbrand hover:underline disabled:opacity-60">
             See full results <Arrow className="h-4 w-4" />
           </button>
         </div>
@@ -371,7 +371,7 @@ export function FrontDoor({ initial, onNewSearch }: { initial: FrontDoorUrl; onN
             <span aria-hidden className="absolute bottom-2 left-[24px] top-7 border-l border-dashed border-primary-light" />
             {turns.map((t, i) => (
               <div key={i} className="flex items-start gap-3.5">
-                <span aria-hidden className={`relative mt-1 h-[9px] w-[9px] shrink-0 shadow-[0_0_0_5px_rgb(var(--us-white))] ${t.who === "you" ? "border-[1.5px] border-primary-light bg-white" : "bg-[#162E51]"}`} />
+                <span aria-hidden className={`relative mt-1 h-[9px] w-[9px] shrink-0 shadow-[0_0_0_5px_rgb(var(--us-white))] ${t.who === "you" ? "border-[1.5px] border-primary-light bg-white" : "bg-primary-darker"}`} />
                 <div className="min-w-0 flex-1">
                   <div className={`${label} ${t.who === "you" ? "text-base-dark" : "text-primary"}`}>{t.who === "you" ? (i === 0 ? "Request" : "Answer") : "Agora"}</div>
                   <p className={`mt-1 text-sm leading-relaxed text-ink ${t.who === "you" ? "font-semibold" : ""}`}>{t.text}</p>
@@ -408,7 +408,7 @@ export function FrontDoor({ initial, onNewSearch }: { initial: FrontDoorUrl; onN
                   placeholder="Add a budget, a make, a size"
                   className="h-11 min-w-0 flex-1 !rounded-none !border-0 bg-transparent px-3.5 text-sm text-ink !shadow-none outline-none"
                 />
-                <button type="submit" disabled={busy || !text.trim()} className="h-11 bg-[#162E51] px-4 text-sm font-bold text-white disabled:opacity-60">
+                <button type="submit" disabled={busy || !text.trim()} className="h-11 bg-primary px-4 text-sm font-bold text-white hover:bg-primary-dark active:bg-primary-darker disabled:opacity-60">
                   Narrow →
                 </button>
               </form>
@@ -554,10 +554,10 @@ function SizeSwitch({ group, at, onPick }: { group: VariantGroup<DiveItem>; at: 
           type="button"
           aria-pressed={k === at}
           onClick={() => onPick(k)}
-          className={`inline-flex min-h-[36px] items-center gap-2 border px-2.5 text-ui-2xs font-bold ${k === at ? "border-[#162E51] bg-[#162E51] text-white" : "border-base-light bg-white text-ink hover:border-primary-darker"}`}
+          className={`inline-flex min-h-[36px] items-center gap-2 border px-2.5 text-ui-2xs font-bold ${k === at ? "border-primary bg-primary text-white" : "border-base-light bg-white text-ink hover:border-primary-darker"}`}
         >
           {group.sizes[k]}
-          <span className={`font-normal tabular-nums ${k === at ? "text-[#D3E3F6]" : "text-base-dark"}`}>{v.price != null ? usd(v.price) : v.list != null ? `List ${usd(v.list)}` : "No price"}</span>
+          <span className={`font-normal tabular-nums ${k === at ? "text-white" : "text-base-dark"}`}>{v.price != null ? usd(v.price) : v.list != null ? `List ${usd(v.list)}` : "No price"}</span>
         </button>
       ))}
     </span>
@@ -580,7 +580,7 @@ function OptionCard({ group, quantity, rules, busy, onChoose }: { group: Variant
         </span>
         {sized && <SizeSwitch group={group} at={at} onPick={setAt} />}
         <span className="flex flex-wrap items-center gap-x-2.5 gap-y-1 text-ui-2xs text-base-darker">
-          {i.sku && <span className="border border-base-light bg-white px-1.5 py-px font-mono text-[11px] tracking-[0.1em]">{i.sku}</span>}
+          {i.sku && <span className="border border-base-light bg-white px-1.5 py-px font-mono text-ui-4xs tracking-[0.1em]">{i.sku}</span>}
           <span>{i.supplier}</span>
           <span>
             {i.program} {i.contract_number}
@@ -648,9 +648,9 @@ function Recommended({
   const total = price != null ? price * quantity : null;
   const { route } = routeFor(total, rules, { onContract: Boolean(item.contract_id) });
   return (
-    <article aria-label="Recommended" className="border-2 border-[#162E51] bg-white">
-      <div className="flex flex-wrap items-center justify-between gap-2 bg-[#162E51] px-4 py-2">
-        <span className={`${label} text-white`}>Recommended</span>
+    <article aria-label="Recommended" className="border-2 border-primary-darker bg-white">
+      <div className="flex flex-wrap items-center justify-between gap-2 bg-brand-deep px-4 py-2">
+        <span className={`${label} text-onbrand`}>Recommended</span>
         <span className="bg-white">
           <RoutePill route={route} />
         </span>
@@ -743,11 +743,11 @@ function OffRampPanel({
           <div className={`${label} text-base-dark`}>Estimated total, from the typical prices on the shortlist</div>
           <div className="relative mt-7 h-2.5 bg-base-lightest" role="img" aria-label={`Estimated total ${usd(ramp.total.min)} to ${usd(ramp.total.max)}; quick-buy limit ${usd(limit)}`}>
             <span className="absolute inset-y-0 left-0 bg-success-lighter" style={{ width: at(limit) }} />
-            <span className="absolute -top-6 -translate-x-1/2 whitespace-nowrap font-mono text-[10px] text-base-dark" style={{ left: at(limit) }}>
+            <span className="absolute -top-6 -translate-x-1/2 whitespace-nowrap font-mono text-ui-4xs text-base-dark" style={{ left: at(limit) }}>
               {usd(limit)} quick-buy
             </span>
             <span className="absolute -top-2 h-[18px] border-l border-base-dark" style={{ left: at(limit) }} />
-            <span className="absolute -top-[3px] h-4 min-w-[3px] border-2 border-[#162E51] bg-[rgba(22,46,81,0.12)]" style={{ left: at(ramp.total.min), width: `calc(${at(ramp.total.max)} - ${at(ramp.total.min)})` }} />
+            <span className="absolute -top-[3px] h-4 min-w-[3px] border-2 border-primary-darker bg-primary-darker/10" style={{ left: at(ramp.total.min), width: `calc(${at(ramp.total.max)} - ${at(ramp.total.min)})` }} />
           </div>
           <p className="mt-2 text-ui-2xs tabular-nums text-base-darker">
             {usd(ramp.total.min)}
@@ -881,19 +881,19 @@ function RouteStage({
       </div>
       <dl className="grid gap-px bg-base-lighter sm:grid-cols-3">
         <div className="bg-white px-5 py-3.5">
-          <dt className={`${label} !text-[10.5px] text-base-dark`}>Order</dt>
+          <dt className={`${label} !text-ui-4xs text-base-dark`}>Order</dt>
           <dd className="text-body-md font-bold text-ink">
             {quantity.toLocaleString()} × {item.price != null ? usd(item.price) : "quote"}
           </dd>
           <dd className="text-ui-3xs text-base-dark">{item.price_note}</dd>
         </div>
         <div className="bg-white px-5 py-3.5">
-          <dt className={`${label} !text-[10.5px] text-base-dark`}>Total</dt>
+          <dt className={`${label} !text-ui-4xs text-base-dark`}>Total</dt>
           <dd className="text-heading-lg font-bold tabular-nums text-ink">{total != null ? usd(total) : "By quote"}</dd>
           {item.vintage && <dd className="text-ui-3xs text-base-dark">{item.vintage}</dd>}
         </div>
         <div className="bg-white px-5 py-3.5">
-          <dt className={`${label} !text-[10.5px] text-base-dark`}>How it's bought</dt>
+          <dt className={`${label} !text-ui-4xs text-base-dark`}>How it's bought</dt>
           <dd className="mt-1">
             <RoutePill route={route} />
           </dd>

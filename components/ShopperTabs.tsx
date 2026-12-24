@@ -11,11 +11,11 @@ const TABS = [
 export function ShopperTabs({ active, title, lead, working = false }: { active: (typeof TABS)[number]["id"]; title: string; lead: string; working?: boolean }) {
   return (
     <div className="border border-primary-darker bg-white">
-      <div className="flex flex-wrap items-center gap-3 bg-[#0F3D73] px-5 py-4 [background-image:linear-gradient(rgba(255,255,255,0.06)_1px,transparent_1px),linear-gradient(90deg,rgba(255,255,255,0.06)_1px,transparent_1px)] [background-size:16px_16px]">
+      <div className="flex flex-wrap items-center gap-3 bg-brand px-5 py-4 [background-image:linear-gradient(rgba(255,255,255,0.06)_1px,transparent_1px),linear-gradient(90deg,rgba(255,255,255,0.06)_1px,transparent_1px)] [background-size:16px_16px]">
         <Mark className="h-8 w-8" onDark working={working} />
         <div className="min-w-0 flex-1">
-          <div className="font-mono text-[11px] uppercase tracking-[0.14em] text-[#BFD5EE]">Your personal shopper</div>
-          <h1 className="font-heading text-xl font-bold text-white">{title}</h1>
+          <div className="eyebrow text-onbrand-soft">Your personal shopper</div>
+          <h1 className="font-heading text-xl font-bold text-onbrand">{title}</h1>
         </div>
       </div>
       <nav aria-label="Shopper tools" className="flex flex-wrap border-b border-base-lighter">

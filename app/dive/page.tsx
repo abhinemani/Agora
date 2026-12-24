@@ -16,7 +16,7 @@ import { goHref } from "@/lib/coops";
 import type { DiveFilter, DiveItem, DiveState, DiveVerdict } from "@/lib/dive";
 import type { ShopperText } from "@/lib/shopper-ai";
 
-const label = "font-mono text-[11px] uppercase tracking-[0.14em]";
+const label = "eyebrow";
 const usd = (n: number) => `$${n.toLocaleString("en-US", { maximumFractionDigits: n < 100 ? 2 : 0 })}`;
 const chip = (f: DiveFilter) =>
   f.kind === "price" ? (f.min === undefined ? `Up to ${usd(f.max!)}` : f.max === undefined ? `${usd(f.min)} and up` : `${usd(f.min)} to ${usd(f.max)}`) : f.kind === "word" ? f.value : f.kind === "not_word" ? `Not ${f.value}` : f.kind === "maker" ? f.value : f.kind === "usable" ? "Can buy today" : f.kind === "spec" ? specText(f.key, f.value) : "Has a price";
@@ -146,7 +146,7 @@ export default function Dive() {
               <span aria-hidden className="absolute bottom-2 left-[24px] top-7 border-l border-dashed border-primary-light" />
               {turns.map((t, i) => (
                 <div key={i} className="flex items-start gap-3.5">
-                  <span aria-hidden className={`relative mt-1 h-[9px] w-[9px] shrink-0 shadow-[0_0_0_5px_rgb(var(--us-white))] ${t.who === "you" ? "border-[1.5px] border-primary-light bg-white" : "bg-[#162E51]"}`} />
+                  <span aria-hidden className={`relative mt-1 h-[9px] w-[9px] shrink-0 shadow-[0_0_0_5px_rgb(var(--us-white))] ${t.who === "you" ? "border-[1.5px] border-primary-light bg-white" : "bg-primary-darker"}`} />
                   <div className="min-w-0 flex-1">
                     <div className={`${label} ${t.who === "you" ? "text-base-dark" : "text-primary"}`}>{t.who === "you" ? "You" : "Your shopper"}</div>
                     <p className={`mt-1 text-sm leading-relaxed text-ink ${t.who === "you" ? "font-semibold" : ""}`}>{t.text}</p>
@@ -219,7 +219,7 @@ export default function Dive() {
                   placeholder={state ? "Tell me more: a budget, a make, a feature" : "Describe what you need"}
                   className="h-11 min-w-0 flex-1 !rounded-none !border-0 bg-transparent px-3.5 text-sm text-ink !shadow-none outline-none"
                 />
-                <button type="submit" disabled={busy || !text.trim()} className="h-11 bg-[#162E51] px-4 text-sm font-bold text-white disabled:opacity-60">
+                <button type="submit" disabled={busy || !text.trim()} className="h-11 bg-primary px-4 text-sm font-bold text-white hover:bg-primary-dark active:bg-primary-darker disabled:opacity-60">
                   {state ? "Narrow →" : "Start →"}
                 </button>
               </form>
@@ -272,7 +272,7 @@ export default function Dive() {
                         checked={on}
                         disabled={!on && picks.length >= 3}
                         onChange={() => (setCompare(null), setPicks((p) => (on ? p.filter((x) => x !== i.id) : [...p, i.id])))}
-                        className="mt-0.5 h-5 w-5 accent-[#162E51]"
+                        className="mt-0.5 h-5 w-5 accent-primary"
                         aria-label={`Compare ${i.name}`}
                       />
                       <span className="flex min-w-0 flex-col gap-1.5">
@@ -281,7 +281,7 @@ export default function Dive() {
                           {i.id === bestId && state.matched > 1 && <span className="bg-primary-lighter px-1.5 py-0.5 text-ui-3xs font-bold text-primary-darker">Lowest price you can buy today</span>}
                         </span>
                         <span className="flex flex-wrap items-center gap-x-2.5 gap-y-1 text-ui-2xs text-base-darker">
-                          {i.sku && <span className="border border-base-light bg-white px-1.5 py-px font-mono text-[11px] tracking-[0.1em]">{i.sku}</span>}
+                          {i.sku && <span className="border border-base-light bg-white px-1.5 py-px font-mono text-ui-4xs tracking-[0.1em]">{i.sku}</span>}
                           <span>{i.supplier}</span>
                           <span>
                             {i.program} {i.contract_number}

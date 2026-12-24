@@ -187,7 +187,7 @@ function Browse() {
                       </Link>
                       {x.contracts > 1 && <span>· on {x.contracts} contracts</span>}
                     </div>
-                    {x.price != null && x.vintage && <div className="mt-1 text-[11px] text-slate">{x.vintage}</div>}
+                    {x.price != null && x.vintage && <div className="mt-1 text-ui-4xs text-slate">{x.vintage}</div>}
                   </div>
                   <div className="flex w-full items-center justify-between gap-3 sm:w-auto sm:justify-end">
                     <span className="text-sm font-semibold text-navy">

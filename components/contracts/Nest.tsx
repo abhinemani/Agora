@@ -17,7 +17,7 @@ export function Twig({ children, path, className = "" }: { children: React.React
 
 /** What a node is, in small capitals: Program, Award, This contract, Pricing. */
 export function NodeTag({ children, here }: { children: React.ReactNode; here?: boolean }) {
-  return <span className={`shrink-0 font-mono text-[10.5px] uppercase tracking-[0.14em] ${here ? "text-primary" : "text-base-dark"}`}>{children}</span>;
+  return <span className={`shrink-0 eyebrow ${here ? "text-primary" : "text-base-dark"}`}>{children}</span>;
 }
 
 /** Who let an award, as a phrase: "let by New York State Office of General Services". Some leads are a description already. */

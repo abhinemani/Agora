@@ -13,6 +13,12 @@ h2,
 h3 {
   @apply font-heading;
 }
+/* A small label above a value or a heading: sentence case, in the interface face. The monospace is for codes. */
+@layer components {
+  .eyebrow {
+    @apply font-ui text-ui-3xs font-bold;
+  }
+}
 /* USWDS text input (usa-input): 1px base-dark border, square corners, 2.5rem tall. */
 input,
 textarea,

@@ -42,7 +42,7 @@ export function StateRulesTable() {
           <details key={r.code} id={`state-${r.code}`} className="group scroll-mt-24 px-3 py-2 text-ui-xs">
             <summary className="flex cursor-pointer list-none flex-wrap items-baseline gap-x-3 gap-y-1">
               <span className="w-28 font-bold text-ink">{r.state}</span>
-              <span className={`rounded-full px-2 py-px text-[11px] font-bold ${tierTone(r.tier)}`}>{r.tier}/5</span>
+              <span className={`rounded-full px-2 py-px text-ui-4xs font-bold ${tierTone(r.tier)}`}>{r.tier}/5</span>
               <span className="min-w-[14rem] flex-1 text-base-darker">
                 <Flagged text={r.local} />
               </span>

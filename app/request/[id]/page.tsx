@@ -385,7 +385,7 @@ function UnavailableCard({ items, buyerName }: { items: Unavailable[]; buyerName
           </li>
         ))}
       </ul>
-      <p className="mt-3 text-[11px] text-slate">Change your agency above to see how the options change.</p>
+      <p className="mt-3 text-ui-4xs text-slate">Change your agency above to see how the options change.</p>
     </Card>
   );
 }
@@ -429,7 +429,7 @@ function ContractLeadsCard({ leads }: { leads: ContractLead[] }) {
   return (
     <Card className="rounded-2xl p-5">
       <div className="text-sm font-semibold text-navy">Also on contract, by quote</div>
-      <p className="mt-0.5 text-[11px] text-slate">These contracts cover this, but their prices aren't loaded into Agora.</p>
+      <p className="mt-0.5 text-ui-4xs text-slate">These contracts cover this, but their prices aren't loaded into Agora.</p>
       <ul className="mt-3 space-y-3">
         {leads.slice(0, 5).map((c) => (
           <li key={c.contract_id} className="text-xs">
@@ -449,7 +449,7 @@ function ContractLeadsCard({ leads }: { leads: ContractLead[] }) {
         ))}
       </ul>
       {leads.length > 5 && (
-        <p className="mt-2 text-[11px] text-slate">
+        <p className="mt-2 text-ui-4xs text-slate">
           And {leads.length - 5} more on the{" "}
           <Link href="/contracts" className="underline">
             Contracts page

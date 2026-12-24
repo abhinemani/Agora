@@ -7,7 +7,7 @@ import { useStore } from "@/components/store";
 import { ErrorNote } from "@/components/ui";
 import type { CheckedLine, QuoteReport } from "@/lib/quote-check";
 
-const label = "font-mono text-[11px] uppercase tracking-[0.14em]";
+const label = "eyebrow";
 const usd = (n: number) => `$${n.toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 })}`;
 
 const STATUS: Record<CheckedLine["status"], { text: string; tone: string }> = {
@@ -69,7 +69,7 @@ export default function QuoteCheck() {
             onChange={(e) => setText(e.target.value)}
             rows={14}
             placeholder={"Paste the quote's lines here, for example:\n018-0529  Cozy Corner Roof  4  $277.14"}
-            className="w-full font-mono text-[12px] leading-relaxed"
+            className="w-full font-mono text-ui-4xs leading-relaxed"
           />
           <div className="flex flex-wrap items-center gap-x-4 gap-y-2">
             <button type="button" disabled={busy || !text.trim()} onClick={() => json({ text })} className="inline-flex min-h-[44px] items-center rounded-md bg-primary px-4 text-ui-xs font-bold text-white hover:bg-primary-dark disabled:opacity-60">
@@ -138,7 +138,7 @@ export default function QuoteCheck() {
                   <div className="flex flex-wrap items-start gap-x-4 gap-y-2">
                     <div className="min-w-0 flex-[1_1_280px]">
                       <div className="flex flex-wrap items-center gap-2">
-                        {l.part_number && <span className="border border-base-light bg-white px-1.5 py-px font-mono text-[11px] tracking-[0.1em] text-base-darker">{l.part_number}</span>}
+                        {l.part_number && <span className="border border-base-light bg-white px-1.5 py-px font-mono text-ui-4xs tracking-[0.1em] text-base-darker">{l.part_number}</span>}
                         <span className={`px-1.5 py-0.5 text-ui-3xs font-bold ${STATUS[l.status].tone}`}>{STATUS[l.status].text}</span>
                       </div>
                       <div className="mt-1 text-sm font-semibold text-ink">{l.product ?? l.description}</div>
@@ -167,7 +167,7 @@ export default function QuoteCheck() {
                       <span className={`${label} mr-2 text-base-dark`}>Source</span>
                       {l.reference_kind} · {l.source.contract} · {l.source.vintage}
                       {l.source.page ? ` · page ${l.source.page}` : ""}
-                      {l.source.line && <div className="mt-1 overflow-x-auto whitespace-pre font-mono text-[11px] text-ink">{l.source.line}</div>}
+                      {l.source.line && <div className="mt-1 overflow-x-auto whitespace-pre font-mono text-ui-4xs text-ink">{l.source.line}</div>}
                     </div>
                   )}
                 </div>

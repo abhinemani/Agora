@@ -78,8 +78,8 @@ export default function RiverbendMarketplace() {
         <div className="mt-4 flex flex-wrap items-end justify-between gap-6 rounded-2xl border border-line bg-white p-8">
           <div className="max-w-xl">
             <div className="text-sm font-semibold text-maroon">City marketplace · powered by Agora</div>
-            <h1 className="mt-1 text-[2.2rem] font-extrabold leading-tight text-navy">City of Riverbend</h1>
-            <p className="mt-2 text-[15px] leading-relaxed text-slate">
+            <h1 className="mt-1 text-heading-xl font-extrabold leading-tight text-navy">City of Riverbend</h1>
+            <p className="mt-2 text-ui-xs leading-relaxed text-slate">
               Riverbend's own marketplace, built on Agora: the {contracts.size} contracts its staff can buy from, renewals coming due, and one-click reorders, all under the city's own rules
               and $10K quick-buy limit.
             </p>
@@ -129,7 +129,7 @@ export default function RiverbendMarketplace() {
                 <CategoryIcon category={c} size="md" />
                 <span className="min-w-0">
                   <span className="block truncate text-sm font-semibold text-ink group-hover:text-primary">{c}</span>
-                  <span className="mt-0.5 block font-mono text-[11px] uppercase tracking-[0.12em] text-base-dark">
+                  <span className="mt-0.5 block eyebrow text-base-dark">
                     {n.toLocaleString()} items
                   </span>
                 </span>

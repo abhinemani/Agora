@@ -81,7 +81,7 @@ export function ContractRegister() {
           </Button>
         </div>
       </div>
-      <p className="mt-2 text-[11px] text-slate">
+      <p className="mt-2 text-ui-4xs text-slate">
         The sample is <a href="/test-contracts/harmon-lake-contract-register.csv" className="font-semibold text-maroon hover:underline">harmon-lake-contract-register.csv</a>: eight rows, three of them
         broken on purpose.
       </p>
@@ -92,7 +92,7 @@ export function ContractRegister() {
           <div className="text-sm font-semibold text-navy">
             {report.filename}: {report.added} added{report.updated ? `, ${report.updated} updated` : ""}, {report.issues.length} couldn't be read
           </div>
-          <div className="mt-1 flex flex-wrap gap-1.5 text-[11px] text-slate">
+          <div className="mt-1 flex flex-wrap gap-1.5 text-ui-4xs text-slate">
             Header on row {report.header_row}. Columns found:
             {Object.entries(report.columns).map(([f, h]) => (
               <Badge key={f}>
@@ -118,7 +118,7 @@ export function ContractRegister() {
                 {report.issues.map((i) => (
                   <li key={i.row}>
                     <span className="font-semibold text-navy">Row {i.row}:</span> <span className="text-maroon">{i.problem}</span>
-                    <div className="truncate font-mono text-[11px] text-slate">{i.text}</div>
+                    <div className="truncate font-mono text-ui-4xs text-slate">{i.text}</div>
                   </li>
                 ))}
               </ul>
@@ -142,7 +142,7 @@ export function ContractRegister() {
               <tr key={c.id} className={c.end && c.end < today ? "text-slate" : "text-navy"}>
                 <td className="py-1.5 pr-2">
                   {c.title}
-                  <span className="block font-mono text-[10px] text-slate">{c.contract_number}</span>
+                  <span className="block font-mono text-ui-4xs text-slate">{c.contract_number}</span>
                 </td>
                 <td className="py-1.5 pr-2">{db.suppliers.find((s) => s.id === c.supplier_id)?.name}</td>
                 <td className="hidden py-1.5 sm:table-cell">{c.end ? (c.end < today ? `Expired ${c.end}` : c.end) : "—"}</td>

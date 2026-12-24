@@ -3,7 +3,7 @@
 import type { Buyer, Request } from "@/lib/types";
 import { money } from "@/components/ui";
 
-const label = "font-mono text-[10.5px] uppercase tracking-[0.12em]";
+const label = "eyebrow";
 
 function Field({ name, value, note, missing = false, flagged = false }: { name: string; value: string; note?: string; missing?: boolean; flagged?: boolean }) {
   return (
@@ -21,12 +21,12 @@ export function RequestSummary({ request, buyer, counts, onAgency, changing }: {
   const p = request.parsed;
   const item = p.item ? p.item.charAt(0).toUpperCase() + p.item.slice(1) : request.raw_text;
   return (
-    <div className="bg-[#162E51] px-5 pb-5 pt-4 text-white">
+    <div className="bg-brand-deep px-5 pb-5 pt-4 text-onbrand">
       <div className="flex flex-wrap items-baseline justify-between gap-x-6 gap-y-1">
-        <h1 className={`${label} text-[#A9C9EC]`}>Request</h1>
-        {counts && <p className="text-ui-2xs text-[#C9DCF1]">{counts}</p>}
+        <h1 className={`${label} text-onbrand-soft`}>Request</h1>
+        {counts && <p className="text-ui-2xs text-onbrand-soft">{counts}</p>}
       </div>
-      <dl className="mt-3 grid grid-cols-2 gap-px border border-[#4A6C9B] bg-[#4A6C9B] lg:grid-cols-[repeat(auto-fit,minmax(160px,1fr))]" title={request.parse_mode === "llm" ? "Read by Claude" : "Read with offline rules"}>
+      <dl className="mt-3 grid grid-cols-2 gap-px border border-brand-line bg-brand-line lg:grid-cols-[repeat(auto-fit,minmax(160px,1fr))]" title={request.parse_mode === "llm" ? "Read by Claude" : "Read with offline rules"}>
         <Field name="Item" value={item} note={p.category ?? undefined} />
         <Field name="Quantity" value={String(p.quantity)} />
         <Field name="Needed by" value={p.deadline ? p.deadline.charAt(0).toUpperCase() + p.deadline.slice(1) : "Not specified"} missing={!p.deadline} />
@@ -36,8 +36,8 @@ export function RequestSummary({ request, buyer, counts, onAgency, changing }: {
         <Field name="Agency" value={buyer ? buyer.name : "Not selected"} note={buyer ? buyer.state : "Required to check eligibility"} flagged={!buyer} />
       </dl>
       <div className="mt-3 flex flex-wrap items-center gap-x-5 gap-y-2">
-        <p className="min-w-0 flex-[1_1_320px] text-ui-2xs text-[#C9DCF1]">Entered as: “{request.raw_text}”</p>
-        <button type="button" onClick={onAgency} className="inline-flex min-h-[44px] items-center rounded-md border border-[#A9C9EC] px-4 text-ui-xs font-bold text-white hover:bg-white/10">
+        <p className="min-w-0 flex-[1_1_320px] text-ui-2xs text-onbrand-soft">Entered as: “{request.raw_text}”</p>
+        <button type="button" onClick={onAgency} className="inline-flex min-h-[44px] items-center rounded-md border border-onbrand-soft px-4 text-ui-xs font-bold text-onbrand hover:bg-onbrand/10">
           {changing ? "Cancel" : buyer ? "Change agency" : "Select agency"}
         </button>
       </div>

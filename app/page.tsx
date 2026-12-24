@@ -3,22 +3,17 @@
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
-import { BlueprintBackdrop, DimensionFrame } from "@/components/BlueprintBackdrop";
+import { BlueprintBackdrop, SearchFrame } from "@/components/BlueprintBackdrop";
 import { BuyerPicker } from "@/components/BuyerPicker";
-import { Annotation } from "@/components/blueprint";
-import { CategoryIcon } from "@/components/CategoryIcon";
 import { FrontDoor } from "@/components/FrontDoor";
-import { HeroPreview } from "@/components/HeroPreview";
-import { TwoProducts } from "@/components/TwoProducts";
+import { EXAMPLE_REQUEST, HeroPreview } from "@/components/HeroPreview";
 import { Arrow, Search } from "@/components/icons";
 import { useStore } from "@/components/store";
-import { ErrorNote, Loading, money } from "@/components/ui";
-import type { Listing, Request } from "@/lib/types";
+import { useTotals } from "@/components/totals";
+import { ErrorNote, Loading } from "@/components/ui";
+import type { Request } from "@/lib/types";
 import { CATEGORIES } from "@/lib/types";
 import { EXAMPLES, fromSearch, requestKind, toSearch, type FrontDoorUrl } from "@/lib/front-door";
-
-/** The worked example: one request, three contracts. */
-const PREVIEW = ["lst_001", "lst_014", "lst_021"];
 
 export default function Home() {
   const { db, act, role, setRole } = useStore();
@@ -27,17 +22,7 @@ export default function Home() {
   const [busy, setBusy] = useState(false);
   const [picking, setPicking] = useState(false);
   const [error, setError] = useState<string | null>(null);
-  const [totals, setTotals] = useState<{ contracts: number; suppliers: number; products: number; programs: number; categories: { name: string; products: number }[] } | null>(null);
-  useEffect(() => {
-    let live = true;
-    fetch("/api/catalog/summary")
-      .then((r) => r.json())
-      .then((j) => live && setTotals(j))
-      .catch(() => undefined);
-    return () => {
-      live = false;
-    };
-  }, []);
+  const totals = useTotals();
   const input = useRef<HTMLInputElement>(null);
   // The guided search, when the address holds a request (/?q=…). Back and forward move between it and the hero.
   const [door, setDoor] = useState<{ url: FrontDoorUrl; key: number } | null>(null);
@@ -61,23 +46,6 @@ export default function Home() {
   }, [role, setRole]);
 
   if (!db) return <Loading />;
-
-  const byId = (id: string) => db.listings.find((l) => l.id === id);
-  const preview = PREVIEW.map(byId)
-    .filter((l): l is Listing => !!l)
-    .map((listing) => ({ listing, supplier: db.suppliers.find((s) => s.id === listing.supplier_id)! }))
-    .filter((r) => r.supplier);
-  // Riverbend's own marketplace, plus the co-op and state catalog on the server (/api/catalog/summary).
-  const localSuppliers = new Set(db.listings.map((l) => l.supplier_id)).size;
-  const localProducts = new Set(db.listings.map((l) => l.family ?? l.id)).size;
-  const vehicles = [...new Set(db.contracts.map((c) => c.vehicle).filter((v): v is string => !!v && v !== "Reseller"))];
-  const contractCount = db.contracts.length + (totals?.contracts ?? 0);
-  const suppliers = localSuppliers + (totals?.suppliers ?? 0);
-  const products = localProducts + (totals?.products ?? 0);
-  const programs = vehicles.length + (totals?.programs ?? 0);
-  const n = (x: number) => (totals ? x.toLocaleString() : "…");
-  const prices = preview.map((r) => r.listing.unit_price).filter((n) => Number.isFinite(n));
-  const priceRange = prices.length > 1 ? `${money(Math.min(...prices), false)}–${money(Math.max(...prices), false)} each` : undefined;
 
   const submit = async (q: string) => {
     if (!q.trim()) {
@@ -116,160 +84,117 @@ export default function Home() {
       />
     );
 
+  const categories = CATEGORIES.map((c) => ({ c, count: new Set(db.listings.filter((l) => l.category === c).map((l) => l.family ?? l.id)).size + (totals?.categories.find((x) => x.name === c)?.products ?? 0) }))
+    .filter((x) => x.count > 0 && x.c !== "Other")
+    .sort((a, b) => b.count - a.count)
+    .slice(0, 6);
+  const buyer = db.session.buyer;
+
   return (
     <div className="pb-8">
-      {/* Hero: one question, one box, drawn as a blueprint. Full bleed, out of main's padding. */}
-      <section className="relative -mt-8 mx-[calc(50%-50vw)] overflow-hidden bg-[#0F3D73] px-8 pb-48 pt-16 text-center sm:pt-24 md:px-5 md:pb-32">
-        <BlueprintBackdrop contracts={contractCount} suppliers={suppliers} products={products} vehicles={programs} priceRange={priceRange} />
+      {/* Hero: who's buying, one box, one button. Full bleed, out of main's padding. */}
+      <section className="relative -mt-8 mx-[calc(50%-50vw)] overflow-hidden bg-brand px-5 pb-16 pt-14 sm:pb-24 sm:pt-20">
+        <BlueprintBackdrop />
         <div className="relative mx-auto max-w-3xl">
-          <h1 className="mx-auto max-w-3xl font-heading text-balance text-[clamp(2rem,4.4vw,3.4rem)] font-bold leading-[1.12] text-[#fff]">
-            The easiest lawful way to buy it
-            <span className="mt-3 block text-[clamp(1.25rem,2.4vw,1.85rem)] font-normal leading-snug text-[#D3E3F6]">
-              Say what the agency needs. Agora says <em className="text-[#fff]">who can buy it</em>, under which contract, and what happens next.
-            </span>
-          </h1>
-          <div className="mx-auto mt-12 max-w-3xl">
-            <DimensionFrame working={busy} label={busy ? `FIG. 2 · CHECKING ${n(contractCount)} CONTRACTS` : `FIG. 2 · SEARCH ${n(contractCount)} CONTRACTS`}>
+          <h1 className="text-balance text-center font-heading text-heading-2xl font-bold leading-[1.12] text-onbrand sm:text-heading-3xl">The easiest compliant way to buy it</h1>
+          <p className="mx-auto mt-4 max-w-2xl text-balance text-center text-body-md leading-relaxed text-onbrand-soft sm:text-body-lg">
+            Say what the agency needs. Agora says who can buy it, under which contract, and what happens next.
+          </p>
+          <div className="mt-10">
+            {/* The agency decides the answer, so it sits with the question. Optional, and kept in this browser. */}
+            <div className="mb-3 flex flex-wrap items-center gap-x-2 text-ui-2xs text-onbrand-soft">
+              <span>
+                Buying for <strong className="font-bold text-onbrand">{buyer ? `${buyer.name}, ${buyer.state}` : "any agency"}</strong>
+              </span>
+              <button type="button" onClick={() => setPicking(!picking)} aria-expanded={picking} className="inline-flex min-h-[44px] items-center px-1 font-bold text-onbrand underline underline-offset-4 hover:no-underline">
+                {picking ? "Close" : buyer ? "Change" : "Select your agency"}
+              </button>
+            </div>
+            <SearchFrame working={busy}>
               <form
-                className="flex flex-col gap-2 bg-[#fff] p-1.5 focus-within:outline focus-within:outline-4 focus-within:outline-focus sm:flex-row sm:items-center sm:pl-4"
+                className="flex flex-col gap-2 bg-white p-1.5 focus-within:outline focus-within:outline-4 focus-within:outline-focus sm:flex-row sm:items-center sm:pl-4"
                 onSubmit={(e) => {
                   e.preventDefault();
                   submit(text);
                 }}
               >
                 <div className="flex min-w-0 flex-1 items-center gap-2 pl-2.5 sm:pl-0">
-                  <Search className="h-5 w-5 shrink-0 text-[#6B7686]" />
+                  <Search className="h-5 w-5 shrink-0 text-base-dark" />
                   <input
                     ref={input}
                     value={text}
                     onChange={(e) => setText(e.target.value)}
                     placeholder="What do you need to buy?"
-                    className="min-w-0 flex-1 !border-0 !bg-[#fff] !px-1 !py-3.5 !text-body-sm !text-[#1B1B1B] !shadow-none !outline-none !ring-0 placeholder:!text-[#71767A]"
+                    className="min-w-0 flex-1 !border-0 !bg-white !px-1 !py-3.5 !text-body-sm !text-ink !shadow-none !outline-none !ring-0 placeholder:!text-base-dark"
                     aria-label="What are you looking to buy?"
                   />
                 </div>
                 <button
                   type="submit"
                   disabled={busy}
-                  className="inline-flex shrink-0 items-center justify-center gap-1.5 self-stretch bg-[#13294B] px-5 py-3.5 text-ui-xs font-bold text-[#fff] transition hover:bg-[#0B1E38] active:bg-black disabled:opacity-70 sm:px-7 sm:py-0"
+                  className="inline-flex shrink-0 items-center justify-center gap-1.5 self-stretch bg-primary px-5 py-3.5 text-ui-xs font-bold text-white transition hover:bg-primary-dark active:bg-primary-darker disabled:opacity-70 sm:px-6 sm:py-0"
                 >
-                  {busy ? "Searching…" : "Start"} <Arrow className="hidden h-4 w-4 sm:block" />
+                  {busy ? "Checking…" : "Find how to buy it"} <Arrow className="hidden h-4 w-4 sm:block" />
                 </button>
               </form>
-            </DimensionFrame>
+            </SearchFrame>
+            {totals && <p className="mt-4 text-center text-ui-3xs tabular-nums text-onbrand-soft">Checks {totals.contracts.toLocaleString()} current contracts from {totals.suppliers.toLocaleString()} suppliers</p>}
           </div>
-          <div className="mx-auto mt-7 flex max-w-3xl flex-wrap justify-center gap-2.5">
+          {picking && (
+            <div className="mt-4 text-left">
+              <BuyerPicker compact onDone={() => setPicking(false)} onClose={() => setPicking(false)} />
+            </div>
+          )}
+          <div className="mt-6 flex flex-wrap justify-center gap-2.5">
             {EXAMPLES.map((e) => (
               <button
                 key={e}
                 onClick={() => submit(e)}
                 disabled={busy}
-                className="inline-flex items-center gap-2 rounded-full border border-[rgba(255,255,255,0.4)] bg-[rgba(255,255,255,0.05)] px-3.5 py-1.5 text-ui-2xs text-[#fff] transition hover:border-[rgba(255,255,255,0.8)] hover:bg-[rgba(255,255,255,0.15)] disabled:opacity-60"
+                className="inline-flex min-h-[40px] items-center rounded-full border border-onbrand/40 bg-onbrand/5 px-3.5 text-ui-2xs text-onbrand transition hover:border-onbrand/80 hover:bg-onbrand/15 disabled:opacity-60"
               >
                 {e}
               </button>
             ))}
           </div>
-          {/* Who's buying: optional, kept in this browser, and it decides which contracts show as usable. */}
-          <div className="mx-auto mt-7 flex max-w-3xl flex-wrap items-center justify-center gap-x-3 gap-y-2 text-[13px] text-[#D3E3F6]">
-            {db.session.buyer && (
-              <span>
-                Buying for <strong className="font-bold text-[#fff]">{db.session.buyer.name}, {db.session.buyer.state}</strong>
-              </span>
-            )}
-            <button
-              type="button"
-              onClick={() => setPicking(!picking)}
-              aria-expanded={picking}
-              className="inline-flex min-h-[44px] items-center border border-[rgba(255,255,255,0.6)] px-3.5 text-ui-2xs font-bold text-[#fff] hover:bg-[rgba(255,255,255,0.15)]"
-            >
-              {picking ? "Close" : db.session.buyer ? "Change agency" : "Select your agency"}
-            </button>
-          </div>
-          {picking && (
-            <div className="mx-auto mt-4 max-w-3xl text-left">
-              <BuyerPicker compact onDone={() => setPicking(false)} onClose={() => setPicking(false)} />
-            </div>
-          )}
           <div className="mx-auto mt-3 max-w-xl">
             <ErrorNote message={error} />
           </div>
         </div>
       </section>
 
-
-      {/* How it works, shown rather than told. */}
-      <section className="mt-12 grid grid-cols-1 items-center gap-10 border border-base-lighter bg-white p-6 sm:p-10 md:grid-cols-[minmax(0,1fr)_minmax(0,1.05fr)]">
+      {/* What comes back, shown rather than told. */}
+      <section className="mt-14 grid grid-cols-1 items-center gap-10 md:grid-cols-[minmax(0,1fr)_minmax(0,1.1fr)] md:gap-14">
         <div>
-          <Annotation fig={3}>One request, every contract</Annotation>
-          <h2 className="mt-3 text-[1.9rem] font-bold leading-tight text-ink">Stop checking five portals for the same folding table.</h2>
-          <p className="mt-3 text-[15px] leading-relaxed text-slate">
-            One search, every contract side by side, minus the ones your agency can't use.
+          <h2 className="text-heading-xl font-bold leading-tight text-ink">One request in. The answer and the paperwork out.</h2>
+          <p className="mt-3 text-body-sm leading-relaxed text-base-darker">
+            Agora reads the request, checks the agency&apos;s buying rules and the contracts it can use, and drafts what the purchase needs.
           </p>
-          <dl className="mt-6 grid grid-cols-3 border border-base-lighter">
-            {[
-              [n(contractCount), "contracts"],
-              [n(suppliers), "suppliers"],
-              [n(products), "products"],
-            ].map(([n, label], i) => (
-              <div key={label} className={`flex flex-col-reverse px-4 py-3 ${i ? "border-l border-base-lighter" : ""}`}>
-                <dt className="font-mono text-[11px] uppercase tracking-[0.14em] text-base-dark">{label}</dt>
-                <dd className="text-2xl font-bold tabular-nums tracking-tight text-ink">{n}</dd>
-              </div>
-            ))}
-          </dl>
+          <p className="mt-3 text-body-sm leading-relaxed text-base-darker">When purchasing has to step in, the request reaches them with the details already filled in.</p>
+          <Link href="/guide#verdict" className="mt-3 inline-flex min-h-[44px] items-center gap-1 text-ui-xs font-bold text-primary hover:underline">
+            See the four possible answers <Arrow className="h-4 w-4" />
+          </Link>
         </div>
-        {preview.length > 0 && <HeroPreview rows={preview} contractCount={contractCount} onRun={() => submit("40 folding tables for the rec center")} />}
+        <HeroPreview db={db} onRun={() => submit(EXAMPLE_REQUEST)} />
       </section>
 
+      {/* For anyone who would rather look around: one row. */}
       <section className="mt-14">
         <div className="flex items-end justify-between gap-4">
-          <div>
-            <Annotation fig={4}>Categories</Annotation>
-            <h2 className="mt-2 text-xl font-bold tracking-tight text-ink">Browse by category</h2>
-          </div>
-          <Link href="/browse" className="text-sm font-semibold text-primary hover:underline">
+          <h2 className="text-heading-lg font-bold text-ink">Browse by category</h2>
+          <Link href="/browse" className="text-ui-xs font-bold text-primary hover:underline">
             See everything
           </Link>
         </div>
         <div className="mt-4 grid grid-cols-2 border-l border-t border-base-lighter sm:grid-cols-3 lg:grid-cols-6">
-          {CATEGORIES.map((c) => ({ c, count: new Set(db.listings.filter((l) => l.category === c).map((l) => l.family ?? l.id)).size + (totals?.categories.find((x) => x.name === c)?.products ?? 0) })).filter((x) => x.count > 0).map(({ c, count }) => {
-            return (
-              <Link
-                key={c}
-                href={`/browse?cat=${encodeURIComponent(c)}`}
-                className="group flex flex-col justify-between gap-6 border-b border-r border-base-lighter bg-white p-4 no-underline transition-colors hover:bg-primary-lighter/40"
-              >
-                <CategoryIcon category={c} size="md" />
-                <span className="min-w-0">
-                  <span className="block truncate text-sm font-semibold text-ink group-hover:text-primary">{c}</span>
-                  <span className="mt-0.5 block font-mono text-[11px] uppercase tracking-[0.12em] text-base-dark">
-                    {count.toLocaleString()} products
-                  </span>
-                </span>
-              </Link>
-            );
-          })}
+          {categories.map(({ c, count }) => (
+            <Link key={c} href={`/browse?cat=${encodeURIComponent(c)}`} className="group border-b border-r border-base-lighter bg-white px-4 py-3.5 no-underline hover:bg-primary-lighter/40">
+              <span className="block text-ui-2xs font-bold text-ink group-hover:text-primary">{c}</span>
+              <span className="block text-ui-3xs tabular-nums text-base-dark">{count.toLocaleString()} products</span>
+            </Link>
+          ))}
         </div>
       </section>
-
-      {/* What we sell on top of the free marketplace: one product per side. */}
-      <section className="relative mt-14 overflow-hidden bg-[#0F3D73] bg-[linear-gradient(rgba(255,255,255,0.05)_1px,transparent_1px),linear-gradient(90deg,rgba(255,255,255,0.05)_1px,transparent_1px)] bg-[length:16px_16px] p-8 text-[#fff] sm:p-10">
-        <div className="max-w-2xl">
-          <Annotation fig={5} className="text-[#A8CBF2]">
-            Built on Agora
-          </Annotation>
-          <h2 className="mt-3 text-[1.8rem] font-bold leading-tight">A marketplace for your city. A storefront for your company.</h2>
-          <p className="mt-3 text-[15px] leading-relaxed text-[#D3E3F6]">Searching is free.</p>
-        </div>
-        <div className="mt-6">
-          <TwoProducts dark />
-        </div>
-        <Link href="/marketplaces/riverbend" className="mt-5 inline-flex items-center gap-1 text-sm font-semibold text-[#fff] hover:underline">
-          Open Riverbend's city marketplace <Arrow className="h-4 w-4" />
-        </Link>
-      </section>
-
     </div>
   );
 }

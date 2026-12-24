@@ -17,7 +17,7 @@ import type { AccessStatus, ContractDetail, ContractItem } from "@/lib/contracts
 import type { BriefField, ContractAnswer, ContractBrief, Passage } from "@/lib/docs";
 import { stateName } from "@/lib/vehicles";
 
-const label = "font-mono text-[11px] uppercase tracking-[0.14em]";
+const label = "eyebrow";
 
 const ACCESS_LINE: Record<AccessStatus, (c: ContractDetail) => { type: "success" | "warning" | "error" | "info"; heading: string }> = {
   open: (c) => ({ type: "success", heading: c.buyer ? `${c.buyer} can use this contract` : "Open to state and local governments" }),
@@ -173,13 +173,13 @@ export default function ContractPage() {
           </dl>
           {c.state_rule && (
             <div>
-              <h2 className="text-ui-2xs font-bold uppercase tracking-label text-base-dark">Your state's rules on co-op contracts</h2>
+              <h2 className="eyebrow text-base-dark">Your state's rules on co-op contracts</h2>
               <StateRuleNote rule={c.state_rule} />
             </div>
           )}
           {c.related.length > 0 && (
             <div>
-              <h2 className="text-ui-2xs font-bold uppercase tracking-label text-base-dark">Other contracts {c.supplier} holds</h2>
+              <h2 className="eyebrow text-base-dark">Other contracts {c.supplier} holds</h2>
               <ul className="mt-2 space-y-2">
                 {c.related.map((r) => (
                   <li key={r.id} className="text-ui-xs">
@@ -529,7 +529,7 @@ function Documents({ c, asking }: { c: ContractDetail; asking: { q: string; n: n
                 Ask about this contract
               </label>
               <input id="ask-this-contract" type="text" value={text} maxLength={400} onChange={(e) => setText(e.target.value)} placeholder="Ask what the contract says" className="h-11 min-w-0 flex-1 !rounded-none !border-0 bg-transparent px-3.5 text-sm text-ink !shadow-none outline-none" />
-              <button type="submit" disabled={busy !== null || !text.trim()} className="h-11 bg-[#162E51] px-4 text-sm font-bold text-white disabled:opacity-60">
+              <button type="submit" disabled={busy !== null || !text.trim()} className="h-11 bg-primary px-4 text-sm font-bold text-white hover:bg-primary-dark active:bg-primary-darker disabled:opacity-60">
                 Ask →
               </button>
             </form>

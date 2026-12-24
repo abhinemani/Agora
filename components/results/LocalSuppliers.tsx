@@ -39,7 +39,7 @@ export function LocalSuppliers({ data, texas }: { data: { hits: LocalSupplierHit
         {data.hits.map((h) => (
           <li key={h.supplier_id} className="flex flex-col rounded-lg border-2 border-base-lighter bg-white p-4">
             <div className="flex flex-wrap items-baseline justify-between gap-2">
-              <Link href={`/storefronts/${h.supplier_id}`} className="text-[15px] font-bold text-navy hover:text-maroon">
+              <Link href={`/storefronts/${h.supplier_id}`} className="text-ui-xs font-bold text-navy hover:text-maroon">
                 {h.name}
               </Link>
               <span className="text-xs text-slate">

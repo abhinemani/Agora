@@ -8,7 +8,7 @@ import { post, useStore } from "@/components/store";
 import { ErrorNote } from "@/components/ui";
 import type { ContractAnswer, ReadableContract } from "@/lib/docs";
 
-const label = "font-mono text-[11px] uppercase tracking-[0.14em]";
+const label = "eyebrow";
 const SUGGESTED = ["Does this cover installation?", "Who is eligible to order under it?", "When does it end, and can it be renewed?", "What are the payment terms?"];
 // A price file lists items and prices and says nothing about terms, so it gets questions it can answer.
 const SUGGESTED_PRICES = ["What does this price file cover?", "What date are these prices from?", "Are these net, list or awarded prices?"];
@@ -142,7 +142,7 @@ export default function AskContract() {
                         </div>
                       </div>
                       <div className="flex items-start gap-3.5">
-                        <span aria-hidden className="relative mt-1 h-[9px] w-[9px] shrink-0 bg-[#162E51] shadow-[0_0_0_5px_rgb(var(--us-white))]" />
+                        <span aria-hidden className="relative mt-1 h-[9px] w-[9px] shrink-0 bg-primary-darker shadow-[0_0_0_5px_rgb(var(--us-white))]" />
                         <div className="min-w-0 flex-1 space-y-2.5">
                           <div className={`${label} text-primary`}>Your shopper</div>
                           {t.error && <p className="text-sm text-ink">{t.error}</p>}
@@ -199,7 +199,7 @@ export default function AskContract() {
                       Ask about this contract
                     </label>
                     <input id="ask-contract" type="text" value={text} maxLength={400} onChange={(e) => setText(e.target.value)} placeholder="Ask what the contract says" className="h-11 min-w-0 flex-1 !rounded-none !border-0 bg-transparent px-3.5 text-sm text-ink !shadow-none outline-none" />
-                    <button type="submit" disabled={busy || !text.trim()} className="h-11 bg-[#162E51] px-4 text-sm font-bold text-white disabled:opacity-60">
+                    <button type="submit" disabled={busy || !text.trim()} className="h-11 bg-primary px-4 text-sm font-bold text-white hover:bg-primary-dark active:bg-primary-darker disabled:opacity-60">
                       Ask →
                     </button>
                   </form>

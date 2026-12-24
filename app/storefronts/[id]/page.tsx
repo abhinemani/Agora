@@ -72,7 +72,7 @@ export default function SupplierStorefront() {
             {profile && (
               <div className="absolute inset-y-0 right-0 hidden items-center gap-2 pr-8 opacity-90 sm:flex">
                 {lines.slice(0, 6).map((n) => (
-                  <span key={n} className="rounded-full bg-[#fff]/15 px-3 py-1 text-[11px] font-semibold text-[#fff] ring-1 ring-[#fff]/25">
+                  <span key={n} className="rounded-full bg-onbrand/15 px-3 py-1 text-ui-4xs font-semibold text-onbrand ring-1 ring-onbrand/25">
                     {n}
                   </span>
                 ))}
@@ -81,15 +81,15 @@ export default function SupplierStorefront() {
           </div>
           <div className="flex flex-wrap items-end justify-between gap-6 px-6 pb-6 sm:px-8">
             <div className="relative z-10 -mt-9 min-w-0 max-w-2xl">
-              <span className="grid h-[72px] w-[72px] place-items-center rounded-2xl border-4 border-white text-3xl font-extrabold text-[#fff] shadow-sm" style={{ background: color }}>
+              <span className="grid h-[72px] w-[72px] place-items-center rounded-2xl border-4 border-white text-3xl font-extrabold text-onbrand shadow-sm" style={{ background: color }}>
                 {s.name[0]}
               </span>
-              <div className="mt-3 flex items-center gap-2 text-[11px] font-extrabold uppercase text-maroon/80">
+              <div className="mt-3 flex items-center gap-2 eyebrow text-primary">
                 Storefront
-                {profile && (s.edge_tier === "position" || (s.plan ?? "basic") !== "basic") && <span className="rounded bg-success-lighter px-1.5 py-0.5 text-[10px] tracking-normal text-success-darker normal-case">Featured</span>}
+                {profile && (s.edge_tier === "position" || (s.plan ?? "basic") !== "basic") && <span className="rounded bg-success-lighter px-1.5 py-0.5 text-ui-4xs tracking-normal text-success-darker normal-case">Featured</span>}
               </div>
-              <h1 className="mt-1 text-[2.1rem] font-extrabold leading-tight text-navy">{s.name}</h1>
-              {profile && <p className="mt-1 text-[15px] text-slate">{profile.tagline}</p>}
+              <h1 className="mt-1 text-heading-xl font-extrabold leading-tight text-navy">{s.name}</h1>
+              {profile && <p className="mt-1 text-ui-xs text-slate">{profile.tagline}</p>}
               <div className="mt-2 flex flex-wrap items-center gap-x-3 gap-y-1 text-sm text-slate">
                 {s.city && (
                   <span>
@@ -128,7 +128,7 @@ export default function SupplierStorefront() {
         <section className={lines.length ? "grid gap-8 lg:grid-cols-[1fr_1.4fr]" : "max-w-2xl"}>
           <div>
             <h2 className="text-xl font-extrabold tracking-tight text-navy">About</h2>
-            <p className="mt-2 text-[15px] leading-relaxed text-slate">{profile.about}</p>
+            <p className="mt-2 text-ui-xs leading-relaxed text-slate">{profile.about}</p>
             <a href={!lines.length && s.services?.length ? "#services" : "#ways-to-buy"} className="mt-4 inline-flex rounded-lg bg-maroon px-4 py-2.5 text-sm font-bold text-white hover:bg-maroon-600">
               {!lines.length && s.services?.length ? "See services" : "See ways to buy"}
             </a>
@@ -150,7 +150,7 @@ export default function SupplierStorefront() {
                   >
                     <span className="block h-1.5 w-8 rounded-full" style={{ background: lineColor(n) }} />
                     <span className="mt-2 block text-sm font-semibold leading-snug text-navy">{n}</span>
-                    <span className="block text-[11px] text-slate">
+                    <span className="block text-ui-4xs text-slate">
                       {ps.length} product{ps.length === 1 ? "" : "s"} · from {money(Math.min(...ps.map((p) => p.from)), false)}
                     </span>
                   </button>
@@ -175,19 +175,19 @@ export default function SupplierStorefront() {
               >
                 <div className="flex h-24 items-center justify-between border-b border-base-lighter bg-primary-lighter/25 px-5">
                   <CategoryIcon category={p.l.category} size="md" />
-                  <span className="rounded-full bg-white/80 px-2.5 py-1 text-[11px] font-semibold" style={{ color: lineColor(p.line) }}>
+                  <span className="rounded-full bg-white/80 px-2.5 py-1 text-ui-4xs font-semibold" style={{ color: lineColor(p.line) }}>
                     {p.line}
                   </span>
                 </div>
                 <div className="flex flex-1 flex-col p-5">
-                  <div className="text-[16px] font-bold leading-snug text-navy group-hover:text-maroon">{nameOf(p)}</div>
+                  <div className="text-body-sm font-bold leading-snug text-navy group-hover:text-maroon">{nameOf(p)}</div>
                   {p.l.detail && <p className="mt-1 line-clamp-2 text-xs text-slate">{p.l.detail}</p>}
                   <div className="mt-auto flex items-end justify-between pt-4">
                     <SourcePill source={p.l.source} contractId={p.l.contract_id} />
                     <span className="text-sm font-extrabold tabular-nums text-navy">
                       {p.tiers > 1 ? "from " : ""}
                       {money(p.from)}
-                      <span className="text-[11px] font-medium text-slate"> / {p.l.unit}</span>
+                      <span className="text-ui-4xs font-medium text-slate"> / {p.l.unit}</span>
                     </span>
                   </div>
                 </div>
@@ -267,17 +267,17 @@ export default function SupplierStorefront() {
                   <CategoryIcon category={p.l.category} size="sm" />
                   <SourcePill source={p.l.source} contractId={p.l.contract_id} />
                 </div>
-                <div className="mt-3 line-clamp-2 text-[15px] font-bold leading-snug text-navy">{nameOf(p)}</div>
+                <div className="mt-3 line-clamp-2 text-ui-xs font-bold leading-snug text-navy">{nameOf(p)}</div>
                 {p.l.detail && <p className="mt-1 line-clamp-2 text-xs text-slate">{p.l.detail}</p>}
                 <div className="mt-auto flex items-end justify-between gap-2 pt-3">
-                  <span className="truncate text-[11px]" style={{ color: lineColor(p.line) }}>
+                  <span className="truncate text-ui-4xs" style={{ color: lineColor(p.line) }}>
                     {p.line}
                     {p.tiers > 1 ? ` · ${p.tiers} tiers` : ""}
                   </span>
                   <span className="shrink-0 text-sm font-extrabold tabular-nums text-navy">
                     {p.tiers > 1 ? "from " : ""}
                     {money(p.from)}
-                    <span className="text-[11px] font-medium text-slate"> / {p.l.unit}</span>
+                    <span className="text-ui-4xs font-medium text-slate"> / {p.l.unit}</span>
                   </span>
                 </div>
               </Link>
@@ -337,7 +337,7 @@ function ContractCard({ c }: { c: Contract }) {
         <span className="font-semibold text-navy">{c.vehicle ?? c.owner}</span>
         <span className="font-mono text-xs text-slate">{c.contract_number}</span>
         <SourcePill source={c.source} contractId={c.id} />
-        {expired && <span className="rounded bg-error-lighter px-1.5 py-0.5 text-[10px] font-bold text-error-dark">Expired</span>}
+        {expired && <span className="rounded bg-error-lighter px-1.5 py-0.5 text-ui-4xs font-bold text-error-dark">Expired</span>}
       </div>
       <div className="mt-1 text-sm text-navy">{c.title}</div>
       <div className="mt-1 text-xs text-slate">
@@ -351,7 +351,7 @@ function ContractCard({ c }: { c: Contract }) {
             <span
               key={st}
               title={stateName(st)}
-              className={`rounded px-1.5 py-0.5 font-mono text-[10px] font-semibold ${buyer?.state === st ? "bg-maroon text-white" : "bg-primary-lighter text-base-dark"}`}
+              className={`rounded px-1.5 py-0.5 font-mono text-ui-4xs font-semibold ${buyer?.state === st ? "bg-maroon text-white" : "bg-primary-lighter text-base-dark"}`}
             >
               {st}
             </span>

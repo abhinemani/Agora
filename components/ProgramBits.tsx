@@ -25,7 +25,7 @@ export function ProgramMark({ p, size = "md" }: { p: Pick<ProgramSummary, "name"
   const box = size === "lg" ? "h-[72px] w-[72px] rounded-2xl border-4 border-white shadow-sm" : "h-11 w-11 rounded-xl";
   const text = size === "lg" ? (mark.length > 2 ? "text-xl" : "text-2xl") : mark.length > 2 ? "text-xs" : "text-base";
   return (
-    <span className={`grid shrink-0 place-items-center font-extrabold tracking-tight text-[#fff] ${box} ${text}`} style={{ background: programColor(p) }}>
+    <span className={`grid shrink-0 place-items-center font-extrabold tracking-tight text-onbrand ${box} ${text}`} style={{ background: programColor(p) }}>
       {mark}
     </span>
   );
@@ -34,9 +34,9 @@ export function ProgramMark({ p, size = "md" }: { p: Pick<ProgramSummary, "name"
 export function ProgramKindTag({ p }: { p: Pick<ProgramSummary, "kind" | "trx"> }) {
   if (p.trx)
     return (
-      <span className="rounded bg-success-lighter px-1.5 py-0.5 text-[10px] font-bold text-success-darker" title="A state program on TRX, which Sovra supports. Agora lists it ahead of co-op contracts for that state's buyers.">
+      <span className="rounded bg-success-lighter px-1.5 py-0.5 text-ui-4xs font-bold text-success-darker" title="A state program on TRX, which Sovra supports. Agora lists it ahead of co-op contracts for that state's buyers.">
         State program · TRX
       </span>
     );
-  return <span className="rounded bg-primary-lighter px-1.5 py-0.5 text-[10px] font-bold text-primary-darker">{p.kind === "state" ? "State program" : "Cooperative"}</span>;
+  return <span className="rounded bg-primary-lighter px-1.5 py-0.5 text-ui-4xs font-bold text-primary-darker">{p.kind === "state" ? "State program" : "Cooperative"}</span>;
 }

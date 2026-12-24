@@ -19,7 +19,7 @@ export default function Marketplaces() {
   return (
     <div className="space-y-12 pb-8">
       <div className="max-w-2xl pt-6">
-        <div className="text-[11px] font-extrabold uppercase text-maroon/80">City marketplaces</div>
+        <div className="eyebrow text-primary">City marketplaces</div>
         <h1 className="mt-3 text-[clamp(2rem,4vw,2.8rem)] font-extrabold leading-[1.1] text-navy">Agora, as your city's own marketplace.</h1>
         <p className="mt-3 text-base leading-relaxed text-slate">
           Anyone can search Agora for free. A city marketplace is a white-labeled Agora that a city, county, or district runs for its own staff: its contracts, its rules, its
@@ -32,10 +32,10 @@ export default function Marketplaces() {
           const body = (
             <>
               <div className="flex items-start justify-between gap-3">
-                <span className="grid h-11 w-11 place-items-center rounded-xl text-lg font-extrabold text-[#fff]" style={{ background: s.color }}>
+                <span className="grid h-11 w-11 place-items-center rounded-xl text-lg font-extrabold text-onbrand" style={{ background: s.color }}>
                   {s.name.replace(/^(City|Town) of /, "")[0]}
                 </span>
-                <span className={`rounded-md px-2 py-1 text-[10px] font-bold ${s.live ? "bg-success-lighter text-success-darker" : "bg-primary-lighter text-base-dark"}`}>{s.live ? "Live" : "Available"}</span>
+                <span className={`rounded-md px-2 py-1 text-ui-4xs font-bold ${s.live ? "bg-success-lighter text-success-darker" : "bg-primary-lighter text-base-dark"}`}>{s.live ? "Live" : "Available"}</span>
               </div>
               <div className="mt-5 text-lg font-bold tracking-tight text-navy">{s.name}</div>
               <div className="text-xs text-slate">{s.where}</div>

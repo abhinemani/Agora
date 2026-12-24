@@ -7,7 +7,7 @@ import type { ReactNode } from "react";
 import type { FundingAnswer } from "@/lib/types";
 import type { RankedOther, Verdict, VerdictKind } from "@/lib/verdict";
 
-const label = "font-mono text-[10.5px] uppercase tracking-[0.12em]";
+const label = "eyebrow";
 
 const TONE: Record<VerdictKind, { bar: string; tag: string }> = {
   staff: { bar: "border-success-dark", tag: "bg-success-lighter text-success-darker" },
@@ -95,7 +95,7 @@ export function VerdictCard({
                   disabled={busy}
                   aria-pressed={funding === a}
                   onClick={() => onFunding(a)}
-                  className={`-ml-px min-h-[40px] border px-3.5 text-ui-xs font-bold first:ml-0 disabled:opacity-60 ${funding === a ? "border-[#162E51] bg-[#162E51] text-white" : "border-base-light bg-white text-primary hover:bg-primary-lighter/40"}`}
+                  className={`-ml-px min-h-[40px] border px-3.5 text-ui-xs font-bold first:ml-0 disabled:opacity-60 ${funding === a ? "border-primary bg-primary text-white" : "border-base-light bg-white text-primary hover:bg-primary-lighter/40"}`}
                 >
                   {FUNDING_LABEL[a]}
                 </button>

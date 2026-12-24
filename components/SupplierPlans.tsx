@@ -49,7 +49,7 @@ export function SupplierPlans({ s }: { s: Supplier }) {
             const on = plan === k;
             return (
               <div key={k} className={`flex flex-col border p-5 ${on ? "border-ink" : "border-base-lighter"}`}>
-                <div className="text-ui-3xs uppercase tracking-label text-base-dark">{on ? "Your plan" : k === "basic" ? "Free" : "Paid"}</div>
+                <div className="eyebrow text-base-dark">{on ? "Your plan" : k === "basic" ? "Free" : "Paid"}</div>
                 <div className="mt-1 text-body-md font-semibold text-ink">{p.name}</div>
                 <div className="mt-1 text-heading-lg font-light text-ink">{p.price ? `${money(p.price, false)}/yr` : "Free"}</div>
                 <ul className="mt-3 flex-1 space-y-1 text-ui-2xs text-base-darker">

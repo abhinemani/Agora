@@ -10,7 +10,7 @@ import { VerdictCard } from "./VerdictCard";
 import { money } from "./ui";
 import type { Packet } from "@/lib/packet";
 
-const label = "font-mono text-[10.5px] uppercase tracking-[0.12em]";
+const label = "eyebrow";
 export const longDate = (d: string) => new Date(d).toLocaleDateString("en-US", { month: "long", day: "numeric", year: "numeric" });
 
 function Section({ title, children, className = "" }: { title: string; children: ReactNode; className?: string }) {
@@ -26,7 +26,7 @@ export function PacketView({ packet: p, byline, tools, drafts }: { packet: Packe
   const r = p.route;
   return (
     <article className="packet space-y-7" aria-label="Purchase packet">
-      <header className="border-b-2 border-[#162E51] pb-4">
+      <header className="border-b-2 border-primary-darker pb-4">
         <div className={`${label} text-primary`}>Purchase packet</div>
         <h1 className="mt-1 font-heading text-heading-xl font-bold leading-tight text-ink">
           {p.request.quantity.toLocaleString("en-US")} × {p.request.item}
@@ -158,7 +158,7 @@ export function DraftText({ title, text }: { title: string; text: string }) {
   return (
     <div className="packet-draft mb-5 border border-base-light bg-white px-4 py-3">
       <h3 className="mb-2 text-sm font-bold text-ink">{title}</h3>
-      <pre className="whitespace-pre-wrap font-mono text-[12px] leading-relaxed text-ink">{text}</pre>
+      <pre className="whitespace-pre-wrap font-mono text-ui-4xs leading-relaxed text-ink">{text}</pre>
     </div>
   );
 }

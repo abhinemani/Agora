@@ -35,13 +35,13 @@ export function TwoProducts({ dark = false }: { dark?: boolean }) {
           <Link
             key={i.title}
             href={i.href}
-            className={`flex flex-col p-5 no-underline transition ${dark ? "border border-[rgba(255,255,255,0.25)] bg-[#0F3D73] hover:border-[rgba(255,255,255,0.6)]" : "border border-base-lighter hover:border-primary-light"}`}
+            className={`flex flex-col p-5 no-underline transition ${dark ? "border border-onbrand/25 bg-brand hover:border-onbrand/60" : "border border-base-lighter hover:border-primary-light"}`}
           >
-            <div className={`font-mono text-[11px] uppercase tracking-[0.14em] ${dark ? "text-[#A8CBF2]" : "text-primary"}`}>{i.eyebrow}</div>
-            <div className={`mt-2 text-lg font-bold tracking-tight ${dark ? "text-[#fff]" : "text-ink"}`}>{i.title}</div>
-            <p className={`mt-1 text-sm leading-relaxed ${dark ? "text-[#D3E3F6]" : "text-base-dark"}`}>{i.body}</p>
-            <div className={`mt-3 text-xs ${dark ? "text-[#BFD5EE]" : "text-base-dark"}`}>{i.price}</div>
-            <div className={`mt-4 text-sm font-semibold ${dark ? "text-[#fff]" : "text-primary"}`}>{i.cta} →</div>
+            <div className={`eyebrow ${dark ? "text-onbrand-soft" : "text-primary"}`}>{i.eyebrow}</div>
+            <div className={`mt-2 text-lg font-bold tracking-tight ${dark ? "text-onbrand" : "text-ink"}`}>{i.title}</div>
+            <p className={`mt-1 text-sm leading-relaxed ${dark ? "text-onbrand-soft" : "text-base-dark"}`}>{i.body}</p>
+            <div className={`mt-3 text-xs ${dark ? "text-onbrand-soft" : "text-base-dark"}`}>{i.price}</div>
+            <div className={`mt-4 text-sm font-semibold ${dark ? "text-onbrand" : "text-primary"}`}>{i.cta} →</div>
           </Link>
         ))}
       </div>

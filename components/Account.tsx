@@ -77,9 +77,9 @@ export function AuthDialog() {
   return (
     <div className="fixed inset-0 z-50 grid place-items-center overflow-y-auto bg-[rgba(15,30,56,0.55)] p-4" onMouseDown={(e) => e.target === e.currentTarget && dismiss()}>
       <div role="dialog" aria-modal="true" aria-labelledby="auth-title" className="w-full max-w-md border border-primary-darker bg-white shadow-3">
-        <div className="flex items-center gap-3 bg-[#0F3D73] px-5 py-4">
+        <div className="flex items-center gap-3 bg-brand px-5 py-4">
           <Mark className="h-8 w-8" onDark working={busy} />
-          <h2 id="auth-title" className="font-heading text-lg font-bold text-white">
+          <h2 id="auth-title" className="font-heading text-lg font-bold text-onbrand">
             {notice ? "Check your email" : mode === "signin" ? "Sign in to Agora" : mode === "signup" ? "Create your Agora account" : "Reset your password"}
           </h2>
         </div>
@@ -131,7 +131,7 @@ export function AuthDialog() {
               <div className="mt-1 space-y-1">
                 {ROLE_CHOICES.map((r) => (
                   <label key={r.id} className="flex min-h-[36px] cursor-pointer items-center gap-2.5 text-sm text-ink">
-                    <input type="radio" name="account-role" checked={form.role === r.id} onChange={() => setForm({ ...form, role: r.id })} className="h-4 w-4 accent-[#162E51]" />
+                    <input type="radio" name="account-role" checked={form.role === r.id} onChange={() => setForm({ ...form, role: r.id })} className="h-4 w-4 accent-primary" />
                     {r.label}
                   </label>
                 ))}
@@ -186,9 +186,9 @@ export function AccountGate({ children }: { children: React.ReactNode }) {
   if (!db) return <Loading />;
   return (
     <div className="mx-auto max-w-xl border border-primary-darker bg-white">
-      <div className="flex items-center gap-3 bg-[#0F3D73] px-5 py-4">
+      <div className="flex items-center gap-3 bg-brand px-5 py-4">
         <Mark className="h-8 w-8" onDark />
-        <h1 className="font-heading text-lg font-bold text-white">This part of Agora needs an account</h1>
+        <h1 className="font-heading text-lg font-bold text-onbrand">This part of Agora needs an account</h1>
       </div>
       <div className="space-y-3 px-5 py-5">
         <p className="text-sm text-ink">Sign in or create a free account to {need[1]}. It keeps your carts, orders and paperwork with you and your agency.</p>

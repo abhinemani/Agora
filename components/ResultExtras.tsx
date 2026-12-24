@@ -110,7 +110,7 @@ export function NextSteps({ requestId }: { requestId: string }) {
         <div>
           <div className="text-sm font-semibold text-navy">RFP Lite</div>
           <div className="text-xs text-slate">Free. Agora drafts it from your request and the closest past solicitation.</div>
-          <div className={`mt-1 text-[11px] font-semibold ${left === 0 ? "text-maroon" : "text-slate"}`}>
+          <div className={`mt-1 text-ui-4xs font-semibold ${left === 0 ? "text-maroon" : "text-slate"}`}>
             {left === null ? "Unlimited on your plan" : left === 0 ? `All ${FREE_RFP_LIMIT} free RFPs used this year` : `${left} of ${FREE_RFP_LIMIT} free RFPs left this year`}
           </div>
         </div>

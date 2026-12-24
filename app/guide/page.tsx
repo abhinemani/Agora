@@ -121,7 +121,7 @@ export default function GuidePage() {
     [
       "Read the verdict",
       <>
-        Every request ends in one of four answers: <b>Staff can buy this</b>, <b>Needs quotes</b>, <b>Purchasing needs to act first</b> or <b>Goes to purchasing</b>. The card says why, names
+        <span id="verdict" className="scroll-mt-32" />Every request ends in one of four answers: <b>Staff can buy this</b>, <b>Needs quotes</b>, <b>Purchasing needs to act first</b> or <b>Goes to purchasing</b>. The card says why, names
         the rule that decided it and lists what happens next. It also asks whether grant or federal money pays for the purchase, because that can change the answer.
       </>,
     ],
@@ -155,7 +155,7 @@ export default function GuidePage() {
         <h1 className="font-heading text-heading-xl font-bold text-ink">Guide</h1>
         <div className="mt-3 max-w-[68ex] space-y-3 text-body-md text-base-darker">
           <p>
-            Agora answers one question for a local government: what is the easiest lawful way to buy this? It checks the agency&apos;s own contracts, its state&apos;s contracts and the
+            Agora answers one question for a local government: what is the easiest compliant way to buy this? It checks the agency&apos;s own contracts, its state&apos;s contracts and the
             national co-ops against the agency&apos;s buying rules, and ends every request in one of four answers.
           </p>
           <p>
@@ -388,7 +388,7 @@ export default function GuidePage() {
         </p>
         <div className="mt-3 overflow-x-auto border border-base-light bg-white">
           <table className="w-full min-w-[560px] text-left text-ui-xs">
-            <thead className="bg-base-lightest text-ui-3xs uppercase tracking-label text-base-dark">
+            <thead className="bg-base-lightest eyebrow text-base-dark">
               <tr>
                 <th className="px-3 py-2 font-bold">Program</th>
                 <th className="px-3 py-2 text-right font-bold">Contracts</th>

@@ -34,7 +34,7 @@ export function CoopMemberships({ onChange }: { onChange?: () => void }) {
   return (
     <div className="flex flex-wrap items-center gap-2 text-xs">
       <span className="font-semibold text-navy">{buyer.name}'s co-ops:</span>
-      <a href="/data#evidence" className="text-[10px] text-slate underline">how we know</a>
+      <a href="/data#evidence" className="text-ui-4xs text-slate underline">how we know</a>
       {!mine.length && (
         <span className="text-slate">
           none found on the rosters Agora holds{buyer.domain ? ` (${buyer.domain})` : ""}. That isn't proof it's not a member: TIPS, OMNIA and others don't publish full rosters.
@@ -45,11 +45,11 @@ export function CoopMemberships({ onChange }: { onChange?: () => void }) {
         return (
           <span key={m.coop_id} className="inline-flex h-8 items-center gap-2 rounded-md border border-base-lighter bg-white pl-3 pr-1">
             <span className="font-semibold text-navy">{coop?.name}</span>
-            <span className="text-[10px] text-slate" title={m.source === "detected" ? EVIDENCE_HINT[m.evidence ?? "list"] : undefined}>
+            <span className="text-ui-4xs text-slate" title={m.source === "detected" ? EVIDENCE_HINT[m.evidence ?? "list"] : undefined}>
               {m.source === "detected" ? `${EVIDENCE[m.evidence ?? "list"]}${m.member_id ? ` #${m.member_id}` : ""}${m.confirmed ? ", confirmed" : ""}` : "added"}
             </span>
             {m.source_url && (
-              <a href={m.source_url} target="_blank" rel="noreferrer" className="text-[10px] font-semibold text-primary">
+              <a href={m.source_url} target="_blank" rel="noreferrer" className="text-ui-4xs font-semibold text-primary">
                 source ↗
               </a>
             )}

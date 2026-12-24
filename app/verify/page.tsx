@@ -27,9 +27,9 @@ export default function Verify() {
 
   return (
     <div className="mx-auto max-w-xl border border-primary-darker bg-white">
-      <div className="flex items-center gap-3 bg-[#0F3D73] px-5 py-4">
+      <div className="flex items-center gap-3 bg-brand px-5 py-4">
         <Mark className="h-8 w-8" onDark working={state.status === "working"} />
-        <h1 className="font-heading text-lg font-bold text-white">{state.status === "done" ? "Your email is confirmed" : state.status === "failed" ? "That link didn't work" : "Confirming your email"}</h1>
+        <h1 className="font-heading text-lg font-bold text-onbrand">{state.status === "done" ? "Your email is confirmed" : state.status === "failed" ? "That link didn't work" : "Confirming your email"}</h1>
       </div>
       <div className="space-y-3 px-5 py-5">
         <p className="text-sm text-ink" aria-live="polite">

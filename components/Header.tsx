@@ -19,14 +19,11 @@ const ROLES: { id: Role; label: string; person: string; initials: string; home: 
 
 const NAV: Record<Role, { href: string; label: string }[]> = {
   buyer: [
-    { href: "/", label: "Search" },
-    { href: "/dive", label: "Shopper" },
-    { href: "/browse", label: "Browse" },
-    { href: "/storefronts", label: "Storefronts" },
-    { href: "/programs", label: "Programs" },
+    // Four on purpose: one place to start. The shopper tools, programs, storefronts and city marketplaces are in the footer.
+    { href: "/", label: "Buy" },
+    { href: "/requests", label: "My requests" },
     { href: "/contracts", label: "Contracts" },
-    { href: "/requests", label: "Requests" },
-    { href: "/marketplaces", label: "For cities" },
+    { href: "/browse", label: "Browse" },
   ],
   procurement: [
     { href: "/procurement", label: "Approvals" },
@@ -105,7 +102,7 @@ export function Header() {
   return (
     <header className={`sticky top-0 z-30 border-b border-base-lighter bg-white ${scrolled ? "shadow-1" : ""}`}>
       <div aria-hidden className="bp-ruler" />
-      <div className="mx-auto flex h-16 max-w-6xl md:h-20 items-stretch gap-4 px-4 sm:gap-8">
+      <div className="mx-auto flex h-16 max-w-6xl md:h-20 items-stretch gap-2 px-4 sm:gap-8">
         <Link href={current.home} className="flex items-center no-underline" aria-label="Agora home">
           <Logo />
         </Link>
@@ -212,7 +209,7 @@ export function Header() {
                   </>
                 )}
               </div>
-              <div className="px-4 pb-1 pt-2 text-ui-3xs uppercase tracking-label text-base-dark">View the demo as</div>
+              <div className="px-4 pb-1 pt-2 eyebrow text-base-dark">View the demo as</div>
               {ROLES.map((r) => (
                 <button
                   key={r.id}

@@ -100,13 +100,13 @@ export default function PriceListQueue() {
               <div className="min-w-0">
                 <div className="flex flex-wrap items-center gap-1.5 text-sm">
                   <span className="font-semibold text-navy">{d.supplier || "Unknown supplier"}</span>
-                  <span className="font-mono text-[11px] text-slate">
+                  <span className="font-mono text-ui-4xs text-slate">
                     {d.coop} {d.contract_number}
                   </span>
                   <Badge tone="neutral">{KIND[d.kind] ?? d.kind}</Badge>
                   {read && <Badge tone={read.status === "read" ? "green" : "amber"}>{read.message}</Badge>}
                 </div>
-                <div className="mt-0.5 truncate text-[11px] text-slate">
+                <div className="mt-0.5 truncate text-ui-4xs text-slate">
                   {d.label} ·{" "}
                   <a href={d.url} target="_blank" rel="noreferrer" className="text-primary">
                     open the original ↗
@@ -121,7 +121,7 @@ export default function PriceListQueue() {
                   {read ? "Read again" : "Read it"}
                 </Link>
               ) : (
-                <span className="text-[11px] text-slate" title="A document bundle: open it and upload the price file inside">
+                <span className="text-ui-4xs text-slate" title="A document bundle: open it and upload the price file inside">
                   Open and upload the price file inside
                 </span>
               )}

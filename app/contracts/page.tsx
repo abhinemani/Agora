@@ -236,7 +236,7 @@ function Facet({ title, items, value, onChange }: { title: string; items: { id: 
   if (!items.length) return null;
   return (
     <div>
-      <h2 className="mb-1.5 text-ui-2xs font-bold uppercase tracking-label text-base-dark">{title}</h2>
+      <h2 className="mb-1.5 eyebrow text-base-dark">{title}</h2>
       <ul className="space-y-0.5">
         {items.map((i) => {
           const on = value === i.id;

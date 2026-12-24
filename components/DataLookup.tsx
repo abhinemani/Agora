@@ -128,7 +128,7 @@ export function DataLookup() {
 
           <div className="mt-5 grid gap-5 sm:grid-cols-2">
             <div>
-              <div className="text-ui-3xs uppercase tracking-label text-base-dark">Co-ops ({gov.coops.length})</div>
+              <div className="eyebrow text-base-dark">Co-ops ({gov.coops.length})</div>
               {gov.coops.length ? (
                 <ul className="mt-2 space-y-1.5">
                   {gov.coops.map((c) => (
@@ -151,7 +151,7 @@ export function DataLookup() {
             <div className="space-y-4">
               {Object.keys(gov.routes).length > 0 && (
                 <div>
-                  <div className="text-ui-3xs uppercase tracking-label text-base-dark">Other routes</div>
+                  <div className="eyebrow text-base-dark">Other routes</div>
                   <ul className="mt-2 space-y-1.5">
                     {Object.entries(gov.routes).map(([r, e]) => (
                       <li key={r} className="flex items-center gap-2 text-ui-xs">
@@ -164,7 +164,7 @@ export function DataLookup() {
               )}
               {gov.dir && (
                 <div>
-                  <div className="text-ui-3xs uppercase tracking-label text-base-dark">Texas DIR</div>
+                  <div className="eyebrow text-base-dark">Texas DIR</div>
                   <p className="mt-1 text-ui-xs text-ink">
                     <span className="font-bold">{usd(gov.dir.sales)}</span> reported across {gov.dir.lines.toLocaleString()} line items, {gov.dir.first} to {gov.dir.last}
                   </p>
@@ -172,7 +172,7 @@ export function DataLookup() {
               )}
               {gov.purchases?.map((p) => (
                 <div key={`${p.date}${p.contract}${p.category}`}>
-                  <div className="text-ui-3xs uppercase tracking-label text-base-dark">Documented purchase</div>
+                  <div className="eyebrow text-base-dark">Documented purchase</div>
                   <p className="mt-1 text-ui-xs text-ink">
                     {p.route}: {p.supplier ? `${p.supplier}, ` : ""}
                     {p.category}

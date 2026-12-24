@@ -12,14 +12,12 @@ import type { FundingAnswer } from "./types";
 const CONTRACT_SHAPED =
   /\b(software|saas|platform|system|systems|portal|app|application|services?|consult\w*|consultants?|hours|staffing|staff augmentation|engineering|architect\w*|design services|construction|construct|renovat\w*|retrofit|install\w*|maintenance|repair|repairs|janitorial|landscaping|audit|study|assessment|training|management|hosting|subscription|licen[cs]es?|implementation|program management|project manager|dispatch|computer-aided|cad|erp|crm|gis|permitting|licensing|records management|case management|payroll|e-?procurement|cybersecurity|cloud|gps|avl|telematics|tracking|fleet management)\b/i;
 
-/** The homepage's examples: products open the guided search, contract-shaped requests go to the results page. Each one
- * returns priced or fitting results for any buyer, with or without an agency, and each shows something the others
- * don't. "40 folding tables" is an everyday order that lands above the P-card limit. "A box of pencils" is a small one well
- * under it. "6 picnic tables" puts a quantity against the limit, some under it and some over. "Computer-aided dispatch" and
- * "Permitting software" have priced options on co-op contracts. "Elevator maintenance" has state contracts that lead for
- * New York, New Jersey and Oregon buyers, and co-op contracts for everyone else. The eval case
- * "front-door.guard.examples" runs each one as several states, and fails when a contract behind one of them ends. */
-export const EXAMPLES = ["40 folding tables for the rec center", "A box of pencils for the front desk", "6 picnic tables for the park", "Computer-aided dispatch", "Permitting software", "Elevator maintenance"];
+/** The homepage's examples. Between them they show where a request can end: "40 folding tables" and "A box of pencils" are
+ * ones staff can buy, "400 desk fans" is priced but needs quotes, and nothing on file covers "A submersible drone", so it goes
+ * to purchasing with a scope started. "Permitting software" and "Elevator maintenance" are contract work whose answer turns on
+ * the agency. The eval case "front-door.guard.examples" runs each one as several states: every example but the drone has to find
+ * something, and the fans and the drone have to keep the ending they are here to show. */
+export const EXAMPLES = ["40 folding tables for the rec center", "A box of pencils for the front desk", "400 desk fans for the cooling centers", "Permitting software", "Elevator maintenance", "A submersible drone for dam inspections"];
 
 export type RequestKind = "product" | "contract";
 export function requestKind(text: string): RequestKind {

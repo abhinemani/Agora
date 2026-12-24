@@ -17,7 +17,7 @@ import { RefTag } from "./blueprint";
 export function FitPill({ fit }: { fit: number }) {
   const tone = fit >= 80 ? "bg-emerald-50 text-emerald-800" : fit >= 50 ? "bg-amber-50 text-amber-800" : "bg-tint text-slate";
   return (
-    <span className={`inline-flex shrink-0 items-center whitespace-nowrap rounded-full px-2 py-px text-[11px] font-bold tabular-nums ${tone}`} title="How much of your request this covers, 0 to 100">
+    <span className={`inline-flex shrink-0 items-center whitespace-nowrap rounded-full px-2 py-px text-ui-4xs font-bold tabular-nums ${tone}`} title="How much of your request this covers, 0 to 100">
       Fit {fit}
     </span>
   );
@@ -90,7 +90,7 @@ export function CoopContracts({ section, requestId, onMembershipChange, refs, qu
       )}
 
       {section.catalog && (
-        <p className="mt-4 text-[11px] text-slate">
+        <p className="mt-4 text-ui-4xs text-slate">
           Includes contracts from 13 co-ops' public directories{state.length ? ` and ${[...new Set(state.map((h) => h.coop))].join(" and ")}` : ""}, retrieved {new Date(`${section.catalog.retrieved}T12:00:00Z`).toLocaleDateString("en-US", { month: "long", day: "numeric", year: "numeric" })}.{" "}
           <a href="/data#catalog" className="underline">
             About the co-op catalog
@@ -124,7 +124,7 @@ export function GsaContracts({ section, requestId, refs }: SectionProps) {
         ))}
       </ul>
       {section.catalog.gsa_total > section.catalog.gsa.length && (
-        <p className="mt-2 text-[11px] text-slate">
+        <p className="mt-2 text-ui-4xs text-slate">
           {section.catalog.gsa_total - section.catalog.gsa.length} more matching schedule contracts, lower in fit. Narrow the request to see them.
         </p>
       )}
@@ -179,14 +179,14 @@ function StateBlock({ first, state, hits, more, retrieved, requestId, refs }: { 
         ))}
       </ul>
       {more > 0 && (
-        <p className="mt-2 text-[11px] text-slate">
+        <p className="mt-2 text-ui-4xs text-slate">
           {more} more matching {program} contract{more === 1 ? "" : "s"}, lower in fit.{" "}
           <Link href={`/contracts?coop=${encodeURIComponent(program)}`} className="font-semibold underline">
             Browse them in the contract explorer
           </Link>
         </p>
       )}
-      <p className="mt-3 text-[11px] text-slate">
+      <p className="mt-3 text-ui-4xs text-slate">
         From {program}&apos;s published contracts{date ? `, retrieved ${new Date(`${date}T12:00:00Z`).toLocaleDateString("en-US", { month: "long", day: "numeric", year: "numeric" })}` : ""}. Prices are the state&apos;s awarded line items.{" "}
         <a href={`/data#${p?.data_anchor ?? "njstart"}`} className="underline">
           About {program} in Agora
@@ -231,7 +231,7 @@ function HitList({ title, empty, hits, requestId, more = 0, refs }: { title: str
         </button>
       )}
       {more > 0 && (all || hits.length <= 4) && (
-        <p className="mt-2 text-[11px] text-slate">
+        <p className="mt-2 text-ui-4xs text-slate">
           {more} more matching contract{more === 1 ? "" : "s"} in the co-op catalog, lower in fit. Narrow the request to see them.
         </p>
       )}
@@ -253,7 +253,7 @@ function Hit({ h, requestId, refN }: { h: CoopHit; requestId: string; refN?: num
           <div className="flex flex-wrap items-center gap-1.5">
             {refN !== undefined && <RefTag n={refN} />}
             <span className="text-sm font-semibold text-navy">{h.coop}</span>
-            <span className="font-mono text-[11px] text-slate">{h.contract_number}</span>
+            <span className="font-mono text-ui-4xs text-slate">{h.contract_number}</span>
             {buyer && !h.member && h.coop_id !== "gsa_mas" && !h.program && <Badge tone="maroon">Join to use</Badge>}
             {h.trx && (
               <span title="A state contract on the TRX program, which Sovra supports">
@@ -290,18 +290,18 @@ function Hit({ h, requestId, refN }: { h: CoopHit; requestId: string; refN?: num
               {h.title}
             </Link>
           </div>
-          <div className={`mt-1 text-[11px] ${h.eligible ? "text-slate" : "text-maroon"}`}>
+          <div className={`mt-1 text-ui-4xs ${h.eligible ? "text-slate" : "text-maroon"}`}>
             {h.eligible ? h.reason : `Not open to you: ${h.reason}`}
             {h.products > 0 && ` · ${h.products} matching product${h.products === 1 ? "" : "s"} in Agora`}
             {h.end && ` · through ${new Date(`${h.end}T12:00:00Z`).toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric" })}`}
           </div>
           {h.found_in && (
-            <div className="mt-1 text-[11px] text-slate">
+            <div className="mt-1 text-ui-4xs text-slate">
               Found in {h.found_in.label}
               {h.found_in.page > 1 ? `, page ${h.found_in.page}` : ""}: <span className="italic">&ldquo;{h.found_in.snippet}&rdquo;</span>
             </div>
           )}
-          {h.note && <div className="mt-1 text-[11px] text-amber-800">{h.note}</div>}
+          {h.note && <div className="mt-1 text-ui-4xs text-amber-800">{h.note}</div>}
         </div>
         <FitPill fit={h.fit} />
       </div>
@@ -315,7 +315,7 @@ function Hit({ h, requestId, refN }: { h: CoopHit; requestId: string; refN?: num
           ) : h.link_out ? (
             <CoopLink contractId={h.contract_id} coop={h.coop} hasLink={h.link_out.has_link} requestId={requestId} disabled={!h.eligible} />
           ) : (
-            <span className="text-[11px] text-slate">Buy in Agora from the results above</span>
+            <span className="text-ui-4xs text-slate">Buy in Agora from the results above</span>
           )
         ) : (
           <>

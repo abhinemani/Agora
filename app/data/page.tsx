@@ -52,7 +52,7 @@ function Table({ head, rows, right = [] }: { head: string[]; rows: React.ReactNo
   return (
     <div className="overflow-x-auto rounded-lg border-2 border-base-lighter bg-white">
       <table className="w-full min-w-[560px] text-left text-ui-xs">
-        <thead className="bg-base-lightest text-ui-3xs uppercase tracking-label text-base-dark">
+        <thead className="bg-base-lightest eyebrow text-base-dark">
           <tr>
             {head.map((h, i) => (
               <th key={h} className={`px-3 py-2 font-bold ${right.includes(i) ? "text-right" : ""}`}>
@@ -468,7 +468,7 @@ export default function CoopDataPage() {
         <div className="grid gap-3 sm:grid-cols-3">
           {LADDER.map((l, i) => (
             <Card key={l.key} className="p-4">
-              <div className="text-ui-3xs uppercase tracking-label text-base-dark">Level {i + 1}</div>
+              <div className="eyebrow text-base-dark">Level {i + 1}</div>
               <div className="mt-1 text-ui-md font-bold text-ink">{l.level}</div>
               <div className="mt-1 font-heading text-heading-md font-bold text-primary-darker">{n(l.count)}</div>
               <p className="mt-2 text-ui-xs text-base-darker">{l.says}</p>

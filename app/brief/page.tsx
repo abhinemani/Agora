@@ -8,7 +8,9 @@ import { useStore } from "@/components/store";
 import { Alert, Button, Card, ErrorNote, LinkButton, Loading, money, PageTitle } from "@/components/ui";
 import { AUDIENCE_LABEL, AUDIENCES, EMAIL_WORDS, longDay, mailto, words, type Audience, type Brief, type BriefStart } from "@/lib/brief";
 
-const ACCEPT = ".pdf,.docx,.xlsx,.xls,.csv,.txt,.md";
+const ACCEPT = ".pdf,.docx,.doc,.pptx,.xlsx,.xls,.csv,.rtf,.txt,.md,.eml,.msg,.jpg,.jpeg,.png";
+/** Files whose pages may have to be transcribed, which takes longer. */
+const SLOW = /\.(pdf|jpe?g|png|eml|msg)$/i;
 const MAX_FILES = 6;
 /** This tab's brief, so a reload doesn't lose it. The pasted text isn't part of it. */
 const KEPT = "agora-brief";
@@ -67,7 +69,7 @@ export default function BriefPage() {
     top.current?.scrollIntoView({ block: "start" });
   };
   const read = () =>
-    run("Reading the notes", async () => {
+    run(files.some((f) => SLOW.test(f.name)) ? "Reading the files. Scans and photos can take a minute" : "Reading the notes", async () => {
       const form = new FormData();
       form.append("text", text);
       for (const f of files) form.append("file", f);
@@ -158,7 +160,7 @@ export default function BriefPage() {
               <Button type="button" variant="secondary" disabled={busy !== null} onClick={() => input.current?.click()}>
                 Attach files
               </Button>
-              <span className="text-ui-2xs text-base-darker">PDF, Word, Excel, CSV or text. Agora reads them and doesn&apos;t keep them.</span>
+              <span className="text-ui-2xs text-base-darker">Saved emails, PDFs, scans, photos, and Word, Excel or PowerPoint files. Agora reads them and doesn&apos;t keep them.</span>
             </div>
           </form>
         </Card>
@@ -222,12 +224,30 @@ export default function BriefPage() {
   );
 }
 
+const DOCX = "application/vnd.openxmlformats-officedocument.wordprocessingml.document";
+function save(data: Blob, name: string) {
+  const url = URL.createObjectURL(data);
+  const a = Object.assign(document.createElement("a"), { href: url, download: name });
+  document.body.append(a);
+  a.click();
+  a.remove();
+  setTimeout(() => URL.revokeObjectURL(url), 10_000);
+}
+
 function Result({ start, brief: b, busy, setBrief, onAudience, onAgain }: { start: BriefStart; brief: Brief; busy: string | null; setBrief: (b: Brief) => void; onAudience: (a: Audience) => void; onAgain: () => void }) {
   const { act } = useStore();
   const [copied, setCopied] = useState(false);
   const [making, setMaking] = useState<string | null>(null);
   const [problem, setProblem] = useState<string | null>(null);
   const [linked, setLinked] = useState(false);
+  const [shares, setShares] = useState(false);
+  useEffect(() => {
+    // The share sheet hands the email and the file to a mail app together. On a phone or a Mac it lists one; elsewhere a draft file does the job.
+    const probe = new File(["x"], "x.docx", { type: DOCX });
+    setShares((window.matchMedia("(pointer: coarse)").matches || /Mac/.test(navigator.platform)) && Boolean(navigator.canShare?.({ files: [probe] })));
+    // Loaded ahead, so the share sheet opens while the press still counts as one.
+    void import("@/lib/brief-docx");
+  }, []);
   const setEmail = (email: Partial<Brief["email"]>) => setBrief({ ...b, email: { ...b.email, ...email } });
   const blanks = [...new Set(`${b.email.subject}\n${b.email.body}`.match(/\[[^\]]+\]/g) ?? [])];
   const length = words(b.email.body);
@@ -245,12 +265,20 @@ function Result({ start, brief: b, busy, setBrief, onAudience, onAgain }: { star
   const download = () =>
     attempt("docx", async () => {
       const { briefBlob, briefFilename } = await import("@/lib/brief-docx");
-      const url = URL.createObjectURL(await briefBlob(b));
-      const a = Object.assign(document.createElement("a"), { href: url, download: briefFilename(b) });
-      document.body.append(a);
-      a.click();
-      a.remove();
-      setTimeout(() => URL.revokeObjectURL(url), 10_000);
+      save(await briefBlob(b), briefFilename(b));
+    });
+  const send = () =>
+    attempt("send", async () => {
+      const { briefBlob, briefFilename } = await import("@/lib/brief-docx");
+      const file = new File([await briefBlob(b)], briefFilename(b), { type: DOCX });
+      if (shares) {
+        await navigator.share({ files: [file], title: b.email.subject, text: b.email.body }).catch((e: Error) => {
+          if (e.name !== "AbortError") throw new Error("The share menu didn't open. Press the button again, or download the document and attach it.");
+        });
+        return;
+      }
+      const { draftEml } = await import("@/lib/brief-eml");
+      save(new Blob([draftEml(b.email, { name: file.name, data: new Uint8Array(await file.arrayBuffer()) })], { type: "message/rfc822" }), file.name.replace(/docx$/, "eml"));
     });
   const addLink = () =>
     attempt("link", async () => {
@@ -268,7 +296,7 @@ function Result({ start, brief: b, busy, setBrief, onAudience, onAgain }: { star
         </p>
       </header>
 
-      {b.unread.length > 0 && <Alert type="warning" heading="Not everything was read">{b.unread.join(" ")}</Alert>}
+      {b.unread.length > 0 && <Alert type="warning" heading="Check before sending">{b.unread.join(" ")}</Alert>}
 
       <fieldset disabled={busy !== null} className="border-y border-base-lighter py-3">
         <legend className="sr-only">Who is it for?</legend>
@@ -307,7 +335,12 @@ function Result({ start, brief: b, busy, setBrief, onAudience, onAgain }: { star
           </label>
           {blanks.length > 0 && <p className="text-ui-2xs text-ink">Fill in before sending: {blanks.join(", ")}</p>}
           <div className="flex flex-wrap items-center gap-3">
-            <LinkButton href={mailto(b.email)}>Open in an email app</LinkButton>
+            <Button disabled={making !== null} onClick={send}>
+              {making === "send" ? "Attaching the document" : shares ? "Send with the document" : "Get a draft with the document attached"}
+            </Button>
+            <LinkButton variant="secondary" href={mailto(b.email)}>
+              Open in an email app
+            </LinkButton>
             <Button
               variant="secondary"
               onClick={() =>
@@ -326,7 +359,7 @@ function Result({ start, brief: b, busy, setBrief, onAudience, onAgain }: { star
               </button>
             )}
           </div>
-          <p className="text-ui-2xs text-base-darker">An email app can&apos;t attach the document by itself. Download it below, then attach it.</p>
+          <p className="text-ui-2xs text-base-darker">{shares ? "Send with the document opens the share menu: pick a mail app there." : "The draft is a file that opens in Outlook for Windows, ready to address and send."} The other two carry the words only, so download the document below and attach it.</p>
         </Card>
       </section>
 

@@ -48,9 +48,13 @@ import type { ContractAnswer, ContractBrief } from "../lib/docs";
 import type { Paperwork } from "../lib/paperwork";
 import { questionFor, words, type Brief, type Said } from "../lib/brief";
 import { readMaterial, type Reading } from "../lib/brief-ai";
+import { draftEml } from "../lib/brief-eml";
+import { readBriefFiles } from "../lib/brief-files";
+import { readEml, readMsg } from "../lib/mail-file";
+import * as XLSX from "xlsx";
 import { extractFile, parseContract, UPLOAD_DIR, type ExtractedFile } from "../lib/parser";
 import { checkQuote, sampleQuote, type QuoteLine, type QuoteReport } from "../lib/quote-check";
-import { readScan, type ScanReading } from "../lib/doc-ocr";
+import { orientation, readScan, type ScanReading } from "../lib/doc-ocr";
 import { readPriceSheet } from "../lib/price-sheets";
 import { stubModel } from "../lib/llm";
 import type { ShopperText } from "../lib/shopper-ai";
@@ -60,6 +64,61 @@ import type { ShopperText } from "../lib/shopper-ai";
 const ENDERA = "file:naspo-204521-endera-attachment-d.xlsx";
 /** A two-page scanned amendment with no text layer (built for the scan cases; see the cases). */
 const scanSample = () => readFileSync(join(process.cwd(), "evals/fixtures/scan-sample.pdf"));
+
+/** A phone photo of a one-page memo, stored sideways with the note that says so: 36 folding tables, $7,425 for 25 last year. */
+const memoPhoto = () => readFileSync(join(process.cwd(), "evals/fixtures/memo-photo.jpg"));
+/** An Outlook message as Outlook saves one: a compound file with a stream for each property. */
+const outlookFile = () => {
+  const file = XLSX.CFB.utils.cfb_new();
+  const put = (path: string, data: Buffer) => XLSX.CFB.utils.cfb_add(file, path, data);
+  put("/__substg1.0_0037001F", Buffer.from("Tables for the rec center", "utf16le"));
+  put("/__substg1.0_0C1A001F", Buffer.from("Dana Ortiz", "utf16le"));
+  put("/__substg1.0_1000001F", Buffer.from("We need 40 folding tables. Caf\u00e9 budget is attached.", "utf16le"));
+  put("/__attach_version1.0_#00000000/__substg1.0_3707001F", Buffer.from("budget.txt", "utf16le"));
+  put("/__attach_version1.0_#00000000/__substg1.0_37010102", Buffer.from("Parks set aside $11,000."));
+  return Buffer.from(XLSX.CFB.write(file, { type: "buffer" }) as Uint8Array);
+};
+const SAVED_EMAIL = [
+  "From: =?UTF-8?Q?Jos=C3=A9_Ruiz?= <jose@example.gov>",
+  "Date: Tue, 3 Mar 2026 09:14:00 -0700",
+  "Subject: =?UTF-8?B?VGFibGVzIOKAkyByZWMgY2VudGVy?=",
+  "MIME-Version: 1.0",
+  'Content-Type: multipart/mixed; boundary="outer"',
+  "",
+  "--outer",
+  'Content-Type: multipart/alternative; boundary="inner"',
+  "",
+  "--inner",
+  "Content-Type: text/plain; charset=utf-8",
+  "Content-Transfer-Encoding: quoted-printable",
+  "",
+  "We need 40 folding tables =E2=80=93 the old ones=",
+  " are cracked.",
+  "--inner",
+  "Content-Type: text/html; charset=utf-8",
+  "",
+  "<p>We need 40 folding tables</p>",
+  "--inner--",
+  "--outer",
+  "Content-Type: text/plain; name=budget.txt",
+  "Content-Disposition: attachment; filename=budget.txt",
+  "Content-Transfer-Encoding: base64",
+  "",
+  Buffer.from("Parks set aside $11,000.").toString("base64"),
+  "--outer",
+  "Content-Type: application/octet-stream; name=plan.dwg",
+  "Content-Disposition: attachment; filename=plan.dwg",
+  "Content-Transfer-Encoding: base64",
+  "",
+  "AAAA",
+  "--outer",
+  "Content-Type: image/png; name=logo.png",
+  "Content-ID: <logo>",
+  "Content-Transfer-Encoding: base64",
+  "",
+  "AAAA",
+  "--outer--",
+].join("\r\n");
 
 /** A state-supplied price sheet as its text is stored: contract prices, a list price with a discount, a total row. */
 const PRICE_SHEET = [
@@ -1068,6 +1127,71 @@ export const CASES: Case[] = [
     title: "Leaves blank what a one-line note doesn't say",
     run: () => readNotes("we need new desk chairs for the permit counter"),
     expect: [survived, is<Reading>("no quantity, date or payer", (v) => v.quantity === null && v.deadline === null && v.funding === null)],
+  },
+
+  {
+    id: "brief.guard.saved-emails",
+    task: "brief_read",
+    title: "A saved email is read with who sent it, its words once and its attachments, and what can't be read is named",
+    canned: {},
+    run: async () => {
+      const eml = await readBriefFiles([{ name: "thread.eml", data: Buffer.from(SAVED_EMAIL) }]);
+      const msg = await readBriefFiles([{ name: "thread.msg", data: outlookFile() }]);
+      const refused = await readBriefFiles([{ name: "plan.dwg", data: Buffer.from("x") }]).then(() => "", (e: Error) => e.message);
+      return { eml, msg, refused };
+    },
+    expect: [
+      is<{ eml: { parts: string[]; notes: string[] } }>("the standard file", (v) => v.eml.parts.length === 2 && /From: Jos\u00e9 Ruiz/.test(v.eml.parts[0]) && /Subject: Tables \u2013 rec center/.test(v.eml.parts[0]) && /40 folding tables \u2013 the old ones are cracked/.test(v.eml.parts[0]) && v.eml.parts[0].split("40 folding").length === 2 && /budget\.txt\nParks set aside \$11,000/.test(v.eml.parts[1])),
+      is<{ eml: { notes: string[] } }>("the drawing it couldn't read, and not the signature's logo", (v) => v.eml.notes.length === 1 && /plan\.dwg, attached to thread\.eml, was not read/.test(v.eml.notes[0])),
+      is<{ msg: { parts: string[] } }>("Outlook's file", (v) => v.msg.parts.length === 2 && /From: Dana Ortiz/.test(v.msg.parts[0]) && /Caf\u00e9 budget/.test(v.msg.parts[0]) && /\$11,000/.test(v.msg.parts[1])),
+      is<{ refused: string }>("a file it can't read, said by name", (v) => /^plan\.dwg can't be read here/.test(v.refused)),
+    ],
+  },
+  {
+    id: "brief.guard.photo-caution",
+    task: "scan_text",
+    title: "What came from a photo carries a caution to check it, for the writer and not the reader, and a brief reads a set number of scanned pages",
+    canned: (c: Call) => ({ pages: Array.from({ length: Number(c.user.match(/all (\d+) page/)?.[1]) }, (_, i) => ({ page: i + 1, text: `Transcribed page ${i + 1}: 36 folding tables.`, legible: true })) }),
+    run: async () => {
+      const { PDFDocument } = await import("pdf-lib");
+      const long = await PDFDocument.create();
+      for (let i = 0; i < 23; i++) long.addPage([200, 200]);
+      const one = await readBriefFiles([{ name: "memo.jpg", data: memoPhoto() }]);
+      const many = await readBriefFiles([{ name: "binder.pdf", data: Buffer.from(await long.save()) }]);
+      const start = await A.startBrief({ material: "40 folding tables for the rec center", notes: one.notes }).catch(() => null);
+      const brief = start && (await A.writeUp({ requestId: start.request_id, audience: "leadership", said: [], also: [], notes: one.notes }));
+      return { one, many, up: orientation(memoPhoto()), unread: brief?.unread ?? [], gaps: brief?.gaps ?? [] };
+    },
+    expect: [
+      is<{ one: { parts: string[]; notes: string[] }; up: number }>("the photo's words, its turn, and one caution", (v) => v.up === 6 && /36 folding tables/.test(v.one.parts[0]) && v.one.notes.length === 1 && /memo\.jpg was read from a picture.*Check any figure/.test(v.one.notes[0])),
+      is<{ many: { parts: string[]; notes: string[] } }>("20 pages of 23, and said so", (v) => v.many.parts[0].split("Transcribed page").length === 21 && v.many.notes.some((n) => /23 scanned pages, and only the first 20 were read/.test(n))),
+      is<{ unread: string[]; gaps: string[] }>("shown to the writer, left out of the document", (v) => v.unread.some((n) => /memo\.jpg/.test(n)) && !v.gaps.some((g) => /memo\.jpg/.test(g))),
+    ],
+  },
+  {
+    id: "brief.guard.draft-file",
+    task: "brief_write",
+    title: "The draft file holds the email word for word and the document byte for byte, unsent, with no way to slip in a header",
+    canned: {},
+    run: async () => {
+      const data = new Uint8Array(100_000).map((_, i) => (i * 31) % 256);
+      const body = "Hello,\n\nCost: $10,560 \u2013 40 tables for the caf\u00e9.\n\nThank you,\n[Your name]";
+      const subject = "Decision needed: folding tables for the Jos\u00e9 Mart\u00ed Community Caf\u00e9 \u2014 before the June camps\r\nBcc: someone@example.com";
+      const raw = draftEml({ subject, body }, { name: "folding-tables.docx", data });
+      const back = readEml(Buffer.from(raw, "utf8"));
+      return { raw, back: back.text, same: back.attachments.length === 1 && back.attachments[0].name === "folding-tables.docx" && Buffer.from(data).equals(back.attachments[0].data), subject: subject.replace(/\s+/g, " "), body };
+    },
+    expect: [
+      is<{ back: string; subject: string; body: string; same: boolean }>("the same subject, words and document", (v) => v.same && v.back.replace(/\r/g, "") === `Subject: ${v.subject}\n\n${v.body}`),
+      is<{ raw: string }>("a draft, with short plain lines and only its own headers", (v) => /^X-Unsent: 1\r$/m.test(v.raw) && !/^(Bcc|To|From):/m.test(v.raw) && v.raw.split("\r\n").every((l) => l.length <= 90 && /^[\x20-\x7e]*$/.test(l))),
+    ],
+  },
+  {
+    id: "brief.live.photo",
+    task: "scan_text",
+    title: "Reads a sideways phone photo of a memo with its quantity, date and dollar figure right",
+    run: () => readBriefFiles([{ name: "memo.jpg", data: memoPhoto() }]),
+    expect: [survived, says(/36 folding tables/), says(/\$7,425 for 25/), says(/February 19/), says(/general fund/)],
   },
 
   // ---- A brief: writing it

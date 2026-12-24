@@ -373,7 +373,7 @@ require('fs').mkdirSync(OUT, { recursive: true });
   await step(28, 'PB-3: notes in, an email and a Word document out, rewritten for another reader', async () => {
     await p.goto(B + '/'); await p.locator('a:has-text("Turn them into an email")').click(); await p.locator('#brief-notes').waitFor({ timeout: 60000 });
     await p.locator('#brief-notes').fill('Following up from Tuesday.\nThe rec center needs folding tables before the June camps. The old ones are cracked.');
-    await p.locator('input[type=file]').setInputFiles({ name: 'budget.txt', mimeType: 'text/plain', buffer: Buffer.from('Parks set aside money for tables this year.') });
+    await p.locator('input[type=file]').setInputFiles({ name: 'budget.eml', mimeType: 'message/rfc822', buffer: Buffer.from('From: Parks\r\nSubject: Budget\r\n\r\nParks set aside money for tables this year.') });
     await p.locator('button:has-text("Write the email and document"):not([disabled])').click();
     await p.locator('[data-question=quantity] input').waitFor({ timeout: 90000 }); await p.locator('[data-question=quantity] input').fill('40'); await p.locator('button:has-text("Continue"):not([disabled])').click();
     const brief = p.locator('[data-brief]'); await brief.waitFor({ timeout: 90000 });
@@ -382,6 +382,12 @@ require('fs').mkdirSync(OUT, { recursive: true });
     if (body.split(/\s+/).length > 160) throw new Error('the email is too long');
     const link = await email.locator('a:has-text("Open in an email app")').getAttribute('href');
     if (!link.startsWith('mailto:?subject=') || !decodeURIComponent(link).includes('$10,560')) throw new Error('the email app would open without the email');
+    // The draft holds the email and the document together. It opens unsent and names nobody.
+    const [draft] = await Promise.all([p.waitForEvent('download', { timeout: 60000 }), p.locator('button:has-text("draft with the document attached")').click()]);
+    const eml = require('fs').readFileSync(await draft.path(), 'latin1'); const pieces = eml.split('--agora-brief-7f3a1c9e');
+    const inside = (piece) => Buffer.from(piece.split('\r\n\r\n')[1], 'base64');
+    if (!/\.eml$/.test(draft.suggestedFilename()) || !/^X-Unsent: 1\r$/m.test(eml) || !inside(pieces[1]).toString('utf8').includes('$10,560')) throw new Error('the draft is missing the email');
+    if (!/\$10,560/.test((await require('mammoth').extractRawText({ buffer: inside(pieces[2]) })).value)) throw new Error('the draft is missing the document');
     await p.locator('textarea[aria-label=Situation]').fill('The rec center opens its June camps with tables it can trust.');
     const [file] = await Promise.all([p.waitForEvent('download', { timeout: 60000 }), p.locator('button:has-text("Download for Word")').click()]);
     const { value: doc } = await require('mammoth').extractRawText({ path: await file.path() });
@@ -389,7 +395,7 @@ require('fs').mkdirSync(OUT, { recursive: true });
     await p.locator('button:has-text("Finance")').click(); await p.locator('button[aria-pressed=true]:has-text("Finance")').waitFor({ timeout: 90000 });
     await p.locator('[data-brief] h1:has-text("Confirm the money is available")').waitFor({ timeout: 30000 });
     await p.reload(); await p.locator('[data-brief]').waitFor({ timeout: 60000 });
-    return 'one question asked, an email with the cost, a Word file with an edit in it, and a rewrite for finance';
+    return 'one question asked, an email with the cost, a draft with the document attached, a Word file with an edit in it, and a rewrite for finance';
   });
 
   console.log('page errors:', [...new Set(errors)].slice(0, 8));

@@ -330,7 +330,8 @@ const writeNotes = async (audience: "leadership" | "council" = "leadership") => 
   return A.writeUp({ requestId: start.request_id, audience, said: NOTES_READ.said as Said[], also: start.also, notes: start.notes });
 };
 /** The draft in a brief prompt, as the model would answer with it. */
-const briefIn = (user: string) => ({
+const briefIn = (full: string) => draftParts(full.split("\n\nAN EARLIER VERSION WAS NOT USED")[0]);
+const draftParts = (user: string) => ({
   subject: user.match(/^Subject: (.+)$/m)![1],
   email: user.match(/DRAFT EMAIL\nSubject: .+\n([\s\S]*?)\n\nDRAFT SECTIONS/)![1],
   situation: user.match(/^situation: ([\s\S]*?)\nrecommendation: /m)![1],
@@ -1060,6 +1061,14 @@ export const CASES: Case[] = [
     canned: (c: Call) => ({ ...briefIn(c.user), situation: "Eleven tables are cracked, according to the rec center. It reports paying $9,800 for 30 last year." }),
     run: () => writeNotes(),
     expect: [outcome("kept"), is<Brief>("the model's wording, a short email and the total", (v) => v.written_by === "llm" && Boolean(v.log_id) && words(v.email.body) <= 160 && v.email.body.includes("$10,560"))],
+  },
+  {
+    id: "brief.guard.second-try",
+    task: "brief_write",
+    title: "A version that fails a check is written once more with the reason, and the good one is kept",
+    canned: (c: Call) => (/Reason: amount \$1,250/.test(c.user) ? { ...briefIn(c.user), situation: "The rec center wants to spend no more than it did last year, $9,800." } : { ...briefIn(c.user), recommendation: "This saves the agency $1,250." }),
+    run: () => writeNotes(),
+    expect: [outcome("kept"), is<Brief>("the second version", (v) => v.written_by === "llm" && v.prose.situation.includes("$9,800") && !v.prose.recommendation.includes("1,250"))],
   },
   {
     id: "brief.guard.notes-as-fact",

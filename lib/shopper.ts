@@ -4,6 +4,7 @@
 // only words the plan (lib/shopper-ai.ts); it never decides eligibility,
 // prices or routes.
 
+import { isComputed } from "./discounts";
 import type { CoopHit, ResultOption, Results } from "./assistant";
 import { bandFor, countWord, offContractLimit, type RuleSet } from "./buying-rules";
 import type { CatalogPick, Listing, Request } from "./types";
@@ -204,7 +205,7 @@ export function buildPlan(args: { results: Results; listings: Listing[]; rules: 
     headline = payment === "pcard" ? "This can be bought today on a P-card." : "This order needs a purchase order.";
     summary =
       `${supplier} has this on ${pickedOn} at its ${picked.price_note.toLowerCase()}: **${usd(total!)} in all**. That is ${gap === 0 ? "right at" : `${usd(gap)} ${payment === "pcard" ? "under" : "over"}`} ${limit_phrase}, so ${payment === "pcard" ? "a P-card covers it" : "it needs a PO and approval"}. ` +
-      `The order goes to ${supplier} under that contract, from Agora's cart.`;
+      `The order goes to ${supplier} under that contract, from Agora's cart.${isComputed(picked.vintage) ? ` Agora worked this price out, so ask ${supplier} to confirm it first.` : ""}`;
   } else if (payment === "pcard") {
     headline = "You can buy this today on a P-card.";
     summary = `${supplier} lists ${orderIs} at a published price: **${usd(total!)} in all**. That is ${usd(gap)} under ${limit_phrase}, so no purchase order is needed.`;

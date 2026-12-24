@@ -7,6 +7,7 @@
 //   act_first  Purchasing needs to act first (join a co-op, sign off, confirm federal terms or the funding source)
 //   purchasing Goes to purchasing (nothing covers it, or it is large enough for a formal bid)
 
+import { isComputed } from "./discounts";
 import type { ResultOption, Results } from "./assistant";
 import { FEDERAL_NOTE, bandFor, countWord, rulesOwner, stateCheck, type RuleSet, type StateText, type StateWarning } from "./buying-rules";
 import type { DiveItem } from "./dive";
@@ -26,6 +27,8 @@ export const VERDICT_LABEL: Record<VerdictKind, string> = {
 export type Cover = "open" | "join" | "off_contract" | "none";
 
 export interface VerdictFacts {
+  /** The total rests on a price Agora computed (lib/discounts.ts), not one the contract prints. */
+  computed?: boolean;
   rules: RuleSet;
   buyer: Buyer | null;
   /** What is being bought, for the sentences: "folding tables". */
@@ -175,6 +178,10 @@ export function decide(f: VerdictFacts): Verdict {
   } else if (f.funding === "not_sure") next.push("Purchasing also answers whether federal or grant money pays for it.");
 
   if (f.quotes?.chosen?.valid_until && f.quotes.chosen.valid_until < new Date().toISOString().slice(0, 10)) notes.push(`${whose(f.supplier ?? "The supplier")} quote was valid until ${f.quotes.chosen.valid_until}. Ask for a new one before ordering.`);
+  if (f.computed && total != null) {
+    if (kind === "staff") next.unshift(`Ask ${f.supplier ?? "the supplier"} to confirm the price before ordering.`);
+    notes.push("The price is computed: the list price on file less the discount the contract states. The contract doesn't print it, and the list may have changed.");
+  }
   if (f.closest) notes.push(`The closest item on file is “${f.closest}”. Confirm it is what is needed before buying.`);
   if (!f.buyer) notes.push("No agency is selected. These are typical limits, and which contracts are open depends on the agency.");
   return { kind, label: VERDICT_LABEL[kind], join: (f.cover === "join" && f.join) || null, cover: f.cover, total, reason, rule, rule_basis: BASIS[rules.basis], approver, next, notes, state_warnings: stateCheck(rules, f.state, f.buyer?.entity_type ?? "municipality") };
@@ -211,7 +218,7 @@ export function resultsFacts(results: Results, plan: Plan, rules: RuleSet, fundi
   const quotes = currentQuotes(results.request);
   if (!quotes?.chosen) return { ...facts, quotes };
   const { supplier, total } = quotes.chosen;
-  return quotes.on_contract ? { ...facts, quotes, supplier, total, closest: null } : { ...facts, quotes, supplier, total, closest: null, cover: "off_contract", contract: null, contract_name: null, coop: null };
+  return quotes.on_contract ? { ...facts, quotes, supplier, total, closest: null, computed: false } : { ...facts, quotes, supplier, total, closest: null, computed: false, cover: "off_contract", contract: null, contract_name: null, coop: null };
 }
 
 function routeFacts(results: Results, plan: Plan, rules: RuleSet, funding?: FundingAnswer | null): VerdictFacts {
@@ -224,7 +231,7 @@ function routeFacts(results: Results, plan: Plan, rules: RuleSet, funding?: Fund
   }
   const pick = results.request.pick;
   if (pick && plan.routes.some((r) => r.kind === "priced"))
-    return { ...base, total: plan.total, cover: pick.usable === false ? "join" : "open", contract: `${whose(pick.supplier)} ${pick.program} ${pick.contract_number}`, contract_name: `${pick.program} ${pick.contract_number}`, supplier: pick.supplier, coop: pick.program, access: pick.access ?? null, join: pick.join ? { coop_id: pick.join, coop: pick.program } : null };
+    return { ...base, computed: isComputed(pick.vintage), total: plan.total, cover: pick.usable === false ? "join" : "open", contract: `${whose(pick.supplier)} ${pick.program} ${pick.contract_number}`, contract_name: `${pick.program} ${pick.contract_number}`, supplier: pick.supplier, coop: pick.program, access: pick.access ?? null, join: pick.join ? { coop_id: pick.join, coop: pick.program } : null };
   // The agency's own contract, priced by its own terms, comes before anyone else's.
   const own = results.own_contracts[0];
   if (own) return { ...none, cover: "open", contract: `${own.vendor}'s contract ${own.contract_number}`, supplier: own.vendor };
@@ -307,6 +314,7 @@ export function itemFacts(item: DiveItem | null, ctx: { rules: RuleSet; buyer: B
   const contract = item.contract_id ? `${whose(item.supplier)} ${item.program} ${item.contract_number ?? "contract"}` : null;
   return {
     ...base,
+    computed: item.price != null && isComputed(item.vintage),
     total: item.price == null ? null : round(item.price * ctx.quantity),
     closest: item.fit < 80 && item.usable ? item.name : null,
     // With no agency set nothing is known to be closed, except a state program's contract.

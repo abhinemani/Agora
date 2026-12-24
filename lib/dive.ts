@@ -5,6 +5,7 @@
 // every answer is a real filter. The model only helps read free text and word
 // the comparison (lib/dive-ai.ts). Server-only: it reads the co-op catalog.
 
+import { COMPUTED_NOTE, isComputed } from "./discounts";
 import { buildResults, SOURCE_ORDER, coverage, kindMatch, namePhrase, requestTokens, tokens } from "./assistant";
 import { catalogProducts } from "./catalog";
 import { SPEC_KEYS, SPEC_QUESTION, specText, type SpecKey, type Specs } from "./specs";
@@ -238,7 +239,7 @@ function gatherAll(db: Db, query: string, opts: DiveSearchOptions = {}): DiveIte
 /** What kind of number an offering's price is, in plain words. */
 export function priceNote(r: { price: number | null; list: number | null; status: string; vintage: string | null }): string {
   if (r.price != null)
-    return /award/i.test(r.vintage ?? "") ? "Awarded bid, base model" : /net price/i.test(r.vintage ?? "") ? "Contract net price" : /base vehicle|cost sheet/i.test(r.vintage ?? "") ? "Base price, before options and delivery" : "Published price";
+    return isComputed(r.vintage) ? COMPUTED_NOTE : /award/i.test(r.vintage ?? "") ? "Awarded bid, base model" : /net price/i.test(r.vintage ?? "") ? "Contract net price" : /base vehicle|cost sheet/i.test(r.vintage ?? "") ? "Base price, before options and delivery" : "Published price";
   return r.list != null ? "List price, before the contract discount" : r.status === "member_login" ? "Price behind the co-op's member login" : r.status === "published_discount" ? "Discount off list; no price published" : "Price by quote";
 }
 

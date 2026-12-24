@@ -6,7 +6,7 @@ const B = args.find((a) => !a.startsWith('--')) || 'http://localhost:3000';
 const range = (args.find((a) => a.startsWith('--steps=')) || '').match(/=(\d+)-(\d+)$/);
 if (!range && args.some((a) => a.startsWith('--steps'))) { console.error('Write the range as --steps=18-25.'); process.exit(1); }
 const ONLY = args.includes('--easy') ? new Set([18, 20, 22]) : range ? { has: (n) => n >= +range[1] && n <= +range[2] } : null;
-// Runs the README demo path (steps 1–26) in a real browser against a running
+// Runs the README demo path (steps 1–27) in a real browser against a running
 // server and reports PASS/FAIL per step. Usage: npm run build && npm start, then
 // node scripts/rehearse-demo.cjs [base-url]. Failure screenshots go to ./rehearsal/.
 const OUT = require('path').join(process.cwd(), 'rehearsal') + '/';
@@ -356,6 +356,18 @@ require('fs').mkdirSync(OUT, { recursive: true });
     if (!/RB-2023-042/.test(await radar.innerText())) throw new Error("Riverbend's custodial contract is not among the renewals");
     await role('Buyer');
     return 'spending grouped, one price compared, renewals listed';
+  });
+
+  await step(27, 'PB-2: a computed price: list less the contract discount, said to be computed, with the supplier to confirm it first', async () => {
+    await call({ action: 'setBuyer', buyer: { name: 'Harmon Lake Township', state: 'NJ', entity_type: 'municipality', population: 9000 } });
+    try {
+      const { result } = await call({ action: 'createRequest', text: '10 commercial bike racks', funding: 'no' });
+      await p.goto(B + '/request/' + result.request.id); await p.locator('[data-verdict]').first().waitFor({ timeout: 60000 });
+      const said = await p.locator('body').innerText();
+      for (const re of [/Staff can buy this/, /to confirm the price before ordering/, /The price is computed/, /less 1% for Kay Park Recreation \(contract line \d+\)/]) if (!re.test(said)) throw new Error(`the page is missing ${re}`);
+      if (/No contract covers this yet/.test(said)) throw new Error('the page says no contract covers it, under a verdict that says one does');
+      return 'bought on a computed price, with both figures shown';
+    } finally { await call({ action: 'setBuyer', buyer: RIVERBEND }); }
   });
 
   console.log('page errors:', [...new Set(errors)].slice(0, 8));

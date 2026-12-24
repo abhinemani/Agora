@@ -129,6 +129,8 @@ export default function RequestResults() {
   const plan = results ? buildPlan({ results, listings: db.listings, rules, selection: defaultSelection(results, request) }) : null;
   const facts = results && plan ? resultsFacts(results, plan, rules, request.funding) : null;
   const verdict = facts && decide(facts);
+  // A product on a contract the agency can use answers the request even when nothing is listed in Agora itself.
+  const uncovered = results?.no_match && !(verdict?.cover === "open" && verdict.total != null);
   const route = facts && verdict && routeOf(facts, verdict);
   const settled = Boolean(request.shopper) || (results ? clearMatch(results) || !shopperCandidates(results).length : false);
 
@@ -191,8 +193,8 @@ export default function RequestResults() {
         </section>
       )}
 
-      {results.no_match && showEarn && <KindBanner kind={PURCHASE_KINDS.new_need} />}
-      {results.no_match && (
+      {uncovered && showEarn && <KindBanner kind={PURCHASE_KINDS.new_need} />}
+      {uncovered && (
         <Card className="p-6">
           <div className="flex gap-4">
             <IconCircle size="lg">

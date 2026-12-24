@@ -235,7 +235,7 @@ const rows: PriceRow[] = [
     "MA3964",
     "Exemplis, LLC",
     SITONIT_URL,
-    "SitOnIt November 4, 2024 list",
+    "SitOnIt November 4, 2024 list, replaced on this contract February 1, 2026",
   ),
   ...buyboardAwardReport(
     "buyboard-724-23-award-report.pdf",

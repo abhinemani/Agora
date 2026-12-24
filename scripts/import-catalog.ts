@@ -28,6 +28,7 @@ import { STASH_REASONS, stashReason, type StashReason } from "./product-stash";
 import { productKindKey, type KindRole } from "./product-kind";
 import type { Specs } from "./product-specs";
 import { offColumn as offColumnCheck } from "../lib/price-check";
+import { computedVintage, discountFor, lessDiscount, type DiscountLine } from "../lib/discounts";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const SRC = join(ROOT, "seed/catalog/source");
@@ -752,7 +753,7 @@ const priceFileStats = { rows: 0, attached: 0, unmatched: [] as string[] };
 // contract's sheets print different prices for one item, the latest amendment's price stands (by the amendment,
 // revision and date in the sheets' names), and when the names can't say which is latest the item stays out. A row whose
 // contract has the same price on file for an item of the same name (NJSTART's line items) is the same offering.
-const docPriceStats = { rows: 0, attached: 0, list_prices: 0, duplicates: 0, superseded: 0, unclear: 0, rejected: 0, no_contract: 0, read_in_parts: 0, mixed_sheets: 0, mixed_rows: 0, off_column_sheets: 0, off_column_rows: 0 };
+const docPriceStats = { rows: 0, attached: 0, list_prices: 0, computed: 0, duplicates: 0, superseded: 0, unclear: 0, rejected: 0, no_contract: 0, read_in_parts: 0, mixed_sheets: 0, mixed_rows: 0, off_column_sheets: 0, off_column_rows: 0 };
 {
   const file = join(SRC, "doc-prices/rows.json.gz");
   const doc: { retrieved: string; rows: { url: string; contract_id: string; program: string; label: string; n: number; item: string; sku: string | null; unit: string | null; price: number; basis: string; note: string | null; line: string; read_on: string; headed?: boolean; whole?: boolean }[] } | null = existsSync(file)
@@ -849,6 +850,12 @@ const docPriceStats = { rows: 0, attached: 0, list_prices: 0, duplicates: 0, sup
       docPriceStats.duplicates += same.filter((r) => r.url !== first).length;
     }
   }
+  // A list price becomes a computed contract price when the same contract states one discount for that price list
+  // (lib/discounts.ts, npm run fetch:njstart-discounts). Everything else stays a list price.
+  const discountFile = join(SRC, "discounts/njstart.json");
+  const discountLines = new Map<string, DiscountLine[]>();
+  for (const l of existsSync(discountFile) ? (JSON.parse(readFileSync(discountFile, "utf8")) as { lines: DiscountLine[] }).lines : [])
+    (discountLines.get(l.contract) ?? discountLines.set(l.contract, []).get(l.contract)!).push(l);
   const productIds = new Map<string, string>();
   for (const r of standing) {
     const c = contractById.get(r.contract_id)!;
@@ -872,6 +879,7 @@ const docPriceStats = { rows: 0, attached: 0, list_prices: 0, duplicates: 0, sup
       productIds.set(pkey, pid);
       products.push({ id: pid, name, maker: null, mpn: r.sku, review: false });
     }
+    const off = isList ? discountFor(r.label, discountLines.get(c.id) ?? []) : null;
     offerings.push({
       id: `off_dp_${createHash("sha1").update(`${r.url}|${r.n}`).digest("hex").slice(0, 16)}`,
       product: pid,
@@ -879,17 +887,18 @@ const docPriceStats = { rows: 0, attached: 0, list_prices: 0, duplicates: 0, sup
       contract: c.id,
       coop: c.coop,
       sku: r.sku,
-      price: isList ? null : r.price,
+      price: off ? lessDiscount(r.price, off.percent) : isList ? null : r.price,
       list: isList ? r.price : null,
-      discount: null,
+      discount: off?.percent ?? null,
       unit: r.unit,
       status: "published_price",
-      vintage: `${BASIS[r.basis][0].toUpperCase()}${BASIS[r.basis].slice(1)} on "${r.label}", read ${when(r.read_on)}`,
+      vintage: off ? computedVintage(r.price, off, r.label, when(r.read_on)) : `${BASIS[r.basis][0].toUpperCase()}${BASIS[r.basis].slice(1)} on "${r.label}", read ${when(r.read_on)}`,
       url: r.url,
       category: `${c.title}: ${BASIS[r.basis]}, from the price sheet "${r.label}": ${r.line.slice(0, 160)}`,
     });
     docPriceStats.attached++;
-    if (isList) docPriceStats.list_prices++;
+    if (off) docPriceStats.computed++;
+    else if (isList) docPriceStats.list_prices++;
   }
 }
 
@@ -1126,6 +1135,7 @@ const insights = {
     price_file_unmatched: priceFileStats.unmatched,
     doc_price_rows: docPriceStats.rows,
     doc_price_offerings: docPriceStats.attached,
+    doc_price_computed: docPriceStats.computed,
     doc_price_list_prices: docPriceStats.list_prices,
     doc_price_read_in_parts: docPriceStats.read_in_parts,
     doc_price_mixed_sheets: docPriceStats.mixed_sheets,

@@ -9,12 +9,12 @@ npm install
 npm run dev            # http://localhost:3000
 npm run typecheck      # tsc --noEmit
 npm run build
-npm run rehearse       # 26-step demo walkthrough in Playwright (-- --easy runs the three-minute demo); needs a server on :3000. It resets the demo: never run it against the live site
+npm run rehearse       # 27-step demo walkthrough in Playwright (-- --easy runs the three-minute demo); needs a server on :3000. It resets the demo: never run it against the live site
 npm run smoke          # read-only check of search and the shopper tools; safe on the live site (npm run smoke -- <url>)
 npm run eval           # the fixed test set for the prompts and their checks (evals/cases.ts)
 ```
 
-Run `rehearse` against a production build: `npm run build`, then `npx next start -p 3000`, then `npm run rehearse`. All 26 steps must pass, with no page errors, before anything merges. To halve the wait, run `npm run rehearse -- --steps=1-17` and `-- http://localhost:3001 --steps=18-26` at once against two servers: steps 1 to 17 build on each other, the rest stand alone. Run it once per merge, on the branch's final state, not once per commit. CI (`.github/workflows/gate.yml`) runs typecheck, build, the guard evals and the rehearsal on every PR; one that changes only root-level Markdown skips the last two. To stop the server, run `pkill -f next-server` (`pkill -f "next start"` doesn't stop it).
+Run `rehearse` against a production build: `npm run build`, then `npx next start -p 3000`, then `npm run rehearse`. All 27 steps must pass, with no page errors, before anything merges. To halve the wait, run `npm run rehearse -- --steps=1-17` and `-- http://localhost:3001 --steps=18-27` at once against two servers: steps 1 to 17 build on each other, the rest stand alone. Run it once per merge, on the branch's final state, not once per commit. CI (`.github/workflows/gate.yml`) runs typecheck, build, the guard evals and the rehearsal on every PR; one that changes only root-level Markdown skips the last two. To stop the server, run `pkill -f next-server` (`pkill -f "next start"` doesn't stop it).
 
 ## How the app is built
 
@@ -52,7 +52,7 @@ The log holds what people typed. Keep it server-only, and keep the recent-calls 
 
 Generated data is committed so builds need no network. Re-run the importers after changing a source file or a review decision, in this order:
 
-1. `npm run fetch:federal`, `fetch:gsa`, `fetch:rosters` download sources (these need network access to their hosts). `npm run fetch:oregon` downloads OregonBuys' DAS price agreements, each agreement's page (about an hour, one page at a time) and the OrCPP member list into a gitignored cache.
+1. `npm run fetch:federal`, `fetch:gsa`, `fetch:rosters` download sources (these need network access to their hosts). `npm run fetch:njstart-discounts` reads the discounts NJSTART prints on the lines of contracts with list prices (about ten minutes, one page at a time) into `seed/catalog/source/discounts/`. `npm run fetch:oregon` downloads OregonBuys' DAS price agreements, each agreement's page (about an hour, one page at a time) and the OrCPP member list into a gitignored cache.
 2. `npm run import:coops` builds the co-op directory (`seed/coops/directory.json.gz`, `insights.json`).
 3. `npm run import:price-files` reads item price files into `seed/catalog/price-rows.json`. PDFs need `pdftotext` (poppler-utils). SitOnIt's 43 MB book is downloaded into a gitignored cache when missing.
 4. `npm run import:njstart` rebuilds NJSTART's records from `seed/catalog/source/njstart/` (pass the unzipped folder of a new NJSTART export to read it in first).
@@ -80,7 +80,7 @@ The importers apply only high- and medium-confidence decisions.
 
 - A price sheet read on the server or imported is dropped whole when it prices an item more than ten times off the same item's awarded price on the same contract (`lib/price-check.ts`): it read the wrong column.
 - Never invent a price. Every price must appear in the line it was read from (the importers enforce this). Keep each price's vintage, and label what it is: awarded bid, base price or list price. A list price is never shown as a contract price.
-- Keep discounts out until the product decision is made (see `HANDOFF.md`).
+- A contract's discount off list becomes a computed price only by the rules in `lib/discounts.ts`: the list price and the discount come from the same contract, and exactly one stated discount fits the price list it was read from. A computed price always says it is computed, shows both figures and their sources, and its verdict asks the supplier to confirm it first. Never compute one from another contract's discount, an average or an unread sheet, and never show a discount without its list price as if it were a price.
 - Drop personal contact details (officials' names, phone numbers, emails, street addresses) from every public dataset. The one exception, at the product owner's instruction: contract documents' own text (`seed/catalog/doctext/`) keeps the contacts they print, so buyers can reach the contract manager.
 - Respect each site's robots rules and bot walls. OMNIA Partners' robots.txt disallows ClaudeBot. TIPS sits behind a Cloudflare challenge. GSA Advantage disallows `/advantage/rs/`. Files from those sites come in only when a person downloads them. The state programs' document hosts were checked on November 14, 2026 (see `DOCUMENT_HOSTS` in `lib/docs.ts`); check again before adding a host.
 - Real data and demo data stay labelled: Riverbend, Cedar Bend and Harmon Lake are fictional, and the demo suppliers' verification results are marked as demo.

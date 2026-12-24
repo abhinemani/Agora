@@ -646,8 +646,8 @@ export default function CoopDataPage() {
         </p>
         <p className="mt-2 max-w-[72ex] text-ui-xs text-base-dark">
           Item prices from price sheets: Claude read {n(catalogInsights.cleanup.doc_price_rows)} rows from NJSTART&apos;s and OregonBuys&apos; price sheets, each
-          checked against the line it is printed on. {n(catalogInsights.cleanup.doc_price_offerings)} are in the catalog, {n(catalogInsights.cleanup.doc_price_list_prices)}{" "}
-          of them list prices shown before the contract discount, from sheets short enough to be read whole. {n(catalogInsights.cleanup.doc_price_read_in_parts)} rows
+          checked against the line it is printed on. {n(catalogInsights.cleanup.doc_price_offerings)} are in the catalog, {n(catalogInsights.cleanup.doc_price_computed)}{" "}
+          of them computed (the list price less the discount the same contract states) and {n(catalogInsights.cleanup.doc_price_list_prices)} list prices shown before the contract discount, from sheets short enough to be read whole. {n(catalogInsights.cleanup.doc_price_read_in_parts)} rows
           from long sheets, read in parts before the column headings went with every part, wait to be read again.
         </p>
         <p className="mt-3 text-ui-xs text-base-dark">

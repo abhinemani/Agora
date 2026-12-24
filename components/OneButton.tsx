@@ -6,9 +6,10 @@ import type { Ending } from "@/lib/story";
 import { TickFrame } from "./blueprint";
 import { Arrow } from "./icons";
 
-/** What pressing the button gets a buyer, three ways it can end: an order, quotes, or a request for the purchasing director.
+/** `asCity`: no agency is set, so an example runs as the city it comes from and gives the answer shown.
+ * What pressing the button gets a buyer, three ways it can end: an order, quotes, or a request for the purchasing director.
  * Each shows the request, what Agora has already done, and the one step left to a person (lib/story.ts). */
-export function OneButton({ endings, onRun }: { endings: Ending[]; onRun: (request: string) => void }) {
+export function OneButton({ endings, asCity, onRun }: { endings: Ending[]; asCity: boolean; onRun: (request: string) => void }) {
   const [at, setAt] = useState(0);
   const e = endings[at];
   if (!e) return null;
@@ -53,7 +54,7 @@ export function OneButton({ endings, onRun }: { endings: Ending[]; onRun: (reque
             </div>
             <div className="px-4 pb-4 pt-4 sm:px-6">
               <button onClick={() => onRun(e.request)} className="min-h-[52px] w-full bg-primary px-4 text-ui-xs font-bold text-white hover:bg-primary-dark active:bg-primary-darker">
-                Try this one
+                {asCity ? "Try it as Riverbend" : "Try this one"}
               </button>
               <p className="mt-3 text-ui-4xs text-base-dark">{e.note}</p>
             </div>

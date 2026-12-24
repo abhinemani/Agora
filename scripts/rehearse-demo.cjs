@@ -231,8 +231,10 @@ require('fs').mkdirSync(OUT, { recursive: true });
   // ---- The six easy-button requests: each typed on the home page by Riverbend, each ending in one verdict and a packet.
   const call = (body) => p.evaluate((x) => fetch('/api/act', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(x) }).then((r) => r.json()), body);
   const RIVERBEND = { name: 'City of Riverbend', state: 'OR', entity_type: 'municipality', population: 58000 };
+  /** The whole verdict card, with its folded rule and runners-up opened. */
+  const wholeCard = async (card) => { await card.locator('details').evaluateAll((ds) => ds.forEach((d) => { d.open = true; })); return card.innerText(); };
   /** Type a request on the home page, read the verdict there or on the results page, and open its packet. */
-  const easy = async (words, want, { funding, packet = [], pages } = {}) => {
+  const easy = async (words, want, { funding, packet = [], pages, step: step_ } = {}) => {
     await call({ action: 'setBuyer', buyer: RIVERBEND });
     await p.goto(B + '/'); const t0 = Date.now();
     await p.locator('input[aria-label="What are you looking to buy?"]').fill(words); await p.keyboard.press('Enter');
@@ -242,14 +244,16 @@ require('fs').mkdirSync(OUT, { recursive: true });
     if (secs >= 60) throw new Error(`the verdict took ${secs} seconds`);
     const home = !new URL(p.url()).pathname.startsWith('/request/');
     // The home page and the results page have to give the same answer.
-    if (home && !funding && !want.test(await card.innerText())) throw new Error('the home page says: ' + (await card.innerText()).slice(0, 200));
+    if (home && !funding && !want.test(await wholeCard(card))) throw new Error('the home page says: ' + (await card.innerText()).slice(0, 200));
+    if (home && !/Agora has done this[\s\S]*Drafted the paperwork[\s\S]*One step left/i.test(await card.innerText())) throw new Error('the home page does not show what is done and the step left');
     if (home) { await p.locator('button:has-text("See full results")').click(); await p.waitForURL(/\/request\//, { timeout: 60000 }); }
     // Riverbend asks about its local preference before it ranks some requests.
     const pref = p.getByRole('button', { name: 'No', exact: true }).and(p.locator('button:left-of(button:has-text("Always ask"))')).first();
     await card.or(pref).first().waitFor({ timeout: 60000 }); if (await pref.count()) { await pref.click(); await card.waitFor({ timeout: 60000 }); }
     if (funding) { await card.getByRole('button', { name: funding, exact: true }).click(); await p.waitForTimeout(1500); }
     if ((await p.locator('[data-verdict]').count()) !== 1) throw new Error('not exactly one verdict on the results page');
-    const said = await card.innerText();
+    const said = await wholeCard(card);
+    if (step_ && (await card.locator('[data-step]').getAttribute('data-step')) !== step_) throw new Error('the step left is ' + (await card.locator('[data-step]').innerText()));
     if (!want.test(said)) throw new Error(`the verdict reads: ${said.slice(0, 200)}`);
     await p.locator('a[href$="/packet"]').first().click(); await p.locator('.packet').waitFor({ timeout: 60000 });
     const text = await p.locator('.packet').innerText();
@@ -258,10 +262,10 @@ require('fs').mkdirSync(OUT, { recursive: true });
     if (pages) { const n = ((await p.pdf({ preferCSSPageSize: true })).toString('latin1').match(/\/Type\s*\/Page\b(?!s)/g) || []).length; if (n > pages) throw new Error(`the packet prints on ${n} pages`); }
     return `${said.split('\n').filter(Boolean)[1]} in ${secs}s`;
   };
-  await step(18, 'EB-1: 40 folding tables, staff can buy', () => easy('40 folding tables for the rec center', /Staff can buy this[\s\S]*\$10,560 from Riverside Office Supply under Riverbend RB-2024-117/, { packet: [/REQUISITION/, /\[Account code\]/, /Fee on this contract/, /demo/i], pages: 2 }));
+  await step(18, 'EB-1: 40 folding tables, staff can buy', () => easy('40 folding tables for the rec center', /Staff can buy this[\s\S]*\$10,560 from Riverside Office Supply under Riverbend RB-2024-117/, { packet: [/REQUISITION/, /\[Account code\]/, /Fee on this contract/, /demo/i], pages: 2, step: 'cart' }));
   await step(19, 'EB-2: a box of pencils, a quick buy', () => easy('a box of pencils for the front desk', /Staff can buy this[\s\S]*Riverbend lets staff buy under \$10,000[\s\S]*P-card/));
   await step(20, 'EB-3: between the thresholds, three quotes, and a changed threshold changes the verdict', async () => {
-    const note = await easy('400 desk fans for the cooling centers', /Needs quotes[\s\S]*Riverbend requires three quotes from \$10,000 to \$50,000[\s\S]*asked and compared/, { packet: [/QUOTE/i, /hasn't used before/i] });
+    const note = await easy('400 desk fans for the cooling centers', /Needs quotes[\s\S]*Riverbend requires three quotes from \$10,000 to \$50,000[\s\S]*asked and compared/, { packet: [/QUOTE/i, /hasn't used before/i], step: 'quotes' });
     const url = p.url().replace(/\/packet$/, '');
     await p.goto(B + '/procurement/setup'); await p.locator('#buying-rules').waitFor({ timeout: 30000 });
     const rules = (await call({ action: 'purchasePacket', requestId: url.split('/').pop() })).result.verdict.rule;
@@ -274,12 +278,12 @@ require('fs').mkdirSync(OUT, { recursive: true });
   await step(21, 'EB-4: the tables on grant money: a warning under the federal threshold, purchasing first over it', async () => {
     const note = await easy('40 folding tables for the rec center', /Staff can buy this[\s\S]*Federal or grant money[\s\S]*\$15,000 federal micro-purchase threshold[\s\S]*FAR 2\.101/, { funding: 'Yes', packet: [/Paid from grant or federal money: Yes/, /FAR 2\.101/] });
     const { request } = (await call({ action: 'createRequest', text: '60 folding tables for the rec center', funding: 'yes' })).result;
-    await p.goto(B + '/request/' + request.id); const card = p.locator('[data-verdict]').first(); await card.waitFor({ timeout: 60000 }); const said = await card.innerText();
+    await p.goto(B + '/request/' + request.id); const card = p.locator('[data-verdict]').first(); await card.waitFor({ timeout: 60000 }); const said = await wholeCard(card);
     if (!/Purchasing needs to act first[\s\S]*Federal or grant money[\s\S]*federal clauses/.test(said)) throw new Error('60 tables: ' + said.slice(0, 200));
     return `${note}; 60 tables: purchasing first`;
   });
   await step(22, 'EB-5: nothing covers it, to purchasing with a draft, and a link anyone can read', async () => {
-    const note = await easy('a submersible drone for dam inspections', /Goes to purchasing[\s\S]*contracts other governments hold/, { packet: [/SOLICITATION/i, /Contracts other governments hold for this/i] });
+    const note = await easy('a submersible drone for dam inspections', /Goes to purchasing[\s\S]*contracts other governments hold/, { packet: [/SOLICITATION/i, /Contracts other governments hold for this/i], step: 'send' });
     await p.locator('button:has-text("Share by link")').click(); const a = p.locator('a[data-share]'); await a.waitFor({ timeout: 30000 });
     const guest = await b.newContext(); const q = await guest.newPage();
     try {

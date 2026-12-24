@@ -41,6 +41,12 @@ export default function PacketPage() {
     if (ready) void load();
   }, [ready, buyer, load]);
 
+  // A link to one document, or to the form that sends it, lands there once the packet has loaded.
+  const loaded = Boolean(packet);
+  useEffect(() => {
+    if (loaded && window.location.hash) document.getElementById(window.location.hash.slice(1))?.scrollIntoView();
+  }, [loaded]);
+
   const run = async (key: string, fn: () => Promise<void>) => {
     setBusy(key);
     setError(null);
@@ -114,13 +120,13 @@ export default function PacketPage() {
         drafts={
           <>
             {packet.drafts.map((d) => (
-              <div key={d.kind}>
+              <div key={d.kind} id={`draft-${d.kind}`} className="scroll-mt-24">
                 {editing === d.kind ? (
                   <div className="mb-2 border border-primary-darker bg-white px-4 py-3">
-                    <label htmlFor={`draft-${d.kind}`} className="mb-2 block text-sm font-bold text-ink">
+                    <label htmlFor={`edit-${d.kind}`} className="mb-2 block text-sm font-bold text-ink">
                       Draft: {d.label}
                     </label>
-                    <textarea id={`draft-${d.kind}`} rows={18} value={text[d.kind]} onChange={(e) => setText((t) => ({ ...t, [d.kind]: e.target.value }))} className="w-full font-mono text-ui-4xs leading-relaxed" />
+                    <textarea id={`edit-${d.kind}`} rows={18} value={text[d.kind]} onChange={(e) => setText((t) => ({ ...t, [d.kind]: e.target.value }))} className="w-full font-mono text-ui-4xs leading-relaxed" />
                   </div>
                 ) : (
                   <DraftText title={`Draft: ${d.label}`} text={text[d.kind] ?? d.text} />

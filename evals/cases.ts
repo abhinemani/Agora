@@ -35,6 +35,7 @@ import { contractDetail } from "../lib/contracts";
 import { heldPages } from "../lib/docs";
 import type { Packet } from "../lib/packet";
 import { decide, itemFacts, leadItem, type VerdictFacts } from "../lib/verdict";
+import { legwork } from "../lib/legwork";
 import { federalTermsIn } from "../lib/federal-terms";
 import { mustExplain, pricedAsks } from "../lib/quotes";
 import { packetKinds } from "../lib/paperwork";
@@ -1724,6 +1725,27 @@ export const CASES: Case[] = [
       is<Record<string, { kind: string; drafts: string }>>("staff, staff, quotes, staff (act first over the federal threshold), purchasing, act first, with their drafts", (v) => JSON.stringify(Object.values(v).map((x) => `${x.kind}:${x.drafts}`)) === JSON.stringify(["staff:requisition,memo", "staff:requisition,memo", "quotes:quote_request,memo", "staff:requisition,memo", "act_first:requisition,memo", "purchasing:solicitation_brief,memo", "act_first:join_note,participation,memo"])),
       is<Record<string, { empty: string[] }>>("no empty section", (v) => Object.values(v).every((x) => x.empty.length === 0)),
     ],
+  },
+  {
+    id: "verdict.guard.one-step",
+    task: "dive_read",
+    title: "Each kind of answer leaves the right single step: a computed price is confirmed before the cart, and nothing goes to the cart that needs quotes or purchasing",
+    canned: {},
+    run: async () => {
+      const f = { supplier: "Acme", order: "cart" as const, agency: true };
+      const v = (kind: "staff" | "quotes" | "act_first" | "purchasing", cover: "open" | "join" | "off_contract" | "none" = "open") => ({ kind, cover, total: 100, join: null });
+      return [
+        legwork(v("staff"), f),
+        legwork(v("staff"), { ...f, computed: true }),
+        legwork(v("staff"), { ...f, order: "site", site: "Sourcewell" }),
+        legwork(v("staff"), { ...f, settled: false }),
+        legwork(v("quotes", "off_contract"), f),
+        legwork(v("act_first", "join"), f),
+        legwork(v("purchasing", "none"), f),
+        legwork(v("purchasing", "none"), { ...f, purchasing: "waiting" }),
+      ].map((w) => w.step.to);
+    },
+    expect: [is<string[]>("cart, packet, site, confirm, quotes, send, send, packet", (v) => v.join() === "cart,packet,site,confirm,quotes,send,send,packet")],
   },
   {
     id: "verdict.guard.same-on-both-pages",

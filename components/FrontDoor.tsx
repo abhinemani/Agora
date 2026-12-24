@@ -17,12 +17,13 @@ import { ErrorNote } from "./ui";
 import { Feedback } from "./Feedback";
 import { FitLine, SetAside, SpecLine } from "./FitLine";
 import { specText } from "@/lib/specs";
-import { goHref } from "@/lib/coops";
+import { goHref, listingLinksOut } from "@/lib/coops";
+import { legwork } from "@/lib/legwork";
 import type { DiveFilter, DiveItem, DiveQuestion, DiveState } from "@/lib/dive";
 import { foldVariants, offRamp, routeFor, ROUTE_LABEL, toSearch, type FrontDoorUrl, type OffRampPath, type Route, type VariantGroup } from "@/lib/front-door";
 import type { FundingAnswer, Request } from "@/lib/types";
 import { rulesFor, type RuleSet } from "@/lib/buying-rules";
-import { decide, itemFacts, itemOthers, leadItem, type Verdict } from "@/lib/verdict";
+import { decide, itemFacts, itemOthers, leadItem } from "@/lib/verdict";
 import { VerdictCard } from "./VerdictCard";
 
 const label = "eyebrow";
@@ -33,6 +34,8 @@ const outlineBtn =
 const usd = (n: number) => `$${n.toLocaleString("en-US", { maximumFractionDigits: n < 100 ? 2 : 0 })}`;
 const chip = (f: DiveFilter) =>
   f.kind === "price" ? (f.min === undefined ? `Up to ${usd(f.max!)}` : f.max === undefined ? `${usd(f.min)} and up` : `${usd(f.min)} to ${usd(f.max)}`) : f.kind === "word" ? f.value : f.kind === "not_word" ? `Not ${f.value}` : f.kind === "maker" ? f.value : f.kind === "usable" ? "Can buy today" : f.kind === "spec" ? specText(f.key, f.value) : "Has a price";
+/** A product with a price goes in the cart when Agora lists it, or its contract is one this agency can use. */
+const canCart = (i: DiveItem) => i.price != null && (Boolean(i.listing_id) || Boolean(i.offering_id && (i.usable || i.state)));
 const QUANTITIES = [1, 10, 25, 50, 100];
 
 interface Context {
@@ -105,6 +108,7 @@ export function FrontDoor({ initial, onNewSearch }: { initial: FrontDoorUrl; onN
   const [busy, setBusy] = useState(false);
   const [leaving, setLeaving] = useState(false);
   const [error, setError] = useState<string | null>(null);
+  const [stepError, setStepError] = useState<string | null>(null);
   const started = useRef(false);
   // The model's fit judgment arrives after the shortlist; this holds which shortlist it was asked about.
   const [judging, setJudging] = useState(false);
@@ -159,7 +163,8 @@ export function FrontDoor({ initial, onNewSearch }: { initial: FrontDoorUrl; onN
     try {
       const res = await post<DiveResponse>("/api/act", { action: "dive", ...body });
       // A request with no product anywhere in the catalog goes to the results page, which covers contracts and solicitations.
-      if (body.need && res.state.pool === 0) return void (await openRequest());
+      // With nothing to rank, Riverbend's question about favoring local suppliers would only stand in the way.
+      if (body.need && res.state.pool === 0) return void (await openRequest({ to: (rid) => `/request/${rid}` }));
       setState(res.state);
       setCtx(res.context);
       let n = qty;
@@ -232,9 +237,10 @@ export function FrontDoor({ initial, onNewSearch }: { initial: FrontDoorUrl; onN
   const limit = rules.quick_buy_limit;
   const ramp = state ? offRamp(state, n, rules) : null;
   const topFit = Math.max(0, ...(state?.items ?? []).map((i) => i.fit));
-  const rampLoud = Boolean(ramp?.loud);
   // The answer first, chosen as the results page chooses it (leadItem in lib/verdict.ts).
   const rec = leadItem(state?.items ?? [], Boolean(buyer));
+  // The ways out open by themselves only when there is no product to recommend.
+  const rampLoud = Boolean(ramp?.loud && !rec);
   // Size variants of one product show as one card with a size switch; the recommended product's sizes go with it.
   const groups = foldVariants(state?.items ?? []);
   const recGroup = rec ? groups.find((g) => g.items.includes(rec)) : undefined;
@@ -244,12 +250,32 @@ export function FrontDoor({ initial, onNewSearch }: { initial: FrontDoorUrl; onN
   // The verdict on the leading route: the product picked, the one recommended, or a contract open to the agency that sells
   // a match by quote. The same rules answer on the results page and in the packet.
   const open = ctx?.open ?? state?.by_quote.find((c) => c.usable) ?? null;
-  const verdictFor = (item: DiveItem | null): Verdict | null => {
-    if (!state) return null;
-    return decide(itemFacts(item, { rules, buyer, query: state.query, quantity: n, funding, state: ctx?.rule ?? null, open: item && item === picked ? null : open }));
+  const lead = picked ?? shown;
+  const facts = state && itemFacts(lead, { rules, buyer, query: state.query, quantity: n, funding, state: ctx?.rule ?? null, open: lead && lead === picked ? null : open });
+  const verdict = facts && decide(facts);
+  // The step left for a person. The product goes with the request only when the verdict is about it, not about a contract
+  // that sells a match by quote.
+  const mine = lead && facts?.total != null ? { listingId: lead.listing_id, offeringId: lead.offering_id } : {};
+  const listing = lead?.listing_id ? db?.listings.find((l) => l.id === lead.listing_id) : null;
+  const away = Boolean(db && listing && listingLinksOut(db, listing));
+  const order = !lead ? null : canCart(lead) && !away ? "cart" : lead.contract_id && (away || lead.offering_id) ? "site" : null;
+  const work = verdict && facts && legwork(verdict, { supplier: facts.supplier, computed: facts.computed, order, site: lead?.program, agency: Boolean(buyer) });
+  const takeStep = async () => {
+    if (!work) return;
+    const to = work.step.to;
+    if (to === "agency") return void (setPicked(null), setPicking(true));
+    if (to !== "cart" || !lead) return void (await openRequest({ ...mine, to: (rid) => `/request/${rid}/${to === "quotes" ? "quotes" : `packet${to === "send" ? "#purchasing" : ""}`}` }));
+    setLeaving(true);
+    setStepError(null);
+    try {
+      await (lead.listing_id ? act("addToCart", { listingId: lead.listing_id, quantity: n }) : act("addCatalogToCart", { offeringId: lead.offering_id, quantity: n }));
+      router.push("/cart");
+    } catch (e) {
+      setStepError((e as Error).message);
+      setLeaving(false);
+    }
   };
-  const verdict = verdictFor(picked ?? shown);
-  const verdictCard = verdict && (
+  const verdictCard = verdict && work && (
     <VerdictCard
       verdict={verdict}
       provisional={qty == null ? "This is the answer for one. It follows the quantity." : null}
@@ -257,6 +283,13 @@ export function FrontDoor({ initial, onNewSearch }: { initial: FrontDoorUrl; onN
       funding={funding}
       onFunding={answerFunding}
       busy={busy || leaving}
+      work={{
+        ...work,
+        href: work.step.to === "site" && lead?.contract_id ? goHref(lead.contract_id, { listing: lead.listing_id, offering: lead.offering_id }) : undefined,
+        onStep: () => void takeStep(),
+        onPaper: (kind) => void openRequest({ ...mine, to: (rid) => `/request/${rid}/packet#draft-${kind}` }),
+        error: stepError,
+      }}
     />
   );
 
@@ -364,7 +397,7 @@ export function FrontDoor({ initial, onNewSearch }: { initial: FrontDoorUrl; onN
         <ErrorNote message={error} />
       </div>
 
-      <div className="mt-2 grid items-start gap-6 lg:grid-cols-[minmax(0,360px)_minmax(0,1fr)]">
+      <div className="mt-2 grid grid-cols-1 items-start gap-6 lg:grid-cols-[minmax(0,360px)_minmax(0,1fr)]">
         {/* The conversation: what was asked and answered, and the current question. On a phone the question moves to a sheet. */}
         <section aria-label="Conversation" className="border border-base-light bg-white max-lg:order-2">
           <div className="relative space-y-4 px-5 pt-5" aria-live="polite">
@@ -425,8 +458,6 @@ export function FrontDoor({ initial, onNewSearch }: { initial: FrontDoorUrl; onN
 
           {state && !picked && (
             <>
-              {rampLoud && ramp && <OffRampPanel id="none-fit" ramp={ramp} state={state} quantity={n} limit={limit} ctx={ctx} busy={working} onOpen={openRequest} isRec={ref} />}
-
               <div className="flex flex-wrap items-center gap-2">
                 <span className={`${label} text-base-dark`}>
                   {state.matched} of {state.pool} match
@@ -487,6 +518,7 @@ export function FrontDoor({ initial, onNewSearch }: { initial: FrontDoorUrl; onN
                   onSetAgency={() => setPicking(true)}
                 />
               )}
+              {rampLoud && ramp && <OffRampPanel id="none-fit" ramp={ramp} state={state} quantity={n} limit={limit} ctx={ctx} busy={working} onOpen={openRequest} isRec={ref} />}
               {ask && !busy && <div className="border border-base-light bg-white p-4 lg:hidden">{question("sheet")}</div>}
               {state.reading?.read_as && (
                 <div className="flex flex-wrap items-center gap-x-3 gap-y-1 border-l-4 border-primary bg-white px-3 py-2 text-ui-2xs text-base-darker">
@@ -849,7 +881,7 @@ function RouteStage({
   const total = item.price != null ? item.price * quantity : null;
   const { route } = routeFor(total, rules, { onContract: Boolean(item.contract_id) });
   // A co-op or state contract product with a contract price this agency can use goes in the cart like any other.
-  const cartable = item.price != null && (Boolean(item.listing_id) || Boolean(item.offering_id && (item.usable || item.state)));
+  const cartable = canCart(item);
   const cartButton =
     cart === "added" ? (
       <Link href="/cart" className={linkBtn}>

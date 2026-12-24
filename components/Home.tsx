@@ -14,7 +14,9 @@ import { ErrorNote, Loading } from "@/components/ui";
 import type { Story } from "@/lib/story";
 import type { Request } from "@/lib/types";
 import { EXAMPLES, fromSearch, requestKind, toSearch, type FrontDoorUrl } from "@/lib/front-door";
+import { BUYER_PRESETS } from "@/lib/vehicles";
 
+const RIVERBEND = BUYER_PRESETS.find((p) => p.buyer.name === "City of Riverbend")!.buyer;
 /** The examples a phone shows: a product, software and a service. */
 const ON_PHONE = new Set([0, 3, 4]);
 
@@ -188,8 +190,15 @@ export function Home({ asked, held, story }: { asked: boolean; held: Totals; sto
       <HomeStory
         story={story}
         totals={totals}
+        asCity={!db?.session.buyer}
         onSearch={(q) => {
           setText(q);
+          void submit(q);
+        }}
+        onTry={async (q) => {
+          setText(q);
+          // With no agency set, an example runs as the city it comes from, so it gives the answer the page shows.
+          if (!db?.session.buyer) await act("setBuyer", { buyer: RIVERBEND }).catch(() => undefined);
           void submit(q);
         }}
         onTop={() => {

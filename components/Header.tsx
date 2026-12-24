@@ -120,7 +120,7 @@ export function Header() {
         </nav>
         <div className="ml-auto flex items-center gap-1 sm:gap-3">
           {db && !user && (
-            <button type="button" onClick={() => askToSignIn()} className="min-h-[40px] shrink-0 px-2 text-ui-xs font-bold text-primary hover:text-primary-dark">
+            <button type="button" onClick={() => askToSignIn()} className="hidden min-h-[40px] shrink-0 px-2 sm:block text-ui-xs font-bold text-primary hover:text-primary-dark">
               Sign in
             </button>
           )}

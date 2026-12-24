@@ -11,12 +11,16 @@ import { Arrow, Search } from "@/components/icons";
 import { useStore } from "@/components/store";
 import { useTotals, type Totals } from "@/components/totals";
 import { ErrorNote, Loading } from "@/components/ui";
+import type { Story } from "@/lib/story";
 import type { Request } from "@/lib/types";
 import { EXAMPLES, fromSearch, requestKind, toSearch, type FrontDoorUrl } from "@/lib/front-door";
 
+/** The examples a phone shows: a product, software and a service. */
+const ON_PHONE = new Set([0, 3, 4]);
+
 /** The home page. The server sends it whole, story and all, so it can be read before the store loads (app/page.tsx). `asked`
  * is true when the address already holds a request, which opens the guided search instead. */
-export function Home({ asked, held }: { asked: boolean; held: Totals }) {
+export function Home({ asked, held, story }: { asked: boolean; held: Totals; story: Story }) {
   const { db, act, role, setRole } = useStore();
   const router = useRouter();
   const [text, setText] = useState("");
@@ -102,14 +106,14 @@ export function Home({ asked, held }: { asked: boolean; held: Totals }) {
   return (
     <div className="pb-8">
       {/* Hero: who's buying, one box, one button. Full bleed, out of main's padding. */}
-      <section className="relative -mt-8 mx-[calc(50%-50vw)] overflow-hidden bg-brand px-5 pb-16 pt-14 sm:pb-24 sm:pt-20">
+      <section className="relative -mt-8 mx-[calc(50%-50vw)] overflow-hidden bg-brand px-5 pb-10 pt-10 sm:pb-24 sm:pt-20">
         <BlueprintBackdrop />
         <div className="relative mx-auto max-w-3xl">
           <h1 className="text-balance text-center font-heading text-heading-2xl font-bold leading-[1.12] text-onbrand sm:text-heading-3xl">The easiest compliant way to buy it</h1>
           <p className="mx-auto mt-4 max-w-2xl text-balance text-center text-body-md leading-relaxed text-onbrand-soft sm:text-body-lg">
             Say what the agency needs. Agora says who can buy it, under which contract, and what happens next.
           </p>
-          <div className="mt-10">
+          <div className="mt-6 sm:mt-10">
             {/* The agency decides the answer, so it sits with the question. Optional, and kept in this browser. */}
             <div className="mb-3 flex flex-wrap items-center gap-x-2 text-ui-2xs text-onbrand-soft">
               <span>
@@ -163,12 +167,13 @@ export function Home({ asked, held }: { asked: boolean; held: Totals }) {
             </div>
           )}
           <div className="mt-6 flex flex-wrap justify-center gap-2.5">
-            {EXAMPLES.map((e) => (
+            {/* A phone shows three, so the story starts on the first swipe. */}
+            {EXAMPLES.map((e, i) => (
               <button
                 key={e}
                 onClick={() => submit(e)}
                 disabled={busy}
-                className="inline-flex min-h-[40px] items-center rounded-full border border-onbrand/40 bg-onbrand/5 px-3.5 text-ui-2xs text-onbrand transition hover:border-onbrand/80 hover:bg-onbrand/15 disabled:opacity-60"
+                className={`${ON_PHONE.has(i) ? "inline-flex" : "hidden sm:inline-flex"} min-h-[44px] items-center rounded-full border border-onbrand/40 bg-onbrand/5 px-3.5 text-ui-2xs text-onbrand transition hover:border-onbrand/80 hover:bg-onbrand/15 disabled:opacity-60`}
               >
                 {e}
               </button>
@@ -181,7 +186,7 @@ export function Home({ asked, held }: { asked: boolean; held: Totals }) {
       </section>
 
       <HomeStory
-        db={db}
+        story={story}
         totals={totals}
         onSearch={(q) => {
           setText(q);

@@ -28,12 +28,12 @@
   "corcraft_on_approved_records": 994
  },
  "suppliers": 1313,
- "priced_lines": 6881,
+ "priced_lines": 6596,
  "prices": {
-  "rule": 3036,
+  "rule": 2751,
   "reviewed": 2699,
   "by_basis": {
-   "net_price": 3036,
+   "net_price": 2751,
    "contract_price": 1580,
    "ceiling": 396,
    "index_adjusted": 723

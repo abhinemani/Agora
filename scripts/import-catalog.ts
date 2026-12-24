@@ -998,6 +998,13 @@ const documents = rawDocuments.map((d) => {
   return { id: d.document_id, contract: d.contract_id, coop: d.cooperative, url: d.url, label: d.label, kind: ext === "html" ? "htm" : ext };
 });
 
+// The cart and a request's chosen product look an offering up by its id, so two may never share one.
+for (const [what, rows] of [["suppliers", suppliers], ["contracts", contracts], ["products", products], ["offerings", offerings]] as [string, { id: string }[]][]) {
+  const seen = new Set<string>();
+  const repeated = rows.filter((r) => seen.size === seen.add(r.id).size).map((r) => r.id);
+  if (repeated.length) throw new Error(`${repeated.length} ${what} share an id with another: ${repeated.slice(0, 5).join(", ")}`);
+}
+
 const catalog = { version: 1, retrieved: RETRIEVED, state_retrieved: Object.fromEntries(STATE_SOURCES.map((s) => [s.program, s.retrieved])), suppliers, contracts, products, offerings, documents, awarded };
 mkdirSync(join(ROOT, "seed/catalog"), { recursive: true });
 writeFileSync(join(ROOT, "seed/catalog/catalog.json.gz"), gzipSync(JSON.stringify(catalog), { level: 9 }));

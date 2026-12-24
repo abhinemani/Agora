@@ -1482,6 +1482,22 @@ export const CASES: Case[] = [
     ],
   },
   {
+    id: "catalog.guard.ids",
+    task: "dive_read",
+    title: "Each offering has its own id, so choosing the drum never puts the tote in the cart",
+    canned: {},
+    run: async () => {
+      const idx = catalogIndex();
+      const offers = [...idx.offeringsByContract.values()].flat();
+      const paint = (idx.offeringsByContract.get("con_ny_PC69551") ?? []).filter((o) => o.price === 12.31);
+      return { repeated: offers.length - new Set(offers.map((o) => o.id)).size, units: paint.map((o) => o.unit).sort(), ids: new Set(paint.map((o) => o.id)).size };
+    },
+    expect: [
+      is<Record<string, unknown>>("no id is used twice", (v) => v.repeated === 0),
+      is<Record<string, unknown>>("the drum and the tote are both there, apart", (v) => /tote/.test(String(v.units)) && /drum/.test(String(v.units)) && v.ids === (v.units as unknown[]).length),
+    ],
+  },
+  {
     id: "discounts.guard.match",
     task: "dive_read",
     title: "A price is computed only when one stated discount fits the price list, and every computed price in the catalog adds up",

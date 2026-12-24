@@ -374,6 +374,8 @@ for (const r of src.contracts) {
 const BASIS: Record<string, string> = { net_price: "contract net price (list less the contract discount)", contract_price: "awarded contract price", ceiling: "ceiling rate (the most an agency pays)", index_adjusted: "base price, before the award's monthly index adjustment" };
 const products = new Map<string, Record<string, unknown>>();
 const offerings: Record<string, unknown>[] = [];
+// The product each offering id prices: one line can price two containers alike, and a file can repeat a line.
+const offeringProduct = new Map<string, string>();
 const priceStats = { rule: 0, reviewed: 0, by_basis: {} as Record<string, number> };
 const contractIds = new Set(contracts.map((c) => c.contract_id as string));
 // (Preferred-source contracts are added after prices, below.)
@@ -386,11 +388,18 @@ for (const [file, key] of [["prices-rule.json", "rule"], ["prices-reviewed.json"
     const name = `${r.item}${r.region ? ` (${r.region})` : ""}`.replace(/\s+/g, " ").trim().slice(0, 180);
     const pid = `prd_ny_${hash(`${r.item}|${r.maker ?? ""}|${r.sku ?? ""}`.toLowerCase())}`;
     if (!products.has(pid)) products.set(pid, { product_id: pid, product_name: String(r.item).slice(0, 180), manufacturer: r.maker ?? null, manufacturer_sku: r.sku ?? null, record_type: "awarded_line_item", title_conflict_requires_review: false });
+    let oid = `off_ny_${hash(`${cid}|${r.line}|${r.price}|${r.region ?? ""}`)}`;
+    if (offeringProduct.has(oid)) {
+      if (offeringProduct.get(oid) === pid) continue;
+      oid = `off_ny_${hash(`${cid}|${r.line}|${r.price}|${r.region ?? ""}|${pid}`)}`;
+      if (offeringProduct.has(oid)) continue;
+    }
+    offeringProduct.set(oid, pid);
     const basis = String(r.basis ?? "contract_price");
     priceStats[key]++;
     priceStats.by_basis[basis] = (priceStats.by_basis[basis] ?? 0) + 1;
     offerings.push({
-      offering_id: `off_ny_${hash(`${cid}|${r.line}|${r.price}|${r.region ?? ""}`)}`,
+      offering_id: oid,
       product_id: pid,
       supplier_id: c.supplier_id,
       contract_id: cid,

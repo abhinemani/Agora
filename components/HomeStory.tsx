@@ -19,7 +19,7 @@ const LEAD = "max-w-[34em] text-body-md leading-relaxed";
  * is 87.1 hours". Read December 24, 2026. */
 const STUDY = "https://rothiams.com/wp-content/uploads/2024/10/Tracking-the-Cost-of-an-RFP_FINAL_08.2024-1-1.pdf";
 const INTRO =
-  "Take a look at Agora: agora.ethoslabs.us. Type what your agency needs to buy, and it says who can buy it, under which contract and what happens next. Searching is free and needs no account. It is still early, so check its answers with purchasing.";
+  "Type what your agency needs to buy, and Agora says who can buy it and under which contract. It's free, and still early, so check its answers with purchasing: agora.ethoslabs.us";
 
 /** Signed by the product owner, who approved these words on December 24, 2026. Don't reword it without the owner's yes. */
 const LETTER = [
@@ -29,15 +29,6 @@ const LETTER = [
   "The places with the least help worry me most. At Euna Solutions, I started a sales team just for small cities and counties, because most vendors overlook them. They have purchasing rules to follow too, with far fewer people to work them out.",
   "For most of my career, software couldn’t read a thousand pages alongside a buyer. Now it can. It still shouldn’t make up a price, and a person should still make the call.",
   "That’s Agora. Tell it what you need to buy, and it shows you the contracts that cover it and what your rules ask for. When it doesn’t have a price, it says so. If it gets something wrong, I’d like to know.",
-];
-
-const CAREER = [
-  { place: "Code for America", role: "Co-Executive Director", years: "2010 to 2014" },
-  { place: "Los Angeles", role: "Chief Data Officer", years: "2014 to 2015" },
-  { place: "Sacramento", role: "Chief Innovation Officer", years: "2016 to 2017" },
-  { place: "EthosLabs", role: "Founder, backing civic startups", years: "2017 to 2023" },
-  { place: "Euna Solutions", role: "SVP, Product Strategy", years: "2023 to 2025" },
-  { place: "Agora", role: "Founder", years: "Now" },
 ];
 
 export function HomeStory({ story, totals, onSearch, onTop }: { story: Story; totals: Totals; onSearch: (request: string) => void; onTop: () => void }) {
@@ -59,7 +50,6 @@ function Answer({ story, onSearch }: { story: Story; onSearch: (request: string)
       <div className="mx-auto grid max-w-6xl gap-8 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.05fr)] lg:items-center lg:gap-x-20 lg:gap-y-0">
         <div className="lg:self-end">
           <h2 className={H2}>Ask in plain words. Get one answer.</h2>
-          <p className={`${LEAD} mt-4 text-base-darker`}>Not a list of links. Agora says whether staff can buy it, from whom, under which contract and who has to approve.</p>
         </div>
         {story.worked && (
           <div className="lg:col-start-2 lg:row-span-2 lg:row-start-1">
@@ -67,13 +57,14 @@ function Answer({ story, onSearch }: { story: Story; onSearch: (request: string)
           </div>
         )}
         <div className="lg:mt-8 lg:self-start">
-          <Points
-            items={[
-              ["It follows the agency's rules", "Its spending limits, the contracts it holds and the co-ops it belongs to."],
-              ["It drafts the paperwork", "The requisition, the memo, the quote requests, and the email to whoever has to say yes."],
-              ["It never buys on its own", "A person places every order, and approves every purchase that needs approving."],
-            ]}
-          />
+          <ul className="space-y-2 text-body-md font-bold">
+            {["Follows the agency's rules", "Drafts the paperwork", "Leaves the decision to a person"].map((t) => (
+              <li key={t} className="flex items-center gap-3">
+                <span aria-hidden="true" className="h-2.5 w-2.5 shrink-0 bg-primary" />
+                {t}
+              </li>
+            ))}
+          </ul>
           <Link href="/guide#verdict" className="mt-4 inline-flex min-h-[44px] items-center gap-1.5 text-ui-xs font-bold text-primary hover:underline">
             See the four possible answers <Arrow className="h-4 w-4" />
           </Link>
@@ -100,9 +91,8 @@ function Contracts({ shelves, totals, onSearch }: { shelves: Shelf[]; totals: To
             <h2 className={H2}>
               <span className="block text-balance">There&apos;s often a contract already.</span> <span className="block text-balance">Finding it is the hard part.</span>
             </h2>
-            <p className={`${LEAD} mt-4`}>One city can often buy on a contract another has already bid out. But those contracts sit in separate programs, each with its own site and its own rules.</p>
             <p className={`${LEAD} mt-4`}>
-              Agora checks <b>{totals.contracts.toLocaleString()} contracts from {totals.programs} programs</b> in one search, and says which ones the agency can use.
+              Agora checks <b>{totals.programs} programs</b> in one search.
             </p>
           </div>
           {s && (
@@ -142,42 +132,28 @@ function Contracts({ shelves, totals, onSearch }: { shelves: Shelf[]; totals: To
                 </ul>
                 {more.length > 0 && (
                   <p className="mt-4 text-ui-2xs">
-                    And {more.length} more: {more.map((p) => p.name).join(", ")}.
+                    And {more.length} more {more.length === 1 ? "program" : "programs"}.
                   </p>
                 )}
                 <Button className="mt-5 min-h-[48px] w-full" onClick={() => onSearch(s.item)}>
                   Search for {s.item}
                 </Button>
-                <p className="mt-3 text-ui-3xs">Current contracts whose titles name {s.item}, counted once for each supplier. Not all are open to every agency.</p>
+                <p className="mt-3 text-ui-3xs">Current contracts named for it, one per supplier. Not all are open to every agency.</p>
               </div>
             </div>
           )}
         </div>
-        <div className="mt-10 grid gap-3 border-t-2 border-brand-deep/25 pt-8 md:grid-cols-2 md:gap-14 lg:mt-14">
-          <p className="max-w-[22em] text-balance font-heading text-heading-lg font-bold leading-snug sm:text-heading-xl">Starting a new bid instead takes about 87 hours of staff time.</p>
-          <p className="max-w-[36em] text-body-sm leading-relaxed">
-            That is the average across 39 bids and requests for proposals that public agencies volunteered to track, in a{" "}
-            <a href={STUDY} className="font-bold underline underline-offset-4 hover:no-underline">
-              2024 study
-            </a>{" "}
-            sponsored by an association for cooperative purchasing. Sometimes a new bid is still the right call.
+        <div className="mt-10 flex flex-wrap items-baseline gap-x-5 gap-y-1 border-t-2 border-brand-deep/25 pt-7 lg:mt-14">
+          <p className="font-heading text-heading-3xl font-bold leading-none">87 hours</p>
+          <p className="text-body-md">
+            of staff time to run a new bid, on average.{" "}
+            <a href={STUDY} className="inline-block text-ui-2xs font-bold underline underline-offset-4 hover:no-underline">
+              From 39 bids, in a 2024 study sponsored by a co-op purchasing association
+            </a>
           </p>
         </div>
       </div>
     </section>
-  );
-}
-
-function Points({ items }: { items: [string, string][] }) {
-  return (
-    <dl className="space-y-4">
-      {items.map(([t, d]) => (
-        <div key={t}>
-          <dt className="font-heading text-body-md font-bold">{t}</dt>
-          <dd className="mt-1 max-w-[36em] text-body-sm leading-relaxed">{d}</dd>
-        </div>
-      ))}
-    </dl>
   );
 }
 
@@ -211,15 +187,6 @@ function Proof() {
         </div>
         <div className="order-1 lg:order-2">
           <h2 className={H2}>It shows its sources, and says when it isn&apos;t sure.</h2>
-          <p className={`${LEAD} mt-5`}>A buyer answers for every purchase. So Agora shows what each answer rests on, and doesn&apos;t fill a gap with a guess.</p>
-          <div className="mt-6" />
-          <Points
-            items={[
-              ["Prices come from the contract", "Each one is matched to the line it was read from. A list price is called a list price."],
-              ["A yes needs a source", "On the contract check, a yes comes with the record or the passage behind it."],
-              ["It says “Not confirmed”", "When the documents don't say, neither does Agora. It leaves the question for purchasing."],
-            ]}
-          />
           <Link href="/data" className="mt-5 inline-flex min-h-[44px] items-center gap-1.5 text-ui-xs font-bold underline underline-offset-4 hover:no-underline">
             See where the data comes from <Arrow className="h-4 w-4" />
           </Link>
@@ -234,25 +201,23 @@ function Maker() {
     <section className={`${BAND} bg-brand text-onbrand`}>
       <div className="mx-auto max-w-6xl">
         <h2 className={H2}>I&apos;ve worked on both sides of the counter.</h2>
-        <div className="mt-6 gap-14 text-body-md leading-relaxed sm:mt-10 md:columns-2">
-          {LETTER.map((p) => (
-            <p key={p} className="mb-5 break-inside-avoid">
-              {p}
-            </p>
-          ))}
-          <p className="font-heading text-heading-md font-bold">Abhi Nemani</p>
-        </div>
-        <ol className="mt-8 divide-y divide-onbrand-soft/30 border-t-2 border-onbrand-soft/50 sm:mt-12 lg:grid lg:grid-cols-6 lg:gap-x-5 lg:divide-y-0 lg:pt-5">
-          {CAREER.map((s) => (
-            <li key={s.place} className="grid grid-cols-[6.75rem_minmax(0,1fr)] gap-x-3 py-2.5 text-ui-2xs lg:block lg:py-0">
-              <span className="text-onbrand-soft">{s.years}</span>
-              <span>
-                <b className="block text-ui-xs">{s.place}</b>
-                <span className="text-onbrand-soft">{s.role}</span>
-              </span>
-            </li>
-          ))}
-        </ol>
+        <p className="mt-5 max-w-[36em] text-body-md leading-relaxed">{LETTER[0]}</p>
+        {/* The rest is one tap away: the letter is whole, and the page stays short. */}
+        <details className="group mt-3">
+          <summary className="inline-flex min-h-[48px] cursor-pointer list-none items-center font-bold underline underline-offset-4 hover:no-underline [&::-webkit-details-marker]:hidden">
+            <span className="group-open:hidden">Read the rest of the letter</span>
+            <span className="hidden group-open:inline">Close the letter</span>
+          </summary>
+          <div className="mt-3 max-w-[36em] text-body-md leading-relaxed">
+            {LETTER.slice(1).map((p) => (
+              <p key={p} className="mb-5">
+                {p}
+              </p>
+            ))}
+          </div>
+        </details>
+        <p className="mt-3 font-heading text-heading-md font-bold">Abhi Nemani</p>
+        <p className="mt-1 text-ui-2xs leading-relaxed text-onbrand-soft">Code for America, City of Los Angeles, City of Sacramento, Euna Solutions</p>
       </div>
     </section>
   );
@@ -277,7 +242,7 @@ function Next({ onTop }: { onTop: () => void }) {
         <div className="grid items-center gap-12 md:grid-cols-2 md:gap-14">
           <div>
             <h2 className={H2}>Start with the next thing on the list.</h2>
-            <p className={`${LEAD} mt-5`}>Type one thing the agency has to buy this month. Searching is free and needs no account.</p>
+            <p className={`${LEAD} mt-3`}>Free, and no account needed.</p>
             <Button className="mt-6 min-h-[52px] px-7" onClick={onTop}>
               Find how to buy it
             </Button>

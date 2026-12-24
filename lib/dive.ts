@@ -8,6 +8,7 @@
 import { COMPUTED_NOTE, isComputed } from "./discounts";
 import { buildResults, SOURCE_ORDER, coverage, kindMatch, namePhrase, requestTokens, tokens } from "./assistant";
 import { catalogProducts } from "./catalog";
+import { requestKind } from "./front-door";
 import { SPEC_KEYS, SPEC_QUESTION, specText, type SpecKey, type Specs } from "./specs";
 import type { Db, Request } from "./types";
 
@@ -148,6 +149,8 @@ export function conflictsWith(query: string, name: string): boolean {
   });
 }
 
+const SERVICE_LINES = new Set(["Professional services", "Software and services"]);
+
 function gather(db: Db, query: string, opts: DiveSearchOptions = {}): DiveItem[] {
   return gatherAll(db, query, opts).filter((i) => !conflictsWith(query, i.name));
 }
@@ -156,12 +159,18 @@ function gatherAll(db: Db, query: string, opts: DiveSearchOptions = {}): DiveIte
   const buyer = db.session.buyer;
   const items: DiveItem[] = [];
   const asked = requestTokens(query);
+  const goods = requestKind(query) === "product";
 
   // Agora's own listings, through the same matching and eligibility rules as search results.
   const request: Request = { id: "dive", raw_text: query, parsed: { item: query, quantity: 1, category: null, deadline: null, department: "", est_total: 0 }, parse_mode: "offline", preference_answer: null, created_at: "", outcome: null };
   for (const o of buildResults(db, request).groups.flatMap((g) => g.options)) {
     if (o.quote_route) continue;
     const l = o.listing;
+    // A request for a thing isn't met by a service or software that shares a word with it: a patrol car app for "police cars".
+    if (goods && SERVICE_LINES.has(l.category)) continue;
+    const match = kindMatch(asked, [tokens(namePhrase(l.title))]);
+    // Nor by the wrong kind of it: a table storage cart for "golf carts".
+    if (goods && match < 0.5 && o.fit != null && o.fit <= 50) continue;
     items.push({
       id: `l:${l.id}`,
       name: l.title,
@@ -182,7 +191,7 @@ function gatherAll(db: Db, query: string, opts: DiveSearchOptions = {}): DiveIte
       access: o.member === false ? "On a co-op you'd need to join" : "Open to you",
       fit: o.fit,
       cover: coverage(asked, l.title),
-      kind_match: kindMatch(asked, [tokens(namePhrase(l.title))]),
+      kind_match: match,
       kind: null,
       part: false,
       coop: o.group === "coop_contract",

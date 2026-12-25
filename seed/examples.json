@@ -13,7 +13,7 @@
     "quantity": 80,
     "needed_by": null,
     "department": "Justice of the Peace courts",
-    "made_at": "2026-12-25T21:36:12.789Z",
+    "made_at": "2026-12-25T22:45:16.879Z",
     "funding": "no",
     "details": {
      "from": "Example requester",
@@ -127,8 +127,8 @@
       "status": "met",
       "text": "Buying through a co-op meets the state's bidding rule.",
       "source": {
-       "label": "Texas Local Government Code § 271.102(c), as printed in Dallas County's manual, 2022 printing",
-       "url": "https://www.dallascounty.org/Assets/uploads/docs/purchasing/Purchasing-Manual-Revised-2022.pdf",
+       "label": "Texas Local Government Code § 271.102(c), read December 25, 2026",
+       "url": "https://tcss.legis.texas.gov/resources/LG/htm/LG.271.htm",
        "quote": "A local government that purchases goods or services under this subchapter satisfies any state law requiring the local government to seek competitive bids"
       }
      },
@@ -404,7 +404,7 @@
      "label": "Justification memo"
     }
    ],
-   "built_at": "2026-12-25T21:36:14.561Z"
+   "built_at": "2026-12-25T22:45:18.211Z"
   }
  },
  {
@@ -421,7 +421,7 @@
     "quantity": 60,
     "needed_by": null,
     "department": "Park and Recreation",
-    "made_at": "2026-12-25T21:36:14.570Z",
+    "made_at": "2026-12-25T22:45:18.218Z",
     "funding": "no",
     "details": {
      "from": "Example requester",
@@ -535,8 +535,8 @@
       "status": "met",
       "text": "Buying through a co-op meets the state's bidding rule.",
       "source": {
-       "label": "Texas Local Government Code § 271.102(c), as printed in Dallas County's manual, 2022 printing",
-       "url": "https://www.dallascounty.org/Assets/uploads/docs/purchasing/Purchasing-Manual-Revised-2022.pdf",
+       "label": "Texas Local Government Code § 271.102(c), read December 25, 2026",
+       "url": "https://tcss.legis.texas.gov/resources/LG/htm/LG.271.htm",
        "quote": "A local government that purchases goods or services under this subchapter satisfies any state law requiring the local government to seek competitive bids"
       }
      },
@@ -758,7 +758,7 @@
      "label": "Justification memo"
     }
    ],
-   "built_at": "2026-12-25T21:36:14.610Z"
+   "built_at": "2026-12-25T22:45:18.255Z"
   }
  },
  {
@@ -775,7 +775,7 @@
     "quantity": 25,
     "needed_by": null,
     "department": "Public Health",
-    "made_at": "2026-12-25T21:36:14.615Z",
+    "made_at": "2026-12-25T22:45:18.259Z",
     "funding": "yes",
     "details": {
      "from": "Example requester",
@@ -1236,7 +1236,7 @@
      "label": "Justification memo"
     }
    ],
-   "built_at": "2026-12-25T21:36:14.668Z"
+   "built_at": "2026-12-25T22:45:18.308Z"
   }
  },
  {
@@ -1253,7 +1253,7 @@
     "quantity": 40,
     "needed_by": null,
     "department": "Police",
-    "made_at": "2026-12-25T21:36:14.674Z",
+    "made_at": "2026-12-25T22:45:18.312Z",
     "funding": "no",
     "details": {
      "from": "Example requester",
@@ -1270,19 +1270,19 @@
    },
    "made_by": null,
    "verdict": {
-    "kind": "quotes",
-    "label": "Needs quotes",
-    "answer": "Yes, once there's a price",
+    "kind": "act_first",
+    "label": "Purchasing needs to act first",
+    "answer": "Yes, once purchasing agrees",
     "join": null,
     "cover": "open",
     "total": null,
-    "reason": "Angel Armor, LLC's NASPO ValuePoint 198463 covers this with no price on file, so the price comes by quote under that contract.",
-    "rule": "Aurora lets staff buy under $25,000 without quotes, asks for three quotes from $25,000, and takes formal bids from $50,000. The total decides which.",
+    "reason": "Angel Armor, LLC's NASPO ValuePoint 198463 belongs to NASPO ValuePoint, a co-op.",
+    "rule": "The purchasing manager authorizes joining other governments' co-op plans, when that serves the city.",
     "rule_basis": "Read by Agora from the agency's published documents on December 25, 2026. Not legal advice.",
     "approver": "Purchasing",
     "next": [
-     "Send the quote request to Angel Armor, LLC. It is drafted in the packet.",
-     "With the price in hand: a P-card under $25,000, a purchase order above."
+     "Purchasing signs off on using the co-op's contract. The packet has what it needs.",
+     "Then the supplier's quote sets the price."
     ],
     "notes": [],
     "state_warnings": []
@@ -1304,9 +1304,8 @@
      "href": "#coops"
     },
     {
-     "label": "A new solicitation",
-     "why": "The slowest route: for when nothing already in place fits.",
-     "href": "/solicitations/new?request=req_004"
+     "label": "Quotes from suppliers that sell it",
+     "why": "Works only if the total stays under the formal-bid threshold."
     }
    ],
    "map": {
@@ -1326,11 +1325,15 @@
      },
      {
       "layer": "agency",
-      "id": "coop-unread",
+      "id": "aur-coop",
       "label": "Using a co-op",
-      "status": "confirm",
-      "text": "Agora hasn't read what Aurora's own rules say about co-ops.",
-      "source": null
+      "status": "needed",
+      "text": "The purchasing manager authorizes joining other governments' co-op plans, when that serves the city.",
+      "source": {
+       "label": "Aurora City Code § 2-679, current through October 26, 2026",
+       "url": "https://aurora.municipal.codes/Code/2-679",
+       "quote": "The purchasing manager shall have the authority to join with other units of government in cooperative purchasing and contracting plans when the best interests of the city would be served thereby."
+      }
      },
      {
       "layer": "state",
@@ -1421,9 +1424,11 @@
       "source": null
      }
     ],
-    "overlaps": [],
+    "overlaps": [
+     "City Code § 2-672 gives awards under $50,000 to the purchasing manager or a designee. The purchasing policy passes one-time buys under $25,000 to the department."
+    ],
     "missing": [
-     "Aurora's own section on co-op purchases (City Code § 2-679)."
+     "Aurora's own steps for using a co-op contract. The code allows it (§ 2-679) and the purchasing policy never mentions it."
     ]
    },
    "relied": {
@@ -1434,24 +1439,40 @@
     "use": "rule",
     "path": "coop",
     "name": "Cooperative purchasing",
-    "covers": "Joining other governments' cooperative purchasing and contracting plans when that serves the city.",
+    "covers": "Goods and services bought through a co-op plan the city joins with other governments.",
     "things": [],
     "min": null,
     "max": null,
     "only": null,
-    "conditions": [],
-    "limits": [],
-    "approver": null,
+    "conditions": [
+     {
+      "text": "Joining has to serve the city's best interests.",
+      "quote": "when the best interests of the city would be served thereby",
+      "cite": "City Code § 2-679"
+     }
+    ],
+    "limits": [
+     {
+      "text": "The plan is one joined with other units of government. The section doesn't mention co-ops run by a company.",
+      "quote": "to join with other units of government in cooperative purchasing and contracting plans",
+      "cite": "City Code § 2-679"
+     }
+    ],
+    "approver": {
+     "text": "The purchasing manager decides.",
+     "quote": "The purchasing manager shall have the authority to join",
+     "cite": "City Code § 2-679"
+    },
     "papers": [],
-    "quote": "The purchasing manager has authority to join other units of government in cooperative purchasing and contracting plans when the city's best interests would be served",
+    "quote": "The purchasing manager shall have the authority to join with other units of government in cooperative purchasing and contracting plans when the best interests of the city would be served thereby.",
     "cite": "City Code § 2-679",
     "source": {
-     "label": "Aurora City Code (search excerpt only)",
-     "url": "https://aurora.municipal.codes/Code/2-671",
-     "dated": "Seen in a search result; page not opened"
+     "label": "Aurora City Code § 2-679",
+     "url": "https://aurora.municipal.codes/Code/2-679",
+     "dated": "Current through October 26, 2026"
     },
-    "how": "excerpt",
-    "asks": "The words come from a search result and may be a paraphrase of § 2-679. The purchasing policy says nothing about co-op contracts, so ask Purchasing for the section and for its steps, limits and Council review.",
+    "how": "official",
+    "asks": "The section sets no dollar limit and doesn't say whether these purchases skip the city's own bid. Awards of $50,000 or more still go in the weekly report to the city council.",
     "watch": [],
     "fit": "open",
     "why": "On a contract that sells it"
@@ -1572,11 +1593,11 @@
      "kind": "memo",
      "written_by": "template",
      "title": "Purchase justification memo",
-     "text": "MEMORANDUM\n\nTo: Purchasing, City of Aurora\nFrom: Example requester, Police\nDate: December 25, 2026\nSubject: 40 body armor vests\n\n1. Decision needed\n  Get a price for 40 body armor vests from Angel Armor, LLC on NASPO ValuePoint 198463.\n  Yes, once there's a price. Angel Armor, LLC's NASPO ValuePoint 198463 covers this with no price on file, so the price comes by quote under that contract.\n\n2. The purchase\n  What it's for: Outfits the spring academy class\n  Supplier: Angel Armor, LLC\n  Contract: NASPO ValuePoint 198463\n  Allowed by: Cooperative purchasing (City of Aurora, City Code § 2-679)\n  Price basis: No price on file\n  Needed by: April 1, 2027\n  Deliver to: [Deliver to]\n  Grant or federal money: No\n  Account code: [Account code]\n  Total: to be set by quote\n\n3. Before anything is ordered\n  - The amount decides: Aurora lets staff buy under $25,000 without quotes, asks for three quotes from $25,000, and takes formal bids from $50,000. The total decides which.\n  - Using a co-op: Agora hasn't read what Aurora's own rules say about co-ops.\n  - Competitively awarded: Listed as awarded by Colorado. No document on file can be read for this.\n  - Cooperative or piggyback language: No document on file can be read for this.\n  - Colorado's rule: Express statute with procedural steps or limits. Purchasing should confirm.\n\nWhat lets it be bought this way\n  Cooperative purchasing, City of Aurora: Joining other governments' cooperative purchasing and contracting plans when that serves the city.\n  - “The purchasing manager has authority to join other units of government in cooperative purchasing and contracting plans when the city's best interests would be served” City Code § 2-679\n\n4. Options considered\n  - Ask purchasing about NPPGov. The agency isn't on that program yet.\n  - A new solicitation. The slowest route: for when nothing already in place fits.\n\n5. What is not known\n  - From the requester: deliver to, account code.\n  - What this will cost. No price file is loaded for NASPO ValuePoint and NPPGov.\n  - Whether NASPO ValuePoint 198463, NASPO ValuePoint 198464 and NPPGov are current. They are research leads: confirm the term with purchasing before ordering.\n  - Aurora's own section on co-op purchases (City Code § 2-679).",
+     "text": "MEMORANDUM\n\nTo: Purchasing, City of Aurora\nFrom: Example requester, Police\nDate: December 25, 2026\nSubject: 40 body armor vests\n\n1. Decision needed\n  Approve use of NASPO ValuePoint 198463 for 40 body armor vests from Angel Armor, LLC, at a price still to be quoted.\n  Yes, once purchasing agrees. Angel Armor, LLC's NASPO ValuePoint 198463 belongs to NASPO ValuePoint, a co-op.\n\n2. The purchase\n  What it's for: Outfits the spring academy class\n  Supplier: Angel Armor, LLC\n  Contract: NASPO ValuePoint 198463\n  Allowed by: Cooperative purchasing (City of Aurora, City Code § 2-679)\n  Price basis: No price on file\n  Needed by: April 1, 2027\n  Deliver to: [Deliver to]\n  Grant or federal money: No\n  Account code: [Account code]\n  Total: to be set by quote\n\n3. Before anything is ordered\n  - Using a co-op: The purchasing manager authorizes joining other governments' co-op plans, when that serves the city.\n  - The amount decides: Aurora lets staff buy under $25,000 without quotes, asks for three quotes from $25,000, and takes formal bids from $50,000. The total decides which.\n  - Competitively awarded: Listed as awarded by Colorado. No document on file can be read for this.\n  - Cooperative or piggyback language: No document on file can be read for this.\n  - Colorado's rule: Express statute with procedural steps or limits. Purchasing should confirm.\n\nWhat lets it be bought this way\n  Cooperative purchasing, City of Aurora: Goods and services bought through a co-op plan the city joins with other governments.\n  - Joining has to serve the city's best interests.\n  - The purchasing manager decides.\n  - Limit: The plan is one joined with other units of government. The section doesn't mention co-ops run by a company.\n  - “The purchasing manager shall have the authority to join with other units of government in cooperative purchasing and contracting plans when the best interests of the city would be served thereby.” City Code § 2-679\n\n4. Options considered\n  - Ask purchasing about NPPGov. The agency isn't on that program yet.\n  - Quotes from suppliers that sell it. Works only if the total stays under the formal-bid threshold.\n\n5. What is not known\n  - From the requester: deliver to, account code.\n  - What this will cost. No price file is loaded for NASPO ValuePoint and NPPGov.\n  - Whether NASPO ValuePoint 198463, NASPO ValuePoint 198464 and NPPGov are current. They are research leads: confirm the term with purchasing before ordering.\n  - Aurora's own steps for using a co-op contract. The code allows it (§ 2-679) and the purchasing policy never mentions it.",
      "label": "Justification memo"
     }
    ],
-   "built_at": "2026-12-25T21:36:14.700Z"
+   "built_at": "2026-12-25T22:45:18.333Z"
   }
  },
  {
@@ -1593,7 +1614,7 @@
     "quantity": 12,
     "needed_by": null,
     "department": "Parks and Recreation",
-    "made_at": "2026-12-25T21:36:14.707Z",
+    "made_at": "2026-12-25T22:45:18.338Z",
     "funding": "no",
     "details": {
      "from": "Example requester",
@@ -1764,10 +1785,11 @@
       "source": null
      }
     ],
-    "overlaps": [],
+    "overlaps": [
+     "The charter says $5,000, adjusted over time, and its note points to City Code § 2-4(b) for today's amount. That section now says less than $32,000, but speaks of settling claims, so confirm the figure with the city. City Code § 43-10 lets one yearly ordinance authorize contracts up to $250,000."
+    ],
     "missing": [
-     "The amount where Phoenix starts asking for quotes, and how many.",
-     "The amount where the city council votes. City Code § 43-10 sends every contract over the city charter's payment threshold to the council, and Agora hasn't read the charter."
+     "The amount where Phoenix starts asking for quotes, and how many."
     ]
    },
    "relied": {
@@ -1926,11 +1948,11 @@
      "kind": "memo",
      "written_by": "template",
      "title": "Purchase justification memo",
-     "text": "MEMORANDUM\n\nTo: Purchasing, City of Phoenix\nFrom: Example requester, Parks and Recreation\nDate: December 25, 2026\nSubject: 12 AEDs\n\n1. Decision needed\n  Approve use of NASPO ValuePoint EV00000354 for 12 AEDs from Avive Solutions, Inc., at a price still to be quoted.\n  Yes, once purchasing agrees. Avive Solutions, Inc.'s NASPO ValuePoint EV00000354 belongs to NASPO ValuePoint, a co-op.\n\n2. The purchase\n  What it's for: One defibrillator for each center that has none\n  Supplier: Avive Solutions, Inc.\n  Contract: NASPO ValuePoint EV00000354\n  Allowed by: Cooperative purchasing, city code (City of Phoenix, Phoenix City Code 43-31)\n  Price basis: No price on file\n  Needed by: May 15, 2027\n  Deliver to: [Deliver to]\n  Grant or federal money: No\n  Account code: [Account code]\n  Total: to be set by quote\n\n3. Before anything is ordered\n  - Using a co-op: Using another government's contract takes an approved Determination Memo.\n  - The amount decides: The total decides which of Phoenix's limits applies, and Agora hasn't read all of them.\n  - Competitively awarded: Listed as awarded by Oklahoma. No document on file can be read for this.\n  - Cooperative or piggyback language: No document on file can be read for this.\n\nWhat lets it be bought this way\n  Cooperative purchasing, city code, City of Phoenix: The City Manager may join or run a cooperative purchase of any goods or services.\n  - State law and the rest of the chapter still apply.\n  - The City Manager has the authority.\n  - “the City Manager is authorized to participate in, sponsor, conduct or administer any cooperative purchasing agreement for the procurement of any goods or services with one or more public procurement units” Phoenix City Code 43-31\n\n4. Options considered\n  - Ask purchasing about NPPGov and BuyBoard (Texas). The agency isn't on that program yet.\n  - Quotes from suppliers that sell it. Works only if the total stays under the formal-bid threshold.\n\n5. What is not known\n  - From the requester: deliver to, account code.\n  - What this will cost. No price file is loaded for NASPO ValuePoint, NPPGov and BuyBoard (Texas).\n  - Whether NASPO ValuePoint EV00000354, NPPGov and BuyBoard (Texas) 798-26 are current. They are research leads: confirm the term with purchasing before ordering.\n  - The amount where Phoenix starts asking for quotes, and how many.\n  - The amount where the city council votes. City Code § 43-10 sends every contract over the city charter's payment threshold to the council, and Agora hasn't read the charter.",
+     "text": "MEMORANDUM\n\nTo: Purchasing, City of Phoenix\nFrom: Example requester, Parks and Recreation\nDate: December 25, 2026\nSubject: 12 AEDs\n\n1. Decision needed\n  Approve use of NASPO ValuePoint EV00000354 for 12 AEDs from Avive Solutions, Inc., at a price still to be quoted.\n  Yes, once purchasing agrees. Avive Solutions, Inc.'s NASPO ValuePoint EV00000354 belongs to NASPO ValuePoint, a co-op.\n\n2. The purchase\n  What it's for: One defibrillator for each center that has none\n  Supplier: Avive Solutions, Inc.\n  Contract: NASPO ValuePoint EV00000354\n  Allowed by: Cooperative purchasing, city code (City of Phoenix, Phoenix City Code 43-31)\n  Price basis: No price on file\n  Needed by: May 15, 2027\n  Deliver to: [Deliver to]\n  Grant or federal money: No\n  Account code: [Account code]\n  Total: to be set by quote\n\n3. Before anything is ordered\n  - Using a co-op: Using another government's contract takes an approved Determination Memo.\n  - The amount decides: The total decides which of Phoenix's limits applies, and Agora hasn't read all of them.\n  - Competitively awarded: Listed as awarded by Oklahoma. No document on file can be read for this.\n  - Cooperative or piggyback language: No document on file can be read for this.\n\nWhat lets it be bought this way\n  Cooperative purchasing, city code, City of Phoenix: The City Manager may join or run a cooperative purchase of any goods or services.\n  - State law and the rest of the chapter still apply.\n  - The City Manager has the authority.\n  - “the City Manager is authorized to participate in, sponsor, conduct or administer any cooperative purchasing agreement for the procurement of any goods or services with one or more public procurement units” Phoenix City Code 43-31\n\n4. Options considered\n  - Ask purchasing about NPPGov and BuyBoard (Texas). The agency isn't on that program yet.\n  - Quotes from suppliers that sell it. Works only if the total stays under the formal-bid threshold.\n\n5. What is not known\n  - From the requester: deliver to, account code.\n  - What this will cost. No price file is loaded for NASPO ValuePoint, NPPGov and BuyBoard (Texas).\n  - Whether NASPO ValuePoint EV00000354, NPPGov and BuyBoard (Texas) 798-26 are current. They are research leads: confirm the term with purchasing before ordering.\n  - The amount where Phoenix starts asking for quotes, and how many.",
      "label": "Justification memo"
     }
    ],
-   "built_at": "2026-12-25T21:36:14.731Z"
+   "built_at": "2026-12-25T22:45:18.360Z"
   }
  },
  {
@@ -1947,7 +1969,7 @@
     "quantity": 1,
     "needed_by": null,
     "department": "Flood Control",
-    "made_at": "2026-12-25T21:36:14.737Z",
+    "made_at": "2026-12-25T22:45:18.364Z",
     "funding": "no",
     "details": {
      "from": "Example requester",
@@ -2129,7 +2151,7 @@
      "label": "Justification memo"
     }
    ],
-   "built_at": "2026-12-25T21:36:14.763Z"
+   "built_at": "2026-12-25T22:45:18.386Z"
   }
  }
 ]

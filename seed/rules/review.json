@@ -99,9 +99,6 @@
   "tx-coop": {
    "asks": "Whether a privately run co-op counts as an organization of governments is a question for counsel. A government's own code may also ask for council or court approval."
   },
-  "tx-interlocal": {
-   "asks": null
-  },
   "tx-gsa": {
    "asks": "Federal law decides which schedules are open to local governments. Not every one is."
   },
@@ -143,9 +140,6 @@
    ],
    "asks": null
   },
-  "tx-joc": {
-   "asks": "The contract itself is competed first. Only the later orders skip a new bid."
-  },
   "tx-1295": {
    "use": "term",
    "asks": "Some contracts are left out, such as ones with publicly traded companies."
@@ -155,9 +149,6 @@
   },
   "aur-informal": {
    "max": 49999.99
-  },
-  "den-g-informal": {
-   "min": 10000.01
   },
   "jc-informal": {
    "min": 25000.01
@@ -325,19 +316,6 @@
   },
   "jc-stdz": {
    "things": []
-  },
-  "aur-n3": {
-   "things": [
-    "software maintenance",
-    "equipment maintenance",
-    "service and maintenance"
-   ]
-  },
-  "aur-code-service": {
-   "things": [
-    "parts",
-    "equipment repair"
-   ]
   },
   "txk-patent": {
    "conditions": [

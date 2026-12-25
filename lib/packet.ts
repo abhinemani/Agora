@@ -30,8 +30,8 @@ export interface Packet {
   others: RankedOther[];
   /** Every rule on this purchase, layer by layer. The memo sets it out. */
   map: RuleMap;
-  /** How many quotes the agency's rules ask for. */
-  quotes_needed: number;
+  /** How many quotes the agency's rules ask for, or null when nobody has read a number. */
+  quotes_needed: number | null;
   price_basis: string;
   /** Where Agora looked, and what it found there. */
   looked: string[];
@@ -132,7 +132,7 @@ export async function buildPacket(db: Db, results: Results, found: Plan, author:
     },
     others: resultsOthers(results, plan, verdict),
     map,
-    quotes_needed: rulesAt(rules, verdict.total).quotes_required,
+    quotes_needed: rules.policy && rules.assumed?.includes("count") ? null : rulesAt(rules, verdict.total).quotes_required,
     price_basis: priceBasis(results, plan),
     looked: routesChecked(results).map((s) => s.replace(/^\s*- /, "")),
     rules_basis: verdict.rule_basis,

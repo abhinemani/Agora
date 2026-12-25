@@ -1746,7 +1746,8 @@ export const CASES: Case[] = [
         return {
           none: await of(riverbend, "a submersible drone for dam inspections"),
           staff: await of(riverbend, "40 folding tables for the rec center", "no", { from: "Pat Example", department: "Parks", purpose: "Replaces broken tables", needed_by: "March 1", deliver_to: "12 Elm Street", account_code: "101-42" }),
-          unread: await of({ name: "Jefferson County", state: "CO", entity_type: "county" as const, population: null }, "60 office chairs for the library"),
+          unread: await of(county, "60 office chairs for the library"),
+          counted: await of({ name: "Jefferson County", state: "CO", entity_type: "county" as const, population: null }, "60 office chairs for the library"),
           vote: await of(county, "120 laptops for the clerk's office", "no"),
         };
       } finally {
@@ -1756,7 +1757,7 @@ export const CASES: Case[] = [
     expect: [
       is<Memos>("nothing covers it: a solicitation, no co-op recommended, and the gaps are named", (v) => v.none.ask === "Start a solicitation for a submersible drone." && /What it will cost/.test(v.none.unknowns) && /grant or federal money/.test(v.none.unknowns) && !/Nothing flagged|\(Recommended\)/.test(v.none.text) && v.none.options > 3),
       is<Memos>("the requester's details fill the memo and the requisition", (v) => v.staff.blanks === 0 && /Deliver to: 12 Elm Street/.test(v.staff.text) && /Account code: 101-42/.test(v.staff.text) && !/\[/.test(v.staff.text)),
-      is<Memos>("a number of quotes nobody has read isn't stated as the county's", (v) => !/three quotes/i.test(v.unread.text)),
+      is<Memos>("a number of quotes is given only where the policy gives one", (v) => !/three quotes/i.test(v.unread.text) && /three quotes/i.test(v.counted.text)),
       is<Memos>("a shared contract over $50,000 at Dallas County goes to a vote, on an invented record that says so", (v) => v.vote.sign === "Approved by the Commissioners Court, by vote" && /Using a co-op/.test(v.vote.first) && /invented record/.test(v.vote.contract)),
     ],
   },
@@ -2459,7 +2460,7 @@ export const CASES: Case[] = [
 ];
 
 /** A packet's verdict, its drafts, and any part of it that came out empty. */
-type Memos = Record<"none" | "staff" | "vote" | "unread", { ask: string; unknowns: string; first: string; sign: string; blanks: number; contract: string; options: number; text: string }>;
+type Memos = Record<"none" | "staff" | "vote" | "unread" | "counted", { ask: string; unknowns: string; first: string; sign: string; blanks: number; contract: string; options: number; text: string }>;
 function packetOf(p: Packet) {
   const parts: Record<string, unknown> = { reason: p.verdict.reason, rule: p.verdict.rule, next: p.verdict.next.join(), others: p.others.map((o) => o.why).join(), route: p.route.title && p.route.why && p.route.needed, rules: p.map.lines.length, sources: p.sources.length, unknowns: memoOf(p).unknowns.length, drafts: p.drafts.every((d) => d.text.trim().length > 200) };
   return { kind: p.verdict.kind, drafts: p.drafts.map((d) => d.kind).join(), empty: Object.entries(parts).filter(([, v]) => !v).map(([k]) => k) };

@@ -74,7 +74,7 @@ function request(p: Packet): string {
   if (v.kind === "quotes") {
     if (v.cover === "open") return `Get a price for ${what}${from}${on}.`;
     const n = p.quotes_needed;
-    return p.quotes ? `Choose from the quotes for ${what}.` : `Ask for ${countWord(n)} quote${n === 1 ? "" : "s"} on ${what}.`;
+    return p.quotes ? `Choose from the quotes for ${what}.` : `Ask for ${n === null ? "" : `${countWord(n)} `}quote${n === 1 ? "" : "s"} on ${what}.`;
   }
   const buy = p.route.total === null ? `use of ${p.route.contract ?? "this route"} for ${what}${from}, at a price still to be quoted` : `${what}${from}${on}${at}`;
   if (v.kind === "staff") return `Order ${what}${from}${on}${at}.`;

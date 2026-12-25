@@ -76,6 +76,19 @@ import { RULE_LIMIT_CASES } from "./rule-limits";
 // ------------------------------------------------------------------ fixtures
 
 type Fits = Record<string, string>;
+interface South {
+  arkansas: string;
+  arkansasTruck: Record<string, string>;
+  arkansasCity: Record<string, string>;
+  arkansasRoof: string;
+  mississippi: string;
+  mississippiBooks: Record<string, string>;
+  mississippiChair: Record<string, string>;
+  tennessee: Record<string, string>;
+  tennesseeCity: Record<string, string>;
+  georgia: Record<string, string>;
+}
+
 interface States {
   read: string[];
   georgia: string;
@@ -1869,6 +1882,36 @@ export const CASES: Case[] = [
       is<States>("an Ohio county buys without a bid below its limit, one past a figure that rises each year is to check, and a city's own limit depends on its form of government", (v) => v.ohio === "open,if" && v.ohioCity["oh-city-small"] === "if" && v.ohioCity["oh-coop"] === "if"),
       is<States>("Pennsylvania's county code exempts software by name, and not chairs", (v) => v.pennsylvania["pa-county-software"] === "open" && !("pa-county-software" in v.pennsylvaniaChair) && v.pennsylvaniaChair["pa-county-small"] === "closed"),
       is<States>("Tennessee's master agreements cover goods and not a roof", (v) => v.tennessee["tn-master"] === "if" && v.tennessee["tn-small"] === "closed" && v.tennesseeRoof["tn-master"] === "closed"),
+    ],
+  },
+  {
+    id: "routes.guard.south",
+    task: "rules_read",
+    title: "Arkansas, Mississippi and Tennessee counties answer from their own law, on each side of a limit",
+    canned: {},
+    run: async () => {
+      const ask = (state: string, name: string, item: string, total: number) => Object.fromEntries(waysFor({ state, name, entity: name.endsWith("County") ? "county" : "municipality" }, item, total).fits.map((f) => [f.id, f.fit]));
+      return {
+        arkansas: [42_920, 42_921].map((n) => ask("AR", "Pulaski County", "office chairs", n)["ark-small"]).join(),
+        arkansasTruck: ask("AR", "Pulaski County", "used truck", 60_000),
+        arkansasCity: ask("AR", "City of Conway", "office chairs", 60_000),
+        arkansasRoof: [50_000, 50_001].map((n) => ask("AR", "Pulaski County", "roof replacement", n)["ara-works"]).join(),
+        mississippi: [5_000, 5_001, 75_000, 75_001].map((n) => ask("MS", "City of Tupelo", "office chairs", n)).map((f) => `${f["ms-small-1"]}/${f["ms-small-2"]}`).join(),
+        mississippiBooks: ask("MS", "City of Tupelo", "library books", 90_000),
+        mississippiChair: ask("MS", "City of Tupelo", "office chairs", 90_000),
+        tennessee: ask("TN", "Rutherford County", "office chairs", 60_000),
+        tennesseeCity: ask("TN", "City of Franklin", "office chairs", 60_000),
+        georgia: ask("GA", "City of Macon", "office chairs", 150_000),
+      };
+    },
+    expect: [
+      is<South>("an Arkansas county buys without bids up to the figure the state set in 2025, and no further", (v) => v.arkansas === "open,closed"),
+      is<South>("an Arkansas county can buy a used truck once its seller states its age, the state's new-vehicle price is never simply open, and the county list isn't applied to a city", (v) => v.arkansasTruck["ark-used"] === "if" && v.arkansasTruck["ark-newcar"] === "if" && !Object.keys(v.arkansasCity).some((id) => id.startsWith("ark-"))),
+      is<South>("Arkansas building work needs no published bids up to $50,000", (v) => v.arkansasRoof === "open,closed"),
+      is<South>("Mississippi: nothing to compete at $5,000, two written bids to $75,000, then advertised bids", (v) => v.mississippi === "open/closed,closed/open,closed/open,closed/closed"),
+      is<South>("Mississippi's exemption for library books never opens a chair", (v) => v.mississippiBooks["ms-books"] === "if" && !("ms-books" in v.mississippiChair)),
+      is<South>("a rule from one Tennessee county law is never shown as open to every county, and none reaches a city", (v) => v.tennessee["tn-county-sole"] === "if" && v.tennessee["tn-county-coop"] === "open" && v.tennessee["tn-county-master"] === "if" && !Object.keys(v.tennesseeCity).some((id) => id.startsWith("tn-county-"))),
+      is<South>("Georgia's rule on where to post a bid is not a way to buy without one", (v) => v.georgia["ga-registry"] !== "open"),
     ],
   },
   {

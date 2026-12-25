@@ -315,6 +315,15 @@
   },
   "ga-road-city": {
    "quotes": 2
+  },
+  "ark-small": {
+   "moves": "2030-01-01"
+  },
+  "tn-county-road-small": {
+   "quotes": 3
+  },
+  "arc-small-first": {
+   "moves": "2030-01-01"
   }
  },
  "only": {
@@ -558,6 +567,37 @@
   "Cities of the first class": {
    "kinds": [
     "city"
+   ],
+   "more": true
+  },
+  "Only cities over 100,000 people": {
+   "min": 100001
+  },
+  "Only highway departments under the County Uniform Highway Law": {
+   "purpose": true,
+   "more": true
+  },
+  "Only city-owned power plants that can burn both fuels": {
+   "purpose": true,
+   "more": true
+  },
+  "Only for libraries": {
+   "purpose": true,
+   "more": true
+  },
+  "Only fixed-fee programs of two years or more": {
+   "purpose": true,
+   "more": true
+  },
+  "Only counties under the County Purchasing Law of 1983": {
+   "kinds": [
+    "county"
+   ],
+   "more": true
+  },
+  "Only counties under the County Purchasing Law of 1957": {
+   "kinds": [
+    "county"
    ],
    "more": true
   }

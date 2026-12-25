@@ -9,6 +9,9 @@ The repository is public, so read each document for personal details before addi
 | `ak-stat-36-30-700.pdf` | Alaska Statutes 36.30.700 to 36.30.790 (Intergovernmental relations). Made from the state's web text | https://www.akleg.gov/basis/statutes.asp#36.30.700 |
 | `al-code-39-2.pdf` | Code of Alabama, Title 39, Chapter 2 (39-2-1 to 39-2-14) | https://alaleg.gov/code-of-alabama |
 | `al-code-41-16-art-3.pdf` | Code of Alabama, Title 41, Chapter 16, Article 3 (41-16-50 to 41-16-63) | https://alaleg.gov/code-of-alabama |
+| `ar-act-756-2009.pdf` | Arkansas Act 756 of 2009. Its section 23 has § 14-58-104 as it stood then; the list has grown since | https://labor.arkansas.gov/wp-content/uploads/act756_2009.pdf |
+| `ar-bid-threshold-2025.pdf` | Arkansas notice raising the $35,000 bid limit to $42,921 from January 1, 2025 | https://dfa.arkansas.gov/wp-content/uploads/01012025_adjustment_notice.pdf |
+| `ar-legislative-audit-city-laws-2026.pdf` | Arkansas Legislative Audit, laws on city accounts and purchasing, December 2026 | https://arklegaudit.gov/docs/Compliance_Report_Ark_Code_Ann_014-58-101.pdf |
 | `aurora-city-code-2-670.pdf` | Aurora City Code, § 2-670 | https://aurora.municipal.codes/Code/2-670 |
 | `aurora-city-code-2-671.pdf` | Aurora City Code, § 2-671 | https://aurora.municipal.codes/ |
 | `aurora-city-code-2-672.pdf` | Aurora City Code, § 2-672 | https://aurora.municipal.codes/Code/2-672 |
@@ -20,6 +23,8 @@ The repository is public, so read each document for personal details before addi
 | `denver-code-20-61-to-20-69.pdf` | Denver Code of Ordinances, §§ 20-61 to 20-69. Converted from the Word file the code site offers | https://library.municode.com/co/denver/codes/code_of_ordinances?nodeId=TITIIREMUCO_CH20FI_ARTIVCOPUCO_DIV2PU |
 | `denver-code-ch-20.pdf` | Denver Code of Ordinances, chapter 20 (from § 20-64.5) | https://library.municode.com/co/denver/codes/code_of_ordinances |
 | `ga-hb-137-2025.pdf` | Georgia House Bill 137 (2025), as passed: the current § 36-91-22(a) and (g) | https://www.legis.ga.gov/api/legislation/document/20252026/238483 |
+| `ga-hb-322-2019.pdf` | Georgia House Bill 322 (2019), as passed: §§ 36-80-27 and 36-91-20(b)(1) | https://www.legis.ga.gov/legislation/54997 |
+| `ga-hb-489-2018.pdf` | Georgia House Bill 489 (2018), as passed. HB 322 changed it a year later | https://legiscan.com/GA/text/HB489/2017 |
 | `ga-ocga-36-91-20-2017.pdf` | Official Code of Georgia, § 36-91-20, 2017 edition | https://law.justia.com/codes/georgia/2017/title-36/provisions/chapter-91/article-2/section-36-91-20 |
 | `il-30-ilcs-525.pdf` | Illinois 30 ILCS 525 (Governmental Joint Purchasing Act) | https://www.ilga.gov/Legislation/ILCS/Articles?ActID=537&ChapterID=7 |
 | `il-50-ilcs-510.pdf` | Illinois 50 ILCS 510 (Local Government Professional Services Selection Act) | https://www.ilga.gov/Legislation/ILCS/Articles?ActID=726&ChapterID=11 |
@@ -36,6 +41,7 @@ The repository is public, so read each document for personal details before addi
 | `ks-stat-19-260b.pdf` | Kansas Statutes 19-260b. Made from the state's web text | https://ksrevisor.gov/statutes/chapters/ch19/019_002_0060b.html |
 | `ks-stat-75-3317.pdf` | Kansas Statutes 75-3317. Made from the state's web text | https://ksrevisor.gov/statutes/chapters/ch75/075_033_0017.html |
 | `ks-stat-75-3740.pdf` | Kansas Statutes 75-3740. Made from the state's web text | https://ksrevisor.gov/statutes/chapters/ch75/075_037_0040.html |
+| `ms-hb-579-2026-title-31-ch-7.pdf` | Mississippi Code, title 31, chapter 7, taken from House Bill 579 of 2026. The bill died; it reprinted the law as it stood in January 2026 | https://billstatus.ls.state.ms.us/documents/2026/pdf/HB/0500-0599/HB0579IN.pdf |
 | `nh-rsa-28.pdf` | New Hampshire RSA Chapter 28 (County Commissioners) | https://gc.nh.gov/rsa/html/ii/28/28-mrg.htm |
 | `nh-rsa-53-a.pdf` | New Hampshire RSA Chapter 53-A (Agreements Between Government Units) | https://gc.nh.gov/rsa/html/III/53-A/53-A-mrg.htm |
 | `nm-stat-13-1.pdf` | New Mexico Statutes (NMSA 1978, unannotated), Chapter 13, Article 1 (Procurement) | https://nmonesource.com/nmos/nmsa-unanno/en/item/18513/index.do#!fragment/zoupio-_Toc233805081/BQCwhgziBcwM |
@@ -64,7 +70,9 @@ The repository is public, so read each document for personal details before addi
 | `phoenix-city-code-43-10.pdf` | Phoenix City Code, § 43-10 | https://phoenix.municipal.codes/CC/43-10 |
 | `phoenix-city-code-ch-43.pdf` | Phoenix City Code, chapter 43 | https://phoenix.municipal.codes/ |
 | `tn-code-6-56-part-3-2014.pdf` | Tennessee Code, title 6, chapter 56, part 3 (Municipal Purchasing Law), 2014 edition. Some amounts have changed since | https://law.justia.com/codes/tennessee/2014/title-6/chapter-56/part-3/ |
+| `tn-ctas-county-purchasing-2026.pdf` | Purchasing guide for Tennessee counties, University of Tennessee, December 2026 | https://www.ctas.tennessee.edu/eli/purchasing |
 | `tn-mtas-purchasing-guide-2026.pdf` | Purchasing guide for Tennessee cities, University of Tennessee, December 2026 | https://www.mtas.tennessee.edu/reference/purchasing |
+| `tn-public-chapter-403-2013.pdf` | Tennessee Public Chapter 403 of 2013 (a scan, read against its page images) | https://publications.tnsosfiles.com/acts/108/pub/pc0403.pdf |
 | `tn-public-chapter-513-2024.pdf` | Tennessee Public Chapter 513 of 2024 (a scan) | https://legiscan.com/TN/text/HB0284/id/2961191/Tennessee-2023-HB0284-Chaptered.pdf |
 | `tx-gov-code-2269.pdf` | Texas Government Code, chapter 2269 | https://tcss.legis.texas.gov/resources/GV/htm/GV.2269.htm |
 | `tx-gov-code-791.pdf` | Texas Government Code, chapter 791 | https://tcss.legis.texas.gov/resources/GV/htm/GV.791.htm |
@@ -77,3 +85,8 @@ The repository is public, so read each document for personal details before addi
 | `wi-stat-62-15.pdf` | Wisconsin Statutes § 62.15 | https://docs.legis.wisconsin.gov/statutes/statutes/62/i/15 |
 | `wi-stat-66-0131.pdf` | Wisconsin Statutes § 66.0131 | https://docs.legis.wisconsin.gov/statutes/statutes/66/i/0131 |
 | `wi-stat-66-0901.pdf` | Wisconsin Statutes § 66.0901 | https://docs.legis.wisconsin.gov/statutes/statutes/66/ix/0901 |
+
+Two documents were read and quoted but aren't kept here, because their publishers reserve all rights. Only the words of the law are quoted. To check those records again, save the first as `ar-osp.pdf` and the text of §§ 14-22-101 to 14-22-108 from the second as `ar-county.txt`, in a folder outside the repository, and pass that folder to the importer as well.
+
+- [Arkansas procurement laws and rules, 2026](https://sas.arkansas.gov/wp-content/uploads/Procurement-Laws-and-Rules-Compilation-2026v.pdf), Office of State Procurement
+- [Arkansas public library laws, 2025 edition](https://media.ark.org/statelibrary/AR-Public-Library-Laws-Annotated-2025-2026.pdf), State Library

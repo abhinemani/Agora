@@ -80,7 +80,7 @@ const POLICY_TEXT = [
   "Section 7. Cooperative purchasing. The Purchasing Agent may use a cooperative contract that was competitively awarded, upon written determination that its price is fair.",
 ].join("\n\n");
 const readTown = (text = POLICY_TEXT) => readPolicy(text, { name: "Town of Example", state: "CO" }, { label: "Purchasing policy", url: null, dated: null, how: "upload" });
-const line = (kind: string, quote: string, x: { amount?: number; quotes?: number; who?: string } = {}) => ({ kind, quote, amount: x.amount ?? null, quotes: x.quotes ?? null, who: x.who ?? null });
+const line = (kind: string, quote: string, x: { amount?: number; quotes?: number; who?: string; count?: string } = {}) => ({ kind, quote, count_quote: x.count ?? null, amount: x.amount ?? null, quotes: x.quotes ?? null, who: x.who ?? null });
 /** How the rules stack up for one of the governments whose documents are on file. */
 const mapFor = (agency: string, x: Partial<RuleFacts> & { total: number | null }) => {
   const p = LOCAL_POLICIES.find((y) => y.agency === agency)!;
@@ -2258,6 +2258,28 @@ export const CASES: Case[] = [
       }),
       is<Policy>("a council's approval is a vote, and the date came from the page", (v) => Boolean(v.rules[4].elected) && !v.rules[3].elected && v.rules[0].source.dated === "July 1, 2025"),
     ],
+  },
+  {
+    id: "rules.guard.narrow",
+    task: "rules_read",
+    title: "An approval written for co-ops never becomes a vote on every purchase, and a count in another sentence is quoted too",
+    canned: {
+      is_policy: true,
+      dated: null,
+      rules: [
+        line("quotes", "Informal procedures are established for purchases between $25,000 and $49,999.", { amount: 25_000, quotes: 3, count: "Responses are solicited from three or more qualified vendors." }),
+        line("quotes", "Informal procedures are established for purchases between $25,000 and $49,999.", { amount: 25_000, quotes: 5, count: "Responses are solicited from five vendors." }),
+        line("approval", "All cooperative purchasing agreements shall be approved by the Board of Supervisors.", { who: "Board of Supervisors" }),
+        line("approval", "Cooperative contracts exceeding $50,000 will require Commissioners Court approval.", { amount: 50_000, who: "Commissioners Court" }),
+        line("approval", "The Town Council meets on Tuesdays to approve matters before it.", { who: "The Town Council" }),
+      ],
+    },
+    run: async () => {
+      const p = (await readTown("Informal procedures are established for purchases between $25,000 and $49,999. Responses are solicited from three or more qualified vendors. All cooperative purchasing agreements shall be approved by the Board of Supervisors. Cooperative contracts exceeding $50,000 will require Commissioners Court approval. The Town Council meets on Tuesdays to approve matters before it."))!;
+      const vote = (route: "coop" | "open_market") => ruleMap({ rules: ruleSetOf(p, "agency"), state: "CO", entity: "county", row: null, total: 75_000, route, funding: "no" }).vote;
+      return { kinds: p.rules.map((r) => `${r.kind}:${r.from}`).join(), count: p.rules[0].quotes, quote: p.rules[0].quote, votes: `${vote("coop")},${vote("open_market")}` };
+    },
+    expect: [is<{ kinds: string; count: number; quote: string; votes: string }>("narrow rules stay narrow", (v) => v.kinds === "quotes:25000,coop:null,approval:50000" && v.count === 3 && /three or more/.test(v.quote) && v.votes === "true,false")],
   },
   {
     id: "rules.guard.other-government",

@@ -134,7 +134,7 @@ export function RulesExplorer() {
 
       <Answer who={who} map={map} sum={sum} typical={typical} />
       <div className="grid gap-8 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)]">
-        <Ladder who={who} rules={rules} sum={sum} coop={coop} grant={grant} />
+        <Ladder rules={rules} sum={sum} coop={coop} grant={grant} />
         {map.overlaps.length > 0 && (
           <section>
             <h2 className="font-heading text-heading-md font-bold text-ink">Where the rules overlap</h2>
@@ -193,7 +193,7 @@ function Answer({ who, map, sum, typical }: { who: Who; map: RuleMap; sum: numbe
 const FILL = { none: "bg-primary-lighter", quotes: "bg-primary-light", formal: "bg-primary" };
 
 /** The agency's amounts as rungs, with the one this purchase lands on marked. */
-function Ladder({ who, rules, sum, coop, grant }: { who: Who; rules: Parameters<typeof ruleSteps>[0]; sum: number | null; coop: boolean; grant: boolean }) {
+function Ladder({ rules, sum, coop, grant }: { rules: Parameters<typeof ruleSteps>[0]; sum: number | null; coop: boolean; grant: boolean }) {
   const { steps, vote } = ruleSteps(rules);
   const at = sum === null ? -1 : steps.reduce((i, s, n) => (reaches(sum, s.from, s.above) ? n : i), 0);
   const range = (s: Step, next?: Step) => (s.from === 0 ? `${next!.above ? "Up to" : "Under"} ${usd(next!.from)}` : fromPhrase(s.from, s.above).replace(/^over/, "Over"));
@@ -223,7 +223,7 @@ function Ladder({ who, rules, sum, coop, grant }: { who: Who; rules: Parameters<
       {vote && (
         <p className="mt-2 text-ui-2xs text-ink">
           <strong>{vote.who}</strong> votes on purchases of {vote.above ? `more than ${usd(vote.from)}` : `${usd(vote.from)} or more`}
-          {vote.who === "Commissioners Court" && who.name === "Dallas County" ? " through a co-op" : ""}.
+          {vote.coop ? " through a co-op" : ""}.
         </p>
       )}
     </section>

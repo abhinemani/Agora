@@ -39,7 +39,7 @@ export default function ExamplesPage() {
       <p className="text-ui-xs text-base-darker">
         Another government?{" "}
         <Link href="/rules" className="font-bold text-primary underline underline-offset-2">
-          See which rules apply to a purchase
+          See what it can buy without a bid
         </Link>
       </p>
     </div>

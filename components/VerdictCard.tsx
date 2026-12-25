@@ -101,10 +101,10 @@ export function VerdictCard({
     <section aria-label="Verdict" data-verdict={v.kind} className={`border border-l-8 bg-white ${tone.bar}`}>
       <div className="px-5 pb-4 pt-4">
         <div className="flex flex-wrap items-center gap-x-3 gap-y-1">
-          <span className={`${label} px-1.5 py-1 font-bold leading-none ${tone.tag}`}>Verdict</span>
+          <span className={`${label} px-1.5 py-1 font-bold leading-none ${tone.tag}`}>{v.label}</span>
           {provisional && <span className="text-ui-2xs text-base-darker">{provisional}</span>}
         </div>
-        <h2 className="mt-2 font-heading text-heading-lg font-bold leading-tight text-ink">{v.label}</h2>
+        <h2 className="mt-2 font-heading text-heading-lg font-bold leading-tight text-ink">{v.answer}</h2>
         <p className="mt-1.5 max-w-[68ch] text-body-sm leading-relaxed text-ink">{v.reason}</p>
 
         {work ? null : rule}

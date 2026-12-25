@@ -38,6 +38,8 @@ import { brandsOn } from "../lib/brands";
 import { contractDetail } from "../lib/contracts";
 import { heldPages } from "../lib/docs";
 import type { Packet } from "../lib/packet";
+import { agencyIn } from "../lib/agency-words";
+import { localGovs, routesOf, waysFor } from "../lib/buy-routes";
 import { memoOf } from "../lib/memo";
 import { EXAMPLES as WORKED } from "../lib/examples";
 import { decide, itemFacts, leadItem, type VerdictFacts } from "../lib/verdict";
@@ -70,6 +72,13 @@ import { stubModel } from "../lib/llm";
 import type { ShopperText } from "../lib/shopper-ai";
 
 // ------------------------------------------------------------------ fixtures
+
+interface Routes extends Record<"chair" | "dearChair" | "laptop" | "food" | "architect" | "bottles" | "trucks", Record<string, string>> {
+  ohio: ReturnType<typeof waysFor>;
+  shut: string[];
+  bare: string[];
+  words: ReturnType<typeof agencyIn>[];
+}
 
 const ENDERA = "file:naspo-204521-endera-attachment-d.xlsx";
 /** A made-up policy, worded the way real ones are, with a card limit and a construction rule to leave out. */
@@ -753,17 +762,22 @@ export const CASES: Case[] = [
         for (const b of buyers) {
           if (b) A.setBuyer(b);
           else getDb().session.buyer = null;
+          const { verdict } = await A.purchasePacket({ requestId: (await A.createRequest(e)).request.id });
+          // A real government never sees the demo's invented contracts. Whatever is on file, it gets a yes and what the yes turns on.
+          if (b) {
+            if (!/^(Yes|Probably)/.test(verdict.answer)) empty.push(`${e} as ${b.state} is told "${verdict.answer}"`);
+            continue;
+          }
           if (ends[e]) {
-            const { verdict } = await A.purchasePacket({ requestId: (await A.createRequest(e)).request.id });
-            if (verdict.kind !== ends[e]) empty.push(`${e} as ${b?.state ?? "no agency"} ends in ${verdict.kind}`);
+            if (verdict.kind !== ends[e]) empty.push(`${e} as no agency ends in ${verdict.kind}`);
             if (ends[e] === "purchasing") continue;
           }
           const found =
             requestKind(e) === "product"
               ? // The front door searches the item it reads from the request ("crew cab pickups"), as offline parsing reads it.
                 diveSearch(getDb(), offlineParse(e, getDb()).item || e, []).items.filter((i) => i.price != null && i.kind_match > 0).length
-              : catalogCoopHits(getDb(), e, b, {}).hits.filter((h) => h.fit >= 70).length;
-          if (!found) empty.push(`${e} as ${b?.state ?? "no agency"}`);
+              : catalogCoopHits(getDb(), e, null, {}).hits.filter((h) => h.fit >= 70).length;
+          if (!found) empty.push(`${e} as no agency`);
         }
       A.setBuyer({ name: "City of Riverbend", state: "OR", entity_type: "municipality", population: null });
       return empty;
@@ -1726,6 +1740,43 @@ export const CASES: Case[] = [
     expect: [outcome("partial"), pieces(1, 2), because(/a markup or percentage/), is<SheetRows>("only the rock salt row", (v) => v.rows.length === 1 && v.rows[0].price === 68.4)],
   },
 
+  // ---- Buying without a bid: which rule opens it, for which thing, for whom
+  {
+    id: "routes.guard.answers",
+    task: "rules_read",
+    title: "What each government can buy without a bid follows its own rules, for the thing asked and at its price",
+    canned: {},
+    run: async () => {
+      const aurora = { state: "CO", name: "City of Aurora", entity: "municipality" as const };
+      const ask = (who: Parameters<typeof waysFor>[0], item: string, total: number | null) => Object.fromEntries(waysFor(who, item, total).fits.map((f) => [f.id, f.fit]));
+      const plano = { state: "TX", name: "City of Plano", entity: "municipality" as const };
+      const quoted = routesOf("TX", null).concat(...["TX", "CO", "AZ"].flatMap((s) => localGovs(s).map((g) => routesOf(s, g.agency))));
+      return {
+        chair: ask(aurora, "office chairs", 5000),
+        dearChair: ask(aurora, "office chairs", 80000),
+        laptop: ask(aurora, "laptops", 5000),
+        food: ask(aurora, "catering for a council meeting", 30000),
+        architect: ask(plano, "architect", 40000),
+        bottles: ask({ ...plano, name: "Dallas County", entity: "county" }, "water bottles", 90000),
+        trucks: ask({ ...plano, name: "Dallas County", entity: "county" }, "truck repair", 90000),
+        ohio: waysFor({ state: "OH", name: "City of Dayton", entity: "municipality" }, "office chairs", 5000),
+        shut: ([[4_289, null], [30_000, null], [80_000, null], [20_000, "yes"]] as const).map(([total, funding]) => decide({ rules: rulesFor(getDb(), { name: "City of Aurora", state: "CO" }), buyer: { name: "City of Aurora", state: "CO", entity_type: "municipality", population: null }, item: "chair", total, cover: "join", contract: "A co-op contract", supplier: "A supplier", coop: "A co-op", funding, state: null }).answer),
+        bare: quoted.filter((r) => !r.quote || !r.cite || !r.source.url).map((r) => r.id),
+        words: ["a chair for the City of Aurora, Colorado", "chairs for Jefferson County", "sand for the city", "hey, I want to buy this chair from the city of Aurora, Colorado"].map((t) => agencyIn(t)),
+      };
+    },
+    expect: [
+      is<Routes>("a chair for Aurora is open to the department under $25,000, and closed there at $80,000", (v) => v.chair["aur-small"] === "open" && v.dearChair["aur-small"] === "closed" && v.dearChair["aur-coop"] === "open"),
+      is<Routes>("a contract the city isn't on doesn't close the city's own ways to buy", (v) => v.shut.join("; ") === "Yes, if it costs under $25,000; Yes, with three quotes; Not yet; Yes, with three quotes"),
+      is<Routes>("Aurora's small-purchase rule leaves technology out at any price", (v) => v.laptop["aur-small"] === "closed" && v.laptop["aur-pcard"] === "closed"),
+      is<Routes>("a thing the rules name is open by name, and only for that thing", (v) => v.food["aur-x-1g"] === "open" && !("aur-x-1g" in v.chair) && !("dc-utilities" in v.bottles) && v.trucks["dc-vehicle"] === "open"),
+      is<Routes>("a Texas architect is chosen on qualifications, never opened by a price quote", (v) => v.architect["tx-prof"] === "open" && v.architect["txc-small"] === "if"),
+      is<Routes>("a government nobody has read gets no invented rule", (v) => v.ohio.fits.length === 0 && !v.ohio.read),
+      is<Routes>("every rule carries its words, its section and its document", (v) => v.bare.length === 0),
+      is<Routes>("the government named in a request is found, and one that could be several isn't guessed", (v) => v.words[0]?.buyer.name === "City of Aurora" && v.words[0].buyer.state === "CO" && v.words[1] === null && v.words[2] === null && v.words[3]?.rest === "chair"),
+    ],
+  },
+
   // ---- The memo to purchasing
   {
     id: "memo.guard.decision",
@@ -1733,13 +1784,16 @@ export const CASES: Case[] = [
     title: "The memo asks for one decision, never claims a route that isn't there, and says what nobody knows",
     canned: {},
     run: async () => {
+      const said = (p: Packet) => {
+        const m = memoOf(p);
+        return { ask: m.ask, unknowns: m.unknowns.join(" "), first: m.first.map((x) => x.label).join(), sign: m.signers[1].role, blanks: m.facts.filter((f) => f.blank).length, contract: m.facts.find((f) => f.label === "Contract")!.value, options: m.options.length + m.looked.length, rules: p.map.lines.map((l) => l.text).join(" "), text: p.drafts.map((d) => d.text).join("\n") };
+      };
       const of = async (buyer: Parameters<typeof A.setBuyer>[0], text: string, funding?: string, details = {}) => {
         A.setBuyer(buyer);
         const { request } = await A.createRequest(text, funding);
         A.setDetails({ requestId: request.id, ...details });
         const p = await A.purchasePacket({ requestId: request.id });
-        const m = memoOf(p);
-        return { ask: m.ask, unknowns: m.unknowns.join(" "), first: m.first.map((x) => x.label).join(), sign: m.signers[1].role, blanks: m.facts.filter((f) => f.blank).length, contract: m.facts.find((f) => f.label === "Contract")!.value, options: m.options.length + m.looked.length, text: p.drafts.map((d) => d.text).join("\n") };
+        return said(p);
       };
       const riverbend = { name: "City of Riverbend", state: "OR", entity_type: "municipality" as const, population: null };
       const county = { name: "Dallas County", state: "TX", entity_type: "county" as const, population: null };
@@ -1749,7 +1803,7 @@ export const CASES: Case[] = [
           staff: await of(riverbend, "40 folding tables for the rec center", "no", { from: "Pat Example", department: "Parks", purpose: "Replaces broken tables", needed_by: "March 1", deliver_to: "12 Elm Street", account_code: "101-42" }),
           unread: await of(county, "60 office chairs for the library"),
           counted: await of({ name: "Jefferson County", state: "CO", entity_type: "county" as const, population: null }, "60 office chairs for the library"),
-          vote: await of(county, "120 laptops for the clerk's office", "no"),
+          vote: said(WORKED.find((e) => e.slug === "dallas-county")!.packet),
         };
       } finally {
         A.setBuyer(riverbend);
@@ -1758,8 +1812,8 @@ export const CASES: Case[] = [
     expect: [
       is<Memos>("nothing covers it: a solicitation, no co-op recommended, and the gaps are named", (v) => v.none.ask === "Start a solicitation for a submersible drone." && /What it will cost/.test(v.none.unknowns) && /grant or federal money/.test(v.none.unknowns) && !/Nothing flagged|\(Recommended\)/.test(v.none.text) && v.none.options > 3),
       is<Memos>("the requester's details fill the memo and the requisition", (v) => v.staff.blanks === 0 && /Deliver to: 12 Elm Street/.test(v.staff.text) && /Account code: 101-42/.test(v.staff.text) && !/\[/.test(v.staff.text)),
-      is<Memos>("a number of quotes is given only where the policy gives one", (v) => !/three quotes/i.test(v.unread.text) && /three quotes/i.test(v.counted.text)),
-      is<Memos>("a shared contract over $50,000 at Dallas County goes to a vote, on an invented record that says so", (v) => v.vote.sign === "Approved by the Commissioners Court, by vote" && /Using a co-op/.test(v.vote.first) && /invented record/.test(v.vote.contract)),
+      is<Memos>("a number of quotes is given only where the policy gives one", (v) => !/three quotes/i.test(v.unread.text + v.unread.rules) && /three quotes/i.test(v.counted.rules)),
+      is<Memos>("a shared contract over $50,000 at Dallas County goes to a vote, and an invented contract says that it is one", (v) => v.vote.sign === "Approved by the Commissioners Court, by vote" && /Using a co-op/.test(v.vote.first) && !/invented record/.test(v.vote.contract) && /invented record/.test(v.staff.contract)),
     ],
   },
 
@@ -2390,9 +2444,9 @@ export const CASES: Case[] = [
         metros: [...new Set(WORKED.map((e) => e.metro))].join(),
         stale: WORKED.filter((e) => !heldPolicy({ name: e.government, state: e.state })).map((e) => e.slug),
         vote: dallas.map.vote,
-        // Agora hasn't read Dallas's rule on co-ops, so nobody is told staff can order from one.
+        // Dallas's council has to authorize a co-op first, and Aurora's rule on co-ops is unread: staff aren't told to order from one.
         city: WORKED.find((e) => e.slug === "city-of-dallas")!.packet.verdict.kind,
-        unread: decide({ rules: rulesFor(getDb(), { name: "City of Dallas", state: "TX" }), buyer: { name: "City of Dallas", state: "TX", entity_type: "municipality", population: null }, item: "picnic tables", total: 42_408, cover: "open", contract: "A co-op contract", supplier: "A supplier", coop: "A co-op", funding: "no", state: null } as Parameters<typeof decide>[0]).kind,
+        unread: decide({ rules: rulesFor(getDb(), { name: "City of Aurora", state: "CO" }), buyer: { name: "City of Aurora", state: "CO", entity_type: "municipality", population: null }, item: "picnic tables", total: 42_408, cover: "open", contract: "A co-op contract", supplier: "A supplier", coop: "A co-op", funding: "no", state: null } as Parameters<typeof decide>[0]).kind,
       };
     },
     expect: [is<{ leaked: string[]; metros: string; stale: string[]; vote: boolean; city: string; unread: string }>("six examples on real records", (v) => !v.leaked.length && v.metros === "Dallas,Denver,Phoenix" && !v.stale.length && v.vote && v.city === "act_first" && v.unread === "act_first")],
@@ -2482,7 +2536,7 @@ export const CASES: Case[] = [
 ];
 
 /** A packet's verdict, its drafts, and any part of it that came out empty. */
-type Memos = Record<"none" | "staff" | "vote" | "unread" | "counted", { ask: string; unknowns: string; first: string; sign: string; blanks: number; contract: string; options: number; text: string }>;
+type Memos = Record<"none" | "staff" | "vote" | "unread" | "counted", { ask: string; unknowns: string; first: string; sign: string; blanks: number; contract: string; options: number; rules: string; text: string }>;
 function packetOf(p: Packet) {
   const parts: Record<string, unknown> = { reason: p.verdict.reason, rule: p.verdict.rule, next: p.verdict.next.join(), others: p.others.map((o) => o.why).join(), route: p.route.title && p.route.why && p.route.needed, rules: p.map.lines.length, sources: p.sources.length, unknowns: memoOf(p).unknowns.length, drafts: p.drafts.every((d) => d.text.trim().length > 200) };
   return { kind: p.verdict.kind, drafts: p.drafts.map((d) => d.kind).join(), empty: Object.entries(parts).filter(([, v]) => !v).map(([k]) => k) };

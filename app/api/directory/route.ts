@@ -2,6 +2,7 @@
 // typeahead, ?id=gov_tx_plano for one government, ?counties=TX for a state's counties. The full directory stays on the server.
 
 import { NextResponse } from "next/server";
+import { agencyIn } from "@/lib/agency-words";
 import { getGovernment, searchDirectory, stateCounties } from "@/lib/directory";
 
 export const dynamic = "force-dynamic";
@@ -11,6 +12,9 @@ export function GET(req: Request) {
   // ?counties=TX: a state's counties as the directory names them, for a supplier's service area.
   const counties = url.searchParams.get("counties")?.toUpperCase();
   if (counties) return NextResponse.json({ counties: /^[A-Z]{2}$/.test(counties) ? stateCounties(counties) : [] });
+  // ?in=a chair for the City of Aurora, Colorado: the government a request names, and the request without it.
+  const words = url.searchParams.get("in");
+  if (words) return NextResponse.json({ named: agencyIn(words.slice(0, 300), url.searchParams.get("state")?.toUpperCase() || null) });
   const id = url.searchParams.get("id");
   if (id) {
     const government = getGovernment(id);

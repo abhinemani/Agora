@@ -1,6 +1,7 @@
 // The "ask, don't browse" layer: parse a plain-language request, match it to
 // listings from every source, rank them, and apply the agency's buying rules.
 
+import { searchable } from "./demo";
 import type { BrandHit } from "./brands";
 import type { LocalSupplierHit } from "./service-listing";
 import * as z from "zod/v4";
@@ -659,7 +660,8 @@ function namesThing(itemTokens: string[], text: string, fit: number): boolean {
   return fit >= 80 || !thing || kindMatch(tokens(text), [[thing]]) > 0;
 }
 
-export function buildResults(db: Db, request: Request): Results {
+export function buildResults(store: Db, request: Request): Results {
+  const db = searchable(store);
   const { parsed } = request;
   const itemTokens = tokens(parsed.item);
   const nameTokens = itemTokens;

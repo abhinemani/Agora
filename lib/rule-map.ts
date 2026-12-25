@@ -99,7 +99,7 @@ export function ruleMap(f: RuleFacts): RuleMap {
   else if (total === null) add("agency", "agency-unpriced", "The amount decides", "confirm", band.text);
   else add("agency", "agency-band", need === "formal" ? "Formal bid" : need === "quotes" ? "Quotes" : need === "contract_po" ? "What it would need off contract" : "No quotes needed", policy || rules.basis === "typical" ? "confirm" : freed || need === "quick_buy" || need === "po" || need === "contract_po" ? "met" : "needed", rules.basis === "typical" ? `${band.text} This is a typical figure, not the agency's.` : band.text);
   const coop = policy?.rules.find((r) => r.kind === "coop");
-  if (coop && f.route === "coop") add("agency", coop.id, "Using a co-op", /approv|determination|show/i.test(coop.text) ? "needed" : "met", flagged(coop), cite(coop.source, coop.quote));
+  if (coop && f.route === "coop") add("agency", coop.id, "Using a co-op", /approv|authoriz|determination|show/i.test(coop.text) ? "needed" : "met", flagged(coop), cite(coop.source, coop.quote));
   if (f.route === "coop" && policy && !coop) add("agency", "coop-unread", "Using a co-op", "confirm", `Agora hasn't read what ${who}'s own rules say about co-ops.`);
   if (f.route === "coop" && !policy && rules.coop_signoff) add("agency", "coop-signoff", "Using a co-op", "needed", `${who} wants purchasing's sign-off first.`);
 

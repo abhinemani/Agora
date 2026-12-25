@@ -31,6 +31,8 @@ export interface Memo {
   /** What has to happen before anything is ordered. */
   first: { label: string; text: string }[];
   signers: { role: string; name: string | null }[];
+  /** The rule the purchase rests on: what it allows, what it takes, and what would rule it out. */
+  way: { name: string; whose: string; covers: string; takes: string[]; not: string[]; quote: string; cite: string; source: string; url: string; seen: string | null } | null;
   lines: RuleLine[];
   overlaps: string[];
   basis: string;
@@ -69,8 +71,9 @@ function request(p: Packet): string {
   const from = p.route.supplier ? ` from ${p.route.supplier}` : "";
   const on = p.route.contract ? ` on ${p.route.contract}` : "";
   const at = p.route.total !== null ? ` for ${usd(p.route.total)}` : "";
+  if (v.kind === "quotes" && v.cover !== "open" && / if it costs /.test(v.answer)) return `Get a price for ${what}. The amount decides how it is bought.`;
   if (v.cover === "none" || (v.kind === "purchasing" && v.cover === "off_contract")) return `Start a solicitation for ${what}.`;
-  if (v.cover === "join") return `Decide whether ${p.agency?.name ?? "the agency"} can use ${v.join?.coop ?? "this contract"} to buy ${what}${from}.`;
+  if (v.cover === "join" && v.kind !== "quotes") return `Decide whether ${p.agency?.name ?? "the agency"} can use ${v.join?.coop ?? "this contract"} to buy ${what}${from}.`;
   if (v.kind === "quotes") {
     if (v.cover === "open") return `Get a price for ${what}${from}${on}.`;
     const n = p.quotes_needed;
@@ -97,7 +100,8 @@ export function memoOf(p: Packet): Memo {
   const facts: MemoFact[] = [
     { label: "What it's for", ...said(d.purpose) },
     { label: "Supplier", value: starting || unchosen ? "To be chosen" : (p.route.supplier ?? "To be chosen") },
-    { label: "Contract", value: starting ? "None fits" : `${p.route.contract ?? "None"}${demo ? " (an invented record, for demonstration)" : ""}` },
+    { label: "Contract", value: starting ? "None fits" : unchosen && v.cover === "join" ? "None in place" : `${p.route.contract ?? "None"}${demo ? " (an invented record, for demonstration)" : ""}` },
+    ...(p.relied ? [{ label: "Allowed by", value: `${p.relied.name} (${p.relied.gov ?? "state law"}, ${p.relied.cite})${total === null && p.relied.max !== null ? ", if the price fits" : ""}` }] : []),
     { label: "Price basis", value: total === null ? "No price on file" : p.price_basis },
     { label: "Needed by", ...said(d.needed_by ?? p.request.needed_by) },
     { label: "Deliver to", ...said(d.deliver_to) },
@@ -119,6 +123,20 @@ export function memoOf(p: Packet): Memo {
     ...map.missing.map(stop),
   ];
 
+  const r = p.relied ?? null;
+  const way: Memo["way"] = r && {
+    name: r.name,
+    whose: r.gov ?? "State law",
+    covers: stop(r.covers),
+    takes: [...r.conditions.map((l) => stop(l.text)), ...(r.approver ? [stop(r.approver.text)] : []), ...r.papers.map((l) => stop(l.text))],
+    not: r.limits.map((l) => stop(l.text)),
+    quote: r.quote,
+    cite: r.cite,
+    source: r.source.label,
+    url: r.source.url,
+    seen: r.how === "excerpt" ? "Seen only in a search excerpt. Read the code itself before relying on it." : r.asks,
+  };
+
   return {
     title: cap(p.request.quantity <= 1 ? p.request.item : amountOf(p.request.quantity, p.request.item)),
     to: `Purchasing${p.agency ? `, ${p.agency.name}` : ""}`,
@@ -128,12 +146,13 @@ export function memoOf(p: Packet): Memo {
     cost: total === null ? null : unchosen && !p.quotes ? `About ${usd(total)}` : usd(total),
     cost_note: total === null ? "The price comes from a quote or a bid." : unchosen && !p.quotes ? "At the one price on file. The quotes set the final cost." : null,
     facts,
-    why: `${v.label}. ${stop(v.reason)}`,
+    why: `${v.answer}. ${stop(v.reason)}`,
     first,
     signers: [
       { role: "Requested by", name: p.made_by ?? d.from ?? null },
       { role: map.vote ? `Approved by the ${map.approver.replace(/^(?!Board|Commissioners)./, (c) => c.toLowerCase())}, by vote` : map.approver_known ? `Approved by: ${map.approver}` : "Approved by (purchasing to name)", name: null },
     ],
+    way,
     lines: map.lines.map((l) => ({ ...l, text: sentences(l.text) })),
     overlaps: map.overlaps,
     basis: p.rules_basis,
@@ -167,6 +186,7 @@ export function memoText(m: Memo): string {
     `  Total: ${m.cost ?? "to be set by quote"}`,
     "",
     ...(m.first.length ? ["3. Before anything is ordered", ...list(m.first.map((x) => `${x.label}: ${x.text}`)), ""] : []),
+    ...(m.way ? ["What lets it be bought this way", `  ${m.way.name}, ${m.way.whose}: ${m.way.covers}`, ...list([...m.way.takes, ...m.way.not.map((x) => `Limit: ${x}`), `“${m.way.quote}” ${m.way.cite}`]), ""] : []),
     `${m.first.length ? 4 : 3}. Options considered`,
     ...list(m.options.length ? m.options.map((o) => `${o.label}. ${o.why}`) : m.looked),
     "",

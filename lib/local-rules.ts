@@ -24,7 +24,9 @@ const PHOENIX_CODE = doc("Phoenix City Code § 43-11", "https://phoenix.municipa
 const PHOENIX_AGENDA = doc("Phoenix City Council formal agenda, item 76", "https://www.phoenix.gov/content/dam/phoenix/cityclerksite/city-council-meeting-files/2026/6-3-2026%20Formal%20AGENDA%20-FINAL.pdf", "June 3, 2026");
 const MARICOPA = doc("Maricopa County Procurement Code", "https://www.maricopa.gov/DocumentCenter/View/8358/Maricopa-County-Procurement-Code-PDF", "February 24, 2021");
 const MARICOPA_FAQ = doc("Maricopa County procurement questions and answers", "https://www.maricopa.gov/2365/FAQs", null);
-const SB1173 = doc("Texas S.B. 1173 (2025)", "https://capitol.texas.gov/tlodocs/89R/billtext/html/SB01173F.htm", "in effect September 1, 2025");
+const TX_252 = doc("Texas Local Government Code, chapter 252", "https://tcss.legis.texas.gov/resources/LG/htm/LG.252.htm", "read December 25, 2026");
+const TX_262 = doc("Texas Local Government Code, chapter 262", "https://tcss.legis.texas.gov/resources/LG/htm/LG.262.htm", "read December 25, 2026");
+const DALLAS_2021 = doc("City of Dallas Ordinance 31872 (City Code § 2-32)", "https://files.amlegal.com/pdffiles/Dallas/31872.pdf", "May 26, 2021");
 
 export interface LocalPolicy extends Policy {
   entity: EntityType;
@@ -38,10 +40,11 @@ export const LOCAL_POLICIES: LocalPolicy[] = [
   {
     agency: "City of Dallas", state: "TX", entity: "municipality", metro: "Dallas", read_on: READ_ON, main: DALLAS,
     rules: [
-      { id: "dallas-hub", kind: "quotes", from: 3_000, above: true, quotes: 2, text: "Over $3,000 and under $100,000, a Texas city contacts at least two historically underutilized businesses.", quote: "A municipality, in making an expenditure of more than $3,000 but less than $100,000 [ $50,000 ], shall contact at least two historically underutilized businesses on a rotating basis", source: SB1173 },
+      { id: "dallas-hub", kind: "quotes", from: 3_000, above: true, quotes: 2, text: "Over $3,000 and under $100,000, a Texas city contacts at least two historically underutilized businesses.", quote: "A municipality, in making an expenditure of more than $3,000 but less than $100,000, shall contact at least two historically underutilized businesses on a rotating basis", source: TX_252 },
       { id: "dallas-formal", kind: "formal", from: 100_000, above: true, text: "Dallas advertises for bids or proposals above $100,000.", quote: "without advertising for competitive bids or competitive sealed proposals pursuant to Chapter 252, Texas Local Government Code", source: DALLAS },
       { id: "dallas-manager", kind: "approval", from: 100_000, above: true, who: "City manager, by administrative action", text: "The city manager approves goods and services over $100,000 and up to $300,000.", quote: "These AAs exceed the $100,000 competitive bidding threshold, but fall within the City Manager’s signature authority, which includes contracts for goods, general, professional, personal, and other services below $300,000", source: DALLAS_REPORT },
       { id: "dallas-council", kind: "approval", from: 300_000, above: true, who: "City council", elected: true, text: "Goods and services over $300,000 go to the city council.", quote: "increasing the threshold for certain administrative actions and contracts from $100,000 to $300,000 for goods, general, professional, personal, and others services", source: DALLAS },
+      { id: "dallas-coop", kind: "coop", from: null, above: false, text: "The city may buy goods through a co-op once the council has authorized it by resolution. That meets the city's bidding rule.", quote: "The director may, with prior authorization by city council resolution, purchase goods, including high technology items, through a cooperative purchasing program", source: DALLAS_2021 },
     ],
     missing: ["Dallas's internal rules on quotes under $100,000 (Administrative Directive 4-05). They may ask for more than state law does."],
     notes: [],
@@ -132,8 +135,8 @@ export interface StateLaw extends PolicyRule {
 
 export const STATE_LAW: Record<string, StateLaw[]> = {
   TX: [
-    { id: "tx-formal-city", kind: "formal", entities: ["municipality"], from: 100_000, above: true, text: "Texas requires a city to take competitive bids above $100,000. It was $50,000 until September 1, 2025.", quote: "Before a municipality may enter into a contract that requires an expenditure of more than $100,000 [ $50,000 ] from one or more municipal funds", source: SB1173 },
-    { id: "tx-formal-county", kind: "formal", entities: ["county"], from: 100_000, above: true, text: "Texas requires a county to take competitive bids above $100,000. It was $50,000 until September 1, 2025.", quote: "Before a county may purchase one or more items under a contract that will require an expenditure exceeding $100,000 [ $50,000 ]", source: SB1173 },
+    { id: "tx-formal-city", kind: "formal", entities: ["municipality"], from: 100_000, above: true, text: "Texas requires a city to take competitive bids above $100,000. It was $50,000 until September 1, 2025.", quote: "Before a municipality may enter into a contract that requires an expenditure of more than $100,000 from one or more municipal funds", source: TX_252 },
+    { id: "tx-formal-county", kind: "formal", entities: ["county"], from: 100_000, above: true, text: "Texas requires a county to take competitive bids above $100,000. It was $50,000 until September 1, 2025.", quote: "Before a county may purchase one or more items under a contract that will require an expenditure exceeding $100,000", source: TX_262 },
     { id: "tx-coop", kind: "coop", entities: ["municipality", "county"], route: "coop", from: null, above: false, text: "Buying through a co-op meets the state's bidding rule.", quote: "A local government that purchases goods or services under this subchapter satisfies any state law requiring the local government to seek competitive bids", source: doc("Texas Local Government Code § 271.102(c), as printed in Dallas County's manual", DALLAS_COUNTY.url!, "2022 printing") },
     { id: "tx-1295", kind: "paperwork", entities: ["municipality", "county"], from: 1_000_000, above: false, text: "The supplier files Form 1295 with the state ethics commission. It is needed at $1 million, and at any amount the governing body votes on.", quote: "regardless of the dollar amount) or that has a value of at least $1 million will require the on-line completion of Form 1295", source: doc("Texas Government Code § 2252.908, as described in Dallas County's manual", DALLAS_COUNTY.url!, "2022 printing") },
   ],

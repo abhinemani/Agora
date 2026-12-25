@@ -7,9 +7,10 @@
 //   act_first  Purchasing needs to act first (join a co-op, sign off, confirm federal terms or the funding source)
 //   purchasing Goes to purchasing (nothing covers it, or it is large enough for a formal bid)
 
+import { isRealBuyer } from "./demo";
 import { isComputed } from "./discounts";
 import type { ResultOption, Results } from "./assistant";
-import { FEDERAL_NOTE, bandFor, countWord, rulesAt, rulesOwner, stateCheck, type RuleSet, type StateText, type StateWarning } from "./buying-rules";
+import { FEDERAL_NOTE, bandFor, countWord, offContractLimit, rulesAt, rulesOwner, stateCheck, type RuleSet, type StateText, type StateWarning } from "./buying-rules";
 import type { DiveItem } from "./dive";
 import { shopperCandidates, usd, type Plan } from "./shopper";
 import type { Buyer, FundingAnswer, QuoteSummary, RouteSnapshot } from "./types";
@@ -57,6 +58,8 @@ export interface VerdictFacts {
 export interface Verdict {
   kind: VerdictKind;
   label: string;
+  /** Can it be bought? "Yes", "Yes, if it costs under $25,000", "Not yet", "Not without a bid". */
+  answer: string;
   cover: Cover;
   total: number | null;
   /** Why, in one or two sentences. */
@@ -102,7 +105,32 @@ export function decide(f: VerdictFacts): Verdict {
   let rule = band.text;
   let approver = band.approver;
 
-  if (f.cover === "none") {
+  // No price and no contract to order from, but the rules let staff buy small: that is the answer until a price says
+  // otherwise. A real government whose rules Agora hasn't read gets the typical limit, and is told that it is one.
+  const known = rules.policy ? (rules.assumed ?? []) : [];
+  const typical = rules.basis === "typical";
+  // A price on a contract the agency can't use isn't its price, but it says which of its own limits the purchase falls in.
+  const limit = isRealBuyer(f.buyer) && !known.includes("quotes") ? offContractLimit(rules) : null;
+  const within = total == null || (limit != null && (rules.above?.quotes ? total <= limit : total < limit));
+  const staffLimit = limit != null && ((f.cover === "none" && total == null) || (f.cover === "join" && within)) ? limit : null;
+  const micro0 = rules.federal_micro_purchase;
+  const federal = f.funding === "yes" && staffLimit != null && micro0 != null && micro0 < staffLimit ? micro0 : null;
+  const small = federal != null && total != null && total > federal ? null : (federal ?? staffLimit);
+  const quoted = small == null && limit != null && f.cover === "join" && total != null && !known.includes("bid") && (rules.above?.bid ? total <= rules.bid_threshold : total < rules.bid_threshold);
+  const upTo = small == null ? "" : federal != null || rules.above?.quotes ? `${usd(small)} or less` : `under ${usd(small)}`;
+
+  if (small != null) {
+    kind = "quotes";
+    reason = `${typical ? `Agora hasn't read ${whose(who)} rules. A typical agency lets` : `${whose(rulesOwner(rules))} own rules let`} staff buy ${rules.above?.quotes ? "up to" : "under"} ${usd(staffLimit!)} with no quotes and no contract.${federal != null ? ` Federal or grant money brings that down to ${usd(federal)}.` : ""} ${total != null ? `The ${cost} Agora found is on a contract the agency isn't on, so get a price of its own.` : `Agora has no price for this${f.cover === "join" ? " on a contract the agency can use" : ""}, so the price decides.`}`;
+    next.push(`Get one price. ${typical ? `Check ${whose(who)} own limit, then staff` : cap(upTo).replace(/^\$/, "At $") + ", staff"} can buy it from any supplier.`);
+    if (!typical && !known.includes("bid")) next.push(`Above that, collect ${nQuotes} up to ${usd(rules.bid_threshold)}. Past ${usd(rules.bid_threshold)} it takes a contract, an exemption or a bid.`);
+    next.push(f.cover === "join" ? `For a larger order, ${f.contract} is a contract purchasing could join.` : SIMILAR);
+  } else if (quoted) {
+    kind = "quotes";
+    reason = `The ${cost} Agora found is on ${f.contract}, which isn't open to ${who} yet. A purchase that size can still be made with ${nQuotes}.`;
+    rule = bandFor(total, rules, false).text;
+    next.push(`Collect ${nQuotes}. They can be asked and compared from here.`, `${approver} approves the one chosen.`, `Or purchasing decides whether ${who} can use ${f.coop ?? "the program"}. The note asking is drafted in the packet.`);
+  } else if (f.cover === "none") {
     kind = "purchasing";
     reason = `No contract open to ${who} covers this request, and Agora holds no price the agency could buy at.`;
     approver = rules.approvers.formal;
@@ -196,7 +224,25 @@ export function decide(f: VerdictFacts): Verdict {
   }
   if (f.closest) notes.push(`The closest item on file is “${f.closest}”. Confirm it is what is needed before buying.`);
   if (!f.buyer) notes.push("No agency is selected. These are typical limits, and which contracts are open depends on the agency.");
-  return { kind, label: VERDICT_LABEL[kind], join: (f.cover === "join" && f.join) || null, cover: f.cover, total, reason, rule, rule_basis: BASIS[rules.basis], approver, next, notes, state_warnings: stateCheck(rules, f.state, f.buyer?.entity_type ?? "municipality") };
+  const answer =
+    kind === "staff"
+      ? "Yes"
+      : kind === "quotes"
+        ? small != null
+          ? `${typical ? "Probably" : "Yes"}, if it costs ${upTo}`
+          : total == null
+            ? "Yes, once there's a price"
+            : `Yes, with ${nQuotes}`
+        : f.cover === "join" || f.cover === "none" || kind === "act_first"
+          ? kind === "act_first" && f.cover === "open"
+            ? "Yes, once purchasing agrees"
+            : kind === "act_first"
+              ? "Not yet"
+              : "Not without purchasing"
+          : onContract
+            ? "Yes, through purchasing"
+            : "Not without a bid, unless an exemption fits";
+  return { kind, label: kind === "quotes" && small != null ? "The price decides" : VERDICT_LABEL[kind], answer, join: (f.cover === "join" && f.join) || null, cover: f.cover, total, reason, rule, rule_basis: BASIS[rules.basis], approver, next, notes, state_warnings: stateCheck(rules, f.state, f.buyer?.entity_type ?? "municipality") };
 }
 
 /** The request's route in one value, kept with what was sent to purchasing so a later change shows. */

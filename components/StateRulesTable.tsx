@@ -2,7 +2,7 @@ import { allStateRules, STATE_RULES_RESEARCHED } from "@/lib/state-rules";
 import { Flagged, tierTone } from "./StateRuleBits";
 
 /** The report's own light markdown: **bold** and [label](url), nothing else. */
-function Prose({ text }: { text: string }) {
+export function Prose({ text }: { text: string }) {
   const out: React.ReactNode[] = [];
   const re = /\*\*(.+?)\*\*|\[([^\]]+)\]\((https?:\/\/[^)\s]+)\)/g;
   let last = 0;

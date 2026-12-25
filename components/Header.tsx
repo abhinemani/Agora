@@ -19,11 +19,12 @@ const ROLES: { id: Role; label: string; person: string; initials: string; home: 
 
 const NAV: Record<Role, { href: string; label: string }[]> = {
   buyer: [
-    // Four on purpose: one place to start. The shopper tools, programs, storefronts and city marketplaces are in the footer.
+    // Five on purpose: one place to start, and the rules a purchase has to meet. The shopper tools, programs, storefronts and city marketplaces are in the footer.
     { href: "/", label: "Buy" },
     { href: "/requests", label: "My requests" },
     { href: "/contracts", label: "Contracts" },
     { href: "/browse", label: "Browse" },
+    { href: "/rules", label: "Rules" },
   ],
   procurement: [
     { href: "/procurement", label: "Approvals" },

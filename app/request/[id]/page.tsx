@@ -20,6 +20,7 @@ import { currentQuotes } from "@/lib/quotes";
 import { legwork } from "@/lib/legwork";
 import { PurchasingStatus } from "@/components/PurchasingReview";
 import { VerdictCard } from "@/components/VerdictCard";
+import { WaysToBuy } from "@/components/WaysToBuy";
 import type { FundingAnswer } from "@/lib/types";
 import { useStore } from "@/components/store";
 import { Lock, People, Plus } from "@/components/icons";
@@ -399,6 +400,7 @@ export default function RequestResults() {
           )}
         </VerdictCard>
       )}
+      {results && verdict && <WaysToBuy buyer={buyer} item={p.item} total={verdict.total} />}
 
       {request.quotes && <QuotesLine quotes={request.quotes} quantity={request.parsed.quantity} />}
 

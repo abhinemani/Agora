@@ -29,8 +29,9 @@ require('fs').mkdirSync(OUT, { recursive: true });
   const role = async (r) => { await menu(); await p.getByRole('menuitemradio', { name: new RegExp(r) }).click(); await p.waitForTimeout(800); };
   const agency = async (name) => { await menu(); await p.getByRole('menuitem', { name: /Your agency/ }).click(); await p.locator(`button:has-text("${name}")`).first().click(); await p.waitForTimeout(800); };
   // The homepage narrows product requests in place (the front door); contract-shaped ones go straight to results.
-  // Either way this lands on the results page: from the front door, by "See full results".
-  const search = async (q) => { await p.goto(B + '/'); await p.locator('input[aria-label="What are you looking to buy?"]').fill(q); await p.keyboard.press('Enter'); await p.waitForFunction(() => location.pathname.startsWith('/request/') || location.search.startsWith('?q='), null, { timeout: 60000 }); if (!new URL(p.url()).pathname.startsWith('/request/')) { await p.locator('button:has-text("See full results")').click(); } await p.waitForURL(/\/request\//, { timeout: 60000 }); await p.waitForTimeout(1500); const yes = p.locator('button:has-text("Yes")'); if (await yes.count()) { await yes.first().click(); } await p.waitForTimeout(1500); };
+  // Either way this lands on the results page: from the front door, by "See full results". With no product to
+  // narrow, the front door goes there by itself.
+  const search = async (q) => { await p.goto(B + '/'); await p.locator('input[aria-label="What are you looking to buy?"]').fill(q); await p.keyboard.press('Enter'); await p.waitForFunction(() => location.pathname.startsWith('/request/') || location.search.startsWith('?q='), null, { timeout: 60000 }); if (!new URL(p.url()).pathname.startsWith('/request/')) { await Promise.race([p.locator('button:has-text("See full results")').click().catch(() => {}), p.waitForURL(/\/request\//, { timeout: 60000 })]); } await p.waitForURL(/\/request\//, { timeout: 60000 }); await p.waitForTimeout(1500); const yes = p.locator('button:has-text("Yes")'); if (await yes.count()) { await yes.first().click(); } await p.waitForTimeout(1500); };
   // The other sources on a results page are folded; open one before reading it.
   const openFold = async (id) => { const b = p.locator(`#${id} > h3 > button[aria-expanded="false"]`); if (await b.count()) { await b.click(); await p.waitForTimeout(400); } };
   const ledgerOpts = async () => p.evaluate(() => fetch('/api/state').then(r => r.json()).then(j => [...new Set(j.db.revenue.map(e => e.option))].sort((a,b)=>a-b)));
@@ -298,7 +299,7 @@ require('fs').mkdirSync(OUT, { recursive: true });
     try {
       await q.goto(await a.getAttribute('href')); await q.locator('.packet').waitFor({ timeout: 30000 });
       const seen = await q.locator('main').innerText();
-      if (!/Rehearsal/.test(seen) || !/Goes to purchasing/.test(seen)) throw new Error('the shared packet does not say who made it, or lost its verdict');
+      if (!/Rehearsal/.test(seen) || !/Not without purchasing/.test(seen)) throw new Error('the shared packet does not say who made it, or lost its verdict');
       if (await q.locator('main textarea, main button:has-text("Share by link")').count()) throw new Error('the shared packet is not read-only');
       const others = await q.evaluate(() => fetch('/api/state').then((r) => r.json()).then((j) => j.db.shares.length + j.db.requests.filter((r) => /submersible/.test(r.raw_text)).length));
       if (others) throw new Error('the guest was sent records that are not theirs');
@@ -356,7 +357,7 @@ require('fs').mkdirSync(OUT, { recursive: true });
     await p.locator('text=3 of 3 quotes in').waitFor({ timeout: 30000 });
     await p.locator('tr[data-ask="Rehearsal Air"] button:text-is("Choose")').click(); await p.locator('button:has-text("Choose this quote")').click();
     await p.locator('a:has-text("Open the purchase packet")').click(); await p.locator('.packet').waitFor({ timeout: 60000 }); const text = await p.locator('.packet').innerText();
-    for (const re of [/Staff can buy this/, /Three quotes are in with a price, and Rehearsal Air's comes to \$11,800/, /Rehearsal Breeze/, /Supplier: Rehearsal Air/, /None\. Bought on quotes/]) if (!re.test(text)) throw new Error(`the packet is missing ${re}`);
+    for (const re of [/\bYes\. Three quotes are in/, /Three quotes are in with a price, and Rehearsal Air's comes to \$11,800/, /Rehearsal Breeze/, /Supplier: Rehearsal Air/, /None\. Bought on quotes/]) if (!re.test(text)) throw new Error(`the packet is missing ${re}`);
     return 'three answers compared, the lowest chosen, and the requisition names it';
   });
 
@@ -420,10 +421,15 @@ require('fs').mkdirSync(OUT, { recursive: true });
 
   await step(29, 'PB-4: the rules on a purchase, layer by layer, and a policy read and looked over', async () => {
     // The worked examples: one opens as a memo that says it is an example.
+    // Can the City of Aurora buy this chair? From a person's own words, with the ways its rules allow.
+    await p.goto(B + '/'); await p.locator('input[name=q]').first().fill('hey, I want to buy this chair for the City of Aurora, Colorado'); await p.keyboard.press('Enter');
+    await p.locator('h2:has-text("Yes, if it costs under $25,000")').first().waitFor({ timeout: 60000 }); await p.locator('[data-ways]:has-text("Under $25,000, department buys")').waitFor({ timeout: 30000 });
+    await p.goto(B + '/rules/co'); await p.locator('main a:has-text("City of Aurora")').first().click(); await p.waitForURL(/\/rules\/co\/city-of-aurora/, { timeout: 30000 });
+    await p.locator('input[name=item]').fill('catering'); await p.locator('input[name=cost]').fill('30000'); await p.locator('[data-ask-rules] button').click(); await p.locator('[data-route-answer]:has-text("Yes")').waitFor({ timeout: 30000 });
     await p.goto(B + '/examples'); if (await p.locator('[data-example]').count() !== 6) throw new Error('six examples expected');
     await p.locator('[data-example=dallas-county]').click(); await p.locator('[data-example-note]:has-text("not a real request")').waitFor({ timeout: 30000 });
     if (!/by vote/.test(await p.locator('[data-memo]').first().innerText())) throw new Error('the Dallas County memo names no vote');
-    await p.goto(B + '/rules?for=Dallas%20County&state=TX&amount=75000&coop=1&grant=0'); const answer = p.locator('[data-rules-answer]');
+    await p.goto(B + '/rules/policy?for=Dallas%20County&state=TX&amount=75000&coop=1&grant=0'); const answer = p.locator('[data-rules-answer]');
     await answer.locator('text=Commissioners Court').waitFor({ timeout: 60000 });
     for (const re of [/The contract covers the bidding/, /The stricter figure governs/, /doesn't replace the vote/, /Form 1295/, /not customers/]) if (!re.test(await p.locator('main').innerText())) throw new Error(`the page is missing ${re}`);
     await p.locator('details:has-text("Read the words") summary').first().click(); await p.locator('blockquote:has-text("formal competitive solicitation")').first().waitFor({ timeout: 10000 });

@@ -1,7 +1,7 @@
 // One way to buy without a bid: what it covers, what it takes and what it can't be used for, each with the words it rests
 // on. No hooks, so the server's rules pages and the answer on a request both use it.
 
-import { capText, floorText } from "@/lib/route-words";
+import { capText, floorText, whoFor } from "@/lib/route-words";
 import type { BuyRoute, FittedRoute, RouteLine } from "@/lib/buy-routes";
 
 const FIT = {
@@ -36,7 +36,7 @@ export function RouteCard({ route: r, label, watch = [], fit, why, open = false 
           <span className="flex flex-wrap items-center gap-x-2 gap-y-1">
             <span className="text-body-sm font-bold text-ink">{r.name}</span>
             {fit && <span className={`px-1.5 py-0.5 text-ui-4xs font-bold ${FIT[fit].tone}`}>{FIT[fit].word}</span>}
-            {why ? <span className="text-ui-3xs text-base-darker">{why}</span> : cap && <span className="text-ui-3xs tabular-nums text-base-darker">{cap}</span>}
+            {why ? <span className="text-ui-3xs text-base-darker">{[why, why === r.only && cap].filter(Boolean).join(". ")}</span> : <span className="text-ui-3xs tabular-nums text-base-darker">{[whoFor(r), cap].filter(Boolean).join(". ")}</span>}
           </span>
           <span className="mt-0.5 block text-ui-xs text-base-darker">{r.covers}</span>
           {watch[0] && <span className="mt-1 block text-ui-xs font-bold text-ink">Watch: {watch[0]}</span>}

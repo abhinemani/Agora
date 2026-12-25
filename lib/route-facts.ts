@@ -19,6 +19,8 @@ interface Reach {
   kinds?: string[];
   places?: string[];
   except?: string[];
+  /** Places the words may or may not reach, which a person has to check. */
+  unsure?: string[];
   /** The words name something else as well, which Agora can't check. */
   more?: boolean;
   /** It narrows the rule to one use, so it says nothing about an ordinary purchase. */
@@ -93,6 +95,7 @@ export function reaches(r: Pick<BuyRoute, "only" | "gov" | "entity">, who: Who |
   }
   if (f.places) answers.push(f.places.some((p) => isPlace(who, p)));
   if (f.except) answers.push(!f.except.some((p) => isPlace(who, p)));
+  if (f.unsure?.some((p) => isPlace(who, p))) answers.push(null);
   const { population: n } = who;
   // Laws count people by the last census, and Agora's figure may be a later estimate: close to the line, a person checks.
   const near = (line: number) => Boolean(n) && Math.abs(n! - line) < line * 0.05;
@@ -112,7 +115,7 @@ export const yields = (r: BuyRoute, entity: EntityType) => {
 };
 
 /** What a condition only explains, rather than something a person has to confirm before relying on the route. */
-const EXPLAINS = /\b(meets|satisfies) (the )?(state |city's |county's )?bidding|stands in for|^Any dollar amount|counts? as|^The law names|^Bids are not needed|^If federal money pays|still apply|^The terms are|^The same goes for/i;
+const EXPLAINS = /\b(meets|satisfies) (the )?(state |city's |county's )?bidding|stands in for|^Any dollar amount|counts? as|^The law names|^Bids are not needed|^If federal money pays|still apply|^The terms are|^The same goes for|count(s)? too|^Cities, boroughs and other|^Governments can also|^A body created|^The public body can be|deals with the supplier itself|serve the city's best interests/i;
 const GATE = /\bmust (first )?(have|adopt|be certified|be set up)\b|\bfirst (adopt|accept)|\bhave authorized\b/i;
 /** The conditions a person has to confirm before a route is open. On a shared contract that is every one that isn't an
  * explanation; on a small purchase, only one that has to be in place beforehand, since the rest are its ordinary steps. */

@@ -2,7 +2,7 @@
 // figures that change on a date, which governments a rule reaches, and conditions still to be confirmed. The governments
 // are real and the purchases are made up.
 
-import { deepStates, fitRoutes, limitsFor, routesOf, waysFor } from "../lib/buy-routes";
+import { deepStates, fitRoutes, limitsFor, localGovs, routesOf, waysFor } from "../lib/buy-routes";
 import { ceilingOf, rulesFor } from "../lib/buying-rules";
 import { factIds } from "../lib/route-facts";
 import type { Who } from "../lib/route-facts";
@@ -159,6 +159,12 @@ export const RULE_LIMIT_CASES: Case[] = [
         boardAnswer: `${ask(board, "office chairs", 35_000).kind} ${ask(board, "office chairs", 45_000).answer}`,
         home: ask(gov("City of Albuquerque", "NM"), "office chairs", 90_000).answer,
         homeNote: ask(gov("City of Albuquerque", "NM"), "office chairs", 90_000).notes.join(" "),
+        third: chair(gov("Erie County", "PA", "county", 270_000), 12_000, "pa-county-small"),
+        second: chair(gov("Allegheny County", "PA", "county", 1_230_000), 12_000, "pa-county-small"),
+        lancaster: chair(gov("Lancaster County", "PA", "county", 560_000), 12_000, "pa-county-small"),
+        boro: ask(gov("Borough of State College", "PA"), "office chairs", 20_000).answer,
+        dayton: ask(gov("City of Dayton", "OH"), "office chairs", 5_000).answer,
+        franklin: ask(gov("City of Franklin", "TN"), "office chairs", 60_000).answer,
         county: ask(gov("Bernalillo County", "NM", "county"), "office chairs", 90_000).answer,
       };
     },
@@ -166,6 +172,8 @@ export const RULE_LIMIT_CASES: Case[] = [
       is<S>("Will County is in, Cook County is out, and a county of unknown or borderline size is to check", (v) => v.will === "open" && v.cook === "closed" && v.unsaid === "if" && v.near === "if"),
       is<S>("a Wisconsin town's limit isn't a city's", (v) => v.town === "open" && v.city === "closed" && v.unnamed === "if"),
       is<S>("an Alabama school board isn't held to the cities' $30,000, and its $40,000 is to check", (v) => v.board === "if" && v.boardAnswer === "quotes Probably not without a bid"),
+      is<S>("Pennsylvania's figures go by class of county, and one whose class isn't settled is to check", (v) => v.third === "open" && v.second === "closed" && v.lancaster === "if" && v.boro === "Probably, with three quotes"),
+      is<S>("Dayton's $5,000 is a probably, and a Tennessee city past the most its ordinance can set needs a bid", (v) => v.dayton === "Probably, if its own rules allow it" && /^(Not|Probably not) without a bid/.test(v.franklin!)),
       is<S>("a city that could have home rule gets no firm no, and a county the caution doesn't name does", (v) => v.home === "Probably not without a bid" && /home rule/.test(v.homeNote!) && v.county!.startsWith("Not without a bid")),
     ],
   },
@@ -194,11 +202,11 @@ export const RULE_LIMIT_CASES: Case[] = [
     canned: {},
     run: async () => {
       const all = deepStates().flatMap((s) => routesOf(s, null));
+      const local = allStateRules().flatMap(({ code }) => localGovs(code).flatMap((g) => routesOf(code, g.agency)));
       const { records, only } = factIds();
-      const local = new Set(["da-coop"]);
-      const moving = all.filter((r) => r.path === "small" && r.use === "rule" && r.max !== null && /\b(indexed|adjusted (each|every|for)|consumer price|cost index|for inflation|adjust this figure|rises each year|raises this figure)\b/i.test([r.covers, r.asks, ...r.conditions.map((c) => c.text)].join(" ")));
+      const moving = all.filter((r) => r.path === "small" && r.use === "rule" && r.max !== null && /\b(indexed|adjusted (each|every|for)|consumer price|cost index|for inflation|yearly limit|adjusts both|adjust this figure|rises each year|raises this figure)\b/i.test([r.covers, r.asks, ...r.conditions.map((c) => c.text)].join(" ")));
       return {
-        strayRecords: records.filter((id) => !local.has(id) && !/^mc-/.test(id) && !all.some((r) => r.id === id)),
+        strayRecords: records.filter((id) => ![...all, ...local].some((r) => r.id === id)),
         strayOnly: only.filter((t) => !all.some((r) => r.only === t)),
         unmarked: moving.filter((r) => !records.includes(r.id)).map((r) => r.id),
       };

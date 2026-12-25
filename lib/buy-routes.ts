@@ -278,8 +278,13 @@ function quotesOf(r: BuyRoute): number | "some" {
   if (m) return COUNTS[m[1].toLowerCase()];
   return /\b(quotes?|informal bids?)\b/i.test(r.name) ? "some" : 0;
 }
-const stepOf = (r: BuyRoute): LimitStep => ({ from: r.min, max: r.max!, quotes: quotesOf(r), text: r.covers, cite: r.cite, quote: r.quote, label: r.source.label, url: r.source.url });
+/** Some laws name no figure and leave it to a yearly notice, so the one on file is said beside their words. */
+const withFigure = (r: BuyRoute) => (r.covers.includes("$") ? r.covers : `${r.covers} The figure on file is $${r.max!.toLocaleString("en-US")}.`);
+const stepOf = (r: BuyRoute): LimitStep => ({ from: r.min, max: r.max!, quotes: quotesOf(r), text: withFigure(r), cite: r.cite, quote: r.quote, label: r.source.label, url: r.source.url });
 const top = (steps: { max: number | null }[]) => Math.max(...steps.map((s) => s.max!));
+
+/** Who a figure is for, as a caution beside it. */
+const reachText = (only: string) => (/^(cit|count|villag|borough|third)/i.test(only) ? `This figure is for ${only[0].toLowerCase()}${only.slice(1)}. Check that it covers this one.` : `${only}.`);
 
 /** What the rules say about the size of a purchase of this thing: the government's own where they treat it apart from
  * everything else, or its state's where its own haven't been read. The verdict follows these before any typical figure.
@@ -304,7 +309,7 @@ export function limitsFor(who: Who, item: string, on = today()): ItemLimits | nu
   const higher = sure.length ? use.find((f) => f.doubt && f.max! > top(sure)) : use[0];
   const moving = use.some((f) => figureMoves(f, on));
   const free = !mine && use.some((f) => yields(f, who.entity));
-  const doubt = higher ? `${higher.doubt}.` : moving ? "The figure on file has been going up, so check the current one." : free ? `A ${who.entity === "county" ? "county" : "city"} with home rule or a charter can set its own figure.` : null;
+  const doubt = higher ? reachText(higher.doubt!) : moving ? "The figure on file has been going up, so check the current one." : free ? `A ${who.entity === "county" ? "county" : "city"} with home rule or a charter can set its own figure.` : null;
 
   const barred = mine && !use.length ? small.find((f) => f.bars) : undefined;
   const named = fits.filter((f) => /^Named/.test(f.why) && !f.doubt);

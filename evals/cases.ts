@@ -1863,12 +1863,12 @@ export const CASES: Case[] = [
     },
     expect: [
       is<States>("all six are read", (v) => v.read.length === 0),
-      is<States>("an Alaska city can use a co-op contract", (v) => v.alaska["ak-coop"] === "open"),
+      is<States>("an Alaska city can use a co-op contract, once there is an agreement", (v) => v.alaska["ak-coop"] === "if"),
       is<States>("Georgia's $250,000 limit is for building work and never opens a chair", (v) => v.georgia === "open,closed" && !("ga-works" in v.georgiaChair)),
       is<States>("a Kansas county's limit closes a $50,000 chair order, and the county law isn't applied to a city", (v) => v.kansas["ks-county-small"] === "closed" && !("ks-county-small" in v.kansasCity)),
-      is<States>("an Ohio county buys without a bid below its limit, and a city's own limit depends on its form of government", (v) => v.ohio === "open,closed" && v.ohioCity["oh-city-small"] === "if" && v.ohioCity["oh-coop"] === "open"),
+      is<States>("an Ohio county buys without a bid below its limit, one past a figure that rises each year is to check, and a city's own limit depends on its form of government", (v) => v.ohio === "open,if" && v.ohioCity["oh-city-small"] === "if" && v.ohioCity["oh-coop"] === "if"),
       is<States>("Pennsylvania's county code exempts software by name, and not chairs", (v) => v.pennsylvania["pa-county-software"] === "open" && !("pa-county-software" in v.pennsylvaniaChair) && v.pennsylvaniaChair["pa-county-small"] === "closed"),
-      is<States>("Tennessee's master agreements cover goods and not a roof", (v) => v.tennessee["tn-master"] === "open" && v.tennessee["tn-small"] === "closed" && v.tennesseeRoof["tn-master"] === "closed"),
+      is<States>("Tennessee's master agreements cover goods and not a roof", (v) => v.tennessee["tn-master"] === "if" && v.tennessee["tn-small"] === "closed" && v.tennesseeRoof["tn-master"] === "closed"),
     ],
   },
   {

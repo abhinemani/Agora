@@ -265,6 +265,56 @@
   },
   "cak-services-200k": {
    "buys": "services"
+  },
+  "oh-county-small": {
+   "moves": true
+  },
+  "oh-city-small": {
+   "moves": true
+  },
+  "oh-village-small": {
+   "moves": true
+  },
+  "pa-city-small": {
+   "moves": true
+  },
+  "pa-boro-small": {
+   "moves": true
+  },
+  "pa-county-small": {
+   "moves": true
+  },
+  "pa-boro-quotes": {
+   "quotes": 3,
+   "moves": true
+  },
+  "pa-county-quotes": {
+   "quotes": 3,
+   "moves": true
+  },
+  "tn-small": {
+   "quotes": 3
+  },
+  "tn-quotes": {
+   "quotes": 3
+  },
+  "tn-county-small": {
+   "quotes": 3
+  },
+  "tn-county-quotes": {
+   "quotes": 3
+  },
+  "den-x-informal": {
+   "quotes": 3
+  },
+  "den-g-informal": {
+   "quotes": "some"
+  },
+  "ga-road-county": {
+   "quotes": 2
+  },
+  "ga-road-city": {
+   "quotes": 2
   }
  },
  "only": {
@@ -455,6 +505,60 @@
   },
   "Only when soliciting certified small or veteran-owned firms": {
    "purpose": true,
+   "more": true
+  },
+  "City electric systems under the Electric Plant Law": {
+   "purpose": true,
+   "more": true
+  },
+  "Fire, rescue and ambulance companies": {
+   "purpose": true,
+   "more": true
+  },
+  "Third class cities": {
+   "kinds": [
+    "city"
+   ],
+   "except": [
+    "Philadelphia",
+    "Pittsburgh",
+    "Scranton"
+   ]
+  },
+  "Boroughs": {
+   "kinds": [
+    "borough"
+   ]
+  },
+  "Counties of the third to eighth class": {
+   "except": [
+    "Philadelphia County",
+    "Allegheny County",
+    "Bucks County",
+    "Delaware County",
+    "Montgomery County"
+   ],
+   "unsure": [
+    "Chester County",
+    "Lancaster County"
+   ]
+  },
+  "Villages without a village administrator": {
+   "kinds": [
+    "village"
+   ],
+   "more": true
+  },
+  "City public service departments; a charter can differ": {
+   "kinds": [
+    "city"
+   ],
+   "more": true
+  },
+  "Cities of the first class": {
+   "kinds": [
+    "city"
+   ],
    "more": true
   }
  }

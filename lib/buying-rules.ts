@@ -163,8 +163,14 @@ export function bandFor(total: number | null, rules: RuleSet, onContract: boolea
   // A figure nobody has read isn't put in the agency's mouth.
   const guess = rules.policy ? (rules.assumed ?? []) : [];
   if (total == null && (guess.includes("quotes") || guess.includes("bid"))) return { band: "quote_first", text: `The total decides which of ${who}'s limits applies, and Agora hasn't read all of them.`, approver: rules.approvers.quotes };
-  if (total == null && guess.includes("count")) return { band: "quote_first", text: `${who} buys on a P-card under ${money(quick)}, with quotes from ${money(quote)}, and by formal bid from ${money(bid)}. The total decides which.`, approver: rules.approvers.quotes };
-  if (total == null) return { band: "quote_first", text: `${who} buys on a P-card under ${money(quick)}, with ${n === 1 ? "one quote" : `${countWord(n)} quotes`} from ${money(quote)}, and by formal bid from ${money(bid)}. The total decides which.`, approver: rules.approvers.quotes };
+  if (total == null) {
+    const quotes = guess.includes("count") ? "quotes" : n === 1 ? "one quote" : `${countWord(n)} quotes`;
+    // The card is part of the typical rules only: a written policy's card limit is often lower than the line where quotes start.
+    const text = rules.policy
+      ? `${who} lets staff buy under ${money(quick)} without quotes, asks for ${quotes} from ${money(quote)}, and takes formal bids from ${money(bid)}. The total decides which.`
+      : `${who} buys on a P-card under ${money(quick)}, with ${quotes} from ${money(quote)}, and by formal bid from ${money(bid)}. The total decides which.`;
+    return { band: "quote_first", text, approver: rules.approvers.quotes };
+  }
   if (total < quick) return { band: "quick_buy", text: `${who} lets staff buy under ${money(quick)} without quotes.`, approver: rules.approvers.quick_buy };
   if (total >= bid)
     return {

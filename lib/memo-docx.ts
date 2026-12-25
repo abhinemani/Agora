@@ -42,7 +42,7 @@ export function memoDocument(p: Packet, drafts: Record<string, string> = {}, exa
             ? [
                 heading("What lets it be bought this way"),
                 para(`${m.way.name}, ${m.way.whose}. ${m.way.covers}`),
-                ...m.way.takes.map((x) => bullet(x, "It takes:")),
+                ...m.way.takes.map((x) => bullet(x, "Condition:")),
                 ...m.way.not.map((x) => bullet(x, "Limit:")),
                 para(`“${m.way.quote}” ${m.way.cite}. ${m.way.source}.`, { color: GREY, size: 19 }),
               ]

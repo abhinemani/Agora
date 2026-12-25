@@ -55,6 +55,12 @@ export interface PaperworkAuthor {
 
 export function paperworkTemplate(results: Results, plan: Plan, kind: PaperworkKind, author: PaperworkAuthor | null | undefined, verdict: Verdict): Paperwork {
   const draft = blankTemplate(results, plan, kind, verdict);
+  const d = results.request.details ?? {};
+  // What the requester has given fills its blank; what nobody has said stays a [bracketed] one.
+  const fill = (blank: string, value: string | null | undefined) => { if (value) draft.text = draft.text.replaceAll(blank, value); };
+  fill("[Address]", d.deliver_to);
+  fill("[Account code]", d.account_code);
+  if (d.needed_by) draft.text = draft.text.replace(/^(\s*Needed by: ).*$/m, (_, lead) => `${lead}${d.needed_by}`);
   const name = author?.name?.trim();
   if (!name) return draft;
   const dept = author?.department?.trim();
@@ -77,7 +83,7 @@ export function otherSuppliers(results: Results, lead: string | null, max = 5): 
 const FUNDING = { yes: "Yes", no: "No", not_sure: "Not sure. Purchasing to confirm." } as const;
 
 /** Where Agora looked, and what it found: for a brief on something nothing covers. */
-function routesChecked(results: Results): string[] {
+export function routesChecked(results: Results): string[] {
   const n = (x: number, one: string, many = `${one}s`) => `${x} ${x === 1 ? one : many}`;
   const priced = results.groups.reduce((s, g) => s + g.options.length, 0);
   const state = results.coops.hits.filter((h) => h.program === "state").length;
@@ -372,7 +378,7 @@ function blankTemplate(results: Results, plan: Plan, kind: PaperworkKind, verdic
       ...plan.routes.map((r) => `  - ${r.recommended ? "(Recommended) " : ""}${r.title}. ${r.body}${r.refs.length ? ` [Ref ${r.refs.join(", ")}]` : ""}`),
       "",
       "4. What is not known",
-      ...(plan.unknowns.length ? plan.unknowns.map((u) => `  - ${u}`) : ["  - Nothing flagged."]),
+      ...(plan.unknowns.length ? plan.unknowns.map((u) => `  - ${u}`) : ["  - Nothing in Agora's records. Its prices and contract terms are as of this memo's date."]),
       "",
       "5. Sources",
       ...sources,

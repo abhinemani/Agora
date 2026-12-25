@@ -18,6 +18,7 @@ type Handler = (body: any) => unknown | Promise<unknown>;
 const handlers: Record<ActionName, Handler> = {
   createRequest: (b) => A.createRequest(b.text, b.funding),
   setFunding: (b) => A.setFunding(b),
+  setDetails: (b) => A.setDetails(b),
   purchasePacket: (b) => A.purchasePacket(b),
   sharePacket: (b) => A.sharePacket(b),
   sharedPacket: (b) => A.sharedPacket(b),
@@ -117,7 +118,7 @@ const handlers: Record<ActionName, Handler> = {
 // What anyone can do without an account: search, set an agency, and everything public that uses the AI (the buying plan and
 // its questions, paperwork drafts, the product dive, Ask a contract and the brief), and filling a cart, which is kept for this
 // browser until checking out or handing it off asks them to sign in (it then moves to the account: app/api/auth/route.ts).
-const OPEN = new Set(["createRequest", "writeUp", "setFunding", "purchasePacket", "sharedPacket", "quoteRound", "supplierQuote", "answerQuote", "checkContract", "contractFees", "setPreference", "setBuyer", "clearBuyer", "getResults", "judgeResultProducts", "confirmItems", "confirmPick", "pickOffering", "editItems", "shopperBrief", "askShopper", "draftPaperwork", "addToCart", "addCatalogToCart", "updateCartLine", "dive", "diveCompare", "contractsToAsk", "askContract", "briefContract", "rateAnswer"]);
+const OPEN = new Set(["createRequest", "writeUp", "setFunding", "setDetails", "purchasePacket", "sharedPacket", "quoteRound", "supplierQuote", "answerQuote", "checkContract", "contractFees", "setPreference", "setBuyer", "clearBuyer", "getResults", "judgeResultProducts", "confirmItems", "confirmPick", "pickOffering", "editItems", "shopperBrief", "askShopper", "draftPaperwork", "addToCart", "addCatalogToCart", "updateCartLine", "dive", "diveCompare", "contractsToAsk", "askContract", "briefContract", "rateAnswer"]);
 // Everything else needs a signed-in person. The phrase finishes "Sign in or create a free account to ...".
 const WHY: [RegExp, string][] = [
   [/^claim/, "claim this storefront"],

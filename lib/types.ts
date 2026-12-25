@@ -555,6 +555,17 @@ export interface ParsedRequest {
   est_total: number;
 }
 
+/** The blanks in a purchase that no record holds. */
+export interface RequestDetails {
+  /** The requester's name, when they aren't signed in. */
+  from?: string | null;
+  department?: string | null;
+  purpose?: string | null;
+  needed_by?: string | null;
+  deliver_to?: string | null;
+  account_code?: string | null;
+}
+
 export interface Request {
   id: string;
   raw_text: string;
@@ -578,6 +589,8 @@ export interface Request {
   sent_to_purchasing?: string;
   /** What was sent and what purchasing said. Absent when only the funding question went. */
   review?: PurchasingReview;
+  /** What only the requester can say, for the memo and the requisition. Absent until given. */
+  details?: RequestDetails;
   /** Where its quotes stand. The round itself, with the suppliers' links, stays on the server. */
   quotes?: QuoteSummary;
 }

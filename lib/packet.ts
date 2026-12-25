@@ -1,15 +1,19 @@
-// The purchase packet: one page a department can hand to purchasing, or keep with the order. It gathers what the results
+// The purchase packet: what a department hands to purchasing, or keeps with the order. The memo (lib/memo.ts) leads it.
+// It gathers what the results
 // page already worked out (the verdict, the rule, the route, the sources, the contract check and the drafts) into one
 // value, so the page, the printed copy and the shared link all show the same thing. Rules only; the wording of a draft
 // can be tidied by the model from the page (lib/paperwork-ai.ts), and says so when it is. Server-only.
 
 import type { Results } from "./assistant";
-import { countWord, rulesFor } from "./buying-rules";
+import { rulesAt, rulesFor } from "./buying-rules";
 import { contractCheck } from "./contract-check";
-import { packetKinds, paperworkTemplate, PAPERWORK_LABEL, type Paperwork, type PaperworkAuthor } from "./paperwork";
-import { shopperCandidates, usd, type Plan } from "./shopper";
+import { memoOf, memoText } from "./memo";
+import { packetKinds, paperworkTemplate, PAPERWORK_LABEL, priceBasis, routesChecked, type Paperwork, type PaperworkAuthor } from "./paperwork";
+import { ruleMap, type RuleMap, type RuleRoute } from "./rule-map";
+import { stateRule } from "./state-rules";
+import { shopperCandidates, type Plan } from "./shopper";
 import { federalTerms } from "./federal-terms";
-import type { ContractCheck, Db, FederalTerms, FundingAnswer, MembershipAgreement, PurchasingReview, QuoteAsk, QuoteRound, RouteSnapshot, SimilarContract } from "./types";
+import type { ContractCheck, Db, FederalTerms, FundingAnswer, MembershipAgreement, PurchasingReview, QuoteAsk, QuoteRound, RequestDetails, RouteSnapshot, SimilarContract } from "./types";
 import { catalogContract } from "./catalog";
 import { membershipsFor } from "./coops";
 import { withQuote } from "./quotes";
@@ -17,15 +21,20 @@ import { similarContracts } from "./similar";
 import { decide, resultsFacts, resultsOthers, routeOf, sameRoute, type RankedOther, type Verdict } from "./verdict";
 
 export interface Packet {
-  request: { id: string; words: string; item: string; quantity: number; needed_by: string | null; department: string | null; made_at: string; funding: FundingAnswer | null };
+  request: { id: string; words: string; item: string; quantity: number; needed_by: string | null; department: string | null; made_at: string; funding: FundingAnswer | null; details?: RequestDetails };
   agency: { name: string; state: string } | null;
   /** The signed-in person who made the request, or null. */
   made_by: string | null;
   verdict: Verdict;
   route: { headline: string; title: string; why: string; needed: string; supplier: string | null; contract: string | null; total: number | null; lines: { title: string; sku: string; quantity: number; unit: string; unit_price: number; amount: number }[] };
   others: RankedOther[];
-  /** The agency's bands, one line each. */
-  rules: { label: string; text: string }[];
+  /** Every rule on this purchase, layer by layer. The memo sets it out. */
+  map: RuleMap;
+  /** How many quotes the agency's rules ask for. */
+  quotes_needed: number;
+  price_basis: string;
+  /** Where Agora looked, and what it found there. */
+  looked: string[];
   rules_basis: string;
   sources: { n: number | null; label: string; href: string | null }[];
   unknowns: string[];
@@ -66,6 +75,8 @@ export function leadContract(results: Results, plan: Plan): string | null {
 
 export async function buildPacket(db: Db, results: Results, found: Plan, author: PaperworkAuthor | null): Promise<Packet> {
   const { request, buyer } = results;
+  // The department only when the request names it: the offline reader also guesses one.
+  const department = request.details?.department ? request.details.department : request.parsed.department && request.raw_text.toLowerCase().includes(request.parsed.department.toLowerCase()) ? request.parsed.department : null;
   const rules = rulesFor(db, buyer);
   const facts = resultsFacts(results, found, rules, request.funding);
   const verdict = decide(facts);
@@ -81,17 +92,31 @@ export async function buildPacket(db: Db, results: Results, found: Plan, author:
   const starting = verdict.cover === "none" || (verdict.kind === "purchasing" && verdict.cover === "off_contract");
   const lead = plan.routes.find((r) => r.recommended) ?? plan.routes[0];
   const bare = !lead || verdict.cover === "none";
-  const n = rules.quotes_required;
-  const band = (from: number, to: number) => `${usd(from)} to ${usd(to)}`;
-  const start = Math.max(rules.quote_threshold, rules.quick_buy_limit);
   const listingHref = (key: string) => (key.startsWith("contract:") ? `/contracts/${key.slice(9)}` : null);
   const sources: Packet["sources"] = plan.refs.map((r) => ({ n: r.n, label: r.label, href: listingHref(r.key) }));
   if (check && !sources.some((s) => s.href === `/contracts/${check.contract_id}` || s.label.includes(check.contract))) sources.push({ n: null, label: `${check.contract} · ${check.supplier}`, href: `/contracts/${check.contract_id}` });
   for (const w of verdict.state_warnings) sources.push({ n: null, label: `State rule: ${w.source}`, href: "/data" });
   if (!sources.length) sources.push({ n: null, label: `Agora's contract records, searched ${new Date().toLocaleDateString("en-US", { month: "long", day: "numeric", year: "numeric" })}. Nothing in them covers this request.`, href: "/data" });
 
-  return {
-    request: { id: request.id, words: request.raw_text, item: request.parsed.item, quantity: request.parsed.quantity, needed_by: request.parsed.deadline ?? null, department: request.parsed.department ?? null, made_at: request.created_at, funding: request.funding ?? null },
+  const stored = db.contracts.find((c) => c.id === contractId);
+  const row = buyer ? stateRule(buyer.state) : null;
+  const held = contractId ? catalogContract(contractId) : null;
+  const ways: RuleRoute = verdict.cover === "none" || verdict.cover === "off_contract" ? "open_market" : held?.state_contract || stored?.source === "state_contract" ? "state" : held || (stored && stored.source !== "own_contract") || facts.coop || verdict.cover === "join" ? "coop" : "own";
+  const map = ruleMap({
+    rules,
+    state: buyer?.state ?? null,
+    entity: buyer?.entity_type ?? "municipality",
+    row: row ? { state: row.state, authority: buyer!.entity_type === "school_district" ? row.schools : row.local, quotes: row.quotes, formal_bid: row.formal_bid, source: row.threshold_source } : null,
+    total: verdict.total,
+    route: ways,
+    program: held?.coop ?? facts.coop,
+    funding: request.funding ?? null,
+    check,
+  });
+  const details = request.details ?? {};
+
+  const packet: Packet = {
+    request: { id: request.id, words: request.raw_text, item: request.parsed.item, quantity: request.parsed.quantity, needed_by: request.parsed.deadline ?? null, department, made_at: request.created_at, funding: request.funding ?? null, details },
     agency: buyer ? { name: buyer.name, state: buyer.state } : null,
     made_by: author?.name ?? null,
     verdict,
@@ -106,23 +131,22 @@ export async function buildPacket(db: Db, results: Results, found: Plan, author:
       lines: plan.lines.map((l) => ({ title: l.title, sku: l.sku, quantity: l.quantity, unit: l.unit, unit_price: l.unit_price, amount: l.amount })),
     },
     others: resultsOthers(results, plan, verdict),
-    rules: [
-      { label: `Under ${usd(rules.quick_buy_limit)}`, text: `Quick buy, no quotes. ${rules.approvers.quick_buy}.` },
-      ...(rules.quote_threshold > rules.quick_buy_limit ? [{ label: band(rules.quick_buy_limit, rules.quote_threshold), text: `Purchase order, no quotes. ${rules.approvers.quotes}.` }] : []),
-      ...(rules.bid_threshold > start ? [{ label: band(start, rules.bid_threshold), text: `${countWord(n).replace(/^./, (c) => c.toUpperCase())} quote${n === 1 ? "" : "s"}, or a purchase order on a contract in place. ${rules.approvers.quotes}.` }] : []),
-      { label: `${usd(rules.bid_threshold)} and up`, text: `Formal bid. ${rules.approvers.formal}.` },
-      ...(rules.coop_signoff ? [{ label: "Co-op contracts", text: "Purchasing signs off first." }] : []),
-    ],
+    map,
+    quotes_needed: rulesAt(rules, verdict.total).quotes_required,
+    price_basis: priceBasis(results, plan),
+    looked: routesChecked(results).map((s) => s.replace(/^\s*- /, "")),
     rules_basis: verdict.rule_basis,
     sources,
-    unknowns: plan.unknowns.length ? plan.unknowns : ["Nothing flagged."],
+    unknowns: plan.unknowns,
     check,
     federal: contractId && (request.funding === "yes" || request.funding === "not_sure") ? await federalTerms(db, contractId) : null,
     purchasing: request.sent_to_purchasing ? { ...review, sent_at: request.sent_to_purchasing, changed: review.decision && !sameRoute(review.decision.route, route) ? route : null } : null,
     similar: starting && buyer ? await similarContracts(db, buyer, request.parsed.item, request.parsed.category) : null,
     agreement,
     quotes: round ? publicRound(round) : null,
-    drafts: packetKinds(verdict).map((k) => ({ ...paperworkTemplate(results, plan, k, author, verdict), label: PAPERWORK_LABEL[k] })),
+    drafts: packetKinds(verdict).map((k) => ({ ...paperworkTemplate(results, plan, k, author ? { ...author, department } : (details.from ? { name: details.from, department } : null), verdict), label: PAPERWORK_LABEL[k] })),
     built_at: new Date().toISOString(),
   };
+  for (const d of packet.drafts) if (d.kind === "memo") d.text = memoText(memoOf(packet));
+  return packet;
 }

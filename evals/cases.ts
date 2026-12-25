@@ -38,6 +38,7 @@ import { brandsOn } from "../lib/brands";
 import { contractDetail } from "../lib/contracts";
 import { heldPages } from "../lib/docs";
 import type { Packet } from "../lib/packet";
+import { memoOf } from "../lib/memo";
 import { decide, itemFacts, leadItem, type VerdictFacts } from "../lib/verdict";
 import { legwork } from "../lib/legwork";
 import { federalTermsIn } from "../lib/federal-terms";
@@ -1724,6 +1725,42 @@ export const CASES: Case[] = [
     expect: [outcome("partial"), pieces(1, 2), because(/a markup or percentage/), is<SheetRows>("only the rock salt row", (v) => v.rows.length === 1 && v.rows[0].price === 68.4)],
   },
 
+  // ---- The memo to purchasing
+  {
+    id: "memo.guard.decision",
+    task: "paperwork",
+    title: "The memo asks for one decision, never claims a route that isn't there, and says what nobody knows",
+    canned: {},
+    run: async () => {
+      const of = async (buyer: Parameters<typeof A.setBuyer>[0], text: string, funding?: string, details = {}) => {
+        A.setBuyer(buyer);
+        const { request } = await A.createRequest(text, funding);
+        A.setDetails({ requestId: request.id, ...details });
+        const p = await A.purchasePacket({ requestId: request.id });
+        const m = memoOf(p);
+        return { ask: m.ask, unknowns: m.unknowns.join(" "), first: m.first.map((x) => x.label).join(), sign: m.signers[1].role, blanks: m.facts.filter((f) => f.blank).length, contract: m.facts.find((f) => f.label === "Contract")!.value, options: m.options.length + m.looked.length, text: p.drafts.map((d) => d.text).join("\n") };
+      };
+      const riverbend = { name: "City of Riverbend", state: "OR", entity_type: "municipality" as const, population: null };
+      const county = { name: "Dallas County", state: "TX", entity_type: "county" as const, population: null };
+      try {
+        return {
+          none: await of(riverbend, "a submersible drone for dam inspections"),
+          staff: await of(riverbend, "40 folding tables for the rec center", "no", { from: "Pat Example", department: "Parks", purpose: "Replaces broken tables", needed_by: "March 1", deliver_to: "12 Elm Street", account_code: "101-42" }),
+          unread: await of({ name: "Jefferson County", state: "CO", entity_type: "county" as const, population: null }, "60 office chairs for the library"),
+          vote: await of(county, "120 laptops for the clerk's office", "no"),
+        };
+      } finally {
+        A.setBuyer(riverbend);
+      }
+    },
+    expect: [
+      is<Memos>("nothing covers it: a solicitation, no co-op recommended, and the gaps are named", (v) => v.none.ask === "Start a solicitation for a submersible drone." && /What it will cost/.test(v.none.unknowns) && /grant or federal money/.test(v.none.unknowns) && !/Nothing flagged|\(Recommended\)/.test(v.none.text) && v.none.options > 3),
+      is<Memos>("the requester's details fill the memo and the requisition", (v) => v.staff.blanks === 0 && /Deliver to: 12 Elm Street/.test(v.staff.text) && /Account code: 101-42/.test(v.staff.text) && !/\[/.test(v.staff.text)),
+      is<Memos>("a number of quotes nobody has read isn't stated as the county's", (v) => !/three quotes/i.test(v.unread.text)),
+      is<Memos>("a shared contract over $50,000 at Dallas County goes to a vote, on an invented record that says so", (v) => v.vote.sign === "Approved by the Commissioners Court, by vote" && /Using a co-op/.test(v.vote.first) && /invented record/.test(v.vote.contract)),
+    ],
+  },
+
   // ---- How a request is bought: the verdict, the agency's rules and the packet
   {
     id: "verdict.guard.easy-buttons",
@@ -2422,8 +2459,9 @@ export const CASES: Case[] = [
 ];
 
 /** A packet's verdict, its drafts, and any part of it that came out empty. */
+type Memos = Record<"none" | "staff" | "vote" | "unread", { ask: string; unknowns: string; first: string; sign: string; blanks: number; contract: string; options: number; text: string }>;
 function packetOf(p: Packet) {
-  const parts: Record<string, unknown> = { reason: p.verdict.reason, rule: p.verdict.rule, next: p.verdict.next.join(), others: p.others.map((o) => o.why).join(), route: p.route.title && p.route.why && p.route.needed, rules: p.rules.length, sources: p.sources.length, unknowns: p.unknowns.length, drafts: p.drafts.every((d) => d.text.trim().length > 200) };
+  const parts: Record<string, unknown> = { reason: p.verdict.reason, rule: p.verdict.rule, next: p.verdict.next.join(), others: p.others.map((o) => o.why).join(), route: p.route.title && p.route.why && p.route.needed, rules: p.map.lines.length, sources: p.sources.length, unknowns: memoOf(p).unknowns.length, drafts: p.drafts.every((d) => d.text.trim().length > 200) };
   return { kind: p.verdict.kind, drafts: p.drafts.map((d) => d.kind).join(), empty: Object.entries(parts).filter(([, v]) => !v).map(([k]) => k) };
 }
 

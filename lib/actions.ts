@@ -24,7 +24,7 @@ import {
 import { CATEGORIES } from "./types";
 import type { SupplierPlan } from "./types";
 import type { CertificationKind, PastWork, SupplierService } from "./types";
-import type { BuyingRules, FundingAnswer, PacketShare, QuoteAnswer, QuoteAsk, QuoteRound, RouteSnapshot } from "./types";
+import type { BuyingRules, FundingAnswer, PacketShare, QuoteAnswer, QuoteAsk, QuoteRound, RequestDetails, RouteSnapshot } from "./types";
 import type { Buyer, Cart, CatalogLine, Category, Contract, Coop, CoopMember, Order, OrderStatus, ContractDocument, ContractHeader, Db, EdgeTier, ExtractedItem, Listing, Request, Role, Solicitation } from "./types";
 import { BUYER_PRESETS, checkEligibility, STATES } from "./vehicles";
 import { FREE_RFP_LIMIT, settingsFor } from "./agency";
@@ -126,6 +126,15 @@ export function setFunding(args: { requestId: string; answer: unknown }) {
   if (!isFunding(args.answer)) fail("Answer yes, no or not sure.");
   applyFunding(request, args.answer);
   return request;
+}
+
+/** What only the requester can say: what it is for, when, where to, and which budget line. An empty answer clears it. */
+export function setDetails(args: { requestId: string } & RequestDetails) {
+  const request = myRequest(args.requestId);
+  const said = (v: string | null | undefined, was: string | null | undefined) => (v === undefined ? (was ?? null) : clean(v, 300));
+  const d = request.details ?? {};
+  request.details = { from: said(args.from, d.from), department: said(args.department, d.department), purpose: said(args.purpose, d.purpose), needed_by: said(args.needed_by, d.needed_by), deliver_to: said(args.deliver_to, d.deliver_to), account_code: said(args.account_code, d.account_code) };
+  return request.details;
 }
 
 /** A request this visitor made, or a seeded one: what /api/state shows them. */

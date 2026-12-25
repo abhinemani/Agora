@@ -78,6 +78,7 @@ const answer = { declined: maybe(z.boolean()), unitPrice: maybe(amount), deliver
 const ACT_INPUT = {
   createRequest: { text: words, funding: z.unknown().optional() },
   setFunding: { ...request, answer: z.unknown().optional() },
+  setDetails: { ...request, from: maybe(line), department: maybe(line), purpose: maybe(line), needed_by: maybe(line), deliver_to: maybe(line), account_code: maybe(line) },
   purchasePacket: request,
   sharePacket: { ...request, drafts: maybe(z.array(z.object({ kind: line, text: long })).max(20)) },
   sharedPacket: { token: id },

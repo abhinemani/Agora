@@ -6,25 +6,25 @@ import { ANSWER, AUDIENCE_LABEL, longDay, type Brief } from "./brief";
 import { usd } from "./shopper";
 
 // Letter paper with one-inch margins: 6.5 inches of text, in twentieths of a point.
-const WIDTH = 9360;
-const NAVY = "162E51";
+export const WIDTH = 9360;
+export const NAVY = "162E51";
 const RULE = "C9C9C9";
-const PALE = "F0F4F8";
-const GREY = "565C65";
+export const PALE = "F0F4F8";
+export const GREY = "565C65";
 
 const none = { style: BorderStyle.NONE, size: 0, color: "FFFFFF" };
 const thin = { style: BorderStyle.SINGLE, size: 4, color: RULE };
 const rows = { top: none, bottom: thin, left: none, right: none };
 const pad = { top: 60, bottom: 60, left: 100, right: 100 };
 
-const run = (text: string, o: { bold?: boolean; color?: string; size?: number; italics?: boolean } = {}) => new TextRun({ text, ...o });
-const para = (text: string, o: { after?: number; bold?: boolean; color?: string; size?: number; right?: boolean } = {}) =>
+export const run = (text: string, o: { bold?: boolean; color?: string; size?: number; italics?: boolean } = {}) => new TextRun({ text, ...o });
+export const para = (text: string, o: { after?: number; bold?: boolean; color?: string; size?: number; right?: boolean } = {}) =>
   new Paragraph({ spacing: { after: o.after ?? 120 }, alignment: o.right ? AlignmentType.RIGHT : AlignmentType.LEFT, children: [run(text, o)] });
-const heading = (text: string) => new Paragraph({ heading: HeadingLevel.HEADING_2, keepNext: true, spacing: { before: 220, after: 80 }, children: [run(text)] });
-const bullet = (text: string, lead?: string) => new Paragraph({ numbering: { reference: "points", level: 0 }, spacing: { after: 60 }, children: [...(lead ? [run(`${lead} `, { bold: true })] : []), run(text)] });
+export const heading = (text: string) => new Paragraph({ heading: HeadingLevel.HEADING_2, keepNext: true, spacing: { before: 220, after: 80 }, children: [run(text)] });
+export const bullet = (text: string, lead?: string) => new Paragraph({ numbering: { reference: "points", level: 0 }, spacing: { after: 60 }, children: [...(lead ? [run(`${lead} `, { bold: true })] : []), run(text)] });
 const passages = (text: string) => text.split(/\n+/).filter((s) => s.trim()).map((s) => para(s.trim()));
 
-function table(widths: number[], body: { text: string; bold?: boolean; right?: boolean; fill?: string }[][]) {
+export function table(widths: number[], body: { text: string; bold?: boolean; right?: boolean; fill?: string }[][]) {
   return new Table({
     width: { size: WIDTH, type: WidthType.DXA },
     columnWidths: widths,
@@ -39,23 +39,30 @@ function table(widths: number[], body: { text: string; bold?: boolean; right?: b
   });
 }
 
+/** The type and bullets every document Agora writes shares. */
+export const LOOK = {
+  styles: {
+    default: {
+      document: { run: { font: "Calibri", size: 21 } },
+      heading1: { run: { font: "Calibri", size: 36, bold: true, color: NAVY }, paragraph: { spacing: { after: 60 } } },
+      heading2: { run: { font: "Calibri", size: 25, bold: true, color: NAVY } },
+    },
+  },
+  numbering: { config: [{ reference: "points", levels: [{ level: 0, format: LevelFormat.BULLET, text: "\u2022", alignment: AlignmentType.LEFT, style: { paragraph: { indent: { left: 360, hanging: 240 } } } }] }] },
+};
+
+export const PAGE = { page: { size: { width: 12240, height: 15840 }, margin: { top: 1200, bottom: 1100, left: 1440, right: 1440 } } };
+
 export function briefDocument(b: Brief): Document {
   const by = [b.agency, b.from ? `Prepared by ${b.from}` : null, `For ${AUDIENCE_LABEL[b.audience].toLowerCase()}`, longDay(b.built_at)].filter(Boolean).join("  |  ");
   const head = (...xs: string[]) => xs.map((text, i) => ({ text, bold: true, fill: PALE, right: i > 0 }));
   return new Document({
     title: b.title,
     creator: b.from ?? b.agency ?? "Agora",
-    styles: {
-      default: {
-        document: { run: { font: "Calibri", size: 21 } },
-        heading1: { run: { font: "Calibri", size: 36, bold: true, color: NAVY }, paragraph: { spacing: { after: 60 } } },
-        heading2: { run: { font: "Calibri", size: 25, bold: true, color: NAVY } },
-      },
-    },
-    numbering: { config: [{ reference: "points", levels: [{ level: 0, format: LevelFormat.BULLET, text: "\u2022", alignment: AlignmentType.LEFT, style: { paragraph: { indent: { left: 360, hanging: 240 } } } }] }] },
+    ...LOOK,
     sections: [
       {
-        properties: { page: { size: { width: 12240, height: 15840 }, margin: { top: 1200, bottom: 1100, left: 1440, right: 1440 } } },
+        properties: PAGE,
         footers: { default: new Footer({ children: [new Paragraph({ children: [run(`Prices, contracts and rules are from Agora's records as of ${longDay(b.built_at)}. State rules are research findings, not legal advice.  Page `, { size: 16, color: GREY }), new TextRun({ children: [PageNumber.CURRENT], size: 16, color: GREY })] })] }) },
         children: [
           new Paragraph({ heading: HeadingLevel.HEADING_1, children: [run(b.title)] }),

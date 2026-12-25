@@ -112,7 +112,7 @@ export function ruleMap(f: RuleFacts): RuleMap {
   if (f.route === "coop") for (const r of laws.filter((x) => x.route === "coop")) add("state", r.id, "Buying through a co-op", "met", r.text, cite(r.source, r.quote));
   if (!laws.length && f.row) {
     const src = { label: `${f.row.source}, from Agora's 50-state research`, url: "/data", quote: null };
-    add("state", "state-row", "Bids and quotes", "confirm", `${f.row.state}: quotes, ${f.row.quotes}. Formal bids, ${f.row.formal_bid}.`, src);
+    add("state", "state-row", "Bids and quotes", "confirm", `${f.row.state}. Quotes: ${f.row.quotes}. Formal bids: ${f.row.formal_bid}.`, src);
     if (f.route === "coop") add("state", "state-coop", "Buying through a co-op", "confirm", `${f.row.authority}.`, src);
   } else if (laws.length && !stateFormal) add("state", "state-local", "Competitive bids", "info", `Agora found no ${f.row?.state ?? "state"} bid figure for this kind of government, so its own rules set the amount.`);
 
@@ -136,7 +136,8 @@ export function ruleMap(f: RuleFacts): RuleMap {
   const top = reached[0] ?? null;
   const vote = Boolean(top?.elected);
   const approver = policy ? (top?.who ?? "Purchasing") : band.approver;
-  if (top) add("approval", top.id, top.who ?? "Approval", unread(top) ? "confirm" : "needed", flagged(top), cite(top.source, top.quote));
+  if (total === null && !top) add("approval", "approval-unpriced", "Approval", "confirm", "The total decides who approves.");
+  else if (top) add("approval", top.id, top.who ?? "Approval", unread(top) ? "confirm" : "needed", flagged(top), cite(top.source, top.quote));
   else if (policy) add("approval", "approval-unread", "Approval", "confirm", `Agora hasn't found who approves ${total === null ? "this" : `a ${usd(total)} purchase`} at ${who}. Purchasing can say.`);
   else add("approval", "approval-band", band.approver, rules.basis === "typical" ? "confirm" : "needed", rules.basis === "typical" ? "A typical approver, not the agency's." : `${band.approver} approves at this amount.`);
 
@@ -162,7 +163,7 @@ export function ruleMap(f: RuleFacts): RuleMap {
   const method = total === null ? "It depends on the price" : freed && need !== "contract_po" ? "The contract covers the bidding" : freed ? "Order from the contract" : need === "formal" ? "A formal bid" : need === "quotes" ? quotes : "No quotes needed";
   const why = total === null ? band.text : freed ? `${usd(total)} on a contract already bid, so ${who}'s own competition isn't repeated.` : sooner ? fed!.text : (own?.text ?? band.text);
   const missing = [...(policy?.missing ?? []), ...(policy || rules.basis !== "typical" ? [] : ["The agency's own purchasing policy. The amounts here are typical ones."])];
-  return { method, why, approver, approver_known: policy ? Boolean(top) : rules.basis !== "typical", vote, lines, overlaps, missing };
+  return { method, why, approver, approver_known: total === null ? false : policy ? Boolean(top) : rules.basis !== "typical", vote, lines, overlaps, missing };
 }
 
 /** "City council" as "the city council"; "Board of Supervisors" as "the Board of Supervisors". */

@@ -262,7 +262,16 @@ require('fs').mkdirSync(OUT, { recursive: true });
     if (pages) { const n = ((await p.pdf({ preferCSSPageSize: true })).toString('latin1').match(/\/Type\s*\/Page\b(?!s)/g) || []).length; if (n > pages) throw new Error(`the packet prints on ${n} pages`); }
     return `${said.split('\n').filter(Boolean)[1]} in ${secs}s`;
   };
-  await step(18, 'EB-1: 40 folding tables, staff can buy', () => easy('40 folding tables for the rec center', /Staff can buy this[\s\S]*\$10,560 from Riverside Office Supply under Riverbend RB-2024-117/, { packet: [/REQUISITION/, /\[Account code\]/, /Fee on this contract/, /demo/i], pages: 2, step: 'cart' }));
+  await step(18, 'EB-1: 40 folding tables, staff can buy', () => easy('40 folding tables for the rec center', /Staff can buy this[\s\S]*\$10,560 from Riverside Office Supply under Riverbend RB-2024-117/, { packet: [/Order 40 folding tables from Riverside Office Supply/, /Every rule on this purchase/, /REQUISITION/, /\[Account code\]/, /Fee on this contract/, /demo/i], pages: 3, step: 'cart' }).then(async (note) => {
+    // Page one the decision, page two the proof, page three the requisition. What the requester adds goes onto all of them.
+    for (const [k, v] of [['purpose', 'Replaces broken tables'], ['needed_by', 'March 1'], ['deliver_to', '12 Elm Street'], ['account_code', '101-4200']]) await p.locator(`[data-details] input[name=${k}]`).fill(v);
+    await p.locator('[data-details] button:text-is("No")').click(); await p.locator('button:has-text("Put them on the memo")').click(); await p.locator('[data-details]').waitFor({ state: 'detached', timeout: 30000 });
+    const text = await p.locator('.packet').innerText();
+    if (/\[Account code\]|\[Address\]/.test(text) || !/Account code: 101-4200/.test(text) || /Nobody has said/.test(text)) throw new Error('the details did not reach the memo and the requisition');
+    const [file] = await Promise.all([p.waitForEvent('download', { timeout: 30000 }), p.locator('button:has-text("Download for Word")').click()]);
+    if (!/^memo-.*\.docx$/.test(file.suggestedFilename())) throw new Error('no Word file');
+    return note + '; details filled in, and a Word copy';
+  }));
   await step(19, 'EB-2: a box of pencils, a quick buy', () => easy('a box of pencils for the front desk', /Staff can buy this[\s\S]*Riverbend lets staff buy under \$10,000[\s\S]*P-card/));
   await step(20, 'EB-3: between the thresholds, three quotes, and a changed threshold changes the verdict', async () => {
     const note = await easy('400 desk fans for the cooling centers', /Needs quotes[\s\S]*Riverbend requires three quotes from \$10,000 to \$50,000[\s\S]*asked and compared/, { packet: [/QUOTE/i, /hasn't used before/i], step: 'quotes' });

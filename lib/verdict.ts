@@ -90,7 +90,9 @@ export function decide(f: VerdictFacts): Verdict {
   const who = f.buyer?.name ?? "the agency";
   const onContract = f.cover === "open";
   const band = bandFor(total, rules, onContract);
-  const nQuotes = `${countWord(rules.quotes_required)} quote${rules.quotes_required === 1 ? "" : "s"}`;
+  // How many quotes, when nobody has read a number: a typical count is planned on, and called that.
+  const uncounted = Boolean(rules.policy && rules.assumed?.includes("count"));
+  const nQuotes = uncounted ? "quotes" : `${countWord(rules.quotes_required)} quote${rules.quotes_required === 1 ? "" : "s"}`;
   const cost = total == null ? null : usd(total);
   const under = f.contract ? ` under ${f.contract_name ?? f.contract}` : "";
   const notes: string[] = [];
@@ -136,7 +138,7 @@ export function decide(f: VerdictFacts): Verdict {
     next.push(onContract ? `Send the quote request to ${f.supplier ?? "the supplier"}. It is drafted in the packet.` : "Send the drafted quote request to suppliers that sell it.", `With the price in hand: a P-card under ${usd(rules.quick_buy_limit)}, a purchase order above.`);
   } else if (band.band === "quotes") {
     kind = "quotes";
-    reason = `No contract covers this, and ${cost} is in the range that needs ${nQuotes}.`;
+    reason = `No contract covers this, and ${cost} is in the range that needs ${nQuotes}.${uncounted ? ` Agora hasn't read how many, so plan on ${countWord(rules.quotes_required)}, a typical number.` : ""}`;
     next.push(`Collect ${nQuotes}, with at least one supplier ${rules.basis === "typical" ? "the agency" : rulesOwner(rules)} hasn't used before. They can be asked and compared from here.`, `${approver} approves the one chosen.`);
   } else {
     kind = "staff";

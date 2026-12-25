@@ -5,6 +5,8 @@ import { useParams } from "next/navigation";
 import { useCallback, useEffect, useState } from "react";
 import { Feedback } from "@/components/Feedback";
 import { DraftText, longDate, PacketView } from "@/components/PacketView";
+import { DetailsForm } from "@/components/Memo";
+import { MemoFile } from "@/components/MemoFile";
 import { PurchasingForm } from "@/components/PurchasingReview";
 import { useStore } from "@/components/store";
 import { AgreementForm } from "@/components/Agreement";
@@ -78,6 +80,7 @@ export default function PacketPage() {
       </Link>
       <PacketView
         packet={packet}
+        details={mine && !packet.purchasing?.decision ? <DetailsForm key={packet.request.id} packet={packet} onDone={load} /> : undefined}
         review={
           <>
             {packet.agreement && !packet.agreement.on_file && role === "procurement" && <AgreementForm requestId={id} coop={packet.agreement.coop} onDone={() => void load()} />}
@@ -87,7 +90,8 @@ export default function PacketPage() {
         byline={`Requested ${longDate(packet.request.made_at)}${packet.made_by ? ` by ${packet.made_by}` : ""}.`}
         tools={
           <>
-            <Button onClick={() => window.print()}>Print or save as PDF</Button>
+            <MemoFile packet={packet} drafts={text} />
+            <Button variant="secondary" onClick={() => window.print()}>Print or save as PDF</Button>
             {mine && (packet.verdict.kind === "quotes" || packet.quotes) && (
               <LinkButton variant="secondary" href={`/request/${id}/quotes`}>
                 {packet.quotes ? "See the quotes" : "Ask for quotes"}
@@ -119,17 +123,17 @@ export default function PacketPage() {
         }
         drafts={
           <>
-            {packet.drafts.map((d) => (
+            {packet.drafts.filter((d) => d.kind !== "memo").map((d) => (
               <div key={d.kind} id={`draft-${d.kind}`} className="scroll-mt-24">
                 {editing === d.kind ? (
                   <div className="mb-2 border border-primary-darker bg-white px-4 py-3">
                     <label htmlFor={`edit-${d.kind}`} className="mb-2 block text-sm font-bold text-ink">
                       Draft: {d.label}
                     </label>
-                    <textarea id={`edit-${d.kind}`} rows={18} value={text[d.kind]} onChange={(e) => setText((t) => ({ ...t, [d.kind]: e.target.value }))} className="w-full font-mono text-ui-4xs leading-relaxed" />
+                    <textarea id={`edit-${d.kind}`} rows={18} value={text[d.kind]} onChange={(e) => setText((t) => ({ ...t, [d.kind]: e.target.value }))} className="w-full text-ui-xs leading-relaxed" />
                   </div>
                 ) : (
-                  <DraftText title={`Draft: ${d.label}`} text={text[d.kind] ?? d.text} />
+                  <DraftText title={d.label} text={text[d.kind] ?? d.text} />
                 )}
                 <div className="-mt-3 mb-5 flex flex-wrap items-center gap-x-5 text-ui-2xs print:hidden">
                   <button type="button" onClick={() => setEditing(editing === d.kind ? null : d.kind)} className="min-h-[40px] font-bold text-primary">

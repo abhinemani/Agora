@@ -4,6 +4,8 @@ Where Agora stands as of November 14, 2026, what's waiting, and what was decided
 
 ## What's live
 
+**The memo to purchasing** (December 25, 2026). The packet now opens with a memo a purchasing director can sign: the decision on page one, every rule with its source on page two, then the requisition or other papers. A short form collects what only the requester knows. It prints, downloads for Word and goes out by email. Next: worked examples for the Dallas, Denver and Phoenix areas, on real contracts, labelled as examples.
+
 Everything below is merged to `main` and deployed on Railway. Each batch passed typecheck, build and the rehearsal (17 steps since the front door, 23 since the easy button, 24 since purchasing's inbox, 25 since quotes, 26 since the spend check, 27 since computed prices, 28 since the brief, 29 since the rules page).
 
 **The easy button, batch 1** (December 23, 2026). From the interviews: an agency's buying rules, the grant-money question, one verdict on every request, a packet to print or share, the five-line contract check with its fee, and off-target matches fixed in ranking (README, **Buying rules, the verdict and the purchase packet**). The verdict made loose matches matter: "desk lamps" had matched a desk, and "fire extinguishers" dispatch software. A listing now has to carry the word for the thing itself, and a contract found only through its documents has to be about the same kind of purchase. Batch 2 is under way (above).

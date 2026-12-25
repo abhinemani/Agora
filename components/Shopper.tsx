@@ -766,10 +766,10 @@ function PaperworkCard({ plan, results, requestId }: { plan: Plan; results: Resu
       </div>
       <div className="px-5 pt-1">
         <Link href={`/request/${requestId}/packet`} className="flex min-h-[44px] w-full items-center justify-between gap-3 border-b border-base-lighter text-sm font-bold text-primary no-underline hover:text-primary-dark">
-          <span>Open the purchase packet</span>
+          <span>Open the memo and its attachments</span>
           <span aria-hidden>→</span>
         </Link>
-        {paperworkKinds(plan, verdict).map((k) => (
+        {paperworkKinds(plan, verdict).filter((k) => k !== "memo").map((k) => (
           <button key={k} type="button" disabled={busy !== null} onClick={() => draft(k)} className="flex min-h-[44px] w-full items-center justify-between gap-3 border-b border-base-lighter text-left text-sm font-semibold text-primary last:border-b-0 hover:text-primary-dark disabled:opacity-60">
             <span>{busy === k ? "Drafting" : `Draft the ${PAPERWORK_LABEL[k].charAt(0).toLowerCase()}${PAPERWORK_LABEL[k].slice(1)}`}</span>
             <span aria-hidden>→</span>

@@ -3,6 +3,7 @@
 import { useParams } from "next/navigation";
 import { useEffect, useState } from "react";
 import { longDate, PacketView } from "@/components/PacketView";
+import { MemoFile } from "@/components/MemoFile";
 import { post } from "@/components/store";
 import { Button, ErrorNote, Loading } from "@/components/ui";
 import type { Packet } from "@/lib/packet";
@@ -24,7 +25,12 @@ export default function SharedPacket() {
       <PacketView
         packet={p}
         byline={`Requested ${longDate(p.request.made_at)}${p.made_by ? ` by ${p.made_by}` : ""}. Shared by ${shared.shared_by} on ${longDate(shared.shared_at)}. This read-only copy can be opened until ${longDate(shared.expires_at)}.`}
-        tools={<Button onClick={() => window.print()}>Print or save as PDF</Button>}
+        tools={
+          <>
+            {p.map && <MemoFile packet={p} />}
+            <Button variant="secondary" onClick={() => window.print()}>Print or save as PDF</Button>
+          </>
+        }
       />
     </div>
   );

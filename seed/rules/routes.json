@@ -1397,6 +1397,1056 @@
    "asks": "The text gives no list of what counts as exceptional. Construction has its own law, section 22-9-203, which Agora has not read."
   },
   {
+   "id": "ark-small",
+   "state": "AR",
+   "gov": null,
+   "entity": "county",
+   "use": "rule",
+   "path": "small",
+   "name": "Open market purchase, under $42,921",
+   "covers": "Goods and most services a county buys for less than the bid limit, with no bids. Personal services and building work follow other laws.",
+   "things": [],
+   "min": null,
+   "max": 42920.99,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "The code says $35,000. The state raised it to $42,921 on January 1, 2025, and adjusts it every five years.",
+     "quote": "The level of $35,000 in the following code sections shall be adjusted to $42,921.",
+     "cite": "State notice of December 31, 2024, on Ark. Code 14-22-104(a)"
+    },
+    {
+     "text": "A purchase can't be split to get under the limit.",
+     "quote": "shall not parcel or split any items of commodities or estimates with the intent to change the classification",
+     "cite": "Ark. Code § 14-22-104(a)(3)"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "An open market purchase may be made of a commodity if the purchase price is less than thirty-five thousand dollars ($35,000)",
+   "cite": "Ark. Code § 14-22-104(a)(2)",
+   "source": {
+    "label": "Arkansas Code, printed in the State Library's library laws",
+    "url": "https://media.ark.org/statelibrary/AR-Public-Library-Laws-Annotated-2025-2026.pdf",
+    "dated": "2025 edition"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "ark-food",
+   "state": "AR",
+   "gov": null,
+   "entity": "county",
+   "use": "rule",
+   "path": "exempt",
+   "name": "Perishable food",
+   "covers": "Perishable food for use right away.",
+   "things": [
+    "perishable food",
+    "fresh food",
+    "produce"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Perishable foodstuffs for immediate use;",
+   "cite": "Ark. Code § 14-22-106(1)",
+   "source": {
+    "label": "Arkansas Code, printed in the State Library's library laws",
+    "url": "https://media.ark.org/statelibrary/AR-Public-Library-Laws-Annotated-2025-2026.pdf",
+    "dated": "2025 edition"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "ark-feed",
+   "state": "AR",
+   "gov": null,
+   "entity": "county",
+   "use": "rule",
+   "path": "exempt",
+   "name": "Animal feed",
+   "covers": "Unprocessed feed for livestock and poultry.",
+   "things": [
+    "animal feed",
+    "livestock feed",
+    "poultry feed"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Unprocessed feed for livestock and poultry;",
+   "cite": "Ark. Code § 14-22-106(2)",
+   "source": {
+    "label": "Arkansas Code, printed in the State Library's library laws",
+    "url": "https://media.ark.org/statelibrary/AR-Public-Library-Laws-Annotated-2025-2026.pdf",
+    "dated": "2025 edition"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "ark-ems",
+   "state": "AR",
+   "gov": null,
+   "entity": "county",
+   "use": "rule",
+   "path": "exempt",
+   "name": "Nonprofit ambulance care and requested medicines",
+   "covers": "Advanced emergency medical services from a nonprofit, and proprietary medicines a professional employee asks for.",
+   "things": [
+    "advanced emergency medical services",
+    "proprietary medicines"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Advanced emergency medical services provided by a nonprofit corporation and proprietary medicines when specifically requested by a professional employee;",
+   "cite": "Ark. Code § 14-22-106(3)",
+   "source": {
+    "label": "Arkansas Code, printed in the State Library's library laws",
+    "url": "https://media.ark.org/statelibrary/AR-Public-Library-Laws-Annotated-2025-2026.pdf",
+    "dated": "2025 edition"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "ark-books",
+   "state": "AR",
+   "gov": null,
+   "entity": "county",
+   "use": "rule",
+   "path": "exempt",
+   "name": "Library books and educational material",
+   "covers": "Books, manuals, periodicals, films and copyrighted educational aids for libraries, and other information for institutions.",
+   "things": [
+    "books",
+    "periodicals",
+    "magazines",
+    "films",
+    "manuals"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Books, manuals, periodicals, films, and copyrighted educational aids for use in libraries and other informational material for institutional purposes;",
+   "cite": "Ark. Code § 14-22-106(4)",
+   "source": {
+    "label": "Arkansas Code, printed in the State Library's library laws",
+    "url": "https://media.ark.org/statelibrary/AR-Public-Library-Laws-Annotated-2025-2026.pdf",
+    "dated": "2025 edition"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "ark-science",
+   "state": "AR",
+   "gov": null,
+   "entity": "county",
+   "use": "rule",
+   "path": "exempt",
+   "name": "Scientific equipment",
+   "covers": "Scientific equipment and its parts.",
+   "things": [
+    "scientific equipment",
+    "laboratory equipment"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Scientific equipment and parts therefor;",
+   "cite": "Ark. Code § 14-22-106(5)",
+   "source": {
+    "label": "Arkansas Code, printed in the State Library's library laws",
+    "url": "https://media.ark.org/statelibrary/AR-Public-Library-Laws-Annotated-2025-2026.pdf",
+    "dated": "2025 edition"
+   },
+   "how": "official",
+   "asks": "The law doesn't say what counts as scientific equipment."
+  },
+  {
+   "id": "ark-repair",
+   "state": "AR",
+   "gov": null,
+   "entity": "county",
+   "use": "rule",
+   "path": "exempt",
+   "name": "Repairs to machinery and equipment",
+   "covers": "Replacement parts and labor to repair machinery and equipment.",
+   "things": [
+    "replacement parts",
+    "equipment repair",
+    "machinery repair",
+    "vehicle repair",
+    "truck repair"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Replacement parts and labor for repairs of machinery and equipment;",
+   "cite": "Ark. Code § 14-22-106(6)",
+   "source": {
+    "label": "Arkansas Code, printed in the State Library's library laws",
+    "url": "https://media.ark.org/statelibrary/AR-Public-Library-Laws-Annotated-2025-2026.pdf",
+    "dated": "2025 edition"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "ark-fedonly",
+   "state": "AR",
+   "gov": null,
+   "entity": "county",
+   "use": "rule",
+   "path": "federal",
+   "name": "Goods only the federal government has",
+   "covers": "Goods a county can get only from the United States government.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": "Only goods no one else sells",
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Commodities available only from the United States Government;",
+   "cite": "Ark. Code § 14-22-106(7)",
+   "source": {
+    "label": "Arkansas Code, printed in the State Library's library laws",
+    "url": "https://media.ark.org/statelibrary/AR-Public-Library-Laws-Annotated-2025-2026.pdf",
+    "dated": "2025 edition"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "ark-emergency",
+   "state": "AR",
+   "gov": null,
+   "entity": "county",
+   "use": "rule",
+   "path": "emergency",
+   "name": "Emergency",
+   "covers": "Goods needed in an unforeseen, unavoidable emergency that puts life, health or public property at risk.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [
+    {
+     "text": "A written statement on the purchase order describing the emergency.",
+     "quote": "unless a statement in writing is attached to the purchase order describing the emergency necessitating the purchase",
+     "cite": "Ark. Code § 14-22-106(8)(B)"
+    }
+   ],
+   "quote": "Any commodities needed in instances in which an unforeseen and unavoidable emergency has arisen in which human life, health, or public property is in jeopardy.",
+   "cite": "Ark. Code § 14-22-106(8)",
+   "source": {
+    "label": "Arkansas Code, printed in the State Library's library laws",
+    "url": "https://media.ark.org/statelibrary/AR-Public-Library-Laws-Annotated-2025-2026.pdf",
+    "dated": "2025 edition"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "ark-utility",
+   "state": "AR",
+   "gov": null,
+   "entity": "county",
+   "use": "rule",
+   "path": "exempt",
+   "name": "Regulated utility services",
+   "covers": "Utility services whose rates a state or federal agency regulates.",
+   "things": [
+    "utility services",
+    "electricity service",
+    "water service",
+    "natural gas service"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Utility services, the rates for which are subject to regulation by a state agency or a federal regulatory agency;",
+   "cite": "Ark. Code § 14-22-106(9)",
+   "source": {
+    "label": "Arkansas Code, printed in the State Library's library laws",
+    "url": "https://media.ark.org/statelibrary/AR-Public-Library-Laws-Annotated-2025-2026.pdf",
+    "dated": "2025 edition"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "ark-sand",
+   "state": "AR",
+   "gov": null,
+   "entity": "county",
+   "use": "rule",
+   "path": "exempt",
+   "name": "Sand, gravel, soil and lumber",
+   "covers": "Sand, gravel, soil, lumber, used pipe and used steel.",
+   "things": [
+    "sand",
+    "gravel",
+    "soil",
+    "lumber",
+    "used pipe",
+    "used steel"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Sand, gravel, soil, lumber, used pipe, or used steel;",
+   "cite": "Ark. Code § 14-22-106(10)",
+   "source": {
+    "label": "Arkansas Code, printed in the State Library's library laws",
+    "url": "https://media.ark.org/statelibrary/AR-Public-Library-Laws-Annotated-2025-2026.pdf",
+    "dated": "2025 edition"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "ark-used",
+   "state": "AR",
+   "gov": null,
+   "entity": "county",
+   "use": "rule",
+   "path": "exempt",
+   "name": "Used vehicles and equipment",
+   "covers": "Used motor vehicles, machinery or equipment, at least a year old or with 250 hours or 5,000 miles of use.",
+   "things": [
+    "used vehicles",
+    "used equipment",
+    "used machinery",
+    "used trucks",
+    "used cars"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "The seller states the age or use in writing, on the bill of sale or another document.",
+     "quote": "shall be accompanied by a statement in writing from the vendor on the bill of sale or other document that the motor vehicle, equipment,",
+     "cite": "Ark. Code § 14-22-101(8)(B)(i)"
+    }
+   ],
+   "limits": [
+    {
+     "text": "Not a vehicle the county had leased with under 5,000 miles on it and then drove past that.",
+     "quote": "shall not be purchased by the county when it has been used five thousand (5,000) miles or more except upon competitive bids",
+     "cite": "Ark. Code § 14-22-106(11)"
+    }
+   ],
+   "approver": null,
+   "papers": [
+    {
+     "text": "The seller's statement goes to the county clerk at the time of purchase.",
+     "quote": "This statement shall be filed with the county clerk at the time of purchase.",
+     "cite": "Ark. Code § 14-22-101(8)(B)(ii)"
+    }
+   ],
+   "quote": "Used or secondhand motor vehicles, machinery, or equipment,",
+   "cite": "Ark. Code § 14-22-106(11)",
+   "source": {
+    "label": "Arkansas Code, printed in the State Library's library laws",
+    "url": "https://media.ark.org/statelibrary/AR-Public-Library-Laws-Annotated-2025-2026.pdf",
+    "dated": "2025 edition"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "ark-fuel",
+   "state": "AR",
+   "gov": null,
+   "entity": "county",
+   "use": "rule",
+   "path": "exempt",
+   "name": "Fuel, oil, asphalt and natural gas",
+   "covers": "Motor fuel, oil, asphalt, asphalt oil and natural gas.",
+   "things": [
+    "motor fuel",
+    "gasoline",
+    "diesel",
+    "diesel fuel",
+    "fuel",
+    "motor oil",
+    "asphalt",
+    "natural gas"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Motor fuels, oil, asphalt, asphalt oil, and natural gas;",
+   "cite": "Ark. Code § 14-22-106(14)",
+   "source": {
+    "label": "Arkansas Code, printed in the State Library's library laws",
+    "url": "https://media.ark.org/statelibrary/AR-Public-Library-Laws-Annotated-2025-2026.pdf",
+    "dated": "2025 edition"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "ark-auction",
+   "state": "AR",
+   "gov": null,
+   "entity": "county",
+   "use": "rule",
+   "path": "exempt",
+   "name": "Public auctions",
+   "covers": "Vehicles, equipment, materials or supplies sold at public auction or by sealed bid.",
+   "things": [
+    "auction"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Motor vehicles, equipment, machinery, material, or supplies offered for sale at public auction or through a process requiring sealed bids;",
+   "cite": "Ark. Code § 14-22-106(15)",
+   "source": {
+    "label": "Arkansas Code, printed in the State Library's library laws",
+    "url": "https://media.ark.org/statelibrary/AR-Public-Library-Laws-Annotated-2025-2026.pdf",
+    "dated": "2025 edition"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "ark-prison",
+   "state": "AR",
+   "gov": null,
+   "entity": "county",
+   "use": "rule",
+   "path": "preference",
+   "name": "Goods from the state's prison industries",
+   "covers": "Goods and services the prison industries regularly supply to state agencies and counties.",
+   "things": [
+    "prison industry goods"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "All goods and services that are regularly provided to state agencies and county government by the Division of Correction’s various penal industries;",
+   "cite": "Ark. Code § 14-22-106(16)",
+   "source": {
+    "label": "Arkansas Code, printed in the State Library's library laws",
+    "url": "https://media.ark.org/statelibrary/AR-Public-Library-Laws-Annotated-2025-2026.pdf",
+    "dated": "2025 edition"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "ark-newcar",
+   "state": "AR",
+   "gov": null,
+   "entity": "county",
+   "use": "rule",
+   "path": "state",
+   "name": "New vehicles at the state's fleet price",
+   "covers": "A new vehicle from an Arkansas dealer, at or under the price the state was awarded for the same make and model.",
+   "things": [
+    "vehicles",
+    "trucks",
+    "cars",
+    "new vehicles",
+    "pickup trucks",
+    "police vehicles"
+   ],
+   "min": null,
+   "max": null,
+   "only": "Only a new vehicle of the make and model the state awarded",
+   "conditions": [
+    {
+     "text": "The state's price must be in effect when the county orders the same make and model.",
+     "quote": "in effect at the time the county submits the purchase order for the same make and model motor vehicle",
+     "cite": "Ark. Code § 14-22-106(17)(A)"
+    }
+   ],
+   "limits": [
+    {
+     "text": "After-market equipment can add up to $2,000.",
+     "quote": "up to two thousand dollars ($2,000) over the fleet price awarded;",
+     "cite": "Ark. Code § 14-22-106(17)(B)"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "New motor vehicles purchased from a licensed automobile dealership located in Arkansas for an amount not to exceed the fleet price awarded by the Office of State Procurement",
+   "cite": "Ark. Code § 14-22-106(17)",
+   "source": {
+    "label": "Arkansas Code, printed in the State Library's library laws",
+    "url": "https://media.ark.org/statelibrary/AR-Public-Library-Laws-Annotated-2025-2026.pdf",
+    "dated": "2025 edition"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "ark-renew",
+   "state": "AR",
+   "gov": null,
+   "entity": "county",
+   "use": "rule",
+   "path": "change",
+   "name": "Renewing or extending a contract",
+   "covers": "A longer term on a contract the county already has.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Renewal or an extension of the term of an existing contract;",
+   "cite": "Ark. Code § 14-22-106(18)",
+   "source": {
+    "label": "Arkansas Code, printed in the State Library's library laws",
+    "url": "https://media.ark.org/statelibrary/AR-Public-Library-Laws-Annotated-2025-2026.pdf",
+    "dated": "2025 edition"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "ark-insurance",
+   "state": "AR",
+   "gov": null,
+   "entity": "county",
+   "use": "rule",
+   "path": "exempt",
+   "name": "Insurance for county employees",
+   "covers": "Health, workers' compensation, life and dental insurance and risk management for employees.",
+   "things": [
+    "employee health insurance",
+    "health insurance",
+    "workers compensation insurance",
+    "life insurance",
+    "dental insurance"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Purchase of insurance for county employees, including without limitation health insurance,",
+   "cite": "Ark. Code § 14-22-106(19)",
+   "source": {
+    "label": "Arkansas Code, printed in the State Library's library laws",
+    "url": "https://media.ark.org/statelibrary/AR-Public-Library-Laws-Annotated-2025-2026.pdf",
+    "dated": "2025 edition"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "ark-naco",
+   "state": "AR",
+   "gov": null,
+   "entity": "county",
+   "use": "rule",
+   "path": "coop",
+   "name": "National and state county association programs",
+   "covers": "Anything bought through a program of the National Association of Counties or the Association of Arkansas Counties.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": "Only programs of the two county associations",
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Purchases made through programs of the National Association of Counties or the Association of Arkansas Counties;",
+   "cite": "Ark. Code § 14-22-106(20)",
+   "source": {
+    "label": "Arkansas Code, printed in the State Library's library laws",
+    "url": "https://media.ark.org/statelibrary/AR-Public-Library-Laws-Annotated-2025-2026.pdf",
+    "dated": "2025 edition"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "ark-others",
+   "state": "AR",
+   "gov": null,
+   "entity": "county",
+   "use": "rule",
+   "path": "piggyback",
+   "name": "A contract another government or association bid",
+   "covers": "Goods or services bought through the competitive process of the federal government, another state or an association of governments.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "An association counts at any level of government.",
+     "quote": "An association of governments or governmental agencies including associations of governments or governmental agencies below the state level;",
+     "cite": "Ark. Code § 14-22-106(21)(C)"
+    }
+   ],
+   "approver": {
+    "text": "The quorum court approves by resolution.",
+    "quote": "if the quorum court has approved by resolution",
+    "cite": "Ark. Code § 14-22-106(21)"
+   },
+   "papers": [],
+   "quote": "Goods or services if the quorum court has approved by resolution the purchase of goods or services through competitive bidding or procurement procedures used by:",
+   "cite": "Ark. Code § 14-22-106(21)",
+   "source": {
+    "label": "Arkansas Code, printed in the State Library's library laws",
+    "url": "https://media.ark.org/statelibrary/AR-Public-Library-Laws-Annotated-2025-2026.pdf",
+    "dated": "2025 edition"
+   },
+   "how": "official",
+   "asks": "The list names the federal government, another state and associations of governments. It doesn't name another state's city or county buying on its own."
+  },
+  {
+   "id": "ark-sole",
+   "state": "AR",
+   "gov": null,
+   "entity": "county",
+   "use": "rule",
+   "path": "sole_source",
+   "name": "Only one source",
+   "covers": "Goods or services only one supplier sells.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [
+    {
+     "text": "Documents showing no one else sells it.",
+     "quote": "Documentation concerning the exclusivity of the single source;",
+     "cite": "Ark. Code § 14-22-106(22)(B)(i)"
+    },
+    {
+     "text": "A county court order giving the reason, filed with the county clerk.",
+     "quote": "A county court order filed with the county clerk that sets forth the basis for the single source procurement.",
+     "cite": "Ark. Code § 14-22-106(22)(B)(ii)"
+    }
+   ],
+   "quote": "Goods or services available only from a single source.",
+   "cite": "Ark. Code § 14-22-106(22)",
+   "source": {
+    "label": "Arkansas Code, printed in the State Library's library laws",
+    "url": "https://media.ark.org/statelibrary/AR-Public-Library-Laws-Annotated-2025-2026.pdf",
+    "dated": "2025 edition"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "ara-works",
+   "state": "AR",
+   "gov": null,
+   "entity": null,
+   "use": "rule",
+   "path": "small",
+   "name": "Building work, $50,000 or less",
+   "covers": "Major repairs, building and other permanent improvements estimated at $50,000 or less, without published bids.",
+   "things": [
+    "construction",
+    "building repairs",
+    "renovation",
+    "roof replacement",
+    "remodeling"
+   ],
+   "min": null,
+   "max": 50000,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "in instances in which all estimated costs of the work exceed the sum of fifty thousand dollars ($50,000) unless:",
+   "cite": "Ark. Code § 22-9-203(a)",
+   "source": {
+    "label": "Arkansas Code, printed by Arkansas Legislative Audit",
+    "url": "https://arklegaudit.gov/docs/Compliance_Report_Ark_Code_Ann_014-58-101.pdf",
+    "dated": "December 7, 2026"
+   },
+   "how": "official",
+   "asks": "The law sets when bids are needed, so work at or under $50,000 is left out of it. A first-class city's own bid rule, for any purpose or contract over $42,921, may still reach work between the two amounts. Ask the city attorney which governs."
+  },
+  {
+   "id": "ara-works-emergency",
+   "state": "AR",
+   "gov": null,
+   "entity": null,
+   "use": "rule",
+   "path": "emergency",
+   "name": "Emergency building work",
+   "covers": "Repairs and improvements after an unforeseen emergency, by sole source or competitive quotes.",
+   "things": [
+    "construction",
+    "building repairs"
+   ],
+   "min": null,
+   "max": null,
+   "only": "Only for building work",
+   "conditions": [
+    {
+     "text": "Life, health or public property must be at risk.",
+     "quote": "The emergency contract is to address an unforeseen and unavoidable emergency in which human life, health, or public property is in jeopardy; and",
+     "cite": "Ark. Code § 22-9-201(c)(6)(A)"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [
+    {
+     "text": "A written statement of the emergency, attached to the contract.",
+     "quote": "A written statement is attached to the emergency contract that describes the emergency",
+     "cite": "Ark. Code § 22-9-201(c)(6)(B)"
+    }
+   ],
+   "quote": "Emergency contracting procedures may include sole sourcing or competitive quote bids.",
+   "cite": "Ark. Code § 22-9-201(c)(4)",
+   "source": {
+    "label": "Arkansas Code, printed by Arkansas Legislative Audit",
+    "url": "https://arklegaudit.gov/docs/Compliance_Report_Ark_Code_Ann_014-58-101.pdf",
+    "dated": "December 7, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "ara-coop",
+   "state": "AR",
+   "gov": null,
+   "entity": null,
+   "use": "rule",
+   "path": "coop",
+   "name": "Co-op contracts",
+   "covers": "A cooperative purchasing agreement for goods, services or limited construction.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "It has to save money or be worth it in some other way.",
+     "quote": "other services for which the public procurement unit may realize savings or material economic value, or both.",
+     "cite": "Ark. Code § 19-61-802(a)(2)(A)"
+    }
+   ],
+   "limits": [
+    {
+     "text": "Construction is capped at $1,000,000 a year in the code, adjusted each July.",
+     "quote": "structure that do not exceed a total aggregate amount of one million dollars ($1,000,000) for a public procurement unit in a fiscal year.",
+     "cite": "Ark. Code § 19-61-801(6)(A)"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "A public procurement unit may participate in, sponsor, conduct, or administer a cooperative purchasing agreement for the acquisition of local government construction services, commodities, or other services in accordance with an agreement entered into between the participants.",
+   "cite": "Ark. Code § 19-61-802(a)(1)",
+   "source": {
+    "label": "Arkansas procurement laws and rules, Office of State Procurement",
+    "url": "https://sas.arkansas.gov/wp-content/uploads/Procurement-Laws-and-Rules-Compilation-2026v.pdf",
+    "dated": "2026"
+   },
+   "how": "official",
+   "asks": "This is the state procurement law, which counts counties, cities and towns as public procurement units. The city and county bid laws have their own co-op wording, with a council or quorum court resolution. A resolution meets both."
+  },
+  {
+   "id": "ara-interlocal",
+   "state": "AR",
+   "gov": null,
+   "entity": null,
+   "use": "rule",
+   "path": "interlocal",
+   "name": "Goods from another government",
+   "covers": "Goods belonging to or made by another government, bought or used by agreement.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "A public procurement unit by agreement with another public procurement unit may sell to, acquire from, or use any commodities belonging to or produced by another public procurement unit or external procurement activity independent of the requirements of:",
+   "cite": "Ark. Code § 19-61-803",
+   "source": {
+    "label": "Arkansas procurement laws and rules, Office of State Procurement",
+    "url": "https://sas.arkansas.gov/wp-content/uploads/Procurement-Laws-and-Rules-Compilation-2026v.pdf",
+    "dated": "2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "ara-prof",
+   "state": "AR",
+   "gov": null,
+   "entity": null,
+   "use": "rule",
+   "path": "professional",
+   "name": "Legal, design and financial professionals",
+   "covers": "Legal, financial advisory, architectural, engineering, construction management and land surveying services. The law forbids bidding them out.",
+   "things": [
+    "legal services",
+    "attorneys",
+    "financial advisor",
+    "architects",
+    "engineers",
+    "construction management",
+    "surveyors"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Pick from firms' statements of qualifications, then negotiate the price.",
+     "quote": "The state agency or political subdivision shall evaluate current statements of qualifications of firms on file",
+     "cite": "Ark. Code § 19-65-201(b)"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "A political subdivision shall not use competitive bidding for the procurement of legal, financial advisory, architectural, engineering, construction management, and land surveying professional consulting services.",
+   "cite": "Ark. Code § 19-65-201(c)(1)",
+   "source": {
+    "label": "Arkansas procurement laws and rules, Office of State Procurement",
+    "url": "https://sas.arkansas.gov/wp-content/uploads/Procurement-Laws-and-Rules-Compilation-2026v.pdf",
+    "dated": "2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "ara-prof-other",
+   "state": "AR",
+   "gov": null,
+   "entity": null,
+   "use": "rule",
+   "path": "professional",
+   "name": "Other professional services",
+   "covers": "A profession the law doesn't list, if the governing body votes to skip bidding.",
+   "things": [
+    "auditors",
+    "accountants",
+    "consultants"
+   ],
+   "min": null,
+   "max": null,
+   "only": "Only after a two-thirds vote",
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "Two-thirds of the governing body votes for it.",
+    "quote": "with a two-thirds (⅔) vote of the political subdivision's governing body.",
+    "cite": "Ark. Code § 19-65-101(c)"
+   },
+   "papers": [],
+   "quote": "a political subdivision of the state may elect not to use competitive bidding for other professional services not listed in subsection (b) of this section with a two-thirds (⅔) vote of the political subdivision's governing body.",
+   "cite": "Ark. Code § 19-65-101(c)",
+   "source": {
+    "label": "Arkansas procurement laws and rules, Office of State Procurement",
+    "url": "https://sas.arkansas.gov/wp-content/uploads/Procurement-Laws-and-Rules-Compilation-2026v.pdf",
+    "dated": "2026"
+   },
+   "how": "official",
+   "asks": "The two sections differ. § 19-65-101(c) asks for a two-thirds vote. § 19-65-201(c)(2) says a government may skip bidding these without one. Taking the vote meets both."
+  },
+  {
+   "id": "ara-paper",
+   "state": "AR",
+   "gov": null,
+   "entity": null,
+   "use": "rule",
+   "path": "state",
+   "name": "The state's paper program",
+   "covers": "Paper products bought through the program the state runs for cities, counties and schools. The law says they shall take part.",
+   "things": [
+    "paper products",
+    "copy paper",
+    "paper towels"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "All cities, counties, and school districts shall participate in a cooperative purchasing program for the purchase of paper products.",
+   "cite": "Ark. Code § 19-61-812(a)(1)",
+   "source": {
+    "label": "Arkansas procurement laws and rules, Office of State Procurement",
+    "url": "https://sas.arkansas.gov/wp-content/uploads/Procurement-Laws-and-Rules-Compilation-2026v.pdf",
+    "dated": "2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "arc-fuel",
+   "state": "AR",
+   "gov": null,
+   "entity": "municipality",
+   "use": "rule",
+   "path": "exempt",
+   "name": "Fuel, oil, asphalt and natural gas",
+   "covers": "Motor fuel, oil, asphalt, asphalt oil and natural gas.",
+   "things": [
+    "motor fuel",
+    "gasoline",
+    "diesel",
+    "diesel fuel",
+    "fuel",
+    "motor oil",
+    "asphalt",
+    "natural gas"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Motor fuels, oil, asphalt, asphalt oil, and natural gas; and",
+   "cite": "Ark. Code § 14-58-104(a)(1), section 23 of the act",
+   "source": {
+    "label": "Arkansas Act 756 of 2009",
+    "url": "https://labor.arkansas.gov/wp-content/uploads/act756_2009.pdf",
+    "dated": "Approved April 1, 2009"
+   },
+   "how": "official",
+   "asks": "These are the words as enacted in 2009. Later changes to § 14-58-104 weren't read, and the list is longer today."
+  },
+  {
+   "id": "arc-newcar",
+   "state": "AR",
+   "gov": null,
+   "entity": "municipality",
+   "use": "rule",
+   "path": "state",
+   "name": "New vehicles at the state's fleet price",
+   "covers": "A new vehicle from a licensed dealer, at or under the price the state was awarded for the same make and model.",
+   "things": [
+    "vehicles",
+    "trucks",
+    "cars",
+    "new vehicles",
+    "pickup trucks",
+    "police vehicles"
+   ],
+   "min": null,
+   "max": null,
+   "only": "Only a new vehicle of the make and model the state awarded",
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "motor vehicle is purchased for an amount not to exceed the fleet price",
+   "cite": "Ark. Code § 14-58-104(a)(2), section 23 of the act",
+   "source": {
+    "label": "Arkansas Act 756 of 2009",
+    "url": "https://labor.arkansas.gov/wp-content/uploads/act756_2009.pdf",
+    "dated": "Approved April 1, 2009"
+   },
+   "how": "official",
+   "asks": "These are the words as enacted in 2009. Later changes to § 14-58-104 weren't read, and the list is longer today."
+  },
+  {
+   "id": "arc-renew",
+   "state": "AR",
+   "gov": null,
+   "entity": "municipality",
+   "use": "rule",
+   "path": "change",
+   "name": "Renewing or extending a contract",
+   "covers": "A longer term on a contract the city already has.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "existing contract without soliciting bids.",
+   "cite": "Ark. Code § 14-58-104(b), section 23 of the act",
+   "source": {
+    "label": "Arkansas Act 756 of 2009",
+    "url": "https://labor.arkansas.gov/wp-content/uploads/act756_2009.pdf",
+    "dated": "Approved April 1, 2009"
+   },
+   "how": "official",
+   "asks": "These are the words as enacted in 2009. Later changes to § 14-58-104 weren't read, and the list is longer today."
+  },
+  {
    "id": "mc-small-1",
    "state": "AZ",
    "gov": "Maricopa County",
@@ -18627,6 +19677,33 @@
    "asks": "The code sections it names, which set who can agree to what, were not read."
   },
   {
+   "id": "ga-registry",
+   "state": "GA",
+   "gov": null,
+   "entity": null,
+   "use": "term",
+   "path": "special",
+   "name": "Bids go on the state's registry",
+   "covers": "When a city or county does ask for bids or proposals on goods and services worth $100,000 or more, it posts them on the Georgia Procurement Registry, at no cost.",
+   "things": [],
+   "min": 100000,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "such bid or proposal opportunity shall be advertised by such respective local governmental entity in the Georgia Procurement Registry,",
+   "cite": "O.C.G.A. § 36-80-27, section 1 of the act",
+   "source": {
+    "label": "Georgia House Bill 322 (2019), as passed by both houses",
+    "url": "https://www.legis.ga.gov/legislation/54997",
+    "dated": "2019 session, LC 36 3786ER/AP"
+   },
+   "how": "official",
+   "asks": "This says where to advertise a bid. It doesn't say when one is needed. Public works notices go on the registry too, under § 36-91-20(b)(1)."
+  },
+  {
    "id": "hi-small-goods",
    "state": "HI",
    "gov": null,
@@ -32347,7 +33424,7 @@
    "use": "rule",
    "path": "small",
    "name": "Buys of $5,000 or less",
-   "covers": "A city or county can buy without quotes or bids when the whole purchase is $5,000 or less.",
+   "covers": "A purchase of $5,000 or less, not counting freight, with no bids.",
    "things": [],
    "min": null,
    "max": 5000,
@@ -32355,22 +33432,22 @@
    "conditions": [],
    "limits": [
     {
-     "text": "Don't break up a larger purchase into buys of $5,000 or less.",
-     "quote": "less than $5,000.01 and the purchases are not being artificially broken up so as to circumvent the law",
-     "cite": "Procurement Manual 10.102.02, commentary"
+     "text": "Splitting invoices to stay under a limit is a crime.",
+     "quote": "the invoices therefor are split so as to appear to be authorized as purchases for which competitive bids are not required.",
+     "cite": "Miss. Code § 31-7-13(o)"
     }
    ],
    "approver": null,
    "papers": [],
-   "quote": "(a) purchases under $5,000 may be made without any quotes or bids; (b) if the purchase exceeds $5,000 but is not over $75,000 two quotes are required",
-   "cite": "Procurement Manual 2.103.01.3, on Miss. Code 31-7-13(a)",
+   "quote": "Purchases which do not involve an expenditure of more than Five Thousand Dollars ($5,000.00), exclusive of freight or shipping charges, may be made without advertising or otherwise requesting competitive bids.",
+   "cite": "Miss. Code § 31-7-13(a)",
    "source": {
-    "label": "Mississippi Department of Finance and Administration, Procurement Manual",
-    "url": "https://www.dfa.ms.gov/sites/default/files/Office%20of%20Purchasing,%20Travel%20and%20Fleet%20Home/Resources%20Manuals%20Guidelines/Procurement%20Manual%20Effective%209.8.2026.pdf",
-    "dated": "Effective September 8, 2026"
+    "label": "Mississippi Code, title 31, chapter 7, as reprinted in House Bill 579 of 2026",
+    "url": "https://billstatus.ls.state.ms.us/documents/2026/pdf/HB/0500-0599/HB0579IN.pdf",
+    "dated": "January 2026. The bill, which only reprinted current law, died"
    },
    "how": "official",
-   "asks": "The manual sums up the statute in a passage about state agencies and says cities and counties follow the same section (7.102.01), so check Miss. Code 31-7-13(a) and your own policy."
+   "asks": "A city or county can set stricter steps of its own for these."
   },
   {
    "id": "ms-small-2",
@@ -32380,52 +33457,45 @@
    "use": "rule",
    "path": "small",
    "name": "Two written bids, up to $75,000",
-   "covers": "A city or county can buy commodities, equipment or printing over $5,000 and up to $75,000 on two written bids, without advertising.",
+   "covers": "A purchase over $5,000 and up to $75,000, from the lowest and best of at least two written bids, without advertising.",
    "things": [],
    "min": 5000.01,
    "max": 75000,
    "only": null,
    "conditions": [
     {
-     "text": "Get at least two written bids and take the lowest one that meets the request.",
-     "quote": "Award shall be made to the business offering the lowest responsive quotation provided at least two competitive written bids have been obtained",
-     "cite": "Procurement Manual 3.108.03.1"
+     "text": "The bids are signed, or on the vendor's letterhead. Email counts.",
+     "quote": "Bids may be submitted by facsimile, electronic mail or other generally accepted method of information distribution.",
+     "cite": "Miss. Code § 31-7-13(b)"
     },
     {
-     "text": "Each bid is on your form, the vendor's letterhead or an identifiable bid form, signed for the vendor. Emailed bids need no signature unless you ask for one.",
-     "quote": "Competitive written bid shall mean a bid submitted on a bid form furnished by the buying agency or governing authority and signed by authorized personnel representing the vendor",
-     "cite": "Procurement Manual 3.108.03.1, on Miss. Code 31-7-13(b)"
+     "text": "Construction bids over $5,000 show the price of each part.",
+     "quote": "Any bid item for construction in excess of Five Thousand Dollars ($5,000.00) shall be broken down by components",
+     "cite": "Miss. Code § 31-7-13(b)"
     }
    ],
    "limits": [
     {
-     "text": "Don't split a purchase to stay under a limit.",
-     "quote": "requirements shall not be artificially divided so as to constitute a purchase under this section",
-     "cite": "Procurement Manual 3.108"
-    },
-    {
-     "text": "Over $75,000 the purchase must be advertised, unless an exception applies.",
-     "quote": "Every procurement in excess of $75,000 must be publicized: Section 31-7-13, Mississippi Code of 1972, Annotated",
-     "cite": "Procurement Manual 3.106.05.1"
+     "text": "Splitting invoices to stay under a limit is a crime.",
+     "quote": "the invoices therefor are split so as to appear to be authorized as purchases for which competitive bids are not required.",
+     "cite": "Miss. Code § 31-7-13(o)"
     }
    ],
-   "approver": null,
-   "papers": [
-    {
-     "text": "Keep the written bids as a public record.",
-     "quote": "The written bids shall be recorded and maintained as a public record",
-     "cite": "Procurement Manual 3.108.03.2"
-    }
-   ],
-   "quote": "costing more than $5,000 but not more than, $75,000, no less than two businesses shall be solicited to submit written bids",
-   "cite": "Procurement Manual 3.108.03.1, on Miss. Code 31-7-13(b)",
+   "approver": {
+    "text": "The board accepts the bid, or authorizes its purchasing agent or clerk to, in writing and in the minutes.",
+    "quote": "Such authorization shall be made in writing by the governing authority and shall be maintained on file",
+    "cite": "Miss. Code § 31-7-13(b)"
+   },
+   "papers": [],
+   "quote": "may be made from the lowest and best bidder without publishing or posting advertisement for bids, provided at least two (2) competitive written bids have been obtained.",
+   "cite": "Miss. Code § 31-7-13(b)",
    "source": {
-    "label": "Mississippi Department of Finance and Administration, Procurement Manual",
-    "url": "https://www.dfa.ms.gov/sites/default/files/Office%20of%20Purchasing,%20Travel%20and%20Fleet%20Home/Resources%20Manuals%20Guidelines/Procurement%20Manual%20Effective%209.8.2026.pdf",
-    "dated": "Effective September 8, 2026"
+    "label": "Mississippi Code, title 31, chapter 7, as reprinted in House Bill 579 of 2026",
+    "url": "https://billstatus.ls.state.ms.us/documents/2026/pdf/HB/0500-0599/HB0579IN.pdf",
+    "dated": "January 2026. The bill, which only reprinted current law, died"
    },
    "how": "official",
-   "asks": "The manual paraphrases the statute here and is written for state agencies, so check Miss. Code 31-7-13(b) before using it for services or construction."
+   "asks": null
   },
   {
    "id": "ms-fuel-bids",
@@ -32435,7 +33505,7 @@
    "use": "rule",
    "path": "exempt",
    "name": "Fuel on two written bids",
-   "covers": "A city or county can buy fuel, oil and other petroleum products over $5,000 on two written bids, with no upper limit stated.",
+   "covers": "Gas, diesel, oil and other petroleum products over $5,000 on two written bids, with no upper limit.",
    "things": [
     "gasoline",
     "diesel",
@@ -32447,31 +33517,25 @@
    "min": 5000.01,
    "max": null,
    "only": null,
-   "conditions": [
-    {
-     "text": "Get two written, signed quotes and buy from the lowest and best.",
-     "quote": "you may obtain two written, signed quotes and purchase from the vendor who has offered the lowest and best bid",
-     "cite": "Procurement Manual 10.102(2)"
-    }
-   ],
+   "conditions": [],
    "limits": [
     {
-     "text": "If you can't get two written bids, you must advertise for formal bids.",
-     "quote": "If two competitive written bids are not obtained, the entity shall comply with the formal bidding procedures",
-     "cite": "Procurement Manual 10.102, on Miss. Code 31-7-13(h)"
+     "text": "Without two written bids, the county or city has to advertise.",
+     "quote": "If two (2) competitive written bids are not obtained, the entity shall comply with the procedures set forth in paragraph (c) of this section.",
+     "cite": "Miss. Code § 31-7-13(h)"
     }
    ],
    "approver": null,
    "papers": [],
-   "quote": "agency or governing authority may purchase the commodity after having solicited and obtained at least two competitive written bids",
-   "cite": "Procurement Manual 10.102, on Miss. Code 31-7-13(h)",
+   "quote": "may purchase the commodity after having solicited and obtained at least two (2) competitive written bids, as defined in paragraph (b) of this section.",
+   "cite": "Miss. Code § 31-7-13(h)",
    "source": {
-    "label": "Mississippi Department of Finance and Administration, Procurement Manual",
-    "url": "https://www.dfa.ms.gov/sites/default/files/Office%20of%20Purchasing,%20Travel%20and%20Fleet%20Home/Resources%20Manuals%20Guidelines/Procurement%20Manual%20Effective%209.8.2026.pdf",
-    "dated": "Effective September 8, 2026"
+    "label": "Mississippi Code, title 31, chapter 7, as reprinted in House Bill 579 of 2026",
+    "url": "https://billstatus.ls.state.ms.us/documents/2026/pdf/HB/0500-0599/HB0579IN.pdf",
+    "dated": "January 2026. The bill, which only reprinted current law, died"
    },
    "how": "official",
-   "asks": "The manual paraphrases Miss. Code 31-7-13(h). It does not say whether natural gas or propane counts."
+   "asks": null
   },
   {
    "id": "ms-fuel-nobid",
@@ -32481,7 +33545,7 @@
    "use": "rule",
    "path": "special",
    "name": "Fuel after no acceptable bids",
-   "covers": "A city or county that advertised for fuel bids and got none it could accept can negotiate for the best price.",
+   "covers": "Fuel, oil, other petroleum products and coal, by negotiation, after advertising brought no acceptable bid.",
    "things": [
     "gasoline",
     "diesel",
@@ -32495,34 +33559,23 @@
    "only": null,
    "conditions": [
     {
-     "text": "You must first have advertised for bids.",
-     "quote": "After having advertised for bids for the purchase of gas, diesel fuel, oils and other petroleum products",
-     "cite": "Procurement Manual 10.102"
-    },
-    {
-     "text": "The state suggests phone quotes each time fuel is needed, then buying from the lowest and best.",
-     "quote": "we suggest that the entity obtain telephone quotes each time gasoline is needed",
-     "cite": "Procurement Manual 10.102(3)"
+     "text": "The purchase must have been advertised first.",
+     "quote": "advertised for bids for the purchase of gas, diesel fuel, oils and other petroleum products and coal and no acceptable bids can be obtained,",
+     "cite": "Miss. Code § 31-7-13(h)"
     }
    ],
    "limits": [],
    "approver": null,
-   "papers": [
-    {
-     "text": "Keep a file with the vendors called, their prices, the ad, and a letter on why all bids were rejected.",
-     "quote": "A letter of explanation as to why all bids were rejected",
-     "cite": "Procurement Manual 10.102(3)"
-    }
-   ],
-   "quote": "no acceptable bids can be obtained, the agency or governing authority may negotiate in such a manner as to",
-   "cite": "Procurement Manual 10.102, on Miss. Code 31-7-13(h)",
+   "papers": [],
+   "quote": "enter into any negotiations necessary to secure the lowest and best contract available for the purchase of such commodities.",
+   "cite": "Miss. Code § 31-7-13(h)",
    "source": {
-    "label": "Mississippi Department of Finance and Administration, Procurement Manual",
-    "url": "https://www.dfa.ms.gov/sites/default/files/Office%20of%20Purchasing,%20Travel%20and%20Fleet%20Home/Resources%20Manuals%20Guidelines/Procurement%20Manual%20Effective%209.8.2026.pdf",
-    "dated": "Effective September 8, 2026"
+    "label": "Mississippi Code, title 31, chapter 7, as reprinted in House Bill 579 of 2026",
+    "url": "https://billstatus.ls.state.ms.us/documents/2026/pdf/HB/0500-0599/HB0579IN.pdf",
+    "dated": "January 2026. The bill, which only reprinted current law, died"
    },
    "how": "official",
-   "asks": "The manual paraphrases Miss. Code 31-7-13(h) and covers fuel and petroleum products only."
+   "asks": "The state's Procurement Manual (10.102) adds a file of the vendors called, their prices, the ad and why bids were rejected."
   },
   {
    "id": "ms-fuel-card",
@@ -32578,7 +33631,7 @@
    "use": "rule",
    "path": "exempt",
    "name": "Fuel management systems",
-   "covers": "A city or county picks a fuel management or fuel access system by negotiating with at least two sellers for written bids.",
+   "covers": "An automated system for fueling vehicles and tracking fuel, by negotiating with at least two sellers for written bids.",
    "things": [
     "fuel management system",
     "fuel management services",
@@ -32590,22 +33643,22 @@
    "conditions": [],
    "limits": [
     {
-     "text": "If you can't find two sellers or get two bids, you must show proof of a real effort, including a published request for proposals.",
-     "quote": "publications of a request for proposals and letters soliciting negotiations and bids",
-     "cite": "Procurement Manual 10.102.01"
+     "text": "If two sellers can't be found, keep proof of a real effort, with a published request for proposals.",
+     "quote": "it shall show proof that it made a diligent, good-faith effort to locate and negotiate with two (2) sellers of such systems.",
+     "cite": "Miss. Code § 31-7-13(q)"
     }
    ],
    "approver": null,
    "papers": [],
-   "quote": "enter into negotiations with not fewer than two (2) sellers of fuel management or fuel access systems for competitive written bids",
-   "cite": "Procurement Manual 10.102.01",
+   "quote": "enter into negotiations with not fewer than two (2) sellers of fuel management or fuel access systems for competitive written bids to provide the services and products for the systems.",
+   "cite": "Miss. Code § 31-7-13(q)",
    "source": {
-    "label": "Mississippi Department of Finance and Administration, Procurement Manual",
-    "url": "https://www.dfa.ms.gov/sites/default/files/Office%20of%20Purchasing,%20Travel%20and%20Fleet%20Home/Resources%20Manuals%20Guidelines/Procurement%20Manual%20Effective%209.8.2026.pdf",
-    "dated": "Effective September 8, 2026"
+    "label": "Mississippi Code, title 31, chapter 7, as reprinted in House Bill 579 of 2026",
+    "url": "https://billstatus.ls.state.ms.us/documents/2026/pdf/HB/0500-0599/HB0579IN.pdf",
+    "dated": "January 2026. The bill, which only reprinted current law, died"
    },
    "how": "official",
-   "asks": "The text names no dollar limit and does not say this replaces advertised bids, so check Miss. Code 31-7-13 for a contract over $75,000."
+   "asks": "Under a state contract for these systems, none of this is needed."
   },
   {
    "id": "ms-state",
@@ -32652,37 +33705,31 @@
    "entity": null,
    "use": "rule",
    "path": "state",
-   "name": "Another vendor at the state price",
-   "covers": "A city or county can buy the identical item on a state contract from a different vendor, with no bids, if the price is no higher than the state contract price.",
+   "name": "The state contract, or anyone who matches its price",
+   "covers": "Goods on state contract, from the contract vendor or from anyone selling the identical item at or under that price.",
    "things": [],
    "min": null,
    "max": null,
    "only": null,
-   "conditions": [
-    {
-     "text": "The item must match in make, model, item number, product code, maker and description.",
-     "quote": "Identical shall mean that the product is the same make, model, item number, product code, manufacturer and description as the item on the state contract",
-     "cite": "Procurement Manual 7.102.01(3)"
-    }
-   ],
+   "conditions": [],
    "limits": [
     {
-     "text": "With a credit card, buy state contract items only from the state contract vendor.",
-     "quote": "Assure that state contract items are purchased only from the state contract vendor at or below the state contract price",
-     "cite": "Procurement Manual 10.112.04(6)"
+     "text": "In the county where the state's dealer for an item is based, no one may pay more than the state price.",
+     "quote": "No purchase shall be made in excess of the approved state contract price by any of the aforementioned governing authorities when such authorities are situated, wholly or in part in the county wherein the authorized state contract dealer",
+     "cite": "Miss. Code § 31-7-18"
     }
    ],
    "approver": null,
    "papers": [],
-   "quote": "from any source offering the identical commodity, at a price not exceeding the state contract price without obtaining or advertising for competitive bids",
-   "cite": "Procurement Manual 2.103.01.1 and 7.102.01(3)",
+   "quote": "at a price not exceeding the state contract price established by the Department of Finance and Administration for such commodity, without obtaining or advertising for competitive bids.",
+   "cite": "Miss. Code § 31-7-12(2)",
    "source": {
-    "label": "Mississippi Department of Finance and Administration, Procurement Manual",
-    "url": "https://www.dfa.ms.gov/sites/default/files/Office%20of%20Purchasing,%20Travel%20and%20Fleet%20Home/Resources%20Manuals%20Guidelines/Procurement%20Manual%20Effective%209.8.2026.pdf",
-    "dated": "Effective September 8, 2026"
+    "label": "Mississippi Code, title 31, chapter 7, as reprinted in House Bill 579 of 2026",
+    "url": "https://billstatus.ls.state.ms.us/documents/2026/pdf/HB/0500-0599/HB0579IN.pdf",
+    "dated": "January 2026. The bill, which only reprinted current law, died"
    },
    "how": "official",
-   "asks": null
+   "asks": "This is for goods. The section doesn't mention services."
   },
   {
    "id": "ms-copiers",
@@ -32870,31 +33917,43 @@
    "entity": null,
    "use": "rule",
    "path": "interlocal",
-   "name": "Items from another government",
-   "covers": "A city or county can acquire commodities that belong to another city, county or state agency, or to a public buyer outside the state.",
+   "name": "Buying from another government",
+   "covers": "Goods bought or traded directly with a federal agency, another city or county, a state agency, or a government in another state.",
    "things": [],
    "min": null,
    "max": null,
    "only": null,
    "conditions": [
     {
-     "text": "The deal must be one that Miss. Code 31-7-7 and 31-7-13 allow.",
-     "quote": "as authorized by Sections 31-7-7 and 31-7-13, Mississippi Code 1972, Annotated",
-     "cite": "Procurement Manual 7.104"
+     "text": "The two sides agree on the price, which can be under market value.",
+     "quote": "at a price that is agreed to by both parties.",
+     "cite": "Miss. Code § 31-7-13(m)(vi)"
     }
    ],
-   "limits": [],
+   "limits": [
+    {
+     "text": "Not at a public auction, which has its own rule.",
+     "quote": "Nothing in this section shall permit such purchases through public auction except as provided for in subparagraph (v)",
+     "cite": "Miss. Code § 31-7-13(m)(vi)"
+    }
+   ],
    "approver": null,
-   "papers": [],
-   "quote": "Any public procurement unit may sell to, acquire from, or use any commodities belonging to another public procurement unit or external procurement activity",
-   "cite": "Procurement Manual 7.104, on Miss. Code 31-7-7 and 31-7-13",
+   "papers": [
+    {
+     "text": "The terms and the reason go in the board's minutes.",
+     "quote": "Governing authorities shall place the terms of the agreement and any justification on the minutes,",
+     "cite": "Miss. Code § 31-7-13(m)(vi)"
+    }
+   ],
+   "quote": "from any federal agency or authority, another governing authority or state agency of the State of Mississippi, or any state agency or governing authority of another state.",
+   "cite": "Miss. Code § 31-7-13(m)(vi)",
    "source": {
-    "label": "Mississippi Department of Finance and Administration, Procurement Manual",
-    "url": "https://www.dfa.ms.gov/sites/default/files/Office%20of%20Purchasing,%20Travel%20and%20Fleet%20Home/Resources%20Manuals%20Guidelines/Procurement%20Manual%20Effective%209.8.2026.pdf",
-    "dated": "Effective September 8, 2026"
+    "label": "Mississippi Code, title 31, chapter 7, as reprinted in House Bill 579 of 2026",
+    "url": "https://billstatus.ls.state.ms.us/documents/2026/pdf/HB/0500-0599/HB0579IN.pdf",
+    "dated": "January 2026. The bill, which only reprinted current law, died"
    },
    "how": "official",
-   "asks": "The manual points to the statute without quoting it. Read Miss. Code 31-7-13(m) for the terms on buying from another government."
+   "asks": null
   },
   {
    "id": "ms-state-property",
@@ -32948,36 +34007,34 @@
    "use": "rule",
    "path": "sole_source",
    "name": "Only one source",
-   "covers": "A city or county can buy a non-competitive item that only one source sells.",
+   "covers": "An item with no competition, sold by one source.",
    "things": [],
    "min": null,
    "max": null,
    "only": null,
    "conditions": [],
-   "limits": [
-    {
-     "text": "Wanting a particular brand is not enough if more than one vendor could bid on it.",
-     "quote": "A requirement for a particular proprietary item does not justify sole- source procurement if there is more than one potential bidder or offerer for that item",
-     "cite": "Procurement Manual 3.109.02"
-    }
-   ],
-   "approver": null,
+   "limits": [],
+   "approver": {
+    "text": "The board authorizes it in writing and notes it in the minutes of its next regular meeting. The state doesn't have to approve.",
+    "quote": "in writing, authorize the purchase, which authority shall be noted on the minutes of the body at the next regular meeting thereafter.",
+    "cite": "Miss. Code § 31-7-13(m)(viii)"
+   },
    "papers": [
     {
-     "text": "File a certification of why the purchase is needed with the city or county board.",
-     "quote": "shall be filed by the governing authority with the board of the governing authority",
-     "cite": "Procurement Manual 3.109.04"
+     "text": "A certification of why the purchase is needed, filed with the board.",
+     "quote": "a certification of the conditions and circumstances requiring the purchase shall be filed",
+     "cite": "Miss. Code § 31-7-13(m)(viii)"
     }
    ],
-   "quote": "purchase by governing authorities of non-competitive items only available from one (1) source, a certification of the conditions and circumstances requiring the purchase shall be filed",
-   "cite": "Procurement Manual 3.109.04, on Miss. Code 31-7-13(m)(viii)",
+   "quote": "Noncompetitive items available from one (1) source only.",
+   "cite": "Miss. Code § 31-7-13(m)(viii)",
    "source": {
-    "label": "Mississippi Department of Finance and Administration, Procurement Manual",
-    "url": "https://www.dfa.ms.gov/sites/default/files/Office%20of%20Purchasing,%20Travel%20and%20Fleet%20Home/Resources%20Manuals%20Guidelines/Procurement%20Manual%20Effective%209.8.2026.pdf",
-    "dated": "Effective September 8, 2026"
+    "label": "Mississippi Code, title 31, chapter 7, as reprinted in House Bill 579 of 2026",
+    "url": "https://billstatus.ls.state.ms.us/documents/2026/pdf/HB/0500-0599/HB0579IN.pdf",
+    "dated": "January 2026. The bill, which only reprinted current law, died"
    },
    "how": "official",
-   "asks": "The manual paraphrases the statute, and the 14-day posting it describes is written for state agencies, so check Miss. Code 31-7-13(m)(viii) for any local steps."
+   "asks": "The state's Procurement Manual (3.109.04) adds that wanting one brand isn't enough if more than one vendor could bid on it."
   },
   {
    "id": "ms-emergency",
@@ -32987,35 +34044,45 @@
    "use": "rule",
    "path": "emergency",
    "name": "Emergency purchases",
-   "covers": "A city or county can make an emergency purchase by the steps in the emergency part of the bid law, without state approval.",
+   "covers": "Goods or repairs that can't wait for bids without harm to the city or county.",
    "things": [],
    "min": null,
    "max": null,
    "only": null,
    "conditions": [
     {
-     "text": "Follow the steps in Miss. Code 31-7-13(k). The manual does not repeat them.",
-     "quote": "Governing authorities shall comply with Section 31-7-13(k), Mississippi Code of 1972, Annotated",
-     "cite": "Procurement Manual 3.110.04"
-    },
-    {
-     "text": "It must meet the legal definition of an emergency, such as fire, flood, storm, or a delay for bids that would harm the government, its staff or its citizens.",
-     "quote": "when the delay incident to obtaining competitive bids could cause adverse impact upon the governing authorities or agency, its employees or its citizens",
-     "cite": "Procurement Manual 3.110.02, on Miss. Code 31-7-1(f)"
+     "text": "An emergency is a fire, flood, storm, epidemic or the like, or an urgent repair to a public building, equipment, road or bridge.",
+     "quote": "\"Emergency\" means any circumstances caused by fire, flood, explosion, storm, earthquake, epidemic, riot, insurrection",
+     "cite": "Miss. Code § 31-7-1(f)"
     }
    ],
    "limits": [],
-   "approver": null,
-   "papers": [],
-   "quote": "The procedures required for a governing authority to make an emergency purchase are set forth in Section 31-7-13(k), Mississippi Code of 1972, Annotated",
-   "cite": "Procurement Manual 3.110.06, on Miss. Code 31-7-13(k)",
+   "approver": {
+    "text": "The board, or someone it designates, decides that an emergency exists.",
+    "quote": "If the governing authority, or the governing authority acting through its designee, shall determine that an emergency exists",
+    "cite": "Miss. Code § 31-7-13(k)"
+   },
+   "papers": [
+    {
+     "text": "The officer who buys certifies in writing who it was bought from.",
+     "quote": "he shall certify in writing thereon from whom such purchase was made, or with whom such a repair contract was made.",
+     "cite": "Miss. Code § 31-7-13(k)"
+    },
+    {
+     "text": "What was bought, the price and the emergency go to the next board meeting and into the minutes.",
+     "quote": "At the board meeting next following the emergency purchase or repair contract, documentation of the purchase or repair contract,",
+     "cite": "Miss. Code § 31-7-13(k)"
+    }
+   ],
+   "quote": "so that the delay incident to giving opportunity for competitive bidding would be detrimental to the interest of the governing authority, then the provisions herein for competitive bidding shall not apply",
+   "cite": "Miss. Code § 31-7-13(k)",
    "source": {
-    "label": "Mississippi Department of Finance and Administration, Procurement Manual",
-    "url": "https://www.dfa.ms.gov/sites/default/files/Office%20of%20Purchasing,%20Travel%20and%20Fleet%20Home/Resources%20Manuals%20Guidelines/Procurement%20Manual%20Effective%209.8.2026.pdf",
-    "dated": "Effective September 8, 2026"
+    "label": "Mississippi Code, title 31, chapter 7, as reprinted in House Bill 579 of 2026",
+    "url": "https://billstatus.ls.state.ms.us/documents/2026/pdf/HB/0500-0599/HB0579IN.pdf",
+    "dated": "January 2026. The bill, which only reprinted current law, died"
    },
    "how": "official",
-   "asks": "Read Miss. Code 31-7-13(k) first: the manual does not say who must approve a local emergency purchase or what has to go in the minutes."
+   "asks": null
   },
   {
    "id": "ms-surveillance",
@@ -33066,6 +34133,605 @@
     "label": "Mississippi Department of Finance and Administration, Procurement Manual",
     "url": "https://www.dfa.ms.gov/sites/default/files/Office%20of%20Purchasing,%20Travel%20and%20Fleet%20Home/Resources%20Manuals%20Guidelines/Procurement%20Manual%20Effective%209.8.2026.pdf",
     "dated": "Effective September 8, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "ms-repair",
+   "state": "MS",
+   "gov": null,
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Outside repairs to equipment",
+   "covers": "Repairs to equipment by a private repair shop.",
+   "things": [
+    "equipment repair",
+    "vehicle repair",
+    "truck repair"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "Not a whole engine, transmission or axle that is known to need replacing before the work starts.",
+     "quote": "when replaced as a complete unit instead of being repaired and the need for such total component replacement is known before disassembly of the component;",
+     "cite": "Miss. Code § 31-7-13(m)(ii)"
+    }
+   ],
+   "approver": null,
+   "papers": [
+    {
+     "text": "An invoice naming the equipment, repairs, parts, supplies, hours and costs.",
+     "quote": "invoices identifying the equipment, specific repairs made, parts identified by number and name,",
+     "cite": "Miss. Code § 31-7-13(m)(ii)"
+    }
+   ],
+   "quote": "Repairs to equipment, when such repairs are made by repair facilities in the private sector;",
+   "cite": "Miss. Code § 31-7-13(m)(ii)",
+   "source": {
+    "label": "Mississippi Code, title 31, chapter 7, as reprinted in House Bill 579 of 2026",
+    "url": "https://billstatus.ls.state.ms.us/documents/2026/pdf/HB/0500-0599/HB0579IN.pdf",
+    "dated": "January 2026. The bill, which only reprinted current law, died"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "ms-parts",
+   "state": "MS",
+   "gov": null,
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Parts for in-house repairs",
+   "covers": "Parts for repairs that the city's or county's own staff make.",
+   "things": [
+    "repair parts",
+    "replacement parts",
+    "vehicle parts"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "Not a whole engine or transmission.",
+     "quote": "entire assemblies, such as engines or transmissions, shall not be included in this exemption",
+     "cite": "Miss. Code § 31-7-13(m)(iii)"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "Purchases of parts for repairs to equipment, when such repairs are made by personnel of the agency or governing authority;",
+   "cite": "Miss. Code § 31-7-13(m)(iii)",
+   "source": {
+    "label": "Mississippi Code, title 31, chapter 7, as reprinted in House Bill 579 of 2026",
+    "url": "https://billstatus.ls.state.ms.us/documents/2026/pdf/HB/0500-0599/HB0579IN.pdf",
+    "dated": "January 2026. The bill, which only reprinted current law, died"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "ms-gravel",
+   "state": "MS",
+   "gov": null,
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Raw gravel or fill dirt",
+   "covers": "Raw, unprocessed gravel or fill dirt the buyer digs and hauls.",
+   "things": [
+    "raw gravel",
+    "fill dirt"
+   ],
+   "min": null,
+   "max": null,
+   "only": "Only if the buyer removes and hauls it",
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Raw unprocessed deposits of gravel or fill dirt which are to be removed and transported by the purchaser.",
+   "cite": "Miss. Code § 31-7-13(m)(iv)",
+   "source": {
+    "label": "Mississippi Code, title 31, chapter 7, as reprinted in House Bill 579 of 2026",
+    "url": "https://billstatus.ls.state.ms.us/documents/2026/pdf/HB/0500-0599/HB0579IN.pdf",
+    "dated": "January 2026. The bill, which only reprinted current law, died"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "ms-auction",
+   "state": "MS",
+   "gov": null,
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Another government's auction",
+   "covers": "Vehicles or equipment bought at a public auction held by a federal, state or local government.",
+   "things": [
+    "auction"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "The board authorizes it ahead of time in the minutes, listing each item and the most it will bid.",
+    "quote": "shall require advance authorization spread upon the minutes of the governing authority",
+    "cite": "Miss. Code § 31-7-13(m)(v)"
+   },
+   "papers": [],
+   "quote": "at a public auction held for the purpose of disposing of such vehicles or other equipment.",
+   "cite": "Miss. Code § 31-7-13(m)(v)",
+   "source": {
+    "label": "Mississippi Code, title 31, chapter 7, as reprinted in House Bill 579 of 2026",
+    "url": "https://billstatus.ls.state.ms.us/documents/2026/pdf/HB/0500-0599/HB0579IN.pdf",
+    "dated": "January 2026. The bill, which only reprinted current law, died"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "ms-food",
+   "state": "MS",
+   "gov": null,
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Food for prisoners, hospitals and schools",
+   "covers": "Perishable supplies or food for hospitals, school lunches, homemaking programs and county or city prisoners.",
+   "things": [
+    "food",
+    "perishable food",
+    "jail food"
+   ],
+   "min": null,
+   "max": null,
+   "only": "Only food for hospitals, school lunches, homemaking programs or prisoners",
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Perishable supplies or food purchased for use in connection with hospitals, the school lunch programs, homemaking programs and for the feeding of county or municipal prisoners.",
+   "cite": "Miss. Code § 31-7-13(m)(vii)",
+   "source": {
+    "label": "Mississippi Code, title 31, chapter 7, as reprinted in House Bill 579 of 2026",
+    "url": "https://billstatus.ls.state.ms.us/documents/2026/pdf/HB/0500-0599/HB0579IN.pdf",
+    "dated": "January 2026. The bill, which only reprinted current law, died"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "ms-it",
+   "state": "MS",
+   "gov": null,
+   "entity": null,
+   "use": "rule",
+   "path": "state",
+   "name": "The state's technology contracts",
+   "covers": "Technology bought on schedules or contracts the state technology department has opened to local governments.",
+   "things": [
+    "information technology",
+    "computers",
+    "laptops",
+    "software",
+    "servers",
+    "network equipment"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "executed or approved by the Mississippi Department of Information Technology Services and designated for use by governing authorities.",
+   "cite": "Miss. Code § 31-7-13(m)(xi)",
+   "source": {
+    "label": "Mississippi Code, title 31, chapter 7, as reprinted in House Bill 579 of 2026",
+    "url": "https://billstatus.ls.state.ms.us/documents/2026/pdf/HB/0500-0599/HB0579IN.pdf",
+    "dated": "January 2026. The bill, which only reprinted current law, died"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "ms-energy",
+   "state": "MS",
+   "gov": null,
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Energy savings contracts",
+   "covers": "Energy efficiency services and equipment paid for through shared savings, a lease or a lease-purchase.",
+   "things": [
+    "energy savings contract",
+    "energy efficiency services"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "on a shared-savings, lease or lease-purchase basis pursuant to Section 31-7-14.",
+   "cite": "Miss. Code § 31-7-13(m)(xii)",
+   "source": {
+    "label": "Mississippi Code, title 31, chapter 7, as reprinted in House Bill 579 of 2026",
+    "url": "https://billstatus.ls.state.ms.us/documents/2026/pdf/HB/0500-0599/HB0579IN.pdf",
+    "dated": "January 2026. The bill, which only reprinted current law, died"
+   },
+   "how": "official",
+   "asks": "Section 31-7-14 sets its own steps for these contracts, and it ends on July 1, 2028 unless renewed."
+  },
+  {
+   "id": "ms-coal",
+   "state": "MS",
+   "gov": null,
+   "entity": "municipality",
+   "use": "rule",
+   "path": "exempt",
+   "name": "Fuel for a city power plant",
+   "covers": "Coal or natural gas for a city-owned plant that can burn both.",
+   "things": [
+    "coal",
+    "natural gas"
+   ],
+   "min": null,
+   "max": null,
+   "only": "Only city-owned power plants that can burn both fuels",
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Purchases of coal and/or natural gas by municipally owned electric power generating systems",
+   "cite": "Miss. Code § 31-7-13(m)(xiii)",
+   "source": {
+    "label": "Mississippi Code, title 31, chapter 7, as reprinted in House Bill 579 of 2026",
+    "url": "https://billstatus.ls.state.ms.us/documents/2026/pdf/HB/0500-0599/HB0579IN.pdf",
+    "dated": "January 2026. The bill, which only reprinted current law, died"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "ms-books",
+   "state": "MS",
+   "gov": null,
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Library books and reference material",
+   "covers": "Books, periodicals, films, recordings and similar items by or for a library.",
+   "things": [
+    "library books",
+    "books",
+    "periodicals"
+   ],
+   "min": null,
+   "max": null,
+   "only": "Only for libraries",
+   "conditions": [],
+   "limits": [
+    {
+     "text": "Not projectors, recorders, monitors or other equipment.",
+     "quote": "equipment such as projectors, recorders, audio or video equipment, and monitor televisions are not exempt",
+     "cite": "Miss. Code § 31-7-13(m)(xiv)"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "Purchases by libraries or for libraries of books and periodicals;",
+   "cite": "Miss. Code § 31-7-13(m)(xiv)",
+   "source": {
+    "label": "Mississippi Code, title 31, chapter 7, as reprinted in House Bill 579 of 2026",
+    "url": "https://billstatus.ls.state.ms.us/documents/2026/pdf/HB/0500-0599/HB0579IN.pdf",
+    "dated": "January 2026. The bill, which only reprinted current law, died"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "ms-unmarked",
+   "state": "MS",
+   "gov": null,
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Unmarked vehicles",
+   "covers": "Unmarked vehicles bought under the state purchasing office's rules for them.",
+   "things": [
+    "unmarked vehicles",
+    "unmarked police cars"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Purchases of unmarked vehicles when such purchases are made in accordance with purchasing regulations adopted by the Department of Finance and Administration",
+   "cite": "Miss. Code § 31-7-13(m)(xv)",
+   "source": {
+    "label": "Mississippi Code, title 31, chapter 7, as reprinted in House Bill 579 of 2026",
+    "url": "https://billstatus.ls.state.ms.us/documents/2026/pdf/HB/0500-0599/HB0579IN.pdf",
+    "dated": "January 2026. The bill, which only reprinted current law, died"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "ms-ballots",
+   "state": "MS",
+   "gov": null,
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Election ballots",
+   "covers": "Ballots printed under the state election law.",
+   "things": [
+    "ballots",
+    "election ballots"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Purchases of ballots printed pursuant to Section 23-15-351.",
+   "cite": "Miss. Code § 31-7-13(m)(xvi)",
+   "source": {
+    "label": "Mississippi Code, title 31, chapter 7, as reprinted in House Bill 579 of 2026",
+    "url": "https://billstatus.ls.state.ms.us/documents/2026/pdf/HB/0500-0599/HB0579IN.pdf",
+    "dated": "January 2026. The bill, which only reprinted current law, died"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "ms-garbage",
+   "state": "MS",
+   "gov": null,
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Garbage, solid waste and sewage contracts",
+   "covers": "Collection or disposal of garbage, solid waste or sewage. These skip bids.",
+   "things": [
+    "garbage collection",
+    "trash collection",
+    "solid waste collection",
+    "solid waste disposal",
+    "sewage disposal"
+   ],
+   "min": null,
+   "max": 75000,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "Over $75,000 the city or county has to advertise a request for proposals.",
+     "quote": "shall issue publicly a request for proposals concerning the specifications for such services",
+     "cite": "Miss. Code § 31-7-13(r)"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "Contracts for garbage collection or disposal, contracts for solid waste collection or disposal and contracts for sewage collection or disposal.",
+   "cite": "Miss. Code § 31-7-13(m)(xxii)",
+   "source": {
+    "label": "Mississippi Code, title 31, chapter 7, as reprinted in House Bill 579 of 2026",
+    "url": "https://billstatus.ls.state.ms.us/documents/2026/pdf/HB/0500-0599/HB0579IN.pdf",
+    "dated": "January 2026. The bill, which only reprinted current law, died"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "ms-watertank",
+   "state": "MS",
+   "gov": null,
+   "entity": "municipality",
+   "use": "rule",
+   "path": "exempt",
+   "name": "Water tank maintenance",
+   "covers": "A maintenance program for city water tanks, at a fixed yearly fee for two years or more.",
+   "things": [
+    "water tank maintenance",
+    "water tank repair"
+   ],
+   "min": null,
+   "max": null,
+   "only": "Only fixed-fee programs of two years or more",
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Professional maintenance program contracts for the repair or maintenance of municipal water tanks,",
+   "cite": "Miss. Code § 31-7-13(m)(xxiii)",
+   "source": {
+    "label": "Mississippi Code, title 31, chapter 7, as reprinted in House Bill 579 of 2026",
+    "url": "https://billstatus.ls.state.ms.us/documents/2026/pdf/HB/0500-0599/HB0579IN.pdf",
+    "dated": "January 2026. The bill, which only reprinted current law, died"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "ms-blind",
+   "state": "MS",
+   "gov": null,
+   "entity": null,
+   "use": "rule",
+   "path": "preference",
+   "name": "Mississippi Industries for the Blind",
+   "covers": "Anything Mississippi Industries for the Blind makes, and any service it provides.",
+   "things": [
+    "Mississippi Industries for the Blind products"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "any item that is manufactured, processed or produced by, or any services provided by, the Mississippi Industries for the Blind.",
+   "cite": "Miss. Code § 31-7-13(m)(xxiv)",
+   "source": {
+    "label": "Mississippi Code, title 31, chapter 7, as reprinted in House Bill 579 of 2026",
+    "url": "https://billstatus.ls.state.ms.us/documents/2026/pdf/HB/0500-0599/HB0579IN.pdf",
+    "dated": "January 2026. The bill, which only reprinted current law, died"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "ms-change",
+   "state": "MS",
+   "gov": null,
+   "entity": null,
+   "use": "rule",
+   "path": "change",
+   "name": "Construction change orders",
+   "covers": "Changes to a construction contract already let, without new bids.",
+   "things": [
+    "construction"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "The change can't be a way around the bid law.",
+     "quote": "shall be made in a commercially reasonable manner and shall not be made to circumvent the public purchasing statutes.",
+     "cite": "Miss. Code § 31-7-13(g)"
+    }
+   ],
+   "approver": {
+    "text": "The board orders it. It can let its architect or engineer approve changes under 1 percent of the contract.",
+    "quote": "when any such change or modification is less than one percent (1%) of the total contract amount.",
+    "cite": "Miss. Code § 31-7-13(g)"
+   },
+   "papers": [],
+   "quote": "order such changes pertaining to the construction that are necessary under the circumstances without the necessity of further public bids;",
+   "cite": "Miss. Code § 31-7-13(g)",
+   "source": {
+    "label": "Mississippi Code, title 31, chapter 7, as reprinted in House Bill 579 of 2026",
+    "url": "https://billstatus.ls.state.ms.us/documents/2026/pdf/HB/0500-0599/HB0579IN.pdf",
+    "dated": "January 2026. The bill, which only reprinted current law, died"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "ms-disaster",
+   "state": "MS",
+   "gov": null,
+   "entity": null,
+   "use": "rule",
+   "path": "state",
+   "name": "The state's disaster cleanup contracts",
+   "covers": "Debris removal and monitoring after a disaster, from the state's list of vendors.",
+   "things": [
+    "debris removal",
+    "disaster cleanup",
+    "debris monitoring"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "The city or county pays the contractor in full.",
+     "quote": "the county or municipality shall assume responsibility for payment in full to the contractor",
+     "cite": "Miss. Code § 31-7-13(x)(ii)"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "may opt in to the benefits and services provided under the appropriate and relevant contract established in subparagraph (i) of this paragraph at the time of a disaster event in that county or municipality.",
+   "cite": "Miss. Code § 31-7-13(x)(ii)",
+   "source": {
+    "label": "Mississippi Code, title 31, chapter 7, as reprinted in House Bill 579 of 2026",
+    "url": "https://billstatus.ls.state.ms.us/documents/2026/pdf/HB/0500-0599/HB0579IN.pdf",
+    "dated": "January 2026. The bill, which only reprinted current law, died"
+   },
+   "how": "official",
+   "asks": "The law sets up this list. Whether it is running now wasn't checked."
+  },
+  {
+   "id": "ms-gsa",
+   "state": "MS",
+   "gov": null,
+   "entity": "municipality",
+   "use": "rule",
+   "path": "federal",
+   "name": "GSA contracts, for large cities",
+   "covers": "Supplies and equipment from the federal General Services Administration, without advertising.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": "Only cities over 100,000 people",
+   "conditions": [
+    {
+     "text": "The price must be under the state contract's. With no state contract, it must be 10 percent under the latest comparable price.",
+     "quote": "so long as the purchase price of such articles is below the purchase price of similar articles on a state contract",
+     "cite": "Miss. Code § 31-7-59(1)"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "from the General Services Administration of the United States of America, without advertising for bids, any and all articles of supplies and equipment necessary for the operation of said municipality",
+   "cite": "Miss. Code § 31-7-59(1)",
+   "source": {
+    "label": "Mississippi Code, title 31, chapter 7, as reprinted in House Bill 579 of 2026",
+    "url": "https://billstatus.ls.state.ms.us/documents/2026/pdf/HB/0500-0599/HB0579IN.pdf",
+    "dated": "January 2026. The bill, which only reprinted current law, died"
+   },
+   "how": "official",
+   "asks": "Only Jackson has been near this size. Check the latest census count."
+  },
+  {
+   "id": "ms-term60",
+   "state": "MS",
+   "gov": null,
+   "entity": null,
+   "use": "term",
+   "path": "change",
+   "name": "Contracts of up to five years",
+   "covers": "How long a purchase, equipment or construction contract can run.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "may be let for periods of not more than sixty (60) months in advance,",
+   "cite": "Miss. Code § 31-7-13(n)(i)",
+   "source": {
+    "label": "Mississippi Code, title 31, chapter 7, as reprinted in House Bill 579 of 2026",
+    "url": "https://billstatus.ls.state.ms.us/documents/2026/pdf/HB/0500-0599/HB0579IN.pdf",
+    "dated": "January 2026. The bill, which only reprinted current law, died"
    },
    "how": "official",
    "asks": null
@@ -51585,6 +53251,798 @@
    "asks": "Agora read this in the guide the state university writes for cities, not in the code itself. The attorney general has said this law comes before the general city purchasing law for electric systems."
   },
   {
+   "id": "tn-county-state",
+   "state": "TN",
+   "gov": null,
+   "entity": "county",
+   "use": "rule",
+   "path": "state",
+   "name": "State contracts",
+   "covers": "Goods and services on the state's contracts, with no advertising or bids.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "This holds whatever a private act, charter or general law says about bids.",
+     "quote": "without public advertisement or competitive soliciting, under the provisions of contracts or price agreements entered into by the central procurement office.",
+     "cite": "T.C.A. § 12-3-1201(b), as enacted in 2013"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "to purchase under the provisions of contracts or price agreements entered into by the Tennessee Department of General Services (TDGS) Central Procurement Office (CPO).",
+   "cite": "CTAS guide, citing T.C.A. § 12-3-1201",
+   "source": {
+    "label": "CTAS purchasing guide for counties, University of Tennessee",
+    "url": "https://www.ctas.tennessee.edu/eli/purchasing",
+    "dated": "December 25, 2026"
+   },
+   "how": "official",
+   "asks": "Agora read this in the guide the state university writes for counties, and in the 2013 act that wrote the section. Later changes to the code itself weren't read."
+  },
+  {
+   "id": "tn-county-federal",
+   "state": "TN",
+   "gov": null,
+   "entity": "county",
+   "use": "rule",
+   "path": "federal",
+   "name": "Federal contracts",
+   "covers": "Goods on GSA contracts, as far as federal law lets local governments use them.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "Never at more than the GSA contract price.",
+     "quote": "no purchase under this section shall be made at a price higher than that which is contained in the contract between the general services administration and the vendor affected.",
+     "cite": "T.C.A. § 12-3-1201(c), as enacted in 2013"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "County governments may purchase goods, except motor vehicles (other than those manufactured for a special purpose as defined in T.C.A. § 12-3-1208), under federal General Services Administration (GSA) contracts, but only to the extent permitted by federal law or regulations.",
+   "cite": "CTAS guide, citing T.C.A. § 12-3-1201",
+   "source": {
+    "label": "CTAS purchasing guide for counties, University of Tennessee",
+    "url": "https://www.ctas.tennessee.edu/eli/purchasing",
+    "dated": "December 25, 2026"
+   },
+   "how": "official",
+   "asks": "Agora read this in the guide the state university writes for counties, and in the 2013 act that wrote the section. Later changes to the code itself weren't read. GSA decides which of its contracts local governments may use."
+  },
+  {
+   "id": "tn-county-piggyback",
+   "state": "TN",
+   "gov": null,
+   "entity": "county",
+   "use": "rule",
+   "path": "piggyback",
+   "name": "Another Tennessee government's contract",
+   "covers": "Supplies, equipment and services on the terms of a contract another local government in Tennessee has made.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "The county orders and pays on its own, without the government that made the contract.",
+     "quote": "shall directly handle payment, refunds, returns,",
+     "cite": "T.C.A. § 12-3-1203(c)(1), as enacted in 2013"
+    }
+   ],
+   "limits": [
+    {
+     "text": "Not for new motor vehicles, unless they are made for a special purpose, such as school buses and ambulances.",
+     "quote": "New motor vehicles (except special purpose vehicles such as school buses and ambulances) and purchases related to transportation infrastructure projects are excluded.",
+     "cite": "CTAS guide, citing T.C.A. § 12-3-1203"
+    },
+    {
+     "text": "Not for road, bridge or tunnel projects.",
+     "quote": "projects for the construction or improvement of streets, highways, bridges, tunnels, or any roadway related facility.",
+     "cite": "T.C.A. § 12-3-1203(c)(2)(B), as enacted in 2013"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "may purchase supplies, goods, equipment, and services under the same terms as contracts or price agreements entered into by any other local governmental unit of this state.",
+   "cite": "CTAS guide, citing T.C.A. § 12-3-1203",
+   "source": {
+    "label": "CTAS purchasing guide for counties, University of Tennessee",
+    "url": "https://www.ctas.tennessee.edu/eli/purchasing",
+    "dated": "December 25, 2026"
+   },
+   "how": "official",
+   "asks": "Agora read this in the guide the state university writes for counties, and in the 2013 act that wrote the section. Later changes to the code itself weren't read."
+  },
+  {
+   "id": "tn-county-other",
+   "state": "TN",
+   "gov": null,
+   "entity": "county",
+   "use": "rule",
+   "path": "interlocal",
+   "name": "Another local government buys for you",
+   "covers": "Supplies, equipment and services another local government buys at the county's request.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "The government that buys only has to follow its own purchasing rules.",
+     "quote": "it shall be sufficient for those purposes that the purchasing entity comply only with its own purchasing requirements.",
+     "cite": "T.C.A. § 12-3-1203(a)(3), as enacted in 2013"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "This statute also authorizes counties and other governmental entities to make purchases on behalf of each other as long as the statutory requirements are met.",
+   "cite": "CTAS guide, citing T.C.A. § 12-3-1203",
+   "source": {
+    "label": "CTAS purchasing guide for counties, University of Tennessee",
+    "url": "https://www.ctas.tennessee.edu/eli/purchasing",
+    "dated": "December 25, 2026"
+   },
+   "how": "official",
+   "asks": "Agora read this in the guide the state university writes for counties, and in the 2013 act that wrote the section. Later changes to the code itself weren't read."
+  },
+  {
+   "id": "tn-county-coop",
+   "state": "TN",
+   "gov": null,
+   "entity": "county",
+   "use": "rule",
+   "path": "coop",
+   "name": "Co-op with other Tennessee governments",
+   "covers": "A joint purchase of supplies, services or construction with other local governments in Tennessee.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "may participate in, sponsor, conduct or administer an in-state cooperative purchasing agreement for procurement of any supplies, services, or construction.",
+   "cite": "CTAS guide, citing T.C.A. § 12-3-1205",
+   "source": {
+    "label": "CTAS purchasing guide for counties, University of Tennessee",
+    "url": "https://www.ctas.tennessee.edu/eli/purchasing",
+    "dated": "December 25, 2026"
+   },
+   "how": "official",
+   "asks": "Agora read this in the guide the state university writes for counties, and in the 2013 act that wrote the section. Later changes to the code itself weren't read."
+  },
+  {
+   "id": "tn-county-master",
+   "state": "TN",
+   "gov": null,
+   "entity": "county",
+   "use": "rule",
+   "path": "coop",
+   "name": "National co-op contracts",
+   "covers": "Goods, supplies, services and equipment on a co-op's master agreement or with governments in other states.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "A government advertised, evaluated and awarded the contract competitively, and opened it to others.",
+     "quote": "constitutes competitive bidding and were advertised, evaluated, and awarded by a governmental entity and made available for use by other governmental entities.",
+     "cite": "T.C.A. § 12-3-1205(b)(1), as enacted in 2013"
+    }
+   ],
+   "limits": [
+    {
+     "text": "Not for construction, architects, engineers, construction materials, fuel or ordinary new vehicles. Upkeep of existing buildings is allowed.",
+     "quote": "be used for purchasing motor vehicles other than special purpose vehicles; construction, architectural, and engineering services; construction materials; fuel, fuel products and lubricating oils.",
+     "cite": "CTAS guide, citing T.C.A. § 12-3-1205"
+    }
+   ],
+   "approver": {
+    "text": "The county commission approves the master agreement.",
+    "quote": "The master agreement for out-of-state cooperatives must be approved by the local legislative body",
+    "cite": "CTAS guide, citing T.C.A. § 12-3-1205"
+   },
+   "papers": [
+    {
+     "text": "Keep the documents that show the lead government followed its own buying rules.",
+     "quote": "shall acquire and maintain documentation that the purchasing entity or entities that procured the bid complied with its own purchasing requirements.",
+     "cite": "T.C.A. § 12-3-1205(b)(2), as enacted in 2013"
+    }
+   ],
+   "quote": "may participate in, sponsor, conduct, or administer a cooperative purchasing agreement with one or more other governmental entities outside",
+   "cite": "CTAS guide, citing T.C.A. § 12-3-1205",
+   "source": {
+    "label": "CTAS purchasing guide for counties, University of Tennessee",
+    "url": "https://www.ctas.tennessee.edu/eli/purchasing",
+    "dated": "December 25, 2026"
+   },
+   "how": "official",
+   "asks": "Agora read this in the guide the state university writes for counties, and in the 2013 act that wrote the section. Later changes to the code itself weren't read."
+  },
+  {
+   "id": "tn-county-used",
+   "state": "TN",
+   "gov": null,
+   "entity": "county",
+   "use": "rule",
+   "path": "exempt",
+   "name": "Secondhand goods from a private seller",
+   "covers": "Used items from any person or company.",
+   "things": [
+    "used equipment",
+    "used vehicles",
+    "used trucks",
+    "used cars",
+    "secondhand goods"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "The price can be at most 5 percent over the top of the documented value.",
+     "quote": "the price is not more than 5% higher than the highest value of the documented range.",
+     "cite": "CTAS guide, citing T.C.A. § 12-3-1202"
+    }
+   ],
+   "approver": null,
+   "papers": [
+    {
+     "text": "A listing in a national publication or a licensed appraisal shows the value.",
+     "quote": "through a listing in a nationally-recognized publication or through an appraisal by a licensed appraiser",
+     "cite": "CTAS guide, citing T.C.A. § 12-3-1202"
+    }
+   ],
+   "quote": "from private individuals and entities without public advertisement and competitive bidding as long as the purchasing government documents the general range of value of the item",
+   "cite": "CTAS guide, citing T.C.A. § 12-3-1202",
+   "source": {
+    "label": "CTAS purchasing guide for counties, University of Tennessee",
+    "url": "https://www.ctas.tennessee.edu/eli/purchasing",
+    "dated": "December 25, 2026"
+   },
+   "how": "official",
+   "asks": "Agora read this in the guide the state university writes for counties, and in the 2013 act that wrote the section. Later changes to the code itself weren't read."
+  },
+  {
+   "id": "tn-county-usedgov",
+   "state": "TN",
+   "gov": null,
+   "entity": "county",
+   "use": "rule",
+   "path": "interlocal",
+   "name": "Secondhand goods from another government",
+   "covers": "Used items from a federal, state or local government.",
+   "things": [
+    "used equipment",
+    "used vehicles",
+    "used trucks",
+    "used cars",
+    "secondhand goods"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "from any federal, state, or local governmental unit without public advertisement or competitive solicitations.",
+   "cite": "CTAS guide, citing T.C.A. § 12-3-1202",
+   "source": {
+    "label": "CTAS purchasing guide for counties, University of Tennessee",
+    "url": "https://www.ctas.tennessee.edu/eli/purchasing",
+    "dated": "December 25, 2026"
+   },
+   "how": "official",
+   "asks": "Agora read this in the guide the state university writes for counties, and in the 2013 act that wrote the section. Later changes to the code itself weren't read."
+  },
+  {
+   "id": "tn-county-auction",
+   "state": "TN",
+   "gov": null,
+   "entity": "county",
+   "use": "rule",
+   "path": "exempt",
+   "name": "Public auctions",
+   "covers": "New or used goods bought at a publicly advertised auction.",
+   "things": [
+    "auction"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "The county commission must have written procedures for it.",
+     "quote": "This law requires the county legislative body to establish written procedures to govern purchases at public auctions.",
+     "cite": "CTAS guide, citing T.C.A. § 12-2-421"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [
+    {
+     "text": "A report to the commission of what was bought, where, from whom and for how much.",
+     "quote": "the statute requires that the purchasing official report the following information to the county legislative body:",
+     "cite": "CTAS guide, citing T.C.A. § 12-2-421"
+    }
+   ],
+   "quote": "at publicly advertised auctions without public advertisement and competitive bidding.",
+   "cite": "CTAS guide, citing T.C.A. § 12-2-421",
+   "source": {
+    "label": "CTAS purchasing guide for counties, University of Tennessee",
+    "url": "https://www.ctas.tennessee.edu/eli/purchasing",
+    "dated": "December 25, 2026"
+   },
+   "how": "official",
+   "asks": "Agora read this in the guide the state university writes for counties, not in the code itself."
+  },
+  {
+   "id": "tn-county-prof",
+   "state": "TN",
+   "gov": null,
+   "entity": "county",
+   "use": "rule",
+   "path": "professional",
+   "name": "Professional services",
+   "covers": "Legal, financial, insurance, educational consulting and similar professional work, chosen on competence and integrity.",
+   "things": [
+    "attorneys",
+    "legal services",
+    "financial advisor",
+    "fiscal agent",
+    "insurance producer",
+    "educational consultant"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "shall not be based upon competitive solicitations, but shall be awarded on the basis of recognized competence and integrity.",
+   "cite": "CTAS guide, citing T.C.A. § 12-3-1209",
+   "source": {
+    "label": "CTAS purchasing guide for counties, University of Tennessee",
+    "url": "https://www.ctas.tennessee.edu/eli/purchasing",
+    "dated": "December 25, 2026"
+   },
+   "how": "official",
+   "asks": "Agora read this in the guide the state university writes for counties, and in the 2013 act that wrote the section. Later changes to the code itself weren't read."
+  },
+  {
+   "id": "tn-county-design",
+   "state": "TN",
+   "gov": null,
+   "entity": "county",
+   "use": "rule",
+   "path": "professional",
+   "name": "Architects and engineers",
+   "covers": "Design work, chosen on qualifications and then priced by negotiation.",
+   "things": [
+    "architects",
+    "engineers"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "The price is negotiated with the firm chosen.",
+     "quote": "A fair and reasonable price is to be negotiated",
+     "cite": "CTAS guide, citing T.C.A. § 12-4-107"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "provides for procurement by a request for qualifications/experience process and selection of a “firm deemed to be qualified to provide the services required.”",
+   "cite": "CTAS guide, citing T.C.A. § 12-4-107",
+   "source": {
+    "label": "CTAS purchasing guide for counties, University of Tennessee",
+    "url": "https://www.ctas.tennessee.edu/eli/purchasing",
+    "dated": "December 25, 2026"
+   },
+   "how": "official",
+   "asks": "Agora read this in the guide the state university writes for counties, and in the 2013 act that wrote the section. Later changes to the code itself weren't read. A county already working well with a qualified firm can widen that firm's work without these steps."
+  },
+  {
+   "id": "tn-county-energy",
+   "state": "TN",
+   "gov": null,
+   "entity": "county",
+   "use": "rule",
+   "path": "professional",
+   "name": "Energy savings work",
+   "covers": "A contract that joins engineering and equipment to cut energy costs in public buildings.",
+   "things": [
+    "energy savings contract",
+    "energy-related services"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "must be awarded on the same basis as professional services.",
+   "cite": "CTAS guide, citing T.C.A. § 12-4-110",
+   "source": {
+    "label": "CTAS purchasing guide for counties, University of Tennessee",
+    "url": "https://www.ctas.tennessee.edu/eli/purchasing",
+    "dated": "December 25, 2026"
+   },
+   "how": "official",
+   "asks": "Agora read this in the guide the state university writes for counties, not in the code itself."
+  },
+  {
+   "id": "tn-county-insurance",
+   "state": "TN",
+   "gov": null,
+   "entity": "county",
+   "use": "rule",
+   "path": "exempt",
+   "name": "Insurance through a counties' or cities' association",
+   "covers": "Insurance from the local government pool, or a plan approved by an organization that represents local governments.",
+   "things": [
+    "liability insurance",
+    "insurance"
+   ],
+   "min": null,
+   "max": null,
+   "only": "Only insurance from such a pool or plan",
+   "conditions": [],
+   "limits": [
+    {
+     "text": "Any other insurance follows the usual bid laws.",
+     "quote": "When purchasing other insurance, counties must follow applicable competitive bidding laws.",
+     "cite": "CTAS guide, citing Op. Tenn. Att’y Gen. 13-65"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "without competitive bidding from the local government insurance pool or any other plan authorized and approved by any organization of governmental entities representing cities, counties, or other governmental entities,",
+   "cite": "CTAS guide, citing T.C.A. §§ 29-20-401 and 29-20-407",
+   "source": {
+    "label": "CTAS purchasing guide for counties, University of Tennessee",
+    "url": "https://www.ctas.tennessee.edu/eli/purchasing",
+    "dated": "December 25, 2026"
+   },
+   "how": "official",
+   "asks": "Agora read this in the guide the state university writes for counties, not in the code itself."
+  },
+  {
+   "id": "tn-county-fuel",
+   "state": "TN",
+   "gov": null,
+   "entity": "county",
+   "use": "rule",
+   "path": "exempt",
+   "name": "Bulk gasoline and diesel",
+   "covers": "Gasoline or diesel bought in bulk on the open market.",
+   "things": [
+    "gasoline",
+    "diesel",
+    "diesel fuel",
+    "fuel"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Get three documented quotes whenever possible.",
+     "quote": "whenever possible, obtain at least three documented quotes.",
+     "cite": "CTAS guide, citing T.C.A. § 12-3-1214"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "to purchase gasoline or diesel fuel in bulk amounts in the open market without public advertisement or competitive bidding",
+   "cite": "CTAS guide, citing T.C.A. § 12-3-1214",
+   "source": {
+    "label": "CTAS purchasing guide for counties, University of Tennessee",
+    "url": "https://www.ctas.tennessee.edu/eli/purchasing",
+    "dated": "December 25, 2026"
+   },
+   "how": "official",
+   "asks": "Agora read this in the guide the state university writes for counties, not in the code itself."
+  },
+  {
+   "id": "tn-county-gas",
+   "state": "TN",
+   "gov": null,
+   "entity": "county",
+   "use": "rule",
+   "path": "exempt",
+   "name": "Natural gas, propane and electric power",
+   "covers": "A contract for natural gas, propane or electric power, to resell or for the government's own use.",
+   "things": [
+    "natural gas",
+    "propane",
+    "electricity"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "any contract for the purchase for resale or municipal use of natural gas, propane gas or electric power may be made without complying with competitive bidding requirements.",
+   "cite": "CTAS guide, citing T.C.A. § 7-51-910",
+   "source": {
+    "label": "CTAS purchasing guide for counties, University of Tennessee",
+    "url": "https://www.ctas.tennessee.edu/eli/purchasing",
+    "dated": "December 25, 2026"
+   },
+   "how": "official",
+   "asks": "Agora read this in the guide the state university writes for counties, not in the code itself. The words say municipal use. Ask the county attorney whether a county counts."
+  },
+  {
+   "id": "tn-county-sole",
+   "state": "TN",
+   "gov": null,
+   "entity": "county",
+   "use": "rule",
+   "path": "sole_source",
+   "name": "Only one source",
+   "covers": "Goods or services that only one source sells, or a proprietary product.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": "Only counties under the County Purchasing Law of 1983",
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [
+    {
+     "text": "A record of the items, the amount and the seller goes to the county mayor and the commission.",
+     "quote": "this information must be reported to the county mayor and the county legislative body.",
+     "cite": "CTAS guide, citing T.C.A. § 5-14-204"
+    }
+   ],
+   "quote": "Goods or services which may not be procured by competitive means because of a single source or because of a proprietary product;",
+   "cite": "CTAS guide, citing T.C.A. § 5-14-204",
+   "source": {
+    "label": "CTAS purchasing guide for counties, University of Tennessee",
+    "url": "https://www.ctas.tennessee.edu/eli/purchasing",
+    "dated": "December 25, 2026"
+   },
+   "how": "official",
+   "asks": "Agora read this in the guide the state university writes for counties, not in the code itself. Which purchasing law a county follows is in the guide's table, by county."
+  },
+  {
+   "id": "tn-county-emergency",
+   "state": "TN",
+   "gov": null,
+   "entity": "county",
+   "use": "rule",
+   "path": "emergency",
+   "name": "Emergency purchase",
+   "covers": "Supplies, materials or equipment needed in an emergency.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": "Only counties under the County Purchasing Law of 1983",
+   "conditions": [],
+   "limits": [
+    {
+     "text": "Poor planning isn't an emergency.",
+     "quote": "these are not bona fide emergencies but poor management.",
+     "cite": "CTAS guide, on emergency purchases"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "Supplies, materials or equipment needed in an emergency situation, subject to reporting requirements of the county legislative body and the county mayor;",
+   "cite": "CTAS guide, citing T.C.A. § 5-14-204",
+   "source": {
+    "label": "CTAS purchasing guide for counties, University of Tennessee",
+    "url": "https://www.ctas.tennessee.edu/eli/purchasing",
+    "dated": "December 25, 2026"
+   },
+   "how": "official",
+   "asks": "Agora read this in the guide the state university writes for counties, not in the code itself. Which purchasing law a county follows is in the guide's table, by county. The 1957 law (§ 5-14-110), the 1981 law and the highway law each have their own emergency rule."
+  },
+  {
+   "id": "tn-county-nonprofit",
+   "state": "TN",
+   "gov": null,
+   "entity": "county",
+   "use": "rule",
+   "path": "interlocal",
+   "name": "Nonprofits that serve counties",
+   "covers": "Goods or services from a nonprofit created to supply counties.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": "Only counties under the County Purchasing Law of 1983",
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "the act also does not apply to purchases from nonprofit corporations, such as Local Government Data Processing Corporation (now Local Government Corporation), whose purpose is to provide goods or services specifically to counties.",
+   "cite": "CTAS guide, citing T.C.A. § 5-14-202",
+   "source": {
+    "label": "CTAS purchasing guide for counties, University of Tennessee",
+    "url": "https://www.ctas.tennessee.edu/eli/purchasing",
+    "dated": "December 25, 2026"
+   },
+   "how": "official",
+   "asks": "Agora read this in the guide the state university writes for counties, not in the code itself. Which purchasing law a county follows is in the guide's table, by county."
+  },
+  {
+   "id": "tn-county-57gov",
+   "state": "TN",
+   "gov": null,
+   "entity": "county",
+   "use": "rule",
+   "path": "interlocal",
+   "name": "Goods from another government",
+   "covers": "Materials, supplies and equipment from any federal, state or local government.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": "Only counties under the County Purchasing Law of 1957",
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "The county may purchase materials, supplies, commodities, and equipment from any federal, state, or local government unit or agency without conforming to the competitive bidding requirements.",
+   "cite": "CTAS guide, citing T.C.A. § 5-14-108",
+   "source": {
+    "label": "CTAS purchasing guide for counties, University of Tennessee",
+    "url": "https://www.ctas.tennessee.edu/eli/purchasing",
+    "dated": "December 25, 2026"
+   },
+   "how": "official",
+   "asks": "Agora read this in the guide the state university writes for counties, not in the code itself. Which purchasing law a county follows is in the guide's table, by county."
+  },
+  {
+   "id": "tn-county-57rates",
+   "state": "TN",
+   "gov": null,
+   "entity": "county",
+   "use": "rule",
+   "path": "exempt",
+   "name": "Services at a rate set by law",
+   "covers": "Services whose price a public authority sets.",
+   "things": [
+    "utility services",
+    "electricity service",
+    "water service"
+   ],
+   "min": null,
+   "max": null,
+   "only": "Only counties under the County Purchasing Law of 1957",
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Competitive bids are not required for services for which the rate or price is fixed by a public authority authorized by law to fix such rates or prices.",
+   "cite": "CTAS guide, citing T.C.A. § 5-14-108",
+   "source": {
+    "label": "CTAS purchasing guide for counties, University of Tennessee",
+    "url": "https://www.ctas.tennessee.edu/eli/purchasing",
+    "dated": "December 25, 2026"
+   },
+   "how": "official",
+   "asks": "Agora read this in the guide the state university writes for counties, not in the code itself. Which purchasing law a county follows is in the guide's table, by county."
+  },
+  {
+   "id": "tn-county-57perish",
+   "state": "TN",
+   "gov": null,
+   "entity": "county",
+   "use": "rule",
+   "path": "exempt",
+   "name": "Perishable goods",
+   "covers": "Perishable goods bought on the open market, where the county commission has exempted them.",
+   "things": [
+    "perishables",
+    "fresh food"
+   ],
+   "min": null,
+   "max": null,
+   "only": "Only counties under the County Purchasing Law of 1957",
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "The county commission exempts them by resolution.",
+    "quote": "The county legislative body, by resolution, may exempt perishable commodities",
+    "cite": "CTAS guide, citing T.C.A. § 5-14-108"
+   },
+   "papers": [],
+   "quote": "The county legislative body, by resolution, may exempt perishable commodities from sealed or competitive bidding requirements when they are purchased in the open market.",
+   "cite": "CTAS guide, citing T.C.A. § 5-14-108",
+   "source": {
+    "label": "CTAS purchasing guide for counties, University of Tennessee",
+    "url": "https://www.ctas.tennessee.edu/eli/purchasing",
+    "dated": "December 25, 2026"
+   },
+   "how": "official",
+   "asks": "Agora read this in the guide the state university writes for counties, not in the code itself. Which purchasing law a county follows is in the guide's table, by county."
+  },
+  {
+   "id": "tn-county-road-small",
+   "state": "TN",
+   "gov": null,
+   "entity": "county",
+   "use": "rule",
+   "path": "small",
+   "name": "Highway department, under $25,000",
+   "covers": "A county highway department's purchase under $25,000, without newspaper notice.",
+   "things": [],
+   "min": null,
+   "max": 24999.99,
+   "only": "Only highway departments under the County Uniform Highway Law",
+   "conditions": [],
+   "limits": [
+    {
+     "text": "Like items bought in lots count together over the fiscal year.",
+     "quote": "must be publicly advertised and competitively bid if the total purchase price of these items is expected to exceed $25,000 during the fiscal year.",
+     "cite": "CTAS guide, citing T.C.A. § 54-7-113(c)"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "Purchases of less than $25,000 may be made in the open market without newspaper notice, but must wherever possible be based on at least three competitive bids.",
+   "cite": "CTAS guide, citing T.C.A. § 54-7-113(c)",
+   "source": {
+    "label": "CTAS purchasing guide for counties, University of Tennessee",
+    "url": "https://www.ctas.tennessee.edu/eli/purchasing",
+    "dated": "December 25, 2026"
+   },
+   "how": "official",
+   "asks": "Agora read this in the guide the state university writes for counties, not in the code itself. This law doesn't apply in Shelby, Davidson, Knox or Hamilton counties, or where a private act or the 1957 or 1981 law governs the highway department."
+  },
+  {
+   "id": "tn-county-road-repair",
+   "state": "TN",
+   "gov": null,
+   "entity": "county",
+   "use": "rule",
+   "path": "exempt",
+   "name": "Repairs to road machinery",
+   "covers": "Repairs to heavy road or other heavy machinery that few shops can do.",
+   "things": [
+    "heavy machinery repair",
+    "road machinery repair",
+    "heavy equipment repair"
+   ],
+   "min": null,
+   "max": null,
+   "only": "Only highway departments under the County Uniform Highway Law",
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Repair of heavy road building machinery or other heavy machinery for which limited repair facilities are available need not be bid.",
+   "cite": "CTAS guide, citing T.C.A. § 54-7-113(c)",
+   "source": {
+    "label": "CTAS purchasing guide for counties, University of Tennessee",
+    "url": "https://www.ctas.tennessee.edu/eli/purchasing",
+    "dated": "December 25, 2026"
+   },
+   "how": "official",
+   "asks": "Agora read this in the guide the state university writes for counties, not in the code itself."
+  },
+  {
    "id": "txc-calamity",
    "state": "TX",
    "gov": null,
@@ -62017,27 +64475,27 @@
   {
    "state": "AR",
    "gov": null,
-   "text": "Arkansas: section 14-58-104, which the city purchasing law names as an exception to its bidding rule, is not reproduced in the audit guide, so the things a city may buy without bids by name are missing."
-  },
-  {
-   "state": "AR",
-   "gov": null,
-   "text": "Arkansas counties: the audit guide is for municipalities and reproduces no county purchasing law, so there are no county records. A Department of Finance and Administration notice of December 31, 2024 says the figure in sections 14-22-102 and 14-22-104 rose from $35,000 to $42,921 on January 1, 2025, but Agora has not read those sections or the county exemptions."
-  },
-  {
-   "state": "AR",
-   "gov": null,
-   "text": "Arkansas: section 22-9-203 on public construction is cited in the guide but not reproduced, so no construction figure is given."
-  },
-  {
-   "state": "AR",
-   "gov": null,
-   "text": "Arkansas: nothing in the two documents covers professional services, sole source, emergencies as such, cooperative buying, state contracts open to cities, another government's contract, federal contracts, interlocal agreements, preferences or contract changes."
-  },
-  {
-   "state": "AR",
-   "gov": null,
    "text": "Arkansas: a city may buy by reverse Internet auction under an ordinance (section 14-58-303(c)), but that is a form of competition, so it is not a record. Section 14-54-302 lets a city buy real estate but does not say whether bids are needed, so it is not one either."
+  },
+  {
+   "state": "AR",
+   "gov": null,
+   "text": "Arkansas § 14-58-104 as it stands today, which lists what a city may buy without bids: only its 2009 wording was read. The current list is longer, and is known to include co-op purchases approved by resolution."
+  },
+  {
+   "state": "AR",
+   "gov": null,
+   "text": "Arkansas § 14-58-105, an exception to the public construction bid law: not read."
+  },
+  {
+   "state": "AR",
+   "gov": null,
+   "text": "Arkansas: how a city or county joins a state contract other than the state's paper program. The law tells the state to promote its contracts to them (§ 19-61-207) and sets no steps for them in what was read."
+  },
+  {
+   "state": "AR",
+   "gov": null,
+   "text": "Arkansas: whether a first-class city's $42,921 bid limit or the $50,000 limit for public improvements governs building work between the two. The sections read don't say."
   },
   {
    "state": "AZ",
@@ -62412,22 +64870,22 @@
   {
    "state": "GA",
    "gov": null,
-   "text": "Georgia O.C.G.A. § 36-91-22 as a whole: only subsections (a) and (g) were read, in HB 137 of 2025. The other subsections cover emergencies, one supplier, inmate labor and federal money."
-  },
-  {
-   "state": "GA",
-   "gov": null,
-   "text": "Georgia O.C.G.A. § 36-91-20 after 2017: not read."
-  },
-  {
-   "state": "GA",
-   "gov": null,
    "text": "Georgia sets no statewide bid amount for goods in what was read. Each city's or county's own code does."
   },
   {
    "state": "GA",
    "gov": null,
    "text": "Georgia O.C.G.A. title 50, chapter 5 (buying on state contracts): not read."
+  },
+  {
+   "state": "GA",
+   "gov": null,
+   "text": "Georgia O.C.G.A. § 36-91-20 as it stands today: read in its 2017 edition, with the 2018 and 2019 changes to subsection (b)(1), which put public works notices on the state's procurement registry."
+  },
+  {
+   "state": "GA",
+   "gov": null,
+   "text": "Georgia O.C.G.A. § 36-91-22 as it stands today: only subsections (a) and (g) were read, in HB 137 of 2025. The other subsections cover emergencies, one supplier, inmate labor and federal money."
   },
   {
    "state": "HI",
@@ -62962,62 +65420,7 @@
   {
    "state": "MS",
    "gov": null,
-   "text": "Mississippi: the code itself was not read (Miss. Code 31-7-1 and the sections after it). Every record comes from the state purchasing office's Procurement Manual, effective September 8, 2026, which mostly binds state agencies and says the statute wins where the two differ."
-  },
-  {
-   "state": "MS",
-   "gov": null,
-   "text": "Mississippi: the list of exemptions in Miss. Code 31-7-13(m) was not found. The manual only points to it, apart from state contracts, approved co-op contracts, single source items and undercover equipment. That list is the first thing to read next."
-  },
-  {
-   "state": "MS",
-   "gov": null,
    "text": "Mississippi: the manual has its own list of things exempt from bids (section 3.101.02: freight, postage, workers compensation insurance, utilities, items for resale, live animals, textbooks, library books, artwork, subscriptions, purchases from Mississippi Industries for the Blind). It is a rule for state agencies, and the manual says its rules do not apply to cities and counties, so none of these is recorded except property from state agencies."
-  },
-  {
-   "state": "MS",
-   "gov": null,
-   "text": "Mississippi: the steps for a local emergency purchase (Miss. Code 31-7-13(k)) are named in the manual but not printed, including who approves and what goes in the minutes."
-  },
-  {
-   "state": "MS",
-   "gov": null,
-   "text": "Mississippi: no local rule was found on professional services such as engineers, architects, attorneys and auditors. The manual's rules on them are for state agencies."
-  },
-  {
-   "state": "MS",
-   "gov": null,
-   "text": "Mississippi: no separate dollar limit for local public works or construction was found, and the manual does not say whether the $5,000 and $75,000 limits cover ordinary services."
-  },
-  {
-   "state": "MS",
-   "gov": null,
-   "text": "Mississippi: garbage, solid waste and sewage collection or disposal contracts over $75,000 need an advertised request for proposals (Procurement Manual 10.111.01), so they are not a way around bids. What applies at $75,000 or less is not stated."
-  },
-  {
-   "state": "MS",
-   "gov": null,
-   "text": "Mississippi: the index lists Miss. Code 31-7-59 as letting municipalities over 100,000 people buy from GSA, but gives no terms, so there is no federal record."
-  },
-  {
-   "state": "MS",
-   "gov": null,
-   "text": "Mississippi: the index lists Miss. Code 31-9-9 as waiving bid laws for purchases from the Office of Surplus Property, and 19-13-19 for counties buying surplus road equipment from the federal government. The terms are not printed, so neither is recorded."
-  },
-  {
-   "state": "MS",
-   "gov": null,
-   "text": "Mississippi: the index also names sections on buying dogs (19-5-3 for counties, 21-21-5 for city police), energy efficiency services (31-7-14), interlocal agreements (17-13-1), local rentals (31-8-3), county central purchasing (31-7-101) and lease-purchase (31-7-13(e)). None is explained for local governments."
-  },
-  {
-   "state": "MS",
-   "gov": null,
-   "text": "Mississippi: change orders (31-7-13(g)), price adjustment clauses (31-7-13(i)) and the 60-month limit (31-7-13(n)) are named in the index without the rules for cities and counties."
-  },
-  {
-   "state": "MS",
-   "gov": null,
-   "text": "Mississippi: no set-aside that lets a city or county buy from workshops for the blind or prison industries without bids was found."
   },
   {
    "state": "MS",
@@ -63028,6 +65431,21 @@
    "state": "MS",
    "gov": null,
    "text": "Mississippi: two local preferences were left out because they still need bids: a dealer in the same county can win a vehicle bid if within 3 percent of invoice cost (7.102.02(2)), and certified purchasing offices can award bids on best value (2.104)."
+  },
+  {
+   "state": "MS",
+   "gov": null,
+   "text": "Mississippi: changes the legislature made in 2026. The text read is a bill that reprinted the law in January 2026. Bills to raise the $5,000 and $75,000 limits were introduced that year, and the state's September 2026 manual still prints the old amounts."
+  },
+  {
+   "state": "MS",
+   "gov": null,
+   "text": "Mississippi: professional services such as engineers, architects, attorneys and auditors. Miss. Code § 31-7-13 covers goods, printing, waste contracts, public construction and rentals, and doesn't name them. No other local rule was found."
+  },
+  {
+   "state": "MS",
+   "gov": null,
+   "text": "Mississippi: §§ 31-9-9 and 19-13-19 (surplus property from the state and federal governments), 19-5-3 and 21-21-5 (dogs), 17-13-1 on (interlocal agreements), and the county purchasing law at 31-7-101: not read."
   },
   {
    "state": "MT",
@@ -63607,17 +66025,17 @@
   {
    "state": "TN",
    "gov": null,
-   "text": "Tennessee Code §§ 12-3-1201 to 12-3-1215 other than § 12-3-1212, and § 12-4-107: read only through the guide."
-  },
-  {
-   "state": "TN",
-   "gov": null,
-   "text": "Tennessee county purchasing laws beyond the sections the 2024 act changed (title 5, chapter 14, and private acts): not read."
-  },
-  {
-   "state": "TN",
-   "gov": null,
    "text": "Tennessee city charters and ordinances: none has been read. Since 2024 each city has to set its own bid limit."
+  },
+  {
+   "state": "TN",
+   "gov": null,
+   "text": "Tennessee Code §§ 12-3-1201 to 12-3-1209 and § 12-4-107 as they stand today: read as enacted in 2013 and in the University of Tennessee's December 2026 guides for cities and counties. The guides show later changes, such as fuel being left out of national co-op contracts."
+  },
+  {
+   "state": "TN",
+   "gov": null,
+   "text": "Tennessee county purchasing laws themselves (title 5, chapters 14 and 21, § 54-7-113, and private acts): read only through the guide for counties, apart from the sections the 2024 act changed. About 20 counties buy under a private act or a charter, and none of those has been read."
   },
   {
    "state": "TX",

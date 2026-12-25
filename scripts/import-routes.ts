@@ -62,6 +62,8 @@ const pdfText = (file: string) => {
   const text = execFileSync("pdftotext", ["-layout", file, "-"], { encoding: "utf8", maxBuffer: 1 << 26, stdio: ["ignore", "pipe", "ignore"] }).replace(PAGE_LINES, "");
   // Georgia prints a number beside every line of a bill.
   if (/^\s*\d+ +LC \d+ \d+/m.test(text)) return text.replace(/^ *\d{1,3} +/gm, "");
+  // So does Mississippi, with a footer on every page.
+  if (/^\s*H\. B\. No\. \d+ +\*HR/m.test(text)) return text.replace(/^\f?\s*(H\. B\. No\. \d+ .*|\d\d\/HR\S+.*|PAGE \d+ .*)$/gm, "").replace(/^\f?\s*\d{4,5}(?= {2,}|$)/gm, "");
   return /^\s*Sec\.A\d/m.test(text) ? text.replace(/(?<=[.);:])A{1,2}(?=\S)/g, " ").replace(/ (?=’)/g, "") : text;
 };
 const texts = new Map<string, string | null>();

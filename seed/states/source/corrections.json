@@ -136,8 +136,48 @@
   "threshold_source": "T.C.A. § 12-3-1212, as rewritten by Public Chapter 513 of 2024",
   "detail": [
    [
+    "**[mirror, as of Jan. 2, 2024; later amendments not ruled out]** ([FindLaw](https://codes.findlaw.com/tn/title-12-public-property-printing-and-contracts/tn-code-sect-12-3-1205/))",
+    "([Public Chapter 403 of 2013](https://publications.tnsosfiles.com/acts/108/pub/pc0403.pdf), which wrote the section; [UT CTAS, December 2026](https://www.ctas.tennessee.edu/eli/purchasing))"
+   ],
+   [
     "three written quotes are required above 40% of the adopted threshold **[mirror]** ([§ 12-3-1212](https://law.counselstack.com/statute/tn/12-3-1212); [UT CTAS]",
     "three written quotes are required above 40% of the adopted threshold. Public Chapter 513 of 2024 took the old $2,500 default out of the city law, so each city has to set its own by ordinance. The same act has §§ 6-56-305 (cities) and 5-14-205 (counties) ask for three competitive bids wherever possible under the threshold, with no lowest amount ([2024 act](https://legiscan.com/TN/text/HB0284/id/2961191/Tennessee-2023-HB0284-Chaptered.pdf); [UT CTAS]"
+   ]
+  ],
+  "local": "Express, T.C.A. § 12-3-1205(b)",
+  "agreement": "Governing-body resolution accepting the master agreement; documentation on file"
+ },
+ "AR": {
+  "local": "Express: § 19-61-802 for any county or city; § 14-22-106(21) with a quorum court resolution; § 14-58-104(20) with a council resolution [mirror]",
+  "schools": "§ 19-61-802, formerly § 19-11-249",
+  "agreement": "Resolution of the quorum court; of the city council [mirror]",
+  "threshold_source": "Ark. Code § 14-22-104; DFA adjustment notice; ADE memo",
+  "detail": [
+   [
+    "under § 14-22-106 **[mirror]** ([Counsel Stack](https://law.counselstack.com/statute/ar/14-22-106)).",
+    "under § 14-22-106(20) and (21) ([State Library's print of the law, 2025 edition](https://media.ark.org/statelibrary/AR-Public-Library-Laws-Annotated-2025-2026.pdf)). The state procurement law also lets any county, city or town join a cooperative purchasing agreement, under § 19-61-802, and it asks for no resolution. Construction bought that way is capped at $1,000,000 a year, adjusted each July ([state compilation](https://sas.arkansas.gov/wp-content/uploads/Procurement-Laws-and-Rules-Compilation-2026v.pdf))."
+   ],
+   [
+    "authority rests on the state code's § 19-11-249, and the definition confirming school coverage was not read **[mirror]** ([§ 19-11-249](https://law.counselstack.com/statute/ar/19-11-249)).",
+    "authority rests on the state code's § 19-61-802, which was § 19-11-249 until the law was renumbered. Its definition of a local public procurement unit takes in public educational institutions and any other subdivision of the state (§ 19-61-801(4))."
+   ]
+  ]
+ },
+ "MS": {
+  "schools": "Same: school boards are governing authorities, § 31-7-1(b)",
+  "formal_bid": "Over $75,000",
+  "detail": [
+   [
+    "([SB2298 reprint](https://billstatus.ls.state.ms.us/documents/2025/pdf/SB/2200-2299/SB2298SG.pdf))",
+    "([HB 579 of 2026, a bill that reprinted the law and died](https://billstatus.ls.state.ms.us/documents/2026/pdf/HB/0500-0599/HB0579IN.pdf))"
+   ],
+   [
+    "That districts are \"governing authorities\" under § 31-7-1 is **[unverified]**.",
+    "The governing boards of all school districts are \"governing authorities\" under § 31-7-1(b)."
+   ],
+   [
+    "A 2026 bill to raise the $5,000 floor died; several other 2026 bills touching the section could not be retrieved, so the tiers are **[currency unconfirmed]** past mid-2025.",
+    "These were read in the law as it stood in January 2026. The state's own manual still gave the same amounts in September 2026. A 2026 bill to raise the $5,000 floor died."
    ]
   ]
  }

@@ -70,5 +70,75 @@
     "sealed bids or proposals above (13-1-125)"
    ]
   ]
+ },
+ "AK": {
+  "local": "Express, AS 36.30.700",
+  "agreement": "Agreement among participants",
+  "detail": [
+   [
+    "with external procurement activities **[mirror, current only to 2007]** ([AS 36.30.700](https://touchngo.com/lglcntr/akstats/Statutes/Title36/Chapter30/Section700.htm)); the definitions include municipalities and out-of-state buying organizations **[mirror, as of Jan. 1, 2025]** ([AS 36.30.790](https://codes.findlaw.com/ak/title-36-public-contracts/ak-st-sect-36-30-790/)).",
+    "with external procurement activities; § 36.30.790 includes municipalities, out-of-state buying organizations and federal agencies ([AS 36.30.700 to 36.30.790](https://www.akleg.gov/basis/statutes.asp#36.30.700)). § 36.30.710 lets one government use another's supplies or services by agreement."
+   ]
+  ]
+ },
+ "GA": {
+  "formal_bid": "No state goods threshold [unverified]; public works and road contracts at $250,000",
+  "threshold_source": "O.C.G.A. § 36-91-22; §§ 32-4-63, 32-4-113; HB 137 (2025)",
+  "detail": [
+   [
+    "the threshold read in statute was $100,000 **[mirror, 2019 code]**, and HB 137 reportedly raised it, along with road and school thresholds, to **$250,000** effective July 1, 2025 **[secondary: one law-firm summary; enrolled bill not read]** ([Nelson Mullins](https://www.nelsonmullins.com/insights/insights/georgia-construction-law-2025-legislative-year-in-review)).",
+    "HB 137 of 2025 raised the threshold from $100,000 to **$250,000**, and the limit for negotiated county and city road contracts from $200,000 to $250,000, with two estimates over $20,000 ([HB 137 as passed](https://www.legis.ga.gov/api/legislation/document/20252026/238483)). It took effect July 1, 2025 **[secondary]** ([Nelson Mullins](https://www.nelsonmullins.com/insights/insights/georgia-construction-law-2025-legislative-year-in-review))."
+   ]
+  ]
+ },
+ "KS": {
+  "formal_bid": "Schools over $20,000; county construction over $100,000; $2,000 or more in counties with a purchasing officer; first-class city improvements over $2,000; other goods not found",
+  "quotes": "Three bids when possible, from $2,000, in counties with a purchasing officer",
+  "threshold_source": "K.S.A. 72-1151, 19-214, 19-260b, 13-1017",
+  "detail": [
+   [
+    "Counties: public letting for buildings, roads and bridges; the Revisor's page still showed $25,000 on the research date, but 2026 Session Laws ch. 64 raises it to **more than $100,000**, effective on publication in the statute book **[currency unconfirmed: effective date inferred, online code not yet updated]** ([2026 ch. 64](https://kssos.org/publications/sessionlaws/2026/Chapter-64-HB-2571.html)). County and city goods thresholds: none found, not confirmed.",
+    "Counties: public letting for buildings, roads and bridges over **$100,000** since July 1, 2026 ([K.S.A. 19-214](https://ksrevisor.gov/statutes/chapters/ch19/019_002_0014.html)). A county with a purchasing officer takes competitive bids from **$2,000**, three when reasonably possible ([K.S.A. 19-260b](https://ksrevisor.gov/statutes/chapters/ch19/019_002_0060b.html)). Cities of the first class: sealed proposals for public improvements over **$2,000** ([K.S.A. 13-1017](https://ksrevisor.gov/statutes/chapters/ch13/013_010_0017.html)). No threshold for goods a city buys was found."
+   ]
+  ]
+ },
+ "OH": {
+  "schools": "Same [secondary]",
+  "formal_bid": "Over $79,568 (2026) [secondary]; the amount rises 3% each January",
+  "threshold_source": "R.C. 9.17; 307.86, 731.14, 735.05",
+  "detail": [
+   [
+    "**The 2026 figure was not confirmed** from an official source; arithmetic gives $79,567.50. Which entities use the 9.17 amount is **[secondary]**.",
+    "The 2026 figure is **$79,568** **[secondary: the Department of Commerce's page, seen in a search result]**; the 2027 figure has not been found. Counties ([R.C. 307.86](https://codes.ohio.gov/ohio-revised-code/section-307.86)), city public service departments ([735.05](https://codes.ohio.gov/ohio-revised-code/section-735.05)) and villages ([731.14](https://codes.ohio.gov/ohio-revised-code/section-731.14)) use the 9.17 amount. A city or village charter can differ."
+   ]
+  ]
+ },
+ "PA": {
+  "local": "Express, 62 Pa.C.S. § 1902",
+  "agreement": "Agreement between participants",
+  "formal_bid": "Over $24,500 (2026), $25,200 (2027) [secondary]",
+  "quotes": "Three quotes, $13,200 to $24,500 (2026), in boroughs and in counties of the third to eighth class",
+  "threshold_source": "8 Pa.C.S. § 1402; 11 Pa.C.S. §§ 11901.1, 11903.1; 16 Pa.C.S. §§ 15101, 15102; yearly notice in the Pennsylvania Bulletin",
+  "detail": [
+   [
+    "out-of-state buying organizations **[mirror, as of Jan. 1, 2026]** ([FindLaw § 1902](https://codes.findlaw.com/pa/title-62-pacsa-procurement/pa-csa-sect-62-1902/); [§ 1901](https://codes.findlaw.com/pa/title-62-pacsa-procurement/pa-csa-sect-62-1901/)).",
+    "out-of-state buying organizations ([title 62, chapter 19](https://www.palegis.us/statutes/consolidated/view-statute?txtType=HTM&ttl=62&div=0&chpt=19))."
+   ],
+   [
+    "The 2027 amounts had not been found as of the research date.",
+    "The laws themselves start from $18,500 and $10,000 and adjust both each January. From January 1, 2027 the amounts are **$25,200** and **$13,600** **[secondary]** ([PSATS](https://www.psats.org/2027-bid-thresholds-announced/)). Third class cities have no quotes step in their law."
+   ]
+  ]
+ },
+ "TN": {
+  "no_competition": "Up to 40% of the adopted threshold; another section asks for three bids wherever possible at any amount",
+  "formal_bid": "Set locally, with no default since 2024; capped at $50,000 with centralized purchasing and a full-time agent, otherwise $25,000",
+  "threshold_source": "T.C.A. § 12-3-1212, as rewritten by Public Chapter 513 of 2024",
+  "detail": [
+   [
+    "three written quotes are required above 40% of the adopted threshold **[mirror]** ([§ 12-3-1212](https://law.counselstack.com/statute/tn/12-3-1212); [UT CTAS]",
+    "three written quotes are required above 40% of the adopted threshold. Public Chapter 513 of 2024 took the old $2,500 default out of the city law, so each city has to set its own by ordinance. The same act has §§ 6-56-305 (cities) and 5-14-205 (counties) ask for three competitive bids wherever possible under the threshold, with no lowest amount ([2024 act](https://legiscan.com/TN/text/HB0284/id/2961191/Tennessee-2023-HB0284-Chaptered.pdf); [UT CTAS]"
+   ]
+  ]
  }
 }

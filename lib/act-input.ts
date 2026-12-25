@@ -130,7 +130,7 @@ const ACT_INPUT = {
   addCatalogToCart: { offeringId: id, quantity, requestId: maybe(id) },
   updateCartLine: { listingId: id, quantity },
   handoffCart: { to: line, division: line, shipTo: text, notes: maybe(text) },
-  submitCart: none,
+  submitCart: { total: maybe(amount) },
   approveCart: { cartId: id },
   rejectCart: { cartId: id, reason: text },
   reviseCart: { cartId: id },

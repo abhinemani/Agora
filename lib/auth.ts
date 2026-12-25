@@ -30,6 +30,8 @@ interface Stored extends User {
 }
 
 export class AuthError extends Error {}
+/** Someone signed up with an email that already has an account. */
+export class AccountExists extends AuthError {}
 
 export const SESSION_COOKIE = "agora_session";
 const SESSION_DAYS = 30;
@@ -90,7 +92,7 @@ export async function signUp(args: { email: unknown; password: unknown; name: un
   if (!name) throw new AuthError("Enter your name.");
   if (password.length < 10) throw new AuthError("Use a password of at least 10 characters.");
   if (password.length > 200) throw new AuthError("That password is too long.");
-  if (await byEmail(email)) throw new AuthError("There's already an account for that email. Sign in instead.");
+  if (await byEmail(email)) throw new AccountExists("There's already an account for that email. Sign in instead.");
   const user: Stored = { id: `usr_${randomBytes(9).toString("hex")}`, email, name, role, agency: args.agency, verified: false, granted_admin: false, disabled: false, password_hash: await hashPassword(password), created_at: new Date().toISOString(), last_seen_at: null };
   const p = pool();
   if (!p) mem.users.set(user.id, user);
@@ -98,7 +100,7 @@ export async function signUp(args: { email: unknown; password: unknown; name: un
     try {
       await p.query("insert into users (id, email, name, role, password_hash, agency) values ($1, $2, $3, $4, $5, $6)", [user.id, email, name, role, user.password_hash, user.agency ? JSON.stringify(user.agency) : null]);
     } catch (e) {
-      if ((e as { code?: string }).code === "23505") throw new AuthError("There's already an account for that email. Sign in instead.");
+      if ((e as { code?: string }).code === "23505") throw new AccountExists("There's already an account for that email. Sign in instead.");
       throw e;
     }
   }

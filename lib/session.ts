@@ -58,7 +58,7 @@ const known = new WeakMap<Db, Set<string>>();
 const secure = () => (process.env.NODE_ENV === "production" && process.env.RAILWAY_ENVIRONMENT ? "; Secure" : "");
 
 /** A 401 the browser turns into a sign-in prompt, then retries. */
-export const needsAccount = (what: string) => NextResponse.json({ error: `Sign in or create a free account to ${what}.`, needs_account: true }, { status: 401 });
+export const needsAccount = (what: string) => NextResponse.json({ error: `Sign in or create a free account to ${what}.`, needs_account: true, to: what }, { status: 401 });
 
 /**
  * Wrap a route handler so the store sees this visitor's agency and account for the whole request.

@@ -17,6 +17,7 @@
 // anyone has done in the app. When a prompt or a check changes, add a case
 // here for whatever it was changed to fix.
 
+import { wayBack } from "../lib/way-back";
 import { discountFor, isComputed, lessDiscount, readDiscountLine, sheetPriceIs } from "../lib/discounts";
 import { readFileSync, rmSync } from "node:fs";
 import { join } from "node:path";
@@ -1746,6 +1747,14 @@ export const CASES: Case[] = [
       ].map((w) => w.step.to);
     },
     expect: [is<string[]>("cart, packet, site, confirm, quotes, send, send, packet", (v) => v.join() === "cart,packet,site,confirm,quotes,send,send,packet")],
+  },
+  {
+    id: "account.guard.way-back",
+    task: "dive_read",
+    title: "An emailed link leads back to a purchase under way, and never off the site or to a private link",
+    canned: {},
+    run: async () => ["/request/req_1", "/request/req_1/packet", "/cart", "/checkout?listing=lst_009&qty=12&request=req_1", "//evil.example", "https://evil.example/cart", "/\\evil.example", "/cart/../admin", "/cart?x=//evil.example", "/packet/abc123", "/quote/abc123", "/checkout?listing=a&next=//evil.example", null, 5].map((p) => wayBack(p) !== null),
+    expect: [is<boolean[]>("the first four, and nothing else", (v) => v.every((ok, i) => ok === i < 4))],
   },
   {
     id: "verdict.guard.same-on-both-pages",

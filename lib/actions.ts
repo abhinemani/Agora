@@ -28,7 +28,7 @@ import type { Buyer, Cart, CatalogLine, Category, Contract, Coop, CoopMember, Or
 import { BUYER_PRESETS, checkEligibility, STATES } from "./vehicles";
 import { FREE_RFP_LIMIT, settingsFor } from "./agency";
 import { parseRegister } from "./register";
-import { cartAgency, cartGroups, cartOwner, catalogLineId, draftCart, glCode, lineListing, needsApproval, nextStep, PURCHASER, REQUESTER } from "./orders";
+import { cartAgency, cartGroups, cartTotal, cartOwner, catalogLineId, draftCart, glCode, lineListing, needsApproval, nextStep, PURCHASER, REQUESTER } from "./orders";
 import { coopOf, detectCoops, isContractLevelUrl, isMember, linksOut, memberMatches, normalizeDomain } from "./coops";
 import { parseMemberList } from "./members";
 import { findGovernment, getGovernment, matchGovernment, stateCounties } from "./directory";
@@ -1375,12 +1375,15 @@ export function handoffCart(args: { to: string; division: string; shipTo: string
   return cart;
 }
 
-/** Check out: a cart where any supplier's share needs a PO goes to Purchasing first; otherwise it orders now. */
-export function submitCart() {
+/** Check out: a cart where any supplier's share needs a PO goes to Purchasing first; otherwise it orders now.
+ *  `total` is what the person saw when they pressed the button. Signing in can merge in a cart their account already had open,
+ *  and nobody should order what they haven't seen. */
+export function submitCart(args: { total?: number | null } = {}) {
   const db = getDb();
   const cart = myDraft(db) ?? fail("There's no open cart.");
   const groups = cartGroups(db, cart);
   if (!groups.length) fail("Add something to the cart first.");
+  if (args.total != null && Math.abs(cartTotal(groups) - args.total) > 0.005) fail("This cart changed since you opened it. Your account may already have had items in its cart. Check what is here, then place the order.");
   const blocked = groups.find((g) => g.blocked);
   if (blocked) fail(blocked.blocked!);
   cart.submitted_at = now();

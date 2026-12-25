@@ -1,10 +1,10 @@
 "use client";
 
 import { rulesFor } from "@/lib/buying-rules";
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { useStore } from "@/components/store";
 import { CartSummary, SupplierGroup } from "@/components/CartParts";
-import { Button, Card, ErrorNote, LinkButton, Loading, PageTitle, money } from "@/components/ui";
+import { Alert, Button, Card, ErrorNote, LinkButton, Loading, PageTitle, money } from "@/components/ui";
 import { cartAgency, cartGroups, cartTotal, needsApproval, PURCHASER, REQUESTER } from "@/lib/orders";
 import type { Cart } from "@/lib/types";
 
@@ -19,6 +19,11 @@ const TABS: { id: Tab; label: string }[] = [
 export default function CartPage() {
   const { db, user } = useStore();
   const [tab, setTab] = useState<Tab>("draft");
+  // The cart just sent, so the page says what happened to it instead of only going empty.
+  const [sent, setSent] = useState<Cart | null>(null);
+  useEffect(() => {
+    if (sent) window.scrollTo({ top: 0 });
+  }, [sent]);
   if (!db) return <Loading />;
   const agency = cartAgency(db);
   // The open cart is the person's own, whatever agency they're buying for (the server sends only theirs).
@@ -44,7 +49,7 @@ export default function CartPage() {
               key={t.id}
               role="tab"
               aria-selected={on}
-              onClick={() => setTab(t.id)}
+              onClick={() => (setTab(t.id), setSent(null))}
               className={`relative flex h-12 items-center gap-2 px-4 text-ui-xs font-bold hover:text-primary ${on ? "text-primary" : "text-base-dark"}`}
             >
               {t.label}
@@ -55,10 +60,15 @@ export default function CartPage() {
         })}
       </div>
 
-      {tab === "draft" && (draft && draft.lines.length ? <DraftCart cart={draft} /> : <EmptyCart />)}
+      {tab === "draft" && (draft && draft.lines.length ? <DraftCart cart={draft} onSent={(c) => (setSent(c), setTab(c.status === "pending" ? "pending" : "approved"))} /> : <EmptyCart />)}
       {tab !== "draft" && (
         <div className="space-y-3">
-          {carts.filter((c) => c.status === tab).map((c) => (
+          {sent && (
+            <Alert type="success" heading={sent.status === "pending" ? "Sent for approval" : "Ordered"}>
+              {sent.status === "pending" ? `Purchasing at ${agency} has this cart. Nothing is ordered until they approve it.` : "Follow each order below."}
+            </Alert>
+          )}
+          {[...carts.filter((c) => c.status === tab)].sort((a, b) => Number(b.id === sent?.id) - Number(a.id === sent?.id)).map((c) => (
             <CartSummary key={c.id} cart={c} onRevised={() => setTab("draft")} />
           ))}
           {!count(tab) && <p className="text-sm text-slate">{tab === "pending" ? "No carts are waiting on Purchasing." : tab === "approved" ? "Nothing ordered from a cart yet." : "No carts have been sent back."}</p>}
@@ -80,7 +90,7 @@ function EmptyCart() {
   );
 }
 
-function DraftCart({ cart }: { cart: Cart }) {
+function DraftCart({ cart, onSent }: { cart: Cart; onSent: (c: Cart) => void }) {
   const { db, act, user } = useStore();
   const [handing, setHanding] = useState(false);
   const [error, setError] = useState<string | null>(null);
@@ -143,7 +153,7 @@ function DraftCart({ cart }: { cart: Cart }) {
               setBusy(true);
               setError(null);
               try {
-                await act("submitCart");
+                onSent(await act<Cart>("submitCart", { total }));
               } catch (e) {
                 setError((e as Error).message);
               }

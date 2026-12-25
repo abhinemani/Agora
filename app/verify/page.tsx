@@ -4,10 +4,14 @@ import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
 import { Mark } from "@/components/blueprint";
 import { useStore } from "@/components/store";
+import { wayBack, wayBackLabel } from "@/lib/way-back";
 
 /** Where the "confirm your email" link lands. The link works once. */
 export default function Verify() {
   const { refresh } = useStore();
+  // The page they were on when they asked for this link.
+  const [next, setNext] = useState<string | null>(null);
+  useEffect(() => setNext(wayBack(new URLSearchParams(window.location.search).get("next"))), []);
   const [state, setState] = useState<{ status: "working" | "done" | "failed"; text: string }>({ status: "working", text: "Confirming your email." });
   const ran = useRef(false);
 
@@ -36,8 +40,8 @@ export default function Verify() {
           {state.text}
         </p>
         {state.status !== "working" && (
-          <Link href="/" className="inline-flex min-h-[44px] items-center text-ui-xs font-bold text-primary hover:text-primary-dark">
-            Go to search →
+          <Link href={next ?? "/"} className="inline-flex min-h-[44px] items-center justify-center rounded-md bg-primary px-5 text-ui-xs font-bold text-white hover:bg-primary-dark">
+            {wayBackLabel(next)}
           </Link>
         )}
       </div>

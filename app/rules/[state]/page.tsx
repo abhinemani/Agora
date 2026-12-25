@@ -10,6 +10,7 @@ import { Flagged } from "@/components/StateRuleBits";
 import { Prose } from "@/components/StateRulesTable";
 import { govSlug, localGovs, missingFor, ROUTES_READ_ON, routesOf } from "@/lib/buy-routes";
 import { programSummaries } from "@/lib/programs";
+import { aGov } from "@/lib/route-words";
 import { STATE_RULES_RESEARCHED, stateRule } from "@/lib/state-rules";
 import { blankFinding, coopWord, dollars } from "@/lib/state-words";
 
@@ -33,7 +34,11 @@ export default async function StatePage({ params, searchParams }: Props) {
   const item = one(q.item).trim().slice(0, 120);
   const cost = one(q.cost).trim().slice(0, 14);
   const total = dollars(cost);
-  const routes = routesOf(code, null);
+  const kind = one(q.as) === "county" ? "county" : "city";
+  const asked = Boolean(item) || total !== null;
+  const all = routesOf(code, null);
+  // State law often sets one figure for cities and another for counties, so an answer is for one of them.
+  const routes = asked ? routesOf(code, null, kind === "county" ? "county" : "municipality") : all;
   const govs = localGovs(code).filter((g) => routesOf(code, g.agency).length);
   const metros = [...new Set(govs.map((g) => g.metro))];
   const programs = programSummaries().filter((p) => p.kind === "state" && p.state === code);
@@ -48,6 +53,11 @@ export default async function StatePage({ params, searchParams }: Props) {
     ["State approval", r.state_list],
   ];
   const amounts: [string, string][] = [["No quotes needed", r.no_competition], ["Quotes", r.quotes], ["Formal bid", r.formal_bid]];
+  const ways = all.length > 0 ? (
+        <RouteList routes={routes} item={item} total={total} who={aGov(r.state, kind)} heading={`What ${r.state} law lets you buy without a bid`} />
+      ) : (
+        <p className="border-l-4 border-warning bg-warning-lighter px-4 py-3 text-ui-xs text-ink">Agora has read {r.state}&apos;s law on shared contracts and bid amounts. It hasn&apos;t yet read which purchases {r.state} exempts, such as sole source, emergencies and professional services.</p>
+      );
   return (
     <div className="mx-auto max-w-4xl space-y-9 pb-12">
       <header>
@@ -58,7 +68,8 @@ export default async function StatePage({ params, searchParams }: Props) {
         </p>
         <h1 className="mt-2 font-heading text-heading-xl font-bold leading-tight text-ink">Buying without a bid in {r.state}</h1>
       </header>
-      {routes.length > 0 && <AskRules action={`/rules/${state.toLowerCase()}`} who={`a ${r.state} government`} item={item} cost={cost} />}
+      {all.length > 0 && <AskRules action={`/rules/${state.toLowerCase()}`} who={aGov(r.state, "city or county")} item={item} cost={cost} kind={kind} />}
+      {asked && ways}
 
       {govs.length > 0 && (
         <section>
@@ -128,11 +139,7 @@ export default async function StatePage({ params, searchParams }: Props) {
         </dl>
       </section>
 
-      {routes.length > 0 ? (
-        <RouteList routes={routes} item={item} total={total} who={`A ${r.state} government`} heading={`What ${r.state} law lets you buy without a bid`} />
-      ) : (
-        <p className="border-l-4 border-warning bg-warning-lighter px-4 py-3 text-ui-xs text-ink">Agora has read {r.state}&apos;s law on shared contracts and bid amounts. It hasn&apos;t yet read which purchases {r.state} exempts, such as sole source, emergencies and professional services.</p>
-      )}
+      {!asked && ways}
 
       <section className="space-y-3">
         <details className="border border-base-light bg-white px-4 sm:px-5">
@@ -148,7 +155,7 @@ export default async function StatePage({ params, searchParams }: Props) {
         {missing.length > 0 && <Missing items={missing} />}
         <p className="text-ui-3xs leading-relaxed text-base-darker">
           State law researched {STATE_RULES_RESEARCHED}
-          {routes.length > 0 && `; ways to buy without a bid read ${day(ROUTES_READ_ON)}`}. [mirror] means read on a third-party site, and [secondary] means from a league, firm or vendor. Not legal advice.
+          {all.length > 0 && `; ways to buy without a bid read ${day(ROUTES_READ_ON)}`}. [mirror] means read on a third-party site, and [secondary] means from a league, firm or vendor. Not legal advice.
         </p>
       </section>
     </div>

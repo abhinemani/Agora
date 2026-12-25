@@ -1,12 +1,14 @@
 // The ways a government can buy without a bid, as a rules page shows them: sorted by one request when there is one, or by
 // kind when there isn't. Server only, through lib/buy-routes.ts.
 
-import { fitRoutes, PATHS, type BuyRoute } from "@/lib/buy-routes";
-import { capText } from "@/lib/route-words";
+import { BUILDING, fitRoutes, goodsLimit, PATHS, type BuyRoute } from "@/lib/buy-routes";
+import { capText, whoFor } from "@/lib/route-words";
 import { RouteCard } from "./RouteCard";
 
 const box = "mt-3 border border-base-light bg-white";
 const h2 = "font-heading text-heading-lg font-bold text-ink";
+
+const lawOf = (r: BuyRoute) => r.gov ?? ["State law", whoFor(r)?.toLowerCase()].filter(Boolean).join(", ");
 
 function Group({ title, note, routes }: { title: string; note: string; routes: BuyRoute[] }) {
   if (!routes.length) return null;
@@ -16,7 +18,7 @@ function Group({ title, note, routes }: { title: string; note: string; routes: B
       <p className="mt-1 max-w-[65ch] text-body-sm text-base-darker">{note}</p>
       <div className={box}>
         {PATHS.flatMap(({ path }) => routes.filter((r) => r.path === path)).map((r) => (
-          <RouteCard key={r.id} route={r} label={r.gov ?? "State law"} />
+          <RouteCard key={r.id} route={r} label={lawOf(r)} />
         ))}
       </div>
     </section>
@@ -43,20 +45,25 @@ export function RouteList({ routes, item, total, who, heading }: { routes: BuyRo
   const small = open.find((f) => f.path === "small");
   const lead = exempt ?? small ?? open[0];
   const thing = item || "this";
+  // Some rules bind only some governments, such as those without their own buying code. That is a yes for them.
+  const forSome = (path: string) => fits.find((f) => f.path === path && f.fit === "if" && /^(Only|Unless)/.test(f.only ?? ""));
+  const some = exempt || small ? undefined : (forSome("exempt") ?? forSome("small"));
+  // Many states set no figure for goods, so the honest answer on a state's page is that the local rules decide.
+  const local = !some && !exempt && !small && !BUILDING.test(item) && routes.every((r) => !r.gov) && !goodsLimit(routes);
   // What is open, and what the rules name with conditions, stand in view. The rest is folded by why it isn't.
-  const top = fits.filter((f) => f.fit === "open" || f.fit === "before" || /^Named/.test(f.why));
+  const top = fits.filter((f) => f.fit === "open" || f.fit === "before" || (named(f) && f.fit === "if") || /^Named/.test(f.why) || f === some);
   const ifs = fits.filter((f) => f.fit === "if" && !top.includes(f));
   const closed = fits.filter((f) => f.fit === "closed");
   return (
     <>
       <section data-route-answer aria-live="polite">
-        <h2 className={h2}>{exempt || (small && total !== null) ? "Yes, without a bid" : small?.max ? `Yes, ${capText(small.max).replace(/^U/, "u")}` : lead ? "Yes, on a contract someone else has bid" : fits.some((f) => f.fit === "if") ? "Only if the facts fit" : "Not without a bid, from what Agora has read"}</h2>
+        <h2 className={h2}>{some ? "Yes, for some of them" : local ? "That depends on its own rules" : exempt || (small && total !== null) ? "Yes, without a bid" : small?.max ? `Yes, ${capText(small.max).replace(/^U/, "u")}` : lead ? "Yes, on a contract someone else has bid" : fits.some((f) => f.fit === "if") ? "Only if the facts fit" : "Not without a bid, from what Agora has read"}</h2>
         <p className="mt-1 max-w-[65ch] text-body-sm text-ink">
-          {exempt ? `The rules name it: ${exempt.covers}` : small ? `${small.covers}${total === null ? " Past that, one of the other ways has to fit." : ""}` : lead ? `At this amount ${who} needs a contract that is already in place for ${thing}, or facts that fit one of these.` : "Nothing is open on what is known. A person can still show the facts one of these needs."}
+          {some ? `${some.covers} ${some.only}.` : local ? `Agora found no dollar limit in state law for what ${who} buys, so its own code or policy says when a bid is needed.${lead ? " State law also opens these." : ""}` : exempt ? `The rules name it: ${exempt.covers}` : small ? `${small.covers}${total === null ? " Past that, one of the other ways has to fit." : ""}` : lead ? `At this amount ${who} needs a contract that is already in place for ${thing}, or facts that fit one of these.` : "Nothing is open on what is known. A person can still show the facts one of these needs."}
         </p>
         <div className={top.length ? box : "hidden"}>
           {top.map((f) => (
-            <RouteCard key={f.id} route={f} fit={f.fit} why={f.why} watch={f.watch} label={f.gov ?? "State law"} />
+            <RouteCard key={f.id} route={f} fit={f.fit} why={f.why} watch={f.watch} label={lawOf(f)} />
           ))}
         </div>
         {(
@@ -73,7 +80,7 @@ export function RouteList({ routes, item, total, who, heading }: { routes: BuyRo
                 </summary>
                 <div className="border border-base-light bg-white">
                   {list.map((f) => (
-                    <RouteCard key={f.id} route={f} fit={f.fit} why={f.why} watch={f.watch} label={f.gov ?? "State law"} />
+                    <RouteCard key={f.id} route={f} fit={f.fit} why={f.why} watch={f.watch} label={lawOf(f)} />
                   ))}
                 </div>
               </details>
@@ -84,7 +91,7 @@ export function RouteList({ routes, item, total, who, heading }: { routes: BuyRo
             <summary className="flex min-h-[44px] cursor-pointer items-center font-bold text-primary">Rules about other things ({other.length})</summary>
             <div className="border border-base-light bg-white">
               {other.map((r) => (
-                <RouteCard key={r.id} route={r} label={r.gov ?? "State law"} />
+                <RouteCard key={r.id} route={r} label={lawOf(r)} />
               ))}
             </div>
           </details>

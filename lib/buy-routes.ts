@@ -33,6 +33,8 @@ export interface BuyRoute {
   things: string[];
   min: number | null;
   max: number | null;
+  /** Which governments a statewide rule is for, when it isn't all of them. */
+  only?: string | null;
   conditions: RouteLine[];
   limits: RouteLine[];
   approver: RouteLine | null;
@@ -81,6 +83,8 @@ export function routesOf(state: string, gov: string | null, entity: EntityType |
   return DATA.routes.filter((r) => r.state === code && r.gov === gov && (gov !== null || !entity || !r.entity || r.entity === entity));
 }
 export const missingFor = (state: string, gov: string | null) => DATA.missing.filter((m) => m.state === state.toUpperCase() && m.gov === gov).map((m) => m.text);
+/** Whether state law, as Agora read it, sets a dollar limit for goods. Where it doesn't, the city's or county's own rules do. */
+export const goodsLimit = (routes: BuyRoute[]) => routes.some((r) => r.path === "small" && r.use === "rule" && !r.things.length);
 export const deepStates = () => [...new Set(DATA.routes.map((r) => r.state))];
 
 export interface FittedRoute extends BuyRoute {
@@ -107,6 +111,11 @@ const KIND_OF: Record<string, string> = Object.fromEntries(
     subscription: "membership",
   }).flatMap(([kind, list]) => list.split(" ").map((w) => [w, kind])),
 );
+/** The work and the person who does it are one thing to a rule: engineering services are engineers. */
+const SAME: Record<string, string> = Object.fromEntries(
+  ["engineers engineering", "architects architecture architectural", "auditors audit auditing", "attorneys lawyers legal", "accountants accounting", "surveyors surveying"].flatMap((group) => tokens(group).map((w, _, all) => [w, all[0]])),
+);
+const same = (s: string) => [...words(s)].map((w) => SAME[w] ?? w);
 /** Tail words that say nothing: hotel rooms are hotels, conference registration is conferences. */
 const TAIL = /\s+(rooms?|services?|registrations?|fees?|bills?|tickets?)$/i;
 /** The thing itself, without what it is for: "catering for a council meeting" is catering. */
@@ -117,8 +126,8 @@ const core = (s: string) => {
 /** Whether a phrase in a rule names the thing. Both must end on the same word, or on that word's kind, and every word of the
  * phrase has to be in the thing: "water" doesn't cover water bottles, and "food trucks" doesn't cover a truck. */
 export function names(phrase: string, item: string) {
-  const a = [...words(core(phrase))];
-  const b = [...words(core(item))];
+  const a = same(core(phrase));
+  const b = same(core(item));
   const [x, y] = [a[a.length - 1], b[b.length - 1]];
   if (!x || !y) return false;
   if (x === y) return a.every((w) => b.includes(w));
@@ -129,8 +138,11 @@ export function names(phrase: string, item: string) {
 /** The kinds of thing a rule can carve out in a few words, such as "Not technology", and how to spot one. */
 const CARVED: [RegExp, (item: string) => boolean, string][] = [
   [/\b(never reaches|not for|not|can't|no)\b[^.]*\bconstruction\b|construction[^.]*\b(own rules|can't)\b/i, (i) => BUILDING.test(i), "Construction has its own rules"],
+  [/\b(not|doesn't cover|does not cover) (contracts for )?services\b|\bsupplies, materials and equipment\. It does not mention services\b/i, (i) => BUILDING.test(i) || WORK.test(i), "Goods, not services"],
   [/\bnot technology\b/i, (i) => names("technology", i), "Technology has its own rules"],
 ];
+/** A request for someone's work, not for a thing. */
+const WORK = /\b(services?|consult\w*|engineer\w*|architect\w*|attorneys?|lawyers?|audit(or|ors|s)?|repairs?|cleaning|landscaping|training)$/i;
 export const BUILDING = /\b(construct\w*|renovat\w*|remodel\w*|build-?out|roof(ing)?|paving|demolition|public works?)\b/i;
 
 /** The routes for one thing at one price: what is open, what needs facts shown, what was done before, and what the amount
@@ -142,6 +154,11 @@ export function fitRoutes(routes: BuyRoute[], item: string, total: number | null
   const want = words(asked);
   // Where the rules say a profession is chosen on qualifications, taking price quotes for it is the wrong way in.
   const profession = Boolean(asked) && [...routes, ...also].some((r) => r.path === "professional" && r.use === "rule" && r.things.some((t) => names(t, asked)));
+  // Where the law sets building work its own limit, the limit for goods and services doesn't reach it.
+  const building = BUILDING.test(asked) && routes.some((r) => r.path === "small" && r.things.some((t) => BUILDING.test(t)));
+  // A limit written for this very thing beats the general one: Louisiana's $25,000 for road equipment, not its $60,000.
+  const own = Boolean(asked) && total !== null ? routes.filter((r) => r.path === "small" && r.things.some((t) => names(t, asked))) : [];
+  const passed = own.length > 0 && own.every((r) => r.max !== null && r.max < total!);
   for (const r of routes) {
     if (r.use === "term" || r.use === "adopted") continue;
     const named = Boolean(asked) && (r.things.some((t) => names(t, asked)) || (BUILDING.test(asked) && r.things.some((t) => /^(construction|building)$/i.test(t))));
@@ -157,11 +174,16 @@ export function fitRoutes(routes: BuyRoute[], item: string, total: number | null
     else if (total !== null && r.min !== null && total < r.min) put("closed", floorText(r.min));
     else if (r.use === "precedent") put("before", "A purchase it made this way");
     else if (carved(r, asked)) put("closed", carved(r, asked)!);
+    else if (passed && r.path === "small" && !r.things.length) put("closed", "This has its own, lower limit");
+    else if (building && r.path === "small" && !r.things.length && !/construct|repair|public work|improvement/i.test(r.covers)) put("closed", "Construction has its own rules");
+    else if (r.only) put("if", r.only);
     else if (r.path === "small" && profession) put("if", "Chosen on qualifications first, not on price");
     else if (r.limits.some((l) => /not for goods that/i.test(l.text))) put("if", "Services. Goods go through central purchasing");
     else if (r.path === "sole_source" && named) put("if", "Named, if only one source sells it");
     else if (r.path === "change") put("if", "Only on a contract already in place");
     else if (BY_FACTS.has(r.path)) put("if", "Someone has to show the facts");
+    // A set-aside is a supplier, not a thing: it opens nothing for the same chair bought from anyone else.
+    else if (r.path === "preference") put("if", "Named, if bought from this supplier");
     else if (BY_NAME.has(r.path)) {
       // "Paving, when owners pay a third of it" is named only if that is so.
       const strings = r.conditions.length > 0 || /\b(when|if|only|where)\b/i.test(r.covers);

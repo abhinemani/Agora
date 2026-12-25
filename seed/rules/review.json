@@ -6,7 +6,10 @@
   "tx-consult": "It lifts one state chapter only and doesn't say these need no competition.",
   "da-proflist": "A definition. Dallas's professional services record covers it.",
   "mc-outbound": "It says who may use the county's contracts, not how the county buys.",
-  "phx-ex-design": "It sends design and construction to state law, which still asks for competition."
+  "phx-ex-design": "It sends design and construction to state law, which still asks for competition.",
+  "va-professional": "Over $80,000 Virginia's professional services need a request for proposals, so this is not a way to skip one. The $80,000 record carries the limit.",
+  "ia-coop": "A power of the state purchasing department. It gives a city or county no way to buy.",
+  "mi-state-help": "The state's paid help with buying. The section doesn't say it replaces a local bid."
  },
  "edit": {
   "txc-small": {
@@ -445,6 +448,155 @@
   },
   "phx-ft-urgent": {
    "use": "money"
+  },
+  "nc-ae-small": {
+   "only": "Only once the government exempts the project in writing"
+  },
+  "ma-energy-work": {
+   "only": "Only through a utility efficiency program"
+  },
+  "ct-state-agent": {
+   "only": "Only three or more towns asking together"
+  },
+  "iak-gravel": {
+   "only": "On informal bids from three bidders"
+  },
+  "cak-temp-help": {
+   "only": "If the county's ordinance asks for no bids"
+  },
+  "ok-small-quotes": {
+   "only": "Check the current limit first"
+  },
+  "ok-small-negotiated": {
+   "only": "Check the current limit first"
+  },
+  "okk-small": {
+   "only": "Check the current limit first"
+  },
+  "id-auction": {
+   "only": "Only once the governing board authorizes it"
+  },
+  "idc-waste": {
+   "only": "Only after the mayor or manager makes a finding"
+  },
+  "id-software": {
+   "only": "Only for a system that was itself bid"
+  },
+  "sd-asbestos": {
+   "only": "Only in an emergency response"
+  },
+  "or-utilities": {
+   "only": "Only one source, at rates set by law"
+  },
+  "or-personal": {
+   "only": "Only services the local review board has named"
+  },
+  "hi-federal": {
+   "path": "interlocal"
+  },
+  "ri-joint": {
+   "path": "interlocal"
+  },
+  "or-fire": {
+   "path": "interlocal"
+  },
+  "wak-govproperty": {
+   "path": "interlocal"
+  },
+  "ny-surplus": {
+   "path": "interlocal"
+  },
+  "sd-surplus": {
+   "path": "interlocal"
+  },
+  "cak-highway-25000": {
+   "things": [
+    "road work",
+    "road repair",
+    "highway work",
+    "paving"
+   ]
+  },
+  "cak-highway-50000": {
+   "things": [
+    "road work",
+    "road repair",
+    "highway work",
+    "paving"
+   ]
+  },
+  "iak-road-small": {
+   "things": [
+    "road work",
+    "bridge work",
+    "road materials"
+   ]
+  },
+  "sd-dotutility": {
+   "things": [
+    "utility relocation",
+    "utility work"
+   ]
+  },
+  "ut-works-small": {
+   "things": [
+    "park construction",
+    "pipelines",
+    "culverts",
+    "sewer construction",
+    "water lines",
+    "storm drains"
+   ]
+  },
+  "ma-works-1": {
+   "things": [
+    "road repair",
+    "paving",
+    "sidewalk repair"
+   ]
+  },
+  "ma-works-2": {
+   "things": [
+    "road repair",
+    "paving",
+    "sidewalk repair"
+   ]
+  },
+  "ndk-road-1": {
+   "things": [
+    "road work",
+    "road repair",
+    "highway work"
+   ]
+  },
+  "ndk-road-2": {
+   "things": [
+    "road work",
+    "road repair",
+    "highway work"
+   ]
+  },
+  "ndk-bridge-1": {
+   "things": [
+    "bridge repair"
+   ]
+  },
+  "ndk-bridge-2": {
+   "things": [
+    "bridge repair"
+   ]
+  },
+  "nek-road": {
+   "only": "Check first: another section names no limit"
+  },
+  "mo-gsa": {
+   "only": "Only if its own rules allow it"
+  },
+  "mo-coop": {
+   "only": "Only agreements the state opens to it"
+  },
+  "mo-federal-property": {
+   "path": "interlocal"
   }
  }
 }

@@ -39,7 +39,7 @@ import { contractDetail } from "../lib/contracts";
 import { heldPages } from "../lib/docs";
 import type { Packet } from "../lib/packet";
 import { agencyIn } from "../lib/agency-words";
-import { localGovs, routesOf, waysFor } from "../lib/buy-routes";
+import { deepStates, localGovs, routesOf, waysFor } from "../lib/buy-routes";
 import { memoOf } from "../lib/memo";
 import { EXAMPLES as WORKED } from "../lib/examples";
 import { decide, itemFacts, leadItem, type VerdictFacts } from "../lib/verdict";
@@ -73,8 +73,9 @@ import type { ShopperText } from "../lib/shopper-ai";
 
 // ------------------------------------------------------------------ fixtures
 
-interface Routes extends Record<"chair" | "dearChair" | "laptop" | "food" | "architect" | "bottles" | "trucks", Record<string, string>> {
+interface Routes extends Record<"chair" | "dearChair" | "laptop" | "food" | "architect" | "bottles" | "trucks" | "massChair" | "massDear" | "dakotaLaptop" | "dakotaChair" | "nebraska" | "roof" | "grader", Record<string, string>> {
   ohio: ReturnType<typeof waysFor>;
+  setAside: string[];
   shut: string[];
   bare: string[];
   words: ReturnType<typeof agencyIn>[];
@@ -1759,6 +1760,14 @@ export const CASES: Case[] = [
         architect: ask(plano, "architect", 40000),
         bottles: ask({ ...plano, name: "Dallas County", entity: "county" }, "water bottles", 90000),
         trucks: ask({ ...plano, name: "Dallas County", entity: "county" }, "truck repair", 90000),
+        massChair: ask({ state: "MA", name: "City of Worcester", entity: "municipality" }, "office chairs", 5000),
+        massDear: ask({ state: "MA", name: "City of Worcester", entity: "municipality" }, "office chairs", 60000),
+        dakotaLaptop: ask({ state: "SD", name: "City of Pierre", entity: "municipality" }, "laptops", 200000),
+        dakotaChair: ask({ state: "SD", name: "City of Pierre", entity: "municipality" }, "office chairs", 200000),
+        nebraska: ask({ state: "NE", name: "Hall County", entity: "county" }, "engineering services", 90000),
+        roof: ask({ state: "ID", name: "City of Boise", entity: "municipality" }, "roof replacement", 40000),
+        grader: ask({ state: "LA", name: "City of Monroe", entity: "municipality" }, "road grader", 40000),
+        setAside: deepStates().flatMap((s) => waysFor({ state: s, name: null, entity: "municipality" }, "janitorial supplies", 5000).fits).filter((f) => f.path === "preference" && f.fit === "open").map((f) => f.id),
         ohio: waysFor({ state: "OH", name: "City of Dayton", entity: "municipality" }, "office chairs", 5000),
         shut: ([[4_289, null], [30_000, null], [80_000, null], [20_000, "yes"]] as const).map(([total, funding]) => decide({ rules: rulesFor(getDb(), { name: "City of Aurora", state: "CO" }), buyer: { name: "City of Aurora", state: "CO", entity_type: "municipality", population: null }, item: "chair", total, cover: "join", contract: "A co-op contract", supplier: "A supplier", coop: "A co-op", funding, state: null }).answer),
         bare: quoted.filter((r) => !r.quote || !r.cite || !r.source.url).map((r) => r.id),
@@ -1771,6 +1780,11 @@ export const CASES: Case[] = [
       is<Routes>("Aurora's small-purchase rule leaves technology out at any price", (v) => v.laptop["aur-small"] === "closed" && v.laptop["aur-pcard"] === "closed"),
       is<Routes>("a thing the rules name is open by name, and only for that thing", (v) => v.food["aur-x-1g"] === "open" && !("aur-x-1g" in v.chair) && !("dc-utilities" in v.bottles) && v.trucks["dc-vehicle"] === "open"),
       is<Routes>("a Texas architect is chosen on qualifications, never opened by a price quote", (v) => v.architect["tx-prof"] === "open" && v.architect["txc-small"] === "if"),
+      is<Routes>("a state's own limit opens a chair under it and closes it above, for a city Agora hasn't read", (v) => v.massChair["ma-small-1"] === "open" && v.massDear["ma-small-1"] === "closed" && v.massDear["ma-small-2"] === "closed"),
+      is<Routes>("South Dakota exempts laptops at any price, and not chairs", (v) => v.dakotaLaptop["sd-tech"] === "open" && !("sd-tech" in v.dakotaChair) && v.dakotaChair["sd-small-1"] === "closed"),
+      is<Routes>("engineering is a professional service where the law says engineers", (v) => v.nebraska["nek-professional"] === "open" && v.nebraska["nek-small-1"] !== "open"),
+      is<Routes>("a roof follows the limit for building work, and a grader its own lower limit", (v) => v.roof["id-works-small"] === "open" && v.roof["id-small"] === "closed" && v.grader["la-road-equipment"] === "closed" && v.grader["la-small-2"] === "closed"),
+      is<Routes>("a set-aside supplier never opens the thing from anyone else", (v) => v.setAside.length === 0),
       is<Routes>("a government nobody has read gets no invented rule", (v) => v.ohio.fits.length === 0 && !v.ohio.read),
       is<Routes>("every rule carries its words, its section and its document", (v) => v.bare.length === 0),
       is<Routes>("the government named in a request is found, and one that could be several isn't guessed", (v) => v.words[0]?.buyer.name === "City of Aurora" && v.words[0].buyer.state === "CO" && v.words[1] === null && v.words[2] === null && v.words[3]?.rest === "chair"),

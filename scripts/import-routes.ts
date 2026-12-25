@@ -1,10 +1,12 @@
 // Builds seed/rules/routes.json, the ways each government can buy without its own bid, from the research files a reader
 // wrote (one JSON per region) and the documents they read. Every quotation is looked up in its document, character for
-// character, and the import stops if one isn't there. Run: npx tsx scripts/import-routes.ts <research folder> <documents folder>…
+// character, and the import stops if one isn't there. A run replaces the states its research covers and keeps the rest.
+// Run: npx tsx scripts/import-routes.ts <research folder> <documents folder>…
 
 import { existsSync, readdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import { LOCAL_POLICIES } from "../lib/local-rules";
+import { allStateRules } from "../lib/state-rules";
 
 interface Line {
   text: string;
@@ -20,6 +22,7 @@ interface Raw {
   things: string[];
   min: number | null;
   max: number | null;
+  only?: string | null;
   conditions: Line[];
   limits: Line[];
   approver: Line | null;
@@ -30,7 +33,9 @@ interface Raw {
   how: "official" | "excerpt";
   asks: string | null;
 }
-const STATES: Record<string, string> = { Texas: "TX", Colorado: "CO", Arizona: "AZ" };
+const STATES: Record<string, string> = Object.fromEntries(allStateRules().map((s) => [s.state, s.code]));
+/** Research files for one metro area; the others are named for their state's code. */
+const METROS: Record<string, string> = { dallas: "TX", denver: "CO", phoenix: "AZ" };
 const NAMES: Record<string, string> = { Phoenix: "City of Phoenix", Denver: "City and County of Denver", Dallas: "City of Dallas", Aurora: "City of Aurora" };
 const REVIEW = JSON.parse(readFileSync("seed/rules/review.json", "utf8")) as { drop: Record<string, string>; edit: Record<string, Partial<Raw> & { use?: string }> };
 const GENERIC = /^(small purchase|goods|supplies|materials|equipment|(general |city |county )?services|commodities|request for quote|price quotations|cooperative (purchasing|agreement)|interlocal (agreement|contract)|intergovernmental agreements?|memorandums of understanding|state (contract|law exemption)|(purchasing|credit) card|sole source|single supplier|emergency|disaster|piggyback|BuyBoard|GSA schedule|federal supply schedule|TXMAS|multiple award schedule|volume purchase|joint purchase|change order|contract (renewal|amendment)|no bids received|blanket purchase order|out-of-state contract|professional services|personal services|personal property)$/i;
@@ -56,8 +61,8 @@ for (const f of readdirSync(folder).filter((x) => x.endsWith(".json")).sort()) {
   const region = f.split(".")[0];
   if (f.endsWith(".missing.json")) {
     for (const text of JSON.parse(readFileSync(join(folder, f), "utf8")) as string[]) {
-      const gov = LOCAL_POLICIES.find((p) => text.includes(p.agency) || (/^City/.test(p.agency) && new RegExp(`\\b${p.agency.replace(/^.* of /, "")}\\b(?! County)`).test(text)));
-      missing.push({ state: gov?.state ?? { dallas: "TX", denver: "CO", phoenix: "AZ" }[region]!, gov: gov?.agency ?? null, text });
+      const gov = LOCAL_POLICIES.filter(() => METROS[region]).find((p) => text.includes(p.agency) || (/^City/.test(p.agency) && new RegExp(`\\b${p.agency.replace(/^.* of /, "")}\\b(?! County)`).test(text)));
+      missing.push({ state: gov?.state ?? METROS[region] ?? region.toUpperCase(), gov: gov?.agency ?? null, text });
     }
     continue;
   }
@@ -67,7 +72,8 @@ for (const f of readdirSync(folder).filter((x) => x.endsWith(".json")).sort()) {
     const r = { ...raw, ...edit };
     if (seen.has(r.id)) bad.push(`${r.id}: used twice`);
     seen.add(r.id);
-    const wide = r.gov.match(/^(Texas|Colorado|Arizona)(?: (cities|counties))?$/);
+    const at = r.gov.match(/^(.+?)(?: (cities|counties))?$/)!;
+    const wide = STATES[at[1]] ? at : null;
     const agency = NAMES[r.gov] ?? r.gov;
     const local = LOCAL_POLICIES.find((p) => p.agency === agency);
     if (!wide && !local) bad.push(`${r.id}: no such government, ${r.gov}`);
@@ -84,7 +90,7 @@ for (const f of readdirSync(folder).filter((x) => x.endsWith(".json")).sort()) {
     const { file: _file, ...source } = r.source;
     routes.push({
       id: r.id, state: wide ? STATES[wide[1]] : local?.state, gov: wide ? null : agency, entity: wide?.[2] === "cities" ? "municipality" : wide?.[2] === "counties" ? "county" : null,
-      use: use ?? useOf(r), path: r.path, name: r.name, covers: r.covers, things: wideOpen ? [] : things, min: r.min, max: r.max, conditions: r.conditions, limits: r.limits, approver: r.approver, papers: r.papers, quote: r.quote, cite: r.cite, source, how: r.how, asks: r.asks,
+      use: use ?? useOf(r), path: r.path, name: r.name, covers: r.covers, things: wideOpen ? [] : things, min: r.min, max: r.max, only: r.only ?? null, conditions: r.conditions, limits: r.limits, approver: r.approver, papers: r.papers, quote: r.quote, cite: r.cite, source, how: r.how, asks: r.asks,
     });
   }
 }
@@ -103,7 +109,13 @@ if (bad.length) {
   console.error(bad.join("\n"));
   throw new Error(`${bad.length} problems. Nothing was written.`);
 }
-writeFileSync("seed/rules/routes.json", `${JSON.stringify({ read_on: "2026-12-25", routes, missing }, null, 1)}\n`);
+const FILE = "seed/rules/routes.json";
+const had = JSON.parse(readFileSync(FILE, "utf8")) as { routes: typeof routes; missing: typeof missing };
+const now = new Set([...routes, ...missing].map((r) => r.state));
+const kept = had.routes.filter((r) => !now.has(r.state));
+for (const r of kept) if (seen.has(r.id)) throw new Error(`${r.id} is already used by another state.`);
+const byState = <T extends { state?: string }>(xs: T[]) => xs.sort((a, b) => a.state!.localeCompare(b.state!));
+writeFileSync(FILE, `${JSON.stringify({ read_on: "2026-12-25", routes: byState([...kept, ...routes]), missing: byState([...had.missing.filter((m) => !now.has(m.state)), ...missing]) }, null, 1)}\n`);
 const by: Record<string, number> = {};
 for (const r of routes) by[`${r.gov ?? r.state} ${r.use}`] = (by[`${r.gov ?? r.state} ${r.use}`] ?? 0) + 1;
-console.log(`${routes.length} records, ${quotes} quotations found in their documents`, by);
+console.log(`${routes.length} records, ${quotes} quotations found in their documents; ${kept.length} records from other states kept`, by);

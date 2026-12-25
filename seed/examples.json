@@ -13,7 +13,7 @@
     "quantity": 80,
     "needed_by": null,
     "department": "Justice of the Peace courts",
-    "made_at": "2026-12-25T06:55:32.914Z",
+    "made_at": "2026-12-25T20:10:48.622Z",
     "funding": "no",
     "details": {
      "from": "Example requester",
@@ -251,6 +251,7 @@
     "things": [],
     "min": null,
     "max": null,
+    "only": null,
     "conditions": [
      {
       "text": "The co-op's bid stands in for the county's.",
@@ -403,7 +404,7 @@
      "label": "Justification memo"
     }
    ],
-   "built_at": "2026-12-25T06:55:34.685Z"
+   "built_at": "2026-12-25T20:10:49.919Z"
   }
  },
  {
@@ -420,7 +421,7 @@
     "quantity": 60,
     "needed_by": null,
     "department": "Park and Recreation",
-    "made_at": "2026-12-25T06:55:34.695Z",
+    "made_at": "2026-12-25T20:10:49.928Z",
     "funding": "no",
     "details": {
      "from": "Example requester",
@@ -625,6 +626,7 @@
     "things": [],
     "min": null,
     "max": null,
+    "only": null,
     "conditions": [
      {
       "text": "The council must have authorized it by resolution first.",
@@ -755,7 +757,7 @@
      "label": "Justification memo"
     }
    ],
-   "built_at": "2026-12-25T06:55:34.739Z"
+   "built_at": "2026-12-25T20:10:49.964Z"
   }
  },
  {
@@ -772,7 +774,7 @@
     "quantity": 25,
     "needed_by": null,
     "department": "Public Health",
-    "made_at": "2026-12-25T06:55:34.745Z",
+    "made_at": "2026-12-25T20:10:49.969Z",
     "funding": "yes",
     "details": {
      "from": "Example requester",
@@ -1006,6 +1008,7 @@
     "things": [],
     "min": null,
     "max": null,
+    "only": null,
     "conditions": [
      {
       "text": "Any dollar amount.",
@@ -1232,7 +1235,7 @@
      "label": "Justification memo"
     }
    ],
-   "built_at": "2026-12-25T06:55:34.806Z"
+   "built_at": "2026-12-25T20:10:50.017Z"
   }
  },
  {
@@ -1249,7 +1252,7 @@
     "quantity": 40,
     "needed_by": null,
     "department": "Police",
-    "made_at": "2026-12-25T06:55:34.812Z",
+    "made_at": "2026-12-25T20:10:50.022Z",
     "funding": "no",
     "details": {
      "from": "Example requester",
@@ -1434,6 +1437,7 @@
     "things": [],
     "min": null,
     "max": null,
+    "only": null,
     "conditions": [],
     "limits": [],
     "approver": null,
@@ -1571,7 +1575,7 @@
      "label": "Justification memo"
     }
    ],
-   "built_at": "2026-12-25T06:55:34.841Z"
+   "built_at": "2026-12-25T20:10:50.044Z"
   }
  },
  {
@@ -1588,7 +1592,7 @@
     "quantity": 12,
     "needed_by": null,
     "department": "Parks and Recreation",
-    "made_at": "2026-12-25T06:55:34.849Z",
+    "made_at": "2026-12-25T20:10:50.050Z",
     "funding": "no",
     "details": {
      "from": "Example requester",
@@ -1778,6 +1782,7 @@
     "things": [],
     "min": null,
     "max": null,
+    "only": null,
     "conditions": [],
     "limits": [],
     "approver": {
@@ -1919,7 +1924,7 @@
      "label": "Justification memo"
     }
    ],
-   "built_at": "2026-12-25T06:55:34.871Z"
+   "built_at": "2026-12-25T20:10:50.071Z"
   }
  },
  {
@@ -1936,7 +1941,7 @@
     "quantity": 1,
     "needed_by": null,
     "department": "Flood Control",
-    "made_at": "2026-12-25T06:55:34.878Z",
+    "made_at": "2026-12-25T20:10:50.076Z",
     "funding": "no",
     "details": {
      "from": "Example requester",
@@ -1954,7 +1959,7 @@
    "made_by": null,
    "verdict": {
     "kind": "quotes",
-    "label": "Needs quotes",
+    "label": "The price decides",
     "answer": "Yes, if it costs under $10,000",
     "join": null,
     "cover": "none",
@@ -2042,6 +2047,7 @@
     "things": [],
     "min": null,
     "max": 9999.99,
+    "only": null,
     "conditions": [],
     "limits": [
      {
@@ -2117,7 +2123,7 @@
      "label": "Justification memo"
     }
    ],
-   "built_at": "2026-12-25T06:55:34.906Z"
+   "built_at": "2026-12-25T20:10:50.100Z"
   }
  }
 ]

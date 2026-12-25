@@ -4,7 +4,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { redirect } from "next/navigation";
 import { AskRules } from "@/components/AskRules";
-import { deepStates, localGovs } from "@/lib/buy-routes";
+import { deepStates, localGovs, routesOf } from "@/lib/buy-routes";
 import { allStateRules } from "@/lib/state-rules";
 import { coopWord } from "@/lib/state-words";
 
@@ -22,7 +22,8 @@ export default async function RulesPage({ searchParams }: { searchParams: Search
   const states = allStateRules().sort((a, b) => a.state.localeCompare(b.state));
   const to = states.find((s) => s.code.toLowerCase() === one(q.state).toLowerCase());
   if (to) redirect(`/rules/${to.code.toLowerCase()}?${new URLSearchParams({ item: one(q.item), cost: one(q.cost) })}`);
-  const deep = deepStates();
+  const read = deepStates();
+  const deep = read.filter((s) => localGovs(s).some((g) => routesOf(s, g.agency).length));
   return (
     <div className="mx-auto max-w-5xl space-y-9 pb-12">
       <header>
@@ -50,12 +51,15 @@ export default async function RulesPage({ searchParams }: { searchParams: Search
       )}
       <section>
         <h2 className="font-heading text-heading-lg font-bold text-ink">Every state</h2>
-        <p className="mt-1 max-w-[62ch] text-body-sm text-base-darker">Whether state law lets a local government buy on a contract someone else has already bid.</p>
+        <p className="mt-1 max-w-[62ch] text-body-sm text-base-darker">What Agora has read in state law, and whether that law lets a local government use a contract someone else has already bid.</p>
         <ul className="mt-3 grid border-l border-t border-base-lighter bg-white sm:grid-cols-2 lg:grid-cols-3">
           {states.map((s) => (
             <li key={s.code} className="border-b border-r border-base-lighter">
               <Link href={`/rules/${s.code.toLowerCase()}`} className="flex min-h-[60px] items-center justify-between gap-3 px-4 py-2 no-underline hover:bg-base-lightest">
-                <span className="text-body-sm font-bold text-ink">{s.state}</span>
+                <span>
+                  <span className="block text-body-sm font-bold text-ink">{s.state}</span>
+                  <span className="block text-ui-3xs tabular-nums text-base-darker">{read.includes(s.code) ? `${routesOf(s.code, null).filter((r) => r.use === "rule").length} ways to buy without a bid` : "Exemptions not read yet"}</span>
+                </span>
                 <span className={`shrink-0 px-1.5 py-0.5 text-ui-4xs font-bold ${coopWord(s.tier).tone}`}>{coopWord(s.tier).word}</span>
               </Link>
             </li>

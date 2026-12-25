@@ -2,6 +2,1225 @@
  "read_on": "2026-12-25",
  "routes": [
   {
+   "id": "al-small",
+   "state": "AL",
+   "gov": null,
+   "entity": null,
+   "use": "rule",
+   "path": "small",
+   "name": "Open market under $30,000",
+   "covers": "Goods and services under $30,000 can be bought in the open market, with no sealed bid.",
+   "things": [],
+   "min": null,
+   "max": 29999.99,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "A purchase can't be split to stay under the line.",
+     "quote": "may be split into parts involving sums of less than thirty thousand dollars ($30,000) for the purpose of evading the requirements of this article",
+     "cite": "Ala. Code § 41-16-50(f)(1)"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "If the purchase or contract will involve an amount of less than thirty thousand dollars ($30,000), the purchases or contracts may be made upon the basis of sealed bids, a joint purchasing agreement, a reverse auction procedure, or in the open market.",
+   "cite": "Ala. Code § 41-16-54(c)",
+   "source": {
+    "label": "Code of Alabama, as published by the Legislature",
+    "url": "https://alaleg.gov/code-of-alabama?section=41-16-54",
+    "dated": "Read December 25, 2026"
+   },
+   "how": "official",
+   "asks": "From October 1, 2027 the state can raise this figure for inflation every three years. State law asks for no quotes here, but a local policy can."
+  },
+  {
+   "id": "al-works",
+   "state": "AL",
+   "gov": null,
+   "entity": null,
+   "use": "rule",
+   "path": "small",
+   "name": "Public works up to $100,000",
+   "covers": "Building work of $100,000 or less can be let with or without advertising for sealed bids.",
+   "things": [
+    "construction",
+    "renovation",
+    "building repair",
+    "paving"
+   ],
+   "min": null,
+   "max": 100000,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "A project can't be split to stay under the line.",
+     "quote": "shall be split into parts involving sums of one hundred thousand dollars ($100,000) or less for the purpose of evading the requirements of this section",
+     "cite": "Ala. Code § 39-2-2(a)(5)"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "An awarding authority may let contracts for public works involving one hundred thousand dollars ($100,000) or less with or without advertising for sealed bids.",
+   "cite": "Ala. Code § 39-2-2(b)(1)",
+   "source": {
+    "label": "Code of Alabama, as published by the Legislature",
+    "url": "https://alaleg.gov/code-of-alabama?section=39-2-2",
+    "dated": "Read December 25, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "al-coop",
+   "state": "AL",
+   "gov": null,
+   "entity": null,
+   "use": "rule",
+   "path": "coop",
+   "name": "National and regional co-ops",
+   "covers": "Goods and services on a national or regional government purchasing co-op, once the state has approved that bid.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": "Only co-op bids the Examiners of Public Accounts have approved",
+   "conditions": [
+    {
+     "text": "A government ran the bid, and the state's Examiners of Public Accounts approved it.",
+     "quote": "available as a result of a competitive bid process conducted by a governmental entity and approved by the Department of Examiners of Public Accounts for each bid",
+     "cite": "Ala. Code § 41-16-51(a)(16)a"
+    },
+    {
+     "text": "The Examiners have told the buyer that the co-op's bid process complies.",
+     "quote": "has been notified by the Department of Examiners of Public Accounts that the competitive bid process utilized by the cooperative program offering the goods complies with this subdivision",
+     "cite": "Ala. Code § 41-16-51(a)(16)d"
+    },
+    {
+     "text": "The item isn't on the state program, or the co-op price is the same or lower.",
+     "quote": "are either not at the time available to counties on the state purchasing program or are available at a price equal to or less than that on the state purchasing program",
+     "cite": "Ala. Code § 41-16-51(a)(16)b"
+    },
+    {
+     "text": "Buy through a participating vendor with an Alabama business license, if there is one.",
+     "quote": "is made through a participating Alabama vendor holding an Alabama business license if such a vendor exists",
+     "cite": "Ala. Code § 41-16-51(a)(16)c"
+    }
+   ],
+   "limits": [
+    {
+     "text": "Wireless phone and data service is left out.",
+     "quote": "other than voice or data wireless communication services",
+     "cite": "Ala. Code § 41-16-51(a)(16)"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "any other national or regional governmental cooperative purchasing program",
+   "cite": "Ala. Code § 41-16-51(a)(16)",
+   "source": {
+    "label": "Code of Alabama, as published by the Legislature",
+    "url": "https://alaleg.gov/code-of-alabama?section=41-16-51",
+    "dated": "Read December 25, 2026"
+   },
+   "how": "official",
+   "asks": "The Examiners of Public Accounts list the co-op bids they have approved. Check the contract is on that list first."
+  },
+  {
+   "id": "al-state",
+   "state": "AL",
+   "gov": null,
+   "entity": null,
+   "use": "rule",
+   "path": "state",
+   "name": "State contracts",
+   "covers": "Goods and services from a vendor with a current statewide contract, at that contract's terms and prices.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "The terms are the state contract's own.",
+     "quote": "shall be under the same terms and conditions as provided in the statewide contract",
+     "cite": "Ala. Code § 41-16-51(a)(18)"
+    }
+   ],
+   "limits": [
+    {
+     "text": "The price can't go over the state contract's.",
+     "quote": "Prices paid for the goods and services may not exceed the amount provided in the statewide contract.",
+     "cite": "Ala. Code § 41-16-51(a)(18)"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "Purchases of goods or services from vendors that have been awarded a current and valid statewide contract listed on the Alabama Buys e-procurement system.",
+   "cite": "Ala. Code § 41-16-51(a)(18)",
+   "source": {
+    "label": "Code of Alabama, as published by the Legislature",
+    "url": "https://alaleg.gov/code-of-alabama?section=41-16-51",
+    "dated": "Read December 25, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "al-federal",
+   "state": "AL",
+   "gov": null,
+   "entity": null,
+   "use": "rule",
+   "path": "federal",
+   "name": "Federal GSA contracts",
+   "covers": "Goods and services from a vendor with a current GSA contract, at that contract's terms and prices.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "The terms are the GSA contract's own.",
+     "quote": "shall be under the same terms and conditions as provided in the Government Services Administration contract",
+     "cite": "Ala. Code § 41-16-51(a)(17)"
+    }
+   ],
+   "limits": [
+    {
+     "text": "The price can't go over the GSA contract's.",
+     "quote": "may not exceed the amount provided in the Government Services Administration contract",
+     "cite": "Ala. Code § 41-16-51(a)(17)"
+    },
+    {
+     "text": "Wireless phone and data service is left out.",
+     "quote": "Purchases of goods or services, other than wireless communication services, whether voice or data",
+     "cite": "Ala. Code § 41-16-51(a)(17)"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "from vendors that have been awarded a current and valid Government Services Administration contract",
+   "cite": "Ala. Code § 41-16-51(a)(17)",
+   "source": {
+    "label": "Code of Alabama, as published by the Legislature",
+    "url": "https://alaleg.gov/code-of-alabama?section=41-16-51",
+    "dated": "Read December 25, 2026"
+   },
+   "how": "official",
+   "asks": "State law allows it, but a GSA vendor doesn't have to sell to a local government at its GSA price. Ask the vendor."
+  },
+  {
+   "id": "al-interlocal",
+   "state": "AL",
+   "gov": null,
+   "entity": null,
+   "use": "rule",
+   "path": "interlocal",
+   "name": "Buying from another government",
+   "covers": "Goods and services one Alabama government buys from another.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Section 11-1-10 has to authorize it.",
+     "quote": "as authorized by Section 11-1-10",
+     "cite": "Ala. Code § 41-16-51(a)(19)"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Purchases of goods or services between governmental entities of the state, as authorized by Section 11-1-10.",
+   "cite": "Ala. Code § 41-16-51(a)(19)",
+   "source": {
+    "label": "Code of Alabama, as published by the Legislature",
+    "url": "https://alaleg.gov/code-of-alabama?section=41-16-51",
+    "dated": "Read December 25, 2026"
+   },
+   "how": "official",
+   "asks": "Section 11-1-10 was not read."
+  },
+  {
+   "id": "al-city-gov",
+   "state": "AL",
+   "gov": null,
+   "entity": "municipality",
+   "use": "rule",
+   "path": "interlocal",
+   "name": "City buying from a government",
+   "covers": "Goods and services a city buys from another governmental entity.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Purchases of goods or services between a municipality and a governmental entity, as defined in Section 8-38-2.",
+   "cite": "Ala. Code § 41-16-51(a)(20)",
+   "source": {
+    "label": "Code of Alabama, as published by the Legislature",
+    "url": "https://alaleg.gov/code-of-alabama?section=41-16-51",
+    "dated": "Read December 25, 2026"
+   },
+   "how": "official",
+   "asks": "Section 8-38-2 says which bodies count as a governmental entity. It was not read."
+  },
+  {
+   "id": "al-services-state",
+   "state": "AL",
+   "gov": null,
+   "entity": null,
+   "use": "rule",
+   "path": "piggyback",
+   "name": "Services at a state agency's bid price",
+   "covers": "Services from a vendor at no more than the price the state got by bidding for one of its agencies.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "The state's bid has to be current, and for an agency rather than statewide.",
+     "quote": "it pertains to a current and active bid on a non-statewide agency contract",
+     "cite": "Ala. Code § 41-16-51.1"
+    }
+   ],
+   "limits": [
+    {
+     "text": "It covers services, not the delivery of goods or common, unspecialized work on them.",
+     "quote": "The mere delivery of products or goods, or the performance of a common, non-specialized service with relation to goods or products shall not make a purchase or contract qualify",
+     "cite": "Ala. Code § 41-16-51.1"
+    }
+   ],
+   "approver": {
+    "text": "A majority vote of the governing body at a public meeting.",
+    "quote": "the purchase must be approved by a majority vote of its governing body at a public meeting thereof",
+    "cite": "Ala. Code § 41-16-51.1"
+   },
+   "papers": [],
+   "quote": "contract with a vendor or provider for the services at a price which does not exceed the price which the state has established through the competitive bid process for the same services under the same terms and conditions",
+   "cite": "Ala. Code § 41-16-51.1",
+   "source": {
+    "label": "Code of Alabama, as published by the Legislature",
+    "url": "https://alaleg.gov/code-of-alabama?section=41-16-51.1",
+    "dated": "Read December 25, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "al-sole",
+   "state": "AL",
+   "gov": null,
+   "entity": null,
+   "use": "rule",
+   "path": "sole_source",
+   "name": "Only one supplier",
+   "covers": "Goods and services that only one supplier sells, or that can't be awarded by bidding.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "No other vendor offers something substantially equal.",
+     "quote": "No other vendor offers substantially equivalent goods or services that can accomplish the purpose for which the goods or services are required.",
+     "cite": "Ala. Code § 41-16-57(b)(2)"
+    },
+    {
+     "text": "The item has to be indispensable, with every other choice explored.",
+     "quote": "the sole source goods or services are of an indispensable nature, all other viable alternatives have been explored",
+     "cite": "Ala. Code § 41-16-57(b)(1)"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [
+    {
+     "text": "The reasons, in writing, in the project file.",
+     "quote": "All information substantiating the use of a sole source specification is documented in writing and is filed into the project file.",
+     "cite": "Ala. Code § 41-16-57(b)(3)"
+    }
+   ],
+   "quote": "Contractual services and purchases of commodities for which there is only one vendor or supplier and contractual services and purchases of personal property which by their very nature are impossible to award by competitive bidding.",
+   "cite": "Ala. Code § 41-16-51(a)(13)",
+   "source": {
+    "label": "Code of Alabama, as published by the Legislature",
+    "url": "https://alaleg.gov/code-of-alabama?section=41-16-51",
+    "dated": "Read December 25, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "al-emergency",
+   "state": "AL",
+   "gov": null,
+   "entity": null,
+   "use": "rule",
+   "path": "emergency",
+   "name": "Emergency purchases",
+   "covers": "Goods and services when waiting would likely harm a person or public property.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Record at least two quotes or estimates first.",
+     "quote": "Documents two or more price quotations or price estimates before letting the contract.",
+     "cite": "Ala. Code § 41-16-53(1)"
+    }
+   ],
+   "limits": [
+    {
+     "text": "Only as much as it takes to prevent the harm.",
+     "quote": "to the extent necessary to mitigate the harm",
+     "cite": "Ala. Code § 41-16-53"
+    }
+   ],
+   "approver": {
+    "text": "The governing body adopts a resolution.",
+    "quote": "Adopts a resolution declaring the nature of the circumstances, the action to be taken, and the reasons for taking the action.",
+    "cite": "Ala. Code § 41-16-53(2)"
+   },
+   "papers": [],
+   "quote": "in the event circumstances arise for which a delay would likely cause harm to an individual or public property, a contract may be let to the extent necessary to mitigate the harm",
+   "cite": "Ala. Code § 41-16-53",
+   "source": {
+    "label": "Code of Alabama, as published by the Legislature",
+    "url": "https://alaleg.gov/code-of-alabama?section=41-16-53",
+    "dated": "Read December 25, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "al-works-emergency",
+   "state": "AL",
+   "gov": null,
+   "entity": null,
+   "use": "rule",
+   "path": "emergency",
+   "name": "Emergency public works",
+   "covers": "Building work when delay would cause immediate harm to a person or public property.",
+   "things": [
+    "construction",
+    "building repair"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [
+    {
+     "text": "The action and the reasons are published in writing at once.",
+     "quote": "shall immediately be made public by the awarding authority and published in writing",
+     "cite": "Ala. Code § 39-2-2(f)(3)"
+    }
+   ],
+   "quote": "In case of an emergency for which a delay in remedying would cause immediate harm to a person or public property, contracts may be let to the extent necessary to meet the emergency without public advertisement or bidding.",
+   "cite": "Ala. Code § 39-2-2(f)(1)",
+   "source": {
+    "label": "Code of Alabama, as published by the Legislature",
+    "url": "https://alaleg.gov/code-of-alabama?section=39-2-2",
+    "dated": "Read December 25, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "al-nobids",
+   "state": "AL",
+   "gov": null,
+   "entity": null,
+   "use": "rule",
+   "path": "special",
+   "name": "No bids, or only one",
+   "covers": "After advertising and getting no bid or one bid, the government can negotiate with informal bids.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "With one bid, the negotiated price has to be lower than it.",
+     "quote": "any negotiation for the work shall be for a price lower than that bid",
+     "cite": "Ala. Code § 41-16-50(b)(4)"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "If no bids or only one bid is received at the time stated in the advertisement for bids, the awarding authority may advertise for and seek other competitive bids, or the awarding authority may negotiate through the receipt of informal bids not subject to the requirements of this article.",
+   "cite": "Ala. Code § 41-16-50(b)(4)",
+   "source": {
+    "label": "Code of Alabama, as published by the Legislature",
+    "url": "https://alaleg.gov/code-of-alabama?section=41-16-50",
+    "dated": "Read December 25, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "al-professional",
+   "state": "AL",
+   "gov": null,
+   "entity": null,
+   "use": "rule",
+   "path": "professional",
+   "name": "Skilled professionals",
+   "covers": "Attorneys, architects, engineers, consultants, accountants and others chosen for their own skill.",
+   "things": [
+    "attorneys",
+    "physicians",
+    "architects",
+    "teachers",
+    "artists",
+    "appraisers",
+    "engineers",
+    "consultants",
+    "accountants",
+    "auditors",
+    "architectural services",
+    "engineering services",
+    "legal services"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Contracts for securing services of attorneys, physicians, architects, teachers, superintendents of construction, artists, appraisers, engineers, consultants, certified public accountants, public accountants, or other individuals possessing a high degree of professional skill where the personality of the individual plays a decisive part.",
+   "cite": "Ala. Code § 41-16-51(a)(3)",
+   "source": {
+    "label": "Code of Alabama, as published by the Legislature",
+    "url": "https://alaleg.gov/code-of-alabama?section=41-16-51",
+    "dated": "Read December 25, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "al-financial",
+   "state": "AL",
+   "gov": null,
+   "entity": null,
+   "use": "rule",
+   "path": "professional",
+   "name": "Financial advice",
+   "covers": "Fiscal or financial advice and services.",
+   "things": [
+    "financial advice",
+    "financial services",
+    "financial advisor"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Contracts for fiscal or financial advice or services.",
+   "cite": "Ala. Code § 41-16-51(a)(5)",
+   "source": {
+    "label": "Code of Alabama, as published by the Legislature",
+    "url": "https://alaleg.gov/code-of-alabama?section=41-16-51",
+    "dated": "Read December 25, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "al-ex-insurance",
+   "state": "AL",
+   "gov": null,
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Insurance",
+   "covers": "Insurance of any kind.",
+   "things": [
+    "insurance"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "The purchase of insurance.",
+   "cite": "Ala. Code § 41-16-51(a)(1)",
+   "source": {
+    "label": "Code of Alabama, as published by the Legislature",
+    "url": "https://alaleg.gov/code-of-alabama?section=41-16-51",
+    "dated": "Read December 25, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "al-ex-elections",
+   "state": "AL",
+   "gov": null,
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Election supplies",
+   "covers": "Ballots and supplies for running an election.",
+   "things": [
+    "ballots",
+    "election supplies"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "The purchase of ballots and supplies for conducting any primary, general, special, or municipal election.",
+   "cite": "Ala. Code § 41-16-51(a)(2)",
+   "source": {
+    "label": "Code of Alabama, as published by the Legislature",
+    "url": "https://alaleg.gov/code-of-alabama?section=41-16-51",
+    "dated": "Read December 25, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "al-ex-software",
+   "state": "AL",
+   "gov": null,
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Software, books and databases",
+   "covers": "Software, books, periodicals, maps, and library or research databases.",
+   "things": [
+    "software",
+    "computer programs",
+    "software applications",
+    "books",
+    "library books",
+    "periodicals",
+    "magazines",
+    "research databases"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Purchases of computer programs, software applications, manuscripts, books, maps, pamphlets, periodicals, and library or research electronic databases of manuscripts, books, maps, pamphlets, or periodicals.",
+   "cite": "Ala. Code § 41-16-51(a)(8)",
+   "source": {
+    "label": "Code of Alabama, as published by the Legislature",
+    "url": "https://alaleg.gov/code-of-alabama?section=41-16-51",
+    "dated": "Read December 25, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "al-ex-blind",
+   "state": "AL",
+   "gov": null,
+   "entity": null,
+   "use": "rule",
+   "path": "preference",
+   "name": "Products made by blind workers",
+   "covers": "Products made under the Alabama Institute for Deaf and Blind.",
+   "things": [
+    "blind-made products"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Purchases of products made or manufactured by blind or visually impaired individuals under the direction or supervision of the Alabama Institute for Deaf and Blind",
+   "cite": "Ala. Code § 41-16-51(a)(6)",
+   "source": {
+    "label": "Code of Alabama, as published by the Legislature",
+    "url": "https://alaleg.gov/code-of-alabama?section=41-16-51",
+    "dated": "Read December 25, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "al-ex-codification",
+   "state": "AL",
+   "gov": null,
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Publishing the local code",
+   "covers": "Codifying and publishing a city's or county's laws and ordinances.",
+   "things": [
+    "codification",
+    "code publishing"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Professional services contracts for codification and publication of the laws and ordinances of municipalities and counties.",
+   "cite": "Ala. Code § 41-16-51(a)(12)",
+   "source": {
+    "label": "Code of Alabama, as published by the Legislature",
+    "url": "https://alaleg.gov/code-of-alabama?section=41-16-51",
+    "dated": "Read December 25, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "al-ex-security",
+   "state": "AL",
+   "gov": null,
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Security and safety",
+   "covers": "Services and products tied to security plans, systems, or the safety of people and buildings.",
+   "things": [
+    "security systems",
+    "security cameras",
+    "surveillance cameras",
+    "access control",
+    "alarm systems",
+    "security services"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Contractual services and purchases of products related to, or having an impact upon, security plans, procedures, assessments, measures, or systems, or the security or safety of individuals, structures, facilities, or infrastructures.",
+   "cite": "Ala. Code § 41-16-51(a)(15)",
+   "source": {
+    "label": "Code of Alabama, as published by the Legislature",
+    "url": "https://alaleg.gov/code-of-alabama?section=41-16-51",
+    "dated": "Read December 25, 2026"
+   },
+   "how": "official",
+   "asks": "The words are broad. Ask your attorney or the Examiners of Public Accounts before relying on them for something only loosely tied to security."
+  },
+  {
+   "id": "al-ex-utilities",
+   "state": "AL",
+   "gov": null,
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Utilities at set rates",
+   "covers": "Utility service whose rates are set by law, regulation or ordinance.",
+   "things": [
+    "utilities",
+    "electricity",
+    "water service",
+    "natural gas"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "The rate has to be fixed by law, regulation or ordinance.",
+     "quote": "the rates for which are fixed by law, regulation, or ordinance",
+     "cite": "Ala. Code § 41-16-51(a)"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "shall not be required for utility services, the rates for which are fixed by law, regulation, or ordinance",
+   "cite": "Ala. Code § 41-16-51(a)",
+   "source": {
+    "label": "Code of Alabama, as published by the Legislature",
+    "url": "https://alaleg.gov/code-of-alabama?section=41-16-51",
+    "dated": "Read December 25, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "al-ex-hardware",
+   "state": "AL",
+   "gov": null,
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Computers that must match",
+   "covers": "Computer hardware that is the only kind compatible with what the government owns, and custom software.",
+   "things": [
+    "computers",
+    "servers",
+    "computer hardware",
+    "custom software"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Hardware has to be the only type compatible with what you own.",
+     "quote": "the only type that is compatible with hardware already owned by the entity taking bids",
+     "cite": "Ala. Code § 41-16-51(a)(11)"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Purchases of computer and word processing hardware when the hardware is the only type that is compatible with hardware already owned by the entity taking bids and custom software.",
+   "cite": "Ala. Code § 41-16-51(a)(11)",
+   "source": {
+    "label": "Code of Alabama, as published by the Legislature",
+    "url": "https://alaleg.gov/code-of-alabama?section=41-16-51",
+    "dated": "Read December 25, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "al-ex-gravel",
+   "state": "AL",
+   "gov": null,
+   "entity": "county",
+   "use": "rule",
+   "path": "exempt",
+   "name": "Dirt, sand and gravel",
+   "covers": "Dirt, sand or gravel a county buys from a property owner in the county for a county project.",
+   "things": [
+    "dirt",
+    "sand",
+    "gravel"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "County employees deliver it, with county equipment, to work only they do.",
+     "quote": "shall be delivered to the project site by county employees and equipment used only on project components conducted exclusively by county employees",
+     "cite": "Ala. Code § 41-16-51(a)(14)"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Purchases of dirt, sand, or gravel by a county governing body from in-county property owners in order to supply a county project in which the materials will be used.",
+   "cite": "Ala. Code § 41-16-51(a)(14)",
+   "source": {
+    "label": "Code of Alabama, as published by the Legislature",
+    "url": "https://alaleg.gov/code-of-alabama?section=41-16-51",
+    "dated": "Read December 25, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "al-ex-trash",
+   "state": "AL",
+   "gov": null,
+   "entity": null,
+   "use": "rule",
+   "path": "change",
+   "name": "Renewing trash service",
+   "covers": "Renewing an existing contract for trash, recycling or disposal.",
+   "things": [
+    "trash collection",
+    "recycling services",
+    "solid waste collection",
+    "waste disposal"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Only for a contract already in place.",
+     "quote": "Existing contracts up for renewal for sanitation or solid waste collection",
+     "cite": "Ala. Code § 41-16-51(a)(10)"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Existing contracts up for renewal for sanitation or solid waste collection, recycling, and disposal between municipalities or counties, or both, and those providing the service.",
+   "cite": "Ala. Code § 41-16-51(a)(10)",
+   "source": {
+    "label": "Code of Alabama, as published by the Legislature",
+    "url": "https://alaleg.gov/code-of-alabama?section=41-16-51",
+    "dated": "Read December 25, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "al-ex-crime",
+   "state": "AL",
+   "gov": null,
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Crime prevention services",
+   "covers": "Services that help police prevent and detect crime, and community policing programs.",
+   "things": [
+    "crime prevention services",
+    "gunshot detection",
+    "license plate reader services"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "The purchase of services to aid in the prevention and detection of criminal activity by law enforcement agencies and community-oriented policing programs.",
+   "cite": "Ala. Code § 41-16-51(b)(9)",
+   "source": {
+    "label": "Code of Alabama, as published by the Legislature",
+    "url": "https://alaleg.gov/code-of-alabama?section=41-16-51",
+    "dated": "Read December 25, 2026"
+   },
+   "how": "official",
+   "asks": "It covers services, not equipment."
+  },
+  {
+   "id": "al-ex-repair",
+   "state": "AL",
+   "gov": null,
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Heavy equipment repair",
+   "covers": "Parts and repairs for heavy road equipment and vehicles of 25,000 pounds or more, up to $40,000 a repair.",
+   "things": [
+    "heavy equipment repair",
+    "repair parts",
+    "truck repair",
+    "grader repair"
+   ],
+   "min": null,
+   "max": 40000,
+   "only": null,
+   "conditions": [
+    {
+     "text": "For the street, highway or sanitation department only.",
+     "quote": "for the exclusive use of county and municipal highway, street, and sanitation departments",
+     "cite": "Ala. Code § 41-16-52(a)"
+    },
+    {
+     "text": "The purchase order has to name this section.",
+     "quote": "by specific reference to this section on any purchase orders and purchase commitments",
+     "cite": "Ala. Code § 41-16-52(b)"
+    }
+   ],
+   "limits": [],
+   "approver": {
+    "text": "The governing body approves first, or has a formal policy.",
+    "quote": "unless done so after having received official prior approval of the respective governing board, body, instrumentality, or commission or unless exercised pursuant to a formal policy",
+    "cite": "Ala. Code § 41-16-52(b)"
+   },
+   "papers": [],
+   "quote": "All expenditures of funds for repair parts and the repair of heavy duty off-highway construction equipment or of any vehicles with a gross vehicle weight rating of 25,000 pounds or greater",
+   "cite": "Ala. Code § 41-16-52(a)",
+   "source": {
+    "label": "Code of Alabama, as published by the Legislature",
+    "url": "https://alaleg.gov/code-of-alabama?section=41-16-52",
+    "dated": "Read December 25, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "al-ex-lease",
+   "state": "AL",
+   "gov": null,
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Heavy equipment leases",
+   "covers": "Leasing heavy road equipment for up to $10,000 a month each, and $30,000 a month in all.",
+   "things": [
+    "heavy equipment rental",
+    "equipment lease",
+    "grader rental",
+    "excavator rental"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "For the street, highway or sanitation department only.",
+     "quote": "for exclusive use of county and municipal highway, street, and sanitation departments",
+     "cite": "Ala. Code § 41-16-52(c)"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "involving a monthly rental of not more than ten thousand dollars ($10,000) per month per vehicle or piece of equipment or machinery but not to exceed thirty thousand dollars ($30,000) per month for all such vehicles and pieces of equipment",
+   "cite": "Ala. Code § 41-16-52(c)",
+   "source": {
+    "label": "Code of Alabama, as published by the Legislature",
+    "url": "https://alaleg.gov/code-of-alabama?section=41-16-52",
+    "dated": "Read December 25, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "al-hvac",
+   "state": "AL",
+   "gov": null,
+   "entity": null,
+   "use": "rule",
+   "path": "coop",
+   "name": "Heating and cooling units through a co-op",
+   "covers": "Heating or air conditioning units bought from an approved Alabama vendor on a purchasing co-op.",
+   "things": [
+    "air conditioning",
+    "air conditioning units",
+    "heating units",
+    "hvac",
+    "hvac system"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "A government ran the bid, and the Examiners of Public Accounts approved it.",
+     "quote": "is available as a result of a competitive bid process conducted by a governmental entity which has been approved by the Department of Examiners of Public Accounts",
+     "cite": "Ala. Code § 39-2-2(e)(2)a.1"
+    },
+    {
+     "text": "It isn't on the state program, or the co-op price is the same or lower.",
+     "quote": "at a price that is equal to or less than that available through the state purchasing program",
+     "cite": "Ala. Code § 39-2-2(e)(2)a.2"
+    }
+   ],
+   "limits": [
+    {
+     "text": "It covers buying the units. Installing them still follows the public works law.",
+     "quote": "shall not serve to exempt any public works project from the remaining provisions of this chapter, including, but not limited to, design, installation, and review requirements",
+     "cite": "Ala. Code § 39-2-2(e)(2)b"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "contracts for the purchase of any heating or air conditioning units or systems by any awarding authority",
+   "cite": "Ala. Code § 39-2-2(e)(2)a",
+   "source": {
+    "label": "Code of Alabama, as published by the Legislature",
+    "url": "https://alaleg.gov/code-of-alabama?section=39-2-2",
+    "dated": "Read December 25, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "al-works-materials",
+   "state": "AL",
+   "gov": null,
+   "entity": null,
+   "use": "rule",
+   "path": "special",
+   "name": "Buying a project's materials separately",
+   "covers": "Materials for a building project bought on a co-op, state or GSA contract, apart from the construction bid.",
+   "things": [
+    "construction materials",
+    "building materials"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "The rest of the project is still bid, even if it falls under $100,000.",
+     "quote": "the remaining portion of the public works project shall be subject to the requirements of this title, even if the remaining portion would involve an amount less than one hundred thousand dollars ($100,000)",
+     "cite": "Ala. Code § 39-2-2(m)(2)"
+    }
+   ],
+   "limits": [],
+   "approver": {
+    "text": "By resolution or board action.",
+    "quote": "which is an awarding authority of a contract for public works, by resolution or board action",
+    "cite": "Ala. Code § 39-2-2(m)(1)"
+   },
+   "papers": [],
+   "quote": "may purchase materials or equipment pursuant to Section 41-16-51(a)(14), (16), (17), (18), or (19), even when those materials or equipment are otherwise part of the contract for public works",
+   "cite": "Ala. Code § 39-2-2(m)(1)",
+   "source": {
+    "label": "Code of Alabama, as published by the Legislature",
+    "url": "https://alaleg.gov/code-of-alabama?section=39-2-2",
+    "dated": "Read December 25, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "arc-small-first",
+   "state": "AR",
+   "gov": null,
+   "entity": "municipality",
+   "use": "rule",
+   "path": "small",
+   "name": "Buys of $42,921 or less",
+   "covers": "A city of the first class sets its own steps by ordinance for purchases of $42,921 or less, and state law asks for advertised bids only above that.",
+   "things": [],
+   "min": null,
+   "max": 42921,
+   "only": "Only cities of the first class",
+   "conditions": [
+    {
+     "text": "Follow the steps in the city's own purchasing ordinance.",
+     "quote": "shall provide by ordinance the procedure for making all purchases that do not exceed the sum of thirty-five thousand dollars",
+     "cite": "Ark. Code 14-58-303(b)(1)(A)"
+    }
+   ],
+   "limits": [
+    {
+     "text": "Above $42,921 the city must advertise for competitive bids in a local newspaper.",
+     "quote": "shall invite competitive bidding on the purpose or contract by legal advertisement in any local newspaper",
+     "cite": "Ark. Code 14-58-303(b)(2)(A)(i)"
+    }
+   ],
+   "approver": {
+    "text": "The mayor, or someone the mayor has authorized, makes the purchase.",
+    "quote": "the mayor or the mayor's duly authorized representative shall have exclusive power and responsibility to make purchases of all supplies, apparatus, equipment, materials, and other things",
+    "cite": "Ark. Code 14-58-303(a)"
+   },
+   "papers": [
+    {
+     "text": "Keep each bid, each quote and the papers that go with them.",
+     "quote": "A bid, quote, and the documentation related to a bid or quote shall be maintained as required under § 14-59-114(a)(1)",
+     "cite": "Ark. Code 14-58-303(b)(2)(A)(v)"
+    }
+   ],
+   "quote": "the governing body of any city of the first class shall provide by ordinance the procedure for making all purchases that do not exceed the sum of thirty-five thousand dollars ($35,000)(as of January 1,2025, $42,921)",
+   "cite": "Ark. Code 14-58-303(b)(1)(A)",
+   "source": {
+    "label": "Arkansas Legislative Audit, Prep for Audit for municipalities, reproducing the Arkansas Code",
+    "url": "https://arklegaudit.gov/docs/Prep_For_Audit.pdf",
+    "dated": "December 9, 2025 edition"
+   },
+   "how": "official",
+   "asks": "The city's ordinance can ask for quotes or bids at a lower price. The $42,921 figure is the $35,000 in the statute adjusted from January 1, 2025, and it changes again in 2030."
+  },
+  {
+   "id": "arc-small-second",
+   "state": "AR",
+   "gov": null,
+   "entity": "municipality",
+   "use": "rule",
+   "path": "special",
+   "name": "Buying under the city's own ordinance",
+   "covers": "A city of the second class or an incorporated town may set its own steps by ordinance for all purchases, and the bidding figure in this section names only cities of the first class.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": "Only second-class cities and incorporated towns",
+   "conditions": [
+    {
+     "text": "Look for the city's or town's purchasing ordinance and follow it.",
+     "quote": "may provide by ordinance the procedure for making all purchases",
+     "cite": "Ark. Code 14-58-303(b)(1)(B)"
+    }
+   ],
+   "limits": [],
+   "approver": {
+    "text": "The mayor, or someone the mayor has authorized, makes the purchase.",
+    "quote": "the mayor or the mayor's duly authorized representative shall have exclusive power and responsibility to make purchases of all supplies, apparatus, equipment, materials, and other things",
+    "cite": "Ark. Code 14-58-303(a)"
+   },
+   "papers": [
+    {
+     "text": "Keep each bid, each quote and the papers that go with them.",
+     "quote": "A bid, quote, and the documentation related to a bid or quote shall be maintained as required under § 14-59-114(a)(1)",
+     "cite": "Ark. Code 14-58-303(b)(2)(A)(v)"
+    }
+   ],
+   "quote": "the governing body of any city of the second class or incorporated town may provide by ordinance the procedure for making all purchases",
+   "cite": "Ark. Code 14-58-303(b)(1)(B)",
+   "source": {
+    "label": "Arkansas Legislative Audit, Prep for Audit for municipalities, reproducing the Arkansas Code",
+    "url": "https://arklegaudit.gov/docs/Prep_For_Audit.pdf",
+    "dated": "December 9, 2025 edition"
+   },
+   "how": "official",
+   "asks": "This section states no dollar limit for these places and doesn't say what applies when there is no ordinance, so ask the city attorney. Construction has its own law, section 22-9-203, which Agora has not read."
+  },
+  {
+   "id": "arc-waiver",
+   "state": "AR",
+   "gov": null,
+   "entity": "municipality",
+   "use": "rule",
+   "path": "special",
+   "name": "Council waiver of bidding",
+   "covers": "The city council may waive competitive bidding by resolution in an exceptional situation where bidding is not feasible or practical.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "The situation must be exceptional, with bidding not feasible or not practical.",
+     "quote": "in exceptional situations where this procedure is deemed not feasible or practical",
+     "cite": "Ark. Code 14-58-303(b)(2)(B)"
+    }
+   ],
+   "limits": [],
+   "approver": {
+    "text": "The city's governing body must vote the waiver.",
+    "quote": "The governing body by resolution may waive the requirements of competitive bidding",
+    "cite": "Ark. Code 14-58-303(b)(2)(B)"
+   },
+   "papers": [
+    {
+     "text": "A resolution of the governing body.",
+     "quote": "The governing body by resolution may waive the requirements of competitive bidding",
+     "cite": "Ark. Code 14-58-303(b)(2)(B)"
+    }
+   ],
+   "quote": "The governing body by resolution may waive the requirements of competitive bidding in exceptional situations where this procedure is deemed not feasible or practical",
+   "cite": "Ark. Code 14-58-303(b)(2)(B)",
+   "source": {
+    "label": "Arkansas Legislative Audit, Prep for Audit for municipalities, reproducing the Arkansas Code",
+    "url": "https://arklegaudit.gov/docs/Prep_For_Audit.pdf",
+    "dated": "December 9, 2025 edition"
+   },
+   "how": "official",
+   "asks": "The text gives no list of what counts as exceptional. Construction has its own law, section 22-9-203, which Agora has not read."
+  },
+  {
    "id": "mc-small-1",
    "state": "AZ",
    "gov": "Maricopa County",
@@ -1959,27 +3178,31 @@
    "use": "rule",
    "path": "small",
    "name": "Informal buying up to $250,000",
-   "covers": "Since September 2023, a purchase up to $250,000 does not need a formal bid or proposal.",
+   "covers": "A purchase of $250,000 or less can use an informal competition instead of a formal bid or proposal.",
    "things": [],
    "min": null,
    "max": 250000,
    "only": null,
    "conditions": [
     {
-     "text": "The change took effect on September 1, 2023.",
-     "quote": "to increase the formal competitive procurement threshold, effective Sept. 1, 2023.",
-     "cite": "Item 49, Ordinance G-7125"
+     "text": "The city's own regulations set how the informal competition works.",
+     "quote": "using informal competitive methods in accordance with regulations",
+     "cite": "Phoenix City Code 43-11(B)"
     }
    ],
    "limits": [],
-   "approver": null,
+   "approver": {
+    "text": "A contract over the charter's payment threshold goes to the city council.",
+    "quote": "All contracts for goods or services with a price or cost in excess of the payment ordinance threshold must be submitted to City Council for contractual and payment authorization.",
+    "cite": "Phoenix City Code 43-10(D)"
+   },
    "papers": [],
-   "quote": "will increase the formal competitive procurement threshold from $100,000 to $250,000.",
-   "cite": "Item 49, Ordinance G-7125",
+   "quote": "Procurements of goods or services where the price or cost anticipated will not exceed $250,000.00 may be solicited and awarded using informal competitive methods in accordance with regulations.",
+   "cite": "Phoenix City Code 43-11(B)",
    "source": {
-    "label": "Phoenix City Council formal meeting minutes",
-    "url": "https://www.phoenix.gov/cityclerksite/City%20Council%20Meeting%20Files/6-28-23%20Formal%20Minutes%20Final.pdf",
-    "dated": "June 28, 2023"
+    "label": "Phoenix City Code, chapter 43",
+    "url": "https://phoenix.municipal.codes/CC/43-11",
+    "dated": "Current through Ordinance G-7524, June 17, 2026"
    },
    "how": "official",
    "asks": "Informal does not mean no quotes. The number of quotes needed at each price is in the city's regulations, which were not found. Ask before buying from one supplier."
@@ -3019,36 +4242,6 @@
    "asks": "Ask which lists exist, and how to choose among the listed suppliers for each order."
   },
   {
-   "id": "phx-legal",
-   "state": "AZ",
-   "gov": "City of Phoenix",
-   "entity": null,
-   "use": "rule",
-   "path": "professional",
-   "name": "Outside lawyers",
-   "covers": "The City Attorney may hire outside lawyers for the city.",
-   "things": [
-    "legal services",
-    "outside counsel"
-   ],
-   "min": null,
-   "max": null,
-   "only": null,
-   "conditions": [],
-   "limits": [],
-   "approver": null,
-   "papers": [],
-   "quote": "The City Code authorizes the City Attorney to enter into agreements to provide legal services for the City.",
-   "cite": "Item 26, Ordinance S-52662",
-   "source": {
-    "label": "Phoenix City Council formal meeting agenda",
-    "url": "https://www.phoenix.gov/content/dam/phoenix/cityclerksite/city-council-meeting-files/2026/3-4-26%20Formal%20Agenda%20-FINAL.pdf",
-    "dated": "March 4, 2026"
-   },
-   "how": "official",
-   "asks": "Departments should go through the City Attorney. Ask when the council must approve the cost."
-  },
-  {
    "id": "phx-design",
    "state": "AZ",
    "gov": "City of Phoenix",
@@ -3520,12 +4713,12 @@
    "quote": "The procurement of goods or services without competition is authorized when there is only one source for the required goods or services if the Procurement Officer issues a determination describing the lack of other sources.",
    "cite": "Phoenix City Code 43-11(D)(1)",
    "source": {
-    "label": "Phoenix City Code, chapter 43, seen only in a search result",
+    "label": "Phoenix City Code, chapter 43",
     "url": "https://phoenix.municipal.codes/CC/43-11",
-    "dated": null
+    "dated": "Current through Ordinance G-7524, June 17, 2026"
    },
-   "how": "excerpt",
-   "asks": "Only a search result's excerpt was seen. Ask the city's Procurement Division for the current section before relying on it."
+   "how": "official",
+   "asks": null
   },
   {
    "id": "phx-code-emergency",
@@ -3540,13 +4733,7 @@
    "min": null,
    "max": null,
    "only": null,
-   "conditions": [
-    {
-     "text": "Get as much competition as you can.",
-     "quote": "Any procurement under this subsection shall be made with as much competition as is practicable under the circumstances.",
-     "cite": "Phoenix City Code 43-11(D)"
-    }
-   ],
+   "conditions": [],
    "limits": [],
    "approver": {
     "text": "The Procurement Officer decides.",
@@ -3557,12 +4744,12 @@
    "quote": "The procurement of goods or services without competition is authorized when there exists a threat to public health, welfare, safety, or other conditions, if the Procurement Officer issues a determination describing the emergency.",
    "cite": "Phoenix City Code 43-11(D)(2)",
    "source": {
-    "label": "Phoenix City Code, chapter 43, seen only in a search result",
+    "label": "Phoenix City Code, chapter 43",
     "url": "https://phoenix.municipal.codes/CC/43-11",
-    "dated": null
+    "dated": "Current through Ordinance G-7524, June 17, 2026"
    },
-   "how": "excerpt",
-   "asks": "Only a search result's excerpt was seen. Ask the city's Procurement Division for the current section before relying on it."
+   "how": "official",
+   "asks": null
   },
   {
    "id": "phx-code-special",
@@ -3594,12 +4781,12 @@
    "quote": "The procurement of goods or services without competition, or under an alternative method of competition, is authorized when special circumstances exist in accordance with the regulations.",
    "cite": "Phoenix City Code 43-11(D)(3)",
    "source": {
-    "label": "Phoenix City Code, chapter 43, seen only in a search result",
+    "label": "Phoenix City Code, chapter 43",
     "url": "https://phoenix.municipal.codes/CC/43-11",
-    "dated": null
+    "dated": "Current through Ordinance G-7524, June 17, 2026"
    },
-   "how": "excerpt",
-   "asks": "What counts as special circumstances is in the city's regulations, which were not found. Only a search result's excerpt of the code was seen."
+   "how": "official",
+   "asks": "What counts as special circumstances is in the city's regulations (Administrative Regulation 3.10), which were not found."
   },
   {
    "id": "phx-code-coop",
@@ -3609,28 +4796,34 @@
    "use": "rule",
    "path": "coop",
    "name": "Cooperative purchasing, city code",
-   "covers": "The City Manager may join or run a cooperative purchase.",
+   "covers": "The City Manager may join or run a cooperative purchase of any goods or services.",
    "things": [],
    "min": null,
    "max": null,
    "only": null,
-   "conditions": [],
+   "conditions": [
+    {
+     "text": "State law and the rest of the chapter still apply.",
+     "quote": "In accordance with State law and as otherwise provided in this chapter",
+     "cite": "Phoenix City Code 43-31"
+    }
+   ],
    "limits": [],
    "approver": {
     "text": "The City Manager has the authority.",
-    "quote": "the City Manager is authorized to participate in, sponsor, conduct or administer any cooperative purchasing agreement.",
+    "quote": "the City Manager is authorized to participate in, sponsor, conduct or administer any cooperative purchasing agreement",
     "cite": "Phoenix City Code 43-31"
    },
    "papers": [],
-   "quote": "In accordance with State law and as otherwise provided in this chapter, the City Manager is authorized to participate in, sponsor, conduct or administer any cooperative purchasing agreement.",
+   "quote": "the City Manager is authorized to participate in, sponsor, conduct or administer any cooperative purchasing agreement for the procurement of any goods or services with one or more public procurement units",
    "cite": "Phoenix City Code 43-31",
    "source": {
-    "label": "Phoenix City Code, chapter 43, seen only in a search result",
+    "label": "Phoenix City Code, chapter 43",
     "url": "https://phoenix.municipal.codes/CC/43-31",
-    "dated": null
+    "dated": "Current through Ordinance G-7524, June 17, 2026"
    },
-   "how": "excerpt",
-   "asks": "Only a search result's excerpt was seen. Ask the city's Procurement Division for the current section before relying on it."
+   "how": "official",
+   "asks": "The code doesn't say which co-op contracts count or how a department gets approval. The city's cooperative purchasing regulations were not found."
   },
   {
    "id": "phx-ex-fuel",
@@ -3654,14 +4847,14 @@
    "approver": null,
    "papers": [],
    "quote": "Petroleum, fuels or energy purchases authorized by City Council",
-   "cite": "Phoenix City Code 43-2(B)",
+   "cite": "Phoenix City Code 43-2(B)(6)",
    "source": {
-    "label": "Phoenix City Code, chapter 43, seen only in a search result",
+    "label": "Phoenix City Code, chapter 43",
     "url": "https://phoenix.municipal.codes/CC/43-2",
-    "dated": null
+    "dated": "Current through Ordinance G-7524, June 17, 2026"
    },
-   "how": "excerpt",
-   "asks": "Only a search result's excerpt was seen. Ask the city's Procurement Division for the current section before relying on it."
+   "how": "official",
+   "asks": null
   },
   {
    "id": "phx-ex-grants",
@@ -3683,14 +4876,14 @@
    "approver": null,
    "papers": [],
    "quote": "Any process used to award grants and grant funds by or through the City",
-   "cite": "Phoenix City Code 43-2(B)",
+   "cite": "Phoenix City Code 43-2(B)(3)",
    "source": {
-    "label": "Phoenix City Code, chapter 43, seen only in a search result",
+    "label": "Phoenix City Code, chapter 43",
     "url": "https://phoenix.municipal.codes/CC/43-2",
-    "dated": null
+    "dated": "Current through Ordinance G-7524, June 17, 2026"
    },
-   "how": "excerpt",
-   "asks": "Only a search result's excerpt was seen. Ask the city's Procurement Division for the current section before relying on it."
+   "how": "official",
+   "asks": null
   },
   {
    "id": "phx-ex-council",
@@ -3710,18 +4903,18 @@
    "approver": {
     "text": "The City Council, before the purchase.",
     "quote": "when authorized in advance by the City Council",
-    "cite": "Phoenix City Code 43-2(B)"
+    "cite": "Phoenix City Code 43-2(B)(7)"
    },
    "papers": [],
    "quote": "Goods or services purchased or received by the City without a procurement, when authorized in advance by the City Council",
-   "cite": "Phoenix City Code 43-2(B)",
+   "cite": "Phoenix City Code 43-2(B)(7)",
    "source": {
-    "label": "Phoenix City Code, chapter 43, seen only in a search result",
+    "label": "Phoenix City Code, chapter 43",
     "url": "https://phoenix.municipal.codes/CC/43-2",
-    "dated": null
+    "dated": "Current through Ordinance G-7524, June 17, 2026"
    },
-   "how": "excerpt",
-   "asks": "Only a search result's excerpt was seen. Ask the city's Procurement Division for the current section before relying on it."
+   "how": "official",
+   "asks": null
   },
   {
    "id": "az-scope",
@@ -4728,6 +5921,101 @@
    },
    "how": "official",
    "asks": "Confirm your own code does not add steps."
+  },
+  {
+   "id": "phx-ex-legal",
+   "state": "AZ",
+   "gov": "City of Phoenix",
+   "entity": null,
+   "use": "rule",
+   "path": "professional",
+   "name": "Lawyers and expert witnesses",
+   "covers": "Legal services the City Attorney hires are outside the procurement chapter.",
+   "things": [
+    "legal services",
+    "attorneys",
+    "lawyers",
+    "expert witnesses"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "The City Attorney does the hiring.",
+    "quote": "legal advisors or consultants hired by the City Attorney",
+    "cite": "Phoenix City Code 43-2(B)(4)"
+   },
+   "papers": [],
+   "quote": "Legal services, including the services of attorneys, expert witnesses and other legal advisors or consultants hired by the City Attorney",
+   "cite": "Phoenix City Code 43-2(B)(4)",
+   "source": {
+    "label": "Phoenix City Code, chapter 43",
+    "url": "https://phoenix.municipal.codes/CC/43-2",
+    "dated": "Current through Ordinance G-7524, June 17, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "phx-ex-investigate",
+   "state": "AZ",
+   "gov": "City of Phoenix",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Special investigative services",
+   "covers": "Special investigative services for law enforcement are outside the procurement chapter.",
+   "things": [
+    "investigative services",
+    "investigators"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Special investigative services for law enforcement purposes",
+   "cite": "Phoenix City Code 43-2(B)(5)",
+   "source": {
+    "label": "Phoenix City Code, chapter 43",
+    "url": "https://phoenix.municipal.codes/CC/43-2",
+    "dated": "Current through Ordinance G-7524, June 17, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "phx-ex-develop",
+   "state": "AZ",
+   "gov": "City of Phoenix",
+   "entity": null,
+   "use": "rule",
+   "path": "special",
+   "name": "Development agreements",
+   "covers": "Development agreements, as Arizona law defines them, are outside the procurement chapter.",
+   "things": [
+    "development agreements"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Development agreements as defined under Arizona law",
+   "cite": "Phoenix City Code 43-2(B)(9)",
+   "source": {
+    "label": "Phoenix City Code, chapter 43",
+    "url": "https://phoenix.municipal.codes/CC/43-2",
+    "dated": "Current through Ordinance G-7524, June 17, 2026"
+   },
+   "how": "official",
+   "asks": null
   },
   {
    "id": "cac-small-works",
@@ -6859,51 +8147,23 @@
    "min": null,
    "max": null,
    "only": null,
-   "conditions": [
-    {
-     "text": "A buyer must show that the price and terms are fair and that using the contract is in the city's interest.",
-     "quote": "the Buyer must establish that the prices being paid and the terms and conditions are fair and reasonable and that use of the existing contract is in the City’s best interest.",
-     "cite": "Cooperative Purchases, p. 46"
-    },
-    {
-     "text": "The usual dollar limits and approvals still apply.",
-     "quote": "The same dollar thresholds and supervisory approval must still be adhered to like any other purchase.",
-     "cite": "Cooperative Purchases, p. 46"
-    }
-   ],
-   "limits": [
-    {
-     "text": "The order must be a city purchase order or contract, not one placed on the other government's paper.",
-     "quote": "Purchases can only be made using a City Purchase Order or contract. The same dollar thresholds and supervisory approval must still be adhered to like any other purchase.",
-     "cite": "Cooperative Purchases, p. 46"
-    },
-    {
-     "text": "No order without a copy of the contract on file showing it is still in force.",
-     "quote": "purchases shall not be made against other governmental contracts unless a copy of the contract or related government correspondence is filed in purchasing to verify that: (1) a current contract exists;",
-     "cite": "Cooperative Purchases, p. 46"
-    }
-   ],
+   "conditions": [],
+   "limits": [],
    "approver": {
-    "text": "The manager of General Services decides it is in the city's interest and may authorize it.",
-    "quote": "If the manager of general services determines that such purchases are in the best interests of the city, he or she may authorize purchases",
-    "cite": "D.R.M.C. § 20-64.5, quoted on p. 46"
+    "text": "The manager decides it is in the city's interest and may authorize it.",
+    "quote": "If the manager determines that such purchases are in the best interests of the city, they may authorize purchases",
+    "cite": "D.R.M.C. § 20-64.5"
    },
-   "papers": [
-    {
-     "text": "A copy of the contract or government letter in the purchasing file.",
-     "quote": "unless a copy of the contract or related government correspondence is filed in purchasing to verify that: (1) a current contract exists; (2) the contract number referenced is correct",
-     "cite": "Cooperative Purchases, p. 46"
-    }
-   ],
+   "papers": [],
    "quote": "any cooperative procurement endeavor which utilizes general public bidding guidelines and may authorize purchases related thereto.",
-   "cite": "D.R.M.C. § 20-64.5, quoted on p. 46",
+   "cite": "D.R.M.C. § 20-64.5",
    "source": {
-    "label": "Denver General Services Purchasing Policy and Procedure Manual",
-    "url": "https://www.denvergov.org/content/dam/denvergov/Portals/573/documents/Purchasing%20Policy%20Manual%2009202017.pdf",
-    "dated": "September 20, 2017"
+    "label": "Denver Revised Municipal Code, chapter 20, article IV",
+    "url": "https://library.municode.com/co/denver/codes/code_of_ordinances?nodeId=TITIIREMUCO_CH20FI_ARTIVCOPUCO_DIV2PU_S20-64.5COPU",
+    "dated": "Read December 25, 2026"
    },
    "how": "official",
-   "asks": "The code speaks of \"goods and services\" and does not say construction. The code text is quoted from the 2017 manual; check § 20-64.5 for later changes. City Council approval at $500,000 still applies."
+   "asks": "The code was rewritten in January 2025. The purchasing manual that adds steps for these purchases is from 2017, so ask Purchasing for the current one. City Council approval at $500,000 still applies."
   },
   {
    "id": "den-g-piggy",
@@ -6920,49 +8180,27 @@
    "only": null,
    "conditions": [
     {
-     "text": "A buyer must show that the price and terms are fair and that using the contract is in the city's interest.",
-     "quote": "the Buyer must establish that the prices being paid and the terms and conditions are fair and reasonable and that use of the existing contract is in the City’s best interest.",
-     "cite": "Cooperative Purchases, p. 46"
-    },
-    {
-     "text": "The usual dollar limits and approvals still apply.",
-     "quote": "The same dollar thresholds and supervisory approval must still be adhered to like any other purchase.",
-     "cite": "Cooperative Purchases, p. 46"
+     "text": "The purchase has to match the contract's prices, scope and deliverables.",
+     "quote": "reflective of the same price structures, scopes of work and deliverables of that purchase contract",
+     "cite": "D.R.M.C. § 20-64.5"
     }
    ],
-   "limits": [
-    {
-     "text": "The order must be a city purchase order or contract, not one placed on the other government's paper.",
-     "quote": "Purchases can only be made using a City Purchase Order or contract. The same dollar thresholds and supervisory approval must still be adhered to like any other purchase.",
-     "cite": "Cooperative Purchases, p. 46"
-    },
-    {
-     "text": "No order without a copy of the contract on file showing it is still in force.",
-     "quote": "purchases shall not be made against other governmental contracts unless a copy of the contract or related government correspondence is filed in purchasing to verify that: (1) a current contract exists;",
-     "cite": "Cooperative Purchases, p. 46"
-    }
-   ],
+   "limits": [],
    "approver": {
-    "text": "The manager of General Services decides it is in the city's interest and may authorize it.",
-    "quote": "If the manager of general services determines that such purchases are in the best interests of the city, he or she may authorize purchases",
-    "cite": "D.R.M.C. § 20-64.5, quoted on p. 46"
+    "text": "The manager decides it is in the city's interest and may authorize it.",
+    "quote": "If the manager determines that such purchases are in the best interests of the city, they may authorize purchases",
+    "cite": "D.R.M.C. § 20-64.5"
    },
-   "papers": [
-    {
-     "text": "A copy of the contract or government letter in the purchasing file.",
-     "quote": "unless a copy of the contract or related government correspondence is filed in purchasing to verify that: (1) a current contract exists; (2) the contract number referenced is correct",
-     "cite": "Cooperative Purchases, p. 46"
-    }
-   ],
-   "quote": "or other governmental jurisdictions at the prices, terms, and conditions therein contained, anything to the contrary in this division notwithstanding.",
-   "cite": "D.R.M.C. § 20-64.5, quoted on p. 46",
+   "papers": [],
+   "quote": "they may authorize purchases under any general bid or purchase contracts of the United States Government, State of Colorado, or other governmental jurisdictions",
+   "cite": "D.R.M.C. § 20-64.5",
    "source": {
-    "label": "Denver General Services Purchasing Policy and Procedure Manual",
-    "url": "https://www.denvergov.org/content/dam/denvergov/Portals/573/documents/Purchasing%20Policy%20Manual%2009202017.pdf",
-    "dated": "September 20, 2017"
+    "label": "Denver Revised Municipal Code, chapter 20, article IV",
+    "url": "https://library.municode.com/co/denver/codes/code_of_ordinances?nodeId=TITIIREMUCO_CH20FI_ARTIVCOPUCO_DIV2PU_S20-64.5COPU",
+    "dated": "Read December 25, 2026"
    },
    "how": "official",
-   "asks": "The manual tells buyers some of these contracts \"may not be competitively bid\"; check before using federal money. The code text is quoted from the 2017 manual; check § 20-64.5 for later changes. City Council approval at $500,000 still applies."
+   "asks": "The code was rewritten in January 2025. The purchasing manual that adds steps for these purchases is from 2017, so ask Purchasing for the current one. City Council approval at $500,000 still applies."
   },
   {
    "id": "den-g-state",
@@ -6979,49 +8217,27 @@
    "only": null,
    "conditions": [
     {
-     "text": "A buyer must show that the price and terms are fair and that using the contract is in the city's interest.",
-     "quote": "the Buyer must establish that the prices being paid and the terms and conditions are fair and reasonable and that use of the existing contract is in the City’s best interest.",
-     "cite": "Cooperative Purchases, p. 46"
-    },
-    {
-     "text": "The usual dollar limits and approvals still apply.",
-     "quote": "The same dollar thresholds and supervisory approval must still be adhered to like any other purchase.",
-     "cite": "Cooperative Purchases, p. 46"
+     "text": "The purchase has to match the contract's prices, scope and deliverables.",
+     "quote": "reflective of the same price structures, scopes of work and deliverables of that purchase contract",
+     "cite": "D.R.M.C. § 20-64.5"
     }
    ],
-   "limits": [
-    {
-     "text": "The order must be a city purchase order or contract, not one placed on the other government's paper.",
-     "quote": "Purchases can only be made using a City Purchase Order or contract. The same dollar thresholds and supervisory approval must still be adhered to like any other purchase.",
-     "cite": "Cooperative Purchases, p. 46"
-    },
-    {
-     "text": "No order without a copy of the contract on file showing it is still in force.",
-     "quote": "purchases shall not be made against other governmental contracts unless a copy of the contract or related government correspondence is filed in purchasing to verify that: (1) a current contract exists;",
-     "cite": "Cooperative Purchases, p. 46"
-    }
-   ],
+   "limits": [],
    "approver": {
-    "text": "The manager of General Services decides it is in the city's interest and may authorize it.",
-    "quote": "If the manager of general services determines that such purchases are in the best interests of the city, he or she may authorize purchases",
-    "cite": "D.R.M.C. § 20-64.5, quoted on p. 46"
+    "text": "The manager decides it is in the city's interest and may authorize it.",
+    "quote": "If the manager determines that such purchases are in the best interests of the city, they may authorize purchases",
+    "cite": "D.R.M.C. § 20-64.5"
    },
-   "papers": [
-    {
-     "text": "A copy of the contract or government letter in the purchasing file.",
-     "quote": "unless a copy of the contract or related government correspondence is filed in purchasing to verify that: (1) a current contract exists; (2) the contract number referenced is correct",
-     "cite": "Cooperative Purchases, p. 46"
-    }
-   ],
-   "quote": "he or she may authorize purchases under any general bid or purchase contracts of the United States Government, State of Colorado, or other governmental jurisdictions",
-   "cite": "D.R.M.C. § 20-64.5, quoted on p. 46",
+   "papers": [],
+   "quote": "they may authorize purchases under any general bid or purchase contracts of the United States Government, State of Colorado, or other governmental jurisdictions",
+   "cite": "D.R.M.C. § 20-64.5",
    "source": {
-    "label": "Denver General Services Purchasing Policy and Procedure Manual",
-    "url": "https://www.denvergov.org/content/dam/denvergov/Portals/573/documents/Purchasing%20Policy%20Manual%2009202017.pdf",
-    "dated": "September 20, 2017"
+    "label": "Denver Revised Municipal Code, chapter 20, article IV",
+    "url": "https://library.municode.com/co/denver/codes/code_of_ordinances?nodeId=TITIIREMUCO_CH20FI_ARTIVCOPUCO_DIV2PU_S20-64.5COPU",
+    "dated": "Read December 25, 2026"
    },
    "how": "official",
-   "asks": "The code text is quoted from the 2017 manual; check § 20-64.5 for later changes. City Council approval at $500,000 still applies."
+   "asks": "The code was rewritten in January 2025. The purchasing manual that adds steps for these purchases is from 2017, so ask Purchasing for the current one. City Council approval at $500,000 still applies."
   },
   {
    "id": "den-g-fed",
@@ -7038,54 +8254,27 @@
    "only": null,
    "conditions": [
     {
-     "text": "A buyer must show that the price and terms are fair and that using the contract is in the city's interest.",
-     "quote": "the Buyer must establish that the prices being paid and the terms and conditions are fair and reasonable and that use of the existing contract is in the City’s best interest.",
-     "cite": "Cooperative Purchases, p. 46"
-    },
-    {
-     "text": "The usual dollar limits and approvals still apply.",
-     "quote": "The same dollar thresholds and supervisory approval must still be adhered to like any other purchase.",
-     "cite": "Cooperative Purchases, p. 46"
-    },
-    {
-     "text": "Staff are warned that GSA contracts may not have been bid.",
-     "quote": "Can be used for Sole Sources / Professional Preferences requests to avoid recording a bid exception • Price Agreements & GSA contracts may not be competitively bid",
-     "cite": "Cooperative purchasing tips, p. 77"
+     "text": "The purchase has to match the contract's prices, scope and deliverables.",
+     "quote": "reflective of the same price structures, scopes of work and deliverables of that purchase contract",
+     "cite": "D.R.M.C. § 20-64.5"
     }
    ],
-   "limits": [
-    {
-     "text": "The order must be a city purchase order or contract, not one placed on the other government's paper.",
-     "quote": "Purchases can only be made using a City Purchase Order or contract. The same dollar thresholds and supervisory approval must still be adhered to like any other purchase.",
-     "cite": "Cooperative Purchases, p. 46"
-    },
-    {
-     "text": "No order without a copy of the contract on file showing it is still in force.",
-     "quote": "purchases shall not be made against other governmental contracts unless a copy of the contract or related government correspondence is filed in purchasing to verify that: (1) a current contract exists;",
-     "cite": "Cooperative Purchases, p. 46"
-    }
-   ],
+   "limits": [],
    "approver": {
-    "text": "The manager of General Services decides it is in the city's interest and may authorize it.",
-    "quote": "If the manager of general services determines that such purchases are in the best interests of the city, he or she may authorize purchases",
-    "cite": "D.R.M.C. § 20-64.5, quoted on p. 46"
+    "text": "The manager decides it is in the city's interest and may authorize it.",
+    "quote": "If the manager determines that such purchases are in the best interests of the city, they may authorize purchases",
+    "cite": "D.R.M.C. § 20-64.5"
    },
-   "papers": [
-    {
-     "text": "A copy of the contract or government letter in the purchasing file.",
-     "quote": "unless a copy of the contract or related government correspondence is filed in purchasing to verify that: (1) a current contract exists; (2) the contract number referenced is correct",
-     "cite": "Cooperative Purchases, p. 46"
-    }
-   ],
-   "quote": "he or she may authorize purchases under any general bid or purchase contracts of the United States Government",
-   "cite": "D.R.M.C. § 20-64.5, quoted on p. 46",
+   "papers": [],
+   "quote": "they may authorize purchases under any general bid or purchase contracts of the United States Government, State of Colorado, or other governmental jurisdictions",
+   "cite": "D.R.M.C. § 20-64.5",
    "source": {
-    "label": "Denver General Services Purchasing Policy and Procedure Manual",
-    "url": "https://www.denvergov.org/content/dam/denvergov/Portals/573/documents/Purchasing%20Policy%20Manual%2009202017.pdf",
-    "dated": "September 20, 2017"
+    "label": "Denver Revised Municipal Code, chapter 20, article IV",
+    "url": "https://library.municode.com/co/denver/codes/code_of_ordinances?nodeId=TITIIREMUCO_CH20FI_ARTIVCOPUCO_DIV2PU_S20-64.5COPU",
+    "dated": "Read December 25, 2026"
    },
    "how": "official",
-   "asks": "The federal government itself limits which GSA schedules local governments may use; the manual does not say which. The code text is quoted from the 2017 manual; check § 20-64.5 for later changes. City Council approval at $500,000 still applies."
+   "asks": "The code was rewritten in January 2025. The purchasing manual that adds steps for these purchases is from 2017, so ask Purchasing for the current one. City Council approval at $500,000 still applies. The federal government itself limits which GSA schedules local governments may use."
   },
   {
    "id": "den-g-iga",
@@ -7101,28 +8290,22 @@
    "max": null,
    "only": null,
    "conditions": [],
-   "limits": [
-    {
-     "text": "Agreements that share tax money go to City Council.",
-     "quote": "Intergovernmental Agreements: Intergovernmental agreements that provide for tax revenue sharing. Intergovernmental agreements that require further legislative action by City Council",
-     "cite": "City Council procedures, p. 63"
-    }
-   ],
+   "limits": [],
    "approver": {
-    "text": "The manager of General Services.",
-    "quote": "The manager of general services may authorize purchases of goods and services pursuant to any intergovernmental agreement",
-    "cite": "D.R.M.C. § 20-64.5, quoted on p. 46"
+    "text": "The manager decides.",
+    "quote": "which, in the opinion of the manager, is in the best interest of the city",
+    "cite": "D.R.M.C. § 20-64.5"
    },
    "papers": [],
-   "quote": "The manager of general services may authorize purchases of goods and services pursuant to any intergovernmental agreement which, in the opinion of the manager of general services, is in the best interest of the city.",
-   "cite": "D.R.M.C. § 20-64.5, quoted on p. 46",
+   "quote": "The manager may authorize purchases of goods and services pursuant to any intergovernmental agreement which, in the opinion of the manager, is in the best interest of the city.",
+   "cite": "D.R.M.C. § 20-64.5",
    "source": {
-    "label": "Denver General Services Purchasing Policy and Procedure Manual",
-    "url": "https://www.denvergov.org/content/dam/denvergov/Portals/573/documents/Purchasing%20Policy%20Manual%2009202017.pdf",
-    "dated": "September 20, 2017"
+    "label": "Denver Revised Municipal Code, chapter 20, article IV",
+    "url": "https://library.municode.com/co/denver/codes/code_of_ordinances?nodeId=TITIIREMUCO_CH20FI_ARTIVCOPUCO_DIV2PU_S20-64.5COPU",
+    "dated": "Read December 25, 2026"
    },
    "how": "official",
-   "asks": "The code text is quoted from the 2017 manual; check § 20-64.5 for later changes. City Council approval at $500,000 still applies."
+   "asks": "The code was rewritten in January 2025. The purchasing manual that adds steps for these purchases is from 2017, so ask Purchasing for the current one. City Council approval at $500,000 still applies."
   },
   {
    "id": "den-g-emerg",
@@ -15093,6 +16276,108 @@
    "asks": "A limit on every route, not a route. Read in the 2024 edition; check for later amendments."
   },
   {
+   "id": "den-code-oncall",
+   "state": "CO",
+   "gov": "City and County of Denver",
+   "entity": null,
+   "use": "rule",
+   "path": "emergency",
+   "name": "On-call emergency contracts",
+   "covers": "Emergency supplies or services from a supplier the city already has under an on-call contract.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "The on-call contract itself was won by bid or proposal.",
+     "quote": "The manager shall award such contracts by invitation for bid or request for proposal",
+     "cite": "D.R.M.C. § 20-68"
+    }
+   ],
+   "limits": [
+    {
+     "text": "Over $25,000 for one incident, the manager must first declare an emergency in writing.",
+     "quote": "in excess of twenty-five thousand dollars ($25,000.00) for an incident, unless the manager declares in writing that the incident is an emergency",
+     "cite": "D.R.M.C. § 20-68"
+    },
+    {
+     "text": "An on-call contract stops at $1,000,000 and three years, with up to two one-year extensions.",
+     "quote": "Such contracts shall not exceed one million dollars ($1,000,000.00) nor three (3) years with the possibility of two (2), one (1) year extensions.",
+     "cite": "D.R.M.C. § 20-68"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "The manager may award contracts for supplies or services to be utilized in emergencies.",
+   "cite": "D.R.M.C. § 20-68",
+   "source": {
+    "label": "Denver Revised Municipal Code, chapter 20, article IV",
+    "url": "https://library.municode.com/co/denver/codes/code_of_ordinances?nodeId=TITIIREMUCO_CH20FI_ARTIVCOPUCO_DIV2PU_S20-64.5COPU",
+    "dated": "Read December 25, 2026"
+   },
+   "how": "official",
+   "asks": "Ask Purchasing which on-call contracts are in force."
+  },
+  {
+   "id": "aur-code-oncall",
+   "state": "CO",
+   "gov": "City of Aurora",
+   "entity": null,
+   "use": "rule",
+   "path": "special",
+   "name": "Task orders on an on-call contract",
+   "covers": "Engineering and construction jobs can go as task orders to firms already on a master on-call contract.",
+   "things": [
+    "engineering",
+    "construction",
+    "job order"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "The firm won its place in an open competition.",
+     "quote": "upon completion and positive evaluation of an open competitive solicitation for job order engineering services (JOES), master engineering service agreements (MESA), construction or other job order contracts",
+     "cite": "City Code § 2-671(5)"
+    },
+    {
+     "text": "Departments should consider a quick competition among the on-call firms.",
+     "quote": "Consideration shall be given by departments for use of an additional, but accelerated, competitive proposal solicitation to the master on-call firms for job specific task orders.",
+     "cite": "City Code § 2-671(5)"
+    }
+   ],
+   "limits": [
+    {
+     "text": "A task order can't go over the contract's limit.",
+     "quote": "not to exceed the contract limit of the contract value",
+     "cite": "City Code § 2-671(5)"
+    }
+   ],
+   "approver": {
+    "text": "The purchasing manager awards task orders.",
+    "quote": "the purchasing manager shall be authorized to award job specific task orders",
+    "cite": "City Code § 2-671(5)"
+   },
+   "papers": [
+    {
+     "text": "A written reason, when a job goes straight to one firm.",
+     "quote": "Departments shall provide written justification to the purchasing manager for job specific task orders to be awarded directly to any firm with a master on-call contract.",
+     "cite": "City Code § 2-671(5)"
+    }
+   ],
+   "quote": "Upon award of a master on-call contract, the purchasing manager shall be authorized to award job specific task orders of various values not to exceed the contract limit of the contract value.",
+   "cite": "City Code § 2-671(5)",
+   "source": {
+    "label": "Aurora City Code, chapter 2, article VI",
+    "url": "https://aurora.municipal.codes/Code/2-671",
+    "dated": "Current through Ordinance 2026-51, October 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
    "id": "ct-small",
    "state": "CT",
    "gov": null,
@@ -20470,6 +21755,760 @@
    },
    "how": "official",
    "asks": "This is still a published competition; it only changes how the winner is picked."
+  },
+  {
+   "id": "in-small-50",
+   "state": "IN",
+   "gov": null,
+   "entity": null,
+   "use": "rule",
+   "path": "small",
+   "name": "Supplies under $50,000",
+   "covers": "Equipment, goods or materials costing less than $50,000 can be bought under the government's own small purchase policy.",
+   "things": [],
+   "min": null,
+   "max": 49999.99,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Follow the government's own small purchase policy or rules, which may ask for quotes.",
+     "quote": "in accordance with the small purchase policies established by the purchasing agency or under rules adopted by the governmental body",
+     "cite": "IC 5-22-8-2"
+    }
+   ],
+   "limits": [
+    {
+     "text": "Do not split a purchase to make it a small one.",
+     "quote": "Purchases and purchase requirements may not be artificially divided so as to constitute a small purchase",
+     "cite": "IC 5-22-8-1(b)"
+    },
+    {
+     "text": "Public works projects follow a separate law, with its own figures.",
+     "quote": "Public works projects are governed by IC 36-1-12.",
+     "cite": "IC 36-1-12"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "If the item to be purchased costs less than $50,000, then the purchasing agent may purchase in accordance with the small purchase policies established by the purchasing agency or under rules adopted by the governmental body",
+   "cite": "IC 5-22-8-2",
+   "source": {
+    "label": "Indiana State Board of Accounts, purchasing guidance for towns; its county page reads the same",
+    "url": "https://secure.in.gov/sboa/political-subdivisions/towns/",
+    "dated": "Read December 25, 2026"
+   },
+   "how": "official",
+   "asks": "Agora read the State Board of Accounts' guide, not the section itself. A local policy can ask for quotes at a lower price."
+  },
+  {
+   "id": "in-small-quotes",
+   "state": "IN",
+   "gov": null,
+   "entity": null,
+   "use": "rule",
+   "path": "small",
+   "name": "Supplies by three quotes",
+   "covers": "Equipment, goods or materials costing at least $50,000 but less than $150,000 can be bought by inviting three quotes instead of bids.",
+   "things": [],
+   "min": 50000,
+   "max": 149999.99,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Invite quotes from at least three sellers known to deal in the item.",
+     "quote": "inviting quotes from at least three (3) persons known to deal in the supplies to be purchased",
+     "cite": "IC 5-22-8-3"
+    }
+   ],
+   "limits": [
+    {
+     "text": "At $150,000 or more, competitive bidding is required.",
+     "quote": "has a cost equal to or above $150,000, then the purchasing agent must follow the competitive bidding procedures of IC 5-22-7",
+     "cite": "IC 5-22-7"
+    },
+    {
+     "text": "Do not split a purchase to make it a small one.",
+     "quote": "Purchases and purchase requirements may not be artificially divided so as to constitute a small purchase",
+     "cite": "IC 5-22-8-1(b)"
+    },
+    {
+     "text": "Public works projects follow a separate law, with its own figures.",
+     "quote": "Public works projects are governed by IC 36-1-12.",
+     "cite": "IC 36-1-12"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "If the item to be purchased costs between $50,000 and $150,000, the purchasing agent may purchase supplies by inviting quotes from at least three (3) persons known to deal in the supplies to be purchased",
+   "cite": "IC 5-22-8-3",
+   "source": {
+    "label": "Indiana State Board of Accounts, purchasing guidance for towns; its county page reads the same",
+    "url": "https://secure.in.gov/sboa/political-subdivisions/towns/",
+    "dated": "Read December 25, 2026"
+   },
+   "how": "official",
+   "asks": "Agora read the State Board of Accounts' guide, not the section itself. The guide's page carries no date of its own for this figure."
+  },
+  {
+   "id": "in-services",
+   "state": "IN",
+   "gov": null,
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Services, by any method",
+   "covers": "A government may buy services using whatever procedure it considers appropriate, so state law does not ask for bids.",
+   "things": [
+    "consulting",
+    "consultants",
+    "janitorial",
+    "custodial services",
+    "landscaping",
+    "mowing",
+    "training",
+    "security guards",
+    "translation"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Check for a local rule or policy on buying services.",
+     "quote": "A governmental body may adopt rules and establish policies governing the purchase of services for the governmental body",
+     "cite": "IC 5-22-6-2"
+    }
+   ],
+   "limits": [
+    {
+     "text": "Public works projects follow a separate law, with its own figures.",
+     "quote": "Public works projects are governed by IC 36-1-12.",
+     "cite": "IC 36-1-12"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "The purchasing agency of a governmental body may purchase services using any procedure the governmental body or the purchasing agency of the governmental body considers appropriate",
+   "cite": "IC 5-22-6-1",
+   "source": {
+    "label": "Indiana State Board of Accounts, purchasing guidance for towns; its county page reads the same",
+    "url": "https://secure.in.gov/sboa/political-subdivisions/towns/",
+    "dated": "Read December 25, 2026"
+   },
+   "how": "official",
+   "asks": "Agora read the State Board of Accounts' guide, not the section itself. The guide says services in general and names none; the kinds listed here are Agora's examples. Construction, alteration and road or building repair are public works, not services."
+  },
+  {
+   "id": "in-land",
+   "state": "IN",
+   "gov": null,
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Land and buildings",
+   "covers": "A city, town or county buys land or a building by resolution and two appraisals, under a law of its own.",
+   "things": [
+    "land",
+    "real estate",
+    "real property",
+    "buildings"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Appoint appraisers.",
+     "quote": "Appointment of appraisers - IC 36-1-10.5-5(2)",
+     "cite": "IC 36-1-10.5-5(2)"
+    },
+    {
+     "text": "The appraisals must come back within 30 days.",
+     "quote": "Return of appraisals within 30 days - IC 36-1-10.5-5(3)",
+     "cite": "IC 36-1-10.5-5(3)"
+    }
+   ],
+   "limits": [
+    {
+     "text": "Pay no more than the average of the two appraisals.",
+     "quote": "Limitation on purchase price, no more than average of two appraisals",
+     "cite": "IC 36-1-10.5-6"
+    }
+   ],
+   "approver": {
+    "text": "The governing body passes a resolution naming the land or building.",
+    "quote": "Resolution passed by the governing body to purchase specified land or structure",
+    "cite": "IC 36-1-10.5-5(1)"
+   },
+   "papers": [
+    {
+     "text": "The resolution to buy.",
+     "quote": "Resolution passed by the governing body to purchase specified land or structure",
+     "cite": "IC 36-1-10.5-5(1)"
+    }
+   ],
+   "quote": "Resolution passed by the governing body to purchase specified land or structure - IC 36-1-10.5-5(1)",
+   "cite": "IC 36-1-10.5-5",
+   "source": {
+    "label": "Indiana State Board of Accounts, purchasing guidance for towns; its county page reads the same",
+    "url": "https://secure.in.gov/sboa/political-subdivisions/towns/",
+    "dated": "Read December 25, 2026"
+   },
+   "how": "official",
+   "asks": "Agora read the State Board of Accounts' guide, not the section itself. The guide lists these steps in outline only, and says the chapter does not apply to real property with a total price of $25,000 or less. Putting up a building is public work, not this."
+  },
+  {
+   "id": "in-works-50",
+   "state": "IN",
+   "gov": null,
+   "entity": null,
+   "use": "rule",
+   "path": "small",
+   "name": "Public works under $50,000",
+   "covers": "A public work project estimated at less than $50,000 goes by three invited quotes, not advertised bids.",
+   "things": [
+    "construction",
+    "public works"
+   ],
+   "min": null,
+   "max": 49999.99,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Mail a notice inviting quotes to at least three people or firms known to do that kind of work.",
+     "quote": "The board shall invite quotes from at least 3 persons known to deal in the class of work proposed to be done by mailing them a notice",
+     "cite": "IC 36-1-12-5"
+    },
+    {
+     "text": "Mail the notice at least seven days before quotes are due.",
+     "quote": "The notice must be mailed not less than 7 days before the time fixed for receiving quotes.",
+     "cite": "IC 36-1-12-5"
+    },
+    {
+     "text": "Open the quotes and read them aloud at a public meeting.",
+     "quote": "The meeting for receiving quotes must be open to the public. All quotes received shall be opened publicly and read aloud",
+     "cite": "IC 36-1-12-5"
+    },
+    {
+     "text": "Award to the lowest quoter who is responsible and responsive, or reject all quotes.",
+     "quote": "The board shall award the contract for the public work to the lowest responsible and responsive quoter.",
+     "cite": "IC 36-1-12-5"
+    }
+   ],
+   "limits": [
+    {
+     "text": "Do not divide a project to avoid asking for bids.",
+     "quote": "The cost of a single public work project may not be divided into 2 or more projects for the purpose of avoiding the requirement to solicit bids.",
+     "cite": "IC 36-1-12-19"
+    },
+    {
+     "text": "Count materials, labor, equipment rental and every other expense in the project's cost.",
+     "quote": "The cost of a public work project includes the cost of materials, labor, equipment rental, and all other expenses incidental to the performance of the project.",
+     "cite": "IC 36-1-12-19"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "Projects estimated to cost less than $50,000, IC 36-1-12-5: A board may proceed under IC 36-1-12-4 or under the following procedure: The board shall invite quotes from at least 3 persons known to deal in the class of work proposed to be done",
+   "cite": "IC 36-1-12-5",
+   "source": {
+    "label": "Indiana State Board of Accounts, purchasing guidance for towns; its county page reads the same",
+    "url": "https://secure.in.gov/sboa/political-subdivisions/towns/",
+    "dated": "Read December 25, 2026"
+   },
+   "how": "official",
+   "asks": "Agora read the State Board of Accounts' guide, not the section itself. Road, street and bridge work has further rules that the guide only lists."
+  },
+  {
+   "id": "in-works-rejected",
+   "state": "IN",
+   "gov": null,
+   "entity": null,
+   "use": "rule",
+   "path": "special",
+   "name": "Works after all quotes rejected",
+   "covers": "When every quote on a public work project under $50,000 is rejected, the board may negotiate for the work in the open market.",
+   "things": [
+    "construction",
+    "public works"
+   ],
+   "min": null,
+   "max": 49999.99,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Quotes must have been invited and all of them rejected first.",
+     "quote": "If the board rejects all quotes, the board may negotiate and enter into agreements for the work in the open market",
+     "cite": "IC 36-1-12-5"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [
+    {
+     "text": "The reasons for rejecting the quotes, in writing.",
+     "quote": "if the board establishes in writing the reasons for rejecting the quotes",
+     "cite": "IC 36-1-12-5"
+    }
+   ],
+   "quote": "If the board rejects all quotes, the board may negotiate and enter into agreements for the work in the open market without inviting or receiving quotes if the board establishes in writing the reasons for rejecting the quotes.",
+   "cite": "IC 36-1-12-5",
+   "source": {
+    "label": "Indiana State Board of Accounts, purchasing guidance for towns; its county page reads the same",
+    "url": "https://secure.in.gov/sboa/political-subdivisions/towns/",
+    "dated": "Read December 25, 2026"
+   },
+   "how": "official",
+   "asks": "Agora read the State Board of Accounts' guide, not the section itself."
+  },
+  {
+   "id": "inc-works-300",
+   "state": "IN",
+   "gov": null,
+   "entity": "municipality",
+   "use": "rule",
+   "path": "small",
+   "name": "Public works, $50,000 to $300,000",
+   "covers": "A public work project estimated at $50,000 or more but less than $300,000 goes by invited quotes, not advertised bids.",
+   "things": [
+    "construction",
+    "public works"
+   ],
+   "min": 50000,
+   "max": 299999.99,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Invite quotes from at least three people or firms known to do that kind of work.",
+     "quote": "the board shall invite quotes from at least three persons known to deal in the class of work proposed to be done",
+     "cite": "IC 36-1-12-4.7(b)(1)"
+    },
+    {
+     "text": "Mail the notice at least seven days before quotes are due.",
+     "quote": "The notice must be mailed not less than seven days before the time fixed for receiving quotes.",
+     "cite": "IC 36-1-12-4.7(b)(1)"
+    }
+   ],
+   "limits": [
+    {
+     "text": "A project estimated at $300,000 or more goes under the bidding section.",
+     "quote": "At least $300,000 then IC 36-1-12-4 applies",
+     "cite": "IC 36-1-12-4"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "At least $50,000 and less than $300,000 then IC 36-1-12-4.7 applies",
+   "cite": "IC 36-1-12-4.7",
+   "source": {
+    "label": "Indiana State Board of Accounts, Cities and Towns Bulletin, September 2025",
+    "url": "https://www.in.gov/sboa/files/September-2025_Cities-and-Towns.pdf",
+    "dated": "September 2025"
+   },
+   "how": "official",
+   "asks": "Agora read the State Board of Accounts' guide, not the section itself. The Board's towns page still gives $150,000 as the top figure for this section; the September 2025 bulletin is newer and gives $300,000."
+  },
+  {
+   "id": "ink-works-quotes",
+   "state": "IN",
+   "gov": null,
+   "entity": "county",
+   "use": "rule",
+   "path": "small",
+   "name": "Public works, $50,000 to $150,000",
+   "covers": "A public work project estimated at $50,000 or more but less than $150,000 goes by invited quotes, not advertised bids.",
+   "things": [
+    "construction",
+    "public works"
+   ],
+   "min": 50000,
+   "max": 149999.99,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Invite quotes from at least three people or firms known to do that kind of work.",
+     "quote": "the board shall invite quotes from at least 3 persons known to deal in the class of work proposed to be done",
+     "cite": "IC 36-1-12-4.7"
+    },
+    {
+     "text": "Quotes are opened and read aloud at a public meeting.",
+     "quote": "The board shall hold a meeting for receiving quotes that must be open to the public.",
+     "cite": "IC 36-1-12-4.7"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Whenever a public work project is estimated to cost at least $50,000 and less than $150,000, the board shall invite quotes from at least 3 persons known to deal in the class of work proposed to be done",
+   "cite": "IC 36-1-12-4.7",
+   "source": {
+    "label": "Indiana State Board of Accounts, purchasing guidance for counties",
+    "url": "https://secure.in.gov/sboa/political-subdivisions/counties/",
+    "dated": "Read December 25, 2026"
+   },
+   "how": "official",
+   "asks": "Agora read the State Board of Accounts' guide, not the section itself. The Board's September 2025 bulletin for cities and towns gives $300,000 as the top figure for the same section, so the county figure may have risen too. Check before bidding a job between the two."
+  },
+  {
+   "id": "in-piggyback",
+   "state": "IN",
+   "gov": null,
+   "entity": null,
+   "use": "rule",
+   "path": "piggyback",
+   "name": "Another government's contract",
+   "covers": "A government may buy under another government's written contract if the first one followed state purchasing law.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": "Only if the original bidding followed Indiana purchasing law",
+   "conditions": [
+    {
+     "text": "The government that made the contract must have followed state purchasing law.",
+     "quote": "if there is compliance with state purchasing law by the original purchasing unit",
+     "cite": "IC 36-1-7-12"
+    },
+    {
+     "text": "The contract must be written and referred to.",
+     "quote": "under another governmental entity's referenced written contract",
+     "cite": "IC 36-1-7-12"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "A governmental entity may make a purchase from any other governmental entity or under another governmental entity's referenced written contract if there is compliance with state purchasing law by the original purchasing unit.",
+   "cite": "IC 36-1-7-12",
+   "source": {
+    "label": "Indiana State Board of Accounts, purchasing guidance for towns; its county page reads the same",
+    "url": "https://secure.in.gov/sboa/political-subdivisions/towns/",
+    "dated": "Read December 25, 2026"
+   },
+   "how": "official",
+   "asks": "Agora read the State Board of Accounts' guide, not the section itself. A contract made by a government outside Indiana may not meet Indiana purchasing law, so ask the attorney first."
+  },
+  {
+   "id": "in-buy-for-another",
+   "state": "IN",
+   "gov": null,
+   "entity": null,
+   "use": "rule",
+   "path": "interlocal",
+   "name": "One government buys for another",
+   "covers": "When a contract has one Indiana government buy for another, the buyer's bidding counts for both.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "There must be a contract between the two governments.",
+     "quote": "Whenever a contract provides for one Indiana governmental entity to make a purchase for another",
+     "cite": "IC 36-1-7-12"
+    },
+    {
+     "text": "The government doing the buying must follow the bidding laws.",
+     "quote": "compliance by the one with the applicable statutes governing public bids",
+     "cite": "IC 36-1-7-12"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Whenever a contract provides for one Indiana governmental entity to make a purchase for another, compliance by the one with the applicable statutes governing public bids constitutes compliance by the other.",
+   "cite": "IC 36-1-7-12",
+   "source": {
+    "label": "Indiana State Board of Accounts, purchasing guidance for towns; its county page reads the same",
+    "url": "https://secure.in.gov/sboa/political-subdivisions/towns/",
+    "dated": "Read December 25, 2026"
+   },
+   "how": "official",
+   "asks": "Agora read the State Board of Accounts' guide, not the section itself."
+  },
+  {
+   "id": "in-from-government",
+   "state": "IN",
+   "gov": null,
+   "entity": null,
+   "use": "rule",
+   "path": "interlocal",
+   "name": "Buying from another Indiana government",
+   "covers": "Indiana governments may contract to buy, sell or exchange services, supplies or equipment among themselves, with no published notice.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "There must be a contract, and only Indiana governments may be in it.",
+     "quote": "Indiana governmental entities that want only to buy, sell, or exchange services, supplies, or equipment between or among themselves may enter into contracts to do this",
+     "cite": "IC 36-1-7-2(b)"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Whenever a contract provides for the purchase, sale, or exchange of services, supplies, or equipment between or among Indiana governmental entities only, no notice by publication or posting is required.",
+   "cite": "IC 36-1-7-12",
+   "source": {
+    "label": "Indiana State Board of Accounts, purchasing guidance for towns; its county page reads the same",
+    "url": "https://secure.in.gov/sboa/political-subdivisions/towns/",
+    "dated": "Read December 25, 2026"
+   },
+   "how": "official",
+   "asks": "Agora read the State Board of Accounts' guide, not the section itself."
+  },
+  {
+   "id": "inc-coop",
+   "state": "IN",
+   "gov": null,
+   "entity": "municipality",
+   "use": "rule",
+   "path": "coop",
+   "name": "Buying through a cooperative",
+   "covers": "A city or town may use a cooperative's contract only when the original bidding fully met Indiana purchasing law.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": "Only if the original bidding fully met Indiana purchasing law",
+   "conditions": [
+    {
+     "text": "The cooperative must follow Indiana purchasing or public works law.",
+     "quote": "any cooperative used by an Indiana city or town must comply with Indiana purchasing statutes or public works laws",
+     "cite": "IC 5-22, as read by the State Board of Accounts"
+    },
+    {
+     "text": "The State Board of Accounts recommends a written opinion from the city or town attorney.",
+     "quote": "we always recommend the local units obtain the written opinion of their city or town attorney",
+     "cite": "State Board of Accounts audit position"
+    }
+   ],
+   "limits": [
+    {
+     "text": "Buying from an out-of-state cooperative with no written legal opinion can bring an audit finding.",
+     "quote": "If items were purchased from an out-of-state cooperative without the support of a written legal opinion, SBOA may take audit exception",
+     "cite": "State Board of Accounts audit position"
+    }
+   ],
+   "approver": null,
+   "papers": [
+    {
+     "text": "Papers that support the purchase, when it is justified as a special purchase.",
+     "quote": "retaining documentation supporting the special purchase",
+     "cite": "IC 5-22-10"
+    }
+   ],
+   "quote": "A municipality may only avoid standard procurement procedures and rely on another entity’s purchase price if the original entity’s procurement was fully compliant with the requirements of Indiana Code, in this case Indiana Code 5-22.",
+   "cite": "IC 5-22, as read by the State Board of Accounts",
+   "source": {
+    "label": "Indiana State Board of Accounts, Cities and Towns Bulletin, September 2025",
+    "url": "https://www.in.gov/sboa/files/September-2025_Cities-and-Towns.pdf",
+    "dated": "September 2025"
+   },
+   "how": "official",
+   "asks": "Agora read the State Board of Accounts' bulletin, not the section itself. The Board does not say that Sourcewell or any other out-of-state cooperative meets Indiana law."
+  },
+  {
+   "id": "ink-coop",
+   "state": "IN",
+   "gov": null,
+   "entity": "county",
+   "use": "rule",
+   "path": "coop",
+   "name": "Buying together or with a nonprofit",
+   "covers": "Two or more governments may buy together, or with a nonprofit, if the public purchasing laws are met.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": "Only if the buying met Indiana purchasing law",
+   "conditions": [
+    {
+     "text": "The purchase must meet the public purchasing laws.",
+     "quote": "if the requirements of the public purchasing statutes are met",
+     "cite": "IC 36-1-7-12"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Two or more governmental entities may procure together or with a nonprofit entity if the requirements of the public purchasing statutes are met.",
+   "cite": "IC 36-1-7-12",
+   "source": {
+    "label": "Indiana State Board of Accounts, purchasing guidance for counties",
+    "url": "https://secure.in.gov/sboa/political-subdivisions/counties/",
+    "dated": "Read December 25, 2026"
+   },
+   "how": "official",
+   "asks": "Agora read the State Board of Accounts' guide, not the section itself. In its bulletin for cities and towns the Board advises a written opinion from the attorney before using an out-of-state cooperative, and the same care fits a county."
+  },
+  {
+   "id": "inc-gsa",
+   "state": "IN",
+   "gov": null,
+   "entity": "municipality",
+   "use": "rule",
+   "path": "federal",
+   "name": "At or below federal schedule prices",
+   "covers": "A purchasing agent may buy supplies priced at or below the current federal supply schedules, after deciding so in writing.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "The price must be no more than the current federal schedule price.",
+     "quote": "at prices equal to or less than prices stipulated in current federal supply service schedules",
+     "cite": "IC 5-22-10-14"
+    },
+    {
+     "text": "The purchase must also serve the government's interest in efficiency and economy.",
+     "quote": "it’s advantageous to the government body’s interest in efficiency and economy",
+     "cite": "IC 5-22-10-14"
+    }
+   ],
+   "limits": [],
+   "approver": {
+    "text": "The purchasing agent makes the finding.",
+    "quote": "the purchasing agent may make a purchase when they determine, in writing",
+    "cite": "IC 5-22-10-14"
+   },
+   "papers": [
+    {
+     "text": "The purchasing agent's written finding on price and advantage.",
+     "quote": "the purchasing agent at the local government has to make a written determination the prices are equal to or less than federal supply service schedules",
+     "cite": "IC 5-22-10-14"
+    },
+    {
+     "text": "A written legal opinion, which the State Board of Accounts would weigh in an audit.",
+     "quote": "we would take the written legal opinion of any attorney that making a purchase under this statute would comply with Indiana’s laws",
+     "cite": "State Board of Accounts audit position"
+    }
+   ],
+   "quote": "this statute provides the purchasing agent may make a purchase when they determine, in writing, that the supplies can be purchased at prices equal to or less than prices stipulated in current federal supply service schedules",
+   "cite": "IC 5-22-10-14",
+   "source": {
+    "label": "Indiana State Board of Accounts, Cities and Towns Bulletin, September 2025",
+    "url": "https://www.in.gov/sboa/files/September-2025_Cities-and-Towns.pdf",
+    "dated": "September 2025"
+   },
+   "how": "official",
+   "asks": "Agora read the State Board of Accounts' bulletin, not the section itself. The bulletin speaks of supplies, not services."
+  },
+  {
+   "id": "inc-savings",
+   "state": "IN",
+   "gov": null,
+   "entity": "municipality",
+   "use": "rule",
+   "path": "special",
+   "name": "Unique chance for large savings",
+   "covers": "A special purchase can be made when there is a unique opportunity to get supplies or services at a substantial savings.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "The State Board of Accounts says to get a written legal opinion from the city or town attorney that the purchase fits this section.",
+     "quote": "when an Indiana governmental unit is obtaining supplies using IC 5-22-10-5 as the authority, they should obtain a written legal opinion from their attorney",
+     "cite": "State Board of Accounts audit position"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [
+    {
+     "text": "Papers that support the special purchase.",
+     "quote": "retaining documentation supporting the special purchase",
+     "cite": "IC 5-22-10"
+    }
+   ],
+   "quote": "a special purchase can be made “when there exists a unique opportunity to obtain supplies or services at a substantial savings”",
+   "cite": "IC 5-22-10-5",
+   "source": {
+    "label": "Indiana State Board of Accounts, Cities and Towns Bulletin, September 2025",
+    "url": "https://www.in.gov/sboa/files/September-2025_Cities-and-Towns.pdf",
+    "dated": "September 2025"
+   },
+   "how": "official",
+   "asks": "Agora read the State Board of Accounts' bulletin, not the section itself. The law does not define a unique opportunity or a substantial savings, so an ordinary discount may not qualify."
+  },
+  {
+   "id": "inc-discount",
+   "state": "IN",
+   "gov": null,
+   "entity": "municipality",
+   "use": "rule",
+   "path": "special",
+   "name": "Discount off an established price",
+   "covers": "Where the market is based on price, a purchase can be made when the seller gives a dollar or percentage discount off the established price.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "The State Board of Accounts says to get a written legal opinion from the city or town attorney that the purchase fits this section.",
+     "quote": "they should obtain a written legal opinion from their attorney that the purchase complies with this statute",
+     "cite": "State Board of Accounts audit position"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [
+    {
+     "text": "Papers that support the special purchase.",
+     "quote": "retaining documentation supporting the special purchase",
+     "cite": "IC 5-22-10"
+    }
+   ],
+   "quote": "when the market structure is based on price, a local unit of government can make a purchase when they are able to receive a dollar or percentage discount “of the established price”",
+   "cite": "IC 5-22-10-12",
+   "source": {
+    "label": "Indiana State Board of Accounts, Cities and Towns Bulletin, September 2025",
+    "url": "https://www.in.gov/sboa/files/September-2025_Cities-and-Towns.pdf",
+    "dated": "September 2025"
+   },
+   "how": "official",
+   "asks": "Agora read the State Board of Accounts' bulletin, not the section itself. The Board says it is unclear what the established price is when a cooperative's bid price is used."
+  },
+  {
+   "id": "inc-clerk-attorney",
+   "state": "IN",
+   "gov": null,
+   "entity": "municipality",
+   "use": "rule",
+   "path": "professional",
+   "name": "Attorneys for the clerk's office",
+   "covers": "A city or town clerk or clerk-treasurer may hire or contract with attorneys or legal research assistants on terms the clerk considers appropriate.",
+   "things": [
+    "attorneys",
+    "lawyers",
+    "legal counsel",
+    "legal research"
+   ],
+   "min": null,
+   "max": null,
+   "only": "Only the clerk's or clerk-treasurer's office",
+   "conditions": [
+    {
+     "text": "The money must be approved in the annual budget and set aside for the clerk's office.",
+     "quote": "shall be approved in the annual budget and must be allocated to the Clerk or Clerk-Treasurer",
+     "cite": "IC 36-4-10-5.5 and IC 36-5-6-8"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "a Clerk or Clerk-Treasurer may hire or contract with competent attorneys or legal research assistants on terms the Clerk or Clerk-Treasurer considers appropriate",
+   "cite": "IC 36-4-10-5.5 and IC 36-5-6-8",
+   "source": {
+    "label": "Indiana State Board of Accounts, Cities and Towns Bulletin, September 2025",
+    "url": "https://www.in.gov/sboa/files/September-2025_Cities-and-Towns.pdf",
+    "dated": "September 2025"
+   },
+   "how": "official",
+   "asks": "Agora read the State Board of Accounts' bulletin, not the sections themselves. Other offices buying legal help would use the rule for services."
   },
   {
    "id": "ky-small-1",
@@ -28015,6 +30054,737 @@
    },
    "how": "official",
    "asks": "The section allows the sale. It does not say local bidding is waived, so a county over $12,000 should check first."
+  },
+  {
+   "id": "ms-small-1",
+   "state": "MS",
+   "gov": null,
+   "entity": null,
+   "use": "rule",
+   "path": "small",
+   "name": "Buys of $5,000 or less",
+   "covers": "A city or county can buy without quotes or bids when the whole purchase is $5,000 or less.",
+   "things": [],
+   "min": null,
+   "max": 5000,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "Don't break up a larger purchase into buys of $5,000 or less.",
+     "quote": "less than $5,000.01 and the purchases are not being artificially broken up so as to circumvent the law",
+     "cite": "Procurement Manual 10.102.02, commentary"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "(a) purchases under $5,000 may be made without any quotes or bids; (b) if the purchase exceeds $5,000 but is not over $75,000 two quotes are required",
+   "cite": "Procurement Manual 2.103.01.3, on Miss. Code 31-7-13(a)",
+   "source": {
+    "label": "Mississippi Department of Finance and Administration, Procurement Manual",
+    "url": "https://www.dfa.ms.gov/sites/default/files/Office%20of%20Purchasing,%20Travel%20and%20Fleet%20Home/Resources%20Manuals%20Guidelines/Procurement%20Manual%20Effective%209.8.2026.pdf",
+    "dated": "Effective September 8, 2026"
+   },
+   "how": "official",
+   "asks": "The manual sums up the statute in a passage about state agencies and says cities and counties follow the same section (7.102.01), so check Miss. Code 31-7-13(a) and your own policy."
+  },
+  {
+   "id": "ms-small-2",
+   "state": "MS",
+   "gov": null,
+   "entity": null,
+   "use": "rule",
+   "path": "small",
+   "name": "Two written bids, up to $75,000",
+   "covers": "A city or county can buy commodities, equipment or printing over $5,000 and up to $75,000 on two written bids, without advertising.",
+   "things": [],
+   "min": 5000.01,
+   "max": 75000,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Get at least two written bids and take the lowest one that meets the request.",
+     "quote": "Award shall be made to the business offering the lowest responsive quotation provided at least two competitive written bids have been obtained",
+     "cite": "Procurement Manual 3.108.03.1"
+    },
+    {
+     "text": "Each bid is on your form, the vendor's letterhead or an identifiable bid form, signed for the vendor. Emailed bids need no signature unless you ask for one.",
+     "quote": "Competitive written bid shall mean a bid submitted on a bid form furnished by the buying agency or governing authority and signed by authorized personnel representing the vendor",
+     "cite": "Procurement Manual 3.108.03.1, on Miss. Code 31-7-13(b)"
+    }
+   ],
+   "limits": [
+    {
+     "text": "Don't split a purchase to stay under a limit.",
+     "quote": "requirements shall not be artificially divided so as to constitute a purchase under this section",
+     "cite": "Procurement Manual 3.108"
+    },
+    {
+     "text": "Over $75,000 the purchase must be advertised, unless an exception applies.",
+     "quote": "Every procurement in excess of $75,000 must be publicized: Section 31-7-13, Mississippi Code of 1972, Annotated",
+     "cite": "Procurement Manual 3.106.05.1"
+    }
+   ],
+   "approver": null,
+   "papers": [
+    {
+     "text": "Keep the written bids as a public record.",
+     "quote": "The written bids shall be recorded and maintained as a public record",
+     "cite": "Procurement Manual 3.108.03.2"
+    }
+   ],
+   "quote": "costing more than $5,000 but not more than, $75,000, no less than two businesses shall be solicited to submit written bids",
+   "cite": "Procurement Manual 3.108.03.1, on Miss. Code 31-7-13(b)",
+   "source": {
+    "label": "Mississippi Department of Finance and Administration, Procurement Manual",
+    "url": "https://www.dfa.ms.gov/sites/default/files/Office%20of%20Purchasing,%20Travel%20and%20Fleet%20Home/Resources%20Manuals%20Guidelines/Procurement%20Manual%20Effective%209.8.2026.pdf",
+    "dated": "Effective September 8, 2026"
+   },
+   "how": "official",
+   "asks": "The manual paraphrases the statute here and is written for state agencies, so check Miss. Code 31-7-13(b) before using it for services or construction."
+  },
+  {
+   "id": "ms-fuel-bids",
+   "state": "MS",
+   "gov": null,
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Fuel on two written bids",
+   "covers": "A city or county can buy fuel, oil and other petroleum products over $5,000 on two written bids, with no upper limit stated.",
+   "things": [
+    "gasoline",
+    "diesel",
+    "diesel fuel",
+    "fuel",
+    "motor oil",
+    "petroleum products"
+   ],
+   "min": 5000.01,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Get two written, signed quotes and buy from the lowest and best.",
+     "quote": "you may obtain two written, signed quotes and purchase from the vendor who has offered the lowest and best bid",
+     "cite": "Procurement Manual 10.102(2)"
+    }
+   ],
+   "limits": [
+    {
+     "text": "If you can't get two written bids, you must advertise for formal bids.",
+     "quote": "If two competitive written bids are not obtained, the entity shall comply with the formal bidding procedures",
+     "cite": "Procurement Manual 10.102, on Miss. Code 31-7-13(h)"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "agency or governing authority may purchase the commodity after having solicited and obtained at least two competitive written bids",
+   "cite": "Procurement Manual 10.102, on Miss. Code 31-7-13(h)",
+   "source": {
+    "label": "Mississippi Department of Finance and Administration, Procurement Manual",
+    "url": "https://www.dfa.ms.gov/sites/default/files/Office%20of%20Purchasing,%20Travel%20and%20Fleet%20Home/Resources%20Manuals%20Guidelines/Procurement%20Manual%20Effective%209.8.2026.pdf",
+    "dated": "Effective September 8, 2026"
+   },
+   "how": "official",
+   "asks": "The manual paraphrases Miss. Code 31-7-13(h). It does not say whether natural gas or propane counts."
+  },
+  {
+   "id": "ms-fuel-nobid",
+   "state": "MS",
+   "gov": null,
+   "entity": null,
+   "use": "rule",
+   "path": "special",
+   "name": "Fuel after no acceptable bids",
+   "covers": "A city or county that advertised for fuel bids and got none it could accept can negotiate for the best price.",
+   "things": [
+    "gasoline",
+    "diesel",
+    "diesel fuel",
+    "fuel",
+    "motor oil",
+    "petroleum products"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "You must first have advertised for bids.",
+     "quote": "After having advertised for bids for the purchase of gas, diesel fuel, oils and other petroleum products",
+     "cite": "Procurement Manual 10.102"
+    },
+    {
+     "text": "The state suggests phone quotes each time fuel is needed, then buying from the lowest and best.",
+     "quote": "we suggest that the entity obtain telephone quotes each time gasoline is needed",
+     "cite": "Procurement Manual 10.102(3)"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [
+    {
+     "text": "Keep a file with the vendors called, their prices, the ad, and a letter on why all bids were rejected.",
+     "quote": "A letter of explanation as to why all bids were rejected",
+     "cite": "Procurement Manual 10.102(3)"
+    }
+   ],
+   "quote": "no acceptable bids can be obtained, the agency or governing authority may negotiate in such a manner as to",
+   "cite": "Procurement Manual 10.102, on Miss. Code 31-7-13(h)",
+   "source": {
+    "label": "Mississippi Department of Finance and Administration, Procurement Manual",
+    "url": "https://www.dfa.ms.gov/sites/default/files/Office%20of%20Purchasing,%20Travel%20and%20Fleet%20Home/Resources%20Manuals%20Guidelines/Procurement%20Manual%20Effective%209.8.2026.pdf",
+    "dated": "Effective September 8, 2026"
+   },
+   "how": "official",
+   "asks": "The manual paraphrases Miss. Code 31-7-13(h) and covers fuel and petroleum products only."
+  },
+  {
+   "id": "ms-fuel-card",
+   "state": "MS",
+   "gov": null,
+   "entity": null,
+   "use": "rule",
+   "path": "state",
+   "name": "State fuel card contract",
+   "covers": "A city or county can buy fuel through the state's fuel access card contract without its own bid.",
+   "things": [
+    "fuel cards",
+    "fuel card services",
+    "gas cards",
+    "fuel",
+    "gasoline",
+    "diesel"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "The state's contract is open to every state agency, city and county.",
+     "quote": "maintains a contract for Fuel Access Card Services which is available for use by all state agencies and governing authorities",
+     "cite": "Procurement Manual 10.102.02"
+    }
+   ],
+   "limits": [
+    {
+     "text": "Don't use a card that charges a service charge or interest.",
+     "quote": "the use of a credit card which charges a service charge or interest should not be allowed",
+     "cite": "Procurement Manual 10.102.02, commentary"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "Proper use of this contract would exempt the using department from bid procedures for purchases made pursuant to this contract",
+   "cite": "Procurement Manual 10.102.02",
+   "source": {
+    "label": "Mississippi Department of Finance and Administration, Procurement Manual",
+    "url": "https://www.dfa.ms.gov/sites/default/files/Office%20of%20Purchasing,%20Travel%20and%20Fleet%20Home/Resources%20Manuals%20Guidelines/Procurement%20Manual%20Effective%209.8.2026.pdf",
+    "dated": "Effective September 8, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "ms-fuel-system",
+   "state": "MS",
+   "gov": null,
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Fuel management systems",
+   "covers": "A city or county picks a fuel management or fuel access system by negotiating with at least two sellers for written bids.",
+   "things": [
+    "fuel management system",
+    "fuel management services",
+    "fuel access system"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "If you can't find two sellers or get two bids, you must show proof of a real effort, including a published request for proposals.",
+     "quote": "publications of a request for proposals and letters soliciting negotiations and bids",
+     "cite": "Procurement Manual 10.102.01"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "enter into negotiations with not fewer than two (2) sellers of fuel management or fuel access systems for competitive written bids",
+   "cite": "Procurement Manual 10.102.01",
+   "source": {
+    "label": "Mississippi Department of Finance and Administration, Procurement Manual",
+    "url": "https://www.dfa.ms.gov/sites/default/files/Office%20of%20Purchasing,%20Travel%20and%20Fleet%20Home/Resources%20Manuals%20Guidelines/Procurement%20Manual%20Effective%209.8.2026.pdf",
+    "dated": "Effective September 8, 2026"
+   },
+   "how": "official",
+   "asks": "The text names no dollar limit and does not say this replaces advertised bids, so check Miss. Code 31-7-13 for a contract over $75,000."
+  },
+  {
+   "id": "ms-state",
+   "state": "MS",
+   "gov": null,
+   "entity": null,
+   "use": "rule",
+   "path": "state",
+   "name": "State contracts",
+   "covers": "A city or county can buy commodities and equipment, vehicles included, from state purchasing office contracts without its own bid.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Agency and co-op contracts count only when the state purchasing office says they are open to all.",
+     "quote": "which are deemed to be available to all entities by the Office of Purchasing, Travel and Fleet Management",
+     "cite": "Procurement Manual 7.102.01(2)"
+    },
+    {
+     "text": "When a local government opts to buy a commodity under a state agreement, all its buys of that commodity go through the state contract.",
+     "quote": "When the governing authority elects to procure any commodity under the state contract, all of its purchases for such commodities shall be obtained by placing purchase orders against the appropriate state contract",
+     "cite": "Procurement Manual 7.103.01(2)"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Purchases made under the terms of this section shall be excepted from the normal bid requirements as per Section 31-7- 13(m)(i), Mississippi Code of 1972, Annotated",
+   "cite": "Procurement Manual 7.102.01(2) and 7.102.02(3), on Miss. Code 31-7-13(m)(i)",
+   "source": {
+    "label": "Mississippi Department of Finance and Administration, Procurement Manual",
+    "url": "https://www.dfa.ms.gov/sites/default/files/Office%20of%20Purchasing,%20Travel%20and%20Fleet%20Home/Resources%20Manuals%20Guidelines/Procurement%20Manual%20Effective%209.8.2026.pdf",
+    "dated": "Effective September 8, 2026"
+   },
+   "how": "official",
+   "asks": "This covers commodities and equipment; the manual does not say it covers services."
+  },
+  {
+   "id": "ms-state-match",
+   "state": "MS",
+   "gov": null,
+   "entity": null,
+   "use": "rule",
+   "path": "state",
+   "name": "Another vendor at the state price",
+   "covers": "A city or county can buy the identical item on a state contract from a different vendor, with no bids, if the price is no higher than the state contract price.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "The item must match in make, model, item number, product code, maker and description.",
+     "quote": "Identical shall mean that the product is the same make, model, item number, product code, manufacturer and description as the item on the state contract",
+     "cite": "Procurement Manual 7.102.01(3)"
+    }
+   ],
+   "limits": [
+    {
+     "text": "With a credit card, buy state contract items only from the state contract vendor.",
+     "quote": "Assure that state contract items are purchased only from the state contract vendor at or below the state contract price",
+     "cite": "Procurement Manual 10.112.04(6)"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "from any source offering the identical commodity, at a price not exceeding the state contract price without obtaining or advertising for competitive bids",
+   "cite": "Procurement Manual 2.103.01.1 and 7.102.01(3)",
+   "source": {
+    "label": "Mississippi Department of Finance and Administration, Procurement Manual",
+    "url": "https://www.dfa.ms.gov/sites/default/files/Office%20of%20Purchasing,%20Travel%20and%20Fleet%20Home/Resources%20Manuals%20Guidelines/Procurement%20Manual%20Effective%209.8.2026.pdf",
+    "dated": "Effective September 8, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "ms-copiers",
+   "state": "MS",
+   "gov": null,
+   "entity": null,
+   "use": "rule",
+   "path": "state",
+   "name": "Copiers at the state price",
+   "covers": "A city or county can buy or rent a copier that is on state contract from any vendor offering it at or below the contract price.",
+   "things": [
+    "copiers",
+    "copy machines",
+    "copier rental",
+    "copier lease"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "The same goes for renting.",
+     "quote": "Governing authorities may rent from any vendor offering the contract items at or below the contract prices",
+     "cite": "Procurement Manual 10.104.01.2"
+    }
+   ],
+   "limits": [
+    {
+     "text": "A copier that is not on state contract is bought under the normal bidding rules.",
+     "quote": "copiers not covered by state contracts may be purchased in compliance with statutory bidding requirements",
+     "cite": "Procurement Manual 10.104.01.1"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "Governing authorities may purchase from any vendor offering the contract item at or below the contract price",
+   "cite": "Procurement Manual 10.104.01.1",
+   "source": {
+    "label": "Mississippi Department of Finance and Administration, Procurement Manual",
+    "url": "https://www.dfa.ms.gov/sites/default/files/Office%20of%20Purchasing,%20Travel%20and%20Fleet%20Home/Resources%20Manuals%20Guidelines/Procurement%20Manual%20Effective%209.8.2026.pdf",
+    "dated": "Effective September 8, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "ms-coop-state",
+   "state": "MS",
+   "gov": null,
+   "entity": null,
+   "use": "rule",
+   "path": "coop",
+   "name": "Co-op contracts opened by the state",
+   "covers": "Any city or county can buy commodities and equipment without its own bid from a co-op contract that the state purchasing office has made available to all.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": "Only co-op contracts the state purchasing office has opened to all",
+   "conditions": [
+    {
+     "text": "The state purchasing office must have approved the co-op contract.",
+     "quote": "Governing Authorities are only allowed to purchase from cooperative contracts or piggyback when approved by the Office of Purchasing, Travel, and Fleet Management",
+     "cite": "Procurement Manual 2.103.01.4"
+    }
+   ],
+   "limits": [
+    {
+     "text": "A co-op contract the state has not approved can't be used.",
+     "quote": "are only allowed to purchase from cooperative contracts or piggyback when approved by the Office of Purchasing",
+     "cite": "Procurement Manual 2.103.01.4"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "These contracts may include competitively bid contracts, negotiated contracts, cooperative contracts, and agency contracts which are deemed to be available to all entities by the Office of Purchasing, Travel and Fleet Management",
+   "cite": "Procurement Manual 7.102.01(2), on Miss. Code 31-7-13(m)(i)",
+   "source": {
+    "label": "Mississippi Department of Finance and Administration, Procurement Manual",
+    "url": "https://www.dfa.ms.gov/sites/default/files/Office%20of%20Purchasing,%20Travel%20and%20Fleet%20Home/Resources%20Manuals%20Guidelines/Procurement%20Manual%20Effective%209.8.2026.pdf",
+    "dated": "Effective September 8, 2026"
+   },
+   "how": "official",
+   "asks": "Ask the state purchasing office for its current list and whether the contract is open to all or only to certified purchasing offices."
+  },
+  {
+   "id": "ms-coop-certified",
+   "state": "MS",
+   "gov": null,
+   "entity": null,
+   "use": "rule",
+   "path": "coop",
+   "name": "Approved co-op contracts, certified offices",
+   "covers": "A city or county with a certified purchasing office can buy from a state-approved co-op contract without its own bid.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": "Only cities and counties with a certified purchasing office",
+   "conditions": [
+    {
+     "text": "The buyer must be a certified purchasing office. That means at least half its purchasing agents hold a national certification, and the state has issued the certificate.",
+     "quote": "any purchasing office in which 50% or more of the purchasing agents hold a certification from the Universal Public Purchasing Certification Council or other nationally recognized purchasing certification",
+     "cite": "Procurement Manual 2.104, on Miss. Code 31-7-1(i)"
+    },
+    {
+     "text": "The state purchasing office must have approved the contract. Vendors can't submit one; a certified office does.",
+     "quote": "The OPTFM will only consider contracts submitted by Certified Purchasing Offices",
+     "cite": "Procurement Manual 2.104"
+    },
+    {
+     "text": "The original solicitation must have told vendors that other governments could use the contract.",
+     "quote": "the notification to potential contractors included a clause which set forth the availability of the contract to other governmental entities",
+     "cite": "Procurement Manual 2.104, on Miss. Code 31-7-13(m)(xxix)"
+    },
+    {
+     "text": "Using the contract must be judged to be in the government's best interest.",
+     "quote": "Such purchases shall only be made if the use of such contract is determined to be in the best interest of the government entity",
+     "cite": "Procurement Manual 2.104, on Miss. Code 31-7-13(m)(xxix)"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Cities and counties (governing authorities) with certified purchasing offices will be exempt from bidding requirements when purchasing from a qualified cooperative contract",
+   "cite": "Procurement Manual 2.104, on Miss. Code 31-7-13(m)(xxix)",
+   "source": {
+    "label": "Mississippi Department of Finance and Administration, Procurement Manual",
+    "url": "https://www.dfa.ms.gov/sites/default/files/Office%20of%20Purchasing,%20Travel%20and%20Fleet%20Home/Resources%20Manuals%20Guidelines/Procurement%20Manual%20Effective%209.8.2026.pdf",
+    "dated": "Effective September 8, 2026"
+   },
+   "how": "official",
+   "asks": "The certificate lasts twelve months at most, so check that it is still current."
+  },
+  {
+   "id": "ms-piggyback",
+   "state": "MS",
+   "gov": null,
+   "entity": null,
+   "use": "rule",
+   "path": "piggyback",
+   "name": "Another government's contract",
+   "covers": "A city or county with a certified purchasing office can use a state-approved contract set up by or for another city, county, state or the federal government.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": "Only cities and counties with a certified purchasing office",
+   "conditions": [
+    {
+     "text": "The buyer must be a certified purchasing office. That means at least half its purchasing agents hold a national certification, and the state has issued the certificate.",
+     "quote": "any purchasing office in which 50% or more of the purchasing agents hold a certification from the Universal Public Purchasing Certification Council or other nationally recognized purchasing certification",
+     "cite": "Procurement Manual 2.104, on Miss. Code 31-7-1(i)"
+    },
+    {
+     "text": "The state purchasing office must have approved the contract. Vendors can't submit one; a certified office does.",
+     "quote": "The OPTFM will only consider contracts submitted by Certified Purchasing Offices",
+     "cite": "Procurement Manual 2.104"
+    },
+    {
+     "text": "The original solicitation must have told vendors that other governments could use the contract.",
+     "quote": "the notification to potential contractors included a clause which set forth the availability of the contract to other governmental entities",
+     "cite": "Procurement Manual 2.104, on Miss. Code 31-7-13(m)(xxix)"
+    },
+    {
+     "text": "Using the contract must be judged to be in the government's best interest.",
+     "quote": "Such purchases shall only be made if the use of such contract is determined to be in the best interest of the government entity",
+     "cite": "Procurement Manual 2.104, on Miss. Code 31-7-13(m)(xxix)"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "under cooperative purchasing agreements previously approved by the Office of Purchasing, Travel and Fleet Management and established by or for any city, county, parish, or state government or the Federal Government",
+   "cite": "Procurement Manual 2.104, on Miss. Code 31-7-13(m)(xxix)",
+   "source": {
+    "label": "Mississippi Department of Finance and Administration, Procurement Manual",
+    "url": "https://www.dfa.ms.gov/sites/default/files/Office%20of%20Purchasing,%20Travel%20and%20Fleet%20Home/Resources%20Manuals%20Guidelines/Procurement%20Manual%20Effective%209.8.2026.pdf",
+    "dated": "Effective September 8, 2026"
+   },
+   "how": "official",
+   "asks": "Agreeing with the other government and its vendor is not enough: the state must have approved the contract first."
+  },
+  {
+   "id": "ms-interlocal",
+   "state": "MS",
+   "gov": null,
+   "entity": null,
+   "use": "rule",
+   "path": "interlocal",
+   "name": "Items from another government",
+   "covers": "A city or county can acquire commodities that belong to another city, county or state agency, or to a public buyer outside the state.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "The deal must be one that Miss. Code 31-7-7 and 31-7-13 allow.",
+     "quote": "as authorized by Sections 31-7-7 and 31-7-13, Mississippi Code 1972, Annotated",
+     "cite": "Procurement Manual 7.104"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Any public procurement unit may sell to, acquire from, or use any commodities belonging to another public procurement unit or external procurement activity",
+   "cite": "Procurement Manual 7.104, on Miss. Code 31-7-7 and 31-7-13",
+   "source": {
+    "label": "Mississippi Department of Finance and Administration, Procurement Manual",
+    "url": "https://www.dfa.ms.gov/sites/default/files/Office%20of%20Purchasing,%20Travel%20and%20Fleet%20Home/Resources%20Manuals%20Guidelines/Procurement%20Manual%20Effective%209.8.2026.pdf",
+    "dated": "Effective September 8, 2026"
+   },
+   "how": "official",
+   "asks": "The manual points to the statute without quoting it. Read Miss. Code 31-7-13(m) for the terms on buying from another government."
+  },
+  {
+   "id": "ms-state-property",
+   "state": "MS",
+   "gov": null,
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "State agency property",
+   "covers": "A city or county can buy or receive personal property from a state agency without bids.",
+   "things": [
+    "surplus property",
+    "surplus equipment",
+    "used equipment",
+    "surplus vehicles"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "The agency can set the price and sell directly to you.",
+     "quote": "An item or group of items of personal property may be sold to another state agency or governing authority by private treaty sale",
+     "cite": "Procurement Manual 8.101.04.1"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [
+    {
+     "text": "The selling agency files a form with the state purchasing office for review.",
+     "quote": "private entities shall submit an Inventory Deletion Form to the Office of Purchasing, Travel and Fleet Management for review",
+     "cite": "Procurement Manual 8.101.04.1"
+    }
+   ],
+   "quote": "Transfer, sale, or exchange of personal property between state agencies or between state agencies and governing authorities",
+   "cite": "Procurement Manual 3.101.02(2)",
+   "source": {
+    "label": "Mississippi Department of Finance and Administration, Procurement Manual",
+    "url": "https://www.dfa.ms.gov/sites/default/files/Office%20of%20Purchasing,%20Travel%20and%20Fleet%20Home/Resources%20Manuals%20Guidelines/Procurement%20Manual%20Effective%209.8.2026.pdf",
+    "dated": "Effective September 8, 2026"
+   },
+   "how": "official",
+   "asks": "Only property that a state agency owns. Vehicles follow the State Fleet Manual, which was not read."
+  },
+  {
+   "id": "ms-sole",
+   "state": "MS",
+   "gov": null,
+   "entity": null,
+   "use": "rule",
+   "path": "sole_source",
+   "name": "Only one source",
+   "covers": "A city or county can buy a non-competitive item that only one source sells.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "Wanting a particular brand is not enough if more than one vendor could bid on it.",
+     "quote": "A requirement for a particular proprietary item does not justify sole- source procurement if there is more than one potential bidder or offerer for that item",
+     "cite": "Procurement Manual 3.109.02"
+    }
+   ],
+   "approver": null,
+   "papers": [
+    {
+     "text": "File a certification of why the purchase is needed with the city or county board.",
+     "quote": "shall be filed by the governing authority with the board of the governing authority",
+     "cite": "Procurement Manual 3.109.04"
+    }
+   ],
+   "quote": "purchase by governing authorities of non-competitive items only available from one (1) source, a certification of the conditions and circumstances requiring the purchase shall be filed",
+   "cite": "Procurement Manual 3.109.04, on Miss. Code 31-7-13(m)(viii)",
+   "source": {
+    "label": "Mississippi Department of Finance and Administration, Procurement Manual",
+    "url": "https://www.dfa.ms.gov/sites/default/files/Office%20of%20Purchasing,%20Travel%20and%20Fleet%20Home/Resources%20Manuals%20Guidelines/Procurement%20Manual%20Effective%209.8.2026.pdf",
+    "dated": "Effective September 8, 2026"
+   },
+   "how": "official",
+   "asks": "The manual paraphrases the statute, and the 14-day posting it describes is written for state agencies, so check Miss. Code 31-7-13(m)(viii) for any local steps."
+  },
+  {
+   "id": "ms-emergency",
+   "state": "MS",
+   "gov": null,
+   "entity": null,
+   "use": "rule",
+   "path": "emergency",
+   "name": "Emergency purchases",
+   "covers": "A city or county can make an emergency purchase by the steps in the emergency part of the bid law, without state approval.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Follow the steps in Miss. Code 31-7-13(k). The manual does not repeat them.",
+     "quote": "Governing authorities shall comply with Section 31-7-13(k), Mississippi Code of 1972, Annotated",
+     "cite": "Procurement Manual 3.110.04"
+    },
+    {
+     "text": "It must meet the legal definition of an emergency, such as fire, flood, storm, or a delay for bids that would harm the government, its staff or its citizens.",
+     "quote": "when the delay incident to obtaining competitive bids could cause adverse impact upon the governing authorities or agency, its employees or its citizens",
+     "cite": "Procurement Manual 3.110.02, on Miss. Code 31-7-1(f)"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "The procedures required for a governing authority to make an emergency purchase are set forth in Section 31-7-13(k), Mississippi Code of 1972, Annotated",
+   "cite": "Procurement Manual 3.110.06, on Miss. Code 31-7-13(k)",
+   "source": {
+    "label": "Mississippi Department of Finance and Administration, Procurement Manual",
+    "url": "https://www.dfa.ms.gov/sites/default/files/Office%20of%20Purchasing,%20Travel%20and%20Fleet%20Home/Resources%20Manuals%20Guidelines/Procurement%20Manual%20Effective%209.8.2026.pdf",
+    "dated": "Effective September 8, 2026"
+   },
+   "how": "official",
+   "asks": "Read Miss. Code 31-7-13(k) first: the manual does not say who must approve a local emergency purchase or what has to go in the minutes."
+  },
+  {
+   "id": "ms-surveillance",
+   "state": "MS",
+   "gov": null,
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Undercover surveillance equipment",
+   "covers": "Local police can buy surveillance and other high-tech equipment for undercover work without advertising for bids.",
+   "things": [
+    "surveillance equipment",
+    "undercover equipment",
+    "tracking devices"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Where more than one vendor sells it, buy on competitive quotes.",
+     "quote": "where competition is available, the purchases shall be made on the basis of competitive quotes",
+     "cite": "Procurement Manual 10.103.04.2"
+    }
+   ],
+   "limits": [
+    {
+     "text": "It must be gear used in investigations that need the highest degree of security.",
+     "quote": "any equipment or device used to monitor, track, or observe persons or things related to any type of investigation or evidence gathering process wherein the need for the highest degree of security is",
+     "cite": "Procurement Manual 10.103.02(1)"
+    }
+   ],
+   "approver": {
+    "text": "The city or county board sets the rules its police must follow for these buys.",
+    "quote": "having jurisdiction over the law enforcement unit making the purchase shall set the guidelines to be followed in making those purchases",
+    "cite": "Procurement Manual 10.103.04.2"
+   },
+   "papers": [
+    {
+     "text": "Keep a bid file on each purchase.",
+     "quote": "entities shall also maintain a bid file on each purchase made under the provisions of Section 31-7-13(m)(xix)",
+     "cite": "Procurement Manual 10.103.04.2"
+    }
+   ],
+   "quote": "exempts the purchase of surveillance and other hi-tech equipment used by law enforcement agents in undercover operation from competitive bid requirements",
+   "cite": "Procurement Manual 10.103.03, on Miss. Code 31-7-13(m)(xix)",
+   "source": {
+    "label": "Mississippi Department of Finance and Administration, Procurement Manual",
+    "url": "https://www.dfa.ms.gov/sites/default/files/Office%20of%20Purchasing,%20Travel%20and%20Fleet%20Home/Resources%20Manuals%20Guidelines/Procurement%20Manual%20Effective%209.8.2026.pdf",
+    "dated": "Effective September 8, 2026"
+   },
+   "how": "official",
+   "asks": null
   },
   {
    "id": "mtk-small",
@@ -45461,28 +48231,37 @@
    "entity": null,
    "use": "rule",
    "path": "small",
-   "name": "Minor services up to $3,000",
-   "covers": "Small services or repairs that need no contract go on a requisition.",
+   "name": "Service order for minor repairs",
+   "covers": "Mail, delivery, repair and restoration work under $3,000 can go on a service order, with no contract.",
    "things": [
-    "minor repair",
-    "minor services"
+    "mail services",
+    "delivery services",
+    "repairs",
+    "restoration",
+    "remediation"
    ],
    "min": null,
-   "max": 3000,
-   "only": null,
+   "max": 2999.99,
+   "only": "Only mail, delivery, repair and restoration work",
    "conditions": [],
-   "limits": [],
+   "limits": [
+    {
+     "text": "It is for work needed soon after equipment fails or a building is damaged.",
+     "quote": "necessary for a timely and efficient response to equipment failure or facility damage",
+     "cite": "City Code 2-31(f)"
+    }
+   ],
    "approver": null,
    "papers": [],
-   "quote": "NOTE: Minor services and/or repairs not exceeding $3,000 and which do not require a contract should be processed by requisition.",
-   "cite": "Form OPS-FRM-1004, item 1 note",
+   "quote": "The director may use a service order for minor services under $3,000, including mail and delivery services, repair, restoration, and remediation services",
+   "cite": "City Code 2-31(f)",
    "source": {
-    "label": "City of Dallas administrative action form, October 2026 actions",
-    "url": "https://dallascityhall.com/departments/procurement/DCH%20Documents/Oct2026_admin-actions.pdf",
-    "dated": "Form revised December 15, 2025; actions of October 2026"
+    "label": "Dallas City Code, chapter 2, article IV",
+    "url": "https://codelibrary.amlegal.com/codes/dallas/latest/dallas_tx/0-0-0-134138",
+    "dated": "Read December 25, 2026"
    },
    "how": "official",
-   "asks": "A 2018 draft of City Code 2-31(f) names mail and delivery, repair, restoration and remediation services; the adopted text was not found."
+   "asks": null
   },
   {
    "id": "da-pcard",
@@ -45519,24 +48298,36 @@
    "use": "rule",
    "path": "small",
    "name": "Three quotes",
-   "covers": "Over $3,000 and below the bidding line, get quotes from three independent vendors if there are that many.",
+   "covers": "Over $3,000 and up to $100,000, get price quotes from three independent vendors, if there are that many.",
    "things": [],
    "min": 3000.01,
    "max": 100000,
    "only": null,
-   "conditions": [],
-   "limits": [],
+   "conditions": [
+    {
+     "text": "Contact at least two historically underutilized businesses, as state law sets out.",
+     "quote": "the director shall follow the procedures for contacting disadvantaged businesses prescribed in Section 252.0215 of the Texas Local Government Code",
+     "cite": "City Code 2-31(b)"
+    }
+   ],
+   "limits": [
+    {
+     "text": "With fewer than three vendors, the director gets the quotes that show the city is buying well.",
+     "quote": "If three independent vendors or contractors are not available, the director shall secure such price quotations as will",
+     "cite": "City Code 2-31(b)"
+    }
+   ],
    "approver": null,
    "papers": [],
    "quote": "price quotations from not less than three independent vendors or contractors, if available, must be secured",
-   "cite": "Draft City Code 2-31(b)",
+   "cite": "City Code 2-31(b)",
    "source": {
-    "label": "City of Dallas briefing with draft ordinance, Chapter 2 changes",
-    "url": "https://dallascityhall.com/government/Council%20Meeting%20Documents/gpfm_4_procurement-recommended-changes-to-chapter-2-and-chapter-15b-of-dallas-city-code_combined_031918.pdf",
-    "dated": "March 2018 (draft)"
+    "label": "Dallas City Code, chapter 2, article IV",
+    "url": "https://codelibrary.amlegal.com/codes/dallas/latest/dallas_tx/0-0-0-134138",
+    "dated": "Read December 25, 2026"
    },
    "how": "official",
-   "asks": "From a 2018 draft; the adopted section was not found. The upper line was $50,000 then and is now $100,000."
+   "asks": null
   },
   {
    "id": "da-informal",
@@ -45630,12 +48421,12 @@
    "quote": "or where competitive bidding, sealed proposal, or an alternative delivery method is not otherwise required by state law or the city charter",
    "cite": "City Code 2-32(a)",
    "source": {
-    "label": "City of Dallas Ordinance 33255 (City Code 2-30 to 2-32)",
-    "url": "https://files.amlegal.com/pdffiles/Dallas/33255.pdf",
-    "dated": "October 8, 2025"
+    "label": "Dallas City Code, chapter 2, article IV",
+    "url": "https://codelibrary.amlegal.com/codes/dallas/latest/dallas_tx/0-0-0-134138",
+    "dated": "Read December 25, 2026"
    },
    "how": "official",
-   "asks": "The ordinance is a scanned copy; its figures were read through scanning errors and checked against the ordinance's own title. See the Texas cities records for the list."
+   "asks": "See the Texas cities records for the list."
   },
   {
    "id": "da-media",
@@ -45657,21 +48448,21 @@
    "limits": [
     {
      "text": "Legal notices are not included.",
-     "quote": "no formal administrative action is required forthe purchase of non-legal advertising placement (media buys)",
+     "quote": "no formal administrative action is required for the purchase of non-legal advertising placement (media buys)",
      "cite": "City Code 2-30(d)(1)"
     }
    ],
    "approver": null,
    "papers": [],
-   "quote": "except that no formal administrative action is required forthe purchase of non-legal advertising placement (media buys)",
+   "quote": "except that no formal administrative action is required for the purchase of non-legal advertising placement (media buys)",
    "cite": "City Code 2-30(d)(1)",
    "source": {
-    "label": "City of Dallas Ordinance 33255 (City Code 2-30 to 2-32)",
-    "url": "https://files.amlegal.com/pdffiles/Dallas/33255.pdf",
-    "dated": "October 8, 2025"
+    "label": "Dallas City Code, chapter 2, article IV",
+    "url": "https://codelibrary.amlegal.com/codes/dallas/latest/dallas_tx/0-0-0-134138",
+    "dated": "Read December 25, 2026"
    },
    "how": "official",
-   "asks": "The ordinance is a scanned copy; its figures were read through scanning errors and checked against the ordinance's own title. The $300,000 limit is on the city manager's authority."
+   "asks": "The $300,000 limit is on the city manager's authority."
   },
   {
    "id": "da-services",
@@ -45690,23 +48481,23 @@
    "only": null,
    "conditions": [
     {
-     "text": "The limit is $300,000 as of October 2025.",
-     "quote": "increasing the threshold for certain administrative actions and contracts from $100,000 to $300,000 for goods, general, professional, personal, and others services",
-     "cite": "Ordinance 33255, title"
+     "text": "The choice still follows state law and the city manager's own procedures.",
+     "quote": "must be procured, regardless of who approves the contract, in accordance with applicable state law and through procedures established by the city manager",
+     "cite": "City Code 2-34"
     }
    ],
    "limits": [],
    "approver": null,
    "papers": [],
-   "quote": "A contract for personal, professional, or planning services requiring a city expenditure not exceeding",
+   "quote": "A contract for personal, professional, or planning services requiring a city expenditure not exceeding $300,000",
    "cite": "City Code 2-30(d)(5)",
    "source": {
-    "label": "City of Dallas Ordinance 33255 (City Code 2-30 to 2-32)",
-    "url": "https://files.amlegal.com/pdffiles/Dallas/33255.pdf",
-    "dated": "October 8, 2025"
+    "label": "Dallas City Code, chapter 2, article IV",
+    "url": "https://codelibrary.amlegal.com/codes/dallas/latest/dallas_tx/0-0-0-134138",
+    "dated": "Read December 25, 2026"
    },
    "how": "official",
-   "asks": "The ordinance is a scanned copy; its figures were read through scanning errors and checked against the ordinance's own title. The paragraph number is the scan's best reading."
+   "asks": "The city manager's procedures for choosing these firms (Administrative Directive 4-05) were not found."
   },
   {
    "id": "da-appraisal",
@@ -45730,9 +48521,9 @@
    "quote": "no formal administrative action is required to execute a contract for real estate appraisal services requiring a city expenditure not exceeding $50,000",
    "cite": "City Code 2-30(d)(5)",
    "source": {
-    "label": "City of Dallas Ordinance 33255 (City Code 2-30 to 2-32)",
-    "url": "https://files.amlegal.com/pdffiles/Dallas/33255.pdf",
-    "dated": "October 8, 2025"
+    "label": "Dallas City Code, chapter 2, article IV",
+    "url": "https://codelibrary.amlegal.com/codes/dallas/latest/dallas_tx/0-0-0-134138",
+    "dated": "Read December 25, 2026"
    },
    "how": "official",
    "asks": null
@@ -45759,12 +48550,12 @@
    "limits": [],
    "approver": null,
    "papers": [],
-   "quote": "$300,000 for goods, general, professional, personal, and others services, and $500,000 for architecture, engineering and construction services",
-   "cite": "Ordinance 33255, title; City Code 2-30(d)(2)",
+   "quote": "A contract for architecture, engineering, or facility construction (public works project), that requires a city expenditure not exceeding $500,000.",
+   "cite": "City Code 2-30(d)(2)",
    "source": {
-    "label": "City of Dallas Ordinance 33255 (City Code 2-30 to 2-32)",
-    "url": "https://files.amlegal.com/pdffiles/Dallas/33255.pdf",
-    "dated": "October 8, 2025"
+    "label": "Dallas City Code, chapter 2, article IV",
+    "url": "https://codelibrary.amlegal.com/codes/dallas/latest/dallas_tx/0-0-0-134138",
+    "dated": "Read December 25, 2026"
    },
    "how": "official",
    "asks": "This is who approves, not an exemption: construction over $100,000 still has to be competed, and architects and engineers are chosen on qualifications."
@@ -45838,12 +48629,12 @@
    "quote": "In cases of immediate emergency, the director may make the necessary emergency expenditure, subject to the approval of the city manager or a designee.",
    "cite": "City Code 2-32(b)",
    "source": {
-    "label": "City of Dallas Ordinance 31872 (City Code 2-27 to 2-32)",
-    "url": "https://files.amlegal.com/pdffiles/Dallas/31872.pdf",
-    "dated": "May 26, 2021"
+    "label": "Dallas City Code, chapter 2, article IV",
+    "url": "https://codelibrary.amlegal.com/codes/dallas/latest/dallas_tx/0-0-0-134138",
+    "dated": "Read December 25, 2026"
    },
    "how": "official",
-   "asks": "The ordinance is a scanned copy; its figures were read through scanning errors and checked against the ordinance's own title. The October 2026 form also lets emergency purchases up to $300,000 go by administrative action."
+   "asks": "The October 2026 form also lets emergency purchases up to $300,000 go by administrative action."
   },
   {
    "id": "da-sole",
@@ -45912,15 +48703,15 @@
    "limits": [],
    "approver": null,
    "papers": [],
-   "quote": "purchase goods, including high technology items, through a cooperative purchasing program established pursuant to Chapter 271, Subchapter D, F, or C, Texas Local Government Code",
+   "quote": "purchase goods, including high technology items, through a cooperative purchasing program established pursuant to Chapter 271, Subchapter D, F, or G, Texas Local Government Code",
    "cite": "City Code 2-32(h)",
    "source": {
-    "label": "City of Dallas Ordinance 31872 (City Code 2-27 to 2-32)",
-    "url": "https://files.amlegal.com/pdffiles/Dallas/31872.pdf",
-    "dated": "May 26, 2021"
+    "label": "Dallas City Code, chapter 2, article IV",
+    "url": "https://codelibrary.amlegal.com/codes/dallas/latest/dallas_tx/0-0-0-134138",
+    "dated": "Read December 25, 2026"
    },
    "how": "official",
-   "asks": "The text names goods only. The city's 2026 reports show services and installed playgrounds bought through co-ops; ask Procurement about services."
+   "asks": "The code names goods only, not services. The city's 2026 reports show services and installed playgrounds bought through co-ops, so ask Procurement about services."
   },
   {
    "id": "da-coopaa",
@@ -46103,12 +48894,12 @@
    "quote": "no money will be paid to the contractor for any work under the contract until the final completion and acceptance of the work by the city",
    "cite": "City Code 2-31(e)",
    "source": {
-    "label": "City of Dallas Ordinance 33255 (City Code 2-30 to 2-32)",
-    "url": "https://files.amlegal.com/pdffiles/Dallas/33255.pdf",
-    "dated": "October 8, 2025"
+    "label": "Dallas City Code, chapter 2, article IV",
+    "url": "https://codelibrary.amlegal.com/codes/dallas/latest/dallas_tx/0-0-0-134138",
+    "dated": "Read December 25, 2026"
    },
    "how": "official",
-   "asks": "The ordinance is a scanned copy; its figures were read through scanning errors and checked against the ordinance's own title."
+   "asks": null
   },
   {
    "id": "da-change",
@@ -46127,7 +48918,7 @@
    "limits": [
     {
      "text": "The original price can never go up by more than 25 percent.",
-     "quote": "provided that the original contract price may never be increased by more than25 percent",
+     "quote": "provided that the original contract price may never be increased by more than 25 percent",
      "cite": "City Code 2-30(d)(3)-(4)"
     },
     {
@@ -46141,12 +48932,12 @@
    "quote": "an alternative delivery method that increases or decreases the contract price by $50,000 or less",
    "cite": "City Code 2-30(d)(3)",
    "source": {
-    "label": "City of Dallas Ordinance 33255 (City Code 2-30 to 2-32)",
-    "url": "https://files.amlegal.com/pdffiles/Dallas/33255.pdf",
-    "dated": "October 8, 2025"
+    "label": "Dallas City Code, chapter 2, article IV",
+    "url": "https://codelibrary.amlegal.com/codes/dallas/latest/dallas_tx/0-0-0-134138",
+    "dated": "Read December 25, 2026"
    },
    "how": "official",
-   "asks": "The ordinance is a scanned copy; its figures were read through scanning errors and checked against the ordinance's own title."
+   "asks": null
   },
   {
    "id": "da-amend",
@@ -46176,15 +48967,15 @@
    ],
    "approver": null,
    "papers": [],
-   "quote": "which amendment increases the contract price by $ 100,000 or less or causes any decrease in the contract price",
+   "quote": "which amendment increases the contract price by $100,000 or less or causes any decrease in the contract price",
    "cite": "City Code 2-30(d)(6)",
    "source": {
-    "label": "City of Dallas Ordinance 33255 (City Code 2-30 to 2-32)",
-    "url": "https://files.amlegal.com/pdffiles/Dallas/33255.pdf",
-    "dated": "October 8, 2025"
+    "label": "Dallas City Code, chapter 2, article IV",
+    "url": "https://codelibrary.amlegal.com/codes/dallas/latest/dallas_tx/0-0-0-134138",
+    "dated": "Read December 25, 2026"
    },
    "how": "official",
-   "asks": "The ordinance is a scanned copy; its figures were read through scanning errors and checked against the ordinance's own title."
+   "asks": null
   },
   {
    "id": "da-renew",
@@ -46206,12 +48997,12 @@
    "quote": "if the city expenditure required during the renewal term does not exceed $100,000 or the renewal amount specified in the resolution approving the original contract",
    "cite": "City Code 2-30(d)(7)-(8)",
    "source": {
-    "label": "City of Dallas Ordinance 33255 (City Code 2-30 to 2-32)",
-    "url": "https://files.amlegal.com/pdffiles/Dallas/33255.pdf",
-    "dated": "October 8, 2025"
+    "label": "Dallas City Code, chapter 2, article IV",
+    "url": "https://codelibrary.amlegal.com/codes/dallas/latest/dallas_tx/0-0-0-134138",
+    "dated": "Read December 25, 2026"
    },
    "how": "official",
-   "asks": "The ordinance is a scanned copy; its figures were read through scanning errors and checked against the ordinance's own title."
+   "asks": null
   },
   {
    "id": "da-local",
@@ -46247,9 +49038,9 @@
    "quote": "whose bid is within five percent of the lowest responsible bid received from a bidder who is not a local business",
    "cite": "City Code 2-32(i)(2)",
    "source": {
-    "label": "City of Dallas Ordinance 31872 (City Code 2-27 to 2-32)",
-    "url": "https://files.amlegal.com/pdffiles/Dallas/31872.pdf",
-    "dated": "May 26, 2021"
+    "label": "Dallas City Code, chapter 2, article IV",
+    "url": "https://codelibrary.amlegal.com/codes/dallas/latest/dallas_tx/0-0-0-134138",
+    "dated": "Read December 25, 2026"
    },
    "how": "official",
    "asks": "Chooses among bids already received. Under $100,000 for facility construction, under $500,000 for goods and general services."
@@ -51389,6 +54180,51 @@
  ],
  "missing": [
   {
+   "state": "AL",
+   "gov": null,
+   "text": "Alabama Code § 11-1-10 (one government buying from another) and § 8-38-2 (which bodies count as a governmental entity): cited by the bid law, not read."
+  },
+  {
+   "state": "AL",
+   "gov": null,
+   "text": "Alabama: the list of co-op bids the Department of Examiners of Public Accounts has approved: not read. A co-op contract counts only if its bid is on it."
+  },
+  {
+   "state": "AL",
+   "gov": null,
+   "text": "Alabama: whether playground equipment, which the public works law sends back to the goods law, is under the $30,000 line in every case. § 39-2-2(e)(3) says to buy it as goods."
+  },
+  {
+   "state": "AL",
+   "gov": null,
+   "text": "Alabama: exceptions in the bid law that serve only medical clinic boards, housing authorities, public hospitals, industrial development or self-supporting utility systems (§ 41-16-51(b)) are not listed as routes."
+  },
+  {
+   "state": "AR",
+   "gov": null,
+   "text": "Arkansas: section 14-58-104, which the city purchasing law names as an exception to its bidding rule, is not reproduced in the audit guide, so the things a city may buy without bids by name are missing."
+  },
+  {
+   "state": "AR",
+   "gov": null,
+   "text": "Arkansas counties: the audit guide is for municipalities and reproduces no county purchasing law, so there are no county records. A Department of Finance and Administration notice of December 31, 2024 says the figure in sections 14-22-102 and 14-22-104 rose from $35,000 to $42,921 on January 1, 2025, but Agora has not read those sections or the county exemptions."
+  },
+  {
+   "state": "AR",
+   "gov": null,
+   "text": "Arkansas: section 22-9-203 on public construction is cited in the guide but not reproduced, so no construction figure is given."
+  },
+  {
+   "state": "AR",
+   "gov": null,
+   "text": "Arkansas: nothing in the two documents covers professional services, sole source, emergencies as such, cooperative buying, state contracts open to cities, another government's contract, federal contracts, interlocal agreements, preferences or contract changes."
+  },
+  {
+   "state": "AR",
+   "gov": null,
+   "text": "Arkansas: a city may buy by reverse Internet auction under an ordinance (section 14-58-303(c)), but that is a form of competition, so it is not a record. Section 14-54-302 lets a city buy real estate but does not say whether bids are needed, so it is not one either."
+  },
+  {
    "state": "AZ",
    "gov": "City of Phoenix",
    "text": "Phoenix Administrative Regulation 3.10, the city's own rules for buying: not found on phoenix.gov. What counts as special circumstances, and the Determination Memo form, are known only from council items that cite them."
@@ -51406,22 +54242,7 @@
   {
    "state": "AZ",
    "gov": "City of Phoenix",
-   "text": "Phoenix City Code chapter 43 as a whole: phoenix.municipal.codes does not allow ClaudeBot, so it was not opened. Sections 43-2, 43-5, 43-11 and 43-31 were seen only as search excerpts. Sections 43-12 to 43-17 and 43-32 were not seen."
-  },
-  {
-   "state": "AZ",
-   "gov": "City of Phoenix",
-   "text": "Phoenix City Code 43-2(B) also leaves out special investigative services for law enforcement, licenses and permits, and development agreements. The words seen were too short to quote as records."
-  },
-  {
-   "state": "AZ",
-   "gov": "City of Phoenix",
    "text": "Phoenix: no exemption seen for utilities, insurance, memberships, conference fees, training or travel. That does not show there is none."
-  },
-  {
-   "state": "AZ",
-   "gov": "City of Phoenix",
-   "text": "Phoenix City Code 43-10, who approves contracts between $32,000 and $250,000: seen only in a search excerpt, not recorded as a route."
   },
   {
    "state": "AZ",
@@ -51489,6 +54310,11 @@
    "text": "A.R.S. 34-603, 34-604 and 34-608, on choosing designers and builders: not read. They are cited only through other documents."
   },
   {
+   "state": "AZ",
+   "gov": "City of Phoenix",
+   "text": "Phoenix: the payment ordinance threshold, above which the city council must approve a contract, is set in Chapter IV, Section 12 of the City Charter, which was not read."
+  },
+  {
    "state": "CA",
    "gov": null,
    "text": "California: state law sets no dollar limit for goods. Every city and county must adopt its own purchasing rules by ordinance (Gov. Code 54202 and 54203), so the limits for supplies and equipment are in local codes and have to be read there."
@@ -51546,7 +54372,7 @@
   {
    "state": "CO",
    "gov": "City and County of Denver",
-   "text": "Denver Revised Municipal Code chapter 20, article IV (§§ 20-61 to 20-69): not read. Only § 20-64.5 (quoted in the 2017 manual) and pieces described in the manual and the 2019 auditor's report were seen. The text of § 20-63 and § 20-64 is needed."
+   "text": "Denver Revised Municipal Code §§ 20-61 to 20-64, which hold the formal-bid amount (§ 20-63) and the list of exceptions (§ 20-64): not read. The sections from § 20-64.5 on were."
   },
   {
    "state": "CO",
@@ -51571,7 +54397,7 @@
   {
    "state": "CO",
    "gov": "City of Aurora",
-   "text": "Aurora City Code chapter 2, article VI (§§ 2-667 to 2-690), including § 2-674 (noncompetitive purchases), § 2-675 (emergencies), § 2-676 (change orders) and § 2-679 (co-op purchases): the host may not be opened. Three passages were seen as search excerpts only."
+   "text": "Aurora City Code chapter 2, article VI, apart from § 2-671: not read, including § 2-670 (when bids are needed), § 2-674 (noncompetitive purchases), § 2-675 (emergencies), § 2-676 (change orders) and § 2-679 (co-op purchases). Three passages were seen as search excerpts only."
   },
   {
    "state": "CO",
@@ -51882,6 +54708,51 @@
    "state": "ID",
    "gov": null,
    "text": "Idaho: the older county bidding chapter (title 31, chapter 40) is repealed; county road and other special-district statutes were not searched one by one."
+  },
+  {
+   "state": "IN",
+   "gov": null,
+   "text": "Indiana: the Board of Accounts guides only name these special purchase sections, so there is no record for them: auctions (IC 5-22-10-6), data processing contracts and licenses (IC 5-22-10-7), compatibility (IC 5-22-10-8), no responsive offer (IC 5-22-10-10), single source (IC 5-22-10-13), contracts with a federal or state agency (IC 5-22-10-15) and gifts (IC 5-22-10-17)."
+  },
+  {
+   "state": "IN",
+   "gov": null,
+   "text": "Indiana: no emergency purchase section is described for supplies, and emergency public works (IC 36-1-12-9) is a heading only."
+  },
+  {
+   "state": "IN",
+   "gov": null,
+   "text": "Indiana: the kinds of activity left out of the purchasing law (IC 5-22-1-3) are cited but not listed, so named exemptions such as utilities, insurance and library books could not be settled."
+  },
+  {
+   "state": "IN",
+   "gov": null,
+   "text": "Indiana: the preferred suppliers are headings only: Department of Correction (IC 5-22-11), rehabilitation centers (IC 5-22-12), nonprofits for people with severe disabilities (IC 5-22-13) and small business set-asides (IC 5-22-14)."
+  },
+  {
+   "state": "IN",
+   "gov": null,
+   "text": "Indiana: these public works items are listed in a few words, without their terms: engineering, architectural and accounting services (IC 36-1-12-3.5 and IC 5-16-11.1), routine operation, repair or maintenance under $150,000 (IC 36-1-12-4.9), own workforce under $250,000 (IC 36-1-12-3), change orders with a 20% limit (IC 36-1-12-18) and guaranteed savings contracts."
+  },
+  {
+   "state": "IN",
+   "gov": null,
+   "text": "Indiana: the Board's town and county pages give $150,000 as the public works bidding figure, while its September 2025 bulletin gives $300,000 for the same sections. Agora uses $300,000 for cities and towns, whom the bulletin is for, and $150,000 for counties until IC 36-1-12-4 itself is read."
+  },
+  {
+   "state": "IN",
+   "gov": null,
+   "text": "Indiana counties: the federal price, substantial savings and discount sections (IC 5-22-10-14, -5 and -12) are described only in the bulletin for cities and towns, so there are no county records for them."
+  },
+  {
+   "state": "IN",
+   "gov": null,
+   "text": "Indiana: neither guide says how a city or county may use the State's own contracts. Contract renewals (IC 5-22-17-4), leases and online reverse auctions (IC 5-22-7.5) were not turned into records."
+  },
+  {
+   "state": "IN",
+   "gov": null,
+   "text": "Indiana: Agora read the State Board of Accounts' guides only, not the Indiana Code, so every section cited needs a check against the Code."
   },
   {
    "state": "KY",
@@ -52242,6 +55113,76 @@
    "state": "MO",
    "gov": null,
    "text": "Missouri: some class or population rules, such as RSMo 88.940 for one charter city size, were not recorded. Software, library books, used vehicles and land were not found as named exemptions."
+  },
+  {
+   "state": "MS",
+   "gov": null,
+   "text": "Mississippi: the code itself was not read (Miss. Code 31-7-1 and the sections after it). Every record comes from the state purchasing office's Procurement Manual, effective September 8, 2026, which mostly binds state agencies and says the statute wins where the two differ."
+  },
+  {
+   "state": "MS",
+   "gov": null,
+   "text": "Mississippi: the list of exemptions in Miss. Code 31-7-13(m) was not found. The manual only points to it, apart from state contracts, approved co-op contracts, single source items and undercover equipment. That list is the first thing to read next."
+  },
+  {
+   "state": "MS",
+   "gov": null,
+   "text": "Mississippi: the manual has its own list of things exempt from bids (section 3.101.02: freight, postage, workers compensation insurance, utilities, items for resale, live animals, textbooks, library books, artwork, subscriptions, purchases from Mississippi Industries for the Blind). It is a rule for state agencies, and the manual says its rules do not apply to cities and counties, so none of these is recorded except property from state agencies."
+  },
+  {
+   "state": "MS",
+   "gov": null,
+   "text": "Mississippi: the steps for a local emergency purchase (Miss. Code 31-7-13(k)) are named in the manual but not printed, including who approves and what goes in the minutes."
+  },
+  {
+   "state": "MS",
+   "gov": null,
+   "text": "Mississippi: no local rule was found on professional services such as engineers, architects, attorneys and auditors. The manual's rules on them are for state agencies."
+  },
+  {
+   "state": "MS",
+   "gov": null,
+   "text": "Mississippi: no separate dollar limit for local public works or construction was found, and the manual does not say whether the $5,000 and $75,000 limits cover ordinary services."
+  },
+  {
+   "state": "MS",
+   "gov": null,
+   "text": "Mississippi: garbage, solid waste and sewage collection or disposal contracts over $75,000 need an advertised request for proposals (Procurement Manual 10.111.01), so they are not a way around bids. What applies at $75,000 or less is not stated."
+  },
+  {
+   "state": "MS",
+   "gov": null,
+   "text": "Mississippi: the index lists Miss. Code 31-7-59 as letting municipalities over 100,000 people buy from GSA, but gives no terms, so there is no federal record."
+  },
+  {
+   "state": "MS",
+   "gov": null,
+   "text": "Mississippi: the index lists Miss. Code 31-9-9 as waiving bid laws for purchases from the Office of Surplus Property, and 19-13-19 for counties buying surplus road equipment from the federal government. The terms are not printed, so neither is recorded."
+  },
+  {
+   "state": "MS",
+   "gov": null,
+   "text": "Mississippi: the index also names sections on buying dogs (19-5-3 for counties, 21-21-5 for city police), energy efficiency services (31-7-14), interlocal agreements (17-13-1), local rentals (31-8-3), county central purchasing (31-7-101) and lease-purchase (31-7-13(e)). None is explained for local governments."
+  },
+  {
+   "state": "MS",
+   "gov": null,
+   "text": "Mississippi: change orders (31-7-13(g)), price adjustment clauses (31-7-13(i)) and the 60-month limit (31-7-13(n)) are named in the index without the rules for cities and counties."
+  },
+  {
+   "state": "MS",
+   "gov": null,
+   "text": "Mississippi: no set-aside that lets a city or county buy from workshops for the blind or prison industries without bids was found."
+  },
+  {
+   "state": "MS",
+   "gov": null,
+   "text": "Mississippi: when bids are advertised, a reverse auction is the main method. A city or county needs an exemption from the state's Public Procurement Review Board to use another method, unless a statutory exemption applies (construction and term contracts are among them)."
+  },
+  {
+   "state": "MS",
+   "gov": null,
+   "text": "Mississippi: two local preferences were left out because they still need bids: a dealer in the same county can win a vehicle bid if within 3 percent of invoice cost (7.102.02(2)), and certified purchasing offices can award bids on best value (2.104)."
   },
   {
    "state": "MT",

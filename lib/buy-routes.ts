@@ -97,7 +97,9 @@ export interface FittedRoute extends BuyRoute {
 }
 
 const GENERIC = new Set(tokens("service services product products equipment supplies item items purchase contract goods other general related public local government"));
-const words = (s: string) => new Set(tokens(s).filter((w) => w.length > 2 && !GENERIC.has(w)));
+/** The search drops "software" as filler, but to a rule it is the thing itself: many states exempt it by name. */
+const read = (s: string) => s.split(/\b(software)\b/i).flatMap((part) => (/^software$/i.test(part) ? ["software"] : tokens(part)));
+const words = (s: string) => new Set(read(s).filter((w) => w.length > 2 && !GENERIC.has(w)));
 /** Everyday words and the word a rule uses for that kind of thing. */
 const KIND_OF: Record<string, string> = Object.fromEntries(
   Object.entries({

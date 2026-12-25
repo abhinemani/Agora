@@ -73,7 +73,7 @@ import type { ShopperText } from "../lib/shopper-ai";
 
 // ------------------------------------------------------------------ fixtures
 
-interface Routes extends Record<"chair" | "dearChair" | "laptop" | "food" | "architect" | "bottles" | "trucks" | "massChair" | "massDear" | "dakotaLaptop" | "dakotaChair" | "nebraska" | "roof" | "grader", Record<string, string>> {
+interface Routes extends Record<"chair" | "dearChair" | "laptop" | "food" | "architect" | "bottles" | "trucks" | "massChair" | "massDear" | "dakotaLaptop" | "dakotaChair" | "nebraska" | "roof" | "grader" | "bamaChair" | "bamaSmall" | "bamaSoftware" | "nevadaSoftware" | "dallasChair", Record<string, string>> {
   ohio: ReturnType<typeof waysFor>;
   setAside: string[];
   shut: string[];
@@ -1768,6 +1768,11 @@ export const CASES: Case[] = [
         roof: ask({ state: "ID", name: "City of Boise", entity: "municipality" }, "roof replacement", 40000),
         grader: ask({ state: "LA", name: "City of Monroe", entity: "municipality" }, "road grader", 40000),
         setAside: deepStates().flatMap((s) => waysFor({ state: s, name: null, entity: "municipality" }, "janitorial supplies", 5000).fits).filter((f) => f.path === "preference" && f.fit === "open").map((f) => f.id),
+        bamaChair: ask({ state: "AL", name: "City of Mobile", entity: "municipality" }, "office chairs", 80000),
+        bamaSmall: ask({ state: "AL", name: "City of Mobile", entity: "municipality" }, "office chairs", 5000),
+        bamaSoftware: ask({ state: "AL", name: "City of Mobile", entity: "municipality" }, "permitting software", 200000),
+        nevadaSoftware: ask({ state: "NV", name: "City of Reno", entity: "municipality" }, "permitting software", 200000),
+        dallasChair: ask({ state: "TX", name: "City of Dallas", entity: "municipality" }, "office chairs", 40000),
         ohio: waysFor({ state: "OH", name: "City of Dayton", entity: "municipality" }, "office chairs", 5000),
         shut: ([[4_289, null], [30_000, null], [80_000, null], [20_000, "yes"]] as const).map(([total, funding]) => decide({ rules: rulesFor(getDb(), { name: "City of Aurora", state: "CO" }), buyer: { name: "City of Aurora", state: "CO", entity_type: "municipality", population: null }, item: "chair", total, cover: "join", contract: "A co-op contract", supplier: "A supplier", coop: "A co-op", funding, state: null }).answer),
         bare: quoted.filter((r) => !r.quote || !r.cite || !r.source.url).map((r) => r.id),
@@ -1784,6 +1789,9 @@ export const CASES: Case[] = [
       is<Routes>("South Dakota exempts laptops at any price, and not chairs", (v) => v.dakotaLaptop["sd-tech"] === "open" && !("sd-tech" in v.dakotaChair) && v.dakotaChair["sd-small-1"] === "closed"),
       is<Routes>("engineering is a professional service where the law says engineers", (v) => v.nebraska["nek-professional"] === "open" && v.nebraska["nek-small-1"] !== "open"),
       is<Routes>("a roof follows the limit for building work, and a grader its own lower limit", (v) => v.roof["id-works-small"] === "open" && v.roof["id-small"] === "closed" && v.grader["la-road-equipment"] === "closed" && v.grader["la-small-2"] === "closed"),
+      is<Routes>("Alabama buys chairs in the open market under $30,000, needs a state-approved co-op bid above it, and exempts software by name", (v) => v.bamaSmall["al-small"] === "open" && v.bamaChair["al-small"] === "closed" && v.bamaChair["al-coop"] === "if" && v.bamaSoftware["al-ex-software"] === "open" && !("al-ex-software" in v.bamaChair)),
+      is<Routes>("software is a thing the rules can name, in every state that names it", (v) => v.nevadaSoftware["nv-software"] !== undefined && v.nevadaSoftware["nv-software"] !== "closed"),
+      is<Routes>("Dallas's own code asks for three quotes at $40,000", (v) => Boolean(v.dallasChair["da-quotes"]) && v.dallasChair["da-quotes"] !== "closed" && v.dallasChair["da-minor"] !== "open"),
       is<Routes>("a set-aside supplier never opens the thing from anyone else", (v) => v.setAside.length === 0),
       is<Routes>("a government nobody has read gets no invented rule", (v) => v.ohio.fits.length === 0 && !v.ohio.read),
       is<Routes>("every rule carries its words, its section and its document", (v) => v.bare.length === 0),
@@ -2451,7 +2459,7 @@ export const CASES: Case[] = [
         lines: [method("City of Dallas", 100_000), method("City of Dallas", 100_001), method("Dallas County", 49_999), method("Dallas County", 50_000), method("Jefferson County", 20_000), method("Jefferson County", 20_000, { funding: "yes" }), method("Maricopa County", 60_000), method("City of Phoenix", 20_000)].join(),
       };
     },
-    expect: [is<{ bad: string[]; states: string; lines: string }>("held", (v) => !v.bad.length && v.states === "none,none,City of Aurora,none" && v.lines === "Two quotes,A formal bid,Quotes,A formal bid,No quotes needed,Three quotes,Five quotes,Quotes")],
+    expect: [is<{ bad: string[]; states: string; lines: string }>("held", (v) => !v.bad.length && v.states === "none,none,City of Aurora,none" && v.lines === "Three quotes,A formal bid,Quotes,A formal bid,No quotes needed,Three quotes,Five quotes,Quotes")],
   },
   {
     id: "rules.guard.examples",

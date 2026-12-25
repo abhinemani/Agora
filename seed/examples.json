@@ -13,7 +13,7 @@
     "quantity": 80,
     "needed_by": null,
     "department": "Justice of the Peace courts",
-    "made_at": "2026-12-25T21:15:19.578Z",
+    "made_at": "2026-12-25T21:36:12.789Z",
     "funding": "no",
     "details": {
      "from": "Example requester",
@@ -404,7 +404,7 @@
      "label": "Justification memo"
     }
    ],
-   "built_at": "2026-12-25T21:15:21.098Z"
+   "built_at": "2026-12-25T21:36:14.561Z"
   }
  },
  {
@@ -421,7 +421,7 @@
     "quantity": 60,
     "needed_by": null,
     "department": "Park and Recreation",
-    "made_at": "2026-12-25T21:15:21.107Z",
+    "made_at": "2026-12-25T21:36:14.570Z",
     "funding": "no",
     "details": {
      "from": "Example requester",
@@ -494,14 +494,14 @@
     "lines": [
      {
       "layer": "agency",
-      "id": "dallas-hub",
+      "id": "dallas-quotes",
       "label": "What it would need off contract",
       "status": "info",
-      "text": "Over $3,000 and under $100,000, a Texas city contacts at least two historically underutilized businesses.",
+      "text": "Over $3,000, Dallas gets price quotes from three independent vendors, if there are that many. It also contacts at least two historically underutilized businesses, as state law asks.",
       "source": {
-       "label": "Texas Local Government Code, chapter 252, read December 25, 2026",
-       "url": "https://tcss.legis.texas.gov/resources/LG/htm/LG.252.htm",
-       "quote": "A municipality, in making an expenditure of more than $3,000 but less than $100,000, shall contact at least two historically underutilized businesses on a rotating basis"
+       "label": "Dallas City Code, chapter 2, article IV, read December 25, 2026",
+       "url": "https://codelibrary.amlegal.com/codes/dallas/latest/dallas_tx/0-0-0-134138",
+       "quote": "price quotations from not less than three independent vendors or contractors, if available, must be secured"
       }
      },
      {
@@ -511,8 +511,8 @@
       "status": "needed",
       "text": "The city may buy goods through a co-op once the council has authorized it by resolution. That meets the city's bidding rule.",
       "source": {
-       "label": "City of Dallas Ordinance 31872 (City Code § 2-32), May 26, 2021",
-       "url": "https://files.amlegal.com/pdffiles/Dallas/31872.pdf",
+       "label": "Dallas City Code, chapter 2, article IV, read December 25, 2026",
+       "url": "https://codelibrary.amlegal.com/codes/dallas/latest/dallas_tx/0-0-0-134138",
        "quote": "The director may, with prior authorization by city council resolution, purchase goods, including high technology items, through a cooperative purchasing program"
       }
      },
@@ -611,7 +611,8 @@
     ],
     "overlaps": [],
     "missing": [
-     "Dallas's internal rules on quotes under $100,000 (Administrative Directive 4-05). They may ask for more than state law does."
+     "Dallas's internal steps for purchases under $100,000 (Administrative Directive 4-05). They may add to the city code.",
+     "The city council resolution that names the co-ops Dallas may use."
     ]
    },
    "relied": {
@@ -642,20 +643,20 @@
     "limits": [],
     "approver": null,
     "papers": [],
-    "quote": "purchase goods, including high technology items, through a cooperative purchasing program established pursuant to Chapter 271, Subchapter D, F, or C, Texas Local Government Code",
+    "quote": "purchase goods, including high technology items, through a cooperative purchasing program established pursuant to Chapter 271, Subchapter D, F, or G, Texas Local Government Code",
     "cite": "City Code 2-32(h)",
     "source": {
-     "label": "City of Dallas Ordinance 31872 (City Code 2-27 to 2-32)",
-     "url": "https://files.amlegal.com/pdffiles/Dallas/31872.pdf",
-     "dated": "May 26, 2021"
+     "label": "Dallas City Code, chapter 2, article IV",
+     "url": "https://codelibrary.amlegal.com/codes/dallas/latest/dallas_tx/0-0-0-134138",
+     "dated": "Read December 25, 2026"
     },
     "how": "official",
-    "asks": "The text names goods only. The city's 2026 reports show services and installed playgrounds bought through co-ops; ask Procurement about services.",
+    "asks": "The code names goods only, not services. The city's 2026 reports show services and installed playgrounds bought through co-ops, so ask Procurement about services.",
     "watch": [],
     "fit": "open",
     "why": "On a contract that sells it"
    },
-   "quotes_needed": 2,
+   "quotes_needed": 3,
    "price_basis": "Contract net price",
    "looked": [
     "The agency's own contracts: none covers it",
@@ -753,11 +754,11 @@
      "kind": "memo",
      "written_by": "template",
      "title": "Purchase justification memo",
-     "text": "MEMORANDUM\n\nTo: Purchasing, City of Dallas\nFrom: Example requester, Park and Recreation\nDate: December 25, 2026\nSubject: 60 picnic tables\n\n1. Decision needed\n  Approve 60 picnic tables from BCI Burke Company, LLC on OMNIA Partners R220201 for $42,408.\n  Yes, once purchasing agrees. BCI Burke Company, LLC's OMNIA Partners R220201 belongs to OMNIA Partners, a co-op.\n\n2. The purchase\n  What it's for: Replaces broken tables in neighborhood parks\n  Supplier: BCI Burke Company, LLC\n  Contract: OMNIA Partners R220201\n  Allowed by: Purchasing co-ops (City of Dallas, City Code 2-32(h))\n  Price basis: Contract net price\n  Needed by: April 15, 2027\n  Deliver to: [Deliver to]\n  Grant or federal money: No\n  Account code: [Account code]\n  Total: $42,408\n\n3. Before anything is ordered\n  - Using a co-op: The city may buy goods through a co-op once the council has authorized it by resolution. That meets the city's bidding rule.\n  - Competitively awarded: Listed as awarded by Region 4 Education Service Center. No document on file can be read for this.\n  - Cooperative or piggyback language: No document on file can be read for this.\n\nWhat lets it be bought this way\n  Purchasing co-ops, City of Dallas: Goods, including high technology items, can be bought through a co-op the council has authorized.\n  - The council must have authorized it by resolution first.\n  - Using the co-op meets the city's bidding rule.\n  - “purchase goods, including high technology items, through a cooperative purchasing program established pursuant to Chapter 271, Subchapter D, F, or C, Texas Local Government Code” City Code 2-32(h)\n\n4. Options considered\n  - Quotes from suppliers that sell it. Works only if the total stays under the formal-bid threshold.\n  - A new solicitation. The slowest route: for when nothing already in place fits.\n\n5. What is not known\n  - From the requester: deliver to, account code.\n  - Dallas's internal rules on quotes under $100,000 (Administrative Directive 4-05). They may ask for more than state law does.",
+     "text": "MEMORANDUM\n\nTo: Purchasing, City of Dallas\nFrom: Example requester, Park and Recreation\nDate: December 25, 2026\nSubject: 60 picnic tables\n\n1. Decision needed\n  Approve 60 picnic tables from BCI Burke Company, LLC on OMNIA Partners R220201 for $42,408.\n  Yes, once purchasing agrees. BCI Burke Company, LLC's OMNIA Partners R220201 belongs to OMNIA Partners, a co-op.\n\n2. The purchase\n  What it's for: Replaces broken tables in neighborhood parks\n  Supplier: BCI Burke Company, LLC\n  Contract: OMNIA Partners R220201\n  Allowed by: Purchasing co-ops (City of Dallas, City Code 2-32(h))\n  Price basis: Contract net price\n  Needed by: April 15, 2027\n  Deliver to: [Deliver to]\n  Grant or federal money: No\n  Account code: [Account code]\n  Total: $42,408\n\n3. Before anything is ordered\n  - Using a co-op: The city may buy goods through a co-op once the council has authorized it by resolution. That meets the city's bidding rule.\n  - Competitively awarded: Listed as awarded by Region 4 Education Service Center. No document on file can be read for this.\n  - Cooperative or piggyback language: No document on file can be read for this.\n\nWhat lets it be bought this way\n  Purchasing co-ops, City of Dallas: Goods, including high technology items, can be bought through a co-op the council has authorized.\n  - The council must have authorized it by resolution first.\n  - Using the co-op meets the city's bidding rule.\n  - “purchase goods, including high technology items, through a cooperative purchasing program established pursuant to Chapter 271, Subchapter D, F, or G, Texas Local Government Code” City Code 2-32(h)\n\n4. Options considered\n  - Quotes from suppliers that sell it. Works only if the total stays under the formal-bid threshold.\n  - A new solicitation. The slowest route: for when nothing already in place fits.\n\n5. What is not known\n  - From the requester: deliver to, account code.\n  - Dallas's internal steps for purchases under $100,000 (Administrative Directive 4-05). They may add to the city code.\n  - The city council resolution that names the co-ops Dallas may use.",
      "label": "Justification memo"
     }
    ],
-   "built_at": "2026-12-25T21:15:21.143Z"
+   "built_at": "2026-12-25T21:36:14.610Z"
   }
  },
  {
@@ -774,7 +775,7 @@
     "quantity": 25,
     "needed_by": null,
     "department": "Public Health",
-    "made_at": "2026-12-25T21:15:21.149Z",
+    "made_at": "2026-12-25T21:36:14.615Z",
     "funding": "yes",
     "details": {
      "from": "Example requester",
@@ -1235,7 +1236,7 @@
      "label": "Justification memo"
     }
    ],
-   "built_at": "2026-12-25T21:15:21.207Z"
+   "built_at": "2026-12-25T21:36:14.668Z"
   }
  },
  {
@@ -1252,7 +1253,7 @@
     "quantity": 40,
     "needed_by": null,
     "department": "Police",
-    "made_at": "2026-12-25T21:15:21.212Z",
+    "made_at": "2026-12-25T21:36:14.674Z",
     "funding": "no",
     "details": {
      "from": "Example requester",
@@ -1575,7 +1576,7 @@
      "label": "Justification memo"
     }
    ],
-   "built_at": "2026-12-25T21:15:21.237Z"
+   "built_at": "2026-12-25T21:36:14.700Z"
   }
  },
  {
@@ -1592,7 +1593,7 @@
     "quantity": 12,
     "needed_by": null,
     "department": "Parks and Recreation",
-    "made_at": "2026-12-25T21:15:21.244Z",
+    "made_at": "2026-12-25T21:36:14.707Z",
     "funding": "no",
     "details": {
      "from": "Example requester",
@@ -1766,8 +1767,7 @@
     "overlaps": [],
     "missing": [
      "The amount where Phoenix starts asking for quotes, and how many.",
-     "The amount where the city council votes.",
-     "The city code itself: its site doesn't allow automated readers, so a person has to open § 43-11."
+     "The amount where the city council votes. City Code § 43-10 sends every contract over the city charter's payment threshold to the council, and Agora hasn't read the charter."
     ]
    },
    "relied": {
@@ -1778,28 +1778,34 @@
     "use": "rule",
     "path": "coop",
     "name": "Cooperative purchasing, city code",
-    "covers": "The City Manager may join or run a cooperative purchase.",
+    "covers": "The City Manager may join or run a cooperative purchase of any goods or services.",
     "things": [],
     "min": null,
     "max": null,
     "only": null,
-    "conditions": [],
+    "conditions": [
+     {
+      "text": "State law and the rest of the chapter still apply.",
+      "quote": "In accordance with State law and as otherwise provided in this chapter",
+      "cite": "Phoenix City Code 43-31"
+     }
+    ],
     "limits": [],
     "approver": {
      "text": "The City Manager has the authority.",
-     "quote": "the City Manager is authorized to participate in, sponsor, conduct or administer any cooperative purchasing agreement.",
+     "quote": "the City Manager is authorized to participate in, sponsor, conduct or administer any cooperative purchasing agreement",
      "cite": "Phoenix City Code 43-31"
     },
     "papers": [],
-    "quote": "In accordance with State law and as otherwise provided in this chapter, the City Manager is authorized to participate in, sponsor, conduct or administer any cooperative purchasing agreement.",
+    "quote": "the City Manager is authorized to participate in, sponsor, conduct or administer any cooperative purchasing agreement for the procurement of any goods or services with one or more public procurement units",
     "cite": "Phoenix City Code 43-31",
     "source": {
-     "label": "Phoenix City Code, chapter 43, seen only in a search result",
+     "label": "Phoenix City Code, chapter 43",
      "url": "https://phoenix.municipal.codes/CC/43-31",
-     "dated": null
+     "dated": "Current through Ordinance G-7524, June 17, 2026"
     },
-    "how": "excerpt",
-    "asks": "Only a search result's excerpt was seen. Ask the city's Procurement Division for the current section before relying on it.",
+    "how": "official",
+    "asks": "The code doesn't say which co-op contracts count or how a department gets approval. The city's cooperative purchasing regulations were not found.",
     "watch": [],
     "fit": "open",
     "why": "On a contract that sells it"
@@ -1920,11 +1926,11 @@
      "kind": "memo",
      "written_by": "template",
      "title": "Purchase justification memo",
-     "text": "MEMORANDUM\n\nTo: Purchasing, City of Phoenix\nFrom: Example requester, Parks and Recreation\nDate: December 25, 2026\nSubject: 12 AEDs\n\n1. Decision needed\n  Approve use of NASPO ValuePoint EV00000354 for 12 AEDs from Avive Solutions, Inc., at a price still to be quoted.\n  Yes, once purchasing agrees. Avive Solutions, Inc.'s NASPO ValuePoint EV00000354 belongs to NASPO ValuePoint, a co-op.\n\n2. The purchase\n  What it's for: One defibrillator for each center that has none\n  Supplier: Avive Solutions, Inc.\n  Contract: NASPO ValuePoint EV00000354\n  Allowed by: Cooperative purchasing, city code (City of Phoenix, Phoenix City Code 43-31)\n  Price basis: No price on file\n  Needed by: May 15, 2027\n  Deliver to: [Deliver to]\n  Grant or federal money: No\n  Account code: [Account code]\n  Total: to be set by quote\n\n3. Before anything is ordered\n  - Using a co-op: Using another government's contract takes an approved Determination Memo.\n  - The amount decides: The total decides which of Phoenix's limits applies, and Agora hasn't read all of them.\n  - Competitively awarded: Listed as awarded by Oklahoma. No document on file can be read for this.\n  - Cooperative or piggyback language: No document on file can be read for this.\n\nWhat lets it be bought this way\n  Cooperative purchasing, city code, City of Phoenix: The City Manager may join or run a cooperative purchase.\n  - The City Manager has the authority.\n  - “In accordance with State law and as otherwise provided in this chapter, the City Manager is authorized to participate in, sponsor, conduct or administer any cooperative purchasing agreement.” Phoenix City Code 43-31\n\n4. Options considered\n  - Ask purchasing about NPPGov and BuyBoard (Texas). The agency isn't on that program yet.\n  - Quotes from suppliers that sell it. Works only if the total stays under the formal-bid threshold.\n\n5. What is not known\n  - From the requester: deliver to, account code.\n  - What this will cost. No price file is loaded for NASPO ValuePoint, NPPGov and BuyBoard (Texas).\n  - Whether NASPO ValuePoint EV00000354, NPPGov and BuyBoard (Texas) 798-26 are current. They are research leads: confirm the term with purchasing before ordering.\n  - The amount where Phoenix starts asking for quotes, and how many.\n  - The amount where the city council votes.\n  - The city code itself: its site doesn't allow automated readers, so a person has to open § 43-11.",
+     "text": "MEMORANDUM\n\nTo: Purchasing, City of Phoenix\nFrom: Example requester, Parks and Recreation\nDate: December 25, 2026\nSubject: 12 AEDs\n\n1. Decision needed\n  Approve use of NASPO ValuePoint EV00000354 for 12 AEDs from Avive Solutions, Inc., at a price still to be quoted.\n  Yes, once purchasing agrees. Avive Solutions, Inc.'s NASPO ValuePoint EV00000354 belongs to NASPO ValuePoint, a co-op.\n\n2. The purchase\n  What it's for: One defibrillator for each center that has none\n  Supplier: Avive Solutions, Inc.\n  Contract: NASPO ValuePoint EV00000354\n  Allowed by: Cooperative purchasing, city code (City of Phoenix, Phoenix City Code 43-31)\n  Price basis: No price on file\n  Needed by: May 15, 2027\n  Deliver to: [Deliver to]\n  Grant or federal money: No\n  Account code: [Account code]\n  Total: to be set by quote\n\n3. Before anything is ordered\n  - Using a co-op: Using another government's contract takes an approved Determination Memo.\n  - The amount decides: The total decides which of Phoenix's limits applies, and Agora hasn't read all of them.\n  - Competitively awarded: Listed as awarded by Oklahoma. No document on file can be read for this.\n  - Cooperative or piggyback language: No document on file can be read for this.\n\nWhat lets it be bought this way\n  Cooperative purchasing, city code, City of Phoenix: The City Manager may join or run a cooperative purchase of any goods or services.\n  - State law and the rest of the chapter still apply.\n  - The City Manager has the authority.\n  - “the City Manager is authorized to participate in, sponsor, conduct or administer any cooperative purchasing agreement for the procurement of any goods or services with one or more public procurement units” Phoenix City Code 43-31\n\n4. Options considered\n  - Ask purchasing about NPPGov and BuyBoard (Texas). The agency isn't on that program yet.\n  - Quotes from suppliers that sell it. Works only if the total stays under the formal-bid threshold.\n\n5. What is not known\n  - From the requester: deliver to, account code.\n  - What this will cost. No price file is loaded for NASPO ValuePoint, NPPGov and BuyBoard (Texas).\n  - Whether NASPO ValuePoint EV00000354, NPPGov and BuyBoard (Texas) 798-26 are current. They are research leads: confirm the term with purchasing before ordering.\n  - The amount where Phoenix starts asking for quotes, and how many.\n  - The amount where the city council votes. City Code § 43-10 sends every contract over the city charter's payment threshold to the council, and Agora hasn't read the charter.",
      "label": "Justification memo"
     }
    ],
-   "built_at": "2026-12-25T21:15:21.265Z"
+   "built_at": "2026-12-25T21:36:14.731Z"
   }
  },
  {
@@ -1941,7 +1947,7 @@
     "quantity": 1,
     "needed_by": null,
     "department": "Flood Control",
-    "made_at": "2026-12-25T21:15:21.271Z",
+    "made_at": "2026-12-25T21:36:14.737Z",
     "funding": "no",
     "details": {
      "from": "Example requester",
@@ -2123,7 +2129,7 @@
      "label": "Justification memo"
     }
    ],
-   "built_at": "2026-12-25T21:15:21.297Z"
+   "built_at": "2026-12-25T21:36:14.763Z"
   }
  }
 ]

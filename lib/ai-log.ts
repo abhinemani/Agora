@@ -29,6 +29,8 @@ export const TASKS = {
   contract_parse: "Reading an uploaded contract",
   scan_text: "Reading a scanned document",
   price_sheet: "Reading a price sheet",
+  rules_find: "Finding a government's purchasing policy",
+  rules_read: "Reading a purchasing policy",
 } as const;
 export type Task = keyof typeof TASKS;
 

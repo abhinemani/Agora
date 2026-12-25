@@ -353,6 +353,50 @@ export interface BuyingRules {
   coop_signoff: boolean;
   /** The federal micro-purchase threshold the agency applies, or null to use the federal figure (FEDERAL_MICRO_PURCHASE in lib/buying-rules.ts). */
   federal_micro_purchase: number | null;
+  /** Which thresholds start above their amount ("over $100,000") and not at it ("$100,000 or more"). */
+  above?: { quotes?: boolean; bid?: boolean };
+}
+
+/** What one written rule is about. */
+export type RuleKind = "discretion" | "quotes" | "formal" | "approval" | "coop" | "federal" | "paperwork";
+
+/** Where a rule was read. `official` is the government's own document, read whole; `excerpt` is only a passage a search
+ * returned, so it still has to be checked; `upload` is a document a person handed over. */
+export interface RuleSource {
+  label: string;
+  url: string | null;
+  /** The document's own date, as a person would say it, or null. */
+  dated: string | null;
+  how: "official" | "excerpt" | "upload";
+}
+
+/** One rule, with the words it rests on (lib/local-rules.ts, lib/policy-read.ts). */
+export interface PolicyRule {
+  id: string;
+  kind: RuleKind;
+  /** The amount it starts at, and whether it starts above that amount or at it. */
+  from: number | null;
+  above: boolean;
+  quotes?: number | null;
+  /** Who approves. */
+  who?: string | null;
+  /** The approver is an elected body, so it takes a vote. */
+  elected?: boolean;
+  text: string;
+  quote: string | null;
+  source: RuleSource;
+}
+
+/** One government's written rules, as far as Agora has read them. */
+export interface Policy {
+  agency: string;
+  state: string;
+  read_on: string;
+  rules: PolicyRule[];
+  /** What was looked for and not found. */
+  missing: string[];
+  /** Where two sources disagree, or one may be out of date. */
+  notes: string[];
 }
 
 export interface AgencySettings {
@@ -364,8 +408,12 @@ export interface AgencySettings {
   rfp_used: number;
   /** Hide sponsored placements from staff (paid plans only). */
   ad_free: boolean;
-  /** The agency's own buying rules, once set in /procurement/setup. */
+  /** The agency's own buying rules, once set in /procurement/setup or taken from its policy on /rules. */
   rules?: BuyingRules;
+  /** The written rules those figures were read from, with their passages. */
+  policy?: Policy;
+  /** The state of the agency whose rules these are: there is a Dallas County in five states. */
+  rules_state?: string;
 }
 
 /** "Is this paid for with grant or federal money?" */

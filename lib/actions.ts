@@ -2,7 +2,8 @@
 // exactly one place per action.
 
 import { randomBytes } from "node:crypto";
-import { offContractLimit, rulesFor, rulesProblem } from "./buying-rules";
+import { offContractLimit, rulesFor, rulesProblem, rulesFromPolicy } from "./buying-rules";
+import { readingById } from "./policy-read";
 import { buildResults, estimateTotal, finishCoopSection, kindMatch, namePhrase, requestTokens, tokens, findSimilarSolicitation, mentionsPreference, offlineParse, parseRequest, ruleFor, type Results } from "./assistant";
 import { catalogAccess, catalogContract, catalogCoopHits, catalogIndex, catalogKindCandidates, catalogOffering, catalogProducts, catalogRetrieved, catalogStateRetrieved, catalogSupplierById, materializeSupplier, type CatalogProductHit } from "./catalog";
 import { stateRuleFor } from "./state-rules";
@@ -746,7 +747,7 @@ export function chooseQuote(args: { requestId: string; askId: string | null; rea
     if (!pricedAsks(round).some((p) => p.ask.id === args.askId)) fail("Choose a quote that has a price.");
     const reason = clean(args.reason, 1_000);
     const db = getDb();
-    const why = mustExplain(round, args.askId, round.on_contract ? 1 : rulesFor(db, { name: round.agency }).quotes_required);
+    const why = mustExplain(round, args.askId, round.on_contract ? 1 : rulesFor(db, db.session.buyer?.name === round.agency ? db.session.buyer : { name: round.agency }).quotes_required);
     if (why && !reason) fail(`Say why this one: ${why}.`);
     round.chosen = { ask_id: args.askId, reason, by: user.name, at: now() };
   }
@@ -2000,6 +2001,8 @@ export function setBuyingRules(args: { rules: Partial<BuyingRules> | null }) {
   if (args.rules === null) {
     const s = saveSettings(db, agency);
     delete s.rules;
+    delete s.policy;
+    delete s.rules_state;
     return s;
   }
   const r = (args.rules ?? {}) as Partial<BuyingRules>;
@@ -2023,6 +2026,29 @@ export function setBuyingRules(args: { rules: Partial<BuyingRules> | null }) {
   if (problem) fail(problem);
   const s = saveSettings(db, agency);
   s.rules = rules;
+  s.rules_state = db.session.buyer?.state;
+  // Figures typed by hand no longer rest on the passages Agora read.
+  delete s.policy;
+  return s;
+}
+
+/** Take the rules Agora read from the agency's own policy. The reading is kept on the server (lib/policy-read.ts), so the
+ * passages saved are the ones it found; `keep` names the lines the person left ticked. */
+export function savePolicy(args: { reading: string; keep: string[] }) {
+  const db = getDb();
+  const agency = currentAgency(db);
+  const read = readingById(args.reading);
+  if (!read) fail("That reading is no longer on file. Read the policy again.");
+  if (read.agency !== agency || read.state !== db.session.buyer?.state) fail(`These are ${read.agency}'s rules. Select it as your agency first.`);
+  const policy = { ...read, rules: read.rules.filter((r) => args.keep.includes(r.id)) };
+  if (!policy.rules.some((r) => r.kind === "quotes" || r.kind === "formal")) fail("Keep at least one line that says when quotes or formal bids start.");
+  const { rules } = rulesFromPolicy(policy);
+  const problem = rulesProblem(rules);
+  if (problem) fail(problem);
+  const s = saveSettings(db, agency);
+  s.rules = rules;
+  s.rules_state = read.state;
+  s.policy = policy;
   return s;
 }
 

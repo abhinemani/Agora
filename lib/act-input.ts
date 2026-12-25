@@ -94,6 +94,7 @@ const ACT_INPUT = {
   decideRequest: { ...request, answer: z.enum(["approved", "returned"]), reply: maybe(words), funding: maybe(z.enum(["yes", "no"])) },
   checkContract: { contractId: id },
   contractFees: { contractIds: z.array(id).max(500) },
+  savePolicy: { reading: z.string().max(40), keep: z.array(z.string().max(40)).max(40) },
   setBuyingRules: { rules: z.record(z.string(), z.unknown()).nullable() },
   setPreference: { ...request, answer: z.enum(["yes", "no", "always_ask"]) },
   setBuyer: { buyer },

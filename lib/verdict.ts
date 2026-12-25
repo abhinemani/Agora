@@ -9,7 +9,7 @@
 
 import { isComputed } from "./discounts";
 import type { ResultOption, Results } from "./assistant";
-import { FEDERAL_NOTE, bandFor, countWord, rulesOwner, stateCheck, type RuleSet, type StateText, type StateWarning } from "./buying-rules";
+import { FEDERAL_NOTE, bandFor, countWord, rulesAt, rulesOwner, stateCheck, type RuleSet, type StateText, type StateWarning } from "./buying-rules";
 import type { DiveItem } from "./dive";
 import { shopperCandidates, usd, type Plan } from "./shopper";
 import type { Buyer, FundingAnswer, QuoteSummary, RouteSnapshot } from "./types";
@@ -80,11 +80,13 @@ const SIMILAR = "The packet lists contracts other governments hold for the same 
 const BASIS: Record<RuleSet["basis"], string> = {
   agency: "Set by the agency in Agency setup.",
   demo: "Demo rules for a fictional agency.",
+  read: "Read by Agora from the agency's published documents on December 25, 2026. Not legal advice.",
   typical: "Typical figures, used until an agency sets its own.",
 };
 
 export function decide(f: VerdictFacts): Verdict {
-  const { rules, total } = f;
+  const { total } = f;
+  const rules = rulesAt(f.rules, total);
   const who = f.buyer?.name ?? "the agency";
   const onContract = f.cover === "open";
   const band = bandFor(total, rules, onContract);
@@ -146,7 +148,7 @@ export function decide(f: VerdictFacts): Verdict {
   if (kind !== "purchasing" && f.cover === "open" && f.coop && rules.coop_signoff) {
     kind = "act_first";
     reason = `${cap(f.contract ?? "The contract")} belongs to ${f.coop}, a co-op.`;
-    rule = `${rulesOwner(rules)} requires purchasing's sign-off before a co-op purchase.`;
+    rule = rules.policy?.rules.find((r) => r.kind === "coop")?.text ?? `${rulesOwner(rules)} requires purchasing's sign-off before a co-op purchase.`;
     approver = "Purchasing";
     next.splice(0, next.length, "Purchasing signs off on using the co-op's contract. The packet has what it needs.", total == null ? "Then the supplier's quote sets the price." : `Then the order goes ahead at ${cost}.`);
   }

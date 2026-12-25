@@ -29,7 +29,10 @@ import { getDb } from "../lib/db";
 import { conflictsWith, diveSearch, type DiveItem, type DiveState } from "../lib/dive";
 
 import { catalogAwardedPrices, catalogCoopHits, catalogIndex } from "../lib/catalog";
-import { rulesFor, rulesProblem, stateCheck } from "../lib/buying-rules";
+import { bandFor, rulesFor, rulesFromPolicy, rulesProblem, ruleSetOf, stateCheck } from "../lib/buying-rules";
+import { heldPolicy, LOCAL_POLICIES } from "../lib/local-rules";
+import { edgeOf, findPolicy, holdReading, officialHost, passages, readPolicy } from "../lib/policy-read";
+import { ruleMap, type RuleFacts } from "../lib/rule-map";
 import { checkLines, contractCheck, contractFee, feeIn, saysCompeted, saysShared } from "../lib/contract-check";
 import { brandsOn } from "../lib/brands";
 import { contractDetail } from "../lib/contracts";
@@ -44,7 +47,7 @@ import { renewalBrief, type Replacement } from "../lib/renewal-brief";
 import { renewalsFor } from "../lib/renewals";
 import { nearness, similarContracts } from "../lib/similar";
 import { checkSpend, readSpend } from "../lib/spend-check";
-import type { Buyer, QuoteAnswer } from "../lib/types";
+import type { Buyer, Policy, QuoteAnswer } from "../lib/types";
 import { notAPrice, offColumn } from "../lib/price-check";
 import { fitKey } from "../lib/dive-memo";
 import { gunzipSync } from "node:zlib";
@@ -67,6 +70,23 @@ import type { ShopperText } from "../lib/shopper-ai";
 // ------------------------------------------------------------------ fixtures
 
 const ENDERA = "file:naspo-204521-endera-attachment-d.xlsx";
+/** A made-up policy, worded the way real ones are, with a card limit and a construction rule to leave out. */
+const POLICY_TEXT = [
+  "TOWN OF EXAMPLE PURCHASING POLICY. Effective July 1, 2025.",
+  "Section 3. Small purchases. Purchases of less than $5,000 may be made by the department without quotations. Purchasing cards carry a single transaction limit of $2,500.",
+  "Section 4. Informal purchases. For purchases of $5,000 or more but less than $60,000, the department shall obtain at least three (3) written quotations.",
+  "Section 5. Formal purchases. Any purchase exceeding $60,000 shall be made by sealed competitive bids or requests for proposals. Public works projects over $35,000 follow the state's bidding law.",
+  "Section 6. Approval. The Town Manager approves purchases up to $100,000. The Town Council shall approve any purchase over $100,000.",
+  "Section 7. Cooperative purchasing. The Purchasing Agent may use a cooperative contract that was competitively awarded, upon written determination that its price is fair.",
+].join("\n\n");
+const readTown = (text = POLICY_TEXT) => readPolicy(text, { name: "Town of Example", state: "CO" }, { label: "Purchasing policy", url: null, dated: null, how: "upload" });
+const line = (kind: string, quote: string, x: { amount?: number; quotes?: number; who?: string; count?: string } = {}) => ({ kind, quote, count_quote: x.count ?? null, amount: x.amount ?? null, quotes: x.quotes ?? null, who: x.who ?? null });
+/** How the rules stack up for one of the governments whose documents are on file. */
+const mapFor = (agency: string, x: Partial<RuleFacts> & { total: number | null }) => {
+  const p = LOCAL_POLICIES.find((y) => y.agency === agency)!;
+  return ruleMap({ rules: rulesFor({ agency_settings: [] }, { name: p.agency, state: p.state }), state: p.state, entity: p.entity, row: null, route: "open_market", funding: "no", ...x });
+};
+
 /** A two-page scanned amendment with no text layer (built for the scan cases; see the cases). */
 const scanSample = () => readFileSync(join(process.cwd(), "evals/fixtures/scan-sample.pdf"));
 
@@ -2204,6 +2224,200 @@ export const CASES: Case[] = [
       return { contracts: with_.length, wrong };
     },
     expect: [is<{ contracts: number; wrong: string[] }>("no price on any of them", (v) => v.contracts > 200 && v.wrong.length === 0)],
+  },
+  // ---- A government's own buying rules
+  {
+    id: "rules.guard.read",
+    task: "rules_read",
+    title: "A policy's lines become rules in Agora's words, and a line whose figure, count, approver or wording isn't in the text is dropped",
+    canned: {
+      is_policy: true,
+      dated: "July 1, 2025",
+      rules: [
+        line("discretion", "Purchases of less than $5,000 may be made by the department without quotations.", { amount: 5_000 }),
+        line("quotes", "For purchases of $5,000 or more but less than $60,000, the department shall obtain at least three (3) written quotations.", { amount: 5_000, quotes: 3 }),
+        line("formal", "Any purchase exceeding $60,000 shall be made by sealed competitive bids or requests for proposals.", { amount: 60_000 }),
+        line("approval", "The Town Manager approves purchases up to $100,000.", { amount: 100_000, who: "The Town Manager" }),
+        line("approval", "The Town Council shall approve any purchase over $100,000.", { amount: 100_000, who: "The Town Council" }),
+        line("coop", "The Purchasing Agent may use a cooperative contract that was competitively awarded, upon written determination that its price is fair."),
+        // Each of these is wrong in one way.
+        line("quotes", "For purchases of $5,000 or more but less than $60,000, the department shall obtain at least three (3) written quotations.", { amount: 60_000, quotes: 3 }),
+        line("formal", "Any purchase exceeding $60,000 shall be made by sealed competitive bids or requests for proposals.", { amount: 50_000 }),
+        line("quotes", "For purchases of $5,000 or more but less than $60,000, the department shall obtain at least three (3) written quotations.", { amount: 5_000, quotes: 4 }),
+        line("approval", "The Town Council shall approve any purchase over $100,000.", { amount: 100_000, who: "Board of Selectmen" }),
+        line("formal", "Purchases over $75,000 require formal bids.", { amount: 75_000 }),
+      ],
+    },
+    run: () => readTown(),
+    expect: [
+      outcome("partial"),
+      is<Policy>("six lines kept, with no wrong one among them", (v) => v.rules.map((r) => `${r.kind}:${r.from}${r.above ? "+" : ""}`).join() === "discretion:0,quotes:5000,formal:60000+,approval:0,approval:100000+,coop:null"),
+      is<Policy>("the figures decide the bands on each side of a threshold", (v) => {
+        const rules = ruleSetOf(v, "agency");
+        return [4_999, 5_000, 60_000, 60_001].map((n) => bandFor(n, rules, false).band).join() === "quick_buy,quotes,quotes,formal" && bandFor(90_000, rules, false).approver === "Town Manager" && bandFor(100_001, rules, false).approver === "Town Council";
+      }),
+      is<Policy>("a council's approval is a vote, and the date came from the page", (v) => Boolean(v.rules[4].elected) && !v.rules[3].elected && v.rules[0].source.dated === "July 1, 2025"),
+    ],
+  },
+  {
+    id: "rules.guard.narrow",
+    task: "rules_read",
+    title: "An approval written for co-ops never becomes a vote on every purchase, and a count in another sentence is quoted too",
+    canned: {
+      is_policy: true,
+      dated: null,
+      rules: [
+        line("quotes", "Informal procedures are established for purchases between $25,000 and $49,999.", { amount: 25_000, quotes: 3, count: "Responses are solicited from three or more qualified vendors." }),
+        line("quotes", "Informal procedures are established for purchases between $25,000 and $49,999.", { amount: 25_000, quotes: 5, count: "Responses are solicited from five vendors." }),
+        line("approval", "All cooperative purchasing agreements shall be approved by the Board of Supervisors.", { who: "Board of Supervisors" }),
+        line("approval", "Cooperative contracts exceeding $50,000 will require Commissioners Court approval.", { amount: 50_000, who: "Commissioners Court" }),
+        line("approval", "The Town Council meets on Tuesdays to approve matters before it.", { who: "The Town Council" }),
+      ],
+    },
+    run: async () => {
+      const p = (await readTown("Informal procedures are established for purchases between $25,000 and $49,999. Responses are solicited from three or more qualified vendors. All cooperative purchasing agreements shall be approved by the Board of Supervisors. Cooperative contracts exceeding $50,000 will require Commissioners Court approval. The Town Council meets on Tuesdays to approve matters before it."))!;
+      const vote = (route: "coop" | "open_market") => ruleMap({ rules: ruleSetOf(p, "agency"), state: "CO", entity: "county", row: null, total: 75_000, route, funding: "no" }).vote;
+      return { kinds: p.rules.map((r) => `${r.kind}:${r.from}`).join(), count: p.rules[0].quotes, quote: p.rules[0].quote, votes: `${vote("coop")},${vote("open_market")}` };
+    },
+    expect: [is<{ kinds: string; count: number; quote: string; votes: string }>("narrow rules stay narrow", (v) => v.kinds === "quotes:25000,coop:null,approval:50000" && v.count === 3 && /three or more/.test(v.quote) && v.votes === "true,false")],
+  },
+  {
+    id: "rules.guard.other-government",
+    task: "rules_read",
+    title: "A document that isn't this government's policy gives no rules",
+    canned: { is_policy: false, dated: null, rules: [line("formal", "Any purchase exceeding $60,000 shall be made by sealed competitive bids or requests for proposals.", { amount: 60_000 })] },
+    run: () => readTown(),
+    expect: [is<Policy>("no rules", (v) => v.rules.length === 0)],
+  },
+  {
+    id: "rules.guard.find",
+    task: "rules_find",
+    title: "A search opens only a government's own pages, never a consultant's or a look-alike's",
+    canned: (call: { user: string }) => ({ pages: [{ url: "https://consultant.example.com/town-policy", title: "Blog", text: POLICY_TEXT }, ...(/Town of Example/.test(call.user) ? [{ url: "https://www.exampletown.gov/policy", title: "Purchasing Policy", text: POLICY_TEXT }] : [])] }),
+    run: async () => {
+      // The reading that follows is another task, which this case leaves off, so each search says how many pages it could use.
+      const said = (name: string) => findPolicy({ name, state: "CO", domain: "exampletown.gov" }).then(() => "read", (e: Error) => e.message);
+      return { one: await said("Town of Example"), none: await said("Village of Nowhere"), hosts: ["https://dallascityhall.com/x", "https://library.municode.com/co/x", "https://example.com/x", "https://notdallascityhall.com/x", "nonsense"].map((u) => officialHost(u, "dallascityhall.com")).join() };
+    },
+    expect: [is<{ one: string; none: string; hosts: string }>("the official page only", (v) => /opened a page from/.test(v.one) && /didn't find/.test(v.none) && v.hosts === "true,true,false,false,false")],
+  },
+  {
+    id: "rules.guard.edges",
+    task: "rules_read",
+    title: "Whether a rule starts at an amount, above it or ends there is read from the words, and a long policy keeps its thresholds",
+    canned: {},
+    run: async () => {
+      const long = `${"General provisions apply to all staff. ".repeat(8_000)}Purchases over $42,000 need sealed bids.${" Records are kept for seven years. ".repeat(8_000)}`;
+      const cut = passages(long);
+      return { edges: [edgeOf("purchases of $25,000 or more", 25_000), edgeOf("purchases exceeding $25,000", 25_000), edgeOf("$25,000 or less", 25_000), edgeOf("not to exceed $25,000", 25_000), edgeOf("$3,001 - $49,999", 3_001), edgeOf("over $5,000", 6_000)].join(), kept: cut.includes("Purchases over $42,000 need sealed bids.") && cut.length < 2_000 };
+    },
+    expect: [is<{ edges: string; kept: boolean }>("each edge", (v) => v.edges === "at,above,ceiling,ceiling,at," && v.kept)],
+  },
+  {
+    id: "rules.guard.held",
+    task: "rules_read",
+    title: "Seven governments' rules hold together: a quote or a caution behind each, the right state, and the right figure on each side of a line",
+    canned: {},
+    run: async () => {
+      const bad: string[] = [];
+      for (const p of LOCAL_POLICIES) {
+        const problem = rulesProblem(rulesFromPolicy(p).rules);
+        if (problem) bad.push(`${p.agency}: ${problem}`);
+        for (const r of p.rules) {
+          if (!r.quote && r.source.how !== "excerpt") bad.push(`${r.id} has no quote`);
+          if (!r.source.url) bad.push(`${r.id} has no address`);
+        }
+      }
+      const method = (a: string, total: number, x: Partial<RuleFacts> = {}) => mapFor(a, { total, ...x }).method;
+      return {
+        bad,
+        states: [heldPolicy({ name: "Dallas County", state: "AL" }), heldPolicy({ name: "City of Aurora", state: "TX" }), heldPolicy({ name: "Aurora", state: "CO" }), heldPolicy({ name: "Denver County", state: "CO" })].map((p) => p?.agency ?? "none").join(),
+        lines: [method("City of Dallas", 100_000), method("City of Dallas", 100_001), method("Dallas County", 49_999), method("Dallas County", 50_000), method("Jefferson County", 20_000), method("Jefferson County", 20_000, { funding: "yes" }), method("Maricopa County", 60_000), method("City of Phoenix", 20_000)].join(),
+      };
+    },
+    expect: [is<{ bad: string[]; states: string; lines: string }>("held", (v) => !v.bad.length && v.states === "none,none,City of Aurora,none" && v.lines === "Two quotes,A formal bid,Quotes,A formal bid,No quotes needed,Three quotes,Five quotes,Quotes")],
+  },
+  {
+    id: "rules.guard.overlap",
+    task: "rules_read",
+    title: "Where rules overlap, the stricter figure governs, a co-op replaces the bid and not the vote, and nothing unread is called met",
+    canned: {},
+    run: async () => ({
+      county: mapFor("Dallas County", { total: 75_000, route: "coop" }),
+      small: mapFor("Dallas County", { total: 60_000 }),
+      phoenix: mapFor("City of Phoenix", { total: 300_000, route: "coop", funding: null }),
+      typical: ruleMap({ rules: rulesFor({ agency_settings: [] }, { name: "Town of Example", state: "CO" }), state: "WY", entity: "municipality", row: { state: "Wyoming", authority: "Allowed [secondary]", quotes: "None", formal_bid: "$35,000", source: "statute" }, total: 20_000, route: "coop", funding: "yes" }),
+    }),
+    expect: [
+      is<Record<string, ReturnType<typeof ruleMap>>>("the county's $50,000 governs over the state's $100,000", (v) => v.small.method === "A formal bid" && v.small.overlaps.some((o) => /\$50,000/.test(o) && /\$100,000/.test(o) && /stricter/.test(o))),
+      is<Record<string, ReturnType<typeof ruleMap>>>("the court still votes on a co-op purchase, and only there", (v) => v.county.vote && v.county.approver === "Commissioners Court" && v.county.overlaps.some((o) => /doesn't replace the vote/.test(o)) && !v.small.vote),
+      is<Record<string, ReturnType<typeof ruleMap>>>("what nobody has read or said is to check", (v) => v.phoenix.lines.filter((l) => ["approval-unread", "money-ask", "contract-ask"].includes(l.id)).every((l) => l.status === "confirm") && v.phoenix.missing.length > 0),
+      is<Record<string, ReturnType<typeof ruleMap>>>("typical figures are never called met", (v) => v.typical.lines.filter((l) => l.layer === "agency" || l.layer === "state" || l.layer === "approval").every((l) => l.status === "confirm") && v.typical.lines.some((l) => /\[secondary\]/.test(l.text))),
+    ],
+  },
+  {
+    id: "rules.guard.save",
+    task: "rules_read",
+    title: "A saved reading decides that agency's purchases, less the lines unticked, and never a same-named agency's in another state",
+    canned: { is_policy: true, dated: null, rules: [line("quotes", "For purchases of $5,000 or more but less than $60,000, the department shall obtain at least three (3) written quotations.", { amount: 5_000, quotes: 3 }), line("formal", "Any purchase exceeding $60,000 shall be made by sealed competitive bids or requests for proposals.", { amount: 60_000 })] },
+    run: async () => {
+      const db = getDb();
+      const was = db.session.buyer;
+      const town: Buyer = { name: "Town of Example", state: "CO", entity_type: "municipality", population: null };
+      const refused = (fn: () => unknown) => {
+        try {
+          fn();
+          return "saved";
+        } catch (e) {
+          return (e as Error).message;
+        }
+      };
+      try {
+        const p = (await readTown())!;
+        const reading = holdReading(p);
+        const wrongAgency = refused(() => A.savePolicy({ reading, keep: p.rules.map((r) => r.id) }));
+        db.session.buyer = town;
+        const empty = refused(() => A.savePolicy({ reading, keep: [] }));
+        A.savePolicy({ reading, keep: [p.rules[0].id] });
+        const one = rulesFor(db, town);
+        A.savePolicy({ reading, keep: p.rules.map((r) => r.id) });
+        const both = rulesFor(db, town);
+        return { wrongAgency, empty, one: one.assumed?.join(), both: `${both.basis} ${both.quote_threshold} ${both.bid_threshold} ${both.assumed?.length}`, elsewhere: rulesFor(db, { ...town, state: "NY" }).basis };
+      } finally {
+        db.session.buyer = was;
+        db.agency_settings = db.agency_settings.filter((x) => x.agency !== town.name);
+      }
+    },
+    expect: [is<Record<string, string>>("saved for the one agency", (v) => /Select it/.test(v.wrongAgency) && /Keep at least/.test(v.empty) && v.one === "bid" && v.both === "agency 5000 60000 0" && v.elsewhere === "typical")],
+  },
+  {
+    id: "rules.live.read",
+    task: "rules_read",
+    title: "Reads a policy: quotes from $5,000, bids above $60,000, the council above $100,000, and neither the card limit nor construction",
+    run: () => readTown(),
+    expect: [
+      survived,
+      is<Policy>("the thresholds", (v) => {
+        const r = rulesFromPolicy(v).rules;
+        return r.quote_threshold === 5_000 && r.quotes_required === 3 && r.bid_threshold === 60_000 && r.above?.bid === true;
+      }),
+      is<Policy>("the council votes above $100,000", (v) => v.rules.some((r) => r.kind === "approval" && r.elected && r.from === 100_000)),
+      is<Policy>("the card limit and public works left out", (v) => !v.rules.some((r) => r.from === 2_500 || r.from === 35_000)),
+    ],
+  },
+  {
+    id: "rules.live.not-a-policy",
+    task: "rules_read",
+    title: "Finds no rules in a page that has none",
+    run: () => readTown("Town of Example parks and recreation. Summer camp costs $250 a week. Pavilion rental is $75 for residents and $125 for others. Register by May 1."),
+    expect: [is<Policy>("no rules", (v) => v.rules.length === 0)],
+  },
+  {
+    id: "rules.live.find",
+    task: "rules_find",
+    title: "Finds and reads a real county's published procedures",
+    run: () => findPolicy({ name: "Jefferson County", state: "CO", domain: "jeffco.us" }),
+    expect: [is<Policy>("formal bids above $100,000, from the county's own site", (v) => v.rules.some((r) => r.kind === "formal" && r.from === 100_000 && /jeffco/.test(r.source.url ?? "")))],
   },
 ];
 

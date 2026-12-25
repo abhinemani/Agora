@@ -3,12 +3,13 @@
 
 import { NextResponse } from "next/server";
 import { govSlug, waysFor } from "@/lib/buy-routes";
+import { peopleIn } from "@/lib/directory";
 import { heldPolicy } from "@/lib/local-rules";
 import { stateRule } from "@/lib/state-rules";
 import type { EntityType } from "@/lib/types";
 
 export const dynamic = "force-dynamic";
-const ENTITIES: EntityType[] = ["municipality", "county", "school_district"];
+const ENTITIES: EntityType[] = ["municipality", "county", "school_district", "special_district", "state_agency", "higher_education", "tribal"];
 
 export function GET(req: Request) {
   const q = new URL(req.url).searchParams;
@@ -19,6 +20,6 @@ export function GET(req: Request) {
   const entity = ENTITIES.find((e) => e === q.get("entity")) ?? "municipality";
   const total = Number(q.get("total") || NaN);
   const held = heldPolicy(name ? { name, state } : null);
-  const { fits, read } = waysFor({ state, name, entity }, (q.get("item") ?? "").slice(0, 200), Number.isFinite(total) && total >= 0 ? total : null);
+  const { fits, read } = waysFor({ state, name, entity, population: name ? peopleIn({ name, state }) : null }, (q.get("item") ?? "").slice(0, 200), Number.isFinite(total) && total >= 0 ? total : null);
   return NextResponse.json({ fits, read, state: rule.state, page: `/rules/${state.toLowerCase()}${held && read ? `/${govSlug(held.agency)}` : ""}` });
 }

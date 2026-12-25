@@ -71,6 +71,7 @@ import { orientation, readScan, type ScanReading } from "../lib/doc-ocr";
 import { readPriceSheet } from "../lib/price-sheets";
 import { stubModel } from "../lib/llm";
 import type { ShopperText } from "../lib/shopper-ai";
+import { RULE_LIMIT_CASES } from "./rule-limits";
 
 // ------------------------------------------------------------------ fixtures
 
@@ -460,6 +461,7 @@ const draftParts = (user: string) => ({
 // ------------------------------------------------------------------ the cases
 
 export const CASES: Case[] = [
+  ...RULE_LIMIT_CASES,
   // ---- Reading a request
   {
     id: "request.guard.logged",
@@ -1826,7 +1828,7 @@ export const CASES: Case[] = [
       is<Routes>("Dallas's own code asks for three quotes at $40,000", (v) => Boolean(v.dallasChair["da-quotes"]) && v.dallasChair["da-quotes"] !== "closed" && v.dallasChair["da-minor"] !== "open"),
       is<Routes>("an Indiana county's roof goes by quotes up to $300,000", (v) => v.indianaRoof["in-works-300"] === "open" && v.indianaRoof["in-small-quotes"] === "closed"),
       is<Routes>("a Wisconsin city bids a $30,000 paving job and only gives notice of a $40,000 roof", (v) => v.wisPaving["wic-works-2"] === "closed" && v.wisPaving["wic-road-2"] === "closed" && v.wisRoof["wic-works-2"] === "open"),
-      is<Routes>("Wisconsin's limit for goods opens a chair to counties, and to a town but never simply to a city", (v) => v.wisCounty["wik-small-2"] === "open" && v.wisChair["wi-t-small-1"] === "if"),
+      is<Routes>("Wisconsin's limit for goods opens a chair to counties, and to a town but never simply to a city", (v) => v.wisCounty["wik-small-2"] === "open" && v.wisChair["wi-t-small-1"] === "closed"),
       is<Routes>("an Illinois county's $35,000 limit for software beats its $30,000 one", (v) => v.illinoisSoftware["ilk-software"] === "open" && v.illinoisSoftware["ilk-small"] === "closed"),
       is<Routes>("New Mexico buys a $15,000 chair order directly, and bids a used truck at that price", (v) => v.newMexico["nm-small-direct"] === "open" && v.nmTruck["nm-small-used"] === "closed" && v.nmTruck["nm-small-direct"] === "closed"),
       is<Routes>("a New Hampshire county past $10,000 needs a bid or its commissioners' vote", (v) => v.granite["nhk-small"] === "closed" && v.granite["nhk-waiver"] === "if"),
@@ -1861,12 +1863,12 @@ export const CASES: Case[] = [
     },
     expect: [
       is<States>("all six are read", (v) => v.read.length === 0),
-      is<States>("an Alaska city can use a co-op contract", (v) => v.alaska["ak-coop"] === "open"),
+      is<States>("an Alaska city can use a co-op contract, once there is an agreement", (v) => v.alaska["ak-coop"] === "if"),
       is<States>("Georgia's $250,000 limit is for building work and never opens a chair", (v) => v.georgia === "open,closed" && !("ga-works" in v.georgiaChair)),
       is<States>("a Kansas county's limit closes a $50,000 chair order, and the county law isn't applied to a city", (v) => v.kansas["ks-county-small"] === "closed" && !("ks-county-small" in v.kansasCity)),
-      is<States>("an Ohio county buys without a bid below its limit, and a city's own limit depends on its form of government", (v) => v.ohio === "open,closed" && v.ohioCity["oh-city-small"] === "if" && v.ohioCity["oh-coop"] === "open"),
+      is<States>("an Ohio county buys without a bid below its limit, one past a figure that rises each year is to check, and a city's own limit depends on its form of government", (v) => v.ohio === "open,if" && v.ohioCity["oh-city-small"] === "if" && v.ohioCity["oh-coop"] === "if"),
       is<States>("Pennsylvania's county code exempts software by name, and not chairs", (v) => v.pennsylvania["pa-county-software"] === "open" && !("pa-county-software" in v.pennsylvaniaChair) && v.pennsylvaniaChair["pa-county-small"] === "closed"),
-      is<States>("Tennessee's master agreements cover goods and not a roof", (v) => v.tennessee["tn-master"] === "open" && v.tennessee["tn-small"] === "closed" && v.tennesseeRoof["tn-master"] === "closed"),
+      is<States>("Tennessee's master agreements cover goods and not a roof", (v) => v.tennessee["tn-master"] === "if" && v.tennessee["tn-small"] === "closed" && v.tennesseeRoof["tn-master"] === "closed"),
     ],
   },
   {

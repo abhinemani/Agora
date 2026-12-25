@@ -6,6 +6,7 @@ import { offContractLimit, rulesFor, rulesProblem, rulesFromPolicy } from "./buy
 import { readingById } from "./policy-read";
 import { buildResults, estimateTotal, finishCoopSection, kindMatch, namePhrase, requestTokens, tokens, findSimilarSolicitation, mentionsPreference, offlineParse, parseRequest, ruleFor, type Results } from "./assistant";
 import { catalogAccess, catalogContract, catalogCoopHits, catalogIndex, catalogKindCandidates, catalogOffering, catalogProducts, catalogRetrieved, catalogStateRetrieved, catalogSupplierById, materializeSupplier, type CatalogProductHit } from "./catalog";
+import { limitsFor } from "./buy-routes";
 import { stateRuleFor } from "./state-rules";
 import { currentScope, getDb, nextId, resetDb } from "./db";
 import { isAdmin } from "./admin";
@@ -32,7 +33,7 @@ import { parseRegister } from "./register";
 import { cartAgency, cartGroups, cartTotal, cartOwner, catalogLineId, draftCart, glCode, lineListing, needsApproval, nextStep, PURCHASER, REQUESTER } from "./orders";
 import { coopOf, detectCoops, isContractLevelUrl, isMember, linksOut, memberMatches, normalizeDomain } from "./coops";
 import { parseMemberList } from "./members";
-import { findGovernment, getGovernment, matchGovernment, stateCounties } from "./directory";
+import { findGovernment, getGovernment, matchGovernment, peopleIn, stateCounties } from "./directory";
 import { CERTIFICATION_KINDS, countyKey, regionIn, serviceFit, servesCounties, splitCounties, type LocalSupplierHit } from "./service-listing";
 import { checkTexasCertification } from "./tx-cmbl";
 import { buildPlan, CLEAR_MATCH_FIT, defaultSelection, shopperAddOns, shopperCandidates, type ShopperSelection } from "./shopper";
@@ -266,6 +267,12 @@ function localSuppliers(db: Db, request: Request): { hits: LocalSupplierHit[]; p
   return { hits: hits.slice(0, 8).map(({ fit: _f, ...h }) => h), place: where?.place ?? null, source: where?.source ?? null };
 }
 
+/** The limits on file for one buyer and one thing. The population comes from the directory when the buyer didn't give one,
+ * since some laws turn on it. */
+export function buyerLimits(buyer: Buyer | null, item: string) {
+  return buyer ? limitsFor({ state: buyer.state, name: buyer.name, entity: buyer.entity_type, population: peopleIn(buyer) }, item) : null;
+}
+
 export function getResults(requestId: string) {
   const db = getDb();
   const request = db.requests.find((r) => r.id === requestId) ?? fail("Request not found");
@@ -279,6 +286,7 @@ export function getResults(requestId: string) {
     results.coops = { ...section, catalog: { retrieved: catalogRetrieved(), more_member: cat.more_member, more_other: cat.more_other, gsa: cat.gsa, gsa_total: cat.gsa_total, state: cat.state, state_total: cat.state_total, state_retrieved: catalogStateRetrieved() } };
   }
   results.coops = { ...results.coops, state_rule: stateRuleFor(db.session.buyer, `${request.raw_text} ${request.parsed.item}`) };
+  results.limits = buyerLimits(db.session.buyer, request.parsed.item);
   // Products on co-op and state contracts, with the model's reading of the request and its fit verdicts where it has
   // made them (from the dive, or from this page's second call, judgeResultProducts).
   const { products, pending } = resultProducts(db, request);
@@ -423,7 +431,7 @@ function shopperContext(requestId: string) {
   const request = db.requests.find((r) => r.id === requestId) ?? fail("Request not found");
   const results = getResults(request.id);
   const selection: ShopperSelection = defaultSelection(results, request);
-  const plan = buildPlan({ results, listings: db.listings, rules: rulesFor(db, results.buyer), selection });
+  const plan = buildPlan({ results, listings: db.listings, rules: rulesFor(db, results.buyer, results.limits), selection });
   return { db, results, plan };
 }
 
@@ -445,7 +453,7 @@ export async function askShopper(args: { requestId: string; question: string; hi
 /** A document drafted from the purchase file. The template is complete on its own; the model only tidies its wording. */
 export async function draftPaperwork(args: { requestId: string; kind: PaperworkKind }) {
   const { db, results, plan: found } = shopperContext(args.requestId);
-  const facts = resultsFacts(results, found, rulesFor(db, results.buyer), results.request.funding);
+  const facts = resultsFacts(results, found, rulesFor(db, results.buyer, results.limits), results.request.funding);
   const verdict = decide(facts);
   const plan = withQuote(found, results.request, facts.contract);
   if (!paperworkKinds(plan, verdict).includes(args.kind)) fail("That document doesn't apply to this purchase.");
@@ -562,7 +570,7 @@ export async function startBrief(args: { material: string; notes?: string[] }): 
   await prepareResults(request.id);
   const { results, plan } = shopperContext(request.id);
   if (!quantityStated) notes.push(plan.total !== null ? ASSUMED_ONE : "The notes don't say how many are needed.");
-  const given = (funding: FundingAnswer | null) => decide(resultsFacts(results, plan, rulesFor(db, results.buyer), funding));
+  const given = (funding: FundingAnswer | null) => decide(resultsFacts(results, plan, rulesFor(db, results.buyer, results.limits), funding));
   const [granted, own] = [given("yes"), given("no")];
   const verdict = given(request.funding ?? null);
   return {
@@ -635,7 +643,7 @@ export async function quoteRound(args: { requestId: string }) {
   const request = myRequest(args.requestId);
   await prepareResults(request.id);
   const { db, results, plan } = shopperContext(request.id);
-  const rules = rulesFor(db, results.buyer);
+  const rules = rulesFor(db, results.buyer, results.limits);
   const facts = resultsFacts(results, plan, rules, request.funding);
   const verdict = decide(facts);
   const round = roundFor(request.id) ?? null;
@@ -792,7 +800,7 @@ export function answerQuote(args: { token: string; name: string } & AnswerInput)
 async function routeNow(request: Request): Promise<RouteSnapshot> {
   await prepareResults(request.id);
   const { results, plan } = shopperContext(request.id);
-  const facts = resultsFacts(results, plan, rulesFor(getDb(), results.buyer), request.funding);
+  const facts = resultsFacts(results, plan, rulesFor(getDb(), results.buyer, results.limits), request.funding);
   return routeOf(facts, decide(facts));
 }
 
@@ -912,12 +920,12 @@ function cleanFilters(input: unknown): DiveFilter[] {
 
 /** What the front door needs beside the shortlist to show how a purchase would be bought: the agency's buying
  * rules and, for the buyer's state, the research finding on quotes and formal bids with its source. */
-function buyingContext(db: ReturnType<typeof getDb>, need: string) {
+function buyingContext(db: ReturnType<typeof getDb>, need: string, item: string) {
   const buyer = db.session.buyer;
   const rule = stateRuleFor(buyer, need);
   return {
     // The agency's own rules, a demo set for a fictional agency, or a typical set, labelled as one.
-    rules: rulesFor(db, buyer),
+    rules: rulesFor(db, buyer, buyerLimits(buyer, item)),
     rule: rule ? { state: rule.code, quotes: rule.quotes, formal_bid: rule.formal_bid, source: rule.threshold_source, researched: rule.researched } : null,
   };
 }
@@ -985,7 +993,7 @@ export async function dive(args: { need?: string; query?: string; filters?: unkn
   state = fits.size ? applyFit(state, fits, !db.session.buyer) : { ...state, items: state.items.slice(0, 12) };
   state.reading = reading ? { read_as: reading.read_as, kinds: reading.kinds, terms: reading.terms, log_id: reading.log_id } : null;
   state.fit_log = fits.size ? fitLog : null;
-  return { state, said, quantity, context: { ...buyingContext(db, String(args.need ?? query)), open: openContract(db, query, state.items) }, fit_pending: !judging && unjudged.length > 0 && modelOn() };
+  return { state, said, quantity, context: { ...buyingContext(db, String(args.need ?? query), query), open: openContract(db, query, state.items) }, fit_pending: !judging && unjudged.length > 0 && modelOn() };
 }
 
 /** When nothing on a shortlist can be bought by this agency today, the contract it is already on that covers the item by

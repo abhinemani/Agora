@@ -455,6 +455,8 @@ export interface Results {
   /** Suppliers whose service listings cover a service request, where the request or the buyer is (lib/service-listing.ts). */
   local_suppliers?: { hits: LocalSupplierHit[]; place: string | null; source: string | null };
   groups: ResultGroup[];
+  /** What the rules on file say about the size of a purchase of this thing, for this buyer (limitsFor in lib/buy-routes.ts). */
+  limits?: import("./buying-rules").ItemLimits | null;
   peer: (PeerPurchase & { supplier_name: string }) | null;
   no_match: boolean;
   similar_solicitation: Solicitation | null;

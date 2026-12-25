@@ -3,7 +3,7 @@
 // nobody has read yet. By rules only; the memo to purchasing (lib/packet.ts) and the rules page (/rules) both use it.
 // Research, not legal advice. Client-safe: the state research arrives as `state`, never imported here.
 
-import { FEDERAL_NOTE, bandFor, countWord, fromPhrase, reaches, ruleAt, rulesAt, rulesOwner, type RuleSet } from "./buying-rules";
+import { FEDERAL_NOTE, bandFor, countUnread, countWord, federalMicro, fromPhrase, reaches, ruleAt, rulesAt, rulesOwner, stepAt, type RuleSet } from "./buying-rules";
 import { stateLaw } from "./local-rules";
 import type { CheckSource, ContractCheck, EntityType, FundingAnswer, PolicyRule, RuleSource } from "./types";
 
@@ -37,6 +37,8 @@ export interface RuleFacts {
   entity: EntityType;
   row: StateRow | null;
   total: number | null;
+  /** What is being bought. Building work and services have lower federal thresholds. */
+  item?: string;
   route: RuleRoute;
   /** The co-op or state program, by name. */
   program?: string | null;
@@ -87,17 +89,25 @@ export function ruleMap(f: RuleFacts): RuleMap {
   const fed = federal ? policy?.rules.find((r) => r.kind === "federal" && r.from !== null) : undefined;
   const sooner = Boolean(fed && total !== null && band.band === "quick_buy" && reaches(total, fed.from!, fed.above));
   const need = sooner ? "quotes" : band.band;
-  const own = total === null ? null : ruleAt(policy, need === "formal" ? "formal" : need === "quotes" || need === "contract_po" ? "quotes" : "discretion", total);
+  // A thing the government's own rules treat apart follows those lines, not the general ones.
+  const limits = rules.limits ?? null;
+  const steps = limits?.steps.length && !onContract ? limits : null;
+  const closed = limits?.closed ?? null;
+  const own = total === null || (steps && policy) || (closed && need !== "formal") ? null : ruleAt(policy, need === "formal" ? "formal" : need === "quotes" || need === "contract_po" ? "quotes" : "discretion", total);
   const n = rules.quotes_required;
-  const counted = !assumed.includes("count") || !policy;
+  const counted = !countUnread(rules, total);
   const quotes = counted ? `${countWord(n).replace(/^./, (c) => c.toUpperCase())} quote${n === 1 ? "" : "s"}` : "Quotes";
   const freed = onContract && (need === "formal" || need === "quotes" || need === "contract_po");
   const plainly = sooner && total !== null ? ruleAt(policy, "discretion", total) : null;
-  if (plainly) add("agency", plainly.id, "Without federal money", "info", flagged(plainly), cite(plainly.source, plainly.quote));
+  if (closed) add(limits!.whose === "own" ? "agency" : "state", "thing-closed", closed.why, "needed", closed.text, { label: closed.label, url: closed.url, quote: closed.quote });
+  if (limits?.exempt) add(limits.whose === "own" ? "agency" : "state", "thing-exempt", "Named as exempt from bids", "confirm", limits.exempt.text, { label: limits.exempt.label, url: limits.exempt.url, quote: limits.exempt.quote });
+  if (closed && !own && total !== null) {
+    // The line above is the whole answer: the general limits don't reach this thing.
+  } else if (plainly) add("agency", plainly.id, "Without federal money", "info", flagged(plainly), cite(plainly.source, plainly.quote));
   else if (own && !freed) add("agency", own.id, need === "formal" ? "Formal bid" : need === "quotes" ? "Quotes" : "No quotes", unread(own) ? "confirm" : need === "quick_buy" ? "met" : "needed", flagged(own), cite(own.source, own.quote));
   else if (own) add("agency", own.id, "What it would need off contract", "info", flagged(own), cite(own.source, own.quote));
   else if (total === null) add("agency", "agency-unpriced", "The amount decides", "confirm", band.text);
-  else add("agency", "agency-band", need === "formal" ? "Formal bid" : need === "quotes" ? "Quotes" : need === "contract_po" ? "What it would need off contract" : "No quotes needed", policy || rules.basis === "typical" ? "confirm" : freed || need === "quick_buy" || need === "po" || need === "contract_po" ? "met" : "needed", rules.basis === "typical" ? `${band.text} This is a typical figure, not the agency's.` : band.text);
+  else add("agency", "agency-band", need === "formal" ? "Formal bid" : need === "quotes" ? "Quotes" : need === "contract_po" ? "What it would need off contract" : "No quotes needed", policy || rules.basis === "typical" ? "confirm" : freed || need === "quick_buy" || need === "po" || need === "contract_po" ? "met" : "needed", rules.basis === "typical" && !steps ? `${band.text} This is a typical figure, not the agency's.` : band.text);
   const coop = policy?.rules.find((r) => r.kind === "coop");
   if (coop && f.route === "coop") add("agency", coop.id, "Using a co-op", /approv|authoriz|determination|show/i.test(coop.text) ? "needed" : "met", flagged(coop), cite(coop.source, coop.quote));
   if (f.route === "coop" && policy && !coop) add("agency", "coop-unread", "Using a co-op", "confirm", `Agora hasn't read what ${who}'s own rules say about co-ops.`);
@@ -110,7 +120,12 @@ export function ruleMap(f: RuleFacts): RuleMap {
     add("state", stateFormal.id, "Competitive bids", !hit ? "met" : onContract ? "info" : "needed", `${stateFormal.text}${hit ? "" : " This purchase is under it."}`, cite(stateFormal.source, stateFormal.quote));
   }
   if (f.route === "coop") for (const r of laws.filter((x) => x.route === "coop")) add("state", r.id, "Buying through a co-op", "met", r.text, cite(r.source, r.quote));
-  if (!laws.length && f.row) {
+  const step = steps?.whose === "law" ? (stepAt(rules, total) ?? steps.steps.reduce((a, b) => (b.max > a.max ? b : a))) : null;
+  if (step && !stateFormal) {
+    const over = need === "formal";
+    add("state", "state-limit", over ? "Competitive bids" : step.quotes === 0 ? "No state bid at this size" : "Quotes", steps!.sure && over ? "needed" : "confirm", `${step.text}${over ? " This purchase is over that." : ""}${steps!.doubt ? ` ${steps!.doubt}` : ""}`, { label: `${step.label}, ${step.cite}`, url: step.url, quote: step.quote });
+    if (f.route === "coop" && f.row && !laws.length) add("state", "state-coop", "Buying through a co-op", "confirm", `${f.row.authority}.`, { label: `${f.row.source}, from Agora's 50-state research`, url: "/data", quote: null });
+  } else if (!laws.length && f.row) {
     const src = { label: `${f.row.source}, from Agora's 50-state research`, url: "/data", quote: null };
     add("state", "state-row", "Bids and quotes", "confirm", `${f.row.state}. Quotes: ${f.row.quotes}. Formal bids: ${f.row.formal_bid}.`, src);
     if (f.route === "coop") add("state", "state-coop", "Buying through a co-op", "confirm", `${f.row.authority}.`, src);
@@ -122,7 +137,7 @@ export function ruleMap(f: RuleFacts): RuleMap {
   else if (!onContract) add("contract", "contract-none", "No contract", "info", "Nothing already bid covers this, so the agency does its own competition.");
 
   // 4. The money's.
-  const micro = rules.federal_micro_purchase;
+  const micro = federalMicro(rules, f.item ?? "");
   if (f.funding === null || f.funding === "not_sure") add("money", "money-ask", "Grant or federal money", "confirm", "Nobody has said whether a grant or federal money pays for this. It changes the rules, so answer it first.");
   else if (f.funding === "no") add("money", "money-no", "Grant or federal money", "met", "None. The federal rules don't apply.");
   else {
@@ -150,7 +165,7 @@ export function ruleMap(f: RuleFacts): RuleMap {
 
   // Where layers disagree.
   const overlaps: string[] = [];
-  if (stateFormal && !assumed.includes("bid") && rules.bid_threshold !== stateFormal.from) {
+  if (stateFormal && rules.basis !== "typical" && !assumed.includes("bid") && rules.bid_threshold !== stateFormal.from) {
     const mine = usd(rules.bid_threshold), theirs = usd(stateFormal.from!);
     if (rules.bid_threshold < stateFormal.from!) overlaps.push(`${who} starts formal bids at ${mine}, and the state at ${theirs}. The stricter figure governs, so ${mine} applies until ${who} changes it.`);
     else if (stateFormal.id === "az-formal-county") overlaps.push(`The state's figure for a county is ${theirs} unless its board adopts ${mine}. ${who}'s code uses ${mine}, so its board should have done that.`);
@@ -160,9 +175,9 @@ export function ruleMap(f: RuleFacts): RuleMap {
   if (sooner) overlaps.push(`Without federal money this would need no quotes. The grant brings the figure down to ${usd(fed!.from!)}.`);
   overlaps.push(...(policy?.notes ?? []));
 
-  const method = total === null ? "It depends on the price" : freed && need !== "contract_po" ? "The contract covers the bidding" : freed ? "Order from the contract" : need === "formal" ? "A formal bid" : need === "quotes" ? quotes : "No quotes needed";
-  const why = total === null ? band.text : freed ? `${usd(total)} on a contract already bid, so ${who}'s own competition isn't repeated.` : sooner ? fed!.text : (own?.text ?? band.text);
-  const missing = [...(policy?.missing ?? []), ...(policy || rules.basis !== "typical" ? [] : ["The agency's own purchasing policy. The amounts here are typical ones."])];
+  const method = closed && need !== "formal" ? "Purchasing decides" : total === null ? "It depends on the price" : freed && need !== "contract_po" ? "The contract covers the bidding" : freed ? "Order from the contract" : need === "formal" ? "A formal bid" : need === "quotes" ? quotes : "No quotes needed";
+  const why = closed && need !== "formal" ? closed.text : total === null ? band.text : freed ? `${usd(total)} on a contract already bid, so ${who}'s own competition isn't repeated.` : sooner ? fed!.text : (own?.text ?? band.text);
+  const missing = [...(policy?.missing ?? []), ...(policy || rules.basis !== "typical" ? [] : [rules.limits?.steps.length ? `The agency's own purchasing policy. The amounts here are ${rules.limits.name}'s, with typical ones where it is silent.` : "The agency's own purchasing policy. The amounts here are typical ones."])];
   return { method, why, approver, approver_known: total === null ? false : policy ? Boolean(top) : rules.basis !== "typical", vote, lines, overlaps, missing };
 }
 
@@ -196,7 +211,7 @@ export function ruleSteps(rules: RuleSet): { steps: Step[]; vote: { from: number
     steps: [
       { from: 0, above: false, kind: "none", label: "No quotes", assumed: typical || assumed.includes("quotes"), check: false },
       ...quotes,
-      { from: rules.bid_threshold, above: above?.bid ?? false, kind: "formal", label: "Formal bid", assumed: typical || assumed.includes("bid"), check: Boolean(policy?.rules.some((r) => r.kind === "formal" && unread(r))) },
+      { from: rules.bid_threshold, above: above?.bid ?? false, kind: "formal", label: "Formal bid", assumed: (typical && !rules.limits?.steps.length) || assumed.includes("bid"), check: Boolean(policy?.rules.some((r) => r.kind === "formal" && unread(r))) },
     ],
     vote: vote ? { from: vote.from!, above: vote.above, who: vote.who ?? "An elected body", coop: coopOnly(vote) } : null,
   };

@@ -1,0 +1,216 @@
+// Guard cases for how the verdict follows the rules on file: a state's limits before typical ones, what is being bought,
+// figures that change on a date, which governments a rule reaches, and conditions still to be confirmed. The governments
+// are real and the purchases are made up.
+
+import { deepStates, fitRoutes, limitsFor, localGovs, routesOf, waysFor } from "../lib/buy-routes";
+import { ceilingOf, rulesFor } from "../lib/buying-rules";
+import { factIds } from "../lib/route-facts";
+import type { Who } from "../lib/route-facts";
+import { ruleMap } from "../lib/rule-map";
+import { allStateRules } from "../lib/state-rules";
+import type { Buyer, EntityType, FundingAnswer } from "../lib/types";
+import { decide, type VerdictFacts } from "../lib/verdict";
+import type { Case, Check } from "./cases";
+
+const is = <T>(what: string, test: (v: T) => boolean): Check => (r) => (test(r.result as T) ? null : `expected ${what}`);
+const DAY = "2026-12-25";
+const gov = (name: string, state: string, entity: EntityType = "municipality", population: number | null = null): Who => ({ name, state, entity, population });
+/** The verdict on an off-contract purchase, unless told otherwise. */
+const ask = (who: Who, item: string, total: number | null, x: Partial<VerdictFacts> = {}, on = DAY) => {
+  const buyer: Buyer = { name: who.name!, state: who.state, entity_type: who.entity, population: who.population ?? null };
+  return decide({ rules: rulesFor({ agency_settings: [] }, buyer, limitsFor(who, item, on)), buyer, item, total, cover: "off_contract", contract: null, supplier: "A supplier", coop: null, funding: "no" as FundingAnswer, state: null, ...x });
+};
+const fitOf = (who: Who, item: string, total: number | null, id: string, on = DAY) => waysFor(who, item, total, on).fits.find((f) => f.id === id);
+
+const MOBILE = gov("City of Mobile", "AL");
+const RALEIGH = gov("City of Raleigh", "NC");
+const AURORA = gov("City of Aurora", "CO");
+const TACOMA = gov("City of Tacoma", "WA");
+type V = Record<string, ReturnType<typeof decide>>;
+type S = Record<string, string | undefined>;
+
+export const RULE_LIMIT_CASES: Case[] = [
+  {
+    id: "limits.guard.state-first",
+    task: "rules_read",
+    title: "A government nobody has read gets its state's limits before typical ones, and is told to check when none is on file",
+    canned: {},
+    run: async () => ({
+      mobile: ask(MOBILE, "office chairs", 45_000),
+      under: ask(MOBILE, "office chairs", 20_000),
+      edge: ask(MOBILE, "office chairs", 30_000),
+      raleigh: ask(RALEIGH, "office chairs", 80_000),
+      bid: ask(RALEIGH, "office chairs", 90_000),
+      silent: ask(gov("Town of Crested Butte", "CO"), "office chairs", 5_000),
+      silentBig: ask(gov("Town of Crested Butte", "CO"), "office chairs", 80_000),
+      contract: ask(MOBILE, "office chairs", 45_000, { cover: "open", contract: "A contract" }),
+      read: ask(AURORA, "office chairs", 5_000),
+    }),
+    expect: [
+      is<V>("Mobile's $45,000 of chairs needs a bid, by the statute's own section", (v) => v.mobile.kind === "purchasing" && v.mobile.answer.startsWith("Not without a bid") && /41-16-54/.test(v.mobile.rule) && v.edge.kind === "purchasing"),
+      is<V>("under the state's line the answer is probably, with the government's own rules to check", (v) => v.under.kind === "quotes" && v.under.answer === "Probably, with three quotes" && !v.under.sure && v.under.next.some((n) => /own rules/.test(n))),
+      is<V>("Raleigh's $80,000 goes by informal bids and its $90,000 by formal ones", (v) => v.raleigh.kind === "quotes" && v.bid.kind === "purchasing" && v.bid.sure),
+      is<V>("with no limit on file nothing is a plain yes or no", (v) => v.silent.answer.startsWith("Probably") && /Check the Town of Crested Butte's own limit/.test(v.silent.next[0]) && v.silentBig.answer === "Probably not without a bid"),
+      is<V>("a state's bid limit doesn't stop an order on a contract already bid", (v) => v.contract.kind === "staff"),
+      is<V>("a government whose rules are read still gets a plain yes", (v) => v.read.answer === "Yes" && v.read.sure),
+    ],
+  },
+  {
+    id: "limits.guard.never-against-the-record",
+    task: "rules_read",
+    title: "In every state, the verdict for an unread government agrees with the state records on each side of the limit, and so does the memo's rule map",
+    canned: {},
+    run: async () => {
+      const bad: string[] = [];
+      let seen = 0;
+      for (const { code } of allStateRules())
+        for (const [entity, name, people] of [["municipality", "City of Sampleville", 60_000], ["county", "Sample County", 150_000]] as const)
+          for (const item of ["office chairs", "roof replacement", "janitorial services", "laptops"]) {
+            const who = gov(name, code, entity, people);
+            const limits = limitsFor(who, item, DAY);
+            if (!limits?.steps.length) continue;
+            const { from, above } = ceilingOf(limits);
+            const past = ask(who, item, above ? from + 1 : from);
+            const within = ask(who, item, above ? from : from - 1);
+            const at = `${code} ${entity} ${item}`;
+            seen++;
+            if (past.kind !== "purchasing" && !limits.exempt && !limits.closed) bad.push(`${at}: ${past.answer} over $${from}`);
+            if (/^Yes/.test(past.answer) && !limits.exempt) bad.push(`${at}: a yes over $${from}`);
+            if (within.kind === "purchasing") bad.push(`${at}: a bid at or under $${from}`);
+            if (/^Yes/.test(within.answer)) bad.push(`${at}: a plain yes from state law alone`);
+            const rules = rulesFor({ agency_settings: [] }, { name, state: code }, limits);
+            const map = ruleMap({ rules, state: code, entity, row: null, total: above ? from + 1 : from, item, route: "open_market", funding: "no" });
+            if (map.method !== "A formal bid") bad.push(`${at}: the rule map says ${map.method}`);
+          }
+      return { bad, seen };
+    },
+    expect: [is<{ bad: string[]; seen: number }>("no state answered against its own records", (v) => !v.bad.length && v.seen > 150)],
+  },
+  {
+    id: "limits.guard.what-is-bought",
+    task: "rules_read",
+    title: "What is being bought can close the small-purchase route, exempt the purchase, or lower the federal threshold",
+    canned: {},
+    run: async () => ({
+      laptop: ask(AURORA, "laptops", 5_000),
+      unpriced: ask(AURORA, "laptops", null, { cover: "none", supplier: null }),
+      onContract: ask(AURORA, "laptops", 5_000, { cover: "open", contract: "A contract" }),
+      chair: ask(AURORA, "office chairs", 5_000),
+      roof: ask(AURORA, "roof repair", 10_000, { funding: "yes" }),
+      smallRoof: ask(AURORA, "roof repair", 1_900, { funding: "yes" }),
+      training: ask(AURORA, "janitorial services", 3_000, { funding: "yes" }),
+      grantChair: ask(AURORA, "office chairs", 10_000, { funding: "yes" }),
+      county: ask(gov("Maricopa County", "AZ", "county"), "roof repair", 9_000),
+      software: ask(MOBILE, "permitting software", 200_000),
+      architect: ask(gov("City of Plano", "TX"), "architect", 40_000),
+    }),
+    expect: [
+      is<V>("an Aurora laptop goes through purchasing at any price, on a contract or off, and a chair doesn't", (v) => [v.laptop, v.unpriced, v.onContract].every((x) => x.kind === "act_first" && x.answer !== "Yes") && !/^Yes/.test(v.laptop.answer) && /IT and Purchasing/.test(v.laptop.reason) && v.chair.kind === "staff"),
+      is<V>("a grant-funded roof over $2,000 stops for the federal rules, and so does a service over $2,500", (v) => v.roof.kind === "act_first" && /\$2,000/.test(v.roof.rule) && v.smallRoof.kind === "staff" && v.training.kind === "act_first" && v.grantChair.kind === "staff"),
+      is<V>("Maricopa's building work takes quotes at a price where its goods take none", (v) => v.county.kind === "quotes"),
+      is<V>("Alabama's exemption for software is named instead of a bid, and purchasing confirms it", (v) => v.software.kind === "act_first" && /41-16-51/.test(v.software.rule)),
+      is<V>("a Texas architect isn't bought by three quotes", (v) => v.architect.kind === "act_first" && /qualifications/i.test(v.architect.reason)),
+    ],
+  },
+  {
+    id: "limits.guard.dates",
+    task: "rules_read",
+    title: "A limit follows its date, a law that has ended closes, and an indexed figure never gives a firm no",
+    canned: {},
+    run: async () => {
+      const roof = (total: number, on: string) => `${fitOf(TACOMA, "roof replacement", total, "wa-works-roster", on)?.fit}/${ask(TACOMA, "roof replacement", total, {}, on).kind}`;
+      const buffalo = gov("City of Buffalo", "NY");
+      const miami = gov("City of Miami", "FL");
+      return {
+        before: roof(400_000, "2026-12-31"),
+        after: roof(400_000, "2027-01-01"),
+        summer: roof(550_000, "2027-06-30") + " " + roof(550_000, "2027-07-01"),
+        last: roof(650_000, "2030-07-01") + " " + roof(650_001, "2030-07-01"),
+        next: fitOf(TACOMA, "roof replacement", 100_000, "wa-works-roster")?.asks ?? "",
+        nyNow: fitOf(buffalo, "office chairs", 5_000, "ny-piggyback", "2027-06-30")?.fit,
+        nyLater: fitOf(buffalo, "office chairs", 5_000, "ny-piggyback", "2027-07-01")?.why,
+        indexed: `${fitOf(miami, "roof replacement", 400_000, "fl-small-works")?.fit}/${ask(miami, "roof replacement", 400_000).answer}`,
+        far: fitOf(miami, "roof replacement", 3_000_000, "fl-small-works")?.fit,
+      };
+    },
+    expect: [
+      is<S>("Washington's roster limit is $350,000 through 2026, $530,000 from January 1, 2027, and rises to $650,000 by July 2030", (v) => v.before === "closed/purchasing" && v.after === "if/quotes" && v.summer === "closed/purchasing if/quotes" && v.last === "if/quotes closed/purchasing" && /\$530,000 on January 1, 2027/.test(v.next!)),
+      is<S>("New York's piggyback law closes after June 30, 2027", (v) => v.nyNow !== "closed" && v.nyLater === "Ended June 30, 2027"),
+      is<S>("Florida's indexed figure is one to check, until the price is far past it", (v) => v.indexed === "if/Probably not without a bid" && v.far === "closed"),
+    ],
+  },
+  {
+    id: "limits.guard.which-government",
+    task: "rules_read",
+    title: "A rule reaches the governments it names: by population, by kind, by place, and never a school board by default",
+    canned: {},
+    run: async () => {
+      const chair = (who: Who, total: number, id: string) => fitOf(who, "office chairs", total, id)?.fit;
+      const board = gov("Mobile County Public Schools", "AL", "school_district");
+      return {
+        will: chair(gov("Will County", "IL", "county", 708_583), 20_000, "ilk-small"),
+        cook: chair(gov("Cook County", "IL", "county", 5_182_617), 20_000, "ilk-small"),
+        unsaid: chair(gov("Sample County", "IL", "county"), 20_000, "ilk-small"),
+        near: chair(gov("Sample County", "IL", "county", 1_990_000), 20_000, "ilk-small"),
+        town: chair(gov("Town of Sampleville", "WI"), 5_000, "wi-t-small-1"),
+        city: chair(gov("City of Madison", "WI"), 5_000, "wi-t-small-1"),
+        unnamed: chair(gov("Madison", "WI"), 5_000, "wi-t-small-1"),
+        board: chair(board, 20_000, "al-small"),
+        boardAnswer: `${ask(board, "office chairs", 35_000).kind} ${ask(board, "office chairs", 45_000).answer}`,
+        home: ask(gov("City of Albuquerque", "NM"), "office chairs", 90_000).answer,
+        homeNote: ask(gov("City of Albuquerque", "NM"), "office chairs", 90_000).notes.join(" "),
+        third: chair(gov("Erie County", "PA", "county", 270_000), 12_000, "pa-county-small"),
+        second: chair(gov("Allegheny County", "PA", "county", 1_230_000), 12_000, "pa-county-small"),
+        lancaster: chair(gov("Lancaster County", "PA", "county", 560_000), 12_000, "pa-county-small"),
+        boro: ask(gov("Borough of State College", "PA"), "office chairs", 20_000).answer,
+        dayton: ask(gov("City of Dayton", "OH"), "office chairs", 5_000).answer,
+        franklin: ask(gov("City of Franklin", "TN"), "office chairs", 60_000).answer,
+        county: ask(gov("Bernalillo County", "NM", "county"), "office chairs", 90_000).answer,
+      };
+    },
+    expect: [
+      is<S>("Will County is in, Cook County is out, and a county of unknown or borderline size is to check", (v) => v.will === "open" && v.cook === "closed" && v.unsaid === "if" && v.near === "if"),
+      is<S>("a Wisconsin town's limit isn't a city's", (v) => v.town === "open" && v.city === "closed" && v.unnamed === "if"),
+      is<S>("an Alabama school board isn't held to the cities' $30,000, and its $40,000 is to check", (v) => v.board === "if" && v.boardAnswer === "quotes Probably not without a bid"),
+      is<S>("Pennsylvania's figures go by class of county, and one whose class isn't settled is to check", (v) => v.third === "open" && v.second === "closed" && v.lancaster === "if" && v.boro === "Probably, with three quotes"),
+      is<S>("Dayton's $5,000 is a probably, and a Tennessee city past the most its ordinance can set needs a bid", (v) => v.dayton === "Probably, if its own rules allow it" && /^(Not|Probably not) without a bid/.test(v.franklin!)),
+      is<S>("a city that could have home rule gets no firm no, and a county the caution doesn't name does", (v) => v.home === "Probably not without a bid" && /home rule/.test(v.homeNote!) && v.county!.startsWith("Not without a bid")),
+    ],
+  },
+  {
+    id: "limits.guard.conditions",
+    task: "rules_read",
+    title: "A shared contract with something left to confirm is never shown as open, and a goods rule doesn't open a service",
+    canned: {},
+    run: async () => {
+      const dallas = gov("City of Dallas", "TX");
+      const loose: string[] = [];
+      for (const s of deepStates())
+        for (const f of fitRoutes(routesOf(s, null), "office chairs", 5_000).fits) if (f.fit === "open" && (f.first.length || f.only)) loose.push(f.id);
+      return { chairs: `${fitOf(dallas, "office chairs", 50_000, "da-coop")?.fit}: ${fitOf(dallas, "office chairs", 50_000, "da-coop")?.why}`, janitors: fitOf(dallas, "janitorial services", 50_000, "da-coop")?.fit, plain: fitOf(AURORA, "office chairs", 5_000, "aur-small")?.fit, loose: loose.join() };
+    },
+    expect: [
+      is<S>("Dallas's co-op waits for its council's resolution, and is closed for janitorial services", (v) => /^if: First: The council must have authorized it/.test(v.chairs!) && v.janitors === "closed"),
+      is<S>("the ordinary steps of a small purchase don't close it", (v) => v.plain === "open"),
+      is<S>("nothing open has a condition to confirm", (v) => v.loose === ""),
+    ],
+  },
+  {
+    id: "limits.guard.facts-on-file",
+    task: "rules_read",
+    title: "Every fact belongs to a record, and every small-purchase figure that says it is adjusted is marked as moving",
+    canned: {},
+    run: async () => {
+      const all = deepStates().flatMap((s) => routesOf(s, null));
+      const local = allStateRules().flatMap(({ code }) => localGovs(code).flatMap((g) => routesOf(code, g.agency)));
+      const { records, only } = factIds();
+      const moving = all.filter((r) => r.path === "small" && r.use === "rule" && r.max !== null && /\b(indexed|adjusted (each|every|for)|consumer price|cost index|for inflation|yearly limit|adjusts both|adjust this figure|rises each year|raises this figure)\b/i.test([r.covers, r.asks, ...r.conditions.map((c) => c.text)].join(" ")));
+      return {
+        strayRecords: records.filter((id) => ![...all, ...local].some((r) => r.id === id)),
+        strayOnly: only.filter((t) => !all.some((r) => r.only === t)),
+        unmarked: moving.filter((r) => !records.includes(r.id)).map((r) => r.id),
+      };
+    },
+    expect: [is<Record<string, string[]>>("nothing stray, nothing unmarked", (v) => Object.values(v).every((x) => !x.length))],
+  },
+];

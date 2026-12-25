@@ -2,20 +2,28 @@
 // to a formal bid, and who approves at each step. The agency's own rules decide the route. The state's rule is
 // compared with them and shown as a warning where the agency's looks looser (stateCheck); it never changes the route.
 //
-// Agora doesn't hold any real agency's rules. The fictional agencies carry a demo set, an agency that sets its own in
-// /procurement/setup uses those, and everyone else gets a typical set, labelled as one. Client-safe.
+// An agency that sets its own in /procurement/setup, or takes them from its policy on /rules, uses those. The fictional
+// agencies carry a demo set. Seven real governments have rules read from their own documents (lib/local-rules.ts), with
+// any figure not found there filled by a typical one and named in `assumed`. Everyone else gets a typical set, labelled
+// as one. Client-safe.
 
-import type { AgencySettings, Buyer, BuyingRules, Db, EntityType } from "./types";
+import { heldPolicy } from "./local-rules";
+import type { AgencySettings, Buyer, BuyingRules, Db, EntityType, Policy, PolicyRule } from "./types";
 
-export type RulesBasis = "agency" | "demo" | "typical";
+export type RulesBasis = "agency" | "demo" | "read" | "typical";
+export type Threshold = "quotes" | "bid" | "count";
 
 export interface RuleSet extends BuyingRules {
-  /** Whose rules these are: set by the agency, a demo set for a fictional agency, or a typical stand-in. */
+  /** Whose rules these are: set by the agency, a demo set for a fictional agency, read from the agency's documents, or a typical stand-in. */
   basis: RulesBasis;
   /** The agency they belong to, or null for a visitor with no agency. */
   agency: string | null;
   /** True when the federal micro-purchase threshold is the federal government's own figure, not one the agency entered. */
   federal_assumed: boolean;
+  /** The written rules the figures came from, when there are any. */
+  policy?: Policy;
+  /** The figures the policy doesn't give, where a typical one stands in. */
+  assumed?: Threshold[];
 }
 
 /** The federal micro-purchase threshold Agora uses where an agency hasn't entered its own. Read at the source on December
@@ -44,10 +52,45 @@ export const DEMO_RULES: Record<string, BuyingRules> = {
   "City of Cedar Bend": { ...TYPICAL, quick_buy_limit: 7_500, quote_threshold: 7_500, bid_threshold: 75_000, coop_signoff: true, approvers: { quick_buy: "Any staff member with a P-card", quotes: "Department head and purchasing", formal: "Purchasing, then city council" } },
 };
 
-export function rulesFor(db: Pick<Db, "agency_settings">, buyer: Pick<Buyer, "name"> | null | undefined): RuleSet {
+/** The figures a written policy gives, with a typical one wherever it is silent. */
+export function rulesFromPolicy(policy: Policy): { rules: BuyingRules; assumed: Threshold[] } {
+  const first = (kind: PolicyRule["kind"]) => policy.rules.filter((r) => r.kind === kind && r.from !== null).sort((a, b) => a.from! - b.from!)[0];
+  const quotes = first("quotes");
+  const formal = first("formal");
+  const assumed: Threshold[] = [...(quotes ? [] : ["quotes" as const]), ...(formal ? [] : ["bid" as const]), ...(quotes?.quotes ? [] : ["count" as const])];
+  const start = quotes?.from ?? Math.min(TYPICAL.quote_threshold, formal?.from ?? TYPICAL.quote_threshold);
+  const bid = formal?.from ?? Math.max(TYPICAL.bid_threshold, start);
+  const federal = first("federal");
+  return {
+    rules: {
+      quick_buy_limit: start,
+      quote_threshold: start,
+      quotes_required: quotes?.quotes ?? TYPICAL.quotes_required,
+      bid_threshold: bid,
+      above: { quotes: quotes?.above ?? false, bid: formal?.above ?? false },
+      approvers: { quick_buy: NO_APPROVER, quotes: NO_APPROVER, formal: NO_APPROVER },
+      coop_signoff: policy.rules.some((r) => r.kind === "coop" && /\b(approv|determination|show the prices)/i.test(r.text)),
+      federal_micro_purchase: federal?.from ?? null,
+    },
+    assumed,
+  };
+}
+
+const NO_APPROVER = "Purchasing";
+
+/** A policy as a full set of rules, before or after it is saved. */
+export function ruleSetOf(policy: Policy, basis: RulesBasis): RuleSet {
+  const { rules, assumed } = rulesFromPolicy(policy);
+  return { ...rules, federal_micro_purchase: rules.federal_micro_purchase ?? FEDERAL_MICRO_PURCHASE, federal_assumed: rules.federal_micro_purchase == null, basis, agency: policy.agency, policy, assumed };
+}
+
+export function rulesFor(db: Pick<Db, "agency_settings">, buyer: (Pick<Buyer, "name"> & Partial<Pick<Buyer, "state">>) | null | undefined): RuleSet {
   const name = buyer?.name ?? null;
-  const own = name ? db.agency_settings.find((s: AgencySettings) => s.agency === name)?.rules : undefined;
-  if (own) return { ...own, federal_micro_purchase: own.federal_micro_purchase ?? FEDERAL_MICRO_PURCHASE, federal_assumed: own.federal_micro_purchase == null, basis: "agency", agency: name };
+  const settings = name ? db.agency_settings.find((s: AgencySettings) => s.agency === name) : undefined;
+  const own = settings?.rules_state && buyer?.state && settings.rules_state !== buyer.state ? undefined : settings?.rules;
+  if (own) return { ...own, federal_micro_purchase: own.federal_micro_purchase ?? FEDERAL_MICRO_PURCHASE, federal_assumed: own.federal_micro_purchase == null, basis: "agency", agency: name, ...(settings?.policy ? { policy: settings.policy, assumed: rulesFromPolicy(settings.policy).assumed } : {}) };
+  const held = heldPolicy(buyer);
+  if (held) return ruleSetOf(held, "read");
   if (name && DEMO_RULES[name]) return { ...DEMO_RULES[name], federal_assumed: true, basis: "demo", agency: name };
   return { ...TYPICAL, federal_assumed: true, basis: "typical", agency: name };
 }
@@ -57,7 +100,7 @@ const WORDS = ["no", "one", "two", "three", "four", "five", "six", "seven", "eig
 export const countWord = (n: number) => WORDS[n] ?? String(n);
 
 /** "Riverbend" for "City of Riverbend"; "A typical agency" when the rules aren't this agency's. */
-export const rulesOwner = (r: RuleSet) => (r.basis === "typical" || !r.agency ? "A typical agency" : r.agency.replace(/^(city|town|village|county|township|borough) of /i, ""));
+export const rulesOwner = (r: RuleSet) => (r.basis === "typical" || !r.agency ? "A typical agency" : r.agency.replace(/^(city and county|city|town|village|county|township|borough) of /i, ""));
 
 /** An off-contract purchase is paid without quotes under this. */
 export const offContractLimit = (r: BuyingRules) => Math.max(r.quick_buy_limit, r.quote_threshold);
@@ -85,8 +128,36 @@ export interface BandRule {
   approver: string;
 }
 
+/** Whether an amount has reached a threshold that starts at it, or only above it. */
+export const reaches = (total: number, from: number, above = false) => (above ? total > from : total >= from);
+/** "over $100,000" or "$100,000 or more". */
+export const fromPhrase = (from: number, above = false) => (above ? `over ${money(from)}` : `${money(from)} or more`);
+
+/** The last written rule of a kind that an amount has reached. */
+export const ruleAt = (policy: Policy | undefined, kind: PolicyRule["kind"], total: number): PolicyRule | null =>
+  policy?.rules.filter((r) => r.kind === kind && r.from !== null && reaches(total, r.from, r.above)).sort((a, b) => b.from! - a.from!)[0] ?? null;
+
+/** The same rules, with the number of quotes a written policy asks for at this amount. */
+export function rulesAt(rules: RuleSet, total: number | null): RuleSet {
+  const n = total === null ? null : ruleAt(rules.policy, "quotes", total)?.quotes;
+  return n ? { ...rules, quotes_required: n } : rules;
+}
+
+/** The band by a written policy's own words, with the approver it names at that amount. */
+function writtenBand(total: number, rules: RuleSet, onContract: boolean): BandRule {
+  const { policy, assumed = [], above } = rules;
+  const who = rulesOwner(rules);
+  const approver = ruleAt(policy, "approval", total)?.who ?? "Purchasing";
+  const said = (kind: PolicyRule["kind"], gap: Threshold, or: string) => ruleAt(policy, kind, total)?.text ?? (assumed.includes(gap) ? `Agora hasn't found ${who}'s figure here, so a typical one is used. ${or}` : or);
+  if (reaches(total, rules.bid_threshold, above?.bid)) return { band: "formal", text: said("formal", "bid", `A formal bid is typical at ${fromPhrase(rules.bid_threshold, above?.bid)}.`), approver };
+  if (!reaches(total, rules.quote_threshold, above?.quotes)) return { band: "quick_buy", text: said("discretion", "quotes", `Quotes start at ${fromPhrase(rules.quote_threshold, above?.quotes)}.`), approver };
+  if (onContract) return { band: "contract_po", text: `${who}'s formal bids start at ${fromPhrase(rules.bid_threshold, above?.bid)}, and a contract already in place covers this order.`, approver };
+  return { band: "quotes", text: said("quotes", "quotes", `Quotes are typical at ${fromPhrase(rules.quote_threshold, above?.quotes)}.`), approver };
+}
+
 /** Which of the agency's bands an order falls in, and the rule that says so. */
 export function bandFor(total: number | null, rules: RuleSet, onContract: boolean): BandRule {
+  if (rules.policy && total !== null) return writtenBand(total, rules, onContract);
   const who = rulesOwner(rules);
   const { quick_buy_limit: quick, quote_threshold: quote, bid_threshold: bid, quotes_required: n } = rules;
   if (total == null) return { band: "quote_first", text: `${who} buys on a P-card under ${money(quick)}, with ${n === 1 ? "one quote" : `${countWord(n)} quotes`} from ${money(quote)}, and by formal bid from ${money(bid)}. The total decides which.`, approver: rules.approvers.quotes };
@@ -144,6 +215,7 @@ export function stateFigure(text: string, entity: EntityType): number | null {
 export function stateCheck(rules: RuleSet, state: StateText | null, entity: EntityType): StateWarning[] {
   if (!state) return [];
   const out: StateWarning[] = [];
+  if (rules.basis === "read") return out; // The state's own text is compared line by line (lib/rule-map.ts).
   const whose = rules.basis === "typical" ? "The typical rules used here" : `${rulesOwner(rules)}'s rules`;
   const quotes = stateFigure(state.quotes, entity);
   const bid = stateFigure(state.formal_bid, entity);

@@ -45,6 +45,8 @@ export const GET = withSession(
     suppliers: db.suppliers.map((x) => (x.claim && !(admin || (s?.user && x.claim.user_id === s.user.id)) ? { ...x, claim: { ...x.claim, email: "" } } : x)),
     // Which co-ops an agency is on is public; who recorded its agreement, and its number, are its own.
     memberships: db.memberships.map((m) => (m.agreement && !(s?.user && m.agency === home) ? { ...m, agreement: undefined } : m)),
+    // The passages an agency's rules were read from may come from a document only it holds.
+    agency_settings: db.agency_settings.map((x) => (x.policy && x.agency !== home ? { ...x, policy: undefined } : x)),
     // Read one at a time, by whoever holds the link.
     shares: [],
     // Asked for by request, by whoever made it (quoteRound): they hold each supplier's link.

@@ -34,6 +34,7 @@ const handlers: Record<ActionName, Handler> = {
   decideRequest: (b) => A.decideRequest(b),
   checkContract: (b) => A.checkContract(b),
   contractFees: (b) => A.contractFees(b),
+  savePolicy: (b) => A.savePolicy(b),
   setBuyingRules: (b) => A.setBuyingRules(b),
   setPreference: (b) => A.setPreference(b.requestId, b.answer),
   setBuyer: (b) => A.setBuyer(b.buyer),

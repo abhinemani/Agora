@@ -4,11 +4,13 @@ Where Agora stands as of November 14, 2026, what's waiting, and what was decided
 
 ## What's live
 
-Everything below is merged to `main` and deployed on Railway. Each batch passed typecheck, build and the rehearsal (17 steps since the front door, 23 since the easy button, 24 since purchasing's inbox, 25 since quotes, 26 since the spend check, 27 since computed prices, 28 since the brief).
+Everything below is merged to `main` and deployed on Railway. Each batch passed typecheck, build and the rehearsal (17 steps since the front door, 23 since the easy button, 24 since purchasing's inbox, 25 since quotes, 26 since the spend check, 27 since computed prices, 28 since the brief, 29 since the rules page).
 
 **The easy button, batch 1** (December 23, 2026). From the interviews: an agency's buying rules, the grant-money question, one verdict on every request, a packet to print or share, the five-line contract check with its fee, and off-target matches fixed in ranking (README, **Buying rules, the verdict and the purchase packet**). The verdict made loose matches matter: "desk lamps" had matched a desk, and "fire extinguishers" dispatch software. A listing now has to carry the word for the thing itself, and a contract found only through its documents has to be about the same kind of purchase. Batch 2 is under way (above).
 
 **The easy button, batch 2, first half** (December 24, 2026). A request can be sent to purchasing with its packet and a note, and purchasing approves it or sends it back from the inbox on `/procurement`. On grant or federal money the packet lists the clauses in Appendix II to 2 CFR Part 200 and which ones the contract's own text carries. Few contract texts on file carry any: in a sample of about 2,200 contracts with text, at least nine in ten carried none (the live site also reads its stored documents, so it may find more), so expect "not found" to be the usual answer. 
+
+**The rules on a purchase** (December 25, 2026). `/rules` shows how an agency's policy, state law, a co-op and grant money overlap on one purchase, with sources, for seven governments around Dallas, Denver and Phoenix, and finds or reads the policy of any other (README, **Which rules apply**). Still to find: whether Denver raised its $50,000 bid figure (a January 2025 proposal said $150,000), where Phoenix starts asking for quotes, Aurora's co-op section (§ 2-679) and Dallas's quote rules (AD 4-05). Next: the document sent to purchasing, rebuilt as a decision memo on the same rules.
 
 **Quick sign-up** (December 25, 2026). An account is asked for once, in a three-field form over the step that needs it, and the step then finishes by itself (README, **Accounts and saved data**). An order now lands on a page that says it was placed. Still open: signing in with an emailed code instead of a password.
 

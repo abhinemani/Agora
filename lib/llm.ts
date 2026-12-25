@@ -121,6 +121,68 @@ export async function structured<T extends z.ZodType>(opts: {
   }
 }
 
+/** A page the model opened while looking for something. */
+export interface WebPage {
+  url: string;
+  title: string;
+  /** Its text, or the PDF itself. */
+  text?: string;
+  pdf?: string;
+}
+
+/** Have the model search the web and open pages, and hand back what it opened. What it says about them is dropped: the
+ * caller reads the pages itself. The searching and fetching run on the API's side, which keeps to each site's robots rules. */
+export async function browse(opts: { task: Task; system: string; user: string; about?: string; searches: number; fetches: number; timeoutMs?: number }): Promise<{ pages: WebPage[] } | null> {
+  const meta = { task: opts.task, prompt: fingerprint(MODEL, opts.system), input: opts.about ?? "" };
+  promptsSeen.set(opts.task, meta.prompt);
+  const started = Date.now();
+  const fail = (reason: string) => (record({ ...meta, outcome: "failed", reason, ms: Date.now() - started }), null);
+  if (stub === "off") return null;
+  const out: { pages: WebPage[] } = { pages: [] };
+  if (stub) {
+    const canned = (await stub({ task: opts.task, system: opts.system, user: opts.user })) as { pages: WebPage[] } | null;
+    if (!canned) return null;
+    out.pages = canned.pages;
+  } else {
+    const c = getClient();
+    if (!c) return null;
+    try {
+      const messages: Anthropic.MessageParam[] = [{ role: "user", content: opts.user }];
+      // The API pauses a long turn; it goes on when its own words are sent back.
+      for (let turn = 0; turn < 4; turn++) {
+        const res = await c.messages.create(
+          {
+            model: MODEL,
+            max_tokens: 8000,
+            system: opts.system,
+            messages,
+            tools: [
+              { type: "web_search_20260318", name: "web_search", max_uses: opts.searches, allowed_callers: ["direct"] },
+              { type: "web_fetch_20260318", name: "web_fetch", max_uses: opts.fetches, max_content_tokens: 60_000, allowed_callers: ["direct"] },
+            ],
+            output_config: { effort: "low" },
+          },
+          { timeout: opts.timeoutMs ?? 120_000 },
+        );
+        for (const b of res.content) {
+          if (b.type !== "web_fetch_tool_result" || b.content.type !== "web_fetch_result") continue;
+          const d = b.content.content;
+          out.pages.push({ url: b.content.url, title: d.title ?? "", ...(d.source.type === "base64" ? { pdf: d.source.data } : { text: d.source.data }) });
+        }
+        if (res.stop_reason === "refusal") return fail("The model declined to answer");
+        if (res.stop_reason !== "pause_turn") break;
+        messages.push({ role: "assistant", content: res.content });
+      }
+    } catch (err) {
+      const message = err instanceof Error ? err.message : String(err);
+      console.warn("[llm] browsing failed:", message);
+      return fail(`API error: ${message}`);
+    }
+  }
+  pending.set(out, { ...meta, ms: Date.now() - started });
+  return out;
+}
+
 type Detail = { output?: string; reason?: string; declined?: boolean; kept?: number; of?: number };
 
 function settle(out: object | null | undefined, outcome: Outcome, d: Detail): string | undefined {

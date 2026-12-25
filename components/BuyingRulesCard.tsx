@@ -9,6 +9,7 @@ import type { BuyingRules } from "@/lib/types";
 const BASIS = {
   agency: "Set by this agency. They decide how every request its staff make is bought.",
   demo: "Demo rules for a fictional agency. Change them to see the verdict on a request change.",
+  read: "Read by Agora from this agency's published documents. Correct anything that has changed.",
   typical: "Typical figures, not this agency's. Enter its own, so requests follow the right rules.",
 };
 

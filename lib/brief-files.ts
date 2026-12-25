@@ -27,7 +27,8 @@ interface Read {
 
 const list = (names: string[]) => (names.length < 2 ? (names[0] ?? "") : `${names.slice(0, -1).join(", ")} and ${names[names.length - 1]}`);
 
-export async function readBriefFiles(files: BriefFile[]): Promise<Read> {
+/** `each` is how much of one file is kept, in characters: a policy manual needs more than a note (lib/policy-read.ts). */
+export async function readBriefFiles(files: BriefFile[], each = EACH): Promise<Read> {
   const scanned: string[] = [];
   const budget = { pages: SCAN_PAGES };
   const read = async (f: BriefFile, attached: boolean): Promise<Read> => {
@@ -62,8 +63,8 @@ export async function readBriefFiles(files: BriefFile[]): Promise<Read> {
     }
     text = text.trim();
     if (!text) throw new ParseError(`${f.name} has no text to read. Paste what it says instead.`);
-    if (text.length > EACH) notes.push(`${f.name} is long, so only its first part was read.`);
-    return { parts: [`File: ${f.name}\n${text.slice(0, EACH)}`, ...more], notes };
+    if (text.length > each) notes.push(`${f.name} is long, so only its first part was read.`);
+    return { parts: [`File: ${f.name}\n${text.slice(0, each)}`, ...more], notes };
   };
   const all = await Promise.all(files.map((f) => read(f, false)));
   return {

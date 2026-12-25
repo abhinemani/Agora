@@ -1,0 +1,161 @@
+// What seven governments' own documents say about buying, and the state laws that sit on top of them, each with the words
+// it rests on. They cover three metro areas: Dallas, Denver and Phoenix. Every line was read on December 25, 2026, from the
+// address it names; one marked `excerpt` was seen only as a passage a search returned, and the page says so. Nothing here
+// is legal advice, and these governments are examples, not customers.
+//
+// A new government goes here only with its document read and quoted. Anyone else's rules are read on /rules
+// (lib/policy-read.ts) and kept with the agency's settings. Client-safe.
+
+import type { Buyer, EntityType, Policy, PolicyRule, RuleSource } from "./types";
+
+const READ_ON = "2026-12-25";
+const doc = (label: string, url: string, dated: string | null, how: RuleSource["how"] = "official"): RuleSource => ({ label, url, dated, how });
+
+const DALLAS = doc("City of Dallas ordinance amending Code §§ 2-30 to 2-32", "https://files.amlegal.com/pdffiles/Dallas/33255.pdf", "October 8, 2025");
+const DALLAS_REPORT = doc("City of Dallas Procurement Accountability Report", "https://dallascityhall.com/government/citymanager/Documents/Council%20Materials/Monthly%20Procurement%20Accountability%20Report%20-%20Information%20as%20of%20October%2031,%202026.pdf", "October 31, 2026");
+const DALLAS_COUNTY = doc("Dallas County Purchasing Manual", "https://www.dallascounty.org/Assets/uploads/docs/purchasing/Purchasing-Manual-Revised-2022.pdf", "September 7, 2022");
+const DENVER = doc("Denver Purchasing Policy and Procedure Manual", "https://www.denvergov.org/content/dam/denvergov/Portals/573/documents/Purchasing%20Policy%20Manual%2009202017.pdf", "September 20, 2017");
+const DENVER_XO8 = doc("Denver Executive Order 8, Memorandum 8A", "https://www.denvergov.org/files/assets/public/v/1/executive-orders/documents/2025/xo8-memo-a-2025-final-10k-po-threshold-increasedatesign.pdf", "April 15, 2025");
+const DENVER_AUDIT = doc("Denver Auditor's report on contract procurement, on D.R.M.C. § 20-63", "https://www.denvergov.org/files/assets/public/v/1/auditor/documents/audit-services/audit-reports/2019/rfpandbiddingpractices_june2019.pdf", "June 2019", "excerpt");
+const AURORA = doc("City of Aurora Business Policy Memorandum 2-08", "https://cdnsm5-hosted.civiclive.com/UserFiles/Servers/Server_1881137/File/Business%20Services/Purchasing%20Services/WCAG_BPM%202-08%20Purchasing%20Policy%20Effective%2001%2031%202024.pdf", "January 31, 2024");
+const JEFFCO_POLICY = doc("Jefferson County Procurement Policy", "https://www.jeffco.us/DocumentCenter/View/302/Procurement-Policy-PDF", "December 8, 2026");
+const JEFFCO = doc("Jefferson County Procurement Procedures", "https://www.jeffco.us/DocumentCenter/View/303/Purchasing-Procedure-PDF", "December 2026");
+const PHOENIX_CODE = doc("Phoenix City Code § 43-11", "https://phoenix.municipal.codes/CC/43-11", null, "excerpt");
+const PHOENIX_AGENDA = doc("Phoenix City Council formal agenda, item 76", "https://www.phoenix.gov/content/dam/phoenix/cityclerksite/city-council-meeting-files/2026/6-3-2026%20Formal%20AGENDA%20-FINAL.pdf", "June 3, 2026");
+const MARICOPA = doc("Maricopa County Procurement Code", "https://www.maricopa.gov/DocumentCenter/View/8358/Maricopa-County-Procurement-Code-PDF", "February 24, 2021");
+const MARICOPA_FAQ = doc("Maricopa County procurement questions and answers", "https://www.maricopa.gov/2365/FAQs", null);
+const SB1173 = doc("Texas S.B. 1173 (2025)", "https://capitol.texas.gov/tlodocs/89R/billtext/html/SB01173F.htm", "in effect September 1, 2025");
+
+export interface LocalPolicy extends Policy {
+  entity: EntityType;
+  metro: "Dallas" | "Denver" | "Phoenix";
+  /** The document that carries most of it. */
+  main: RuleSource;
+}
+
+/** The seven, in the order the page lists them. */
+export const LOCAL_POLICIES: LocalPolicy[] = [
+  {
+    agency: "City of Dallas", state: "TX", entity: "municipality", metro: "Dallas", read_on: READ_ON, main: DALLAS,
+    rules: [
+      { id: "dallas-hub", kind: "quotes", from: 3_000, above: true, quotes: 2, text: "Over $3,000 and under $100,000, a Texas city contacts at least two historically underutilized businesses.", quote: "A municipality, in making an expenditure of more than $3,000 but less than $100,000 [ $50,000 ], shall contact at least two historically underutilized businesses on a rotating basis", source: SB1173 },
+      { id: "dallas-formal", kind: "formal", from: 100_000, above: true, text: "Dallas advertises for bids or proposals above $100,000.", quote: "without advertising for competitive bids or competitive sealed proposals pursuant to Chapter 252, Texas Local Government Code", source: DALLAS },
+      { id: "dallas-manager", kind: "approval", from: 100_000, above: true, who: "City manager, by administrative action", text: "The city manager approves goods and services over $100,000 and up to $300,000.", quote: "These AAs exceed the $100,000 competitive bidding threshold, but fall within the City Manager’s signature authority, which includes contracts for goods, general, professional, personal, and other services below $300,000", source: DALLAS_REPORT },
+      { id: "dallas-council", kind: "approval", from: 300_000, above: true, who: "City council", elected: true, text: "Goods and services over $300,000 go to the city council.", quote: "increasing the threshold for certain administrative actions and contracts from $100,000 to $300,000 for goods, general, professional, personal, and others services", source: DALLAS },
+    ],
+    missing: ["Dallas's internal rules on quotes under $100,000 (Administrative Directive 4-05). They may ask for more than state law does."],
+    notes: [],
+  },
+  {
+    agency: "Dallas County", state: "TX", entity: "county", metro: "Dallas", read_on: READ_ON, main: DALLAS_COUNTY,
+    rules: [
+      { id: "dc-simple", kind: "discretion", from: 0, above: false, text: "Up to $3,000, the county treats a purchase as a simplified one.", quote: "$0.01 -- $3,000. This procurement threshold is considered a simplified requirement.", source: DALLAS_COUNTY },
+      { id: "dc-quotes", kind: "quotes", from: 3_000, above: true, quotes: null, text: "From $3,001 to $49,999, the purchasing department advertises a request for quotes.", quote: "$3,001 - $49,999. The Purchasing Department will advertise a Request for Quote", source: DALLAS_COUNTY },
+      { id: "dc-formal", kind: "formal", from: 50_000, above: false, text: "At $50,000 or more, the manual asks for a formal solicitation.", quote: "$50,000 and above. Procurement requires exceeding $50,000 requires a formal competitive solicitation.", source: DALLAS_COUNTY },
+      { id: "dc-court", kind: "approval", from: 50_000, above: true, who: "Commissioners Court", elected: true, text: "A co-op purchase over $50,000 needs a Commissioners Court vote.", quote: "Offices and Departments utilizing Cooperative Contracts through the Purchasing Department exceeding $50,000 will require Commissioners Court approval.", source: DALLAS_COUNTY },
+      { id: "dc-coop", kind: "coop", from: null, above: false, text: "The county may use a co-op once the Commissioners Court has approved an interlocal contract with it.", quote: "may be procured through a Cooperative Purchasing Program (such as the TASB Buy Board) if the Commissioners Court has approved an Interlocal Contract with the Cooperative Purchasing Program", source: DALLAS_COUNTY },
+      { id: "dc-pricing", kind: "paperwork", from: 0, above: false, text: "Every requisition carries written pricing.", quote: "Regardless of the value of items requested, all requisitions and purchase orders must have supporting pricing documentation.", source: DALLAS_COUNTY },
+    ],
+    missing: ["How many quotes the county wants from $3,001 to $49,999.", "Which co-ops the Commissioners Court has approved a contract with."],
+    notes: ["The manual was last changed in 2022, before the state raised its own figure to $100,000. The county may have followed since."],
+  },
+  {
+    agency: "City and County of Denver", state: "CO", entity: "municipality", metro: "Denver", read_on: READ_ON, main: DENVER,
+    rules: [
+      { id: "den-open", kind: "discretion", from: 0, above: false, text: "At $10,000 or less, quotes are at the buyer's discretion.", quote: "Using informal proposal procedures for supplies or services which amount to or are less than $10,000 or “Open Market,” is at the Buyers’ discretion.", source: DENVER },
+      { id: "den-quotes", kind: "quotes", from: 10_000, above: true, quotes: null, text: "Over $10,000, Denver uses an informal competition.", quote: "informal proposal procedures shall be undertaken in a manner that will provide for maximum competition among vendors and maximum economy to the City", source: DENVER },
+      { id: "den-formal", kind: "formal", from: 50_000, above: true, text: "Formal bids start above $50,000, by the 2019 audit's reading of the city code.", quote: null, source: DENVER_AUDIT },
+      { id: "den-council", kind: "approval", from: 500_000, above: false, who: "City council", elected: true, text: "Purchase orders of $500,000 or more need the city council.", quote: "Purchase Orders of $500,000 or more must also receive City Council approval.", source: DENVER_XO8 },
+      { id: "den-coop", kind: "coop", from: null, above: false, text: "On another government's contract, the buyer has to show the prices and terms are fair, keep a copy of the contract, and follow the same approvals.", quote: "the Buyer must establish that the prices being paid and the terms and conditions are fair and reasonable and that use of the existing contract is in the City’s best interest", source: DENVER },
+    ],
+    missing: ["Denver's bid threshold in force today, from the city code itself.", "How many quotes an informal competition takes."],
+    notes: ["In January 2025 the council had a proposal to raise the formal-bid figure from $50,000 to $150,000. Agora hasn't found whether it passed, so it uses the lower one."],
+  },
+  {
+    agency: "City of Aurora", state: "CO", entity: "municipality", metro: "Denver", read_on: READ_ON, main: AURORA,
+    rules: [
+      { id: "aur-dept", kind: "discretion", from: 0, above: false, text: "Under $25,000, the department buys on its own. Technology is an exception.", quote: "Purchase transactions that are non-recurring where the total cost is less than $25,000 are authorized to be processed within the customer’s department", source: AURORA },
+      { id: "aur-quotes", kind: "quotes", from: 25_000, above: false, quotes: 3, text: "From $25,000 to $49,999, the department asks three or more qualified vendors.", quote: "When using informal procurement procedures, responses are solicited from an adequate number (three or more) qualified vendors.", source: AURORA },
+      { id: "aur-formal", kind: "formal", from: 50_000, above: false, text: "At $50,000 or more, Aurora requires a formal solicitation.", quote: "City Code Section 2-670 requires that purchases estimated at $50,000.00 or more be subject to formal competitive solicitation procedures.", source: AURORA },
+      { id: "aur-report", kind: "approval", from: 50_000, above: false, who: "Purchasing manager, after the weekly report to the city council", text: "Awards of $50,000 or more go in a weekly report, and any council member can call one up for a vote.", quote: "If an item is not called up by 3:00 p.m. on Friday of that week, Purchasing may proceed with the award.", source: AURORA },
+    ],
+    missing: ["Aurora's own section on co-op purchases (City Code § 2-679)."],
+    notes: [],
+  },
+  {
+    agency: "Jefferson County", state: "CO", entity: "county", metro: "Denver", read_on: READ_ON, main: JEFFCO,
+    rules: [
+      { id: "jc-micro", kind: "discretion", from: 0, above: false, text: "At $25,000 or less, competition is optional.", quote: "≤ $25,000 County, State Micro Purchase A competitive process is discretionary.", source: JEFFCO },
+      { id: "jc-quotes", kind: "quotes", from: 25_000, above: true, quotes: 3, text: "Over $25,000 and up to $100,000, the county asks at least three suppliers for quotes.", quote: "A minimum of three (3) qualified suppliers will be contacted.", source: JEFFCO },
+      { id: "jc-formal", kind: "formal", from: 100_000, above: true, text: "Over $100,000, procurement leads a sealed bid or a request for proposals.", quote: "> $100,000 County, State, Formal Federal Procurement will lead a formal competitive sealed bid or request for proposal.", source: JEFFCO },
+      { id: "jc-division", kind: "approval", from: 0, above: false, who: "Division director", text: "The division director signs every contract and purchase order.", quote: "All contracts and Division Director or designee (Cost purchase orders Center Manager)", source: JEFFCO_POLICY },
+      { id: "jc-dept", kind: "approval", from: 100_000, above: true, who: "Department director", text: "Over $100,000, the department director signs too.", quote: ">$100,000 Department Director", source: JEFFCO_POLICY },
+      { id: "jc-manager", kind: "approval", from: 250_000, above: true, who: "County manager", text: "Over $250,000, so does the county manager.", quote: ">$250,000 County Manager", source: JEFFCO_POLICY },
+      { id: "jc-board", kind: "approval", from: 500_000, above: true, who: "Board of County Commissioners", elected: true, text: "Over $500,000, the Board of County Commissioners votes.", quote: ">$500,000 Board of County Commissioners", source: JEFFCO_POLICY },
+      { id: "jc-coop", kind: "coop", from: null, above: false, text: "A co-op contract can stand in for the county's own competition at any amount, if the co-op competed it.", quote: "Goods or services may be purchased through contracts or price agreements established by a governmental procurement entity or purchasing cooperative that has completed a competitive solicitation and award.", source: JEFFCO },
+      { id: "jc-federal", kind: "federal", from: 15_000, above: true, text: "With federal money, quotes start above $15,000, not $25,000.", quote: "≤ $15,000 Federal (includes Micro Purchase pass-through funds via State agencies) A competitive process is discretionary.", source: JEFFCO },
+    ],
+    missing: [],
+    notes: [],
+  },
+  {
+    agency: "City of Phoenix", state: "AZ", entity: "municipality", metro: "Phoenix", read_on: READ_ON, main: PHOENIX_CODE,
+    rules: [
+      { id: "phx-formal", kind: "formal", from: 250_000, above: true, text: "Formal bids or proposals start above $250,000.", quote: null, source: PHOENIX_CODE },
+      { id: "phx-coop", kind: "coop", from: null, above: false, text: "Using another government's contract takes an approved Determination Memo.", quote: "In accordance with Administrative Regulation 3.10, standard competition was waived as a result of an approved Determination Memo based on the following reason: Special Circumstances Alternative Competition.", source: PHOENIX_AGENDA },
+    ],
+    missing: ["The amount where Phoenix starts asking for quotes, and how many.", "The amount where the city council votes.", "The city code itself: its site doesn't allow automated readers, so a person has to open § 43-11."],
+    notes: [],
+  },
+  {
+    agency: "Maricopa County", state: "AZ", entity: "county", metro: "Phoenix", read_on: READ_ON, main: MARICOPA,
+    rules: [
+      { id: "mc-small", kind: "discretion", from: 0, above: false, text: "Purchases under $10,000 are exempt from competition.", quote: "The Maricopa County Procurement Code exempts small purchases of $10,000 or less from the competitive solicitation process.", source: MARICOPA_FAQ },
+      { id: "mc-three", kind: "quotes", from: 10_000, above: false, quotes: 3, text: "From $10,000, the county asks at least three vendors. From $25,000 the quotes are in writing.", quote: "The Procurement Officer shall solicit quotations from at least three vendors, if possible.", source: MARICOPA },
+      { id: "mc-five", kind: "quotes", from: 50_000, above: false, quotes: 5, text: "From $50,000 to $100,000, it asks at least five vendors in writing.", quote: "The Procurement Officer shall solicit written quotations by issuing a Request For Quotations to at least five vendors, if possible.", source: MARICOPA },
+      { id: "mc-formal", kind: "formal", from: 100_000, above: true, text: "Over $100,000, the county uses formal bids or proposals.", quote: "are used for the purchase of goods and services, and construction in excess of $100,000", source: MARICOPA_FAQ },
+      { id: "mc-chief", kind: "approval", from: 0, above: false, who: "Chief procurement officer", text: "The chief procurement officer awards contracts up to $500,000 a year.", quote: "The Chief Procurement Officer shall have the authority to Award Contracts with aggregate annual dollar amounts up to $500,000.", source: MARICOPA },
+      { id: "mc-board", kind: "approval", from: 500_000, above: true, who: "Board of Supervisors", elected: true, text: "Over $500,000, the Board of Supervisors votes.", quote: "The County Board of Supervisors approves all contracts for goods and services in excess of $500,000.", source: MARICOPA_FAQ },
+      { id: "mc-coop", kind: "coop", from: null, above: false, text: "The Board of Supervisors approves each co-op agreement. After that, a purchase under it skips the county's own competition.", quote: "All Cooperative Purchasing agreements entered into, pursuant to Article 10 of this Code, by Maricopa County shall be approved by the Board of Supervisors.", source: MARICOPA },
+    ],
+    missing: ["Which co-op agreements the Board has approved."],
+    notes: ["The code's own text starts quotes at $10,000. The county's web page calls $10,000 itself exempt. Agora follows the code."],
+  },
+];
+
+/** A state rule, for the governments it covers. */
+export interface StateLaw extends PolicyRule {
+  entities: EntityType[] | null;
+  /** Where it only matters on one kind of route. */
+  route?: "coop";
+}
+
+export const STATE_LAW: Record<string, StateLaw[]> = {
+  TX: [
+    { id: "tx-formal-city", kind: "formal", entities: ["municipality"], from: 100_000, above: true, text: "Texas requires a city to take competitive bids above $100,000. It was $50,000 until September 1, 2025.", quote: "Before a municipality may enter into a contract that requires an expenditure of more than $100,000 [ $50,000 ] from one or more municipal funds", source: SB1173 },
+    { id: "tx-formal-county", kind: "formal", entities: ["county"], from: 100_000, above: true, text: "Texas requires a county to take competitive bids above $100,000. It was $50,000 until September 1, 2025.", quote: "Before a county may purchase one or more items under a contract that will require an expenditure exceeding $100,000 [ $50,000 ]", source: SB1173 },
+    { id: "tx-coop", kind: "coop", entities: ["municipality", "county"], route: "coop", from: null, above: false, text: "Buying through a co-op meets the state's bidding rule.", quote: "A local government that purchases goods or services under this subchapter satisfies any state law requiring the local government to seek competitive bids", source: doc("Texas Local Government Code § 271.102(c), as printed in Dallas County's manual", DALLAS_COUNTY.url!, "2022 printing") },
+    { id: "tx-1295", kind: "paperwork", entities: ["municipality", "county"], from: 1_000_000, above: false, text: "The supplier files Form 1295 with the state ethics commission. It is needed at $1 million, and at any amount the governing body votes on.", quote: "regardless of the dollar amount) or that has a value of at least $1 million will require the on-line completion of Form 1295", source: doc("Texas Government Code § 2252.908, as described in Dallas County's manual", DALLAS_COUNTY.url!, "2022 printing") },
+  ],
+  CO: [
+    { id: "co-coop", kind: "coop", entities: null, route: "coop", from: null, above: false, text: "Colorado lets a local government use a co-op as far as its own code and rules allow.", quote: "A local public procurement unit may participate in, sponsor, conduct, or administer a cooperative purchasing agreement for the procurement of any supplies or services as permitted by the procurement code, ordinances, and rules of such local public procurement unit.", source: doc("C.R.S. § 24-110-201(5)", "https://content.leg.colorado.gov/sites/default/files/images/olls/crs2024-title-24.pdf", "2024 edition") },
+  ],
+  AZ: [
+    { id: "az-formal-county", kind: "formal", entities: ["county"], from: 10_000, above: true, text: "Arizona starts a county's sealed bids above $10,000, or above $100,000 where its board has adopted the state's figure.", quote: "having an estimated cost in excess of ten thousand dollars per transaction, or the aggregate dollar amount provided for in section 41-2535, if pursuant to section 41-2501, subsection C the board of supervisors adopts the aggregate dollar amount", source: doc("A.R.S. § 11-254.01", "https://www.azleg.gov/ars/11/00254-01.htm", null) },
+    { id: "az-coop", kind: "coop", entities: null, route: "coop", from: null, above: false, text: "Arizona allows co-op purchasing. Each government still answers for its own compliance.", quote: "This section does not abrogate the responsibility of each public procurement unit to ensure compliance with procurement laws that apply to the particular public procurement", source: doc("A.R.S. § 41-2632", "https://www.azleg.gov/ars/41/02632.htm", null) },
+    { id: "az-cancel", kind: "paperwork", entities: null, from: 0, above: false, text: "The contract can be cancelled within three years over a conflict of interest, and says so.", quote: "within three years after its execution, cancel any contract, without penalty or further obligation", source: doc("A.R.S. § 38-511", "https://www.azleg.gov/ars/38/00511.htm", null) },
+    { id: "az-everify", kind: "paperwork", entities: null, from: 0, above: false, text: "The contract carries the supplier's warranty that it follows federal immigration law and uses E-Verify.", quote: "each contractor and subcontractor warrants their compliance with all federal immigration laws and regulations that relate to their employees", source: doc("A.R.S. § 41-4401", "https://www.azleg.gov/ars/41/04401.htm", null) },
+    { id: "az-israel", kind: "paperwork", entities: null, from: 100_000, above: false, text: "At $100,000 or more, a supplier with ten or more employees certifies in writing that it isn't boycotting Israel.", quote: "A public entity may not enter into a contract with a value of $100,000 or more with a company", source: doc("A.R.S. § 35-393.01", "https://www.azleg.gov/ars/35/00393-01.htm", null) },
+  ],
+};
+
+const plain = (s: string) => s.toLowerCase().replace(/^(the )?(city and county|city|town|county) of /, "").replace(/[^a-z ]/g, "").replace(/\s+/g, " ").trim();
+
+/** The held policy for a government, by its name and state together: there is a Dallas County in five states. */
+export function heldPolicy(b: Partial<Pick<Buyer, "name" | "state">> | null | undefined): LocalPolicy | null {
+  if (!b?.name || !b.state) return null;
+  const county = /\bcounty\b/i.test(b.name) && !/^city and county/i.test(b.name);
+  return LOCAL_POLICIES.find((p) => p.state === b.state && (p.entity === "county") === county && plain(p.agency) === plain(b.name!)) ?? null;
+}
+
+export const stateLaw = (state: string | null | undefined, entity: EntityType): StateLaw[] => (STATE_LAW[state ?? ""] ?? []).filter((r) => !r.entities || r.entities.includes(entity));

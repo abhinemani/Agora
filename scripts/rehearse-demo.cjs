@@ -6,7 +6,7 @@ const B = args.find((a) => !a.startsWith('--')) || 'http://localhost:3000';
 const range = (args.find((a) => a.startsWith('--steps=')) || '').match(/=(\d+)-(\d+)$/);
 if (!range && args.some((a) => a.startsWith('--steps'))) { console.error('Write the range as --steps=18-25.'); process.exit(1); }
 const ONLY = args.includes('--easy') ? new Set([18, 20, 22]) : range ? { has: (n) => n >= +range[1] && n <= +range[2] } : null;
-// Runs the README demo path (steps 1–28) in a real browser against a running
+// Runs the README demo path (steps 1–29) in a real browser against a running
 // server and reports PASS/FAIL per step. Usage: npm run build && npm start, then
 // node scripts/rehearse-demo.cjs [base-url]. Failure screenshots go to ./rehearsal/.
 const OUT = require('path').join(process.cwd(), 'rehearsal') + '/';
@@ -407,6 +407,27 @@ require('fs').mkdirSync(OUT, { recursive: true });
     await p.locator('[data-brief] h1:has-text("Confirm the money is available")').waitFor({ timeout: 30000 });
     await p.reload(); await p.locator('[data-brief]').waitFor({ timeout: 60000 });
     return 'one question asked, an email with the cost, a draft with the document attached, a Word file with an edit in it, and a rewrite for finance';
+  });
+
+  await step(29, 'PB-4: the rules on a purchase, layer by layer, and a policy read and looked over', async () => {
+    await p.goto(B + '/rules?for=Dallas%20County&state=TX&amount=75000&coop=1&grant=0'); const answer = p.locator('[data-rules-answer]');
+    await answer.locator('text=Commissioners Court').waitFor({ timeout: 60000 });
+    for (const re of [/The contract covers the bidding/, /The stricter figure governs/, /doesn't replace the vote/, /Form 1295/, /not customers/]) if (!re.test(await p.locator('main').innerText())) throw new Error(`the page is missing ${re}`);
+    await p.locator('details:has-text("Read the words") summary').first().click(); await p.locator('blockquote:has-text("formal competitive solicitation")').first().waitFor({ timeout: 10000 });
+    await p.locator('#rules-amount').fill('20000'); await p.locator('[role=group]:has-text("co-op contract") button:has-text("No")').click();
+    await answer.locator('h2:text-is("Quotes")').waitFor({ timeout: 10000 });
+    if (!/amount=20000&coop=0/.test(p.url())) throw new Error('the address does not hold the question');
+    // Without a model on this server, the reading is stood in for: what the page does with one is what is tested.
+    const words = 'Any purchase exceeding $15,000 shall be made by sealed competitive bids.';
+    const policy = { agency: 'Dallas County', state: 'TX', read_on: '2026-12-25', missing: ['The amount where quotes start.'], notes: [], rules: [{ id: 'read-1', kind: 'formal', from: 15000, above: true, text: 'Over $15,000, the policy calls for a formal bid or proposal.', quote: words, source: { label: 'Pasted text', url: null, dated: null, how: 'upload' } }] };
+    await p.route('**/api/rules', (r) => r.fulfill({ status: 202, json: { job: 'x' } })); await p.route('**/api/rules?job=*', (r) => r.fulfill({ json: { status: 'done', result: { reading: 'x', policy, log_id: null } } }));
+    await p.route('**/api/state*', async (r) => { const res = await r.fetch(); r.fulfill({ response: res, json: { ...(await res.json()), llm: true } }); });
+    try {
+      await p.reload(); await p.locator('button:has-text("Attach or paste one")').click(); await p.locator('#policy-text').fill(words); await p.locator('button:text-is("Read it")').click();
+      await answer.locator('h2:text-is("A formal bid")').waitFor({ timeout: 20000 });
+      if (!(await p.locator('#read').innerText()).includes(words)) throw new Error('the reading does not show its words');
+    } finally { await p.unroute('**/api/rules'); await p.unroute('**/api/rules?job=*'); await p.unroute('**/api/state*'); }
+    return 'state, county and co-op rules laid out with their sources, and a pasted policy changed the answer';
   });
 
   console.log('page errors:', [...new Set(errors)].slice(0, 8));

@@ -23,6 +23,8 @@ interface Store {
   user: Account | null;
   /** Open the sign-in dialog. `reason` finishes the sentence "Create a free account to ...". */
   askToSignIn: (reason?: string) => void;
+  /** Ask for an account and wait: true once the person is signed in, so the step they started can finish. */
+  signInFirst: (reason: string) => Promise<boolean>;
   /** What to tell someone who just made an account, until they close it. */
   welcome: string | null;
   setWelcome: (text: string | null) => void;
@@ -182,7 +184,7 @@ export function StoreProvider({ children }: { children: React.ReactNode }) {
   const fresh = db && seen !== null ? Math.max(0, db.revenue.length - seen) : 0;
 
   return (
-    <Ctx.Provider value={{ db, ops, llm, user, askToSignIn, welcome, setWelcome, signOut, role, setRole, refresh, act, ledgerOpen, setLedgerOpen, fresh, showEarn, setShowEarn }}>
+    <Ctx.Provider value={{ db, ops, llm, user, askToSignIn, signInFirst, welcome, setWelcome, signOut, role, setRole, refresh, act, ledgerOpen, setLedgerOpen, fresh, showEarn, setShowEarn }}>
       <AuthCtx.Provider value={{ prompt, finish }}>{children}</AuthCtx.Provider>
     </Ctx.Provider>
   );

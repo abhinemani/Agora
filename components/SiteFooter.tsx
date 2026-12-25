@@ -6,7 +6,7 @@ import { useTotals } from "./totals";
 
 const COLUMNS: { title: string; links: [href: string, label: string][] }[] = [
   { title: "Buying", links: [["/dive", "Shopper tools"], ["/browse", "Browse products"], ["/programs", "Programs"], ["/guide", "Guide"]] },
-  { title: "For agencies", links: [["/marketplaces", "City marketplaces"], ["/marketplaces/riverbend", "Riverbend's marketplace (demo)"], ["/rules", "Find your buying rules"], ["/procurement/setup", "Set buying rules"]] },
+  { title: "For agencies", links: [["/marketplaces", "City marketplaces"], ["/marketplaces/riverbend", "Riverbend's marketplace (demo)"], ["/rules", "Find your buying rules"], ["/examples", "Worked examples"], ["/procurement/setup", "Set buying rules"]] },
   { title: "For suppliers", links: [["/storefronts", "Storefronts"], ["/contracts/upload?as=supplier", "Add a contract"]] },
 ];
 

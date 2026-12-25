@@ -419,6 +419,10 @@ require('fs').mkdirSync(OUT, { recursive: true });
   });
 
   await step(29, 'PB-4: the rules on a purchase, layer by layer, and a policy read and looked over', async () => {
+    // The worked examples: one opens as a memo that says it is an example.
+    await p.goto(B + '/examples'); if (await p.locator('[data-example]').count() !== 6) throw new Error('six examples expected');
+    await p.locator('[data-example=dallas-county]').click(); await p.locator('[data-example-note]:has-text("not a real request")').waitFor({ timeout: 30000 });
+    if (!/by vote/.test(await p.locator('[data-memo]').first().innerText())) throw new Error('the Dallas County memo names no vote');
     await p.goto(B + '/rules?for=Dallas%20County&state=TX&amount=75000&coop=1&grant=0'); const answer = p.locator('[data-rules-answer]');
     await answer.locator('text=Commissioners Court').waitFor({ timeout: 60000 });
     for (const re of [/The contract covers the bidding/, /The stricter figure governs/, /doesn't replace the vote/, /Form 1295/, /not customers/]) if (!re.test(await p.locator('main').innerText())) throw new Error(`the page is missing ${re}`);

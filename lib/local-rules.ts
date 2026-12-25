@@ -68,8 +68,8 @@ export const LOCAL_POLICIES: LocalPolicy[] = [
       { id: "den-council", kind: "approval", from: 500_000, above: false, who: "City council", elected: true, text: "Purchase orders of $500,000 or more need the city council.", quote: "Purchase Orders of $500,000 or more must also receive City Council approval.", source: DENVER_XO8 },
       { id: "den-coop", kind: "coop", from: null, above: false, text: "On another government's contract, the buyer has to show the prices and terms are fair, keep a copy of the contract, and follow the same approvals.", quote: "the Buyer must establish that the prices being paid and the terms and conditions are fair and reasonable and that use of the existing contract is in the City’s best interest", source: DENVER },
     ],
-    missing: ["Denver's bid threshold in force today, from the city code itself.", "How many quotes an informal competition takes."],
-    notes: ["In January 2025 the council had a proposal to raise the formal-bid figure from $50,000 to $150,000. Agora hasn't found whether it passed, so it uses the lower one."],
+    missing: ["Denver's bid threshold for goods in force today, from the city code itself.", "How many quotes an informal competition for goods takes.", "Whether the April 2025 memo that gives the $500,000 council figure was reissued under the November 2025 order."],
+    notes: ["These figures are for goods bought through General Services. For other contracts, such as an agency's own service contracts, Executive Order 8 (November 2025) asks for no competition up to $25,000, at least three written requests up to $150,000, and a formal process above that.", "In January 2025 the council had a proposal to raise the formal-bid figure from $50,000 to $150,000. Agora hasn't found whether it passed for goods, so it uses the lower one."],
   },
   {
     agency: "City of Aurora", state: "CO", entity: "municipality", metro: "Denver", read_on: READ_ON, main: AURORA,

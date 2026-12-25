@@ -1,0 +1,1885 @@
+[
+ {
+  "slug": "dallas-county",
+  "metro": "Dallas",
+  "government": "Dallas County",
+  "state": "TX",
+  "teaches": "The bid is already done, and the elected court still has to vote.",
+  "packet": {
+   "request": {
+    "id": "req_001",
+    "words": "80 copiers for the justice of the peace courts",
+    "item": "copiers",
+    "quantity": 80,
+    "needed_by": null,
+    "department": "Justice of the Peace courts",
+    "made_at": "2026-12-25T04:20:37.545Z",
+    "funding": "no",
+    "details": {
+     "from": "Example requester",
+     "department": "Justice of the Peace courts",
+     "purpose": "Replaces desktop copiers that are out of service life",
+     "needed_by": "June 1, 2027",
+     "deliver_to": null,
+     "account_code": null
+    }
+   },
+   "agency": {
+    "name": "Dallas County",
+    "state": "TX"
+   },
+   "made_by": null,
+   "verdict": {
+    "kind": "purchasing",
+    "label": "Goes to purchasing",
+    "join": null,
+    "cover": "open",
+    "total": 59440,
+    "reason": "$59,440 is over the amount staff can order on their own. Canon USA's Sourcewell 112124-CAN covers it, so purchasing may not need a new bid.",
+    "rule": "At $50,000 or more, the manual asks for a formal solicitation.",
+    "rule_basis": "Read by Agora from the agency's published documents on December 25, 2026. Not legal advice.",
+    "approver": "Commissioners Court",
+    "next": [
+     "Purchasing confirms the contract can carry an order this size, then places it."
+    ],
+    "notes": [],
+    "state_warnings": []
+   },
+   "route": {
+    "headline": "This order needs a purchase order.",
+    "title": "Buy from Canon USA with a PO",
+    "why": "Published price of $743 each on Sourcewell 112124-CAN (April 2026).",
+    "needed": "A PO and approval",
+    "supplier": "Canon USA",
+    "contract": "Sourcewell 112124-CAN",
+    "total": 59440,
+    "lines": [
+     {
+      "title": "imageFORCE 1440F",
+      "sku": "7188C001AA",
+      "quantity": 80,
+      "unit": "each",
+      "unit_price": 743,
+      "amount": 59440
+     }
+    ]
+   },
+   "others": [
+    {
+     "label": "Get a quote through BuyBoard (Texas) and Sourcewell",
+     "why": "No price on file, so it starts with a quote.",
+     "href": "#coops"
+    },
+    {
+     "label": "Ask purchasing about E&I Cooperative Services",
+     "why": "The agency isn't on that program yet.",
+     "href": "#coops"
+    }
+   ],
+   "map": {
+    "method": "The contract covers the bidding",
+    "why": "$59,440 on a contract already bid, so Dallas County's own competition isn't repeated.",
+    "approver": "Commissioners Court",
+    "approver_known": true,
+    "vote": true,
+    "lines": [
+     {
+      "layer": "agency",
+      "id": "dc-formal",
+      "label": "What it would need off contract",
+      "status": "info",
+      "text": "At $50,000 or more, the manual asks for a formal solicitation.",
+      "source": {
+       "label": "Dallas County Purchasing Manual, September 7, 2022",
+       "url": "https://www.dallascounty.org/Assets/uploads/docs/purchasing/Purchasing-Manual-Revised-2022.pdf",
+       "quote": "$50,000 and above. Procurement requires exceeding $50,000 requires a formal competitive solicitation."
+      }
+     },
+     {
+      "layer": "agency",
+      "id": "dc-coop",
+      "label": "Using a co-op",
+      "status": "needed",
+      "text": "The county may use a co-op once the Commissioners Court has approved an interlocal contract with it.",
+      "source": {
+       "label": "Dallas County Purchasing Manual, September 7, 2022",
+       "url": "https://www.dallascounty.org/Assets/uploads/docs/purchasing/Purchasing-Manual-Revised-2022.pdf",
+       "quote": "may be procured through a Cooperative Purchasing Program (such as the TASB Buy Board) if the Commissioners Court has approved an Interlocal Contract with the Cooperative Purchasing Program"
+      }
+     },
+     {
+      "layer": "state",
+      "id": "tx-formal-county",
+      "label": "Competitive bids",
+      "status": "met",
+      "text": "Texas requires a county to take competitive bids above $100,000. It was $50,000 until September 1, 2025. This purchase is under it.",
+      "source": {
+       "label": "Texas S.B. 1173 (2025), in effect September 1, 2025",
+       "url": "https://capitol.texas.gov/tlodocs/89R/billtext/html/SB01173F.htm",
+       "quote": "Before a county may purchase one or more items under a contract that will require an expenditure exceeding $100,000 [ $50,000 ]"
+      }
+     },
+     {
+      "layer": "state",
+      "id": "tx-coop",
+      "label": "Buying through a co-op",
+      "status": "met",
+      "text": "Buying through a co-op meets the state's bidding rule.",
+      "source": {
+       "label": "Texas Local Government Code § 271.102(c), as printed in Dallas County's manual, 2022 printing",
+       "url": "https://www.dallascounty.org/Assets/uploads/docs/purchasing/Purchasing-Manual-Revised-2022.pdf",
+       "quote": "A local government that purchases goods or services under this subchapter satisfies any state law requiring the local government to seek competitive bids"
+      }
+     },
+     {
+      "layer": "contract",
+      "id": "check-open",
+      "label": "Open to Dallas County",
+      "status": "met",
+      "text": "Sourcewell members; eligibility not independently verified.",
+      "source": {
+       "label": "Sourcewell's public contract record",
+       "url": null,
+       "quote": null
+      }
+     },
+     {
+      "layer": "contract",
+      "id": "check-competed",
+      "label": "Competitively awarded",
+      "status": "confirm",
+      "text": "Listed as awarded by Sourcewell. No document on file can be read for this.",
+      "source": null
+     },
+     {
+      "layer": "contract",
+      "id": "check-shared",
+      "label": "Cooperative or piggyback language",
+      "status": "confirm",
+      "text": "No document on file can be read for this.",
+      "source": null
+     },
+     {
+      "layer": "contract",
+      "id": "check-term",
+      "label": "In term",
+      "status": "met",
+      "text": "Runs to January 10, 2029.",
+      "source": {
+       "label": "Sourcewell's public contract record",
+       "url": null,
+       "quote": null
+      }
+     },
+     {
+      "layer": "contract",
+      "id": "check-state",
+      "label": "Texas's rule",
+      "status": "met",
+      "text": "Open: express statute, light conditions.",
+      "source": {
+       "label": "Agora's state research, 2026-11-13. Not legal advice",
+       "url": "/data",
+       "quote": "Express, LGC § 271.102; Gov't Code § 791.025 [mirror]"
+      }
+     },
+     {
+      "layer": "money",
+      "id": "money-no",
+      "label": "Grant or federal money",
+      "status": "met",
+      "text": "None. The federal rules don't apply.",
+      "source": null
+     },
+     {
+      "layer": "approval",
+      "id": "dc-court",
+      "label": "Commissioners Court",
+      "status": "needed",
+      "text": "A co-op purchase over $50,000 needs a Commissioners Court vote.",
+      "source": {
+       "label": "Dallas County Purchasing Manual, September 7, 2022",
+       "url": "https://www.dallascounty.org/Assets/uploads/docs/purchasing/Purchasing-Manual-Revised-2022.pdf",
+       "quote": "Offices and Departments utilizing Cooperative Contracts through the Purchasing Department exceeding $50,000 will require Commissioners Court approval."
+      }
+     },
+     {
+      "layer": "paperwork",
+      "id": "dc-pricing",
+      "label": "Written pricing",
+      "status": "needed",
+      "text": "Every requisition carries written pricing.",
+      "source": {
+       "label": "Dallas County Purchasing Manual, September 7, 2022",
+       "url": "https://www.dallascounty.org/Assets/uploads/docs/purchasing/Purchasing-Manual-Revised-2022.pdf",
+       "quote": "Regardless of the value of items requested, all requisitions and purchase orders must have supporting pricing documentation."
+      }
+     },
+     {
+      "layer": "paperwork",
+      "id": "tx-1295",
+      "label": "Form 1295",
+      "status": "needed",
+      "text": "The supplier files Form 1295 with the state ethics commission. It is needed at $1 million, and at any amount the governing body votes on.",
+      "source": {
+       "label": "Texas Government Code § 2252.908, as described in Dallas County's manual, 2022 printing",
+       "url": "https://www.dallascounty.org/Assets/uploads/docs/purchasing/Purchasing-Manual-Revised-2022.pdf",
+       "quote": "regardless of the dollar amount) or that has a value of at least $1 million will require the on-line completion of Form 1295"
+      }
+     }
+    ],
+    "overlaps": [
+     "Dallas County starts formal bids at $50,000, and the state at $100,000. The stricter figure governs, so $50,000 applies until Dallas County changes it.",
+     "The co-op contract can stand in for Dallas County's own bid. It doesn't replace the vote: the Commissioners Court still approves.",
+     "The manual was last changed in 2022, before the state raised its own figure to $100,000. The county may have followed since."
+    ],
+    "missing": [
+     "How many quotes the county wants from $3,001 to $49,999.",
+     "Which co-ops the Commissioners Court has approved a contract with."
+    ]
+   },
+   "quotes_needed": null,
+   "price_basis": "Published price",
+   "looked": [
+    "The agency's own contracts: none covers it",
+    "Priced products and suppliers in Agora: none matches",
+    "State contracts: none covers it",
+    "Co-op contracts: 16 matches",
+    "Contracts closed to the agency: none found",
+    "Local suppliers: none on file for it"
+   ],
+   "rules_basis": "Read by Agora from the agency's published documents on December 25, 2026. Not legal advice.",
+   "sources": [
+    {
+     "n": 1,
+     "label": "BuyBoard (Texas) 813-26 · Fujifilm North America",
+     "href": "/contracts/con_2dd533bd910c9130fe88"
+    },
+    {
+     "n": 2,
+     "label": "Sourcewell 112124-CAN · Canon USA",
+     "href": "/contracts/con_d518c625592a58264638"
+    },
+    {
+     "n": 3,
+     "label": "E&I Cooperative Services EI00382 · Marco Technologies, LLC",
+     "href": "/contracts/con_968208222879e86bce6b"
+    },
+    {
+     "n": 4,
+     "label": "E&I Cooperative Services EI00383 · Xerox Corporation",
+     "href": "/contracts/con_2185c4018ce47854208a"
+    }
+   ],
+   "unknowns": [
+    "What this will cost. No price file is loaded for BuyBoard (Texas), Sourcewell and E&I Cooperative Services.",
+    "Whether BuyBoard (Texas) 813-26, Sourcewell 112124-CAN, E&I Cooperative Services EI00382 and E&I Cooperative Services EI00383 are current. They are research leads: confirm the term with purchasing before ordering."
+   ],
+   "check": {
+    "contract_id": "con_d518c625592a58264638",
+    "contract": "Sourcewell 112124-CAN",
+    "supplier": "Canon USA",
+    "documents": 0,
+    "lines": [
+     {
+      "id": "open",
+      "label": "Open to Dallas County",
+      "answer": "yes",
+      "text": "Sourcewell members; eligibility not independently verified.",
+      "source": {
+       "label": "Sourcewell's public contract record",
+       "url": null,
+       "quote": null
+      }
+     },
+     {
+      "id": "competed",
+      "label": "Competitively awarded",
+      "answer": "unconfirmed",
+      "text": "Listed as awarded by Sourcewell. No document on file can be read for this.",
+      "source": null
+     },
+     {
+      "id": "shared",
+      "label": "Cooperative or piggyback language",
+      "answer": "unconfirmed",
+      "text": "No document on file can be read for this.",
+      "source": null
+     },
+     {
+      "id": "term",
+      "label": "In term",
+      "answer": "yes",
+      "text": "Runs to January 10, 2029.",
+      "source": {
+       "label": "Sourcewell's public contract record",
+       "url": null,
+       "quote": null
+      }
+     },
+     {
+      "id": "state",
+      "label": "Texas's rule",
+      "answer": "yes",
+      "text": "Open: express statute, light conditions.",
+      "source": {
+       "label": "Agora's state research, 2026-11-13. Not legal advice",
+       "url": "/data",
+       "quote": "Express, LGC § 271.102; Gov't Code § 791.025 [mirror]"
+      }
+     }
+    ],
+    "fee": {
+     "status": "not_published",
+     "text": "Not published",
+     "detail": null,
+     "rate": null,
+     "source": null
+    }
+   },
+   "federal": null,
+   "purchasing": null,
+   "similar": null,
+   "agreement": null,
+   "quotes": null,
+   "drafts": [
+    {
+     "kind": "requisition",
+     "written_by": "template",
+     "title": "Requisition",
+     "text": "REQUISITION\n\nAgency: Dallas County, TX\nRequested by: Example requester, Justice of the Peace courts\nDate: December 25, 2026\nNeeded by: June 1, 2027\nDeliver to: [Address]\n\nItems\n  - 80 × imageFORCE 1440F (7188C001AA) at $743 / each: $59,440\n  Total: $59,440\n\nSupplier: Canon USA\nContract: Sourcewell 112124-CAN\nPrice basis: Published price\nPaid from grant or federal money: No\nAccount code: [Account code]\n\nRule: At $50,000 or more, the manual asks for a formal solicitation.\nApprover: Commissioners Court\n\nRequested by (signature): ____________________    Date: __________\nApproved by (signature):  ____________________    Date: __________",
+     "label": "Requisition"
+    },
+    {
+     "kind": "memo",
+     "written_by": "template",
+     "title": "Purchase justification memo",
+     "text": "MEMORANDUM\n\nTo: Purchasing, Dallas County\nFrom: Example requester, Justice of the Peace courts\nDate: December 25, 2026\nSubject: 80 copiers\n\n1. Decision needed\n  Approve 80 copiers from Canon USA on Sourcewell 112124-CAN for $59,440.\n  Goes to purchasing. $59,440 is over the amount staff can order on their own. Canon USA's Sourcewell 112124-CAN covers it, so purchasing may not need a new bid.\n\n2. The purchase\n  What it's for: Replaces desktop copiers that are out of service life\n  Supplier: Canon USA\n  Contract: Sourcewell 112124-CAN\n  Price basis: Published price\n  Needed by: June 1, 2027\n  Deliver to: [Deliver to]\n  Grant or federal money: No\n  Account code: [Account code]\n  Total: $59,440\n\n3. Before anything is ordered\n  - Using a co-op: The county may use a co-op once the Commissioners Court has approved an interlocal contract with it.\n  - Written pricing: Every requisition carries written pricing.\n  - Form 1295: The supplier files Form 1295 with the state ethics commission. It is needed at $1 million, and at any amount the governing body votes on.\n  - Competitively awarded: Listed as awarded by Sourcewell. No document on file can be read for this.\n  - Cooperative or piggyback language: No document on file can be read for this.\n\n4. Options considered\n  - Get a quote through BuyBoard (Texas) and Sourcewell. No price on file, so it starts with a quote.\n  - Ask purchasing about E&I Cooperative Services. The agency isn't on that program yet.\n\n5. What is not known\n  - From the requester: deliver to, account code.\n  - What this will cost. No price file is loaded for BuyBoard (Texas), Sourcewell and E&I Cooperative Services.\n  - Whether BuyBoard (Texas) 813-26, Sourcewell 112124-CAN, E&I Cooperative Services EI00382 and E&I Cooperative Services EI00383 are current. They are research leads: confirm the term with purchasing before ordering.\n  - How many quotes the county wants from $3,001 to $49,999.\n  - Which co-ops the Commissioners Court has approved a contract with.",
+     "label": "Justification memo"
+    }
+   ],
+   "built_at": "2026-12-25T04:20:39.041Z"
+  }
+ },
+ {
+  "slug": "city-of-dallas",
+  "metro": "Dallas",
+  "government": "City of Dallas",
+  "state": "TX",
+  "teaches": "The price is in hand, and one question about the city's own rules is left.",
+  "packet": {
+   "request": {
+    "id": "req_002",
+    "words": "60 picnic tables for neighborhood parks",
+    "item": "picnic tables",
+    "quantity": 60,
+    "needed_by": null,
+    "department": "Park and Recreation",
+    "made_at": "2026-12-25T04:20:39.049Z",
+    "funding": "no",
+    "details": {
+     "from": "Example requester",
+     "department": "Park and Recreation",
+     "purpose": "Replaces broken tables in neighborhood parks",
+     "needed_by": "April 15, 2027",
+     "deliver_to": null,
+     "account_code": null
+    }
+   },
+   "agency": {
+    "name": "City of Dallas",
+    "state": "TX"
+   },
+   "made_by": null,
+   "verdict": {
+    "kind": "act_first",
+    "label": "Purchasing needs to act first",
+    "join": null,
+    "cover": "open",
+    "total": 42408,
+    "reason": "BCI Burke Company, LLC's OMNIA Partners R220201 covers this at $42,408. Agora hasn't read what Dallas' own rules say about co-ops.",
+    "rule": "Dallas's formal bids start at over $100,000, and a contract already in place covers this order.",
+    "rule_basis": "Read by Agora from the agency's published documents on December 25, 2026. Not legal advice.",
+    "approver": "Purchasing",
+    "next": [
+     "Purchasing confirms that a co-op contract can be used, and who approves the order.",
+     "Then the order goes ahead at $42,408."
+    ],
+    "notes": [],
+    "state_warnings": []
+   },
+   "route": {
+    "headline": "This order needs a purchase order.",
+    "title": "Buy from BCI Burke Company, LLC with a PO",
+    "why": "Contract net price of $706.80 each on OMNIA Partners R220201 (Burke 2027 price list (OMNIA net prices)).",
+    "needed": "A PO and approval",
+    "supplier": "BCI Burke Company, LLC",
+    "contract": "OMNIA Partners R220201",
+    "total": 42408,
+    "lines": [
+     {
+      "title": "Burke Picnic Table 6ft (part 580-0158)",
+      "sku": "580-0158",
+      "quantity": 60,
+      "unit": "each",
+      "unit_price": 706.8,
+      "amount": 42408
+     }
+    ]
+   },
+   "others": [
+    {
+     "label": "Quotes from suppliers that sell it",
+     "why": "Works only if the total stays under the formal-bid threshold."
+    },
+    {
+     "label": "A new solicitation",
+     "why": "The slowest route: for when nothing already in place fits.",
+     "href": "/solicitations/new?request=req_002"
+    }
+   ],
+   "map": {
+    "method": "Order from the contract",
+    "why": "$42,408 on a contract already bid, so Dallas's own competition isn't repeated.",
+    "approver": "Purchasing",
+    "approver_known": false,
+    "vote": false,
+    "lines": [
+     {
+      "layer": "agency",
+      "id": "dallas-hub",
+      "label": "What it would need off contract",
+      "status": "info",
+      "text": "Over $3,000 and under $100,000, a Texas city contacts at least two historically underutilized businesses.",
+      "source": {
+       "label": "Texas S.B. 1173 (2025), in effect September 1, 2025",
+       "url": "https://capitol.texas.gov/tlodocs/89R/billtext/html/SB01173F.htm",
+       "quote": "A municipality, in making an expenditure of more than $3,000 but less than $100,000 [ $50,000 ], shall contact at least two historically underutilized businesses on a rotating basis"
+      }
+     },
+     {
+      "layer": "agency",
+      "id": "coop-unread",
+      "label": "Using a co-op",
+      "status": "confirm",
+      "text": "Agora hasn't read what Dallas's own rules say about co-ops.",
+      "source": null
+     },
+     {
+      "layer": "state",
+      "id": "tx-formal-city",
+      "label": "Competitive bids",
+      "status": "met",
+      "text": "Texas requires a city to take competitive bids above $100,000. It was $50,000 until September 1, 2025. This purchase is under it.",
+      "source": {
+       "label": "Texas S.B. 1173 (2025), in effect September 1, 2025",
+       "url": "https://capitol.texas.gov/tlodocs/89R/billtext/html/SB01173F.htm",
+       "quote": "Before a municipality may enter into a contract that requires an expenditure of more than $100,000 [ $50,000 ] from one or more municipal funds"
+      }
+     },
+     {
+      "layer": "state",
+      "id": "tx-coop",
+      "label": "Buying through a co-op",
+      "status": "met",
+      "text": "Buying through a co-op meets the state's bidding rule.",
+      "source": {
+       "label": "Texas Local Government Code § 271.102(c), as printed in Dallas County's manual, 2022 printing",
+       "url": "https://www.dallascounty.org/Assets/uploads/docs/purchasing/Purchasing-Manual-Revised-2022.pdf",
+       "quote": "A local government that purchases goods or services under this subchapter satisfies any state law requiring the local government to seek competitive bids"
+      }
+     },
+     {
+      "layer": "contract",
+      "id": "check-open",
+      "label": "Open to City of Dallas",
+      "status": "met",
+      "text": "OMNIA Partners members; eligibility not independently verified.",
+      "source": {
+       "label": "OMNIA Partners's public contract record",
+       "url": null,
+       "quote": null
+      }
+     },
+     {
+      "layer": "contract",
+      "id": "check-competed",
+      "label": "Competitively awarded",
+      "status": "confirm",
+      "text": "Listed as awarded by Region 4 Education Service Center. No document on file can be read for this.",
+      "source": null
+     },
+     {
+      "layer": "contract",
+      "id": "check-shared",
+      "label": "Cooperative or piggyback language",
+      "status": "confirm",
+      "text": "No document on file can be read for this.",
+      "source": null
+     },
+     {
+      "layer": "contract",
+      "id": "check-term",
+      "label": "In term",
+      "status": "met",
+      "text": "Runs to April 30, 2027.",
+      "source": {
+       "label": "OMNIA Partners's public contract record",
+       "url": null,
+       "quote": null
+      }
+     },
+     {
+      "layer": "contract",
+      "id": "check-state",
+      "label": "Texas's rule",
+      "status": "met",
+      "text": "Open: express statute, light conditions.",
+      "source": {
+       "label": "Agora's state research, 2026-11-13. Not legal advice",
+       "url": "/data",
+       "quote": "Express, LGC § 271.102; Gov't Code § 791.025 [mirror]"
+      }
+     },
+     {
+      "layer": "money",
+      "id": "money-no",
+      "label": "Grant or federal money",
+      "status": "met",
+      "text": "None. The federal rules don't apply.",
+      "source": null
+     },
+     {
+      "layer": "approval",
+      "id": "approval-unread",
+      "label": "Approval",
+      "status": "confirm",
+      "text": "Agora hasn't found who approves a $42,408 purchase at Dallas. Purchasing can say.",
+      "source": null
+     }
+    ],
+    "overlaps": [],
+    "missing": [
+     "Dallas's internal rules on quotes under $100,000 (Administrative Directive 4-05). They may ask for more than state law does."
+    ]
+   },
+   "quotes_needed": 2,
+   "price_basis": "Contract net price",
+   "looked": [
+    "The agency's own contracts: none covers it",
+    "Priced products and suppliers in Agora: none matches",
+    "State contracts: none covers it",
+    "Co-op contracts: none covers it",
+    "Contracts closed to the agency: none found",
+    "Local suppliers: none on file for it"
+   ],
+   "rules_basis": "Read by Agora from the agency's published documents on December 25, 2026. Not legal advice.",
+   "sources": [
+    {
+     "n": null,
+     "label": "OMNIA Partners R220201 · BCI Burke Company, LLC",
+     "href": "/contracts/con_9b233efa299ec7537745"
+    }
+   ],
+   "unknowns": [],
+   "check": {
+    "contract_id": "con_9b233efa299ec7537745",
+    "contract": "OMNIA Partners R220201",
+    "supplier": "BCI Burke Company, LLC",
+    "documents": 0,
+    "lines": [
+     {
+      "id": "open",
+      "label": "Open to City of Dallas",
+      "answer": "yes",
+      "text": "OMNIA Partners members; eligibility not independently verified.",
+      "source": {
+       "label": "OMNIA Partners's public contract record",
+       "url": null,
+       "quote": null
+      }
+     },
+     {
+      "id": "competed",
+      "label": "Competitively awarded",
+      "answer": "unconfirmed",
+      "text": "Listed as awarded by Region 4 Education Service Center. No document on file can be read for this.",
+      "source": null
+     },
+     {
+      "id": "shared",
+      "label": "Cooperative or piggyback language",
+      "answer": "unconfirmed",
+      "text": "No document on file can be read for this.",
+      "source": null
+     },
+     {
+      "id": "term",
+      "label": "In term",
+      "answer": "yes",
+      "text": "Runs to April 30, 2027.",
+      "source": {
+       "label": "OMNIA Partners's public contract record",
+       "url": null,
+       "quote": null
+      }
+     },
+     {
+      "id": "state",
+      "label": "Texas's rule",
+      "answer": "yes",
+      "text": "Open: express statute, light conditions.",
+      "source": {
+       "label": "Agora's state research, 2026-11-13. Not legal advice",
+       "url": "/data",
+       "quote": "Express, LGC § 271.102; Gov't Code § 791.025 [mirror]"
+      }
+     }
+    ],
+    "fee": {
+     "status": "not_published",
+     "text": "Not published",
+     "detail": null,
+     "rate": null,
+     "source": null
+    }
+   },
+   "federal": null,
+   "purchasing": null,
+   "similar": null,
+   "agreement": null,
+   "quotes": null,
+   "drafts": [
+    {
+     "kind": "requisition",
+     "written_by": "template",
+     "title": "Requisition",
+     "text": "REQUISITION\n\nAgency: City of Dallas, TX\nRequested by: Example requester, Park and Recreation\nDate: December 25, 2026\nNeeded by: April 15, 2027\nDeliver to: [Address]\n\nItems\n  - 60 × Burke Picnic Table 6ft (part 580-0158) (580-0158) at $706.80 / each: $42,408\n  Total: $42,408\n\nSupplier: BCI Burke Company, LLC\nContract: OMNIA Partners R220201\nPrice basis: Contract net price\nPaid from grant or federal money: No\nAccount code: [Account code]\n\nRule: Dallas's formal bids start at over $100,000, and a contract already in place covers this order.\nApprover: Purchasing\n\nRequested by (signature): ____________________    Date: __________\nApproved by (signature):  ____________________    Date: __________",
+     "label": "Requisition"
+    },
+    {
+     "kind": "memo",
+     "written_by": "template",
+     "title": "Purchase justification memo",
+     "text": "MEMORANDUM\n\nTo: Purchasing, City of Dallas\nFrom: Example requester, Park and Recreation\nDate: December 25, 2026\nSubject: 60 picnic tables\n\n1. Decision needed\n  Approve 60 picnic tables from BCI Burke Company, LLC on OMNIA Partners R220201 for $42,408.\n  Purchasing needs to act first. BCI Burke Company, LLC's OMNIA Partners R220201 covers this at $42,408. Agora hasn't read what Dallas' own rules say about co-ops.\n\n2. The purchase\n  What it's for: Replaces broken tables in neighborhood parks\n  Supplier: BCI Burke Company, LLC\n  Contract: OMNIA Partners R220201\n  Price basis: Contract net price\n  Needed by: April 15, 2027\n  Deliver to: [Deliver to]\n  Grant or federal money: No\n  Account code: [Account code]\n  Total: $42,408\n\n3. Before anything is ordered\n  - Using a co-op: Agora hasn't read what Dallas's own rules say about co-ops.\n  - Competitively awarded: Listed as awarded by Region 4 Education Service Center. No document on file can be read for this.\n  - Cooperative or piggyback language: No document on file can be read for this.\n\n4. Options considered\n  - Quotes from suppliers that sell it. Works only if the total stays under the formal-bid threshold.\n  - A new solicitation. The slowest route: for when nothing already in place fits.\n\n5. What is not known\n  - From the requester: deliver to, account code.\n  - Dallas's internal rules on quotes under $100,000 (Administrative Directive 4-05). They may ask for more than state law does.",
+     "label": "Justification memo"
+    }
+   ],
+   "built_at": "2026-12-25T04:20:39.085Z"
+  }
+ },
+ {
+  "slug": "jefferson-county",
+  "metro": "Denver",
+  "government": "Jefferson County",
+  "state": "CO",
+  "teaches": "A federal grant brings stricter rules at a lower amount.",
+  "packet": {
+   "request": {
+    "id": "req_003",
+    "words": "25 copiers for the public health clinics",
+    "item": "copiers",
+    "quantity": 25,
+    "needed_by": null,
+    "department": "Public Health",
+    "made_at": "2026-12-25T04:20:39.091Z",
+    "funding": "yes",
+    "details": {
+     "from": "Example requester",
+     "department": "Public Health",
+     "purpose": "Equips clinics under a federal health grant",
+     "needed_by": "March 31, 2027",
+     "deliver_to": null,
+     "account_code": null
+    }
+   },
+   "agency": {
+    "name": "Jefferson County",
+    "state": "CO"
+   },
+   "made_by": null,
+   "verdict": {
+    "kind": "act_first",
+    "label": "Purchasing needs to act first",
+    "join": null,
+    "cover": "open",
+    "total": 18575,
+    "reason": "Federal or grant money pays for this. Agora has not confirmed that Canon USA's Sourcewell 112124-CAN carries the federal procurement terms, so it doesn't count as ready.",
+    "rule": "Federal money brings the federal procurement standard, above a $15,000 micro-purchase threshold.",
+    "rule_basis": "Read by Agora from the agency's published documents on December 25, 2026. Not legal advice.",
+    "approver": "Purchasing",
+    "next": [
+     "Send the packet to purchasing. It lists which federal clauses the contract's own text carries.",
+     "Purchasing confirms the federal terms before anything is ordered."
+    ],
+    "notes": [],
+    "state_warnings": []
+   },
+   "route": {
+    "headline": "This can be bought today on a P-card.",
+    "title": "Buy today on a P-card",
+    "why": "Published price of $743 each on Sourcewell 112124-CAN (April 2026).",
+    "needed": "Nothing. Ready to buy.",
+    "supplier": "Canon USA",
+    "contract": "Sourcewell 112124-CAN",
+    "total": 18575,
+    "lines": [
+     {
+      "title": "imageFORCE 1440F",
+      "sku": "7188C001AA",
+      "quantity": 25,
+      "unit": "each",
+      "unit_price": 743,
+      "amount": 18575
+     }
+    ]
+   },
+   "others": [
+    {
+     "label": "Get a quote through BuyBoard (Texas) and Sourcewell",
+     "why": "No price on file, so it starts with a quote.",
+     "href": "#coops"
+    },
+    {
+     "label": "Ask purchasing about E&I Cooperative Services",
+     "why": "The agency isn't on that program yet.",
+     "href": "#coops"
+    }
+   ],
+   "map": {
+    "method": "The contract covers the bidding",
+    "why": "$18,575 on a contract already bid, so Jefferson County's own competition isn't repeated.",
+    "approver": "Division director",
+    "approver_known": true,
+    "vote": false,
+    "lines": [
+     {
+      "layer": "agency",
+      "id": "jc-micro",
+      "label": "Without federal money",
+      "status": "info",
+      "text": "At $25,000 or less, competition is optional.",
+      "source": {
+       "label": "Jefferson County Procurement Procedures, December 2026",
+       "url": "https://www.jeffco.us/DocumentCenter/View/303/Purchasing-Procedure-PDF",
+       "quote": "≤ $25,000 County, State Micro Purchase A competitive process is discretionary."
+      }
+     },
+     {
+      "layer": "agency",
+      "id": "jc-coop",
+      "label": "Using a co-op",
+      "status": "met",
+      "text": "A co-op contract can stand in for the county's own competition at any amount, if the co-op competed it.",
+      "source": {
+       "label": "Jefferson County Procurement Procedures, December 2026",
+       "url": "https://www.jeffco.us/DocumentCenter/View/303/Purchasing-Procedure-PDF",
+       "quote": "Goods or services may be purchased through contracts or price agreements established by a governmental procurement entity or purchasing cooperative that has completed a competitive solicitation and award."
+      }
+     },
+     {
+      "layer": "state",
+      "id": "co-coop",
+      "label": "Buying through a co-op",
+      "status": "met",
+      "text": "Colorado lets a local government use a co-op as far as its own code and rules allow.",
+      "source": {
+       "label": "C.R.S. § 24-110-201(5), 2024 edition",
+       "url": "https://content.leg.colorado.gov/sites/default/files/images/olls/crs2024-title-24.pdf",
+       "quote": "A local public procurement unit may participate in, sponsor, conduct, or administer a cooperative purchasing agreement for the procurement of any supplies or services as permitted by the procurement code, ordinances, and rules of such local public procurement unit."
+      }
+     },
+     {
+      "layer": "state",
+      "id": "state-local",
+      "label": "Competitive bids",
+      "status": "info",
+      "text": "Agora found no Colorado bid figure for this kind of government, so its own rules set the amount.",
+      "source": null
+     },
+     {
+      "layer": "contract",
+      "id": "check-open",
+      "label": "Open to Jefferson County",
+      "status": "met",
+      "text": "Sourcewell members; eligibility not independently verified.",
+      "source": {
+       "label": "Sourcewell's public contract record",
+       "url": null,
+       "quote": null
+      }
+     },
+     {
+      "layer": "contract",
+      "id": "check-competed",
+      "label": "Competitively awarded",
+      "status": "confirm",
+      "text": "Listed as awarded by Sourcewell. No document on file can be read for this.",
+      "source": null
+     },
+     {
+      "layer": "contract",
+      "id": "check-shared",
+      "label": "Cooperative or piggyback language",
+      "status": "confirm",
+      "text": "No document on file can be read for this.",
+      "source": null
+     },
+     {
+      "layer": "contract",
+      "id": "check-term",
+      "label": "In term",
+      "status": "met",
+      "text": "Runs to January 10, 2029.",
+      "source": {
+       "label": "Sourcewell's public contract record",
+       "url": null,
+       "quote": null
+      }
+     },
+     {
+      "layer": "contract",
+      "id": "check-state",
+      "label": "Colorado's rule",
+      "status": "confirm",
+      "text": "Express statute with procedural steps or limits. Purchasing should confirm.",
+      "source": {
+       "label": "Agora's state research, 2026-11-13. Not legal advice",
+       "url": "/data",
+       "quote": "Enabling only, § 24-110-201 [mirror]"
+      }
+     },
+     {
+      "layer": "money",
+      "id": "jc-federal",
+      "label": "Quotes start sooner",
+      "status": "needed",
+      "text": "With federal money, quotes start above $15,000, not $25,000.",
+      "source": {
+       "label": "Jefferson County Procurement Procedures, December 2026",
+       "url": "https://www.jeffco.us/DocumentCenter/View/303/Purchasing-Procedure-PDF",
+       "quote": "≤ $15,000 Federal (includes Micro Purchase pass-through funds via State agencies) A competitive process is discretionary."
+      }
+     },
+     {
+      "layer": "money",
+      "id": "money-micro",
+      "label": "Federal micro-purchase",
+      "status": "needed",
+      "text": "$18,575 is over the $15,000 federal micro-purchase threshold, so the federal procurement standard applies.",
+      "source": {
+       "label": "Jefferson County's own threshold",
+       "url": null,
+       "quote": null
+      }
+     },
+     {
+      "layer": "money",
+      "id": "money-clauses",
+      "label": "Federal contract terms",
+      "status": "confirm",
+      "text": "A contract counts for federal money only when its own text carries the federal terms.",
+      "source": {
+       "label": "2 CFR Part 200, Appendix II",
+       "url": "https://www.ecfr.gov/current/title-2/part-200/appendix-Appendix%20II%20to%20Part%20200",
+       "quote": null
+      }
+     },
+     {
+      "layer": "approval",
+      "id": "jc-division",
+      "label": "Division director",
+      "status": "needed",
+      "text": "The division director signs every contract and purchase order.",
+      "source": {
+       "label": "Jefferson County Procurement Policy, December 8, 2026",
+       "url": "https://www.jeffco.us/DocumentCenter/View/302/Procurement-Policy-PDF",
+       "quote": "All contracts and Division Director or designee (Cost purchase orders Center Manager)"
+      }
+     }
+    ],
+    "overlaps": [
+     "Without federal money this would need no quotes. The grant brings the figure down to $15,000."
+    ],
+    "missing": []
+   },
+   "quotes_needed": 3,
+   "price_basis": "Published price",
+   "looked": [
+    "The agency's own contracts: none covers it",
+    "Priced products and suppliers in Agora: none matches",
+    "State contracts: none covers it",
+    "Co-op contracts: 16 matches",
+    "Contracts closed to the agency: none found",
+    "Local suppliers: none on file for it"
+   ],
+   "rules_basis": "Read by Agora from the agency's published documents on December 25, 2026. Not legal advice.",
+   "sources": [
+    {
+     "n": 1,
+     "label": "BuyBoard (Texas) 813-26 · Fujifilm North America",
+     "href": "/contracts/con_2dd533bd910c9130fe88"
+    },
+    {
+     "n": 2,
+     "label": "Sourcewell 112124-CAN · Canon USA",
+     "href": "/contracts/con_d518c625592a58264638"
+    },
+    {
+     "n": 3,
+     "label": "E&I Cooperative Services EI00382 · Marco Technologies, LLC",
+     "href": "/contracts/con_968208222879e86bce6b"
+    },
+    {
+     "n": 4,
+     "label": "E&I Cooperative Services EI00383 · Xerox Corporation",
+     "href": "/contracts/con_2185c4018ce47854208a"
+    }
+   ],
+   "unknowns": [
+    "What this will cost. No price file is loaded for BuyBoard (Texas), Sourcewell and E&I Cooperative Services.",
+    "Whether BuyBoard (Texas) 813-26, Sourcewell 112124-CAN, E&I Cooperative Services EI00382 and E&I Cooperative Services EI00383 are current. They are research leads: confirm the term with purchasing before ordering."
+   ],
+   "check": {
+    "contract_id": "con_d518c625592a58264638",
+    "contract": "Sourcewell 112124-CAN",
+    "supplier": "Canon USA",
+    "documents": 0,
+    "lines": [
+     {
+      "id": "open",
+      "label": "Open to Jefferson County",
+      "answer": "yes",
+      "text": "Sourcewell members; eligibility not independently verified.",
+      "source": {
+       "label": "Sourcewell's public contract record",
+       "url": null,
+       "quote": null
+      }
+     },
+     {
+      "id": "competed",
+      "label": "Competitively awarded",
+      "answer": "unconfirmed",
+      "text": "Listed as awarded by Sourcewell. No document on file can be read for this.",
+      "source": null
+     },
+     {
+      "id": "shared",
+      "label": "Cooperative or piggyback language",
+      "answer": "unconfirmed",
+      "text": "No document on file can be read for this.",
+      "source": null
+     },
+     {
+      "id": "term",
+      "label": "In term",
+      "answer": "yes",
+      "text": "Runs to January 10, 2029.",
+      "source": {
+       "label": "Sourcewell's public contract record",
+       "url": null,
+       "quote": null
+      }
+     },
+     {
+      "id": "state",
+      "label": "Colorado's rule",
+      "answer": "unconfirmed",
+      "text": "Express statute with procedural steps or limits. Purchasing should confirm.",
+      "source": {
+       "label": "Agora's state research, 2026-11-13. Not legal advice",
+       "url": "/data",
+       "quote": "Enabling only, § 24-110-201 [mirror]"
+      }
+     }
+    ],
+    "fee": {
+     "status": "not_published",
+     "text": "Not published",
+     "detail": null,
+     "rate": null,
+     "source": null
+    }
+   },
+   "federal": {
+    "documents": 0,
+    "refers": null,
+    "clauses": [
+     {
+      "id": "remedies",
+      "label": "Remedies for breach",
+      "when": "Contracts over the simplified acquisition threshold",
+      "source": null
+     },
+     {
+      "id": "termination",
+      "label": "Termination for cause and for convenience",
+      "when": "Contracts over $10,000",
+      "source": null
+     },
+     {
+      "id": "eeo",
+      "label": "Equal employment opportunity (41 CFR 60-1.4)",
+      "when": "Federally assisted construction",
+      "source": null
+     },
+     {
+      "id": "davis-bacon",
+      "label": "Davis-Bacon Act",
+      "when": "Construction over $2,000, where the federal program requires it",
+      "source": null
+     },
+     {
+      "id": "work-hours",
+      "label": "Contract Work Hours and Safety Standards Act",
+      "when": "Over $100,000 with mechanics or laborers; not ordinary supplies",
+      "source": null
+     },
+     {
+      "id": "inventions",
+      "label": "Rights to inventions (37 CFR 401)",
+      "when": "Research and development",
+      "source": null
+     },
+     {
+      "id": "clean-air-water",
+      "label": "Clean Air Act and Federal Water Pollution Control Act",
+      "when": "Over $150,000",
+      "source": null
+     },
+     {
+      "id": "debarment",
+      "label": "Debarment and suspension (federal)",
+      "when": "Every contract",
+      "source": null
+     },
+     {
+      "id": "lobbying",
+      "label": "Byrd Anti-Lobbying Amendment",
+      "when": "Over $100,000",
+      "source": null
+     },
+     {
+      "id": "recovered-materials",
+      "label": "Recovered materials (2 CFR 200.323)",
+      "when": "Items the EPA designates, over $10,000",
+      "source": null
+     },
+     {
+      "id": "telecom",
+      "label": "Barred telecommunications equipment (2 CFR 200.216)",
+      "when": "Telecommunications and video surveillance",
+      "source": null
+     },
+     {
+      "id": "domestic",
+      "label": "Domestic preference (2 CFR 200.322)",
+      "when": "As practicable, for goods and materials",
+      "source": null
+     }
+    ]
+   },
+   "purchasing": null,
+   "similar": null,
+   "agreement": null,
+   "quotes": null,
+   "drafts": [
+    {
+     "kind": "requisition",
+     "written_by": "template",
+     "title": "Requisition",
+     "text": "REQUISITION\n\nAgency: Jefferson County, CO\nRequested by: Example requester, Public Health\nDate: December 25, 2026\nNeeded by: March 31, 2027\nDeliver to: [Address]\n\nItems\n  - 25 × imageFORCE 1440F (7188C001AA) at $743 / each: $18,575\n  Total: $18,575\n\nSupplier: Canon USA\nContract: Sourcewell 112124-CAN\nPrice basis: Published price\nPaid from grant or federal money: Yes\nAccount code: [Account code]\n\nRule: Federal money brings the federal procurement standard, above a $15,000 micro-purchase threshold.\nApprover: Purchasing\n\nRequested by (signature): ____________________    Date: __________\nApproved by (signature):  ____________________    Date: __________",
+     "label": "Requisition"
+    },
+    {
+     "kind": "memo",
+     "written_by": "template",
+     "title": "Purchase justification memo",
+     "text": "MEMORANDUM\n\nTo: Purchasing, Jefferson County\nFrom: Example requester, Public Health\nDate: December 25, 2026\nSubject: 25 copiers\n\n1. Decision needed\n  Confirm the federal terms, then approve 25 copiers from Canon USA on Sourcewell 112124-CAN for $18,575.\n  Purchasing needs to act first. Federal or grant money pays for this. Agora has not confirmed that Canon USA's Sourcewell 112124-CAN carries the federal procurement terms, so it doesn't count as ready.\n\n2. The purchase\n  What it's for: Equips clinics under a federal health grant\n  Supplier: Canon USA\n  Contract: Sourcewell 112124-CAN\n  Price basis: Published price\n  Needed by: March 31, 2027\n  Deliver to: [Deliver to]\n  Grant or federal money: Yes\n  Account code: [Account code]\n  Total: $18,575\n\n3. Before anything is ordered\n  - Quotes start sooner: With federal money, quotes start above $15,000, not $25,000.\n  - Federal micro-purchase: $18,575 is over the $15,000 federal micro-purchase threshold, so the federal procurement standard applies.\n  - Competitively awarded: Listed as awarded by Sourcewell. No document on file can be read for this.\n  - Cooperative or piggyback language: No document on file can be read for this.\n  - Colorado's rule: Express statute with procedural steps or limits. Purchasing should confirm.\n  - Federal contract terms: A contract counts for federal money only when its own text carries the federal terms.\n\n4. Options considered\n  - Get a quote through BuyBoard (Texas) and Sourcewell. No price on file, so it starts with a quote.\n  - Ask purchasing about E&I Cooperative Services. The agency isn't on that program yet.\n\n5. What is not known\n  - From the requester: deliver to, account code.\n  - What this will cost. No price file is loaded for BuyBoard (Texas), Sourcewell and E&I Cooperative Services.\n  - Whether BuyBoard (Texas) 813-26, Sourcewell 112124-CAN, E&I Cooperative Services EI00382 and E&I Cooperative Services EI00383 are current. They are research leads: confirm the term with purchasing before ordering.",
+     "label": "Justification memo"
+    }
+   ],
+   "built_at": "2026-12-25T04:20:39.143Z"
+  }
+ },
+ {
+  "slug": "aurora",
+  "metro": "Denver",
+  "government": "City of Aurora",
+  "state": "CO",
+  "teaches": "A contract fits, and the price still has to come from the supplier.",
+  "packet": {
+   "request": {
+    "id": "req_004",
+    "words": "40 body armor vests for new officers",
+    "item": "body armor vests",
+    "quantity": 40,
+    "needed_by": null,
+    "department": "Police",
+    "made_at": "2026-12-25T04:20:39.150Z",
+    "funding": "no",
+    "details": {
+     "from": "Example requester",
+     "department": "Police",
+     "purpose": "Outfits the spring academy class",
+     "needed_by": "April 1, 2027",
+     "deliver_to": null,
+     "account_code": null
+    }
+   },
+   "agency": {
+    "name": "City of Aurora",
+    "state": "CO"
+   },
+   "made_by": null,
+   "verdict": {
+    "kind": "quotes",
+    "label": "Needs quotes",
+    "join": null,
+    "cover": "open",
+    "total": null,
+    "reason": "Angel Armor, LLC's NASPO ValuePoint 198463 covers this with no price on file, so the price comes by quote under that contract.",
+    "rule": "Aurora buys on a P-card under $25,000, with three quotes from $25,000, and by formal bid from $50,000. The total decides which.",
+    "rule_basis": "Read by Agora from the agency's published documents on December 25, 2026. Not legal advice.",
+    "approver": "Purchasing",
+    "next": [
+     "Send the quote request to Angel Armor, LLC. It is drafted in the packet.",
+     "With the price in hand: a P-card under $25,000, a purchase order above."
+    ],
+    "notes": [],
+    "state_warnings": []
+   },
+   "route": {
+    "headline": "This one starts with a quote.",
+    "title": "Get a quote through NASPO ValuePoint",
+    "why": "No catalog item with a published price was chosen. These contracts are open to City of Aurora.",
+    "needed": "Quotes from the suppliers",
+    "supplier": "Angel Armor, LLC",
+    "contract": "NASPO ValuePoint 198463",
+    "total": null,
+    "lines": []
+   },
+   "others": [
+    {
+     "label": "Ask purchasing about NPPGov",
+     "why": "The agency isn't on that program yet.",
+     "href": "#coops"
+    },
+    {
+     "label": "A new solicitation",
+     "why": "The slowest route: for when nothing already in place fits.",
+     "href": "/solicitations/new?request=req_004"
+    }
+   ],
+   "map": {
+    "method": "It depends on the price",
+    "why": "Aurora buys on a P-card under $25,000, with three quotes from $25,000, and by formal bid from $50,000. The total decides which.",
+    "approver": "Purchasing",
+    "approver_known": false,
+    "vote": false,
+    "lines": [
+     {
+      "layer": "agency",
+      "id": "agency-unpriced",
+      "label": "The amount decides",
+      "status": "confirm",
+      "text": "Aurora buys on a P-card under $25,000, with three quotes from $25,000, and by formal bid from $50,000. The total decides which.",
+      "source": null
+     },
+     {
+      "layer": "agency",
+      "id": "coop-unread",
+      "label": "Using a co-op",
+      "status": "confirm",
+      "text": "Agora hasn't read what Aurora's own rules say about co-ops.",
+      "source": null
+     },
+     {
+      "layer": "state",
+      "id": "co-coop",
+      "label": "Buying through a co-op",
+      "status": "met",
+      "text": "Colorado lets a local government use a co-op as far as its own code and rules allow.",
+      "source": {
+       "label": "C.R.S. § 24-110-201(5), 2024 edition",
+       "url": "https://content.leg.colorado.gov/sites/default/files/images/olls/crs2024-title-24.pdf",
+       "quote": "A local public procurement unit may participate in, sponsor, conduct, or administer a cooperative purchasing agreement for the procurement of any supplies or services as permitted by the procurement code, ordinances, and rules of such local public procurement unit."
+      }
+     },
+     {
+      "layer": "state",
+      "id": "state-local",
+      "label": "Competitive bids",
+      "status": "info",
+      "text": "Agora found no Colorado bid figure for this kind of government, so its own rules set the amount.",
+      "source": null
+     },
+     {
+      "layer": "contract",
+      "id": "check-open",
+      "label": "Open to City of Aurora",
+      "status": "met",
+      "text": "public entities in states with a participating addendum (17 states).",
+      "source": {
+       "label": "NASPO ValuePoint's public contract record",
+       "url": null,
+       "quote": null
+      }
+     },
+     {
+      "layer": "contract",
+      "id": "check-competed",
+      "label": "Competitively awarded",
+      "status": "confirm",
+      "text": "Listed as awarded by Colorado. No document on file can be read for this.",
+      "source": null
+     },
+     {
+      "layer": "contract",
+      "id": "check-shared",
+      "label": "Cooperative or piggyback language",
+      "status": "confirm",
+      "text": "No document on file can be read for this.",
+      "source": null
+     },
+     {
+      "layer": "contract",
+      "id": "check-term",
+      "label": "In term",
+      "status": "met",
+      "text": "Runs to April 30, 2028.",
+      "source": {
+       "label": "NASPO ValuePoint's public contract record",
+       "url": null,
+       "quote": null
+      }
+     },
+     {
+      "layer": "contract",
+      "id": "check-state",
+      "label": "Colorado's rule",
+      "status": "confirm",
+      "text": "Express statute with procedural steps or limits. Purchasing should confirm.",
+      "source": {
+       "label": "Agora's state research, 2026-11-13. Not legal advice",
+       "url": "/data",
+       "quote": "Enabling only, § 24-110-201 [mirror]"
+      }
+     },
+     {
+      "layer": "money",
+      "id": "money-no",
+      "label": "Grant or federal money",
+      "status": "met",
+      "text": "None. The federal rules don't apply.",
+      "source": null
+     },
+     {
+      "layer": "approval",
+      "id": "approval-unpriced",
+      "label": "Approval",
+      "status": "confirm",
+      "text": "The total decides who approves.",
+      "source": null
+     }
+    ],
+    "overlaps": [],
+    "missing": [
+     "Aurora's own section on co-op purchases (City Code § 2-679)."
+    ]
+   },
+   "quotes_needed": 3,
+   "price_basis": "By quote",
+   "looked": [
+    "The agency's own contracts: none covers it",
+    "Priced products and suppliers in Agora: none matches",
+    "State contracts: none covers it",
+    "Co-op contracts: 15 matches, not open today (public entities in states with a participating addendum (Kansas, New Mexico))",
+    "Contracts closed to the agency: none found",
+    "Local suppliers: none on file for it"
+   ],
+   "rules_basis": "Read by Agora from the agency's published documents on December 25, 2026. Not legal advice.",
+   "sources": [
+    {
+     "n": 1,
+     "label": "NASPO ValuePoint 198463 · Angel Armor, LLC",
+     "href": "/contracts/con_1e0169245c003d9b9308"
+    },
+    {
+     "n": 2,
+     "label": "NASPO ValuePoint 198464 · Central Lake Armor Express, Inc. dba Armor Express",
+     "href": "/contracts/con_8fba697410e5f54a8f78"
+    },
+    {
+     "n": 3,
+     "label": "NPPGov  · ProForce Law Enforcement – Body Armor",
+     "href": "/contracts/con_648622f8bc1366fd9dbc"
+    },
+    {
+     "n": 4,
+     "label": "NPPGov  · Greystone Tactical – Body Armor",
+     "href": "/contracts/con_a98cfe37e2a87aee2f18"
+    }
+   ],
+   "unknowns": [
+    "What this will cost. No price file is loaded for NASPO ValuePoint and NPPGov.",
+    "Whether NASPO ValuePoint 198463, NASPO ValuePoint 198464 and NPPGov are current. They are research leads: confirm the term with purchasing before ordering."
+   ],
+   "check": {
+    "contract_id": "con_1e0169245c003d9b9308",
+    "contract": "NASPO ValuePoint 198463",
+    "supplier": "Angel Armor, LLC",
+    "documents": 0,
+    "lines": [
+     {
+      "id": "open",
+      "label": "Open to City of Aurora",
+      "answer": "yes",
+      "text": "public entities in states with a participating addendum (17 states).",
+      "source": {
+       "label": "NASPO ValuePoint's public contract record",
+       "url": null,
+       "quote": null
+      }
+     },
+     {
+      "id": "competed",
+      "label": "Competitively awarded",
+      "answer": "unconfirmed",
+      "text": "Listed as awarded by Colorado. No document on file can be read for this.",
+      "source": null
+     },
+     {
+      "id": "shared",
+      "label": "Cooperative or piggyback language",
+      "answer": "unconfirmed",
+      "text": "No document on file can be read for this.",
+      "source": null
+     },
+     {
+      "id": "term",
+      "label": "In term",
+      "answer": "yes",
+      "text": "Runs to April 30, 2028.",
+      "source": {
+       "label": "NASPO ValuePoint's public contract record",
+       "url": null,
+       "quote": null
+      }
+     },
+     {
+      "id": "state",
+      "label": "Colorado's rule",
+      "answer": "unconfirmed",
+      "text": "Express statute with procedural steps or limits. Purchasing should confirm.",
+      "source": {
+       "label": "Agora's state research, 2026-11-13. Not legal advice",
+       "url": "/data",
+       "quote": "Enabling only, § 24-110-201 [mirror]"
+      }
+     }
+    ],
+    "fee": {
+     "status": "not_published",
+     "text": "Not published",
+     "detail": null,
+     "rate": null,
+     "source": null
+    }
+   },
+   "federal": null,
+   "purchasing": null,
+   "similar": null,
+   "agreement": null,
+   "quotes": null,
+   "drafts": [
+    {
+     "kind": "quote_request",
+     "written_by": "template",
+     "title": "Quote request under NASPO ValuePoint 198463",
+     "text": "To: Angel Armor, LLC\nFrom: Example requester, City of Aurora, CO\nDate: December 25, 2026\nSubject: Quote request under NASPO ValuePoint contract 198463\n\nCity of Aurora would like a quote under NASPO ValuePoint contract 198463 (Body Armor & Ballistic Resistant Products).\n\nWhat we need:\n  - 40 × body armor vests, make and model to be quoted\n  Our request, in our own words: \"40 body armor vests for new officers\"\n\nPlease include:\n  - The unit price for each item and how it is calculated under the contract (the list price and the contract discount)\n  - Delivery cost and lead time\n  - How long the quote is valid\n  - Confirmation that our agency may order under this contract, and anything you need from us to do so\n\nDeliver to: [Address]\nNeeded by: April 1, 2027\n\nThank you,\n[Your name, title, phone, email]",
+     "label": "Quote request to the supplier"
+    },
+    {
+     "kind": "memo",
+     "written_by": "template",
+     "title": "Purchase justification memo",
+     "text": "MEMORANDUM\n\nTo: Purchasing, City of Aurora\nFrom: Example requester, Police\nDate: December 25, 2026\nSubject: 40 body armor vests\n\n1. Decision needed\n  Get a price for 40 body armor vests from Angel Armor, LLC on NASPO ValuePoint 198463.\n  Needs quotes. Angel Armor, LLC's NASPO ValuePoint 198463 covers this with no price on file, so the price comes by quote under that contract.\n\n2. The purchase\n  What it's for: Outfits the spring academy class\n  Supplier: Angel Armor, LLC\n  Contract: NASPO ValuePoint 198463\n  Price basis: No price on file\n  Needed by: April 1, 2027\n  Deliver to: [Deliver to]\n  Grant or federal money: No\n  Account code: [Account code]\n  Total: to be set by quote\n\n3. Before anything is ordered\n  - The amount decides: Aurora buys on a P-card under $25,000, with three quotes from $25,000, and by formal bid from $50,000. The total decides which.\n  - Using a co-op: Agora hasn't read what Aurora's own rules say about co-ops.\n  - Competitively awarded: Listed as awarded by Colorado. No document on file can be read for this.\n  - Cooperative or piggyback language: No document on file can be read for this.\n  - Colorado's rule: Express statute with procedural steps or limits. Purchasing should confirm.\n\n4. Options considered\n  - Ask purchasing about NPPGov. The agency isn't on that program yet.\n  - A new solicitation. The slowest route: for when nothing already in place fits.\n\n5. What is not known\n  - From the requester: deliver to, account code.\n  - What this will cost. No price file is loaded for NASPO ValuePoint and NPPGov.\n  - Whether NASPO ValuePoint 198463, NASPO ValuePoint 198464 and NPPGov are current. They are research leads: confirm the term with purchasing before ordering.\n  - Aurora's own section on co-op purchases (City Code § 2-679).",
+     "label": "Justification memo"
+    }
+   ],
+   "built_at": "2026-12-25T04:20:39.174Z"
+  }
+ },
+ {
+  "slug": "phoenix",
+  "metro": "Phoenix",
+  "government": "City of Phoenix",
+  "state": "AZ",
+  "teaches": "What a memo says when part of the city's policy can't be read.",
+  "packet": {
+   "request": {
+    "id": "req_005",
+    "words": "12 AEDs for recreation centers",
+    "item": "AEDs",
+    "quantity": 12,
+    "needed_by": null,
+    "department": "Parks and Recreation",
+    "made_at": "2026-12-25T04:20:39.180Z",
+    "funding": "no",
+    "details": {
+     "from": "Example requester",
+     "department": "Parks and Recreation",
+     "purpose": "One defibrillator for each center that has none",
+     "needed_by": "May 15, 2027",
+     "deliver_to": null,
+     "account_code": null
+    }
+   },
+   "agency": {
+    "name": "City of Phoenix",
+    "state": "AZ"
+   },
+   "made_by": null,
+   "verdict": {
+    "kind": "act_first",
+    "label": "Purchasing needs to act first",
+    "join": null,
+    "cover": "open",
+    "total": null,
+    "reason": "Avive Solutions, Inc.'s NASPO ValuePoint EV00000354 belongs to NASPO ValuePoint, a co-op.",
+    "rule": "Using another government's contract takes an approved Determination Memo.",
+    "rule_basis": "Read by Agora from the agency's published documents on December 25, 2026. Not legal advice.",
+    "approver": "Purchasing",
+    "next": [
+     "Purchasing signs off on using the co-op's contract. The packet has what it needs.",
+     "Then the supplier's quote sets the price."
+    ],
+    "notes": [],
+    "state_warnings": []
+   },
+   "route": {
+    "headline": "This one starts with a quote.",
+    "title": "Get a quote through NASPO ValuePoint",
+    "why": "No catalog item with a published price was chosen. These contracts are open to City of Phoenix.",
+    "needed": "Quotes from the suppliers",
+    "supplier": "Avive Solutions, Inc.",
+    "contract": "NASPO ValuePoint EV00000354",
+    "total": null,
+    "lines": []
+   },
+   "others": [
+    {
+     "label": "Ask purchasing about NPPGov and BuyBoard (Texas)",
+     "why": "The agency isn't on that program yet.",
+     "href": "#coops"
+    },
+    {
+     "label": "Quotes from suppliers that sell it",
+     "why": "Works only if the total stays under the formal-bid threshold."
+    }
+   ],
+   "map": {
+    "method": "It depends on the price",
+    "why": "The total decides which of Phoenix's limits applies, and Agora hasn't read all of them.",
+    "approver": "Purchasing",
+    "approver_known": false,
+    "vote": false,
+    "lines": [
+     {
+      "layer": "agency",
+      "id": "agency-unpriced",
+      "label": "The amount decides",
+      "status": "confirm",
+      "text": "The total decides which of Phoenix's limits applies, and Agora hasn't read all of them.",
+      "source": null
+     },
+     {
+      "layer": "agency",
+      "id": "phx-coop",
+      "label": "Using a co-op",
+      "status": "needed",
+      "text": "Using another government's contract takes an approved Determination Memo.",
+      "source": {
+       "label": "Phoenix City Council formal agenda, item 76, June 3, 2026",
+       "url": "https://www.phoenix.gov/content/dam/phoenix/cityclerksite/city-council-meeting-files/2026/6-3-2026%20Formal%20AGENDA%20-FINAL.pdf",
+       "quote": "In accordance with Administrative Regulation 3.10, standard competition was waived as a result of an approved Determination Memo based on the following reason: Special Circumstances Alternative Competition."
+      }
+     },
+     {
+      "layer": "state",
+      "id": "az-coop",
+      "label": "Buying through a co-op",
+      "status": "met",
+      "text": "Arizona allows co-op purchasing. Each government still answers for its own compliance.",
+      "source": {
+       "label": "A.R.S. § 41-2632",
+       "url": "https://www.azleg.gov/ars/41/02632.htm",
+       "quote": "This section does not abrogate the responsibility of each public procurement unit to ensure compliance with procurement laws that apply to the particular public procurement"
+      }
+     },
+     {
+      "layer": "state",
+      "id": "state-local",
+      "label": "Competitive bids",
+      "status": "info",
+      "text": "Agora found no Arizona bid figure for this kind of government, so its own rules set the amount.",
+      "source": null
+     },
+     {
+      "layer": "contract",
+      "id": "check-open",
+      "label": "Open to City of Phoenix",
+      "status": "met",
+      "text": "public entities in states with a participating addendum (22 states).",
+      "source": {
+       "label": "NASPO ValuePoint's public contract record",
+       "url": null,
+       "quote": null
+      }
+     },
+     {
+      "layer": "contract",
+      "id": "check-competed",
+      "label": "Competitively awarded",
+      "status": "confirm",
+      "text": "Listed as awarded by Oklahoma. No document on file can be read for this.",
+      "source": null
+     },
+     {
+      "layer": "contract",
+      "id": "check-shared",
+      "label": "Cooperative or piggyback language",
+      "status": "confirm",
+      "text": "No document on file can be read for this.",
+      "source": null
+     },
+     {
+      "layer": "contract",
+      "id": "check-term",
+      "label": "In term",
+      "status": "met",
+      "text": "Runs to February 28, 2028.",
+      "source": {
+       "label": "NASPO ValuePoint's public contract record",
+       "url": null,
+       "quote": null
+      }
+     },
+     {
+      "layer": "contract",
+      "id": "check-state",
+      "label": "Arizona's rule",
+      "status": "met",
+      "text": "Open: express statute, light conditions.",
+      "source": {
+       "label": "Agora's state research, 2026-11-13. Not legal advice",
+       "url": "/data",
+       "quote": "Express, A.R.S. § 41-2632"
+      }
+     },
+     {
+      "layer": "money",
+      "id": "money-no",
+      "label": "Grant or federal money",
+      "status": "met",
+      "text": "None. The federal rules don't apply.",
+      "source": null
+     },
+     {
+      "layer": "approval",
+      "id": "approval-unpriced",
+      "label": "Approval",
+      "status": "confirm",
+      "text": "The total decides who approves.",
+      "source": null
+     }
+    ],
+    "overlaps": [],
+    "missing": [
+     "The amount where Phoenix starts asking for quotes, and how many.",
+     "The amount where the city council votes.",
+     "The city code itself: its site doesn't allow automated readers, so a person has to open § 43-11."
+    ]
+   },
+   "quotes_needed": null,
+   "price_basis": "By quote",
+   "looked": [
+    "The agency's own contracts: none covers it",
+    "Priced products and suppliers in Agora: none matches",
+    "State contracts: none covers it",
+    "Co-op contracts: 11 matches, not open today (public entities in states with a participating addendum (14 states))",
+    "Contracts closed to the agency: none found",
+    "Local suppliers: none on file for it"
+   ],
+   "rules_basis": "Read by Agora from the agency's published documents on December 25, 2026. Not legal advice.",
+   "sources": [
+    {
+     "n": 1,
+     "label": "NASPO ValuePoint EV00000354 · Avive Solutions, Inc.",
+     "href": "/contracts/con_6cede38f139d85c84b08"
+    },
+    {
+     "n": 2,
+     "label": "NASPO ValuePoint EV00000354 · Stryker Sales, LLC",
+     "href": "/contracts/con_70bd30c94e1745349548"
+    },
+    {
+     "n": 3,
+     "label": "NPPGov  · AED Professionals",
+     "href": "/contracts/con_1bea423d5bec65ec083f"
+    },
+    {
+     "n": 4,
+     "label": "BuyBoard (Texas) 798-26 · AED Brands",
+     "href": "/contracts/con_0556201c4610276280ff"
+    }
+   ],
+   "unknowns": [
+    "What this will cost. No price file is loaded for NASPO ValuePoint, NPPGov and BuyBoard (Texas).",
+    "Whether NASPO ValuePoint EV00000354, NPPGov and BuyBoard (Texas) 798-26 are current. They are research leads: confirm the term with purchasing before ordering."
+   ],
+   "check": {
+    "contract_id": "con_6cede38f139d85c84b08",
+    "contract": "NASPO ValuePoint EV00000354",
+    "supplier": "Avive Solutions, Inc.",
+    "documents": 0,
+    "lines": [
+     {
+      "id": "open",
+      "label": "Open to City of Phoenix",
+      "answer": "yes",
+      "text": "public entities in states with a participating addendum (22 states).",
+      "source": {
+       "label": "NASPO ValuePoint's public contract record",
+       "url": null,
+       "quote": null
+      }
+     },
+     {
+      "id": "competed",
+      "label": "Competitively awarded",
+      "answer": "unconfirmed",
+      "text": "Listed as awarded by Oklahoma. No document on file can be read for this.",
+      "source": null
+     },
+     {
+      "id": "shared",
+      "label": "Cooperative or piggyback language",
+      "answer": "unconfirmed",
+      "text": "No document on file can be read for this.",
+      "source": null
+     },
+     {
+      "id": "term",
+      "label": "In term",
+      "answer": "yes",
+      "text": "Runs to February 28, 2028.",
+      "source": {
+       "label": "NASPO ValuePoint's public contract record",
+       "url": null,
+       "quote": null
+      }
+     },
+     {
+      "id": "state",
+      "label": "Arizona's rule",
+      "answer": "yes",
+      "text": "Open: express statute, light conditions.",
+      "source": {
+       "label": "Agora's state research, 2026-11-13. Not legal advice",
+       "url": "/data",
+       "quote": "Express, A.R.S. § 41-2632"
+      }
+     }
+    ],
+    "fee": {
+     "status": "not_published",
+     "text": "Not published",
+     "detail": null,
+     "rate": null,
+     "source": null
+    }
+   },
+   "federal": null,
+   "purchasing": null,
+   "similar": null,
+   "agreement": null,
+   "quotes": null,
+   "drafts": [
+    {
+     "kind": "quote_request",
+     "written_by": "template",
+     "title": "Quote request under NASPO ValuePoint EV00000354",
+     "text": "To: Avive Solutions, Inc.\nFrom: Example requester, City of Phoenix, AZ\nDate: December 25, 2026\nSubject: Quote request under NASPO ValuePoint contract EV00000354\n\nCity of Phoenix would like a quote under NASPO ValuePoint contract EV00000354 (Automatic External Defibrillators (AED) Units & Accessories).\n\nWhat we need:\n  - 12 × AEDs, make and model to be quoted\n  Our request, in our own words: \"12 AEDs for recreation centers\"\n\nPlease include:\n  - The unit price for each item and how it is calculated under the contract (the list price and the contract discount)\n  - Delivery cost and lead time\n  - How long the quote is valid\n  - Confirmation that our agency may order under this contract, and anything you need from us to do so\n\nDeliver to: [Address]\nNeeded by: May 15, 2027\n\nThank you,\n[Your name, title, phone, email]",
+     "label": "Quote request to the supplier"
+    },
+    {
+     "kind": "memo",
+     "written_by": "template",
+     "title": "Purchase justification memo",
+     "text": "MEMORANDUM\n\nTo: Purchasing, City of Phoenix\nFrom: Example requester, Parks and Recreation\nDate: December 25, 2026\nSubject: 12 AEDs\n\n1. Decision needed\n  Approve use of NASPO ValuePoint EV00000354 for 12 AEDs from Avive Solutions, Inc., at a price still to be quoted.\n  Purchasing needs to act first. Avive Solutions, Inc.'s NASPO ValuePoint EV00000354 belongs to NASPO ValuePoint, a co-op.\n\n2. The purchase\n  What it's for: One defibrillator for each center that has none\n  Supplier: Avive Solutions, Inc.\n  Contract: NASPO ValuePoint EV00000354\n  Price basis: No price on file\n  Needed by: May 15, 2027\n  Deliver to: [Deliver to]\n  Grant or federal money: No\n  Account code: [Account code]\n  Total: to be set by quote\n\n3. Before anything is ordered\n  - Using a co-op: Using another government's contract takes an approved Determination Memo.\n  - The amount decides: The total decides which of Phoenix's limits applies, and Agora hasn't read all of them.\n  - Competitively awarded: Listed as awarded by Oklahoma. No document on file can be read for this.\n  - Cooperative or piggyback language: No document on file can be read for this.\n\n4. Options considered\n  - Ask purchasing about NPPGov and BuyBoard (Texas). The agency isn't on that program yet.\n  - Quotes from suppliers that sell it. Works only if the total stays under the formal-bid threshold.\n\n5. What is not known\n  - From the requester: deliver to, account code.\n  - What this will cost. No price file is loaded for NASPO ValuePoint, NPPGov and BuyBoard (Texas).\n  - Whether NASPO ValuePoint EV00000354, NPPGov and BuyBoard (Texas) 798-26 are current. They are research leads: confirm the term with purchasing before ordering.\n  - The amount where Phoenix starts asking for quotes, and how many.\n  - The amount where the city council votes.\n  - The city code itself: its site doesn't allow automated readers, so a person has to open § 43-11.",
+     "label": "Justification memo"
+    }
+   ],
+   "built_at": "2026-12-25T04:20:39.199Z"
+  }
+ },
+ {
+  "slug": "maricopa-county",
+  "metro": "Phoenix",
+  "government": "Maricopa County",
+  "state": "AZ",
+  "teaches": "Nothing on file fits, so the memo asks for a bid and starts the scope.",
+  "packet": {
+   "request": {
+    "id": "req_006",
+    "words": "a submersible drone for dam inspections",
+    "item": "submersible drone",
+    "quantity": 1,
+    "needed_by": null,
+    "department": "Flood Control",
+    "made_at": "2026-12-25T04:20:39.205Z",
+    "funding": "no",
+    "details": {
+     "from": "Example requester",
+     "department": "Flood Control",
+     "purpose": "Inspects dams without sending divers",
+     "needed_by": "September 1, 2027",
+     "deliver_to": null,
+     "account_code": null
+    }
+   },
+   "agency": {
+    "name": "Maricopa County",
+    "state": "AZ"
+   },
+   "made_by": null,
+   "verdict": {
+    "kind": "purchasing",
+    "label": "Goes to purchasing",
+    "join": null,
+    "cover": "none",
+    "total": null,
+    "reason": "No contract open to Maricopa County covers this request, and Agora holds no price the agency could buy at.",
+    "rule": "Maricopa County buys on a P-card under $10,000, with three quotes from $10,000, and by formal bid from $100,000. The total decides which.",
+    "rule_basis": "Read by Agora from the agency's published documents on December 25, 2026. Not legal advice.",
+    "approver": "Purchasing",
+    "next": [
+     "Purchasing reviews the packet, which starts the scope for a solicitation.",
+     "If a supplier's price comes in under $10,000, staff can buy it without one.",
+     "The packet lists contracts other governments hold for the same thing, nearest first, where Agora has any on file."
+    ],
+    "notes": [],
+    "state_warnings": []
+   },
+   "route": {
+    "headline": "No route in Agora covers this yet",
+    "title": "A new solicitation",
+    "why": "No contract open to Maricopa County covers this request, and Agora holds no price the agency could buy at.",
+    "needed": "Purchasing's go-ahead, and a scope for the solicitation.",
+    "supplier": null,
+    "contract": null,
+    "total": null,
+    "lines": []
+   },
+   "others": [
+    {
+     "label": "Quotes from suppliers that sell it",
+     "why": "Works only if the total stays under the formal-bid threshold."
+    }
+   ],
+   "map": {
+    "method": "It depends on the price",
+    "why": "Maricopa County buys on a P-card under $10,000, with three quotes from $10,000, and by formal bid from $100,000. The total decides which.",
+    "approver": "Purchasing",
+    "approver_known": false,
+    "vote": false,
+    "lines": [
+     {
+      "layer": "agency",
+      "id": "agency-unpriced",
+      "label": "The amount decides",
+      "status": "confirm",
+      "text": "Maricopa County buys on a P-card under $10,000, with three quotes from $10,000, and by formal bid from $100,000. The total decides which.",
+      "source": null
+     },
+     {
+      "layer": "contract",
+      "id": "contract-none",
+      "label": "No contract",
+      "status": "info",
+      "text": "Nothing already bid covers this, so the agency does its own competition.",
+      "source": null
+     },
+     {
+      "layer": "money",
+      "id": "money-no",
+      "label": "Grant or federal money",
+      "status": "met",
+      "text": "None. The federal rules don't apply.",
+      "source": null
+     },
+     {
+      "layer": "approval",
+      "id": "approval-unpriced",
+      "label": "Approval",
+      "status": "confirm",
+      "text": "The total decides who approves.",
+      "source": null
+     }
+    ],
+    "overlaps": [
+     "The state's figure for a county is $10,000 unless its board adopts $100,000. Maricopa County's code uses $100,000, so its board should have done that.",
+     "The code's own text starts quotes at $10,000. The county's web page calls $10,000 itself exempt. Agora follows the code."
+    ],
+    "missing": [
+     "Which co-op agreements the Board has approved."
+    ]
+   },
+   "quotes_needed": 3,
+   "price_basis": "By quote",
+   "looked": [
+    "The agency's own contracts: none covers it",
+    "Priced products and suppliers in Agora: none matches",
+    "State contracts: none covers it",
+    "Co-op contracts: none covers it",
+    "Contracts closed to the agency: none found",
+    "Local suppliers: none on file for it"
+   ],
+   "rules_basis": "Read by Agora from the agency's published documents on December 25, 2026. Not legal advice.",
+   "sources": [
+    {
+     "n": null,
+     "label": "Agora's contract records, searched December 25, 2026. Nothing in them covers this request.",
+     "href": "/data"
+    }
+   ],
+   "unknowns": [],
+   "check": null,
+   "federal": null,
+   "purchasing": null,
+   "similar": [],
+   "agreement": null,
+   "quotes": null,
+   "drafts": [
+    {
+     "kind": "solicitation_brief",
+     "written_by": "template",
+     "title": "Solicitation brief: submersible drone",
+     "text": "To: Purchasing\nFrom: Example requester, Flood Control\nDate: December 25, 2026\nSubject: Request for a solicitation: submersible drone\n\n1. What is needed\n  The request: \"a submersible drone for dam inspections\"\n  Item: submersible drone\n  Quantity: 1\n  Needed by: September 1, 2027\n  Used by: Parks and Recreation\n\n2. Answers so far\n  Paid from grant or federal money: No\n  Estimated total: not known. Agora holds no price for this\n\n3. Routes checked\n  - The agency's own contracts: none covers it\n  - Priced products and suppliers in Agora: none matches\n  - State contracts: none covers it\n  - Co-op contracts: none covers it\n  - Contracts closed to the agency: none found\n  - Local suppliers: none on file for it\n\n4. For purchasing to settle\n  - What it must do, and what would rule a product out: [Must-haves]\n  - Delivery, installation, training and warranty: [Terms]\n  - How bids will be compared: [Price only, or price with other factors]\n  - Whether other public agencies may use the award: [Yes / No]\n\nNo past solicitation in Agora is close to this one.\nRule: Maricopa County buys on a P-card under $10,000, with three quotes from $10,000, and by formal bid from $100,000. The total decides which.",
+     "label": "Solicitation brief"
+    },
+    {
+     "kind": "memo",
+     "written_by": "template",
+     "title": "Purchase justification memo",
+     "text": "MEMORANDUM\n\nTo: Purchasing, Maricopa County\nFrom: Example requester, Flood Control\nDate: December 25, 2026\nSubject: Submersible drone\n\n1. Decision needed\n  Start a solicitation for a submersible drone.\n  Goes to purchasing. No contract open to Maricopa County covers this request, and Agora holds no price the agency could buy at.\n\n2. The purchase\n  What it's for: Inspects dams without sending divers\n  Supplier: To be chosen\n  Contract: None fits\n  Price basis: No price on file\n  Needed by: September 1, 2027\n  Deliver to: [Deliver to]\n  Grant or federal money: No\n  Account code: [Account code]\n  Total: to be set by quote\n\n3. Options considered\n  - Quotes from suppliers that sell it. Works only if the total stays under the formal-bid threshold.\n\n4. What is not known\n  - What it will cost. Agora holds no price for it.\n  - From the requester: deliver to, account code.\n  - Which co-op agreements the Board has approved.",
+     "label": "Justification memo"
+    }
+   ],
+   "built_at": "2026-12-25T04:20:39.229Z"
+  }
+ }
+]

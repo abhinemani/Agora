@@ -188,6 +188,8 @@ button:focus-visible {
   .packet p, .packet li, .packet dt, .packet dd, .packet td, .packet th, .packet strong { font-size: 10pt !important; line-height: 1.35 !important; max-width: none !important; }
   .memo-page > * + * { margin-top: 14pt !important; }
   .memo-sign { margin-top: 34pt !important; }
+  /* The label on a worked example stays on the page without pushing the signatures off it. */
+  [data-example-note] { font-size: 8.5pt !important; line-height: 1.3 !important; padding: 3pt 8pt !important; margin: 0 0 8pt !important; }
   .memo-proof { break-before: page; border: 0 !important; margin: 0 !important; padding: 0 !important; }
   .memo-proof > * + * { margin-top: 10pt !important; }
   .memo-proof p, .memo-proof li, .memo-proof strong, .memo-proof a, .memo-proof span { font-size: 8.5pt !important; line-height: 1.3 !important; }

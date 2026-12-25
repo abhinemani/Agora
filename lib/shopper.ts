@@ -332,7 +332,9 @@ export function buildPlan(args: { results: Results; listings: Listing[]; rules: 
     else if (v.problems) unknowns.push(`${supplier} has ${v.problems} verification check${v.problems === 1 ? "" : "s"} that need${v.problems === 1 ? "s" : ""} attention. See its storefront.`);
   }
   const leads = [...members, ...joins].filter((h) => h.verification === "research_lead");
-  if (leads.length) unknowns.push(`Whether ${list(leads.map((h) => `${h.coop} ${h.contract_number}`))} ${leads.length === 1 ? "is" : "are"} current. ${leads.length === 1 ? "It is a research lead" : "They are research leads"}: confirm the term with purchasing before ordering.`);
+  // One master agreement can have several suppliers; it is named once.
+  const leadNames = [...new Set(leads.map((h) => [h.coop, h.contract_number].filter(Boolean).join(" ")))];
+  if (leads.length) unknowns.push(`Whether ${list(leadNames)} ${leadNames.length === 1 ? "is" : "are"} current. ${leadNames.length === 1 ? "It is a research lead" : "They are research leads"}: confirm the term with purchasing before ordering.`);
 
   // ---- the purchase file
   const items = chosen

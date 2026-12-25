@@ -12,7 +12,7 @@ const WRITE = "______________________________";
 const turn = () => new Paragraph({ children: [new PageBreak()] });
 
 /** `drafts` carries the person's own edits, by the draft's kind. */
-export function memoDocument(p: Packet, drafts: Record<string, string> = {}): Document {
+export function memoDocument(p: Packet, drafts: Record<string, string> = {}, example = false): Document {
   const m = memoOf(p);
   const lines = p.route.lines;
   return new Document({
@@ -24,6 +24,7 @@ export function memoDocument(p: Packet, drafts: Record<string, string> = {}): Do
         properties: PAGE,
         footers: { default: new Footer({ children: [new Paragraph({ children: [run(`Agora's records as of ${m.date}. State rules are research findings, not legal advice.  Page `, { size: 16, color: GREY }), new TextRun({ children: [PageNumber.CURRENT], size: 16, color: GREY })] })] }) },
         children: [
+          ...(example ? [para("An example made by Agora. The purchase is made up, and this government did not write it.", { bold: true, after: 160 })] : []),
           para("MEMO TO PURCHASING", { bold: true, color: NAVY, size: 18, after: 80 }),
           table([1100, WIDTH - 1100], [["To", m.to], ["From", m.from ?? WRITE], ["Date", m.date], ["About", m.title]].map(([k, v]) => [{ text: k }, { text: v, bold: true }])),
           new Paragraph({ heading: HeadingLevel.HEADING_1, spacing: { before: 280, after: 100 }, children: [run(m.ask)] }),
@@ -71,5 +72,5 @@ export function memoDocument(p: Packet, drafts: Record<string, string> = {}): Do
   });
 }
 
-export const memoBlob = (p: Packet, drafts?: Record<string, string>) => Packer.toBlob(memoDocument(p, drafts));
+export const memoBlob = (p: Packet, drafts?: Record<string, string>, example?: boolean) => Packer.toBlob(memoDocument(p, drafts, example));
 export const memoFilename = (p: Packet) => `memo-${p.request.item.replace(/[^\w]+/g, "-").replace(/^-+|-+$/g, "").toLowerCase().slice(0, 50)}.docx`;

@@ -24810,6 +24810,343 @@
    "asks": "This is a competition on qualifications, with public notice. A project under $300,000 is exempt from it."
   },
   {
+   "id": "mdk-small",
+   "state": "MD",
+   "gov": null,
+   "entity": "county",
+   "use": "rule",
+   "path": "small",
+   "name": "Services and supplies up to $15,000",
+   "covers": "In a county run by commissioners, services and supplies of $15,000 or less need no competitive bids.",
+   "things": [],
+   "min": null,
+   "max": 15000,
+   "only": "Only commissioner counties without home rule, except St. Mary's",
+   "conditions": [
+    {
+     "text": "Every contract carries a bond, whatever its size.",
+     "quote": "require a bond in connection with a contract, regardless of the amount",
+     "cite": "Md. Local Government § 12-301(c)(2)"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "establish a competitive bidding process for awarding contracts for services or the purchase of supplies if the contract exceeds $15,000",
+   "cite": "Md. Local Government § 12-301(c)(1)",
+   "source": {
+    "label": "Maryland Local Government Article, section 12-301",
+    "url": "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=glg&section=12-301",
+    "dated": "Read December 25, 2026"
+   },
+   "how": "official",
+   "asks": "Counties with a charter or code home rule are not covered. The county's own local laws may add rules."
+  },
+  {
+   "id": "mdk-small-marys",
+   "state": "MD",
+   "gov": null,
+   "entity": "county",
+   "use": "rule",
+   "path": "small",
+   "name": "St. Mary's County up to $50,000",
+   "covers": "In St. Mary's County, services and supplies of $50,000 or less need no competitive bids.",
+   "things": [],
+   "min": null,
+   "max": 50000,
+   "only": "Only St. Mary's County",
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "In St. Mary’s County, subsection (c) of this section applies only to a contract for services or the purchase of supplies if the contract exceeds $50,000.",
+   "cite": "Md. Local Government § 12-301(e)",
+   "source": {
+    "label": "Maryland Local Government Article, section 12-301",
+    "url": "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=glg&section=12-301",
+    "dated": "Read December 25, 2026"
+   },
+   "how": "official",
+   "asks": "The section covers commissioner counties. Check that the county has not since adopted home rule."
+  },
+  {
+   "id": "mdk-no-bids",
+   "state": "MD",
+   "gov": null,
+   "entity": "county",
+   "use": "rule",
+   "path": "special",
+   "name": "No bids came in",
+   "covers": "When a county run by commissioners asks for bids and gets none, it may buy in the way it thinks fit.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": "Only commissioner counties without home rule",
+   "conditions": [
+    {
+     "text": "Every contract carries a bond, whatever its size.",
+     "quote": "require a bond in connection with a contract, regardless of the amount",
+     "cite": "Md. Local Government § 12-301(c)(2)"
+    }
+   ],
+   "limits": [],
+   "approver": {
+    "text": "The county commissioners decide how to buy.",
+    "quote": "in a manner that the county commissioners consider appropriate",
+    "cite": "Md. Local Government § 12-301(c)(3)"
+   },
+   "papers": [],
+   "quote": "if no bids are submitted in response to a request for bids, obtain the services or supplies in a manner that the county commissioners consider appropriate",
+   "cite": "Md. Local Government § 12-301(c)(3)",
+   "source": {
+    "label": "Maryland Local Government Article, section 12-301",
+    "url": "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=glg&section=12-301",
+    "dated": "Read December 25, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "mdk-somerset-design",
+   "state": "MD",
+   "gov": null,
+   "entity": "county",
+   "use": "rule",
+   "path": "professional",
+   "name": "Somerset design and consulting",
+   "covers": "Somerset County needs no competitive bids for a contract that is only for design or consulting.",
+   "things": [
+    "design services",
+    "architects",
+    "engineers",
+    "consultants",
+    "consulting"
+   ],
+   "min": null,
+   "max": null,
+   "only": "Only Somerset County",
+   "conditions": [],
+   "limits": [
+    {
+     "text": "Design or consulting has to be all the contract covers.",
+     "quote": "a contract solely for design or consultation services",
+     "cite": "Md. Local Government § 12-301(d)"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "In Somerset County, subsection (c) of this section does not apply to a contract solely for design or consultation services.",
+   "cite": "Md. Local Government § 12-301(d)",
+   "source": {
+    "label": "Maryland Local Government Article, section 12-301",
+    "url": "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=glg&section=12-301",
+    "dated": "Read December 25, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "md-piggyback",
+   "state": "MD",
+   "gov": null,
+   "entity": null,
+   "use": "rule",
+   "path": "piggyback",
+   "name": "Existing state or local contracts",
+   "covers": "A city or county may join an existing Maryland state or local contract that was written to let others use it.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Joining saves money or paperwork, or serves another policy goal such as energy efficiency.",
+     "quote": "provide a cost savings in purchase price or administrative burden",
+     "cite": "Md. State Finance and Procurement § 13-110(e)(1)"
+    },
+    {
+     "text": "The contract contains a clause that lets other governments take part.",
+     "quote": "shall include a provision that facilitates other State and local entities and nonprofit entities to participate in the contract",
+     "cite": "Md. State Finance and Procurement § 13-110(c)(1)"
+    }
+   ],
+   "limits": [],
+   "approver": {
+    "text": "The governing body finds that joining meets one of these goals.",
+    "quote": "if the governing body of the entity determines that participation would",
+    "cite": "Md. State Finance and Procurement § 13-110(e)"
+   },
+   "papers": [],
+   "quote": "Notwithstanding any other law, a local entity may participate in an existing State or local contract drafted in accordance with this section, if the governing body of the entity determines that participation would",
+   "cite": "Md. State Finance and Procurement § 13-110(e)",
+   "source": {
+    "label": "Maryland State Finance and Procurement Article, section 13-110",
+    "url": "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gsf&section=13-110",
+    "dated": "Read December 25, 2026"
+   },
+   "how": "official",
+   "asks": "The clause is not required in contracts under $100,000, for capital projects or where it is not in the first buyer's interest, so check the contract for it."
+  },
+  {
+   "id": "mdk-garrett",
+   "state": "MD",
+   "gov": null,
+   "entity": "county",
+   "use": "rule",
+   "path": "piggyback",
+   "name": "Garrett County joining other contracts",
+   "covers": "Garrett County may buy from another government's or purchasing co-op's vendor contract.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": "Only Garrett County",
+   "conditions": [
+    {
+     "text": "The other body is a county, city, school board or government purchasing co-op.",
+     "quote": "a government cooperative purchasing organization",
+     "cite": "Md. Local Government § 12-302(a)(4)"
+    }
+   ],
+   "limits": [
+    {
+     "text": "It is for contracts of bodies outside the co-ops Garrett already belongs to.",
+     "quote": "does not participate in a cooperative purchasing agreement in which Garrett County is a member",
+     "cite": "Md. Local Government § 12-302(b)"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "The County Commissioners of Garrett County may purchase goods and services through a contract entered into by a vendor and a government organization that does not participate in a cooperative purchasing agreement in which Garrett County is a member.",
+   "cite": "Md. Local Government § 12-302(b)",
+   "source": {
+    "label": "Maryland Local Government Article, section 12-302",
+    "url": "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=glg&section=12-302",
+    "dated": "Read December 25, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "mdk-state",
+   "state": "MD",
+   "gov": null,
+   "entity": "county",
+   "use": "rule",
+   "path": "state",
+   "name": "Buying through the state",
+   "covers": "A home rule county may buy materials, supplies and equipment through the state's Department of General Services.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": "Only charter and code counties, not Baltimore City",
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "A county may provide for the purchase of materials, supplies, and equipment through the Department of General Services.",
+   "cite": "Md. Local Government § 10-310(b)",
+   "source": {
+    "label": "Maryland Local Government Article, section 10-310",
+    "url": "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=glg&section=10-310",
+    "dated": "Read December 25, 2026"
+   },
+   "how": "official",
+   "asks": "The county uses this power by passing a local law (10-102), so check that it has one. Services are not named."
+  },
+  {
+   "id": "mdc-state",
+   "state": "MD",
+   "gov": null,
+   "entity": "municipality",
+   "use": "rule",
+   "path": "state",
+   "name": "Buying through the state",
+   "covers": "A city or town may buy materials, supplies and equipment through the state's Department of General Services.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": "Not Baltimore City, which the law treats separately",
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "the purchase of materials, supplies, and equipment through the Department of General Services",
+   "cite": "Md. Local Government § 5-205(c)(1)",
+   "source": {
+    "label": "Maryland Local Government Article, section 5-205",
+    "url": "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=glg&section=5-205",
+    "dated": "Read December 25, 2026"
+   },
+   "how": "official",
+   "asks": "The text says a city \"may provide for\" this, so check that the city's charter or code does. Services are not named."
+  },
+  {
+   "id": "mdc-coop",
+   "state": "MD",
+   "gov": null,
+   "entity": "municipality",
+   "use": "rule",
+   "path": "coop",
+   "name": "Joint buying with other cities",
+   "covers": "Cities and towns may agree to buy goods, services and construction together.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": "Not Baltimore City, which the law treats separately",
+   "conditions": [
+    {
+     "text": "The agreement is with other cities or towns.",
+     "quote": "A municipality may enter into an agreement with other municipalities for purposes including",
+     "cite": "Md. Local Government § 5-205(e)"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "the cooperative procurement of goods and services, including construction services",
+   "cite": "Md. Local Government § 5-205(e)(2)",
+   "source": {
+    "label": "Maryland Local Government Article, section 5-205",
+    "url": "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=glg&section=5-205",
+    "dated": "Read December 25, 2026"
+   },
+   "how": "official",
+   "asks": "The law lets cities buy together. It does not say the group may skip bids, so check each city's own rules."
+  },
+  {
+   "id": "md-joint",
+   "state": "MD",
+   "gov": null,
+   "entity": null,
+   "use": "rule",
+   "path": "interlocal",
+   "name": "Running programs with other governments",
+   "covers": "A city or county may run a program jointly with other Maryland governments under an agreement.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "It does not lift any duty the law puts on a member.",
+     "quote": "does not relieve a State or local entity or other participant of the agreement from any obligation or responsibility imposed on the entity by law",
+     "cite": "Md. State Finance and Procurement § 13-110(d)(3)"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "A State or local entity may enter into an agreement for the cooperative or joint administration of programs with one or more other State or local entities.",
+   "cite": "Md. State Finance and Procurement § 13-110(d)(1)",
+   "source": {
+    "label": "Maryland State Finance and Procurement Article, section 13-110",
+    "url": "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gsf&section=13-110",
+    "dated": "Read December 25, 2026"
+   },
+   "how": "official",
+   "asks": "An outside purchase made under the agreement still follows the buying rules that apply."
+  },
+  {
    "id": "mek-small-1",
    "state": "ME",
    "gov": null,
@@ -51680,6 +52017,46 @@
    "state": "MA",
    "gov": null,
    "text": "Massachusetts: no state law was found that lets a buyer use another government's services contract when that contract was not bid on its behalf."
+  },
+  {
+   "state": "MD",
+   "gov": null,
+   "text": "Maryland: buying rules are mostly local. State law gives a dollar limit only to counties run by commissioners. Charter counties, code counties, Baltimore City and all cities and towns follow their own charters, codes and local laws, which were not read."
+  },
+  {
+   "state": "MD",
+   "gov": null,
+   "text": "Maryland: which counties are commissioner counties today was not confirmed. The Local Government Article defines them (1-101(d)) but does not list them."
+  },
+  {
+   "state": "MD",
+   "gov": null,
+   "text": "Maryland: the state procurement law (State Finance and Procurement Article, Division II), with its $100,000 small purchase limit in 13-109 and its sole source and emergency rules, is written for state units, so none of it is recorded for local governments."
+  },
+  {
+   "state": "MD",
+   "gov": null,
+   "text": "Maryland: no state law found lets a city or county skip bids for a sole source, an emergency, or named goods such as insurance, books or utilities."
+  },
+  {
+   "state": "MD",
+   "gov": null,
+   "text": "Maryland: public works. No statewide local bid limit for construction was found. Section 12-301 names services and supplies only, and 10-310(a) says a county \"may\" provide for bidding."
+  },
+  {
+   "state": "MD",
+   "gov": null,
+   "text": "Maryland: preferred providers. State Finance and Procurement 14-103 makes a \"State aided or controlled entity\" buy from Maryland Correctional Enterprises, Blind Industries and the Employment Works Program. Whether a city or county that receives state aid is such an entity was not settled."
+  },
+  {
+   "state": "MD",
+   "gov": null,
+   "text": "Maryland: GSA schedules and out-of-state or national co-op contracts. Section 13-110(e) covers only an existing \"State or local contract\" written under that section. Nothing read says plainly that a city or county may use other contracts."
+  },
+  {
+   "state": "MD",
+   "gov": null,
+   "text": "Maryland: public local laws for single counties, held outside the Local Government Article, were not on the pages read. The website prints no currency date on each section."
   },
   {
    "state": "ME",

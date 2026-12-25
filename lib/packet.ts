@@ -153,6 +153,10 @@ export async function buildPacket(db: Db, results: Results, found: Plan, author:
     drafts: packetKinds(verdict).map((k) => ({ ...paperworkTemplate(results, plan, k, author ? { ...author, department } : (details.from ? { name: details.from, department } : null), verdict), label: PAPERWORK_LABEL[k] })),
     built_at: new Date().toISOString(),
   };
-  for (const d of packet.drafts) if (d.kind === "memo") d.text = memoText(memoOf(packet));
+  for (const d of packet.drafts) {
+    if (d.kind === "memo") d.text = memoText(memoOf(packet));
+    // On a contract, the requisition names the rule that allows it before the one it stands in for.
+    else if (packet.relied && ways !== "open_market") d.text = d.text.replace(/^Rule: (.*)$/m, (_, rule) => `Allowed by: ${packet.relied!.name} (${packet.relied!.gov ?? "state law"}, ${packet.relied!.cite})\nWithout the contract: ${rule}`);
+  }
   return packet;
 }

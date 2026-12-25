@@ -13,7 +13,7 @@
     "quantity": 80,
     "needed_by": null,
     "department": "Justice of the Peace courts",
-    "made_at": "2026-12-25T20:10:48.622Z",
+    "made_at": "2026-12-25T21:15:19.578Z",
     "funding": "no",
     "details": {
      "from": "Example requester",
@@ -67,7 +67,7 @@
    },
    "others": [
     {
-     "label": "Get a quote through BuyBoard (Texas) and Sourcewell",
+     "label": "Get a quote through BuyBoard (Texas)",
      "why": "No price on file, so it starts with a quote.",
      "href": "#coops"
     },
@@ -318,8 +318,8 @@
     }
    ],
    "unknowns": [
-    "What this will cost. No price file is loaded for BuyBoard (Texas), Sourcewell and E&I Cooperative Services.",
-    "Whether BuyBoard (Texas) 813-26, Sourcewell 112124-CAN, E&I Cooperative Services EI00382 and E&I Cooperative Services EI00383 are current. They are research leads: confirm the term with purchasing before ordering."
+    "Whether a quote would beat Canon USA's price. No price file is loaded for BuyBoard (Texas) and E&I Cooperative Services, so those contracts are compared by scope only.",
+    "Whether BuyBoard (Texas) 813-26, E&I Cooperative Services EI00382 and E&I Cooperative Services EI00383 are current. They are research leads: confirm the term with purchasing before ordering."
    ],
    "check": {
     "contract_id": "con_d518c625592a58264638",
@@ -393,18 +393,18 @@
      "kind": "requisition",
      "written_by": "template",
      "title": "Requisition",
-     "text": "REQUISITION\n\nAgency: Dallas County, TX\nRequested by: Example requester, Justice of the Peace courts\nDate: December 25, 2026\nNeeded by: June 1, 2027\nDeliver to: [Address]\n\nItems\n  - 80 × imageFORCE 1440F (7188C001AA) at $743 / each: $59,440\n  Total: $59,440\n\nSupplier: Canon USA\nContract: Sourcewell 112124-CAN\nPrice basis: Published price\nPaid from grant or federal money: No\nAccount code: [Account code]\n\nRule: At $50,000 or more, the manual asks for a formal solicitation.\nApprover: Commissioners Court\n\nRequested by (signature): ____________________    Date: __________\nApproved by (signature):  ____________________    Date: __________",
+     "text": "REQUISITION\n\nAgency: Dallas County, TX\nRequested by: Example requester, Justice of the Peace courts\nDate: December 25, 2026\nNeeded by: June 1, 2027\nDeliver to: [Address]\n\nItems\n  - 80 × imageFORCE 1440F (7188C001AA) at $743 / each: $59,440\n  Total: $59,440\n\nSupplier: Canon USA\nContract: Sourcewell 112124-CAN\nPrice basis: Published price\nPaid from grant or federal money: No\nAccount code: [Account code]\n\nAllowed by: Purchasing co-ops (Dallas County, Section 1.A.6(l))\nWithout the contract: At $50,000 or more, the manual asks for a formal solicitation.\nApprover: Commissioners Court\n\nRequested by (signature): ____________________    Date: __________\nApproved by (signature):  ____________________    Date: __________",
      "label": "Requisition"
     },
     {
      "kind": "memo",
      "written_by": "template",
      "title": "Purchase justification memo",
-     "text": "MEMORANDUM\n\nTo: Purchasing, Dallas County\nFrom: Example requester, Justice of the Peace courts\nDate: December 25, 2026\nSubject: 80 copiers\n\n1. Decision needed\n  Approve 80 copiers from Canon USA on Sourcewell 112124-CAN for $59,440.\n  Yes, through purchasing. $59,440 is over the amount staff can order on their own. Canon USA's Sourcewell 112124-CAN covers it, so purchasing may not need a new bid.\n\n2. The purchase\n  What it's for: Replaces desktop copiers that are out of service life\n  Supplier: Canon USA\n  Contract: Sourcewell 112124-CAN\n  Allowed by: Purchasing co-ops (Dallas County, Section 1.A.6(l))\n  Price basis: Published price\n  Needed by: June 1, 2027\n  Deliver to: [Deliver to]\n  Grant or federal money: No\n  Account code: [Account code]\n  Total: $59,440\n\n3. Before anything is ordered\n  - Using a co-op: The county may use a co-op once the Commissioners Court has approved an interlocal contract with it.\n  - Written pricing: Every requisition carries written pricing.\n  - Form 1295: The supplier files Form 1295 with the state ethics commission. It is needed at $1 million, and at any amount the governing body votes on.\n  - Competitively awarded: Listed as awarded by Sourcewell. No document on file can be read for this.\n  - Cooperative or piggyback language: No document on file can be read for this.\n\nWhat lets it be bought this way\n  Purchasing co-ops, Dallas County: Goods and services, even ones that would need a bid, can be bought through a co-op.\n  - The co-op's bid stands in for the county's.\n  - Purchasing decides the method, not the department.\n  - Over $50,000 the Commissioners Court approves.\n  - “may be procured through a Cooperative Purchasing Program (such as the TASB Buy Board) if the Commissioners Court has approved an Interlocal Contract with the Cooperative Purchasing Program” Section 1.A.6(l)\n\n4. Options considered\n  - Get a quote through BuyBoard (Texas) and Sourcewell. No price on file, so it starts with a quote.\n  - Ask purchasing about E&I Cooperative Services. The agency isn't on that program yet.\n\n5. What is not known\n  - From the requester: deliver to, account code.\n  - What this will cost. No price file is loaded for BuyBoard (Texas), Sourcewell and E&I Cooperative Services.\n  - Whether BuyBoard (Texas) 813-26, Sourcewell 112124-CAN, E&I Cooperative Services EI00382 and E&I Cooperative Services EI00383 are current. They are research leads: confirm the term with purchasing before ordering.\n  - How many quotes the county wants from $3,001 to $49,999.\n  - Which co-ops the Commissioners Court has approved a contract with.",
+     "text": "MEMORANDUM\n\nTo: Purchasing, Dallas County\nFrom: Example requester, Justice of the Peace courts\nDate: December 25, 2026\nSubject: 80 copiers\n\n1. Decision needed\n  Approve 80 copiers from Canon USA on Sourcewell 112124-CAN for $59,440.\n  Yes, through purchasing. $59,440 is over the amount staff can order on their own. Canon USA's Sourcewell 112124-CAN covers it, so purchasing may not need a new bid.\n\n2. The purchase\n  What it's for: Replaces desktop copiers that are out of service life\n  Supplier: Canon USA\n  Contract: Sourcewell 112124-CAN\n  Allowed by: Purchasing co-ops (Dallas County, Section 1.A.6(l))\n  Price basis: Published price\n  Needed by: June 1, 2027\n  Deliver to: [Deliver to]\n  Grant or federal money: No\n  Account code: [Account code]\n  Total: $59,440\n\n3. Before anything is ordered\n  - Using a co-op: The county may use a co-op once the Commissioners Court has approved an interlocal contract with it.\n  - Written pricing: Every requisition carries written pricing.\n  - Form 1295: The supplier files Form 1295 with the state ethics commission. It is needed at $1 million, and at any amount the governing body votes on.\n  - Competitively awarded: Listed as awarded by Sourcewell. No document on file can be read for this.\n  - Cooperative or piggyback language: No document on file can be read for this.\n\nWhat lets it be bought this way\n  Purchasing co-ops, Dallas County: Goods and services, even ones that would need a bid, can be bought through a co-op.\n  - The co-op's bid stands in for the county's.\n  - Purchasing decides the method, not the department.\n  - Over $50,000 the Commissioners Court approves.\n  - “may be procured through a Cooperative Purchasing Program (such as the TASB Buy Board) if the Commissioners Court has approved an Interlocal Contract with the Cooperative Purchasing Program” Section 1.A.6(l)\n\n4. Options considered\n  - Get a quote through BuyBoard (Texas). No price on file, so it starts with a quote.\n  - Ask purchasing about E&I Cooperative Services. The agency isn't on that program yet.\n\n5. What is not known\n  - From the requester: deliver to, account code.\n  - Whether a quote would beat Canon USA's price. No price file is loaded for BuyBoard (Texas) and E&I Cooperative Services, so those contracts are compared by scope only.\n  - Whether BuyBoard (Texas) 813-26, E&I Cooperative Services EI00382 and E&I Cooperative Services EI00383 are current. They are research leads: confirm the term with purchasing before ordering.\n  - How many quotes the county wants from $3,001 to $49,999.\n  - Which co-ops the Commissioners Court has approved a contract with.",
      "label": "Justification memo"
     }
    ],
-   "built_at": "2026-12-25T20:10:49.919Z"
+   "built_at": "2026-12-25T21:15:21.098Z"
   }
  },
  {
@@ -421,7 +421,7 @@
     "quantity": 60,
     "needed_by": null,
     "department": "Park and Recreation",
-    "made_at": "2026-12-25T20:10:49.928Z",
+    "made_at": "2026-12-25T21:15:21.107Z",
     "funding": "no",
     "details": {
      "from": "Example requester",
@@ -746,7 +746,7 @@
      "kind": "requisition",
      "written_by": "template",
      "title": "Requisition",
-     "text": "REQUISITION\n\nAgency: City of Dallas, TX\nRequested by: Example requester, Park and Recreation\nDate: December 25, 2026\nNeeded by: April 15, 2027\nDeliver to: [Address]\n\nItems\n  - 60 × Burke Picnic Table 6ft (part 580-0158) (580-0158) at $706.80 / each: $42,408\n  Total: $42,408\n\nSupplier: BCI Burke Company, LLC\nContract: OMNIA Partners R220201\nPrice basis: Contract net price\nPaid from grant or federal money: No\nAccount code: [Account code]\n\nRule: The city may buy goods through a co-op once the council has authorized it by resolution. That meets the city's bidding rule.\nApprover: Purchasing\n\nRequested by (signature): ____________________    Date: __________\nApproved by (signature):  ____________________    Date: __________",
+     "text": "REQUISITION\n\nAgency: City of Dallas, TX\nRequested by: Example requester, Park and Recreation\nDate: December 25, 2026\nNeeded by: April 15, 2027\nDeliver to: [Address]\n\nItems\n  - 60 × Burke Picnic Table 6ft (part 580-0158) (580-0158) at $706.80 / each: $42,408\n  Total: $42,408\n\nSupplier: BCI Burke Company, LLC\nContract: OMNIA Partners R220201\nPrice basis: Contract net price\nPaid from grant or federal money: No\nAccount code: [Account code]\n\nAllowed by: Purchasing co-ops (City of Dallas, City Code 2-32(h))\nWithout the contract: The city may buy goods through a co-op once the council has authorized it by resolution. That meets the city's bidding rule.\nApprover: Purchasing\n\nRequested by (signature): ____________________    Date: __________\nApproved by (signature):  ____________________    Date: __________",
      "label": "Requisition"
     },
     {
@@ -757,7 +757,7 @@
      "label": "Justification memo"
     }
    ],
-   "built_at": "2026-12-25T20:10:49.964Z"
+   "built_at": "2026-12-25T21:15:21.143Z"
   }
  },
  {
@@ -774,7 +774,7 @@
     "quantity": 25,
     "needed_by": null,
     "department": "Public Health",
-    "made_at": "2026-12-25T20:10:49.969Z",
+    "made_at": "2026-12-25T21:15:21.149Z",
     "funding": "yes",
     "details": {
      "from": "Example requester",
@@ -829,7 +829,7 @@
    },
    "others": [
     {
-     "label": "Get a quote through BuyBoard (Texas) and Sourcewell",
+     "label": "Get a quote through BuyBoard (Texas)",
      "why": "No price on file, so it starts with a quote.",
      "href": "#coops"
     },
@@ -1072,8 +1072,8 @@
     }
    ],
    "unknowns": [
-    "What this will cost. No price file is loaded for BuyBoard (Texas), Sourcewell and E&I Cooperative Services.",
-    "Whether BuyBoard (Texas) 813-26, Sourcewell 112124-CAN, E&I Cooperative Services EI00382 and E&I Cooperative Services EI00383 are current. They are research leads: confirm the term with purchasing before ordering."
+    "Whether a quote would beat Canon USA's price. No price file is loaded for BuyBoard (Texas) and E&I Cooperative Services, so those contracts are compared by scope only.",
+    "Whether BuyBoard (Texas) 813-26, E&I Cooperative Services EI00382 and E&I Cooperative Services EI00383 are current. They are research leads: confirm the term with purchasing before ordering."
    ],
    "check": {
     "contract_id": "con_d518c625592a58264638",
@@ -1224,18 +1224,18 @@
      "kind": "requisition",
      "written_by": "template",
      "title": "Requisition",
-     "text": "REQUISITION\n\nAgency: Jefferson County, CO\nRequested by: Example requester, Public Health\nDate: December 25, 2026\nNeeded by: March 31, 2027\nDeliver to: [Address]\n\nItems\n  - 25 × imageFORCE 1440F (7188C001AA) at $743 / each: $18,575\n  Total: $18,575\n\nSupplier: Canon USA\nContract: Sourcewell 112124-CAN\nPrice basis: Published price\nPaid from grant or federal money: Yes\nAccount code: [Account code]\n\nRule: Federal money brings the federal procurement standard, above a $15,000 micro-purchase threshold.\nApprover: Purchasing\n\nRequested by (signature): ____________________    Date: __________\nApproved by (signature):  ____________________    Date: __________",
+     "text": "REQUISITION\n\nAgency: Jefferson County, CO\nRequested by: Example requester, Public Health\nDate: December 25, 2026\nNeeded by: March 31, 2027\nDeliver to: [Address]\n\nItems\n  - 25 × imageFORCE 1440F (7188C001AA) at $743 / each: $18,575\n  Total: $18,575\n\nSupplier: Canon USA\nContract: Sourcewell 112124-CAN\nPrice basis: Published price\nPaid from grant or federal money: Yes\nAccount code: [Account code]\n\nAllowed by: Cooperative contracts (Jefferson County, Procedures L.11.a)\nWithout the contract: Federal money brings the federal procurement standard, above a $15,000 micro-purchase threshold.\nApprover: Purchasing\n\nRequested by (signature): ____________________    Date: __________\nApproved by (signature):  ____________________    Date: __________",
      "label": "Requisition"
     },
     {
      "kind": "memo",
      "written_by": "template",
      "title": "Purchase justification memo",
-     "text": "MEMORANDUM\n\nTo: Purchasing, Jefferson County\nFrom: Example requester, Public Health\nDate: December 25, 2026\nSubject: 25 copiers\n\n1. Decision needed\n  Confirm the federal terms, then approve 25 copiers from Canon USA on Sourcewell 112124-CAN for $18,575.\n  Yes, once purchasing agrees. Federal or grant money pays for this. Agora has not confirmed that Canon USA's Sourcewell 112124-CAN carries the federal procurement terms, so it doesn't count as ready.\n\n2. The purchase\n  What it's for: Equips clinics under a federal health grant\n  Supplier: Canon USA\n  Contract: Sourcewell 112124-CAN\n  Allowed by: Cooperative contracts (Jefferson County, Procedures L.11.a)\n  Price basis: Published price\n  Needed by: March 31, 2027\n  Deliver to: [Deliver to]\n  Grant or federal money: Yes\n  Account code: [Account code]\n  Total: $18,575\n\n3. Before anything is ordered\n  - Quotes start sooner: With federal money, quotes start above $15,000, not $25,000.\n  - Federal micro-purchase: $18,575 is over the $15,000 federal micro-purchase threshold, so the federal procurement standard applies.\n  - Competitively awarded: Listed as awarded by Sourcewell. No document on file can be read for this.\n  - Cooperative or piggyback language: No document on file can be read for this.\n  - Colorado's rule: Express statute with procedural steps or limits. Purchasing should confirm.\n  - Federal contract terms: A contract counts for federal money only when its own text carries the federal terms.\n\nWhat lets it be bought this way\n  Cooperative contracts, Jefferson County: Goods or services on a purchasing cooperative's contract that was competitively awarded, at any dollar amount.\n  - Any dollar amount.\n  - Limit: The cooperative must have run a competition and made an award.\n  - “Goods or services may be purchased through contracts or price agreements established by a governmental procurement entity or purchasing cooperative that has completed a competitive solicitation and award.” Procedures L.11.a\n\n4. Options considered\n  - Get a quote through BuyBoard (Texas) and Sourcewell. No price on file, so it starts with a quote.\n  - Ask purchasing about E&I Cooperative Services. The agency isn't on that program yet.\n\n5. What is not known\n  - From the requester: deliver to, account code.\n  - What this will cost. No price file is loaded for BuyBoard (Texas), Sourcewell and E&I Cooperative Services.\n  - Whether BuyBoard (Texas) 813-26, Sourcewell 112124-CAN, E&I Cooperative Services EI00382 and E&I Cooperative Services EI00383 are current. They are research leads: confirm the term with purchasing before ordering.",
+     "text": "MEMORANDUM\n\nTo: Purchasing, Jefferson County\nFrom: Example requester, Public Health\nDate: December 25, 2026\nSubject: 25 copiers\n\n1. Decision needed\n  Confirm the federal terms, then approve 25 copiers from Canon USA on Sourcewell 112124-CAN for $18,575.\n  Yes, once purchasing agrees. Federal or grant money pays for this. Agora has not confirmed that Canon USA's Sourcewell 112124-CAN carries the federal procurement terms, so it doesn't count as ready.\n\n2. The purchase\n  What it's for: Equips clinics under a federal health grant\n  Supplier: Canon USA\n  Contract: Sourcewell 112124-CAN\n  Allowed by: Cooperative contracts (Jefferson County, Procedures L.11.a)\n  Price basis: Published price\n  Needed by: March 31, 2027\n  Deliver to: [Deliver to]\n  Grant or federal money: Yes\n  Account code: [Account code]\n  Total: $18,575\n\n3. Before anything is ordered\n  - Quotes start sooner: With federal money, quotes start above $15,000, not $25,000.\n  - Federal micro-purchase: $18,575 is over the $15,000 federal micro-purchase threshold, so the federal procurement standard applies.\n  - Competitively awarded: Listed as awarded by Sourcewell. No document on file can be read for this.\n  - Cooperative or piggyback language: No document on file can be read for this.\n  - Colorado's rule: Express statute with procedural steps or limits. Purchasing should confirm.\n  - Federal contract terms: A contract counts for federal money only when its own text carries the federal terms.\n\nWhat lets it be bought this way\n  Cooperative contracts, Jefferson County: Goods or services on a purchasing cooperative's contract that was competitively awarded, at any dollar amount.\n  - Any dollar amount.\n  - Limit: The cooperative must have run a competition and made an award.\n  - “Goods or services may be purchased through contracts or price agreements established by a governmental procurement entity or purchasing cooperative that has completed a competitive solicitation and award.” Procedures L.11.a\n\n4. Options considered\n  - Get a quote through BuyBoard (Texas). No price on file, so it starts with a quote.\n  - Ask purchasing about E&I Cooperative Services. The agency isn't on that program yet.\n\n5. What is not known\n  - From the requester: deliver to, account code.\n  - Whether a quote would beat Canon USA's price. No price file is loaded for BuyBoard (Texas) and E&I Cooperative Services, so those contracts are compared by scope only.\n  - Whether BuyBoard (Texas) 813-26, E&I Cooperative Services EI00382 and E&I Cooperative Services EI00383 are current. They are research leads: confirm the term with purchasing before ordering.",
      "label": "Justification memo"
     }
    ],
-   "built_at": "2026-12-25T20:10:50.017Z"
+   "built_at": "2026-12-25T21:15:21.207Z"
   }
  },
  {
@@ -1252,7 +1252,7 @@
     "quantity": 40,
     "needed_by": null,
     "department": "Police",
-    "made_at": "2026-12-25T20:10:50.022Z",
+    "made_at": "2026-12-25T21:15:21.212Z",
     "funding": "no",
     "details": {
      "from": "Example requester",
@@ -1276,7 +1276,7 @@
     "cover": "open",
     "total": null,
     "reason": "Angel Armor, LLC's NASPO ValuePoint 198463 covers this with no price on file, so the price comes by quote under that contract.",
-    "rule": "Aurora buys on a P-card under $25,000, with three quotes from $25,000, and by formal bid from $50,000. The total decides which.",
+    "rule": "Aurora lets staff buy under $25,000 without quotes, asks for three quotes from $25,000, and takes formal bids from $50,000. The total decides which.",
     "rule_basis": "Read by Agora from the agency's published documents on December 25, 2026. Not legal advice.",
     "approver": "Purchasing",
     "next": [
@@ -1310,7 +1310,7 @@
    ],
    "map": {
     "method": "It depends on the price",
-    "why": "Aurora buys on a P-card under $25,000, with three quotes from $25,000, and by formal bid from $50,000. The total decides which.",
+    "why": "Aurora lets staff buy under $25,000 without quotes, asks for three quotes from $25,000, and takes formal bids from $50,000. The total decides which.",
     "approver": "Purchasing",
     "approver_known": false,
     "vote": false,
@@ -1320,7 +1320,7 @@
       "id": "agency-unpriced",
       "label": "The amount decides",
       "status": "confirm",
-      "text": "Aurora buys on a P-card under $25,000, with three quotes from $25,000, and by formal bid from $50,000. The total decides which.",
+      "text": "Aurora lets staff buy under $25,000 without quotes, asks for three quotes from $25,000, and takes formal bids from $50,000. The total decides which.",
       "source": null
      },
      {
@@ -1571,11 +1571,11 @@
      "kind": "memo",
      "written_by": "template",
      "title": "Purchase justification memo",
-     "text": "MEMORANDUM\n\nTo: Purchasing, City of Aurora\nFrom: Example requester, Police\nDate: December 25, 2026\nSubject: 40 body armor vests\n\n1. Decision needed\n  Get a price for 40 body armor vests from Angel Armor, LLC on NASPO ValuePoint 198463.\n  Yes, once there's a price. Angel Armor, LLC's NASPO ValuePoint 198463 covers this with no price on file, so the price comes by quote under that contract.\n\n2. The purchase\n  What it's for: Outfits the spring academy class\n  Supplier: Angel Armor, LLC\n  Contract: NASPO ValuePoint 198463\n  Allowed by: Cooperative purchasing (City of Aurora, City Code § 2-679)\n  Price basis: No price on file\n  Needed by: April 1, 2027\n  Deliver to: [Deliver to]\n  Grant or federal money: No\n  Account code: [Account code]\n  Total: to be set by quote\n\n3. Before anything is ordered\n  - The amount decides: Aurora buys on a P-card under $25,000, with three quotes from $25,000, and by formal bid from $50,000. The total decides which.\n  - Using a co-op: Agora hasn't read what Aurora's own rules say about co-ops.\n  - Competitively awarded: Listed as awarded by Colorado. No document on file can be read for this.\n  - Cooperative or piggyback language: No document on file can be read for this.\n  - Colorado's rule: Express statute with procedural steps or limits. Purchasing should confirm.\n\nWhat lets it be bought this way\n  Cooperative purchasing, City of Aurora: Joining other governments' cooperative purchasing and contracting plans when that serves the city.\n  - “The purchasing manager has authority to join other units of government in cooperative purchasing and contracting plans when the city's best interests would be served” City Code § 2-679\n\n4. Options considered\n  - Ask purchasing about NPPGov. The agency isn't on that program yet.\n  - A new solicitation. The slowest route: for when nothing already in place fits.\n\n5. What is not known\n  - From the requester: deliver to, account code.\n  - What this will cost. No price file is loaded for NASPO ValuePoint and NPPGov.\n  - Whether NASPO ValuePoint 198463, NASPO ValuePoint 198464 and NPPGov are current. They are research leads: confirm the term with purchasing before ordering.\n  - Aurora's own section on co-op purchases (City Code § 2-679).",
+     "text": "MEMORANDUM\n\nTo: Purchasing, City of Aurora\nFrom: Example requester, Police\nDate: December 25, 2026\nSubject: 40 body armor vests\n\n1. Decision needed\n  Get a price for 40 body armor vests from Angel Armor, LLC on NASPO ValuePoint 198463.\n  Yes, once there's a price. Angel Armor, LLC's NASPO ValuePoint 198463 covers this with no price on file, so the price comes by quote under that contract.\n\n2. The purchase\n  What it's for: Outfits the spring academy class\n  Supplier: Angel Armor, LLC\n  Contract: NASPO ValuePoint 198463\n  Allowed by: Cooperative purchasing (City of Aurora, City Code § 2-679)\n  Price basis: No price on file\n  Needed by: April 1, 2027\n  Deliver to: [Deliver to]\n  Grant or federal money: No\n  Account code: [Account code]\n  Total: to be set by quote\n\n3. Before anything is ordered\n  - The amount decides: Aurora lets staff buy under $25,000 without quotes, asks for three quotes from $25,000, and takes formal bids from $50,000. The total decides which.\n  - Using a co-op: Agora hasn't read what Aurora's own rules say about co-ops.\n  - Competitively awarded: Listed as awarded by Colorado. No document on file can be read for this.\n  - Cooperative or piggyback language: No document on file can be read for this.\n  - Colorado's rule: Express statute with procedural steps or limits. Purchasing should confirm.\n\nWhat lets it be bought this way\n  Cooperative purchasing, City of Aurora: Joining other governments' cooperative purchasing and contracting plans when that serves the city.\n  - “The purchasing manager has authority to join other units of government in cooperative purchasing and contracting plans when the city's best interests would be served” City Code § 2-679\n\n4. Options considered\n  - Ask purchasing about NPPGov. The agency isn't on that program yet.\n  - A new solicitation. The slowest route: for when nothing already in place fits.\n\n5. What is not known\n  - From the requester: deliver to, account code.\n  - What this will cost. No price file is loaded for NASPO ValuePoint and NPPGov.\n  - Whether NASPO ValuePoint 198463, NASPO ValuePoint 198464 and NPPGov are current. They are research leads: confirm the term with purchasing before ordering.\n  - Aurora's own section on co-op purchases (City Code § 2-679).",
      "label": "Justification memo"
     }
    ],
-   "built_at": "2026-12-25T20:10:50.044Z"
+   "built_at": "2026-12-25T21:15:21.237Z"
   }
  },
  {
@@ -1592,7 +1592,7 @@
     "quantity": 12,
     "needed_by": null,
     "department": "Parks and Recreation",
-    "made_at": "2026-12-25T20:10:50.050Z",
+    "made_at": "2026-12-25T21:15:21.244Z",
     "funding": "no",
     "details": {
      "from": "Example requester",
@@ -1924,7 +1924,7 @@
      "label": "Justification memo"
     }
    ],
-   "built_at": "2026-12-25T20:10:50.071Z"
+   "built_at": "2026-12-25T21:15:21.265Z"
   }
  },
  {
@@ -1941,7 +1941,7 @@
     "quantity": 1,
     "needed_by": null,
     "department": "Flood Control",
-    "made_at": "2026-12-25T20:10:50.076Z",
+    "made_at": "2026-12-25T21:15:21.271Z",
     "funding": "no",
     "details": {
      "from": "Example requester",
@@ -1965,7 +1965,7 @@
     "cover": "none",
     "total": null,
     "reason": "Maricopa County's own rules let staff buy under $10,000 with no quotes and no contract. Agora has no price for this, so the price decides.",
-    "rule": "Maricopa County buys on a P-card under $10,000, with three quotes from $10,000, and by formal bid from $100,000. The total decides which.",
+    "rule": "Maricopa County lets staff buy under $10,000 without quotes, asks for three quotes from $10,000, and takes formal bids from $100,000. The total decides which.",
     "rule_basis": "Read by Agora from the agency's published documents on December 25, 2026. Not legal advice.",
     "approver": "Purchasing",
     "next": [
@@ -1989,7 +1989,7 @@
    "others": [],
    "map": {
     "method": "It depends on the price",
-    "why": "Maricopa County buys on a P-card under $10,000, with three quotes from $10,000, and by formal bid from $100,000. The total decides which.",
+    "why": "Maricopa County lets staff buy under $10,000 without quotes, asks for three quotes from $10,000, and takes formal bids from $100,000. The total decides which.",
     "approver": "Purchasing",
     "approver_known": false,
     "vote": false,
@@ -1999,7 +1999,7 @@
       "id": "agency-unpriced",
       "label": "The amount decides",
       "status": "confirm",
-      "text": "Maricopa County buys on a P-card under $10,000, with three quotes from $10,000, and by formal bid from $100,000. The total decides which.",
+      "text": "Maricopa County lets staff buy under $10,000 without quotes, asks for three quotes from $10,000, and takes formal bids from $100,000. The total decides which.",
       "source": null
      },
      {
@@ -2123,7 +2123,7 @@
      "label": "Justification memo"
     }
    ],
-   "built_at": "2026-12-25T20:10:50.100Z"
+   "built_at": "2026-12-25T21:15:21.297Z"
   }
  }
 ]

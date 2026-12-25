@@ -1818,6 +1818,14 @@ export const CASES: Case[] = [
           unread: await of(county, "60 office chairs for the library"),
           counted: await of({ name: "Jefferson County", state: "CO", entity_type: "county" as const, population: null }, "60 office chairs for the library"),
           vote: said(WORKED.find((e) => e.slug === "dallas-county")!.packet),
+          priced: await (async () => {
+            A.setBuyer(county);
+            const { request } = await A.createRequest("80 copiers for the courts", "no");
+            const { state } = await A.dive({ query: "copier", judge: false });
+            A.pickOffering({ requestId: request.id, offeringId: state.items.find((i) => i.usable && i.price !== null && i.offering_id)!.offering_id!, quantity: 80 });
+            const p = await A.purchasePacket({ requestId: request.id });
+            return { ...said(p), offered: p.others.map((o) => o.label).join(), program: p.route.contract!.replace(/ \S+$/, "") };
+          })(),
         };
       } finally {
         A.setBuyer(riverbend);
@@ -1827,6 +1835,7 @@ export const CASES: Case[] = [
       is<Memos>("nothing covers it: a solicitation, no co-op recommended, and the gaps are named", (v) => v.none.ask === "Start a solicitation for a submersible drone." && /What it will cost/.test(v.none.unknowns) && /grant or federal money/.test(v.none.unknowns) && !/Nothing flagged|\(Recommended\)/.test(v.none.text) && v.none.options > 3),
       is<Memos>("the requester's details fill the memo and the requisition", (v) => v.staff.blanks === 0 && /Deliver to: 12 Elm Street/.test(v.staff.text) && /Account code: 101-42/.test(v.staff.text) && !/\[/.test(v.staff.text)),
       is<Memos>("a number of quotes is given only where the policy gives one", (v) => !/three quotes/i.test(v.unread.text + v.unread.rules) && /three quotes/i.test(v.counted.rules)),
+      is<Memos>("a priced order never says its cost is unknown, nor sends the buyer for a quote on its own contract, and the requisition names the rule that allows it", (v) => !/What (this|it) will cost/.test(v.priced.unknowns) && !v.priced.offered.includes(v.priced.program) && /Allowed by: Purchasing co-ops/.test(v.priced.text)),
       is<Memos>("a shared contract over $50,000 at Dallas County goes to a vote, and an invented contract says that it is one", (v) => v.vote.sign === "Approved by the Commissioners Court, by vote" && /Using a co-op/.test(v.vote.first) && !/invented record/.test(v.vote.contract) && /invented record/.test(v.staff.contract)),
     ],
   },
@@ -2550,7 +2559,7 @@ export const CASES: Case[] = [
 ];
 
 /** A packet's verdict, its drafts, and any part of it that came out empty. */
-type Memos = Record<"none" | "staff" | "vote" | "unread" | "counted", { ask: string; unknowns: string; first: string; sign: string; blanks: number; contract: string; options: number; rules: string; text: string }>;
+type Memos = Record<"none" | "staff" | "vote" | "unread" | "counted", { ask: string; unknowns: string; first: string; sign: string; blanks: number; contract: string; options: number; rules: string; text: string }> & { priced: { unknowns: string; text: string; offered: string; program: string } };
 function packetOf(p: Packet) {
   const parts: Record<string, unknown> = { reason: p.verdict.reason, rule: p.verdict.rule, next: p.verdict.next.join(), others: p.others.map((o) => o.why).join(), route: p.route.title && p.route.why && p.route.needed, rules: p.map.lines.length, sources: p.sources.length, unknowns: memoOf(p).unknowns.length, drafts: p.drafts.every((d) => d.text.trim().length > 200) };
   return { kind: p.verdict.kind, drafts: p.drafts.map((d) => d.kind).join(), empty: Object.entries(parts).filter(([, v]) => !v).map(([k]) => k) };

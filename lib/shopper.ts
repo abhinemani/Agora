@@ -187,7 +187,8 @@ export function buildPlan(args: { results: Results; listings: Listing[]; rules: 
   const supplier = chosen?.supplier.name ?? picked?.supplier ?? null;
   const pickedOn = picked ? `${picked.program} ${picked.contract_number}` : "";
 
-  const members = memberHits(results);
+  // The contract the chosen product is on is the route itself, so it isn't offered again as somewhere to get a quote.
+  const members = memberHits(results).filter((h) => h.contract_id !== picked?.contract_id);
   const joins = joinHits(results);
   const open = anyHits(results);
   const coopNames = (hs: CoopHit[]) => list([...new Set(hs.map((h) => h.coop))]);
@@ -322,7 +323,7 @@ export function buildPlan(args: { results: Results; listings: Listing[]; rules: 
   const quoted = [...members, ...joins, ...open].filter((h) => h.products === 0);
   if (quoted.length)
     unknowns.push(
-      chosen
+      total !== null
         ? `Whether a quote would beat ${possessive(supplier!)} price. No price file is loaded for ${coopNames(quoted)}, so those contracts are compared by scope only.`
         : `What this will cost. No price file is loaded for ${coopNames(quoted)}.`,
     );

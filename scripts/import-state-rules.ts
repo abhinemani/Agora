@@ -57,6 +57,21 @@ for (const [code, name] of STATES) {
   };
 }
 
+// What a later reading of the law itself changed (corrections.json says why). A replacement that finds nothing stops the import.
+type Fix = Record<string, string | [string, string][]>;
+const fixes = JSON.parse(readFileSync(join(SRC, "corrections.json"), "utf8")) as Record<string, Fix | string>;
+for (const [code, fix] of Object.entries(fixes)) {
+  const rule = rules[code] as Record<string, unknown> | undefined;
+  if (!rule || typeof fix === "string") continue;
+  const { detail, ...fields } = fix;
+  for (const k of Object.keys(fields)) if (!(k in rule)) throw new Error(`${code}: no field called ${k}`);
+  Object.assign(rule, fields);
+  for (const [was, now] of detail as [string, string][]) {
+    if (!String(rule.detail).includes(was)) throw new Error(`${code}: not in the report: ${was.slice(0, 80)}`);
+    rule.detail = String(rule.detail).replace(was, () => now);
+  }
+}
+
 writeFileSync(
   join(ROOT, "lib/state-rules.json"),
   JSON.stringify({ researched: "2026-11-13", source: `seed/states/source/${REPORT}`, rules }, null, 1) + "\n",

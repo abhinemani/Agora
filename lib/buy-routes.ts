@@ -83,8 +83,9 @@ export function routesOf(state: string, gov: string | null, entity: EntityType |
   return DATA.routes.filter((r) => r.state === code && r.gov === gov && (gov !== null || !entity || !r.entity || r.entity === entity));
 }
 export const missingFor = (state: string, gov: string | null) => DATA.missing.filter((m) => m.state === state.toUpperCase() && m.gov === gov).map((m) => m.text);
-/** Whether state law, as Agora read it, sets a dollar limit for goods. Where it doesn't, the city's or county's own rules do. */
-export const goodsLimit = (routes: BuyRoute[]) => routes.some((r) => r.path === "small" && r.use === "rule" && !r.things.length);
+/** Whether state law, as Agora read it, sets a dollar limit for goods. Where it doesn't, the city's or county's own rules do.
+ * Wisconsin's figures for goods bind its towns, and leave cities and villages to their own rules. */
+export const goodsLimit = (routes: BuyRoute[]) => routes.some((r) => r.path === "small" && r.use === "rule" && !r.things.length && !/^Only towns/.test(r.only ?? ""));
 export const deepStates = () => [...new Set(DATA.routes.map((r) => r.state))];
 
 export interface FittedRoute extends BuyRoute {
@@ -141,8 +142,10 @@ export function names(phrase: string, item: string) {
 const CARVED: [RegExp, (item: string) => boolean, string][] = [
   [/\b(never reaches|not for|not|can't|no)\b[^.]*\bconstruction\b|construction[^.]*\b(own rules|can't)\b/i, (i) => BUILDING.test(i), "Construction has its own rules"],
   [/\b(not|doesn't cover|does not cover) (contracts for )?services\b|\bsupplies, materials and equipment\. It does not mention services\b/i, (i) => BUILDING.test(i) || WORK.test(i), "Goods, not services"],
+  [/\b(road|highway)\b[^.]*\b(its own limit|another section)\b/i, (i) => ROAD.test(i), "Road work has its own rules"],
   [/\bnot technology\b/i, (i) => names("technology", i), "Technology has its own rules"],
 ];
+const ROAD = /\b(roads?|roadway|streets?|highways?|bridges?|paving|resurfac\w*)\b/i;
 /** A request for someone's work, not for a thing. */
 const WORK = /\b(services?|consult\w*|engineer\w*|architect\w*|attorneys?|lawyers?|audit(or|ors|s)?|repairs?|cleaning|landscaping|training)$/i;
 export const BUILDING = /\b(construct\w*|renovat\w*|remodel\w*|build-?out|roof(ing)?|paving|demolition|public works?)\b/i;

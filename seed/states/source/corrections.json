@@ -1,0 +1,74 @@
+{
+ "_about": "Corrections to the 50-state workbook and report, made after a person saved the law itself (seed/rules/source/) and Agora read it. scripts/import-state-rules.ts lays them over the workbook. Each `detail` entry replaces words in the report section.",
+ "read_on": "2026-12-25",
+ "IL": {
+  "local": "State contracts under 30 ILCS 525/4.2; joint buying under the Joint Purchasing Act",
+  "state_list": "Any contract the state let by its lawful procurement steps",
+  "formal_bid": "Schools over $35,000 [mirror]; municipal public works over $25,000; counties over $30,000",
+  "detail": [
+   [
+    "does not plainly reach an out-of-state lead agency **[mirror]** ([Justia](https://law.justia.com/codes/illinois/chapter-30/act-30-ilcs-525/)).",
+    "does not plainly reach an out-of-state lead agency. Section 4.2 lets any governmental unit buy under a contract let by the State without breaking its own bidding rules."
+   ],
+   [
+    "with goods set by local ordinance **[mirror; currency unconfirmed]** ([FindLaw](https://codes.findlaw.com/il/chapter-65-municipalities/il-st-sect-65-5-8-9-1/))",
+    "unless two-thirds of the council votes to skip them, with goods set by local ordinance ([65 ILCS 5/8-9-1](https://www.ilga.gov/Documents/legislation/ilcs/documents/006500050K8-9-1.htm), [8-9-2](https://www.ilga.gov/Documents/legislation/ilcs/documents/006500050K8-9-2.htm))"
+   ]
+  ]
+ },
+ "IN": {
+  "formal_bid": "$150,000 or more (supplies); $300,000 or more (public works)",
+  "threshold_source": "IC 5-22-8; IC 36-1-12",
+  "agreement": "Interlocal agreement to form a cooperative",
+  "detail": [
+   [
+    "by interlocal agreement **[mirror]** ([Justia](https://law.justia.com/codes/indiana/title-5/article-22/chapter-4/section-5-22-4-7/)), and IC 5-22-10-15 is a special-purchase method for contracts with a federal or state agency, whose text was not retrieved, so its reach to other states' contracts is unconfirmed",
+    "by interlocal agreement ([Title 5](https://iga.in.gov/ic/2026/Title_5.html)). IC 5-22-10-15 lets a political subdivision buy supplies from a company whose contract with a federal or state agency requires it to sell to local governments; whether that reaches another state's contract is unconfirmed"
+   ],
+   [
+    "Public works figures conflict between two official training decks ($150,000 in 2023; $300,000 in 2025) and the amending act was not confirmed, so the public works bid threshold is **unresolved** ([SBOA 2025](https://www.in.gov/sboa/files/IASBO-Purchasing-Seminar-4-10-25-1THJW.pdf)).",
+    "Public works: three quotes under **$300,000** and advertised bids from there, for cities and counties alike ([IC 36-1-12](https://iga.in.gov/ic/2026/Title_36.html))."
+   ]
+  ]
+ },
+ "NH": {
+  "local": "Interlocal act only",
+  "agreement": "Agreement, governing-body action and the attorney general's approval",
+  "detail": [
+   [
+    "(agreement plus governing-body action) **[secondary: vendor flyer, 2020]** ([Inceptia NH flyer](https://www.inceptia.org/PDF/VG/Cooperative%20Purchasing_NewHampshire_011320.pdf))",
+    "(agreement, governing-body action and the attorney general's approval), and it relieves no government of its own duties ([RSA 53-A](https://gc.nh.gov/rsa/html/III/53-A/53-A-mrg.htm))"
+   ]
+  ]
+ },
+ "WI": {
+  "quotes": "None set. Public construction: a published notice over $10,000",
+  "formal_bid": "Counties over $50,000; public construction over $50,000, and road construction over $25,000; in towns, materials and supplies follow the public works figure",
+  "threshold_source": "Wis. Stat. §§ 59.52(29), 60.47, 61.54, 62.15",
+  "detail": [
+   [
+    "Cities: public construction over **$25,000** to the lowest responsible bidder, with notice from $5,000 **[mirror]** ([§ 62.15](https://law.justia.com/codes/wisconsin/chapter-62/section-62-15/)). Towns: the same $5,000 and $25,000 tiers, covering materials and supplies as well ([§ 60.47](https://docs.legis.wisconsin.gov/document/statutes/60.47)). County and village statutes were not read **[unverified]**.",
+    "Since April 5, 2026, cities and villages bid public construction over **$50,000**, with a published notice over $10,000 ([§ 62.15](https://docs.legis.wisconsin.gov/statutes/statutes/62/i/15), [§ 61.54](https://docs.legis.wisconsin.gov/statutes/statutes/61/54)). Towns and counties have the same figures, covering materials and supplies as well ([§ 60.47](https://docs.legis.wisconsin.gov/statutes/statutes/60/vi/47), [§ 59.52(29)](https://docs.legis.wisconsin.gov/statutes/statutes/59/V/52/29/a)). Road work is bid over $25,000, with notice over $5,000; counties follow § 83.04 for theirs."
+   ]
+  ]
+ },
+ "NM": {
+  "local": "NMSA 13-1-135 agreement; 13-1-129 price agreements and GSA prices",
+  "agreement": "Agreement approved by each governing authority and filed with the state purchasing agent",
+  "threshold_source": "NMSA 13-1-125",
+  "detail": [
+   [
+    "external procurement units **[mirror, 2025 code]** ([13-1-135](https://law.justia.com/codes/new-mexico/chapter-13/article-1/section-13-1-135/))",
+    "external procurement units ([chapter 13, article 1](https://nmonesource.com/nmos/nmsa-unanno/en/item/18513/index.do))"
+   ],
+   [
+    "price agreement **[mirror]** ([13-1-129](https://law.justia.com/codes/new-mexico/chapter-13/article-1/section-13-1-129/))",
+    "price agreement"
+   ],
+   [
+    "sealed bids or proposals above **[mirror]** ([13-1-125](https://law.justia.com/codes/new-mexico/chapter-13/article-1/section-13-1-125/))",
+    "sealed bids or proposals above (13-1-125)"
+   ]
+  ]
+ }
+}

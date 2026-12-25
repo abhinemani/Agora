@@ -21757,146 +21757,483 @@
    "asks": "This is still a published competition; it only changes how the winner is picked."
   },
   {
-   "id": "in-small-50",
-   "state": "IN",
+   "id": "ilk-small",
+   "state": "IL",
    "gov": null,
-   "entity": null,
+   "entity": "county",
    "use": "rule",
    "path": "small",
-   "name": "Supplies under $50,000",
-   "covers": "Equipment, goods or materials costing less than $50,000 can be bought under the government's own small purchase policy.",
+   "name": "County purchases up to $30,000",
+   "covers": "A county can buy services, materials, equipment or supplies of $30,000 or less without advertising for bids.",
    "things": [],
    "min": null,
-   "max": 49999.99,
-   "only": null,
-   "conditions": [
-    {
-     "text": "Follow the government's own small purchase policy or rules, which may ask for quotes.",
-     "quote": "in accordance with the small purchase policies established by the purchasing agency or under rules adopted by the governmental body",
-     "cite": "IC 5-22-8-2"
-    }
-   ],
-   "limits": [
-    {
-     "text": "Do not split a purchase to make it a small one.",
-     "quote": "Purchases and purchase requirements may not be artificially divided so as to constitute a small purchase",
-     "cite": "IC 5-22-8-1(b)"
-    },
-    {
-     "text": "Public works projects follow a separate law, with its own figures.",
-     "quote": "Public works projects are governed by IC 36-1-12.",
-     "cite": "IC 36-1-12"
-    }
-   ],
+   "max": 30000,
+   "only": "Only counties under 2,000,000 people, so not Cook",
+   "conditions": [],
+   "limits": [],
    "approver": null,
    "papers": [],
-   "quote": "If the item to be purchased costs less than $50,000, then the purchasing agent may purchase in accordance with the small purchase policies established by the purchasing agency or under rules adopted by the governmental body",
-   "cite": "IC 5-22-8-2",
+   "quote": "of services, materials, equipment, or supplies in excess of $30,000, other than professional services, shall be contracted for in one of the following ways",
+   "cite": "55 ILCS 5/5-1022(a)",
    "source": {
-    "label": "Indiana State Board of Accounts, purchasing guidance for towns; its county page reads the same",
-    "url": "https://secure.in.gov/sboa/political-subdivisions/towns/",
+    "label": "Counties Code, 55 ILCS 5/5-1022",
+    "url": "https://www.ilga.gov/Documents/legislation/ilcs/documents/005500050K5-1022.htm",
     "dated": "Read December 25, 2026"
    },
    "how": "official",
-   "asks": "Agora read the State Board of Accounts' guide, not the section itself. A local policy can ask for quotes at a lower price."
+   "asks": "State law asks for no quotes here, but the county's own rules can."
   },
   {
-   "id": "in-small-quotes",
-   "state": "IN",
+   "id": "ilk-software",
+   "state": "IL",
    "gov": null,
-   "entity": null,
-   "use": "rule",
-   "path": "small",
-   "name": "Supplies by three quotes",
-   "covers": "Equipment, goods or materials costing at least $50,000 but less than $150,000 can be bought by inviting three quotes instead of bids.",
-   "things": [],
-   "min": 50000,
-   "max": 149999.99,
-   "only": null,
-   "conditions": [
-    {
-     "text": "Invite quotes from at least three sellers known to deal in the item.",
-     "quote": "inviting quotes from at least three (3) persons known to deal in the supplies to be purchased",
-     "cite": "IC 5-22-8-3"
-    }
-   ],
-   "limits": [
-    {
-     "text": "At $150,000 or more, competitive bidding is required.",
-     "quote": "has a cost equal to or above $150,000, then the purchasing agent must follow the competitive bidding procedures of IC 5-22-7",
-     "cite": "IC 5-22-7"
-    },
-    {
-     "text": "Do not split a purchase to make it a small one.",
-     "quote": "Purchases and purchase requirements may not be artificially divided so as to constitute a small purchase",
-     "cite": "IC 5-22-8-1(b)"
-    },
-    {
-     "text": "Public works projects follow a separate law, with its own figures.",
-     "quote": "Public works projects are governed by IC 36-1-12.",
-     "cite": "IC 36-1-12"
-    }
-   ],
-   "approver": null,
-   "papers": [],
-   "quote": "If the item to be purchased costs between $50,000 and $150,000, the purchasing agent may purchase supplies by inviting quotes from at least three (3) persons known to deal in the supplies to be purchased",
-   "cite": "IC 5-22-8-3",
-   "source": {
-    "label": "Indiana State Board of Accounts, purchasing guidance for towns; its county page reads the same",
-    "url": "https://secure.in.gov/sboa/political-subdivisions/towns/",
-    "dated": "Read December 25, 2026"
-   },
-   "how": "official",
-   "asks": "Agora read the State Board of Accounts' guide, not the section itself. The guide's page carries no date of its own for this figure."
-  },
-  {
-   "id": "in-services",
-   "state": "IN",
-   "gov": null,
-   "entity": null,
+   "entity": "county",
    "use": "rule",
    "path": "exempt",
-   "name": "Services, by any method",
-   "covers": "A government may buy services using whatever procedure it considers appropriate, so state law does not ask for bids.",
+   "name": "Software and technology up to $35,000",
+   "covers": "Computers, software, phones and related services, on orders of $35,000 or less, without advertising.",
    "things": [
-    "consulting",
-    "consultants",
-    "janitorial",
-    "custodial services",
-    "landscaping",
-    "mowing",
-    "training",
-    "security guards",
-    "translation"
+    "software",
+    "computers",
+    "data processing equipment",
+    "telecommunications equipment",
+    "phone systems",
+    "servers"
+   ],
+   "min": null,
+   "max": 35000,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "a county may let without advertising for bids in the case of purchases and contracts, when individual orders do not exceed $35,000",
+   "cite": "55 ILCS 5/5-1022(d)",
+   "source": {
+    "label": "Counties Code, 55 ILCS 5/5-1022",
+    "url": "https://www.ilga.gov/Documents/legislation/ilcs/documents/005500050K5-1022.htm",
+    "dated": "Read December 25, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "ilk-professional",
+   "state": "IL",
+   "gov": null,
+   "entity": "county",
+   "use": "rule",
+   "path": "professional",
+   "name": "Professional services",
+   "covers": "Professional services are left out of the county bid law.",
+   "things": [
+    "attorneys",
+    "auditors",
+    "accountants",
+    "engineers",
+    "architects",
+    "surveyors"
+   ],
+   "min": null,
+   "max": null,
+   "only": "Only counties under 2,000,000 people, so not Cook",
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "other than professional services, shall be contracted for in one of the following ways",
+   "cite": "55 ILCS 5/5-1022(a)",
+   "source": {
+    "label": "Counties Code, 55 ILCS 5/5-1022",
+    "url": "https://www.ilga.gov/Documents/legislation/ilcs/documents/005500050K5-1022.htm",
+    "dated": "Read December 25, 2026"
+   },
+   "how": "official",
+   "asks": "The law doesn't say which services are professional; these are Agora's examples. Architects, engineers and surveyors have a selection law of their own."
+  },
+  {
+   "id": "ilk-emergency",
+   "state": "IL",
+   "gov": null,
+   "entity": "county",
+   "use": "rule",
+   "path": "emergency",
+   "name": "Emergency purchases",
+   "covers": "A county contract in an emergency, without advertising.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": "Only counties under 2,000,000 people, so not Cook",
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "The county board authorizes it.",
+    "quote": "if authorized by the county board",
+    "cite": "55 ILCS 5/5-1022(a)(2)"
+   },
+   "papers": [],
+   "quote": "by a contract let without advertising for bids in the case of an emergency if authorized by the county board",
+   "cite": "55 ILCS 5/5-1022(a)(2)",
+   "source": {
+    "label": "Counties Code, 55 ILCS 5/5-1022",
+    "url": "https://www.ilga.gov/Documents/legislation/ilcs/documents/005500050K5-1022.htm",
+    "dated": "Read December 25, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "ilk-patrol",
+   "state": "IL",
+   "gov": null,
+   "entity": "county",
+   "use": "rule",
+   "path": "exempt",
+   "name": "Replacing a patrol vehicle",
+   "covers": "Quickly replacing a sheriff's patrol vehicle that is disabled or damaged.",
+   "things": [
+    "patrol vehicles",
+    "patrol cars",
+    "police cars",
+    "sheriff vehicles"
+   ],
+   "min": null,
+   "max": null,
+   "only": "Only counties under 2,000,000 people, so not Cook",
+   "conditions": [
+    {
+     "text": "It replaces one that is out of use.",
+     "quote": "disabled, inoperable, or damaged patrol vehicle",
+     "cite": "55 ILCS 5/5-1022(a)(3)"
+    }
+   ],
+   "limits": [],
+   "approver": {
+    "text": "The county board authorizes it.",
+    "quote": "if authorized by the county board",
+    "cite": "55 ILCS 5/5-1022(a)(3)"
+   },
+   "papers": [],
+   "quote": "the expedited replacement of a disabled, inoperable, or damaged patrol vehicle of the sheriff's department",
+   "cite": "55 ILCS 5/5-1022(a)(3)",
+   "source": {
+    "label": "Counties Code, 55 ILCS 5/5-1022",
+    "url": "https://www.ilga.gov/Documents/legislation/ilcs/documents/005500050K5-1022.htm",
+    "dated": "Read December 25, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "ilk-used",
+   "state": "IL",
+   "gov": null,
+   "entity": "county",
+   "use": "rule",
+   "path": "exempt",
+   "name": "Used equipment and auctions",
+   "covers": "Used equipment and auction purchases, where a county ordinance allows it.",
+   "things": [
+    "used equipment",
+    "used vehicles",
+    "used trucks",
+    "auction purchases"
    ],
    "min": null,
    "max": null,
    "only": null,
    "conditions": [
     {
-     "text": "Check for a local rule or policy on buying services.",
-     "quote": "A governmental body may adopt rules and establish policies governing the purchase of services for the governmental body",
-     "cite": "IC 5-22-6-2"
+     "text": "The county board has to have adopted an ordinance.",
+     "quote": "pursuant to an ordinance adopted by the county board",
+     "cite": "55 ILCS 5/5-1022(c)"
     }
    ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "purchases of used equipment, purchases at auction or similar transactions which by their very nature are not suitable to competitive bids",
+   "cite": "55 ILCS 5/5-1022(c)",
+   "source": {
+    "label": "Counties Code, 55 ILCS 5/5-1022",
+    "url": "https://www.ilga.gov/Documents/legislation/ilcs/documents/005500050K5-1022.htm",
+    "dated": "Read December 25, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "ilc-works-small",
+   "state": "IL",
+   "gov": null,
+   "entity": "municipality",
+   "use": "rule",
+   "path": "small",
+   "name": "Public works up to $25,000",
+   "covers": "A city or village public improvement of $25,000 or less needs no advertised bid under state law.",
+   "things": [
+    "construction",
+    "public works",
+    "public improvements",
+    "paving",
+    "renovation",
+    "roof replacement"
+   ],
+   "min": null,
+   "max": 25000,
+   "only": "Only cities under 500,000 people, so not Chicago",
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "when the expense thereof will exceed $25,000, shall be constructed either (1) by a contract let to the lowest responsible bidder after advertising for bids",
+   "cite": "65 ILCS 5/8-9-1",
+   "source": {
+    "label": "Illinois Municipal Code, 65 ILCS 5/8-9-1",
+    "url": "https://www.ilga.gov/Documents/legislation/ilcs/documents/006500050K8-9-1.htm",
+    "dated": "Read December 25, 2026"
+   },
+   "how": "official",
+   "asks": "A home rule city can set its own rules, so check the city's code."
+  },
+  {
+   "id": "ilc-works-vote",
+   "state": "IL",
+   "gov": null,
+   "entity": "municipality",
+   "use": "rule",
+   "path": "special",
+   "name": "Two-thirds vote to skip bids",
+   "covers": "A public works contract signed without advertising, by a two-thirds vote of the council or board.",
+   "things": [
+    "construction",
+    "public works",
+    "public improvements",
+    "paving",
+    "renovation",
+    "roof replacement"
+   ],
+   "min": null,
+   "max": null,
+   "only": "Only cities under 500,000 people, so not Chicago",
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "Two-thirds of all council members or trustees in office.",
+    "quote": "authorized by a vote of two-thirds of all the alderpersons or trustees then holding office",
+    "cite": "65 ILCS 5/8-9-1"
+   },
+   "papers": [],
+   "quote": "any such contract may be entered into by the proper officers without advertising for bids, if authorized by a vote of two-thirds of all the alderpersons or trustees then holding office",
+   "cite": "65 ILCS 5/8-9-1",
+   "source": {
+    "label": "Illinois Municipal Code, 65 ILCS 5/8-9-1",
+    "url": "https://www.ilga.gov/Documents/legislation/ilcs/documents/006500050K8-9-1.htm",
+    "dated": "Read December 25, 2026"
+   },
+   "how": "official",
+   "asks": "A home rule city can set its own rules, so check the city's code."
+  },
+  {
+   "id": "ilc-supplies",
+   "state": "IL",
+   "gov": null,
+   "entity": "municipality",
+   "use": "rule",
+   "path": "special",
+   "name": "Supplies, by the city's own ordinance",
+   "covers": "State law lets a city decide by ordinance whether its supplies go to the lowest bidder; it doesn't ask for bids itself.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": "Only cities under 500,000 whose ordinance doesn't ask for bids",
+   "conditions": [
+    {
+     "text": "Read the city's own purchasing ordinance first.",
+     "quote": "may provide by ordinance",
+     "cite": "65 ILCS 5/8-9-2(a)"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "the corporate authorities may provide by ordinance that all supplies needed for use of the municipality shall be furnished by contract, let to the lowest bidder",
+   "cite": "65 ILCS 5/8-9-2(a)",
+   "source": {
+    "label": "Illinois Municipal Code, 65 ILCS 5/8-9-2",
+    "url": "https://www.ilga.gov/Documents/legislation/ilcs/documents/006500050K8-9-2.htm",
+    "dated": "Read December 25, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "il-state",
+   "state": "IL",
+   "gov": null,
+   "entity": null,
+   "use": "rule",
+   "path": "state",
+   "name": "State contracts",
+   "covers": "Supplies and services on any contract the state let by its lawful procurement steps, without a local bid.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
    "limits": [
     {
-     "text": "Public works projects follow a separate law, with its own figures.",
-     "quote": "Public works projects are governed by IC 36-1-12.",
-     "cite": "IC 36-1-12"
+     "text": "Public utility service is left out.",
+     "quote": "The provisions of this Act shall not apply to public utility services.",
+     "cite": "30 ILCS 525/5"
     }
    ],
    "approver": null,
    "papers": [],
-   "quote": "The purchasing agency of a governmental body may purchase services using any procedure the governmental body or the purchasing agency of the governmental body considers appropriate",
-   "cite": "IC 5-22-6-1",
+   "quote": "Any governmental unit may, without violating any bidding requirement otherwise applicable to it, procure supplies and services under any contract let by the State pursuant to lawful procurement procedures.",
+   "cite": "30 ILCS 525/4.2",
    "source": {
-    "label": "Indiana State Board of Accounts, purchasing guidance for towns; its county page reads the same",
-    "url": "https://secure.in.gov/sboa/political-subdivisions/towns/",
+    "label": "Governmental Joint Purchasing Act, 30 ILCS 525",
+    "url": "https://www.ilga.gov/Legislation/ILCS/Articles?ActID=537&ChapterID=7&Print=True",
     "dated": "Read December 25, 2026"
    },
    "how": "official",
-   "asks": "Agora read the State Board of Accounts' guide, not the section itself. The guide says services in general and names none; the kinds listed here are Agora's examples. Construction, alteration and road or building repair are public works, not services."
+   "asks": "A separate rule lets a state procurement officer open some contracts to local governments, and asks those who use one to report their purchases each year."
+  },
+  {
+   "id": "il-joint",
+   "state": "IL",
+   "gov": null,
+   "entity": null,
+   "use": "rule",
+   "path": "coop",
+   "name": "Buying jointly with other governments",
+   "covers": "Goods and services bought jointly with other governments on one competitive solicitation.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": "Only as part of a joint purchase under the Act",
+   "conditions": [
+    {
+     "text": "One of the governments runs the competitive solicitation.",
+     "quote": "one of the governmental units shall conduct the competitive procurement process",
+     "cite": "30 ILCS 525/3"
+    },
+    {
+     "text": "It was advertised in a local newspaper at least five days before bids were due.",
+     "quote": "at least 5 calendar days before the final date of submitting bids or offers",
+     "cite": "30 ILCS 525/4"
+    }
+   ],
+   "limits": [
+    {
+     "text": "Public utility service is left out.",
+     "quote": "The provisions of this Act shall not apply to public utility services.",
+     "cite": "30 ILCS 525/5"
+    }
+   ],
+   "approver": null,
+   "papers": [
+    {
+     "text": "A copy of the contract, filed with the clerk or purchasing office.",
+     "quote": "A copy of all contracts shall be filed with the purchasing office or clerk or secretary of each participating governmental unit.",
+     "cite": "30 ILCS 525/4"
+    }
+   ],
+   "quote": "may purchase personal property, supplies and services jointly with one or more other governmental units",
+   "cite": "30 ILCS 525/2(a)",
+   "source": {
+    "label": "Governmental Joint Purchasing Act, 30 ILCS 525",
+    "url": "https://www.ilga.gov/Legislation/ILCS/Articles?ActID=537&ChapterID=7&Print=True",
+    "dated": "Read December 25, 2026"
+   },
+   "how": "official",
+   "asks": "The Act's list of governments doesn't mention other states, so it doesn't plainly cover a national co-op contract led from another state. Ask the attorney."
+  },
+  {
+   "id": "il-ae",
+   "state": "IL",
+   "gov": null,
+   "entity": null,
+   "use": "rule",
+   "path": "professional",
+   "name": "Architects, engineers and surveyors",
+   "covers": "Architects, engineers and land surveyors are chosen on qualifications, then the price is negotiated.",
+   "things": [
+    "architects",
+    "architectural services",
+    "engineers",
+    "engineering services",
+    "land surveyors",
+    "surveying"
+   ],
+   "min": null,
+   "max": null,
+   "only": "Only governments without home rule, under 3,000,000 people",
+   "conditions": [
+    {
+     "text": "Ask for statements of interest and rank at least three firms, unless there is already a satisfactory relationship with one.",
+     "quote": "unless it has a satisfactory relationship for services with one or more firms, select no less than 3 firms",
+     "cite": "50 ILCS 510/6"
+    },
+    {
+     "text": "Negotiate with the top-ranked firm first.",
+     "quote": "shall negotiate a contract with the highest qualified firm at compensation that the political subdivision determines in writing to be fair and reasonable",
+     "cite": "50 ILCS 510/7"
+    }
+   ],
+   "limits": [
+    {
+     "text": "Don't ask for prices before choosing the firm.",
+     "quote": "seek formal or informal submission of verbal or written estimates of costs or proposals in terms of dollars",
+     "cite": "50 ILCS 510/5"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "to negotiate and enter into contracts for architectural, engineering and land surveying services on the basis of demonstrated competence and qualifications",
+   "cite": "50 ILCS 510/1",
+   "source": {
+    "label": "Local Government Professional Services Selection Act, 50 ILCS 510",
+    "url": "https://www.ilga.gov/Legislation/ILCS/Articles?ActID=726&ChapterID=11&Print=True",
+    "dated": "Read December 25, 2026"
+   },
+   "how": "official",
+   "asks": "A home rule government follows its own rules here."
+  },
+  {
+   "id": "il-ae-small",
+   "state": "IL",
+   "gov": null,
+   "entity": null,
+   "use": "rule",
+   "path": "professional",
+   "name": "Small design jobs",
+   "covers": "For design or survey work expected to cost under $40,000, or in an emergency, the notice and ranking steps can be waived.",
+   "things": [
+    "architects",
+    "architectural services",
+    "engineers",
+    "engineering services",
+    "land surveyors",
+    "surveying"
+   ],
+   "min": null,
+   "max": 39999.99,
+   "only": "Only governments without home rule, under 3,000,000 people",
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "the cost of architectural, engineering, and land surveying services for the project is expected to be less than $40,000",
+   "cite": "50 ILCS 510/8",
+   "source": {
+    "label": "Local Government Professional Services Selection Act, 50 ILCS 510",
+    "url": "https://www.ilga.gov/Legislation/ILCS/Articles?ActID=726&ChapterID=11&Print=True",
+    "dated": "Read December 25, 2026"
+   },
+   "how": "official",
+   "asks": "The $40,000 rises with inflation every year, so the current figure is higher. An emergency at any price needs a resolution."
   },
   {
    "id": "in-land",
@@ -21956,198 +22293,6 @@
    },
    "how": "official",
    "asks": "Agora read the State Board of Accounts' guide, not the section itself. The guide lists these steps in outline only, and says the chapter does not apply to real property with a total price of $25,000 or less. Putting up a building is public work, not this."
-  },
-  {
-   "id": "in-works-50",
-   "state": "IN",
-   "gov": null,
-   "entity": null,
-   "use": "rule",
-   "path": "small",
-   "name": "Public works under $50,000",
-   "covers": "A public work project estimated at less than $50,000 goes by three invited quotes, not advertised bids.",
-   "things": [
-    "construction",
-    "public works"
-   ],
-   "min": null,
-   "max": 49999.99,
-   "only": null,
-   "conditions": [
-    {
-     "text": "Mail a notice inviting quotes to at least three people or firms known to do that kind of work.",
-     "quote": "The board shall invite quotes from at least 3 persons known to deal in the class of work proposed to be done by mailing them a notice",
-     "cite": "IC 36-1-12-5"
-    },
-    {
-     "text": "Mail the notice at least seven days before quotes are due.",
-     "quote": "The notice must be mailed not less than 7 days before the time fixed for receiving quotes.",
-     "cite": "IC 36-1-12-5"
-    },
-    {
-     "text": "Open the quotes and read them aloud at a public meeting.",
-     "quote": "The meeting for receiving quotes must be open to the public. All quotes received shall be opened publicly and read aloud",
-     "cite": "IC 36-1-12-5"
-    },
-    {
-     "text": "Award to the lowest quoter who is responsible and responsive, or reject all quotes.",
-     "quote": "The board shall award the contract for the public work to the lowest responsible and responsive quoter.",
-     "cite": "IC 36-1-12-5"
-    }
-   ],
-   "limits": [
-    {
-     "text": "Do not divide a project to avoid asking for bids.",
-     "quote": "The cost of a single public work project may not be divided into 2 or more projects for the purpose of avoiding the requirement to solicit bids.",
-     "cite": "IC 36-1-12-19"
-    },
-    {
-     "text": "Count materials, labor, equipment rental and every other expense in the project's cost.",
-     "quote": "The cost of a public work project includes the cost of materials, labor, equipment rental, and all other expenses incidental to the performance of the project.",
-     "cite": "IC 36-1-12-19"
-    }
-   ],
-   "approver": null,
-   "papers": [],
-   "quote": "Projects estimated to cost less than $50,000, IC 36-1-12-5: A board may proceed under IC 36-1-12-4 or under the following procedure: The board shall invite quotes from at least 3 persons known to deal in the class of work proposed to be done",
-   "cite": "IC 36-1-12-5",
-   "source": {
-    "label": "Indiana State Board of Accounts, purchasing guidance for towns; its county page reads the same",
-    "url": "https://secure.in.gov/sboa/political-subdivisions/towns/",
-    "dated": "Read December 25, 2026"
-   },
-   "how": "official",
-   "asks": "Agora read the State Board of Accounts' guide, not the section itself. Road, street and bridge work has further rules that the guide only lists."
-  },
-  {
-   "id": "in-works-rejected",
-   "state": "IN",
-   "gov": null,
-   "entity": null,
-   "use": "rule",
-   "path": "special",
-   "name": "Works after all quotes rejected",
-   "covers": "When every quote on a public work project under $50,000 is rejected, the board may negotiate for the work in the open market.",
-   "things": [
-    "construction",
-    "public works"
-   ],
-   "min": null,
-   "max": 49999.99,
-   "only": null,
-   "conditions": [
-    {
-     "text": "Quotes must have been invited and all of them rejected first.",
-     "quote": "If the board rejects all quotes, the board may negotiate and enter into agreements for the work in the open market",
-     "cite": "IC 36-1-12-5"
-    }
-   ],
-   "limits": [],
-   "approver": null,
-   "papers": [
-    {
-     "text": "The reasons for rejecting the quotes, in writing.",
-     "quote": "if the board establishes in writing the reasons for rejecting the quotes",
-     "cite": "IC 36-1-12-5"
-    }
-   ],
-   "quote": "If the board rejects all quotes, the board may negotiate and enter into agreements for the work in the open market without inviting or receiving quotes if the board establishes in writing the reasons for rejecting the quotes.",
-   "cite": "IC 36-1-12-5",
-   "source": {
-    "label": "Indiana State Board of Accounts, purchasing guidance for towns; its county page reads the same",
-    "url": "https://secure.in.gov/sboa/political-subdivisions/towns/",
-    "dated": "Read December 25, 2026"
-   },
-   "how": "official",
-   "asks": "Agora read the State Board of Accounts' guide, not the section itself."
-  },
-  {
-   "id": "inc-works-300",
-   "state": "IN",
-   "gov": null,
-   "entity": "municipality",
-   "use": "rule",
-   "path": "small",
-   "name": "Public works, $50,000 to $300,000",
-   "covers": "A public work project estimated at $50,000 or more but less than $300,000 goes by invited quotes, not advertised bids.",
-   "things": [
-    "construction",
-    "public works"
-   ],
-   "min": 50000,
-   "max": 299999.99,
-   "only": null,
-   "conditions": [
-    {
-     "text": "Invite quotes from at least three people or firms known to do that kind of work.",
-     "quote": "the board shall invite quotes from at least three persons known to deal in the class of work proposed to be done",
-     "cite": "IC 36-1-12-4.7(b)(1)"
-    },
-    {
-     "text": "Mail the notice at least seven days before quotes are due.",
-     "quote": "The notice must be mailed not less than seven days before the time fixed for receiving quotes.",
-     "cite": "IC 36-1-12-4.7(b)(1)"
-    }
-   ],
-   "limits": [
-    {
-     "text": "A project estimated at $300,000 or more goes under the bidding section.",
-     "quote": "At least $300,000 then IC 36-1-12-4 applies",
-     "cite": "IC 36-1-12-4"
-    }
-   ],
-   "approver": null,
-   "papers": [],
-   "quote": "At least $50,000 and less than $300,000 then IC 36-1-12-4.7 applies",
-   "cite": "IC 36-1-12-4.7",
-   "source": {
-    "label": "Indiana State Board of Accounts, Cities and Towns Bulletin, September 2025",
-    "url": "https://www.in.gov/sboa/files/September-2025_Cities-and-Towns.pdf",
-    "dated": "September 2025"
-   },
-   "how": "official",
-   "asks": "Agora read the State Board of Accounts' guide, not the section itself. The Board's towns page still gives $150,000 as the top figure for this section; the September 2025 bulletin is newer and gives $300,000."
-  },
-  {
-   "id": "ink-works-quotes",
-   "state": "IN",
-   "gov": null,
-   "entity": "county",
-   "use": "rule",
-   "path": "small",
-   "name": "Public works, $50,000 to $150,000",
-   "covers": "A public work project estimated at $50,000 or more but less than $150,000 goes by invited quotes, not advertised bids.",
-   "things": [
-    "construction",
-    "public works"
-   ],
-   "min": 50000,
-   "max": 149999.99,
-   "only": null,
-   "conditions": [
-    {
-     "text": "Invite quotes from at least three people or firms known to do that kind of work.",
-     "quote": "the board shall invite quotes from at least 3 persons known to deal in the class of work proposed to be done",
-     "cite": "IC 36-1-12-4.7"
-    },
-    {
-     "text": "Quotes are opened and read aloud at a public meeting.",
-     "quote": "The board shall hold a meeting for receiving quotes that must be open to the public.",
-     "cite": "IC 36-1-12-4.7"
-    }
-   ],
-   "limits": [],
-   "approver": null,
-   "papers": [],
-   "quote": "Whenever a public work project is estimated to cost at least $50,000 and less than $150,000, the board shall invite quotes from at least 3 persons known to deal in the class of work proposed to be done",
-   "cite": "IC 36-1-12-4.7",
-   "source": {
-    "label": "Indiana State Board of Accounts, purchasing guidance for counties",
-    "url": "https://secure.in.gov/sboa/political-subdivisions/counties/",
-    "dated": "Read December 25, 2026"
-   },
-   "how": "official",
-   "asks": "Agora read the State Board of Accounts' guide, not the section itself. The Board's September 2025 bulletin for cities and towns gives $300,000 as the top figure for the same section, so the county figure may have risen too. Check before bidding a job between the two."
   },
   {
    "id": "in-piggyback",
@@ -22216,39 +22361,6 @@
    "approver": null,
    "papers": [],
    "quote": "Whenever a contract provides for one Indiana governmental entity to make a purchase for another, compliance by the one with the applicable statutes governing public bids constitutes compliance by the other.",
-   "cite": "IC 36-1-7-12",
-   "source": {
-    "label": "Indiana State Board of Accounts, purchasing guidance for towns; its county page reads the same",
-    "url": "https://secure.in.gov/sboa/political-subdivisions/towns/",
-    "dated": "Read December 25, 2026"
-   },
-   "how": "official",
-   "asks": "Agora read the State Board of Accounts' guide, not the section itself."
-  },
-  {
-   "id": "in-from-government",
-   "state": "IN",
-   "gov": null,
-   "entity": null,
-   "use": "rule",
-   "path": "interlocal",
-   "name": "Buying from another Indiana government",
-   "covers": "Indiana governments may contract to buy, sell or exchange services, supplies or equipment among themselves, with no published notice.",
-   "things": [],
-   "min": null,
-   "max": null,
-   "only": null,
-   "conditions": [
-    {
-     "text": "There must be a contract, and only Indiana governments may be in it.",
-     "quote": "Indiana governmental entities that want only to buy, sell, or exchange services, supplies, or equipment between or among themselves may enter into contracts to do this",
-     "cite": "IC 36-1-7-2(b)"
-    }
-   ],
-   "limits": [],
-   "approver": null,
-   "papers": [],
-   "quote": "Whenever a contract provides for the purchase, sale, or exchange of services, supplies, or equipment between or among Indiana governmental entities only, no notice by publication or posting is required.",
    "cite": "IC 36-1-7-12",
    "source": {
     "label": "Indiana State Board of Accounts, purchasing guidance for towns; its county page reads the same",
@@ -22342,137 +22454,6 @@
    "asks": "Agora read the State Board of Accounts' guide, not the section itself. In its bulletin for cities and towns the Board advises a written opinion from the attorney before using an out-of-state cooperative, and the same care fits a county."
   },
   {
-   "id": "inc-gsa",
-   "state": "IN",
-   "gov": null,
-   "entity": "municipality",
-   "use": "rule",
-   "path": "federal",
-   "name": "At or below federal schedule prices",
-   "covers": "A purchasing agent may buy supplies priced at or below the current federal supply schedules, after deciding so in writing.",
-   "things": [],
-   "min": null,
-   "max": null,
-   "only": null,
-   "conditions": [
-    {
-     "text": "The price must be no more than the current federal schedule price.",
-     "quote": "at prices equal to or less than prices stipulated in current federal supply service schedules",
-     "cite": "IC 5-22-10-14"
-    },
-    {
-     "text": "The purchase must also serve the government's interest in efficiency and economy.",
-     "quote": "it’s advantageous to the government body’s interest in efficiency and economy",
-     "cite": "IC 5-22-10-14"
-    }
-   ],
-   "limits": [],
-   "approver": {
-    "text": "The purchasing agent makes the finding.",
-    "quote": "the purchasing agent may make a purchase when they determine, in writing",
-    "cite": "IC 5-22-10-14"
-   },
-   "papers": [
-    {
-     "text": "The purchasing agent's written finding on price and advantage.",
-     "quote": "the purchasing agent at the local government has to make a written determination the prices are equal to or less than federal supply service schedules",
-     "cite": "IC 5-22-10-14"
-    },
-    {
-     "text": "A written legal opinion, which the State Board of Accounts would weigh in an audit.",
-     "quote": "we would take the written legal opinion of any attorney that making a purchase under this statute would comply with Indiana’s laws",
-     "cite": "State Board of Accounts audit position"
-    }
-   ],
-   "quote": "this statute provides the purchasing agent may make a purchase when they determine, in writing, that the supplies can be purchased at prices equal to or less than prices stipulated in current federal supply service schedules",
-   "cite": "IC 5-22-10-14",
-   "source": {
-    "label": "Indiana State Board of Accounts, Cities and Towns Bulletin, September 2025",
-    "url": "https://www.in.gov/sboa/files/September-2025_Cities-and-Towns.pdf",
-    "dated": "September 2025"
-   },
-   "how": "official",
-   "asks": "Agora read the State Board of Accounts' bulletin, not the section itself. The bulletin speaks of supplies, not services."
-  },
-  {
-   "id": "inc-savings",
-   "state": "IN",
-   "gov": null,
-   "entity": "municipality",
-   "use": "rule",
-   "path": "special",
-   "name": "Unique chance for large savings",
-   "covers": "A special purchase can be made when there is a unique opportunity to get supplies or services at a substantial savings.",
-   "things": [],
-   "min": null,
-   "max": null,
-   "only": null,
-   "conditions": [
-    {
-     "text": "The State Board of Accounts says to get a written legal opinion from the city or town attorney that the purchase fits this section.",
-     "quote": "when an Indiana governmental unit is obtaining supplies using IC 5-22-10-5 as the authority, they should obtain a written legal opinion from their attorney",
-     "cite": "State Board of Accounts audit position"
-    }
-   ],
-   "limits": [],
-   "approver": null,
-   "papers": [
-    {
-     "text": "Papers that support the special purchase.",
-     "quote": "retaining documentation supporting the special purchase",
-     "cite": "IC 5-22-10"
-    }
-   ],
-   "quote": "a special purchase can be made “when there exists a unique opportunity to obtain supplies or services at a substantial savings”",
-   "cite": "IC 5-22-10-5",
-   "source": {
-    "label": "Indiana State Board of Accounts, Cities and Towns Bulletin, September 2025",
-    "url": "https://www.in.gov/sboa/files/September-2025_Cities-and-Towns.pdf",
-    "dated": "September 2025"
-   },
-   "how": "official",
-   "asks": "Agora read the State Board of Accounts' bulletin, not the section itself. The law does not define a unique opportunity or a substantial savings, so an ordinary discount may not qualify."
-  },
-  {
-   "id": "inc-discount",
-   "state": "IN",
-   "gov": null,
-   "entity": "municipality",
-   "use": "rule",
-   "path": "special",
-   "name": "Discount off an established price",
-   "covers": "Where the market is based on price, a purchase can be made when the seller gives a dollar or percentage discount off the established price.",
-   "things": [],
-   "min": null,
-   "max": null,
-   "only": null,
-   "conditions": [
-    {
-     "text": "The State Board of Accounts says to get a written legal opinion from the city or town attorney that the purchase fits this section.",
-     "quote": "they should obtain a written legal opinion from their attorney that the purchase complies with this statute",
-     "cite": "State Board of Accounts audit position"
-    }
-   ],
-   "limits": [],
-   "approver": null,
-   "papers": [
-    {
-     "text": "Papers that support the special purchase.",
-     "quote": "retaining documentation supporting the special purchase",
-     "cite": "IC 5-22-10"
-    }
-   ],
-   "quote": "when the market structure is based on price, a local unit of government can make a purchase when they are able to receive a dollar or percentage discount “of the established price”",
-   "cite": "IC 5-22-10-12",
-   "source": {
-    "label": "Indiana State Board of Accounts, Cities and Towns Bulletin, September 2025",
-    "url": "https://www.in.gov/sboa/files/September-2025_Cities-and-Towns.pdf",
-    "dated": "September 2025"
-   },
-   "how": "official",
-   "asks": "Agora read the State Board of Accounts' bulletin, not the section itself. The Board says it is unclear what the established price is when a cooperative's bid price is used."
-  },
-  {
    "id": "inc-clerk-attorney",
    "state": "IN",
    "gov": null,
@@ -22509,6 +22490,1242 @@
    },
    "how": "official",
    "asks": "Agora read the State Board of Accounts' bulletin, not the sections themselves. Other offices buying legal help would use the rule for services."
+  },
+  {
+   "id": "in-small-50",
+   "state": "IN",
+   "gov": null,
+   "entity": null,
+   "use": "rule",
+   "path": "small",
+   "name": "Supplies under $50,000",
+   "covers": "Goods costing less than $50,000 can be bought under the government's own small purchase policy.",
+   "things": [],
+   "min": null,
+   "max": 49999.99,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Follow the government's own small purchase policy or rules, which may ask for quotes.",
+     "quote": "under small purchase policies established by the purchasing agency or under rules adopted by the governmental body",
+     "cite": "IC 5-22-8-2(b)"
+    }
+   ],
+   "limits": [
+    {
+     "text": "A purchase can't be split to make it a small one.",
+     "quote": "Purchase requirements may not be artificially divided so as to constitute a small purchase under this chapter.",
+     "cite": "IC 5-22-8-1(b)"
+    },
+    {
+     "text": "Public works projects follow a separate law, with its own figures.",
+     "quote": "A public works project.",
+     "cite": "IC 5-22-1-3(a)(2)"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "A purchasing agent may make a purchase under small purchase policies established by the purchasing agency or under rules adopted by the governmental body.",
+   "cite": "IC 5-22-8-2(b)",
+   "source": {
+    "label": "Indiana Code 5-22, Public Purchasing",
+    "url": "https://iga.in.gov/ic/2026/Title_5.html",
+    "dated": "Read December 25, 2026"
+   },
+   "how": "official",
+   "asks": "State law asks for no quotes at this size, but a local policy can."
+  },
+  {
+   "id": "in-small-quotes",
+   "state": "IN",
+   "gov": null,
+   "entity": null,
+   "use": "rule",
+   "path": "small",
+   "name": "Supplies by three quotes",
+   "covers": "Goods costing at least $50,000 but less than $150,000 can be bought by inviting three quotes instead of bids.",
+   "things": [],
+   "min": 50000,
+   "max": 149999.99,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Mail the invitations at least seven days before quotes are due.",
+     "quote": "at least seven (7) days before the time fixed for receiving quotes",
+     "cite": "IC 5-22-8-3(c)"
+    },
+    {
+     "text": "Award to the lowest responsible and responsive quote, or reject them all.",
+     "quote": "the purchasing agent shall award a contract to the lowest responsible and responsive offeror for each line or class of supplies required",
+     "cite": "IC 5-22-8-3(d)"
+    }
+   ],
+   "limits": [
+    {
+     "text": "A purchase can't be split to make it a small one.",
+     "quote": "Purchase requirements may not be artificially divided so as to constitute a small purchase under this chapter.",
+     "cite": "IC 5-22-8-1(b)"
+    },
+    {
+     "text": "Public works projects follow a separate law, with its own figures.",
+     "quote": "A public works project.",
+     "cite": "IC 5-22-1-3(a)(2)"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "A purchasing agent may purchase supplies under this section by inviting quotes from at least three (3) persons known to deal in the lines or classes of supplies to be purchased.",
+   "cite": "IC 5-22-8-3(b)",
+   "source": {
+    "label": "Indiana Code 5-22, Public Purchasing",
+    "url": "https://iga.in.gov/ic/2026/Title_5.html",
+    "dated": "Read December 25, 2026"
+   },
+   "how": "official",
+   "asks": "One section says \"not more than\" $150,000 and another says \"less than\". Agora uses the stricter one, so a purchase of exactly $150,000 goes to bid."
+  },
+  {
+   "id": "in-services",
+   "state": "IN",
+   "gov": null,
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Services, by any method",
+   "covers": "A government may buy services by whatever procedure it considers appropriate, so state law does not ask for bids.",
+   "things": [
+    "consulting",
+    "consultants",
+    "janitorial",
+    "custodial services",
+    "landscaping",
+    "mowing",
+    "training",
+    "security guards",
+    "translation"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Check for a local rule or policy on buying services.",
+     "quote": "A governmental body may adopt rules governing the purchase of services for the governmental body.",
+     "cite": "IC 5-22-6-2(a)"
+    }
+   ],
+   "limits": [
+    {
+     "text": "Public works projects follow a separate law, with its own figures.",
+     "quote": "A public works project.",
+     "cite": "IC 5-22-1-3(a)(2)"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "The purchasing agency of a governmental body may purchase services using any procedure the governmental body or the purchasing agency of the governmental body considers appropriate.",
+   "cite": "IC 5-22-6-1",
+   "source": {
+    "label": "Indiana Code 5-22, Public Purchasing",
+    "url": "https://iga.in.gov/ic/2026/Title_5.html",
+    "dated": "Read December 25, 2026"
+   },
+   "how": "official",
+   "asks": "The law says services in general and names none; the kinds listed here are Agora's examples. Construction and road or building work are public works, not services."
+  },
+  {
+   "id": "in-software",
+   "state": "IN",
+   "gov": null,
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Software licenses",
+   "covers": "A software contract or license can be bought as a special purchase, without bids.",
+   "things": [
+    "software",
+    "software licenses",
+    "software subscriptions",
+    "computer programs"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Get as much competition as the circumstances allow.",
+     "quote": "A special purchase must be made with competition as is practicable under the circumstances.",
+     "cite": "IC 5-22-10-2"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [
+    {
+     "text": "A written reason for the special purchase and for the seller chosen, kept in its own file.",
+     "quote": "A purchasing agent shall include in the contract file a written determination of the basis for: (1) the special purchase; and (2) the selection of a particular contractor.",
+     "cite": "IC 5-22-10-3(b)"
+    }
+   ],
+   "quote": "A purchasing agent may make a special purchase of data processing contracts or license agreements for: (1) software programs; or",
+   "cite": "IC 5-22-10-7",
+   "source": {
+    "label": "Indiana Code 5-22, Public Purchasing",
+    "url": "https://iga.in.gov/ic/2026/Title_5.html",
+    "dated": "Read December 25, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "in-dataproc",
+   "state": "IN",
+   "gov": null,
+   "entity": null,
+   "use": "rule",
+   "path": "sole_source",
+   "name": "Data processing from one source",
+   "covers": "Data processing supplies or services can be bought without bids when only one source meets the need.",
+   "things": [
+    "data processing equipment",
+    "computer hardware",
+    "servers"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Get as much competition as the circumstances allow.",
+     "quote": "A special purchase must be made with competition as is practicable under the circumstances.",
+     "cite": "IC 5-22-10-2"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [
+    {
+     "text": "A written reason for the special purchase and for the seller chosen, kept in its own file.",
+     "quote": "A purchasing agent shall include in the contract file a written determination of the basis for: (1) the special purchase; and (2) the selection of a particular contractor.",
+     "cite": "IC 5-22-10-3(b)"
+    }
+   ],
+   "quote": "supplies or services, when only one (1) source meets the using agency's reasonable requirements",
+   "cite": "IC 5-22-10-7(2)",
+   "source": {
+    "label": "Indiana Code 5-22, Public Purchasing",
+    "url": "https://iga.in.gov/ic/2026/Title_5.html",
+    "dated": "Read December 25, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "in-state",
+   "state": "IN",
+   "gov": null,
+   "entity": null,
+   "use": "rule",
+   "path": "state",
+   "name": "State contracts",
+   "covers": "Supplies from a seller whose contract with an Indiana state agency makes it sell to local governments.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "The state contract has to require the seller to serve local governments.",
+     "quote": "the person's contract with the state requires the person to make the supplies or services available to political subdivisions",
+     "cite": "IC 5-22-10-15(b)"
+    },
+    {
+     "text": "The state contract's own conditions apply.",
+     "quote": "under conditions specified in the contract",
+     "cite": "IC 5-22-17-9"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "A purchasing agent for a political subdivision may purchase supplies if the purchase is made from a person who has a contract with a state agency",
+   "cite": "IC 5-22-10-15(b)",
+   "source": {
+    "label": "Indiana Code 5-22, Public Purchasing",
+    "url": "https://iga.in.gov/ic/2026/Title_5.html",
+    "dated": "Read December 25, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "in-federal",
+   "state": "IN",
+   "gov": null,
+   "entity": null,
+   "use": "rule",
+   "path": "federal",
+   "name": "Federal agency contracts",
+   "covers": "Supplies from a seller whose contract with a federal agency makes it sell to states or local governments.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "The federal contract has to require the seller to serve states or local governments.",
+     "quote": "the person's contract with the federal agency requires the person to make the supplies available to the state or political subdivisions",
+     "cite": "IC 5-22-10-15(a)"
+    }
+   ],
+   "limits": [
+    {
+     "text": "It speaks of supplies, not services.",
+     "quote": "may purchase supplies if the purchase is made from a person who has a contract with a federal agency",
+     "cite": "IC 5-22-10-15(a)"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "A purchasing agent may purchase supplies if the purchase is made from a person who has a contract with a federal agency",
+   "cite": "IC 5-22-10-15(a)",
+   "source": {
+    "label": "Indiana Code 5-22, Public Purchasing",
+    "url": "https://iga.in.gov/ic/2026/Title_5.html",
+    "dated": "Read December 25, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "in-gsa",
+   "state": "IN",
+   "gov": null,
+   "entity": null,
+   "use": "rule",
+   "path": "federal",
+   "name": "At or below GSA schedule prices",
+   "covers": "Supplies priced at or below the current GSA schedules.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Buying this way has to serve the government's efficiency and economy.",
+     "quote": "it is advantageous to the governmental body's interest in efficiency and economy",
+     "cite": "IC 5-22-10-14(2)"
+    }
+   ],
+   "limits": [
+    {
+     "text": "It speaks of supplies, not services.",
+     "quote": "supplies can be purchased from the person",
+     "cite": "IC 5-22-10-14(1)"
+    }
+   ],
+   "approver": null,
+   "papers": [
+    {
+     "text": "The purchasing agent records both findings in writing.",
+     "quote": "when the purchasing agent determines in writing that",
+     "cite": "IC 5-22-10-14"
+    }
+   ],
+   "quote": "prices equal to or less than the prices stipulated in current federal supply service schedules established by the federal General Services Administration",
+   "cite": "IC 5-22-10-14(1)",
+   "source": {
+    "label": "Indiana Code 5-22, Public Purchasing",
+    "url": "https://iga.in.gov/ic/2026/Title_5.html",
+    "dated": "Read December 25, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "in-from-government",
+   "state": "IN",
+   "gov": null,
+   "entity": null,
+   "use": "rule",
+   "path": "interlocal",
+   "name": "Buying from another government",
+   "covers": "A contract between governments falls outside the state purchasing law, so it needs no bid.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "A contract between governmental bodies except for a contract authorized under this article.",
+   "cite": "IC 5-22-1-3(a)(1)",
+   "source": {
+    "label": "Indiana Code 5-22, Public Purchasing",
+    "url": "https://iga.in.gov/ic/2026/Title_5.html",
+    "dated": "Read December 25, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "in-surplus-federal",
+   "state": "IN",
+   "gov": null,
+   "entity": null,
+   "use": "rule",
+   "path": "federal",
+   "name": "Federal surplus",
+   "covers": "Surplus supplies transferred from the federal government.",
+   "things": [
+    "surplus property",
+    "surplus equipment",
+    "surplus vehicles",
+    "federal surplus"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "It has to cost less than buying by bid.",
+     "quote": "at a cost less than would be obtained from purchase of the supplies by soliciting for bids or proposals",
+     "cite": "IC 5-22-10-16(a)"
+    },
+    {
+     "text": "The money has to be appropriated before title passes.",
+     "quote": "before a sufficient appropriation to pay the costs of the purchase is appropriated",
+     "cite": "IC 5-22-10-16(b)"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [
+    {
+     "text": "Public notice at the time of purchase or right after.",
+     "quote": "at the time of the purchase or lease, or immediately thereafter, give public notice",
+     "cite": "IC 5-22-10-16(c)"
+    }
+   ],
+   "quote": "A purchasing agent may acquire supplies if the purchasing agent determines that the governmental body can obtain the transfer of the supplies from the federal government",
+   "cite": "IC 5-22-10-16(a)",
+   "source": {
+    "label": "Indiana Code 5-22, Public Purchasing",
+    "url": "https://iga.in.gov/ic/2026/Title_5.html",
+    "dated": "Read December 25, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "in-auction",
+   "state": "IN",
+   "gov": null,
+   "entity": null,
+   "use": "rule",
+   "path": "special",
+   "name": "Buying at auction",
+   "covers": "Anything bought at an auction.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [
+    {
+     "text": "A written reason for the special purchase and for the seller chosen, kept in its own file.",
+     "quote": "A purchasing agent shall include in the contract file a written determination of the basis for: (1) the special purchase; and (2) the selection of a particular contractor.",
+     "cite": "IC 5-22-10-3(b)"
+    }
+   ],
+   "quote": "A purchasing agent may make a special purchase at an auction.",
+   "cite": "IC 5-22-10-6",
+   "source": {
+    "label": "Indiana Code 5-22, Public Purchasing",
+    "url": "https://iga.in.gov/ic/2026/Title_5.html",
+    "dated": "Read December 25, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "in-sole",
+   "state": "IN",
+   "gov": null,
+   "entity": null,
+   "use": "rule",
+   "path": "sole_source",
+   "name": "Only one source",
+   "covers": "Supplies that only one source sells.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [
+    {
+     "text": "The purchasing agent says so in writing.",
+     "quote": "the purchasing agent determines in writing that there is only one (1) source for the supply",
+     "cite": "IC 5-22-10-13"
+    }
+   ],
+   "quote": "a purchasing agent may award a contract for a supply when there is only one (1) source for the supply",
+   "cite": "IC 5-22-10-13",
+   "source": {
+    "label": "Indiana Code 5-22, Public Purchasing",
+    "url": "https://iga.in.gov/ic/2026/Title_5.html",
+    "dated": "Read December 25, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "in-compatible",
+   "state": "IN",
+   "gov": null,
+   "entity": null,
+   "use": "rule",
+   "path": "sole_source",
+   "name": "Parts that must match",
+   "covers": "Equipment, accessories or replacement parts that must work with what the government has, when one source meets the need.",
+   "things": [
+    "replacement parts",
+    "accessories"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Only one source meets the reasonable need.",
+     "quote": "only one (1) source meets the using agency's reasonable requirements",
+     "cite": "IC 5-22-10-8(2)"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [
+    {
+     "text": "A written reason for the special purchase and for the seller chosen, kept in its own file.",
+     "quote": "A purchasing agent shall include in the contract file a written determination of the basis for: (1) the special purchase; and (2) the selection of a particular contractor.",
+     "cite": "IC 5-22-10-3(b)"
+    }
+   ],
+   "quote": "the compatibility of equipment, accessories, or replacement parts is a substantial consideration in the purchase",
+   "cite": "IC 5-22-10-8(1)",
+   "source": {
+    "label": "Indiana Code 5-22, Public Purchasing",
+    "url": "https://iga.in.gov/ic/2026/Title_5.html",
+    "dated": "Read December 25, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "in-emergency",
+   "state": "IN",
+   "gov": null,
+   "entity": null,
+   "use": "rule",
+   "path": "emergency",
+   "name": "Emergency purchases",
+   "covers": "Anything needed in an emergency that threatens public health, welfare or safety.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Get as much competition as the circumstances allow.",
+     "quote": "A special purchase must be made with competition as is practicable under the circumstances.",
+     "cite": "IC 5-22-10-2"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [
+    {
+     "text": "A written reason for the special purchase and for the seller chosen, kept in its own file.",
+     "quote": "A purchasing agent shall include in the contract file a written determination of the basis for: (1) the special purchase; and (2) the selection of a particular contractor.",
+     "cite": "IC 5-22-10-3(b)"
+    }
+   ],
+   "quote": "A purchasing agent may make a special purchase when there exists, under emergency conditions, a threat to public health, welfare, or safety.",
+   "cite": "IC 5-22-10-4(a)",
+   "source": {
+    "label": "Indiana Code 5-22, Public Purchasing",
+    "url": "https://iga.in.gov/ic/2026/Title_5.html",
+    "dated": "Read December 25, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "in-savings",
+   "state": "IN",
+   "gov": null,
+   "entity": null,
+   "use": "rule",
+   "path": "special",
+   "name": "Unique chance for large savings",
+   "covers": "A one-time chance to buy at a substantial savings.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Get as much competition as the circumstances allow.",
+     "quote": "A special purchase must be made with competition as is practicable under the circumstances.",
+     "cite": "IC 5-22-10-2"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [
+    {
+     "text": "A written reason for the special purchase and for the seller chosen, kept in its own file.",
+     "quote": "A purchasing agent shall include in the contract file a written determination of the basis for: (1) the special purchase; and (2) the selection of a particular contractor.",
+     "cite": "IC 5-22-10-3(b)"
+    }
+   ],
+   "quote": "A purchasing agent may make a special purchase when there exists a unique opportunity to obtain supplies or services at a substantial savings to the governmental body.",
+   "cite": "IC 5-22-10-5",
+   "source": {
+    "label": "Indiana Code 5-22, Public Purchasing",
+    "url": "https://iga.in.gov/ic/2026/Title_5.html",
+    "dated": "Read December 25, 2026"
+   },
+   "how": "official",
+   "asks": "The law doesn't define a substantial savings. The State Board of Accounts tells cities and towns to get their attorney's written opinion first."
+  },
+  {
+   "id": "in-discount",
+   "state": "IN",
+   "gov": null,
+   "entity": null,
+   "use": "rule",
+   "path": "special",
+   "name": "Discount off an established price",
+   "covers": "A purchase at a dollar or percentage discount off the established price.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Get as much competition as the circumstances allow.",
+     "quote": "A special purchase must be made with competition as is practicable under the circumstances.",
+     "cite": "IC 5-22-10-2"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [
+    {
+     "text": "A written reason for the special purchase and for the seller chosen, kept in its own file.",
+     "quote": "A purchasing agent shall include in the contract file a written determination of the basis for: (1) the special purchase; and (2) the selection of a particular contractor.",
+     "cite": "IC 5-22-10-3(b)"
+    }
+   ],
+   "quote": "when the market structure is based on price but the governmental body is able to receive a dollar or percentage discount of the established price",
+   "cite": "IC 5-22-10-12",
+   "source": {
+    "label": "Indiana Code 5-22, Public Purchasing",
+    "url": "https://iga.in.gov/ic/2026/Title_5.html",
+    "dated": "Read December 25, 2026"
+   },
+   "how": "official",
+   "asks": "The State Board of Accounts tells cities and towns to get their attorney's written opinion first, and says it is unclear what counts as the established price on a co-op contract."
+  },
+  {
+   "id": "in-impair",
+   "state": "IN",
+   "gov": null,
+   "entity": null,
+   "use": "rule",
+   "path": "special",
+   "name": "When the usual way would stall the agency",
+   "covers": "A purchase whose usual method would seriously impair the agency's work.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Get as much competition as the circumstances allow.",
+     "quote": "A special purchase must be made with competition as is practicable under the circumstances.",
+     "cite": "IC 5-22-10-2"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [
+    {
+     "text": "A written reason for the special purchase and for the seller chosen, kept in its own file.",
+     "quote": "A purchasing agent shall include in the contract file a written determination of the basis for: (1) the special purchase; and (2) the selection of a particular contractor.",
+     "cite": "IC 5-22-10-3(b)"
+    }
+   ],
+   "quote": "would seriously impair the functioning of the using agency",
+   "cite": "IC 5-22-10-9",
+   "source": {
+    "label": "Indiana Code 5-22, Public Purchasing",
+    "url": "https://iga.in.gov/ic/2026/Title_5.html",
+    "dated": "Read December 25, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "in-no-offer",
+   "state": "IN",
+   "gov": null,
+   "entity": null,
+   "use": "rule",
+   "path": "special",
+   "name": "No responsive offer",
+   "covers": "A purchase that was put out for quotes, bids or proposals and got no responsive offer.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Get as much competition as the circumstances allow.",
+     "quote": "A special purchase must be made with competition as is practicable under the circumstances.",
+     "cite": "IC 5-22-10-2"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [
+    {
+     "text": "A written reason for the special purchase and for the seller chosen, kept in its own file.",
+     "quote": "A purchasing agent shall include in the contract file a written determination of the basis for: (1) the special purchase; and (2) the selection of a particular contractor.",
+     "cite": "IC 5-22-10-3(b)"
+    }
+   ],
+   "quote": "the purchasing agency has solicited for a purchase under another purchasing method described in this article and has not received a responsive offer",
+   "cite": "IC 5-22-10-10",
+   "source": {
+    "label": "Indiana Code 5-22, Public Purchasing",
+    "url": "https://iga.in.gov/ic/2026/Title_5.html",
+    "dated": "Read December 25, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "in-evaluate",
+   "state": "IN",
+   "gov": null,
+   "entity": null,
+   "use": "rule",
+   "path": "special",
+   "name": "Trying something out",
+   "covers": "Supplies or a system bought to evaluate them.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "The reason is information, comparison or a long-term advantage.",
+     "quote": "For a purpose that in the judgment of the purchasing agent may advance the long term competitive position of the governmental body.",
+     "cite": "IC 5-22-10-11(2)"
+    },
+    {
+     "text": "Get as much competition as the circumstances allow.",
+     "quote": "A special purchase must be made with competition as is practicable under the circumstances.",
+     "cite": "IC 5-22-10-2"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [
+    {
+     "text": "A written reason for the special purchase and for the seller chosen, kept in its own file.",
+     "quote": "A purchasing agent shall include in the contract file a written determination of the basis for: (1) the special purchase; and (2) the selection of a particular contractor.",
+     "cite": "IC 5-22-10-3(b)"
+    }
+   ],
+   "quote": "A purchasing agent may make a special purchase for the evaluation of supplies or a system containing supplies",
+   "cite": "IC 5-22-10-11",
+   "source": {
+    "label": "Indiana Code 5-22, Public Purchasing",
+    "url": "https://iga.in.gov/ic/2026/Title_5.html",
+    "dated": "Read December 25, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "in-social",
+   "state": "IN",
+   "gov": null,
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Social services",
+   "covers": "Contracts for social services fall outside the state purchasing law.",
+   "things": [
+    "social services"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "A contract for social services.",
+   "cite": "IC 5-22-1-3(a)(7)",
+   "source": {
+    "label": "Indiana Code 5-22, Public Purchasing",
+    "url": "https://iga.in.gov/ic/2026/Title_5.html",
+    "dated": "Read December 25, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "inc-sewage",
+   "state": "IN",
+   "gov": null,
+   "entity": "municipality",
+   "use": "rule",
+   "path": "exempt",
+   "name": "Running sewage and waste facilities",
+   "covers": "What a city or town buys to operate its sewage or waste facilities falls outside the state purchasing law.",
+   "things": [
+    "wastewater treatment",
+    "sewage treatment",
+    "solid waste disposal",
+    "waste disposal"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "It has to be for operating those facilities.",
+     "quote": "for the operation of municipal facilities",
+     "cite": "IC 5-22-1-2(13)"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "A municipality for the operation of municipal facilities used for the collection, treatment, purification, and disposal in a sanitary manner of liquid and solid waste, sewage, night soil, and industrial waste.",
+   "cite": "IC 5-22-1-2(13)",
+   "source": {
+    "label": "Indiana Code 5-22, Public Purchasing",
+    "url": "https://iga.in.gov/ic/2026/Title_5.html",
+    "dated": "Read December 25, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "in-prison",
+   "state": "IN",
+   "gov": null,
+   "entity": null,
+   "use": "rule",
+   "path": "preference",
+   "name": "Prison industries first",
+   "covers": "What the Department of Correction makes and lists in its catalog has to be bought there.",
+   "things": [
+    "prison-made products"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "It has to meet the need, at a fair market price.",
+     "quote": "(1) meet the specifications and needs of the purchasing governmental body; and (2) be purchased at a fair market price.",
+     "cite": "IC 5-22-11-2"
+    }
+   ],
+   "limits": [
+    {
+     "text": "Not when it can't be delivered in time.",
+     "quote": "unless the supplies and services cannot be furnished in a timely manner",
+     "cite": "IC 5-22-11-1"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "a governmental body shall purchase from the department of correction supplies and services produced or manufactured by the department",
+   "cite": "IC 5-22-11-1",
+   "source": {
+    "label": "Indiana Code 5-22, Public Purchasing",
+    "url": "https://iga.in.gov/ic/2026/Title_5.html",
+    "dated": "Read December 25, 2026"
+   },
+   "how": "official",
+   "asks": "This is a duty, not only a choice: check the department's catalog before buying elsewhere."
+  },
+  {
+   "id": "in-disability",
+   "state": "IN",
+   "gov": null,
+   "entity": null,
+   "use": "rule",
+   "path": "preference",
+   "name": "Nonprofits for people with disabilities",
+   "covers": "Supplies and services from a qualified Indiana nonprofit for people with severe disabilities, without bids.",
+   "things": [
+    "disability workshop products"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "The price has to be a fair market price.",
+     "quote": "be purchased at a fair market price as described under subsection (b)",
+     "cite": "IC 5-22-13-5(a)(2)"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "A governmental body may purchase supplies and services without advertising or calling for bids from a qualified agency",
+   "cite": "IC 5-22-13-2(b)",
+   "source": {
+    "label": "Indiana Code 5-22, Public Purchasing",
+    "url": "https://iga.in.gov/ic/2026/Title_5.html",
+    "dated": "Read December 25, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "in-renew",
+   "state": "IN",
+   "gov": null,
+   "entity": null,
+   "use": "rule",
+   "path": "change",
+   "name": "Renewing a contract",
+   "covers": "Renewing a supply contract already in place.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "The new term can't be longer than the first.",
+     "quote": "The term of a renewed contract may not be longer than the term of the original contract.",
+     "cite": "IC 5-22-17-4(c)"
+    },
+    {
+     "text": "A price that rises has to follow an index or formula named in the contract.",
+     "quote": "a commonly accepted index named in the contract",
+     "cite": "IC 5-22-17-4(a)(1)"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "with the agreement of the contractor and the purchasing agency, a contract may be renewed any number of times",
+   "cite": "IC 5-22-17-4(b)",
+   "source": {
+    "label": "Indiana Code 5-22, Public Purchasing",
+    "url": "https://iga.in.gov/ic/2026/Title_5.html",
+    "dated": "Read December 25, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "in-works-50",
+   "state": "IN",
+   "gov": null,
+   "entity": null,
+   "use": "rule",
+   "path": "small",
+   "name": "Public works under $50,000",
+   "covers": "A public work project estimated under $50,000 goes by three quotes, not advertised bids.",
+   "things": [
+    "construction",
+    "public works",
+    "paving",
+    "roof replacement",
+    "renovation",
+    "building repair"
+   ],
+   "min": null,
+   "max": 49999.99,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Ask by mail seven days ahead, or by phone, fax or email with no wait.",
+     "quote": "Soliciting at least three (3) quotes by telephone, facsimile transmission, or electronic mail.",
+     "cite": "IC 36-1-12-5(b)(1)(B)"
+    },
+    {
+     "text": "Read every quote aloud at a public meeting.",
+     "quote": "The name of each person submitting a quote, and the amount of each quote, shall be read aloud at the public meeting.",
+     "cite": "IC 36-1-12-5(b)(1)(B)"
+    },
+    {
+     "text": "Award to the lowest responsible and responsive quoter, or reject them all.",
+     "quote": "The board shall award the contract for the public work to the lowest responsible and responsive quoter.",
+     "cite": "IC 36-1-12-5(b)(2)"
+    }
+   ],
+   "limits": [
+    {
+     "text": "A project can't be divided to avoid asking for bids.",
+     "quote": "The cost of a single public work project may not be divided into two (2) or more projects for the purpose of avoiding the requirement to solicit bids.",
+     "cite": "IC 36-1-12-19(b)"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "The board shall invite quotes from at least three (3) persons known to deal in the class of work proposed to be done by either of the following",
+   "cite": "IC 36-1-12-5(b)(1)",
+   "source": {
+    "label": "Indiana Code 36-1-12, Public Work Projects",
+    "url": "https://iga.in.gov/ic/2026/Title_36.html",
+    "dated": "Read December 25, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "in-works-300",
+   "state": "IN",
+   "gov": null,
+   "entity": null,
+   "use": "rule",
+   "path": "small",
+   "name": "Public works, $50,000 to $300,000",
+   "covers": "A public work project estimated at $50,000 or more but less than $300,000 goes by three invited quotes, not advertised bids.",
+   "things": [
+    "construction",
+    "public works",
+    "paving",
+    "roof replacement",
+    "renovation",
+    "building repair"
+   ],
+   "min": 50000,
+   "max": 299999.99,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Invite at least three firms known to do that work, by mail, seven days ahead.",
+     "quote": "The board shall invite quotes from at least three (3) persons known to deal in the class of work proposed to be done by mailing them a notice",
+     "cite": "IC 36-1-12-4.7(b)(1)"
+    },
+    {
+     "text": "Open and read the quotes at a public meeting.",
+     "quote": "All quotes received shall be opened publicly and read aloud at the time and place designated and not before.",
+     "cite": "IC 36-1-12-4.7(b)(2)"
+    },
+    {
+     "text": "Award to the lowest responsible and responsive quoter, or reject them all.",
+     "quote": "The board shall award the contract for the public work to the lowest responsible and responsive quoter.",
+     "cite": "IC 36-1-12-4.7(b)(3)"
+    }
+   ],
+   "limits": [
+    {
+     "text": "A project can't be divided to avoid asking for bids.",
+     "quote": "The cost of a single public work project may not be divided into two (2) or more projects for the purpose of avoiding the requirement to solicit bids.",
+     "cite": "IC 36-1-12-19(b)"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "This section applies whenever a public work project is estimated to cost at least fifty thousand dollars ($50,000) and less than three hundred thousand dollars ($300,000).",
+   "cite": "IC 36-1-12-4.7(a)",
+   "source": {
+    "label": "Indiana Code 36-1-12, Public Work Projects",
+    "url": "https://iga.in.gov/ic/2026/Title_36.html",
+    "dated": "Read December 25, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "in-works-routine",
+   "state": "IN",
+   "gov": null,
+   "entity": null,
+   "use": "rule",
+   "path": "special",
+   "name": "Routine upkeep under $300,000",
+   "covers": "Routine operation, repair or maintenance of an existing building or property can be bought under the purchasing law instead of the public works law.",
+   "things": [
+    "building maintenance",
+    "building repair",
+    "routine maintenance",
+    "roof repair"
+   ],
+   "min": null,
+   "max": 299999.99,
+   "only": null,
+   "conditions": [
+    {
+     "text": "It has to be routine work on something that already exists.",
+     "quote": "routine operation, routine repair, or routine maintenance of existing structures, buildings, or real property",
+     "cite": "IC 36-1-12-4.9(a)"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "The board may award a contract for a public work described in subsection (a) in the manner provided in IC 5-22.",
+   "cite": "IC 36-1-12-4.9(b)",
+   "source": {
+    "label": "Indiana Code 36-1-12, Public Work Projects",
+    "url": "https://iga.in.gov/ic/2026/Title_36.html",
+    "dated": "Read December 25, 2026"
+   },
+   "how": "official",
+   "asks": "What counts as routine is a judgment, so ask the attorney about a full replacement."
+  },
+  {
+   "id": "in-works-rejected",
+   "state": "IN",
+   "gov": null,
+   "entity": null,
+   "use": "rule",
+   "path": "special",
+   "name": "Works after all quotes rejected",
+   "covers": "When every quote on a project under $50,000 is rejected, the board can negotiate in the open market.",
+   "things": [
+    "construction",
+    "public works",
+    "paving",
+    "roof replacement",
+    "renovation",
+    "building repair"
+   ],
+   "min": null,
+   "max": 49999.99,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [
+    {
+     "text": "The reasons for rejecting the quotes, in writing.",
+     "quote": "if the board establishes in writing the reasons for rejecting the quotes",
+     "cite": "IC 36-1-12-5(b)(4)"
+    }
+   ],
+   "quote": "the board may negotiate and enter into agreements for the work in the open market without inviting or receiving quotes",
+   "cite": "IC 36-1-12-5(b)(4)",
+   "source": {
+    "label": "Indiana Code 36-1-12, Public Work Projects",
+    "url": "https://iga.in.gov/ic/2026/Title_36.html",
+    "dated": "Read December 25, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "in-works-emergency",
+   "state": "IN",
+   "gov": null,
+   "entity": null,
+   "use": "rule",
+   "path": "emergency",
+   "name": "Emergency public works",
+   "covers": "Public work after the board declares an emergency, without advertising.",
+   "things": [
+    "construction",
+    "public works",
+    "paving",
+    "roof replacement",
+    "renovation",
+    "building repair"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Invite bids or quotes from at least two firms.",
+     "quote": "if bids or quotes are invited from at least two (2) persons known to deal in the public work required to be done",
+     "cite": "IC 36-1-12-9(a)"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [
+    {
+     "text": "The minutes show the declaration and who was invited.",
+     "quote": "The minutes of the board must show the declaration of emergency and the names of the persons invited to bid or provide quotes.",
+     "cite": "IC 36-1-12-9(b)"
+    }
+   ],
+   "quote": "The board, upon a declaration of emergency, may contract for a public work project without advertising for bids",
+   "cite": "IC 36-1-12-9(a)",
+   "source": {
+    "label": "Indiana Code 36-1-12, Public Work Projects",
+    "url": "https://iga.in.gov/ic/2026/Title_36.html",
+    "dated": "Read December 25, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "in-works-change",
+   "state": "IN",
+   "gov": null,
+   "entity": null,
+   "use": "rule",
+   "path": "change",
+   "name": "Change orders on public works",
+   "covers": "Changing a public work contract once the work has begun.",
+   "things": [
+    "construction",
+    "public works",
+    "paving",
+    "roof replacement",
+    "renovation",
+    "building repair"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "Added scope can't pass 20% of the original contract.",
+     "quote": "The total of all change orders issued that increase the scope of the project may not exceed twenty percent (20%) of the amount of the original contract.",
+     "cite": "IC 36-1-12-18(d)"
+    },
+    {
+     "text": "It has to relate directly to the project.",
+     "quote": "All change orders must be directly related to the original public work project.",
+     "cite": "IC 36-1-12-18(e)"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "a change order may be issued to add, delete, or change an item or items in the original contract",
+   "cite": "IC 36-1-12-18(a)",
+   "source": {
+    "label": "Indiana Code 36-1-12, Public Work Projects",
+    "url": "https://iga.in.gov/ic/2026/Title_36.html",
+    "dated": "Read December 25, 2026"
+   },
+   "how": "official",
+   "asks": null
   },
   {
    "id": "ky-small-1",
@@ -35330,6 +36547,253 @@
    "asks": null
   },
   {
+   "id": "nhk-small",
+   "state": "NH",
+   "gov": null,
+   "entity": "county",
+   "use": "rule",
+   "path": "small",
+   "name": "County purchases up to $10,000",
+   "covers": "A county can buy equipment or materials of $10,000 or less without competitive bidding.",
+   "things": [],
+   "min": null,
+   "max": 10000,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "It doesn't cover services or building work.",
+     "quote": "Any purchase of equipment or materials made by a county",
+     "cite": "RSA 28:8, II"
+    },
+    {
+     "text": "An order delivered in parts counts at its full total.",
+     "quote": "Orders for equipment or material to be delivered at different times where the single delivery may be less than $10,000, but the total order exceeds that amount",
+     "cite": "RSA 28:8, II"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "Any purchase of equipment or materials made by a county in an amount exceeding $10,000 shall be by competitive bidding",
+   "cite": "RSA 28:8, II",
+   "source": {
+    "label": "New Hampshire RSA chapter 28, County Commissioners",
+    "url": "https://gc.nh.gov/rsa/html/ii/28/28-mrg.htm",
+    "dated": "Read December 25, 2026"
+   },
+   "how": "official",
+   "asks": "State law asks for no quotes here, but the county's own policy can."
+  },
+  {
+   "id": "nhk-waiver",
+   "state": "NH",
+   "gov": null,
+   "entity": "county",
+   "use": "rule",
+   "path": "special",
+   "name": "Commissioners vote to waive bids",
+   "covers": "Equipment or materials over $10,000 without bids, when every commissioner votes to waive them.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": "Only counties other than Hillsborough",
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "The county commissioners, by unanimous vote.",
+    "quote": "the county commissioners by unanimous vote may waive the provisions for such bidding",
+    "cite": "RSA 28:8, II"
+   },
+   "papers": [
+    {
+     "text": "The vote and the reason, on record and open to the public.",
+     "quote": "shall be recorded in their offices with a statement of the reason therefor and such record shall be open to public inspection",
+     "cite": "RSA 28:8, II"
+    }
+   ],
+   "quote": "the county commissioners by unanimous vote may waive the provisions for such bidding",
+   "cite": "RSA 28:8, II",
+   "source": {
+    "label": "New Hampshire RSA chapter 28, County Commissioners",
+    "url": "https://gc.nh.gov/rsa/html/ii/28/28-mrg.htm",
+    "dated": "Read December 25, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "nhk-services",
+   "state": "NH",
+   "gov": null,
+   "entity": "county",
+   "use": "rule",
+   "path": "exempt",
+   "name": "Services",
+   "covers": "Outside Hillsborough County, the county bid law covers equipment and materials and does not mention services.",
+   "things": [
+    "consulting",
+    "consultants",
+    "janitorial",
+    "custodial services",
+    "landscaping",
+    "mowing",
+    "training",
+    "security guards"
+   ],
+   "min": null,
+   "max": null,
+   "only": "Only counties other than Hillsborough",
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Any purchase of equipment or materials made by a county in an amount exceeding $10,000 shall be by competitive bidding",
+   "cite": "RSA 28:8, II",
+   "source": {
+    "label": "New Hampshire RSA chapter 28, County Commissioners",
+    "url": "https://gc.nh.gov/rsa/html/ii/28/28-mrg.htm",
+    "dated": "Read December 25, 2026"
+   },
+   "how": "official",
+   "asks": "The law doesn't say outright that services are exempt, and the kinds listed are Agora's examples. The county's own policy can ask for bids."
+  },
+  {
+   "id": "nhk-h-state",
+   "state": "NH",
+   "gov": null,
+   "entity": "county",
+   "use": "rule",
+   "path": "state",
+   "name": "State contracts, in Hillsborough",
+   "covers": "Hillsborough County can buy through the state, or from the state supplier at the state price.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": "Only Hillsborough County",
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [
+    {
+     "text": "A full report to the county commissioners and the executive committee.",
+     "quote": "files a full report with the county commissioners and with the executive committee",
+     "cite": "RSA 28:8-e, VI"
+    }
+   ],
+   "quote": "either by direct purchase or from the state supplier at the state price",
+   "cite": "RSA 28:8-e, VI",
+   "source": {
+    "label": "New Hampshire RSA chapter 28, County Commissioners",
+    "url": "https://gc.nh.gov/rsa/html/ii/28/28-mrg.htm",
+    "dated": "Read December 25, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "nhk-h-sole",
+   "state": "NH",
+   "gov": null,
+   "entity": "county",
+   "use": "rule",
+   "path": "sole_source",
+   "name": "One maker, in Hillsborough",
+   "covers": "Something only one company makes, or a chosen company that saves on spare parts.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": "Only Hillsborough County",
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "The county commissioners waive the bids, and the executive committee can review it.",
+    "quote": "are authorized to waive competitive bidding procedures, subject to review of this decision by the executive committee",
+    "cite": "RSA 28:8-e, V"
+   },
+   "papers": [],
+   "quote": "the proposed purchase is manufactured by only one company, or if it is deemed advisable to make a purchase from a specific company to reduce costs of maintaining additional parts",
+   "cite": "RSA 28:8-e, V",
+   "source": {
+    "label": "New Hampshire RSA chapter 28, County Commissioners",
+    "url": "https://gc.nh.gov/rsa/html/ii/28/28-mrg.htm",
+    "dated": "Read December 25, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "nhk-h-price",
+   "state": "NH",
+   "gov": null,
+   "entity": "county",
+   "use": "rule",
+   "path": "special",
+   "name": "A price below the bid price, in Hillsborough",
+   "covers": "Items a department can negotiate for less than the bid price.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": "Only Hillsborough County",
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [
+    {
+     "text": "A full report to the county commissioners and the executive committee.",
+     "quote": "files a full report with the county commissioners and with the executive committee",
+     "cite": "RSA 28:8-e, VII"
+    }
+   ],
+   "quote": "a department is able to negotiate prices for items of purchase that are lower than bid prices for the same material in the same transportation zone",
+   "cite": "RSA 28:8-e, VII",
+   "source": {
+    "label": "New Hampshire RSA chapter 28, County Commissioners",
+    "url": "https://gc.nh.gov/rsa/html/ii/28/28-mrg.htm",
+    "dated": "Read December 25, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "nhk-h-emergency",
+   "state": "NH",
+   "gov": null,
+   "entity": "county",
+   "use": "rule",
+   "path": "emergency",
+   "name": "Emergencies, in Hillsborough",
+   "covers": "Supplies or services needed immediately in an emergency, at any amount.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": "Only Hillsborough County",
+   "conditions": [
+    {
+     "text": "Get the lowest price obtainable.",
+     "quote": "at the lowest obtainable price",
+     "cite": "RSA 28:8-e, IX"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [
+    {
+     "text": "A full report, open to the public.",
+     "quote": "A full report of the circumstances of the emergency purchase shall be filed with the county commissioners and with the executive committee",
+     "cite": "RSA 28:8-e, IX"
+    }
+   ],
+   "quote": "In case of an emergency which requires immediate purchase of supplies or contractual services, the department concerned is authorized to secure by open market procedure",
+   "cite": "RSA 28:8-e, IX",
+   "source": {
+    "label": "New Hampshire RSA chapter 28, County Commissioners",
+    "url": "https://gc.nh.gov/rsa/html/ii/28/28-mrg.htm",
+    "dated": "Read December 25, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
    "id": "nj-small-1",
    "state": "NJ",
    "gov": null,
@@ -37307,6 +38771,1057 @@
     "label": "New Jersey Local Public Contracts Law, chapter 40A:11, in the statute file published by the New Jersey Legislature",
     "url": "https://pub.njleg.state.nj.us/statutes/STATUTES-TEXT.zip",
     "dated": "Updated through P.L.2026, c.90; read December 25, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "nm-small-direct",
+   "state": "NM",
+   "gov": null,
+   "entity": null,
+   "use": "rule",
+   "path": "small",
+   "name": "Direct purchase up to $20,000",
+   "covers": "Goods, services or construction of $20,000 or less, before gross receipts tax, on a direct purchase order.",
+   "things": [],
+   "min": null,
+   "max": 20000,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Get the best price obtainable.",
+     "quote": "based upon the best obtainable price",
+     "cite": "NMSA 1978, § 13-1-125(C)"
+    }
+   ],
+   "limits": [
+    {
+     "text": "A purchase can't be split to make it a small one.",
+     "quote": "Procurement requirements shall not be artificially divided so as to constitute a small purchase under this section.",
+     "cite": "NMSA 1978, § 13-1-125(D)"
+    },
+    {
+     "text": "Used items over $5,000 are bid as though they were new.",
+     "quote": "when procuring used items of tangible personal property the estimated cost of which exceeds five thousand dollars ($5,000), shall request bids as though the items were new",
+     "cite": "NMSA 1978, § 13-1-155(A)"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "by issuing a direct purchase order to a contractor based upon the best obtainable price",
+   "cite": "NMSA 1978, § 13-1-125(C)",
+   "source": {
+    "label": "New Mexico Statutes, chapter 13, article 1, Procurement Code",
+    "url": "https://nmonesource.com/nmos/nmsa-unanno/en/item/18513/index.do",
+    "dated": "Read December 25, 2026"
+   },
+   "how": "official",
+   "asks": "A home rule city with its own purchasing ordinance follows that instead (§ 13-1-98(K))."
+  },
+  {
+   "id": "nm-small-rules",
+   "state": "NM",
+   "gov": null,
+   "entity": null,
+   "use": "rule",
+   "path": "small",
+   "name": "Small purchases to $60,000",
+   "covers": "Goods, services or construction over $20,000 and up to $60,000, before gross receipts tax, under the small purchase rules.",
+   "things": [],
+   "min": 20000.01,
+   "max": 60000,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Follow the local small purchase rules, which say how many quotes to get.",
+     "quote": "in accordance with the applicable small purchase rules adopted by the secretary, a local public body or a central purchasing office that has the authority to issue rules",
+     "cite": "NMSA 1978, § 13-1-125(A)"
+    }
+   ],
+   "limits": [
+    {
+     "text": "A purchase can't be split to make it a small one.",
+     "quote": "Procurement requirements shall not be artificially divided so as to constitute a small purchase under this section.",
+     "cite": "NMSA 1978, § 13-1-125(D)"
+    },
+    {
+     "text": "Used items over $5,000 are bid as though they were new.",
+     "quote": "when procuring used items of tangible personal property the estimated cost of which exceeds five thousand dollars ($5,000), shall request bids as though the items were new",
+     "cite": "NMSA 1978, § 13-1-155(A)"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "shall procure services, construction or items of tangible personal property having a value not exceeding sixty thousand dollars ($60,000)",
+   "cite": "NMSA 1978, § 13-1-125(A)",
+   "source": {
+    "label": "New Mexico Statutes, chapter 13, article 1, Procurement Code",
+    "url": "https://nmonesource.com/nmos/nmsa-unanno/en/item/18513/index.do",
+    "dated": "Read December 25, 2026"
+   },
+   "how": "official",
+   "asks": "A home rule city with its own purchasing ordinance follows that instead (§ 13-1-98(K))."
+  },
+  {
+   "id": "nm-small-used",
+   "state": "NM",
+   "gov": null,
+   "entity": null,
+   "use": "rule",
+   "path": "small",
+   "name": "Used items up to $5,000",
+   "covers": "A used item of $5,000 or less can be bought as an ordinary small purchase; above that it is bid as though it were new.",
+   "things": [
+    "used vehicles",
+    "used equipment",
+    "used trucks",
+    "used furniture"
+   ],
+   "min": null,
+   "max": 5000,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "A purchase can't be split to make it a small one.",
+     "quote": "Procurement requirements shall not be artificially divided so as to constitute a small purchase under this section.",
+     "cite": "NMSA 1978, § 13-1-125(D)"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "when procuring used items of tangible personal property the estimated cost of which exceeds five thousand dollars ($5,000), shall request bids as though the items were new",
+   "cite": "NMSA 1978, § 13-1-155(A)",
+   "source": {
+    "label": "New Mexico Statutes, chapter 13, article 1, Procurement Code",
+    "url": "https://nmonesource.com/nmos/nmsa-unanno/en/item/18513/index.do",
+    "dated": "Read December 25, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "nm-professional",
+   "state": "NM",
+   "gov": null,
+   "entity": null,
+   "use": "rule",
+   "path": "professional",
+   "name": "Professional services up to $60,000",
+   "covers": "Professional services of $60,000 or less, before gross receipts tax, without a request for proposals.",
+   "things": [
+    "architects",
+    "archeologists",
+    "engineers",
+    "accountants",
+    "auditors",
+    "lawyers",
+    "attorneys",
+    "planners",
+    "scientists",
+    "psychologists",
+    "researchers",
+    "construction managers"
+   ],
+   "min": null,
+   "max": 60000,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Follow the professional services procurement rules.",
+     "quote": "in accordance with professional services procurement rules promulgated by the general services department or a central purchasing office with the authority to issue rules",
+     "cite": "NMSA 1978, § 13-1-125(B)"
+    }
+   ],
+   "limits": [
+    {
+     "text": "Landscape architects and surveyors for public works projects are left out.",
+     "quote": "except for the services of landscape architects or surveyors for state public works projects or local public works projects",
+     "cite": "NMSA 1978, § 13-1-125(B)"
+    },
+    {
+     "text": "Architects and engineers on a local public works project are chosen on qualifications.",
+     "quote": "shall comply with Sections 13-1-120 through 13-1-124 NMSA 1978",
+     "cite": "NMSA 1978, § 13-1-119"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "procure professional services having a value not exceeding sixty thousand dollars ($60,000)",
+   "cite": "NMSA 1978, § 13-1-125(B)",
+   "source": {
+    "label": "New Mexico Statutes, chapter 13, article 1, Procurement Code",
+    "url": "https://nmonesource.com/nmos/nmsa-unanno/en/item/18513/index.do",
+    "dated": "Read December 25, 2026"
+   },
+   "how": "official",
+   "asks": "A home rule city with its own purchasing ordinance follows that instead (§ 13-1-98(K))."
+  },
+  {
+   "id": "nm-state",
+   "state": "NM",
+   "gov": null,
+   "entity": null,
+   "use": "rule",
+   "path": "state",
+   "name": "State price agreements",
+   "covers": "Goods, services or construction on a current price agreement of the state purchasing agent.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Buy no more than the price agreement allows.",
+     "quote": "the quantity purchased does not exceed the quantity which may be purchased under the applicable price agreement",
+     "cite": "NMSA 1978, § 13-1-129(A)(2)(a)"
+    },
+    {
+     "text": "The purchase order names the price agreement.",
+     "quote": "the purchase order adequately identifies the price agreement relied upon",
+     "cite": "NMSA 1978, § 13-1-129(A)(2)(b)"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [
+    {
+     "text": "A copy of the agreement relied on, kept for the public and auditors.",
+     "quote": "shall retain for public inspection and for the use of auditors a copy",
+     "cite": "NMSA 1978, § 13-1-129(B)"
+    }
+   ],
+   "quote": "with a business which has a current exclusive or nonexclusive price agreement with the state purchasing agent or a central purchasing office for the item, services or construction meeting the same standards and specifications",
+   "cite": "NMSA 1978, § 13-1-129(A)(2)",
+   "source": {
+    "label": "New Mexico Statutes, chapter 13, article 1, Procurement Code",
+    "url": "https://nmonesource.com/nmos/nmsa-unanno/en/item/18513/index.do",
+    "dated": "Read December 25, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "nm-piggyback",
+   "state": "NM",
+   "gov": null,
+   "entity": null,
+   "use": "rule",
+   "path": "piggyback",
+   "name": "Another office's price agreement",
+   "covers": "Goods, services or construction on a current price agreement of another New Mexico government's central purchasing office.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Buy no more than the price agreement allows.",
+     "quote": "the quantity purchased does not exceed the quantity which may be purchased under the applicable price agreement",
+     "cite": "NMSA 1978, § 13-1-129(A)(2)(a)"
+    },
+    {
+     "text": "The purchase order names the price agreement.",
+     "quote": "the purchase order adequately identifies the price agreement relied upon",
+     "cite": "NMSA 1978, § 13-1-129(A)(2)(b)"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [
+    {
+     "text": "A copy of the agreement relied on, kept for the public and auditors.",
+     "quote": "shall retain for public inspection and for the use of auditors a copy",
+     "cite": "NMSA 1978, § 13-1-129(B)"
+    }
+   ],
+   "quote": "with a business which has a current exclusive or nonexclusive price agreement with the state purchasing agent or a central purchasing office for the item, services or construction meeting the same standards and specifications",
+   "cite": "NMSA 1978, § 13-1-129(A)(2)",
+   "source": {
+    "label": "New Mexico Statutes, chapter 13, article 1, Procurement Code",
+    "url": "https://nmonesource.com/nmos/nmsa-unanno/en/item/18513/index.do",
+    "dated": "Read December 25, 2026"
+   },
+   "how": "official",
+   "asks": "The Code's central purchasing offices are those of New Mexico's governments, so ask the attorney about an agreement from another state."
+  },
+  {
+   "id": "nm-gsa",
+   "state": "NM",
+   "gov": null,
+   "entity": null,
+   "use": "rule",
+   "path": "federal",
+   "name": "GSA prices",
+   "covers": "Goods, services or construction at or below the seller's current GSA price.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "The seller agrees in writing to extend its GSA price and terms.",
+     "quote": "the contractor has indicated in writing a willingness to extend such contractor pricing, terms and conditions to the state agency or local public body",
+     "cite": "NMSA 1978, § 13-1-129(A)(1)"
+    },
+    {
+     "text": "The purchase order names the GSA contract.",
+     "quote": "the purchase order adequately identifies the contract relied upon",
+     "cite": "NMSA 1978, § 13-1-129(A)(1)"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [
+    {
+     "text": "A copy of the agreement relied on, kept for the public and auditors.",
+     "quote": "shall retain for public inspection and for the use of auditors a copy",
+     "cite": "NMSA 1978, § 13-1-129(B)"
+    }
+   ],
+   "quote": "at a price equal to or less than the contractor's current federal supply contract price (GSA)",
+   "cite": "NMSA 1978, § 13-1-129(A)(1)",
+   "source": {
+    "label": "New Mexico Statutes, chapter 13, article 1, Procurement Code",
+    "url": "https://nmonesource.com/nmos/nmsa-unanno/en/item/18513/index.do",
+    "dated": "Read December 25, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "nm-coop",
+   "state": "NM",
+   "gov": null,
+   "entity": null,
+   "use": "rule",
+   "path": "coop",
+   "name": "Cooperative procurement",
+   "covers": "Goods, services or construction bought with other governments, in New Mexico or another state.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": "Only under a signed agreement filed with the state",
+   "conditions": [
+    {
+     "text": "Each government's governing body approves the agreement.",
+     "quote": "entered into and approved by the governing authority of each of the state agencies, local public bodies or external procurement units involved",
+     "cite": "NMSA 1978, § 13-1-135(A)"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [
+    {
+     "text": "A signed copy, filed with the state purchasing agent.",
+     "quote": "shall be filed with the state purchasing agent",
+     "cite": "NMSA 1978, § 13-1-135(A)"
+    }
+   ],
+   "quote": "may either participate in, sponsor or administer a cooperative procurement agreement for the procurement of any services, construction or items of tangible personal property",
+   "cite": "NMSA 1978, § 13-1-135(A)",
+   "source": {
+    "label": "New Mexico Statutes, chapter 13, article 1, Procurement Code",
+    "url": "https://nmonesource.com/nmos/nmsa-unanno/en/item/18513/index.do",
+    "dated": "Read December 25, 2026"
+   },
+   "how": "official",
+   "asks": "The partner has to be a government or a purchasing body that would count as one in New Mexico. The law doesn't say whether a nonprofit co-op does, so ask the attorney."
+  },
+  {
+   "id": "nm-from-government",
+   "state": "NM",
+   "gov": null,
+   "entity": null,
+   "use": "rule",
+   "path": "interlocal",
+   "name": "Buying from another government",
+   "covers": "Goods or services bought from a state agency, another local government or an out-of-state public purchasing body.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "procurement of items of tangible personal property or services by a state agency or a local public body from a state agency, a local public body or external procurement unit",
+   "cite": "NMSA 1978, § 13-1-98(A)",
+   "source": {
+    "label": "New Mexico Statutes, chapter 13, article 1, Procurement Code",
+    "url": "https://nmonesource.com/nmos/nmsa-unanno/en/item/18513/index.do",
+    "dated": "Read December 25, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "nm-ex-utilities",
+   "state": "NM",
+   "gov": null,
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Utilities",
+   "covers": "Publicly provided or regulated gas, electricity, water, sewer and trash collection.",
+   "things": [
+    "utilities",
+    "electricity",
+    "natural gas",
+    "water service",
+    "sewer service",
+    "refuse collection",
+    "trash collection"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "purchases of publicly provided or publicly regulated gas, electricity, water, sewer and refuse collection services",
+   "cite": "NMSA 1978, § 13-1-98(D)",
+   "source": {
+    "label": "New Mexico Statutes, chapter 13, article 1, Procurement Code",
+    "url": "https://nmonesource.com/nmos/nmsa-unanno/en/item/18513/index.do",
+    "dated": "Read December 25, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "nm-ex-books",
+   "state": "NM",
+   "gov": null,
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Books and training materials",
+   "covers": "Books, periodicals, instructional and training materials from the publisher or copyright holder.",
+   "things": [
+    "books",
+    "periodicals",
+    "instructional materials",
+    "training materials",
+    "textbooks"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Buy from the publisher, the copyright holder or an approved depository.",
+     "quote": "from the publishers, designated public-education-department-approved instructional material depositories or copyright holders thereof",
+     "cite": "NMSA 1978, § 13-1-98(E)"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "purchases of books, periodicals, instructional materials and training materials in printed, digital or electronic format from the publishers",
+   "cite": "NMSA 1978, § 13-1-98(E)",
+   "source": {
+    "label": "New Mexico Statutes, chapter 13, article 1, Procurement Code",
+    "url": "https://nmonesource.com/nmos/nmsa-unanno/en/item/18513/index.do",
+    "dated": "Read December 25, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "nm-ex-library",
+   "state": "NM",
+   "gov": null,
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Library materials",
+   "covers": "Print or digital materials a public library buys for the public.",
+   "things": [
+    "library books",
+    "library materials",
+    "e-books"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "purchases of print, digital or electronic format library materials by public, school and state libraries for access by the public",
+   "cite": "NMSA 1978, § 13-1-98(E)",
+   "source": {
+    "label": "New Mexico Statutes, chapter 13, article 1, Procurement Code",
+    "url": "https://nmonesource.com/nmos/nmsa-unanno/en/item/18513/index.do",
+    "dated": "Read December 25, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "nm-ex-travel",
+   "state": "NM",
+   "gov": null,
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Travel, shipping, meals and lodging",
+   "covers": "Travel or shipping by common carrier, meals and lodging.",
+   "things": [
+    "airfare",
+    "shipping",
+    "freight",
+    "meals",
+    "lodging",
+    "hotels",
+    "travel"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "travel or shipping by common carrier or by private conveyance or to meals and lodging",
+   "cite": "NMSA 1978, § 13-1-98(F)",
+   "source": {
+    "label": "New Mexico Statutes, chapter 13, article 1, Procurement Code",
+    "url": "https://nmonesource.com/nmos/nmsa-unanno/en/item/18513/index.do",
+    "dated": "Read December 25, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "nm-ex-animals",
+   "state": "NM",
+   "gov": null,
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Livestock and exhibit animals",
+   "covers": "Livestock bought at auction, and animals for research or exhibit.",
+   "things": [
+    "livestock",
+    "zoo animals"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "purchase of livestock at auction rings or to the procurement of animals to be used for research and experimentation or exhibit",
+   "cite": "NMSA 1978, § 13-1-98(G)",
+   "source": {
+    "label": "New Mexico Statutes, chapter 13, article 1, Procurement Code",
+    "url": "https://nmonesource.com/nmos/nmsa-unanno/en/item/18513/index.do",
+    "dated": "Read December 25, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "nm-ex-subscriptions",
+   "state": "NM",
+   "gov": null,
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Subscriptions and conference fees",
+   "covers": "Magazine and electronic subscriptions, conference registration and similar prepaid purchases of $10,000 or less.",
+   "things": [
+    "magazine subscriptions",
+    "web-based subscriptions",
+    "electronic subscriptions",
+    "subscriptions",
+    "conference registration"
+   ],
+   "min": null,
+   "max": 10000,
+   "only": null,
+   "conditions": [
+    {
+     "text": "The seller has to be paid in advance.",
+     "quote": "where prepayments are required",
+     "cite": "NMSA 1978, § 13-1-98(J)"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "purchases not exceeding ten thousand dollars ($10,000) consisting of magazine subscriptions, web-based or electronic subscriptions, conference registration fees and other similar purchases where prepayments are required",
+   "cite": "NMSA 1978, § 13-1-98(J)",
+   "source": {
+    "label": "New Mexico Statutes, chapter 13, article 1, Procurement Code",
+    "url": "https://nmonesource.com/nmos/nmsa-unanno/en/item/18513/index.do",
+    "dated": "Read December 25, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "nm-ex-entertainers",
+   "state": "NM",
+   "gov": null,
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Entertainers",
+   "covers": "Contracts with professional entertainers.",
+   "things": [
+    "entertainers",
+    "musicians",
+    "bands"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "contracts with professional entertainers",
+   "cite": "NMSA 1978, § 13-1-98(Q)",
+   "source": {
+    "label": "New Mexico Statutes, chapter 13, article 1, Procurement Code",
+    "url": "https://nmonesource.com/nmos/nmsa-unanno/en/item/18513/index.do",
+    "dated": "Read December 25, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "nm-ex-litigation",
+   "state": "NM",
+   "gov": null,
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Legal research and litigation costs",
+   "covers": "Legal subscriptions and research, experts, mediators, court reporters and process servers.",
+   "things": [
+    "legal research",
+    "legal subscriptions",
+    "expert witnesses",
+    "court reporters",
+    "mediators",
+    "process servers"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "Attorney contracts are left out.",
+     "quote": "but not including attorney contracts",
+     "cite": "NMSA 1978, § 13-1-98(R)"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "contracts and expenditures for legal subscription and research services and litigation expenses",
+   "cite": "NMSA 1978, § 13-1-98(R)",
+   "source": {
+    "label": "New Mexico Statutes, chapter 13, article 1, Procurement Code",
+    "url": "https://nmonesource.com/nmos/nmsa-unanno/en/item/18513/index.do",
+    "dated": "Read December 25, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "nm-ex-art",
+   "state": "NM",
+   "gov": null,
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Works of art",
+   "covers": "Art for museums or for display in public buildings or places.",
+   "things": [
+    "works of art",
+    "artwork",
+    "public art",
+    "sculpture",
+    "murals"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "works of art for museums or for display in public buildings or places",
+   "cite": "NMSA 1978, § 13-1-98(T)",
+   "source": {
+    "label": "New Mexico Statutes, chapter 13, article 1, Procurement Code",
+    "url": "https://nmonesource.com/nmos/nmsa-unanno/en/item/18513/index.do",
+    "dated": "Read December 25, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "nm-ex-advertising",
+   "state": "NM",
+   "gov": null,
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Advertising",
+   "covers": "Advertising in any media.",
+   "things": [
+    "advertising",
+    "radio advertising",
+    "television advertising",
+    "legal ads"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "purchases of advertising in all media, including radio, television, print and electronic",
+   "cite": "NMSA 1978, § 13-1-98(V)",
+   "source": {
+    "label": "New Mexico Statutes, chapter 13, article 1, Procurement Code",
+    "url": "https://nmonesource.com/nmos/nmsa-unanno/en/item/18513/index.do",
+    "dated": "Read December 25, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "nm-ex-jail",
+   "state": "NM",
+   "gov": null,
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Jail operation",
+   "covers": "A contract with a private contractor to operate a jail.",
+   "things": [
+    "jail operation"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "It follows the state law on private jail contracts.",
+     "quote": "pursuant to Sections 33-3-26 and 33-3-27 NMSA 1978",
+     "cite": "NMSA 1978, § 13-1-98(M)"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "contracts entered into by a local public body with a private independent contractor for the operation, or provision and operation, of a jail",
+   "cite": "NMSA 1978, § 13-1-98(M)",
+   "source": {
+    "label": "New Mexico Statutes, chapter 13, article 1, Procurement Code",
+    "url": "https://nmonesource.com/nmos/nmsa-unanno/en/item/18513/index.do",
+    "dated": "Read December 25, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "nm-ex-use-act",
+   "state": "NM",
+   "gov": null,
+   "entity": null,
+   "use": "rule",
+   "path": "preference",
+   "name": "State Use Act suppliers",
+   "covers": "Services from community rehabilitation programs or qualified people with disabilities.",
+   "things": [
+    "janitorial services",
+    "custodial services"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "procurement of services from community rehabilitation programs or qualified individuals pursuant to the State Use Act",
+   "cite": "NMSA 1978, § 13-1-98(Z)",
+   "source": {
+    "label": "New Mexico Statutes, chapter 13, article 1, Procurement Code",
+    "url": "https://nmonesource.com/nmos/nmsa-unanno/en/item/18513/index.do",
+    "dated": "Read December 25, 2026"
+   },
+   "how": "official",
+   "asks": "The law doesn't list the services; the ones here are Agora's examples."
+  },
+  {
+   "id": "nmk-ex-auction",
+   "state": "NM",
+   "gov": null,
+   "entity": "county",
+   "use": "rule",
+   "path": "exempt",
+   "name": "Used heavy equipment at auction",
+   "covers": "A county can buy used heavy equipment for road work at a commercial auction without bids.",
+   "things": [
+    "used heavy equipment",
+    "used graders",
+    "used road graders",
+    "used backhoes",
+    "used loaders",
+    "used bulldozers"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "It is for building or keeping up county roads.",
+     "quote": "for use in construction and maintenance of county streets, roads and highways",
+     "cite": "NMSA 1978, § 13-1-155(B)"
+    },
+    {
+     "text": "An independent appraiser values it before the auction.",
+     "quote": "the value of each piece of equipment shall be appraised prior to the auction by a qualified disinterested appraiser retained and paid by the county",
+     "cite": "NMSA 1978, § 13-1-155(B)(2)"
+    },
+    {
+     "text": "A qualified mechanic certifies its working condition.",
+     "quote": "an independent \"certificate of working condition\" shall be obtained prior to the auction",
+     "cite": "NMSA 1978, § 13-1-155(B)(3)"
+    },
+    {
+     "text": "The price, with fees, can't pass the appraised value.",
+     "quote": "the price paid, including all auction fees and buyer's surcharges, shall not exceed the appraised value",
+     "cite": "NMSA 1978, § 13-1-155(B)(4)"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "may purchase, at public or private auctions conducted by established, recognized commercial auction companies, used heavy equipment",
+   "cite": "NMSA 1978, § 13-1-155(B)",
+   "source": {
+    "label": "New Mexico Statutes, chapter 13, article 1, Procurement Code",
+    "url": "https://nmonesource.com/nmos/nmsa-unanno/en/item/18513/index.do",
+    "dated": "Read December 25, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "nm-prison",
+   "state": "NM",
+   "gov": null,
+   "entity": null,
+   "use": "rule",
+   "path": "preference",
+   "name": "Corrections industries",
+   "covers": "Goods and services from the state corrections industries catalogue.",
+   "things": [
+    "prison-made products"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "All state agencies shall purchase and all local public bodies may purchase items of tangible personal property and services offered pursuant to the provisions of the Corrections Industries Act",
+   "cite": "NMSA 1978, § 13-1-189(A)",
+   "source": {
+    "label": "New Mexico Statutes, chapter 13, article 1, Procurement Code",
+    "url": "https://nmonesource.com/nmos/nmsa-unanno/en/item/18513/index.do",
+    "dated": "Read December 25, 2026"
+   },
+   "how": "official",
+   "asks": "One line says local governments may buy there, and another tells a central purchasing office to buy there unless it records a reason not to. Check the catalogue first."
+  },
+  {
+   "id": "nm-sole",
+   "state": "NM",
+   "gov": null,
+   "entity": null,
+   "use": "rule",
+   "path": "sole_source",
+   "name": "Only one source",
+   "covers": "Goods, services or construction that only one source can supply.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "It is unique in a way that matters to the purpose.",
+     "quote": "is unique and this uniqueness is substantially related to the intended purpose of the contract",
+     "cite": "NMSA 1978, § 13-1-126(A)(2)"
+    },
+    {
+     "text": "Nothing similar would do.",
+     "quote": "cannot meet the intended purpose of the contract",
+     "cite": "NMSA 1978, § 13-1-126(A)(3)"
+    },
+    {
+     "text": "Post the notice at least 30 days before the award.",
+     "quote": "At least thirty days before it awards a sole source contract, a central purchasing office shall post notice of its intent to award the contract on its website",
+     "cite": "NMSA 1978, § 13-1-126.1(A)"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [
+    {
+     "text": "A written determination in the procurement file.",
+     "quote": "shall include its written determination in the procurement file",
+     "cite": "NMSA 1978, § 13-1-126(B)"
+    }
+   ],
+   "quote": "there is only one source for the required service, construction or item of tangible personal property",
+   "cite": "NMSA 1978, § 13-1-126(A)(1)",
+   "source": {
+    "label": "New Mexico Statutes, chapter 13, article 1, Procurement Code",
+    "url": "https://nmonesource.com/nmos/nmsa-unanno/en/item/18513/index.do",
+    "dated": "Read December 25, 2026"
+   },
+   "how": "official",
+   "asks": "Another qualified seller has 15 days after the notice to protest."
+  },
+  {
+   "id": "nm-emergency",
+   "state": "NM",
+   "gov": null,
+   "entity": null,
+   "use": "rule",
+   "path": "emergency",
+   "name": "Emergency purchases",
+   "covers": "Anything needed at once to control or prepare for a serious threat to health, welfare, safety or property.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "The normal way can't get it in time.",
+     "quote": "cannot be acquired through normal procurement methods",
+     "cite": "NMSA 1978, § 13-1-127(A)(2)"
+    },
+    {
+     "text": "Get as much competition as the circumstances allow.",
+     "quote": "employ a competitive process to the extent practicable under the circumstances",
+     "cite": "NMSA 1978, § 13-1-127(B)(1)(a)"
+    }
+   ],
+   "limits": [
+    {
+     "text": "Never for heavy road equipment.",
+     "quote": "shall not make an emergency procurement for the purchase or lease of heavy road equipment",
+     "cite": "NMSA 1978, § 13-1-127(B)(2)"
+    }
+   ],
+   "approver": null,
+   "papers": [
+    {
+     "text": "The reason and the choice of contractor, in writing.",
+     "quote": "shall outline its determination of the basis for the procurement and its selection of the contractor in writing",
+     "cite": "NMSA 1978, § 13-1-127(C)"
+    },
+    {
+     "text": "The award, posted on the government's website within three business days.",
+     "quote": "Within three business days of awarding an emergency procurement contract, the local public body central purchasing office shall post the information",
+     "cite": "NMSA 1978, § 13-1-128(D)"
+    }
+   ],
+   "quote": "control a serious threat to public health, welfare, safety or property caused by a flood, fire, epidemic, riot, act of terrorism, equipment failure or similar event",
+   "cite": "NMSA 1978, § 13-1-127(A)(1)(a)",
+   "source": {
+    "label": "New Mexico Statutes, chapter 13, article 1, Procurement Code",
+    "url": "https://nmonesource.com/nmos/nmsa-unanno/en/item/18513/index.do",
+    "dated": "Read December 25, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "nm-rebid",
+   "state": "NM",
+   "gov": null,
+   "entity": null,
+   "use": "rule",
+   "path": "special",
+   "name": "After two failed bids",
+   "covers": "When bids fail twice, the purchase can be made in the open market.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "The rebid brought no bids, or none that were acceptable.",
+     "quote": "the bids received are unacceptable, or if no bids are secured",
+     "cite": "NMSA 1978, § 13-1-131"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "the central purchasing office may purchase the tangible personal property, construction or services in the open market at the best obtainable price",
+   "cite": "NMSA 1978, § 13-1-131",
+   "source": {
+    "label": "New Mexico Statutes, chapter 13, article 1, Procurement Code",
+    "url": "https://nmonesource.com/nmos/nmsa-unanno/en/item/18513/index.do",
+    "dated": "Read December 25, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "nm-antipoverty",
+   "state": "NM",
+   "gov": null,
+   "entity": null,
+   "use": "rule",
+   "path": "special",
+   "name": "Antipoverty enterprises",
+   "covers": "Materials made in New Mexico by a small business or co-op set up to relieve poverty.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "It is aided by a public antipoverty program or private giving.",
+     "quote": "aided by state or federal antipoverty programs or through private philanthropy",
+     "cite": "NMSA 1978, § 13-1-130(A)"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [
+    {
+     "text": "A finding that the price and quality are reasonable and the public is best served.",
+     "quote": "shall make a determination of the reasonableness of the price and the quality of the materials and that the public interest will best be served by the procurement",
+     "cite": "NMSA 1978, § 13-1-130(B)"
+    }
+   ],
+   "quote": "may negotiate a contract for materials grown, processed or manufactured in this state by small businesses, cooperatives, community self-determination corporations or other such enterprises designed and operated to alleviate poverty conditions",
+   "cite": "NMSA 1978, § 13-1-130(A)",
+   "source": {
+    "label": "New Mexico Statutes, chapter 13, article 1, Procurement Code",
+    "url": "https://nmonesource.com/nmos/nmsa-unanno/en/item/18513/index.do",
+    "dated": "Read December 25, 2026"
    },
    "how": "official",
    "asks": null
@@ -52991,6 +55506,594 @@
    "asks": null
   },
   {
+   "id": "wic-works-1",
+   "state": "WI",
+   "gov": null,
+   "entity": "municipality",
+   "use": "rule",
+   "path": "small",
+   "name": "Construction up to $10,000",
+   "covers": "A city, village or town can contract for public construction up to $10,000 with no notice or bid.",
+   "things": [
+    "construction",
+    "public works",
+    "renovation",
+    "remodeling",
+    "building repair",
+    "roof replacement"
+   ],
+   "min": null,
+   "max": 10000,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Over $10,000, a notice is needed.",
+     "quote": "For general public construction contract notice, $10,000.",
+     "cite": "Wis. Stat. 62.15(1)(c)2."
+    }
+   ],
+   "limits": [
+    {
+     "text": "Road and bridge work has its own limit, $25,000.",
+     "quote": "For public highway construction contract bidding, $25,000.",
+     "cite": "Wis. Stat. 62.15(1)(c)3."
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "all other public construction shall be let as the council may direct",
+   "cite": "Wis. Stat. 62.15(1)(a)",
+   "source": {
+    "label": "Wisconsin Statutes 62.15",
+    "url": "https://docs.legis.wisconsin.gov/statutes/statutes/62/i/15",
+    "dated": "Read December 25, 2026"
+   },
+   "how": "official",
+   "asks": "Villages follow the same section, through § 61.54, and towns have the same figures in § 60.47. All took effect on April 5, 2026; older guides give lower ones."
+  },
+  {
+   "id": "wic-works-2",
+   "state": "WI",
+   "gov": null,
+   "entity": "municipality",
+   "use": "rule",
+   "path": "small",
+   "name": "Construction to $50,000, on notice",
+   "covers": "Public construction over $10,000 and up to $50,000 needs a published notice, not bids.",
+   "things": [
+    "construction",
+    "public works",
+    "renovation",
+    "remodeling",
+    "building repair",
+    "roof replacement"
+   ],
+   "min": 10000.01,
+   "max": 50000,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Publish a class 1 notice before signing.",
+     "quote": "shall give a class 1 notice, under ch. 985, of the proposed construction before the contract for the construction is executed",
+     "cite": "Wis. Stat. 62.15(1)(a)"
+    }
+   ],
+   "limits": [
+    {
+     "text": "Road and bridge work has its own limit, $25,000.",
+     "quote": "For public highway construction contract bidding, $25,000.",
+     "cite": "Wis. Stat. 62.15(1)(c)3."
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "For general public construction contract bidding, $50,000.",
+   "cite": "Wis. Stat. 62.15(1)(c)1.",
+   "source": {
+    "label": "Wisconsin Statutes 62.15",
+    "url": "https://docs.legis.wisconsin.gov/statutes/statutes/62/i/15",
+    "dated": "Read December 25, 2026"
+   },
+   "how": "official",
+   "asks": "Villages follow the same section, through § 61.54, and towns have the same figures in § 60.47. All took effect on April 5, 2026; older guides give lower ones."
+  },
+  {
+   "id": "wic-road-1",
+   "state": "WI",
+   "gov": null,
+   "entity": "municipality",
+   "use": "rule",
+   "path": "small",
+   "name": "Road work up to $5,000",
+   "covers": "A city, village or town can contract for road or bridge work up to $5,000 with no notice or bid.",
+   "things": [
+    "paving",
+    "road repair",
+    "road construction",
+    "highway construction",
+    "bridge repair",
+    "street repair",
+    "resurfacing"
+   ],
+   "min": null,
+   "max": 5000,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "For public highway construction contract notice, $5,000.",
+   "cite": "Wis. Stat. 62.15(1)(c)4.",
+   "source": {
+    "label": "Wisconsin Statutes 62.15",
+    "url": "https://docs.legis.wisconsin.gov/statutes/statutes/62/i/15",
+    "dated": "Read December 25, 2026"
+   },
+   "how": "official",
+   "asks": "Villages follow the same section, through § 61.54, and towns have the same figures in § 60.47. All took effect on April 5, 2026; older guides give lower ones."
+  },
+  {
+   "id": "wic-road-2",
+   "state": "WI",
+   "gov": null,
+   "entity": "municipality",
+   "use": "rule",
+   "path": "small",
+   "name": "Road work to $25,000, on notice",
+   "covers": "Road or bridge work over $5,000 and up to $25,000 needs a published notice, not bids.",
+   "things": [
+    "paving",
+    "road repair",
+    "road construction",
+    "highway construction",
+    "bridge repair",
+    "street repair",
+    "resurfacing"
+   ],
+   "min": 5000.01,
+   "max": 25000,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Publish a class 1 notice before signing.",
+     "quote": "shall give a class 1 notice, under ch. 985, of the proposed construction before the contract for the construction is executed",
+     "cite": "Wis. Stat. 62.15(1)(b)2."
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "For public highway construction contract bidding, $25,000.",
+   "cite": "Wis. Stat. 62.15(1)(c)3.",
+   "source": {
+    "label": "Wisconsin Statutes 62.15",
+    "url": "https://docs.legis.wisconsin.gov/statutes/statutes/62/i/15",
+    "dated": "Read December 25, 2026"
+   },
+   "how": "official",
+   "asks": "Villages follow the same section, through § 61.54, and towns have the same figures in § 60.47. All took effect on April 5, 2026; older guides give lower ones."
+  },
+  {
+   "id": "wic-emergency",
+   "state": "WI",
+   "gov": null,
+   "entity": "municipality",
+   "use": "rule",
+   "path": "emergency",
+   "name": "Emergency repairs",
+   "covers": "Repairing or rebuilding a public facility when damage makes an emergency.",
+   "things": [
+    "construction",
+    "building repair"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "The public health or welfare is in danger.",
+     "quote": "in which the public health or welfare of the city is endangered",
+     "cite": "Wis. Stat. 62.15(1b)"
+    }
+   ],
+   "limits": [
+    {
+     "text": "It ends when the council votes that the emergency is over.",
+     "quote": "Whenever the city council determines by majority vote at a regular or special meeting that an emergency no longer exists, this subsection no longer applies.",
+     "cite": "Wis. Stat. 62.15(1b)"
+    }
+   ],
+   "approver": {
+    "text": "The board of public works or the utility board declares it by resolution.",
+    "quote": "as determined by resolution of the board of public works or board of public utility commissioners",
+    "cite": "Wis. Stat. 62.15(1b)"
+   },
+   "papers": [],
+   "quote": "are not mandatory for the repair and reconstruction of public facilities when damage or threatened damage thereto creates an emergency",
+   "cite": "Wis. Stat. 62.15(1b)",
+   "source": {
+    "label": "Wisconsin Statutes 62.15",
+    "url": "https://docs.legis.wisconsin.gov/statutes/statutes/62/i/15",
+    "dated": "Read December 25, 2026"
+   },
+   "how": "official",
+   "asks": "In a town, the town board declares the emergency (§ 60.47(5))."
+  },
+  {
+   "id": "wic-donated",
+   "state": "WI",
+   "gov": null,
+   "entity": "municipality",
+   "use": "rule",
+   "path": "special",
+   "name": "Donated materials or volunteer labor",
+   "covers": "A project whose materials are donated or whose labor is volunteered can skip notice and bids.",
+   "things": [
+    "construction",
+    "public works",
+    "renovation",
+    "remodeling",
+    "building repair",
+    "roof replacement"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "This paragraph does not apply to public construction if the materials for the project are donated or if the labor for the project is provided by volunteers.",
+   "cite": "Wis. Stat. 62.15(1)(a)",
+   "source": {
+    "label": "Wisconsin Statutes 62.15",
+    "url": "https://docs.legis.wisconsin.gov/statutes/statutes/62/i/15",
+    "dated": "Read December 25, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "wic-more",
+   "state": "WI",
+   "gov": null,
+   "entity": "municipality",
+   "use": "rule",
+   "path": "change",
+   "name": "Adding to a construction contract",
+   "covers": "A construction contract can carry a clause that lets the quantity grow.",
+   "things": [
+    "construction",
+    "public works",
+    "renovation",
+    "remodeling",
+    "building repair",
+    "roof replacement",
+    "paving",
+    "road repair",
+    "road construction",
+    "highway construction",
+    "bridge repair",
+    "street repair",
+    "resurfacing"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "The increase can't pass 15% of the original price.",
+     "quote": "by an amount not to exceed 15 percent of the original contract price",
+     "cite": "Wis. Stat. 62.15(1c)"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "Contracts may include clauses providing for increasing the quantity of construction required in the original contract by an amount not to exceed 15 percent of the original contract price.",
+   "cite": "Wis. Stat. 62.15(1c)",
+   "source": {
+    "label": "Wisconsin Statutes 62.15",
+    "url": "https://docs.legis.wisconsin.gov/statutes/statutes/62/i/15",
+    "dated": "Read December 25, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "wi-t-small-1",
+   "state": "WI",
+   "gov": null,
+   "entity": "municipality",
+   "use": "rule",
+   "path": "small",
+   "name": "Town purchases up to $10,000",
+   "covers": "A town can buy materials or supplies, or contract for construction or repair, up to $10,000 with no notice or bid. Cities and villages follow their own rules for goods.",
+   "things": [],
+   "min": null,
+   "max": 10000,
+   "only": "Only towns, not cities or villages",
+   "conditions": [],
+   "limits": [
+    {
+     "text": "Road and bridge work has its own limit, $25,000.",
+     "quote": "For public highway contract bidding, $25,000.",
+     "cite": "Wis. Stat. 60.47(2s)(c)"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "For general public contract notice, $10,000.",
+   "cite": "Wis. Stat. 60.47(2s)(b)",
+   "source": {
+    "label": "Wisconsin Statutes 60.47",
+    "url": "https://docs.legis.wisconsin.gov/statutes/statutes/60/vi/47",
+    "dated": "Read December 25, 2026"
+   },
+   "how": "official",
+   "asks": "The sections of state law Agora read set no bid limit for goods bought by a city or village, so its own rules decide."
+  },
+  {
+   "id": "wi-t-small-2",
+   "state": "WI",
+   "gov": null,
+   "entity": "municipality",
+   "use": "rule",
+   "path": "small",
+   "name": "Town purchases to $50,000, on notice",
+   "covers": "Over $10,000 and up to $50,000, a town publishes a notice before signing, and needs no bids. It covers materials, supplies, construction and repair. Cities and villages follow their own rules for goods.",
+   "things": [],
+   "min": 10000.01,
+   "max": 50000,
+   "only": "Only towns, not cities or villages",
+   "conditions": [
+    {
+     "text": "Publish a class 1 notice before signing.",
+     "quote": "gives a class 1 notice under ch. 985 before execution of that public contract",
+     "cite": "Wis. Stat. 60.47(2)(a)"
+    }
+   ],
+   "limits": [
+    {
+     "text": "Road and bridge work has its own limit, $25,000.",
+     "quote": "For public highway contract bidding, $25,000.",
+     "cite": "Wis. Stat. 60.47(2s)(c)"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "For general public contract bidding, $50,000.",
+   "cite": "Wis. Stat. 60.47(2s)(a)",
+   "source": {
+    "label": "Wisconsin Statutes 60.47",
+    "url": "https://docs.legis.wisconsin.gov/statutes/statutes/60/vi/47",
+    "dated": "Read December 25, 2026"
+   },
+   "how": "official",
+   "asks": "The sections of state law Agora read set no bid limit for goods bought by a city or village, so its own rules decide."
+  },
+  {
+   "id": "wik-small-1",
+   "state": "WI",
+   "gov": null,
+   "entity": "county",
+   "use": "rule",
+   "path": "small",
+   "name": "County purchases up to $10,000",
+   "covers": "A county can buy supplies or materials, or contract for construction or repair, up to $10,000 with no notice or bid.",
+   "things": [],
+   "min": null,
+   "max": 10000,
+   "only": null,
+   "conditions": [
+    {
+     "text": "It is bought the way the county board directs.",
+     "quote": "shall be let as the board may direct",
+     "cite": "Wis. Stat. 59.52(29)(a)3."
+    }
+   ],
+   "limits": [
+    {
+     "text": "County highway contracts follow another section, § 83.04.",
+     "quote": "This subsection does not apply to highway contracts which the county highway committee or the county highway commissioner is authorized by law to let or make",
+     "cite": "Wis. Stat. 59.52(29)(d)"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "For general public works contract notice, $10,000.",
+   "cite": "Wis. Stat. 59.52(29)(e)2.",
+   "source": {
+    "label": "Wisconsin Statutes 59.52(29)",
+    "url": "https://docs.legis.wisconsin.gov/statutes/statutes/59/V/52/29/a",
+    "dated": "Read December 25, 2026"
+   },
+   "how": "official",
+   "asks": "These figures took effect on April 5, 2026; older guides give lower ones."
+  },
+  {
+   "id": "wik-small-2",
+   "state": "WI",
+   "gov": null,
+   "entity": "county",
+   "use": "rule",
+   "path": "small",
+   "name": "County purchases to $50,000, on notice",
+   "covers": "Over $10,000 and up to $50,000, a county publishes a notice or picks a prequalified bidder, and needs no bids. It covers supplies, materials, construction and repair.",
+   "things": [],
+   "min": 10000.01,
+   "max": 50000,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Publish a class 1 notice first, or contract with a prequalified bidder.",
+     "quote": "the board shall give a class 1 notice under ch. 985 before it contracts for the work or shall contract with a person qualified as a bidder under s. 66.0901 (2)",
+     "cite": "Wis. Stat. 59.52(29)(a)4."
+    }
+   ],
+   "limits": [
+    {
+     "text": "County highway contracts follow another section, § 83.04.",
+     "quote": "This subsection does not apply to highway contracts which the county highway committee or the county highway commissioner is authorized by law to let or make",
+     "cite": "Wis. Stat. 59.52(29)(d)"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "For general public works contract bidding, $50,000.",
+   "cite": "Wis. Stat. 59.52(29)(e)1.",
+   "source": {
+    "label": "Wisconsin Statutes 59.52(29)",
+    "url": "https://docs.legis.wisconsin.gov/statutes/statutes/59/V/52/29/a",
+    "dated": "Read December 25, 2026"
+   },
+   "how": "official",
+   "asks": "These figures took effect on April 5, 2026; older guides give lower ones."
+  },
+  {
+   "id": "wik-services",
+   "state": "WI",
+   "gov": null,
+   "entity": "county",
+   "use": "rule",
+   "path": "exempt",
+   "name": "Services",
+   "covers": "The county bid law covers construction, repairs, supplies and materials, and does not mention ordinary services.",
+   "things": [
+    "consulting",
+    "consultants",
+    "janitorial",
+    "custodial services",
+    "landscaping",
+    "mowing",
+    "training",
+    "security guards"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "It is not work on a building or a public work.",
+     "quote": "construction, repair, remodeling, or improvement of any public work, building",
+     "cite": "Wis. Stat. 59.52(29)(a)1."
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "including any contract for the construction, repair, remodeling, or improvement of any public work, building, or furnishing of supplies or material of any kind",
+   "cite": "Wis. Stat. 59.52(29)(a)1.",
+   "source": {
+    "label": "Wisconsin Statutes 59.52(29)",
+    "url": "https://docs.legis.wisconsin.gov/statutes/statutes/59/V/52/29/a",
+    "dated": "Read December 25, 2026"
+   },
+   "how": "official",
+   "asks": "The law doesn't say outright that services are exempt, and the kinds listed are Agora's examples. The county's own ordinance can ask for bids."
+  },
+  {
+   "id": "wik-emergency",
+   "state": "WI",
+   "gov": null,
+   "entity": "county",
+   "use": "rule",
+   "path": "emergency",
+   "name": "Emergency repairs",
+   "covers": "Repairing or rebuilding a county facility when damage makes an emergency.",
+   "things": [
+    "construction",
+    "building repair"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "It ends when the board votes that the emergency is over.",
+     "quote": "Whenever the board by majority vote at a regular or special meeting determines that an emergency no longer exists, this paragraph no longer applies.",
+     "cite": "Wis. Stat. 59.52(29)(b)"
+    }
+   ],
+   "approver": {
+    "text": "The county board declares it by resolution.",
+    "quote": "as determined by resolution of the board",
+    "cite": "Wis. Stat. 59.52(29)(b)"
+   },
+   "papers": [],
+   "quote": "are not mandatory for the repair or reconstruction of public facilities when damage or threatened damage thereto creates an emergency",
+   "cite": "Wis. Stat. 59.52(29)(b)",
+   "source": {
+    "label": "Wisconsin Statutes 59.52(29)",
+    "url": "https://docs.legis.wisconsin.gov/statutes/statutes/59/V/52/29/a",
+    "dated": "Read December 25, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "wik-donated",
+   "state": "WI",
+   "gov": null,
+   "entity": "county",
+   "use": "rule",
+   "path": "special",
+   "name": "Donated materials or volunteer labor",
+   "covers": "A county project whose materials are donated or whose labor is volunteered can skip notice and bids.",
+   "things": [
+    "construction",
+    "public works",
+    "renovation",
+    "remodeling",
+    "building repair",
+    "roof replacement"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "This subsection does not apply to public construction if the materials for the project are donated or if the labor for the project is provided by volunteers.",
+   "cite": "Wis. Stat. 59.52(29)(c)1.",
+   "source": {
+    "label": "Wisconsin Statutes 59.52(29)",
+    "url": "https://docs.legis.wisconsin.gov/statutes/statutes/59/V/52/29/a",
+    "dated": "Read December 25, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "wi-government",
+   "state": "WI",
+   "gov": null,
+   "entity": null,
+   "use": "rule",
+   "path": "interlocal",
+   "name": "Buying from another government",
+   "covers": "Any local government can buy from another government, the state or the federal government without bids.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "any local governmental unit may make purchases from another unit of government, including the state or federal government, without the intervention of bids",
+   "cite": "Wis. Stat. 66.0131(2)",
+   "source": {
+    "label": "Wisconsin Statutes 66.0131",
+    "url": "https://docs.legis.wisconsin.gov/statutes/statutes/66/i/0131",
+    "dated": "Read December 25, 2026"
+   },
+   "how": "official",
+   "asks": "The law speaks of buying from a government. It doesn't say whether that covers buying from a company on another government's contract, so ask the attorney before using a co-op or state contract this way."
+  },
+  {
    "id": "wvk-small-1",
    "state": "WV",
    "gov": null,
@@ -54710,49 +57813,44 @@
    "text": "Idaho: the older county bidding chapter (title 31, chapter 40) is repealed; county road and other special-district statutes were not searched one by one."
   },
   {
-   "state": "IN",
+   "state": "IL",
    "gov": null,
-   "text": "Indiana: the Board of Accounts guides only name these special purchase sections, so there is no record for them: auctions (IC 5-22-10-6), data processing contracts and licenses (IC 5-22-10-7), compatibility (IC 5-22-10-8), no responsive offer (IC 5-22-10-10), single source (IC 5-22-10-13), contracts with a federal or state agency (IC 5-22-10-15) and gifts (IC 5-22-10-17)."
+   "text": "Illinois: Article 8, Division 10 of the Municipal Code, which governs cities of 500,000 or more (Chicago), and Cook County's own rules were not read."
+  },
+  {
+   "state": "IL",
+   "gov": null,
+   "text": "Illinois: the Intergovernmental Cooperation Act (5 ILCS 220) was not read. It may open other governments' contracts."
+  },
+  {
+   "state": "IL",
+   "gov": null,
+   "text": "Illinois: a home rule city or county can set its own purchasing rules, and none was read."
+  },
+  {
+   "state": "IL",
+   "gov": null,
+   "text": "Illinois: no state rule was found on sole source purchases by a city or county."
   },
   {
    "state": "IN",
    "gov": null,
-   "text": "Indiana: no emergency purchase section is described for supplies, and emergency public works (IC 36-1-12-9) is a heading only."
+   "text": "Indiana: IC 36-1-7 (agreements between governments), IC 36-1-10.5 (buying land) and IC 36-4-10-5.5 (attorneys for the clerk) were read only through the State Board of Accounts' guides, not the code."
   },
   {
    "state": "IN",
    "gov": null,
-   "text": "Indiana: the kinds of activity left out of the purchasing law (IC 5-22-1-3) are cited but not listed, so named exemptions such as utilities, insurance and library books could not be settled."
+   "text": "Indiana: IC 5-16-11.1, on hiring architects, engineers and surveyors, was not read."
   },
   {
    "state": "IN",
    "gov": null,
-   "text": "Indiana: the preferred suppliers are headings only: Department of Correction (IC 5-22-11), rehabilitation centers (IC 5-22-12), nonprofits for people with severe disabilities (IC 5-22-13) and small business set-asides (IC 5-22-14)."
+   "text": "Indiana: how far a co-op contract bid in another state meets Indiana's purchasing law is not settled by the code. The State Board of Accounts advises an attorney's written opinion."
   },
   {
    "state": "IN",
    "gov": null,
-   "text": "Indiana: these public works items are listed in a few words, without their terms: engineering, architectural and accounting services (IC 36-1-12-3.5 and IC 5-16-11.1), routine operation, repair or maintenance under $150,000 (IC 36-1-12-4.9), own workforce under $250,000 (IC 36-1-12-3), change orders with a 20% limit (IC 36-1-12-18) and guaranteed savings contracts."
-  },
-  {
-   "state": "IN",
-   "gov": null,
-   "text": "Indiana: the Board's town and county pages give $150,000 as the public works bidding figure, while its September 2025 bulletin gives $300,000 for the same sections. Agora uses $300,000 for cities and towns, whom the bulletin is for, and $150,000 for counties until IC 36-1-12-4 itself is read."
-  },
-  {
-   "state": "IN",
-   "gov": null,
-   "text": "Indiana counties: the federal price, substantial savings and discount sections (IC 5-22-10-14, -5 and -12) are described only in the bulletin for cities and towns, so there are no county records for them."
-  },
-  {
-   "state": "IN",
-   "gov": null,
-   "text": "Indiana: neither guide says how a city or county may use the State's own contracts. Contract renewals (IC 5-22-17-4), leases and online reverse auctions (IC 5-22-7.5) were not turned into records."
-  },
-  {
-   "state": "IN",
-   "gov": null,
-   "text": "Indiana: Agora read the State Board of Accounts' guides only, not the Indiana Code, so every section cited needs a check against the Code."
+   "text": "Indiana: the public works law has separate rules for a board that does the work with its own crew (under $375,000 in 2025, rising each year with inflation), and for airports and hospitals. They are not listed as ways to buy."
   },
   {
    "state": "KY",
@@ -55350,6 +58448,21 @@
    "text": "Nebraska: limits on change orders or contract extensions for cities or counties. Not found."
   },
   {
+   "state": "NH",
+   "gov": null,
+   "text": "New Hampshire towns and cities: no state law read here sets a bid limit for what they buy, so the town's or city's own policy decides."
+  },
+  {
+   "state": "NH",
+   "gov": null,
+   "text": "New Hampshire: RSA 53-A was read. It lets governments act together by an agreement that the attorney general approves, but it relieves none of them of its own duties, so Agora doesn't list it as a way around a bid."
+  },
+  {
+   "state": "NH",
+   "gov": null,
+   "text": "New Hampshire: whether a local government can use a state contract, outside Hillsborough County, was not found in the chapters read."
+  },
+  {
    "state": "NJ",
    "gov": null,
    "text": "New Jersey: the current adjusted bid limit was not found. The statute prints $17,500, and up to $25,000 with a qualified purchasing agent, and has the Governor adjust the amount every five years (40A:11-3(c)). The records use the printed figures, which are likely below today's limits."
@@ -55398,6 +58511,26 @@
    "state": "NJ",
    "gov": null,
    "text": "New Jersey: limits on contracts with political donors (pay-to-play laws) were not read."
+  },
+  {
+   "state": "NM",
+   "gov": null,
+   "text": "New Mexico: the quotes a small purchase between $20,000 and $60,000 needs are set by each government's own rules or the General Services Department's, which were not read."
+  },
+  {
+   "state": "NM",
+   "gov": null,
+   "text": "New Mexico: a home rule city with its own purchasing ordinance is outside the Procurement Code. None of those ordinances was read."
+  },
+  {
+   "state": "NM",
+   "gov": null,
+   "text": "New Mexico: the Joint Powers Agreements Act (§§ 11-1-1 to 11-1-7) and the State Use Act (§ 13-1C) were not read."
+  },
+  {
+   "state": "NM",
+   "gov": null,
+   "text": "New Mexico: exemptions for hospitals, improvement districts, pre-kindergarten and state agencies are in the Code and are not listed here."
   },
   {
    "state": "NV",
@@ -55928,6 +59061,31 @@
    "state": "WA",
    "gov": null,
    "text": "Washington: no general statute on contract changes, renewals or extensions for local goods contracts was found."
+  },
+  {
+   "state": "WI",
+   "gov": null,
+   "text": "Wisconsin cities and villages: §§ 62.15 and 61.54 cover public construction only. Agora found no state bid limit for the goods or services a city or village buys, so its own ordinance decides."
+  },
+  {
+   "state": "WI",
+   "gov": null,
+   "text": "Wisconsin: the law lets a local government buy from another government without bids. Whether that reaches a company's price on a state or co-op contract is not answered by the text."
+  },
+  {
+   "state": "WI",
+   "gov": null,
+   "text": "Wisconsin counties: § 83.04, on county highway contracts, was not read."
+  },
+  {
+   "state": "WI",
+   "gov": null,
+   "text": "Wisconsin: § 66.0301, on agreements between governments, was not read."
+  },
+  {
+   "state": "WI",
+   "gov": null,
+   "text": "Wisconsin: the sections read say nothing on sole source purchases or on hiring engineers and architects."
   },
   {
    "state": "WV",

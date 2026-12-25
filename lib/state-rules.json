@@ -198,17 +198,17 @@
    "state": "Illinois",
    "tier": 3,
    "tier_label": "Partial: one class of buyer, or reach unclear",
-   "local": "Joint Purchasing Act; out-of-state reach unclear",
+   "local": "State contracts under 30 ILCS 525/4.2; joint buying under the Joint Purchasing Act",
    "schools": "\"Another governmental agency\" exemption [mirror]",
-   "state_list": "State education purchasing contracts",
+   "state_list": "Any contract the state let by its lawful procurement steps",
    "agreement": "—",
    "lead_test": "Schools: procured from another governmental agency [mirror]",
    "excluded": "Out-of-state reach of the Joint Purchasing Act unclear",
    "no_competition": "Not set",
    "quotes": "None found",
-   "formal_bid": "Schools over $35,000 [mirror]; municipal public works over $25,000 [mirror]; counties over $30,000",
+   "formal_bid": "Schools over $35,000 [mirror]; municipal public works over $25,000; counties over $30,000",
    "threshold_source": "105 ILCS 5/10-20.21; 65 ILCS 5/8-9-1; 55 ILCS 5/5-1022",
-   "detail": "**Authority.** The Governmental Joint Purchasing Act lets governmental units buy jointly by competitive solicitation ([30 ILCS 525/2](https://www.ilga.gov/legislation/ilcs/documents/003005250K2.htm)), but its definition of governmental unit does not mention other states, so the Act does not plainly reach an out-of-state lead agency **[mirror]** ([Justia](https://law.justia.com/codes/illinois/chapter-30/act-30-ilcs-525/)). Local units fall back on home rule and the Intergovernmental Cooperation Act **[unverified: not read]**. **Schools.** The School Code exempts \"contracts for goods or services procured from another governmental agency\" **[mirror, as of Jan. 1, 2025]** ([FindLaw](https://codes.findlaw.com/il/chapter-105-schools/il-st-sect-105-5-10-20-21/)); the school boards association tells members to get an attorney opinion before buying above the threshold through its sponsored co-op **[secondary]** ([IASB](https://www.iasb.com/services/sponsored-programs/national-purchasing-co-op)). **List.** State education purchasing contracts only. **Thresholds.** Schools: bids over **$35,000** **[mirror; 2025–2026 changes not checked]**. Municipalities under 500,000: bids for public works over **$25,000**, with goods set by local ordinance **[mirror; currency unconfirmed]** ([FindLaw](https://codes.findlaw.com/il/chapter-65-municipalities/il-st-sect-65-5-8-9-1/)). Counties under 2,000,000: advertised bids over **$30,000** ([55 ILCS 5/5-1022](https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=005500050K5-1022)). No quote tier found."
+   "detail": "**Authority.** The Governmental Joint Purchasing Act lets governmental units buy jointly by competitive solicitation ([30 ILCS 525/2](https://www.ilga.gov/legislation/ilcs/documents/003005250K2.htm)), but its definition of governmental unit does not mention other states, so the Act does not plainly reach an out-of-state lead agency. Section 4.2 lets any governmental unit buy under a contract let by the State without breaking its own bidding rules. Local units fall back on home rule and the Intergovernmental Cooperation Act **[unverified: not read]**. **Schools.** The School Code exempts \"contracts for goods or services procured from another governmental agency\" **[mirror, as of Jan. 1, 2025]** ([FindLaw](https://codes.findlaw.com/il/chapter-105-schools/il-st-sect-105-5-10-20-21/)); the school boards association tells members to get an attorney opinion before buying above the threshold through its sponsored co-op **[secondary]** ([IASB](https://www.iasb.com/services/sponsored-programs/national-purchasing-co-op)). **List.** State education purchasing contracts only. **Thresholds.** Schools: bids over **$35,000** **[mirror; 2025–2026 changes not checked]**. Municipalities under 500,000: bids for public works over **$25,000**, unless two-thirds of the council votes to skip them, with goods set by local ordinance ([65 ILCS 5/8-9-1](https://www.ilga.gov/Documents/legislation/ilcs/documents/006500050K8-9-1.htm), [8-9-2](https://www.ilga.gov/Documents/legislation/ilcs/documents/006500050K8-9-2.htm)). Counties under 2,000,000: advertised bids over **$30,000** ([55 ILCS 5/5-1022](https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=005500050K5-1022)). No quote tier found."
   },
   "IN": {
    "state": "Indiana",
@@ -217,14 +217,14 @@
    "local": "Interlocal and special-purchase provisions",
    "schools": "Same",
    "state_list": "None",
-   "agreement": "Interlocal agreement to form a cooperative [mirror]",
+   "agreement": "Interlocal agreement to form a cooperative",
    "lead_test": "—",
    "excluded": "Reach to other states' contracts unconfirmed",
    "no_competition": "Under $50,000, by local policy",
    "quotes": "Three quotes, $50,000 to $150,000",
-   "formal_bid": "$150,000 or more (supplies); public works unresolved ($150,000 vs $300,000)",
-   "threshold_source": "IC 5-22; State Board of Accounts bulletin",
-   "detail": "**Authority.** No express piggyback statute. IC 5-22-4-7 lets governmental bodies form a cooperative purchasing organization by interlocal agreement **[mirror]** ([Justia](https://law.justia.com/codes/indiana/title-5/article-22/chapter-4/section-5-22-4-7/)), and IC 5-22-10-15 is a special-purchase method for contracts with a federal or state agency, whose text was not retrieved, so its reach to other states' contracts is unconfirmed ([SBOA bulletin](https://www.in.gov/sboa/files/Special%20Districts%20June%202026%20Bulletin_final.pdf)). **Schools.** Same tiers and special-purchase list. **List.** None found. **Thresholds (supplies).** Under **$50,000**, the agency's small-purchase policy; **$50,000 to $150,000**, quotes from at least three persons; **$150,000 or more**, sealed bids. Public works figures conflict between two official training decks ($150,000 in 2023; $300,000 in 2025) and the amending act was not confirmed, so the public works bid threshold is **unresolved** ([SBOA 2025](https://www.in.gov/sboa/files/IASBO-Purchasing-Seminar-4-10-25-1THJW.pdf))."
+   "formal_bid": "$150,000 or more (supplies); $300,000 or more (public works)",
+   "threshold_source": "IC 5-22-8; IC 36-1-12",
+   "detail": "**Authority.** No express piggyback statute. IC 5-22-4-7 lets governmental bodies form a cooperative purchasing organization by interlocal agreement ([Title 5](https://iga.in.gov/ic/2026/Title_5.html)). IC 5-22-10-15 lets a political subdivision buy supplies from a company whose contract with a federal or state agency requires it to sell to local governments; whether that reaches another state's contract is unconfirmed ([SBOA bulletin](https://www.in.gov/sboa/files/Special%20Districts%20June%202026%20Bulletin_final.pdf)). **Schools.** Same tiers and special-purchase list. **List.** None found. **Thresholds (supplies).** Under **$50,000**, the agency's small-purchase policy; **$50,000 to $150,000**, quotes from at least three persons; **$150,000 or more**, sealed bids. Public works: three quotes under **$300,000** and advertised bids from there, for cities and counties alike ([IC 36-1-12](https://iga.in.gov/ic/2026/Title_36.html))."
   },
   "IA": {
    "state": "Iowa",
@@ -454,17 +454,17 @@
    "state": "New Hampshire",
    "tier": 2,
    "tier_label": "No express statute: interlocal law and local policy",
-   "local": "Interlocal act only [secondary]",
+   "local": "Interlocal act only",
    "schools": "Same [secondary]",
    "state_list": "None",
-   "agreement": "Agreement plus governing-body action [secondary]",
+   "agreement": "Agreement, governing-body action and the attorney general's approval",
    "lead_test": "—",
    "excluded": "—",
    "no_competition": "Local",
    "quotes": "Local",
    "formal_bid": "Counties over $10,000; towns, cities and schools local",
    "threshold_source": "RSA 28:8",
-   "detail": "**Authority.** No express piggyback statute and no general bidding statute for towns, cities or school districts. The interlocal route is RSA 53-A:3 (agreement plus governing-body action) **[secondary: vendor flyer, 2020]** ([Inceptia NH flyer](https://www.inceptia.org/PDF/VG/Cooperative%20Purchasing_NewHampshire_011320.pdf)). The New Hampshire Municipal Association states that no state law requires competitive bidding for town purchases, in an article that carries its own out-of-date warning **[secondary]** ([NHMA](https://www.nhmunicipal.org/node/661)). **Schools.** Districts are public agencies under RSA 53-A **[secondary]**. SB 580 (2026), which would have created a state school cooperative purchasing program, was killed in the House on April 23, 2026 and is not law **[secondary: bill trackers]** ([LegiScan SB 580](https://legiscan.com/NH/bill/SB580/)). **List.** None found. **Thresholds.** The only state-set figure is for counties: competitive bidding for equipment or materials over **$10,000**, waivable by unanimous recorded commissioner vote ([RSA 28:8](https://www.gc.nh.gov/rsa/html/II/28/28-8.htm)). Towns, cities and school districts follow local policy."
+   "detail": "**Authority.** No express piggyback statute and no general bidding statute for towns, cities or school districts. The interlocal route is RSA 53-A:3 (agreement, governing-body action and the attorney general's approval), and it relieves no government of its own duties ([RSA 53-A](https://gc.nh.gov/rsa/html/III/53-A/53-A-mrg.htm)). The New Hampshire Municipal Association states that no state law requires competitive bidding for town purchases, in an article that carries its own out-of-date warning **[secondary]** ([NHMA](https://www.nhmunicipal.org/node/661)). **Schools.** Districts are public agencies under RSA 53-A **[secondary]**. SB 580 (2026), which would have created a state school cooperative purchasing program, was killed in the House on April 23, 2026 and is not law **[secondary: bill trackers]** ([LegiScan SB 580](https://legiscan.com/NH/bill/SB580/)). **List.** None found. **Thresholds.** The only state-set figure is for counties: competitive bidding for equipment or materials over **$10,000**, waivable by unanimous recorded commissioner vote ([RSA 28:8](https://www.gc.nh.gov/rsa/html/II/28/28-8.htm)). Towns, cities and school districts follow local policy."
   },
   "NJ": {
    "state": "New Jersey",
@@ -486,17 +486,17 @@
    "state": "New Mexico",
    "tier": 4,
    "tier_label": "Express statute with procedural steps or limits",
-   "local": "NMSA 13-1-135 agreement; 13-1-129 [mirror]",
+   "local": "NMSA 13-1-135 agreement; 13-1-129 price agreements and GSA prices",
    "schools": "Same",
    "state_list": "None",
-   "agreement": "Agreement approved by each governing authority and filed with the state purchasing agent [mirror]",
+   "agreement": "Agreement approved by each governing authority and filed with the state purchasing agent",
    "lead_test": "—",
    "excluded": "—",
    "no_competition": "Up to $20,000",
    "quotes": "Small-purchase rules to $60,000; quote count local [unverified]",
    "formal_bid": "Over $60,000",
-   "threshold_source": "NMSA 13-1-125 [mirror]",
-   "detail": "**Authority.** The Procurement Code covers local public bodies and school districts alike. NMSA 13-1-135 lets a local public body join a cooperative procurement agreement with external procurement units **[mirror, 2025 code]** ([13-1-135](https://law.justia.com/codes/new-mexico/chapter-13/article-1/section-13-1-135/)); NMSA 13-1-129 allows purchases without sealed bids at federal supply schedule prices or under a state or central-purchasing-office price agreement **[mirror]** ([13-1-129](https://law.justia.com/codes/new-mexico/chapter-13/article-1/section-13-1-129/)). No statute simply deems a nationally bid contract a substitute for local bidding. **Conditions.** The agreement must be **approved by each party's governing authority and filed with the state purchasing agent**. Whether a nonprofit-run co-op is an \"external procurement unit\" was not confirmed. **Schools.** Same statutes. **List.** None. **Thresholds.** Direct purchase order up to **$20,000**; small-purchase rules up to **$60,000**; sealed bids or proposals above **[mirror]** ([13-1-125](https://law.justia.com/codes/new-mexico/chapter-13/article-1/section-13-1-125/)). The quote count in the middle band is set by local rules **[unverified]**. Bills to raise the limit to $100,000 died in 2025 and 2026 ([SB 153](https://www.nmlegis.gov/Legislation/Legislation?chamber=S&legType=B&legNo=153&year=26))."
+   "threshold_source": "NMSA 13-1-125",
+   "detail": "**Authority.** The Procurement Code covers local public bodies and school districts alike. NMSA 13-1-135 lets a local public body join a cooperative procurement agreement with external procurement units ([chapter 13, article 1](https://nmonesource.com/nmos/nmsa-unanno/en/item/18513/index.do)); NMSA 13-1-129 allows purchases without sealed bids at federal supply schedule prices or under a state or central-purchasing-office price agreement. No statute simply deems a nationally bid contract a substitute for local bidding. **Conditions.** The agreement must be **approved by each party's governing authority and filed with the state purchasing agent**. Whether a nonprofit-run co-op is an \"external procurement unit\" was not confirmed. **Schools.** Same statutes. **List.** None. **Thresholds.** Direct purchase order up to **$20,000**; small-purchase rules up to **$60,000**; sealed bids or proposals above (13-1-125). The quote count in the middle band is set by local rules **[unverified]**. Bills to raise the limit to $100,000 died in 2025 and 2026 ([SB 153](https://www.nmlegis.gov/Legislation/Legislation?chamber=S&legType=B&legNo=153&year=26))."
   },
   "NY": {
    "state": "New York",
@@ -781,10 +781,10 @@
    "lead_test": "Purchase \"from another unit of government\"",
    "excluded": "Reach to a vendor contract of another government unresolved",
    "no_competition": "Not set",
-   "quotes": "Public construction: notice from $5,000",
-   "formal_bid": "Public construction over $25,000 (cities and towns); counties and villages not read",
-   "threshold_source": "Wis. Stat. §§ 62.15, 60.47",
-   "detail": "**Authority.** Wis. Stat. § 66.0131(2) lets any local governmental unit \"make purchases from another unit of government, including the state or federal government, without the intervention of bids\" ([§ 66.0131](https://docs.legis.wisconsin.gov/document/statutes/66.0131)). Whether that reaches a purchase from a private vendor under another government's contract is not answered by the text read. Formal cooperation agreements with other states' municipalities must be submitted to the attorney general ([§ 66.0303](https://docs.legis.wisconsin.gov/document/statutes/66.0301)). **Schools.** Districts may make intergovernmental contracts; the common statement that Wisconsin has no general school bidding statute is **[unverified]**. **List.** None. **Thresholds.** Cities: public construction over **$25,000** to the lowest responsible bidder, with notice from $5,000 **[mirror]** ([§ 62.15](https://law.justia.com/codes/wisconsin/chapter-62/section-62-15/)). Towns: the same $5,000 and $25,000 tiers, covering materials and supplies as well ([§ 60.47](https://docs.legis.wisconsin.gov/document/statutes/60.47)). County and village statutes were not read **[unverified]**. No quote tier found."
+   "quotes": "None set. Public construction: a published notice over $10,000",
+   "formal_bid": "Counties over $50,000; public construction over $50,000, and road construction over $25,000; in towns, materials and supplies follow the public works figure",
+   "threshold_source": "Wis. Stat. §§ 59.52(29), 60.47, 61.54, 62.15",
+   "detail": "**Authority.** Wis. Stat. § 66.0131(2) lets any local governmental unit \"make purchases from another unit of government, including the state or federal government, without the intervention of bids\" ([§ 66.0131](https://docs.legis.wisconsin.gov/document/statutes/66.0131)). Whether that reaches a purchase from a private vendor under another government's contract is not answered by the text read. Formal cooperation agreements with other states' municipalities must be submitted to the attorney general ([§ 66.0303](https://docs.legis.wisconsin.gov/document/statutes/66.0301)). **Schools.** Districts may make intergovernmental contracts; the common statement that Wisconsin has no general school bidding statute is **[unverified]**. **List.** None. **Thresholds.** Since April 5, 2026, cities and villages bid public construction over **$50,000**, with a published notice over $10,000 ([§ 62.15](https://docs.legis.wisconsin.gov/statutes/statutes/62/i/15), [§ 61.54](https://docs.legis.wisconsin.gov/statutes/statutes/61/54)). Towns and counties have the same figures, covering materials and supplies as well ([§ 60.47](https://docs.legis.wisconsin.gov/statutes/statutes/60/vi/47), [§ 59.52(29)](https://docs.legis.wisconsin.gov/statutes/statutes/59/V/52/29/a)). Road work is bid over $25,000, with notice over $5,000; counties follow § 83.04 for theirs. No quote tier found."
   },
   "WY": {
    "state": "Wyoming",

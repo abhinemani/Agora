@@ -1,0 +1,450 @@
+{
+ "about": "What a person changed or left out when reading the research, by record. scripts/import-routes.ts applies it and still checks every quotation.",
+ "drop": {
+  "phx-pay": "An approval figure, not a way to buy.",
+  "aur-code-used": "The same rule as aur-n2, from a search excerpt.",
+  "tx-consult": "It lifts one state chapter only and doesn't say these need no competition.",
+  "da-proflist": "A definition. Dallas's professional services record covers it.",
+  "mc-outbound": "It says who may use the county's contracts, not how the county buys.",
+  "phx-ex-design": "It sends design and construction to state law, which still asks for competition."
+ },
+ "edit": {
+  "txc-small": {
+   "limits": [
+    {
+     "text": "Splitting a purchase to stay under the limit is a crime.",
+     "quote": "makes or authorizes separate, sequential, or component purchases to avoid the competitive bidding requirements",
+     "cite": "252.062(a)"
+    }
+   ],
+   "asks": "A city's own code can still ask for quotes or set a lower limit."
+  },
+  "txc-change": {
+   "limits": [
+    {
+     "text": "The section covers only contracts that were awarded by a required competitive process.",
+     "quote": "This section applies only to a contract awarded through a competitive procedure as required by Section 252.021",
+     "cite": "252.048(e)"
+    },
+    {
+     "text": "Changes can't raise the original price by more than 25 percent.",
+     "quote": "The original contract price may not be increased under this section by more than 25 percent",
+     "cite": "252.048(d)"
+    }
+   ],
+   "asks": null
+  },
+  "txc-broker": {
+   "quote": "This chapter does not prevent a municipality from selecting a licensed insurance broker as the sole broker of record to obtain proposals and coverages for excess or surplus insurance",
+   "cite": "Local Government Code 252.024",
+   "source": {
+    "label": "Texas Local Government Code, chapter 252, as published by the state",
+    "url": "https://tcss.legis.texas.gov/resources/LG/htm/LG.252.htm",
+    "dated": "Read December 25, 2026",
+    "file": "txs_LG252.flat"
+   },
+   "how": "official",
+   "asks": null,
+   "limits": [
+    {
+     "text": "The broker may be paid only a fee.",
+     "quote": "The broker may be retained only on a fee basis",
+     "cite": "252.024"
+    }
+   ]
+  },
+  "txc-developer": {
+   "asks": "Chapter 212, subchapter C sets its own conditions. Read it first."
+  },
+  "txk-food": {
+   "conditions": [
+    {
+     "text": "Get at least three quotes by phone or in writing, and keep the record.",
+     "quote": "Counties shall solicit at least three bids for purchases of food items by telephone or written quotation",
+     "cite": "262.024(d)"
+    }
+   ],
+   "asks": null
+  },
+  "txk-lease": {
+   "asks": null
+  },
+  "txk-change": {
+   "asks": null
+  },
+  "txk-broker": {
+   "covers": "A county may choose one licensed agent to get proposals and coverage for its insurance.",
+   "quote": "a county may select an appropriately licensed insurance agent as the sole broker of record to obtain proposals and coverages for insurance",
+   "conditions": [
+    {
+     "text": "The broker may be paid only a fee by the county.",
+     "quote": "The county may retain a broker of record selected under this section only on a fee basis paid by the county",
+     "cite": "262.036(b)"
+    }
+   ],
+   "limits": [],
+   "papers": [],
+   "source": {
+    "label": "Texas Local Government Code, chapter 262, as published by the state",
+    "url": "https://tcss.legis.texas.gov/resources/LG/htm/LG.262.htm",
+    "dated": "Read December 25, 2026",
+    "file": "txs_LG262.flat"
+   },
+   "cite": "Local Government Code 262.036(a)",
+   "asks": null
+  },
+  "tx-coop": {
+   "asks": "Whether a privately run co-op counts as an organization of governments is a question for counsel. A government's own code may also ask for council or court approval."
+  },
+  "tx-interlocal": {
+   "asks": null
+  },
+  "tx-gsa": {
+   "asks": "Federal law decides which schedules are open to local governments. Not every one is."
+  },
+  "tx-state": {
+   "conditions": [
+    {
+     "text": "Name one official to act for the buyer in the program.",
+     "quote": "designate an official to act for the local government in all matters relating to the program, including the purchase of items from the vendor under any contract",
+     "cite": "271.083(a)(1)"
+    },
+    {
+     "text": "Buying this way meets state bidding law.",
+     "quote": "satisfies any state law requiring the local government to seek competitive bids for the purchase of the item",
+     "cite": "271.083(b)"
+    }
+   ],
+   "asks": "The Comptroller runs the program now."
+  },
+  "tx-disab": {
+   "asks": null
+  },
+  "tx-prof": {
+   "things": [
+    "accountant",
+    "architect",
+    "landscape architect",
+    "land surveyor",
+    "surveyor",
+    "physician",
+    "surgeon",
+    "optometrist",
+    "engineer",
+    "real estate appraiser",
+    "appraiser",
+    "nurse",
+    "forensic analyst",
+    "interior designer",
+    "interior design"
+   ],
+   "asks": null
+  },
+  "tx-joc": {
+   "asks": "The contract itself is competed first. Only the later orders skip a new bid."
+  },
+  "tx-1295": {
+   "use": "term",
+   "asks": "Some contracts are left out, such as ones with publicly traded companies."
+  },
+  "aur-small": {
+   "max": 24999.99
+  },
+  "aur-informal": {
+   "max": 49999.99
+  },
+  "den-g-informal": {
+   "min": 10000.01
+  },
+  "jc-informal": {
+   "min": 25000.01
+  },
+  "jc-informal-fed": {
+   "min": 15000.01,
+   "use": "money"
+  },
+  "jc-micro-fed": {
+   "use": "money"
+  },
+  "da-quotes": {
+   "min": 3000.01
+  },
+  "dc-quotes": {
+   "min": 3000.01,
+   "max": 49999.99
+  },
+  "da-exempt300": {
+   "use": "term"
+  },
+  "da-exemptcode": {
+   "use": "term"
+  },
+  "da-coopaa": {
+   "use": "term"
+  },
+  "dc-office": {
+   "use": "term"
+  },
+  "da-local": {
+   "use": "term"
+  },
+  "txc-local": {
+   "use": "term"
+  },
+  "tx-construction": {
+   "use": "term"
+  },
+  "dc-health": {
+   "use": "term"
+  },
+  "den-pref-local": {
+   "use": "term"
+  },
+  "jc-local": {
+   "use": "term"
+  },
+  "jc-used": {
+   "use": "term"
+  },
+  "jc-statepref": {
+   "use": "term"
+  },
+  "co-cty-pref": {
+   "use": "term"
+  },
+  "jc-prog": {
+   "use": "term"
+  },
+  "co-resbid": {
+   "use": "term"
+  },
+  "co-labor": {
+   "use": "term"
+  },
+  "co-bond": {
+   "use": "term"
+  },
+  "co-retain": {
+   "use": "term"
+  },
+  "co-interest": {
+   "use": "term"
+  },
+  "aur-ratify": {
+   "use": "term"
+  },
+  "jc-da-other": {
+   "things": [
+    "District Attorney"
+   ]
+  },
+  "co-notbound": {
+   "use": "adopted"
+  },
+  "co-coop-comply": {
+   "use": "adopted"
+  },
+  "co-coop-local": {
+   "use": "adopted"
+  },
+  "co-gov-goods": {
+   "use": "adopted"
+  },
+  "co-gov-share": {
+   "use": "adopted"
+  },
+  "co-gov-equip": {
+   "use": "adopted"
+  },
+  "co-ae": {
+   "use": "adopted"
+  },
+  "co-constr-state": {
+   "use": "adopted"
+  },
+  "co-cty-supplies": {
+   "use": "adopted"
+  },
+  "az-scope": {
+   "use": "adopted"
+  },
+  "co-city-works": {
+   "things": [
+    "construction"
+   ]
+  },
+  "co-city-nobid": {
+   "things": [
+    "construction"
+   ]
+  },
+  "co-cty-hwy": {
+   "things": [
+    "highway",
+    "road paving",
+    "construction"
+   ]
+  },
+  "da-smallbuild": {
+   "use": "term"
+  },
+  "co-prison": {
+   "things": [
+    "office furniture",
+    "office systems",
+    "furniture",
+    "printing services"
+   ]
+  },
+  "den-g-remodel": {
+   "things": [
+    "remodeling",
+    "renovation"
+   ]
+  },
+  "phx-ft-micro": {
+   "use": "money"
+  },
+  "tx-dir": {
+   "things": [
+    "technology",
+    "software",
+    "information resources"
+   ]
+  },
+  "aur-x-1g": {
+   "things": [
+    "catering",
+    "food",
+    "beverages",
+    "refreshments"
+   ]
+  },
+  "jc-stdz": {
+   "things": []
+  },
+  "aur-n3": {
+   "things": [
+    "software maintenance",
+    "equipment maintenance",
+    "service and maintenance"
+   ]
+  },
+  "aur-code-service": {
+   "things": [
+    "parts",
+    "equipment repair"
+   ]
+  },
+  "txk-patent": {
+   "conditions": [
+    {
+     "text": "The county's buyer signs a statement that there is only one source, and the court records it in its minutes.",
+     "quote": "after accepting a signed statement from the county official who makes purchases for the county as to the existence of only one source, must enter in its minutes a statement to that effect",
+     "cite": "262.024(c)"
+    }
+   ],
+   "asks": null,
+   "things": []
+  },
+  "txk-books": {
+   "conditions": [
+    {
+     "text": "The county's buyer signs a statement that there is only one source, and the court records it in its minutes.",
+     "quote": "after accepting a signed statement from the county official who makes purchases for the county as to the existence of only one source, must enter in its minutes a statement to that effect",
+     "cite": "262.024(c)"
+    }
+   ],
+   "asks": null
+  },
+  "txk-utilities": {
+   "conditions": [
+    {
+     "text": "The county's buyer signs a statement that there is only one source, and the court records it in its minutes.",
+     "quote": "after accepting a signed statement from the county official who makes purchases for the county as to the existence of only one source, must enter in its minutes a statement to that effect",
+     "cite": "262.024(c)"
+    }
+   ],
+   "asks": null
+  },
+  "txk-parts": {
+   "conditions": [
+    {
+     "text": "The county's buyer signs a statement that there is only one source, and the court records it in its minutes.",
+     "quote": "after accepting a signed statement from the county official who makes purchases for the county as to the existence of only one source, must enter in its minutes a statement to that effect",
+     "cite": "262.024(c)"
+    }
+   ],
+   "asks": null
+  },
+  "txk-calamity": {},
+  "txk-safety": {},
+  "txk-damage": {},
+  "txk-services": {},
+  "txk-daywork": {},
+  "txk-land": {},
+  "txk-auction": {},
+  "txk-closing": {},
+  "txk-surplus": {},
+  "txk-econdev": {},
+  "txk-vehicle": {},
+  "da-ae": {
+   "things": [
+    "architect",
+    "engineer",
+    "architecture",
+    "engineering"
+   ]
+  },
+  "aur-x-7d": {
+   "things": [
+    "police dogs",
+    "canines",
+    "drug detection dogs",
+    "bloodhounds"
+   ]
+  },
+  "dc-gsa": {
+   "path": "emergency"
+  },
+  "txc-patent": {
+   "things": []
+  },
+  "dc-patent": {
+   "things": []
+  },
+  "phx-qvl": {
+   "use": "precedent"
+  },
+  "phx-change-add": {
+   "use": "precedent"
+  },
+  "phx-change-time": {
+   "use": "precedent"
+  },
+  "phx-sp-time": {
+   "use": "precedent"
+  },
+  "phx-sp-novendors": {
+   "use": "precedent"
+  },
+  "phx-ft-small": {
+   "use": "money"
+  },
+  "phx-ft-state": {
+   "use": "money"
+  },
+  "phx-ft-gsa": {
+   "use": "money"
+  },
+  "phx-ft-piggy": {
+   "use": "money"
+  },
+  "phx-ft-sole": {
+   "use": "money"
+  },
+  "phx-ft-urgent": {
+   "use": "money"
+  }
+ }
+}

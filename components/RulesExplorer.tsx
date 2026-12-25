@@ -195,7 +195,7 @@ function Answer({ who, map, sum, typical }: { who: Who; map: RuleMap; sum: numbe
 const FILL = { none: "bg-primary-lighter", quotes: "bg-primary-light", formal: "bg-primary" };
 
 /** The agency's amounts as rungs, with the one this purchase lands on marked. */
-function Ladder({ rules, sum, coop, grant }: { rules: Parameters<typeof ruleSteps>[0]; sum: number | null; coop: boolean; grant: boolean }) {
+export function Ladder({ rules, sum, coop, grant }: { rules: Parameters<typeof ruleSteps>[0]; sum: number | null; coop: boolean; grant: boolean }) {
   const { steps, vote } = ruleSteps(rules);
   const at = sum === null ? -1 : steps.reduce((i, s, n) => (reaches(sum, s.from, s.above) ? n : i), 0);
   const range = (s: Step, next?: Step) => (s.from === 0 ? `${next!.above ? "Up to" : "Under"} ${usd(next!.from)}` : fromPhrase(s.from, s.above).replace(/^over/, "Over"));

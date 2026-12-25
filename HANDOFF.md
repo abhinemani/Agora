@@ -4,6 +4,8 @@ Where Agora stands as of November 14, 2026, what's waiting, and what was decided
 
 ## What's live
 
+**Can we buy it?** (December 25, 2026). Every request from a real government opens with yes and how, or no and why, from its own rules, with every way to buy without a bid under it. There is a page for each state, and for seven governments around Dallas, Denver and Phoenix (README, **Can we buy it?**). Still to do: the full text of Dallas chapter 2, Denver chapter 20, Aurora chapter 2 and Phoenix chapter 43, which a person has to save and attach; and exemptions for the other 47 states.
+
 **The memo to purchasing** (December 25, 2026). The packet now opens with a memo a purchasing director can sign: the decision on page one, every rule with its source on page two, then the requisition or other papers. A short form collects what only the requester knows. It prints, downloads for Word and goes out by email. Six worked examples for the Dallas, Denver and Phoenix areas are at `/examples`. Still to read first-hand: Denver's bid figure for goods (its November 2025 Executive Order 8 raised other contracts to $150,000), Phoenix's quote threshold and council amount, Aurora's § 2-679, Dallas's AD 4-05, and how many quotes Dallas County wants.
 
 Everything below is merged to `main` and deployed on Railway. Each batch passed typecheck, build and the rehearsal (17 steps since the front door, 23 since the easy button, 24 since purchasing's inbox, 25 since quotes, 26 since the spend check, 27 since computed prices, 28 since the brief, 29 since the rules page).

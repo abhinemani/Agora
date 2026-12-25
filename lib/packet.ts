@@ -5,6 +5,7 @@
 // can be tidied by the model from the page (lib/paperwork-ai.ts), and says so when it is. Server-only.
 
 import type { Results } from "./assistant";
+import { reliedOn, type FittedRoute } from "./buy-routes";
 import { rulesAt, rulesFor } from "./buying-rules";
 import { contractCheck } from "./contract-check";
 import { memoOf, memoText } from "./memo";
@@ -30,6 +31,8 @@ export interface Packet {
   others: RankedOther[];
   /** Every rule on this purchase, layer by layer. The memo sets it out. */
   map: RuleMap;
+  /** The rule that lets this be bought without the agency's own bid (lib/buy-routes.ts), from its code or its state's law. */
+  relied?: FittedRoute | null;
   /** How many quotes the agency's rules ask for, or null when nobody has read a number. */
   quotes_needed: number | null;
   price_basis: string;
@@ -84,7 +87,9 @@ export async function buildPacket(db: Db, results: Results, found: Plan, author:
   const round = db.quote_rounds.find((r) => r.request_id === request.id);
   const route = routeOf(facts, verdict);
   const review = request.review ?? { sent_by: null, note: null, route: null, decision: null };
-  const contractId = verdict.cover === "none" || verdict.cover === "off_contract" ? null : leadContract(results, found);
+  // A price on a contract the agency isn't on is not a price it can buy at, and that contract's checks aren't this purchase's.
+  const theirs = verdict.kind === "quotes" && verdict.cover === "join";
+  const contractId = theirs || verdict.cover === "none" || verdict.cover === "off_contract" ? null : leadContract(results, found);
   const check = contractId ? await contractCheck(db, contractId) : null;
   const coopId = contractId && (catalogContract(contractId)?.coop_id ?? db.contracts.find((c) => c.id === contractId)?.coop_id);
   const member = coopId && buyer ? membershipsFor(db, buyer.name).find((m) => m.coop_id === coopId) : null;
@@ -101,7 +106,7 @@ export async function buildPacket(db: Db, results: Results, found: Plan, author:
   const stored = db.contracts.find((c) => c.id === contractId);
   const row = buyer ? stateRule(buyer.state) : null;
   const held = contractId ? catalogContract(contractId) : null;
-  const ways: RuleRoute = verdict.cover === "none" || verdict.cover === "off_contract" ? "open_market" : held?.state_contract || stored?.source === "state_contract" ? "state" : held || (stored && stored.source !== "own_contract") || facts.coop || verdict.cover === "join" ? "coop" : "own";
+  const ways: RuleRoute = theirs || verdict.cover === "none" || verdict.cover === "off_contract" ? "open_market" : held?.state_contract || stored?.source === "state_contract" ? "state" : held || (stored && stored.source !== "own_contract") || facts.coop || verdict.cover === "join" ? "coop" : "own";
   const map = ruleMap({
     rules,
     state: buyer?.state ?? null,
@@ -125,13 +130,14 @@ export async function buildPacket(db: Db, results: Results, found: Plan, author:
       title: bare ? "A new solicitation" : (lead.title ?? plan.file.route),
       why: bare ? verdict.reason : plan.file.why,
       needed: bare ? "Purchasing's go-ahead, and a scope for the solicitation." : plan.file.needed,
-      supplier: check?.supplier ?? plan.supplier,
+      supplier: theirs ? null : (check?.supplier ?? plan.supplier),
       contract: check?.contract ?? null,
-      total: plan.total,
-      lines: plan.lines.map((l) => ({ title: l.title, sku: l.sku, quantity: l.quantity, unit: l.unit, unit_price: l.unit_price, amount: l.amount })),
+      total: theirs ? null : plan.total,
+      lines: (theirs ? [] : plan.lines).map((l) => ({ title: l.title, sku: l.sku, quantity: l.quantity, unit: l.unit, unit_price: l.unit_price, amount: l.amount })),
     },
-    others: resultsOthers(results, plan, verdict),
+    others: [...(theirs && facts.contract ? [{ label: facts.contract, why: `Not open to ${buyer?.name ?? "the agency"} yet. Purchasing decides whether to join${facts.total !== null ? `. Its price there is $${facts.total.toLocaleString("en-US")}` : ""}.` }] : []), ...resultsOthers(results, plan, verdict)],
     map,
+    relied: buyer ? reliedOn({ state: buyer.state, name: buyer.name, entity: buyer.entity_type }, request.parsed.item, verdict.total, ways) : null,
     quotes_needed: rules.policy && rules.assumed?.includes("count") ? null : rulesAt(rules, verdict.total).quotes_required,
     price_basis: priceBasis(results, plan),
     looked: routesChecked(results).map((s) => s.replace(/^\s*- /, "")),

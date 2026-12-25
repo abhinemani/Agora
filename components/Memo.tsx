@@ -117,6 +117,36 @@ export function MemoSheet({ packet: p, status }: { packet: Packet; status?: Reac
       </div>
 
       <div className="memo-proof mt-9 space-y-7 border-t-2 border-primary-darker pt-7">
+        {m.way && (
+          <div data-way>
+            <h2 className={H}>What lets it be bought this way</h2>
+            <p className="mt-2 text-ui-xs text-ink">
+              <strong>{m.way.name}</strong>, {m.way.whose}. {m.way.covers}
+            </p>
+            <div className="mt-3 grid gap-x-8 gap-y-3 text-ui-xs text-ink sm:grid-cols-2 print:grid-cols-2">
+              {([["What it takes", m.way.takes], ["What would rule it out", m.way.not]] as const).map(
+                ([label, items]) =>
+                  items.length > 0 && (
+                    <div key={label}>
+                      <h3 className="eyebrow text-base-darker">{label}</h3>
+                      <ul className="mt-1 list-disc space-y-1 pl-4">
+                        {items.map((x) => (
+                          <li key={x}>{x}</li>
+                        ))}
+                      </ul>
+                    </div>
+                  ),
+              )}
+            </div>
+            <p className="mt-3 border-l-4 border-primary-light pl-3 text-ui-xs text-base-darker">
+              “{m.way.quote}” {m.way.cite}.{" "}
+              <a href={m.way.url} target="_blank" rel="noreferrer" className="underline underline-offset-2 hover:text-primary">
+                {m.way.source}
+              </a>
+            </p>
+            {m.way.seen && <p className="mt-2 text-ui-3xs text-base-dark">{m.way.seen}</p>}
+          </div>
+        )}
         <div>
           <h2 className={H}>Every rule on this purchase</h2>
           <div className="mt-2 border-t border-base-lighter">

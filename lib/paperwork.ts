@@ -31,7 +31,7 @@ export const PAPERWORK_LABEL: Record<PaperworkKind, string> = {
 
 /** What the packet holds for a verdict: the document that moves it forward, then the memo. */
 export function packetKinds(v: Pick<Verdict, "kind" | "cover" | "total" | "join">): PaperworkKind[] {
-  if (v.kind === "quotes") return ["quote_request", "memo"];
+  if (v.kind === "quotes") return ["quote_request", ...(v.cover === "join" ? (["join_note"] as const) : []), "memo"];
   if (v.kind === "act_first" && v.cover === "join") return ["join_note", ...(v.join ? (["participation"] as const) : []), "memo"];
   if (v.cover === "none" || (v.kind === "purchasing" && v.cover === "off_contract")) return ["solicitation_brief", "memo"];
   return [v.total === null ? "quote_request" : "requisition", "memo"];

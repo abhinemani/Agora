@@ -43,7 +43,13 @@ export function Home({ asked, held, story }: { asked: boolean; held: Totals; sto
     // A search sent before this page's script loaded arrives as an address (the form's own action). Software, services and
     // construction still go to the results page.
     const early = fromSearch(window.location.search);
-    if (early && !early.filters && requestKind(early.need) !== "product") {
+    // A link from a rules page names the government: /?q=chairs&for=City+of+Aurora&state=CO.
+    const asks = new URLSearchParams(window.location.search);
+    if (early && asks.has("for")) {
+      window.history.replaceState(null, "", "/");
+      setText(early.need);
+      void submitRef.current(`${early.need} for the ${asks.get("for")}, ${asks.get("state") ?? ""}`);
+    } else if (early && !early.filters && requestKind(early.need) !== "product") {
       window.history.replaceState(null, "", "/");
       setText(early.need);
       void submitRef.current(early.need);
@@ -62,11 +68,13 @@ export function Home({ asked, held, story }: { asked: boolean; held: Totals; sto
     if (role !== "buyer") setRole("buyer");
   }, [role, setRole]);
 
-  const submit = async (q: string) => {
-    if (!q.trim()) {
+  const submit = async (typed: string) => {
+    if (!typed.trim()) {
       input.current?.focus();
       return;
     }
+    // "A chair for the City of Aurora, Colorado" says who is buying, and that decides the answer.
+    const q = await agencyFrom(typed);
     // Products are narrowed here first; software, services and construction go to the results page and its contracts.
     if (requestKind(q) === "product") return openDoor(q.trim());
     setBusy(true);
@@ -76,6 +84,22 @@ export function Home({ asked, held, story }: { asked: boolean; held: Totals; sto
       router.push(`/request/${request.id}${needsPreference ? "?ask=1" : ""}`);
     } catch (e) {
       setError((e as Error).message);
+      setBusy(false);
+    }
+  };
+
+  /** Sets the government a request names, and returns the request without it. */
+  const agencyFrom = async (typed: string) => {
+    if (!/\b(city|town|village|borough|county|township|parish|isd|cisd|school district|public schools)\b/i.test(typed)) return typed;
+    setBusy(true);
+    try {
+      const got = await fetch(`/api/directory?${new URLSearchParams({ in: typed, state: db?.session.buyer?.state ?? "" })}`).then((r) => (r.ok ? r.json() : null));
+      if (!got?.named) return typed;
+      await act("setBuyer", { buyer: got.named.buyer });
+      return (got.named.rest as string) || typed;
+    } catch {
+      return typed;
+    } finally {
       setBusy(false);
     }
   };
@@ -91,10 +115,11 @@ export function Home({ asked, held, story }: { asked: boolean; held: Totals; sto
         initial={door.url}
         onNewSearch={(need) => {
           if (need) {
-            if (requestKind(need) === "product") return openDoor(need);
-            window.history.pushState(null, "", "/");
-            setDoor(null);
-            return void submit(need);
+            if (requestKind(need) !== "product") {
+              window.history.pushState(null, "", "/");
+              setDoor(null);
+            }
+            return void submitRef.current(need);
           }
           window.history.pushState(null, "", "/");
           setDoor(null);

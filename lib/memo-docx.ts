@@ -38,6 +38,15 @@ export function memoDocument(p: Packet, drafts: Record<string, string> = {}, exa
           para("", { after: 320 }),
           ...m.signers.flatMap((s) => [para(`${WRITE}${WRITE}   Date ____________`, { after: 0 }), para(`${s.role}${s.name ? `, ${s.name}` : ""}`, { color: GREY, size: 19, after: 160 })]),
           turn(),
+          ...(m.way
+            ? [
+                heading("What lets it be bought this way"),
+                para(`${m.way.name}, ${m.way.whose}. ${m.way.covers}`),
+                ...m.way.takes.map((x) => bullet(x, "It takes:")),
+                ...m.way.not.map((x) => bullet(x, "Limit:")),
+                para(`“${m.way.quote}” ${m.way.cite}. ${m.way.source}.`, { color: GREY, size: 19 }),
+              ]
+            : []),
           heading("Every rule on this purchase"),
           table(
             [1700, 1100, WIDTH - 2800],

@@ -25,6 +25,7 @@ import type { FundingAnswer, Request } from "@/lib/types";
 import { rulesFor, type RuleSet } from "@/lib/buying-rules";
 import { decide, itemFacts, itemOthers, leadItem } from "@/lib/verdict";
 import { VerdictCard } from "./VerdictCard";
+import { WaysToBuy } from "./WaysToBuy";
 
 const label = "eyebrow";
 const linkBtn = "inline-flex min-h-[44px] items-center text-ui-xs font-bold text-primary hover:text-primary-dark disabled:opacity-60";
@@ -276,6 +277,7 @@ export function FrontDoor({ initial, onNewSearch }: { initial: FrontDoorUrl; onN
     }
   };
   const verdictCard = verdict && work && (
+    <div className="space-y-4">
     <VerdictCard
       verdict={verdict}
       provisional={qty == null ? "This is the answer for one. It follows the quantity." : null}
@@ -291,6 +293,8 @@ export function FrontDoor({ initial, onNewSearch }: { initial: FrontDoorUrl; onN
         error: stepError,
       }}
     />
+    <WaysToBuy buyer={buyer} item={state!.query} total={verdict.total} />
+    </div>
   );
 
   const question = (where: "panel" | "sheet") => {

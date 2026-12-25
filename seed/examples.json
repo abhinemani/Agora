@@ -13,7 +13,7 @@
     "quantity": 80,
     "needed_by": null,
     "department": "Justice of the Peace courts",
-    "made_at": "2026-12-25T22:45:16.879Z",
+    "made_at": "2026-12-25T23:08:15.947Z",
     "funding": "no",
     "details": {
      "from": "Example requester",
@@ -33,6 +33,7 @@
     "kind": "purchasing",
     "label": "Goes to purchasing",
     "answer": "Yes, through purchasing",
+    "sure": true,
     "join": null,
     "cover": "open",
     "total": 59440,
@@ -281,8 +282,17 @@
     "how": "official",
     "asks": "Commissioners Court agendas of September and October 2026 show buys through BuyBoard, TIPS, OMNIA and state DIR contracts.",
     "watch": [],
-    "fit": "open",
-    "why": "On a contract that sells it"
+    "fit": "if",
+    "why": "First: Purchasing decides the method, not the department",
+    "first": [
+     {
+      "text": "Purchasing decides the method, not the department.",
+      "quote": "The Purchasing Department has the responsibility and sole authority to determine the procurement method.",
+      "cite": "Section 13"
+     }
+    ],
+    "doubt": null,
+    "bars": null
    },
    "quotes_needed": null,
    "price_basis": "Published price",
@@ -404,7 +414,7 @@
      "label": "Justification memo"
     }
    ],
-   "built_at": "2026-12-25T22:45:18.211Z"
+   "built_at": "2026-12-25T23:08:17.434Z"
   }
  },
  {
@@ -421,7 +431,7 @@
     "quantity": 60,
     "needed_by": null,
     "department": "Park and Recreation",
-    "made_at": "2026-12-25T22:45:18.218Z",
+    "made_at": "2026-12-25T23:08:17.443Z",
     "funding": "no",
     "details": {
      "from": "Example requester",
@@ -441,6 +451,7 @@
     "kind": "act_first",
     "label": "Purchasing needs to act first",
     "answer": "Yes, once purchasing agrees",
+    "sure": true,
     "join": null,
     "cover": "open",
     "total": 42408,
@@ -653,8 +664,17 @@
     "how": "official",
     "asks": "The code names goods only, not services. The city's 2026 reports show services and installed playgrounds bought through co-ops, so ask Procurement about services.",
     "watch": [],
-    "fit": "open",
-    "why": "On a contract that sells it"
+    "fit": "if",
+    "why": "First: The council must have authorized it by resolution first",
+    "first": [
+     {
+      "text": "The council must have authorized it by resolution first.",
+      "quote": "The director may, with prior authorization by city council resolution, purchase goods, including high technology items, through a cooperative purchasing program",
+      "cite": "City Code 2-32(h)"
+     }
+    ],
+    "doubt": null,
+    "bars": null
    },
    "quotes_needed": 3,
    "price_basis": "Contract net price",
@@ -758,7 +778,7 @@
      "label": "Justification memo"
     }
    ],
-   "built_at": "2026-12-25T22:45:18.255Z"
+   "built_at": "2026-12-25T23:08:17.482Z"
   }
  },
  {
@@ -775,7 +795,7 @@
     "quantity": 25,
     "needed_by": null,
     "department": "Public Health",
-    "made_at": "2026-12-25T22:45:18.259Z",
+    "made_at": "2026-12-25T23:08:17.489Z",
     "funding": "yes",
     "details": {
      "from": "Example requester",
@@ -795,6 +815,7 @@
     "kind": "act_first",
     "label": "Purchasing needs to act first",
     "answer": "Yes, once purchasing agrees",
+    "sure": true,
     "join": null,
     "cover": "open",
     "total": 18575,
@@ -1037,7 +1058,10 @@
     "asks": "Only goods and services are named; construction is not. The chart lists this for county and state money, so ask before using federal money. The steps are in a Procurement Manual that was not found.",
     "watch": [],
     "fit": "open",
-    "why": "On a contract that sells it"
+    "why": "On a contract that sells it",
+    "first": [],
+    "doubt": null,
+    "bars": null
    },
    "quotes_needed": 3,
    "price_basis": "Published price",
@@ -1236,7 +1260,7 @@
      "label": "Justification memo"
     }
    ],
-   "built_at": "2026-12-25T22:45:18.308Z"
+   "built_at": "2026-12-25T23:08:17.542Z"
   }
  },
  {
@@ -1253,7 +1277,7 @@
     "quantity": 40,
     "needed_by": null,
     "department": "Police",
-    "made_at": "2026-12-25T22:45:18.312Z",
+    "made_at": "2026-12-25T23:08:17.548Z",
     "funding": "no",
     "details": {
      "from": "Example requester",
@@ -1273,6 +1297,7 @@
     "kind": "act_first",
     "label": "Purchasing needs to act first",
     "answer": "Yes, once purchasing agrees",
+    "sure": true,
     "join": null,
     "cover": "open",
     "total": null,
@@ -1475,7 +1500,10 @@
     "asks": "The section sets no dollar limit and doesn't say whether these purchases skip the city's own bid. Awards of $50,000 or more still go in the weekly report to the city council.",
     "watch": [],
     "fit": "open",
-    "why": "On a contract that sells it"
+    "why": "On a contract that sells it",
+    "first": [],
+    "doubt": null,
+    "bars": null
    },
    "quotes_needed": 3,
    "price_basis": "By quote",
@@ -1597,7 +1625,7 @@
      "label": "Justification memo"
     }
    ],
-   "built_at": "2026-12-25T22:45:18.333Z"
+   "built_at": "2026-12-25T23:08:17.578Z"
   }
  },
  {
@@ -1614,7 +1642,7 @@
     "quantity": 12,
     "needed_by": null,
     "department": "Parks and Recreation",
-    "made_at": "2026-12-25T22:45:18.338Z",
+    "made_at": "2026-12-25T23:08:17.584Z",
     "funding": "no",
     "details": {
      "from": "Example requester",
@@ -1634,6 +1662,7 @@
     "kind": "act_first",
     "label": "Purchasing needs to act first",
     "answer": "Yes, once purchasing agrees",
+    "sure": false,
     "join": null,
     "cover": "open",
     "total": null,
@@ -1830,7 +1859,10 @@
     "asks": "The code doesn't say which co-op contracts count or how a department gets approval. The city's cooperative purchasing regulations were not found.",
     "watch": [],
     "fit": "open",
-    "why": "On a contract that sells it"
+    "why": "On a contract that sells it",
+    "first": [],
+    "doubt": null,
+    "bars": null
    },
    "quotes_needed": null,
    "price_basis": "By quote",
@@ -1952,7 +1984,7 @@
      "label": "Justification memo"
     }
    ],
-   "built_at": "2026-12-25T22:45:18.360Z"
+   "built_at": "2026-12-25T23:08:17.605Z"
   }
  },
  {
@@ -1969,7 +2001,7 @@
     "quantity": 1,
     "needed_by": null,
     "department": "Flood Control",
-    "made_at": "2026-12-25T22:45:18.364Z",
+    "made_at": "2026-12-25T23:08:17.610Z",
     "funding": "no",
     "details": {
      "from": "Example requester",
@@ -1989,6 +2021,7 @@
     "kind": "quotes",
     "label": "The price decides",
     "answer": "Yes, if it costs under $10,000",
+    "sure": true,
     "join": null,
     "cover": "none",
     "total": null,
@@ -2108,7 +2141,10 @@
     "asks": "The county's own questions page says $10,000 or less. The code says less than $10,000. Ask which governs a purchase of exactly $10,000.",
     "watch": [],
     "fit": "open",
-    "why": "Under $10,000"
+    "why": "Under $10,000",
+    "first": [],
+    "doubt": null,
+    "bars": null
    },
    "quotes_needed": 3,
    "price_basis": "By quote",
@@ -2151,7 +2187,7 @@
      "label": "Justification memo"
     }
    ],
-   "built_at": "2026-12-25T22:45:18.386Z"
+   "built_at": "2026-12-25T23:08:17.639Z"
   }
  }
 ]

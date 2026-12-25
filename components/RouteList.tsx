@@ -49,7 +49,7 @@ export function RouteList({ routes, item, total, who, gov = null, heading }: { r
   const shared = lead ? undefined : fits.find((f) => (f.path === "coop" || f.path === "state") && f.fit === "if");
   const thing = item || "this";
   // Some rules bind only some governments, such as those without their own buying code. That is a yes for them.
-  const forSome = (path: string) => fits.find((f) => f.path === path && f.fit === "if" && /^(Only|Unless)/.test(f.only ?? ""));
+  const forSome = (path: string) => fits.find((f) => f.path === path && f.fit === "if" && /^(Only|Unless|Depends|Cit|Count|Villag|Borough|Third)/.test(f.only ?? ""));
   const some = exempt || small ? undefined : (forSome("exempt") ?? forSome("professional") ?? forSome("small"));
   // A thing the rules name, with conditions to meet: engineers chosen on qualifications, say.
   const strings = some || exempt || small ? undefined : fits.find((f) => (f.path === "exempt" || f.path === "professional") && f.fit === "if" && /^Named, with/.test(f.why));

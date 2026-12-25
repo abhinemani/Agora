@@ -73,7 +73,7 @@ import type { ShopperText } from "../lib/shopper-ai";
 
 // ------------------------------------------------------------------ fixtures
 
-interface Routes extends Record<"chair" | "dearChair" | "laptop" | "food" | "architect" | "bottles" | "trucks" | "massChair" | "massDear" | "dakotaLaptop" | "dakotaChair" | "nebraska" | "roof" | "grader" | "bamaChair" | "bamaSmall" | "bamaSoftware" | "nevadaSoftware" | "dallasChair", Record<string, string>> {
+interface Routes extends Record<"chair" | "dearChair" | "laptop" | "food" | "architect" | "bottles" | "trucks" | "massChair" | "massDear" | "dakotaLaptop" | "dakotaChair" | "nebraska" | "roof" | "grader" | "bamaChair" | "bamaSmall" | "bamaSoftware" | "nevadaSoftware" | "dallasChair" | "indianaRoof" | "wisPaving" | "wisRoof" | "wisChair" | "wisCounty" | "illinoisSoftware" | "newMexico" | "nmTruck" | "granite", Record<string, string>> {
   ohio: ReturnType<typeof waysFor>;
   setAside: string[];
   shut: string[];
@@ -1773,6 +1773,15 @@ export const CASES: Case[] = [
         bamaSoftware: ask({ state: "AL", name: "City of Mobile", entity: "municipality" }, "permitting software", 200000),
         nevadaSoftware: ask({ state: "NV", name: "City of Reno", entity: "municipality" }, "permitting software", 200000),
         dallasChair: ask({ state: "TX", name: "City of Dallas", entity: "municipality" }, "office chairs", 40000),
+        indianaRoof: ask({ state: "IN", name: "Allen County", entity: "county" }, "roof replacement", 200000),
+        wisPaving: ask({ state: "WI", name: "City of Madison", entity: "municipality" }, "paving", 30000),
+        wisRoof: ask({ state: "WI", name: "City of Madison", entity: "municipality" }, "roof replacement", 40000),
+        wisChair: ask({ state: "WI", name: "City of Madison", entity: "municipality" }, "office chairs", 5000),
+        wisCounty: ask({ state: "WI", name: "Dane County", entity: "county" }, "office chairs", 28000),
+        illinoisSoftware: ask({ state: "IL", name: "Will County", entity: "county" }, "permitting software", 34000),
+        newMexico: ask({ state: "NM", name: "Bernalillo County", entity: "county" }, "office chairs", 15000),
+        nmTruck: ask({ state: "NM", name: "Bernalillo County", entity: "county" }, "used trucks", 15000),
+        granite: ask({ state: "NH", name: "Grafton County", entity: "county" }, "office chairs", 12000),
         ohio: waysFor({ state: "OH", name: "City of Dayton", entity: "municipality" }, "office chairs", 5000),
         shut: ([[4_289, null], [30_000, null], [80_000, null], [20_000, "yes"]] as const).map(([total, funding]) => decide({ rules: rulesFor(getDb(), { name: "City of Aurora", state: "CO" }), buyer: { name: "City of Aurora", state: "CO", entity_type: "municipality", population: null }, item: "chair", total, cover: "join", contract: "A co-op contract", supplier: "A supplier", coop: "A co-op", funding, state: null }).answer),
         bare: quoted.filter((r) => !r.quote || !r.cite || !r.source.url).map((r) => r.id),
@@ -1792,6 +1801,12 @@ export const CASES: Case[] = [
       is<Routes>("Alabama buys chairs in the open market under $30,000, needs a state-approved co-op bid above it, and exempts software by name", (v) => v.bamaSmall["al-small"] === "open" && v.bamaChair["al-small"] === "closed" && v.bamaChair["al-coop"] === "if" && v.bamaSoftware["al-ex-software"] === "open" && !("al-ex-software" in v.bamaChair)),
       is<Routes>("software is a thing the rules can name, in every state that names it", (v) => v.nevadaSoftware["nv-software"] !== undefined && v.nevadaSoftware["nv-software"] !== "closed"),
       is<Routes>("Dallas's own code asks for three quotes at $40,000", (v) => Boolean(v.dallasChair["da-quotes"]) && v.dallasChair["da-quotes"] !== "closed" && v.dallasChair["da-minor"] !== "open"),
+      is<Routes>("an Indiana county's roof goes by quotes up to $300,000", (v) => v.indianaRoof["in-works-300"] === "open" && v.indianaRoof["in-small-quotes"] === "closed"),
+      is<Routes>("a Wisconsin city bids a $30,000 paving job and only gives notice of a $40,000 roof", (v) => v.wisPaving["wic-works-2"] === "closed" && v.wisPaving["wic-road-2"] === "closed" && v.wisRoof["wic-works-2"] === "open"),
+      is<Routes>("Wisconsin's limit for goods opens a chair to counties, and to a town but never simply to a city", (v) => v.wisCounty["wik-small-2"] === "open" && v.wisChair["wi-t-small-1"] === "if"),
+      is<Routes>("an Illinois county's $35,000 limit for software beats its $30,000 one", (v) => v.illinoisSoftware["ilk-software"] === "open" && v.illinoisSoftware["ilk-small"] === "closed"),
+      is<Routes>("New Mexico buys a $15,000 chair order directly, and bids a used truck at that price", (v) => v.newMexico["nm-small-direct"] === "open" && v.nmTruck["nm-small-used"] === "closed" && v.nmTruck["nm-small-direct"] === "closed"),
+      is<Routes>("a New Hampshire county past $10,000 needs a bid or its commissioners' vote", (v) => v.granite["nhk-small"] === "closed" && v.granite["nhk-waiver"] === "if"),
       is<Routes>("a set-aside supplier never opens the thing from anyone else", (v) => v.setAside.length === 0),
       is<Routes>("a government nobody has read gets no invented rule", (v) => v.ohio.fits.length === 0 && !v.ohio.read),
       is<Routes>("every rule carries its words, its section and its document", (v) => v.bare.length === 0),

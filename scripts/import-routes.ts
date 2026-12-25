@@ -3,6 +3,7 @@
 // character, and the import stops if one isn't there. A run replaces the states its research covers and keeps the rest.
 // Run: npx tsx scripts/import-routes.ts <research folder> <documents folder>…
 
+import { execFileSync } from "node:child_process";
 import { existsSync, readdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import { LOCAL_POLICIES } from "../lib/local-rules";
@@ -43,11 +44,13 @@ const flat = (s: string) => s.replace(/\s+/g, " ").trim();
 const [folder, ...docs] = process.argv.slice(2);
 if (!folder || !docs.length) throw new Error("Give the research folder and at least one documents folder.");
 
+/** The laws a person saved are PDFs (seed/rules/source/). A page's footer falls in the middle of a sentence, so it goes. */
+const pdfText = (file: string) => execFileSync("pdftotext", ["-layout", file, "-"], { encoding: "utf8", maxBuffer: 1 << 26 }).replace(/^.*Page \d+ of \d+\s*$/gm, "");
 const texts = new Map<string, string | null>();
 const textOf = (file: string) => {
   if (!texts.has(file)) {
     const at = docs.map((d) => join(d, file)).find((p) => existsSync(p));
-    texts.set(file, at ? flat(readFileSync(at, "utf8")) : null);
+    texts.set(file, at ? flat(at.endsWith(".pdf") ? pdfText(at) : readFileSync(at, "utf8")) : null);
   }
   return texts.get(file);
 };

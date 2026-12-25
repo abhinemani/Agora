@@ -41,15 +41,17 @@ export function RouteList({ routes, item, total, who, heading }: { routes: BuyRo
     );
   const { fits, other } = fitRoutes(routes, item, total);
   const open = fits.filter((f) => f.fit === "open");
-  const exempt = open.find((f) => f.path === "exempt");
+  const exempt = open.find((f) => f.path === "exempt" || f.path === "professional");
   const small = open.find((f) => f.path === "small");
   const lead = exempt ?? small ?? open[0];
   const thing = item || "this";
   // Some rules bind only some governments, such as those without their own buying code. That is a yes for them.
   const forSome = (path: string) => fits.find((f) => f.path === path && f.fit === "if" && /^(Only|Unless)/.test(f.only ?? ""));
-  const some = exempt || small ? undefined : (forSome("exempt") ?? forSome("small"));
+  const some = exempt || small ? undefined : (forSome("exempt") ?? forSome("professional") ?? forSome("small"));
+  // A thing the rules name, with conditions to meet: engineers chosen on qualifications, say.
+  const strings = some || exempt || small ? undefined : fits.find((f) => (f.path === "exempt" || f.path === "professional") && f.fit === "if" && /^Named, with/.test(f.why));
   // Many states set no figure for goods, so the honest answer on a state's page is that the local rules decide.
-  const local = !some && !exempt && !small && !BUILDING.test(item) && routes.every((r) => !r.gov) && !goodsLimit(routes);
+  const local = !some && !strings && !exempt && !small && !BUILDING.test(item) && routes.every((r) => !r.gov) && !goodsLimit(routes);
   // What is open, and what the rules name with conditions, stand in view. The rest is folded by why it isn't.
   const top = fits.filter((f) => f.fit === "open" || f.fit === "before" || (named(f) && f.fit === "if") || /^Named/.test(f.why) || f === some);
   const ifs = fits.filter((f) => f.fit === "if" && !top.includes(f));
@@ -57,9 +59,9 @@ export function RouteList({ routes, item, total, who, heading }: { routes: BuyRo
   return (
     <>
       <section data-route-answer aria-live="polite">
-        <h2 className={h2}>{some ? "Yes, for some of them" : local ? "That depends on its own rules" : exempt || (small && total !== null) ? "Yes, without a bid" : small?.max ? `Yes, ${capText(small.max).replace(/^U/, "u")}` : lead ? "Yes, on a contract someone else has bid" : fits.some((f) => f.fit === "if") ? "Only if the facts fit" : "Not without a bid, from what Agora has read"}</h2>
+        <h2 className={h2}>{some ? "Yes, for some of them" : strings ? "Yes, if it meets the conditions" : local ? "That depends on its own rules" : exempt || (small && total !== null) ? "Yes, without a bid" : small?.max ? `Yes, ${capText(small.max).replace(/^U/, "u")}` : lead ? "Yes, on a contract someone else has bid" : fits.some((f) => f.fit === "if") ? "Only if the facts fit" : "Not without a bid, from what Agora has read"}</h2>
         <p className="mt-1 max-w-[65ch] text-body-sm text-ink">
-          {some ? `${some.covers} ${some.only}.` : local ? `Agora found no dollar limit in state law for what ${who} buys, so its own code or policy says when a bid is needed.${lead ? " State law also opens these." : ""}` : exempt ? `The rules name it: ${exempt.covers}` : small ? `${small.covers}${total === null ? " Past that, one of the other ways has to fit." : ""}` : lead ? `At this amount ${who} needs a contract that is already in place for ${thing}, or facts that fit one of these.` : "Nothing is open on what is known. A person can still show the facts one of these needs."}
+          {some ? `${some.covers} ${some.only}.` : strings ? `The rules name it: ${strings.covers}` : local ? `Agora found no dollar limit in state law for what ${who} buys, so its own code or policy says when a bid is needed.${lead ? " State law also opens these." : ""}` : exempt ? `The rules name it: ${exempt.covers}` : small ? `${small.covers}${total === null ? " Past that, one of the other ways has to fit." : ""}` : lead ? `From what Agora has read, ${who} needs at this amount a contract that is already in place for ${thing}, or facts that fit one of these.` : "Nothing is open on what is known. A person can still show the facts one of these needs."}
         </p>
         <div className={top.length ? box : "hidden"}>
           {top.map((f) => (

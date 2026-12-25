@@ -1,4 +1,4 @@
-// A government's buying rules, for /rules. GET ?state=&entity= gives its state's row from the 50-state research, and
+// A government's buying rules, for /rules. GET ?state=&entity= gives its state's row from the 50-state research, with &name= what the rules on file say about its limits, and
 // GET ?job= the result of a reading. POST starts one in the background: multipart { agency, state, text, file… } reads
 // what a person hands over, and JSON { find: true, agency, state, domain } searches for the published policy, which needs
 // an account. The text and the files are read in memory and not kept.
@@ -6,6 +6,8 @@
 import { NextResponse } from "next/server";
 import { ActionError } from "@/lib/actions";
 import { readBriefFiles } from "@/lib/brief-files";
+import { limitsFor } from "@/lib/buy-routes";
+import { peopleIn } from "@/lib/directory";
 import { currentScope } from "@/lib/db";
 import { modelOn } from "@/lib/llm";
 import { readJob, startJob } from "@/lib/parse-jobs";
@@ -14,13 +16,14 @@ import { FINDS_A_DAY, findPolicy, holdReading, POLICY_CHARS, readPolicy, spendFi
 import { withSession } from "@/lib/session";
 import { stateRule } from "@/lib/state-rules";
 import { UploadError, uploadForm } from "@/lib/uploads";
-import type { Policy } from "@/lib/types";
+import type { EntityType, Policy } from "@/lib/types";
 import { stateName } from "@/lib/vehicles";
 
 export const dynamic = "force-dynamic";
 export const maxDuration = 120;
 
 const FILES = 3;
+const ENTITIES: EntityType[] = ["municipality", "county", "school_district", "special_district", "state_agency", "higher_education", "tribal"];
 const failure = (err: unknown) => {
   if (err instanceof UploadError) return { error: err.message, code: err.code };
   if (err instanceof ParseError) return { error: err.message, code: 422 };
@@ -55,7 +58,11 @@ export const GET = withSession(
     }
     const r = stateRule(q.get("state") ?? "");
     if (!r) return NextResponse.json({ row: null });
-    return NextResponse.json({ row: { state: r.state, authority: q.get("entity") === "school_district" ? r.schools : r.local, quotes: r.quotes, formal_bid: r.formal_bid, source: r.threshold_source } });
+    const name = (q.get("name") ?? "").slice(0, 120);
+    const entity = ENTITIES.find((e) => e === q.get("entity")) ?? "municipality";
+    const state = q.get("state")!.toUpperCase();
+    const limits = name ? limitsFor({ state, name, entity, population: peopleIn({ name, state }) }, "") : null;
+    return NextResponse.json({ limits, row: { state: r.state, authority: q.get("entity") === "school_district" ? r.schools : r.local, quotes: r.quotes, formal_bid: r.formal_bid, source: r.threshold_source } });
   },
   { readOnly: true },
 );

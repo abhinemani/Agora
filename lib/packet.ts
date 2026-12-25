@@ -6,7 +6,8 @@
 
 import type { Results } from "./assistant";
 import { reliedOn, type FittedRoute } from "./buy-routes";
-import { rulesAt, rulesFor } from "./buying-rules";
+import { peopleIn } from "./directory";
+import { countUnread, rulesAt, rulesFor } from "./buying-rules";
 import { contractCheck } from "./contract-check";
 import { memoOf, memoText } from "./memo";
 import { packetKinds, paperworkTemplate, PAPERWORK_LABEL, priceBasis, routesChecked, type Paperwork, type PaperworkAuthor } from "./paperwork";
@@ -80,7 +81,7 @@ export async function buildPacket(db: Db, results: Results, found: Plan, author:
   const { request, buyer } = results;
   // The department only when the request names it: the offline reader also guesses one.
   const department = request.details?.department ? request.details.department : request.parsed.department && request.raw_text.toLowerCase().includes(request.parsed.department.toLowerCase()) ? request.parsed.department : null;
-  const rules = rulesFor(db, buyer);
+  const rules = rulesFor(db, buyer, results.limits);
   const facts = resultsFacts(results, found, rules, request.funding);
   const verdict = decide(facts);
   const plan = withQuote(found, request, facts.contract);
@@ -113,6 +114,7 @@ export async function buildPacket(db: Db, results: Results, found: Plan, author:
     entity: buyer?.entity_type ?? "municipality",
     row: row ? { state: row.state, authority: buyer!.entity_type === "school_district" ? row.schools : row.local, quotes: row.quotes, formal_bid: row.formal_bid, source: row.threshold_source } : null,
     total: verdict.total,
+    item: request.parsed.item,
     route: ways,
     program: held?.coop ?? facts.coop,
     funding: request.funding ?? null,
@@ -137,8 +139,8 @@ export async function buildPacket(db: Db, results: Results, found: Plan, author:
     },
     others: [...(theirs && facts.contract ? [{ label: facts.contract, why: `Not open to ${buyer?.name ?? "the agency"} yet. Purchasing decides whether to join${facts.total !== null ? `. Its price there is $${facts.total.toLocaleString("en-US")}` : ""}.` }] : []), ...resultsOthers(results, plan, verdict)],
     map,
-    relied: buyer ? reliedOn({ state: buyer.state, name: buyer.name, entity: buyer.entity_type }, request.parsed.item, verdict.total, ways) : null,
-    quotes_needed: rules.policy && rules.assumed?.includes("count") ? null : rulesAt(rules, verdict.total).quotes_required,
+    relied: buyer ? reliedOn({ state: buyer.state, name: buyer.name, entity: buyer.entity_type, population: peopleIn(buyer) }, request.parsed.item, verdict.total, ways) : null,
+    quotes_needed: countUnread(rules, verdict.total) ? null : rulesAt(rules, verdict.total).quotes_required,
     price_basis: priceBasis(results, plan),
     looked: routesChecked(results).map((s) => s.replace(/^\s*- /, "")),
     rules_basis: verdict.rule_basis,

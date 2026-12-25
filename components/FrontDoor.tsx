@@ -845,7 +845,7 @@ function OffRampPanel({
         </div>
       </div>
       <p className="border-t border-base-lighter px-4 py-2.5 text-ui-3xs text-base-dark">
-        {!ctx || ctx.rules.basis === "typical" ? "The limits shown are typical ones; the agency's own may differ." : ctx.rules.basis === "demo" ? "The limits are a demo set for a fictional agency." : "The limits are this agency's own."}{" "}
+        {ctx?.rules.basis === "typical" && ctx.rules.limits?.steps.length ? `The bid limit is ${ctx.rules.limits.name}'s. The rest are typical ones, and the agency's own may be stricter.` : !ctx || ctx.rules.basis === "typical" ? "The limits shown are typical ones; the agency's own may differ." : ctx.rules.basis === "demo" ? "The limits are a demo set for a fictional agency." : "The limits are this agency's own."}{" "}
         {ctx?.rule ? `State rules are research findings from ${ctx.rule.researched}, not legal advice.` : "Select an agency to see its state's rules on quotes and formal bids."}
       </p>
     </section>

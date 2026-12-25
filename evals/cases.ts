@@ -70,6 +70,7 @@ import { orientation, readScan, type ScanReading } from "../lib/doc-ocr";
 import { readPriceSheet } from "../lib/price-sheets";
 import { stubModel } from "../lib/llm";
 import type { ShopperText } from "../lib/shopper-ai";
+import { RULE_LIMIT_CASES } from "./rule-limits";
 
 // ------------------------------------------------------------------ fixtures
 
@@ -437,6 +438,7 @@ const draftParts = (user: string) => ({
 // ------------------------------------------------------------------ the cases
 
 export const CASES: Case[] = [
+  ...RULE_LIMIT_CASES,
   // ---- Reading a request
   {
     id: "request.guard.logged",
@@ -1803,7 +1805,7 @@ export const CASES: Case[] = [
       is<Routes>("Dallas's own code asks for three quotes at $40,000", (v) => Boolean(v.dallasChair["da-quotes"]) && v.dallasChair["da-quotes"] !== "closed" && v.dallasChair["da-minor"] !== "open"),
       is<Routes>("an Indiana county's roof goes by quotes up to $300,000", (v) => v.indianaRoof["in-works-300"] === "open" && v.indianaRoof["in-small-quotes"] === "closed"),
       is<Routes>("a Wisconsin city bids a $30,000 paving job and only gives notice of a $40,000 roof", (v) => v.wisPaving["wic-works-2"] === "closed" && v.wisPaving["wic-road-2"] === "closed" && v.wisRoof["wic-works-2"] === "open"),
-      is<Routes>("Wisconsin's limit for goods opens a chair to counties, and to a town but never simply to a city", (v) => v.wisCounty["wik-small-2"] === "open" && v.wisChair["wi-t-small-1"] === "if"),
+      is<Routes>("Wisconsin's limit for goods opens a chair to counties, and to a town but never simply to a city", (v) => v.wisCounty["wik-small-2"] === "open" && v.wisChair["wi-t-small-1"] === "closed"),
       is<Routes>("an Illinois county's $35,000 limit for software beats its $30,000 one", (v) => v.illinoisSoftware["ilk-software"] === "open" && v.illinoisSoftware["ilk-small"] === "closed"),
       is<Routes>("New Mexico buys a $15,000 chair order directly, and bids a used truck at that price", (v) => v.newMexico["nm-small-direct"] === "open" && v.nmTruck["nm-small-used"] === "closed" && v.nmTruck["nm-small-direct"] === "closed"),
       is<Routes>("a New Hampshire county past $10,000 needs a bid or its commissioners' vote", (v) => v.granite["nhk-small"] === "closed" && v.granite["nhk-waiver"] === "if"),

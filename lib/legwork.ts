@@ -36,13 +36,13 @@ export interface LegworkFacts {
   purchasing?: "waiting" | "answered" | null;
 }
 
-export function legwork(v: Pick<Verdict, "kind" | "cover" | "total" | "join">, f: LegworkFacts): Legwork {
+export function legwork(v: Pick<Verdict, "kind" | "cover" | "total" | "join"> & { sure?: boolean }, f: LegworkFacts): Legwork {
   const found = v.cover === "open" ? "Found the contract" : v.cover === "join" ? "Found a contract that fits" : "Checked the contracts";
-  const done = [found, f.agency ? "Checked the agency's buying rules" : "Checked typical buying rules"];
+  const done = [found, f.agency ? v.sure === false ? "Checked the rules on file" : "Checked the agency's buying rules" : "Checked typical buying rules"];
   return { done, papers: packetKinds(v).map((kind) => ({ kind, label: PAPERWORK_LABEL[kind] })), step: nextStep(v, f) };
 }
 
-function nextStep(v: Pick<Verdict, "kind" | "cover" | "total">, f: LegworkFacts): NextStep {
+function nextStep(v: Pick<Verdict, "kind" | "cover" | "total"> & { sure?: boolean }, f: LegworkFacts): NextStep {
   if (f.purchasing) return { to: "packet", title: f.purchasing === "waiting" ? "Wait for purchasing's answer" : "Read purchasing's answer", label: "Open the packet" };
   if (f.settled === false) return { to: "confirm", title: "Confirm it's the right item", label: "Check the item" };
   if (v.kind === "quotes") {
@@ -51,8 +51,8 @@ function nextStep(v: Pick<Verdict, "kind" | "cover" | "total">, f: LegworkFacts)
   }
   if (v.kind !== "staff") return { to: "send", title: "Send it to purchasing", label: "Review and send" };
   if (f.computed) return { to: "packet", title: `Ask ${f.supplier ?? "the supplier"} to confirm the price before ordering`, label: "Open the packet" };
-  if (f.order === "cart") return { to: "cart", title: "Place the order", label: "Put it in the cart" };
+  if (f.order === "cart") return { to: "cart", title: v.sure === false ? "Check the agency's own limit, then order" : "Place the order", label: "Put it in the cart" };
   if (!f.agency) return { to: "agency", title: "Say which agency is buying", label: "Select the agency" };
   if (f.order === "site") return { to: "site", title: `Order it on ${f.site ?? "the program"}'s site`, label: `Go to ${f.site ?? "the site"}` };
-  return { to: "packet", title: "Place the order", label: "Open the packet" };
+  return { to: "packet", title: v.sure === false ? "Check the agency's own limit, then order" : "Place the order", label: "Open the packet" };
 }

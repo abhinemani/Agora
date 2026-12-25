@@ -8,6 +8,7 @@ import { RouteList } from "@/components/RouteList";
 import { Ladder } from "@/components/RulesExplorer";
 import { localGov, missingFor, ROUTES_READ_ON, routesOf } from "@/lib/buy-routes";
 import { rulesFor } from "@/lib/buying-rules";
+import { peopleIn } from "@/lib/directory";
 import { EXAMPLES } from "@/lib/examples";
 import { theGov } from "@/lib/route-words";
 import { stateRule } from "@/lib/state-rules";
@@ -56,7 +57,7 @@ export default async function GovPage({ params, searchParams }: Props) {
         <h1 className="mt-2 font-heading text-heading-xl font-bold leading-tight text-ink">What {who} can buy without a bid</h1>
       </header>
       <AskRules action={`/rules/${state.toLowerCase()}/${gov}`} who={who} item={item} cost={cost} />
-      <RouteList routes={[...own, ...fromState]} item={item} total={total} who={who} heading="Ways to buy without a bid" />
+      <RouteList routes={[...own, ...fromState]} item={item} total={total} who={who} gov={{ name: g.agency, state: g.state, entity: g.entity, population: peopleIn({ name: g.agency, state: g.state }) }} heading="Ways to buy without a bid" />
       {item && (
         <p className="text-body-sm text-ink">
           <Link href={`/?${new URLSearchParams({ q: item, for: g.agency, state: g.state })}`} className="inline-flex min-h-[52px] items-center bg-primary px-5 text-ui-xs font-bold text-white no-underline hover:bg-primary-dark">

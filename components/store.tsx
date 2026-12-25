@@ -21,8 +21,11 @@ interface Store {
   llm: boolean;
   /** The signed-in account, or null. Searching and the shopper's tools work without one. */
   user: Account | null;
-  /** Open the sign-in dialog. `reason` finishes the sentence "Sign in or create a free account to ...". */
+  /** Open the sign-in dialog. `reason` finishes the sentence "Create a free account to ...". */
   askToSignIn: (reason?: string) => void;
+  /** What to tell someone who just made an account, until they close it. */
+  welcome: string | null;
+  setWelcome: (text: string | null) => void;
   signOut: () => Promise<void>;
   role: Role;
   setRole: (r: Role) => void;
@@ -39,6 +42,7 @@ interface Store {
 
 /** What the sign-in dialog needs: why it opened, and what to do when it closes. */
 export interface AuthPrompt {
+  /** Finishes "Create a free account to ...". Empty when they opened it themselves. */
   reason: string;
   done: (signedIn: boolean) => void;
 }
@@ -46,10 +50,14 @@ export interface AuthPrompt {
 const Ctx = createContext<Store | null>(null);
 const AuthCtx = createContext<{ prompt: AuthPrompt | null; finish: (signedIn: boolean) => Promise<void> } | null>(null);
 
-class NeedsAccount extends Error {}
+class NeedsAccount extends Error {
+  constructor(message: string, readonly to: string) {
+    super(message);
+  }
+}
 
 /** A response's JSON, or a message a person can act on when a proxy or a crash answered with something else. */
-export async function readJson(res: Response): Promise<{ result?: unknown; error?: string; needs_account?: boolean; job?: string; status?: string }> {
+export async function readJson(res: Response): Promise<{ result?: unknown; error?: string; needs_account?: boolean; to?: string; job?: string; status?: string }> {
   try {
     return await res.json();
   } catch {
@@ -60,7 +68,7 @@ export async function readJson(res: Response): Promise<{ result?: unknown; error
 export async function post<T>(url: string, body: unknown): Promise<T> {
   const res = await fetch(url, { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify(body) });
   const json = await readJson(res);
-  if (res.status === 401 && json.needs_account) throw new NeedsAccount(json.error);
+  if (res.status === 401 && json.needs_account) throw new NeedsAccount(json.error ?? "Sign in first.", json.to ?? "");
   if (!res.ok) throw new Error(json.error ?? "Something went wrong");
   return json.result as T;
 }
@@ -75,6 +83,7 @@ export function StoreProvider({ children }: { children: React.ReactNode }) {
   const [ledgerOpen, setLedgerOpenState] = useState(false);
   const [seen, setSeen] = useState<number | null>(null);
   const [showEarn, setShowEarnState] = useState(false);
+  const [welcome, setWelcome] = useState<string | null>(null);
   const promptRef = useRef<AuthPrompt | null>(null);
 
   const refresh = useCallback(async () => {
@@ -142,7 +151,7 @@ export function StoreProvider({ children }: { children: React.ReactNode }) {
       } catch (e) {
         if (!(e instanceof NeedsAccount)) throw e;
         // The step needs an account: ask, then carry on with what the person was doing.
-        if (!(await signInFirst(e.message))) throw new Error(e.message);
+        if (!(await signInFirst(e.to))) throw new Error(e.message);
         result = await post<T>("/api/act", { action, ...args });
       }
       await refresh();
@@ -151,7 +160,7 @@ export function StoreProvider({ children }: { children: React.ReactNode }) {
     [refresh, signInFirst],
   );
 
-  const askToSignIn = useCallback((reason?: string) => void signInFirst(reason ? `Sign in or create a free account to ${reason}.` : ""), [signInFirst]);
+  const askToSignIn = useCallback((reason?: string) => void signInFirst(reason ?? ""), [signInFirst]);
 
   const signOut = useCallback(async () => {
     await fetch("/api/auth", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ op: "signout" }) });
@@ -173,7 +182,7 @@ export function StoreProvider({ children }: { children: React.ReactNode }) {
   const fresh = db && seen !== null ? Math.max(0, db.revenue.length - seen) : 0;
 
   return (
-    <Ctx.Provider value={{ db, ops, llm, user, askToSignIn, signOut, role, setRole, refresh, act, ledgerOpen, setLedgerOpen, fresh, showEarn, setShowEarn }}>
+    <Ctx.Provider value={{ db, ops, llm, user, askToSignIn, welcome, setWelcome, signOut, role, setRole, refresh, act, ledgerOpen, setLedgerOpen, fresh, showEarn, setShowEarn }}>
       <AuthCtx.Provider value={{ prompt, finish }}>{children}</AuthCtx.Provider>
     </Ctx.Provider>
   );

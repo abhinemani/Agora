@@ -1,14 +1,18 @@
 "use client";
 
 import Link from "next/link";
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { Mark } from "@/components/blueprint";
 import { useStore } from "@/components/store";
+import { wayBack, wayBackLabel } from "@/lib/way-back";
 import { ErrorNote } from "@/components/ui";
 
 /** Where the password-reset link lands: choose a new password. The link works once and lasts an hour. */
 export default function Reset() {
   const { refresh } = useStore();
+  // The page they were on when they asked for this link.
+  const [next, setNext] = useState<string | null>(null);
+  useEffect(() => setNext(wayBack(new URLSearchParams(window.location.search).get("next"))), []);
   const [password, setPassword] = useState("");
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState<string | null>(null);
@@ -40,8 +44,8 @@ export default function Reset() {
       {done ? (
         <div className="space-y-3 px-5 py-5">
           <p className="text-sm text-ink">You're signed in with your new password. Any other browsers that were signed in to this account have been signed out.</p>
-          <Link href="/" className="inline-flex min-h-[44px] items-center text-ui-xs font-bold text-primary hover:text-primary-dark">
-            Go to search →
+          <Link href={next ?? "/"} className="inline-flex min-h-[44px] items-center justify-center rounded-md bg-primary px-5 text-ui-xs font-bold text-white hover:bg-primary-dark">
+            {wayBackLabel(next)}
           </Link>
         </div>
       ) : (

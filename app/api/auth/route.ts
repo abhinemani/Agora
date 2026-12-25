@@ -1,7 +1,7 @@
 // Accounts: POST { op: "signup" | "signin" | "signout" | "verify" | "resend" | "forgot" | "reset" | "delete", ... }. The session travels in an HttpOnly cookie.
 
 import { NextResponse } from "next/server";
-import { AuthError, deleteUser, endSession, resetPassword, SESSION_COOKIE, sessionCookie, signIn, signUp, startSession, userByEmail, verifyEmail, type User } from "@/lib/auth";
+import { AccountExists, AuthError, deleteUser, endSession, resetPassword, SESSION_COOKIE, sessionCookie, signIn, signUp, startSession, userByEmail, verifyEmail, type User } from "@/lib/auth";
 import { sendReset, sendVerification } from "@/lib/notify";
 import { currentScope, getDb } from "@/lib/db";
 import { adoptVisitorCarts, forgetAccount } from "@/lib/actions";
@@ -34,12 +34,12 @@ export const POST = withSession(async (req: Request) => {
     }
     if (body.op === "forgot") {
       // The same answer whether or not there's an account, so the form doesn't reveal who has one.
-      await sendReset(await userByEmail(body.email), req);
+      await sendReset(await userByEmail(body.email), req, body.next);
       return NextResponse.json({ result: { ok: true } });
     }
     if (body.op === "resend") {
       if (!s.user) return NextResponse.json({ error: "Sign in first." }, { status: 401 });
-      return NextResponse.json({ result: { sent: await sendVerification(s.user, req) } });
+      return NextResponse.json({ result: { sent: await sendVerification(s.user, req, body.next) } });
     }
     if (body.op === "verify") {
       const user = await verifyEmail(body.token);
@@ -48,15 +48,32 @@ export const POST = withSession(async (req: Request) => {
     }
     if (body.op !== "signup" && body.op !== "signin" && body.op !== "reset") return NextResponse.json({ error: "Unknown request." }, { status: 400 });
     // A new account starts with the agency already chosen in this browser, if there is one.
-    const user = body.op === "signup" ? await signUp({ ...body, agency: s.buyer }) : body.op === "reset" ? await resetPassword(body.token, body.password) : await signIn(body);
+    let created = body.op === "signup";
+    let user: User;
+    if (body.op === "reset") user = await resetPassword(body.token, body.password);
+    else if (body.op === "signin") user = await signIn(body);
+    else
+      try {
+        user = await signUp({ ...body, agency: s.buyer });
+      } catch (err) {
+        if (!(err instanceof AccountExists)) throw err;
+        // They already have an account. The right password signs them in; a wrong one counts as a failed sign-in.
+        try {
+          user = await signIn(body);
+          created = false;
+        } catch (e) {
+          if (!(e instanceof AuthError)) throw e;
+          return NextResponse.json({ error: `There's already an account for that email. ${e.message}`, exists: true }, { status: 400 });
+        }
+      }
     s.user = user;
-    const emailed = body.op === "signup" ? await sendVerification(user, req) : false;
+    const emailed = created ? await sendVerification(user, req, body.next) : false;
     if (!s.buyer && user.agency) s.buyer = user.agency;
     // Searches made in this browser before signing in now belong to the account.
     for (const r of getDb().requests) if (r.owner === `v:${s.visitor}`) r.owner = user.id;
     // So does the cart they filled, merged into any the account already has open.
     if (s.visitor) adoptVisitorCarts(s.visitor, user.id);
-    const res = NextResponse.json({ result: { user: view(user), emailed } });
+    const res = NextResponse.json({ result: { user: view(user), created, emailed } });
     res.headers.append("set-cookie", sessionCookie(await startSession(user.id)));
     return res;
   } catch (err) {

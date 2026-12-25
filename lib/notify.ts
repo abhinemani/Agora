@@ -5,28 +5,32 @@
 
 import { issueToken, mayEmail, staffAt, userById, type User } from "./auth";
 import { appUrl, sendEmail } from "./email";
+import { wayBack } from "./way-back";
+
+/** The page to go back to, as the end of an emailed link. */
+const back = (path: unknown) => (wayBack(path) ? `&next=${encodeURIComponent(path as string)}` : "");
 
 /** Send the "confirm your email" link. False when it wasn't sent (no email service, or too many in the last hour). */
-export async function sendVerification(user: User, req?: Request): Promise<boolean> {
+export async function sendVerification(user: User, req?: Request, next?: unknown): Promise<boolean> {
   if (user.verified || !mayEmail(user.email)) return false;
   const token = await issueToken(user.id, "verify");
   return sendEmail({
     to: user.email,
     subject: "Confirm your email for Agora",
     lines: [`Hello ${user.name},`, "Thanks for creating an Agora account. Confirm this is your email address, so we can send you approval notices and help you back in if you forget your password.", "The link works once and lasts three days."],
-    action: { label: "Confirm my email", url: `${appUrl(req)}/verify?token=${token}` },
+    action: { label: "Confirm my email", url: `${appUrl(req)}/verify?token=${token}${back(next)}` },
   });
 }
 
 /** Send a password-reset link. Says nothing to the caller about whether the account exists. */
-export async function sendReset(user: User | null, req?: Request): Promise<void> {
+export async function sendReset(user: User | null, req?: Request, next?: unknown): Promise<void> {
   if (!user || !mayEmail(user.email)) return;
   const token = await issueToken(user.id, "reset");
   await sendEmail({
     to: user.email,
     subject: "Reset your Agora password",
     lines: [`Hello ${user.name},`, "Someone asked to reset the password for this Agora account. If it was you, choose a new password with the link below.", "The link works once and lasts one hour. If you didn't ask for this, you can ignore this message and your password stays as it is."],
-    action: { label: "Choose a new password", url: `${appUrl(req)}/reset?token=${token}` },
+    action: { label: "Choose a new password", url: `${appUrl(req)}/reset?token=${token}${back(next)}` },
   });
 }
 

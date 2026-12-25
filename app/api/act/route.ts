@@ -65,7 +65,7 @@ const handlers: Record<ActionName, Handler> = {
   addCatalogToCart: (b) => A.addCatalogToCart(b),
   updateCartLine: (b) => A.updateCartLine(b),
   handoffCart: (b) => A.handoffCart(b),
-  submitCart: () => A.submitCart(),
+  submitCart: (b) => A.submitCart(b),
   approveCart: (b) => A.approveCart(b.cartId),
   rejectCart: (b) => A.rejectCart(b),
   reviseCart: (b) => A.reviseCart(b.cartId),
@@ -119,6 +119,7 @@ const handlers: Record<ActionName, Handler> = {
 const OPEN = new Set(["createRequest", "writeUp", "setFunding", "purchasePacket", "sharedPacket", "quoteRound", "supplierQuote", "answerQuote", "checkContract", "contractFees", "setPreference", "setBuyer", "clearBuyer", "getResults", "judgeResultProducts", "confirmItems", "confirmPick", "pickOffering", "editItems", "shopperBrief", "askShopper", "draftPaperwork", "addToCart", "addCatalogToCart", "updateCartLine", "dive", "diveCompare", "contractsToAsk", "askContract", "briefContract", "rateAnswer"]);
 // Everything else needs a signed-in person. The phrase finishes "Sign in or create a free account to ...".
 const WHY: [RegExp, string][] = [
+  [/^claim/, "claim this storefront"],
   [/cart/i, "check out or hand off this cart. Your cart comes with you"],
   [/order/i, "place and track orders"],
   [/rules/i, "set an agency's buying rules"],

@@ -84,7 +84,7 @@ export function Shopper({ results, requestId, onChanged, options, children }: { 
   const listings = db?.listings ?? [];
   const addOns = useMemo(() => shopperAddOns(listings, results, chosen), [listings, results, chosen]);
   const plan = useMemo(
-    () => buildPlan({ results, listings, rules: rulesFor(db ?? { agency_settings: [] }, results.buyer), selection: sel }),
+    () => buildPlan({ results, listings, rules: rulesFor(db ?? { agency_settings: [] }, results.buyer, results.limits), selection: sel }),
     [results, listings, db, sel],
   );
 
@@ -729,7 +729,7 @@ function AskBox({ plan, requestId, enabled, supplier }: { plan: Plan; requestId:
 /** Documents drafted from the purchase file. The requester edits, then copies or downloads; nothing is sent from here. */
 function PaperworkCard({ plan, results, requestId }: { plan: Plan; results: Results; requestId: string }) {
   const { db, act } = useStore();
-  const verdict = resultsVerdict(results, plan, rulesFor(db ?? { agency_settings: [] }, results.buyer), db?.requests.find((r) => r.id === requestId)?.funding);
+  const verdict = resultsVerdict(results, plan, rulesFor(db ?? { agency_settings: [] }, results.buyer, results.limits), db?.requests.find((r) => r.id === requestId)?.funding);
   const [doc, setDoc] = useState<Paperwork | null>(null);
   const [text, setText] = useState("");
   const [busy, setBusy] = useState<PaperworkKind | null>(null);

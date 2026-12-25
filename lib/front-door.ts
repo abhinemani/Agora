@@ -65,7 +65,9 @@ export function offRamp(state: Pick<DiveState, "matched" | "pay_range" | "by_quo
   const lowest = total && total.max > total.min ? "The lowest total" : "The total";
   const limit = offContractLimit(rules);
   const who = rulesOwner(rules);
-  if (!total || total.min < rules.bid_threshold)
+  // The state's own bid limit stands in where the government's rules haven't been read (lib/buying-rules.ts).
+  const law = rules.basis === "typical" && rules.limits?.steps.length ? rules.limits.name : null;
+  if (!total || bandFor(total.min, rules, false).band !== "formal")
     return {
       total,
       recommended: "informal_quotes",
@@ -79,7 +81,7 @@ export function offRamp(state: Pick<DiveState, "matched" | "pay_range" | "by_quo
   return {
     total,
     recommended: "solicitation",
-    because: `${total.max > total.min ? "Even the lowest total" : "The total"}, ${usd(total.min)}, is at or over ${usd(rules.bid_threshold)}, where ${who} requires a formal bid, and no contract open to this agency prices it by quote.`,
+    because: `${total.max > total.min ? "Even the lowest total" : "The total"}, ${usd(total.min)}, is ${rules.above?.bid ? "over" : "at or over"} ${usd(rules.bid_threshold)}, where ${law ?? who} requires a formal bid, and no contract open to this agency prices it by quote.`,
     loud,
   };
 }

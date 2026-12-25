@@ -1346,12 +1346,12 @@
    "quote": "the governing body of any city of the second class or incorporated town may provide by ordinance the procedure for making all purchases",
    "cite": "Ark. Code 14-58-303(b)(1)(B)",
    "source": {
-    "label": "Arkansas Legislative Audit, Prep for Audit for municipalities, reproducing the Arkansas Code",
-    "url": "https://arklegaudit.gov/docs/Prep_For_Audit.pdf",
-    "dated": "December 9, 2025 edition"
+    "label": "Arkansas Code, printed by Arkansas Legislative Audit",
+    "url": "https://arklegaudit.gov/docs/Compliance_Report_Ark_Code_Ann_014-58-101.pdf",
+    "dated": "December 7, 2026"
    },
    "how": "official",
-   "asks": "This section states no dollar limit for these places and doesn't say what applies when there is no ordinance, so ask the city attorney. Construction has its own law, section 22-9-203, which Agora has not read."
+   "asks": "This section states no dollar limit for these places and doesn't say what applies when there is no ordinance, so ask the city attorney. Building work has its own law, § 22-9-203, which has its own record here."
   },
   {
    "id": "arc-waiver",
@@ -1389,12 +1389,12 @@
    "quote": "The governing body by resolution may waive the requirements of competitive bidding in exceptional situations where this procedure is deemed not feasible or practical",
    "cite": "Ark. Code 14-58-303(b)(2)(B)",
    "source": {
-    "label": "Arkansas Legislative Audit, Prep for Audit for municipalities, reproducing the Arkansas Code",
-    "url": "https://arklegaudit.gov/docs/Prep_For_Audit.pdf",
-    "dated": "December 9, 2025 edition"
+    "label": "Arkansas Code, printed by Arkansas Legislative Audit",
+    "url": "https://arklegaudit.gov/docs/Compliance_Report_Ark_Code_Ann_014-58-101.pdf",
+    "dated": "December 7, 2026"
    },
    "how": "official",
-   "asks": "The text gives no list of what counts as exceptional. Construction has its own law, section 22-9-203, which Agora has not read."
+   "asks": "The text gives no list of what counts as exceptional. Building work has its own law, § 22-9-203, which has its own record here."
   },
   {
    "id": "ark-small",
@@ -2039,7 +2039,13 @@
    "min": null,
    "max": null,
    "only": null,
-   "conditions": [],
+   "conditions": [
+    {
+     "text": "The quorum court must have authorized it by resolution.",
+     "quote": "if the quorum court has approved by resolution",
+     "cite": "Ark. Code § 14-22-106(21)"
+    }
+   ],
    "limits": [
     {
      "text": "An association counts at any level of government.",
@@ -53265,7 +53271,7 @@
    "only": null,
    "conditions": [
     {
-     "text": "This holds whatever a private act, charter or general law says about bids.",
+     "text": "The law names private acts, charters and general laws that call for bids. None of them stands in the way.",
      "quote": "without public advertisement or competitive soliciting, under the provisions of contracts or price agreements entered into by the central procurement office.",
      "cite": "T.C.A. § 12-3-1201(b), as enacted in 2013"
     }
@@ -53331,7 +53337,7 @@
    "only": null,
    "conditions": [
     {
-     "text": "The county orders and pays on its own, without the government that made the contract.",
+     "text": "The county deals with the supplier itself for orders, payment and returns.",
      "quote": "shall directly handle payment, refunds, returns,",
      "cite": "T.C.A. § 12-3-1203(c)(1), as enacted in 2013"
     }

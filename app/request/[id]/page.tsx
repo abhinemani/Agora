@@ -130,7 +130,7 @@ export default function RequestResults() {
   const dateOf = (d: string) => new Date(d).toLocaleDateString("en-US", { month: "long", year: "numeric" });
 
   // One verdict on the request, from the same plan and rules the recommended route and the packet use.
-  const rules = rulesFor(db, results?.buyer);
+  const rules = rulesFor(db, results?.buyer, results?.limits);
   const plan = results ? buildPlan({ results, listings: db.listings, rules, selection: defaultSelection(results, request) }) : null;
   const facts = results && plan ? resultsFacts(results, plan, rules, request.funding) : null;
   const verdict = facts && decide(facts);

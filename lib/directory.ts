@@ -105,6 +105,15 @@ export function getGovernment(id: string | undefined | null): DirectoryGovernmen
   return r ? toGovernment(r) : null;
 }
 
+/** How many people a government serves: as the buyer gave it, or as the directory has it under the same kind of name. */
+export function peopleIn(buyer: Pick<Buyer, "name" | "state" | "domain" | "directory_id"> & { population?: number | null }): number | null {
+  if (buyer.population) return buyer.population;
+  const g = findGovernment(buyer);
+  // Wisconsin has a City of Middleton and a Town of Middleton: only the one that was named counts.
+  const kind = (n: string) => /^(city|town|village|borough|township|county) of |\b(county|township|borough)$/i.exec(n)?.[0].toLowerCase().trim() ?? "";
+  return g && (!kind(buyer.name) || !kind(g.name) || kind(buyer.name) === kind(g.name)) ? (g.population ?? null) : null;
+}
+
 /** The directory's record for this agency: by its directory id, then its website, then its name within its state. */
 export function findGovernment(buyer: Pick<Buyer, "name" | "state" | "domain" | "directory_id">): DirectoryGovernment | null {
   const idx = load();

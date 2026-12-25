@@ -6,7 +6,7 @@ import { DirectorySearch } from "./DirectorySearch";
 import { Feedback } from "./Feedback";
 import { useStore } from "./store";
 import { Alert, Button, Card, Checkbox, ErrorNote, Loading } from "./ui";
-import { fromPhrase, reaches, ruleSetOf, rulesFor, rulesOwner } from "@/lib/buying-rules";
+import { fromPhrase, reaches, ruleSetOf, rulesFor, rulesOwner, type ItemLimits } from "@/lib/buying-rules";
 import { LOCAL_POLICIES } from "@/lib/local-rules";
 import { LAYER_LABEL, ruleMap, ruleSteps, type LayerId, type LineStatus, type RuleLine, type RuleMap, type StateRow, type Step } from "@/lib/rule-map";
 import type { Buyer, Policy } from "@/lib/types";
@@ -35,6 +35,7 @@ export function RulesExplorer() {
   const [coop, setCoop] = useState(true);
   const [grant, setGrant] = useState(false);
   const [row, setRow] = useState<StateRow | null>(null);
+  const [limits, setLimits] = useState<ItemLimits | null>(null);
   const [reading, setReading] = useState<Reading | null>(null);
   const [keep, setKeep] = useState<Set<string>>(new Set());
   const [ready, setReady] = useState(false);
@@ -62,18 +63,19 @@ export function RulesExplorer() {
   useEffect(() => {
     let live = true;
     setRow(null);
-    fetch(`/api/rules?state=${who.state}&entity=${who.entity_type}`)
+    setLimits(null);
+    fetch(`/api/rules?${new URLSearchParams({ state: who.state, entity: who.entity_type, name: who.name })}`)
       .then((r) => r.json())
-      .then((j) => live && setRow(j.row ?? null))
+      .then((j) => live && (setRow(j.row ?? null), setLimits(j.limits ?? null)))
       .catch(() => {});
     return () => void (live = false);
-  }, [who.state, who.entity_type]);
+  }, [who.state, who.entity_type, who.name]);
 
   const mine = reading && reading.policy.agency === who.name && reading.policy.state === who.state ? reading : null;
   const rules = useMemo(() => {
     if (mine) return ruleSetOf({ ...mine.policy, rules: mine.policy.rules.filter((r) => keep.has(r.id)) }, "agency");
-    return rulesFor(db ?? { agency_settings: [] }, who);
-  }, [mine, keep, db, who.name, who.state]); // eslint-disable-line react-hooks/exhaustive-deps
+    return rulesFor(db ?? { agency_settings: [] }, who, limits);
+  }, [mine, keep, db, who.name, who.state, limits]); // eslint-disable-line react-hooks/exhaustive-deps
   const map = ruleMap({ rules, state: who.state, entity: who.entity_type, row, total: sum, route: coop ? "coop" : "open_market", funding: grant ? "yes" : "no" });
   const pick = (w: Who) => (setPicked(w), setReading(null), setChoosing(false));
   const typical = rules.basis === "typical";
@@ -187,7 +189,7 @@ function Answer({ who, map, sum, typical }: { who: Who; map: RuleMap; sum: numbe
         <dt className="text-ui-2xs text-onbrand-soft">{map.vote ? "Takes a vote of" : "Who approves"}</dt>
         <dd className="text-body-md font-bold text-onbrand">{map.approver_known ? map.approver : "Not found yet. Ask purchasing."}</dd>
       </dl>
-      {typical && <p className="mt-4 text-ui-2xs text-onbrand">These are typical amounts. Agora hasn&apos;t read {who.name}&apos;s policy yet.</p>}
+      {typical && <p className="mt-4 text-ui-2xs text-onbrand">{map.lines.some((l) => l.id === "state-limit") ? "State law sets the bid limit here, and typical amounts fill in the rest. " : "These are typical amounts. "}Agora hasn&apos;t read {who.name}&apos;s policy yet.</p>}
     </section>
   );
 }

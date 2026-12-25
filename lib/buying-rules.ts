@@ -1,6 +1,7 @@
 // An agency's buying rules: how large a purchase staff can make on their own, when quotes are needed, when it goes
 // to a formal bid, and who approves at each step. The agency's own rules decide the route. The state's rule is
-// compared with them and shown as a warning where the agency's looks looser (stateCheck); it never changes the route.
+// compared with them and shown as a warning where the agency's looks looser (stateCheck). Where nobody has read or set the
+// agency's rules, the state's limits come before any typical figure (withLimits), and the answer says what is unread.
 //
 // An agency that sets its own in /procurement/setup, or takes them from its policy on /rules, uses those. The fictional
 // agencies carry a demo set. Seven real governments have rules read from their own documents (lib/local-rules.ts), with
@@ -8,6 +9,7 @@
 // as one. Client-safe.
 
 import { heldPolicy } from "./local-rules";
+import { kindOfThing } from "./things";
 import type { AgencySettings, Buyer, BuyingRules, Db, EntityType, Policy, PolicyRule } from "./types";
 
 export type RulesBasis = "agency" | "demo" | "read" | "typical";
@@ -24,6 +26,43 @@ export interface RuleSet extends BuyingRules {
   policy?: Policy;
   /** The figures the policy doesn't give, where a typical one stands in. */
   assumed?: Threshold[];
+  /** What the rules on file say about this very purchase (limitsFor in lib/buy-routes.ts), already worked into the figures. */
+  limits?: ItemLimits;
+}
+
+/** One size of purchase, up to `max`, and how many quotes it takes: 0 for none, "some" where the rule gives no number. */
+export interface LimitStep {
+  from: number | null;
+  max: number;
+  quotes: number | "some";
+  text: string;
+  cite: string;
+  quote: string | null;
+  label: string;
+  url: string;
+}
+export interface LimitLine {
+  why: string;
+  text: string;
+  cite: string;
+  quote: string | null;
+  label: string;
+  url: string;
+}
+/** What the rules say about buying one thing, by its size: a government's own where they treat the thing apart, or its
+ * state's where Agora hasn't read its own. Past the last step the law wants a formal bid. */
+export interface ItemLimits {
+  whose: "own" | "law";
+  /** "Alabama law", or the government. */
+  name: string;
+  steps: LimitStep[];
+  /** Nothing is left to check about whether these are the figures for this government. */
+  sure: boolean;
+  doubt: string | null;
+  /** The rule that keeps this thing out of small purchases, at any price. */
+  closed: LimitLine | null;
+  /** The rule that lets this thing be bought without a bid, by name. */
+  exempt: LimitLine | null;
 }
 
 /** The federal micro-purchase threshold Agora uses where an agency hasn't entered its own. Read at the source on December
@@ -34,6 +73,15 @@ export interface RuleSet extends BuyingRules {
 export const FEDERAL_MICRO_PURCHASE = 15_000;
 export const FEDERAL_NOTE =
   "$15,000 is the federal micro-purchase threshold (FAR 2.101, applied to grants by 2 CFR 200.1). An agency's own documented threshold applies where it is lower, and it can be entered in setup. Construction under federal wage rules ($2,000) and services under federal labor standards ($2,500) have lower limits.";
+
+/** The federal threshold for one thing. The definition the $15,000 comes from sets lower ones for construction under federal
+ * wage rules and services under federal labor standards, and those stand even where an agency's own figure is higher. */
+export function federalMicro(rules: BuyingRules, item: string): number | null {
+  const micro = rules.federal_micro_purchase;
+  if (micro === null) return null;
+  const kind = kindOfThing(item);
+  return kind === "building" ? Math.min(micro, 2_000) : kind === "service" ? Math.min(micro, 2_500) : micro;
+}
 
 const TYPICAL: BuyingRules = {
   quick_buy_limit: 10_000,
@@ -84,7 +132,34 @@ export function ruleSetOf(policy: Policy, basis: RulesBasis): RuleSet {
   return { ...rules, federal_micro_purchase: rules.federal_micro_purchase ?? FEDERAL_MICRO_PURCHASE, federal_assumed: rules.federal_micro_purchase == null, basis, agency: policy.agency, policy, assumed };
 }
 
-export function rulesFor(db: Pick<Db, "agency_settings">, buyer: (Pick<Buyer, "name"> & Partial<Pick<Buyer, "state">>) | null | undefined): RuleSet {
+/** The agency's rules, and with `limits` what they or its state's law say about the thing being bought. */
+export function rulesFor(db: Pick<Db, "agency_settings">, buyer: (Pick<Buyer, "name"> & Partial<Pick<Buyer, "state">>) | null | undefined, limits?: ItemLimits | null): RuleSet {
+  return withLimits(baseRules(db, buyer), limits ?? null);
+}
+
+/** Where a purchase stops being free of quotes, by the steps, and whether that figure itself is still free. */
+function freeUpTo(steps: LimitStep[]): number {
+  let at = 0;
+  for (const s of steps.filter((x) => x.quotes === 0).sort((a, b) => (a.from ?? 0) - (b.from ?? 0))) if ((s.from ?? 0) <= at + 1) at = Math.max(at, s.max);
+  return at;
+}
+/** A limit written as 29,999.99 starts the next rule at $30,000; one written as 30,000 starts it above that. */
+const edge = (max: number) => ({ from: max % 1 ? Math.ceil(max) : max, above: max % 1 === 0 });
+export const ceilingOf = (l: ItemLimits) => edge(Math.max(...l.steps.map((s) => s.max)));
+
+/** The limits on file ahead of the typical figures. Rules an agency set itself, and the demo's, stay as they are: the
+ * state's only warn there. A state that asks for no quotes doesn't mean the government doesn't, so the typical line for
+ * quotes stays wherever the state's is higher. */
+function withLimits(rules: RuleSet, limits: ItemLimits | null): RuleSet {
+  if (!limits || rules.basis === "agency" || rules.basis === "demo" || (rules.basis === "read") !== (limits.whose === "own")) return rules;
+  if (!limits.steps.length) return { ...rules, limits };
+  const bid = ceilingOf(limits);
+  const free = edge(freeUpTo(limits.steps));
+  const quotes = limits.whose === "law" && free.from > TYPICAL.quote_threshold ? { from: Math.min(TYPICAL.quote_threshold, bid.from), above: false } : free.from >= bid.from ? bid : free;
+  return { ...rules, limits, quick_buy_limit: quotes.from, quote_threshold: quotes.from, bid_threshold: bid.from, above: { quotes: quotes.above, bid: bid.above }, assumed: [] };
+}
+
+function baseRules(db: Pick<Db, "agency_settings">, buyer: (Pick<Buyer, "name"> & Partial<Pick<Buyer, "state">>) | null | undefined): RuleSet {
   const name = buyer?.name ?? null;
   const settings = name ? db.agency_settings.find((s: AgencySettings) => s.agency === name) : undefined;
   const own = settings?.rules_state && buyer?.state && settings.rules_state !== buyer.state ? undefined : settings?.rules;
@@ -139,8 +214,34 @@ export const ruleAt = (policy: Policy | undefined, kind: PolicyRule["kind"], tot
 
 /** The same rules, with the number of quotes a written policy asks for at this amount. */
 export function rulesAt(rules: RuleSet, total: number | null): RuleSet {
+  const step = stepAt(rules, total);
+  if (step && typeof step.quotes === "number" && step.quotes > 0) return { ...rules, quotes_required: step.quotes };
   const n = total === null ? null : ruleAt(rules.policy, "quotes", total)?.quotes;
   return n ? { ...rules, quotes_required: n } : rules;
+}
+
+/** The step an amount falls in. Where two cover it, the one that asks for less: either may be used. */
+export function stepAt(rules: RuleSet, total: number | null): LimitStep | null {
+  if (total === null || !rules.limits) return null;
+  const ask = (s: LimitStep) => (s.quotes === "some" ? 2.5 : s.quotes);
+  return rules.limits.steps.filter((s) => total >= (s.from ?? 0) && total <= s.max).sort((a, b) => ask(a) - ask(b))[0] ?? null;
+}
+/** Whether nobody has read how many quotes this amount takes, so a typical number stands in. */
+export const countUnread = (rules: RuleSet, total: number | null) => (rules.limits?.steps.length ? stepAt(rules, total)?.quotes === "some" : Boolean(rules.policy && rules.assumed?.includes("count")));
+
+/** The band by the limits on file for this thing. */
+function stepBand(total: number, rules: RuleSet): BandRule {
+  const { above, approvers } = rules;
+  const l = rules.limits!;
+  const step = stepAt(rules, total);
+  const said = (s: LimitStep) => `${s.text} (${s.cite})`;
+  const approver = rules.policy ? (ruleAt(rules.policy, "approval", total)?.who ?? "Purchasing") : null;
+  const last = l.steps.reduce((a, b) => (b.max > a.max ? b : a));
+  if (reaches(total, rules.bid_threshold, above?.bid)) return { band: "formal", text: `${l.name} stops short of this amount without a formal bid. ${said(last)}`, approver: approver ?? approvers.formal };
+  if (step && step.quotes !== 0) return { band: "quotes", text: said(step), approver: approver ?? approvers.quotes };
+  const law = said(step ?? last);
+  if (!reaches(total, rules.quote_threshold, above?.quotes)) return { band: "quick_buy", text: l.whose === "own" ? law : `${law} The government's own rules may ask for more.`, approver: approver ?? approvers.quick_buy };
+  return { band: "quotes", text: `${law} A typical agency asks for ${countWord(rules.quotes_required)} quotes from ${money(rules.quote_threshold)}.`, approver: approver ?? approvers.quotes };
 }
 
 /** The band by a written policy's own words, with the approver it names at that amount. */
@@ -156,7 +257,12 @@ function writtenBand(total: number, rules: RuleSet, onContract: boolean): BandRu
 }
 
 /** Which of the agency's bands an order falls in, and the rule that says so. */
-export function bandFor(total: number | null, rules: RuleSet, onContract: boolean): BandRule {
+export function bandFor(total: number | null, given: RuleSet, onContract: boolean): BandRule {
+  // A contract someone has bid already meets the state's bidding rule, so an order under one keeps the typical bands.
+  const rules: RuleSet = onContract && given.basis === "typical" && given.limits ? { ...given, ...TYPICAL, above: undefined, limits: undefined } : given;
+  if (rules.limits?.steps.length && total !== null && !onContract) return stepBand(total, rules);
+  if (rules.limits?.steps.length && total === null && rules.basis === "typical")
+    return { band: "quote_first", text: `The total decides. ${rules.limits.name} takes a formal bid at ${fromPhrase(rules.bid_threshold, rules.above?.bid)}, and the government's own rules may ask for quotes or a bid sooner.`, approver: rules.approvers.quotes };
   if (rules.policy && total !== null) return writtenBand(total, rules, onContract);
   const who = rulesOwner(rules);
   const { quick_buy_limit: quick, quote_threshold: quote, bid_threshold: bid, quotes_required: n } = rules;
@@ -210,7 +316,14 @@ const ANY_KIND = /\b(cit(y|ies)|municipal\w*|towns?|villages?|count(y|ies)|schoo
  * that clearly applies (a construction rule, another kind of government, an unverified figure). */
 export function stateFigure(text: string, entity: EntityType): number | null {
   const kind = entity === "county" || entity === "school_district" ? entity : "municipality";
-  for (const clause of text.split(";")) {
+  if (/^public improvements only/i.test(text)) return null;
+  // "Over $50,000 (over $100,000 for school districts)" and "$17,500 local units and $39,000 schools" give each its own.
+  const clauses = text.split(";").flatMap((c) => {
+    const inner = /\(([^)]*\$[^)]*)\)/.exec(c)?.[1];
+    if (kind === "school_district" && inner && KIND.school_district.test(inner)) return [inner];
+    return ANY_KIND.test(c) ? c.split(/\band (?=\$)/) : [c];
+  });
+  for (const clause of clauses) {
     if (SKIP.test(clause)) continue;
     if (ANY_KIND.test(clause) && !KIND[kind].test(clause)) continue;
     const m = clause.match(/\$([\d,]+(?:\.\d+)?)/);
@@ -225,7 +338,7 @@ export function stateFigure(text: string, entity: EntityType): number | null {
 export function stateCheck(rules: RuleSet, state: StateText | null, entity: EntityType): StateWarning[] {
   if (!state) return [];
   const out: StateWarning[] = [];
-  if (rules.basis === "read") return out; // The state's own text is compared line by line (lib/rule-map.ts).
+  if (rules.basis === "read" || (rules.basis === "typical" && rules.limits?.steps.length)) return out; // The state's own text is compared line by line (lib/rule-map.ts).
   const whose = rules.basis === "typical" ? "The typical rules used here" : `${rulesOwner(rules)}'s rules`;
   const quotes = stateFigure(state.quotes, entity);
   const bid = stateFigure(state.formal_bid, entity);

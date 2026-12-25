@@ -1,0 +1,605 @@
+{
+ "about": "What code needs to know about a record in routes.json beyond its text: how many quotes it takes, when its figure changes, and which governments it reaches. Keyed by record id (records) and by the words of `only` (only). Written by a person reading the record. A record with nothing here is read the cautious way: an `only` nobody has described is never called met. See lib/route-facts.ts. `purpose` marks words that narrow a rule to one use or one kind of utility, which says nothing about ordinary purchases.",
+ "records": {
+  "nv-works-1": {
+   "quotes": 1
+  },
+  "iac-build-big-2": {
+   "quotes": 2,
+   "moves": true
+  },
+  "iac-build-other-2": {
+   "quotes": 2,
+   "moves": true
+  },
+  "iak-build-all-2": {
+   "quotes": 2,
+   "moves": true
+  },
+  "mn-small-2": {
+   "quotes": 2
+  },
+  "mnk-small-vets": {
+   "quotes": 2
+  },
+  "ms-small-2": {
+   "quotes": 2
+  },
+  "ndk-road-2": {
+   "quotes": 2
+  },
+  "ndk-bridge-2": {
+   "quotes": 2
+  },
+  "nj-small-2": {
+   "quotes": 2,
+   "moves": true
+  },
+  "nj-small-3": {
+   "quotes": 2,
+   "moves": true
+  },
+  "nv-small-2": {
+   "quotes": 2
+  },
+  "iak-road-small": {
+   "quotes": 3,
+   "moves": true
+  },
+  "id-mid": {
+   "quotes": 3
+  },
+  "id-works-mid": {
+   "quotes": 3
+  },
+  "in-small-quotes": {
+   "quotes": 3
+  },
+  "in-works-50": {
+   "quotes": 3
+  },
+  "in-works-300": {
+   "quotes": 3
+  },
+  "la-small-2": {
+   "quotes": 3
+  },
+  "ma-small-2": {
+   "quotes": 3
+  },
+  "ma-building-2": {
+   "quotes": 3
+  },
+  "ma-works-2": {
+   "quotes": 3
+  },
+  "nek-small-2": {
+   "quotes": 3,
+   "moves": "2029-01-01"
+  },
+  "nv-works-2": {
+   "quotes": 3
+  },
+  "or-small-2": {
+   "quotes": 3
+  },
+  "or-works-2": {
+   "quotes": 3
+  },
+  "or-repair": {
+   "quotes": 3
+  },
+  "wak-small-2": {
+   "quotes": 3
+  },
+  "wac-small-1": {
+   "quotes": 3
+  },
+  "mc-small-2": {
+   "quotes": 3
+  },
+  "mc-small-3": {
+   "quotes": 3
+  },
+  "mc-con-3": {
+   "quotes": 3
+  },
+  "mc-small-4": {
+   "quotes": 5
+  },
+  "ca-act-220000": {
+   "quotes": "some"
+  },
+  "cak-small-informal": {
+   "quotes": "some"
+  },
+  "cak-highway-50000": {
+   "quotes": "some"
+  },
+  "hi-small-goods-2": {
+   "quotes": "some"
+  },
+  "hi-small-works-2": {
+   "quotes": "some"
+  },
+  "la-responder-vehicles": {
+   "quotes": "some"
+  },
+  "la-road-equipment": {
+   "quotes": "some"
+  },
+  "mek-small-2": {
+   "quotes": "some"
+  },
+  "nc-small-2": {
+   "quotes": "some"
+  },
+  "nc-small-3": {
+   "quotes": "some"
+  },
+  "nm-small-rules": {
+   "quotes": "some"
+  },
+  "ok-small-quotes": {
+   "quotes": "some"
+  },
+  "wa-works-roster": {
+   "quotes": "some",
+   "later": [
+    {
+     "from": "2027-01-01",
+     "max": 530000,
+     "covers": "Construction and repair of real property up to $530,000 may go to contractors on a roster by quotes, without an advertised bid.",
+     "quote": "$530,000 or less from January 1, 2027, to June 30, 2027",
+     "cite": "RCW 39.04.152(1)(a)",
+     "url": "https://app.leg.wa.gov/rcw/default.aspx?cite=39.04.152"
+    },
+    {
+     "from": "2027-07-01",
+     "max": 560000,
+     "covers": "Construction and repair of real property up to $560,000 may go to contractors on a roster by quotes, without an advertised bid.",
+     "quote": "$560,000 or less from July 1, 2027, to June 30, 2028",
+     "cite": "RCW 39.04.152(1)(a)",
+     "url": "https://app.leg.wa.gov/rcw/default.aspx?cite=39.04.152"
+    },
+    {
+     "from": "2028-07-01",
+     "max": 590000,
+     "covers": "Construction and repair of real property up to $590,000 may go to contractors on a roster by quotes, without an advertised bid.",
+     "quote": "$590,000 or less from July 1, 2028, to June 30, 2029",
+     "cite": "RCW 39.04.152(1)(a)",
+     "url": "https://app.leg.wa.gov/rcw/default.aspx?cite=39.04.152"
+    },
+    {
+     "from": "2029-07-01",
+     "max": 620000,
+     "covers": "Construction and repair of real property up to $620,000 may go to contractors on a roster by quotes, without an advertised bid.",
+     "quote": "$620,000 or less from July 1, 2029, to June 30, 2030",
+     "cite": "RCW 39.04.152(1)(a)",
+     "url": "https://app.leg.wa.gov/rcw/default.aspx?cite=39.04.152"
+    },
+    {
+     "from": "2030-07-01",
+     "max": 650000,
+     "covers": "Construction and repair of real property up to $650,000 may go to contractors on a roster by quotes, without an advertised bid.",
+     "quote": "$650,000 or less beginning July 1, 2030",
+     "cite": "RCW 39.04.152(1)(a)",
+     "url": "https://app.leg.wa.gov/rcw/default.aspx?cite=39.04.152"
+    }
+   ]
+  },
+  "mc-con-1": {
+   "quotes": "some"
+  },
+  "mc-con-simple": {
+   "quotes": 3
+  },
+  "ny-piggyback": {
+   "until": {
+    "date": "2027-06-30",
+    "quote": "NB Repealed June 30, 2027",
+    "url": "https://www.nysenate.gov/legislation/laws/GMU/103"
+   }
+  },
+  "ny-federal-it": {
+   "until": {
+    "date": "2029-07-31",
+    "quote": "NB Repealed July 31, 2029",
+    "url": "https://www.nysenate.gov/legislation/laws/GMU/103"
+   }
+  },
+  "fl-small-works": {
+   "moves": true
+  },
+  "fl-small-electrical": {
+   "moves": true
+  },
+  "ri-small": {
+   "moves": true
+  },
+  "ri-small-works": {
+   "moves": true
+  },
+  "ut-building-small": {
+   "moves": true
+  },
+  "ut-works-small": {
+   "moves": true
+  },
+  "ut-roads-small": {
+   "moves": true
+  },
+  "nj-small-1": {
+   "moves": true
+  },
+  "cak-services-50k": {
+   "moves": true,
+   "buys": "services"
+  },
+  "la-works-small": {
+   "moves": true
+  },
+  "iac-build-big-1": {
+   "moves": true
+  },
+  "iac-build-other-1": {
+   "moves": true
+  },
+  "iak-build-all-1": {
+   "moves": true
+  },
+  "al-small": {
+   "moves": "2027-10-01"
+  },
+  "iac-road-small": {
+   "moves": true
+  },
+  "iac-road-big": {
+   "moves": true
+  },
+  "nek-small-1": {
+   "moves": "2029-01-01"
+  },
+  "da-coop": {
+   "buys": "goods"
+  },
+  "cak-services-200k": {
+   "buys": "services"
+  },
+  "oh-county-small": {
+   "moves": true
+  },
+  "oh-city-small": {
+   "moves": true
+  },
+  "oh-village-small": {
+   "moves": true
+  },
+  "pa-city-small": {
+   "moves": true
+  },
+  "pa-boro-small": {
+   "moves": true
+  },
+  "pa-county-small": {
+   "moves": true
+  },
+  "pa-boro-quotes": {
+   "quotes": 3,
+   "moves": true
+  },
+  "pa-county-quotes": {
+   "quotes": 3,
+   "moves": true
+  },
+  "tn-small": {
+   "quotes": 3
+  },
+  "tn-quotes": {
+   "quotes": 3
+  },
+  "tn-county-small": {
+   "quotes": 3
+  },
+  "tn-county-quotes": {
+   "quotes": 3
+  },
+  "den-x-informal": {
+   "quotes": 3
+  },
+  "den-g-informal": {
+   "quotes": "some"
+  },
+  "ga-road-county": {
+   "quotes": 2
+  },
+  "ga-road-city": {
+   "quotes": 2
+  },
+  "ark-small": {
+   "moves": "2030-01-01"
+  },
+  "tn-county-road-small": {
+   "quotes": 3
+  },
+  "arc-small-first": {
+   "moves": "2030-01-01"
+  }
+ },
+ "only": {
+  "Only counties under 2,000,000 people, so not Cook": {
+   "max": 1999999
+  },
+  "Only counties under 500,000, outside cost accounting act": {
+   "max": 499999,
+   "more": true
+  },
+  "Only counties under 500,000 people": {
+   "max": 499999
+  },
+  "Only counties of 500,000 or more people": {
+   "min": 500000
+  },
+  "Only counties of 2,000,000 or more people": {
+   "min": 2000000
+  },
+  "Only counties of 9,000,000 or more people": {
+   "min": 9000000
+  },
+  "Only counties of 200,000 or more people": {
+   "min": 200000
+  },
+  "Only counties under 200,000 people": {
+   "max": 199999
+  },
+  "Only cities of 50,000 people or more": {
+   "min": 50000
+  },
+  "Only cities over 50,000 people": {
+   "min": 50001
+  },
+  "Only cities under 50,000 people": {
+   "max": 49999
+  },
+  "Only cities of 50,000 people or fewer": {
+   "max": 50000
+  },
+  "Only cities under 500,000 people, so not Chicago": {
+   "max": 499999
+  },
+  "Only cities under 500,000 whose ordinance doesn't ask for bids": {
+   "max": 499999,
+   "more": true
+  },
+  "Only cities of 500,000 people or more": {
+   "min": 500000
+  },
+  "Only metropolitan-class cities, 400,000 people or more": {
+   "min": 400000
+  },
+  "Only governments without home rule, under 3,000,000 people": {
+   "max": 2999999,
+   "more": true
+  },
+  "Only towns, not cities or villages": {
+   "kinds": [
+    "town"
+   ]
+  },
+  "Only towns, not cities": {
+   "kinds": [
+    "town"
+   ]
+  },
+  "Only towns under 3,500 people": {
+   "kinds": [
+    "town"
+   ],
+   "max": 3499
+  },
+  "Only townships that made the police-fire appropriation": {
+   "kinds": [
+    "township"
+   ],
+   "more": true
+  },
+  "Only three or more towns asking together": {
+   "kinds": [
+    "town"
+   ],
+   "more": true
+  },
+  "Only cities and towns": {
+   "kinds": [
+    "city",
+    "town"
+   ]
+  },
+  "Only Jackson County": {
+   "places": [
+    "Jackson County"
+   ]
+  },
+  "Only Garrett County": {
+   "places": [
+    "Garrett County"
+   ]
+  },
+  "Only Hillsborough County": {
+   "places": [
+    "Hillsborough County"
+   ]
+  },
+  "Only Somerset County": {
+   "places": [
+    "Somerset County"
+   ]
+  },
+  "Only St. Mary's County": {
+   "places": [
+    "St. Mary's County"
+   ]
+  },
+  "Only Sussex County, for its courthouse": {
+   "places": [
+    "Sussex County"
+   ],
+   "more": true
+  },
+  "Only the town of North Smithfield": {
+   "places": [
+    "North Smithfield"
+   ]
+  },
+  "Only North Kingstown and Scituate bus owner groups": {
+   "places": [
+    "North Kingstown",
+    "Scituate"
+   ],
+   "more": true
+  },
+  "Only counties other than Hillsborough": {
+   "except": [
+    "Hillsborough County"
+   ]
+  },
+  "Every county except Hennepin": {
+   "except": [
+    "Hennepin County"
+   ]
+  },
+  "Not Baltimore City, which the law treats separately": {
+   "except": [
+    "Baltimore"
+   ]
+  },
+  "Only commissioner counties without home rule, except St. Mary's": {
+   "except": [
+    "St. Mary's County"
+   ],
+   "more": true
+  },
+  "Only public schools": {
+   "kinds": [
+    "school"
+   ]
+  },
+  "Only for city utility projects": {
+   "purpose": true,
+   "more": true
+  },
+  "Only city park districts": {
+   "purpose": true,
+   "more": true
+  },
+  "Only the county road construction and maintenance fund": {
+   "purpose": true,
+   "more": true
+  },
+  "Only school buildings": {
+   "purpose": true,
+   "more": true
+  },
+  "Only city electric utilities selling over $1 million": {
+   "purpose": true,
+   "more": true
+  },
+  "Only cities of the first class with an electric utility": {
+   "purpose": true,
+   "more": true
+  },
+  "Only second-class cities and villages with an electric utility": {
+   "purpose": true,
+   "more": true
+  },
+  "Only when soliciting certified small or veteran-owned firms": {
+   "purpose": true,
+   "more": true
+  },
+  "City electric systems under the Electric Plant Law": {
+   "purpose": true,
+   "more": true
+  },
+  "Fire, rescue and ambulance companies": {
+   "purpose": true,
+   "more": true
+  },
+  "Third class cities": {
+   "kinds": [
+    "city"
+   ],
+   "except": [
+    "Philadelphia",
+    "Pittsburgh",
+    "Scranton"
+   ]
+  },
+  "Boroughs": {
+   "kinds": [
+    "borough"
+   ]
+  },
+  "Counties of the third to eighth class": {
+   "except": [
+    "Philadelphia County",
+    "Allegheny County",
+    "Bucks County",
+    "Delaware County",
+    "Montgomery County"
+   ],
+   "unsure": [
+    "Chester County",
+    "Lancaster County"
+   ]
+  },
+  "Villages without a village administrator": {
+   "kinds": [
+    "village"
+   ],
+   "more": true
+  },
+  "City public service departments; a charter can differ": {
+   "kinds": [
+    "city"
+   ],
+   "more": true
+  },
+  "Cities of the first class": {
+   "kinds": [
+    "city"
+   ],
+   "more": true
+  },
+  "Only cities over 100,000 people": {
+   "min": 100001
+  },
+  "Only highway departments under the County Uniform Highway Law": {
+   "purpose": true,
+   "more": true
+  },
+  "Only city-owned power plants that can burn both fuels": {
+   "purpose": true,
+   "more": true
+  },
+  "Only for libraries": {
+   "purpose": true,
+   "more": true
+  },
+  "Only fixed-fee programs of two years or more": {
+   "purpose": true,
+   "more": true
+  },
+  "Only counties under the County Purchasing Law of 1983": {
+   "kinds": [
+    "county"
+   ],
+   "more": true
+  },
+  "Only counties under the County Purchasing Law of 1957": {
+   "kinds": [
+    "county"
+   ],
+   "more": true
+  }
+ }
+}

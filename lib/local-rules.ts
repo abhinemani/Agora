@@ -16,16 +16,19 @@ const DALLAS_REPORT = doc("City of Dallas Procurement Accountability Report", "h
 const DALLAS_COUNTY = doc("Dallas County Purchasing Manual", "https://www.dallascounty.org/Assets/uploads/docs/purchasing/Purchasing-Manual-Revised-2022.pdf", "September 7, 2022");
 const DENVER = doc("Denver Purchasing Policy and Procedure Manual", "https://www.denvergov.org/content/dam/denvergov/Portals/573/documents/Purchasing%20Policy%20Manual%2009202017.pdf", "September 20, 2017");
 const DENVER_XO8 = doc("Denver Executive Order 8, Memorandum 8A", "https://www.denvergov.org/files/assets/public/v/1/executive-orders/documents/2025/xo8-memo-a-2025-final-10k-po-threshold-increasedatesign.pdf", "April 15, 2025");
-const DENVER_AUDIT = doc("Denver Auditor's report on contract procurement, on D.R.M.C. § 20-63", "https://www.denvergov.org/files/assets/public/v/1/auditor/documents/audit-services/audit-reports/2019/rfpandbiddingpractices_june2019.pdf", "June 2019", "excerpt");
+const DENVER_CODE = doc("Denver Revised Municipal Code, chapter 20, article IV", "https://library.municode.com/co/denver/codes/code_of_ordinances?nodeId=TITIIREMUCO_CH20FI_ARTIVCOPUCO_DIV2PU", "sections last changed January 6, 2025");
 const AURORA = doc("City of Aurora Business Policy Memorandum 2-08", "https://cdnsm5-hosted.civiclive.com/UserFiles/Servers/Server_1881137/File/Business%20Services/Purchasing%20Services/WCAG_BPM%202-08%20Purchasing%20Policy%20Effective%2001%2031%202024.pdf", "January 31, 2024");
+const auroraCode = (section: string) => doc(`Aurora City Code § ${section}`, `https://aurora.municipal.codes/Code/${section}`, "current through October 26, 2026");
 const JEFFCO_POLICY = doc("Jefferson County Procurement Policy", "https://www.jeffco.us/DocumentCenter/View/302/Procurement-Policy-PDF", "December 8, 2026");
 const JEFFCO = doc("Jefferson County Procurement Procedures", "https://www.jeffco.us/DocumentCenter/View/303/Purchasing-Procedure-PDF", "December 2026");
 const PHOENIX_CODE = doc("Phoenix City Code § 43-11", "https://phoenix.municipal.codes/CC/43-11", "current through June 17, 2026");
+const PHOENIX_CHARTER = doc("Phoenix City Charter, chapter IV, section 12", "https://phoenix.municipal.codes/Charter/IV_Sec12", "current through the November 6, 2018 election");
 const PHOENIX_AGENDA = doc("Phoenix City Council formal agenda, item 76", "https://www.phoenix.gov/content/dam/phoenix/cityclerksite/city-council-meeting-files/2026/6-3-2026%20Formal%20AGENDA%20-FINAL.pdf", "June 3, 2026");
 const MARICOPA = doc("Maricopa County Procurement Code", "https://www.maricopa.gov/DocumentCenter/View/8358/Maricopa-County-Procurement-Code-PDF", "February 24, 2021");
 const MARICOPA_FAQ = doc("Maricopa County procurement questions and answers", "https://www.maricopa.gov/2365/FAQs", null);
 const TX_252 = doc("Texas Local Government Code, chapter 252", "https://tcss.legis.texas.gov/resources/LG/htm/LG.252.htm", "read December 25, 2026");
 const TX_262 = doc("Texas Local Government Code, chapter 262", "https://tcss.legis.texas.gov/resources/LG/htm/LG.262.htm", "read December 25, 2026");
+const TX_271 = doc("Texas Local Government Code § 271.102(c)", "https://tcss.legis.texas.gov/resources/LG/htm/LG.271.htm", "read December 25, 2026");
 const DALLAS_CODE = doc("Dallas City Code, chapter 2, article IV", "https://codelibrary.amlegal.com/codes/dallas/latest/dallas_tx/0-0-0-134138", "read December 25, 2026");
 
 export interface LocalPolicy extends Policy {
@@ -63,27 +66,28 @@ export const LOCAL_POLICIES: LocalPolicy[] = [
     notes: ["The manual was last changed in 2022, before the state raised its own figure to $100,000. The county may have followed since."],
   },
   {
-    agency: "City and County of Denver", state: "CO", entity: "municipality", metro: "Denver", read_on: READ_ON, main: DENVER,
+    agency: "City and County of Denver", state: "CO", entity: "municipality", metro: "Denver", read_on: READ_ON, main: DENVER_CODE,
     rules: [
-      { id: "den-open", kind: "discretion", from: 0, above: false, text: "At $10,000 or less, quotes are at the buyer's discretion.", quote: "Using informal proposal procedures for supplies or services which amount to or are less than $10,000 or “Open Market,” is at the Buyers’ discretion.", source: DENVER },
-      { id: "den-quotes", kind: "quotes", from: 10_000, above: true, quotes: null, text: "Over $10,000, Denver uses an informal competition.", quote: "informal proposal procedures shall be undertaken in a manner that will provide for maximum competition among vendors and maximum economy to the City", source: DENVER },
-      { id: "den-formal", kind: "formal", from: 50_000, above: true, text: "Formal bids start above $50,000, by the 2019 audit's reading of the city code.", quote: null, source: DENVER_AUDIT },
+      { id: "den-open", kind: "discretion", from: 0, above: false, text: "At $25,000 or less, Denver can buy without bids or quotes.", quote: "Supplies or services which amount to twenty-five thousand dollars ($25,000.00) or less;", source: DENVER_CODE },
+      { id: "den-quotes", kind: "quotes", from: 25_000, above: true, quotes: null, text: "Over $25,000, Denver uses an informal competition. The code sets no number of quotes.", quote: "may be by informal procedure upon notice calculated to inform potential bidders in a manner that will achieve maximum competition among bidders and maximum economy to the city.", source: DENVER_CODE },
+      { id: "den-formal", kind: "formal", from: 150_000, above: false, text: "At $150,000 or more, Denver advertises for formal bids or proposals.", quote: "Formal advertisement by official publication shall precede the issuance of any invitation for bid or request for proposal estimated to amount to one hundred fifty thousand dollars ($150,000.00) or more.", source: DENVER_CODE },
       { id: "den-council", kind: "approval", from: 500_000, above: false, who: "City council", elected: true, text: "Purchase orders of $500,000 or more need the city council.", quote: "Purchase Orders of $500,000 or more must also receive City Council approval.", source: DENVER_XO8 },
       { id: "den-coop", kind: "coop", from: null, above: false, text: "On another government's contract, the buyer has to show the prices and terms are fair, keep a copy of the contract, and follow the same approvals.", quote: "the Buyer must establish that the prices being paid and the terms and conditions are fair and reasonable and that use of the existing contract is in the City’s best interest", source: DENVER },
     ],
-    missing: ["Denver's bid threshold for goods in force today, from the city code itself.", "How many quotes an informal competition for goods takes.", "Whether the April 2025 memo that gives the $500,000 council figure was reissued under the November 2025 order."],
-    notes: ["These figures are for goods bought through General Services. For other contracts, such as an agency's own service contracts, Executive Order 8 (November 2025) asks for no competition up to $25,000, at least three written requests up to $150,000, and a formal process above that.", "In January 2025 the council had a proposal to raise the formal-bid figure from $50,000 to $150,000. Agora hasn't found whether it passed for goods, so it uses the lower one."],
+    missing: ["Whether Denver has rewritten its 2017 purchasing manual since the code changed in January 2025.", "Whether the April 2025 memo that gives the $500,000 council figure was reissued under the November 2025 order."],
+    notes: ["These figures are for goods bought through General Services. For other contracts, such as an agency's own service contracts, Executive Order 8 (November 2025) asks for no competition up to $25,000, at least three written requests up to $150,000, and a formal process above that.", "Denver's own documents disagree. The 2017 purchasing manual still says $10,000, and a 2019 audit read the code as $50,000 for formal bids. The code was changed on January 6, 2025 to $25,000 and $150,000, and the code governs."],
   },
   {
     agency: "City of Aurora", state: "CO", entity: "municipality", metro: "Denver", read_on: READ_ON, main: AURORA,
     rules: [
       { id: "aur-dept", kind: "discretion", from: 0, above: false, text: "Under $25,000, the department buys on its own. Technology is an exception.", quote: "Purchase transactions that are non-recurring where the total cost is less than $25,000 are authorized to be processed within the customer’s department", source: AURORA },
       { id: "aur-quotes", kind: "quotes", from: 25_000, above: false, quotes: 3, text: "From $25,000 to $49,999, the department asks three or more qualified vendors.", quote: "When using informal procurement procedures, responses are solicited from an adequate number (three or more) qualified vendors.", source: AURORA },
-      { id: "aur-formal", kind: "formal", from: 50_000, above: false, text: "At $50,000 or more, Aurora requires a formal solicitation.", quote: "City Code Section 2-670 requires that purchases estimated at $50,000.00 or more be subject to formal competitive solicitation procedures.", source: AURORA },
-      { id: "aur-report", kind: "approval", from: 50_000, above: false, who: "Purchasing manager, after the weekly report to the city council", text: "Awards of $50,000 or more go in a weekly report, and any council member can call one up for a vote.", quote: "If an item is not called up by 3:00 p.m. on Friday of that week, Purchasing may proceed with the award.", source: AURORA },
+      { id: "aur-formal", kind: "formal", from: 50_000, above: false, text: "At $50,000 or more, Aurora requires a formal solicitation.", quote: "with an estimated cost of $50,000 or more, shall be awarded through formal, written bid or negotiated requests for proposals procedures.", source: auroraCode("2-670") },
+      { id: "aur-report", kind: "approval", from: 50_000, above: false, who: "City manager, after a report to the city council", text: "The city manager awards purchases of $50,000 or more, after a report to the city council. Any council member can ask for a vote.", quote: "For purchase orders or contracts of $50,000 or more the award shall be authorized by the city manager or designee. A report of actions that includes those transactions of $50,000 or more will be forwarded to the council prior to award.", source: auroraCode("2-672") },
+      { id: "aur-coop", kind: "coop", from: null, above: false, text: "The purchasing manager authorizes joining other governments' co-op plans, when that serves the city.", quote: "The purchasing manager shall have the authority to join with other units of government in cooperative purchasing and contracting plans when the best interests of the city would be served thereby.", source: auroraCode("2-679") },
     ],
-    missing: ["Aurora's own section on co-op purchases (City Code § 2-679)."],
-    notes: [],
+    missing: ["Aurora's own steps for using a co-op contract. The code allows it (§ 2-679) and the purchasing policy never mentions it."],
+    notes: ["City Code § 2-672 gives awards under $50,000 to the purchasing manager or a designee. The purchasing policy passes one-time buys under $25,000 to the department."],
   },
   {
     agency: "Jefferson County", state: "CO", entity: "county", metro: "Denver", read_on: READ_ON, main: JEFFCO,
@@ -105,10 +109,11 @@ export const LOCAL_POLICIES: LocalPolicy[] = [
     agency: "City of Phoenix", state: "AZ", entity: "municipality", metro: "Phoenix", read_on: READ_ON, main: PHOENIX_CODE,
     rules: [
       { id: "phx-formal", kind: "formal", from: 250_000, above: true, text: "Formal bids or proposals start above $250,000.", quote: "Procurements of goods or services where the price or cost is anticipated to exceed $250,000.00 will be solicited and awarded using one of the following formal competitive methods", source: PHOENIX_CODE },
+      { id: "phx-council", kind: "approval", from: 32_000, above: false, who: "City council, by ordinance", elected: true, text: "Spending of $32,000 or more needs a city council ordinance. One yearly ordinance can cover contracts up to $250,000.", quote: "Actions providing for any specific improvement, for the appropriation or expenditure of any public money, except sums less than five thousand (5,000) dollars, which amount may be adjusted by the Council every four years", source: PHOENIX_CHARTER },
       { id: "phx-coop", kind: "coop", from: null, above: false, text: "Using another government's contract takes an approved Determination Memo.", quote: "In accordance with Administrative Regulation 3.10, standard competition was waived as a result of an approved Determination Memo based on the following reason: Special Circumstances Alternative Competition.", source: PHOENIX_AGENDA },
     ],
-    missing: ["The amount where Phoenix starts asking for quotes, and how many.", "The amount where the city council votes. City Code § 43-10 sends every contract over the city charter's payment threshold to the council, and Agora hasn't read the charter."],
-    notes: [],
+    missing: ["The amount where Phoenix starts asking for quotes, and how many."],
+    notes: ["The charter says $5,000, adjusted over time, and its note points to City Code § 2-4(b) for today's amount. That section now says less than $32,000, but speaks of settling claims, so confirm the figure with the city. City Code § 43-10 lets one yearly ordinance authorize contracts up to $250,000."],
   },
   {
     agency: "Maricopa County", state: "AZ", entity: "county", metro: "Phoenix", read_on: READ_ON, main: MARICOPA,
@@ -137,7 +142,7 @@ export const STATE_LAW: Record<string, StateLaw[]> = {
   TX: [
     { id: "tx-formal-city", kind: "formal", entities: ["municipality"], from: 100_000, above: true, text: "Texas requires a city to take competitive bids above $100,000. It was $50,000 until September 1, 2025.", quote: "Before a municipality may enter into a contract that requires an expenditure of more than $100,000 from one or more municipal funds", source: TX_252 },
     { id: "tx-formal-county", kind: "formal", entities: ["county"], from: 100_000, above: true, text: "Texas requires a county to take competitive bids above $100,000. It was $50,000 until September 1, 2025.", quote: "Before a county may purchase one or more items under a contract that will require an expenditure exceeding $100,000", source: TX_262 },
-    { id: "tx-coop", kind: "coop", entities: ["municipality", "county"], route: "coop", from: null, above: false, text: "Buying through a co-op meets the state's bidding rule.", quote: "A local government that purchases goods or services under this subchapter satisfies any state law requiring the local government to seek competitive bids", source: doc("Texas Local Government Code § 271.102(c), as printed in Dallas County's manual", DALLAS_COUNTY.url!, "2022 printing") },
+    { id: "tx-coop", kind: "coop", entities: ["municipality", "county"], route: "coop", from: null, above: false, text: "Buying through a co-op meets the state's bidding rule.", quote: "A local government that purchases goods or services under this subchapter satisfies any state law requiring the local government to seek competitive bids", source: TX_271 },
     { id: "tx-1295", kind: "paperwork", entities: ["municipality", "county"], from: 1_000_000, above: false, text: "The supplier files Form 1295 with the state ethics commission. It is needed at $1 million, and at any amount the governing body votes on.", quote: "regardless of the dollar amount) or that has a value of at least $1 million will require the on-line completion of Form 1295", source: doc("Texas Government Code § 2252.908, as described in Dallas County's manual", DALLAS_COUNTY.url!, "2022 printing") },
   ],
   CO: [

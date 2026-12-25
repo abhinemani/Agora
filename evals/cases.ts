@@ -32,6 +32,7 @@ import { catalogAwardedPrices, catalogCoopHits, catalogIndex } from "../lib/cata
 import { bandFor, rulesFor, rulesFromPolicy, rulesProblem, ruleSetOf, stateCheck } from "../lib/buying-rules";
 import { heldPolicy, LOCAL_POLICIES } from "../lib/local-rules";
 import { edgeOf, findPolicy, holdReading, officialHost, passages, readPolicy } from "../lib/policy-read";
+import { mergeRoutes } from "../lib/route-merge";
 import { ruleMap, type RuleFacts } from "../lib/rule-map";
 import { checkLines, contractCheck, contractFee, feeIn, saysCompeted, saysShared } from "../lib/contract-check";
 import { brandsOn } from "../lib/brands";
@@ -73,8 +74,30 @@ import type { ShopperText } from "../lib/shopper-ai";
 
 // ------------------------------------------------------------------ fixtures
 
+type Fits = Record<string, string>;
+interface States {
+  read: string[];
+  georgia: string;
+  ohio: string;
+  alaska: Fits;
+  georgiaChair: Fits;
+  kansas: Fits;
+  kansasCity: Fits;
+  ohioCity: Fits;
+  pennsylvania: Fits;
+  pennsylvaniaChair: Fits;
+  tennessee: Fits;
+  tennesseeRoof: Fits;
+}
+interface Local {
+  small: string;
+  informal: string;
+  methods: string;
+  aurora: { fit: string; rule: boolean };
+  phoenix: string;
+}
 interface Routes extends Record<"chair" | "dearChair" | "laptop" | "food" | "architect" | "bottles" | "trucks" | "massChair" | "massDear" | "dakotaLaptop" | "dakotaChair" | "nebraska" | "roof" | "grader" | "bamaChair" | "bamaSmall" | "bamaSoftware" | "nevadaSoftware" | "dallasChair" | "indianaRoof" | "wisPaving" | "wisRoof" | "wisChair" | "wisCounty" | "illinoisSoftware" | "newMexico" | "nmTruck" | "granite", Record<string, string>> {
-  ohio: ReturnType<typeof waysFor>;
+  unread: ReturnType<typeof waysFor>;
   setAside: string[];
   shut: string[];
   bare: string[];
@@ -1782,7 +1805,7 @@ export const CASES: Case[] = [
         newMexico: ask({ state: "NM", name: "Bernalillo County", entity: "county" }, "office chairs", 15000),
         nmTruck: ask({ state: "NM", name: "Bernalillo County", entity: "county" }, "used trucks", 15000),
         granite: ask({ state: "NH", name: "Grafton County", entity: "county" }, "office chairs", 12000),
-        ohio: waysFor({ state: "OH", name: "City of Dayton", entity: "municipality" }, "office chairs", 5000),
+        unread: waysFor({ state: "DC", name: "District of Columbia", entity: "municipality" }, "office chairs", 5000),
         shut: ([[4_289, null], [30_000, null], [80_000, null], [20_000, "yes"]] as const).map(([total, funding]) => decide({ rules: rulesFor(getDb(), { name: "City of Aurora", state: "CO" }), buyer: { name: "City of Aurora", state: "CO", entity_type: "municipality", population: null }, item: "chair", total, cover: "join", contract: "A co-op contract", supplier: "A supplier", coop: "A co-op", funding, state: null }).answer),
         bare: quoted.filter((r) => !r.quote || !r.cite || !r.source.url).map((r) => r.id),
         words: ["a chair for the City of Aurora, Colorado", "chairs for Jefferson County", "sand for the city", "hey, I want to buy this chair from the city of Aurora, Colorado"].map((t) => agencyIn(t)),
@@ -1808,10 +1831,88 @@ export const CASES: Case[] = [
       is<Routes>("New Mexico buys a $15,000 chair order directly, and bids a used truck at that price", (v) => v.newMexico["nm-small-direct"] === "open" && v.nmTruck["nm-small-used"] === "closed" && v.nmTruck["nm-small-direct"] === "closed"),
       is<Routes>("a New Hampshire county past $10,000 needs a bid or its commissioners' vote", (v) => v.granite["nhk-small"] === "closed" && v.granite["nhk-waiver"] === "if"),
       is<Routes>("a set-aside supplier never opens the thing from anyone else", (v) => v.setAside.length === 0),
-      is<Routes>("a government nobody has read gets no invented rule", (v) => v.ohio.fits.length === 0 && !v.ohio.read),
+      is<Routes>("a government nobody has read gets no invented rule", (v) => v.unread.fits.length === 0 && !v.unread.read),
       is<Routes>("every rule carries its words, its section and its document", (v) => v.bare.length === 0),
       is<Routes>("the government named in a request is found, and one that could be several isn't guessed", (v) => v.words[0]?.buyer.name === "City of Aurora" && v.words[0].buyer.state === "CO" && v.words[1] === null && v.words[2] === null && v.words[3]?.rest === "chair"),
     ],
+  },
+
+  {
+    id: "routes.guard.new-states",
+    task: "rules_read",
+    title: "Alaska, Georgia, Kansas, Ohio, Pennsylvania and Tennessee answer from their own law, on each side of a limit",
+    canned: {},
+    run: async () => {
+      const ask = (state: string, name: string, item: string, total: number) => Object.fromEntries(waysFor({ state, name, entity: name.endsWith("County") ? "county" : "municipality" }, item, total).fits.map((f) => [f.id, f.fit]));
+      return {
+        read: ["AK", "GA", "KS", "OH", "PA", "TN"].filter((s) => !deepStates().includes(s)),
+        alaska: ask("AK", "City of Juneau", "office chairs", 50_000),
+        georgia: [200_000, 300_000].map((n) => ask("GA", "City of Macon", "roof replacement", n)["ga-works"]).join(),
+        georgiaChair: ask("GA", "City of Macon", "office chairs", 30_000),
+        kansas: ask("KS", "Sedgwick County", "office chairs", 50_000),
+        kansasCity: ask("KS", "City of Wichita", "office chairs", 50_000),
+        ohio: [70_000, 90_000].map((n) => ask("OH", "Montgomery County", "office chairs", n)["oh-county-small"]).join(),
+        ohioCity: ask("OH", "City of Dayton", "office chairs", 5_000),
+        pennsylvania: ask("PA", "Lancaster County", "permitting software", 60_000),
+        pennsylvaniaChair: ask("PA", "Lancaster County", "office chairs", 60_000),
+        tennessee: ask("TN", "City of Franklin", "office chairs", 60_000),
+        tennesseeRoof: ask("TN", "City of Franklin", "roof replacement", 60_000),
+      };
+    },
+    expect: [
+      is<States>("all six are read", (v) => v.read.length === 0),
+      is<States>("an Alaska city can use a co-op contract", (v) => v.alaska["ak-coop"] === "open"),
+      is<States>("Georgia's $250,000 limit is for building work and never opens a chair", (v) => v.georgia === "open,closed" && !("ga-works" in v.georgiaChair)),
+      is<States>("a Kansas county's limit closes a $50,000 chair order, and the county law isn't applied to a city", (v) => v.kansas["ks-county-small"] === "closed" && !("ks-county-small" in v.kansasCity)),
+      is<States>("an Ohio county buys without a bid below its limit, and a city's own limit depends on its form of government", (v) => v.ohio === "open,closed" && v.ohioCity["oh-city-small"] === "if" && v.ohioCity["oh-coop"] === "open"),
+      is<States>("Pennsylvania's county code exempts software by name, and not chairs", (v) => v.pennsylvania["pa-county-software"] === "open" && !("pa-county-software" in v.pennsylvaniaChair) && v.pennsylvaniaChair["pa-county-small"] === "closed"),
+      is<States>("Tennessee's master agreements cover goods and not a roof", (v) => v.tennessee["tn-master"] === "open" && v.tennessee["tn-small"] === "closed" && v.tennesseeRoof["tn-master"] === "closed"),
+    ],
+  },
+  {
+    id: "routes.guard.new-local",
+    task: "rules_read",
+    title: "Denver, Aurora and Phoenix answer from the city code itself, for the ways to buy and for the rules on them",
+    canned: {},
+    run: async () => {
+      const ask = (state: string, name: string, total: number) => Object.fromEntries(waysFor({ state, name, entity: "municipality" }, "office chairs", total).fits.map((f) => [f.id, f.fit]));
+      const denver = [25_000, 25_001, 149_999, 150_000];
+      return {
+        small: denver.map((n) => ask("CO", "City and County of Denver", n)["den-code-small"]).join(),
+        informal: denver.map((n) => ask("CO", "City and County of Denver", n)["den-g-informal"]).join(),
+        methods: denver.map((n) => mapFor("City and County of Denver", { total: n }).method).join(),
+        aurora: { fit: ask("CO", "City of Aurora", 80_000)["aur-coop"], rule: heldPolicy({ name: "City of Aurora", state: "CO" })!.rules.some((r) => r.kind === "coop" && Boolean(r.quote)) },
+        phoenix: [31_999, 32_000].map((n) => mapFor("City of Phoenix", { total: n }).vote).join(),
+      };
+    },
+    expect: [
+      is<Local>("Denver: nothing to compete at $25,000, informal above it, formal at $150,000", (v) => v.small === "open,closed,closed,closed" && v.informal === "closed,open,open,closed" && v.methods === "No quotes needed,Quotes,Quotes,A formal bid"),
+      is<Local>("Aurora's co-op rule is read from its code", (v) => v.aurora.fit === "open" && v.aurora.rule),
+      is<Local>("Phoenix's council votes from $32,000", (v) => v.phoenix === "false,true"),
+    ],
+  },
+  {
+    id: "routes.guard.merge",
+    task: "rules_read",
+    title: "Adding one Aurora record leaves every other record as it was, and nothing leaves the file unless it is listed with a reason",
+    canned: {},
+    run: async () => {
+      const held = JSON.parse(readFileSync(join(process.cwd(), "seed/rules/routes.json"), "utf8")) as { routes: { id: string; state: string }[]; missing: { state: string; gov: string | null; text: string }[] };
+      const one = held.routes.find((r) => r.id === "aur-coop")!;
+      const without = { routes: held.routes.filter((r) => r.id !== one.id), missing: held.missing };
+      const none = { routes: [], missing: [] };
+      const same = (a: { id: string }[]) => a.filter((r) => r.id !== one.id).map((r) => JSON.stringify(r)).sort().join() === without.routes.map((r) => JSON.stringify(r)).sort().join();
+      const add = mergeRoutes(without, { routes: [one], missing: [] });
+      const swap = mergeRoutes(held, { routes: [{ ...one, name: "Changed" } as typeof one], missing: [] });
+      const cut = mergeRoutes(held, none, { routes: { [one.id]: "Repealed" } });
+      return {
+        add: same(add.routes) && add.routes.length === held.routes.length && add.added.join() === one.id && add.missing.length === held.missing.length && !add.problems.length,
+        swap: same(swap.routes) && swap.routes.length === held.routes.length && swap.replaced.join() === one.id && !swap.problems.length,
+        cut: same(cut.routes) && cut.routes.length === held.routes.length - 1 && !cut.problems.length,
+        refused: [mergeRoutes(held, none, { routes: { nobody: "Gone" } }), mergeRoutes(held, none, { routes: { [one.id]: " " } }), mergeRoutes(held, none, { missing: [{ state: "CO", text: "No such note", why: "Read" }] })].map((m) => m.problems.length).join(),
+      };
+    },
+    expect: [is<{ add: boolean; swap: boolean; cut: boolean; refused: string }>("merged by id", (v) => v.add && v.swap && v.cut && v.refused === "1,1,1")],
   },
 
   // ---- The memo to purchasing
@@ -2490,12 +2591,12 @@ export const CASES: Case[] = [
         metros: [...new Set(WORKED.map((e) => e.metro))].join(),
         stale: WORKED.filter((e) => !heldPolicy({ name: e.government, state: e.state })).map((e) => e.slug),
         vote: dallas.map.vote,
-        // Dallas's council has to authorize a co-op first, and Aurora's rule on co-ops is unread: staff aren't told to order from one.
+        // Dallas's council has to authorize a co-op first, and Aurora's purchasing manager has to join it: staff aren't told to order from one.
         city: WORKED.find((e) => e.slug === "city-of-dallas")!.packet.verdict.kind,
-        unread: decide({ rules: rulesFor(getDb(), { name: "City of Aurora", state: "CO" }), buyer: { name: "City of Aurora", state: "CO", entity_type: "municipality", population: null }, item: "picnic tables", total: 42_408, cover: "open", contract: "A co-op contract", supplier: "A supplier", coop: "A co-op", funding: "no", state: null } as Parameters<typeof decide>[0]).kind,
+        aurora: decide({ rules: rulesFor(getDb(), { name: "City of Aurora", state: "CO" }), buyer: { name: "City of Aurora", state: "CO", entity_type: "municipality", population: null }, item: "picnic tables", total: 42_408, cover: "open", contract: "A co-op contract", supplier: "A supplier", coop: "A co-op", funding: "no", state: null } as Parameters<typeof decide>[0]).kind,
       };
     },
-    expect: [is<{ leaked: string[]; metros: string; stale: string[]; vote: boolean; city: string; unread: string }>("six examples on real records", (v) => !v.leaked.length && v.metros === "Dallas,Denver,Phoenix" && !v.stale.length && v.vote && v.city === "act_first" && v.unread === "act_first")],
+    expect: [is<{ leaked: string[]; metros: string; stale: string[]; vote: boolean; city: string; aurora: string }>("six examples on real records", (v) => !v.leaked.length && v.metros === "Dallas,Denver,Phoenix" && !v.stale.length && v.vote && v.city === "act_first" && v.aurora === "act_first")],
   },
   {
     id: "rules.guard.overlap",

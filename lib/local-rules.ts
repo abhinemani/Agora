@@ -20,13 +20,13 @@ const DENVER_AUDIT = doc("Denver Auditor's report on contract procurement, on D.
 const AURORA = doc("City of Aurora Business Policy Memorandum 2-08", "https://cdnsm5-hosted.civiclive.com/UserFiles/Servers/Server_1881137/File/Business%20Services/Purchasing%20Services/WCAG_BPM%202-08%20Purchasing%20Policy%20Effective%2001%2031%202024.pdf", "January 31, 2024");
 const JEFFCO_POLICY = doc("Jefferson County Procurement Policy", "https://www.jeffco.us/DocumentCenter/View/302/Procurement-Policy-PDF", "December 8, 2026");
 const JEFFCO = doc("Jefferson County Procurement Procedures", "https://www.jeffco.us/DocumentCenter/View/303/Purchasing-Procedure-PDF", "December 2026");
-const PHOENIX_CODE = doc("Phoenix City Code § 43-11", "https://phoenix.municipal.codes/CC/43-11", null, "excerpt");
+const PHOENIX_CODE = doc("Phoenix City Code § 43-11", "https://phoenix.municipal.codes/CC/43-11", "current through June 17, 2026");
 const PHOENIX_AGENDA = doc("Phoenix City Council formal agenda, item 76", "https://www.phoenix.gov/content/dam/phoenix/cityclerksite/city-council-meeting-files/2026/6-3-2026%20Formal%20AGENDA%20-FINAL.pdf", "June 3, 2026");
 const MARICOPA = doc("Maricopa County Procurement Code", "https://www.maricopa.gov/DocumentCenter/View/8358/Maricopa-County-Procurement-Code-PDF", "February 24, 2021");
 const MARICOPA_FAQ = doc("Maricopa County procurement questions and answers", "https://www.maricopa.gov/2365/FAQs", null);
 const TX_252 = doc("Texas Local Government Code, chapter 252", "https://tcss.legis.texas.gov/resources/LG/htm/LG.252.htm", "read December 25, 2026");
 const TX_262 = doc("Texas Local Government Code, chapter 262", "https://tcss.legis.texas.gov/resources/LG/htm/LG.262.htm", "read December 25, 2026");
-const DALLAS_2021 = doc("City of Dallas Ordinance 31872 (City Code § 2-32)", "https://files.amlegal.com/pdffiles/Dallas/31872.pdf", "May 26, 2021");
+const DALLAS_CODE = doc("Dallas City Code, chapter 2, article IV", "https://codelibrary.amlegal.com/codes/dallas/latest/dallas_tx/0-0-0-134138", "read December 25, 2026");
 
 export interface LocalPolicy extends Policy {
   entity: EntityType;
@@ -40,13 +40,13 @@ export const LOCAL_POLICIES: LocalPolicy[] = [
   {
     agency: "City of Dallas", state: "TX", entity: "municipality", metro: "Dallas", read_on: READ_ON, main: DALLAS,
     rules: [
-      { id: "dallas-hub", kind: "quotes", from: 3_000, above: true, quotes: 2, text: "Over $3,000 and under $100,000, a Texas city contacts at least two historically underutilized businesses.", quote: "A municipality, in making an expenditure of more than $3,000 but less than $100,000, shall contact at least two historically underutilized businesses on a rotating basis", source: TX_252 },
+      { id: "dallas-quotes", kind: "quotes", from: 3_000, above: true, quotes: 3, text: "Over $3,000, Dallas gets price quotes from three independent vendors, if there are that many. It also contacts at least two historically underutilized businesses, as state law asks.", quote: "price quotations from not less than three independent vendors or contractors, if available, must be secured", source: DALLAS_CODE },
       { id: "dallas-formal", kind: "formal", from: 100_000, above: true, text: "Dallas advertises for bids or proposals above $100,000.", quote: "without advertising for competitive bids or competitive sealed proposals pursuant to Chapter 252, Texas Local Government Code", source: DALLAS },
       { id: "dallas-manager", kind: "approval", from: 100_000, above: true, who: "City manager, by administrative action", text: "The city manager approves goods and services over $100,000 and up to $300,000.", quote: "These AAs exceed the $100,000 competitive bidding threshold, but fall within the City Manager’s signature authority, which includes contracts for goods, general, professional, personal, and other services below $300,000", source: DALLAS_REPORT },
       { id: "dallas-council", kind: "approval", from: 300_000, above: true, who: "City council", elected: true, text: "Goods and services over $300,000 go to the city council.", quote: "increasing the threshold for certain administrative actions and contracts from $100,000 to $300,000 for goods, general, professional, personal, and others services", source: DALLAS },
-      { id: "dallas-coop", kind: "coop", from: null, above: false, text: "The city may buy goods through a co-op once the council has authorized it by resolution. That meets the city's bidding rule.", quote: "The director may, with prior authorization by city council resolution, purchase goods, including high technology items, through a cooperative purchasing program", source: DALLAS_2021 },
+      { id: "dallas-coop", kind: "coop", from: null, above: false, text: "The city may buy goods through a co-op once the council has authorized it by resolution. That meets the city's bidding rule.", quote: "The director may, with prior authorization by city council resolution, purchase goods, including high technology items, through a cooperative purchasing program", source: DALLAS_CODE },
     ],
-    missing: ["Dallas's internal rules on quotes under $100,000 (Administrative Directive 4-05). They may ask for more than state law does."],
+    missing: ["Dallas's internal steps for purchases under $100,000 (Administrative Directive 4-05). They may add to the city code.", "The city council resolution that names the co-ops Dallas may use."],
     notes: [],
   },
   {
@@ -104,10 +104,10 @@ export const LOCAL_POLICIES: LocalPolicy[] = [
   {
     agency: "City of Phoenix", state: "AZ", entity: "municipality", metro: "Phoenix", read_on: READ_ON, main: PHOENIX_CODE,
     rules: [
-      { id: "phx-formal", kind: "formal", from: 250_000, above: true, text: "Formal bids or proposals start above $250,000.", quote: null, source: PHOENIX_CODE },
+      { id: "phx-formal", kind: "formal", from: 250_000, above: true, text: "Formal bids or proposals start above $250,000.", quote: "Procurements of goods or services where the price or cost is anticipated to exceed $250,000.00 will be solicited and awarded using one of the following formal competitive methods", source: PHOENIX_CODE },
       { id: "phx-coop", kind: "coop", from: null, above: false, text: "Using another government's contract takes an approved Determination Memo.", quote: "In accordance with Administrative Regulation 3.10, standard competition was waived as a result of an approved Determination Memo based on the following reason: Special Circumstances Alternative Competition.", source: PHOENIX_AGENDA },
     ],
-    missing: ["The amount where Phoenix starts asking for quotes, and how many.", "The amount where the city council votes.", "The city code itself: its site doesn't allow automated readers, so a person has to open § 43-11."],
+    missing: ["The amount where Phoenix starts asking for quotes, and how many.", "The amount where the city council votes. City Code § 43-10 sends every contract over the city charter's payment threshold to the council, and Agora hasn't read the charter."],
     notes: [],
   },
   {

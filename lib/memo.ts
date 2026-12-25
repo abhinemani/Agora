@@ -111,7 +111,7 @@ export function memoOf(p: Packet): Memo {
 
   const blanks = facts.filter((f) => f.blank && f.label !== "Grant or federal money").map((f) => f.label.charAt(0).toLowerCase() + f.label.slice(1));
   const unknowns = [
-    ...(total === null ? ["What it will cost. Agora holds no price for it."] : []),
+    ...(total === null && !p.unknowns.some((u) => /^What this will cost/.test(u)) ? ["What it will cost. Agora holds no price for it."] : []),
     ...(!p.request.funding ? ["Whether grant or federal money pays for it. That can change the rules."] : p.request.funding === "not_sure" ? ["Whether grant or federal money pays for it. The requester isn't sure."] : []),
     ...(blanks.length ? [`From the requester: ${blanks.join(", ")}.`] : []),
     ...(p.agency ? [] : ["Which agency is buying. The rules here are typical ones until it is known."]),

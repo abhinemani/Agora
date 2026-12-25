@@ -155,6 +155,14 @@ export function decide(f: VerdictFacts): Verdict {
     next.splice(0, next.length, "Purchasing signs off on using the co-op's contract. The packet has what it needs.", total == null ? "Then the supplier's quote sets the price." : `Then the order goes ahead at ${cost}.`);
   }
 
+  // Nobody can say staff may order from a co-op while the agency's own rule on co-ops is unread.
+  else if (kind === "staff" && f.cover === "open" && f.coop && rules.policy && !rules.policy.rules.some((r) => r.kind === "coop")) {
+    kind = "act_first";
+    reason = `${cap(f.contract ?? "The contract")} covers this at ${cost}. Agora hasn't read what ${whose(rulesOwner(rules))} own rules say about co-ops.`;
+    approver = "Purchasing";
+    next.splice(0, next.length, "Purchasing confirms that a co-op contract can be used, and who approves the order.", `Then the order goes ahead at ${cost}.`);
+  }
+
   // Federal or grant money, and money nobody has traced yet.
   if (f.funding === "yes") {
     const micro = rules.federal_micro_purchase;

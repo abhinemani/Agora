@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { DirectorySearch } from "./DirectorySearch";
 import { Feedback } from "./Feedback";
@@ -151,6 +152,7 @@ export function RulesExplorer() {
       <Layers lines={map.lines} />
       <Reader who={who} typical={typical} mine={mine} missing={map.missing} keep={keep} setKeep={setKeep} onRead={(r) => (setReading(r), setKeep(new Set(r.policy.rules.map((x) => x.id))))} onSaved={() => setReading(null)} />
       <p className="text-ui-3xs leading-relaxed text-base-dark">Agora&apos;s reading of public documents, to help a person ask the right questions. It isn&apos;t legal advice. The governments named here are examples, not customers.</p>
+      <p className="mt-3 text-ui-xs"><Link href="/examples" className="inline-flex min-h-[44px] items-center font-bold text-primary underline underline-offset-2">See six purchases worked through under these rules</Link></p>
     </div>
   );
 }

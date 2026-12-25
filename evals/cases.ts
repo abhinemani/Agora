@@ -39,6 +39,7 @@ import { contractDetail } from "../lib/contracts";
 import { heldPages } from "../lib/docs";
 import type { Packet } from "../lib/packet";
 import { memoOf } from "../lib/memo";
+import { EXAMPLES as WORKED } from "../lib/examples";
 import { decide, itemFacts, leadItem, type VerdictFacts } from "../lib/verdict";
 import { legwork } from "../lib/legwork";
 import { federalTermsIn } from "../lib/federal-terms";
@@ -2374,6 +2375,27 @@ export const CASES: Case[] = [
       };
     },
     expect: [is<{ bad: string[]; states: string; lines: string }>("held", (v) => !v.bad.length && v.states === "none,none,City of Aurora,none" && v.lines === "Two quotes,A formal bid,Quotes,A formal bid,No quotes needed,Three quotes,Five quotes,Quotes")],
+  },
+  {
+    id: "rules.guard.examples",
+    task: "rules_read",
+    title: "The worked examples rest on real contracts only, and say what the engine says today",
+    canned: {},
+    run: async () => {
+      const text = JSON.stringify(WORKED);
+      const invented = getDb().contracts.filter((c) => c.verification === "demo").flatMap((c) => [c.contract_number, getDb().suppliers.find((s) => s.id === c.supplier_id)?.name ?? ""]).filter(Boolean);
+      const dallas = WORKED.find((e) => e.slug === "dallas-county")!.packet;
+      return {
+        leaked: invented.filter((w) => text.includes(w)),
+        metros: [...new Set(WORKED.map((e) => e.metro))].join(),
+        stale: WORKED.filter((e) => !heldPolicy({ name: e.government, state: e.state })).map((e) => e.slug),
+        vote: dallas.map.vote,
+        // Agora hasn't read Dallas's rule on co-ops, so nobody is told staff can order from one.
+        city: WORKED.find((e) => e.slug === "city-of-dallas")!.packet.verdict.kind,
+        unread: decide({ rules: rulesFor(getDb(), { name: "City of Dallas", state: "TX" }), buyer: { name: "City of Dallas", state: "TX", entity_type: "municipality", population: null }, item: "picnic tables", total: 42_408, cover: "open", contract: "A co-op contract", supplier: "A supplier", coop: "A co-op", funding: "no", state: null } as Parameters<typeof decide>[0]).kind,
+      };
+    },
+    expect: [is<{ leaked: string[]; metros: string; stale: string[]; vote: boolean; city: string; unread: string }>("six examples on real records", (v) => !v.leaked.length && v.metros === "Dallas,Denver,Phoenix" && !v.stale.length && v.vote && v.city === "act_first" && v.unread === "act_first")],
   },
   {
     id: "rules.guard.overlap",

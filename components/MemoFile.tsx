@@ -19,7 +19,7 @@ function save(blob: Blob, name: string) {
 }
 
 /** The memo and its attachments as a Word file, or in an email: the share menu on a phone, a draft file elsewhere. */
-export function MemoFile({ packet: p, drafts }: { packet: Packet; drafts?: Record<string, string> }) {
+export function MemoFile({ packet: p, drafts, example = false }: { packet: Packet; drafts?: Record<string, string>; example?: boolean }) {
   const [busy, setBusy] = useState<string | null>(null);
   const [problem, setProblem] = useState<string | null>(null);
   const [shares, setShares] = useState(false);
@@ -35,7 +35,7 @@ export function MemoFile({ packet: p, drafts }: { packet: Packet; drafts?: Recor
     try {
       const { memoBlob, memoFilename } = await import("@/lib/memo-docx");
       const name = memoFilename(p);
-      const file = new File([await memoBlob(p, drafts)], name, { type: DOCX });
+      const file = new File([await memoBlob(p, drafts, example)], name, { type: DOCX });
       if (how === "word") return save(file, name);
       const m = memoOf(p);
       const email = { subject: `Decision needed: ${m.title}`, body: ["Hello,", "", m.ask, m.why, "", `The memo is attached, with the rules, the options and what isn't known yet.`, "", "Thank you,", p.made_by ?? p.request.details?.from ?? "[Your name]"].join("\n") };
@@ -50,9 +50,11 @@ export function MemoFile({ packet: p, drafts }: { packet: Packet; drafts?: Recor
   };
   return (
     <>
-      <Button disabled={busy !== null} onClick={() => make("email")}>
-        {busy === "email" ? "Attaching the memo" : "Email the memo"}
-      </Button>
+      {!example && (
+        <Button disabled={busy !== null} onClick={() => make("email")}>
+          {busy === "email" ? "Attaching the memo" : "Email the memo"}
+        </Button>
+      )}
       <Button variant="secondary" disabled={busy !== null} onClick={() => make("word")}>
         {busy === "word" ? "Making the file" : "Download for Word"}
       </Button>

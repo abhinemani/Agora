@@ -1,0 +1,120 @@
+{
+ "id": "gov_tx_frisco-isd",
+ "agency": "Frisco Independent School District",
+ "state": "TX",
+ "entity": "school_district",
+ "read_on": "2026-12-25",
+ "docs": [
+  {
+   "id": "0dae69f7",
+   "label": "No purchasing policy could be read. Evidence: web page, Grants and Compliance - Vendor Information",
+   "url": "https://www.friscoisd.org/departments/grants-compliance/vendor-information",
+   "file": null,
+   "sha": "",
+   "chars": 0,
+   "dated": "not found",
+   "read_on": "2026-12-25",
+   "kind": "grants",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  }
+ ],
+ "rules": [
+  {
+   "id": "9a02bc402f",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "All purchases made with District funds need to be made from a vendor that has been approve by the District's Board of Trustees.",
+   "lead": null,
+   "cite": "Web page: Vendor Information, page web",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "0dae69f7",
+   "review": null,
+   "seen_on": "2026-12-25"
+  }
+ ],
+ "wanted": [
+  {
+   "kind": "code",
+   "name": "Board policy on purchasing",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "manual",
+   "name": "Purchasing policy or manual",
+   "status": "found",
+   "url": "https://www.friscoisd.org/docs/default-source/procurement/intent-to-award-document.pdf?sfvrsn=782c7cd7_4",
+   "why": "Procurement board item document: the site refused the file."
+  },
+  {
+   "kind": "signers",
+   "name": "Who can sign and approve, by amount",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "coop",
+   "name": "The vote or agreement to use each co-op",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "grants",
+   "name": "Rules for spending federal grants",
+   "status": "read",
+   "url": "https://www.friscoisd.org/departments/grants-compliance/vendor-information",
+   "why": null
+  },
+  {
+   "kind": "card",
+   "name": "Purchasing card policy",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "page:4a4a0258",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://www.friscoisd.org/docs/default-source/grants-compliance/state-and-federal-grant-operating-guidelines.pdf?sfvrsn=458678d7_4",
+   "why": "State and Federal Grants Manual, July 2025 (revision 2.2026): the site refused the file."
+  },
+  {
+   "kind": "page:43b05209",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://www.friscoisd.org/page/rules-and-regulations",
+   "why": "Opens, but the body text does not reach the reading tool. A person should open it."
+  },
+  {
+   "kind": "page:82a497a0",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://www.friscoisd.org/page/doing-business-with-fisd",
+   "why": "Opens, but the body text does not reach the reading tool. A person should open it."
+  },
+  {
+   "kind": "page:17cf3ae0",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://pol.tasb.org (Frisco ISD, policy CH (LOCAL); exact link not confirmed)",
+   "why": "Not attempted: the host pol.tasb.org refused every policy page tried for other districts in this list. A person can open and save it."
+  }
+ ]
+}

@@ -1,0 +1,236 @@
+{
+ "id": "gov_az_chandler-usd-80",
+ "agency": "Chandler Unified School District",
+ "state": "AZ",
+ "entity": "school_district",
+ "read_on": "2026-12-25",
+ "docs": [
+  {
+   "id": "f2e75a8f",
+   "label": "Vendor Guide for Understanding AZ Procurement Practices",
+   "url": "https://www.cusd80.com/fs/resource-manager/view/dfde85c7-4467-4912-922b-6338d40ee4cc",
+   "file": null,
+   "sha": "",
+   "chars": 0,
+   "dated": "No date shown; the web address suggests it was uploaded in December 2024",
+   "read_on": "2026-12-25",
+   "kind": "manual",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  }
+ ],
+ "rules": [
+  {
+   "id": "134d4b188a",
+   "about": "amount",
+   "does": "requires",
+   "name": "Quotes",
+   "says": null,
+   "quote": "For purchases costing at least $10,000 but less than $50,000, a school district must obtain three oral price quotations.",
+   "lead": null,
+   "cite": "Informal solicitations, page 11",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "f2e75a8f",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "a2fa26b981",
+   "about": "amount",
+   "does": "requires",
+   "name": "Quotes",
+   "says": null,
+   "quote": "These guidelines, set forth in the Uniform System of Financial Records for Arizona School Districts, require a school district to obtain written price quotations from at least three vendors for purchases costing at least $50,000 but not more than $100,000.",
+   "lead": null,
+   "cite": "Informal solicitations, page 11",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "f2e75a8f",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "20b8434cfe",
+   "about": "amount",
+   "does": "requires",
+   "name": "Formal bid",
+   "says": null,
+   "quote": "Purchases of materials or services that exceed the aggregate amount of $100,000 must be procured through the use of a formal solicitation, such as an invitation for bids, a request for proposals, or a request for qualifications.",
+   "lead": null,
+   "cite": "Formal solicitations, page 9",
+   "amount": {
+    "from": 100000,
+    "above": false,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "f2e75a8f",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "b175b726ab",
+   "about": "amount",
+   "does": "requires",
+   "name": "Formal bid",
+   "says": null,
+   "quote": "Notice of a formal solicitation should be issued at least fourteen days before the submission deadline.",
+   "lead": null,
+   "cite": "Formal solicitations, page 9",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "f2e75a8f",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "1771dc7c07",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "Cooperative purchasing allows school districts to purchase materials or services using master contracts solicited by the State or by local purchasing cooperatives.",
+   "lead": null,
+   "cite": "Cooperative purchasing, page 5",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "f2e75a8f",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "a958b7d8d2",
+   "about": "exempt",
+   "does": "exempts",
+   "name": "Exceptions",
+   "says": null,
+   "quote": "A contract may be awarded without competition if the Director of the Department of Administration (for the state) or the Governing Board (for a school district) makes a written determination that there is only one source for the required material, service or construction item.",
+   "lead": null,
+   "cite": "Sole Source Procurements, page 11",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "f2e75a8f",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "e13f7631ed",
+   "about": "exempt",
+   "does": "exempts",
+   "name": "Exceptions",
+   "says": null,
+   "quote": "An emergency only exists if there is a serious and imminent threat to public health, welfare or safety.",
+   "lead": null,
+   "cite": "Emergency Procurements, page 11",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "f2e75a8f",
+   "review": null,
+   "seen_on": "2026-12-25"
+  }
+ ],
+ "wanted": [
+  {
+   "kind": "code",
+   "name": "Board policy on purchasing",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "manual",
+   "name": "Purchasing policy or manual",
+   "status": "read",
+   "url": "https://www.cusd80.com/fs/resource-manager/view/dfde85c7-4467-4912-922b-6338d40ee4cc",
+   "why": null
+  },
+  {
+   "kind": "signers",
+   "name": "Who can sign and approve, by amount",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "coop",
+   "name": "The vote or agreement to use each co-op",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "grants",
+   "name": "Rules for spending federal grants",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "card",
+   "name": "Purchasing card policy",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  }
+ ]
+}

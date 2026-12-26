@@ -14,3 +14,4 @@ seed/cleanup/tasks/
 seed/catalog/source/price-files/cache/
 evals/last-run.json
 seed/catalog/source/oregon/cache/
+seed/rules/found/pages/

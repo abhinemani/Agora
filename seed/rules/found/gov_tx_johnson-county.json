@@ -1,0 +1,136 @@
+{
+ "id": "gov_tx_johnson-county",
+ "agency": "Johnson County",
+ "state": "TX",
+ "entity": "county",
+ "read_on": "2026-12-25",
+ "docs": [
+  {
+   "id": "f93f54e7",
+   "label": "Bidding Procedures web page",
+   "url": "https://www.johnsoncountytx.org/departments/purchasing/bidding-procedures",
+   "file": null,
+   "sha": "",
+   "chars": 0,
+   "dated": "Undated web page",
+   "read_on": "2026-12-25",
+   "kind": "manual",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  }
+ ],
+ "rules": [
+  {
+   "id": "518e7013f9",
+   "about": "amount",
+   "does": "requires",
+   "name": "Formal bid",
+   "says": null,
+   "quote": "Johnson County advertises all Bids and Request for Proposals in the Cleburne Times Review.",
+   "lead": null,
+   "cite": "Bidding Procedures, page web page",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "f93f54e7",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "32ee6f014f",
+   "about": "amount",
+   "does": "requires",
+   "name": "Formal bid",
+   "says": null,
+   "quote": "Bids and Request for Proposal may be obtained through the Johnson County on-line procurement system, Bonfire.",
+   "lead": null,
+   "cite": "Bidding Procedures, page web page",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "f93f54e7",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "0ab782744f",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "Contracts resulting from bid solicitations are awarded by Commissioners Court during the regularly scheduled Monday meetings.",
+   "lead": null,
+   "cite": "Bidding Procedures, page web page",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "f93f54e7",
+   "review": null,
+   "seen_on": "2026-12-25"
+  }
+ ],
+ "wanted": [
+  {
+   "kind": "manual",
+   "name": "Purchasing policy or manual",
+   "status": "read",
+   "url": "https://www.johnsoncountytx.org/departments/purchasing/bidding-procedures",
+   "why": null
+  },
+  {
+   "kind": "code",
+   "name": "Court or board orders on purchasing",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "signers",
+   "name": "Who can sign and approve, by amount",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "coop",
+   "name": "The vote or agreement to use each co-op",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "grants",
+   "name": "Rules for spending federal grants",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "card",
+   "name": "Purchasing card policy",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  }
+ ]
+}

@@ -1,0 +1,299 @@
+{
+ "id": "gov_co_jeffco-public-schools",
+ "agency": "Jeffco Public Schools",
+ "state": "CO",
+ "entity": "school_district",
+ "read_on": "2026-12-25",
+ "docs": [
+  {
+   "id": "b0f99125",
+   "label": "Doing Business with Jeffco Public Schools (vendor guide; Purchasing Procedures table)",
+   "url": "https://resources.finalsite.net/images/v1703954868/jeffcopublicschoolsorg/wrogg2kfpvgkvidb6chv/doing-business-with-jeffco-public-schools.pdf",
+   "file": null,
+   "sha": "",
+   "chars": 0,
+   "dated": "No date shown; the file address suggests it was uploaded around the end of December 2023",
+   "read_on": "2026-12-25",
+   "kind": "manual",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  }
+ ],
+ "rules": [
+  {
+   "id": "7846490137",
+   "about": "amount",
+   "does": "exempts",
+   "name": "No quotes",
+   "says": null,
+   "quote": "P-card preferred method up to the cardholder's single transaction limit.",
+   "lead": null,
+   "cite": "Purchasing Procedures, page not numbered",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "b0f99125",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "d38830148f",
+   "about": "amount",
+   "does": "exempts",
+   "name": "No quotes",
+   "says": null,
+   "quote": "If there are no contracts in place, staff can select vendors.",
+   "lead": null,
+   "cite": "Purchasing Procedures, page not numbered",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "b0f99125",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "ed5cd6b5cc",
+   "about": "amount",
+   "does": "exempts",
+   "name": "No quotes",
+   "says": null,
+   "quote": "Up to $3,500",
+   "lead": null,
+   "cite": "Purchasing Procedures, page not numbered",
+   "amount": {
+    "from": null,
+    "above": false,
+    "to": 3500,
+    "through": true
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "b0f99125",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "4a604a05ff",
+   "about": "amount",
+   "does": "requires",
+   "name": "Quotes",
+   "says": null,
+   "quote": "Purchasing is required to get quotes from 2 or more vendors on transactions valued between $10,000 and up to $50,000.",
+   "lead": null,
+   "cite": "Purchasing Procedures, page not numbered",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "b0f99125",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "eea8434bcb",
+   "about": "amount",
+   "does": "requires",
+   "name": "Formal bid",
+   "says": null,
+   "quote": "$50,000 and above formal bids or requests for proposal will be issued through Purchasing.",
+   "lead": null,
+   "cite": "Purchasing Procedures, page not numbered",
+   "amount": {
+    "from": 50000,
+    "above": false,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "b0f99125",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "8f845aa2fe",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "A PO/Contract must be executed by the Cabinet Level Executive or designee.",
+   "lead": null,
+   "cite": "Purchasing Procedures, $100,000 up to $250,000, page not numbered",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "b0f99125",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "d5cc2a7261",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "PO/Contract must be executed by the Cabinet Level Executive or designee and the Board of Education.",
+   "lead": null,
+   "cite": "Purchasing Procedures, $500,000 or above, page not numbered",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "b0f99125",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "6a128fb7af",
+   "about": "exempt",
+   "does": "exempts",
+   "name": "Exceptions",
+   "says": null,
+   "quote": "Principals may contact fundraising vendors without any involvement from Purchasing.",
+   "lead": null,
+   "cite": "Sales Calls, page not numbered",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "b0f99125",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "071201f86f",
+   "about": "fit",
+   "does": "adds",
+   "name": "Federal money",
+   "says": null,
+   "quote": "The simplified acquisitions threshold is $250,000",
+   "lead": null,
+   "cite": "Federal Funding Provisions supplement (2025.07.18), 4.A, page 2",
+   "amount": {
+    "from": 250000,
+    "above": false,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": true,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "b0f99125",
+   "review": null,
+   "seen_on": "2026-12-25"
+  }
+ ],
+ "wanted": [
+  {
+   "kind": "code",
+   "name": "Board policy on purchasing",
+   "status": "found",
+   "url": "https://jeffcopublicschools.community.diligentoneplatform.com/home/policies/policydoc/84883dcf-f641-468c-9ae6-50248c0992da",
+   "why": "Save by hand. Policy DJ Procurement Procedures: host's robots file could not be read (tried twice), so not opened"
+  },
+  {
+   "kind": "manual",
+   "name": "Purchasing policy or manual",
+   "status": "read",
+   "url": "https://resources.finalsite.net/images/v1703954868/jeffcopublicschoolsorg/wrogg2kfpvgkvidb6chv/doing-business-with-jeffco-public-schools.pdf",
+   "why": null
+  },
+  {
+   "kind": "signers",
+   "name": "Who can sign and approve, by amount",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "coop",
+   "name": "The vote or agreement to use each co-op",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "grants",
+   "name": "Rules for spending federal grants",
+   "status": "found",
+   "url": "https://go.boarddocs.com/co/jeffco/Board.nsf/goto?id=30F4B1268B2C960285257331005EF41A&open=",
+   "why": "Save by hand. Policy DJB Federal Procurement (older board site): request refused"
+  },
+  {
+   "kind": "card",
+   "name": "Purchasing card policy",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "page:d59da3e2",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://jeffcopublicschools.community.diligentoneplatform.com/home/policydoc/7b8a9367-1b3f-43a5-adce-d1176e9d275e",
+   "why": "Save by hand. Policy DJE Bidding Procedures: same reason"
+  }
+ ]
+}

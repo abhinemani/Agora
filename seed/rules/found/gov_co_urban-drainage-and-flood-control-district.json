@@ -1,0 +1,144 @@
+{
+ "id": "gov_co_urban-drainage-and-flood-control-district",
+ "agency": "Urban Drainage and Flood Control District",
+ "state": "CO",
+ "entity": "special_district",
+ "read_on": "2026-12-25",
+ "docs": [
+  {
+   "id": "53b842bb",
+   "label": "Prequalified Contractor Information Sheet",
+   "url": "https://www.mhfd.org/files/92bff9bfa/Prequalified+Contractor+Information+Sheet.pdf",
+   "file": null,
+   "sha": "",
+   "chars": 0,
+   "dated": "No issue date; 2026 cycle (submissions due April 9, 2026)",
+   "read_on": "2026-12-25",
+   "kind": "manual",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  }
+ ],
+ "rules": [
+  {
+   "id": "ea623c111f",
+   "about": "amount",
+   "does": "requires",
+   "name": "Formal bid",
+   "says": null,
+   "quote": "Projects under $1,200,000 in estimated construction cost can be awarded to any Category I or II contractors.",
+   "lead": null,
+   "cite": "Selection, page 2",
+   "amount": {
+    "from": null,
+    "above": false,
+    "to": 1200000,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "53b842bb",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "05137d6d40",
+   "about": "amount",
+   "does": "requires",
+   "name": "Formal bid",
+   "says": null,
+   "quote": "Projects between $1,200,000 and $3,500,000 in estimated construction cost can be awarded to any Category I contractor.",
+   "lead": null,
+   "cite": "Selection, page 2",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "53b842bb",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "9f977144df",
+   "about": "special",
+   "does": "adds",
+   "name": "Local preference",
+   "says": null,
+   "quote": "Work done in Denver is regulated by prevailing wage.",
+   "lead": null,
+   "cite": "Other requirements, page 3",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "53b842bb",
+   "review": null,
+   "seen_on": "2026-12-25"
+  }
+ ],
+ "wanted": [
+  {
+   "kind": "manual",
+   "name": "Purchasing policy or manual",
+   "status": "read",
+   "url": "https://www.mhfd.org/files/92bff9bfa/Prequalified+Contractor+Information+Sheet.pdf",
+   "why": null
+  },
+  {
+   "kind": "code",
+   "name": "The law that set it up, and its board's rules",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "signers",
+   "name": "Who can sign and approve, by amount",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "coop",
+   "name": "The vote or agreement to use each co-op",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "grants",
+   "name": "Rules for spending federal grants",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "card",
+   "name": "Purchasing card policy",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  }
+ ]
+}

@@ -1,0 +1,611 @@
+{
+ "id": "gov_az_scottsdale",
+ "agency": "City of Scottsdale",
+ "state": "AZ",
+ "entity": "municipality",
+ "read_on": "2026-12-25",
+ "docs": [
+  {
+   "id": "4e78a4f0",
+   "label": "City of Scottsdale Procurement Code (code, rules and procedures)",
+   "url": "https://www.scottsdaleaz.gov/docs/default-source/scottsdaleaz/purchasing/procurement-code.pdf?sfvrsn=15946287_2",
+   "file": null,
+   "sha": "",
+   "chars": 0,
+   "dated": "Effective April 18, 2026",
+   "read_on": "2026-12-25",
+   "kind": "manual",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  }
+ ],
+ "rules": [
+  {
+   "id": "242ad61e9f",
+   "about": "amount",
+   "does": "exempts",
+   "name": "No quotes",
+   "says": null,
+   "quote": "For purchases not exceeding $25,000 the procurement agent may seek competition or directly purchase any commodities/services requested provided it is determined that the price is fair and reasonable.",
+   "lead": null,
+   "cite": "R2-187.5(A), page 17",
+   "amount": {
+    "from": null,
+    "above": false,
+    "to": 25000,
+    "through": true
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "4e78a4f0",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "be6a637756",
+   "about": "amount",
+   "does": "exempts",
+   "name": "No quotes",
+   "says": null,
+   "quote": "When determining the value for a Micro Purchase threshold, the tax is to be excluded, but any cost for installation, freight or other miscellaneous costs are to be included as per R2-185.2 and R2-187.1.",
+   "lead": null,
+   "cite": "R2-187.5(B), page 17",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "4e78a4f0",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "bfb709d4b4",
+   "about": "amount",
+   "does": "requires",
+   "name": "Quotes",
+   "says": null,
+   "quote": "For purchases exceeding $25,000 and up to the formal bid limit the procurement agent may use either the fax quote method or the informal quote method as the procurement agent believes is fair and reasonable and in the best interests of the City.",
+   "lead": null,
+   "cite": "R2-187.6(A), page 18",
+   "amount": {
+    "from": 25000,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "4e78a4f0",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "df610f5c81",
+   "about": "amount",
+   "does": "requires",
+   "name": "Quotes",
+   "says": null,
+   "quote": "The procurement agent should locate a minimum of three potential sources/suppliers and send a request for a fax quote listing all pertinent requirements and specifications which will enable the suppliers to give a proper quote based on the request.",
+   "lead": null,
+   "cite": "R2-187.6(B)(1), page 18",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "4e78a4f0",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "4eefc1f9ad",
+   "about": "amount",
+   "does": "requires",
+   "name": "Quotes",
+   "says": null,
+   "quote": "Selection of contractors to provide Professional Services exceeding $25,000 up to the formal bid limit shall be made using the informal request for proposal process.",
+   "lead": null,
+   "cite": "R2-187.11(C), page 22",
+   "amount": {
+    "from": 25000,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "4e78a4f0",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "afc0d416ca",
+   "about": "amount",
+   "does": "requires",
+   "name": "Formal bid",
+   "says": null,
+   "quote": "Procurements of fifty thousand dollars ($50,000) or less shall be made by informal procedures in accordance with the provisions of section 2-187 of this code",
+   "lead": null,
+   "cite": "2-185(a), page 14",
+   "amount": {
+    "from": 50000,
+    "above": false,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "4e78a4f0",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "73c5cdea77",
+   "about": "amount",
+   "does": "requires",
+   "name": "Formal bid",
+   "says": null,
+   "quote": "Procurements of over fifty thousand dollars ($50,000) shall be made by formal procedures in accordance with the provisions of section 2-188 of this code",
+   "lead": null,
+   "cite": "2-185(b), page 14",
+   "amount": {
+    "from": 50000,
+    "above": false,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "4e78a4f0",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "0ff01e4b4e",
+   "about": "amount",
+   "does": "requires",
+   "name": "Formal bid",
+   "says": null,
+   "quote": "The procurement limits set forth above shall be adjusted only through approval by city council.",
+   "lead": null,
+   "cite": "2-185(c), page 14",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "4e78a4f0",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "c69f845e1e",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "The director may delegate the authority for procurement pursuant to the requirements of this code to a department of the city.",
+   "lead": null,
+   "cite": "2-180(c), page 3",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "4e78a4f0",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "d1f84b92e3",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "For City Council awarded solicitations the official notice of intent to award is accomplished via the City Council agenda publication 10 days prior to the City Council meeting.",
+   "lead": null,
+   "cite": "R2-188.8(G)(2), page 35",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "4e78a4f0",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "5e8e29fd69",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "As established by the Council-approved Procurement Code, construction contracts over $50,000 follow formal procedures (e.g. sealed bids or proposals) and contracts $25,000 and over must be awarded by City Council.",
+   "lead": null,
+   "cite": "City Auditor report, Procurement of Construction Services, December 5, 2025, page 2",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "4e78a4f0",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "fb0d8276f6",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "Cooperative purchasing contract means a written agreement with a business for the purchase of goods or services that was bid by another Arizona governmental entity or national consortium of which Scottsdale is a member.",
+   "lead": null,
+   "cite": "2-184, definition, page 8",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "4e78a4f0",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "b3433a2acc",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "This contract must comply with section 2-191 including conforming \"with the purpose and spirit of this code.\"",
+   "lead": null,
+   "cite": "2-184, definition, page 8",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "4e78a4f0",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "d0a149ce59",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "Existing contracts means, as related to section 2-191 of this code, a currently existing contract of another governmental agency or a national consortium that conforms to the purpose and spirit of this code.",
+   "lead": null,
+   "cite": "2-184, definition, page 9",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "4e78a4f0",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "b8fa03cb92",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "The procurement agent shall set up Quote Files for all Atypical, Sole Source (SS) and Other Government Entity (GV) purchases that are over $25,000.",
+   "lead": null,
+   "cite": "P2-187.1(D), page 29",
+   "amount": {
+    "from": 25000,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "4e78a4f0",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "7a3121c691",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "City of Scottsdale",
+   "lead": null,
+   "cite": "S.A.V.E. member agency list, as of September 25, 2026 (kept by the City of Mesa), page PDF",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "4e78a4f0",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "4b19ecb0a5",
+   "about": "exempt",
+   "does": "exempts",
+   "name": "Exceptions",
+   "says": null,
+   "quote": "Atypical Purchases Not Exceeding $50,000",
+   "lead": null,
+   "cite": "R2-187.10, page 21",
+   "amount": {
+    "from": null,
+    "above": false,
+    "to": 50000,
+    "through": true
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "4e78a4f0",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "2aee5c57ba",
+   "about": "exempt",
+   "does": "exempts",
+   "name": "Exceptions",
+   "says": null,
+   "quote": "Atypical purchases, as defined in Section 2-184, may be purchased by direct selection from one vendor upon authorization by the director.",
+   "lead": null,
+   "cite": "R2-187.10, page 21",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "4e78a4f0",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "1a73468f88",
+   "about": "special",
+   "does": "adds",
+   "name": "Local preference",
+   "says": null,
+   "quote": "In the event two or more low responsive bids from responsible bidders are identical in price and meet all the requirements and criteria set forth in the Invitation for Bids, the tie shall be broken according to the following factors in order of priority:",
+   "lead": null,
+   "cite": "R2-188.8(E), page 35",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "4e78a4f0",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "d3d1202e4d",
+   "about": "special",
+   "does": "adds",
+   "name": "Local preference",
+   "says": null,
+   "quote": "1. Business location: a. Scottsdale b. Phoenix Metro area c. State of Arizona 2. Drawing lots.",
+   "lead": null,
+   "cite": "R2-187.6(C)(12)(d), page 19-20",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "4e78a4f0",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "280c141a79",
+   "about": "special",
+   "does": "adds",
+   "name": "Local preference",
+   "says": null,
+   "quote": "In determining the lowest bidder, the amount of the applicable City Transaction Privilege or Use Tax is not a bid factor if a competing bidder located outside the City is not subject to an equal tax rate.",
+   "lead": null,
+   "cite": "R2-187.6(C)(10), page 19",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "4e78a4f0",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "4c502f61f8",
+   "about": "fit",
+   "does": "adds",
+   "name": "Federal money",
+   "says": null,
+   "quote": "If the procurement involves the expenditure of federal assistance or contract monies or is subject to state law, the director shall comply with federal and state law and authorized regulations which are mandatory applicable and which may not be reflected in this procurement code.",
+   "lead": null,
+   "cite": "2-181(B), page 4",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": true,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "4e78a4f0",
+   "review": null,
+   "seen_on": "2026-12-25"
+  }
+ ],
+ "wanted": [
+  {
+   "kind": "manual",
+   "name": "Purchasing policy or manual",
+   "status": "read",
+   "url": "https://www.scottsdaleaz.gov/docs/default-source/scottsdaleaz/purchasing/procurement-code.pdf?sfvrsn=15946287_2",
+   "why": null
+  },
+  {
+   "kind": "code",
+   "name": "City code and charter on purchasing",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "signers",
+   "name": "Who can sign and approve, by amount",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "coop",
+   "name": "The vote or agreement to use each co-op",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "grants",
+   "name": "Rules for spending federal grants",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "card",
+   "name": "Purchasing card policy",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  }
+ ]
+}

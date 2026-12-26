@@ -1,0 +1,410 @@
+{
+ "id": "gov_tx_dallas-ft-worth-international-airport",
+ "agency": "Dallas Fort Worth International Airport",
+ "state": "TX",
+ "entity": "special_district",
+ "read_on": "2026-12-25",
+ "docs": [
+  {
+   "id": "734f89e7",
+   "label": "Procurement FAQs web page; delegation limits from the January 9, 2020 board packet (MWBE Program Policy citing Board Resolution 2007-11-306)",
+   "url": "https://www.dfwairport.com/business/opportunities/procurement/proc-faqs/",
+   "file": null,
+   "sha": "",
+   "chars": 0,
+   "dated": "Web page, copy of December 5, 2026; policy effective June 1, 2020",
+   "read_on": "2026-12-25",
+   "kind": "manual",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  }
+ ],
+ "rules": [
+  {
+   "id": "272b4a47c7",
+   "about": "amount",
+   "does": "requires",
+   "name": "Quotes",
+   "says": null,
+   "quote": "Pursuant to Board Resolution #2007-11-306, titled as \"Delegation of Expenditure Authority,\" whereby the Board approved increasing the CEO's delegated contracting /expenditure authority up to $50,000 for all contracts, and raised the threshold at which biddable contracts must be competitively bid to those valued above $50,000, for all procurement contracts valued at between $3,000 and $50,000, the Airport shall contact and solicit bids or quotes from at least two Historically Under-utilized Businesses (HUB) as required by State law, and shall also contact and solicit bids from at least two HUB and/or MWBEs.",
+   "lead": null,
+   "cite": "MWBE Program Policy IV.B.1 (effective June 1, 2020), page 4 of policy",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "734f89e7",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "212e621821",
+   "about": "amount",
+   "does": "requires",
+   "name": "Formal bid",
+   "says": null,
+   "quote": "The DFW Airport follows State of Texas procurement laws as they pertain to municipalities (primarily Local Government Code 252). Unless exempted under law, requirements for any goods or general services with an estimated cost in excess of $100,000 will be published in newspapers in both the cities of Dallas and Fort Worth, Texas. These advertisements will be published once a week for two consecutive weeks, typically on Sundays, in the “classified legal notice” sections of said newspapers.",
+   "lead": null,
+   "cite": "Procurement FAQs, Local Government Code 252, page web page",
+   "amount": {
+    "from": 100000,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "734f89e7",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "03d564153b",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "PURCHASE ORDERS BETWEEN $25,000.00 AND $50,000.00 (NOVEMBER 2019)",
+   "lead": null,
+   "cite": "Board packet, Jan 9, 2020 (monthly report), page unnumbered",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "734f89e7",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "7572e900d6",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "Report to the Airport Board all Contracts and Purchase Orders valued between $25,000.00 and $50,000.00, and Contracts Increases/Decreases valued between $25,000.00 and $50,000.00, for the month of February 2022.",
+   "lead": null,
+   "cite": "Board packet, April 7, 2022, Item 20 (monthly report), page 5",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "734f89e7",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "384d25d144",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "Any delivery order exceeding $500,000 will be presented to the Airport Board for approval.",
+   "lead": null,
+   "cite": "Board agenda, Nov 5, 2026, Item I-3, page 8",
+   "amount": {
+    "from": 500000,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "734f89e7",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "19a019bcaf",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "suppliers with DFW Board-approved cooperative contracts can offer goods and services to DFW Airport business units.",
+   "lead": null,
+   "cite": "Procurement web page, page web page",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "734f89e7",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "a158537ab7",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "This purchase will be made through Sourcewell contract no. 111522-TEA.",
+   "lead": null,
+   "cite": "Board agenda, Nov 5, 2026, Item I-1, page 6",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "734f89e7",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "e19817f1c5",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "DFW - 21302 purchase will be made through Omnia Partners contract no. R2480809.",
+   "lead": null,
+   "cite": "Board agenda, Nov 5, 2026, Item I-2, page 7",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "734f89e7",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "7b6e66e39a",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "This purchase will be made through National Purchasing Partners contract no. PS25680.",
+   "lead": null,
+   "cite": "Board agenda, Nov 5, 2026, Item O-2, page 16",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "734f89e7",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "08f239bff4",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "This contract will be made through TIPS contract no. 230901.",
+   "lead": null,
+   "cite": "Board agenda, Nov 5, 2026, Item O-8, page 22",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "734f89e7",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "1107ecc8c6",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "The Choice Partners cooperative, is a division of HCDE, and was approved by Resolution No. 2026-09-229, dated September 3, 2026.",
+   "lead": null,
+   "cite": "Board agenda, Nov 5, 2026, Item F-3, page 25",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "734f89e7",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "84f9b4b4cc",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "This contract will be made through Regional 19 Allied States Cooperative contract no. 25-7518",
+   "lead": null,
+   "cite": "Board agenda, Oct 2, 2025, Item O-9, page 16",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "734f89e7",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "ff3c08f0d8",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "Purchase order no. DFW12679 was made through HGAC contract no. RA05-21,",
+   "lead": null,
+   "cite": "Board agenda, Oct 2, 2025, Item O-10, page 17",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "734f89e7",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "b26c77278f",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "This contract will be through DIR contract no. DIR-CPO-5241 which is available to local Government agencies",
+   "lead": null,
+   "cite": "Board agenda, Oct 2, 2025, Item F-5, page 23",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "734f89e7",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "c1c568b1aa",
+   "about": "exempt",
+   "does": "exempts",
+   "name": "Exceptions",
+   "says": null,
+   "quote": "This Contract is exempt from public procurement in accordance to Local Government Code 252.022,",
+   "lead": null,
+   "cite": "Board packet, Oct 13, 2022, Item 8, page 2",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "734f89e7",
+   "review": null,
+   "seen_on": "2026-12-25"
+  }
+ ],
+ "wanted": [
+  {
+   "kind": "manual",
+   "name": "Purchasing policy or manual",
+   "status": "read",
+   "url": "https://www.dfwairport.com/business/opportunities/procurement/proc-faqs/",
+   "why": null
+  },
+  {
+   "kind": "code",
+   "name": "The law that set it up, and its board's rules",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "signers",
+   "name": "Who can sign and approve, by amount",
+   "status": "read",
+   "url": "https://www.dfwairport.com/business/opportunities/procurement/proc-faqs/",
+   "why": null
+  },
+  {
+   "kind": "coop",
+   "name": "The vote or agreement to use each co-op",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "grants",
+   "name": "Rules for spending federal grants",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "card",
+   "name": "Purchasing card policy",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  }
+ ]
+}

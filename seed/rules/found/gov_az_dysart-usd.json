@@ -1,0 +1,287 @@
+{
+ "id": "gov_az_dysart-usd",
+ "agency": "Dysart Unified School District",
+ "state": "AZ",
+ "entity": "school_district",
+ "read_on": "2026-12-25",
+ "docs": [
+  {
+   "id": "41a53471",
+   "label": "How to Do Business with DUSD",
+   "url": "https://dysart.org/cms/uploads/files/35/How%20to%20do%20Business%20with%20DUSD%205.9.24.pdf",
+   "file": null,
+   "sha": "",
+   "chars": 0,
+   "dated": "May 9, 2024 (from the file name)",
+   "read_on": "2026-12-25",
+   "kind": "manual",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  }
+ ],
+ "rules": [
+  {
+   "id": "d9149eb5be",
+   "about": "amount",
+   "does": "requires",
+   "name": "Quotes",
+   "says": null,
+   "quote": "Once the District reaches $10,000.00 in expenditures with any given vendor or in any given commodity during the fiscal year, each subsequent purchase must be covered by written price quotations until the District reaches the threshold for bids.",
+   "lead": null,
+   "cite": "Written Quotations, page 3",
+   "amount": {
+    "from": 10000,
+    "above": false,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "41a53471",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "f5d3bee82e",
+   "about": "amount",
+   "does": "requires",
+   "name": "Quotes",
+   "says": null,
+   "quote": "Written price quotations must be obtained from at least three (3) vendors.",
+   "lead": null,
+   "cite": "Written Quotations, page 3",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "41a53471",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "5d877232fb",
+   "about": "amount",
+   "does": "requires",
+   "name": "Formal bid",
+   "says": null,
+   "quote": "The District conducts a formal competitive sealed solicitation for purchases of goods or services that are anticipated to exceed $100,000.00 with any given vendor or in any given commodity during the fiscal year.",
+   "lead": null,
+   "cite": "Formal Solicitations, page 4",
+   "amount": {
+    "from": 100000,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "41a53471",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "45f67a9a90",
+   "about": "amount",
+   "does": "requires",
+   "name": "Formal bid",
+   "says": null,
+   "quote": "The bid/proposal process generally takes eight to twelve weeks from issuance of the solicitation to formal contract award.",
+   "lead": null,
+   "cite": "Formal Solicitations, page 4",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "41a53471",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "16c307d993",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "The District encourages the use of Contracted Vendors before utilization of non-Contracted Vendors.",
+   "lead": null,
+   "cite": "Contracted Vendors, page 4",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "41a53471",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "bacecbbd0e",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "Contracted Vendors can receive awards from Dysart-issued solicitations, or from one of the cooperative groups listed below.",
+   "lead": null,
+   "cite": "Contracted Vendors, page 4",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "41a53471",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "2bad1c30c3",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "DUSD is a member of and participates in the following purchasing consortiums:",
+   "lead": null,
+   "cite": "Cooperative Purchasing, page 4",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "41a53471",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "a958f0cc61",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "Dysart Unified School District is a member of the purchasing consortiums listed below. [...] Arizona State Procurement Office (SPO) [...] Greater Phoenix Purchasing Consortium of Schools (GPPCS) [...] Strategic Alliance for Volume Expenditures (SAVE) [...] Mohave Educational Services Cooperative (MESC) [...] 1Government Procurement Alliance (1GPA) [...] OMNIA Partners (OMNIA)",
+   "lead": null,
+   "cite": "Vendor information page, membership list, page web page",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "41a53471",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "3ce6a14a56",
+   "about": "special",
+   "does": "adds",
+   "name": "Local preference",
+   "says": null,
+   "quote": "encourages participation by all businesses in our solicitation process, including but not limited to: local businesses, small businesses, minority-owned firms, and women's business enterprises.",
+   "lead": null,
+   "cite": "Vendor information page, page web page",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "41a53471",
+   "review": null,
+   "seen_on": "2026-12-25"
+  }
+ ],
+ "wanted": [
+  {
+   "kind": "code",
+   "name": "Board policy on purchasing",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "manual",
+   "name": "Purchasing policy or manual",
+   "status": "read",
+   "url": "https://dysart.org/cms/uploads/files/35/How%20to%20do%20Business%20with%20DUSD%205.9.24.pdf",
+   "why": null
+  },
+  {
+   "kind": "signers",
+   "name": "Who can sign and approve, by amount",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "coop",
+   "name": "The vote or agreement to use each co-op",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "grants",
+   "name": "Rules for spending federal grants",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "card",
+   "name": "Purchasing card policy",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  }
+ ]
+}

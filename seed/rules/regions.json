@@ -1,0 +1,221 @@
+{
+ "about": "What sits between a state and its cities in each metro area: groups that buy together, and the districts and councils that cover more than one city. A regional body rarely tells a city how to buy. It matters in two ways: it shares contracts a city can use, and it buys under rules of its own. `directory` is the government's id in lib/directory.ts. A `says` needs a source. Read by lib/region.ts.",
+ "read_on": "2026-12-26",
+ "regions": {
+  "dallas-fort-worth": {
+   "groups": [
+    {
+     "id": "coop_txshare",
+     "name": "TXShare",
+     "run_by": "North Central Texas Council of Governments",
+     "says": "The council of governments bids the contracts. A government signs one agreement with it, then orders under it.",
+     "source": {
+      "label": "TXShare master interlocal agreement",
+      "url": "https://brazos.org/Portals/0/BOD/Presentations/2026/2026-03-30-06-TXShare-Purchasing-Program-Interlocal-Agreement.pdf",
+      "how": "excerpt"
+     }
+    },
+    {
+     "id": "coop_tarrant",
+     "name": "Tarrant County's co-op",
+     "run_by": "Tarrant County",
+     "says": "The county shares its own contracts with the governments on its list.",
+     "source": {
+      "label": "Tarrant County's list of participants",
+      "url": "https://www.tarrantcountytx.gov/content/dam/main/purchasing/Cooperative_Purchasing/ParticipatingEntities.pdf",
+      "how": "excerpt"
+     }
+    },
+    {
+     "id": "coop_ccgpf",
+     "name": "Collin County Governmental Purchasers Forum",
+     "run_by": "Collin County",
+     "says": "Governments in and around Collin County that can use each other's contracts.",
+     "source": {
+      "label": "The forum's member list",
+      "url": "https://www.collincountytx.gov/docs/default-source/purchasing/documents/ccgpf-member-list-02-16-26.pdf?sfvrsn=7e8e85ff_5",
+      "how": "excerpt"
+     }
+    },
+    {
+     "id": "coop_epcnt",
+     "name": "Educational Purchasing Cooperative of North Texas",
+     "run_by": "Its member schools",
+     "says": "School districts and colleges that share contracts.",
+     "source": null
+    }
+   ],
+   "bodies": [
+    {
+     "directory": "gov_tx_north-central-texas-council-of-governments",
+     "name": "North Central Texas Council of Governments",
+     "kind": "Council of governments"
+    },
+    {
+     "directory": "gov_tx_dallas-area-rapid-transit",
+     "name": "Dallas Area Rapid Transit",
+     "kind": "Transit"
+    },
+    {
+     "directory": "gov_tx_trinity-metro",
+     "name": "Trinity Metro",
+     "kind": "Transit"
+    },
+    {
+     "directory": "gov_tx_denton-county-transportation-authority",
+     "name": "Denton County Transportation Authority",
+     "kind": "Transit"
+    },
+    {
+     "directory": "gov_tx_north-texas-tollway-auth",
+     "name": "North Texas Tollway Authority",
+     "kind": "Toll road"
+    },
+    {
+     "directory": "gov_tx_dallas-ft-worth-international-airport",
+     "name": "Dallas Fort Worth International Airport",
+     "kind": "Airport"
+    },
+    {
+     "directory": "gov_tx_north-texas-municipal-water-district",
+     "name": "North Texas Municipal Water District",
+     "kind": "Water"
+    },
+    {
+     "directory": "gov_tx_tarrant-regional-water-district",
+     "name": "Tarrant Regional Water District",
+     "kind": "Water"
+    },
+    {
+     "directory": "gov_tx_trinity-river-authority-of-texas",
+     "name": "Trinity River Authority",
+     "kind": "Water"
+    },
+    {
+     "directory": "gov_tx_parkland-health-and-hospital-system",
+     "name": "Parkland Health",
+     "kind": "Hospital"
+    },
+    {
+     "directory": "gov_tx_tarrant-county-hospital-district-dba-jps-health-network",
+     "name": "JPS Health Network",
+     "kind": "Hospital"
+    },
+    {
+     "directory": "gov_tx_dallas-college",
+     "name": "Dallas College",
+     "kind": "College"
+    },
+    {
+     "directory": "gov_tx_tarrant-county-college",
+     "name": "Tarrant County College",
+     "kind": "College"
+    },
+    {
+     "directory": "gov_tx_collin-college",
+     "name": "Collin College",
+     "kind": "College"
+    },
+    {
+     "directory": "gov_tx_education-service-center-region-10",
+     "name": "Education Service Center Region 10",
+     "kind": "School services"
+    },
+    {
+     "directory": "gov_tx_education-service-center-region-11",
+     "name": "Education Service Center Region 11",
+     "kind": "School services"
+    }
+   ]
+  },
+  "denver": {
+   "groups": [
+    {
+     "id": null,
+     "name": "MAPO",
+     "run_by": "Governments along the Front Range",
+     "says": "Members issue bids together for things they all buy, and use each other's agreements.",
+     "source": {
+      "label": "Jefferson County on cooperative purchasing",
+      "url": "https://www.jeffco.us/1764/Cooperative-Purchasing",
+      "how": "excerpt"
+     }
+    }
+   ],
+   "bodies": [
+    {
+     "directory": null,
+     "name": "Denver Regional Council of Governments",
+     "kind": "Council of governments"
+    },
+    {
+     "directory": "gov_co_denver-regional-transportation-district",
+     "name": "Regional Transportation District",
+     "kind": "Transit"
+    },
+    {
+     "directory": "gov_co_denver-water",
+     "name": "Denver Water",
+     "kind": "Water"
+    },
+    {
+     "directory": "gov_co_metro-water-recovery",
+     "name": "Metro Water Recovery",
+     "kind": "Water"
+    },
+    {
+     "directory": "gov_co_urban-drainage-and-flood-control-district",
+     "name": "Urban Drainage and Flood Control District",
+     "kind": "Flood control"
+    }
+   ]
+  },
+  "phoenix": {
+   "groups": [
+    {
+     "id": null,
+     "name": "S.A.V.E.",
+     "run_by": "Arizona governments, with the City of Mesa keeping the records",
+     "says": "Each member's contract carries words that let the other members buy on the same prices and terms. It issues no bids itself.",
+     "source": {
+      "label": "City of Mesa on S.A.V.E.",
+      "url": "https://www.mesaaz.gov/Business-Development/Procurement-Services/SAVE",
+      "how": "excerpt"
+     }
+    }
+   ],
+   "bodies": [
+    {
+     "directory": "gov_az_maricopa-association-of-governments",
+     "name": "Maricopa Association of Governments",
+     "kind": "Council of governments"
+    },
+    {
+     "directory": "gov_az_valley-metro-regional-public-transportation-authority",
+     "name": "Valley Metro",
+     "kind": "Transit"
+    },
+    {
+     "directory": "gov_az_phoenix-mesa-gateway-airport",
+     "name": "Phoenix-Mesa Gateway Airport Authority",
+     "kind": "Airport"
+    },
+    {
+     "directory": "gov_az_central-arizona-water-conservation-district",
+     "name": "Central Arizona Water Conservation District",
+     "kind": "Water"
+    },
+    {
+     "directory": "gov_az_maricopa-county-special-health-care-district-dba-valleywise-",
+     "name": "Valleywise Health",
+     "kind": "Hospital"
+    },
+    {
+     "directory": "gov_az_maricopa-county-community-college-district",
+     "name": "Maricopa County Community College District",
+     "kind": "College"
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,409 @@
+{
+ "id": "gov_co_denver-health-and-hospital-authority",
+ "agency": "Denver Health and Hospital Authority",
+ "state": "CO",
+ "entity": "special_district",
+ "read_on": "2026-12-25",
+ "docs": [
+  {
+   "id": "5abcb3b8",
+   "label": "Methods of Purchasing (read with Contract Policy, PolicyStat 12074447)",
+   "url": "https://www.denverhealth.org/-/media/files/about/for-vendors/2023/methods-of-purchasing",
+   "file": null,
+   "sha": "",
+   "chars": 0,
+   "dated": "Last approved and revised November 2021; next review was due November 2024. Contract Policy revised August 2022.",
+   "read_on": "2026-12-25",
+   "kind": "manual",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  }
+ ],
+ "rules": [
+  {
+   "id": "8b8d4aeb0b",
+   "about": "amount",
+   "does": "exempts",
+   "name": "No quotes",
+   "says": null,
+   "quote": "Open Market: Not subject to bidding procedures. Supplies or services less than $5,000.00.",
+   "lead": null,
+   "cite": "C.5, page 7",
+   "amount": {
+    "from": null,
+    "above": false,
+    "to": 5000,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "5abcb3b8",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "644f843a17",
+   "about": "amount",
+   "does": "requires",
+   "name": "Quotes",
+   "says": null,
+   "quote": "Any contract for supplies or services between $5,000.00 and $25,000.00 may be procured by an informal procedure in a manner that achieves maximum competition between bidders and maximum economy to the Authority.",
+   "lead": null,
+   "cite": "C.4.a, page 7",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "5abcb3b8",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "cc0b6c7811",
+   "about": "amount",
+   "does": "requires",
+   "name": "Quotes",
+   "says": null,
+   "quote": "A minimum of three (3) qualified and responsive vendors must be contacted unless the Purchasing department approves a no substitute or sole source justification.",
+   "lead": null,
+   "cite": "C.4.b, page 7",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "5abcb3b8",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "45f7fae869",
+   "about": "amount",
+   "does": "requires",
+   "name": "Formal bid",
+   "says": null,
+   "quote": "A formal contract is a contract for the purchase (or leasing) of goods and services estimated at $25,000.00 or more.",
+   "lead": null,
+   "cite": "C.3.a, page 6",
+   "amount": {
+    "from": 25000,
+    "above": false,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "5abcb3b8",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "0e67c3643e",
+   "about": "amount",
+   "does": "requires",
+   "name": "Formal bid",
+   "says": null,
+   "quote": "The Purchasing Manager has the discretion to increase this amount to $100,000.00 if he/she deems it to be in the best interest of DHHA.",
+   "lead": null,
+   "cite": "C.3.a.i, page 6",
+   "amount": {
+    "from": 100000,
+    "above": false,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "5abcb3b8",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "0806799513",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "$1,000,000 and over – Level 6: Requestor – CEO – Board – Purchasing.",
+   "lead": null,
+   "cite": "A.12.a, page 4",
+   "amount": {
+    "from": 1000000,
+    "above": false,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "5abcb3b8",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "4472a2b0da",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "$250,000 to $999,999.00 – Level 5: Requestor – CEO – Purchasing.",
+   "lead": null,
+   "cite": "A.12.a, page 4",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "5abcb3b8",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "b5d11973db",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "$50,000 to $250,000 – Level 4: Requestor – Exec Staff – Purchasing.",
+   "lead": null,
+   "cite": "A.12.a, page 4",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "5abcb3b8",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "3d0f87fb52",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "The Board shall review and approve all expenditure requests in the amount of $1,000,000 or more.",
+   "lead": null,
+   "cite": "Contract Policy, A.1, page 4",
+   "amount": {
+    "from": 1000000,
+    "above": false,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "5abcb3b8",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "d597b8d96b",
+   "about": "exempt",
+   "does": "exempts",
+   "name": "Exceptions",
+   "says": null,
+   "quote": "Any purchase deemed not in the best interest of DHHA by the Purchasing Manager approval.",
+   "lead": null,
+   "cite": "C.7.a, page 8",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "5abcb3b8",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "7ff684c222",
+   "about": "exempt",
+   "does": "exempts",
+   "name": "Exceptions",
+   "says": null,
+   "quote": "The justification for the sole source procurement of a product or service in an amount greater than $1,000,000.00 must be presented to the Denver Health Board of Directors for approval.",
+   "lead": null,
+   "cite": "C.7.c.viii, page 10",
+   "amount": {
+    "from": 1000000,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "5abcb3b8",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "cec05f895d",
+   "about": "fit",
+   "does": "adds",
+   "name": "Federal money",
+   "says": null,
+   "quote": "Per 2 CFR 200.67, the micro-purchase threshold is $10,000, unless otherwise stated by a sponsor.",
+   "lead": null,
+   "cite": "C.5.a.i, page 7",
+   "amount": {
+    "from": 10000,
+    "above": false,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": true,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "5abcb3b8",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "bee09fd7c7",
+   "about": "fit",
+   "does": "adds",
+   "name": "Federal money",
+   "says": null,
+   "quote": "For construction projects costing $150,000.00 or more that will be charged to a sponsored project or program, DHHA Purchasing will utilize a sealed bids process.",
+   "lead": null,
+   "cite": "C.3.c, page 7",
+   "amount": {
+    "from": 150000,
+    "above": false,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": true,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "5abcb3b8",
+   "review": null,
+   "seen_on": "2026-12-25"
+  }
+ ],
+ "wanted": [
+  {
+   "kind": "manual",
+   "name": "Purchasing policy or manual",
+   "status": "read",
+   "url": "https://www.denverhealth.org/-/media/files/about/for-vendors/2023/methods-of-purchasing",
+   "why": null
+  },
+  {
+   "kind": "code",
+   "name": "The law that set it up, and its board's rules",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "signers",
+   "name": "Who can sign and approve, by amount",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "coop",
+   "name": "The vote or agreement to use each co-op",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "grants",
+   "name": "Rules for spending federal grants",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "card",
+   "name": "Purchasing card policy",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  }
+ ]
+}

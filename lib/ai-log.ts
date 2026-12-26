@@ -32,6 +32,8 @@ export const TASKS = {
   price_sheet: "Reading a price sheet",
   rules_find: "Finding a government's purchasing policy",
   rules_read: "Reading a purchasing policy",
+  rules_gather: "Finding every document an agency's rules are in",
+  rules_extract: "Reading every rule in a document",
 } as const;
 export type Task = keyof typeof TASKS;
 

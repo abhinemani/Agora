@@ -1,0 +1,230 @@
+{
+ "id": "gov_co_lakewood",
+ "agency": "City of Lakewood",
+ "state": "CO",
+ "entity": "municipality",
+ "read_on": "2026-12-25",
+ "docs": [
+  {
+   "id": "45242206",
+   "label": "Doing Business with the City of Lakewood",
+   "url": "https://www.lakewoodco.gov/files/assets/public/v/3/finance/pdfs/doing-business-with-the-city-of-lakewood-july-2026.pdf",
+   "file": null,
+   "sha": "",
+   "chars": 0,
+   "dated": "Rev 7-13-2026",
+   "read_on": "2026-12-25",
+   "kind": "manual",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  }
+ ],
+ "rules": [
+  {
+   "id": "c3f018ff19",
+   "about": "amount",
+   "does": "exempts",
+   "name": "No quotes",
+   "says": null,
+   "quote": "$0 - $12,499 | Purchases made at Department discretion | Procurement Card",
+   "lead": null,
+   "cite": "Purchasing Dollar Thresholds, page not numbered",
+   "amount": {
+    "from": 12499,
+    "above": false,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "45242206",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "a72fe90413",
+   "about": "amount",
+   "does": "requires",
+   "name": "Quotes",
+   "says": null,
+   "quote": "$12,500 - $84,999 | Three quotes; or | Cooperative Agreement; or | Other Public Agency (piggyback); or | Sole Source; or | Solicitation via BidNet",
+   "lead": null,
+   "cite": "Purchasing Dollar Thresholds, page not numbered",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "45242206",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "2e8b952fb5",
+   "about": "amount",
+   "does": "requires",
+   "name": "Formal bid",
+   "says": null,
+   "quote": "$85,000 or greater | Formal competitive process (solicitation) via BidNet | Cooperative Agreement | Other Public Agency (piggyback)",
+   "lead": null,
+   "cite": "Purchasing Dollar Thresholds, page not numbered",
+   "amount": {
+    "from": 85000,
+    "above": false,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "45242206",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "5c2e183b57",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "$85,000 or greater | Formal competitive process (solicitation) via BidNet | Cooperative Agreement | Other Public Agency (piggyback)",
+   "lead": null,
+   "cite": "Purchasing Dollar Thresholds, page not numbered",
+   "amount": {
+    "from": 85000,
+    "above": false,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "45242206",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "58f740e187",
+   "about": "exempt",
+   "does": "exempts",
+   "name": "Exceptions",
+   "says": null,
+   "quote": "Note: Professional services (architect, engineering, IT Consulting) are exempt from above requirements",
+   "lead": null,
+   "cite": "Purchasing Dollar Thresholds, page not numbered",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "45242206",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "47cc018170",
+   "about": "special",
+   "does": "adds",
+   "name": "Local preference",
+   "says": null,
+   "quote": "BidNet used as a resource for local vendor sourcing",
+   "lead": null,
+   "cite": "Rocky Mountain E-Purchasing System (RMEPS/BidNet), page not numbered",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "45242206",
+   "review": null,
+   "seen_on": "2026-12-25"
+  }
+ ],
+ "wanted": [
+  {
+   "kind": "manual",
+   "name": "Purchasing policy or manual",
+   "status": "read",
+   "url": "https://www.lakewoodco.gov/files/assets/public/v/3/finance/pdfs/doing-business-with-the-city-of-lakewood-july-2026.pdf",
+   "why": null
+  },
+  {
+   "kind": "code",
+   "name": "City code and charter on purchasing",
+   "status": "found",
+   "url": "https://www.lakewoodco.gov/files/assets/public/v/1/city-clerks-office/pdfs/city-council-ordinances/2022/o-2022-15.pdf",
+   "why": "Save by hand. Opens, but is a scanned image with no readable text; this is the city's purchasing ordinance (chapter 3.04)"
+  },
+  {
+   "kind": "signers",
+   "name": "Who can sign and approve, by amount",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "coop",
+   "name": "The vote or agreement to use each co-op",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "grants",
+   "name": "Rules for spending federal grants",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "card",
+   "name": "Purchasing card policy",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "page:abac2748",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://lakewood.municipal.codes/",
+   "why": "Save by hand. Robots file disallows automated reading"
+  }
+ ]
+}

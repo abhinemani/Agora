@@ -437,7 +437,10 @@ require('fs').mkdirSync(OUT, { recursive: true });
     // What can I buy? One purchase by address, then the agency this browser named is the one it opens on.
     await p.goto(B + '/what-can-i-buy?who=co.city-of-aurora&item=office%20chairs&cost=20000&grant=1'); await p.locator('[data-lane=federal][data-decides]').waitFor({ timeout: 30000 });
     await p.goto(B + '/what-can-i-buy?who=tx.city-of-dallas'); await p.locator('[data-buy-ladder] li:has-text("Over $300,000"):has-text("City council")').waitFor({ timeout: 30000 });
-    await p.locator('[data-every-rule]').click(); await p.locator('[data-topic=contract]').click(); await p.locator('[data-rule="policy:dallas-coop"]').waitFor({ timeout: 30000 }); await p.goto(B + '/what-can-i-buy?who=tx.city-of-dallas');
+    await p.locator('[data-every-rule]').click(); await p.locator('[data-topic=contract]').click(); await p.locator('[data-rule="policy:dallas-coop"]').waitFor({ timeout: 30000 });
+    // The rules explorer: a metro area side by side, then a rule looked up in everyday words.
+    await p.goto(B + '/what-can-i-buy/rules?region=dallas-fort-worth&cost=75000'); await p.locator('[data-region-spread]:has-text("different ways")').waitFor({ timeout: 30000 });
+    await p.locator('#rule-who').selectOption('tx.dallas-county'); await p.locator('#rule-q').fill('piggyback'); await p.locator('[data-rule-search] button').click(); await p.locator('[data-rule="policy:dc-coop"]').waitFor({ timeout: 30000 }); await p.goto(B + '/what-can-i-buy?who=tx.city-of-dallas');
     await p.locator('[data-keep-agency]').click(); await p.waitForURL(/what-can-i-buy$/, { timeout: 30000 }); await p.locator('[data-buy-head]:has-text("The City of Dallas can buy up to $3,000")').waitFor({ timeout: 30000 });
     await p.goto(B + '/examples'); if (await p.locator('[data-example]').count() !== 6) throw new Error('six examples expected');
     await p.locator('[data-example=dallas-county]').click(); await p.locator('[data-example-note]:has-text("not a real request")').waitFor({ timeout: 30000 });

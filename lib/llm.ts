@@ -130,19 +130,28 @@ export interface WebPage {
   pdf?: string;
 }
 
+/** What a search turned up. `refused` holds the pages that wouldn't open, with the API's reason: a site whose robots rules
+ * bar automated reading answers "url_not_allowed". */
+export interface Browsed {
+  pages: WebPage[];
+  seen: { url: string; title: string }[];
+  refused: { url: string; why: string }[];
+}
+
 /** Have the model search the web and open pages, and hand back what it opened. What it says about them is dropped: the
  * caller reads the pages itself. The searching and fetching run on the API's side, which keeps to each site's robots rules. */
-export async function browse(opts: { task: Task; system: string; user: string; about?: string; searches: number; fetches: number; timeoutMs?: number }): Promise<{ pages: WebPage[] } | null> {
+export async function browse(opts: { task: Task; system: string; user: string; about?: string; searches: number; fetches: number; timeoutMs?: number }): Promise<Browsed | null> {
   const meta = { task: opts.task, prompt: fingerprint(MODEL, opts.system), input: opts.about ?? "" };
   promptsSeen.set(opts.task, meta.prompt);
   const started = Date.now();
   const fail = (reason: string) => (record({ ...meta, outcome: "failed", reason, ms: Date.now() - started }), null);
   if (stub === "off") return null;
-  const out: { pages: WebPage[] } = { pages: [] };
+  const out: Browsed = { pages: [], seen: [], refused: [] };
+  const tokens: Tokens = { input: 0, output: 0, cache_write: 0, cache_read: 0 };
   if (stub) {
-    const canned = (await stub({ task: opts.task, system: opts.system, user: opts.user })) as { pages: WebPage[] } | null;
+    const canned = (await stub({ task: opts.task, system: opts.system, user: opts.user })) as Partial<Browsed> | null;
     if (!canned) return null;
-    out.pages = canned.pages;
+    Object.assign(out, canned);
   } else {
     const c = getClient();
     if (!c) return null;
@@ -164,7 +173,14 @@ export async function browse(opts: { task: Task; system: string; user: string; a
           },
           { timeout: opts.timeoutMs ?? 120_000 },
         );
+        tokens.input += res.usage.input_tokens;
+        tokens.output += res.usage.output_tokens;
+        tokens.cache_write += res.usage.cache_creation_input_tokens ?? 0;
+        tokens.cache_read += res.usage.cache_read_input_tokens ?? 0;
+        const asked = new Map(res.content.flatMap((b) => (b.type === "server_tool_use" && b.name === "web_fetch" ? [[b.id, String((b.input as { url?: string }).url ?? "")]] : [])));
         for (const b of res.content) {
+          if (b.type === "web_search_tool_result" && Array.isArray(b.content)) out.seen.push(...b.content.map((x) => ({ url: x.url, title: x.title })));
+          if (b.type === "web_fetch_tool_result" && b.content.type === "web_fetch_tool_result_error") out.refused.push({ url: asked.get(b.tool_use_id) ?? "", why: b.content.error_code });
           if (b.type !== "web_fetch_tool_result" || b.content.type !== "web_fetch_result") continue;
           const d = b.content.content;
           out.pages.push({ url: b.content.url, title: d.title ?? "", ...(d.source.type === "base64" ? { pdf: d.source.data } : { text: d.source.data }) });
@@ -179,7 +195,7 @@ export async function browse(opts: { task: Task; system: string; user: string; a
       return fail(`API error: ${message}`);
     }
   }
-  pending.set(out, { ...meta, ms: Date.now() - started });
+  pending.set(out, { ...meta, ms: Date.now() - started, ...(tokens.input ? { tokens } : {}) });
   return out;
 }
 

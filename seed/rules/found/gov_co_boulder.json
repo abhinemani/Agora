@@ -1,0 +1,149 @@
+{
+ "id": "gov_co_boulder",
+ "agency": "City of Boulder",
+ "state": "CO",
+ "entity": "municipality",
+ "read_on": "2026-12-25",
+ "docs": [
+  {
+   "id": "06dbb027",
+   "label": "Vendor Guide: Purchase Requirements",
+   "url": "https://bouldercolorado.gov/services/vendor-guide",
+   "file": null,
+   "sha": "",
+   "chars": 0,
+   "dated": "undated (page footer 2026)",
+   "read_on": "2026-12-25",
+   "kind": "manual",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  }
+ ],
+ "rules": [
+  {
+   "id": "2b85f8c0bb",
+   "about": "amount",
+   "does": "exempts",
+   "name": "No quotes",
+   "says": null,
+   "quote": "Up to $9,999 | Comparison shopping by the user department is recommended",
+   "lead": null,
+   "cite": "Purchase Requirements, page web page",
+   "amount": {
+    "from": null,
+    "above": false,
+    "to": 9999,
+    "through": true
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "06dbb027",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "86289ef7f9",
+   "about": "amount",
+   "does": "requires",
+   "name": "Quotes",
+   "says": null,
+   "quote": "$10,000 - $99,999 | Minimum of 3 informal bids or quotes managed by the user department is required",
+   "lead": null,
+   "cite": "Purchase Requirements, page web page",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "06dbb027",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "be0bd3a08d",
+   "about": "amount",
+   "does": "requires",
+   "name": "Formal bid",
+   "says": null,
+   "quote": "$100,000 and over | Formal bidding required and managed through the Purchasing Department",
+   "lead": null,
+   "cite": "Purchase Requirements, page web page",
+   "amount": {
+    "from": 100000,
+    "above": false,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "06dbb027",
+   "review": null,
+   "seen_on": "2026-12-25"
+  }
+ ],
+ "wanted": [
+  {
+   "kind": "manual",
+   "name": "Purchasing policy or manual",
+   "status": "read",
+   "url": "https://bouldercolorado.gov/services/vendor-guide",
+   "why": null
+  },
+  {
+   "kind": "code",
+   "name": "City code and charter on purchasing",
+   "status": "found",
+   "url": "https://library.municode.com/co/boulder/codes/municipal_code?nodeId=TIT2GOOR_CH8PUPR_2-8-1LEIN",
+   "why": "Save by hand. Code site on the do-not-read list; holds the city's purchasing ordinance"
+  },
+  {
+   "kind": "signers",
+   "name": "Who can sign and approve, by amount",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "coop",
+   "name": "The vote or agreement to use each co-op",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "grants",
+   "name": "Rules for spending federal grants",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "card",
+   "name": "Purchasing card policy",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  }
+ ]
+}

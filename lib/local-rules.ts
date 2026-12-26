@@ -7,6 +7,7 @@
 // A new government goes here only with its document read and quoted. Anyone else's rules are read on /rules
 // (lib/policy-read.ts) and kept with the agency's settings. Client-safe.
 
+import accepted from "@/seed/rules/accepted.json";
 import { DFW_GAPS, DFW_POLICIES } from "./local-rules-dfw";
 import { DENVER_POLICIES, PHOENIX_POLICIES, WEST_GAPS } from "./local-rules-west";
 import type { Buyer, EntityType, Policy, PolicyRule, RuleSource } from "./types";
@@ -56,7 +57,8 @@ export interface LocalPolicy extends Policy {
   entity: EntityType;
   /** Other names the directory or a member list knows it by. */
   aka?: string[];
-  metro: "Dallas" | "Denver" | "Phoenix";
+  /** Null for one outside the three metro areas. */
+  metro: "Dallas" | "Denver" | "Phoenix" | null;
   /** The document that carries most of it. */
   main: RuleSource;
 }
@@ -70,7 +72,8 @@ export interface LocalGap {
   url: string;
 }
 
-/** All of them, in the order the page lists them. */
+/** The ones read by hand, in the order the page lists them, then any whose rules the reader found and a person accepted
+ * (scripts/review-rules.ts writes seed/rules/accepted.json). */
 export const LOCAL_POLICIES: LocalPolicy[] = [
   {
     agency: "City of Dallas", state: "TX", entity: "municipality", metro: "Dallas", read_on: READ_ON, main: DALLAS,
@@ -375,6 +378,7 @@ export const LOCAL_POLICIES: LocalPolicy[] = [
     notes: ["Under $10,000, the policy's definitions speak of three verbal quotes where practical, and its section 701 allows a direct purchase at a fair price. Agora follows section 701.", "The city's web page is stricter than its policy: it starts quotes at $5,000, with at least three, spoken or written, up to $9,999. Ask purchasing which it follows (glendaleaz.gov, read December 25, 2026)."],
   },
   ...PHOENIX_POLICIES,
+  ...(accepted as unknown as LocalPolicy[]),
 ];
 
 /** A state rule, for the governments it covers. */

@@ -1,0 +1,170 @@
+{
+ "id": "gov_co_denver",
+ "agency": "City and County of Denver",
+ "state": "CO",
+ "entity": "municipality",
+ "read_on": "2026-12-25",
+ "docs": [
+  {
+   "id": "ddd970c6",
+   "label": "Purchasing Policy Manual (2017), read with Executive Order 8 (November 2025) and its Memorandum 8A (April 2025)",
+   "url": "https://www.denvergov.org/content/dam/denvergov/Portals/573/documents/Purchasing%20Policy%20Manual%2009202017.pdf",
+   "file": "denver-purchasing-policy-manual-2017.pdf",
+   "sha": "c35ba8754a7a0dac",
+   "chars": 276284,
+   "dated": "Manual: September 2017. Memorandum 8A: April 15, 2025. Executive Order 8: November 18, 2025",
+   "read_on": "2026-12-25",
+   "kind": "manual",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  },
+  {
+   "id": "12522980",
+   "label": "Second source: Executive Order 8, Memorandum 8A",
+   "url": "https://www.denvergov.org/files/assets/public/v/1/executive-orders/documents/2025/xo8-memo-a-2025-final-10k-po-threshold-increasedatesign.pdf",
+   "file": "denver-executive-order-8-memo-a-2025.pdf",
+   "sha": "4ded0644c107d005",
+   "chars": 96312,
+   "dated": null,
+   "read_on": "2026-12-25",
+   "kind": "signers",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  },
+  {
+   "id": "1d141a3a",
+   "label": "Second source: Executive Order 8, November 2025 (leaves out goods bought by General Services)",
+   "url": "https://www.denvergov.org/files/assets/public/v/1/executive-orders/documents/xo8_executed-11.18.2025.pdf",
+   "file": "denver-executive-order-8-2025.pdf",
+   "sha": "16ceb98a7d5a5c12",
+   "chars": 34266,
+   "dated": null,
+   "read_on": "2026-12-25",
+   "kind": "signers",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  }
+ ],
+ "rules": [
+  {
+   "id": "8314718cb2",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "The same dollar thresholds and supervisory approval must still be adhered to like any other purchase.",
+   "lead": null,
+   "cite": "Purchasing manual, 2017",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [],
+   "doc": "ddd970c6",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "e561c6ea37",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "Purchase Orders of $500,000 or more must also receive City Council approval.",
+   "lead": null,
+   "cite": "Executive Order 8, Memorandum 8A",
+   "amount": {
+    "from": 500000,
+    "above": false,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [],
+   "doc": "12522980",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "0c6390b4d2",
+   "about": "amount",
+   "does": "requires",
+   "name": "Quotes",
+   "says": null,
+   "quote": "In specific cases it may be in the City's best interest to use an informal competitive selection process for contracts of $150,000 or less.",
+   "lead": null,
+   "cite": "Executive Order 8, November 2025 (leaves out goods bought by General Services)",
+   "amount": {
+    "from": null,
+    "above": false,
+    "to": 150000,
+    "through": true
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [],
+   "doc": "1d141a3a",
+   "review": null,
+   "seen_on": "2026-12-25"
+  }
+ ],
+ "wanted": [
+  {
+   "kind": "manual",
+   "name": "Purchasing policy or manual",
+   "status": "read",
+   "url": "https://www.denvergov.org/content/dam/denvergov/Portals/573/documents/Purchasing%20Policy%20Manual%2009202017.pdf",
+   "why": null
+  },
+  {
+   "kind": "code",
+   "name": "City code and charter on purchasing",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "signers",
+   "name": "Who can sign and approve, by amount",
+   "status": "read",
+   "url": "https://www.denvergov.org/files/assets/public/v/1/executive-orders/documents/2025/xo8-memo-a-2025-final-10k-po-threshold-increasedatesign.pdf",
+   "why": null
+  },
+  {
+   "kind": "coop",
+   "name": "The vote or agreement to use each co-op",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "grants",
+   "name": "Rules for spending federal grants",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "card",
+   "name": "Purchasing card policy",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  }
+ ]
+}

@@ -1,0 +1,307 @@
+{
+ "id": "gov_co_denver-regional-transportation-district",
+ "agency": "Regional Transportation District",
+ "state": "CO",
+ "entity": "special_district",
+ "read_on": "2026-12-25",
+ "docs": [
+  {
+   "id": "d56b47b8",
+   "label": "Resolution No. 10, Series of 2022: Amended and Restated Delegation of Authority and Competitive Selection",
+   "url": "https://cdn.rtd-denver.com/image/upload/v1727116932/2022-010_Amended_and_Restated_Delegation_of_Authority_and_Competative_Selection_kmwjh9.pdf",
+   "file": null,
+   "sha": "",
+   "chars": 0,
+   "dated": "2022 (adoption line is blank; '25th October' appears on page 6). RTD's 2027 Fiscal Policy, effective January 1, 2027, still cites it.",
+   "read_on": "2026-12-25",
+   "kind": "manual",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  }
+ ],
+ "rules": [
+  {
+   "id": "3fc3e3534b",
+   "about": "amount",
+   "does": "requires",
+   "name": "Quotes",
+   "says": null,
+   "quote": "Purchase requisitions for goods and/or services cumulatively estimated to be less than or equal to $250,000 may be competitively procured by contacting a minimum of two or more qualified vendors or suppliers, and documenting and evaluating their offers prior to the award of a Contract; and",
+   "lead": null,
+   "cite": "Section D(2), page 4",
+   "amount": {
+    "from": null,
+    "above": false,
+    "to": 250000,
+    "through": true
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "d56b47b8",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "e173e6c80c",
+   "about": "amount",
+   "does": "requires",
+   "name": "Formal bid",
+   "says": null,
+   "quote": "Purchase requisitions for goods and/or services cumulatively estimated to exceed $250,000 shall be competitively procured and, where appropriate, formally advertised, with bids and proposals submitted in writing or electronically.",
+   "lead": null,
+   "cite": "Section D(1), page 3-4",
+   "amount": {
+    "from": 250000,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "d56b47b8",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "a70dd32100",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "Routine procurements, regardless of amount, for the following operational needs: electricity; water; natural gas; snow removal; vehicle fuel; engine oil and lubricants; tire leasing and maintenance; parts for buses, rail, and facilities; maintenance and repairs for public, administrative, and maintenance facilities; maintenance and repairs for rail infrastructure; custodial services; bridge inspections; street improvements to move bus stops and improve sidewalk connectivity; printing; insurance premiums; and computer hardware, software, and related support services;",
+   "lead": null,
+   "cite": "Section B(2), page 3",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "d56b47b8",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "9da7a55a21",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "Contracts resulting from a formal request for proposals, provided the most responsive and responsible proposal does not exceed $2,000,000 and is within the amount budgeted;",
+   "lead": null,
+   "cite": "Section B(4), page 3",
+   "amount": {
+    "from": null,
+    "above": false,
+    "to": 2000000,
+    "through": true
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "d56b47b8",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "4b6d590568",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "All other Contracts up to $2,000,000;",
+   "lead": null,
+   "cite": "Section B(5), page 3",
+   "amount": {
+    "from": null,
+    "above": false,
+    "to": 2000000,
+    "through": true
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "d56b47b8",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "5678b68ed5",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "All Contracts, Contract amendments, and change orders in excess of the amounts set forth above and all Exclusions, shall be submitted to the Board for authorization.",
+   "lead": null,
+   "cite": "Section C, page 3",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "d56b47b8",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "cb23747f34",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "“Contract” includes any legally binding agreement or purchase order between RTD and one or more other parties, including but not limited to contracts for goods and/or services; intergovernmental agreements; grant and subrecipient agreements for federal, state, or local funds; real property agreements; and revenue agreements including advertising, naming rights, and in-kind service exchanges.",
+   "lead": null,
+   "cite": "Section A, page 2",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "d56b47b8",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "4cee0a7310",
+   "about": "exempt",
+   "does": "exempts",
+   "name": "Exceptions",
+   "says": null,
+   "quote": "Sole-source procurements of more than $250,000 for goods and/or services other than those described in Section B. (2) shall be allowed only on an exceptional and fully documented basis, and all sole source procurements must meet the circumstances specified in RTD’s Procurement Standards Manual.",
+   "lead": null,
+   "cite": "Section D(3), page 4",
+   "amount": {
+    "from": 250000,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "d56b47b8",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "f7a3bbf2a1",
+   "about": "exempt",
+   "does": "exempts",
+   "name": "Exceptions",
+   "says": null,
+   "quote": "Contract amendments and change orders, as may be necessary from time to time not to exceed a cumulative total of 25% of the original Contract amount, provided such amount does not exceed $2,000,000.",
+   "lead": null,
+   "cite": "Section B(6), page 3",
+   "amount": {
+    "from": null,
+    "above": false,
+    "to": 2000000,
+    "through": true
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "d56b47b8",
+   "review": null,
+   "seen_on": "2026-12-25"
+  }
+ ],
+ "wanted": [
+  {
+   "kind": "manual",
+   "name": "Purchasing policy or manual",
+   "status": "read",
+   "url": "https://cdn.rtd-denver.com/image/upload/v1727116932/2022-010_Amended_and_Restated_Delegation_of_Authority_and_Competative_Selection_kmwjh9.pdf",
+   "why": null
+  },
+  {
+   "kind": "code",
+   "name": "The law that set it up, and its board's rules",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "signers",
+   "name": "Who can sign and approve, by amount",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "coop",
+   "name": "The vote or agreement to use each co-op",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "grants",
+   "name": "Rules for spending federal grants",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "card",
+   "name": "Purchasing card policy",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  }
+ ]
+}

@@ -1,0 +1,486 @@
+{
+ "id": "gov_co_parker",
+ "agency": "Town of Parker",
+ "state": "CO",
+ "entity": "municipality",
+ "read_on": "2026-12-25",
+ "docs": [
+  {
+   "id": "255e10fa",
+   "label": "Purchasing and Financial Policies Manual",
+   "url": "https://www.parkerco.gov/DocumentCenter/View/29743/Purchasing-and-Financial-Policies-Manual",
+   "file": null,
+   "sha": "",
+   "chars": 0,
+   "dated": "Last Updated: 9/6/2024",
+   "read_on": "2026-12-25",
+   "kind": "manual",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  }
+ ],
+ "rules": [
+  {
+   "id": "0f37e8f0da",
+   "about": "amount",
+   "does": "exempts",
+   "name": "No quotes",
+   "says": null,
+   "quote": "Under $5,000 | None – contract may still be required. Check with Legal",
+   "lead": null,
+   "cite": "Purchasing Contract Requirements, page 9",
+   "amount": {
+    "from": null,
+    "above": false,
+    "to": 5000,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "255e10fa",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "6967094f39",
+   "about": "amount",
+   "does": "requires",
+   "name": "Quotes",
+   "says": null,
+   "quote": "Between $5,000 and $50,000 | Three (3) quotes",
+   "lead": null,
+   "cite": "Purchasing Contract Requirements, page 9",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "255e10fa",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "e0bba54174",
+   "about": "amount",
+   "does": "requires",
+   "name": "Quotes",
+   "says": null,
+   "quote": "Three quotes are required and shall be obtained from at least three (3) suppliers (at least one of which shall be local, whenever possible) with the contract being awarded to the vendor supplying the lowest responsible and responsive quote meeting specifications.",
+   "lead": null,
+   "cite": "Purchases under $50,000 aggregate, page 10",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "255e10fa",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "0da18aea73",
+   "about": "amount",
+   "does": "requires",
+   "name": "Formal bid",
+   "says": null,
+   "quote": "$50,000 or more | Competitive process such as bids or proposals",
+   "lead": null,
+   "cite": "Purchasing Contract Requirements, page 9",
+   "amount": {
+    "from": 50000,
+    "above": false,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "255e10fa",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "76660470c3",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "The Town Manager is authorized by Town ordinance to sign contracts on behalf of the Town for an amount up to $100,000. [...] All contracts in excess of $100,000, or those representing a new budget allocation, will be taken to Town Council for approval. Upon approval by Town Council, these contracts shall be signed by the Mayor.",
+   "lead": null,
+   "cite": "Contracts Authority, page 2",
+   "amount": {
+    "from": 100000,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "255e10fa",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "2df5707479",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "Town Manager – if $50,000 or more [...] Town Council – if $100,000 or more",
+   "lead": null,
+   "cite": "Authorization Thresholds, Contracts Over $5,000, page 12",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "255e10fa",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "13e5500cdf",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "Town Manager – up to $99,999 [...] The Mayor after Town Council approval - $100,000+",
+   "lead": null,
+   "cite": "Signature authority, page 13",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "255e10fa",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "78718b7f87",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "The Chief Procurement Officer shall have the authority to join with cooperative entities (e.g., Sourcewell , OMNIA Partners, Buyboard, NASPO) and other units of government in cooperative procurement when the best interests of the Town would be served thereby.",
+   "lead": null,
+   "cite": "Cooperative Purchases, page 10",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "255e10fa",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "4cb30cb0a0",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "Other governmental entities' contracts may be utilized if those contracts are the result of a competitive solicitation that includes language that the contract could be used in a cooperative manner, or that the pricing and terms could be extended to other entities.",
+   "lead": null,
+   "cite": "Cooperative Purchases, page 10",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "255e10fa",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "1d8783e99d",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "Competitive solicitations received by other governmental agencies may be considered the equivalent of solicitations received by the Town and used as the basis for purchasing by the Town.",
+   "lead": null,
+   "cite": "Web page: Cooperative Purchasing (https://www.parkerco.gov/264/Cooperative-Purchasing), page web page",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "255e10fa",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "e02c5452cd",
+   "about": "exempt",
+   "does": "exempts",
+   "name": "Exceptions",
+   "says": null,
+   "quote": "The Chief Procurement Officer shall have the authority, subject to the approvals required in this policy, to contract for goods and services without competition if one or more of the following conditions exist: [...] There exists only one responsible source [...] A particular product or service is proprietary or patented",
+   "lead": null,
+   "cite": "Waivers, page 11",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "255e10fa",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "21209acd6f",
+   "about": "exempt",
+   "does": "exempts",
+   "name": "Exceptions",
+   "says": null,
+   "quote": "The Chief Procurement Officer or any designee authorized to do so by the Town Manager may make emergency procurements without competitive solicitations.",
+   "lead": null,
+   "cite": "Emergency Purchases, page 10",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "255e10fa",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "6647c86e59",
+   "about": "special",
+   "does": "adds",
+   "name": "Local preference",
+   "says": null,
+   "quote": "In any case where two (2) or more submittals, including quotes or responses to a competitive process, are eligible for award, are for products of the same quality, and are for the same total amount of unit price, preference shall be given to locally- owned or controlled businesses.",
+   "lead": null,
+   "cite": "Local Preference, page 9",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "255e10fa",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "a7ee6f0da6",
+   "about": "special",
+   "does": "adds",
+   "name": "Local preference",
+   "says": null,
+   "quote": "To maximize value for all taxpayers, no provision is made in these policies for dollar percentage or other types of preferential considerations for local vendors or contractors.",
+   "lead": null,
+   "cite": "Vendor Relations, page 16",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "255e10fa",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "525dc2ac9e",
+   "about": "fit",
+   "does": "adds",
+   "name": "Federal money",
+   "says": null,
+   "quote": "Procurements with federal grant funds will follow the town's typical procurement processes (e.g. obtaining quotes up to $50,000, formal solicitations beginning at $50,000) or the Town.",
+   "lead": null,
+   "cite": "Federal Grants, page 11",
+   "amount": {
+    "from": 50000,
+    "above": false,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": true,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "255e10fa",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "9288c9f2c1",
+   "about": "fit",
+   "does": "adds",
+   "name": "Federal money",
+   "says": null,
+   "quote": "A purchase order is required for any purchase with federal funds over $5,000. [...] In addition, documented verification that the vendor is not listed on the SAM's List (www.sam.gov) or debarment list for purchases in excess of $5,000 must be provided.",
+   "lead": null,
+   "cite": "Federal Grants, page 11",
+   "amount": {
+    "from": 5000,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": true,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "255e10fa",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "4b76862407",
+   "about": "fit",
+   "does": "adds",
+   "name": "Federal money",
+   "says": null,
+   "quote": "However, only the Town Manager may sign Federal contracts or purchases that are between $5,000 and $99,999. [...] Town Council must approve all Federal contracts or purchases that are $100,000 or more; the Mayor will sign those contracts.",
+   "lead": null,
+   "cite": "Signature authority, page 13",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": true,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "255e10fa",
+   "review": null,
+   "seen_on": "2026-12-25"
+  }
+ ],
+ "wanted": [
+  {
+   "kind": "manual",
+   "name": "Purchasing policy or manual",
+   "status": "read",
+   "url": "https://www.parkerco.gov/DocumentCenter/View/29743/Purchasing-and-Financial-Policies-Manual",
+   "why": null
+  },
+  {
+   "kind": "code",
+   "name": "City code and charter on purchasing",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "signers",
+   "name": "Who can sign and approve, by amount",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "coop",
+   "name": "The vote or agreement to use each co-op",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "grants",
+   "name": "Rules for spending federal grants",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "card",
+   "name": "Purchasing card policy",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  }
+ ]
+}

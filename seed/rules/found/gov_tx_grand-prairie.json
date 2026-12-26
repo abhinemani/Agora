@@ -1,0 +1,408 @@
+{
+ "id": "gov_tx_grand-prairie",
+ "agency": "City of Grand Prairie",
+ "state": "TX",
+ "entity": "municipality",
+ "read_on": "2026-12-25",
+ "docs": [
+  {
+   "id": "f24f491a",
+   "label": "City of Grand Prairie Suppliers' Guide (2026), with Financial Management Policies, August 5, 2025",
+   "url": "https://www.gptx.org/files/sharedassets/public/v/1/departments/purchasing/documents/purchasing-web-documents-09-22-26/city-of-grand-prairie-supplier-guide-2026.pdf",
+   "file": null,
+   "sha": "",
+   "chars": 0,
+   "dated": "2026 (posted with the September 22, 2026 purchasing files; no date printed)",
+   "read_on": "2026-12-25",
+   "kind": "manual",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  }
+ ],
+ "rules": [
+  {
+   "id": "5d235a8545",
+   "about": "amount",
+   "does": "exempts",
+   "name": "No quotes",
+   "says": null,
+   "quote": "$0 up to $3,000: Purchases may be made by the using department based on a single quotation.",
+   "lead": null,
+   "cite": "Purchasing thresholds, page no page numbers",
+   "amount": {
+    "from": null,
+    "above": false,
+    "to": 3000,
+    "through": true
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "f24f491a",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "606855a2bf",
+   "about": "amount",
+   "does": "requires",
+   "name": "Quotes",
+   "says": null,
+   "quote": "$3,000 up to $100,000: Procurements are coordinated through the using department, with consideration for applicable Texas state law, including Veteran-Owned Business (VetHUB) notification requirements.",
+   "lead": null,
+   "cite": "Purchasing thresholds, page no page numbers",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "f24f491a",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "fba8950dae",
+   "about": "amount",
+   "does": "requires",
+   "name": "Formal bid",
+   "says": null,
+   "quote": "$100,000 and above: Procurements are subject to formal competitive processes, unless otherwise exempted by the state law.",
+   "lead": null,
+   "cite": "Purchasing thresholds, page no page numbers",
+   "amount": {
+    "from": 100000,
+    "above": false,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "f24f491a",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "c6dd3c7acb",
+   "about": "amount",
+   "does": "requires",
+   "name": "Formal bid",
+   "says": null,
+   "quote": "Formal solicitations involving the expenditure of more than $100,000 require public notice of the time and place where sealed bids or proposals will be received.",
+   "lead": null,
+   "cite": "Supplier guide, page no page numbers",
+   "amount": {
+    "from": 100000,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "f24f491a",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "eb954cb33e",
+   "about": "amount",
+   "does": "requires",
+   "name": "Formal bid",
+   "says": null,
+   "quote": "Operating departments are encouraged to bring to the attention of the Purchasing Division any items or services that are not on a price agreement contract and for which the anticipated usage will be near or exceed the $50,000 threshold.",
+   "lead": null,
+   "cite": "Financial Management Policies, Purchasing, page 14",
+   "amount": {
+    "from": 50000,
+    "above": false,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "f24f491a",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "9b171923ab",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "While City Council approval of other contracts less than $100,000 is not required, the Budget Division will inform the City Manager and the City Council whenever a professional services contract of $5,000 or more is approved.",
+   "lead": null,
+   "cite": "Financial Management Policies, Professional Services, page 14",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "f24f491a",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "cbd32bde0d",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "The City Manager may execute any professional services contract less than $50,000, provided there is an appropriation for the contract.",
+   "lead": null,
+   "cite": "Financial Management Policies, Professional Services, page 14",
+   "amount": {
+    "from": null,
+    "above": false,
+    "to": 50000,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "f24f491a",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "fde4b7c807",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "The City Council must approve all contingency account expenditures of $50,000 or more, as discussed under Purchasing.",
+   "lead": null,
+   "cite": "Financial Management Policies, Expenditure Control, page 11",
+   "amount": {
+    "from": 50000,
+    "above": false,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "f24f491a",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "38fe678f49",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "The City of Grand Prairie has executed Interlocal Purchasing Agreements with several local entities that do allow for Cooperative Purchasing of selected items.",
+   "lead": null,
+   "cite": "Supplier guide, page no page numbers",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "f24f491a",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "6f7d94908f",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "The Interlocal Cooperation Act, Gov. Code §791.001 et seq., and § 271.102 of the Local Government Code allows cities to contract with other governmental entities, including state agencies, districts, counties, and municipalities.",
+   "lead": null,
+   "cite": "Cooperative Purchasing web page, page web page",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "f24f491a",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "c57cf76240",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "The City of Grand Prairie partners with national and regional purchasing cooperatives.",
+   "lead": null,
+   "cite": "Cooperative Purchasing web page, page web page",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "f24f491a",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "1e74f42250",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "Prior approval of grantor agency required before using a cooperative for procurement of goods and services.",
+   "lead": null,
+   "cite": "Financial Management Policies, Grants, page 23",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "f24f491a",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "a27bf7eb8a",
+   "about": "fit",
+   "does": "adds",
+   "name": "Federal money",
+   "says": null,
+   "quote": "In addition to City procurement policies and guidelines outlined in the City's Purchasing Policy, all applicable procurement requirements of federal and state grant fund regulations, other applicable laws and regulations, and Office of Management and Budget (OMB) circulars apply to the use of grant funds.",
+   "lead": null,
+   "cite": "Financial Management Policies, Grants, page 23",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": true,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "f24f491a",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "d344eb1f0d",
+   "about": "fit",
+   "does": "adds",
+   "name": "Federal money",
+   "says": null,
+   "quote": "Federal grants are governed by, and the City shall adhere to, Federal Register Title 2, Subtitle A, Chapter II, Part 200 - Uniform Administrative Requirements, Cost Principles, and Audit Requirements for Federal Awards (Uniform Grant Guidance).",
+   "lead": null,
+   "cite": "Financial Management Policies, Grants, page 22",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": true,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "f24f491a",
+   "review": null,
+   "seen_on": "2026-12-25"
+  }
+ ],
+ "wanted": [
+  {
+   "kind": "manual",
+   "name": "Purchasing policy or manual",
+   "status": "read",
+   "url": "https://www.gptx.org/files/sharedassets/public/v/1/departments/purchasing/documents/purchasing-web-documents-09-22-26/city-of-grand-prairie-supplier-guide-2026.pdf",
+   "why": null
+  },
+  {
+   "kind": "code",
+   "name": "City code and charter on purchasing",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "signers",
+   "name": "Who can sign and approve, by amount",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "coop",
+   "name": "The vote or agreement to use each co-op",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "grants",
+   "name": "Rules for spending federal grants",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "card",
+   "name": "Purchasing card policy",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  }
+ ]
+}

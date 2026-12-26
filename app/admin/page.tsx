@@ -210,7 +210,7 @@ function OverviewTab({ o, docs, onReset, go }: { o: Overview; docs: Docs | undef
         <p className="text-ui-xs text-base-darker">
           <Link href="/quality" className="font-bold text-primary hover:text-primary-dark">AI quality</Link> counts what the checks kept and what people marked wrong.{" "}
           <Link href="/coops/price-lists" className="font-bold text-primary hover:text-primary-dark">The price-list queue</Link> and{" "}
-          <Link href="/data" className="font-bold text-primary hover:text-primary-dark">co-op data</Link> cover the datasets.
+          <Link href="/data/coops" className="font-bold text-primary hover:text-primary-dark">co-op data</Link> cover the datasets.
         </p>
       </section>
     </div>

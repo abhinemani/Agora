@@ -2,7 +2,7 @@
 
 The working papers behind Agora's rules, kept as they were written. The documents they were read from are in `seed/`, and [DOCUMENTS.md](../DOCUMENTS.md) lists everything by state and agency.
 
-None of this is legal advice, and nothing on the site reads these files. A finding reaches Agora only as a record under `seed/` with its own quotation, section and source. Where a file here and a record differ, the record is the later reading.
+None of this is legal advice, and nothing on the site answers from these files; `/data` only counts them. A finding reaches Agora only as a record under `seed/` with its own quotation, section and source. Where a file here and a record differ, the record is the later reading.
 
 "Lead" means a search result or an earlier note that nobody has confirmed in the document itself.
 

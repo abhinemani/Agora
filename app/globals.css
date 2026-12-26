@@ -205,3 +205,23 @@ button:focus-visible {
   .packet-drafts > h2 { display: none; }
   .packet-draft { break-before: page; border: 0 !important; padding: 0 !important; margin: 0 !important; }
 }
+
+/* Who wrote a rule, wherever the three are drawn side by side (components/DataMap.tsx). Each set was checked for color
+   blindness and contrast against its own background. */
+:root {
+  --layer-federal: 0 94 162;
+  --layer-state: 192 86 0;
+  --layer-local: 147 52 140;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --layer-federal: 61 143 217;
+    --layer-state: 217 100 10;
+    --layer-local: 192 98 204;
+  }
+}
+:root[data-theme="dark"] {
+  --layer-federal: 61 143 217;
+  --layer-state: 217 100 10;
+  --layer-local: 192 98 204;
+}

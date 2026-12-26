@@ -265,6 +265,9 @@ export function Header() {
                   Co-op member lists
                 </Link>
                 <Link role="menuitem" href="/data" onClick={() => setOpen(false)} className="flex min-h-12 items-center px-4 text-ui-xs text-ink no-underline hover:bg-base-lightest">
+                  All the data
+                </Link>
+                <Link role="menuitem" href="/data/coops" onClick={() => setOpen(false)} className="flex min-h-12 items-center px-4 text-ui-xs text-ink no-underline hover:bg-base-lightest">
                   Co-op data
                 </Link>
                 <Link role="menuitem" href="/quality" onClick={() => setOpen(false)} className="flex min-h-12 items-center px-4 text-ui-xs text-ink no-underline hover:bg-base-lightest">

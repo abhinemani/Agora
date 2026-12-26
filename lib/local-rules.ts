@@ -8,6 +8,7 @@
 // (lib/policy-read.ts) and kept with the agency's settings. Client-safe.
 
 import { DFW_GAPS, DFW_POLICIES } from "./local-rules-dfw";
+import { DENVER_POLICIES, PHOENIX_POLICIES, WEST_GAPS } from "./local-rules-west";
 import type { Buyer, EntityType, Policy, PolicyRule, RuleSource } from "./types";
 
 const READ_ON = "2026-12-25";
@@ -53,6 +54,8 @@ const SCOTTSDALE = doc("City of Scottsdale Procurement Code", "https://ww2.scott
 
 export interface LocalPolicy extends Policy {
   entity: EntityType;
+  /** Other names the directory or a member list knows it by. */
+  aka?: string[];
   metro: "Dallas" | "Denver" | "Phoenix";
   /** The document that carries most of it. */
   main: RuleSource;
@@ -287,7 +290,7 @@ export const LOCAL_POLICIES: LocalPolicy[] = [
       { id: "arap-quotes", kind: "quotes", from: 10_000, above: false, quotes: 3, text: "From $10,000 and under $25,000, it takes three informal quotes and a purchase order.", quote: "$10,000 - $24,999.99 – Requires 3 Informal Quotes and Purchase Order", source: ARAPAHOE },
       { id: "arap-formal", kind: "formal", from: 25_000, above: true, text: "Over $25,000, it takes a formal solicitation and a purchase order.", quote: "Over $25,000 – Formal Solicitation & Purchase Order", source: ARAPAHOE },
     ],
-    missing: ["Arapahoe County's own purchasing policy. The figures come from its guide for suppliers, which names no approvers and no co-op rule.", "Who approves at each amount."],
+    missing: ["Arapahoe County's own purchasing policy. The figures come from its guide for suppliers, which names no approvers and no co-op rule."],
     notes: ["The guide is dated August 2019. The county may have raised its amounts since."],
   },
   {
@@ -305,6 +308,7 @@ export const LOCAL_POLICIES: LocalPolicy[] = [
     missing: ["Which co-ops the county belongs to."],
     notes: [],
   },
+  ...DENVER_POLICIES,
   {
     agency: "City of Phoenix", state: "AZ", entity: "municipality", metro: "Phoenix", read_on: READ_ON, main: PHOENIX_CODE,
     rules: [
@@ -370,6 +374,7 @@ export const LOCAL_POLICIES: LocalPolicy[] = [
     missing: ["Which co-ops the city belongs to."],
     notes: ["Under $10,000, the policy's definitions speak of three verbal quotes where practical, and its section 701 allows a direct purchase at a fair price. Agora follows section 701.", "The city's web page is stricter than its policy: it starts quotes at $5,000, with at least three, spoken or written, up to $9,999. Ask purchasing which it follows (glendaleaz.gov, read December 25, 2026)."],
   },
+  ...PHOENIX_POLICIES,
 ];
 
 /** A state rule, for the governments it covers. */
@@ -400,17 +405,17 @@ export const STATE_LAW: Record<string, StateLaw[]> = {
 
 const plain = (s: string) => s.toLowerCase().replace(/^(the )?(city and county|city|town|county) of /, "").replace(/[^a-z ]/g, "").replace(/\s+/g, " ").trim().replace(/^ft /, "fort ").replace(/ independent school district$/, " isd").replace(/ college district$/, " college");
 /** "Dallas County", and not "Denton County Transportation Authority". */
-const isCounty = (name: string) => /\bcounty\b/i.test(name) && !/^city and county/i.test(name) && !/\b(district|authority|college|hospital|department|office|isd|mud)\b/i.test(name);
+const isCounty = (name: string) => /\bcounty\b/i.test(name) && !/^city and county/i.test(name) && !/\b(district|authority|college|hospital|library|department|office|isd|mud)\b/i.test(name);
 
 /** The held policy for a government, by its name and state together: there is a Dallas County in five states. */
 export function heldPolicy(b: Partial<Pick<Buyer, "name" | "state">> | null | undefined): LocalPolicy | null {
   if (!b?.name || !b.state) return null;
   const county = isCounty(b.name);
-  return LOCAL_POLICIES.find((p) => p.state === b.state && (p.entity === "county") === county && plain(p.agency) === plain(b.name!)) ?? null;
+  return LOCAL_POLICIES.find((p) => p.state === b.state && (p.entity === "county") === county && [p.agency, ...(p.aka ?? [])].some((n) => plain(n) === plain(b.name!))) ?? null;
 }
 
 /** What Agora tried for a government whose rules it hasn't read, or null where nobody has looked. */
-export const localGap = (state: string, name: string): LocalGap | null => DFW_GAPS.find((g) => g.state === state && plain(g.agency) === plain(name)) ?? null;
+export const localGap = (state: string, name: string): LocalGap | null => [...DFW_GAPS, ...WEST_GAPS].find((g) => g.state === state && plain(g.agency) === plain(name)) ?? null;
 
 /** One state's lines for one kind of government, as they stood on a day when one is given. */
 export const stateLaw = (state: string | null | undefined, entity: EntityType, on?: string): StateLaw[] =>

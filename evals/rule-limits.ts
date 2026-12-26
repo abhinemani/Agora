@@ -2,7 +2,7 @@
 // figures that change on a date, which governments a rule reaches, and conditions still to be confirmed. The governments
 // are real and the purchases are made up.
 
-import { existsSync, readFileSync } from "node:fs";
+import { existsSync, readdirSync, readFileSync } from "node:fs";
 import { INDEX_FILE, SUMMARY_FILE, documentIndex, summaryText } from "../scripts/document-index-build";
 import { allRoutes, PATHS, deepStates, fitRoutes, limitsFor, localGovs, missingFor, routesOf, waysFor } from "../lib/buy-routes";
 import { agencyRecord } from "../lib/agency-record";
@@ -286,7 +286,8 @@ export const RULE_LIMIT_CASES: Case[] = [
         cityGoods: at(city, "office chairs", 5_000, "okk-small"),
         sole: fitOf(agency, "office chairs", 60_000, "oks-sole")?.path,
         unknown: allRoutes().filter((r) => !PATHS.some((p) => p.path === r.path)).map((r) => r.id).join(),
-        old: allRoutes().filter((r) => r.state === "OK" && /2019/.test(r.source.dated ?? "")).map((r) => r.id).join(),
+        // Norman's own policy really is from 2019, and it is the one in force.
+        old: allRoutes().filter((r) => r.state === "OK" && r.gov !== "City of Norman" && /2019/.test(r.source.dated ?? "")).map((r) => r.id).join(),
       };
     },
     expect: [
@@ -1469,6 +1470,34 @@ export const RULE_LIMIT_CASES: Case[] = [
       is<S>("textbooks in Palm Beach County's schools, and never chairs", (v) => /^(if|open),none$/.test(v.books!)),
       is<S>("Hennepin County takes sealed bids from $10,000", (v) => v.hennepin === "false,true"),
       is<S>("Garden Grove's schools advertise above $119,100", (v) => v.garden === "false,true"),
+    ],
+  },
+  {
+    id: "limits.guard.reading-list-whole",
+    task: "rules_read",
+    title: "The reading list has a row for every saved document, and the ones it had missed answer for their own agency",
+    canned: {},
+    run: async () => {
+      const at = (name: string, st: string, item: string, total: number, id: string, entity: Who["entity"] = "municipality") => fitOf(gov(name, st, entity), item, total, id)?.fit ?? "none";
+      const saved = readdirSync("research/documents", { recursive: true, withFileTypes: true }).filter((f) => f.isFile()).map((f) => `${f.parentPath}/${f.name}`);
+      const listed = new Set(readFileSync("research/document-reading.csv", "utf8").trim().split("\n").slice(1).map((l) => l.split(",")[0]));
+      return {
+        unlisted: saved.filter((f) => !listed.has(f)).length,
+        gone: listed.size - saved.length,
+        certified: [150_000, 250_000].map((n) => at("City of Tacoma", "WA", "janitorial supplies", n, "tcmx-certified")).join(),
+        software: [at("City of Tacoma", "WA", "software renewal", 60_000, "tcmx-software"), at("City of Tacoma", "WA", "office chairs", 60_000, "tcmx-software"), at("City of Seattle", "WA", "software renewal", 60_000, "tcmx-software")].join(),
+        vet: [at("King County", "WA", "veterinary services", 60_000, "kngx-vet", "county"), at("King County", "WA", "office chairs", 60_000, "kngx-vet", "county")].join(),
+        food: [at("Smith County", "TX", "food", 60_000, "smhx-food", "county"), at("Smith County", "TN", "food", 60_000, "smhx-food", "county")].join(),
+        engineer: [at("City of Norman", "OK", "engineer", 60_000, "nrmx-professional"), at("City of Norman", "OK", "office chairs", 60_000, "nrmx-professional")].join(),
+      };
+    },
+    expect: [
+      is<S>("every saved document is on the reading list", (v) => v.unlisted as unknown === 0 && v.gone as unknown === 0),
+      is<S>("a certified firm in Tacoma, and only up to $200,000", (v) => /^(if|open),(none|closed|no|over)/.test(v.certified!)),
+      is<S>("a software renewal in Tacoma, never chairs, and never in Seattle", (v) => /^(if|open),none,none$/.test(v.software!)),
+      is<S>("a vet in King County, and never chairs", (v) => /^(if|open),none$/.test(v.vet!)),
+      is<S>("food in Smith County, Texas, and never in Tennessee's", (v) => /^(if|open),none$/.test(v.food!)),
+      is<S>("an engineer in Norman, and never chairs", (v) => /^(if|open),none$/.test(v.engineer!)),
     ],
   },
 ];

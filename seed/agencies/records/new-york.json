@@ -1127,6 +1127,19 @@
      "read": "checked"
     },
     {
+     "id": "route:pnyx-change",
+     "topic": "special",
+     "text": "The Port Authority’s executive director can extend or raise a contract by up to 25 percent of its first amount.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "not in excess of 25 percent of the base amount of the original agreement, contract, or purchase order",
+     "cite": "By-Laws, art. X(c)",
+     "url": "https://www.panynj.gov/content/dam/corporate/governance-&-ethics/by-laws-pdfs/by-laws-pa.pdf",
+     "read": "checked"
+    },
+    {
      "id": "policy:pny-compete",
      "topic": "amount",
      "text": "Over $500,000 and up to $1,500,000, the executive director can award only after competitive bids or proposals.",

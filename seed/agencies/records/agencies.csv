@@ -7442,7 +7442,7 @@ New York,NY,Plainedge Union Free School District,school_district,2948,not_looked
 New York,NY,Plainview Old Bethpage Central School District,school_district,5359,not_looked,0,NY school_district,Sourcewell; BuyBoard National,gov_ny_plainview-old-bethpage-csd
 New York,NY,Pleasantville Union Free School District,school_district,1616,not_looked,0,NY school_district,Sourcewell,gov_ny_pleasantville-union-free-school-district
 New York,NY,Pocantico Hills Central School District,school_district,344,not_looked,0,NY school_district,Sourcewell,gov_ny_pocantico-hills-csd
-New York,NY,Port Authority of New York and New Jersey,special_district,,read,4,NY special_district,Sourcewell; BuyBoard National; HGACBuy,gov_ny_port-authority-of-new-york-and-new-jersey
+New York,NY,Port Authority of New York and New Jersey,special_district,,read,5,NY special_district,Sourcewell; BuyBoard National; HGACBuy,gov_ny_port-authority-of-new-york-and-new-jersey
 New York,NY,Port Chester Rye Union Free School District,school_district,4543,not_looked,0,NY school_district,Sourcewell,gov_ny_port-chester-rye-union-free-school-district
 New York,NY,Port Jefferson Union Free School District,school_district,908,not_looked,0,NY school_district,Sourcewell; 1GPA; Eastern Suffolk BOCES Cooperative Bidding Program,gov_ny_port-jefferson-union-free-school-district
 New York,NY,Port Washington Union Free School District,school_district,5384,not_looked,0,NY school_district,Sourcewell; BuyBoard National,gov_ny_port-washington-union-free-school-district
@@ -7706,7 +7706,7 @@ Oklahoma City,OK,City of Newcastle,municipality,14677,not_looked,0,OK municipali
 Oklahoma City,OK,City of Nichols Hills,municipality,3851,not_looked,0,OK municipality,Sourcewell,gov_ok_nichols-hills
 Oklahoma City,OK,City of Nicoma Park,municipality,2294,not_looked,0,OK municipality,Sourcewell,gov_ok_nicoma-park
 Oklahoma City,OK,City of Noble,municipality,7779,not_looked,0,OK municipality,Sourcewell; BuyBoard National,gov_ok_noble
-Oklahoma City,OK,City of Norman,municipality,131010,read,6,OK municipality,Texas DIR contracts; Sourcewell; BuyBoard National; HGACBuy,gov_ok_norman
+Oklahoma City,OK,City of Norman,municipality,131010,read,9,OK municipality,Texas DIR contracts; Sourcewell; BuyBoard National; HGACBuy,gov_ok_norman
 Oklahoma City,OK,City of Oklahoma City,municipality,712919,read,7,OK municipality,Sourcewell; BuyBoard National; HGACBuy,gov_ok_oklahoma-city
 Oklahoma City,OK,City of Piedmont,municipality,9092,not_looked,0,OK municipality,Sourcewell; BuyBoard National,gov_ok_piedmont
 Oklahoma City,OK,City of Prague,municipality,2414,not_looked,0,OK municipality,Sourcewell,gov_ok_prague
@@ -10499,7 +10499,7 @@ Seattle,WA,City of Snoqualmie,municipality,13748,not_looked,0,WA municipality,"W
 Seattle,WA,City of Stanwood,municipality,8943,not_looked,0,WA municipality,"Washington DES statewide contracts (Contract Usage Agreement, formerly MCUA); Sourcewell; BuyBoard National; HGACBuy; KCDA (King County Directors' Association)",gov_wa_stanwood
 Seattle,WA,City of Sultan,municipality,7002,not_looked,0,WA municipality,"Washington DES statewide contracts (Contract Usage Agreement, formerly MCUA); Sourcewell; KCDA (King County Directors' Association)",gov_wa_sultan
 Seattle,WA,City of Sumner,municipality,10885,not_looked,0,WA municipality,"Washington DES statewide contracts (Contract Usage Agreement, formerly MCUA); Sourcewell; HGACBuy; KCDA (King County Directors' Association)",gov_wa_sumner
-Seattle,WA,City of Tacoma,municipality,228202,read,8,WA municipality,"Texas DIR contracts; Washington DES statewide contracts (Contract Usage Agreement, formerly MCUA); Sourcewell; BuyBoard National; HGACBuy; CPV Cooperative Purchasing Venture; KCDA (King County Directors' Association)",gov_wa_tacoma
+Seattle,WA,City of Tacoma,municipality,228202,read,17,WA municipality,"Texas DIR contracts; Washington DES statewide contracts (Contract Usage Agreement, formerly MCUA); Sourcewell; BuyBoard National; HGACBuy; CPV Cooperative Purchasing Venture; KCDA (King County Directors' Association)",gov_wa_tacoma
 Seattle,WA,City of Tukwila,municipality,21636,not_looked,0,WA municipality,"Washington DES statewide contracts (Contract Usage Agreement, formerly MCUA); Sourcewell; HGACBuy; KCDA (King County Directors' Association)",gov_wa_tukwila
 Seattle,WA,City of University Place,municipality,35160,not_looked,0,WA municipality,"Washington DES statewide contracts (Contract Usage Agreement, formerly MCUA); Sourcewell; KCDA (King County Directors' Association)",gov_wa_university-place
 Seattle,WA,City of Woodinville,municipality,13942,not_looked,0,WA municipality,"Washington DES statewide contracts (Contract Usage Agreement, formerly MCUA); Sourcewell; KCDA (King County Directors' Association)",gov_wa_woodinville
@@ -10518,7 +10518,7 @@ Seattle,WA,Highline School District 401,school_district,17823,not_looked,0,WA sc
 Seattle,WA,Index Elementary School District 63,school_district,23,not_looked,0,WA school_district,,gov_wa_index-elementary-school-district-63
 Seattle,WA,Issaquah School District 411,school_district,19452,not_looked,0,WA school_district,"Washington DES statewide contracts (Contract Usage Agreement, formerly MCUA); Sourcewell; BuyBoard National; HGACBuy; 1GPA; CPV Cooperative Purchasing Venture; KCDA (King County Directors' Association)",gov_wa_issaquah-school-district-411
 Seattle,WA,Kent School District,school_district,25700,not_looked,0,WA school_district,"Washington DES statewide contracts (Contract Usage Agreement, formerly MCUA); Sourcewell; BuyBoard National; Choice Partners; E&I Cooperative Services; CPV Cooperative Purchasing Venture; KCDA (King County Directors' Association)",gov_wa_kent-school-district-415
-Seattle,WA,King County,county,2340211,read,6,WA county,"Washington DES statewide contracts (Contract Usage Agreement, formerly MCUA); Sourcewell; BuyBoard National; HGACBuy; KCDA (King County Directors' Association)",gov_wa_king-county
+Seattle,WA,King County,county,2340211,read,21,WA county,"Washington DES statewide contracts (Contract Usage Agreement, formerly MCUA); Sourcewell; BuyBoard National; HGACBuy; KCDA (King County Directors' Association)",gov_wa_king-county
 Seattle,WA,Lake Stevens School District 4,school_district,9788,not_looked,0,WA school_district,"Washington DES statewide contracts (Contract Usage Agreement, formerly MCUA); Sourcewell; BuyBoard National; KCDA (King County Directors' Association)",gov_wa_lake-stevens-school-district
 Seattle,WA,Lake Washington School District,school_district,30882,not_looked,0,WA school_district,"Washington DES statewide contracts (Contract Usage Agreement, formerly MCUA); Sourcewell; Choice Partners; KCDA (King County Directors' Association)",gov_wa_lake-washington-school-district
 Seattle,WA,Lakewood School District 306,school_district,2671,not_looked,0,WA school_district,"Washington DES statewide contracts (Contract Usage Agreement, formerly MCUA); Sourcewell; BuyBoard National; E&I Cooperative Services; KCDA (King County Directors' Association)",gov_wa_lakewood-school-district-306
@@ -11363,7 +11363,7 @@ Tyler,TX,City of Tyler,municipality,112219,not_found,0,TX municipality,Sourcewel
 Tyler,TX,City of Whitehouse,municipality,9781,not_looked,0,TX municipality,Sourcewell; BuyBoard; HGACBuy,gov_tx_whitehouse
 Tyler,TX,City of Winona,municipality,686,not_looked,0,TX municipality,BuyBoard,gov_tx_winona
 Tyler,TX,Lindale ISD,school_district,4552,not_looked,0,TX school_district,BuyBoard; ESC Region 7 Purchasing Cooperative,gov_tx_lindale-isd
-Tyler,TX,Smith County,county,249091,read,8,TX county,Sourcewell; BuyBoard; HGACBuy; Choice Partners; Tarrant County Cooperative Purchasing Program,gov_tx_smith-county
+Tyler,TX,Smith County,county,249091,read,19,TX county,Sourcewell; BuyBoard; HGACBuy; Choice Partners; Tarrant County Cooperative Purchasing Program,gov_tx_smith-county
 Tyler,TX,Troup Independent School District,school_district,1075,not_looked,0,TX school_district,Sourcewell; BuyBoard; ESC Region 7 Purchasing Cooperative,gov_tx_troup-isd
 Tyler,TX,Tyler Independent School District,school_district,18304,not_looked,0,TX school_district,Sourcewell; BuyBoard; Choice Partners; E&I Cooperative Services; Central Texas Purchasing Alliance; Region 6 EPIC6; ESC Region 7 Purchasing Cooperative,gov_tx_tyler-isd
 Tyler,TX,Whitehouse ISD,school_district,4826,not_looked,0,TX school_district,Sourcewell; BuyBoard; Choice Partners; Central Texas Purchasing Alliance; ESC Region 7 Purchasing Cooperative,gov_tx_whitehouse-isd

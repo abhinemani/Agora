@@ -270,7 +270,7 @@ export const FOUND_POLICIES: LocalPolicy[] = [
       "Goals for small regional businesses start at $100,000: 10% for construction, 15% for goods and services.",
       "A contract under $250,000 can be limited to certified small regional businesses.",
       "Construction over $500,000 needs a prequalified contractor. Bonds are waived under $100,000.",
-      "These lines come from the city's manual for its small business program, which describes how the city buys. The code itself hasn't been read.", "City Council must approve spending over $100,000 on one of the city's own term contracts, by section 329.19(g) of the code, as cited in the City Bulletin of December 12, 2026."],
+      "These lines come from the city's manual for its small business program, which describes how the city buys. The code itself hasn't been read.", "City Council must approve spending over $100,000 on one of the city's own term contracts, by section 329.19(g) of the code, as cited in the City Bulletin of December 12, 2026.", "For professional services, the same bulletin says a contract over $20,000 needs the council, by section 329.24, and one over $50,000 goes through the full selection steps of sections 329.26 and 329.27. The council can waive this, and did for its parks department."],
   },
   {
     agency: "Atlanta-region Transit Link Authority", aka: ["The ATL"], state: "GA", entity: "special_district", metro: "Atlanta", read_on: "2026-12-26", main: ATL,

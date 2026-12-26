@@ -1182,6 +1182,27 @@
   },
   "cos-small-2": {
    "quotes": "some"
+  },
+  "mis-small-1": {
+   "quotes": 0
+  },
+  "mis-small-2": {
+   "quotes": 3
+  },
+  "tns-small-1": {
+   "quotes": 0
+  },
+  "tns-small-2": {
+   "quotes": 3
+  },
+  "nhs-small-1": {
+   "quotes": 0
+  },
+  "nhs-small-2": {
+   "quotes": 0
+  },
+  "mas-small": {
+   "quotes": 0
   }
  },
  "only": {

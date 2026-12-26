@@ -83,9 +83,13 @@ const pdfText = (file: string) => {
   return /^\s*Sec\.A\d/m.test(text) ? text.replace(/(?<=[.);:])A{1,2}(?=\S)/g, " ").replace(/ (?=’)/g, "") : text;
 };
 const texts = new Map<string, string | null>();
+/** The words of a marked-up page, without its tags. */
+const unmarked = (text: string, gap: string) => text.replace(/<(style|script)[\s\S]*?<\/\1>/g, " ").replace(/<[^>]*>/g, gap).replace(/&nbsp;|&#160;/g, " ").replace(/&(rsquo|#8217);/g, "’").replace(/&(ndash|#8211);/g, "–").replace(/&quot;/g, '"').replace(/&amp;/g, "&");
 /** A text copy can carry the hidden hyphens its PDF broke lines with, and a page of the federal code comes with its tags. */
 const plainText = (file: string) => {
+  if (file.endsWith(".docx")) return unmarked(execFileSync("unzip", ["-p", file, "word/document.xml"], { encoding: "utf8", maxBuffer: 1 << 26 }).replace(/<\/w:p>/g, " ").replace(/<w:instrText[\s\S]*?<\/w:instrText>/g, ""), "");
   const text = readFileSync(file, "utf8").replace(/\x02|\u00ad/g, "");
+  if (file.endsWith(".html")) return unmarked(text, " ");
   return file.endsWith(".xml") ? text.replace(/<[^>]*>/g, " ") : text;
 };
 const textOf = (file: string) => {

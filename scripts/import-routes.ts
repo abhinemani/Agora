@@ -77,8 +77,10 @@ if (!folder || !docs.length) throw new Error("Give the research folder and at le
 const PAGE_LINES = /^\f?(.*Page \d+ of \d+|\s*(Page )?\d+|\s*(TITLE II - REVISED MUNICIPAL CODE|Chapter 20 - FINANCE|ARTICLE IV\. - CONTRACTS, PURCHASES AND CONVEYANCES|DIVISION 2\. PURCHASES)|Denver, Colorado, Code of Ordinances.*|\(Supp\. No\. .*\))\s*$/gm;
 /** Printed in columns, so its layout would run them together. */
 const COLUMNS = /(^|\/)us-(2|23)-cfr-|us-fta-circulars-notice|us-fta-circular-delay|wi-(chapter|administrative-code)-/;
+/** A scan whose hidden text was laid down twice: only the order it was written in keeps the two copies apart. */
+const TWICE = /mchenry-county-mchenry-county-purchasing-ordinance/;
 const pdfText = (file: string) => {
-  const text = execFileSync("pdftotext", [...(COLUMNS.test(file) ? [] : ["-layout"]), file, "-"], { encoding: "utf8", maxBuffer: 1 << 26, stdio: ["ignore", "pipe", "ignore"] }).replace(/\u200b/g, "").replace(PAGE_LINES, "");
+  const text = execFileSync("pdftotext", [...(COLUMNS.test(file) ? [] : [TWICE.test(file) ? "-raw" : "-layout"]), file, "-"], { encoding: "utf8", maxBuffer: 1 << 26, stdio: ["ignore", "pipe", "ignore"] }).replace(/\u200b/g, "").replace(PAGE_LINES, "");
   // Georgia prints a number beside every line of a bill.
   if (/^\s*\d+ +LC \d+ \d+/m.test(text)) return text.replace(/^ *\d{1,3} +/gm, "");
   // So does Mississippi, with a footer on every page.

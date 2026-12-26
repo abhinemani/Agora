@@ -470,6 +470,45 @@
      "read": "checked"
     },
     {
+     "id": "route:wauke-sole",
+     "topic": "special",
+     "text": "Waukesha County can skip competition for something only one source can furnish.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Can be furnished from only one (1) source.",
+     "cite": "County Code § 7-81(c)(2)",
+     "url": "https://www.waukeshacounty.gov/media/bhyh5gc4/chapter-7-administration.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:wauke-emergency",
+     "topic": "special",
+     "text": "Waukesha County can get what it needs to restore a service right away in an emergency.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "During business hours, the department of administration decides.",
+     "quote": "the obtaining for immediate use in an emergency the materials, supplies, equipment, or services vitally necessary to restore operation of the service",
+     "cite": "County Code § 7-83(b)",
+     "url": "https://www.waukeshacounty.gov/media/bhyh5gc4/chapter-7-administration.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:wauke-coop",
+     "topic": "contract",
+     "text": "Waukesha County can use state, city, federal and other public contracts open to others.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Open-ended state, municipal, federal and other public procurement unit contracts which are made available to other public procurement units.",
+     "cite": "County Code § 7-82(a)(2)",
+     "url": "https://www.waukeshacounty.gov/media/bhyh5gc4/chapter-7-administration.pdf",
+     "read": "checked"
+    },
+    {
      "id": "policy:wks-formal",
      "topic": "amount",
      "text": "At $25,000 or more, the county publishes a notice for bids or proposals where that is practicable.",
@@ -787,7 +826,26 @@
     "looked_on": "2026-12-25",
     "found": "No purchasing rules with dollar limits were found for the district."
    },
-   "limits": null,
+   "limits": [
+    {
+     "amount": "Under $50,000",
+     "from": 0,
+     "needs": "No state bid",
+     "set_by": [
+      "state"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "$50,000 or more",
+     "from": 50000,
+     "needs": "A formal bid",
+     "set_by": [
+      "state"
+     ],
+     "approver": null
+    }
+   ],
    "local_rules": [],
    "disagreements": [],
    "coops": [

@@ -130,8 +130,8 @@ export function ruleMap(f: RuleFacts): RuleMap {
   const quotes = counted ? `${countWord(n).replace(/^./, (c) => c.toUpperCase())} quote${n === 1 ? "" : "s"}` : "Quotes";
   const freed = onContract && (need === "formal" || need === "quotes" || need === "contract_po");
   const plainly = sooner && total !== null ? ruleAt(policy, "discretion", total) : null;
-  if (closed) add(limits!.whose === "own" ? "agency" : "state", "thing-closed", closed.why, "needed", closed.text, { label: closed.label, url: closed.url, quote: closed.quote });
-  if (limits?.exempt) add(limits.whose === "own" ? "agency" : "state", "thing-exempt", "Named as exempt from bids", "confirm", limits.exempt.text, { label: limits.exempt.label, url: limits.exempt.url, quote: limits.exempt.quote });
+  if (closed) add((closed.by ?? limits!.whose) === "own" ? "agency" : "state", "thing-closed", closed.why, "needed", closed.text, { label: closed.label, url: closed.url, quote: closed.quote });
+  if (limits?.exempt) add((limits.exempt.by ?? limits.whose) === "own" ? "agency" : "state", "thing-exempt", "Named as exempt from bids", "confirm", limits.exempt.text, { label: limits.exempt.label, url: limits.exempt.url, quote: limits.exempt.quote });
   if (closed && !own && total !== null) {
     // The line above is the whole answer: the general limits don't reach this thing.
   } else if (plainly) add("agency", plainly.id, "Without federal money", "info", flagged(plainly), cite(plainly.source, plainly.quote));

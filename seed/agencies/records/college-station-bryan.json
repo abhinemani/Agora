@@ -244,6 +244,45 @@
      "read": "checked"
     },
     {
+     "id": "route:collg-emergency",
+     "topic": "special",
+     "text": "College Station’s emergency purchases are exempt from its standard steps if they fit the state’s exemption.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Emergency purchases are exempt from standard purchasing procedures",
+     "cite": "Purchasing Manual, Definitions",
+     "url": "https://www.cstx.gov/media/g24eth3y/purchasing-manual.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:collg-coop",
+     "topic": "contract",
+     "text": "College Station can use co-ops such as OMNIA Partners, BuyBoard, H-GAC and the state’s contracts.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "The City Council must approve the interlocal agreement authorizing the City’s use of these contracts",
+     "cite": "Purchasing Manual, chapter 18",
+     "url": "https://www.cstx.gov/media/g24eth3y/purchasing-manual.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:collg-sole",
+     "topic": "special",
+     "text": "College Station can buy from the only source when that is well documented.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The department director, then the purchasing manager.",
+     "quote": "approved by the Department’s Director, and forwarded to the Purchasing Manager for review and approval",
+     "cite": "Purchasing Manual, Sole Source",
+     "url": "https://www.cstx.gov/media/g24eth3y/purchasing-manual.pdf",
+     "read": "checked"
+    },
+    {
      "id": "policy:cst-three",
      "topic": "amount",
      "text": "From $3,000 to $100,000, the department and the purchasing division get three or more written quotes where they can.",

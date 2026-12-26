@@ -1197,6 +1197,8 @@ export const RULE_LIMIT_CASES: Case[] = [
       const at = (name: string, st: string, entity: Who["entity"], item: string, total: number, id: string) => fitOf(gov(name, st, entity), item, total, id)?.fit ?? "none";
       return {
         power: [750_000, 750_001].map((n) => at("Example Public Power District", "NE", "special_district", "transformers", n, "ned-power-small")).join(),
+        sewer: [49_999, 50_000].map((n) => at("Milwaukee Metropolitan Sewerage District", "WI", "special_district", "office chairs", n, "wid-sewer-small")).join(),
+        other: at("Example Sanitary District", "WI", "special_district", "office chairs", 20_000, "wid-sewer-small"),
         water: at("Example Water District", "NE", "special_district", "transformers", 100_000, "ned-power-small"),
         lawyer: [at("Example County", "FL", "county", "legal services", 100_000, "flc-attorney"), at("Example County", "FL", "county", "office chairs", 100_000, "flc-attorney")].join(),
         alaska: [100_000, 100_001].map((n) => at("Example School District", "AK", "school_district", "roof replacement", n, "ak-sch-works")).join(),
@@ -1204,6 +1206,7 @@ export const RULE_LIMIT_CASES: Case[] = [
     },
     expect: [
       is<S>("a Nebraska power district buys up to $750,000 without sealed bids", (v) => /^(if|open),closed$/.test(v.power!)),
+      is<S>("Milwaukee's sewerage district takes bids from $50,000, and the figure is its alone", (v) => /^(if|open),closed$/.test(v.sewer!) && /^(none|closed)$/.test(v.other!)),
       is<S>("a Nebraska water district doesn't get that figure", (v) => /^(none|closed)$/.test(v.water!)),
       is<S>("a Florida county's lawyer may need no bids, and its chairs aren't lawyers", (v) => /^if,(none|closed)$/.test(v.lawyer!)),
       is<S>("an Alaska school's building work stops at $100,000", (v) => /^(if|open),closed$/.test(v.alaska!)),
@@ -1217,7 +1220,7 @@ export const RULE_LIMIT_CASES: Case[] = [
     run: async () => {
       const at = (name: string, st: string, item: string, total: number, id: string, entity: Who["entity"] = "municipality") => fitOf(gov(name, st, entity), item, total, id)?.fit ?? "none";
       return {
-        emergency: [100_000, 100_001].map((n) => `${at("City of Brookhaven", "GA", "generator", n, "bkh-emergency-small")}-${at("City of Brookhaven", "GA", "generator", n, "bkh-emergency-large")}`).join(),
+        emergency: at("City of Brookhaven", "GA", "generator", 100_000, "brkhv-emergency"),
         formal: /50000\b/.test(JSON.stringify(rulesFor({ agency_settings: [] }, { name: "City of Brookhaven", state: "GA" }))) ? "2020" : "2023",
         renewal: [at("Osceola County", "FL", "software license renewal", 200_000, "osc-software", "county"), at("Osceola County", "FL", "office chairs", 200_000, "osc-software", "county")].join(),
         shared: at("Osceola County", "FL", "office chairs", 200_000, "osc-share", "county"),
@@ -1226,7 +1229,7 @@ export const RULE_LIMIT_CASES: Case[] = [
     },
     expect: [
       is<S>("no $50,000 line is left from the 2020 policy", (v) => v.formal === "2023"),
-      is<S>("an emergency splits at $100,000", (v) => /^(if|open)-closed,closed-(if|open)$/.test(v.emergency!)),
+      is<S>("an emergency needs no bids at $100,000", (v) => /^(if|open)$/.test(v.emergency!)),
       is<S>("a software renewal, and never chairs", (v) => /^(if|open),none$/.test(v.renewal!)),
       is<S>("a co-op is on offer in Osceola and not next door", (v) => v.shared !== "none" && v.shared !== "closed" && v.neighbor === "none"),
     ],
@@ -1276,6 +1279,29 @@ export const RULE_LIMIT_CASES: Case[] = [
       is<S>("no service rule for chairs", (v) => v.goods === "none"),
       is<S>("a Burleson architect without bids", (v) => /^(if|open)$/.test(v.architect!)),
       is<S>("a shared Cincinnati contract never shown as simply open", (v) => v.shared === "if"),
+    ],
+  },
+  {
+    id: "limits.guard.own-exceptions-a-to-m",
+    task: "rules_read",
+    title: "Agencies in metros A to M answer from the exceptions in their own policies, and never from another agency's",
+    canned: {},
+    run: async () => {
+      const at = (name: string, st: string, item: string, total: number, id: string, entity: Who["entity"] = "municipality") => fitOf(gov(name, st, entity), item, total, id)?.fit ?? "none";
+      return {
+        lawyers: [at("Charleston County", "SC", "attorney", 90_000, "chcsc-legal", "county"), at("Charleston County", "SC", "office chairs", 90_000, "chcsc-legal", "county")].join(),
+        coops: [at("City of Fort Worth", "TX", "office chairs", 120_000, "fwreg-coop"), at("Denton County", "TX", "office chairs", 120_000, "dentc-coop", "county"), at("Dallas Independent School District", "TX", "office chairs", 120_000, "disdm-coop", "school_district")].join(),
+        insurance: [at("Sedgwick County", "KS", "insurance", 90_000, "sedgk-insurance", "county"), at("Sedgwick County", "KS", "office chairs", 90_000, "sedgk-insurance", "county")].join(),
+        elsewhere: [at("City of Arlington", "VA", "office chairs", 120_000, "arlp-coop"), at("Jackson County", "MS", "office chairs", 90_000, "jackc-sole", "county"), at("El Paso County", "CO", "office chairs", 90_000, "epcm-coop", "county")].join(),
+        cityNotCounty: at("City of El Paso", "TX", "food", 90_000, "epcm-food"),
+      };
+    },
+    expect: [
+      is<S>("lawyers, and never chairs", (v) => /^(if|open),none$/.test(v.lawyers!)),
+      is<S>("a co-op waits for a waiver in Fort Worth and the board in Dallas ISD, and is open in Denton County", (v) => v.coops === "if,open,if"),
+      is<S>("insurance, and never chairs", (v) => /^(if|open),none$/.test(v.insurance!)),
+      is<S>("never a government of the same name in another state", (v) => v.elsewhere === "none,none,none"),
+      is<S>("the city never borrows the county's food rule", (v) => v.cityNotCounty === "none"),
     ],
   },
 ];

@@ -81,6 +81,45 @@
      "read": "checked"
     },
     {
+     "id": "route:gregg-sole",
+     "topic": "special",
+     "text": "Gregg County can buy from the only source once its purchasing agent states there is only one.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "Commissioners court considers and approves it.",
+     "quote": "Sole source goods and services require a statement from the Purchasing Agent as to the existence of only one source",
+     "cite": "Purchasing Manual, Sole Source Goods and Services",
+     "url": "https://greggcounty.texas.gov/assets/main/purchasing/purchasing-manual-adopted-2021.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:gregg-coop",
+     "topic": "contract",
+     "text": "Gregg County can join a co-op with another government, and buying through it meets the bidding law.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "A local government that purchases goods or services under this subchapter satisfies any state law requiring the local government to seek competitive bids for purchase of goods or services.",
+     "cite": "Purchasing Manual, Cooperative Purchasing",
+     "url": "https://greggcounty.texas.gov/assets/main/purchasing/purchasing-manual-adopted-2021.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:gregg-dir",
+     "topic": "contract",
+     "text": "Gregg County can buy computer equipment through Texas DIR and its vendors.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "The County may purchase computer-related equipment through the DIR and its contracted vendors.",
+     "cite": "Purchasing Manual, State Purchasing Programs",
+     "url": "https://greggcounty.texas.gov/assets/main/purchasing/purchasing-manual-adopted-2021.pdf",
+     "read": "checked"
+    },
+    {
      "id": "policy:greg-phone",
      "topic": "amount",
      "text": "From $3,000 to $10,000 over twelve months, the county records prices from at least three vendors by phone.",
@@ -227,9 +266,9 @@
      "read": "checked"
     },
     {
-     "label": "Gregg County Purchasing Policies and Procedures Manual",
+     "label": "Gregg County Purchasing Manual",
      "url": "https://greggcounty.texas.gov/assets/main/purchasing/purchasing-manual-adopted-2021.pdf",
-     "dated": "September 29, 2021",
+     "dated": "2021",
      "saved_as": "research/documents/longview/gregg-county-purchasing-manual-adopted-2021.pdf",
      "read": "checked"
     }

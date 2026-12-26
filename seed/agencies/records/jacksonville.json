@@ -702,6 +702,45 @@
      "read": "checked"
     },
     {
+     "id": "route:jtax-sole",
+     "topic": "special",
+     "text": "The authority can use one source when goods or services can only be had from it in time.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The department’s vice president and the chief administrative officer decide in writing.",
+     "quote": "can reasonably be timely procured from ONLY one source",
+     "cite": "Procurement Rule 002 § 3.6",
+     "url": "https://sustainability.jtafla.com/media/y1xptpos/procurement-rule-no-002-final-082322.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:jtax-emergency",
+     "topic": "special",
+     "text": "In an emergency the authority can negotiate with one qualified business.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The chief executive, or staff within their own approval limit, decides.",
+     "quote": "by directly negotiating with a qualified Business, without obtaining competitive Proposals or Bids",
+     "cite": "Procurement Rule 002 § 3.9",
+     "url": "https://sustainability.jtafla.com/media/y1xptpos/procurement-rule-no-002-final-082322.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:jtax-piggyback",
+     "topic": "contract",
+     "text": "The authority can buy from a business that has a contract with any public body or buying co-op.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The procurement director and the department’s vice president approve.",
+     "quote": "from a Business having a requirements contract or an annual agreement with any public entity (e.g., federal, state, county, city, authority, school board, Buying Cooperative, etc.)",
+     "cite": "Procurement Rule 002 § 3.5",
+     "url": "https://sustainability.jtafla.com/media/y1xptpos/procurement-rule-no-002-final-082322.pdf",
+     "read": "checked"
+    },
+    {
      "id": "policy:jta-quotes",
      "topic": "amount",
      "text": "Over $35,000 and up to $250,000, the authority gets three quotes. With federal money, this starts at $10,000.",

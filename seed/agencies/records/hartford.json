@@ -85,6 +85,32 @@
      "read": "checked"
     },
     {
+     "id": "route:hartf-state",
+     "topic": "contract",
+     "text": "Hartford can piggyback on state and other governments’ contracts instead of bidding.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "allowed in lieu of the Competitive Solicitation process, unless identified as a set- aside",
+     "cite": "Procurement Regulations",
+     "url": "https://www.hartfordct.gov/files/assets/public/v/1/finance/procurement/procurement-documents/procurement_regulations.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:hartf-coop",
+     "topic": "contract",
+     "text": "Hartford can use a co-op contract instead of bidding.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The purchasing agent finds it is in the city’s best interest.",
+     "quote": "allowed in lieu of the Competitive Solicitation process, if such contract has been determined, by the Purchasing Agent, to be in the best interest of the city",
+     "cite": "Procurement Regulations",
+     "url": "https://www.hartfordct.gov/files/assets/public/v/1/finance/procurement/procurement-documents/procurement_regulations.pdf",
+     "read": "checked"
+    },
+    {
      "id": "policy:hfd-three",
      "topic": "amount",
      "text": "From $5,000 to $25,000, the city gets three informal quotes.",

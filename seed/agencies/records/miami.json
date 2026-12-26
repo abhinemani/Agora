@@ -97,6 +97,58 @@
      "read": "checked"
     },
     {
+     "id": "route:miad-sole",
+     "topic": "special",
+     "text": "Miami-Dade County can skip competition when only one vendor can supply the item and no equal product exists.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The purchasing director can waive competition.",
+     "quote": "A sole source purchase is the procurement of a good or service for which there is no other vendor who can compete to provide the good or service, and an equal product or service is not available from any other supplier.",
+     "cite": "Implementing Order 3-38, Noncompetitive (Sole Source) Purchases",
+     "url": "https://documents.miamidade.gov/ao-io/IO/IO-03-38.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:miad-emergency",
+     "topic": "special",
+     "text": "A Miami-Dade County department can buy at any amount in an emergency.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The department director decides it is an emergency.",
+     "quote": "a contract may be awarded without utilizing the competitive bid procedures regardless of the amount of expenditure",
+     "cite": "Implementing Order 3-38, Emergency Purchases",
+     "url": "https://documents.miamidade.gov/ao-io/IO/IO-03-38.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:miad-access",
+     "topic": "contract",
+     "text": "Miami-Dade County can use a contract another government, public body or nonprofit has bid.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The purchasing director awards it.",
+     "quote": "may award a contract by accessing the competitively solicited contract of any other governmental or quasi-governmental entity or not-for-profit organization",
+     "cite": "Implementing Order 3-38, accessing other governments’ contracts",
+     "url": "https://documents.miamidade.gov/ao-io/IO/IO-03-38.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:miapref-small",
+     "topic": "exempt",
+     "text": "Up to $250,000, a certified small business gets a 10% or 5% price preference on goods and services when the purchase isn’t set aside.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "shall automatically receive a 10 percent bid preference and a Tier 3 or Tier 4 SBE shall automatically receive a 5 percent bid preference, when not set-aside for SBEs",
+     "cite": "Ordinance 26-62, § 2, changing Code § 2-8.1.1.1.1(3)(b)",
+     "url": "https://www.miamidade.gov/govaction/legistarfiles/MinMatters/Y2026/261777min.pdf",
+     "read": "checked"
+    },
+    {
      "id": "policy:mdc-informal",
      "topic": "amount",
      "text": "Over $25,000 and up to $250,000, the county follows its purchasing office's guidelines, which allow informal bids.",
@@ -227,6 +279,13 @@
      "url": "https://documents.miamidade.gov/ao-io/IO/IO-03-38.pdf",
      "dated": "April 11, 2025",
      "saved_as": "seed/rules/source/fl-miami-dade-county-implementing-order-3-38-procurement-procedures.pdf",
+     "read": "checked"
+    },
+    {
+     "label": "Miami-Dade County Ordinance 26-62",
+     "url": "https://www.miamidade.gov/govaction/legistarfiles/MinMatters/Y2026/261777min.pdf",
+     "dated": "September 1, 2026",
+     "saved_as": "research/documents/miami/miami-dade-county-agenda-item-5-f-ordinance-26-62-small-business-and-local-preference-ch.pdf",
      "read": "checked"
     },
     {
@@ -1811,6 +1870,19 @@
      "approver": null,
      "quote": "Purchasing staff may determine availability of an alternate source contract (piggyback) to utilize in lieu of performing the competitive solicitation by the District if in the best interest of the District.",
      "cite": null,
+     "url": "https://resources.finalsite.net/images/v1782902760/palmbeachschoolsorg/ur5iuclqusjvxnzsyeph/Chapter3requirementsthresholds.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:pbsch-piggyback",
+     "topic": "contract",
+     "text": "The district can use another agency’s contract instead of its own solicitation.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "Purchasing staff decide.",
+     "quote": "to utilize in lieu of performing the competitive solicitation by the District if in the best interest of the District",
+     "cite": "Purchasing Manual, chapter 3",
      "url": "https://resources.finalsite.net/images/v1782902760/palmbeachschoolsorg/ur5iuclqusjvxnzsyeph/Chapter3requirementsthresholds.pdf",
      "read": "checked"
     },
@@ -4273,6 +4345,58 @@
      "read": "checked"
     },
     {
+     "id": "route:pbgar-coop",
+     "topic": "contract",
+     "text": "Palm Beach Gardens can join other governments’ purchases and co-ops for the public sector.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "piggyback contracts meeting the competitive solicitation requirements of the City’s applicable ordinance",
+     "cite": "Procurement Manual, Cooperative Purchasing",
+     "url": "https://www.pbgfl.gov/DocumentCenter/View/22084/Procurement-Policy-and-Procedures-Manual--082025",
+     "read": "checked"
+    },
+    {
+     "id": "route:pbgar-piggyback",
+     "topic": "contract",
+     "text": "Palm Beach Gardens can piggyback on a contract the state, a county or another city competed.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Piggybacking State, County or another municipality’s competitively solicited bid is permitted",
+     "cite": "Procurement Manual, Piggybacking",
+     "url": "https://www.pbgfl.gov/DocumentCenter/View/22084/Procurement-Policy-and-Procedures-Manual--082025",
+     "read": "checked"
+    },
+    {
+     "id": "route:pbgar-sole",
+     "topic": "special",
+     "text": "Palm Beach Gardens can buy from one source after its procurement office checks the market.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The procurement office decides.",
+     "quote": "if the sole source is justified",
+     "cite": "Procurement Manual, Sole Sources",
+     "url": "https://www.pbgfl.gov/DocumentCenter/View/22084/Procurement-Policy-and-Procedures-Manual--082025",
+     "read": "checked"
+    },
+    {
+     "id": "route:pbgar-emergency",
+     "topic": "special",
+     "text": "Palm Beach Gardens can award a contract of any size when there is a clear and present danger.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "a contract may be awarded regardless of the amount of expenditure",
+     "cite": "Procurement Manual, Authority to award emergency purchases",
+     "url": "https://www.pbgfl.gov/DocumentCenter/View/22084/Procurement-Policy-and-Procedures-Manual--082025",
+     "read": "checked"
+    },
+    {
      "id": "policy:pbg-three",
      "topic": "amount",
      "text": "Over $25,000 and up to $65,000, staff ask at least four suppliers and try for three written quotes.",
@@ -5232,6 +5356,45 @@
      "approver": null,
      "quote": "BCHA may enter into State and/or local cooperative or intergovernmental agreements to purchase or use common supplies",
      "cite": null,
+     "url": "https://bchafl.org/wp-content/uploads/2024/06/BCHA-Procurement-Policy-rev-2-21-23-Final.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:bchau-sole",
+     "topic": "special",
+     "text": "The authority can buy without competition when only one source has it, after a real search.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "The item is available only from a single source, based on a good faith review of available sources",
+     "cite": "Procurement Policy, Non-competitive Proposals",
+     "url": "https://bchafl.org/wp-content/uploads/2024/06/BCHA-Procurement-Policy-rev-2-21-23-Final.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:bchau-emergency",
+     "topic": "special",
+     "text": "The authority can buy without competition when an emergency seriously threatens people or property.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "An emergency exists that seriously threatens the public health, welfare, or safety, or endangers property",
+     "cite": "Procurement Policy, Non-competitive Proposals",
+     "url": "https://bchafl.org/wp-content/uploads/2024/06/BCHA-Procurement-Policy-rev-2-21-23-Final.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:bchau-coop",
+     "topic": "contract",
+     "text": "The authority can use state and local co-op agreements for common supplies, equipment and services.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "may enter into State and/or local cooperative or intergovernmental agreements to purchase or use common supplies, equipment, or services",
+     "cite": "Procurement Policy, Cooperative Purchasing",
      "url": "https://bchafl.org/wp-content/uploads/2024/06/BCHA-Procurement-Policy-rev-2-21-23-Final.pdf",
      "read": "checked"
     },
@@ -6274,6 +6437,45 @@
      "approver": null,
      "quote": "utilizing an existing and competitively awarded Contract of a Government Entity to acquire the same Commodities or Contractual Services as the Government Entity at the same or lower price.",
      "cite": null,
+     "url": "https://www.mhs.net/-/media/mhs/files/about-us/rfps/vendor/memorial-business-and-procurement-code.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:memor-sole",
+     "topic": "special",
+     "text": "The system doesn’t need a competition when there is one reasonable source or one brand that works.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "where there is only one source or one reasonable source for the specific Commodities or Contractual Services or where there is only one known brand",
+     "cite": "Business and Procurement Code § VI.B.2(c)",
+     "url": "https://www.mhs.net/-/media/mhs/files/about-us/rfps/vendor/memorial-business-and-procurement-code.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:memor-piggyback",
+     "topic": "contract",
+     "text": "The system can use a government’s existing contract at the same or a lower price.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The chief procurement officer approves.",
+     "quote": "utilizing an existing and competitively awarded Contract of a Government Entity to acquire the same Commodities or Contractual Services as the Government Entity at the same or lower price",
+     "cite": "Business and Procurement Code § VI.B.1(f)",
+     "url": "https://www.mhs.net/-/media/mhs/files/about-us/rfps/vendor/memorial-business-and-procurement-code.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:memor-coop",
+     "topic": "contract",
+     "text": "The system can buy through a co-op, and may ask the co-op’s vendors for quotes.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The chief procurement officer approves.",
+     "quote": "Memorial may issue a Request for a Quote from the participating Vendors",
+     "cite": "Business and Procurement Code § VI.B.1",
      "url": "https://www.mhs.net/-/media/mhs/files/about-us/rfps/vendor/memorial-business-and-procurement-code.pdf",
      "read": "checked"
     }

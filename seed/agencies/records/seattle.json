@@ -1189,15 +1189,8 @@
    },
    "limits": [
     {
-     "amount": "Up to $40,000",
+     "amount": "Up to $75,000",
      "from": 0,
-     "needs": "Not on file: ask purchasing",
-     "set_by": [],
-     "approver": null
-    },
-    {
-     "amount": "Over $40,000, up to $75,000",
-     "from": 40000,
      "needs": "Not on file: ask purchasing",
      "set_by": [],
      "approver": null

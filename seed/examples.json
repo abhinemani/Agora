@@ -13,7 +13,7 @@
     "quantity": 80,
     "needed_by": null,
     "department": "Justice of the Peace courts",
-    "made_at": "2026-12-26T01:13:23.574Z",
+    "made_at": "2026-12-26T01:20:47.855Z",
     "funding": "no",
     "details": {
      "from": "Example requester",
@@ -418,7 +418,7 @@
      "label": "Justification memo"
     }
    ],
-   "built_at": "2026-12-26T01:13:25.470Z"
+   "built_at": "2026-12-26T01:20:49.406Z"
   }
  },
  {
@@ -435,7 +435,7 @@
     "quantity": 60,
     "needed_by": null,
     "department": "Park and Recreation",
-    "made_at": "2026-12-26T01:13:25.481Z",
+    "made_at": "2026-12-26T01:20:49.416Z",
     "funding": "no",
     "details": {
      "from": "Example requester",
@@ -786,7 +786,7 @@
      "label": "Justification memo"
     }
    ],
-   "built_at": "2026-12-26T01:13:25.532Z"
+   "built_at": "2026-12-26T01:20:49.461Z"
   }
  },
  {
@@ -803,7 +803,7 @@
     "quantity": 25,
     "needed_by": null,
     "department": "Public Health",
-    "made_at": "2026-12-26T01:13:25.540Z",
+    "made_at": "2026-12-26T01:20:49.471Z",
     "funding": "yes",
     "details": {
      "from": "Example requester",
@@ -1272,7 +1272,7 @@
      "label": "Justification memo"
     }
    ],
-   "built_at": "2026-12-26T01:13:25.621Z"
+   "built_at": "2026-12-26T01:20:49.557Z"
   }
  },
  {
@@ -1289,7 +1289,7 @@
     "quantity": 40,
     "needed_by": null,
     "department": "Police",
-    "made_at": "2026-12-26T01:13:25.628Z",
+    "made_at": "2026-12-26T01:20:49.564Z",
     "funding": "no",
     "details": {
      "from": "Example requester",
@@ -1641,7 +1641,7 @@
      "label": "Justification memo"
     }
    ],
-   "built_at": "2026-12-26T01:13:25.663Z"
+   "built_at": "2026-12-26T01:20:49.597Z"
   }
  },
  {
@@ -1658,7 +1658,7 @@
     "quantity": 12,
     "needed_by": null,
     "department": "Parks and Recreation",
-    "made_at": "2026-12-26T01:13:25.671Z",
+    "made_at": "2026-12-26T01:20:49.605Z",
     "funding": "no",
     "details": {
      "from": "Example requester",
@@ -1835,7 +1835,7 @@
      }
     ],
     "overlaps": [
-     "The charter says $5,000, adjusted over time, and its note points to City Code § 2-4(b) for today's amount. That section now says less than $32,000, but speaks of settling claims, so confirm the figure with the city. City Code § 43-10 lets one yearly ordinance authorize contracts up to $250,000."
+     "The charter says $5,000, adjusted over time, and its note points to City Code § 2-4(b) for today's amount. That section now says less than $32,000. It speaks of settling claims, and a council report of October 7, 2026 applies the same amount to a contract. City Code § 43-10 lets one yearly ordinance authorize contracts up to $250,000."
     ],
     "missing": [
      "The amount where Phoenix starts asking for quotes, and how many."
@@ -2004,7 +2004,7 @@
      "label": "Justification memo"
     }
    ],
-   "built_at": "2026-12-26T01:13:25.697Z"
+   "built_at": "2026-12-26T01:20:49.635Z"
   }
  },
  {
@@ -2021,7 +2021,7 @@
     "quantity": 1,
     "needed_by": null,
     "department": "Flood Control",
-    "made_at": "2026-12-26T01:13:25.706Z",
+    "made_at": "2026-12-26T01:20:49.641Z",
     "funding": "no",
     "details": {
      "from": "Example requester",
@@ -2214,7 +2214,7 @@
      "label": "Justification memo"
     }
    ],
-   "built_at": "2026-12-26T01:13:25.734Z"
+   "built_at": "2026-12-26T01:20:49.665Z"
   }
  }
 ]

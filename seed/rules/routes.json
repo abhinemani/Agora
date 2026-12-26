@@ -2545,15 +2545,15 @@
    "limits": [],
    "approver": null,
    "papers": [],
-   "quote": "Motor fuels, oil, asphalt, asphalt oil, and natural gas; and",
-   "cite": "Ark. Code § 14-58-104(a)(1), section 23 of the act",
+   "quote": "(14) Motor fuels, oil, asphalt, asphalt oil, and natural gas;",
+   "cite": "Ark. Code § 14-58-104(14)",
    "source": {
-    "label": "Arkansas Act 756 of 2009",
-    "url": "https://labor.arkansas.gov/wp-content/uploads/act756_2009.pdf",
-    "dated": "Approved April 1, 2009"
+    "label": "Arkansas Act 435 of 2021, section 4 (Ark. Code § 14-58-104)",
+    "url": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2FACTS%2F2021R%2FPublic%2FACT435.pdf",
+    "dated": "2021 regular session, changed by Act 107 of 2025"
    },
    "how": "official",
-   "asks": "These are the words as enacted in 2009. Later changes to § 14-58-104 weren't read, and the list is longer today."
+   "asks": null
   },
   {
    "id": "arc-newcar",
@@ -2563,7 +2563,7 @@
    "use": "rule",
    "path": "state",
    "name": "New vehicles at the state's fleet price",
-   "covers": "A new vehicle from a licensed dealer, at or under the price the state was awarded for the same make and model.",
+   "covers": "A new vehicle from an Arkansas dealer, at or under the price the state was awarded for the same make and model.",
    "things": [
     "vehicles",
     "trucks",
@@ -2575,19 +2575,32 @@
    "min": null,
    "max": null,
    "only": "Only a new vehicle of the make and model the state awarded",
-   "conditions": [],
-   "limits": [],
+   "conditions": [
+    {
+     "text": "The state's price must be in effect when the city orders the same make and model.",
+     "quote": "in effect at the time the municipality submits the purchase order for the same make and model motor vehicle.",
+     "cite": "Ark. Code § 14-58-104(17)(A)"
+    }
+   ],
+   "limits": [
+    {
+     "text": "Extra options can add up to $2,000.",
+     "quote": "two thousand dollars ($2,000) over the fleet price awarded;",
+     "cite": "Ark. Code § 14-58-104(17)(B), as changed by Act 107 of 2025",
+     "url": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2FACTS%2F2025R%2FPublic%2FACT107.pdf"
+    }
+   ],
    "approver": null,
    "papers": [],
-   "quote": "motor vehicle is purchased for an amount not to exceed the fleet price",
-   "cite": "Ark. Code § 14-58-104(a)(2), section 23 of the act",
+   "quote": "New motor vehicles purchased from a licensed automobile dealership located in Arkansas for an amount not to exceed the fleet price awarded by the Office of State Procurement",
+   "cite": "Ark. Code § 14-58-104(17)",
    "source": {
-    "label": "Arkansas Act 756 of 2009",
-    "url": "https://labor.arkansas.gov/wp-content/uploads/act756_2009.pdf",
-    "dated": "Approved April 1, 2009"
+    "label": "Arkansas Act 435 of 2021, section 4 (Ark. Code § 14-58-104)",
+    "url": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2FACTS%2F2021R%2FPublic%2FACT435.pdf",
+    "dated": "2021 regular session, changed by Act 107 of 2025"
    },
    "how": "official",
-   "asks": "These are the words as enacted in 2009. Later changes to § 14-58-104 weren't read, and the list is longer today."
+   "asks": null
   },
   {
    "id": "arc-renew",
@@ -2606,15 +2619,15 @@
    "limits": [],
    "approver": null,
    "papers": [],
-   "quote": "existing contract without soliciting bids.",
-   "cite": "Ark. Code § 14-58-104(b), section 23 of the act",
+   "quote": "Renewal or extension of the term of an existing contract;",
+   "cite": "Ark. Code § 14-58-104(18)",
    "source": {
-    "label": "Arkansas Act 756 of 2009",
-    "url": "https://labor.arkansas.gov/wp-content/uploads/act756_2009.pdf",
-    "dated": "Approved April 1, 2009"
+    "label": "Arkansas Act 435 of 2021, section 4 (Ark. Code § 14-58-104)",
+    "url": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2FACTS%2F2021R%2FPublic%2FACT435.pdf",
+    "dated": "2021 regular session, changed by Act 107 of 2025"
    },
    "how": "official",
-   "asks": "These are the words as enacted in 2009. Later changes to § 14-58-104 weren't read, and the list is longer today."
+   "asks": null
   },
   {
    "id": "ar-sch-small",
@@ -2880,6 +2893,560 @@
     "label": "Arkansas Department of Education, Tier 1 School Finance Resource Guide, 2026–2027",
     "url": "https://dese.ade.arkansas.gov/Files/Tier_I_Resource_Guide_for_2026-2027_FAS.pdf",
     "dated": "May 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "arc-food",
+   "state": "AR",
+   "gov": null,
+   "entity": "municipality",
+   "use": "rule",
+   "path": "exempt",
+   "name": "Perishable food",
+   "covers": "Perishable food for use right away.",
+   "things": [
+    "perishable food",
+    "fresh food",
+    "produce"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Perishable foodstuffs for immediate use;",
+   "cite": "Ark. Code § 14-58-104(1)",
+   "source": {
+    "label": "Arkansas Act 435 of 2021, section 4 (Ark. Code § 14-58-104)",
+    "url": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2FACTS%2F2021R%2FPublic%2FACT435.pdf",
+    "dated": "2021 regular session, changed by Act 107 of 2025"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "arc-feed",
+   "state": "AR",
+   "gov": null,
+   "entity": "municipality",
+   "use": "rule",
+   "path": "exempt",
+   "name": "Animal feed",
+   "covers": "Unprocessed feed for livestock and poultry.",
+   "things": [
+    "animal feed",
+    "livestock feed",
+    "poultry feed"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Unprocessed feed for livestock and poultry;",
+   "cite": "Ark. Code § 14-58-104(2)",
+   "source": {
+    "label": "Arkansas Act 435 of 2021, section 4 (Ark. Code § 14-58-104)",
+    "url": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2FACTS%2F2021R%2FPublic%2FACT435.pdf",
+    "dated": "2021 regular session, changed by Act 107 of 2025"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "arc-ems",
+   "state": "AR",
+   "gov": null,
+   "entity": "municipality",
+   "use": "rule",
+   "path": "exempt",
+   "name": "Nonprofit ambulance care and requested medicines",
+   "covers": "Advanced emergency medical services from a nonprofit, and proprietary medicines a professional employee asks for.",
+   "things": [
+    "advanced emergency medical services",
+    "proprietary medicines"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Advanced emergency medical services provided by a nonprofit corporation and proprietary medicines if specifically requested by a professional employee;",
+   "cite": "Ark. Code § 14-58-104(3)",
+   "source": {
+    "label": "Arkansas Act 435 of 2021, section 4 (Ark. Code § 14-58-104)",
+    "url": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2FACTS%2F2021R%2FPublic%2FACT435.pdf",
+    "dated": "2021 regular session, changed by Act 107 of 2025"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "arc-books",
+   "state": "AR",
+   "gov": null,
+   "entity": "municipality",
+   "use": "rule",
+   "path": "exempt",
+   "name": "Library books and educational material",
+   "covers": "Books, manuals, periodicals, films and copyrighted educational aids for libraries, and other information for institutions.",
+   "things": [
+    "books",
+    "periodicals",
+    "magazines",
+    "films",
+    "manuals"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Books, manuals, periodicals, films, and copyrighted educational aids for use in libraries and other informational material for institutional purposes;",
+   "cite": "Ark. Code § 14-58-104(4)",
+   "source": {
+    "label": "Arkansas Act 435 of 2021, section 4 (Ark. Code § 14-58-104)",
+    "url": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2FACTS%2F2021R%2FPublic%2FACT435.pdf",
+    "dated": "2021 regular session, changed by Act 107 of 2025"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "arc-science",
+   "state": "AR",
+   "gov": null,
+   "entity": "municipality",
+   "use": "rule",
+   "path": "exempt",
+   "name": "Scientific equipment",
+   "covers": "Scientific equipment and its parts.",
+   "things": [
+    "scientific equipment",
+    "laboratory equipment"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Scientific equipment and parts;",
+   "cite": "Ark. Code § 14-58-104(5)",
+   "source": {
+    "label": "Arkansas Act 435 of 2021, section 4 (Ark. Code § 14-58-104)",
+    "url": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2FACTS%2F2021R%2FPublic%2FACT435.pdf",
+    "dated": "2021 regular session, changed by Act 107 of 2025"
+   },
+   "how": "official",
+   "asks": "The law doesn't say what counts as scientific equipment."
+  },
+  {
+   "id": "arc-repair",
+   "state": "AR",
+   "gov": null,
+   "entity": "municipality",
+   "use": "rule",
+   "path": "exempt",
+   "name": "Repairs to machinery and equipment",
+   "covers": "Replacement parts and labor to repair machinery and equipment.",
+   "things": [
+    "replacement parts",
+    "equipment repair",
+    "machinery repair",
+    "vehicle repair",
+    "truck repair"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Replacement parts and labor for repairs of machinery and equipment;",
+   "cite": "Ark. Code § 14-58-104(6)",
+   "source": {
+    "label": "Arkansas Act 435 of 2021, section 4 (Ark. Code § 14-58-104)",
+    "url": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2FACTS%2F2021R%2FPublic%2FACT435.pdf",
+    "dated": "2021 regular session, changed by Act 107 of 2025"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "arc-fedonly",
+   "state": "AR",
+   "gov": null,
+   "entity": "municipality",
+   "use": "rule",
+   "path": "federal",
+   "name": "Goods only the federal government has",
+   "covers": "Goods a city can get only from the United States government.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": "Only goods no one else sells",
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Commodities available only from the United States Government;",
+   "cite": "Ark. Code § 14-58-104(7)",
+   "source": {
+    "label": "Arkansas Act 435 of 2021, section 4 (Ark. Code § 14-58-104)",
+    "url": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2FACTS%2F2021R%2FPublic%2FACT435.pdf",
+    "dated": "2021 regular session, changed by Act 107 of 2025"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "arc-emergency",
+   "state": "AR",
+   "gov": null,
+   "entity": "municipality",
+   "use": "rule",
+   "path": "emergency",
+   "name": "Emergency",
+   "covers": "Goods needed in an unforeseen, unavoidable emergency that puts life, health or public property at risk.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [
+    {
+     "text": "A written statement on the purchase order describing the emergency.",
+     "quote": "unless a statement in writing is attached to the purchase order describing the emergency necessitating the purchase of the commodity without competitive bidding;",
+     "cite": "Ark. Code § 14-58-104(8)(B)"
+    }
+   ],
+   "quote": "Any commodities needed in instances in which an unforeseen and unavoidable emergency has arisen in which human life, health, or public property is in jeopardy.",
+   "cite": "Ark. Code § 14-58-104(8)",
+   "source": {
+    "label": "Arkansas Act 435 of 2021, section 4 (Ark. Code § 14-58-104)",
+    "url": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2FACTS%2F2021R%2FPublic%2FACT435.pdf",
+    "dated": "2021 regular session, changed by Act 107 of 2025"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "arc-utility",
+   "state": "AR",
+   "gov": null,
+   "entity": "municipality",
+   "use": "rule",
+   "path": "exempt",
+   "name": "Utility services",
+   "covers": "Utility services bought wholesale, or whose rates a state or federal agency regulates.",
+   "things": [
+    "utility services",
+    "electricity service",
+    "water service",
+    "natural gas service"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Utility services, purchased at wholesale or the rates for which are subject to regulation by a state agency or a federal regulatory agency;",
+   "cite": "Ark. Code § 14-58-104(9)",
+   "source": {
+    "label": "Arkansas Act 435 of 2021, section 4 (Ark. Code § 14-58-104)",
+    "url": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2FACTS%2F2021R%2FPublic%2FACT435.pdf",
+    "dated": "2021 regular session, changed by Act 107 of 2025"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "arc-sand",
+   "state": "AR",
+   "gov": null,
+   "entity": "municipality",
+   "use": "rule",
+   "path": "exempt",
+   "name": "Sand, gravel, soil and lumber",
+   "covers": "Sand, gravel, soil, lumber, used pipe and used steel.",
+   "things": [
+    "sand",
+    "gravel",
+    "soil",
+    "lumber",
+    "used pipe",
+    "used steel"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Sand, gravel, soil, lumber, used pipe, or used steel;",
+   "cite": "Ark. Code § 14-58-104(10)",
+   "source": {
+    "label": "Arkansas Act 435 of 2021, section 4 (Ark. Code § 14-58-104)",
+    "url": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2FACTS%2F2021R%2FPublic%2FACT435.pdf",
+    "dated": "2021 regular session, changed by Act 107 of 2025"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "arc-used",
+   "state": "AR",
+   "gov": null,
+   "entity": "municipality",
+   "use": "rule",
+   "path": "exempt",
+   "name": "Used vehicles and equipment",
+   "covers": "Used motor vehicles, machinery or equipment.",
+   "things": [
+    "used vehicles",
+    "used equipment",
+    "used machinery",
+    "used trucks",
+    "used cars"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "Not a vehicle a city has leased that has fewer than 5,000 miles of use.",
+     "quote": "shall not be purchased except upon competitive bids as provided in this chapter;",
+     "cite": "Ark. Code § 14-58-104(11)(B)"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "Used or secondhand motor vehicles, machinery, or equipment.",
+   "cite": "Ark. Code § 14-58-104(11)",
+   "source": {
+    "label": "Arkansas Act 435 of 2021, section 4 (Ark. Code § 14-58-104)",
+    "url": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2FACTS%2F2021R%2FPublic%2FACT435.pdf",
+    "dated": "2021 regular session, changed by Act 107 of 2025"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "arc-livestock",
+   "state": "AR",
+   "gov": null,
+   "entity": "municipality",
+   "use": "rule",
+   "path": "exempt",
+   "name": "Breeding livestock",
+   "covers": "Registered livestock for breeding.",
+   "things": [
+    "breeding livestock"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Registered livestock to be used for breeding purposes;",
+   "cite": "Ark. Code § 14-58-104(13)",
+   "source": {
+    "label": "Arkansas Act 435 of 2021, section 4 (Ark. Code § 14-58-104)",
+    "url": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2FACTS%2F2021R%2FPublic%2FACT435.pdf",
+    "dated": "2021 regular session, changed by Act 107 of 2025"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "arc-auction",
+   "state": "AR",
+   "gov": null,
+   "entity": "municipality",
+   "use": "rule",
+   "path": "exempt",
+   "name": "Public auctions",
+   "covers": "Vehicles, equipment, materials or supplies sold at public auction or by sealed bid.",
+   "things": [
+    "auction"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Motor vehicles, equipment, machinery, material, or supplies offered for sale at public auction or through a process requiring sealed bids;",
+   "cite": "Ark. Code § 14-58-104(15)",
+   "source": {
+    "label": "Arkansas Act 435 of 2021, section 4 (Ark. Code § 14-58-104)",
+    "url": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2FACTS%2F2021R%2FPublic%2FACT435.pdf",
+    "dated": "2021 regular session, changed by Act 107 of 2025"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "arc-prison",
+   "state": "AR",
+   "gov": null,
+   "entity": "municipality",
+   "use": "rule",
+   "path": "preference",
+   "name": "Goods from the state's prison industries",
+   "covers": "Goods and services the prison industries regularly supply to state agencies and cities.",
+   "things": [
+    "prison industry goods"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "All goods and services that are regularly provided to state agencies and municipal government by the Division of Correction's various penal industries;",
+   "cite": "Ark. Code § 14-58-104(16)",
+   "source": {
+    "label": "Arkansas Act 435 of 2021, section 4 (Ark. Code § 14-58-104)",
+    "url": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2FACTS%2F2021R%2FPublic%2FACT435.pdf",
+    "dated": "2021 regular session, changed by Act 107 of 2025"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "arc-insurance",
+   "state": "AR",
+   "gov": null,
+   "entity": "municipality",
+   "use": "rule",
+   "path": "exempt",
+   "name": "Insurance for city employees",
+   "covers": "Health, workers' compensation, life and dental insurance and risk management for employees.",
+   "things": [
+    "employee health insurance",
+    "health insurance",
+    "workers compensation insurance",
+    "life insurance",
+    "dental insurance"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Purchase of insurance for municipal employees, including without limitation health insurance,",
+   "cite": "Ark. Code § 14-58-104(19)",
+   "source": {
+    "label": "Arkansas Act 435 of 2021, section 4 (Ark. Code § 14-58-104)",
+    "url": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2FACTS%2F2021R%2FPublic%2FACT435.pdf",
+    "dated": "2021 regular session, changed by Act 107 of 2025"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "arc-others",
+   "state": "AR",
+   "gov": null,
+   "entity": "municipality",
+   "use": "rule",
+   "path": "piggyback",
+   "name": "A contract another government or association bid",
+   "covers": "Goods or services bought through the competitive process of the federal government, another state or an association of governments.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "The city's governing body must have authorized it by resolution.",
+     "quote": "if the governing body has approved by resolution",
+     "cite": "Ark. Code § 14-58-104(20)"
+    }
+   ],
+   "limits": [
+    {
+     "text": "An association counts at any level of government.",
+     "quote": "An association of governments or governmental agencies, including associations of governments or governmental agencies below the state level;",
+     "cite": "Ark. Code § 14-58-104(20)(C)"
+    }
+   ],
+   "approver": {
+    "text": "The governing body approves by resolution.",
+    "quote": "if the governing body has approved by resolution",
+    "cite": "Ark. Code § 14-58-104(20)"
+   },
+   "papers": [],
+   "quote": "Goods or services if the governing body has approved by resolution the purchase of goods or services through competitive bidding or procurement procedures used by:",
+   "cite": "Ark. Code § 14-58-104(20)",
+   "source": {
+    "label": "Arkansas Act 435 of 2021, section 4 (Ark. Code § 14-58-104)",
+    "url": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2FACTS%2F2021R%2FPublic%2FACT435.pdf",
+    "dated": "2021 regular session, changed by Act 107 of 2025"
+   },
+   "how": "official",
+   "asks": "The list names the federal government, another state and associations of governments. It doesn't name another state's city or county buying on its own."
+  },
+  {
+   "id": "arc-sole",
+   "state": "AR",
+   "gov": null,
+   "entity": "municipality",
+   "use": "rule",
+   "path": "sole_source",
+   "name": "Only one source",
+   "covers": "Goods or services only one supplier sells.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [
+    {
+     "text": "Documents showing no one else sells it.",
+     "quote": "Documentation concerning the exclusivity of the single source;",
+     "cite": "Ark. Code § 14-58-104(21)(B)(i)"
+    },
+    {
+     "text": "A written proclamation from the mayor or other chief executive giving the reason, filed with the clerk or recorder.",
+     "quote": "A written proclamation from the chief executive filed with the clerk or recorder that sets forth the basis for the single source procurement.",
+     "cite": "Ark. Code § 14-58-104(21)(B)(ii)"
+    }
+   ],
+   "quote": "Goods or services available only from a single source.",
+   "cite": "Ark. Code § 14-58-104(21)",
+   "source": {
+    "label": "Arkansas Act 435 of 2021, section 4 (Ark. Code § 14-58-104)",
+    "url": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2FACTS%2F2021R%2FPublic%2FACT435.pdf",
+    "dated": "2021 regular session, changed by Act 107 of 2025"
    },
    "how": "official",
    "asks": null
@@ -7709,6 +8276,12 @@
      "text": "The charter's note sends the reader to City Code § 2-4(b) for today's amount. That section now says less than $32,000.",
      "quote": "which sum is less than $32,000.00.",
      "cite": "Phoenix City Code 2-4(B)"
+    },
+    {
+     "text": "The city uses that figure for contracts.",
+     "quote": "expend more than $31,999.99 on this contract, the City Manger will request additional funding authorization",
+     "cite": "Phoenix council report, October 7, 2026, item 46",
+     "url": "https://www.phoenix.gov/content/dam/phoenix/cityclerksite/city-council-meeting-files/2026/10-7-26%20Formal%20AGENDA-FINAL.pdf"
     }
    ],
    "limits": [],
@@ -7722,7 +8295,7 @@
     "dated": "Current through Ordinance G-7524, June 17, 2026"
    },
    "how": "official",
-   "asks": "City Code § 2-4(B) gives $32,000 for settling claims and doesn't mention contracts. The charter's note is what ties it to spending, so confirm the figure with the city."
+   "asks": "The city applies this figure to contracts: a council report of October 7, 2026 says one costing more than $31,999.99 goes back to council."
   },
   {
    "id": "az-sch-small",
@@ -19176,6 +19749,180 @@
    "asks": null
   },
   {
+   "id": "dek-small",
+   "state": "DE",
+   "gov": null,
+   "entity": "county",
+   "use": "rule",
+   "path": "small",
+   "name": "County purchase under $50,000",
+   "covers": "Goods and nonprofessional services for a county, bought on the open market with no quotes.",
+   "things": [],
+   "min": null,
+   "max": 49999.99,
+   "only": null,
+   "conditions": [
+    {
+     "text": "The law names the state's Contracting and Purchasing Advisory Council as the one that sets the counties' amounts.",
+     "quote": "will probably exceed the contracting thresholds set forth by Delaware’s Contracting and Purchasing Advisory Council pursuant to § 6913(d)(4) of Title 29 or otherwise set forth by state law",
+     "cite": "9 Del. C. 314(a)",
+     "url": "https://delcode.delaware.gov/title9/c003/sc01/index.html"
+    }
+   ],
+   "limits": [
+    {
+     "text": "Count what the county spends on the same thing over the year.",
+     "quote": "the threshold is a yearly cumulative limit.",
+     "cite": "Budget and Accounting Manual 5.3.1"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "Less than $50,000 Open Market Purchase",
+   "cite": "29 Del. C. 6913(d)(4); Budget and Accounting Manual 5.3.1",
+   "source": {
+    "label": "Delaware Budget and Accounting Manual, chapter 5",
+    "url": "https://budget.delaware.gov/accounting-manual/documents/chapter05.pdf?ver=1105",
+    "dated": "Read December 25, 2026"
+   },
+   "how": "official",
+   "asks": "The county's own ordinances can be stricter; none has been read."
+  },
+  {
+   "id": "dek-quotes",
+   "state": "DE",
+   "gov": null,
+   "entity": "county",
+   "use": "rule",
+   "path": "small",
+   "name": "County purchase from $50,000 to $99,999.99 on three quotes",
+   "covers": "Goods and nonprofessional services for a county, on three written quotes instead of sealed bids.",
+   "things": [],
+   "min": 50000,
+   "max": 99999.99,
+   "only": null,
+   "conditions": [
+    {
+     "text": "The law names the state's Contracting and Purchasing Advisory Council as the one that sets the counties' amounts.",
+     "quote": "will probably exceed the contracting thresholds set forth by Delaware’s Contracting and Purchasing Advisory Council pursuant to § 6913(d)(4) of Title 29 or otherwise set forth by state law",
+     "cite": "9 Del. C. 314(a)",
+     "url": "https://delcode.delaware.gov/title9/c003/sc01/index.html"
+    }
+   ],
+   "limits": [
+    {
+     "text": "Count what the county spends on the same thing over the year.",
+     "quote": "the threshold is a yearly cumulative limit.",
+     "cite": "Budget and Accounting Manual 5.3.1"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "$50,000 - $99,999.99 3 Written Quotes",
+   "cite": "29 Del. C. 6913(d)(4); Budget and Accounting Manual 5.3.1",
+   "source": {
+    "label": "Delaware Budget and Accounting Manual, chapter 5",
+    "url": "https://budget.delaware.gov/accounting-manual/documents/chapter05.pdf?ver=1105",
+    "dated": "Read December 25, 2026"
+   },
+   "how": "official",
+   "asks": "County law asks for sealed proposals above the council's amounts and doesn't mention the council's quotes step itself, so Agora takes the careful reading. The county's own ordinances can be stricter; none has been read."
+  },
+  {
+   "id": "dek-works",
+   "state": "DE",
+   "gov": null,
+   "entity": "county",
+   "use": "rule",
+   "path": "small",
+   "name": "County building work under $150,000",
+   "covers": "Public works for a county, with no bids or quotes.",
+   "things": [
+    "construction",
+    "building repairs",
+    "renovation",
+    "roof replacement",
+    "paving",
+    "remodeling"
+   ],
+   "min": null,
+   "max": 149999.99,
+   "only": null,
+   "conditions": [
+    {
+     "text": "The law names the state's Contracting and Purchasing Advisory Council as the one that sets the counties' amounts.",
+     "quote": "will probably exceed the contracting thresholds set forth by Delaware’s Contracting and Purchasing Advisory Council pursuant to § 6913(d)(4) of Title 29 or otherwise set forth by state law",
+     "cite": "9 Del. C. 314(a)",
+     "url": "https://delcode.delaware.gov/title9/c003/sc01/index.html"
+    }
+   ],
+   "limits": [
+    {
+     "text": "The amount is for each contract.",
+     "quote": "the dollar amount thresholds listed below are on a contract by contract basis.",
+     "cite": "Budget and Accounting Manual 5.3.2"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "Less than $150,000 Open Market Purchase",
+   "cite": "29 Del. C. 6913(d)(4); Budget and Accounting Manual 5.3.2",
+   "source": {
+    "label": "Delaware Budget and Accounting Manual, chapter 5",
+    "url": "https://budget.delaware.gov/accounting-manual/documents/chapter05.pdf?ver=1105",
+    "dated": "Read December 25, 2026"
+   },
+   "how": "official",
+   "asks": "The county's own ordinances can be stricter; none has been read. Work on the Sussex County courthouse has its own $5,000 limit (9 Del. C. 6109)."
+  },
+  {
+   "id": "dek-works-quotes",
+   "state": "DE",
+   "gov": null,
+   "entity": "county",
+   "use": "rule",
+   "path": "small",
+   "name": "County building work from $150,000 to $249,999.99 on three letter bids",
+   "covers": "Public works for a county, on three letter bids instead of an advertised bid.",
+   "things": [
+    "construction",
+    "building repairs",
+    "renovation",
+    "roof replacement",
+    "paving",
+    "remodeling"
+   ],
+   "min": 150000,
+   "max": 249999.99,
+   "only": null,
+   "conditions": [
+    {
+     "text": "The law names the state's Contracting and Purchasing Advisory Council as the one that sets the counties' amounts.",
+     "quote": "will probably exceed the contracting thresholds set forth by Delaware’s Contracting and Purchasing Advisory Council pursuant to § 6913(d)(4) of Title 29 or otherwise set forth by state law",
+     "cite": "9 Del. C. 314(a)",
+     "url": "https://delcode.delaware.gov/title9/c003/sc01/index.html"
+    }
+   ],
+   "limits": [
+    {
+     "text": "The amount is for each contract.",
+     "quote": "the dollar amount thresholds listed below are on a contract by contract basis.",
+     "cite": "Budget and Accounting Manual 5.3.2"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "$150,000 - $249,999.99 3 Letter Bids",
+   "cite": "29 Del. C. 6913(d)(4); Budget and Accounting Manual 5.3.2",
+   "source": {
+    "label": "Delaware Budget and Accounting Manual, chapter 5",
+    "url": "https://budget.delaware.gov/accounting-manual/documents/chapter05.pdf?ver=1105",
+    "dated": "Read December 25, 2026"
+   },
+   "how": "official",
+   "asks": "County law asks for sealed proposals above the council's amounts and doesn't mention the council's quotes step itself, so Agora takes the careful reading. The county's own ordinances can be stricter; none has been read. Work on the Sussex County courthouse has its own $5,000 limit (9 Del. C. 6109)."
+  },
+  {
    "id": "fl-small-works",
    "state": "FL",
    "gov": null,
@@ -22560,17 +23307,24 @@
    "entity": "municipality",
    "use": "rule",
    "path": "small",
-   "name": "Building work of $51,000 or less",
-   "covers": "State law asks for neither sealed bids nor quotes when a city of 50,000 or more has building work estimated at $51,000 or less.",
+   "name": "Smaller building work",
+   "covers": "State law asks for neither sealed bids nor quotes when a city of 50,000 or more has building work estimated at $114,000 or less.",
    "things": [
     "construction",
     "building repair",
     "renovation"
    ],
    "min": null,
-   "max": 51000,
+   "max": 114000,
    "only": "Only cities of 50,000 people or more",
-   "conditions": [],
+   "conditions": [
+    {
+     "text": "The law's $51,000 has been raised to $114,000 for 2026.",
+     "quote": "Competitive Bid $62,000 $89,000 $206,000 $206,000 Competitive Quote N/A N/A $82,000 $114,000",
+     "cite": "Iowa League of Cities, bid thresholds from January 1, 2026",
+     "url": "https://iowaleague.org/resource/construction-bidding-procedures/"
+    }
+   ],
    "limits": [
     {
      "text": "Do not divide a project into parts to get under the bid limit.",
@@ -22593,7 +23347,7 @@
     "dated": "Iowa Code 2027 edition, read December 25, 2026"
    },
    "how": "official",
-   "asks": "The state can adjust this figure every other year under Iowa Code 314.1B, so check the threshold in effect now before relying on the one printed here."
+   "asks": "The state can change this every other year, and the League of Cities prints the amounts."
   },
   {
    "id": "iac-build-big-2",
@@ -22603,20 +23357,21 @@
    "use": "rule",
    "path": "small",
    "name": "Building work on two quotes",
-   "covers": "Building work by a city of 50,000 or more above $51,000 and up to $100,000 can go out on competitive quotes instead of sealed bids.",
+   "covers": "Building work by a city of 50,000 or more, above the quotes limit and up to the bid limit, can go out on competitive quotes instead of sealed bids.",
    "things": [
     "construction",
     "building repair",
     "renovation"
    ],
-   "min": 51000.01,
-   "max": 100000,
+   "min": 114000.01,
+   "max": 206000,
    "only": "Only cities of 50,000 people or more",
    "conditions": [
     {
-     "text": "The lower figure for a city of 50,000 or more is $51,000.",
-     "quote": "Fifty-one thousand dollars for a city having a population of fifty thousand or more.",
-     "cite": "26.14(2)(b)"
+     "text": "For 2026, quotes start above $114,000 and sealed bids above $206,000.",
+     "quote": "Competitive Bid $62,000 $89,000 $206,000 $206,000 Competitive Quote N/A N/A $82,000 $114,000",
+     "cite": "Iowa League of Cities, bid thresholds from January 1, 2026",
+     "url": "https://iowaleague.org/resource/construction-bidding-procedures/"
     },
     {
      "text": "Make a good faith effort to get quotes from at least two contractors who regularly do such work.",
@@ -22667,7 +23422,7 @@
     "dated": "Iowa Code 2027 edition, read December 25, 2026"
    },
    "how": "official",
-   "asks": "The state can adjust this figure every other year under Iowa Code 314.1B, so check the threshold in effect now before relying on the one printed here."
+   "asks": "The state can change this every other year, and the League of Cities prints the amounts."
   },
   {
    "id": "iac-build-other-1",
@@ -22676,17 +23431,24 @@
    "entity": "municipality",
    "use": "rule",
    "path": "small",
-   "name": "Building work of $36,000 or less",
-   "covers": "State law asks for neither sealed bids nor quotes when a city under 50,000 people has building work estimated at $36,000 or less.",
+   "name": "Smaller building work",
+   "covers": "State law asks for neither sealed bids nor quotes when a city under 50,000 people has building work estimated at $82,000 or less.",
    "things": [
     "construction",
     "building repair",
     "renovation"
    ],
    "min": null,
-   "max": 36000,
+   "max": 82000,
    "only": "Only cities under 50,000 people",
-   "conditions": [],
+   "conditions": [
+    {
+     "text": "The law's $36,000 has been raised to $82,000 for 2026.",
+     "quote": "Competitive Bid $62,000 $89,000 $206,000 $206,000 Competitive Quote N/A N/A $82,000 $114,000",
+     "cite": "Iowa League of Cities, bid thresholds from January 1, 2026",
+     "url": "https://iowaleague.org/resource/construction-bidding-procedures/"
+    }
+   ],
    "limits": [
     {
      "text": "Do not divide a project into parts to get under the bid limit.",
@@ -22709,7 +23471,7 @@
     "dated": "Iowa Code 2027 edition, read December 25, 2026"
    },
    "how": "official",
-   "asks": "The state can adjust this figure every other year under Iowa Code 314.1B, so check the threshold in effect now before relying on the one printed here."
+   "asks": "The state can change this every other year, and the League of Cities prints the amounts."
   },
   {
    "id": "iac-build-other-2",
@@ -22719,20 +23481,21 @@
    "use": "rule",
    "path": "small",
    "name": "Building work on two quotes",
-   "covers": "Building work by a city under 50,000 people above $36,000 and up to $100,000 can go out on competitive quotes instead of sealed bids.",
+   "covers": "Building work by a city under 50,000 people, above the quotes limit and up to the bid limit, can go out on competitive quotes instead of sealed bids.",
    "things": [
     "construction",
     "building repair",
     "renovation"
    ],
-   "min": 36000.01,
-   "max": 100000,
+   "min": 82000.01,
+   "max": 206000,
    "only": "Only cities under 50,000 people",
    "conditions": [
     {
-     "text": "The lower figure for a city under 50,000 people is $36,000.",
-     "quote": "Thirty-six thousand dollars for a city having a population of less than fifty thousand,",
-     "cite": "26.14(2)(e)"
+     "text": "For 2026, quotes start above $82,000 and sealed bids above $206,000.",
+     "quote": "Competitive Bid $62,000 $89,000 $206,000 $206,000 Competitive Quote N/A N/A $82,000 $114,000",
+     "cite": "Iowa League of Cities, bid thresholds from January 1, 2026",
+     "url": "https://iowaleague.org/resource/construction-bidding-procedures/"
     },
     {
      "text": "Make a good faith effort to get quotes from at least two contractors who regularly do such work.",
@@ -22783,7 +23546,7 @@
     "dated": "Iowa Code 2027 edition, read December 25, 2026"
    },
    "how": "official",
-   "asks": "The state can adjust this figure every other year under Iowa Code 314.1B, so check the threshold in effect now before relying on the one printed here."
+   "asks": "The state can change this every other year, and the League of Cities prints the amounts."
   },
   {
    "id": "iak-build-all-1",
@@ -23487,19 +24250,30 @@
    "entity": "municipality",
    "use": "rule",
    "path": "small",
-   "name": "Street and bridge work, $25,000 or less",
-   "covers": "City work on a highway, bridge or culvert that costs $25,000 or less does not have to be advertised for bids.",
+   "name": "Smaller street and bridge work",
+   "covers": "City work on a highway, bridge or culvert that costs $62,000 or less does not have to be advertised for bids.",
    "things": [
-    "construction",
     "street work",
     "road work",
+    "road repair",
+    "street repair",
+    "paving",
+    "road construction",
     "bridge work",
+    "bridge repair",
     "culvert"
    ],
    "min": null,
-   "max": 25000,
+   "max": 62000,
    "only": "Only cities of 50,000 people or fewer",
-   "conditions": [],
+   "conditions": [
+    {
+     "text": "The law's $25,000 has been raised to $62,000 for 2026.",
+     "quote": "Competitive Bid $62,000 $89,000 $206,000 $206,000 Competitive Quote N/A N/A $82,000 $114,000",
+     "cite": "Iowa League of Cities, bid thresholds from January 1, 2026",
+     "url": "https://iowaleague.org/resource/construction-bidding-procedures/"
+    }
+   ],
    "limits": [],
    "approver": null,
    "papers": [],
@@ -23511,7 +24285,7 @@
     "dated": "Iowa Code 2027 edition, read December 25, 2026"
    },
    "how": "official",
-   "asks": "The state can adjust this figure every other year under Iowa Code 314.1B, so check the threshold in effect now before relying on the one printed here."
+   "asks": "The state can change this every other year, and the League of Cities prints the amounts."
   },
   {
    "id": "iac-road-big",
@@ -23520,19 +24294,30 @@
    "entity": "municipality",
    "use": "rule",
    "path": "small",
-   "name": "Street and bridge work, $50,000 or less",
-   "covers": "City work on a highway, bridge or culvert that costs $50,000 or less does not have to be advertised for bids.",
+   "name": "Smaller street and bridge work",
+   "covers": "City work on a highway, bridge or culvert that costs $89,000 or less does not have to be advertised for bids.",
    "things": [
-    "construction",
     "street work",
     "road work",
+    "road repair",
+    "street repair",
+    "paving",
+    "road construction",
     "bridge work",
+    "bridge repair",
     "culvert"
    ],
    "min": null,
-   "max": 50000,
+   "max": 89000,
    "only": "Only cities over 50,000 people",
-   "conditions": [],
+   "conditions": [
+    {
+     "text": "The law's $50,000 has been raised to $89,000 for 2026.",
+     "quote": "Competitive Bid $62,000 $89,000 $206,000 $206,000 Competitive Quote N/A N/A $82,000 $114,000",
+     "cite": "Iowa League of Cities, bid thresholds from January 1, 2026",
+     "url": "https://iowaleague.org/resource/construction-bidding-procedures/"
+    }
+   ],
    "limits": [],
    "approver": null,
    "papers": [],
@@ -23544,7 +24329,7 @@
     "dated": "Iowa Code 2027 edition, read December 25, 2026"
    },
    "how": "official",
-   "asks": "The state can adjust this figure every other year under Iowa Code 314.1B, so check the threshold in effect now before relying on the one printed here."
+   "asks": "The state can change this every other year, and the League of Cities prints the amounts."
   },
   {
    "id": "ia-roadnobid",
@@ -27178,11 +27963,10 @@
    "entity": "county",
    "use": "rule",
    "path": "small",
-   "name": "County building and road work up to $100,000",
-   "covers": "A county construction contract for a building, bridge, highway, road, dam or parking lot that costs $100,000 or less.",
+   "name": "County building and bridge work up to $100,000",
+   "covers": "A county construction contract for a building, bridge, dam or parking lot that costs $100,000 or less. Road work has its own record.",
    "things": [
     "construction",
-    "road construction",
     "bridge construction",
     "parking lot"
    ],
@@ -27207,7 +27991,7 @@
     "dated": "As changed July 1, 2026"
    },
    "how": "official",
-   "asks": "The limit rose to $100,000 on July 1, 2026. It covers construction. A county with a purchasing officer also has a $2,000 bid rule for its other contracts (K.S.A. 19-260b)."
+   "asks": "The limit rose to $100,000 on July 1, 2026. It covers construction. A county with a purchasing officer also has a $2,000 bid rule for its other contracts (K.S.A. 19-260b). It names highways and roads too, but K.S.A. 68-521 still asks for a letting on road work over $25,000."
   },
   {
    "id": "ks-county-prof",
@@ -27755,6 +28539,93 @@
     "label": "Kansas Statutes 72-1151, as published by the Revisor of Statutes",
     "url": "https://ksrevisor.gov/statutes/chapters/ch72/072_011_0051.html",
     "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "ks-county-road",
+   "state": "KS",
+   "gov": null,
+   "entity": "county",
+   "use": "rule",
+   "path": "small",
+   "name": "County road work up to $25,000",
+   "covers": "A contract to build, surface, repair or maintain a county road, when the county engineer's estimate is $25,000 or less.",
+   "things": [
+    "road construction",
+    "road repair",
+    "road surfacing",
+    "paving",
+    "street paving"
+   ],
+   "min": null,
+   "max": 25000,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "when the county engineer's estimated cost of such improvement is more than $25,000, shall have the approved plans and specifications",
+   "cite": "K.S.A. 68-521(a)",
+   "source": {
+    "label": "Kansas Statutes 68-521",
+    "url": "https://ksrevisor.gov/statutes/chapters/ch68/068_005_0021.html",
+    "dated": "Last changed July 1, 2008"
+   },
+   "how": "official",
+   "asks": "K.S.A. 19-214 puts the letting line for county road contracts at $100,000 since July 1, 2026, and this section still says $25,000. Agora goes by the lower figure for roads; ask the county counselor which one governs."
+  },
+  {
+   "id": "ks-county-road-disaster",
+   "state": "KS",
+   "gov": null,
+   "entity": "county",
+   "use": "rule",
+   "path": "emergency",
+   "name": "Roads damaged in a disaster",
+   "covers": "Rebuilding or repairing a county road damaged in a disaster, without a public letting.",
+   "things": [
+    "road construction",
+    "road repair",
+    "road surfacing",
+    "paving"
+   ],
+   "min": null,
+   "max": null,
+   "only": "Only roads damaged in a declared disaster",
+   "conditions": [
+    {
+     "text": "The governor must have declared the county, or that part of it, a disaster area.",
+     "quote": "the governor has declared the county, or that part of the county in which the road is located, a disaster area;",
+     "cite": "K.S.A. 68-521(b)(2)"
+    },
+    {
+     "text": "The contract must be awarded within 60 days of that declaration.",
+     "quote": "is awarded within 60 days of the governor's declaration required by paragraph (2).",
+     "cite": "K.S.A. 68-521(b)(5)"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [
+    {
+     "text": "A finding by the county commissioners that waiting would cause a hardship.",
+     "quote": "the board of county commissioners finds that a hardship would result if the road is not immediately reconstructed or repaired;",
+     "cite": "K.S.A. 68-521(b)(3)"
+    },
+    {
+     "text": "A cost estimate from the county engineer, or from the state if there is none.",
+     "quote": "the board of county commissioners has obtained an estimate of the cost of the reconstruction or repair of the road from the county engineer.",
+     "cite": "K.S.A. 68-521(b)(4)"
+    }
+   ],
+   "quote": "The provisions of subsection (a) shall not apply to contracts for the expenditure of county moneys for the reconstruction or repair of a road if:",
+   "cite": "K.S.A. 68-521(b)",
+   "source": {
+    "label": "Kansas Statutes 68-521",
+    "url": "https://ksrevisor.gov/statutes/chapters/ch68/068_005_0021.html",
+    "dated": "Last changed July 1, 2008"
    },
    "how": "official",
    "asks": null
@@ -29127,8 +29998,8 @@
    "entity": null,
    "use": "rule",
    "path": "small",
-   "name": "Public works up to $250,000",
-   "covers": "A public works project that does not exceed the contract limit, $250,000 before yearly adjustment, needs no advertised bid.",
+   "name": "Public works up to $260,000",
+   "covers": "A public works project that does not exceed the contract limit, $260,000 since February 1, 2026, needs no advertised bid.",
    "things": [
     "construction",
     "building repair",
@@ -29136,9 +30007,15 @@
     "remodeling"
    ],
    "min": null,
-   "max": 250000,
+   "max": 260000,
    "only": null,
    "conditions": [
+    {
+     "text": "The limit has been $260,000 since February 1, 2026.",
+     "quote": "The contract limit increased to $260,000, effective February 1, 2026.",
+     "cite": "Louisiana Legislative Auditor, Public Bid Law questions, revised August 2026",
+     "url": "https://app.lla.state.la.us/llala.nsf/87BD5C74CB17E03686257AB8006F37DE/$FILE/Public%20Bid%20Law%20FAQ.pdf"
+    },
     {
      "text": "The limit is $250,000 per project with labor, materials and equipment counted.",
      "quote": "shall be equal to the sum of two hundred fifty thousand dollars per project",
@@ -29167,7 +30044,7 @@
     "dated": "Read December 25, 2026"
    },
    "how": "official",
-   "asks": "The state publishes the adjusted limit each January in the Louisiana Register, so the current figure may be above $250,000. Contracts over $5,000 must be in writing, and over $25,000 need a payment bond (38:2241)."
+   "asks": "The state publishes a new limit each January, for February 1. The auditor recommends at least three bids even below it. Contracts over $5,000 must be in writing, and over $25,000 need a payment bond (38:2241)."
   },
   {
    "id": "la-coop",
@@ -42613,13 +43490,19 @@
    "entity": null,
    "use": "rule",
    "path": "small",
-   "name": "Under 15 percent of the limit",
-   "covers": "A contract under 15 percent of the bid limit ($2,625 when the limit is $17,500) may be awarded with no quotes.",
+   "name": "Under $2,625",
+   "covers": "A contract under $2,625, which is 15 percent of the $17,500 bid limit, may be awarded with no quotes.",
    "things": [],
    "min": null,
    "max": 2624.99,
    "only": null,
    "conditions": [
+    {
+     "text": "Without a qualified purchasing agent the bid limit is $17,500 and quotes start at $2,625, since July 1, 2025.",
+     "quote": "LPCL Units without QPAs $17,500 $2,625",
+     "cite": "Local Finance Notice 2025-08",
+     "url": "https://www.nj.gov/dca/dlgs/lfns/2025/2025-08.pdf"
+    },
     {
      "text": "Count similar goods or services for the whole contract year.",
      "quote": "the furnishing of similar goods or services, during the same contract year through a contract awarded by a contracting agent",
@@ -42647,7 +43530,7 @@
     "dated": "Updated through P.L.2026, c.90; read December 25, 2026"
    },
    "how": "official",
-   "asks": "The dollar figure is 15 percent of the $17,500 the law prints. A higher bid limit makes it higher, and the limit is adjusted every five years."
+   "asks": "The state adjusts the amounts every five years, next on July 1, 2030. The government's own resolution can set a lower one."
   },
   {
    "id": "nj-small-2",
@@ -42663,6 +43546,12 @@
    "max": 17500,
    "only": null,
    "conditions": [
+    {
+     "text": "Without a qualified purchasing agent the bid limit is $17,500 and quotes start at $2,625, since July 1, 2025.",
+     "quote": "LPCL Units without QPAs $17,500 $2,625",
+     "cite": "Local Finance Notice 2025-08",
+     "url": "https://www.nj.gov/dca/dlgs/lfns/2025/2025-08.pdf"
+    },
     {
      "text": "Get at least two quotes, if practicable.",
      "quote": "the contracting agent shall award the contract after soliciting at least two competitive quotations, if practicable",
@@ -42701,7 +43590,7 @@
     "dated": "Updated through P.L.2026, c.90; read December 25, 2026"
    },
    "how": "official",
-   "asks": "The law has this figure adjusted every five years, so the current limit is likely higher. Check the latest notice from the Division of Local Government Services."
+   "asks": "The state adjusts the amounts every five years, next on July 1, 2030. The government's own resolution can set a lower one."
   },
   {
    "id": "nj-small-3",
@@ -42710,13 +43599,19 @@
    "entity": null,
    "use": "rule",
    "path": "small",
-   "name": "Higher limit with a certified agent",
-   "covers": "A government with a certified purchasing agent may set its bid limit at up to $25,000, or at the higher adjusted amount.",
+   "name": "Up to $53,000 with a certified agent",
+   "covers": "A government with a qualified purchasing agent may set its bid limit at up to $53,000, and buy under it on two quotes.",
    "things": [],
    "min": 17500.01,
-   "max": 25000,
+   "max": 53000,
    "only": "Only with a qualified purchasing agent and adopted limit",
    "conditions": [
+    {
+     "text": "With a qualified purchasing agent the bid limit is $53,000 and quotes start at $7,950, since July 1, 2025.",
+     "quote": "LPCL & PSCL Units with QPAs $53,000 $7,950",
+     "cite": "Local Finance Notice 2025-08",
+     "url": "https://www.nj.gov/dca/dlgs/lfns/2025/2025-08.pdf"
+    },
     {
      "text": "The purchasing agent must hold a qualified purchasing agent certificate.",
      "quote": "shall possess a qualified purchasing agent certificate pursuant to this section",
@@ -42743,6 +43638,12 @@
      "text": "The governing body may set a lower limit.",
      "quote": "may adopt an ordinance or resolution to set a lower threshold for the receipt of public bids or the solicitation of competitive quotations",
      "cite": "N.J.S.A. 40A:11-3(a)(4)"
+    },
+    {
+     "text": "Road work under two older laws has its own limit, $24,200.",
+     "quote": "as of July 1, 2025, the applicable bid threshold is $24,200.",
+     "cite": "Local Finance Notice 2025-08, on N.J.S.A. 27:2-1 and 27:16-16",
+     "url": "https://www.nj.gov/dca/dlgs/lfns/2025/2025-08.pdf"
     }
    ],
    "approver": {
@@ -42765,7 +43666,7 @@
     "dated": "Updated through P.L.2026, c.90; read December 25, 2026"
    },
    "how": "official",
-   "asks": "The law has this figure adjusted every five years, so the current limit is likely higher. Check the latest notice from the Division of Local Government Services."
+   "asks": "The state adjusts the amounts every five years, next on July 1, 2030. The government's own resolution can set a lower one."
   },
   {
    "id": "nj-professional",
@@ -44950,6 +45851,55 @@
    },
    "how": "official",
    "asks": null
+  },
+  {
+   "id": "nj-small-qpa",
+   "state": "NJ",
+   "gov": null,
+   "entity": null,
+   "use": "rule",
+   "path": "small",
+   "name": "Under $7,950 with a certified agent",
+   "covers": "A government with a qualified purchasing agent may award a contract under $7,950, which is 15 percent of its $53,000 bid limit, with no quotes.",
+   "things": [],
+   "min": null,
+   "max": 7949.99,
+   "only": "Only with a qualified purchasing agent and adopted limit",
+   "conditions": [
+    {
+     "text": "With a qualified purchasing agent the bid limit is $53,000 and quotes start at $7,950, since July 1, 2025.",
+     "quote": "LPCL & PSCL Units with QPAs $53,000 $7,950",
+     "cite": "Local Finance Notice 2025-08",
+     "url": "https://www.nj.gov/dca/dlgs/lfns/2025/2025-08.pdf"
+    },
+    {
+     "text": "Count similar goods or services for the whole contract year.",
+     "quote": "the furnishing of similar goods or services, during the same contract year through a contract awarded by a contracting agent",
+     "cite": "N.J.S.A. 40A:11-2(19)"
+    }
+   ],
+   "limits": [
+    {
+     "text": "Do not split a contract to stay under the limit.",
+     "quote": "shall be divided, so as to bring it or any of the parts thereof under the bid threshold, for the purpose of dispensing with the requirement of public advertising and bidding",
+     "cite": "N.J.S.A. 40A:11-7(a)"
+    }
+   ],
+   "approver": {
+    "text": "The governing body must have allowed this by resolution or ordinance.",
+    "quote": "If authorized by the governing body by resolution or ordinance, all contracts that are in the aggregate less than 15 percent of the bid threshold",
+    "cite": "N.J.S.A. 40A:11-6.1(c)"
+   },
+   "papers": [],
+   "quote": "all contracts that are in the aggregate less than 15 percent of the bid threshold may be awarded by the contracting agent without soliciting competitive quotations",
+   "cite": "N.J.S.A. 40A:11-6.1(c)",
+   "source": {
+    "label": "New Jersey Local Public Contracts Law, chapter 40A:11, in the statute file published by the New Jersey Legislature",
+    "url": "https://pub.njleg.state.nj.us/statutes/STATUTES-TEXT.zip",
+    "dated": "Updated through P.L.2026, c.90; read December 25, 2026"
+   },
+   "how": "official",
+   "asks": "The state adjusts the amounts every five years, next on July 1, 2030. The government's own resolution can set a lower one."
   },
   {
    "id": "nm-small-direct",
@@ -49628,6 +50578,169 @@
    },
    "how": "official",
    "asks": null
+  },
+  {
+   "id": "oh-odot",
+   "state": "OH",
+   "gov": null,
+   "entity": null,
+   "use": "rule",
+   "path": "state",
+   "name": "State transportation department contracts",
+   "covers": "Supplies, products and services on a contract the state director of transportation has made.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "The council or board asks to take part by ordinance or resolution, and files a certified copy with the director.",
+     "quote": "shall file with the director a certified copy of the bylaws or rules of the turnpike and infrastructure commission or the ordinance or resolution of the legislative authority, board of trustees, or other governing board requesting authorization to participate in such contracts",
+     "cite": "R.C. 5513.01(B)"
+    }
+   ],
+   "limits": [
+    {
+     "text": "The buyer accepts the terms the director sets.",
+     "quote": "agreeing to be bound by such terms and conditions as the director prescribes.",
+     "cite": "R.C. 5513.01(B)"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "Purchases made by a state agency, the turnpike and infrastructure commission, political subdivisions, or state universities or colleges under this division are exempt from any competitive bidding required by law for the purchase of supplies, products, or services.",
+   "cite": "R.C. 5513.01(B)",
+   "source": {
+    "label": "Ohio Revised Code section 5513.01",
+    "url": "https://codes.ohio.gov/ohio-revised-code/section-5513.01",
+    "dated": "Effective June 30, 2025"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "oh-region",
+   "state": "OH",
+   "gov": null,
+   "entity": null,
+   "use": "rule",
+   "path": "coop",
+   "name": "Regional planning commission contracts",
+   "covers": "Supplies, services, materials, equipment and liability insurance bought through a contract a regional planning commission made.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "The council or board asks to take part by ordinance or resolution, and files a certified copy with the commission.",
+     "quote": "shall file with the commission a certified copy of an ordinance or resolution of the political subdivision.",
+     "cite": "R.C. 713.23(D)"
+    },
+    {
+     "text": "The commission must have bid the contract the way a county does.",
+     "quote": "shall follow the competitive bidding procedures specified in sections 307.86 to 307.92 of the Revised Code.",
+     "cite": "R.C. 713.23(D)"
+    }
+   ],
+   "limits": [
+    {
+     "text": "Once a government has taken its own bids for the thing, it can do this only at a lower price on the same terms.",
+     "quote": "No political subdivision shall make any purchase under this division when bids have been received for such purchase by the political subdivision, unless such purchase can be made upon the same terms, conditions, and specifications at a lower price under this division.",
+     "cite": "R.C. 713.23(D)"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "Purchases made by a political subdivision participating with a regional planning commission under this division are exempt from any competitive bidding required by law for the purchase of supplies, services, materials, and equipment.",
+   "cite": "R.C. 713.23(D)",
+   "source": {
+    "label": "Ohio Revised Code section 713.23",
+    "url": "https://codes.ohio.gov/ohio-revised-code/section-713.23",
+    "dated": "Effective April 13, 1990"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "oh-county-crp",
+   "state": "OH",
+   "gov": null,
+   "entity": "county",
+   "use": "rule",
+   "path": "preference",
+   "name": "Nonprofits that employ people with disabilities",
+   "covers": "Supplies and services on the state's list from community rehabilitation programs, without bids. A county buys these there first.",
+   "things": [
+    "community rehabilitation program goods",
+    "disability workshop products"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "The price is the fair market price the state set for it.",
+     "quote": "If the supply or service is on the list at an established fair market price, the government ordering office shall purchase it from the qualified nonprofit agency or approved agent at that price.",
+     "cite": "R.C. 125.607(A)"
+    }
+   ],
+   "limits": [
+    {
+     "text": "The same duty covers townships and villages.",
+     "quote": "(2) A county, township, or village.",
+     "cite": "R.C. 125.60(B)(2)",
+     "url": "https://codes.ohio.gov/ohio-revised-code/section-125.60"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "A purchase under divisions (A) to (C) of this section is not subject to any competitive selection or competitive bidding requirements, notwithstanding any other provision of law.",
+   "cite": "R.C. 125.607(D)",
+   "source": {
+    "label": "Ohio Revised Code section 125.607",
+    "url": "https://codes.ohio.gov/ohio-revised-code/section-125.607",
+    "dated": "Read December 25, 2026"
+   },
+   "how": "official",
+   "asks": "This is a duty when the state's list has the thing: check the list before buying elsewhere. The state office can release a buyer from it."
+  },
+  {
+   "id": "oh-city-crp",
+   "state": "OH",
+   "gov": null,
+   "entity": "municipality",
+   "use": "rule",
+   "path": "preference",
+   "name": "Nonprofits that employ people with disabilities",
+   "covers": "Supplies and services from a qualified nonprofit agency for people with disabilities, without bids.",
+   "things": [
+    "community rehabilitation program goods",
+    "disability workshop products"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "For a village it is a duty: what is on the state's list is bought there first.",
+     "quote": "(2) A county, township, or village.",
+     "cite": "R.C. 125.60(B)(2)",
+     "url": "https://codes.ohio.gov/ohio-revised-code/section-125.60"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "are exempt from any competitive selection procedures otherwise required by law. Purchases under this section shall be made from qualified nonprofit agencies or their approved agents.",
+   "cite": "R.C. 125.6011(B)",
+   "source": {
+    "label": "Ohio Revised Code section 125.6011",
+    "url": "https://codes.ohio.gov/ohio-revised-code/section-125.6011",
+    "dated": "Read December 25, 2026"
+   },
+   "how": "official",
+   "asks": "A city may do this. A village must when the state's list has the thing (R.C. 125.60, 125.607)."
   },
   {
    "id": "ok-small-quotes",
@@ -69807,11 +70920,6 @@
   {
    "state": "AR",
    "gov": null,
-   "text": "Arkansas § 14-58-104 as it stands today, which lists what a city may buy without bids: only its 2009 wording was read. The current list is longer, and is known to include co-op purchases approved by resolution."
-  },
-  {
-   "state": "AR",
-   "gov": null,
    "text": "Arkansas § 14-58-105, an exception to the public construction bid law: not read."
   },
   {
@@ -69913,11 +71021,6 @@
    "state": "AZ",
    "gov": null,
    "text": "A.R.S. 34-603, 34-604 and 34-608, on choosing designers and builders: not read. They are cited only through other documents."
-  },
-  {
-   "state": "AZ",
-   "gov": "City of Phoenix",
-   "text": "Phoenix: whether the $32,000 in City Code § 2-4(B) is the payment ordinance threshold for contracts. The charter's note points there, but the section's own words are about settling claims."
   },
   {
    "state": "AZ",
@@ -70092,16 +71195,6 @@
   {
    "state": "CT",
    "gov": null,
-   "text": "Connecticut: section 7-148v was amended. The 2026 Supplement prints $35,000 (Public Act 25-92, section 1) in place of $25,000. The main volume, revised to January 1, 2025, still prints $25,000. The history note gives no effective date for the change."
-  },
-  {
-   "state": "CT",
-   "gov": null,
-   "text": "Connecticut: laws passed in the 2026 session are not in the 2026 Supplement and could not be checked; no newer edition was found at the address read."
-  },
-  {
-   "state": "CT",
-   "gov": null,
    "text": "Connecticut: no county records were written. The provisions read speak of municipalities (towns, cities and boroughs)."
   },
   {
@@ -70130,9 +71223,9 @@
    "text": "Connecticut: no state bid limit for a school board’s ordinary goods and services found in chapters 170 and 173. The town’s or board’s own policy decides."
   },
   {
-   "state": "DE",
+   "state": "CT",
    "gov": null,
-   "text": "Delaware: the dollar limits. Counties must seek sealed proposals above the thresholds set by the state's Contracting and Purchasing Advisory Council (9 Del. C. 314(a), 29 Del. C. 6913(d)(4)). The code does not print the figures, and the council's current list was not on the code site, so no small purchase record gives a county a dollar limit."
+   "text": "Connecticut: the $35,000 ceiling in section 7-148v took effect on October 1, 2025 (Public Act 25-92). The legislature's list of 2026 acts affecting towns shows no change to it. [Read the list](https://www.cga.ct.gov/2026/rpt/pdf/2026-R-0084.pdf)"
   },
   {
    "state": "DE",
@@ -70148,11 +71241,6 @@
    "state": "DE",
    "gov": null,
    "text": "Delaware: state agency exceptions in 29 Del. C. 6904 (art, library materials, other agencies' contracts, purchases from government) are written for agencies. Counties are given only the state's sole source, emergency, contract performance and multiple source powers, so the rest were not recorded for them."
-  },
-  {
-   "state": "DE",
-   "gov": null,
-   "text": "Delaware: title 9, chapter 70 (Sussex County government) and chapter 50 (Kent County engineer), and title 22, chapter 1, refused the request (403). They may hold purchasing rules."
   },
   {
    "state": "DE",
@@ -70325,6 +71413,11 @@
    "text": "Iowa: no state bid limit for a school district’s ordinary goods and services found in the chapters read (73, 73A, 279, 285). School buses follow chapter 285. The board’s own policy decides the rest."
   },
   {
+   "state": "IA",
+   "gov": null,
+   "text": "Iowa counties: the current amounts at which building and road work need quotes or bids. The state raised the ones the law prints ($67,000, $100,000 and $50,000), and its table for counties was not found."
+  },
+  {
    "state": "ID",
    "gov": null,
    "text": "Idaho: the $100,000 and $250,000 limits come from the 2025 amendment (2025, ch. 133). The site states no end date for them, and no later change showed on the pages read."
@@ -70422,17 +71515,12 @@
   {
    "state": "KS",
    "gov": null,
-   "text": "K.S.A. 75-3318 to 75-3322 (buying from Kansas nonprofits that employ people who are blind or disabled): not read. K.S.A. 75-3317 only defines the terms."
-  },
-  {
-   "state": "KS",
-   "gov": null,
-   "text": "K.S.A. 68-521 (county road contracts that skip the public letting) and 19-260 (which counties have a purchasing officer): not read."
-  },
-  {
-   "state": "KS",
-   "gov": null,
    "text": "How Kansas cities and counties use state contracts: K.S.A. 75-3740, which was read, covers state agencies only."
+  },
+  {
+   "state": "KS",
+   "gov": null,
+   "text": "K.S.A. 75-3319 to 75-3322 (buying from Kansas nonprofits that employ people who are blind or disabled) and 19-260 (which counties have a purchasing officer): the state's site asked for a check that a person is reading, so they were not read. K.S.A. 75-3318 has been repealed."
   },
   {
    "state": "KY",
@@ -70478,11 +71566,6 @@
    "state": "KY",
    "gov": null,
    "text": "Kentucky: whether a given school district adopted the model procurement code (KRS 45A.345 to 45A.460) is the district’s choice, and Agora doesn’t know which did."
-  },
-  {
-   "state": "LA",
-   "gov": null,
-   "text": "Louisiana: the current public works contract limit. The statute gives $250,000 with a yearly adjustment since February 1, 2025; the adjusted figure is printed in the Louisiana Register, which was not read."
   },
   {
    "state": "LA",
@@ -70832,17 +71915,17 @@
   {
    "state": "MS",
    "gov": null,
-   "text": "Mississippi: changes the legislature made in 2026. The text read is a bill that reprinted the law in January 2026. Bills to raise the $5,000 and $75,000 limits were introduced that year, and the state's September 2026 manual still prints the old amounts."
-  },
-  {
-   "state": "MS",
-   "gov": null,
    "text": "Mississippi: professional services such as engineers, architects, attorneys and auditors. Miss. Code § 31-7-13 covers goods, printing, waste contracts, public construction and rentals, and doesn't name them. No other local rule was found."
   },
   {
    "state": "MS",
    "gov": null,
    "text": "Mississippi: §§ 31-9-9 and 19-13-19 (surplus property from the state and federal governments), 19-5-3 and 21-21-5 (dogs), 17-13-1 on (interlocal agreements), and the county purchasing law at 31-7-101: not read."
+  },
+  {
+   "state": "MS",
+   "gov": null,
+   "text": "Mississippi: the law as it stands after the 2026 session. The two bills found that would have changed city and county limits, HB 1314 ($15,000 for small buys) and HB 1525 (county group buying), both died, and the state's September 2026 manual prints the old amounts. Other 2026 laws were not checked. [HB 1314's history](https://billstatus.ls.state.ms.us/2026/pdf/history/HB/HB1314.xml)"
   },
   {
    "state": "MT",
@@ -71017,11 +72100,6 @@
   {
    "state": "NH",
    "gov": null,
-   "text": "New Hampshire towns and cities: no state law read here sets a bid limit for what they buy, so the town's or city's own policy decides."
-  },
-  {
-   "state": "NH",
-   "gov": null,
    "text": "New Hampshire: RSA 53-A was read. It lets governments act together by an agreement that the attorney general approves, but it relieves none of them of its own duties, so Agora doesn't list it as a way around a bid."
   },
   {
@@ -71035,9 +72113,9 @@
    "text": "New Hampshire: no statute setting bid limits for school districts was found, and the state’s statutes site couldn’t be reached to confirm there is none."
   },
   {
-   "state": "NJ",
+   "state": "NH",
    "gov": null,
-   "text": "New Jersey: the current adjusted bid limit was not found. The statute prints $17,500, and up to $25,000 with a qualified purchasing agent, and has the Governor adjust the amount every five years (40A:11-3(c)). The records use the printed figures, which are likely below today's limits."
+   "text": "New Hampshire towns and cities: no state law sets a bid limit for ordinary purchases, so local policy decides. The New Hampshire Municipal Association says so too, with one exception: when a public official is the seller, RSA 95:1 asks for bids above $200. A town meeting can also vote for a purchasing department with its own bid rules (RSA 31:59-a). Neither law was read first-hand. [The association's answer](https://www.nhmunicipal.org/node/661)"
   },
   {
    "state": "NJ",
@@ -71202,11 +72280,6 @@
   {
    "state": "OH",
    "gov": null,
-   "text": "R.C. 713.23(D) (regional planning commission purchasing), 5513.01 (transportation department contracts) and 125.60 to 125.6012 (community rehabilitation programs): not read. The bid laws name each of them as an exception."
-  },
-  {
-   "state": "OH",
-   "gov": null,
    "text": "Ohio city and village charters: a charter can set its own bid rules, and none has been read."
   },
   {
@@ -71223,16 +72296,6 @@
    "state": "OH",
    "gov": null,
    "text": "Ohio R.C. 2744.01, which says who counts as a political subdivision for the co-op law (R.C. 9.48): not read, so that law is shown as one to check for schools."
-  },
-  {
-   "state": "OK",
-   "gov": null,
-   "text": "Oklahoma: the newest statute text the official Senate site offers is the 2019 edition (posted December 21, 2019). The current code sits on a site that bars automated readers, so every rule here should be checked against it."
-  },
-  {
-   "state": "OK",
-   "gov": null,
-   "text": "Oklahoma: the new county dollar limits in 2026 HB 3418, which changed when bids or quotes are required, were not found; the Senate summary gives no figures."
   },
   {
    "state": "OK",
@@ -71278,6 +72341,16 @@
    "state": "OK",
    "gov": null,
    "text": "Oklahoma: no state bid limit for a school district’s ordinary goods and services found in titles 61 and 70. The board’s own policy decides."
+  },
+  {
+   "state": "OK",
+   "gov": null,
+   "text": "Oklahoma: every rule here comes from the 2019 edition of the statutes. The current text is on the legislature's site, which bars automated readers, so a person has to save it: [title 19, counties](https://www.oklegislature.gov/OK_Statutes/CompleteTitles/os19.pdf), [title 61, public works](https://www.oklegislature.gov/OK_Statutes/CompleteTitles/os61.pdf) and [title 74, the state's purchasing law](https://www.oklegislature.gov/OK_Statutes/CompleteTitles/os74.pdf)."
+  },
+  {
+   "state": "OK",
+   "gov": null,
+   "text": "Oklahoma: two 2026 bills, HB 3416 on county purchasing and HB 3418 on public works, were not read. Bill trackers disagree on whether HB 3416 became law."
   },
   {
    "state": "OR",
@@ -71627,11 +72700,6 @@
   {
    "state": "VT",
    "gov": null,
-   "text": "Vermont: no state law was found that makes cities and towns seek bids or quotes, or that sets a dollar limit. Title 24 chapters 30, 33, 37, 51, 54, 61, 77, 89, 101, 117, 120, 121 and 122, and title 19 chapter 3, were searched for bidding rules. City and town charters and local purchasing policies decide, and were not read."
-  },
-  {
-   "state": "VT",
-   "gov": null,
    "text": "Vermont: because no bidding law was found, there are no records for small purchases, sole source, emergencies or professional services. That is a gap in state law, not a yes: local rules can still require bids."
   },
   {
@@ -71663,6 +72731,11 @@
    "state": "VT",
    "gov": null,
    "text": "Vermont: a sheriff's department must have its own written purchasing procedure (24 V.S.A. chapter 5). It sets no dollar figures, so it has no record."
+  },
+  {
+   "state": "VT",
+   "gov": null,
+   "text": "Vermont: no state law makes cities and towns seek bids or quotes, or sets a dollar limit for ordinary purchases. The Vermont League of Cities and Towns says the same in its model purchasing policy. Charters and local policies decide, and were not read."
   },
   {
    "state": "WA",

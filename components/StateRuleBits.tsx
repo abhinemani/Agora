@@ -18,6 +18,24 @@ export function Flagged({ text }: { text: string }) {
   );
 }
 
+/** A note with its [words](https://address) links made pressable. */
+export function Linked({ text }: { text: string }) {
+  return (
+    <>
+      {text.split(/(\[[^\]]+\]\(https:\/\/[^\s)]+\))/g).map((p, i) => {
+        const m = p.match(/^\[([^\]]+)\]\((.+)\)$/);
+        return m ? (
+          <a key={i} href={m[2]} target="_blank" rel="noreferrer" className="font-bold text-primary underline underline-offset-2">
+            {m[1]}
+          </a>
+        ) : (
+          <span key={i}>{p}</span>
+        );
+      })}
+    </>
+  );
+}
+
 const FLAG_HELP: Record<string, string> = {
   mirror: "Read on a third-party site (Justia, FindLaw and similar), not the official code",
   secondary: "Rests on a league, law-firm, association or vendor source, not checked against statute text",

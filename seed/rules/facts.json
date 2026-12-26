@@ -6,11 +6,33 @@
   },
   "iac-build-big-2": {
    "quotes": 2,
-   "moves": true
+   "moves": "2029-01-01",
+   "later": [
+    {
+     "from": "2027-01-01",
+     "max": 220000,
+     "covers": "Building work by a city of 50,000 or more, above the quotes limit and up to the bid limit, can go out on competitive quotes instead of sealed bids.",
+     "quote": "Competitive Bid $67,000 $97,000 $220,000 $220,000 Competitive Quote N/A N/A $87,000 $121,000",
+     "cite": "Iowa League of Cities, bid thresholds from January 1, 2027",
+     "url": "https://iowaleague.org/resource/construction-bidding-procedures/",
+     "min": 121000.01
+    }
+   ]
   },
   "iac-build-other-2": {
    "quotes": 2,
-   "moves": true
+   "moves": "2029-01-01",
+   "later": [
+    {
+     "from": "2027-01-01",
+     "max": 220000,
+     "covers": "Building work by a city under 50,000 people, above the quotes limit and up to the bid limit, can go out on competitive quotes instead of sealed bids.",
+     "quote": "Competitive Bid $67,000 $97,000 $220,000 $220,000 Competitive Quote N/A N/A $87,000 $121,000",
+     "cite": "Iowa League of Cities, bid thresholds from January 1, 2027",
+     "url": "https://iowaleague.org/resource/construction-bidding-procedures/",
+     "min": 87000.01
+    }
+   ]
   },
   "iak-build-all-2": {
    "quotes": 2,
@@ -33,11 +55,11 @@
   },
   "nj-small-2": {
    "quotes": 2,
-   "moves": true
+   "moves": "2030-07-01"
   },
   "nj-small-3": {
    "quotes": 2,
-   "moves": true
+   "moves": "2030-07-01"
   },
   "nv-small-2": {
    "quotes": 2
@@ -230,20 +252,40 @@
    "moves": true
   },
   "nj-small-1": {
-   "moves": true
+   "moves": "2030-07-01"
   },
   "cak-services-50k": {
    "moves": true,
    "buys": "services"
   },
   "la-works-small": {
-   "moves": true
+   "moves": "2027-02-01"
   },
   "iac-build-big-1": {
-   "moves": true
+   "moves": "2029-01-01",
+   "later": [
+    {
+     "from": "2027-01-01",
+     "max": 121000,
+     "covers": "State law asks for neither sealed bids nor quotes when a city of 50,000 or more has building work estimated at $121,000 or less.",
+     "quote": "Competitive Bid $67,000 $97,000 $220,000 $220,000 Competitive Quote N/A N/A $87,000 $121,000",
+     "cite": "Iowa League of Cities, bid thresholds from January 1, 2027",
+     "url": "https://iowaleague.org/resource/construction-bidding-procedures/"
+    }
+   ]
   },
   "iac-build-other-1": {
-   "moves": true
+   "moves": "2029-01-01",
+   "later": [
+    {
+     "from": "2027-01-01",
+     "max": 87000,
+     "covers": "State law asks for neither sealed bids nor quotes when a city under 50,000 people has building work estimated at $87,000 or less.",
+     "quote": "Competitive Bid $67,000 $97,000 $220,000 $220,000 Competitive Quote N/A N/A $87,000 $121,000",
+     "cite": "Iowa League of Cities, bid thresholds from January 1, 2027",
+     "url": "https://iowaleague.org/resource/construction-bidding-procedures/"
+    }
+   ]
   },
   "iak-build-all-1": {
    "moves": true
@@ -252,10 +294,30 @@
    "moves": "2027-10-01"
   },
   "iac-road-small": {
-   "moves": true
+   "moves": "2029-01-01",
+   "later": [
+    {
+     "from": "2027-01-01",
+     "max": 67000,
+     "covers": "City work on a highway, bridge or culvert that costs $67,000 or less does not have to be advertised for bids.",
+     "quote": "Competitive Bid $67,000 $97,000 $220,000 $220,000 Competitive Quote N/A N/A $87,000 $121,000",
+     "cite": "Iowa League of Cities, bid thresholds from January 1, 2027",
+     "url": "https://iowaleague.org/resource/construction-bidding-procedures/"
+    }
+   ]
   },
   "iac-road-big": {
-   "moves": true
+   "moves": "2029-01-01",
+   "later": [
+    {
+     "from": "2027-01-01",
+     "max": 97000,
+     "covers": "City work on a highway, bridge or culvert that costs $97,000 or less does not have to be advertised for bids.",
+     "quote": "Competitive Bid $67,000 $97,000 $220,000 $220,000 Competitive Quote N/A N/A $87,000 $121,000",
+     "cite": "Iowa League of Cities, bid thresholds from January 1, 2027",
+     "url": "https://iowaleague.org/resource/construction-bidding-procedures/"
+    }
+   ]
   },
   "nek-small-1": {
    "moves": "2029-01-01"
@@ -503,6 +565,15 @@
   "wv-sch-small-4": {
    "quotes": 3
   },
+  "nj-small-qpa": {
+   "moves": "2030-07-01"
+  },
+  "dek-quotes": {
+   "quotes": 3
+  },
+  "dek-works-quotes": {
+   "quotes": 3
+  },
   "al-coop": {
    "head": "Only if Alabama's examiners have approved this contract"
   },
@@ -581,7 +652,7 @@
   },
   "Only governments without home rule, under 3,000,000 people": {
    "max": 2999999,
-   "more": true
+   "withoutHomeRule": true
   },
   "Only towns, not cities or villages": {
    "kinds": [
@@ -679,7 +750,7 @@
    "except": [
     "St. Mary's County"
    ],
-   "more": true
+   "withoutHomeRule": true
   },
   "Only public schools": {
    "kinds": [
@@ -801,6 +872,10 @@
    "kinds": [
     "county"
    ],
+   "more": true
+  },
+  "Only roads damaged in a declared disaster": {
+   "purpose": true,
    "more": true
   }
  }

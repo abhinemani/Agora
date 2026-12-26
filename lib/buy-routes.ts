@@ -8,8 +8,9 @@ import { tokens } from "./assistant";
 import { capText, floorText } from "./route-words";
 import { stateFigure, type ItemLimits, type LimitStep } from "./buying-rules";
 import { isRealBuyer } from "./demo";
+import { homeRuleDoubt } from "./home-rule";
 import { heldPolicy, LOCAL_POLICIES, type LocalPolicy } from "./local-rules";
-import { buysOnly, endedOn, factsOf, farOver, figureMoves, onDay, reaches, today, unconfirmed, yields, forOneUse, type Who } from "./route-facts";
+import { buysOnly, endedOn, factsOf, farOver, figureMoves, onDay, reaches, today, unconfirmed, forOneUse, type Who } from "./route-facts";
 import { forSchoolDistrict, UNPROVEN } from "./school-reach";
 import { stateRule } from "./state-rules";
 import { BUILDING, COVERS_WORK, kindOfThing, thingOf, WORK } from "./things";
@@ -23,6 +24,8 @@ export interface RouteLine {
   text: string;
   quote: string;
   cite: string;
+  /** Where this line can be read, when it isn't the record's own document. */
+  url?: string;
 }
 export interface BuyRoute {
   id: string;
@@ -324,8 +327,8 @@ export function limitsFor(who: Who, item: string, on = today()): ItemLimits | nu
   const steps = (sure.length ? sure : use).map(stepOf).sort((a, b) => a.max - b.max);
   const higher = sure.length ? use.find((f) => f.doubt && f.max! > top(sure)) : use[0];
   const moving = use.some((f) => figureMoves(f, on));
-  const free = !mine && use.some((f) => yields(f, who.entity));
-  const doubt = higher ? reachText(higher.doubt!) : moving ? "The figure on file has been going up, so check the current one." : free ? `A ${who.entity === "county" ? "county" : "city"} with home rule or a charter can set its own figure.` : null;
+  // Home rule is a second reason to check, so it is said beside the first.
+  const doubt = [higher ? reachText(higher.doubt!) : moving ? "The figure on file has been going up, so check the current one." : null, mine ? null : homeRuleDoubt(who)].filter(Boolean).join(" ") || null;
 
   const barred = mine && !use.length ? small.find((f) => f.bars) : undefined;
   const named = fits.filter((f) => /^Named/.test(f.why) && !f.doubt);

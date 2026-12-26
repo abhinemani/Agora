@@ -9,7 +9,7 @@ The repository is public, so read each document for personal details before addi
 | `ak-stat-36-30-700.pdf` | Alaska Statutes 36.30.700 to 36.30.790 (Intergovernmental relations). Made from the state's web text | https://www.akleg.gov/basis/statutes.asp#36.30.700 |
 | `al-code-39-2.pdf` | Code of Alabama, Title 39, Chapter 2 (39-2-1 to 39-2-14) | https://alaleg.gov/code-of-alabama |
 | `al-code-41-16-art-3.pdf` | Code of Alabama, Title 41, Chapter 16, Article 3 (41-16-50 to 41-16-63) | https://alaleg.gov/code-of-alabama |
-| `ar-act-756-2009.pdf` | Arkansas Act 756 of 2009. Its section 23 has § 14-58-104 as it stood then; the list has grown since | https://labor.arkansas.gov/wp-content/uploads/act756_2009.pdf |
+| `ar-act-756-2009.pdf` | Arkansas Act 756 of 2009. Its section 23 has § 14-58-104 as it stood then. The records now rest on Act 435 of 2021 and Act 107 of 2025, which wrote today's list | https://labor.arkansas.gov/wp-content/uploads/act756_2009.pdf |
 | `ar-bid-threshold-2025.pdf` | Arkansas notice raising the $35,000 bid limit to $42,921 from January 1, 2025 | https://dfa.arkansas.gov/wp-content/uploads/01012025_adjustment_notice.pdf |
 | `ar-legislative-audit-city-laws-2026.pdf` | Arkansas Legislative Audit, laws on city accounts and purchasing, December 2026 | https://arklegaudit.gov/docs/Compliance_Report_Ark_Code_Ann_014-58-101.pdf |
 | `aurora-city-code-2-670.pdf` | Aurora City Code, § 2-670 | https://aurora.municipal.codes/Code/2-670 |

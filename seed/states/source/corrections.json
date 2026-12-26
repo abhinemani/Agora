@@ -148,9 +148,9 @@
   "agreement": "Governing-body resolution accepting the master agreement; documentation on file"
  },
  "AR": {
-  "local": "Express: § 19-61-802 for any county or city; § 14-22-106(21) with a quorum court resolution; § 14-58-104(20) with a council resolution [mirror]",
+  "local": "Express: § 19-61-802 for any county or city; § 14-22-106(21) with a quorum court resolution; § 14-58-104(20) with a council resolution",
   "schools": "§ 19-61-802, formerly § 19-11-249",
-  "agreement": "Resolution of the quorum court; of the city council [mirror]",
+  "agreement": "Resolution of the quorum court; of the city council",
   "threshold_source": "Ark. Code § 14-22-104; DFA adjustment notice; ADE memo",
   "detail": [
    [
@@ -160,6 +160,10 @@
    [
     "authority rests on the state code's § 19-11-249, and the definition confirming school coverage was not read **[mirror]** ([§ 19-11-249](https://law.counselstack.com/statute/ar/19-11-249)).",
     "authority rests on the state code's § 19-61-802, which was § 19-11-249 until the law was renumbered. Its definition of a local public procurement unit takes in public educational institutions and any other subdivision of the state (§ 19-61-801(4))."
+   ],
+   [
+    "under Ark. Code § 14-58-104(20) **[mirror]** ([Counsel Stack](https://law.counselstack.com/statute/ar/14-58-104)).",
+    "under Ark. Code § 14-58-104(20) ([Act 435 of 2021](https://arkleg.state.ar.us/Home/FTPDocument?path=%2FACTS%2F2021R%2FPublic%2FACT435.pdf))."
    ]
   ]
  },
@@ -178,6 +182,26 @@
    [
     "A 2026 bill to raise the $5,000 floor died; several other 2026 bills touching the section could not be retrieved, so the tiers are **[currency unconfirmed]** past mid-2025.",
     "These were read in the law as it stood in January 2026. The state's own manual still gave the same amounts in September 2026. A 2026 bill to raise the $5,000 floor died."
+   ]
+  ]
+ },
+ "DE": {
+  "no_competition": "Schools and counties: under $50,000",
+  "quotes": "Schools and counties: three written quotes, $50,000 to $99,999.99",
+  "formal_bid": "Schools and counties $100,000 (public works $250,000); municipalities by charter [unverified]",
+  "detail": [
+   [
+    "Counties must invite sealed proposals above **$50,000** under 9 Del. C. § 314, with Kent and New Castle variations **[mirror, 2021; later amendments not reviewed]** ([Justia § 314](https://law.justia.com/codes/delaware/2021/title-9/chapter-3/subchapter-i/section-314/)).",
+    "Counties have followed the same amounts since July 21, 2023: 9 Del. C. § 314 asks for sealed proposals above the limits the state's Contracting and Purchasing Advisory Council sets ([§ 314](https://delcode.delaware.gov/title9/c003/sc01/index.html); [the 2023 act](https://legis.delaware.gov/SessionLaws/Chapter/GetPdfDocument?fileAttachmentId=628835); [the state's accounting manual](https://budget.delaware.gov/accounting-manual/documents/chapter05.pdf?ver=1105)). It doesn't say in so many words that a county must also take the three quotes."
+   ]
+  ]
+ },
+ "LA": {
+  "formal_bid": "Over $60,000 materials and supplies; over $260,000 public works (from 2/1/2026)",
+  "detail": [
+   [
+    "Public works: **$260,000** from February 1, 2026 **[secondary]**.",
+    "Public works: **$260,000** from February 1, 2026 ([Legislative Auditor, August 2026](https://app.lla.state.la.us/llala.nsf/87BD5C74CB17E03686257AB8006F37DE/$FILE/Public%20Bid%20Law%20FAQ.pdf))."
    ]
   ]
  }

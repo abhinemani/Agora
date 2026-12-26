@@ -5,8 +5,9 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { AskRules } from "@/components/AskRules";
+import { HomeRuleSection } from "@/components/HomeRuleSection";
 import { RouteList } from "@/components/RouteList";
-import { Flagged } from "@/components/StateRuleBits";
+import { Flagged, Linked } from "@/components/StateRuleBits";
 import { Prose } from "@/components/StateRulesTable";
 import { govSlug, localGovs, missingFor, ROUTES_READ_ON, routesOf } from "@/lib/buy-routes";
 import { programSummaries } from "@/lib/programs";
@@ -142,6 +143,8 @@ export default async function StatePage({ params, searchParams }: Props) {
         </dl>
       </section>
 
+      <HomeRuleSection state={r.state} code={code} />
+
       {!asked && ways}
 
       <section className="space-y-3">
@@ -171,7 +174,9 @@ function Missing({ items }: { items: string[] }) {
       <summary className="flex min-h-[52px] cursor-pointer items-center text-body-sm font-bold text-ink">What Agora hasn&apos;t read ({items.length})</summary>
       <ul className="list-disc space-y-1.5 pb-4 pl-5 text-ui-xs text-ink">
         {items.map((m) => (
-          <li key={m}>{m}</li>
+          <li key={m}>
+            <Linked text={m} />
+          </li>
         ))}
       </ul>
     </details>

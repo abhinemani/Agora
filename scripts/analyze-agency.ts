@@ -31,6 +31,7 @@ const has = (name: string) => args.includes(`--${name}`);
 /** Dollars for a million tokens on the model the reader uses (checked December 26, 2026). A cached read is a twentieth. */
 const PRICE = { input: 2, cache_write: 2.5, cache_read: 0.1, output: 10 };
 /** Measured on the Dallas County manual: about this much for each thousand characters, both looks included. */
+const shaOf = (text: string) => createHash("sha256").update(flat(text)).digest("hex").slice(0, 16);
 const PER_THOUSAND = 0.0047;
 /** The manual and the code first: they hold the amounts. */
 const ORDER = ["manual", "code", "signers", "coop", "grants", "card", "other"];
@@ -91,7 +92,7 @@ async function textOf(path: string): Promise<string> {
   if (has("find")) console.log(`Still to find for ${gov.name}: ${toSeek(gov.entity_type, had?.wanted).map((k) => k.name).join("; ") || "nothing"}.`);
   let gathered: Gathered | null = null;
   if (has("find") && !has("dry")) {
-    gathered = await gatherDocs(who, had?.wanted);
+    gathered = await gatherDocs(who, had?.wanted, had?.docs.flatMap((d) => (d.url && d.sha ? [d.url] : [])));
     if (!gathered) throw new Error("The search didn't finish. Nothing was written.");
     const pages = join("seed/rules/found/pages", gov.id);
     mkdirSync(pages, { recursive: true });
@@ -104,6 +105,15 @@ async function textOf(path: string): Promise<string> {
       else sources.push({ kind: p.kind, label: p.title.trim() || p.url, url: p.url, file: null, text });
     }
     console.log(`Opened ${gathered.pages.length} pages. The search cost $${spent().toFixed(2)}.`);
+  }
+  // A document read before, and the same since, isn't paid for twice. Name it with --doc to read it again.
+  if (gathered) {
+    const old = new Map((had?.docs ?? []).filter((d) => !d.by).map((d) => [d.sha, d.label]));
+    for (const s of [...sources]) {
+      if (!s.url || !gathered.pages.some((p) => p.url === s.url) || !old.has(shaOf(s.text))) continue;
+      console.log(`Read before and unchanged: ${s.label} ${s.url}`);
+      sources.splice(sources.indexOf(s), 1);
+    }
   }
   const chars = sources.reduce((n, s) => n + s.text.length, 0);
   const guess = (chars / 1000) * PER_THOUSAND;
@@ -133,7 +143,7 @@ async function textOf(path: string): Promise<string> {
     }
     const doc = createHash("sha256").update(s.url ?? s.file ?? s.label).digest("hex").slice(0, 8);
     const kind = s.kind === "other" ? (kindOf(who.entity, s.label, s.url) ?? "other") : s.kind;
-    docs.push({ id: doc, label: s.label, url: s.url, file: s.file, sha: createHash("sha256").update(flat(s.text)).digest("hex").slice(0, 16), chars: s.text.length, dated: r.dated, read_on: today(), kind, unturned: r.unturned, dropped: r.dropped.length, unread_parts: r.unread, standing: standingOf(s.label, s.text) ?? undefined, names: namedIn(s.text) });
+    docs.push({ id: doc, label: s.label, url: s.url, file: s.file, sha: shaOf(s.text), chars: s.text.length, dated: r.dated, read_on: today(), kind, unturned: r.unturned, dropped: r.dropped.length, unread_parts: r.unread, standing: standingOf(s.label, s.text) ?? undefined, names: namedIn(s.text) });
     rules.push(...r.rules.filter((x) => !rules.some((y) => y.id === x.id)).map((x) => withDoubts({ ...x, doc, review: null, seen_on: today() }, docs[docs.length - 1], law)));
     console.log(`${s.label}${docs[docs.length - 1].standing === "draft" ? " [a draft]" : docs[docs.length - 1].standing ? " [describes the rules]" : ""}: ${r.rules.length} rules (${rules.filter((x) => x.doc === doc && x.doubts.length).length} with a doubt), ${r.dropped.length} thrown out, ${r.unturned.length} sentences with an amount in no rule${r.unread ? `, ${r.unread} of ${r.parts} parts unread` : ""}.`);
     // What is on file from this same document says how well the reading went.

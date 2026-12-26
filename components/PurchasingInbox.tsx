@@ -15,17 +15,31 @@ interface Item {
   review: PurchasingReview | null;
 }
 
-/** Requests departments sent to purchasing: the ones waiting, then the latest answered. Shown to signed-in people. */
+interface Inbox {
+  /** Why this account can't read it, when it can't. */
+  closed: string | null;
+  items: Item[];
+}
+const EMPTY: Inbox = { closed: null, items: [] };
+
+/** Requests departments sent to purchasing: the ones waiting, then the latest answered. Shown to the agency's own staff. */
 export function PurchasingInbox() {
   const { db, user } = useStore();
-  const [items, setItems] = useState<Item[]>([]);
+  const [{ items, closed }, setInbox] = useState<Inbox>(EMPTY);
   const buyer = db?.session.buyer?.name ?? "";
   useEffect(() => {
-    if (!user) return setItems([]);
-    post<Item[]>("/api/act", { action: "purchasingInbox" })
-      .then(setItems)
-      .catch(() => setItems([]));
+    if (!user) return setInbox(EMPTY);
+    post<Inbox>("/api/act", { action: "purchasingInbox" })
+      .then(setInbox)
+      .catch(() => setInbox(EMPTY));
   }, [buyer, user]);
+  if (closed)
+    return (
+      <section aria-label="Requests from departments">
+        <h2 className="mb-2 text-sm font-semibold text-slate">Requests from departments</h2>
+        <Card className="p-5 text-sm text-navy">{closed}</Card>
+      </section>
+    );
   if (!items.length) return null;
   const waiting = items.filter((r) => !r.review?.decision);
   const answered = items.filter((r) => r.review?.decision).slice(0, 5);

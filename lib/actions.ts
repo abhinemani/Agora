@@ -11,7 +11,7 @@ import { limitsFor } from "./buy-routes";
 import { stateRuleFor } from "./state-rules";
 import { currentScope, getDb, nextId, resetDb } from "./db";
 import { isAdmin } from "./admin";
-import { actingProblem } from "./membership";
+import { actingProblem, readableBy } from "./membership";
 import { dedupe, extractFile, findSupplier, parseContract, type InputFile } from "./parser";
 import {
   onAppStarted,
@@ -230,6 +230,7 @@ export function requestQuote(args: { listingId: string; contractId: string; quan
     buyer,
     quantity: Math.max(1, Math.floor(args.quantity || 1)),
     note: args.note?.trim() ?? "",
+    user_id: currentScope()?.user?.id,
     created_at: now(),
   };
   db.quotes.unshift(quote);
@@ -498,9 +499,10 @@ export async function purchasePacket(args: { requestId: string }): Promise<Packe
   const db = getDb();
   const s = currentScope();
   const id = String(args.requestId ?? "");
-  // The person who made it, or a signed-in person at the agency it was sent to purchasing for.
-  const sent = db.requests.find((r) => r.id === id && r.sent_to_purchasing && r.agency && r.agency === db.session.buyer?.name && s?.user);
-  const request = sent ?? myRequest(id);
+  // The person who made it, or someone who works for the agency it was sent to purchasing for.
+  const staff = s?.user && !actingProblem(s.user, db.session.buyer);
+  const sent = staff && db.requests.find((r) => r.id === id && r.sent_to_purchasing && r.agency && readableBy(s.user, db.session.buyer, db.agency.name, new Set())(r));
+  const request = sent || myRequest(id);
   await prepareResults(request.id);
   const { results, plan } = shopperContext(request.id);
   const mine = Boolean(s?.user && request.owner === s.user.id);
@@ -884,16 +886,22 @@ export async function decideRequest(args: { requestId: string; answer: "approved
   return request;
 }
 
-/** Requests sent to this agency's purchasing office: the ones waiting first, then the latest answered. */
+/** Requests sent to this agency's purchasing office, for its own staff: the ones waiting first, then the latest answered.
+ * `closed` says why there is nothing to read for anyone else. */
 export function purchasingInbox() {
   const db = getDb();
   const agency = db.session.buyer?.name;
-  if (!agency) return [];
-  return db.requests
-    .filter((r) => r.sent_to_purchasing && r.agency === agency)
+  if (!agency) return { closed: null, items: [] };
+  const s = currentScope();
+  const closed = s ? actingProblem(s.user, db.session.buyer) : null;
+  if (closed) return { closed, items: [] };
+  const state = db.session.buyer?.state;
+  const items = db.requests
+    .filter((r) => r.sent_to_purchasing && r.agency === agency && (!r.agency_state || r.agency_state === state))
     .map((r) => ({ id: r.id, text: r.raw_text, sent_at: r.sent_to_purchasing!, funding: r.funding ?? null, review: r.review ?? null }))
     .sort((a, b) => Number(Boolean(a.review?.decision)) - Number(Boolean(b.review?.decision)) || b.sent_at.localeCompare(a.sent_at))
     .slice(0, 50);
+  return { closed: null, items };
 }
 
 /** "Can we use this?", for one contract, with the fee on it. Read-only. */
@@ -2152,7 +2160,7 @@ export function inviteAdmin(args: { email: string; requestId?: string | null }) 
   const agency = currentAgency(db);
   const email = args.email?.trim() ?? "";
   if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) fail("Enter your purchasing admin's email address.");
-  const invite = { id: nextId(db, "invite", "inv", 3), agency, email, request_id: args.requestId ?? null, created_at: now() };
+  const invite = { id: nextId(db, "invite", "inv", 3), agency, email, request_id: args.requestId ?? null, user_id: currentScope()?.user?.id, created_at: now() };
   db.invites.unshift(invite);
   return invite;
 }
@@ -2165,7 +2173,7 @@ export function handoffRfp(args: { requestId: string; tool: (typeof HANDOFF_TOOL
   const request = db.requests.find((r) => r.id === args.requestId) ?? fail("Request not found");
   if (!HANDOFF_TOOLS.includes(args.tool)) fail("Pick where to send the solicitation.");
   const agency = db.session.buyer?.name ?? db.agency.name;
-  const handoff = { id: nextId(db, "handoff", "rfp", 3), agency, request_id: request.id, tool: args.tool, title: request.parsed.item, created_at: now() };
+  const handoff = { id: nextId(db, "handoff", "rfp", 3), agency, request_id: request.id, tool: args.tool, title: request.parsed.item, user_id: currentScope()?.user?.id, created_at: now() };
   db.handoffs.unshift(handoff);
   request.outcome = "solicitation";
   return handoff;
@@ -2453,6 +2461,7 @@ export function askToJoin(args: { contractId: string; requestId?: string | null;
     agency,
     need: request?.raw_text ?? contract.title,
     fit: Math.round(args.fit ?? 0),
+    user_id: currentScope()?.user?.id,
     created_at: now(),
     ...(cat ? { contract_number: cat.number, supplier: catalogSupplierById(cat.supplier)?.name, has_link: Boolean(cat.url) } : {}),
   };

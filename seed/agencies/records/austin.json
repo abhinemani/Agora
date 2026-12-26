@@ -1,0 +1,777 @@
+{
+ "metro": "Austin",
+ "agencies": [
+  {
+   "id": "gov_tx_travis-county",
+   "name": "Travis County",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "TX",
+    "kind": "county",
+    "county": "Travis",
+    "metro": "Austin",
+    "people": 1363767
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-25",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Up to $50,000",
+     "from": 0,
+     "needs": "Not on file: ask purchasing",
+     "set_by": [],
+     "approver": null
+    },
+    {
+     "amount": "Over $50,000, up to $100,000",
+     "from": 50000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": "Commissioners Court"
+    },
+    {
+     "amount": "Over $100,000",
+     "from": 100000,
+     "needs": "A formal bid",
+     "set_by": [
+      "state",
+      "local"
+     ],
+     "approver": "Commissioners Court"
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:trv-small",
+     "topic": "amount",
+     "text": "Up to $50,000, the purchasing agent can choose the vendor.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "when the purchase is not over $50,000",
+     "cite": null,
+     "url": "https://www.traviscountytx.gov/images/commissioners_court/Doc/county-code/subtitle2/Ch_32_Purchasing_Rules.pdf",
+     "read": "once"
+    },
+    {
+     "id": "policy:trv-coop",
+     "topic": "contract",
+     "text": "The purchasing agent can sign contracts under an interlocal purchasing agreement.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "sign all contracts for purchases under the terms of any interlocal purchasing agreement",
+     "cite": null,
+     "url": "https://www.traviscountytx.gov/images/commissioners_court/Doc/county-code/subtitle2/Ch_32_Purchasing_Rules.pdf",
+     "read": "once"
+    },
+    {
+     "id": "policy:trv-formal",
+     "topic": "amount",
+     "text": "Over $50,000, the county uses a competitive procedure.",
+     "from": 50000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "Competitive Purchasing Procedures for Goods and services costing over $50,000.",
+     "cite": null,
+     "url": "https://www.traviscountytx.gov/images/commissioners_court/Doc/county-code/subtitle2/Ch_32_Purchasing_Rules.pdf",
+     "read": "once"
+    },
+    {
+     "id": "policy:trv-court",
+     "topic": "approve",
+     "text": "The Commissioners Court approves a contract over $50,000.",
+     "from": 50000,
+     "above": true,
+     "quotes": null,
+     "approver": "Commissioners Court",
+     "quote": "Presenting the resulting contract to the Commissioners Court for approval if over $50,000.",
+     "cite": null,
+     "url": "https://www.traviscountytx.gov/images/commissioners_court/Doc/county-code/subtitle2/Ch_32_Purchasing_Rules.pdf",
+     "read": "once"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 117253",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "BuyBoard",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the BuyBoard Texas member list",
+       "url": "https://app.buyboard.com/Reports/CurrentCustomers_TX.pdf",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "HGACBuy",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the HGACBuy member list",
+       "url": "https://www.hgacbuy.org",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "Choice Partners",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Choice Partners member table",
+       "url": "https://www.choicepartners.org/view-members/",
+       "as_of": "2026-11-14"
+      }
+     }
+    },
+    {
+     "name": "Tarrant County Cooperative Purchasing Program",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Tarrant County list of participating entities as \"Travis County\"",
+       "url": "https://www.tarrantcountytx.gov/content/dam/main/purchasing/Cooperative_Purchasing/ParticipatingEntities.pdf",
+       "as_of": "2026-11"
+      }
+     }
+    },
+    {
+     "name": "Texas DIR contracts",
+     "facts": {
+      "bought": {
+       "status": "yes",
+       "proof": "Suppliers reported $44,563,441 of sales to it, September 2025 to September 2026",
+       "url": "https://data.texas.gov/resource/a743-wj72.json",
+       "as_of": "2026-09"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Travis County Code, chapter 32, Purchasing Rules",
+     "url": "https://www.traviscountytx.gov/images/commissioners_court/Doc/county-code/subtitle2/Ch_32_Purchasing_Rules.pdf",
+     "dated": "September 26, 2023",
+     "saved_as": null,
+     "read": "once"
+    }
+   ],
+   "waiting": null,
+   "notes": [
+    "The state's own bidding line rose to $100,000 on September 1, 2025. Ask whether this one has."
+   ],
+   "missing": [
+    "Quote steps. They may be in the county's Purchasing Procedures Guide, which hasn't been read."
+   ],
+   "law": {
+    "as": "TX county",
+    "state": {
+     "more": [],
+     "not": [
+      "route:txk-golf"
+     ]
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_tx_austin",
+   "name": "City of Austin",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "TX",
+    "kind": "municipality",
+    "county": "Travis/Williamson",
+    "metro": "Austin",
+    "people": 993588
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-25",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Up to $3,000",
+     "from": 0,
+     "needs": "One quote",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $3,000, up to $50,000",
+     "from": 3000,
+     "needs": "Three quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $50,000, up to $100,000",
+     "from": 50000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $100,000",
+     "from": 100000,
+     "needs": "A formal bid",
+     "set_by": [
+      "state",
+      "local"
+     ],
+     "approver": null
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:atx-one",
+     "topic": "amount",
+     "text": "Up to $3,000, one quote is enough. Staff pay by purchase order or purchasing card.",
+     "from": null,
+     "above": false,
+     "quotes": 1,
+     "approver": null,
+     "quote": "Purchases made based on a single quote and may be authorized and/or paid using a purchasing order or purchasing card.",
+     "cite": null,
+     "url": "https://austintexas.gov/node/93467",
+     "read": "once"
+    },
+    {
+     "id": "policy:atx-quotes",
+     "topic": "amount",
+     "text": "Over $3,000 and up to $50,000, Austin gets at least three quotes, two of them from certified minority- or women-owned firms where possible.",
+     "from": 3000,
+     "above": true,
+     "quotes": 3,
+     "approver": null,
+     "quote": "a minimum of three quotes",
+     "cite": null,
+     "url": "https://austintexas.gov/node/93467",
+     "read": "once"
+    },
+    {
+     "id": "policy:atx-formal",
+     "topic": "amount",
+     "text": "Over $50,000, Austin runs a formal solicitation.",
+     "from": 50000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "$50,000.01 and above",
+     "cite": null,
+     "url": "https://austintexas.gov/node/93467",
+     "read": "once"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 18212",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "BuyBoard",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the BuyBoard Texas member list",
+       "url": "https://app.buyboard.com/Reports/CurrentCustomers_TX.pdf",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "HGACBuy",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the HGACBuy member list",
+       "url": "https://www.hgacbuy.org",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "TXShare",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the TXShare list of participating organizations as \"Austin\"",
+       "url": "https://www.txshare.org/participating-organizations",
+       "as_of": "2026-12-26"
+      }
+     }
+    },
+    {
+     "name": "Tarrant County Cooperative Purchasing Program",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Tarrant County list of participating entities as \"City of Austin\"",
+       "url": "https://www.tarrantcountytx.gov/content/dam/main/purchasing/Cooperative_Purchasing/ParticipatingEntities.pdf",
+       "as_of": "2026-11"
+      }
+     }
+    },
+    {
+     "name": "Texas DIR contracts",
+     "facts": {
+      "bought": {
+       "status": "yes",
+       "proof": "Suppliers reported $129,700,061 of sales to it, September 2025 to September 2026",
+       "url": "https://data.texas.gov/resource/a743-wj72.json",
+       "as_of": "2026-09"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "City of Austin, How the City buys goods and services page",
+     "url": "https://austintexas.gov/node/93467",
+     "dated": null,
+     "saved_as": null,
+     "read": "once"
+    }
+   ],
+   "waiting": null,
+   "notes": [
+    "The state's own bidding line rose to $100,000 on September 1, 2025. Ask whether this one has."
+   ],
+   "missing": [
+    "The amount above which the city council approves. The page says only that it may be needed.",
+    "The city's procurement manual."
+   ],
+   "law": {
+    "as": "TX municipality",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_tx_williamson-county",
+   "name": "Williamson County",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "TX",
+    "kind": "county",
+    "county": "Williamson",
+    "metro": "Austin",
+    "people": 727480
+   },
+   "local": {
+    "status": "not_found",
+    "read_on": null,
+    "looked_on": "2026-12-25",
+    "found": "The county has a 2026 purchasing policy, on a site closed to automated readers. A person can open and save it."
+   },
+   "limits": [
+    {
+     "amount": "Up to $100,000",
+     "from": 0,
+     "needs": "No state bid",
+     "set_by": [
+      "state"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $100,000",
+     "from": 100000,
+     "needs": "A formal bid",
+     "set_by": [
+      "state"
+     ],
+     "approver": null
+    }
+   ],
+   "local_rules": [],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 9076",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "BuyBoard",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the BuyBoard Texas member list",
+       "url": "https://app.buyboard.com/Reports/CurrentCustomers_TX.pdf",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "HGACBuy",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the HGACBuy member list",
+       "url": "https://www.hgacbuy.org",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "Choice Partners",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Choice Partners member table",
+       "url": "https://www.choicepartners.org/view-members/",
+       "as_of": "2026-11-14"
+      }
+     }
+    },
+    {
+     "name": "TXShare",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the TXShare list of participating organizations as \"Williamson\"",
+       "url": "https://www.txshare.org/participating-organizations",
+       "as_of": "2026-12-26"
+      }
+     }
+    },
+    {
+     "name": "Tarrant County Cooperative Purchasing Program",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Tarrant County list of participating entities as \"Williamson County\"",
+       "url": "https://www.tarrantcountytx.gov/content/dam/main/purchasing/Cooperative_Purchasing/ParticipatingEntities.pdf",
+       "as_of": "2026-11"
+      }
+     }
+    },
+    {
+     "name": "Texas DIR contracts",
+     "facts": {
+      "bought": {
+       "status": "yes",
+       "proof": "Suppliers reported $10,085,013 of sales to it, September 2025 to September 2026",
+       "url": "https://data.texas.gov/resource/a743-wj72.json",
+       "as_of": "2026-09"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Its purchasing page",
+     "url": "https://public.destinyhosted.com/wilcodocs/2026/COM/20260421_1971/39533_Williamson_County_Purchasing_Policy_2026_CLEAN.pdf",
+     "dated": null,
+     "saved_as": null,
+     "read": "not_opened"
+    }
+   ],
+   "waiting": null,
+   "notes": [],
+   "missing": [
+    "Williamson County's purchasing page. The county has a 2026 purchasing policy, on a site closed to automated readers. A person can open and save it.",
+    "Purchasing policy or manual",
+    "Court or board orders on purchasing",
+    "Who can sign and approve, by amount",
+    "The vote or agreement to use each co-op",
+    "Rules for spending federal grants",
+    "Purchasing card policy"
+   ],
+   "law": {
+    "as": "TX county",
+    "state": {
+     "more": [],
+     "not": [
+      "route:txk-golf"
+     ]
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_tx_austin-isd",
+   "name": "Austin Independent School District",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "TX",
+    "kind": "school_district",
+    "county": "Travis/Williamson",
+    "metro": "Austin",
+    "people": 72830
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-26",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Under $3,500",
+     "from": 0,
+     "needs": "No quotes needed",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "From $3,500, up to $50,000",
+     "from": 3500,
+     "needs": "Quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $50,000, under $100,000",
+     "from": 50000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": "Board of Trustees"
+    },
+    {
+     "amount": "$100,000 or more",
+     "from": 100000,
+     "needs": "A formal bid",
+     "set_by": [
+      "state",
+      "local"
+     ],
+     "approver": "Board of Trustees"
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:asd-quotes",
+     "topic": "amount",
+     "text": "From $3,500 to $50,000, the district gets quotes from several vendors.",
+     "from": 3500,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "For the purchase of goods valued between $3,500 and $50,000, the District utilizes quotes received from several vendors.",
+     "cite": null,
+     "url": "https://www.austinisd.org/cp/doing-business/process",
+     "read": "checked"
+    },
+    {
+     "id": "policy:asd-formal",
+     "topic": "amount",
+     "text": "Over $50,000 in a year, the district runs a competition.",
+     "from": 50000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "All contracts that exceed $50,000 in the aggregate within a one-year period are released for competition",
+     "cite": null,
+     "url": "https://www.austinisd.org/cp/doing-business/process",
+     "read": "checked"
+    },
+    {
+     "id": "policy:asd-board",
+     "topic": "approve",
+     "text": "The Board of Trustees awards contracts at its monthly meetings. The page gives no amount, so Agora reads this from the bidding line.",
+     "from": 50000,
+     "above": true,
+     "quotes": null,
+     "approver": "Board of Trustees",
+     "quote": "Contract awards are made by the Board of Trustees at their monthly meetings",
+     "cite": null,
+     "url": "https://www.austinisd.org/cp/doing-business/process",
+     "read": "checked"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 11219",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "BuyBoard",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the BuyBoard Texas member list",
+       "url": "https://app.buyboard.com/Reports/CurrentCustomers_TX.pdf",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "HGACBuy",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the HGACBuy member list",
+       "url": "https://www.hgacbuy.org",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "Choice Partners",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Choice Partners member table",
+       "url": "https://www.choicepartners.org/view-members/",
+       "as_of": "2026-11-14"
+      }
+     }
+    },
+    {
+     "name": "1GPA",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the 1GPA member list, an old copy",
+       "url": "https://1gpa.org/about-us/faq/",
+       "as_of": "2023-08-28"
+      }
+     }
+    },
+    {
+     "name": "E&I Cooperative Services",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the E&I member directory",
+       "url": "https://www.eandi.org/member-center/member-locator/",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "Texas DIR contracts",
+     "facts": {
+      "bought": {
+       "status": "yes",
+       "proof": "Suppliers reported $7,732,847 of sales to it, September 2025 to September 2026",
+       "url": "https://data.texas.gov/resource/a743-wj72.json",
+       "as_of": "2026-09"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Austin ISD, Solicitation Process page",
+     "url": "https://www.austinisd.org/cp/doing-business/process",
+     "dated": null,
+     "saved_as": "research/documents/austin/austin-independent-school-district-solicitation-process-contract-and-procurement-services-web-page.html",
+     "read": "checked"
+    }
+   ],
+   "waiting": null,
+   "notes": [
+    "The district belongs to the Central Texas Purchasing Alliance.",
+    "The state's own bidding line rose to $100,000 on September 1, 2025. Ask whether this one has."
+   ],
+   "missing": [
+    "What a purchase under $3,500 needs.",
+    "The board policy itself."
+   ],
+   "law": {
+    "as": "TX school_district",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,636 @@
+{
+ "metro": "Cincinnati",
+ "agencies": [
+  {
+   "id": "gov_oh_hamilton-county",
+   "name": "Hamilton County",
+   "also_called": [
+    "Hamilton County, Ohio"
+   ],
+   "jurisdiction": {
+    "state": "OH",
+    "kind": "county",
+    "county": "Hamilton County",
+    "metro": "Cincinnati",
+    "people": 837359
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-25",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Under $2,500",
+     "from": 0,
+     "needs": "No quotes needed",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "From $2,500, under $50,000",
+     "from": 2500,
+     "needs": "Three quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "From $50,000, up to $79,568",
+     "from": 50000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $79,568",
+     "from": 79568,
+     "needs": "A formal bid",
+     "set_by": [
+      "state",
+      "local"
+     ],
+     "approver": null
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:hmo-small",
+     "topic": "amount",
+     "text": "Under $2,500, quotes are optional.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "$1.00 to $2,499.99 needs no quotes. Quotes are optional.",
+     "cite": null,
+     "url": "https://hamiltoncountyohio.gov/UserFiles/Servers/Server_3788196/File/Government/Departments/Purchasing/Purchasing_Policy_Manual.pdf",
+     "read": "once"
+    },
+    {
+     "id": "policy:hmo-coop",
+     "topic": "contract",
+     "text": "The county needs no bid of its own when another government's contract was competitively awarded. A price comparison and the purchasing office's approval come first.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "No separate bid is needed when another entity's contract was competitively awarded.",
+     "cite": null,
+     "url": "https://hamiltoncountyohio.gov/UserFiles/Servers/Server_3788196/File/Government/Departments/Purchasing/Purchasing_Policy_Manual.pdf",
+     "read": "once"
+    },
+    {
+     "id": "policy:hmo-quotes",
+     "topic": "amount",
+     "text": "From $2,500 to $50,000, the county gets at least three price quotes.",
+     "from": 2500,
+     "above": false,
+     "quotes": 3,
+     "approver": null,
+     "quote": "County Entities are required to obtain a minimum of three price quotes for goods or services.",
+     "cite": null,
+     "url": "https://hamiltoncountyohio.gov/UserFiles/Servers/Server_3788196/File/Government/Departments/Purchasing/Purchasing_Policy_Manual.pdf",
+     "read": "once"
+    },
+    {
+     "id": "policy:hmo-formal",
+     "topic": "amount",
+     "text": "At $50,000 or more, the county takes competitive bids or proposals.",
+     "from": 50000,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "County Entities are required to competitively bid goods or services estimated to cost $50,000.00 or more.",
+     "cite": null,
+     "url": "https://hamiltoncountyohio.gov/UserFiles/Servers/Server_3788196/File/Government/Departments/Purchasing/Purchasing_Policy_Manual.pdf",
+     "read": "once"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 2813",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "HGACBuy",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the HGACBuy member list",
+       "url": "https://www.hgacbuy.org",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Hamilton County Purchasing Policy Manual",
+     "url": "https://hamiltoncountyohio.gov/UserFiles/Servers/Server_3788196/File/Government/Departments/Purchasing/Purchasing_Policy_Manual.pdf",
+     "dated": "May 2023",
+     "saved_as": null,
+     "read": "once"
+    }
+   ],
+   "waiting": null,
+   "notes": [],
+   "missing": [
+    "The Board of County Commissioners' approval line."
+   ],
+   "law": {
+    "as": "OH county",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_oh_cincinnati",
+   "name": "City of Cincinnati",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "OH",
+    "kind": "municipality",
+    "county": "Ohio",
+    "metro": "Cincinnati",
+    "people": 314915
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-26",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Up to $5,000",
+     "from": 0,
+     "needs": "No quotes needed",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $5,000, under $50,000",
+     "from": 5000,
+     "needs": "Two quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "From $50,000, up to $79,568",
+     "from": 50000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $79,568, up to $250,000",
+     "from": 79568,
+     "needs": "A formal bid",
+     "set_by": [
+      "state",
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $250,000",
+     "from": 250000,
+     "needs": "A formal bid",
+     "set_by": [
+      "state",
+      "local"
+     ],
+     "approver": "City manager"
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:cin-small",
+     "topic": "amount",
+     "text": "At $5,000 or less, Cincinnati can buy without competition from a certified small business.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "If the price for a supply, service, or construction is $5,000 or less",
+     "cite": null,
+     "url": "https://www.cincinnati-oh.gov/purchasing/purchasing-resources/procurement-manual/",
+     "read": "checked"
+    },
+    {
+     "id": "policy:cin-coop",
+     "topic": "contract",
+     "text": "The city can use state contracts, federal contracts and joint purchasing co-ops. Over $50,000, the city manager approves first.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "shall seek City Manager approval prior to issuing the PO.",
+     "cite": null,
+     "url": "https://www.cincinnati-oh.gov/purchasing/purchasing-resources/procurement-manual/",
+     "read": "checked"
+    },
+    {
+     "id": "policy:cin-quotes",
+     "topic": "amount",
+     "text": "Over $5,000 and up to $50,000, Cincinnati gets two or three quotes, asking certified small businesses first.",
+     "from": 5000,
+     "above": true,
+     "quotes": 2,
+     "approver": null,
+     "quote": "At least two, but no more than, three quotes must first be obtained from certified SBEs, SLBEs, and ELBEs",
+     "cite": null,
+     "url": "https://www.cincinnati-oh.gov/purchasing/purchasing-resources/procurement-manual/",
+     "read": "checked"
+    },
+    {
+     "id": "policy:cin-formal",
+     "topic": "amount",
+     "text": "At $50,000 or more, Cincinnati takes sealed bids or proposals.",
+     "from": 50000,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "If the estimate of the contract value is $50,000 or more",
+     "cite": null,
+     "url": "https://www.cincinnati-oh.gov/purchasing/purchasing-resources/procurement-manual/",
+     "read": "checked"
+    },
+    {
+     "id": "policy:cin-manager",
+     "topic": "approve",
+     "text": "The city manager, or the board or commission buying, approves awards over $250,000.",
+     "from": 250000,
+     "above": true,
+     "quotes": null,
+     "approver": "City manager",
+     "quote": "additional formal approval by the City Manager or board or commission",
+     "cite": null,
+     "url": "https://www.cincinnati-oh.gov/purchasing/purchasing-resources/procurement-manual/",
+     "read": "checked"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 32004",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "HGACBuy",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the HGACBuy member list",
+       "url": "https://www.hgacbuy.org",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "City of Cincinnati Procurement Manual",
+     "url": "https://www.cincinnati-oh.gov/purchasing/purchasing-resources/procurement-manual/",
+     "dated": "February 16, 2016",
+     "saved_as": "research/documents/cincinnati/city-of-cincinnati-city-of-cincinnati-procurement-manual.pdf",
+     "read": "checked"
+    }
+   ],
+   "waiting": null,
+   "notes": [
+    "The manual is from 2016. The city code's chapter 321 may have newer amounts."
+   ],
+   "missing": [
+    "What a purchase of $5,000 or less from a business that isn't certified needs."
+   ],
+   "law": {
+    "as": "OH municipality",
+    "state": {
+     "more": [],
+     "not": [
+      "route:oh-village-small"
+     ]
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_ky_kenton-county",
+   "name": "Kenton County",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "KY",
+    "kind": "county",
+    "county": "Kenton",
+    "metro": "Cincinnati",
+    "people": 174862
+   },
+   "local": {
+    "status": "not_found",
+    "read_on": null,
+    "looked_on": "2026-12-25",
+    "found": "The rules are in the county code, on a site closed to automated readers."
+   },
+   "limits": [
+    {
+     "amount": "Up to $50,000",
+     "from": 0,
+     "needs": "No state bid",
+     "set_by": [
+      "state"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $50,000",
+     "from": 50000,
+     "needs": "A formal bid",
+     "set_by": [
+      "state"
+     ],
+     "approver": null
+    }
+   ],
+   "local_rules": [],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 79027",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Its purchasing page",
+     "url": "https://codelibrary.amlegal.com/codes/kentoncounty/latest/kentonco_ky/0-0-0-8422",
+     "dated": null,
+     "saved_as": null,
+     "read": "not_opened"
+    }
+   ],
+   "waiting": null,
+   "notes": [],
+   "missing": [
+    "Kenton County's purchasing page. The rules are in the county code, on a site closed to automated readers.",
+    "Purchasing policy or manual",
+    "Court or board orders on purchasing",
+    "Who can sign and approve, by amount",
+    "The vote or agreement to use each co-op",
+    "Rules for spending federal grants",
+    "Purchasing card policy"
+   ],
+   "law": {
+    "as": "KY county",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_oh_cincinnati-public-schools",
+   "name": "Cincinnati Public Schools",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "OH",
+    "kind": "school_district",
+    "county": "Hamilton",
+    "metro": "Cincinnati",
+    "people": 34860
+   },
+   "local": {
+    "status": "not_found",
+    "read_on": null,
+    "looked_on": "2026-12-25",
+    "found": "The district's purchasing procedure, last reviewed in November 2014, makes the superintendent the purchasing agent and gives no quote or bid limits."
+   },
+   "limits": [
+    {
+     "amount": "Under $79,568",
+     "from": 0,
+     "needs": "No state bid",
+     "set_by": [
+      "state"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "$79,568 or more",
+     "from": 79568,
+     "needs": "A formal bid",
+     "set_by": [
+      "state"
+     ],
+     "approver": null
+    }
+   ],
+   "local_rules": [],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 129415",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "E&I Cooperative Services",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the E&I member directory",
+       "url": "https://www.eandi.org/member-center/member-locator/",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Its purchasing page",
+     "url": "https://mycps.cps-k12.org/wp-content/uploads/2024/09/6320-00-01_Policy_Purchasing_Of_Goods_and_Services_Steps.pdf",
+     "dated": null,
+     "saved_as": "research/documents/cincinnati/cincinnati-public-schools-purchasing-of-goods-and-services-procedure-6320-00-01.pdf",
+     "read": "not_opened"
+    }
+   ],
+   "waiting": null,
+   "notes": [],
+   "missing": [
+    "Cincinnati Public Schools's purchasing page. The district's purchasing procedure, last reviewed in November 2014, makes the superintendent the purchasing agent and gives no quote or bid limits.",
+    "Board policy on purchasing",
+    "Purchasing policy or manual",
+    "Who can sign and approve, by amount",
+    "The vote or agreement to use each co-op",
+    "Rules for spending federal grants",
+    "Purchasing card policy"
+   ],
+   "law": {
+    "as": "OH school_district",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_oh_southwest-ohio-regional-transit-authority",
+   "name": "Southwest Ohio Regional Transit Authority",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "OH",
+    "kind": "special_district",
+    "county": "Hamilton",
+    "metro": "Cincinnati",
+    "people": null
+   },
+   "local": {
+    "status": "not_found",
+    "read_on": null,
+    "looked_on": "2026-12-25",
+    "found": "No purchasing policy with dollar limits was found for the agency."
+   },
+   "limits": null,
+   "local_rules": [],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 25731",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "TXShare",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the TXShare list of participating organizations as \"Southwest Ohio Regional Transit Authority\"",
+       "url": "https://www.txshare.org/participating-organizations",
+       "as_of": "2026-12-26"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Its purchasing page",
+     "url": "https://www.go-metro.com/about/doing-business/current-bids/",
+     "dated": null,
+     "saved_as": "research/documents/cincinnati/metro-southwest-ohio-regional-transit-authority-current-bids.html",
+     "read": "not_opened"
+    }
+   ],
+   "waiting": null,
+   "notes": [],
+   "missing": [
+    "Southwest Ohio Regional Transit Authority's purchasing page. No purchasing policy with dollar limits was found for the agency.",
+    "Purchasing policy or manual",
+    "The law that set it up, and its board's rules",
+    "Who can sign and approve, by amount",
+    "The vote or agreement to use each co-op",
+    "Rules for spending federal grants",
+    "Purchasing card policy"
+   ],
+   "law": {
+    "as": "OH special_district",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  }
+ ]
+}

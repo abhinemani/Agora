@@ -1,0 +1,4975 @@
+{
+ "metro": "Los Angeles",
+ "agencies": [
+  {
+   "id": "gov_ca_los-angeles-county",
+   "name": "Los Angeles County",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "CA",
+    "kind": "county",
+    "county": "Los Angeles",
+    "metro": "Los Angeles",
+    "people": 9757179
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-26",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Up to $1,500",
+     "from": 0,
+     "needs": "One quote",
+     "set_by": [
+      "local"
+     ],
+     "approver": "Department"
+    },
+    {
+     "amount": "Over $1,500, up to $5,000",
+     "from": 1500,
+     "needs": "Three quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": "Department"
+    },
+    {
+     "amount": "Over $5,000, up to $200,000",
+     "from": 5000,
+     "needs": "Three quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": "Purchasing agent"
+    },
+    {
+     "amount": "Over $200,000",
+     "from": 200000,
+     "needs": "A formal bid",
+     "set_by": [
+      "state"
+     ],
+     "approver": "Purchasing agent"
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:lac-one",
+     "topic": "amount",
+     "text": "Up to $1,500, one quote is enough. Two are encouraged.",
+     "from": null,
+     "above": false,
+     "quotes": 1,
+     "approver": null,
+     "quote": "Up to $1,500 – Only one quote is required.",
+     "cite": null,
+     "url": "https://doingbusiness.lacounty.gov/wp-content/uploads/2018/01/A-0300.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:lac-dept",
+     "topic": "approve",
+     "text": "A department can buy up to $5,000 itself when no county agreement covers the item. Some departments are cleared for $15,000.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "Department",
+     "quote": "County departments with Level One authority may purchase non-agreement goods or services up to $5000 without the direct involvement of the Purchasing Agent.",
+     "cite": null,
+     "url": "https://doingbusiness.lacounty.gov/wp-content/uploads/2018/01/A-0300.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:lac-three",
+     "topic": "amount",
+     "text": "Over $1,500, the department gets three quotes. One is enough from a certified local small, social or disabled veteran business up to $5,000.",
+     "from": 1500,
+     "above": true,
+     "quotes": 3,
+     "approver": null,
+     "quote": "A Minimum of three quotes are required, unless a department uses a PPE to fulfill the requirement",
+     "cite": null,
+     "url": "https://doingbusiness.lacounty.gov/wp-content/uploads/2018/01/A-0300.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:lac-agent",
+     "topic": "approve",
+     "text": "Over $5,000, the request goes to the county’s Purchasing Division, unless the department is cleared for $15,000.",
+     "from": 5000,
+     "above": true,
+     "quotes": null,
+     "approver": "Purchasing agent",
+     "quote": "any requirements over $5,000",
+     "cite": null,
+     "url": "https://doingbusiness.lacounty.gov/wp-content/uploads/2018/01/A-0300.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:lac-sole",
+     "topic": "paper",
+     "text": "A purchase from the only source over $5,000 is reported to the Board of Supervisors and isn’t left to the department.",
+     "from": 5000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "Sole source purchases over $5,000, which are reported to the Board by the Purchasing Agent on a monthly basis",
+     "cite": null,
+     "url": "https://doingbusiness.lacounty.gov/wp-content/uploads/2018/01/A-0300.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:lac-ppe",
+     "topic": "paper",
+     "text": "From $5,001 to $24,999, a department can buy straight from certified local small, social or disabled veteran businesses with two bids.",
+     "from": 5000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "A Minimum of two quotes are required from a PPE.",
+     "cite": null,
+     "url": "https://doingbusiness.lacounty.gov/wp-content/uploads/2018/01/A-0300.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:lac-web",
+     "topic": "paper",
+     "text": "A request for prices over $10,000 is posted on the county’s bid page.",
+     "from": 10000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "Any solicitation over $10,000 must be posted on the County’s bid webpage",
+     "cite": null,
+     "url": "https://doingbusiness.lacounty.gov/wp-content/uploads/2018/01/A-0300.pdf",
+     "read": "checked"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 2812",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "County of Los Angeles Purchasing Policy A-0300",
+     "url": "https://doingbusiness.lacounty.gov/wp-content/uploads/2018/01/A-0300.pdf",
+     "dated": "November 22, 2016",
+     "saved_as": "seed/rules/source/ca-county-los-angeles-purchasing-policy-a-0300-departmental-authority-and-dollar-2016.pdf",
+     "read": "checked"
+    },
+    {
+     "label": "Report on the Simplified Acquisition Program, September 2025",
+     "url": "https://file.lacounty.gov/SDSInter/bos/bc/1192916_ISD-4thQuarterlyReportIncreasedDelegatedAuthoritySimplifiedAcquisitionProgram-September2025.pdf",
+     "dated": "2025-09-26",
+     "saved_as": "research/documents/los-angeles/county-of-los-angeles-report-on-the-simplified-acquisition-program-september-2025.pdf",
+     "read": "once"
+    },
+    {
+     "label": "Purchasing Policy and Procedure Manual",
+     "url": "https://lacounty.gov/wp-content/uploads/2022/03/Purchasing-Policy-and-Procedure-Manual.pdf",
+     "dated": "March 2019",
+     "saved_as": "research/documents/los-angeles/county-of-los-angeles-purchasing-policy-and-procedure-manual-second-copy.pdf",
+     "read": "once"
+    },
+    {
+     "label": "Another page to save by hand",
+     "url": "https://dpw.lacounty.gov/aed/construction_manual.pdf",
+     "dated": null,
+     "saved_as": "research/documents/los-angeles/county-of-los-angeles-public-works-construction-contracting-manual.pdf",
+     "read": "not_opened"
+    }
+   ],
+   "waiting": {
+    "passages": 7,
+    "file": "seed/rules/found/gov_ca_los-angeles-county.json"
+   },
+   "notes": [
+    "County agreements come first. Buying the same thing elsewhere is allowed only at a lower price (page 2).",
+    "Orders on a county agreement have limits of their own: $250,000 for copiers, and $100,000 for computers and for furniture (page 1).",
+    "A county purchasing manual from March 2019 uses a request for bids, its preferred kind of bidding, over $10,000. This 2016 policy asks for three quotes up to $15,000. The two weren’t reconciled: ask the Purchasing Division."
+   ],
+   "missing": [
+    "A newer edition. This one took effect November 22, 2016.",
+    "The amount where the county’s Purchasing Division takes formal bids, and which co-ops the county uses.",
+    "Another page to save by hand. Save by hand. Found by search, not read. The site's reader rules were not checked"
+   ],
+   "law": {
+    "as": "CA county",
+    "state": {
+     "more": [],
+     "not": [
+      "route:cak-services-50k",
+      "route:cak-no-bids",
+      "route:cak-rejected",
+      "route:cak-small-informal"
+     ]
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_ca_los-angeles",
+   "name": "City of Los Angeles",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "CA",
+    "kind": "municipality",
+    "county": "Out of State",
+    "metro": "Los Angeles",
+    "people": 3878704
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-26",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Any amount",
+     "from": 0,
+     "needs": "Not on file: ask purchasing",
+     "set_by": [],
+     "approver": "Purchasing agent"
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:cla-small",
+     "topic": "amount",
+     "text": "Under $25,000, Los Angeles doesn't take competitive bids, by its guide for contractors.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Opportunities under $25,000 are not competitively bid.",
+     "cite": null,
+     "url": "https://bca.lacity.gov/sites/default/files/Uploads/cca/Contractors%20Handbook.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:cla-agent",
+     "topic": "approve",
+     "text": "Only the city's purchasing agent can commit it to buy equipment, materials or supplies.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "Purchasing agent",
+     "quote": "Only the Purchasing Agent is authorized to commit the City for the purchase of equipment, materials or supplies.",
+     "cite": null,
+     "url": "https://gsd.lacity.gov/supply-services/",
+     "read": "once"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 31709",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "HGACBuy",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the HGACBuy member list",
+       "url": "https://www.hgacbuy.org",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "E&I Cooperative Services",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the E&I member directory",
+       "url": "https://www.eandi.org/member-center/member-locator/",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "City of Los Angeles Contractor's Handbook",
+     "url": "https://bca.lacity.gov/sites/default/files/Uploads/cca/Contractors%20Handbook.pdf",
+     "dated": null,
+     "saved_as": "research/documents/los-angeles/city-of-los-angeles-contractor-s-handbook-a-guide-to-business-opportunities-with-the-city.pdf",
+     "read": "checked"
+    },
+    {
+     "label": "City of Los Angeles Supply Services page",
+     "url": "https://gsd.lacity.gov/supply-services/",
+     "dated": null,
+     "saved_as": "research/documents/los-angeles/city-of-los-angeles-supply-services-purchasing-process-preferences-and-forms.html",
+     "read": "once"
+    },
+    {
+     "label": "Workforce department Procurement and Contract Execution Guidelines",
+     "url": "https://docs.lms.lacity.gov/OnlineDocs/2024/24-0643_misc_6-18-24.pdf",
+     "dated": "2024-07-01",
+     "saved_as": null,
+     "read": "once"
+    },
+    {
+     "label": "Another page to save by hand",
+     "url": "https://codelibrary.amlegal.com/codes/los_angeles/latest/laac/0-0-0-38667",
+     "dated": null,
+     "saved_as": null,
+     "read": "not_opened"
+    },
+    {
+     "label": "Another page to save by hand",
+     "url": "https://www.rampla.org/sfc/servlet.shepherd/document/download/069Ql00000WIHj7IAH",
+     "dated": null,
+     "saved_as": null,
+     "read": "not_opened"
+    },
+    {
+     "label": "Another page to save by hand",
+     "url": "https://controller.lacity.gov/audits/contractingequity",
+     "dated": null,
+     "saved_as": null,
+     "read": "not_opened"
+    },
+    {
+     "label": "Another page to save by hand",
+     "url": "https://drive.google.com/file/d/1qhg4WlxXIASDFtMkITX8VwFDzq5jxCyJ/view",
+     "dated": null,
+     "saved_as": null,
+     "read": "not_opened"
+    },
+    {
+     "label": "Another page to save by hand",
+     "url": "https://codelibrary.amlegal.com/codes/los_angeles/latest/laac/0-0-0-37569",
+     "dated": null,
+     "saved_as": null,
+     "read": "not_opened"
+    },
+    {
+     "label": "Another page to save by hand",
+     "url": "https://codelibrary.amlegal.com/codes/los_angeles/latest/laac/0-0-0-38656",
+     "dated": null,
+     "saved_as": null,
+     "read": "not_opened"
+    },
+    {
+     "label": "Another page to save by hand",
+     "url": "https://codelibrary.amlegal.com/codes/los_angeles/latest/laac/0-0-0-37645",
+     "dated": null,
+     "saved_as": null,
+     "read": "not_opened"
+    }
+   ],
+   "waiting": {
+    "passages": 5,
+    "file": "seed/rules/found/gov_ca_los-angeles.json"
+   },
+   "notes": [
+    "The airports, the harbor and the water and power department have boards of their own.",
+    "The workforce department's guidelines let it use a contract another agency has procured."
+   ],
+   "missing": [
+    "Quotes, and where formal bids start. The city's charter and administrative code are on a site closed to automated readers.",
+    "The city council's approval line, and a citywide rule on co-ops.",
+    "Another page to save by hand. names Claude as barred in robots.txt",
+    "Another page to save by hand. Save by hand. Found by search, not read. The site's reader rules were not checked",
+    "Another page to save by hand. Save by hand. Found by search, not read. The site's reader rules were not checked",
+    "Another page to save by hand. Save by hand. Found by search, not read. The site's reader rules were not checked",
+    "Another page to save by hand. Save by hand. Names Claude as barred in robots.txt",
+    "Another page to save by hand. Save by hand. Names Claude as barred in robots.txt",
+    "Another page to save by hand. Save by hand. Names Claude as barred in robots.txt"
+   ],
+   "law": {
+    "as": "CA municipality",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_ca_orange-county",
+   "name": "Orange County",
+   "also_called": [
+    "County of Orange"
+   ],
+   "jurisdiction": {
+    "state": "CA",
+    "kind": "county",
+    "county": "Out of State",
+    "metro": "Los Angeles",
+    "people": 3170435
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-26",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Up to $10,000",
+     "from": 0,
+     "needs": "One quote",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $10,000, up to $25,000",
+     "from": 10000,
+     "needs": "Two quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $25,000, up to $200,000",
+     "from": 25000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $200,000",
+     "from": 200000,
+     "needs": "A formal bid",
+     "set_by": [
+      "state",
+      "local"
+     ],
+     "approver": "Board of supervisors"
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:oco-one",
+     "topic": "amount",
+     "text": "Up to $10,000 over the contract's life, one written quote is needed for goods.",
+     "from": null,
+     "above": false,
+     "quotes": 1,
+     "approver": null,
+     "quote": "Minimum of one written quote",
+     "cite": null,
+     "url": "https://cpo.oc.gov/sites/cpo/files/2026-07/2026-Contract-Policy-Manual_July.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:oco-coop",
+     "topic": "contract",
+     "text": "The county can order under a co-op its procurement officer has approved.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "subordinate contracts issued against CPO approved cooperative programs",
+     "cite": null,
+     "url": "https://cpo.oc.gov/sites/cpo/files/2026-07/2026-Contract-Policy-Manual_July.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:oco-two",
+     "topic": "amount",
+     "text": "Over $10,000 and up to $25,000, the county gets two written quotes for goods.",
+     "from": 10000,
+     "above": true,
+     "quotes": 2,
+     "approver": null,
+     "quote": "Minimum of two written quotes",
+     "cite": null,
+     "url": "https://cpo.oc.gov/sites/cpo/files/2026-07/2026-Contract-Policy-Manual_July.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:oco-formal",
+     "topic": "amount",
+     "text": "Over $25,000, the county issues a written solicitation on its bidding system.",
+     "from": 25000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "Contracts above $25,000 over the Written solicitation issued on County’s bidding",
+     "cite": null,
+     "url": "https://cpo.oc.gov/sites/cpo/files/2026-07/2026-Contract-Policy-Manual_July.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:oco-board",
+     "topic": "approve",
+     "text": "The board of supervisors approves service contracts over $200,000 a year, by a 2020 manual.",
+     "from": 200000,
+     "above": true,
+     "quotes": null,
+     "approver": "Board of supervisors",
+     "quote": "Board of Supervisor approval is required when the annual aggregate cost exceeds $200,000.",
+     "cite": null,
+     "url": "https://pw.oc.gov/sites/ocpw/files/import/data/files/117159.pdf",
+     "read": "once"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 12253",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "HGACBuy",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the HGACBuy member list",
+       "url": "https://www.hgacbuy.org",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "E&I Cooperative Services",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the E&I member directory",
+       "url": "https://www.eandi.org/member-center/member-locator/",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Orange County 2026 Contract Policy Manual",
+     "url": "https://cpo.oc.gov/sites/cpo/files/2026-07/2026-Contract-Policy-Manual_July.pdf",
+     "dated": "July 24, 2026",
+     "saved_as": "research/documents/los-angeles/county-of-orange-2026-contract-policy-manual.pdf",
+     "read": "checked"
+    },
+    {
+     "label": "Orange County public works design manual",
+     "url": "https://pw.oc.gov/sites/ocpw/files/import/data/files/117159.pdf",
+     "dated": "2020",
+     "saved_as": "research/documents/los-angeles/county-of-orange-design-and-construction-procurement-policy-manual.pdf",
+     "read": "once"
+    },
+    {
+     "label": "2021 Contract Policy Manual",
+     "url": "https://ocgov.com/sites/cpo/files/2021-07/2021_CPM_5.19.2021.pdf",
+     "dated": "2021-05-19",
+     "saved_as": "research/documents/los-angeles/county-of-orange-2021-contract-policy-manual.pdf",
+     "read": "once"
+    },
+    {
+     "label": "Contract paragraph 74A, Cooperative Contract",
+     "url": "https://cpo.oc.gov/sites/cpo/files/2022-03/74A%20-%20Cooperative%20Contract.pdf",
+     "dated": "",
+     "saved_as": "research/documents/los-angeles/county-of-orange-contract-paragraph-74a-cooperative-contract.pdf",
+     "read": "once"
+    },
+    {
+     "label": "Another page to save by hand",
+     "url": "http://cams.ocgov.com/Web_Publisher_Sam/Agenda09_25_2018_files/images/O01918-000687A.PDF",
+     "dated": null,
+     "saved_as": null,
+     "read": "not_opened"
+    },
+    {
+     "label": "Another page to save by hand",
+     "url": "https://workforce.ocgov.com/sites/cid/files/2026-05/26-OCWDB-06%20-%20Procurement%20Policy.pdf",
+     "dated": null,
+     "saved_as": "research/documents/los-angeles/county-of-orange-workforce-development-board-procurement-policy.pdf",
+     "read": "not_opened"
+    }
+   ],
+   "waiting": {
+    "passages": 10,
+    "file": "seed/rules/found/gov_ca_orange-county.json"
+   },
+   "notes": [
+    "The board also approves a goods contract with a single source over $250,000 a year or longer than three years."
+   ],
+   "missing": [
+    "The 2026 manual's sections on services and federal money, which weren't read.",
+    "Another page to save by hand. Save by hand. Found by search, not read. Site rules could not be read or bar it (unreachable)",
+    "Another page to save by hand. Save by hand. Found by search, not read. The site's reader rules were not checked"
+   ],
+   "law": {
+    "as": "CA county",
+    "state": {
+     "more": [],
+     "not": [
+      "route:cak-repair-9m",
+      "route:cak-services-50k",
+      "route:cak-no-bids",
+      "route:cak-rejected",
+      "route:cak-small-informal"
+     ]
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_ca_long-beach",
+   "name": "City of Long Beach",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "CA",
+    "kind": "municipality",
+    "county": "Out of State",
+    "metro": "Los Angeles",
+    "people": 450901
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-26",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Up to $2,500",
+     "from": 0,
+     "needs": "No quotes needed",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $2,500, up to $100,000",
+     "from": 2500,
+     "needs": "Three quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $100,000, up to $200,000",
+     "from": 100000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $200,000",
+     "from": 200000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": "City council"
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:lbc-small",
+     "topic": "amount",
+     "text": "Up to $2,500, no bids are needed, by staff guidelines from 2015.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "No bidding required.",
+     "cite": null,
+     "url": "https://www.longbeach.gov/globalassets/edo/talent--workforce/policies/procurement-of-equipment/AttachmentA",
+     "read": "once"
+    },
+    {
+     "id": "policy:lbc-quotes",
+     "topic": "amount",
+     "text": "Over $2,500 and up to $40,000, Long Beach uses informal quotes. The 2015 guidelines ask for three. The line rose from $25,000 in October 2024.",
+     "from": 2500,
+     "above": true,
+     "quotes": 3,
+     "approver": null,
+     "quote": "increasing the threshold for small-dollar purchases from $25,000 to $40,000.",
+     "cite": null,
+     "url": "https://longbeach.gov/press-releases/city-expands-local-preference-program-for-procurements-to-enhance-opportunities-for-long-beach-businesses/",
+     "read": "checked"
+    },
+    {
+     "id": "policy:lbc-formal",
+     "topic": "amount",
+     "text": "Over $100,000, Long Beach advertises and takes at least three bids or proposals. From $40,000 its purchasing office runs a bid without advertising.",
+     "from": 100000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "amounts not exceeding one hundred thousand dollars ($100,000.00)",
+     "cite": null,
+     "url": "https://www.longbeach.gov/globalassets/city-clerk/media-library/documents/public-notices/ordinances/ord-22-0001",
+     "read": "once"
+    },
+    {
+     "id": "policy:lbc-council",
+     "topic": "approve",
+     "text": "The city council approves purchases over $200,000.",
+     "from": 200000,
+     "above": true,
+     "quotes": null,
+     "approver": "City council",
+     "quote": "City Council approval is required.",
+     "cite": null,
+     "url": "https://www.longbeach.gov/globalassets/edo/talent--workforce/policies/procurement-of-equipment/AttachmentA",
+     "read": "once"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 100490",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "BuyBoard National",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the BuyBoard National member list",
+       "url": "https://app.buyboard.com/Reports/CurrentCustomers_National.pdf",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "HGACBuy",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the HGACBuy member list",
+       "url": "https://www.hgacbuy.org",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "1GPA",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the 1GPA member list, an old copy",
+       "url": "https://1gpa.org/about-us/faq/",
+       "as_of": "2023-08-28"
+      }
+     }
+    },
+    {
+     "name": "E&I Cooperative Services",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the E&I member directory",
+       "url": "https://www.eandi.org/member-center/member-locator/",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "City of Long Beach purchasing guidelines",
+     "url": "https://www.longbeach.gov/globalassets/edo/talent--workforce/policies/procurement-of-equipment/AttachmentA",
+     "dated": "August 25, 2015",
+     "saved_as": "research/documents/los-angeles/city-of-long-beach-purchasing-division-guidelines-revised-august-25-2015.pdf",
+     "read": "once"
+    },
+    {
+     "label": "City of Long Beach announcement on local preference",
+     "url": "https://longbeach.gov/press-releases/city-expands-local-preference-program-for-procurements-to-enhance-opportunities-for-long-beach-businesses/",
+     "dated": "October 7, 2024",
+     "saved_as": "research/documents/los-angeles/city-of-long-beach-press-release-on-local-preference-and-the-40-000-line.html",
+     "read": "checked"
+    },
+    {
+     "label": "City of Long Beach Ordinance ORD-22-0001",
+     "url": "https://www.longbeach.gov/globalassets/city-clerk/media-library/documents/public-notices/ordinances/ord-22-0001",
+     "dated": "January 4, 2022",
+     "saved_as": "research/documents/los-angeles/city-of-long-beach-ordinance-ord-22-0001-amending-municipal-code-2-84-010.pdf",
+     "read": "once"
+    }
+   ],
+   "waiting": {
+    "passages": 6,
+    "file": "seed/rules/found/gov_ca_long-beach.json"
+   },
+   "notes": [],
+   "missing": [
+    "Whether the city can use co-ops. The full code is on a site closed to automated readers."
+   ],
+   "law": {
+    "as": "CA municipality",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_ca_los-angeles-usd",
+   "name": "Los Angeles Unified School District",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "CA",
+    "kind": "school_district",
+    "county": "Out of State",
+    "metro": "Los Angeles",
+    "people": 419929
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-25",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Up to $119,100",
+     "from": 0,
+     "needs": "One quote",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $119,100",
+     "from": 119100,
+     "needs": "A formal bid",
+     "set_by": [
+      "state"
+     ],
+     "approver": null
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:lau-one",
+     "topic": "amount",
+     "text": "Up to the state's bid limit, one quote is enough for goods and general services. More may speed things up and aren't required.",
+     "from": null,
+     "above": false,
+     "quotes": 1,
+     "approver": null,
+     "quote": "may speed up the process. But this is not required.",
+     "cite": null,
+     "url": "https://procurement.lausd.org/apps/pages/FAQs",
+     "read": "once"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 12444",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "HGACBuy",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the HGACBuy member list",
+       "url": "https://www.hgacbuy.org",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "Choice Partners",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Choice Partners member table",
+       "url": "https://www.choicepartners.org/view-members/",
+       "as_of": "2026-11-14"
+      }
+     }
+    },
+    {
+     "name": "E&I Cooperative Services",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the E&I member directory",
+       "url": "https://www.eandi.org/member-center/member-locator/",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "LAUSD Procurement Services Division FAQ",
+     "url": "https://procurement.lausd.org/apps/pages/FAQs",
+     "dated": null,
+     "saved_as": null,
+     "read": "once"
+    },
+    {
+     "label": "Procurement Manual, 9th Edition",
+     "url": "https://www.lausd.org/cms/lib/CA01000043/Centricity/Domain/98/Procurement_Manual_9th_Edition.pdf",
+     "dated": "July 2022",
+     "saved_as": null,
+     "read": "once"
+    },
+    {
+     "label": "Another page to save by hand",
+     "url": "https://my.lausd.net/eLibraryPrivate/DocView.aspx?id=222003&dbid=0&repo=eLibrary&searchid=2d9e19a5-ae00-4ed6-b407-28e1a3be2ac8",
+     "dated": null,
+     "saved_as": null,
+     "read": "not_opened"
+    },
+    {
+     "label": "Another page to save by hand",
+     "url": "https://www.lausd.org/cms/lib/CA01000043/Centricity/Domain/1505/Procurement Job-aid-7-16-25.pdf",
+     "dated": null,
+     "saved_as": null,
+     "read": "not_opened"
+    },
+    {
+     "label": "Another page to save by hand",
+     "url": "https://media.edlio.net/dabfff96/0d31bfe6/7bd41f1c/0039461d533a4a559333e2e070f823ea?_=06b-contractor_code_of_conduct.pdf",
+     "dated": null,
+     "saved_as": null,
+     "read": "not_opened"
+    }
+   ],
+   "waiting": {
+    "passages": 7,
+    "file": "seed/rules/found/gov_ca_los-angeles-usd.json"
+   },
+   "notes": [
+    "For professional services, the research reads a competitive process above $25,000."
+   ],
+   "missing": [
+    "The exact words for the bid limit. The research reads $114,800, the state's figure for 2025. The state raised it to $119,100 for 2026.",
+    "The board's approval line for a new contract, and whether the district can use another agency's contract.",
+    "Another page to save by hand. Save by hand. Staff library, may need a login",
+    "Another page to save by hand. Save by hand. The site returned an error",
+    "Another page to save by hand. Save by hand. Found by search, not read. The site's reader rules were not checked"
+   ],
+   "law": {
+    "as": "CA school_district",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_ca_anaheim",
+   "name": "City of Anaheim",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "CA",
+    "kind": "municipality",
+    "county": "Out of State",
+    "metro": "Los Angeles",
+    "people": 344561
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-26",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Up to $10,000",
+     "from": 0,
+     "needs": "No quotes needed",
+     "set_by": [
+      "local"
+     ],
+     "approver": "Purchasing agent"
+    },
+    {
+     "amount": "Over $10,000, up to $50,000",
+     "from": 10000,
+     "needs": "Quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": "Purchasing agent"
+    },
+    {
+     "amount": "Over $50,000, up to $100,000",
+     "from": 50000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": "Purchasing agent"
+    },
+    {
+     "amount": "Over $100,000",
+     "from": 100000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": "City council"
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:anh-small",
+     "topic": "amount",
+     "text": "Up to $10,000, no informal bids are needed. The step starts above that.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "For purchases valued at over Ten Thousand Dollars but not greater than Fifty Thousand Dollars",
+     "cite": null,
+     "url": "https://local.anaheim.net/docs_agend/questys_pub/29668/29698/29699/29990/30006/Ordinance30006.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:anh-agent",
+     "topic": "approve",
+     "text": "The purchasing agent signs contracts up to $100,000.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "Purchasing agent",
+     "quote": "not exceeding $100,000 in value",
+     "cite": null,
+     "url": "https://local.anaheim.net/docs_agend/questys_pub/MG35546/AS35585/AS35588/AI36749/DO36752/DO_36752.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:anh-coop",
+     "topic": "contract",
+     "text": "The city can use a co-op or another agency's contract that came from competitive bids.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Any contract awarded by the Purchasing Agent using pre-established cooperative purchasing agreements, or a pre-existing contract of another government agency, when such agreements or contracts resulted from competitive bids",
+     "cite": null,
+     "url": "https://local.anaheim.net/docs_agend/questys_pub/MG35546/AS35585/AS35588/AI36749/DO36752/DO_36752.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:anh-quotes",
+     "topic": "amount",
+     "text": "Over $10,000 and up to $50,000, Anaheim asks for informal bids, without advertising.",
+     "from": 10000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "For purchases valued at over Ten Thousand Dollars but not greater than Fifty Thousand Dollars, the Purchasing Agent shall make a reasonable effort to obtain competitive bids without the necessity of advertising, but with solicitation by letter, telephone or otherwise.",
+     "cite": null,
+     "url": "https://local.anaheim.net/docs_agend/questys_pub/29668/29698/29699/29990/30006/Ordinance30006.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:anh-formal",
+     "topic": "amount",
+     "text": "Over $50,000, Anaheim takes formal bids or proposals. Its informal step stops there.",
+     "from": 50000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "For purchases valued at over Ten Thousand Dollars but not greater than Fifty Thousand Dollars, the Purchasing Agent shall make a reasonable effort to obtain competitive bids without the necessity of advertising",
+     "cite": null,
+     "url": "https://local.anaheim.net/docs_agend/questys_pub/29668/29698/29699/29990/30006/Ordinance30006.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:anh-council",
+     "topic": "approve",
+     "text": "Above the purchasing agent's $100,000, a contract goes to the city council.",
+     "from": 100000,
+     "above": true,
+     "quotes": null,
+     "approver": "City council",
+     "quote": "For contracts not exceeding $100,000 in value (not including the value of any renewal, extension or renewal options), the Purchasing Agent is authorized to execute the contract and to bind the City without previous approval",
+     "cite": null,
+     "url": "https://local.anaheim.net/docs_agend/questys_pub/MG35546/AS35585/AS35588/AI36749/DO36752/DO_36752.pdf",
+     "read": "checked"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 18485",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "BuyBoard National",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the BuyBoard National member list",
+       "url": "https://app.buyboard.com/Reports/CurrentCustomers_National.pdf",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "HGACBuy",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the HGACBuy member list",
+       "url": "https://www.hgacbuy.org",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "City of Anaheim draft ordinance on purchases, code section 1.04.270",
+     "url": "https://local.anaheim.net/docs_agend/questys_pub/29668/29698/29699/29990/30006/Ordinance30006.pdf",
+     "dated": "April 13, 2021",
+     "saved_as": "research/documents/los-angeles/city-of-anaheim-draft-ordinance-amending-municipal-code-1-04-270.pdf",
+     "read": "checked"
+    },
+    {
+     "label": "City of Anaheim Council Policy 4.0",
+     "url": "https://local.anaheim.net/docs_agend/questys_pub/MG35546/AS35585/AS35588/AI36749/DO36752/DO_36752.pdf",
+     "dated": "2010",
+     "saved_as": "research/documents/los-angeles/city-of-anaheim-council-policy-4-0-purchasing-procedures-2010-copy.pdf",
+     "read": "checked"
+    },
+    {
+     "label": "City of Anaheim council minutes, item 18",
+     "url": "https://local.anaheim.net/docs_agend/questys_pub/31952/31982/31983/32371/32397/1.%20Minutes%20(04_13_21)32397.pdf",
+     "dated": "April 13, 2021",
+     "saved_as": "research/documents/los-angeles/city-of-anaheim-city-council-minutes-april-13-2021-item-18-ordinance-6509-and-resoluti.pdf",
+     "read": "checked"
+    },
+    {
+     "label": "Doing Business with the City",
+     "url": "https://www.anaheim.net/599/Doing-Business-with-the-City",
+     "dated": "",
+     "saved_as": null,
+     "read": "once"
+    },
+    {
+     "label": "Another page to save by hand",
+     "url": "https://codelibrary.amlegal.com/codes/anaheim/latest/anaheim_ca/0-0-0-52685",
+     "dated": null,
+     "saved_as": null,
+     "read": "not_opened"
+    }
+   ],
+   "waiting": {
+    "passages": 6,
+    "file": "seed/rules/found/gov_ca_anaheim.json"
+   },
+   "notes": [
+    "The city's page for suppliers still shows older lines: quotes from $5,000 and formal bids over $20,000. Ask its purchasing office which apply.",
+    "The same 2021 item raised the city manager's own signing limit to $200,000."
+   ],
+   "missing": [
+    "Proof that the 2021 ordinance was adopted. The minutes show it introduced.",
+    "Another page to save by hand. names Claude as barred in robots.txt"
+   ],
+   "law": {
+    "as": "CA municipality",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_ca_irvine",
+   "name": "City of Irvine",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "CA",
+    "kind": "municipality",
+    "county": "Out of State",
+    "metro": "Los Angeles",
+    "people": 318683
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-26",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Up to $60,000",
+     "from": 0,
+     "needs": "No quotes needed",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $60,000, up to $200,000",
+     "from": 60000,
+     "needs": "Quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $200,000",
+     "from": 200000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:irv-small",
+     "topic": "amount",
+     "text": "Up to $60,000, the guide asks for no quotes.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "where the dollar amount exceeds $60,000 unless there is a substantiated sole source condition.",
+     "cite": null,
+     "url": "https://cityofirvine.gov/index.php/purchasing/doing-business-guide",
+     "read": "checked"
+    },
+    {
+     "id": "policy:irv-coop",
+     "topic": "contract",
+     "text": "The city can use a co-op or another agency's contract without its own bid.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "The City may take advantage of cooperative or “piggyback” agreements. Competitive bidding is not required for orders covered by these contracts.",
+     "cite": null,
+     "url": "https://cityofirvine.gov/index.php/purchasing/doing-business-guide",
+     "read": "checked"
+    },
+    {
+     "id": "policy:irv-quotes",
+     "topic": "amount",
+     "text": "Over $60,000, Irvine gets informal quotes or proposals. The guide gives no number.",
+     "from": 60000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "Informal price quotations/proposals must be obtained on all purchase for goods and services (excluding public works projects) where the dollar amount exceeds $60,000",
+     "cite": null,
+     "url": "https://cityofirvine.gov/index.php/purchasing/doing-business-guide",
+     "read": "checked"
+    },
+    {
+     "id": "policy:irv-formal",
+     "topic": "amount",
+     "text": "Over $200,000, Irvine takes formal quotes or proposals.",
+     "from": 200000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "Formal price quotations/proposals must be obtained on all purchases for goods and services (excluding public works projects) where the dollar amount exceeds $200,000.",
+     "cite": null,
+     "url": "https://cityofirvine.gov/index.php/purchasing/doing-business-guide",
+     "read": "checked"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 2271",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "BuyBoard National",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the BuyBoard National member list",
+       "url": "https://app.buyboard.com/Reports/CurrentCustomers_National.pdf",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "HGACBuy",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the HGACBuy member list",
+       "url": "https://www.hgacbuy.org",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "City of Irvine Doing Business Guide",
+     "url": "https://cityofirvine.gov/index.php/purchasing/doing-business-guide",
+     "dated": null,
+     "saved_as": "research/documents/los-angeles/city-of-irvine-doing-business-guide.html",
+     "read": "checked"
+    },
+    {
+     "label": "Another page to save by hand",
+     "url": "https://cityofirvine.org/economic-development/how-become-vendor-city",
+     "dated": null,
+     "saved_as": "research/documents/los-angeles/city-of-irvine-how-to-become-a-vendor-for-the-city.html",
+     "read": "not_opened"
+    },
+    {
+     "label": "Another page to save by hand",
+     "url": "https://webadmin.cityofirvine.org/cityhall/purchasing/doing_business_guide.asp",
+     "dated": null,
+     "saved_as": null,
+     "read": "not_opened"
+    }
+   ],
+   "waiting": {
+    "passages": 4,
+    "file": "seed/rules/found/gov_ca_irvine.json"
+   },
+   "notes": [],
+   "missing": [
+    "The city council's approval line.",
+    "Another page to save by hand. Save by hand. Found by search, not read. Site rules could not be read or bar it (redirect)",
+    "Another page to save by hand. Save by hand. Found by search, not read. The site's reader rules were not checked"
+   ],
+   "law": {
+    "as": "CA municipality",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_ca_santa-clarita",
+   "name": "City of Santa Clarita",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "CA",
+    "kind": "municipality",
+    "county": "Out of State",
+    "metro": "Los Angeles",
+    "people": 229159
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-26",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Under $5,000",
+     "from": 0,
+     "needs": "No quotes needed",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "From $5,000, under $50,000",
+     "from": 5000,
+     "needs": "Three quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "$50,000 or more",
+     "from": 50000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:scl-small",
+     "topic": "amount",
+     "text": "Under $5,000, staff can buy with a city card.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "City employees are authorized to make purchases under $5,000.00 with a City issued Procurement Card",
+     "cite": null,
+     "url": "https://santaclarita.gov/informationservices/purchasing/how-to-do-business-with-the-city/",
+     "read": "checked"
+    },
+    {
+     "id": "policy:scl-three",
+     "topic": "amount",
+     "text": "From $5,000 to just under $50,000, Santa Clarita gets at least three quotes.",
+     "from": 5000,
+     "above": false,
+     "quotes": 3,
+     "approver": null,
+     "quote": "Purchases over $5,000 but less than $50,000 require a minimum of three competitive quotes.",
+     "cite": null,
+     "url": "https://santaclarita.gov/informationservices/purchasing/how-to-do-business-with-the-city/",
+     "read": "checked"
+    },
+    {
+     "id": "policy:scl-formal",
+     "topic": "amount",
+     "text": "At $50,000 or more, Santa Clarita usually takes formal sealed bids.",
+     "from": 50000,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Purchases $50,000 and Over Purchases over $50,000 usually require a formal bid.",
+     "cite": null,
+     "url": "https://santaclarita.gov/informationservices/purchasing/how-to-do-business-with-the-city/",
+     "read": "checked"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 45381",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "HGACBuy",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the HGACBuy member list",
+       "url": "https://www.hgacbuy.org",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "How to Do Business With the City of Santa Clarita",
+     "url": "https://santaclarita.gov/informationservices/purchasing/how-to-do-business-with-the-city/",
+     "dated": null,
+     "saved_as": "research/documents/los-angeles/city-of-santa-clarita-how-to-do-business-with-the-city.html",
+     "read": "checked"
+    }
+   ],
+   "waiting": {
+    "passages": 5,
+    "file": "seed/rules/found/gov_ca_santa-clarita.json"
+   },
+   "notes": [],
+   "missing": [
+    "The city council's approval line for goods and services. For construction it is $220,000.",
+    "Whether the city can use co-ops."
+   ],
+   "law": {
+    "as": "CA municipality",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_ca_garden-grove",
+   "name": "City of Garden Grove",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "CA",
+    "kind": "municipality",
+    "county": "Orange",
+    "metro": "Los Angeles",
+    "people": 172361
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-25",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Any amount",
+     "from": 0,
+     "needs": "Three quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:ggv-quotes",
+     "topic": "amount",
+     "text": "An informal purchase of supplies takes three written quotes. The guide doesn't say up to what amount.",
+     "from": null,
+     "above": false,
+     "quotes": 3,
+     "approver": null,
+     "quote": "may be made after obtaining three written quotations",
+     "cite": null,
+     "url": "https://ggcity.org/sites/default/files/doing-business-with-the-city-rev-11-march-2024.pdf",
+     "read": "once"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 32278",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "HGACBuy",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the HGACBuy member list",
+       "url": "https://www.hgacbuy.org",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "City of Garden Grove, Doing Business with the City",
+     "url": "https://ggcity.org/sites/default/files/doing-business-with-the-city-rev-11-march-2024.pdf",
+     "dated": "March 4, 2024",
+     "saved_as": "research/documents/los-angeles/city-of-garden-grove-doing-business-with-the-city.pdf",
+     "read": "once"
+    },
+    {
+     "label": "City code and charter on purchasing",
+     "url": "https://ggcity.org/records_request/requests/8243/correspondences/34567/download/Resolution_No._9646-20_-_Purchasing_Policy.pdf",
+     "dated": null,
+     "saved_as": null,
+     "read": "not_opened"
+    }
+   ],
+   "waiting": {
+    "passages": 3,
+    "file": "seed/rules/found/gov_ca_garden-grove.json"
+   },
+   "notes": [],
+   "missing": [
+    "Where formal bids start. It is in Resolution 9646-20, in a folder the city closes to automated readers.",
+    "The city council's approval line, and whether the city can use co-ops.",
+    "City code and charter on purchasing. robots.txt closes /records_request/ to everyone"
+   ],
+   "law": {
+    "as": "CA municipality",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_ca_pasadena",
+   "name": "City of Pasadena",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "CA",
+    "kind": "municipality",
+    "county": "Out of State",
+    "metro": "Los Angeles",
+    "people": 137195
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-26",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Up to $10,000",
+     "from": 0,
+     "needs": "No quotes needed",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $10,000, under $75,000",
+     "from": 10000,
+     "needs": "Three quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "From $75,000, up to $250,000",
+     "from": 75000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $250,000",
+     "from": 250000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": "City council"
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:pas-small",
+     "topic": "amount",
+     "text": "Up to $10,000, staff choose informally. The step for quotes starts above that.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "The informal selection process for purchases in excess of $10,000 shall include the solicitation of no fewer than three vendor quotes",
+     "cite": null,
+     "url": "https://www.cityofpasadena.net/public-notices/wp-content/uploads/sites/16/2024-07-15-ORDINANCE-7428.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:pas-three",
+     "topic": "amount",
+     "text": "Over $10,000 and under $75,000, Pasadena gets at least three quotes.",
+     "from": 10000,
+     "above": true,
+     "quotes": 3,
+     "approver": null,
+     "quote": "The informal selection process for purchases in excess of $10,000 shall include the solicitation of no fewer than three vendor quotes",
+     "cite": null,
+     "url": "https://www.cityofpasadena.net/public-notices/wp-content/uploads/sites/16/2024-07-15-ORDINANCE-7428.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:pas-formal",
+     "topic": "amount",
+     "text": "At $75,000 or more, Pasadena takes competitive bids.",
+     "from": 75000,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "The bidding procedure specified in this chapter shall be required for all contracts of $75,000 or more",
+     "cite": null,
+     "url": "https://www.cityofpasadena.net/public-notices/wp-content/uploads/sites/16/2024-07-15-ORDINANCE-7428.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:pas-council",
+     "topic": "approve",
+     "text": "The city council approves contracts over $250,000.",
+     "from": 250000,
+     "above": true,
+     "quotes": null,
+     "approver": "City council",
+     "quote": "all contracts shall be approved by the city council except contracts of a total value equal to or less than $250,000",
+     "cite": null,
+     "url": "https://www.cityofpasadena.net/public-notices/wp-content/uploads/sites/16/2024-07-15-ORDINANCE-7428.pdf",
+     "read": "checked"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 38498",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "HGACBuy",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the HGACBuy member list",
+       "url": "https://www.hgacbuy.org",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "City of Pasadena Ordinance 7428",
+     "url": "https://www.cityofpasadena.net/public-notices/wp-content/uploads/sites/16/2024-07-15-ORDINANCE-7428.pdf",
+     "dated": "July 15, 2024",
+     "saved_as": "seed/rules/source/ca-pasadena-ordinance-7428.pdf",
+     "read": "checked"
+    }
+   ],
+   "waiting": {
+    "passages": 5,
+    "file": "seed/rules/found/gov_ca_pasadena.json"
+   },
+   "notes": [],
+   "missing": [
+    "Whether the city can use co-ops."
+   ],
+   "law": {
+    "as": "CA municipality",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_ca_west-covina",
+   "name": "City of West Covina",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "CA",
+    "kind": "municipality",
+    "county": "Out of State",
+    "metro": "Los Angeles",
+    "people": 106920
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-26",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Up to $5,000",
+     "from": 0,
+     "needs": "No quotes needed",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $5,000, up to $150,000",
+     "from": 5000,
+     "needs": "Three quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $150,000",
+     "from": 150000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": "City council"
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:wcv-small",
+     "topic": "amount",
+     "text": "Up to $5,000, no purchase order is needed.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Purchase orders are required for all procurements that exceed $5,000.",
+     "cite": null,
+     "url": "https://www.westcovina.gov/262/Lets-Do-Business",
+     "read": "checked"
+    },
+    {
+     "id": "policy:wcv-three",
+     "topic": "amount",
+     "text": "Over $5,000, West Covina gets at least three written quotes.",
+     "from": 5000,
+     "above": true,
+     "quotes": 3,
+     "approver": null,
+     "quote": "a minimum of three written quotes are solicited for items that exceed $5,000.",
+     "cite": null,
+     "url": "https://www.westcovina.gov/262/Lets-Do-Business",
+     "read": "checked"
+    },
+    {
+     "id": "policy:wcv-formal",
+     "topic": "amount",
+     "text": "Over $150,000, West Covina takes formal bids.",
+     "from": 150000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "Formal bid procedures are used when the procurement is estimated to exceed $150,000.",
+     "cite": null,
+     "url": "https://www.westcovina.gov/262/Lets-Do-Business",
+     "read": "checked"
+    },
+    {
+     "id": "policy:wcv-council",
+     "topic": "approve",
+     "text": "The city council makes every award on a formal bid.",
+     "from": 150000,
+     "above": true,
+     "quotes": null,
+     "approver": "City council",
+     "quote": "Awards on formal bids are made by the City Council and implemented by the Purchasing Manager through a purchase order.",
+     "cite": null,
+     "url": "https://www.westcovina.gov/262/Lets-Do-Business",
+     "read": "checked"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 28903",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "HGACBuy",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the HGACBuy member list",
+       "url": "https://www.hgacbuy.org",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "City of West Covina, Let's Do Business",
+     "url": "https://www.westcovina.gov/262/Lets-Do-Business",
+     "dated": null,
+     "saved_as": "research/documents/los-angeles/city-of-west-covina-let-s-do-business-vendor-guide.html",
+     "read": "checked"
+    },
+    {
+     "label": "Another page to save by hand",
+     "url": "https://www.westcovina.gov/DocumentCenter/View/3452",
+     "dated": null,
+     "saved_as": "research/documents/los-angeles/city-of-west-covina-purchasing-at-a-glance.pdf",
+     "read": "not_opened"
+    }
+   ],
+   "waiting": {
+    "passages": 5,
+    "file": "seed/rules/found/gov_ca_west-covina.json"
+   },
+   "notes": [
+    "The page describes quotes by email only up to $30,000, and says nothing more about $30,000 to $150,000."
+   ],
+   "missing": [
+    "Whether the city can use co-ops.",
+    "Another page to save by hand. Save by hand. Found by search, not read. The site limits automated reading in places"
+   ],
+   "law": {
+    "as": "CA municipality",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_ca_santa-monica",
+   "name": "City of Santa Monica",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "CA",
+    "kind": "municipality",
+    "county": "Los Angeles",
+    "metro": "Los Angeles",
+    "people": 90729
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-26",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Under $25,000",
+     "from": 0,
+     "needs": "No quotes needed",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "From $25,000, up to $250,000",
+     "from": 25000,
+     "needs": "Quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $250,000",
+     "from": 250000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": "City council"
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:smo-small",
+     "topic": "amount",
+     "text": "The city's page starts at $25,000. It gives no step for a smaller purchase.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Informal Bid: $25,000-$250,000",
+     "cite": null,
+     "url": "https://santamonica.gov/competitive-bidding-thresholds",
+     "read": "checked"
+    },
+    {
+     "id": "policy:smo-quotes",
+     "topic": "amount",
+     "text": "From $25,000 to $250,000, Santa Monica takes informal bids for goods and contracted services.",
+     "from": 25000,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Informal Bid: $25,000-$250,000",
+     "cite": null,
+     "url": "https://santamonica.gov/competitive-bidding-thresholds",
+     "read": "checked"
+    },
+    {
+     "id": "policy:smo-formal",
+     "topic": "amount",
+     "text": "Over $250,000, Santa Monica takes formal bids. For professional services the line is $95,000.",
+     "from": 250000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "Formal Request for Bid & Council Authorization: >$250,000",
+     "cite": null,
+     "url": "https://santamonica.gov/competitive-bidding-thresholds",
+     "read": "checked"
+    },
+    {
+     "id": "policy:smo-council",
+     "topic": "approve",
+     "text": "The city council authorizes a purchase over $250,000.",
+     "from": 250000,
+     "above": true,
+     "quotes": null,
+     "approver": "City council",
+     "quote": "Formal Request for Bid & Council Authorization: >$250,000",
+     "cite": null,
+     "url": "https://santamonica.gov/competitive-bidding-thresholds",
+     "read": "checked"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 18528",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "HGACBuy",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the HGACBuy member list",
+       "url": "https://www.hgacbuy.org",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "City of Santa Monica Competitive Bidding Thresholds",
+     "url": "https://santamonica.gov/competitive-bidding-thresholds",
+     "dated": "July 27, 2022",
+     "saved_as": "research/documents/los-angeles/city-of-santa-monica-competitive-bidding-thresholds.html",
+     "read": "checked"
+    },
+    {
+     "label": "City code and charter on purchasing",
+     "url": "http://qcode.us/codes/santamonica/view.php?topic=2-2_24&frames=on",
+     "dated": null,
+     "saved_as": null,
+     "read": "not_opened"
+    }
+   ],
+   "waiting": {
+    "passages": 3,
+    "file": "seed/rules/found/gov_ca_santa-monica.json"
+   },
+   "notes": [],
+   "missing": [
+    "Whether the city can use co-ops.",
+    "City code and charter on purchasing. Save by hand. Found by search, not read. The site's reader rules were not checked"
+   ],
+   "law": {
+    "as": "CA municipality",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_ca_long-beach-usd",
+   "name": "Long Beach Unified School District",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "CA",
+    "kind": "school_district",
+    "county": "Los Angeles",
+    "metro": "Los Angeles",
+    "people": 63966
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-26",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Up to $119,100",
+     "from": 0,
+     "needs": "Not on file: ask purchasing",
+     "set_by": [],
+     "approver": "Governing board"
+    },
+    {
+     "amount": "Over $119,100",
+     "from": 119100,
+     "needs": "A formal bid",
+     "set_by": [
+      "state",
+      "local"
+     ],
+     "approver": "Governing board"
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:lbu-board",
+     "topic": "approve",
+     "text": "The governing board approves every purchase order and formal contract.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "Governing board",
+     "quote": "All purchase orders and formal contracts must be approved by the Governing Board",
+     "cite": null,
+     "url": "https://resources.finalsite.net/images/v1715022639/lbusdk12caus/oqfzfuqnf0r1777kuicd/LBUSDPURCHASINGMANUAL_FINAL.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:lbu-coop",
+     "topic": "contract",
+     "text": "The district can buy through another public agency once its board finds that is in the district's interest.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "the governing Board of a District is required to make a determination that a purchase through a public corporation or agency is in the best interest of the District.",
+     "cite": null,
+     "url": "https://resources.finalsite.net/images/v1715022639/lbusdk12caus/oqfzfuqnf0r1777kuicd/LBUSDPURCHASINGMANUAL_FINAL.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:lbu-formal",
+     "topic": "amount",
+     "text": "Over the state's bid limit, $119,100 for 2026, the district takes formal bids.",
+     "from": 119100,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "the inflation adjusted bid threshold will increase by $4,300, from $114,800 to $119,100.",
+     "cite": null,
+     "url": "https://www.lacoe.edu/content/dam/lacoeedu/bulletin/7088.pdf",
+     "read": "once"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 10187",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "BuyBoard National",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the BuyBoard National member list",
+       "url": "https://app.buyboard.com/Reports/CurrentCustomers_National.pdf",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "Choice Partners",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Choice Partners member table",
+       "url": "https://www.choicepartners.org/view-members/",
+       "as_of": "2026-11-14"
+      }
+     }
+    },
+    {
+     "name": "1GPA",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the 1GPA member list, an old copy",
+       "url": "https://1gpa.org/about-us/faq/",
+       "as_of": "2023-08-28"
+      }
+     }
+    },
+    {
+     "name": "E&I Cooperative Services",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the E&I member directory",
+       "url": "https://www.eandi.org/member-center/member-locator/",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Long Beach Unified School District Purchasing and Contracts Manual",
+     "url": "https://resources.finalsite.net/images/v1715022639/lbusdk12caus/oqfzfuqnf0r1777kuicd/LBUSDPURCHASINGMANUAL_FINAL.pdf",
+     "dated": "February 19, 2024",
+     "saved_as": "research/documents/los-angeles/long-beach-unified-school-district-purchasing-and-contracts-manual-1st-edition.pdf",
+     "read": "checked"
+    },
+    {
+     "label": "Los Angeles County Office of Education bulletin 7088",
+     "url": "https://www.lacoe.edu/content/dam/lacoeedu/bulletin/7088.pdf",
+     "dated": "2026",
+     "saved_as": "seed/rules/source/ca-los-angeles-county-education-school-bid-threshold-bulletin-7088.pdf",
+     "read": "once"
+    },
+    {
+     "label": "Another page to save by hand",
+     "url": "https://www.lbschools.net/fs/resource-manager/view/1ba35162-84f0-47c0-896f-759c82fa86ee",
+     "dated": null,
+     "saved_as": null,
+     "read": "not_opened"
+    }
+   ],
+   "waiting": {
+    "passages": 7,
+    "file": "seed/rules/found/gov_ca_long-beach-usd.json"
+   },
+   "notes": [],
+   "missing": [
+    "Quotes for a purchase with local money. The manual gives a number, two, only for federal money.",
+    "Another page to save by hand. Save by hand. Found by search, not read. The site limits automated reading in places"
+   ],
+   "law": {
+    "as": "CA school_district",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_ca_capistrano-usd",
+   "name": "Capistrano Unified School District",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "CA",
+    "kind": "school_district",
+    "county": "Orange",
+    "metro": "Los Angeles",
+    "people": 40836
+   },
+   "local": {
+    "status": "checking",
+    "read_on": null,
+    "looked_on": "2026-12-25",
+    "found": "Its page covers purchases with federal money only. The district's own limits weren't found."
+   },
+   "limits": [
+    {
+     "amount": "Up to $119,100",
+     "from": 0,
+     "needs": "No state bid",
+     "set_by": [
+      "state"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $119,100",
+     "from": 119100,
+     "needs": "A formal bid",
+     "set_by": [
+      "state"
+     ],
+     "approver": null
+    }
+   ],
+   "local_rules": [],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 9861",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Purchasing Department: federal purchases",
+     "url": "https://www.capousd.org/subsites/Purchasing/documents/Home/Federal-Purchases-policy%20manual%20link.pdf",
+     "dated": "",
+     "saved_as": "research/documents/los-angeles/capistrano-unified-school-district-purchasing-department-federal-purchases.pdf",
+     "read": "once"
+    }
+   ],
+   "waiting": {
+    "passages": 3,
+    "file": "seed/rules/found/gov_ca_capistrano-usd.json"
+   },
+   "notes": [],
+   "missing": [
+    "Capistrano Unified School District's purchasing page. Its page covers purchases with federal money only. The district's own limits weren't found.",
+    "Board policy on purchasing. Nothing turned up on the agency's own site or in its published code.",
+    "Purchasing policy or manual. Nothing turned up on the agency's own site or in its published code.",
+    "Who can sign and approve, by amount. Nothing turned up on the agency's own site or in its published code.",
+    "The vote or agreement to use each co-op. Nothing turned up on the agency's own site or in its published code.",
+    "Purchasing card policy. Nothing turned up on the agency's own site or in its published code."
+   ],
+   "law": {
+    "as": "CA school_district",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_ca_santa-ana-usd",
+   "name": "Santa Ana Unified School District",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "CA",
+    "kind": "school_district",
+    "county": "Orange",
+    "metro": "Los Angeles",
+    "people": 38031
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-26",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Up to $25,000",
+     "from": 0,
+     "needs": "Not on file: ask purchasing",
+     "set_by": [],
+     "approver": null
+    },
+    {
+     "amount": "Over $25,000, up to $119,100",
+     "from": 25000,
+     "needs": "Not on file: ask purchasing",
+     "set_by": [],
+     "approver": "Board of education"
+    },
+    {
+     "amount": "Over $119,100",
+     "from": 119100,
+     "needs": "A formal bid",
+     "set_by": [
+      "state"
+     ],
+     "approver": "Board of education"
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:sau-board",
+     "topic": "approve",
+     "text": "The board of education approves contracts over $25,000, and those at no cost.",
+     "from": 25000,
+     "above": true,
+     "quotes": null,
+     "approver": "Board of education",
+     "quote": "Contracts at no cost or over $25,000 will require Board of Education Approval before execution of agreement.",
+     "cite": null,
+     "url": "https://resources.finalsite.net/images/v1756506778/sausdus/l9pxprddka1yhekozkvc/contractguide-revised.pdf",
+     "read": "checked"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 73903",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "1GPA",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the 1GPA member list, an old copy",
+       "url": "https://1gpa.org/about-us/faq/",
+       "as_of": "2023-08-28"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Santa Ana Unified School District Contract Guide for Consultants and Partners",
+     "url": "https://resources.finalsite.net/images/v1756506778/sausdus/l9pxprddka1yhekozkvc/contractguide-revised.pdf",
+     "dated": "2023",
+     "saved_as": "research/documents/los-angeles/santa-ana-unified-school-district-contract-guide-for-consultants-and-partners.pdf",
+     "read": "checked"
+    },
+    {
+     "label": "Another page to save by hand",
+     "url": "https://www.sausd.us/departments/business-services/finance-operations/purchasing/purchasing-transportation/cupccaa-informal-bids",
+     "dated": null,
+     "saved_as": null,
+     "read": "not_opened"
+    },
+    {
+     "label": "Another page to save by hand",
+     "url": "https://www.sausd.us/departments/business-services/finance-operations/purchasing/purchasing-transportation/vendor-registration-bids-rfps-rfqs",
+     "dated": null,
+     "saved_as": null,
+     "read": "not_opened"
+    },
+    {
+     "label": "Another page to save by hand",
+     "url": "https://simbli.eboardsolutions.com/Policy/PolicyListing.aspx?S=36031510",
+     "dated": null,
+     "saved_as": null,
+     "read": "not_opened"
+    }
+   ],
+   "waiting": {
+    "passages": 1,
+    "file": "seed/rules/found/gov_ca_santa-ana-usd.json"
+   },
+   "notes": [],
+   "missing": [
+    "Quotes, the bid limit and co-ops. The board's policies are on a site that wasn't opened.",
+    "Another page to save by hand. Save by hand. Found by search, not read. The site limits automated reading in places",
+    "Another page to save by hand. Save by hand. Found by search, not read. The site limits automated reading in places",
+    "Another page to save by hand. Save by hand. Found by search, not read. The site's reader rules were not checked"
+   ],
+   "law": {
+    "as": "CA school_district",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_ca_garden-grove-usd",
+   "name": "Garden Grove Unified School District",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "CA",
+    "kind": "school_district",
+    "county": "Orange",
+    "metro": "Los Angeles",
+    "people": 37763
+   },
+   "local": {
+    "status": "not_found",
+    "read_on": null,
+    "looked_on": "2026-12-25",
+    "found": "No written purchasing limits were found."
+   },
+   "limits": [
+    {
+     "amount": "Up to $119,100",
+     "from": 0,
+     "needs": "No state bid",
+     "set_by": [
+      "state"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $119,100",
+     "from": 119100,
+     "needs": "A formal bid",
+     "set_by": [
+      "state"
+     ],
+     "approver": null
+    }
+   ],
+   "local_rules": [],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 94406",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Its purchasing page",
+     "url": "https://policy.ggusd.us/2115",
+     "dated": null,
+     "saved_as": "research/documents/los-angeles/garden-grove-unified-school-district-board-policy-2115.pdf",
+     "read": "not_opened"
+    },
+    {
+     "label": "Who can sign and approve, by amount",
+     "url": "https://policy.ggusd.us/21112",
+     "dated": null,
+     "saved_as": "research/documents/los-angeles/garden-grove-unified-school-district-administrative-regulation-2111-2.pdf",
+     "read": "not_opened"
+    }
+   ],
+   "waiting": null,
+   "notes": [],
+   "missing": [
+    "Garden Grove Unified School District's purchasing page. No written purchasing limits were found.",
+    "Purchasing policy or manual. Nothing turned up on the agency's own site or in its published code.",
+    "Who can sign and approve, by amount. Save by hand. Found by search, not read. The site's reader rules were not checked",
+    "The vote or agreement to use each co-op. Nothing turned up on the agency's own site or in its published code.",
+    "Rules for spending federal grants. Nothing turned up on the agency's own site or in its published code.",
+    "Purchasing card policy. Nothing turned up on the agency's own site or in its published code."
+   ],
+   "law": {
+    "as": "CA school_district",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_ca_south-orange-county-community-college-district",
+   "name": "South Orange County Community College District",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "CA",
+    "kind": "higher_education",
+    "county": "Orange",
+    "metro": "Los Angeles",
+    "people": 27841
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-26",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Under $15,000",
+     "from": 0,
+     "needs": "Three quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": "Board of trustees"
+    },
+    {
+     "amount": "From $15,000, up to $119,100",
+     "from": 15000,
+     "needs": "Three quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": "Board of trustees"
+    },
+    {
+     "amount": "Over $119,100",
+     "from": 119100,
+     "needs": "A formal bid",
+     "set_by": [
+      "state",
+      "local"
+     ],
+     "approver": "Board of trustees"
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:soc-small",
+     "topic": "amount",
+     "text": "Under $15,000, staff make a reasonable effort to get three written quotes.",
+     "from": null,
+     "above": false,
+     "quotes": 3,
+     "approver": null,
+     "quote": "If a contemplated expenditure is less than $15,000, a reasonable effort should be made to obtain three quotes in writing.",
+     "cite": null,
+     "url": "https://socccd.edu/sites/default/files/2024-12/6340-AR_Purchasing%20Contracts%20and%20Bids%2012.5.24.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:soc-board",
+     "topic": "approve",
+     "text": "The board approves or ratifies every contract.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "Board of trustees",
+     "quote": "All contracts must be either approved or ratified by the Board.",
+     "cite": null,
+     "url": "https://socccd.edu/sites/default/files/2024-12/6340-AR_Purchasing%20Contracts%20and%20Bids%2012.5.24.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:soc-coop",
+     "topic": "contract",
+     "text": "The district can use a co-op's contract without its own bid once the board has approved that contract.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "without calling for bids where it appears advantageous to do so, and the Board has previously approved utilization of the specific contracts",
+     "cite": null,
+     "url": "https://socccd.edu/sites/default/files/2024-12/6340-AR_Purchasing%20Contracts%20and%20Bids%2012.5.24.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:soc-three",
+     "topic": "amount",
+     "text": "From $15,000 to the state's bid limit, the district gets at least three written quotes.",
+     "from": 15000,
+     "above": false,
+     "quotes": 3,
+     "approver": null,
+     "quote": "If a contemplated expenditure is between $15,000 and the formal bid limit as specified in Public Contract Code 20651, et seq., at least three written quotes must be obtained unless special circumstances exist",
+     "cite": null,
+     "url": "https://socccd.edu/sites/default/files/2024-12/6340-AR_Purchasing%20Contracts%20and%20Bids%2012.5.24.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:soc-formal",
+     "topic": "amount",
+     "text": "Over the state's bid limit, $119,100 for 2026, the district takes competitive bids.",
+     "from": 119100,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "If a contemplated expenditure exceeds the formal bid limits as specified in Public Contract Code 20651, et seq., the competitive bidding process must be utilized.",
+     "cite": null,
+     "url": "https://socccd.edu/sites/default/files/2024-12/6340-AR_Purchasing%20Contracts%20and%20Bids%2012.5.24.pdf",
+     "read": "checked"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 74912",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "E&I Cooperative Services",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the E&I member directory",
+       "url": "https://www.eandi.org/member-center/member-locator/",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "South Orange County Community College District Administrative Regulation 6340",
+     "url": "https://socccd.edu/sites/default/files/2024-12/6340-AR_Purchasing%20Contracts%20and%20Bids%2012.5.24.pdf",
+     "dated": "December 5, 2024",
+     "saved_as": "research/documents/los-angeles/south-orange-county-community-college-district-administrative-regulation-6340-purchasing-contracts-and-bids.pdf",
+     "read": "checked"
+    }
+   ],
+   "waiting": {
+    "passages": 6,
+    "file": "seed/rules/found/gov_ca_south-orange-county-community-college-district.json"
+   },
+   "notes": [
+    "The regulation points to the state's limit. The figure for 2026 comes from the Los Angeles County Office of Education."
+   ],
+   "missing": [],
+   "law": {
+    "as": "CA higher_education",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_ca_anaheim-union-high-school-district",
+   "name": "Anaheim Union High School District",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "CA",
+    "kind": "school_district",
+    "county": "Orange",
+    "metro": "Los Angeles",
+    "people": 27195
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-25",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Up to $119,100",
+     "from": 0,
+     "needs": "Not on file: ask purchasing",
+     "set_by": [],
+     "approver": "Board of trustees"
+    },
+    {
+     "amount": "Over $119,100",
+     "from": 119100,
+     "needs": "A formal bid",
+     "set_by": [
+      "state"
+     ],
+     "approver": "Board of trustees"
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:auh-board",
+     "topic": "approve",
+     "text": "A director of purchasing runs buying, for the board's approval.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "Board of trustees",
+     "quote": "The duties of purchasing for board approval shall be centralized under a director of purchasing.",
+     "cite": null,
+     "url": "https://do.auhsd.us/41006_Purchasing_Procedures.pdf",
+     "read": "once"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 1032",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Anaheim Union High School District Purchasing Procedures",
+     "url": "https://do.auhsd.us/41006_Purchasing_Procedures.pdf",
+     "dated": "February 1993",
+     "saved_as": "research/documents/los-angeles/anaheim-union-high-school-district-purchasing-procedures.pdf",
+     "read": "once"
+    }
+   ],
+   "waiting": {
+    "passages": 2,
+    "file": "seed/rules/found/gov_ca_anaheim-union-high-school-district.json"
+   },
+   "notes": [],
+   "missing": [
+    "Every dollar limit. This regulation is from 1993 and gives none."
+   ],
+   "law": {
+    "as": "CA school_district",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_ca_foothill-transit",
+   "name": "Foothill Transit",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "CA",
+    "kind": "special_district",
+    "county": "Los Angeles",
+    "metro": "Los Angeles",
+    "people": null
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-25",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Up to $250,000",
+     "from": 0,
+     "needs": "Quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $250,000",
+     "from": 250000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:fht-quotes",
+     "topic": "amount",
+     "text": "Under $250,000, Foothill Transit asks informally for quotes. The page gives no number.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "For procurement of goods and services (excluding public works) under $250,000",
+     "cite": null,
+     "url": "https://www.foothilltransit.org/about-us/working-with-us/procurement",
+     "read": "once"
+    },
+    {
+     "id": "policy:fht-formal",
+     "topic": "amount",
+     "text": "Over $250,000, Foothill Transit takes formal bids or proposals.",
+     "from": 250000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "For procurements for goods and services over $250,000",
+     "cite": null,
+     "url": "https://www.foothilltransit.org/about-us/working-with-us/procurement",
+     "read": "once"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 112076",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Foothill Transit Procurement FAQs",
+     "url": "https://www.foothilltransit.org/about-us/working-with-us/procurement",
+     "dated": null,
+     "saved_as": null,
+     "read": "once"
+    }
+   ],
+   "waiting": {
+    "passages": 2,
+    "file": "seed/rules/found/gov_ca_foothill-transit.json"
+   },
+   "notes": [],
+   "missing": [
+    "The board's approval line, and whether the agency can use co-ops."
+   ],
+   "law": {
+    "as": "CA special_district",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "ca.housing-authority-of-the-city-of-los-angeles",
+   "name": "Housing Authority of the City of Los Angeles",
+   "also_called": [
+    "HACLA"
+   ],
+   "jurisdiction": {
+    "state": "CA",
+    "kind": "special_district",
+    "county": null,
+    "metro": "Los Angeles",
+    "people": null
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-26",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Up to $15,000",
+     "from": 0,
+     "needs": "One quote",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $15,000, up to $350,000",
+     "from": 15000,
+     "needs": "Three quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $350,000",
+     "from": 350000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": "Board of commissioners"
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:hla-one",
+     "topic": "amount",
+     "text": "Up to $15,000, one reasonable written quote is enough.",
+     "from": null,
+     "above": false,
+     "quotes": 1,
+     "approver": null,
+     "quote": "one written quotation need be solicited if the price received is considered reasonable",
+     "cite": null,
+     "url": "https://www.hacla.org/sites/default/files/Hacla%20images/procurement_policy.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:hla-coop",
+     "topic": "contract",
+     "text": "The authority can use a co-op or another government's agreement for everyday goods and services.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "may enter into Federal, State or local intergovernmental agreements or utilize cooperative purchasing",
+     "cite": null,
+     "url": "https://www.hacla.org/sites/default/files/Hacla%20images/procurement_policy.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:hla-three",
+     "topic": "amount",
+     "text": "Over $15,000 and up to $350,000, the authority asks at least three suppliers for quotes.",
+     "from": 15000,
+     "above": true,
+     "quotes": 3,
+     "approver": null,
+     "quote": "no less than three offerors shall be solicited to submit price quotations",
+     "cite": null,
+     "url": "https://www.hacla.org/sites/default/files/Hacla%20images/procurement_policy.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:hla-formal",
+     "topic": "amount",
+     "text": "Over $350,000, the authority takes formal bids or proposals.",
+     "from": 350000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "Purchases above $350,000 must be conducted through an Invitation for Bids (IFB)",
+     "cite": null,
+     "url": "https://www.hacla.org/sites/default/files/2026-05/2026.05.19%20Item%20B7%20-%20Micro%20Purchase%20Threshold.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:hla-board",
+     "topic": "approve",
+     "text": "Over its upper limit for quotes, $350,000, the board of commissioners approves.",
+     "from": 350000,
+     "above": true,
+     "quotes": null,
+     "approver": "Board of commissioners",
+     "quote": "all contracts or commitments of funds that exceed the Simplified Acquisition Threshold.",
+     "cite": null,
+     "url": "https://www.hacla.org/sites/default/files/Hacla%20images/procurement_policy.pdf",
+     "read": "checked"
+    }
+   ],
+   "disagreements": [],
+   "coops": [],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "HACLA Procurement Policy, chapter 109",
+     "url": "https://www.hacla.org/sites/default/files/Hacla%20images/procurement_policy.pdf",
+     "dated": "June 24, 2021",
+     "saved_as": "seed/rules/source/ca-hacla-procurement-policy-chapter-109.pdf",
+     "read": "checked"
+    },
+    {
+     "label": "HACLA board report on the micro-purchase limit",
+     "url": "https://www.hacla.org/sites/default/files/2026-05/2026.05.19%20Item%20B7%20-%20Micro%20Purchase%20Threshold.pdf",
+     "dated": "May 19, 2026",
+     "saved_as": "seed/rules/source/ca-hacla-board-report-on-the-micro-purchase-limit.pdf",
+     "read": "checked"
+    }
+   ],
+   "waiting": {
+    "passages": 7,
+    "file": "seed/rules/found/gov_ca_housing-authority-of-the-city-of-los-angeles.json"
+   },
+   "notes": [
+    "In May 2026 staff asked the board to raise the $15,000 line to $30,000. The copy read was unsigned, so ask whether it passed."
+   ],
+   "missing": [],
+   "law": {
+    "as": "CA special_district",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_ca_los-angeles-county-development-authority",
+   "name": "Los Angeles County Development Authority",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "CA",
+    "kind": "special_district",
+    "county": "Los Angeles",
+    "metro": "Los Angeles",
+    "people": null
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-26",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Any amount",
+     "from": 0,
+     "needs": "Not on file: ask purchasing",
+     "set_by": [],
+     "approver": null
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:cda-coop",
+     "topic": "contract",
+     "text": "The authority has bought on another agency's bid, a University of California contract offered through OMNIA.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "The LACDA intends to utilize the procurement conducted by the UC for building materials and supplies, which is made available to public agencies nationwide through OMNIA Partners.",
+     "cite": null,
+     "url": "https://file.lacounty.gov/SDSInter/bos/supdocs/170483.pdf",
+     "read": "checked"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 195428",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "LACDA board letter on building materials and supplies",
+     "url": "https://file.lacounty.gov/SDSInter/bos/supdocs/170483.pdf",
+     "dated": "July 12, 2022",
+     "saved_as": "research/documents/los-angeles/los-angeles-county-development-authority-board-letter-contract-for-building-materials-and-supplies.pdf",
+     "read": "checked"
+    }
+   ],
+   "waiting": {
+    "passages": 1,
+    "file": "seed/rules/found/gov_ca_los-angeles-county-development-authority.json"
+   },
+   "notes": [],
+   "missing": [
+    "Every dollar limit. They are in a procurement policy that isn't posted."
+   ],
+   "law": {
+    "as": "CA special_district",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_ca_los-angeles-county-metropolitan-transportation-authority",
+   "name": "Los Angeles County Metropolitan Transportation Authority",
+   "also_called": [
+    "LA Metro"
+   ],
+   "jurisdiction": {
+    "state": "CA",
+    "kind": "special_district",
+    "county": "Los Angeles",
+    "metro": "Los Angeles",
+    "people": null
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-25",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Up to $500,000",
+     "from": 0,
+     "needs": "Not on file: ask purchasing",
+     "set_by": [],
+     "approver": null
+    },
+    {
+     "amount": "Over $500,000",
+     "from": 500000,
+     "needs": "Not on file: ask purchasing",
+     "set_by": [],
+     "approver": "Board of directors"
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:lam-small",
+     "topic": "amount",
+     "text": "Up to $3,000, or the amount state law sets, a purchase is a micro-purchase.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Micro Purchase Limit -$3,000 or as otherwise set forth in the Public Utility Code.",
+     "cite": null,
+     "url": "https://libraryarchives.metro.net/DB_Attachments/BP-Links/policy-2012-03-22-acquisition-policy.pdf",
+     "read": "once"
+    },
+    {
+     "id": "policy:lam-board",
+     "topic": "approve",
+     "text": "The chief executive awards most contracts up to $500,000. Above that, the board approves.",
+     "from": 500000,
+     "above": true,
+     "quotes": null,
+     "approver": "Board of directors",
+     "quote": "All other contract awards to $500K",
+     "cite": null,
+     "url": "https://libraryarchives.metro.net/DB_Attachments/BP-Links/policy-2012-03-22-acquisition-policy.pdf",
+     "read": "once"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 150152",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "LA Metro Acquisition Policy ACQ-1",
+     "url": "https://libraryarchives.metro.net/DB_Attachments/BP-Links/policy-2012-03-22-acquisition-policy.pdf",
+     "dated": "March 22, 2012",
+     "saved_as": null,
+     "read": "once"
+    },
+    {
+     "label": "Another page to save by hand",
+     "url": "https://boardarchives.metro.net/Items/2010/01_January/20100121EMACItem41.pdf",
+     "dated": null,
+     "saved_as": null,
+     "read": "not_opened"
+    },
+    {
+     "label": "Another page to save by hand",
+     "url": "https://thesource.metro.net/big-news-for-small-businesses-metro-simplifies-prequalification-rules-for-certain-contracts/",
+     "dated": null,
+     "saved_as": null,
+     "read": "not_opened"
+    }
+   ],
+   "waiting": {
+    "passages": 5,
+    "file": "seed/rules/found/gov_ca_los-angeles-county-metropolitan-transportation-authority.json"
+   },
+   "notes": [],
+   "missing": [
+    "A current policy. This one is from 2012, and state law and the board have probably changed its figures.",
+    "The exact words on where formal bids start. The research reads about $100,000 for goods and services.",
+    "Whether Metro can use co-ops.",
+    "Another page to save by hand. Save by hand. Found by search, not read. The site's reader rules were not checked",
+    "Another page to save by hand. Save by hand. Found by search, not read. The site's reader rules were not checked"
+   ],
+   "law": {
+    "as": "CA special_district",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_ca_los-angeles-county-sanitation-districts",
+   "name": "Los Angeles County Sanitation Districts",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "CA",
+    "kind": "special_district",
+    "county": "Los Angeles",
+    "metro": "Los Angeles",
+    "people": null
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-25",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Up to $5,000",
+     "from": 0,
+     "needs": "No quotes needed",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $5,000, up to $50,000",
+     "from": 5000,
+     "needs": "Three quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $50,000, up to $100,000",
+     "from": 50000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $100,000",
+     "from": 100000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": "Board of directors"
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:lsd-small",
+     "topic": "amount",
+     "text": "Up to $5,000, the purchasing agent decides the steps.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "procedures that the Purchasing Agent deems appropriate",
+     "cite": null,
+     "url": "https://lacsd.org/home/showpublisheddocument/12916/638567209046500000",
+     "read": "once"
+    },
+    {
+     "id": "policy:lsd-coop",
+     "topic": "contract",
+     "text": "The districts can use a price from an existing government co-op or contract.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "available through an existing governmental purchasing cooperative",
+     "cite": null,
+     "url": "https://lacsd.org/home/showpublisheddocument/12916/638567209046500000",
+     "read": "once"
+    },
+    {
+     "id": "policy:lsd-three",
+     "topic": "amount",
+     "text": "Over $5,000 and up to $50,000, the districts ask at least three suppliers.",
+     "from": 5000,
+     "above": true,
+     "quotes": 3,
+     "approver": null,
+     "quote": "shall solicit bids or proposals from a minimum of three vendors, if available",
+     "cite": null,
+     "url": "https://lacsd.org/home/showpublisheddocument/12916/638567209046500000",
+     "read": "once"
+    },
+    {
+     "id": "policy:lsd-formal",
+     "topic": "amount",
+     "text": "Over $50,000, the districts take formal bids or proposals.",
+     "from": 50000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "solicit bids or proposals by formal invitation",
+     "cite": null,
+     "url": "https://lacsd.org/home/showpublisheddocument/12916/638567209046500000",
+     "read": "once"
+    },
+    {
+     "id": "policy:lsd-board",
+     "topic": "approve",
+     "text": "The board approves purchases over $100,000.",
+     "from": 100000,
+     "above": true,
+     "quotes": null,
+     "approver": "Board of directors",
+     "quote": "Board approval shall be obtained before any purchase order is issued",
+     "cite": null,
+     "url": "https://lacsd.org/home/showpublisheddocument/12916/638567209046500000",
+     "read": "once"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 41683",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Los Angeles County Sanitation Districts Purchasing Policy",
+     "url": "https://lacsd.org/home/showpublisheddocument/12916/638567209046500000",
+     "dated": "April 2024",
+     "saved_as": "research/documents/los-angeles/los-angeles-county-sanitation-districts-purchasing-policy.pdf",
+     "read": "once"
+    }
+   ],
+   "waiting": {
+    "passages": 6,
+    "file": "seed/rules/found/gov_ca_los-angeles-county-sanitation-districts.json"
+   },
+   "notes": [],
+   "missing": [],
+   "law": {
+    "as": "CA special_district",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_ca_los-angeles-department-of-water-and-power",
+   "name": "Los Angeles Department of Water and Power",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "CA",
+    "kind": "special_district",
+    "county": "Los Angeles",
+    "metro": "Los Angeles",
+    "people": null
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-25",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Any amount",
+     "from": 0,
+     "needs": "Not on file: ask purchasing",
+     "set_by": [],
+     "approver": "Director of supply chain services"
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:dwp-director",
+     "topic": "approve",
+     "text": "Only the director of supply chain services or the board can commit the department to buy.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "Director of supply chain services",
+     "quote": "Only the Director of Supply Chain Services or an action of the Board of Water and Power Commissioners",
+     "cite": null,
+     "url": "https://www.ladwp.com/doing-business-ladwp/vendors-and-bidders/overview-procurement-process",
+     "read": "once"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 227519",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "LADWP Overview of the Procurement Process",
+     "url": "https://www.ladwp.com/doing-business-ladwp/vendors-and-bidders/overview-procurement-process",
+     "dated": null,
+     "saved_as": "research/documents/los-angeles/los-angeles-department-of-water-and-power-overview-of-the-procurement-process.html",
+     "read": "once"
+    }
+   ],
+   "waiting": {
+    "passages": 1,
+    "file": "seed/rules/found/gov_ca_los-angeles-department-of-water-and-power.json"
+   },
+   "notes": [],
+   "missing": [
+    "Every dollar limit, and whether the department can use co-ops."
+   ],
+   "law": {
+    "as": "CA special_district",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_ca_metropolitan-water-district-of-southern-california",
+   "name": "Metropolitan Water District of Southern California",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "CA",
+    "kind": "special_district",
+    "county": "Los Angeles",
+    "metro": "Los Angeles",
+    "people": null
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-25",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Under $75,000",
+     "from": 0,
+     "needs": "Not on file: ask purchasing",
+     "set_by": [],
+     "approver": null
+    },
+    {
+     "amount": "$75,000 or more",
+     "from": 75000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:mwd-formal",
+     "topic": "amount",
+     "text": "At $75,000 or more, the district uses a competitive method.",
+     "from": 75000,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "in the amount of $75,000 or more shall be made upon a competitive procurement method",
+     "cite": null,
+     "url": "https://bda.mwdh2o.com/Board%20Archives/2020/03%20-%20March/Letters/03102020%20BOD%208-6%20B-L.pdf",
+     "read": "once"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 29877",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Metropolitan Water District board letter 8-6",
+     "url": "https://bda.mwdh2o.com/Board%20Archives/2020/03%20-%20March/Letters/03102020%20BOD%208-6%20B-L.pdf",
+     "dated": "March 10, 2020",
+     "saved_as": null,
+     "read": "once"
+    },
+    {
+     "label": "Another page to save by hand",
+     "url": "https://www-admin.mwdh2o.com/media/tkgnqi2j/20241120-mwd-admin_code.pdf",
+     "dated": null,
+     "saved_as": null,
+     "read": "not_opened"
+    },
+    {
+     "label": "Another page to save by hand",
+     "url": "https://www-admin.mwdh2o.com/media/a1vjxdyf/06112024-gm-page-purchasing-report.pdf",
+     "dated": null,
+     "saved_as": null,
+     "read": "not_opened"
+    },
+    {
+     "label": "Another page to save by hand",
+     "url": "https://www.mwdh2o.com:443/media/11779/protestprocedures.pdf",
+     "dated": null,
+     "saved_as": null,
+     "read": "not_opened"
+    }
+   ],
+   "waiting": {
+    "passages": 4,
+    "file": "seed/rules/found/gov_ca_metropolitan-water-district-of-southern-california.json"
+   },
+   "notes": [],
+   "missing": [
+    "The current administrative code, from November 2024, on a site closed to automated readers.",
+    "Quotes for smaller purchases, the board's approval line, and co-ops.",
+    "Another page to save by hand. fetch tool says robots.txt disallows the page",
+    "Another page to save by hand. Save by hand. Fetch tool says robots.txt disallows the page",
+    "Another page to save by hand. Save by hand. Fetch tool says robots.txt disallows the page"
+   ],
+   "law": {
+    "as": "CA special_district",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_ca_orange-county-fire-authority",
+   "name": "Orange County Fire Authority",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "CA",
+    "kind": "special_district",
+    "county": "Out of State",
+    "metro": "Los Angeles",
+    "people": null
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-25",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Under $10,000",
+     "from": 0,
+     "needs": "One quote",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "From $10,000, up to $50,000",
+     "from": 10000,
+     "needs": "Three quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $50,000, up to $200,000",
+     "from": 50000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $200,000",
+     "from": 200000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": "Board of directors"
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:ofa-one",
+     "topic": "amount",
+     "text": "Under $10,000, one fair written quote is enough.",
+     "from": null,
+     "above": false,
+     "quotes": 1,
+     "approver": null,
+     "quote": "competitive written quotes from multiple sources are not required.",
+     "cite": null,
+     "url": "https://ocfa.org/Uploads/Purchasing/OCFA%20Procurement%20Policy.pdf",
+     "read": "once"
+    },
+    {
+     "id": "policy:ofa-coop",
+     "topic": "contract",
+     "text": "The authority can use co-ops. A larger one goes to its executive committee.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "must be approved by the Executive Committee prior to award.",
+     "cite": null,
+     "url": "https://ocfa.org/Uploads/Purchasing/OCFA%20Procurement%20Policy.pdf",
+     "read": "once"
+    },
+    {
+     "id": "policy:ofa-three",
+     "topic": "amount",
+     "text": "From $10,000 to $50,000, the authority asks at least three suppliers when practical.",
+     "from": 10000,
+     "above": false,
+     "quotes": 3,
+     "approver": null,
+     "quote": "Whenever practicable, no less than three (3) suppliers must be notified of the RFQ.",
+     "cite": null,
+     "url": "https://ocfa.org/Uploads/Purchasing/OCFA%20Procurement%20Policy.pdf",
+     "read": "once"
+    },
+    {
+     "id": "policy:ofa-formal",
+     "topic": "amount",
+     "text": "Over $50,000, the authority takes formal competitive offers.",
+     "from": 50000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "a formal competitive solicitation process.",
+     "cite": null,
+     "url": "https://ocfa.org/Uploads/Purchasing/OCFA%20Procurement%20Policy.pdf",
+     "read": "once"
+    },
+    {
+     "id": "policy:ofa-board",
+     "topic": "approve",
+     "text": "The board approves contracts over $200,000.",
+     "from": 200000,
+     "above": true,
+     "quotes": null,
+     "approver": "Board of directors",
+     "quote": "if the contract exceeds $200,000.",
+     "cite": null,
+     "url": "https://ocfa.org/Uploads/Purchasing/OCFA%20Procurement%20Policy.pdf",
+     "read": "once"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 47104",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "HGACBuy",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the HGACBuy member list",
+       "url": "https://www.hgacbuy.org",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Orange County Fire Authority Procurement Policy",
+     "url": "https://ocfa.org/Uploads/Purchasing/OCFA%20Procurement%20Policy.pdf",
+     "dated": "September 22, 2021",
+     "saved_as": null,
+     "read": "once"
+    }
+   ],
+   "waiting": {
+    "passages": 7,
+    "file": "seed/rules/found/gov_ca_orange-county-fire-authority.json"
+   },
+   "notes": [],
+   "missing": [],
+   "law": {
+    "as": "CA special_district",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_ca_orange-county-transportation-authority",
+   "name": "Orange County Transportation Authority",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "CA",
+    "kind": "special_district",
+    "county": "Orange",
+    "metro": "Los Angeles",
+    "people": null
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-25",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Up to $5,000",
+     "from": 0,
+     "needs": "No quotes needed",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $5,000, up to $100,000",
+     "from": 5000,
+     "needs": "Quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $100,000, up to $500,000",
+     "from": 100000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $500,000",
+     "from": 500000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": "Board of directors"
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:octa-small",
+     "topic": "amount",
+     "text": "Up to $5,000, a purchase is a micro-purchase. Staff may still be asked for quotes.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "A Micro-Purchase is an informal method of procuring goods and services with a value of $5,000 or under.",
+     "cite": null,
+     "url": "https://cammnet.octa.net/files/OCTA CAMM Procurement Policy Manual.pdf",
+     "read": "once"
+    },
+    {
+     "id": "policy:octa-coop",
+     "topic": "contract",
+     "text": "The authority can buy from another public agency's contract.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "CAMM will make the determination to purchase goods and services from other public agencies",
+     "cite": null,
+     "url": "https://cammnet.octa.net/files/OCTA CAMM Procurement Policy Manual.pdf",
+     "read": "once"
+    },
+    {
+     "id": "policy:octa-quotes",
+     "topic": "amount",
+     "text": "Over $5,000 and up to $100,000, the authority can ask for quotes. The manual's quoted words give no number.",
+     "from": 5000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "For those purchases of $5,001 to $100,000, the Request for Quotes (RFQ) process may be used.",
+     "cite": null,
+     "url": "https://cammnet.octa.net/files/OCTA CAMM Procurement Policy Manual.pdf",
+     "read": "once"
+    },
+    {
+     "id": "policy:octa-formal",
+     "topic": "amount",
+     "text": "Over $100,000, where its quote process ends, the authority takes sealed bids or proposals.",
+     "from": 100000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "For those purchases of $5,001 to $100,000, the Request for Quotes (RFQ) process may be used.",
+     "cite": null,
+     "url": "https://cammnet.octa.net/files/OCTA CAMM Procurement Policy Manual.pdf",
+     "read": "once"
+    },
+    {
+     "id": "policy:octa-board",
+     "topic": "approve",
+     "text": "The board approves every purchase over $500,000.",
+     "from": 500000,
+     "above": true,
+     "quotes": null,
+     "approver": "Board of directors",
+     "quote": "All procurements that exceed, or will exceed, $500,000 require approval by the Authority's Board of Directors.",
+     "cite": null,
+     "url": "https://cammnet.octa.net/files/OCTA CAMM Procurement Policy Manual.pdf",
+     "read": "once"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 109519",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "OCTA CAMM Procurement Policy Manual, revision 21",
+     "url": "https://cammnet.octa.net/files/OCTA CAMM Procurement Policy Manual.pdf",
+     "dated": "May 2026",
+     "saved_as": "research/documents/los-angeles/orange-county-transportation-authority-camm-procurement-policy-manual.pdf",
+     "read": "once"
+    },
+    {
+     "label": "Purchasing card policy",
+     "url": "https://octa.net/pdf/IntAud-12-04-24-Purchasing-Cards-Internal-Audit-Report-25-505.pdf",
+     "dated": null,
+     "saved_as": null,
+     "read": "not_opened"
+    },
+    {
+     "label": "Another page to save by hand",
+     "url": "https://legacy.cityofirvine.org/civica/filebank/blobdload.asp?BlobID=16203",
+     "dated": null,
+     "saved_as": null,
+     "read": "not_opened"
+    }
+   ],
+   "waiting": {
+    "passages": 8,
+    "file": "seed/rules/found/gov_ca_orange-county-transportation-authority.json"
+   },
+   "notes": [],
+   "missing": [
+    "Purchasing card policy. Save by hand. Found by search, not read. The site's reader rules were not checked",
+    "Another page to save by hand. Save by hand. Found by search, not read. Site rules could not be read or bar it (unreachable)"
+   ],
+   "law": {
+    "as": "CA special_district",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_ca_port-of-los-angeles",
+   "name": "Port of Los Angeles",
+   "also_called": [
+    "Los Angeles Harbor Department"
+   ],
+   "jurisdiction": {
+    "state": "CA",
+    "kind": "special_district",
+    "county": "Los Angeles",
+    "metro": "Los Angeles",
+    "people": null
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-25",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Up to $150,000",
+     "from": 0,
+     "needs": "Not on file: ask purchasing",
+     "set_by": [],
+     "approver": null
+    },
+    {
+     "amount": "Over $150,000",
+     "from": 150000,
+     "needs": "Not on file: ask purchasing",
+     "set_by": [],
+     "approver": "Board of Harbor Commissioners"
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:pola-board",
+     "topic": "approve",
+     "text": "The executive director signs up to $150,000 a year. Above that, the harbor commission approves.",
+     "from": 150000,
+     "above": true,
+     "quotes": null,
+     "approver": "Board of Harbor Commissioners",
+     "quote": "provided that the value of any such contracts do not exceed $150,000 annually or per change order.",
+     "cite": null,
+     "url": "https://kentico.portoflosangeles.org/getmedia/b701710c-cc06-44b8-b087-34fe7a09072e/Item-1_Executive-Office_Revise-the-Contract-Authority-of-the-Executive-Director_Board-Report",
+     "read": "once"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 241285",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Port of Los Angeles report on contract authority",
+     "url": "https://kentico.portoflosangeles.org/getmedia/b701710c-cc06-44b8-b087-34fe7a09072e/Item-1_Executive-Office_Revise-the-Contract-Authority-of-the-Executive-Director_Board-Report",
+     "dated": "April 5, 2023",
+     "saved_as": null,
+     "read": "once"
+    }
+   ],
+   "waiting": {
+    "passages": 1,
+    "file": "seed/rules/found/gov_ca_port-of-los-angeles.json"
+   },
+   "notes": [],
+   "missing": [
+    "Whether the commission passed this. It is a staff request from 2023.",
+    "Quotes and formal bids. The port is a city department, and the city's rules on those weren't found either."
+   ],
+   "law": {
+    "as": "CA special_district",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_ca_southern-california-association-of-governments",
+   "name": "Southern California Association of Governments (SCAG)",
+   "also_called": [
+    "Southern California Association of Governments"
+   ],
+   "jurisdiction": {
+    "state": "CA",
+    "kind": "special_district",
+    "county": "Los Angeles",
+    "metro": "Los Angeles",
+    "people": null
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-26",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Up to $10,000",
+     "from": 0,
+     "needs": "No quotes needed",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $10,000, under $50,000",
+     "from": 10000,
+     "needs": "Three quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "From $50,000, under $200,000",
+     "from": 50000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "$200,000 or more",
+     "from": 200000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": "Regional council"
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:scg-small",
+     "topic": "amount",
+     "text": "Up to $10,000, no quotes are needed if the price is fair.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Purchase under the Micro Purchase threshold may be made without obtaining competitive quotes",
+     "cite": null,
+     "url": "https://sp.scag.ca.gov/sites/default/files/2024-09/contracts_manual.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:scg-three",
+     "topic": "amount",
+     "text": "Over $10,000 and under $50,000, the association runs an informal solicitation and tries for three quotes.",
+     "from": 10000,
+     "above": true,
+     "quotes": 3,
+     "approver": null,
+     "quote": "Purchases greater than $10,000 but less than $50,000 require an Informal Solicitation",
+     "cite": null,
+     "url": "https://sp.scag.ca.gov/sites/default/files/2024-09/contracts_manual.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:scg-formal",
+     "topic": "amount",
+     "text": "At $50,000 or more, the association runs a formal solicitation.",
+     "from": 50000,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "is required for procurements $50,000 or greater.",
+     "cite": null,
+     "url": "https://sp.scag.ca.gov/sites/default/files/2024-09/contracts_manual.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:scg-council",
+     "topic": "approve",
+     "text": "The association's committee and regional council approve consultant agreements of $200,000 or more.",
+     "from": 200000,
+     "above": false,
+     "quotes": null,
+     "approver": "Regional council",
+     "quote": "Any SCAG consultant agreement valued at or above $200,000 must be approved in advance (prior to execution of the contract) by the SCAG Executive Administration Committee and the SCAG Regional Council",
+     "cite": null,
+     "url": "https://sp.scag.ca.gov/sites/default/files/2024-09/contracts_manual.pdf",
+     "read": "checked"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 28716",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "SCAG Contracts Manual",
+     "url": "https://sp.scag.ca.gov/sites/default/files/2024-09/contracts_manual.pdf",
+     "dated": "July 2021",
+     "saved_as": "research/documents/los-angeles/southern-california-association-of-governments-sca-contracts-manual.pdf",
+     "read": "checked"
+    },
+    {
+     "label": "Another page to save by hand",
+     "url": "https://ftip.scag.ca.gov/sites/default/files/2024-09/contracts_manual.pdf",
+     "dated": null,
+     "saved_as": "research/documents/los-angeles/southern-california-association-of-governments-sca-contracts-manual.pdf",
+     "read": "not_opened"
+    }
+   ],
+   "waiting": {
+    "passages": 7,
+    "file": "seed/rules/found/gov_ca_southern-california-association-of-governments.json"
+   },
+   "notes": [],
+   "missing": [
+    "The exact words on using another agency's agreement, in section 7.4.",
+    "Another page to save by hand. Save by hand. Found by search, not read. The site's reader rules were not checked"
+   ],
+   "law": {
+    "as": "CA special_district",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_ca_southern-california-regional-rail-authority-metrolink",
+   "name": "Southern California Regional Rail Authority",
+   "also_called": [
+    "Metrolink",
+    "Southern California Regional Rail Authority/MetroLink"
+   ],
+   "jurisdiction": {
+    "state": "CA",
+    "kind": "special_district",
+    "county": "Los Angeles",
+    "metro": "Los Angeles",
+    "people": null
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-26",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Up to $10,000",
+     "from": 0,
+     "needs": "No quotes needed",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $10,000, up to $25,000",
+     "from": 10000,
+     "needs": "Three quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $25,000, up to $500,000",
+     "from": 25000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $500,000",
+     "from": 500000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": "Board of directors"
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:mlk-small",
+     "topic": "amount",
+     "text": "Up to $10,000, no competition is needed. The price has to be fair.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Purchases for $10,000 or below, defined as “Micro Purchases,” need not be awarded competitively",
+     "cite": null,
+     "url": "https://metrolinktrains.com/globalassets/about/dbe/contract-documents/procurement-and-contracting-policies-rev-2026-04-01.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:mlk-coop",
+     "topic": "contract",
+     "text": "Metrolink can use state co-op programs and other agencies' contracts.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Joint procurement, state cooperative purchasing programs, “piggybacking”, and assignment of existing contract rights with other public agencies may be used when consistent with applicable federal, state, and local statutory or grant requirements.",
+     "cite": null,
+     "url": "https://metrolinktrains.com/globalassets/about/dbe/contract-documents/procurement-and-contracting-policies-rev-2026-04-01.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:mlk-three",
+     "topic": "amount",
+     "text": "Over $10,000 and up to $25,000, Metrolink gets written quotes from at least three suppliers.",
+     "from": 10000,
+     "above": true,
+     "quotes": 3,
+     "approver": null,
+     "quote": "Purchases between $10,001 and $25,000, defined as “Small Dollar Purchases,” should be procured competitively through written price quotations or proposals, via e-mail, obtained from a minimum of three vendors.",
+     "cite": null,
+     "url": "https://metrolinktrains.com/globalassets/about/dbe/contract-documents/procurement-and-contracting-policies-rev-2026-04-01.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:mlk-formal",
+     "topic": "amount",
+     "text": "Over $25,000, Metrolink takes sealed bids for goods and proposals for services.",
+     "from": 25000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "competitive bidding process will be used pursuant to Public Utilities Code 130232 to purchase all supplies, equipment, and materials, and the construction of all facilities and other public works, when the expenditure required exceeds $25,000.",
+     "cite": null,
+     "url": "https://metrolinktrains.com/globalassets/about/dbe/contract-documents/procurement-and-contracting-policies-rev-2026-04-01.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:mlk-board",
+     "topic": "approve",
+     "text": "The board approves contracts over $500,000.",
+     "from": 500000,
+     "above": true,
+     "quotes": null,
+     "approver": "Board of directors",
+     "quote": "The Board will approve the award of all agreements, leases, options, amendments, or change orders for equipment, supplies, materials, services or construction when the total contract amount exceeds $500,000",
+     "cite": null,
+     "url": "https://metrolinktrains.com/globalassets/about/dbe/contract-documents/procurement-and-contracting-policies-rev-2026-04-01.pdf",
+     "read": "checked"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 28713",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Metrolink Procurement and Contracting Policies",
+     "url": "https://metrolinktrains.com/globalassets/about/dbe/contract-documents/procurement-and-contracting-policies-rev-2026-04-01.pdf",
+     "dated": "April 1, 2026",
+     "saved_as": "research/documents/los-angeles/metrolink-southern-california-regional-rail-author-procurement-and-contracting-policies.pdf",
+     "read": "checked"
+    }
+   ],
+   "waiting": {
+    "passages": 7,
+    "file": "seed/rules/found/gov_ca_southern-california-regional-rail-authority.json"
+   },
+   "notes": [],
+   "missing": [],
+   "law": {
+    "as": "CA special_district",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_ca_coast-community-college-district",
+   "name": "Coast Community College District",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "CA",
+    "kind": "higher_education",
+    "county": "Orange",
+    "metro": "Los Angeles",
+    "people": 43081
+   },
+   "local": {
+    "status": "checking",
+    "read_on": null,
+    "looked_on": "2026-12-25",
+    "found": "The page says formal bids are used over the bid limits and doesn't give them."
+   },
+   "limits": [
+    {
+     "amount": "Up to $119,100",
+     "from": 0,
+     "needs": "No state bid",
+     "set_by": [
+      "state"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $119,100",
+     "from": 119100,
+     "needs": "A formal bid",
+     "set_by": [
+      "state"
+     ],
+     "approver": null
+    }
+   ],
+   "local_rules": [],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 798",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "Choice Partners",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Choice Partners member table",
+       "url": "https://www.choicepartners.org/view-members/",
+       "as_of": "2026-11-14"
+      }
+     }
+    },
+    {
+     "name": "E&I Cooperative Services",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the E&I member directory",
+       "url": "https://www.eandi.org/member-center/member-locator/",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Purchasing",
+     "url": "https://www.cccd.edu/purchasing",
+     "dated": "",
+     "saved_as": "research/documents/los-angeles/coast-community-college-district-purchasing.html",
+     "read": "once"
+    },
+    {
+     "label": "Another page to save by hand",
+     "url": "https://documents.cccd.edu/Board%20of%20Trustees/Administrative%20Procedures/AP_6350_Contracts_Relating_to_Construction.pdf",
+     "dated": null,
+     "saved_as": "research/documents/los-angeles/coast-community-college-district-ap-6350-contracts-relating-to-construction.pdf",
+     "read": "not_opened"
+    },
+    {
+     "label": "Another page to save by hand",
+     "url": "https://documents.cccd.edu/Administrative%20Services/Purchasing/PlanetBidsVendorGuide.pdf",
+     "dated": null,
+     "saved_as": "research/documents/los-angeles/coast-community-college-district-planetbids-vendor-guide.pdf",
+     "read": "not_opened"
+    }
+   ],
+   "waiting": {
+    "passages": 1,
+    "file": "seed/rules/found/gov_ca_coast-community-college-district.json"
+   },
+   "notes": [],
+   "missing": [
+    "Coast Community College District's purchasing page. The page says formal bids are used over the bid limits and doesn't give them.",
+    "The law that set it up, and its board's rules. Nothing turned up on the agency's own site or in its published code.",
+    "Who can sign and approve, by amount. Nothing turned up on the agency's own site or in its published code.",
+    "The vote or agreement to use each co-op. Nothing turned up on the agency's own site or in its published code.",
+    "Rules for spending federal grants. Nothing turned up on the agency's own site or in its published code.",
+    "Purchasing card policy. Nothing turned up on the agency's own site or in its published code.",
+    "Another page to save by hand. Save by hand. Found by search, not read. The site's reader rules were not checked",
+    "Another page to save by hand. Save by hand. Found by search, not read. The site's reader rules were not checked"
+   ],
+   "law": {
+    "as": "CA higher_education",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_ca_rancho-santiago-community-college-district",
+   "name": "Rancho Santiago Community College District",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "CA",
+    "kind": "higher_education",
+    "county": "Orange",
+    "metro": "Los Angeles",
+    "people": 34030
+   },
+   "local": {
+    "status": "not_found",
+    "read_on": null,
+    "looked_on": "2026-12-25",
+    "found": "A one-page sheet of limits dated January 5, 2026 is posted for a person to save. It couldn't be opened."
+   },
+   "limits": [
+    {
+     "amount": "Up to $119,100",
+     "from": 0,
+     "needs": "No state bid",
+     "set_by": [
+      "state"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $119,100",
+     "from": 119100,
+     "needs": "A formal bid",
+     "set_by": [
+      "state"
+     ],
+     "approver": null
+    }
+   ],
+   "local_rules": [],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 204197",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "E&I Cooperative Services",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the E&I member directory",
+       "url": "https://www.eandi.org/member-center/member-locator/",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Its purchasing page",
+     "url": "https://rsccd.edu/employee/uploads/business-services/purchasing-services/documents/Dollar_Amount_Limitations_For_Procurement_1-05-2026.pdf",
+     "dated": null,
+     "saved_as": null,
+     "read": "not_opened"
+    }
+   ],
+   "waiting": null,
+   "notes": [],
+   "missing": [
+    "Rancho Santiago Community College District's purchasing page. A one-page sheet of limits dated January 5, 2026 is posted for a person to save. It couldn't be opened.",
+    "The law that set it up, and its board's rules. Nothing turned up on the agency's own site or in its published code.",
+    "Who can sign and approve, by amount. Nothing turned up on the agency's own site or in its published code.",
+    "The vote or agreement to use each co-op. Nothing turned up on the agency's own site or in its published code.",
+    "Rules for spending federal grants. Nothing turned up on the agency's own site or in its published code.",
+    "Purchasing card policy. Nothing turned up on the agency's own site or in its published code."
+   ],
+   "law": {
+    "as": "CA higher_education",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "ca.long-beach-transit",
+   "name": "Long Beach Transit",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "CA",
+    "kind": "special_district",
+    "county": null,
+    "metro": "Los Angeles",
+    "people": null
+   },
+   "local": {
+    "status": "not_found",
+    "read_on": null,
+    "looked_on": "2026-12-25",
+    "found": "Board packets were found, and no purchasing policy."
+   },
+   "limits": null,
+   "local_rules": [],
+   "disagreements": [],
+   "coops": [],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Its purchasing page",
+     "url": "https://ridelbt.com/wp-content/uploads/2026/04/03-26-26-Board-Packet.pdf",
+     "dated": null,
+     "saved_as": "research/documents/los-angeles/long-beach-transit-board-packet-march-26-2026.pdf",
+     "read": "not_opened"
+    }
+   ],
+   "waiting": null,
+   "notes": [],
+   "missing": [
+    "Long Beach Transit's purchasing page. Board packets were found, and no purchasing policy.",
+    "Purchasing policy or manual",
+    "The law that set it up, and its board's rules",
+    "Who can sign and approve, by amount",
+    "The vote or agreement to use each co-op",
+    "Rules for spending federal grants",
+    "Purchasing card policy"
+   ],
+   "law": {
+    "as": "CA special_district",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  }
+ ]
+}

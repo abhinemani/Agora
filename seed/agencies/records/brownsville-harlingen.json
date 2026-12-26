@@ -1,0 +1,387 @@
+{
+ "metro": "Brownsville–Harlingen",
+ "agencies": [
+  {
+   "id": "gov_tx_cameron-county",
+   "name": "Cameron County",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "TX",
+    "kind": "county",
+    "county": "Cameron",
+    "metro": "Brownsville–Harlingen",
+    "people": 431874
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-26",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Up to $100,000",
+     "from": 0,
+     "needs": "Not on file: ask purchasing",
+     "set_by": [],
+     "approver": null
+    },
+    {
+     "amount": "Over $100,000",
+     "from": 100000,
+     "needs": "A formal bid",
+     "set_by": [
+      "state"
+     ],
+     "approver": null
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:cmn-federal",
+     "topic": "amount",
+     "text": "With federal money, the county gets three written quotes from $500, takes them to the Commissioners Court from $15,000, and takes sealed bids at $25,000 or more.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Sealed Formal Bids= $25,000 and more unless exception applies",
+     "cite": null,
+     "url": "https://cameroncountytx.gov/wp-content/uploads/2022/10/12-Procurement-Subject-to-Federal-Funding-Revised.pdf",
+     "read": "once"
+    },
+    {
+     "id": "policy:cmn-coop",
+     "topic": "contract",
+     "text": "With federal money, the county can make agreements with other governments for shared goods and services.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "may enter into state and local intergovernmental agreement",
+     "cite": null,
+     "url": "https://cameroncountytx.gov/wp-content/uploads/2022/10/12-Procurement-Subject-to-Federal-Funding-Revised.pdf",
+     "read": "once"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 40277",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "BuyBoard",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the BuyBoard Texas member list",
+       "url": "https://app.buyboard.com/Reports/CurrentCustomers_TX.pdf",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "HGACBuy",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the HGACBuy member list",
+       "url": "https://www.hgacbuy.org",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "Choice Partners",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Choice Partners member table",
+       "url": "https://www.choicepartners.org/view-members/",
+       "as_of": "2026-11-14"
+      }
+     }
+    },
+    {
+     "name": "1GPA",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the 1GPA member list, an old copy",
+       "url": "https://1gpa.org/about-us/faq/",
+       "as_of": "2023-08-28"
+      }
+     }
+    },
+    {
+     "name": "Tarrant County Cooperative Purchasing Program",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Tarrant County list of participating entities as \"Cameron County\"",
+       "url": "https://www.tarrantcountytx.gov/content/dam/main/purchasing/Cooperative_Purchasing/ParticipatingEntities.pdf",
+       "as_of": "2026-11"
+      }
+     }
+    },
+    {
+     "name": "Texas DIR contracts",
+     "facts": {
+      "bought": {
+       "status": "yes",
+       "proof": "Suppliers reported $3,272,649 of sales to it, September 2025 to September 2026",
+       "url": "https://data.texas.gov/resource/a743-wj72.json",
+       "as_of": "2026-09"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Cameron County Purchasing Manual, section XII, Procurements Subject to Federal Funding",
+     "url": "https://cameroncountytx.gov/wp-content/uploads/2022/10/12-Procurement-Subject-to-Federal-Funding-Revised.pdf",
+     "dated": "October 2022",
+     "saved_as": "research/documents/brownsville-harlingen/cameron-county-purchasing-manual-section-xii-procurements-subject-to-federal-funding.pdf",
+     "read": "once"
+    }
+   ],
+   "waiting": null,
+   "notes": [],
+   "missing": [
+    "The county's general amounts, which are in other sections of its manual.",
+    "Who approves a purchase without federal money."
+   ],
+   "law": {
+    "as": "TX county",
+    "state": {
+     "more": [],
+     "not": [
+      "route:txk-golf"
+     ]
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_tx_brownsville",
+   "name": "City of Brownsville",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "TX",
+    "kind": "municipality",
+    "county": "Cameron",
+    "metro": "Brownsville–Harlingen",
+    "people": 191967
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-26",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Under $3,000",
+     "from": 0,
+     "needs": "One quote",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "From $3,000, up to $100,000",
+     "from": 3000,
+     "needs": "Three quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $100,000",
+     "from": 100000,
+     "needs": "A formal bid",
+     "set_by": [
+      "state",
+      "local"
+     ],
+     "approver": "City Commission"
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:bro-one",
+     "topic": "amount",
+     "text": "Under $3,000, one quote is generally enough.",
+     "from": null,
+     "above": false,
+     "quotes": 1,
+     "approver": null,
+     "quote": "A single quote is generally sufficient.",
+     "cite": null,
+     "url": "https://www.brownsvilletx.gov/2230/Doing-Business-With-the-City",
+     "read": "once"
+    },
+    {
+     "id": "policy:bro-coop",
+     "topic": "contract",
+     "text": "The city can use co-ops and interlocal contracts.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "The City may utilize cooperative purchasing agreements and interlocal contracts.",
+     "cite": null,
+     "url": "https://www.brownsvilletx.gov/2230/Doing-Business-With-the-City",
+     "read": "once"
+    },
+    {
+     "id": "policy:bro-three",
+     "topic": "amount",
+     "text": "From $3,000 to $100,000, the city gets at least three written quotes.",
+     "from": 3000,
+     "above": false,
+     "quotes": 3,
+     "approver": null,
+     "quote": "A minimum of three (3) written quotes is required, unless exempt under §252.022.",
+     "cite": null,
+     "url": "https://www.brownsvilletx.gov/2230/Doing-Business-With-the-City",
+     "read": "once"
+    },
+    {
+     "id": "policy:bro-formal",
+     "topic": "amount",
+     "text": "Over $100,000, the city takes sealed bids, proposals or qualifications.",
+     "from": 100000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "Competitive sealed bids, competitive sealed proposals, or qualifications are required unless a statutory exemption applies.",
+     "cite": null,
+     "url": "https://www.brownsvilletx.gov/2230/Doing-Business-With-the-City",
+     "read": "once"
+    },
+    {
+     "id": "policy:bro-commission",
+     "topic": "approve",
+     "text": "The City Commission approves contracts over $100,000.",
+     "from": 100000,
+     "above": true,
+     "quotes": null,
+     "approver": "City Commission",
+     "quote": "City Commission approval is required for contracts exceeding $100,000",
+     "cite": null,
+     "url": "https://www.brownsvilletx.gov/2230/Doing-Business-With-the-City",
+     "read": "once"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 39193",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "BuyBoard",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the BuyBoard Texas member list",
+       "url": "https://app.buyboard.com/Reports/CurrentCustomers_TX.pdf",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "HGACBuy",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the HGACBuy member list",
+       "url": "https://www.hgacbuy.org",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "TXShare",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the TXShare list of participating organizations as \"Brownsville\"",
+       "url": "https://www.txshare.org/participating-organizations",
+       "as_of": "2026-12-26"
+      }
+     }
+    },
+    {
+     "name": "Texas DIR contracts",
+     "facts": {
+      "bought": {
+       "status": "yes",
+       "proof": "Suppliers reported $4,418,889 of sales to it, September 2025 to September 2026",
+       "url": "https://data.texas.gov/resource/a743-wj72.json",
+       "as_of": "2026-09"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "City of Brownsville Doing Business With the City page",
+     "url": "https://www.brownsvilletx.gov/2230/Doing-Business-With-the-City",
+     "dated": null,
+     "saved_as": null,
+     "read": "once"
+    }
+   ],
+   "waiting": null,
+   "notes": [
+    "The page shows no date, and refers to the state law of September 1, 2025."
+   ],
+   "missing": [
+    "The city's procurement policy itself. The page cites it without a link."
+   ],
+   "law": {
+    "as": "TX municipality",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  }
+ ]
+}

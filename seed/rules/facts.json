@@ -1208,6 +1208,63 @@
   },
   "txh-small": {
    "quotes": 0
+  },
+  "cos-small-1": {
+   "quotes": 0
+  },
+  "cos-small-2": {
+   "quotes": "some"
+  },
+  "mis-small-1": {
+   "quotes": 0
+  },
+  "mis-small-2": {
+   "quotes": 3
+  },
+  "tns-small-1": {
+   "quotes": 0
+  },
+  "tns-small-2": {
+   "quotes": 3
+  },
+  "nhs-small-1": {
+   "quotes": 0
+  },
+  "nhs-small-2": {
+   "quotes": 0
+  },
+  "mas-small": {
+   "quotes": 0
+  },
+  "cas-small-1": {
+   "quotes": 0
+  },
+  "cas-small-2": {
+   "quotes": 3
+  },
+  "cas-small-business": {
+   "quotes": 2
+  },
+  "uts-small-1": {
+   "quotes": 0
+  },
+  "uts-small-2": {
+   "quotes": 2
+  },
+  "uts-works-1": {
+   "quotes": 0
+  },
+  "uts-works-2": {
+   "quotes": 2
+  },
+  "uts-design": {
+   "quotes": 0
+  },
+  "mts-small-1": {
+   "quotes": 0
+  },
+  "mts-small-2": {
+   "quotes": 3
   }
  },
  "only": {
@@ -1611,6 +1668,22 @@
    "except": [
     "Texas State Technical College"
    ]
+  },
+  "Only food grown or processed in New York, or textiles from New York fiber": {
+   "purpose": true,
+   "more": true
+  },
+  "Only from a small business, or for recycled or remanufactured goods": {
+   "purpose": true,
+   "more": true
+  },
+  "Only from a certified minority, women or service-disabled veteran owned business": {
+   "purpose": true,
+   "more": true
+  },
+  "Only from a California certified small business or disabled veteran business enterprise": {
+   "purpose": true,
+   "more": true
   }
  }
 }

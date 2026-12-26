@@ -1,0 +1,1005 @@
+{
+ "metro": "Washington DC",
+ "read_date": "2026-12-26",
+ "federal_and_state": [
+  {
+   "layer": "Federal",
+   "covers": "No quotes needed",
+   "rule": "$15,000 or less. An agency may certify its own limit up to $50,000 each year, in writing, if it meets the rule's conditions and state or local law allows it.",
+   "citation": "2 CFR 200.320(a)(1); amount from FAR 2.101, effective October 1, 2025",
+   "link": "https://www.law.cornell.edu/cfr/text/2/200.320"
+  },
+  {
+   "layer": "Federal",
+   "covers": "Quotes",
+   "rule": "Above $15,000 to $350,000: price or rate quotes from an adequate number of qualified sources",
+   "citation": "2 CFR 200.320(a)(2); amount from FAR 2.101",
+   "link": "https://www.federalregister.gov/documents/2025/08/27/2025-16412/"
+  },
+  {
+   "layer": "Federal",
+   "covers": "Formal",
+   "rule": "Above $350,000: public notice and formal competition",
+   "citation": "2 CFR 200.320(b)",
+   "link": "https://www.law.cornell.edu/cfr/text/2/200.320"
+  },
+  {
+   "layer": "Federal",
+   "covers": "Contracts already in place",
+   "rule": "Agencies are encouraged to use intergovernmental and inter-entity agreements, and documented use of them meets the federal competition rules",
+   "citation": "2 CFR 200.318(e)",
+   "link": "https://www.law.cornell.edu/cfr/text/2/200.318"
+  },
+  {
+   "layer": "Federal",
+   "covers": "When it applies",
+   "rule": "Only when the purchase uses federal grant money, including money passed through a state. The agency follows its own written rules and the federal ones, so the stricter line decides.",
+   "citation": "2 CFR 200.318(a)",
+   "link": "https://www.law.cornell.edu/cfr/text/2/200.318"
+  },
+  {
+   "layer": "Virginia",
+   "covers": "Cities, counties, towns and other public bodies",
+   "rule": "Formal bids or negotiation above $200,000 for goods and nonprofessional services, and above $80,000 for professional services. Below that, the buyer's own written small purchase procedures decide.",
+   "citation": "Va. Code 2.2-4303(G), last amended 2024",
+   "link": "https://law.lis.virginia.gov/vacode/title2.2/chapter43/section2.2-4303/"
+  },
+  {
+   "layer": "Virginia",
+   "covers": "The same buyers: construction",
+   "rule": "Formal process above $300,000 for construction that is not transportation work, and above $25,000 for transportation work.",
+   "citation": "Va. Code 2.2-4303(G), last amended 2024",
+   "link": "https://law.lis.virginia.gov/vacode/title2.2/chapter43/section2.2-4303/"
+  },
+  {
+   "layer": "Virginia",
+   "covers": "School districts, authorities and special districts",
+   "rule": "The same public body limits apply. The act covers authorities, boards and political subdivisions created by law. The page gives no separate figures.",
+   "citation": "Va. Code 2.2-4303(G)",
+   "link": "https://law.lis.virginia.gov/vacode/title2.2/chapter43/section2.2-4303/"
+  },
+  {
+   "layer": "Virginia",
+   "covers": "Towns under 3,500 people",
+   "rule": "Mostly outside the procurement act.",
+   "citation": "Va. Code 2.2-4343(A)(9)",
+   "link": "https://law.lis.virginia.gov/vacodefull/title2.2/chapter43/"
+  },
+  {
+   "layer": "Virginia",
+   "covers": "All public bodies: co-ops",
+   "rule": "Another public body's contract may be used if its solicitation said it was a cooperative procurement. Architect and engineer services and most construction are excluded. Federal contracts are open for goods and nonprofessional services when federal rules allow.",
+   "citation": "Va. Code 2.2-4304",
+   "link": "https://law.lis.virginia.gov/vacode/2.2-4304/"
+  },
+  {
+   "layer": "To check in the state record",
+   "covers": "Virginia",
+   "rule": "The page gives no school figures. The statute's limits apply to every public body.",
+   "citation": "Checked December 26, 2026",
+   "link": "https://agora.ethoslabs.us/rules/va"
+  },
+  {
+   "layer": "To check in the state record",
+   "covers": "Virginia",
+   "rule": "The page's note and its listing disagree on whether co-op contracts can cover roofing or only roof repair from July 1, 2026.",
+   "citation": "Checked December 26, 2026",
+   "link": "https://agora.ethoslabs.us/rules/va"
+  },
+  {
+   "layer": "To check in the state record",
+   "covers": "Virginia",
+   "rule": "A city or county with its own adopted purchasing policy follows that policy, which may be stricter.",
+   "citation": "Checked December 26, 2026",
+   "link": "https://agora.ethoslabs.us/rules/va"
+  },
+  {
+   "layer": "Maryland",
+   "covers": "Commission counties",
+   "rule": "Bids are required above $15,000 for services and supplies. St. Mary's County has a $50,000 limit.",
+   "citation": "Local Gov't 12-301(c) and (e); 2025 chapter 781, in force October 1, 2025",
+   "link": "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=glg&section=12-301"
+  },
+  {
+   "layer": "Maryland",
+   "covers": "Charter and code counties",
+   "rule": "The county sets its own limit. Seventeen counties are in this group, including Montgomery and Baltimore County.",
+   "citation": "Rules page, researched November 13, 2026",
+   "link": "https://agora.ethoslabs.us/rules/md"
+  },
+  {
+   "layer": "Maryland",
+   "covers": "Cities and towns",
+   "rule": "No statewide limit was found. Local rules decide.",
+   "citation": "Rules page, researched November 13, 2026",
+   "link": "https://agora.ethoslabs.us/rules/md"
+  },
+  {
+   "layer": "Maryland",
+   "covers": "School districts",
+   "rule": "Bids are required above $100,000 for supplies, equipment and building work, advertised at least two weeks ahead.",
+   "citation": "Educ. 5-112(b); read December 26, 2026",
+   "link": "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=ged&section=5-112"
+  },
+  {
+   "layer": "Maryland",
+   "covers": "Cities and counties",
+   "rule": "May join an existing state or local contract if they find it saves cost or work.",
+   "citation": "State Fin. and Proc. 13-110(e); read December 25, 2026",
+   "link": "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gsf&section=13-110"
+  },
+  {
+   "layer": "Maryland",
+   "covers": "School districts",
+   "rule": "May join another agency's contract for goods only, if it was publicly bid.",
+   "citation": "Educ. 5-112(a)(3); read December 26, 2026",
+   "link": "https://agora.ethoslabs.us/rules/md"
+  },
+  {
+   "layer": "Maryland",
+   "covers": "To check in the state record",
+   "rule": "The rules page took the $15,000 commission county figure from an unofficial mirror dated January 1, 2025.",
+   "citation": "Read December 26, 2026",
+   "link": "https://agora.ethoslabs.us/rules/md"
+  },
+  {
+   "layer": "Maryland",
+   "covers": "To check in the state record",
+   "rule": "The date the school limit rose from $25,000 to $100,000 is not confirmed.",
+   "citation": "Read December 26, 2026",
+   "link": "https://agora.ethoslabs.us/rules/md"
+  },
+  {
+   "layer": "Maryland",
+   "covers": "To check in the state record",
+   "rule": "Baltimore City's rules were not read.",
+   "citation": "Read December 26, 2026",
+   "link": "https://agora.ethoslabs.us/rules/md"
+  }
+ ],
+ "agencies": [
+  {
+   "metro": "Washington DC",
+   "agency": "District of Columbia (Office of Contracting and Procurement)",
+   "type": "city and county",
+   "county": " (DC)",
+   "completeness": "Partial",
+   "contracts_it_can_use": "Not found",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": null,
+   "no_quote_rule": "Not found",
+   "quote_rule": "Small purchases need two qualified quotes, as this sheet puts it for school meal programs.",
+   "formal_bid_starts_at": 100000,
+   "formal_rule": "The sheet gives the District's small purchase threshold as $100,000. Buys expected to go over it need the formal process.",
+   "elected_or_board_approval_above": null,
+   "who_approves": "Not found",
+   "exceptions": "Not found",
+   "local_preference": "Not found",
+   "local_document_on_federal_money": "Use the most restrictive limit of federal, District or local. The sheet gives $250,000 as the federal small purchase limit and $10,000 for micro-purchases.",
+   "state_rule": "The state law for this kind of agency was not checked.",
+   "which_rule_decides_local_money": "Local rule: formal at about $100,000. No state dollar limit for this kind of agency was confirmed.",
+   "with_federal_grant_money": "Quotes: local start not found; needed above $15,000 at the latest. Formal at about $100,000: stricter than the federal $350,000.",
+   "document_title": "Micro- and Small Purchase Procurement Methods for Child Nutrition Program Sponsors (District education office)",
+   "document_number": "",
+   "effective_or_revision_date": "",
+   "source_link": "https://osse.dc.gov/sites/default/files/dc/sites/osse/publication/attachments/Micro%20Purchase%20and%20Small%20Purchase%20two%20pager%20%28PDF%29.pdf",
+   "read_date": "2026-12-26",
+   "pages_cited": "1-2, 1",
+   "not_confirmed": [
+    "no-quote limit",
+    "who approves",
+    "co-op rules",
+    "governing code text not read"
+   ],
+   "notes": "The governing rules (D.C. Code title 2, chapter 3A and 27 DCMR chapter 18) were not opened. The $100,000 figure comes from an undated District education office sheet for school meal programs, so confirm it in the code before relying on it. The sheet's $10,000 no-quote limit is for those meal programs and is not recorded as a District limit.",
+   "document_has_personal_details": false,
+   "exact_quotes": [
+    {
+     "topic": "Formal bid",
+     "section": "2.b.i",
+     "page": "1-2",
+     "text": "District of Columbia Small Purchase Threshold of $100,000",
+     "link": "https://osse.dc.gov/sites/default/files/dc/sites/osse/publication/attachments/Micro%20Purchase%20and%20Small%20Purchase%20two%20pager%20%28PDF%29.pdf"
+    },
+    {
+     "topic": "Quotes",
+     "section": "2.c.ii",
+     "page": "1-2",
+     "text": "Obtaining two qualified quotes is required.",
+     "link": "https://osse.dc.gov/sites/default/files/dc/sites/osse/publication/attachments/Micro%20Purchase%20and%20Small%20Purchase%20two%20pager%20%28PDF%29.pdf"
+    },
+    {
+     "topic": "Federal money",
+     "section": "",
+     "page": "1",
+     "text": "follow the most restrictive threshold, either federal, state or local",
+     "link": "https://osse.dc.gov/sites/default/files/dc/sites/osse/publication/attachments/Micro%20Purchase%20and%20Small%20Purchase%20two%20pager%20%28PDF%29.pdf"
+    }
+   ],
+   "save_by_hand": [
+    {
+     "link": "https://code.dccouncil.gov/us/dc/council/code/titles/2/chapters/3A/index.full.html",
+     "reason": "site bars Claude's reader; save by hand"
+    },
+    {
+     "link": "https://code.dccouncil.gov/us/dc/council/laws/docs/18-371.pdf",
+     "reason": "site bars Claude's reader; save by hand"
+    }
+   ]
+  },
+  {
+   "metro": "Washington DC",
+   "agency": "Fairfax County",
+   "type": "county",
+   "county": "Fairfax (VA)",
+   "completeness": "Complete",
+   "contracts_it_can_use": "The county may join, sponsor or run a cooperative procurement. It may buy from another public body's contract if that solicitation said it was conducted on behalf of other public bodies. Federal GSA contracts may be used if their terms allow.",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": 10000,
+   "no_quote_rule": "A purchase estimated at less than $10,000 is a small purchase. The resolution asks for no quotes at that level.",
+   "quote_rule": "Informal procurement is allowed up to $200,000 for goods and non-professional services, $300,000 for non-transportation construction, $25,000 for transportation construction and $80,000 for professional services.",
+   "formal_bid_starts_at": 200000,
+   "formal_rule": "Contracts are awarded by competitive sealed bidding or competitive negotiation. The informal route stops at $200,000 for goods and non-professional services, so formal methods apply above that.",
+   "elected_or_board_approval_above": null,
+   "who_approves": "Consultant and professional service contracts over $200,000 are awarded by the Purchasing Agent after notice to the Board. Those under $200,000 are approved by the director of the procurement department or another authorized agency.",
+   "exceptions": "Not found",
+   "local_preference": "Only for tied bids, which may go to a Fairfax County resident bidder.",
+   "local_document_on_federal_money": "Where federal grant conditions differ, the Purchasing Agent may follow them after a written determination by the County Executive or the Board. No federal dollar limits are given.",
+   "state_rule": "Virginia needs formal bids or negotiation above $200,000 for goods and nonprofessional services, and above $80,000 for professional services. The state sets no quotes step for local buyers; written local procedures do. Another public body's contract may be used if its solicitation said it was a cooperative procurement (Va. Code 2.2-4304).",
+   "which_rule_decides_local_money": "State and local rules match: formal at about $200,000. Below that, the local quote and approval rules decide.",
+   "with_federal_grant_money": "Quotes above $10,000: the local rule is stricter than the federal $15,000. Formal at about $200,000: stricter than the federal $350,000.",
+   "document_title": "Fairfax County Purchasing Resolution",
+   "document_number": "FY2027",
+   "effective_or_revision_date": "2026-07-14",
+   "source_link": "https://www.fairfaxcounty.gov/procurement/sites/procurement/files/assets/documents/FY2027%20Purchasing%20Resolution.pdf",
+   "read_date": "2026-12-26",
+   "pages_cited": "26, 26-27, 15, 20, 24-25, 32-33",
+   "not_confirmed": [
+    "last part of the PDF was not read"
+   ],
+   "notes": "The county's older 2018 text, still online, says $5,000 and $100,000. The 2026 text replaces it.",
+   "document_has_personal_details": false,
+   "exact_quotes": [
+    {
+     "topic": "No-quote limit",
+     "section": "Art. 2, Sec. 2(G)",
+     "page": "26",
+     "text": "when the estimated cost is less than $10,000, shall be deemed a small purchase",
+     "link": "https://www.fairfaxcounty.gov/procurement/sites/procurement/files/assets/documents/FY2027%20Purchasing%20Resolution.pdf"
+    },
+    {
+     "topic": "Quotes",
+     "section": "Art. 2, Sec. 2(E)",
+     "page": "26-27",
+     "text": "If the estimated contract value is $200,000 or less",
+     "link": "https://www.fairfaxcounty.gov/procurement/sites/procurement/files/assets/documents/FY2027%20Purchasing%20Resolution.pdf"
+    },
+    {
+     "topic": "Formal bid",
+     "section": "Art. 2, Sec. 1(A)",
+     "page": "15",
+     "text": "shall be awarded after competitive sealed bidding or competitive negotiation",
+     "link": "https://www.fairfaxcounty.gov/procurement/sites/procurement/files/assets/documents/FY2027%20Purchasing%20Resolution.pdf"
+    },
+    {
+     "topic": "Formal bid",
+     "section": "Art. 2, Sec. 2(E)",
+     "page": "26-27",
+     "text": "If the estimated contract value is $200,000 or less",
+     "link": "https://www.fairfaxcounty.gov/procurement/sites/procurement/files/assets/documents/FY2027%20Purchasing%20Resolution.pdf"
+    },
+    {
+     "topic": "Who approves",
+     "section": "Art. 2, Sec. 2(B)(3)(c)(2)",
+     "page": "20",
+     "text": "shall be awarded by the Purchasing Agent",
+     "link": "https://www.fairfaxcounty.gov/procurement/sites/procurement/files/assets/documents/FY2027%20Purchasing%20Resolution.pdf"
+    },
+    {
+     "topic": "Co-ops and other governments' contracts",
+     "section": "Art. 2, Sec. 2(C)",
+     "page": "24-25",
+     "text": "may purchase from another public body's contract",
+     "link": "https://www.fairfaxcounty.gov/procurement/sites/procurement/files/assets/documents/FY2027%20Purchasing%20Resolution.pdf"
+    },
+    {
+     "topic": "Local preference",
+     "section": "Art. 2, Sec. 5(B)(1)",
+     "page": "32-33",
+     "text": "award the contract to the resident Fairfax County tie bidder",
+     "link": "https://www.fairfaxcounty.gov/procurement/sites/procurement/files/assets/documents/FY2027%20Purchasing%20Resolution.pdf"
+    }
+   ],
+   "save_by_hand": []
+  },
+  {
+   "metro": "Washington DC",
+   "agency": "Montgomery County",
+   "type": "county",
+   "county": "Montgomery (MD)",
+   "completeness": "Rules not found",
+   "contracts_it_can_use": "Not found",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": null,
+   "no_quote_rule": "Not found",
+   "quote_rule": "Not found",
+   "formal_bid_starts_at": null,
+   "formal_rule": "Not found",
+   "elected_or_board_approval_above": null,
+   "who_approves": "Not found",
+   "exceptions": "Not found",
+   "local_preference": "Not found",
+   "local_document_on_federal_money": "Not found",
+   "state_rule": "Charter and code counties set their own limits. Commission counties must bid above $15,000, or $50,000 in St. Mary's County. A county may join an existing state or local contract if it finds that saves cost or work (State Finance and Procurement 13-110).",
+   "which_rule_decides_local_money": "Not settled: the local formal limit was not found, and it is the rule that decides.",
+   "with_federal_grant_money": "Can't be worked out until the local limits are found. Federal lines: quotes above $15,000, formal above $350,000.",
+   "document_title": "Montgomery County Procurement Regulations (COMCOR 11B)",
+   "document_number": "",
+   "effective_or_revision_date": "",
+   "source_link": "https://montgomerycountymd.gov/PRO/vendor-resources/laws-regulations.html",
+   "read_date": "2026-12-26",
+   "pages_cited": "",
+   "not_confirmed": [
+    "no-quote limit",
+    "quote rules",
+    "formal bid limit",
+    "who approves",
+    "co-op rules"
+   ],
+   "notes": "The county site bars Claude's reader and the regulations sit on a code site we do not open. Nothing was read.",
+   "document_has_personal_details": false,
+   "exact_quotes": [],
+   "save_by_hand": [
+    {
+     "link": "https://montgomerycountymd.gov/PRO/vendor-resources/laws-regulations.html",
+     "reason": "site bars Claude's reader; save by hand"
+    },
+    {
+     "link": "https://montgomerycountymd.gov/PRO/vendor-resources/terminology.html",
+     "reason": "site bars Claude's reader; save by hand"
+    },
+    {
+     "link": "https://montgomerycountymd.gov/exec/Resources/Files/audit/Informal-solicitation_proc_8-29-2025.pdf",
+     "reason": "site bars Claude's reader; save by hand"
+    },
+    {
+     "link": "https://montgomerycountymd.gov/frs-ql/Resources/Files/fiscal/procurement-manual.pdf",
+     "reason": "site bars Claude's reader; save by hand"
+    },
+    {
+     "link": "https://www.montgomerycountymd.gov/exec/Resources/Files/13-20(2).pdf",
+     "reason": "site bars Claude's reader; save by hand"
+    },
+    {
+     "link": "https://codelibrary.amlegal.com/codes/montgomerycounty/latest/montgomeryco_md_comcor/0-0-0-4352",
+     "reason": "code site we do not open; save by hand"
+    },
+    {
+     "link": "https://codelibrary.amlegal.com/codes/montgomerycounty/latest/montgomeryco_md_comcor/0-0-0-4390",
+     "reason": "code site we do not open; save by hand"
+    },
+    {
+     "link": "https://codelibrary.amlegal.com/codes/montgomerycounty/latest/montgomeryco_md_comcor/0-0-0-4495",
+     "reason": "code site we do not open; save by hand"
+    },
+    {
+     "link": "https://codelibrary.amlegal.com/codes/montgomerycounty/latest/montgomeryco_md_comcor/0-0-0-4555",
+     "reason": "code site we do not open; save by hand"
+    },
+    {
+     "link": "https://codelibrary.amlegal.com/codes/montgomerycounty/latest/montgomeryco_md/0-0-0-122695",
+     "reason": "code site we do not open; save by hand"
+    }
+   ]
+  },
+  {
+   "metro": "Washington DC",
+   "agency": "Prince George's County",
+   "type": "county",
+   "county": "Prince George's (MD)",
+   "completeness": "Partial",
+   "contracts_it_can_use": "Not found",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": null,
+   "no_quote_rule": "Not found",
+   "quote_rule": "Buys estimated at $30,000 or less may be made on telephone or written quotes, with competition whenever practicable.",
+   "formal_bid_starts_at": 30000,
+   "formal_rule": "The county's small procurement threshold is $30,000. The page says quotes may be used up to that amount; it does not itself spell out the formal steps above it.",
+   "elected_or_board_approval_above": null,
+   "who_approves": "Not found",
+   "exceptions": "Not found",
+   "local_preference": "Not found",
+   "local_document_on_federal_money": "Not found",
+   "state_rule": "Charter and code counties set their own limits. Commission counties must bid above $15,000, or $50,000 in St. Mary's County. A county may join an existing state or local contract if it finds that saves cost or work (State Finance and Procurement 13-110).",
+   "which_rule_decides_local_money": "Local rule: formal at about $30,000. Charter and code counties set their own limits. Commission counties must bid above $15,000.",
+   "with_federal_grant_money": "Quotes: local start not found; needed above $15,000 at the latest. Formal at about $30,000: stricter than the federal $350,000.",
+   "document_title": "What is the County's small procurement threshold? (county FAQ)",
+   "document_number": "",
+   "effective_or_revision_date": "",
+   "source_link": "https://www.princegeorgescountymd.gov/faq/contract-administration-procurement-central-services/what-countys-small-procurement-threshold",
+   "read_date": "2026-12-26",
+   "pages_cited": "",
+   "not_confirmed": [
+    "no-quote limit",
+    "who approves",
+    "co-op rules",
+    "governing code text not read"
+   ],
+   "notes": "The FAQ is undated and the county code (Subtitle 10A) was not read, so check for a newer limit. A December 2025 procurement policy on the county site gives $10,000 and $50,000, but it speaks for an Authority and not the county government, so its limits are not used.",
+   "document_has_personal_details": false,
+   "exact_quotes": [
+    {
+     "topic": "Formal bid",
+     "section": "FAQ",
+     "page": "",
+     "text": "The County's small procurement threshold is $30,000.",
+     "link": "https://www.princegeorgescountymd.gov/faq/contract-administration-procurement-central-services/what-countys-small-procurement-threshold"
+    },
+    {
+     "topic": "Quotes",
+     "section": "FAQ",
+     "page": "",
+     "text": "may be competitively procured by telephone or written quotations.",
+     "link": "https://www.princegeorgescountymd.gov/faq/contract-administration-procurement-central-services/what-countys-small-procurement-threshold"
+    }
+   ],
+   "save_by_hand": []
+  },
+  {
+   "metro": "Washington DC",
+   "agency": "Fairfax County Public Schools",
+   "type": "school district",
+   "county": "Fairfax (VA)",
+   "completeness": "Complete",
+   "contracts_it_can_use": "The county may join, sponsor or run a cooperative procurement. It may buy from another public body's contract if that solicitation said it was conducted on behalf of other public bodies. Federal GSA contracts may be used if their terms allow.",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": 10000,
+   "no_quote_rule": "A purchase estimated at less than $10,000 is a small purchase. The resolution asks for no quotes at that level.",
+   "quote_rule": "Informal procurement is allowed up to $200,000 for goods and non-professional services, $300,000 for non-transportation construction, $25,000 for transportation construction and $80,000 for professional services.",
+   "formal_bid_starts_at": 200000,
+   "formal_rule": "Contracts are awarded by competitive sealed bidding or competitive negotiation. The informal route stops at $200,000 for goods and non-professional services, so formal methods apply above that.",
+   "elected_or_board_approval_above": null,
+   "who_approves": "Consultant and professional service contracts over $200,000 are awarded by the Purchasing Agent after notice to the Board. Those under $200,000 are approved by the director of the procurement department or another authorized agency.",
+   "exceptions": "The School Board handles its own school construction. Buys with school activity funds, and principals' buys of instructional materials and office supplies, follow School Board rules.",
+   "local_preference": "Only for tied bids, which may go to a Fairfax County resident bidder.",
+   "local_document_on_federal_money": "Where federal grant conditions differ, the Purchasing Agent may follow them after a written determination by the County Executive or the Board. No federal dollar limits are given.",
+   "state_rule": "Virginia needs formal bids or negotiation above $200,000 for goods and nonprofessional services, and above $80,000 for professional services. The state sets no quotes step for local buyers; written local procedures do. Another public body's contract may be used if its solicitation said it was a cooperative procurement (Va. Code 2.2-4304).",
+   "which_rule_decides_local_money": "State and local rules match: formal at about $200,000. Below that, the local quote and approval rules decide.",
+   "with_federal_grant_money": "Quotes above $10,000: the local rule is stricter than the federal $15,000. Formal at about $200,000: stricter than the federal $350,000.",
+   "document_title": "Fairfax County Purchasing Resolution",
+   "document_number": "FY2027",
+   "effective_or_revision_date": "2026-07-14",
+   "source_link": "https://www.fairfaxcounty.gov/procurement/sites/procurement/files/assets/documents/FY2027%20Purchasing%20Resolution.pdf",
+   "read_date": "2026-12-26",
+   "pages_cited": "26, 26-27, 15, 20, 24-25, 32-33, 6",
+   "not_confirmed": [
+    "the district's own procurement rules not read"
+   ],
+   "notes": "These are the county's limits. The resolution carves out only some school buying, which suggests the rest follows the county's rules, but no school district document was opened to confirm it.",
+   "document_has_personal_details": false,
+   "exact_quotes": [
+    {
+     "topic": "No-quote limit",
+     "section": "Art. 2, Sec. 2(G)",
+     "page": "26",
+     "text": "when the estimated cost is less than $10,000, shall be deemed a small purchase",
+     "link": "https://www.fairfaxcounty.gov/procurement/sites/procurement/files/assets/documents/FY2027%20Purchasing%20Resolution.pdf"
+    },
+    {
+     "topic": "Quotes",
+     "section": "Art. 2, Sec. 2(E)",
+     "page": "26-27",
+     "text": "If the estimated contract value is $200,000 or less",
+     "link": "https://www.fairfaxcounty.gov/procurement/sites/procurement/files/assets/documents/FY2027%20Purchasing%20Resolution.pdf"
+    },
+    {
+     "topic": "Formal bid",
+     "section": "Art. 2, Sec. 1(A)",
+     "page": "15",
+     "text": "shall be awarded after competitive sealed bidding or competitive negotiation",
+     "link": "https://www.fairfaxcounty.gov/procurement/sites/procurement/files/assets/documents/FY2027%20Purchasing%20Resolution.pdf"
+    },
+    {
+     "topic": "Formal bid",
+     "section": "Art. 2, Sec. 2(E)",
+     "page": "26-27",
+     "text": "If the estimated contract value is $200,000 or less",
+     "link": "https://www.fairfaxcounty.gov/procurement/sites/procurement/files/assets/documents/FY2027%20Purchasing%20Resolution.pdf"
+    },
+    {
+     "topic": "Who approves",
+     "section": "Art. 2, Sec. 2(B)(3)(c)(2)",
+     "page": "20",
+     "text": "shall be awarded by the Purchasing Agent",
+     "link": "https://www.fairfaxcounty.gov/procurement/sites/procurement/files/assets/documents/FY2027%20Purchasing%20Resolution.pdf"
+    },
+    {
+     "topic": "Co-ops and other governments' contracts",
+     "section": "Art. 2, Sec. 2(C)",
+     "page": "24-25",
+     "text": "may purchase from another public body's contract",
+     "link": "https://www.fairfaxcounty.gov/procurement/sites/procurement/files/assets/documents/FY2027%20Purchasing%20Resolution.pdf"
+    },
+    {
+     "topic": "Local preference",
+     "section": "Art. 2, Sec. 5(B)(1)",
+     "page": "32-33",
+     "text": "award the contract to the resident Fairfax County tie bidder",
+     "link": "https://www.fairfaxcounty.gov/procurement/sites/procurement/files/assets/documents/FY2027%20Purchasing%20Resolution.pdf"
+    },
+    {
+     "topic": "Exceptions",
+     "section": "Art. 1, Sec. 3(A)(2)",
+     "page": "6",
+     "text": "The Fairfax County Public School Board is responsible for construction.",
+     "link": "https://www.fairfaxcounty.gov/procurement/sites/procurement/files/assets/documents/FY2027%20Purchasing%20Resolution.pdf"
+    }
+   ],
+   "save_by_hand": []
+  },
+  {
+   "metro": "Washington DC",
+   "agency": "Washington Metropolitan Area Transit Authority (WMATA)",
+   "type": "transit",
+   "county": " (DC)",
+   "completeness": "Partial",
+   "contracts_it_can_use": "Not found",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": null,
+   "no_quote_rule": "Not found",
+   "quote_rule": "Not found",
+   "formal_bid_starts_at": null,
+   "formal_rule": "Not found",
+   "elected_or_board_approval_above": null,
+   "who_approves": "The Board has delegated unlimited procurement authority to the General Manager and the Chief Procurement Officer. Further delegations must be in writing.",
+   "exceptions": "Not found",
+   "local_preference": "Not found",
+   "local_document_on_federal_money": "A July 2020 Board resolution text lets the Chief Procurement Officer set the small purchase limits, up to the highest limits the Federal Transit Administration allows.",
+   "state_rule": "The state law for this kind of agency was not checked.",
+   "which_rule_decides_local_money": "Not settled: the local formal limit was not found, and it is the rule that decides.",
+   "with_federal_grant_money": "Can't be worked out until the local limits are found. Federal lines: quotes above $15,000, formal above $350,000.",
+   "document_title": "Best Practices Manual, Version 4.0",
+   "document_number": "Version 4.0",
+   "effective_or_revision_date": "2023-01-18",
+   "source_link": "https://www.wmata.com/business/procurement/upload/Best-Practices-Manual_Version-4-signed.pdf",
+   "read_date": "2026-12-26",
+   "pages_cited": "8",
+   "not_confirmed": [
+    "no-quote limit",
+    "quote rules",
+    "formal bid limit",
+    "co-op rules",
+    "pages 155 on not readable here"
+   ],
+   "notes": "The PDF is cut off for our reader before section 8 (simplified purchases, page 155), section 9 (sealed bids, page 165) and section 10 (proposals, page 188). The dollar limits are likely there or in the Procurement Procedures Manual. A July 2020 Board paper proposed raising the micro-purchase limit from $3,500 to $10,000 and the simplified purchase limit from $150,000 to $250,000. The final policy memo was not found, so the number fields stay blank.",
+   "document_has_personal_details": true,
+   "exact_quotes": [
+    {
+     "topic": "Who approves",
+     "section": "2-8B, para 2.03",
+     "page": "8",
+     "text": "the Board of Directors has delegated unlimited procurement authority to the GM and the CPRO",
+     "link": "https://www.wmata.com/business/procurement/upload/Best-Practices-Manual_Version-4-signed.pdf"
+    }
+   ],
+   "save_by_hand": []
+  }
+ ],
+ "coop_memberships": [],
+ "documents": [
+  {
+   "agency": "District of Columbia (Office of Contracting and Procurement)",
+   "document": "Micro- and Small Purchase Procurement Methods for Child Nutrition Program Sponsors (District education office)",
+   "date": "",
+   "link": "https://osse.dc.gov/sites/default/files/dc/sites/osse/publication/attachments/Micro%20Purchase%20and%20Small%20Purchase%20two%20pager%20%28PDF%29.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "District of Columbia (Office of Contracting and Procurement)",
+   "document": "D.C. Code title 2, chapter 3A, Procurement Practices Reform",
+   "date": "",
+   "link": "https://code.dccouncil.gov/us/dc/council/code/titles/2/chapters/3A/index.full.html",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Site bars Claude's reader; save by hand",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "District of Columbia (Office of Contracting and Procurement)",
+   "document": "D.C. Law 18-371 (Procurement Practices Reform Act)",
+   "date": "",
+   "link": "https://code.dccouncil.gov/us/dc/council/laws/docs/18-371.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Save by hand. Site bars Claude's reader; save by hand",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "District of Columbia (Office of Contracting and Procurement)",
+   "document": "DGS contracts and procurement FAQs",
+   "date": "",
+   "link": "https://dgs.dc.gov/page/dgs-contracts-and-procurement-faqs",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Found by search, not read. The site's reader rules were not checked",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "District of Columbia (Office of Contracting and Procurement)",
+   "document": "27 DCMR chapter 50, Attorney General procurement rules",
+   "date": "2021-11-05",
+   "link": "https://oag.dc.gov/sites/default/files/2021-12/27%20DCMR%20Chapter%2050%20OFFICE%20OF%20THE%20ATTORNEY%20GENERAL%20PROCUREMENT%20RULES%20%28effective%2011-05-2021%29.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Save by hand. Found by search, not read. The site's reader rules were not checked",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "District of Columbia (Office of Contracting and Procurement)",
+   "document": "Procurement Procedures Manual (2018 update)",
+   "date": "2018",
+   "link": "https://octo.quickbase.com/up/bkrd8p5hr/g/rfy/eg/va/Procurement%20Procedures%20Manual%20(2018%20update).pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Save by hand. Found by search, not read. The site's reader rules were not checked",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Fairfax County",
+   "document": "Fairfax County Purchasing Resolution",
+   "date": "2026-07-14",
+   "link": "https://www.fairfaxcounty.gov/procurement/sites/procurement/files/assets/documents/FY2027%20Purchasing%20Resolution.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Fairfax County",
+   "document": "Purchasing Resolution page",
+   "date": "",
+   "link": "https://www.fairfaxcounty.gov/procurement/resolution",
+   "kind": "Web page",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Fairfax County",
+   "document": "Fairfax County Purchasing Resolution (2018, older)",
+   "date": "2018-07-01",
+   "link": "https://www.fairfaxcounty.gov/procurement/sites/procurement/files/assets/documents/PurchasingResolution_0.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Fairfax County",
+   "document": "Fairfax County Purchasing Resolution (2020, older)",
+   "date": "2020",
+   "link": "https://www.fairfaxcounty.gov/procurement/sites/procurement/files/assets/documents/fairfax%20county%20purchasing%20resolution%20(2020)%20-%20final.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Fairfax County",
+   "document": "Construction resolution",
+   "date": "",
+   "link": "https://www.fairfaxcounty.gov/procurement/sites/procurement/files/assets/documents/constructionresolution.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Fairfax County",
+   "document": "Purchasing Resolution: construction page",
+   "date": "",
+   "link": "https://www.fairfaxcounty.gov/procurement/resolution/construction",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Fairfax County",
+   "document": "General conditions",
+   "date": "",
+   "link": "https://www.fairfaxcounty.gov/procurement/sites/procurement/files/assets/documents/generalconditions_2.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Fairfax County",
+   "document": "Procurement FAQ",
+   "date": "",
+   "link": "https://www.fairfaxcounty.gov/procurement/FAQ",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Montgomery County",
+   "document": "Montgomery County Procurement Regulations (COMCOR 11B)",
+   "date": "",
+   "link": "https://montgomerycountymd.gov/PRO/vendor-resources/laws-regulations.html",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Site bars Claude's reader; save by hand",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Montgomery County",
+   "document": "Procurement terminology",
+   "date": "",
+   "link": "https://montgomerycountymd.gov/PRO/vendor-resources/terminology.html",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Site bars Claude's reader; save by hand",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Montgomery County",
+   "document": "Informal solicitation procedure",
+   "date": "2025-08-29",
+   "link": "https://montgomerycountymd.gov/exec/Resources/Files/audit/Informal-solicitation_proc_8-29-2025.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Save by hand. Site bars Claude's reader; save by hand",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Montgomery County",
+   "document": "Procurement manual (fire and rescue)",
+   "date": "",
+   "link": "https://montgomerycountymd.gov/frs-ql/Resources/Files/fiscal/procurement-manual.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Save by hand. Site bars Claude's reader; save by hand",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Montgomery County",
+   "document": "Executive regulation 13-20",
+   "date": "",
+   "link": "https://www.montgomerycountymd.gov/exec/Resources/Files/13-20(2).pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Save by hand. Site bars Claude's reader; save by hand",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Montgomery County",
+   "document": "COMCOR 11B, Authority",
+   "date": "",
+   "link": "https://codelibrary.amlegal.com/codes/montgomerycounty/latest/montgomeryco_md_comcor/0-0-0-4352",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Code site we do not open; save by hand",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Montgomery County",
+   "document": "COMCOR 11B, Definitions",
+   "date": "",
+   "link": "https://codelibrary.amlegal.com/codes/montgomerycounty/latest/montgomeryco_md_comcor/0-0-0-4390",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Code site we do not open; save by hand",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Montgomery County",
+   "document": "COMCOR 11B, section",
+   "date": "",
+   "link": "https://codelibrary.amlegal.com/codes/montgomerycounty/latest/montgomeryco_md_comcor/0-0-0-4495",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Code site we do not open; save by hand",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Montgomery County",
+   "document": "COMCOR 11B, section",
+   "date": "",
+   "link": "https://codelibrary.amlegal.com/codes/montgomerycounty/latest/montgomeryco_md_comcor/0-0-0-4555",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Code site we do not open; save by hand",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Montgomery County",
+   "document": "County Code chapter 11B",
+   "date": "",
+   "link": "https://codelibrary.amlegal.com/codes/montgomerycounty/latest/montgomeryco_md/0-0-0-122695",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Code site we do not open; save by hand",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Prince George's County",
+   "document": "What is the County's small procurement threshold? (county FAQ)",
+   "date": "",
+   "link": "https://www.princegeorgescountymd.gov/faq/contract-administration-procurement-central-services/what-countys-small-procurement-threshold",
+   "kind": "Web page",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Prince George's County",
+   "document": "Procurement Operating Policies and Procedures (an Authority, not the county government)",
+   "date": "2025-12-02",
+   "link": "https://www.princegeorgescountymd.gov/sites/default/files/media-document/Procurement%20Policy.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Prince George's County",
+   "document": "Central Services FAQ",
+   "date": "",
+   "link": "https://www.princegeorgescountymd.gov/departments-offices/central-services/about-ocs/frequently-asked-questions",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Prince George's County",
+   "document": "Solicitation attachments",
+   "date": "",
+   "link": "https://www.princegeorgescountymd.gov/sites/default/files/SOLICITATION-ATTACHMENTS.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Prince George's County",
+   "document": "County document 31609",
+   "date": "",
+   "link": "https://princegeorgescountymd.gov/DocumentCenter/View/31609",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Prince George's County",
+   "document": "County bill CB-024-2024",
+   "date": "2025",
+   "link": "https://mgaleg.maryland.gov/pubs/LegisLegal/County-Legislation/2025-Prince-Georges-County-CB-024-2024.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Save by hand. Found by search, not read. Site rules could not be read or bar it (unread)",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Prince George's County",
+   "document": "County bill CB-026-2024",
+   "date": "2025",
+   "link": "https://mgaleg.maryland.gov/pubs/LegisLegal/County-Legislation/2025-Prince-Georges-County-CB-026-2024.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Save by hand. Found by search, not read. Site rules could not be read or bar it (unread)",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Prince George's County",
+   "document": "County bill CB-060-2024",
+   "date": "2025",
+   "link": "https://mgaleg.maryland.gov/pubs/LegisLegal/County-Legislation/2025-Prince-Georges-County-CB-060-2024.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Save by hand. Found by search, not read. Site rules could not be read or bar it (unread)",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Prince George's County",
+   "document": "County bill CB-030-2023",
+   "date": "2024",
+   "link": "https://mgaleg.maryland.gov/pubs/LegisLegal/County-Legislation/2024-Prince-Georges-County-CB-030-2023.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Save by hand. Found by search, not read. Site rules could not be read or bar it (unread)",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Prince George's County",
+   "document": "County bill CB-13-2020",
+   "date": "2021",
+   "link": "https://mgaleg.maryland.gov/pubs/LegisLegal/County-Legislation/2021-Prince-Georges-County-CB-13-2020.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Save by hand. Found by search, not read. Site rules could not be read or bar it (unread)",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Fairfax County Public Schools",
+   "document": "FCPS purchasing and contracts page",
+   "date": "",
+   "link": "https://FCPS.EDU/get-involved/doing-business-fcps/purchasing-and-contracts",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Found by search, not read. The site's reader rules were not checked",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Fairfax County Public Schools",
+   "document": "FCPS procurement services page",
+   "date": "",
+   "link": "https://www.fcps.edu/get-involved/procurement-services",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Found by search, not read. The site's reader rules were not checked",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Fairfax County Public Schools",
+   "document": "FCPS legal document 205-01",
+   "date": "",
+   "link": "https://apps.fcps.org/legal/documents/205-01",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Found by search, not read. The site's reader rules were not checked",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Washington Metropolitan Area Transit Authority (WMATA)",
+   "document": "Best Practices Manual, Version 4.0",
+   "date": "2023-01-18",
+   "link": "https://www.wmata.com/business/procurement/upload/Best-Practices-Manual_Version-4-signed.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "Yes: check before posting"
+  },
+  {
+   "agency": "Washington Metropolitan Area Transit Authority (WMATA)",
+   "document": "Update to Procurement Procedures Manual",
+   "date": "2020-07-23",
+   "link": "https://www.wmata.com/about/board/meetings/board-pdfs/upload/20200723-BOARD-10A-Update-to-Procurement-Procedures-Manual.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Washington Metropolitan Area Transit Authority (WMATA)",
+   "document": "Updates to Procurement Procedures Manual, finalized",
+   "date": "",
+   "link": "https://www.wmata.com/about/board/meetings/board-pdfs/upload/12A-Updates-to-Procurement-Procedures-Manual-FINALIZED.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Washington Metropolitan Area Transit Authority (WMATA)",
+   "document": "Updates to Procurement Procedures Manual",
+   "date": "",
+   "link": "https://www.wmata.com/about/board/meetings/board-pdfs/upload/12A-Updates-to-Procurement-Procedures-Manual.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Washington Metropolitan Area Transit Authority (WMATA)",
+   "document": "Final Procurement (board item)",
+   "date": "2007-09-13",
+   "link": "https://www.wmata.com/about/board/meetings/board-pdfs/upload/091307_3FFinalProcurement.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Washington Metropolitan Area Transit Authority (WMATA)",
+   "document": "Procurement and Materials Best Practices Manual",
+   "date": "",
+   "link": "https://www.wmata.com/content/dam/wmata-com/migrated-assets/business/procurement/upload/best-practices-manual.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Washington Metropolitan Area Transit Authority (WMATA)",
+   "document": "Board, Procurement Process Update",
+   "date": "2020-07-09",
+   "link": "https://www.wmata.com/content/dam/wmata-com/migrated-assets/about/board/meetings/board-pdfs/upload/20200709-exec-4a-procurement-process-update.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "Yes: check before posting"
+  },
+  {
+   "agency": "Washington Metropolitan Area Transit Authority (WMATA)",
+   "document": "Board, Procurement Activity Concurrence",
+   "date": "2026-01-29",
+   "link": "https://www.wmata.com/content/dam/wmata-com/migrated-assets/about/board/meetings/board-pdfs/upload/3a-procurement-activity-concurrence.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Washington Metropolitan Area Transit Authority (WMATA)",
+   "document": "Federal Terms and Conditions",
+   "date": "2026-05-19",
+   "link": "https://www.wmata.com/content/dam/wmata-com/business/Procurement/Federal-Terms-and-Conditions_051926.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  }
+ ]
+}

@@ -2,7 +2,8 @@
 // in research/download-results/. No model and no cost. It asks each site's robots.txt first, takes one page at a time from a
 // site with a pause between, and leaves alone every site that bars programs or turns one away: those are for a person.
 // Run: npm run fetch:documents -- [--pages] [--no-metro | --metro <name>] [--hosts <file>] [--max <n>] [--mb <total>] [--log <name>]
-//   --pages takes web pages too; --hosts keeps to the sites listed in a file, one a line; --list only says what it would take.
+//   --pages takes web pages too; --hosts keeps to the sites listed in a file, one a line; --retry tries once more the sites that
+//   didn't answer or were busy, and --again every link that failed; --list only says what it would take.
 
 import { createHash } from "node:crypto";
 import { execFileSync } from "node:child_process";
@@ -23,8 +24,14 @@ const AT_ONCE = 12;
 let room = Number(one("mb") || 1_500) * 1024 * 1024;
 
 const only = one("hosts") ? new Set(readFileSync(one("hosts"), "utf8").split("\n").map((h) => h.trim()).filter(Boolean)) : null;
+const RESULTS = "research/download-results";
+/** A site that was slow, busy or broken that day is worth one more try. */
+const BUSY = /didn't answer|\((429|500|502|503)\)/;
+const tried = new Set(readdirSync(RESULTS).filter((f) => f.endsWith(".csv")).flatMap((f) => readTable(join(RESULTS, f))).filter((r) => !r.kept_at && !(args.includes("--retry") && BUSY.test(r.reason))).map((r) => r.link));
 const wanted = readTable("research/document-links.csv")
   .filter((r) => r.saved === "no" && (r.sort === "file" || (args.includes("--pages") && r.sort === "page")))
+  // A link that was tried and failed is left for a person to look up, unless a second try is asked for.
+  .filter((r) => args.includes("--again") || !tried.has(r.link))
   .filter((r) => (args.includes("--no-metro") ? !r.metro : !one("metro") || r.metro === one("metro")))
   .filter((r) => !only || only.has(new URL(r.link).hostname))
   // What a rule in the app rests on comes first, then files before pages.
@@ -138,7 +145,7 @@ async function take(r: Cells): Promise<Cells> {
     room -= body.length;
     const folder = join(OUT, slug(r.metro || r.state || "national", 40));
     mkdirSync(folder, { recursive: true });
-    const name = [slug(r.agency, 50), slug(r.document || basename(at.pathname), 70)].filter(Boolean).join("-") || hash.slice(0, 12);
+    const name = [slug(r.agency, 50), slug(/^(to save by hand|second source|main document|source|link|$)/i.test(r.document) ? basename(at.pathname).replace(/\.\w+$/, "") : r.document, 70)].filter(Boolean).join("-") || hash.slice(0, 12);
     let file = join(folder, `${name}.${kind}`);
     if (existsSync(file)) file = join(folder, `${name}-${hash.slice(0, 6)}.${kind}`);
     writeFileSync(file, body);

@@ -1,0 +1,678 @@
+{
+ "metro": "San Francisco",
+ "read_date": "2026-12-26",
+ "federal_and_state": [
+  {
+   "layer": "Federal",
+   "covers": "No quotes needed",
+   "rule": "$15,000 or less. An agency may certify its own limit up to $50,000 each year, in writing, if it meets the rule's conditions and state or local law allows it.",
+   "citation": "2 CFR 200.320(a)(1); amount from FAR 2.101, effective October 1, 2025",
+   "link": "https://www.law.cornell.edu/cfr/text/2/200.320"
+  },
+  {
+   "layer": "Federal",
+   "covers": "Quotes",
+   "rule": "Above $15,000 to $350,000: price or rate quotes from an adequate number of qualified sources",
+   "citation": "2 CFR 200.320(a)(2); amount from FAR 2.101",
+   "link": "https://www.federalregister.gov/documents/2025/08/27/2025-16412/"
+  },
+  {
+   "layer": "Federal",
+   "covers": "Formal",
+   "rule": "Above $350,000: public notice and formal competition",
+   "citation": "2 CFR 200.320(b)",
+   "link": "https://www.law.cornell.edu/cfr/text/2/200.320"
+  },
+  {
+   "layer": "Federal",
+   "covers": "Contracts already in place",
+   "rule": "Agencies are encouraged to use intergovernmental and inter-entity agreements, and documented use of them meets the federal competition rules",
+   "citation": "2 CFR 200.318(e)",
+   "link": "https://www.law.cornell.edu/cfr/text/2/200.318"
+  },
+  {
+   "layer": "Federal",
+   "covers": "When it applies",
+   "rule": "Only when the purchase uses federal grant money, including money passed through a state. The agency follows its own written rules and the federal ones, so the stricter line decides.",
+   "citation": "2 CFR 200.318(a)",
+   "link": "https://www.law.cornell.edu/cfr/text/2/200.318"
+  },
+  {
+   "layer": "California",
+   "covers": "Cities",
+   "rule": "No state dollar limit for goods and services. Local policy decides.",
+   "citation": "Rules page, researched November 13, 2026",
+   "link": "https://agora.ethoslabs.us/rules/ca"
+  },
+  {
+   "layer": "California",
+   "covers": "Counties",
+   "rule": "No state dollar limit for supplies. The county ordinance governs. A purchasing agent may contract for services up to $200,000 a year per contractor in counties of 200,000 people or more.",
+   "citation": "Gov. Code 25502, 25502.5, 54202; read December 26, 2026",
+   "link": "https://agora.ethoslabs.us/rules/ca"
+  },
+  {
+   "layer": "California",
+   "covers": "School districts",
+   "rule": "Bids are required above $119,100 for goods, repairs and non-construction services through December 31, 2026. The limit rises to $123,500 on January 1, 2027.",
+   "citation": "Pub. Contract Code 20111(a); state letter of December 3, 2026",
+   "link": "https://www.cde.ca.gov/fg/ac/co/bidthreshold2026.asp"
+  },
+  {
+   "layer": "California",
+   "covers": "School districts",
+   "rule": "Bids are required above $15,000 for building work. This limit is not adjusted.",
+   "citation": "Pub. Contract Code 20111(b); state letter of December 3, 2026",
+   "link": "https://www.cde.ca.gov/fg/ac/co/bidthreshold2026.asp"
+  },
+  {
+   "layer": "California",
+   "covers": "Cities, counties and schools",
+   "rule": "State contracts may be used without another bid.",
+   "citation": "Pub. Contract Code 10298, 10299; read December 26, 2026",
+   "link": "https://agora.ethoslabs.us/rules/ca"
+  },
+  {
+   "layer": "California",
+   "covers": "School districts",
+   "rule": "A board may buy goods from another public agency's contract on the same terms if it finds that is in the district's best interest. Services and construction are not covered.",
+   "citation": "Pub. Contract Code 20118; read December 26, 2026",
+   "link": "https://agora.ethoslabs.us/rules/ca"
+  },
+  {
+   "layer": "California",
+   "covers": "County hospitals",
+   "rule": "A county purchasing agent may buy medical supplies, equipment and professional services for a county hospital without bids if the budget includes the money.",
+   "citation": "Pub. Contract Code 20131(c); read December 26, 2026",
+   "link": "https://agora.ethoslabs.us/rules/ca"
+  },
+  {
+   "layer": "California",
+   "covers": "Community college districts",
+   "rule": "A separate section sets a bid limit that is adjusted each year. The 2027 figure was not yet announced on December 11, 2026.",
+   "citation": "Pub. Contract Code 20651(a); Lozano Smith notice, December 11, 2026",
+   "link": "https://www.lozanosmith.com/news-clientnewsbriefdetail.php?news_id=3531"
+  },
+  {
+   "layer": "California",
+   "covers": "To check in the state record",
+   "rule": "The rules page shows only the 2026 school limit of $119,100 and says the 2027 figure was not read. The state education department's letter of December 3, 2026 sets $123,500 from January 1, 2027.",
+   "citation": "Read December 26, 2026",
+   "link": "https://agora.ethoslabs.us/rules/ca"
+  },
+  {
+   "layer": "California",
+   "covers": "To check in the state record",
+   "rule": "The current inflation-adjusted figure for service contracts in counties under 200,000 people was not found.",
+   "citation": "Read December 26, 2026",
+   "link": "https://agora.ethoslabs.us/rules/ca"
+  },
+  {
+   "layer": "California",
+   "covers": "To check in the state record",
+   "rule": "No state law that lets cities or counties use another government's contract was found on the rules page. Their authority rests on local ordinance.",
+   "citation": "Read December 26, 2026",
+   "link": "https://agora.ethoslabs.us/rules/ca"
+  }
+ ],
+ "agencies": [
+  {
+   "metro": "San Francisco",
+   "agency": "City of Oakland",
+   "type": "city",
+   "county": "Alameda",
+   "completeness": "Complete, older document",
+   "contracts_it_can_use": "The city uses cooperative contracts as well as its own bids. No conditions are given.",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": null,
+   "no_quote_rule": "No amount is named. Under $5,000, staff contact vendors directly by Request for Quotation.",
+   "quote_rule": "$5,000 to $50,000: informal Request for Quotation sent through iSupplier.",
+   "formal_bid_starts_at": 50000,
+   "formal_rule": "Over $50,000: formal Request for Quotation, advertised in the city's official newspaper.",
+   "elected_or_board_approval_above": 250000,
+   "who_approves": "City Council awards formal contracts over $250,000. No approver is named below that.",
+   "exceptions": "Not found",
+   "local_preference": "Certified local businesses get up to 2.5% off for bid comparison. Certified small local businesses get up to 2.5% more.",
+   "local_document_on_federal_money": "Not found",
+   "state_rule": "California sets no dollar limit for city goods and services. The city's own purchasing code decides quotes and bids. Cities, counties and schools may buy from state contracts without its own bid (Public Contract Code 10298 and 10299).",
+   "which_rule_decides_local_money": "Local rule: formal at about $50,000. California sets no dollar limit for city goods and services. The city's own code decides. The local document is old, so confirm it.",
+   "with_federal_grant_money": "Quotes: local start not found; needed above $15,000 at the latest. Formal at about $50,000: stricter than the federal $350,000.",
+   "document_title": "Selling to the City of Oakland",
+   "document_number": "",
+   "effective_or_revision_date": "2020 (from the file name)",
+   "source_link": "https://oaklandca.prelive.opencities.com/files/assets/city/v/1/workplace-employment-standards/documents/selling-to-the-city-of-oakland-2020-final.pdf",
+   "read_date": "2026-12-26",
+   "pages_cited": "no page number",
+   "not_confirmed": [
+    "purchasing ordinance text",
+    "federal money rules",
+    "exact wording for the $50,000 formal limit (read as a paraphrase)"
+   ],
+   "notes": "This is a vendor guide, not the purchasing ordinance. It sits on a city preview site (prelive.opencities.com). A 2023 city document on City Administrator contract authority was found but not opened, so the $250,000 line may have changed.",
+   "document_has_personal_details": false,
+   "exact_quotes": [
+    {
+     "topic": "Who approves",
+     "section": "Buying Procedures",
+     "page": "no page number",
+     "text": "The City Council awards all formal contracts exceeding $250,000.",
+     "link": "https://oaklandca.prelive.opencities.com/files/assets/city/v/1/workplace-employment-standards/documents/selling-to-the-city-of-oakland-2020-final.pdf"
+    },
+    {
+     "topic": "Co-ops and other governments' contracts",
+     "section": "How the City Buys Goods/Services",
+     "page": "no page number",
+     "text": "The City of Oakland makes purchases with informal and formal competitive bids or utilizing cooperative contracts.",
+     "link": "https://oaklandca.prelive.opencities.com/files/assets/city/v/1/workplace-employment-standards/documents/selling-to-the-city-of-oakland-2020-final.pdf"
+    },
+    {
+     "topic": "Local preference",
+     "section": "Vendor Preferences",
+     "page": "no page number",
+     "text": "All bidders who are certified as a local business enterprise will receive a preference of up to 2.5% of their bid.",
+     "link": "https://oaklandca.prelive.opencities.com/files/assets/city/v/1/workplace-employment-standards/documents/selling-to-the-city-of-oakland-2020-final.pdf"
+    }
+   ],
+   "save_by_hand": []
+  },
+  {
+   "metro": "San Francisco",
+   "agency": "City and County of San Francisco",
+   "type": "city and county",
+   "county": "San Francisco",
+   "completeness": "Complete",
+   "contracts_it_can_use": "Departments may use competitive solicitations run by or for other public agencies, with a request to the Office of Contract Administration. Generally not appropriate for professional services.",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": null,
+   "no_quote_rule": "No amount is fully free of quotes. Up to $20,000, three written quotes are encouraged where practical, not required.",
+   "quote_rule": "Over $20,000 and up to the Minimum Competitive Amount ($200,000 for goods and professional services, $1,000,000 for general services): informal bidding for general services, informal solicitation for professional services.",
+   "formal_bid_starts_at": 200000,
+   "formal_rule": "Formal competitive bidding above the Minimum Competitive Amount: $200,000 for goods and professional services, $1,000,000 for general services.",
+   "elected_or_board_approval_above": null,
+   "who_approves": "Only the Purchaser and delegated Purchasing staff may buy. Delegated department buying stops at $20,000, including tax, delivery and change orders. Larger buys need a requisition to the Office of Contract Administration.",
+   "exceptions": "Not found",
+   "local_preference": "Departments should use local business enterprises when practical. A tie favors a San Francisco bidder over an out-of-town bidder.",
+   "local_document_on_federal_money": "Not addressed. Grants fall under Chapter 21G.",
+   "state_rule": "California sets no dollar limit for city or county supplies. The local code decides quotes and bids. Cities, counties and schools may buy from state contracts without its own bid (Public Contract Code 10298 and 10299).",
+   "which_rule_decides_local_money": "Local rule: formal at about $200,000. California sets no dollar limit for city or county supplies. The local code decides.",
+   "with_federal_grant_money": "Quotes: local start not found; needed above $15,000 at the latest. Formal at about $200,000: stricter than the federal $350,000.",
+   "document_title": "Rules and Regulations Pertaining to the San Francisco Administrative Code, Chapter 21",
+   "document_number": "",
+   "effective_or_revision_date": "December 2026",
+   "source_link": "https://media.api.sf.gov/documents/Chapter_21_Rules_and_Regulations_Dec_2026_FINAL.pdf",
+   "read_date": "2026-12-26",
+   "pages_cited": "30, 8, 43",
+   "not_confirmed": [
+    "Board of Supervisors dollar line"
+   ],
+   "notes": "The rules (December 2026) use the term Minimum Competitive Amount without a figure. The figures come from Ordinance 123-25, finally passed July 22, 2025. The copy read is a marked-up scan, so no exact wording is quoted; check the figures against the code (sections 21.02 and 6.40). The amounts reset every five years, next on July 1, 2030. An older city slide deck gave $129,000 and $706,000. After the ordinance was read, the Board of Supervisors site rules file could not be reached, so its status is unknown.",
+   "document_has_personal_details": false,
+   "exact_quotes": [
+    {
+     "topic": "Formal bid",
+     "section": "",
+     "page": "30",
+     "text": "Formal competitive bidding is required for any amount over the Minimum Competitive Amount",
+     "link": "https://media.api.sf.gov/documents/Chapter_21_Rules_and_Regulations_Dec_2026_FINAL.pdf"
+    },
+    {
+     "topic": "Quotes",
+     "section": "",
+     "page": "30",
+     "text": "Where practical, departments are strongly encouraged to solicit three (3) written bids or written price quotations",
+     "link": "https://media.api.sf.gov/documents/Chapter_21_Rules_and_Regulations_Dec_2026_FINAL.pdf"
+    },
+    {
+     "topic": "Who approves",
+     "section": "",
+     "page": "8",
+     "text": "Only the Purchaser and the delegated personnel in Purchasing are authorized to purchase",
+     "link": "https://media.api.sf.gov/documents/Chapter_21_Rules_and_Regulations_Dec_2026_FINAL.pdf"
+    },
+    {
+     "topic": "Co-ops and other governments' contracts",
+     "section": "",
+     "page": "43",
+     "text": "City departments may use competitive solicitations conducted by or for the benefit of other public agencies",
+     "link": "https://media.api.sf.gov/documents/Chapter_21_Rules_and_Regulations_Dec_2026_FINAL.pdf"
+    },
+    {
+     "topic": "Co-ops and other governments' contracts",
+     "section": "",
+     "page": "43",
+     "text": "piggybacking off of another procurement is generally not appropriate for Professional Services",
+     "link": "https://media.api.sf.gov/documents/Chapter_21_Rules_and_Regulations_Dec_2026_FINAL.pdf"
+    }
+   ],
+   "save_by_hand": [
+    {
+     "link": "https://sfbos.org/sites/default/files/o0123-25.pdf",
+     "reason": "the site's reader rules could not be confirmed"
+    }
+   ]
+  },
+  {
+   "metro": "San Francisco",
+   "agency": "Alameda County",
+   "type": "county",
+   "county": "Alameda",
+   "completeness": "Rules not found",
+   "contracts_it_can_use": "Not found",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": null,
+   "no_quote_rule": "Not found",
+   "quote_rule": "Not found",
+   "formal_bid_starts_at": null,
+   "formal_rule": "Not found",
+   "elected_or_board_approval_above": null,
+   "who_approves": "Not found",
+   "exceptions": "Not found",
+   "local_preference": "Not found",
+   "local_document_on_federal_money": "Not found",
+   "state_rule": "California sets no dollar limit for county supplies. The county ordinance decides. Large counties may let the purchasing agent sign service contracts up to $200,000 a year per contractor. Cities, counties and schools may buy from state contracts without its own bid (Public Contract Code 10298 and 10299).",
+   "which_rule_decides_local_money": "Not settled: the local formal limit was not found, and it is the rule that decides.",
+   "with_federal_grant_money": "Can't be worked out until the local limits are found. Federal lines: quotes above $15,000, formal above $350,000.",
+   "document_title": "Goods and Services Policies and Procedures Manual",
+   "document_number": "",
+   "effective_or_revision_date": "",
+   "source_link": "https://aspawebq.acgov.org/gsa/documents/GoodsServicesPPManual.pdf",
+   "read_date": "2026-12-26",
+   "pages_cited": "",
+   "not_confirmed": [
+    "no-quote limit",
+    "quote rules",
+    "formal bid limit",
+    "who approves",
+    "co-op rules"
+   ],
+   "notes": "No limits recorded. The page tool would not open the county site because its rules file could not be read. Title is taken from the file name.",
+   "document_has_personal_details": false,
+   "exact_quotes": [],
+   "save_by_hand": [
+    {
+     "link": "https://aspawebq.acgov.org/gsa/documents/GoodsServicesPPManual.pdf",
+     "reason": "site rules file could not be read, so the page tool will not open it"
+    },
+    {
+     "link": "https://aspawebq.acgov.org/gsa/documents/vendorguide.pdf",
+     "reason": "site rules file could not be read, so the page tool will not open it"
+    },
+    {
+     "link": "https://aspawebq.acgov.org/gsa/departments/purchasing",
+     "reason": "site rules file could not be read, so the page tool will not open it"
+    }
+   ]
+  },
+  {
+   "metro": "San Francisco",
+   "agency": "San Francisco Unified School District",
+   "type": "school district",
+   "county": "San Francisco",
+   "completeness": "Partial",
+   "contracts_it_can_use": "Not found",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": null,
+   "no_quote_rule": "Unclear in the memo. Professional services under $10,000 need no documented price search, except that federal funds need documentation. It also says the limit for all other funds is now under $25,000.",
+   "quote_rule": "$25,000 to under $114,800: get three quotes and keep dated evidence on site. For services under $114,800 the memo says three quotes are needed.",
+   "formal_bid_starts_at": 114800,
+   "formal_rule": "Competitive solicitation at $114,800 or more in 2025, under Public Contract Code 20111. The amount changes every January. Must go through Procurement.",
+   "elected_or_board_approval_above": null,
+   "who_approves": "Not found",
+   "exceptions": "Not found",
+   "local_preference": "Not found",
+   "local_document_on_federal_money": "Federally funded contracts over $114,800 in 2025 need a formal solicitation. Federal funds need price documentation even under $10,000.",
+   "state_rule": "Bids are required above $119,100 for goods and non-construction services in 2026, and above $123,500 from January 1, 2027. State law sets no quote tier. A board may use another public agency's contract for goods (Public Contract Code 20118), and may use state contracts.",
+   "which_rule_decides_local_money": "Local rule: its $114,800 formal limit is stricter than the state's $119,100.",
+   "with_federal_grant_money": "Quotes: local start not found; needed above $15,000 at the latest. Formal at about $114,800: stricter than the federal $350,000.",
+   "document_title": "Policy for Contracts",
+   "document_number": "",
+   "effective_or_revision_date": "Memo September 5, 2025, posted September 10, 2025",
+   "source_link": "https://www.sfusd.edu/ar/node/20729",
+   "read_date": "2026-12-26",
+   "pages_cited": "web page",
+   "not_confirmed": [
+    "who approves",
+    "co-op rules",
+    "2026 bid limit",
+    "board dollar line"
+   ],
+   "notes": "The memo gives two different starting points for three quotes, so the no-quote limit is left blank. The limit shown is for 2025; the 2026 amount was not found. An older district notice (August 2024, not opened) is titled three quotes for purchases of $10,000 to less than $114,500.",
+   "document_has_personal_details": false,
+   "exact_quotes": [
+    {
+     "topic": "Formal bid",
+     "section": "",
+     "page": "web page",
+     "text": "equal to or greater than $114,800",
+     "link": "https://www.sfusd.edu/ar/node/20729"
+    },
+    {
+     "topic": "Quotes",
+     "section": "",
+     "page": "web page",
+     "text": "For purchases of services under $114,800, a school site or department must obtain three (3) quotes.",
+     "link": "https://www.sfusd.edu/ar/node/20729"
+    },
+    {
+     "topic": "No-quote limit",
+     "section": "",
+     "page": "web page",
+     "text": "is now under $25,000",
+     "link": "https://www.sfusd.edu/ar/node/20729"
+    }
+   ],
+   "save_by_hand": []
+  },
+  {
+   "metro": "San Francisco",
+   "agency": "San Francisco Bay Area Rapid Transit District (BART)",
+   "type": "transit",
+   "county": "",
+   "completeness": "Partial",
+   "contracts_it_can_use": "Not found",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": null,
+   "no_quote_rule": "No clear figure. Competition is mentioned for actions over $2,500.",
+   "quote_rule": "Federally funded buys: competitive quotes from $2,500. Small purchase procedures apply below the $10,000 (public works) or $100,000 (purchase contract) limits.",
+   "formal_bid_starts_at": 100000,
+   "formal_rule": "Purchase contracts above $100,000 must be competitively bid. Public works above $10,000 must be competitively bid. Services use a Request for Proposal.",
+   "elected_or_board_approval_above": 100000,
+   "who_approves": "Board of Directors above $100,000. General Manager or Deputy General Manager below $100,000. Department Managers for services and letter agreements below $5,000.",
+   "exceptions": "Not found",
+   "local_preference": "Not allowed. The manual bars local or in-state preference.",
+   "local_document_on_federal_money": "Quotes start at $2,500 for federally funded buys. The manual cites FTA Circular 4220.1F.",
+   "state_rule": "The California rules page does not cover this kind of agency, so its state bid limit was not checked.",
+   "which_rule_decides_local_money": "Local rule: formal at about $100,000. The California limit for this kind of agency was not checked. The local document is old, so confirm it.",
+   "with_federal_grant_money": "Quotes: local start not found; needed above $15,000 at the latest. Formal at about $100,000: stricter than the federal $350,000.",
+   "document_title": "Procurement Manual",
+   "document_number": "Rev 7",
+   "effective_or_revision_date": "June 2010 (Rev 7)",
+   "source_link": "https://www.bart.gov/sites/default/files/docs/Procurement_Manual_2010.pdf",
+   "read_date": "2026-12-26",
+   "pages_cited": "20, 22, 2",
+   "not_confirmed": [
+    "co-op rules",
+    "a manual newer than 2010"
+   ],
+   "notes": "This is a 2010 manual, the newest one found. Limits may have changed since. Section headers say Rev 8, May 2010. The last part of the file (about 20,000 characters) was not read.",
+   "document_has_personal_details": false,
+   "exact_quotes": [
+    {
+     "topic": "Formal bid",
+     "section": "I-4",
+     "page": "20",
+     "text": "must be competitively bid",
+     "link": "https://www.bart.gov/sites/default/files/docs/Procurement_Manual_2010.pdf"
+    },
+    {
+     "topic": "Quotes",
+     "section": "I-4",
+     "page": "20",
+     "text": "the threshold for obtaining competitive quotes shall be $2,500",
+     "link": "https://www.bart.gov/sites/default/files/docs/Procurement_Manual_2010.pdf"
+    },
+    {
+     "topic": "Who approves",
+     "section": "Exhibit A",
+     "page": "22",
+     "text": "Actions above $100,000",
+     "link": "https://www.bart.gov/sites/default/files/docs/Procurement_Manual_2010.pdf"
+    },
+    {
+     "topic": "Local preference",
+     "section": "I-1",
+     "page": "2",
+     "text": "will not implement any procurement practices which give local or in-State Bidders/Proposers preference",
+     "link": "https://www.bart.gov/sites/default/files/docs/Procurement_Manual_2010.pdf"
+    }
+   ],
+   "save_by_hand": []
+  }
+ ],
+ "coop_memberships": [],
+ "documents": [
+  {
+   "agency": "City of Oakland",
+   "document": "Selling to the City of Oakland",
+   "date": "2020 (from the file name)",
+   "link": "https://oaklandca.prelive.opencities.com/files/assets/city/v/1/workplace-employment-standards/documents/selling-to-the-city-of-oakland-2020-final.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Oakland",
+   "document": "City Administrator Contract Authority",
+   "date": "March 2023",
+   "link": "https://oaklandca.prelive.opencities.com/files/assets/city/v/1/workplace-employment-standards/documents/contract-compliance/city-administrator-contract-authority-oca-new_2023-03-16-183320_lvys.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City and County of San Francisco",
+   "document": "Rules and Regulations Pertaining to the San Francisco Administrative Code, Chapter 21",
+   "date": "December 2026",
+   "link": "https://media.api.sf.gov/documents/Chapter_21_Rules_and_Regulations_Dec_2026_FINAL.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City and County of San Francisco",
+   "document": "Chapter 21 Rules and Regulations",
+   "date": "April 2026",
+   "link": "https://media.api.sf.gov/documents/Chapter_21_Rules_and_Regulations_April_2026.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City and County of San Francisco",
+   "document": "Chapter 21 Rules and Regulations",
+   "date": "October 2025",
+   "link": "https://media.api.sf.gov/documents/Chapter_21_Rules_and_Regulations_Final_October_2025.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City and County of San Francisco",
+   "document": "Administrative Code Chapter 21 with Rules and Regulations Incorporated",
+   "date": "",
+   "link": "https://media.api.sf.gov/documents/Administrative_Code_Chapter_21_with_Rules_and_Regulations_Inorporated.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City and County of San Francisco",
+   "document": "Chapter 21 with Rules and Regulations Incorporated",
+   "date": "July 1, 2024",
+   "link": "https://sf.gov/sites/default/files/2024-07/Chapter%2021%20-%20With%20Rules%20and%20Regulations%20Incorporated%20(Updated%2007-01-24).pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Save by hand. Found by search, not read. The site's reader rules were not checked",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City and County of San Francisco",
+   "document": "OCA Memo, Chapter 21 Rules and Regulations Changes",
+   "date": "December 2024",
+   "link": "https://sf.gov/sites/default/files/2024-12/OCA%20Memo%20-%20Chapter%2021%20Rules%20and%20Regulations%20Changes_0.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Save by hand. Found by search, not read. The site's reader rules were not checked",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City and County of San Francisco",
+   "document": "Chapter 21 contracting basics for suppliers",
+   "date": "",
+   "link": "https://www.sf.gov/resource-chapter-21-contracting-basics-suppliers",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Found by search, not read. The site's reader rules were not checked",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City and County of San Francisco",
+   "document": "Procurement 101",
+   "date": "October 2021",
+   "link": "https://SF.GOV/sites/default/files/2021-10/Procurement%20101.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Save by hand. Found by search, not read. The site's reader rules were not checked",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City and County of San Francisco",
+   "document": "Notice of Proposed Rulemaking, Chapter 21 Rules, tracked changes",
+   "date": "2026",
+   "link": "https://media.api.sf.gov/documents/Notice_of_Proposed_Rulemaking_-_Chapter_21_Rules_a_o9msbib.2026_Draft_wTracked_Changes.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City and County of San Francisco",
+   "document": "Ordinance 0123-25",
+   "date": "2025",
+   "link": "https://sfbos.org/sites/default/files/o0123-25.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Save by hand. The site's reader rules could not be confirmed",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City and County of San Francisco",
+   "document": "Procurement 101",
+   "date": "2021-10 (from link)",
+   "link": "https://www.sf.gov/sites/default/files/2021-10/Procurement%20101.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City and County of San Francisco",
+   "document": "Chapter 21 Rules and Regulations (superseded)",
+   "date": "2017-12",
+   "link": "https://www.sfgov.org/oca/sites/default/files/Ch%2021%20Rules%20and%20Regulations%20December%202017%20_0.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Save by hand. Found by search, not read. The site's reader rules were not checked",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Alameda County",
+   "document": "Goods and Services Policies and Procedures Manual",
+   "date": "",
+   "link": "https://aspawebq.acgov.org/gsa/documents/GoodsServicesPPManual.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Save by hand. Site rules file could not be read, so the page tool will not open it",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Alameda County",
+   "document": "Vendor Guide (title from file name)",
+   "date": "",
+   "link": "https://aspawebq.acgov.org/gsa/documents/vendorguide.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Save by hand. Site rules file could not be read, so the page tool will not open it",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Alameda County",
+   "document": "GSA Purchasing department page",
+   "date": "",
+   "link": "https://aspawebq.acgov.org/gsa/departments/purchasing",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Site rules file could not be read, so the page tool will not open it",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "San Francisco Unified School District",
+   "document": "Policy for Contracts",
+   "date": "Memo September 5, 2025, posted September 10, 2025",
+   "link": "https://www.sfusd.edu/ar/node/20729",
+   "kind": "Web page",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "San Francisco Unified School District",
+   "document": "Notice: purchases of $10,000 to less than $114,500 require 3 quotes",
+   "date": "August 13, 2024",
+   "link": "https://sfusd.edu/employees/announcements/2024-08-13-purchases-totaling-10000-less-114500-require-3-quotes",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "San Francisco Unified School District",
+   "document": "Procurement Department",
+   "date": "",
+   "link": "https://www.sfusd.edu/es/node/8992",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "San Francisco Unified School District",
+   "document": "Bids/RFP Process",
+   "date": "",
+   "link": "https://www.sfusd.edu/es/node/7642",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "San Francisco Unified School District",
+   "document": "Purchasing page (node 18611)",
+   "date": "",
+   "link": "https://www.sfusd.edu/es/node/18611",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "San Francisco Bay Area Rapid Transit District (BART)",
+   "document": "Procurement Manual",
+   "date": "June 2010 (Rev 7)",
+   "link": "https://www.bart.gov/sites/default/files/docs/Procurement_Manual_2010.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "San Francisco Bay Area Rapid Transit District (BART)",
+   "document": "Procurement page",
+   "date": "",
+   "link": "https://www.bart.gov/about/business/procurement",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "San Francisco Bay Area Rapid Transit District (BART)",
+   "document": "Protest Procedures",
+   "date": "2025",
+   "link": "https://www.bart.gov/sites/default/files/2025-10/BART%20Protest%20Procedures%20Rev.%202025.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "San Francisco Bay Area Rapid Transit District (BART)",
+   "document": "Small Business Program for Non-Federal Funded Contracts",
+   "date": "",
+   "link": "https://www.bart.gov/sites/default/files/docs/Small%20Business%20Program%20for%20Non-Federal%20Funded%20Contracts.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "San Francisco Bay Area Rapid Transit District (BART)",
+   "document": "DBE Program and Appendices",
+   "date": "October 24, 2018",
+   "link": "https://www.bart.gov/sites/default/files/docs/BART%20DBE%20Program%20and%20Appendices%2010242018.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  }
+ ]
+}

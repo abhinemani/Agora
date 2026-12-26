@@ -10212,7 +10212,7 @@
     "dated": "Issued June 30, 2026"
    },
    "how": "official",
-   "asks": "The district’s own policy can be stricter."
+   "asks": "The auditor’s questionnaire for the year that ended June 30, 2026 still tests at $10,000. The district’s own policy can be stricter."
   },
   {
    "id": "az-sch-quotes3",
@@ -10232,6 +10232,11 @@
      "text": "Keep every quote, and who was asked. If a vendor gave none, keep the reason.",
      "quote": "This should include vendors that did not provide a quote, including the reason no quote was provided, if known.",
      "cite": "Written Quote Guidelines"
+    },
+    {
+     "text": "Pick the one most advantageous to the district, and write down why if it isn’t the cheapest.",
+     "quote": "document the rationale for the determination if a vendor is selected based on factors other than the lowest price",
+     "cite": "Uniform System of Financial Records, Procurement, page 6 (A.R.S. 15-271)"
     }
    ],
    "limits": [],
@@ -10245,7 +10250,7 @@
     "dated": "Issued June 30, 2026"
    },
    "how": "official",
-   "asks": "The district’s own policy can be stricter."
+   "asks": "The auditor’s questionnaire for the year that ended June 30, 2026 still tests at $10,000. The district’s own policy can be stricter."
   },
   {
    "id": "az-sch-gsa",
@@ -12620,6 +12625,172 @@
    },
    "how": "official",
    "asks": "This is a county education office’s notice, not the state chancellor’s. The 2027 figure for community colleges hadn’t been announced on December 11, 2026."
+  },
+  {
+   "id": "cas-small-1",
+   "state": "CA",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "small",
+   "name": "State purchases under $20,000",
+   "covers": "A California state department with purchasing authority can buy goods or technology from one supplier when it shows the price is fair and reasonable.",
+   "things": [],
+   "min": null,
+   "max": 19999.99,
+   "only": null,
+   "conditions": [
+    {
+     "text": "What your department may buy itself, and up to how much, is set in its own approval letter from the Department of General Services.",
+     "quote": "State departments are each issued a Purchasing Authority Approval Letter (PAAL) that explains the specific authority granted dollar thresholds vary by state department",
+     "cite": "SCM Vol. 2, 100.2",
+     "url": "https://www.dgs.ca.gov/PD/Resources/SCM/TOC/1/Chapter-View"
+    },
+    {
+     "text": "Without approved purchasing authority, a department can’t buy goods over $100, or any technology, itself.",
+     "quote": "state departments that are subject to DGS oversight and functioning without approved purchasing authority are prohibited from the following",
+     "cite": "SCM Vol. 2, 100.1",
+     "url": "https://www.dgs.ca.gov/PD/Resources/SCM/TOC/1/Chapter-View"
+    },
+    {
+     "text": "Show the price is fair by one of the manual’s methods, such as an earlier quote or a catalog price, and keep it in the file.",
+     "quote": "it is required that the pricing be evaluated and determined fair and reasonable by following one of the techniques",
+     "cite": "SCM Vol. 2, 1510"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "State agencies may conduct acquisitions and execute contracts using the Fair and Reasonable (F&R) Acquisition Method for transactions valued less than $20,000.00",
+   "cite": "SCM Vol. 2, 1510",
+   "source": {
+    "label": "California State Contracting Manual, Volume 2, chapter 1500, Acquisition Method, Non-Competitive",
+    "url": "https://www.dgs.ca.gov/PD/Resources/SCM/TOC/15/Chapter-View",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": "What does your department’s Purchasing Authority Approval Letter allow? Services other than technology follow Volume 1 of the manual."
+  },
+  {
+   "id": "cas-small-2",
+   "state": "CA",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "small",
+   "name": "State purchases of goods from $20,000 to $100,000",
+   "covers": "A California state department with the authority to do so asks for quotes. Technology can be bought this way up to $1,000,000.",
+   "things": [],
+   "min": 20000,
+   "max": 100000,
+   "only": null,
+   "conditions": [
+    {
+     "text": "What your department may buy itself, and up to how much, is set in its own approval letter from the Department of General Services.",
+     "quote": "State departments are each issued a Purchasing Authority Approval Letter (PAAL) that explains the specific authority granted dollar thresholds vary by state department",
+     "cite": "SCM Vol. 2, 100.2",
+     "url": "https://www.dgs.ca.gov/PD/Resources/SCM/TOC/1/Chapter-View"
+    },
+    {
+     "text": "Up to $50,000, get bids from at least three bidders unless you advertise.",
+     "quote": "Achieving competition within this dollar range is defined as receiving responsive bids from at least three (3) responsible bidders, if the solicitation is not advertised",
+     "cite": "SCM Vol. 2, 1405.4"
+    },
+    {
+     "text": "Goods over $50,000 need a written request, advertised in the state’s contracts register.",
+     "quote": "Any goods transaction that exceeds $50,000.00",
+     "cite": "SCM Vol. 2, 1405.1"
+    },
+    {
+     "text": "Goods over $100,000 need a formal invitation for bids.",
+     "quote": "For non-IT goods procurements exceeding $100,000.00, the use of the IFB for non-IT goods format is required",
+     "cite": "SCM Vol. 2, 1400"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "The following table provides the dollar thresholds for identifying the informal dollar thresholds when using the competitive acquisition method",
+   "cite": "SCM Vol. 2, 1405.1",
+   "source": {
+    "label": "California State Contracting Manual, Volume 2, chapter 1400, Acquisition Method, Competitive",
+    "url": "https://www.dgs.ca.gov/PD/Resources/SCM/TOC/14/Chapter-View",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": "What does your department’s Purchasing Authority Approval Letter allow? Services other than technology follow Volume 1 of the manual."
+  },
+  {
+   "id": "cas-small-business",
+   "state": "CA",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "small",
+   "name": "State purchases from certified small or disabled veteran businesses, under $250,000",
+   "covers": "A California state department with the authority to do so can buy without advertising by getting quotes from two certified small businesses, or two certified disabled veteran businesses.",
+   "things": [],
+   "min": 5000.01,
+   "max": 249999.99,
+   "only": "Only from a California certified small business or disabled veteran business enterprise",
+   "conditions": [
+    {
+     "text": "What your department may buy itself, and up to how much, is set in its own approval letter from the Department of General Services.",
+     "quote": "State departments are each issued a Purchasing Authority Approval Letter (PAAL) that explains the specific authority granted dollar thresholds vary by state department",
+     "cite": "SCM Vol. 2, 100.2",
+     "url": "https://www.dgs.ca.gov/PD/Resources/SCM/TOC/1/Chapter-View"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "without advertising as long as price quotations are obtained from two or more certified SB/Micros or two or more DVBEs",
+   "cite": "SCM Vol. 2, 1405.3",
+   "source": {
+    "label": "California State Contracting Manual, Volume 2, chapter 1400, Acquisition Method, Competitive",
+    "url": "https://www.dgs.ca.gov/PD/Resources/SCM/TOC/14/Chapter-View",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": "What does your department’s Purchasing Authority Approval Letter allow? Services other than technology follow Volume 1 of the manual."
+  },
+  {
+   "id": "cas-emergency",
+   "state": "CA",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "emergency",
+   "name": "Emergency",
+   "covers": "A California state department can buy without competition when buying at once is necessary to protect public health, welfare or safety.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Your department’s director, or someone they name, approves it.",
+     "quote": "Approval of the Department Director or designee",
+     "cite": "SCM Vol. 2, 800"
+    },
+    {
+     "text": "Write down the emergency, why it couldn’t wait, the price and the suppliers contacted.",
+     "quote": "The names and quotations of suppliers contacted",
+     "cite": "SCM Vol. 2, 800"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Departments are not required to conduct competitive solicitations when the determination has been made that acquisitions are needed on an emergency basis",
+   "cite": "SCM Vol. 2, 800",
+   "source": {
+    "label": "California State Contracting Manual, Volume 2, chapter 800, Emergency Purchases",
+    "url": "https://www.dgs.ca.gov/PD/Resources/SCM/TOC/8/Chapter-View",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": "What does your department’s Purchasing Authority Approval Letter allow? Services other than technology follow Volume 1 of the manual."
   },
   {
    "id": "den-g-pcard",
@@ -22178,6 +22349,202 @@
    },
    "how": "official",
    "asks": null
+  },
+  {
+   "id": "cos-small-1",
+   "state": "CO",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "small",
+   "name": "State purchases up to $50,000",
+   "covers": "A Colorado state agency with delegated purchasing authority can buy goods or services up to $50,000 without competition. One without it can buy up to $5,000.",
+   "things": [],
+   "min": null,
+   "max": 50000,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Without delegated purchasing authority, the limit is $5,000.",
+     "quote": "A governmental body without delegated purchasing authority may purchase goods or services up to a limit of $5,000",
+     "cite": "Rule R-24-103-201-01(a)(i)"
+    },
+    {
+     "text": "The price has to be fair and reasonable.",
+     "quote": "Small purchases are subject to the requirement that prices paid be fair and reasonable",
+     "cite": "Rule R-24-103-201-02(a)"
+    },
+    {
+     "text": "If a mandatory state price agreement covers it, use that, unless the chief procurement officer agrees in writing.",
+     "quote": "Mandatory price agreements shall be used by all governmental bodies if and when the supplies or services are needed",
+     "cite": "Rule R-24-102-202-01(c)"
+    }
+   ],
+   "limits": [
+    {
+     "text": "Don’t divide a purchase to make it small.",
+     "quote": "Procurements shall not be artificially divided so as to constitute small purchases under this rule",
+     "cite": "Rule R-24-103-204"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "A governmental body with delegated purchasing authority may purchase goods or services up to$50,000",
+   "cite": "Rule R-24-103-201-01(a)(ii)",
+   "source": {
+    "label": "Colorado Procurement Code and Rules, the state’s own combined copy, updated August 1, 2026",
+    "url": "https://osc.colorado.gov/sites/osc/files/documents/Unofficial%20Code%20&%20Rules%20Updated%2008-01-2026.pdf",
+    "dated": "Rule change effective July 1, 2026"
+   },
+   "how": "official",
+   "asks": "Does your agency have delegated purchasing authority? Some state colleges and universities have chosen to follow their own rules."
+  },
+  {
+   "id": "cos-small-2",
+   "state": "CO",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "small",
+   "name": "State purchases over $50,000, up to $350,000",
+   "covers": "A Colorado state agency can use a documented quote: it posts the request on the state’s electronic system and picks the best acceptable answer.",
+   "things": [],
+   "min": 50000.01,
+   "max": 350000,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Post the request on the electronic procurement system for at least three business days in a row.",
+     "quote": "shall be published for at least three consecutive business days",
+     "cite": "Rule R-24-103-201-05(a)"
+    },
+    {
+     "text": "Write down why the answer chosen is the most advantageous. Price is the main consideration.",
+     "quote": "The basis for the selection must be documented",
+     "cite": "Rule R-24-103-204-01(c)"
+    },
+    {
+     "text": "For services, the procurement official checks that the price is fair and reasonable.",
+     "quote": "Procurement of services greater than $50,000 must be reviewed by the procurement official or his or her designee to determine if prices or rates are fair and reasonable",
+     "cite": "Rule R-24-103-201-02(c)"
+    },
+    {
+     "text": "If a mandatory state price agreement covers it, use that, unless the chief procurement officer agrees in writing.",
+     "quote": "Mandatory price agreements shall be used by all governmental bodies if and when the supplies or services are needed",
+     "cite": "Rule R-24-102-202-01(c)"
+    }
+   ],
+   "limits": [
+    {
+     "text": "Don’t divide a purchase to make it small.",
+     "quote": "Procurements shall not be artificially divided so as to constitute small purchases under this rule",
+     "cite": "Rule R-24-103-204"
+    },
+    {
+     "text": "Only a procurement official, or someone they name, runs the request.",
+     "quote": "Solicitations shall be conducted only by a procurement official or his or her designee",
+     "cite": "Rule R-24-103-201-04(c)"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "Goods and services up to $350,000 may be purchased using a documented quote process",
+   "cite": "Rule R-24-103-201-01(b)",
+   "source": {
+    "label": "Colorado Procurement Code and Rules, the state’s own combined copy, updated August 1, 2026",
+    "url": "https://osc.colorado.gov/sites/osc/files/documents/Unofficial%20Code%20&%20Rules%20Updated%2008-01-2026.pdf",
+    "dated": "Rule change effective July 1, 2026"
+   },
+   "how": "official",
+   "asks": "Some state colleges and universities have chosen to follow their own rules."
+  },
+  {
+   "id": "cos-sole",
+   "state": "CO",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "sole_source",
+   "name": "Only one supplier",
+   "covers": "A Colorado state agency can buy without competition when only one good or service meets the need and only one vendor can provide it.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "The procurement official writes down why there is only one source.",
+     "quote": "The procurement official or his or her designee shall make a written determination that a procurement is sole source, setting forth the reasons",
+     "cite": "Rule R-24-103-205(b)"
+    },
+    {
+     "text": "Where it applies, post a notice for at least three business days.",
+     "quote": "shall publish a notice of the sole source on an electronic procurement system for not less than three business days",
+     "cite": "Rule R-24-103-205(d)"
+    }
+   ],
+   "limits": [
+    {
+     "text": "A brand name alone isn’t enough.",
+     "quote": "A requirement for a particular proprietary item (i.e., a brand name specification) does not justify a sole source procurement if there is more than one potential bidder or offeror for that item",
+     "cite": "Rule R-24-103-205(a)"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "A sole source procurement is justified when there is only one good or service that can reasonably meet the need and there is only one vendor who can provide the good or service",
+   "cite": "Rule R-24-103-205(a)",
+   "source": {
+    "label": "Colorado Procurement Code and Rules, the state’s own combined copy, updated August 1, 2026",
+    "url": "https://osc.colorado.gov/sites/osc/files/documents/Unofficial%20Code%20&%20Rules%20Updated%2008-01-2026.pdf",
+    "dated": "Rule change effective July 1, 2026"
+   },
+   "how": "official",
+   "asks": "Some state colleges and universities have chosen to follow their own rules."
+  },
+  {
+   "id": "cos-emergency",
+   "state": "CO",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "emergency",
+   "name": "Emergency",
+   "covers": "A Colorado state agency can buy without the usual process when public health, welfare or safety is threatened and the need can’t wait.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Get as much competition as the time allows.",
+     "quote": "such emergency procurements shall be made with such competition as is practicable under the circumstances",
+     "cite": "C.R.S. 24-103-206"
+    },
+    {
+     "text": "Put the reason for the emergency and for the contractor in the file.",
+     "quote": "A written determination of the basis for the emergency and for the selection of the particular contractor shall be included in the contract file",
+     "cite": "C.R.S. 24-103-206"
+    }
+   ],
+   "limits": [
+    {
+     "text": "Buy only what the emergency needs.",
+     "quote": "in such quantities as are necessary to meet the emergency",
+     "cite": "Rule R-24-103-206-02"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "make or authorize others to make emergency procurements when there exists a threat to public health, welfare, or safety under emergency conditions",
+   "cite": "C.R.S. 24-103-206",
+   "source": {
+    "label": "Colorado Procurement Code and Rules, the state’s own combined copy, updated August 1, 2026",
+    "url": "https://osc.colorado.gov/sites/osc/files/documents/Unofficial%20Code%20&%20Rules%20Updated%2008-01-2026.pdf",
+    "dated": "Rule change effective July 1, 2026"
+   },
+   "how": "official",
+   "asks": "Some state colleges and universities have chosen to follow their own rules."
   },
   {
    "id": "ct-small",
@@ -38155,11 +38522,11 @@
    "use": "rule",
    "path": "exempt",
    "name": "Small one-time purchases by a state department",
-   "covers": "A Massachusetts state department can buy without a competition when the total stays under the state’s incidental amount. The regulation doesn’t print the amount.",
+   "covers": "A Massachusetts state department can buy without a competition when the total stays under the state’s incidental amount. The regulation doesn’t print the amount; the state’s procurement handbook gives $10,000.",
    "things": [],
    "min": null,
    "max": null,
-   "only": "Only below an amount this regulation doesn’t give",
+   "only": "Only below the state’s incidental amount, which its procurement handbook gives as $10,000",
    "conditions": [],
    "limits": [],
    "approver": null,
@@ -38171,7 +38538,7 @@
     "url": "https://www.mass.gov/doc/801-cmr-21-procurement-of-commodities-or-services-including-human-and-social-services/download",
     "dated": "As held, read December 26, 2026"
    },
-   "asks": "Ask the state’s Operational Services Division for the incidental purchase amount."
+   "asks": "Is this a one-time need, and is it missing from the state’s own contracts?"
   },
   {
    "id": "mas-emergency",
@@ -38223,6 +38590,133 @@
     "url": "https://www.mass.gov/doc/801-cmr-21-procurement-of-commodities-or-services-including-human-and-social-services/download",
     "dated": "As held, read December 26, 2026"
    },
+   "asks": null
+  },
+  {
+   "id": "mas-small",
+   "state": "MA",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "small",
+   "name": "One-time purchases under $10,000",
+   "covers": "A Massachusetts state department can buy without competition when the need is one-time and wasn’t planned.",
+   "things": [],
+   "min": null,
+   "max": 9999.99,
+   "only": null,
+   "conditions": [
+    {
+     "text": "If a statewide contract has it, use that, whatever the price.",
+     "quote": "Departments must use Statewide Contracts if the commodity or service is available, even for purchases less than $10,000",
+     "cite": "Best Value Procurements Handbook, Incidental Purchases"
+    },
+    {
+     "text": "If you will buy it again and the total will pass $10,000, run a competitive procurement.",
+     "quote": "the incidental purchase exception does not apply and a competitive procurement must be conducted",
+     "cite": "Best Value Procurements Handbook, Incidental Purchases"
+    },
+    {
+     "text": "From $10,000 up, post a request for responses on COMMBUYS. At $250,000 a year or less, it has to favor the state’s registered small businesses.",
+     "quote": "procurements are categorized as either small procurements ($250,000 or less in estimated annual value) or large procurements",
+     "cite": "Best Value Procurements Handbook, Requests for Response"
+    }
+   ],
+   "limits": [
+    {
+     "text": "Legal services, contracted employees and leases never qualify.",
+     "quote": "such as contracted employees, legal services, and leases, cannot be considered incidental purchases regardless of the dollar value",
+     "cite": "Best Value Procurements Handbook, Incidental Purchases"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "a one-time, non-recurring, unanticipated need for goods and/or services with a total dollar value of up to $10,000",
+   "cite": "801 CMR 21.05(1), as set out in the state’s procurement handbook",
+   "source": {
+    "label": "Massachusetts Operational Services Division, Conducting Best Value Procurements, Eighth Edition",
+    "dated": "October 29, 2026",
+    "url": "https://www.mass.gov/doc/conducting-best-value-procurements-handbook/download"
+   },
+   "how": "official",
+   "asks": "Is this a one-time need, and is it missing from the state’s own contracts?"
+  },
+  {
+   "id": "mas-sole",
+   "state": "MA",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "sole_source",
+   "name": "Only one supplier",
+   "covers": "A Massachusetts state department can buy a proprietary product or service straight from the only vendor able to provide it.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Check, and write down, that no one else can provide it.",
+     "quote": "the Department must conduct and document appropriate due diligence",
+     "cite": "Best Value Procurements Handbook, Proprietary Products and Services"
+    }
+   ],
+   "limits": [
+    {
+     "text": "Without a proprietary product, one vendor isn’t enough: get the state’s approval and post a notice.",
+     "quote": "801 CMR 21.00 does not recognize “sole source” procurements as a competitive procurement exception",
+     "cite": "Best Value Procurements Handbook, Due Diligence"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "Where only one Vendor is authorized, licensed, or otherwise capable of providing the required proprietary product or service, the Department may procure directly from that Vendor",
+   "cite": "Best Value Procurements Handbook, Proprietary Products and Services",
+   "source": {
+    "label": "Massachusetts Operational Services Division, Conducting Best Value Procurements, Eighth Edition",
+    "dated": "October 29, 2026",
+    "url": "https://www.mass.gov/doc/conducting-best-value-procurements-handbook/download"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "mas-emergency-2",
+   "state": "MA",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "emergency",
+   "name": "Emergency",
+   "covers": "A Massachusetts state department can buy at once when something unforeseen makes the need urgent.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Get competitive prices where you can.",
+     "quote": "When practicable, Departments should seek competitive pricing, even when entering into an emergency contract",
+     "cite": "Best Value Procurements Handbook, Emergency Contracts"
+    }
+   ],
+   "limits": [
+    {
+     "text": "Buy only what the emergency needs.",
+     "quote": "Emergency contracts must be limited to the goods or services necessary to address the immediate emergency",
+     "cite": "Best Value Procurements Handbook, Emergency Contracts"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "Departments may use an emergency procurement when unforeseen circumstances require the immediate acquisition of goods or services to address an urgent need",
+   "cite": "801 CMR 21.05(3), as set out in the state’s procurement handbook",
+   "source": {
+    "label": "Massachusetts Operational Services Division, Conducting Best Value Procurements, Eighth Edition",
+    "dated": "October 29, 2026",
+    "url": "https://www.mass.gov/doc/conducting-best-value-procurements-handbook/download"
+   },
+   "how": "official",
    "asks": null
   },
   {
@@ -39876,6 +40370,115 @@
     "label": "Michigan Compiled Laws 380.1274, as published by the legislature",
     "url": "https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-380-1274",
     "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "mis-small-1",
+   "state": "MI",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "small",
+   "name": "State purchases up to $5,000",
+   "covers": "A Michigan state agency can buy by phone, email or online, with no set number of quotes.",
+   "things": [],
+   "min": null,
+   "max": 5000,
+   "only": null,
+   "conditions": [
+    {
+     "text": "It can’t already be on a state agreement or purchase order contract.",
+     "quote": "that is not on a master agreement, or on a purchase order contract",
+     "cite": "Procurement Policy Manual 5.6.1"
+    },
+    {
+     "text": "Check that the price is a good one. Get more than one where you can.",
+     "quote": "due diligence is encouraged to ensure best pricing is obtained including obtaining multiple bids when practicable",
+     "cite": "Procurement Policy Manual 5.6.1"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "There is no minimum quote requirement for this bidding method",
+   "cite": "Procurement Policy Manual 5.6.1",
+   "source": {
+    "label": "Michigan Procurement Policy Manual, Chapter 5, Pre-Solicitation",
+    "dated": "Revised May 10, 2024",
+    "url": "https://www.michigan.gov/-/media/Project/Websites/dtmb/Procurement/documents/MPPM/Chapter_5__PreSolicitation.pdf"
+   },
+   "how": "official",
+   "asks": "Has your agency been given authority to buy this itself, and is it already on a state contract?"
+  },
+  {
+   "id": "mis-small-2",
+   "state": "MI",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "small",
+   "name": "State purchases over $5,000, up to $50,000",
+   "covers": "A Michigan state agency asks for three quotes. It doesn’t have to post the request.",
+   "things": [],
+   "min": 5000.01,
+   "max": 50000,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Over $50,000 needs formal bidding, posted on the state’s system.",
+     "quote": "Formal solicitations must be posted on the SIGMA system, unless written approval is obtained from the Chief Procurement Officer or designee",
+     "cite": "Procurement Policy Manual 5.4"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Reasonable effort must be made to obtain 3 viable quotes",
+   "cite": "Procurement Policy Manual 5.3.2",
+   "source": {
+    "label": "Michigan Procurement Policy Manual, Chapter 5, Pre-Solicitation",
+    "dated": "Revised May 10, 2024",
+    "url": "https://www.michigan.gov/-/media/Project/Websites/dtmb/Procurement/documents/MPPM/Chapter_5__PreSolicitation.pdf"
+   },
+   "how": "official",
+   "asks": "Has your agency been given authority to buy this itself, and is it already on a state contract? A request limited to the state’s community program suppliers can go up to $500,000 with three quotes."
+  },
+  {
+   "id": "mis-emergency",
+   "state": "MI",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "emergency",
+   "name": "Emergency",
+   "covers": "A Michigan state agency can buy without bidding to protect public health or safety from an imminent threat.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Report it to the State Administrative Board within 30 days.",
+     "quote": "the agency is required to report in writing to the Administrative Board within thirty (30) days of the purchase",
+     "cite": "Procurement Policy Manual 5.7.1"
+    },
+    {
+     "text": "Over $50,000, the Chief Procurement Officer has to approve it.",
+     "quote": "The Chief Procurement Officer or designee must approve any emergency purchase over $50,000 related to the protection of public health and safety",
+     "cite": "Procurement Policy Manual 5.7.1"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "competitive solicitation is not required if the purchase is necessary for the imminent protection of public health or safety or to mitigate an imminent threat to public health or safety",
+   "cite": "Procurement Policy Manual 5.7.1",
+   "source": {
+    "label": "Michigan Procurement Policy Manual, Chapter 5, Pre-Solicitation",
+    "dated": "Revised May 10, 2024",
+    "url": "https://www.michigan.gov/-/media/Project/Websites/dtmb/Procurement/documents/MPPM/Chapter_5__PreSolicitation.pdf"
    },
    "how": "official",
    "asks": null
@@ -44900,6 +45503,113 @@
    "asks": null
   },
   {
+   "id": "mts-small-1",
+   "state": "MT",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "small",
+   "name": "State purchases under $10,000",
+   "covers": "A Montana state agency can buy in the way that best meets its needs.",
+   "things": [],
+   "min": null,
+   "max": 9999.99,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "Don’t split a purchase to fit.",
+     "quote": "Procurement requirements may not be artificially divided so as to constitute a small purchase or limited solicitation",
+     "cite": "MCA 18-4-305",
+     "url": "https://mca.legmt.gov/bills/mca/title_0180/chapter_0040/part_0030/section_0050/0180-0040-0030-0050.html"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "Agency may choose a purchasing technique that best meets its needs for all purchases with a total contract value of less than $10,000",
+   "cite": "Delegation agreement 5.1",
+   "source": {
+    "label": "Montana Department of Administration, 2025 purchasing agreement with the Legislative Branch",
+    "url": "https://archive.legmt.gov/content/Committees/Interim/2025-2026/Legislative-Council/October_28-29_2025/1.3_2025_DOA_DELEGATIONAGR.pdf",
+    "dated": "In effect for 2025"
+   },
+   "how": "official",
+   "asks": "These amounts come from the state’s 2025 agreement with one agency. Check your agency’s own agreement with the State Procurement Services Division."
+  },
+  {
+   "id": "mts-small-2",
+   "state": "MT",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "small",
+   "name": "State purchases from $10,000 to under $100,000",
+   "covers": "A Montana state agency asks at least three sources, by phone or in writing.",
+   "things": [],
+   "min": 10000,
+   "max": 99999.99,
+   "only": null,
+   "conditions": [
+    {
+     "text": "At $100,000 or more, the State Procurement Services Division runs the purchase.",
+     "quote": "for any services or supply purchase with a total contract value of $100,000 or more for processing by the Division",
+     "cite": "Delegation agreement 5.3"
+    }
+   ],
+   "limits": [
+    {
+     "text": "Don’t split a purchase to fit.",
+     "quote": "Procurement requirements may not be artificially divided so as to constitute a small purchase or limited solicitation",
+     "cite": "MCA 18-4-305",
+     "url": "https://mca.legmt.gov/bills/mca/title_0180/chapter_0040/part_0030/section_0050/0180-0040-0030-0050.html"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "A limited solicitation requires a solicitation from a minimum of three viable sources, if available, either orally or in writing",
+   "cite": "Delegation agreement 5.2",
+   "source": {
+    "label": "Montana Department of Administration, 2025 purchasing agreement with the Legislative Branch",
+    "url": "https://archive.legmt.gov/content/Committees/Interim/2025-2026/Legislative-Council/October_28-29_2025/1.3_2025_DOA_DELEGATIONAGR.pdf",
+    "dated": "In effect for 2025"
+   },
+   "how": "official",
+   "asks": "These amounts come from the state’s 2025 agreement with one agency. Check your agency’s own agreement with the State Procurement Services Division."
+  },
+  {
+   "id": "mts-sole",
+   "state": "MT",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "sole_source",
+   "name": "Only one supplier",
+   "covers": "A Montana state agency’s procurement officer can decide that only one source will do, within the amount the state has let the agency buy itself.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Over $100,000, a public notice goes up for ten business days first.",
+     "quote": "ten (10) business days to allow for public review and comment",
+     "cite": "Delegation agreement 5.4"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "An Agency APO may determine that a purchase is a sole source/sole brand for purchases with a total contract value within the Agency delegated procurement authority",
+   "cite": "Delegation agreement 5.4",
+   "source": {
+    "label": "Montana Department of Administration, 2025 purchasing agreement with the Legislative Branch",
+    "url": "https://archive.legmt.gov/content/Committees/Interim/2025-2026/Legislative-Council/October_28-29_2025/1.3_2025_DOA_DELEGATIONAGR.pdf",
+    "dated": "In effect for 2025"
+   },
+   "how": "official",
+   "asks": "These amounts come from the state’s 2025 agreement with one agency. Check your agency’s own agreement with the State Procurement Services Division."
+  },
+  {
    "id": "nc-small-1",
    "state": "NC",
    "gov": null,
@@ -49317,6 +50027,152 @@
     "label": "New Hampshire RSA chapter 28, County Commissioners",
     "url": "https://gc.nh.gov/rsa/html/ii/28/28-mrg.htm",
     "dated": "Read December 25, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "nhs-small-1",
+   "state": "NH",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "small",
+   "name": "State purchases up to $1,000",
+   "covers": "A New Hampshire state agency that has been authorized can buy straight from a vendor, by field purchase order or purchasing card.",
+   "things": [],
+   "min": null,
+   "max": 1000,
+   "only": null,
+   "conditions": [
+    {
+     "text": "The state’s purchasing director has to have authorized your agency.",
+     "quote": "the director may, upon written request of an agency",
+     "cite": "Adm 607.06(a)"
+    }
+   ],
+   "limits": [
+    {
+     "text": "Don’t split an order to stay under $1,000.",
+     "quote": "in such a way as to split orders that total more than $1,000",
+     "cite": "Adm 607.06(f)"
+    },
+    {
+     "text": "If it’s on a state contract, use the contract.",
+     "quote": "A field purchase order shall not be utilized to requisition items under a preexisting state contract unless specifically stated",
+     "cite": "Adm 607.06(g)"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "authorize the agency to purchase commodities directly from vendors by the use of field purchase orders",
+   "cite": "Adm 607.06(a)",
+   "source": {
+    "label": "New Hampshire Administrative Rules, Adm 600",
+    "dated": "In effect since July 29, 2023",
+    "url": "https://gc.nh.gov/rules/state_agencies/adm600.html"
+   },
+   "how": "official",
+   "asks": "Has your agency been authorized to use field purchase orders or a purchasing card? If not, the request goes through the state’s purchasing division."
+  },
+  {
+   "id": "nhs-small-2",
+   "state": "NH",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "small",
+   "name": "State purchases over $1,000, up to $10,000",
+   "covers": "New Hampshire’s purchasing division can buy it for a state agency without competitive bidding, when that is best for the state.",
+   "things": [],
+   "min": 1000.01,
+   "max": 10000,
+   "only": null,
+   "conditions": [
+    {
+     "text": "If a state contract already covers it, use that, unless the commissioner grants a waiver.",
+     "quote": "Agencies shall make use of contracts which have been entered into by the department of administrative services",
+     "cite": "RSA 21-I:17-c"
+    },
+    {
+     "text": "Over $10,000 without competitive bidding needs the commissioner’s written approval.",
+     "quote": "may be made by the director of procurement and support services without the written approval of the commissioner",
+     "cite": "RSA 21-I:11, I(a)(3)"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "When the best interests of the state would be served thereby and the purchase involves a total expenditure of not more than $10,000 or is a purchase in an approved class",
+   "cite": "RSA 21-I:11, I(a)(2)(A)",
+   "source": {
+    "label": "New Hampshire Revised Statutes, chapter 21-I",
+    "dated": "Read December 26, 2026",
+    "url": "https://gc.nh.gov/rsa/html/I/21-I/21-I-mrg.htm"
+   },
+   "how": "official",
+   "asks": "The agency sends the request to the state’s purchasing division, which makes the purchase."
+  },
+  {
+   "id": "nhs-sole",
+   "state": "NH",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "sole_source",
+   "name": "Only one supplier",
+   "covers": "New Hampshire’s purchasing division can buy without bidding when a reasonable check shows only one source.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Over $10,000, the commissioner approves it in writing.",
+     "quote": "may be made by the director of procurement and support services without the written approval of the commissioner",
+     "cite": "RSA 21-I:11, I(a)(3)"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "When after reasonable investigation, it appears that any required unit or item of supply, or brand of such unit or item, is procurable by the state from only one source",
+   "cite": "RSA 21-I:11, I(a)(2)(B)",
+   "source": {
+    "label": "New Hampshire Revised Statutes, chapter 21-I",
+    "dated": "Read December 26, 2026",
+    "url": "https://gc.nh.gov/rsa/html/I/21-I/21-I-mrg.htm"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "nhs-emergency",
+   "state": "NH",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "emergency",
+   "name": "Emergency",
+   "covers": "The governor can authorize the state’s purchasing director to buy without bidding in an emergency.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "The governor.",
+    "quote": "he or she may authorize the director of procurement and support services to make a purchase without competitive bidding",
+    "cite": "RSA 21-I:11, I(a)(2)(D)"
+   },
+   "papers": [],
+   "quote": "When, in the opinion of the governor, an emergency exists of a nature which requires the immediate procurement of supplies",
+   "cite": "RSA 21-I:11, I(a)(2)(D)",
+   "source": {
+    "label": "New Hampshire Revised Statutes, chapter 21-I",
+    "dated": "Read December 26, 2026",
+    "url": "https://gc.nh.gov/rsa/html/I/21-I/21-I-mrg.htm"
    },
    "how": "official",
    "asks": null
@@ -55813,6 +56669,188 @@
    "asks": null
   },
   {
+   "id": "nys-small",
+   "state": "NY",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "small",
+   "name": "State purchases up to $150,000",
+   "covers": "A New York state agency can buy commodities or services up to $150,000 without a formal competition.",
+   "things": [],
+   "min": null,
+   "max": 150000,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Look first at the state’s preferred sources: Corcraft, and the programs for people who are blind or disabled.",
+     "quote": "First: Preferred source offerings",
+     "cite": "NYS Procurement Guidelines, 2.3 (State Finance Law 163(3) and (4))",
+     "url": "https://ogs.ny.gov/system/files/documents/2025/01/february-2025-nys-procurement-guidelines.pdf"
+    },
+    {
+     "text": "Then use an OGS centralized contract if one meets the need. Agencies whose head the governor doesn’t appoint have a choice on services and technology.",
+     "quote": "State Finance Law requires that Agencies utilize OGS centralized contracts to purchase commodities, services, and technology that meet the Agency’s form, function, and utility requirements",
+     "cite": "NYS Procurement Guidelines, 2.3.2",
+     "url": "https://ogs.ny.gov/system/files/documents/2025/01/february-2025-nys-procurement-guidelines.pdf"
+    }
+   ],
+   "limits": [],
+   "approver": {
+    "text": "The State Comptroller, over $50,000",
+    "quote": "State Agency contracts over $50,000 (State Finance Law (SFL) § 112(2))",
+    "cite": "State Finance Law 112(2)"
+   },
+   "papers": [],
+   "quote": "State Agency purchases of commodities or services not exceeding $150,000 (SFL § 163(6))",
+   "cite": "State Finance Law 163(6), as the State Comptroller sets it out",
+   "source": {
+    "label": "New York State Comptroller, Guide to Financial Operations, XI.2.A Thresholds",
+    "url": "https://www.osc.ny.gov/state-agencies/gfo/chapter-xi/xi2a-thresholds",
+    "dated": "Revised June 23, 2026"
+   },
+   "how": "official",
+   "asks": "The state’s own Discretionary Purchasing Guidelines of August 2025 still say $50,000 where the Comptroller’s page of June 2026 says $150,000, so ask your finance office which your agency follows, and whether the purchase must be advertised in the Contract Reporter. SUNY and CUNY have rules of their own."
+  },
+  {
+   "id": "nys-small-food",
+   "state": "NY",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "small",
+   "name": "New York food and textiles up to $200,000",
+   "covers": "A New York state agency can buy food grown or processed in the state, or textiles from fiber grown there, up to $200,000 without a formal competition.",
+   "things": [],
+   "min": null,
+   "max": 200000,
+   "only": "Only food grown or processed in New York, or textiles from New York fiber",
+   "conditions": [
+    {
+     "text": "Look first at the state’s preferred sources: Corcraft, and the programs for people who are blind or disabled.",
+     "quote": "First: Preferred source offerings",
+     "cite": "NYS Procurement Guidelines, 2.3 (State Finance Law 163(3) and (4))",
+     "url": "https://ogs.ny.gov/system/files/documents/2025/01/february-2025-nys-procurement-guidelines.pdf"
+    },
+    {
+     "text": "Then use an OGS centralized contract if one meets the need. Agencies whose head the governor doesn’t appoint have a choice on services and technology.",
+     "quote": "State Finance Law requires that Agencies utilize OGS centralized contracts to purchase commodities, services, and technology that meet the Agency’s form, function, and utility requirements",
+     "cite": "NYS Procurement Guidelines, 2.3.2",
+     "url": "https://ogs.ny.gov/system/files/documents/2025/01/february-2025-nys-procurement-guidelines.pdf"
+    }
+   ],
+   "limits": [
+    {
+     "text": "The Comptroller has to approve a state agency’s contract over $50,000. Contracts the state’s Business Services Center handles have a $150,000 line.",
+     "quote": "State Agency contracts over $50,000 (State Finance Law (SFL) § 112(2))",
+     "cite": "State Finance Law 112(2)"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "For commodities that are food, including milk and milk products or animal or plant fiber products, that are grown, produced, harvested or processed in New York State or textile products manufactured from animal or plant fiber grown or produced predominantly in New York State: State Agencies (including OGS) Not exceeding $200,000",
+   "cite": "State Finance Law 163(6), as the State Comptroller sets it out",
+   "source": {
+    "label": "New York State Comptroller, Guide to Financial Operations, XI.2.A Thresholds",
+    "url": "https://www.osc.ny.gov/state-agencies/gfo/chapter-xi/xi2a-thresholds",
+    "dated": "Revised June 23, 2026"
+   },
+   "how": "official",
+   "asks": "The state’s own Discretionary Purchasing Guidelines of August 2025 still say $50,000 where the Comptroller’s page of June 2026 says $150,000, so ask your finance office which your agency follows, and whether the purchase must be advertised in the Contract Reporter. SUNY and CUNY have rules of their own."
+  },
+  {
+   "id": "nys-small-business",
+   "state": "NY",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "small",
+   "name": "From a small business, or recycled goods, up to $500,000",
+   "covers": "A New York state agency can buy from a small business, or buy recycled or remanufactured goods, up to $500,000 without a formal competition.",
+   "things": [],
+   "min": null,
+   "max": 500000,
+   "only": "Only from a small business, or for recycled or remanufactured goods",
+   "conditions": [
+    {
+     "text": "Look first at the state’s preferred sources: Corcraft, and the programs for people who are blind or disabled.",
+     "quote": "First: Preferred source offerings",
+     "cite": "NYS Procurement Guidelines, 2.3 (State Finance Law 163(3) and (4))",
+     "url": "https://ogs.ny.gov/system/files/documents/2025/01/february-2025-nys-procurement-guidelines.pdf"
+    },
+    {
+     "text": "Then use an OGS centralized contract if one meets the need. Agencies whose head the governor doesn’t appoint have a choice on services and technology.",
+     "quote": "State Finance Law requires that Agencies utilize OGS centralized contracts to purchase commodities, services, and technology that meet the Agency’s form, function, and utility requirements",
+     "cite": "NYS Procurement Guidelines, 2.3.2",
+     "url": "https://ogs.ny.gov/system/files/documents/2025/01/february-2025-nys-procurement-guidelines.pdf"
+    }
+   ],
+   "limits": [
+    {
+     "text": "The Comptroller has to approve a state agency’s contract over $50,000. Contracts the state’s Business Services Center handles have a $150,000 line.",
+     "quote": "State Agency contracts over $50,000 (State Finance Law (SFL) § 112(2))",
+     "cite": "State Finance Law 112(2)"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "Discretionary purchases of commodities or services from Small Business Concerns; purchases of Recycled or Remanufactured commodities or technology: State Agencies (including OGS) Not exceeding $500,000",
+   "cite": "State Finance Law 163(6), as the State Comptroller sets it out",
+   "source": {
+    "label": "New York State Comptroller, Guide to Financial Operations, XI.2.A Thresholds",
+    "url": "https://www.osc.ny.gov/state-agencies/gfo/chapter-xi/xi2a-thresholds",
+    "dated": "Revised June 23, 2026"
+   },
+   "how": "official",
+   "asks": "The state’s own Discretionary Purchasing Guidelines of August 2025 still say $50,000 where the Comptroller’s page of June 2026 says $150,000, so ask your finance office which your agency follows, and whether the purchase must be advertised in the Contract Reporter. SUNY and CUNY have rules of their own."
+  },
+  {
+   "id": "nys-small-mwbe",
+   "state": "NY",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "small",
+   "name": "From a certified minority, women or disabled-veteran owned business, up to $1,500,000",
+   "covers": "A New York state agency can buy from a certified minority or women-owned business, or a certified business owned by a service-disabled veteran, up to $1,500,000 without a formal competition.",
+   "things": [],
+   "min": null,
+   "max": 1500000,
+   "only": "Only from a certified minority, women or service-disabled veteran owned business",
+   "conditions": [
+    {
+     "text": "Look first at the state’s preferred sources: Corcraft, and the programs for people who are blind or disabled.",
+     "quote": "First: Preferred source offerings",
+     "cite": "NYS Procurement Guidelines, 2.3 (State Finance Law 163(3) and (4))",
+     "url": "https://ogs.ny.gov/system/files/documents/2025/01/february-2025-nys-procurement-guidelines.pdf"
+    },
+    {
+     "text": "Then use an OGS centralized contract if one meets the need. Agencies whose head the governor doesn’t appoint have a choice on services and technology.",
+     "quote": "State Finance Law requires that Agencies utilize OGS centralized contracts to purchase commodities, services, and technology that meet the Agency’s form, function, and utility requirements",
+     "cite": "NYS Procurement Guidelines, 2.3.2",
+     "url": "https://ogs.ny.gov/system/files/documents/2025/01/february-2025-nys-procurement-guidelines.pdf"
+    }
+   ],
+   "limits": [
+    {
+     "text": "The Comptroller has to approve a state agency’s contract over $50,000. Contracts the state’s Business Services Center handles have a $150,000 line.",
+     "quote": "State Agency contracts over $50,000 (State Finance Law (SFL) § 112(2))",
+     "cite": "State Finance Law 112(2)"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "certified Service-Disabled Veteran-Owned Businesses (SDVOBs): State Agencies (including OGS) Not exceeding $1,500,000",
+   "cite": "State Finance Law 163(6), as the State Comptroller sets it out",
+   "source": {
+    "label": "New York State Comptroller, Guide to Financial Operations, XI.2.A Thresholds",
+    "url": "https://www.osc.ny.gov/state-agencies/gfo/chapter-xi/xi2a-thresholds",
+    "dated": "Revised June 23, 2026"
+   },
+   "how": "official",
+   "asks": "The state’s own Discretionary Purchasing Guidelines of August 2025 still say $50,000 where the Comptroller’s page of June 2026 says $150,000, so ask your finance office which your agency follows, and whether the purchase must be advertised in the Contract Reporter. SUNY and CUNY have rules of their own."
+  },
+  {
    "id": "oh-county-small",
    "state": "OH",
    "gov": null,
@@ -58271,7 +59309,7 @@
    "gov": null,
    "entity": "state_agency",
    "use": "rule",
-   "path": "sole",
+   "path": "sole_source",
    "name": "Only one supplier for a state agency",
    "covers": "A state agency can buy without bids when only one supplier can provide what it needs.",
    "things": [],
@@ -66965,6 +68003,204 @@
    "asks": "The limit is up to $25,000, or up to $50,000 with central purchasing and a full-time purchasing agent."
   },
   {
+   "id": "tns-small-1",
+   "state": "TN",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "small",
+   "name": "State purchases up to $25,000",
+   "covers": "A Tennessee state agency can buy without asking several vendors for quotes.",
+   "things": [],
+   "min": null,
+   "max": 25000,
+   "only": null,
+   "conditions": [
+    {
+     "text": "The amount the state’s Procurement Commission set is $25,000.",
+     "quote": "Small Purchase Authorization – Approval by all $.01 to $25,000",
+     "cite": "Procurement Procedures Manual 6.4.3"
+    },
+    {
+     "text": "Over $5,000, write down how you checked the price and terms.",
+     "quote": "shall be documented for small purchases from $5,000.01 to $25,000.00",
+     "cite": "Procurement Procedures Manual 6.4.1.1"
+    },
+    {
+     "text": "If a statewide contract has it, buying elsewhere needs the Chief Procurement Officer’s approval first.",
+     "quote": "obtain the Chief Procurement Officer’s prior approval for procuring goods or services from sources other than a Statewide Contract",
+     "cite": "Procurement Procedures Manual 6.4.1.1"
+    },
+    {
+     "text": "Your agency’s contract manager, or someone the agency names, approves it first.",
+     "quote": "Small Purchases of a State Agency must be approved by the contract manager, or such other person designated by the State Agency",
+     "cite": "Procurement Procedures Manual 6.4.1.3"
+    }
+   ],
+   "limits": [
+    {
+     "text": "Don’t split a purchase to fit.",
+     "quote": "no procurement shall be artificially divided or split in order to fall within such amounts",
+     "cite": "Procurement Procedures Manual 6.4.1.2"
+    },
+    {
+     "text": "Repeat purchases count together.",
+     "quote": "if purchases that fall within the small purchase authority are of a recurring nature and the aggregate total exceeds such amounts",
+     "cite": "Procurement Procedures Manual 6.4.1.2"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "State Agencies may utilize a Small Purchase authority without soliciting quotes or proposals from multiple vendors when the total value of a contract or a purchase will cost less than such amounts approved by the Procurement Commission",
+   "cite": "Procurement Procedures Manual 6.4.1.1",
+   "source": {
+    "label": "Tennessee Central Procurement Office, Procurement Procedures Manual",
+    "dated": "June 24, 2026",
+    "url": "https://www.tn.gov/content/dam/tn/generalservices/documents/cpo/library/2026/Procurement_Procedures_Manual_ADA.pdf"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "tns-small-2",
+   "state": "TN",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "small",
+   "name": "State purchases over $25,000, up to $100,000",
+   "covers": "A Tennessee state agency asks at least three vendors for quotes or proposals.",
+   "things": [],
+   "min": 25000.01,
+   "max": 100000,
+   "only": null,
+   "conditions": [
+    {
+     "text": "The amount the state’s Procurement Commission set is $100,000.",
+     "quote": "Informal Solicitation Authorization – Approval $25,000.01 to $100,000",
+     "cite": "Procurement Procedures Manual 6.4.3"
+    },
+    {
+     "text": "A website, catalog or shelf price can count as a quote.",
+     "quote": "A current website, catalogue, price list, or price available at retail to the general public may count as a quote",
+     "cite": "Procurement Procedures Manual 6.4.2.1"
+    },
+    {
+     "text": "If a statewide contract has it, buying elsewhere needs the Chief Procurement Officer’s approval first.",
+     "quote": "obtain the Chief Procurement Officer’s prior approval for procuring goods or services from sources other than a Statewide Contract",
+     "cite": "Procurement Procedures Manual 6.4.2.1"
+    }
+   ],
+   "limits": [
+    {
+     "text": "Repeat purchases count together.",
+     "quote": "if purchases that fall within the informal purchase authority are of a recurring nature and the aggregate total exceeds such amounts",
+     "cite": "Procurement Procedures Manual 6.4.2.2"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "soliciting quotes or proposals from at least three (3) vendors",
+   "cite": "Procurement Procedures Manual 6.4.2.1",
+   "source": {
+    "label": "Tennessee Central Procurement Office, Procurement Procedures Manual",
+    "dated": "June 24, 2026",
+    "url": "https://www.tn.gov/content/dam/tn/generalservices/documents/cpo/library/2026/Procurement_Procedures_Manual_ADA.pdf"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "tns-sole",
+   "state": "TN",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "sole_source",
+   "name": "Only one supplier",
+   "covers": "A Tennessee state agency can buy without competition once the Chief Procurement Officer approves it as a sole source purchase.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Get approval before you buy.",
+     "quote": "must first obtain approval to do so from the Chief Procurement Officer",
+     "cite": "Procurement Procedures Manual 6.2.4"
+    },
+    {
+     "text": "If the vendor has exclusive rights, get a letter saying so.",
+     "quote": "a letter from the vendor stating that it has the exclusive rights to provide the goods or services",
+     "cite": "Procurement Procedures Manual 6.2.4"
+    }
+   ],
+   "limits": [],
+   "approver": {
+    "text": "The state’s Chief Procurement Officer.",
+    "quote": "must first obtain approval to do so from the Chief Procurement Officer",
+    "cite": "Procurement Procedures Manual 6.2.4"
+   },
+   "papers": [],
+   "quote": "Upon approval by the Chief Procurement Officer or his or her designee, the sole source procurement may be made without following competitive procurement procedures",
+   "cite": "Procurement Procedures Manual 6.2.2",
+   "source": {
+    "label": "Tennessee Central Procurement Office, Procurement Procedures Manual",
+    "dated": "June 24, 2026",
+    "url": "https://www.tn.gov/content/dam/tn/generalservices/documents/cpo/library/2026/Procurement_Procedures_Manual_ADA.pdf"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "tns-emergency",
+   "state": "TN",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "emergency",
+   "name": "Emergency",
+   "covers": "A Tennessee state agency can buy without competition when something serious and unexpected puts health, life, property or the environment at immediate risk.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "The Chief Procurement Officer has to approve it.",
+     "quote": "The Chief Procurement Officer must approve all non-competitive emergency purchases",
+     "cite": "Procurement Procedures Manual 6.1"
+    },
+    {
+     "text": "Get competition where you can.",
+     "quote": "competition should be engaged when practicable",
+     "cite": "Procurement Procedures Manual 6.1.1"
+    }
+   ],
+   "limits": [
+    {
+     "text": "Poor planning or money about to expire isn’t an emergency.",
+     "quote": "do not constitute an emergency",
+     "cite": "Procurement Procedures Manual 6.1.2"
+    }
+   ],
+   "approver": {
+    "text": "The state’s Chief Procurement Officer.",
+    "quote": "The Chief Procurement Officer must approve all non-competitive emergency purchases",
+    "cite": "Procurement Procedures Manual 6.1"
+   },
+   "papers": [],
+   "quote": "a serious and unexpected situation that poses an immediate risk to health, life, property or environment",
+   "cite": "Procurement Procedures Manual 6.1.1",
+   "source": {
+    "label": "Tennessee Central Procurement Office, Procurement Procedures Manual",
+    "dated": "June 24, 2026",
+    "url": "https://www.tn.gov/content/dam/tn/generalservices/documents/cpo/library/2026/Procurement_Procedures_Manual_ADA.pdf"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
    "id": "txc-calamity",
    "state": "TX",
    "gov": null,
@@ -75395,6 +76631,231 @@
    },
    "how": "official",
    "asks": "The state board’s rules set the figures, except where the district has its own that don’t conflict. Neither was read."
+  },
+  {
+   "id": "uts-small-1",
+   "state": "UT",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "small",
+   "name": "State purchases up to $5,000",
+   "covers": "A Utah state agency can buy an item directly, without quotes.",
+   "things": [],
+   "min": null,
+   "max": 5000,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Each item can cost up to $5,000.",
+     "quote": "The Individual Procurement Item threshold is $5,000 unless the procurement official determines a lower amount in writing",
+     "cite": "R33-105-102(3)"
+    },
+    {
+     "text": "Several items from one supplier at one time can total up to $10,000.",
+     "quote": "The Single Procurement Aggregate threshold is $10,000",
+     "cite": "R33-105-102(4)"
+    },
+    {
+     "text": "No more than $50,000 a year from the same supplier this way.",
+     "quote": "The Annual Cumulative threshold is $50,000 for small purchases made by direct award",
+     "cite": "R33-105-102(5)"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "a procurement unit may directly award to the best source without completing a solicitation process when",
+   "cite": "Utah Admin. Code R33-105-102(2)",
+   "source": {
+    "label": "Utah Administrative Code R33, as printed in the Utah State Bulletin, September 15, 2024",
+    "url": "https://rules.utah.gov/wp-content/uploads/b20240915.pdf",
+    "dated": "Printed September 15, 2024; in effect since October 22, 2024"
+   },
+   "how": "official",
+   "asks": "Does your agency have its own purchasing authority? The text is from the bulletin that printed the rule before it took effect."
+  },
+  {
+   "id": "uts-small-2",
+   "state": "UT",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "small",
+   "name": "State purchases over $5,000, up to $50,000",
+   "covers": "A Utah state agency needs at least two quotes and buys from the lowest one that meets the need.",
+   "things": [],
+   "min": 5000.01,
+   "max": 50000,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Over $10,000, an agency without its own purchasing authority sends the request to the state’s Division of Purchasing.",
+     "quote": "may not obtain quotes when aggregate of the procurement exceeds $10,000",
+     "cite": "R33-105-103(3)(a)"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "shall obtain a minimum of two competitive quotes which include minimum specifications",
+   "cite": "Utah Admin. Code R33-105-103(2)(c)",
+   "source": {
+    "label": "Utah Administrative Code R33, as printed in the Utah State Bulletin, September 15, 2024",
+    "url": "https://rules.utah.gov/wp-content/uploads/b20240915.pdf",
+    "dated": "Printed September 15, 2024; in effect since October 22, 2024"
+   },
+   "how": "official",
+   "asks": "Does your agency have its own purchasing authority? The text is from the bulletin that printed the rule before it took effect."
+  },
+  {
+   "id": "uts-works-1",
+   "state": "UT",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "small",
+   "name": "State building work up to $25,000",
+   "covers": "A Utah state agency’s procurement official can hire a contractor directly for a small project.",
+   "things": [
+    "construction",
+    "building repairs",
+    "renovation",
+    "remodeling",
+    "paving",
+    "roof replacement"
+   ],
+   "min": null,
+   "max": 25000,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Permits, licenses and code approvals have to be in place and on file.",
+     "quote": "after documenting that all building code approvals, licensing requirements, permitting and other construction related requirements are met",
+     "cite": "R33-105-106(4)"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "up to a maximum of $25,000 by direct award without seeking competitive bids or quotes",
+   "cite": "Utah Admin. Code R33-105-106(4)",
+   "source": {
+    "label": "Utah Administrative Code R33, as printed in the Utah State Bulletin, September 15, 2024",
+    "url": "https://rules.utah.gov/wp-content/uploads/b20240915.pdf",
+    "dated": "Printed September 15, 2024; in effect since October 22, 2024"
+   },
+   "how": "official",
+   "asks": "Does your agency have its own purchasing authority? The text is from the bulletin that printed the rule before it took effect."
+  },
+  {
+   "id": "uts-works-2",
+   "state": "UT",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "small",
+   "name": "State building work over $25,000, up to $100,000",
+   "covers": "A Utah state agency’s procurement official needs at least two quotes and hires the lowest that meets the specifications.",
+   "things": [
+    "construction",
+    "building repairs",
+    "renovation",
+    "remodeling",
+    "paving",
+    "roof replacement"
+   ],
+   "min": 25000.01,
+   "max": 100000,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "by obtaining a minimum of two competitive quotes that include minimum specifications",
+   "cite": "Utah Admin. Code R33-105-106(5)",
+   "source": {
+    "label": "Utah Administrative Code R33, as printed in the Utah State Bulletin, September 15, 2024",
+    "url": "https://rules.utah.gov/wp-content/uploads/b20240915.pdf",
+    "dated": "Printed September 15, 2024; in effect since October 22, 2024"
+   },
+   "how": "official",
+   "asks": "Does your agency have its own purchasing authority? The text is from the bulletin that printed the rule before it took effect."
+  },
+  {
+   "id": "uts-design",
+   "state": "UT",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "small",
+   "name": "Architects and engineers for state projects, up to $100,000",
+   "covers": "A Utah state agency can negotiate directly after looking at the qualifications of at least three firms.",
+   "things": [
+    "architects",
+    "engineers",
+    "design services"
+   ],
+   "min": null,
+   "max": 100000,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Design professional services of $100,000 or less may be procured by direct negotiation after reviewing the qualifications of a minimum of three design professional firms",
+   "cite": "Utah Admin. Code R33-105-105(2)",
+   "source": {
+    "label": "Utah Administrative Code R33, as printed in the Utah State Bulletin, September 15, 2024",
+    "url": "https://rules.utah.gov/wp-content/uploads/b20240915.pdf",
+    "dated": "Printed September 15, 2024; in effect since October 22, 2024"
+   },
+   "how": "official",
+   "asks": "Does your agency have its own purchasing authority? The text is from the bulletin that printed the rule before it took effect."
+  },
+  {
+   "id": "uts-emergency",
+   "state": "UT",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "emergency",
+   "name": "Emergency",
+   "covers": "A Utah state agency can buy without the usual competition to avoid harm to people, property or critical services.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Get as much competition as you can.",
+     "quote": "should seek to obtain as much competition as possible",
+     "cite": "R33-108-401(5)"
+    },
+    {
+     "text": "Put the reasons in the contract file. It can be done afterward.",
+     "quote": "shall make a written determination documenting the basis for the emergency",
+     "cite": "R33-108-401(6)"
+    }
+   ],
+   "limits": [
+    {
+     "text": "Buy only what the emergency needs.",
+     "quote": "Emergency procurements are limited to those procurement items necessary to mitigate the emergency",
+     "cite": "R33-108-401(4)"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "when circumstances create harm or risk of harm to public health, welfare, safety, or property",
+   "cite": "Utah Admin. Code R33-108-401(3)",
+   "source": {
+    "label": "Utah Administrative Code R33, as printed in the Utah State Bulletin, September 15, 2024",
+    "url": "https://rules.utah.gov/wp-content/uploads/b20240915.pdf",
+    "dated": "Printed September 15, 2024; in effect since October 22, 2024"
+   },
+   "how": "official",
+   "asks": "Does your agency have its own purchasing authority? The text is from the bulletin that printed the rule before it took effect."
   },
   {
    "id": "va-small-1",

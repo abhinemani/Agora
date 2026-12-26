@@ -17,18 +17,19 @@ No state or federal rule record and no contract was removed. Two Arizona school 
 
 ## Figures without the page's own words
 
-Every rule in Agora needs an exact quotation. The package gives these figures without one, and the sites are closed to Agora's tools, so none of them counts as a rule. Each is on the agency's page as something to confirm.
+Every rule in Agora needs an exact quotation. The package gave figures for six agencies without one, so none counted as a rule at first. Later the same day the pages of five were saved in `research/documents/`, each was read again, and their figures became rules with the page's own words.
 
-| Agency | What the research read | Where |
+| Agency | What its page says | Document |
 |---|---|---|
-| North Central Texas Council of Governments | Three quotes from $3,000 to $49,999, a good-faith effort below that, the executive board from $50,000, and co-op contracts at any amount without a bid | nctcog.org, Purchasing |
-| Deer Valley Unified School District | Three written quotes from $10,000 and sealed bids from $100,000 | Guideline of March 7, 2023 |
-| Burleson | Written proof that a co-op price is competitive, over $50,000 | Council Policy 36, section 5.12(d) |
+| North Central Texas Council of Governments | No quotes under $3,000, three written bids to $49,999, sealed bids and the executive board from $50,000, and state or co-op contracts at any amount without a bid | Purchasing page, December 2026 |
+| Deer Valley Unified School District | Three written quotes from $10,000 and sealed bids from $100,000, counting a year of similar purchases across the district | Guideline of March 7, 2023 |
+| Burleson | Three quotes from $10,000, a bid and the council over $50,000, and written proof that a co-op price over $50,000 is competitive | Council Policy 36, October 16, 2023 |
 | Castle Rock | No bids up to $1,000 | Ordinance 2022-015 |
-| City of Maricopa | The city manager buys up to $50,000 | City Code 3.65.030 |
-| Queen Creek | The town manager signs up to $75,000 | Procurement Policy |
+| Queen Creek | The town manager signs up to $75,000 | Procurement Policy, June 1, 2024 |
 
-Saving any of those pages by hand turns its figures into rules.
+Two of these may be out of date. Burleson changed its policy in March 2025, and that version hasn't been found. Deer Valley's guideline is older than the state's move from $10,000 to $15,000 on July 1, 2026, so Agora follows the district's lower figure and says why.
+
+One is still open: the City of Maricopa, Arizona. The research read City Code 3.65.030 as letting the city manager buy up to $50,000. That site bars automated readers, so a person has to save the page.
 
 ## Contracts: what may be offered
 
@@ -66,7 +67,7 @@ Marked "shown" where the page itself says so (`seed/rules/same.json`).
 | Buckeye | Web page: no quotes under $10,000 | 2017 policy: phone quotes from $5,000, written from $15,000 | Uses the web page. Shown |
 | Garland ISD | 2023 manual: board at $75,000 | 2026 bid papers: $150,000 | Uses $75,000. Shown |
 | North Texas Municipal Water District | 2023 board policies: a vote over $100,000 | 2026 finance manual: staff sign what is budgeted | Uses the manual. Shown |
-| Deer Valley Unified | District guideline: three quotes from $10,000 | State manual: from $15,000 | Uses the state's, and says the district may ask for more. The guideline's words weren't copied |
+| Deer Valley Unified | District guideline: three quotes from $10,000 | State manual: from $15,000 | Not a conflict: the lower one is followed and both show |
 | Dallas County, Maricopa County, Denver | Listed earlier | | Shown |
 | Tarrant County, Denton County Transportation Authority, the regional council | Own bid line of $50,000 | State line of $100,000 | Not a conflict: the lower one is followed and both show |
 | Arlington | Undated questions page: council over $50,000 | Current policy: over $100,000 | Uses the policy |

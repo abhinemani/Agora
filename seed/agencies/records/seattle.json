@@ -1,0 +1,803 @@
+{
+ "metro": "Seattle",
+ "agencies": [
+  {
+   "id": "gov_wa_king-county",
+   "name": "King County",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "WA",
+    "kind": "county",
+    "county": "Out of State",
+    "metro": "Seattle",
+    "people": 2340211
+   },
+   "local": {
+    "status": "not_found",
+    "read_on": null,
+    "looked_on": "2026-12-25",
+    "found": "The county's own purchasing limits didn't turn up. Its procedure for federal money is here, and names no dollar limit."
+   },
+   "limits": [
+    {
+     "amount": "Under $10,000",
+     "from": 0,
+     "needs": "No state bid",
+     "set_by": [
+      "state"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "From $10,000, up to $50,000",
+     "from": 10000,
+     "needs": "3 quotes",
+     "set_by": [
+      "state"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $50,000",
+     "from": 50000,
+     "needs": "A formal bid",
+     "set_by": [
+      "state"
+     ],
+     "approver": null
+    }
+   ],
+   "local_rules": [],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 40263",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "BuyBoard National",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the BuyBoard National member list",
+       "url": "https://app.buyboard.com/Reports/CurrentCustomers_National.pdf",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "HGACBuy",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the HGACBuy member list",
+       "url": "https://www.hgacbuy.org",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Its purchasing page",
+     "url": "https://kingcounty.gov/about/policies/aep/contractingaep/CON782EP.aspx",
+     "dated": null,
+     "saved_as": "research/documents/seattle/king-county-procurement-procedures-using-federal-funds-con-7-8-2-ep.html",
+     "read": "not_opened"
+    }
+   ],
+   "waiting": null,
+   "notes": [],
+   "missing": [
+    "King County's purchasing page. The county's own purchasing limits didn't turn up. Its procedure for federal money is here, and names no dollar limit.",
+    "Purchasing policy or manual",
+    "Court or board orders on purchasing",
+    "Who can sign and approve, by amount",
+    "The vote or agreement to use each co-op",
+    "Rules for spending federal grants",
+    "Purchasing card policy"
+   ],
+   "law": {
+    "as": "WA county",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_wa_seattle",
+   "name": "City of Seattle",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "WA",
+    "kind": "municipality",
+    "county": "Out of State",
+    "metro": "Seattle",
+    "people": 780995
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-26",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Up to $10,000",
+     "from": 0,
+     "needs": "No quotes needed",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $10,000, up to $40,000",
+     "from": 10000,
+     "needs": "Three quotes",
+     "set_by": [
+      "state",
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $40,000, up to $71,000",
+     "from": 40000,
+     "needs": "Three quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $71,000",
+     "from": 71000,
+     "needs": "A formal bid",
+     "set_by": [
+      "state",
+      "local"
+     ],
+     "approver": null
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:sea-small",
+     "topic": "amount",
+     "text": "Up to $10,000 before tax, the department buys without competition.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Direct Voucher: $10,000 or less (excluding sales tax) without",
+     "cite": null,
+     "url": "https://www.seattle.gov/documents/Departments/FAS/PurchasingAndContracting/Purchasing/fascpcsbidsthresholdstable.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:sea-blanket",
+     "topic": "paper",
+     "text": "Staff check the city's own blanket contracts first and use one if it fits.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Blanket contracts must be used if available",
+     "cite": null,
+     "url": "https://www.seattle.gov/documents/Departments/FAS/PurchasingAndContracting/Purchasing/fascpcsbidsthresholdstable.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:sea-quotes",
+     "topic": "amount",
+     "text": "Over $10,000 and under $71,000, it gets three quotes.",
+     "from": 10000,
+     "above": true,
+     "quotes": 3,
+     "approver": null,
+     "quote": "For acquisitions above $10,000 (excluding sales tax) with a total anticipated spend under $71,000, obtain 3 quotes.",
+     "cite": null,
+     "url": "https://www.seattle.gov/documents/Departments/FAS/PurchasingAndContracting/Purchasing/fascpcsbidsthresholdstable.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:sea-formal",
+     "topic": "amount",
+     "text": "Over $71,000, the city's purchasing office runs the bid.",
+     "from": 71000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "Acquisitions above $71,000 require Purchasing to conduct acquisition process.",
+     "cite": null,
+     "url": "https://www.seattle.gov/documents/Departments/FAS/PurchasingAndContracting/Purchasing/fascpcsbidsthresholdstable.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:sea-roster",
+     "topic": "paper",
+     "text": "A consultant contract from $71,000 and under $420,000 can come from the city's consultant roster. Above that, it is advertised.",
+     "from": 71000,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "The Consultant Roster is a good choice for work under $420,000.",
+     "cite": null,
+     "url": "https://www.seattle.gov/documents/Departments/FAS/PurchasingAndContracting/Consulting/fas-cpcs-consultant-contract-guidelines.pdf",
+     "read": "checked"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 25215",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "BuyBoard National",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the BuyBoard National member list",
+       "url": "https://app.buyboard.com/Reports/CurrentCustomers_National.pdf",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "HGACBuy",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the HGACBuy member list",
+       "url": "https://www.hgacbuy.org",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "City of Seattle Bid Limits and Thresholds",
+     "url": "https://www.seattle.gov/documents/Departments/FAS/PurchasingAndContracting/Purchasing/fascpcsbidsthresholdstable.pdf",
+     "dated": "2026",
+     "saved_as": "seed/rules/source/wa-seattle-bid-thresholds-table.pdf",
+     "read": "checked"
+    },
+    {
+     "label": "City of Seattle Consultant Contract Guidelines",
+     "url": "https://www.seattle.gov/documents/Departments/FAS/PurchasingAndContracting/Consulting/fas-cpcs-consultant-contract-guidelines.pdf",
+     "dated": null,
+     "saved_as": "seed/rules/source/wa-seattle-consultant-contract-guidelines.pdf",
+     "read": "checked"
+    }
+   ],
+   "waiting": null,
+   "notes": [
+    "Consultants can be picked directly under $71,000. Architects and engineers never can.",
+    "A department can't spend more than $71,000 a year with one supplier by direct voucher."
+   ],
+   "missing": [
+    "Who approves at each amount.",
+    "Any rule on co-ops."
+   ],
+   "law": {
+    "as": "WA municipality",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_wa_tacoma",
+   "name": "City of Tacoma",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "WA",
+    "kind": "municipality",
+    "county": "Out of State",
+    "metro": "Seattle",
+    "people": 228202
+   },
+   "local": {
+    "status": "not_found",
+    "read_on": null,
+    "looked_on": "2026-12-25",
+    "found": "The city has a purchasing policy page. Its site couldn't be read."
+   },
+   "limits": [
+    {
+     "amount": "Up to $40,000",
+     "from": 0,
+     "needs": "3 quotes",
+     "set_by": [
+      "state"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $40,000",
+     "from": 40000,
+     "needs": "A formal bid",
+     "set_by": [
+      "state"
+     ],
+     "approver": null
+    }
+   ],
+   "local_rules": [],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 146110",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "BuyBoard National",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the BuyBoard National member list",
+       "url": "https://app.buyboard.com/Reports/CurrentCustomers_National.pdf",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "HGACBuy",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the HGACBuy member list",
+       "url": "https://www.hgacbuy.org",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Its purchasing page",
+     "url": "https://cityoftacoma.org/government/city_departments/finance/procurement_and_payables_division/purchasing/purchasing_policy",
+     "dated": null,
+     "saved_as": "research/documents/seattle/city-of-tacoma-purchasing-glossary.html",
+     "read": "not_opened"
+    }
+   ],
+   "waiting": null,
+   "notes": [],
+   "missing": [
+    "City of Tacoma's purchasing page. The city has a purchasing policy page. Its site couldn't be read.",
+    "Purchasing policy or manual",
+    "City code and charter on purchasing",
+    "Who can sign and approve, by amount",
+    "The vote or agreement to use each co-op",
+    "Rules for spending federal grants",
+    "Purchasing card policy"
+   ],
+   "law": {
+    "as": "WA municipality",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_wa_seattle-public-schools",
+   "name": "Seattle Public Schools",
+   "also_called": [
+    "Seattle School District",
+    "Seattle School District 1",
+    "Seattle School District No. 1"
+   ],
+   "jurisdiction": {
+    "state": "WA",
+    "kind": "school_district",
+    "county": "King",
+    "metro": "Seattle",
+    "people": 50770
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-26",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Up to $75,000",
+     "from": 0,
+     "needs": "Not on file: ask purchasing",
+     "set_by": [],
+     "approver": null
+    },
+    {
+     "amount": "Over $75,000, up to $500,000",
+     "from": 75000,
+     "needs": "A formal bid",
+     "set_by": [
+      "state"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $500,000",
+     "from": 500000,
+     "needs": "A formal bid",
+     "set_by": [
+      "state"
+     ],
+     "approver": "School Board"
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:sps-board",
+     "topic": "approve",
+     "text": "The School Board approves goods and services contracts over $500,000 before sales tax.",
+     "from": 500000,
+     "above": true,
+     "quotes": null,
+     "approver": "School Board",
+     "quote": "valued at more than $500,000 initial value, excluding sales tax and contingencies",
+     "cite": null,
+     "url": "https://www.seattleschools.org/wp-content/uploads/2026/07/6220.pdf",
+     "read": "checked"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 15296",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "BuyBoard National",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the BuyBoard National member list",
+       "url": "https://app.buyboard.com/Reports/CurrentCustomers_National.pdf",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "HGACBuy",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the HGACBuy member list",
+       "url": "https://www.hgacbuy.org",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "Choice Partners",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Choice Partners member table",
+       "url": "https://www.choicepartners.org/view-members/",
+       "as_of": "2026-11-14"
+      }
+     }
+    },
+    {
+     "name": "1GPA",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the 1GPA member list, an old copy",
+       "url": "https://1gpa.org/about-us/faq/",
+       "as_of": "2023-08-28"
+      }
+     }
+    },
+    {
+     "name": "E&I Cooperative Services",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the E&I member directory",
+       "url": "https://www.eandi.org/member-center/member-locator/",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Seattle Public Schools Policy 6220, Procurement",
+     "url": "https://www.seattleschools.org/wp-content/uploads/2026/07/6220.pdf",
+     "dated": "March 11, 2026",
+     "saved_as": "research/documents/seattle/seattle-public-schools-policy-no-6220-procurement.pdf",
+     "read": "checked"
+    }
+   ],
+   "waiting": null,
+   "notes": [],
+   "missing": [
+    "Quote and bid amounts. The policy points to a separate procedure, 6220SP.E.",
+    "Whether the district can use co-ops."
+   ],
+   "law": {
+    "as": "WA school_district",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_wa_central-puget-sound-regional-transit-authority",
+   "name": "Sound Transit",
+   "also_called": [
+    "Central Puget Sound Regional Transit Authority"
+   ],
+   "jurisdiction": {
+    "state": "WA",
+    "kind": "special_district",
+    "county": "King",
+    "metro": "Seattle",
+    "people": null
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-26",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Up to $350,000",
+     "from": 0,
+     "needs": "Not on file: ask purchasing",
+     "set_by": [],
+     "approver": "Chief executive officer"
+    },
+    {
+     "amount": "Over $350,000, up to $10,000,000",
+     "from": 350000,
+     "needs": "A formal bid",
+     "set_by": [
+      "state",
+      "local"
+     ],
+     "approver": "Chief executive officer"
+    },
+    {
+     "amount": "Over $10,000,000, up to $50,000,000",
+     "from": 10000000,
+     "needs": "A formal bid",
+     "set_by": [
+      "state",
+      "local"
+     ],
+     "approver": "Board committee"
+    },
+    {
+     "amount": "Over $50,000,000",
+     "from": 50000000,
+     "needs": "A formal bid",
+     "set_by": [
+      "state",
+      "local"
+     ],
+     "approver": "Board"
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:snd-ceo",
+     "topic": "approve",
+     "text": "The chief executive approves competitive contracts of up to $10 million.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "Chief executive officer",
+     "quote": "does not exceed $10,000,000, excluding taxes",
+     "cite": null,
+     "url": "https://soundtransit.org/st_sharepoint/download/sites/PRDA/FinalRecords/2023/Resolution%20R2023-30.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:snd-coop",
+     "topic": "contract",
+     "text": "Another government can buy for Sound Transit under that government's own law.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Another government may buy for Sound Transit under that government's own law, in place of these rules.",
+     "cite": null,
+     "url": "https://soundtransit.org/st_sharepoint/download/sites/PRDA/FinalRecords/2023/Resolution%20R2023-30.pdf",
+     "read": "once"
+    },
+    {
+     "id": "policy:snd-formal",
+     "topic": "amount",
+     "text": "Over $350,000, Sound Transit advertises for bids or proposals. The line rose from $250,000 on January 1, 2026.",
+     "from": 350000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "Contracts that are estimated to exceed the SAT, excluding taxes, must be awarded through publicly advertised solicitations.",
+     "cite": null,
+     "url": "https://www.soundtransit.org/st_sharepoint/download/sites/PRDA/ActiveDocuments/Memo%20-%20Standard%20Acquisition%20Threshold%20Increase%2012-18-25.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:snd-committee",
+     "topic": "approve",
+     "text": "A board committee approves contracts over $10 million and up to $50 million.",
+     "from": 10000000,
+     "above": true,
+     "quotes": null,
+     "approver": "Board committee",
+     "quote": "Committees up to $50 million.",
+     "cite": null,
+     "url": "https://soundtransit.org/st_sharepoint/download/sites/PRDA/FinalRecords/2023/Resolution%20R2023-30.pdf",
+     "read": "once"
+    },
+    {
+     "id": "policy:snd-board",
+     "topic": "approve",
+     "text": "The full Board approves contracts over $50 million.",
+     "from": 50000000,
+     "above": true,
+     "quotes": null,
+     "approver": "Board",
+     "quote": "when the contract value exceeds $50,000,000, excluding taxes.",
+     "cite": null,
+     "url": "https://soundtransit.org/st_sharepoint/download/sites/PRDA/FinalRecords/2023/Resolution%20R2023-30.pdf",
+     "read": "checked"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 89791",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "TXShare",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the TXShare list of participating organizations as \"Central Puget Sound Regional Transit Authority\"",
+       "url": "https://www.txshare.org/participating-organizations",
+       "as_of": "2026-12-26"
+      }
+     }
+    },
+    {
+     "name": "Miami-Dade County User Access Program",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Miami-Dade County User Access Program member list as \"Sound Transit\"",
+       "url": "https://www.miamidade.gov/resources/strategic-procurement/documents/uap-members-list.pdf",
+       "as_of": "2026-05-14"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Sound Transit Procurement, Agreements, and Delegated Authority Policy",
+     "url": "https://soundtransit.org/st_sharepoint/download/sites/PRDA/FinalRecords/2023/Resolution%20R2023-30.pdf",
+     "dated": "March 27, 2025",
+     "saved_as": "research/documents/seattle/sound-transit-procurement-agreements-and-delegated-authority-policy.pdf",
+     "read": "checked"
+    },
+    {
+     "label": "Sound Transit memo on the acquisition threshold",
+     "url": "https://www.soundtransit.org/st_sharepoint/download/sites/PRDA/ActiveDocuments/Memo%20-%20Standard%20Acquisition%20Threshold%20Increase%2012-18-25.pdf",
+     "dated": "December 4, 2025",
+     "saved_as": "research/documents/seattle/sound-transit-memo-simplified-acquisition-threshold-change.pdf",
+     "read": "checked"
+    }
+   ],
+   "waiting": null,
+   "notes": [],
+   "missing": [
+    "Quote steps for purchases of $350,000 or less."
+   ],
+   "law": {
+    "as": "WA special_district",
+    "state": {
+     "more": [],
+     "not": [
+      "route:wad-irrigation"
+     ]
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,483 @@
+{
+ "metro": "Rochester",
+ "agencies": [
+  {
+   "id": "gov_ny_monroe-county",
+   "name": "Monroe County",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "NY",
+    "kind": "county",
+    "county": "Monroe",
+    "metro": "Rochester",
+    "people": 752202
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-26",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Up to $3,000",
+     "from": 0,
+     "needs": "One quote",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $3,000, up to $20,000",
+     "from": 3000,
+     "needs": "Three quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $20,000",
+     "from": 20000,
+     "needs": "A formal bid",
+     "set_by": [
+      "state",
+      "local"
+     ],
+     "approver": null
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:mnr-one",
+     "topic": "amount",
+     "text": "Up to $3,000, the county gets one written quote. Only petty cash purchases of $25 or less need none.",
+     "from": null,
+     "above": false,
+     "quotes": 1,
+     "approver": null,
+     "quote": "$25 to $3,000: one written cost quotation, at department discretion.",
+     "cite": null,
+     "url": "https://www.monroecounty.gov/files/purch/MC%20Procurement%20Policy%202024.pdf",
+     "read": "once"
+    },
+    {
+     "id": "policy:mnr-coop",
+     "topic": "contract",
+     "text": "The county can buy goods, and related installation or repair, from federal, state, county and other local contracts.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "federal, state, county or political subdivision contracts",
+     "cite": null,
+     "url": "https://www.monroecounty.gov/files/purch/MC%20Procurement%20Policy%202024.pdf",
+     "read": "once"
+    },
+    {
+     "id": "policy:mnr-three",
+     "topic": "amount",
+     "text": "Over $3,000 and up to $20,000, the county gets at least three written quotes.",
+     "from": 3000,
+     "above": true,
+     "quotes": 3,
+     "approver": null,
+     "quote": "at least three (3) legitimate and competitive written quotations",
+     "cite": null,
+     "url": "https://www.monroecounty.gov/files/purch/MC%20Procurement%20Policy%202024.pdf",
+     "read": "once"
+    },
+    {
+     "id": "policy:mnr-formal",
+     "topic": "amount",
+     "text": "Over $20,000, the county takes sealed bids.",
+     "from": 20000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "Purchase and public works contracts that exceed $20,000 shall be procured through sealed public bid.",
+     "cite": null,
+     "url": "https://www.monroecounty.gov/files/purch/MC%20Procurement%20Policy%202024.pdf",
+     "read": "once"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 112443",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "HGACBuy",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the HGACBuy member list",
+       "url": "https://www.hgacbuy.org",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Monroe County Procurement Policy",
+     "url": "https://www.monroecounty.gov/files/purch/MC%20Procurement%20Policy%202024.pdf",
+     "dated": "September 20, 2024",
+     "saved_as": "research/documents/rochester/monroe-county-monroe-county-procurement-policy.pdf",
+     "read": "once"
+    }
+   ],
+   "waiting": null,
+   "notes": [
+    "One section gives $35,000 for public works, from state law, and another gives $20,000."
+   ],
+   "missing": [
+    "Who approves ordinary goods by amount. The County Legislature approves professional services over $20,000."
+   ],
+   "law": {
+    "as": "NY county",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_ny_rochester-city-school-district",
+   "name": "Rochester City School District",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "NY",
+    "kind": "school_district",
+    "county": "Monroe",
+    "metro": "Rochester",
+    "people": 22164
+   },
+   "local": {
+    "status": "not_found",
+    "read_on": null,
+    "looked_on": "2026-12-26",
+    "found": "The district's purchasing policy, dated December 23, 2021, returned an error when opened."
+   },
+   "limits": [
+    {
+     "amount": "Up to $20,000",
+     "from": 0,
+     "needs": "No state bid",
+     "set_by": [
+      "state"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $20,000",
+     "from": 20000,
+     "needs": "A formal bid",
+     "set_by": [
+      "state"
+     ],
+     "approver": null
+    }
+   ],
+   "local_rules": [],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 81113",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "BuyBoard National",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the BuyBoard National member list",
+       "url": "https://app.buyboard.com/Reports/CurrentCustomers_National.pdf",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "E&I Cooperative Services",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the E&I member directory",
+       "url": "https://www.eandi.org/member-center/member-locator/",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Its purchasing page",
+     "url": "https://www.rcsdk12.org/cms/lib/NY01001156/Centricity/Domain/22/6700%20%20Purchasing%20Policy%20-%20CLEAN%20COPY%2012-23-21.pdf",
+     "dated": null,
+     "saved_as": null,
+     "read": "not_opened"
+    }
+   ],
+   "waiting": null,
+   "notes": [],
+   "missing": [
+    "Rochester City School District's purchasing page. The district's purchasing policy, dated December 23, 2021, returned an error when opened.",
+    "Board policy on purchasing",
+    "Purchasing policy or manual",
+    "Who can sign and approve, by amount",
+    "The vote or agreement to use each co-op",
+    "Rules for spending federal grants",
+    "Purchasing card policy"
+   ],
+   "law": {
+    "as": "NY school_district",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_ny_rochester",
+   "name": "City of Rochester",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "NY",
+    "kind": "municipality",
+    "county": "Out of State",
+    "metro": "Rochester",
+    "people": null
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-26",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Up to $20,000",
+     "from": 0,
+     "needs": "Quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": "Purchasing agent"
+    },
+    {
+     "amount": "Over $20,000",
+     "from": 20000,
+     "needs": "A formal bid",
+     "set_by": [
+      "state",
+      "local"
+     ],
+     "approver": "Purchasing agent"
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:roc-quotes",
+     "topic": "amount",
+     "text": "Below the bid limit, the purchasing agent gets competing prices by written or telephone quotes.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Obtain competition for other purchases - written quotes, telephone quotes, etc.",
+     "cite": null,
+     "url": "https://cityofrochester.gov/purchasinglaw",
+     "read": "once"
+    },
+    {
+     "id": "policy:roc-agent",
+     "topic": "approve",
+     "text": "The purchasing agent is the only city official who can buy.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "Purchasing agent",
+     "quote": "Shall be the only City official to purchase or lease materials, supplies, equipment, public works, and contractual services.",
+     "cite": null,
+     "url": "https://cityofrochester.gov/purchasinglaw",
+     "read": "once"
+    },
+    {
+     "id": "policy:roc-formal",
+     "topic": "amount",
+     "text": "Over $20,000 a year, the city advertises for sealed bids. The line for public works is $35,000.",
+     "from": 20000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "Advertise for written, sealed bids on any purchase of goods or services costing more than $20,000 in annual requirements.",
+     "cite": null,
+     "url": "https://cityofrochester.gov/purchasinglaw",
+     "read": "once"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 98147",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "HGACBuy",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the HGACBuy member list",
+       "url": "https://www.hgacbuy.org",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "City of Rochester Purchasing Law page",
+     "url": "https://cityofrochester.gov/purchasinglaw",
+     "dated": null,
+     "saved_as": "research/documents/rochester/city-of-rochester-purchasing-law-page-state-law-and-city-code-8a-summary.html",
+     "read": "once"
+    }
+   ],
+   "waiting": null,
+   "notes": [
+    "The page shows no date."
+   ],
+   "missing": [
+    "How many quotes the city wants, and whether that changes with the amount.",
+    "Whether the city can use co-ops."
+   ],
+   "law": {
+    "as": "NY municipality",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_ny_rochester-genesee-regional-transportation-authority",
+   "name": "Rochester-Genesee Regional Transportation Authority",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "NY",
+    "kind": "special_district",
+    "county": "Monroe",
+    "metro": "Rochester",
+    "people": null
+   },
+   "local": {
+    "status": "not_found",
+    "read_on": null,
+    "looked_on": "2026-12-26",
+    "found": "The authority has a procurement manual from December 2022, on a site closed to automated readers."
+   },
+   "limits": null,
+   "local_rules": [],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 154348",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Its purchasing page",
+     "url": "https://www.myrts.com/Portals/0/Documents/Procurement-updates/Procurement%20Manual%20-%2022.pdf?ver=2022-12-21-114043-513",
+     "dated": null,
+     "saved_as": null,
+     "read": "not_opened"
+    }
+   ],
+   "waiting": null,
+   "notes": [],
+   "missing": [
+    "Rochester-Genesee Regional Transportation Authority's purchasing page. The authority has a procurement manual from December 2022, on a site closed to automated readers.",
+    "Purchasing policy or manual",
+    "The law that set it up, and its board's rules",
+    "Who can sign and approve, by amount",
+    "The vote or agreement to use each co-op",
+    "Rules for spending federal grants",
+    "Purchasing card policy"
+   ],
+   "law": {
+    "as": "NY special_district",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,638 @@
+{
+ "metro": "Cleveland",
+ "agencies": [
+  {
+   "id": "gov_oh_cuyahoga-county",
+   "name": "Cuyahoga County",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "OH",
+    "kind": "county",
+    "county": "Cuyahoga",
+    "metro": "Cleveland",
+    "people": 1240594
+   },
+   "local": {
+    "status": "not_found",
+    "read_on": null,
+    "looked_on": "2026-12-25",
+    "found": "The county's code has a chapter on contracts and purchasing. Its site couldn't be read."
+   },
+   "limits": [
+    {
+     "amount": "Up to $79,568",
+     "from": 0,
+     "needs": "No state bid",
+     "set_by": [
+      "state"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $79,568",
+     "from": 79568,
+     "needs": "A formal bid",
+     "set_by": [
+      "state"
+     ],
+     "approver": null
+    }
+   ],
+   "local_rules": [],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 45049",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Its purchasing page",
+     "url": "https://cuyahogacounty.gov/code/titles/title-5-contracts-and-purchasing/chapter-501-contracts-and-purchasing-procedures",
+     "dated": null,
+     "saved_as": null,
+     "read": "not_opened"
+    }
+   ],
+   "waiting": null,
+   "notes": [],
+   "missing": [
+    "Cuyahoga County's purchasing page. The county's code has a chapter on contracts and purchasing. Its site couldn't be read.",
+    "Purchasing policy or manual",
+    "Court or board orders on purchasing",
+    "Who can sign and approve, by amount",
+    "The vote or agreement to use each co-op",
+    "Rules for spending federal grants",
+    "Purchasing card policy"
+   ],
+   "law": {
+    "as": "OH county",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_oh_cleveland",
+   "name": "City of Cleveland",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "OH",
+    "kind": "municipality",
+    "county": "Cuyahoga",
+    "metro": "Cleveland",
+    "people": 365379
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-26",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Under $1,000",
+     "from": 0,
+     "needs": "No quotes needed",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "From $1,000, up to $50,000",
+     "from": 1000,
+     "needs": "Three quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $50,000, up to $79,568",
+     "from": 50000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": "Board of Control"
+    },
+    {
+     "amount": "Over $79,568",
+     "from": 79568,
+     "needs": "A formal bid",
+     "set_by": [
+      "state",
+      "local"
+     ],
+     "approver": "Board of Control"
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:cle-small",
+     "topic": "amount",
+     "text": "Up to $1,000, Cleveland can buy without competition at the best price it can get.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "is authorized to procure these items by non-competitive purchase for the best price obtainable.",
+     "cite": null,
+     "url": "https://www.clevelandohio.gov/city-hall/departments/finance/divisions/purchases-supplies/bidding-process",
+     "read": "checked"
+    },
+    {
+     "id": "policy:cle-three",
+     "topic": "amount",
+     "text": "From $1,000 to $50,000, Cleveland asks at least three bidders.",
+     "from": 1000,
+     "above": false,
+     "quotes": 3,
+     "approver": null,
+     "quote": "All City of Cleveland purchases between $1,000 and $50,000 will be based on a minimum of three (3) bidders.",
+     "cite": null,
+     "url": "https://www.clevelandohio.gov/city-hall/departments/finance/divisions/purchases-supplies/bidding-process",
+     "read": "checked"
+    },
+    {
+     "id": "policy:cle-formal",
+     "topic": "amount",
+     "text": "Over $50,000, Cleveland takes sealed bids.",
+     "from": 50000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "Bids must be submitted in a sealed envelope",
+     "cite": null,
+     "url": "https://www.clevelandohio.gov/city-hall/departments/finance/divisions/purchases-supplies/bidding-process",
+     "read": "checked"
+    },
+    {
+     "id": "policy:cle-control",
+     "topic": "approve",
+     "text": "The Board of Control approves every contract award.",
+     "from": 50000,
+     "above": true,
+     "quotes": null,
+     "approver": "Board of Control",
+     "quote": "No contract shall be awarded without the approval of the Board of Control",
+     "cite": null,
+     "url": "https://www.clevelandohio.gov/city-hall/departments/finance/divisions/purchases-supplies/bidding-process",
+     "read": "checked"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 57663",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "HGACBuy",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the HGACBuy member list",
+       "url": "https://www.hgacbuy.org",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "City of Cleveland Bidding Process page",
+     "url": "https://www.clevelandohio.gov/city-hall/departments/finance/divisions/purchases-supplies/bidding-process",
+     "dated": null,
+     "saved_as": "research/documents/cleveland/city-of-cleveland-bidding-process-division-of-purchases-and-supplies.html",
+     "read": "checked"
+    }
+   ],
+   "waiting": null,
+   "notes": [],
+   "missing": [
+    "The city council's approval line, and whether the city can use co-ops. The city code is on a site closed to automated readers."
+   ],
+   "law": {
+    "as": "OH municipality",
+    "state": {
+     "more": [],
+     "not": [
+      "route:oh-village-small"
+     ]
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_oh_cleveland-metropolitan-school-district",
+   "name": "Cleveland Metropolitan School District",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "OH",
+    "kind": "school_district",
+    "county": "Cuyahoga",
+    "metro": "Cleveland",
+    "people": 33841
+   },
+   "local": {
+    "status": "not_found",
+    "read_on": null,
+    "looked_on": "2026-12-25",
+    "found": "The district's purchasing policy, from December 17, 2019, gives no quote or bid amounts. The chief financial officer certifies funds for every contract."
+   },
+   "limits": [
+    {
+     "amount": "Under $79,568",
+     "from": 0,
+     "needs": "No state bid",
+     "set_by": [
+      "state"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "$79,568 or more",
+     "from": 79568,
+     "needs": "A formal bid",
+     "set_by": [
+      "state"
+     ],
+     "approver": null
+    }
+   ],
+   "local_rules": [],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 27823",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "BuyBoard National",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the BuyBoard National member list",
+       "url": "https://app.buyboard.com/Reports/CurrentCustomers_National.pdf",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "Choice Partners",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Choice Partners member table",
+       "url": "https://www.choicepartners.org/view-members/",
+       "as_of": "2026-11-14"
+      }
+     }
+    },
+    {
+     "name": "E&I Cooperative Services",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the E&I member directory",
+       "url": "https://www.eandi.org/member-center/member-locator/",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Its purchasing page",
+     "url": "https://www.clevelandmetroschools.org/Page/19854",
+     "dated": null,
+     "saved_as": null,
+     "read": "not_opened"
+    }
+   ],
+   "waiting": null,
+   "notes": [],
+   "missing": [
+    "Cleveland Metropolitan School District's purchasing page. The district's purchasing policy, from December 17, 2019, gives no quote or bid amounts. The chief financial officer certifies funds for every contract.",
+    "Board policy on purchasing",
+    "Purchasing policy or manual",
+    "Who can sign and approve, by amount",
+    "The vote or agreement to use each co-op",
+    "Rules for spending federal grants",
+    "Purchasing card policy"
+   ],
+   "law": {
+    "as": "OH school_district",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_oh_greater-cleveland-regional-transit-authority",
+   "name": "Greater Cleveland Regional Transit Authority",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "OH",
+    "kind": "special_district",
+    "county": "Cuyahoga",
+    "metro": "Cleveland",
+    "people": null
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-26",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Up to $100,000",
+     "from": 0,
+     "needs": "Quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $100,000",
+     "from": 100000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:rta-small",
+     "topic": "amount",
+     "text": "Up to $100,000 is a small purchase, solicited in ways that depend on what is bought.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Procurements not exceeding $100,000. Solicited through a variety of means, depending on nature of procurement.",
+     "cite": null,
+     "url": "https://www.riderta.com/node/3317",
+     "read": "checked"
+    },
+    {
+     "id": "policy:rta-formal",
+     "topic": "amount",
+     "text": "Over $100,000, a purchase is past the small purchase limit, and sealed bids or proposals apply.",
+     "from": 100000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "The small purchase limit remains $100,000.00",
+     "cite": null,
+     "url": "https://www.riderta.com/sites/default/files/pdf/presentations/2017-11-14BoardPolicyUpdate.pdf",
+     "read": "checked"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 34553",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Greater Cleveland RTA Procurement page",
+     "url": "https://www.riderta.com/node/3317",
+     "dated": null,
+     "saved_as": "research/documents/cleveland/greater-cleveland-regional-transit-authority-procurement-page.html",
+     "read": "checked"
+    },
+    {
+     "label": "Greater Cleveland RTA board policy presentation",
+     "url": "https://www.riderta.com/sites/default/files/pdf/presentations/2017-11-14BoardPolicyUpdate.pdf",
+     "dated": "November 14, 2017",
+     "saved_as": "research/documents/cleveland/greater-cleveland-regional-transit-authority-code-of-regulations-update.pdf",
+     "read": "checked"
+    }
+   ],
+   "waiting": null,
+   "notes": [
+    "The $100,000 line comes from Ohio Revised Code 306.43, which has been changed since. Ask for the current amount."
+   ],
+   "missing": [
+    "The Board of Trustees' approval line for competitive purchases. It approves purchases over $100,000 made without competition.",
+    "Whether the agency can use co-ops."
+   ],
+   "law": {
+    "as": "OH special_district",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_oh_northeast-ohio-regional-sewer-district",
+   "name": "Northeast Ohio Regional Sewer District",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "OH",
+    "kind": "special_district",
+    "county": "Cuyahoga",
+    "metro": "Cleveland",
+    "people": null
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-26",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Up to $79,568",
+     "from": 0,
+     "needs": "Quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $79,568",
+     "from": 79568,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": "Board of Trustees"
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:nrs-quotes",
+     "topic": "amount",
+     "text": "Under $79,568, the purchasing office asks vendors for quotes. The page gives no number.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Materials and services costing less than $79,568 are processed by requisitions. After approval, the Purchasing Department requests vendor quotations and issues the purchase order to the lowest and best quoter",
+     "cite": null,
+     "url": "https://www.neorsd.org/business-home/procurement/",
+     "read": "checked"
+    },
+    {
+     "id": "policy:nrs-formal",
+     "topic": "amount",
+     "text": "Over $79,568, the district advertises for bids for materials and requests proposals for services.",
+     "from": 79568,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "The Purchasing Department advertises for bids for materials or the user department issues a request for proposal",
+     "cite": null,
+     "url": "https://www.neorsd.org/business-home/procurement/",
+     "read": "checked"
+    },
+    {
+     "id": "policy:nrs-board",
+     "topic": "approve",
+     "text": "The Board of Trustees authorizes purchases over $79,568.",
+     "from": 79568,
+     "above": true,
+     "quotes": null,
+     "approver": "Board of Trustees",
+     "quote": "Materials and services costing more than $79,568 are processed only after the Board of Trustees’ authorization.",
+     "cite": null,
+     "url": "https://www.neorsd.org/business-home/procurement/",
+     "read": "checked"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 94365",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "HGACBuy",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the HGACBuy member list",
+       "url": "https://www.hgacbuy.org",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Northeast Ohio Regional Sewer District Procurement page",
+     "url": "https://www.neorsd.org/business-home/procurement/",
+     "dated": null,
+     "saved_as": "research/documents/cleveland/northeast-ohio-regional-sewer-district-procurement-page.html",
+     "read": "checked"
+    }
+   ],
+   "waiting": null,
+   "notes": [],
+   "missing": [
+    "Whether the district can use co-ops."
+   ],
+   "law": {
+    "as": "OH special_district",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  }
+ ]
+}

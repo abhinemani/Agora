@@ -1,0 +1,2081 @@
+
+<!doctype html>
+<!--[if IE 9]>    <html class="no-js ie9 oldie" lang="en"> <![endif]-->
+<!--[if (gt IE 9)]><!-->
+<html lang="en" class="not-rich-text-editor">
+    <!--<![endif]-->
+    <head>
+        
+
+
+
+
+    <meta charset="utf-8">
+
+    <title>Chapter-View</title>
+
+
+
+
+
+
+
+    <!-- General purpose 16x16 .ico shortcut icon -->
+    <link rel="icon" href="/assets/img/icon/favicon.ico">
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- Use highest compatibility mode -->
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0">
+
+<!-- http://t.co/dKP3o1e -->
+<meta name="HandheldFriendly" content="True">
+<!-- for Blackberry, AvantGo -->
+<meta name="MobileOptimized" content="320">
+
+
+
+        <link href="https://fonts.googleapis.com/css?family=Source+Sans+Pro:100,200,300,400,500,600,700,800,900,100i,200i,300i,400i,500i,600i,700i,800i,900i" rel="stylesheet">
+        <link href="https://fonts.googleapis.com/css?family=Fira+Sans:100,200,300,400,500,600,700,800,900,100i,200i,300i,400i,500i,600i,700i,800i,900i" rel="stylesheet">
+        <link href="https://fonts.googleapis.com/css?family=Lato:100,200,300,400,500,600,700,800,900,100i,200i,300i,400i,500i,600i,700i,800i,900i" rel="stylesheet">
+
+<!-- jQueryUI Stylesheet -->
+<link rel="stylesheet" href="/assets/libs/jquery-ui/1.13.2/jquery-ui.min.css?v=2" type="text/css">
+
+<!-- Do not include the extension with cssPath -->
+<link href="/assets/css/app.min.css?v=1" rel="stylesheet">
+<link rel="stylesheet" href="/css/AuthoringUIExperience/sitecore-extra.css" type="text/css">
+
+    <!-- modernizr.com, feature detection -->
+    
+
+<link rel="stylesheet" href="/assets/css/custom.css" type="text/css">
+
+
+
+
+
+
+        
+    </head>
+    <body>
+
+        <div id="skip-to-content"><a href="#main-content">Skip to Main Content</a></div>
+        
+
+
+<nav class="utility-header "
+     aria-label="Utility Links">
+    <ul class="utility-header__menu">
+                    <li>
+
+
+
+
+    <div class="branding ">
+<a href ='http://www.ca.gov'>
+
+
+
+
+
+        <img style="height:28px;" class="icon" src="/assets/img/icons/cagov-logo-white.png" alt="CA.gov"/>
+
+<span class="sr-only">CA.gov</span>
+</a>    </div>
+
+</li>
+                    <li>
+        <div class="social-share">
+                <a href="#" class="social-share-facebook icon-facebook"><span class="social-share-label">Share via Facebook</span></a>
+                <a href="#" class="social-share-twitter-x icon-twitter-x"><span class="social-share-label">Share via X</span></a>
+                <a href="#" class="social-share-google-plus icon-google-plus"><span class="social-share-label">Share via Google+</span></a>
+                <a href="#" class="social-share-email icon-email"><span class="social-share-label">Share via Email</span></a>
+        </div>
+
+
+
+</li>
+                    <li>
+                        <button type="button" class="utility-header__drawer-toggle "
+                                aria-controls='translate' aria-haspopup = 'true' aria-expanded='false'>
+                            <span class='utlility-header_toggle-text'>Translate</span>
+                        </button>
+                    </li>
+    </ul>
+
+                <div id="translate" class="utility-header__drawer"><div>Translate this website to your preferred language:<br><div id="google_translate_element"></div></div></div>
+</nav>
+
+        <!-- Begin Content -->
+        
+
+
+
+
+
+
+
+    <nav class="navigation navigation--global " aria-label="Global Menu">
+
+        
+        <button id="navigation-global-toggle"
+                class="navigation__toggle "
+                type="button"
+                tabindex="0"
+                aria-controls="navigation__list-global"
+                aria-haspopup="true"
+                aria-expanded="false"
+                >
+                <span class="navigation__toggle-text"><span class="navigation__toggle-open">View All</span><span class="navigation__toggle-close">Close</span></span>
+                            <span class="navigation__toggle-hamburger"><span class="navigation__toggle-hamburger-inner"></span></span>
+                    </button>
+        <ul id="navigation__list-global" class="navigation__list" aria-labelledby="navigation-global-toggle" role="menubar" aria-orientation="horizontal" >
+                        <li class="navigation__item" role="menuitem">
+                            <a class="navigation__item-link"
+                               href="/"
+                               tabindex="0"
+                               >
+                                <span>Home</span>
+                            </a>
+                        </li>
+                        <li class="navigation__item" role="menuitem">
+                            <a class="navigation__item-link"
+                               href="/Services"
+                               tabindex="0"
+                               >
+                                <span>Services</span>
+                            </a>
+                        </li>
+                        <li class="navigation__item" role="menuitem">
+                            <button class="navigation__item-link"
+                                    type="button"
+                                    role="menuitem"
+                                    tabindex="0"
+                                    aria-controls="E6ED6841C803456E8383CF3FC4CC49C7-sub-nav"
+                                    aria-haspopup="true"
+                                    aria-expanded="false"
+                                    aria-label="Divisions &amp; Offices">
+                                Divisions &amp; Offices
+                                <span class="navigation__sub-nav-toggle"></span>
+                                <span class="icon-plus"></span><span class="icon-minus"></span>
+                                <span class="sr-only">Sub Menu Toggle</span>
+                            </button>
+
+                            <ul id="E6ED6841C803456E8383CF3FC4CC49C7-sub-nav" class="navigation__sub-nav" role="menu" aria-label="Divisions &amp; Offices">
+                                    <li class="navigation__sub-nav-item" role="menuitem">
+                                        <a class="navigation__sub-nav-item-link"
+                                           href="/BSC"
+                                           tabindex="-1"
+                                           >
+                                            Building Standards Commission
+                                        </a>
+                                    </li>
+                                    <li class="navigation__sub-nav-item" role="menuitem">
+                                        <a class="navigation__sub-nav-item-link"
+                                           href="/CCDA"
+                                           tabindex="-1"
+                                           >
+                                            California Commission on Disability Access
+                                        </a>
+                                    </li>
+                                    <li class="navigation__sub-nav-item" role="menuitem">
+                                        <a class="navigation__sub-nav-item-link"
+                                           href="/DSA"
+                                           tabindex="-1"
+                                           >
+                                            Division of the State Architect
+                                        </a>
+                                    </li>
+                                    <li class="navigation__sub-nav-item" role="menuitem">
+                                        <a class="navigation__sub-nav-item-link"
+                                           href="/FMD"
+                                           tabindex="-1"
+                                           >
+                                            Facilities Management Division
+                                        </a>
+                                    </li>
+                                    <li class="navigation__sub-nav-item" role="menuitem">
+                                        <a class="navigation__sub-nav-item-link"
+                                           href="/OAH"
+                                           tabindex="-1"
+                                           >
+                                            Office of Administrative Hearings
+                                        </a>
+                                    </li>
+                                    <li class="navigation__sub-nav-item" role="menuitem">
+                                        <a class="navigation__sub-nav-item-link"
+                                           href="/OAS"
+                                           tabindex="-1"
+                                           >
+                                            Office of Audit Services
+                                        </a>
+                                    </li>
+                                    <li class="navigation__sub-nav-item" role="menuitem">
+                                        <a class="navigation__sub-nav-item-link"
+                                           href="/OBAS"
+                                           tabindex="-1"
+                                           >
+                                            Office of Business and Acquisition Services
+                                        </a>
+                                    </li>
+                                    <li class="navigation__sub-nav-item" role="menuitem">
+                                        <a class="navigation__sub-nav-item-link"
+                                           href="/OFS"
+                                           tabindex="-1"
+                                           >
+                                            Office of Fiscal Services
+                                        </a>
+                                    </li>
+                                    <li class="navigation__sub-nav-item" role="menuitem">
+                                        <a class="navigation__sub-nav-item-link"
+                                           href="/OFAM"
+                                           tabindex="-1"
+                                           >
+                                            Office of Fleet and Asset Management
+                                        </a>
+                                    </li>
+                                    <li class="navigation__sub-nav-item" role="menuitem">
+                                        <a class="navigation__sub-nav-item-link"
+                                           href="/OHR"
+                                           tabindex="-1"
+                                           >
+                                            Office of Human Resources
+                                        </a>
+                                    </li>
+                                    <li class="navigation__sub-nav-item" role="menuitem">
+                                        <a class="navigation__sub-nav-item-link"
+                                           href="/OLS"
+                                           tabindex="-1"
+                                           >
+                                            Office of Legal Services
+                                        </a>
+                                    </li>
+                                    <li class="navigation__sub-nav-item" role="menuitem">
+                                        <a class="navigation__sub-nav-item-link"
+                                           href="/OPSC"
+                                           tabindex="-1"
+                                           >
+                                            Office of Public School Construction
+                                        </a>
+                                    </li>
+                                    <li class="navigation__sub-nav-item" role="menuitem">
+                                        <a class="navigation__sub-nav-item-link"
+                                           href="/ORIM"
+                                           tabindex="-1"
+                                           >
+                                            Office of Risk and Insurance Management
+                                        </a>
+                                    </li>
+                                    <li class="navigation__sub-nav-item" role="menuitem">
+                                        <a class="navigation__sub-nav-item-link"
+                                           href="/OSP"
+                                           tabindex="-1"
+                                           >
+                                            Office of State Publishing
+                                        </a>
+                                    </li>
+                                    <li class="navigation__sub-nav-item" role="menuitem">
+                                        <a class="navigation__sub-nav-item-link"
+                                           href="/OoS"
+                                           tabindex="-1"
+                                           >
+                                            Office of Sustainability
+                                        </a>
+                                    </li>
+                                    <li class="navigation__sub-nav-item" role="menuitem">
+                                        <a class="navigation__sub-nav-item-link"
+                                           href="/OTAS"
+                                           tabindex="-1"
+                                           >
+                                            Office of Training and Administrative Standards
+                                        </a>
+                                    </li>
+                                    <li class="navigation__sub-nav-item" role="menuitem">
+                                        <a class="navigation__sub-nav-item-link"
+                                           href="/PD"
+                                           tabindex="-1"
+                                           >
+                                            Procurement Division
+                                        </a>
+                                    </li>
+                                    <li class="navigation__sub-nav-item" role="menuitem">
+                                        <a class="navigation__sub-nav-item-link"
+                                           href="/RESD"
+                                           tabindex="-1"
+                                           >
+                                            Real Estate Services Division
+                                        </a>
+                                    </li>
+                            </ul>
+                        </li>
+                        <li class="navigation__item" role="menuitem">
+                            <button class="navigation__item-link"
+                                    type="button"
+                                    role="menuitem"
+                                    tabindex="0"
+                                    aria-controls="033543813F6B4CCBAD196EA91F5FCE30-sub-nav"
+                                    aria-haspopup="true"
+                                    aria-expanded="false"
+                                    aria-label="Resources">
+                                Resources
+                                <span class="navigation__sub-nav-toggle"></span>
+                                <span class="icon-plus"></span><span class="icon-minus"></span>
+                                <span class="sr-only">Sub Menu Toggle</span>
+                            </button>
+
+                            <ul id="033543813F6B4CCBAD196EA91F5FCE30-sub-nav" class="navigation__sub-nav" role="menu" aria-label="Resources">
+                                    <li class="navigation__sub-nav-item" role="menuitem">
+                                        <a class="navigation__sub-nav-item-link"
+                                           href="/Resources/E-Signature-Toolkit"
+                                           tabindex="-1"
+                                           >
+                                            E-Signature Toolkit
+                                        </a>
+                                    </li>
+                                    <li class="navigation__sub-nav-item" role="menuitem">
+                                        <a class="navigation__sub-nav-item-link"
+                                           href="/RESD/Projects/Page-Content/Projects-List-Folder/Executive-Order-N-06-19-Affordable-Housing-Development"
+                                           tabindex="-1"
+                                           >
+                                            Affordable Housing Development
+                                        </a>
+                                    </li>
+                                    <li class="navigation__sub-nav-item" role="menuitem">
+                                        <a class="navigation__sub-nav-item-link"
+                                           href="/Resources/Legislative-Reports"
+                                           tabindex="-1"
+                                           >
+                                            Legislative Reports
+                                        </a>
+                                    </li>
+                                    <li class="navigation__sub-nav-item" role="menuitem">
+                                        <a class="navigation__sub-nav-item-link"
+                                           href="/Resources/ManagementMemos"
+                                           tabindex="-1"
+                                           >
+                                            Management Memos
+                                        </a>
+                                    </li>
+                                    <li class="navigation__sub-nav-item" role="menuitem">
+                                        <a class="navigation__sub-nav-item-link"
+                                           href="/Resources/SAM"
+                                           tabindex="-1"
+                                           >
+                                            State Administrative Manual (SAM)
+                                        </a>
+                                    </li>
+                                    <li class="navigation__sub-nav-item" role="menuitem">
+                                        <a class="navigation__sub-nav-item-link"
+                                           href="/PD/Resources/Page-Content/Procurement-Division-Resources-List-Folder/State-Contracting-Manual"
+                                           tabindex="-1"
+                                           >
+                                            State Contracting Manual
+                                        </a>
+                                    </li>
+                                    <li class="navigation__sub-nav-item" role="menuitem">
+                                        <a class="navigation__sub-nav-item-link"
+                                           href="/Resources/Statewide-Forms"
+                                           tabindex="-1"
+                                           >
+                                            Statewide Forms Program
+                                        </a>
+                                    </li>
+                                    <li class="navigation__sub-nav-item" role="menuitem">
+                                        <a class="navigation__sub-nav-item-link"
+                                           href="/About/Strategic-Plan"
+                                           tabindex="-1"
+                                           >
+                                            Strategic Plan
+                                        </a>
+                                    </li>
+                            </ul>
+                        </li>
+                        <li class="navigation__item" role="menuitem">
+                            <a class="navigation__item-link"
+                               href="/Press-Releases"
+                               tabindex="0"
+                               >
+                                <span>Press Releases</span>
+                            </a>
+                        </li>
+                        <li class="navigation__item" role="menuitem">
+                            <a class="navigation__item-link"
+                               href="/OHR/Careers"
+                               tabindex="0"
+                               >
+                                <span>Careers</span>
+                            </a>
+                        </li>
+                        <li class="navigation__item" role="menuitem">
+                            <a class="navigation__item-link"
+                               href="/About"
+                               tabindex="0"
+                               >
+                                <span>About</span>
+                            </a>
+                        </li>
+                        <li class="navigation__item" role="menuitem">
+                            <a class="navigation__item-link"
+                               href="/Contact"
+                               tabindex="0"
+                               >
+                                <span>Contact</span>
+                            </a>
+                        </li>
+        </ul>
+    </nav>
+
+
+
+
+
+    <header class="global-header global-header--division">
+        
+            <div style="float: left; margin-top: 4px; margin-left: -6px;">
+                <a href="/">
+                    <img src="/assets/img/logo/DGS_Division_Logo.png?v=2" style="vertical-align: middle;" alt="California Department of General Services" />
+                </a>
+            </div>
+
+            <div class="global-header__division">
+<a href="https://www.dgs.ca.gov/PD">                                                        <span class="global-header__division-name">Procurement Division</span>
+                </a>            </div>
+        
+
+
+
+
+<div class="site-search" >
+
+        <button id="site-search__toggle"
+                class="site-search__toggle button  "
+                type="button"
+                aria-controls="site-search__form345893f709bf4f87be9da0a2a3dc67de"
+                aria-haspopup="true"
+                
+                >
+            <span class="site-search__text sr-only">Site Search</span>
+                <span class="site-search__hamburger"><span class="site-search__hamburger-inner"></span></span>
+                            <span class="site-search__icon" aria-hidden="true"></span>
+                    </button>
+
+        
+            <span>
+                <label for="345893f709bf4f87be9da0a2a3dc67de">Search this site:</label>
+            </span>
+            <span>
+                
+            </span>
+
+            
+            <span class="site-search__submit">
+                
+
+
+
+
+    <button class="button "
+            type="submit"
+            name='Search'
+            value='Search'
+            
+            
+            
+            
+>
+        <span class="button__text ">Search</span>
+                    </button>
+
+            </span>
+            <button class="site-search__reset-search" aria-describedby="345893f709bf4f87be9da0a2a3dc67de" type="reset" style="display: none">Clear Search</button>
+        </form>
+
+</div>    </header>
+
+
+
+<!-- Navigation Main Navigation -->
+
+
+
+
+
+    <nav class="navigation navigation--main navigation--inverse" aria-label="Main Menu">
+
+        
+        <button id="navigation-main-toggle"
+                class="navigation__toggle "
+                type="button"
+                tabindex="0"
+                aria-controls="navigation__list-main"
+                aria-haspopup="true"
+                aria-expanded="false"
+                >
+                <span class="navigation__toggle-text"><span class="navigation__toggle-open">View All</span><span class="navigation__toggle-close">Close</span></span>
+                            <span class="navigation__toggle-hamburger"><span class="navigation__toggle-hamburger-inner"></span></span>
+                    </button>
+        <ul id="navigation__list-main" class="navigation__list" aria-labelledby="navigation-main-toggle" role="menubar" aria-orientation="horizontal" >
+                        <li class="navigation__item" role="menuitem">
+                            <a class="navigation__item-link"
+                               href="/"
+                               tabindex="0"
+                               >
+                                <span>DGS Home</span>
+                            </a>
+                        </li>
+                        <li class="navigation__item" role="menuitem">
+                            <a class="navigation__item-link"
+                               href="/PD"
+                               tabindex="0"
+                               >
+                                <span>Home</span>
+                            </a>
+                        </li>
+                        <li class="navigation__item" role="menuitem">
+                            <a class="navigation__item-link"
+                               href="/PD/Services"
+                               tabindex="0"
+                               >
+                                <span>Services</span>
+                            </a>
+                        </li>
+                        <li class="navigation__item" role="menuitem">
+                            <a class="navigation__item-link"
+                               href="/PD/Forms"
+                               tabindex="0"
+                               >
+                                <span>Forms</span>
+                            </a>
+                        </li>
+                        <li class="navigation__item" role="menuitem">
+                            <a class="navigation__item-link"
+                               href="/PD/Resources"
+                               tabindex="0"
+                               aria-current="page">
+                                <span>Resources</span>
+                            </a>
+                        </li>
+                        <li class="navigation__item" role="menuitem">
+                            <a class="navigation__item-link"
+                               href="/PD/News"
+                               tabindex="0"
+                               >
+                                <span>News</span>
+                            </a>
+                        </li>
+                        <li class="navigation__item" role="menuitem">
+                            <a class="navigation__item-link"
+                               href="/PD/Events"
+                               tabindex="0"
+                               >
+                                <span>Events</span>
+                            </a>
+                        </li>
+                        <li class="navigation__item" role="menuitem">
+                            <a class="navigation__item-link"
+                               href="/PD/About"
+                               tabindex="0"
+                               >
+                                <span>About</span>
+                            </a>
+                        </li>
+                        <li class="navigation__item" role="menuitem">
+                            <a class="navigation__item-link"
+                               href="/PD/Contact"
+                               tabindex="0"
+                               >
+                                <span>Contact</span>
+                            </a>
+                        </li>
+        </ul>
+    </nav>
+
+<div id="main-content" class="main-content">
+    <!--This works because the fields aren't present in child templates.  Field value is never "" or null-->
+    <main class="main-primary" id="printarea">
+        
+        <div>
+
+    <ol class="breadcrumb">
+            <li><a href="/PD/Resources/SCM"> SCM</a></li>
+            <li><a href="/PD/Resources/SCM/TOC"> TOC</a></li>
+            <li><a href="/PD/Resources/SCM/TOC/16"> 16</a></li>
+        <li class="active"><a href="/PD/Resources/SCM/TOC/16/Chapter-View">Chapter-View</a></li>
+    </ol>
+</div>
+
+<style>
+    .breadcrumb {
+       background-color: #ffffff !important;
+    }
+</style>
+
+    <h1>Chapter 1600 - Chapter-View</h1>
+<div class="pull-right" style="padding-bottom: 5px;">
+    <button id="btn" type="button" class="btn btn-primary" onclick="printChapterView()">Print Chapter</button>
+  
+    
+</div>
+    <div class="row">
+        <table class="table table-sm">
+            <thead>
+                <tr>
+                    <th colspan="6" scope="col">Subject</th>
+                    <th scope="col">Section</th>
+                </tr>
+            </thead>
+            <tbody>
+                    <tr>
+                        <td colspan="6" scope="row">ACQUISTION METHOD - LEVERAGED PROCUREMENTS</td>
+                        <td>1600</td>
+                    </tr>
+                    <tr>
+                        <td colspan="6" scope="row">LEVERAGED PROCUREMENT ACQUISTION METHODS LIST</td>
+                        <td>1601</td>
+                    </tr>
+                    <tr>
+                        <td colspan="6" scope="row">LEVERAGED PROCUREMENT AGREEMENT (LPA) BASICS</td>
+                        <td>1602</td>
+                    </tr>
+                    <tr>
+                        <td colspan="6" scope="row">ACHIEVING BEST VALUE USING LPAs</td>
+                        <td>1603</td>
+                    </tr>
+                    <tr>
+                        <td colspan="6" scope="row">DOCUMENTING the RESULTS of an LPA OFFER</td>
+                        <td>1604</td>
+                    </tr>
+                    <tr>
+                        <td colspan="6" scope="row">AMENDING an LPA PURCHASE DOCUMENT</td>
+                        <td>1605</td>
+                    </tr>
+                    <tr>
+                        <td colspan="6" scope="row">STATEWIDE CONTRACTS (SC)</td>
+                        <td>1606</td>
+                    </tr>
+                    <tr>
+                        <td colspan="6" scope="row">Statewide Contract (SC) Basics</td>
+                        <td>1606.1</td>
+                    </tr>
+                    <tr>
+                        <td colspan="6" scope="row">CALIFORNIA MULTIPLE AWARD SCHEDULE (CMAS)</td>
+                        <td>1607</td>
+                    </tr>
+                    <tr>
+                        <td colspan="6" scope="row">CMAS Basics</td>
+                        <td>1607.1</td>
+                    </tr>
+                    <tr>
+                        <td colspan="6" scope="row">Achieving Best Value Using CMAS</td>
+                        <td>1607.2</td>
+                    </tr>
+                    <tr>
+                        <td colspan="6" scope="row">Not Specifically Priced Items (NSP)</td>
+                        <td>1607.3</td>
+                    </tr>
+                    <tr>
+                        <td colspan="6" scope="row">Executing a Purchase Document for CMAS</td>
+                        <td>1607.4</td>
+                    </tr>
+                    <tr>
+                        <td colspan="6" scope="row">SOFTWARE LICENSING PROGRAM (SLP)</td>
+                        <td>1608</td>
+                    </tr>
+                    <tr>
+                        <td colspan="6" scope="row">Software License Program Basics</td>
+                        <td>1608.1</td>
+                    </tr>
+                    <tr>
+                        <td colspan="6" scope="row">STATE PRICE SCHEDULE</td>
+                        <td>1609</td>
+                    </tr>
+                    <tr>
+                        <td colspan="6" scope="row">State Price Schedules Basics</td>
+                        <td>1609.1</td>
+                    </tr>
+                    <tr>
+                        <td colspan="6" scope="row">MASTER AGREEMENTS (MAs)</td>
+                        <td>1610</td>
+                    </tr>
+                    <tr>
+                        <td colspan="6" scope="row">Master Agreement (MA) Basics</td>
+                        <td>1610.1</td>
+                    </tr>
+                    <tr>
+                        <td colspan="6" scope="row">Achieving Best Value Using MA</td>
+                        <td>1610.2</td>
+                    </tr>
+                    <tr>
+                        <td colspan="6" scope="row">COOPERATIVE AGREEMENTS</td>
+                        <td>1611</td>
+                    </tr>
+                    <tr>
+                        <td colspan="6" scope="row">CALNET 2</td>
+                        <td>1612</td>
+                    </tr>
+                    <tr>
+                        <td colspan="6" scope="row">CA 1122 PUBLIC SAFETY PROCUREMENT PROGRAM (GSA Component Only)</td>
+                        <td>1613</td>
+                    </tr>
+                    <tr>
+                        <td colspan="6" scope="row">1122 Basics – Contracting with GSA Suppliers</td>
+                        <td>1613.1</td>
+                    </tr>
+                    <tr>
+                        <td colspan="6" scope="row">Achieving Competition</td>
+                        <td>1613.2</td>
+                    </tr>
+                    <tr>
+                        <td colspan="6" scope="row">Procurement Procedure</td>
+                        <td>1613.3</td>
+                    </tr>
+            </tbody>
+        </table>
+    </div>
+    <div class="modal">Please wait... We are generating the manual...</div>
+<style>
+    .scWebEditInput {
+    
+    width:auto;
+    }
+
+
+</style>
+<div class="row">
+    <h1>ACQUISTION METHOD - LEVERAGED PROCUREMENTS - 1600</h1>
+    <p>
+        <h4 style="margin-top: 15pt; margin-bottom: 6pt; text-align: left;"><span>Introduction</span></h4>
+<p style="color: #000000; margin-top: 6pt; margin-bottom: 6pt;"><span>This chapter describes the various types of the State&rsquo;s leveraged procurement agreements (LPAs) that provide for all goods and services and how to use them.&nbsp; The categories of LPAs include:</span><span style="background-color: transparent;"></span></p>
+<ul>
+    <li style="color: #000000; margin-top: 6pt; margin-bottom: 6pt;"><span style="background-color: transparent;">Statewide Contracts (SC)</span></li>
+    <li style="color: #000000; margin-top: 6pt; margin-bottom: 6pt;"><span style="background-color: transparent;">California Multiple Award Schedules (CMAS)</span></li>
+    <li style="color: #000000; margin-top: 6pt; margin-bottom: 6pt;"><span style="background-color: transparent;">Software Licensing Program (SLP)</span></li>
+    <li style="color: #000000; margin-top: 6pt; margin-bottom: 6pt;"><span style="background-color: transparent;">State Price Schedules</span></li>
+    <li style="color: #000000; margin-top: 6pt; margin-bottom: 6pt;">Master Agreements (MA)</li>
+    <li style="color: #000000; margin-top: 6pt; margin-bottom: 6pt;">Cooperative Agreements</li>
+    <li style="color: #000000; margin-top: 6pt; margin-bottom: 6pt;">CA 1122 Public Safety Procurement Program</li>
+</ul>
+<p style="color: #000000; margin-top: 6pt; margin-bottom: 6pt;"><span style="background-color: transparent;">Some of the topics discussed include using LPAs to order goods and services, order limits, obtaining offers, best value determination and amending orders.</span></p>
+<p style="color: #000000; margin-top: 6pt; margin-bottom: 6pt;"><span style="background-color: transparent;">Unless identified as a mandatory contract, the use of LPAs is optional, although departments are encouraged to take advantage of the benefits of these pre-established contracts.</span></p>
+<p style="color: #000000; margin-top: 6pt; margin-bottom: 15pt;"><span style="background-color: transparent;">Departments must have approved purchasing authority for the applicable category in order to place orders against that category.&nbsp; The requirement for purchasing authority does not apply to DGS/PD when conducting procurements on behalf of customers.</span></p>
+    </p>
+    
+</div>
+            <hr />
+<div class="row">
+    <h1>LEVERAGED PROCUREMENT ACQUISTION METHODS LIST - 1601</h1>
+    <p>
+        <p style="margin-top: 15pt;margin-bottom: 10pt;"><span>Once the acquisition type is identified, the next step is to identify the acquisition method. </span></p>
+<p style="margin-bottom: 12pt;"><span>An acquisition method identifies how the purchase is to be made and what key activities within the procurement process should be followed.</span></p>
+<table>
+    <tbody>
+        <tr>
+            <td style="border:1pt solid #000000;background-size: initial; background-origin: initial; background-clip: initial; padding-right: 5pt; padding-left: 5pt;    background-color: #002060;">
+            <p style="margin-bottom: 0.0001pt; text-align: center;"><strong><span style="color: white;">FI$Cal Acquisition Method Value</span></strong></p>
+            </td>
+            <td style="border:1pt solid #000000;background-size: initial; background-origin: initial; background-clip: initial; padding-right: 5pt; padding-left: 5pt;    background-color: #002060;">
+            <p style="margin-bottom: 0.0001pt; text-align: center;"><strong><span style="background-color: #002060; text-align: center; color: white;">Acquisition Method</span></strong></p>
+            </td>
+            <td style="border:1pt solid #000000;background-size: initial; background-origin: initial; background-clip: initial; padding-right: 5pt; padding-left: 5pt;    background-color: #002060;">
+            <p style="margin-bottom: 0.0001pt; text-align: center;"><strong><span style="color: white;">Acquisition Method - Detail</span></strong></p>
+            </td>
+            <td style="border:1pt solid #000000;background-size: initial; background-origin: initial; background-clip: initial; padding-right: 5pt; padding-left: 5pt;    background-color: #002060;">
+            <p style="margin-bottom: 0.0001pt; text-align: center;"><strong><span style="color: white;">Description</span></strong></p>
+            </td>
+        </tr>
+        <tr>
+            <td style="border:1pt solid #000000;background-image: url('ia'); background-size: initial; background-origin: initial; background-clip: initial; padding-right: 5pt; padding-left: 5pt;">029</td>
+            <td style="border:1pt solid #000000;background-image: url('ia'); background-size: initial; background-origin: initial; background-clip: initial; padding-right: 5pt; padding-left: 5pt;">Leverage</td>
+            <td style="border:1pt solid #000000;background-image: url('ia'); background-size: initial; background-origin: initial; background-clip: initial; padding-right: 5pt; padding-left: 5pt;">1122 Procurement Program (GSA Component) (requires offers)</td>
+            <td style="border:1pt solid #000000;background-image: url('ia'); background-size: initial; background-origin: initial; background-clip: initial; padding-right: 5pt; padding-left: 5pt;">Written approval from CalOES must be obtained in advance prior to utilizing this method. This method uses Federal GSA Schedules directly and requires further competition utilizing a written solicitation document.</td>
+        </tr>
+        <tr>
+            <td style="border:1pt solid #000000;background-image: url('ia'); background-size: initial; background-origin: initial; background-clip: initial; padding-right: 5pt; padding-left: 5pt;">030</td>
+            <td style="border:1pt solid #000000;background-image: url('ia'); background-size: initial; background-origin: initial; background-clip: initial; padding-right: 5pt; padding-left: 5pt;"><span style="text-align: center;">Leverage</span></td>
+            <td style="border:1pt solid #000000;background-image: url('ia'); background-size: initial; background-origin: initial; background-clip: initial; padding-right: 5pt; padding-left: 5pt;">&nbsp;CMAS (requires offers)</td>
+            <td style="border:1pt solid #000000;background-image: url('ia'); background-size: initial; background-origin: initial; background-clip: initial; padding-right: 5pt; padding-left: 5pt;">State policy requires soliciting best value offers from suppliers that have a valid CMAS agreement with the State of CA and must use the CMAS Terms and Conditions.</td>
+        </tr>
+        <tr>
+            <td style="border:1pt solid #000000;background-image: url('ia'); background-size: initial; background-origin: initial; background-clip: initial; padding-right: 5pt; padding-left: 5pt;">031</td>
+            <td style="border:1pt solid #000000;background-image: url('ia'); background-size: initial; background-origin: initial; background-clip: initial; padding-right: 5pt; padding-left: 5pt;"><span style="text-align: center;">Leverage</span></td>
+            <td style="border:1pt solid #000000;background-image: url('ia'); background-size: initial; background-origin: initial; background-clip: initial; padding-right: 5pt; padding-left: 5pt;">Cooperative Agreements (requires offers)</td>
+            <td style="border:1pt solid #000000;background-image: url('ia'); background-size: initial; background-origin: initial; background-clip: initial; padding-right: 5pt; padding-left: 5pt;">Individual User Instructions direct users on how to obtain best value offers in accordance with state policy requirements. State agencies may only contract with suppliers that have a valid agreement with the State of CA and must use the terms and conditions offered under those agreements.</td>
+        </tr>
+        <tr>
+            <td style="border:1pt solid #000000;background-image: url('ia'); background-size: initial; background-origin: initial; background-clip: initial; padding-right: 5pt; padding-left: 5pt;">032</td>
+            <td style="border:1pt solid #000000;background-image: url('ia'); background-size: initial; background-origin: initial; background-clip: initial; padding-right: 5pt; padding-left: 5pt;"><span style="text-align: center;">Leverage</span></td>
+            <td style="border:1pt solid #000000;background-image: url('ia'); background-size: initial; background-origin: initial; background-clip: initial; padding-right: 5pt; padding-left: 5pt;">Cooperative Agreements (no further offers required)</td>
+            <td style="border:1pt solid #000000;background-image: url('ia'); background-size: initial; background-origin: initial; background-clip: initial; padding-right: 5pt; padding-left: 5pt;">State agencies may issue "orders" against these Agreements in accordance with User Instructions. Purchasing authority dollar threshold is UNLIMITED for this acquisition method. The lead state competitively bid the contract in accordance with CA laws and included CA terms and conditions; the contract award was made to one supplier. Therefore, no further competition is necessary when state agencies use these contracts.</td>
+        </tr>
+        <tr>
+            <td style="border:1pt solid #000000;background-image: url('ia'); background-size: initial; background-origin: initial; background-clip: initial; padding-right: 5pt; padding-left: 5pt;">
+            <p>033</p>
+            </td>
+            <td style="border:1pt solid #000000;background-image: url('ia'); background-size: initial; background-origin: initial; background-clip: initial; padding-right: 5pt; padding-left: 5pt;"><span style="text-align: center;">Leverage</span></td>
+            <td style="border:1pt solid #000000;background-image: url('ia'); background-size: initial; background-origin: initial; background-clip: initial; padding-right: 5pt; padding-left: 5pt;">IT Master Service Agreement (MSA) (requires offers)</td>
+            <td style="border:1pt solid #000000;background-image: url('ia'); background-size: initial; background-origin: initial; background-clip: initial; padding-right: 5pt; padding-left: 5pt;">For use when executing contracts with an IT Consulting Services MSA contractor. State agencies must adhere to IT Consulting Services MSA User Instructions.</td>
+        </tr>
+        <tr>
+            <td style="border:1pt solid #000000;background-image: url('ia'); background-size: initial; background-origin: initial; background-clip: initial; padding-right: 5pt; padding-left: 5pt;">034</td>
+            <td style="border:1pt solid #000000;background-image: url('ia'); background-size: initial; background-origin: initial; background-clip: initial; padding-right: 5pt; padding-left: 5pt;"><span style="text-align: center;">Leverage</span></td>
+            <td style="border:1pt solid #000000;background-image: url('ia'); background-size: initial; background-origin: initial; background-clip: initial; padding-right: 5pt; padding-left: 5pt;">Master Agreements (requires offers)</td>
+            <td style="border:1pt solid #000000;background-image: url('ia'); background-size: initial; background-origin: initial; background-clip: initial; padding-right: 5pt; padding-left: 5pt;">Individual User Instructions direct users on how to obtain best value offers in accordance with state policy requirements. State agencies may only contract with suppliers that have a valid MA agreement with the State of CA and must use the terms and conditions offered under those agreements.<br />
+            </td>
+        </tr>
+        <tr>
+            <td style="border:1pt solid #000000;background-image: url('ia'); background-size: initial; background-origin: initial; background-clip: initial; padding-right: 5pt; padding-left: 5pt;">035</td>
+            <td style="border:1pt solid #000000;background-image: url('ia'); background-size: initial; background-origin: initial; background-clip: initial; padding-right: 5pt; padding-left: 5pt;"><span style="text-align: center;">Leverage</span>&nbsp;</td>
+            <td style="border:1pt solid #000000;background-image: url('ia'); background-size: initial; background-origin: initial; background-clip: initial; padding-right: 5pt; padding-left: 5pt;">Master Agreements (no further offers required)</td>
+            <td style="border:1pt solid #000000;background-image: url('ia'); background-size: initial; background-origin: initial; background-clip: initial; padding-right: 5pt; padding-left: 5pt;"><span>State agencies may issue "orders" against these Master Agreements (MA) in accordance with User Instructions. Purchasing authority dollar threshold is UNLIMITED for this acquisition method. These MAs are based on an award to a single supplier, where further competition could not be achieved, or where the MA is mandatory. Therefore, no further competition is necessary when state agencies use these contracts. Example(s): Credit Card Acceptance; Electronic Library Services does not require further competition since these MAs were created via the NCB process.</span><br />
+            </td>
+        </tr>
+        <tr>
+            <td style="border:1pt solid #000000;background-image: url('ia'); background-size: initial; background-origin: initial; background-clip: initial; padding-right: 5pt; padding-left: 5pt;">036</td>
+            <td style="border:1pt solid #000000;background-image: url('ia'); background-size: initial; background-origin: initial; background-clip: initial; padding-right: 5pt; padding-left: 5pt;">Leverage&nbsp;</td>
+            <td style="border:1pt solid #000000;background-image: url('ia'); background-size: initial; background-origin: initial; background-clip: initial; padding-right: 5pt; padding-left: 5pt;">Software Licensing Program (requires offers)</td>
+            <td style="border:1pt solid #000000;background-image: url('ia'); background-size: initial; background-origin: initial; background-clip: initial; padding-right: 5pt; padding-left: 5pt;">State policy requires obtaining best value offers. State agencies may only contract with suppliers that have a valid SLP agreement with the State of CA and must use the terms and conditions offered under those agreements.<br />
+            </td>
+        </tr>
+        <tr>
+            <td style="border:1pt solid #000000;background-image: url('ia'); background-size: initial; background-origin: initial; background-clip: initial; padding-right: 5pt; padding-left: 5pt;">&nbsp;037</td>
+            <td style="border:1pt solid #000000;background-image: url('ia'); background-size: initial; background-origin: initial; background-clip: initial; padding-right: 5pt; padding-left: 5pt;">Leverage&nbsp;</td>
+            <td style="border:1pt solid #000000;background-image: url('ia'); background-size: initial; background-origin: initial; background-clip: initial; padding-right: 5pt; padding-left: 5pt;">State Price Schedules (requires offers)&nbsp;&nbsp;</td>
+            <td style="border:1pt solid #000000;background-image: url('ia'); background-size: initial; background-origin: initial; background-clip: initial; padding-right: 5pt; padding-left: 5pt;">A list of suppliers is available.</td>
+        </tr>
+        <tr>
+            <td style="border:1pt solid #000000;background-image: url('ia'); background-size: initial; background-origin: initial; background-clip: initial; padding-right: 5pt; padding-left: 5pt;">&nbsp;038</td>
+            <td style="border:1pt solid #000000;background-image: url('ia'); background-size: initial; background-origin: initial; background-clip: initial; padding-right: 5pt; padding-left: 5pt;"><span style="text-align: center;">Leverage</span></td>
+            <td style="border:1pt solid #000000;background-image: url('ia'); background-size: initial; background-origin: initial; background-clip: initial; padding-right: 5pt; padding-left: 5pt;">Capital Leases - LEASING</td>
+            <td style="border:1pt solid #000000;background-image: url('ia'); background-size: initial; background-origin: initial; background-clip: initial; padding-right: 5pt; padding-left: 5pt;" rowspan="2">
+            <p style="text-align: left;"><span style="background-color: transparent; text-align: left;">These acquisitions methods are for use by DGS Real Estate Services Division (RESD) when processing real property lease agreements under RESD&rsquo;s authority.&nbsp;&nbsp;State agencies conducting acquisitions under purchasing authority granted by the DGS/PD are not authorized to use these two methods.</span></p>
+            </td>
+        </tr>
+        <tr>
+            <td style="border:1pt solid #000000;background-image: url('ia'); background-size: initial; background-origin: initial; background-clip: initial; padding-right: 5pt; padding-left: 5pt;">&nbsp;039</td>
+            <td style="border:1pt solid #000000;background-image: url('ia'); background-size: initial; background-origin: initial; background-clip: initial; padding-right: 5pt; padding-left: 5pt;"><span style="text-align: center;">Leverage</span></td>
+            <td style="border:1pt solid #000000;background-image: url('ia'); background-size: initial; background-origin: initial; background-clip: initial; padding-right: 5pt; padding-left: 5pt;">Operational Leases - LEASING</td>
+        </tr>
+        <tr>
+            <td style="border:1pt solid #000000;background-image: url('ia'); background-size: initial; background-origin: initial; background-clip: initial; padding-right: 5pt; padding-left: 5pt;">040</td>
+            <td style="border:1pt solid #000000;background-image: url('ia'); background-size: initial; background-origin: initial; background-clip: initial; padding-right: 5pt; padding-left: 5pt;">Leverage&nbsp;</td>
+            <td style="border:1pt solid #000000;background-image: url('ia'); background-size: initial; background-origin: initial; background-clip: initial; padding-right: 5pt; padding-left: 5pt;">Statewide Contracts (no further offers required)</td>
+            <td style="border:1pt solid #000000;background-image: url('ia'); background-size: initial; background-origin: initial; background-clip: initial; padding-right: 5pt; padding-left: 5pt;">State agencies may issue "orders" against Statewide Contracts in accordance with User Instructions. Purchasing authority dollar threshold is UNLIMITED for this acquisition method. The Statewide Contract itself, was created as a result of a competitive bid process and awarded to specific suppliers for specified items. Therefore, no further competition is necessary when state agencies use these contracts.</td>
+        </tr>
+    </tbody>
+</table>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+    </p>
+    
+</div>
+            <hr />
+<div class="row">
+    <h1>LEVERAGED PROCUREMENT AGREEMENT (LPA) BASICS - 1602</h1>
+        <p>
+            <strong>(Revised: 12/2025 )</strong>
+        </p>
+    <p>
+        <h4 style="margin-top: 15pt; margin-bottom: 6pt; text-align: left;">Introduction</h4>
+<p style="margin-bottom: 6pt; text-align: left;">Leveraged Procurement Agreements (LPAs) are established by DGS, Procurement Division (PD) under Public Contract Code (PCC) sections <a rel="noopener noreferrer" href="https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=10290.&amp;lawCode=PCC" target="_blank">10290</a> et seq. and <a rel="noopener noreferrer" href="https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=12101.5.&amp;lawCode=PCC" target="_blank">12101.5</a>. These agreements streamline state purchasing by eliminating the need for departments to conduct repetitive, resource intensive, costly and time-consuming bid processes. While state departments are authorized to use LPAs under these laws, they are not authorized to create them and must follow all applicable state policies and procedures.</p>
+<p style="margin-bottom: 6pt; text-align: left;">LPAs commonly include &ldquo;user guides&rdquo; or &ldquo;ordering instructions&rdquo; that are unique to a particular LPA program and/or contract. These instructions, for the purposes of this chapter will be commonly referred to as &ldquo;user instructions.&rdquo; Buyers, in addition to reading this chapter, should always refer to the user instructions for the specific LPA being utilized.</p>
+<p style="margin-bottom: 6pt; text-align: left;">Buyers must also be aware of the importance of reading this chapter in its entirety as the chapter was created to consolidate like processes throughout the various LPAs into the beginning section of the chapter.</p>
+<h4 style="margin-bottom: 6pt; text-align: left;">LPA Prices</h4>
+<p style="margin-bottom: 6pt;">LPA prices for products and services vary from category to category. Some LPA prices are listed as maximums and negotiating for lower prices is recommended. Others are at a fixed price for which negotiation is not allowed.</p>
+<p style="margin-bottom: 6pt;">Because of these variables, buyers are required to confirm that the products, services and prices are included in the contract and that the prices in the department&rsquo;s order are at or below the contract rates. This is accomplished by obtaining a complete copy of the LPA before executing any purchase documents. The contract&rsquo;s user instructions describe the tasks necessary to solicit offers for the order.</p>
+<h4 style="color: #000000; margin-bottom: 6pt;">Solicitation Document</h4>
+<p style="margin-bottom: 6pt;">Some LPAs require the department to prepare and distribute a Request for Offer (RFO) using an authorized supplier pool. An RFO is a document sent to LPA contractors which contains requirements for a specific transaction and requests a specific response or offer. The individual user instructions will indicate whether additional offers are required.</p>
+<h4 style="color: #000000; margin-bottom: 10pt;">Establishing LPAs</h4>
+<p style="color: #000000; margin-bottom: 10pt;">LPAs are established by the DGS/PD as follows:</p>
+<table style="height: 996.111px; width: 822.333px;">
+    <tbody>
+        <tr>
+            <td style="background-color: #002060; padding-right: 5pt; padding-left: 5pt; border: 1pt solid #000000; text-align: left;">
+            <p style="margin-bottom: 0.0001pt; text-align: center;"><strong><span style="text-align: center; color: white;">If the LPA is:</span></strong></p>
+            </td>
+            <td style="background-color: #002060; padding-right: 5pt; padding-left: 5pt; border: 1pt solid #000000; text-align: left;">
+            <p style="margin-bottom: 0.0001pt; text-align: center;"><strong><span style="text-align: center; color: white;">Established by:</span></strong></p>
+            </td>
+        </tr>
+        <tr>
+            <td style="padding-right: 5pt; padding-left: 5pt; border: 1pt solid #000000; text-align: left;">
+            <p style="margin-bottom: 0.0001pt; text-align: left;"><span style="text-decoration: underline;">Statewide Contract (SC)</span></p>
+            <p style="margin-right: 9.75pt; text-align: left;"> Contract number leads with a &ldquo;1&rdquo; or &ldquo;8&rdquo;. SC numbers that begin with &ldquo;8&rdquo; are restricted to&nbsp;<span style="background-color: transparent;">California Correctional Training and Rehabilitation Authority (CALCTRA)&nbsp;</span><span style="background-color: transparent;">use only.</span></p>
+            </td>
+            <td style="padding-right: 5pt; padding-left: 5pt; border: 1pt solid #000000; text-align: left;">
+            <p style="margin-bottom: 0.0001pt; text-align: left;">Statewide competitive bid for:</p>
+            <ul style="margin-left: -1em;">
+                <li style="margin-bottom: 0.0001pt; text-align: left;"><span style="background-color: transparent; text-align: left;">Specified goods/IT goods</span></li>
+                <li style="margin-bottom: 0.0001pt; text-align: left;"><span style="background-color: transparent; text-align: left;">Specified period of time</span></li>
+                <li style="margin-bottom: 0.0001pt; text-align: left;"><span style="background-color: transparent; text-align: left;">Price analyzed</span></li>
+                <li style="margin-bottom: 0.0001pt; text-align: left;"><span style="background-color: transparent; text-align: left;">Awarded to single supplier or multiple suppliers</span></li>
+                <li style="margin-bottom: 0.0001pt; text-align: left;"><span style="background-color: transparent; text-align: left;">Some require mandatory use</span></li>
+                <li style="margin-bottom: 0.0001pt; text-align: left;"><span style="background-color: transparent; text-align: left;">Exempt from requirement to obtain 3 offers</span></li>
+                <li style="margin-bottom: 0.0001pt; text-align: left;"><span class="TextRun SCXW2646024 BCX8" style="background-color: transparent; margin: 0px; padding: 0px; text-align: left;"><span class="NormalTextRun SCXW2646024 BCX8" style="margin: 0px; padding: 0px;"><span data-contrast="auto" class="TextRun SCXW136546836 BCX8" style="margin: 0px; padding: 0px;"><span class="NormalTextRun SCXW136546836 BCX8" style="margin: 0px; padding: 0px;">Reviewed and verified for </span><span class="NormalTextRun SCXW136546836 BCX8" style="margin: 0px; padding: 0px;">Environmentally Preferable Purchase (</span><span class="NormalTextRun SCXW136546836 BCX8" style="margin: 0px; padding: 0px;">EPP</span><span class="NormalTextRun SCXW136546836 BCX8" style="margin: 0px; padding: 0px;">)</span><span class="NormalTextRun SCXW136546836 BCX8" style="margin: 0px; padding: 0px;"> compliance.</span></span></span></span></li>
+                <li style="margin-bottom: 0.0001pt; text-align: left;"><span style="background-color: transparent; text-align: left;"><span class="NormalTextRun SCXW255169210 BCX8" style="margin: 0px; padding: 0px;">Identify</span><span class="NormalTextRun SCXW255169210 BCX8" style="margin: 0px; padding: 0px;"> EPP attributes and</span><span class="NormalTextRun SCXW255169210 BCX8" style="margin: 0px; padding: 0px;"> State Agency Buy Recycled Campai</span><span class="NormalTextRun SCXW255169210 BCX8" style="margin: 0px; padding: 0px;">g</span><span class="NormalTextRun SCXW255169210 BCX8" style="margin: 0px; padding: 0px;">n</span><span class="NormalTextRun SCXW255169210 BCX8" style="margin: 0px; padding: 0px;"> </span><span class="NormalTextRun SCXW255169210 BCX8" style="margin: 0px; padding: 0px;">(</span><span class="NormalTextRun SCXW255169210 BCX8" style="margin: 0px; padding: 0px;">SABRC</span><span class="NormalTextRun SCXW255169210 BCX8" style="margin: 0px; padding: 0px;">)</span><span class="NormalTextRun SCXW255169210 BCX8" style="margin: 0px; padding: 0px;"> categories within </span><span class="NormalTextRun SCXW255169210 BCX8" style="margin: 0px; padding: 0px;">Financial Information System </span><span class="NormalTextRun SCXW255169210 BCX8" style="margin: 0px; padding: 0px;">for California (</span><span class="NormalTextRun SCXW255169210 BCX8" style="margin: 0px; padding: 0px;">FI$CAL</span><span class="NormalTextRun SCXW255169210 BCX8" style="margin: 0px; padding: 0px;">)</span><span class="NormalTextRun SCXW255169210 BCX8" style="margin: 0px; padding: 0px;"> for</span><span class="NormalTextRun SCXW255169210 BCX8" style="margin: 0px; padding: 0px;"> tracking.</span></span></li>
+                <li style="margin-bottom: 0.0001pt; text-align: left;"><span style="background-color: transparent; text-align: left;"><span class="NormalTextRun SCXW27037330 BCX8" style="margin: 0px; padding: 0px;">All certified</span><span class="NormalTextRun SCXW27037330 BCX8" style="margin: 0px; padding: 0px;"> Small Business</span><span class="NormalTextRun SCXW27037330 BCX8" style="margin: 0px; padding: 0px;"> </span><span class="NormalTextRun SCXW27037330 BCX8" style="margin: 0px; padding: 0px;">(</span><span class="NormalTextRun SCXW27037330 BCX8" style="margin: 0px; padding: 0px;">SB</span><span class="NormalTextRun SCXW27037330 BCX8" style="margin: 0px; padding: 0px;">)</span><span class="NormalTextRun SCXW27037330 BCX8" style="margin: 0px; padding: 0px;"> or</span><span class="NormalTextRun SCXW27037330 BCX8" style="margin: 0px; padding: 0px;"> Disabled Veteran Business Enterprise</span><span class="NormalTextRun SCXW27037330 BCX8" style="margin: 0px; padding: 0px;"> </span><span class="NormalTextRun SCXW27037330 BCX8" style="margin: 0px; padding: 0px;">(</span><span class="NormalTextRun SCXW27037330 BCX8" style="margin: 0px; padding: 0px;">DVBE</span><span class="NormalTextRun SCXW27037330 BCX8" style="margin: 0px; padding: 0px;">)</span><span class="NormalTextRun SCXW27037330 BCX8" style="margin: 0px; padding: 0px;"> purchases made through the SC are reported monthly by the contract holder and are credited to the purchasing department.</span></span></li>
+            </ul>
+            </td>
+        </tr>
+        <tr>
+            <td style="padding-right: 5pt; padding-left: 5pt; border: 1pt solid #000000; text-align: left;">
+            <p style="margin-bottom: 0.0001pt; text-align: left;"><span style="text-decoration: underline;">State Price (SP) Schedule</span></p>
+            <p style="margin-bottom: 0.0001pt; text-align: left;"><span style="text-decoration: underline;">Contract number leads with &ldquo;2&rdquo;</span></p>
+            </td>
+            <td style="padding-right: 5pt; padding-left: 5pt; border: 1pt solid #000000; text-align: left;">
+            <p style="margin-bottom: 0.0001pt; text-align: left;">Non-Competitively Bid agreement for:</p>
+            <ul style="margin-left: -1em;">
+                <li style="text-align: left;"><span style="background-color: transparent;">Orders for goods at a fixed price</span></li>
+                <li style="text-align: left;">Specified period of time</li>
+                <li style="text-align: left;">Tend to be proprietary supplies and parts</li>
+            </ul>
+            </td>
+        </tr>
+        <tr>
+            <td style="padding-right: 5pt; padding-left: 5pt; border: 1pt solid #000000; text-align: left;">
+            <p><span style="text-decoration: underline;">California Multiple Award Schedule (CMAS)&nbsp;<span style="background-color: transparent;">Contract number leads with &ldquo;3&rdquo; for IT and &ldquo;4&rdquo; for non-IT</span></span></p>
+            </td>
+            <td style="padding-right: 5pt; padding-left: 5pt; border: 1pt solid #000000; text-align: left;">
+            <p style="margin-bottom: 0.0001pt; text-align: left;">Competitively assessed, negotiated or bid:</p>
+            <ul style="margin-left: -1em;">
+                <li style="text-align: left;"><span style="text-align: center;">Contractor offers products and/or services and prices from an existing competitively assessed, cost compared, multiple award contract.</span></li>
+                <li style="text-align: left;"><span style="text-align: center;">Primarily based on Federal General Services Administration multiple award schedule-based</span></li>
+                <li style="text-align: left;"><span style="text-align: center;">California terms and conditions are incorporated into the contract</span></li>
+            </ul>
+            </td>
+        </tr>
+        <tr>
+            <td style="padding-right: 5pt; padding-left: 5pt; border: 1pt solid #000000; text-align: left;">
+            <p style="margin-bottom: 0.0001pt;"><span style="text-decoration: underline;">Master Agreements (MA)&nbsp;</span><span style="text-decoration: underline;">Contract</span></p>
+            <p class="BlockText"><span style="text-decoration: underline;"> number leads with &ldquo;5&rdquo;</span></p>
+            </td>
+            <td style="padding-right: 5pt; padding-left: 5pt; border: 1pt solid #000000; text-align: left;">
+            <p style="margin-bottom: 0.0001pt; text-align: left;">Statewide competitively bid (generally) with award to all responsive bidders:</p>
+            <ul style="margin-left: -1em;">
+                <li style="text-align: left;"><span style="background-color: transparent;">Products</span></li>
+                <li style="text-align: left;">Services</li>
+                <li style="text-align: left;">Rental of equipment</li>
+                <li style="text-align: left;">May include EPP certifications.</li>
+            </ul>
+            </td>
+        </tr>
+        <tr>
+            <td style="padding-right: 5pt; padding-left: 5pt; border: 1pt solid #000000; text-align: left;">
+            <p style="margin-bottom: 0.0001pt;"><span style="text-decoration: underline;">Cooperative Agreements (CA)&nbsp;</span><span style="background-color: transparent; text-decoration: underline;">Contract</span></p>
+            <p class="BlockText"><span style="background-color: transparent; text-decoration: underline;">number leads with &ldquo;7&rdquo;</span></p>
+            </td>
+            <td style="padding-right: 5pt; padding-left: 5pt; border: 1pt solid #000000; text-align: left;">
+            <p style="margin-bottom: 0.0001pt; text-align: left;">Multi-state cooperative purchasing agreements for:</p>
+            <ul style="margin-left: -1em; text-align: center;">
+                <li style="text-align: left;">Products</li>
+                <li style="text-align: left;">Services</li>
+                <li style="text-align: left;">Rental of equipment</li>
+            </ul>
+            </td>
+        </tr>
+    </tbody>
+</table>
+<br />
+<p>&nbsp;</p>
+<h4 style="color: #000000; margin-bottom: 6pt;">Where to find LPA Information?</h4>
+<p style="margin-bottom: 15pt;">To access LPA information please click here:&nbsp;<a rel="noopener noreferrer" href="https://www.caleprocure.ca.gov/pages/LPASearch/lpa-search.aspx" target="_blank">Cal eProcure website</a></p>
+<h4 style="color: #000000; margin-bottom: 6pt;">Why Do Departments Need a Copy of the LPA Contract?</h4>
+<p style="margin-bottom: 4pt;">Departments must obtain a copy of the LPA to be used in order to:</p>
+<ul>
+    <li style="margin-bottom: 4pt;">Validate the contractor is authorized to sell specific products and/or services.</li>
+    <li style="margin-bottom: 4pt;">Determine warranties, guarantees, maintenance provisions, product return policies, bond requirements, travel costs, etc.</li>
+    <li style="margin-bottom: 4pt;">Determine if products and services are available on the LPA.</li>
+    <li style="margin-bottom: 4pt;">Determine which products and/or services are specifically excluded.</li>
+    <li style="margin-bottom: 4pt;">Determine if prices quoted are at or below LPA rates.</li>
+    <li style="margin-bottom: 4pt;">Determine if additional approvals, forms, filings, etc. are required.</li>
+    <li style="margin-bottom: 4pt;">Substantiate the contractor is CA certified as a SB or a DVBE (if applicable).</li>
+    <li style="margin-bottom: 4pt;">Substantiate the contractor has a valid contractor&rsquo;s license (if applicable).</li>
+    <li style="margin-bottom: 15pt;">Substantiate the contractor has a valid seller&rsquo;s permit (if applicable).</li>
+</ul>
+<h4 style="color: #000000; margin-bottom: 6pt;">What LPAs Offer</h4>
+<p>LPAs offer goods and services that have been competitively assessed, negotiated or bid, and are structured to comply with California procurement codes, policies, and guidelines, providing for maximum contractual protection.</p>
+<p>Architectural, engineering, and environmental services, legal services, and public work activities are not available on LPAs.</p>
+<h4 style="color: #000000; margin-bottom: 6pt;">What is Required to Use LPAs</h4>
+<p style="margin-bottom: 6pt;">In order to use LPA contracts, departments must:</p>
+<ul>
+    <li style="margin-bottom: 4pt;">Obtain a complete copy of the LPA contract to be used</li>
+    <li style="margin-bottom: 4pt;">Read through the specific LPA contract and corresponding user instructions to understand the parameters for using a particular LPA.&nbsp; The user instructions include limitations and/or restrictions (if any), the contracting process, requirements, how to secure pricing, and how to ultimately execute the proper purchase document to complete a transaction.</li>
+</ul>
+<p style="margin-bottom: 15pt;">Departments must have purchasing authority to use LPAs for goods and services.</p>
+<h4 style="color: #000000; margin-bottom: 6pt;">Applicable Codes, Policies and Procedures</h4>
+<p style="margin-bottom: 15pt;">The use of LPAs does not exempt adherence to all applicable laws, regulations, codes, and policies relative to state contracting and procurement requirements. This includes but is not limited to: conducting and executing all applicable planning activities, pre-procurement approvals, <a href="https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=19130.&amp;lawCode=GOV">Government Code, Section 19130</a> civil service considerations, contract approvals, prompt payment requirements and receiving activities established by this manual.</p>
+<h4 style="color: #000000; margin-bottom: 6pt;">Standard Purchase Document</h4>
+<p style="margin-bottom: 15pt;">Buyers must read the user instructions provided for the individual LPA to determine the appropriate purchase document to be utilized.</p>
+<h4 style="color: #000000; margin-bottom: 6pt;">LPA Contract Provisions</h4>
+<p style="margin-bottom: 15pt;">Departments may add requirements but not delete any LPA terms and conditions without prior written approval from DGS/PD.</p>
+<h4 style="color: #000000; margin-bottom: 6pt;">Mixing LPAs</h4>
+<p style="margin-bottom: 6pt;">Offers cannot be mixed using different types of LPAs to execute a single order. LPA categories (CMAS, MA, SC, and Software Licensing Programs (SLP) cannot be combined to obtain offers to select a supplier.</p>
+<p style="margin-bottom: 0.0001pt;"><span style="text-decoration: underline;">Example:</span></p>
+<p style="margin-bottom: 15pt;">An IT consultant is needed. The department has LPA IT purchasing authority for CMAS and Master Agreements (MA). Offers cannot be obtained from both CMAS contractors and the Masters contractors to meet the department&rsquo;s need and the requirement to obtain offers.</p>
+<h4 style="color: #000000; margin-bottom: 6pt;">SB and DVBE Consideration</h4>
+<p style="margin-bottom: 15pt;">When placing orders against LPAs, offers must be considered from certified SB and/or certified DVBE, when available.&nbsp; The certified prime must perform a Commercially Useful Function (CUF) in the resulting purchase document.&nbsp; Most LPA processes provide departments with a means to claim contracting dollars toward SB or DVBE participation goals.</p>
+<p style="margin-bottom: 15pt;">Expand the pool of California certified SB, Microbusiness (Micro) and Disabled Veteran Business Enterprise (DVBE) firms participating in state contracts by regularly seeking out and identifying certified firms that have not previously done business with, or that are not regularly used by the awarding department and other state agencies, and include those SBs, Micros and DVBEs when using this acquisition method.</p>
+<h4 style="color: #000000; margin-bottom: 6pt;">SB and DVBE Sub-Contracting Participation Tracking</h4>
+<p style="margin-bottom: 15pt;">Subcontracting dollars towards departmental SB or DVBE participation goals may be claimed whenever an LPA contractor subcontracts a CUF to a certified SB or DVBE business. The LPA contractor will provide the ordering department with the name and address of the certified SB or certified DVBE business used and the dollar amount that may be applied towards the SB or DVBE participation goal. The buyer must enter the information in the FI$Cal system or procurement file for tracking purposes.</p>
+<h4 style="color: #000000; margin-bottom: 6pt;">SB and DVBE Verification</h4>
+<p>Inquiries through the Office of Small Business and DVBE Services (OSDS) database are to be performed to verify SB and DVBE certification status of all LPA contractors prior to issuing the order. The certification data (SB and DVBE reference number, status, term, business type, etc.) provided from an inquiry, when applicable, must be maintained within the procurement file.</p>
+<p style="margin-bottom: 15pt;">Click here to access the <a rel="noopener noreferrer" href="https://www.dgs.ca.gov/PD/Services/Page-Content/Procurement-Division-Services-List-Folder/Certify-or-Re-apply-as-Small-Business-Disabled-Veteran-Business-Enterprise" target="_blank">OSDS webpage</a>.</p>
+<h4 style="color: #000000; margin-bottom: 6pt;">Specifications and EPP consideration</h4>
+<p style="margin-bottom: 15pt;">When placing orders against LPAs all offers considered must meet the performance and environmental administrative and specifications requirements, including certifications, in the resulting purchase document. The LPA contractor must provide the ordering department information that validates EPP and SABRC compliance. When EPP and SABRC criteria are to be considered for LPA tracking purposes, the purchasing department must submit the information to DGS Procurement Division for the information to be entered into the FI$CAL system.</p>
+<h4 style="color: #000000; margin-bottom: 6pt;">CAL-Card Usage</h4>
+<p style="margin-bottom: 15pt;">Individual LPA contracts will provide direction as to whether or not the contract allows for credit card payments. Payment may be made for goods and services with a CAL-Card, as long as the contractor accepts a VISA card.&nbsp; CAL-Card is a payment mechanism, not a procurement approach.&nbsp; Consequently, an LPA order must be executed on a purchase document regardless of dollar amount when using CAL-Card for payments.</p>
+<h4 style="color: #000000; margin-bottom: 6pt;">Disputes</h4>
+<p style="margin-bottom: 15pt;">If a supplier dispute occurs, the department shall first attempt to resolve complaints or disputes informally. If the dispute cannot be resolved by the department, the dispute may be elevated to the DGS/PD contract administrator as identified in the individual LPA contract or to the DGS/PD Dispute Resolution Unit.</p>
+<h4 style="color: #000000; margin-bottom: 6pt;">Categories and Dollar Thresholds</h4>
+<p class="BulletText1" style="margin-bottom: 15pt; margin-left: 0in;">Refer to the Purchasing Authority section for more information on categories and dollar thresholds.</p>
+<h4 style="color: #000000; margin-bottom: 6pt;">Exemptions from Dollar Thresholds</h4>
+<p style="margin-bottom: 15pt;">Exemptions to the dollar threshold for LPAs may be considered if a department meets the necessary requirements. Refer to the Purchasing Authority section for information on how to request an exemption to the dollar threshold on a transactional basis.</p>
+<h4 style="color: #000000; margin-bottom: 6pt;">Contractor Evaluations</h4>
+<p>Pursuant to Public Contract Code, Sections <a rel="noopener noreferrer" href="https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=10367.&amp;lawCode=PCC" target="_blank">10367</a> and <a rel="noopener noreferrer" href="https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=10369.&amp;lawCode=PCC" target="_blank">10369</a>, each contractor providing consultant services of $5,000 or more shall be advised in writing on the standard contract that the performance will be evaluated.</p>
+<ul>
+    <li style="margin-bottom: 4pt;">One Contract/Contractor Evaluation, form STD 4, must be prepared within 60 days of the completion of the contract. The form shall be uploaded into FI$Cal and kept as part of the procurement file.</li>
+    <li style="margin-bottom: 4pt;">The agency shall document the performance of the contractor in doing the work or in delivering the services for which the contract was awarded.</li>
+    <li style="margin-bottom: 4pt;">The evaluations shall remain on file by the agency for a period of 36 months. If the contractor did not satisfactorily perform the work or service specified in the contract, the agency conducting the evaluation shall place one copy of the evaluation form in a separate agency contract file and send one copy of the form to DGS Office of Legal Service (OLS) within five working days of the completion of the evaluation. (<a rel="noopener noreferrer" href="https://www.dgs.ca.gov/OLS/Resources/Page-Content/Office-of-Legal-Services-Resources-List-Folder/State-Contracting" target="_blank">SCM Volume 1, section 3.02.5</a>)</li>
+    <li>On filing an unsatisfactory evaluation with DGS/OLS, the state agency shall notify and send a copy of the evaluation to the contractor within 15 days. The contractor shall have 30 days to prepare a statement defending their performance under the contract and to send it to the agency and the department. The contractor's statement shall be filed with the evaluation in the agency's separate contract file and in DGS/OLS's files.</li>
+</ul>
+<p style="margin-bottom: 15pt;">The evaluations and contractor responses on file with the agencies and DGS/OLS are not public records; they should be maintained in a separate file.</p>
+<h4 style="color: #000000; margin-bottom: 6pt;">Administrative Fees</h4>
+<p>LPA Administrative Fees, if applicable, are identified within the DGS State Price Book and/or described within the LPA user instructions.</p>
+<p style="margin-bottom: 15pt;">Click here to access the <a rel="noopener noreferrer" href="https://www.dgs.ca.gov/OFS/Price-Book" target="_blank">DGS State Price Book</a>.</p>
+<h4 style="color: #000000; margin-bottom: 6pt;">Protest Language</h4>
+<p style="margin-bottom: 15pt;">Since a Request for Offer (RFO) for MA, CMAS and CA 1122 are not considered competitive solicitations, departments must not include protest language.</p>
+<h2 style="margin-top: 6pt; margin-right: 0in; margin-bottom: 6pt;"><span style="font-size: 22px; font-variant: small-caps; text-decoration: underline; font-family: Cambria; color: #365f91;"><strong>Legal Reference</strong></span></h2>
+<p style="margin-top: 6pt; margin-right: 0in; margin-bottom: 6pt;"><span style="color: #0d0e00;">Assembly Bill No. </span><a rel="noopener noreferrer" href="https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202120220AB1574" target="_blank">1574</a>, Chapter 756</p>
+<p style="margin-top: 6pt; margin-right: 0in; margin-bottom: 6pt;"><span style="color: #0d0e00;">Government Code, Section&nbsp;</span><a rel="noopener noreferrer" href="https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=14838.&amp;lawCode=GOV" target="_blank">14838(f)</a></p>
+<p style="margin-top: 6pt; margin-right: 0in; margin-bottom: 6pt;">Government Code, Section <a rel="noopener noreferrer" href="https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=14838.5.&amp;lawCode=GOV" target="_blank">14838.5(a) and (b)</a></p>
+<h2 style="margin-top: 6pt; margin-right: 0in; margin-bottom: 6pt;"><a rel="noopener noreferrer" href="https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=14838.&amp;lawCode=GOV" target="_blank"><span style="font-size: 22px; font-variant: small-caps; text-decoration: underline; font-family: Cambria; color: #365f91;"><strong>Related Policy, Procedures &amp; Resources</strong></span></a></h2>
+<p style="margin-top: 6pt; margin-right: 0in; margin-bottom: 6pt;"><a rel="noopener noreferrer" href="https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=14838.&amp;lawCode=GOV" target="_blank"><span class="TextRun SCXW15099983 BCX8" style="margin: 0px; padding: 0px; color: #0d0e00;">Broadcast Bulletin, </span></a><a rel="noopener noreferrer" href="https://www.dgs.ca.gov/-/media/Divisions/PD/PTCS/Broadcast-Bulletins/2022/P-11-22-AB1574-Expand-SB-Supplier-Pool_11_22.pdf?la=en&amp;hash=44EAADBE6FABE674E2653AA8989574386AC50E92" target="_blank">P-11-22</a><span data-contrast="auto" class="TextRun SCXW15099983 BCX8" style="margin: 0px; padding: 0px;">, NEW Requirement to Expand the Pool of Small Businesses and Microbusinesses in State Contracts/Procurements</span></p>
+<p style="margin-top: 6pt; margin-right: 0in; margin-bottom: 6pt;"><span style="color: #0d0e00;">State Contracting Manual (SCM), Volume 2, Section&nbsp;<a href="~/link.aspx?_id=97DEC5996F8B4D1B90F330C6C63B8D40&amp;_z=z" style="color: #ffffff; background-color: #0d0e00;"></a></span><a href="~/link.aspx?_id=97DEC5996F8B4D1B90F330C6C63B8D40&amp;_z=z">1405.3</a>,&nbsp;<span style="color: #0d0e00;">SB/DVBE Option</span></p>
+<p style="margin-top: 6pt; margin-right: 0in; margin-bottom: 6pt;"><span style="color: #0d0e00;">State Contracting Manual (SCM), Volume 2, Section&nbsp;<a href="~/link.aspx?_id=3D217630FD3644EBA4F33A78787BF527&amp;_z=z" style="color: #ffffff; background-color: #0d0e00;"></a></span><a href="~/link.aspx?_id=3D217630FD3644EBA4F33A78787BF527&amp;_z=z">1602</a>,&nbsp;<span style="color: #0d0e00;">LPA Basics</span></p>
+<p style="margin-top: 6pt; margin-right: 0in; margin-bottom: 6pt;"><span style="color: #0d0e00;">State Contracting Manual (SCM), Volume 2, Section <a href="~/link.aspx?_id=A8298FE16C914CFABC22EFB0FEC0111F&amp;_z=z" style="background-color: #ffffff;"></a></span><a href="~/link.aspx?_id=A8298FE16C914CFABC22EFB0FEC0111F&amp;_z=z">1510</a>,&nbsp;<span style="color: #0d0e00;">Fair and Reasonable (F&amp;R) Acquisition Method Purchases&nbsp;</span></p>
+<h2 style="margin-top: 6pt; margin-right: 0in; margin-bottom: 6pt;"><span style="font-size: 22px; font-variant: small-caps; text-decoration: underline; font-family: Cambria; color: #365f91;"><strong>Attachments</strong></span></h2>
+<p style="margin-top: 6pt; margin-right: 0in; margin-bottom: 15pt;">None.</p>
+    </p>
+    
+</div>
+            <hr />
+<div class="row">
+    <h1>ACHIEVING BEST VALUE USING LPAs - 1603</h1>
+    <p>
+        <h4 style="margin-top: 15pt; margin-bottom: 6pt; text-align: left;"><span>Seeking Multiple Offers</span></h4>
+<p style="margin-bottom: 6pt; text-align: left;"><span>Multiple offers must be sought whenever multiple suppliers are known to exist unless otherwise directed by individual contract user instructions, policies and/or statutes or identified as an &ldquo;exempt&rdquo; contract. &ldquo;Multiple offers&rdquo; is defined to be a minimum of three (3) offers, including one CA certified SB and/or DVBE (if available).</span></p>
+<p style="margin-bottom: 6pt; text-align: left;"><span>See individual LPA topics within this section for additional instructions.</span></p>
+<h4 style="margin-bottom: 6pt; text-align: left;"><span>Choose your Words Carefully</span></h4>
+<p style="margin-bottom: 6pt;"><span>Avoid using words:</span></p>
+<ul>
+    <li style="margin-bottom: 6pt;"><span></span><span style="background-color: transparent;">That imply competitive bids when using LPA categories such as MA and CMAS</span></li>
+    <li style="margin-bottom: 6pt;"><span style="background-color: transparent;"></span>&ldquo;Bid&rdquo;, &ldquo;quote&rdquo;, &ldquo;solicitation&rdquo; and/or &ldquo;evaluation&rdquo; when conducting a supplier comparison or requesting offers.&nbsp; Clarify that there will be a comparison of offers to determine best value.</li>
+</ul>
+<p style="margin-bottom: 6pt;"><span>Do not include language regarding SB preference, DVBE incentive,<span style="color: red;"> </span>protest language, intents to award, evaluation criteria or advertising requirements when procuring through the LPA program.&nbsp; When obtaining offers using a written document, the document is referred to as a Request for Offer (RFO).</span></p>
+<p style="margin-bottom: 6pt;"><span>Since RFOs are not considered competitive solicitations, departments must not use the two-envelope evaluation process.</span></p>
+<h4 style="color: #000000; margin-bottom: 6pt;"><span>Best Value</span></h4>
+<p style="margin-bottom: 6pt;"><span>Most LPAs require a supplier be selected based upon a &ldquo;value effective&rdquo; is high score and not the same as best value concept or as commonly referred to within the LPA processes as &ldquo;best value&rdquo;, when there are multiple providers of products and services.&nbsp; &ldquo;Best value&rdquo; relates to requirements and supplier selection criterion or other factors for a particular transaction that are established to ensure that business needs and goals are effectively met and that the State obtains the best value.&nbsp; For the purposes of this section, best value will refer to consideration of factors deemed a priority to the department.</span></p>
+<p style="margin-bottom: 6pt;"><span>Buyers must know what is important to the program for which the procurement is being made, document those needs and requirements, and then canvas suppliers, either using a pre-qualified supplier group in an MA or searching CMAS contractors who possess the products or skills.&nbsp; Canvassing may take the form of a written RFO outlining the requirements.&nbsp; The best value criteria must be included in the procurement file.</span></p>
+<p style="margin-bottom: 6pt;"><span>LPAs that have been identified as &ldquo;exempt&rdquo; from obtaining multiple offers are not required to document best value, unless otherwise directed by the individual user instructions.</span></p>
+<h4 style="color: #000000; margin-bottom: 10pt;"><span>Possible Criteria</span></h4>
+<p style="color: #000000; margin-bottom: 10pt;"><span>Best value can be determined using any one or all of the following criteria as applicable to the effort:</span></p>
+<ul>
+    <li><span>The price of the product or service</span></li>
+    <li><span>The operational cost that the State would incur if the offer is accepted</span></li>
+    <li><span>The quality of the product or service, or its technical competency</span></li>
+    <li><span>The reliability of delivery and implementation schedules</span></li>
+    <li><span>SB/DVBE participation as prime or subcontractor (advertising and DVBE forms not required for LPAs) to meet department goals</span></li>
+    <li><span>Environmentally Preferable Purchasing (EPP) criteria</span></li>
+    <li><span>The maximum facilitation of data exchange and system integration</span></li>
+    <li><span>The warranties, guarantees, return policy and take-back for reuse or recycling&nbsp;</span></li>
+    <li><span>The supplier financial stability</span></li>
+    <li><span>The consistency of the proposed solution with the State&rsquo;s planning documents and announced strategic program direction</span></li>
+    <li><span>The quality and effectiveness of business solution and approach</span></li>
+    <li><span>The industry and program experience</span></li>
+    <li><span>The prior record of supplier performance</span></li>
+    <li><span>The supplier expertise with engagements of similar scope and complexity</span></li>
+    <li><span>The extent and quality of the proposed participation and acceptance by all user groups</span></li>
+    <li><span>The proven development and methodologies and tools</span></li>
+    <li><span>The innovative use of current technologies and quality results</span></li>
+</ul>
+<p><span>Regardless of other criteria being used to accept an offer, price must always be used as best value criteria.</span></p>
+<p>
+</p>
+<h4 style="margin-bottom: 6pt; text-align: left;"><span>Supplier Contract Award using Best Value</span></h4>
+<p><span style="background-color: transparent;">To determine supplier selection using best value, the following minimum steps are required.&nbsp; Departments shall:</span></p>
+<ul>
+    <li><span style="background-color: transparent;">Define business requirements (for example, in a Statement of Work for services) for inclusion in the RFO</span></li>
+    <li><span style="background-color: transparent;">Obtain a copy of the LPA contract from each contractor contacted</span></li>
+    <li><span style="background-color: transparent;">Review the contracts in context with the department&rsquo;s requirements and contractor offers</span></li>
+    <li><span style="background-color: transparent;">Compare contracts and offers with those from other contractors</span></li>
+    <li><span style="background-color: transparent;">Select the offer with documented &ldquo;best value&rdquo; meeting requirements</span></li>
+</ul>
+<p><span style="background-color: transparent;">Include the supplier selection rationale and the related documentation that supports the selection in the procurement file.</span></p>
+<p>
+</p>
+<h4 style="margin-bottom: 6pt; text-align: left;"><span>Conduct a Supplier Comparison</span></h4>
+<p><span>Unless otherwise directed by the individual LPA user instructions or when using an exempt contract, multiple offers are required.&nbsp; Contact a minimum of three (3) suppliers who can provide the requested goods and/or services.</span></p>
+<p><span>This supplier comparison can be in the form of a verbal or written RFO, identifying the department&rsquo;s needs and requesting contractors to offer their best price and/or offer to meet requirements.&nbsp; An RFO process may be conducted by phone, fax, email, or by other means such as a supplier picking up the RFO in person.&nbsp; Buyers shall refer to applicable user instructions to confirm any special requirements regarding the supplier comparison format.</span></p>
+<p><span>Departments must document in the procurement file all LPA contractors that were contacted, provide a recap of their offers, and record how the selection was made, including criteria for determining &ldquo;best value&rdquo;.</span></p>
+<p><span>Click here for <a rel="noopener noreferrer" rel="noopener noreferrer" href="https://www.dgs.ca.gov/-/media/01453773FA3E4CFDB827BC7C18E69DCD.ashx" target="_blank">RFO Templates</a>.</span></p>
+<h4 style="margin-bottom: 6pt; text-align: left;"><span>Contacting more than 3 Suppliers</span></h4>
+<p><span>Departments that contact more than 3 suppliers and obtain more than 3 offers shall document their files with all responses, determine best value, and then proceed with the purchase document execution.</span>            </p>
+<h4 style="margin-bottom: 6pt; text-align: left;"><span>Fewer than 3 Offers</span></h4>
+<p><span>Unless otherwise directed by either the LPA user instructions or it has been determined that the LPA being used is exempt from obtaining 3 offers, the procurement file must be documented in sufficient detail to support the supplier selection.</span><span style="background-color: transparent;"></span></p>
+<table>
+    <tbody>
+        <tr>
+            <td style="border:1pt solid #000000;background-size: initial; background-origin: initial; background-clip: initial; padding-right: 3pt; padding-left: 3pt;    background-color: #002060;">
+            <p style="margin-bottom: 0.0001pt; text-align: center;"><strong><span style="text-align: center; color: white;">If a Department Contacts</span></strong></p>
+            <p style="margin-bottom: 0.0001pt; text-align: center;"><strong><span style="text-align: center; color: white;"> 3 Sources and Receives</span></strong></p>
+            </td>
+            <td style="border:1pt solid #000000;background-size: initial; background-origin: initial; background-clip: initial; padding-right: 3pt; padding-left: 3pt;    background-color: #002060;">
+            <p style="margin-bottom: 0.0001pt; text-align: center;"><strong><span style="text-align: center; color: white;">Then the Department shall</span></strong></p>
+            <p style="margin-bottom: 0.0001pt; text-align: center;"><strong><span style="text-align: center; color: white;"> Document the Procurement File</span></strong></p>
+            <p style="margin-bottom: 0.0001pt; text-align: center;"><strong><span style="text-align: center; color: white;"> with the Reasons Why</span></strong></p>
+            </td>
+        </tr>
+        <tr>
+            <td style="border:1pt solid #000000;background-size: initial; background-origin: initial; background-clip: initial; padding-right: 3pt; padding-left: 3pt;"><span></span>
+            <p style="margin-right: 9.75pt; margin-bottom: 0.0001pt;"><span>1-offer</span></p>
+            </td>
+            <td style="border:1pt solid #000000;background-size: initial; background-origin: initial; background-clip: initial; padding-right: 3pt; padding-left: 3pt;"><span></span>
+            <p style="margin-right: 9.75pt; margin-bottom: 0.0001pt;"><span>The other two (2) suppliers did not respond.</span></p>
+            </td>
+        </tr>
+        <tr>
+            <td style="border:1pt solid #000000;background-size: initial; background-origin: initial; background-clip: initial; padding-right: 3pt; padding-left: 3pt;">
+            <p style="margin-right: 9.75pt; margin-bottom: 0.0001pt;"><span>2-offers</span></p>
+            </td>
+            <td style="border:1pt solid #000000;background-size: initial; background-origin: initial; background-clip: initial; padding-right: 3pt; padding-left: 3pt;"><span></span>
+            <p style="margin-right: 9.75pt; margin-bottom: 0.0001pt;"><span>The third supplier did not respond.</span></p>
+            </td>
+        </tr>
+    </tbody>
+</table>
+<br />
+<h4 style="margin-bottom: 6pt; text-align: left;"><span>Only One Source Known</span></h4>
+<p style="margin-bottom: 6pt;"><span>The LPA user instructions will determine the number of offers that have to be obtained.&nbsp; If only one source is known within an LPA type and category (CMAS, MA, SLP, etc.), and thus multiple offers cannot be obtained:</span></p>
+<ul>
+    <li style="margin-bottom: 4pt;"><span>Conduct a competitive solicitation, if suppliers are known to exist outside of the LPA programs <span style="text-decoration: underline;">or</span></span></li>
+    <li style="margin-bottom: 4pt;"><span>Execute the response as an NCB contract if no other sources are known outside of the LPA program being used.&nbsp; See the section for NCB processing requirements <span style="text-decoration: underline;">or</span></span></li>
+    <li style="margin-bottom: 15pt;"><span>Execute the response as a transaction that is exempt from obtaining multiple offers by either statute or policy and document the procurement file in sufficient detail to support the basis of the exemption. (Examples: authorized dealer letter, proof of copyrighted material, officially licensed good or patented product)</span>            </li>
+</ul>
+    </p>
+    
+</div>
+            <hr />
+<div class="row">
+    <h1>DOCUMENTING the RESULTS of an LPA OFFER - 1604</h1>
+    <p>
+        <h4 style="margin-top: 15pt; margin-bottom: 6pt; text-align: left;"><span>Documenting the Results</span></h4>
+<p style="margin-bottom: 6pt; text-align: left;"><span>Departments must document all LPA suppliers that were contacted, provide a recap of their offers and record how the selection was made, including criteria for determining &ldquo;best value&rdquo;.</span></p>
+<p style="margin-bottom: 6pt; text-align: left;"><span>Departments have the option to use the Best Value Determination Worksheet&nbsp;or the department&rsquo;s own form to document the results, or if using an MA LPA defer to the requirements of the user instructions.</span></p>
+<p style="margin-bottom: 6pt; text-align: left;"><span>The Best Value Determination Worksheet facilitates easy compilation of offers received and supplier selection rationale.&nbsp; Regardless of the format used<span style="color: blue;">,</span> the information must be retained in the procurement file.</span></p>
+<p style="margin-bottom: 15pt; text-align: left;">Click here to access the <a rel="noopener noreferrer" href="https://www.dgs.ca.gov/-/media/B19AB2C5C5A741C8A339E9755833CC08.ashx" target="_blank">Best Value Determination Worksheet</a>.</p>
+<h4 style="margin-bottom: 6pt; text-align: left;"><span>LPA File Documentation</span></h4>
+<p style="margin-bottom: 15pt;"><span>Click here to access the <a rel="noopener noreferrer" href="https://www.dgs.ca.gov/-/media/CDDCFCAF9B6F4568B0D35152A2B1B5A2.ashx" target="_blank"><span>LPA file documentation requirements</span></a>.</span></p>
+<h4 style="color: #000000; margin-bottom: 6pt;"><span>Location of the Entire Contract</span></h4>
+<p style="margin-bottom: 15pt;"><span>If the complete LPA is not maintained in the procurement file, buyers shall document, within the procurement file, where the complete contract is located.</span></p>
+    </p>
+    
+</div>
+            <hr />
+<div class="row">
+    <h1>AMENDING an LPA PURCHASE DOCUMENT - 1605</h1>
+    <p>
+        <h4 style="margin-top: 15pt; margin-bottom: 6pt; text-align: left;"><span>Amendments for Goods and Services</span></h4>
+<p style="margin-bottom: 6pt; text-align: left;"><span>Original orders, which include options for changes (e.g., quantity or time), that were assessed and considered in the selection for award during the RFO process, may be amended consistent with the terms of the original order, provided that the original order allowed for amendments.&nbsp; If the original order did not evaluate options, then amendments are not allowed unless an NCB is approved for those amendments.</span></p>
+<p style="margin-bottom: 6pt; text-align: left;"><span>Amendments may be executed without NCB approval for incidental omissions such as:</span></p>
+<ul>
+    <li style="margin-bottom: 6pt; text-align: left;"><span>Transposition of numbers from the RFO response to the purchase document <span style="text-decoration: underline;">or</span></span></li>
+    <li style="margin-bottom: 6pt; text-align: left;"><span>Inadvertent failures to include such things as contact names or for mistyped addresses.</span></li>
+    <li style="margin-bottom: 6pt; text-align: left;">This does not apply to changes in quantity or time.</li>
+</ul>
+<p style="margin-bottom: 15pt; text-align: left;"><span>Amendments must also be executed for contractor name changes that have been authorized in the LPA contract.</span></p>
+<h4 style="margin-bottom: 6pt; text-align: left;"><span>Amendments Unique to Non-IT Services&nbsp;&nbsp;</span></h4>
+<p style="margin-bottom: 15pt;"><span>If the original contract permitted amendments, but did not specify the changes, (e.g., quantity or time), it may be amended. Per Public Contract Code (PCC)&nbsp;<a rel="noopener noreferrer" href="https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=10335.&amp;lawCode=PCC" target="_blank">10335(d)(1)</a>, a contract may only be amended once under this exemption. The time shall not exceed one year, or add not more than 30% of the original order value and may not exceed $250,000.00.&nbsp; If the original contract did not have language permitting amendments, the NCB process must be followed.</span></p>
+<h4 style="color: #000000; margin-bottom: 6pt;"><span>Original transaction valued less than $5,000</span></h4>
+<p style="margin-bottom: 15pt;"><span>Unless otherwise directed by LPA user instructions, the NCB process must be followed if an amendment will cause the original transaction amount to exceed $4,999.99 and the original transaction was established based on fair and reasonable methodology.</span></p>
+    </p>
+    
+</div>
+            <hr />
+<div class="row">
+    <h1>STATEWIDE CONTRACTS (SC) - 1606</h1>
+    <p>
+        <h4 style="margin-top: 15pt; margin-bottom: 6pt; text-align: left;"><span>Introduction</span></h4>
+<p style="margin-bottom: 6pt; text-align: left;"><span>Statewide Contracts (SCs) are competitively bid and awarded contracts established by the DGS/PD to take advantage of lower costs passed on by suppliers bidding on large quantities of goods repetitively used by multiple State departments.&nbsp; These contracts have unlimited dollar thresholds unless otherwise noted in the specific contract user instructions.&nbsp; Departments must use mandatory SCs if so designated in the user instructions.</span></p>
+<p style="margin-bottom: 15pt; text-align: left;"><span>The DGS/PD has successfully integrated sourcing into its regular operations.&nbsp; Therefore, all LPAs previously referred to as California Strategically Sourced Contracts (CSSI) are now called SCs.</span></p>
+    </p>
+    
+</div>
+            <hr />
+<div class="row">
+    <h1>Statewide Contract (SC) Basics - 1606.1</h1>
+        <p>
+            <strong>(Revised: 12/2025 )</strong>
+        </p>
+    <p>
+        <h4 style="margin-top: 15pt; margin-bottom: 6pt; text-align: left;"><span>When to Use SCs</span></h4>
+<p style="margin-bottom: 15pt; text-align: left;"><span>SCs are established to reduce the need for individual departments to conduct repetitive bids for like products.&nbsp; Use of most SCs, is mandatory, but the use of some SCs is non-mandatory.&nbsp; Buyers must verify the mandatory or non-mandatory status of a contract by reviewing the user instructions for each contract.</span></p>
+<h4 style="margin-bottom: 6pt; text-align: left;"><span>SC Limitations</span></h4>
+<p style="margin-bottom: 15pt;"><span>SC&rsquo;s do not have dollar limits or limitations to their use unless otherwise noted in the specific contract and/or user instructions.</span></p>
+<h4 style="margin-bottom: 6pt; text-align: left;"><span>Contract Price is Maximum</span></h4>
+<p style="margin-bottom: 15pt;"><span>Contract pricing identified within SCs is the maximum allowed.</span></p>
+<h4 style="margin-bottom: 6pt; text-align: left;"><span>Distinguishing SC Contracts</span></h4>
+<p style="margin-bottom: 15pt;"><span>SCs are identified in most cases with a numbering system beginning with &ldquo;1&rdquo; although there may be some exceptions, e.g., some contracts previously known as CSSI contracts will retain their original CSSI number beginning with a &ldquo;1S&rdquo; until the contract is renewed.&nbsp; In addition, there are some SC contracts that begin with an &ldquo;8&rdquo;.&nbsp; SC numbers beginning with an &ldquo;8&rdquo; are restricted to <span data-contrast="auto" class="TextRun SCXW84319144 BCX0" style="margin: 0px; padding: 0px;">California Correctional Training and Rehabilitation Authority (CALCTRA)</span><span class="EOP SCXW84319144 BCX0" data-ccp-props="{}" style="margin: 0px; padding: 0px;">&nbsp;</span>&nbsp;use only.</span></p>
+<h4 style="margin-bottom: 6pt; text-align: left;"><span>Using SCs</span></h4>
+<p style="margin-bottom: 10pt;"><span>The following must be verified before executing an SC order:</span></p>
+<ul>
+    <li style="margin-bottom: 4pt;"><span>Departments must have the appropriate purchasing authority.</span></li>
+    <li style="margin-bottom: 4pt;"><span>Is the contract mandatory or non-mandatory?</span></li>
+    <li style="margin-bottom: 4pt;"><span>Does the order require any <span data-contrast="auto" class="TextRun SCXW84319144 BCX0" style="margin: 0px; padding: 0px;">CALCTRA&nbsp;</span>waivers?</span></li>
+    <li style="margin-bottom: 4pt;"><span>Does the order require additional review and approval prior to issuing the order (i.e. Fleet etc.)?</span></li>
+    <li style="margin-bottom: 4pt;"><span>Obtaining multiple offers is not required since these SCs are established as a result of competition.</span></li>
+    <li style="margin-bottom: 4pt;"><span>Each SC provides a set of user instructions unique to each contract.&nbsp; This includes instructions to departments for obtaining DGS written approval for any exemption to conduct a purchase outside of an authorized SC.</span></li>
+    <li style="margin-bottom: 4pt;"><span>The FI$Cal system will identify the SC numbers on the purchase document.</span></li>
+    <li style="margin-bottom: 4pt;"><span>Procurement files must be documented in sufficient detail to support the purchase transaction in the same fashion as any other LPA purchase activity.</span></li>
+    <li style="margin-bottom: 4pt;"><span>Purchasing dollar thresholds, although unlimited, must remain within the department&rsquo;s approved purchasing authority dollar threshold for SCs.</span></li>
+    <li style="margin-bottom: 4pt;"><span>That all certified SB or DVBE purchases made through the SCs will be reported monthly by the contract holder and be credited to the purchasing department.</span></li>
+</ul>
+<p style="margin-bottom: 15pt;">Click here to access the list of LPAs contracts.</p>
+<h4 style="margin-bottom: 6pt; text-align: left;"><span>SB/DVBE Off-Ramp Policy for Mandatory SC</span></h4>
+<p style="margin-bottom: 15pt;"><span>Mandatory SC awarded by the DGS for goods may have a Small Business/Disabled Veteran Business Enterprise (SB/DVBE) Off-Ramp, meaning departments will be permitted to purchase equivalent products at the same or lower price from other sources that are certified SBs or DVBEs. To determine whether a particular mandatory contract has an SB/DVBE Off-ramp, consult the user instructions for that contract or refer to the State Contracts Index Listing.</span></p>
+<h4 style="margin-bottom: 6pt; text-align: left;"><span>SB/DVBE Off-Ramp Usage Rules</span></h4>
+<p><span>In order to utilize the SB/DVBE Off-Ramp, departments must document in the procurement file that the goods being purchased are:</span></p>
+<ol>
+    <li style="margin-bottom: 4pt;"><span>Equivalent to the goods available from the SC including product description, functional requirements and manufacturer warranties as provided in the SC and</span></li>
+    <li style="margin-bottom: 4pt;"><span>Equal to or less expensive pricing than the pricing offered from the SC for the same product based on the total order value before taxes.</span></li>
+</ol>
+<p><span>Additional rules for the SB/DVBE Off-ramp are:</span></p>
+<ul>
+    <li style="margin-bottom: 4pt;"><span>Departments must have applied for and received purchasing authority granted by DGS/PD in order to utilize the SB/DVBE Off-ramp as identified by the user instructions.</span></li>
+    <li style="margin-bottom: 4pt;"><span>Transactions must be less than $250,000 including sales and use tax, finance charges, postage, and handling charges;</span>
+    <ul>
+        <li style="margin-bottom: 4pt;"><span>For purchases greater than $0 and less than $5,000, departments must document in the procurement file that the price is less than or equal to the pricing on the statewide mandatory contract unless otherwise stated in the user instructions;</span></li>
+        <li style="margin-bottom: 4pt;"><span>For purchases of $5,000 and up to $249,999.99 departments must obtain price quotations from two or more certified SBs or two or more certified DVBEs (must be the same certification type) unless otherwise stated in the user instructions;</span></li>
+    </ul>
+    </li>
+    <li style="margin-bottom: 4pt;"><span>SB/DVBE Off-ramp purchases must be made from a supplier with a current California SB or DVBE certification.</span><span></span></li>
+    <li style="margin-bottom: 15pt;"><span>Other rules as specified in the user instructions.</span></li>
+</ul>
+<h4 style="margin-bottom: 6pt; text-align: left;"><span>Purchase Documents</span></h4>
+<p style="margin-bottom: 15pt;"><span>Unless otherwise directed by individual SC user instructions, the common purchase document used to issue SC orders is the purchase order within FI$Cal.&nbsp; When utilizing the SB/DVBE Off-ramp, the system will generate the word &ldquo;Off-ramp&rdquo; on the Purchase Order.&nbsp; Buyers must ensure their purchase is an exact match, make and model, when a product is identified as meeting one or more EPP criteria, meeting all applicable specifications and certifications of the original LPA. Departments within their purchase order shall track EPP and SABRC information as it is noted within the FI$Cal Item Master ID list.</span></p>
+<h4 style="margin-bottom: 6pt; text-align: left;"><span>Exemptions</span></h4>
+<p><span>Occasionally, a department will need to purchase a product type other than what is available through the mandatory IT Hardware Statewide contracts.&nbsp; In these instances, the department must obtain an exemption from the use of the contract from the Department of General Services Procurement Division (DGS-PD), Contract Administrator.</span></p>
+<p><span>Click here to access the&nbsp;<a href="~/link.aspx?_id=034FDB54A07B417FBF7743BB96A44449&amp;_z=z" target="_blank">Exemption Form and Instructions</a>.</span></p>
+<p style="margin-bottom: 15pt;"><span>If you have additional exemption process questions, please contact your contract administrator.</span></p>
+<h4 style="margin-bottom: 6pt; text-align: left;"><span>Body Armor Purchases</span></h4>
+<p style="margin-bottom: 15pt;"><span>Departments shall purchase body armor (stab resistant and/or bullet proof vests) from the mandatory SC.&nbsp; If the products do not meet the department&rsquo;s requirements, then the department must submit to DGS/PD a requisition for DGS/PD to procure the goods on behalf of the department.</span></p>
+<h4 style="margin-bottom: 6pt; text-align: left;"><span>Statewide Pharmaceutical Program</span></h4>
+<p style="margin-bottom: 15pt;">Please click here to access further information on the&nbsp;<span><a rel="noopener noreferrer" href="https://www.dgs.ca.gov/PD/About/Page-Content/PD-Branch-Intro-Accordion-List/Acquisitions/Statewide-Pharmaceutical-Program" target="_blank">Statewide Pharmaceutical Program</a>.</span></p>
+    </p>
+    
+</div>
+            <hr />
+<div class="row">
+    <h1>CALIFORNIA MULTIPLE AWARD SCHEDULE (CMAS) - 1607</h1>
+    <p>
+        <h4 style="margin-top: 15pt; margin-bottom: 6pt; text-align: left;"><span>Introduction</span></h4>
+<p style="margin-bottom: 15pt; text-align: left;"><span>The California Multiple Award Schedule (CMAS) program was established in May 1994 and incorporated in Public Contract Codes, Sections <a rel="noopener noreferrer" rel="noopener noreferrer" href="https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=10290.&amp;lawCode=PCC" target="_blank">10290</a> et seq. and <a rel="noopener noreferrer" rel="noopener noreferrer" href="https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=12101.5.&amp;lawCode=PCC" target="_blank">12101.5</a>.&nbsp; CMAS contracts are established for products and services that have been competitively assessed, negotiated, or bid primarily, but not exclusively, by the Federal General Services Administration.&nbsp; The program enables the State to streamline purchases by removing repetitive, resource intensive, costly, and time-consuming bid processes.</span></p>
+    </p>
+    
+</div>
+            <hr />
+<div class="row">
+    <h1>CMAS Basics - 1607.1</h1>
+    <p>
+        <h4 style="margin-top: 15pt; margin-bottom: 6pt; text-align: left;"><span>Products and Services</span></h4>
+<p style="margin-bottom: 15pt; text-align: left;"><span>The CMAS program offers primarily Federal GSA multiple award schedules pricing with California terms and conditions with suppliers that provide goods and services.</span></p>
+<p style="margin-bottom: 15pt; text-align: left;"><span>Not all products and services listed on a GSA contract comply with California laws and regulations.&nbsp; Departments are responsible for checking compliance prior to purchasing.</span></p>
+<h4 style="margin-bottom: 6pt; text-align: left;"><span>Contract Price is Maximum</span></h4>
+<p style="margin-bottom: 15pt;"><span>Contract prices for products and/or services must be equal to or lower than the prices set in the base contract.&nbsp; Negotiating lower prices and seeking competition is strongly encouraged.</span></p>
+<h4 style="margin-bottom: 6pt; text-align: left;"><span>Who can Sell on CMAS</span></h4>
+<p style="margin-bottom: 15pt;"><span>Only the prime CMAS contractor and resellers who are explicitly listed in the CMAS contract can sell the goods and/or services using CMAS terms and conditions listed in their CMAS contract.</span></p>
+<h4 style="margin-bottom: 6pt; text-align: left;"><span>CMAS Dollar Thresholds</span></h4>
+<p style="margin-bottom: 15pt;"><span>No CMAS order may be executed that exceeds a department&rsquo;s CMAS purchasing authority threshold, without an approved exemption.</span></p>
+    </p>
+    
+</div>
+            <hr />
+<div class="row">
+    <h1>Achieving Best Value Using CMAS - 1607.2</h1>
+    <p>
+        <h4 style="margin-top: 15pt; margin-bottom: 6pt; text-align: left;"><span>Make a Valid Attempt to Seek Offers</span></h4>
+<p style="margin-bottom: 15pt; text-align: left;"><span>A valid attempt must be made to secure offers from viable contractors who are able to supply the goods and/or provide the services.&nbsp; Neither a lack of sufficient CMAS contractors nor the use of restrictive requirements meets the intent for obtaining offers.</span></p>
+<h4 style="margin-bottom: 6pt; text-align: left;"><span>CMAS Purchases less than $5,000</span></h4>
+<p><span>CMAS orders valued less than $5,000 may be executed without obtaining multiple offers if fair and reasonable pricing has been established and documented.</span></p>
+<p style="margin-bottom: 15pt; text-align: left;"><span>Documentation to support fair and reasonable pricing must be retained in the procurement file.</span></p>
+<h4 style="margin-bottom: 6pt; text-align: left;"><span>CMAS Purchases Exceeding $5,000</span></h4>
+<p style="margin-bottom: 10pt;"><span>For CMAS orders for goods and services exceeding $5,000:</span></p>
+<ul>
+    <li style="margin-bottom: 4pt;"><span></span><span style="background-color: transparent;">Obtain 3 offers, including one CA certified SB and/or DVBE (if available)</span></li>
+    <li style="margin-bottom: 4pt;"><span style="background-color: transparent;">Document responses</span></li>
+    <li style="margin-bottom: 10pt;"><span style="background-color: transparent;">Execute Purchase Document per the contract user instructions</span></li>
+</ul>
+<table>
+    <tbody>
+        <tr>
+            <td valign="center" style="border:1pt solid #000000; padding-right: 5pt; padding-left: 5pt; background-color: #002060;">
+            <p style="margin-bottom: 0.0001pt; text-align: center;"><strong><span style="text-align: center; color: white;">CMAS ORDER IS FOR</span></strong></p>
+            </td>
+            <td valign="center" style="border:1pt solid #000000; padding-right: 5pt; padding-left: 5pt; background-color: #002060;">
+            <p style="margin-bottom: 0.0001pt; text-align: center;"><strong><span style="text-align: center; color: white;">AND DOLLAR AMOUNT IS</span></strong></p>
+            </td>
+            <td valign="center" style="border:1pt solid #000000; padding-right: 5pt; padding-left: 5pt; background-color: #002060;">
+            <p style="margin-bottom: 0.0001pt; text-align: center;"><strong><span style="text-align: center; color: white;">THE BUYER MUST</span></strong></p>
+            </td>
+        </tr>
+        <tr>
+            <td valign="center" style="border: 1pt solid #000000; padding-right: 5pt; padding-left: 5pt; text-align: left;"><span>Non-IT Goods</span></td>
+            <td valign="center" style="border:1pt solid #000000; padding-right: 5pt; padding-left: 5pt;"><span></span>
+            <p class="Style1" style="text-align: center;"><span>$5,000 - $100,000</span></p>
+            </td>
+            <td valign="center" style="border:1pt solid #000000; padding-right: 5pt; padding-left: 5pt;">
+            <ul style="margin-left: -1em;">
+                <li style="margin-top: 4pt; margin-bottom: 4pt; text-align: left;"><span>Obtain 3 offers, 1 from SB or DVBE if available.</span></li>
+                <li style="margin-bottom: 4pt; text-align: left;"><span>Document responses</span></li>
+                <li style="margin-bottom: 4pt; text-align: left;"><span>Execute purchase document</span></li>
+            </ul>
+            </td>
+        </tr>
+        <tr>
+            <td valign="center" style="border:1pt solid #000000; padding-right: 5pt; padding-left: 5pt;"><span>Non-IT Services</span></td>
+            <td valign="center" style="border: 1pt solid #000000; padding-right: 5pt; padding-left: 5pt; text-align: center;">
+            <span>$5,000 - $50,000</span></td>
+            <td valign="center" style="border:1pt solid #000000; padding-right: 5pt; padding-left: 5pt;">
+            <ul style="margin-left: -1em;">
+                <li style="margin-top: 4pt; margin-bottom: 4pt; text-align: left;"><span>Obtain 3 offers, 1 from SB or DVBE if available.</span></li>
+                <li style="margin-bottom: 4pt; text-align: left;"><span>Document responses</span></li>
+                <li style="margin-bottom: 4pt; text-align: left;"><span>Execute purchase document</span></li>
+            </ul>
+            </td>
+        </tr>
+        <tr>
+            <td valign="center" style="border: 1pt solid #000000; padding-right: 5pt; padding-left: 5pt; text-align: left; margin-top: 4pt; margin-bottom: 4pt;">Non-IT Services</td>
+            <td valign="center" style="border: 1pt solid #000000; padding-right: 5pt; padding-left: 5pt; text-align: center; margin-top: 4pt; margin-bottom: 4pt;">$50,000.01 and above</td>
+            <td valign="center" style="border: 1pt solid #000000; padding-right: 5pt; padding-left: 10pt; text-align: left; margin-top: 4pt; margin-bottom: 4pt;">See next info block for special requirements</td>
+        </tr>
+    </tbody>
+</table>
+<h4 style="margin-top: 15pt; margin-bottom: 6pt; text-align: left;">Review Process for CMAS Non-IT Services Exceeding $50,000</h4>
+<p style="margin-bottom: 6pt;"><span>The following requirements are specific to non-IT services CMAS transactions.</span></p>
+<p style="margin-bottom: 6pt;"><span></span><span style="background-color: transparent;">Prior to executing a CMAS purchase order (PO) for non-IT services over $50,000, departments need DGS/PD approval.&nbsp; DGS/PD will review the following items:</span></p>
+<ul>
+    <li style="margin-bottom: 4pt;"><span style="background-color: transparent;">Completed purchase document and applicable attachments</span></li>
+    <li style="margin-bottom: 4pt;"><span style="background-color: transparent;">The RFO</span></li>
+    <li style="margin-bottom: 4pt;"><span style="background-color: transparent;">Listing of CMAS contractors contacted</span></li>
+    <li style="margin-bottom: 4pt;"><span style="background-color: transparent;">All supplier responses to RFO</span></li>
+    <li style="margin-bottom: 4pt;"><span style="background-color: transparent;">Complete copy of awarded supplier&rsquo;s CMAS contract</span></li>
+    <li style="margin-bottom: 4pt;"><span style="background-color: transparent;">Assessment and selection documents (document assessing costs and best value criteria, assessment showing the response meets the RFO requirements up to and including how the selection was determined)</span><span style="background-color: transparent;"></span><span style="background-color: transparent;"></span></li>
+    <li style="margin-bottom: 10pt;"><span style="background-color: transparent;">Identify if service and/or goods used to perform service meet all applicable building, operational and purchasing policies and standards</span></li>
+</ul>
+<p style="margin-bottom: 15pt;"><span style="background-color: transparent;">Once the purchase document is approved by DGS/PD, it will be routed back to the department for issuance to the contractor. CMAS contractors are directed not to accept these POs for non-IT services over $50,000 without DGS/PD/CMAS approval.</span></p>
+    </p>
+    
+</div>
+            <hr />
+<div class="row">
+    <h1>Not Specifically Priced Items (NSP) - 1607.3</h1>
+    <p>
+        <h4 style="margin-top: 15pt; margin-bottom: 6pt; text-align: left;"><span>Open Market, Incidental, Non-Contract Items</span></h4>
+<p style="margin-bottom: 6pt; text-align: left;"><span>The only time that open market/incidental, non-contract items, may be included in a CMAS purchase order is when they fall under the parameters of the Not Specifically Priced (NSP) Items provision.</span></p>
+<p style="margin-bottom: 15pt; text-align: left;"><span>If the NSP provision is not included in the CMAS contract, or the products and/or services required do not qualify under the NSP parameters, the products and/or services must be procured separate from CMAS.</span></p>
+<h4 style="margin-bottom: 6pt; text-align: left;"><span>Non-Contract Products and Services that are Subordinate and Peripheral</span></h4>
+<p><span>The NSP Items provision enables the department to include in the purchase order non-contract products and services that are subordinate and peripheral to the other purchase order items, under the following conditions:</span></p>
+<ul>
+    <li style="margin-bottom: 10pt;"><span></span><span style="background-color: transparent;">An order containing NSP items may be executed only if it results in the best value alternative to meet department needs.</span></li>
+    <li style="margin-bottom: 10pt;"><span style="background-color: transparent;"></span>Any product or service already specifically priced and identified in the contract may not be identified as an NSP item in an order.</li>
+</ul>
+<p style="margin-bottom: 15pt;"><span>All NSP items included in an order executed against a CMAS contract are subject to all the terms and conditions set forth in the contract.</span></p>
+<h4 style="margin-bottom: 6pt; text-align: left;"><span>Dollar Limits</span></h4>
+<p style="margin-bottom: 10pt;"><span>Maximum Dollar Limitation:</span></p>
+<ul>
+    <li style="margin-bottom: 10pt;"><span></span><span style="text-decoration: underline;">Purchase orders $250,000 or less</span><span style="background-color: transparent;">: Total dollar value of all NSP items must not exceed $5,000.</span></li>
+    <li style="margin-bottom: 15pt;"><span style="background-color: transparent;"></span><span style="text-decoration: underline;">Purchase orders exceeding $250,000</span><span style="background-color: transparent;">:&nbsp; Total dollar value of all NSP items must not exceed 5% of the total cost of the purchase order, or $25,000, whichever is lower.</span></li>
+</ul>
+<span style="background-color: transparent;"></span>
+<h4 style="margin-bottom: 6pt; text-align: left;"><span>NSP not Available</span></h4>
+<p style="margin-bottom: 10pt;"><span>Not all contracts include the NSP provision.&nbsp; The NSP provision is included at the option of the contractor and the CMAS Unit.&nbsp; Review your CMAS contract for the NSP provision.</span></p>
+<p style="margin-bottom: 10pt;"><span></span><span style="background-color: transparent;">The NSP provision is not included in contracts that are only for services or only for software.</span></p>
+<p style="margin-bottom: 15pt;"><span style="background-color: transparent;"></span><span style="background-color: transparent;">Department orders for NSP items only are prohibited.</span></p>
+<h4 style="margin-top: 6pt; margin-bottom: 6pt; text-align: left;"><span>Manufacturer Authorization Required</span></h4>
+<p style="margin-bottom: 15pt;"><span>Departments must substantiate (through manufacturer authorizations) that the contractor is an authorized provider of the products and product-related services (maintenance, repair) that are offered under the NSP provision.</span></p>
+<h4 style="margin-top: 6pt; margin-bottom: 6pt; text-align: left;"><span>Clearly Identify NSP</span></h4>
+<p style="margin-bottom: 15pt;"><span>The NSP items must be separately listed and clearly identified on the order.</span></p>
+<h4 style="margin-top: 6pt; margin-bottom: 6pt; text-align: left;"><span>Items Specifically Excluded</span></h4>
+<p><span>The following NSP items ARE SPECIFICALLY EXCLUDED from any order issued under the contract:</span></p>
+<ul>
+    <li style="margin-bottom: 6pt;"><span></span><span style="background-color: transparent;">Items that are not intended for use in direct support of the CMAS priced items identified in the same purchase order.&nbsp; A NSP item must be subordinate to the specifically priced item that the NSP item is supporting.</span></li>
+    <li style="margin-bottom: 6pt;"><span style="background-color: transparent;">Supply type items, except for the minimum amount necessary to provide initial support to the priced CMAS items included in the same purchase order.</span></li>
+    <li style="margin-bottom: 6pt;"><span style="background-color: transparent;">Items that do not meet the Productive Use Requirements for information technology products.</span></li>
+    <li style="margin-bottom: 6pt;"><span style="background-color: transparent;">Any other items or class of items that are specifically excluded from the scope of the CMAS contract.</span></li>
+    <li style="margin-bottom: 6pt;"><span style="background-color: transparent;">Public Works components that are NOT incidental to the overall project requirements.&nbsp; See CMAS Agency Packet, Section 16, Public Works Projects.</span></li>
+    <li style="margin-bottom: 6pt;"><span style="background-color: transparent;">Products or services the Contractor is NOT factory authorized or otherwise certified or trained to provide.</span></li>
+    <li style="margin-bottom: 6pt;"><span style="background-color: transparent;">Follow-on consultant services.</span></li>
+</ul>
+<p style="margin-bottom: 15pt;"><span style="background-color: transparent;">Trade-ins and upgrades, involving the swapping of boards, are permissible where the CMAS contract makes specific provisions for this action.&nbsp; In those instances where it is permitted, the purchase order must include the replacement item and a notation that the purchase involves the swapping of a board.</span></p>
+    </p>
+    
+</div>
+            <hr />
+<div class="row">
+    <h1>Executing a Purchase Document for CMAS - 1607.4</h1>
+    <p>
+        <h4 style="margin-top: 15pt; margin-bottom: 6pt; text-align: left;"><span>Recording the CMAS Number on the Purchase Document</span></h4>
+<p style="margin-bottom: 15pt; text-align: left;"><span>The FI$Cal system will automatically populate the CMAS contract number on each purchase order executed when using a CMAS contract.</span></p>
+<h4 style="margin-bottom: 6pt; text-align: left;"><span>Multiple Contracts on One Purchase Document</span></h4>
+<p><span>Departments wishing to include multiple CMAS contracts on a single order must adhere to the following:</span></p>
+<ul>
+    <li style="margin-bottom: 10pt;"><span></span><span style="background-color: transparent;">All contracts must be for the same CMAS contractor</span></li>
+    <li style="margin-bottom: 10pt;">The purchase order must be for one contractor location</li>
+    <li style="margin-bottom: 10pt;">Type the word &ldquo;CMAS&rdquo; in the space labeled &ldquo;Leveraged Procurement Agreement No.&rdquo; on the Purchase Order.&nbsp; The word &ldquo;CMAS&rdquo; signifies that the purchase order contains items from multiple CMAS contracts.</li>
+    <li style="margin-bottom: 10pt;">The purchasing department may only use one DGS bill code.</li>
+    <li style="margin-bottom: 10pt;">For each individual contract (as differentiated by alpha suffix), the department must identify and group together the contract number with the line items and subtotal per contract number (do not include tax in the subtotal), AND sequentially identify each individual contract as Sub #1, Sub #2, Sub #3, etc.&nbsp; This facilitates accurate billing of administrative fees by DGS/PD.&nbsp; The total of all items on the purchase order may not exceed the CMAS order limit.</li>
+    <li style="margin-bottom: 15pt;">Do not combine items from non-IT goods with IT CMAS contracts&nbsp; The purchase order limits are different for these two types of contracts.</li>
+</ul>
+<h4 style="margin-bottom: 6pt;"><span>Send Copy of Purchase Document to the DGS/PD</span></h4>
+<p style="margin-bottom: 6pt;"><span>The ordering department is required to send a copy of each CMAS purchase document to:</span></p>
+<p style="margin-bottom: 0.0001pt;"><span>Department of General Services</span></p>
+<p style="margin-bottom: 0.0001pt;"><span>Procurement Division-Data Management Unit</span></p>
+<p style="margin-bottom: 0.0001pt;"><span>707 Third Street, 2<sup>nd</sup> Floor</span></p>
+<p style="margin-bottom: 6pt;"><span> West Sacramento, CA 95605</span></p>
+<p style="margin-bottom: 15pt;"><span>Please refer to the Purchase Documents section for other instructions and requirements for completing and managing purchasing documents.</span></p>
+    </p>
+    
+</div>
+            <hr />
+<div class="row">
+    <h1>SOFTWARE LICENSING PROGRAM (SLP) - 1608</h1>
+    <p>
+        <h4 style="margin-top: 15pt; margin-bottom: 6pt; text-align: left;"><span>Introduction</span></h4>
+<p style="margin-bottom: 15pt; text-align: left;"><span>The Software Licensing Program (SLP) was established in January 1994 and is administered by DGS/PD.&nbsp; Extensive software discounts are negotiated with major software publishers and those discounts are passed on to the State through the SLP contracts established with authorized participating resellers.</span></p>
+    </p>
+    
+</div>
+            <hr />
+<div class="row">
+    <h1>Software License Program Basics - 1608.1</h1>
+        <p>
+            <strong>(Revised: 11/2024 )</strong>
+        </p>
+    <p>
+        <h4 style="margin-top: 15pt; margin-bottom: 6pt; text-align: left;"><span>When to Use SLP Contracts</span></h4>
+<p style="margin-bottom: 15pt; text-align: left;"><span>Software Licensing Program (SLP) contracts are established to reduce the need for individual departments to conduct repetitive acquisitions for proprietary software licenses and software upgrades.&nbsp; SLP contracts take advantage of the large volume discounts offered by the software publishers.</span></p>
+<h4 style="margin-bottom: 6pt; text-align: left;"><span>What is Required to use SLP Contracts</span></h4>
+<p style="margin-bottom: 10pt;"><span>The department must verify the execution of the order is authorized under the department&rsquo;s purchasing authority.</span></p>
+<p style="margin-bottom: 10pt;"><span></span><span style="background-color: transparent;">This is a requirement for departments with purchasing authority and does not apply to the DGS/PD when conducting procurements on behalf of customers.</span></p>
+<p style="margin-bottom: 15pt;"><span style="background-color: transparent;">A minimum of three (3) suppliers must be contacted to obtain offers.&nbsp; Purchase documents are executed based upon best value criteria as determined by the needs of the individual department.&nbsp; The SLP contractor must be contacted directly to obtain a copy of the specific SLP contract.&nbsp; Conducting a purchase activity using the SLP contracts is no different than for other LPAs (CMAS and MA).</span></p>
+<h4 style="margin-bottom: 6pt; text-align: left;"><span>List of SLP Contractors</span></h4>
+<p style="margin-bottom: 15pt;"><span>Click here for a list of authorized participating resellers/contractors with <a rel="noopener noreferrer" href="https://www.dgs.ca.gov/PD/About/Page-Content/PD-Branch-Intro-Accordion-List/Acquisitions/Software-Licensing-Program" target="_blank">SLP contracts</a>.</span></p>
+<h4 style="margin-bottom: 6pt; text-align: left;"><span>Contract Price is Maximum</span></h4>
+<p style="margin-bottom: 15pt;"><span>SLP contract pricing is the maximum allowed.&nbsp; Buyers are strongly encouraged to negotiate lower prices.</span></p>
+<h4 style="margin-bottom: 6pt;"><span>SLP Amendments</span></h4>
+<p style="margin-bottom: 6pt;"><span>Original orders, which include options for changes (e.g., quantity or time), that were assessed and considered in the selection for award during the RFO process, may be amended consistent with the terms of the original order, provided that the original order allowed for amendments.&nbsp;&nbsp;Except as identified below, all other amendments must follow the NCB process.</span></p>
+<p style="margin-bottom: 6pt;"><span>Amendments may be executed for incidental omissions such as:</span></p>
+<ul>
+    <li style="margin-bottom: 4pt;"><span>Transposition of numbers from the offer to the purchase document <span style="text-decoration: underline;">or</span></span></li>
+    <li style="margin-bottom: 4pt;">Inadvertent failures to include such things as contact names&nbsp;<span style="text-decoration: underline;">or</span></li>
+    <li style="margin-bottom: 4pt;"><span style="text-decoration: underline;"></span>Mistyped addresses</li>
+</ul>
+<p style="margin-bottom: 4pt;"><span>However, t</span><span>his does not apply to changes in quantity or time.</span></p>
+<p style="margin-bottom: 15pt;"> <span>Amendments must also be executed for contractor name changes that have been authorized in the SLP contract.</span>&nbsp;</p>
+<h4 style="margin-bottom: 6pt; text-align: left;"><span>Exemption from the Dollar Threshold</span></h4>
+<p style="margin-bottom: 6pt;"><span>In order to obtain approval to execute a purchase document that exceeds the SLP purchasing authority dollar threshold, a Purchasing Authority Change Request (PACR) must be completed and submitted to DGS/PD/ Purchasing Authority Unit (PAU).</span></p>
+<p><span>The following information must be documented and forwarded to DGS/PD/PAU:</span></p>
+<ul>
+    <li style="margin-bottom: 6pt;"><span>A statement indicating this purchase is &ldquo;mission critical&rdquo; to the department, signed by the department CIO;</span></li>
+    <li style="margin-bottom: 6pt;"><span>A clear statement of what is being purchased including all line items and the estimated dollar amount;</span></li>
+    <li style="margin-bottom: 6pt;"><span>Identification of the savings that will be realized by this purchase (e.g. list price compared to SLP price);</span></li>
+    <li style="margin-bottom: 6pt;"><span>The consequences that will occur if the department is unable to make the purchase;</span></li>
+    <li style="margin-bottom: 6pt;"><span>A statement that this purchase, in this amount, is consistent with the department&rsquo;s IT Strategic Plan (attach an excerpt of the appropriate section pertaining to this purchase); and</span></li>
+    <li style="margin-bottom: 6pt;"><span>A copy of the California Department of Technology (CDT) approved ITAP reflecting this purchase.</span></li>
+</ul>
+<p style="margin-bottom: 15pt;"><span>Upon review and approval of the documentation submitted, DGS/PD will issue an approval letter concurring with the request.&nbsp; Upon receiving approval from DGS/PD, the department may proceed to initiate the RFO approval process.</span></p>
+    </p>
+    
+</div>
+            <hr />
+<div class="row">
+    <h1>STATE PRICE SCHEDULE - 1609</h1>
+    <p>
+        <h4 style="margin-top: 15pt; margin-bottom: 6pt; text-align: left;"><span>Introduction</span></h4>
+<p style="margin-bottom: 15pt; text-align: left;"><span>State Price Schedules (SPS) are non-competitively bid agreements for goods at a fixed price for a specified period of time.&nbsp; These agreements are established by DGS/PD for use by State departments.</span></p>
+    </p>
+    
+</div>
+            <hr />
+<div class="row">
+    <h1>State Price Schedules Basics - 1609.1</h1>
+        <p>
+            <strong>(Revised: 12/2025 )</strong>
+        </p>
+    <p>
+        <h4 style="margin-top: 15pt; margin-bottom: 6pt; text-align: left;"><span>State Price Schedules</span></h4>
+<p style="margin-bottom: 10pt; text-align: left;"><span>State Price Schedules (SPS) are non-competitively bid agreements for goods at a fixed price for a specified period of time.&nbsp; SPS agreements are established for unique and unusual items that preclude competitive bidding.</span></p>
+<p style="margin-bottom: 10pt; text-align: left;"><span>Departments are limited to a $25,000.00 threshold on non-mandatory SPS orders.&nbsp; However, the department must verify whether the execution of the order is authorized under the department&rsquo;s purchasing authority.</span></p>
+<p style="margin-bottom: 15pt; text-align: left;"><span>This is a requirement for departments with purchasing authority and does not apply to the DGS/PD when conducting procurements on behalf of customers.</span></p>
+<h4 style="margin-bottom: 6pt; text-align: left;"><span>How do Departments use SPS?</span></h4>
+<p style="margin-bottom: 10pt;"><span>Departments must verify the following, prior to executing an SPS order:</span></p>
+<ul>
+    <li style="margin-bottom: 10pt;"><span>Is execution of the order authorized under the department&rsquo;s purchasing authority?</span></li>
+    <li style="margin-bottom: 10pt;"><span>Is there a need to obtain a California Correctional Training and Rehabilitation Authority (CALCTRA) waiver?</span></li>
+    <li style="margin-bottom: 10pt;"><span>Is the purchase for special adaptive equipment where pricing is required from other providers?</span></li>
+    <li style="margin-bottom: 10pt;"><span>Are there any pre-approval requirements?</span></li>
+</ul>
+<h4 style="margin-bottom: 6pt; text-align: left;"><span>SPS for Adaptive Equipment requires Special Attention</span></h4>
+<p style="margin-bottom: 10pt;"><span>DGS/PD has established a SPS agreement, with an IT component, for Adaptive Equipment and Services for Persons with Disabilities.</span></p>
+<p style="margin-bottom: 10pt;"><span>Departments executing orders against this SPS must apply all the required approval and documentation requirements as applicable to an IT acquisition.</span></p>
+<p style="margin-bottom: 6pt;"><span><strong><span style="text-decoration: underline;">Example:</span></strong></span></p>
+<p style="margin-bottom: 10pt;"><span>A reading system purchased for a visual and/or reading impaired person may include a personal computer, scanner, sound card and reading software.&nbsp; This is considered an IT acquisition.</span></p>
+<p style="margin-bottom: 10pt;"><span>The use of the Adaptive Equipment and Services for Persons with Disabilities SPS requires departments to obtain offers from a minimum of 3 suppliers listed on the SPS agreement.</span></p>
+<p style="margin-bottom: 15pt;"><span>Buyers using this SPS must review and adhere to the user instructions unique to this LPA.&nbsp; Documentation requirements, unless otherwise described in the SPS user instructions, will follow the requirements of any LPA activity as outlined.</span></p>
+    </p>
+    
+</div>
+            <hr />
+<div class="row">
+    <h1>MASTER AGREEMENTS (MAs) - 1610</h1>
+    <p>
+        <h4 style="margin-top: 15pt; margin-bottom: 6pt; text-align: left;"><span>Introduction</span></h4>
+<p style="margin-bottom: 15pt; text-align: left;"><span>Master Agreements (MAs) are one of the State&rsquo;s main procurement vehicles for leveraging its buying power.&nbsp; Departments shall use MAs whenever the functional requirements for which the contract was awarded are substantially the same as the departments&rsquo; requirements.</span></p>
+<h4 style="margin-bottom: 6pt; text-align: left;"><span>Criteria for Use of MAs</span></h4>
+<ul>
+    <li style="margin-bottom: 10pt;"><span>State departments must obtain equipment from an existing MA if the functions to be performed can be satisfied by the functional requirements and specifications under which the MA was awarded.</span></li>
+    <li style="margin-bottom: 10pt;"><span>State departments may not acquire equipment from a MA for functional requirements other than those for which the MA was awarded.</span></li>
+    <li style="margin-bottom: 10pt;"><span>State departments may use equipment acquired from the MA for auxiliary functions only if such functions are incidental to the principal function for which the equipment was justified and is being used.</span></li>
+    <li style="margin-bottom: 6pt;"><span>State departments must initiate individual competitive procurements to acquire equipment or services under the following situations:</span>
+    <span></span>
+    <ul>
+        <li style="margin-top: 6pt; margin-bottom: 6pt;"><span>The functional requirements are different from those for which the MA contract was awarded; or</span><span></span></li>
+        <li style="margin-bottom: 6pt;"><span>The functional requirements are consistent with the MA but the specifications cannot be met by the MA.</span></li>
+    </ul>
+    </li>
+</ul>
+    </p>
+    
+</div>
+            <hr />
+<div class="row">
+    <h1>Master Agreement (MA) Basics - 1610.1</h1>
+    <p>
+        <h4 style="margin-top: 15pt; margin-bottom: 6pt; text-align: left;"><span>Review the MA</span></h4>
+<p style="margin-bottom: 10pt; text-align: left;"><span>The MA must be reviewed in its entirety (contract, supplements and user instructions) to determine what requirements are applicable to the department's business need.  Most often, an MA will have the requirement to seek offers from authorized suppliers to determine and obtain best value.  There are MAs that have been designated "either" by statute or policy from obtaining multiple offers.  Buyers should reference the MA user instructions for guidelines.</span></p>
+<h4 style="margin-bottom: 6pt; text-align: left;"><span>What is required to use an MA</span></h4>
+<p style="margin-bottom: 10pt;"><span>The following must be verified before executing an MA order:</span></p>
+<ul>
+    <li style="margin-bottom: 4pt; padding-top: 0;"><span>Whether execution of the order is authorized under the department's purchasing authority.</span></li>
+    <p><span><strong>Note:</strong>&nbsp;This is a requirement for departments with purchasing authority &nbsp;&nbsp;and does not apply to the DGS/PD when conducting procurements on behalf of customers.</span></p>
+</ul>
+<ul>
+    <li style="margin-bottom: 10pt;"><span>Whether the execution of the order requires prior approval?</span></li>
+</ul>
+<ul>
+    <li style="margin-bottom: 10pt;"><span>What additional requests for offers from other authorized providers identified within the contract are required.</span></li>
+    <li style="margin-bottom: 10pt;"><span>Whether the estimated dollar amount requires prior DGS review and approval before issuing an award.</span></li>
+</ul>
+<h4 style="margin-bottom: 6pt; text-align: left;"><span>User Instructions</span></h4>
+<p style="margin-bottom: 10pt;"><span>Individual MAs provide user instructions unique to each agreement.&nbsp; User instructions include information such as whether or not the MA requires multiple offers, whether selection of an offer shall be based on &ldquo;best value and reports that may be required.</span></p>
+<p style="margin-bottom: 10pt;"><span>Consequently, the user instructions must be read thoroughly in order to properly execute an order and complete any reports required by the individual agreement.</span></p>
+<h4 style="margin-bottom: 6pt; text-align: left;"><span>Dollar Threshold Limitations</span></h4>
+<p style="margin-bottom: 15pt;"><span>Departments may not execute a non-IT services MA transaction in excess of purchasing authority dollar threshold.&nbsp; Additionally, departments executing a non-IT services transaction of $50,000 or more from a non-IT MA must obtain DGS/Office of Legal Services (OLS) review and approval prior to executing the purchase document.&nbsp; Refer to the individual non-IT services MA user instructions for further requirements regarding the OLS review and approval process.</span></p>
+    </p>
+    
+</div>
+            <hr />
+<div class="row">
+    <h1>Achieving Best Value Using MA - 1610.2</h1>
+    <p>
+        <h4 style="margin-top: 15pt; margin-bottom: 6pt; text-align: left;"><span>Make a Valid Attempt to Seek Offers</span></h4>
+<p style="margin-bottom: 15pt; text-align: left;"><span>A valid attempt must be made to secure offers from viable contractors who are able to supply the goods and/or provide services.&nbsp; Neither a lack of sufficient Master Agreements (MAs) nor the use of restrictive requirements meets the intent for obtaining offers.</span></p>
+<h4 style="margin-bottom: 6pt; text-align: left;"><span>Minimum RFO Requirements</span></h4>
+<p><span>Departments shall solicit offers from a minimum of three (3) suppliers, including one SB and/or DVBE when available, unless otherwise instructed by the individual MA user instructions, and the responses shall be documented.</span></p>
+<p style="margin-bottom: 15pt; text-align: left;"><span>Buyers must read the User Instructions of an individual MA to verify whether or not the MA contains a specific format.</span></p>
+<h4 style="margin-bottom: 6pt; text-align: left;"><span>Documenting the Results</span></h4>
+<p style="margin-bottom: 15pt;"><span>Responses shall be documented in accordance with individual MA user instructions that may provide an evaluation format.&nbsp; Otherwise, the Best Value Determination Worksheet or the department&rsquo;s own form to document the results of a MA offer may be used.</span><span style="background-color: transparent;"></span></p>
+<h4 style="margin-bottom: 6pt; text-align: left;"><span>Contacting more than 3 Suppliers</span></h4>
+<p style="margin-bottom: 10pt;"><span>When more than three (3) suppliers are contacted and the minimum 3 responses are not received, suppliers need to be contacted to determine why they did not respond.&nbsp; The rationale for proceeding with less than 3 responses must be documented in the procurement file.</span></p>
+<h4 style="margin-bottom: 6pt; text-align: left;"><span>Transactions over Purchasing Authority Dollar Threshold</span></h4>
+<p><span>MA transactions estimated to exceed purchasing authority dollar threshold must have DGS/PD approval before obtaining offers.&nbsp; Departments must forward a Purchasing Authority Change Request (PACR)for review and approval to DGS/PD/PAU.&nbsp; The following steps must be followed to obtain an exemption for these transactions.</span></p>
+<table>
+    <tbody>
+        <tr>
+            <td style="border:1pt solid #000000; padding-right: 5pt; padding-left: 5pt;    background-color: #002060;">
+            <p style="margin-bottom: 0.0001pt; text-align: center;"><strong><span style="text-align: center; color: white;">Step</span></strong></p>
+            </td>
+            <td style="border:1pt solid #000000; padding-right: 5pt; padding-left: 5pt;    background-color: #002060;">
+            <p style="margin-bottom: 0.0001pt; text-align: center;"><strong><span style="text-align: center; color: white;">Description</span></strong></p>
+            </td>
+        </tr>
+        <tr>
+            <td style="border:1pt solid #000000; padding-right: 5pt; padding-left: 5pt;"><span></span>
+            <p style="text-align: center;">1</p>
+            </td>
+            <td style="border:1pt solid #000000; padding-right: 5pt; padding-left: 5pt;">
+            <p><span>Submit a PACR to DGS/PD/PAU.  The PACR must be completed in its entirety and signed by the PCO.</span></p>
+            <p><span>Click to access the <a rel="noopener noreferrer" rel="noopener noreferrer" href="https://www.documents.dgs.ca.gov/dgs/fmc/gs/pd/PD_PACR_Form.pdf" target="_blank">PACR form</a>.</span></p>
+            </td>
+        </tr>
+        <tr>
+            <td style="border:1pt solid #000000; padding-right: 5pt; padding-left: 5pt;"><span></span>
+            <p style="text-align: center;">2</p>
+            </td>
+            <td style="padding-left: 5pt; border-right: 1pt solid #000000;"><span>If the request is approved, an approval letter will be issued and must remain in the procurement file.</span></td>
+        </tr>
+        <tr>
+            <td style="border:1pt solid #000000; padding-right: 5pt; padding-left: 5pt;">
+            <p style="text-align: center;"><span>3</span></p>
+            </td>
+            <td style="border:1pt solid #000000; padding-right: 5pt; padding-left: 5pt;">
+            <p><span>The RFO must be submitted to DGS/PD for review and approval before the RFO is released to MA contractors.</span></p>
+            <p><span>This process is repeated each time there is a need to modify the RFO.</span></p>
+            </td>
+        </tr>
+        <tr>
+            <td style="border: 1pt solid #000000; padding-right: 5pt; padding-left: 5pt; text-align: center;">
+            <span>4</span></td>
+            <td style="border:1pt solid #000000; padding-right: 5pt; padding-left: 5pt;"><span style="text-align: center;"></span>
+            <span>Upon receiving RFO approval, the RFO may be released to MA contractors and the department may proceed with the selection process.</span></td>
+        </tr>
+        <tr>
+            <td style="border: 1pt solid #000000; padding-right: 5pt; padding-left: 5pt; text-align: center;">5</td>
+            <td style="border:1pt solid #000000; padding-right: 5pt; padding-left: 5pt;"><span>All qualified MA suppliers must be contacted, unless otherwise specified within the respective MA user instruction.</span></td>
+        </tr>
+        <tr>
+            <td style="border: 1pt solid #000000; padding-right: 5pt; padding-left: 5pt; text-align: center;">6</td>
+            <td style="border:1pt solid #000000; padding-right: 5pt; padding-left: 5pt;">
+            <p style="margin-bottom: 4pt;"><span>Before contract award the following documentation shall be submitted to DGS/PD:</span></p>
+            <ul>
+                <li><span></span><span style="background-color: transparent;">The final RFO including all addenda;</span></li>
+                <li>All RFO responses submitted;</li>
+                <li>The purchase document; and,</li>
+                <li>The Evaluation and Selection Report for concurrence of intended awardee.</li>
+            </ul>
+            </td>
+        </tr>
+        <tr>
+            <td style="border: 1pt solid #000000; padding-right: 5pt; padding-left: 5pt; text-align: center;">7</td>
+            <td style="border:1pt solid #000000; padding-right: 5pt; padding-left: 5pt;"><span>Upon review and approval of the MA intended awardee, an approval letter will be issued by DGS/PD concurring with the supplier selection recommendation.</span></td>
+        </tr>
+        <tr>
+            <td style="border: 1pt solid #000000; padding-right: 5pt; padding-left: 5pt; text-align: center;">8</td>
+            <td style="border:1pt solid #000000; padding-right: 5pt; padding-left: 5pt;"><span>Upon receiving the approval letter from DGS/PD, the selection may be made and the order executed.</span></td>
+        </tr>
+        <tr>
+            <td style="border: 1pt solid #000000; padding-right: 5pt; padding-left: 5pt; text-align: center;">9</td>
+            <td style="border:1pt solid #000000; padding-right: 5pt; padding-left: 5pt;"><span>All documentation must be retained in the procurement file.</span></td>
+        </tr>
+        <tr>
+            <td style="border: 1pt solid #000000; padding-right: 5pt; padding-left: 5pt; text-align: center;">10</td>
+            <td style="border:1pt solid #000000; padding-right: 5pt; padding-left: 5pt;"><span>Departments are responsible for sending a copy of the revised approval letter to the State Controller's Office with a copy of the PO.</span></td>
+        </tr>
+    </tbody>
+</table>
+<p style="margin-bottom: 15pt; text-align: left;"><span></span></p>
+    </p>
+    
+</div>
+            <hr />
+<div class="row">
+    <h1>COOPERATIVE AGREEMENTS - 1611</h1>
+    <p>
+        <h4 style="margin-top: 15pt; margin-bottom: 6pt; text-align: left;"><span>Introduction</span></h4>
+<p style="margin-bottom: 15pt; text-align: left;"><span>Public Contract Codes, Sections <a rel="noopener noreferrer" rel="noopener noreferrer" href="https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=10298.&amp;lawCode=PCC" target="_blank">10298</a> &ndash; <a rel="noopener noreferrer" rel="noopener noreferrer" href="https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=10299.&amp;lawCode=PCC" target="_blank">10299</a> allow the DGS/PD to enter into cooperative purchasing agreements with other states.</span></p>
+<h4 style="margin-top: 10pt; margin-bottom: 6pt; text-align: left;"><span>Cooperative Agreements Multi-State Contracts</span></h4>
+<p style="margin-bottom: 15pt;"><span>Cooperative Agreements establishes cooperative multi-state contracts where participating states may join together to achieve cost-effective and efficient acquisition of quality products and services.</span></p>
+<h4 style="margin-top: 10pt; margin-bottom: 6pt; text-align: left;"><span>How to use Cooperative Agreements</span></h4>
+<p><span>When executing orders using the Cooperative Agreements&nbsp; program, departments are not required to obtain three offers or document best value, but conducting price comparisons among the Cooperative Agreements suppliers, if available, is encouraged. Refer to the user instructions of each contract.</span></p>
+<p><span>To use Cooperative Agreements:</span></p>
+<ul>
+    <li><span>Define the project scope to determine which - goods and services are needed and meet all California laws, regulations and policies</span></li>
+    <li><span>Obtain a complete copy of the Cooperative Agreements agreement (Cooperative Agreements base contract, CA participating addendum, CA terms and conditions and ordering instructions)</span></li>
+    <li><span>Check the electronic catalog and print a copy of an e-quote supporting the order</span></li>
+    <li><span>Obtain the proper approval for IT orders in accordance with <a rel="noopener noreferrer" rel="noopener noreferrer" href="https://www.dgs.ca.gov/Resources/SAM/TOC/5200/5230-1" target="_blank">State Administration Manual, Section 5230.1</a></span></li>
+    <li><span>Execute the order using the PO, unless otherwise directed within the specific Cooperative Agreements user instructions.</span></li>
+    <li style="margin-bottom: 15pt;"><span>Retain all documentation in the procurement file.</span></li>
+</ul>
+<h4 style="margin-top: 10pt; margin-bottom: 6pt; text-align: left;"><span>Cooperative Agreements Pricing</span></h4>
+<p style="margin-bottom: 15pt;"><span></span><span>The basis for Cooperative Agreements pricing varies. Some are fixed for the duration of the contract, while some have cost of living adjustments and others are discounted from the manufacturer&rsquo;s suggested retail price. For an explanation of the pricing for a specific Cooperative Agreements contract, refer to the user guide for that contract. Pricing referenced in the user guide establishes the maximum, but not necessarily the&nbsp;minimum, price that can be charged.&nbsp; For large orders, users are encouraged to negotiate discounts if possible.</span></p>
+<h4 style="margin-top: 10pt; margin-bottom: 6pt; text-align: left;"><span>Cooperative Agreements Contract Numbers</span></h4>
+<p style="margin-bottom: 15pt;"><span>Many of the Cooperative Agreements contracts use the original Cooperative Agreements contract number from the Cooperative Agreements lead state.&nbsp; However, contracts established beginning in 2008 use the number &ldquo;7&rdquo; at the start of the contracts.</span></p>
+<h4 style="margin-top: 10pt; margin-bottom: 6pt; text-align: left;"><span>Orders Exceeding Purchase Authority Dollar Threshold</span></h4>
+<p style="margin-bottom: 6pt;"><span>Departments seeking to execute Cooperative Agreements orders over purchasing authority dollar thresholds for non-IT goods must obtain the DGS/PD/PAU approval <span style="text-decoration: underline;">prior</span> to executing the purchase document.&nbsp; The following information must be documented by the department and submitted to the DGS/PD/PAU using the Purchasing Authority Change Request (PACR) form:</span></p>
+<ul>
+    <li><span>Identify the need for the goods and/or services and the dollar value of the impending purchase document.</span></li>
+    <li style="margin-bottom: 4pt;"><span>Explain how the department has determined that issuance of a purchase document to this particular contractor makes good business sense and how best value for the department has been achieved.</span></li>
+</ul>
+<p style="margin-bottom: 4pt;"><span></span>Upon review and approval of the documentation submitted, the DGS/PD/PAU will issue an approval letter concurring with the department&rsquo;s request.&nbsp; Upon receiving approval from the DGS/PD/PAU, the department may proceed to execute the order.</p>
+<p style="margin-bottom: 15pt;"><span style="background-color: transparent;"></span></p>
+<h4 style="margin-top: 10pt; margin-bottom: 6pt; text-align: left;"><span>Amendments</span></h4>
+<p style="margin-bottom: 15pt;"><span>Unless otherwise instructed by the user instructions, Cooperative Agreements orders that require changes can be amended without submitting NCB contract justification documentation.&nbsp; Any amendment should contain the same degree of detail for changes that the original order contained.</span></p>
+    </p>
+    
+</div>
+            <hr />
+<div class="row">
+    <h1>CALNET 2 - 1612</h1>
+    <p>
+        <h4 style="margin-top: 10pt; margin-bottom: 6pt; text-align: left;"><span>State Telecommunications Management Manual</span></h4>
+<p style="margin-bottom: 15pt;"><span>For additional information regarding CALNET 2 Mandatory Services, delegations, and/or exemptions, refer to the <a rel="noopener noreferrer" href="https://cdt.ca.gov/services/calnet-stmm-2/" target="_blank">State Telecommunications Management Manual</a>.</span></p>
+    </p>
+    
+</div>
+            <hr />
+<div class="row">
+    <h1>CA 1122 PUBLIC SAFETY PROCUREMENT PROGRAM (GSA Component Only) - 1613</h1>
+    <p>
+        <h4 style="margin-top: 15pt; margin-bottom: 6pt; text-align: left;"><span>Introduction</span></h4>
+<p style="margin-bottom: 6pt; text-align: left;"><span>Prior to utilizing this program, State departments must exhaust all procurement methods.</span></p>
+<p style="margin-bottom: 6pt; text-align: left;"><span>In order to use the 1122 procurement method, departments must have delegated purchasing authority under the CA 1122 Public Safety Procurement Program (CPSPP) category. This will be indicated on the department&rsquo;s Purchasing Authority Approval Letter.</span></p>
+<p style="margin-bottom: 15pt; text-align: left;"><span>The CA 1122 Public Safety Procurement Program is derived from the National Defense Authorization Act (Section 1122) established in FY 1994, revised in FY 2009 and became law under Title 10 Section 381. This law allows for state and local governments to purchase equipment for counter drug (CD), homeland security (HS) and emergency response (ER) activities from specific federal sources. This program establishes sources for non-IT commodities that have been competitively assessed, negotiated, or bid by the Federal General Services Administration (GSA).&nbsp; The program enables State departments with delegated purchasing authority granted by DGS to purchase from Federal GSA schedules. The California Governor&rsquo;s Office of Emergency Services (CalOES) has been appointed by the Governor as the designated State Point of Contact (SPOC) to certify eligible State agencies. The Department of General Services (DGS) Procurement Division is responsible for developing statewide procurement policies and procedures for this program.</span></p>
+    </p>
+    
+</div>
+            <hr />
+<div class="row">
+    <h1>1122 Basics – Contracting with GSA Suppliers - 1613.1</h1>
+    <p>
+        <h4 style="margin-top: 15pt; margin-bottom: 6pt; text-align: left;"><span>Products</span></h4>
+<p style="margin-bottom: 10pt; text-align: left;"><span>The CA 1122 Public Safety Procurement Program offers primarily Federal GSA multiple award schedule pricing with suppliers that provide non-IT goods.</span></p>
+<h4 style="margin-bottom: 6pt; text-align: left;"><span>Contract Price is Maximum&nbsp;</span></h4>
+<p style="margin-bottom: 10pt;"><span>Contract prices for products and/or services must be equal to or lower than the prices set in the base GSA contract.&nbsp; Departments are strongly encouraged to negotiate lower prices and seek competition.</span></p>
+<h4 style="margin-bottom: 6pt; text-align: left;"><span>1122 GSA Suppliers</span></h4>
+<p style="margin-bottom: 10pt;"><span>Only the prime GSA 1122 contractor and resellers who are explicitly listed in the GSA contract s can sell the goods listed in their GSA 1122 contract.</span></p>
+<h4 style="margin-bottom: 6pt; text-align: left;"><span>How to Apply for 1122 Delegated Authority</span></h4>
+<p style="margin-bottom: 15pt;"><span>To become certified for participation in the CA 1122 Public Safety Procurement Program, a department must apply with CalOES. The requesting department submits a letter to CalOES requesting certification in CD, HS, and/or ER. Prepared letters are reviewed and if approved, a confirmation letter is sent to the department authorizing their participation in the selected activity.</span></p>
+<p style="margin-bottom: 15pt;"><span>The approval letter from CalOES to the state department must accompany the Purchasing Authority Change Request (PACR) to be considered for delegated purchasing authority by DGS.</span></p>
+<h4 style="margin-bottom: 6pt; text-align: left;"><span>Purchasing Authority Dollar Thresholds</span></h4>
+<p style="margin-bottom: 15pt;"><span>No 1122 order (Purchase Order/Contract) may be executed by a department that exceeds the department&rsquo;s 1122 purchasing authority dollar threshold or 1122 maximum dollar threshold. Exemption requests shall be considered by the DGS/PD on a case by case basis.</span></p>
+    </p>
+    
+</div>
+            <hr />
+<div class="row">
+    <h1>Achieving Competition - 1613.2</h1>
+    <p>
+        <h4 style="margin-top: 15pt; margin-bottom: 6pt; text-align: left;"><span>Make a Valid Attempt to Seek Offers</span></h4>
+<p style="margin-bottom: 15pt; text-align: left;"><span>Departments must make a valid attempt to secure offers from viable contractors who are able to supply the goods.&nbsp; A lack of sufficient 1122 contractors or the use of restrictive requirements to select a single vendor will not meet the intent for obtaining offers.</span></p>
+<h4 style="margin-bottom: 6pt; text-align: left;"><span>Contacting Suppliers&nbsp;</span></h4>
+<p style="margin-bottom: 6pt;"><span>Departments shall solicit offers from a minimum of three (3) suppliers.</span></p>
+<p style="margin-bottom: 10pt;"><span>Departments must document the procurement file in sufficient detail to support the supplier selection as follows:</span></p>
+<table>
+    <tbody>
+        <tr>
+            <td style="border:1pt solid #000000;background-size: initial; background-origin: initial; background-clip: initial; padding-right: 3pt; padding-left: 3pt;    background-color: #002060; background-image: url('ia');">
+            <p style="margin-bottom: 0.0001pt; text-align: center;"><strong><span style="text-align: center; color: white;">If a Department Contacts&nbsp;</span></strong></p>
+            <p style="margin-bottom: 0.0001pt; text-align: center;"><strong><span style="text-align: center; color: white;"> 3 Sources and Receives</span></strong></p>
+            </td>
+            <td style="border:1pt solid #000000;background-size: initial; background-origin: initial; background-clip: initial; padding-right: 3pt; padding-left: 3pt;    background-color: #002060; background-image: url('ia');">
+            <p style="margin-bottom: 0.0001pt; text-align: center;"><strong><span style="text-align: center; color: white;">Then the Department shall</span></strong></p>
+            <p style="margin-bottom: 0.0001pt; text-align: center;"><strong><span style="text-align: center; color: white;"> Document the Procurement File</span></strong></p>
+            <p style="margin-bottom: 0.0001pt; text-align: center;"><strong><span style="text-align: center; color: white;"> with the Reasons Why</span></strong></p>
+            </td>
+        </tr>
+        <tr>
+            <td style="border:1pt solid #000000;background-size: initial; background-origin: initial; background-clip: initial; padding-right: 3pt; padding-left: 3pt;"><span></span>
+            <p style="margin-right: 9.75pt; margin-bottom: 0.0001pt; text-align: left;"><span>1-offer</span></p>
+            </td>
+            <td style="border:1pt solid #000000;background-size: initial; background-origin: initial; background-clip: initial; padding-right: 3pt; padding-left: 3pt;"><span></span>
+            <p style="margin-right: 9.75pt; margin-bottom: 0.0001pt;"><span>The other two (2) suppliers did not respond.</span></p>
+            </td>
+        </tr>
+        <tr>
+            <td style="border:1pt solid #000000;background-size: initial; background-origin: initial; background-clip: initial; padding-right: 3pt; padding-left: 3pt;">
+            <p style="margin-right: 9.75pt; margin-bottom: 0.0001pt; text-align: left;"><span>2-offers</span></p>
+            </td>
+            <td style="border:1pt solid #000000;background-size: initial; background-origin: initial; background-clip: initial; padding-right: 3pt; padding-left: 3pt;"><span></span>
+            <p style="margin-right: 9.75pt; margin-bottom: 0.0001pt;"><span>The third supplier did not respond.</span></p>
+            </td>
+        </tr>
+    </tbody>
+</table>
+&nbsp;
+<p style="margin-bottom: 15pt;"><span style="background-color: transparent;">Departments that contact more than 3 suppliers and obtain more than 3 offers shall document their files with all responses, determine best value and then proceed with the purchase document execution.</span></p>
+<h4 style="margin-bottom: 6pt; text-align: left;"><span>Documenting the Results</span></h4>
+<p style="margin-bottom: 10pt;"><span>Departments must document all suppliers that were contacted, provide a recap of their offers and record how the selection was made, including criteria for determining &ldquo;best value&rdquo;.</span><span style="background-color: transparent;"></span></p>
+<p style="margin-bottom: 10pt;"><span style="background-color: transparent;">The recap documentation must be uploaded in FI$Cal and retained in the procurement file.</span></p>
+<p style="margin-bottom: 15pt;"><span style="background-color: transparent;">If the complete GSA 1122 contract is not maintained in the procurement file, buyers shall document, within the procurement file, where the complete contract is located.</span></p>
+<h4 style="margin-bottom: 6pt; text-align: left;"><span>Only One Source Known &nbsp;</span></h4>
+<p style="margin-bottom: 6pt;"><span>If a department knows of only one source that meets its needs (i.e. multiple offers cannot be obtained) the department shall:</span></p>
+<ul>
+    <li style="margin-bottom: 6pt;"><span>Conduct a competitive solicitation, if suppliers are known to exist outside of the LPA programs or</span></li>
+    <li style="margin-bottom: 6pt;"><span>Execute the response as an NCB contract if no other sources are known outside of the LPA program being used.&nbsp; Refer to Chapter 6 for NCB processing requirements or</span></li>
+    <li style="margin-bottom: 6pt;"><span>Execute the response as a transaction that is exempt from obtaining multiple offers by either statute or policy and document the procurement file in sufficient detail to support the basis of the exemption. (Examples: authorized dealer letter, proof of copyrighted material, officially licensed good or patented product)</span></li>
+</ul>
+<h4 style="margin-bottom: 6pt; text-align: left;"><span>Purchases less than $5,000.00</span></h4>
+<p><span>1122 orders valued less than $5,000.00 may be executed without obtaining multiple offers if fair and reasonable pricing has been established and documented.</span></p>
+<p><span>The ordering department must execute the State of California - General Services Procurement Division, Purchasing Authority Purchase Order (STD. 65).</span></p>
+<p style="margin-bottom: 15pt;"><span>Documentation to support fair and reasonable pricing must be retained in the procurement file.</span></p>
+<h4 style="margin-bottom: 6pt; text-align: left;"><span>Purchases $5,000.00 - $100,000.00</span></h4>
+<p><span>The ordering department must solicit a minimum of 3 written offers.</span></p>
+<p><span>The department must ensure the State&rsquo;s current Terms and Conditions are agreed upon and accepted by the supplier and their acceptance must be documented in the procurement file.</span></p>
+<p style="margin-bottom: 15pt;"><span>The ordering department must use the PO generated from the FI$Cal system or utilize the&nbsp;<a rel="noopener noreferrer" rel="noopener noreferrer" href="http://www.documents.dgs.ca.gov/dgs/FMC/PDF/std065.pdf" target="_blank">State of California - General Services Procurement Division, Purchasing Authority Purchase Order (STD. 65)</a>.</span></p>
+    </p>
+    
+</div>
+            <hr />
+<div class="row">
+    <h1>Procurement Procedure - 1613.3</h1>
+        <p>
+            <strong>(Revised: 12/2025 )</strong>
+        </p>
+    <p>
+        <h4 style="margin-top: 15pt; margin-bottom: 6pt; text-align: left;"><span>Procurement Procedure for Transactions greater than $5,000.00</span></h4>
+<ul>
+    <li style="margin-bottom: 6pt; text-align: left;"><span>Department determines the need.</span></li>
+    <li style="margin-bottom: 6pt; text-align: left;"><span>Department must exhaust the following procurement methods in the following order:</span>
+    <ul>
+        <li style="margin-bottom: 6pt; text-align: left;"><span>Surplus Property</span></li>
+        <li style="margin-bottom: 6pt; text-align: left;"><span>California Correctional Training and Rehabilitation Authority (CALCTRA)&nbsp;</span></li>
+        <li style="margin-bottom: 6pt; text-align: left;"><span>Mandatory LPAs</span></li>
+        <li style="margin-bottom: 6pt; text-align: left;"><span>California Certified Small Business/Disabled Business Enterprise (either using fair and reasonable or the SB/DVBE Option).</span></li>
+    </ul>
+    </li>
+    <li style="margin-bottom: 6pt; text-align: left;"><span>Department researches available goods on <a rel="noopener noreferrer" href="https://www.gsaadvantage.gov/advantage/ws/main/start_page?store=ADVANTAGE" target="_blank">GSA Advantage</a>&nbsp;(refer to&nbsp;<a rel="noopener noreferrer" href="https://www.caloes.ca.gov/office-of-the-director/operations/response-operations/law-enforcement/1122-program/#:~:text=Participation%20in%20the%201122%20Program%20is%20available%20to,1122%20program%20for%20CD%2C%20HS%2C%20and%20or%20ER." target="_blank">LPA/1122</a>).</span></li>
+    <li style="margin-bottom: 6pt; text-align: left;"><span>Department develops the Request for Offer (RFO) with the state&rsquo;s current terms and conditions attached to be agreed upon by the supplier when they submit their bid/quote/offer. The RFO must request the supplier provide Retail Price along with their offer.</span></li>
+    <li style="margin-bottom: 6pt; text-align: left;"><span>Department receives and evaluates the offer, then awards the contract.</span><span></span></li>
+    <li style="margin-bottom: 6pt; text-align: left;"><span>The department that has been granted the delegated purchasing authority must use the PO generated from FI$Cal which includes:</span>
+    <ul>
+        <li style="margin-bottom: 6pt; text-align: left;"><span>Contracting directly with the awarded supplier (GSA contractor)</span><span></span></li>
+        <li style="margin-bottom: 6pt; text-align: left;"><span>The system will identify&nbsp; &ldquo;1122 -GSA&rdquo; as the Leveraged Procurement Agreement Number</span></li>
+        <li style="margin-bottom: 6pt; text-align: left;"><span>Ensuring appropriate approvals been received for the PO and the funding verification.</span></li>
+    </ul>
+    </li>
+    <li style="margin-bottom: 6pt; text-align: left;"><span>The front of the PO must include the following language: &nbsp;&nbsp;&ldquo;This order is placed pursuant to the CA 1122 Public Safety Procurement Program, in support of counter-drug, homeland security, or emergency response activities, under the authority of CalOES, the State Point of Contact (SPOC) for the State of California.&rdquo;&nbsp; Following this statement on the front of the PO, there must be a line for the SPOC&rsquo;s signature, to approve the purchase.</span></li>
+    <li style="margin-bottom: 6pt; text-align: left;"><span>The Department sends the following to CalOES for approval:</span><span></span>
+    <ul>
+        <li style="margin-bottom: 6pt; text-align: left;"><span>Completed and signed PO</span><span></span></li>
+        <li style="margin-bottom: 6pt; text-align: left;"><span>The cost sheet from the awardee that lists the retail price and the current bid/quote/offer</span></li>
+        <li style="margin-bottom: 6pt; text-align: left;"><span>The supplier&rsquo;s profile print out from GSA Advantage 1122</span></li>
+    </ul>
+    </li>
+    <li style="margin-bottom: 6pt; text-align: left;"><span>Upon receipt, CalOES reviews and approves/signs the PO on the designated line labeled for the SPOC.</span></li>
+    <li style="margin-bottom: 6pt; text-align: left;"><span>CalOES places the order on behalf of the requesting department by sending the approved PO to the supplier. CalOES simultaneously notifies the department their request has been approved and submitted.</span></li>
+    <li style="margin-bottom: 6pt; text-align: left;"><span>The goods are shipped directly to the requesting department. Once the good(s) are received, the department follows the Acceptance and Testing period outlined in the state&rsquo;s current terms and conditions or as specified in the SOW. Upon acceptance, the department completes the receiving in FI$Cal.</span></li>
+    <li style="margin-bottom: 6pt; text-align: left;"><span>After good(s) are received the department will issue payment directly to the contractor through the FI$Cal system.</span></li>
+</ul>
+<h4 style="margin-top: 10pt; margin-bottom: 6pt; text-align: left;"><span>Reporting Requirements</span></h4>
+<p style="margin-bottom: 15pt;"><span>The ordering department must register transactions valued over $5,000 in the State Contract and Procurement Registration System. Copies of the STD. 65 for orders less than $5,000 are sent to the DGS Intake and Analysis Unit.</span></p>
+<h4 style="margin-top: 10pt; margin-bottom: 6pt; text-align: left;"><span>DGS Fees</span></h4>
+<p style="margin-bottom: 15pt;"><span>DGS has waived their administrative fees for all 1122 transactions.</span></p>
+    </p>
+    
+</div>
+            <hr />
+         
+            
+
+
+        
+    </main>
+
+    <div class="main-secondary">
+
+        
+
+
+
+
+<div class="cta-panel">
+    <div class="panel">
+        <div class="panel-heading">
+            <h2 class="panel-title">Search Entire Manual</h2>
+        </div>
+        <div class="panel-body">
+            <div class="manual-search-body">
+                <div class="site-manual-search">
+                    
+                        <label for="5d1449a7dad94f4f869b24de0ed39abf" value="Search Box" class="hidden">Search Manual</label>
+                        <span>
+                            
+                        </span>
+                        
+                        <span>
+                            <button class="button "
+                                    type="submit"
+                                    name='Search'
+                                    value='Search'>
+                                <span class="button__text ">Search</span>
+                            </button>
+                        </span>
+                    </form>
+                </div>
+            </div>
+
+            
+        </div>
+    </div>
+</div>
+
+
+
+
+
+
+
+
+
+
+<div class="cta-panel">
+
+
+
+    <div class="panel">
+        <div class="panel-heading">
+            <h2 class="panel-title">Print Entire SCM Manual</h2>
+        </div>
+        <div class="panel-body">
+            <div>
+                
+                <button id="printinit" class="btn btn-primary" type="button" onclick='PrintMan()'>Print Entire Manual</button>
+                <div id="printdiv" class="hidden">
+                </div>
+            </div>
+        </div>
+
+    </div>
+</div>
+<div class="modal"><span class="loadmsg">Please bear with us, generating the entire SCM for printing will take approximately two minutes.</span></div>
+
+
+<style>
+    #printdiv th {
+        width: 50%;
+    }
+
+    .modal {
+        display: none;
+        position: fixed;
+        z-index: 1000;
+        top: 0;
+        left: 0;
+        height: 100%;
+        width: 100%;
+        background: rgba( 255, 255, 255, .8 ) url('/Assets/img/loader.gif') 50% 50% no-repeat;
+    }
+
+    .show {
+        display: block
+    }
+
+    .loadmsg {
+        margin: 0;
+        position: absolute;
+        top: 45%;
+        left: 50%;
+        margin-right: -50%;
+        transform: translate(-50%, -50%);
+        background: #06a;
+        color: white;
+        padding: 5px;
+    }
+</style>
+    </div>
+</div>
+        
+        
+
+
+<footer class="footer" role="contentinfo">
+    <div class="footer-links">
+        <ul class="footer-links-list">
+            <li><a href="#skip-to-content">Back to Top</a></li>
+                <li><a href="/Configuration/Footer-Utility-Links/Accessibility/Accessibility">Accessibility</a></li>
+                <li><a href="/Certification">Certification</a></li>
+                <li><a href="/Employee-Corner">Employee Corner</a></li>
+                <li><a href="/Privacy">Privacy Policy Statement</a></li>
+        </ul>
+    </div>
+    <div class="footer-social">
+        
+
+
+        <div class="social-connect social-connect--standout">
+            
+                <ul class="social-connect-body">
+                        <li><a href="https://www.facebook.com/CalDGS/?ref=settings"><span class="social-connect-icon icon-facebook" aria-hidden="true"></span><span class="social-connect-label">Facebook</span></a></li>
+                        <li><a href="https://x.com/califdgs?lang=en"><span class="social-connect-icon icon-twitter-x" aria-hidden="true"></span><span class="social-connect-label">X</span></a></li>
+                        <li><a href="https://www.youtube.com/user/CalifDGS"><span class="social-connect-icon icon-youtube" aria-hidden="true"></span><span class="social-connect-label">YouTube</span></a></li>
+                        <li><a href="https://www.instagram.com/dgscalif/?hl=en"><span class="social-connect-icon icon-instagram" aria-hidden="true"></span><span class="social-connect-label">Instagram</span></a></li>
+                        <li><a href="https://www.linkedin.com/company/cadgs"><span class="social-connect-icon icon-linkedin" aria-hidden="true"></span><span class="social-connect-label">LinkedIn</span></a></li>
+                </ul>
+        </div>
+
+    </div>
+    <div class="footer-copyright">Copyright &#169; 2018 State of California</div>
+</footer>
+
+
+        <!-- CDT emergency alerts : Start -->
+        
+        <!-- CDT emergency alerts : End -->
+        <!-- Google Tag Manager -->
+        
+        <!-- End Google Tag Manager -->
+        <!-- Google Tag Manager (noscript) -->
+        <noscript>
+            </iframe>
+        </noscript>
+        <!-- End Google Tag Manager (noscript) -->
+
+        
+        
+        
+        
+
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+
+        
+
+        
+        <!-- Your Script -->
+        
+
+            
+            
+
+        
+
+        <!-- Google Analytics -->
+        <!-- Uncomment out the following portion when it's in production -->
+        
+        <!-- Global site tag (gtag.js) - Google Analytics -->
+        
+        
+
+        
+        
+        
+
+        
+
+        <!-- Hiddenfield holding department id-->
+        
+            
+        
+
+    </body>
+</html>

@@ -1,0 +1,182 @@
+{
+ "metro": "Omaha",
+ "read_date": "2026-12-26",
+ "federal_and_state": [
+  {
+   "layer": "Federal",
+   "covers": "No quotes needed",
+   "rule": "$15,000 or less. An agency may certify its own limit up to $50,000 each year, in writing, if it meets the rule's conditions and state or local law allows it.",
+   "citation": "2 CFR 200.320(a)(1); amount from FAR 2.101, effective October 1, 2025",
+   "link": "https://www.law.cornell.edu/cfr/text/2/200.320"
+  },
+  {
+   "layer": "Federal",
+   "covers": "Quotes",
+   "rule": "Above $15,000 to $350,000: price or rate quotes from an adequate number of qualified sources",
+   "citation": "2 CFR 200.320(a)(2); amount from FAR 2.101",
+   "link": "https://www.federalregister.gov/documents/2025/08/27/2025-16412/"
+  },
+  {
+   "layer": "Federal",
+   "covers": "Formal",
+   "rule": "Above $350,000: public notice and formal competition",
+   "citation": "2 CFR 200.320(b)",
+   "link": "https://www.law.cornell.edu/cfr/text/2/200.320"
+  },
+  {
+   "layer": "Federal",
+   "covers": "Contracts already in place",
+   "rule": "Agencies are encouraged to use intergovernmental and inter-entity agreements, and documented use of them meets the federal competition rules",
+   "citation": "2 CFR 200.318(e)",
+   "link": "https://www.law.cornell.edu/cfr/text/2/200.318"
+  },
+  {
+   "layer": "Federal",
+   "covers": "When it applies",
+   "rule": "Only when the purchase uses federal grant money, including money passed through a state. The agency follows its own written rules and the federal ones, so the stricter line decides.",
+   "citation": "2 CFR 200.318(a)",
+   "link": "https://www.law.cornell.edu/cfr/text/2/200.318"
+  },
+  {
+   "layer": "Nebraska",
+   "covers": "Counties",
+   "rule": "Open market purchase under $15,000. Three informal bids, if practicable, from $15,000 to under $70,000. Sealed bids from $70,000. These figures run 2025 to 2028.",
+   "citation": "Neb. Rev. Stat. 23-3108",
+   "link": "https://nebraskalegislature.gov/laws/statutes.php?statute=23-3108"
+  },
+  {
+   "layer": "Nebraska",
+   "covers": "Cities of 5,001 to 100,000 people, smaller cities and villages",
+   "rule": "Contracts above $90,000 for improvements, and for equipment used in them, need advertised bids. The law does not mention everyday goods. City electric utilities have higher limits tied to their sales.",
+   "citation": "Neb. Rev. Stat. 16-321 and 17-568.01, effective July 18, 2026",
+   "link": "https://nebraskalegislature.gov/laws/statutes.php?statute=16-321"
+  },
+  {
+   "layer": "Nebraska",
+   "covers": "Omaha and Lincoln",
+   "rule": "No general state dollar limit was found. Their charters were not read.",
+   "citation": "Neb. Rev. Stat. ch. 14 and 15",
+   "link": "https://agora.ethoslabs.us/rules/ne"
+  },
+  {
+   "layer": "Nebraska",
+   "covers": "School districts",
+   "rule": "No state limit for goods and services was found, so board policy decides. Construction and repair above $136,000 needs advertised bids.",
+   "citation": "Neb. Rev. Stat. 73-106; state education notice, September 25, 2025",
+   "link": "https://nebraskalegislature.gov/laws/statutes.php?statute=73-106"
+  },
+  {
+   "layer": "Nebraska",
+   "covers": "Counties: co-ops",
+   "rule": "No bids are needed when a co-op agreement follows a contract another government set up under its own laws. State and GSA prices are also open.",
+   "citation": "Neb. Rev. Stat. 23-3109",
+   "link": "https://nebraskalegislature.gov/laws/statutes.php?statute=23-3109"
+  },
+  {
+   "layer": "Nebraska",
+   "covers": "Smaller cities and villages: state prices",
+   "rule": "The council may waive bids to buy the same item from the same seller at the state's bid price. No law was found that lets cities use other co-op contracts without bids.",
+   "citation": "Neb. Rev. Stat. 16-321.01 and 17-568.02",
+   "link": "https://nebraskalegislature.gov/laws/statutes.php?statute=16-321.01"
+  },
+  {
+   "layer": "To check in the state record",
+   "covers": "Nebraska",
+   "rule": "The $90,000 city limit is new from July 18, 2026 (LB 797), up from $30,000. Local documents may still show the old figure.",
+   "citation": "Checked December 26, 2026",
+   "link": "https://agora.ethoslabs.us/rules/ne"
+  },
+  {
+   "layer": "To check in the state record",
+   "covers": "Nebraska",
+   "rule": "The page reads the $90,000 limit as covering equipment in general. The state's text ties it to improvements and city electric systems.",
+   "citation": "Checked December 26, 2026",
+   "link": "https://agora.ethoslabs.us/rules/ne"
+  },
+  {
+   "layer": "To check in the state record",
+   "covers": "Nebraska",
+   "rule": "The page took the $70,000 county figure from an unofficial copy. The state's own text confirms it.",
+   "citation": "Checked December 26, 2026",
+   "link": "https://agora.ethoslabs.us/rules/ne"
+  },
+  {
+   "layer": "To check in the state record",
+   "covers": "Nebraska",
+   "rule": "Two road laws disagree. One names $100,000 for bridges and road work and the other names no limit.",
+   "citation": "Checked December 26, 2026",
+   "link": "https://agora.ethoslabs.us/rules/ne"
+  }
+ ],
+ "agencies": [
+  {
+   "metro": "Omaha",
+   "agency": "Douglas County",
+   "type": "county",
+   "county": "Douglas",
+   "completeness": "Rules not found",
+   "contracts_it_can_use": "Not found",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": null,
+   "no_quote_rule": "Not found",
+   "quote_rule": "Not found",
+   "formal_bid_starts_at": null,
+   "formal_rule": "Not found",
+   "elected_or_board_approval_above": null,
+   "who_approves": "Not found",
+   "exceptions": "Not found",
+   "local_preference": "Not found",
+   "local_document_on_federal_money": "Not found",
+   "state_rule": "Nebraska counties need three informal bids from $15,000 and sealed bids from $70,000. The figures run 2025 to 2028. Co-op contracts set up under another government's laws can be used without bids.",
+   "which_rule_decides_local_money": "Not settled: the local formal limit was not found. State law sets the line at $70,000, and the agency may be stricter.",
+   "with_federal_grant_money": "Can't be worked out until the local limits are found. Federal lines: quotes above $15,000, formal above $350,000.",
+   "document_title": "Purchasing process page, Douglas County Purchasing Department",
+   "document_number": "",
+   "effective_or_revision_date": "",
+   "source_link": "https://www.douglascountypurchasing.org/frequently-asked-questions/70-q-what-is-the-purchasing-process-for-the-douglas-county-purchasing-department",
+   "read_date": "2026-12-26",
+   "pages_cited": "",
+   "not_confirmed": [
+    "no-quote limit",
+    "quote rules",
+    "formal bid limit",
+    "who approves",
+    "co-op rules"
+   ],
+   "notes": "The purchasing site refused the page, so no limits were read. No policy or manual turned up in searches.",
+   "document_has_personal_details": false,
+   "exact_quotes": [],
+   "save_by_hand": [
+    {
+     "link": "https://www.douglascountypurchasing.org/frequently-asked-questions/70-q-what-is-the-purchasing-process-for-the-douglas-county-purchasing-department",
+     "reason": "site refused the page here; open it in a browser"
+    },
+    {
+     "link": "https://www.douglascountypurchasing.org/frequently-asked-questions/74-what-information-do-i-need-to-submit-a-bid",
+     "reason": "site refused the page here; open it in a browser"
+    }
+   ]
+  }
+ ],
+ "coop_memberships": [],
+ "documents": [
+  {
+   "agency": "Douglas County",
+   "document": "Purchasing process page, Douglas County Purchasing Department",
+   "date": "",
+   "link": "https://www.douglascountypurchasing.org/frequently-asked-questions/70-q-what-is-the-purchasing-process-for-the-douglas-county-purchasing-department",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Site refused the page here; open it in a browser",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Douglas County",
+   "document": "What information do I need to submit a bid",
+   "date": "",
+   "link": "https://www.douglascountypurchasing.org/frequently-asked-questions/74-what-information-do-i-need-to-submit-a-bid",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Site refused the page here; open it in a browser",
+   "personal_details": "None seen in the parts read"
+  }
+ ]
+}

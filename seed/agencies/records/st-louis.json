@@ -1,0 +1,546 @@
+{
+ "metro": "St. Louis",
+ "agencies": [
+  {
+   "id": "gov_mo_st-louis-county",
+   "name": "Saint Louis County",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "MO",
+    "kind": "county",
+    "county": "Saint Louis",
+    "metro": "St. Louis",
+    "people": 992929
+   },
+   "local": {
+    "status": "not_found",
+    "read_on": null,
+    "looked_on": "2026-12-25",
+    "found": "The county has posted a draft of its procurement code, chapter 107. Its site couldn't be read."
+   },
+   "limits": [
+    {
+     "amount": "Up to $12,000",
+     "from": 0,
+     "needs": "No state bid",
+     "set_by": [
+      "state"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $12,000",
+     "from": 12000,
+     "needs": "A formal bid",
+     "set_by": [
+      "state"
+     ],
+     "approver": null
+    }
+   ],
+   "local_rules": [],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 47980",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "BuyBoard National",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the BuyBoard National member list",
+       "url": "https://app.buyboard.com/Reports/CurrentCustomers_National.pdf",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "HGACBuy",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the HGACBuy member list",
+       "url": "https://www.hgacbuy.org",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "Choice Partners",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Choice Partners member table",
+       "url": "https://www.choicepartners.org/view-members/",
+       "as_of": "2026-11-14"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Its purchasing page",
+     "url": "https://stlouiscountymo.gov/st-louis-county-government/county-executive/procurement-code-section-107/draft-procurement-code/chapter-107-draft/",
+     "dated": null,
+     "saved_as": null,
+     "read": "not_opened"
+    }
+   ],
+   "waiting": null,
+   "notes": [],
+   "missing": [
+    "Saint Louis County's purchasing page. The county has posted a draft of its procurement code, chapter 107. Its site couldn't be read.",
+    "Purchasing policy or manual",
+    "Court or board orders on purchasing",
+    "Who can sign and approve, by amount",
+    "The vote or agreement to use each co-op",
+    "Rules for spending federal grants",
+    "Purchasing card policy"
+   ],
+   "law": {
+    "as": "MO county",
+    "state": {
+     "more": [],
+     "not": [
+      "route:mok-jackson"
+     ]
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_mo_st-charles-county",
+   "name": "Saint Charles County",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "MO",
+    "kind": "county",
+    "county": "Saint Charles",
+    "metro": "St. Louis",
+    "people": 423726
+   },
+   "local": {
+    "status": "not_found",
+    "read_on": null,
+    "looked_on": "2026-12-25",
+    "found": "The rules appear to be in the county's code, which hasn't been read."
+   },
+   "limits": [
+    {
+     "amount": "Up to $12,000",
+     "from": 0,
+     "needs": "No state bid",
+     "set_by": [
+      "state"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $12,000",
+     "from": 12000,
+     "needs": "A formal bid",
+     "set_by": [
+      "state"
+     ],
+     "approver": null
+    }
+   ],
+   "local_rules": [],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 17994",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "BuyBoard National",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the BuyBoard National member list",
+       "url": "https://app.buyboard.com/Reports/CurrentCustomers_National.pdf",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Its purchasing page",
+     "url": "https://ecode360.com/27751441",
+     "dated": null,
+     "saved_as": null,
+     "read": "not_opened"
+    }
+   ],
+   "waiting": null,
+   "notes": [],
+   "missing": [
+    "Saint Charles County's purchasing page. The rules appear to be in the county's code, which hasn't been read.",
+    "Purchasing policy or manual",
+    "Court or board orders on purchasing",
+    "Who can sign and approve, by amount",
+    "The vote or agreement to use each co-op",
+    "Rules for spending federal grants",
+    "Purchasing card policy"
+   ],
+   "law": {
+    "as": "MO county",
+    "state": {
+     "more": [],
+     "not": [
+      "route:mok-jackson"
+     ]
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_mo_st-louis",
+   "name": "City of Saint Louis",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "MO",
+    "kind": "municipality",
+    "county": "Saint Louis City",
+    "metro": "St. Louis",
+    "people": 279695
+   },
+   "local": {
+    "status": "not_found",
+    "read_on": null,
+    "looked_on": "2026-12-25",
+    "found": "City departments make purchases under $500 themselves, and the Supply Commissioner's office buys the rest. The city's pages give no quote or bid limit. The rules are in the city charter, article XV, and the city code, title 5."
+   },
+   "limits": [
+    {
+     "amount": "Any amount",
+     "from": 0,
+     "needs": "Not on file: ask purchasing",
+     "set_by": [],
+     "approver": null
+    }
+   ],
+   "local_rules": [],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 17735",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Its purchasing page",
+     "url": "https://www.stlouis-mo.gov/government/departments/supply/Office-of-the-Supply-Commissioner.cfm",
+     "dated": null,
+     "saved_as": "research/documents/st-louis/city-of-st-louis-about-the-office-of-the-supply-commissioner.html",
+     "read": "not_opened"
+    }
+   ],
+   "waiting": null,
+   "notes": [],
+   "missing": [
+    "City of Saint Louis's purchasing page. City departments make purchases under $500 themselves, and the Supply Commissioner's office buys the rest. The city's pages give no quote or bid limit. The rules are in the city charter, article XV, and the city code, title 5.",
+    "Purchasing policy or manual",
+    "City code and charter on purchasing",
+    "Who can sign and approve, by amount",
+    "The vote or agreement to use each co-op",
+    "Rules for spending federal grants",
+    "Purchasing card policy"
+   ],
+   "law": {
+    "as": "MO municipality",
+    "state": {
+     "more": [],
+     "not": [
+      "route:moc-big-project"
+     ]
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_mo_bi-state-development",
+   "name": "Bi-State Development Agency",
+   "also_called": [
+    "Bi State Development",
+    "Bi-State Development Agency (Metro Transit)",
+    "Bi-State Development"
+   ],
+   "jurisdiction": {
+    "state": "MO",
+    "kind": "special_district",
+    "county": "Saint Louis City",
+    "metro": "St. Louis",
+    "people": null
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-26",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Up to $500,000",
+     "from": 0,
+     "needs": "Not on file: ask purchasing",
+     "set_by": [],
+     "approver": "President and chief executive"
+    },
+    {
+     "amount": "Over $500,000",
+     "from": 500000,
+     "needs": "Not on file: ask purchasing",
+     "set_by": [],
+     "approver": "Board of Commissioners"
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:bsd-ceo",
+     "topic": "approve",
+     "text": "The president and chief executive approves competitive bid purchases, if the term is five years or less and the money is in the budget.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "President and chief executive",
+     "quote": "The President and CEO may approve competitive bid purchases and smaller negotiated and non-competitive ones, if the term is five years or less and the money is in the budget.",
+     "cite": null,
+     "url": "https://www.bistatedev.org/wp-content/uploads/Chapter-50-Purchasing-REVISED-CLEAN-06-24-22.pdf",
+     "read": "once"
+    },
+    {
+     "id": "policy:bsd-board",
+     "topic": "approve",
+     "text": "The Board of Commissioners approves negotiated purchases over $500,000, and purchases over $100,000 made without competition.",
+     "from": 500000,
+     "above": true,
+     "quotes": null,
+     "approver": "Board of Commissioners",
+     "quote": "The Board of Commissioners shall approve the following procurements: a. Competitive Negotiation Procurements which exceed $500,000",
+     "cite": null,
+     "url": "https://www.bistatedev.org/wp-content/uploads/Chapter-50-Purchasing-REVISED-CLEAN-06-24-22.pdf",
+     "read": "checked"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 135553",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Bi-State Development Board Policies, chapter 50, Purchasing",
+     "url": "https://www.bistatedev.org/wp-content/uploads/Chapter-50-Purchasing-REVISED-CLEAN-06-24-22.pdf",
+     "dated": "June 24, 2022",
+     "saved_as": "research/documents/st-louis/bi-state-development-agency-metro-transit-collected-board-policies-chapter-50-purchasing.pdf",
+     "read": "once"
+    }
+   ],
+   "waiting": null,
+   "notes": [
+    "The agency serves Missouri and Illinois."
+   ],
+   "missing": [
+    "Quote and bid amounts. The policy sets none.",
+    "Whether the agency can use co-ops."
+   ],
+   "law": {
+    "as": "MO special_district",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_mo_st-louis-public-schools",
+   "name": "Saint Louis Public Schools",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "MO",
+    "kind": "school_district",
+    "county": "Saint Louis City",
+    "metro": "St. Louis",
+    "people": null
+   },
+   "local": {
+    "status": "not_found",
+    "read_on": null,
+    "looked_on": "2026-12-25",
+    "found": "The district has an October 2025 procurement manual. The file no longer opens at its address."
+   },
+   "limits": [
+    {
+     "amount": "Any amount",
+     "from": 0,
+     "needs": "Not on file: ask purchasing",
+     "set_by": [],
+     "approver": null
+    }
+   ],
+   "local_rules": [],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 67231",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "BuyBoard National",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the BuyBoard National member list",
+       "url": "https://app.buyboard.com/Reports/CurrentCustomers_National.pdf",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "Choice Partners",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Choice Partners member table",
+       "url": "https://www.choicepartners.org/view-members/",
+       "as_of": "2026-11-14"
+      }
+     }
+    },
+    {
+     "name": "1GPA",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the 1GPA member list, an old copy",
+       "url": "https://1gpa.org/about-us/faq/",
+       "as_of": "2023-08-28"
+      }
+     }
+    },
+    {
+     "name": "E&I Cooperative Services",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the E&I member directory",
+       "url": "https://www.eandi.org/member-center/member-locator/",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Its purchasing page",
+     "url": "https://www.slps.org/cms/lib/MO01001157/Centricity/Domain/101/Procurement%20Manual_10_20_2025_2.pdf",
+     "dated": null,
+     "saved_as": null,
+     "read": "not_opened"
+    }
+   ],
+   "waiting": null,
+   "notes": [],
+   "missing": [
+    "Saint Louis Public Schools's purchasing page. The district has an October 2025 procurement manual. The file no longer opens at its address.",
+    "Board policy on purchasing",
+    "Purchasing policy or manual",
+    "Who can sign and approve, by amount",
+    "The vote or agreement to use each co-op",
+    "Rules for spending federal grants",
+    "Purchasing card policy"
+   ],
+   "law": {
+    "as": "MO school_district",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,642 @@
+{
+ "metro": "Kansas City",
+ "read_date": "2026-12-26",
+ "federal_and_state": [
+  {
+   "layer": "Federal",
+   "covers": "No quotes needed",
+   "rule": "$15,000 or less. An agency may certify its own limit up to $50,000 each year, in writing, if it meets the rule's conditions and state or local law allows it.",
+   "citation": "2 CFR 200.320(a)(1); amount from FAR 2.101, effective October 1, 2025",
+   "link": "https://www.law.cornell.edu/cfr/text/2/200.320"
+  },
+  {
+   "layer": "Federal",
+   "covers": "Quotes",
+   "rule": "Above $15,000 to $350,000: price or rate quotes from an adequate number of qualified sources",
+   "citation": "2 CFR 200.320(a)(2); amount from FAR 2.101",
+   "link": "https://www.federalregister.gov/documents/2025/08/27/2025-16412/"
+  },
+  {
+   "layer": "Federal",
+   "covers": "Formal",
+   "rule": "Above $350,000: public notice and formal competition",
+   "citation": "2 CFR 200.320(b)",
+   "link": "https://www.law.cornell.edu/cfr/text/2/200.320"
+  },
+  {
+   "layer": "Federal",
+   "covers": "Contracts already in place",
+   "rule": "Agencies are encouraged to use intergovernmental and inter-entity agreements, and documented use of them meets the federal competition rules",
+   "citation": "2 CFR 200.318(e)",
+   "link": "https://www.law.cornell.edu/cfr/text/2/200.318"
+  },
+  {
+   "layer": "Federal",
+   "covers": "When it applies",
+   "rule": "Only when the purchase uses federal grant money, including money passed through a state. The agency follows its own written rules and the federal ones, so the stricter line decides.",
+   "citation": "2 CFR 200.318(a)",
+   "link": "https://www.law.cornell.edu/cfr/text/2/200.318"
+  },
+  {
+   "layer": "Missouri",
+   "covers": "Cities",
+   "rule": "No state dollar limit for goods and services was found. Charter and ordinance decide.",
+   "citation": "Rules page, researched November 13, 2026",
+   "link": "https://agora.ethoslabs.us/rules/mo"
+  },
+  {
+   "layer": "Missouri",
+   "covers": "Counties",
+   "rule": "Bids are not needed for purchases of $12,000 or less from one vendor in any 90 days. Above that, bids are required.",
+   "citation": "RSMo 50.660, in force August 28, 2021",
+   "link": "https://revisor.mo.gov/main/OneSection.aspx?section=50.660"
+  },
+  {
+   "layer": "Missouri",
+   "covers": "Jackson County",
+   "rule": "Purchases above $25,000 need bids.",
+   "citation": "RSMo 67.2555, in force August 28, 2007",
+   "link": "https://revisor.mo.gov/main/OneSection.aspx?section=67.2555"
+  },
+  {
+   "layer": "Missouri",
+   "covers": "School districts",
+   "rule": "No state limit for goods and services was found. Construction that may exceed $50,000 needs advertised sealed bids.",
+   "citation": "RSMo 177.086; read December 26, 2026",
+   "link": "https://revisor.mo.gov/main/OneSection.aspx?section=177.086"
+  },
+  {
+   "layer": "Missouri",
+   "covers": "Local governments",
+   "rule": "May take part in state cooperative purchasing when the state permits it.",
+   "citation": "RSMo 34.046 and 67.360; read December 26, 2026",
+   "link": "https://revisor.mo.gov/main/OneSection.aspx?section=34.046"
+  },
+  {
+   "layer": "Missouri",
+   "covers": "To check in the state record",
+   "rule": "The law does not settle whether charter counties may replace the $12,000 limit.",
+   "citation": "Read December 26, 2026",
+   "link": "https://agora.ethoslabs.us/rules/mo"
+  },
+  {
+   "layer": "Missouri",
+   "covers": "To check in the state record",
+   "rule": "RSMo 229.050 still asks for advertising of county road work above $500, which conflicts with the $12,000 rule.",
+   "citation": "Read December 26, 2026",
+   "link": "https://agora.ethoslabs.us/rules/mo"
+  },
+  {
+   "layer": "Kansas",
+   "covers": "Cities",
+   "rule": "No state dollar limit for goods was found. The city code decides. Public improvements above $2,000 need sealed proposals in first-class cities, unless a charter ordinance changes it.",
+   "citation": "K.S.A. 13-1017; read December 25, 2026",
+   "link": "https://ksrevisor.gov/statutes/chapters/ch13/013_010_0017.html"
+  },
+  {
+   "layer": "Kansas",
+   "covers": "Counties with a purchasing officer",
+   "rule": "Competitive bids start at $2,000. Three bids are needed when reasonably possible.",
+   "citation": "K.S.A. 19-260b; read December 25, 2026",
+   "link": "https://ksrevisor.gov/statutes/chapters/ch19/019_002_0060b.html"
+  },
+  {
+   "layer": "Kansas",
+   "covers": "School districts",
+   "rule": "Sealed proposals are required above $20,000 for goods and construction. Services are exempt at any price.",
+   "citation": "K.S.A. 72-1151; read December 26, 2026",
+   "link": "https://ksrevisor.gov/statutes/chapters/ch72/072_011_0051.html"
+  },
+  {
+   "layer": "Kansas",
+   "covers": "Counties",
+   "rule": "Buildings, bridges and similar work above $100,000 must be publicly bid.",
+   "citation": "K.S.A. 19-214, as changed July 1, 2026",
+   "link": "https://ksrevisor.gov/statutes/chapters/ch19/019_002_0014.html"
+  },
+  {
+   "layer": "Kansas",
+   "covers": "School districts",
+   "rule": "May buy goods under federal, national or other state contracts arranged by a government body if the vendor honors the prices. Board approval is needed above $20,000.",
+   "citation": "K.S.A. 72-1151(b)(9); read December 26, 2026",
+   "link": "https://ksrevisor.gov/statutes/chapters/ch72/072_011_0051.html"
+  },
+  {
+   "layer": "Kansas",
+   "covers": "To check in the state record",
+   "rule": "The $2,000 county limit is very low and old. Large counties may have replaced it by charter resolution, which was not checked.",
+   "citation": "Read December 26, 2026",
+   "link": "https://agora.ethoslabs.us/rules/ks"
+  },
+  {
+   "layer": "Kansas",
+   "covers": "To check in the state record",
+   "rule": "The rules page relies on a vendor flyer for the point that cities and counties may use the Interlocal Cooperation Act for joint buying.",
+   "citation": "Read December 26, 2026",
+   "link": "https://agora.ethoslabs.us/rules/ks"
+  },
+  {
+   "layer": "Kansas",
+   "covers": "To check in the state record",
+   "rule": "The $20,000 school limit was still in place on the rules page. A 2025 bill to raise it to $50,000 died.",
+   "citation": "Read December 26, 2026",
+   "link": "https://agora.ethoslabs.us/rules/ks"
+  }
+ ],
+ "agencies": [
+  {
+   "metro": "Kansas City",
+   "agency": "City of Kansas City, Missouri",
+   "type": "city",
+   "county": "Jackson, Clay, Platte, Cass (MO)",
+   "completeness": "Partial",
+   "contracts_it_can_use": "Co-op agreements fall under the same dollar and term limits as other contracts (section 3-41). No other co-op rule was seen.",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": null,
+   "no_quote_rule": "Not found",
+   "quote_rule": "Not found",
+   "formal_bid_starts_at": null,
+   "formal_rule": "Not found",
+   "elected_or_board_approval_above": 400000,
+   "who_approves": "Section 3-41: without council approval, directors may sign up to $1,000,000 for construction, $50,000 for sole source professional services and $400,000 for all other contracts. The city manager and procurement manager may sign up to $1,000,000 for construction and goods and $400,000 for other services. Sole source professional services over $50,000 and up to $400,000 need notice to the council, and four objections send it to a vote.",
+   "exceptions": "Not found",
+   "local_preference": "Not found",
+   "local_document_on_federal_money": "Not found",
+   "state_rule": "Missouri sets no dollar limit for city goods and services. Charter and ordinance decide. State cooperative contracts are open to members of the state program (RSMo 34.046). No state law was found that lets a local government use another government's contract on its own.",
+   "which_rule_decides_local_money": "Not settled: the local formal limit was not found, and it is the rule that decides.",
+   "with_federal_grant_money": "Can't be worked out until the local limits are found. Federal lines: quotes above $15,000, formal above $350,000.",
+   "document_title": "Ordinance 230652, amending Chapter 3 of the Code, Article I, City Contracting Processes",
+   "document_number": "230652",
+   "effective_or_revision_date": "2023-08-03",
+   "source_link": "https://clerk.kcmo.gov/LegislationDetail.aspx?ID=6306332&GUID=C80B9E48-F755-44EC-857C-AB7BD943B458&Options=&Search=&FullText=1",
+   "read_date": "2026-12-26",
+   "pages_cited": "web page",
+   "not_confirmed": [
+    "no-quote limit",
+    "quote rules",
+    "formal bid limit"
+   ],
+   "notes": "The council line comes from the 2023 ordinance; the current code was not opened, so later changes are possible. The quote and formal bid limits were not found. The Procurement FAQ gives none; it lists minority and women business goals above $160,000 a year for non-construction and above $300,000 for construction.",
+   "document_has_personal_details": false,
+   "exact_quotes": [
+    {
+     "topic": "Who approves",
+     "section": "3-41(a)(1)",
+     "page": "web page",
+     "text": "$400,000.00 for all other contracts",
+     "link": "https://clerk.kcmo.gov/LegislationDetail.aspx?ID=6306332&GUID=C80B9E48-F755-44EC-857C-AB7BD943B458&Options=&Search=&FullText=1"
+    }
+   ],
+   "save_by_hand": []
+  },
+  {
+   "metro": "Kansas City",
+   "agency": "Jackson County, Missouri",
+   "type": "county",
+   "county": "Jackson (MO)",
+   "completeness": "Complete",
+   "contracts_it_can_use": "May buy from another government when its price is below a private vendor's quote (1030.2). May use federal, state or local fixed-price contracts when they beat local market prices (1030.4). Over $25,000 these need Legislature approval.",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": 5000,
+   "no_quote_rule": "$5,000 or less needs no competitive bidding.",
+   "quote_rule": "Over $5,000 up to $25,000: informal bids, at least three.",
+   "formal_bid_starts_at": 25000,
+   "formal_rule": "Formal bids when the estimated cost exceeds $25,000.",
+   "elected_or_board_approval_above": null,
+   "who_approves": "Buys made without bidding under sections 1030.1, 1030.2, 1030.4 and 1030.6 need County Legislature approval above $25,000. Section 1055 calls for a majority vote of the Legislature; what that section covers was not confirmed.",
+   "exceptions": "Not found",
+   "local_preference": "When all else is equal, a bidder based in Jackson County is preferred. A nearby local bidder gets a secondary preference.",
+   "local_document_on_federal_money": "Not found",
+   "state_rule": "Bids are required above $12,000 from one vendor in any 90 days. Jackson County has its own $25,000 rule, and it is not settled whether charter counties may set another limit. State cooperative contracts are open to members of the state program (RSMo 34.046). No state law was found that lets a local government use another government's contract on its own.",
+   "which_rule_decides_local_money": "Local rule: formal at about $25,000. Counties must bid above $12,000. Jackson County has a $25,000 rule, and charter counties may differ.",
+   "with_federal_grant_money": "Quotes above $5,000: the local rule is stricter than the federal $15,000. Formal at about $25,000: stricter than the federal $350,000.",
+   "document_title": "Jackson County Code, Chapter 10 Purchasing",
+   "document_number": "Chapter 10",
+   "effective_or_revision_date": "July 10, 2024",
+   "source_link": "https://jacksongov.org/files/sharedassets/public/v/1/our-county/county-code/10-purchasing-7-10-24.pdf",
+   "read_date": "2026-12-26",
+   "pages_cited": "4, 5, 10, 9",
+   "not_confirmed": [
+    "Legislature's line for bid contracts",
+    "federal grant limits"
+   ],
+   "notes": "",
+   "document_has_personal_details": false,
+   "exact_quotes": [
+    {
+     "topic": "No-quote limit",
+     "section": "1030.5",
+     "page": "4",
+     "text": "Competitive bidding shall not be required on any purchase in the amount of five thousand dollars ($5,000) or less",
+     "link": "https://jacksongov.org/files/sharedassets/public/v/1/our-county/county-code/10-purchasing-7-10-24.pdf"
+    },
+    {
+     "topic": "Quotes",
+     "section": "1040.2",
+     "page": "5",
+     "text": "At least three (3) competitive bids shall be obtained.",
+     "link": "https://jacksongov.org/files/sharedassets/public/v/1/our-county/county-code/10-purchasing-7-10-24.pdf"
+    },
+    {
+     "topic": "Formal bid",
+     "section": "1050",
+     "page": "5",
+     "text": "when the estimated cost exceeds twenty-five thousand dollars ($25,000)",
+     "link": "https://jacksongov.org/files/sharedassets/public/v/1/our-county/county-code/10-purchasing-7-10-24.pdf"
+    },
+    {
+     "topic": "Who approves",
+     "section": "1055",
+     "page": "10",
+     "text": "affirmative vote of a majority of the members of the County Legislature.",
+     "link": "https://jacksongov.org/files/sharedassets/public/v/1/our-county/county-code/10-purchasing-7-10-24.pdf"
+    },
+    {
+     "topic": "Co-ops and other governments' contracts",
+     "section": "1030.4",
+     "page": "4",
+     "text": "more advantageous to the County than local market prices for like items.",
+     "link": "https://jacksongov.org/files/sharedassets/public/v/1/our-county/county-code/10-purchasing-7-10-24.pdf"
+    },
+    {
+     "topic": "Local preference",
+     "section": "1054.6(l)",
+     "page": "9",
+     "text": "A bidder domiciled in Jackson County",
+     "link": "https://jacksongov.org/files/sharedassets/public/v/1/our-county/county-code/10-purchasing-7-10-24.pdf"
+    }
+   ],
+   "save_by_hand": []
+  },
+  {
+   "metro": "Kansas City",
+   "agency": "Johnson County, Kansas",
+   "type": "county",
+   "county": "Johnson (KS)",
+   "completeness": "Rules not found",
+   "contracts_it_can_use": "Not found",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": null,
+   "no_quote_rule": "Not found",
+   "quote_rule": "Not found",
+   "formal_bid_starts_at": null,
+   "formal_rule": "Not found",
+   "elected_or_board_approval_above": null,
+   "who_approves": "Not found",
+   "exceptions": "Not found",
+   "local_preference": "Not found",
+   "local_document_on_federal_money": "Not found",
+   "state_rule": "Counties with a purchasing officer must take competitive bids from $2,000. No limit was found for other counties. Joint buying rests on the Interlocal Cooperation Act (K.S.A. 12-2901).",
+   "which_rule_decides_local_money": "Not settled: the local formal limit was not found, and it is the rule that decides.",
+   "with_federal_grant_money": "Can't be worked out until the local limits are found. Federal lines: quotes above $15,000, formal above $350,000.",
+   "document_title": "Administrative Policies and Procedures",
+   "document_number": "",
+   "effective_or_revision_date": "",
+   "source_link": "https://public.powerdms.com/JohnsonCDC/tree",
+   "read_date": "2026-12-26",
+   "pages_cited": "",
+   "not_confirmed": [
+    "no-quote limit",
+    "quote rules",
+    "formal bid limit",
+    "who approves",
+    "co-op rules"
+   ],
+   "notes": "The county's purchasing page was opened. It gives no limits and points to two documents. The site bars automated reading of the Supplier Manual, so it must be saved by hand.",
+   "document_has_personal_details": false,
+   "exact_quotes": [],
+   "save_by_hand": [
+    {
+     "link": "https://www.jocogov.org/sites/default/files/files/2021-11/Supplier-Manual-05-20-21.pdf",
+     "reason": "the site bars automated reading of this file"
+    }
+   ]
+  },
+  {
+   "metro": "Kansas City",
+   "agency": "Kansas City Public Schools",
+   "type": "school district",
+   "county": "Jackson (MO)",
+   "completeness": "Rules not found",
+   "contracts_it_can_use": "Not found",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": null,
+   "no_quote_rule": "Not found",
+   "quote_rule": "Not found",
+   "formal_bid_starts_at": null,
+   "formal_rule": "Not found",
+   "elected_or_board_approval_above": null,
+   "who_approves": "Not found",
+   "exceptions": "Not found",
+   "local_preference": "Not found",
+   "local_document_on_federal_money": "Not found",
+   "state_rule": "Missouri sets no dollar limit for school goods and services. Board policy decides. Construction above $50,000 needs sealed bids. State cooperative contracts are open to members of the state program (RSMo 34.046). No state law was found that lets a local government use another government's contract on its own.",
+   "which_rule_decides_local_money": "Not settled: the local formal limit was not found, and it is the rule that decides.",
+   "with_federal_grant_money": "Can't be worked out until the local limits are found. Federal lines: quotes above $15,000, formal above $350,000.",
+   "document_title": "",
+   "document_number": "",
+   "effective_or_revision_date": "",
+   "source_link": "",
+   "read_date": "2026-12-26",
+   "pages_cited": "",
+   "not_confirmed": [
+    "no-quote limit",
+    "quote rules",
+    "formal bid limit",
+    "who approves",
+    "co-op rules",
+    "governing document"
+   ],
+   "notes": "The district's purchasing page was opened. Only its title came through, with no limits and no policy link. North Kansas City Schools was not searched.",
+   "document_has_personal_details": false,
+   "exact_quotes": [],
+   "save_by_hand": []
+  },
+  {
+   "metro": "Kansas City",
+   "agency": "Kansas City Area Transportation Authority",
+   "type": "transit",
+   "county": "Jackson (MO)",
+   "completeness": "Rules not found",
+   "contracts_it_can_use": "Not found",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": null,
+   "no_quote_rule": "Not found",
+   "quote_rule": "Not found",
+   "formal_bid_starts_at": null,
+   "formal_rule": "Not found",
+   "elected_or_board_approval_above": null,
+   "who_approves": "Not found",
+   "exceptions": "Not found",
+   "local_preference": "Not found",
+   "local_document_on_federal_money": "Not found",
+   "state_rule": "The Missouri rules page does not cover this kind of agency, so its state bid limit was not checked.",
+   "which_rule_decides_local_money": "Not settled: the local formal limit was not found, and it is the rule that decides.",
+   "with_federal_grant_money": "Can't be worked out until the local limits are found. Federal lines: quotes above $15,000, formal above $350,000.",
+   "document_title": "",
+   "document_number": "",
+   "effective_or_revision_date": "",
+   "source_link": "",
+   "read_date": "2026-12-26",
+   "pages_cited": "",
+   "not_confirmed": [
+    "no-quote limit",
+    "quote rules",
+    "formal bid limit",
+    "who approves",
+    "co-op rules",
+    "governing document"
+   ],
+   "notes": "No procurement policy or manual showed in two searches. The old procurement page now redirects to a new site, which was not opened.",
+   "document_has_personal_details": false,
+   "exact_quotes": [],
+   "save_by_hand": []
+  }
+ ],
+ "coop_memberships": [],
+ "documents": [
+  {
+   "agency": "City of Kansas City, Missouri",
+   "document": "Ordinance 230652, amending Chapter 3 of the Code, Article I, City Contracting Processes",
+   "date": "2023-08-03",
+   "link": "https://clerk.kcmo.gov/LegislationDetail.aspx?ID=6306332&GUID=C80B9E48-F755-44EC-857C-AB7BD943B458&Options=&Search=&FullText=1",
+   "kind": "Web page",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Kansas City, Missouri",
+   "document": "Procurement Frequently Asked Questions",
+   "date": "",
+   "link": "https://kcmo.gov/city-hall/departments/general-services/procurement-services/procurement-frequently-asked-questions",
+   "kind": "Web page",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Kansas City, Missouri",
+   "document": "Procurement Services",
+   "date": "",
+   "link": "https://www.kcmo.gov/city-hall/departments/general-services/procurement-services",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Kansas City, Missouri",
+   "document": "Supplier (Vendor Bidding) Solicitation Process",
+   "date": "",
+   "link": "https://www.kcmo.gov/city-hall/departments/general-services/procurement-services/supplier-vendor-bidding-solicitation-process",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Kansas City, Missouri",
+   "document": "Bids and Solicitation Information",
+   "date": "",
+   "link": "https://www.kcmo.gov/city-hall/departments/general-services/bids",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Kansas City, Missouri",
+   "document": "Work with the City guide",
+   "date": "",
+   "link": "https://bizcare.kcmo.gov/workwithcityguide",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Found by search, not read. The site's reader rules were not checked",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Kansas City, Missouri",
+   "document": "What the city buys",
+   "date": "",
+   "link": "https://bizcare.kcmo.gov/whatthecitybuys",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Found by search, not read. The site's reader rules were not checked",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Kansas City, Missouri",
+   "document": "City document 12686 (title not shown by the search)",
+   "date": "",
+   "link": "https://kcmo.gov/home/showpublisheddocument/12686/638485081203900000",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Kansas City, Missouri",
+   "document": "City document 13021 (title not shown by the search)",
+   "date": "",
+   "link": "https://kcmo.gov/home/showpublisheddocument/13021/638551751544830000",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Kansas City, Missouri",
+   "document": "City document 5768 (title not shown by the search)",
+   "date": "",
+   "link": "https://kcmo.gov/home/showpublisheddocument/5768/637356732876430000",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Kansas City, Missouri",
+   "document": "Finance, Governance and Public Safety Committee agenda (weak: agenda, not policy)",
+   "date": "",
+   "link": "https://clerk.kcmo.gov/View.ashx?GUID=7995A3CA-EE40-457F-80B8-D47485990D89&ID=1204416&M=PA",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Kansas City, Missouri",
+   "document": "Kansas City Police Department fiscal procedures PI 21-03 (weak: police department only)",
+   "date": "2021",
+   "link": "https://kcpolice.org/media/3249/pi-21-03-fiscal-procedures-2221.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Save by hand. Found by search, not read. The site's reader rules were not checked",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Kansas City, Missouri",
+   "document": "File 230652, document copy",
+   "date": "2023",
+   "link": "https://clerk.kcmo.gov/View.ashx?GUID=FE9E8830-EE2B-45A8-A792-7B8187B95BEC&ID=12210937&M=F",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Jackson County, Missouri",
+   "document": "Jackson County Code, Chapter 10 Purchasing",
+   "date": "July 10, 2024",
+   "link": "https://jacksongov.org/files/sharedassets/public/v/1/our-county/county-code/10-purchasing-7-10-24.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Jackson County, Missouri",
+   "document": "Doing Business With Jackson County",
+   "date": "",
+   "link": "https://www.jacksongov.org/Government/Departments/Finance-Purchasing/Doing-Business-With-Jackson-County",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Johnson County, Kansas",
+   "document": "Administrative Policies and Procedures",
+   "date": "",
+   "link": "https://public.powerdms.com/JohnsonCDC/tree",
+   "kind": "Web page",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Johnson County, Kansas",
+   "document": "Purchasing for the County",
+   "date": "",
+   "link": "https://www.jocogov.org/department/financial-management-and-administration/purchasing-county",
+   "kind": "Web page",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Johnson County, Kansas",
+   "document": "Supplier Manual for Equipment, Supplies and Services",
+   "date": "2021-05-20",
+   "link": "https://www.jocogov.org/sites/default/files/files/2021-11/Supplier-Manual-05-20-21.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Save by hand. The site bars automated reading of this file",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Johnson County, Kansas",
+   "document": "Terms and Conditions",
+   "date": "",
+   "link": "https://www.jocogov.org/department/financial-management-and-administration/purchasing-county/terms-and-conditions",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Found by search, not read. The site limits automated reading in places",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Johnson County, Kansas",
+   "document": "Johnson County policy on selecting design firms, copy in a Lawrence agenda",
+   "date": "2008-09-19",
+   "link": "https://assets.lawrenceks.org/agendas/cc/2009/08-25-09/08-25-09h/qbs_administrative_pol_and_proc_9-19-08_johnson_county.html",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Found by search, not read. The site's reader rules were not checked",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Kansas City Public Schools",
+   "document": "Purchasing page (no rules came through)",
+   "date": "",
+   "link": "https://www.kcpublicschools.org/about/departments/business-finance/purchasing",
+   "kind": "Web page",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Kansas City Public Schools",
+   "document": "Page 792 on the district site (title not shown)",
+   "date": "",
+   "link": "https://www.kcpublicschools.org/fs/pages/792",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Kansas City Area Transportation Authority",
+   "document": "Business and procurement",
+   "date": "",
+   "link": "https://ridekc.org/kcata/business-procurement/",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Found by search, not read. The site's reader rules were not checked",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Kansas City Area Transportation Authority",
+   "document": "Doing Business with KCATA (old site)",
+   "date": "",
+   "link": "https://kcata.org/about_kcata/content/category/doing_business_with_kcata",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Kansas City Area Transportation Authority",
+   "document": "Standard Terms and Conditions, Micro Purchase",
+   "date": "",
+   "link": "https://contact.kcata.org/documents/procurement/KCATA_Standard_Terms_and_Conditions_Micro_Purchase.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Save by hand. Found by search, not read. The site's reader rules were not checked",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Kansas City Area Transportation Authority",
+   "document": "Unsolicited Proposal Policy",
+   "date": "2017",
+   "link": "https://contact.kcata.org/documents/uploads/2017UnsolicitedProposalPolicy.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Save by hand. Found by search, not read. The site's reader rules were not checked",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Kansas City Area Transportation Authority",
+   "document": "KCATA DBE Program",
+   "date": "",
+   "link": "https://www.kcata.org/documents/uploads/KCATA1827DBEProgram.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  }
+ ]
+}

@@ -1,0 +1,1779 @@
+
+<!doctype html>
+<!--[if IE 9]>    <html class="no-js ie9 oldie" lang="en"> <![endif]-->
+<!--[if (gt IE 9)]><!-->
+<html lang="en" class="not-rich-text-editor">
+    <!--<![endif]-->
+    <head>
+        
+
+
+
+
+    <meta charset="utf-8">
+
+    <title>Chapter-View</title>
+
+
+
+
+
+
+
+    <!-- General purpose 16x16 .ico shortcut icon -->
+    <link rel="icon" href="/assets/img/icon/favicon.ico">
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- Use highest compatibility mode -->
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0">
+
+<!-- http://t.co/dKP3o1e -->
+<meta name="HandheldFriendly" content="True">
+<!-- for Blackberry, AvantGo -->
+<meta name="MobileOptimized" content="320">
+
+
+
+        <link href="https://fonts.googleapis.com/css?family=Source+Sans+Pro:100,200,300,400,500,600,700,800,900,100i,200i,300i,400i,500i,600i,700i,800i,900i" rel="stylesheet">
+        <link href="https://fonts.googleapis.com/css?family=Fira+Sans:100,200,300,400,500,600,700,800,900,100i,200i,300i,400i,500i,600i,700i,800i,900i" rel="stylesheet">
+        <link href="https://fonts.googleapis.com/css?family=Lato:100,200,300,400,500,600,700,800,900,100i,200i,300i,400i,500i,600i,700i,800i,900i" rel="stylesheet">
+
+<!-- jQueryUI Stylesheet -->
+<link rel="stylesheet" href="/assets/libs/jquery-ui/1.13.2/jquery-ui.min.css?v=2" type="text/css">
+
+<!-- Do not include the extension with cssPath -->
+<link href="/assets/css/app.min.css?v=1" rel="stylesheet">
+<link rel="stylesheet" href="/css/AuthoringUIExperience/sitecore-extra.css" type="text/css">
+
+    <!-- modernizr.com, feature detection -->
+    
+
+<link rel="stylesheet" href="/assets/css/custom.css" type="text/css">
+
+
+
+
+        
+    </head>
+    <body>
+
+        <div id="skip-to-content"><a href="#main-content">Skip to Main Content</a></div>
+        
+
+
+<nav class="utility-header "
+     aria-label="Utility Links">
+    <ul class="utility-header__menu">
+                    <li>
+
+
+
+
+    <div class="branding ">
+<a href ='http://www.ca.gov'>
+
+
+
+
+
+        <img style="height:28px;" class="icon" src="/assets/img/icons/cagov-logo-white.png" alt="CA.gov"/>
+
+<span class="sr-only">CA.gov</span>
+</a>    </div>
+
+</li>
+                    <li>
+        <div class="social-share">
+                <a href="#" class="social-share-facebook icon-facebook"><span class="social-share-label">Share via Facebook</span></a>
+                <a href="#" class="social-share-twitter-x icon-twitter-x"><span class="social-share-label">Share via X</span></a>
+                <a href="#" class="social-share-google-plus icon-google-plus"><span class="social-share-label">Share via Google+</span></a>
+                <a href="#" class="social-share-email icon-email"><span class="social-share-label">Share via Email</span></a>
+        </div>
+
+
+
+</li>
+                    <li>
+                        <button type="button" class="utility-header__drawer-toggle "
+                                aria-controls='translate' aria-haspopup = 'true' aria-expanded='false'>
+                            <span class='utlility-header_toggle-text'>Translate</span>
+                        </button>
+                    </li>
+    </ul>
+
+                <div id="translate" class="utility-header__drawer"><div>Translate this website to your preferred language:<br><div id="google_translate_element"></div></div></div>
+</nav>
+
+        <!-- Begin Content -->
+        
+
+
+
+
+
+
+
+    <nav class="navigation navigation--global " aria-label="Global Menu">
+
+        
+        <button id="navigation-global-toggle"
+                class="navigation__toggle "
+                type="button"
+                tabindex="0"
+                aria-controls="navigation__list-global"
+                aria-haspopup="true"
+                aria-expanded="false"
+                >
+                <span class="navigation__toggle-text"><span class="navigation__toggle-open">View All</span><span class="navigation__toggle-close">Close</span></span>
+                            <span class="navigation__toggle-hamburger"><span class="navigation__toggle-hamburger-inner"></span></span>
+                    </button>
+        <ul id="navigation__list-global" class="navigation__list" aria-labelledby="navigation-global-toggle" role="menubar" aria-orientation="horizontal" >
+                        <li class="navigation__item" role="menuitem">
+                            <a class="navigation__item-link"
+                               href="/"
+                               tabindex="0"
+                               >
+                                <span>Home</span>
+                            </a>
+                        </li>
+                        <li class="navigation__item" role="menuitem">
+                            <a class="navigation__item-link"
+                               href="/Services"
+                               tabindex="0"
+                               >
+                                <span>Services</span>
+                            </a>
+                        </li>
+                        <li class="navigation__item" role="menuitem">
+                            <button class="navigation__item-link"
+                                    type="button"
+                                    role="menuitem"
+                                    tabindex="0"
+                                    aria-controls="E6ED6841C803456E8383CF3FC4CC49C7-sub-nav"
+                                    aria-haspopup="true"
+                                    aria-expanded="false"
+                                    aria-label="Divisions &amp; Offices">
+                                Divisions &amp; Offices
+                                <span class="navigation__sub-nav-toggle"></span>
+                                <span class="icon-plus"></span><span class="icon-minus"></span>
+                                <span class="sr-only">Sub Menu Toggle</span>
+                            </button>
+
+                            <ul id="E6ED6841C803456E8383CF3FC4CC49C7-sub-nav" class="navigation__sub-nav" role="menu" aria-label="Divisions &amp; Offices">
+                                    <li class="navigation__sub-nav-item" role="menuitem">
+                                        <a class="navigation__sub-nav-item-link"
+                                           href="/BSC"
+                                           tabindex="-1"
+                                           >
+                                            Building Standards Commission
+                                        </a>
+                                    </li>
+                                    <li class="navigation__sub-nav-item" role="menuitem">
+                                        <a class="navigation__sub-nav-item-link"
+                                           href="/CCDA"
+                                           tabindex="-1"
+                                           >
+                                            California Commission on Disability Access
+                                        </a>
+                                    </li>
+                                    <li class="navigation__sub-nav-item" role="menuitem">
+                                        <a class="navigation__sub-nav-item-link"
+                                           href="/DSA"
+                                           tabindex="-1"
+                                           >
+                                            Division of the State Architect
+                                        </a>
+                                    </li>
+                                    <li class="navigation__sub-nav-item" role="menuitem">
+                                        <a class="navigation__sub-nav-item-link"
+                                           href="/FMD"
+                                           tabindex="-1"
+                                           >
+                                            Facilities Management Division
+                                        </a>
+                                    </li>
+                                    <li class="navigation__sub-nav-item" role="menuitem">
+                                        <a class="navigation__sub-nav-item-link"
+                                           href="/OAH"
+                                           tabindex="-1"
+                                           >
+                                            Office of Administrative Hearings
+                                        </a>
+                                    </li>
+                                    <li class="navigation__sub-nav-item" role="menuitem">
+                                        <a class="navigation__sub-nav-item-link"
+                                           href="/OAS"
+                                           tabindex="-1"
+                                           >
+                                            Office of Audit Services
+                                        </a>
+                                    </li>
+                                    <li class="navigation__sub-nav-item" role="menuitem">
+                                        <a class="navigation__sub-nav-item-link"
+                                           href="/OBAS"
+                                           tabindex="-1"
+                                           >
+                                            Office of Business and Acquisition Services
+                                        </a>
+                                    </li>
+                                    <li class="navigation__sub-nav-item" role="menuitem">
+                                        <a class="navigation__sub-nav-item-link"
+                                           href="/OFS"
+                                           tabindex="-1"
+                                           >
+                                            Office of Fiscal Services
+                                        </a>
+                                    </li>
+                                    <li class="navigation__sub-nav-item" role="menuitem">
+                                        <a class="navigation__sub-nav-item-link"
+                                           href="/OFAM"
+                                           tabindex="-1"
+                                           >
+                                            Office of Fleet and Asset Management
+                                        </a>
+                                    </li>
+                                    <li class="navigation__sub-nav-item" role="menuitem">
+                                        <a class="navigation__sub-nav-item-link"
+                                           href="/OHR"
+                                           tabindex="-1"
+                                           >
+                                            Office of Human Resources
+                                        </a>
+                                    </li>
+                                    <li class="navigation__sub-nav-item" role="menuitem">
+                                        <a class="navigation__sub-nav-item-link"
+                                           href="/OLS"
+                                           tabindex="-1"
+                                           >
+                                            Office of Legal Services
+                                        </a>
+                                    </li>
+                                    <li class="navigation__sub-nav-item" role="menuitem">
+                                        <a class="navigation__sub-nav-item-link"
+                                           href="/OPSC"
+                                           tabindex="-1"
+                                           >
+                                            Office of Public School Construction
+                                        </a>
+                                    </li>
+                                    <li class="navigation__sub-nav-item" role="menuitem">
+                                        <a class="navigation__sub-nav-item-link"
+                                           href="/ORIM"
+                                           tabindex="-1"
+                                           >
+                                            Office of Risk and Insurance Management
+                                        </a>
+                                    </li>
+                                    <li class="navigation__sub-nav-item" role="menuitem">
+                                        <a class="navigation__sub-nav-item-link"
+                                           href="/OSP"
+                                           tabindex="-1"
+                                           >
+                                            Office of State Publishing
+                                        </a>
+                                    </li>
+                                    <li class="navigation__sub-nav-item" role="menuitem">
+                                        <a class="navigation__sub-nav-item-link"
+                                           href="/OoS"
+                                           tabindex="-1"
+                                           >
+                                            Office of Sustainability
+                                        </a>
+                                    </li>
+                                    <li class="navigation__sub-nav-item" role="menuitem">
+                                        <a class="navigation__sub-nav-item-link"
+                                           href="/OTAS"
+                                           tabindex="-1"
+                                           >
+                                            Office of Training and Administrative Standards
+                                        </a>
+                                    </li>
+                                    <li class="navigation__sub-nav-item" role="menuitem">
+                                        <a class="navigation__sub-nav-item-link"
+                                           href="/PD"
+                                           tabindex="-1"
+                                           >
+                                            Procurement Division
+                                        </a>
+                                    </li>
+                                    <li class="navigation__sub-nav-item" role="menuitem">
+                                        <a class="navigation__sub-nav-item-link"
+                                           href="/RESD"
+                                           tabindex="-1"
+                                           >
+                                            Real Estate Services Division
+                                        </a>
+                                    </li>
+                            </ul>
+                        </li>
+                        <li class="navigation__item" role="menuitem">
+                            <button class="navigation__item-link"
+                                    type="button"
+                                    role="menuitem"
+                                    tabindex="0"
+                                    aria-controls="033543813F6B4CCBAD196EA91F5FCE30-sub-nav"
+                                    aria-haspopup="true"
+                                    aria-expanded="false"
+                                    aria-label="Resources">
+                                Resources
+                                <span class="navigation__sub-nav-toggle"></span>
+                                <span class="icon-plus"></span><span class="icon-minus"></span>
+                                <span class="sr-only">Sub Menu Toggle</span>
+                            </button>
+
+                            <ul id="033543813F6B4CCBAD196EA91F5FCE30-sub-nav" class="navigation__sub-nav" role="menu" aria-label="Resources">
+                                    <li class="navigation__sub-nav-item" role="menuitem">
+                                        <a class="navigation__sub-nav-item-link"
+                                           href="/Resources/E-Signature-Toolkit"
+                                           tabindex="-1"
+                                           >
+                                            E-Signature Toolkit
+                                        </a>
+                                    </li>
+                                    <li class="navigation__sub-nav-item" role="menuitem">
+                                        <a class="navigation__sub-nav-item-link"
+                                           href="/RESD/Projects/Page-Content/Projects-List-Folder/Executive-Order-N-06-19-Affordable-Housing-Development"
+                                           tabindex="-1"
+                                           >
+                                            Affordable Housing Development
+                                        </a>
+                                    </li>
+                                    <li class="navigation__sub-nav-item" role="menuitem">
+                                        <a class="navigation__sub-nav-item-link"
+                                           href="/Resources/Legislative-Reports"
+                                           tabindex="-1"
+                                           >
+                                            Legislative Reports
+                                        </a>
+                                    </li>
+                                    <li class="navigation__sub-nav-item" role="menuitem">
+                                        <a class="navigation__sub-nav-item-link"
+                                           href="/Resources/ManagementMemos"
+                                           tabindex="-1"
+                                           >
+                                            Management Memos
+                                        </a>
+                                    </li>
+                                    <li class="navigation__sub-nav-item" role="menuitem">
+                                        <a class="navigation__sub-nav-item-link"
+                                           href="/Resources/SAM"
+                                           tabindex="-1"
+                                           >
+                                            State Administrative Manual (SAM)
+                                        </a>
+                                    </li>
+                                    <li class="navigation__sub-nav-item" role="menuitem">
+                                        <a class="navigation__sub-nav-item-link"
+                                           href="/PD/Resources/Page-Content/Procurement-Division-Resources-List-Folder/State-Contracting-Manual"
+                                           tabindex="-1"
+                                           >
+                                            State Contracting Manual
+                                        </a>
+                                    </li>
+                                    <li class="navigation__sub-nav-item" role="menuitem">
+                                        <a class="navigation__sub-nav-item-link"
+                                           href="/Resources/Statewide-Forms"
+                                           tabindex="-1"
+                                           >
+                                            Statewide Forms Program
+                                        </a>
+                                    </li>
+                                    <li class="navigation__sub-nav-item" role="menuitem">
+                                        <a class="navigation__sub-nav-item-link"
+                                           href="/About/Strategic-Plan"
+                                           tabindex="-1"
+                                           >
+                                            Strategic Plan
+                                        </a>
+                                    </li>
+                            </ul>
+                        </li>
+                        <li class="navigation__item" role="menuitem">
+                            <a class="navigation__item-link"
+                               href="/Press-Releases"
+                               tabindex="0"
+                               >
+                                <span>Press Releases</span>
+                            </a>
+                        </li>
+                        <li class="navigation__item" role="menuitem">
+                            <a class="navigation__item-link"
+                               href="/OHR/Careers"
+                               tabindex="0"
+                               >
+                                <span>Careers</span>
+                            </a>
+                        </li>
+                        <li class="navigation__item" role="menuitem">
+                            <a class="navigation__item-link"
+                               href="/About"
+                               tabindex="0"
+                               >
+                                <span>About</span>
+                            </a>
+                        </li>
+                        <li class="navigation__item" role="menuitem">
+                            <a class="navigation__item-link"
+                               href="/Contact"
+                               tabindex="0"
+                               >
+                                <span>Contact</span>
+                            </a>
+                        </li>
+        </ul>
+    </nav>
+
+
+
+
+
+    <header class="global-header global-header--division">
+        
+            <div style="float: left; margin-top: 4px; margin-left: -6px;">
+                <a href="/">
+                    <img src="/assets/img/logo/DGS_Division_Logo.png?v=2" style="vertical-align: middle;" alt="California Department of General Services" />
+                </a>
+            </div>
+
+            <div class="global-header__division">
+<a href="https://www.dgs.ca.gov/PD">                                                        <span class="global-header__division-name">Procurement Division</span>
+                </a>            </div>
+        
+
+
+
+
+<div class="site-search" >
+
+        <button id="site-search__toggle"
+                class="site-search__toggle button  "
+                type="button"
+                aria-controls="site-search__formcb709577da4845fba142f67ce68e410c"
+                aria-haspopup="true"
+                
+                >
+            <span class="site-search__text sr-only">Site Search</span>
+                <span class="site-search__hamburger"><span class="site-search__hamburger-inner"></span></span>
+                            <span class="site-search__icon" aria-hidden="true"></span>
+                    </button>
+
+        
+            <span>
+                <label for="cb709577da4845fba142f67ce68e410c">Search this site:</label>
+            </span>
+            <span>
+                
+            </span>
+
+            
+            <span class="site-search__submit">
+                
+
+
+
+
+    <button class="button "
+            type="submit"
+            name='Search'
+            value='Search'
+            
+            
+            
+            
+>
+        <span class="button__text ">Search</span>
+                    </button>
+
+            </span>
+            <button class="site-search__reset-search" aria-describedby="cb709577da4845fba142f67ce68e410c" type="reset" style="display: none">Clear Search</button>
+        </form>
+
+</div>    </header>
+
+
+
+<!-- Navigation Main Navigation -->
+
+
+
+
+
+    <nav class="navigation navigation--main navigation--inverse" aria-label="Main Menu">
+
+        
+        <button id="navigation-main-toggle"
+                class="navigation__toggle "
+                type="button"
+                tabindex="0"
+                aria-controls="navigation__list-main"
+                aria-haspopup="true"
+                aria-expanded="false"
+                >
+                <span class="navigation__toggle-text"><span class="navigation__toggle-open">View All</span><span class="navigation__toggle-close">Close</span></span>
+                            <span class="navigation__toggle-hamburger"><span class="navigation__toggle-hamburger-inner"></span></span>
+                    </button>
+        <ul id="navigation__list-main" class="navigation__list" aria-labelledby="navigation-main-toggle" role="menubar" aria-orientation="horizontal" >
+                        <li class="navigation__item" role="menuitem">
+                            <a class="navigation__item-link"
+                               href="/"
+                               tabindex="0"
+                               >
+                                <span>DGS Home</span>
+                            </a>
+                        </li>
+                        <li class="navigation__item" role="menuitem">
+                            <a class="navigation__item-link"
+                               href="/PD"
+                               tabindex="0"
+                               >
+                                <span>Home</span>
+                            </a>
+                        </li>
+                        <li class="navigation__item" role="menuitem">
+                            <a class="navigation__item-link"
+                               href="/PD/Services"
+                               tabindex="0"
+                               >
+                                <span>Services</span>
+                            </a>
+                        </li>
+                        <li class="navigation__item" role="menuitem">
+                            <a class="navigation__item-link"
+                               href="/PD/Forms"
+                               tabindex="0"
+                               >
+                                <span>Forms</span>
+                            </a>
+                        </li>
+                        <li class="navigation__item" role="menuitem">
+                            <a class="navigation__item-link"
+                               href="/PD/Resources"
+                               tabindex="0"
+                               aria-current="page">
+                                <span>Resources</span>
+                            </a>
+                        </li>
+                        <li class="navigation__item" role="menuitem">
+                            <a class="navigation__item-link"
+                               href="/PD/News"
+                               tabindex="0"
+                               >
+                                <span>News</span>
+                            </a>
+                        </li>
+                        <li class="navigation__item" role="menuitem">
+                            <a class="navigation__item-link"
+                               href="/PD/Events"
+                               tabindex="0"
+                               >
+                                <span>Events</span>
+                            </a>
+                        </li>
+                        <li class="navigation__item" role="menuitem">
+                            <a class="navigation__item-link"
+                               href="/PD/About"
+                               tabindex="0"
+                               >
+                                <span>About</span>
+                            </a>
+                        </li>
+                        <li class="navigation__item" role="menuitem">
+                            <a class="navigation__item-link"
+                               href="/PD/Contact"
+                               tabindex="0"
+                               >
+                                <span>Contact</span>
+                            </a>
+                        </li>
+        </ul>
+    </nav>
+
+<div id="main-content" class="main-content">
+    <!--This works because the fields aren't present in child templates.  Field value is never "" or null-->
+    <main class="main-primary" id="printarea">
+        
+        <div>
+
+    <ol class="breadcrumb">
+            <li><a href="/PD/Resources/SCM"> SCM</a></li>
+            <li><a href="/PD/Resources/SCM/TOC"> TOC</a></li>
+            <li><a href="/PD/Resources/SCM/TOC/1"> 1</a></li>
+        <li class="active"><a href="/PD/Resources/SCM/TOC/1/Chapter-View">Chapter-View</a></li>
+    </ol>
+</div>
+
+<style>
+    .breadcrumb {
+       background-color: #ffffff !important;
+    }
+</style>
+
+    <h1>Chapter 100 - Chapter-View</h1>
+<div class="pull-right" style="padding-bottom: 5px;">
+    <button id="btn" type="button" class="btn btn-primary" onclick="printChapterView()">Print Chapter</button>
+  
+    
+</div>
+    <div class="row">
+        <table class="table table-sm">
+            <thead>
+                <tr>
+                    <th colspan="6" scope="col">Subject</th>
+                    <th scope="col">Section</th>
+                </tr>
+            </thead>
+            <tbody>
+                    <tr>
+                        <td colspan="6" scope="row">Purchasing Authority</td>
+                        <td>100</td>
+                    </tr>
+                    <tr>
+                        <td colspan="6" scope="row">Purchasing Authority Basics</td>
+                        <td>100.1</td>
+                    </tr>
+                    <tr>
+                        <td colspan="6" scope="row">Scope of Purchasing Authority</td>
+                        <td>100.2</td>
+                    </tr>
+                    <tr>
+                        <td colspan="6" scope="row">Purchasing Authority Standards</td>
+                        <td>100.3</td>
+                    </tr>
+                    <tr>
+                        <td colspan="6" scope="row">Purchasing Authority Roles and Responsibilities</td>
+                        <td>100.4</td>
+                    </tr>
+                    <tr>
+                        <td colspan="6" scope="row">FI$Cal Role Mapping</td>
+                        <td>100.5</td>
+                    </tr>
+                    <tr>
+                        <td colspan="6" scope="row">Deficiency Notices</td>
+                        <td>100.6</td>
+                    </tr>
+                    <tr>
+                        <td colspan="6" scope="row">Applying for New Purchasing Authority</td>
+                        <td>100.7</td>
+                    </tr>
+                    <tr>
+                        <td colspan="6" scope="row">Changes to Purchasing Authority</td>
+                        <td>100.8</td>
+                    </tr>
+                    <tr>
+                        <td colspan="6" scope="row">Procuring for Another Department (Secondary Department)</td>
+                        <td>100.9</td>
+                    </tr>
+                    <tr>
+                        <td colspan="6" scope="row">Procurement Policies and Procedures</td>
+                        <td>101</td>
+                    </tr>
+                    <tr>
+                        <td colspan="6" scope="row">Purpose of Department Procurement Policies and Procedures</td>
+                        <td>101.1</td>
+                    </tr>
+                    <tr>
+                        <td colspan="6" scope="row">Characteristics of Good Policies and Procedures</td>
+                        <td>101.2</td>
+                    </tr>
+            </tbody>
+        </table>
+    </div>
+    <div class="modal">Please wait... We are generating the manual...</div>
+<style>
+    .scWebEditInput {
+    
+    width:auto;
+    }
+
+
+</style>
+<div class="row">
+    <h1>Purchasing Authority - 100</h1>
+    <p>
+        <h4 class="Default" style="margin-top: 10pt; margin-bottom: 10pt;"><span>Introduction</span></h4>
+<p class="Default" style="margin-top: 10pt; margin-bottom: 10pt;"><span>Statutory authority for purchasing non-information technology (non-IT) goods and information technology (IT) goods and services for State government resides with the Department of General Services (DGS), Procurement Division (PD). The California Department of Technology (CDT) has statutory authority to conduct acquisitions for reportable IT projects. This chapter addresses acquisitions conducted under DGS authority only.</span></p>
+<p class="Default" style="margin-bottom: 10pt;"><span>DGS also has statutory authority to grant purchasing authority to state departments. Those departments must meet requirements provided by law, demonstrate the capability to make purchases adhering to all other policies and procedures, and make decisions that are in the best interest of the State. DGS is responsible for the purchasing authority it grants.&nbsp; Within DGS/PD, the Purchasing Authority Unit (PAU) is the entity responsible for the delegating and monitoring of purchasing authority granted to state departments.</span></p>
+<p class="Default" style="margin-bottom: 15pt;"><span>*Purchasing Authority for non-IT services is only applicable under the Leveraged Procurement Agreement (LPA) program and is in addition to the contract approval required under Public Contract Code, Sections <a rel="noopener noreferrer" rel="noopener noreferrer" href="https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=10335.&amp;lawCode=PCC" target="_blank">10335(a)</a> and <a rel="noopener noreferrer" rel="noopener noreferrer" href="https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=10295.&amp;lawCode=PCC" target="_blank">10295</a>. For all other Non-IT services, refer to SCM Volume 1.</span></p>
+    </p>
+    
+</div>
+            <hr />
+<div class="row">
+    <h1>Purchasing Authority Basics - 100.1</h1>
+        <p>
+            <strong>(Revised: 12/2025 )</strong>
+        </p>
+    <p>
+        <h4 style="color: #000000; margin-top: 10pt; margin-bottom: 6pt; text-align: left;"><span>Authority to Delegate Purchasing Authority</span></h4>
+<p style="margin-bottom: 10pt;"><span>The delegation of purchasing authority for non-IT goods is governed by Public Contract Code (PCC), Sections <a rel="noopener noreferrer" href="https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=10308.&amp;lawCode=PCC" target="_blank">10308</a>, <a rel="noopener noreferrer" href="https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=10309.&amp;lawCode=PCC" target="_blank">10309</a>, <a rel="noopener noreferrer" href="https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=10331.&amp;lawCode=PCC" target="_blank">10331</a>, <a rel="noopener noreferrer" href="https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=10332.&amp;lawCode=PCC" target="_blank">10332</a>, <a rel="noopener noreferrer" href="https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=10333.&amp;lawCode=PCC" target="_blank">10333</a>, and <a rel="noopener noreferrer" href="https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=10290.1.&amp;lawCode=PCC" target="_blank">10290.1</a>* and <a rel="noopener noreferrer" href="https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=12100.&amp;lawCode=PCC" target="_blank">12100 </a>for IT goods and services.</span></p>
+<p style="margin-bottom: 10pt;"><span>Purchasing Authority for transactions with the California Correctional Training and Rehabilitation Authority (CALCTRA) is authorized by PCC <a rel="noopener noreferrer" href="https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=10332.&amp;lawCode=PCC" target="_blank">10332(c)</a> and Penal Code <a rel="noopener noreferrer" href="https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=2807.&amp;lawCode=PEN" target="_blank">2807</a>.</span></p>
+<p style="margin-bottom: 15pt;"><span>*Includes non-IT services for LPA transactions.</span></p>
+<h4 style="color: #000000; margin-bottom: 6pt; text-align: left;"><span>Program Oversight</span></h4>
+<p><span>The Purchasing Authority Unit (PAU) within the DGS Procurement Division (PD) is responsible for oversight of the purchasing authority program on a statewide basis, including review and approval of purchasing authority applications, monitoring of departments granted purchasing authority, and increases to, as well as decreases to purchasing authority dollar thresholds.</span></p>
+<p style="margin-bottom: 6pt;"><span>PAU <span style="text-decoration: underline;">does not</span> have oversight over:</span></p>
+<ul>
+    <li style="margin-bottom: 6pt;"><span>Acquisitions/transactions conducted by DGS/PD.</span></li>
+    <li style="margin-bottom: 6pt;"><span>Acquisitions/transactions conducted by or under the oversight of the California Department of Technology under the authority granted in PCC <a rel="noopener noreferrer" href="https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=12100.&amp;lawCode=PCC" target="_blank">12100 </a>and <a rel="noopener noreferrer" href="https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=12120.&amp;lawCode=PCC" target="_blank">12120</a>.</span></li>
+    <li style="margin-bottom: 6pt;"><span>Non-IT service acquisitions (except transactions executed under a Leveraged Procurement Agreement [LPA]).</span></li>
+    <li style="margin-bottom: 15pt;"><span>Departments with exemption status from DGS.</span></li>
+</ul>
+<h4 style="color: #000000; margin-bottom: 6pt; text-align: left;"><span>Must State Departments Have Purchasing Authority?</span></h4>
+<p style="margin-bottom: 6pt;"><span>Unless stated otherwise in statute, state departments that are subject to DGS oversight and functioning without approved purchasing authority are prohibited from the following:</span></p>
+<ul>
+    <li style="margin-bottom: 6pt;"><span>Non-IT goods purchases exceeding $100.00 (<a rel="noopener noreferrer" href="https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=10308.&amp;lawCode=PCC" target="_blank">PCC10308</a>).</span></li>
+    <li style="margin-bottom: 6pt;"><span>IT goods and services of any dollar value, including IT Inter-Agency Agreements (IAA)</span></li>
+    <li style="margin-bottom: 6pt;"><span>Purchases made against any Leveraged Procurement Agreement.</span></li>
+    <li style="margin-bottom: 6pt;"><span>Participation in the CAL-Card Purchase Card Program.</span></li>
+</ul>
+<p style="margin-bottom: 6pt;"><span>State departments may conduct the following purchasing activities under other authorities (outside of DGS/PD purchasing authority):</span></p>
+<ul>
+    <li style="margin-bottom: 6pt;"><span>Non-IT goods under $100.00 (PCC <a rel="noopener noreferrer" href="https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=10308.&amp;lawCode=PCC" target="_blank">10308</a>) (except those executed under a LPA).</span><span></span></li>
+    <li style="margin-bottom: 6pt;"><span>Telecommunications goods and services pursuant to PCC <a rel="noopener noreferrer" href="https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=12120.&amp;lawCode=PCC" target="_blank">12120</a>.</span></li>
+    <li style="margin-bottom: 6pt;"><span>Non-IT services pursuant to SCM Volume 1.</span></li>
+    <li style="margin-bottom: 6pt;"><span>IT goods and services pursuant to PCC <a rel="noopener noreferrer" href="https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=12100.&amp;lawCode=PCC" target="_blank">12100</a> that are related to a reportable IT project, as defined by the State Administrative Manual (SAM) section 4800.</span></li>
+    <li style="margin-bottom: 15pt;"><span>Non-IT goods over $100.00 that are exempt from DGS oversight pursuant to specific laws and/or executive orders that exempt certain state departments and/or certain types of contracts from DGS/PD purchasing authority.</span></li>
+</ul>
+<p style="margin-bottom: 15pt;"><strong><span>Exception:</span></strong><span> The Statewide Technology Procurement Division (STPD) at the California Department of Technology may utilize LPAs when conducting acquisitions on behalf of state departments for contracts related to a reportable IT project.&nbsp; STPD does not need purchasing authority from DGS for use of LPAs pursuant to PCC <a rel="noopener noreferrer" href="https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=12100.&amp;lawCode=PCC" target="_blank">12100 et seq</a>.</span><span></span></p>
+<h4 style="color: #000000; margin-bottom: 6pt; text-align: left;"><span>State Departments with Purchasing Authority</span></h4>
+<p style="margin-bottom: 15pt;"><span>Click here to access the<a rel="noopener noreferrer" href="https://www.dgs.ca.gov/PD/Resources/Page-Content/Procurement-Division-Resources-List-Folder/List-of-State-Departments-with-Approved-Purchasing-Authority?search=Purchasing%20Authority%20Approval%20Letters%20(PAALs)" target="_blank"> Purchasing Authority Approval Letters (PAALs)</a> for state departments with approved purchasing authority.</span></p>
+<h4 style="color: #000000; margin-bottom: 6pt; text-align: left;"><span>Purchasing Authority (PA) Number</span></h4>
+<p style="margin-bottom: 15pt;"><span>The PA number is assigned upon approval of the Purchasing Authority Application (PAA) by the PAU.  This number will remain unchanged unless circumstances warrant a change (such as a reorganization or consolidation of departments).</span></p>
+<h4 style="color: #000000; margin-bottom: 6pt; text-align: left;"><span>When is the PA Number Used?</span></h4>
+<p style="margin-bottom: 15pt;"><span>The purchasing authority profile that is maintained by the PAU will identify the PA number for each state department as well as the authorized purchasing authority acquisition methods and dollar thresholds associated with each PA number.&nbsp; The PA number needs to be entered in the &ldquo;comments&rdquo; field of the Purchase Order when a procurement is done under delegated Purchasing Authority.</span></p>
+<h4 style="color: #000000; margin-bottom: 6pt; text-align: left;"><span>Purchasing Authority Reviews</span></h4>
+<p style="margin-bottom: 6pt;"><span>Pursuant to PCC <a rel="noopener noreferrer" href="https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=10331.&amp;lawCode=PCC" target="_blank">10331</a>, purchasing authority granted to state agencies are subject to annual review by DGS/PD.&nbsp; In addition to DGS/PD&rsquo;s review, departments are subject to audits pursuant to PCC <a rel="noopener noreferrer" href="https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=10333.&amp;lawCode=PCC" target="_blank">10333</a> (b) which is conducted by DGS Office of Audit Services (OAS).</span></p>
+<p style="margin-bottom: 6pt;"><span>The Purchasing Authority Unit (PAU) will conduct reviews of purchasing authority granted to state departments based on a schedule prepared by the PAU.&nbsp; This schedule will complement the DGS/Office of Audit Services&rsquo; (OAS) audit schedule so that the audit and Purchasing Authority Review are not conducted at or near the same timeframe.&nbsp; This will also give ample time for state departments to make necessary corrections to audit findings prior to the PAU review. PAU review schedules are subject to change. If this occurs, departments will be notified at least 60 days in advance.</span></p>
+<p style="margin-bottom: 6pt;"><span>PAU will not conduct reviews during the months of May, June, and July due to heavy workload at state departments during these months. Additionally, reviews will not occur during November or December due to holiday schedules.</span></p>
+<p style="margin-bottom: 15pt;"><span>PAU will utilize the assessment tool to conduct the Purchasing Authority Review.</span></p>
+<h4 style="color: #000000; margin-bottom: 6pt; text-align: left;"><span>Rescission or Reduction of Purchasing Authority</span></h4>
+<p style="margin-bottom: 15pt;"><span>DGS/PD reserves the right to rescind or reduce any purchasing authority at any time.</span></p>
+<h4 style="color: #000000; margin-bottom: 6pt; text-align: left;"><span>Contact PAU</span></h4>
+<p style="margin-bottom: 6pt;"><span>After seeking guidance internally, such as contacting either a&nbsp; Procurement and Contracting Officer (PCO) or a Purchasing Authority Contact (PAC), contact the PAU for assistance regarding any aspect of purchasing authority and/or any purchasing activities authorized under purchasing authority granted by DGS/PD PAU.</span></p>
+<p style="margin-bottom: 6pt;"><span>Questions may be electronically mailed to the PAU at <a href="mailto:pams@dgs.ca.gov"><span style="color: blue;">pams@dgs.ca.gov</span></a><span style="color: blue;">.</span></span></p>
+<p style="margin-bottom: 15pt;"><span>This mailbox is monitored daily and a response can be expected within 24 hours or a reasonable amount of time to provide a detailed response to the submitted question.</span></p>
+    </p>
+    
+</div>
+            <hr />
+<div class="row">
+    <h1>Scope of Purchasing Authority - 100.2</h1>
+    <p>
+        <h4 style="color: #000000; margin-top: 10pt; margin-bottom: 6pt; text-align: left;"><span>Acquisition Methods and Dollar Thresholds</span></h4>
+<p style="margin-bottom: 6pt;"><span>Purchasing authority dollar thresholds are tied to acquisition methods.&nbsp; Some acquisition methods are complex and considered high risk while others are not; this is a factor for assigning varied dollar thresholds.</span></p>
+<p style="margin-bottom: 6pt;"><span>The Purchasing Authority Unit (PAU) determines the appropriate dollar thresholds for state departments based on factors detailed in this chapter of the SCM.&nbsp; State departments are each issued a Purchasing Authority Approval Letter (PAAL) that explains the specific authority granted dollar thresholds vary by state department.</span></p>
+<p style="margin-bottom: 6pt;"><span>Most dollar thresholds identified throughout the SCM exclude sales and use tax, finance charges, postage, and handling charges.&nbsp; Shipping charges are also excluded from the dollar threshold limits unless the shipping charge is included in the evaluation such as FOB Origin, Freight Collect, or FOB Destination.&nbsp; The exception to this policy are dollar thresholds established by law or by another state&rsquo;s cooperative agreement and where fees and charges are not specifically exempt from the dollar threshold.</span></p>
+<p style="margin-bottom: 15pt;"><span>The maximum dollar threshold for the Small Business/Disabled Veterans Business Enterprise (SB/DVBE) Option acquisition method includes all taxes, fees and charges.</span></p>
+<h4 style="color: #000000; margin-bottom: 6pt; text-align: left;"><span>Creating Leveraged Procurement Agreements (LPA)</span></h4>
+<p style="margin-bottom: 15pt;"><span>Pursuant to Public Contract Code (PCC), Sections <a rel="noopener noreferrer" href="https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=10290.&amp;lawCode=PCC" target="_blank">10290</a>-<a rel="noopener noreferrer" href="https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=10290.3.&amp;lawCode=PCC" target="_blank">10290.3</a>, <a rel="noopener noreferrer" href="https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=10298.&amp;lawCode=PCC" target="_blank">10298</a>-<a rel="noopener noreferrer" href="https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=10299.&amp;lawCode=PCC" target="_blank">10299</a>; <a rel="noopener noreferrer" href="https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=12101.5.&amp;lawCode=PCC" target="_blank">12101.5</a>, state departments are not authorized to create LPAs when conducting acquisitions under purchasing authority granted by the DGS/PD PAU.</span><span style="background-color: transparent;"></span></p>
+<h4 style="color: #000000; margin-bottom: 6pt; text-align: left;"><span>&ldquo;Competitive&rdquo; Purchasing Authority</span></h4>
+<p style="margin-bottom: 15pt;"><span>&ldquo;Competitive&rdquo; purchasing authority is generally granted at lower dollar levels than Leveraged Procurement Agreement (LPA) purchasing authority due to the complexity and risk associated with these acquisitions.</span></p>
+<table border="1" cellspacing="0" cellpadding="0" style="border: solid;">
+    <tbody>
+        <tr>
+            <td style="border-top: none; border-right-style: none; border-bottom-style: none; border-left-style: none; text-align: center;"><span style="text-align: center;"><strong>NON-IT GOODS AND SERVICES</strong></span></td>
+        </tr>
+        <tr>
+            <td style="border-top: none; border-right-style: none; border-bottom-style: none; border-left-style: none; text-align: center;"><span style="text-align: center;">Competitive Levels</span></td>
+        </tr>
+        <tr>
+            <td style="border-top: none; border-right-style: none; border-bottom-style: none; border-left-style: none; text-align: center;"><span style="text-align: center;">Characteristics</span></td>
+        </tr>
+        <tr>
+            <td style="border-top: none; border-right-style: none; border-bottom-style: none; border-left-style: none; text-align: center;"><span style="text-align: center;"><strong>Minimum</strong></span>
+            </td>
+        </tr>
+        <tr>
+            <td style="border-top: none; border-right-style: none; border-bottom-style: none; border-left-style: none; text-align: center;"><span style="text-align: center;">Between</span></td>
+        </tr>
+        <tr>
+            <td style="border-top: none; border-right-style: none; border-bottom-style: none; border-left-style: none; text-align: center;"><span style="text-align: center;">$100.00 and $4,999.99</span>
+            </td>
+        </tr>
+        <tr>
+            <td style="border-top: none; border-right-style: none; border-bottom-style: none; border-left-style: none;">
+            <ul>
+                <li style="margin-top: 4pt; margin-bottom: 4pt; text-align: left;">Lowest dollar threshold of authority available.</li>
+                <li style="margin-top: 4pt; margin-bottom: 4pt; text-align: left;">Low risk.</li>
+                <li style="margin-top: 4pt; margin-bottom: 4pt; text-align: left;">Advertising in the California State Contracts Register (CSCR) is not required.</li>
+                <li style="margin-top: 4pt; margin-bottom: 4pt; text-align: left;">No formal protests are available to suppliers.</li>
+                <li style="margin-top: 4pt; margin-bottom: 4pt; text-align: left;">The Fair and Reasonable procurement method is commonly used at this level.</li>
+                <li style="margin-top: 4pt; margin-bottom: 4pt; text-align: left;">Phone quotes are acceptable.</li>
+                <li style="margin-top: 4pt; margin-bottom: 15pt; text-align: left;">Appropriate for state departments with a small procurement office and that conduct very few, low dollar value procurements.</li>
+            </ul>
+            </td>
+        </tr>
+        <tr>
+            <td style="border-top: none; border-right-style: none; border-bottom-style: none; border-left-style: none; text-align: center;"><span style="text-align: center;"><strong>Standard 1</strong></span></td>
+        </tr>
+        <tr>
+            <td style="border-top: none; border-right-style: none; border-bottom-style: none; border-left-style: none; text-align: center;"><span style="text-align: center;">Between</span></td>
+        </tr>
+        <tr>
+            <td style="border-top: none; border-right-style: none; border-bottom-style: none; border-left-style: none; text-align: center;"><span style="text-align: center;">$4,999.99 and $50,000.00</span></td>
+        </tr>
+        <tr>
+            <td style="border-top: none; border-right-style: none; border-bottom-style: none; border-left-style: none; text-align: center;">
+            <ul>
+                <li style="margin-top: 4pt; margin-bottom: 4pt; text-align: left;">Informal level.</li>
+                <li style="margin-top: 4pt; margin-bottom: 4pt; text-align: left;">Phone quotes are acceptable in certain circumstances.</li>
+                <li style="margin-top: 4pt; margin-bottom: 4pt; text-align: left;">Written solicitations are advisable but not required in certain circumstances.</li>
+                <li style="margin-top: 4pt; margin-bottom: 15pt; text-align: left;">Advertising in the CSCR is not required.</li>
+            </ul>
+            </td>
+        </tr>
+        <tr>
+            <td style="border-top: none; border-right-style: none; border-bottom-style: none; border-left-style: none; text-align: center;"><span style="text-align: center;"><strong>Standard 2</strong></span></td>
+        </tr>
+        <tr>
+            <td style="border-top: none; border-right-style: none; border-bottom-style: none; border-left-style: none; text-align: center;"><span style="text-align: center;">Between</span></td>
+        </tr>
+        <tr>
+            <td style="border-top: none; border-right-style: none; border-bottom-style: none; border-left-style: none; text-align: center;"><span style="text-align: center;">$50,000.01&nbsp;and $100,000</span></td>
+        </tr>
+        <tr>
+            <td style="border-top: none; border-right-style: none; border-bottom-style: none; border-left-style: none; text-align: center;">
+            <ul>
+                <li style="margin-top: 4pt; margin-bottom: 4pt; text-align: left;">Informal level.</li>
+                <li style="margin-top: 4pt; margin-bottom: 4pt; text-align: left;"><span>Written solicitation is required.</span></li>
+                <li style="margin-top: 4pt; margin-bottom: 4pt; text-align: left;"><span>Advertising in the CSCR is required.</span></li>
+                <li style="margin-top: 4pt; margin-bottom: 15pt; text-align: left;"><span></span><span>Departments must be granted Standard 1 level of authority and have experience conducting procurement activities at this level prior to applying for authority to conduct at Standard 2 level.</span></li>
+            </ul>
+            </td>
+        </tr>
+        <tr>
+            <td style="border-top: none; border-right-style: none; border-bottom-style: none; border-left-style: none; text-align: center;"><span style="text-align: center;"><strong>Formal</strong></span></td>
+        </tr>
+        <tr>
+            <td style="border-top: none; border-right-style: none; border-bottom-style: none; border-left-style: none; text-align: center;"><span style="text-align: center;">Above $100,000.00</span></td>
+        </tr>
+        <tr>
+            <td style="border-top: none; border-right-style: none; border-bottom-style: none; border-left-style: none; text-align: left;">
+            <ul>
+                <li style="margin-top: 4pt; margin-bottom: 4pt; text-align: left;">Formal level.</li>
+                <li style="margin-top: 4pt; margin-bottom: 4pt; text-align: left;">Written solicitation (Invitation for Bid) is required.</li>
+                <li style="margin-top: 4pt; margin-bottom: 4pt; text-align: left;">Advertising in the CSCR is required.</li>
+                <li style="margin-top: 4pt; margin-bottom: 4pt; text-align: left;">Protest provisions are required.</li>
+                <li style="margin-top: 4pt; margin-bottom: 4pt; text-align: left;">Award to Other Than Low Bidder procedures apply.</li>
+                <li style="margin-top: 4pt; margin-bottom: 15pt; text-align: left;"><span>Departments must be granted Standard 2 level of authority and have experience conducting procurement activities at this level prior to applying for authority to conduct formal procurement activities.</span></li>
+            </ul>
+            </td>
+        </tr>
+    </tbody>
+</table>
+<br />
+<table border="1" cellspacing="0" cellpadding="0" style="border: solid;">
+    <tbody>
+        <tr>
+            <td style="border-top: none; border-right-style: none; border-bottom-style: none; border-left-style: none; text-align: center;"><span style="text-align: center;"><strong>IT GOODS AND SERVICES</strong></span></td>
+        </tr>
+        <tr>
+            <td style="border-top: none; border-right-style: none; border-bottom-style: none; border-left-style: none; text-align: center;"><span style="text-align: center;">Competitive Purchasing Authority Levels</span></td>
+        </tr>
+        <tr>
+            <td style="border-top: none; border-right-style: none; border-bottom-style: none; border-left-style: none; text-align: center;"><span style="text-align: center;">Characteristics</span></td>
+        </tr>
+        <tr>
+            <td style="border-top: none; border-right-style: none; border-bottom-style: none; border-left-style: none; text-align: center;"><span style="text-align: center;"><strong>Minimum</strong></span>
+            </td>
+        </tr>
+        <tr>
+            <td style="border-top: none; border-right-style: none; border-bottom-style: none; border-left-style: none; text-align: center;"><span style="text-align: center;">Between</span></td>
+        </tr>
+        <tr>
+            <td style="border-top: none; border-right-style: none; border-bottom-style: none; border-left-style: none; text-align: center;"><span style="text-align: center;">$0.00 and $4,999.99</span>
+            </td>
+        </tr>
+        <tr>
+            <td style="border-top: none; border-right-style: none; border-bottom-style: none; border-left-style: none;">
+            <ul>
+                <li style="margin-top: 4pt; margin-bottom: 4pt; text-align: left;"><span>Lowest dollar threshold of authority available.</span></li>
+                <li style="margin-top: 4pt; margin-bottom: 4pt; text-align: left;">Low risk.</li>
+                <li style="margin-top: 4pt; margin-bottom: 4pt; text-align: left;"><span>Advertising in the California State Contracts Register (CSCR) is not required.</span></li>
+                <li style="margin-top: 4pt; margin-bottom: 4pt; text-align: left;">No formal protests are available to suppliers.</li>
+                <li style="margin-top: 4pt; margin-bottom: 4pt; text-align: left;">The Fair and Reasonable procurement method is commonly used at this level.</li>
+                <li style="margin-top: 4pt; margin-bottom: 4pt; text-align: left;">Phone quotes are acceptable.</li>
+                <li style="margin-top: 4pt; margin-bottom: 15pt; text-align: left;">Appropriate for state departments with a small procurement office and that conduct very few, low dollar value procurements.</li>
+            </ul>
+            </td>
+        </tr>
+        <tr>
+            <td style="border-top: none; border-right-style: none; border-bottom-style: none; border-left-style: none; text-align: center;"><span style="text-align: center;"><strong>Standard 1</strong></span></td>
+        </tr>
+        <tr>
+            <td style="border-top: none; border-right-style: none; border-bottom-style: none; border-left-style: none; text-align: center;"><span style="text-align: center;">Between</span></td>
+        </tr>
+        <tr>
+            <td style="border-top: none; border-right-style: none; border-bottom-style: none; border-left-style: none; text-align: center;"><span style="text-align: center;">$5,000 and $500,000</span></td>
+        </tr>
+        <tr>
+            <td style="border-top: none; border-right-style: none; border-bottom-style: none; border-left-style: none; text-align: center;">
+            <ul>
+                <li style="margin-top: 4pt; margin-bottom: 4pt; text-align: left;">Informal level.</li>
+                <li style="margin-top: 4pt; margin-bottom: 4pt; text-align: left;"><span>Phone quotes are acceptable for IT goods transactions valued less than $50,000.</span></li>
+                <li style="margin-top: 4pt; margin-bottom: 4pt; text-align: left;"><span>Written solicitations are required for:</span>
+                <ul>
+                    <li style="margin-top: 4pt; margin-bottom: 4pt; text-align: left;"><span>Any IT service transaction that exceeds $4,999.99.</span></li>
+                    <li style="margin-top: 4pt; margin-bottom: 4pt; text-align: left;"><span>Any IT goods transaction that exceed $50,000.00.</span></li>
+                    <li style="margin-top: 4pt; margin-bottom: 4pt; text-align: left;"><span>Any IT goods and services transaction where the service portion exceeds $4,999.99.</span></li>
+                </ul>
+                </li>
+                <li style="margin-top: 4pt; margin-bottom: 4pt; text-align: left;"><span>Advertising in the CSCR is required for IT goods in excess of $50,000 and for IT services in excess of $4,999.99.</span><span></span><span></span></li>
+                <li style="margin-top: 4pt; margin-bottom: 15pt; text-align: left;"><span>Departments must be granted this level of authority and have experience conducting procurement activities at this level prior to applying for authority to conduct at Standard 2 level.</span></li>
+            </ul>
+            </td>
+        </tr>
+        <tr>
+            <td style="border-top: none; border-right-style: none; border-bottom-style: none; border-left-style: none; text-align: center;"><span style="text-align: center;"><strong>Standard 2</strong></span></td>
+        </tr>
+        <tr>
+            <td style="border-top: none; border-right-style: none; border-bottom-style: none; border-left-style: none; text-align: center;"><span style="text-align: center;">Between</span></td>
+        </tr>
+        <tr>
+            <td style="border-top: none; border-right-style: none; border-bottom-style: none; border-left-style: none; text-align: center;"><span style="text-align: center;">$500,000.01&nbsp;and $1,000,000</span></td>
+        </tr>
+        <tr>
+            <td style="border-top: none; border-right-style: none; border-bottom-style: none; border-left-style: none; text-align: center;">
+            <ul>
+                <li style="margin-top: 4pt; margin-bottom: 4pt; text-align: left;">Informal level.</li>
+                <li style="margin-top: 4pt; margin-bottom: 4pt; text-align: left;"><span>Phone quotes are not permissible.</span></li>
+                <li style="margin-top: 4pt; margin-bottom: 4pt; text-align: left;"><span>Written solicitation is required.</span></li>
+                <li style="margin-top: 4pt; margin-bottom: 4pt; text-align: left;"><span>Advertising in the CSCR is required.</span></li>
+                <li style="margin-top: 4pt; margin-bottom: 15pt; text-align: left;"><span></span><span>Departments must be granted Standard 1 level of authority and have experience conducting procurement activities at this level prior to applying for authority to conduct at Standard 2 level.</span></li>
+            </ul>
+            </td>
+        </tr>
+        <tr>
+            <td style="border-top: none; border-right-style: none; border-bottom-style: none; border-left-style: none; text-align: center;"><span style="text-align: center;"><strong>Formal</strong></span></td>
+        </tr>
+        <tr>
+            <td style="border-top: none; border-right-style: none; border-bottom-style: none; border-left-style: none; text-align: center;"><span style="text-align: center;">Above $1,000,000</span></td>
+        </tr>
+        <tr>
+            <td style="border-top: none; border-right-style: none; border-bottom-style: none; border-left-style: none; text-align: left;">
+            <ul>
+                <li style="margin-top: 4pt; margin-bottom: 4pt; text-align: left;">Formal level.</li>
+                <li style="margin-top: 4pt; margin-bottom: 4pt; text-align: left;"><span>Dollar threshold for formal solicitations is granted on a case-by-case basis.</span></li>
+                <li style="margin-top: 4pt; margin-bottom: 4pt; text-align: left;"><span>Written solicitation (Request for Proposal) is required.</span></li>
+                <li style="margin-top: 4pt; margin-bottom: 4pt; text-align: left;"><span>Advertising in the CSCR is required.</span></li>
+                <li style="margin-top: 4pt; margin-bottom: 4pt; text-align: left;"><span>Protest provisions are required.</span></li>
+                <li style="margin-top: 4pt; margin-bottom: 4pt; text-align: left;"><span>Award to Other Than Low Bidder procedures apply.</span></li>
+                <li style="margin-top: 4pt; margin-bottom: 15pt; text-align: left;"><span>State departments must be granted Standard 2 level of authority and have experience conducting procurement activities at this level prior to applying for authority to conduct at Formal level.&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp;</span></li>
+            </ul>
+            </td>
+        </tr>
+    </tbody>
+</table>
+<br />
+<h4 style="color: #000000; margin-bottom: 6pt; text-align: left;"><span>Exceeding Purchasing Authority Thresholds</span></h4>
+<p style="margin-bottom: 6pt;"><span>State departments may not execute a Non-Competitively Bid (NCB) contract, release a solicitation (such as an Invitation for Bid, Request for Quote, or Request for Offer), nor execute any other type of contract that exceeds or is expected to exceed the state department's approved purchasing authority. Exceptions and options are listed below:</span></p>
+<ol>
+    <li style="margin-bottom: 4pt;"><span>Emergency contracts (natural disaster) as defined by Public Contract Code, Sections <a rel="noopener noreferrer" href="https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=1102.&amp;lawCode=PCC" target="_blank">1102</a>, <a rel="noopener noreferrer" href="https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=10340.&amp;lawCode=PCC" target="_blank">10340</a>, <a rel="noopener noreferrer" href="https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=10302.&amp;lawCode=PCC" target="_blank">10302</a>, <a rel="noopener noreferrer" href="https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=12102.&amp;lawCode=PCC" target="_blank">12102</a>, and <a rel="noopener noreferrer" href="https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=12102.1.&amp;lawCode=PCC" target="_blank">12102.1</a> may exceed a state department&rsquo;s purchasing authority dollar thresholds without prior approval.</span></li>
+    <li style="margin-bottom: 4pt;"><span>Transactions that are subject to DGS oversight and that exceed or are expected to exceed a state department's purchasing authority must be submitted to the DGS/PD as followings (choose one):</span>
+    <ol style="list-style-type: lower-alpha;">
+        <li style="margin-bottom: 4pt;"><span>Requisition to the One-Time Acquisitions Unit (OTA). For instructions refer to the:</span>
+        <ul>
+            <li style="margin-bottom: 4pt;"><span><a rel="noopener noreferrer" href="https://www.dgs.ca.gov/PD/About/Page-Content/PD-Branch-Intro-Accordion-List/Acquisitions/One-Time-Acquisitions?search=One%20time%20Acquisitions" target="_blank">One-Time Acquisitions Webpage</a></span></li>
+            <li style="margin-bottom: 4pt;"><span>FI$Cal&rsquo;s Job Aids/FAQ Webpage</span></li>
+        </ul>
+        <p style="margin-bottom: 4pt;"><span>OR</span></p>
+        </li>
+        <li style="margin-bottom: 15pt;"><span>Purchasing Authority Increase Request (PAIR) to the Purchasing Authority Unit (PAU). Requests must not exceed maximum dollar thresholds noted in this chapter.</span></li>
+    </ol>
+    </li>
+</ol>
+    </p>
+    
+</div>
+            <hr />
+<div class="row">
+    <h1>Purchasing Authority Standards - 100.3</h1>
+        <p>
+            <strong>(Revised: 12/2025 )</strong>
+        </p>
+    <p>
+        <h4 style="color: #000000; margin-top: 10pt; margin-bottom: 6pt; text-align: left;"><span>General Standards</span></h4>
+<p style="margin-bottom: 6pt;"><span>The standards noted herein are requirements in order to be granted and maintain purchasing authority from DGS/PD.</span></p>
+<p style="margin-bottom: 6pt;"><span>Departments granted purchasing authority are responsible and accountable for all procurement activities conducted under their approved purchasing authority, regardless of where the procurement activity occurs.</span></p>
+<p style="margin-bottom: 6pt;"><span>Each department accepts responsibility for its purchasing program which includes but is not limited to:</span></p>
+<ul>
+    <li style="margin-bottom: 6pt;"><span>Ensuring the necessity of products and services acquired.</span></li>
+    <li style="margin-bottom: 6pt;"><span>Securing appropriate funding.</span></li>
+    <li style="margin-bottom: 6pt;"><span>Complying with all applicable laws, regulations, executive orders, policies, procedures, and best business practices.</span></li>
+    <li style="margin-bottom: 6pt;"><span>Executing purchase documents that are in the state's best interests.</span></li>
+</ul>
+<p style="margin-bottom: 15pt;"><span>Responsibility for a department's purchasing program resides primarily, but not solely, with the department's executive and management staff.&nbsp; Responsibility also resides with all departmental staff involved in the procurement.</span></p>
+<h4 style="color: #000000; margin-bottom: 6pt; text-align: left;"><span>Designated Agency Officer and Purchasing Authority Contact</span></h4>
+<p style="margin-bottom: 6pt;"><strong><span>The department&rsquo;s responsibilities:</span></strong></p>
+<p style="margin-bottom: 6pt;"><strong><span></span></strong><span style="background-color: transparent;">Public Contract Code (PCC), Section&nbsp;<a rel="noopener noreferrer" href="https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=10333.&amp;lawCode=PCC" target="_blank">10333(a)(1)</a> &ldquo;Designates an agency officer as responsible and directly accountable for the agency&rsquo;s purchasing program.&rdquo;</span></p>
+<p style="margin-bottom: 6pt;"><span style="background-color: transparent;">The department director will designate a Procurement and Contracting Officer (PCO).</span></p>
+<ol>
+    <li style="margin-bottom: 6pt;"><span style="background-color: transparent;">Must be a member of the Executive Team (CEA and above):</span></li>
+</ol>
+<ul style="margin-left: 40px;">
+    <li style="margin-bottom: 6pt;"><span style="background-color: transparent;">Agency Secretary</span></li>
+    <li style="margin-bottom: 6pt;"><span style="background-color: transparent;">Agency Undersecretary</span></li>
+    <li style="margin-bottom: 6pt;"><span style="background-color: transparent;">Department Director</span></li>
+    <li style="margin-bottom: 6pt;"><span style="background-color: transparent;">Department Deputy Director</span></li>
+    <li style="margin-bottom: 6pt;"><span style="background-color: transparent;">Chief Executive Officer (Boards, Commissions)</span></li>
+    <li style="margin-bottom: 6pt;"><span style="background-color: transparent;">Assistant Chief Executive Officer</span></li>
+    <li style="margin-bottom: 6pt;"><span style="background-color: transparent;">Deputy Director, Administrative Services</span></li>
+</ul>
+<p style="margin-bottom: 6pt;"><span style="background-color: transparent;">A department may designate a different position; however, it must have the equivalent level of authority of the positions stated above.</span></p>
+<ol start="2">
+    <li style="margin-bottom: 6pt;"><span style="background-color: transparent;">PCO must sign and return the PCO Statement of Commitment.</span></li>
+    <li style="margin-bottom: 6pt;"><span style="background-color: transparent;">The PAU must be notified immediately, via a Purchasing Authority Change Request (PACR), of any change to the department&rsquo;s designation of the PCO.&nbsp; Click here to access the PACR.</span></li>
+</ol>
+<p style="margin-bottom: 6pt;"><span style="background-color: transparent;">The PCO will designate a Purchasing Authority Contact (PAC), within their organizational structure/chain of command, one for non-IT and one for IT.</span></p>
+<p style="margin-bottom: 6pt;"><span style="background-color: transparent;">The designated non-IT PAC must have oversight and review of all non-IT procurements and the IT PAC must have oversight and review of all IT procurements.</span></p>
+<p style="margin-bottom: 6pt;"><span style="background-color: transparent;">One individual can be designated as both the non-IT PAC and IT PAC if this individual has oversight of both non-IT and IT procurements.</span></p>
+<ol>
+    <li style="margin-bottom: 6pt;"><span style="background-color: transparent;">Must be at the level of:</span></li>
+</ol>
+<ul style="margin-left: 40px;">
+    <li style="margin-bottom: 6pt;"><span style="background-color: transparent;">Chief Procurement Officer</span></li>
+    <li style="margin-bottom: 6pt;"><span style="background-color: transparent;">Chief of Business Services</span></li>
+    <li style="margin-bottom: 6pt;"><span style="background-color: transparent;">Chief of Administration</span></li>
+    <li style="margin-bottom: 6pt;"><span style="background-color: transparent;">Branch Chief</span></li>
+    <li style="margin-bottom: 6pt;"><span style="background-color: transparent;">Staff Services Manager</span></li>
+</ul>
+<ol start="2">
+    <li style="margin-bottom: 6pt;"><span style="background-color: transparent;">PAC must sign and return the PAC Statement of Commitment.</span></li>
+    <li style="margin-bottom: 6pt;"><span style="background-color: transparent;">PAU must be notified immediately, via a PACR, of any change to the department&rsquo;s designation of the PAC.</span></li>
+    <li style="margin-bottom: 6pt;"><span style="background-color: transparent;">Mandatory training for PACs include:</span></li>
+</ol>
+<p style="margin-bottom: 6pt; margin-left: 60px;">a) CalPCA Basic Acquisition Certification Course.</p>
+<p style="margin-bottom: 6pt; margin-left: 60px;">b) Target Area Contract Preference Act (TACPA) training.</p>
+<p style="margin-bottom: 6pt; margin-left: 60px;">c) Generative Artificial Intelligence (GenAI) Procurement Training</p>
+<p style="margin-bottom: 6pt; margin-left: 40px;">Newly approved PACs must complete the above training within thirty (30) days of designation and send proof of completion to the DGS Procurement Division at: <a href="mailto:pams@dgs.ca.gov?subject=pams%40dgs.ca.gov" id="pams@dgs.ca.gov" title="pams@dgs.ca.gov">pams@dgs.ca.gov</a>. </p>
+<p style="margin-bottom: 6pt; margin-left: 40px;">If a newly approved PAC has already taken the above training, and if the training is the most recent version, the PAC is not required to repeat the same training and can submit the appropriate certificate(s).</p>
+<p style="margin-bottom: 6pt;"><span style="font-size: 20px; font-weight: bold; font-family: inherit;">PCO and PAC Information</span></p>
+<p style="margin-bottom: 6pt;"><span>When a purchasing authority document requires the signature of the PCO and/or PAC, the signature must match the PCO or PAC "Name."</span></p>
+<p style="margin-bottom: 15pt;"><span>If the PCO and/or PAC is unavailable to sign, the next highest-ranking official must sign on their behalf.&nbsp; If there is a change in PCO/PAC, there is a 30-day window to update the department's information.</span></p>
+<h4 style="color: #000000; margin-bottom: 6pt; text-align: left;"><span>Written Departmental Procurement Policies and Procedures</span></h4>
+<p style="margin-bottom: 6pt;"><span><strong><span>The department&rsquo;s responsibilities:</span></strong></span></p>
+<p style="margin-bottom: 6pt;">PCC <a rel="noopener noreferrer" href="https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=10333.&amp;lawCode=PCC" target="_blank">10333(a)(2)</a> &ldquo;Establishes written policies and procedures&hellip;&rdquo;</p>
+<p style="margin-bottom: 6pt;"><span> Establish and maintain written departmental procurement policies and procedures.</span></p>
+<p style="margin-bottom: 6pt;"><span><strong><span>The requirements include:</span></strong></span></p>
+<p style="margin-bottom: 6pt;"><span>Required policies and procedures are prescribed in the checklist please contact the <a href="mailto:PAMS@dgs.ca.gov">PAU</a>&nbsp;for a copy.</span></p>
+<ul>
+    <li style="margin-bottom: 6pt;"><span>Policies and procedures must be relevant to the dollar thresholds and type(s) of purchasing authority that is granted and/or being requested.</span></li>
+    <li style="margin-bottom: 15pt;"><span>Policies and procedures must be kept current.</span></li>
+</ul>
+<h4 style="color: #000000; margin-top: 8pt; margin-bottom: 6pt; text-align: left;"><span>Small Business Procurement and Contract Act</span></h4>
+<table>
+    <thead>
+        <tr>
+            <th style="border:1pt solid #000000;background-size: initial; background-origin: initial; background-clip: initial; background-color: #002060; padding-right: 5pt; padding-left: 5pt;   color: white;">
+            <h5 style="text-align: center;"><strong>The Department's Responsibilities:</strong></h5>
+            </th>
+            <th style="border:1pt solid #000000;background-size: initial; background-origin: initial; background-clip: initial; background-color: #002060; padding-right: 5pt; padding-left: 5pt;   color: white;">
+            <h5 style="text-align: center;"><strong>The Requirements Include:</strong></h5>
+            </th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td style="padding: 0in 5.4pt; border-style: solid; border-width: 1pt; text-align: left;"><span>Established procedures for complying with provisions of the Small Business Procurement and Contract Act (Government Code (GC), Section <a rel="noopener noreferrer" href="https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=14835.&amp;lawCode=GOV" target="_blank">14835</a> et seq.) and DVBE participation.</span></td>
+            <td style="padding: 0in 5.4pt; border-style: solid; border-width: 1pt; text-align: left;"><span>Direction for meeting the SB and DVBE business participation goals in state procurement as established by the DGS/PD in accordance with GC, Section <a rel="noopener noreferrer" href="https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=14838.&amp;lawCode=GOV" target="_blank">14838</a>.</span></td>
+        </tr>
+        <tr>
+            <td style="padding: 0in 5.4pt; border-style: solid; border-width: 1pt; text-align: left;"><span>PCC, Section&nbsp;<a rel="noopener noreferrer" href="https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=10333.&amp;lawCode=PCC" target="_blank">10333(a)(3)</a> &ldquo;Establishes procedures for complying with the provisions of the Small Business Procurement and Contract Act&rdquo;</span></td>
+            <td style="padding: 0in 5.4pt; border-style: solid; border-width: 1pt; text-align: left;">
+            <ul style="margin-left: -1em;">
+                <li style="margin-bottom: 6pt;"><span>Designating a department SB advocate when the department's contracting activities exceed $100,000.00 annually.</span></li>
+                <li style="margin-bottom: 6pt;"><span>Developing procedures for meeting the goals.</span></li>
+            </ul>
+            </td>
+        </tr>
+    </tbody>
+</table>
+<h4 style="color: #000000; margin-top: 20pt; margin-bottom: 6pt; text-align: left;"><span>Procurement Training</span></h4>
+<p style="color: #000000; margin-bottom: 6pt; text-align: left;"><span><strong><span>The department's responsibilities:</span></strong></span></p>
+<p style="color: #000000; margin-bottom: 6pt; text-align: left;"><span>PCC, Section&nbsp;<a rel="noopener noreferrer" href="https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=10333.&amp;lawCode=PCC" target="_blank">10333(a)(4)</a> &ldquo;Establishes policies for training personnel in purchasing law and procedures&hellip;&rdquo; e.g. Departmental and California Procurement and Contracting Academy [Cal-PCA] training when available.</span></p>
+<p style="color: #000000; margin-bottom: 6pt; text-align: left;"><span><strong><span>The requirements include:</span></strong></span></p>
+<ul>
+    <li style="color: #000000; margin-bottom: 6pt; text-align: left;"><span>Identify WHAT training is required for individuals involved in various roles in the acquisition process; HOW individuals sign up to receive the training; and WHEN these individuals should take the training (i.e. within the first 30 days of employment and how often afterwards).</span></li>
+    <li style="color: #000000; margin-bottom: 6pt; text-align: left;"><span>Log/track procurement training provided.</span></li>
+    <li style="color: #000000; margin-bottom: 6pt; text-align: left;"><span>Purchasing law, regulations, policies, procedures, and best practices.</span></li>
+    <li style="color: #000000; margin-bottom: 6pt; text-align: left;"><span>Controlling and reviewing purchasing practices.</span></li>
+    <li style="color: #000000; margin-bottom: 6pt; text-align: left;"><span>Auditing purchasing activities.</span></li>
+    <li style="color: #000000; margin-bottom: 6pt; text-align: left;"><span>Purchasing authority within the department.</span></li>
+    <li style="color: #000000; margin-bottom: 6pt; text-align: left;"><span>Cal-Cal-PCA training:&nbsp;</span>
+    <ul>
+        <li style="color: #000000; margin-bottom: 6pt; text-align: left;"><span>Only personnel that attend these required training classes can be authorized to execute contracts/purchase orders under purchasing authority from DGS/PD/PAU.</span></li>
+        <li style="color: #000000; margin-bottom: 6pt; text-align: left;"><span>Training must match the acquisition methods and dollar thresholds of purchasing authority granted coupled with each personnel&rsquo;s authorization to conduct acquisitions under the various methods and at various dollar thresholds.&nbsp; For instance, an incidental buyer that is authorized to conduct acquisitions under $5,000 utilizing the Fair and Reasonable acquisition method would need to take Cal-PCA Basic Acquisition and the Fair and Reasonable workshop.</span></li>
+    </ul>
+    </li>
+</ul>
+<h4 style="color: #000000; margin-top: 15pt; margin-bottom: 6pt; text-align: left;"><span>Controlling and Reviewing Purchasing Practices</span></h4>
+<p style="color: #000000; margin-bottom: 6pt; text-align: left;"><span><strong><span>The department's responsibilities:</span></strong></span></p>
+<p style="color: #000000; margin-bottom: 6pt; text-align: left;"><span>PCC, Section <a rel="noopener noreferrer" href="https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=10333.&amp;lawCode=PCC" target="_blank">10333(4)</a> &ldquo;Establishes policies for &hellip; controlling and reviewing purchasing practices&hellip;&rdquo;</span></p>
+<p style="color: #000000; margin-bottom: 6pt; text-align: left;"><span><strong>The requirements include:</strong></span></p>
+<p style="color: #000000; margin-bottom: 15pt; text-align: left;"><span>Management oversight; review and approval of requisitions, solicitations, awards, and purchase documents/contracts; internal audits; training; procurement log; documentation checklists; database tracking (SCPRS); and ethics training.</span></p>
+<h4 style="color: #000000; margin-top: 6pt; margin-bottom: 6pt;">Auditing Purchasing Activities</h4>
+<p style="color: #000000; margin-top: 6pt; margin-bottom: 6pt;"><span><strong>The department's responsibilities:</strong></span></p>
+<p style="color: #000000; margin-top: 6pt; margin-bottom: 6pt;"><span>PCC, Section&nbsp;<a href="https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=10333.&amp;lawCode=PCC">10333(4)</a> &ldquo;Establishes policies for &hellip; auditing purchasing activities&hellip;&rdquo;</span></p>
+<p style="color: #000000; margin-top: 6pt; margin-bottom: 6pt;"><span><strong>The requirements include:</strong></span></p>
+<p style="color: #000000; margin-top: 6pt; margin-bottom: 6pt;"><span>Ensure all procurement/contracting activities conducted by the department fully comply with State law, appropriations, regulations, executive orders, SCM, and other State and department policies and procedures for any and all non-IT and IT goods and services.</span></p>
+<ul>
+    <li style="color: #000000; margin-bottom: 6pt; text-align: left;"><span>Procurement documents are made available for review and inspection by DGS.</span></li>
+    <li style="color: #000000; margin-bottom: 6pt; text-align: left;"><span>Provide timely response to any inquiries, deficiencies, and/or findings.</span></li>
+    <li style="color: #000000; margin-bottom: 15pt; text-align: left;"><span>Submitting any audit reports, documents and/or findings upon request.</span></li>
+</ul>
+<h4 style="color: #000000; margin-top: 6pt; margin-bottom: 6pt;"><span>Sub-Delegating within the Agency</span></h4>
+<p style="color: #000000; margin-top: 6pt; margin-bottom: 6pt;"><span><strong>The department's responsibilities:</strong></span></p>
+<p style="color: #000000; margin-top: 6pt; margin-bottom: 6pt;"><span>PCC, Section <a rel="noopener noreferrer" href="https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=10333.&amp;lawCode=PCC" target="_blank">10333(4)</a> &ldquo;Establishes policies for&hellip;delegating purchasing authority within the agency.&rdquo;</span></p>
+<p style="color: #000000; margin-top: 6pt; margin-bottom: 6pt;"><span><strong>The requirements include:</strong></span></p>
+<p style="color: #000000; margin-top: 6pt; margin-bottom: 15pt;"><span>Policy on how staff assignments are determined in the procurement unit and in other offices/units outside of the procurement unit that have sub-delegated purchasing authority. Identify staff positions/classifications, relevant training and experience their assigned purchasing categories (LPA, competitive, IT, non-IT, etc.), and their dollar limits, etc.</span></p>
+<h4 style="color: #000000; margin-top: 6pt; margin-bottom: 6pt;">Ethics and Conflicts</h4>
+<p style="color: #000000; margin-top: 6pt; margin-bottom: 6pt;"><span><strong>The department's responsibilities:</strong></span></p>
+<p style="color: #000000; margin-top: 6pt; margin-bottom: 6pt;"><span>Department personnel involved in procurement activities are either directly or indirectly spending public funds and are subject to public scrutiny.</span></p>
+<p style="color: #000000; margin-top: 6pt; margin-bottom: 6pt;"><span><strong>The requirements include:</strong></span></p>
+<ul>
+    <li><span>Act responsibly.</span></li>
+    <li><span>Conduct business honestly.</span></li>
+    <li><span>Avoid wasteful and impractical purchasing practices.</span></li>
+    <li><span>Avoid real or perceived conflicts when conducting business on the State's behalf.</span></li>
+    <li><span>Advise departmental personnel of expected standards of ethical and moral behavior during any procurement activities involving their participation.</span></li>
+</ul>
+<p style="color: #000000; margin-top: 6pt; margin-bottom: 15pt;"><span>Click here to access the <a rel="noopener noreferrer" href="http://www.fppc.ca.gov/" target="_blank">Fair Political Practices Commission's</a> webpage for more information.</span></p>
+<h4 style="color: #000000; margin-top: 6pt; margin-bottom: 6pt;">Separation of Duties</h4>
+<p style="color: #000000; margin-top: 6pt; margin-bottom: 6pt;"><span><strong>The department's responsibilities:</strong></span></p>
+<p style="color: #000000; margin-top: 6pt; margin-bottom: 6pt;"><span>Departments with any type of purchasing authority must maintain sufficient separation of duties in order to reduce the risk of error or fraud in the department's purchasing program.</span></p>
+<p style="color: #000000; margin-top: 6pt; margin-bottom: 6pt;"><span><strong>The requirements include:</strong></span></p>
+<p style="color: #000000; margin-top: 6pt; margin-bottom: 6pt;"><span>Segregated duties to separate the responsibilities for:</span></p>
+<ul>
+    <li style="color: #000000; margin-top: 6pt; margin-bottom: 6pt;"><span>A buyer that conducts an acquisition shall not approve the purchase document.</span></li>
+    <li style="color: #000000; margin-top: 6pt; margin-bottom: 6pt;"><span>Staff approving the purchase document shall not acknowledge or receive the goods or services.</span></li>
+    <li style="color: #000000; margin-top: 6pt; margin-bottom: 6pt;"><span>Approving invoices.</span></li>
+    <li style="color: #000000; margin-top: 6pt; margin-bottom: 6pt;"><span>Staff that approve invoices shall not prepare payments.</span></li>
+</ul>
+<p style="color: #000000; margin-top: 6pt; margin-bottom: 6pt;"><span>No one person should control more than one of the key aspects of a procurement activity.</span></p>
+<p style="color: #000000; margin-top: 6pt; margin-bottom: 15pt;"><span>The FI$Cal system enforces separation of duties based on user roles.</span></p>
+<h4 style="color: #000000; margin-top: 6pt; margin-bottom: 6pt;">Reporting Requirements</h4>
+<p style="color: #000000; margin-top: 6pt; margin-bottom: 6pt;"><span><strong>The department's responsibilities:</strong></span></p>
+<p style="color: #000000; margin-top: 6pt; margin-bottom: 6pt;">Submit procurement reports as required and on a timely basis.</p>
+<p style="color: #000000; margin-top: 6pt; margin-bottom: 6pt;"><strong>The requirements include:</strong></p>
+<ul>
+    <li style="color: #000000; margin-top: 6pt; margin-bottom: 6pt;">Documents during the annual purchasing authority review.</li>
+    <li style="color: #000000; margin-top: 6pt; margin-bottom: 6pt;">Purchasing authority deficiencies.</li>
+    <li style="color: #000000; margin-top: 6pt; margin-bottom: 6pt;">Responses/resolutions to a purchasing program compliance review.</li>
+    <li style="color: #000000; margin-top: 6pt; margin-bottom: 15pt;"><span>Other reports as required by statute or by the DGS/PD.</span></li>
+</ul>
+<h4 style="color: #000000; margin-top: 6pt; margin-bottom: 6pt;">Audits</h4>
+<p style="margin-top: 6pt; margin-bottom: 6pt;"><span><strong>The department's responsibilities:</strong></span></p>
+<p style="margin-top: 6pt; margin-bottom: 6pt;"><span>Ensure all procurement/contracting activities conducted by the department fully comply with State law, appropriations, regulations, executive orders, SCM, and other State and department policies and procedures for any and all non-IT and IT goods and services.</span></p>
+<p style="margin-top: 6pt; margin-bottom: 6pt;"><span><strong>The requirements include:</strong></span></p>
+<ul>
+    <li style="margin-top: 6pt; margin-bottom: 6pt;"><span>Procurement documents are made available for review and inspection by DGS.</span></li>
+    <li style="margin-top: 6pt; margin-bottom: 6pt;"><span>Provide timely response to any inquiries, deficiencies, and/or findings.</span></li>
+    <li style="margin-top: 6pt; margin-bottom: 15pt;"><span>Submitting any audit reports, documents and/or findings upon request.</span></li>
+</ul>
+<h4 style="color: #000000; margin-top: 6pt; margin-bottom: 6pt;">Americans with Disabilities Act (ADA)</h4>
+<p style="margin-top: 6pt; margin-bottom: 6pt;"><span><strong>The department's responsibilities:</strong></span></p>
+<p style="margin-top: 6pt; margin-bottom: 6pt;">Comply with the non-discrimination requirements of Americans with Disabilities Act (ADA).</p>
+<p style="margin-top: 6pt; margin-bottom: 6pt;"><strong>The requirements include:</strong></p>
+<ul>
+    <li style="margin-top: 6pt; margin-bottom: 6pt;">Ensuring that all departmental programs, activities, and services are available to all persons, including persons with disabilities.</li>
+    <li style="margin-top: 6pt; margin-bottom: 15pt;"><span>Ensure the department&rsquo;s ADA Coordinator will be available to assist and respond to persons with disabilities needing a reasonable accommodation to participate in the procurement process.</span></li>
+</ul>
+<h4 style="color: #000000; margin-top: 6pt; margin-bottom: 6pt;">Conflict of Interest (COI)</h4>
+<p style="margin-top: 6pt; margin-bottom: 6pt;"><span><strong>The department's responsibilities:</strong></span></p>
+<p style="margin-top: 6pt; margin-bottom: 6pt;"><span>Ensure that contracting personnel are free from conflict of interest.</span></p>
+<p style="margin-top: 6pt; margin-bottom: 6pt;"><span><strong>The requirements include:</strong></span></p>
+<ul>
+    <li style="margin-top: 6pt; margin-bottom: 6pt;"><span>Maintaining signed Conflict of Interest (COI) statements for every staff person involved in the procurement process.</span>
+    <ul>
+        <li style="margin-top: 6pt; margin-bottom: 6pt;">Staff involved in:
+        <ul>
+            <li style="margin-top: 6pt; margin-bottom: 6pt;">Soliciting bids.</li>
+            <li style="margin-top: 6pt; margin-bottom: 6pt;">Preparing procurement documents.</li>
+            <li style="margin-top: 6pt; margin-bottom: 6pt;">Approving procurement documents.</li>
+            <li style="margin-top: 6pt; margin-bottom: 6pt;">Receiving goods/services.</li>
+            <li style="margin-top: 6pt; margin-bottom: 6pt;">Approving payment.</li>
+            <li style="margin-top: 6pt; margin-bottom: 6pt;">Making the payment.</li>
+        </ul>
+        </li>
+    </ul>
+    </li>
+    <li style="margin-top: 6pt; margin-bottom: 6pt;">Ensuring the employee signs a COI at least once during his/her tenure with the department.</li>
+    <li style="margin-top: 6pt; margin-bottom: 6pt;">A reference to or inclusion of GC, Section <a rel="noopener noreferrer" href="https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=19990.&amp;lawCode=GOV" target="_blank">19990</a></li>
+    <li style="margin-top: 6pt; margin-bottom: 15pt;"><span>Click here for a&nbsp;sample <a rel="noopener noreferrer" href="https://www.dgs.ca.gov/-/media/73485667EC3A486CA8ED0119CB5B9E68.ashx" target="_blank">COI Statement</a>.</span></li>
+</ul>
+<h4 style="color: #000000; margin-top: 6pt; margin-bottom: 6pt;">Obtaining Other Required Approvals</h4>
+<p style="margin-top: 6pt; margin-bottom: 6pt;"><span><strong>The department's responsibilities:</strong></span></p>
+<p style="margin-top: 6pt; margin-bottom: 6pt;"><span>Whenever an acquisition warrants, secure and document any approval required by:</span></p>
+<ul>
+    <li style="margin-top: 6pt; margin-bottom: 6pt;">
+    <p>California Correctional Training and Rehabilitation Authority (CALCTRA)</p>
+    </li>
+    <li style="margin-top: 6pt; margin-bottom: 6pt;">DGS/PD</li>
+    <li style="margin-top: 6pt; margin-bottom: 6pt;">California Department of Technology/ Statewide Technology Procurement Division (STPD)</li>
+    <li style="margin-top: 6pt; margin-bottom: 6pt;">DGS/Office of Fleet Administration (OFAM)</li>
+    <li style="margin-top: 6pt; margin-bottom: 6pt;">DGS/Office of Legal Services (OLS)</li>
+    <li style="margin-top: 6pt; margin-bottom: 6pt;">DGS/Office of Records &amp; Information Management (ORIM) as applicable to GC, Section 14755</li>
+    <li style="margin-top: 6pt; margin-bottom: 6pt;"><span>Any other required approvals.</span></li>
+</ul>
+<p style="margin-top: 6pt; margin-bottom: 6pt;"><span><strong>The requirements include:</strong></span></p>
+<p style="margin-top: 6pt; margin-bottom: 15pt;"><span>Maintaining evidence in the procurement files of appropriate approvals being obtained prior to conducting a procurement activity or contract execution, as applicable.</span></p>
+<h4 style="color: #000000; margin-top: 6pt; margin-bottom: 6pt;">Procurement Personnel</h4>
+<p style="margin-top: 6pt; margin-bottom: 6pt;"><span>All personnel involved in the procurement process must have the appropriate training, experience, level of responsibility, and accountability as necessary to ensure compliance with all State laws, regulations, executive orders, and with all DGS/PD policies, procedures, and best practices.</span></p>
+<p style="margin-top: 6pt; margin-bottom: 15pt;"><span>Personnel conducting state procurement must maintain professional and ethical standards.</span></p>
+<h4 style="color: #000000; margin-top: 6pt; margin-bottom: 6pt;"><span>Availability of Procurement Files and Related Information</span></h4>
+<p style="color: #000000; margin-top: 6pt; margin-bottom: 15pt;"><span>Departments are required to provide purchasing authority documentation (complete contract/procurement files) and related information to DGS/PD upon request and shall not withhold such documentation and/or information.</span></p>
+    </p>
+    
+</div>
+            <hr />
+<div class="row">
+    <h1>Purchasing Authority Roles and Responsibilities - 100.4</h1>
+    <p>
+        <p style="margin-top: 10pt; margin-bottom: 15pt;"><span>Please refer to the&nbsp;<a href="~/link.aspx?_id=911DED1224334A41A7C322B2F2DDA2CD&amp;_z=z">Roles &amp; Responsibilities</a>&nbsp;chapter for further information.</span></p>
+    </p>
+    
+</div>
+            <hr />
+<div class="row">
+    <h1>FI$Cal Role Mapping - 100.5</h1>
+    <p>
+        <h4 style="color: #000000; margin-top: 10pt; margin-bottom: 6pt; text-align: left;"><span>Role Mapping Requirement</span></h4>
+<p style="margin-bottom: 10pt;"><span>FI$Cal&rsquo;s role mapping, also referred to as &ldquo;end user access&rdquo;, describes and documents the FI$Cal end user roles related to the FI$Cal system. End user roles are organized by business process area and must be appropriately assigned in order to complete or process transactions in the FI$Cal system.</span></p>
+<p style="margin-bottom: 10pt;"><span>The FI$Cal End User Role Description Handbook provides role descriptions and details for each role related to the purchasing process.&nbsp;&nbsp;To access the FI$Cal End User Role Description Handbook refer to the&nbsp;<a rel="noopener noreferrer" href="https://fiscal.ca.gov/user-support/fiscal-service-center/end-user-access/" target="_blank">FI$Cal End User Access webpage</a>.</span></p>
+<p style="margin-bottom: 15pt;"><span>To add or change an end user&rsquo;s role, contact the FI$Cal Service Center &nbsp;at <a href="mailto:fiscalservicecenter@fiscal.ca.gov">fiscalservicecenter@fiscal.ca.gov</a> or toll free by phone at 1-855-347-2250.</span></p>
+    </p>
+    
+</div>
+            <hr />
+<div class="row">
+    <h1>Deficiency Notices - 100.6</h1>
+    <p>
+        <h4 style="color: #000000; margin-top: 10pt; margin-bottom: 6pt; text-align: left;"><span>General</span></h4>
+<p style="margin-bottom: 6pt;"><span>A Deficiency Notice is a formal mechanism to document non-compliance with Purchasing Authority standards. The purpose of this documentation is to aid state departments in taking appropriate corrective action.</span></p>
+<p style="margin-bottom: 6pt;">State departments with purchasing authority may be cited for a deficiency resulting from, but not limited to:</p>
+<ul>
+    <li style="margin-bottom: 6pt;">Purchasing Authority Reviews</li>
+    <li style="margin-bottom: 6pt;">Non-compliance allegations</li>
+    <li style="margin-bottom: 6pt;">DGS audit findings</li>
+    <li style="margin-bottom: 6pt;">Bureau of State Audits (BSA) audit findings</li>
+</ul>
+<p style="margin-bottom: 15pt;"><span>The state department&rsquo;s Procurement and Contracting Officer (PCO) is responsible for providing responses to all inquiries and the Deficiency Notice.</span></p>
+<h4 style="color: #000000; margin-bottom: 6pt; text-align: left;"><span>Allegations of Non-Compliance&nbsp;</span></h4>
+<p style="margin-bottom: 6pt;"><strong><span></span></strong><span style="background-color: transparent;">The Purchasing Authority Unit (PAU) occasionally receives allegations of non-compliance with Purchasing Authority standards (standards include <br />
+State policies, procedures, and laws pertaining to contracting/procurement).&nbsp; The PAU receives these allegations from a variety of sources such as suppliers or other units within the Procurement Division (PD).&nbsp; The PAU may be notified of non-compliance or deficiency issues by way of media coverage of a department&rsquo;s procurement, a response to an audit, or executive management may have been contacted with concerns. Allegations are researched by the PAU.</span></p>
+<p style="margin-bottom: 15pt;"><span style="background-color: transparent;"></span></p>
+<h4 style="color: #000000; margin-bottom: 6pt; text-align: left;"><span>Audit Findings</span></h4>
+<p style="margin-bottom: 6pt;"><span>Every department granted purchasing authority undergoes audits conducted by DGS&rsquo; Office of Audit Services, Bureau of State Audits, or other governmental entities. Departments are typically audited once every three years. When an audit is conducted, DGS/PD is notified. PAU analysts review these findings to determine whether or not a department is cited for a deficiency depending upon the severity of the results.</span></p>
+<h4 style="color: #000000; margin-bottom: 6pt; text-align: left;"><span>Researching Allegations&nbsp;</span></h4>
+<p style="margin-bottom: 6pt;"><span>As a result of a non-compliance report or an audit, the PAU may conduct a quality assurance review.&nbsp; The PAU will notify the state department&rsquo;s PCO of the allegation and ask for a response.&nbsp; The PAU may request that the department submit specific procurement files or may conduct an onsite review.</span></p>
+<h4 style="color: #000000; margin-top: 8pt; margin-bottom: 6pt; text-align: left;"><span>Corrective Action Plan</span></h4>
+<p style="margin-bottom: 6pt;">In order to properly address deficiencies, the PAU may ask the department to produce their own Corrective Action Plan (CAP).</p>
+<p style="color: #000000; margin-bottom: 15pt; text-align: left;"><span> PAU will notify the department verbally and/or in writing of the appropriate timeframe for the CAP to be completed.</span></p>
+    </p>
+    
+</div>
+            <hr />
+<div class="row">
+    <h1>Applying for New Purchasing Authority - 100.7</h1>
+    <p>
+        <h4 style="color: #000000; margin-top: 10pt; margin-bottom: 6pt; text-align: left;"><span>Requesting New Purchasing Authority&nbsp;</span></h4>
+<p style="margin-bottom: 6pt;"><span>A state department that does not currently have purchasing authority must submit a Purchasing Authority Application (PAA) and required attachments (as noted on the PAA) to the Purchasing Authority Unit (PAU).</span></p>
+<p style="margin-bottom: 6pt;"><span>Contact <a href="mailto:PAMS@dgs.ca.gov">PAU</a> for a copy of the Purchasing Authority Application (PAA). The PAA includes procedures on how to complete and submit the request.</span></p>
+<p style="margin-bottom: 12pt;"><span></span>Review and approval processing time is approximately 30 days.</p>
+<h4 style="color: #000000; margin-bottom: 6pt; text-align: left;"><span>Approval of a Purchasing Authority Application (PAA)&nbsp;</span></h4>
+<p style="margin-bottom: 6pt;"><strong><span></span></strong><span style="background-color: transparent;">The Purchasing Authority Unit (PAU) will review the PAA to ensure that all attachments are received, complete, and that the content is compliant with purchasing authority requirements.</span></p>
+<p style="margin-bottom: 6pt;"><span style="background-color: transparent;">Upon approval of the PAA by the PAU, the state department will receive a Purchasing Authority Approval Letter (PAAL) that specifies the approved purchasing authority acquisition types, methods, and corresponding dollar thresholds.</span></p>
+<p style="margin-bottom: 6pt;"><span style="background-color: transparent;">PAALs will be electronically mailed to the state department's Purchasing Authority Contact (PAC), with a copy to the Procurement and Contracting Officer (PCO).&nbsp; If the state department has not designated a PAC, the PAAL will be electronically mailed to the PCO.</span></p>
+<p style="margin-bottom: 6pt;"><span style="background-color: transparent;">For state departments purchasing on behalf of other state departments, the primary state department is responsible for notifying the secondary state department of the approval.&nbsp;</span></p>
+<p style="margin-bottom: 15pt;"><span style="background-color: transparent;"></span></p>
+<h4 style="color: #000000; margin-bottom: 6pt; text-align: left;"><span>The Purchasing Authority Number</span></h4>
+<p style="margin-bottom: 15pt;"><span>The purchasing authority number is assigned by the PAU upon approval of the PAA and is identified on the PAAL.</span></p>
+<h4 style="color: #000000; margin-bottom: 6pt; text-align: left;"><span>Renewing Existing Purchasing Authority</span></h4>
+<p style="margin-bottom: 15pt;"><span>Effective January 2016, state departments do not need to renew their purchasing authority on an annual basis.</span></p>
+    </p>
+    
+</div>
+            <hr />
+<div class="row">
+    <h1>Changes to Purchasing Authority - 100.8</h1>
+    <p>
+        <h4 style="color: #000000; margin-top: 10pt; margin-bottom: 6pt; text-align: left;"><span>General</span></h4>
+<p style="margin-bottom: 6pt;"><span>The Purchasing Authority Change Request (PACR) is completed by departments that currently have purchasing authority and seek to change one of the following:</span></p>
+<ul>
+    <li style="margin-bottom: 6pt;"><span>Increase to dollar threshold(s).</span></li>
+    <li style="margin-bottom: 6pt;"><span>Change or update the Procurement and Contracting Officer (PCO) and/or Purchasing Authority Contacts (PAC) information.</span></li>
+    <li style="margin-bottom: 15pt;"><span>Add a "Secondary" department or changes to a "Secondary" department's information such as PCO designation or updates to contact information.</span></li>
+</ul>
+<h4 style="color: #000000; margin-bottom: 6pt; text-align: left;"><span>When Must a PACR Be Submitted?</span></h4>
+<p style="margin-bottom: 6pt;"><strong><span></span></strong><span style="background-color: transparent;">Increases to purchasing authority dollar thresholds can be submitted any time for certain Transaction Based Increase Requests and not more frequently than annually for General Increase Requests.</span></p>
+<p style="margin-bottom: 6pt;"><span style="background-color: transparent;">Departments must submit a PACR within 30 days when:</span></p>
+<ul>
+    <li style="margin-bottom: 6pt;"><span style="background-color: transparent;">Designating a new Procurement &amp; Contracting Officer (PCO).</span></li>
+    <li style="margin-bottom: 6pt;"><span style="background-color: transparent;">Changing any of the PCO's information.</span></li>
+    <li style="margin-bottom: 6pt;"><span style="background-color: transparent;">Designating a new Purchasing Authority Contact (PAC).</span></li>
+    <li style="margin-bottom: 6pt;"><span style="background-color: transparent;">Changing any of the PAC's information.</span></li>
+    <li style="margin-bottom: 6pt;"><span style="background-color: transparent;">A Secondary Department designates a new PCO or any of their PCO information changes.</span></li>
+</ul>
+<p style="margin-bottom: 15pt;"><span>Requesting authority to conduct acquisitions on behalf of another state department can be submitted at any time.</span></p>
+<h4 style="color: #000000; margin-bottom: 6pt; text-align: left;"><span>Requesting an Increase to Purchasing Authority</span></h4>
+<p style="margin-bottom: 6pt;"><span>Departments interested in requesting an increase in their purchasing authority dollar threshold(s) may request an increase by completing and submitting a Purchasing Authority Change Request to the Purchasing Authority Unit (PAU) at <a href="mailto:pams@dgs.ca.gov">pams@dgs.ca.gov</a>.</span></p>
+<p style="margin-bottom: 10pt;"><span></span>Two types of increases are available:</p>
+<ol>
+    <li style="margin-bottom: 6pt;"><span style="text-decoration: underline;">General Increase</span></li>
+</ol>
+<ul>
+    <li style="margin-bottom: 6pt;"><span>This is an increase in purchasing authority for a specific category (i.e. "Competitive")</span></li>
+    <li style="margin-bottom: 10pt;"><span>Once an increase is granted, it must remain for a minimum of three years before another increase request will be considered.</span></li>
+</ul>
+<ol start="2">
+    <li style="margin-bottom: 10pt;"><span style="text-decoration: underline;">Transaction-Based Increase</span></li>
+</ol>
+<ul>
+    <li style="margin-bottom: 6pt;"><span>This is a one-time increase for a single transaction/acquisition.</span></li>
+    <li style="margin-bottom: 6pt;"><span>"Transaction-Based" increases may be requested at any time.</span></li>
+    <li style="margin-bottom: 6pt;"><span>Transaction-Based increases will not be accepted in instances where the dollar threshold requested is in the "formal" range and where the current purchasing authority is in the "informal" range.</span></li>
+</ul>
+<p style="margin-bottom: 10pt;"><span>The department's purchasing authority must be in good standing to be considered for an increase. In good standing means that the department is reporting as required, does not have unresolved, severe, or continuous deficiencies, and has procurement policy and procedures that have been approved by the PAU.  Additional requirements apply for General increase requests (i.e. additional staff, training, etc.) and for high dollar value Transaction-Based increase requests (i.e. department's internal legal counsel review).</span></p>
+<h4 style="margin-bottom: 10pt;"><span>Conditions and Differences for Increase Requests</span></h4>
+<p style="margin-bottom: 10pt;"><span>If the department's purchasing authority is in good standing, there are three things a department must fulfill to be considered for an increase. It is recommended that the department discuss PACR requests with their assigned Purchasing Authority Analyst prior to completing the PACR.</span></p>
+<ol>
+    <li style="margin-bottom: 10pt;"><strong><span style="text-decoration: underline;">Ask.</span></strong><span> Requests must be submitted utilizing the Purchasing Authority Change Request (PACR) form prior to advertising and/or release of the solicitation to suppliers.  Requesting an increase typically adds time to the acquisition process due to the oversight required to determine eligibility and capability; departments must allow ample time.</span></li>
+    <li style="margin-bottom: 10pt;"><strong><span style="text-decoration: underline;">Qualify.</span></strong><span> The PAU will conduct an initial inspection of the request utilizing information received from the department via the PACR and criteria found in the PACR Assessment.  The following are key factors of consideration:</span></li>
+</ol>
+<ul style="margin-left: 40px;">
+    <li style="margin-bottom: 10pt;"><span>Is the request complete and signed by the PCO?</span></li>
+    <li style="margin-bottom: 10pt;"><span>Is the department's purchasing authority in good standing?</span></li>
+    <li style="margin-bottom: 10pt;"><span>Is the department a good candidate (past performance and staffing are main factors)? For example, if a department's organizational structure/staffing does not support procurement professionals with expertise and training to conduct certain high dollar value acquisitions, they may not be granted an increase.  In these cases, it is most efficient and in the best interest of the State to submit the request to PD One Time Acquisitions (OTA) to purchase on behalf of the department rather than request an increase in purchasing authority.</span></li>
+    <li style="margin-bottom: 10pt;"><span>Has the department buying staff completed relevant and/or required training for the requested acquisition method?</span></li>
+    <li style="margin-bottom: 10pt;"><span>Does the department have the expertise, experience, knowledge, and internal procurement policies and procedures to support the type(s), category, and dollar threshold limits of authority requested?</span></li>
+    <li style="margin-bottom: 10pt;"><span>Does the acquisition method for the requested increase make good business sense and offer a sufficient level of competition? (Specific to Transaction Based Request)</span></li>
+</ul>
+<ol start="3">
+    <li style="margin-bottom: 25pt;"><strong><span style="text-decoration: underline;">Demonstrate.</span></strong><span> Once the initial assessment is completed, and it is determined that the request may move forward, the PAU will ask the department to demonstrate their ability to conduct an acquisition at the requested dollar threshold. </span></li>
+</ol>
+<p style="page-break-after: always;">
+</p>
+<p style="margin-bottom: 10pt; text-align: center;"><strong>TRANSACTION BASED INCREASE REQUEST</strong></p>
+<p style="margin-bottom: 10pt; text-align: left;"><span style="text-align: left;">*</span><em style="text-align: left;">If the PAU determines that documentation of a recent acquisition sufficiently demonstrated that the agency is capable of conducting an acquisition utilizing the requested acquisition method and at the requested dollar value, the PAU reserves the right to waive some or all of the oversight steps noted below for transaction based increase requests.</em></p>
+<p style="margin-bottom: 6pt; text-align: left;"><span><strong><span style="text-decoration: underline;">Oversight Method</span></strong></span><span> - </span><span>The agency will demonstrate capability by conducting the acquisition under PAU oversight.
+Internal PD and PAU procedures may involve oversight by another unit within PD such as the Multiple Awards Program Section (MAPS) for certain transactions executed under contracts that are managed by MAPS.  Although another area in PD may be involved in the oversight process, the ultimate authority to increase purchasing authority is with PAU.</span></p>
+<p style="margin-bottom: 6pt; text-align: left;"><span>Key components of the oversight review include the review and approval of the following:</span></p>
+<p style="margin-bottom: 10pt; text-align: left;"><strong><span style="text-decoration: underline;">Step 1:</span></strong> The solicitation document, any changes, addenda, Q&amp;As, etc.  (PAU must approve prior to advertising and/or release to suppliers. The PAU will work with PD's Engineering Unit to seek approval of the specifications and evaluation criteria).  PAU will verify competition was achieved, CMAS min # of suppliers participated, SB/DVBE, etc. before evaluation.</p>
+<p style="margin-bottom: 10pt; text-align: left;"><span><strong><span style="text-decoration: underline;">Step 2:</span></strong> The Evaluation and Selection Report or other documentation showing how the bids/offers were evaluated (PAU must approve prior to award).</span></p>
+<p style="margin-bottom: 15pt; text-align: left;"><span><strong><span style="text-decoration: underline;">Step 3:</span></strong> The final contract/agreement (PAU must approve prior to the start date and prior to the department executing the contract under their delegated purchasing authority).</span></p>
+<p style="margin-bottom: 15pt; text-align: center;"><span style="text-align: center;"><strong>GENERAL INCREASE REQUEST</strong></span></p>
+<p style="margin-bottom: 6pt; text-align: left;"><span>Demonstration of capability may include one of two methods:</span></p>
+<ol>
+    <li style="margin-bottom: 2pt; text-align: left;"><span><strong><span style="text-decoration: underline;">Oversight Method</span></strong> - The department will conduct <strong><span style="text-decoration: underline;">two</span></strong> acquisitions under PAU oversight as outlined in the left column. </span></li>
+</ol>
+<p style="margin-bottom: 2pt; text-align: left; margin-left: 40px;"><span> This method is applied when requesting an increase from the "informal" to "formal" range and can also be used to increase to a higher dollar value within the "informal" range.</span></p>
+<p style="margin-bottom: 2pt; text-align: left;"><span><strong><span style="text-decoration: underline;">OR</span></strong></span></p>
+<ol start="2">
+    <li style="margin-bottom: 2pt; text-align: left;"><strong><span style="text-decoration: underline;">Audit Method</span></strong><span>: The department will provide two copies of complete procurement files for acquisitions that are comparable in dollar value (transactions must be within 20% of the existing purchasing authority delegation) and within the same purchasing authority category as the requested increase.
+    These acquisitions must have been completed within the last twelve months. PAU will audit the files and provide findings to the department.  If significant findings exist, the increase will not be granted.</span></li>
+</ol>
+<p style="margin-top: 2pt; margin-bottom: 6pt; text-align: left; margin-left: 40px;"><span></span>The audit method is <strong><span style="text-decoration: underline;">not</span></strong> used when a department is requesting an increase in "Competitive" purchasing authority from the "informal" to "formal" range.</p>
+<p style="margin-bottom: 8pt; text-align: left;"><span>PD professionals will mentor buyers, document performance, and provide a performance assessment to the department.</span></p>
+<p style="margin-bottom: 8pt; text-align: left;"><span>All approved&nbsp;<span style="letter-spacing: -0.2pt;">transaction based increase request</span>&nbsp;PACRs must be maintained in the department's procurement file.</span></p>
+<p style="margin-bottom: 15pt; text-align: left;"><span>Contact <a href="mailto:PAMS@dgs.ca.gov">PAU</a>&nbsp;to access the PACR and the PACR Assessment.</span></p>
+    </p>
+    
+</div>
+            <hr />
+<div class="row">
+    <h1>Procuring for Another Department (Secondary Department) - 100.9</h1>
+    <p>
+        <h4 style="color: #000000; margin-top: 10pt; margin-bottom: 6pt; text-align: left;"><span>Procuring for Another Department (Secondary Department)&nbsp;</span></h4>
+<p style="margin-bottom: 6pt;"><span>Departments must obtain DGS/PD approval to purchase on behalf of another department. Submission of the Purchasing Authority Application (PAA) is required for DGS/PD approval.</span></p>
+<p style="margin-bottom: 15pt;"><span>To assist small departments with their business needs, DGS/PD will consider PAAs for one department to procure for another.&nbsp; It is not a standard practice, nor is it intended to set a precedent, to allow one department to procure for another department.&nbsp; Rather, this practice may be allowed where needed by departments without procurement staff or when the procurement staff does not have the requisite procurement expertise.&nbsp;</span></p>
+<h4 style="color: #000000; margin-bottom: 6pt; text-align: left;"><span>Requesting Authority to Procure for Another Department</span></h4>
+<p style="margin-bottom: 15pt;"><strong><span></span></strong><span style="background-color: transparent;">Authority for one department to procure for another is not automatically granted by virtue of a department being granted purchasing authority.&nbsp; This authority must be requested.&nbsp; If approved, the authority will be granted to the procuring department for the same purchasing authority number(s), type(s), category/sub-category(ies), and dollar threshold limits for which the procuring department has been approved.</span></p>
+<h4 style="color: #000000; margin-bottom: 6pt; text-align: left;"><span>Conditions for Requesting Authority to Procure for Another Department</span></h4>
+<p style="margin-bottom: 6pt;"><span>Departments may request authority to purchase for another department and may be granted such authority under the following conditions:</span></p>
+<ul>
+    <li style="margin-bottom: 6pt;"><span>Both departments must reside within the same Agency.</span><span></span></li>
+    <li style="margin-bottom: 6pt;"><span>If the department for which procurement activities will be conducted does not have the requisite procurement expertise to conduct its own procurement activities, the reason for the lack of staff and/or staff expertise must be explained, as well as the reason(s) for not submitting the procurement activities to the DGS/PD.</span></li>
+    <li style="margin-bottom: 6pt;"><span>The procuring department must have current purchasing authority and a purchasing authority history that supports its ability to conduct procurement activities for another department.</span></li>
+    <li style="margin-bottom: 6pt;"><span>The purchasing authority will be granted to the procuring department for the same purchasing authority number(s), type(s), category/sub-category(ies), and dollar threshold limits for which the procuring department is currently authorized.&nbsp; The department granted purchasing authority to procure for another department is accountable and responsible for procurement activities conducted under that purchasing authority.</span></li>
+    <li style="margin-bottom: 6pt;"><span>Authority to procure for another department will not be granted to a department requesting new purchasing authority.</span></li>
+</ul>
+<p style="margin-bottom: 15pt;"><span>The procuring department will not have any departments procure for them under any circumstances.&nbsp; The procuring department must also conduct the purchase on behalf of the department and not sub-delegate that authority elsewhere. The department for which procurement activities will be conducted does not have authority to make any purchases.</span></p>
+    </p>
+    
+</div>
+            <hr />
+<div class="row">
+    <h1>Procurement Policies and Procedures - 101</h1>
+    <p>
+        <h4 style="margin-bottom: 6pt; text-align: left;"><span>Introduction</span></h4>
+<p class="Default" style="margin-top: 6pt; margin-bottom: 6pt;"><span>This section is designed to assist department staff involved in developing their department purchasing authority policies and procedures manual.</span></p>
+<p class="Default" style="margin-top: 6pt; margin-bottom: 6pt;"><span>Unless otherwise stated, the information and samples provided should be viewed as tools that can be used to provide broad guidance in the purchasing authority policy and procedure development process.</span></p>
+<p class="Default" style="margin-top: 6pt; margin-bottom: 15pt;"><span>This section is not intended to dictate the techniques that should be used since the details of the process should suit the individual department&rsquo;s authority being addressed, the stakeholders affected; and the format and style standards established by the department policies, procedures, and business needs.&nbsp;</span></p>
+    </p>
+    
+</div>
+            <hr />
+<div class="row">
+    <h1>Purpose of Department Procurement Policies and Procedures - 101.1</h1>
+    <p>
+        <h4 style="color: #000000; margin-top: 10pt; margin-bottom: 6pt; text-align: left;"><span>Statutory Requirement</span></h4>
+<p style="margin-bottom: 6pt;"><span>Public Contract Code (PCC), Sections <a rel="noopener noreferrer" rel="noopener noreferrer" href="https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=10333.&amp;lawCode=PCC" target="_blank">10333</a> and <a rel="noopener noreferrer" rel="noopener noreferrer" href="https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=12100.&amp;lawCode=PCC" target="_blank">12100</a> grants the DGS the authority to delegate purchasing authority to departments based upon certain requirements as discussed in this manual.&nbsp; One critical requirement that best demonstrates a department's understanding of and its ability to manage and maintain a purchasing authority program is to establish and maintain current procurement policies and procedures in sufficient detail to support the department's approved purchasing authority for each type, category/sub-category and dollar threshold authorized by the DGS.</span></p>
+<p style="margin-bottom: 15pt;"><span>Additionally, departments' purchasing authority policies and procedures must also provide instruction to department users on other related purchasing activities such as receiving goods and service, supplier payment, reporting contractor performance, reporting requirements, and ensuring that departments contracting personnel are free from conflict of interest.</span></p>
+<h4 style="color: #000000; margin-bottom: 6pt; text-align: left;"><span>Purpose</span></h4>
+<p style="margin-bottom: 15pt;"><strong><span></span></strong><span style="background-color: transparent;">The purpose of requiring a department&rsquo;s purchasing authority policy and procedure manual, hereafter, referenced as a procurement manual, is to familiarize department employees (whether a buyer or an employee involved in an aspect of the department's purchasing activities) with department purchasing practices in a clear, common understanding of goals, benefits and policies as well as what the department expects with regard to performance and conduct.&nbsp; The results provide an overall description of the department's purchasing program.</span></p>
+<h4 style="color: #000000; margin-bottom: 6pt; text-align: left;"><span>Policy vs. Procedure</span></h4>
+<p style="margin-bottom: 6pt;"><span>Policies are the business rules and guidelines of a department that ensure consistency and compliance with the department&rsquo;s strategic direction.&nbsp; Policies are the guidelines under which Procedures are developed.&nbsp;&nbsp;Procedures define the specific instructions necessary to perform a task or portion of a Process.&nbsp; Procedures can take the form of a work instruction, a desk top Procedure, a quick reference guide, or a more detailed Procedure.</span></p>
+<p style="margin-bottom: 6pt;"><span>A department&rsquo;s procurement manual should include both purchasing policies and procedures.&nbsp; The policy section of the manual should discuss the purposes and objectives of the department's purchasing program while the procedure section establishes and describes, using considerable detail, and the internal procedures of the purchasing program.</span></p>
+<p style="margin-bottom: 6pt;"><span>In simple terms, policy is "what" the department does operationally, and procedures are "how" it intends to carry out that policy.</span></p>
+<h4 style="margin-bottom: 6pt;"><span><strong>Definitions</strong></span></h4>
+<p style="margin-bottom: 6pt;"><span><strong><span><strong><span>Policy:</span></strong> </span></strong>A written statement that clearly indicates the position and values of the department on a given subject.&nbsp; It contains rules and tells one what to do.</span></p>
+<p style="margin-bottom: 6pt;"><span><strong><span>Procedure:</span></strong> A written set of instructions that describe the approved and recommended steps for a particular act or sequence of acts.&nbsp; It tells one how to perform a set of tasks in relationship to the department's policies on conducting business.</span></p>
+<p style="margin-bottom: 6pt;"><span><strong><span>Example #1:</span></strong></span></p>
+<p style="margin-bottom: 6pt;"><span><strong><span><strong><span>Policy:</span></strong> </span></strong>Pursuant to Executive Orders D-37-01and D-43-01 the Department of Motor Vehicles shall aggressively pursue an annual 25 percent certified Small Business and 3 percent Disabled Veteran business Enterprise participation level in departmental purchasing activities.</span></p>
+<p style="margin-bottom: 6pt;"><span><strong><span>Procedure:</span></strong> Buyers will consult the department's Small Business Advocate to assist in locating certified SB or DVBE suppliers prior to preparing any type of solicitation document.&nbsp;</span></p>
+<p style="margin-bottom: 6pt;"><span>The table below identifies common distinctions between policy and procedures:</span></p>
+<table>
+    <tbody>
+        <tr>
+            <td style="padding: 0in 5.4pt; border-style: solid; border-width: 1pt; text-align: center;">
+            <h5><span><strong>Policies</strong></span></h5>
+            </td>
+        </tr>
+        <tr>
+            <td style="padding: 0in 5.4pt; border-style: solid; border-width: 1pt; text-align: left;">
+            <p style="margin-bottom: 6pt;">Widespread application</p>
+            <p style="margin-bottom: 6pt;"><span style="background-color: transparent;">Changes less frequently</span></p>
+            <p style="margin-bottom: 6pt;"><span style="background-color: transparent;"></span><span style="background-color: transparent;">Usually expressed in broad terms</span></p>
+            <p style="margin-bottom: 6pt;"><span style="background-color: transparent;"></span><span style="background-color: transparent;">Statements of "what" and/or "why"</span></p>
+            <p style="margin-bottom: 6pt;"><span style="background-color: transparent;"></span><span style="background-color: transparent;">Answers major issue(s)</span></p>
+            </td>
+        </tr>
+        <tr>
+            <td style="padding: 0in 5.4pt; border-style: solid; border-width: 1pt; text-align: center;">
+            <h5><span><strong>Procedures</strong></span></h5>
+            </td>
+        </tr>
+        <tr>
+            <td style="padding: 0in 5.4pt; border-style: solid; border-width: 1pt; text-align: left;">
+            <p style="margin-bottom: 6pt;">Narrow application</p>
+            <p style="margin-bottom: 6pt;">Prone to change</p>
+            <p style="margin-bottom: 6pt;"><span style="background-color: transparent;">Often stated in detail</span></p>
+            <p style="margin-bottom: 6pt;"><span style="background-color: transparent;"></span><span style="background-color: transparent;">Statements of "how", "when", and/or sometime "who"</span></p>
+            <p style="margin-bottom: 6pt;"><span style="background-color: transparent;"></span><span style="background-color: transparent;">Describes in detail the process</span></p>
+            </td>
+        </tr>
+    </tbody>
+</table>
+<br />
+    </p>
+    
+</div>
+            <hr />
+<div class="row">
+    <h1>Characteristics of Good Policies and Procedures - 101.2</h1>
+    <p>
+        <h4 style="color: #000000; margin-top: 10pt; margin-bottom: 6pt; text-align: left;"><span>Goal</span></h4>
+<p style="margin-bottom: 15pt;"><span>The overall goal for any policy or procedure document is for the design to be simple, concise, easy to use, and consistent.&nbsp; There is an unlimited amount of "important" items that could be included in a procurement manual.&nbsp; It is up to each department to determine what is most necessary and relevant for their individual purchasing program.</span></p>
+<h4 style="color: #000000; margin-bottom: 6pt; text-align: left;"><span>Degree of Detail</span></h4>
+<p style="margin-bottom: 6pt;"><strong><span></span></strong><span style="background-color: transparent;">The degree of detail in the procurement manual is dictated by the nature of the individual department's purchasing authority.&nbsp; Although SCM addresses specific policies and procedures, a department's procurement manual should be all encompassing.</span></p>
+<p style="margin-bottom: 6pt;"><span style="background-color: transparent;">Staff responsible for organizing or developing the procurement manual should obtain their department's most current purchasing authority approval document and review Section A of this chapter to determine what minimum requirements must be included in their department's procurement manual.</span></p>
+<p style="margin-bottom: 15pt;"><span style="background-color: transparent;">The SCM was written from the perspective that the procurement office performs most of the purchasing activity and is the main repository of all documentation impacting its purchasing authority program.&nbsp; If that is not true of your department, it is expected that the department&rsquo;s procurement manual will address in detail any and all exceptions.</span></p>
+<h4 style="color: #000000; margin-bottom: 6pt; text-align: left;"><span>Key Features</span></h4>
+<p style="margin-bottom: 15pt;"><span>Key features of the department procurement manual can be located on the Policies and Procedures Manual Checklist.&nbsp; Please contact the <a href="mailto:PAMS@dgs.ca.gov">PAU</a> for a copy of the Checklist.</span></p>
+<h4 style="color: #000000; margin-bottom: 6pt;"><span>Good Policies</span></h4>
+<p style="color: #000000; margin-bottom: 6pt;"><span>The policy portion of a department's procurement manual should discuss the purposes and objectives of the department's purchasing authority program.&nbsp; The policy section of the manual can take many forms dependent upon the size of the department.</span></p>
+<p style="color: #000000; margin-bottom: 6pt;"><span>A small department could include most of the significant policies that the department's buyers and users may need within a few pages, whereas a large department may already have an established administrative manual(s) that may include procurement policies.&nbsp; In the latter case, the department has to determine how the applicable information will be made accessible to buyers and users.</span></p>
+<p style="color: #000000; margin-bottom: 6pt;"><span>Whatever the case may be, procurement manual developers should obtain and review their department format and style standards to ensure compliance with existing department requirements.</span></p>
+<p style="color: #000000; margin-bottom: 6pt;"><span>Please contact the <a href="mailto:PAMS@dgs.ca.gov">PAU</a> for a sample of the policy format.</span></p>
+<p style="color: #000000; margin-bottom: 6pt;"><span></span><span style="font-size: 20px; font-weight: 700; font-family: inherit;">Good Procedures</span></p>
+<p style="color: #000000; margin-bottom: 6pt;"><span>Good procedures establish and describe internal processes in sufficient detail to answer questions before they're asked.&nbsp; Consider the Who, What, Where, How, and Why of writing theory.</span></p>
+<p style="color: #000000; margin-bottom: 15pt;"><span>Basically, a procedure section of a procurement manual prescribes all the step-by-step processes of each procurement approach within a given purchasing authority type from the origin of a user request (requisition) to the final conclusion of a project or disposition of an item.&nbsp; This follows a natural sequence of events from requesting an action through any post award activities.&nbsp; Internal procedures not only cover the procurement approach beginning to end, but also should include how to maintain ethical relationships with contractors.</span></p>
+<h4 style="color: #000000; margin-bottom: 6pt; text-align: left;"><span>Writing Style</span></h4>
+<p style="color: #000000; margin-bottom: 6pt; text-align: left;"><span>Write procedures at a level of detail that is appropriate for the intended users.&nbsp; Procedures should include detailed, step-by-step instructions for completing each purchasing activity phase, and simple enough for a new employee to understand.</span></p>
+<p style="color: #000000; margin-bottom: 6pt; text-align: left;"><span>The table below identifies some writing characteristics and considerations that should be taken into account when developing and writing procedures.</span></p>
+<table>
+    <tbody>
+        <tr>
+            <td style="padding: 0in 5.4pt; border-style: solid; border-width: 1pt; text-align: left;">
+            <h5 style="text-align: center;"><span style="color: black;"><strong>Writing Characteristic Considerations</strong></span></h5>
+            </td>
+        </tr>
+        <tr>
+            <td style="padding: 0in 5.4pt; border-style: solid; border-width: 1pt; text-align: left;">
+            <p style="margin-bottom: 4pt;"><strong>Accuracy</strong></p>
+            <ul>
+                <li style="margin-bottom: 4pt;">Is the data current, complete, correct, and relevant?</li>
+                <li style="margin-bottom: 4pt;"><span>Is fact separated from opinion?</span></li>
+            </ul>
+            </td>
+        </tr>
+        <tr>
+            <td style="padding: 0in 5.4pt; border-style: solid; border-width: 1pt; text-align: left;">
+            <p style="margin-bottom: 4pt;"><span><strong>Clarity</strong></span></p>
+            <ul>
+                <li style="margin-bottom: 4pt;"><span>Documents must be easy to read and understandable.</span></li>
+                <li style="margin-bottom: 4pt;">Do not assume the reader knows something.</li>
+                <li style="margin-bottom: 4pt;">What is the most systematic approach to achieve the procedures objectives?</li>
+                <li style="margin-bottom: 4pt;">Is it assembled well?</li>
+                <li style="margin-bottom: 4pt;">Will personnel misunderstand or misinterpret the procedure?</li>
+                <li style="margin-bottom: 4pt;"><span>What are the most common errors made or misunderstandings?</span></li>
+            </ul>
+            </td>
+        </tr>
+        <tr>
+            <td style="padding: 0in 5.4pt; border-style: solid; border-width: 1pt; text-align: left;">
+            <p style="margin-bottom: 4pt;"><span><strong>Complete</strong></span></p>
+            <ul>
+                <li style="margin-bottom: 4pt;"><span>Has assistance and input been obtained from all sources available?</span></li>
+                <li style="margin-bottom: 4pt;"><span>Will the procedure provide enough information to ensure understanding? If not, what further information is needed?</span></li>
+            </ul>
+            </td>
+        </tr>
+        <tr>
+            <td style="padding: 0in 5.4pt; border-style: solid; border-width: 1pt; text-align: left;">
+            <p style="margin-bottom: 4pt;"><span><strong>Concise</strong></span></p>
+            <ul>
+                <li style="margin-bottom: 4pt;"><span>What specifically is required?</span></li>
+                <li style="margin-bottom: 4pt;"><span>Be direct and to the point.</span></li>
+                <li style="margin-bottom: 4pt;"><span>Use active voice.</span></li>
+                <li style="margin-bottom: 4pt;"><span>Use short sentences and simple words.</span></li>
+                <li style="margin-bottom: 4pt;"><span>Check grammar and spelling.</span></li>
+            </ul>
+            </td>
+        </tr>
+        <tr>
+            <td style="padding: 0in 5.4pt; border-style: solid; border-width: 1pt; text-align: left;">
+            <h5 style="margin-bottom: 4pt;"><span><strong>Flowcharts and Checklist</strong></span></h5>
+            <ul>
+                <li style="margin-bottom: 4pt;"><span>Flow charts and checklists can be handy tools to help get information organized.</span></li>
+                <li style="margin-bottom: 4pt;"><span>Assist in providing staff with a quick visual concept to the overall workflow.</span></li>
+                <li style="margin-bottom: 4pt;"><span>Tends to provide a general overview of touch points that a document or process may pass through.</span></li>
+                <li style="margin-bottom: 4pt;"><span>Does not replace a procedure but complements the details of the procedure.&nbsp;</span></li>
+            </ul>
+            </td>
+        </tr>
+    </tbody>
+</table>
+<h4 style="color: #000000; margin-top: 10pt; margin-bottom: 6pt; text-align: left;"><span>Tips for a Useful Manual</span></h4>
+<p style="margin-bottom: 6pt;"><span>Preparing the department's procurement manual is probably the most time-consuming portion of developing a quality purchasing authority program.&nbsp; The design should be determined by the department's needs and organization.</span></p>
+<p style="margin-bottom: 15pt;"><span></span>Click here to access a list of <a rel="noopener noreferrer" rel="noopener noreferrer" href="https://www.dgs.ca.gov/-/media/C1D102E96A3F46FEB92F1502178FACE4.ashx" target="_blank" style="background-color: #ffffff;">tips for developing a procurement manual</a> and the Procurement Policies and Procedures Manual Checklist used by PAU in reviewing department's policies and procedures.</p>
+    </p>
+    
+</div>
+            <hr />
+         
+            
+
+
+        
+    </main>
+
+    <div class="main-secondary">
+
+        
+
+
+
+
+<div class="cta-panel">
+    <div class="panel">
+        <div class="panel-heading">
+            <h2 class="panel-title">Search Entire Manual</h2>
+        </div>
+        <div class="panel-body">
+            <div class="manual-search-body">
+                <div class="site-manual-search">
+                    
+                        <label for="5d1449a7dad94f4f869b24de0ed39abf" value="Search Box" class="hidden">Search Manual</label>
+                        <span>
+                            
+                        </span>
+                        
+                        <span>
+                            <button class="button "
+                                    type="submit"
+                                    name='Search'
+                                    value='Search'>
+                                <span class="button__text ">Search</span>
+                            </button>
+                        </span>
+                    </form>
+                </div>
+            </div>
+
+            
+        </div>
+    </div>
+</div>
+
+
+
+
+
+
+
+
+
+
+<div class="cta-panel">
+
+
+
+    <div class="panel">
+        <div class="panel-heading">
+            <h2 class="panel-title">Print Entire SCM Manual</h2>
+        </div>
+        <div class="panel-body">
+            <div>
+                
+                <button id="printinit" class="btn btn-primary" type="button" onclick='PrintMan()'>Print Entire Manual</button>
+                <div id="printdiv" class="hidden">
+                </div>
+            </div>
+        </div>
+
+    </div>
+</div>
+<div class="modal"><span class="loadmsg">Please bear with us, generating the entire SCM for printing will take approximately two minutes.</span></div>
+
+
+<style>
+    #printdiv th {
+        width: 50%;
+    }
+
+    .modal {
+        display: none;
+        position: fixed;
+        z-index: 1000;
+        top: 0;
+        left: 0;
+        height: 100%;
+        width: 100%;
+        background: rgba( 255, 255, 255, .8 ) url('/Assets/img/loader.gif') 50% 50% no-repeat;
+    }
+
+    .show {
+        display: block
+    }
+
+    .loadmsg {
+        margin: 0;
+        position: absolute;
+        top: 45%;
+        left: 50%;
+        margin-right: -50%;
+        transform: translate(-50%, -50%);
+        background: #06a;
+        color: white;
+        padding: 5px;
+    }
+</style>
+    </div>
+</div>
+        
+        
+
+
+<footer class="footer" role="contentinfo">
+    <div class="footer-links">
+        <ul class="footer-links-list">
+            <li><a href="#skip-to-content">Back to Top</a></li>
+                <li><a href="/Configuration/Footer-Utility-Links/Accessibility/Accessibility">Accessibility</a></li>
+                <li><a href="/Certification">Certification</a></li>
+                <li><a href="/Employee-Corner">Employee Corner</a></li>
+                <li><a href="/Privacy">Privacy Policy Statement</a></li>
+        </ul>
+    </div>
+    <div class="footer-social">
+        
+
+
+        <div class="social-connect social-connect--standout">
+            
+                <ul class="social-connect-body">
+                        <li><a href="https://www.facebook.com/CalDGS/?ref=settings"><span class="social-connect-icon icon-facebook" aria-hidden="true"></span><span class="social-connect-label">Facebook</span></a></li>
+                        <li><a href="https://x.com/califdgs?lang=en"><span class="social-connect-icon icon-twitter-x" aria-hidden="true"></span><span class="social-connect-label">X</span></a></li>
+                        <li><a href="https://www.youtube.com/user/CalifDGS"><span class="social-connect-icon icon-youtube" aria-hidden="true"></span><span class="social-connect-label">YouTube</span></a></li>
+                        <li><a href="https://www.instagram.com/dgscalif/?hl=en"><span class="social-connect-icon icon-instagram" aria-hidden="true"></span><span class="social-connect-label">Instagram</span></a></li>
+                        <li><a href="https://www.linkedin.com/company/cadgs"><span class="social-connect-icon icon-linkedin" aria-hidden="true"></span><span class="social-connect-label">LinkedIn</span></a></li>
+                </ul>
+        </div>
+
+    </div>
+    <div class="footer-copyright">Copyright &#169; 2018 State of California</div>
+</footer>
+
+
+        <!-- CDT emergency alerts : Start -->
+        
+        <!-- CDT emergency alerts : End -->
+        <!-- Google Tag Manager -->
+        
+        <!-- End Google Tag Manager -->
+        <!-- Google Tag Manager (noscript) -->
+        <noscript>
+            </iframe>
+        </noscript>
+        <!-- End Google Tag Manager (noscript) -->
+
+        
+        
+        
+        
+
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+
+        
+
+        
+        <!-- Your Script -->
+        
+
+            
+            
+
+        
+
+        <!-- Google Analytics -->
+        <!-- Uncomment out the following portion when it's in production -->
+        
+        <!-- Global site tag (gtag.js) - Google Analytics -->
+        
+        
+
+        
+        
+        
+
+        
+
+        <!-- Hiddenfield holding department id-->
+        
+            
+        
+
+    </body>
+</html>

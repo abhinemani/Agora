@@ -166,7 +166,8 @@ function Takes({ stack, coop }: { stack: Stack; coop: boolean }) {
   const barred = answer.word === "No";
   const known = map.approver_known;
   const rows: { tags: string[]; title: string; text: ReactNode; source?: CheckSource | null; proof?: string | null }[] = [];
-  if (!barred) rows.push({ tags: coop ? ["Contract"] : decides.length ? decides.map((d) => LEVEL[d]) : asker.read ? ["Local"] : ["Typical"], title: stack.takes.title, text: stack.takes.text });
+  if (answer.guess) rows.push({ tags: ["Local"], title: "Ask whether quotes are needed", text: "Nothing Agora has read asks for quotes at this price. The agency's own rules might, and Agora hasn't read them." });
+  else if (!barred) rows.push({ tags: coop ? ["Contract"] : decides.length ? decides.map((d) => LEVEL[d]) : asker.read ? ["Local"] : ["Typical"], title: stack.takes.title, text: stack.takes.text });
   const more = (tag: string, ls: RuleLine[]) => ls.filter((l) => ADDS.test(l.id) || (l.id.startsWith("also-") && l.status !== "info")).forEach((l) => rows.push({ tags: [tag], title: ADD_TITLE[l.id] ?? l.label, text: l.text, source: l.source, proof: l.proof }));
   if (barred) rows.push(...[...lines.state, ...lines.federal].filter((l) => l.status === "blocked").map((l) => ({ tags: [l.layer === "money" ? "Federal" : "State"], title: l.label, text: l.text, source: l.source })), ...answer.needs.map((n) => ({ tags: ["Instead"], title: "Another way", text: n })));
   else {
@@ -191,6 +192,7 @@ function Takes({ stack, coop }: { stack: Stack; coop: boolean }) {
           ))}
         </ul>
       )}
+      {answer.missing.length > 0 && <p className="mt-4 text-body-sm font-bold text-ink">What it takes either way</p>}
       <ol className="mt-3 divide-y divide-base-lighter border border-base-light bg-white">
         {rows.map((r, i) => (
           <li key={i} className="flex gap-3 px-4 py-4 sm:px-5">
@@ -221,7 +223,7 @@ function Takes({ stack, coop }: { stack: Stack; coop: boolean }) {
     </section>
   );
 }
-const TITLE: Record<Stack["answer"]["word"], string> = { Yes: "Yes. This purchase takes", "Yes, if": "Yes, if these are done", No: "No, not this way", "Can't tell yet": "Can't tell yet. Nobody has said" };
+const TITLE: Record<Stack["answer"]["word"], string> = { Yes: "Yes. This purchase takes", "Yes, if": "Yes, if these are done", No: "No, not this way", "Can't tell yet": "Can't tell yet" };
 
 /** Which law lets the agency use a contract somebody else bid, and what to check on the contract itself. */
 function Shared({ stack, viaHref }: { stack: Stack; viaHref: (id: string | null) => string }) {
@@ -235,15 +237,18 @@ function Shared({ stack, viaHref }: { stack: Stack; viaHref: (id: string | null)
       {programs.length > 0 && (
         <>
           <p className="max-w-[62ch] text-body-sm text-base-darker">The law behind the contract decides which steps apply, and it differs by program.</p>
-          <ul className="flex flex-wrap gap-2 pb-2">
-            {programs.map((p) => (
+          <details className={fold}>
+            <summary className={summary}>{program ? `Through ${program.name}. Pick another` : `Pick the program (${programs.length})`}</summary>
+            <ul className="flex flex-wrap gap-2 pb-4">
+              {programs.map((p) => (
               <li key={p.id}>
                 <Link href={viaHref(p === program ? null : p.id)} scroll={false} data-via={p.id} aria-current={p === program || undefined} className={pill(p === program)}>
                   {p.name}
                 </Link>
               </li>
             ))}
-          </ul>
+            </ul>
+          </details>
           {program?.note && <p className="max-w-[65ch] pb-2 text-ui-xs leading-relaxed text-ink">{program.note}</p>}
         </>
       )}

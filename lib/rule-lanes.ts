@@ -254,7 +254,7 @@ function winnerOf(q: { lanes: Lane[]; decides: LaneId[]; asker: Asker; state: st
   if (decides[0] === "state") return `${state} law decides. It asks for more than ${asker.said} does at ${price}.${terms}`;
   return `At ${price}, no rule asks for quotes.`;
 }
-const whose = (s: string) => (/s$/i.test(s) ? `${s}'` : `${s}'s`);
+const whose = (s: string) => (/ under /.test(s) ? "its" : /s$/i.test(s) ? `${s}'` : `${s}'s`);
 const cap = (s: string) => s.charAt(0).toUpperCase() + s.slice(1);
 
 /** What home rule does to this state's limit, for one kind of government. Null where it doesn't come up. */

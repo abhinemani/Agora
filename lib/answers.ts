@@ -17,6 +17,8 @@ export interface Answer {
   needs: string[];
   /** What nobody has said yet, and who would know. */
   missing: { fact: string; who: string }[];
+  /** Nothing read asks for quotes or a bid here, and the agency's own rules haven't been read: never show a typical figure as a step. */
+  guess?: boolean;
 }
 export interface AnswerFacts {
   /** The agency, for a sentence: "the City of Dallas". */
@@ -97,6 +99,6 @@ export function answerOf(f: RuleFacts, map: RuleMap, a: AnswerFacts): Answer {
     word === "Can't tell yet" ? `${missing[0].fact}.`
     : word === "Yes" ? `Every rule read is met. ${own.charAt(0).toUpperCase()}${own.slice(1)} own rules let staff buy this.`
     : borrowed ? "The contract can stand in for the state's bid. The steps below still apply." : `${countWord(needs.length).replace(/^./, (c) => c.toUpperCase())} step${needs.length === 1 ? " is" : "s are"} left.`;
-  return { word, why, needs, missing };
+  return { word, why, needs, missing, guess: guess && !onContract && !a.claim };
 }
 const whose = (s: string) => (/s$/i.test(s) ? `${s}'` : `${s}'s`);

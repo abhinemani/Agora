@@ -597,6 +597,60 @@
   },
   "ut-coop-code": {
    "head": "Only if this government adopted Utah's procurement code"
+  },
+  "tar-r-two": {
+   "quotes": 2
+  },
+  "tar-r-four": {
+   "quotes": 4
+  },
+  "anna-r-small": {
+   "quotes": 0
+  },
+  "anna-r-quotes": {
+   "quotes": 3
+  },
+  "tcc-r-one": {
+   "quotes": 1
+  },
+  "tcc-r-two": {
+   "quotes": 2
+  },
+  "adams-r-small": {
+   "quotes": 0
+  },
+  "adams-r-quotes": {
+   "quotes": 3
+  },
+  "doug-r-small": {
+   "quotes": 1
+  },
+  "doug-r-quotes": {
+   "quotes": 3
+  },
+  "mesa-r-small": {
+   "quotes": 0
+  },
+  "mesa-r-quotes": {
+   "quotes": 3
+  },
+  "mesa-r-quotes100": {
+   "quotes": 3
+  },
+  "glen-r-small": {
+   "quotes": 0
+  },
+  "glen-r-quotes": {
+   "quotes": 3
+  },
+  "scot-r-micro": {
+   "quotes": 0
+  },
+  "scot-r-quotes": {
+   "quotes": 3
+  },
+  "add-r-small": {
+   "quotes": 0
   }
  },
  "only": {

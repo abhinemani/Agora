@@ -1,5 +1,5 @@
-// What seven governments' own documents say about buying, and the state laws that sit on top of them, each with the words
-// it rests on. They cover three metro areas: Dallas, Denver and Phoenix. Every line was read on December 25, 2026, from the
+// What seventeen governments' own documents say about buying, and the state laws that sit on top of them, each with the words
+// it rests on. They cover three metro areas: Dallas, Denver and Phoenix. Every line was read on December 25 or 26, 2026, from the
 // address it names; one marked `excerpt` was seen only as a passage a search returned, and the page says so. Nothing here
 // is legal advice, and these governments are examples, not customers.
 //
@@ -31,6 +31,16 @@ const TX_252 = doc("Texas Local Government Code, chapter 252", "https://tcss.leg
 const TX_262 = doc("Texas Local Government Code, chapter 262", "https://tcss.legis.texas.gov/resources/LG/htm/LG.262.htm", "read December 25, 2026");
 const TX_271 = doc("Texas Local Government Code § 271.102(c)", "https://tcss.legis.texas.gov/resources/LG/htm/LG.271.htm", "read December 25, 2026");
 const DALLAS_CODE = doc("Dallas City Code, chapter 2, article IV", "https://codelibrary.amlegal.com/codes/dallas/latest/dallas_tx/0-0-0-134138", "read December 25, 2026");
+const ANNA = doc("City of Anna Purchasing Policy", "https://www.annatexas.gov/DocumentCenter/View/4630", "revised October 2025");
+const ADDISON = doc("Town of Addison Purchasing Manual", "https://addisontx.gov/files/sharedassets/main/v/1/finance/documents/purchasing_manual_2023.pdf", "fiscal year 2023");
+const TARRANT = doc("Tarrant County Purchasing Policies and Procedures Manual", "https://www.tarrantcountytx.gov/content/dam/main/purchasing/Policies%20and%20Procedures%20Manual/PoliciesProceduresManual.pdf", "August 4, 2026");
+const TCC = doc("Tarrant County College Procurement Procedures Manual", "https://www.tccd.edu/documents/community/business/procurement-documents/tcc-procurement-procedures-manual.pdf", "September 1, 2025");
+const ADAMS = doc("Adams County Purchasing Policies and Procedures", "https://adamscountyco.gov/wp-content/uploads/2025/09/BF-Policy-Purchasing-Manual-2025.pdf", "posted 2025, revised February 2019");
+const ARAPAHOE = doc("How to Do Business With Arapahoe County", "https://files.arapahoeco.gov/Facilities%20and%20Fleet%20Management/How%20to%20Do%20Business%20With%20Arapahoe%20County.pdf", "August 2019");
+const DOUGLAS = doc("Douglas County Purchasing Policy", "https://www.douglas.co.us/documents/2025-purchasing-policy.pdf", "January 1, 2025");
+const GLENDALE = doc("City of Glendale Finance Administrative Policy 1, Procurement", "https://www.glendaleaz.gov/files/assets/city/v/1/budget-amp-finance/documents/fap1-procurement-03425-final.pdf", "March 4, 2025");
+const MESA = doc("City of Mesa Management Policy 200, Procurement", "https://www.mesaaz.gov/files/assets/public/v/1/business-development/procurement/managementpolicy200.pdf", "July 1, 2023");
+const SCOTTSDALE = doc("City of Scottsdale Procurement Code", "https://ww2.scottsdaleaz.gov/Assets/ScottsdaleAZ/Purchasing/Procurement+Code.pdf", "May 10, 2023");
 
 export interface LocalPolicy extends Policy {
   entity: EntityType;
@@ -39,7 +49,7 @@ export interface LocalPolicy extends Policy {
   main: RuleSource;
 }
 
-/** The seven, in the order the page lists them. */
+/** In the order the page lists them. */
 export const LOCAL_POLICIES: LocalPolicy[] = [
   {
     agency: "City of Dallas", state: "TX", entity: "municipality", metro: "Dallas", read_on: READ_ON, main: DALLAS,
@@ -68,6 +78,64 @@ export const LOCAL_POLICIES: LocalPolicy[] = [
     ],
     missing: ["How many quotes the county wants from $3,001 to $49,999.", "Which co-ops the Commissioners Court has approved a contract with."],
     notes: ["The manual was last changed in 2022, before the state raised its own figure to $100,000. The county may have followed since."],
+  },
+  {
+    agency: "Tarrant County", state: "TX", entity: "county", metro: "Dallas", read_on: "2026-12-26", main: TARRANT,
+    rules: [
+      { id: "tar-two", kind: "quotes", from: 0, above: false, quotes: 2, text: "Under $5,000, the county asks for at least two quotes, written or verbal.", quote: "Purchases totaling $4,999.99 or less require soliciting a minimum of two (2) quotes, written or verbal.", source: TARRANT },
+      { id: "tar-four", kind: "quotes", from: 5_000, above: false, quotes: 4, text: "From $5,000 to $50,000, it asks for at least four written quotes.", quote: "Purchases totaling $5,000.00 to $50,000.00 require soliciting a minimum of four (4) written quotes.", source: TARRANT },
+      { id: "tar-formal", kind: "formal", from: 50_000, above: true, text: "Over $50,000, the county uses a formal solicitation with sealed responses. A year's countywide purchases of the same thing count together.", quote: "Purchases exceeding $50,000.00 require obtaining formal solicitations with sealed responses.", source: TARRANT },
+      { id: "tar-agent", kind: "approval", from: 0, above: false, who: "Purchasing agent", text: "The purchasing agent picks the vendor and signs under $50,000 without a Commissioners Court vote.", quote: "The Purchasing Agent is authorized to select the vendor and to follow all necessary actions to conclude a contract for the purchase of the goods and services, without specific approval of the Commissioners Court", source: TARRANT },
+      { id: "tar-court", kind: "approval", from: 50_000, above: true, who: "Commissioners Court", elected: true, text: "Over $50,000, the Commissioners Court votes, on a co-op or state contract too.", quote: "approved and signed by either the Purchasing Agent—if less than $50,000—or the Commissioners Court—if more than $50,000—prior to any services being rendered.", source: TARRANT },
+      { id: "tar-coop", kind: "coop", from: null, above: false, text: "The county buys from state contracts and co-ops, and the award is in writing.", quote: "The award of any contract from the State contracts catalog including the Department of Information Resources (DIR) as well as Purchasing Cooperatives including but not limited to, BuyBoard, and the Omnia Partners, Public Sector shall be in writing", source: TARRANT },
+    ],
+    missing: ["Which co-op agreements the Commissioners Court has approved."],
+    notes: ["The county keeps its own $50,000 line for formal bids. State law has asked for them only above $100,000 since September 1, 2025. Both apply, so the county's lower figure decides.", "A purchase under an interlocal agreement with another government doesn't go to the Commissioners Court, whatever it costs (section 12.4.1). The manual keeps that apart from a co-op's contract, which does over $50,000."],
+  },
+  {
+    agency: "City of Anna", state: "TX", entity: "municipality", metro: "Dallas", read_on: "2026-12-26", main: ANNA,
+    rules: [
+      { id: "anna-small", kind: "discretion", from: 0, above: false, text: "Under $3,000, the city needs no quotes. It recommends asking for some.", quote: "Department Director for supplies do not require quotes to be obtained.", source: ANNA },
+      { id: "anna-quotes", kind: "quotes", from: 3_000, above: false, quotes: 3, text: "From $3,000 and under $100,000, the city gets three written quotes, two of them from historically underutilized businesses.", quote: "requires three written quotes. Two of the quotes shall be from HUB vendors as required by statue.", source: ANNA },
+      { id: "anna-formal", kind: "formal", from: 100_000, above: false, text: "At $100,000 or more, the city takes formal sealed bids.", quote: "A one-time purchase or cumulative purchases by a single department or from multiple departments requires a formal sealed bid.", source: ANNA },
+      { id: "anna-supervisor", kind: "approval", from: 0, above: false, who: "Designated supervisor", text: "A designated supervisor approves up to $5,000.", quote: "Designated 0 - $5,000 Supervisors", source: ANNA },
+      { id: "anna-assistant", kind: "approval", from: 5_000, above: true, who: "Assistant director", text: "An assistant director approves from $5,000 to $10,000.", quote: "Assistant $5,000 - $10,000 Director", source: ANNA },
+      { id: "anna-director", kind: "approval", from: 10_000, above: true, who: "Department director", text: "The department director approves from $10,000 to $100,000.", quote: "Department $10,000 - $100,000 Director", source: ANNA },
+      { id: "anna-council", kind: "approval", from: 100_000, above: false, who: "City manager, then the city council", elected: true, text: "At $100,000 or more, it takes the city manager and a city council vote.", quote: "City Manager Council $100,000+ and Approval", source: ANNA },
+      { id: "anna-coop", kind: "coop", from: null, above: false, text: "The city may use a co-op once the city council has authorized the interlocal agreement with it. A state purchasing program takes a council resolution.", quote: "These agreements must be in the form of an Inter-local Cooperative Agreement which must be presented to Council for them to authorize the City Manager to execute the agreement.", source: ANNA },
+    ],
+    missing: ["Which co-op agreements the city council has authorized. The policy lists eight co-ops and doesn't say the city has joined them."],
+    notes: ["The policy's table of contents still says $50,000 for formal bids. Its text was revised in October 2025 to $100,000, and Agora follows the text.", "The city starts formal bids at $100,000 exactly. State law starts them above it."],
+  },
+  {
+    agency: "Town of Addison", state: "TX", entity: "municipality", metro: "Dallas", read_on: "2026-12-26", main: ADDISON,
+    rules: [
+      { id: "add-small", kind: "discretion", from: 0, above: false, text: "Under $3,000, a department can get its own prices.", quote: "Departments may secure quotations for purchases under $3,000.00", source: ADDISON },
+      { id: "add-quotes", kind: "quotes", from: 3_000, above: false, quotes: null, text: "From $3,000 to $50,000, the department asks for quotes, and gives two historically underutilized businesses in Dallas County the chance to answer. The manual sets no number of quotes.", quote: "At least two Historically Underutilized Businesses (HUBs) in Dallas County shall be given the opportunity to respond to the solicitation, if available", source: ADDISON },
+      { id: "add-formal", kind: "formal", from: 50_000, above: false, text: "At $50,000 or more, the purchasing department runs a formal solicitation.", quote: "Solicitations $50,000 or greater will be managed through the Purchasing department in collaboration with the responsible department", source: ADDISON },
+      { id: "add-director", kind: "approval", from: 0, above: false, who: "Department director", route: "open", text: "A department director approves up to $25,000 a year.", quote: "Purchase awards and contracts with an anticipated annual expenditure up to $25,000", source: ADDISON },
+      { id: "add-manager", kind: "approval", from: 25_000, above: true, who: "City manager", route: "open", text: "The city manager approves up to $50,000.", quote: "Purchase awards and/or Contracts up to $50,000.", source: ADDISON },
+      { id: "add-council", kind: "approval", from: 50_000, above: true, who: "City council", elected: true, route: "open", text: "Over $50,000 a year, a town's own award goes to the city council.", quote: "Expenditure approval for all Purchase Awards and/or Contracts with an 1. Anticipated annual expenditure over $50,000", source: ADDISON },
+      { id: "add-coop", kind: "coop", from: null, above: false, text: "An approved co-op or interlocal agreement stands in for the town's own bids.", quote: "A purchase from an approved Cooperative or Interlocal Agreement satisfies the requirement for competitive bidding.", source: ADDISON },
+      { id: "add-coop-sign", kind: "approval", from: 0, above: false, who: "Purchasing manager", route: "coop", text: "The purchasing manager can buy budgeted goods or services from a co-op without another council vote.", quote: "Purchase budgeted goods or services from a cooperative or off another entities competitively bid contract without further Council approval.", source: ADDISON },
+    ],
+    missing: ["How many quotes the town wants from $3,000 to $50,000.", "Whether the town has raised its $50,000 figure since the state raised its own to $100,000 on September 1, 2025."],
+    notes: ["The manual is from fiscal year 2023, before the state raised its figure. The town's lower figure stands until it changes it."],
+  },
+  {
+    agency: "Tarrant County College", state: "TX", entity: "higher_education", metro: "Dallas", read_on: "2026-12-26", main: TCC,
+    rules: [
+      { id: "tcc-one", kind: "quotes", from: 0, above: false, quotes: 1, text: "Up to $10,000, the college needs one written quote, or none for an order from its own online catalog.", quote: "One documented quotation is required for any non-catalog order and must be attached to the requisition.", source: TCC },
+      { id: "tcc-two", kind: "quotes", from: 10_000, above: true, quotes: 2, text: "Over $10,000 and under $100,000, it gets at least two written quotes.", quote: "Obtaining at a Minimum Two (2) Written Quotes", source: TCC },
+      { id: "tcc-formal", kind: "formal", from: 100_000, above: false, text: "At $100,000 or more, it uses sealed bids or proposals.", quote: "Formal RFQ/RFP =/>$100K =/>$250K", source: TCC },
+      { id: "tcc-director", kind: "approval", from: 0, above: false, who: "Director, dean or vice president", text: "A director, dean or vice president approves requests under $25,000.", quote: "< $25,000 Associate VC, VP, Director, Dean", source: TCC },
+      { id: "tcc-cabinet", kind: "approval", from: 25_000, above: false, who: "Cabinet member", text: "A cabinet member approves from $25,000 to $50,000.", quote: "> $25,000 < $50,000 Cabinet Member", source: TCC },
+      { id: "tcc-cfo", kind: "approval", from: 50_000, above: false, who: "Chief financial officer", text: "The chief financial officer approves from $50,000.", quote: "> $50,000 < $500,000 Chief Financial Officer", source: TCC },
+      { id: "tcc-board", kind: "approval", from: 250_000, above: false, who: "Board of trustees", elected: true, text: "At $250,000 or more in a fiscal year, the board votes.", quote: "requires that all transactions and/or contracts that have a value of $250,000 or greater, singly or in the aggregate per fiscal year, be approved by the Board.", source: TCC },
+      { id: "tcc-coop", kind: "coop", from: null, above: false, text: "The college may use a co-op or another local government's contract once the board has approved the interlocal agreement.", quote: "All inter-local agreements require Board approval.", source: TCC },
+    ],
+    missing: ["Which interlocal agreements the board has approved.", "Texas's own buying law for colleges. Agora has it for school districts (Education Code § 44.031) and hasn't checked which parts reach a community college."],
+    notes: ["The manual says its co-op route is for purchases under $250,000, and in another place that the board can approve one above that."],
   },
   {
     agency: "City and County of Denver", state: "CO", entity: "municipality", metro: "Denver", read_on: READ_ON, main: DENVER_CODE,
@@ -112,6 +180,46 @@ export const LOCAL_POLICIES: LocalPolicy[] = [
     notes: [],
   },
   {
+    agency: "Adams County", state: "CO", entity: "county", metro: "Denver", read_on: "2026-12-26", main: ADAMS,
+    rules: [
+      { id: "adams-small", kind: "discretion", from: 0, above: false, text: "Under $10,000, the county recommends more than one quote but doesn't require it.", quote: "it is recommended to obtain more than one quote, when feasible.", source: ADAMS },
+      { id: "adams-quotes", kind: "quotes", from: 10_000, above: false, quotes: 3, text: "From $10,000 to $50,000, it asks for at least three quotes and keeps a record of asking.", quote: "requires the documented request (or attempted request) of a minimum of 3 quotes; which can be obtained by the end user or Purchasing.", source: ADAMS },
+      { id: "adams-formal", kind: "formal", from: 50_000, above: true, text: "Over $50,000, purchasing advertises for bids or proposals.", quote: "requires public advertisement using the County’s e-purchasing system; which is processed by Purchasing in accordance with Policies #1060 and #1070.", source: ADAMS },
+      { id: "adams-director", kind: "approval", from: 0, above: false, who: "Department director or elected official", text: "A department director, deputy director or elected official approves up to $50,000.", quote: "Department & Deputy Directors $ 50,000", source: ADAMS },
+      { id: "adams-deputy", kind: "approval", from: 50_000, above: true, who: "Deputy county manager", text: "A deputy county manager approves up to $100,000.", quote: "Deputy County Managers $100,000", source: ADAMS },
+      { id: "adams-manager", kind: "approval", from: 100_000, above: true, who: "County manager", text: "The county manager approves up to $250,000.", quote: "County Manager $ 250,000", source: ADAMS },
+      { id: "adams-board", kind: "approval", from: 250_000, above: true, who: "Board of County Commissioners", elected: true, text: "Over $250,000, the Board of County Commissioners votes.", quote: "BOCC approval is required on all purchases in excess of $250,000.", source: ADAMS },
+      { id: "adams-coop", kind: "coop", from: null, above: false, text: "A co-op purchase that skips the county's own quotes or bids needs a written justification and approval.", quote: "A Single/Sole/Cooperative/Emergency Purchase, that does not comply with these solicitation thresholds, requires written justification and approval in accordance with Policy 1080.", source: ADAMS },
+    ],
+    missing: ["Which co-ops the Purchasing Division recognizes, beyond the State of Colorado and MAPO, which the manual names."],
+    notes: ["The manual was posted in 2025 and is a scan. The pages with these amounts were last revised on February 26, 2019."],
+  },
+  {
+    agency: "Arapahoe County", state: "CO", entity: "county", metro: "Denver", read_on: "2026-12-26", main: ARAPAHOE,
+    rules: [
+      { id: "arap-small", kind: "discretion", from: 0, above: false, text: "Under $10,000, the county's guide for suppliers asks for no quotes. A purchase order starts at $5,000.", quote: "$5000 - $9,999.99 - Purchase order", source: ARAPAHOE },
+      { id: "arap-quotes", kind: "quotes", from: 10_000, above: false, quotes: 3, text: "From $10,000 and under $25,000, it takes three informal quotes and a purchase order.", quote: "$10,000 - $24,999.99 – Requires 3 Informal Quotes and Purchase Order", source: ARAPAHOE },
+      { id: "arap-formal", kind: "formal", from: 25_000, above: true, text: "Over $25,000, it takes a formal solicitation and a purchase order.", quote: "Over $25,000 – Formal Solicitation & Purchase Order", source: ARAPAHOE },
+    ],
+    missing: ["Arapahoe County's own purchasing policy. The figures come from its guide for suppliers, which names no approvers and no co-op rule.", "Who approves at each amount."],
+    notes: ["The guide is dated August 2019. The county may have raised its amounts since."],
+  },
+  {
+    agency: "Douglas County", state: "CO", entity: "county", metro: "Denver", read_on: "2026-12-26", main: DOUGLAS,
+    rules: [
+      { id: "doug-small", kind: "discretion", from: 0, above: false, text: "Under $10,000, one quote is enough.", quote: "A small dollar purchase may be made for supplies, equipment, materials, or services in the amount of less than $10,000 without the need of obtaining more than one quote/bid.", source: DOUGLAS },
+      { id: "doug-quotes", kind: "quotes", from: 10_000, above: false, quotes: 3, text: "From $10,000 and under $25,000, the county gets three written quotes.", quote: "Purchases totaling $10,000 to $24,999 require three (3) written quotes", source: DOUGLAS },
+      { id: "doug-formal", kind: "formal", from: 25_000, above: false, text: "At $25,000 or more, it takes formal bids or proposals.", quote: "Purchases totaling $25,000 or more require formal competitive bids/proposals", source: DOUGLAS },
+      { id: "doug-dept", kind: "approval", from: 0, above: false, who: "Department director, with the county manager's approval", text: "An elected official, department director or division manager approves under $25,000, with the county manager's approval.", quote: "Purchases of less than $25,000 are delegated to Elected Officials, Department Directors, and/or their Division Managers with the approval of the County Manager.", source: DOUGLAS },
+      { id: "doug-manager", kind: "approval", from: 25_000, above: false, who: "County manager", text: "The county manager approves under $100,000.", quote: "Purchases of less than $100,000 may be approved by the County Manager.", source: DOUGLAS },
+      { id: "doug-board", kind: "approval", from: 100_000, above: false, who: "County manager, then the Board of County Commissioners", elected: true, text: "At $100,000 or more, it takes the county manager and a vote of the Board of County Commissioners.", quote: "Purchases of $100,000 or more require the approval of the County Manager and the Board of County Commissioners.", source: DOUGLAS },
+      { id: "doug-coop", kind: "coop", from: null, above: false, text: "Another government's contract is open to the county when the award says others may use it. That stands in for the county's own quotes or bids.", quote: "The County may purchase from state and local governmental entity contracts that have been awarded for goods and/or services required, when the award specifically states that this is permissible.", source: DOUGLAS },
+      { id: "doug-po", kind: "paperwork", from: 10_000, above: false, text: "A purchase of $10,000 or more needs a purchase order and money set aside for it, with some exceptions.", quote: "purchases totaling $10,000 or more require the issuance of a purchase order and encumbrance of budget.", source: DOUGLAS },
+    ],
+    missing: ["Which co-ops the county belongs to."],
+    notes: [],
+  },
+  {
     agency: "City of Phoenix", state: "AZ", entity: "municipality", metro: "Phoenix", read_on: READ_ON, main: PHOENIX_CODE,
     rules: [
       { id: "phx-formal", kind: "formal", from: 250_000, above: true, text: "Formal bids or proposals start above $250,000.", quote: "Procurements of goods or services where the price or cost is anticipated to exceed $250,000.00 will be solicited and awarded using one of the following formal competitive methods", source: PHOENIX_CODE },
@@ -135,6 +243,46 @@ export const LOCAL_POLICIES: LocalPolicy[] = [
     ],
     missing: ["Which co-op agreements the Board has approved."],
     notes: ["The code's own text starts quotes at $10,000. The county's web page calls $10,000 itself exempt. Agora follows the code."],
+  },
+  {
+    agency: "City of Mesa", state: "AZ", entity: "municipality", metro: "Phoenix", read_on: "2026-12-26", main: MESA,
+    rules: [
+      { id: "mesa-small", kind: "discretion", from: 0, above: false, text: "Up to $10,000, one price is enough. The department makes sure it is a fair one.", quote: "Multiple quotes are not required for Procurements up to $10,000", source: MESA },
+      { id: "mesa-quotes", kind: "quotes", from: 10_000, above: true, quotes: 3, text: "Over $10,000 and up to $100,000, the department gets at least three quotes. Above $50,000, they can come from co-op contracts.", quote: "The Department should obtain at least three (3) written quotes or proposals.", source: MESA },
+      { id: "mesa-formal", kind: "formal", from: 100_000, above: true, text: "Over $100,000, the city uses its formal competitive process.", quote: "Procurements shall be made by Competitive Selection as provided in the Procurement Rules", source: MESA },
+      { id: "mesa-head", kind: "approval", from: 0, above: false, who: "Department head or a designee", text: "The department head or a designee approves up to $10,000.", quote: "Procurements up to $10,000 may be approved by the Department head or designee.", source: MESA },
+      { id: "mesa-officer", kind: "approval", from: 10_000, above: true, who: "Procurement officer", text: "A procurement officer approves up to $50,000.", quote: "Procurements greater than $10,000 up to $50,000 may be approved by the Procurement Officer.", source: MESA },
+      { id: "mesa-chief", kind: "approval", from: 50_000, above: true, who: "Chief procurement officer or a designee", text: "The chief procurement officer or a designee approves up to $100,000, and reports it to the city council each quarter.", quote: "Procurements greater than $50,000 and up to $100,000 may be approved by the Chief Procurement Officer or designee.", source: MESA },
+      { id: "mesa-council", kind: "approval", from: 100_000, above: true, who: "City council", elected: true, text: "Over $100,000, the city council approves first.", quote: "exceeding $100,000 must receive prior approval from the City Council.", source: MESA },
+      { id: "mesa-coop", kind: "coop", from: null, above: false, text: "On another government's or a co-op's contract, the department has to show the prices are the city's best value, that the competition met Mesa's own standard, and that the contract was set up to be shared.", quote: "Due diligence must be performed to ensure the Contract provides the best value for the City", source: MESA },
+    ],
+    missing: ["Mesa's Procurement Rules, which the policy points to for how a formal process runs."],
+    notes: ["Professional services over $100,000 go to the city manager or an assistant or deputy, not the city council.", "Renewing a software license counts as a professional service. It goes by competition, a co-op contract, one source, or several quotes (section V.H)."],
+  },
+  {
+    agency: "City of Scottsdale", state: "AZ", entity: "municipality", metro: "Phoenix", read_on: "2026-12-26", main: SCOTTSDALE,
+    rules: [
+      { id: "scot-micro", kind: "discretion", from: 0, above: false, text: "Up to $25,000, the buyer may ask for quotes or buy directly, if the price is fair.", quote: "For purchases not exceeding $25,000 the procurement agent may seek competition or directly purchase any commodities/services requested", source: SCOTTSDALE },
+      { id: "scot-quotes", kind: "quotes", from: 25_000, above: true, quotes: 3, text: "Over $25,000 and up to $50,000, the city asks for quotes, by fax or informally.", quote: "may use either the fax quote method or the informal quote method", source: SCOTTSDALE },
+      { id: "scot-formal", kind: "formal", from: 50_000, above: true, text: "Over $50,000, the city uses a formal process.", quote: "Procurements of over fifty thousand dollars ($50,000) shall be made by formal procedures", source: SCOTTSDALE },
+      { id: "scot-award", kind: "approval", from: 0, above: false, who: "Purchasing director", text: "The purchasing office awards contracts for goods and ordinary services under the administrative rules, after posting the larger ones for seven days.", quote: "Contracts awarded administratively shall be summarized on the Notice of Intent to Award and posted on Purchasing's web site for at least 7 days prior to award.", source: SCOTTSDALE },
+      { id: "scot-coop", kind: "coop", from: null, above: false, text: "The city may use another government's contract if the contractor will extend it to Scottsdale. Over $50,000, the purchasing director approves the request.", quote: "the Director shall approve a written request for the use of a contract issued by or for use by another governmental agency in the City's contract file, provided the contractor is willing to extend the contract to the City.", source: SCOTTSDALE },
+    ],
+    missing: [],
+    notes: ["The city council awards construction and professional services over $25,000 (section 2-201). Goods and other services are awarded by the purchasing office."],
+  },
+  {
+    agency: "City of Glendale", state: "AZ", entity: "municipality", metro: "Phoenix", read_on: "2026-12-26", main: GLENDALE,
+    rules: [
+      { id: "glen-small", kind: "discretion", from: 0, above: false, text: "Under $10,000, the city may shop around or buy directly, if the price is fair.", quote: "or by direct purchase, provided it is determined that the price is fair and reasonable.", source: GLENDALE },
+      { id: "glen-quotes", kind: "quotes", from: 10_000, above: false, quotes: 3, text: "From $10,000 and under $100,000, it asks at least three vendors.", quote: "A reasonable number of vendors, and not less than three, shall be solicited", source: GLENDALE },
+      { id: "glen-formal", kind: "formal", from: 100_000, above: false, text: "At $100,000 or more, it uses a formal process.", quote: "Procurements of goods and services when the cost is $100,000 or more shall be made by Formal methods", source: GLENDALE },
+      { id: "glen-head", kind: "approval", from: 0, above: false, who: "Department head or a designee", text: "The department head, or someone the department head authorizes, approves under $100,000.", quote: "Purchases up to $99,999.99 require the approval of: 1. One individual who is entered in city’s financial system with the appropriate authorization level.", source: GLENDALE },
+      { id: "glen-council", kind: "approval", from: 100_000, above: false, who: "City council", elected: true, text: "At $100,000 or more, the city council votes, even on a purchase that is exempt from competition.", quote: "any procurements at or in excess of one hundred thousand dollars ($100,000.00) require formal Council approval.", source: GLENDALE },
+      { id: "glen-coop", kind: "coop", from: null, above: false, text: "A co-op purchase takes a linking agreement between the city and the supplier, at any amount. The city council approves it at $100,000 or more.", quote: "A Linking Agreement is required whether purchasing a good or service from a cooperative contract.", source: GLENDALE },
+    ],
+    missing: ["Which co-ops the city belongs to."],
+    notes: ["Under $10,000, the policy's definitions speak of three verbal quotes where practical, and its section 701 allows a direct purchase at a fair price. Agora follows section 701."],
   },
 ];
 
@@ -167,7 +315,7 @@ const plain = (s: string) => s.toLowerCase().replace(/^(the )?(city and county|c
 /** The held policy for a government, by its name and state together: there is a Dallas County in five states. */
 export function heldPolicy(b: Partial<Pick<Buyer, "name" | "state">> | null | undefined): LocalPolicy | null {
   if (!b?.name || !b.state) return null;
-  const county = /\bcounty\b/i.test(b.name) && !/^city and county/i.test(b.name);
+  const county = /\bcounty\b(?! college)/i.test(b.name) && !/^city and county/i.test(b.name);
   return LOCAL_POLICIES.find((p) => p.state === b.state && (p.entity === "county") === county && plain(p.agency) === plain(b.name!)) ?? null;
 }
 

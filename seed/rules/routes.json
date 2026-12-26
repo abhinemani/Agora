@@ -8404,6 +8404,1360 @@
    "asks": null
   },
   {
+   "id": "mesa-r-small",
+   "state": "AZ",
+   "gov": "City of Mesa",
+   "entity": null,
+   "use": "rule",
+   "path": "small",
+   "name": "Up to $10,000",
+   "covers": "Purchases up to $10,000, on one price.",
+   "things": [],
+   "min": null,
+   "max": 10000,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Multiple quotes are not required for Procurements up to $10,000",
+   "cite": "Policy V.B",
+   "source": {
+    "label": "City of Mesa Management Policy 200, Procurement",
+    "url": "https://www.mesaaz.gov/files/assets/public/v/1/business-development/procurement/managementpolicy200.pdf",
+    "dated": "July 1, 2023"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "mesa-r-quotes",
+   "state": "AZ",
+   "gov": "City of Mesa",
+   "entity": null,
+   "use": "rule",
+   "path": "small",
+   "name": "$10,000 to $50,000, three quotes",
+   "covers": "Purchases over $10,000 and up to $50,000, on at least three written quotes.",
+   "things": [],
+   "min": 10000.01,
+   "max": 50000,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "The Department should obtain at least three (3) written quotes or proposals.",
+   "cite": "Policy V.C",
+   "source": {
+    "label": "City of Mesa Management Policy 200, Procurement",
+    "url": "https://www.mesaaz.gov/files/assets/public/v/1/business-development/procurement/managementpolicy200.pdf",
+    "dated": "July 1, 2023"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "mesa-r-quotes100",
+   "state": "AZ",
+   "gov": "City of Mesa",
+   "entity": null,
+   "use": "rule",
+   "path": "small",
+   "name": "$50,000 to $100,000, once",
+   "covers": "A one-time purchase over $50,000 and up to $100,000, on three quotes, which can come from co-op contracts.",
+   "things": [],
+   "min": 50000.01,
+   "max": 100000,
+   "only": "Only a one-time purchase, not a term contract",
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "The Department should obtain at least three (3) written quotes or proposals.",
+   "cite": "Policy V.D",
+   "source": {
+    "label": "City of Mesa Management Policy 200, Procurement",
+    "url": "https://www.mesaaz.gov/files/assets/public/v/1/business-development/procurement/managementpolicy200.pdf",
+    "dated": "July 1, 2023"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "mesa-r-coop",
+   "state": "AZ",
+   "gov": "City of Mesa",
+   "entity": null,
+   "use": "rule",
+   "path": "coop",
+   "name": "Co-op and other governments' contracts",
+   "covers": "Goods or services on another government's or a co-op's contract.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "The contract was set up to be shared.",
+     "quote": "was established with the intent to be used for cooperative Procurement.",
+     "cite": "Policy V.J"
+    },
+    {
+     "text": "The city checks that the price is its best value.",
+     "quote": "Due diligence must be performed to ensure the Contract provides the best value for the City",
+     "cite": "Policy V.J"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Where a Procurement process conducted by another Governmental Agency or Governmental Organization reasonably satisfies the Competitive Selection processes required by the City, the City may make a cooperative purchase utilizing the governmental Contract.",
+   "cite": "Policy V.J",
+   "source": {
+    "label": "City of Mesa Management Policy 200, Procurement",
+    "url": "https://www.mesaaz.gov/files/assets/public/v/1/business-development/procurement/managementpolicy200.pdf",
+    "dated": "July 1, 2023"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "mesa-r-sole",
+   "state": "AZ",
+   "gov": "City of Mesa",
+   "entity": null,
+   "use": "rule",
+   "path": "sole_source",
+   "name": "Only one supplier",
+   "covers": "Something only one vendor sells, or that must fit what the city has.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "The department head approves the written reason.",
+    "quote": "The written explanation shall be approved by the appropriate Department head, pursuant to the approval thresholds in this Policy.",
+    "cite": "Policy V.K"
+   },
+   "papers": [
+    {
+     "text": "A letter from the maker or provider that this is the only vendor.",
+     "quote": "a letter from the manufacturer or service provider indicating the sole Vendor of the Material or Service",
+     "cite": "Policy V.K"
+    },
+    {
+     "text": "A written reason why nothing else will do.",
+     "quote": "a written explanation of why a specific Material or Service must be purchased to the exclusion of others.",
+     "cite": "Policy V.K"
+    }
+   ],
+   "quote": "Sole Source Procurements are exempt from Competitive Selection requirements and are processed as outlined in the Procurement Rules.",
+   "cite": "Policy V.K",
+   "source": {
+    "label": "City of Mesa Management Policy 200, Procurement",
+    "url": "https://www.mesaaz.gov/files/assets/public/v/1/business-development/procurement/managementpolicy200.pdf",
+    "dated": "July 1, 2023"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "mesa-r-emergency",
+   "state": "AZ",
+   "gov": "City of Mesa",
+   "entity": null,
+   "use": "rule",
+   "path": "emergency",
+   "name": "Emergency",
+   "covers": "An emergency, with as much competition as there is time for.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [
+    {
+     "text": "The city council ratifies one over $100,000 at its next meeting.",
+     "quote": "Emergency Procurements exceeding $100,000 must be placed on a City Council agenda for ratification at the next reasonably available Council Meeting.",
+     "cite": "Policy V.L"
+    }
+   ],
+   "quote": "Emergency Procurements shall be made with such competitive evaluation as is practical under the circumstances.",
+   "cite": "Policy V.L",
+   "source": {
+    "label": "City of Mesa Management Policy 200, Procurement",
+    "url": "https://www.mesaaz.gov/files/assets/public/v/1/business-development/procurement/managementpolicy200.pdf",
+    "dated": "July 1, 2023"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "mesa-r-experts",
+   "state": "AZ",
+   "gov": "City of Mesa",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Artists, entertainers and lawyers",
+   "covers": "Artists, entertainers, expert witnesses, attorneys and temporary judges.",
+   "things": [
+    "artists",
+    "entertainers",
+    "attorneys",
+    "expert witnesses"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Artists, entertainers, professional (expert) witnesses, attorneys, and pro- tempore judges",
+   "cite": "Policy V.G",
+   "source": {
+    "label": "City of Mesa Management Policy 200, Procurement",
+    "url": "https://www.mesaaz.gov/files/assets/public/v/1/business-development/procurement/managementpolicy200.pdf",
+    "dated": "July 1, 2023"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "mesa-r-ads",
+   "state": "AZ",
+   "gov": "City of Mesa",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Advertising",
+   "covers": "Advertising.",
+   "things": [
+    "advertising"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Advertising",
+   "cite": "Policy V.G",
+   "source": {
+    "label": "City of Mesa Management Policy 200, Procurement",
+    "url": "https://www.mesaaz.gov/files/assets/public/v/1/business-development/procurement/managementpolicy200.pdf",
+    "dated": "July 1, 2023"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "mesa-r-art",
+   "state": "AZ",
+   "gov": "City of Mesa",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Public art",
+   "covers": "Public art.",
+   "things": [
+    "public art"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Public Art",
+   "cite": "Policy V.G",
+   "source": {
+    "label": "City of Mesa Management Policy 200, Procurement",
+    "url": "https://www.mesaaz.gov/files/assets/public/v/1/business-development/procurement/managementpolicy200.pdf",
+    "dated": "July 1, 2023"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "mesa-r-training",
+   "state": "AZ",
+   "gov": "City of Mesa",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Training seminars",
+   "covers": "Going to standard training seminars that anyone can buy.",
+   "things": [
+    "training"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Attendance at standard commercially available training seminars",
+   "cite": "Policy V.G",
+   "source": {
+    "label": "City of Mesa Management Policy 200, Procurement",
+    "url": "https://www.mesaaz.gov/files/assets/public/v/1/business-development/procurement/managementpolicy200.pdf",
+    "dated": "July 1, 2023"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "mesa-r-members",
+   "state": "AZ",
+   "gov": "City of Mesa",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Memberships",
+   "covers": "Memberships in professional associations.",
+   "things": [
+    "memberships"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Memberships in professional associations",
+   "cite": "Policy V.G",
+   "source": {
+    "label": "City of Mesa Management Policy 200, Procurement",
+    "url": "https://www.mesaaz.gov/files/assets/public/v/1/business-development/procurement/managementpolicy200.pdf",
+    "dated": "July 1, 2023"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "mesa-r-subs",
+   "state": "AZ",
+   "gov": "City of Mesa",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Subscriptions",
+   "covers": "Trade magazines and journals, and library subscriptions.",
+   "things": [
+    "subscriptions",
+    "periodicals"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Subscriptions to trade/professional magazines or journals, and subscriptions to library materials",
+   "cite": "Policy V.G",
+   "source": {
+    "label": "City of Mesa Management Policy 200, Procurement",
+    "url": "https://www.mesaaz.gov/files/assets/public/v/1/business-development/procurement/managementpolicy200.pdf",
+    "dated": "July 1, 2023"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "mesa-r-utilities",
+   "state": "AZ",
+   "gov": "City of Mesa",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Postage and utilities",
+   "covers": "Regulated services with no practical competition, such as postage and utilities.",
+   "things": [
+    "postage",
+    "utilities",
+    "electricity",
+    "water service"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Payments for regulated Services, such as postage and utilities, where there are no practical competitive alternatives",
+   "cite": "Policy V.G",
+   "source": {
+    "label": "City of Mesa Management Policy 200, Procurement",
+    "url": "https://www.mesaaz.gov/files/assets/public/v/1/business-development/procurement/managementpolicy200.pdf",
+    "dated": "July 1, 2023"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "mesa-r-nonprofit",
+   "state": "AZ",
+   "gov": "City of Mesa",
+   "entity": null,
+   "use": "rule",
+   "path": "special",
+   "name": "Nonprofit partners",
+   "covers": "Services from a nonprofit the city manager or city council has approved as a partner.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Non-profit corporations partnered with the City as approved by the City Manager or City Council to provide certain Services",
+   "cite": "Policy V.G",
+   "source": {
+    "label": "City of Mesa Management Policy 200, Procurement",
+    "url": "https://www.mesaaz.gov/files/assets/public/v/1/business-development/procurement/managementpolicy200.pdf",
+    "dated": "July 1, 2023"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "glen-r-small",
+   "state": "AZ",
+   "gov": "City of Glendale",
+   "entity": null,
+   "use": "rule",
+   "path": "small",
+   "name": "Under $10,000",
+   "covers": "Purchases under $10,000, bought directly at a fair price.",
+   "things": [],
+   "min": null,
+   "max": 9999.99,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "or by direct purchase, provided it is determined that the price is fair and reasonable.",
+   "cite": "Policy § 701",
+   "source": {
+    "label": "City of Glendale Finance Administrative Policy 1, Procurement",
+    "url": "https://www.glendaleaz.gov/files/assets/city/v/1/budget-amp-finance/documents/fap1-procurement-03425-final.pdf",
+    "dated": "March 4, 2025"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "glen-r-quotes",
+   "state": "AZ",
+   "gov": "City of Glendale",
+   "entity": null,
+   "use": "rule",
+   "path": "small",
+   "name": "$10,000 to $100,000, three quotes",
+   "covers": "Purchases from $10,000 and under $100,000, from at least three vendors asked for quotes.",
+   "things": [],
+   "min": 10000,
+   "max": 99999.99,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "A reasonable number of vendors, and not less than three, shall be solicited",
+   "cite": "Policy § 702",
+   "source": {
+    "label": "City of Glendale Finance Administrative Policy 1, Procurement",
+    "url": "https://www.glendaleaz.gov/files/assets/city/v/1/budget-amp-finance/documents/fap1-procurement-03425-final.pdf",
+    "dated": "March 4, 2025"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "glen-r-coop",
+   "state": "AZ",
+   "gov": "City of Glendale",
+   "entity": null,
+   "use": "rule",
+   "path": "coop",
+   "name": "Co-op contracts",
+   "covers": "Goods or services on a co-op's or another government's contract.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "The city council approves the linking agreement at $100,000 or more.",
+    "quote": "The linking agreement must be approved by Council.",
+    "cite": "Policy § 708"
+   },
+   "papers": [
+    {
+     "text": "A linking agreement between the city and the supplier.",
+     "quote": "A Linking Agreement is required whether purchasing a good or service from a cooperative contract.",
+     "cite": "Policy § 708"
+    }
+   ],
+   "quote": "A Linking Agreement is required whether purchasing a good or service from a cooperative contract.",
+   "cite": "Policy § 708",
+   "source": {
+    "label": "City of Glendale Finance Administrative Policy 1, Procurement",
+    "url": "https://www.glendaleaz.gov/files/assets/city/v/1/budget-amp-finance/documents/fap1-procurement-03425-final.pdf",
+    "dated": "March 4, 2025"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "glen-r-sole",
+   "state": "AZ",
+   "gov": "City of Glendale",
+   "entity": null,
+   "use": "rule",
+   "path": "sole_source",
+   "name": "Only one source",
+   "covers": "Something with only one reasonable source.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "The finance director under $100,000, and the city council too above that.",
+    "quote": "Award of a Sole Source Procurement which is $100,000.00 or more requires the joint approval of the Finance Director and the City Council.",
+    "cite": "Policy § 704(D)"
+   },
+   "papers": [
+    {
+     "text": "A written justification on the finance director's form.",
+     "quote": "The city agency requesting Sole Source Procurement shall provide written justification, on a form or in the manner prescribed by the Finance Director",
+     "cite": "Policy § 704(A)"
+    }
+   ],
+   "quote": "Sole Source Procurement shall not be used unless there is a preponderance of the evidence (i.e., more likely than not) that there is only one reasonable source for the product or service.",
+   "cite": "Policy § 704",
+   "source": {
+    "label": "City of Glendale Finance Administrative Policy 1, Procurement",
+    "url": "https://www.glendaleaz.gov/files/assets/city/v/1/budget-amp-finance/documents/fap1-procurement-03425-final.pdf",
+    "dated": "March 4, 2025"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "glen-r-special",
+   "state": "AZ",
+   "gov": "City of Glendale",
+   "entity": null,
+   "use": "rule",
+   "path": "special",
+   "name": "Special procurement",
+   "covers": "A purchase where competing wouldn't lower the price, or would only add cost or delay.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "The finance director under $100,000, and the city council too above that.",
+    "quote": "Award of a Special Procurement which is $100,000.00 or more requires the joint approval of the Finance Director and the City Council.",
+    "cite": "Policy § 705(D)"
+   },
+   "papers": [],
+   "quote": "when the use of another method would not be likely to result in a lower price to the city or would cause unnecessary expense or delay under the circumstances.",
+   "cite": "Policy § 705",
+   "source": {
+    "label": "City of Glendale Finance Administrative Policy 1, Procurement",
+    "url": "https://www.glendaleaz.gov/files/assets/city/v/1/budget-amp-finance/documents/fap1-procurement-03425-final.pdf",
+    "dated": "March 4, 2025"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "glen-r-emergency",
+   "state": "AZ",
+   "gov": "City of Glendale",
+   "entity": null,
+   "use": "rule",
+   "path": "emergency",
+   "name": "Emergency",
+   "covers": "A danger to health, safety or welfare that needs action now.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "Only what the emergency needs.",
+     "quote": "An Emergency Procurement shall be limited to those goods or services necessary to satisfy the emergency need.",
+     "cite": "Policy § 706(B)"
+    }
+   ],
+   "approver": {
+    "text": "The finance director under $100,000, or the city manager above it.",
+    "quote": "The City Manager, or their authorized designee, must approve Emergency Procurement requests of $100,000 or more.",
+    "cite": "Policy § 706(C)"
+   },
+   "papers": [],
+   "quote": "An emergency condition or circumstance where the health, safety or welfare of the city or its citizens is endangered if immediate corrective or preventative action is not taken.",
+   "cite": "Policy § 706",
+   "source": {
+    "label": "City of Glendale Finance Administrative Policy 1, Procurement",
+    "url": "https://www.glendaleaz.gov/files/assets/city/v/1/budget-amp-finance/documents/fap1-procurement-03425-final.pdf",
+    "dated": "March 4, 2025"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "glen-r-witness",
+   "state": "AZ",
+   "gov": "City of Glendale",
+   "entity": null,
+   "use": "rule",
+   "path": "professional",
+   "name": "Expert witnesses and investigators",
+   "covers": "Expert witnesses, and special investigators for police work.",
+   "things": [
+    "expert witnesses"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "At $100,000 or more, the city council still approves it.",
+     "quote": "any procurements at or in excess of one hundred thousand dollars ($100,000.00) require formal Council approval.",
+     "cite": "Policy § 201"
+    }
+   ],
+   "approver": {
+    "text": "The finance director decides what counts as exempt.",
+    "quote": "The determination of procurements considered exempt shall be made by the Finance Director.",
+    "cite": "Policy § 201"
+   },
+   "papers": [],
+   "quote": "Professional witnesses if the purpose of such contracts is to provide for professional services or testimony",
+   "cite": "Policy § 201",
+   "source": {
+    "label": "City of Glendale Finance Administrative Policy 1, Procurement",
+    "url": "https://www.glendaleaz.gov/files/assets/city/v/1/budget-amp-finance/documents/fap1-procurement-03425-final.pdf",
+    "dated": "March 4, 2025"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "glen-r-art",
+   "state": "AZ",
+   "gov": "City of Glendale",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Fine art and performers",
+   "covers": "Fine art and performing artists.",
+   "things": [
+    "art",
+    "entertainers",
+    "performers"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "At $100,000 or more, the city council still approves it.",
+     "quote": "any procurements at or in excess of one hundred thousand dollars ($100,000.00) require formal Council approval.",
+     "cite": "Policy § 201"
+    }
+   ],
+   "approver": {
+    "text": "The finance director decides what counts as exempt.",
+    "quote": "The determination of procurements considered exempt shall be made by the Finance Director.",
+    "cite": "Policy § 201"
+   },
+   "papers": [],
+   "quote": "Works of fine art which are not physically a part of functional construction features, and performing art entertainment.",
+   "cite": "Policy § 201",
+   "source": {
+    "label": "City of Glendale Finance Administrative Policy 1, Procurement",
+    "url": "https://www.glendaleaz.gov/files/assets/city/v/1/budget-amp-finance/documents/fap1-procurement-03425-final.pdf",
+    "dated": "March 4, 2025"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "glen-r-library",
+   "state": "AZ",
+   "gov": "City of Glendale",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Library materials",
+   "covers": "Books, magazines, films and online services for library customers.",
+   "things": [
+    "library books",
+    "periodicals",
+    "subscriptions"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "At $100,000 or more, the city council still approves it.",
+     "quote": "any procurements at or in excess of one hundred thousand dollars ($100,000.00) require formal Council approval.",
+     "cite": "Policy § 201"
+    }
+   ],
+   "approver": {
+    "text": "The finance director decides what counts as exempt.",
+    "quote": "The determination of procurements considered exempt shall be made by the Finance Director.",
+    "cite": "Policy § 201"
+   },
+   "papers": [],
+   "quote": "The purchase of miscellaneous books, magazines, newspapers, subscriptions, on-line library reference services, film, videos and assorted materials for library customer check-out purposes",
+   "cite": "Policy § 201",
+   "source": {
+    "label": "City of Glendale Finance Administrative Policy 1, Procurement",
+    "url": "https://www.glendaleaz.gov/files/assets/city/v/1/budget-amp-finance/documents/fap1-procurement-03425-final.pdf",
+    "dated": "March 4, 2025"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "glen-r-igas",
+   "state": "AZ",
+   "gov": "City of Glendale",
+   "entity": null,
+   "use": "rule",
+   "path": "interlocal",
+   "name": "Purchases between governments",
+   "covers": "Payments, purchases and agreements between governments.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "At $100,000 or more, the city council still approves it.",
+     "quote": "any procurements at or in excess of one hundred thousand dollars ($100,000.00) require formal Council approval.",
+     "cite": "Policy § 201"
+    }
+   ],
+   "approver": {
+    "text": "The finance director decides what counts as exempt.",
+    "quote": "The determination of procurements considered exempt shall be made by the Finance Director.",
+    "cite": "Policy § 201"
+   },
+   "papers": [],
+   "quote": "Intergovernmental payments, purchases and agreements.",
+   "cite": "Policy § 201",
+   "source": {
+    "label": "City of Glendale Finance Administrative Policy 1, Procurement",
+    "url": "https://www.glendaleaz.gov/files/assets/city/v/1/budget-amp-finance/documents/fap1-procurement-03425-final.pdf",
+    "dated": "March 4, 2025"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "glen-r-utilities",
+   "state": "AZ",
+   "gov": "City of Glendale",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Utilities",
+   "covers": "Water, power and related services from a public utility.",
+   "things": [
+    "water service",
+    "electricity",
+    "utilities"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "At $100,000 or more, the city council still approves it.",
+     "quote": "any procurements at or in excess of one hundred thousand dollars ($100,000.00) require formal Council approval.",
+     "cite": "Policy § 201"
+    }
+   ],
+   "approver": {
+    "text": "The finance director decides what counts as exempt.",
+    "quote": "The determination of procurements considered exempt shall be made by the Finance Director.",
+    "cite": "Policy § 201"
+   },
+   "papers": [],
+   "quote": "Public utility purchases of water, power and related services.",
+   "cite": "Policy § 201",
+   "source": {
+    "label": "City of Glendale Finance Administrative Policy 1, Procurement",
+    "url": "https://www.glendaleaz.gov/files/assets/city/v/1/budget-amp-finance/documents/fap1-procurement-03425-final.pdf",
+    "dated": "March 4, 2025"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "glen-r-training",
+   "state": "AZ",
+   "gov": "City of Glendale",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Training",
+   "covers": "Specialized seminars, training and classes.",
+   "things": [
+    "training"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "At $100,000 or more, the city council still approves it.",
+     "quote": "any procurements at or in excess of one hundred thousand dollars ($100,000.00) require formal Council approval.",
+     "cite": "Policy § 201"
+    }
+   ],
+   "approver": {
+    "text": "The finance director decides what counts as exempt.",
+    "quote": "The determination of procurements considered exempt shall be made by the Finance Director.",
+    "cite": "Policy § 201"
+   },
+   "papers": [],
+   "quote": "Specialized seminar, training and educational classes.",
+   "cite": "Policy § 201",
+   "source": {
+    "label": "City of Glendale Finance Administrative Policy 1, Procurement",
+    "url": "https://www.glendaleaz.gov/files/assets/city/v/1/budget-amp-finance/documents/fap1-procurement-03425-final.pdf",
+    "dated": "March 4, 2025"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "glen-r-ads",
+   "state": "AZ",
+   "gov": "City of Glendale",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Advertising",
+   "covers": "Magazine and media advertising.",
+   "things": [
+    "advertising"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "At $100,000 or more, the city council still approves it.",
+     "quote": "any procurements at or in excess of one hundred thousand dollars ($100,000.00) require formal Council approval.",
+     "cite": "Policy § 201"
+    }
+   ],
+   "approver": {
+    "text": "The finance director decides what counts as exempt.",
+    "quote": "The determination of procurements considered exempt shall be made by the Finance Director.",
+    "cite": "Policy § 201"
+   },
+   "papers": [],
+   "quote": "Magazine and media advertisement.",
+   "cite": "Policy § 201",
+   "source": {
+    "label": "City of Glendale Finance Administrative Policy 1, Procurement",
+    "url": "https://www.glendaleaz.gov/files/assets/city/v/1/budget-amp-finance/documents/fap1-procurement-03425-final.pdf",
+    "dated": "March 4, 2025"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "glen-r-advisers",
+   "state": "AZ",
+   "gov": "City of Glendale",
+   "entity": null,
+   "use": "rule",
+   "path": "professional",
+   "name": "Financial advisers and brokers",
+   "covers": "Financial advice, investment brokers and related services.",
+   "things": [
+    "financial advisor",
+    "investment services"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "At $100,000 or more, the city council still approves it.",
+     "quote": "any procurements at or in excess of one hundred thousand dollars ($100,000.00) require formal Council approval.",
+     "cite": "Policy § 201"
+    }
+   ],
+   "approver": {
+    "text": "The finance director decides what counts as exempt.",
+    "quote": "The determination of procurements considered exempt shall be made by the Finance Director.",
+    "cite": "Policy § 201"
+   },
+   "papers": [],
+   "quote": "Financial advisory and investment broker/dealer and related services.",
+   "cite": "Policy § 201",
+   "source": {
+    "label": "City of Glendale Finance Administrative Policy 1, Procurement",
+    "url": "https://www.glendaleaz.gov/files/assets/city/v/1/budget-amp-finance/documents/fap1-procurement-03425-final.pdf",
+    "dated": "March 4, 2025"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "glen-r-election",
+   "state": "AZ",
+   "gov": "City of Glendale",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Election services",
+   "covers": "Election services.",
+   "things": [
+    "election services"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "At $100,000 or more, the city council still approves it.",
+     "quote": "any procurements at or in excess of one hundred thousand dollars ($100,000.00) require formal Council approval.",
+     "cite": "Policy § 201"
+    }
+   ],
+   "approver": {
+    "text": "The finance director decides what counts as exempt.",
+    "quote": "The determination of procurements considered exempt shall be made by the Finance Director.",
+    "cite": "Policy § 201"
+   },
+   "papers": [],
+   "quote": "Election services;",
+   "cite": "Policy § 201",
+   "source": {
+    "label": "City of Glendale Finance Administrative Policy 1, Procurement",
+    "url": "https://www.glendaleaz.gov/files/assets/city/v/1/budget-amp-finance/documents/fap1-procurement-03425-final.pdf",
+    "dated": "March 4, 2025"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "glen-r-members",
+   "state": "AZ",
+   "gov": "City of Glendale",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Memberships",
+   "covers": "Memberships in organizations.",
+   "things": [
+    "memberships"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "At $100,000 or more, the city council still approves it.",
+     "quote": "any procurements at or in excess of one hundred thousand dollars ($100,000.00) require formal Council approval.",
+     "cite": "Policy § 201"
+    }
+   ],
+   "approver": {
+    "text": "The finance director decides what counts as exempt.",
+    "quote": "The determination of procurements considered exempt shall be made by the Finance Director.",
+    "cite": "Policy § 201"
+   },
+   "papers": [],
+   "quote": "Memberships in organizations.",
+   "cite": "Policy § 201",
+   "source": {
+    "label": "City of Glendale Finance Administrative Policy 1, Procurement",
+    "url": "https://www.glendaleaz.gov/files/assets/city/v/1/budget-amp-finance/documents/fap1-procurement-03425-final.pdf",
+    "dated": "March 4, 2025"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "glen-r-lobby",
+   "state": "AZ",
+   "gov": "City of Glendale",
+   "entity": null,
+   "use": "rule",
+   "path": "professional",
+   "name": "Lobbyists",
+   "covers": "Political lobbyists.",
+   "things": [
+    "lobbyists"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "At $100,000 or more, the city council still approves it.",
+     "quote": "any procurements at or in excess of one hundred thousand dollars ($100,000.00) require formal Council approval.",
+     "cite": "Policy § 201"
+    }
+   ],
+   "approver": {
+    "text": "The finance director decides what counts as exempt.",
+    "quote": "The determination of procurements considered exempt shall be made by the Finance Director.",
+    "cite": "Policy § 201"
+   },
+   "papers": [],
+   "quote": "Political lobbyist services.",
+   "cite": "Policy § 201",
+   "source": {
+    "label": "City of Glendale Finance Administrative Policy 1, Procurement",
+    "url": "https://www.glendaleaz.gov/files/assets/city/v/1/budget-amp-finance/documents/fap1-procurement-03425-final.pdf",
+    "dated": "March 4, 2025"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "glen-r-land",
+   "state": "AZ",
+   "gov": "City of Glendale",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Real estate",
+   "covers": "Buying, leasing and appraising real estate.",
+   "things": [
+    "real estate",
+    "land",
+    "appraisals"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "At $100,000 or more, the city council still approves it.",
+     "quote": "any procurements at or in excess of one hundred thousand dollars ($100,000.00) require formal Council approval.",
+     "cite": "Policy § 201"
+    }
+   ],
+   "approver": {
+    "text": "The finance director decides what counts as exempt.",
+    "quote": "The determination of procurements considered exempt shall be made by the Finance Director.",
+    "cite": "Policy § 201"
+   },
+   "papers": [],
+   "quote": "Real estate (acquisition, lease, rental, title registration) appraisals (land / building), & land purchases",
+   "cite": "Policy § 201",
+   "source": {
+    "label": "City of Glendale Finance Administrative Policy 1, Procurement",
+    "url": "https://www.glendaleaz.gov/files/assets/city/v/1/budget-amp-finance/documents/fap1-procurement-03425-final.pdf",
+    "dated": "March 4, 2025"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "scot-r-micro",
+   "state": "AZ",
+   "gov": "City of Scottsdale",
+   "entity": null,
+   "use": "rule",
+   "path": "small",
+   "name": "Up to $25,000",
+   "covers": "Purchases up to $25,000, bought directly or on quotes, at a fair price.",
+   "things": [],
+   "min": null,
+   "max": 25000,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "For purchases not exceeding $25,000 the procurement agent may seek competition or directly purchase any commodities/services requested",
+   "cite": "Code R2-187.5",
+   "source": {
+    "label": "City of Scottsdale Procurement Code",
+    "url": "https://ww2.scottsdaleaz.gov/Assets/ScottsdaleAZ/Purchasing/Procurement+Code.pdf",
+    "dated": "May 10, 2023"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "scot-r-quotes",
+   "state": "AZ",
+   "gov": "City of Scottsdale",
+   "entity": null,
+   "use": "rule",
+   "path": "small",
+   "name": "$25,000 to $50,000, three quotes",
+   "covers": "Purchases over $25,000 and up to $50,000, on quotes from at least three suppliers, or an informal quote posted by the city.",
+   "things": [],
+   "min": 25000.01,
+   "max": 50000,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "The procurement agent should locate a minimum of three potential sources/suppliers and send a request for a fax quote",
+   "cite": "Code R2-187.6",
+   "source": {
+    "label": "City of Scottsdale Procurement Code",
+    "url": "https://ww2.scottsdaleaz.gov/Assets/ScottsdaleAZ/Purchasing/Procurement+Code.pdf",
+    "dated": "May 10, 2023"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "scot-r-coop",
+   "state": "AZ",
+   "gov": "City of Scottsdale",
+   "entity": null,
+   "use": "rule",
+   "path": "coop",
+   "name": "Co-op contracts",
+   "covers": "Contracts from SAVE, the State of Arizona, Arizona cities and counties, and national co-ops for governments.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "The purchasing director, after checking it meets the code's purpose.",
+    "quote": "The Director’s approval is only given after review of meeting the purpose and spirit of the Code.",
+    "cite": "Code R2-191.1(C)"
+   },
+   "papers": [],
+   "quote": "The Director is authorized to make such purchases as he deems necessary from the Strategic Alliance for Volume Expenditures (SAVE) and other established Government agencies purchasing contracts, such as the State of Arizona, Arizona cities and counties, and other Public Entity Cooperative agreements",
+   "cite": "Code R2-191.1(C)",
+   "source": {
+    "label": "City of Scottsdale Procurement Code",
+    "url": "https://ww2.scottsdaleaz.gov/Assets/ScottsdaleAZ/Purchasing/Procurement+Code.pdf",
+    "dated": "May 10, 2023"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "scot-r-piggy",
+   "state": "AZ",
+   "gov": "City of Scottsdale",
+   "entity": null,
+   "use": "rule",
+   "path": "piggyback",
+   "name": "Other governments' contracts",
+   "covers": "A contract another government issued, if the contractor will extend it to the city.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "The purchasing director approves a written request over $50,000.",
+    "quote": "the Director shall approve a written request for the use of a contract issued by or for use by another governmental agency in the City's contract file",
+    "cite": "Code R2-191.1(A)"
+   },
+   "papers": [],
+   "quote": "provided the contractor is willing to extend the contract to the City.",
+   "cite": "Code R2-191.1(A)",
+   "source": {
+    "label": "City of Scottsdale Procurement Code",
+    "url": "https://ww2.scottsdaleaz.gov/Assets/ScottsdaleAZ/Purchasing/Procurement+Code.pdf",
+    "dated": "May 10, 2023"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "scot-r-sole",
+   "state": "AZ",
+   "gov": "City of Scottsdale",
+   "entity": null,
+   "use": "rule",
+   "path": "sole_source",
+   "name": "One supplier",
+   "covers": "Something with one source, or where using one source is best for the city.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "Five years at most.",
+     "quote": "A Single/Sole Source determination may be approved by the Director for a period up to five years",
+     "cite": "Code P2-189.1(D)"
+    }
+   ],
+   "approver": {
+    "text": "The purchasing director, in writing.",
+    "quote": "Single/Sole Source procurement shall not be used unless the Director has approved a Determination supporting its use that is in the best interest of the City.",
+    "cite": "Code R2-189.1(B)"
+   },
+   "papers": [
+    {
+     "text": "A written request with the reason and research, over $25,000.",
+     "quote": "Justification by a procurement agent for Single/Sole Source purchases of less than $25,000 is not required.",
+     "cite": "Code P2-189.1(A)"
+    }
+   ],
+   "quote": "A contract may be awarded for a material or service without competition if the director determines in writing that there is only one (1) source available and/or that it is in the best interest of the city to only use a single source for the required material or service.",
+   "cite": "Code § 2-189",
+   "source": {
+    "label": "City of Scottsdale Procurement Code",
+    "url": "https://ww2.scottsdaleaz.gov/Assets/ScottsdaleAZ/Purchasing/Procurement+Code.pdf",
+    "dated": "May 10, 2023"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "scot-r-emergency",
+   "state": "AZ",
+   "gov": "City of Scottsdale",
+   "entity": null,
+   "use": "rule",
+   "path": "emergency",
+   "name": "Emergency",
+   "covers": "A threat to public health, welfare or safety.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [
+    {
+     "text": "One over $50,000 is reported to the city council.",
+     "quote": "Emergency purchases authorized by the director which exceed the formal procurement limit, shall be reported to the city council.",
+     "cite": "Code § 2-190(c)"
+    }
+   ],
+   "quote": "the director may make or authorize others to make emergency procurements if there exists a threat to public health, welfare, or safety",
+   "cite": "Code § 2-190",
+   "source": {
+    "label": "City of Scottsdale Procurement Code",
+    "url": "https://ww2.scottsdaleaz.gov/Assets/ScottsdaleAZ/Purchasing/Procurement+Code.pdf",
+    "dated": "May 10, 2023"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "scot-r-iga",
+   "state": "AZ",
+   "gov": "City of Scottsdale",
+   "entity": null,
+   "use": "rule",
+   "path": "interlocal",
+   "name": "Agreements between governments",
+   "covers": "Intergovernmental agreements, which the code leaves out.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "The following contracts are not subject to this code: 1. Intergovernmental agreements.",
+   "cite": "Code § 2-181(e)(1)",
+   "source": {
+    "label": "City of Scottsdale Procurement Code",
+    "url": "https://ww2.scottsdaleaz.gov/Assets/ScottsdaleAZ/Purchasing/Procurement+Code.pdf",
+    "dated": "May 10, 2023"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "scot-r-witness",
+   "state": "AZ",
+   "gov": "City of Scottsdale",
+   "entity": null,
+   "use": "rule",
+   "path": "professional",
+   "name": "Expert witnesses",
+   "covers": "Expert witnesses and investigators for a legal case, once the city attorney approves the contract.",
+   "things": [
+    "expert witnesses"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "The city attorney.",
+    "quote": "all contracts made under this exemption to the procurement code shall be approved by the city attorney prior to execution.",
+    "cite": "Code § 2-181(e)(3)"
+   },
+   "papers": [],
+   "quote": "Contracts for professional witnesses or other experts to assist with an existing or probable judicial or administrative proceeding",
+   "cite": "Code § 2-181(e)(3)",
+   "source": {
+    "label": "City of Scottsdale Procurement Code",
+    "url": "https://ww2.scottsdaleaz.gov/Assets/ScottsdaleAZ/Purchasing/Procurement+Code.pdf",
+    "dated": "May 10, 2023"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
    "id": "cac-small-works",
    "state": "CA",
    "gov": null,
@@ -19259,6 +20613,758 @@
    },
    "how": "official",
    "asks": "The board’s own policy may still ask for proposals."
+  },
+  {
+   "id": "adams-r-small",
+   "state": "CO",
+   "gov": "Adams County",
+   "entity": null,
+   "use": "rule",
+   "path": "small",
+   "name": "Under $10,000",
+   "covers": "Purchases under $10,000. More than one quote is recommended, not required.",
+   "things": [],
+   "min": null,
+   "max": 9999.99,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "it is recommended to obtain more than one quote, when feasible.",
+   "cite": "Policy 1010",
+   "source": {
+    "label": "Adams County Purchasing Policies and Procedures",
+    "url": "https://adamscountyco.gov/wp-content/uploads/2025/09/BF-Policy-Purchasing-Manual-2025.pdf",
+    "dated": "posted 2025, revised February 2019"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "adams-r-quotes",
+   "state": "CO",
+   "gov": "Adams County",
+   "entity": null,
+   "use": "rule",
+   "path": "small",
+   "name": "$10,000 to $50,000, three quotes",
+   "covers": "Purchases from $10,000 to $50,000, on a documented request for three quotes.",
+   "things": [],
+   "min": 10000,
+   "max": 50000,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "requires the documented request (or attempted request) of a minimum of 3 quotes",
+   "cite": "Policy 1010",
+   "source": {
+    "label": "Adams County Purchasing Policies and Procedures",
+    "url": "https://adamscountyco.gov/wp-content/uploads/2025/09/BF-Policy-Purchasing-Manual-2025.pdf",
+    "dated": "posted 2025, revised February 2019"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "adams-r-coop",
+   "state": "CO",
+   "gov": "Adams County",
+   "entity": null,
+   "use": "rule",
+   "path": "coop",
+   "name": "Co-op contracts",
+   "covers": "Goods or services awarded by MAPO or another co-op the Purchasing Division recognizes.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [
+    {
+     "text": "A written justification.",
+     "quote": "A Single/Sole/Cooperative/Emergency Purchase, that does not comply with these solicitation thresholds, requires written justification and approval in accordance with Policy 1080.",
+     "cite": "Policy 1010"
+    }
+   ],
+   "quote": "When the item(s) or service has been formally awarded to a vendor by the State of Colorado, Multiple Assembly of Procurement Officials (MAPO), or other cooperative purchasing groups recognized by the Purchasing Division and the product meets the needs of Adams County.",
+   "cite": "Policy 1050, exception 1",
+   "source": {
+    "label": "Adams County Purchasing Policies and Procedures",
+    "url": "https://adamscountyco.gov/wp-content/uploads/2025/09/BF-Policy-Purchasing-Manual-2025.pdf",
+    "dated": "posted 2025, revised February 2019"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "adams-r-state",
+   "state": "CO",
+   "gov": "Adams County",
+   "entity": null,
+   "use": "rule",
+   "path": "state",
+   "name": "State of Colorado awards",
+   "covers": "Goods or services the State of Colorado has formally awarded.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "When the item(s) or service has been formally awarded to a vendor by the State of Colorado",
+   "cite": "Policy 1050, exception 1",
+   "source": {
+    "label": "Adams County Purchasing Policies and Procedures",
+    "url": "https://adamscountyco.gov/wp-content/uploads/2025/09/BF-Policy-Purchasing-Manual-2025.pdf",
+    "dated": "posted 2025, revised February 2019"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "adams-r-sole",
+   "state": "CO",
+   "gov": "Adams County",
+   "entity": null,
+   "use": "rule",
+   "path": "sole_source",
+   "name": "One supplier",
+   "covers": "Something unique, or that has to match equipment the county already has.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "The Board of County Commissioners may authorize it, once the county manager has reviewed the justification.",
+    "quote": "The Board of County Commissioners (BOCC) may authorize a Single Source purchase under the following circumstances",
+    "cite": "Policy 1080"
+   },
+   "papers": [
+    {
+     "text": "A written single source justification.",
+     "quote": "The Department must provide written single source justification to the Purchasing Division for review, see Appendix E.",
+     "cite": "Policy 1080"
+    }
+   ],
+   "quote": "When the product or service is of a unique nature, or allows for standardization with existing equipment and will provide exceptional value to Adams County.",
+   "cite": "Policy 1080",
+   "source": {
+    "label": "Adams County Purchasing Policies and Procedures",
+    "url": "https://adamscountyco.gov/wp-content/uploads/2025/09/BF-Policy-Purchasing-Manual-2025.pdf",
+    "dated": "posted 2025, revised February 2019"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "adams-r-emergency",
+   "state": "CO",
+   "gov": "Adams County",
+   "entity": null,
+   "use": "rule",
+   "path": "emergency",
+   "name": "Emergency",
+   "covers": "A purchase that can't wait without endangering people or county property.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [
+    {
+     "text": "A written justification.",
+     "quote": "A Single/Sole/Cooperative/Emergency Purchase, that does not comply with these solicitation thresholds, requires written justification and approval in accordance with Policy 1080.",
+     "cite": "Policy 1010"
+    }
+   ],
+   "quote": "Emergency purchases where the health, safety and well-being of the citizens, employees or county property may be endangered if the purchase is delayed (see Policy #1015).",
+   "cite": "Policy 1050, exception 3",
+   "source": {
+    "label": "Adams County Purchasing Policies and Procedures",
+    "url": "https://adamscountyco.gov/wp-content/uploads/2025/09/BF-Policy-Purchasing-Manual-2025.pdf",
+    "dated": "posted 2025, revised February 2019"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "adams-r-legal",
+   "state": "CO",
+   "gov": "Adams County",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Legal services",
+   "covers": "Outside lawyers for a particular matter, where the county attorney decides the buying rules shouldn't apply.",
+   "things": [
+    "attorneys",
+    "legal services",
+    "lawyers"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "The county attorney, after consulting the Board of County Commissioners.",
+    "quote": "Only the County Attorney is authorized to retain legal services for the County.",
+    "cite": "Policy 1010, exceptions"
+   },
+   "papers": [],
+   "quote": "These purchasing policies shall apply to the procurement of legal services unless the County Attorney, after consultation with the Board of County Commissioners, determines that these policies should not be applied to the retention of services for a particular matter.",
+   "cite": "Policy 1010, exceptions",
+   "source": {
+    "label": "Adams County Purchasing Policies and Procedures",
+    "url": "https://adamscountyco.gov/wp-content/uploads/2025/09/BF-Policy-Purchasing-Manual-2025.pdf",
+    "dated": "posted 2025, revised February 2019"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "doug-r-small",
+   "state": "CO",
+   "gov": "Douglas County",
+   "entity": null,
+   "use": "rule",
+   "path": "small",
+   "name": "Under $10,000",
+   "covers": "Purchases under $10,000, on one quote.",
+   "things": [],
+   "min": null,
+   "max": 9999.99,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "in the amount of less than $10,000 without the need of obtaining more than one quote/bid.",
+   "cite": "Policy § 26(a)",
+   "source": {
+    "label": "Douglas County Purchasing Policy",
+    "url": "https://www.douglas.co.us/documents/2025-purchasing-policy.pdf",
+    "dated": "January 1, 2025"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "doug-r-quotes",
+   "state": "CO",
+   "gov": "Douglas County",
+   "entity": null,
+   "use": "rule",
+   "path": "small",
+   "name": "$10,000 to $25,000, three quotes",
+   "covers": "Purchases from $10,000 and under $25,000, on three written quotes.",
+   "things": [],
+   "min": 10000,
+   "max": 24999.99,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Purchases totaling $10,000 to $24,999 require three (3) written quotes",
+   "cite": "Policy § 6",
+   "source": {
+    "label": "Douglas County Purchasing Policy",
+    "url": "https://www.douglas.co.us/documents/2025-purchasing-policy.pdf",
+    "dated": "January 1, 2025"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "doug-r-coop",
+   "state": "CO",
+   "gov": "Douglas County",
+   "entity": null,
+   "use": "rule",
+   "path": "coop",
+   "name": "Co-op contracts",
+   "covers": "Goods or services on a co-op's contract or price agreement.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Cooperative Purchasing/Price Agreements",
+   "cite": "Policy § 7",
+   "source": {
+    "label": "Douglas County Purchasing Policy",
+    "url": "https://www.douglas.co.us/documents/2025-purchasing-policy.pdf",
+    "dated": "January 1, 2025"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "doug-r-piggy",
+   "state": "CO",
+   "gov": "Douglas County",
+   "entity": null,
+   "use": "rule",
+   "path": "piggyback",
+   "name": "Other governments' contracts",
+   "covers": "Goods or services on a state or local government's contract that says others may use it.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "The award says other governments may use it.",
+     "quote": "when the award specifically states that this is permissible.",
+     "cite": "Policy § 22"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "The County may purchase from state and local governmental entity contracts that have been awarded for goods and/or services required, when the award specifically states that this is permissible.",
+   "cite": "Policy § 22",
+   "source": {
+    "label": "Douglas County Purchasing Policy",
+    "url": "https://www.douglas.co.us/documents/2025-purchasing-policy.pdf",
+    "dated": "January 1, 2025"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "doug-r-sole",
+   "state": "CO",
+   "gov": "Douglas County",
+   "entity": null,
+   "use": "rule",
+   "path": "sole_source",
+   "name": "One supplier",
+   "covers": "Something only one source has, or that the county has standardized on.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "The county manager.",
+    "quote": "all single/sole source purchases must be approved by the County Manager.",
+    "cite": "Policy § 20"
+   },
+   "papers": [
+    {
+     "text": "A written explanation from the department, not the vendor.",
+     "quote": "shall be accompanied by a written explanation from the department/office",
+     "cite": "Policy § 20"
+    }
+   ],
+   "quote": "Sole Source is for the procurement of items for which there is no competition.",
+   "cite": "Policy § 20",
+   "source": {
+    "label": "Douglas County Purchasing Policy",
+    "url": "https://www.douglas.co.us/documents/2025-purchasing-policy.pdf",
+    "dated": "January 1, 2025"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "doug-r-emergency",
+   "state": "CO",
+   "gov": "Douglas County",
+   "entity": null,
+   "use": "rule",
+   "path": "emergency",
+   "name": "Emergency",
+   "covers": "A threat to public health, welfare or safety that normal buying can't meet in time.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "Only what the emergency needs.",
+     "quote": "shall be limited only to the quantity of those supplies, equipment, materials, or services necessary to meet the emergency.",
+     "cite": "Policy § 21"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "The need for an emergency procurement shall waive all existing procurement requirements",
+   "cite": "Policy § 21",
+   "source": {
+    "label": "Douglas County Purchasing Policy",
+    "url": "https://www.douglas.co.us/documents/2025-purchasing-policy.pdf",
+    "dated": "January 1, 2025"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "doug-r-manager",
+   "state": "CO",
+   "gov": "Douglas County",
+   "entity": null,
+   "use": "rule",
+   "path": "special",
+   "name": "County manager's decision",
+   "covers": "A contract negotiated with one vendor, where the county manager decides it is best for the county.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "The county manager.",
+    "quote": "Determination by the County Manager that a negotiated contract with a single vendor is in the best interest of the County",
+    "cite": "Policy § 7"
+   },
+   "papers": [],
+   "quote": "Determination by the County Manager that a negotiated contract with a single vendor is in the best interest of the County",
+   "cite": "Policy § 7",
+   "source": {
+    "label": "Douglas County Purchasing Policy",
+    "url": "https://www.douglas.co.us/documents/2025-purchasing-policy.pdf",
+    "dated": "January 1, 2025"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "doug-r-software",
+   "state": "CO",
+   "gov": "Douglas County",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Renewing software",
+   "covers": "Renewing or buying more of software and licenses the county already has.",
+   "things": [
+    "software renewal",
+    "software licenses"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "The chief information officer approves technology first.",
+    "quote": "are to be approved by the Chief Information Officer (or their designee) prior to purchase.",
+    "cite": "Policy § 10"
+   },
+   "papers": [],
+   "quote": "Purchase and/or Renewal of Existing Software and Licenses",
+   "cite": "Policy § 7",
+   "source": {
+    "label": "Douglas County Purchasing Policy",
+    "url": "https://www.douglas.co.us/documents/2025-purchasing-policy.pdf",
+    "dated": "January 1, 2025"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "doug-r-databases",
+   "state": "CO",
+   "gov": "Douglas County",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Database subscriptions",
+   "covers": "Subscriptions and licenses to information databases.",
+   "things": [
+    "database subscription",
+    "database subscriptions"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "The chief information officer approves technology first.",
+    "quote": "are to be approved by the Chief Information Officer (or their designee) prior to purchase.",
+    "cite": "Policy § 10"
+   },
+   "papers": [],
+   "quote": "Informational Database Access Subscriptions and Licenses",
+   "cite": "Policy § 7",
+   "source": {
+    "label": "Douglas County Purchasing Policy",
+    "url": "https://www.douglas.co.us/documents/2025-purchasing-policy.pdf",
+    "dated": "January 1, 2025"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "doug-r-realestate",
+   "state": "CO",
+   "gov": "Douglas County",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Real estate",
+   "covers": "Leasing or buying real estate and open space.",
+   "things": [
+    "real estate",
+    "land"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Real Estate and Open Space Leases/Purchases",
+   "cite": "Policy § 7",
+   "source": {
+    "label": "Douglas County Purchasing Policy",
+    "url": "https://www.douglas.co.us/documents/2025-purchasing-policy.pdf",
+    "dated": "January 1, 2025"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "doug-r-proflist",
+   "state": "CO",
+   "gov": "Douglas County",
+   "entity": null,
+   "use": "rule",
+   "path": "professional",
+   "name": "Professionals already qualified",
+   "covers": "Professional services from a list of vendors the county qualified through a formal process.",
+   "things": [
+    "consultants",
+    "engineers",
+    "architects"
+   ],
+   "min": null,
+   "max": null,
+   "only": "Only a vendor already on the qualified list",
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Professional services selected from a pre-qualified vendor list (if the pre-qualified list was created as a result of a formal process)",
+   "cite": "Policy § 7",
+   "source": {
+    "label": "Douglas County Purchasing Policy",
+    "url": "https://www.douglas.co.us/documents/2025-purchasing-policy.pdf",
+    "dated": "January 1, 2025"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "doug-r-utilities",
+   "state": "CO",
+   "gov": "Douglas County",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Utilities",
+   "covers": "Electricity, natural gas, telephone, water, internet and similar services.",
+   "things": [
+    "electricity",
+    "natural gas",
+    "telephone service",
+    "water service",
+    "internet service",
+    "utilities"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Utilities (electricity, natural gas, telephone, water, Internet, or similar services)",
+   "cite": "Policy §§ 7 and 9",
+   "source": {
+    "label": "Douglas County Purchasing Policy",
+    "url": "https://www.douglas.co.us/documents/2025-purchasing-policy.pdf",
+    "dated": "January 1, 2025"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "doug-r-fuel",
+   "state": "CO",
+   "gov": "Douglas County",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Fuel",
+   "covers": "Fuel and petroleum products.",
+   "things": [
+    "fuel",
+    "gasoline",
+    "diesel"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Fuel and Petroleum Products",
+   "cite": "Policy §§ 7 and 9",
+   "source": {
+    "label": "Douglas County Purchasing Policy",
+    "url": "https://www.douglas.co.us/documents/2025-purchasing-policy.pdf",
+    "dated": "January 1, 2025"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "doug-r-ads",
+   "state": "CO",
+   "gov": "Douglas County",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Advertising",
+   "covers": "Advertising.",
+   "things": [
+    "advertising"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Advertising",
+   "cite": "Policy §§ 7 and 9",
+   "source": {
+    "label": "Douglas County Purchasing Policy",
+    "url": "https://www.douglas.co.us/documents/2025-purchasing-policy.pdf",
+    "dated": "January 1, 2025"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "doug-r-postage",
+   "state": "CO",
+   "gov": "Douglas County",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Postage and couriers",
+   "covers": "Postage, couriers and mailing services.",
+   "things": [
+    "postage",
+    "courier service",
+    "mailing services"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Postage, Courier, and Mailing House Services",
+   "cite": "Policy §§ 7 and 9",
+   "source": {
+    "label": "Douglas County Purchasing Policy",
+    "url": "https://www.douglas.co.us/documents/2025-purchasing-policy.pdf",
+    "dated": "January 1, 2025"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "doug-r-insurance",
+   "state": "CO",
+   "gov": "Douglas County",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Insurance, legal and medical services",
+   "covers": "Insurance, lawyers and medical services.",
+   "things": [
+    "insurance",
+    "attorneys",
+    "legal services",
+    "medical services"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Insurance, Legal, and Medical Services",
+   "cite": "Policy §§ 7 and 9",
+   "source": {
+    "label": "Douglas County Purchasing Policy",
+    "url": "https://www.douglas.co.us/documents/2025-purchasing-policy.pdf",
+    "dated": "January 1, 2025"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "doug-r-training",
+   "state": "CO",
+   "gov": "Douglas County",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Training and memberships",
+   "covers": "Training, memberships, dues, subscriptions and publications.",
+   "things": [
+    "training",
+    "memberships",
+    "subscriptions",
+    "publications"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Training, Memberships, Dues, Subscriptions, and Publications",
+   "cite": "Policy §§ 7 and 9",
+   "source": {
+    "label": "Douglas County Purchasing Policy",
+    "url": "https://www.douglas.co.us/documents/2025-purchasing-policy.pdf",
+    "dated": "January 1, 2025"
+   },
+   "how": "official",
+   "asks": null
   },
   {
    "id": "ct-small",
@@ -64274,6 +66380,932 @@
     "label": "Texas Education Code, chapter 44, as published by the legislature",
     "url": "https://tcss.legis.texas.gov/resources/ED/htm/ED.44.htm",
     "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "tar-r-two",
+   "state": "TX",
+   "gov": "Tarrant County",
+   "entity": null,
+   "use": "rule",
+   "path": "small",
+   "name": "Under $5,000, two quotes",
+   "covers": "Purchases under $5,000, on at least two written or verbal quotes.",
+   "things": [],
+   "min": null,
+   "max": 4999.99,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Purchases totaling $4,999.99 or less require soliciting a minimum of two (2) quotes, written or verbal.",
+   "cite": "Manual 10.3(1)",
+   "source": {
+    "label": "Tarrant County Purchasing Policies and Procedures Manual",
+    "url": "https://www.tarrantcountytx.gov/content/dam/main/purchasing/Policies%20and%20Procedures%20Manual/PoliciesProceduresManual.pdf",
+    "dated": "August 4, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "tar-r-four",
+   "state": "TX",
+   "gov": "Tarrant County",
+   "entity": null,
+   "use": "rule",
+   "path": "small",
+   "name": "$5,000 to $50,000, four quotes",
+   "covers": "Purchases from $5,000 to $50,000, on at least four written quotes.",
+   "things": [],
+   "min": 5000,
+   "max": 50000,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "Once a year's countywide purchases of the same thing pass $50,000, formal bids are required.",
+     "quote": "If cumulative purchases for a single commodity code are anticipated to exceed $50,000 in a fiscal year, then formal competitive bidding is required",
+     "cite": "Manual 10.3"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "Purchases totaling $5,000.00 to $50,000.00 require soliciting a minimum of four (4) written quotes.",
+   "cite": "Manual 10.3(2)",
+   "source": {
+    "label": "Tarrant County Purchasing Policies and Procedures Manual",
+    "url": "https://www.tarrantcountytx.gov/content/dam/main/purchasing/Policies%20and%20Procedures%20Manual/PoliciesProceduresManual.pdf",
+    "dated": "August 4, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "tar-r-state",
+   "state": "TX",
+   "gov": "Tarrant County",
+   "entity": null,
+   "use": "rule",
+   "path": "state",
+   "name": "State contracts",
+   "covers": "Goods or services on a State of Texas contract, including the state's technology contracts.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "The purchasing agent under $50,000, or the Commissioners Court above it.",
+    "quote": "approved and signed by either the Purchasing Agent—if less than $50,000—or the Commissioners Court—if more than $50,000—prior to any services being rendered.",
+    "cite": "Manual 12.4.1"
+   },
+   "papers": [],
+   "quote": "The award of any contract from the State contracts catalog including the Department of Information Resources (DIR) as well as Purchasing Cooperatives including but not limited to, BuyBoard, and the Omnia Partners, Public Sector shall be in writing",
+   "cite": "Manual 12.4.1",
+   "source": {
+    "label": "Tarrant County Purchasing Policies and Procedures Manual",
+    "url": "https://www.tarrantcountytx.gov/content/dam/main/purchasing/Policies%20and%20Procedures%20Manual/PoliciesProceduresManual.pdf",
+    "dated": "August 4, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "tar-r-coop",
+   "state": "TX",
+   "gov": "Tarrant County",
+   "entity": null,
+   "use": "rule",
+   "path": "coop",
+   "name": "Co-op contracts",
+   "covers": "Goods or services on a purchasing co-op's contract, such as BuyBoard or OMNIA Partners.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "The purchasing agent under $50,000, or the Commissioners Court above it.",
+    "quote": "approved and signed by either the Purchasing Agent—if less than $50,000—or the Commissioners Court—if more than $50,000—prior to any services being rendered.",
+    "cite": "Manual 12.4.1"
+   },
+   "papers": [],
+   "quote": "Purchasing Cooperatives including but not limited to, BuyBoard, and the Omnia Partners, Public Sector shall be in writing",
+   "cite": "Manual 12.4.1",
+   "source": {
+    "label": "Tarrant County Purchasing Policies and Procedures Manual",
+    "url": "https://www.tarrantcountytx.gov/content/dam/main/purchasing/Policies%20and%20Procedures%20Manual/PoliciesProceduresManual.pdf",
+    "dated": "August 4, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "tar-r-interlocal",
+   "state": "TX",
+   "gov": "Tarrant County",
+   "entity": null,
+   "use": "rule",
+   "path": "interlocal",
+   "name": "Agreements with other governments",
+   "covers": "Purchases made through an interlocal agreement with another governmental agency.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "No Commissioners Court vote on the purchase, at any amount.",
+     "quote": "Regardless of the cost involved, this type of purchase does not require presentation to and approval by the Commissioners Court.",
+     "cite": "Manual 12.4.1"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "An exemption exists for purchases made as a result of Interlocal agreements with other governmental agencies.",
+   "cite": "Manual 12.4.1",
+   "source": {
+    "label": "Tarrant County Purchasing Policies and Procedures Manual",
+    "url": "https://www.tarrantcountytx.gov/content/dam/main/purchasing/Policies%20and%20Procedures%20Manual/PoliciesProceduresManual.pdf",
+    "dated": "August 4, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "tar-r-sole",
+   "state": "TX",
+   "gov": "Tarrant County",
+   "entity": null,
+   "use": "rule",
+   "path": "sole_source",
+   "name": "Only one source",
+   "covers": "Something only one source has, such as a patented or copyrighted item, or captive replacement parts.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "The Commissioners Court accepts the statement at a meeting.",
+    "quote": "The statement will be submitted for acceptance by the Commissioners Court and must be reflected on the agenda of the meeting of the Commissioners Court.",
+    "cite": "Manual 21.9"
+   },
+   "papers": [
+    {
+     "text": "A statement from the vendor that it is the only source.",
+     "quote": "Sole source goods or services require a statement from the vendor as to the existence of only one (1) source",
+     "cite": "Manual 21.9"
+    },
+    {
+     "text": "A justification letter from the department that knows the subject.",
+     "quote": "a justification letter from the county department with technical knowledge of the industry to justify the sole source purchase must be generated and signed",
+     "cite": "Manual 21.9"
+    }
+   ],
+   "quote": "Sole source goods or services require a statement from the vendor as to the existence of only one (1) source and specifically noting which type of listed sole source good or service is being purchased.",
+   "cite": "Manual 21.9",
+   "source": {
+    "label": "Tarrant County Purchasing Policies and Procedures Manual",
+    "url": "https://www.tarrantcountytx.gov/content/dam/main/purchasing/Policies%20and%20Procedures%20Manual/PoliciesProceduresManual.pdf",
+    "dated": "August 4, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "tar-r-emergency",
+   "state": "TX",
+   "gov": "Tarrant County",
+   "entity": null,
+   "use": "rule",
+   "path": "emergency",
+   "name": "Emergency",
+   "covers": "Something needed at once for the safety of people or property.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "The Commissioners Court, by a court order, over $50,000.",
+    "quote": "Emergency purchases that exceed $50,000 require a Court Order granted by the Commissioners Court before a purchase order can be issued.",
+    "cite": "Manual 21.7"
+   },
+   "papers": [],
+   "quote": "Emergency means circumstances where an immediate response is required to provide for the safety of persons or property",
+   "cite": "Manual 21.7",
+   "source": {
+    "label": "Tarrant County Purchasing Policies and Procedures Manual",
+    "url": "https://www.tarrantcountytx.gov/content/dam/main/purchasing/Policies%20and%20Procedures%20Manual/PoliciesProceduresManual.pdf",
+    "dated": "August 4, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "tar-r-land",
+   "state": "TX",
+   "gov": "Tarrant County",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Land",
+   "covers": "Land or a right-of-way.",
+   "things": [
+    "land",
+    "right-of-way"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "The Commissioners Court orders the exemption.",
+    "quote": "Many goods and services can be exempt from the competitive bid process if the Commissioners Court orders the purchase exempt.",
+    "cite": "Manual 21.1"
+   },
+   "papers": [
+    {
+     "text": "A memo to the purchasing agent saying why it should be exempt.",
+     "quote": "A memo must be submitted to the Purchasing Agent requesting an exemption to the competitive bid process.",
+     "cite": "Manual 21.6.1"
+    }
+   ],
+   "quote": "any land or right-of-way",
+   "cite": "Manual 21.1",
+   "source": {
+    "label": "Tarrant County Purchasing Policies and Procedures Manual",
+    "url": "https://www.tarrantcountytx.gov/content/dam/main/purchasing/Policies%20and%20Procedures%20Manual/PoliciesProceduresManual.pdf",
+    "dated": "August 4, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "tar-r-food",
+   "state": "TX",
+   "gov": "Tarrant County",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Food",
+   "covers": "Food.",
+   "things": [
+    "food"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "The Commissioners Court orders the exemption.",
+    "quote": "Many goods and services can be exempt from the competitive bid process if the Commissioners Court orders the purchase exempt.",
+    "cite": "Manual 21.1"
+   },
+   "papers": [
+    {
+     "text": "A memo to the purchasing agent saying why it should be exempt.",
+     "quote": "A memo must be submitted to the Purchasing Agent requesting an exemption to the competitive bid process.",
+     "cite": "Manual 21.6.1"
+    }
+   ],
+   "quote": "an item of food",
+   "cite": "Manual 21.1",
+   "source": {
+    "label": "Tarrant County Purchasing Policies and Procedures Manual",
+    "url": "https://www.tarrantcountytx.gov/content/dam/main/purchasing/Policies%20and%20Procedures%20Manual/PoliciesProceduresManual.pdf",
+    "dated": "August 4, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "tar-r-repairs",
+   "state": "TX",
+   "gov": "Tarrant County",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Vehicle and equipment repairs",
+   "covers": "Repairs to vehicles and equipment.",
+   "things": [
+    "vehicle repair",
+    "equipment repair"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "The Commissioners Court orders the exemption.",
+    "quote": "Many goods and services can be exempt from the competitive bid process if the Commissioners Court orders the purchase exempt.",
+    "cite": "Manual 21.1"
+   },
+   "papers": [
+    {
+     "text": "A memo to the purchasing agent saying why it should be exempt.",
+     "quote": "A memo must be submitted to the Purchasing Agent requesting an exemption to the competitive bid process.",
+     "cite": "Manual 21.6.1"
+    }
+   ],
+   "quote": "vehicle and equipment repairs",
+   "cite": "Manual 21.1",
+   "source": {
+    "label": "Tarrant County Purchasing Policies and Procedures Manual",
+    "url": "https://www.tarrantcountytx.gov/content/dam/main/purchasing/Policies%20and%20Procedures%20Manual/PoliciesProceduresManual.pdf",
+    "dated": "August 4, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "tar-r-auction",
+   "state": "TX",
+   "gov": "Tarrant County",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Auctions and surplus",
+   "covers": "Goods sold at a licensed auction or a going-out-of-business sale, or by another government.",
+   "things": [
+    "surplus property",
+    "used vehicles",
+    "used equipment"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "The Commissioners Court orders the exemption.",
+    "quote": "Many goods and services can be exempt from the competitive bid process if the Commissioners Court orders the purchase exempt.",
+    "cite": "Manual 21.1"
+   },
+   "papers": [
+    {
+     "text": "A memo to the purchasing agent saying why it should be exempt.",
+     "quote": "A memo must be submitted to the Purchasing Agent requesting an exemption to the competitive bid process.",
+     "cite": "Manual 21.6.1"
+    }
+   ],
+   "quote": "personal property sold: a) at an auction by a state licensed auctioneer",
+   "cite": "Manual 21.1",
+   "source": {
+    "label": "Tarrant County Purchasing Policies and Procedures Manual",
+    "url": "https://www.tarrantcountytx.gov/content/dam/main/purchasing/Policies%20and%20Procedures%20Manual/PoliciesProceduresManual.pdf",
+    "dated": "August 4, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "tar-r-utilities",
+   "state": "TX",
+   "gov": "Tarrant County",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Utilities",
+   "covers": "Electric power, gas, water and other utility services.",
+   "things": [
+    "electricity",
+    "natural gas",
+    "water service",
+    "utilities"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "The Commissioners Court orders the exemption.",
+    "quote": "Many goods and services can be exempt from the competitive bid process if the Commissioners Court orders the purchase exempt.",
+    "cite": "Manual 21.1"
+   },
+   "papers": [
+    {
+     "text": "A memo to the purchasing agent saying why it should be exempt.",
+     "quote": "A memo must be submitted to the Purchasing Agent requesting an exemption to the competitive bid process.",
+     "cite": "Manual 21.6.1"
+    }
+   ],
+   "quote": "electric power, gas, water, and other utility services",
+   "cite": "Manual 21.1",
+   "source": {
+    "label": "Tarrant County Purchasing Policies and Procedures Manual",
+    "url": "https://www.tarrantcountytx.gov/content/dam/main/purchasing/Policies%20and%20Procedures%20Manual/PoliciesProceduresManual.pdf",
+    "dated": "August 4, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "tar-r-prof",
+   "state": "TX",
+   "gov": "Tarrant County",
+   "entity": null,
+   "use": "rule",
+   "path": "professional",
+   "name": "Professional services under $50,000",
+   "covers": "A personal or professional service of $50,000 or less, without the county's formal request.",
+   "things": [
+    "consultants",
+    "accountants",
+    "attorneys"
+   ],
+   "min": null,
+   "max": 50000,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Unless specifically exempted by the Commissioners Court, all personal or professional services anticipated to cost over $50,000 will be procured using the formal RFS process.",
+   "cite": "Manual 13.4",
+   "source": {
+    "label": "Tarrant County Purchasing Policies and Procedures Manual",
+    "url": "https://www.tarrantcountytx.gov/content/dam/main/purchasing/Policies%20and%20Procedures%20Manual/PoliciesProceduresManual.pdf",
+    "dated": "August 4, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "tar-r-renew",
+   "state": "TX",
+   "gov": "Tarrant County",
+   "entity": null,
+   "use": "rule",
+   "path": "change",
+   "name": "Renewing a lease or maintenance agreement",
+   "covers": "A first renewal, of up to a year, of an equipment lease or maintenance agreement.",
+   "things": [
+    "equipment lease",
+    "equipment maintenance"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "The agreement was competitively bid within the last year.",
+     "quote": "the lease or agreement has gone through the competitive bidding procedure within the preceding year",
+     "cite": "Manual 22.1(1)"
+    }
+   ],
+   "limits": [
+    {
+     "text": "One year at most.",
+     "quote": "the renewal or extension does not exceed one (1) year",
+     "cite": "Manual 22.1(2)"
+    },
+    {
+     "text": "The first renewal only.",
+     "quote": "the renewal or extension is the first renewal or extension of the lease or agreement.",
+     "cite": "Manual 22.1(3)"
+    }
+   ],
+   "approver": {
+    "text": "The Commissioners Court orders the exemption.",
+    "quote": "Many goods and services can be exempt from the competitive bid process if the Commissioners Court orders the purchase exempt.",
+    "cite": "Manual 21.1"
+   },
+   "papers": [],
+   "quote": "The renewal or extension of a lease or of an equipment maintenance agreement is exempt from the requirement established by Section 262.023 if the Commissioners Court grants the exemption",
+   "cite": "Manual 22.1",
+   "source": {
+    "label": "Tarrant County Purchasing Policies and Procedures Manual",
+    "url": "https://www.tarrantcountytx.gov/content/dam/main/purchasing/Policies%20and%20Procedures%20Manual/PoliciesProceduresManual.pdf",
+    "dated": "August 4, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "anna-r-small",
+   "state": "TX",
+   "gov": "City of Anna",
+   "entity": null,
+   "use": "rule",
+   "path": "small",
+   "name": "Under $3,000",
+   "covers": "Supplies under $3,000 need no quotes.",
+   "things": [],
+   "min": null,
+   "max": 2999.99,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Department Director for supplies do not require quotes to be obtained.",
+   "cite": "Policy ch. 2, § 3(B)",
+   "source": {
+    "label": "City of Anna Purchasing Policy",
+    "url": "https://www.annatexas.gov/DocumentCenter/View/4630",
+    "dated": "revised October 2025"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "anna-r-quotes",
+   "state": "TX",
+   "gov": "City of Anna",
+   "entity": null,
+   "use": "rule",
+   "path": "small",
+   "name": "$3,000 to $100,000, three quotes",
+   "covers": "Purchases from $3,000 and under $100,000, on three written quotes.",
+   "things": [],
+   "min": 3000,
+   "max": 99999.99,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "requires three written quotes. Two of the quotes shall be from HUB vendors as required by statue.",
+   "cite": "Policy ch. 2, § 3(C)",
+   "source": {
+    "label": "City of Anna Purchasing Policy",
+    "url": "https://www.annatexas.gov/DocumentCenter/View/4630",
+    "dated": "revised October 2025"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "anna-r-coop",
+   "state": "TX",
+   "gov": "City of Anna",
+   "entity": null,
+   "use": "rule",
+   "path": "coop",
+   "name": "Co-op contracts",
+   "covers": "Goods or services on a co-op's contract, or on another government's bid.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "The city council authorizes the agreement with the co-op.",
+    "quote": "These agreements must be in the form of an Inter-local Cooperative Agreement which must be presented to Council for them to authorize the City Manager to execute the agreement.",
+    "cite": "Policy ch. 4, § 3"
+   },
+   "papers": [],
+   "quote": "These chapters authorize the City to use (piggyback on) another entity’s bid",
+   "cite": "Policy ch. 4, § 3",
+   "source": {
+    "label": "City of Anna Purchasing Policy",
+    "url": "https://www.annatexas.gov/DocumentCenter/View/4630",
+    "dated": "revised October 2025"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "anna-r-state",
+   "state": "TX",
+   "gov": "City of Anna",
+   "entity": null,
+   "use": "rule",
+   "path": "state",
+   "name": "State contracts",
+   "covers": "Contracts the State of Texas awarded, or its cooperative purchasing program.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "The city council passes a resolution to join the state's program.",
+     "quote": "City Council must pass a Resolution authorizing the City to participate in the program.",
+     "cite": "Policy ch. 4, § 3"
+    },
+    {
+     "text": "The city pays a yearly fee.",
+     "quote": "A minimal fee is then required annually to remain an active member in the program.",
+     "cite": "Policy ch. 4, § 3"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "cities may also utilize contracts competitively awarded by the State of Texas or the State of Texas Cooperative Purchasing Program.",
+   "cite": "Policy ch. 4, § 3",
+   "source": {
+    "label": "City of Anna Purchasing Policy",
+    "url": "https://www.annatexas.gov/DocumentCenter/View/4630",
+    "dated": "revised October 2025"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "anna-r-emergency",
+   "state": "TX",
+   "gov": "City of Anna",
+   "entity": null,
+   "use": "rule",
+   "path": "emergency",
+   "name": "Emergency",
+   "covers": "A public calamity, a threat to health or safety, or unforeseen damage to public property.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "The city manager.",
+    "quote": "The City Manager is authorized to declare or determine if an Emergency Purchase is warranted.",
+    "cite": "Policy ch. 2, § 6(A)"
+   },
+   "papers": [
+    {
+     "text": "The city council is told of one over $100,000.",
+     "quote": "The City Manager shall advise the City Council of any such emergency in excess of $100,000.",
+     "cite": "Policy ch. 2, § 6(A)"
+    }
+   ],
+   "quote": "The item is necessary to preserve or protect the health or safety of residents of the political subdivision.",
+   "cite": "Policy ch. 2, § 6(A)",
+   "source": {
+    "label": "City of Anna Purchasing Policy",
+    "url": "https://www.annatexas.gov/DocumentCenter/View/4630",
+    "dated": "revised October 2025"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "add-r-small",
+   "state": "TX",
+   "gov": "Town of Addison",
+   "entity": null,
+   "use": "rule",
+   "path": "small",
+   "name": "Under $3,000",
+   "covers": "Purchases under $3,000, on prices the department gets itself.",
+   "things": [],
+   "min": null,
+   "max": 2999.99,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Departments may secure quotations for purchases under $3,000.00",
+   "cite": "Manual, Selecting your own vendor",
+   "source": {
+    "label": "Town of Addison Purchasing Manual",
+    "url": "https://addisontx.gov/files/sharedassets/main/v/1/finance/documents/purchasing_manual_2023.pdf",
+    "dated": "fiscal year 2023"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "add-r-quotes",
+   "state": "TX",
+   "gov": "Town of Addison",
+   "entity": null,
+   "use": "rule",
+   "path": "small",
+   "name": "$3,000 to $50,000, on quotes",
+   "covers": "Purchases from $3,000 and under $50,000, on quotes through the town's online system or informally.",
+   "things": [],
+   "min": 3000,
+   "max": 49999.99,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Two historically underutilized businesses in Dallas County get the chance to answer, if there are any.",
+     "quote": "At least two Historically Underutilized Businesses (HUBs) in Dallas County shall be given the opportunity to respond to the solicitation, if available",
+     "cite": "Manual ch. 2, subch. A, § 2(A)(3)"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "The Department shall solicit quotations thru BidSync, informal bid process, cooperative or Inter-Local Agreement as in agreement with the Purchasing Manager.",
+   "cite": "Manual ch. 2, subch. A, § 2(A)",
+   "source": {
+    "label": "Town of Addison Purchasing Manual",
+    "url": "https://addisontx.gov/files/sharedassets/main/v/1/finance/documents/purchasing_manual_2023.pdf",
+    "dated": "fiscal year 2023"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "add-r-coop",
+   "state": "TX",
+   "gov": "Town of Addison",
+   "entity": null,
+   "use": "rule",
+   "path": "coop",
+   "name": "Co-op contracts",
+   "covers": "Goods or services on an approved co-op's or interlocal agreement's contract.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "The purchasing manager, for budgeted goods or services.",
+    "quote": "Purchase budgeted goods or services from a cooperative or off another entities competitively bid contract without further Council approval.",
+    "cite": "Manual ch. 1, Expenditure authority"
+   },
+   "papers": [],
+   "quote": "A purchase from an approved Cooperative or Interlocal Agreement satisfies the requirement for competitive bidding.",
+   "cite": "Manual ch. 2, subch. A, § 2(B)",
+   "source": {
+    "label": "Town of Addison Purchasing Manual",
+    "url": "https://addisontx.gov/files/sharedassets/main/v/1/finance/documents/purchasing_manual_2023.pdf",
+    "dated": "fiscal year 2023"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "add-r-emergency",
+   "state": "TX",
+   "gov": "Town of Addison",
+   "entity": null,
+   "use": "rule",
+   "path": "emergency",
+   "name": "Emergency",
+   "covers": "Unforeseen damage to town property or equipment, or a threat to public health or safety.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [
+    {
+     "text": "The city council ratifies one over $50,000.",
+     "quote": "The City Council must be notified of all emergency purchases of more than $50,000. The emergency purchase must be ratified by the City Council.",
+     "cite": "Manual ch. 2, subch. A, § 6"
+    }
+   ],
+   "quote": "When it is necessary to preserve or protect the public health or safety of the City’s residents.",
+   "cite": "Manual ch. 2, subch. A, § 6",
+   "source": {
+    "label": "Town of Addison Purchasing Manual",
+    "url": "https://addisontx.gov/files/sharedassets/main/v/1/finance/documents/purchasing_manual_2023.pdf",
+    "dated": "fiscal year 2023"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "tcc-r-one",
+   "state": "TX",
+   "gov": "Tarrant County College",
+   "entity": null,
+   "use": "rule",
+   "path": "small",
+   "name": "Up to $10,000, one quote",
+   "covers": "Purchases up to $10,000, on one written quote.",
+   "things": [],
+   "min": null,
+   "max": 10000,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "One documented quotation is required for any non-catalog order and must be attached to the requisition.",
+   "cite": "Manual 4.6.1",
+   "source": {
+    "label": "Tarrant County College Procurement Procedures Manual",
+    "url": "https://www.tccd.edu/documents/community/business/procurement-documents/tcc-procurement-procedures-manual.pdf",
+    "dated": "September 1, 2025"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "tcc-r-two",
+   "state": "TX",
+   "gov": "Tarrant County College",
+   "entity": null,
+   "use": "rule",
+   "path": "small",
+   "name": "$10,000 to $100,000, two quotes",
+   "covers": "Purchases over $10,000 and under $100,000, on at least two written quotes.",
+   "things": [],
+   "min": 10000.01,
+   "max": 99999.99,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Obtaining at a Minimum Two (2) Written Quotes",
+   "cite": "Manual 4.6.2",
+   "source": {
+    "label": "Tarrant County College Procurement Procedures Manual",
+    "url": "https://www.tccd.edu/documents/community/business/procurement-documents/tcc-procurement-procedures-manual.pdf",
+    "dated": "September 1, 2025"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "tcc-r-coop",
+   "state": "TX",
+   "gov": "Tarrant County College",
+   "entity": null,
+   "use": "rule",
+   "path": "interlocal",
+   "name": "Interlocal agreements and co-ops",
+   "covers": "Another local government's or a co-op's contract, under an interlocal agreement.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "The board also approves a purchase over $250,000.",
+     "quote": "Board approval is required if the purchase is in excess of $250,000 singly or in the aggregate for the year.",
+     "cite": "Manual 6.1"
+    }
+   ],
+   "approver": {
+    "text": "The board approves each interlocal agreement.",
+    "quote": "All inter-local agreements require Board approval.",
+    "cite": "Manual 1.4"
+   },
+   "papers": [],
+   "quote": "it allows TCCD to enter into an Inter-local Agreement with another local government for the purpose of sharing or \"piggy- backing\" Competitive Solicitations issued by another local government.",
+   "cite": "Manual 6.1",
+   "source": {
+    "label": "Tarrant County College Procurement Procedures Manual",
+    "url": "https://www.tccd.edu/documents/community/business/procurement-documents/tcc-procurement-procedures-manual.pdf",
+    "dated": "September 1, 2025"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "tcc-r-power",
+   "state": "TX",
+   "gov": "Tarrant County College",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Electricity",
+   "covers": "Electricity for the college, on a contract the chancellor signs.",
+   "things": [
+    "electricity"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "Ten years at most.",
+     "quote": "the term of any such contract does not exceed 120 months",
+     "cite": "Manual 1.4"
+    }
+   ],
+   "approver": {
+    "text": "The chancellor or a designee.",
+    "quote": "The Board also delegates to the Chancellor or designee the authority to enter into any contract for the purchase of electricity",
+    "cite": "Manual 1.4"
+   },
+   "papers": [],
+   "quote": "The Board also delegates to the Chancellor or designee the authority to enter into any contract for the purchase of electricity provided that the term of any such contract does not exceed 120 months",
+   "cite": "Manual 1.4",
+   "source": {
+    "label": "Tarrant County College Procurement Procedures Manual",
+    "url": "https://www.tccd.edu/documents/community/business/procurement-documents/tcc-procurement-procedures-manual.pdf",
+    "dated": "September 1, 2025"
    },
    "how": "official",
    "asks": null

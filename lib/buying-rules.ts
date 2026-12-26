@@ -4,7 +4,7 @@
 // agency's rules, the state's limits come before any typical figure (withLimits), and the answer says what is unread.
 //
 // An agency that sets its own in /procurement/setup, or takes them from its policy on /rules, uses those. The fictional
-// agencies carry a demo set. Seven real governments have rules read from their own documents (lib/local-rules.ts), with
+// agencies carry a demo set. Seventeen real governments have rules read from their own documents (lib/local-rules.ts), with
 // any figure not found there filled by a typical one and named in `assumed`. Everyone else gets a typical set, labelled
 // as one. Client-safe.
 

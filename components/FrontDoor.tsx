@@ -20,7 +20,7 @@ import { specText } from "@/lib/specs";
 import { goHref, listingLinksOut } from "@/lib/coops";
 import { legwork } from "@/lib/legwork";
 import type { DiveFilter, DiveItem, DiveQuestion, DiveState } from "@/lib/dive";
-import { foldVariants, offRamp, routeFor, ROUTE_LABEL, toSearch, type FrontDoorUrl, type OffRampPath, type Route, type VariantGroup } from "@/lib/front-door";
+import { foldVariants, noneFit, offRamp, routeFor, ROUTE_LABEL, toSearch, type FrontDoorUrl, type OffRampPath, type Route, type VariantGroup } from "@/lib/front-door";
 import type { FundingAnswer, Request } from "@/lib/types";
 import { rulesFor, type RuleSet } from "@/lib/buying-rules";
 import { PhoneFold } from "./results/PhoneFold";
@@ -136,7 +136,7 @@ export function FrontDoor({ initial, onNewSearch }: { initial: FrontDoorUrl; onN
       : `${s.matched === s.pool ? `${s.pool}` : `${s.matched} of ${s.pool}`} product${s.pool === 1 ? "" : "s"} on contract for “${s.query}”${s.price_range && s.matched > 1 ? `, from ${usd(s.price_range.min)} to ${usd(s.price_range.max)} each` : ""}.`;
 
   /** Opens the results page for this request: the old homepage path, kept one click away. */
-  const openRequest = async (opts: { hash?: string; to?: (id: string) => string; listingId?: string | null; offeringId?: string | null } = {}) => {
+  const openRequest = async (opts: { away?: boolean; hash?: string; to?: (id: string) => string; listingId?: string | null; offeringId?: string | null } = {}) => {
     setLeaving(true);
     setError(null);
     try {
@@ -151,7 +151,8 @@ export function FrontDoor({ initial, onNewSearch }: { initial: FrontDoorUrl; onN
         // A co-op or state contract product goes into the purchase file as picked, so the page opens on its route.
         await act("pickOffering", { requestId: request.id, offeringId: opts.offeringId, quantity: qty ?? request.parsed.quantity }).catch(() => undefined);
       }
-      router.push(opts.to ? opts.to(request.id) : `/request/${request.id}${needsPreference ? "?ask=1" : ""}${opts.hash ? `#${opts.hash}` : ""}`);
+      // When the search moves on by itself, Back leaves it rather than returning here to be moved on again.
+      router[opts.away ? "replace" : "push"](opts.to ? opts.to(request.id) : `/request/${request.id}${needsPreference ? "?ask=1" : ""}${opts.hash ? `#${opts.hash}` : ""}`);
     } catch (e) {
       setError((e as Error).message);
       setLeaving(false);
@@ -169,7 +170,7 @@ export function FrontDoor({ initial, onNewSearch }: { initial: FrontDoorUrl; onN
       const res = await post<DiveResponse>("/api/act", { action: "dive", ...body });
       // A request with no product anywhere in the catalog goes to the results page, which covers contracts and solicitations.
       // With nothing to rank, Riverbend's question about favoring local suppliers would only stand in the way.
-      if (body.need && res.state.pool === 0) return void (await openRequest({ to: (rid) => `/request/${rid}` }));
+      if ((body.need && res.state.pool === 0) || noneFit(res.state, Boolean(body.need))) return void (await openRequest({ away: true, to: (rid) => `/request/${rid}` }));
       setState(res.state);
       setCtx(res.context);
       let n = qty;
@@ -188,9 +189,7 @@ export function FrontDoor({ initial, onNewSearch }: { initial: FrontDoorUrl; onN
         void post<DiveResponse>("/api/act", { action: "dive", query: res.state.query, filters: res.state.filters, judge: true })
           .then((j) => {
             if (latest.current !== asked) return;
-            // None of them is what was asked for: the results page answers from contracts and solicitations, as it does when
-            // the catalog has nothing at all.
-            if (!j.state.items.length && !j.state.filters.length) return void openRequest({ to: (rid) => `/request/${rid}` });
+            if (noneFit(j.state, Boolean(body.need))) return void openRequest({ away: true, to: (rid) => `/request/${rid}` });
             setState(j.state);
           })
           .catch(() => undefined)

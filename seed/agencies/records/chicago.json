@@ -4090,6 +4090,45 @@
      "read": "checked"
     },
     {
+     "id": "route:pacer-coop",
+     "topic": "contract",
+     "text": "Pace can buy on co-op and joint contracts another government bid, such as the Illinois program or GSA schedules.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The procurement chief up to $250,000, the executive director to $500,000, and the board above that.",
+     "quote": "when that other governmental entity has utilized a competitive bidding process in the original procurement",
+     "cite": "Ordinance SBD 23-74 § 3.05(t)",
+     "url": "https://www.pacebus.com/sites/default/files/2024-03/SBD%2023-74%20Ordinance%20Public%20Bidding%20Regulations%20rev.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:pacer-joint",
+     "topic": "contract",
+     "text": "Pace can draw on a contract a lead agency competed for several governments.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The procurement chief up to $250,000, the executive director to $500,000, and the board above that.",
+     "quote": "joint procurements in which another governmental entity serves as the lead agency and competitively awards contracts that other governmental entities may draw upon",
+     "cite": "Ordinance SBD 23-74 § 3.05(u)",
+     "url": "https://www.pacebus.com/sites/default/files/2024-03/SBD%2023-74%20Ordinance%20Public%20Bidding%20Regulations%20rev.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:pacer-government",
+     "topic": "contract",
+     "text": "Pace doesn’t have to bid items it buys from a government agency.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "items procured from a governmental agency when federal funds are not utilized or when state laws or regulations do not prohibit such procurement",
+     "cite": "Ordinance SBD 23-74 § 3.05(r)",
+     "url": "https://www.pacebus.com/sites/default/files/2024-03/SBD%2023-74%20Ordinance%20Public%20Bidding%20Regulations%20rev.pdf",
+     "read": "checked"
+    },
+    {
      "id": "policy:pac-formal",
      "topic": "amount",
      "text": "Over $250,000, Pace takes open bids or proposals. For construction the line is $40,000.",

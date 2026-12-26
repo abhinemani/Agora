@@ -842,6 +842,58 @@
      "read": "checked"
     },
     {
+     "id": "route:londn-fuel",
+     "topic": "exempt",
+     "text": "Londonderry can buy fuel outside its purchasing steps.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Fuel purchases (vendors shall be contacted to ensure purchases are made at lowest price possible)",
+     "cite": "Purchasing Policy, chapter VI, section IV(B)",
+     "url": "https://londonderrynh.gov/DocumentCenter/View/2450/TC-910-Purchasing-Policy-PDF",
+     "read": "checked"
+    },
+    {
+     "id": "route:londn-professional",
+     "topic": "exempt",
+     "text": "Londonderry can hire engineers, auditors and lawyers outside its purchasing steps.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Professional services (engineers, auditors, legal services)",
+     "cite": "Purchasing Policy, chapter VI, section IV(B)",
+     "url": "https://londonderrynh.gov/DocumentCenter/View/2450/TC-910-Purchasing-Policy-PDF",
+     "read": "checked"
+    },
+    {
+     "id": "route:londn-contract",
+     "topic": "contract",
+     "text": "Londonderry can skip quotes when a state or federal contract already met the competition.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The purchasing agent approves before the purchase.",
+     "quote": "competitive purchasing requirements have already been satisfied through other means (i.e. state contract, federal contract)",
+     "cite": "Purchasing Policy, chapter VI, section IV(D)(5)",
+     "url": "https://londonderrynh.gov/DocumentCenter/View/2450/TC-910-Purchasing-Policy-PDF",
+     "read": "checked"
+    },
+    {
+     "id": "route:londn-emergency",
+     "topic": "special",
+     "text": "A Londonderry department head can buy at once in an emergency.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "the Department Head shall have the authority to make such immediate purchases as deemed necessary",
+     "cite": "Purchasing Policy, chapter VI, section IV(E)",
+     "url": "https://londonderrynh.gov/DocumentCenter/View/2450/TC-910-Purchasing-Policy-PDF",
+     "read": "checked"
+    },
+    {
      "id": "policy:lond-verbal",
      "topic": "amount",
      "text": "Over $2,500, it gets three quotes. They can be spoken up to $5,000.",

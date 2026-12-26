@@ -556,6 +556,45 @@
      "read": "checked"
     },
     {
+     "id": "route:gvlcity-sole",
+     "topic": "special",
+     "text": "Greenville can buy from one source after a real search for competition.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The purchasing division. Over $25,000 the chief financial officer too, and over $50,000 the city manager too.",
+     "quote": "Sole source purchases are allowed but must be well justified, including documented verification that a good faith search for competition has been made.",
+     "cite": "Finance 4 § 2.4(F)",
+     "url": "https://www.greenvillesc.gov/asset/84af6046-9877-4092-8cfe-96a6b508055b",
+     "read": "checked"
+    },
+    {
+     "id": "route:gvlcity-emergency",
+     "topic": "special",
+     "text": "A Greenville department head can skip the policy when health, safety or welfare is under immediate threat.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The department head. Over $50,000, the city manager approves the written reasons.",
+     "quote": "a department head may authorize their department to make emergency procurements that do not comply with this policy",
+     "cite": "Finance 4 § 2.4(G)",
+     "url": "https://www.greenvillesc.gov/asset/84af6046-9877-4092-8cfe-96a6b508055b",
+     "read": "checked"
+    },
+    {
+     "id": "route:gvlcity-coop",
+     "topic": "contract",
+     "text": "Greenville can order from federal, state and co-op contracts without more bids or quotes.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The purchasing division approves the request.",
+     "quote": "Requesting departments are authorized to request purchases through available Federal/GSA, State and cooperative purchasing agreements.",
+     "cite": "Finance 4 § 2.4(E)",
+     "url": "https://www.greenvillesc.gov/asset/84af6046-9877-4092-8cfe-96a6b508055b",
+     "read": "checked"
+    },
+    {
      "id": "policy:grvc-three",
      "topic": "amount",
      "text": "Over $5,000 and up to $50,000, the city gets three written quotes.",

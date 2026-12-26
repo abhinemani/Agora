@@ -15274,6 +15274,597 @@
    "asks": "Has California signed an agreement with this supplier under the co-op contract? What does your department’s Purchasing Authority Approval Letter allow?"
   },
   {
+   "id": "metrl-emergency",
+   "state": "CA",
+   "gov": "Southern California Regional Rail Authority",
+   "entity": null,
+   "use": "rule",
+   "path": "emergency",
+   "name": "Emergencies, Metrolink",
+   "covers": "Metrolink can skip bids in an emergency that won’t wait.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "It is a clear and imminent danger to life, health, property or essential services.",
+     "quote": "a sudden, unexpected occurrence that poses a clear and imminent danger",
+     "cite": "Policies § 6(A)"
+    }
+   ],
+   "limits": [],
+   "approver": {
+    "text": "The board, by a four-fifths vote. It lets the chief executive act for repairs.",
+    "quote": "the Board, by a four-fifths vote, may take any immediate procurement action required by an emergency",
+    "cite": "Policies § 6(A)"
+   },
+   "papers": [],
+   "quote": "the Authority is not required to follow competitive bidding requirements if the emergency will not permit a delay",
+   "cite": "Policies § 6(A)",
+   "source": {
+    "label": "Metrolink Procurement and Contracting Policies",
+    "url": "https://metrolinktrains.com/globalassets/about/dbe/contract-documents/procurement-and-contracting-policies-rev-2026-04-01.pdf",
+    "dated": null
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "metrl-sole",
+   "state": "CA",
+   "gov": "Southern California Regional Rail Authority",
+   "entity": null,
+   "use": "rule",
+   "path": "sole_source",
+   "name": "Only one supplier, to match what it has, Metrolink",
+   "covers": "Metrolink’s board can buy from the only source to copy or replace something already in use.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Staff check the price or cost is reasonable.",
+     "quote": "the Authority must perform a cost or price analysis to determine the reasonableness of the price of the sole source",
+     "cite": "Policies § 6(C)"
+    }
+   ],
+   "limits": [],
+   "approver": {
+    "text": "Two-thirds of the board, by that route.",
+    "quote": "upon a finding by two-thirds vote of the Board",
+    "cite": "Policies § 6(C)"
+   },
+   "papers": [],
+   "quote": "there is only a single source of procurement and that the purchase is for the sole purpose of duplicating or replacing supply, equipment, or material already in use",
+   "cite": "Policies § 6(C)",
+   "source": {
+    "label": "Metrolink Procurement and Contracting Policies",
+    "url": "https://metrolinktrains.com/globalassets/about/dbe/contract-documents/procurement-and-contracting-policies-rev-2026-04-01.pdf",
+    "dated": null
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "metrl-coop",
+   "state": "CA",
+   "gov": "Southern California Regional Rail Authority",
+   "entity": null,
+   "use": "rule",
+   "path": "coop",
+   "name": "Joint, state and co-op contracts, Metrolink",
+   "covers": "Metrolink can use joint purchases, state co-op programs and other agencies’ contracts.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "may be used when consistent with applicable federal, state, and local statutory or grant requirements",
+   "cite": "Policies § 5(C)",
+   "source": {
+    "label": "Metrolink Procurement and Contracting Policies",
+    "url": "https://metrolinktrains.com/globalassets/about/dbe/contract-documents/procurement-and-contracting-policies-rev-2026-04-01.pdf",
+    "dated": null
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "hacla-sole",
+   "state": "CA",
+   "gov": "Housing Authority of the City of Los Angeles",
+   "entity": null,
+   "use": "rule",
+   "path": "sole_source",
+   "name": "Only one supplier, Housing Authority of the City of Los Angeles",
+   "covers": "The authority can buy without competition when only one source has it, after a real search.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "The usual methods won’t work.",
+     "quote": "only when the award of a contract is not feasible using small purchase procedures, sealed bids or competitive proposals",
+     "cite": "Procurement Policy § III(E)"
+    },
+    {
+     "text": "A cost analysis shows the price is reasonable.",
+     "quote": "shall be determined by performing a cost analysis",
+     "cite": "Procurement Policy § III(E)"
+    }
+   ],
+   "limits": [],
+   "approver": {
+    "text": "The contracting officer approves in writing.",
+    "quote": "The justification shall be approved in writing by the Contracting Officer.",
+    "cite": "Procurement Policy § III(E)"
+   },
+   "papers": [],
+   "quote": "The item is available only from a single or sole source, based on a good faith review of available sources",
+   "cite": "Procurement Policy § III(E)",
+   "source": {
+    "label": "HACLA Procurement Policy, chapter 109",
+    "url": "https://www.hacla.org/sites/default/files/Hacla%20images/procurement_policy.pdf",
+    "dated": null
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "hacla-emergency",
+   "state": "CA",
+   "gov": "Housing Authority of the City of Los Angeles",
+   "entity": null,
+   "use": "rule",
+   "path": "emergency",
+   "name": "Emergencies, Housing Authority of the City of Los Angeles",
+   "covers": "The authority can buy without competition in an emergency as its policy defines it.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "The contracting officer approves in writing.",
+    "quote": "The justification shall be approved in writing by the Contracting Officer.",
+    "cite": "Procurement Policy § III(E)"
+   },
+   "papers": [],
+   "quote": "There is an Emergency as defined at Section I.D above",
+   "cite": "Procurement Policy § III(E)",
+   "source": {
+    "label": "HACLA Procurement Policy, chapter 109",
+    "url": "https://www.hacla.org/sites/default/files/Hacla%20images/procurement_policy.pdf",
+    "dated": null
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "hacla-coop",
+   "state": "CA",
+   "gov": "Housing Authority of the City of Los Angeles",
+   "entity": null,
+   "use": "rule",
+   "path": "coop",
+   "name": "Co-op and government agreements, Housing Authority of the City of Los Angeles",
+   "covers": "The authority can use co-ops and government agreements for common goods and services.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "It saves money or time.",
+     "quote": "shall be based on economy and efficiency",
+     "cite": "Procurement Policy § III(H)"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "utilize cooperative purchasing (a.k.a. “piggy-backing”) to procure common goods and services that are routine in nature",
+   "cite": "Procurement Policy § III(H)",
+   "source": {
+    "label": "HACLA Procurement Policy, chapter 109",
+    "url": "https://www.hacla.org/sites/default/files/Hacla%20images/procurement_policy.pdf",
+    "dated": null
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "lacsd-coop",
+   "state": "CA",
+   "gov": "Los Angeles County Sanitation Districts",
+   "entity": null,
+   "use": "rule",
+   "path": "piggyback",
+   "name": "Co-op and government contracts, Los Angeles County Sanitation Districts",
+   "covers": "The districts can skip bids for something on a co-op, city, county, state or federal contract.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "The procurement is available at pricing established by and available through an existing governmental purchasing cooperative or a City, County, State, or Federal contract.",
+   "cite": "Purchasing Policy § 2.5(g)",
+   "source": {
+    "label": "Los Angeles County Sanitation Districts Purchasing Policy",
+    "url": "https://lacsd.org/home/showpublisheddocument/12916/638567209046500000",
+    "dated": null
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "lacsd-sole",
+   "state": "CA",
+   "gov": "Los Angeles County Sanitation Districts",
+   "entity": null,
+   "use": "rule",
+   "path": "sole_source",
+   "name": "Only one supplier, Los Angeles County Sanitation Districts",
+   "covers": "The districts can skip bids for something only one source has.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Equipment, material, supply, or service is only available from one source.",
+   "cite": "Purchasing Policy § 2.5(f)",
+   "source": {
+    "label": "Los Angeles County Sanitation Districts Purchasing Policy",
+    "url": "https://lacsd.org/home/showpublisheddocument/12916/638567209046500000",
+    "dated": null
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "lacsd-match",
+   "state": "CA",
+   "gov": "Los Angeles County Sanitation Districts",
+   "entity": null,
+   "use": "rule",
+   "path": "special",
+   "name": "Matching what it has, or proven best, Los Angeles County Sanitation Districts",
+   "covers": "The districts can pick a supplier for compatibility, or a make that experience shows is better or cheaper.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": "Only where it must match what the districts have, or experience proves one make better",
+   "conditions": [
+    {
+     "text": "For a preferred make, prior use proves it.",
+     "quote": "Prior experience has proven that a particular-make or type of equipment, material, supply, service is more satisfactory or economical from one supplier",
+     "cite": "Purchasing Policy § 2.5(e)"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Compatibility with existing equipment is necessary.",
+   "cite": "Purchasing Policy § 2.5(d), (e)",
+   "source": {
+    "label": "Los Angeles County Sanitation Districts Purchasing Policy",
+    "url": "https://lacsd.org/home/showpublisheddocument/12916/638567209046500000",
+    "dated": null
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "soccd-coop",
+   "state": "CA",
+   "gov": "South Orange County Community College District",
+   "entity": null,
+   "use": "rule",
+   "path": "coop",
+   "name": "Co-op and government contracts, South Orange County Community College District",
+   "covers": "The district can buy goods on co-op and government contracts without calling for bids.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "The board has approved using that contract.",
+     "quote": "the Board has previously approved utilization of the specific contracts authorizing such purchases",
+     "cite": "AR-6340, Exceptions A"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "without calling for bids where it appears advantageous to do so, and the Board has previously approved utilization of the specific contracts authorizing such purchases",
+   "cite": "AR-6340, Exceptions A",
+   "source": {
+    "label": "South Orange County Community College District Administrative Regulation 6340",
+    "url": "https://socccd.edu/sites/default/files/2024-12/6340-AR_Purchasing%20Contracts%20and%20Bids%2012.5.24.pdf",
+    "dated": "December 5, 2024"
+   },
+   "how": "official",
+   "asks": "Has the board approved this contract?"
+  },
+  {
+   "id": "soccd-state",
+   "state": "CA",
+   "gov": "South Orange County Community College District",
+   "entity": null,
+   "use": "rule",
+   "path": "state",
+   "name": "State of California contracts, South Orange County Community College District",
+   "covers": "The district can buy through the state’s co-op purchasing program without calling for bids.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "through the State of California Cooperative Purchasing Program operated by the Department of General Services (DGS) without calling for bids",
+   "cite": "AR-6340, Exceptions A",
+   "source": {
+    "label": "South Orange County Community College District Administrative Regulation 6340",
+    "url": "https://socccd.edu/sites/default/files/2024-12/6340-AR_Purchasing%20Contracts%20and%20Bids%2012.5.24.pdf",
+    "dated": "December 5, 2024"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "soccd-emergency",
+   "state": "CA",
+   "gov": "South Orange County Community College District",
+   "entity": null,
+   "use": "rule",
+   "path": "emergency",
+   "name": "Emergency repairs, South Orange County Community College District",
+   "covers": "The district can repair or replace a facility without bids to keep classes going or avoid danger.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "The chancellor, by the board’s delegation.",
+    "quote": "the Board has delegated authority to the Chancellor to repair or replace a public facility",
+    "cite": "AR-6340, Exceptions G"
+   },
+   "papers": [],
+   "quote": "is necessary to permit the continuance of existing college classes, or to avoid danger to life or property",
+   "cite": "AR-6340, Exceptions G",
+   "source": {
+    "label": "South Orange County Community College District Administrative Regulation 6340",
+    "url": "https://socccd.edu/sites/default/files/2024-12/6340-AR_Purchasing%20Contracts%20and%20Bids%2012.5.24.pdf",
+    "dated": "December 5, 2024"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "lbusd-sole",
+   "state": "CA",
+   "gov": "Long Beach Unified School District",
+   "entity": null,
+   "use": "rule",
+   "path": "sole_source",
+   "name": "Only one supplier, Long Beach Unified",
+   "covers": "Long Beach Unified can use one source when the item must match, or its use is unique.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "The purchasing and contracts department reviews and approves.",
+    "quote": "Sole source requests must be reviewed and approved by Purchasing and Contracts.",
+    "cite": "Manual, section Q"
+   },
+   "papers": [],
+   "quote": "The product is designated to match others in use on a particular District improvement that has been completed or is in the course of completion.",
+   "cite": "Manual, section Q",
+   "source": {
+    "label": "Long Beach Unified School District Purchasing and Contracts Manual, first edition",
+    "url": "https://resources.finalsite.net/images/v1715022639/lbusdk12caus/oqfzfuqnf0r1777kuicd/LBUSDPURCHASINGMANUAL_FINAL.pdf",
+    "dated": null
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "lbusd-emergency",
+   "state": "CA",
+   "gov": "Long Beach Unified School District",
+   "entity": null,
+   "use": "rule",
+   "path": "emergency",
+   "name": "Emergencies, Long Beach Unified",
+   "covers": "Long Beach Unified’s board can find that bidding isn’t workable in an emergency.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "Poor planning isn’t an emergency.",
+     "quote": "An emergency is not a result of lack of planning, maintenance, or for convenience.",
+     "cite": "Manual, section R"
+    }
+   ],
+   "approver": {
+    "text": "The governing board, above the bid limit.",
+    "quote": "require the Governing Board to make a finding",
+    "cite": "Manual, section R"
+   },
+   "papers": [],
+   "quote": "Emergency purchases above the bid limit require the Governing Board to make a finding that competitive bidding is unfeasible or of no benefit.",
+   "cite": "Manual, section R",
+   "source": {
+    "label": "Long Beach Unified School District Purchasing and Contracts Manual, first edition",
+    "url": "https://resources.finalsite.net/images/v1715022639/lbusdk12caus/oqfzfuqnf0r1777kuicd/LBUSDPURCHASINGMANUAL_FINAL.pdf",
+    "dated": null
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "lbusd-piggyback",
+   "state": "CA",
+   "gov": "Long Beach Unified School District",
+   "entity": null,
+   "use": "rule",
+   "path": "piggyback",
+   "name": "Another agency’s contract, Long Beach Unified",
+   "covers": "Long Beach Unified can buy goods on a contract another public agency awarded by law.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "The board finds it is in the district’s best interest.",
+     "quote": "is required to make a determination that a purchase through a public corporation or agency is in the best interest of the District",
+     "cite": "Manual, section T"
+    }
+   ],
+   "limits": [],
+   "approver": {
+    "text": "The board. Purchasing fills in the piggyback form.",
+    "quote": "the governing board may authorize Purchasing to purchase materials, supplies, and equipment for the District",
+    "cite": "Manual, section Piggybackable/Cooperative Contracts"
+   },
+   "papers": [],
+   "quote": "through the use of a contract that was legally awarded to a vendor by any public agency",
+   "cite": "Manual, section Piggybackable/Cooperative Contracts",
+   "source": {
+    "label": "Long Beach Unified School District Purchasing and Contracts Manual, first edition",
+    "url": "https://resources.finalsite.net/images/v1715022639/lbusdk12caus/oqfzfuqnf0r1777kuicd/LBUSDPURCHASINGMANUAL_FINAL.pdf",
+    "dated": null
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "scagm-sole",
+   "state": "CA",
+   "gov": "Southern California Association of Governments (SCAG)",
+   "entity": null,
+   "use": "rule",
+   "path": "sole_source",
+   "name": "Only one supplier, SCAG",
+   "covers": "SCAG can award to one source with a written justification.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "With Caltrans money, get Caltrans’s approval too.",
+     "quote": "obtain Caltrans approval on a Public Interest Finding",
+     "cite": "Manual § 7.3"
+    }
+   ],
+   "limits": [],
+   "approver": {
+    "text": "The chief financial officer decides if it is justified.",
+    "quote": "shall be made by the Chief Financial Officer",
+    "cite": "Manual § 7.3"
+   },
+   "papers": [],
+   "quote": "The staff requesting the Sole Source shall submit a written sole source justification to the Chief Financial Officer or Executive Director for approval",
+   "cite": "Manual § 7.3",
+   "source": {
+    "label": "SCAG Procurement Policy and Procedures Manual",
+    "url": "https://sp.scag.ca.gov/sites/default/files/2024-09/contracts_manual.pdf",
+    "dated": "July 2021"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "scagm-emergency",
+   "state": "CA",
+   "gov": "Southern California Association of Governments (SCAG)",
+   "entity": null,
+   "use": "rule",
+   "path": "emergency",
+   "name": "Emergencies, SCAG",
+   "covers": "SCAG staff can make an emergency purchase with approval and the reasons in writing.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "The executive director or the chief financial officer.",
+    "quote": "must obtain approval from the Executive Director or Chief Financial Officer (or their authorized designee)",
+    "cite": "Manual § 7.1.1"
+   },
+   "papers": [],
+   "quote": "must document (e-mail or memo) the specific reasons for the purchase",
+   "cite": "Manual § 7.1.1",
+   "source": {
+    "label": "SCAG Procurement Policy and Procedures Manual",
+    "url": "https://sp.scag.ca.gov/sites/default/files/2024-09/contracts_manual.pdf",
+    "dated": "July 2021"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "scagm-coop",
+   "state": "CA",
+   "gov": "Southern California Association of Governments (SCAG)",
+   "entity": null,
+   "use": "rule",
+   "path": "coop",
+   "name": "Master agreements another government competed, SCAG",
+   "covers": "SCAG can buy through master service agreements another government already competed.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "No more than 36 months with the same consultant without a new solicitation.",
+     "quote": "should be re-solicited prior to a total of thirty-six (36) consecutive months with the same consultant",
+     "cite": "Manual § 7, Intergovernmental Agreements"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "The goods and services procured under an MSA were previously competitively procured by another governmental entity.",
+   "cite": "Manual § 7, Intergovernmental Agreements",
+   "source": {
+    "label": "SCAG Procurement Policy and Procedures Manual",
+    "url": "https://sp.scag.ca.gov/sites/default/files/2024-09/contracts_manual.pdf",
+    "dated": "July 2021"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
    "id": "den-g-pcard",
    "state": "CO",
    "gov": "City and County of Denver",
@@ -25181,6 +25772,640 @@
    "asks": null
   },
   {
+   "id": "dhhap-emergency",
+   "state": "CO",
+   "gov": "Denver Health and Hospital Authority",
+   "entity": null,
+   "use": "rule",
+   "path": "emergency",
+   "name": "Emergencies, Denver Health",
+   "covers": "Denver Health can buy when something is needed sooner than bidding allows.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Send a memo on the emergency.",
+     "quote": "An emergency justification memo is required on all emergency purchases.",
+     "cite": "Methods of Purchasing, Emergency"
+    },
+    {
+     "text": "Buy only the least that the emergency needs.",
+     "quote": "should consist only of the minimum quantity necessary to address the emergency situation",
+     "cite": "Methods of Purchasing, Emergency"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "in a shorter time than the bidding procedures require",
+   "cite": "Methods of Purchasing, Emergency",
+   "source": {
+    "label": "Denver Health Methods of Purchasing",
+    "url": "https://www.denverhealth.org/-/media/files/about/for-vendors/2023/methods-of-purchasing",
+    "dated": "August 2023"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "dhhap-sole",
+   "state": "CO",
+   "gov": "Denver Health and Hospital Authority",
+   "entity": null,
+   "use": "rule",
+   "path": "sole_source",
+   "name": "Only one supplier, Denver Health",
+   "covers": "Denver Health can negotiate with one source when the need is justified and the price is fair.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Send purchasing a written justification, with price and quality.",
+     "quote": "The requestor must submit written justification for sole source procurement",
+     "cite": "Methods of Purchasing, Sole Source"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Sole source is a purchase or procurement process of soliciting and negotiating with only one source to obtain a product or service.",
+   "cite": "Methods of Purchasing, Sole Source",
+   "source": {
+    "label": "Denver Health Methods of Purchasing",
+    "url": "https://www.denverhealth.org/-/media/files/about/for-vendors/2023/methods-of-purchasing",
+    "dated": "August 2023"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "drcgp-sole",
+   "state": "CO",
+   "gov": "Denver Regional Council of Governments",
+   "entity": null,
+   "use": "rule",
+   "path": "sole_source",
+   "name": "Only one supplier, Denver Regional Council of Governments",
+   "covers": "DRCOG can buy from the only vendor that meets its need.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "The executive director approves in advance.",
+    "quote": "Sole source requests must be approved in advance by the ED",
+    "cite": "Fiscal Policy, Sole Source Procurements"
+   },
+   "papers": [],
+   "quote": "Sole source procurements are allowed when only one vendor can provide a good/service which meets the needs of DRCOG.",
+   "cite": "Fiscal Policy, Sole Source Procurements",
+   "source": {
+    "label": "DRCOG Fiscal Policy",
+    "url": "https://cognizance.drcog.org/sites/default/files/resources/AAF-POLICY-FISCAL-23-02-27-V1.pdf",
+    "dated": null
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "drcgp-state",
+   "state": "CO",
+   "gov": "Denver Regional Council of Governments",
+   "entity": null,
+   "use": "rule",
+   "path": "state",
+   "name": "State of Colorado vendors, Denver Regional Council of Governments",
+   "covers": "DRCOG can use the State of Colorado’s approved vendors instead of bidding.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Vendors on the State of Colorado’s approved vendor list may be utilized in lieu of bidding",
+   "cite": "Fiscal Policy, Sole Source Procurements",
+   "source": {
+    "label": "DRCOG Fiscal Policy",
+    "url": "https://cognizance.drcog.org/sites/default/files/resources/AAF-POLICY-FISCAL-23-02-27-V1.pdf",
+    "dated": null
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "jcpll-sole",
+   "state": "CO",
+   "gov": "Jefferson County Public Library",
+   "entity": null,
+   "use": "rule",
+   "path": "sole_source",
+   "name": "Only one supplier, Jefferson County Public Library",
+   "covers": "The library can buy from one vendor when only it can meet the need, or that is best for the library.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "The chief strategy and operating officer or a designee, in writing.",
+    "quote": "must have written justification and approval by the Chief Strategy & Operating Officer or her/his designee",
+    "cite": "Procurement Manual, Sole Source Purchases"
+   },
+   "papers": [],
+   "quote": "A sole source purchase may be made if it has been determined that only one vendor is capable of meeting all specifications and purchase requirements or that it is in JCPL’s best interests.",
+   "cite": "Procurement Manual, Sole Source Purchases",
+   "source": {
+    "label": "Jefferson County Public Library Procurement Manual",
+    "url": "https://jeffcolibrary.org/wp-content/uploads/sites/46/2025/11/Procurement-Manual.pdf",
+    "dated": "2025"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "jcpll-state",
+   "state": "CO",
+   "gov": "Jefferson County Public Library",
+   "entity": null,
+   "use": "rule",
+   "path": "state",
+   "name": "State of Colorado contracts, Jefferson County Public Library",
+   "covers": "The library can buy on state contracts, which meet its bid and quote rules.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Contracts and price agreements that have been awarded by the state are acceptable as satisfying bid and quotation requirements of JCPL.",
+   "cite": "Procurement Manual, State and Cooperative Purchase Programs",
+   "source": {
+    "label": "Jefferson County Public Library Procurement Manual",
+    "url": "https://jeffcolibrary.org/wp-content/uploads/sites/46/2025/11/Procurement-Manual.pdf",
+    "dated": "2025"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "jcpll-coop",
+   "state": "CO",
+   "gov": "Jefferson County Public Library",
+   "entity": null,
+   "use": "rule",
+   "path": "coop",
+   "name": "Co-op contracts, Jefferson County Public Library",
+   "covers": "The library can join co-op purchases with other libraries and governments.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "The chief strategy and operating officer.",
+    "quote": "on approval by Chief Strategy & Operating Officer",
+    "cite": "Procurement Manual, State and Cooperative Purchase Programs"
+   },
+   "papers": [],
+   "quote": "JCPL may also participate in joint bidding and/or other cooperative purchasing ventures",
+   "cite": "Procurement Manual, State and Cooperative Purchase Programs",
+   "source": {
+    "label": "Jefferson County Public Library Procurement Manual",
+    "url": "https://jeffcolibrary.org/wp-content/uploads/sites/46/2025/11/Procurement-Manual.pdf",
+    "dated": "2025"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "jcpll-emergency",
+   "state": "CO",
+   "gov": "Jefferson County Public Library",
+   "entity": null,
+   "use": "rule",
+   "path": "emergency",
+   "name": "Emergencies, Jefferson County Public Library",
+   "covers": "The library can set aside parts of its policy when a serious need can’t wait.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Follow the policy as closely as conditions allow.",
+     "quote": "the policy will be adhered to as closely as conditions permit",
+     "cite": "Procurement Manual, Emergency Purchases"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "portions of this policy need not be applied",
+   "cite": "Procurement Manual, Emergency Purchases",
+   "source": {
+    "label": "Jefferson County Public Library Procurement Manual",
+    "url": "https://jeffcolibrary.org/wp-content/uploads/sites/46/2025/11/Procurement-Manual.pdf",
+    "dated": "2025"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "nglnp-coop",
+   "state": "CO",
+   "gov": "City of Northglenn",
+   "entity": null,
+   "use": "rule",
+   "path": "coop",
+   "name": "Co-op contracts, City of Northglenn",
+   "covers": "Northglenn can join the state, other governments and districts in co-op purchases.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "The city manager or a designee.",
+    "quote": "The City Manager or designee shall have authority to join with other governmental bodies",
+    "cite": "Purchasing Policy, Cooperative Purchasing (Code 6-2-3)"
+   },
+   "papers": [],
+   "quote": "in cooperative purchasing in the best interest of the City, providing the bids are obtained as the result of a competitive bid process",
+   "cite": "Purchasing Policy, Cooperative Purchasing (Code 6-2-3)",
+   "source": {
+    "label": "City of Northglenn Purchasing Policy, resolution CR-184",
+    "url": "https://webdocs.northglenn.org/file/94602/packet/Cr-184.pdf",
+    "dated": null
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "nglnp-emergency",
+   "state": "CO",
+   "gov": "City of Northglenn",
+   "entity": null,
+   "use": "rule",
+   "path": "emergency",
+   "name": "Emergencies, City of Northglenn",
+   "covers": "Northglenn’s city manager can buy at any price on the open market in an emergency.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "The city manager reports it in full to the City Council.",
+     "quote": "shall make a full written report of the circumstances of any emergency purchase to the City Council",
+     "cite": "Purchasing Policy, Emergency Procurement (Code 6-7-2)"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "or contractual services regardless of the amount of the expenditure",
+   "cite": "Purchasing Policy, Emergency Procurement (Code 6-7-2)",
+   "source": {
+    "label": "City of Northglenn Purchasing Policy, resolution CR-184",
+    "url": "https://webdocs.northglenn.org/file/94602/packet/Cr-184.pdf",
+    "dated": null
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "nglnp-sole",
+   "state": "CO",
+   "gov": "City of Northglenn",
+   "entity": null,
+   "use": "rule",
+   "path": "sole_source",
+   "name": "Only one supplier, City of Northglenn",
+   "covers": "Northglenn can use the only factory-authorized supplier in the Denver region, or match equipment it has.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Send the sole supplier affidavit.",
+     "quote": "An affidavit of sole supplier must be submitted with request for payment or purchase order.",
+     "cite": "Purchasing Policy, Sole Supplier Procurement"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "authorized supplier in the DRCOG region, shall be deemed to be sole source without further justification",
+   "cite": "Purchasing Policy, Sole Supplier Procurement",
+   "source": {
+    "label": "City of Northglenn Purchasing Policy, resolution CR-184",
+    "url": "https://webdocs.northglenn.org/file/94602/packet/Cr-184.pdf",
+    "dated": null
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "nglnp-insurance",
+   "state": "CO",
+   "gov": "City of Northglenn",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Insurance, City of Northglenn",
+   "covers": "Northglenn doesn’t have to solicit offers for insurance.",
+   "things": [
+    "insurance"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Contract for policies of insurance.",
+   "cite": "Purchasing Policy, Service contracts",
+   "source": {
+    "label": "City of Northglenn Purchasing Policy, resolution CR-184",
+    "url": "https://webdocs.northglenn.org/file/94602/packet/Cr-184.pdf",
+    "dated": null
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "nglnp-professional",
+   "state": "CO",
+   "gov": "City of Northglenn",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Consultants, lawyers and other professionals, City of Northglenn",
+   "covers": "Northglenn doesn’t have to solicit offers for consultants, lawyers, engineers, architects, accountants, planners or economists.",
+   "things": [
+    "consultant",
+    "attorney",
+    "engineer",
+    "architect",
+    "accountant",
+    "planner",
+    "economist"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Contracts for the services of consultants, lawyers, engineers, architects, accountants, City planners, economists, or public information specialists.",
+   "cite": "Purchasing Policy, Service contracts",
+   "source": {
+    "label": "City of Northglenn Purchasing Policy, resolution CR-184",
+    "url": "https://webdocs.northglenn.org/file/94602/packet/Cr-184.pdf",
+    "dated": null
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "parkr-emergency",
+   "state": "CO",
+   "gov": "Town of Parker",
+   "entity": null,
+   "use": "rule",
+   "path": "emergency",
+   "name": "Emergencies, Town of Parker",
+   "covers": "Parker can buy without competition when health, safety or welfare is threatened or delay does lasting harm.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "may make emergency procurements without competitive solicitations",
+   "cite": "Purchasing Policies, Competitive Process Exceptions",
+   "source": {
+    "label": "Town of Parker Purchasing Policies",
+    "url": "https://www.parkerco.gov/DocumentCenter/View/29743/Purchasing-and-Financial-Policies-Manual",
+    "dated": null
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "parkr-coop",
+   "state": "CO",
+   "gov": "Town of Parker",
+   "entity": null,
+   "use": "rule",
+   "path": "coop",
+   "name": "Co-op contracts, Town of Parker",
+   "covers": "Parker can buy through co-ops such as Sourcewell, OMNIA Partners, BuyBoard and NASPO.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "The chief procurement officer.",
+    "quote": "The Chief Procurement Officer shall have the authority to join with cooperative entities",
+    "cite": "Purchasing Policies, Competitive Process Exceptions"
+   },
+   "papers": [],
+   "quote": "shall have the authority to join with cooperative entities",
+   "cite": "Purchasing Policies, Competitive Process Exceptions",
+   "source": {
+    "label": "Town of Parker Purchasing Policies",
+    "url": "https://www.parkerco.gov/DocumentCenter/View/29743/Purchasing-and-Financial-Policies-Manual",
+    "dated": null
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "parkr-piggyback",
+   "state": "CO",
+   "gov": "Town of Parker",
+   "entity": null,
+   "use": "rule",
+   "path": "piggyback",
+   "name": "Another government’s contract, Town of Parker",
+   "covers": "Parker can use another government’s contract that was competed and allows it.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "The contract lets other governments use it.",
+     "quote": "includes language that the contract could be used in a cooperative manner, or that the pricing and terms could be extended to other entities",
+     "cite": "Purchasing Policies, Competitive Process Exceptions"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Other governmental entities’ contracts may be utilized if those contracts are the result of a competitive solicitation",
+   "cite": "Purchasing Policies, Competitive Process Exceptions",
+   "source": {
+    "label": "Town of Parker Purchasing Policies",
+    "url": "https://www.parkerco.gov/DocumentCenter/View/29743/Purchasing-and-Financial-Policies-Manual",
+    "dated": null
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "parkr-performers",
+   "state": "CO",
+   "gov": "Town of Parker",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Performers and instructors, Town of Parker",
+   "covers": "Parker doesn’t have to compete performers and instructors.",
+   "things": [
+    "performer",
+    "instructor"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "The chief procurement officer has approved leaving that kind of service out.",
+     "quote": "Departments must receive approval from the Chief Procurement Officer to exempt a category of services from the procurement process",
+     "cite": "Purchasing Policies, Competitive Process Exceptions, Unique Services"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "The following categories of services are not required to go through the competitive process.",
+   "cite": "Purchasing Policies, Competitive Process Exceptions, Unique Services",
+   "source": {
+    "label": "Town of Parker Purchasing Policies",
+    "url": "https://www.parkerco.gov/DocumentCenter/View/29743/Purchasing-and-Financial-Policies-Manual",
+    "dated": null
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "littn-sole",
+   "state": "CO",
+   "gov": "City of Littleton",
+   "entity": null,
+   "use": "rule",
+   "path": "sole_source",
+   "name": "Only one supplier, City of Littleton",
+   "covers": "Littleton can approve a sole source when nothing else is as suitable.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "The city manager or finance director.",
+    "quote": "may be approved by the city manager or finance director",
+    "cite": "City Code § 1-15-44(A)"
+   },
+   "papers": [],
+   "quote": "Sole source contracts may be approved by the city manager or finance director if",
+   "cite": "City Code § 1-15-44(A)",
+   "source": {
+    "label": "Littleton Ordinance 33, Series 2023",
+    "url": "https://www.littletonco.gov/files/sharedassets/public/v/1/legal-notices/2023-city-clerk/o-33-2023-repealing-and-reenacting-title-1-chapter-15-of-the-city-code_1st-reading.pdf",
+    "dated": "2023"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "littn-coop",
+   "state": "CO",
+   "gov": "City of Littleton",
+   "entity": null,
+   "use": "rule",
+   "path": "coop",
+   "name": "Co-op contracts, City of Littleton",
+   "covers": "Littleton doesn’t have to compete a purchase from a valid co-op contract.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "The co-op bid it formally within the last three years.",
+     "quote": "was competitively bid by means of a formal solicitation within the preceding three",
+     "cite": "City Code § 1-15-44(C)"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "are exempt from competitive solicitation methods, so long as the agreement",
+   "cite": "City Code § 1-15-44(C)",
+   "source": {
+    "label": "Littleton Ordinance 33, Series 2023",
+    "url": "https://www.littletonco.gov/files/sharedassets/public/v/1/legal-notices/2023-city-clerk/o-33-2023-repealing-and-reenacting-title-1-chapter-15-of-the-city-code_1st-reading.pdf",
+    "dated": "2023"
+   },
+   "how": "official",
+   "asks": "Did the co-op bid this contract within the last three years?"
+  },
+  {
+   "id": "littn-emergency",
+   "state": "CO",
+   "gov": "City of Littleton",
+   "entity": null,
+   "use": "rule",
+   "path": "emergency",
+   "name": "Emergencies, City of Littleton",
+   "covers": "Littleton can buy when public health, safety or welfare is threatened.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "The city manager, at any amount.",
+    "quote": "Emergency contracts of any amount City Manager",
+    "cite": "City Code, table 1-15-62(a)"
+   },
+   "papers": [],
+   "quote": "others to make emergency procurements of supplies, services, or construction when",
+   "cite": "City Code § 1-15-44(E)",
+   "source": {
+    "label": "Littleton Ordinance 33, Series 2023",
+    "url": "https://www.littletonco.gov/files/sharedassets/public/v/1/legal-notices/2023-city-clerk/o-33-2023-repealing-and-reenacting-title-1-chapter-15-of-the-city-code_1st-reading.pdf",
+    "dated": "2023"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
    "id": "ct-small",
    "state": "CT",
    "gov": null,
@@ -31291,6 +32516,110 @@
    },
    "how": "official",
    "asks": null
+  },
+  {
+   "id": "bchau-sole",
+   "state": "FL",
+   "gov": "Broward County Housing Authority",
+   "entity": null,
+   "use": "rule",
+   "path": "sole_source",
+   "name": "Only one supplier, Broward County Housing Authority",
+   "covers": "The authority can buy without competition when only one source has it, after a real search.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "The usual methods won’t work.",
+     "quote": "only when the award of a contract is not feasible using small purchase procedures, sealed bids, cooperative purchasing, or competitive proposals",
+     "cite": "Procurement Policy, Non-competitive Proposals"
+    },
+    {
+     "text": "The contracting officer approves the reasons in writing.",
+     "quote": "The justification shall be approved in writing by the responsible Contracting Officer.",
+     "cite": "Procurement Policy, Non-competitive Proposals"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "The item is available only from a single source, based on a good faith review of available sources",
+   "cite": "Procurement Policy, Non-competitive Proposals",
+   "source": {
+    "label": "Broward County Housing Authority Procurement Policy",
+    "url": "https://bchafl.org/wp-content/uploads/2024/06/BCHA-Procurement-Policy-rev-2-21-23-Final.pdf",
+    "dated": null
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "bchau-emergency",
+   "state": "FL",
+   "gov": "Broward County Housing Authority",
+   "entity": null,
+   "use": "rule",
+   "path": "emergency",
+   "name": "Emergencies, Broward County Housing Authority",
+   "covers": "The authority can buy without competition when an emergency seriously threatens people or property.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Buy only what the emergency needs.",
+     "quote": "necessary simply to meet the emergency",
+     "cite": "Procurement Policy, Non-competitive Proposals"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "An emergency exists that seriously threatens the public health, welfare, or safety, or endangers property",
+   "cite": "Procurement Policy, Non-competitive Proposals",
+   "source": {
+    "label": "Broward County Housing Authority Procurement Policy",
+    "url": "https://bchafl.org/wp-content/uploads/2024/06/BCHA-Procurement-Policy-rev-2-21-23-Final.pdf",
+    "dated": null
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "bchau-coop",
+   "state": "FL",
+   "gov": "Broward County Housing Authority",
+   "entity": null,
+   "use": "rule",
+   "path": "coop",
+   "name": "Co-op and government agreements, Broward County Housing Authority",
+   "covers": "The authority can use state and local co-op agreements for common supplies, equipment and services.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "The co-op bought by the federal rules (2 CFR part 200).",
+     "quote": "The goods and services obtained under a cooperative purchasing agreement must have been procured in accordance with 2 CFR",
+     "cite": "Procurement Policy, Cooperative Purchasing"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "may enter into State and/or local cooperative or intergovernmental agreements to purchase or use common supplies, equipment, or services",
+   "cite": "Procurement Policy, Cooperative Purchasing",
+   "source": {
+    "label": "Broward County Housing Authority Procurement Policy",
+    "url": "https://bchafl.org/wp-content/uploads/2024/06/BCHA-Procurement-Policy-rev-2-21-23-Final.pdf",
+    "dated": null
+   },
+   "how": "official",
+   "asks": "Did the co-op buy by the federal rules in 2 CFR part 200?"
   },
   {
    "id": "ga-change",
@@ -40409,6 +41738,95 @@
     "label": "Lake County Health Department Purchasing Ordinance",
     "url": "https://www.lakecountyil.gov/DocumentCenter/View/4447",
     "dated": "October 28, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "pacer-coop",
+   "state": "IL",
+   "gov": "Pace Suburban Bus",
+   "entity": null,
+   "use": "rule",
+   "path": "coop",
+   "name": "Co-op and joint state contracts, Pace",
+   "covers": "Pace can buy on co-op and joint contracts another government bid, such as the Illinois program or GSA schedules.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "The procurement chief up to $250,000, the executive director to $500,000, and the board above that.",
+    "quote": "by Pace’s Executive Director after Board approval if the contract is more than $500,000",
+    "cite": "Ordinance SBD 23-74 § 5"
+   },
+   "papers": [],
+   "quote": "when that other governmental entity has utilized a competitive bidding process in the original procurement",
+   "cite": "Ordinance SBD 23-74 § 3.05(t)",
+   "source": {
+    "label": "Pace Ordinance SBD 23-74, Public Bidding Regulations",
+    "url": "https://www.pacebus.com/sites/default/files/2024-03/SBD%2023-74%20Ordinance%20Public%20Bidding%20Regulations%20rev.pdf",
+    "dated": "2023"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "pacer-joint",
+   "state": "IL",
+   "gov": "Pace Suburban Bus",
+   "entity": null,
+   "use": "rule",
+   "path": "coop",
+   "name": "Joint purchases led by another agency, Pace",
+   "covers": "Pace can draw on a contract a lead agency competed for several governments.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "The procurement chief up to $250,000, the executive director to $500,000, and the board above that.",
+    "quote": "by Pace’s Executive Director after Board approval if the contract is more than $500,000",
+    "cite": "Ordinance SBD 23-74 § 5"
+   },
+   "papers": [],
+   "quote": "joint procurements in which another governmental entity serves as the lead agency and competitively awards contracts that other governmental entities may draw upon",
+   "cite": "Ordinance SBD 23-74 § 3.05(u)",
+   "source": {
+    "label": "Pace Ordinance SBD 23-74, Public Bidding Regulations",
+    "url": "https://www.pacebus.com/sites/default/files/2024-03/SBD%2023-74%20Ordinance%20Public%20Bidding%20Regulations%20rev.pdf",
+    "dated": "2023"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "pacer-government",
+   "state": "IL",
+   "gov": "Pace Suburban Bus",
+   "entity": null,
+   "use": "rule",
+   "path": "interlocal",
+   "name": "From another government, Pace",
+   "covers": "Pace doesn’t have to bid items it buys from a government agency.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "items procured from a governmental agency when federal funds are not utilized or when state laws or regulations do not prohibit such procurement",
+   "cite": "Ordinance SBD 23-74 § 3.05(r)",
+   "source": {
+    "label": "Pace Ordinance SBD 23-74, Public Bidding Regulations",
+    "url": "https://www.pacebus.com/sites/default/files/2024-03/SBD%2023-74%20Ordinance%20Public%20Bidding%20Regulations%20rev.pdf",
+    "dated": "2023"
    },
    "how": "official",
    "asks": null
@@ -62208,6 +63626,242 @@
     "label": "New Hampshire Revised Statutes, chapter 21-I",
     "dated": "Read December 26, 2026",
     "url": "https://gc.nh.gov/rsa/html/I/21-I/21-I-mrg.htm"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "londn-fuel",
+   "state": "NH",
+   "gov": "Town of Londonderry",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Fuel, Town of Londonderry",
+   "covers": "Londonderry can buy fuel outside its purchasing steps.",
+   "things": [
+    "motor fuel",
+    "gasoline",
+    "diesel",
+    "heating oil"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Call vendors to find the lowest price.",
+     "quote": "vendors shall be contacted to ensure purchases are made at lowest price possible",
+     "cite": "Purchasing Policy, chapter VI, section IV(B)"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Fuel purchases (vendors shall be contacted to ensure purchases are made at lowest price possible)",
+   "cite": "Purchasing Policy, chapter VI, section IV(B)",
+   "source": {
+    "label": "Town of Londonderry Purchasing Policy",
+    "url": "https://londonderrynh.gov/DocumentCenter/View/2450/TC-910-Purchasing-Policy-PDF",
+    "dated": "April 1, 2013"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "londn-professional",
+   "state": "NH",
+   "gov": "Town of Londonderry",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Engineers, auditors and lawyers, Town of Londonderry",
+   "covers": "Londonderry can hire engineers, auditors and lawyers outside its purchasing steps.",
+   "things": [
+    "engineer",
+    "auditor",
+    "attorney",
+    "legal services"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Professional services (engineers, auditors, legal services)",
+   "cite": "Purchasing Policy, chapter VI, section IV(B)",
+   "source": {
+    "label": "Town of Londonderry Purchasing Policy",
+    "url": "https://londonderrynh.gov/DocumentCenter/View/2450/TC-910-Purchasing-Policy-PDF",
+    "dated": "April 1, 2013"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "londn-contract",
+   "state": "NH",
+   "gov": "Town of Londonderry",
+   "entity": null,
+   "use": "rule",
+   "path": "state",
+   "name": "State and federal contracts, Town of Londonderry",
+   "covers": "Londonderry can skip quotes when a state or federal contract already met the competition.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "The purchasing agent approves before the purchase.",
+    "quote": "The request for an exception must be approved prior to making the purchase.",
+    "cite": "Purchasing Policy, chapter VI, section IV(D)(5)"
+   },
+   "papers": [],
+   "quote": "competitive purchasing requirements have already been satisfied through other means (i.e. state contract, federal contract)",
+   "cite": "Purchasing Policy, chapter VI, section IV(D)(5)",
+   "source": {
+    "label": "Town of Londonderry Purchasing Policy",
+    "url": "https://londonderrynh.gov/DocumentCenter/View/2450/TC-910-Purchasing-Policy-PDF",
+    "dated": "April 1, 2013"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "londn-emergency",
+   "state": "NH",
+   "gov": "Town of Londonderry",
+   "entity": null,
+   "use": "rule",
+   "path": "emergency",
+   "name": "Emergencies, Town of Londonderry",
+   "covers": "A Londonderry department head can buy at once in an emergency.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Try to reach the purchasing agent or town manager first.",
+     "quote": "provided that all reasonable efforts to contact the Purchasing Agent or Town Manager have been made",
+     "cite": "Purchasing Policy, chapter VI, section IV(E)"
+    },
+    {
+     "text": "Report every emergency purchase afterwards.",
+     "quote": "the Department Head shall submit a detailed report of all emergency expenditures",
+     "cite": "Purchasing Policy, chapter VI, section IV(E)"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "the Department Head shall have the authority to make such immediate purchases as deemed necessary",
+   "cite": "Purchasing Policy, chapter VI, section IV(E)",
+   "source": {
+    "label": "Town of Londonderry Purchasing Policy",
+    "url": "https://londonderrynh.gov/DocumentCenter/View/2450/TC-910-Purchasing-Policy-PDF",
+    "dated": "April 1, 2013"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "goffs-coop",
+   "state": "NH",
+   "gov": "Town of Goffstown",
+   "entity": null,
+   "use": "rule",
+   "path": "coop",
+   "name": "State and co-op contracts, Town of Goffstown",
+   "covers": "Goffstown can use a state or co-op contract instead of sealed bids.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "If a state contract or cooperative purchasing is used, the bidding process can be dropped for this purchase.",
+   "cite": "Purchasing Policy § 6.6",
+   "source": {
+    "label": "Town of Goffstown Purchasing Policy",
+    "url": "https://goffstownnh.gov/DocumentCenter/View/1453/PurchasingPolicyAmended01242022",
+    "dated": "January 2022"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "goffs-sole",
+   "state": "NH",
+   "gov": "Town of Goffstown",
+   "entity": null,
+   "use": "rule",
+   "path": "sole_source",
+   "name": "Only one supplier, or few, Town of Goffstown",
+   "covers": "Goffstown can use one or a few sources where the town’s need calls for it.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Write down why.",
+     "quote": "The reasons for such limited- or sole-source activity should be well documented.",
+     "cite": "Purchasing Policy § 4.4"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Limited- or sole-source of supply, service or item may be warranted in certain limited circumstances.",
+   "cite": "Purchasing Policy § 4.4",
+   "source": {
+    "label": "Town of Goffstown Purchasing Policy",
+    "url": "https://goffstownnh.gov/DocumentCenter/View/1453/PurchasingPolicyAmended01242022",
+    "dated": "January 2022"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "goffs-emergency",
+   "state": "NH",
+   "gov": "Town of Goffstown",
+   "entity": null,
+   "use": "rule",
+   "path": "emergency",
+   "name": "Emergencies, Town of Goffstown",
+   "covers": "Goffstown can waive bids in a special emergency to people’s health, safety or property.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Look for the most competitive price.",
+     "quote": "will attempt to make the purchase at the most competitive price",
+     "cite": "Purchasing Policy § 3.1"
+    }
+   ],
+   "limits": [],
+   "approver": {
+    "text": "The Select Board or its designee, over the bid limit.",
+    "quote": "can only be waived by the Select Board or their designee for a purchase over the Sealed Bid/ or RFP limits",
+    "cite": "Purchasing Policy § 3.1"
+   },
+   "papers": [],
+   "quote": "when there exists a special emergency involving the health or safety of the people or their property",
+   "cite": "Purchasing Policy § 3.1",
+   "source": {
+    "label": "Town of Goffstown Purchasing Policy",
+    "url": "https://goffstownnh.gov/DocumentCenter/View/1453/PurchasingPolicyAmended01242022",
+    "dated": "January 2022"
    },
    "how": "official",
    "asks": null
@@ -93064,6 +94718,233 @@
     "label": "Gregg County Purchasing Manual",
     "url": "https://greggcounty.texas.gov/assets/main/purchasing/purchasing-manual-adopted-2021.pdf",
     "dated": "2021"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "hchap-sole",
+   "state": "TX",
+   "gov": "Harris County Housing Authority",
+   "entity": null,
+   "use": "rule",
+   "path": "sole_source",
+   "name": "Only one supplier, Harris County Housing Authority",
+   "covers": "The authority can buy without competition when only one source has it, after a real search.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "The usual methods won’t work.",
+     "quote": "only when the award of a contract is not feasible using small purchase procedures, sealed bids, cooperative purchasing, or competitive proposals",
+     "cite": "Procurement Policy § 6.6"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "The item is available only from a single source, based on a good faith review of available sources",
+   "cite": "Procurement Policy § 6.6",
+   "source": {
+    "label": "Harris County Housing Authority Procurement Policy, revision 6",
+    "url": "https://hchatexas.org/wp-content/uploads/Action-Item-9-Procurement-Policy-accepted-05.15.2019.pdf",
+    "dated": null
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "hchap-emergency",
+   "state": "TX",
+   "gov": "Harris County Housing Authority",
+   "entity": null,
+   "use": "rule",
+   "path": "emergency",
+   "name": "Emergencies, Harris County Housing Authority",
+   "covers": "The authority can buy without competition when an emergency seriously threatens people or property.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Buy only what the emergency needs.",
+     "quote": "necessary simply to meet the emergency",
+     "cite": "Procurement Policy § 6.6"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "An emergency exists that seriously threatens the public health, welfare, or safety, or endangers property",
+   "cite": "Procurement Policy § 6.6",
+   "source": {
+    "label": "Harris County Housing Authority Procurement Policy, revision 6",
+    "url": "https://hchatexas.org/wp-content/uploads/Action-Item-9-Procurement-Policy-accepted-05.15.2019.pdf",
+    "dated": null
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "hchap-coop",
+   "state": "TX",
+   "gov": "Harris County Housing Authority",
+   "entity": null,
+   "use": "rule",
+   "path": "coop",
+   "name": "Co-op and government agreements, Harris County Housing Authority",
+   "covers": "The authority can use state and local co-op agreements for common supplies, equipment and services.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "The co-op bought by the federal rules (2 CFR part 200).",
+     "quote": "The goods and services obtained under a cooperative purchasing agreement must have been procured in accordance with 2 CFR",
+     "cite": "Procurement Policy § 6.7"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "may enter into State and/or local cooperative or intergovernmental agreements to purchase or use common supplies, equipment, or services",
+   "cite": "Procurement Policy § 6.7",
+   "source": {
+    "label": "Harris County Housing Authority Procurement Policy, revision 6",
+    "url": "https://hchatexas.org/wp-content/uploads/Action-Item-9-Procurement-Policy-accepted-05.15.2019.pdf",
+    "dated": null
+   },
+   "how": "official",
+   "asks": "Did the co-op buy by the federal rules in 2 CFR part 200?"
+  },
+  {
+   "id": "dentn-emergency",
+   "state": "TX",
+   "gov": "Denton Independent School District",
+   "entity": null,
+   "use": "rule",
+   "path": "emergency",
+   "name": "Emergencies, Denton ISD",
+   "covers": "Denton ISD can repair or replace destroyed or failed property without the usual methods if its board agrees.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "The board of trustees decides that waiting would hurt classes.",
+    "quote": "the board of trustees determines that the delay posed by the contract methods required by this section would prevent or substantially impair the conduct of classes",
+    "cite": "Purchasing Manual, Emergency Purchases"
+   },
+   "papers": [],
+   "quote": "then contracts for the replacement or repair of the equipment, school facility, or portion of the school facility may be made by a method other than the methods required by this section",
+   "cite": "Purchasing Manual, Emergency Purchases",
+   "source": {
+    "label": "Denton ISD Purchasing Manual",
+    "url": "https://resources.finalsite.net/images/v1753909914/dentonisdorg/owa65zvd6kmmsxnkdvkg/102822PurchasingManual2022-2023.pdf",
+    "dated": "2022"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "dentn-sole",
+   "state": "TX",
+   "gov": "Denton Independent School District",
+   "entity": null,
+   "use": "rule",
+   "path": "sole_source",
+   "name": "Only one supplier, Denton ISD",
+   "covers": "Denton ISD can buy an item only one source has, such as a patented item, a book, a utility or a captive part.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Over $150,000, the board approves first.",
+     "quote": "sole source purchases that exceed $150,000 require Board approval prior to the transaction taking place",
+     "cite": "Purchasing Manual, Sole Source Purchases"
+    }
+   ],
+   "limits": [
+    {
+     "text": "Not for mainframe computers and attachments over $15,000.",
+     "quote": "Sole source does not apply to mainframe data-processing equipment and peripheral attachments with a single item purchase price in excess of $15,000.",
+     "cite": "Purchasing Manual, Sole Source Purchases"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "a school district may purchase an item that is available from only one source",
+   "cite": "Purchasing Manual, Sole Source Purchases",
+   "source": {
+    "label": "Denton ISD Purchasing Manual",
+    "url": "https://resources.finalsite.net/images/v1753909914/dentonisdorg/owa65zvd6kmmsxnkdvkg/102822PurchasingManual2022-2023.pdf",
+    "dated": "2022"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "dentn-coop",
+   "state": "TX",
+   "gov": "Denton Independent School District",
+   "entity": null,
+   "use": "rule",
+   "path": "coop",
+   "name": "Co-op contracts, Denton ISD",
+   "covers": "Denton ISD can buy through a co-op, and that meets the bidding law.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "If the district participates in a cooperative purchasing program, it satisfies any law requiring it to seek competitive bids.",
+   "cite": "Purchasing Manual, Cooperative Purchasing",
+   "source": {
+    "label": "Denton ISD Purchasing Manual",
+    "url": "https://resources.finalsite.net/images/v1753909914/dentonisdorg/owa65zvd6kmmsxnkdvkg/102822PurchasingManual2022-2023.pdf",
+    "dated": "2022"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "sanjc-emergency",
+   "state": "TX",
+   "gov": "San Jacinto College District",
+   "entity": null,
+   "use": "rule",
+   "path": "emergency",
+   "name": "Emergencies, San Jacinto College",
+   "covers": "San Jacinto College can repair or replace destroyed or failed property without the usual methods.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "The board decides that waiting would hurt classes.",
+    "quote": "if the Board determines that the time delay posed by adhering to those requirements would prevent or substantially impair the conduct of classes",
+    "cite": "Procedure III.3007.D.a, Emergency Purchases"
+   },
+   "papers": [],
+   "quote": "may be made by other means than those required in Section 44.031 of the Texas Education Code",
+   "cite": "Procedure III.3007.D.a, Emergency Purchases",
+   "source": {
+    "label": "San Jacinto College Procedure III.3007.D.a, Bidding",
+    "url": "https://accessibilityapp.sanjac.edu/about/policies-procedures/III-3007-D-a-Bidding.pdf",
+    "dated": "November 12, 2025"
    },
    "how": "official",
    "asks": null

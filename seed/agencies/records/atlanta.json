@@ -2266,6 +2266,19 @@
      "read": "checked"
     },
     {
+     "id": "route:sandy-emergency",
+     "topic": "special",
+     "text": "Sandy Springs can negotiate directly when health, safety, public property or essential services are at imminent risk.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The city manager or a designee.",
+     "quote": "The City may acquire Goods and Services by directly negotiating Award pursuant to an Emergency Procurement.",
+     "cite": "Emergency Procurement (C)",
+     "url": "https://up.sandyspringsga.gov/sites/default/files/2025-07/COSS%20Financial%20Management%20Policy%20-%20Final%20Copy%201.pdf",
+     "read": "checked"
+    },
+    {
      "id": "policy:sdy-quotes",
      "topic": "amount",
      "text": "Over $5,000, the city gets written quotes from at least three suppliers, and the city manager or a deputy approves.",
@@ -2545,6 +2558,19 @@
      "approver": null,
      "quote": "These contracts are available to Barrow County for use but are not mandatory. Except as otherwise provided below, competitive bidding will not be required if these contracts are utilized.",
      "cite": null,
+     "url": "https://barrowga.org/251/Purchasing-Policy-PDF",
+     "read": "checked"
+    },
+    {
+     "id": "route:barrw-emergency",
+     "topic": "special",
+     "text": "Barrow County departments can buy in an emergency with a number from the purchasing office.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "shall contact the purchasing office and obtain an emergency purchase order number",
+     "cite": "Policy § 1-5",
      "url": "https://barrowga.org/251/Purchasing-Policy-PDF",
      "read": "checked"
     },
@@ -3348,6 +3374,45 @@
      "approver": null,
      "quote": "Piggyback Purchases exceeding the City Manager award authority will require City Council approval.",
      "cite": null,
+     "url": "https://www.stonecrestga.gov/DocumentCenter/View/1165/Purchasing-Policy-3-24-25-PDF",
+     "read": "checked"
+    },
+    {
+     "id": "route:stonc-sole",
+     "topic": "special",
+     "text": "Stonecrest can use a sole source when its City Council finds the policy’s conditions are met.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "The Governing Authority may authorize the use of Sole Source Procurement only if it determines that such use fully complies with the requirements stated herein.",
+     "cite": "Purchasing Policy § VII, Sole Source",
+     "url": "https://www.stonecrestga.gov/DocumentCenter/View/1165/Purchasing-Policy-3-24-25-PDF",
+     "read": "checked"
+    },
+    {
+     "id": "route:stonc-emergency",
+     "topic": "special",
+     "text": "Stonecrest can buy in an emergency, with as much competition as the moment allows.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The city manager decides whether it is an emergency.",
+     "quote": "Such emergency procurements shall be made with as much competition as is practicable under the circumstances.",
+     "cite": "Purchasing Policy § VII, Emergency",
+     "url": "https://www.stonecrestga.gov/DocumentCenter/View/1165/Purchasing-Policy-3-24-25-PDF",
+     "read": "checked"
+    },
+    {
+     "id": "route:stonc-piggyback",
+     "topic": "contract",
+     "text": "Stonecrest can piggyback on another government’s contract.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "goods, services, or construction items may be obtained through piggybacking",
+     "cite": "Purchasing Policy § VII, Piggyback",
      "url": "https://www.stonecrestga.gov/DocumentCenter/View/1165/Purchasing-Policy-3-24-25-PDF",
      "read": "checked"
     },

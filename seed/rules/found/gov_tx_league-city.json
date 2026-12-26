@@ -1,0 +1,124 @@
+{
+ "id": "gov_tx_league-city",
+ "agency": "City of League City",
+ "state": "TX",
+ "entity": "municipality",
+ "read_on": "2026-12-26",
+ "docs": [
+  {
+   "id": "dc5d50ca",
+   "label": "Submitting and Awarding Bids (web page)",
+   "url": "https://www.leaguecitytx.gov/3059/Submitting-Awarding-Bids",
+   "file": "tx-league-city-submitting-and-awarding-bids.pdf",
+   "sha": "228c254386f44dfd",
+   "chars": 3616,
+   "dated": "not dated",
+   "read_on": "2026-12-26",
+   "kind": "manual",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  }
+ ],
+ "rules": [
+  {
+   "id": "7708905642",
+   "about": "amount",
+   "does": "requires",
+   "name": "Formal bid",
+   "says": null,
+   "quote": "Large dollar goods and services are procured by the sealed bid process.",
+   "lead": null,
+   "cite": "page text, page web page",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [],
+   "doc": "dc5d50ca",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "88709fb1b4",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "The City Council then approves the bid award to the responsive bidder submitting the best value",
+   "lead": null,
+   "cite": "page text, page web page",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [],
+   "doc": "dc5d50ca",
+   "review": null,
+   "seen_on": "2026-12-26"
+  }
+ ],
+ "wanted": [
+  {
+   "kind": "manual",
+   "name": "Purchasing policy or manual",
+   "status": "read",
+   "url": "https://www.leaguecitytx.gov/3059/Submitting-Awarding-Bids",
+   "why": null
+  },
+  {
+   "kind": "code",
+   "name": "City code and charter on purchasing",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "signers",
+   "name": "Who can sign and approve, by amount",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "coop",
+   "name": "The vote or agreement to use each co-op",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "grants",
+   "name": "Rules for spending federal grants",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "card",
+   "name": "Purchasing card policy",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "page:66268ffd",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://www.leaguecitytx.gov/3058/Procurement",
+   "why": "Save by hand. Found by search, not read. The site limits automated reading in places"
+  },
+  {
+   "kind": "page:7262dcf5",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://www.leaguecitytx.gov/330/Purchasing",
+   "why": "Save by hand. Found by search, not read. The site limits automated reading in places"
+  }
+ ]
+}

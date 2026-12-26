@@ -1,0 +1,168 @@
+{
+ "id": "gov_fl_delray-beach",
+ "agency": "City of Delray Beach",
+ "state": "FL",
+ "entity": "municipality",
+ "read_on": "2026-12-26",
+ "docs": [
+  {
+   "id": "f90b9636",
+   "label": "Purchasing FAQs",
+   "url": "https://www.delraybeachfl.gov/government/city-departments/purchasing/faqs",
+   "file": null,
+   "sha": "",
+   "chars": 0,
+   "dated": "no date shown",
+   "read_on": "2026-12-26",
+   "kind": "manual",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  }
+ ],
+ "rules": [
+  {
+   "id": "15472d53fb",
+   "about": "amount",
+   "does": "requires",
+   "name": "No-quote limit",
+   "says": null,
+   "quote": "Goods and services costing less than $5,000 may be handled by requesting agencies by any reasonable means.",
+   "lead": null,
+   "cite": "FAQs",
+   "amount": {
+    "from": null,
+    "above": false,
+    "to": 5000,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "f90b9636",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "957a16cf4f",
+   "about": "amount",
+   "does": "requires",
+   "name": "Quotes",
+   "says": null,
+   "quote": "with a minimum of three written quotes",
+   "lead": null,
+   "cite": "FAQs",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "f90b9636",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "a60d9e9921",
+   "about": "amount",
+   "does": "requires",
+   "name": "Formal bid",
+   "says": null,
+   "quote": "Goods and services with estimated costs of more than $65,000 require a formal sealed solicitation process.",
+   "lead": null,
+   "cite": "FAQs",
+   "amount": {
+    "from": 65000,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "f90b9636",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "bb71e65065",
+   "about": "special",
+   "does": "adds",
+   "name": "Local preference",
+   "says": null,
+   "quote": "In accordance with the Procurement Statutes, the City of Delray Beach is unable to grant preferences.",
+   "lead": null,
+   "cite": "FAQs",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "f90b9636",
+   "review": null,
+   "seen_on": "2026-12-26"
+  }
+ ],
+ "wanted": [
+  {
+   "kind": "manual",
+   "name": "Purchasing policy or manual",
+   "status": "read",
+   "url": "https://www.delraybeachfl.gov/government/city-departments/purchasing/faqs",
+   "why": null
+  },
+  {
+   "kind": "code",
+   "name": "City code and charter on purchasing",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "signers",
+   "name": "Who can sign and approve, by amount",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "coop",
+   "name": "The vote or agreement to use each co-op",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "grants",
+   "name": "Rules for spending federal grants",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "card",
+   "name": "Purchasing card policy",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  }
+ ]
+}

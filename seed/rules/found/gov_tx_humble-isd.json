@@ -1,0 +1,60 @@
+{
+ "id": "gov_tx_humble-isd",
+ "agency": "Humble Independent School District",
+ "state": "TX",
+ "entity": "school_district",
+ "read_on": "2026-12-26",
+ "docs": [],
+ "rules": [],
+ "wanted": [
+  {
+   "kind": "code",
+   "name": "Board policy on purchasing",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "manual",
+   "name": "Purchasing policy or manual",
+   "status": "found",
+   "url": "https://humbleisd.net/o/humbleisd/page/purchasing-spending-level-guidance",
+   "why": "Save by hand. The table does not load for automated readers"
+  },
+  {
+   "kind": "signers",
+   "name": "Who can sign and approve, by amount",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "coop",
+   "name": "The vote or agreement to use each co-op",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "grants",
+   "name": "Rules for spending federal grants",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "card",
+   "name": "Purchasing card policy",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "page:cfbd4f50",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://www.humbleisd.net/page/purchasing-spending-level-guidance/",
+   "why": "Save by hand. The table does not load for automated readers"
+  }
+ ]
+}

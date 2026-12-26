@@ -1,0 +1,194 @@
+{
+ "id": "gov_ca_south-orange-county-community-college-district",
+ "agency": "South Orange County Community College District",
+ "state": "CA",
+ "entity": "higher_education",
+ "read_on": "2026-12-26",
+ "docs": [
+  {
+   "id": "16df9396",
+   "label": "Administrative Regulation 6340, Purchasing, Contracts and Bids",
+   "url": "https://socccd.edu/sites/default/files/2024-12/6340-AR_Purchasing%20Contracts%20and%20Bids%2012.5.24.pdf",
+   "file": "ca-south-orange-county-community-college-district-administrative-regulation-6340.pdf",
+   "sha": "27de01fec5db6ea3",
+   "chars": 31099,
+   "dated": "2024-12-05",
+   "read_on": "2026-12-26",
+   "kind": "manual",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  }
+ ],
+ "rules": [
+  {
+   "id": "ff25f03751",
+   "about": "amount",
+   "does": "requires",
+   "name": "No-quote limit",
+   "says": null,
+   "quote": "a reasonable effort should be made to obtain three quotes in writing.",
+   "lead": null,
+   "cite": "IV, page 2",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [],
+   "doc": "16df9396",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "ee2687376f",
+   "about": "amount",
+   "does": "requires",
+   "name": "Quotes",
+   "says": null,
+   "quote": "at least three written quotes must be obtained unless special circumstances exist.",
+   "lead": null,
+   "cite": "IV, page 2",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "These words aren't in the copy Agora keeps."
+   ],
+   "doc": "16df9396",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "137537d76a",
+   "about": "amount",
+   "does": "requires",
+   "name": "Formal bid",
+   "says": null,
+   "quote": "the competitive bidding process must be utilized.",
+   "lead": null,
+   "cite": "IV, page 2",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [],
+   "doc": "16df9396",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "d356b2860f",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "Contracts are not enforceable obligations until they are approved or ratified by the Board.",
+   "lead": null,
+   "cite": "VIII, page 9",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [],
+   "doc": "16df9396",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "7a177d56c9",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "without calling for bids where it appears advantageous to do so.",
+   "lead": null,
+   "cite": "V.A, page 6",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "These words aren't in the copy Agora keeps."
+   ],
+   "doc": "16df9396",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "0998a1a1ef",
+   "about": "exempt",
+   "does": "exempts",
+   "name": "Exceptions",
+   "says": null,
+   "quote": "Some purchases do not legally require a formal bid process no matter what the dollar amount.",
+   "lead": null,
+   "cite": "V.F, page 7",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [],
+   "doc": "16df9396",
+   "review": null,
+   "seen_on": "2026-12-26"
+  }
+ ],
+ "wanted": [
+  {
+   "kind": "manual",
+   "name": "Purchasing policy or manual",
+   "status": "read",
+   "url": "https://socccd.edu/sites/default/files/2024-12/6340-AR_Purchasing%20Contracts%20and%20Bids%2012.5.24.pdf",
+   "why": null
+  },
+  {
+   "kind": "code",
+   "name": "The law that set it up, and its board's rules",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "signers",
+   "name": "Who can sign and approve, by amount",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "coop",
+   "name": "The vote or agreement to use each co-op",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "grants",
+   "name": "Rules for spending federal grants",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "card",
+   "name": "Purchasing card policy",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  }
+ ]
+}

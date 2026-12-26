@@ -1,0 +1,159 @@
+{
+ "id": "gov_fl_palm-beach-gardens",
+ "agency": "City of Palm Beach Gardens",
+ "state": "FL",
+ "entity": "municipality",
+ "read_on": "2026-12-26",
+ "docs": [
+  {
+   "id": "345203a2",
+   "label": "Procurement Policy and Procedures Manual",
+   "url": "https://www.pbgfl.gov/DocumentCenter/View/22084/Procurement-Policy-and-Procedures-Manual--082025",
+   "file": "fl-palm-beach-gardens-procurement-policy-and-procedures-manual.pdf",
+   "sha": "6f85c75177ba36ac",
+   "chars": 156297,
+   "dated": "2025-08",
+   "read_on": "2026-12-26",
+   "kind": "manual",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  }
+ ],
+ "rules": [
+  {
+   "id": "84609503e8",
+   "about": "amount",
+   "does": "requires",
+   "name": "Formal bid",
+   "says": null,
+   "quote": "For all purchases greater than $65,000, formal bids or proposals shall be obtained.",
+   "lead": null,
+   "cite": "Purchases over $65,000, page 21",
+   "amount": {
+    "from": 65000,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "These words aren't in the copy Agora keeps."
+   ],
+   "doc": "345203a2",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "7e58941bbb",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "provided the goods or services are not available through an existing City contract at a lower price",
+   "lead": null,
+   "cite": "Access contracts, page 34",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [],
+   "doc": "345203a2",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "20fc132dcb",
+   "about": "exempt",
+   "does": "exempts",
+   "name": "Exceptions",
+   "says": null,
+   "quote": "Certain purchases made by the City are exempt from the competitive processes outlined in this Manual.",
+   "lead": null,
+   "cite": "Exemptions, page 12-13",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [],
+   "doc": "345203a2",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "c7f9ff0160",
+   "about": "fit",
+   "does": "adds",
+   "name": "Federal money",
+   "says": null,
+   "quote": "shall be procured in accordance with the current guidelines and procedures in 2 CFR §200.318 through §200.326.",
+   "lead": null,
+   "cite": "Federal funds, page 13",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": true,
+   "things": [],
+   "doubts": [
+    "These words aren't in the copy Agora keeps."
+   ],
+   "doc": "345203a2",
+   "review": null,
+   "seen_on": "2026-12-26"
+  }
+ ],
+ "wanted": [
+  {
+   "kind": "manual",
+   "name": "Purchasing policy or manual",
+   "status": "read",
+   "url": "https://www.pbgfl.gov/DocumentCenter/View/22084/Procurement-Policy-and-Procedures-Manual--082025",
+   "why": null
+  },
+  {
+   "kind": "code",
+   "name": "City code and charter on purchasing",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "signers",
+   "name": "Who can sign and approve, by amount",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "coop",
+   "name": "The vote or agreement to use each co-op",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "grants",
+   "name": "Rules for spending federal grants",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "card",
+   "name": "Purchasing card policy",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  }
+ ]
+}

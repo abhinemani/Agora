@@ -1,0 +1,141 @@
+{
+ "id": "gov_ca_garden-grove",
+ "agency": "City of Garden Grove",
+ "state": "CA",
+ "entity": "municipality",
+ "read_on": "2026-12-26",
+ "docs": [
+  {
+   "id": "6eb65d99",
+   "label": "Doing Business with the City",
+   "url": "https://ggcity.org/sites/default/files/doing-business-with-the-city-rev-11-march-2024.pdf",
+   "file": null,
+   "sha": "",
+   "chars": 0,
+   "dated": "2024-03-04",
+   "read_on": "2026-12-26",
+   "kind": "manual",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  }
+ ],
+ "rules": [
+  {
+   "id": "be0789b0ee",
+   "about": "amount",
+   "does": "requires",
+   "name": "No-quote limit",
+   "says": null,
+   "quote": "in an amount that exceeds $5,000.00",
+   "lead": null,
+   "cite": "Goods, page 5",
+   "amount": {
+    "from": 5000,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "6eb65d99",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "4f909e3593",
+   "about": "amount",
+   "does": "requires",
+   "name": "Quotes",
+   "says": null,
+   "quote": "may be made after obtaining three written quotations",
+   "lead": null,
+   "cite": "Informal purchases, page 6",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "6eb65d99",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "31ce8fbec7",
+   "about": "exempt",
+   "does": "exempts",
+   "name": "Exceptions",
+   "says": null,
+   "quote": "Except during emergencies,",
+   "lead": null,
+   "cite": "Emergencies, page 5",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "6eb65d99",
+   "review": null,
+   "seen_on": "2026-12-26"
+  }
+ ],
+ "wanted": [
+  {
+   "kind": "manual",
+   "name": "Purchasing policy or manual",
+   "status": "read",
+   "url": "https://ggcity.org/sites/default/files/doing-business-with-the-city-rev-11-march-2024.pdf",
+   "why": null
+  },
+  {
+   "kind": "code",
+   "name": "City code and charter on purchasing",
+   "status": "found",
+   "url": "https://ggcity.org/records_request/requests/8243/correspondences/34567/download/Resolution_No._9646-20_-_Purchasing_Policy.pdf",
+   "why": "robots.txt closes /records_request/ to everyone"
+  },
+  {
+   "kind": "signers",
+   "name": "Who can sign and approve, by amount",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "coop",
+   "name": "The vote or agreement to use each co-op",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "grants",
+   "name": "Rules for spending federal grants",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "card",
+   "name": "Purchasing card policy",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  }
+ ]
+}

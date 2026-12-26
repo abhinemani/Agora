@@ -1,0 +1,241 @@
+{
+ "id": "gov_ga_gwinnett-county-public-schools",
+ "agency": "Gwinnett County Public Schools",
+ "state": "GA",
+ "entity": "school_district",
+ "read_on": "2026-12-26",
+ "docs": [
+  {
+   "id": "d0bfac87",
+   "label": "GCPS Purchasing Procedure",
+   "url": "https://www.gcpsk12.org/about-us/divisions-and-teams/business-and-finance/bids-purchasing-opportunities/gcps-purchasing-policy-procedure/purchasing-procedure",
+   "file": null,
+   "sha": "",
+   "chars": 0,
+   "dated": "Effective September 8, 2021; last reviewed August 4, 2023",
+   "read_on": "2026-12-26",
+   "kind": "manual",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  }
+ ],
+ "rules": [
+  {
+   "id": "20f3dde7a7",
+   "about": "amount",
+   "does": "requires",
+   "name": "No-quote limit",
+   "says": null,
+   "quote": "One or more written or electronic commerce quotations should be obtained",
+   "lead": null,
+   "cite": "Up to $25,000, page not shown",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "d0bfac87",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "c722118604",
+   "about": "amount",
+   "does": "requires",
+   "name": "Quotes",
+   "says": null,
+   "quote": "requires two or more written or electronic commerce quotations.",
+   "lead": null,
+   "cite": "$25,001 to $100,000, page not shown",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "d0bfac87",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "ca11610a0d",
+   "about": "amount",
+   "does": "requires",
+   "name": "Formal bid",
+   "says": null,
+   "quote": "shall be made from existing bids or upon two or more sealed bids.",
+   "lead": null,
+   "cite": "$100,001 or more, page not shown",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "d0bfac87",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "8b82042365",
+   "about": "amount",
+   "does": "requires",
+   "name": "Formal bid",
+   "says": null,
+   "quote": "State law requires competitive sealed bids for purchase of items and construction contracts totaling $100,000 or more.",
+   "lead": null,
+   "cite": "State law, page not shown",
+   "amount": {
+    "from": 100000,
+    "above": false,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "d0bfac87",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "a61fb56bb1",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "exceeding a value of $1,000,000 shall be submitted to the Board for approval.",
+   "lead": null,
+   "cite": "Approval limits, page not shown",
+   "amount": {
+    "from": 1000000,
+    "above": false,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "d0bfac87",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "4ff6bae7b9",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "Items from an existing contract or bid from another local, state, or federal governmental agency",
+   "lead": null,
+   "cite": "Existing contracts, page not shown",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "d0bfac87",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "5bcd195f49",
+   "about": "exempt",
+   "does": "exempts",
+   "name": "Exceptions",
+   "says": null,
+   "quote": "Purchases from the only known source or sole distributor may be made within approval limits",
+   "lead": null,
+   "cite": "Sole source, page not shown",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "d0bfac87",
+   "review": null,
+   "seen_on": "2026-12-26"
+  }
+ ],
+ "wanted": [
+  {
+   "kind": "code",
+   "name": "Board policy on purchasing",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "manual",
+   "name": "Purchasing policy or manual",
+   "status": "read",
+   "url": "https://www.gcpsk12.org/about-us/divisions-and-teams/business-and-finance/bids-purchasing-opportunities/gcps-purchasing-policy-procedure/purchasing-procedure",
+   "why": null
+  },
+  {
+   "kind": "signers",
+   "name": "Who can sign and approve, by amount",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "coop",
+   "name": "The vote or agreement to use each co-op",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "grants",
+   "name": "Rules for spending federal grants",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "card",
+   "name": "Purchasing card policy",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "page:a0aef76d",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://data.gwinnett.k12.ga.us/polproc.nsf/WebPages/8525684E004E2C298525826B00531414",
+   "why": "Save by hand. Found by search, not read. The site's reader rules were not checked"
+  }
+ ]
+}

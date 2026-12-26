@@ -1,0 +1,223 @@
+{
+ "id": "gov_tx_missouri-city",
+ "agency": "City of Missouri City",
+ "state": "TX",
+ "entity": "municipality",
+ "read_on": "2026-12-26",
+ "docs": [
+  {
+   "id": "e56a301a",
+   "label": "Procurement Policy",
+   "url": "https://missouricitytx.gov/DocumentCenter/View/6808/Purchasing-Policy-30117?bidId=",
+   "file": "tx-missouri-city-procurement-policy.pdf",
+   "sha": "13d6af004cf350ee",
+   "chars": 192314,
+   "dated": "March 1, 2017",
+   "read_on": "2026-12-26",
+   "kind": "manual",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  }
+ ],
+ "rules": [
+  {
+   "id": "cac309214c",
+   "about": "amount",
+   "does": "requires",
+   "name": "Quotes",
+   "says": null,
+   "quote": "A minimum of three (3) timely quotations shall be sought from vendors, if available.",
+   "lead": null,
+   "cite": "3-105(2)(a), page 33",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [],
+   "doc": "e56a301a",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "7f6a45698c",
+   "about": "amount",
+   "does": "requires",
+   "name": "Formal bid",
+   "says": null,
+   "quote": "Contracts shall be awarded by competitive sealed bidding for any solicitation that is projected to exceed $50,000",
+   "lead": null,
+   "cite": "3-102(1), page 26",
+   "amount": {
+    "from": 50000,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [],
+   "doc": "e56a301a",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "8d66a30378",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "The City Manager must approve, through the requisition process, all expenditures for $25,000 or more.",
+   "lead": null,
+   "cite": "2-104(4), page 14",
+   "amount": {
+    "from": 25000,
+    "above": false,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [],
+   "doc": "e56a301a",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "334f33f639",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "Purchases of goods and services through co-ops satisfy any state law requiring the City to seek competitive bids",
+   "lead": null,
+   "cite": "3-106(2), page 34",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [],
+   "doc": "e56a301a",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "fcab0d9029",
+   "about": "special",
+   "does": "adds",
+   "name": "Local preference",
+   "says": null,
+   "quote": "5 points on a 100 point scale",
+   "lead": null,
+   "cite": "2-108, page 23-24",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [],
+   "doc": "e56a301a",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "ac65ae6157",
+   "about": "fit",
+   "does": "adds",
+   "name": "Federal money",
+   "says": null,
+   "quote": "Contracts funded, in whole or in part, with federal assistance monies shall comply with",
+   "lead": null,
+   "cite": "2-101, page 10",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": true,
+   "things": [],
+   "doubts": [
+    "These words aren't in the copy Agora keeps."
+   ],
+   "doc": "e56a301a",
+   "review": null,
+   "seen_on": "2026-12-26"
+  }
+ ],
+ "wanted": [
+  {
+   "kind": "manual",
+   "name": "Purchasing policy or manual",
+   "status": "read",
+   "url": "https://missouricitytx.gov/DocumentCenter/View/6808/Purchasing-Policy-30117?bidId=",
+   "why": null
+  },
+  {
+   "kind": "code",
+   "name": "City code and charter on purchasing",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "signers",
+   "name": "Who can sign and approve, by amount",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "coop",
+   "name": "The vote or agreement to use each co-op",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "grants",
+   "name": "Rules for spending federal grants",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "card",
+   "name": "Purchasing card policy",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "page:ff4c0229",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://www.missouricitytx.gov/DocumentCenter/View/9559/Vendor-Guide-8162018",
+   "why": "Save by hand. Found by search, not read. The site limits automated reading in places"
+  },
+  {
+   "kind": "page:e7f6fef7",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://missouricitytx.gov/DocumentCenter/View/434/Vendor-Guide?bidId=",
+   "why": "Save by hand. Found by search, not read. The site limits automated reading in places"
+  },
+  {
+   "kind": "page:54de68c7",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://www.missouricitytx.gov/804/House-Bill-1295-Requirements",
+   "why": "Save by hand. Found by search, not read. The site limits automated reading in places"
+  }
+ ]
+}

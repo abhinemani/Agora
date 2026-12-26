@@ -1,0 +1,114 @@
+{
+ "id": "gov_ca_anaheim-union-high-school-district",
+ "agency": "Anaheim Union High School District",
+ "state": "CA",
+ "entity": "school_district",
+ "read_on": "2026-12-26",
+ "docs": [
+  {
+   "id": "3aa9bbcf",
+   "label": "Purchasing Procedures",
+   "url": "https://do.auhsd.us/41006_Purchasing_Procedures.pdf",
+   "file": null,
+   "sha": "",
+   "chars": 0,
+   "dated": "February 1993",
+   "read_on": "2026-12-26",
+   "kind": "manual",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  }
+ ],
+ "rules": [
+  {
+   "id": "dd54f15a96",
+   "about": "amount",
+   "does": "requires",
+   "name": "Quotes",
+   "says": null,
+   "quote": "Competitive bidding shall be practiced whether by formal bid, written or or oral quotation.",
+   "lead": null,
+   "cite": "Regulation, page 2",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "3aa9bbcf",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "5b0dea4d42",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "The duties of purchasing for board approval shall be centralized under a director of purchasing.",
+   "lead": null,
+   "cite": "Opening paragraph, page 1",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "3aa9bbcf",
+   "review": null,
+   "seen_on": "2026-12-26"
+  }
+ ],
+ "wanted": [
+  {
+   "kind": "code",
+   "name": "Board policy on purchasing",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "manual",
+   "name": "Purchasing policy or manual",
+   "status": "read",
+   "url": "https://do.auhsd.us/41006_Purchasing_Procedures.pdf",
+   "why": null
+  },
+  {
+   "kind": "signers",
+   "name": "Who can sign and approve, by amount",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "coop",
+   "name": "The vote or agreement to use each co-op",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "grants",
+   "name": "Rules for spending federal grants",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "card",
+   "name": "Purchasing card policy",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  }
+ ]
+}

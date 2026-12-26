@@ -1,0 +1,102 @@
+{
+ "id": "gov_il_naperville",
+ "agency": "City of Naperville",
+ "state": "IL",
+ "entity": "municipality",
+ "read_on": "2026-12-26",
+ "docs": [
+  {
+   "id": "7022ff88",
+   "label": "Purchasing and Bids",
+   "url": "https://www.naperville.il.us/bidsrfps",
+   "file": "il-naperville-bids-and-rfps-page.pdf",
+   "sha": "219eec6e12ede3e0",
+   "chars": 5219,
+   "dated": "web page, no date",
+   "read_on": "2026-12-26",
+   "kind": "manual",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  }
+ ],
+ "rules": [
+  {
+   "id": "06c3fc17e7",
+   "about": "amount",
+   "does": "requires",
+   "name": "Formal bid",
+   "says": null,
+   "quote": "all formal contracts over $35,000",
+   "lead": null,
+   "cite": "Bid notices, page web page",
+   "amount": {
+    "from": 35000,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [],
+   "doc": "7022ff88",
+   "review": null,
+   "seen_on": "2026-12-26"
+  }
+ ],
+ "wanted": [
+  {
+   "kind": "manual",
+   "name": "Purchasing policy or manual",
+   "status": "read",
+   "url": "https://www.naperville.il.us/bidsrfps",
+   "why": null
+  },
+  {
+   "kind": "code",
+   "name": "City code and charter on purchasing",
+   "status": "found",
+   "url": "https://library.municode.com/il/naperville/codes/code_of_ordinances?nodeId=TIT1AD_CH9MUFI_ARTBPUPOGU",
+   "why": "the code host bars AI readers"
+  },
+  {
+   "kind": "signers",
+   "name": "Who can sign and approve, by amount",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "coop",
+   "name": "The vote or agreement to use each co-op",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "grants",
+   "name": "Rules for spending federal grants",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "card",
+   "name": "Purchasing card policy",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "page:49b0f8d0",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://il-naperville.civicplus.com/DocumentCenter/View/456/Work-Terms-and-Conditions-Effective-August-28-2019-PDF",
+   "why": "Save by hand. Found by search, not read. The site's reader rules were not checked"
+  }
+ ]
+}

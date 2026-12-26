@@ -1,0 +1,192 @@
+{
+ "id": "gov_ca_west-covina",
+ "agency": "City of West Covina",
+ "state": "CA",
+ "entity": "municipality",
+ "read_on": "2026-12-26",
+ "docs": [
+  {
+   "id": "345c5c19",
+   "label": "Let's Do Business (vendor guide)",
+   "url": "https://www.westcovina.gov/262/Lets-Do-Business",
+   "file": "ca-west-covina-let-s-do-business.pdf",
+   "sha": "1ea858934c29c73e",
+   "chars": 10397,
+   "dated": "",
+   "read_on": "2026-12-26",
+   "kind": "manual",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  }
+ ],
+ "rules": [
+  {
+   "id": "71fd176685",
+   "about": "amount",
+   "does": "requires",
+   "name": "No-quote limit",
+   "says": null,
+   "quote": "Purchase orders are required for all procurements that exceed $5,000.",
+   "lead": null,
+   "cite": "Purchase orders",
+   "amount": {
+    "from": 5000,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [],
+   "doc": "345c5c19",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "21dadd6672",
+   "about": "amount",
+   "does": "requires",
+   "name": "Quotes",
+   "says": null,
+   "quote": "a minimum of three written quotes are solicited for items that exceed $5,000",
+   "lead": null,
+   "cite": "Quotations",
+   "amount": {
+    "from": 5000,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [],
+   "doc": "345c5c19",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "59fe2746fb",
+   "about": "amount",
+   "does": "requires",
+   "name": "Formal bid",
+   "says": null,
+   "quote": "Formal bid procedures are used when the procurement is estimated to exceed $150,000.",
+   "lead": null,
+   "cite": "Formal bids",
+   "amount": {
+    "from": 150000,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [],
+   "doc": "345c5c19",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "5840057e8a",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "Awards on formal bids are made by the City Council and implemented by the Purchasing Manager through a purchase order.",
+   "lead": null,
+   "cite": "Formal bids",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [],
+   "doc": "345c5c19",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "500a9e1f73",
+   "about": "special",
+   "does": "adds",
+   "name": "Local preference",
+   "says": null,
+   "quote": "may take into consideration the sales tax that would be returned to the City",
+   "lead": null,
+   "cite": "Award",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [],
+   "doc": "345c5c19",
+   "review": null,
+   "seen_on": "2026-12-26"
+  }
+ ],
+ "wanted": [
+  {
+   "kind": "manual",
+   "name": "Purchasing policy or manual",
+   "status": "read",
+   "url": "https://www.westcovina.gov/262/Lets-Do-Business",
+   "why": null
+  },
+  {
+   "kind": "code",
+   "name": "City code and charter on purchasing",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "signers",
+   "name": "Who can sign and approve, by amount",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "coop",
+   "name": "The vote or agreement to use each co-op",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "grants",
+   "name": "Rules for spending federal grants",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "card",
+   "name": "Purchasing card policy",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "page:b4951253",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://www.westcovina.gov/DocumentCenter/View/3452",
+   "why": "Save by hand. Found by search, not read. The site limits automated reading in places"
+  }
+ ]
+}

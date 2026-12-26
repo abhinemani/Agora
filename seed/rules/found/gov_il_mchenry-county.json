@@ -1,0 +1,262 @@
+{
+ "id": "gov_il_mchenry-county",
+ "agency": "McHenry County",
+ "state": "IL",
+ "entity": "county",
+ "read_on": "2026-12-26",
+ "docs": [
+  {
+   "id": "028b05db",
+   "label": "McHenry County Purchasing Ordinance",
+   "url": "https://mchenrycountyil.gov/departments/purchasing/purchasing-ordinance",
+   "file": null,
+   "sha": "",
+   "chars": 0,
+   "dated": "revised November 1, 2023",
+   "read_on": "2026-12-26",
+   "kind": "manual",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  }
+ ],
+ "rules": [
+  {
+   "id": "51df116e98",
+   "about": "amount",
+   "does": "requires",
+   "name": "No-quote limit",
+   "says": null,
+   "quote": "can be made at Department Head discretion",
+   "lead": null,
+   "cite": "5-103(1), page web page",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "028b05db",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "ec54ec2c87",
+   "about": "amount",
+   "does": "requires",
+   "name": "Quotes",
+   "says": null,
+   "quote": "require that three (3) Quotations be obtained",
+   "lead": null,
+   "cite": "5-103(2), page web page",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "028b05db",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "f9258616d0",
+   "about": "amount",
+   "does": "requires",
+   "name": "Formal bid",
+   "says": null,
+   "quote": "where the total cost exceeds $30,000 shall be subject to competitive sealed bidding",
+   "lead": null,
+   "cite": "3-101, page web page",
+   "amount": {
+    "from": 30000,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "028b05db",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "9d6f690213",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "Purchases over $30,000 must be authorized by the County Board.",
+   "lead": null,
+   "cite": "5-101(2), page web page",
+   "amount": {
+    "from": 30000,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "028b05db",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "bc48e61276",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "Subject to 30 ILCS 525, commonly known as the Illinois Governmental Joint Purchasing Act",
+   "lead": null,
+   "cite": "10-101, page web page",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "028b05db",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "31a532b8c5",
+   "about": "exempt",
+   "does": "exempts",
+   "name": "Exceptions",
+   "says": null,
+   "quote": "does not apply to the Procurement of legal Services.",
+   "lead": null,
+   "cite": "1-102, page web page",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "028b05db",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "92d985c474",
+   "about": "fit",
+   "does": "adds",
+   "name": "Federal money",
+   "says": null,
+   "quote": "When the Procurement involves the expenditure of State or Federal assistance or Contract funds",
+   "lead": null,
+   "cite": "1-102, page web page",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": true,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "028b05db",
+   "review": null,
+   "seen_on": "2026-12-26"
+  }
+ ],
+ "wanted": [
+  {
+   "kind": "manual",
+   "name": "Purchasing policy or manual",
+   "status": "read",
+   "url": "https://mchenrycountyil.gov/departments/purchasing/purchasing-ordinance",
+   "why": null
+  },
+  {
+   "kind": "code",
+   "name": "Court or board orders on purchasing",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "signers",
+   "name": "Who can sign and approve, by amount",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "coop",
+   "name": "The vote or agreement to use each co-op",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "grants",
+   "name": "Rules for spending federal grants",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "card",
+   "name": "Purchasing card policy",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "page:019d7f0b",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://codelibrary.amlegal.com/codes/mchenrycounty/latest/mchenrycounty_il/0-0-0-27401",
+   "why": "county code on purchasing; the code host bars AI readers"
+  },
+  {
+   "kind": "page:463e4003",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://codelibrary.amlegal.com/codes/mchenrycounty/latest/mchenrycounty_il/0-0-0-27497",
+   "why": "county code on purchasing; the code host bars AI readers"
+  },
+  {
+   "kind": "page:face0db9",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://codelibrary.amlegal.com/codes/mchenrycounty/latest/mchenrycounty_il/0-0-0-27723",
+   "why": "county code on purchasing; the code host bars AI readers"
+  },
+  {
+   "kind": "page:58cfd82c",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://codelibrary.amlegal.com/codes/mchenrycounty/latest/mchenrycounty_il/0-0-0-27735",
+   "why": "county code on purchasing; the code host bars AI readers"
+  }
+ ]
+}

@@ -12,14 +12,14 @@
    "name": "Purchasing policy or manual",
    "status": "found",
    "url": "https://commerce.legistar.com/View.ashx?GUID=57DC47B4-C825-4AB9-8C61-E951BAC7F1D5&ID=14929761&M=F",
-   "why": "Save by hand. Page refused (client error); council document that came up in searches on purchasing, subject not confirmed"
+   "why": "page refused (client error); council document that came up in searches on purchasing, subject not confirmed"
   },
   {
    "kind": "code",
    "name": "City code and charter on purchasing",
    "status": "found",
    "url": "https://commerce.legistar.com/View.ashx?GUID=D423799A-F89B-4807-9104-C5F28D749809&ID=8949168&M=F",
-   "why": "Save by hand. Page refused (client error); Ordinance No. 2315, which came up in searches on purchasing, subject not confirmed"
+   "why": "page refused (client error); Ordinance No. 2315, which came up in searches on purchasing, subject not confirmed"
   },
   {
    "kind": "signers",
@@ -54,7 +54,7 @@
    "name": "Another page to save by hand",
    "status": "found",
    "url": "https://www.c3gov.com/files/assets/city/v/1/fd-finance-department/documents/budgets/2025-adopted-budget-01272025.pdf",
-   "why": "Save by hand. Readable, but the policies on p. 165 lie beyond the length limit"
+   "why": "readable, but the policies on p. 165 lie beyond the length limit"
   }
  ]
 }

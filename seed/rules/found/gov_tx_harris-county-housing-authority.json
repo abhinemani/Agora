@@ -1,0 +1,197 @@
+{
+ "id": "gov_tx_harris-county-housing-authority",
+ "agency": "Harris County Housing Authority",
+ "state": "TX",
+ "entity": "special_district",
+ "read_on": "2026-12-26",
+ "docs": [
+  {
+   "id": "c3fccb36",
+   "label": "Procurement Policy, Revision 6",
+   "url": "https://hchatexas.org/wp-content/uploads/Action-Item-9-Procurement-Policy-accepted-05.15.2019.pdf",
+   "file": "tx-harris-county-housing-authority-procurement-policy-resolution-19-30.pdf",
+   "sha": "54c3f2f7d7b574da",
+   "chars": 96200,
+   "dated": "May 15, 2019",
+   "read_on": "2026-12-26",
+   "kind": "manual",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  }
+ ],
+ "rules": [
+  {
+   "id": "343ee7531c",
+   "about": "amount",
+   "does": "requires",
+   "name": "No-quote limit",
+   "says": null,
+   "quote": "obtaining one quote provided the quote is considered reasonable.",
+   "lead": null,
+   "cite": "6.2, page 5",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [],
+   "doc": "c3fccb36",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "5ccdbb86f9",
+   "about": "amount",
+   "does": "requires",
+   "name": "Quotes",
+   "says": null,
+   "quote": "a reasonable number of quotes (preferably three).",
+   "lead": null,
+   "cite": "6.3, page 5",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [],
+   "doc": "c3fccb36",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "2733a24196",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "delegates procurement authority to the Executive Director/CEO in the amount not to exceed $25,000.",
+   "lead": null,
+   "cite": "18.1, page 20",
+   "amount": {
+    "from": null,
+    "above": false,
+    "to": 25000,
+    "through": true
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "These words aren't in the copy Agora keeps."
+   ],
+   "doc": "c3fccb36",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "be8304e587",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "State and/or local cooperative or intergovernmental agreements",
+   "lead": null,
+   "cite": "6.7, page 10",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [],
+   "doc": "c3fccb36",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "774e3f8acb",
+   "about": "exempt",
+   "does": "exempts",
+   "name": "Exceptions",
+   "says": null,
+   "quote": "The item is available only from a single source, based on a good faith review of available sources",
+   "lead": null,
+   "cite": "6.6.1.1, page 9",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [],
+   "doc": "c3fccb36",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "5d2fd83916",
+   "about": "fit",
+   "does": "adds",
+   "name": "Federal money",
+   "says": null,
+   "quote": "Federal Regulations at 2 CFR §200.317 through §200.326, Procurement Standards",
+   "lead": null,
+   "cite": "1.0, page 1",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": true,
+   "things": [],
+   "doubts": [],
+   "doc": "c3fccb36",
+   "review": null,
+   "seen_on": "2026-12-26"
+  }
+ ],
+ "wanted": [
+  {
+   "kind": "manual",
+   "name": "Purchasing policy or manual",
+   "status": "read",
+   "url": "https://hchatexas.org/wp-content/uploads/Action-Item-9-Procurement-Policy-accepted-05.15.2019.pdf",
+   "why": null
+  },
+  {
+   "kind": "code",
+   "name": "The law that set it up, and its board's rules",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "signers",
+   "name": "Who can sign and approve, by amount",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "coop",
+   "name": "The vote or agreement to use each co-op",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "grants",
+   "name": "Rules for spending federal grants",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "card",
+   "name": "Purchasing card policy",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  }
+ ]
+}

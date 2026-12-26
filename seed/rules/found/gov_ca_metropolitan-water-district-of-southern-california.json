@@ -1,0 +1,189 @@
+{
+ "id": "gov_ca_metropolitan-water-district-of-southern-california",
+ "agency": "Metropolitan Water District of Southern California",
+ "state": "CA",
+ "entity": "special_district",
+ "read_on": "2026-12-26",
+ "docs": [
+  {
+   "id": "0e39e466",
+   "label": "Board letter 8-6: Administrative Code changes on public contracting",
+   "url": "https://bda.mwdh2o.com/Board%20Archives/2020/03%20-%20March/Letters/03102020%20BOD%208-6%20B-L.pdf",
+   "file": null,
+   "sha": "",
+   "chars": 0,
+   "dated": "2020-03-10",
+   "read_on": "2026-12-26",
+   "kind": "manual",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  }
+ ],
+ "rules": [
+  {
+   "id": "253c7d5db5",
+   "about": "amount",
+   "does": "requires",
+   "name": "Formal bid",
+   "says": null,
+   "quote": "in the amount of $75,000 or more shall be made upon a competitive procurement method",
+   "lead": null,
+   "cite": "8140, page 4",
+   "amount": {
+    "from": 75000,
+    "above": false,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "0e39e466",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "ba0e62bcdc",
+   "about": "amount",
+   "does": "requires",
+   "name": "Formal bid",
+   "says": null,
+   "quote": "Whenever a contract required to be let upon competitive bidding is estimated to cost $25,000 or more",
+   "lead": null,
+   "cite": "8144(b), page 6",
+   "amount": {
+    "from": 25000,
+    "above": false,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "0e39e466",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "f81869dce8",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "The General Manager may authorize change orders for Purchasing Contracts without Board approval",
+   "lead": null,
+   "cite": "8123(b), page 4",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "0e39e466",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "5af0d5d794",
+   "about": "exempt",
+   "does": "exempts",
+   "name": "Exceptions",
+   "says": null,
+   "quote": "the General Manager is delegated the authority to waive competitive bid requirements",
+   "lead": null,
+   "cite": "8122(b), page 3",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "0e39e466",
+   "review": null,
+   "seen_on": "2026-12-26"
+  }
+ ],
+ "wanted": [
+  {
+   "kind": "manual",
+   "name": "Purchasing policy or manual",
+   "status": "read",
+   "url": "https://bda.mwdh2o.com/Board%20Archives/2020/03%20-%20March/Letters/03102020%20BOD%208-6%20B-L.pdf",
+   "why": null
+  },
+  {
+   "kind": "code",
+   "name": "The law that set it up, and its board's rules",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "signers",
+   "name": "Who can sign and approve, by amount",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "coop",
+   "name": "The vote or agreement to use each co-op",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "grants",
+   "name": "Rules for spending federal grants",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "card",
+   "name": "Purchasing card policy",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "page:011e056b",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://www-admin.mwdh2o.com/media/tkgnqi2j/20241120-mwd-admin_code.pdf",
+   "why": "fetch tool says robots.txt disallows the page"
+  },
+  {
+   "kind": "page:9ab35845",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://www-admin.mwdh2o.com/media/a1vjxdyf/06112024-gm-page-purchasing-report.pdf",
+   "why": "Save by hand. Fetch tool says robots.txt disallows the page"
+  },
+  {
+   "kind": "page:8889c631",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://www.mwdh2o.com:443/media/11779/protestprocedures.pdf",
+   "why": "Save by hand. Fetch tool says robots.txt disallows the page"
+  }
+ ]
+}

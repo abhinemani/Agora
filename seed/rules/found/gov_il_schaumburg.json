@@ -1,0 +1,168 @@
+{
+ "id": "gov_il_schaumburg",
+ "agency": "Village of Schaumburg",
+ "state": "IL",
+ "entity": "municipality",
+ "read_on": "2026-12-26",
+ "docs": [
+  {
+   "id": "d1aa8994",
+   "label": "Procurement Processes",
+   "url": "https://www.villageofschaumburg.com/government/finance/bids-and-proposals/procurement-processes",
+   "file": null,
+   "sha": "",
+   "chars": 0,
+   "dated": "web page, no date",
+   "read_on": "2026-12-26",
+   "kind": "manual",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  }
+ ],
+ "rules": [
+  {
+   "id": "463c66c81d",
+   "about": "amount",
+   "does": "requires",
+   "name": "Formal bid",
+   "says": null,
+   "quote": "Includes expenditures in excess of $20,000",
+   "lead": null,
+   "cite": "Bid/Proposal, page web page",
+   "amount": {
+    "from": 20000,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "d1aa8994",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "d865a937a3",
+   "about": "amount",
+   "does": "requires",
+   "name": "Quotes",
+   "says": null,
+   "quote": "For purchases of less than $20,000 using a fast track competitive process",
+   "lead": null,
+   "cite": "Quotations, page web page",
+   "amount": {
+    "from": null,
+    "above": false,
+    "to": 20000,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "d1aa8994",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "6a27d0b4f0",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "Includes the State of Illinois Joint Purchasing Agreement and Municipal Cooperatives",
+   "lead": null,
+   "cite": "Joint purchasing, page web page",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "d1aa8994",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "4b194fd6b7",
+   "about": "exempt",
+   "does": "exempts",
+   "name": "Exceptions",
+   "says": null,
+   "quote": "unless special circumstances exist such as emergencies",
+   "lead": null,
+   "cite": "Exceptions, page web page",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "d1aa8994",
+   "review": null,
+   "seen_on": "2026-12-26"
+  }
+ ],
+ "wanted": [
+  {
+   "kind": "manual",
+   "name": "Purchasing policy or manual",
+   "status": "read",
+   "url": "https://www.villageofschaumburg.com/government/finance/bids-and-proposals/procurement-processes",
+   "why": null
+  },
+  {
+   "kind": "code",
+   "name": "City code and charter on purchasing",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "signers",
+   "name": "Who can sign and approve, by amount",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "coop",
+   "name": "The vote or agreement to use each co-op",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "grants",
+   "name": "Rules for spending federal grants",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "card",
+   "name": "Purchasing card policy",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  }
+ ]
+}

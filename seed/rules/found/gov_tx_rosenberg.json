@@ -1,0 +1,239 @@
+{
+ "id": "gov_tx_rosenberg",
+ "agency": "City of Rosenberg",
+ "state": "TX",
+ "entity": "municipality",
+ "read_on": "2026-12-26",
+ "docs": [
+  {
+   "id": "2088e0bd",
+   "label": "Procurement Policies and Procedures",
+   "url": "https://rosenbergtx.gov/DocumentCenter/View/5668/Procurement-Policy---May-7-2024?bidId=",
+   "file": "tx-rosenberg-procurement-policies-and-procedures.pdf",
+   "sha": "c33aa3f34c6c7207",
+   "chars": 129052,
+   "dated": "May 7, 2024",
+   "read_on": "2026-12-26",
+   "kind": "manual",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  }
+ ],
+ "rules": [
+  {
+   "id": "d013a6dc83",
+   "about": "amount",
+   "does": "requires",
+   "name": "No-quote limit",
+   "says": null,
+   "quote": "No quotes are required when purchasing items less than $3,000.00.",
+   "lead": null,
+   "cite": "2-104, page 11",
+   "amount": {
+    "from": null,
+    "above": false,
+    "to": 3000,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [],
+   "doc": "2088e0bd",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "1cc13abc1f",
+   "about": "amount",
+   "does": "requires",
+   "name": "Quotes",
+   "says": null,
+   "quote": "The Department must obtain at least three bid prices or quotes in writing",
+   "lead": null,
+   "cite": "2-104, page 11",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [],
+   "doc": "2088e0bd",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "a93a9f0fba",
+   "about": "amount",
+   "does": "requires",
+   "name": "Formal bid",
+   "says": null,
+   "quote": "Procurement must issue a formal solicitation and obtain competitive sealed bids.",
+   "lead": null,
+   "cite": "3-101, page 19",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [],
+   "doc": "2088e0bd",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "92866758be",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "All purchases greater than $50,000 require prior approval of the City Council.",
+   "lead": null,
+   "cite": "2-104, page 12",
+   "amount": {
+    "from": 50000,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [],
+   "doc": "2088e0bd",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "334f33f639",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "Purchases of goods and services through co-ops satisfy any state law requiring the City to seek competitive bids",
+   "lead": null,
+   "cite": "3-106, page 25",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [],
+   "doc": "2088e0bd",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "3401fff80e",
+   "about": "exempt",
+   "does": "exempts",
+   "name": "Exceptions",
+   "says": null,
+   "quote": "Exemptions over $50,000 must be approved by the City Council.",
+   "lead": null,
+   "cite": "2-105, page 14",
+   "amount": {
+    "from": 50000,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [],
+   "doc": "2088e0bd",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "4aab110219",
+   "about": "fit",
+   "does": "adds",
+   "name": "Federal money",
+   "says": null,
+   "quote": "Contracts funded, in whole or in part, with federal assistance monies shall comply",
+   "lead": null,
+   "cite": "2-102, page 10",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": true,
+   "things": [],
+   "doubts": [],
+   "doc": "2088e0bd",
+   "review": null,
+   "seen_on": "2026-12-26"
+  }
+ ],
+ "wanted": [
+  {
+   "kind": "manual",
+   "name": "Purchasing policy or manual",
+   "status": "read",
+   "url": "https://rosenbergtx.gov/DocumentCenter/View/5668/Procurement-Policy---May-7-2024?bidId=",
+   "why": null
+  },
+  {
+   "kind": "code",
+   "name": "City code and charter on purchasing",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "signers",
+   "name": "Who can sign and approve, by amount",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "coop",
+   "name": "The vote or agreement to use each co-op",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "grants",
+   "name": "Rules for spending federal grants",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "card",
+   "name": "Purchasing card policy",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "page:2b8a51d4",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://www.rosenbergtx.gov/776/Procurement-Policy",
+   "why": "Save by hand. Found by search, not read. The site limits automated reading in places"
+  },
+  {
+   "kind": "page:3b6d1ead",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://rosenbergtx.gov/590/Purchasing-Guidelines",
+   "why": "Save by hand. Found by search, not read. The site limits automated reading in places"
+  }
+ ]
+}

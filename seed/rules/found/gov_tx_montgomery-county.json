@@ -1,0 +1,74 @@
+{
+ "id": "gov_tx_montgomery-county",
+ "agency": "Montgomery County",
+ "state": "TX",
+ "entity": "county",
+ "read_on": "2026-12-26",
+ "docs": [],
+ "rules": [],
+ "wanted": [
+  {
+   "kind": "manual",
+   "name": "Purchasing policy or manual",
+   "status": "found",
+   "url": "https://www.mctx.org/departments/departments_l_-_p/purchasing/index.php",
+   "why": "robots.txt refused automated reading"
+  },
+  {
+   "kind": "code",
+   "name": "Court or board orders on purchasing",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "signers",
+   "name": "Who can sign and approve, by amount",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "coop",
+   "name": "The vote or agreement to use each co-op",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "grants",
+   "name": "Rules for spending federal grants",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "card",
+   "name": "Purchasing card policy",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "page:c91f578e",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://www.mctx.org/departments/departments_l_-_p/purchasing/bid_proposal_opening_date.php",
+   "why": "Save by hand. The site refuses automated reading"
+  },
+  {
+   "kind": "page:698fb04f",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://www.mctx.org/departments/departments_l_-_p/purchasing/notice_of_awards.php",
+   "why": "Save by hand. The site refuses automated reading"
+  },
+  {
+   "kind": "page:3849375b",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://www.mctx.org/departments/departments_l_-_p/purchasing/vendor_list.php",
+   "why": "Save by hand. The site refuses automated reading"
+  }
+ ]
+}

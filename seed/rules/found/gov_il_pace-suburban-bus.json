@@ -1,0 +1,244 @@
+{
+ "id": "gov_il_pace-suburban-bus",
+ "agency": "Pace Suburban Bus",
+ "state": "IL",
+ "entity": "special_district",
+ "read_on": "2026-12-26",
+ "docs": [
+  {
+   "id": "e836994e",
+   "label": "Guide to doing business with Pace",
+   "url": "https://pacebus.com/guide-doing-business-pace",
+   "file": null,
+   "sha": "",
+   "chars": 0,
+   "dated": "",
+   "read_on": "2026-12-26",
+   "kind": "manual",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  },
+  {
+   "id": "f8bdfaac",
+   "label": "Ordinance SBD 23-74, Public Bidding Regulations",
+   "url": "https://www.pacebus.com/sites/default/files/2024-03/SBD%2023-74%20Ordinance%20Public%20Bidding%20Regulations%20rev.pdf",
+   "file": "il-pace-ordinance-sbd-23-74-public-bidding-regulations.pdf",
+   "sha": "43fc31a0f35daa3b",
+   "chars": 23157,
+   "dated": "adopted October 18, 2023, effective October 24, 2023",
+   "read_on": "2026-12-26",
+   "kind": "manual",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  }
+ ],
+ "rules": [
+  {
+   "id": "f18ae8106e",
+   "about": "exempt",
+   "does": "exempts",
+   "name": "Exceptions",
+   "says": null,
+   "quote": "approval by Pace's Board of Directors if the contract is over $150,000.",
+   "lead": null,
+   "cite": "Sole source, page web page",
+   "amount": {
+    "from": 150000,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "e836994e",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "ee8f074ac3",
+   "about": "amount",
+   "does": "requires",
+   "name": "Formal bid",
+   "says": null,
+   "quote": "involving a cost of more than $250,000, or construction-related services",
+   "lead": null,
+   "cite": "3.01, page 4",
+   "amount": {
+    "from": 250000,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [],
+   "doc": "f8bdfaac",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "b54aa63f98",
+   "about": "amount",
+   "does": "requires",
+   "name": "Formal bid",
+   "says": null,
+   "quote": "must be accomplished by free and open bidding via the Invitation for Bid (IFB) or Request for Proposal (RFP) process.",
+   "lead": null,
+   "cite": "Guide, page web page",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "e836994e",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "792232ecb7",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "after Board approval if the contract is more than $500,000",
+   "lead": null,
+   "cite": "5.02(c), page 9",
+   "amount": {
+    "from": 500000,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [],
+   "doc": "f8bdfaac",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "528400433c",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "cooperative purchases, including a contract awarded utilizing a schedule",
+   "lead": null,
+   "cite": "3.05(t), page 6",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [],
+   "doc": "f8bdfaac",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "b191cd8d44",
+   "about": "exempt",
+   "does": "exempts",
+   "name": "Exceptions",
+   "says": null,
+   "quote": "non-federally funded procurements for which the Board determines that",
+   "lead": null,
+   "cite": "3.05(c), page 5",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [],
+   "doc": "f8bdfaac",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "d60ea99d3e",
+   "about": "fit",
+   "does": "adds",
+   "name": "Federal money",
+   "says": null,
+   "quote": "adhere to the requirements specified in 2 C.F.R. part 200",
+   "lead": null,
+   "cite": "1.01, page 3",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": true,
+   "things": [],
+   "doubts": [],
+   "doc": "f8bdfaac",
+   "review": null,
+   "seen_on": "2026-12-26"
+  }
+ ],
+ "wanted": [
+  {
+   "kind": "manual",
+   "name": "Purchasing policy or manual",
+   "status": "read",
+   "url": "https://pacebus.com/guide-doing-business-pace",
+   "why": null
+  },
+  {
+   "kind": "code",
+   "name": "The law that set it up, and its board's rules",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "signers",
+   "name": "Who can sign and approve, by amount",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "coop",
+   "name": "The vote or agreement to use each co-op",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "grants",
+   "name": "Rules for spending federal grants",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "card",
+   "name": "Purchasing card policy",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  }
+ ]
+}

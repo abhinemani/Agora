@@ -1,0 +1,174 @@
+{
+ "id": "gov_ca_irvine",
+ "agency": "City of Irvine",
+ "state": "CA",
+ "entity": "municipality",
+ "read_on": "2026-12-26",
+ "docs": [
+  {
+   "id": "49b3e67b",
+   "label": "Doing Business Guide",
+   "url": "https://cityofirvine.gov/index.php/purchasing/doing-business-guide",
+   "file": "ca-irvine-doing-business-guide.pdf",
+   "sha": "e78e1c67c879a978",
+   "chars": 29772,
+   "dated": "",
+   "read_on": "2026-12-26",
+   "kind": "manual",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  }
+ ],
+ "rules": [
+  {
+   "id": "d6ad5e36e7",
+   "about": "amount",
+   "does": "requires",
+   "name": "Quotes",
+   "says": null,
+   "quote": "where the dollar amount exceeds $60,000 unless there is a substantiated sole source condition.",
+   "lead": null,
+   "cite": "Bidding",
+   "amount": {
+    "from": 60000,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [],
+   "doc": "49b3e67b",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "e181d8a7d3",
+   "about": "amount",
+   "does": "requires",
+   "name": "Formal bid",
+   "says": null,
+   "quote": "Bids for public works projects are required where the dollar amount exceeds $75,000.",
+   "lead": null,
+   "cite": "Bidding",
+   "amount": {
+    "from": 75000,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [],
+   "doc": "49b3e67b",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "4032636f73",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "Competitive bidding is not required for orders covered by these contracts.",
+   "lead": null,
+   "cite": "Piggyback purchasing",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [],
+   "doc": "49b3e67b",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "ddc7e199f7",
+   "about": "exempt",
+   "does": "exempts",
+   "name": "Exceptions",
+   "says": null,
+   "quote": "The City prohibits the separation or splitting of work or projects to circumvent our bidding requirements.",
+   "lead": null,
+   "cite": "Bidding",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [],
+   "doc": "49b3e67b",
+   "review": null,
+   "seen_on": "2026-12-26"
+  }
+ ],
+ "wanted": [
+  {
+   "kind": "manual",
+   "name": "Purchasing policy or manual",
+   "status": "read",
+   "url": "https://cityofirvine.gov/index.php/purchasing/doing-business-guide",
+   "why": null
+  },
+  {
+   "kind": "code",
+   "name": "City code and charter on purchasing",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "signers",
+   "name": "Who can sign and approve, by amount",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "coop",
+   "name": "The vote or agreement to use each co-op",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "grants",
+   "name": "Rules for spending federal grants",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "card",
+   "name": "Purchasing card policy",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "page:987a5a6c",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://cityofirvine.org/economic-development/how-become-vendor-city",
+   "why": "Save by hand. Found by search, not read. Site rules could not be read or bar it (redirect)"
+  },
+  {
+   "kind": "page:a87638b2",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://webadmin.cityofirvine.org/cityhall/purchasing/doing_business_guide.asp",
+   "why": "Save by hand. Found by search, not read. The site's reader rules were not checked"
+  }
+ ]
+}

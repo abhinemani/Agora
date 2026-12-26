@@ -1,0 +1,185 @@
+{
+ "id": "gov_ga_housing-authority-of-dekalb-county",
+ "agency": "Housing Authority of DeKalb County",
+ "state": "GA",
+ "entity": "special_district",
+ "read_on": "2026-12-26",
+ "docs": [
+  {
+   "id": "66c7f783",
+   "label": "HADC Procurement Policy (federally funded)",
+   "url": "http://www.dekalbhousing.org/pdfs/hadc_procurement_policy.pdf",
+   "file": null,
+   "sha": "",
+   "chars": 0,
+   "dated": "November 17, 2010",
+   "read_on": "2026-12-26",
+   "kind": "manual",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  }
+ ],
+ "rules": [
+  {
+   "id": "3d407566a2",
+   "about": "amount",
+   "does": "requires",
+   "name": "No-quote limit",
+   "says": null,
+   "quote": "For any purchases not exceeding $2,000, the HADC will use the micro purchase procedure.",
+   "lead": null,
+   "cite": "Micro Purchase Procedures, page 4",
+   "amount": {
+    "from": null,
+    "above": false,
+    "to": 2000,
+    "through": true
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "66c7f783",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "31c5bf7a05",
+   "about": "amount",
+   "does": "requires",
+   "name": "Quotes",
+   "says": null,
+   "quote": "Under small purchase procedures, the HADC shall obtain a minimum of three (3) quotes.",
+   "lead": null,
+   "cite": "Small Purchase Procedures, page 4",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "66c7f783",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "10abead1d1",
+   "about": "amount",
+   "does": "requires",
+   "name": "Formal bid",
+   "says": null,
+   "quote": "Sealed bidding shall be used for all contracts that exceed the small purchase threshold",
+   "lead": null,
+   "cite": "Sealed Bids, page 4",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "66c7f783",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "5378bb6cf1",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "$25,001.00 - $250,000.00 Executive Director",
+   "lead": null,
+   "cite": "Purchase Orders, page 3",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "66c7f783",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "f5b91ecfb6",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "The HADC may enter into State and/or local cooperative or intergovernmental agreements",
+   "lead": null,
+   "cite": "Cooperative Purchasing, page 8",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "66c7f783",
+   "review": null,
+   "seen_on": "2026-12-26"
+  }
+ ],
+ "wanted": [
+  {
+   "kind": "manual",
+   "name": "Purchasing policy or manual",
+   "status": "read",
+   "url": "http://www.dekalbhousing.org/pdfs/hadc_procurement_policy.pdf",
+   "why": null
+  },
+  {
+   "kind": "code",
+   "name": "The law that set it up, and its board's rules",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "signers",
+   "name": "Who can sign and approve, by amount",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "coop",
+   "name": "The vote or agreement to use each co-op",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "grants",
+   "name": "Rules for spending federal grants",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "card",
+   "name": "Purchasing card policy",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  }
+ ]
+}

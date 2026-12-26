@@ -1,0 +1,109 @@
+{
+ "id": "gov_fl_pembroke-pines",
+ "agency": "City of Pembroke Pines",
+ "state": "FL",
+ "entity": "municipality",
+ "read_on": "2026-12-26",
+ "docs": [],
+ "rules": [],
+ "wanted": [
+  {
+   "kind": "manual",
+   "name": "Purchasing policy or manual",
+   "status": "found",
+   "url": "https://www.ppines.com",
+   "why": "access denied page"
+  },
+  {
+   "kind": "code",
+   "name": "City code and charter on purchasing",
+   "status": "found",
+   "url": "https://codelibrary.amlegal.com/codes/pembrokepines/latest/pembrokepines_fl/0-0-0-64845",
+   "why": "Save by hand. Code host bars AI readers"
+  },
+  {
+   "kind": "signers",
+   "name": "Who can sign and approve, by amount",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "coop",
+   "name": "The vote or agreement to use each co-op",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "grants",
+   "name": "Rules for spending federal grants",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "card",
+   "name": "Purchasing card policy",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "page:2480432e",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://ppines.com/DocumentCenter/View/342",
+   "why": "Save by hand. The site turned the reader away"
+  },
+  {
+   "kind": "page:6806c716",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://www.ppines.com/index.aspx?nid=784",
+   "why": "Save by hand. The site turned the reader away"
+  },
+  {
+   "kind": "page:19fe89e6",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://www.ppines.com/DocumentCenter/View/10761/PO-General-Terms-and-Conditions-2024-12-10",
+   "why": "Save by hand. The site turned the reader away"
+  },
+  {
+   "kind": "page:60e733b1",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://fl-pembrokepines2.civicplus.com/783/Vendor-Preference",
+   "why": "Save by hand. Found by search, not read. The site's reader rules were not checked"
+  },
+  {
+   "kind": "page:a1e7c009",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://codelibrary.amlegal.com/codes/pembrokepines/latest/pembrokepines_fl/0-0-0-64699",
+   "why": "Save by hand. The code host bars AI readers"
+  },
+  {
+   "kind": "page:2ebe22aa",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://codelibrary.amlegal.com/codes/pembrokepines/latest/pembrokepines_fl/0-0-0-64866",
+   "why": "Save by hand. The code host bars AI readers"
+  },
+  {
+   "kind": "page:374df933",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://codelibrary.amlegal.com/codes/pembrokepines/latest/pembrokepines_fl/0-0-0-64905",
+   "why": "Save by hand. The code host bars AI readers"
+  },
+  {
+   "kind": "page:eb34bb1c",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://codelibrary.amlegal.com/codes/pembrokepines/latest/pembrokepines_fl/0-0-0-64724",
+   "why": "Save by hand. The code host bars AI readers"
+  }
+ ]
+}

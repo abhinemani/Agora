@@ -110,7 +110,7 @@ export function RegionShares({ region: r }: { region: Region }) {
               <details>
                 <summary className="cursor-pointer py-3 text-body-sm text-ink">
                   <span className="font-bold">{g.name}</span>
-                  <span className="block text-ui-xs text-base-darker">{g.members ? `On its lists: ${g.members.listed} of ${g.members.of} agencies here` : "Member list not loaded yet"}</span>
+                  <span className="block text-ui-xs text-base-darker">{g.members?.partial ? `At least ${g.members.listed} agencies here. The whole list hasn’t been read.` : g.members ? `On its lists: ${g.members.listed} of ${g.members.of} agencies here` : "Member list not loaded yet"}</span>
                 </summary>
                 <div className="max-w-[65ch] pb-4 text-ui-xs leading-relaxed text-ink">
                   <p>

@@ -1,0 +1,74 @@
+{
+ "id": "gov_ca_los-angeles-world-airports",
+ "agency": "Los Angeles World Airports",
+ "state": "CA",
+ "entity": "special_district",
+ "read_on": "2026-12-26",
+ "docs": [],
+ "rules": [],
+ "wanted": [
+  {
+   "kind": "manual",
+   "name": "Purchasing policy or manual",
+   "status": "found",
+   "url": "https://lawa.org/lawa-businesses/lawa-contracting-process",
+   "why": "names ClaudeBot as barred in robots.txt"
+  },
+  {
+   "kind": "code",
+   "name": "The law that set it up, and its board's rules",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "signers",
+   "name": "Who can sign and approve, by amount",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "coop",
+   "name": "The vote or agreement to use each co-op",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "grants",
+   "name": "Rules for spending federal grants",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "card",
+   "name": "Purchasing card policy",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "page:0e576c52",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://author.lawa.org/lawa-businesses/how-to-do-business-with-lawa/local-business-preference",
+   "why": "Save by hand. Names ClaudeBot as barred in robots.txt"
+  },
+  {
+   "kind": "page:12386379",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://www.lawa.org/media/11123",
+   "why": "Save by hand. Names ClaudeBot as barred in robots.txt"
+  },
+  {
+   "kind": "page:67669a2a",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://www.lawa.org/media/29864",
+   "why": "Save by hand. Names ClaudeBot as barred in robots.txt"
+  }
+ ]
+}

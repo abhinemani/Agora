@@ -43,7 +43,7 @@ export interface RegionGroup {
   says: string;
   source: { label: string; url: string; how: string } | null;
   /** Agencies its list names, of those it is open to. Null where the list isn't loaded. */
-  members: { of: number; listed: number } | null;
+  members: { of: number; listed: number; partial: boolean } | null;
 }
 export interface Outcome {
   key: string;
@@ -121,13 +121,14 @@ export function regionOf(id: string): Region | null {
   const own = groups.flatMap((g) => (g.id ? [g.id] : []));
   // Every membership once: which lists name which agencies.
   const rows = all.map((a) => membershipsOf({ name: a.name, state: m.state, entity: a.entity }));
-  const count = new Map<string, { name: string; listed: number; of: number; list: boolean }>();
+  const count = new Map<string, { name: string; listed: number; of: number; list: boolean; unseen: number }>();
   for (const r of rows.flat()) {
-    const c = count.get(r.coop.id) ?? { name: r.coop.name, listed: 0, of: 0, list: false };
+    const c = count.get(r.coop.id) ?? { name: r.coop.name, listed: 0, of: 0, list: false, unseen: 0 };
     c.of++;
     if (shownToBelong(r)) c.listed++;
     // A list was read when it says yes or not found of anybody.
     if (r.listed.status === "yes" || r.listed.status === "not_found") c.list = true;
+    else c.unseen++;
     count.set(r.coop.id, c);
   }
   // The read ones first, then the largest: a district with 100,000 students isn't smaller than a city of 150,000.
@@ -143,7 +144,7 @@ export function regionOf(id: string): Region | null {
     }),
     groups: groups.map((g) => {
       const c = g.id ? count.get(g.id) : undefined;
-      return { name: g.name, run_by: g.run_by, says: g.says, source: g.source, members: c?.list ? { of: c.of, listed: c.listed } : null };
+      return { name: g.name, run_by: g.run_by, says: g.says, source: g.source, members: c?.list ? { of: c.of, listed: c.listed, partial: c.unseen > c.of / 2 } : null };
     }),
     wide: [...count.entries()].filter(([k, c]) => !own.includes(k) && c.list && c.listed > 0 && c.of > all.length / 2).map(([, c]) => ({ name: c.name, listed: c.listed, of: c.of })).sort((a, b) => b.listed - a.listed).slice(0, 5),
   };

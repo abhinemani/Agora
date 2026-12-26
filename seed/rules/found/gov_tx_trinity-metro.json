@@ -9,9 +9,9 @@
    "id": "78b6c128",
    "label": "Committee item POM2022-13, Proposed Changes to the Trinity Metro Procurement Policy (February 14, 2022 packet), with later board packets",
    "url": "https://ridetrinitymetro.org/wp-content/uploads/2022/02/Planning-Ops-Marketing-Packet-Feb-14-2022.pdf",
-   "file": null,
-   "sha": "",
-   "chars": 0,
+   "file": "tx-trinity-metro-procurement-policy-changes-2022.pdf",
+   "sha": "d241c978c39c011e",
+   "chars": 67120,
    "dated": "February 14, 2022",
    "read_on": "2026-12-25",
    "kind": "manual",
@@ -42,9 +42,7 @@
    "way": "any",
    "federal": false,
    "things": [],
-   "doubts": [
-    "Quoted by the research, and not yet compared with the document."
-   ],
+   "doubts": [],
    "doc": "78b6c128",
    "review": null,
    "seen_on": "2026-12-25"
@@ -69,9 +67,7 @@
    "way": "any",
    "federal": false,
    "things": [],
-   "doubts": [
-    "Quoted by the research, and not yet compared with the document."
-   ],
+   "doubts": [],
    "doc": "78b6c128",
    "review": null,
    "seen_on": "2026-12-25"
@@ -96,9 +92,7 @@
    "way": "any",
    "federal": false,
    "things": [],
-   "doubts": [
-    "Quoted by the research, and not yet compared with the document."
-   ],
+   "doubts": [],
    "doc": "78b6c128",
    "review": null,
    "seen_on": "2026-12-25"
@@ -118,9 +112,7 @@
    "way": "any",
    "federal": false,
    "things": [],
-   "doubts": [
-    "Quoted by the research, and not yet compared with the document."
-   ],
+   "doubts": [],
    "doc": "78b6c128",
    "review": null,
    "seen_on": "2026-12-25"
@@ -146,7 +138,7 @@
    "federal": false,
    "things": [],
    "doubts": [
-    "Quoted by the research, and not yet compared with the document."
+    "These words aren't in the copy Agora keeps."
    ],
    "doc": "78b6c128",
    "review": null,
@@ -168,7 +160,7 @@
    "federal": false,
    "things": [],
    "doubts": [
-    "Quoted by the research, and not yet compared with the document."
+    "These words aren't in the copy Agora keeps."
    ],
    "doc": "78b6c128",
    "review": null,
@@ -190,7 +182,7 @@
    "federal": false,
    "things": [],
    "doubts": [
-    "Quoted by the research, and not yet compared with the document."
+    "These words aren't in the copy Agora keeps."
    ],
    "doc": "78b6c128",
    "review": null,
@@ -211,9 +203,7 @@
    "way": "any",
    "federal": true,
    "things": [],
-   "doubts": [
-    "Quoted by the research, and not yet compared with the document."
-   ],
+   "doubts": [],
    "doc": "78b6c128",
    "review": null,
    "seen_on": "2026-12-25"

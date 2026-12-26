@@ -1,0 +1,271 @@
+{
+ "id": "gov_tx_houston-city-college",
+ "agency": "Houston Community College System",
+ "state": "TX",
+ "entity": "higher_education",
+ "read_on": "2026-12-26",
+ "docs": [
+  {
+   "id": "1f8caf9b",
+   "label": "HCC Procurement Operations Procedures Manual",
+   "url": "https://www.hccs.edu/media/hccsedu/content-assets/documents/about-us/departments-amp-offices/Procurement-Operations-Procedures-Manual-SE-Rv.1-(003)_8.23.2026-(1).pdf",
+   "file": null,
+   "sha": "",
+   "chars": 0,
+   "dated": "Revised 09/01/2026",
+   "read_on": "2026-12-26",
+   "kind": "manual",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  },
+  {
+   "id": "cd682ae5",
+   "label": "Procurement Guideline No. 13, Cooperative Contracts",
+   "url": "https://cms.hccs.edu/media/hccsedu/content-assets/documents/about-us/departments-amp-offices/Procurement-Guideline-No.13-Cooperative-Contracts.pdf",
+   "file": null,
+   "sha": "",
+   "chars": 0,
+   "dated": "05/20/2026",
+   "read_on": "2026-12-26",
+   "kind": "coop",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  }
+ ],
+ "rules": [
+  {
+   "id": "7b3b4f0c0b",
+   "about": "amount",
+   "does": "requires",
+   "name": "No-quote limit",
+   "says": null,
+   "quote": "Purchase requests below $3,500 shall be completed with department assigned Procurement Card(s) (P-Card)",
+   "lead": null,
+   "cite": "3.G.1, page 31",
+   "amount": {
+    "from": null,
+    "above": false,
+    "to": 3500,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "1f8caf9b",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "4116eff2d7",
+   "about": "amount",
+   "does": "requires",
+   "name": "Quotes",
+   "says": null,
+   "quote": "one (1) supporting quote/proposal from a current HCC supplier",
+   "lead": null,
+   "cite": "3.G.2, page 31",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "1f8caf9b",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "28e6b7902c",
+   "about": "amount",
+   "does": "requires",
+   "name": "Quotes",
+   "says": null,
+   "quote": "three (3) supporting quotes/proposals",
+   "lead": null,
+   "cite": "3.G.3, page 31",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "1f8caf9b",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "6278f5520d",
+   "about": "amount",
+   "does": "requires",
+   "name": "Formal bid",
+   "says": null,
+   "quote": "State law requires that purchases $100,000 or more undergo a formal bidding process.",
+   "lead": null,
+   "cite": "3.G, page 31",
+   "amount": {
+    "from": 100000,
+    "above": false,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "1f8caf9b",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "a6eeff4214",
+   "about": "fit",
+   "does": "adds",
+   "name": "Federal money",
+   "says": null,
+   "quote": "For any federally funded purchases see Guideline No.11 available on HCC Procurement Operations Website.",
+   "lead": null,
+   "cite": "1.I, page 8",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": true,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "1f8caf9b",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "0d6c70b50d",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "Legal and Procurement Operations ensure an executed interlocal or membership agreement is on file.",
+   "lead": null,
+   "cite": "page 6",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "cd682ae5",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "7b0aa4a5dd",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "Procurement Operations is the sole authority to conduct cooperative procurements on behalf of HCC.",
+   "lead": null,
+   "cite": "page 2",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "cd682ae5",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "b585292043",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "$25,000-$499,999.99 Chancellor or designee",
+   "lead": null,
+   "cite": "page 4",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "cd682ae5",
+   "review": null,
+   "seen_on": "2026-12-26"
+  }
+ ],
+ "wanted": [
+  {
+   "kind": "manual",
+   "name": "Purchasing policy or manual",
+   "status": "read",
+   "url": "https://www.hccs.edu/media/hccsedu/content-assets/documents/about-us/departments-amp-offices/Procurement-Operations-Procedures-Manual-SE-Rv.1-(003)_8.23.2026-(1).pdf",
+   "why": null
+  },
+  {
+   "kind": "code",
+   "name": "The law that set it up, and its board's rules",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "signers",
+   "name": "Who can sign and approve, by amount",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "coop",
+   "name": "The vote or agreement to use each co-op",
+   "status": "read",
+   "url": "https://cms.hccs.edu/media/hccsedu/content-assets/documents/about-us/departments-amp-offices/Procurement-Guideline-No.13-Cooperative-Contracts.pdf",
+   "why": null
+  },
+  {
+   "kind": "grants",
+   "name": "Rules for spending federal grants",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "card",
+   "name": "Purchasing card policy",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  }
+ ]
+}

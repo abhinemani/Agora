@@ -1,0 +1,95 @@
+{
+ "id": "gov_fl_broward-county-public-schools",
+ "agency": "Broward County Public Schools",
+ "state": "FL",
+ "entity": "school_district",
+ "read_on": "2026-12-26",
+ "docs": [],
+ "rules": [],
+ "wanted": [
+  {
+   "kind": "code",
+   "name": "Board policy on purchasing",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "manual",
+   "name": "Purchasing policy or manual",
+   "status": "found",
+   "url": "https://www.browardschools.com/cms/lib/FL01803656/Centricity/Domain/12708/Policy 3800 Purchasing.pdf",
+   "why": "the site returned an error"
+  },
+  {
+   "kind": "signers",
+   "name": "Who can sign and approve, by amount",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "coop",
+   "name": "The vote or agreement to use each co-op",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "grants",
+   "name": "Rules for spending federal grants",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "card",
+   "name": "Purchasing card policy",
+   "status": "found",
+   "url": "https://www.browardschools.com/cms/lib/FL01803656/Centricity/Domain/12708/POLICY 3810 PCARD PROGRAM.pdf",
+   "why": "Save by hand. Same file host failed to open"
+  },
+  {
+   "kind": "page:0b75ff72",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "http://bcpsagenda.browardschools.com",
+   "why": "robots.txt could not be read"
+  },
+  {
+   "kind": "page:16509e7b",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://www.browardschools.com/cms/lib/FL01803656/Centricity/domain/19315/compliance/Purchasing Policies 3320.pdf",
+   "why": "Save by hand. Same file host failed to open"
+  },
+  {
+   "kind": "page:f420e903",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://www.browardschools.com/cms/lib/FL01803656/Centricity/domain/13449/standard practice bulletins/I-314 INTERNAL FUNDS PURCHASES .pdf",
+   "why": "Save by hand. Same file host failed to open"
+  },
+  {
+   "kind": "page:a9f202cd",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://www.browardschools.com/cms/lib/FL01803656/Centricity/Domain/13472/BPB%20O-100.pdf",
+   "why": "Save by hand. Same file host failed to open"
+  },
+  {
+   "kind": "page:1aba2a0a",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "http://bcpsagenda.browardschools.com/agenda/2024H/57371/index.html",
+   "why": "Save by hand. The site could not be reached by the reader"
+  },
+  {
+   "kind": "page:6048bc92",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "http://bcpsagenda.browardschools.com/agenda/2021h/57225/files/040114cc0801_rev2_policy_3320_marked_copy.pdf",
+   "why": "Save by hand. The site could not be reached by the reader"
+  }
+ ]
+}

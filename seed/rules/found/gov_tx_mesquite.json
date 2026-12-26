@@ -9,9 +9,9 @@
    "id": "78039b49",
    "label": "City of Mesquite Procurement Procedures, with the Vendor's Guide",
    "url": "https://intranet.cityofmesquite.com/DocumentCenter/View/3652/Procurement-Procedures",
-   "file": null,
-   "sha": "",
-   "chars": 0,
+   "file": "tx-mesquite-procurement-procedures.pdf",
+   "sha": "d90e8602405e65e4",
+   "chars": 47691,
    "dated": "Updated 09.12.2025",
    "read_on": "2026-12-25",
    "kind": "manual",
@@ -42,9 +42,7 @@
    "way": "any",
    "federal": false,
    "things": [],
-   "doubts": [
-    "Quoted by the research, and not yet compared with the document."
-   ],
+   "doubts": [],
    "doc": "78039b49",
    "review": null,
    "seen_on": "2026-12-25"
@@ -64,9 +62,7 @@
    "way": "any",
    "federal": false,
    "things": [],
-   "doubts": [
-    "Quoted by the research, and not yet compared with the document."
-   ],
+   "doubts": [],
    "doc": "78039b49",
    "review": null,
    "seen_on": "2026-12-25"
@@ -86,9 +82,7 @@
    "way": "any",
    "federal": false,
    "things": [],
-   "doubts": [
-    "Quoted by the research, and not yet compared with the document."
-   ],
+   "doubts": [],
    "doc": "78039b49",
    "review": null,
    "seen_on": "2026-12-25"
@@ -113,9 +107,7 @@
    "way": "any",
    "federal": false,
    "things": [],
-   "doubts": [
-    "Quoted by the research, and not yet compared with the document."
-   ],
+   "doubts": [],
    "doc": "78039b49",
    "review": null,
    "seen_on": "2026-12-25"
@@ -135,9 +127,7 @@
    "way": "any",
    "federal": false,
    "things": [],
-   "doubts": [
-    "Quoted by the research, and not yet compared with the document."
-   ],
+   "doubts": [],
    "doc": "78039b49",
    "review": null,
    "seen_on": "2026-12-25"
@@ -162,9 +152,7 @@
    "way": "any",
    "federal": false,
    "things": [],
-   "doubts": [
-    "Quoted by the research, and not yet compared with the document."
-   ],
+   "doubts": [],
    "doc": "78039b49",
    "review": null,
    "seen_on": "2026-12-25"
@@ -184,9 +172,7 @@
    "way": "any",
    "federal": false,
    "things": [],
-   "doubts": [
-    "Quoted by the research, and not yet compared with the document."
-   ],
+   "doubts": [],
    "doc": "78039b49",
    "review": null,
    "seen_on": "2026-12-25"
@@ -206,9 +192,7 @@
    "way": "coop",
    "federal": false,
    "things": [],
-   "doubts": [
-    "Quoted by the research, and not yet compared with the document."
-   ],
+   "doubts": [],
    "doc": "78039b49",
    "review": null,
    "seen_on": "2026-12-25"
@@ -228,9 +212,7 @@
    "way": "coop",
    "federal": false,
    "things": [],
-   "doubts": [
-    "Quoted by the research, and not yet compared with the document."
-   ],
+   "doubts": [],
    "doc": "78039b49",
    "review": null,
    "seen_on": "2026-12-25"
@@ -251,7 +233,7 @@
    "federal": false,
    "things": [],
    "doubts": [
-    "Quoted by the research, and not yet compared with the document."
+    "These words aren't in the copy Agora keeps."
    ],
    "doc": "78039b49",
    "review": null,
@@ -272,9 +254,7 @@
    "way": "coop",
    "federal": false,
    "things": [],
-   "doubts": [
-    "Quoted by the research, and not yet compared with the document."
-   ],
+   "doubts": [],
    "doc": "78039b49",
    "review": null,
    "seen_on": "2026-12-25"
@@ -294,9 +274,7 @@
    "way": "any",
    "federal": false,
    "things": [],
-   "doubts": [
-    "Quoted by the research, and not yet compared with the document."
-   ],
+   "doubts": [],
    "doc": "78039b49",
    "review": null,
    "seen_on": "2026-12-25"
@@ -316,9 +294,7 @@
    "way": "any",
    "federal": false,
    "things": [],
-   "doubts": [
-    "Quoted by the research, and not yet compared with the document."
-   ],
+   "doubts": [],
    "doc": "78039b49",
    "review": null,
    "seen_on": "2026-12-25"
@@ -338,9 +314,7 @@
    "way": "any",
    "federal": true,
    "things": [],
-   "doubts": [
-    "Quoted by the research, and not yet compared with the document."
-   ],
+   "doubts": [],
    "doc": "78039b49",
    "review": null,
    "seen_on": "2026-12-25"
@@ -360,9 +334,7 @@
    "way": "any",
    "federal": true,
    "things": [],
-   "doubts": [
-    "Quoted by the research, and not yet compared with the document."
-   ],
+   "doubts": [],
    "doc": "78039b49",
    "review": null,
    "seen_on": "2026-12-25"

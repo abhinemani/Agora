@@ -9,9 +9,9 @@
    "id": "7a14b71a",
    "label": "Board of Directors minutes, November 18, 2025 (cites the Purchasing and Contracts Policy, which is not published)",
    "url": "https://www.metrowaterrecovery.com/wp-content/uploads/2025/12/November-18-2025.pdf",
-   "file": null,
-   "sha": "",
-   "chars": 0,
+   "file": "co-metro-water-recovery-minutes-2025-11-18.pdf",
+   "sha": "f6acec73915eadfa",
+   "chars": 31611,
    "dated": "November 18, 2025",
    "read_on": "2026-12-25",
    "kind": "manual",
@@ -42,10 +42,7 @@
    "way": "any",
    "federal": false,
    "things": [],
-   "doubts": [
-    "Quoted by the research, and not yet compared with the document.",
-    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
-   ],
+   "doubts": [],
    "doc": "7a14b71a",
    "review": null,
    "seen_on": "2026-12-25"
@@ -65,10 +62,7 @@
    "way": "any",
    "federal": false,
    "things": [],
-   "doubts": [
-    "Quoted by the research, and not yet compared with the document.",
-    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
-   ],
+   "doubts": [],
    "doc": "7a14b71a",
    "review": null,
    "seen_on": "2026-12-25"
@@ -89,8 +83,7 @@
    "federal": false,
    "things": [],
    "doubts": [
-    "Quoted by the research, and not yet compared with the document.",
-    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+    "These words aren't in the copy Agora keeps."
    ],
    "doc": "7a14b71a",
    "review": null,

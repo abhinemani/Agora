@@ -1,5 +1,5 @@
 // What real governments' own documents say about buying, and the state laws that sit on top of them, each with the words
-// it rests on. They cover three metro areas: Dallas, Denver and Phoenix. Every line was read on the policy's `read_on` date,
+// it rests on. Most are in three metro areas: Dallas, Denver and Phoenix. Every line was read on the policy's `read_on` date,
 // from the address it names; one marked `excerpt` was seen only as a passage a search returned, and one marked `once` was read by
 // Agora's metro research and not opened a second time. The page says which. Nothing here
 // is legal advice, and these governments are examples, not customers.
@@ -9,6 +9,7 @@
 
 import accepted from "@/seed/rules/accepted.json";
 import { DFW_GAPS, DFW_POLICIES } from "./local-rules-dfw";
+import { MORE_POLICIES } from "./local-rules-more";
 import { DENVER_POLICIES, PHOENIX_POLICIES, WEST_GAPS } from "./local-rules-west";
 import type { Buyer, EntityType, Policy, PolicyRule, RuleSource } from "./types";
 
@@ -378,6 +379,7 @@ export const LOCAL_POLICIES: LocalPolicy[] = [
     notes: ["Under $10,000, the policy's definitions speak of three verbal quotes where practical, and its section 701 allows a direct purchase at a fair price. Agora follows section 701.", "The city's web page is stricter than its policy: it starts quotes at $5,000, with at least three, spoken or written, up to $9,999. Ask purchasing which it follows (glendaleaz.gov, read December 25, 2026)."],
   },
   ...PHOENIX_POLICIES,
+  ...MORE_POLICIES,
   ...(accepted as unknown as LocalPolicy[]),
 ];
 
@@ -414,7 +416,8 @@ const isCounty = (name: string) => /\bcounty\b/i.test(name) && !/^city and count
 /** The held policy for a government, by its name and state together: there is a Dallas County in five states. */
 export function heldPolicy(b: Partial<Pick<Buyer, "name" | "state">> | null | undefined): LocalPolicy | null {
   if (!b?.name || !b.state) return null;
-  const county = isCounty(b.name);
+  // Alaska's boroughs are its counties. A borough in New Jersey, Pennsylvania or Connecticut is a town.
+  const county = isCounty(b.name) || (b.state === "AK" && /\bborough$/i.test(b.name.trim()));
   return LOCAL_POLICIES.find((p) => p.state === b.state && (p.entity === "county") === county && [p.agency, ...(p.aka ?? [])].some((n) => plain(n) === plain(b.name!))) ?? null;
 }
 

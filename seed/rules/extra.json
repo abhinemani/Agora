@@ -4903,6 +4903,1472 @@
    "fee": false,
    "shown": false,
    "only": "Only water districts under Water Code chapter 49"
+  },
+  {
+   "id": "okx-notice",
+   "state": "OK",
+   "entity": null,
+   "does": "requires",
+   "name": "Oklahoma’s bid notice for building work",
+   "text": "The notice goes out electronically and in a county newspaper two weeks running, at least 21 days before bids open.",
+   "quote": "with the first publication thereof to be at least twenty-one (21) days prior to the date set for opening bids",
+   "cite": "61 O.S. 104",
+   "source": {
+    "label": "Oklahoma Statutes, title 61, Public buildings and public works",
+    "url": "https://www.oklegislature.gov/OK_Statutes/CompleteTitles/os61.pdf",
+    "dated": "As the state published it on November 11, 2026",
+    "file": "ok-title-61-public-buildings-and-works-including-public-competitive-bidding.pdf"
+   },
+   "status": "confirmed",
+   "amount": {
+    "from": 100000,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "counts": null,
+   "things": [],
+   "kind": "building",
+   "route": [
+    "open_market"
+   ],
+   "legal": null,
+   "money": null,
+   "proof": "The newspaper’s proof of publication",
+   "since": null,
+   "check": null,
+   "fee": false,
+   "shown": true
+  },
+  {
+   "id": "okx-bid-bond",
+   "state": "OK",
+   "entity": null,
+   "does": "requires",
+   "name": "A 5% bid deposit",
+   "text": "Each bidder sends a check, a bond or a letter of credit for 5% of its bid.",
+   "quote": "A certified check, cashier's check or bid bond equal to five percent (5%) of the bid",
+   "cite": "61 O.S. 107(A)",
+   "source": {
+    "label": "Oklahoma Statutes, title 61, Public buildings and public works",
+    "url": "https://www.oklegislature.gov/OK_Statutes/CompleteTitles/os61.pdf",
+    "dated": "As the state published it on November 11, 2026",
+    "file": "ok-title-61-public-buildings-and-works-including-public-competitive-bidding.pdf"
+   },
+   "status": "confirmed",
+   "amount": {
+    "from": 100000,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "counts": null,
+   "things": [],
+   "kind": "building",
+   "route": [
+    "open_market"
+   ],
+   "legal": null,
+   "money": null,
+   "proof": null,
+   "since": null,
+   "check": null,
+   "fee": false,
+   "shown": false
+  },
+  {
+   "id": "okx-bond",
+   "state": "OK",
+   "entity": null,
+   "does": "requires",
+   "name": "Bonds on building work over $100,000",
+   "text": "The contractor gives bonds for the full price: to finish the work, to pay its suppliers, and to fix defects for a year. It also shows its insurance.",
+   "quote": "the person that receives the award shall furnish a bond with good and sufficient sureties payable to the state in a sum not less than the total sum of the contract",
+   "cite": "61 O.S. 1(A), 113(B)",
+   "source": {
+    "label": "Oklahoma Statutes, title 61, Public buildings and public works",
+    "url": "https://www.oklegislature.gov/OK_Statutes/CompleteTitles/os61.pdf",
+    "dated": "As the state published it on November 11, 2026",
+    "file": "ok-title-61-public-buildings-and-works-including-public-competitive-bidding.pdf"
+   },
+   "status": "confirmed",
+   "amount": {
+    "from": 100000,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "counts": null,
+   "things": [],
+   "kind": "building",
+   "route": null,
+   "legal": null,
+   "money": null,
+   "proof": "The bonds and the insurance certificate",
+   "since": null,
+   "check": null,
+   "fee": false,
+   "shown": true
+  },
+  {
+   "id": "okx-split",
+   "state": "OK",
+   "entity": null,
+   "does": "forbids",
+   "name": "Splitting building contracts",
+   "text": "A contract split to avoid bidding is void, and doing it on purpose is a crime.",
+   "quote": "No contract shall be split into partial contracts for the purpose of avoiding the requirements of this act. All such partial contracts shall be void.",
+   "cite": "61 O.S. 131",
+   "source": {
+    "label": "Oklahoma Statutes, title 61, Public buildings and public works",
+    "url": "https://www.oklegislature.gov/OK_Statutes/CompleteTitles/os61.pdf",
+    "dated": "As the state published it on November 11, 2026",
+    "file": "ok-title-61-public-buildings-and-works-including-public-competitive-bidding.pdf"
+   },
+   "status": "confirmed",
+   "amount": null,
+   "counts": null,
+   "things": [],
+   "kind": "building",
+   "route": null,
+   "legal": null,
+   "money": null,
+   "proof": null,
+   "since": null,
+   "check": null,
+   "fee": false,
+   "shown": false
+  },
+  {
+   "id": "okx-local-bid",
+   "state": "OK",
+   "entity": [
+    "municipality",
+    "county",
+    "school_district",
+    "special_district"
+   ],
+   "does": "adds",
+   "name": "A local bidder can match the low bid",
+   "text": "Over $100,000, the bid documents say a local bidder in second place, within 5% at most, can win by matching the low bid. It doesn’t apply where federal money forbids it.",
+   "quote": "shall provide for a local bid preference of not more than five percent (5%).",
+   "cite": "61 O.S. 103(B)",
+   "source": {
+    "label": "Oklahoma Statutes, title 61, Public buildings and public works",
+    "url": "https://www.oklegislature.gov/OK_Statutes/CompleteTitles/os61.pdf",
+    "dated": "As the state published it on November 11, 2026",
+    "file": "ok-title-61-public-buildings-and-works-including-public-competitive-bidding.pdf"
+   },
+   "status": "confirmed",
+   "amount": {
+    "from": 100000,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "counts": null,
+   "things": [],
+   "kind": "building",
+   "route": [
+    "open_market"
+   ],
+   "legal": null,
+   "money": null,
+   "proof": null,
+   "since": null,
+   "check": "The law names counties, cities, towns, other local units and public trusts. It doesn’t name school districts.",
+   "fee": false,
+   "shown": true
+  },
+  {
+   "id": "okx-coop-building",
+   "state": "OK",
+   "entity": null,
+   "does": "requires",
+   "name": "Building work through a co-op in Oklahoma",
+   "text": "Over $10,000, the co-op and its contractor must have followed Oklahoma’s own bidding law for building work.",
+   "quote": "to any contractor affiliated with a purchasing cooperative unless the purchasing cooperative and the contractor have complied with all of the provisions of the Public Competitive Bidding Act of 1974",
+   "cite": "61 O.S. 103(G)(1)",
+   "source": {
+    "label": "Oklahoma Statutes, title 61, Public buildings and public works",
+    "url": "https://www.oklegislature.gov/OK_Statutes/CompleteTitles/os61.pdf",
+    "dated": "As the state published it on November 11, 2026",
+    "file": "ok-title-61-public-buildings-and-works-including-public-competitive-bidding.pdf"
+   },
+   "status": "confirmed",
+   "amount": {
+    "from": 10000,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "counts": null,
+   "things": [],
+   "kind": "building",
+   "route": [
+    "coop"
+   ],
+   "legal": null,
+   "money": null,
+   "proof": "The co-op’s bid notice and bid file under Oklahoma law",
+   "since": null,
+   "check": null,
+   "fee": false,
+   "shown": true
+  },
+  {
+   "id": "okx-agreement",
+   "state": "OK",
+   "entity": null,
+   "does": "requires",
+   "name": "Approval of agreements between governments",
+   "text": "An agreement to act jointly goes to the attorney general, who checks its form before it takes effect.",
+   "quote": "be submitted to the Attorney General who shall determine whether the agreement is in proper form and compatible with the laws of this state",
+   "cite": "74 O.S. 1004(F)",
+   "source": {
+    "label": "Oklahoma Statutes, title 74, State government",
+    "url": "https://www.oklegislature.gov/OK_Statutes/CompleteTitles/os74.pdf",
+    "dated": "Read December 26, 2026",
+    "file": "ok-title-74-state-government-law-including-central-purchasing-act-and.pdf"
+   },
+   "status": "confirmed",
+   "amount": null,
+   "counts": null,
+   "things": [],
+   "kind": null,
+   "route": null,
+   "legal": null,
+   "money": null,
+   "proof": null,
+   "since": null,
+   "check": null,
+   "fee": false,
+   "shown": false
+  },
+  {
+   "id": "okx-state-coop",
+   "state": "OK",
+   "entity": [
+    "state_agency"
+   ],
+   "does": "requires",
+   "name": "State agencies and co-op contracts",
+   "text": "A state agency can use a co-op contract only if the co-op followed the state’s competitive bidding rules.",
+   "quote": "Cooperative contracts shall not be utilized unless the purchasing cooperative and its affiliated suppliers have complied with competitive bid requirements of the Oklahoma Central Purchasing Act and associated rules.",
+   "cite": "74 O.S. 85.7(E)",
+   "source": {
+    "label": "Oklahoma Statutes, title 74, State government",
+    "url": "https://www.oklegislature.gov/OK_Statutes/CompleteTitles/os74.pdf",
+    "dated": "Read December 26, 2026",
+    "file": "ok-title-74-state-government-law-including-central-purchasing-act-and.pdf"
+   },
+   "status": "confirmed",
+   "amount": null,
+   "counts": null,
+   "things": [],
+   "kind": null,
+   "route": [
+    "coop"
+   ],
+   "legal": null,
+   "money": null,
+   "proof": "The co-op’s bid file",
+   "since": null,
+   "check": null,
+   "fee": false,
+   "shown": true
+  },
+  {
+   "id": "okx-home-goods",
+   "state": "OK",
+   "entity": [
+    "state_agency"
+   ],
+   "does": "adds",
+   "name": "A preference for Oklahoma goods",
+   "text": "When price, fitness, availability and quality are equal, a state agency picks goods and services made in Oklahoma, and it matches the preferences other states give their own bidders.",
+   "quote": "Give preference to goods and services that have been manufactured or produced in this state if the price, fitness, availability and quality are otherwise equal",
+   "cite": "74 O.S. 85.17A(B)(1)",
+   "source": {
+    "label": "Oklahoma Statutes, title 74, State government",
+    "url": "https://www.oklegislature.gov/OK_Statutes/CompleteTitles/os74.pdf",
+    "dated": "Read December 26, 2026",
+    "file": "ok-title-74-state-government-law-including-central-purchasing-act-and.pdf"
+   },
+   "status": "confirmed",
+   "amount": null,
+   "counts": null,
+   "things": [],
+   "kind": null,
+   "route": [
+    "open_market"
+   ],
+   "legal": null,
+   "money": null,
+   "proof": null,
+   "since": null,
+   "check": null,
+   "fee": false,
+   "shown": false
+  },
+  {
+   "id": "okx-repairs",
+   "state": "OK",
+   "entity": [
+    "county"
+   ],
+   "does": "adds",
+   "name": "County repairs over $10,000",
+   "text": "A repair over $10,000 goes on a blanket purchase order. For equipment heavier than 10,000 pounds the line is $30,000.",
+   "quote": "Repairs in excess of Ten Thousand Dollars ($10,000.00) shall be submitted on a blanket purchase order",
+   "cite": "19 O.S. 1501(B)",
+   "source": {
+    "label": "Oklahoma Statutes, title 19, Counties",
+    "url": "https://www.oklegislature.gov/OK_Statutes/CompleteTitles/os19.pdf",
+    "dated": "Read December 26, 2026",
+    "file": "ok-title-19-county-law-including-county-purchasing-procedures.pdf"
+   },
+   "status": "confirmed",
+   "amount": {
+    "from": 10000,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "counts": null,
+   "things": [
+    "repair",
+    "repairs"
+   ],
+   "kind": "service",
+   "route": null,
+   "legal": null,
+   "money": null,
+   "proof": null,
+   "since": null,
+   "check": null,
+   "fee": false,
+   "shown": false
+  },
+  {
+   "id": "wix-no-local",
+   "state": "WI",
+   "entity": [
+    "municipality",
+    "county"
+   ],
+   "does": "forbids",
+   "name": "No local preference",
+   "text": "A city, village, town or county that bids a contract can’t favor a bidder for where it is based. The lowest responsible bidder wins.",
+   "quote": "may not use a bidding method that gives preference based on the geographic location of the bidder or that uses criteria other than the lowest responsible bidder in awarding a contract",
+   "cite": "Wis. Stat. 66.0901(1m)(b)",
+   "source": {
+    "label": "Wisconsin Statutes, chapter 66, General municipality law",
+    "url": "https://docs.legis.wisconsin.gov/statutes/statutes/66.pdf",
+    "dated": "Statutes as updated through December 4, 2026",
+    "file": "wi-chapter-66-general-municipal-law-including-intergovernmental-cooperation-66-0301.pdf"
+   },
+   "status": "confirmed",
+   "amount": null,
+   "counts": null,
+   "things": [],
+   "kind": null,
+   "route": [
+    "open_market"
+   ],
+   "legal": null,
+   "money": null,
+   "proof": null,
+   "since": null,
+   "check": "The rule gives way where federal aid needs something else.",
+   "fee": false,
+   "shown": false
+  },
+  {
+   "id": "wix-sworn",
+   "state": "WI",
+   "entity": null,
+   "does": "requires",
+   "name": "A sworn statement and a list of subcontractors",
+   "text": "Each bidder on a public contract swears that it checked its bid, and lists its subcontractors.",
+   "quote": "the bidder also shall submit a list of the subcontractors the bidder proposes to contract with and the class of work to be performed by each",
+   "cite": "Wis. Stat. 66.0901(7)",
+   "source": {
+    "label": "Wisconsin Statutes, chapter 66, General municipality law",
+    "url": "https://docs.legis.wisconsin.gov/statutes/statutes/66.pdf",
+    "dated": "Statutes as updated through December 4, 2026",
+    "file": "wi-chapter-66-general-municipal-law-including-intergovernmental-cooperation-66-0301.pdf"
+   },
+   "status": "confirmed",
+   "amount": null,
+   "counts": null,
+   "things": [],
+   "kind": "building",
+   "route": [
+    "open_market"
+   ],
+   "legal": null,
+   "money": null,
+   "proof": null,
+   "since": null,
+   "check": null,
+   "fee": false,
+   "shown": false
+  },
+  {
+   "id": "wix-labor",
+   "state": "WI",
+   "entity": null,
+   "does": "forbids",
+   "name": "No union agreement as a condition",
+   "text": "Bid terms can’t require a deal with a union, or count one for or against a bidder.",
+   "quote": "Require that a bidder enter into or adhere to an agreement with a labor organization",
+   "cite": "Wis. Stat. 66.0901(6m)(a)",
+   "source": {
+    "label": "Wisconsin Statutes, chapter 66, General municipality law",
+    "url": "https://docs.legis.wisconsin.gov/statutes/statutes/66.pdf",
+    "dated": "Statutes as updated through December 4, 2026",
+    "file": "wi-chapter-66-general-municipal-law-including-intergovernmental-cooperation-66-0301.pdf"
+   },
+   "status": "confirmed",
+   "amount": null,
+   "counts": null,
+   "things": [],
+   "kind": null,
+   "route": [
+    "open_market"
+   ],
+   "legal": null,
+   "money": null,
+   "proof": null,
+   "since": null,
+   "check": null,
+   "fee": false,
+   "shown": false
+  },
+  {
+   "id": "wix-retainage",
+   "state": "WI",
+   "entity": null,
+   "does": "requires",
+   "name": "Holding back part of the pay",
+   "text": "A government can hold back up to 5% of each payment until half the work is done.",
+   "quote": "The retainage shall be an amount equal to not more than 5 percent of the estimate until 50 percent of the work has been completed",
+   "cite": "Wis. Stat. 66.0901(9)(b)",
+   "source": {
+    "label": "Wisconsin Statutes, chapter 66, General municipality law",
+    "url": "https://docs.legis.wisconsin.gov/statutes/statutes/66.pdf",
+    "dated": "Statutes as updated through December 4, 2026",
+    "file": "wi-chapter-66-general-municipal-law-including-intergovernmental-cooperation-66-0301.pdf"
+   },
+   "status": "confirmed",
+   "amount": {
+    "from": 1000,
+    "above": false,
+    "to": null,
+    "through": false
+   },
+   "counts": null,
+   "things": [],
+   "kind": "building",
+   "route": null,
+   "legal": null,
+   "money": null,
+   "proof": null,
+   "since": null,
+   "check": null,
+   "fee": false,
+   "shown": false
+  },
+  {
+   "id": "wix-lifecycle",
+   "state": "WI",
+   "entity": null,
+   "does": "requires",
+   "name": "Cost over the item’s life",
+   "text": "Where it makes sense, a local government picks by what an item costs over its whole life, not the price alone.",
+   "quote": "A local governmental unit shall award each order or contract for materials, supplies or equipment on the basis of life cycle cost estimates whenever that action is appropriate",
+   "cite": "Wis. Stat. 66.0131(5)",
+   "source": {
+    "label": "Wisconsin Statutes, chapter 66, General municipality law",
+    "url": "https://docs.legis.wisconsin.gov/statutes/statutes/66.pdf",
+    "dated": "Statutes as updated through December 4, 2026",
+    "file": "wi-chapter-66-general-municipal-law-including-intergovernmental-cooperation-66-0301.pdf"
+   },
+   "status": "confirmed",
+   "amount": null,
+   "counts": null,
+   "things": [],
+   "kind": "goods",
+   "route": null,
+   "legal": null,
+   "money": null,
+   "proof": null,
+   "since": null,
+   "check": null,
+   "fee": false,
+   "shown": false
+  },
+  {
+   "id": "wix-recycled",
+   "state": "WI",
+   "entity": null,
+   "does": "requires",
+   "name": "Recycled paper",
+   "text": "At least 40% of the fiber in the paper a local government buys in a year is recycled.",
+   "quote": "By 1995, 40 percent of all purchased paper",
+   "cite": "Wis. Stat. 66.0131(3)(a)2.c",
+   "source": {
+    "label": "Wisconsin Statutes, chapter 66, General municipality law",
+    "url": "https://docs.legis.wisconsin.gov/statutes/statutes/66.pdf",
+    "dated": "Statutes as updated through December 4, 2026",
+    "file": "wi-chapter-66-general-municipal-law-including-intergovernmental-cooperation-66-0301.pdf"
+   },
+   "status": "confirmed",
+   "amount": null,
+   "counts": null,
+   "things": [
+    "paper"
+   ],
+   "kind": null,
+   "route": null,
+   "legal": null,
+   "money": null,
+   "proof": null,
+   "since": null,
+   "check": null,
+   "fee": false,
+   "shown": false
+  },
+  {
+   "id": "wix-deposit",
+   "state": "WI",
+   "entity": [
+    "municipality"
+   ],
+   "does": "requires",
+   "name": "Wisconsin’s bid deposit for city building work",
+   "text": "Each bidder sends a check or bond for 5% to 10% of its bid.",
+   "quote": "No bid shall be received unless accompanied by a certified check or a bid bond equal to at least 5 percent but not more than 10 percent of the bid",
+   "cite": "Wis. Stat. 62.15(3)",
+   "source": {
+    "label": "Wisconsin Statutes, chapter 62, Cities",
+    "url": "https://docs.legis.wisconsin.gov/statutes/statutes/62.pdf",
+    "dated": "Statutes as updated through December 4, 2026",
+    "file": "wi-chapter-62-cities-law-including-public-works-bidding-62-15.pdf"
+   },
+   "status": "confirmed",
+   "amount": {
+    "from": 50000,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "counts": null,
+   "things": [],
+   "kind": "building",
+   "route": [
+    "open_market"
+   ],
+   "legal": null,
+   "money": null,
+   "proof": null,
+   "since": null,
+   "check": null,
+   "fee": false,
+   "shown": false
+  },
+  {
+   "id": "wix-county-crew",
+   "state": "WI",
+   "entity": [
+    "municipality"
+   ],
+   "does": "forbids",
+   "name": "County crews on a larger city’s roads",
+   "text": "A city of 5,000 people or more can’t have a county’s crew do its road project, with narrow exceptions.",
+   "quote": "a city having a population of 5,000 or more may not have a highway improvement project performed by a county workforce",
+   "cite": "Wis. Stat. 62.15(1d)",
+   "source": {
+    "label": "Wisconsin Statutes, chapter 62, Cities",
+    "url": "https://docs.legis.wisconsin.gov/statutes/statutes/62.pdf",
+    "dated": "Statutes as updated through December 4, 2026",
+    "file": "wi-chapter-62-cities-law-including-public-works-bidding-62-15.pdf"
+   },
+   "status": "confirmed",
+   "amount": null,
+   "counts": null,
+   "things": [
+    "road work"
+   ],
+   "kind": null,
+   "route": null,
+   "legal": null,
+   "money": null,
+   "proof": null,
+   "since": null,
+   "check": "Check the city’s population. The exceptions are in Wis. Stat. 86.31(2)(b).",
+   "fee": false,
+   "shown": false
+  },
+  {
+   "id": "wix-prison",
+   "state": "WI",
+   "entity": [
+    "state_agency"
+   ],
+   "does": "requires",
+   "name": "Offer it to prison industries first",
+   "text": "Before asking for bids on anything prison industries makes, a state agency gives it the chance to match the price.",
+   "quote": "shall offer prison industries the opportunity to supply the materials, supplies, equipment or contractual services",
+   "cite": "Wis. Stat. 16.75(3t)(c)",
+   "source": {
+    "label": "Wisconsin Statutes, chapter 16, Department of Administration",
+    "url": "https://docs.legis.wisconsin.gov/statutes/statutes/16.pdf",
+    "dated": "Statutes as updated through December 4, 2026",
+    "file": "wi-chapter-16-department-of-administration-statute-including-state-purchasing.pdf"
+   },
+   "status": "confirmed",
+   "amount": null,
+   "counts": null,
+   "things": [],
+   "kind": null,
+   "route": [
+    "open_market"
+   ],
+   "legal": null,
+   "money": null,
+   "proof": null,
+   "since": null,
+   "check": null,
+   "fee": false,
+   "shown": false
+  },
+  {
+   "id": "wix-legal",
+   "state": "WI",
+   "entity": [
+    "state_agency"
+   ],
+   "does": "requires",
+   "name": "Outside lawyers and vehicles",
+   "text": "A state agency needs the governor’s approval to hire outside lawyers, at any price. Buying a vehicle takes it too.",
+   "quote": "Statutes require that no agency may employ outside legal counsel unless approved by the Governor",
+   "cite": "Legal Services, page 8",
+   "source": {
+    "label": "State of Wisconsin Procurement Desk Guide",
+    "url": "https://doa.wi.gov/Documents/DEO/ProcurementDeskGuide.pdf",
+    "dated": "June 2026",
+    "file": "wi-administration-state-procurement-desk-guide.pdf"
+   },
+   "status": "confirmed",
+   "amount": null,
+   "counts": null,
+   "things": [
+    "legal services",
+    "vehicles"
+   ],
+   "kind": null,
+   "route": null,
+   "legal": null,
+   "money": null,
+   "proof": null,
+   "since": null,
+   "check": null,
+   "fee": false,
+   "shown": false
+  },
+  {
+   "id": "wix-cba",
+   "state": "WI",
+   "entity": [
+    "state_agency"
+   ],
+   "does": "requires",
+   "name": "A cost comparison for services",
+   "text": "For a service over $50,000 a year, a state agency compares the cost with having state employees do it.",
+   "quote": "agencies must complete a CBA for each contractual service valued at more than $50,000 per year",
+   "cite": "Cost Benefit Analysis, page 8",
+   "source": {
+    "label": "State of Wisconsin Procurement Desk Guide",
+    "url": "https://doa.wi.gov/Documents/DEO/ProcurementDeskGuide.pdf",
+    "dated": "June 2026",
+    "file": "wi-administration-state-procurement-desk-guide.pdf"
+   },
+   "status": "confirmed",
+   "amount": {
+    "from": 50000,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "counts": null,
+   "things": [],
+   "kind": "service",
+   "route": null,
+   "legal": null,
+   "money": null,
+   "proof": null,
+   "since": null,
+   "check": null,
+   "fee": false,
+   "shown": false
+  },
+  {
+   "id": "wix-signs",
+   "state": "WI",
+   "entity": [
+    "state_agency"
+   ],
+   "does": "requires",
+   "name": "Bids for signs",
+   "text": "A state agency bids signs over $3,500, not $50,000.",
+   "quote": "bids shall be solicited unless the estimated cost does not exceed $3,500",
+   "cite": "Wis. Stat. 16.75(1)(b)2",
+   "source": {
+    "label": "Wisconsin Statutes, chapter 16, Department of Administration",
+    "url": "https://docs.legis.wisconsin.gov/statutes/statutes/16.pdf",
+    "dated": "Statutes as updated through December 4, 2026",
+    "file": "wi-chapter-16-department-of-administration-statute-including-state-purchasing.pdf"
+   },
+   "status": "confirmed",
+   "amount": {
+    "from": 3500,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "counts": null,
+   "things": [
+    "signs"
+   ],
+   "kind": null,
+   "route": null,
+   "legal": null,
+   "money": null,
+   "proof": null,
+   "since": null,
+   "check": null,
+   "fee": false,
+   "shown": false
+  },
+  {
+   "id": "akx-us",
+   "state": "AK",
+   "entity": [
+    "state_agency"
+   ],
+   "does": "requires",
+   "name": "Services done in the United States",
+   "text": "Work under a state service contract over $50,000 has to be done in the United States, unless the state’s purchasing chief waives it.",
+   "quote": "service contracts above $50,000 be performed in the United States, unless a waiver has been approved by the Chief Procurement Officer",
+   "cite": "AAM 81.015",
+   "source": {
+    "label": "Alaska Administrative Manual, chapter 81, Procurement",
+    "url": "https://doa.alaska.gov/dof/manuals/aam/resource/81.pdf",
+    "dated": "Sections dated 1999 to 2024",
+    "file": "ak-administration-alaska-administrative-manual-chapter-81-procurement.pdf"
+   },
+   "status": "confirmed",
+   "amount": {
+    "from": 50000,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "counts": null,
+   "things": [],
+   "kind": "service",
+   "route": null,
+   "legal": null,
+   "money": null,
+   "proof": null,
+   "since": null,
+   "check": null,
+   "fee": false,
+   "shown": false
+  },
+  {
+   "id": "akx-irb",
+   "state": "AK",
+   "entity": [
+    "state_agency"
+   ],
+   "does": "requires",
+   "name": "Technology review over $25,000",
+   "text": "A state agency finishes the state’s technology investment review before it starts a technology purchase over $25,000.",
+   "quote": "For IT procurements that exceed $25,000, completed Investment Review Board (IRB) review must be received prior to conducting a procurement",
+   "cite": "AAM 81.070",
+   "source": {
+    "label": "Alaska Administrative Manual, chapter 81, Procurement",
+    "url": "https://doa.alaska.gov/dof/manuals/aam/resource/81.pdf",
+    "dated": "Sections dated 1999 to 2024",
+    "file": "ak-administration-alaska-administrative-manual-chapter-81-procurement.pdf"
+   },
+   "status": "confirmed",
+   "amount": {
+    "from": 25000,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "counts": null,
+   "things": [
+    "software",
+    "computers"
+   ],
+   "kind": null,
+   "route": null,
+   "legal": null,
+   "money": null,
+   "proof": null,
+   "since": null,
+   "check": null,
+   "fee": false,
+   "shown": false
+  },
+  {
+   "id": "vtx-micro",
+   "state": "VT",
+   "entity": [
+    "municipality",
+    "county"
+   ],
+   "does": "requires",
+   "name": "Vermont community development grants: up to $10,000",
+   "text": "With this grant’s money, a town can buy without quotes up to $10,000, or $2,000 for building work under federal wage law.",
+   "quote": "Purchases of goods and services that cost up to $10,000 may be awarded without soliciting competitive quotations",
+   "cite": "Procurement Options, 1",
+   "source": {
+    "label": "Vermont Community Development Program, Grants Management Guide, Procurement",
+    "url": "https://outside.vermont.gov/agency/ACCD/ACCD_Web_Docs/CD/VCDP/GMG/CD-VCDP-GMG-Procurement-Chapter.pdf",
+    "dated": "November 2023",
+    "file": "vt-agency-commerce-community-development-community-development-grants-procurement-chapter-for-municipalities.pdf"
+   },
+   "status": "confirmed",
+   "amount": null,
+   "counts": null,
+   "things": [],
+   "kind": null,
+   "route": null,
+   "legal": null,
+   "money": "named",
+   "proof": null,
+   "since": null,
+   "check": "The guide is from November 2023. Ask the state whether its amounts have moved with the federal ones.",
+   "fee": false,
+   "shown": false
+  },
+  {
+   "id": "vtx-quotes",
+   "state": "VT",
+   "entity": [
+    "municipality",
+    "county"
+   ],
+   "does": "requires",
+   "name": "Vermont community development grants: three quotes",
+   "text": "With this grant’s money, a purchase up to $250,000 takes quotes from at least three suppliers, or a note on why fewer.",
+   "quote": "This generally requires getting quotes from at least 3 qualified sources",
+   "cite": "Procurement Options, 2",
+   "source": {
+    "label": "Vermont Community Development Program, Grants Management Guide, Procurement",
+    "url": "https://outside.vermont.gov/agency/ACCD/ACCD_Web_Docs/CD/VCDP/GMG/CD-VCDP-GMG-Procurement-Chapter.pdf",
+    "dated": "November 2023",
+    "file": "vt-agency-commerce-community-development-community-development-grants-procurement-chapter-for-municipalities.pdf"
+   },
+   "status": "confirmed",
+   "amount": {
+    "from": 10000,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "counts": null,
+   "things": [],
+   "kind": null,
+   "route": null,
+   "legal": null,
+   "money": "named",
+   "proof": "The three quotes, or a note that three weren’t available",
+   "since": null,
+   "check": null,
+   "fee": false,
+   "shown": false
+  },
+  {
+   "id": "vtx-notice",
+   "state": "VT",
+   "entity": [
+    "municipality",
+    "county"
+   ],
+   "does": "requires",
+   "name": "Vermont community development grants: 15 days’ notice",
+   "text": "With this grant’s money, a sealed bid is advertised in a newspaper at least 15 days before bids are due.",
+   "quote": "at least 15 days before the bid due date",
+   "cite": "Procurement Options, 3",
+   "source": {
+    "label": "Vermont Community Development Program, Grants Management Guide, Procurement",
+    "url": "https://outside.vermont.gov/agency/ACCD/ACCD_Web_Docs/CD/VCDP/GMG/CD-VCDP-GMG-Procurement-Chapter.pdf",
+    "dated": "November 2023",
+    "file": "vt-agency-commerce-community-development-community-development-grants-procurement-chapter-for-municipalities.pdf"
+   },
+   "status": "confirmed",
+   "amount": {
+    "from": 250000,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "counts": null,
+   "things": [],
+   "kind": null,
+   "route": [
+    "open_market"
+   ],
+   "legal": null,
+   "money": "named",
+   "proof": "The advertisement",
+   "since": null,
+   "check": null,
+   "fee": false,
+   "shown": false
+  },
+  {
+   "id": "vtx-contract",
+   "state": "VT",
+   "entity": [
+    "municipality",
+    "county"
+   ],
+   "does": "requires",
+   "name": "Vermont community development grants: a written contract",
+   "text": "With this grant’s money, every purchase of $1,000 or more has a written contract.",
+   "quote": "There must be written contracts for all purchases with CDBG grant funds except small purchases under $1,000",
+   "cite": "Contracts",
+   "source": {
+    "label": "Vermont Community Development Program, Grants Management Guide, Procurement",
+    "url": "https://outside.vermont.gov/agency/ACCD/ACCD_Web_Docs/CD/VCDP/GMG/CD-VCDP-GMG-Procurement-Chapter.pdf",
+    "dated": "November 2023",
+    "file": "vt-agency-commerce-community-development-community-development-grants-procurement-chapter-for-municipalities.pdf"
+   },
+   "status": "confirmed",
+   "amount": {
+    "from": 1000,
+    "above": false,
+    "to": null,
+    "through": false
+   },
+   "counts": null,
+   "things": [],
+   "kind": null,
+   "route": null,
+   "legal": null,
+   "money": "named",
+   "proof": "The written contract",
+   "since": null,
+   "check": null,
+   "fee": false,
+   "shown": false
+  },
+  {
+   "id": "fhwax-build-bid",
+   "state": null,
+   "entity": null,
+   "does": "requires",
+   "name": "Highway money and competitive bids",
+   "text": "Building work paid with federal highway money goes out to competitive bids, unless the state shows another way costs less or there is an emergency.",
+   "quote": "Actual construction work shall be performed by contract awarded by competitive bidding",
+   "cite": "23 CFR 635.104(a)",
+   "source": {
+    "label": "23 CFR 635, subpart A, 2025 edition",
+    "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title23-vol1/pdf/CFR-2025-title23-vol1-part635-subpartA.pdf",
+    "dated": "2025",
+    "file": "us-23-cfr-635-subpart-highway-construction-contract-procedures-2025.pdf"
+   },
+   "status": "confirmed",
+   "amount": null,
+   "counts": null,
+   "things": [],
+   "kind": "building",
+   "route": [
+    "open_market"
+   ],
+   "legal": null,
+   "money": "named",
+   "proof": null,
+   "since": null,
+   "check": null,
+   "fee": false,
+   "shown": false
+  },
+  {
+   "id": "fhwax-build-notice",
+   "state": null,
+   "entity": null,
+   "does": "requires",
+   "name": "Three weeks to bid on a highway job",
+   "text": "A job paid with federal highway money is advertised for at least 3 weeks before bids are opened.",
+   "quote": "shall be available to bidders a minimum of 3 weeks prior to opening of bids",
+   "cite": "23 CFR 635.112(b)",
+   "source": {
+    "label": "23 CFR 635, subpart A, 2025 edition",
+    "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title23-vol1/pdf/CFR-2025-title23-vol1-part635-subpartA.pdf",
+    "dated": "2025",
+    "file": "us-23-cfr-635-subpart-highway-construction-contract-procedures-2025.pdf"
+   },
+   "status": "confirmed",
+   "amount": null,
+   "counts": null,
+   "things": [],
+   "kind": "building",
+   "route": [
+    "open_market"
+   ],
+   "legal": null,
+   "money": "named",
+   "proof": null,
+   "since": null,
+   "check": "The federal highway office can approve less time.",
+   "fee": false,
+   "shown": false
+  },
+  {
+   "id": "fhwax-build-low",
+   "state": null,
+   "entity": null,
+   "does": "requires",
+   "name": "The lowest bid on a highway job",
+   "text": "A contract paid with federal highway money goes to the lowest bid from a responsible bidder.",
+   "quote": "Federal-aid contracts shall be awarded only on the basis of the lowest responsive bid",
+   "cite": "23 CFR 635.114(a)",
+   "source": {
+    "label": "23 CFR 635, subpart A, 2025 edition",
+    "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title23-vol1/pdf/CFR-2025-title23-vol1-part635-subpartA.pdf",
+    "dated": "2025",
+    "file": "us-23-cfr-635-subpart-highway-construction-contract-procedures-2025.pdf"
+   },
+   "status": "confirmed",
+   "amount": null,
+   "counts": null,
+   "things": [],
+   "kind": "building",
+   "route": [
+    "open_market"
+   ],
+   "legal": null,
+   "money": "named",
+   "proof": null,
+   "since": null,
+   "check": null,
+   "fee": false,
+   "shown": false
+  },
+  {
+   "id": "fhwax-build-negotiate",
+   "state": null,
+   "entity": null,
+   "does": "forbids",
+   "name": "No bargaining after highway bids open",
+   "text": "On a job paid with federal highway money, nobody can negotiate with bidders between opening the bids and the award.",
+   "quote": "before the award of the contract shall not be permitted",
+   "cite": "23 CFR 635.113(a)",
+   "source": {
+    "label": "23 CFR 635, subpart A, 2025 edition",
+    "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title23-vol1/pdf/CFR-2025-title23-vol1-part635-subpartA.pdf",
+    "dated": "2025",
+    "file": "us-23-cfr-635-subpart-highway-construction-contract-procedures-2025.pdf"
+   },
+   "status": "confirmed",
+   "amount": null,
+   "counts": null,
+   "things": [],
+   "kind": "building",
+   "route": [
+    "open_market"
+   ],
+   "legal": null,
+   "money": "named",
+   "proof": null,
+   "since": null,
+   "check": null,
+   "fee": false,
+   "shown": false
+  },
+  {
+   "id": "fhwax-build-own",
+   "state": null,
+   "entity": null,
+   "does": "requires",
+   "name": "A contractor’s own share of a highway job",
+   "text": "The main contractor on a job paid with federal highway money does at least 30% of the work itself.",
+   "quote": "This percentage shall be not less than 30 percent of the total original contract price",
+   "cite": "23 CFR 635.116(a)",
+   "source": {
+    "label": "23 CFR 635, subpart A, 2025 edition",
+    "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title23-vol1/pdf/CFR-2025-title23-vol1-part635-subpartA.pdf",
+    "dated": "2025",
+    "file": "us-23-cfr-635-subpart-highway-construction-contract-procedures-2025.pdf"
+   },
+   "status": "confirmed",
+   "amount": null,
+   "counts": null,
+   "things": [],
+   "kind": "building",
+   "route": null,
+   "legal": null,
+   "money": "named",
+   "proof": null,
+   "since": null,
+   "check": null,
+   "fee": false,
+   "shown": false
+  },
+  {
+   "id": "fhwax-build-hiring",
+   "state": null,
+   "entity": null,
+   "does": "forbids",
+   "name": "No local hiring rule on highway jobs that shuts out other states",
+   "text": "A state can’t set a rule on a federal highway job that works against hiring people from another state.",
+   "quote": "which will operate to discriminate against the employment of labor from any other State",
+   "cite": "23 CFR 635.117(b)",
+   "source": {
+    "label": "23 CFR 635, subpart A, 2025 edition",
+    "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title23-vol1/pdf/CFR-2025-title23-vol1-part635-subpartA.pdf",
+    "dated": "2025",
+    "file": "us-23-cfr-635-subpart-highway-construction-contract-procedures-2025.pdf"
+   },
+   "status": "confirmed",
+   "amount": null,
+   "counts": null,
+   "things": [],
+   "kind": "building",
+   "route": null,
+   "legal": null,
+   "money": "named",
+   "proof": null,
+   "since": null,
+   "check": null,
+   "fee": false,
+   "shown": false
+  },
+  {
+   "id": "hudx-tribal",
+   "state": null,
+   "entity": [
+    "tribal"
+   ],
+   "does": "adds",
+   "name": "Tribal housing money and small purchases",
+   "text": "With a HUD tribal housing grant, a tribe can buy without quotes up to $15,000. It can certify a higher line each year, up to $50,000.",
+   "quote": "A Tribe or TDHE may self-certify a higher micro-purchase threshold up to $50,000",
+   "cite": "Notice PIH 2026-08",
+   "source": {
+    "label": "HUD, Notice PIH 2026-08",
+    "url": "https://www.hud.gov/sites/default/files/hudclips/documents/PIH-2026-08.pdf",
+    "dated": "2026",
+    "file": "us-hud-notice-pih-2026-08-procurement-thresholds-for-tribal.pdf"
+   },
+   "status": "confirmed",
+   "amount": null,
+   "counts": null,
+   "things": [],
+   "kind": null,
+   "route": null,
+   "legal": null,
+   "money": "named",
+   "proof": null,
+   "since": null,
+   "check": "Above $50,000, HUD has to approve the line in writing.",
+   "fee": false,
+   "shown": false
+  },
+  {
+   "id": "nyx-sch-works",
+   "state": "NY",
+   "entity": [
+    "school_district"
+   ],
+   "does": "forbids",
+   "name": "No piggybacking for school building work",
+   "text": "After a 2026 appeals court ruling, a New York school district can’t use another government’s contract for public works or construction. It still can for goods, and for services to install or repair them.",
+   "quote": "may no longer be utilized for future public works contracts, construction projects, or building infrastructure improvements",
+   "cite": "Memorandum of July 17, 2026, on General Municipal Law § 103(16)",
+   "source": {
+    "label": "New York State Education Department, memorandum on piggybacking for public works",
+    "url": "https://www.nysed.gov/sites/default/files/piggybacking-memorandum-7-17-2026.pdf",
+    "dated": "July 17, 2026",
+    "file": "ny-state-education-department-piggybacking-memorandum-for-school-districts-july-2026.pdf"
+   },
+   "status": "confirmed",
+   "amount": null,
+   "counts": null,
+   "things": [],
+   "kind": "building",
+   "route": [
+    "coop"
+   ],
+   "legal": null,
+   "money": null,
+   "proof": null,
+   "since": null,
+   "check": null,
+   "fee": false,
+   "shown": true
+  },
+  {
+   "id": "arx-legislature",
+   "state": "AR",
+   "entity": [
+    "state_agency"
+   ],
+   "does": "requires",
+   "name": "The legislature sees large service contracts",
+   "text": "A state agency’s service contract of $50,000 or more in a year, or $350,000 in all, goes to the legislature’s council or budget committee before it is signed.",
+   "quote": "if the contract amount is fifty thousand dollars ($50,000) or more in any one (1) year of the contract’s term",
+   "cite": "19 CAR § 1-113(a)",
+   "source": {
+    "label": "Arkansas Office of State Procurement rules, 19 CAR part 1",
+    "url": "https://sas.arkansas.gov/wp-content/uploads/FINAL.-Procurement-19CARpt.1-OSP.pdf",
+    "dated": "2026",
+    "file": "ar-state-procurement-office-of-state-procurement-rules-19-car-part-2026.pdf"
+   },
+   "status": "confirmed",
+   "amount": {
+    "from": 50000,
+    "above": false,
+    "to": null,
+    "through": false
+   },
+   "counts": null,
+   "things": [],
+   "kind": "service",
+   "route": null,
+   "legal": null,
+   "money": null,
+   "proof": null,
+   "since": null,
+   "check": null,
+   "fee": false,
+   "shown": false
+  },
+  {
+   "id": "arx-lawyer",
+   "state": "AR",
+   "entity": [
+    "state_agency"
+   ],
+   "does": "requires",
+   "name": "A lawyer reads contracts of $75,000 or more",
+   "text": "A state lawyer reviews a state agency’s contract before it is signed when it can cost $75,000 or more in a year.",
+   "quote": "be reviewed by any attorney employed by the state",
+   "cite": "19 CAR § 1-209(a)(1)",
+   "source": {
+    "label": "Arkansas Office of State Procurement rules, 19 CAR part 1",
+    "url": "https://sas.arkansas.gov/wp-content/uploads/FINAL.-Procurement-19CARpt.1-OSP.pdf",
+    "dated": "2026",
+    "file": "ar-state-procurement-office-of-state-procurement-rules-19-car-part-2026.pdf"
+   },
+   "status": "confirmed",
+   "amount": {
+    "from": 75000,
+    "above": false,
+    "to": null,
+    "through": false
+   },
+   "counts": null,
+   "things": [],
+   "kind": null,
+   "route": null,
+   "legal": null,
+   "money": null,
+   "proof": null,
+   "since": null,
+   "check": null,
+   "fee": false,
+   "shown": false
+  },
+  {
+   "id": "ksx-notice",
+   "state": "KS",
+   "entity": [
+    "state_agency"
+   ],
+   "does": "requires",
+   "name": "A public notice before a big purchase without bids",
+   "text": "Before a state agency spends more than $100,000 without a competitive bid, the state posts a notice online for at least seven days.",
+   "quote": "first posts an on-line notice of the proposed purchase or contract at least seven days before the purchase or contract is awarded",
+   "cite": "K.S.A. 75-3739(a)(7), as the manual quotes it",
+   "source": {
+    "label": "Kansas Department of Administration, prior authorization training manual",
+    "url": "https://admin.ks.gov/media/cms/Prior_Authorizations_Training_Manual_817a22634944a.pdf",
+    "dated": "No date on it",
+    "file": "ks-administration-prior-authorization-training-manual-for-non-competitive-procurements.pdf"
+   },
+   "status": "confirmed",
+   "amount": {
+    "from": 100000,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "counts": null,
+   "things": [],
+   "kind": null,
+   "route": null,
+   "legal": null,
+   "money": null,
+   "proof": null,
+   "since": null,
+   "check": null,
+   "fee": false,
+   "shown": false
+  },
+  {
+   "id": "mex-committee",
+   "state": "ME",
+   "entity": [
+    "state_agency"
+   ],
+   "does": "requires",
+   "name": "A committee reviews services of $1,000,000 or more",
+   "text": "Maine’s procurement review committee looks at a state agency’s service purchase of $1,000,000 or more before it asks for proposals or signs.",
+   "quote": "shall submit a request for review to the chair of the committee",
+   "cite": "5 M.R.S. § 1824-B(4)",
+   "source": {
+    "label": "Maine Revised Statutes, title 5, chapter 155",
+    "url": "https://www.legislature.maine.gov/statutes/5/title5ch155.pdf",
+    "dated": "Section added 2021, chapter 332",
+    "file": "me-title-5-ch-155-state-purchases-law.pdf"
+   },
+   "status": "confirmed",
+   "amount": {
+    "from": 1000000,
+    "above": false,
+    "to": null,
+    "through": false
+   },
+   "counts": null,
+   "things": [],
+   "kind": "service",
+   "route": null,
+   "legal": null,
+   "money": null,
+   "proof": null,
+   "since": null,
+   "check": null,
+   "fee": false,
+   "shown": false
+  },
+  {
+   "id": "idx-notice",
+   "state": "ID",
+   "entity": [
+    "state_agency"
+   ],
+   "does": "requires",
+   "name": "Thirty days’ notice of a very large deal",
+   "text": "An Idaho state agency gives public notice at least 30 days before it approves an agreement worth more than $25,000,000.",
+   "quote": "no less than thirty (30) days prior to such agreement being approved",
+   "cite": "Idaho Code 67-9234(1)",
+   "source": {
+    "label": "Idaho Code, title 67, chapter 92, State Procurement Act",
+    "url": "https://legislature.idaho.gov/wp-content/uploads/statutesrules/idstat/Title67/T67CH92.pdf",
+    "dated": "Amended 2026",
+    "file": "id-code-title-67-chapter-state-procurement-act.pdf"
+   },
+   "status": "confirmed",
+   "amount": {
+    "from": 25000000,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "counts": null,
+   "things": [],
+   "kind": null,
+   "route": null,
+   "legal": null,
+   "money": null,
+   "proof": null,
+   "since": null,
+   "check": null,
+   "fee": false,
+   "shown": false
+  },
+  {
+   "id": "gax-notice",
+   "state": "GA",
+   "entity": [
+    "state_agency"
+   ],
+   "does": "requires",
+   "name": "How long a Georgia state bid is posted",
+   "text": "A state agency posts a sole source notice for at least five business days from $25,000, and for 15 days from $250,000.",
+   "quote": "the notice is to be posted for a minimum of five (5) business days",
+   "cite": "Georgia Procurement Manual, Table 2.6",
+   "source": {
+    "label": "Georgia Procurement Manual, version 12",
+    "url": "https://doas.ga.gov/sites/default/files/2026-02/Georgia%20Procurement%20Manual%20V12%20February%202026.pdf",
+    "dated": "February 2026",
+    "file": "ga-administrative-services-georgia-procurement-manual-version-12-2026.pdf"
+   },
+   "status": "confirmed",
+   "amount": {
+    "from": 25000,
+    "above": false,
+    "to": null,
+    "through": false
+   },
+   "counts": null,
+   "things": [],
+   "kind": null,
+   "route": null,
+   "legal": null,
+   "money": null,
+   "proof": null,
+   "since": null,
+   "check": null,
+   "fee": false,
+   "shown": false
+  },
+  {
+   "id": "wix-cba-code",
+   "state": "WI",
+   "entity": [
+    "state_agency"
+   ],
+   "does": "requires",
+   "name": "A cost comparison for services over $25,000",
+   "text": "The state’s administrative code has an agency compare the cost of a service over $25,000 a year with having state employees do it.",
+   "quote": "A uniform cost-benefit analysis shall be completed by a contracting agency",
+   "cite": "Wis. Admin. Code Adm 10",
+   "source": {
+    "label": "Wisconsin Administrative Code, Adm 10",
+    "url": "https://docs.legis.wisconsin.gov/code/admin_code/adm/10.pdf",
+    "dated": "Register December 2006",
+    "file": "wi-administrative-code-adm-10-contractual-services-procurement-rules.pdf"
+   },
+   "status": "confirmed",
+   "amount": {
+    "from": 25000,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "counts": null,
+   "things": [],
+   "kind": "service",
+   "route": null,
+   "legal": null,
+   "money": null,
+   "proof": null,
+   "since": null,
+   "check": "The state’s 2026 desk guide says $50,000 a year.",
+   "fee": false,
+   "shown": false
   }
  ]
 }

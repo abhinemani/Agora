@@ -80,8 +80,8 @@ export default async function StatePage({ params, searchParams }: Props) {
           <h2 className={h2}>Pick the city or county</h2>
           <p className="mt-1 max-w-[62ch] text-body-sm text-base-darker">Its own rules decide more than state law does. Each page says what Agora read and what it couldn't.</p>
           {metros.map((m) => (
-            <div key={m} className="mt-4">
-              <h3 className="eyebrow text-base-darker">{m} area</h3>
+            <div key={m ?? "elsewhere"} className="mt-4">
+              <h3 className="eyebrow text-base-darker">{m ? `${m} area` : "Elsewhere in the state"}</h3>
               <ul className="mt-2 grid gap-3 sm:grid-cols-2">
                 {govs
                   .filter((g) => g.metro === m)

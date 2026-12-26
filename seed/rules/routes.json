@@ -205,6 +205,276 @@
    "asks": null
   },
   {
+   "id": "aks-small",
+   "state": "AK",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "small",
+   "name": "State agency purchases up to $25,000",
+   "covers": "A state agency can use any fair and reasonable way to buy at $25,000 or less.",
+   "things": [],
+   "min": null,
+   "max": 25000,
+   "only": null,
+   "conditions": [
+    {
+     "text": "It asks an Alaska supplier first.",
+     "quote": "The minimum number of quotations or proposals must be sought from Alaskan vendors prior to soliciting any non-Alaskan vendors",
+     "cite": "AAM 81.220"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Reasonable and adequate $ 25,000 or less",
+   "cite": "AAM 81.020",
+   "source": {
+    "label": "Alaska Administrative Manual, chapter 81, Procurement",
+    "url": "https://doa.alaska.gov/dof/manuals/aam/resource/81.pdf",
+    "dated": "Sections dated 1999 to 2024"
+   },
+   "asks": "The state’s regulations in Agora are the 2014 copy, which put this line at $10,000. The state’s 2024 matrix and its manual both say $25,000."
+  },
+  {
+   "id": "aks-verbal",
+   "state": "AK",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "small",
+   "name": "State agency purchases to $50,000, on three quotes",
+   "covers": "Over $25,000 and up to $50,000, a state agency asks at least three suppliers, by phone or in writing.",
+   "things": [],
+   "min": 25000,
+   "max": 50000,
+   "only": null,
+   "conditions": [
+    {
+     "text": "It asks Alaska suppliers first.",
+     "quote": "The minimum number of quotations or proposals must be sought from Alaskan vendors prior to soliciting any non-Alaskan vendors",
+     "cite": "AAM 81.220"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "$25,001 to $50,000",
+   "cite": "AAM 81.020",
+   "source": {
+    "label": "Alaska Administrative Manual, chapter 81, Procurement",
+    "url": "https://doa.alaska.gov/dof/manuals/aam/resource/81.pdf",
+    "dated": "Sections dated 1999 to 2024"
+   },
+   "asks": null
+  },
+  {
+   "id": "aks-written",
+   "state": "AK",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "small",
+   "name": "State agency purchases to $100,000, on three written quotes",
+   "covers": "Over $50,000 and up to $100,000, a state agency gets written quotes from at least three suppliers.",
+   "things": [],
+   "min": 50000,
+   "max": 100000,
+   "only": null,
+   "conditions": [
+    {
+     "text": "It asks Alaska suppliers first.",
+     "quote": "The minimum number of quotations or proposals must be sought from Alaskan vendors prior to soliciting any non-Alaskan vendors",
+     "cite": "AAM 81.220"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [
+    {
+     "text": "A written notice of award to everyone who quoted",
+     "quote": "A written notice of award is required for small procurements above $50,000.",
+     "cite": "AAM 81.200"
+    }
+   ],
+   "quote": "Agencies must seek written quotations for procurements that exceed $50,000.",
+   "cite": "AAM 81.240",
+   "source": {
+    "label": "Alaska Administrative Manual, chapter 81, Procurement",
+    "url": "https://doa.alaska.gov/dof/manuals/aam/resource/81.pdf",
+    "dated": "Sections dated 1999 to 2024"
+   },
+   "asks": null
+  },
+  {
+   "id": "aks-contracts",
+   "state": "AK",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "state",
+   "name": "Statewide contracts",
+   "covers": "A state agency can order from a statewide contract without any other buying step.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "Where a contract is mandatory, the agency has to use it.",
+     "quote": "Purchases are required to be made from mandatory contracts, no exceptions.",
+     "cite": "AAM 81.040"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "you may purchase according to the terms of the contract without additional purchasing activity",
+   "cite": "AAM 81.040",
+   "source": {
+    "label": "Alaska Administrative Manual, chapter 81, Procurement",
+    "url": "https://doa.alaska.gov/dof/manuals/aam/resource/81.pdf",
+    "dated": "Sections dated 1999 to 2024"
+   },
+   "asks": null
+  },
+  {
+   "id": "aks-coop",
+   "state": "AK",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "coop",
+   "name": "Goods and services shared between governments",
+   "covers": "A state agency needs no quotes or bids for what it buys from or shares with another public agency.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "A joint contract with a private supplier needs the state purchasing office’s approval first.",
+     "quote": "prior approval from the Office of Procurement and Property Management must be obtained",
+     "cite": "AAM 81.060"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "Competitive quotes, bids, or proposals are not required for goods or services acquired from or shared by agencies under AS 36.30.700-730.",
+   "cite": "AAM 81.060",
+   "source": {
+    "label": "Alaska Administrative Manual, chapter 81, Procurement",
+    "url": "https://doa.alaska.gov/dof/manuals/aam/resource/81.pdf",
+    "dated": "Sections dated 1999 to 2024"
+   },
+   "asks": null
+  },
+  {
+   "id": "aks-employment",
+   "state": "AK",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "preference",
+   "name": "Certified employment programs",
+   "covers": "A state agency can buy straight from a certified employment program or an accredited youth program.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "It meets the state’s needs at a reasonable cost.",
+     "quote": "the price represents a reasonable cost",
+     "cite": "AAM 81.055"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "agencies may purchase directly from certified employment programs or accredited youth education and employment programs",
+   "cite": "AAM 81.055",
+   "source": {
+    "label": "Alaska Administrative Manual, chapter 81, Procurement",
+    "url": "https://doa.alaska.gov/dof/manuals/aam/resource/81.pdf",
+    "dated": "Sections dated 1999 to 2024"
+   },
+   "asks": null
+  },
+  {
+   "id": "aks-single",
+   "state": "AK",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "sole_source",
+   "name": "Only one supplier for a state agency",
+   "covers": "A state agency can buy from one supplier when it proves that competing would be impractical or against the public interest.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "The commissioner or a designee at $100,000 or less, and the chief procurement officer above that.",
+    "quote": "Commissioner or Commissioner’s designee",
+    "cite": "AAM 81.500"
+   },
+   "papers": [
+    {
+     "text": "A request with the facts that prove it",
+     "quote": "The RAP must contain findings of fact that support by clear and convincing evidence",
+     "cite": "AAM 81.530"
+    }
+   ],
+   "quote": "award of a single source contract is in the state’s best interest",
+   "cite": "AAM 81.530",
+   "source": {
+    "label": "Alaska Administrative Manual, chapter 81, Procurement",
+    "url": "https://doa.alaska.gov/dof/manuals/aam/resource/81.pdf",
+    "dated": "Sections dated 1999 to 2024"
+   },
+   "asks": null
+  },
+  {
+   "id": "aks-emergency",
+   "state": "AK",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "emergency",
+   "name": "State agency emergencies",
+   "covers": "A state agency can buy at once to prevent loss of life, damage to property or a threat to public health or safety.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "Only what the emergency calls for.",
+     "quote": "Emergency procurements are limited to the procurements necessary to meet the emergency.",
+     "cite": "AAM 81.510"
+    }
+   ],
+   "approver": {
+    "text": "The chief procurement officer, in writing, before the purchase.",
+    "quote": "you must obtain a written determination of emergency from the Chief Procurement Officer",
+    "cite": "AAM 81.510"
+   },
+   "papers": [],
+   "quote": "Emergency conditions exist when a timely decision is required to prevent loss of life or damage to property, or to mitigate an imminent threat to public health, welfare, or safety.",
+   "cite": "AAM 81.510",
+   "source": {
+    "label": "Alaska Administrative Manual, chapter 81, Procurement",
+    "url": "https://doa.alaska.gov/dof/manuals/aam/resource/81.pdf",
+    "dated": "Sections dated 1999 to 2024"
+   },
+   "asks": null
+  },
+  {
    "id": "al-small",
    "state": "AL",
    "gov": null,
@@ -1423,6 +1693,70 @@
     "dated": "Read December 26, 2026"
    },
    "how": "official",
+   "asks": null
+  },
+  {
+   "id": "als-small",
+   "state": "AL",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "small",
+   "name": "State agency purchases under $5,000",
+   "covers": "Under $5,000, a state agency buys by its own written procedures.",
+   "things": [],
+   "min": null,
+   "max": 4999.99,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "Not when a current state contract has it.",
+     "quote": "Supplies or services which may be obtained under current State contracts shall be procured under such agreements",
+     "cite": "Ala. Admin. Code 355-4-3-.05(3)(b)"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "shall adopt operational procedures for making small purchases of less than $5,000",
+   "cite": "Ala. Admin. Code 355-4-3-.05(6)",
+   "source": {
+    "label": "Alabama Department of Finance, state procurement rules, chapter 355-4-3",
+    "url": "https://admincode.alaleg.gov/api/chapter/355-4-3",
+    "dated": "Revised May 15, 2026"
+   },
+   "asks": null
+  },
+  {
+   "id": "als-quotes",
+   "state": "AL",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "small",
+   "name": "State agency purchases from $5,000 to $25,000, on three quotes",
+   "covers": "From $5,000 to just under $25,000, a state agency asks at least three businesses for written quotes.",
+   "things": [],
+   "min": 4999.99,
+   "max": 24999.99,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "Not when a current state contract has it.",
+     "quote": "Supplies or services which may be obtained under current State contracts shall be procured under such agreements",
+     "cite": "Ala. Admin. Code 355-4-3-.05(3)(b)"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "no less than three businesses shall be solicited to submit written quotations",
+   "cite": "Ala. Admin. Code 355-4-3-.05(4)(a)",
+   "source": {
+    "label": "Alabama Department of Finance, state procurement rules, chapter 355-4-3",
+    "url": "https://admincode.alaleg.gov/api/chapter/355-4-3",
+    "dated": "Revised May 15, 2026"
+   },
    "asks": null
   },
   {
@@ -3449,6 +3783,96 @@
     "dated": "2021 regular session, changed by Act 107 of 2025"
    },
    "how": "official",
+   "asks": null
+  },
+  {
+   "id": "ars-small",
+   "state": "AR",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "small",
+   "name": "State agency purchases up to $20,000",
+   "covers": "A state agency can place a small order, with no bids, up to $20,000.",
+   "things": [],
+   "min": null,
+   "max": 20000,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Small orders (SO) Up to $20,000",
+   "cite": "Procurement thresholds, page 1",
+   "source": {
+    "label": "Arkansas Office of State Procurement, procurement thresholds",
+    "url": "https://sas.arkansas.gov/wp-content/uploads/Procurement-Thresholds-070725.pdf",
+    "dated": "July 7, 2025"
+   },
+   "asks": null
+  },
+  {
+   "id": "ars-quotes",
+   "state": "AR",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "small",
+   "name": "State agency purchases to $75,000, on quote bids",
+   "covers": "Over $20,000 and up to $75,000, a state agency asks for quote bids instead of sealed bids.",
+   "things": [],
+   "min": 20000,
+   "max": 75000,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Competitive Bids required (Quote Bids) Over $20,000 up to $75,000",
+   "cite": "Procurement thresholds, page 1",
+   "source": {
+    "label": "Arkansas Office of State Procurement, procurement thresholds",
+    "url": "https://sas.arkansas.gov/wp-content/uploads/Procurement-Thresholds-070725.pdf",
+    "dated": "July 7, 2025"
+   },
+   "asks": null
+  },
+  {
+   "id": "ars-coop",
+   "state": "AR",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "coop",
+   "name": "Co-op contracts the state has approved",
+   "covers": "A state agency can use a co-op’s contract once the state’s procurement office has approved that contract.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "The director of state procurement approves it first.",
+     "quote": "must be approved by the OSP Director prior to being entered into by a state public procurement unit",
+     "cite": "Cooperative procurement policy, on 19 CAR § 1-801"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [
+    {
+     "text": "A written case that it costs less, with the comparison behind it",
+     "quote": "must include a verifiable economic justification as to why using the cooperative purchasing agreement is more cost effective",
+     "cite": "Cooperative procurement policy"
+    }
+   ],
+   "quote": "Only the contracts listed on the OSP website have been approved as statewide contracts.",
+   "cite": "Cooperative procurement policy",
+   "source": {
+    "label": "Arkansas Office of State Procurement, cooperative procurement policy",
+    "url": "https://sas.arkansas.gov/wp-content/uploads/OSP-Policy-Cooperative-Procurements-081925.pdf",
+    "dated": "August 19, 2025"
+   },
    "asks": null
   },
   {
@@ -21758,6 +22182,133 @@
    "asks": null
   },
   {
+   "id": "cts-minor",
+   "state": "CT",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "small",
+   "name": "One-time purchases up to $25,000",
+   "covers": "A state agency can make a one-time purchase of $25,000 or less without quotes when the work is done within a year.",
+   "things": [],
+   "min": null,
+   "max": 25000,
+   "only": "Only a one-time purchase finished within a year",
+   "conditions": [],
+   "limits": [
+    {
+     "text": "Not when a state contract already covers it.",
+     "quote": "the Agency must purchase under the existing DAS contract",
+     "cite": "General Letter 71, 2(a)"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "may be made directly between an executive branch agency and provider without obtaining quotations or bids",
+   "cite": "General Letter 71, 3(a)(i)",
+   "source": {
+    "label": "Connecticut Department of Administrative Services, General Letter 71",
+    "url": "https://portal.ct.gov/das/-/media/das/procurement-services/contracting/gl71-2025/gl71-current.pdf?rev=879b8fef4e8f45dfaa813cef799e92d5",
+    "dated": "July 22, 2025"
+   },
+   "asks": null
+  },
+  {
+   "id": "cts-quotes",
+   "state": "CT",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "small",
+   "name": "State agency purchases up to $100,000, on three quotes",
+   "covers": "A state agency can run its own purchase of $100,000 or less, with at least three written quotes or bids.",
+   "things": [],
+   "min": null,
+   "max": 100000,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "Not when a state contract already covers it.",
+     "quote": "the Agency must purchase under the existing DAS contract",
+     "cite": "General Letter 71, 2(a)"
+    },
+    {
+     "text": "Technology needs the state technology office’s approval first.",
+     "quote": "Agency IT purchases require prior BITS approval",
+     "cite": "General Letter 71, 4(d)"
+    }
+   ],
+   "approver": null,
+   "papers": [
+    {
+     "text": "The request and quotes, posted on the state’s contracting portal",
+     "quote": "Bids must be posted on the State Contracting Portal",
+     "cite": "General Letter 71, 4(b)"
+    }
+   ],
+   "quote": "based upon at least 3 written quotations or bids from",
+   "cite": "General Letter 71, 3(b)",
+   "source": {
+    "label": "Connecticut Department of Administrative Services, General Letter 71",
+    "url": "https://portal.ct.gov/das/-/media/das/procurement-services/contracting/gl71-2025/gl71-current.pdf?rev=879b8fef4e8f45dfaa813cef799e92d5",
+    "dated": "July 22, 2025"
+   },
+   "asks": null
+  },
+  {
+   "id": "cts-contract",
+   "state": "CT",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "state",
+   "name": "State contracts",
+   "covers": "A state agency orders from the state’s own contract where there is one.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "If there is an existing DAS contract for the agency’s desired goods and/or service, the Agency must purchase under the existing DAS contract.",
+   "cite": "General Letter 71, 2(a)",
+   "source": {
+    "label": "Connecticut Department of Administrative Services, General Letter 71",
+    "url": "https://portal.ct.gov/das/-/media/das/procurement-services/contracting/gl71-2025/gl71-current.pdf?rev=879b8fef4e8f45dfaa813cef799e92d5",
+    "dated": "July 22, 2025"
+   },
+   "asks": null
+  },
+  {
+   "id": "cts-emergency",
+   "state": "CT",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "emergency",
+   "name": "State agency emergencies, up to $25,000",
+   "covers": "A state agency can make an emergency purchase of $25,000 or less without quotes.",
+   "things": [],
+   "min": null,
+   "max": 25000,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Minor nonrecurring or emergency purchases of $25,000 or less may be made directly",
+   "cite": "General Letter 71, 3(a)(i)",
+   "source": {
+    "label": "Connecticut Department of Administrative Services, General Letter 71",
+    "url": "https://portal.ct.gov/das/-/media/das/procurement-services/contracting/gl71-2025/gl71-current.pdf?rev=879b8fef4e8f45dfaa813cef799e92d5",
+    "dated": "July 22, 2025"
+   },
+   "asks": null
+  },
+  {
    "id": "wdc-small",
    "state": "DC",
    "gov": null,
@@ -24973,6 +25524,69 @@
    "asks": "The board’s own policy can ask for bids or quotes at a lower price."
   },
   {
+   "id": "gas-small",
+   "state": "GA",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "small",
+   "name": "State agency purchases under $25,000",
+   "covers": "A state agency can buy without bids under $25,000, though the state suggests comparing three suppliers.",
+   "things": [],
+   "min": null,
+   "max": 24999.99,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "It has to check the state’s own contracts first, in a set order.",
+     "quote": "Compliance with the order of precedence is mandatory",
+     "cite": "Georgia Procurement Manual 1.3"
+    },
+    {
+     "text": "A purchase can’t be split to get under the line.",
+     "quote": "may not split reasonably foreseeable or related purchases into two or more transactions",
+     "cite": "Georgia Procurement Manual 1.3.4.5.2"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "Although competition is not required for purchases less than $25,000",
+   "cite": "Georgia Procurement Manual 1.3.4.5.3",
+   "source": {
+    "label": "Georgia Procurement Manual, version 12",
+    "url": "https://doas.ga.gov/sites/default/files/2026-02/Georgia%20Procurement%20Manual%20V12%20February%202026.pdf",
+    "dated": "February 2026"
+   },
+   "asks": null
+  },
+  {
+   "id": "gas-sole",
+   "state": "GA",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "sole_source",
+   "name": "Only one supplier for a state agency",
+   "covers": "At $25,000 or more, a state agency can buy from the only supplier when it shows why open competition won’t work.",
+   "things": [],
+   "min": 24999.99,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "sole source purchases are prohibited unless the state entity establishes justification why the needed goods or services should not be procured through open competition",
+   "cite": "Georgia Procurement Manual 2.3.2.1",
+   "source": {
+    "label": "Georgia Procurement Manual, version 12",
+    "url": "https://doas.ga.gov/sites/default/files/2026-02/Georgia%20Procurement%20Manual%20V12%20February%202026.pdf",
+    "dated": "February 2026"
+   },
+   "asks": null
+  },
+  {
    "id": "hi-small-goods",
    "state": "HI",
    "gov": null,
@@ -26335,6 +26949,125 @@
     "dated": "Read December 26, 2026"
    },
    "how": "official",
+   "asks": null
+  },
+  {
+   "id": "his-small",
+   "state": "HI",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "small",
+   "name": "State agency purchases under $5,000",
+   "covers": "Under $5,000, a state agency buys with whatever competition is reasonable.",
+   "things": [],
+   "min": null,
+   "max": 4999.99,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Adequate and reasonable competition",
+   "cite": "Small purchases guide, page 1",
+   "source": {
+    "label": "Hawaii State Procurement Office, small purchases quick reference guide",
+    "url": "https://spo.hawaii.gov/wp-content/uploads/2021/01/HI-SPO-120_QRG_Small_Purchases_Method_of_Procurement.pdf",
+    "dated": "January 2021"
+   },
+   "asks": null
+  },
+  {
+   "id": "his-quotes",
+   "state": "HI",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "small",
+   "name": "State agency purchases from $5,000 to $15,000, on three quotes",
+   "covers": "From $5,000 to just under $15,000, a state agency gets three quotes.",
+   "things": [],
+   "min": 4999.99,
+   "max": 14999.99,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [
+    {
+     "text": "A record of the quotes on form SPO-010",
+     "quote": "Document the offers received on form SPO-010, Part B",
+     "cite": "Small purchases guide, page 1"
+    }
+   ],
+   "quote": "Obtain a minimum of three quotations (i.e. phone, fax, e-mail, etc.)",
+   "cite": "Small purchases guide, page 1",
+   "source": {
+    "label": "Hawaii State Procurement Office, small purchases quick reference guide",
+    "url": "https://spo.hawaii.gov/wp-content/uploads/2021/01/HI-SPO-120_QRG_Small_Purchases_Method_of_Procurement.pdf",
+    "dated": "January 2021"
+   },
+   "asks": null
+  },
+  {
+   "id": "his-online",
+   "state": "HI",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "small",
+   "name": "State agency purchases from $15,000 to $100,000, online",
+   "covers": "From $15,000 to just under $100,000, a state agency asks for quotes on the state’s electronic procurement system.",
+   "things": [],
+   "min": 14999.99,
+   "max": 99999.99,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Procurement conducted on the electronic procurement system",
+   "cite": "Small purchases guide, page 2",
+   "source": {
+    "label": "Hawaii State Procurement Office, small purchases quick reference guide",
+    "url": "https://spo.hawaii.gov/wp-content/uploads/2021/01/HI-SPO-120_QRG_Small_Purchases_Method_of_Procurement.pdf",
+    "dated": "January 2021"
+   },
+   "asks": null
+  },
+  {
+   "id": "his-works",
+   "state": "HI",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "small",
+   "name": "State agency building work from $15,000 to $250,000, online",
+   "covers": "From $15,000 to just under $250,000, a state agency asks for building work quotes on the state’s electronic procurement system.",
+   "things": [
+    "construction",
+    "building work"
+   ],
+   "min": 14999.99,
+   "max": 249999.99,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [
+    {
+     "text": "Performance and payment bonds above $50,000",
+     "quote": "Performance and payment bonds required for construction contracts",
+     "cite": "Small purchases guide, page 2"
+    }
+   ],
+   "quote": "Procurement conducted on the electronic procurement system",
+   "cite": "Small purchases guide, page 2",
+   "source": {
+    "label": "Hawaii State Procurement Office, small purchases quick reference guide",
+    "url": "https://spo.hawaii.gov/wp-content/uploads/2021/01/HI-SPO-120_QRG_Small_Purchases_Method_of_Procurement.pdf",
+    "dated": "January 2021"
+   },
    "asks": null
   },
   {
@@ -27703,6 +28436,128 @@
    "asks": "The state can adjust these figures every other year under Iowa Code 314.1B, so check the ones in effect now."
   },
   {
+   "id": "ias-small",
+   "state": "IA",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "small",
+   "name": "State agency goods up to $15,000",
+   "covers": "A state agency can buy goods costing $15,000 or less without competition.",
+   "things": [],
+   "min": null,
+   "max": 15000,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "This is for goods that aren’t on a state master agreement.",
+     "quote": "non-master agreement goods",
+     "cite": "11 IAC 117.15(1)"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "An agency may procure non-master agreement goods costing not greater than $15,000 without competition.",
+   "cite": "11 IAC 117.15(1)",
+   "source": {
+    "label": "Iowa Administrative Code 11, chapter 117",
+    "url": "https://www.legis.iowa.gov/docs/iac/chapter/11.117.pdf",
+    "dated": "July 8, 2026"
+   },
+   "asks": null
+  },
+  {
+   "id": "ias-informal",
+   "state": "IA",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "small",
+   "name": "State agency goods to $50,000, by informal competition",
+   "covers": "Over $15,000 and just under $50,000, a trained buyer at a state agency can use informal competition.",
+   "things": [],
+   "min": 15000,
+   "max": 49999.99,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Formal competition starts at $50,000.",
+     "quote": "costing $50,000 or more",
+     "cite": "11 IAC 117.3(2)"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "using either informal or formal competition provided the agency personnel engaged in the purchase of goods have completed enhanced procurement training",
+   "cite": "11 IAC 117.15(2)",
+   "source": {
+    "label": "Iowa Administrative Code 11, chapter 117",
+    "url": "https://www.legis.iowa.gov/docs/iac/chapter/11.117.pdf",
+    "dated": "July 8, 2026"
+   },
+   "asks": null
+  },
+  {
+   "id": "ias-master",
+   "state": "IA",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "state",
+   "name": "State master agreements",
+   "covers": "A state agency can order from a master agreement without any more competition.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Agencies may purchase from a master agreement without further competition.",
+   "cite": "11 IAC 117.2",
+   "source": {
+    "label": "Iowa Administrative Code 11, chapter 117",
+    "url": "https://www.legis.iowa.gov/docs/iac/chapter/11.117.pdf",
+    "dated": "July 8, 2026"
+   },
+   "asks": null
+  },
+  {
+   "id": "ias-tsb",
+   "state": "IA",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "special",
+   "name": "Certified targeted small businesses",
+   "covers": "A state agency can buy up to $25,000 from a certified targeted small business without competition.",
+   "things": [],
+   "min": null,
+   "max": 25000,
+   "only": "Only from a certified targeted small business",
+   "conditions": [
+    {
+     "text": "The agency checks the certification.",
+     "quote": "Agencies must confirm that the vendor is certified as a TSB",
+     "cite": "11 IAC 117.5(2)"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Agencies may purchase from a TSB without competition for a purchase up to $25,000",
+   "cite": "11 IAC 117.5(2)",
+   "source": {
+    "label": "Iowa Administrative Code 11, chapter 117",
+    "url": "https://www.legis.iowa.gov/docs/iac/chapter/11.117.pdf",
+    "dated": "July 8, 2026"
+   },
+   "asks": null
+  },
+  {
    "id": "id-small",
    "state": "ID",
    "gov": null,
@@ -28993,6 +29848,102 @@
    "asks": null
   },
   {
+   "id": "ids-small",
+   "state": "ID",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "small",
+   "name": "State agency purchases of goods under $15,000",
+   "covers": "Under $15,000, a state agency can buy goods or software without asking for bids.",
+   "things": [],
+   "min": null,
+   "max": 14999.99,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "The state’s small purchase policy still applies.",
+     "quote": "Agencies must comply with the division’s small purchase policy.",
+     "cite": "IDAPA 38.05.01.041.01.b"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "Property, excluding services, with a total cost less than fifteen thousand dollars ($15,000)",
+   "cite": "IDAPA 38.05.01.041.01.a.iii",
+   "source": {
+    "label": "Idaho Division of Purchasing rules, IDAPA 38.05.01",
+    "url": "https://adminrules.idaho.gov/rules/current/38/380501.pdf",
+    "dated": "Rules in force, sections dated to July 1, 2025"
+   },
+   "asks": null
+  },
+  {
+   "id": "ids-services",
+   "state": "ID",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "small",
+   "name": "State agency services under $25,000",
+   "covers": "Under $25,000, a state agency can buy services without asking for bids.",
+   "things": [],
+   "min": null,
+   "max": 24999.99,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "The state’s small purchase policy still applies.",
+     "quote": "Agencies must comply with the division’s small purchase policy.",
+     "cite": "IDAPA 38.05.01.041.01.b"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "Services with a total cost less than twenty-five thousand dollars ($25,000)",
+   "cite": "IDAPA 38.05.01.041.01.a.i",
+   "source": {
+    "label": "Idaho Division of Purchasing rules, IDAPA 38.05.01",
+    "url": "https://adminrules.idaho.gov/rules/current/38/380501.pdf",
+    "dated": "Rules in force, sections dated to July 1, 2025"
+   },
+   "asks": null
+  },
+  {
+   "id": "ids-informal",
+   "state": "ID",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "small",
+   "name": "State agency purchases to $150,000, informally",
+   "covers": "Above the small purchase line and up to $150,000, a state agency asks for quotes on the state’s electronic system instead of running a sealed bid.",
+   "things": [],
+   "min": 14999.99,
+   "max": 150000,
+   "only": null,
+   "conditions": [
+    {
+     "text": "The sealed process starts above $150,000.",
+     "quote": "The sealed procedure limit is one hundred fifty thousand dollars ($150,000).",
+     "cite": "IDAPA 38.05.01.041.03.a"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "An informal solicitation issued through e-procurement, unless exempted by the administrator",
+   "cite": "IDAPA 38.05.01.041.02.b.i",
+   "source": {
+    "label": "Idaho Division of Purchasing rules, IDAPA 38.05.01",
+    "url": "https://adminrules.idaho.gov/rules/current/38/380501.pdf",
+    "dated": "Rules in force, sections dated to July 1, 2025"
+   },
+   "asks": null
+  },
+  {
    "id": "ilk-small",
    "state": "IL",
    "gov": null,
@@ -29470,6 +30421,95 @@
    },
    "how": "official",
    "asks": "The $40,000 rises with inflation every year, so the current figure is higher. An emergency at any price needs a resolution."
+  },
+  {
+   "id": "ils-small",
+   "state": "IL",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "small",
+   "name": "State agency purchases up to $100,000",
+   "covers": "A state agency can buy supplies, services, building work or professional services at $100,000 or less without running a competition.",
+   "things": [],
+   "min": null,
+   "max": 100000,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Agencies do not need to use a competitive method of source selection for contracts valued at or below this amount.",
+   "cite": "Notice 2023.01",
+   "source": {
+    "label": "Illinois Chief Procurement Office, General Services, Notice 2023.01",
+    "url": "https://cpo-general.illinois.gov/content/dam/soi/en/web/cpo-general/general/documents/cpo-notice-2023-01-small-purchase-maximum.pdf",
+    "dated": "Effective from July 2022"
+   },
+   "asks": "The figure moves with prices, and this notice is from 2022. Check for a newer one."
+  },
+  {
+   "id": "il-sch-small",
+   "state": "IL",
+   "gov": null,
+   "entity": "school_district",
+   "use": "rule",
+   "path": "small",
+   "name": "School purchases up to $35,000",
+   "covers": "A public school district can buy supplies, equipment, services and food that keeps without a formal bid up to $35,000.",
+   "things": [],
+   "min": null,
+   "max": 35000,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Public Schools: purchase of non-perishable food/supplies/equipment/services is greater than $35,000.",
+   "cite": "Informal versus formal, page N-4",
+   "source": {
+    "label": "Illinois State Board of Education, procurement guidance for school food programs",
+    "url": "https://www.isbe.net/Documents/N-Procurement.pdf",
+    "dated": "January 26, 2026"
+   },
+   "asks": "The guide is written for school food programs. It gives the figure as the state’s own."
+  },
+  {
+   "id": "il-sch-perishable",
+   "state": "IL",
+   "gov": null,
+   "entity": "school_district",
+   "use": "rule",
+   "path": "exempt",
+   "name": "Food that spoils",
+   "covers": "Illinois law leaves food and drink that spoil out of formal bidding, so a school district follows the federal limit of $350,000 when federal meal money pays.",
+   "things": [
+    "produce",
+    "milk",
+    "fresh bread",
+    "perishable food"
+   ],
+   "min": null,
+   "max": 350000,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Up to $350,000, it asks at least three suppliers for prices.",
+     "quote": "obtain price quotes from a minimum of three potential suppliers",
+     "cite": "Questions and answers"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "exempts purchases of perishable foods and beverages from formal solicitation",
+   "cite": "Questions and answers",
+   "source": {
+    "label": "Illinois State Board of Education, procurement guidance for school food programs",
+    "url": "https://www.isbe.net/Documents/N-Procurement.pdf",
+    "dated": "January 26, 2026"
+   },
+   "asks": null
   },
   {
    "id": "in-land",
@@ -30994,6 +32034,112 @@
    "asks": null
   },
   {
+   "id": "ins-small",
+   "state": "IN",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "small",
+   "name": "State agency purchases under $500",
+   "covers": "A state agency can make a one-time purchase under $500 with no competition.",
+   "things": [],
+   "min": null,
+   "max": 499.99,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "State contracts, prison industries and Ability Indiana come first at any price.",
+     "quote": "The requirement to purchase from a QPA, PEN Products, or Ability Indiana is applicable regardless of purchase dollar amount.",
+     "cite": "Section 5.4.1.5"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "One time purchases of less than $500 may be made without soliciting competition.",
+   "cite": "Section 5.4.1.5",
+   "source": {
+    "label": "Indiana State Board of Accounts, state agency manual, chapter 5",
+    "url": "https://www.in.gov/sboa/files/CH05-Procurement_9-25.pdf",
+    "dated": "September 2025"
+   },
+   "asks": null
+  },
+  {
+   "id": "ins-quotes",
+   "state": "IN",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "small",
+   "name": "State agency purchases to $5,000, on informal quotes",
+   "covers": "From $500 to $5,000, a state agency gets informal quotes for goods.",
+   "things": [],
+   "min": 499.99,
+   "max": 5000,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "State contracts, prison industries and Ability Indiana come first at any price.",
+     "quote": "The requirement to purchase from a QPA, PEN Products, or Ability Indiana is applicable regardless of purchase dollar amount.",
+     "cite": "Section 5.4.1.5"
+    },
+    {
+     "text": "A service contract over $2,500 needs a formal request.",
+     "quote": "Procurement Contract purchases over $2,500 require formal solicitation.",
+     "cite": "Section 5.4.1.5"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "Commodity purchases of $500 to $5,000 require informal quotes",
+   "cite": "Section 5.4.1.5",
+   "source": {
+    "label": "Indiana State Board of Accounts, state agency manual, chapter 5",
+    "url": "https://www.in.gov/sboa/files/CH05-Procurement_9-25.pdf",
+    "dated": "September 2025"
+   },
+   "asks": null
+  },
+  {
+   "id": "ins-written",
+   "state": "IN",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "small",
+   "name": "State agency purchases to $75,000, on written quotes",
+   "covers": "From $5,000 to just under $75,000, a state agency gets formal written quotes itself.",
+   "things": [],
+   "min": 5000,
+   "max": 74999.99,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "State contracts, prison industries and Ability Indiana come first at any price.",
+     "quote": "The requirement to purchase from a QPA, PEN Products, or Ability Indiana is applicable regardless of purchase dollar amount.",
+     "cite": "Section 5.4.1.5"
+    },
+    {
+     "text": "At $75,000 the state’s procurement division takes over.",
+     "quote": "must be solicited, awarded, and processed by the IDOA Procurement Division",
+     "cite": "Section 5.4.1.5"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "Purchases of $5,000 to $75,000 require formal written quotes (agency handles within their delegation).",
+   "cite": "Section 5.4.1.5",
+   "source": {
+    "label": "Indiana State Board of Accounts, state agency manual, chapter 5",
+    "url": "https://www.in.gov/sboa/files/CH05-Procurement_9-25.pdf",
+    "dated": "September 2025"
+   },
+   "asks": null
+  },
+  {
    "id": "ks-county-works",
    "state": "KS",
    "gov": null,
@@ -31666,6 +32812,32 @@
    },
    "how": "official",
    "asks": null
+  },
+  {
+   "id": "kss-small",
+   "state": "KS",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "small",
+   "name": "State agency purchases up to $5,000",
+   "covers": "A state agency can spend up to $5,000 a year with one supplier outside state contracts on its own authority.",
+   "things": [],
+   "min": null,
+   "max": 5000,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "up to $5,000.00 (or IDPA) per Supplier per Fiscal year of non-contract spend",
+   "cite": "Slide 5",
+   "source": {
+    "label": "Kansas Department of Administration, Understanding State of Kansas procurement processes",
+    "url": "https://admin.ks.gov/media/cms/Understanding_State_of_Kansas_Procurement_Processes_352b3b744a24e.pdf",
+    "dated": "No date on it"
+   },
+   "asks": "Some agencies have a higher limit in an agreement with the state. The document has no date."
   },
   {
    "id": "ky-small-1",
@@ -32849,6 +34021,70 @@
     "dated": "Read December 26, 2026"
    },
    "how": "official",
+   "asks": null
+  },
+  {
+   "id": "kys-small",
+   "state": "KY",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "small",
+   "name": "State agency purchases up to $1,000",
+   "covers": "Most Kentucky state agencies can use the small purchase rules up to $1,000, or $10,000 for a building project.",
+   "things": [],
+   "min": null,
+   "max": 1000,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "A purchase can’t be split to get under the line.",
+     "quote": "Procurement requirements shall not be artificially divided so as to constitute a small purchase under this section.",
+     "cite": "KRS 45A.100(2)"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "one thousand dollars ($1,000) for purchases by any state governmental body",
+   "cite": "KRS 45A.100(1)(a)",
+   "source": {
+    "label": "Kentucky Revised Statutes 45A.100",
+    "url": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=54630",
+    "dated": "Effective April 27, 2024"
+   },
+   "asks": "The Finance Cabinet can give an agency a higher limit, up to $100,000."
+  },
+  {
+   "id": "kys-large",
+   "state": "KY",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "small",
+   "name": "Finance Cabinet and university purchases up to $100,000",
+   "covers": "The Finance and Administration Cabinet, state universities and the legislature can use the small purchase rules up to $100,000.",
+   "things": [],
+   "min": null,
+   "max": 100000,
+   "only": "Only the Finance Cabinet, state universities, the legislature and agencies given a higher limit",
+   "conditions": [],
+   "limits": [
+    {
+     "text": "A purchase can’t be split to get under the line.",
+     "quote": "Procurement requirements shall not be artificially divided so as to constitute a small purchase under this section.",
+     "cite": "KRS 45A.100(2)"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "Up to one hundred thousand dollars ($100,000) per project for construction or purchases by the Finance and Administration Cabinet, state institutions of higher education, and the legislative branch of government.",
+   "cite": "KRS 45A.100(1)(b)",
+   "source": {
+    "label": "Kentucky Revised Statutes 45A.100",
+    "url": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=54630",
+    "dated": "Effective April 27, 2024"
+   },
    "asks": null
   },
   {
@@ -34260,6 +35496,84 @@
     "dated": "Read December 26, 2026"
    },
    "how": "official",
+   "asks": null
+  },
+  {
+   "id": "las-small",
+   "state": "LA",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "small",
+   "name": "State agency purchases up to $10,000",
+   "covers": "A state agency can buy without bids at $10,000 or less.",
+   "things": [],
+   "min": null,
+   "max": 10000,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "No competitive bidding is required.",
+   "cite": "Procurement Code summary, Q.17, on Executive Order JML 24-114",
+   "source": {
+    "label": "Louisiana Legislative Auditor, Louisiana Procurement Code summary",
+    "url": "https://app.lla.la.gov/llala.nsf/27670DBD4E563BE986257AC2004F9253/$FILE/Louisiana%20Procurement%20Code.pdf",
+    "dated": "August 2026"
+   },
+   "asks": null
+  },
+  {
+   "id": "las-quotes",
+   "state": "LA",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "small",
+   "name": "State agency purchases to $20,000, on three quotes",
+   "covers": "Over $10,000 and up to $20,000, a state agency gets quotes from three or more vendors, by phone, fax or other means.",
+   "things": [],
+   "min": 10000,
+   "max": 20000,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "vendors by telephone, facsimile, or other means",
+   "cite": "Procurement Code summary, Q.17, on Executive Order JML 24-114",
+   "source": {
+    "label": "Louisiana Legislative Auditor, Louisiana Procurement Code summary",
+    "url": "https://app.lla.la.gov/llala.nsf/27670DBD4E563BE986257AC2004F9253/$FILE/Louisiana%20Procurement%20Code.pdf",
+    "dated": "August 2026"
+   },
+   "asks": null
+  },
+  {
+   "id": "las-written",
+   "state": "LA",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "small",
+   "name": "State agency purchases to $25,000, on five written quotes",
+   "covers": "Over $20,000 and up to $25,000, a state agency gets written quotes from at least five vendors.",
+   "things": [],
+   "min": 20000,
+   "max": 25000,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Written quotes from at least 5 vendors",
+   "cite": "Procurement Code summary, Q.17, on Executive Order JML 24-114",
+   "source": {
+    "label": "Louisiana Legislative Auditor, Louisiana Procurement Code summary",
+    "url": "https://app.lla.la.gov/llala.nsf/27670DBD4E563BE986257AC2004F9253/$FILE/Louisiana%20Procurement%20Code.pdf",
+    "dated": "August 2026"
+   },
    "asks": null
   },
   {
@@ -36658,6 +37972,61 @@
    "asks": null
   },
   {
+   "id": "mds-small",
+   "state": "MD",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "small",
+   "name": "State agency small procurements up to $100,000",
+   "covers": "A Maryland state agency can use the small procurement rules at $100,000 or less. How many quotes that takes depends on the amount.",
+   "things": [],
+   "min": null,
+   "max": 100000,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "“small procurement” means a procurement for which: (1) a unit spends $100,000 or less",
+   "cite": "State Finance and Procurement § 13-109(a)(1)",
+   "source": {
+    "label": "Maryland State Finance and Procurement Article, section 13-109",
+    "url": "https://mgaleg.maryland.gov/2026RS/Statute_Web/gsf/13-109.pdf",
+    "dated": "2026 session"
+   },
+   "asks": "The state’s manual of December 2022 has two sellers’ prices above $5,000, written ones and a public notice above $15,000. It was written when the small limit was $50,000."
+  },
+  {
+   "id": "mds-works",
+   "state": "MD",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "small",
+   "name": "State building work up to $200,000",
+   "covers": "The Departments of General Services and Transportation can use the small procurement rules for building work of $200,000 or less.",
+   "things": [
+    "construction",
+    "building work"
+   ],
+   "min": null,
+   "max": 200000,
+   "only": "Only the Departments of General Services, Transportation and Natural Resources",
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "award a procurement contract for a construction with a value that is $200,000 or less",
+   "cite": "State Finance and Procurement § 13-109(a)(3)",
+   "source": {
+    "label": "Maryland State Finance and Procurement Article, section 13-109",
+    "url": "https://mgaleg.maryland.gov/2026RS/Statute_Web/gsf/13-109.pdf",
+    "dated": "2026 session"
+   },
+   "asks": null
+  },
+  {
    "id": "mek-small-1",
    "state": "ME",
    "gov": null,
@@ -37121,6 +38490,58 @@
     "dated": "Read December 26, 2026"
    },
    "how": "official",
+   "asks": null
+  },
+  {
+   "id": "mes-small",
+   "state": "ME",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "small",
+   "name": "State agency purchases up to $10,000",
+   "covers": "The state can buy from one supplier at $10,000 or less when that is the most economical way to meet the need.",
+   "things": [],
+   "min": null,
+   "max": 10000,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "expenditures of $10,000 or less, and procurement from a single source is the most economical, effective and appropriate means",
+   "cite": "5 M.R.S. § 1825-B(2)(G)",
+   "source": {
+    "label": "Maine Revised Statutes, title 5, chapter 155",
+    "url": "https://www.legislature.maine.gov/statutes/5/title5ch155.pdf",
+    "dated": "Section amended 2025, chapter 698"
+   },
+   "asks": null
+  },
+  {
+   "id": "mes-quotes",
+   "state": "ME",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "small",
+   "name": "State agency purchases to $25,000, on informal quotes",
+   "covers": "Up to $25,000, the state can take informal written quotes or bids.",
+   "things": [],
+   "min": 10000,
+   "max": 25000,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "expenditures of $25,000 or less, in which case the Director of the Bureau of General Services may accept informal written quotes or bids",
+   "cite": "5 M.R.S. § 1825-B(2)(F)",
+   "source": {
+    "label": "Maine Revised Statutes, title 5, chapter 155",
+    "url": "https://www.legislature.maine.gov/statutes/5/title5ch155.pdf",
+    "dated": "Section amended 2025, chapter 698"
+   },
    "asks": null
   },
   {
@@ -38959,6 +40380,90 @@
     "dated": "Read December 26, 2026"
    },
    "how": "official",
+   "asks": null
+  },
+  {
+   "id": "mns-small",
+   "state": "MN",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "small",
+   "name": "State agency purchases up to $5,000, on one quote",
+   "covers": "At $5,000 or less, any authorized state employee can buy on one price quote.",
+   "things": [],
+   "min": null,
+   "max": 5000,
+   "only": null,
+   "conditions": [
+    {
+     "text": "A targeted, disadvantaged or veteran-owned business comes first where there is one.",
+     "quote": "vendor must be utilized if one is reasonably available",
+     "cite": "ALP manual 2.5.1"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "A minimum of one price quote is required for purchases at $5,000.00 or less.",
+   "cite": "ALP manual 2.5.1",
+   "source": {
+    "label": "Minnesota Office of State Procurement, Authority for Local Purchase manual",
+    "url": "https://osp.admin.mn.gov/sites/osp/files/pdf/alpmanual.pdf",
+    "dated": "No date on it"
+   },
+   "asks": null
+  },
+  {
+   "id": "mns-two",
+   "state": "MN",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "small",
+   "name": "State agency purchases to $10,000, from two vendors",
+   "covers": "Over $5,000 and up to $10,000, a certified buyer asks at least two vendors.",
+   "things": [],
+   "min": 5000,
+   "max": 10000,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "A minimum of two vendors must be sent the solicitation",
+   "cite": "ALP manual 2.5.2",
+   "source": {
+    "label": "Minnesota Office of State Procurement, Authority for Local Purchase manual",
+    "url": "https://osp.admin.mn.gov/sites/osp/files/pdf/alpmanual.pdf",
+    "dated": "No date on it"
+   },
+   "asks": null
+  },
+  {
+   "id": "mns-three",
+   "state": "MN",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "small",
+   "name": "State agency purchases to $50,000, from three vendors",
+   "covers": "Over $10,000 and just under $50,000, a certified buyer asks at least three vendors on the state’s purchasing system and advertises the request.",
+   "things": [],
+   "min": 10000,
+   "max": 49999.99,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "A minimum of three vendors must be sent the solicitation",
+   "cite": "ALP manual 2.5.3",
+   "source": {
+    "label": "Minnesota Office of State Procurement, Authority for Local Purchase manual",
+    "url": "https://osp.admin.mn.gov/sites/osp/files/pdf/alpmanual.pdf",
+    "dated": "No date on it"
+   },
    "asks": null
   },
   {
@@ -42350,6 +43855,96 @@
    "asks": null
   },
   {
+   "id": "mtd-small",
+   "state": "MT",
+   "gov": null,
+   "entity": "special_district",
+   "use": "rule",
+   "path": "small",
+   "name": "Conservation district purchases up to $10,000",
+   "covers": "A conservation district can deal directly with one supplier up to $10,000.",
+   "things": [],
+   "min": null,
+   "max": 10000,
+   "only": "Only conservation districts",
+   "conditions": [],
+   "limits": [
+    {
+     "text": "Its own policy can set a lower line.",
+     "quote": "A lesser limit may be adopted via local policy",
+     "cite": "Small purchases, page 3"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "purchased by the CD by conducting direct negotiation with a selected vendor",
+   "cite": "Small purchases, page 3, on MCA 76-15-1011(3)",
+   "source": {
+    "label": "Montana Department of Natural Resources and Conservation, purchasing guide for conservation districts",
+    "url": "https://dnrc.mt.gov/_docs/conservation/CDBureau/cd-resource-documents/02-Purchasing-Procurement-Guide.pdf",
+    "dated": "September 2025"
+   },
+   "asks": null
+  },
+  {
+   "id": "mtd-goods",
+   "state": "MT",
+   "gov": null,
+   "entity": "special_district",
+   "use": "rule",
+   "path": "small",
+   "name": "Conservation district equipment and repairs up to $80,000",
+   "covers": "A conservation district can buy vehicles, machinery, equipment, materials or supplies, or repairs and building work, up to $80,000 with no quotes.",
+   "things": [],
+   "min": null,
+   "max": 80000,
+   "only": "Only conservation districts",
+   "conditions": [],
+   "limits": [
+    {
+     "text": "Its own policy can set a lower line.",
+     "quote": "A lesser limit may be adopted via local policy",
+     "cite": "Small purchases, page 3"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "up to $80,000 2for vehicles, machinery, equipment, materials, or supplies, or for construction, repair, restoration, or maintenance",
+   "cite": "Small purchases, page 3, on MCA 76-15-1011(3)(a)",
+   "source": {
+    "label": "Montana Department of Natural Resources and Conservation, purchasing guide for conservation districts",
+    "url": "https://dnrc.mt.gov/_docs/conservation/CDBureau/cd-resource-documents/02-Purchasing-Procurement-Guide.pdf",
+    "dated": "September 2025"
+   },
+   "asks": null
+  },
+  {
+   "id": "mtd-quotes",
+   "state": "MT",
+   "gov": null,
+   "entity": "special_district",
+   "use": "rule",
+   "path": "small",
+   "name": "Conservation district purchases to $100,000, on three quotes",
+   "covers": "From $10,000 to $100,000, a conservation district gets quotes or proposals from three vendors and keeps a record of them.",
+   "things": [],
+   "min": 10000,
+   "max": 100000,
+   "only": "Only conservation districts",
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "CDs are required to solicit and document quotes or proposals from three vendors",
+   "cite": "Limited solicitation, page 4, on MCA 76-15-1011(3)(c)(ii)",
+   "source": {
+    "label": "Montana Department of Natural Resources and Conservation, purchasing guide for conservation districts",
+    "url": "https://dnrc.mt.gov/_docs/conservation/CDBureau/cd-resource-documents/02-Purchasing-Procurement-Guide.pdf",
+    "dated": "September 2025"
+   },
+   "asks": null
+  },
+  {
    "id": "nc-small-1",
    "state": "NC",
    "gov": null,
@@ -43292,6 +44887,75 @@
    },
    "how": "official",
    "asks": null
+  },
+  {
+   "id": "ncs-small",
+   "state": "NC",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "small",
+   "name": "State agency purchases up to $25,000",
+   "covers": "A state agency buys by its own procedures at $25,000 or less.",
+   "things": [],
+   "min": null,
+   "max": 25000,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "Mandatory state term contracts still apply.",
+     "quote": "STCs shall be used for small purchases if applicable and mandatory.",
+     "cite": "Procurement Manual 1.2.1"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "Small purchases are those that are valued at $25,000 or less, including the amount of any extensions or renewals.",
+   "cite": "Procurement Manual 1.2.1, on 01 NCAC 05B .0301",
+   "source": {
+    "label": "North Carolina Procurement Manual",
+    "url": "https://www.doa.nc.gov/pc-nc-procurement-manual-2022-pdf/open",
+    "dated": "2022"
+   },
+   "asks": "The agency’s own policy may ask for three quotes. The manual is from 2022."
+  },
+  {
+   "id": "ncs-informal",
+   "state": "NC",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "small",
+   "name": "State agency informal purchases to $100,000",
+   "covers": "Over $25,000 and up to the limit the state has given it, at most $100,000, a state agency asks for prices informally.",
+   "things": [],
+   "min": 25000,
+   "max": 100000,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "The state sets each agency’s limit, up to $100,000.",
+     "quote": "Agencies (excluding universities) are eligible for a maximum general delegation of $100,000.",
+     "cite": "Procurement Manual 1.1.1"
+    },
+    {
+     "text": "Mandatory state term contracts still apply.",
+     "quote": "STCs shall be used for informal purchases if applicable and “mandatory.”",
+     "cite": "Procurement Manual 1.2.2"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "between the small purchase benchmark of $25,000 and the agency’s general delegation or university’s bid value benchmark",
+   "cite": "Procurement Manual 1.2.2, on 01 NCAC 05B .0301",
+   "source": {
+    "label": "North Carolina Procurement Manual",
+    "url": "https://www.doa.nc.gov/pc-nc-procurement-manual-2022-pdf/open",
+    "dated": "2022"
+   },
+   "asks": "An agency’s own limit can be lower than $100,000. Ask its purchasing office."
   },
   {
    "id": "nd-works",
@@ -44593,6 +46257,94 @@
     "dated": "Read December 26, 2026"
    },
    "how": "official",
+   "asks": null
+  },
+  {
+   "id": "nds-micro",
+   "state": "ND",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "small",
+   "name": "State agency purchases under $10,000, on one quote",
+   "covers": "Under $10,000, a state agency needs at least one fair and reasonable quote.",
+   "things": [],
+   "min": null,
+   "max": 9999.99,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "one fair and reasonable quote (N.D.C.C. § 54-44.4-11). No Alternate Procurement required.",
+   "cite": "Procurement thresholds, Level 1",
+   "source": {
+    "label": "North Dakota State Procurement Manual",
+    "url": "https://www.omb.nd.gov/sites/www/files/documents/doing-business-with-the-state/procurement/omb-state-procurement-manual.pdf",
+    "dated": "2026"
+   },
+   "asks": null
+  },
+  {
+   "id": "nds-small",
+   "state": "ND",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "small",
+   "name": "State agency purchases to $100,000, from three vendors",
+   "covers": "From $10,000 to just under $100,000, a state agency asks at least three vendors for informal bids or proposals.",
+   "things": [],
+   "min": 9999.99,
+   "max": 99999.99,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [
+    {
+     "text": "A record of who was asked, what came back and why the winner was picked",
+     "quote": "Document solicitation method used, vendors solicited, amendments, responses received, evaluation",
+     "cite": "Procurement thresholds, Level 2"
+    }
+   ],
+   "quote": "informal Request for Proposal (RFP) from at least three vendors",
+   "cite": "Procurement thresholds, Level 2",
+   "source": {
+    "label": "North Dakota State Procurement Manual",
+    "url": "https://www.omb.nd.gov/sites/www/files/documents/doing-business-with-the-state/procurement/omb-state-procurement-manual.pdf",
+    "dated": "2026"
+   },
+   "asks": null
+  },
+  {
+   "id": "nd-equipment",
+   "state": "ND",
+   "gov": null,
+   "entity": null,
+   "use": "rule",
+   "path": "interlocal",
+   "name": "Equipment, roads and bridges bought together",
+   "covers": "Two or more cities or counties can agree to buy equipment, or build roads and bridges, together.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "Each governing body approves the agreement.",
+    "quote": "by agreement entered into through action of their governing bodies",
+    "cite": "N.D.C.C. 54-40-01(2)"
+   },
+   "papers": [],
+   "quote": "for the purpose of acquiring equipment or constructing roads, bridges, and road and bridge improvements",
+   "cite": "N.D.C.C. 54-40-01(2)",
+   "source": {
+    "label": "North Dakota Century Code, chapter 54-40",
+    "url": "https://ndlegis.gov/cencode/t54c40.pdf",
+    "dated": "Read December 26, 2026"
+   },
    "asks": null
   },
   {
@@ -46271,6 +48023,100 @@
     "dated": "September 25, 2025"
    },
    "how": "official",
+   "asks": null
+  },
+  {
+   "id": "nes-small",
+   "state": "NE",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "small",
+   "name": "State agency purchases up to $50,000",
+   "covers": "A state agency’s contract of $50,000 or less doesn’t have to be put out to competitive bid.",
+   "things": [],
+   "min": null,
+   "max": 50000,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "with a total cost greater than fifty-thousand dollars ($50,000) must be competitively bid unless an exception applies",
+   "cite": "Procurement manual, Competitive bidding, A",
+   "source": {
+    "label": "Nebraska State Purchasing Bureau, procurement manual",
+    "url": "https://das.nebraska.gov/materiel/docs/NE_DAS_Materiel_SPB_Procedure-Procurement_Manual.pdf",
+    "dated": "2024"
+   },
+   "asks": null
+  },
+  {
+   "id": "nes-sole",
+   "state": "NE",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "sole_source",
+   "name": "Only one supplier for a state agency",
+   "covers": "A state agency can ask the state to excuse a contract from bidding when no other contractor can do it.",
+   "things": [],
+   "min": 50000,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "The director of administrative services or a designee.",
+    "quote": "The Director of Administrative Services or designee determines whether a Procuring Agency’s sole source contract request meets the definition",
+    "cite": "Exceptions policy, part II.A"
+   },
+   "papers": [
+    {
+     "text": "Proof that other contractors and the statewide contracts were looked at",
+     "quote": "The Procuring Agency researched contractor options, including Statewide Contracts",
+     "cite": "Exceptions policy, part II"
+    }
+   ],
+   "quote": "No other contractor can provide the desired service or personal property",
+   "cite": "Exceptions policy, part II",
+   "source": {
+    "label": "Nebraska State Purchasing Bureau, exceptions to competitive bidding",
+    "url": "https://das.nebraska.gov/materiel/docs/NE_DAS_Materiel_SPB_Policy-Exceptions_to_Competitive_Bidding.pdf",
+    "dated": "No date on it"
+   },
+   "asks": null
+  },
+  {
+   "id": "nes-gsa",
+   "state": "NE",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "federal",
+   "name": "Prices matched to the federal schedules",
+   "covers": "A state agency can contract without bids when the contractor gives Nebraska the same price it gives the federal General Services Administration.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "The state purchasing bureau runs the contract unless it says otherwise.",
+     "quote": "contracts with pricing established by the GSA are managed by State Purchasing Bureau",
+     "cite": "Exceptions policy"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "offers the State of Nebraska the same pricing that it is currently offering the General Services Administration (GSA)",
+   "cite": "Exceptions policy, on Neb. Rev. Stat. § 73-813(1)(a)",
+   "source": {
+    "label": "Nebraska State Purchasing Bureau, exceptions to competitive bidding",
+    "url": "https://das.nebraska.gov/materiel/docs/NE_DAS_Materiel_SPB_Policy-Exceptions_to_Competitive_Bidding.pdf",
+    "dated": "No date on it"
+   },
    "asks": null
   },
   {
@@ -53780,20 +55626,52 @@
    "asks": "A city may do this. A village must when the state's list has the thing (R.C. 125.60, 125.607)."
   },
   {
+   "id": "ohs-small",
+   "state": "OH",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "small",
+   "name": "State agency purchases under $50,000",
+   "covers": "A state agency can buy supplies or services under $50,000 without competitive selection.",
+   "things": [],
+   "min": null,
+   "max": 49999.99,
+   "only": null,
+   "conditions": [
+    {
+     "text": "It checks the state’s first and second choice programs first.",
+     "quote": "after complying with divisions (A) to (E) of section 125.035 of the Revised Code",
+     "cite": "Ohio Rev. Code 125.05(A)"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "A state agency may, without competitive selection, make any purchase of supplies or services that cost less than fifty thousand dollars",
+   "cite": "Ohio Rev. Code 125.05(A)",
+   "source": {
+    "label": "Ohio Revised Code 125.05",
+    "url": "https://codes.ohio.gov/assets/laws/revised-code/authenticated/1/125/125.05/10-3-2023/125.05-10-3-2023.pdf",
+    "dated": "2023"
+   },
+   "asks": null
+  },
+  {
    "id": "ok-small-quotes",
    "state": "OK",
    "gov": null,
    "entity": null,
    "use": "rule",
    "path": "small",
-   "name": "Construction of $100,000 or less",
-   "covers": "Public construction of $100,000 or less can go to the lowest responsible contractor on written bids or competitive quotes, without sealed bids.",
+   "name": "Construction from $10,000 to $100,000",
+   "covers": "Public construction from $10,000 to $100,000 can go to the lowest responsible contractor on written bids or competitive quotes, without sealed bids.",
    "things": [
     "construction"
    ],
-   "min": null,
+   "min": 10000,
    "max": 100000,
-   "only": "Check the current limit first",
+   "only": null,
    "conditions": [
     {
      "text": "Written bids or competitive quotes are needed, and the work goes to the lowest responsible contractor.",
@@ -53810,15 +55688,15 @@
    ],
    "approver": null,
    "papers": [],
-   "quote": "HB 2862 (Wallace/Pemberton) raises the thresholds for completive bidding requirements. For public construction contracts, the amount is raised from $50,000.00 to $100,000.00.",
-   "cite": "2021 HB 2862, amending 61 O.S. 103",
+   "quote": "other construction contracts for between Ten Thousand Dollars ($10,000.00) and One Hundred Thousand Dollars ($100,000.00)",
+   "cite": "61 O.S. 103(C)",
    "source": {
-    "label": "Oklahoma Senate, 2021 session overview, read with Title 61",
-    "url": "https://www.oksenate.gov/sites/default/files/2022-08/2021%20Session%20Overview.pdf",
-    "dated": "2021 session; statute text is the 2019 edition"
+    "label": "Oklahoma Statutes, title 61, Public buildings and public works",
+    "url": "https://www.oklegislature.gov/OK_Statutes/CompleteTitles/os61.pdf",
+    "dated": "As the state published it on November 11, 2026"
    },
    "how": "official",
-   "asks": "The $100,000 figure comes from the Senate's summary of the 2021 change; confirm it in the current text of 61 O.S. 103."
+   "asks": "The state prints this section as changed by a 2026 law that takes effect November 1, 2027. The $100,000 limit has been law since 2021."
   },
   {
    "id": "ok-small-negotiated",
@@ -53834,7 +55712,7 @@
    ],
    "min": null,
    "max": 9999.99,
-   "only": "Check the current limit first",
+   "only": null,
    "conditions": [
     {
      "text": "Work starts under the agency's own purchasing policies.",
@@ -53851,15 +55729,15 @@
    ],
    "approver": null,
    "papers": [],
-   "quote": "The limit that may be negotiated with a qualified contractor is raised from $5,000.00 to $10,000.00.",
-   "cite": "2021 HB 2862, amending 61 O.S. 103",
+   "quote": "other construction contracts for less than Ten Thousand Dollars ($10,000.00) may be negotiated with a qualified contractor.",
+   "cite": "61 O.S. 103(D)",
    "source": {
-    "label": "Oklahoma Senate, 2021 session overview, read with Title 61",
-    "url": "https://www.oksenate.gov/sites/default/files/2022-08/2021%20Session%20Overview.pdf",
-    "dated": "2021 session; statute text is the 2019 edition"
+    "label": "Oklahoma Statutes, title 61, Public buildings and public works",
+    "url": "https://www.oklegislature.gov/OK_Statutes/CompleteTitles/os61.pdf",
+    "dated": "As the state published it on November 11, 2026"
    },
    "how": "official",
-   "asks": "The $10,000 figure comes from the Senate's summary of the 2021 change; confirm it in the current text of 61 O.S. 103."
+   "asks": "The state prints this section as changed by a 2026 law that takes effect November 1, 2027. The $10,000 limit has been law since 2021."
   },
   {
    "id": "ok-materials",
@@ -53881,12 +55759,12 @@
    "quote": "The term does not include the direct purchase of materials, equipment or supplies by a public agency, or any personal property",
    "cite": "61 O.S. 102(7)",
    "source": {
-    "label": "Oklahoma Statutes, Title 61, Public works",
-    "url": "https://www.oksenate.gov/sites/default/files/2019-12/os61.pdf",
-    "dated": "2019 edition, posted December 21, 2019"
+    "label": "Oklahoma Statutes, title 61, Public buildings and public works",
+    "url": "https://www.oklegislature.gov/OK_Statutes/CompleteTitles/os61.pdf",
+    "dated": "As the state published it on November 11, 2026"
    },
    "how": "official",
-   "asks": "A city's own purchasing rules, or a county's purchasing law, may still call for bids. The text read is the 2019 edition; check for later changes before relying on it."
+   "asks": "A city's own purchasing rules, or a county's purchasing law, may still call for bids."
   },
   {
    "id": "ok-no-bids",
@@ -53896,12 +55774,12 @@
    "use": "rule",
    "path": "special",
    "name": "Construction project, no bids received",
-   "covers": "When an advertised project of $50,000 or less draws no bid, the governing body can have staff negotiate the contract.",
+   "covers": "When an advertised project of $100,000 or less draws no bid or quote, the governing body can have staff negotiate the contract.",
    "things": [
     "construction"
    ],
    "min": null,
-   "max": 50000,
+   "max": 100000,
    "only": null,
    "conditions": [
     {
@@ -53911,7 +55789,7 @@
     },
     {
      "text": "The contract must be signed within six months of the planned bid opening.",
-     "quote": "The contract shall be executed within six (6) months after the date initially set for opening of bids",
+     "quote": "The contract shall be executed within six (6)",
      "cite": "61 O.S. 119.1(B)"
     }
    ],
@@ -53922,15 +55800,15 @@
     "cite": "61 O.S. 119.1(A)(1)"
    },
    "papers": [],
-   "quote": "If no timely bid is received after bid notices have been published on any proposed public construction contract which does not exceed Fifty Thousand Dollars ($50,000.00)",
+   "quote": "If no timely bid or quote is received after bid notices have been published or quotes have been solicited on any proposed public construction contract which does not exceed One Hundred Thousand Dollars ($100,000.00)",
    "cite": "61 O.S. 119.1(A)",
    "source": {
-    "label": "Oklahoma Statutes, Title 61, Public works",
-    "url": "https://www.oksenate.gov/sites/default/files/2019-12/os61.pdf",
-    "dated": "2019 edition, posted December 21, 2019"
+    "label": "Oklahoma Statutes, title 61, Public buildings and public works",
+    "url": "https://www.oklegislature.gov/OK_Statutes/CompleteTitles/os61.pdf",
+    "dated": "As the state published it on November 11, 2026"
    },
    "how": "official",
-   "asks": "Other limits in this law rose in 2021, so check whether this $50,000 cap has changed too."
+   "asks": "The state prints this section as changed by a 2026 law that takes effect November 1, 2027. The 2019 text said $50,000, and Agora can't tell from the document which year raised it. Above $50,000, ask the city or county attorney."
   },
   {
    "id": "ok-emergency",
@@ -53963,7 +55841,7 @@
    ],
    "approver": {
     "text": "Two-thirds of all members of the governing body.",
-    "quote": "declares by a two- thirds (2/3) majority vote of all of the members of the governing body that an emergency exists",
+    "quote": "majority vote of all of the members of the governing body that an emergency exists",
     "cite": "61 O.S. 130(A)(1)"
    },
    "papers": [
@@ -53976,12 +55854,12 @@
    "quote": "The provisions of the Public Competitive Bidding Act of 1974 with reference to notice and bids shall not apply to an emergency",
    "cite": "61 O.S. 130(A)",
    "source": {
-    "label": "Oklahoma Statutes, Title 61, Public works",
-    "url": "https://www.oksenate.gov/sites/default/files/2019-12/os61.pdf",
-    "dated": "2019 edition, posted December 21, 2019"
+    "label": "Oklahoma Statutes, title 61, Public buildings and public works",
+    "url": "https://www.oklegislature.gov/OK_Statutes/CompleteTitles/os61.pdf",
+    "dated": "As the state published it on November 11, 2026"
    },
    "how": "official",
-   "asks": "This covers construction only, and the text read is the 2019 edition. A 2021 change raised the limit for delegated emergencies from $75,000 to $150,000."
+   "asks": "This covers construction only. A 2021 change raised the limit for delegated emergencies from $75,000 to $150,000."
   },
   {
    "id": "ok-coop",
@@ -54006,7 +55884,7 @@
    "limits": [
     {
      "text": "Construction bought through a cooperative still needs open bidding under the state's construction bidding law.",
-     "quote": "to any contractor affiliated with a purchasing cooperative unless the purchasing cooperative and the contractor have complied with all of the provisions of the Competitive Bidding Act of 1974",
+     "quote": "to any contractor affiliated with a purchasing cooperative unless the purchasing cooperative and the contractor have complied with all of the provisions of the Public Competitive Bidding Act of 1974",
      "cite": "61 O.S. 103(G)(1)"
     },
     {
@@ -54020,12 +55898,12 @@
    "quote": "Any local public procurement unit may either participate in, sponsor, conduct or administer a cooperative or piggybacking purchasing agreement for the acquisition of any commodities or services, including construction services",
    "cite": "61 O.S. 139(B)",
    "source": {
-    "label": "Oklahoma Statutes, Title 61, Public works",
-    "url": "https://www.oksenate.gov/sites/default/files/2019-12/os61.pdf",
-    "dated": "2019 edition, posted December 21, 2019"
+    "label": "Oklahoma Statutes, title 61, Public buildings and public works",
+    "url": "https://www.oklegislature.gov/OK_Statutes/CompleteTitles/os61.pdf",
+    "dated": "As the state published it on November 11, 2026"
    },
    "how": "official",
-   "asks": "Confirm the cooperative's contract was bid competitively. The text read is the 2019 edition; check for later changes before relying on it."
+   "asks": "Confirm the cooperative's contract was bid competitively."
   },
   {
    "id": "ok-piggyback",
@@ -54059,12 +55937,12 @@
    "quote": "shall mean an agreement between a local public procurement unit and another local public procurement unit or an external procurement unit to authorize the use of a contract procured by one of the parties to the agreement to benefit the other party",
    "cite": "61 O.S. 139(C)(3)",
    "source": {
-    "label": "Oklahoma Statutes, Title 61, Public works",
-    "url": "https://www.oksenate.gov/sites/default/files/2019-12/os61.pdf",
-    "dated": "2019 edition, posted December 21, 2019"
+    "label": "Oklahoma Statutes, title 61, Public buildings and public works",
+    "url": "https://www.oklegislature.gov/OK_Statutes/CompleteTitles/os61.pdf",
+    "dated": "As the state published it on November 11, 2026"
    },
    "how": "official",
-   "asks": "Check that the other government's contract allows it, and do not assume it covers construction. The text read is the 2019 edition; check for later changes before relying on it."
+   "asks": "Check that the other government's contract allows it, and do not assume it covers construction."
   },
   {
    "id": "ok-state-contracts",
@@ -54092,12 +55970,12 @@
    "quote": "make use of statewide contracts and the services of the Purchasing Division and the State Purchasing Director",
    "cite": "74 O.S. 85.12(C)",
    "source": {
-    "label": "Oklahoma Statutes, Title 74, State government",
-    "url": "https://www.oksenate.gov/sites/default/files/2019-12/os74.pdf",
-    "dated": "2019 edition, posted December 21, 2019"
+    "label": "Oklahoma Statutes, title 74, State government",
+    "url": "https://www.oklegislature.gov/OK_Statutes/CompleteTitles/os74.pdf",
+    "dated": "Read December 26, 2026"
    },
    "how": "official",
-   "asks": "The text read is the 2019 edition; check for later changes before relying on it."
+   "asks": null
   },
   {
    "id": "ok-state-agent",
@@ -54119,12 +55997,12 @@
    "quote": "Any political subdivision or rural fire protection district may designate the State Purchasing Director as its agent for any acquisition from a statewide contract or otherwise available to the state.",
    "cite": "74 O.S. 85.12(C)",
    "source": {
-    "label": "Oklahoma Statutes, Title 74, State government",
-    "url": "https://www.oksenate.gov/sites/default/files/2019-12/os74.pdf",
-    "dated": "2019 edition, posted December 21, 2019"
+    "label": "Oklahoma Statutes, title 74, State government",
+    "url": "https://www.oklegislature.gov/OK_Statutes/CompleteTitles/os74.pdf",
+    "dated": "Read December 26, 2026"
    },
    "how": "official",
-   "asks": "The text read is the 2019 edition; check for later changes before relying on it."
+   "asks": null
   },
   {
    "id": "ok-interlocal",
@@ -54156,12 +56034,12 @@
    "quote": "Any one or more public agencies may contract with any one or more other public agencies to perform any governmental service, activity, or undertaking which any of the public agencies entering into the contract is authorized by law to perform",
    "cite": "74 O.S. 1008(A)",
    "source": {
-    "label": "Oklahoma Statutes, Title 74, State government",
-    "url": "https://www.oksenate.gov/sites/default/files/2019-12/os74.pdf",
-    "dated": "2019 edition, posted December 21, 2019"
+    "label": "Oklahoma Statutes, title 74, State government",
+    "url": "https://www.oklegislature.gov/OK_Statutes/CompleteTitles/os74.pdf",
+    "dated": "Read December 26, 2026"
    },
    "how": "official",
-   "asks": "The text read is the 2019 edition; check for later changes before relying on it."
+   "asks": null
   },
   {
    "id": "ok-joint-action",
@@ -54199,12 +56077,12 @@
    "quote": "Any two or more public agencies may enter into agreements with one another for joint or cooperative action pursuant to the provisions of this act",
    "cite": "74 O.S. 1004(B)",
    "source": {
-    "label": "Oklahoma Statutes, Title 74, State government",
-    "url": "https://www.oksenate.gov/sites/default/files/2019-12/os74.pdf",
-    "dated": "2019 edition, posted December 21, 2019"
+    "label": "Oklahoma Statutes, title 74, State government",
+    "url": "https://www.oklegislature.gov/OK_Statutes/CompleteTitles/os74.pdf",
+    "dated": "Read December 26, 2026"
    },
    "how": "official",
-   "asks": "The text read is the 2019 edition; check for later changes before relying on it."
+   "asks": null
   },
   {
    "id": "ok-energy-savings",
@@ -54306,22 +56184,22 @@
    "conditions": [
     {
      "text": "Bids are not required for these purchases.",
-     "quote": "The procurements made pursuant to the provisions of this measure shall not be subject to competitive bid requirements.",
-     "cite": "2022 State Use Program act"
+     "quote": "Procurements made pursuant to the provisions of this section shall not be subject to competitive bid requirements.",
+     "cite": "74 O.S. 3007(D)"
     }
    ],
    "limits": [],
    "approver": null,
    "papers": [],
-   "quote": "The measure authorizes any county or municipality to purchase goods and services from qualified organizations.",
-   "cite": "2022 State Use Program act, amending 74 O.S. 3001 and following",
+   "quote": "Any municipality or county agency of this state is authorized to purchase products and services from any qualified organization as defined in Section 3003 of this title.",
+   "cite": "74 O.S. 3007(D)",
    "source": {
-    "label": "Oklahoma Senate, 2022 session highlights",
-    "url": "https://www.oksenate.gov/sites/default/files/2023-11/2022%20Session%20Highlights_0.pdf",
-    "dated": "2022 session"
+    "label": "Oklahoma Statutes, title 74, State government",
+    "url": "https://www.oklegislature.gov/OK_Statutes/CompleteTitles/os74.pdf",
+    "dated": "Read December 26, 2026"
    },
    "how": "official",
-   "asks": "This comes from the Senate's summary of the 2022 law, not the law itself; check the program's current list and rules."
+   "asks": "Check that the organization is on the program's current list."
   },
   {
    "id": "ok-change-orders",
@@ -54348,7 +56226,7 @@
    "limits": [
     {
      "text": "Going over the ceiling means bidding the unfinished work again.",
-     "quote": "shall require a readvertising for bids on the incomplete portions of the contract",
+     "quote": "shall require a readvertising for bids or re-solicitation of quotes on the incomplete portions of the contract",
      "cite": "61 O.S. 121(C)"
     }
    ],
@@ -54361,12 +56239,12 @@
    "quote": "Change orders or addenda to public construction contracts of One Million Dollars ($1,000,000.00) or less shall not exceed a fifteen percent (15%) cumulative increase in the original contract amount.",
    "cite": "61 O.S. 121(A)",
    "source": {
-    "label": "Oklahoma Statutes, Title 61, Public works",
-    "url": "https://www.oksenate.gov/sites/default/files/2019-12/os61.pdf",
-    "dated": "2019 edition, posted December 21, 2019"
+    "label": "Oklahoma Statutes, title 61, Public buildings and public works",
+    "url": "https://www.oklegislature.gov/OK_Statutes/CompleteTitles/os61.pdf",
+    "dated": "As the state published it on November 11, 2026"
    },
    "how": "official",
-   "asks": "The text read is the 2019 edition; check for later changes before relying on it."
+   "asks": null
   },
   {
    "id": "okc-reverse-auction",
@@ -54413,7 +56291,7 @@
    "things": [],
    "min": null,
    "max": 25000,
-   "only": "Check the current limit first",
+   "only": null,
    "conditions": [
     {
      "text": "The purchase must be made on one purchase order.",
@@ -54430,15 +56308,15 @@
    ],
    "approver": null,
    "papers": [],
-   "quote": "increases the cap for county agents making purchases or lease agreements without following bidding procedures from $15,000.00 to $25,000.00",
-   "cite": "2021 SB 840, amending 19 O.S. 1501(A)(3)(a)",
+   "quote": "when the purchase does not exceed Twenty-five Thousand Dollars ($25,000.00) by department.",
+   "cite": "19 O.S. 1501(A)(3)(a)",
    "source": {
-    "label": "Oklahoma Senate, 2021 session overview, read with Title 19",
-    "url": "https://www.oksenate.gov/sites/default/files/2022-08/2021%20Session%20Overview.pdf",
-    "dated": "2021 session; statute text is the 2019 edition"
+    "label": "Oklahoma Statutes, title 19, Counties",
+    "url": "https://www.oklegislature.gov/OK_Statutes/CompleteTitles/os19.pdf",
+    "dated": "Read December 26, 2026"
    },
    "how": "official",
-   "asks": "A 2026 law (HB 3418) changed some county dollar limits for bids and quotes; its new figures were not found, so confirm the current limit first."
+   "asks": "The limit counts by department."
   },
   {
    "id": "okk-single-source",
@@ -54460,12 +56338,12 @@
    "quote": "when articles and items are covered by single-source contracts",
    "cite": "19 O.S. 1501(A)(3)(c)",
    "source": {
-    "label": "Oklahoma Statutes, Title 19, Counties",
-    "url": "https://www.oksenate.gov/sites/default/files/2019-12/os19.pdf",
-    "dated": "2019 edition, posted December 21, 2019"
+    "label": "Oklahoma Statutes, title 19, Counties",
+    "url": "https://www.oklegislature.gov/OK_Statutes/CompleteTitles/os19.pdf",
+    "dated": "Read December 26, 2026"
    },
    "how": "official",
-   "asks": "The law read does not say how to prove a single source, so ask the county clerk or district attorney. The text read is the 2019 edition; check for later changes before relying on it."
+   "asks": "The law read does not say how to prove a single source, so ask the county clerk or district attorney."
   },
   {
    "id": "okk-maintenance",
@@ -54492,12 +56370,12 @@
    "quote": "service or maintenance contracts on equipment or machinery which are entered into at the time of the purchase of the equipment or machinery",
    "cite": "19 O.S. 1501(A)(3)(d)",
    "source": {
-    "label": "Oklahoma Statutes, Title 19, Counties",
-    "url": "https://www.oksenate.gov/sites/default/files/2019-12/os19.pdf",
-    "dated": "2019 edition, posted December 21, 2019"
+    "label": "Oklahoma Statutes, title 19, Counties",
+    "url": "https://www.oklegislature.gov/OK_Statutes/CompleteTitles/os19.pdf",
+    "dated": "Read December 26, 2026"
    },
    "how": "official",
-   "asks": "The text read is the 2019 edition; check for later changes before relying on it."
+   "asks": null
   },
   {
    "id": "okk-road-materials",
@@ -54525,12 +56403,12 @@
    "quote": "when materials for road or bridge improvements do not exceed Seven Dollars ($7.00) per yard or per ton",
    "cite": "19 O.S. 1501(A)(3)(f)",
    "source": {
-    "label": "Oklahoma Statutes, Title 19, Counties",
-    "url": "https://www.oksenate.gov/sites/default/files/2019-12/os19.pdf",
-    "dated": "2019 edition, posted December 21, 2019"
+    "label": "Oklahoma Statutes, title 19, Counties",
+    "url": "https://www.oklegislature.gov/OK_Statutes/CompleteTitles/os19.pdf",
+    "dated": "Read December 26, 2026"
    },
    "how": "official",
-   "asks": "Confirm the $7 figure, which comes from the 2019 edition."
+   "asks": null
   },
   {
    "id": "okk-fuel",
@@ -54561,15 +56439,15 @@
      "cite": "19 O.S. 1501(A)(3)(g)"
     }
    ],
-   "quote": "purchases of fuel if the county purchasing agent obtains telephone quotes from at least three vendors prior to the purchase and the lowest and best quote is selected",
+   "quote": "purchases of fuel if the county purchasing agent obtains quotes from at least three vendors prior to the purchase and the lowest and best quote is selected.",
    "cite": "19 O.S. 1501(A)(3)(g)",
    "source": {
-    "label": "Oklahoma Statutes, Title 19, Counties",
-    "url": "https://www.oksenate.gov/sites/default/files/2019-12/os19.pdf",
-    "dated": "2019 edition, posted December 21, 2019"
+    "label": "Oklahoma Statutes, title 19, Counties",
+    "url": "https://www.oklegislature.gov/OK_Statutes/CompleteTitles/os19.pdf",
+    "dated": "Read December 26, 2026"
    },
    "how": "official",
-   "asks": "The text read is the 2019 edition; check for later changes before relying on it."
+   "asks": null
   },
   {
    "id": "okk-jail-food",
@@ -54592,7 +56470,7 @@
    "conditions": [
     {
      "text": "Counties over 100,000 people need telephone quotes or bids.",
-     "quote": "in counties having a population in excess of one hundred thousand (100,000) persons, the county purchasing agent shall follow bidding procedures as provided by law unless the county purchasing agent obtains telephone quotes",
+     "quote": "the county purchasing agent shall follow bidding procedures as provided by law unless the county purchasing agent obtains quotes pursuant to the whole total of food items requisitioned prior to the purchase",
      "cite": "19 O.S. 1501(A)(3)(i)"
     }
    ],
@@ -54602,12 +56480,12 @@
    "quote": "purchases of food for prisoners incarcerated in the county jail",
    "cite": "19 O.S. 1501(A)(3)(i)",
    "source": {
-    "label": "Oklahoma Statutes, Title 19, Counties",
-    "url": "https://www.oksenate.gov/sites/default/files/2019-12/os19.pdf",
-    "dated": "2019 edition, posted December 21, 2019"
+    "label": "Oklahoma Statutes, title 19, Counties",
+    "url": "https://www.oklegislature.gov/OK_Statutes/CompleteTitles/os19.pdf",
+    "dated": "Read December 26, 2026"
    },
    "how": "official",
-   "asks": "The text read is the 2019 edition; check for later changes before relying on it."
+   "asks": null
   },
   {
    "id": "okk-used-equipment",
@@ -54630,22 +56508,27 @@
    "conditions": [],
    "limits": [
     {
-     "text": "The selling government must be under the state purchasing act or similar bidding rules.",
-     "quote": "from a political subdivision of the state if the political subdivision is subject to such act or a similar competitive bidding procedure",
+     "text": "A state agency that sells must be under the state purchasing act.",
+     "quote": "may purchase materials, tools, apparatus, machinery or equipment from a state agency, if the agency is subject to the Oklahoma Central Purchasing Act.",
      "cite": "19 O.S. 421.1(D)"
+    },
+    {
+     "text": "Another county or local government can sell at a price both governing bodies agree on.",
+     "quote": "enter into an agreement with any tribal governmental entity or other county or political subdivision for the purpose of selling, transferring, trading or otherwise disposing of equipment or materials at a price agreed upon by both governing bodies",
+     "cite": "19 O.S. 421.1(E)"
     }
    ],
    "approver": null,
    "papers": [],
-   "quote": "purchases of tools, apparatus, machinery or equipment from a state agency or a political subdivision of the state as provided for in subsection C of Section 421.1 of this title",
+   "quote": "h. purchases of tools, apparatus, machinery, or equipment from a state agency or a political subdivision of the state as provided for in subsection C of Section 421.1 of this title",
    "cite": "19 O.S. 1501(A)(3)(h)",
    "source": {
-    "label": "Oklahoma Statutes, Title 19, Counties",
-    "url": "https://www.oksenate.gov/sites/default/files/2019-12/os19.pdf",
-    "dated": "2019 edition, posted December 21, 2019"
+    "label": "Oklahoma Statutes, title 19, Counties",
+    "url": "https://www.oklegislature.gov/OK_Statutes/CompleteTitles/os19.pdf",
+    "dated": "Read December 26, 2026"
    },
    "how": "official",
-   "asks": "A 2021 law widened this to more local sellers at a price both governing bodies agree on; check the current text of 19 O.S. 421.1."
+   "asks": "The county law points to 421.1(C), which is about selling. The rules on buying from another government are in 421.1(D) and (E)."
   },
   {
    "id": "okk-state-price",
@@ -54667,12 +56550,12 @@
    "quote": "any item or items bid by the Office of Management and Enterprise Services which may be purchased by the county, provided the vendor is willing to supply the item or items to the county at the bid price",
    "cite": "19 O.S. 1501(A)(3)(m)",
    "source": {
-    "label": "Oklahoma Statutes, Title 19, Counties",
-    "url": "https://www.oksenate.gov/sites/default/files/2019-12/os19.pdf",
-    "dated": "2019 edition, posted December 21, 2019"
+    "label": "Oklahoma Statutes, title 19, Counties",
+    "url": "https://www.oklegislature.gov/OK_Statutes/CompleteTitles/os19.pdf",
+    "dated": "Read December 26, 2026"
    },
    "how": "official",
-   "asks": "The text read is the 2019 edition; check for later changes before relying on it."
+   "asks": null
   },
   {
    "id": "okk-local-match",
@@ -54694,12 +56577,12 @@
    "quote": "if the same exact item is available from a local vendor at or below the price listed on the state bid list or the General Services Administration list, the item may be obtained from the vendor",
    "cite": "19 O.S. 1501(A)(3)(l)",
    "source": {
-    "label": "Oklahoma Statutes, Title 19, Counties",
-    "url": "https://www.oksenate.gov/sites/default/files/2019-12/os19.pdf",
-    "dated": "2019 edition, posted December 21, 2019"
+    "label": "Oklahoma Statutes, title 19, Counties",
+    "url": "https://www.oklegislature.gov/OK_Statutes/CompleteTitles/os19.pdf",
+    "dated": "Read December 26, 2026"
    },
    "how": "official",
-   "asks": "This does not by itself let a county order from a federal contract. The text read is the 2019 edition; check for later changes before relying on it."
+   "asks": "This does not by itself let a county order from a federal contract."
   },
   {
    "id": "okk-national-coop",
@@ -54721,12 +56604,12 @@
    "quote": "counties may participate in a nationwide purchasing program sponsored by the national association representing counties and local cooperative procurement agreements entered into by the counties and other local jurisdictions or any other competitively bid nationwide purchasing program",
    "cite": "19 O.S. 1501(A)(3)(p)",
    "source": {
-    "label": "Oklahoma Statutes, Title 19, Counties",
-    "url": "https://www.oksenate.gov/sites/default/files/2019-12/os19.pdf",
-    "dated": "2019 edition, posted December 21, 2019"
+    "label": "Oklahoma Statutes, title 19, Counties",
+    "url": "https://www.oklegislature.gov/OK_Statutes/CompleteTitles/os19.pdf",
+    "dated": "Read December 26, 2026"
    },
    "how": "official",
-   "asks": "Construction bought this way still needs open bidding under 61 O.S. 103(G). The text read is the 2019 edition; check for later changes before relying on it."
+   "asks": "Construction bought this way still needs open bidding under 61 O.S. 103(G)."
   },
   {
    "id": "okk-multi-county",
@@ -54764,12 +56647,12 @@
    "quote": "when an item or items have been competitively bid by a county, or on behalf of a group of counties",
    "cite": "19 O.S. 1501(A)(3)(o)",
    "source": {
-    "label": "Oklahoma Statutes, Title 19, Counties",
-    "url": "https://www.oksenate.gov/sites/default/files/2019-12/os19.pdf",
-    "dated": "2019 edition, posted December 21, 2019"
+    "label": "Oklahoma Statutes, title 19, Counties",
+    "url": "https://www.oklegislature.gov/OK_Statutes/CompleteTitles/os19.pdf",
+    "dated": "Read December 26, 2026"
    },
    "how": "official",
-   "asks": "The text read is the 2019 edition; check for later changes before relying on it."
+   "asks": null
   },
   {
    "id": "okk-emergency",
@@ -54795,12 +56678,12 @@
    "quote": "when the Governor declares an emergency in a county, the district attorney of that county shall have the authority to temporarily waive competitive bidding procedures for purchases that may expedite a response to the emergency situation",
    "cite": "19 O.S. 1501(A)(3)(q)",
    "source": {
-    "label": "Oklahoma Statutes, Title 19, Counties",
-    "url": "https://www.oksenate.gov/sites/default/files/2019-12/os19.pdf",
-    "dated": "2019 edition, posted December 21, 2019"
+    "label": "Oklahoma Statutes, title 19, Counties",
+    "url": "https://www.oklegislature.gov/OK_Statutes/CompleteTitles/os19.pdf",
+    "dated": "Read December 26, 2026"
    },
    "how": "official",
-   "asks": "The text read is the 2019 edition; check for later changes before relying on it."
+   "asks": null
   },
   {
    "id": "okk-no-bids",
@@ -54834,12 +56717,12 @@
    "quote": "the purchasing agent shall solicit and record at least three quotes of current prices available to the county and authorize the purchase of goods or services based on the lowest and best quote",
    "cite": "19 O.S. 1505(B)(6)(b)",
    "source": {
-    "label": "Oklahoma Statutes, Title 19, Counties",
-    "url": "https://www.oksenate.gov/sites/default/files/2019-12/os19.pdf",
-    "dated": "2019 edition, posted December 21, 2019"
+    "label": "Oklahoma Statutes, title 19, Counties",
+    "url": "https://www.oklegislature.gov/OK_Statutes/CompleteTitles/os19.pdf",
+    "dated": "Read December 26, 2026"
    },
    "how": "official",
-   "asks": "The text read is the 2019 edition; check for later changes before relying on it."
+   "asks": null
   },
   {
    "id": "ok-sch-works-1",
@@ -54977,6 +56860,263 @@
    "source": {
     "label": "Oklahoma Statutes, title 61, as published by the legislature",
     "url": "https://www.oklegislature.gov/OK_Statutes/CompleteTitles/os61.pdf",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "oks-fair",
+   "state": "OK",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "small",
+   "name": "State agency purchases up to $25,000",
+   "covers": "A state agency can make a purchase of $25,000 or less without bids when the process is fair and reasonable.",
+   "things": [],
+   "min": null,
+   "max": 25000,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "Splitting a purchase to avoid bidding can cost a state employee the job.",
+     "quote": "No agency shall use split purchasing for the purpose of evading the requirement of competitive bidding",
+     "cite": "74 O.S. 85.7(A)(4)"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "state agencies shall make acquisitions not exceeding Twenty-five Thousand Dollars ($25,000.00), provided the acquisition process is fair and reasonable",
+   "cite": "74 O.S. 85.5",
+   "source": {
+    "label": "Oklahoma Statutes, title 74, State government",
+    "url": "https://www.oklegislature.gov/OK_Statutes/CompleteTitles/os74.pdf",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": "Follow the state purchasing office's rules on what counts as fair and reasonable."
+  },
+  {
+   "id": "oks-certified",
+   "state": "OK",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "small",
+   "name": "State agency purchases up to $250,000 run by the agency",
+   "covers": "An agency with a certified procurement officer and approved procedures can run its own purchase from $25,000 up to $250,000.",
+   "things": [],
+   "min": 25000.01,
+   "max": 250000,
+   "only": "Only agencies with a certified procurement officer and approved procedures",
+   "conditions": [],
+   "limits": [
+    {
+     "text": "Splitting a purchase to avoid bidding can cost a state employee the job.",
+     "quote": "No agency shall use split purchasing for the purpose of evading the requirement of competitive bidding",
+     "cite": "74 O.S. 85.7(A)(4)"
+    },
+    {
+     "text": "An agency without its own higher limit sends anything above $50,000 to the state purchasing office.",
+     "quote": "no state agency shall make an acquisition for an amount exceeding Fifty Thousand Dollars ($50,000.00) or the limit determined by the State Purchasing Director",
+     "cite": "74 O.S. 85.7(A)(1)(b)"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "state agencies with certified procurement officers and internal purchasing procedures found compliant by the State Purchasing Director may make acquisitions in excess of the fair and reasonable acquisition threshold amount",
+   "cite": "74 O.S. 85.5",
+   "source": {
+    "label": "Oklahoma Statutes, title 74, State government",
+    "url": "https://www.oklegislature.gov/OK_Statutes/CompleteTitles/os74.pdf",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": "The state's administrative rules say how bids are taken at each amount."
+  },
+  {
+   "id": "oks-sole",
+   "state": "OK",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "sole",
+   "name": "Only one supplier for a state agency",
+   "covers": "A state agency can buy without bids when only one supplier can provide what it needs.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "Wanting one brand is different: that still takes bids.",
+     "quote": "a sole brand acquisition is subject to such competitive bidding requirements",
+     "cite": "74 O.S. 85.44D.1(A)(1)"
+    }
+   ],
+   "approver": null,
+   "papers": [
+    {
+     "text": "A signed certification that this is the only supplier, and why.",
+     "quote": "a certification signed by the chief administrative officer of the state agency",
+     "cite": "74 O.S. 85.44D.1(A)(2)"
+    }
+   ],
+   "quote": "A sole source acquisition is exempt from competitive bidding procedures",
+   "cite": "74 O.S. 85.44D.1(A)(1)",
+   "source": {
+    "label": "Oklahoma Statutes, title 74, State government",
+    "url": "https://www.oklegislature.gov/OK_Statutes/CompleteTitles/os74.pdf",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "ok-sch-own-crew",
+   "state": "OK",
+   "gov": null,
+   "entity": "school_district",
+   "use": "rule",
+   "path": "special",
+   "name": "School building work by its own staff",
+   "covers": "A school district can put up a building or make improvements with its own workers instead of bidding the work.",
+   "things": [
+    "construction"
+   ],
+   "min": null,
+   "max": null,
+   "only": "Only work done by the district’s own staff",
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "school district from erecting a building or making improvements on a force account basis.",
+   "cite": "61 O.S. 103.4",
+   "source": {
+    "label": "Oklahoma Statutes, title 61, Public buildings and public works",
+    "url": "https://www.oklegislature.gov/OK_Statutes/CompleteTitles/os61.pdf",
+    "dated": "As the state published it on November 11, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "okk-officer-emergency",
+   "state": "OK",
+   "gov": null,
+   "entity": "county",
+   "use": "rule",
+   "path": "emergency",
+   "name": "County officer’s emergency, up to $5,000",
+   "covers": "A county officer who certifies an emergency can spend up to $5,000 at once without the usual steps.",
+   "things": [],
+   "min": null,
+   "max": 5000,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [
+    {
+     "text": "A written explanation of the emergency, attached to the purchase order.",
+     "quote": "The county officer shall give the county purchasing agent a written explanation of the emergency.",
+     "cite": "19 O.S. 1505(I)"
+    }
+   ],
+   "quote": "The procedures provided for in this section shall not apply when a county officer certifies that an emergency exists requiring an immediate expenditure of funds.",
+   "cite": "19 O.S. 1505(I)",
+   "source": {
+    "label": "Oklahoma Statutes, title 19, Counties",
+    "url": "https://www.oklegislature.gov/OK_Statutes/CompleteTitles/os19.pdf",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "okk-second-bidder",
+   "state": "OK",
+   "gov": null,
+   "entity": "county",
+   "use": "rule",
+   "path": "special",
+   "name": "The winning supplier can’t deliver",
+   "covers": "When the lowest bidder can’t supply an item, the county can take quotes or go to the next best bidder.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": "Only when the winning bidder can’t deliver",
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "the purchasing agent may solicit quotes for the item or items needed or select the next lowest and best bidder from the list of qualified bidders",
+   "cite": "19 O.S. 1501(A)(3)(k)",
+   "source": {
+    "label": "Oklahoma Statutes, title 19, Counties",
+    "url": "https://www.oklegislature.gov/OK_Statutes/CompleteTitles/os19.pdf",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": "A 2025 law changed this part."
+  },
+  {
+   "id": "okk-engineering-district",
+   "state": "OK",
+   "gov": null,
+   "entity": "county",
+   "use": "rule",
+   "path": "interlocal",
+   "name": "Work by a Circuit Engineering District",
+   "covers": "A county can sign an agreement with its Circuit Engineering District for the services that district offers.",
+   "things": [
+    "engineering",
+    "road work",
+    "bridge work"
+   ],
+   "min": null,
+   "max": null,
+   "only": "Only services a Circuit Engineering District offers",
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "shall prohibit counties from requesting and entering into interlocal agreements pursuant to the Interlocal Cooperation Act for services offered by Circuit Engineering Districts",
+   "cite": "19 O.S. 1505",
+   "source": {
+    "label": "Oklahoma Statutes, title 19, Counties",
+    "url": "https://www.oklegislature.gov/OK_Statutes/CompleteTitles/os19.pdf",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "okk-auction-cash",
+   "state": "OK",
+   "gov": null,
+   "entity": "county",
+   "use": "rule",
+   "path": "special",
+   "name": "Buying with the money from the county’s own auction",
+   "covers": "A county can use what it earned selling property at a public auction to buy items at that same auction.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": "Only at the same auction, for items already listed as needed",
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "that county may use those proceeds to acquire items previously identified as needed by the county at the same public auction",
+   "cite": "19 O.S. 1501(A)(3)(n)",
+   "source": {
+    "label": "Oklahoma Statutes, title 19, Counties",
+    "url": "https://www.oklegislature.gov/OK_Statutes/CompleteTitles/os19.pdf",
     "dated": "Read December 26, 2026"
    },
    "how": "official",
@@ -57809,6 +59949,62 @@
    "asks": "The amount changes every January. The sections of the Public School Code themselves weren’t read, only the state’s notice of the amounts."
   },
   {
+   "id": "pas-small",
+   "state": "PA",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "small",
+   "name": "State agency purchases up to $10,000",
+   "covers": "A Commonwealth agency can buy materials or services at $10,000 or less without bids.",
+   "things": [],
+   "min": null,
+   "max": 10000,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "No Documents ≤ $10,000",
+   "cite": "Procurement Handbook, part I, chapter 7",
+   "source": {
+    "label": "Pennsylvania Procurement Handbook, part I, chapter 7",
+    "url": "https://www.pa.gov/content/dam/copapwp-pagov/en/dgs/documents/documents/procurement-forms/handbook/pt1/pt%20i%20ch%2007%20thresholds%20and%20delegations.pdf",
+    "dated": "July 2024"
+   },
+   "asks": null
+  },
+  {
+   "id": "pas-repair",
+   "state": "PA",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "special",
+   "name": "Equipment repair by its maker",
+   "covers": "A Commonwealth agency can buy repairs and parts from the equipment’s maker or its authorized dealer without bids, up to $25,000.",
+   "things": [
+    "equipment repair",
+    "equipment maintenance",
+    "repair parts"
+   ],
+   "min": null,
+   "max": 25000,
+   "only": "Only from the maker or its authorized dealer",
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "agencies are authorized to procure, on a no-bid basis, up to $25,000",
+   "cite": "Procurement Handbook, part I, chapter 7",
+   "source": {
+    "label": "Pennsylvania Procurement Handbook, part I, chapter 7",
+    "url": "https://www.pa.gov/content/dam/copapwp-pagov/en/dgs/documents/documents/procurement-forms/handbook/pt1/pt%20i%20ch%2007%20thresholds%20and%20delegations.pdf",
+    "dated": "July 2024"
+   },
+   "asks": null
+  },
+  {
    "id": "prm-quotes",
    "state": "PR",
    "gov": null,
@@ -58934,6 +61130,136 @@
     "dated": "Read December 26, 2026"
    },
    "how": "official",
+   "asks": null
+  },
+  {
+   "id": "ris-small",
+   "state": "RI",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "small",
+   "name": "State agency purchases up to $500",
+   "covers": "A state agency can buy without bids up to $500, if the price is reasonable.",
+   "things": [],
+   "min": null,
+   "max": 500,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "A purchase can’t be split to get under the line.",
+     "quote": "Under no circumstance shall purchases exceeding $500 be artificially divided into component parts",
+     "cite": "220-RICR-30-00-9.4(D)"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "Competitive bids shall not be required for purchase orders up to $500 in value if the prices are considered to be reasonable.",
+   "cite": "220-RICR-30-00-9.4(A)",
+   "source": {
+    "label": "Rhode Island purchasing regulation, 220-RICR-30-00-9",
+    "url": "https://risos-apa-production-public.s3.amazonaws.com/DOA/REG_13095_20240126162203690.pdf",
+    "dated": "2024"
+   },
+   "asks": null
+  },
+  {
+   "id": "ris-sole",
+   "state": "RI",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "sole_source",
+   "name": "Only one supplier for the state",
+   "covers": "The state can buy without competition when it finds in writing that only one source can supply it.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "The chief purchasing officer or a senior purchasing official, in writing.",
+    "quote": "the Chief Purchasing Officer or member of the executive department, above the level of purchasing officer determines, in writing",
+    "cite": "220-RICR-30-00-9.5(A)"
+   },
+   "papers": [],
+   "quote": "there is only one source for the required supply, service, or construction item",
+   "cite": "220-RICR-30-00-9.5(A)",
+   "source": {
+    "label": "Rhode Island purchasing regulation, 220-RICR-30-00-9",
+    "url": "https://risos-apa-production-public.s3.amazonaws.com/DOA/REG_13095_20240126162203690.pdf",
+    "dated": "2024"
+   },
+   "asks": null
+  },
+  {
+   "id": "ris-emergency",
+   "state": "RI",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "emergency",
+   "name": "Emergencies in Rhode Island state government",
+   "covers": "The state can buy at once when public health, welfare or safety is under threat.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "It still gets as much competition as it can.",
+     "quote": "such emergency procurements shall be made with such competition as is practicable under the circumstances",
+     "cite": "220-RICR-30-00-9.6(A)"
+    }
+   ],
+   "limits": [],
+   "approver": {
+    "text": "The purchasing agent, or someone the agent authorizes.",
+    "quote": "the Purchasing Agent may make or authorize others to make emergency procurements",
+    "cite": "220-RICR-30-00-9.6(A)"
+   },
+   "papers": [],
+   "quote": "there exists a threat to public health, welfare or safety under emergency conditions",
+   "cite": "220-RICR-30-00-9.6(A)",
+   "source": {
+    "label": "Rhode Island purchasing regulation, 220-RICR-30-00-9",
+    "url": "https://risos-apa-production-public.s3.amazonaws.com/DOA/REG_13095_20240126162203690.pdf",
+    "dated": "2024"
+   },
+   "asks": null
+  },
+  {
+   "id": "ris-oral",
+   "state": "RI",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "small",
+   "name": "State agency purchases under $1,000, on oral quotes",
+   "covers": "Over $500 and just under $1,000, the state can take prices by phone or in person.",
+   "things": [],
+   "min": 500,
+   "max": 999.99,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Sealed written quotes start above $1,000.",
+     "quote": "competitive bids shall be obtained in the form of sealed written quotations for all procurements exceeding one thousand dollars ($1,000)",
+     "cite": "220-RICR-30-00-5"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Oral quotations (including telephone) may be solicited for purchase orders with a value less than one thousand dollars ($1,000).",
+   "cite": "220-RICR-30-00-5",
+   "source": {
+    "label": "Rhode Island purchasing regulation, 220-RICR-30-00-5",
+    "url": "https://risos-apa-production-public.s3.amazonaws.com/DOA/REG_13094_20240126162312205.pdf",
+    "dated": "2024"
+   },
    "asks": null
   },
   {
@@ -60764,6 +63090,32 @@
     "dated": "Read December 26, 2026"
    },
    "how": "official",
+   "asks": null
+  },
+  {
+   "id": "sds-quotes",
+   "state": "SD",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "small",
+   "name": "State agency purchases up to $50,000, on informal quotes",
+   "covers": "Up to $50,000, a state agency can ask for quotes informally, online, in writing or by phone.",
+   "things": [],
+   "min": null,
+   "max": 50000,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "is utilized for the informal solicitation of prices for purchases of supplies and/or services that do not exceed $50,000",
+   "cite": "Vendor manual, Request for Quotation",
+   "source": {
+    "label": "South Dakota Office of Procurement Management, vendor manual",
+    "url": "https://www.sd.gov/sys_attachment.do?sys_id=e0445b091bd1f210df4edb1de54bcb47&sysparm_viewer_table=kb_knowledge&sysparm_viewer_id=484497091bd1f210df4edb1de54bcbb7",
+    "dated": "No date on it"
+   },
    "asks": null
   },
   {
@@ -72008,6 +74360,64 @@
    "asks": null
   },
   {
+   "id": "vas-small",
+   "state": "VA",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "small",
+   "name": "State agency purchases up to $10,000, on one quote",
+   "covers": "At $10,000 or less, a state agency can buy goods or nonprofessional services on one written or phone quote.",
+   "things": [],
+   "min": null,
+   "max": 10000,
+   "only": null,
+   "conditions": [
+    {
+     "text": "The quote comes from a certified micro business where there is one.",
+     "quote": "from a DSBSD-certified micro business, if available",
+     "cite": "APSPM 5.3(a)"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "purchases may be made upon receipt of a minimum of one (1) written or telephone (oral) quotation",
+   "cite": "APSPM 5.3(a)",
+   "source": {
+    "label": "Virginia Agency Procurement and Surplus Property Manual",
+    "url": "https://dgs.virginia.gov/globalassets/business-units/dps/documents/apspm/APSPM_2026_PIM46_Final_9.24.26.pdf",
+    "dated": "2026"
+   },
+   "asks": null
+  },
+  {
+   "id": "vas-informal",
+   "state": "VA",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "small",
+   "name": "State agency purchases to $100,000, by unsealed bids",
+   "covers": "Over $10,000 and up to $100,000, a state agency asks for unsealed bids or proposals on eVA, the state’s purchasing site.",
+   "things": [],
+   "min": 10000,
+   "max": 100000,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "eVA shall be used to solicit and receive bids for goods and nonprofessional services over $10,000 up to and including $100,000",
+   "cite": "APSPM 5.6(a)",
+   "source": {
+    "label": "Virginia Agency Procurement and Surplus Property Manual",
+    "url": "https://dgs.virginia.gov/globalassets/business-units/dps/documents/apspm/APSPM_2026_PIM46_Final_9.24.26.pdf",
+    "dated": "2026"
+   },
+   "asks": null
+  },
+  {
    "id": "vt-state-agent",
    "state": "VT",
    "gov": null,
@@ -73996,6 +76406,390 @@
    "asks": null
   },
   {
+   "id": "wax-direct",
+   "state": "WA",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "small",
+   "name": "State agency direct buys up to $40,000",
+   "covers": "A state agency can buy goods or services straight from any supplier up to $40,000.",
+   "things": [],
+   "min": null,
+   "max": 40000,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "Taxes don’t count toward the limit, and shipping does.",
+     "quote": "Direct Buy Levels include shipping and handling costs but exclude taxes and finance charges.",
+     "cite": "DES-125-03, 2(b)"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "Direct Buy Level 1: Up to $40,000",
+   "cite": "DES-125-03, 1(a)",
+   "source": {
+    "label": "Washington Department of Enterprise Services, Direct Buy policy DES-125-03",
+    "url": "https://des.wa.gov/sites/default/files/policy-documents/POL-DES-125-03DirectBuy_0.pdf",
+    "dated": "2025"
+   },
+   "asks": null
+  },
+  {
+   "id": "wax-local",
+   "state": "WA",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "small",
+   "name": "State agency direct buys to $50,000",
+   "covers": "Up to $50,000, a state agency can buy straight from a Washington small business or a veteran-owned one.",
+   "things": [],
+   "min": 40000,
+   "max": 50000,
+   "only": "Only from a Washington small business or a veteran-owned business",
+   "conditions": [],
+   "limits": [
+    {
+     "text": "Taxes don’t count toward the limit, and shipping does.",
+     "quote": "Direct Buy Levels include shipping and handling costs but exclude taxes and finance charges.",
+     "cite": "DES-125-03, 2(b)"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "Direct Buy Level 2: $40,001 - $50,000 if the purchase is being made from a Washington small business or from a Veteran-owned business.",
+   "cite": "DES-125-03, 1(b)",
+   "source": {
+    "label": "Washington Department of Enterprise Services, Direct Buy policy DES-125-03",
+    "url": "https://des.wa.gov/sites/default/files/policy-documents/POL-DES-125-03DirectBuy_0.pdf",
+    "dated": "2025"
+   },
+   "asks": null
+  },
+  {
+   "id": "wax-quotes",
+   "state": "WA",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "small",
+   "name": "State agency direct buys to $100,000, on three quotes",
+   "covers": "Up to $100,000, a state agency can buy after asking at least three Washington small businesses, or a certified veteran-owned one, for quotes.",
+   "things": [],
+   "min": 50000,
+   "max": 100000,
+   "only": "Only when Washington small or veteran-owned businesses are asked",
+   "conditions": [],
+   "limits": [
+    {
+     "text": "Taxes don’t count toward the limit, and shipping does.",
+     "quote": "Direct Buy Levels include shipping and handling costs but exclude taxes and finance charges.",
+     "cite": "DES-125-03, 2(b)"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "Direct Buy Level 3: $50,001 - $100,000",
+   "cite": "DES-125-03, 1(c)",
+   "source": {
+    "label": "Washington Department of Enterprise Services, Direct Buy policy DES-125-03",
+    "url": "https://des.wa.gov/sites/default/files/policy-documents/POL-DES-125-03DirectBuy_0.pdf",
+    "dated": "2025"
+   },
+   "asks": null
+  },
+  {
+   "id": "wad-fire-small",
+   "state": "WA",
+   "gov": null,
+   "entity": "special_district",
+   "use": "rule",
+   "path": "small",
+   "name": "Fire district purchases up to $75,500",
+   "covers": "A fire district can buy in any way its own rules accept up to $75,500.",
+   "things": [],
+   "min": null,
+   "max": 75500,
+   "only": "Only fire districts",
+   "conditions": [
+    {
+     "text": "Below the line, any method the district’s own rules accept will do.",
+     "quote": "A local government may use any internally acceptable method for procuring purchases less than the lower threshold in column two.",
+     "cite": "Table 1, page 8"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Fire District $75,500 $150,000",
+   "cite": "Table 1, page 9, on RCW 52.14.110",
+   "source": {
+    "label": "Washington State Auditor, Buying and Bidding: Essentials for making a purchase",
+    "url": "https://sao.wa.gov/sites/default/files/2026-03/FINAL_Buying%20and%20Bidding-2024_1.13.pdf",
+    "dated": "2026"
+   },
+   "asks": null
+  },
+  {
+   "id": "wad-fire-quotes",
+   "state": "WA",
+   "gov": null,
+   "entity": "special_district",
+   "use": "rule",
+   "path": "small",
+   "name": "Fire district purchases to $150,000, by the purchase contract process",
+   "covers": "A fire district can use the state’s purchase contract process instead of a formal bid over $75,500 and up to $150,000.",
+   "things": [],
+   "min": 75500,
+   "max": 150000,
+   "only": "Only fire districts",
+   "conditions": [
+    {
+     "text": "It follows the purchase contract process in RCW 39.04.190. Otherwise it has to bid.",
+     "quote": "If you do not use the purchase contract method or an alternative process, then you must formally competitively bid any purchases more than the lower bid threshold.",
+     "cite": "Table 1, page 8"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Fire District $75,500 $150,000",
+   "cite": "Table 1, page 9, on RCW 52.14.110",
+   "source": {
+    "label": "Washington State Auditor, Buying and Bidding: Essentials for making a purchase",
+    "url": "https://sao.wa.gov/sites/default/files/2026-03/FINAL_Buying%20and%20Bidding-2024_1.13.pdf",
+    "dated": "2026"
+   },
+   "asks": null
+  },
+  {
+   "id": "wad-parks-small",
+   "state": "WA",
+   "gov": null,
+   "entity": "special_district",
+   "use": "rule",
+   "path": "small",
+   "name": "Metropolitan parks district purchases up to $40,000",
+   "covers": "A metropolitan parks district can buy in any way its own rules accept up to $40,000.",
+   "things": [],
+   "min": null,
+   "max": 40000,
+   "only": "Only metropolitan parks districts",
+   "conditions": [
+    {
+     "text": "Below the line, any method the district’s own rules accept will do.",
+     "quote": "A local government may use any internally acceptable method for procuring purchases less than the lower threshold in column two.",
+     "cite": "Table 1, page 8"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Parks District, Metropolitan $40,000 $50,000",
+   "cite": "Table 1, page 10, on RCW 35.61.135",
+   "source": {
+    "label": "Washington State Auditor, Buying and Bidding: Essentials for making a purchase",
+    "url": "https://sao.wa.gov/sites/default/files/2026-03/FINAL_Buying%20and%20Bidding-2024_1.13.pdf",
+    "dated": "2026"
+   },
+   "asks": null
+  },
+  {
+   "id": "wad-parks-quotes",
+   "state": "WA",
+   "gov": null,
+   "entity": "special_district",
+   "use": "rule",
+   "path": "small",
+   "name": "Metropolitan parks district purchases to $50,000, by the purchase contract process",
+   "covers": "A metropolitan parks district can use the state’s purchase contract process instead of a formal bid over $40,000 and up to $50,000.",
+   "things": [],
+   "min": 40000,
+   "max": 50000,
+   "only": "Only metropolitan parks districts",
+   "conditions": [
+    {
+     "text": "It follows the purchase contract process in RCW 39.04.190. Otherwise it has to bid.",
+     "quote": "If you do not use the purchase contract method or an alternative process, then you must formally competitively bid any purchases more than the lower bid threshold.",
+     "cite": "Table 1, page 8"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Parks District, Metropolitan $40,000 $50,000",
+   "cite": "Table 1, page 10, on RCW 35.61.135",
+   "source": {
+    "label": "Washington State Auditor, Buying and Bidding: Essentials for making a purchase",
+    "url": "https://sao.wa.gov/sites/default/files/2026-03/FINAL_Buying%20and%20Bidding-2024_1.13.pdf",
+    "dated": "2026"
+   },
+   "asks": null
+  },
+  {
+   "id": "wad-pud-small",
+   "state": "WA",
+   "gov": null,
+   "entity": "special_district",
+   "use": "rule",
+   "path": "small",
+   "name": "Public utility district purchases up to $30,000",
+   "covers": "A public utility district can buy in any way its own rules accept up to $30,000.",
+   "things": [],
+   "min": null,
+   "max": 30000,
+   "only": "Only public utility districts",
+   "conditions": [
+    {
+     "text": "Below the line, any method the district’s own rules accept will do.",
+     "quote": "A local government may use any internally acceptable method for procuring purchases less than the lower threshold in column two.",
+     "cite": "Table 1, page 8"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Public Utility District (PUD) $30,000 $120,000",
+   "cite": "Table 1, page 10, on RCW 54.04.070 and 54.04.082",
+   "source": {
+    "label": "Washington State Auditor, Buying and Bidding: Essentials for making a purchase",
+    "url": "https://sao.wa.gov/sites/default/files/2026-03/FINAL_Buying%20and%20Bidding-2024_1.13.pdf",
+    "dated": "2026"
+   },
+   "asks": null
+  },
+  {
+   "id": "wad-pud-quotes",
+   "state": "WA",
+   "gov": null,
+   "entity": "special_district",
+   "use": "rule",
+   "path": "small",
+   "name": "Public utility district purchases to $120,000, by the purchase contract process",
+   "covers": "A public utility district can use the state’s purchase contract process instead of a formal bid over $30,000 and up to $120,000.",
+   "things": [],
+   "min": 30000,
+   "max": 120000,
+   "only": "Only public utility districts",
+   "conditions": [
+    {
+     "text": "It follows the purchase contract process in RCW 39.04.190. Otherwise it has to bid.",
+     "quote": "If you do not use the purchase contract method or an alternative process, then you must formally competitively bid any purchases more than the lower bid threshold.",
+     "cite": "Table 1, page 8"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Public Utility District (PUD) $30,000 $120,000",
+   "cite": "Table 1, page 10, on RCW 54.04.070 and 54.04.082",
+   "source": {
+    "label": "Washington State Auditor, Buying and Bidding: Essentials for making a purchase",
+    "url": "https://sao.wa.gov/sites/default/files/2026-03/FINAL_Buying%20and%20Bidding-2024_1.13.pdf",
+    "dated": "2026"
+   },
+   "asks": null
+  },
+  {
+   "id": "wad-water-small",
+   "state": "WA",
+   "gov": null,
+   "entity": "special_district",
+   "use": "rule",
+   "path": "small",
+   "name": "Water and sewer district purchases up to $40,000",
+   "covers": "A water-sewer district can buy in any way its own rules accept up to $40,000.",
+   "things": [],
+   "min": null,
+   "max": 40000,
+   "only": "Only water-sewer districts",
+   "conditions": [
+    {
+     "text": "Below the line, any method the district’s own rules accept will do.",
+     "quote": "A local government may use any internally acceptable method for procuring purchases less than the lower threshold in column two.",
+     "cite": "Table 1, page 8"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Water-Sewer District $40,000 $50,000",
+   "cite": "Table 1, page 10, on RCW 57.08.050",
+   "source": {
+    "label": "Washington State Auditor, Buying and Bidding: Essentials for making a purchase",
+    "url": "https://sao.wa.gov/sites/default/files/2026-03/FINAL_Buying%20and%20Bidding-2024_1.13.pdf",
+    "dated": "2026"
+   },
+   "asks": null
+  },
+  {
+   "id": "wad-water-quotes",
+   "state": "WA",
+   "gov": null,
+   "entity": "special_district",
+   "use": "rule",
+   "path": "small",
+   "name": "Water and sewer district purchases to $50,000, by the purchase contract process",
+   "covers": "A water-sewer district can use the state’s purchase contract process instead of a formal bid over $40,000 and up to $50,000.",
+   "things": [],
+   "min": 40000,
+   "max": 50000,
+   "only": "Only water-sewer districts",
+   "conditions": [
+    {
+     "text": "It follows the purchase contract process in RCW 39.04.190. Otherwise it has to bid.",
+     "quote": "If you do not use the purchase contract method or an alternative process, then you must formally competitively bid any purchases more than the lower bid threshold.",
+     "cite": "Table 1, page 8"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Water-Sewer District $40,000 $50,000",
+   "cite": "Table 1, page 10, on RCW 57.08.050",
+   "source": {
+    "label": "Washington State Auditor, Buying and Bidding: Essentials for making a purchase",
+    "url": "https://sao.wa.gov/sites/default/files/2026-03/FINAL_Buying%20and%20Bidding-2024_1.13.pdf",
+    "dated": "2026"
+   },
+   "asks": null
+  },
+  {
+   "id": "wad-irrigation",
+   "state": "WA",
+   "gov": null,
+   "entity": "special_district",
+   "use": "rule",
+   "path": "small",
+   "name": "Irrigation district purchases to $50,000",
+   "covers": "An irrigation district has to bid from the first dollar, unless it uses the state’s purchase contract process or its board has a policy, up to $50,000.",
+   "things": [],
+   "min": null,
+   "max": 50000,
+   "only": "Only irrigation districts",
+   "conditions": [
+    {
+     "text": "Its board can adopt a policy that waives sealed bids under $50,000.",
+     "quote": "adopt a policy to waive formal sealed bidding procedures for purchases less than $50,000",
+     "cite": "Table 1 notes, note 8"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Irrigation District $0 $50,000",
+   "cite": "Table 1, page 9, on RCW 87.03.437",
+   "source": {
+    "label": "Washington State Auditor, Buying and Bidding: Essentials for making a purchase",
+    "url": "https://sao.wa.gov/sites/default/files/2026-03/FINAL_Buying%20and%20Bidding-2024_1.13.pdf",
+    "dated": "2026"
+   },
+   "asks": null
+  },
+  {
    "id": "wic-works-1",
    "state": "WI",
    "gov": null,
@@ -74582,6 +77376,484 @@
    },
    "how": "official",
    "asks": "The law speaks of buying from a government. It doesn't say whether that covers buying from a company on another government's contract, so ask the attorney before using a co-op or state contract this way."
+  },
+  {
+   "id": "wi-energy",
+   "state": "WI",
+   "gov": null,
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Energy savings contracts",
+   "covers": "A local government can sign a contract that cuts energy or water costs with the provider that best suits it, even if it isn’t the cheapest.",
+   "things": [
+    "energy savings contracts",
+    "energy efficiency upgrades"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "It still asks for bids or sealed proposals first.",
+     "quote": "a local governmental unit shall solicit bids or competitive sealed proposals from qualified providers",
+     "cite": "Wis. Stat. 66.0133(3)"
+    },
+    {
+     "text": "The provider first reports the costs and guarantees a minimum saving.",
+     "quote": "guarantee specifying a minimum amount by which energy or operating costs",
+     "cite": "Wis. Stat. 66.0133(2)(b)"
+    }
+   ],
+   "limits": [],
+   "approver": {
+    "text": "The governing body awards it, at a meeting announced at least 10 days ahead.",
+    "quote": "at least 10 days’ notice of the meeting at which the body intends to award a performance contract",
+    "cite": "Wis. Stat. 66.0133(3)"
+   },
+   "papers": [
+    {
+     "text": "The provider’s report and guarantee, and bonds for the full amount",
+     "quote": "Each qualified provider under a performance contract shall provide labor and material payment and performance bonds",
+     "cite": "Wis. Stat. 66.0133(8)"
+    }
+   ],
+   "quote": "which need not be the lowest cost provider",
+   "cite": "Wis. Stat. 66.0133(3)",
+   "source": {
+    "label": "Wisconsin Statutes, chapter 66, General municipality law",
+    "url": "https://docs.legis.wisconsin.gov/statutes/statutes/66.pdf",
+    "dated": "Statutes as updated through December 4, 2026"
+   },
+   "asks": null
+  },
+  {
+   "id": "wi-interlocal",
+   "state": "WI",
+   "gov": null,
+   "entity": null,
+   "use": "rule",
+   "path": "interlocal",
+   "name": "Agreements between governments",
+   "covers": "Local governments can contract with each other, or with the state or a tribe in Wisconsin, to provide a service or do a job together.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "Each government can act only as far as its own legal powers go.",
+     "quote": "each may act under the contract to the extent of its lawful powers and duties",
+     "cite": "Wis. Stat. 66.0301(2)"
+    }
+   ],
+   "approver": null,
+   "papers": [
+    {
+     "text": "The signed agreement",
+     "quote": "A contract under this subsection may bind the contracting parties for the length of time specified in the contract",
+     "cite": "Wis. Stat. 66.0301(2)"
+    }
+   ],
+   "quote": "any municipality may contract with other municipalities and with federally recognized Indian tribes and bands in this state, for the receipt or furnishing of services or the joint exercise of any power or duty required or authorized by law",
+   "cite": "Wis. Stat. 66.0301(2)",
+   "source": {
+    "label": "Wisconsin Statutes, chapter 66, General municipality law",
+    "url": "https://docs.legis.wisconsin.gov/statutes/statutes/66.pdf",
+    "dated": "Statutes as updated through December 4, 2026"
+   },
+   "asks": "City road work by a county’s crew has its own limit, in Wis. Stat. 62.15(1d)."
+  },
+  {
+   "id": "wi-coop",
+   "state": "WI",
+   "gov": null,
+   "entity": null,
+   "use": "rule",
+   "path": "coop",
+   "name": "Joint contracts with the state or other governments",
+   "covers": "A local government can buy under a joint contract it shares with the state or with other local governments.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "It can’t be used for building work that has to be bid.",
+     "quote": "This subsection does not apply to construction contracts that are subject to s. 16.855 or 66.0901",
+     "cite": "Wis. Stat. 16.73(1)"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "any of the parties may agree to participate in, administer, sponsor or conduct purchasing transactions under a joint contract for the purchase of materials, supplies, equipment, permanent personal property, miscellaneous capital or contractual services",
+   "cite": "Wis. Stat. 16.73(1)",
+   "source": {
+    "label": "Wisconsin Statutes, chapter 16, Department of Administration",
+    "url": "https://docs.legis.wisconsin.gov/statutes/statutes/16.pdf",
+    "dated": "Statutes as updated through December 4, 2026"
+   },
+   "asks": "The law speaks of agreements among Wisconsin’s own governments. Ask whether a national co-op’s contract counts."
+  },
+  {
+   "id": "wi-state-contracts",
+   "state": "WI",
+   "gov": null,
+   "entity": null,
+   "use": "rule",
+   "path": "state",
+   "name": "State contracts opened to local governments",
+   "covers": "Most of Wisconsin’s statewide contracts are open to cities, counties and tribal governments.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Most statewide contracts are available for use by municipalities, including Tribal governments.",
+   "cite": "Contracts, page 4",
+   "source": {
+    "label": "State of Wisconsin Procurement Desk Guide",
+    "url": "https://doa.wi.gov/Documents/DEO/ProcurementDeskGuide.pdf",
+    "dated": "June 2026"
+   },
+   "asks": "Check the contract itself: a few aren’t open."
+  },
+  {
+   "id": "wi-warehouse",
+   "state": "WI",
+   "gov": null,
+   "entity": null,
+   "use": "rule",
+   "path": "state",
+   "name": "Supplies from the state’s warehouses",
+   "covers": "The state can sell a local government items it keeps in stock, at cost.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "The department may sell stored articles to municipalities at cost.",
+   "cite": "Wis. Stat. 16.73(2)",
+   "source": {
+    "label": "Wisconsin Statutes, chapter 16, Department of Administration",
+    "url": "https://docs.legis.wisconsin.gov/statutes/statutes/16.pdf",
+    "dated": "Statutes as updated through December 4, 2026"
+   },
+   "asks": null
+  },
+  {
+   "id": "wic-own-crew",
+   "state": "WI",
+   "gov": null,
+   "entity": "municipality",
+   "use": "rule",
+   "path": "special",
+   "name": "City work by its own crew",
+   "covers": "A city can pass an ordinance that lets its own workers do a kind of building or road work without bidding it.",
+   "things": [
+    "building work"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "Three-fourths of all the city council’s members vote for the ordinance.",
+    "quote": "by a vote of threefourths of all the members-elect",
+    "cite": "Wis. Stat. 62.15(1)(a)"
+   },
+   "papers": [],
+   "quote": "provide by ordinance that any class of public construction or any part thereof may be done directly by the city without submitting the same for bids",
+   "cite": "Wis. Stat. 62.15(1)(a)",
+   "source": {
+    "label": "Wisconsin Statutes, chapter 62, Cities",
+    "url": "https://docs.legis.wisconsin.gov/statutes/statutes/62.pdf",
+    "dated": "Statutes as updated through December 4, 2026"
+   },
+   "asks": null
+  },
+  {
+   "id": "wic-reject",
+   "state": "WI",
+   "gov": null,
+   "entity": "municipality",
+   "use": "rule",
+   "path": "special",
+   "name": "City work after bad bids",
+   "covers": "When the bids are too high, rigged or bad for the city, it can reject them all and do the work itself.",
+   "things": [
+    "building work"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "Two-thirds of the city council votes for it.",
+    "quote": "by resolution adopted by two-thirds of its members",
+    "cite": "Wis. Stat. 62.15(5)(b)"
+   },
+   "papers": [],
+   "quote": "reject any bids received and order the work done directly by the city",
+   "cite": "Wis. Stat. 62.15(5)(b)",
+   "source": {
+    "label": "Wisconsin Statutes, chapter 62, Cities",
+    "url": "https://docs.legis.wisconsin.gov/statutes/statutes/62.pdf",
+    "dated": "Statutes as updated through December 4, 2026"
+   },
+   "asks": null
+  },
+  {
+   "id": "was-small",
+   "state": "WI",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "small",
+   "name": "State agency purchases up to $5,000",
+   "covers": "A state agency can buy from any supplier at $5,000 or less.",
+   "things": [],
+   "min": null,
+   "max": 5000,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "Not when a mandatory state contract covers it.",
+     "quote": "may not be used for goods or services available on a mandatory contract",
+     "cite": "Best Judgment, page 6"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "Agencies may procure from any vendor when the commodity or service costs $5,000 or less.",
+   "cite": "Best Judgment, page 6",
+   "source": {
+    "label": "State of Wisconsin Procurement Desk Guide",
+    "url": "https://doa.wi.gov/Documents/DEO/ProcurementDeskGuide.pdf",
+    "dated": "June 2026"
+   },
+   "asks": "Printing over $50, signs over $3,500, legal services and vehicles have their own rules."
+  },
+  {
+   "id": "was-quotes",
+   "state": "WI",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "small",
+   "name": "State agency purchases to $50,000, on three quotes",
+   "covers": "Over $5,000 and up to $50,000, any state employee can get quotes from three suppliers instead of running a sealed bid.",
+   "things": [],
+   "min": 5000,
+   "max": 50000,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "Not when a mandatory state contract covers it.",
+     "quote": "Simplified bidding may not be used to purchase a commodity or service otherwise available on a mandatory contract.",
+     "cite": "Simplified Bids, page 6"
+    }
+   ],
+   "approver": null,
+   "papers": [
+    {
+     "text": "The three quotes",
+     "quote": "Agencies must document the results of simplified bidding.",
+     "cite": "Simplified Bids, page 6"
+    }
+   ],
+   "quote": "any employee may obtain quotes from three viable vendors via telephone, email, catalog or the Internet",
+   "cite": "Simplified Bids, page 6",
+   "source": {
+    "label": "State of Wisconsin Procurement Desk Guide",
+    "url": "https://doa.wi.gov/Documents/DEO/ProcurementDeskGuide.pdf",
+    "dated": "June 2026"
+   },
+   "asks": null
+  },
+  {
+   "id": "was-contract",
+   "state": "WI",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "state",
+   "name": "Statewide contracts",
+   "covers": "A state agency orders from the statewide contract where there is one.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Most statewide contracts are mandatory.",
+   "cite": "Contracts, page 4",
+   "source": {
+    "label": "State of Wisconsin Procurement Desk Guide",
+    "url": "https://doa.wi.gov/Documents/DEO/ProcurementDeskGuide.pdf",
+    "dated": "June 2026"
+   },
+   "asks": "An agency can ask for an exception."
+  },
+  {
+   "id": "was-sole",
+   "state": "WI",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "sole_source",
+   "name": "Only one supplier for a state agency",
+   "covers": "The state can waive bidding and buy from one chosen supplier when that is best for the state.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "Over $25,000, the state posts a notice at least 7 days before the award.",
+     "quote": "stating the intent to make the purchase from a private source without soliciting bids",
+     "cite": "Wis. Stat. 16.75(6)(c)"
+    }
+   ],
+   "approver": {
+    "text": "The secretary of administration, with the governor’s approval. An agency given that power can approve $25,000 or less.",
+    "quote": "he or she may, with the approval of the governor",
+    "cite": "Wis. Stat. 16.75(6)(c)"
+   },
+   "papers": [],
+   "quote": "waive the requirements of subs. (1) to (5) and may purchase supplies, material, equipment, or contractual services, other than printing and stationery, from a private source",
+   "cite": "Wis. Stat. 16.75(6)(c)",
+   "source": {
+    "label": "Wisconsin Statutes, chapter 16, Department of Administration",
+    "url": "https://docs.legis.wisconsin.gov/statutes/statutes/16.pdf",
+    "dated": "Statutes as updated through December 4, 2026"
+   },
+   "asks": "The $25,000 an agency can approve comes from the state’s desk guide of June 2026."
+  },
+  {
+   "id": "was-government",
+   "state": "WI",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "piggyback",
+   "name": "Another government’s contract",
+   "covers": "The state can buy without bids from another state, a local government or a nonprofit education consortium, or through a contract one of them set up.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "Printing and stationery are left out.",
+     "quote": "other than printing and stationery",
+     "cite": "Wis. Stat. 16.75(6)(b)"
+    }
+   ],
+   "approver": {
+    "text": "The secretary of administration decides it is best for the state.",
+    "quote": "If the secretary determines that it is in the best interest of this state to do so, he or she may waive",
+    "cite": "Wis. Stat. 16.75(6)(b)"
+   },
+   "papers": [],
+   "quote": "from another state, from any county, city, village, town or other governmental body in this state or from a regional or national consortium composed of nonprofit institutions that support governmental or educational services, or through a contract established by one of those entities",
+   "cite": "Wis. Stat. 16.75(6)(b)",
+   "source": {
+    "label": "Wisconsin Statutes, chapter 16, Department of Administration",
+    "url": "https://docs.legis.wisconsin.gov/statutes/statutes/16.pdf",
+    "dated": "Statutes as updated through December 4, 2026"
+   },
+   "asks": null
+  },
+  {
+   "id": "was-federal",
+   "state": "WI",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "federal",
+   "name": "Buying from the federal government",
+   "covers": "A state agency can buy from the federal government without bids.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "Printing and stationery are left out.",
+     "quote": "Except with respect to purchases of printing and stationery",
+     "cite": "Wis. Stat. 16.75(6)(a)"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "do not apply to the purchase of supplies, materials, equipment or contractual services from the federal government",
+   "cite": "Wis. Stat. 16.75(6)(a)",
+   "source": {
+    "label": "Wisconsin Statutes, chapter 16, Department of Administration",
+    "url": "https://docs.legis.wisconsin.gov/statutes/statutes/16.pdf",
+    "dated": "Statutes as updated through December 4, 2026"
+   },
+   "asks": null
+  },
+  {
+   "id": "was-emergency",
+   "state": "WI",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "emergency",
+   "name": "State agency emergencies",
+   "covers": "The governor can lift the buying rules in an emergency that threatens health, safety or welfare.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "It still gets as much competition as it can.",
+     "quote": "to be made with such competition as is practicable under the circumstances",
+     "cite": "Wis. Stat. 16.75(6)(e)"
+    }
+   ],
+   "limits": [],
+   "approver": {
+    "text": "The governor or a designee.",
+    "quote": "The governor or his or her designee may waive any requirement of this subchapter",
+    "cite": "Wis. Stat. 16.75(6)(e)"
+   },
+   "papers": [
+    {
+     "text": "A written reason, within three business days",
+     "quote": "Within three business days following an emergency purchase, agencies must write a justification",
+     "cite": "Emergency Procurement, page 6"
+    }
+   ],
+   "quote": "finds that there exists an emergency which threatens the public health, safety or welfare and the waiver is necessary to meet the emergency",
+   "cite": "Wis. Stat. 16.75(6)(e)",
+   "source": {
+    "label": "Wisconsin Statutes, chapter 16, Department of Administration",
+    "url": "https://docs.legis.wisconsin.gov/statutes/statutes/16.pdf",
+    "dated": "Statutes as updated through December 4, 2026"
+   },
+   "asks": null
   },
   {
    "id": "wvk-small-1",
@@ -75417,6 +78689,102 @@
    "asks": null
   },
   {
+   "id": "wvs-small",
+   "state": "WV",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "small",
+   "name": "State agency purchases up to $5,000",
+   "covers": "A state agency can buy without bids up to $5,000, though it is encouraged to get them.",
+   "things": [],
+   "min": null,
+   "max": 5000,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "Statewide contracts come first unless the state says otherwise.",
+     "quote": "Statewide contracts are mandatory for use unless otherwise noted",
+     "cite": "Procedures handbook, statewide contracts"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "Competitive bids are not required in this threshold but are encouraged when possible.",
+   "cite": "Procedures handbook 5.2.1.1",
+   "source": {
+    "label": "West Virginia Purchasing Division procedures handbook",
+    "url": "http://www.state.wv.us/admin/purchase/Handbook/2026/handbook.pdf",
+    "dated": "2026"
+   },
+   "asks": null
+  },
+  {
+   "id": "wvs-verbal",
+   "state": "WV",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "small",
+   "name": "State agency purchases to $20,000, on three verbal bids",
+   "covers": "Over $5,000 and up to $20,000, a state agency gets at least three verbal bids when it can.",
+   "things": [],
+   "min": 5000,
+   "max": 20000,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "Statewide contracts come first unless the state says otherwise.",
+     "quote": "Statewide contracts are mandatory for use unless otherwise noted",
+     "cite": "Procedures handbook, statewide contracts"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "A minimum of three verbal bids are required, when possible, and the lowest bid meeting specifications must be awarded the contract.",
+   "cite": "Procedures handbook 5.2.1.2",
+   "source": {
+    "label": "West Virginia Purchasing Division procedures handbook",
+    "url": "http://www.state.wv.us/admin/purchase/Handbook/2026/handbook.pdf",
+    "dated": "2026"
+   },
+   "asks": null
+  },
+  {
+   "id": "wvs-online",
+   "state": "WV",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "small",
+   "name": "State agency purchases to $50,000, by online bids",
+   "covers": "Over $20,000 and up to $50,000, a state agency asks for bids itself on the state’s purchasing system.",
+   "things": [],
+   "min": 20000,
+   "max": 50000,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "Statewide contracts come first unless the state says otherwise.",
+     "quote": "Statewide contracts are mandatory for use unless otherwise noted",
+     "cite": "Procedures handbook, statewide contracts"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "Bids must be solicited through wvOASIS, and the lowest bid meeting specifications must be awarded the contract.",
+   "cite": "Procedures handbook 5.2.1.3",
+   "source": {
+    "label": "West Virginia Purchasing Division procedures handbook",
+    "url": "http://www.state.wv.us/admin/purchase/Handbook/2026/handbook.pdf",
+    "dated": "2026"
+   },
+   "asks": "Some agencies have a higher limit, up to $100,000."
+  },
+  {
    "id": "wyc-small",
    "state": "WY",
    "gov": null,
@@ -76172,7 +79540,7 @@
   {
    "state": "AK",
    "gov": null,
-   "text": "Alaska sets no bid amounts for cities and boroughs in the sections read (AS 36.30.700 to 36.30.790). Each government's own code or charter does, and none has been read."
+   "text": "Alaska sets no bid amounts for cities and boroughs in the sections read (AS 36.30.700 to 36.30.790). Each government's own code or charter does. Agora has read only the Matanuska-Susitna Borough's buying guide."
   },
   {
    "state": "AK",
@@ -76492,7 +79860,7 @@
   {
    "state": "CT",
    "gov": null,
-   "text": "Connecticut: section 4a-57 (bids, waivers and exceptions) binds state agencies only, so it was not used."
+   "text": "Connecticut: section 4a-57 (bids, waivers and exceptions) binds state agencies only. Agora's state agency limits come from the state's General Letter 71."
   },
   {
    "state": "CT",
@@ -77632,16 +81000,6 @@
   {
    "state": "OK",
    "gov": null,
-   "text": "Oklahoma: a 2025 law (SB 403) dropped the rule that counties bid technology goods and changed what happens when a winning vendor cannot deliver; only the summary was found, so neither is recorded."
-  },
-  {
-   "state": "OK",
-   "gov": null,
-   "text": "Oklahoma: a 2025 law (SB 1014) requires local bid preferences on construction over $100,000; its terms were not found."
-  },
-  {
-   "state": "OK",
-   "gov": null,
    "text": "Oklahoma: whether trash, insurance, utilities or software have their own exemption was not found in the parts read."
   },
   {
@@ -77652,12 +81010,12 @@
   {
    "state": "OK",
    "gov": null,
-   "text": "Oklahoma: every rule here comes from the 2019 edition of the statutes. The current text is on the legislature's site, which bars automated readers, so a person has to save it: [title 19, counties](https://www.oklegislature.gov/OK_Statutes/CompleteTitles/os19.pdf), [title 61, public works](https://www.oklegislature.gov/OK_Statutes/CompleteTitles/os61.pdf) and [title 74, the state's purchasing law](https://www.oklegislature.gov/OK_Statutes/CompleteTitles/os74.pdf)."
+   "text": "Oklahoma: titles 11 (reverse auctions), 57 (prison industries) and 62 (energy savings contracts) were read in the 2019 edition. A person has to save the current ones: [title 11](https://www.oklegislature.gov/OK_Statutes/CompleteTitles/os11.pdf), [title 57](https://www.oklegislature.gov/OK_Statutes/CompleteTitles/os57.pdf) and [title 62](https://www.oklegislature.gov/OK_Statutes/CompleteTitles/os62.pdf)."
   },
   {
    "state": "OK",
    "gov": null,
-   "text": "Oklahoma: two 2026 bills, HB 3416 on county purchasing and HB 3418 on public works, were not read. Bill trackers disagree on whether HB 3416 became law."
+   "text": "Oklahoma: the city of Oklahoma City’s purchasing manual (2023), Oklahoma County’s bidding rules and the state’s administrative purchasing rules are held and not read yet."
   },
   {
    "state": "OR",
@@ -77842,7 +81200,7 @@
   {
    "state": "TN",
    "gov": null,
-   "text": "Tennessee city charters and ordinances: none has been read. Since 2024 each city has to set its own bid limit."
+   "text": "Tennessee city charters and ordinances: only the purchasing rules of Memphis and Metro Nashville have been read. Since 2024 each city has to set its own bid limit."
   },
   {
    "state": "TN",
@@ -78108,11 +81466,6 @@
    "state": "WI",
    "gov": null,
    "text": "Wisconsin counties: § 83.04, on county highway contracts, was not read."
-  },
-  {
-   "state": "WI",
-   "gov": null,
-   "text": "Wisconsin: § 66.0301, on agreements between governments, was not read."
   },
   {
    "state": "WI",

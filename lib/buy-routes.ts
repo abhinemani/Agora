@@ -11,6 +11,7 @@ import { isRealBuyer } from "./demo";
 import { extraRules } from "./extra-rules";
 import { homeRuleDoubt } from "./home-rule";
 import { heldPolicy, LOCAL_POLICIES, type LocalPolicy } from "./local-rules";
+import { forStateAgency } from "./agency-reach";
 import { buysOnly, endedOn, factsOf, farOver, figureMoves, onDay, reaches, today, unconfirmed, forOneUse, type Who } from "./route-facts";
 import { forSchoolDistrict, UNPROVEN } from "./school-reach";
 import { stateRule } from "./state-rules";
@@ -92,11 +93,12 @@ export const localGovs = (state: string) => LOCAL_POLICIES.filter((p) => p.state
 export const localGov = (state: string, slug: string): LocalPolicy | null => localGovs(state).find((p) => govSlug(p.agency) === slug) ?? null;
 
 /** The statewide routes (`gov` null), for one kind of government or all, or one government's own. For school districts,
- * each says whether the law reaches them (lib/school-reach.ts). */
+ * each says whether the law reaches them (lib/school-reach.ts). A state agency gets only those that do (lib/agency-reach.ts). */
 export function routesOf(state: string, gov: string | null, entity: EntityType | null = null): BuyRoute[] {
   const code = state.toUpperCase();
   const routes = DATA.routes.filter((r) => r.state === code && r.gov === gov && (gov !== null || !entity || !r.entity || r.entity === entity));
-  return gov === null && entity === "school_district" ? forSchoolDistrict(routes) : routes;
+  if (gov !== null) return routes;
+  return entity === "school_district" ? forSchoolDistrict(routes) : entity === "state_agency" ? forStateAgency(routes) : routes;
 }
 /** Every record on file, for every state. */
 export const allRoutes = (): readonly BuyRoute[] => DATA.routes;

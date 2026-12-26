@@ -1353,4 +1353,29 @@ export const RULE_LIMIT_CASES: Case[] = [
       is<S>("Georgia's Douglas County names its approver, and Colorado's never borrows it", (v) => v.douglas!.length > 0 && v.douglas !== v.colorado),
     ],
   },
+  {
+    id: "limits.guard.own-exceptions-mid-length",
+    task: "rules_read",
+    title: "Approvers and exceptions from fifteen more policies answer at their own amounts and for their own things",
+    canned: {},
+    run: async () => {
+      const at = (name: string, st: string, item: string, total: number, id: string, entity: Who["entity"] = "municipality") => fitOf(gov(name, st, entity), item, total, id)?.fit ?? "none";
+      const approver = (name: string, st: string, entity: Who["entity"], total: number) =>
+        ruleMap({ rules: rulesFor({ agency_settings: [] }, { name, state: st }), state: st, entity: entity!, row: null, total, route: "open_market", funding: "no" }).lines.filter((l) => l.layer === "approval").map((l) => l.text).join(" ");
+      return {
+        sedgwick: [15_000, 30_000, 60_000].map((n) => approver("Sedgwick County", "KS", "county", n)).join(" | "),
+        jackson: approver("Jackson County", "MO", "county", 40_000),
+        architect: [at("City of Billings", "MT", "architect", 40_000, "billq-professional"), at("City of Billings", "MT", "architect", 60_000, "billq-professional"), at("City of Billings", "MT", "office chairs", 40_000, "billq-professional")].join(),
+        subscription: at("Town of Goffstown", "NH", "software subscription", 30_000, "goffq-subscription"),
+        elsewhere: [at("City of Lubbock", "TX", "office chairs", 90_000, "lubbp-renewal"), at("El Paso County", "TX", "book", 90_000, "elpq-media", "county")].join(),
+      };
+    },
+    expect: [
+      is<S>("Sedgwick County: purchasing director, then county manager, then commissioners", (v) => { const [a, b, c] = v.sedgwick!.split(" | "); return /purchasing director/i.test(a!) && /county manager/i.test(b!) && /commissioners/i.test(c!); }),
+      is<S>("Jackson County's legislature votes over $25,000", (v) => /legislature/i.test(v.jackson!)),
+      is<S>("Billings negotiates with an architect under $50,000, not above, and never for chairs", (v) => /^(if|open),(closed|none),none$/.test(v.architect!)),
+      is<S>("a renewal in Goffstown always carries its condition", (v) => v.subscription === "if"),
+      is<S>("a county's exceptions never reach the city beside it, or the reverse", (v) => v.elsewhere === "none,none"),
+    ],
+  },
 ];

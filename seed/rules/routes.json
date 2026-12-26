@@ -31212,6 +31212,42 @@
    "asks": null
   },
   {
+   "id": "jcplm-professional",
+   "state": "CO",
+   "gov": "Jefferson County Public Library",
+   "entity": null,
+   "use": "rule",
+   "path": "professional",
+   "name": "Professional services, Jefferson County Public Library",
+   "covers": "The library negotiates with architects, engineers, lawyers and consultants on competence and qualifications.",
+   "things": [
+    "architect",
+    "engineering services",
+    "legal services",
+    "consulting services"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "The Board of Trustees, for a contract of $100,000 or more.",
+    "quote": "Contracts of $100,000 or more require JCPL Board of Trustees (BOT) approval.",
+    "cite": "Procurement Manual, General Procurement Guidelines, section X"
+   },
+   "papers": [],
+   "quote": "shall be negotiated on the basis of demonstrated competence and qualifications at fees not in excess of market rates",
+   "cite": "Procurement Manual, General Procurement Guidelines, section IV",
+   "source": {
+    "label": "Jefferson County Public Library Procurement Manual",
+    "url": "https://jeffcolibrary.org/wp-content/uploads/sites/46/2025/11/Procurement-Manual.pdf",
+    "dated": "2025"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
    "id": "ct-small",
    "state": "CT",
    "gov": null,
@@ -41282,6 +41318,33 @@
    "asks": null
   },
   {
+   "id": "hadcp-surplus",
+   "state": "GA",
+   "gov": "Housing Authority of DeKalb County",
+   "entity": null,
+   "use": "rule",
+   "path": "special",
+   "name": "Government surplus, Housing Authority of DeKalb County",
+   "covers": "The authority can use federal or state surplus property instead of buying new.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": "Only federal or state excess and surplus property",
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "The HADC may use Federal or State excess and surplus property instead of purchasing new equipment and property",
+   "cite": "Procurement Policy, Cooperative Purchasing/Intergovernmental Agreements",
+   "source": {
+    "label": "Housing Authority of DeKalb County Procurement Policy, Resolution 4646",
+    "url": "http://www.dekalbhousing.org/pdfs/hadc_procurement_policy.pdf",
+    "dated": "November 17, 2010"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
    "id": "hi-small-goods",
    "state": "HI",
    "gov": null,
@@ -46631,6 +46694,164 @@
     "label": "Boise County Procurement Policy and Procedure Manual",
     "url": "https://www.boisecounty.us/wp-content/uploads/2023/01/Res-2023-01-Procurement-Policy-Procedure-Manual.pdf",
     "dated": "2023"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "boisq-state",
+   "state": "ID",
+   "gov": "Boise County",
+   "entity": null,
+   "use": "rule",
+   "path": "state",
+   "name": "State and federal contracts, Boise County",
+   "covers": "Boise County can buy straight from Idaho’s statewide contracts and federal GSA schedules.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "because such contracts have already been competitively bid",
+   "cite": "Procurement Policy and Procedure Manual § IX.A.1",
+   "source": {
+    "label": "Boise County Procurement Policy and Procedure Manual, Resolution 2023-01",
+    "url": "https://www.boisecounty.us/wp-content/uploads/2023/01/Res-2023-01-Procurement-Policy-Procedure-Manual.pdf",
+    "dated": "January 3, 2023"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "boisq-professional",
+   "state": "ID",
+   "gov": "Boise County",
+   "entity": null,
+   "use": "rule",
+   "path": "professional",
+   "name": "Personal and professional services, Boise County",
+   "covers": "Boise County doesn’t have to bid the services of an independent contractor.",
+   "things": [
+    "consulting services",
+    "attorney",
+    "accounting services"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "The prosecuting attorney’s office reviews the contract.",
+     "quote": "is required for all services (consulting services, professional services, and personal services)",
+     "cite": "Procurement Policy and Procedure Manual § VIII.A"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "exempts the procurement of personal or professional services of an independent contractor from bidding requirements",
+   "cite": "Procurement Policy and Procedure Manual § IX.A.4",
+   "source": {
+    "label": "Boise County Procurement Policy and Procedure Manual, Resolution 2023-01",
+    "url": "https://www.boisecounty.us/wp-content/uploads/2023/01/Res-2023-01-Procurement-Policy-Procedure-Manual.pdf",
+    "dated": "January 3, 2023"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "boisq-resale",
+   "state": "ID",
+   "gov": "Boise County",
+   "entity": null,
+   "use": "rule",
+   "path": "special",
+   "name": "Goods for resale, Boise County",
+   "covers": "Boise County doesn’t have to bid goods it buys only to resell.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": "Only goods the county resells and doesn’t use",
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Procurement of Goods for Direct Resale",
+   "cite": "Procurement Policy and Procedure Manual § IX.A.14",
+   "source": {
+    "label": "Boise County Procurement Policy and Procedure Manual, Resolution 2023-01",
+    "url": "https://www.boisecounty.us/wp-content/uploads/2023/01/Res-2023-01-Procurement-Policy-Procedure-Manual.pdf",
+    "dated": "January 3, 2023"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "boisq-waste",
+   "state": "ID",
+   "gov": "Boise County",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Solid waste contracts, Boise County",
+   "covers": "Boise County doesn’t have to bid solid waste contracts.",
+   "things": [
+    "solid waste",
+    "trash collection"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "The award of solid waste contracts are exempted from the bidding process",
+   "cite": "Procurement Policy and Procedure Manual § IX.A.9",
+   "source": {
+    "label": "Boise County Procurement Policy and Procedure Manual, Resolution 2023-01",
+    "url": "https://www.boisecounty.us/wp-content/uploads/2023/01/Res-2023-01-Procurement-Policy-Procedure-Manual.pdf",
+    "dated": "January 3, 2023"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "boisq-auction",
+   "state": "ID",
+   "gov": "Boise County",
+   "entity": null,
+   "use": "rule",
+   "path": "special",
+   "name": "Public auctions, Boise County",
+   "covers": "Boise County can buy equipment at a public auction the commissioners approved beforehand.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": "Only equipment bought at a public auction",
+   "conditions": [],
+   "limits": [
+    {
+     "text": "A new item over $25,000 and under $50,000 can’t be bought at auction.",
+     "quote": "New items for auction in excess of $25,000 and less than $50,000 cannot be purchased via an auction",
+     "cite": "Procurement Policy and Procedure Manual § X.B"
+    }
+   ],
+   "approver": {
+    "text": "The county commissioners, beforehand.",
+    "quote": "the Commissioners may preauthorize the purchase of equipment at a public auction",
+    "cite": "Procurement Policy and Procedure Manual § IX.A.15"
+   },
+   "papers": [],
+   "quote": "the Commissioners may preauthorize the purchase of equipment at a public auction",
+   "cite": "Procurement Policy and Procedure Manual § IX.A.15",
+   "source": {
+    "label": "Boise County Procurement Policy and Procedure Manual, Resolution 2023-01",
+    "url": "https://www.boisecounty.us/wp-content/uploads/2023/01/Res-2023-01-Procurement-Policy-Procedure-Manual.pdf",
+    "dated": "January 3, 2023"
    },
    "how": "official",
    "asks": null
@@ -53119,6 +53340,37 @@
     "label": "Sedgwick County Charter Resolution 68, Purchasing and Contracting Procedures",
     "url": "https://sedgwickcounty.org/media/66401/2401-charter-68-purchasing-and-contracting-procedures.pdf",
     "dated": "2017"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "sedgq-undercover",
+   "state": "KS",
+   "gov": "Sedgwick County",
+   "entity": null,
+   "use": "rule",
+   "path": "special",
+   "name": "Undercover vehicles, Sedgwick County",
+   "covers": "The Sheriff’s Office can buy undercover vehicles without bids.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": "Only undercover vehicles for the Sheriff’s Office",
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "The purchasing director alone.",
+    "quote": "shall be approved solely by the Purchasing Director and shall not be subject to the provisions of Section III herein",
+    "cite": "Charter Resolution No. 68 § 4(D)"
+   },
+   "papers": [],
+   "quote": "undercover vehicle purchases shall be approved solely by the Purchasing Director",
+   "cite": "Charter Resolution No. 68 § 4(D)",
+   "source": {
+    "label": "Sedgwick County Charter Resolution No. 68",
+    "url": "https://sedgwickcounty.org/media/66401/2401-charter-68-purchasing-and-contracting-procedures.pdf",
+    "dated": "April 10, 2017"
    },
    "how": "official",
    "asks": null
@@ -63949,6 +64201,33 @@
    "asks": null
   },
   {
+   "id": "mplsg-target",
+   "state": "MN",
+   "gov": "City of Minneapolis",
+   "entity": null,
+   "use": "rule",
+   "path": "special",
+   "name": "Target Market Program, City of Minneapolis",
+   "covers": "Up to $175,000, Minneapolis asks small businesses in its Target Market Program first, when at least three offer what it needs.",
+   "things": [],
+   "min": null,
+   "max": 175000,
+   "only": "Only from a small business enrolled in the city’s Target Market Program",
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "the contracting opportunity is first bid out informally to TMP",
+   "cite": "Guide, Purchasing Thresholds",
+   "source": {
+    "label": "A Guide to Doing Business with the City of Minneapolis",
+    "url": "https://www.minneapolismn.gov/media/-www-content-assets/documents/Doing-Business-with-the-City-Guide_July-2024_Final.pdf",
+    "dated": "July 2024"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
    "id": "mok-small",
    "state": "MO",
    "gov": null,
@@ -65234,6 +65513,100 @@
     "label": "Missouri House, summary of HB 2474 (2026)",
     "url": "https://documents.house.mo.gov/billtracking/bills261/sumpdf/HB2474T.pdf",
     "dated": "In effect August 28, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "jackd-resale",
+   "state": "MO",
+   "gov": "Jackson County",
+   "entity": null,
+   "use": "rule",
+   "path": "special",
+   "name": "Goods for resale, Jackson County",
+   "covers": "Jackson County doesn’t have to bid proprietary goods it buys to resell at a county facility.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": "Only proprietary goods bought for resale at a county facility",
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "Over $25,000, the County Legislature approves it.",
+    "quote": "shall submit the purchase to the County Legislature for approval and the purchase shall only be effective upon legislative approval",
+    "cite": "Code § 1030.6"
+   },
+   "papers": [],
+   "quote": "provided that such goods are purchased for resale in a facility or service operated by the County",
+   "cite": "Code § 1030.6",
+   "source": {
+    "label": "Jackson County Code, Chapter 10, Purchasing",
+    "url": "https://jacksongov.org/files/sharedassets/public/v/1/our-county/county-code/10-purchasing-7-10-24.pdf",
+    "dated": "July 10, 2024"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "jackd-nonprofit",
+   "state": "MO",
+   "gov": "Jackson County",
+   "entity": null,
+   "use": "rule",
+   "path": "special",
+   "name": "Nonprofit organizations, Jackson County",
+   "covers": "Jackson County doesn’t have to bid a service contract with a tax-exempt organization when the County Legislature awards it.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": "Only services from an organization exempt from federal income tax",
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "The County Legislature, by resolution or ordinance.",
+    "quote": "awarded by resolution or ordinance of the County Legislature",
+    "cite": "Code § 1030.7"
+   },
+   "papers": [],
+   "quote": "Competitive bidding shall not be required when funds are appropriated and a contract for services is or will be awarded by resolution or ordinance of the County Legislature",
+   "cite": "Code § 1030.7",
+   "source": {
+    "label": "Jackson County Code, Chapter 10, Purchasing",
+    "url": "https://jacksongov.org/files/sharedassets/public/v/1/our-county/county-code/10-purchasing-7-10-24.pdf",
+    "dated": "July 10, 2024"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "jackd-professional",
+   "state": "MO",
+   "gov": "Jackson County",
+   "entity": null,
+   "use": "rule",
+   "path": "professional",
+   "name": "Personal and professional services, Jackson County",
+   "covers": "The county’s purchasing chapter leaves out personal and professional services.",
+   "things": [
+    "architect",
+    "engineering services",
+    "attorney",
+    "consulting services"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "except as to personal and professional services and as otherwise provided by law",
+   "cite": "Code § 1000",
+   "source": {
+    "label": "Jackson County Code, Chapter 10, Purchasing",
+    "url": "https://jacksongov.org/files/sharedassets/public/v/1/our-county/county-code/10-purchasing-7-10-24.pdf",
+    "dated": "July 10, 2024"
    },
    "how": "official",
    "asks": null
@@ -68524,6 +68897,66 @@
     "label": "Missoula County Purchasing Policy 2022-2",
     "url": "https://www.missoulacounty.us/media/yi4p4wko/purchasing-policy-20222.pdf",
     "dated": "April 12, 2022"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "billq-professional",
+   "state": "MT",
+   "gov": "City of Billings",
+   "entity": null,
+   "use": "rule",
+   "path": "professional",
+   "name": "Professional services under $50,000, City of Billings",
+   "covers": "Up to $49,999.99, Billings can negotiate directly with architects, engineers, surveyors, software firms and consultants.",
+   "things": [
+    "architect",
+    "engineering services",
+    "land surveying",
+    "software",
+    "consulting services"
+   ],
+   "min": null,
+   "max": 49999.99,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "for which the fees are estimated not to exceed $49,999.99 may contract for those professional services by direct negotiation",
+   "cite": "Purchasing Procedures § B.1.5",
+   "source": {
+    "label": "City of Billings Purchasing Procedures",
+    "url": "https://billingsmt.gov/DocumentCenter/View/53808/2025-PURCHASING-PROCEDURES",
+    "dated": "June 2025"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "billq-surplus",
+   "state": "MT",
+   "gov": "City of Billings",
+   "entity": null,
+   "use": "rule",
+   "path": "special",
+   "name": "State surplus property, City of Billings",
+   "covers": "Billings can get items through Montana’s surplus property program.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": "Only property from the state’s surplus program",
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "The City is an organization permitted to dispose of and procure items through the program",
+   "cite": "Purchasing Procedures § E.1",
+   "source": {
+    "label": "City of Billings Purchasing Procedures",
+    "url": "https://billingsmt.gov/DocumentCenter/View/53808/2025-PURCHASING-PROCEDURES",
+    "dated": "June 2025"
    },
    "how": "official",
    "asks": null
@@ -74077,6 +74510,203 @@
     "label": "Londonderry Purchasing Policy",
     "url": "https://londonderrynh.gov/DocumentCenter/View/2450/TC-910-Purchasing-Policy-PDF",
     "dated": "April 1, 2013"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "goffq-tech",
+   "state": "NH",
+   "gov": "Town of Goffstown",
+   "entity": null,
+   "use": "rule",
+   "path": "special",
+   "name": "Critical technology, Town of Goffstown",
+   "covers": "Goffstown can get quotes instead of sealed bids for technology the Select Board calls critical.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": "Only information technology infrastructure the Select Board or its designee calls critical",
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "The finance director.",
+    "quote": "The Select Board designates the Finance Director the responsible official for approval of all exceptions explicitly written in this policy.",
+    "cite": "Purchasing Policy § 1.14"
+   },
+   "papers": [],
+   "quote": "may be exempt from the RFP and bid requirements, instead only requiring an appropriate amount of quotes",
+   "cite": "Purchasing Policy § 2.5(a)",
+   "source": {
+    "label": "Town of Goffstown Purchasing Policy",
+    "url": "https://goffstownnh.gov/DocumentCenter/View/1453/PurchasingPolicyAmended01242022",
+    "dated": "December 9, 2024"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "goffq-subscription",
+   "state": "NH",
+   "gov": "Town of Goffstown",
+   "entity": null,
+   "use": "rule",
+   "path": "special",
+   "name": "Renewing a technology subscription, Town of Goffstown",
+   "covers": "Goffstown can renew technology and service subscriptions it already approved without new quotes or bids.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": "Only the renewal of a technology or service subscription already approved",
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "The finance director.",
+    "quote": "The Select Board designates the Finance Director the responsible official for approval of all exceptions explicitly written in this policy.",
+    "cite": "Purchasing Policy § 1.14"
+   },
+   "papers": [],
+   "quote": "As the goal of these arrangements is continuation of previously approved services, such requirements shall not apply.",
+   "cite": "Purchasing Policy § 1.12",
+   "source": {
+    "label": "Town of Goffstown Purchasing Policy",
+    "url": "https://goffstownnh.gov/DocumentCenter/View/1453/PurchasingPolicyAmended01242022",
+    "dated": "December 9, 2024"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "goffq-beatstate",
+   "state": "NH",
+   "gov": "Town of Goffstown",
+   "entity": null,
+   "use": "rule",
+   "path": "special",
+   "name": "A better price than the state contract, Town of Goffstown",
+   "covers": "Goffstown can skip bids when a vendor offers equal value for less than the state or co-op contract.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": "Only a product or service of equal value that costs less than the state or co-op contract",
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "The finance director.",
+    "quote": "The Select Board designates the Finance Director the responsible official for approval of all exceptions explicitly written in this policy.",
+    "cite": "Purchasing Policy § 1.14"
+   },
+   "papers": [],
+   "quote": "may be exempt from bid and quote procedures. Evidence and documentation must be presented",
+   "cite": "Purchasing Policy § 2.5(c)",
+   "source": {
+    "label": "Town of Goffstown Purchasing Policy",
+    "url": "https://goffstownnh.gov/DocumentCenter/View/1453/PurchasingPolicyAmended01242022",
+    "dated": "December 9, 2024"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "goffq-diagnostic",
+   "state": "NH",
+   "gov": "Town of Goffstown",
+   "entity": null,
+   "use": "rule",
+   "path": "special",
+   "name": "Repairs that start with a diagnosis, Town of Goffstown",
+   "covers": "Goffstown can have the shop that diagnosed a repair do the work without bids.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": "Only a repair by the vendor that did the work to diagnose it",
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "The finance director.",
+    "quote": "The Select Board designates the Finance Director the responsible official for approval of all exceptions explicitly written in this policy.",
+    "cite": "Purchasing Policy § 1.14"
+   },
+   "papers": [],
+   "quote": "would otherwise require duplication of work to have done elsewhere",
+   "cite": "Purchasing Policy § 2.5(f)",
+   "source": {
+    "label": "Town of Goffstown Purchasing Policy",
+    "url": "https://goffstownnh.gov/DocumentCenter/View/1453/PurchasingPolicyAmended01242022",
+    "dated": "December 9, 2024"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "goffq-maker",
+   "state": "NH",
+   "gov": "Town of Goffstown",
+   "entity": null,
+   "use": "rule",
+   "path": "special",
+   "name": "Repairs only the maker allows, Town of Goffstown",
+   "covers": "Goffstown can skip bids for service on equipment when the maker limits who may repair it.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": "Only service and repair the manufacturer restricts to certain vendors",
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "The finance director.",
+    "quote": "The Select Board designates the Finance Director the responsible official for approval of all exceptions explicitly written in this policy.",
+    "cite": "Purchasing Policy § 1.14"
+   },
+   "papers": [],
+   "quote": "where use of service and repair vendors is explicitly restricted by the manufacturer",
+   "cite": "Purchasing Policy § 2.5(h)",
+   "source": {
+    "label": "Town of Goffstown Purchasing Policy",
+    "url": "https://goffstownnh.gov/DocumentCenter/View/1453/PurchasingPolicyAmended01242022",
+    "dated": "December 9, 2024"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "goffq-list",
+   "state": "NH",
+   "gov": "Town of Goffstown",
+   "entity": null,
+   "use": "rule",
+   "path": "special",
+   "name": "An approved vendor list, Town of Goffstown",
+   "covers": "Goffstown can use a vendor from a list the Select Board approved, in place of sealed bids.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": "Only services on a vendor list the Select Board approved",
+   "conditions": [
+    {
+     "text": "The list is advertised at least once a year.",
+     "quote": "shall be advertised at least once per year",
+     "cite": "Purchasing Policy § 7.2(b)"
+    },
+    {
+     "text": "Ask every vendor on the list.",
+     "quote": "the Department Head shall contact all vendors approved for bids of interest",
+     "cite": "Purchasing Policy § 7.2(f)"
+    }
+   ],
+   "limits": [],
+   "approver": {
+    "text": "The Select Board approves the list.",
+    "quote": "The use of a vendor list shall be approved by the Select Board",
+    "cite": "Purchasing Policy § 7.1(a)"
+   },
+   "papers": [],
+   "quote": "may be selected to provide such services in the place of formal sealed bidding procedure requirement",
+   "cite": "Purchasing Policy § 7.2(f)",
+   "source": {
+    "label": "Town of Goffstown Purchasing Policy",
+    "url": "https://goffstownnh.gov/DocumentCenter/View/1453/PurchasingPolicyAmended01242022",
+    "dated": "December 9, 2024"
    },
    "how": "official",
    "asks": null
@@ -108858,6 +109488,1210 @@
    "asks": null
   },
   {
+   "id": "baytp-interlocal",
+   "state": "TX",
+   "gov": "City of Baytown",
+   "entity": null,
+   "use": "rule",
+   "path": "interlocal",
+   "name": "Another government’s contract, City of Baytown",
+   "covers": "Baytown can use another public agency’s contract through an agreement between the two.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "The city council and the other agency’s governing body both approve the agreement.",
+     "quote": "An interlocal agreement is not valid unless approved by the governing bodies of both entities.",
+     "cite": "Purchasing Policy, Competitive Bidding Exemptions"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Inter-local agreements are used when two public entities agree in advance to utilize the other’s contract",
+   "cite": "Purchasing Policy, Competitive Bidding Exemptions",
+   "source": {
+    "label": "City of Baytown Purchasing Policy",
+    "url": "https://baytown.org/1510/Purchasing-Policy",
+    "dated": "October 2023"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "baytp-sole",
+   "state": "TX",
+   "gov": "City of Baytown",
+   "entity": null,
+   "use": "rule",
+   "path": "sole_source",
+   "name": "One source, City of Baytown",
+   "covers": "Baytown can skip bids for something only one source has, such as patented items or captive replacement parts.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Get a letter from the manufacturer saying nobody else sells it and nothing similar exists.",
+     "quote": "must be accompanied by a letter from the manufacturer stating that the item is not available from any other source",
+     "cite": "Purchasing Policy, Competitive Bidding Exemptions"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "is exempt from competitive purchasing requirements",
+   "cite": "Purchasing Policy, Competitive Bidding Exemptions",
+   "source": {
+    "label": "City of Baytown Purchasing Policy",
+    "url": "https://baytown.org/1510/Purchasing-Policy",
+    "dated": "October 2023"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "baytp-professional",
+   "state": "TX",
+   "gov": "City of Baytown",
+   "entity": null,
+   "use": "rule",
+   "path": "professional",
+   "name": "Professional services, City of Baytown",
+   "covers": "Baytown doesn’t have to bid personal, professional or planning services.",
+   "things": [
+    "architect",
+    "engineering services",
+    "accounting services",
+    "real estate appraisal",
+    "planning services"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "professional services are exempt from competitive purchasing requirements for purchases of personal, professional, or planning services",
+   "cite": "Purchasing Policy, Competitive Bidding Exemptions",
+   "source": {
+    "label": "City of Baytown Purchasing Policy",
+    "url": "https://baytown.org/1510/Purchasing-Policy",
+    "dated": "October 2023"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "nttax-media",
+   "state": "TX",
+   "gov": "North Texas Tollway Authority",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Books, films and manuscripts, North Texas Tollway Authority",
+   "covers": "The authority can buy books, films and manuscripts without its formal methods.",
+   "things": [
+    "book",
+    "film"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "The executive director decides that the purchase fits.",
+    "quote": "upon a determination by the Executive Director that the purchase falls within one of the following",
+    "cite": "Procurement Policy § 6.5"
+   },
+   "papers": [],
+   "quote": "Films, manuscripts or books.",
+   "cite": "Procurement Policy § 6.5",
+   "source": {
+    "label": "North Texas Tollway Authority Procurement Policy",
+    "url": "https://www.ntta.org/sites/default/files/2022-10/Procurement%20Policy.pdf",
+    "dated": "May 20, 2020"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "nttax-utilities",
+   "state": "TX",
+   "gov": "North Texas Tollway Authority",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Utilities, North Texas Tollway Authority",
+   "covers": "The authority can buy electricity, gas, water and other utility service without its formal methods.",
+   "things": [
+    "electricity",
+    "natural gas",
+    "water service"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "The executive director decides that the purchase fits.",
+    "quote": "upon a determination by the Executive Director that the purchase falls within one of the following",
+    "cite": "Procurement Policy § 6.5"
+   },
+   "papers": [],
+   "quote": "Electric power, gas, water, and other utility services.",
+   "cite": "Procurement Policy § 6.5",
+   "source": {
+    "label": "North Texas Tollway Authority Procurement Policy",
+    "url": "https://www.ntta.org/sites/default/files/2022-10/Procurement%20Policy.pdf",
+    "dated": "May 20, 2020"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "nttax-parts",
+   "state": "TX",
+   "gov": "North Texas Tollway Authority",
+   "entity": null,
+   "use": "rule",
+   "path": "special",
+   "name": "Captive replacement parts, North Texas Tollway Authority",
+   "covers": "The authority can buy replacement parts that only fit its own equipment without its formal methods.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": "Only replacement parts or components for equipment the authority has",
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "The executive director decides that the purchase fits.",
+    "quote": "upon a determination by the Executive Director that the purchase falls within one of the following",
+    "cite": "Procurement Policy § 6.5"
+   },
+   "papers": [],
+   "quote": "Captive replacement parts or components for equipment.",
+   "cite": "Procurement Policy § 6.5",
+   "source": {
+    "label": "North Texas Tollway Authority Procurement Policy",
+    "url": "https://www.ntta.org/sites/default/files/2022-10/Procurement%20Policy.pdf",
+    "dated": "May 20, 2020"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "nttax-auction",
+   "state": "TX",
+   "gov": "North Texas Tollway Authority",
+   "entity": null,
+   "use": "rule",
+   "path": "special",
+   "name": "Auctions and other governments’ goods, North Texas Tollway Authority",
+   "covers": "The authority can buy goods at a licensed auction, a going out of business sale, or from another Texas government or a federal agency.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": "Only goods sold at auction, at a going out of business sale, or by another government",
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "The executive director decides that the purchase fits.",
+    "quote": "upon a determination by the Executive Director that the purchase falls within one of the following",
+    "cite": "Procurement Policy § 6.5"
+   },
+   "papers": [],
+   "quote": "At an auction by a state licensed auctioneer",
+   "cite": "Procurement Policy § 6.5",
+   "source": {
+    "label": "North Texas Tollway Authority Procurement Policy",
+    "url": "https://www.ntta.org/sites/default/files/2022-10/Procurement%20Policy.pdf",
+    "dated": "May 20, 2020"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "nttax-memberships",
+   "state": "TX",
+   "gov": "North Texas Tollway Authority",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Travel, postage, memberships and advertising, North Texas Tollway Authority",
+   "covers": "The authority can buy travel, postage, dues, subscriptions and advertising without its formal methods.",
+   "things": [
+    "travel",
+    "postage",
+    "membership dues",
+    "subscription",
+    "advertising"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "The executive director decides that the purchase fits.",
+    "quote": "upon a determination by the Executive Director that the purchase falls within one of the following",
+    "cite": "Procurement Policy § 6.5"
+   },
+   "papers": [],
+   "quote": "Other services such as travel, entertainment, postage, dues, memberships and subscriptions, advertising and media-related buys.",
+   "cite": "Procurement Policy § 6.5",
+   "source": {
+    "label": "North Texas Tollway Authority Procurement Policy",
+    "url": "https://www.ntta.org/sites/default/files/2022-10/Procurement%20Policy.pdf",
+    "dated": "May 20, 2020"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "nttax-professional",
+   "state": "TX",
+   "gov": "North Texas Tollway Authority",
+   "entity": null,
+   "use": "rule",
+   "path": "professional",
+   "name": "Professional services, North Texas Tollway Authority",
+   "covers": "The authority hires licensed professionals under the state’s professional services law, not by bids.",
+   "things": [
+    "architect",
+    "engineering services",
+    "land surveying",
+    "accounting services",
+    "real estate appraisal"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "The board, at $300,000 or more.",
+    "quote": "costs or is anticipated to cost $300,000 or more shall require Board approval",
+    "cite": "Procurement Policy § 8.1"
+   },
+   "papers": [],
+   "quote": "are exempted from the competitive bidding process and shall be procured as prescribed in the PSPA",
+   "cite": "Procurement Policy § 5.1",
+   "source": {
+    "label": "North Texas Tollway Authority Procurement Policy",
+    "url": "https://www.ntta.org/sites/default/files/2022-10/Procurement%20Policy.pdf",
+    "dated": "May 20, 2020"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "nttax-consulting",
+   "state": "TX",
+   "gov": "North Texas Tollway Authority",
+   "entity": null,
+   "use": "rule",
+   "path": "professional",
+   "name": "Consultants, North Texas Tollway Authority",
+   "covers": "The authority chooses consultants on competence, knowledge and a reasonable fee.",
+   "things": [
+    "consulting services"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "The executive director finds that staff can’t do the work.",
+     "quote": "if the Executive Director reasonably determines that the NTTA cannot adequately perform the services with its own personnel",
+     "cite": "Procurement Policy § 5.2"
+    }
+   ],
+   "limits": [],
+   "approver": {
+    "text": "The board, at $300,000 or more.",
+    "quote": "costs or is anticipated to cost $300,000 or more shall require Board approval",
+    "cite": "Procurement Policy § 8.1"
+   },
+   "papers": [],
+   "quote": "The NTTA shall base its selection on demonstrated competence, knowledge and qualifications, and on the reasonableness of the proposed fee for the services.",
+   "cite": "Procurement Policy § 5.2",
+   "source": {
+    "label": "North Texas Tollway Authority Procurement Policy",
+    "url": "https://www.ntta.org/sites/default/files/2022-10/Procurement%20Policy.pdf",
+    "dated": "May 20, 2020"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "lubbp-calamity",
+   "state": "TX",
+   "gov": "Lubbock County",
+   "entity": null,
+   "use": "rule",
+   "path": "emergency",
+   "name": "Public calamity, Lubbock County",
+   "covers": "Lubbock County can skip bids for something needed at once because of a public calamity.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "purchase of items required to be made due to a public calamity to provide relief for the citizens or preserve Lubbock County property",
+   "cite": "Purchasing Policy § II.A",
+   "source": {
+    "label": "Lubbock County Purchasing Policy",
+    "url": "https://www.lubbockcounty.gov/egov/documents/1695648082_90079.pdf",
+    "dated": "July 24, 2023"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "lubbp-safety",
+   "state": "TX",
+   "gov": "Lubbock County",
+   "entity": null,
+   "use": "rule",
+   "path": "emergency",
+   "name": "Public health or safety, Lubbock County",
+   "covers": "Lubbock County can skip bids for something needed to protect public health or safety.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "An item necessary to protect the public health or safety of citizens of Lubbock County",
+   "cite": "Purchasing Policy § II.B",
+   "source": {
+    "label": "Lubbock County Purchasing Policy",
+    "url": "https://www.lubbockcounty.gov/egov/documents/1695648082_90079.pdf",
+    "dated": "July 24, 2023"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "lubbp-damage",
+   "state": "TX",
+   "gov": "Lubbock County",
+   "entity": null,
+   "use": "rule",
+   "path": "emergency",
+   "name": "Unforeseen damage, Lubbock County",
+   "covers": "Lubbock County can skip bids when public property or equipment is damaged unexpectedly.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "An item necessary due to unforeseen damage to machinery, equipment or other public property",
+   "cite": "Purchasing Policy § II.B",
+   "source": {
+    "label": "Lubbock County Purchasing Policy",
+    "url": "https://www.lubbockcounty.gov/egov/documents/1695648082_90079.pdf",
+    "dated": "July 24, 2023"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "lubbp-professional",
+   "state": "TX",
+   "gov": "Lubbock County",
+   "entity": null,
+   "use": "rule",
+   "path": "professional",
+   "name": "Personal and professional services, Lubbock County",
+   "covers": "Lubbock County doesn’t have to bid personal or professional services, including education and travel.",
+   "things": [
+    "architect",
+    "engineering services",
+    "attorney",
+    "accounting services",
+    "training",
+    "travel"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "The purchase of personal or professional services, (including education and travel)",
+   "cite": "Purchasing Policy § II.B",
+   "source": {
+    "label": "Lubbock County Purchasing Policy",
+    "url": "https://www.lubbockcounty.gov/egov/documents/1695648082_90079.pdf",
+    "dated": "July 24, 2023"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "lubbp-auction",
+   "state": "TX",
+   "gov": "Lubbock County",
+   "entity": null,
+   "use": "rule",
+   "path": "special",
+   "name": "Auctions and other governments’ goods, Lubbock County",
+   "covers": "Lubbock County can buy goods at a licensed auction, a going out of business sale, or from another government without bids.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": "Only goods sold at auction, at a going out of business sale, or by another government",
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "at an auction by a licensed auctioneer",
+   "cite": "Purchasing Policy § II.B",
+   "source": {
+    "label": "Lubbock County Purchasing Policy",
+    "url": "https://www.lubbockcounty.gov/egov/documents/1695648082_90079.pdf",
+    "dated": "July 24, 2023"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "lubbp-renewal",
+   "state": "TX",
+   "gov": "Lubbock County",
+   "entity": null,
+   "use": "rule",
+   "path": "special",
+   "name": "Renewing a lease or maintenance agreement, Lubbock County",
+   "covers": "Lubbock County can renew a lease or an equipment maintenance agreement once without bids.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": "Only the first renewal of a lease or equipment maintenance agreement, for up to a year",
+   "conditions": [
+    {
+     "text": "The lease was bid the year before.",
+     "quote": "the lease was let by competitive bid the preceding year",
+     "cite": "Purchasing Policy § II.B"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "The renewal or extension of a lease or equipment maintenance agreement if",
+   "cite": "Purchasing Policy § II.B",
+   "source": {
+    "label": "Lubbock County Purchasing Policy",
+    "url": "https://www.lubbockcounty.gov/egov/documents/1695648082_90079.pdf",
+    "dated": "July 24, 2023"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "lubbp-nobids",
+   "state": "TX",
+   "gov": "Lubbock County",
+   "entity": null,
+   "use": "rule",
+   "path": "special",
+   "name": "No responsive bids, Lubbock County",
+   "covers": "If the county bid something over $50,000 and got no usable bid, purchasing can get three written quotes instead.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": "Only after a formal bid that drew no responsive bids",
+   "conditions": [
+    {
+     "text": "Use the same specifications as the bid.",
+     "quote": "The same specifications that were used in the initial formal bid process will generally be used",
+     "cite": "Purchasing Policy § I.F"
+    }
+   ],
+   "limits": [],
+   "approver": {
+    "text": "The Commissioners Court.",
+    "quote": "place the purchase of the requested item and any related agreement documents on the Commissioners Court agenda for discussion, consideration and approval",
+    "cite": "Purchasing Policy § I.F"
+   },
+   "papers": [],
+   "quote": "Three (3) written price quotes for the item(s) and/or service(s) to be procured shall be obtained.",
+   "cite": "Purchasing Policy § I.F",
+   "source": {
+    "label": "Lubbock County Purchasing Policy",
+    "url": "https://www.lubbockcounty.gov/egov/documents/1695648082_90079.pdf",
+    "dated": "July 24, 2023"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "annap-sole",
+   "state": "TX",
+   "gov": "City of Anna",
+   "entity": null,
+   "use": "rule",
+   "path": "sole_source",
+   "name": "One source, City of Anna",
+   "covers": "Anna needs no quotes for something only one vendor sells.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "The department shows in writing why only one source exists.",
+     "quote": "The department must attach justification to validate the sole source procurement",
+     "cite": "Purchasing and Procedures Manual, Chapter 3 § 6.B"
+    },
+    {
+     "text": "Fill in the city’s exceptions form.",
+     "quote": "These exceptions must also accompany the Sole Source/Emergency or Exceptions to Competitive Bidding Form",
+     "cite": "Purchasing and Procedures Manual, Chapter 3 § 6"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Quotes are not required if the materials, goods, or supplies can only be purchased from a sole vendor",
+   "cite": "Purchasing and Procedures Manual, Chapter 3 § 6.B",
+   "source": {
+    "label": "City of Anna Purchasing and Procedures Manual",
+    "url": "https://www.annatexas.gov/DocumentCenter/View/4630",
+    "dated": "October 2025"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "annap-professional",
+   "state": "TX",
+   "gov": "City of Anna",
+   "entity": null,
+   "use": "rule",
+   "path": "professional",
+   "name": "Professional services, City of Anna",
+   "covers": "Anna picks architects, interior designers, engineers and accountants on competence, experience and qualifications, never by bids.",
+   "things": [
+    "architect",
+    "interior design",
+    "engineering services",
+    "accounting services"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "The selection of these providers shall be based on demonstrated competence, experience, and qualifications of the firm.",
+   "cite": "Purchasing and Procedures Manual, Chapter 3 § 7",
+   "source": {
+    "label": "City of Anna Purchasing and Procedures Manual",
+    "url": "https://www.annatexas.gov/DocumentCenter/View/4630",
+    "dated": "October 2025"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "annap-parts",
+   "state": "TX",
+   "gov": "City of Anna",
+   "entity": null,
+   "use": "rule",
+   "path": "special",
+   "name": "Parts that fit existing equipment, City of Anna",
+   "covers": "Anna can skip bids for a repair part or accessory that has to fit equipment it owns.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": "Only a repair part or accessory that fits equipment the city has",
+   "conditions": [
+    {
+     "text": "Fill in the city’s exceptions form.",
+     "quote": "These exceptions must also accompany the Sole Source/Emergency or Exceptions to Competitive Bidding Form",
+     "cite": "Purchasing and Procedures Manual, Chapter 3 § 6"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "The requested product is an integral repair part or accessory compatible with existing equipment.",
+   "cite": "Purchasing and Procedures Manual, Chapter 3 § 6.C",
+   "source": {
+    "label": "City of Anna Purchasing and Procedures Manual",
+    "url": "https://www.annatexas.gov/DocumentCenter/View/4630",
+    "dated": "October 2025"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "annap-maker",
+   "state": "TX",
+   "gov": "City of Anna",
+   "entity": null,
+   "use": "rule",
+   "path": "special",
+   "name": "Repairs only the maker does, City of Anna",
+   "covers": "Anna can skip bids when only the maker or its service agent can do the repair.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": "Only repair or maintenance the manufacturer or its representative alone can do",
+   "conditions": [
+    {
+     "text": "Fill in the city’s exceptions form.",
+     "quote": "These exceptions must also accompany the Sole Source/Emergency or Exceptions to Competitive Bidding Form",
+     "cite": "Purchasing and Procedures Manual, Chapter 3 § 6"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Repair/maintenance is available only from manufacturer or designated service representative.",
+   "cite": "Purchasing and Procedures Manual, Chapter 3 § 6.C",
+   "source": {
+    "label": "City of Anna Purchasing and Procedures Manual",
+    "url": "https://www.annatexas.gov/DocumentCenter/View/4630",
+    "dated": "October 2025"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "annap-upgrade",
+   "state": "TX",
+   "gov": "City of Anna",
+   "entity": null,
+   "use": "rule",
+   "path": "special",
+   "name": "Software upgrades, City of Anna",
+   "covers": "Anna can skip bids for an upgrade to software it has, when one maker sells it.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": "Only an upgrade to software the city already uses",
+   "conditions": [
+    {
+     "text": "Fill in the city’s exceptions form.",
+     "quote": "These exceptions must also accompany the Sole Source/Emergency or Exceptions to Competitive Bidding Form",
+     "cite": "Purchasing and Procedures Manual, Chapter 3 § 6"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "existing software is available only from one manufacturer",
+   "cite": "Purchasing and Procedures Manual, Chapter 3 § 6.C",
+   "source": {
+    "label": "City of Anna Purchasing and Procedures Manual",
+    "url": "https://www.annatexas.gov/DocumentCenter/View/4630",
+    "dated": "October 2025"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "annap-resale",
+   "state": "TX",
+   "gov": "City of Anna",
+   "entity": null,
+   "use": "rule",
+   "path": "special",
+   "name": "Goods for resale, City of Anna",
+   "covers": "Anna can skip bids for goods it buys to resell.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": "Only goods bought to resell",
+   "conditions": [
+    {
+     "text": "Fill in the city’s exceptions form.",
+     "quote": "These exceptions must also accompany the Sole Source/Emergency or Exceptions to Competitive Bidding Form",
+     "cite": "Purchasing and Procedures Manual, Chapter 3 § 6"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Goods purchased for the subsequent resale",
+   "cite": "Purchasing and Procedures Manual, Chapter 3 § 6.C",
+   "source": {
+    "label": "City of Anna Purchasing and Procedures Manual",
+    "url": "https://www.annatexas.gov/DocumentCenter/View/4630",
+    "dated": "October 2025"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "annap-disability",
+   "state": "TX",
+   "gov": "City of Anna",
+   "entity": null,
+   "use": "rule",
+   "path": "special",
+   "name": "Services by blind or severely disabled people, City of Anna",
+   "covers": "Anna can skip bids for services performed by blind or severely disabled people.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": "Only services performed by blind or severely disabled people",
+   "conditions": [
+    {
+     "text": "Fill in the city’s exceptions form.",
+     "quote": "These exceptions must also accompany the Sole Source/Emergency or Exceptions to Competitive Bidding Form",
+     "cite": "Purchasing and Procedures Manual, Chapter 3 § 6"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Services performed by blind or severely disabled person",
+   "cite": "Purchasing and Procedures Manual, Chapter 3 § 6.C",
+   "source": {
+    "label": "City of Anna Purchasing and Procedures Manual",
+    "url": "https://www.annatexas.gov/DocumentCenter/View/4630",
+    "dated": "October 2025"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "annap-listed",
+   "state": "TX",
+   "gov": "City of Anna",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Utilities, insurance, dues and postage, City of Anna",
+   "covers": "Anna doesn’t ask for bids on insurance premiums, utilities, fleet fuel, registration fees, dues, postage or subscriptions.",
+   "things": [
+    "insurance",
+    "electricity",
+    "water service",
+    "fuel",
+    "registration fee",
+    "membership dues",
+    "postage",
+    "subscription"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "The city manager’s limit on what the city manager can sign still applies.",
+     "quote": "Subject to the limits on the City Manager’s authority to make purchases and enter into contracts on behalf of the City",
+     "cite": "Purchasing and Procedures Manual, Chapter 3 § 10"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "purchases of the following items do not require the solicitation of bids or purchase order",
+   "cite": "Purchasing and Procedures Manual, Chapter 3 § 10",
+   "source": {
+    "label": "City of Anna Purchasing and Procedures Manual",
+    "url": "https://www.annatexas.gov/DocumentCenter/View/4630",
+    "dated": "October 2025"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "elpq-sole",
+   "state": "TX",
+   "gov": "City of El Paso",
+   "entity": null,
+   "use": "rule",
+   "path": "sole_source",
+   "name": "One source, City of El Paso",
+   "covers": "El Paso can skip bids for something only one source has because of a patent, copyright, secret process or natural monopoly.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Show a cost analysis.",
+     "quote": "A cost analysis is required for every sole source",
+     "cite": "Procurement and Sourcing Policy § 6.7"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Items that are available from only one source because of patents, copyrights, secret processes, or natural monopolies",
+   "cite": "Procurement and Sourcing Policy § 6.4.8(a)",
+   "source": {
+    "label": "City of El Paso Amended and Restated Procurement and Sourcing Policy",
+    "url": "https://www2.elpasotexas.gov/municipal-clerk/agenda/04-17-18/6.1.1.pdf",
+    "dated": "April 17, 2018"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "elpq-parts",
+   "state": "TX",
+   "gov": "City of El Paso",
+   "entity": null,
+   "use": "rule",
+   "path": "special",
+   "name": "Captive replacement parts, City of El Paso",
+   "covers": "El Paso can skip bids for replacement parts that only fit equipment it has.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": "Only replacement parts or components for the city’s equipment",
+   "conditions": [
+    {
+     "text": "Show a cost analysis.",
+     "quote": "A cost analysis is required for every sole source",
+     "cite": "Procurement and Sourcing Policy § 6.7"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Captive replacement parts or components for equipment",
+   "cite": "Procurement and Sourcing Policy § 6.4.8(a)",
+   "source": {
+    "label": "City of El Paso Amended and Restated Procurement and Sourcing Policy",
+    "url": "https://www2.elpasotexas.gov/municipal-clerk/agenda/04-17-18/6.1.1.pdf",
+    "dated": "April 17, 2018"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "elpq-standard",
+   "state": "TX",
+   "gov": "City of El Paso",
+   "entity": null,
+   "use": "rule",
+   "path": "special",
+   "name": "Adding to something the city standardized, City of El Paso",
+   "covers": "El Paso can add to or replace part of an earlier purchase that it bid to set a standard.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": "Only an addition to, or a replacement for, goods or services the city standardized after a formal competition",
+   "conditions": [
+    {
+     "text": "Show a cost analysis.",
+     "quote": "A cost analysis is required for every sole source",
+     "cite": "Procurement and Sourcing Policy § 6.7"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "The City had previously conducted a formal competitive procurement leading to the standardization of goods or services",
+   "cite": "Procurement and Sourcing Policy § 6.4.8(a)",
+   "source": {
+    "label": "City of El Paso Amended and Restated Procurement and Sourcing Policy",
+    "url": "https://www2.elpasotexas.gov/municipal-clerk/agenda/04-17-18/6.1.1.pdf",
+    "dated": "April 17, 2018"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "elpq-warranty",
+   "state": "TX",
+   "gov": "City of El Paso",
+   "entity": null,
+   "use": "rule",
+   "path": "special",
+   "name": "Keeping a warranty, City of El Paso",
+   "covers": "El Paso can buy one brand, make or model when anything else would void a warranty.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": "Only a brand, make or model needed to keep a warranty",
+   "conditions": [
+    {
+     "text": "Show a cost analysis.",
+     "quote": "A cost analysis is required for every sole source",
+     "cite": "Procurement and Sourcing Policy § 6.7"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "make or model is necessary to prevent a warranty from becoming void",
+   "cite": "Procurement and Sourcing Policy § 6.4.8(a)",
+   "source": {
+    "label": "City of El Paso Amended and Restated Procurement and Sourcing Policy",
+    "url": "https://www2.elpasotexas.gov/municipal-clerk/agenda/04-17-18/6.1.1.pdf",
+    "dated": "April 17, 2018"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "elpq-media",
+   "state": "TX",
+   "gov": "City of El Paso",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Books and films, City of El Paso",
+   "covers": "El Paso can buy films, manuscripts and books without bids.",
+   "things": [
+    "book",
+    "film"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Show a cost analysis.",
+     "quote": "A cost analysis is required for every sole source",
+     "cite": "Procurement and Sourcing Policy § 6.7"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Films, manuscripts, or books",
+   "cite": "Procurement and Sourcing Policy § 6.4.8(a)",
+   "source": {
+    "label": "City of El Paso Amended and Restated Procurement and Sourcing Policy",
+    "url": "https://www2.elpasotexas.gov/municipal-clerk/agenda/04-17-18/6.1.1.pdf",
+    "dated": "April 17, 2018"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "elpq-utilities",
+   "state": "TX",
+   "gov": "City of El Paso",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Electricity, gas, water and other utilities, City of El Paso",
+   "covers": "El Paso can buy utility service without bids.",
+   "things": [
+    "electricity",
+    "natural gas",
+    "water service"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Show a cost analysis.",
+     "quote": "A cost analysis is required for every sole source",
+     "cite": "Procurement and Sourcing Policy § 6.7"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Gas, water, and other utility services",
+   "cite": "Procurement and Sourcing Policy § 6.4.8(a)",
+   "source": {
+    "label": "City of El Paso Amended and Restated Procurement and Sourcing Policy",
+    "url": "https://www2.elpasotexas.gov/municipal-clerk/agenda/04-17-18/6.1.1.pdf",
+    "dated": "April 17, 2018"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "elpq-advertising",
+   "state": "TX",
+   "gov": "City of El Paso",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Advertising, City of El Paso",
+   "covers": "El Paso can buy advertising without bids, except legal notices.",
+   "things": [
+    "advertising"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Show a cost analysis.",
+     "quote": "A cost analysis is required for every sole source",
+     "cite": "Procurement and Sourcing Policy § 6.7"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Advertising, other than legal notices",
+   "cite": "Procurement and Sourcing Policy § 6.4.8(a)",
+   "source": {
+    "label": "City of El Paso Amended and Restated Procurement and Sourcing Policy",
+    "url": "https://www2.elpasotexas.gov/municipal-clerk/agenda/04-17-18/6.1.1.pdf",
+    "dated": "April 17, 2018"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "elpq-auction",
+   "state": "TX",
+   "gov": "City of El Paso",
+   "entity": null,
+   "use": "rule",
+   "path": "special",
+   "name": "Auctions and other governments’ goods, City of El Paso",
+   "covers": "El Paso can buy goods at a licensed auction, a going out of business sale, or from another Texas government or a federal agency without bids.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": "Only goods sold at auction, at a going out of business sale, or by another government",
+   "conditions": [
+    {
+     "text": "Show a cost analysis.",
+     "quote": "A cost analysis is required for every sole source",
+     "cite": "Procurement and Sourcing Policy § 6.7"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "at an auction by a state licensed auctioneer",
+   "cite": "Procurement and Sourcing Policy § 6.4.8(a)",
+   "source": {
+    "label": "City of El Paso Amended and Restated Procurement and Sourcing Policy",
+    "url": "https://www2.elpasotexas.gov/municipal-clerk/agenda/04-17-18/6.1.1.pdf",
+    "dated": "April 17, 2018"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "elpq-disability",
+   "state": "TX",
+   "gov": "City of El Paso",
+   "entity": null,
+   "use": "rule",
+   "path": "special",
+   "name": "Services by blind or severely disabled people, City of El Paso",
+   "covers": "El Paso can skip bids for services performed by blind or severely disabled people.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": "Only services performed by blind or severely disabled people",
+   "conditions": [
+    {
+     "text": "Show a cost analysis.",
+     "quote": "A cost analysis is required for every sole source",
+     "cite": "Procurement and Sourcing Policy § 6.7"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Services performed by blind or severely disabled persons",
+   "cite": "Procurement and Sourcing Policy § 6.4.8(a)",
+   "source": {
+    "label": "City of El Paso Amended and Restated Procurement and Sourcing Policy",
+    "url": "https://www2.elpasotexas.gov/municipal-clerk/agenda/04-17-18/6.1.1.pdf",
+    "dated": "April 17, 2018"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "elpq-resale",
+   "state": "TX",
+   "gov": "City of El Paso",
+   "entity": null,
+   "use": "rule",
+   "path": "special",
+   "name": "Goods for resale, City of El Paso",
+   "covers": "El Paso can skip bids for goods it buys to sell at retail.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": "Only goods the city sells at retail",
+   "conditions": [
+    {
+     "text": "Show a cost analysis.",
+     "quote": "A cost analysis is required for every sole source",
+     "cite": "Procurement and Sourcing Policy § 6.7"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Goods purchased by a municipality for subsequent retail sale by the municipality",
+   "cite": "Procurement and Sourcing Policy § 6.4.8(a)",
+   "source": {
+    "label": "City of El Paso Amended and Restated Procurement and Sourcing Policy",
+    "url": "https://www2.elpasotexas.gov/municipal-clerk/agenda/04-17-18/6.1.1.pdf",
+    "dated": "April 17, 2018"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "elpq-professional",
+   "state": "TX",
+   "gov": "City of El Paso",
+   "entity": null,
+   "use": "rule",
+   "path": "professional",
+   "name": "Professional services, City of El Paso",
+   "covers": "El Paso picks architects, engineers, accountants, surveyors, doctors and appraisers on qualifications, without looking at price.",
+   "things": [
+    "architect",
+    "engineering services",
+    "accounting services",
+    "land surveying",
+    "real estate appraisal"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "not to give consideration to price in the selection of vendors to provide professional services",
+   "cite": "Procurement and Sourcing Policy § 6.4.5",
+   "source": {
+    "label": "City of El Paso Amended and Restated Procurement and Sourcing Policy",
+    "url": "https://www2.elpasotexas.gov/municipal-clerk/agenda/04-17-18/6.1.1.pdf",
+    "dated": "April 17, 2018"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
    "id": "ut-building-small",
    "state": "UT",
    "gov": null,
@@ -116242,6 +118076,64 @@
    },
    "how": "official",
    "asks": "The district’s own policy, which Agora hasn’t found, may ask for quotes below this amount."
+  },
+  {
+   "id": "milwc-coop",
+   "state": "WI",
+   "gov": "Milwaukee County",
+   "entity": null,
+   "use": "rule",
+   "path": "coop",
+   "name": "Co-op contracts, Milwaukee County",
+   "covers": "Milwaukee County can buy through a contract another government or an association already competed.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Purchases made through existing competitive solicitations that were performed by other units of government or association memberships.",
+   "cite": "AMOP 15.01 § 4.N",
+   "source": {
+    "label": "Milwaukee County Administrative Manual of Operating Procedures 15.01, Procurement and Contracting Administration Process",
+    "url": "https://county.milwaukee.gov/files/county/administrative-services/AMOP/Chapter-15--CBDP/15.01---Contracting-Administration-Process.pdf",
+    "dated": "July 21, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "milwc-exception",
+   "state": "WI",
+   "gov": "Milwaukee County",
+   "entity": null,
+   "use": "rule",
+   "path": "special",
+   "name": "An exception to bidding, Milwaukee County",
+   "covers": "A Milwaukee County department can ask the county’s procurement office for an exception to competition.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": "Only after the county’s procurement office accepts the request",
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "The county’s procurement office decides.",
+    "quote": "DAS Procurement will evaluate the request once it is tendered.",
+    "cite": "AMOP 15.01 § 4.AA"
+   },
+   "papers": [],
+   "quote": "must complete a Request for Exception to Purchasing and Bidding Form and attach supporting documentation",
+   "cite": "AMOP 15.01 § 4.AA",
+   "source": {
+    "label": "Milwaukee County Administrative Manual of Operating Procedures 15.01, Procurement and Contracting Administration Process",
+    "url": "https://county.milwaukee.gov/files/county/administrative-services/AMOP/Chapter-15--CBDP/15.01---Contracting-Administration-Process.pdf",
+    "dated": "July 21, 2026"
+   },
+   "how": "official",
+   "asks": null
   },
   {
    "id": "wvk-small-1",

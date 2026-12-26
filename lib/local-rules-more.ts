@@ -62,7 +62,7 @@ export const MORE_POLICIES: LocalPolicy[] = [
       { id: "goff-official", kind: "paperwork", from: 200, above: true, text: "Buying from one of the town's own elected officials takes open bids over $200.", quote: "no financial transaction to buy or sell goods, commodities, real estate, or other personal property in excess of $200 shall occur without first conducting an open and competitive bid process", source: GOFFSTOWN },
     ],
     missing: ["Which co-ops the town belongs to."],
-    notes: ["The policy lists its own exceptions: critical technology, one supplier, repairs that start with a diagnosis, emergencies, and repairs only the maker's shops may do. Each needs its own memo.", "The town's link still names the January 2022 edition. The policy it opens was adopted December 9, 2024."],
+    notes: ["The policy lists its own exceptions: critical technology, one supplier, repairs that start with a diagnosis, emergencies, and repairs only the maker's shops may do. Each needs its own memo, and the finance director approves it.", "The town's link still names the January 2022 edition. The policy it opens was adopted December 9, 2024."],
   },
   {
     agency: "Town of Londonderry", state: "NH", entity: "municipality", metro: "Boston", read_on: "2026-12-26", main: LONDONDERRY,
@@ -183,7 +183,7 @@ export const MORE_POLICIES: LocalPolicy[] = [
       { id: "bil-contract", kind: "paperwork", from: 25_000, above: true, text: "Services over $25,000 need a written contract.", quote: "Written contracts are required for all services in excess of $25,000.", source: BILLINGS },
     ],
     missing: [],
-    notes: ["Professional services can be negotiated directly up to $49,999.99. Above that, the city asks for proposals or qualifications."],
+    notes: ["Over $80,000, the City Council also approves a co-op purchase or one with a single source.", "A used vehicle over $25,000 needs two quotes for comparable ones.", "Professional services can be negotiated directly up to $49,999.99. Above that, the city asks for proposals or qualifications."],
   },
   {
     agency: "Yellowstone County", state: "MT", entity: "county", metro: null, read_on: "2026-12-26", main: YELLOWSTONE,
@@ -265,13 +265,16 @@ export const MORE_POLICIES: LocalPolicy[] = [
     agency: "Sedgwick County", state: "KS", entity: "county", metro: null, read_on: "2026-12-26", main: SEDGWICK,
     rules: [
       { id: "sgw-small", kind: "discretion", from: 0, above: false, text: "Under $10,000 for a one-time need, the county buys on the open market.", quote: "may be made without competition on the open market by any County employee upon pre-approval of his or her Division Director", source: SEDGWICK },
-      { id: "sgw-informal", kind: "quotes", from: 10_000, above: false, quotes: null, text: "From $10,000 and under $25,000, it offers the purchase publicly by informal bid or request for quotes.", quote: "Purchases between $10,000 and $24,999.99 shall be offered by means of an RFQ/informal bid/proposal process", source: SEDGWICK },
+      { id: "sgw-informal", kind: "quotes", from: 10_000, above: false, quotes: 3, text: "From $10,000 and under $25,000, it asks at least three vendors, by informal bid or request for quotes.", quote: "The Purchasing Division will send the RFQ/informal solicitation to at least three (3) vendors", source: SEDGWICK },
       { id: "sgw-formal", kind: "formal", from: 25_000, above: false, text: "At $25,000 or more, it takes sealed bids or proposals.", quote: "Purchases of $25,000 or more shall be offered by means of a sealed bid/proposal process", source: SEDGWICK },
       { id: "sgw-director", kind: "approval", from: 0, above: false, who: "Division director", text: "The division director approves under $10,000 beforehand.", quote: "upon pre-approval of his or her Division Director", source: SEDGWICK },
+      { id: "sgw-purchasing", kind: "approval", from: 10_000, above: false, who: "Purchasing director", text: "From $10,000 and under $25,000, the purchasing director decides.", quote: "the Purchasing Director shall make the final determination as to which bidder(s) meets the required threshold", source: SEDGWICK },
+      { id: "sgw-manager", kind: "approval", from: 25_000, above: false, who: "County manager", text: "From $25,000 and under $50,000, the county manager decides, and may send it to the Bid Board.", quote: "the County Manager shall make the final determination as to which bidder(s) meets the required threshold", source: SEDGWICK },
+      { id: "sgw-board", kind: "approval", from: 50_000, above: false, who: "Board of County Commissioners", elected: true, text: "At $50,000 or more, the county commissioners decide, after the Bid Board recommends.", quote: "the Board of County Commissioners shall make the final determination as to which bidder(s) meets the required threshold", source: SEDGWICK },
       { id: "sgw-coop", kind: "coop", from: null, above: false, text: "The county may use other governments' contracts and groups of governments when that serves it best.", quote: "when it is in the best interest of the County to purchase supplies, services and equipment from contracts and agreement of other governmental agencies or consortiums thereof", source: SEDGWICK },
     ],
-    missing: ["A newer edition. This one took effect April 10, 2017.", "Who approves from $10,000. The resolution sends bids to a Bid Board and the county commissioners."],
-    notes: ["The county opted out of parts of Kansas's county bidding law by this charter resolution."],
+    missing: ["A newer edition. This one took effect April 10, 2017."],
+    notes: ["A contract of several years counts at its full cost, year by year added up.", "The county opted out of parts of Kansas's county bidding law by this charter resolution."],
   },
   {
     agency: "Miami-Dade County", state: "FL", entity: "county", metro: "Miami", read_on: "2026-12-26", main: MIAMI_DADE,

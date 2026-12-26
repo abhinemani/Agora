@@ -117,7 +117,7 @@ export const FOUND_POLICIES: LocalPolicy[] = [
       { id: "elp-coop", kind: "coop", step: "Show that the city council approved this co-op.", from: null, above: false, text: "The city council approves a co-op before the city uses it. The policy's list has Texas DIR, HGACBuy, BuyBoard, Choice Partners, TXMAS, GSA and others.", quote: "require City Council approval prior to the use of said cooperative program", source: EL_PASO },
     ],
     missing: ["The policy in force now. A newer copy may be on the city's site, which Agora couldn't reach."],
-    notes: ["This copy is from 2018. The state's own bidding line rose to $100,000 on September 1, 2025. Ask whether this one has."],
+    notes: ["Departments look in the city's EP MarketPlace first. Vehicles can't be bought there.", "Any vehicle needs the streets and maintenance director's approval beforehand.", "Local suppliers get a price preference of up to 5% on goods and services to $500,000, unless a grant forbids it.", "This copy is from 2018. The state's own bidding line rose to $100,000 on September 1, 2025. Ask whether this one has."],
   },
   {
     agency: "Gregg County", state: "TX", entity: "county", metro: "Longview", read_on: "2026-12-26", main: GREGG,
@@ -180,6 +180,7 @@ export const FOUND_POLICIES: LocalPolicy[] = [
       { id: "mkc-small", kind: "discretion", from: 0, above: false, text: "Under $10,000 for goods and general services, the department decides how to buy. For professional services that holds up to $49,999.", quote: "Under $10,000 Procuring department discretion", source: MILWAUKEE_COUNTY },
       { id: "mkc-three", kind: "quotes", from: 10_000, above: false, quotes: 3, text: "From $10,000 to $24,999 for goods and general services, the county asks for three quotes.", quote: "Three (3) quotes must be solicited", source: MILWAUKEE_COUNTY },
       { id: "mkc-formal", kind: "formal", from: 25_000, above: false, text: "From $25,000 for goods and general services, the county takes sealed bids. From $50,000 it can ask for proposals instead. Professional services need a request for proposals from $50,000.", quote: "$25,000 to $49,999 Sealed bids required", source: MILWAUKEE_COUNTY },
+      { id: "mkc-sign", kind: "paperwork", from: null, above: false, text: "A written contract isn't valid until the comptroller, the county executive and the corporation counsel, or people they name, have signed it.", quote: "Contracts cannot be valid without the signature of the Comptroller, OCC, and the County Executive, or each of their approved designees.", source: MILWAUKEE_COUNTY },
       { id: "mkc-coop", kind: "coop", step: "Ask the county's procurement office whether it has an agreement with this co-op.", from: null, above: false, text: "The county can buy on contracts that another government or an association already competed. The county's procurement office keeps its co-op agreements.", quote: "Purchases made through existing competitive solicitations that were performed by other units of government or association memberships.", source: MILWAUKEE_COUNTY },
     ],
     missing: ["The county board's approval amounts, in the manual's appendix A."],

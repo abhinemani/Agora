@@ -47,7 +47,7 @@
       "state",
       "local"
      ],
-     "approver": null
+     "approver": "County Legislature"
     }
    ],
    "local_rules": [
@@ -130,6 +130,45 @@
      "read": "checked"
     },
     {
+     "id": "route:jackd-resale",
+     "topic": "special",
+     "text": "Jackson County doesn’t have to bid proprietary goods it buys to resell at a county facility.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "Over $25,000, the County Legislature approves it.",
+     "quote": "provided that such goods are purchased for resale in a facility or service operated by the County",
+     "cite": "Code § 1030.6",
+     "url": "https://jacksongov.org/files/sharedassets/public/v/1/our-county/county-code/10-purchasing-7-10-24.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:jackd-nonprofit",
+     "topic": "special",
+     "text": "Jackson County doesn’t have to bid a service contract with a tax-exempt organization when the County Legislature awards it.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The County Legislature, by resolution or ordinance.",
+     "quote": "Competitive bidding shall not be required when funds are appropriated and a contract for services is or will be awarded by resolution or ordinance of the County Legislature",
+     "cite": "Code § 1030.7",
+     "url": "https://jacksongov.org/files/sharedassets/public/v/1/our-county/county-code/10-purchasing-7-10-24.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:jackd-professional",
+     "topic": "exempt",
+     "text": "The county’s purchasing chapter leaves out personal and professional services.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "except as to personal and professional services and as otherwise provided by law",
+     "cite": "Code § 1000",
+     "url": "https://jacksongov.org/files/sharedassets/public/v/1/our-county/county-code/10-purchasing-7-10-24.pdf",
+     "read": "checked"
+    },
+    {
      "id": "policy:jcm-three",
      "topic": "amount",
      "text": "Over $5,000 and up to $25,000, the county gets at least three competitive bids.",
@@ -151,6 +190,19 @@
      "quotes": null,
      "approver": null,
      "quote": "when the estimated cost exceeds twenty-five thousand dollars ($25,000)",
+     "cite": null,
+     "url": "https://jacksongov.org/files/sharedassets/public/v/1/our-county/county-code/10-purchasing-7-10-24.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:jcm-legislature",
+     "topic": "approve",
+     "text": "The County Legislature votes on a contract over $25,000 that was formally bid.",
+     "from": 25000,
+     "above": true,
+     "quotes": null,
+     "approver": "County Legislature",
+     "quote": "the purchase may be authorized by the affirmative vote of a majority of the members of the County Legislature",
      "cite": null,
      "url": "https://jacksongov.org/files/sharedassets/public/v/1/our-county/county-code/10-purchasing-7-10-24.pdf",
      "read": "checked"
@@ -231,10 +283,11 @@
     }
    ],
    "waiting": null,
-   "notes": [],
-   "missing": [
-    "Whether the County Legislature also votes on contracts that were bid."
+   "notes": [
+    "A supplier in the county must be on its tax rolls and owe it no taxes.",
+    "The $5,000 line counts everything alike bought from one supplier within a year."
    ],
+   "missing": [],
    "law": {
     "as": "MO county",
     "state": {

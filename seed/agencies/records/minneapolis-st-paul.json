@@ -218,6 +218,19 @@
      "read": "checked"
     },
     {
+     "id": "route:mplsg-target",
+     "topic": "special",
+     "text": "Up to $175,000, Minneapolis asks small businesses in its Target Market Program first, when at least three offer what it needs.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "the contracting opportunity is first bid out informally to TMP",
+     "cite": "Guide, Purchasing Thresholds",
+     "url": "https://www.minneapolismn.gov/media/-www-content-assets/documents/Doing-Business-with-the-City-Guide_July-2024_Final.pdf",
+     "read": "checked"
+    },
+    {
      "id": "policy:mpl-quotes",
      "topic": "amount",
      "text": "From $5,000 to $175,000, Minneapolis gets at least two quotes or proposals when possible.",
@@ -306,7 +319,10 @@
     }
    ],
    "waiting": null,
-   "notes": [],
+   "notes": [
+    "Up to $175,000, the city asks small businesses in its Target Market Program first, when at least three offer what it needs.",
+    "Professional services over $175,000 go through a request for proposals."
+   ],
    "missing": [
     "Who approves by amount, and whether the city can use co-ops. This is the city's guide for vendors, not its policy."
    ],

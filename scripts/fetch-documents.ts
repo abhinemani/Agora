@@ -2,8 +2,8 @@
 // in research/download-results/. No model and no cost. It asks each site's robots.txt first, takes one page at a time from a
 // site with a pause between, and leaves alone every site that bars programs or turns one away: those are for a person.
 // Run: npm run fetch:documents -- [--pages] [--no-metro | --metro <name>] [--hosts <file>] [--max <n>] [--mb <total>] [--log <name>]
-//   --pages takes web pages too; --hosts keeps to the sites listed in a file, one a line; --again tries once more the ones
-//   that failed; --list only says what it would take.
+//   --pages takes web pages too; --hosts keeps to the sites listed in a file, one a line; --retry tries once more the sites that
+//   didn't answer or were busy, and --again every link that failed; --list only says what it would take.
 
 import { createHash } from "node:crypto";
 import { execFileSync } from "node:child_process";
@@ -25,7 +25,9 @@ let room = Number(one("mb") || 1_500) * 1024 * 1024;
 
 const only = one("hosts") ? new Set(readFileSync(one("hosts"), "utf8").split("\n").map((h) => h.trim()).filter(Boolean)) : null;
 const RESULTS = "research/download-results";
-const tried = new Set(readdirSync(RESULTS).filter((f) => f.endsWith(".csv")).flatMap((f) => readTable(join(RESULTS, f))).filter((r) => !r.kept_at).map((r) => r.link));
+/** A site that was slow, busy or broken that day is worth one more try. */
+const BUSY = /didn't answer|\((429|500|502|503)\)/;
+const tried = new Set(readdirSync(RESULTS).filter((f) => f.endsWith(".csv")).flatMap((f) => readTable(join(RESULTS, f))).filter((r) => !r.kept_at && !(args.includes("--retry") && BUSY.test(r.reason))).map((r) => r.link));
 const wanted = readTable("research/document-links.csv")
   .filter((r) => r.saved === "no" && (r.sort === "file" || (args.includes("--pages") && r.sort === "page")))
   // A link that was tried and failed is left for a person to look up, unless a second try is asked for.

@@ -37,7 +37,9 @@ export function wantedFor(entity: EntityType): Kind[] {
 
 /** Which of the wanted documents one is, by its title and its address. The narrow kinds are tried before the manual. */
 export function kindOf(entity: EntityType, title: string, url: string | null): string | null {
-  const said = `${title} ${decode(url ?? "").replace(/^https?:\/\/[^/]+/, "").replace(/[-_/%.]+/g, " ")}`;
+  // The file's own name only: everything a purchasing office posts sits in a folder called "procurement".
+  const file = decode(url ?? "").replace(/^https?:\/\/[^/]+/, "").split(/[?#]/)[0].split("/").filter((p) => p && !/^(default|index)\.\w+$/i.test(p)).pop() ?? "";
+  const said = `${title} ${file.replace(/[-_%.]+/g, " ")}`;
   const kinds = wantedFor(entity);
   return ["card", "coop", "grants", "signers", "code", "manual"].map((k) => kinds.find((x) => x.kind === k)!).find((k) => k?.like.test(said))?.kind ?? null;
 }
@@ -84,6 +86,33 @@ export const toSeek = (entity: EntityType, wanted: Wanted[] = []): Kind[] => [
 ];
 
 const DOCUMENTS = 25;
+/** Open each address and keep the pages worth paying to read. No model and no cost. */
+export async function openAll(entity: EntityType, list: { url: string; title: string }[], open: (url: string) => Promise<Opened> = openPage): Promise<Pick<Gathered, "pages" | "leads" | "passed">> {
+  const pages: Gathered["pages"] = [];
+  const leads: Gathered["leads"] = [];
+  const passed: string[] = [];
+  const texts = new Set<string>();
+  for (const s of list) {
+    const kind = kindOf(entity, s.title, s.url);
+    const got = await open(s.url);
+    if (got.state !== "open") {
+      leads.push({ ...s, kind: kind ?? "other", why: got.state === "person" ? `${got.why} A person has to save it.` : `It didn't open. ${got.why}` });
+      continue;
+    }
+    // A city posts the same file in two places.
+    const text = flat(got.text);
+    if (text.length > 400 && texts.has(text)) continue;
+    texts.add(text);
+    // A page earns its reading by stating amounts for buying. A menu, a bid notice or a budget table doesn't.
+    if (text.length > 400 && unturnedIn(got.text, []).length < (kind || /purchas|procure/.test(text.slice(0, 1500)) ? 1 : 3)) {
+      passed.push(s.url);
+      continue;
+    }
+    pages.push({ ...s, kind: kind ?? "other", ...(got.pdf ? { pdf: got.body.toString("base64") } : { text: got.text }) });
+  }
+  return { pages, leads, passed };
+}
+
 /** Search for the documents an agency's rules are in that nobody has read, then open what turned up. The model only
  * searches: a program opens each page itself, and what a page holds decides whether it is worth reading. `wanted` is the
  * gap list (seed/rules/found/). An address already known to need a person isn't tried again. */
@@ -125,23 +154,7 @@ export async function gatherDocs(who: Pick<Buyer, "name" | "state" | "domain"> &
   const seen = [...new Map(found.seen.filter((s) => /^https?:/.test(s.url)).map((s) => [plainUrl(s.url), { url: s.url, title: titleOf(s.title, s.url) }])).values()];
   const mine = seen.filter((s) => official(s.url) && its(s) && !known.has(plainUrl(s.url)));
   const rank = (s: { url: string; title: string }) => Number(!kindOf(who.entity, s.title, s.url)) + Number(!/\.pdf$/i.test(s.url)) / 2;
-  const pages: Gathered["pages"] = [];
-  const leads: Gathered["leads"] = [];
-  const passed: string[] = [];
-  for (const s of [...mine].sort((a, b) => rank(a) - rank(b)).slice(0, DOCUMENTS)) {
-    const kind = kindOf(who.entity, s.title, s.url);
-    const got = await open(s.url);
-    if (got.state !== "open") {
-      leads.push({ ...s, kind: kind ?? "other", why: got.state === "person" ? `${got.why} A person has to save it.` : `It didn't open. ${got.why}` });
-      continue;
-    }
-    // A page earns its reading by stating amounts for buying. A menu, a bid notice or a budget table doesn't.
-    if (got.text.trim().length > 400 && unturnedIn(got.text, []).length < (kind || /purchas|procure/i.test(got.text.slice(0, 1500)) ? 1 : 3)) {
-      passed.push(s.url);
-      continue;
-    }
-    pages.push({ ...s, kind: kind ?? "other", ...(got.pdf ? { pdf: got.body.toString("base64") } : { text: got.text }) });
-  }
+  const { pages, leads, passed } = await openAll(who.entity, [...mine].sort((a, b) => rank(a) - rank(b)).slice(0, DOCUMENTS), open);
   const urls = seen.map((s) => s.url).join(" ");
   if (!seen.length) kept(found, "Nothing turned up", { declined: true });
   else if (!pages.length) discarded(found, "nothing it turned up was worth reading", urls);
@@ -150,10 +163,12 @@ export async function gatherDocs(who: Pick<Buyer, "name" | "state" | "domain"> &
 }
 const plainUrl = (u: string) => decode(u).replace(/^https?:\/\/(www\.)?/, "").replace(/#.*$/, "").toLowerCase();
 /** A title a person can use. Many files are only called "Memorandum", so the file's own name goes with it. */
-const titleOf = (title: string, url: string) => {
+export const titleOf = (title: string, url: string) => {
   const file = decode(url.split(/[?#]/)[0].split("/").pop() ?? "").replace(/\.\w{2,5}$/, "").replace(/[-_+]+/g, " ").trim();
   const said = title.replace(/\s+/g, " ").trim();
-  return !said ? file || url : /^(memorandum|microsoft|untitled|city of|town of|final report|date)\b/i.test(said) && file ? `${file} (${said.slice(0, 80)})` : said.slice(0, 160);
+  // A scan's first line makes a poor title, so a file named in words goes by its own name.
+  if ((file.match(/[a-z]{4,}/gi) ?? []).length >= 2) return file.slice(0, 160);
+  return !said ? file || url : file ? `${said.slice(0, 120)} (${file.slice(0, 40)})` : said.slice(0, 160);
 };
 
 /** Every document on the list, read, found or missing. `leads` is null when nobody has searched. */

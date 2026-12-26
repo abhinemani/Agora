@@ -106,7 +106,7 @@ export const RULE_READER_CASES: Case[] = [
     },
     expect: [
       is<Record<string, string>>("its second site known from its own documents", (v) => v.sites === "example.gov,examplecityhall.com"),
-      is<Record<string, unknown>>("its policy taken under the file's own name, and its menu page left", (v) => v.pages === "manual: Purchasing Policy (Memorandum)" && v.passed === 1),
+      is<Record<string, unknown>>("its policy taken under the file's own name, and its menu page left", (v) => v.pages === "manual: Purchasing Policy" && v.passed === 1),
       is<Record<string, unknown>>("one already read, one elsewhere and another government's not opened", (v) => v.opened === 2 && v.elsewhere === "https://vendor-blog.com/example-purchasing" && v.leads === 0),
     ],
   },
@@ -154,14 +154,14 @@ export const RULE_READER_CASES: Case[] = [
       const names = namedIn(audit);
       const docs = [{ kind: "card", label: "Audit of Purchasing Card Usage", url: null, standing: standingOf("Audit of Purchasing Card Usage") ?? undefined, names }];
       return {
-        standing: [standingOf("Living Wage Policy, revised draft"), standingOf("Living Wage Policy", "Adopted: DATE"), standingOf("Bid threshold, council briefing"), standingOf("Purchasing manual")].join(),
+        standing: [standingOf("Living Wage Policy, revised draft"), standingOf("Living Wage Policy", "Adopted: DATE"), standingOf("Bid threshold, council briefing"), standingOf("Purchasing manual"), standingOf("Resolution 9", "BE IT RESOLVED: that a contract for trucks is authorized in an estimated amount of $90,000")].join(),
         vote: doubts(vote, "describes"), bid: doubts(bid), order: doubts(order), draft: doubts(bid, "draft"),
         card: wantedNow("municipality", docs, null).find((w) => w.kind === "card")!.status, names: names.join(),
         wanted: namedWanted(docs, true)[0].status, found: namedWanted([...docs, { label: "AD 4-15 Purchasing Card Policy", url: null }], true)[0].status,
       };
     },
     expect: [
-      is<Record<string, unknown>>("drafts and papers about a rule told from the rule", (v) => v.standing === "draft,draft,describes,"),
+      is<Record<string, unknown>>("drafts and papers about a rule told from the rule", (v) => v.standing === "draft,draft,describes,,purchase"),
       is<Record<string, string[]>>("the old council figure doubted once for each reason", (v) => v.vote.length === 2 && v.vote[0] === DESCRIBES && v.vote[1].includes("$300,000")),
       is<Record<string, string[]>>("the figure on file, and a change order, left alone", (v) => !v.bid.length && !v.order.length && v.draft.join() === DRAFT),
       is<Record<string, string>>("the card policy still to find, and asked for by name until it is read", (v) => v.card === "unsearched" && v.names === "Administrative Directive 4-15" && v.wanted === "missing" && v.found === "read"),

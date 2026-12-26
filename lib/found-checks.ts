@@ -14,11 +14,16 @@ const ABOUT_IT = /\b(audit|briefing|presentation|memos?|memorandum|accountabilit
 export function standingOf(label: string, text = ""): Standing | null {
   if (/\bdraft\b/i.test(label) || /\badopted:?\s*(date\b|_{3,})/i.test(text) || /^\W*draft\b/im.test(text.slice(0, 1500))) return "draft";
   if (ABOUT_IT.test(label)) return "describes";
+  // A vote to buy one thing says how that thing was bought. An ordinance or a policy it adopts names no sum to be spent.
+  if (/\bbe it resolved\b/i.test(text) && /\b(amount not to exceed|estimated amount)\b/i.test(text)) return "purchase";
   // A slide deck's or a memo's title often doesn't say it is one, and its first lines do.
   return !/policy|manual|directive|regulation|ordinance|resolution|code|handbook/i.test(label) && /\b(briefing|memorandum|final report|city auditor)\b/i.test(text.slice(0, 1200)) ? "describes" : null;
 }
 export const DRAFT = "The document is a draft. Find out whether it was adopted.";
 export const DESCRIBES = "The document describes this rule and isn't the rule itself, so it may be out of date.";
+
+export const PURCHASE = "The vote was for this purchase. It shows how this one was approved, and isn't a rule for others.";
+const DOUBT: Record<Standing, string> = { draft: DRAFT, describes: DESCRIBES, purchase: PURCHASE };
 
 const usd = (n: number) => `$${n.toLocaleString("en-US")}`;
 const VOTE = /\b(council|commissioners|court|board|trustees)\b/i;
@@ -36,12 +41,12 @@ export function clashOf(r: Pick<FoundRule, "about" | "way" | "things" | "amount"
   return line && line.from !== from ? line : null;
 }
 const clash = (h: PolicyRule) => `Agora holds ${usd(h.from!)} for this, from ${h.source.label}${h.source.dated ? ` (${h.source.dated})` : ""}. Find out which one is in force.`;
-const OURS = (d: string) => d === DRAFT || d === DESCRIBES || /^Agora holds \$/.test(d);
+const OURS = (d: string) => Object.values(DOUBT).includes(d) || /^Agora holds \$/.test(d);
 
 /** A rule with the doubts its document and the rules on file give it. Running it again replaces them. */
 export function withDoubts<T extends FoundRule>(r: T, doc: Pick<FoundDoc, "standing">, held: LocalPolicy | null): T {
   const other = clashOf(r, held);
-  return { ...r, doubts: [...r.doubts.filter((d) => !OURS(d)), ...(doc.standing === "draft" ? [DRAFT] : doc.standing === "describes" ? [DESCRIBES] : []), ...(other ? [clash(other)] : [])] };
+  return { ...r, doubts: [...r.doubts.filter((d) => !OURS(d)), ...(doc.standing ? [DOUBT[doc.standing]] : []), ...(other ? [clash(other)] : [])] };
 }
 
 /** The agency's own numbered policies that a document names where it speaks of buying: "Administrative Directive 4-05". */

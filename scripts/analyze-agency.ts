@@ -3,6 +3,7 @@
 //
 //   npm run analyze -- --agency gov_tx_plano --find                      start from its gap list, look for those documents online and read them
 //   npm run analyze -- --agency gov_tx_dallas --doc "manual|Label|https://…|dallas-….pdf"   read a kept copy (repeatable)
+//   npm run analyze -- --agency gov_tx_dallas --left                     read what the last search found and the limit left out
 //   npm run analyze -- --agency gov_tx_dallas --recheck                  no reading, no cost: mark drafts, out-of-date figures and gaps again
 //   … --dry                                                              say what it would read and cost, and stop
 //   … --max 3                                                            stop before spending more than $3 (2 by default)
@@ -15,7 +16,7 @@ import { execFileSync } from "node:child_process";
 import { createHash } from "node:crypto";
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { basename, dirname, join } from "node:path";
-import { gatherDocs, kindOf, sitesOf, toSeek, wantedNow, type Gathered } from "../lib/agency-docs";
+import { gatherDocs, kindOf, openAll, sitesOf, toSeek, wantedNow, type Gathered } from "../lib/agency-docs";
 import { aiRecords } from "../lib/ai-log";
 import { getGovernment, governmentDomains } from "../lib/directory";
 import { readBuffer } from "../lib/doc-fetch";
@@ -97,8 +98,8 @@ async function textOf(path: string, page = "\n"): Promise<string> {
   if (has("find")) console.log(`Looking on ${sites.join(", ")}.`);
   if (has("find")) console.log(`Still to find for ${gov.name}: ${toSeek(gov.entity_type, had?.wanted).map((k) => k.name).join("; ") || "nothing"}.`);
   let gathered: Gathered | null = null;
-  if (has("find") && !has("dry")) {
-    gathered = await gatherDocs(who, had?.wanted, had?.docs.flatMap((d) => (d.url && d.sha ? [d.url] : [])), sites);
+  if ((has("find") && !has("dry")) || has("left")) {
+    gathered = has("left") ? { ...(await openAll(gov.entity_type, had?.left ?? [])), elsewhere: [], searches: 0 } : await gatherDocs(who, had?.wanted, had?.docs.flatMap((d) => (d.url && d.sha ? [d.url] : [])), sites);
     if (!gathered) throw new Error("The search didn't finish. Nothing was written.");
     // The search is paid for, so what turned up elsewhere is named rather than lost.
     for (const u of gathered.passed) console.log(`Opened, with no amounts for buying: ${u}`);
@@ -137,12 +138,20 @@ async function textOf(path: string, page = "\n"): Promise<string> {
   if (has("dry")) return;
   // The most telling documents are read first. One that would go over the limit is left, with its address, for another run.
   const last = (s: Source) => order(s.kind) + (standingOf(s.label, s.text) ? ORDER.length : 0);
-  sources.sort((a, b) => last(a) - last(b));
-  while (sources.length && spent() + (sources.reduce((n, s) => n + s.text.length, 0) / 1000) * PER_THOUSAND > max) {
-    const s = sources.pop()!;
+  sources.sort((a, b) => last(a) - last(b) || a.text.length - b.text.length);
+  const left: NonNullable<FoundFile["left"]> = [];
+  let room = max - spent();
+  for (const s of [...sources]) {
+    const costs = (s.text.length / 1000) * PER_THOUSAND;
+    if (costs <= room) {
+      room -= costs;
+      continue;
+    }
     if (!gathered || !s.url) throw new Error(`That is over the $${max} limit. Pass --max with a larger one, or fewer documents. Nothing was written.`);
-    console.log(`Left for another run, to stay under $${max}: ${s.label} ${s.url}`);
-    gathered.leads.push({ url: s.url, title: s.label, kind: s.kind, why: "It opened, and reading it would have gone over the spending limit." });
+    console.log(`Left for another run (--left), to stay under $${max}: ${s.label}, about $${costs.toFixed(2)}. ${s.url}`);
+    sources.splice(sources.indexOf(s), 1);
+    left.push({ url: s.url, title: s.label, kind: s.kind });
+    if (!standingOf(s.label, s.text)) gathered.leads.push({ url: s.url, title: s.label, kind: s.kind, why: "It opened, and reading it would have gone over the spending limit." });
   }
 
   const docs: FoundDoc[] = [];
@@ -161,7 +170,7 @@ async function textOf(path: string, page = "\n"): Promise<string> {
     const kind = s.kind === "other" ? (kindOf(who.entity, s.label, s.url) ?? "other") : s.kind;
     docs.push({ id: doc, label: s.label, url: s.url, file: s.file, sha: shaOf(s.text), chars: s.text.length, dated: r.dated, read_on: today(), kind, unturned: r.unturned, dropped: r.dropped.length, unread_parts: r.unread, standing: standingOf(s.label, s.text) ?? undefined, names: namedIn(s.text) });
     rules.push(...r.rules.filter((x) => !rules.some((y) => y.id === x.id)).map((x) => withDoubts({ ...x, doc, review: null, seen_on: today() }, docs[docs.length - 1], law)));
-    console.log(`${s.label}${docs[docs.length - 1].standing === "draft" ? " [a draft]" : docs[docs.length - 1].standing ? " [describes the rules]" : ""}: ${r.rules.length} rules (${rules.filter((x) => x.doc === doc && x.doubts.length).length} with a doubt), ${r.dropped.length} thrown out, ${r.unturned.length} sentences with an amount in no rule${r.unread ? `, ${r.unread} of ${r.parts} parts unread` : ""}.`);
+    console.log(`${s.label}${{ draft: " [a draft]", describes: " [describes the rules]", purchase: " [a vote on one purchase]", none: "" }[docs[docs.length - 1].standing ?? "none"]}: ${r.rules.length} rules (${rules.filter((x) => x.doc === doc && x.doubts.length).length} with a doubt), ${r.dropped.length} thrown out, ${r.unturned.length} sentences with an amount in no rule${r.unread ? `, ${r.unread} of ${r.parts} parts unread` : ""}.`);
     // What is on file from this same document says how well the reading went.
     const page = flat(s.text);
     const held = heldLines(who).filter((h) => page.includes(flat(h.quote)));
@@ -171,7 +180,7 @@ async function textOf(path: string, page = "\n"): Promise<string> {
     }
   }
   const read = [...(had?.docs ?? []), ...docs];
-  const now: FoundFile = { id: gov.id, agency: gov.name, state: gov.state, entity: gov.entity_type, read_on: today(), docs, rules, wanted: [...wantedNow(gov.entity_type, read, gathered?.leads ?? null), ...namedWanted([listed, ...read], Boolean(gathered), gathered?.leads)] };
+  const now: FoundFile = { id: gov.id, agency: gov.name, state: gov.state, entity: gov.entity_type, read_on: today(), docs, rules, ...(left.length ? { left } : {}), wanted: [...wantedNow(gov.entity_type, read, gathered?.leads ?? null), ...namedWanted([listed, ...read], Boolean(gathered), gathered?.leads)] };
   const out = mergeFound(had, now);
   mkdirSync(dirname(path), { recursive: true });
   writeFileSync(path, `${JSON.stringify(out, null, 1)}\n`);

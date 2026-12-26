@@ -162,9 +162,657 @@
    "names": [
     "Administrative Directive 4-15"
    ]
+  },
+  {
+   "id": "fbd6e95b",
+   "label": "Resolution 26-1413, the Living Wage Policy as the council amended it, September 9, 2026",
+   "url": "https://citysecretary2.dallascityhall.com/pdf/CC2026/090926Min.pdf",
+   "file": "tx-dallas-council-minutes-2026-09-09-items-read.txt",
+   "sha": "a2923ce01d381288",
+   "chars": 3169,
+   "dated": "SEPTEMBER 9, 2026",
+   "read_on": "2026-12-26",
+   "kind": "code",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "names": []
+  },
+  {
+   "id": "210c0a55",
+   "label": "Resolution 25-1904, police cameras through Sourcewell",
+   "url": "https://citysecretary2.dallascityhall.com/resolutions/2025/12-10-25/25-1904.pdf",
+   "file": "tx-dallas-resolution-25-1904-cameras-sourcewell-2025.pdf",
+   "sha": "06844dec3d179a40",
+   "chars": 5174,
+   "dated": null,
+   "read_on": "2026-12-26",
+   "kind": "coop",
+   "unturned": [
+    "251$04 December 10,2025 WHEREAS, on December 14,2022, the City Council authorized a ten-year cooperative purchasing agreement for the purchase of licenses providing the use of body-worn, in- car, and interview-room camera systems, electronic controlweapons, cloud storage, and associated software and hardware for the Po…",
+    "DPD-2023-000227 28 Vendor 517440 $ 100,943,358.34 General Fund Fund 0001, Department CTS, Unit 3065, Object 3437 E ncum b ran ce/Contract No.",
+    "DP D -2023-000227 28 Vendor 517440 $ 1,073,348.94 Communication Services Fund Fund 0197 , Department DSV Unit 1810, Object 2760 Encum brance/Contract No.",
+    "DPD-2023-000227 28 Vendor 517440 $ 15,162,957.85 Master Lease Equipment Fund Fund ML24, Department DSV Unit E416, Object 2760 E ncum b ra n ce/Contract No.",
+    "DPD -2023-000227 28 Vendor 517440 $ 1,401,600.00 2 5 r $ CI 4 December 10 SECTION 3. (continued) Master Lease Equipment Fund Fund ML25, Department DSV Unit E605, Object 2760 Encu m b ran ce/Contract N o.",
+    "DP D -2023-000227 28 Vendor 517440 $ 1,401,600.00 Master Lease Equipment Fund Fund ML26, Department DSV Unit E605, Object 2760 Encu m b rance/Contract No."
+   ],
+   "dropped": 0,
+   "unread_parts": 0,
+   "names": [],
+   "standing": "purchase"
+  },
+  {
+   "id": "99f31436",
+   "label": "Resolution 24-0845, vehicles and equipment through named co-ops",
+   "url": "https://citysecretary2.dallascityhall.com/resolutions/2024/06-12-24/24-0845.pdf",
+   "file": "tx-dallas-resolution-24-0845-vehicles-coops-2024.pdf",
+   "sha": "8169e83eff1dcff2",
+   "chars": 5651,
+   "dated": "June 12,2024",
+   "read_on": "2026-12-26",
+   "kind": "coop",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "names": [],
+   "standing": "purchase"
   }
  ],
  "rules": [
+  {
+   "id": "9e5758e943",
+   "does": "replaces",
+   "about": "contract",
+   "name": "Cooperative purchasing agreement",
+   "says": null,
+   "quote": "Authorize a one-year cooperative purchasing agreement for computer hardware, accessories, and related services for the Department of Information and Technology Services with GTS Technology Solutions, Inc through The Interlocal Purchasing System and Texas Department of Information Resources cooperative agreements",
+   "lead": null,
+   "cite": "Item 21",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [
+    "computer hardware, accessories, and related services"
+   ],
+   "doubts": [],
+   "doc": "fbd6e95b",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "ab1d577d25",
+   "does": "requires",
+   "about": "amount",
+   "name": "Living wage threshold",
+   "says": "The Living Wage Policy applies only to contracts exceeding $300,000.",
+   "quote": "Increase the applicability threshold to contracts exceeding $300,000;",
+   "lead": "Councilmember West moved to adopt the item with the following changes:",
+   "cite": "Item 36",
+   "amount": {
+    "from": 300000,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [],
+   "doc": "fbd6e95b",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "49710df9f8",
+   "does": "requires",
+   "about": "fit",
+   "name": "Living wage applicability limit",
+   "says": "The policy applies only to competitively solicited, labor-intensive general service contracts.",
+   "quote": "Limit applicability to competitively solicited, labor-intensive general service contracts;",
+   "lead": "Councilmember West moved to adopt the item with the following changes:",
+   "cite": "Item 36",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "open",
+   "federal": false,
+   "things": [
+    "labor-intensive general service contracts"
+   ],
+   "doubts": [],
+   "doc": "fbd6e95b",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "7d980cb240",
+   "does": "requires",
+   "about": "paper",
+   "name": "Standard contract term",
+   "says": "Covered contracts have a standard initial term of three years with up to two one-year renewal options.",
+   "quote": "Establish a standard initial contract term of three years with up to two one-year renewal options.",
+   "lead": "Councilmember West moved to adopt the item with the following changes:",
+   "cite": "Item 36",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [],
+   "doc": "fbd6e95b",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "0ab2cf338f",
+   "does": "replaces",
+   "about": "amount",
+   "name": "Living wage rate paused",
+   "says": "The October 1, 2026 increase to the living wage rate is paused, and the city's living wage rate stays at $23.06.",
+   "quote": "Pause the October 1, 2026, MIT increase, keeping the city’s living wage rate at $23.06;",
+   "lead": "Amend Exhibit A to:",
+   "cite": "Item 36",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [
+    "living wage rate"
+   ],
+   "doubts": [],
+   "doc": "fbd6e95b",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "3ff711efe6",
+   "does": "requires",
+   "about": "fit",
+   "name": "Two-year policy review",
+   "says": "The Living Wage Policy must be reviewed at least once every two years.",
+   "quote": "Require policy review at least once every two years;",
+   "lead": "Amend Exhibit A to:",
+   "cite": "Item 36",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [
+    "Living Wage Policy"
+   ],
+   "doubts": [],
+   "doc": "fbd6e95b",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "4fdb7b2e2c",
+   "does": "replaces",
+   "about": "contract",
+   "name": "Sourcewell cooperative contract",
+   "says": "The City Manager may sign a supplemental agreement that brings Sourcewell Contract No. 101223-AXN into the existing cooperative purchasing agreement with Axon.",
+   "quote": "That the City Manager is hereby authorized to execute Supplemental Agreement No. 1 to: (1) incorporate Sourcewell Contract No. 101223-AXN, to add upgraded technologies and expanded services",
+   "lead": null,
+   "cite": "SECTION 1",
+   "amount": null,
+   "quotes": null,
+   "approver": "City Manager",
+   "way": "coop",
+   "federal": false,
+   "things": [
+    "drone technology"
+   ],
+   "doubts": [
+    "The vote was for this purchase. It shows how this one was approved, and isn't a rule for others."
+   ],
+   "doc": "210c0a55",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "945878df87",
+   "does": "adds",
+   "about": "special",
+   "name": "Three-year renewal option",
+   "says": null,
+   "quote": "add one, three-year renewal option to the contract term",
+   "lead": null,
+   "cite": "SECTION 1",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "City Manager isn't named in its words.",
+    "The vote was for this purchase. It shows how this one was approved, and isn't a rule for others."
+   ],
+   "doc": "210c0a55",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "d43f394aa9",
+   "does": "adds",
+   "about": "approve",
+   "name": "Contract spending cap",
+   "says": null,
+   "quote": "in an amount not to exceed $120,621,927.03, increasing the contract amount from $1 46,855,764.27 to $267,477,691 . 30.",
+   "lead": null,
+   "cite": "SECTION 1",
+   "amount": {
+    "from": null,
+    "above": false,
+    "to": 120621927.03,
+    "through": true
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "City Manager isn't named in its words.",
+    "The vote was for this purchase. It shows how this one was approved, and isn't a rule for others."
+   ],
+   "doc": "210c0a55",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "ee89bd5e4d",
+   "does": "adds",
+   "about": "approve",
+   "name": "Master Lease financing authority",
+   "says": null,
+   "quote": "any Authorized Officer of the City designated in the Master Equipment Lease/Purchase Agreement (the \"Master Lease\") between JPMorgan Chase Bank, N.A and the City is hereby authorized and directed to execute, acknowledge and deliver a Schedule A",
+   "lead": null,
+   "cite": "SECTION 2",
+   "amount": null,
+   "quotes": null,
+   "approver": "Authorized Officer",
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "The line given as leading into it isn't above it in the document.",
+    "The vote was for this purchase. It shows how this one was approved, and isn't a rule for others."
+   ],
+   "doc": "210c0a55",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "a6e3826559",
+   "does": "adds",
+   "about": "approve",
+   "name": "Disbursement limit",
+   "says": "The Chief Financial Officer may pay Axon up to $120,621,927.03 under the cooperative contract, subject to annual appropriations.",
+   "quote": "the Chief Financial Officer is hereby authorized to disburse funds in an amount not to exceed $120,621,927.03 (subject to annual appropriations) to Axon Enterprise, lnc.",
+   "lead": null,
+   "cite": "SECTION 3",
+   "amount": {
+    "from": null,
+    "above": false,
+    "to": 120621927.03,
+    "through": true
+   },
+   "quotes": null,
+   "approver": "Chief Financial Officer",
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "The vote was for this purchase. It shows how this one was approved, and isn't a rule for others."
+   ],
+   "doc": "210c0a55",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "2c7c141b3e",
+   "does": "conflict",
+   "about": "fit",
+   "name": "Other terms stay in force",
+   "says": "All other terms and conditions of the agreement, as previously amended, remain in effect.",
+   "quote": "all other terms and conditions of the agreement, as previously amended, shall remain in full force and effect.",
+   "lead": null,
+   "cite": "SECTION 4",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "The vote was for this purchase. It shows how this one was approved, and isn't a rule for others."
+   ],
+   "doc": "210c0a55",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "0e9afd92bb",
+   "does": "replaces",
+   "about": "contract",
+   "name": "Co-op master agreement",
+   "says": null,
+   "quote": "That a master agreement for the purchase of fleet vehicles and equipment is authorized with Kirby-Smith Machinery,",
+   "lead": null,
+   "cite": "SECTION 1",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [
+    "fleet vehicles and equipment"
+   ],
+   "doubts": [
+    "$350,014,918 isn't in its words.",
+    "The vote was for this purchase. It shows how this one was approved, and isn't a rule for others."
+   ],
+   "doc": "99f31436",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "24ffefd38f",
+   "does": "requires",
+   "about": "amount",
+   "name": "Spending capped by appropriations",
+   "says": "The amount paid under the master agreement may exceed the estimate but may not exceed the budgetary appropriations for the agreement during its term.",
+   "quote": "The amount payable pursuant to this master agreement may exceed the estimated amount but may not exceed the amount of budgetary appropriations for this master agreement during its term.",
+   "lead": null,
+   "cite": "SECTION 1",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [
+    "fleet vehicles and equipment"
+   ],
+   "doubts": [
+    "The vote was for this purchase. It shows how this one was approved, and isn't a rule for others."
+   ],
+   "doc": "99f31436",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "f9441d241c",
+   "does": "adds",
+   "about": "approve",
+   "name": "City Attorney form approval",
+   "says": "The master agreement must be approved as to form by the City Attorney.",
+   "quote": "as specifically described in Exhibit A, approved as to form by the City Attorney, for a term of five years",
+   "lead": null,
+   "cite": "SECTION 1",
+   "amount": null,
+   "quotes": null,
+   "approver": "City Attorney",
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "The vote was for this purchase. It shows how this one was approved, and isn't a rule for others."
+   ],
+   "doc": "99f31436",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "d991299c95",
+   "does": "adds",
+   "about": "special",
+   "name": "Six-month extension option",
+   "says": "The City Manager may, in sole discretion, extend the contract six months by filing a notice of extension with the City Secretary's Office.",
+   "quote": "The City Manager is further authorized, in the City Manager's sole discretion, to exercise an option to extend the contract for six months by filing a notice of extension with the City Secretary's Office.",
+   "lead": null,
+   "cite": "SECTION 1",
+   "amount": null,
+   "quotes": null,
+   "approver": "City Manager",
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "The vote was for this purchase. It shows how this one was approved, and isn't a rule for others."
+   ],
+   "doc": "99f31436",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "10dbbe80c8",
+   "does": "adds",
+   "about": "approve",
+   "name": "Purchasing Agent issues orders",
+   "says": "The Purchasing Agent may issue purchase orders for fleet vehicles and equipment upon appropriate request and documented need by a user department.",
+   "quote": "That the Purchasing Agent is authorized, upon appropriate request and documented need by a user department, to issue a purchase order for fleet vehicles and equipment.",
+   "lead": null,
+   "cite": "SECTION 2",
+   "amount": null,
+   "quotes": null,
+   "approver": "Purchasing Agent",
+   "way": "coop",
+   "federal": false,
+   "things": [
+    "fleet vehicles and equipment"
+   ],
+   "doubts": [
+    "The vote was for this purchase. It shows how this one was approved, and isn't a rule for others."
+   ],
+   "doc": "99f31436",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "3006fcbe48",
+   "does": "adds",
+   "about": "approve",
+   "name": "City Manager signs contracts",
+   "says": "If a written contract is required or requested instead of purchase orders, the City Manager may execute it, approved as to form by the City Attorney.",
+   "quote": "the City Manager is hereby authorized to execute a contract, approved as to form by the City Attorney.",
+   "lead": "lf a written contract is required or requested for any or all purchases for fleet vehicles and equipment under the master agreement instead of individual purchase orders,",
+   "cite": "SECTION 2",
+   "amount": null,
+   "quotes": null,
+   "approver": "City Manager",
+   "way": "coop",
+   "federal": false,
+   "things": [
+    "fleet vehicles and equipment"
+   ],
+   "doubts": [
+    "The vote was for this purchase. It shows how this one was approved, and isn't a rule for others."
+   ],
+   "doc": "99f31436",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "e55f6d5c88",
+   "does": "adds",
+   "about": "contract",
+   "name": "Update co-op and vendor lists",
+   "says": "The City Manager or designee may amend the lists of manufacturers, cooperative agreements and vendors as co-op contracts expire and are replaced; the master agreement operates while a valid co-op contract exists.",
+   "quote": "the City Manager or designee is authorized to make amendments/additions to the lists of authorized vehicle/equipment manufacturers, cooperative agreements, and vendors",
+   "lead": null,
+   "cite": "SECTION 3",
+   "amount": null,
+   "quotes": null,
+   "approver": "City Manager or designee",
+   "way": "coop",
+   "federal": false,
+   "things": [
+    "vehicle/equipment manufacturers"
+   ],
+   "doubts": [
+    "The vote was for this purchase. It shows how this one was approved, and isn't a rule for others."
+   ],
+   "doc": "99f31436",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "c9fff4f303",
+   "does": "requires",
+   "about": "contract",
+   "name": "Valid co-op contract needed",
+   "says": "The master agreement is operational only if there is a valid cooperative contract.",
+   "quote": "but if there is a valid cooperative contract this master agreement is operational.",
+   "lead": null,
+   "cite": "SECTION 3",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "The vote was for this purchase. It shows how this one was approved, and isn't a rule for others."
+   ],
+   "doc": "99f31436",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "0ff04cd1c3",
+   "does": "adds",
+   "about": "approve",
+   "name": "Lease/purchase financing",
+   "says": "Authorized Officers may execute Exhibit A and related documents under the Master Lease with JPMorgan Chase to finance equipment over no more than its 10-year useful life.",
+   "quote": "any Authorized Officer of the City designated in the Master Equipment Lease/Purchase Agreement (the \"Master Lease\") between JPMorgan Chase Bank, N.A. and the City is hereby authorized and directed to execute, acknowledge and deliver a Exhibit A",
+   "lead": "That in order to reimburse and finance the lease/purchase acquisition of the equipment described herein over a period not to exceed the estimated useful life (10 years) thereof,",
+   "cite": "SECTION 4",
+   "amount": null,
+   "quotes": null,
+   "approver": "Authorized Officer of the City",
+   "way": "coop",
+   "federal": false,
+   "things": [
+    "equipment"
+   ],
+   "doubts": [
+    "The vote was for this purchase. It shows how this one was approved, and isn't a rule for others."
+   ],
+   "doc": "99f31436",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "6d51a5f821",
+   "does": "adds",
+   "about": "approve",
+   "name": "CFO disburses funds",
+   "says": "The Chief Financial Officer may disburse funds from the master agreement contract, at least the estimated amount but not more than the budgetary appropriations.",
+   "quote": "the Chief Financial Officer is hereby authorized to disburse funds, in an estimated amount of at least $350,014,918.00, but not more than the amount of budgetary appropriations for this master agreement during its term",
+   "lead": null,
+   "cite": "SECTION 5",
+   "amount": {
+    "from": 350014918,
+    "above": false,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": "Chief Financial Officer",
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "The vote was for this purchase. It shows how this one was approved, and isn't a rule for others."
+   ],
+   "doc": "99f31436",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "0aee140a66",
+   "does": "replaces",
+   "about": "contract",
+   "name": "Co-op master agreement purchases",
+   "says": null,
+   "quote": "through the BuyBoard National Purchasing Cooperation, Texas Smartbuy, TIPS Coop, National lntergovernmental Purchasing Alliance (NIPA), Sourcewell (NJPA), HGACBuy, Tarrant County Coop, The Cooperative Purchasing Network (TCPN)",
+   "lead": null,
+   "cite": "SECTION 1",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [
+    "fleet vehicles and equipment"
+   ],
+   "doubts": [
+    "$350,014,918 isn't in its words.",
+    "The vote was for this purchase. It shows how this one was approved, and isn't a rule for others."
+   ],
+   "doc": "99f31436",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "e9f89a6812",
+   "does": "requires",
+   "about": "approve",
+   "name": "Council approval of master agreement",
+   "says": "The master agreement is authorized by the City Council resolution and must be approved as to form by the City Attorney.",
+   "quote": "approved as to form by the City Attorney, for a term of five years, in a total estimated amount of $350,014,918.00.",
+   "lead": null,
+   "cite": "SECTION 1",
+   "amount": {
+    "from": null,
+    "above": false,
+    "to": 350014918,
+    "through": true
+   },
+   "quotes": null,
+   "approver": "City Attorney",
+   "way": "coop",
+   "federal": false,
+   "things": [
+    "fleet vehicles and equipment"
+   ],
+   "doubts": [
+    "The vote was for this purchase. It shows how this one was approved, and isn't a rule for others."
+   ],
+   "doc": "99f31436",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "66ffbbae49",
+   "does": "conflict",
+   "about": "fit",
+   "name": "Valid co-op contract needed",
+   "says": "The master agreement operates only when a valid cooperative contract exists, since co-op contracts expire and are replaced.",
+   "quote": "but if there is a valid cooperative contract this master agreement is operational.",
+   "lead": null,
+   "cite": "SECTION 3",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "The vote was for this purchase. It shows how this one was approved, and isn't a rule for others."
+   ],
+   "doc": "99f31436",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
   {
    "id": "df95747a31",
    "does": "exempts",
@@ -4403,9 +5051,9 @@
   {
    "kind": "manual",
    "name": "Purchasing policy or manual",
-   "status": "found",
-   "url": "https://dallascityhall.com/government/citymanager/Documents/Council%20Materials/Monthly%20Procurement%20Accountability%20Report%20-%20Information%20as%20of%20August%2031,%202026.pdf",
-   "why": "It opened, and reading it would have gone over the spending limit."
+   "status": "missing",
+   "url": null,
+   "why": "Only reports and audits about it turned up. The policy itself isn't posted."
   },
   {
    "kind": "code",
@@ -4424,9 +5072,9 @@
   {
    "kind": "coop",
    "name": "The vote or agreement to use each co-op",
-   "status": "missing",
-   "url": null,
-   "why": "Nothing turned up on the agency's own site or in its published code."
+   "status": "found",
+   "url": "https://citysecretary2.dallascityhall.com/resolutions/2024/06-12-24/24-0845.pdf",
+   "why": "Resolution 24-0845 covers vehicles and equipment through named co-ops until June 2029. The council votes on other co-op purchases one at a time."
   },
   {
    "kind": "grants",
@@ -4438,9 +5086,9 @@
   {
    "kind": "card",
    "name": "Purchasing card policy",
-   "status": "found",
-   "url": "https://dallascityhall.com/departments/auditor/DCH%20Documents/Final%20Report%20Audit%20of%20Purchasing%20Card%20v2.pdf",
-   "why": "It opened, and reading it would have gone over the spending limit."
+   "status": "missing",
+   "url": null,
+   "why": "Only reports and audits about it turned up. The policy itself isn't posted."
   },
   {
    "kind": "named:administrative directive 4-05",
@@ -4455,6 +5103,118 @@
    "status": "missing",
    "url": null,
    "why": "Named in \"Audit of Purchasing Card Usage\". It didn't turn up online, so ask the agency for it."
+  }
+ ],
+ "left": [
+  {
+   "url": "https://dallascityhall.com/departments/procurement/DCH%20Documents/Oct2026_admin-actions.pdf",
+   "title": "Oct2026 admin actions",
+   "kind": "other"
+  },
+  {
+   "url": "https://dallascityhall.com/departments/procurement/DCH%20Documents/apr2023_admin-actions.pdf",
+   "title": "apr2023 admin actions",
+   "kind": "other"
+  },
+  {
+   "url": "https://dallascityhall.com/departments/procurement/DCH%20Documents/may2019_admin-actions.pdf",
+   "title": "may2019 admin actions",
+   "kind": "other"
+  },
+  {
+   "url": "https://dallascityhall.com/departments/procurement/DCH%20Documents/FEB2021_admin-actions.pdf",
+   "title": "FEB2021 admin actions",
+   "kind": "other"
+  },
+  {
+   "url": "https://dallascityhall.com/departments/procurement/DCH%20Documents/MAR2023_admin-actions.pdf",
+   "title": "MAR2023 admin actions",
+   "kind": "other"
+  },
+  {
+   "url": "https://dallascityhall.com/departments/procurement/DCH%20Documents/jun2024_admin-actions.pdf",
+   "title": "jun2024 admin actions",
+   "kind": "other"
+  },
+  {
+   "url": "https://citysecretary2.dallascityhall.com/pdf/AA's/2025/10%20-%20OCTOBER%202025.pdf",
+   "title": "ir.'s.*#vs#5 1147 OFFIGE OF PROCUREMENT SERVIGES$ 0[T - I AH 9, 35 (10 OCTOBER 2025) (10   OCTOBER 2025)",
+   "kind": "manual"
+  },
+  {
+   "url": "https://dallascityhall.com/departments/procurement/DCH%20Documents/Sep2026_admin-actions.pdf",
+   "title": "Sep2026 admin actions",
+   "kind": "other"
+  },
+  {
+   "url": "https://dallascityhall.com/departments/auditor/DCH%20Documents/Final%20Report%20Audit%20of%20Purchasing%20Card%20v2.pdf",
+   "title": "Final Report Audit of Purchasing Card v2",
+   "kind": "card"
+  },
+  {
+   "url": "https://dallascityhall.com/government/Council%20Meeting%20Documents/gpfm_4_procurement-recommended-changes-to-chapter-2-and-chapter-15b-of-dallas-city-code_combined_031918.pdf",
+   "title": "gpfm 4 procurement recommended changes to chapter 2 and chapter 15b of dallas city code combined 031918",
+   "kind": "code"
+  },
+  {
+   "url": "https://citysecretary2.dallascityhall.com/pdf/AA's/2025/11%20-%20NOVEMBER%202025%20REVISED.pdf",
+   "title": "11   NOVEMBER 2025 REVISED",
+   "kind": "other"
+  },
+  {
+   "url": "https://citysecretary2.dallascityhall.com/pdf/AA's/2024/06%20-%20JUNE%202024%20REVISED.pdf",
+   "title": "06   JUNE 2024 REVISED",
+   "kind": "other"
+  },
+  {
+   "url": "https://dallascityhall.com/government/citymanager/Documents/Council%20Materials/Item%20C.%20Reimagining%20Procurement%20Services.pdf",
+   "title": "Item C. Reimagining Procurement Services",
+   "kind": "manual"
+  },
+  {
+   "url": "https://dallascityhall.com/government/meetings/DCH%20Documents/park-board/Purchasing%20Process%20Overview.pdf",
+   "title": "Purchasing Process Overview",
+   "kind": "manual"
+  },
+  {
+   "url": "https://dallascityhall.com/government/citymanager/Documents/Council%20Materials/ii.%20DRIVE%20-%20Developing%20Regional%20&%20Inclusive%20Vendor%20Enterprises%20Policy.pdf",
+   "title": "ii. DRIVE   Developing Regional & Inclusive Vendor Enterprises Policy",
+   "kind": "other"
+  },
+  {
+   "url": "https://citysecretary2.dallascityhall.com/resolutions/2012/06-27-12/12-1711.PDF",
+   "title": "121711 6/21/2012 28705 ORDINANCE NO. _________ (12 1711) (12 1711)",
+   "kind": "code"
+  },
+  {
+   "url": "https://dallascityhall.com/government/citymanager/Documents/Council%20Materials/Procurement%20Accountability%20Report%20April%202026.pdf",
+   "title": "Procurement Accountability Report April 2026",
+   "kind": "manual"
+  },
+  {
+   "url": "https://dallascityhall.com/departments/budget/communitydevelopment/DCH%20Documents/City%20of%20Dallas%20Grant%20Workshop%20-%20Procurement%20Procedures%205-10-18.pdf",
+   "title": "City of Dallas Grant Workshop   Procurement Procedures 5 10 18",
+   "kind": "grants"
+  },
+  {
+   "url": "https://dallascityhall.com/government/citymanager/Documents/Council%20Materials/Monthly%20Procurement%20Accountability%20Report%20-%20Information%20as%20of%20August%2031,%202026.pdf",
+   "title": "Monthly Procurement Accountability Report   Information as of August 31, 2026",
+   "kind": "manual"
+  },
+  {
+   "url": "https://citysecretary2.dallascityhall.com/resolutions/2022/06-08-22/22-0872.pdf",
+   "title": "??0 B7 2 June 8.2022- BE IT RESOLVED BY THE GITY COUNCIL OF THE CITY OF DALLAS: (22 0872) (22 0872)",
+   "kind": "other"
+  },
+  {
+   "url": "https://citysecretary2.dallascityhall.com/resolutions/2023/10-11-23/23-1411.pdf",
+   "title": "2 5 1411 October 11, 2023 (23 1411) (23 1411)",
+   "kind": "other"
+  },
+  {
+   "url": "https://citysecretary2.dallascityhall.com/resolutions/2024/11-13-24/24-1674.pdf",
+   "title": "24-1674.pdf - City Secretary's Office - Dallas, Texas (24 1674) (24 1674)",
+   "kind": "other"
   }
  ]
 }

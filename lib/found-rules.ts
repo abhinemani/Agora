@@ -29,8 +29,8 @@ export interface FoundDoc {
   unread_parts: number;
   /** Set when somebody's research quoted it (scripts/load-research.ts), and not the reader. */
   by?: "research";
-  /** Set when it isn't the rule itself: a draft, or an audit or a briefing that describes one. It doesn't fill a gap. */
-  standing?: "draft" | "describes";
+  /** Set when it isn't the rule itself: a draft, an audit or a briefing that describes one, or a vote on one purchase. It doesn't fill a gap. */
+  standing?: "draft" | "describes" | "purchase";
   /** The agency's own policies it names, by number (lib/found-checks.ts). */
   names?: string[];
 }
@@ -59,6 +59,8 @@ export interface FoundFile {
   docs: FoundDoc[];
   rules: FoundRule[];
   wanted: Wanted[];
+  /** Documents that opened and nobody has read, because of the spending limit. `--left` reads them without searching again. */
+  left?: { url: string; title: string; kind: string }[];
 }
 
 const DIR = "seed/rules/found";
@@ -85,8 +87,11 @@ export function mergeFound(had: FoundFile | null, now: FoundFile): FoundFile {
   const held = (w: Wanted) => w.status !== "read" || w.kind.startsWith("named:") || [...docs.values()].some((d) => d.kind === w.kind && !d.standing);
   for (const w of had.wanted) if (!wanted.has(w.kind)) wanted.set(w.kind, w);
   for (const w of had.wanted) if (held(w) && RANK.indexOf(w.status) < RANK.indexOf(wanted.get(w.kind)!.status)) wanted.set(w.kind, w);
+  // One stays on the list until it is read.
+  const left = [...new Map([...(had.left ?? []), ...(now.left ?? [])].map((l) => [l.url, l])).values()].filter((l) => ![...docs.values()].some((d) => d.url === l.url));
   return {
     ...now,
+    ...(left.length ? { left } : {}),
     docs: [...docs.values()],
     rules: [...now.rules.map((r) => ({ ...r, review: old.get(r.id)?.review ?? r.review })), ...had.rules.filter((r) => !fresh.has(r.id))],
     wanted: [...wanted.values()],

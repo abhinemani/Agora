@@ -1,0 +1,319 @@
+{
+ "metro": "Beaumont-Port Arthur",
+ "read_date": "2026-12-26",
+ "federal_and_state": [
+  {
+   "layer": "Federal",
+   "covers": "No quotes needed",
+   "rule": "$15,000 or less. An agency may certify its own limit up to $50,000 each year, in writing, if it meets the rule's conditions and state or local law allows it.",
+   "citation": "2 CFR 200.320(a)(1); amount from FAR 2.101, effective October 1, 2025",
+   "link": "https://www.law.cornell.edu/cfr/text/2/200.320"
+  },
+  {
+   "layer": "Federal",
+   "covers": "Quotes",
+   "rule": "Above $15,000 to $350,000: price or rate quotes from an adequate number of qualified sources",
+   "citation": "2 CFR 200.320(a)(2); amount from FAR 2.101",
+   "link": "https://www.federalregister.gov/documents/2025/08/27/2025-16412/"
+  },
+  {
+   "layer": "Federal",
+   "covers": "Formal",
+   "rule": "Above $350,000: public notice and formal competition",
+   "citation": "2 CFR 200.320(b)",
+   "link": "https://www.law.cornell.edu/cfr/text/2/200.320"
+  },
+  {
+   "layer": "Federal",
+   "covers": "Contracts already in place",
+   "rule": "Agencies are encouraged to use intergovernmental and inter-entity agreements, and documented use of them meets the federal competition rules",
+   "citation": "2 CFR 200.318(e)",
+   "link": "https://www.law.cornell.edu/cfr/text/2/200.318"
+  },
+  {
+   "layer": "Federal",
+   "covers": "When it applies",
+   "rule": "Only when the purchase uses federal grant money, including money passed through a state. The agency follows its own written rules and the federal ones, so the stricter line decides.",
+   "citation": "2 CFR 200.318(a)",
+   "link": "https://www.law.cornell.edu/cfr/text/2/200.318"
+  },
+  {
+   "layer": "Texas",
+   "covers": "Cities",
+   "rule": "Competitive bids or proposals for spending above $100,000. From more than $3,000 to under $100,000, contact at least two historically underutilized businesses on a rotating basis. No quotes step under $3,000.",
+   "citation": "Local Gov't Code 252.021(a) and 252.0215, as amended by S.B. 1173, effective September 1, 2025",
+   "link": "https://tcss.legis.texas.gov/resources/LG/htm/LG.252.htm"
+  },
+  {
+   "layer": "Texas",
+   "covers": "Counties",
+   "rule": "Competitive bids or proposals for spending above $100,000. No state quotes step was found below that.",
+   "citation": "Local Gov't Code 262.023(a), limit raised by S.B. 1173, effective September 1, 2025",
+   "link": "https://tcss.legis.texas.gov/resources/LG/htm/LG.262.htm"
+  },
+  {
+   "layer": "Texas",
+   "covers": "School districts",
+   "rule": "A competitive method is required at $100,000 or more in total over 12 months. School buses need competitive bids at $20,000 or more. Local board policy often asks for quotes well below $100,000.",
+   "citation": "Educ. Code 44.031(a) and (l), limit raised by S.B. 1173, effective September 1, 2025",
+   "link": "https://tcss.legis.texas.gov/resources/ED/htm/ED.44.htm"
+  },
+  {
+   "layer": "Texas",
+   "covers": "Junior college districts",
+   "rule": "The school district purchasing law applies, so a competitive method is required at $100,000 or more in total over 12 months. Library goods and services are exempt.",
+   "citation": "Educ. Code 44.031(a) and 44.0311, limit effective September 1, 2025",
+   "link": "https://tcss.legis.texas.gov/resources/ED/htm/ED.44.htm"
+  },
+  {
+   "layer": "Texas",
+   "covers": "Cities, counties and school districts: co-ops",
+   "rule": "A purchase through a co-op or an interlocal contract satisfies state bid law. Each governing body approves the interlocal contract. No architect or engineer services through a co-op. Construction co-op buys above $50,000 need a written certification. Schools must report fees on co-op contracts of $25,000 or more.",
+   "citation": "Local Gov't Code 271.083 and 271.102; Gov't Code 791.011 and 791.025; Educ. Code 44.031(a)(4) and 44.0331",
+   "link": "https://tcss.legis.texas.gov/resources/GV/htm/GV.791.htm"
+  },
+  {
+   "layer": "To check in the state record",
+   "covers": "Texas",
+   "rule": "Many local policies still show the old $50,000 state limit. That is allowed, since a local rule can be stricter, but confirm it is still in force.",
+   "citation": "Checked December 26, 2026",
+   "link": "https://agora.ethoslabs.us/rules/tx"
+  },
+  {
+   "layer": "To check in the state record",
+   "covers": "Texas",
+   "rule": "The page read the new $100,000 limits from the bill analysis. The state's own current text confirms them for cities, counties and school districts.",
+   "citation": "Checked December 26, 2026",
+   "link": "https://agora.ethoslabs.us/rules/tx"
+  },
+  {
+   "layer": "To check in the state record",
+   "covers": "Texas",
+   "rule": "The page says nothing on transit, water, hospital or housing agencies, which have their own Texas bid laws.",
+   "citation": "Checked December 26, 2026",
+   "link": "https://agora.ethoslabs.us/rules/tx"
+  }
+ ],
+ "agencies": [
+  {
+   "metro": "Beaumont-Port Arthur",
+   "agency": "City of Beaumont",
+   "type": "city",
+   "county": "Jefferson",
+   "completeness": "Partial",
+   "contracts_it_can_use": "Not found",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": null,
+   "no_quote_rule": "Not found",
+   "quote_rule": "Informal bids are for estimated costs under $50,000 but over $3,000. They are advertised only on the city bidding website. The page gives no quote count.",
+   "formal_bid_starts_at": 50000,
+   "formal_rule": "A formal bid is for products or services estimated to cost over $50,000.",
+   "elected_or_board_approval_above": 50000,
+   "who_approves": "City Council approves the award of formal bids, which are those over $50,000.",
+   "exceptions": "Not every purchase over $50,000 needs a formal bid. Listed exceptions: personal, professional or planning services, land for rights-of-way, emergencies and single-source items.",
+   "local_preference": "Not found",
+   "local_document_on_federal_money": "Not found",
+   "state_rule": "Texas cities must take bids or proposals above $100,000, raised from $50,000 on September 1, 2025. From $3,000 to $100,000 they must contact at least two historically underutilized businesses. Contracts from a co-op or another government satisfy state bid law (Local Gov't Code ch. 271, Gov't Code ch. 791).",
+   "which_rule_decides_local_money": "Local rule: its $50,000 formal limit is stricter than the state's $100,000.",
+   "with_federal_grant_money": "Quotes: local start not found; needed above $15,000 at the latest. Formal at about $50,000: stricter than the federal $350,000.",
+   "document_title": "FAQs: Finance, Purchasing, Bid Information (web page)",
+   "document_number": "",
+   "effective_or_revision_date": "",
+   "source_link": "https://www.beaumonttexas.gov/m/faq?cat=48#question-265",
+   "read_date": "2026-12-26",
+   "pages_cited": "",
+   "not_confirmed": [
+    "no-quote limit",
+    "co-op rules",
+    "governing policy document"
+   ],
+   "notes": "Read from the city FAQ page, which has no date, so the $50,000 figure may be out of date.",
+   "document_has_personal_details": false,
+   "exact_quotes": [
+    {
+     "topic": "Formal bid",
+     "section": "What are the types of bids?",
+     "page": "",
+     "text": "A Formal Bid is for products or services that are estimated to cost over $50,000",
+     "link": "https://www.beaumonttexas.gov/m/faq?cat=48#question-265"
+    },
+    {
+     "topic": "Quotes",
+     "section": "What are the types of bids?",
+     "page": "",
+     "text": "under $50,000 but over $3,000",
+     "link": "https://www.beaumonttexas.gov/m/faq?cat=48#question-265"
+    },
+    {
+     "topic": "Who approves",
+     "section": "What are the types of bids?",
+     "page": "",
+     "text": "will require City Council approval for award",
+     "link": "https://www.beaumonttexas.gov/m/faq?cat=48#question-265"
+    },
+    {
+     "topic": "Exceptions",
+     "section": "Are there any exceptions to Formal bids?",
+     "page": "",
+     "text": "Not every purchase over $50,000 requires formal bidding",
+     "link": "https://www.beaumonttexas.gov/m/faq?cat=48#question-265"
+    }
+   ],
+   "save_by_hand": []
+  },
+  {
+   "metro": "Beaumont-Port Arthur",
+   "agency": "Jefferson County",
+   "type": "county",
+   "county": "Jefferson",
+   "completeness": "Complete",
+   "contracts_it_can_use": "Co-op purchases need a vendor quote that names the co-op contract. Buying through the state programs (TPASS, TXMAS, DIR) meets state bidding law.",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": null,
+   "no_quote_rule": "The manual sets no no-quote amount outright. Its quote tiers start at $500, and field purchase orders cover sundry items under $500.",
+   "quote_rule": "$500 to $4,999: at least one informal quote. $5,000 to $24,999: at least two formal quotes. $25,000 to $100,000: at least three formal quotes.",
+   "formal_bid_starts_at": 100000,
+   "formal_rule": "Formal bids for purchases over $100,000. This also applies when a department reaches $100,000 with one vendor in a fiscal year.",
+   "elected_or_board_approval_above": 100000,
+   "who_approves": "Commissioners Court approves contracts over $100,000. Below that, the Purchasing Agent may pick the vendor and sign.",
+   "exceptions": "Not found",
+   "local_preference": "Not found",
+   "local_document_on_federal_money": "Grant-funded contracts must carry the 2 CFR contract provisions. At least five bidders must be notified by certified mail for grant-funded projects. No federal dollar limits found.",
+   "state_rule": "Texas counties must take bids or proposals above $100,000, raised from $50,000 on September 1, 2025. The state sets no quotes step. Contracts from a co-op or another government satisfy state bid law (Local Gov't Code ch. 271, Gov't Code ch. 791).",
+   "which_rule_decides_local_money": "State and local rules match: formal at about $100,000. Below that, the local quote and approval rules decide.",
+   "with_federal_grant_money": "Quotes: local start not found; needed above $15,000 at the latest. Formal at about $100,000: stricter than the federal $350,000.",
+   "document_title": "Jefferson County Purchasing Department Policies and Procedures Manual",
+   "document_number": "",
+   "effective_or_revision_date": "2025-10-14",
+   "source_link": "https://jeffersoncountytx.gov/Purchasing/Documents/Policies_and_Procdures_Manual_(October_2025).pdf",
+   "read_date": "2026-12-26",
+   "pages_cited": "25-26, 14, 10, 38, 37, 28, 35",
+   "not_confirmed": [],
+   "notes": "The top tier is misprinted as \"$25,000-$100,00\" in the manual. The last tenth of the manual was not read.",
+   "document_has_personal_details": false,
+   "exact_quotes": [
+    {
+     "topic": "Quotes",
+     "section": "15.C",
+     "page": "25-26",
+     "text": "Minimum of 1 informal quote is required.",
+     "link": "https://jeffersoncountytx.gov/Purchasing/Documents/Policies_and_Procdures_Manual_(October_2025).pdf"
+    },
+    {
+     "topic": "Quotes",
+     "section": "15.C",
+     "page": "25-26",
+     "text": "Minimum of 2 formal quotes required",
+     "link": "https://jeffersoncountytx.gov/Purchasing/Documents/Policies_and_Procdures_Manual_(October_2025).pdf"
+    },
+    {
+     "topic": "Quotes",
+     "section": "15.C",
+     "page": "25-26",
+     "text": "Minimum of 3 formal quotes required.",
+     "link": "https://jeffersoncountytx.gov/Purchasing/Documents/Policies_and_Procdures_Manual_(October_2025).pdf"
+    },
+    {
+     "topic": "Formal bid",
+     "section": "7",
+     "page": "14",
+     "text": "exceeding $100,000",
+     "link": "https://jeffersoncountytx.gov/Purchasing/Documents/Policies_and_Procdures_Manual_(October_2025).pdf"
+    },
+    {
+     "topic": "Who approves",
+     "section": "4.B",
+     "page": "10",
+     "text": "rests with the Commissioners' Court",
+     "link": "https://jeffersoncountytx.gov/Purchasing/Documents/Policies_and_Procdures_Manual_(October_2025).pdf"
+    },
+    {
+     "topic": "Co-ops and other governments' contracts",
+     "section": "22.A",
+     "page": "38",
+     "text": "require a quote from the vendor referencing the cooperative contract utilized",
+     "link": "https://jeffersoncountytx.gov/Purchasing/Documents/Policies_and_Procdures_Manual_(October_2025).pdf"
+    },
+    {
+     "topic": "Co-ops and other governments' contracts",
+     "section": "21",
+     "page": "37",
+     "text": "any state law requiring the County to seek competitive bids",
+     "link": "https://jeffersoncountytx.gov/Purchasing/Documents/Policies_and_Procdures_Manual_(October_2025).pdf"
+    },
+    {
+     "topic": "No-quote limit",
+     "section": "16.D",
+     "page": "28",
+     "text": "cost less than $500.00",
+     "link": "https://jeffersoncountytx.gov/Purchasing/Documents/Policies_and_Procdures_Manual_(October_2025).pdf"
+    },
+    {
+     "topic": "Federal money",
+     "section": "20",
+     "page": "35",
+     "text": "Mandated Contract Provisions of 2 Code of Federal Regulations",
+     "link": "https://jeffersoncountytx.gov/Purchasing/Documents/Policies_and_Procdures_Manual_(October_2025).pdf"
+    }
+   ],
+   "save_by_hand": []
+  }
+ ],
+ "coop_memberships": [],
+ "documents": [
+  {
+   "agency": "City of Beaumont",
+   "document": "FAQs: Finance, Purchasing, Bid Information (web page)",
+   "date": "",
+   "link": "https://www.beaumonttexas.gov/m/faq?cat=48#question-265",
+   "kind": "Web page",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Beaumont",
+   "document": "City records portal document 4920014 (title not shown)",
+   "date": "",
+   "link": "https://portal.beaumonttexas.gov/WebLink/DocView.aspx?dbid=0&id=4920014&repo=BeaumontCity",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Found by search, not read. The site's reader rules were not checked",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Beaumont",
+   "document": "Purchasing (web page)",
+   "date": "",
+   "link": "https://www.beaumonttexas.gov/254/Purchasing",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Jefferson County",
+   "document": "Jefferson County Purchasing Department Policies and Procedures Manual",
+   "date": "2025-10-14",
+   "link": "https://jeffersoncountytx.gov/Purchasing/Documents/Policies_and_Procdures_Manual_(October_2025).pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Jefferson County",
+   "document": "How to Do Business Manual",
+   "date": "2025-10",
+   "link": "https://jeffersoncountytx.gov/Purchasing/Documents/How_to_Do_Business_Manual_(CURRENT-Oct._2025).pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Jefferson County",
+   "document": "Policies and Procedures Manual (older)",
+   "date": "2024-06",
+   "link": "https://jeffersoncountytx.gov/Purchasing/Documents/Policies_and_Procdures_Manual_(June_2024).pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  }
+ ]
+}

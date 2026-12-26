@@ -1,0 +1,1207 @@
+
+
+<!DOCTYPE html>
+
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+    <title>County of Greenville, SC</title>
+    <meta http-equiv="X-UA-Compatible" content="IE=EDGE" />
+    <!-- Chrome, Firefox OS, Opera and Vivaldi -->
+    <meta name="theme-color" content="#1C436C" />
+    <!-- Windows Phone -->
+    <meta name="msapplication-navbutton-color" content="#1C436C" />
+    <!-- iOS Safari -->
+    <meta name="apple-mobile-web-app-status-bar-style" content="#1C436C" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1" />
+    <link rel="shortcut icon" href="//www.greenvillecounty.org/favicon.ico" type="image/x-icon" />
+    <link href="/css/jquery.bxslider.css" rel="stylesheet" />
+    <link href="/css/IconFont.css" rel="stylesheet" />
+    <link rel="stylesheet" href="//ajax.googleapis.com/ajax/libs/jqueryui/1.11.4/themes/smoothness/jquery-ui.css">
+    <link href="/css/style.css?v=1.06" rel="stylesheet" />
+    <link href="/css/MediaQueries.css" rel="stylesheet" />
+    <link href='//fonts.googleapis.com/css?family=Lato:200,300,400,700' rel='stylesheet' type='text/css'>
+    
+    
+    
+    <!--[if lte IE 8]><link href="/css/IE8andlower.css" rel="stylesheet" /><![endif]-->
+
+</head>
+<body>
+     <!--START SITE WARNING SECTION-->
+    <style type="text/css">
+        .siteWarningText div
+        {
+            padding: 7px 20px 15px;
+            font-size: 20px;
+        }
+    </style>
+    
+<!--   <div class="siteWarningDiv">
+        <span class="icon-warning siteWarningIcon"></span>
+        <span class="siteWarningText">
+            Greenville County Offices will open at 10:00 am Monday, February 02, 2026. 
+        </span>
+        <a class="closeSiteWarning"><span class="icon-cross"></span></a>
+    </div> -->
+
+    <!--END SITE WARNING SECTION-->
+
+    <div class="headerOverlay"></div>
+    <div id="top" class="content">
+        <div class="header">
+            <div class="headerTop">
+                <a class="headerImgLink" href="/" title="www.GreenvilleCounty.org">
+                    <div class="headerImgContainer">
+                        <img class="headerImg" src="/img/logo.gif" alt="Greenville County"/>
+                    </div>
+                </a>
+                <div class="mobileHeader">
+                    <a class="mobileMenuBtn">
+                        <span class="icon-menu"></span>
+                    </a>
+                    <a class="mobileHeaderLink" href="/" title="www.GreenvilleCounty.org">
+                        <span>GreenvilleCounty.</span>org
+                    </a>
+                    <img src="/img/GCHome.png" alt="Home"/>
+                    <a class="mobileSearchBtn" title="Search GreenvilleCounty.org" onclick="SearchDialog();">
+                        <span class="icon-search" style="font-size: 20px;"></span>
+                    </a>
+                </div>
+                <a href="/" title="www.GreenvilleCounty.org" class="mobileHide hLink"></a>
+                <nav class="mainMenu">
+                    <div class="mobileOnly closeMenuBtn"><span class="icon-cross"></span></div>
+                    <ul>
+                        <li class="mobileOnly">
+                            <div class="mLink"><a href="/"><span class="mImg icon-home2"></span>Home</a></div>
+                        </li>
+                        <li class="mDepartments">
+                            <div class="mLink"><a href="/Departments.aspx"><span class="mImg icon-tree"></span>Departments</a></div>
+                            <div class="subMenuContainer">
+                                <div class="arrow-up"></div>
+                                <div class="menuDepartments">
+                                    <div class="subMenuColumn fourCol">
+                                        <div class="subMenuTitle sm2">
+                                            A
+                                        </div>
+                                        <ul class="subMenuBody">
+                                            <li><a href="/AirQuality">Air Quality</a></li>
+                                            <li><a target="_blank" href="http://www.phoenixcenter.org">Alcohol and Drug Abuse Commission</a></li>
+                                            <li><a href="/ACS">Animal Care</a></li>
+                                            <li><a href="/ACS/AnimalControl.aspx">Animal Control</a></li>
+                                            <li>
+                                                <div class="moreMenu">
+                                                    <ul>
+                                                        <li><a href="/HowDoI.aspx">Answer Book</a></li>
+                                                        <li><a href="/Auditor/">Auditor</a></li>
+                                                    </ul>
+                                                </div>
+                                            </li>
+                                            <li><a class="showMoreMenu">. . .</a></li>
+                                        </ul>
+                                        <div class="subMenuTitle sm2">
+                                            B
+                                        </div>
+                                        <ul class="subMenuBody">
+                                            <li><a href="/AnswerBook/BirthCertificates.aspx">Birth Certificates</a></li>
+                                            <li><a href="/ManagementAndBudget/">Budget</a></li>
+                                            <li><a href="/BuildingSafety/Default.aspx">Building Safety</a></li>
+                                        </ul>
+                                        <div class="subMenuTitle sm2">
+                                            C
+                                        </div>
+                                        <ul class="subMenuBody">
+                                            <li><a href="/Solicitor/" target="_blank">Circuit Solicitor's Office</a></li>
+                                            <li><a href="/ClerkOfCourt/">Clerk of Court</a></li>
+                                            <li><a href="/CodeCompliance/Default.aspx">Code Compliance</a></li>
+                                            <li><a href="/Coroner/">Coroner's Office</a></li>
+                                            <li><a href="/Administrator/">County Administrator</a></li>
+                                            <li>
+                                                <div class="moreMenu">
+                                                    <ul>
+                                                        <li><a href="/Attorney">County Attorney</a></li>
+                                                        <li><a href="/Council">County Council</a></li>
+                                                        <ul>
+                                                        <li><a href="https://www.youtube.com/playlist?list=FLYlPnJyAWABPl8ta66kHBGw" target="_blank">County Council Meeting Video Archive</a></li>
+                                                        </ul>
+                                                        <li><a href="http://www.greenvilleheritage.com/" target="_blank">Credit Union</a></li>
+                                                        <li><a href="http://www.gcso.org" target="_blank">Crimestoppers</a></li>
+                                                    </ul>
+                                                </div>
+                                            </li>
+                                            <li><a class="showMoreMenu">. . .</a></li>
+                                        </ul>
+                                        <div class="subMenuTitle sm2">
+                                            D
+                                        </div>
+                                        <ul class="subMenuBody">
+                                            <li><a href="/AnswerBook/death.aspx">Death Certificates</a></li>
+                                            <li><a href="/rod/">Deeds and Mortgages</a></li>
+                                            <li><a href="/PublicSafety">Department of Public Safety</a></li>
+                                            <li><a href="https://dss.sc.gov/contact-dss/upstate-region/greenville/" target="_blank">Department of Social Services</a></li>
+                                            <li><a href="/DetentionCenter">Detention Center</a></li>
+                                            <!--<li><a href="#">Juvenile Detention Facility</a></li>-->
+                                        </ul>
+                                    </div>
+
+                                    <div class="subMenuColumn fourCol">
+
+                                        <div class="subMenuTitle sm2">
+                                            E
+                                        </div>
+                                        <ul class="subMenuBody">
+                                            <li><a href="/VoterRegistration/">Election Commission</a></li>
+                                            <li><a href="http://www.gceoc.com/" target="_blank">Emergency Management</a></li>
+                                            <li><a href="//selfservice.greenvillecounty.org/MSS/employmentopportunities/" target="_blank">Employment</a></li>
+                                            <li><a href="/EmergencyMedicalServices/">Emergency Medical Services</a></li>
+                                            <li><a href="/PublicWorks/Eng.aspx">Engineering</a></li>
+                                        </ul>
+
+                                        <div class="subMenuTitle sm2">
+                                            F
+                                        </div>
+                                        <ul class="subMenuBody">
+                                            <li><a href="/FamilyCourt/">Family Court</a></li>
+                                            <li><a href="/FinanceDivision/">Financial Operations</a></li>
+                                            <li><a href="/FleetManagement/">Fleet Management</a></li>
+                                            <li><a href="/FloodplainAdministration/">Floodplain Management</a></li>
+                                            <li><a href="/ForensicDivision/">Forensic Division</a></li>
+                                        </ul>
+                                        <div class="subMenuTitle sm2">
+                                            G
+                                        </div>
+                                        <ul class="subMenuBody">
+                                            <li><a href="/GeneralServices/">General Services</a></li>
+                                            <li><a href="http://www.greenvilleeconomicdevelopment.com" target="_blank">GADC</a></li>
+                                            <li><a href="http://www.greenvillewib.com/" target="_blank">Greenville County One-Stop System</a></li>
+                                            <li><a href="//greenvillerec.com/" target="_blank">Greenville Recreation</a></li>
+                                            <li><a href="http://www.ridegreenlink.com/" target="_blank">Greenlink</a></li>
+                                        </ul>
+                                        <div class="subMenuTitle sm2">
+                                            H
+                                        </div>
+                                        <ul class="subMenuBody">
+                                            <li><a href="https://dph.sc.gov/" target="_blank">Health Department</a></li>
+                                            <li><a href="/HistoricPreservation/">Historic Preservation</a></li>
+                                            <li><a href="/apps/historicalmaps/">Historical Maps</a></li>
+                                            <li><a href="/HistoricalRecords/default.aspx">Historical Records</a></li>
+                                            <li><a href="/HumanRelations/">Human Relations</a></li>
+                                            <li><a href="/HumanResources/">Human Resources</a></li>
+                                        </ul>
+                                    </div>
+                                    <div class="subMenuColumn fourCol">
+                                        <div class="subMenuTitle sm2">
+                                            I
+                                        </div>
+                                        <ul class="subMenuBody">
+                                            <li><a style="cursor: help;" title="864.467.8527">Indigent Defense</a></li>
+                                            <li><a href="/InformationTechnology/">Information Technology</a></li>
+                                        </ul>
+                                        <div class="subMenuTitle sm2">
+                                            J
+                                        </div>
+                                        <ul class="subMenuBody">
+                                            <li><a href="/HumanResources/Jobs.aspx">Jobs</a></li>
+                                        </ul>
+
+                                        <div class="subMenuTitle sm2">
+                                            L
+                                        </div>
+                                        <ul class="subMenuBody">
+                                            <li><a href="/SolidWaste/">Landfill</a></li>
+                                            <li><a href="/LandDevelopment/">Land Development</a></li>
+                                            <li><a href="/legdel/">Legislative Delegation</a></li>
+                                            <li><a href="//www.greenvillelibrary.org" target="_blank">Library</a></li>
+                                            <li><a href="/LitterPrevention/">Litter Prevention</a></li>
+
+                                        </ul>
+                                        <div class="subMenuTitle sm2">
+                                            M
+                                        </div>
+                                        <ul class="subMenuBody">
+                                            <li><a href="/MagistrateCourts/">Magistrate Courts</a></li>
+                                            <li><a href="/ManagementAndBudget/">Management and Budget</a></li>
+                                            <li><a href="/Probate/MarriageLicense.aspx">Marriage Licenses</a></li>
+                                            <li><a href="/MasterinEquity/">Master in Equity</a></li>
+                                        </ul>
+
+                                        <div class="subMenuTitle sm2">
+                                            O
+                                        </div>
+                                        <ul class="subMenuBody">
+                                            <li><a href="http://www.greenvillecounty.org/scjd/onlinepayments/" target="_blank">Online payments Greenville</a></li>
+                                            <li><a href="http://publicindex.sccourts.org/pickens/onlinepayments" target="_blank">Online payments Pickens</a></li>
+                                        </ul>
+
+                                        <div class="subMenuTitle sm2">
+                                            P
+                                        </div>
+                                        <ul class="subMenuBody">
+                                            <li><a href="http://greenvillerec.com/" target="_blank">Parks, Recreation, and Tourism</a></li>                                            
+                                            <li><a href="/TaxCollector/OnlineTax.aspx">Pay your property taxes online</a></li>
+                                            <li><a href="/HumanResources/">Personnel</a></li>
+                                            <li>
+                                                <div class="moreMenu">
+                                                    <ul>
+                                                        <li><a target="_blank" href="http://www.phoenixcenter.org">Phoenix Center</a></li>
+                                                        <li><a href="/Planning/Default.aspx">Planning</a></li>
+                                                        <li><a href="/popularservices.aspx">Popular Services</a></li>
+                                                        <li><a href="/Probate/">Probate Court</a></li>
+                                                        <li><a href="http://www.dppps.sc.gov/" target="_blank">Probation and Parole</a></li>
+                                                        <li><a href="/Procurement/">Procurement Services</a></li>
+                                                        <li><a href="/PublicBuildings/">Property Management</a></li>
+                                                        <li><a href="http://www.greenvilledefender.com/" target="_blank">Public Defender's Office</a></li>
+                                                        <li><a href="https://www2.greenvillecounty.org/scjd/publicindex/">Public Index</a></li>
+                                                        <li><a href="/PublicSafety/">Public Safety</a></li>
+                                                        <li><a href="/PublicWorks/default.aspx">Public Works</a></li>
+                                                        
+
+                                                    </ul>
+                                                </div>
+                                            </li>
+                                            <li><a class="showMoreMenu pSmm">. . .</a></li>
+                                        </ul>
+                                        <div class="subMenuTitle sm2">
+                                            Q
+                                        </div>
+                                        <ul class="subMenuBody">
+                                            <li><a href="/HowDoI.aspx">Questions & Answers</a></li>
+                                        </ul>
+
+                                    </div>
+                                    <div class="subMenuColumn fourCol">
+                                        <div class="subMenuTitle sm2">
+                                            R
+                                        </div>
+                                        <ul class="subMenuBody">
+                                            <li><a href="/RealProperty/">Real Property Services</a></li>
+                                            <li><a href="/PublicRecords/">Records - Dept. of Public Safety</a></li>
+                                            <li><a href="/solidWaste/">Recycling</a></li>
+                                            <li><a href="//greenvillerec.com/" target="_blank">Recreation</a></li>
+                                            <li>
+                                                <div class="moreMenu">
+                                                    <ul>
+                                                        <li><a href="http://www.gcra-sc.org/" target="_blank">Redevelopment Authority</a></li>
+                                                        <li><a href="/ROD/">Register of Deeds</a></li>
+                                                        <li><a href="/VoterRegistration/">Registration and Elections</a></li>
+                                                        <li><a href="/PublicWorks/Eng.aspx">Roads and Bridges</a></li>
+                                                    </ul>
+                                                </div>
+                                            </li>
+                                            <li><a class="showMoreMenu">. . .</a></li>
+                                        </ul>
+
+                                        <div class="subMenuTitle sm2">
+                                            S
+                                        </div>
+                                        <ul class="subMenuBody">
+                                            <li><a href="http://www.greenville.k12.sc.us/" target="_blank">School District</a></li>
+                                            <li><a href="http://www.gcso.org" target="_blank">Sheriff's Office</a></li>
+                                            <li><a href="/SoilandWater/">Soil and Water</a></li>
+                                            <li><a href="/Solicitor/" target="_blank">Solicitor's Office</a></li>
+
+                                            <li>
+                                                <div class="moreMenu">
+                                                    <ul>
+                                                        <li><a href="/solidWaste/">Solid Waste</a></li>
+                                                        <li><a href="/LandDevelopment/SubdivisionAdministration.aspx">Subdivision Administration</a></li>
+                                                    </ul>
+                                                </div>
+                                            </li>
+                                            <li><a class="showMoreMenu">. . .</a></li>
+                                        </ul>
+                                        <div class="subMenuTitle sm2">
+                                            T
+                                        </div>
+                                        <ul class="subMenuBody">
+                                            <li><a href="/TaxCollector/">Tax Collector</a></li>
+                                            <li><a href="/Treasurer/">Treasurer</a></li>
+                                        </ul>
+                                        <div class="subMenuTitle sm2">
+                                            V
+                                        </div>
+                                        <ul class="subMenuBody">
+                                            <li><a href="/VeteranAffairs/">Veteran Affairs</a></li>
+                                            <li><a href="/VoterRegistration/">Voter Registration</a></li>
+                                        </ul>
+                                        <div class="subMenuTitle sm2">
+                                            W
+                                        </div>
+                                        <ul class="subMenuBody">
+                                            <li><a href="http://www.gcso.org" target="_blank">Warrants</a></li>
+                                            <li><a href="/Probate/Estate.aspx">Wills, Probate Court</a></li>
+                                            <li><a href="https://greenvillewib.com/" target="_blank">Workforce Development</a></li>
+                                        </ul>
+                                        <div class="subMenuTitle sm2">
+                                            Z
+                                        </div>
+                                        <ul class="subMenuBody">
+                                            <li><a href="/Zoning/Default.aspx">Zoning Administration</a></li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                        </li>
+                        <li class="mCareers">
+                            <div class="mLink"><a href="/HumanResources/Jobs.aspx"><span class="mImg icon-user-tie"></span>Careers</a></div>
+                            <div class="subMenuContainer" style="background-color: rgba(255,255,255,0.0) !important; box-shadow: none !important;">
+                                <div class="arrow-up"></div>
+                                <!--<div class="menuCareers">-->
+                                    <!--<div style="padding: 20px; text-align: left;">Greenville County is an Equal Opportunity Employer. We adhere to a policy of making employment decisions without regard to race, color, religion, sex, national origin, citizenship, disability or age. We assure you, the applicant, that your opportunity for employment depends solely on your qualifications.</div>-->
+                                    <!--                                    <div class="subMenuColumn fourCol" style="border-right: 0;">
+                                        <a href="https://selfservice.greenvillecounty.org/MSS/employmentopportunities/" target="_blank">
+                                            <span class="icon-home"></span>
+                                            <b>Home</b>
+                                        </a>
+                                    </div>
+                                    <div class="subMenuColumn fourCol" style="border-right: 0;">
+                                        <a href="https://selfservice.greenvillecounty.org/MSS/employmentopportunities/" target="_blank">
+                                            <span class="icon-search"></span>
+                                            <b>Search Jobs</b>
+                                        </a>
+                                    </div>-->
+
+
+                                    <!--<div class="subMenuColumn fourCol" style="border-right: 0;">
+                                        <a href="/HumanResources/Jobs.aspx">
+                                            <span class="icon-user-plus" style="margin-right: -15px;"></span>
+                                            <b>Careers Home</b>
+                                        </a>
+                                    </div>-->
+
+
+                                    <!--<div class="subMenuColumn fourCol" style="border-right: 0;">
+                                        <a href="https://selfservice.greenvillecounty.org/MSS/employmentopportunities/" target="_blank">
+                                            <span class="icon-list"></span>
+                                            <b>View Open Jobs</b>
+                                        </a>
+                                    </div>-->
+                                    <!--<div class="subMenuColumn fourCol" style="border-right: 0;">
+                                        <a href="https://selfservice.greenvillecounty.org/MSS/ApplicantLogin.aspx" target="_blank">
+                                            <span class="icon-lock" style="margin-right: -15px;"></span>
+                                            <b>Login</b>
+                                        </a>
+                                    </div>-->
+                                <!--</div>-->
+                            </div>
+
+                        </li>
+                        <li class="mPopServices">
+                            <div class="mLink"><a href="/PopularServices.aspx"><span class="mImg icon-cog"></span>Popular Services</a></div>
+                            <div class="subMenuContainer">
+                                <div class="arrow-up"></div>
+                                <div class="menuPopServices">
+                                    <div class="subMenuColumn threeCol">
+    <div class="subMenuTitle">
+        <a href="/AccommodationsTax.aspx" style="padding-left: 0;" target="_blank">Accommodations Tax Funding</a>
+    </div>
+    <div class="subMenuTitle">
+        <span class="mDropDown">+</span>Assistance Request
+    </div>
+     <ul class="subMenuBody">
+        <li><a href="/ADA.aspx">ADA</a>
+        </li>
+        <li><a href="//www.greenvillecounty.org/Service_Survey/ServiceSurvey.asp">Customer Service Survey</a>
+        </li>
+        <li><a href="//www.greenvillecounty.org/apps/servicerequest/Request.aspx">Service Request Citizen</a>
+        </li>
+    </ul>
+    <div class="subMenuTitle">
+        <span class="mDropDown">+</span>Chamber of Commerce
+    </div>
+    <ul class="subMenuBody">
+        <li><a href="http://www.fountaininnchamber.org/" target="_blank">Fountain Inn</a>
+        </li>
+        <li><a href="http://www.greenvillechamber.org/" target="_blank">Greenville</a>
+        </li>
+        <li><a href="http://www.greerchamber.com/" target="_blank">Greer</a>
+        </li>
+        <li><a href="http://www.mauldinchamber.org/" target="_blank">Mauldin</a></li>
+        <li><a href="http://www.simpsonvillechamber.com/" target="_blank">Simpsonville</a></li>
+    </ul>
+    <div class="subMenuTitle">
+        <span class="mDropDown">+</span>Code Enforcement
+    </div>
+    <ul class="subMenuBody">
+        <li><a href="/disclaimer/PublicRecords.aspx?DirURL=Permits">Permits Report</a>
+        </li>
+        </li>
+    </ul>
+    <div class="subMenuTitle">
+        <span class="mDropDown">+</span>Community Programs
+    </div>
+    <ul class="subMenuBody">
+        <li><a href="/HowDoI.aspx">Answer Book</a>
+        </li>
+        <li><a href="http://www.gcra-sc.org/" target="_blank">Redevelopment Authority</a>
+        </li>
+    </ul>
+    <div class="subMenuTitle">
+        <span class="mDropDown">+</span>County Council
+    </div>
+    <ul class="subMenuBody">
+        <li><a href="/Council/BoardsComm.aspx">Boards & Commissions</a>
+        </li>
+        <li><a href="/apps/calendargc/" target="_blank">Calendar of Events</a>
+        </li>
+        <li><a href="/Council">County Council</a>
+        </li>
+        <li><a href="http://www.greenvillecounty.org/apps/DirectoryListings/countycouncilagendas/">Council Agendas</a></li>
+        <li><a href="/OrdinancesMinutes.aspx">County Ordinances & Council Minutes</a></li>
+    </ul>
+    <div class="subMenuTitle">
+        <a href="http://www.greenvilleeconomicdevelopment.com/" target="_blank" style="padding-left: 0;">Economic Development</a>
+    </div>
+</div>
+<div class="subMenuColumn threeCol">
+
+    <div class="subMenuTitle">
+        <span class="mDropDown">+</span>Financial Information
+    </div>
+    <ul class="subMenuBody">
+        <li><a href="/FinanceDivision/">Annual Comprehensive Financial Report (ACFR)</a>
+        </li>
+        <li><a href="//www.greenvillecounty.org/apps/transparency/">Financial Online Accountability</a>
+        </li>
+        <li><a href="/ManagementAndBudget/">Operating and Capital Budget</a>
+        </li>
+    </ul>
+    <div class="subMenuTitle">
+       <!-- <a href="http://greenvillecounty.org/pdf/FOIAfees.pdf" style="padding-left: 0;" target="_blank">FOIA Fees</a>-->
+         <a href="/foia.aspx" style="padding-left: 0;" target="_blank">Freedom of Information Act (FOIA)</a>
+
+    </div>
+    <div class="subMenuTitle">
+        <a href="/ApplicationsForms.aspx" style="padding-left: 0;">Forms and Applications</a>
+    </div>
+    <div class="subMenuTitle">
+        <a href="https://www.gcgis.org/" target="_blank" style="padding-left: 0;">GIS Online Mapping</a>
+    </div>
+    <div class="subMenuTitle">
+        <span class="mDropDown">+</span>Judicial
+    </div>
+    <ul class="subMenuBody">
+        <li><a href="/ClerkOfCourt">Clerk of Court</a>
+        </li>
+        <li><a href="https://www2.greenvillecounty.org/scjd/publicindex/" target="_blank">Court Records Search</a>
+        </li>
+        <li><a href="/SCJD/courtrosters/disclaimer.aspx">Master in Equity Sales Roster</a>
+        </li>
+        <li><a href="http://www.greenvillecounty.org/appsaS400/bonds/" target="_blank">Greenville County Bondsmen</a></li>
+        <li><a href="//www.greenvillecounty.org/scjd/onlinepayments/" target="_blank">Online Payments - Greenville</a></li>
+        <li><a href="http://publicindex.sccourts.org/pickens/onlinepayments/" target="_blank">Online Payments - Pickens</a></li>
+        <li><a href="/Probate">Probate Court</a></li>
+        <li><a href="/disclaimer/PublicRecords.aspx?DirURL=MLSearch">Marriage License Search</a></li>
+        <li><a href="/Solicitor">Solicitor's Office</a></li>
+    </ul>
+    <div class="subMenuTitle">
+        <a href="/Permitting" style="padding-left: 0;">Permitting</a>
+    </div>
+    <div class="subMenuTitle">
+        <span class="mDropDown">+</span><a href="/Procurement/" style="padding-left: 0;">Procurement Services</a>
+    </div>
+    <ul class="subMenuBody">
+        <li><a href="/Procurement/surplus.aspx">County Surplus Property</a></li>
+        <li><a href="https://procurement.opengov.com/signup" target="_blank">Online Procurement Portal</a></li>
+        <li><a href="//www.greenvillecounty.org/apps/Procurement/OutsideAgencySolicitations.aspx">Outside Agency Solicitations</a></li>
+        <li><a href="//www.greenvillecounty.org/apps/Procurement/ProcurementSolicitations.aspx">Procurement Notices</a></li>
+        <li><a href="https://selfservice.greenvillecounty.org/vss/" target="_blank">Vendor Registration and Self Service</a></li>
+    </ul>
+</div>
+<div class="subMenuColumn threeCol">
+    <div class="subMenuTitle">
+        <span class="mDropDown">+</span>Public Safety
+    </div>
+    <ul class="subMenuBody">
+        <li><a href="/DetentionCenter">Detention Center</a>
+        </li>
+        <li><a href="/disclaimer/InmateSearch.aspx">Incarcerated Inmates</a>
+        </li>
+        <li><a href="http://www.gceoc.com/" target="_blank">Emergency Management</a>
+        </li>
+        <li><a href="/EmergencyMedicalServices">EMS</a></li>
+        <li><a href="/PublicRecords">Public Records</a></li>
+        <li><a href="http://www.gcso.org/" target="_blank">Sheriff's Office</a></li>
+    </ul>
+    <div class="subMenuTitle">
+        <span class="mDropDown">+</span>Real Estate
+    </div>
+    <ul class="subMenuBody">
+        <li><a href="https://mie.greenvillejournal.com/" target="_blank">The Greenville Journal Foreclosure Sales</a>
+        </li>
+        <li><a href="/disclaimer/PublicRecords.aspx?DirURL=MobileHomes">Mobile Home Search</a>
+        </li>
+        <li><a href="/disclaimer/PublicRecords.aspx?DirURL=RealProperty">Real Estate Property Search</a>
+        </li>
+        <li><a href="/rod/searchrecords.aspx">Register of Deeds Search</a></li>
+        <li><a href="//www.greenvillecounty.org/appsAS400/Taxsale/">Tax Sale and Date</a></li>
+        <li><a href="/disclaimer/PublicRecords.aspx?DirURL=Zoning">Zoning Search</a></li>
+    </ul>
+    <div class="subMenuTitle">
+        <a href="https://greenvillerec.com/" target="_blank" style="padding-left: 0;">Recreation</a>
+    </div>
+    <div class="subMenuTitle">
+        <span class="mDropDown">+</span>Tax Records and Payments
+    </div>
+    <ul class="subMenuBody">
+        <li><a href="/TaxCollector/OnlineTax.aspx">Pay your property taxes online</a>
+        </li>
+        <li><a href="/disclaimer/PublicRecords.aspx?DirURL=TaxQuery">Property Tax Search</a>
+        </li>
+    </ul>
+    <div class="subMenuTitle">
+        <a href="https://www.greenvillecounty.org/apps/unclaimedchecks" style="padding-left: 0;">Unclaimed Checks</a>
+    </div>
+    <div class="subMenuTitle">
+        <a href="https://www.greenvillecounty.org/apps/VideoArchive/" style="padding-left: 0;">Video Archives</a>
+    </div>
+
+</div>
+
+                                </div>
+                            </div>
+                        </li>
+                        <li class="mResources">
+                            <div class="mLink"><a href="/Resources.aspx"><span class="mImg icon-clipboard"></span>Resources</a></div>
+                            <div class="subMenuContainer">
+                                <div class="arrow-up"></div>
+                                <div class="menuResources">
+                                                                        <div class="subMenuColumn threeCol">
+                                        <div class="subMenuTitle">
+                                            <span class="mDropDown">+</span>Federal Government
+                                        </div>
+                                        <ul class="subMenuBody">
+                                            <li><a target="_blank" href="https://www.irs.gov">Internal Revenue Service (IRS)</a></li>
+                                            <li><a target="_blank" href="https://www.census.gov">U.S. Census Bureau</a></li>
+                                            <li><a target="_blank" href="https://www.usa.gov/">U.S. Government's Official Web Portal</a></li>
+                                            <li><a target="_blank" href="https://www.house.gov/">U.S. House of Representatives</a></li>
+                                            <li><a target="_blank" href="https://www.usps.com/">U.S. Postal Service</a></li>
+                                            <li><a target="_blank" href="https://www.senate.gov/">U.S. Senate</a></li>
+                                            <li><a target="_blank" href="https://www.whitehouse.gov/#page">Whitehouse</a></li>
+                                        </ul>
+                                        <div class="subMenuTitle">
+                                            <span class="mDropDown">+</span>State of South Carolina Government
+                                        </div>
+                                        <ul class="subMenuBody">
+                                            <li><a target="_blank" href="http://www.scstatehouse.gov/">South Carolina Legislature</a></li>
+                                            <li><a target="_blank" href="http://sc.gov">South Carolina Government&nbsp;On-Line</a></li>
+                                            <li><a target="_blank" href="http://www.governor.sc.gov/">South Carolina Governor's Office</a></li>
+                                            <li><a target="_blank" href="https://www.scdps.sc.gov/">South Carolina Department of Public Safety</a></li>
+                                            <li><a target="_blank" href="http://www.discoversouthcarolina.com/">South Carolina Parks and Tourism</a></li>
+                                            <li><a target="_blank" href="http://www.communitynotification.com/cap_main.php?office=54575">South Carolina Sex Offenders</a></li>
+                                        </ul>
+                                    </div>
+                                    <div class="subMenuColumn threeCol">
+                                        <div class="subMenuTitle">
+                                            <span class="mDropDown">+</span>South Carolina Counties
+                                        </div>
+                                        <ul class="subMenuBody">
+                                            <li><a target="_blank" href="http://www.sccounties.org">South Carolina Association of Counties</a></li>
+                                            <li><a target="_blank" href="https://www.andersoncountysc.org/">Anderson County</a></li>
+                                            <li><a target="_blank" href="http://www.co.pickens.sc.us/">Pickens County</a></li>
+                                            <li><a target="_blank" href="http://www.spartanburgcounty.org">Spartanburg County</a></li>
+                                        </ul>
+                                        <div class="subMenuTitle">
+                                            <span class="mDropDown">+</span>Public and Higher Education
+                                        </div>
+                                        <ul class="subMenuBody">
+                                            <li><a target="_blank" href="https://www.greenville.k12.sc.us">Greenville County School Board</a></li>
+                                        </ul>
+                                        <div class="subMenuTitle">
+                                            <span class="mDropDown">+</span>Greenville County Municipalities
+                                        </div>
+                                        <ul class="subMenuBody">
+                                            <li><a target="_blank" href="https://www.fountaininn.org">The City of Fountain Inn</a></li>
+                                            <li><a target="_blank" href="http://www.greenvillesc.gov/">The City of Greenville</a></li>
+                                            <li><a target="_blank" href="http://www.cityofgreer.org">The City of Greer</a></li>
+                                            <li><a target="_blank" href="http://www.cityofmauldin.org">The City of Mauldin</a></li>
+                                            <li><a target="_blank" href="http://www.simpsonville.com">The City of Simpsonville</a></li>
+                                            <li><a target="_blank" href="http://travelersrestsc.com">The City of Travelers Rest</a></li>
+
+                                        </ul>
+                                    </div>
+                                    <div class="subMenuColumn threeCol">
+                                        <div class="subMenuTitle">
+                                            <span class="mDropDown">+</span>Local Links of Interest
+                                        </div>
+                                        <ul class="subMenuBody">
+
+                                            <li><a target="_blank" href="http://bonsecoursarena.com/">Bon Secours Wellness Arena</a></li>
+                                            <li><a target="_blank" href="https://ggsc.gov/">Greater Greenville Sanitation</a></li>
+                                            <li><a target="_blank" href="http://www.greenvilleeconomicdevelopment.com/">Greenville Area Development Corporation</a></li>
+                                            <li><a target="_blank" href="https://www.greenvillelibrary.org">Greenville County Library</a></li>
+                                            <li><a target="_blank" href="http://www.greenvillemuseum.org/">Greenville County Museum of Art</a></li>
+                                            <li><a target="_blank" href="http://www.greenvillerec.com">Greenville County Recreation</a></li>
+                                            <li><a target="_blank" href="http://www.gcso.org">Greenville County Sheriff's Office</a></li>
+                                            <li><a target="_blank" href="http://www.greenvilleheritage.com">Greenville Heritage Federal Credit Union</a></li>
+                                            <!--<li><a target="_blank" href="http://www.greenvilleonline.com">Greenville Online</a></li>-->
+                                            <li><a target="_blank" href="https://greenvillejournal.com/">Greenville Journal</a></li>
+                                            <li><a target="_blank" href="https://www.greenvillewater.com/">Greenville Water</a></li>
+                                            <li><a target="_blank" href="https://www.rewaonline.org/">Renewable Water Resources (ReWa)</a></li>
+                                            <li><a target="_blank" href="https://www.ropermountain.org">Roper Mountain Science Center</a></li>
+                                            <li><a target="_blank" href="http://www.peacecenter.org/">The Peace Center</a></li>
+                                            <li><a target="_blank" href="https://www.visitgreenvillesc.com/">Visit Greenville</a></li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                        </li>
+                        <li class="mHowDoI">
+                            <div class="mLink"><a href="/HowDoI.aspx"><span class="mImg icon-info"></span>Answer Book</a></div>
+                            <div class="subMenuContainer">
+                                <div class="arrow-up"></div>
+                                <div class="menuHowDoI">
+                                    <div class="subMenuColumn fourCol">
+                                        <div class="subMenuTitle sm2">
+                                            A
+                                        </div>
+                                        <ul class="subMenuBody">
+                                            <li><a href="/AnswerBook/AbandonedVehicles.aspx">Abandoned Vehicles</a></li>
+                                            <li><a href="/AnswerBook/addresses.aspx">Addresses</a></li>
+                                            <li><a href="/AnswerBook/animals.aspx">Animals</a></li>
+                                            <li><a href="/AnswerBook/annulments.aspx">Annulments</a></li>
+                                            <li>
+                                                <div class="moreMenu">
+                                                    <ul>
+                                                        <li><a href="/HumanResources/EmploymentForms.aspx">Applications for Employment</a></li>
+                                                        <li><a href="/RealProp/Assessments.aspx">Assessments</a></li>
+                                                    </ul>
+                                                </div>
+                                            </li>
+                                            <li><a class="showMoreMenu">. . .</a></li>
+                                        </ul>
+                                        <div class="subMenuTitle sm2">
+                                            B
+                                        </div>
+                                        <ul class="subMenuBody">
+                                            <li><a href="/AnswerBook/BirthCertificates.aspx">Birth Certificates</a></li>
+                                            <li><a href="/AnswerBook/BoardsCommissions.aspx">Boards and Commissions</a></li>
+                                            <li><a href="/AnswerBook/Bridges.aspx">Bridges</a></li>
+                                            <li><a href="/AnswerBook/Browser.aspx">Browser Information</a></li>
+                                            <li>
+                                                <div class="moreMenu">
+                                                    <ul>
+                                                        <li><a href="/ManagementandBudget/">Budget Information</a></li>
+                                                        <li><a href="/AnswerBook/BuildingRequirements.aspx">Building Requirements</a></li>
+
+                                                        <li><a href="/AnswerBook/BurningReg.aspx">Burning Regulations</a></li>
+                                                        <li><a href="/AnswerBook/BusinessHours.aspx">Business Hours</a></li>
+                                                        <li><a href="/AnswerBook/Licenses.aspx">Business Licenses</a></li>
+                                                    </ul>
+                                                </div>
+                                            </li>
+                                            <li><a class="showMoreMenu">. . .</a></li>
+                                        </ul>
+                                        <div class="subMenuTitle sm2">
+                                            C
+                                        </div>
+                                        <ul class="subMenuBody">
+                                            <li><a href="/AnswerBook/CPR.aspx">Cardio-Pulmonary Resuscitation (CPR)</a></li>
+                                            <li><a href="/AnswerBook/census.aspx">Census Data</a></li>
+                                            <li><a href="/FamilyCourt/ChildSupport.aspx">Child Support</a></li>
+                                            <li><a href="/AnswerBook/Codes.aspx">County Code and Ordinances</a></li>
+                                            <li>
+                                                <div class="moreMenu">
+                                                    <ul>
+                                                        <li><a href="/AnswerBook/CountyCouncilFAQ.aspx">County Council</a></li>
+                                                        <li><a href="/AnswerBook/Construction.aspx">Construction</a></li>
+
+                                                        <li><a href="/AnswerBook/CoRecords.aspx">Copies of County Records</a></li>
+                                                        <li><a href="/AnswerBook/curbing.aspx">Curbing</a></li>
+                                                    </ul>
+                                                </div>
+                                            </li>
+                                            <li><a class="showMoreMenu">. . .</a></li>
+                                        </ul>
+                                        <div class="subMenuTitle sm2">
+                                            D
+                                        </div>
+                                        <ul class="subMenuBody">
+                                            <li><a href="/AnswerBook/death.aspx">Death</a></li>
+                                            <li><a href="/AnswerBook/DeterioratedProperty.aspx">Deteriorated Property</a></li>
+                                            <li><a href="/RealProp/dimensions.aspx">Dimensions</a></li>
+                                            <li><a href="/AnswerBook/discrimination.aspx">Discrimination</a></li>
+                                            <li><a href="/AnswerBook/divorce.aspx">Divorce</a></li>
+                                            <li><a href="/AnswerBook/driveway.aspx">Driveways</a></li>
+                                        </ul>
+                                    </div>
+                                    <div class="subMenuColumn fourCol">
+                                        <div class="subMenuTitle sm2">
+                                            E
+                                        </div>
+                                        <ul class="subMenuBody">
+                                            <li><a href="/AnswerBook/electricity.aspx">Electricity</a></li>
+                                            <li><a href="//selfservice.greenvillecounty.org/MSS/employmentopportunities/" target="_blank">Employment Opportunities</a></li>
+                                            <li><a href="/HumanResources/EmploymentVerification.aspx">Employment Verification</a></li>
+                                            <li><a href="/AnswerBook/EstateFAQ.aspx">Estates</a></li>
+                                        </ul>
+                                        <div class="subMenuTitle sm2">
+                                            F
+                                        </div>
+                                        <ul class="subMenuBody">
+                                            <li><a href="/AnswerBook/fire.aspx">Fire</a></li>
+                                            <li><a href="/AnswerBook/FOI.aspx">Freedom of Information Request</a></li>
+                                            <li><a href="https://mie.greenvillejournal.com/" target="_blank">Foreclosure Sales</a></li>
+                                        </ul>
+                                        <div class="subMenuTitle sm2">
+                                            H
+                                        </div>
+                                        <ul class="subMenuBody">
+                                            <li><a href="/AnswerBook/handicap.aspx">Handicap</a></li>
+                                            <li><a href="/AnswerBook/HearingImpaired.aspx">Hearing Impaired Communications</a></li>
+                                            <li><a href="/HumanResources/HiringProcedure.aspx">Hiring</a></li>
+                                            <li><a href="/AnswerBook/Housing.aspx">Housing</a></li>
+                                        </ul>
+                                        <div class="subMenuTitle sm2">
+                                            I
+                                        </div>
+                                        <ul class="subMenuBody">
+                                            <li><a href="/AnswerBook/Immunization.aspx">Immunizations</a></li>
+                                            <li><a href="/CodesEnforcement/Inspection.aspx">Inspections</a></li>
+                                            <li><a href="/AnswerBook/InsuranceClaims.aspx">Insurance Claims Against The County</a></li>
+                                        </ul>
+
+                                    </div>
+                                    <div class="subMenuColumn fourCol">
+                                        <div class="subMenuTitle sm2">
+                                            L
+                                        </div>
+                                        <ul class="subMenuBody">
+                                            <li><a href="/AnswerBook/BurningReg.aspx">Leaf Burning </a></li>
+                                            <li><a href="/AnswerBook/LegalAssistance.aspx">Legal Assistance</a></li>
+                                            <li><a href="/AnswerBook/Library.aspx">Library</a></li>
+                                            <li><a href="/AnswerBook/Licenses.aspx">Licenses</a></li>
+                                            <li><a href="/AnswerBook/Liens.aspx">Liens</a></li>
+                                        </ul>
+                                        <div class="subMenuTitle sm2">
+                                            M
+                                        </div>
+                                        <ul class="subMenuBody">
+                                            <li><a href="/AnswerBook/Maps.aspx">Maps</a></li>
+                                            <li><a href="/AnswerBook/MentalHealth.aspx">Mental Health</a></li>
+                                            <li><a href="/AnswerBook/MobileHomes.aspx">Mobile Homes</a></li>
+                                        </ul>
+                                        <div class="subMenuTitle sm2">
+                                            N
+                                        </div>
+                                        <ul class="subMenuBody">
+                                            <li><a href="/AnswerBook/Noise.aspx">Noise Complaints</a></li>
+                                        </ul>
+                                        <div class="subMenuTitle sm2">
+                                            P
+                                        </div>
+                                        <ul class="subMenuBody">
+                                            <li><a href="/AnswerBook/Pardons.aspx">Pardons</a></li>
+                                            <li><a href="/AnswerBook/ParksRec.aspx">Parks and Recreation</a></li>
+                                            <li><a href="/AnswerBook/Payments.aspx">Payments</a></li>
+                                            <li><a href="/AnswerBook/Permits.aspx">Permits</a></li>
+                                            <li>
+                                                <div class="moreMenu">
+                                                    <ul>
+                                                        <li><a href="/VoterRegistration/">Polling Locations (Election)</a></li>
+                                                        <li><a href="/AnswerBook/Potholes.aspx">PotHoles</a></li>
+                                                        <li><a href="/AnswerBook/Pregnancy.aspx">PregnancyTesting</a></li>
+                                                        <li><a href="/AnswerBook/ProbationParole.aspx">Probation and Parole</a></li>
+                                                        <li><a href="/AnswerBook/PropAddresses.aspx">Property Addresses</a></li>
+                                                        <li><a href="/AnswerBook/PropClass.aspx">Property Classification</a></li>
+                                                        <li><a href="/AnswerBook/PropOwner.aspx">Property Ownership</a></li>
+                                                        <li><a href="/AnswerBook/PropSurvey.aspx">Property Survey</a></li>
+                                                        <li><a href="/AnswerBook/PropValue.aspx">Property Value</a></li>
+                                                        <li><a href="/AnswerBook/PSE.aspx">Public Service Employment</a></li>
+                                                        <li><a href="/AnswerBook/Purchasing.aspx">Procurement</a></li>
+                                                    </ul>
+                                                </div>
+                                            </li>
+                                            <li><a class="showMoreMenu">. . .</a></li>
+                                        </ul>
+                                        <div class="subMenuTitle sm2">
+                                            R
+                                        </div>
+                                        <ul class="subMenuBody">
+                                            <li><a href="/AnswerBook/Railroad.aspx">Railroad Crossings</a></li>
+                                            <li><a href="/AnswerBook/Recycling.aspx">Recycling Programs</a></li>
+                                            <li><a href="/AnswerBook/Restraining.aspx">Restraining Order</a></li>
+                                            <li><a href="/AnswerBook/RestrictiveCovenant.aspx">Restrictive Covenants</a></li>
+                                            <li><a href="/AnswerBook/RoadMaintenanceFee.aspx">Road Maintenance Fee</a></li>
+                                        </ul>
+
+                                    </div>
+                                    <div class="subMenuColumn fourCol">
+                                        <div class="subMenuTitle sm2">
+                                            S
+                                        </div>
+                                        <ul class="subMenuBody">
+                                            <li><a href="/AnswerBook/Sediment.aspx">Sediment Control</a></li>
+                                            <li><a href="/AnswerBook/Septic.aspx">Septic Tanks</a></li>
+                                            <li><a href="/AnswerBook/setback.aspx">Setback (Property)</a></li>
+                                            <li><a href="/AnswerBook/Sewer.aspx">Sewer</a></li>
+                                            <li>
+                                                <div class="moreMenu">
+                                                    <ul>
+                                                        <li><a href="/AnswerBook/Sidewalks.aspx">Sidewalks</a></li>
+                                                        <li><a href="/AnswerBook/Signs.aspx">Signs</a></li>
+
+                                                        <li><a href="/AnswerBook/Snow.aspx">Snow and Ice Control</a></li>
+                                                        <li><a href="/AnswerBook/SolidWaste.aspx">Solid Waste Disposal</a></li>
+                                                        <li><a href="/AnswerBook/SpecialTaxDistricts.aspx">Special Tax Districts</a></li>
+                                                        <li><a href="/AnswerBook/streams.aspx">Streams</a></li>
+                                                        <li><a href="/AnswerBook/streets.aspx">Streets</a></li>
+                                                        <li><a href="/Procurement/surplus.aspx">Surplus Property</a></li>
+                                                    </ul>
+                                                </div>
+                                            </li>
+                                            <li><a class="showMoreMenu">. . .</a></li>
+                                        </ul>
+                                        <div class="subMenuTitle sm2">
+                                            T
+                                        </div>
+                                        <ul class="subMenuBody">
+                                            <li><a href="/AnswerBook/taxes.aspx">Taxes</a></li>
+                                            <li><a href="/AnswerBook/tenants.aspx">Tenants</a></li>
+                                            <li><a href="/AnswerBook/titles.aspx">Titles</a></li>
+                                            <li><a href="/AnswerBook/traffic.aspx">Traffic Control</a></li>
+                                            <li>
+                                                <div class="moreMenu">
+                                                    <ul>
+                                                        <li><a href="/AnswerBook/trees.aspx">Trees</a></li>
+
+                                                        <li><a href="/AnswerBook/HearingImpaired.aspx">Telecommunication Devices for the Deaf (TDD)</a></li>
+                                                    </ul>
+                                                </div>
+                                            </li>
+                                            <li><a class="showMoreMenu">. . .</a></li>
+                                        </ul>
+                                        <div class="subMenuTitle sm2">
+                                            U
+                                        </div>
+                                        <ul class="subMenuBody">
+                                            <li><a href="/AnswerBook/utilities.aspx">Utilities</a></li>
+                                        </ul>
+                                        <div class="subMenuTitle sm2">
+                                            V
+                                        </div>
+                                        <ul class="subMenuBody">
+                                            <li><a href="/AnswerBook/VA.aspx">Veteran Affairs</a></li>
+                                            <li><a href="/AnswerBook/voting.aspx">Voting</a></li>
+                                        </ul>
+                                        <div class="subMenuTitle sm2">
+                                            W
+                                        </div>
+                                        <ul class="subMenuBody">
+                                            <li><a href="/AnswerBook/weeds.aspx">Weeds</a></li>
+                                            <li><a href="/AnswerBook/wills.aspx">Wills</a></li>
+                                            <li><a href="/AnswerBook/workercomp.aspx">Worker's Compensation</a></li>
+                                            <li><a href="/AnswerBook/WorkforceDevelopment.aspx">Workforce Development</a></li>
+                                        </ul>
+                                        <div class="subMenuTitle sm2">
+                                            Z
+                                        </div>
+                                        <ul class="subMenuBody">
+                                            <li><a href="/AnswerBook/zoning.aspx">Zoning</a></li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                        </li>
+                        <li class="mobileOnly" style="margin-bottom: 150px;">
+                            <div class="mLink" onclick="SearchDialog();">
+                                <span class="mImg icon-search ms2" style="margin-left: 1px; margin-right: 14px !important;"></span>Search
+                                <!---->
+                                <span class="icon-arrow-right2 ms2btn" style="color: #99c745; display: none;"></span>
+                            </div>
+                        </li>
+                        <li class="mSearch">
+                            <div class="icon-search mLink" title="Search GreenvilleCounty.org" onclick="SearchDialog();"></div>
+                        </li>
+                    </ul>
+                </nav>
+            </div>
+            <div class="arrow-left"></div>
+            <div class="searchContainer">
+                <div class="searchTitle">Search GreenvilleCounty.org:</div>
+                <div class="searchBox">
+                    <span class="icon-search"></span>
+                    
+                </div>
+                <div class="exampleText">i.e. "Pay my taxes", "Parks & Recreation", "Marriage Licenses", etc.</div>
+                <div class="landingBtn searchBtn">
+                    <div onclick="siteSearch(document.getElementById('searchTextBox').value);">Search</div>
+                </div>
+            </div>
+            <div class="videoFrame">
+                <video controls class="videoPlayer" width="1040" height="600" src="" autoplay="autoplay" style="width: 100%;"></video>
+                <br />
+                <div class="videoArchivesLink"><a href="/apps/VideoArchive/"><span class="icon-video-camera"></span>&nbsp;&nbsp;Go to Video Archives</a></div>
+            </div>
+        </div>
+    </div>
+
+<div class="aspNetHidden">
+
+</div>
+
+<div class="aspNetHidden">
+
+	
+</div>
+    <div class="fullScreenOverlay"></div>
+    <div class="mainBodyContent">
+        <div class="head1">
+            <div class="head1Top">Procurement Services</div>
+            
+    <div class="head1Bottom">A Division of General Services</div>
+
+        </div>
+        <div class="pageHeaderImage">
+        </div>
+        <div class="wideContent">
+            <div class="threeColLeft">
+                <div class="sidebar">
+                    <div class="sidebarHead">
+                        <div>
+                            <div class="icon-link deptLinks"></div>
+                            DEPARTMENT MENU<span class="icon-circle-down deptLinksBtn"></span>
+                        </div>
+                    </div>
+                    <ul class="DepartmentLinks">
+                        <li><a href="/Procurement/Default.aspx">Home</a></li>
+<li><a href="https://secure.procurenow.com/portal/greenvillecounty?status=all" target="_blank">Online Procurement Portal</a></li>
+<li><a href="/Procurement/ItemsOfInterest.aspx">Items of Interest</a></li>
+
+
+                    </ul>
+                </div>
+            </div>
+            
+
+    <div class="threeColMiddle">
+        
+        <div class="head2">About us</div>
+        <p>
+            The County of Greenville operates a centralized procurement system administered by the County's Procurement Services Division. Our 
+				mission in the Procurement Services Division is to procure supplies, equipment, materials, and services in a timely, efficient, and 
+				effective manner, and in compliance with applicable laws, regulations, and County policies.
+        </p>
+
+
+
+        <div class="head2">Online Procurement Portal</div>
+        <p>We have partnered with OpenGov for our online portal that will allow interested parties to:
+            <ul>
+                <li>Register to respond to solicitations</li>
+                <li>View current solicitations and the corresponding closing dates for each</li>
+                <li>Follow updates to existing solicitations</li>
+            </ul>
+        </p>
+
+        <p><strong>To Register and Get Started:</strong><br />
+           <a href="https://secure.procurenow.com/signup" target="_blank">Click here</a> and sign up with OpenGov Procurement. You’ll receive an email to activate your account.<br />
+          For more information about how to register, see our <a href="http://help.procurenow.com/en/articles/2482165-vendor-registration" target="_blank">help file</a>.
+        </p>
+
+        <p><strong>To View Current Solicitations:</strong><br />
+           <a href="https://secure.procurenow.com/portal/greenvillecounty?status=all" target="_blank">Click here</a> to go to our online solicitations portal.
+        </p>
+
+
+        <br />
+
+
+
+        <div class="head2"><a href="/apps/procurement/OutsideAgencySolicitations.aspx">Outside Agency Solicitations</a></div>
+        <br />
+
+        <div class="head2"><a href="/apps/procurement/ProcurementSolicitations.aspx">Procurement Notices</a></div>
+        <br />
+
+
+        <div class="head2">Greenville County Procurement Ordinance 3704</div>
+        <div class="head3">
+            Intent; Policy.<br>
+            Legislative Intent.
+        </div>
+        <p>
+            It is the intent of the County Council that the primary concern of county government be the effective provision of services to 
+				the citizens of the County in a competitive, efficient and economical way, and that all purchases of goods and services needed 
+				to provide these services be conducted with primary concern for the efficient and economical use of revenues provided by those citizens.
+        </p>
+
+
+        <p><a href="pdf/ProcurementOrdinance.pdf" target="_blank">Click here</a> to view Procurement Ordinance.</p>
+
+
+        
+
+
+        <div class="head2">Greenville County - Surplus Property</div>
+        <p>
+            Greenville County surplus property is available for purchase by the general public 
+				through online auction at GovDeals.
+        </p>
+
+        <p><a href="Surplus.aspx">Click here</a> for more information.</p>
+
+
+
+        <div class="head2">Goals and Responsibilities</div>
+        <p>The Procurement Services Division's main goals and responsibilities are as follows:</p>
+        <ul>
+            <li>Ensure that the County receives the best value obtainable for each tax dollar spent using the highest technological system available to the County</li>
+            <li>Promote free, open competition and equal opportunity for all vendors who seek to "Do Business with the County"</li>
+            <li>Ensure that small, disadvantaged, woman-owned, and minority-owned businesses have maximum opportunity to participate in County contracts</li>
+            <li>Monitor vendor performance to ensure reliability</li>
+            <li>Keep abreast of current developments in the field of purchasing, including prices, market conditions, and new products</li>
+        </ul>
+    </div>
+    <div class="threeColRight">
+        <div class="sidebar">
+            <div class="sidebarHead">
+                Contact Information
+            </div>
+            <p>
+                <span class="icon-location"></span>Greenville County Square<br />
+                
+                <span class="iconSpacer"></span>Suite N-2400<br />
+                <span class="iconSpacer"></span>301 University Ridge<br />
+                <span class="iconSpacer"></span>Greenville, SC 29601<br />
+                <br />
+                <span class="icon-phone"></span>864.467.7200<br />
+                <br />
+                <span class="icon-mail2"></span><a href="mailto:rbrewer@greenvillecounty.org">Procurement Services Division</a><br />
+                <br />
+                <span class="icon-compass2" style="margin-right: 5px;"></span><a href="Directions.aspx">Driving Directions</a>
+            </p>
+        </div>
+        <div class="sidebar">
+            <div class="sidebarHead">
+                Applications & Forms
+            </div>
+            <p>
+                <ul>
+                    
+                       
+                        <li><a target="_blank" href="/procurement/documents/W9.pdf">W9 Form</a></li>
+                       
+
+                    </ul>
+
+                    <li><a href="https://selfservice.greenvillecounty.org/vss/" target="_blank">MUNIS Vendor Self Service</a></li>
+                    
+
+                </ul>
+            </p>
+        </div>
+    </div>
+
+
+        </div>
+        <br style="clear: both;" />
+        <br />
+    </div>
+    
+</form>
+    
+
+<a class="BackToTop" href="#top">
+    <div class="icon-ctrl"></div>
+    <div class="btt">Top</div>
+</a>
+
+<div class="footer" style="">
+    <div class="fImageContainer">
+    </div>
+    <table>
+        <tr>
+            <td>
+                <div class="fHeader">Quick Links</div>
+                <div class="fList">
+                    <a href="/BusinessHours.aspx">Business Hours & Directions</a>
+                    <a href="/GCCalendars.aspx">Calendars</a>
+                    <a href="/OrdinancesMinutes.aspx">County Ordinances & Minutes</a>
+                    <a href="/HolidaySchedule.aspx">Holiday Schedule</a>
+                    <a href="https://www.gcgis.org/" target="_blank">GIS Information</a>
+                </div>
+                <div class="fHeader">How Do I?</div>
+                <div class="fList">
+                    <a href="/AnswerBook/Taxes.aspx">Pay My Taxes</a>
+                    <a href="https://app.greenvillecounty.org/inmate_search.htm">Find Inmate Records</a>
+                    <a href="javascript:popUp('https://www.gcgis.org/apps/voterinfo','AddressWindow')">Find Elected Officials</a>
+                    <a href="/AnswerBook/Licenses.aspx">Apply for a Marriage License</a>
+                    <a href="/AnswerBook/Voting.aspx">Register to Vote</a>
+                    <a href="/HowDoI.aspx">more...</a>
+                </div>
+            </td>
+            <td>
+                <div class="fHeader">Popular Services</div>
+                <div class="fList">
+                    <a href="https://www.greenvillecounty.org/apps/UnclaimedChecks/">Unclaimed Checks</a>
+                    <a href="/ROD">Register of Deeds</a>
+                    <a href="http://greenvillerec.com/" target="_blank">Parks & Recreation</a>
+                    <a href="/RealProperty/">Real Property</a>
+                    <a href="/Procurement/">Procurement Services</a>
+                    <a href="/apps/VideoArchive">Video Archives</a>
+                    <a href="/HumanResources/Jobs.aspx">Careers</a>
+                </div>
+                <div class="fHeader">County Property Sales</div>
+                <div class="fList">
+                    <a href="https://mie.greenvillejournal.com/" target="_blank">Foreclosure Sales</a>
+                    <a href="/Procurement/Surplus.aspx">Surplus Property</a>
+                    <a href="http://www.greenvillecounty.org/appsAS400/Taxsale/">Tax Sale and Date</a>
+                </div>
+            </td>
+            <td>
+                <div class="fHeader">County Employees</div>
+                <div class="fList">
+                    <a href="/EmailRedirect.aspx" target="_blank">Email</a>
+                    <a href="http://greenvillecounty.org/appsas400/propmgmt/" target="_blank">Property Management</a>
+                    <a href="https://app.greenvillecounty.org/timecards.html" target="_blank">Time Cards</a>
+                    <a href="https://app.greenvillecounty.org/selfservice.html" target="_blank">Self Service</a>
+                    <a href="https://selfservice.greenvillecounty.org/mss/" target="_blank">MUNIS Self Services</a>
+                </div>
+            </td>
+            <td class="Social">
+                <div class="fHeader">Follow Us</div>
+                <div style="margin-left: 10px; margin-top: 2px;">
+                    <a href="https://www.facebook.com/GreenvilleCounty" target="_blank" title="Facebook"><span class="icon-facebook2 fSMicon"></span></a>
+                    <a href="https://twitter.com/gvlcounty" target="_blank" title="Twitter"><span class="icon-twitter fSMicon"></span></a>
+                    <a href="https://www.instagram.com/greenvillecounty/" target="_blank" title="Instagram"><span class="icon-instagram2 fSMicon"></span></a>
+                    <a href="https://www.youtube.com/user/GreenvilleCountySC" target="_blank" title="YouTube"><span class="icon-youtube3 fSMicon"></span></a>
+                    <a href="https://www.google.com/maps/place/Greenville+County+Square/@34.841076,-82.4044831,17z/data=!4m5!3m4!1s0x88583032476c408d:0x763cbf95aa6f6971!8m2!3d34.8417263!4d-82.4025694" target="_blank" title="Location"><span class="icon-location fSMicon"></span></a>
+                </div>
+                <div class="fHeader">Search Site</div>
+                <div class="searchBox">
+                    <span class="icon-search"></span>
+                    
+                </div>
+                <div class="searchGoBtn"><span class="icon-arrow-right"></span></div>
+
+            </td>
+        </tr>
+        <tr>
+
+            <td colspan="4" class="fLinks">
+                <hr />
+                <div class="bottomLinks">
+                    <a href="/Default.aspx">County Home</a><span>|</span>
+                    <a href="/AnswerBook/Browser.aspx">Browser Information</a><span>|</span>
+                    <a href="/LegalNotice.aspx">Legal Notice</a><span>|</span>
+                    <a href="/PrivacyStatement.aspx">Privacy Statement</a><span>|</span>
+                    <a href="mailto:webmaster@greenvillecounty.org">Technical Issues</a><span>|</span>
+                    <a href="mailto:gis@greenvillecounty.org">GIS Contact</a>
+                </div>
+                <div class="copyright">
+                    &copy; 
+            
+                    www.greenvillecounty.org&nbsp;<br class="mobilePhOnly" />
+                    &bull;&nbsp;All rights reserved 
+
+                </div>
+            </td>
+        </tr>
+    </table>
+</div>
+
+
+</body>
+
+
+</html>

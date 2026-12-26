@@ -1,0 +1,674 @@
+{
+ "metro": "Fresno",
+ "read_date": "2026-12-26",
+ "federal_and_state": [
+  {
+   "layer": "Federal",
+   "covers": "No quotes needed",
+   "rule": "$15,000 or less. An agency may certify its own limit up to $50,000 each year, in writing, if it meets the rule's conditions and state or local law allows it.",
+   "citation": "2 CFR 200.320(a)(1); amount from FAR 2.101, effective October 1, 2025",
+   "link": "https://www.law.cornell.edu/cfr/text/2/200.320"
+  },
+  {
+   "layer": "Federal",
+   "covers": "Quotes",
+   "rule": "Above $15,000 to $350,000: price or rate quotes from an adequate number of qualified sources",
+   "citation": "2 CFR 200.320(a)(2); amount from FAR 2.101",
+   "link": "https://www.federalregister.gov/documents/2025/08/27/2025-16412/"
+  },
+  {
+   "layer": "Federal",
+   "covers": "Formal",
+   "rule": "Above $350,000: public notice and formal competition",
+   "citation": "2 CFR 200.320(b)",
+   "link": "https://www.law.cornell.edu/cfr/text/2/200.320"
+  },
+  {
+   "layer": "Federal",
+   "covers": "Contracts already in place",
+   "rule": "Agencies are encouraged to use intergovernmental and inter-entity agreements, and documented use of them meets the federal competition rules",
+   "citation": "2 CFR 200.318(e)",
+   "link": "https://www.law.cornell.edu/cfr/text/2/200.318"
+  },
+  {
+   "layer": "Federal",
+   "covers": "When it applies",
+   "rule": "Only when the purchase uses federal grant money, including money passed through a state. The agency follows its own written rules and the federal ones, so the stricter line decides.",
+   "citation": "2 CFR 200.318(a)",
+   "link": "https://www.law.cornell.edu/cfr/text/2/200.318"
+  },
+  {
+   "layer": "California",
+   "covers": "Cities",
+   "rule": "No state dollar limit for goods and services. Local policy decides.",
+   "citation": "Rules page, researched November 13, 2026",
+   "link": "https://agora.ethoslabs.us/rules/ca"
+  },
+  {
+   "layer": "California",
+   "covers": "Counties",
+   "rule": "No state dollar limit for supplies. The county ordinance governs. A purchasing agent may contract for services up to $200,000 a year per contractor in counties of 200,000 people or more.",
+   "citation": "Gov. Code 25502, 25502.5, 54202; read December 26, 2026",
+   "link": "https://agora.ethoslabs.us/rules/ca"
+  },
+  {
+   "layer": "California",
+   "covers": "School districts",
+   "rule": "Bids are required above $119,100 for goods, repairs and non-construction services through December 31, 2026. The limit rises to $123,500 on January 1, 2027.",
+   "citation": "Pub. Contract Code 20111(a); state letter of December 3, 2026",
+   "link": "https://www.cde.ca.gov/fg/ac/co/bidthreshold2026.asp"
+  },
+  {
+   "layer": "California",
+   "covers": "School districts",
+   "rule": "Bids are required above $15,000 for building work. This limit is not adjusted.",
+   "citation": "Pub. Contract Code 20111(b); state letter of December 3, 2026",
+   "link": "https://www.cde.ca.gov/fg/ac/co/bidthreshold2026.asp"
+  },
+  {
+   "layer": "California",
+   "covers": "Cities, counties and schools",
+   "rule": "State contracts may be used without another bid.",
+   "citation": "Pub. Contract Code 10298, 10299; read December 26, 2026",
+   "link": "https://agora.ethoslabs.us/rules/ca"
+  },
+  {
+   "layer": "California",
+   "covers": "School districts",
+   "rule": "A board may buy goods from another public agency's contract on the same terms if it finds that is in the district's best interest. Services and construction are not covered.",
+   "citation": "Pub. Contract Code 20118; read December 26, 2026",
+   "link": "https://agora.ethoslabs.us/rules/ca"
+  },
+  {
+   "layer": "California",
+   "covers": "County hospitals",
+   "rule": "A county purchasing agent may buy medical supplies, equipment and professional services for a county hospital without bids if the budget includes the money.",
+   "citation": "Pub. Contract Code 20131(c); read December 26, 2026",
+   "link": "https://agora.ethoslabs.us/rules/ca"
+  },
+  {
+   "layer": "California",
+   "covers": "Community college districts",
+   "rule": "A separate section sets a bid limit that is adjusted each year. The 2027 figure was not yet announced on December 11, 2026.",
+   "citation": "Pub. Contract Code 20651(a); Lozano Smith notice, December 11, 2026",
+   "link": "https://www.lozanosmith.com/news-clientnewsbriefdetail.php?news_id=3531"
+  },
+  {
+   "layer": "California",
+   "covers": "To check in the state record",
+   "rule": "The rules page shows only the 2026 school limit of $119,100 and says the 2027 figure was not read. The state education department's letter of December 3, 2026 sets $123,500 from January 1, 2027.",
+   "citation": "Read December 26, 2026",
+   "link": "https://agora.ethoslabs.us/rules/ca"
+  },
+  {
+   "layer": "California",
+   "covers": "To check in the state record",
+   "rule": "The current inflation-adjusted figure for service contracts in counties under 200,000 people was not found.",
+   "citation": "Read December 26, 2026",
+   "link": "https://agora.ethoslabs.us/rules/ca"
+  },
+  {
+   "layer": "California",
+   "covers": "To check in the state record",
+   "rule": "No state law that lets cities or counties use another government's contract was found on the rules page. Their authority rests on local ordinance.",
+   "citation": "Read December 26, 2026",
+   "link": "https://agora.ethoslabs.us/rules/ca"
+  }
+ ],
+ "agencies": [
+  {
+   "metro": "Fresno",
+   "agency": "City of Fresno",
+   "type": "city",
+   "county": "Fresno",
+   "completeness": "Complete",
+   "contracts_it_can_use": "Cooperative and piggyback buys need the Purchasing Manager's approval first. Above the Formal Bid Limit they also need Council approval.",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": 5000,
+   "no_quote_rule": "One-time purchases under $5,000 can be made directly by departments.",
+   "quote_rule": "Above $5,000 and below $50,000: three written quotes. Informal bids run from there up to the Formal Bid Limit. Open purchase orders go up to $10,000, one per vendor per fiscal year.",
+   "formal_bid_starts_at": 172000,
+   "formal_rule": "Goods, supplies, equipment and public works over $172,000 need a formal bid. That is the August 2024 figure, and the city resets it each July. Services: the July 2025 handbook asks for a formal RFP above $50,000, while the August 2024 guide says above $100,000.",
+   "elected_or_board_approval_above": 100000,
+   "who_approves": "The City Council approves service contracts over $100,000, and awards goods and public works above the Formal Bid Limit. Purchasing awards informal bids.",
+   "exceptions": "Sole source above the Formal Bid Limit needs a resolution and Council approval.",
+   "local_preference": "A 5 percent bid preference for local businesses, capped at $75,000. Local means an office within 25 miles of City Hall or in Fresno County. It does not apply to contracts paid with federal or state money.",
+   "local_document_on_federal_money": "The handbook says it does not describe the process for buys with federal or other special funding. The local preference is off for federal money.",
+   "state_rule": "California sets no dollar limit for city goods and services. The city's own purchasing code decides quotes and bids. Cities, counties and schools may buy from state contracts without its own bid (Public Contract Code 10298 and 10299).",
+   "which_rule_decides_local_money": "Local rule: formal at about $172,000. California sets no dollar limit for city goods and services. The city's own code decides.",
+   "with_federal_grant_money": "Quotes above $5,000: the local rule is stricter than the federal $15,000. Formal at about $172,000: stricter than the federal $350,000.",
+   "document_title": "Purchasing Handbook, FY 2026",
+   "document_number": "",
+   "effective_or_revision_date": "2025-07",
+   "source_link": "https://www.fresno.gov/wp-content/uploads/2025/08/Purchasing-Handbook-FY26-10w955.pdf",
+   "read_date": "2026-12-26",
+   "pages_cited": "31, 33, 56, 45, 9, 7",
+   "not_confirmed": [
+    "formal bid limit as reset in July 2025 and July 2026"
+   ],
+   "notes": "The $100,000 Council line is for services only. The $172,000 formal limit is from the August 2024 How to Do Business guide; the figures set in July 2025 and July 2026 were not found, so check the current one with the city. Other source: Administrative Order 3-1, revised 2024-04-30.",
+   "document_has_personal_details": false,
+   "exact_quotes": [
+    {
+     "topic": "No-quote limit",
+     "section": "",
+     "page": "31",
+     "text": "One-time purchases under $5,000 may be made directly by departments using good business judgment.",
+     "link": "https://www.fresno.gov/wp-content/uploads/2025/08/Purchasing-Handbook-FY26-10w955.pdf"
+    },
+    {
+     "topic": "Quotes",
+     "section": "",
+     "page": "33",
+     "text": "Three quotes must be obtained, not just requested.",
+     "link": "https://www.fresno.gov/wp-content/uploads/2025/08/Purchasing-Handbook-FY26-10w955.pdf"
+    },
+    {
+     "topic": "Formal bid",
+     "section": "Attachment",
+     "page": "",
+     "text": "Formal Bid or Formal Requirements Contract",
+     "link": "https://www.fresno.gov/wp-content/uploads/2024/05/AO-3-1-Citywide-Purchasing-Policy.pdf"
+    },
+    {
+     "topic": "Who approves",
+     "section": "",
+     "page": "56",
+     "text": "All contracts for services exceeding $100,000 must be approved by the City Council",
+     "link": "https://www.fresno.gov/wp-content/uploads/2025/08/Purchasing-Handbook-FY26-10w955.pdf"
+    },
+    {
+     "topic": "Co-ops and other governments' contracts",
+     "section": "",
+     "page": "45",
+     "text": "must be reviewed and approved by the Purchasing Manager prior to",
+     "link": "https://www.fresno.gov/wp-content/uploads/2025/08/Purchasing-Handbook-FY26-10w955.pdf"
+    },
+    {
+     "topic": "Formal bid",
+     "section": "Solicitation Types",
+     "page": "9",
+     "text": "Formal = greater than $172,000*",
+     "link": "https://www.fresno.gov/wp-content/uploads/2024/08/How-to-do-business-with-the-City-of-Fresno_080124-10w80.pdf"
+    },
+    {
+     "topic": "Local preference",
+     "section": "",
+     "page": "7",
+     "text": "the cap for local preference is $75,000",
+     "link": "https://www.fresno.gov/wp-content/uploads/2024/08/How-to-do-business-with-the-City-of-Fresno_080124-10w80.pdf"
+    },
+    {
+     "topic": "Local preference",
+     "section": "",
+     "page": "7",
+     "text": "Except for those contracts funded by the federal or state government",
+     "link": "https://www.fresno.gov/wp-content/uploads/2024/08/How-to-do-business-with-the-City-of-Fresno_080124-10w80.pdf"
+    }
+   ],
+   "save_by_hand": []
+  },
+  {
+   "metro": "Fresno",
+   "agency": "City of Clovis",
+   "type": "city",
+   "county": "Fresno",
+   "completeness": "Rules not found",
+   "contracts_it_can_use": "Not found",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": null,
+   "no_quote_rule": "Not found",
+   "quote_rule": "Not found",
+   "formal_bid_starts_at": null,
+   "formal_rule": "Not found",
+   "elected_or_board_approval_above": null,
+   "who_approves": "Not found",
+   "exceptions": "Not found",
+   "local_preference": "Not found",
+   "local_document_on_federal_money": "Not found",
+   "state_rule": "California sets no dollar limit for city goods and services. The city's own purchasing code decides quotes and bids. Cities, counties and schools may buy from state contracts without its own bid (Public Contract Code 10298 and 10299).",
+   "which_rule_decides_local_money": "Not settled: the local formal limit was not found, and it is the rule that decides.",
+   "with_federal_grant_money": "Can't be worked out until the local limits are found. Federal lines: quotes above $15,000, formal above $350,000.",
+   "document_title": "Purchasing Manual and Procedures, not read",
+   "document_number": "",
+   "effective_or_revision_date": "2025-01-01",
+   "source_link": "https://www.clovisca.gov/Images/Services/Purchasing/Purchasing-Manual-January-1-2025.pdf?t=202507181313040",
+   "read_date": "2026-12-26",
+   "pages_cited": "",
+   "not_confirmed": [
+    "no-quote limit",
+    "quote rules",
+    "formal bid limit",
+    "who approves",
+    "co-op rules"
+   ],
+   "notes": "No limit read. The city purchasing page was read and has no dollar limits. It links a January 2025 manual, which sits on a host that bars automated readers. The purchasing ordinance is on a code site that has to be opened by hand.",
+   "document_has_personal_details": false,
+   "exact_quotes": [],
+   "save_by_hand": [
+    {
+     "link": "https://www.clovisca.gov/Images/Services/Purchasing/Purchasing-Manual-January-1-2025.pdf?t=202507181313040",
+     "reason": "the file sits on a host whose robots.txt bars all automated readers; open it in your own browser"
+    },
+    {
+     "link": "https://www.codepublishing.com/CA/Clovis/#!/Clovis02/Clovis0207.html",
+     "reason": "code site is not opened by our tools"
+    }
+   ]
+  },
+  {
+   "metro": "Fresno",
+   "agency": "Fresno County",
+   "type": "county",
+   "county": "Fresno",
+   "completeness": "Rules not found",
+   "contracts_it_can_use": "Not found",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": null,
+   "no_quote_rule": "Not found",
+   "quote_rule": "Not found",
+   "formal_bid_starts_at": null,
+   "formal_rule": "Not found",
+   "elected_or_board_approval_above": null,
+   "who_approves": "Not found",
+   "exceptions": "Not found",
+   "local_preference": "Not found",
+   "local_document_on_federal_money": "Not found",
+   "state_rule": "California sets no dollar limit for county supplies. The county ordinance decides. Large counties may let the purchasing agent sign service contracts up to $200,000 a year per contractor. Cities, counties and schools may buy from state contracts without its own bid (Public Contract Code 10298 and 10299).",
+   "which_rule_decides_local_money": "Not settled: the local formal limit was not found, and it is the rule that decides.",
+   "with_federal_grant_money": "Can't be worked out until the local limits are found. Federal lines: quotes above $15,000, formal above $350,000.",
+   "document_title": "County bid process page, not read",
+   "document_number": "",
+   "effective_or_revision_date": "",
+   "source_link": "https://www.fresnocountyca.gov/Resources/County-Bid-Process",
+   "read_date": "2026-12-26",
+   "pages_cited": "",
+   "not_confirmed": [
+    "no-quote limit",
+    "quote rules",
+    "formal bid limit",
+    "who approves",
+    "co-op rules"
+   ],
+   "notes": "No limit read. The county's site could not be reached on two tries. Two searches found no purchasing manual.",
+   "document_has_personal_details": false,
+   "exact_quotes": [],
+   "save_by_hand": [
+    {
+     "link": "https://www.fresnocountyca.gov/Resources/County-Bid-Process",
+     "reason": "Site's robots.txt could not be reached, tried twice; open it in your own browser"
+    },
+    {
+     "link": "https://www.fresnocountyca.gov/Departments/Internal-Services-Department/Purchasing-Services/Local-Vendor-DVBE-Preferences",
+     "reason": "Site's robots.txt could not be reached, tried twice; open it in your own browser"
+    },
+    {
+     "link": "https://www.fresnocountyca.gov/Departments/General-Services-Department/Purchasing-Services",
+     "reason": "Site's robots.txt could not be reached, tried twice; open it in your own browser"
+    },
+    {
+     "link": "https://www.fresnocountyca.gov/files/sharedassets/county/internal-services/purchasing-files/ethical-considerations-policy.pdf",
+     "reason": "Site's robots.txt could not be reached, tried twice; open it in your own browser"
+    }
+   ]
+  },
+  {
+   "metro": "Fresno",
+   "agency": "Madera County",
+   "type": "county",
+   "county": "Madera",
+   "completeness": "Rules not found",
+   "contracts_it_can_use": "Not found",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": null,
+   "no_quote_rule": "Not found",
+   "quote_rule": "Not found",
+   "formal_bid_starts_at": null,
+   "formal_rule": "Not found",
+   "elected_or_board_approval_above": null,
+   "who_approves": "Not found",
+   "exceptions": "Not found",
+   "local_preference": "Not found",
+   "local_document_on_federal_money": "Not found",
+   "state_rule": "California sets no dollar limit for county supplies. The county ordinance decides. Large counties may let the purchasing agent sign service contracts up to $200,000 a year per contractor. Cities, counties and schools may buy from state contracts without its own bid (Public Contract Code 10298 and 10299).",
+   "which_rule_decides_local_money": "Not settled: the local formal limit was not found, and it is the rule that decides.",
+   "with_federal_grant_money": "Can't be worked out until the local limits are found. Federal lines: quotes above $15,000, formal above $350,000.",
+   "document_title": "Purchasing page",
+   "document_number": "",
+   "effective_or_revision_date": "",
+   "source_link": "https://www.maderacounty.com/government/administrative-management/purchasing",
+   "read_date": "2026-12-26",
+   "pages_cited": "",
+   "not_confirmed": [
+    "no-quote limit",
+    "quote rules",
+    "formal bid limit",
+    "who approves",
+    "co-op rules"
+   ],
+   "notes": "The purchasing page was read. It gives no quote or bid limits and links no policy. It only says the office issues Purchasing Agent agreements for personal services under $50,000 in total. Three county PDFs came up in a purchasing search but were not opened because the hourly page-reading limit was hit.",
+   "document_has_personal_details": false,
+   "exact_quotes": [
+    {
+     "topic": "Who approves",
+     "section": "",
+     "page": "",
+     "text": "issuance of Purchasing Agent Agreement which contract for personal services under $50,000 in total value",
+     "link": "https://www.maderacounty.com/government/administrative-management/purchasing"
+    }
+   ],
+   "save_by_hand": []
+  },
+  {
+   "metro": "Fresno",
+   "agency": "Fresno Unified School District",
+   "type": "school district",
+   "county": "Fresno",
+   "completeness": "Rules not found",
+   "contracts_it_can_use": "Not found",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": null,
+   "no_quote_rule": "Not found",
+   "quote_rule": "Not found",
+   "formal_bid_starts_at": null,
+   "formal_rule": "Not found",
+   "elected_or_board_approval_above": null,
+   "who_approves": "Not found",
+   "exceptions": "Not found",
+   "local_preference": "Not found",
+   "local_document_on_federal_money": "Not found",
+   "state_rule": "Bids are required above $119,100 for goods and non-construction services in 2026, and above $123,500 from January 1, 2027. State law sets no quote tier. A board may use another public agency's contract for goods (Public Contract Code 20118), and may use state contracts.",
+   "which_rule_decides_local_money": "Not settled: the local formal limit was not found. State law sets the line at $119,100, and the agency may be stricter.",
+   "with_federal_grant_money": "Can't be worked out until the local limits are found. Federal lines: quotes above $15,000, formal above $350,000.",
+   "document_title": "Bid limits page, not read",
+   "document_number": "",
+   "effective_or_revision_date": "",
+   "source_link": "https://purchasing.fresnounified.org/bid-limits/",
+   "read_date": "2026-12-26",
+   "pages_cited": "",
+   "not_confirmed": [
+    "no-quote limit",
+    "quote rules",
+    "formal bid limit",
+    "who approves",
+    "co-op rules"
+   ],
+   "notes": "No limit read. The bid limits page and the vendor manual were both tried and now send visitors to the district's general departments page.",
+   "document_has_personal_details": false,
+   "exact_quotes": [],
+   "save_by_hand": [
+    {
+     "link": "https://purchasing.fresnounified.org/bid-limits/",
+     "reason": "Link now sends visitors to the district's departments page; find it from there"
+    },
+    {
+     "link": "https://purchasing.fresnounified.org/wp-content/uploads/How-to-do-business-Manual.pdf",
+     "reason": "Link now sends visitors to the district's departments page; find it from there"
+    },
+    {
+     "link": "https://purchasing.fresnounified.org/federal-procurement-method/",
+     "reason": "Link now sends visitors to the district's departments page; find it from there"
+    },
+    {
+     "link": "https://purchasing.fresnounified.org/wp-content/uploads/20220810-A0-Adopt-Reso-22-01-Self-Certifying-Increased-Fed-Micro-Purchase-Threshold-SIGNED.pdf",
+     "reason": "Link now sends visitors to the district's departments page; find it from there"
+    }
+   ]
+  }
+ ],
+ "coop_memberships": [],
+ "documents": [
+  {
+   "agency": "City of Fresno",
+   "document": "Purchasing Handbook, FY 2026",
+   "date": "2025-07",
+   "link": "https://www.fresno.gov/wp-content/uploads/2025/08/Purchasing-Handbook-FY26-10w955.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Fresno",
+   "document": "How to Do Business with the City of Fresno",
+   "date": "2024-08",
+   "link": "https://www.fresno.gov/wp-content/uploads/2024/08/How-to-do-business-with-the-City-of-Fresno_080124-10w80.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Fresno",
+   "document": "AO 3-1 Citywide Purchasing Policy",
+   "date": "2024-04-30",
+   "link": "https://www.fresno.gov/wp-content/uploads/2024/05/AO-3-1-Citywide-Purchasing-Policy.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Fresno",
+   "document": "Purchasing Handbook FY26 (July 2025 upload)",
+   "date": "2025-07",
+   "link": "https://www.fresno.gov/wp-content/uploads/2025/07/Purchasing-Handbook-FY26-10w870.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Fresno",
+   "document": "Purchasing Handbook (May 2024 upload)",
+   "date": "2024",
+   "link": "https://www.fresno.gov/wp-content/uploads/2024/05/Purchasing-Handbook-10w31.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Fresno",
+   "document": "Procurement Handbook (older)",
+   "date": "",
+   "link": "https://www.fresno.gov/wp-content/uploads/2023/04/ProcurementHandbook.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Fresno",
+   "document": "AO 3-1 (older)",
+   "date": "",
+   "link": "https://www.fresno.gov/wp-content/uploads/2023/04/AO31CityWidePurchasing.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Fresno",
+   "document": "AO 3-3 Sole Source Purchases over the Formal Bid Limit",
+   "date": "",
+   "link": "https://www.fresno.gov/wp-content/uploads/2023/04/AO33SoleSourcePurchasesOvertheFormalBidLimit.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Fresno",
+   "document": "AO 3-9 Purchasing Card Use Policy",
+   "date": "",
+   "link": "https://www.fresno.gov/wp-content/uploads/2023/04/AO39PurchasingCardCALCARDUsePolicy.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Fresno",
+   "document": "AO 6-28 Non-Professional Service Contracts",
+   "date": "",
+   "link": "https://www.fresno.gov/wp-content/uploads/2023/04/AO628NonProfessionalServiceContracts.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Fresno",
+   "document": "Purchasing Division page",
+   "date": "",
+   "link": "https://www.fresno.gov/purchasing/",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Clovis",
+   "document": "Purchasing Manual and Procedures, not read",
+   "date": "2025-01-01",
+   "link": "https://www.clovisca.gov/Images/Services/Purchasing/Purchasing-Manual-January-1-2025.pdf?t=202507181313040",
+   "kind": "PDF",
+   "how_to_get_it": "Save by hand. The file sits on a host whose robots.txt bars all automated readers; open it in your own browser",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Clovis",
+   "document": "Purchasing Ordinance, City Code Chapter 2.7",
+   "date": "",
+   "link": "https://www.codepublishing.com/CA/Clovis/#!/Clovis02/Clovis0207.html",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Code site is not opened by our tools",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Clovis",
+   "document": "Procurement Ethics Policy",
+   "date": "",
+   "link": "https://www.clovisca.gov/Images/Services/Purchasing/City-of-Clovis-Procurement-Ethics-Policy.pdf?t=202507181312560",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Clovis",
+   "document": "Construction bid list invitation",
+   "date": "",
+   "link": "https://www.clovisca.gov/Images/Services/Purchasing/Annual-Invitation-for-CUPCCAA-Construction-Bid-List.pdf?t=202507181312550",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Clovis",
+   "document": "Purchasing page",
+   "date": "",
+   "link": "https://www.clovisca.gov/services/purchasing/index.php",
+   "kind": "Web page",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Fresno County",
+   "document": "County bid process page, not read",
+   "date": "",
+   "link": "https://www.fresnocountyca.gov/Resources/County-Bid-Process",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Site's robots.txt could not be reached, tried twice; open it in your own browser",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Fresno County",
+   "document": "Local Vendor and DVBE Preferences",
+   "date": "",
+   "link": "https://www.fresnocountyca.gov/Departments/Internal-Services-Department/Purchasing-Services/Local-Vendor-DVBE-Preferences",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Site's robots.txt could not be reached, tried twice; open it in your own browser",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Fresno County",
+   "document": "Purchasing Services",
+   "date": "",
+   "link": "https://www.fresnocountyca.gov/Departments/General-Services-Department/Purchasing-Services",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Site's robots.txt could not be reached, tried twice; open it in your own browser",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Fresno County",
+   "document": "Ethical considerations policy",
+   "date": "",
+   "link": "https://www.fresnocountyca.gov/files/sharedassets/county/internal-services/purchasing-files/ethical-considerations-policy.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Save by hand. Site's robots.txt could not be reached, tried twice; open it in your own browser",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Madera County",
+   "document": "Purchasing page",
+   "date": "",
+   "link": "https://www.maderacounty.com/government/administrative-management/purchasing",
+   "kind": "Web page",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Madera County",
+   "document": "County PDF found in a purchasing search (title not seen)",
+   "date": "",
+   "link": "https://maderacounty.com/home/showpublisheddocument/2070/636480251765070000",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Madera County",
+   "document": "County PDF found in a purchasing search (title not seen)",
+   "date": "",
+   "link": "https://maderacounty.com/home/showpublisheddocument/33937/638168869691900000",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Madera County",
+   "document": "County PDF found in a purchasing search (title not seen)",
+   "date": "",
+   "link": "https://maderacounty.com/home/showpublisheddocument/41497/638659923007330000",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Fresno Unified School District",
+   "document": "Bid limits page, not read",
+   "date": "",
+   "link": "https://purchasing.fresnounified.org/bid-limits/",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Link now sends visitors to the district's departments page; find it from there",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Fresno Unified School District",
+   "document": "How to do business manual",
+   "date": "",
+   "link": "https://purchasing.fresnounified.org/wp-content/uploads/How-to-do-business-Manual.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Save by hand. Link now sends visitors to the district's departments page; find it from there",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Fresno Unified School District",
+   "document": "Federal procurement method",
+   "date": "",
+   "link": "https://purchasing.fresnounified.org/federal-procurement-method/",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Link now sends visitors to the district's departments page; find it from there",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Fresno Unified School District",
+   "document": "Resolution 22-01 on the federal micro-purchase threshold",
+   "date": "2022-08-10",
+   "link": "https://purchasing.fresnounified.org/wp-content/uploads/20220810-A0-Adopt-Reso-22-01-Self-Certifying-Increased-Fed-Micro-Purchase-Threshold-SIGNED.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Save by hand. Link now sends visitors to the district's departments page; find it from there",
+   "personal_details": "None seen in the parts read"
+  }
+ ]
+}

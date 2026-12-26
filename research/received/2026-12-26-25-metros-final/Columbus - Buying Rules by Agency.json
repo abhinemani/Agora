@@ -1,0 +1,544 @@
+{
+ "metro": "Columbus",
+ "read_date": "2026-12-26",
+ "federal_and_state": [
+  {
+   "layer": "Federal",
+   "covers": "No quotes needed",
+   "rule": "$15,000 or less. An agency may certify its own limit up to $50,000 each year, in writing, if it meets the rule's conditions and state or local law allows it.",
+   "citation": "2 CFR 200.320(a)(1); amount from FAR 2.101, effective October 1, 2025",
+   "link": "https://www.law.cornell.edu/cfr/text/2/200.320"
+  },
+  {
+   "layer": "Federal",
+   "covers": "Quotes",
+   "rule": "Above $15,000 to $350,000: price or rate quotes from an adequate number of qualified sources",
+   "citation": "2 CFR 200.320(a)(2); amount from FAR 2.101",
+   "link": "https://www.federalregister.gov/documents/2025/08/27/2025-16412/"
+  },
+  {
+   "layer": "Federal",
+   "covers": "Formal",
+   "rule": "Above $350,000: public notice and formal competition",
+   "citation": "2 CFR 200.320(b)",
+   "link": "https://www.law.cornell.edu/cfr/text/2/200.320"
+  },
+  {
+   "layer": "Federal",
+   "covers": "Contracts already in place",
+   "rule": "Agencies are encouraged to use intergovernmental and inter-entity agreements, and documented use of them meets the federal competition rules",
+   "citation": "2 CFR 200.318(e)",
+   "link": "https://www.law.cornell.edu/cfr/text/2/200.318"
+  },
+  {
+   "layer": "Federal",
+   "covers": "When it applies",
+   "rule": "Only when the purchase uses federal grant money, including money passed through a state. The agency follows its own written rules and the federal ones, so the stricter line decides.",
+   "citation": "2 CFR 200.318(a)",
+   "link": "https://www.law.cornell.edu/cfr/text/2/200.318"
+  },
+  {
+   "layer": "Ohio",
+   "covers": "Cities (public service departments)",
+   "rule": "Formal bids above $79,568 in 2026. The figure rises 3% each January 1. A city charter can set different rules. No state quotes step.",
+   "citation": "R.C. 735.05 and 9.17, version of September 30, 2025",
+   "link": "https://codes.ohio.gov/ohio-revised-code/section-735.05"
+  },
+  {
+   "layer": "Ohio",
+   "covers": "Counties",
+   "rule": "Formal bids above $79,568 in 2026. The figure rises 3% each January 1. Emergency buys under $125,000 need three informal estimates and a unanimous vote.",
+   "citation": "R.C. 307.86 and 9.17, version of September 30, 2025",
+   "link": "https://codes.ohio.gov/ohio-revised-code/section-307.86"
+  },
+  {
+   "layer": "Ohio",
+   "covers": "Villages",
+   "rule": "Formal bids above $79,568 in 2026.",
+   "citation": "R.C. 731.14 and 9.17",
+   "link": "https://codes.ohio.gov/ohio-revised-code/section-731.14"
+  },
+  {
+   "layer": "Ohio",
+   "covers": "School districts",
+   "rule": "Building, repair and demolition work needs bids above $79,568 in 2026. No state limit was found for ordinary goods and services, so board policy decides. School buses need bids at any price.",
+   "citation": "R.C. 3313.46(A) and 3327.08",
+   "link": "https://codes.ohio.gov/ohio-revised-code/section-3313.46"
+  },
+  {
+   "layer": "Ohio",
+   "covers": "All local buyers: co-ops",
+   "rule": "Joint purchasing programs and other governments' contracts may be used if they came from a public solicitation. Once a buyer has its own bids, the program price must be lower on the same terms. State contracts are open after a filing with the state. Construction services are excluded.",
+   "citation": "R.C. 9.48 and 125.04",
+   "link": "https://codes.ohio.gov/ohio-revised-code/section-9.48"
+  },
+  {
+   "layer": "To check in the state record",
+   "covers": "Ohio",
+   "rule": "The 2026 figure of $79,568 was seen only in a search result. It fits the law: $75,000 raised 3% twice is $79,567.50.",
+   "citation": "Checked December 26, 2026",
+   "link": "https://agora.ethoslabs.us/rules/oh"
+  },
+  {
+   "layer": "To check in the state record",
+   "covers": "Ohio",
+   "rule": "The limit rises again on January 1, 2027. Three percent more is about $81,955, but no official figure was found.",
+   "citation": "Checked December 26, 2026",
+   "link": "https://agora.ethoslabs.us/rules/oh"
+  },
+  {
+   "layer": "To check in the state record",
+   "covers": "Ohio",
+   "rule": "Regional transit authorities have their own bid law (R.C. 306.43), with a version dated September 23, 2026. It was not read, because the state code site bars automated reading.",
+   "citation": "Checked December 26, 2026",
+   "link": "https://agora.ethoslabs.us/rules/oh"
+  },
+  {
+   "layer": "To check in the state record",
+   "covers": "Ohio",
+   "rule": "School districts have a dollar limit only for building and repair work, not for goods.",
+   "citation": "Checked December 26, 2026",
+   "link": "https://agora.ethoslabs.us/rules/oh"
+  }
+ ],
+ "agencies": [
+  {
+   "metro": "Columbus",
+   "agency": "City of Columbus",
+   "type": "city",
+   "county": "Franklin",
+   "completeness": "Partial",
+   "contracts_it_can_use": "Not found",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": null,
+   "no_quote_rule": "Not found",
+   "quote_rule": "Construction and professional services estimated under $50,000 use informal quotes, asked for at least five business days before they are due.",
+   "formal_bid_starts_at": null,
+   "formal_rule": "Not found",
+   "elected_or_board_approval_above": null,
+   "who_approves": "Not found",
+   "exceptions": "Not found",
+   "local_preference": "Not found",
+   "local_document_on_federal_money": "Not found",
+   "state_rule": "Ohio cities need formal bids above $79,568 in 2026, rising 3% each January. A city charter can set different rules. The state sets no quotes step. Buyers may use joint purchasing programs and other governments' contracts that came from a public solicitation, plus state contracts (R.C. 9.48 and 125.04).",
+   "which_rule_decides_local_money": "Not settled: the local formal limit was not found. State law sets the line at $79,568, and the agency may be stricter.",
+   "with_federal_grant_money": "Can't be worked out until the local limits are found. Federal lines: quotes above $15,000, formal above $350,000.",
+   "document_title": "Columbus City Code, Chapter 329 (procurement)",
+   "document_number": "",
+   "effective_or_revision_date": "",
+   "source_link": "https://library.municode.com/oh/columbus/codes/code_of_ordinances",
+   "read_date": "2026-12-26",
+   "pages_cited": "33",
+   "not_confirmed": [
+    "no-quote limit",
+    "formal bid limit",
+    "who approves",
+    "co-op rules",
+    "local preference",
+    "federal money"
+   ],
+   "notes": "The Purchasing Office page and its 3-step brochure were read and give none. The page cites Code Section 329.18, and the code is on a site not opened here. Save Chapter 329 by hand. The March 2026 Supplier Development Program Manual gives the informal limit for construction and professional services. It does not state a formal bid limit for goods and general services, so that stays blank.",
+   "document_has_personal_details": false,
+   "exact_quotes": [
+    {
+     "topic": "Quotes",
+     "section": "",
+     "page": "33",
+     "text": "estimated under $50,000",
+     "link": "https://www.columbus.gov/files/sharedassets/city/v/1/diversity-and-inclusion/2026-odi-supplier-development-program-manual-march-2026.pdf"
+    }
+   ],
+   "save_by_hand": [
+    {
+     "link": "https://library.municode.com/oh/columbus/codes/code_of_ordinances",
+     "reason": "code site not opened here"
+    }
+   ]
+  },
+  {
+   "metro": "Columbus",
+   "agency": "Franklin County",
+   "type": "county",
+   "county": "Franklin",
+   "completeness": "Rules not found",
+   "contracts_it_can_use": "Not found",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": null,
+   "no_quote_rule": "Not found",
+   "quote_rule": "Not found",
+   "formal_bid_starts_at": null,
+   "formal_rule": "Not found",
+   "elected_or_board_approval_above": null,
+   "who_approves": "Not found",
+   "exceptions": "Not found",
+   "local_preference": "Not found",
+   "local_document_on_federal_money": "Not found",
+   "state_rule": "Ohio counties need formal bids above $79,568 in 2026, rising 3% each January. The state sets no quotes step. Buyers may use joint purchasing programs and other governments' contracts that came from a public solicitation, plus state contracts (R.C. 9.48 and 125.04).",
+   "which_rule_decides_local_money": "Not settled: the local formal limit was not found. State law sets the line at $79,568, and the agency may be stricter.",
+   "with_federal_grant_money": "Can't be worked out until the local limits are found. Federal lines: quotes above $15,000, formal above $350,000.",
+   "document_title": "2023 Purchasing Policy",
+   "document_number": "",
+   "effective_or_revision_date": "2023",
+   "source_link": "https://franklincountyauditor.com/AUDR-website/media/Documents/Fiscally%20Speaking/County%20Policies%20and%20Procedures/2023-Purchasing-Policy.pdf",
+   "read_date": "2026-12-26",
+   "pages_cited": "",
+   "not_confirmed": [
+    "no-quote limit",
+    "quote rules",
+    "formal bid limit",
+    "who approves",
+    "co-op rules",
+    "local preference",
+    "federal money"
+   ],
+   "notes": "No limits read. The link to the 2023 policy now redirects to the auditor's home page, so the policy did not open. Ask the county for the current policy.",
+   "document_has_personal_details": false,
+   "exact_quotes": [],
+   "save_by_hand": [
+    {
+     "link": "https://franklincountyauditor.com/AUDR-website/media/Documents/Fiscally%20Speaking/County%20Policies%20and%20Procedures/2023-Purchasing-Policy.pdf",
+     "reason": "link redirects to the auditor's home page; look for the policy from there"
+    }
+   ]
+  },
+  {
+   "metro": "Columbus",
+   "agency": "Columbus City Schools",
+   "type": "school district",
+   "county": "Franklin",
+   "completeness": "Rules not found",
+   "contracts_it_can_use": "Not found",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": null,
+   "no_quote_rule": "Not found",
+   "quote_rule": "Not found",
+   "formal_bid_starts_at": null,
+   "formal_rule": "Not found",
+   "elected_or_board_approval_above": null,
+   "who_approves": "Not found",
+   "exceptions": "Not found",
+   "local_preference": "Not found",
+   "local_document_on_federal_money": "Not found",
+   "state_rule": "Ohio sets no dollar limit for ordinary school goods and services. Only building and repair work has one, at $79,568 in 2026. Board policy decides the rest. Buyers may use joint purchasing programs and other governments' contracts that came from a public solicitation, plus state contracts (R.C. 9.48 and 125.04).",
+   "which_rule_decides_local_money": "Not settled: the local formal limit was not found, and it is the rule that decides.",
+   "with_federal_grant_money": "Can't be worked out until the local limits are found. Federal lines: quotes above $15,000, formal above $350,000.",
+   "document_title": "Guide to Doing Business",
+   "document_number": "",
+   "effective_or_revision_date": "",
+   "source_link": "https://oh01913306.schoolwires.net/cms/lib/OH01913306/Centricity/Domain/1706/Guide to Doing Business 121125.pdf",
+   "read_date": "2026-12-26",
+   "pages_cited": "",
+   "not_confirmed": [
+    "no-quote limit",
+    "quote rules",
+    "formal bid limit",
+    "who approves",
+    "co-op rules",
+    "local preference",
+    "federal money"
+   ],
+   "notes": "No limits read. Two district guides returned an error when opened, and the newest guide sits on a host whose access rules could not be read. The 121125 in its file name suggests December 11, 2025.",
+   "document_has_personal_details": false,
+   "exact_quotes": [],
+   "save_by_hand": [
+    {
+     "link": "https://oh01913306.schoolwires.net/cms/lib/OH01913306/Centricity/Domain/1706/Guide to Doing Business 121125.pdf",
+     "reason": "site access rules could not be read"
+    },
+    {
+     "link": "https://www.ccsoh.us/cms/lib/OH01913306/Centricity/Domain/4410/LEDE OUTREACH Booklet REVISED 2024 VERSION with BOARD UPDATED APRIL 2025.pdf",
+     "reason": "returned an error here"
+    },
+    {
+     "link": "https://www.ccsoh.us/cms/lib/OH01913306/Centricity/Domain/1706/A Guide to Doing Business with Columbus City Schools 3-8-19.pdf",
+     "reason": "returned an error here"
+    }
+   ]
+  },
+  {
+   "metro": "Columbus",
+   "agency": "Central Ohio Transit Authority",
+   "type": "transit",
+   "county": "Franklin",
+   "completeness": "Rules not found",
+   "contracts_it_can_use": "Not found",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": null,
+   "no_quote_rule": "Not found",
+   "quote_rule": "Not found",
+   "formal_bid_starts_at": null,
+   "formal_rule": "Not found",
+   "elected_or_board_approval_above": null,
+   "who_approves": "Not found",
+   "exceptions": "Not found",
+   "local_preference": "Not found",
+   "local_document_on_federal_money": "Not found",
+   "state_rule": "Ohio state law for this kind of agency was not checked. The page covers cities, villages, counties and school districts. Regional transit authorities have their own bid law (R.C. 306.43), which was not read.",
+   "which_rule_decides_local_money": "Not settled: the local formal limit was not found, and it is the rule that decides.",
+   "with_federal_grant_money": "Can't be worked out until the local limits are found. Federal lines: quotes above $15,000, formal above $350,000.",
+   "document_title": "",
+   "document_number": "",
+   "effective_or_revision_date": "",
+   "source_link": "https://www.cota.com/community-business/procurement/",
+   "read_date": "2026-12-26",
+   "pages_cited": "",
+   "not_confirmed": [
+    "no-quote limit",
+    "quote rules",
+    "formal bid limit",
+    "who approves",
+    "co-op rules",
+    "governing document",
+    "local preference",
+    "federal money"
+   ],
+   "notes": "Two searches found no procurement policy or manual. The procurement page was found but not opened before the call limit. Ohio Revised Code 306.43 also came up; state law is handled elsewhere.",
+   "document_has_personal_details": false,
+   "exact_quotes": [],
+   "save_by_hand": []
+  },
+  {
+   "metro": "Columbus",
+   "agency": "Columbus Regional Airport Authority",
+   "type": "airport",
+   "county": "Franklin",
+   "completeness": "Rules not found",
+   "contracts_it_can_use": "Not found",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": null,
+   "no_quote_rule": "Not found",
+   "quote_rule": "Not found",
+   "formal_bid_starts_at": null,
+   "formal_rule": "Not found",
+   "elected_or_board_approval_above": null,
+   "who_approves": "Not found",
+   "exceptions": "Not found",
+   "local_preference": "Not found",
+   "local_document_on_federal_money": "Not found",
+   "state_rule": "Ohio state law for this kind of agency was not checked. The page covers cities, villages, counties and school districts. Regional transit authorities have their own bid law (R.C. 306.43), which was not read.",
+   "which_rule_decides_local_money": "Not settled: the local formal limit was not found, and it is the rule that decides.",
+   "with_federal_grant_money": "Can't be worked out until the local limits are found. Federal lines: quotes above $15,000, formal above $350,000.",
+   "document_title": "",
+   "document_number": "",
+   "effective_or_revision_date": "",
+   "source_link": "",
+   "read_date": "2026-12-26",
+   "pages_cited": "",
+   "not_confirmed": [
+    "no-quote limit",
+    "quote rules",
+    "formal bid limit",
+    "who approves",
+    "co-op rules",
+    "governing document",
+    "local preference",
+    "federal money"
+   ],
+   "notes": "One search found no procurement policy. No page was opened.",
+   "document_has_personal_details": false,
+   "exact_quotes": [],
+   "save_by_hand": []
+  }
+ ],
+ "coop_memberships": [],
+ "documents": [
+  {
+   "agency": "City of Columbus",
+   "document": "Columbus City Code, Chapter 329 (procurement)",
+   "date": "",
+   "link": "https://library.municode.com/oh/columbus/codes/code_of_ordinances",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Code site not opened here",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Columbus",
+   "document": "Purchasing Office page",
+   "date": "",
+   "link": "https://www.columbus.gov/Government/Departments/Finance-and-Management/Purchasing-Office",
+   "kind": "Web page",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Columbus",
+   "document": "3-Step Process brochure",
+   "date": "",
+   "link": "https://www.columbus.gov/files/sharedassets/city/v/3/finance/3-easy-steps-brochure.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Columbus",
+   "document": "Purchasing Office and Agency Contacts Guide",
+   "date": "",
+   "link": "https://www.columbus.gov/files/sharedassets/city/v/5/finance/contact-list-purchasing-office-and-agency-contact-listing.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Columbus",
+   "document": "Sustainable Purchasing",
+   "date": "",
+   "link": "https://www.columbus.gov/Government/Departments/Finance-and-Management/Sustainable-Purchasing",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Columbus",
+   "document": "Vendor Resources",
+   "date": "",
+   "link": "https://www.columbus.gov/Business-Development/Bids-Solicitations/Vendor-Resources",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Columbus",
+   "document": "Supplier Development Program Manual (weak: may only mention limits)",
+   "date": "2026-03",
+   "link": "https://www.columbus.gov/files/sharedassets/city/v/1/diversity-and-inclusion/2026-odi-supplier-development-program-manual-march-2026.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Franklin County",
+   "document": "2023 Purchasing Policy",
+   "date": "2023",
+   "link": "https://franklincountyauditor.com/AUDR-website/media/Documents/Fiscally%20Speaking/County%20Policies%20and%20Procedures/2023-Purchasing-Policy.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Save by hand. Link redirects to the auditor's home page; look for the policy from there",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Franklin County",
+   "document": "Procurement Services page",
+   "date": "",
+   "link": "https://purchasing.franklincountyohio.gov/Services/Procurement-Services",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Franklin County",
+   "document": "Purchasing Department page",
+   "date": "",
+   "link": "https://www.franklincountyohio.gov/Agency-Directory/Purchasing-Department",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Found by search, not read. The site's reader rules were not checked",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Franklin County",
+   "document": "Do Business With Us",
+   "date": "",
+   "link": "https://www.franklincountyohio.gov/County-Government/Do-Business-With-Us",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Found by search, not read. The site's reader rules were not checked",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Columbus City Schools",
+   "document": "Guide to Doing Business",
+   "date": "",
+   "link": "https://oh01913306.schoolwires.net/cms/lib/OH01913306/Centricity/Domain/1706/Guide to Doing Business 121125.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Save by hand. Site access rules could not be read",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Columbus City Schools",
+   "document": "LEDE Outreach Booklet, updated April 2025",
+   "date": "2025-04",
+   "link": "https://www.ccsoh.us/cms/lib/OH01913306/Centricity/Domain/4410/LEDE OUTREACH Booklet REVISED 2024 VERSION with BOARD UPDATED APRIL 2025.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Save by hand. Returned an error here",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Columbus City Schools",
+   "document": "A Guide to Doing Business with Columbus City Schools",
+   "date": "2019-03-08",
+   "link": "https://www.ccsoh.us/cms/lib/OH01913306/Centricity/Domain/1706/A Guide to Doing Business with Columbus City Schools 3-8-19.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Save by hand. Returned an error here",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Columbus City Schools",
+   "document": "LEDE Guide to doing business with CCS",
+   "date": "2024-05-01",
+   "link": "https://www.ccsoh.us/cms/lib/OH01913306/Centricity/Domain/1706/LEDE_Guide to doing business with CCS_Revised 05012024.docx",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Columbus City Schools",
+   "document": "General Terms and Conditions",
+   "date": "",
+   "link": "https://www.ccsoh.us/cms/lib/OH01913306/Centricity/Domain/1706/General Terms and Conditions.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Central Ohio Transit Authority",
+   "document": "",
+   "date": "",
+   "link": "https://www.cota.com/community-business/procurement/",
+   "kind": "Web page",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Central Ohio Transit Authority",
+   "document": "COTA Solicitations",
+   "date": "",
+   "link": "https://www.cota.com/solicitations",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Central Ohio Transit Authority",
+   "document": "COTA DBE Program",
+   "date": "",
+   "link": "https://cota.com/community-business/dbe-program/",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Columbus Regional Airport Authority",
+   "document": "LCK DBE Program",
+   "date": "2019-08-23",
+   "link": "https://flycolumbus.com/wp-content/uploads/2023/11/20191122074451-lck-dbe-program-8-23-19.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Save by hand. Found by search, not read. The site's reader rules were not checked",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Columbus Regional Airport Authority",
+   "document": "Consultant and Contractor Code of Conduct",
+   "date": "",
+   "link": "https://flycolumbus.com/wp-content/uploads/2023/11/20200821135059-consultant-and-contractor-code-of-conduct.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Save by hand. Found by search, not read. The site's reader rules were not checked",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Columbus Regional Airport Authority",
+   "document": "Consultant and Contractor Marketing Visit Policy",
+   "date": "",
+   "link": "https://flycolumbus.com/wp-content/uploads/2023/11/20200821135147-consultant-and-contractor-marketing-visit-policy.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Save by hand. Found by search, not read. The site's reader rules were not checked",
+   "personal_details": "None seen in the parts read"
+  }
+ ]
+}

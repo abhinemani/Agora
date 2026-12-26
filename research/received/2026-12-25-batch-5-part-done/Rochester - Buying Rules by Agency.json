@@ -1,0 +1,516 @@
+{
+ "metro": "Rochester",
+ "read_date": "2026-12-26",
+ "federal_and_state": [
+  {
+   "layer": "Federal",
+   "covers": "No quotes needed",
+   "rule": "$15,000 or less. An agency may certify its own limit up to $50,000 each year, in writing, if it meets the rule's conditions and state or local law allows it.",
+   "citation": "2 CFR 200.320(a)(1); amount from FAR 2.101, effective October 1, 2025",
+   "link": "https://www.law.cornell.edu/cfr/text/2/200.320"
+  },
+  {
+   "layer": "Federal",
+   "covers": "Quotes",
+   "rule": "Above $15,000 to $350,000: price or rate quotes from an adequate number of qualified sources",
+   "citation": "2 CFR 200.320(a)(2); amount from FAR 2.101",
+   "link": "https://www.federalregister.gov/documents/2025/08/27/2025-16412/"
+  },
+  {
+   "layer": "Federal",
+   "covers": "Formal",
+   "rule": "Above $350,000: public notice and formal competition",
+   "citation": "2 CFR 200.320(b)",
+   "link": "https://www.law.cornell.edu/cfr/text/2/200.320"
+  },
+  {
+   "layer": "Federal",
+   "covers": "Contracts already in place",
+   "rule": "Agencies are encouraged to use intergovernmental and inter-entity agreements, and documented use of them meets the federal competition rules",
+   "citation": "2 CFR 200.318(e)",
+   "link": "https://www.law.cornell.edu/cfr/text/2/200.318"
+  },
+  {
+   "layer": "Federal",
+   "covers": "When it applies",
+   "rule": "Only when the purchase uses federal grant money, including money passed through a state. The agency follows its own written rules and the federal ones, so the stricter line decides.",
+   "citation": "2 CFR 200.318(a)",
+   "link": "https://www.law.cornell.edu/cfr/text/2/200.318"
+  },
+  {
+   "layer": "New York",
+   "covers": "Cities, towns, counties, school districts and districts within them",
+   "rule": "Sealed bids for purchases above $20,000, counted over 12 months. Public work above $35,000.",
+   "citation": "General Municipal Law 103(1), text of July 3, 2026",
+   "link": "https://www.nysenate.gov/legislation/laws/GMU/103"
+  },
+  {
+   "layer": "New York",
+   "covers": "The same buyers: quotes",
+   "rule": "The state sets no quote amounts. Each buyer must adopt its own written policy for purchases below the bid limit.",
+   "citation": "General Municipal Law 104-b",
+   "link": "https://agora.ethoslabs.us/rules/ny"
+  },
+  {
+   "layer": "New York",
+   "covers": "School districts: New York food",
+   "rule": "Orders of $150,000 or less of New York food can skip bids.",
+   "citation": "General Municipal Law 103(9)",
+   "link": "https://www.nysenate.gov/legislation/laws/GMU/103"
+  },
+  {
+   "layer": "New York",
+   "covers": "The same buyers: other governments' contracts",
+   "rule": "Goods and related installation or repair may be bought from a contract let by the federal government, any state or another local government, if it was awarded by low bid or best value and opened to others. This power ends June 30, 2027 unless renewed. State contracts are open for purchases above $500.",
+   "citation": "General Municipal Law 103(16) and 104",
+   "link": "https://www.nysenate.gov/legislation/laws/GMU/103"
+  },
+  {
+   "layer": "To check in the state record",
+   "covers": "New York",
+   "rule": "The power to use other governments' contracts (section 103(16)) ends June 30, 2027 unless it is renewed.",
+   "citation": "Checked December 26, 2026",
+   "link": "https://agora.ethoslabs.us/rules/ny"
+  },
+  {
+   "layer": "To check in the state record",
+   "covers": "New York",
+   "rule": "New York City follows its charter and Procurement Policy Board rules as well. The page did not read them.",
+   "citation": "Checked December 26, 2026",
+   "link": "https://agora.ethoslabs.us/rules/ny"
+  }
+ ],
+ "agencies": [
+  {
+   "metro": "Rochester",
+   "agency": "City of Rochester",
+   "type": "city",
+   "county": "Monroe",
+   "completeness": "Partial",
+   "contracts_it_can_use": "Not found",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": null,
+   "no_quote_rule": "Not found",
+   "quote_rule": "Below the bid limit the Purchasing Agent must obtain competition by written or telephone quotes. No dollar tiers are given.",
+   "formal_bid_starts_at": 20000,
+   "formal_rule": "Sealed bids are required for goods or services costing more than $20,000 a year, and for public works costing more than $35,000.",
+   "elected_or_board_approval_above": null,
+   "who_approves": "The Purchasing Agent is the only city official who may buy or lease materials, supplies, equipment, public works and contractual services. No council dollar line is stated.",
+   "exceptions": "Not found",
+   "local_preference": "Not found",
+   "local_document_on_federal_money": "Not found",
+   "state_rule": "New York requires sealed bids for purchases above $20,000 and public work above $35,000. Below that, the buyer's own written policy sets the quotes (General Municipal Law 104-b). Goods and some services may be bought from another government's contract that was open to others, through June 30, 2027 unless renewed. State and county contracts are open too.",
+   "which_rule_decides_local_money": "State and local rules match: formal at about $20,000. Below that, the local quote and approval rules decide.",
+   "with_federal_grant_money": "Quotes: local start not found; needed above $15,000 at the latest. Formal at about $20,000: stricter than the federal $350,000.",
+   "document_title": "Purchasing law page (state law and City Code 8a summary)",
+   "document_number": "",
+   "effective_or_revision_date": "",
+   "source_link": "https://cityofrochester.gov/purchasinglaw",
+   "read_date": "2026-12-26",
+   "pages_cited": "",
+   "not_confirmed": [
+    "no-quote limit",
+    "co-op rules",
+    "local preference",
+    "federal money rules"
+   ],
+   "notes": "This is the city's summary page. It has no date and does not cover requests for proposals. A policy with quote tiers was not found.",
+   "document_has_personal_details": false,
+   "exact_quotes": [
+    {
+     "topic": "Formal bid",
+     "section": "New York State Law, section 103",
+     "page": "",
+     "text": "Advertise for written, sealed bids on any purchase of goods or services costing more than $20,000 in annual requirements.",
+     "link": "https://cityofrochester.gov/purchasinglaw"
+    },
+    {
+     "topic": "Formal bid",
+     "section": "New York State Law, section 103",
+     "page": "",
+     "text": "Advertise for written, sealed bids on any Public Work (Construction, Etc.) costing more than $35,000.",
+     "link": "https://cityofrochester.gov/purchasinglaw"
+    },
+    {
+     "topic": "Quotes",
+     "section": "City of Rochester, section 8a",
+     "page": "",
+     "text": "Obtain competition for other purchases - written quotes, telephone quotes, etc.",
+     "link": "https://cityofrochester.gov/purchasinglaw"
+    },
+    {
+     "topic": "Who approves",
+     "section": "City of Rochester, section 8a",
+     "page": "",
+     "text": "Shall be the only City official to purchase or lease materials, supplies, equipment, public works, and contractual services.",
+     "link": "https://cityofrochester.gov/purchasinglaw"
+    }
+   ],
+   "save_by_hand": []
+  },
+  {
+   "metro": "Rochester",
+   "agency": "Monroe County",
+   "type": "county",
+   "county": "Monroe",
+   "completeness": "Complete",
+   "contracts_it_can_use": "It can buy from New York State contracts, and commodities and related installation or repair from federal, state, county or other local government contracts.",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": 25,
+   "no_quote_rule": "Only petty cash purchases of $25 or less need no quote.",
+   "quote_rule": "$25 to $3,000: one written cost quotation, at department discretion. Over $3,000 to $20,000: at least three written quotations, to the lowest responsive and responsible one.",
+   "formal_bid_starts_at": 20000,
+   "formal_rule": "Purchase and public works contracts over $20,000 go to sealed public bid.",
+   "elected_or_board_approval_above": null,
+   "who_approves": "Professional services over $20,000 are subject to approval by the County Legislature. Public works over $20,000 may need approval by the Legislature, the Purchasing Manager or both. No Legislature line for ordinary goods was seen.",
+   "exceptions": "Not found",
+   "local_preference": "Local economic impact is a best value factor, and proposals are scored for having a local office.",
+   "local_document_on_federal_money": "Contracts using federal or state funds follow the funder's mandatory regulations. No federal dollar limits are given.",
+   "state_rule": "New York requires sealed bids for purchases above $20,000 and public work above $35,000. Below that, the buyer's own written policy sets the quotes (General Municipal Law 104-b). Goods and some services may be bought from another government's contract that was open to others, through June 30, 2027 unless renewed. State and county contracts are open too.",
+   "which_rule_decides_local_money": "State and local rules match: formal at about $20,000. Below that, the local quote and approval rules decide.",
+   "with_federal_grant_money": "Quotes above $25: the local rule is stricter than the federal $15,000. Formal at about $20,000: stricter than the federal $350,000.",
+   "document_title": "Monroe County Procurement Policy",
+   "document_number": "",
+   "effective_or_revision_date": "2024-09-20",
+   "source_link": "https://www.monroecounty.gov/files/purch/MC%20Procurement%20Policy%202024.pdf",
+   "read_date": "2026-12-26",
+   "pages_cited": "",
+   "not_confirmed": [],
+   "notes": "Section 1 cites $35,000 for public works under state law, while section 2 sets $20,000. The 2021 policy and a 2022 federal recovery money policy are also posted and were not opened.",
+   "document_has_personal_details": false,
+   "exact_quotes": [
+    {
+     "topic": "Formal bid",
+     "section": "Section 2",
+     "page": "",
+     "text": "Purchase and public works contracts that exceed $20,000 shall be procured through sealed public bid.",
+     "link": "https://www.monroecounty.gov/files/purch/MC%20Procurement%20Policy%202024.pdf"
+    },
+    {
+     "topic": "No-quote limit",
+     "section": "Section 2",
+     "page": "",
+     "text": "All purchases of twenty-five dollars ($25) or less may be made directly with petty cash.",
+     "link": "https://www.monroecounty.gov/files/purch/MC%20Procurement%20Policy%202024.pdf"
+    },
+    {
+     "topic": "Quotes",
+     "section": "Section 2",
+     "page": "",
+     "text": "at least three (3) legitimate and competitive written quotations",
+     "link": "https://www.monroecounty.gov/files/purch/MC%20Procurement%20Policy%202024.pdf"
+    },
+    {
+     "topic": "Who approves",
+     "section": "Section 5",
+     "page": "",
+     "text": "subject to approval by the Monroe County Legislature",
+     "link": "https://www.monroecounty.gov/files/purch/MC%20Procurement%20Policy%202024.pdf"
+    },
+    {
+     "topic": "Co-ops and other governments' contracts",
+     "section": "Section 3",
+     "page": "",
+     "text": "federal, state, county or political subdivision contracts",
+     "link": "https://www.monroecounty.gov/files/purch/MC%20Procurement%20Policy%202024.pdf"
+    },
+    {
+     "topic": "Federal money",
+     "section": "Section 7",
+     "page": "",
+     "text": "mandatory applicable regulations of the funder",
+     "link": "https://www.monroecounty.gov/files/purch/MC%20Procurement%20Policy%202024.pdf"
+    }
+   ],
+   "save_by_hand": []
+  },
+  {
+   "metro": "Rochester",
+   "agency": "Rochester City School District",
+   "type": "school district",
+   "county": "Monroe",
+   "completeness": "Rules not found",
+   "contracts_it_can_use": "Not found",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": null,
+   "no_quote_rule": "Not found",
+   "quote_rule": "Not found",
+   "formal_bid_starts_at": null,
+   "formal_rule": "Not found",
+   "elected_or_board_approval_above": null,
+   "who_approves": "Not found",
+   "exceptions": "Not found",
+   "local_preference": "Not found",
+   "local_document_on_federal_money": "Not found",
+   "state_rule": "New York requires sealed bids for purchases above $20,000 and public work above $35,000. Below that, the buyer's own written policy sets the quotes (General Municipal Law 104-b). Goods and some services may be bought from another government's contract that was open to others, through June 30, 2027 unless renewed. State and county contracts are open too.",
+   "which_rule_decides_local_money": "Not settled: the local formal limit was not found. State law sets the line at $20,000, and the agency may be stricter.",
+   "with_federal_grant_money": "Can't be worked out until the local limits are found. Federal lines: quotes above $15,000, formal above $350,000.",
+   "document_title": "Policy 6700, Purchasing",
+   "document_number": "",
+   "effective_or_revision_date": "2021-12-23",
+   "source_link": "https://www.rcsdk12.org/cms/lib/NY01001156/Centricity/Domain/22/6700%20%20Purchasing%20Policy%20-%20CLEAN%20COPY%2012-23-21.pdf",
+   "read_date": "2026-12-26",
+   "pages_cited": "",
+   "not_confirmed": [
+    "no-quote limit",
+    "quote rules",
+    "formal bid limit",
+    "who approves",
+    "co-op rules"
+   ],
+   "notes": "The policy link returned an error when opened, so no limits were read. It was tried once.",
+   "document_has_personal_details": false,
+   "exact_quotes": [],
+   "save_by_hand": [
+    {
+     "link": "https://www.rcsdk12.org/cms/lib/NY01001156/Centricity/Domain/22/6700%20%20Purchasing%20Policy%20-%20CLEAN%20COPY%2012-23-21.pdf",
+     "reason": "link returned an error here; try it in a browser"
+    }
+   ]
+  },
+  {
+   "metro": "Rochester",
+   "agency": "Rochester-Genesee Regional Transportation Authority",
+   "type": "transit",
+   "county": "Monroe",
+   "completeness": "Rules not found",
+   "contracts_it_can_use": "Not found",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": null,
+   "no_quote_rule": "Not found",
+   "quote_rule": "Not found",
+   "formal_bid_starts_at": null,
+   "formal_rule": "Not found",
+   "elected_or_board_approval_above": null,
+   "who_approves": "Not found",
+   "exceptions": "Not found",
+   "local_preference": "Not found",
+   "local_document_on_federal_money": "Not found",
+   "state_rule": "New York state law for this kind of agency was not checked. The bid law covers political subdivisions and districts within them, but transit and other state authorities follow other laws.",
+   "which_rule_decides_local_money": "Not settled: the local formal limit was not found, and it is the rule that decides.",
+   "with_federal_grant_money": "Can't be worked out until the local limits are found. Federal lines: quotes above $15,000, formal above $350,000.",
+   "document_title": "Procurement Manual, Policies and Procedures, Version 5",
+   "document_number": "",
+   "effective_or_revision_date": "2022-12",
+   "source_link": "https://www.myrts.com/Portals/0/Documents/Procurement-updates/Procurement%20Manual%20-%2022.pdf?ver=2022-12-21-114043-513",
+   "read_date": "2026-12-26",
+   "pages_cited": "",
+   "not_confirmed": [
+    "no-quote limit",
+    "quote rules",
+    "formal bid limit",
+    "who approves",
+    "co-op rules"
+   ],
+   "notes": "The site bars this kind of automated reader, so the manual was not opened. Save it by hand.",
+   "document_has_personal_details": false,
+   "exact_quotes": [],
+   "save_by_hand": [
+    {
+     "link": "https://www.myrts.com/Portals/0/Documents/Procurement-updates/Procurement%20Manual%20-%2022.pdf?ver=2022-12-21-114043-513",
+     "reason": "site bars automated readers"
+    },
+    {
+     "link": "https://www.myrts.com/Portals/0/documents/public%20information/procurement/guidelinesupdated.pdf",
+     "reason": "site bars automated readers"
+    },
+    {
+     "link": "https://www.myRTS.com/Do-Business-With-Us/Procurement",
+     "reason": "site bars automated readers"
+    }
+   ]
+  }
+ ],
+ "coop_memberships": [],
+ "documents": [
+  {
+   "agency": "City of Rochester",
+   "document": "Purchasing law page (state law and City Code 8a summary)",
+   "date": "",
+   "link": "https://cityofrochester.gov/purchasinglaw",
+   "kind": "Web page",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Rochester",
+   "document": "Competitive bidding and RFPs",
+   "date": "",
+   "link": "https://rocmybiz.cityofrochester.gov/find-bids-and-opportunities",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Found by search, not read. The site's reader rules were not checked",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Rochester",
+   "document": "Bids and RFPs",
+   "date": "",
+   "link": "https://cityofrochester.gov/bidandrfp",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Rochester",
+   "document": "Business with the City",
+   "date": "",
+   "link": "https://cityofrochester.gov/businesswithcity",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Monroe County",
+   "document": "Monroe County Procurement Policy",
+   "date": "2024-09-20",
+   "link": "https://www.monroecounty.gov/files/purch/MC%20Procurement%20Policy%202024.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Monroe County",
+   "document": "Monroe County Procurement Policy (2021)",
+   "date": "2021-09-09",
+   "link": "https://www.monroecounty.gov/files/purch/Monroe%20County%20Procurement%20Policy%209-09-2021%20(002).pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Monroe County",
+   "document": "ARPA Procurement Policy",
+   "date": "2022-04",
+   "link": "https://www.monroecounty.gov/files/purch/ARPA%20Procurement%20Policy%20Apr%202022.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Monroe County",
+   "document": "Purchasing FAQ",
+   "date": "",
+   "link": "https://monroecounty.gov/purch-overview",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Monroe County",
+   "document": "Purchasing page",
+   "date": "",
+   "link": "https://monroecounty.gov/purch",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Rochester City School District",
+   "document": "Policy 6700, Purchasing",
+   "date": "2021-12-23",
+   "link": "https://www.rcsdk12.org/cms/lib/NY01001156/Centricity/Domain/22/6700%20%20Purchasing%20Policy%20-%20CLEAN%20COPY%2012-23-21.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Save by hand. Link returned an error here; try it in a browser",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Rochester City School District",
+   "document": "Policy 6700, Purchasing",
+   "date": "",
+   "link": "https://www.rcsdk12.org/cms/lib/NY01001156/Centricity/Domain/22/6700%20%20Purchasing%20Policy.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Rochester City School District",
+   "document": "Purchasing Policy 6700 RCSD",
+   "date": "",
+   "link": "https://www.rcsdk12.org/cms/lib/NY01001156/Centricity/Domain/70/Purchasing_Policy_6700_RCSD.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Rochester City School District",
+   "document": "Purchasing Manual 2017-18",
+   "date": "2017",
+   "link": "https://www.rcsdk12.org/cms/lib/NY01001156/Centricity/Domain/32/2017-18%20Purchasing%20Manual.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Rochester City School District",
+   "document": "Policy 6745, Authorizations for Contracts",
+   "date": "2021-12-23",
+   "link": "https://www.rcsdk12.org/cms/lib/NY01001156/Centricity/Domain/22/6745%20Authorizations%20for%20Contracts%20-%20CLEAN%20COPY%2012-23-21.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Rochester City School District",
+   "document": "Policy 6741, Professional Services Contracting",
+   "date": "2021-10-28",
+   "link": "https://www.rcsdk12.org/cms/lib/NY01001156/Centricity/Domain/22/6741%20Professional%20Services%20Contracting%20-%20CLEAN%20COPY%2010-28-21.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Rochester City School District",
+   "document": "Policy 6725, Responsible Bidder",
+   "date": "2021-10-28",
+   "link": "https://www.rcsdk12.org/cms/lib/NY01001156/Centricity/Domain/22/6725%20Responsible%20Bidder%20-%20CLEAN%20COPY%2010-28-21.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Rochester City School District",
+   "document": "Purchasing policy page",
+   "date": "",
+   "link": "https://www.rcsdk12.org/Page/669",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Rochester City School District",
+   "document": "Purchasing guidelines and policies",
+   "date": "",
+   "link": "https://www.rcsdk12.org/Page/58188",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Rochester-Genesee Regional Transportation Authority",
+   "document": "Procurement Manual, Policies and Procedures, Version 5",
+   "date": "2022-12",
+   "link": "https://www.myrts.com/Portals/0/Documents/Procurement-updates/Procurement%20Manual%20-%2022.pdf?ver=2022-12-21-114043-513",
+   "kind": "PDF",
+   "how_to_get_it": "Save by hand. Site bars automated readers",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Rochester-Genesee Regional Transportation Authority",
+   "document": "Procurement guidelines (updated)",
+   "date": "",
+   "link": "https://www.myrts.com/Portals/0/documents/public%20information/procurement/guidelinesupdated.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Save by hand. Site bars automated readers",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Rochester-Genesee Regional Transportation Authority",
+   "document": "Procurement page",
+   "date": "",
+   "link": "https://www.myRTS.com/Do-Business-With-Us/Procurement",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Site bars automated readers",
+   "personal_details": "None seen in the parts read"
+  }
+ ]
+}

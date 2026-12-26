@@ -1,0 +1,1696 @@
+
+<!doctype html>
+<!--[if IE 9]>    <html class="no-js ie9 oldie" lang="en"> <![endif]-->
+<!--[if (gt IE 9)]><!-->
+<html lang="en" class="not-rich-text-editor">
+    <!--<![endif]-->
+    <head>
+        
+
+
+
+
+    <meta charset="utf-8">
+
+    <title>Chapter-View</title>
+
+
+
+
+
+
+
+    <!-- General purpose 16x16 .ico shortcut icon -->
+    <link rel="icon" href="/assets/img/icon/favicon.ico">
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- Use highest compatibility mode -->
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0">
+
+<!-- http://t.co/dKP3o1e -->
+<meta name="HandheldFriendly" content="True">
+<!-- for Blackberry, AvantGo -->
+<meta name="MobileOptimized" content="320">
+
+
+
+        <link href="https://fonts.googleapis.com/css?family=Source+Sans+Pro:100,200,300,400,500,600,700,800,900,100i,200i,300i,400i,500i,600i,700i,800i,900i" rel="stylesheet">
+        <link href="https://fonts.googleapis.com/css?family=Fira+Sans:100,200,300,400,500,600,700,800,900,100i,200i,300i,400i,500i,600i,700i,800i,900i" rel="stylesheet">
+        <link href="https://fonts.googleapis.com/css?family=Lato:100,200,300,400,500,600,700,800,900,100i,200i,300i,400i,500i,600i,700i,800i,900i" rel="stylesheet">
+
+<!-- jQueryUI Stylesheet -->
+<link rel="stylesheet" href="/assets/libs/jquery-ui/1.13.2/jquery-ui.min.css?v=2" type="text/css">
+
+<!-- Do not include the extension with cssPath -->
+<link href="/assets/css/app.min.css?v=1" rel="stylesheet">
+<link rel="stylesheet" href="/css/AuthoringUIExperience/sitecore-extra.css" type="text/css">
+
+    <!-- modernizr.com, feature detection -->
+    
+
+<link rel="stylesheet" href="/assets/css/custom.css" type="text/css">
+
+
+
+
+        
+    </head>
+    <body>
+
+        <div id="skip-to-content"><a href="#main-content">Skip to Main Content</a></div>
+        
+
+
+<nav class="utility-header "
+     aria-label="Utility Links">
+    <ul class="utility-header__menu">
+                    <li>
+
+
+
+
+    <div class="branding ">
+<a href ='http://www.ca.gov'>
+
+
+
+
+
+        <img style="height:28px;" class="icon" src="/assets/img/icons/cagov-logo-white.png" alt="CA.gov"/>
+
+<span class="sr-only">CA.gov</span>
+</a>    </div>
+
+</li>
+                    <li>
+        <div class="social-share">
+                <a href="#" class="social-share-facebook icon-facebook"><span class="social-share-label">Share via Facebook</span></a>
+                <a href="#" class="social-share-twitter-x icon-twitter-x"><span class="social-share-label">Share via X</span></a>
+                <a href="#" class="social-share-google-plus icon-google-plus"><span class="social-share-label">Share via Google+</span></a>
+                <a href="#" class="social-share-email icon-email"><span class="social-share-label">Share via Email</span></a>
+        </div>
+
+
+
+</li>
+                    <li>
+                        <button type="button" class="utility-header__drawer-toggle "
+                                aria-controls='translate' aria-haspopup = 'true' aria-expanded='false'>
+                            <span class='utlility-header_toggle-text'>Translate</span>
+                        </button>
+                    </li>
+    </ul>
+
+                <div id="translate" class="utility-header__drawer"><div>Translate this website to your preferred language:<br><div id="google_translate_element"></div></div></div>
+</nav>
+
+        <!-- Begin Content -->
+        
+
+
+
+
+
+
+
+    <nav class="navigation navigation--global " aria-label="Global Menu">
+
+        
+        <button id="navigation-global-toggle"
+                class="navigation__toggle "
+                type="button"
+                tabindex="0"
+                aria-controls="navigation__list-global"
+                aria-haspopup="true"
+                aria-expanded="false"
+                >
+                <span class="navigation__toggle-text"><span class="navigation__toggle-open">View All</span><span class="navigation__toggle-close">Close</span></span>
+                            <span class="navigation__toggle-hamburger"><span class="navigation__toggle-hamburger-inner"></span></span>
+                    </button>
+        <ul id="navigation__list-global" class="navigation__list" aria-labelledby="navigation-global-toggle" role="menubar" aria-orientation="horizontal" >
+                        <li class="navigation__item" role="menuitem">
+                            <a class="navigation__item-link"
+                               href="/"
+                               tabindex="0"
+                               >
+                                <span>Home</span>
+                            </a>
+                        </li>
+                        <li class="navigation__item" role="menuitem">
+                            <a class="navigation__item-link"
+                               href="/Services"
+                               tabindex="0"
+                               >
+                                <span>Services</span>
+                            </a>
+                        </li>
+                        <li class="navigation__item" role="menuitem">
+                            <button class="navigation__item-link"
+                                    type="button"
+                                    role="menuitem"
+                                    tabindex="0"
+                                    aria-controls="E6ED6841C803456E8383CF3FC4CC49C7-sub-nav"
+                                    aria-haspopup="true"
+                                    aria-expanded="false"
+                                    aria-label="Divisions &amp; Offices">
+                                Divisions &amp; Offices
+                                <span class="navigation__sub-nav-toggle"></span>
+                                <span class="icon-plus"></span><span class="icon-minus"></span>
+                                <span class="sr-only">Sub Menu Toggle</span>
+                            </button>
+
+                            <ul id="E6ED6841C803456E8383CF3FC4CC49C7-sub-nav" class="navigation__sub-nav" role="menu" aria-label="Divisions &amp; Offices">
+                                    <li class="navigation__sub-nav-item" role="menuitem">
+                                        <a class="navigation__sub-nav-item-link"
+                                           href="/BSC"
+                                           tabindex="-1"
+                                           >
+                                            Building Standards Commission
+                                        </a>
+                                    </li>
+                                    <li class="navigation__sub-nav-item" role="menuitem">
+                                        <a class="navigation__sub-nav-item-link"
+                                           href="/CCDA"
+                                           tabindex="-1"
+                                           >
+                                            California Commission on Disability Access
+                                        </a>
+                                    </li>
+                                    <li class="navigation__sub-nav-item" role="menuitem">
+                                        <a class="navigation__sub-nav-item-link"
+                                           href="/DSA"
+                                           tabindex="-1"
+                                           >
+                                            Division of the State Architect
+                                        </a>
+                                    </li>
+                                    <li class="navigation__sub-nav-item" role="menuitem">
+                                        <a class="navigation__sub-nav-item-link"
+                                           href="/FMD"
+                                           tabindex="-1"
+                                           >
+                                            Facilities Management Division
+                                        </a>
+                                    </li>
+                                    <li class="navigation__sub-nav-item" role="menuitem">
+                                        <a class="navigation__sub-nav-item-link"
+                                           href="/OAH"
+                                           tabindex="-1"
+                                           >
+                                            Office of Administrative Hearings
+                                        </a>
+                                    </li>
+                                    <li class="navigation__sub-nav-item" role="menuitem">
+                                        <a class="navigation__sub-nav-item-link"
+                                           href="/OAS"
+                                           tabindex="-1"
+                                           >
+                                            Office of Audit Services
+                                        </a>
+                                    </li>
+                                    <li class="navigation__sub-nav-item" role="menuitem">
+                                        <a class="navigation__sub-nav-item-link"
+                                           href="/OBAS"
+                                           tabindex="-1"
+                                           >
+                                            Office of Business and Acquisition Services
+                                        </a>
+                                    </li>
+                                    <li class="navigation__sub-nav-item" role="menuitem">
+                                        <a class="navigation__sub-nav-item-link"
+                                           href="/OFS"
+                                           tabindex="-1"
+                                           >
+                                            Office of Fiscal Services
+                                        </a>
+                                    </li>
+                                    <li class="navigation__sub-nav-item" role="menuitem">
+                                        <a class="navigation__sub-nav-item-link"
+                                           href="/OFAM"
+                                           tabindex="-1"
+                                           >
+                                            Office of Fleet and Asset Management
+                                        </a>
+                                    </li>
+                                    <li class="navigation__sub-nav-item" role="menuitem">
+                                        <a class="navigation__sub-nav-item-link"
+                                           href="/OHR"
+                                           tabindex="-1"
+                                           >
+                                            Office of Human Resources
+                                        </a>
+                                    </li>
+                                    <li class="navigation__sub-nav-item" role="menuitem">
+                                        <a class="navigation__sub-nav-item-link"
+                                           href="/OLS"
+                                           tabindex="-1"
+                                           >
+                                            Office of Legal Services
+                                        </a>
+                                    </li>
+                                    <li class="navigation__sub-nav-item" role="menuitem">
+                                        <a class="navigation__sub-nav-item-link"
+                                           href="/OPSC"
+                                           tabindex="-1"
+                                           >
+                                            Office of Public School Construction
+                                        </a>
+                                    </li>
+                                    <li class="navigation__sub-nav-item" role="menuitem">
+                                        <a class="navigation__sub-nav-item-link"
+                                           href="/ORIM"
+                                           tabindex="-1"
+                                           >
+                                            Office of Risk and Insurance Management
+                                        </a>
+                                    </li>
+                                    <li class="navigation__sub-nav-item" role="menuitem">
+                                        <a class="navigation__sub-nav-item-link"
+                                           href="/OSP"
+                                           tabindex="-1"
+                                           >
+                                            Office of State Publishing
+                                        </a>
+                                    </li>
+                                    <li class="navigation__sub-nav-item" role="menuitem">
+                                        <a class="navigation__sub-nav-item-link"
+                                           href="/OoS"
+                                           tabindex="-1"
+                                           >
+                                            Office of Sustainability
+                                        </a>
+                                    </li>
+                                    <li class="navigation__sub-nav-item" role="menuitem">
+                                        <a class="navigation__sub-nav-item-link"
+                                           href="/OTAS"
+                                           tabindex="-1"
+                                           >
+                                            Office of Training and Administrative Standards
+                                        </a>
+                                    </li>
+                                    <li class="navigation__sub-nav-item" role="menuitem">
+                                        <a class="navigation__sub-nav-item-link"
+                                           href="/PD"
+                                           tabindex="-1"
+                                           >
+                                            Procurement Division
+                                        </a>
+                                    </li>
+                                    <li class="navigation__sub-nav-item" role="menuitem">
+                                        <a class="navigation__sub-nav-item-link"
+                                           href="/RESD"
+                                           tabindex="-1"
+                                           >
+                                            Real Estate Services Division
+                                        </a>
+                                    </li>
+                            </ul>
+                        </li>
+                        <li class="navigation__item" role="menuitem">
+                            <button class="navigation__item-link"
+                                    type="button"
+                                    role="menuitem"
+                                    tabindex="0"
+                                    aria-controls="033543813F6B4CCBAD196EA91F5FCE30-sub-nav"
+                                    aria-haspopup="true"
+                                    aria-expanded="false"
+                                    aria-label="Resources">
+                                Resources
+                                <span class="navigation__sub-nav-toggle"></span>
+                                <span class="icon-plus"></span><span class="icon-minus"></span>
+                                <span class="sr-only">Sub Menu Toggle</span>
+                            </button>
+
+                            <ul id="033543813F6B4CCBAD196EA91F5FCE30-sub-nav" class="navigation__sub-nav" role="menu" aria-label="Resources">
+                                    <li class="navigation__sub-nav-item" role="menuitem">
+                                        <a class="navigation__sub-nav-item-link"
+                                           href="/Resources/E-Signature-Toolkit"
+                                           tabindex="-1"
+                                           >
+                                            E-Signature Toolkit
+                                        </a>
+                                    </li>
+                                    <li class="navigation__sub-nav-item" role="menuitem">
+                                        <a class="navigation__sub-nav-item-link"
+                                           href="/RESD/Projects/Page-Content/Projects-List-Folder/Executive-Order-N-06-19-Affordable-Housing-Development"
+                                           tabindex="-1"
+                                           >
+                                            Affordable Housing Development
+                                        </a>
+                                    </li>
+                                    <li class="navigation__sub-nav-item" role="menuitem">
+                                        <a class="navigation__sub-nav-item-link"
+                                           href="/Resources/Legislative-Reports"
+                                           tabindex="-1"
+                                           >
+                                            Legislative Reports
+                                        </a>
+                                    </li>
+                                    <li class="navigation__sub-nav-item" role="menuitem">
+                                        <a class="navigation__sub-nav-item-link"
+                                           href="/Resources/ManagementMemos"
+                                           tabindex="-1"
+                                           >
+                                            Management Memos
+                                        </a>
+                                    </li>
+                                    <li class="navigation__sub-nav-item" role="menuitem">
+                                        <a class="navigation__sub-nav-item-link"
+                                           href="/Resources/SAM"
+                                           tabindex="-1"
+                                           >
+                                            State Administrative Manual (SAM)
+                                        </a>
+                                    </li>
+                                    <li class="navigation__sub-nav-item" role="menuitem">
+                                        <a class="navigation__sub-nav-item-link"
+                                           href="/PD/Resources/Page-Content/Procurement-Division-Resources-List-Folder/State-Contracting-Manual"
+                                           tabindex="-1"
+                                           >
+                                            State Contracting Manual
+                                        </a>
+                                    </li>
+                                    <li class="navigation__sub-nav-item" role="menuitem">
+                                        <a class="navigation__sub-nav-item-link"
+                                           href="/Resources/Statewide-Forms"
+                                           tabindex="-1"
+                                           >
+                                            Statewide Forms Program
+                                        </a>
+                                    </li>
+                                    <li class="navigation__sub-nav-item" role="menuitem">
+                                        <a class="navigation__sub-nav-item-link"
+                                           href="/About/Strategic-Plan"
+                                           tabindex="-1"
+                                           >
+                                            Strategic Plan
+                                        </a>
+                                    </li>
+                            </ul>
+                        </li>
+                        <li class="navigation__item" role="menuitem">
+                            <a class="navigation__item-link"
+                               href="/Press-Releases"
+                               tabindex="0"
+                               >
+                                <span>Press Releases</span>
+                            </a>
+                        </li>
+                        <li class="navigation__item" role="menuitem">
+                            <a class="navigation__item-link"
+                               href="/OHR/Careers"
+                               tabindex="0"
+                               >
+                                <span>Careers</span>
+                            </a>
+                        </li>
+                        <li class="navigation__item" role="menuitem">
+                            <a class="navigation__item-link"
+                               href="/About"
+                               tabindex="0"
+                               >
+                                <span>About</span>
+                            </a>
+                        </li>
+                        <li class="navigation__item" role="menuitem">
+                            <a class="navigation__item-link"
+                               href="/Contact"
+                               tabindex="0"
+                               >
+                                <span>Contact</span>
+                            </a>
+                        </li>
+        </ul>
+    </nav>
+
+
+
+
+
+    <header class="global-header global-header--division">
+        
+            <div style="float: left; margin-top: 4px; margin-left: -6px;">
+                <a href="/">
+                    <img src="/assets/img/logo/DGS_Division_Logo.png?v=2" style="vertical-align: middle;" alt="California Department of General Services" />
+                </a>
+            </div>
+
+            <div class="global-header__division">
+<a href="https://www.dgs.ca.gov/PD">                                                        <span class="global-header__division-name">Procurement Division</span>
+                </a>            </div>
+        
+
+
+
+
+<div class="site-search" >
+
+        <button id="site-search__toggle"
+                class="site-search__toggle button  "
+                type="button"
+                aria-controls="site-search__form76ef162b6add4302ba5a022fd2a96f04"
+                aria-haspopup="true"
+                
+                >
+            <span class="site-search__text sr-only">Site Search</span>
+                <span class="site-search__hamburger"><span class="site-search__hamburger-inner"></span></span>
+                            <span class="site-search__icon" aria-hidden="true"></span>
+                    </button>
+
+        
+            <span>
+                <label for="76ef162b6add4302ba5a022fd2a96f04">Search this site:</label>
+            </span>
+            <span>
+                
+            </span>
+
+            
+            <span class="site-search__submit">
+                
+
+
+
+
+    <button class="button "
+            type="submit"
+            name='Search'
+            value='Search'
+            
+            
+            
+            
+>
+        <span class="button__text ">Search</span>
+                    </button>
+
+            </span>
+            <button class="site-search__reset-search" aria-describedby="76ef162b6add4302ba5a022fd2a96f04" type="reset" style="display: none">Clear Search</button>
+        </form>
+
+</div>    </header>
+
+
+
+<!-- Navigation Main Navigation -->
+
+
+
+
+
+    <nav class="navigation navigation--main navigation--inverse" aria-label="Main Menu">
+
+        
+        <button id="navigation-main-toggle"
+                class="navigation__toggle "
+                type="button"
+                tabindex="0"
+                aria-controls="navigation__list-main"
+                aria-haspopup="true"
+                aria-expanded="false"
+                >
+                <span class="navigation__toggle-text"><span class="navigation__toggle-open">View All</span><span class="navigation__toggle-close">Close</span></span>
+                            <span class="navigation__toggle-hamburger"><span class="navigation__toggle-hamburger-inner"></span></span>
+                    </button>
+        <ul id="navigation__list-main" class="navigation__list" aria-labelledby="navigation-main-toggle" role="menubar" aria-orientation="horizontal" >
+                        <li class="navigation__item" role="menuitem">
+                            <a class="navigation__item-link"
+                               href="/"
+                               tabindex="0"
+                               >
+                                <span>DGS Home</span>
+                            </a>
+                        </li>
+                        <li class="navigation__item" role="menuitem">
+                            <a class="navigation__item-link"
+                               href="/PD"
+                               tabindex="0"
+                               >
+                                <span>Home</span>
+                            </a>
+                        </li>
+                        <li class="navigation__item" role="menuitem">
+                            <a class="navigation__item-link"
+                               href="/PD/Services"
+                               tabindex="0"
+                               >
+                                <span>Services</span>
+                            </a>
+                        </li>
+                        <li class="navigation__item" role="menuitem">
+                            <a class="navigation__item-link"
+                               href="/PD/Forms"
+                               tabindex="0"
+                               >
+                                <span>Forms</span>
+                            </a>
+                        </li>
+                        <li class="navigation__item" role="menuitem">
+                            <a class="navigation__item-link"
+                               href="/PD/Resources"
+                               tabindex="0"
+                               aria-current="page">
+                                <span>Resources</span>
+                            </a>
+                        </li>
+                        <li class="navigation__item" role="menuitem">
+                            <a class="navigation__item-link"
+                               href="/PD/News"
+                               tabindex="0"
+                               >
+                                <span>News</span>
+                            </a>
+                        </li>
+                        <li class="navigation__item" role="menuitem">
+                            <a class="navigation__item-link"
+                               href="/PD/Events"
+                               tabindex="0"
+                               >
+                                <span>Events</span>
+                            </a>
+                        </li>
+                        <li class="navigation__item" role="menuitem">
+                            <a class="navigation__item-link"
+                               href="/PD/About"
+                               tabindex="0"
+                               >
+                                <span>About</span>
+                            </a>
+                        </li>
+                        <li class="navigation__item" role="menuitem">
+                            <a class="navigation__item-link"
+                               href="/PD/Contact"
+                               tabindex="0"
+                               >
+                                <span>Contact</span>
+                            </a>
+                        </li>
+        </ul>
+    </nav>
+
+<div id="main-content" class="main-content">
+    <!--This works because the fields aren't present in child templates.  Field value is never "" or null-->
+    <main class="main-primary" id="printarea">
+        
+        <div>
+
+    <ol class="breadcrumb">
+            <li><a href="/PD/Resources/SCM"> SCM</a></li>
+            <li><a href="/PD/Resources/SCM/TOC"> TOC</a></li>
+            <li><a href="/PD/Resources/SCM/TOC/15"> 15</a></li>
+        <li class="active"><a href="/PD/Resources/SCM/TOC/15/Chapter-View">Chapter-View</a></li>
+    </ol>
+</div>
+
+<style>
+    .breadcrumb {
+       background-color: #ffffff !important;
+    }
+</style>
+
+    <h1>Chapter 1500 - Chapter-View</h1>
+<div class="pull-right" style="padding-bottom: 5px;">
+    <button id="btn" type="button" class="btn btn-primary" onclick="printChapterView()">Print Chapter</button>
+  
+    
+</div>
+    <div class="row">
+        <table class="table table-sm">
+            <thead>
+                <tr>
+                    <th colspan="6" scope="col">Subject</th>
+                    <th scope="col">Section</th>
+                </tr>
+            </thead>
+            <tbody>
+                    <tr>
+                        <td colspan="6" scope="row">ACQUISITION METHOD - NON-COMPETITIVE </td>
+                        <td>1500</td>
+                    </tr>
+                    <tr>
+                        <td colspan="6" scope="row">Non-Competitive Acquisition Methods List</td>
+                        <td>1501</td>
+                    </tr>
+                    <tr>
+                        <td colspan="6" scope="row">Non-Competitively Bid (NCB) Purchases and Purchasing Authority</td>
+                        <td>1502</td>
+                    </tr>
+                    <tr>
+                        <td colspan="6" scope="row">NCB Justification Process</td>
+                        <td>1503</td>
+                    </tr>
+                    <tr>
+                        <td colspan="6" scope="row">Purchase Document Amendments and the NCB Justification</td>
+                        <td>1504</td>
+                    </tr>
+                    <tr>
+                        <td colspan="6" scope="row">Special Category NCB Request (SCR)</td>
+                        <td>1505</td>
+                    </tr>
+                    <tr>
+                        <td colspan="6" scope="row">Purchases Exempt from the NCB Process</td>
+                        <td>1506</td>
+                    </tr>
+                    <tr>
+                        <td colspan="6" scope="row">New Proprietary Software and Existing Proprietary Software Maintenance/Upgrade Renewals </td>
+                        <td>1507</td>
+                    </tr>
+                    <tr>
+                        <td colspan="6" scope="row">Procurement Approach for Exempt and NCB Contract Activities</td>
+                        <td>1508</td>
+                    </tr>
+                    <tr>
+                        <td colspan="6" scope="row">Interagency Agreements</td>
+                        <td>1509</td>
+                    </tr>
+                    <tr>
+                        <td colspan="6" scope="row">Fair and Reasonable (F&amp;R) Acquisition Method Purchases</td>
+                        <td>1510</td>
+                    </tr>
+            </tbody>
+        </table>
+    </div>
+    <div class="modal">Please wait... We are generating the manual...</div>
+<style>
+    .scWebEditInput {
+    
+    width:auto;
+    }
+
+
+</style>
+<div class="row">
+    <h1>ACQUISITION METHOD - NON-COMPETITIVE  - 1500</h1>
+    <p>
+        <h4 style="margin-top: 15pt; margin-bottom: 6pt; text-align: left;"><span>Introduction</span></h4>
+<p style="color: #000000; margin-top: 6pt; margin-bottom: 6pt;"><span></span><span style="background-color: transparent;">The state is committed to a policy of competitive procurement and contracting that promotes and provides for open and fair competition when competition is known to exist.&nbsp; This chapter describes the process departments must follow when executing a transaction where no known competition exists, i.e., an NCB transaction.</span></p>
+<p style="color: #000000; margin-top: 6pt; margin-bottom: 6pt;"><span style="background-color: transparent;"></span></p>
+<p style="color: #000000; margin-top: 6pt; margin-bottom: 6pt;"><span style="background-color: transparent;">Also described is the purchasing authority necessary before executing an NCB purchase, the requirements that shall be followed, the necessary forms, and potential consequences when a department has a significant number of repeat NCB purchases.</span></p>
+<p style="color: #000000; margin-top: 6pt; margin-bottom: 6pt;"><span style="background-color: transparent;">When executing a transaction that limits competitive bidding to a specified brand or trade name (LTB) and more than one supplier is available, departments are required to follow the LTB process in chapter 1407.</span></p>
+<p style="color: #000000; margin-top: 6pt; margin-bottom: 15pt;"><span style="background-color: transparent;"><strong><span>Note:</span></strong> Requests related to IT Reportable Projects or Telecommunications acquisitions must be submitted to and processed by the California Department of Technology (CDT). Departments should contact CDT at <a href="mailto:TechnologyProcurements@state.ca.gov"><span>TechnologyProcurements@state.ca.gov</span></a></span></p>
+    </p>
+    
+</div>
+            <hr />
+<div class="row">
+    <h1>Non-Competitive Acquisition Methods List - 1501</h1>
+        <p>
+            <strong>(Revised: 12/2025 )</strong>
+        </p>
+    <p>
+        <p style="margin-top: 15pt; margin-bottom: 6pt;"><span>Once the acquisition type is identified, the next step is to identify the acquisition method. </span></p>
+<p style="margin-bottom: 10pt;"><span>An acquisition method identifies how the purchase is to be made and what key activities within the procurement process should be followed.</span></p>
+<table>
+    <tbody>
+        <tr>
+            <td style="background: #002060; border-style: solid; border-width: 1pt; text-align: left;">
+            <p style="margin-bottom: 0.0001pt; text-align: center;"><strong><span style="color: white;">FI$Cal Acquisition Method Value</span></strong></p>
+            </td>
+            <td style="background: #002060; border-style: solid; border-width: 1pt; text-align: left;">
+            <p style="margin-bottom: 0.0001pt; text-align: center;"><strong><span style="background-color: #002060; text-align: center; color: white;">Acquisition Method</span></strong></p>
+            </td>
+            <td style="background: #002060; border-style: solid; border-width: 1pt; text-align: left;">
+            <p style="margin-bottom: 0.0001pt; text-align: center;"><strong><span style="color: white;"> Acquisition Method - Detail</span></strong></p>
+            </td>
+            <td style="background: #002060; border-style: solid; border-width: 1pt; text-align: left;">
+            <p style="margin-bottom: 0.0001pt; text-align: center;"><strong><span style="color: white;">Description</span></strong></p>
+            </td>
+        </tr>
+        <tr>
+            <td style="border-style: solid; border-width: 1pt; text-align: center;">011</td>
+            <td style="border-style: solid; border-width: 1pt; text-align: center;">Non-Competitive</td>
+            <td style="border-style: solid; border-width: 1pt; text-align: center;"><a href="https://www.dgs.ca.gov/PD/Resources/SCM/TOC/15/15-02">Non-Competitively Bid (NCB)</a></td>
+            <td valign="center" style="border-style: solid; border-width: 1pt; text-align: left; padding: 0in 4pt;">Non-competitively bid contracts as a result of an approved NCB Justification or Special Category Request (SCR). These are non-competitive transactions adhering to a specific approval process in which only a single supplier is afforded the opportunity to offer the state a price for the specified goods or services.</td>
+        </tr>
+        <tr>
+            <td style="border-style: solid; border-width: 1pt; text-align: center;">012</td>
+            <td style="border-style: solid; border-width: 1pt; text-align: center;">Non-Competitive</td>
+            <td style="border-style: solid; border-width: 1pt; text-align: center;"><a href="https://www.dgs.ca.gov/PD/Resources/SCM/TOC/15/15-10">Fair and Reasonable</a></td>
+            <td valign="center" style="border-style: solid; border-width: 1pt; text-align: left; padding: 0in 4pt;">Acquisitions under $20,000 that are awarded based on one of five techniques used to determine whether or not a supplier's price can be determined to be fair and reasonable.</td>
+        </tr>
+        <tr>
+            <td style="border-style: solid; border-width: 1pt; text-align: center;">013</td>
+            <td style="border-style: solid; border-width: 1pt; text-align: center;"><span style="text-align: center;">Non-Competitive&nbsp;</span></td>
+            <td style="border-style: solid; border-width: 1pt; text-align: center;"><a href="https://dor.ca.gov/Home/CommunityRehabPrograms">Community Based Rehabilitation Program (CRP)&nbsp;</a><a href="https://dor.ca.gov/Home/CommunityRehabPrograms"></a></td>
+            <td valign="center" style="border-style: solid; border-width: 1pt; text-align: left; padding: 0in 4pt;">Non-competitively bid contracts that meet the criteria established by Welfare and Institutions Code, Section <a rel="noopener noreferrer" href="https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=WIC&amp;sectionNum=19404" target="_blank">19404</a>. An NCB Justification is NOT required.</td>
+        </tr>
+        <tr>
+            <td style="border-style: solid; border-width: 1pt; text-align: center;">014</td>
+            <td style="border-style: solid; border-width: 1pt; text-align: center;">Non-Competitive</td>
+            <td style="border-style: solid; border-width: 1pt; text-align: center;">Emergency - Public Contract Code</td>
+            <td valign="center" style="border-style: solid; border-width: 1pt; text-align: left; padding: 0in 4pt;">Non-competitively bid contracts that meet the criteria established by Public Contract Code (PCC)&nbsp;<a rel="noopener noreferrer" href="https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=1102.&amp;lawCode=PCC" target="_blank">1102</a>, <a rel="noopener noreferrer" href="https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=10340.&amp;lawCode=PCC" target="_blank">10340</a>, <a rel="noopener noreferrer" href="https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=10302.&amp;lawCode=PCC" target="_blank">10302</a>, <a rel="noopener noreferrer" href="https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=12102.&amp;lawCode=PCC" target="_blank">12102</a>, <a rel="noopener noreferrer" href="https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=12102.1.&amp;lawCode=PCC" target="_blank">12102.1</a>. An NCB Justification is NOT required. Dollar thresholds are not enforced.</td>
+        </tr>
+        <tr>
+            <td style="border-style: solid; border-width: 1pt; text-align: center;">015</td>
+            <td style="border-style: solid; border-width: 1pt; text-align: center;">Non-Competitive</td>
+            <td style="border-style: solid; border-width: 1pt; text-align: center;">Emergency - Non-Natural Disaster</td>
+            <td valign="center" style="border-style: solid; border-width: 1pt; text-align: left; padding: 0in 4pt;">Non-competitively bid contracts that meet SCM criteria and that are subject to purchasing authority dollar thresholds. Example: A pipe breaks in the restroom and causes flooding. A plumber needs to be called to address the issue.</td>
+        </tr>
+        <tr>
+            <td style="border-style: solid; border-width: 1pt; text-align: center;">016</td>
+            <td style="border-style: solid; border-width: 1pt; text-align: center;">Non-Competitive</td>
+            <td style="border-style: solid; border-width: 1pt; text-align: center;"><a href="https://www.dgs.ca.gov/PD/Resources/SCM/TOC/15/15-09">Exempt by Law - Interagency Agreement</a></td>
+            <td valign="center" style="border-style: solid; border-width: 1pt; text-align: left; padding: 0in 4pt;">Agreements between California state agencies, agreements with a California State University campus, in some instances agreements with a University of California campus or Regents (UC) that adhere to SCM requirements. Terms and conditions for IAAs are used and subcontracting is not used to circumvent state contracting laws/policy. An NCB Justification is NOT required. Example: State agency "A" provides accounting and budgeting services to state agency "B" and "B" pays "A" for the service.</td>
+        </tr>
+        <tr>
+            <td style="border-style: solid; border-width: 1pt; text-align: center;">017</td>
+            <td style="border-style: solid; border-width: 1pt; text-align: center;">Non-Competitive</td>
+            <td style="border-style: solid; border-width: 1pt; text-align: center;">Exempt by Law - Interagency Agreement - CA Dept. of Tech</td>
+            <td valign="center" style="border-style: solid; border-width: 1pt; text-align: left; padding: 0in 4pt;"><span>State agencies are required to purchase certain services from the California Department of Technology (CDT). Although CDT has the authority to direct bill state agencies, some state agencies utilize an IAA when contracting for these services. When an IAA is used, it may be subject to DGS/PD oversight per PCC&nbsp;<a rel="noopener noreferrer" href="https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=12100.&amp;lawCode=PCC" target="_blank">12100</a>. If so, state agencies may enter into these contracts with CDT under DGS/PD delegated purchasing authority with an UNLIMITED purchasing authority dollar threshold.</span><br />
+            </td>
+        </tr>
+        <tr>
+            <td style="border-style: solid; border-width: 1pt; text-align: center;">018</td>
+            <td style="border-style: solid; border-width: 1pt; text-align: center;">Non-Competitive</td>
+            <td style="border-style: solid; border-width: 1pt; text-align: center;">Exempt by Law - Interagency Agreement - Office of State Publishing</td>
+            <td valign="center" style="border-style: solid; border-width: 1pt; text-align: left; padding: 0in 4pt;">State agencies are required to purchase printing services from OSP prior to contracting with suppliers.</td>
+        </tr>
+        <tr>
+            <td style="border-style: solid; border-width: 1pt; text-align: center;">019</td>
+            <td style="border-style: solid; border-width: 1pt; text-align: center;">Non-Competitive</td>
+            <td style="border-style: solid; border-width: 1pt; text-align: center;">Exempt by Law - &nbsp;
+            <p>California Correctional Training and Rehabilitation Authority (CALCTRA)</p>
+            </td>
+            <td valign="center" style="border-style: solid; border-width: 1pt; text-align: left; padding: 0in 4pt;"><span>State agencies are required to purchase goods and services offered by </span>
+            <p>CALCTRA<span style="background-color: transparent;">.&nbsp;</span><span style="background-color: transparent;">CALCTRA</span><span style="background-color: transparent;">&nbsp;acquisitions for goods are conducted under DGS/PD purchasing authority.</span></p>
+            </td>
+        </tr>
+        <tr>
+            <td style="border-style: solid; border-width: 1pt; text-align: center;">020</td>
+            <td style="border-style: solid; border-width: 1pt; text-align: center;">Non-Competitive</td>
+            <td style="border-style: solid; border-width: 1pt; text-align: center;">Exempt by Law - Interagency Agreement - Surplus Property</td>
+            <td valign="center" style="border-style: solid; border-width: 1pt; text-align: left; padding: 0in 4pt;">State agencies are required to acquire surplus property from the DGS Surplus Property before contracting with suppliers.</td>
+        </tr>
+        <tr>
+            <td style="border-style: solid; border-width: 1pt; text-align: center;">021</td>
+            <td style="border-style: solid; border-width: 1pt; text-align: center;">Non-Competitive</td>
+            <td style="border-style: solid; border-width: 1pt; text-align: center;">Exempt by Law - Legal Services</td>
+            <td valign="center" style="border-style: solid; border-width: 1pt; text-align: left; padding: 0in 4pt;"><span>Contracts for legal defense, legal advice, or legal services by an attorney or the attorney's staff.</span></td>
+        </tr>
+        <tr>
+            <td style="border-style: solid; border-width: 1pt; text-align: center;">022</td>
+            <td style="border-style: solid; border-width: 1pt; text-align: center;">Non-Competitive</td>
+            <td style="border-style: solid; border-width: 1pt; text-align: center;">Exempt by Law - Other (buyer must indicate law)</td>
+            <td valign="center" style="border-style: solid; border-width: 1pt; text-align: left; padding: 0in 4pt;">The purchase of goods or services based on a law that exempts these transactions from competition. Although exempt from competition, these transactions are not exempt from DGS oversight. Example would include contracts with other public entities such as another state, local, or Federal agency pursuant to PCC&nbsp;<a rel="noopener noreferrer" href="https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=10335.&amp;lawCode=PCC" target="_blank">10335(a)</a> &amp; PCC&nbsp;<a rel="noopener noreferrer" href="https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=10340.&amp;lawCode=PCC" target="_blank">10340(b)(3)</a>.</td>
+        </tr>
+        <tr>
+            <td style="border-style: solid; border-width: 1pt; text-align: center;">023</td>
+            <td style="border-style: solid; border-width: 1pt; text-align: center;">Non-Competitive</td>
+            <td style="border-style: solid; border-width: 1pt; text-align: center;">Exempt by Policy - Convention and Conference Facility Contracts&nbsp;</td>
+            <td valign="center" style="border-style: solid; border-width: 1pt; text-align: left; padding: 0in 4pt;">Services for conventions and conference facilities, including room rentals, do not have to be competitively bid if under $250,000.</td>
+        </tr>
+        <tr>
+            <td style="border-style: solid; border-width: 1pt; text-align: center;">024</td>
+            <td style="border-style: solid; border-width: 1pt; text-align: center;">Non-Competitive</td>
+            <td style="border-style: solid; border-width: 1pt; text-align: center;">Exempt by Policy - Proprietary - Maintenance</td>
+            <td valign="center" style="border-style: solid; border-width: 1pt; text-align: left; padding: 0in 4pt;">Proprietary maintenance services meeting criteria noted in the SCM may be executed without an NCB Justification up to the dollar thresholds identified in SCM (currently $250,000) and must not exceed purchasing authority dollar thresholds.</td>
+        </tr>
+        <tr>
+            <td style="border-style: solid; border-width: 1pt; text-align: center;">025</td>
+            <td style="border-style: solid; border-width: 1pt; text-align: center;">Non-Competitive</td>
+            <td style="border-style: solid; border-width: 1pt; text-align: center;">Exempt by Policy - Proprietary - Software</td>
+            <td valign="center" style="border-style: solid; border-width: 1pt; text-align: left; padding: 0in 4pt;">Proprietary software purchases meeting criteria noted in the SCM may be executed without an NCB Justification up to the dollar thresholds identified in SCM and must not exceed purchasing authority dollar thresholds. </td>
+        </tr>
+        <tr>
+            <td style="border-style: solid; border-width: 1pt; text-align: center;">026</td>
+            <td style="border-style: solid; border-width: 1pt; text-align: center;">Non-Competitive</td>
+            <td style="border-style: solid; border-width: 1pt; text-align: center;">Exempt by Policy - Proprietary -Subscriptions, Publications, Technical Manuals</td>
+            <td valign="center" style="border-style: solid; border-width: 1pt; text-align: left; padding: 0in 4pt;">Proprietary subscriptions, proprietary publications, and/or technical manuals (manuals, law books, technical manuals, technical services related to publications, etc.) regardless of media format. May be executed without an NCB Justification up to the dollar thresholds identified in SCM (currently $250k) and must not exceed purchasing authority dollar thresholds.</td>
+        </tr>
+        <tr>
+            <td style="border-style: solid; border-width: 1pt; text-align: center;">027</td>
+            <td style="border-style: solid; border-width: 1pt; text-align: center;">Non-Competitive</td>
+            <td style="border-style: solid; border-width: 1pt; text-align: center;">Exempt by Policy - Subvention Contracts/Local Assistance</td>
+            <td valign="center" style="border-style: solid; border-width: 1pt; text-align: left; padding: 0in 4pt;">Agreements providing assistance to local governments and aid to the public directly or through an intermediary, such as a nonprofit corporation organized for that purpose.</td>
+        </tr>
+        <tr>
+            <td style="border-style: solid; border-width: 1pt; text-align: center;">028</td>
+            <td style="border-style: solid; border-width: 1pt; text-align: center;">Non-Competitive</td>
+            <td style="border-style: solid; border-width: 1pt; text-align: center;">Exempt by Policy - Other (buyer must indicate policy)</td>
+            <td valign="center" style="border-style: solid; border-width: 1pt; text-align: left; padding: 0in 4pt;">SCM policy identifies certain goods/services that are exempt from competition.</td>
+        </tr>
+    </tbody>
+</table>
+<br />
+    </p>
+    
+</div>
+            <hr />
+<div class="row">
+    <h1>Non-Competitively Bid (NCB) Purchases and Purchasing Authority - 1502</h1>
+    <p>
+        <h4 style="margin-top: 15pt; margin-bottom: 6pt; text-align: left;"><span>NCB Purchasing</span></h4>
+<p style="margin-bottom: 6pt; text-align: left;"><span>NCB contracts are limited by statute in accordance with Public Contract Code, Sections <a rel="noopener noreferrer" href="https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=12102.&amp;lawCode=PCC" target="_blank">12102</a> and <a rel="noopener noreferrer" href="https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=12102.1.&amp;nodeTreePath=3.2.6&amp;lawCode=PCC" target="_blank">12102.1</a> for IT goods and services and Sections <a href="https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=10301.&amp;lawCode=PCC">10301</a> and <a href="https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=10302.&amp;nodeTreePath=3.2.3.3&amp;lawCode=PCC">10302</a> for non-IT goods to the following conditions:</span></p>
+<ul>
+    <li style="margin-bottom: 6pt; text-align: left;"><span>Proposed acquisition of Goods and Services are the only Goods and Services that meet the State&rsquo;s need, or;</span></li>
+    <li style="margin-bottom: 15pt; text-align: left;"><span>Emergencies, where immediate acquisition is necessary for the protection of the public health, welfare or safety.</span></li>
+</ul>
+<h4 style="color: #000000; margin-bottom: 6pt;"><span>NCB Purchasing Authority</span></h4>
+<p style="margin-bottom: 6pt;"><span>Departments are granted purchasing authority on acquisition methods for which they have applied. If a department elects to apply for IT or Non-IT Goods purchasing authority, NCB contract authority will be granted for IT or Non-IT Goods.</span></p>
+<p style="margin-bottom: 6pt;"><span>A department&rsquo;s Purchasing Authority Approval Letter (PAAL) designates NCB thresholds for both the justification and contract. There is a distinction between both, since the justification must be approved prior to a contract being approved and executed.</span></p>
+<p style="margin-bottom: 15pt;"><span>Departments should reference their PAAL for pre-procurement requirements.</span></p>
+<h4 style="color: #000000; margin-bottom: 6pt;"><span>NCB Justification Dollar Threshold Maximum</span></h4>
+<p style="margin-bottom: 6pt;"><span>For <strong><span style="text-decoration: underline;">Non-IT Goods</span></strong> and <strong><span style="text-decoration: underline;">IT Goods and Services</span></strong>, a department&rsquo;s NCB justification dollar threshold is set at $25,000.00 per transaction. The dollar threshold maximum excludes sales tax and use tax, finance charges, postage and handling.&nbsp; Shipping charges are also excluded from the dollar threshold limits unless the shipping charge is included in the evaluation such as Free on Board (FOB), Origin, Freight Collect, or FOB Destination.</span></p>
+<p style="margin-bottom: 6pt;"><span>For <strong><span style="text-decoration: underline;">Non-IT Services</span></strong>, the NCB justification threshold for all departments is $9,999 per transaction. NCB justifications for non-IT services valued at $20,000 and above must be sent to DGS/PD/Dispute Resolution Unit (DRU) for review and approval.</span></p>
+<p style="margin-bottom: 6pt;"><span>Departments without approved purchasing authority, or when the dollar value of the NCB justification exceeds a department&rsquo;s approved dollar threshold, the department must submit the required NCB justification request to DGS/PD/DRU or CDT (if applicable) for review and approval.</span></p>
+<p style="margin-bottom: 15pt;"><span>Click here for contact information for <a rel="noopener noreferrer" href="https://www.dgs.ca.gov/PD/Services/Page-Content/Procurement-Division-Services-List-Folder/Protest-Proposed-Awarded-Contract" target="_blank">DGS/PD/DRU</a> and <a rel="noopener noreferrer" href="https://www.dgs.ca.gov/PD/About/Page-Content/PD-Branch-Intro-Accordion-List/Acquisitions/One-Time-Acquisitions" target="_blank">DGS/PD/OTA</a></span></p>
+<h4 style="color: #000000; margin-bottom: 6pt;"><span>Purchases Under $20,000</span></h4>
+<p style="margin-bottom: 6pt;"><span>Departments with purchasing authority may solicit a bid from a single source for transactions under $20,000 when pricing is determined to be fair and reasonable. In this case, no NCB justification is required if fair and reasonable pricing is established and documented.&nbsp; Refer to the Fair and Reasonable Acquisition Method for examples of fair and reasonable pricing methods.</span></p>
+<p style="margin-bottom: 15pt;"><span>Documentation to support fair and reasonable pricing must be retained in the procurement file.</span><span style="background-color: transparent;"></span></p>
+    </p>
+    
+</div>
+            <hr />
+<div class="row">
+    <h1>NCB Justification Process - 1503</h1>
+    <p>
+        <h4 style="margin-top: 15pt; margin-bottom: 6pt; text-align: left;"><span>NCB Justification Methods</span></h4>
+<p style="margin-bottom: 6pt; text-align: left;"><span>There are two methods for justifying NCB purchases as follows:</span></p>
+<ul>
+    <li style="margin-bottom: 6pt; text-align: left;"><span>NCB justifications executed on an individual<span style="letter-spacing: -1.3pt;"> </span>basis.</span></li>
+    <li style="margin-bottom: 15pt; text-align: left;"><span>Special Category NCB Request (SCR), where a department determines that a significant number of repeat NCB purchases for a particular category of goods and/or services will occur during a specified period of<span style="letter-spacing: -1.35pt;"> </span>time.</span></li>
+</ul>
+<h4 style="color: #000000; margin-bottom: 6pt;"><span>NCB Justification Documents</span></h4>
+<p style="margin-bottom: 6pt;"><span><strong>All NCB Justifications must be submitted and approved electronically through the DGS NCB Portal.</strong></span></p>
+When completing the NCB Justification, departments must respond to all questions clearly and concisely and must fully justify:
+<ul>
+    <li style="margin-bottom: 6pt;"><span>why a particular good or service is restricted/unique</span></li>
+    <li style="margin-bottom: 6pt;"><span>how the background of events prompted the request</span></li>
+    <li style="margin-bottom: 6pt;"><span>what the consequences are if the good or service is not purchased</span></li>
+    <li style="margin-bottom: 6pt;"><span>that no competition exists, based on market research efforts</span></li>
+</ul>
+<p style="margin-bottom: 6pt;"><span>In addition, departments must document how the price is fair and reasonable. This includes providing a basis of the comparison used such as current market rates, historical pricing, LPA pricing, contracts for similar services, etc.</span></p>
+<p style="margin-bottom: 6pt;"><span>Finally, departments must describe any cost savings realized or avoided when selecting a particular good or service. Departments must quantify and substantiate their response.</span></p>
+<p style="margin-bottom: 6pt;"><span>The NCB Justification portal contains a set of consistent questions required for all NCBs, however, DGS reserves the right to ask additional questions that would serve to strengthen and clarify the unique circumstance, which has prompted the NCB. Additional questions may not always be consistent since no NCB is identical.</span></p>
+<p style="margin-bottom: 15pt;"><span>Example: An NCB for a Non-IT Good will generate different questions from an NCB for IT Goods or Non-IT Services. All three (3) will have very unique characteristics, therefor requiring additional questions depending on the circumstance.</span></p>
+<h4 style="color: #000000; margin-bottom: 6pt;"><span>Signature Authority</span></h4>
+<p style="margin-bottom: 6pt;"><span>Buyers must secure the proper signatures for NCB Justifications&nbsp;processed with the departments NCB Justification purchasing authority and necessary&nbsp;approvals on the NCB Justification in the portal. The NCB Justification requires the specified approvals/signatures(s) regardless of whether or not the justification is submitted to the DGS/PD or CDT (if applicable) for approval.</span></p>
+<ul>
+    <li><strong><span>Approval/Signature Instructions for Agencies with an Agency Secretary</span></strong></li>
+    <p><span>The NCB Justification requires approval by Agency Secretary or Agency Undersecretary and the department director or designee. The Agency Secretary may designate one person, in addition to Agency Undersecretary, to sign on his/her behalf, of cabinet officer level (e.g., Assistant Undersecretary, Deputy Secretary, etc., the actual title is dependent upon the Agency&rsquo;s organizational structure). The department director may delegate review and approval authority to his/her deputy directors and/or the Procurement and Contracting Officer. The director&rsquo;s designee shall send ratification notification to their director upon the designee&rsquo;s approval of the NCB transaction. The typed name and signature must match for both signatures.</span></p>
+</ul>
+<ul>
+    <li><strong><span>Signature Instructions for Agencies that do not have an Agency Secretary</span></strong></li>
+    <p><span>The NCB Justification requires approval by the highest-ranking executive officer or designee. The highest-ranking officer may designate one person to sign on his/her behalf subject to the DGS approval. The highest-ranking officer may delegate review and approval authority to his/her deputy directors and/or the Procurement and Contracting Officer. The designee shall send ratification notification to their highest-ranking executive officer upon their approval of the NCB. The typed name and signature must match.</span></p>
+</ul>
+<p style="margin-bottom: 15pt;"><span>The DGS/PD will maintain a file of the names and titles of designees.</span></p>
+<h4 style="color: #000000; margin-bottom: 6pt;"><span>File Documentation</span></h4>
+<p style="margin-bottom: 15pt;"><span>Click here for a list of <a rel="noopener noreferrer" rel="noopener noreferrer" href="https://www.dgs.ca.gov/-/media/F4E9E9FC597840C28C6515B66BB79D0A.ashx" target="_blank">file documentation</a> required for NCB contracts.</span><span style="background-color: transparent;"></span></p>
+<h4 style="color: #000000; margin-bottom: 6pt;"><span>NCB Justification Submission Timeline</span></h4>
+<p><span>NCB Justification's require thorough review and analysis and as such, require a minimum of 45 days to process (justification portion only). If an NCB is received by DGS less than the minimum 45 days for review and approval, the submitting agency or department will be notified that goods are not to be purchased prior to determination of NCB approval or non-approval. Any goods or services purchased prior to the approval or non-approval date will require a claim to be submitted to the DGS Government Claims Program.</span></p>
+<p style="margin-bottom: 15pt;"><span>In addition, to ensure the state&rsquo;s interests are adequately protected, NCBs&nbsp;</span><span style="background-color: transparent;">are not to be approved when the identified start date of the contract or&nbsp;</span><span style="background-color: transparent;">effective date of the amendment has passed, except under exceptional&nbsp;</span><span style="background-color: transparent;">circumstances as described below (Section 6.2.5). If there is no exceptional circumstance, the agency or department will be advised to notify the business entity to file a claim with the DGS Government Claims Program for compensation for goods or services already received.</span></p>
+<h4 style="color: #000000; margin-bottom: 6pt;"><span>Examples of Appropriate and Inappropriate Justifications</span></h4>
+<p><span>Departments should refer to the examples below when submitting an NCB Justification request.</span></p>
+<p style="text-align: left;"><span>A department has identified during their quarterly review that a specific good or service is needed.</span></p>
+<table border="1">
+    <tbody>
+        <tr>
+            <td style="background: #002060; border-style: solid;">
+            <p style="margin-bottom: 0.0001pt; text-align: center;"><strong><span style="color: white;">Appropriate</span></strong></p>
+            </td>
+            <td style="background: #002060; border-style: solid;">
+            <p style="margin-bottom: 0.0001pt; text-align: center;"><strong><span style="color: white;">Inappropriate</span></strong></p>
+            </td>
+        </tr>
+        <tr>
+            <td valign="top" style="padding: 2pt; border-style: solid;"><span></span>
+            <ul>
+                <li style="text-align: left; margin-bottom: 4pt;"><span>Needs are clearly identified well in advance.</span><span></span></li>
+                <li style="text-align: left; margin-bottom: 4pt;"><span>Market survey reveals no competition other than a single vendor.</span></li>
+                <li style="text-align: left; margin-bottom: 4pt;"><span>NCB is submitted to DGS no less than 45 days in advance of the contract start date.</span></li>
+                <li style="text-align: left; margin-bottom: 4pt;"><span>Consequences are fully explained and impacts identified if unable to contract with proposed supplier.</span></li>
+                <li style="text-align: left; margin-bottom: 4pt;"><span>Respond to the questions in the NCB Justification with clarity and detailed responses.</span></li>
+                <li style="text-align: left; margin-bottom: 4pt;"><span>Cost breakdown with deliverables are clearly identified and explained on how funds will be expended.</span></li>
+            </ul>
+            </td>
+            <td valign="top" style="padding: 2pt; border-style: solid;">
+            <ul>
+                <li style="text-align: left; margin-bottom: 4pt;"><span>Inadequate contract planning that would prevent competition. For example: A contract expiring in 15 days.</span></li>
+                <li style="text-align: left; margin-bottom: 4pt;"><span>Justification responses lack enough detail to substantiate request.</span></li>
+                <li style="text-align: left; margin-bottom: 4pt;"><span>NCB submittal to DGS is less than 45 days of the contract start date.</span></li>
+                <li style="text-align: left; margin-bottom: 4pt;"><span>Insufficient information to establish cost reasonableness.</span></li>
+                <li style="text-align: left; margin-bottom: 4pt;"><span>Unwillingness to provide clarification to substantiate the request.</span></li>
+            </ul>
+            </td>
+        </tr>
+    </tbody>
+</table>
+<p style="margin-top: 10pt;"><span></span><span style="background-color: transparent;">Departments are reminded that poor procurement planning </span><strong style="background-color: transparent;"><span style="text-decoration: underline;">does not</span></strong><span style="background-color: transparent;"> justify an NCB request.</span></p>
+<p style="margin-bottom: 15pt;"><span style="background-color: transparent;">Repetitive submission of NCBs for products and services by a department (particularly within a condensed time period) is highly discouraged. Such a practice could indicate a serious flaw in the department&rsquo;s ability to properly manage contracts and acquisitions; thus, potentially putting at risk their purchasing authority and triggering an escalation process to alert their leadership.&nbsp; Repetitive submission of NCBs should not be confused with the Special Category Request, which is an approved acquisition method.</span></p>
+<h4 style="color: #000000; margin-bottom: 6pt;"><span>NCB Submission Exceptions</span></h4>
+<p><span>NCBs for purchases where goods and services have already been procured or for amendments that have already been executed may be accepted on an exceptional basis only if the contracting agency or department certifies in writing that there is good cause for lateness. A late justification letter is required, which provides a statement of detailed facts and demonstrates it is in the state&rsquo;s best interest to approve the NCB at the time submitted. Examples of good causes are limited to:</span></p>
+<ul>
+    <li><span>The underlying purchase is necessary to avoid an unexpected and emergent risk to persons or property and the NCB was processed expeditiously upon discovery of the risk;</span></li>
+    <li><span>The underlying purchase or amendment is the subject of a judicial order.</span></li>
+</ul>
+<p><strong><span>Note:</span></strong><span> In no case will an approval be given for goods and/or services that have been procured for a period greater than 30 days.</span></p>
+<p><span>Urgent risk and good cause late submittals will be evaluated on a case-by case basis upon a review of the facts and the written justification provided by the agency or department. In some cases, an NCB request may be approved prospectively, but not approved for the period that preceded the submittal of the NCB.</span></p>
+<p style="margin-bottom: 15pt;"><span>The NCB late justification letter must be signed by the Agency Secretary or Agency Undersecretary and the Department Director or Chief Deputy Director.</span></p>
+<h4 style="color: #000000; margin-bottom: 6pt;"><span>NCB Fiscal Year Deadline Dates</span></h4>
+<p><span>In order to comply with fiscal year deadlines, NCB, LTB, and SCR requests must be submitted to the Dispute Resolution Unit (DRU) as follows:</span></p>
+<table>
+    <tbody>
+        <tr>
+            <td colspan="2" style="border: 1pt solid #bfbfbf; text-align: center;"><strong><span>Information Technology (IT) Goods and Services Requests</span></strong></td>
+        </tr>
+        <tr>
+            <td style="border:1pt solid #bfbfbf;">
+            <p style="padding: 3pt;"><span>First business day in December</span></p>
+            </td>
+            <td style="border:1pt solid #bfbfbf;">
+            <div>
+            <p style="padding: 3pt; text-align: right;"><span>NCBs, LTBs, and SCRs</span></p>
+            </div>
+            </td>
+        </tr>
+        <tr>
+            <td colspan="2" style="border:1pt solid #bfbfbf;">
+            <p style="padding: 3pt; text-align: center;"><strong><span>Non-IT Goods Requests</span></strong></p>
+            </td>
+        </tr>
+        <tr>
+            <td style="border:1pt solid #bfbfbf;">
+            <p style="padding: 3pt;"><span>First business day in February</span></p>
+            </td>
+            <td style="border:1pt solid #bfbfbf;">
+            <div>
+            <p style="padding: 3pt; text-align: right;"><span>NCBs, LTBs, and SCRs</span></p>
+            </div>
+            </td>
+        </tr>
+        <tr>
+            <td colspan="2" style="border:1pt solid #bfbfbf;">
+            <p style="padding: 3pt; text-align: center;"><strong><span>Non-IT Service Requests</span></strong></p>
+            </td>
+        </tr>
+        <tr>
+            <td style="border:1pt solid #bfbfbf;">
+            <p style="padding: 3pt; margin-bottom: -0.0001pt;"><span>Requesting agencies and departments should allow 45 days prior</span></p>
+            <p style="padding: 3pt; margin-bottom: -0.0001pt;"><span>to the contract or amendment start date for the review of NCBs or SCRs.</span></p>
+            </td>
+            <td style="border:1pt solid #bfbfbf;">
+            <div>
+            <p style="text-align: left;"><span>NCBs and SCRs</span></p>
+            </div>
+            </td>
+        </tr>
+    </tbody>
+</table>
+<h4 style="color: #000000; margin-top: 15pt; margin-bottom: 6pt;"><span>NCB Process</span></h4>
+<p><span style="background-color: transparent;">The department determines a need to acquire a product from a supplier who is the only known source.</span></p>
+<p><span>The department completes NCB justification, securing appropriate approval, and submits in the NCB portal to DGS/PD/Dispute Resolution Unit (DRU) or CDT (if applicable) for review.</span></p>
+<p><span>DGS/PD/DRU will:</span></p>
+<ul>
+    <li>Review requests within 45 days.</li>
+    <li><span>Request additional information as required.</span></li>
+    <li><span>Notify the department when their request has been approved or denied.</span></li>
+</ul>
+<p style="margin-bottom: 6pt;"><span>If the NCB justification is approved and the NCB contract:</span></p>
+<ul>
+    <li><span></span><span style="background-color: transparent;">Is within the department's delegated dollar threshold for NCB contracts, the department may execute the contract. The approved NCB justification shall be maintained in the procurement file.</span>
+    <ul>
+        <li><span style="background-color: transparent;">Is above the department's delegated dollar threshold for NCB contracts, the department shall submit a request to DGS/PD/One Time Acquisitions (OTA) to process the contract on behalf of the department.</span></li>
+    </ul>
+    </li>
+</ul>
+<h4 style="color: #000000; margin-bottom: 6pt;"><span>NCB Denied</span></h4>
+<p style="margin-bottom: 15pt;"><span>If the NCB justification is denied, the DGS/PD will contact the department in the NCB portal.</span></p>
+<h4 style="color: #000000; margin-top: 15pt; margin-bottom: 6pt;"><span>NCB Corrective Action Plan</span></h4>
+<p><span>A Corrective Action Plan (CAP) is a tool that aims at reducing the use of NCBs when other acquisition methods could have been used. A CAP also allows a department to plan accordingly and seek other competitive acquisition methods to meet their program needs. The CAP will require departments to commit to specific actions within a timeline. Departments are required to fully answer the CAP question in the Justification form if the NCB is being submitted due to the following reasons:</span></p>
+<ul>
+    <li><span>insufficient time to complete the competitive acquisition process,</span></li>
+    <li><span>the goods or services could have been competitively bid or are available through an LPA, or</span></li>
+    <li><span>is being submitted outside the required NCB Submission Timeline.</span></li>
+</ul>
+<p style="margin-bottom: 15pt;"><span>Departments failings to adhere to the CAP actions required by DGS, run the risk of jeopardizing their purchasing authority. Departments are strongly encouraged to fulfill commitments outlined in their CAP.</span></p>
+<h4 style="color: #000000; margin-bottom: 6pt;"><span>Escalation Process</span></h4>
+<p><span>The escalation process serves as a tool to manage NCBs being submitted to DGS. The tool aims at encouraging departments to utilize the NCB acquisition method appropriately. While the NCB acquisition method is a valid method for acquiring goods and services, it is not intended to circumvent the competitive process.</span></p>
+<p style="margin-bottom: 4pt;"><span>Step 1- If a Department submits 20% or more non-compliant NCBs within a quarter.</span></p>
+<p style="margin-bottom: 4pt;"><span>Step 2- If a Department submits 35% or more non-compliant NCBs within a quarter.</span></p>
+<p style="margin-bottom: 10pt;"><span>Step 3- If a Department submits 50% or more non-compliant NCBs within a quarter.</span></p>
+<table border="1">
+    <tbody>
+        <tr>
+            <td style="background: #002060; padding: 3pt; border-style: solid; border-width: 1pt; text-align: center;">
+            <p style="margin-bottom: 0.0001pt; text-align: center;"><strong><span style="text-align: center; color: white;">Non-compliance</span></strong></p>
+            </td>
+            <td style="background: #002060; padding: 3pt; border-style: solid; border-width: 1pt; text-align: center;">
+            <p style="margin-bottom: 0.0001pt; text-align: center;"><strong><span style="text-align: center; color: white;">Consequence</span></strong></p>
+            </td>
+        </tr>
+        <tr>
+            <td style="padding: 3pt; border-style: solid; text-align: center;"><span></span>
+            <p style="margin-right: 9.75pt;"><span>Step 1 (20%)</span></p>
+            </td>
+            <td style="padding: 3pt; border-style: solid; text-align: left;"><span style="text-align: center; color: #0d0e00;">Letter sent to Manager &amp; PCO**</span></td>
+        </tr>
+        <tr>
+            <td style="padding: 3pt; border-style: solid; text-align: center;"><span></span>
+            <p style="margin-right: 9.75pt;"><span>Step 2 (35%)</span></p>
+            </td>
+            <td style="padding: 3pt; border-style: solid; text-align: left;"><span style="text-align: center; color: #0d0e00;">Letter sent to Deputy Director &amp; cc Manager, PCO*</span></td>
+        </tr>
+        <tr>
+            <td style="padding: 3pt; border-style: solid; text-align: center;">
+            <p style="margin-right: 9.75pt;"><span>Step 3 (50%)</span></p>
+            </td>
+            <td style="padding: 3pt; border-style: solid; text-align: left;"><span style="text-align: center; color: #0d0e00;">Letter sent to Agency Secretary &amp; cc Manager, PCO, Deputy Director, PAU*</span>
+            </td>
+        </tr>
+    </tbody>
+</table>
+&nbsp;
+<p><span style="background-color: transparent;"></span><span style="background-color: transparent;">*DGS will require departments to complete our Basic Acquisition Certification class provided by CalPCA.</span></p>
+<p><span style="background-color: transparent;">**DGS will require or suggest completion of NCB, Contract Management, and Statement of Work workshops provided by CalPCA.</span></p>
+<p style="margin-bottom: 15pt;"><span style="background-color: transparent;">NCB CAP tracking analysis will be done on a quarterly basis. Quarters will begin on the first day of the fiscal year (July 1). DGS will use the intake date to determine which quarter an NCB is recorded. For percentages to be utilized as a metric, a department must have submitted a minimum of 5 NCBs within a quarter. Departments submitting less than 5 NCBs in a quarter will be handled on a case-by-case basis.</span></p>
+<h4 style="margin-bottom: 6pt; text-align: left;"><span>LPA Transactions and NCB</span></h4>
+<p><span>Department buyers must carefully review individual LPA User Instructions to determine if the LPA is exempt from competitive bidding.</span></p>
+<p><span>State agencies must use the NCB Acquisition Method, when only one supplier is known to sell the goods or services needed and offers cannot be obtained through available LPA contracts.</span></p>
+<p><span>The NCB Acquisition Method must be used for amendments to previously approved LPA transactions when the amendment requires an NCB Justification.&nbsp; These amendments must be executed using the NCB Acquisition Method and adhere to the NCB Justification and NCB contract approval process.</span></p>
+<p style="margin-bottom: 15pt;"><span>The NCB Justification and NCB contract approval process is not required if the individual LPA User Instructions state that the contract is exempt from obtaining offers. This exemption typically applies when DGS/PD has competitively bid an LPA, obtained a statewide NCB Justification and NCB contract when creating an LPA, or where the DGS has approved a categorical exemption to competition.</span><span style="background-color: transparent;"></span></p>
+<h4 style="margin-bottom: 6pt; text-align: left;"><span>Known Suppliers Outside LPAs</span></h4>
+<p style="margin-bottom: 15pt;"><span></span><span style="background-color: transparent;">Departments must conduct a competitive solicitation if suppliers are known outside of CMAS contractors or Master Agreement (MA) contracts that can meet the department&rsquo;s requirements.</span></p>
+    </p>
+    
+</div>
+            <hr />
+<div class="row">
+    <h1>Purchase Document Amendments and the NCB Justification - 1504</h1>
+    <p>
+        <h4 style="margin-top: 20pt; margin-bottom: 6pt; text-align: left;"><span>When NCB Process is Applicable</span></h4>
+<p style="margin-bottom: 15pt; text-align: left;"><span>If the original transaction, either competitive or LPA, did not evaluate option(s) for changes, then the amendment must comply with the NCB process. This includes amendments for increases and decreases to quantity, dollar amount, and time.</span></p>
+<h4 style="color: #000000; margin-bottom: 6pt;"><span>When an Amendment Does Not Require an NCB</span></h4>
+<p style="margin-bottom: 6pt;"><span>Amendments to existing purchase documents are not subject to the NCB requirements if the following has occurred:</span></p>
+<ul>
+    <li style="margin-bottom: 6pt;"><span><span style="text-decoration: underline;">Competitively bid<span style="letter-spacing: -0.7pt;"> </span>contracts</span>:</span>
+    <ul>
+        <li style="margin-bottom: 15pt;"><span>Which included option(s) for changes (e.g., quantity or time) may be amended consistent with the terms of the original contract providing for such amendment(s) if such options were evaluated during the solicitation<span style="letter-spacing: -0.45pt;"> </span>process.</span></li>
+    </ul>
+    </li>
+    <li style="margin-bottom: 15pt;"><span></span><span style="text-decoration: underline;">LPAs for goods and services:</span>
+    <ul>
+        <li style="margin-bottom: 15pt;"><span style="text-decoration: underline;"></span>Original orders, which include options for changes (e.g., quantity or time), that were<span style="background-color: transparent; letter-spacing: -1.6pt;"> </span><span style="background-color: transparent;">evaluated and considered in the selection for award during the Request for Offer (RFO) process, may be amended consistent with the terms of the original order, provided that the original order allowed for</span><span style="background-color: transparent; letter-spacing: -1.6pt;"> </span><span style="background-color: transparent;">amendments.</span></li>
+    </ul>
+    </li>
+</ul>
+<ul>
+    <li><span style="background-color: transparent; text-decoration: underline;">Competitive contracts and LPA orders amended for incidental omissions, for example:</span><span style="text-decoration: underline;"></span>
+    <ul>
+        <li><span style="background-color: transparent;">Transposed numbers</span></li>
+        <li><span style="background-color: transparent;">Missing contact names</span></li>
+        <li><span style="background-color: transparent;">Mistyped addresses</span></li>
+    </ul>
+    </li>
+</ul>
+<h4 style="color: #000000; margin-top: 15pt; margin-bottom: 6pt;"><span>Amendment Requirements Based on Cumulative Dollar Value</span></h4>
+<p><span>The requirements for amending existing purchase documents are based on the cumulative dollar value of the purchase after including the amendment.</span></p>
+<p style="margin-bottom: 2pt;"><span style="text-decoration: underline;">Example:</span></p>
+<p class="TableParagraph" style="margin-left: 1.4pt;"><span>A $200,000.00 contract plus a $60,000.00 amendment shall be considered a&nbsp;</span><span style="background-color: transparent;">$260,000.00 contract. The processing of an amendment through the NCB approval cycle is based upon the amended total value of the contract.</span></p>
+<p class="TableParagraph" style="margin-bottom: 15pt; margin-left: 1.4pt;"><span style="background-color: transparent;"><strong><span>Note: </span></strong>If your amendment and original contract amount (total contract amount) surpasses your purchasing authority threshold, the contract will be executed by DGS/PD.</span></p>
+<h4 style="margin-bottom: 6pt; text-align: left;"><span>Exceeding the Fair &amp; Reasonable Acquisition Method Dollar Threshold&nbsp;</span></h4>
+<p style="margin-bottom: 15pt;"><span>The NCB process must be followed if an amendment will cause the original transaction amount to exceed $20,000.00 and the original transaction was awarded using Fair and Reasonable Acquisition Method. The amendment shall be processed using the NCB Acquisition Method and adhere to the NCB process described herein.</span></p>
+<h4 style="margin-bottom: 6pt; text-align: left;"><span>SCPRS Reporting Responsibilities</span></h4>
+<p style="margin-bottom: 15pt;"><span>Effective July 2016, departments are required to report all transactions regardless of the dollar amount, into FI$Cal SCPRS.&nbsp; This reporting requirement applies to goods and services.</span></p>
+<h4 style="margin-bottom: 6pt; text-align: left;"><span>Reporting Amendments in SCPRS</span></h4>
+<p><span>Purchase document amendments must be recorded in SCPRS.</span></p>
+<p><span>In SCPRS, amendments are NOT reported as separate transactions independent of the original transaction, unless there is a change in the Acquisition Method (e.g., from CMAS to NCB).</span></p>
+<p><span>In FI$Cal SCPRS to report an amendment, buyers will be utilizing the &ldquo;Change Order&rdquo; functionality.</span></p>
+<p><span>If there is NO change between the acquisition method of an amendment and the original transaction:</span></p>
+<p><span>Amendments to increase or decrease the total amount of a transaction registered in FI$Cal SCPRS, require the user to create a new line on the reported transaction, for the change amount.&nbsp; The new line will contain the following additional information:</span></p>
+<ul>
+    <li><span>The item description will also include a brief explanation for what is being added or taken away.</span></li>
+    <li><span>For decreases, the line will be a negative amount where users must maintain an accurate Quantity and Unit Price amount.</span></li>
+    <li><span>For increases, the line will be a positive amount where users must maintain an accurate Quantity and Unit Price amount.</span></li>
+</ul>
+<p><span>When the acquisition method for the amendment is different than the original transactions, buyers will be required to create a new procurement reporting transaction in FI$Cal SCPRS meeting the following conditions:</span></p>
+<ul>
+    <li><span>The new &ldquo;Purchase Document #&rdquo;&nbsp;must mirror the original agreement number where the suffix end in&nbsp;&ldquo;-A&rdquo; (dash A) for the new entry</span></li>
+    <li>Buyers will enter the previous transaction ID in either the &ldquo;Comments&rdquo; field</li>
+    <li><span>Buyers will attach a copy of all the original procurement documents in the &ldquo;Add Comments and Attachments&rdquo; link</span></li>
+    <li><span>Buyers will also include a brief description of the amendment again utilizing the &ldquo;Add Comments and Attachments&rdquo; link</span></li>
+</ul>
+<p style="margin-bottom: 15pt;"><span>Each time an Amendment/&rdquo;Change Order&rdquo; is made to an existing FI$Cal transaction prior to &ldquo;Save&rdquo;, user will need to select the appropriate value from the &ldquo;Change Order Reason&rdquo; table and be given the option to add in the comments section a description of what amendment/change is being executed.</span></p>
+    </p>
+    
+</div>
+            <hr />
+<div class="row">
+    <h1>Special Category NCB Request (SCR) - 1505</h1>
+    <p>
+        <h4 style="margin-top: 15pt; margin-bottom: 6pt; text-align: left;"><span>Special Category NCB Request Definition</span></h4>
+<p style="margin-bottom: 15pt; text-align: left;"><span>A Special Category NCB Request (SCR) represents categories of contracts for the purchase of non-IT goods and IT goods and services necessary to achieve a department&rsquo;s program objectives in a timely manner. DGS has determined in advance and in writing, that for a specific type of category of non-IT goods and IT goods and services there is no viable competition, or that due to critical time requirements such competition cannot be completed by the exercise of reasonable efforts prior to the time such non-IT goods and IT goods and services are required (e.g. emergencies).</span></p>
+<p style="margin-bottom: 15pt; text-align: left;"><span></span><span style="background-color: transparent;">All SCRs must be submitted electronically through the NCB Portal.</span>&nbsp;</p>
+<h4 style="color: #000000; margin-bottom: 6pt;"><span>Individual SCR for Each Category</span></h4>
+<p style="margin-bottom: 6pt;"><span>A SCR must be completed and approved for <span style="text-decoration: underline;">each</span> category of non-IT goods and IT goods and services being requested and submitted to DGS/PD for consideration and approval.</span></p>
+<p style="margin-bottom: 15pt;"><span>The SCR is not to be used for emergencies, nor is it to be used to aggregate requests on behalf of other departments.</span></p>
+<h4 style="color: #000000; margin-bottom: 6pt;"><span>SCR Dollar Threshold and Duration</span></h4>
+<p><span>All SCRs have a maximum authorized dollar limit and a maximum &ldquo;window of approval&rdquo; not to exceed three (3) calendar years from the date of DGS/PD approval unless renewed by submission of a new SCR.</span></p>
+<p style="margin-bottom: 12pt;"><span>Example: A department submits an SCR for eight (8) $1,000.00 purchases per year over a three (3) year period for a maximum of $24,000.00. The SCR cannot exceed $24,000.00.</span></p>
+<p style="margin-bottom: 15pt;"><span><strong><span>Note:</span></strong> SCRs must be re-requested 45 days prior to expiration, as they cannot be amended.</span></p>
+<h4 style="margin-bottom: 6pt; text-align: left;"><span>SCR Reference Number Assigned</span></h4>
+<p style="margin-bottom: 15pt;"><span>Each approved SCR will be assigned an SCR reference number by DGS/PD. This SCR number must be recorded on any purchase order executed under the SCR approval. This is <span style="text-decoration: underline;">in addition </span>to the department&rsquo;s approved purchasing authority number.</span><span style="background-color: transparent;"></span></p>
+<h4 style="margin-bottom: 6pt; text-align: left;"><span>Executing the Purchase</span></h4>
+<p style="margin-bottom: 15pt;"><span>Departments with purchasing authority may proceed with execution of purchase documents in accordance with an approved SCR.</span></p>
+<p style="margin-bottom: 15pt;"><span>DGS/PD must execute all approved SCR purchase documents for departments without purchasing authority and for transactions exceeding a department&rsquo;s purchasing authority.&nbsp; In these instances, the requesting department will submit a requisition for non-IT goods and IT goods and services through workflow in FI$Cal.</span></p>
+<p style="margin-bottom: 15pt;"><span>Unless otherwise required by a department&rsquo;s internal process, transactions placed against an approved SCR do not require approval signature on the purchase document by the Department&rsquo;s Director and Agency Secretary or immediate next ranking official since these signatures are obtained during the initial SCR approval process.</span></p>
+<h4 style="margin-bottom: 6pt; text-align: left;"><span>Tracking Purchases</span></h4>
+<p><span>Departments must track all SCR purchase documents executed under an approved SCR authority, including transactions processed by DGS/PD, and provide reports to DGS/PD as requested.</span></p>
+<p><span>Information to be tracked will include at a minimum the following:</span></p>
+<ul>
+    <li><span>Special Category (SCR) approval number issued,</span></li>
+    <li><span>Dates of transactions,</span></li>
+    <li><span>Dollar amounts of transactions,</span></li>
+    <li><span>Supplier names.</span>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp;</li>
+</ul>
+<h4 style="margin-bottom: 6pt; text-align: left;"><span>SCR Usage Oversight</span></h4>
+<p style="margin-bottom: 15pt;"><span>Purchase documents executed under an approved SCR may be reviewed during the department&rsquo;s triennial accreditation review.</span></p>
+    </p>
+    
+</div>
+            <hr />
+<div class="row">
+    <h1>Purchases Exempt from the NCB Process - 1506</h1>
+    <p>
+        <h4 style="margin-top: 15pt; margin-bottom: 6pt; text-align: left;"><span>Purchases Exempt by Statute</span></h4>
+<p style="margin-bottom: 6pt; text-align: left;"><span>Purchases may be awarded without advertising or competitive bidding because of being exempt by statute.</span></p>
+<p style="margin-bottom: 6pt; text-align: left;"><span></span><span style="background-color: transparent;">Purchases exceeding a department&rsquo;s purchasing authority, or for departments without any type of purchasing authority, must be submitted to DGS/PD/OTA for review, approval, and execution.</span></p>
+<p style="margin-bottom: 15pt; text-align: left;"><span style="background-color: transparent;">The following purchases may be awarded without advertising or competitive bidding, and without seeking NCB approval, subject to the restrictions noted:</span></p>
+<ul>
+    <li style="margin-bottom: 10pt; text-align: left;"><span>Emergency contracts, which are necessary for the immediate preservation of life or state property, are exempt from the NCB justification process.&nbsp; Contracts issued because of an emergency may be entered into immediately. However, such contracts are subject to otherwise applicable statutory approval requirements and the reporting<span style="letter-spacing: -1.05pt;"> </span>requirements.</span></li>
+    <li style="margin-bottom: 15pt; text-align: left;"><span>Goods and services for which the state has entered into an LPA and which have been competitively bid or which have been determined to be required for essential services and which have been established by a methodology that assures the state of a reasonable price for the goods/services<span style="letter-spacing: -0.8pt;"> </span>offered.</span></li>
+</ul>
+<h4 style="color: #000000; margin-bottom: 6pt;"><span>Purchases Exempt by DGS Policy</span></h4>
+<p style="margin-bottom: 6pt;"><span>There are purchases that may be awarded without advertising or competitive bidding and without an NCB, because of being exempt by policy. Although exempt by statute or policy, the purchasing authority dollar thresholds still apply. For purchases that exceed a department&rsquo;s purchasing authority or for departments without any type of purchasing authority, purchase requests must be submitted to DGS/PD for review, approval, and execution of the purchase.</span></p>
+<p style="margin-bottom: 6pt;"><span>Purchases that exceed departments purchasing authority or departments without any type of purchasing authority must submit these purchases to DGS for review, approval, and execution. The following purchases may be awarded without advertising or competitive bidding subject to the restrictions noted:</span></p>
+<ul>
+    <li style="margin-bottom: 10pt;"><span>Proprietary subscriptions, proprietary publications, and/or technical manuals (manuals, law books, technical manuals, technical services related to publications, etc.) regardless of media format, up to<span style="letter-spacing: -1.8pt;"> </span>$250,000.00.</span></li>
+    <li style="margin-bottom: 10pt;"><span>Maintenance agreements for equipment that is under documented warranty, or where there is only one authorized or qualified representative, or where there is only one distributor in the area for parts and services. This exception applies only in circumstances where services to be provided are less than $250,000, per year; if over $250,000, per year &ndash; an NCB is required.</span></li>
+    <li style="margin-bottom: 15pt;"><span>Contracts with business entities operating Community-Based Rehabilitation Programs (CRP), which meet the criteria established by Welfare and Institutions Code Section 19404. Note: Exception does not apply to contracts justified pursuant to GC section<span style="letter-spacing: -1pt;"> </span>19130(a).</span></li>
+</ul>
+<h4 style="color: #000000; margin-bottom: 6pt;"><span>Amendments Exempt from Advertising and Competitive Bidding by DGS Policy</span></h4>
+<p><span>Amendments where a protest or other legal action delays the award of a new contract are exempt from advertising and competitive bidding, when the same terms at equal or lower rates apply.</span></p>
+<p><span><strong><span>Note:</span></strong> These amendments should only apply during the protest period or while legal action is pending. A new purchase document can be executed, but in no case shall this exemption extend beyond six (6) months for a particular amendment.</span></p>
+<p style="margin-bottom: 15pt;"><span>Amendments to existing IT contracts which were originally competitively bid (including contract executed against a Leveraged Procurement Agreement) which included options for changes (e.g. quantity or time), may be amended consistent with the terms of the original contract providing for such extension(s) if such options were evaluated during the solicitation process.</span></p>
+<h4 style="margin-bottom: 6pt; text-align: left;"><span>Purchasing Authority Thresholds</span></h4>
+<p style="margin-bottom: 15pt;"><span>Although exempt from advertising and competitive bidding by policy, purchasing authority dollar thresholds still apply.</span><span style="background-color: transparent;"></span></p>
+<h4 style="margin-bottom: 6pt; text-align: left;"><span>Supporting Statement</span></h4>
+<p style="margin-bottom: 6pt; text-align: left;"><span>Procurement files must include a statement indicating the basis for exemption from advertising or competitive bidding, either by policy or by statute. Documentation must be provided in sufficient detail to support how the exemption is authorized.</span></p>
+<p style="margin-bottom: 6pt; text-align: left;"><span style="text-decoration: underline;">Example #1</span></p>
+<p class="TableParagraph" style="margin: 0in 13.35pt 0.0001pt 1.4pt; margin-bottom: 6pt;"><span>&ldquo;This purchase is exempt from advertising and/or competitive bidding based on the DGS policy.</span></p>
+<p style="margin-bottom: 6pt; text-align: left;"><span style="text-decoration: underline;">Example #2</span></p>
+<p class="TableParagraph" style="margin-left: 0in;"><span style="text-decoration: underline;"></span><span style="background-color: transparent;">&ldquo;This purchase is exempt from advertising and/or competitive bidding based upon the use</span><span style="background-color: transparent; letter-spacing: -0.1pt;"> </span><span style="background-color: transparent;">LPA</span><span style="background-color: transparent; letter-spacing: -0.1pt;"> </span><span style="background-color: transparent;">#</span><span style="text-decoration: underline;"> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span><span style="background-color: transparent;">.</span></p>
+<p style="margin-bottom: 6pt; text-align: left;"><span style="text-decoration: underline;">Example #3</span></p>
+<p class="TableParagraph" style="margin-left: 0in; margin-bottom: 15pt;"><span style="text-decoration: underline;"></span><span style="background-color: transparent;">&ldquo;This purchase is exempt from advertising and/or competitive bidding based upon the use of existing law.&rdquo; Departments shall specify the law being utilized for this exemption within the justification.</span></p>
+<h4 style="margin-bottom: 6pt; text-align: left;"><span>Cost Reasonableness</span></h4>
+<p style="margin-bottom: 15pt; text-align: left;"><span>Purchases although exempt by statute or policy, must be reasonable in cost and justification. Departments must provide the basis of the comparison to include items such as market rates, contract pricing, historical pricing, cost breakdown, etc. Procurement files must include documentation to support fair and reasonable pricing.</span>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp;</p>
+    </p>
+    
+</div>
+            <hr />
+<div class="row">
+    <h1>New Proprietary Software and Existing Proprietary Software Maintenance/Upgrade Renewals  - 1507</h1>
+        <p>
+            <strong>(Revised: 08/2025 )</strong>
+        </p>
+    <p>
+        <h4 style="margin-top: 15pt; margin-bottom: 6pt; text-align: left;"><span>Applicability</span></h4>
+<p style="margin-bottom: 6pt; text-align: left;"><span>The policy and procedures for this topic are to be applied to acquisitions for new proprietary software and existing proprietary software maintenance/upgrade renewal contracts when competition does not exist.&nbsp; Alternative acquisition methods must be chosen when competition exists (such as the Software License Program, or Small Business Option, etc.).&nbsp; Competition exists typically in the form of resellers or when another proprietary software is able to meet the business need.</span></p>
+<p style="margin-bottom: 6pt; text-align: left;"><span style="background-color: transparent;">If competition does exist (i.e. resellers exist or another proprietary software is available) but the awarding agency needs to execute a non-competitively bid contract due to business needs, then the transaction must be processed using the Non-Competitively Bid (NCB) Acquisition Method which requires an approved NCB Justification form.</span></p>
+<p style="margin-bottom: 6pt; text-align: left;"><span style="background-color: transparent;"></span><span style="background-color: transparent;">See section <a rel="noopener noreferrer" href="https://www.dgs.ca.gov/Resources/SAM/TOC/4800/4819-2" target="_blank">4819.2 of the State Administrative Manual (SAM)</a> for definitions of the following items applicable to this policy:</span></p>
+<ul>
+    <li style="margin-bottom: 4pt; text-align: left;"><span style="background-color: transparent;">Cloud Computing</span></li>
+    <li style="margin-bottom: 4pt; text-align: left;"><span style="background-color: transparent;">Software as a Service (SaaS)</span></li>
+    <li style="margin-bottom: 4pt; text-align: left;"><span style="background-color: transparent;">Maintenance</span></li>
+    <li style="margin-bottom: 4pt; text-align: left;"><span style="background-color: transparent;">Proprietary Software</span></li>
+    <li style="margin-bottom: 15pt; text-align: left;"><span style="background-color: transparent;">Software</span></li>
+</ul>
+<h4 style="color: #000000; margin-bottom: 6pt;"><span>Competition &amp; Advertising</span></h4>
+<p style="margin-bottom: 6pt;"><span>Acquisitions meeting the criteria noted above (when competition does not exist) for:</span></p>
+<ul>
+    <li style="margin-bottom: 10pt;"><span>New proprietary software</span></li>
+    <li style="margin-bottom: 15pt;"><span>Existing proprietary software maintenance /upgrades renewals are exempt from advertising and competitive bidding up to $1,000,000.00 and may be executed without an approved NCB Justification.</span></li>
+</ul>
+<h4 style="color: #000000; margin-bottom: 6pt;"><span>Pre-Procurement Requirement Dollar Threshold</span></h4>
+<p><span>An NCB Justification is a pre-procurement requirement.&nbsp; For acquisitions conducted under this policy and procedure, the dollar threshold used to determine whether the acquisition requires an NCB Justification is $1,000,000.00.&nbsp; Acquisitions require an approved NCB Justification when the dollar value exceeds $1,000,000.00.</span></p>
+<p><span>Amendments to contracts that result in the cumulative dollar value of the contract to exceed $1,000,000.00 must adhere to this policy (require an approved NCB Justification when the dollar value exceeds $1,000,000.00).</span></p>
+<p style="margin-bottom: 15pt;"><span>State agencies may not request an increase in their purchasing authority for this dollar threshold; the maximum is $1,000,000.00. The Procurement Division must not exceed this dollar threshold when executing contracts on behalf of customer state agencies.</span></p>
+<h4 style="margin-bottom: 6pt; text-align: left;"><span>Contracts</span></h4>
+<p style="margin-bottom: 10pt;"><span>Contracts executed in accordance with this policy and procedure must not exceed approved purchasing authority dollar thresholds.</span></p>
+<p style="margin-bottom: 10pt;"><span></span><span style="background-color: transparent;">The acquisition method applicable to acquisitions conducted under this policy and procedure is as follows:</span></p>
+<ul>
+    <li style="margin-left: 39pt; text-align: left; margin-bottom: 10pt;"><strong><span style="color: windowtext;">Exempt by Policy &ndash; Proprietary - Software &ndash; NON-COMPETITIVELY BID</span></strong></li>
+</ul>
+<p style="margin-bottom: 10pt;"><span>Acquisitions exceeding $1,000,000.00 that require an NCB Justification must be conducted using the following acquisition method:</span></p>
+<ul>
+    <li style="margin-left: 39pt; text-align: left; margin-bottom: 10pt;"><strong><span style="color: windowtext;">NCB Contract (as a result of an approved NCB or SCR Justification)</span></strong></li>
+</ul>
+<p style="margin-bottom: 15pt;"><span>See the Purchasing Authority Policy and Procedures and applicable dollar thresholds for contracts.</span></p>
+<h4 style="margin-bottom: 6pt; text-align: left;"><span>Approval/ Signature Requirement</span></h4>
+<p style="margin-bottom: 15pt; text-align: left;"><span>The Information Technology (IT) Purchasing Authority Contact (PAC) must approve acquisitions conducted pursuant to this policy and procedure that are under $1,000,000.00. Approval can be accomplished in the FI$Cal system, on the contract, or via a Memorandum.</span></p>
+<h4 style="margin-bottom: 6pt; text-align: left;"><span>Procurement Approach</span></h4>
+<p><span data-contrast="auto" class="TextRun SCXW83508685 BCX8" style="margin: 0px; padding: 0px;"><span class="NormalTextRun SCXW83508685 BCX8" style="margin: 0px; padding: 0px;">Proprietary software acquisitions (new &amp; maintenance) must adhere to instructions found in the Procurement Approach for Exempt and NCB Contract Activities of </span><span class="NormalTextRun SCXW83508685 BCX8" style="margin: 0px; padding: 0px;">S</span><span class="NormalTextRun SCXW83508685 BCX8" style="margin: 0px; padding: 0px;">ection </span></span><a class="Hyperlink SCXW83508685 BCX8" href="https://www.dgs.ca.gov/PD/Resources/SCM/TOC/15/15-08" target="_blank" rel="noopener noreferrer" style="margin: 0px; padding: 0px;"><span data-contrast="none" class="TextRun Underlined SCXW83508685 BCX8" style="margin: 0px; padding: 0px; color: #467886;"><span class="NormalTextRun SCXW83508685 BCX8" data-ccp-charstyle="Hyperlink" style="margin: 0px; padding: 0px;">1508</span></span></a><span data-contrast="auto" class="TextRun SCXW83508685 BCX8" style="margin: 0px; padding: 0px;"><span class="NormalTextRun SCXW83508685 BCX8" style="margin: 0px; padding: 0px;">. In addition to information provided in the Procurement Approach for Exempt and NCB Contract Activities section, when </span><span class="NormalTextRun SCXW83508685 BCX8" style="margin: 0px; padding: 0px;">acquiring</span><span class="NormalTextRun SCXW83508685 BCX8" style="margin: 0px; padding: 0px;"> proprietary software or maintenance </span><span class="NormalTextRun SCXW83508685 BCX8" style="margin: 0px; padding: 0px;">include</span><span class="NormalTextRun SCXW83508685 BCX8" style="margin: 0px; padding: 0px;"> the </span><span class="NormalTextRun SCXW83508685 BCX8" style="margin: 0px; padding: 0px;">appropriate IT</span><span class="NormalTextRun SCXW83508685 BCX8" style="margin: 0px; padding: 0px;"> General Provisions</span><span class="NormalTextRun SCXW83508685 BCX8" style="margin: 0px; padding: 0px;">.</span></span><span class="EOP SCXW83508685 BCX8" data-ccp-props="{}" style="margin: 0px; padding: 0px;"></span></p>
+<h4>Written Offer and Acceptance</h4>
+<p><span data-contrast="auto" class="TextRun SCXW82119072 BCX8" style="margin: 0px; padding: 0px;"><span class="NormalTextRun SCXW82119072 BCX8" style="margin: 0px; padding: 0px;">Commercial </span><span class="NormalTextRun SCXW82119072 BCX8" style="margin: 0px; padding: 0px;">o</span><span class="NormalTextRun SCXW82119072 BCX8" style="margin: 0px; padding: 0px;">ff-the-</span><span class="NormalTextRun SCXW82119072 BCX8" style="margin: 0px; padding: 0px;">s</span><span class="NormalTextRun SCXW82119072 BCX8" style="margin: 0px; padding: 0px;">helf (COTS) SaaS purchases</span><span class="NormalTextRun SCXW82119072 BCX8" style="margin: 0px; padding: 0px;"> that do not include contracted personnel services,</span><span class="NormalTextRun SCXW82119072 BCX8" style="margin: 0px; padding: 0px;"> executed using an acquisition method that does not require </span><span class="NormalTextRun SCXW82119072 BCX8" style="margin: 0px; padding: 0px;">a solicitation</span><span class="NormalTextRun SCXW82119072 BCX8" style="margin: 0px; padding: 0px;">, are </span><span class="NormalTextRun SCXW82119072 BCX8" style="margin: 0px; padding: 0px;">exempt from the requirement to create a solicitation for the purpose of obtaining a written offer and acceptance of the state&rsquo;s general provisions</span><span class="NormalTextRun SCXW82119072 BCX8" style="margin: 0px; padding: 0px;">.</span><span class="NormalTextRun SCXW82119072 BCX8" style="margin: 0px; padding: 0px;"> </span><span class="NormalTextRun SCXW82119072 BCX8" style="margin: 0px; padding: 0px;">A</span><span class="NormalTextRun SCXW82119072 BCX8" style="margin: 0px; padding: 0px;">ll other requirements in </span><span class="NormalTextRun SCXW82119072 BCX8" style="margin: 0px; padding: 0px;">Section </span></span><a class="Hyperlink SCXW82119072 BCX8" href="https://www.dgs.ca.gov/PD/Resources/SCM/TOC/15/15-08" target="_blank" rel="noopener noreferrer" style="margin: 0px; padding: 0px;"><span data-contrast="none" class="TextRun Underlined SCXW82119072 BCX8" style="margin: 0px; padding: 0px; color: #467886;"><span class="NormalTextRun SCXW82119072 BCX8" data-ccp-charstyle="Hyperlink" style="margin: 0px; padding: 0px;">1508</span></span></a><span data-contrast="auto" class="TextRun SCXW82119072 BCX8" style="margin: 0px; padding: 0px;"> remain applicable.</span></p>
+<p><span style="font-size: 20px; font-weight: bold; font-family: inherit;">Contract Form</span></p>
+<p style="margin-bottom: 0in;"><span data-contrast="auto" class="TextRun SCXW153604727 BCX8" style="margin: 0px; padding: 0px;">Use of the Standard Agreement (</span><a class="Hyperlink SCXW153604727 BCX8" href="https://www.documents.dgs.ca.gov/dgs/fmc/pdf/std213.pdf" target="_blank" rel="noopener noreferrer" style="margin: 0px; padding: 0px;"><span data-contrast="none" class="TextRun Underlined SCXW153604727 BCX8" style="margin: 0px; padding: 0px; color: #467886;"><span class="NormalTextRun SCXW153604727 BCX8" data-ccp-charstyle="Hyperlink" style="margin: 0px; padding: 0px;">STD 213</span></span></a><span data-contrast="auto" class="TextRun SCXW153604727 BCX8" style="margin: 0px; padding: 0px;"><span class="NormalTextRun SCXW153604727 BCX8" style="margin: 0px; padding: 0px;">) is no</span><span class="NormalTextRun SCXW153604727 BCX8" style="margin: 0px; padding: 0px;">t</span><span class="NormalTextRun SCXW153604727 BCX8" style="margin: 0px; padding: 0px;"> required</span><span class="NormalTextRun SCXW153604727 BCX8" style="margin: 0px; padding: 0px;"> for </span><span class="NormalTextRun SCXW153604727 BCX8" style="margin: 0px; padding: 0px;">SaaS</span><span class="NormalTextRun SCXW153604727 BCX8" style="margin: 0px; padding: 0px;"> t</span><span class="NormalTextRun SCXW153604727 BCX8" style="margin: 0px; padding: 0px;">ransactions that do not include contracted personnel</span><span class="NormalTextRun SCXW153604727 BCX8" style="margin: 0px; padding: 0px;"> services</span><span class="NormalTextRun SCXW153604727 BCX8" style="margin: 0px; padding: 0px;">; use of the following contract forms </span><span class="NormalTextRun ContextualSpellingAndGrammarErrorV2Themed SCXW153604727 BCX8" style="margin: 0px; padding: 0px; border-bottom: 1px solid transparent;">are</span><span class="NormalTextRun SCXW153604727 BCX8" style="margin: 0px; padding: 0px;"> permissible:</span></span></p>
+<ul>
+    <li style="margin-bottom: 6pt;">Financial Information System for California (FI$Cal) Purchase Order (PO)</li>
+    <li style="margin-bottom: 6pt;">Purchasing Authority Purchase Order (<a href="https://www.documents.dgs.ca.gov/dgs/FMC/PDF/std065.pdf">STD 65</a>) for FI$Cal deferred and exempt departments only</li>
+</ul>
+<p style="margin-bottom: 15pt; text-align: left;">For Cloud Computing SaaS transactions, refer to Sections&nbsp;<a href="~/link.aspx?_id=9B035C31139A437496C86984792A4D7F&amp;_z=z" target="_blank">1002.1</a>&nbsp;and 1803.1.</p>
+<h4 style="color: #000000; margin-bottom: 6pt;">Proprietary Documentation Requirements</h4>
+<p><span>A signed letter from the software publisher/manufacturer stating that the software and/or subsequent maintenance being acquired is not available through any other source must be:</span></p>
+<ul>
+    <li style="margin-bottom: 6pt;"><span>Dated within 12 months of the solicitation.</span></li>
+    <li style="margin-bottom: 6pt;"><span>Maintained in the procurement file.</span></li>
+    <li style="margin-bottom: 6pt;"><span>Submitted with the NCB Justification (in instances where an NCB Justification is required).</span></li>
+    <li style="margin-bottom: 6pt;"><span>Submitted to DGS/PD with requests to conduct acquisitions on behalf of the state agency (in instances where an acquisition exceeds the purchasing authority dollar threshold).</span></li>
+</ul>
+<p style="margin-bottom: 15pt;"><span>The procurement file must also contain sufficient documentation to support the non-competitively bid nature of the contract (i.e. no resellers exist, no other software exists to meet the business need, etc.).&nbsp; This documentation can be a written note by the procurement professional in the file.</span></p>
+<h4 style="margin-bottom: 6pt; text-align: left;"><span>Cost Reasonable Documentation</span></h4>
+<p><span>Purchases although exempt by statute or policy, must still be reasonable in cost and justification.&nbsp; Procurement files shall include documentation to support reasonable pricing for all proprietary software acquisitions (new &amp; maintenance), regardless of value.</span></p>
+<p style="margin-bottom: 15pt;"><span>State agencies are encouraged to use the &ldquo;Techniques to determine Fair and Reasonable pricing&rdquo; when documenting reasonable pricing for proprietary software acquisitions (new &amp; maintenance).</span></p>
+    </p>
+    
+</div>
+            <hr />
+<div class="row">
+    <h1>Procurement Approach for Exempt and NCB Contract Activities - 1508</h1>
+        <p>
+            <strong>(Revised: 08/2025 )</strong>
+        </p>
+    <p>
+        <h4 style="margin-top: 15pt; margin-bottom: 6pt; text-align: left;"><span>Acceptance of State Terms &amp; Conditions</span></h4>
+<p style="margin-bottom: 15pt; text-align: left;"><span>When conducting goods and services purchasing activities that are exempt from competitive bidding or advertising or that are NCB contract purchases, a written offer and acceptance of the state&rsquo;s terms and conditions shall be obtained when transacting business with the only known supplier.</span></p>
+<h4 style="color: #000000; margin-bottom: 6pt;">Written Offer and Acceptance - Exception</h4>
+<p>Commercial off-the-shelf (COTS) SaaS purchases that do not include contracted personnel services, executed using an acquisition method that does not require a solicitation, are exempt from the requirement to create a solicitation for the purpose of obtaining a written offer and acceptance of the state&rsquo;s general provisions. All other requirements in this Section remain applicable.</p>
+<p><span><span class="NormalTextRun SCXW166366050 BCX8" style="margin: 0px; padding: 0px;">For Cloud Computing SaaS</span><span class="NormalTextRun SCXW166366050 BCX8" style="margin: 0px; padding: 0px;">, refer to </span><span class="NormalTextRun SCXW166366050 BCX8" style="margin: 0px; padding: 0px;">S</span><span class="NormalTextRun SCXW166366050 BCX8" style="margin: 0px; padding: 0px;">ection</span><span class="NormalTextRun SCXW166366050 BCX8" style="margin: 0px; padding: 0px;">s</span><span class="NormalTextRun SCXW166366050 BCX8" style="margin: 0px; padding: 0px;"> <a rel="noopener noreferrer" href="https://www.dgs.ca.gov/PD/Resources/SCM/TOC/10/10-2-01" target="_blank">1002.1</a></span><span class="NormalTextRun SCXW166366050 BCX8" style="margin: 0px; padding: 0px;"> and 1803.1</span></span></p>
+<p style="margin-bottom: 15pt; text-align: left;"><span style="font-size: 20px; font-weight: bold; font-family: inherit;">Creating a Solicitation</span></p>
+<p style="margin-bottom: 6pt;"><span>The written offer and acceptance may be obtained by having the supplier respond to a solicitation document that is only provided to the one supplier.&nbsp; Buyers should use the Request For Quotation (RFQ) format.&nbsp;&nbsp;Conversely, a buyer also has the option to develop their own solicitation document that contains the following elements:</span></p>
+<ul>
+    <li style="margin-bottom: 10pt;"><span>Date and time the response is due,</span></li>
+    <li style="margin-bottom: 10pt;"><span>Details of the purchase, including quantities, description, support coverage, coverage dates, etc.</span></li>
+    <li style="margin-bottom: 10pt;"><span>Fill-in space or a cost sheet for the supplier to provide pricing, purchasing standard, EPP and SABRC,</span></li>
+    <li style="margin-bottom: 10pt;"><span>Request for the signature of the authorized supplier representative that can bind the company contractually,</span></li>
+    <li style="margin-bottom: 10pt;"><span>Reference or hardcopy the applicable state General Provisions and any additional contract modules (specific to goods or services) or special provisions applicable to the department (i.e. Cloud, etc.).</span></li>
+</ul>
+<p style="margin-bottom: 15pt;"><span>When using this solicitation approach to conduct business with the only known supplier, the supplier must be provided with an opportunity to review and accept the state&rsquo;s terms and conditions prior to the state executing the purchase document.&nbsp; This practice avoids the possibility of a dispute with suppliers once the purchase document is executed.</span></p>
+<h4 style="color: #000000; margin-bottom: 6pt;"><span>Supplier Contracts and Forms</span></h4>
+<p><span>Contract forms, license agreements, or ordering forms provided by suppliers shall not be signed by state employees.&nbsp; These most often contain inconsistent<span style="color: blue;"> </span>terms and conditions and results in conflict with the state&rsquo;s contract terms and conditions.</span></p>
+<p style="margin-bottom: 15pt;&gt;&lt;span&gt;Buyers must seek their department’s legal advice, and contact PAMS at &lt;a href=;"><span>PAMS@dgs.ca.gov</span> DGS/PD for assistance.<span style="background-color: transparent;"></span></p>
+<h4 style="margin-bottom: 6pt; text-align: left;"><span>Signing Suppliers&rsquo; Software Licenses is Prohibited</span></h4>
+<p style="margin-bottom: 10pt;"><span>Signing a supplier&rsquo;s software license agreement is prohibited.&nbsp; A review of the supplier&rsquo;s software license must take place before a supplier&rsquo;s software license agreement may be considered for incorporation into a purchase document.</span></p>
+<p style="margin-bottom: 15pt;"><span>Buyers must seek their department&rsquo;s legal advice and contact DGS/PD/OTA for assistance.</span></p>
+<h4 style="margin-bottom: 6pt; text-align: left;"><span>NCB Amendments in FI$Cal</span></h4>
+<p style="margin-bottom: 6pt; text-align: left;"><span>In FI$Cal to execute an amendment, buyers will be utilizing the &ldquo;Change Order&rdquo; functionality.</span></p>
+<p style="margin-bottom: 6pt; text-align: left;"><span>Once a transaction has been saved in FI$Cal, the &ldquo;Acquisition Method&rdquo; field can NOT be modified.&nbsp; When the acquisition method for the amendment is different than the original purchase, buyers will be required to create a new procurement document in FI$Cal meeting the following conditions:</span></p>
+<ul>
+    <li style="margin-bottom: 6pt; text-align: left;"><span>The new &ldquo;Contract ID&rdquo; or &ldquo;PO ID&rdquo; must mirror the original agreement number where the suffix end in &ldquo;-A&rdquo; (dash A) for the new entry</span>
+    <ul>
+        <li style="margin-bottom: 6pt; text-align: left;"><span></span><span>When the original agreement number was automatically generated by the system, buyers will need to remove 2 of the leading zero&rsquo;s to accommodate the suffix change</span></li>
+    </ul>
+    </li>
+    <li style="margin-bottom: 6pt; text-align: left;">Buyers will enter the previous transaction ID in either the &ldquo;Contract Reference&rdquo; or &ldquo;PO Reference&rdquo; field</li>
+    <li style="margin-bottom: 6pt; text-align: left;"><span>Buyers will attach a copy of all the original procurement documents in the &ldquo;Add Comments and Attachments&rdquo; link</span></li>
+    <li style="margin-bottom: 6pt; text-align: left;"><span>Buyers will also include a brief description of the amendment again utilizing the &ldquo;Add Comments and Attachments&rdquo; link</span></li>
+</ul>
+<p style="margin-bottom: 15pt; text-align: left;"><span>Each time an Amendment/&rdquo;Change Order&rdquo; is made to an existing FI$Cal transaction prior to &ldquo;Save&rdquo; user will need to select the appropriate value from the &ldquo;Change Order Reason&rdquo; table and be given the option to add in the comments section a description of what amendment/change is being executed.</span></p>
+    </p>
+    
+</div>
+            <hr />
+<div class="row">
+    <h1>Interagency Agreements - 1509</h1>
+    <p>
+        <h4 style="margin-top: 15pt; margin-bottom: 6pt; text-align: left;"><span>Introduction</span></h4>
+<p style="margin-bottom: 15pt; text-align: left;"><span>An Interagency Agreement (IAA) is an agreement between two or more state departments (<a rel="noopener noreferrer" href="https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=11256.&amp;lawCode=GOV" target="_blank">Government Code, Section 11256</a>) with one furnishing services, materials or equipment to, or performing work for the other state department(s). This topic provides information on when IAAs are used, special provisions, and requirements.</span></p>
+<h4 style="color: #000000; margin-bottom: 6pt;"><span>When IAAs are Used</span></h4>
+<p style="margin-bottom: 6pt;"><span>IAAs are used when contracting with:</span></p>
+<ul>
+    <li style="margin-bottom: 10pt;"><span>Another state department,</span></li>
+    <li style="margin-bottom: 10pt;"><span>A California State University, or</span></li>
+    <li style="margin-bottom: 15pt;"><span>A University of California campus (UC) if the UC agrees to calculate cost based upon the provisions of the State Administrative Manual (SAM)</span></li>
+</ul>
+<h4 style="color: #000000; margin-bottom: 4pt;"><span>Unique Considerations</span></h4>
+<p style="margin-bottom: 2pt;"><span>IAAs:</span><span style="background-color: transparent;"></span></p>
+<ul>
+    <li style="margin-bottom: 4pt;"><span style="background-color: transparent;">Are exempt from</span>
+    <ul>
+        <li style="margin-bottom: 4pt;"><span style="background-color: transparent;">Advertising in the California State Contracts Register</span></li>
+        <li style="margin-bottom: 4pt;"><span style="background-color: transparent;">Competitive bidding</span></li>
+    </ul>
+    </li>
+    <li style="margin-bottom: 4pt;"><span style="background-color: transparent;">Do not include the DVBE participation requirement if the department is using its own personnel</span></li>
+    <li style="margin-bottom: 15pt;">May provide for advancing of funds (Government Code, Sections <a rel="noopener noreferrer" href="https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=11257.&amp;lawCode=GOV" target="_blank">11257</a> &ndash; <a rel="noopener noreferrer" href="https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=11263.&amp;lawCode=GOV" target="_blank">11263</a> and the SAM section <a rel="noopener noreferrer" href="https://www.dgs.ca.gov/Resources/SAM/TOC/8700/8758-1" target="_blank">8758.1</a>)</li>
+</ul>
+<h4 style="margin-bottom: 6pt; text-align: left;"><span>When IAAs are Not Used</span></h4>
+<p style="margin-bottom: 10pt;"><span>IAAs may not be used for contracts with:</span></p>
+<ul>
+    <li style="margin-bottom: 4pt;"><span></span><span style="background-color: transparent;"></span><span>Campus Foundations</span><span></span><span></span></li>
+    <li style="margin-bottom: 4pt;"><span>The Federal Government</span><span></span><span></span></li>
+    <li style="margin-bottom: 4pt;"><span>Local entities</span><span></span><span></span></li>
+    <li style="margin-bottom: 4pt;"><span>Other states</span></li>
+</ul>
+<p style="margin-bottom: 4pt;"><span>Additionally:</span></p>
+<ul>
+    <li style="margin-bottom: 4pt;"><span>Agencies shall not use IAAs to obtain third party goods or services from any third parties (for example: State Agency A and B need to purchase new computers. State Agency A cannot purchase the computers for both Agencies then enter into an IAA to sell them to Agency B.);</span></li>
+    <li style="margin-bottom: 15pt;"><span>Agencies shall not use IAAs to circumvent any state law or contracting requirements.</span></li>
+</ul>
+<h4 style="margin-bottom: 6pt; text-align: left;"><span>Dollar Thresholds</span></h4>
+<p style="margin-bottom: 6pt; text-align: left;"><span>Routine computer processing and related IT services that the California Department of Technology (CDT) is required to provide to &ldquo;customer&rdquo; departments are without dollar limits.</span></p>
+<p style="margin-bottom: 6pt; text-align: left;"><span>Departments should refer to their approved PAAL for the dollar threshold applicable to all other IT IAAs.</span></p>
+<p style="margin-bottom: 15pt; text-align: left;"><span>Please contact the Purchasing Authority Unit at: <a href="mailto:pams@dgs.ca.gov"><span style="color: blue;">pams@dgs.ca.gov</span></a> for assistance.</span></p>
+<h4 style="margin-bottom: 6pt; text-align: left;"><span>Authority to Conduct Purchasing Activities Using IAAs</span></h4>
+<p><span>Executing IAAs for services is part of a department&rsquo;s approved purchasing authority. Departments with IAA purchasing authority may execute an IAA subject to the following:</span></p>
+<ul>
+    <li style="margin-bottom: 6pt;"><span>The current General Terms and Conditions for Interagency Agreements (GIA), including SAM <a rel="noopener noreferrer" href="https://www.dgs.ca.gov/Resources/SAM/TOC/8700/8752" target="_blank">8752</a> and <a rel="noopener noreferrer" href="https://www.dgs.ca.gov/Resources/SAM/TOC/8700/8752-1" target="_blank">8752.1</a> cost provisions, are used without modification and</span></li>
+    <li style="margin-bottom: 6pt;"><span>The agreement has no direct or indirect subcontracting (<a rel="noopener noreferrer" href="https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=11256.&amp;lawCode=GOV" target="_blank">Government Code, Section 11256</a>).</span></li>
+</ul>
+<p><span>Although these acquisitions can be conducted under purchasing authority, review/approval services are available on request for any contract, regardless of value or complexity.</span></p>
+<p><span>If the department does not have purchasing authority or if an IAA exceeds the department&rsquo;s approved purchasing authority dollar threshold, and is not part of a reportable IT project, departments must workflow the IAA to DGS/PD One Time Acquisition Unit for review and approval.</span></p>
+<p style="margin-bottom: 15pt;"><span>When the contract is part of a reportable IT project and exceeds the delegated purchasing authority dollar threshold issued by DGS/PD, the state department must contact CDT in accordance with <a rel="noopener noreferrer" href="https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=12100.&amp;lawCode=PCC" target="_blank">Public Contract Code, Section 12100</a>.</span></p>
+<h4 style="margin-bottom: 6pt; text-align: left;"><span>Requirements for Executing</span></h4>
+<p>
+<span>The requirements to execute an IAA are:</span></p>
+<ul>
+    <li style="margin-bottom: 6pt;"><span>Departments must use the current General Terms and Conditions for Interagency Agreements.</span></li>
+    <li style="margin-bottom: 6pt;"><span>The department requesting and paying for the services shall be the &ldquo;State Agency&rdquo; and the department rendering the services shall be the &ldquo;Contractor&rdquo;.</span></li>
+    <li style="margin-bottom: 15pt;"><span>The Purchasing Authority number and the contract number shall be that of the State Agency.</span></li>
+</ul>
+<h4 style="margin-bottom: 6pt; text-align: left;"><span>Additional IT Considerations</span></h4>
+<p><span>All pre-procurement rules must be followed including the signed Certificate of Compliance with state IT Policies (<a rel="noopener noreferrer" href="https://cdt.ca.gov/wp-content/uploads/2023/10/SIMM-71B-Certification-of-Compliance-with-IT-Policies-Final.pdf" target="_blank">SIMM 71B</a>), in accordance with SAM &sect;&sect; <a rel="noopener noreferrer" href="https://www.dgs.ca.gov/Resources/SAM/TOC/4800/4819-41" target="_blank">4819.41</a> and <a rel="noopener noreferrer" href="https://www.dgsapps.dgs.ca.gov/documents/sam/SamPrint/new/sam_master/sam_master_File/Chap4800/Removed%204832.pdf" target="_blank">4832</a>.</span></p>
+<p><span>If the IT/IAA is to procure services from a consolidated data center in support of multiple projects, the following must be certified (SAM &sect; <a rel="noopener noreferrer" href="https://www.dgsapps.dgs.ca.gov/documents/sam/SamPrint/new/sam_master/sam_master_File/Chap4800/Removed%204832.pdf" target="_blank">4832</a>):</span></p>
+<ul>
+    <li style="margin-bottom: 6pt;"><span>The funding level is appropriate for the nature and scope of the services to be supplied;</span></li>
+    <li style="margin-bottom: 6pt;"><span>The services are consistent with CDT policy; and</span></li>
+    <li style="margin-bottom: 6pt;"><span>Project reporting for the various projects is current.</span></li>
+</ul>
+    </p>
+    
+</div>
+            <hr />
+<div class="row">
+    <h1>Fair and Reasonable (F&amp;R) Acquisition Method Purchases - 1510</h1>
+        <p>
+            <strong>(Revised: 05/2025 )</strong>
+        </p>
+    <p>
+        <h2 style="margin-top: 15pt; margin-bottom: 6pt;"><span style="font-size: 22px; font-variant: small-caps; text-decoration: underline; font-family: Cambria; color: #365f91;"><strong>Policy</strong></span></h2>
+<h4 style="margin-top: 15pt; margin-bottom: 6pt; text-align: left;"><span>Fair and Reasonable Acquisition Method</span></h4>
+<p style="margin-bottom: 15pt; text-align: left;"><span>State agencies may conduct acquisitions and execute contracts using the Fair and Reasonable (F&amp;R) Acquisition Method for transactions valued less than $20,000.00. An NCB is <strong>not</strong> required when using the F&amp;R acquisition method.</span></p>
+<p style="margin-bottom: 15pt; text-align: left;"><span class="TextRun SCXW169093290 BCX8" style="margin: 0px; padding: 0px;"><span class="NormalTextRun SCXW169093290 BCX8" style="margin: 0px; padding: 0px;">When using this acquisition method, it is required that the pricing be evaluated and determined fair and reasonable by following one of the techniques outlined in the technique</span><span class="NormalTextRun SCXW169093290 BCX8" style="margin: 0px; padding: 0px;"> table provided below.</span></span></p>
+<h2 style="margin-top: 6pt; margin-right: 0in; margin-bottom: 6pt;"><span style="font-size: 22px; font-variant: small-caps; text-decoration: underline; font-family: Cambria; color: #365f91;"><strong>Procedure</strong></span></h2>
+<h4 style="color: #000000; margin-bottom: 10pt;"><span>Techniques to Determine Fair and Reasonable Pricing</span><span style="font-size: 16px;"></span></h4>
+<table>
+    <tbody>
+        <tr>
+            <td style="border:1pt solid #000000;background-size: initial; background-origin: initial; background-clip: initial; padding-right: 5pt; padding-left: 5pt;    background-color: #002060;">
+            <p style="margin-bottom: 0.0001pt; text-align: center;"><strong><span style="text-align: center; color: white;">Technique</span></strong></p>
+            </td>
+            <td style="border:1pt solid #000000;background-size: initial; background-origin: initial; background-clip: initial; padding-right: 5pt; padding-left: 5pt;    background-color: #002060;">
+            <p style="margin-bottom: 0.0001pt; text-align: center;"><strong><span style="text-align: center; color: white;"><strong><span>Description</span></strong></span></strong></p>
+            </td>
+        </tr>
+        <tr>
+            <td style="border:1pt solid #000000;background-size: initial; background-origin: initial; background-clip: initial; padding-right: 5pt; padding-left: 5pt;"><span></span>
+            <p style="margin-right: 9.75pt; text-align: center;"><span>Price Comparison</span></p>
+            </td>
+            <td style="border:1pt solid #000000;background-size: initial; background-origin: initial; background-clip: initial; padding-right: 5pt; padding-left: 5pt;"><span>A buyer has obtained and documented quotes or offers within the prior 18-month period from other responsible suppliers, which provides evidence that a price obtained is deemed fair and reasonable.</span></td>
+        </tr>
+        <tr>
+            <td style="border: 1pt solid #000000; background-size: initial; background-origin: initial; background-clip: initial; padding-right: 5pt; padding-left: 5pt; text-align: center;">
+            <span>Catalog or market pricing</span></td>
+            <td style="border:1pt solid #000000;background-size: initial; background-origin: initial; background-clip: initial; padding-right: 5pt; padding-left: 5pt;"><span>The price offered is supported by an established and verifiable catalog or market pricing media issued by a responsible supplier and/or through an established reputable forum.&nbsp; In addition, the pricing structure provided is one that a prudent buyer would accept as a reasonable representation of existing market value.</span></td>
+        </tr>
+        <tr>
+            <td style="border:1pt solid #000000;background-size: initial; background-origin: initial; background-clip: initial; padding-right: 5pt; padding-left: 5pt;">
+            <p style="text-align: center;"><span>Controlled pricing</span></p>
+            </td>
+            <td style="border:1pt solid #000000;background-size: initial; background-origin: initial; background-clip: initial; padding-right: 5pt; padding-left: 5pt;"><span style="text-align: center;">The price offered is set by law or regulation; competitively bid master agreement or statewide contracts, etc.</span></td>
+        </tr>
+        <tr>
+            <td style="border: 1pt solid #000000; background-size: initial; background-origin: initial; background-clip: initial; padding-right: 5pt; padding-left: 5pt; text-align: center;">
+            <span>Historical pricing</span></td>
+            <td style="border:1pt solid #000000;background-size: initial; background-origin: initial; background-clip: initial; padding-right: 5pt; padding-left: 5pt;"><span style="text-align: center;"></span>
+            <p style="text-align: left;"><span>A buyer is able to demonstrate that other transactions occurring within a prior 18-month period, which shows&nbsp;historical prices for similar acquisitions have yielded no material change in cost.</span></p>
+            <p style="text-align: left;"><span><strong><span>Note:</span></strong>&nbsp; The definition of &ldquo;material change&rdquo; for this technique is deemed greater than a 15% increased difference between current and historical pricing.</span></p>
+            </td>
+        </tr>
+        <tr>
+            <td style="border: 1pt solid #000000; background-size: initial; background-origin: initial; background-clip: initial; padding-right: 5pt; padding-left: 5pt; text-align: center;"><span>Cost/benefit analysis</span>&nbsp;</td>
+            <td style="border:1pt solid #000000;background-size: initial; background-origin: initial; background-clip: initial; padding-right: 5pt; padding-left: 5pt;"><span>A buyer can demonstrate that their level of experience in the procurement field provides a sufficient knowledge base, which clearly indicates that the acquisition cost is low. The cost to the state of verifying the pricing fairness would most likely be more than any potential benefit that could be reasonably gained from searching the marketplace for lower price comparable acquisitions.</span></td>
+        </tr>
+    </tbody>
+</table>
+<br />
+<h4 style="color: #000000; margin-bottom: 4pt;"><span>Compare Identical Situations</span></h4>
+<p style="margin-bottom: 15pt;"><span>When evaluating fair and reasonable pricing using price comparisons, catalog/market price and/or historical pricing, buyers must base the comparisons on identical situations or those with small variations that do not affect pricing.</span></p>
+<h4 style="margin-bottom: 6pt; text-align: left;"><span>Exceptions</span></h4>
+<p style="margin-bottom: 10pt;"><span>State agencies shall not use the F&amp;R Acquisition Method to purchase customized non-IT goods and/or IT goods requiring detailed specifications. Below are examples:</span></p>
+<p><span style="text-decoration: underline;">Non-IT Goods:</span></p>
+<ol>
+    <li style="margin-bottom: 4pt;"><span>Vending Machines</span></li>
+    <li style="margin-bottom: 4pt;"><span>Woodchippers</span></li>
+</ol>
+<p style="margin-bottom: 4pt;"><span><span style="text-decoration: underline;">IT Goods</span>:</span></p>
+<ol>
+    <li style="margin-bottom: 4pt;"><span>Customized Servers</span></li>
+    <li style="margin-bottom: 15pt;"><span>Customized Workstations</span></li>
+</ol>
+<h4 style="color: #000000; margin-bottom: 6pt;"><span data-contrast="none" class="TextRun SCXW184522723 BCX8" style="margin: 0px; padding: 0px;"><span class="NormalTextRun SCXW184522723 BCX8" style="margin: 0px; padding: 0px;">Contracting with California Certified Small Businesses (SB), Microbu</span><span class="NormalTextRun SCXW184522723 BCX8" style="margin: 0px; padding: 0px;">siness (M</span><span class="NormalTextRun SCXW184522723 BCX8" style="margin: 0px; padding: 0px;">icro</span><span class="NormalTextRun SCXW184522723 BCX8" style="margin: 0px; padding: 0px;">), and Disabled Veteran Business Enterprise (DVBE) Firms</span></span></h4>
+<p class="Paragraph SCXW163921823 BCX8" paraid="1192050166" paraeid="{b06393d6-4291-48ec-9a31-efb81aa5f214}{70}" style="color: windowtext; margin: 0px 0px 16px; padding: 0px;"><span data-contrast="auto" class="TextRun SCXW163921823 BCX8" style="margin: 0px; padding: 0px;"><span class="NormalTextRun SCXW163921823 BCX8" style="margin: 0px; padding: 0px;">When possible, use this acquisition method to contract with SB, M</span><span class="NormalTextRun SCXW163921823 BCX8" style="margin: 0px; padding: 0px;">icro</span><span class="NormalTextRun SCXW163921823 BCX8" style="margin: 0px; padding: 0px;">, DVBE.&nbsp;&nbsp;</span></span><span class="EOP SCXW163921823 BCX8" data-ccp-props="{'201341983':0,'335557856':16777215,'335559739':240,'335559740':240}" style="margin: 0px; padding: 0px;"></span></p>
+<p style="margin-bottom: 15pt; text-align: left;"><span>Expand the pool of California certified Small Business (SB), Microbusiness (Micros) and Disabled Veteran Business Enterprise (DVBE) firms participating in state contracts by regularly seeking out and identifying certified firms that have not previously done business with, or that are not regularly used by the awarding department and other state agencies, and include those SBs, Micros and DVBEs when using this acquisition method.</span></p>
+<h4 style="margin-bottom: 6pt; text-align: left;"><span>File Documentation</span></h4>
+<p style="margin-bottom: 6pt; text-align: left;"><span>By using the F&amp;R Acquisition Method, state agencies shall document the technique used to support the F&amp;R pricing. Documentation shall be maintained within the procurement file. Click here to access the <a href="-/media/AAF11C8CDF4C432EBC79BABCB0F8093C.ashx"><span>F&amp;R Checklist for transactions under $20,000.00.</span></a></span></p>
+<h2 style="margin-top: 6pt; margin-right: 0in; margin-bottom: 6pt;"><span style="font-size: 22px; font-variant: small-caps; text-decoration: underline; font-family: Cambria; color: #365f91;"><strong>Legal Reference</strong></span></h2>
+<p><span>Assembly Bill No <a rel="noopener noreferrer" href="https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202120220AB1574" target="_blank">1574</a>, Chapter 756</span></p>
+<p><span>Government Contract Code, Section&nbsp;<a class="Hyperlink SCXW179732504 BCX8" href="https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=14838.&amp;lawCode=GOV" target="_blank" rel="noopener noreferrer" style="margin: 0px; padding: 0px;"><span data-contrast="none" class="TextRun Underlined SCXW179732504 BCX8" style="margin: 0px; padding: 0px; color: #0000ff;"><span class="NormalTextRun SCXW179732504 BCX8" data-ccp-charstyle="Hyperlink" style="margin: 0px; padding: 0px;"></span></span></a></span><a rel="noopener noreferrer" href="https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=14838.&amp;lawCode=GOV" target="_blank">14838(f)</a></p>
+<p>Government Contract Code, Section&nbsp;<a class="Hyperlink SCXW174454788 BCX8" href="https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=14838.5.&amp;lawCode=GOV" target="_blank" rel="noopener noreferrer" style="margin: 0px; padding: 0px;"><span data-contrast="none" class="TextRun Underlined SCXW174454788 BCX8" style="margin: 0px; padding: 0px; color: #0066aa;"><span class="NormalTextRun SCXW174454788 BCX8" style="margin: 0px; padding: 0px;">14838.5(a) and (b)</span></span></a></p>
+<p><strong style="font-size: 22px; font-variant-caps: small-caps; color: #365f91; font-family: Cambria;"><span style="text-decoration: underline;">Related Policy, Procedures &amp; Resources</span></strong></p>
+<p><span data-contrast="auto" class="TextRun SCXW151550676 BCX8" style="margin: 0px; padding: 0px;">Broadcast Bulletin, </span><a rel="noopener noreferrer" href="https://www.dgs.ca.gov/-/media/Divisions/PD/PTCS/Broadcast-Bulletins/2022/P-11-22-AB1574-Expand-SB-Supplier-Pool_11_22.pdf?la=en&amp;hash=44EAADBE6FABE674E2653AA8989574386AC50E92" target="_blank">P-11-22</a><span data-contrast="auto" class="TextRun SCXW151550676 BCX8" style="margin: 0px; padding: 0px;">, NEW Requirement to Expand the Pool of Small Businesses and Microbusinesses in State Contracts/Procurements</span><span class="EOP SCXW151550676 BCX8" data-ccp-props="{'201341983':0,'335559739':240,'335559740':259}" style="margin: 0px; padding: 0px;"></span></p>
+<p>State Contracting Manual (SCM), vol. 2, Section <a href="~/link.aspx?_id=97DEC5996F8B4D1B90F330C6C63B8D40&amp;_z=z">1405.3</a>, SB/DVBE Option</p>
+<p>State Contracting Manual (SCM), vol. 2, Section <a href="~/link.aspx?_id=3D217630FD3644EBA4F33A78787BF527&amp;_z=z">1602</a>, Leveraged Procurement Agreement (LPA) Basics</p>
+<p>State Contracting Manual (SCM), vol. 2, Section&nbsp;<a href="~/link.aspx?_id=A8298FE16C914CFABC22EFB0FEC0111F&amp;_z=z">1510</a>, Fair and Reasonable (F&amp;R) Acquisition Method Purchases</p>
+<h2 style="margin-top: 6pt; margin-right: 0in; margin-bottom: 6pt;"><span style="font-size: 22px; font-variant: small-caps; text-decoration: underline; font-family: Cambria; color: #365f91;"><strong>Attachments</strong></span></h2>
+<p><span>None.</span></p>
+    </p>
+    
+</div>
+            <hr />
+         
+            
+
+
+        
+    </main>
+
+    <div class="main-secondary">
+
+        
+
+
+
+
+<div class="cta-panel">
+    <div class="panel">
+        <div class="panel-heading">
+            <h2 class="panel-title">Search Entire Manual</h2>
+        </div>
+        <div class="panel-body">
+            <div class="manual-search-body">
+                <div class="site-manual-search">
+                    
+                        <label for="5d1449a7dad94f4f869b24de0ed39abf" value="Search Box" class="hidden">Search Manual</label>
+                        <span>
+                            
+                        </span>
+                        
+                        <span>
+                            <button class="button "
+                                    type="submit"
+                                    name='Search'
+                                    value='Search'>
+                                <span class="button__text ">Search</span>
+                            </button>
+                        </span>
+                    </form>
+                </div>
+            </div>
+
+            
+        </div>
+    </div>
+</div>
+
+
+
+
+
+
+
+
+
+
+<div class="cta-panel">
+
+
+
+    <div class="panel">
+        <div class="panel-heading">
+            <h2 class="panel-title">Print Entire SCM Manual</h2>
+        </div>
+        <div class="panel-body">
+            <div>
+                
+                <button id="printinit" class="btn btn-primary" type="button" onclick='PrintMan()'>Print Entire Manual</button>
+                <div id="printdiv" class="hidden">
+                </div>
+            </div>
+        </div>
+
+    </div>
+</div>
+<div class="modal"><span class="loadmsg">Please bear with us, generating the entire SCM for printing will take approximately two minutes.</span></div>
+
+
+<style>
+    #printdiv th {
+        width: 50%;
+    }
+
+    .modal {
+        display: none;
+        position: fixed;
+        z-index: 1000;
+        top: 0;
+        left: 0;
+        height: 100%;
+        width: 100%;
+        background: rgba( 255, 255, 255, .8 ) url('/Assets/img/loader.gif') 50% 50% no-repeat;
+    }
+
+    .show {
+        display: block
+    }
+
+    .loadmsg {
+        margin: 0;
+        position: absolute;
+        top: 45%;
+        left: 50%;
+        margin-right: -50%;
+        transform: translate(-50%, -50%);
+        background: #06a;
+        color: white;
+        padding: 5px;
+    }
+</style>
+    </div>
+</div>
+        
+        
+
+
+<footer class="footer" role="contentinfo">
+    <div class="footer-links">
+        <ul class="footer-links-list">
+            <li><a href="#skip-to-content">Back to Top</a></li>
+                <li><a href="/Configuration/Footer-Utility-Links/Accessibility/Accessibility">Accessibility</a></li>
+                <li><a href="/Certification">Certification</a></li>
+                <li><a href="/Employee-Corner">Employee Corner</a></li>
+                <li><a href="/Privacy">Privacy Policy Statement</a></li>
+        </ul>
+    </div>
+    <div class="footer-social">
+        
+
+
+        <div class="social-connect social-connect--standout">
+            
+                <ul class="social-connect-body">
+                        <li><a href="https://www.facebook.com/CalDGS/?ref=settings"><span class="social-connect-icon icon-facebook" aria-hidden="true"></span><span class="social-connect-label">Facebook</span></a></li>
+                        <li><a href="https://x.com/califdgs?lang=en"><span class="social-connect-icon icon-twitter-x" aria-hidden="true"></span><span class="social-connect-label">X</span></a></li>
+                        <li><a href="https://www.youtube.com/user/CalifDGS"><span class="social-connect-icon icon-youtube" aria-hidden="true"></span><span class="social-connect-label">YouTube</span></a></li>
+                        <li><a href="https://www.instagram.com/dgscalif/?hl=en"><span class="social-connect-icon icon-instagram" aria-hidden="true"></span><span class="social-connect-label">Instagram</span></a></li>
+                        <li><a href="https://www.linkedin.com/company/cadgs"><span class="social-connect-icon icon-linkedin" aria-hidden="true"></span><span class="social-connect-label">LinkedIn</span></a></li>
+                </ul>
+        </div>
+
+    </div>
+    <div class="footer-copyright">Copyright &#169; 2018 State of California</div>
+</footer>
+
+
+        <!-- CDT emergency alerts : Start -->
+        
+        <!-- CDT emergency alerts : End -->
+        <!-- Google Tag Manager -->
+        
+        <!-- End Google Tag Manager -->
+        <!-- Google Tag Manager (noscript) -->
+        <noscript>
+            </iframe>
+        </noscript>
+        <!-- End Google Tag Manager (noscript) -->
+
+        
+        
+        
+        
+
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+
+        
+
+        
+        <!-- Your Script -->
+        
+
+            
+            
+
+        
+
+        <!-- Google Analytics -->
+        <!-- Uncomment out the following portion when it's in production -->
+        
+        <!-- Global site tag (gtag.js) - Google Analytics -->
+        
+        
+
+        
+        
+        
+
+        
+
+        <!-- Hiddenfield holding department id-->
+        
+            
+        
+
+    </body>
+</html>

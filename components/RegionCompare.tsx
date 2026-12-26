@@ -87,8 +87,8 @@ export function RegionCompare({ region: r, cost, hrefFor }: { region: Region; co
             ))}
           </ul>
           {stateLines(r.metro).map((l) => (
-            <p key={l.who} className="mt-2 text-ui-xs text-ink">
-              State law asks {l.who} for a bid {l.above ? "over" : "from"} {usd(l.from)}.
+            <p key={`${l.state}${l.who}`} className="mt-2 text-ui-xs text-ink">
+              {r.metro.more ? `${l.state} law` : "State law"} asks {l.who} for a bid {l.above ? "over" : "from"} {usd(l.from)}.
             </p>
           ))}
         </div>
@@ -146,7 +146,7 @@ export function RegionShares({ region: r }: { region: Region }) {
               {name} ({list.length})
             </summary>
             {note && <p className="max-w-[62ch] pb-3 text-ui-xs text-base-darker">{note}</p>}
-            <Layers list={list} state={r.metro.state} />
+            <Layers list={list} />
           </details>
         ))}
       </section>
@@ -154,13 +154,13 @@ export function RegionShares({ region: r }: { region: Region }) {
   );
 }
 
-function Layers({ list, state }: { list: readonly RegionAgency[]; state: string }) {
+function Layers({ list }: { list: readonly RegionAgency[] }) {
   return (
     <div className="divide-y divide-base-lighter border-t border-base-lighter">
       {list.map((a) => {
         const layers: [string, boolean][] = [["Federal", true], ["State", a.state], ["Regional", a.regional.length > 0], ["Local", a.local === "read"]];
         return (
-          <details key={a.name} data-agency-layers={a.name}>
+          <details key={`${a.in}${a.name}`} data-agency-layers={a.name}>
             <summary className="cursor-pointer py-3">
               <span className="text-body-sm font-bold text-ink">{a.name}</span>
               <span className="mt-1 flex flex-wrap gap-1">
@@ -176,7 +176,7 @@ function Layers({ list, state }: { list: readonly RegionAgency[]; state: string 
             <div className="max-w-[65ch] space-y-2 pb-4 text-ui-xs leading-relaxed text-ink">
               {a.regional.length > 0 && <p>A list or an agreement names it in {a.regional.join(" and ")}.</p>}
               {a.local === "check" && <p>{a.waiting} rules were found in its own documents and wait for a person to check them.</p>}
-              {!a.state && <p>Which parts of {state} law this kind of body buys under hasn&apos;t been settled here.</p>}
+              {!a.state && <p>Which parts of {a.in} law this kind of body buys under hasn&apos;t been settled here.</p>}
               {a.gaps.length > 0 ? (
                 <>
                   <p className="font-bold">Still to find</p>

@@ -1,0 +1,508 @@
+{
+ "metro": "Tulsa",
+ "read_date": "2026-12-26",
+ "federal_and_state": [
+  {
+   "layer": "Federal",
+   "covers": "No quotes needed",
+   "rule": "$15,000 or less. An agency may certify its own limit up to $50,000 each year, in writing, if it meets the rule's conditions and state or local law allows it.",
+   "citation": "2 CFR 200.320(a)(1); amount from FAR 2.101, effective October 1, 2025",
+   "link": "https://www.law.cornell.edu/cfr/text/2/200.320"
+  },
+  {
+   "layer": "Federal",
+   "covers": "Quotes",
+   "rule": "Above $15,000 to $350,000: price or rate quotes from an adequate number of qualified sources",
+   "citation": "2 CFR 200.320(a)(2); amount from FAR 2.101",
+   "link": "https://www.federalregister.gov/documents/2025/08/27/2025-16412/"
+  },
+  {
+   "layer": "Federal",
+   "covers": "Formal",
+   "rule": "Above $350,000: public notice and formal competition",
+   "citation": "2 CFR 200.320(b)",
+   "link": "https://www.law.cornell.edu/cfr/text/2/200.320"
+  },
+  {
+   "layer": "Federal",
+   "covers": "Contracts already in place",
+   "rule": "Agencies are encouraged to use intergovernmental and inter-entity agreements, and documented use of them meets the federal competition rules",
+   "citation": "2 CFR 200.318(e)",
+   "link": "https://www.law.cornell.edu/cfr/text/2/200.318"
+  },
+  {
+   "layer": "Federal",
+   "covers": "When it applies",
+   "rule": "Only when the purchase uses federal grant money, including money passed through a state. The agency follows its own written rules and the federal ones, so the stricter line decides.",
+   "citation": "2 CFR 200.318(a)",
+   "link": "https://www.law.cornell.edu/cfr/text/2/200.318"
+  },
+  {
+   "layer": "Oklahoma",
+   "covers": "Cities",
+   "rule": "No state dollar limit for goods and services was found. The charter or ordinance decides.",
+   "citation": "Page reading, November 13, 2026",
+   "link": "https://agora.ethoslabs.us/rules/ok"
+  },
+  {
+   "layer": "Oklahoma",
+   "covers": "Counties",
+   "rule": "The county purchasing agent may buy without bids up to $25,000 on one purchase order. Above that the county bid steps apply. A 2026 law lets counties use quotes for some smaller purchases from November 1, 2026.",
+   "citation": "19 O.S. 1501(A)(3)(a), limit raised from $15,000 in 2021; HB 3416 (2026)",
+   "link": "https://www.okhouse.gov/posts/news-20260521_1"
+  },
+  {
+   "layer": "Oklahoma",
+   "covers": "School districts",
+   "rule": "No state limit for ordinary goods and services was found. Board policy decides.",
+   "citation": "Page reading, November 13, 2026",
+   "link": "https://agora.ethoslabs.us/rules/ok"
+  },
+  {
+   "layer": "Oklahoma",
+   "covers": "All local buyers: co-ops",
+   "rule": "Local governments may use co-op or other governments' contracts under a written agreement. Counties may use national programs that were competitively bid. State contracts are open unless the contract says otherwise.",
+   "citation": "61 O.S. 139, 19 O.S. 1501(A)(3)(p) and 74 O.S. 85.12(C)",
+   "link": "https://www.oksenate.gov/sites/default/files/2019-12/os61.pdf"
+  },
+  {
+   "layer": "To check in the state record",
+   "covers": "Oklahoma",
+   "rule": "The page says HB 3418 (2026) changed county limits. The state House says HB 3416 is the county quotes law, in effect November 1, 2026. It says HB 3418 changes the construction bidding law from November 1, 2027.",
+   "citation": "Checked December 26, 2026",
+   "link": "https://agora.ethoslabs.us/rules/ok"
+  },
+  {
+   "layer": "To check in the state record",
+   "covers": "Oklahoma",
+   "rule": "The new county quote amounts were not found. The state legislature's bill site bars automated reading.",
+   "citation": "Checked December 26, 2026",
+   "link": "https://agora.ethoslabs.us/rules/ok"
+  },
+  {
+   "layer": "To check in the state record",
+   "covers": "Oklahoma",
+   "rule": "Most of the page's Oklahoma law was read from the 2019 edition, so the figures need a check against current law.",
+   "citation": "Checked December 26, 2026",
+   "link": "https://agora.ethoslabs.us/rules/ok"
+  }
+ ],
+ "agencies": [
+  {
+   "metro": "Tulsa",
+   "agency": "City of Tulsa",
+   "type": "city",
+   "county": "Tulsa",
+   "completeness": "Partial",
+   "contracts_it_can_use": "Not found",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": null,
+   "no_quote_rule": "The page does not state a no-quote limit. Staff use a city purchasing card for low-price goods under $2,500.",
+   "quote_rule": "$2,500 to $24,999: buyers collect at least four price quotes by email.",
+   "formal_bid_starts_at": 25000,
+   "formal_rule": "$25,000 and up goes through the formal competitive process with sealed bids or proposals.",
+   "elected_or_board_approval_above": null,
+   "who_approves": "The Standards, Specifications and Awards committee recommends, then the Mayor gives final approval. Any purchase of $100,000 or more needs a contract signed by the Mayor. No council dollar line is stated.",
+   "exceptions": "Not found",
+   "local_preference": "Any firm can compete, wherever it is located. The page points Tulsa small businesses to the Small Business Enterprise program.",
+   "local_document_on_federal_money": "Not found",
+   "state_rule": "Oklahoma sets no dollar limit for city goods and services that the page could find. The charter or ordinance decides. Co-op contracts are allowed under a written agreement (61 O.S. 139).",
+   "which_rule_decides_local_money": "Local rule: formal at about $25,000. Oklahoma sets no dollar limit for city goods and services.",
+   "with_federal_grant_money": "Quotes: local start not found; needed above $15,000 at the latest. Formal at about $25,000: stricter than the federal $350,000.",
+   "document_title": "Vendor FAQs (City of Tulsa Finance, Selling to the City)",
+   "document_number": "",
+   "effective_or_revision_date": "2024-05-29",
+   "source_link": "https://cityoftulsa.org/government/departments/finance/selling-to-the-city/vendor-faqs/",
+   "read_date": "2026-12-26",
+   "pages_cited": "",
+   "not_confirmed": [
+    "co-op rules",
+    "federal money rules"
+   ],
+   "notes": "These limits come from the city's own vendor page, updated May 29, 2024. The governing rule is the Purchasing Ordinance, Title 6 Chapter 4, which was not opened, so check the figures against it.",
+   "document_has_personal_details": false,
+   "exact_quotes": [
+    {
+     "topic": "Formal bid",
+     "section": "How does the City buy products and services?",
+     "page": "",
+     "text": "$25,000 or Above - Formal Competitive Process",
+     "link": "https://cityoftulsa.org/government/departments/finance/selling-to-the-city/vendor-faqs/"
+    },
+    {
+     "topic": "Quotes",
+     "section": "How does the City buy products and services?",
+     "page": "",
+     "text": "at least four price quotes over email",
+     "link": "https://cityoftulsa.org/government/departments/finance/selling-to-the-city/vendor-faqs/"
+    },
+    {
+     "topic": "Who approves",
+     "section": "What is the difference between an IFB and an RFP or CSP?",
+     "page": "",
+     "text": "ANY purchase equal or above $100,000 requires a contract signed by the Mayor.",
+     "link": "https://cityoftulsa.org/government/departments/finance/selling-to-the-city/vendor-faqs/"
+    },
+    {
+     "topic": "Local preference",
+     "section": "Do I need to be a Tulsa or Oklahoma-based firm",
+     "page": "",
+     "text": "any firm, regardless of location, can pursue a business opportunity with the City",
+     "link": "https://cityoftulsa.org/government/departments/finance/selling-to-the-city/vendor-faqs/"
+    }
+   ],
+   "save_by_hand": [
+    {
+     "link": "https://library.municode.com/ok/tulsa/codes/code_of_ordinances?nodeId=CD_ORD_TIT6FIDE_CH4PU_S400DE",
+     "reason": "code site, not opened by automated tools"
+    }
+   ]
+  },
+  {
+   "metro": "Tulsa",
+   "agency": "City of Broken Arrow",
+   "type": "city",
+   "county": "Tulsa",
+   "completeness": "Rules not found",
+   "contracts_it_can_use": "Not found",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": null,
+   "no_quote_rule": "Not found",
+   "quote_rule": "Not found",
+   "formal_bid_starts_at": null,
+   "formal_rule": "Not found",
+   "elected_or_board_approval_above": null,
+   "who_approves": "Not found",
+   "exceptions": "Not found",
+   "local_preference": "Not found",
+   "local_document_on_federal_money": "Not found",
+   "state_rule": "Oklahoma sets no dollar limit for city goods and services that the page could find. The charter or ordinance decides. Co-op contracts are allowed under a written agreement (61 O.S. 139).",
+   "which_rule_decides_local_money": "Not settled: the local formal limit was not found, and it is the rule that decides.",
+   "with_federal_grant_money": "Can't be worked out until the local limits are found. Federal lines: quotes above $15,000, formal above $350,000.",
+   "document_title": "Logistics Division page (no limits on it)",
+   "document_number": "",
+   "effective_or_revision_date": "",
+   "source_link": "https://brokenarrowok.gov/business/purchasing-division",
+   "read_date": "2026-12-26",
+   "pages_cited": "",
+   "not_confirmed": [
+    "no-quote limit",
+    "quote rules",
+    "formal bid limit",
+    "who approves",
+    "co-op rules"
+   ],
+   "notes": "The page was read. It says purchasing follows city ordinances and state law but gives no dollar limits and no link to a policy or manual.",
+   "document_has_personal_details": false,
+   "exact_quotes": [],
+   "save_by_hand": []
+  },
+  {
+   "metro": "Tulsa",
+   "agency": "Tulsa County",
+   "type": "county",
+   "county": "Tulsa",
+   "completeness": "Rules not found",
+   "contracts_it_can_use": "Not found",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": null,
+   "no_quote_rule": "Not found",
+   "quote_rule": "Not found",
+   "formal_bid_starts_at": null,
+   "formal_rule": "Not found",
+   "elected_or_board_approval_above": null,
+   "who_approves": "Not found",
+   "exceptions": "Not found",
+   "local_preference": "Not found",
+   "local_document_on_federal_money": "Not found",
+   "state_rule": "Oklahoma counties may buy without bids up to $25,000 on one purchase order. A 2026 law (HB 3416) adds a quotes step for some smaller purchases from November 1, 2026. Co-op and national program contracts are allowed (61 O.S. 139 and 19 O.S. 1501).",
+   "which_rule_decides_local_money": "Not settled: the local formal limit was not found. State law sets the line at $25,000, and the agency may be stricter.",
+   "with_federal_grant_money": "Can't be worked out until the local limits are found. Federal lines: quotes above $15,000, formal above $350,000.",
+   "document_title": "",
+   "document_number": "",
+   "effective_or_revision_date": "",
+   "source_link": "",
+   "read_date": "2026-12-26",
+   "pages_cited": "",
+   "not_confirmed": [
+    "no-quote limit",
+    "quote rules",
+    "formal bid limit",
+    "who approves",
+    "co-op rules"
+   ],
+   "notes": "No limit read. Three searches found only bid memos and commission packets, no county purchasing policy. The links are the statewide purchasing handbook for Oklahoma counties, not opened.",
+   "document_has_personal_details": false,
+   "exact_quotes": [],
+   "save_by_hand": []
+  },
+  {
+   "metro": "Tulsa",
+   "agency": "Tulsa Public Schools",
+   "type": "school district",
+   "county": "Tulsa",
+   "completeness": "Partial",
+   "contracts_it_can_use": "Not found",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": null,
+   "no_quote_rule": "Not found",
+   "quote_rule": "Under $3,000: verbal quotes are allowed. $3,000 to $50,000: written quotes.",
+   "formal_bid_starts_at": 50000,
+   "formal_rule": "Goods and services estimated to cost more than $50,000 need sealed bids.",
+   "elected_or_board_approval_above": 50000,
+   "who_approves": "The Board of Education approves all purchases over $50,000. The director of purchasing issues purchase orders under delegated authority.",
+   "exceptions": "Not found",
+   "local_preference": "Not found",
+   "local_document_on_federal_money": "The district says it chose to adopt the federal OMB guidance and cites 2 CFR 200.110(a). No separate dollar limits are given.",
+   "state_rule": "Oklahoma sets no dollar limit for ordinary school goods and services that the page could find. Board policy decides. Co-op contracts are allowed under a written agreement (61 O.S. 139).",
+   "which_rule_decides_local_money": "Local rule: formal at about $50,000. Oklahoma sets no dollar limit for ordinary school goods and services.",
+   "with_federal_grant_money": "Quotes: local start not found; needed above $15,000 at the latest. Formal at about $50,000: stricter than the federal $350,000.",
+   "document_title": "Purchasing page",
+   "document_number": "",
+   "effective_or_revision_date": "",
+   "source_link": "https://www.tulsaschools.org/about/teams/finance/purchasing",
+   "read_date": "2026-12-26",
+   "pages_cited": "",
+   "not_confirmed": [
+    "no-quote limit",
+    "co-op rules",
+    "no-quote amount: the page asks for quotes at every level",
+    "local preference",
+    "date of the page"
+   ],
+   "notes": "The limits come from the district web page, which has no date. District board policies were not opened.",
+   "document_has_personal_details": false,
+   "exact_quotes": [
+    {
+     "topic": "Quotes",
+     "section": "",
+     "page": "",
+     "text": "Where the total cost of goods or services is less than $50,000.",
+     "link": "https://www.tulsaschools.org/about/teams/finance/purchasing"
+    },
+    {
+     "topic": "Formal bid",
+     "section": "",
+     "page": "",
+     "text": "Where the estimated total cost of goods and services is more than $50,000",
+     "link": "https://www.tulsaschools.org/about/teams/finance/purchasing"
+    },
+    {
+     "topic": "Who approves",
+     "section": "",
+     "page": "",
+     "text": "All purchases in excess of $50,000 must be approved by the district's board of education.",
+     "link": "https://www.tulsaschools.org/about/teams/finance/purchasing"
+    },
+    {
+     "topic": "Federal money",
+     "section": "",
+     "page": "",
+     "text": "The district has chosen to exercise the option to adopt the Office Of Management And Budget (OMB) guidance.",
+     "link": "https://www.tulsaschools.org/about/teams/finance/purchasing"
+    }
+   ],
+   "save_by_hand": []
+  },
+  {
+   "metro": "Tulsa",
+   "agency": "MetroLink Tulsa (Metropolitan Tulsa Transit Authority)",
+   "type": "transit",
+   "county": "Tulsa",
+   "completeness": "Rules not found",
+   "contracts_it_can_use": "Not found",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": null,
+   "no_quote_rule": "Not found",
+   "quote_rule": "Not found",
+   "formal_bid_starts_at": null,
+   "formal_rule": "Not found",
+   "elected_or_board_approval_above": null,
+   "who_approves": "Not found",
+   "exceptions": "Not found",
+   "local_preference": "Not found",
+   "local_document_on_federal_money": "Not found",
+   "state_rule": "Oklahoma state law for this kind of agency was not checked. The page covers cities, counties and school districts.",
+   "which_rule_decides_local_money": "Not settled: the local formal limit was not found, and it is the rule that decides.",
+   "with_federal_grant_money": "Can't be worked out until the local limits are found. Federal lines: quotes above $15,000, formal above $350,000.",
+   "document_title": "Procurement procedures (not readable)",
+   "document_number": "",
+   "effective_or_revision_date": "",
+   "source_link": "https://www.metrolinkok.org/wp-content/uploads/2022/03/Procedures.pdf",
+   "read_date": "2026-12-26",
+   "pages_cited": "",
+   "not_confirmed": [
+    "no-quote limit",
+    "quote rules",
+    "formal bid limit",
+    "who approves",
+    "co-op rules"
+   ],
+   "notes": "The link the search showed now lands on the MetroLink home page, not the procedures. No limits read. The site's procurement page was not opened.",
+   "document_has_personal_details": false,
+   "exact_quotes": [],
+   "save_by_hand": [
+    {
+     "link": "https://www.metrolinkok.org/wp-content/uploads/2022/03/Procedures.pdf",
+     "reason": "link now lands on the home page; ask the agency for the file"
+    }
+   ]
+  }
+ ],
+ "coop_memberships": [],
+ "documents": [
+  {
+   "agency": "City of Tulsa",
+   "document": "Vendor FAQs (City of Tulsa Finance, Selling to the City)",
+   "date": "2024-05-29",
+   "link": "https://cityoftulsa.org/government/departments/finance/selling-to-the-city/vendor-faqs/",
+   "kind": "Web page",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Tulsa",
+   "document": "Purchasing Ordinance, Title 6 Chapter 4",
+   "date": "",
+   "link": "https://library.municode.com/ok/tulsa/codes/code_of_ordinances?nodeId=CD_ORD_TIT6FIDE_CH4PU_S400DE",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Code site, not opened by automated tools",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Tulsa",
+   "document": "Purchasing page",
+   "date": "",
+   "link": "https://cityoftulsa.org/purchasing",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Tulsa",
+   "document": "Surplus policies and procedures",
+   "date": "",
+   "link": "https://cityoftulsa.org/media/15440/surplus-policies-and-procedures.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Broken Arrow",
+   "document": "Logistics Division page (no limits on it)",
+   "date": "",
+   "link": "https://brokenarrowok.gov/business/purchasing-division",
+   "kind": "Web page",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Tulsa County",
+   "document": "Purchasing Handbook for Oklahoma Counties, 2024 file (statewide)",
+   "date": "2024",
+   "link": "https://extension.okstate.edu/programs/county-government-training-program/site-files/docs/purchasing-handbook-1-230-2024-a.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Save by hand. Found by search, not read. The site's reader rules were not checked",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Tulsa County",
+   "document": "County purchasing handbook 2022 (statewide)",
+   "date": "2022",
+   "link": "https://extension.okstate.edu/programs/county-government-training-program/site-files/docs/2022-county-purchasing-handbook.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Save by hand. Found by search, not read. The site's reader rules were not checked",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Tulsa County",
+   "document": "Chapter Four, Purchasing Methods and Procedures (statewide)",
+   "date": "",
+   "link": "https://extension.okstate.edu/programs/county-government-training-program/purchasing-handbook-for-oklahoma-counties/chapter-four/chapter-four-purchasing-methods-and-procedures",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Found by search, not read. The site's reader rules were not checked",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Tulsa Public Schools",
+   "document": "Purchasing page",
+   "date": "",
+   "link": "https://www.tulsaschools.org/about/teams/finance/purchasing",
+   "kind": "Web page",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Tulsa Public Schools",
+   "document": "Request for Proposals",
+   "date": "",
+   "link": "https://www.tulsaschools.org/fs/pages/16640",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Tulsa Public Schools",
+   "document": "Purchase bids",
+   "date": "",
+   "link": "https://www.tulsaschools.org/connect-with-us/partner-with-us/purchase-bids",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Tulsa Public Schools",
+   "document": "Bond bids",
+   "date": "",
+   "link": "https://www.tulsaschools.org/connect-with-us/partner-with-us/bond-bids",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Tulsa Public Schools",
+   "document": "District policies search",
+   "date": "",
+   "link": "https://www.tulsaschools.org/about/board-of-education/policysearch",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "MetroLink Tulsa (Metropolitan Tulsa Transit Authority)",
+   "document": "Procurement procedures (not readable)",
+   "date": "",
+   "link": "https://www.metrolinkok.org/wp-content/uploads/2022/03/Procedures.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Save by hand. Link now lands on the home page; ask the agency for the file",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "MetroLink Tulsa (Metropolitan Tulsa Transit Authority)",
+   "document": "Procurement page",
+   "date": "",
+   "link": "https://www.metrolinkok.org/rfps/",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "MetroLink Tulsa (Metropolitan Tulsa Transit Authority)",
+   "document": "Protests and appeals procedures",
+   "date": "2025-04-30",
+   "link": "https://www.metrolinkok.org/wp-content/uploads/2025/05/Appeals-Procuredures-4.30.25.docx",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "MetroLink Tulsa (Metropolitan Tulsa Transit Authority)",
+   "document": "Appeals procedures",
+   "date": "2025-01",
+   "link": "https://metrolinkok.org/wp-content/uploads/2025/01/Appeals-Procuredures.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  }
+ ]
+}

@@ -37,7 +37,7 @@ export const HANDOFF_POLICIES: LocalPolicy[] = [
       { id: "irvtx-coop", kind: "coop", from: null, above: false, text: "The city uses contracts awarded by other agencies, cities, counties and state co-op programs.", quote: "awarded by other agencies, cities, counties, and state cooperative programs", source: IRVING },
     ],
     missing: ["Any condition the city puts on a co-op contract. The part of its code that was read has no section on co-ops."],
-    notes: ["The page has no date. It shows the $100,000 figure that state law has used since September 1, 2025."],
+    notes: ["The page has no date. It shows the $100,000 figure that state law has used since September 1, 2025.", "Article II of the code, read once, by ChatGPT, agrees: formal bids start above the amount in state law, and the city attorney approves the form of an agreement the manager signs."],
   },
   {
     agency: "City of Richardson", state: "TX", entity: "municipality", metro: "Dallas", read_on: READ, main: RICHARDSON,
@@ -66,11 +66,13 @@ export const HANDOFF_POLICIES: LocalPolicy[] = [
   {
     agency: "Dallas Area Rapid Transit", state: "TX", entity: "special_district", aka: ["Dallas Area Rapid Transit (DART)", "DART"], metro: "Dallas", read_on: READ, main: DART,
     rules: [
-      { id: "drt-small", kind: "quotes", from: 0, above: false, quotes: null, text: "At $50,000 or less, DART uses its small-purchase steps (Procurement Regulations, section 3-204). How many quotes they take wasn't read.", quote: "$50,000 or less may made in accordance with", source: DART },
+      { id: "dart-small", kind: "discretion", from: 0, above: false, text: "Up to $2,500, DART can buy without competing quotes if the price is fair and reasonable.", quote: "not exceeding $2,500", source: once("DART Procurement Regulations", "https://dartorgcmsblob.dart.org/prod/docs/default-source/procurement/dartprocurementregulations.pdf", null) },
+      { id: "dart-three", kind: "quotes", from: 2_500, above: true, quotes: 3, text: "Over $2,500 and up to $50,000, DART asks at least three businesses where practical.", quote: "no less than three (3) businesses", source: once("DART Procurement Regulations", "https://dartorgcmsblob.dart.org/prod/docs/default-source/procurement/dartprocurementregulations.pdf", null) },
       { id: "drt-formal", kind: "formal", from: 50_000, above: true, text: "Over $50,000, DART runs a formal procurement, as its state law asks.", quote: "which are expected to be greater than $50,000.", source: DART },
+      { id: "dart-federal", kind: "federal", from: 0, above: false, text: "With federal money, the federal rules and the grant's terms win where they conflict with DART's own.", quote: "federal rules, regulations or grant terms shall be controlling", source: once("DART Procurement Regulations", "https://dartorgcmsblob.dart.org/prod/docs/default-source/procurement/dartprocurementregulations.pdf", null) },
     ],
-    missing: ["The Procurement Regulations themselves, which DART's site keeps from automated readers: the quotes a small purchase takes, who approves, and what they say about co-ops."],
-    notes: ["The board was asked to change the regulations on August 26, 2025, so what this presentation says may be out of date."],
+    missing: ["When the board of directors votes.", "Whether DART can use co-ops. Its regulations leave out contracts with other public agencies."],
+    notes: ["The board was asked to change the regulations on August 26, 2025, so what this presentation says may be out of date.", "The regulations themselves were read once, by ChatGPT. Agora couldn't open them to check the words."],
   },
   {
     agency: "City of Longmont", state: "CO", entity: "municipality", metro: "Denver", read_on: READ, main: LONGMONT,
@@ -124,9 +126,13 @@ export const HANDOFF_POLICIES: LocalPolicy[] = [
     rules: [
       { id: "avd-quotes", kind: "quotes", from: 5_000, above: false, quotes: null, text: "Between $5,000 and $100,000, Avondale sends an informal request for quotes. It needs no public notice, and the page gives no number.", quote: "Goods, equipment and services between $5,000 and $100,000", source: AVONDALE },
       { id: "avd-formal", kind: "formal", from: 100_000, above: false, text: "At $100,000 or more, Avondale takes formal bids or proposals with public notice. Professional services take a request for qualifications.", quote: "Goods, equipment and services $100,000 or greater", source: AVONDALE },
+      { id: "avd-director", kind: "approval", from: 0, above: false, who: "Department director", text: "A department director approves up to $5,000.", quote: "Up to $5,000", source: once("City of Avondale Comprehensive Financial Policies, Resolution 1027-0526", "https://avondaleaz.gov/app/uploads/2026/05/RES-1027-0526.pdf", "May 2026") },
+      { id: "avd-manager", kind: "approval", from: 5_000, above: true, who: "City manager", text: "The city manager approves over $5,000 and up to $100,000.", quote: "$5,001 – $100,000", source: once("City of Avondale Comprehensive Financial Policies, Resolution 1027-0526", "https://avondaleaz.gov/app/uploads/2026/05/RES-1027-0526.pdf", "May 2026") },
+      { id: "avd-council", kind: "approval", from: 100_000, above: true, who: "City council", elected: true, text: "The city council approves over $100,000. It can let staff approve some larger awards already in the budget.", quote: "Over $100,000", source: once("City of Avondale Comprehensive Financial Policies, Resolution 1027-0526", "https://avondaleaz.gov/app/uploads/2026/05/RES-1027-0526.pdf", "May 2026") },
+      { id: "avd-coop", kind: "coop", from: null, above: false, text: "The city's policy is to get the best value through co-op agreements and competition.", quote: "cooperative purchase agreements", source: once("City of Avondale Comprehensive Financial Policies, Resolution 1027-0526", "https://avondaleaz.gov/app/uploads/2026/05/RES-1027-0526.pdf", "May 2026") },
     ],
-    missing: ["What a purchase under $5,000 needs.", "Who approves.", "The city's rule on co-ops. The co-op S.A.V.E. listed it as a member as of September 25, 2026."],
-    notes: ["The page has no date, so confirm it with the city before relying on it."],
+    missing: ["Whether a purchase under $5,000 needs a quote."],
+    notes: ["The page has no date, so confirm it with the city before relying on it.", "Who approves comes from the city's May 2026 financial policies, read once, by ChatGPT. Agora couldn't open them to check the words.", "The co-op S.A.V.E. listed the city as a member as of September 25, 2026."],
   },
   {
     agency: "City of Maricopa", state: "AZ", entity: "municipality", metro: "Phoenix", read_on: READ, main: MARICOPA_50,

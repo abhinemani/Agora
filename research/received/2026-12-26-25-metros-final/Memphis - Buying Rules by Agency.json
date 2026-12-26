@@ -1,0 +1,649 @@
+{
+ "metro": "Memphis",
+ "read_date": "2026-12-26",
+ "federal_and_state": [
+  {
+   "layer": "Federal",
+   "covers": "No quotes needed",
+   "rule": "$15,000 or less. An agency may certify its own limit up to $50,000 each year, in writing, if it meets the rule's conditions and state or local law allows it.",
+   "citation": "2 CFR 200.320(a)(1); amount from FAR 2.101, effective October 1, 2025",
+   "link": "https://www.law.cornell.edu/cfr/text/2/200.320"
+  },
+  {
+   "layer": "Federal",
+   "covers": "Quotes",
+   "rule": "Above $15,000 to $350,000: price or rate quotes from an adequate number of qualified sources",
+   "citation": "2 CFR 200.320(a)(2); amount from FAR 2.101",
+   "link": "https://www.federalregister.gov/documents/2025/08/27/2025-16412/"
+  },
+  {
+   "layer": "Federal",
+   "covers": "Formal",
+   "rule": "Above $350,000: public notice and formal competition",
+   "citation": "2 CFR 200.320(b)",
+   "link": "https://www.law.cornell.edu/cfr/text/2/200.320"
+  },
+  {
+   "layer": "Federal",
+   "covers": "Contracts already in place",
+   "rule": "Agencies are encouraged to use intergovernmental and inter-entity agreements, and documented use of them meets the federal competition rules",
+   "citation": "2 CFR 200.318(e)",
+   "link": "https://www.law.cornell.edu/cfr/text/2/200.318"
+  },
+  {
+   "layer": "Federal",
+   "covers": "When it applies",
+   "rule": "Only when the purchase uses federal grant money, including money passed through a state. The agency follows its own written rules and the federal ones, so the stricter line decides.",
+   "citation": "2 CFR 200.318(a)",
+   "link": "https://www.law.cornell.edu/cfr/text/2/200.318"
+  },
+  {
+   "layer": "Tennessee",
+   "covers": "Cities, counties, school districts, utility districts and other local governments with central purchasing and a full-time purchasing agent",
+   "rule": "The governing body may set the bid limit as high as $50,000. Three written quotes, when possible, above 40% of the limit ($20,000 at the top figure).",
+   "citation": "T.C.A. 12-3-1212, as amended by Pub. Ch. 513 (2024)",
+   "link": "https://ctas.tennessee.edu/eli/sealed-competitive-bids-and-public-advertising-threshold"
+  },
+  {
+   "layer": "Tennessee",
+   "covers": "The same buyers without a full-time purchasing agent",
+   "rule": "The bid limit can be no higher than $25,000. Three written quotes above 40% of the limit ($10,000 at the top figure).",
+   "citation": "T.C.A. 12-3-1212, as amended by Pub. Ch. 513 (2024)",
+   "link": "https://ctas.tennessee.edu/eli/sealed-competitive-bids-and-public-advertising-threshold"
+  },
+  {
+   "layer": "Tennessee",
+   "covers": "Cities and counties with charters or private acts",
+   "rule": "Some follow their own rules, including Nashville and Davidson County and Knox County. Their figures are not on the page.",
+   "citation": "Page reading, December 2026",
+   "link": "https://agora.ethoslabs.us/rules/tn"
+  },
+  {
+   "layer": "Tennessee",
+   "covers": "Cities and counties: co-ops",
+   "rule": "State contracts, federal contracts and other Tennessee governments' contracts may be used. National co-op master agreements need a resolution. Most new vehicles, fuel and construction are excluded.",
+   "citation": "T.C.A. 12-3-1201 to 12-3-1205",
+   "link": "https://agora.ethoslabs.us/rules/tn"
+  },
+  {
+   "layer": "To check in the state record",
+   "covers": "Tennessee",
+   "rule": "The page treats the school limit as a building rule only. The state university's county guide lists school districts and utility districts under the same $25,000 and $50,000 caps for all purchases.",
+   "citation": "Checked December 26, 2026",
+   "link": "https://agora.ethoslabs.us/rules/tn"
+  },
+  {
+   "layer": "To check in the state record",
+   "covers": "Tennessee",
+   "rule": "The page read much of the Tennessee code from old or second-hand copies.",
+   "citation": "Checked December 26, 2026",
+   "link": "https://agora.ethoslabs.us/rules/tn"
+  },
+  {
+   "layer": "Mississippi",
+   "covers": "Cities and counties",
+   "rule": "No quotes up to $5,000. Two written bids above $5,000 and up to $75,000. Advertised bids above $75,000.",
+   "citation": "Miss. Code 31-7-13; state manual in force September 8, 2026",
+   "link": "https://www.dfa.ms.gov/sites/default/files/Office%20of%20Purchasing,%20Travel%20and%20Fleet%20Home/Resources%20Manuals%20Guidelines/Procurement%20Manual%20Effective%209.8.2026.pdf"
+  },
+  {
+   "layer": "Mississippi",
+   "covers": "Cities and counties",
+   "rule": "May use state cooperative contracts opened to all without a bid.",
+   "citation": "Miss. Code 31-7-13(m)(i); read December 26, 2026",
+   "link": "https://agora.ethoslabs.us/rules/ms"
+  },
+  {
+   "layer": "Mississippi",
+   "covers": "Cities and counties with a certified purchasing office",
+   "rule": "May use other cooperative or government contracts that the state has approved.",
+   "citation": "Miss. Code 31-7-13(m); 12 Miss. Code R. 6-2.104",
+   "link": "https://agora.ethoslabs.us/rules/ms"
+  },
+  {
+   "layer": "Mississippi",
+   "covers": "Cities, counties, school districts, public water districts, port authorities, public hospitals and other local public bodies",
+   "rule": "All count as governing authorities under the purchase law, so the same limits apply: two written bids above $5,000 and advertised bids above $75,000.",
+   "citation": "Miss. Code 31-7-1(b) and 31-7-13; State Auditor purchase law summary",
+   "link": "https://www.osa.ms.gov/sites/default/files/Resources/Purchasing/Purchase_Law_Update.pdf"
+  }
+ ],
+ "agencies": [
+  {
+   "metro": "Memphis",
+   "agency": "City of Memphis",
+   "type": "city",
+   "county": "Shelby (TN)",
+   "completeness": "Complete, older document",
+   "contracts_it_can_use": "The city may join, sponsor or run cooperative purchasing agreements (Section 4.3.8). It can also use state contracts (Section 4.3.10).",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": 5000,
+   "no_quote_rule": "Up to $5,000 per fiscal year, the division director may approve direct negotiation (Section 4.1). Splitting invoices to avoid the rules is not allowed.",
+   "quote_rule": "$5,000.01 to $24,999.99 is its own tier (Section 4.2.1.1); its exact quote steps were not captured. From $25,000 to $49,999.99, for a term of one year or less, Purchasing asks for written informal bids.",
+   "formal_bid_starts_at": 50000,
+   "formal_rule": "Goods or services costing $50,000 or more need written formal sealed bids. Requests for proposals are used where qualifications, experience or competence matter more than price.",
+   "elected_or_board_approval_above": null,
+   "who_approves": "The mayor signs contracts. The purchasing agent can sign purchase orders under $50,000. Extra construction work over $50,000 needs council approval, up to 10% of the original contract. No general council dollar line was found in the part read.",
+   "exceptions": "Emergency purchases of $50,000 and more are reviewed by the chief administrative officer (Section 4.3.6).",
+   "local_preference": "Not found",
+   "local_document_on_federal_money": "Sole source purchases over $150,000 with federal money need prior written approval from the federal agency (Section 5.2).",
+   "state_rule": "Tennessee cities need formal bids above $50,000 with central purchasing and a full-time purchasing agent, or $25,000 without. Three written quotes are needed above 40% of the limit, which is $20,000 or $10,000. State contracts, other Tennessee governments' contracts, and co-op master agreements are allowed, with limits on vehicles, fuel and construction (T.C.A. 12-3-1201 to 12-3-1205).",
+   "which_rule_decides_local_money": "Local rule: formal at about $50,000. Tennessee caps the line at $50,000 with central purchasing and a full-time purchasing agent, and at $25,000 without. The local document is old, so confirm it.",
+   "with_federal_grant_money": "Quotes above $5,000: the local rule is stricter than the federal $15,000. Formal at about $50,000: stricter than the federal $350,000.",
+   "document_title": "Purchasing Policies and Procedures Manual",
+   "document_number": "",
+   "effective_or_revision_date": "2020-03",
+   "source_link": "https://memphistn.gov/download/134/business/3640/purchasing-process-and-procedures-manual",
+   "read_date": "2026-12-26",
+   "pages_cited": "10, 12, 25, 21-22",
+   "not_confirmed": [
+    "local preference (Section 7.8.1, not read)",
+    "quote steps for $5,000.01 to $24,999.99"
+   ],
+   "notes": "The last sixth of the manual was not read. It includes Section 7.8.1, on local preference. A 2023 update to Section 9.7 was found but not opened.",
+   "document_has_personal_details": false,
+   "exact_quotes": [
+    {
+     "topic": "Quotes",
+     "section": "4.2.1.1",
+     "page": "10",
+     "text": "Purchases costing between $5,000.01 and $24,999.99 (excluding construction services)",
+     "link": "https://memphistn.gov/download/134/business/3640/purchasing-process-and-procedures-manual"
+    },
+    {
+     "topic": "Formal bid",
+     "section": "4.2.1.2",
+     "page": "12",
+     "text": "Goods or services costing $50,000 or more",
+     "link": "https://memphistn.gov/download/134/business/3640/purchasing-process-and-procedures-manual"
+    },
+    {
+     "topic": "Formal bid",
+     "section": "4.2.1.2",
+     "page": "12",
+     "text": "written formal sealed bids",
+     "link": "https://memphistn.gov/download/134/business/3640/purchasing-process-and-procedures-manual"
+    },
+    {
+     "topic": "Who approves",
+     "section": "VI",
+     "page": "25",
+     "text": "the Purchasing Agent is authorized to execute purchase orders with a value of less than $50,000",
+     "link": "https://memphistn.gov/download/134/business/3640/purchasing-process-and-procedures-manual"
+    },
+    {
+     "topic": "Co-ops and other governments' contracts",
+     "section": "4.3.8",
+     "page": "21-22",
+     "text": "The City may participate in, sponsor, conduct, or administer a cooperative purchasing agreement",
+     "link": "https://memphistn.gov/download/134/business/3640/purchasing-process-and-procedures-manual"
+    }
+   ],
+   "save_by_hand": []
+  },
+  {
+   "metro": "Memphis",
+   "agency": "DeSoto County",
+   "type": "county",
+   "county": "DeSoto (MS)",
+   "completeness": "Partial",
+   "contracts_it_can_use": "Not found",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": 2000,
+   "no_quote_rule": "No quotes needed from $0 to $2,000.",
+   "quote_rule": "$2,001 to $5,000 needs at least one quote. $5,001 to $74,999 needs at least two quotes.",
+   "formal_bid_starts_at": 75000,
+   "formal_rule": "Purchases of $75,000 or more go through a bid process with public advertising.",
+   "elected_or_board_approval_above": null,
+   "who_approves": "Not found",
+   "exceptions": "Not found",
+   "local_preference": "Not found",
+   "local_document_on_federal_money": "Not found",
+   "state_rule": "No quotes are needed up to $5,000. Two written bids are needed above $5,000 and up to $75,000. Advertised bids are required above $75,000. State co-op contracts open to all may be used without a bid. Other co-op contracts need a certified purchasing office and state approval.",
+   "which_rule_decides_local_money": "State and local rules match: formal at about $75,000. Below that, the local quote and approval rules decide.",
+   "with_federal_grant_money": "Quotes above $2,000: the local rule is stricter than the federal $15,000. Formal at about $75,000: stricter than the federal $350,000.",
+   "document_title": "Procurement page, Purchasing Guidelines",
+   "document_number": "",
+   "effective_or_revision_date": "",
+   "source_link": "https://desotocountyms.gov/216/Procurement",
+   "read_date": "2026-12-26",
+   "pages_cited": "",
+   "not_confirmed": [
+    "who approves",
+    "co-op rules"
+   ],
+   "notes": "This is a web page with no date. No separate county purchasing policy document was found.",
+   "document_has_personal_details": false,
+   "exact_quotes": [
+    {
+     "topic": "Formal bid",
+     "section": "Purchasing Guidelines",
+     "page": "",
+     "text": "Bid process including public advertising",
+     "link": "https://desotocountyms.gov/216/Procurement"
+    },
+    {
+     "topic": "No-quote limit",
+     "section": "Purchasing Guidelines",
+     "page": "",
+     "text": "Quotes not required",
+     "link": "https://desotocountyms.gov/216/Procurement"
+    },
+    {
+     "topic": "Quotes",
+     "section": "Purchasing Guidelines",
+     "page": "",
+     "text": "At least two quotes are required",
+     "link": "https://desotocountyms.gov/216/Procurement"
+    }
+   ],
+   "save_by_hand": []
+  },
+  {
+   "metro": "Memphis",
+   "agency": "Shelby County",
+   "type": "county",
+   "county": "Shelby (TN)",
+   "completeness": "Partial",
+   "contracts_it_can_use": "Not found",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": null,
+   "no_quote_rule": "Not found",
+   "quote_rule": "Informal bids (quotes) are asked for on any purchase below $50,000. The page does not say how many.",
+   "formal_bid_starts_at": 50000,
+   "formal_rule": "Formal bids (sealed bids, requests for proposals or requests for qualifications) are used for any purchase at or above $50,000.",
+   "elected_or_board_approval_above": null,
+   "who_approves": "Not found",
+   "exceptions": "Not found",
+   "local_preference": "Not found",
+   "local_document_on_federal_money": "Not found",
+   "state_rule": "Tennessee counties need formal bids above $50,000 with central purchasing and a full-time purchasing agent, or $25,000 without. Three written quotes are needed above 40% of the limit, which is $20,000 or $10,000. Some counties follow their own charter or private act. State contracts, other Tennessee governments' contracts, and co-op master agreements are allowed, with limits on vehicles, fuel and construction (T.C.A. 12-3-1201 to 12-3-1205).",
+   "which_rule_decides_local_money": "Local rule: formal at about $50,000. Tennessee caps the line at $50,000 with central purchasing and a full-time purchasing agent, and at $25,000 without.",
+   "with_federal_grant_money": "Quotes: local start not found; needed above $15,000 at the latest. Formal at about $50,000: stricter than the federal $350,000.",
+   "document_title": "Bidding Procedures web page",
+   "document_number": "",
+   "effective_or_revision_date": "",
+   "source_link": "https://www.shelbycountytn.gov/202/Bidding-Procedures",
+   "read_date": "2026-12-26",
+   "pages_cited": "",
+   "not_confirmed": [
+    "no-quote limit",
+    "who approves",
+    "co-op rules",
+    "federal money rules",
+    "local preference"
+   ],
+   "notes": "Read from an undated county web page. Two searches found no county purchasing manual.",
+   "document_has_personal_details": false,
+   "exact_quotes": [
+    {
+     "topic": "Quotes",
+     "section": "General Requirements",
+     "page": "",
+     "text": "Informal bids (quotes) are solicited from Vendors for any purchases below $50,000.",
+     "link": "https://www.shelbycountytn.gov/202/Bidding-Procedures"
+    },
+    {
+     "topic": "Formal bid",
+     "section": "General Requirements",
+     "page": "",
+     "text": "any purchases at, or over, $50,000",
+     "link": "https://www.shelbycountytn.gov/202/Bidding-Procedures"
+    }
+   ],
+   "save_by_hand": []
+  },
+  {
+   "metro": "Memphis",
+   "agency": "Memphis-Shelby County Schools",
+   "type": "school district",
+   "county": "Shelby (TN)",
+   "completeness": "Partial",
+   "contracts_it_can_use": "An approved piggyback or cooperative agreement is an exception to the bid rule.",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": null,
+   "no_quote_rule": "Not found",
+   "quote_rule": "Under $10,000, at least three competitive quotes where feasible. Every purchase over $500 needs a purchase order.",
+   "formal_bid_starts_at": 10000,
+   "formal_rule": "Goods and services over $10,000 must be competitively bid.",
+   "elected_or_board_approval_above": 100000,
+   "who_approves": "Board approval starts at $100,000. The procurement director approves emergencies.",
+   "exceptions": "Emergencies approved by the procurement director; approved piggyback or cooperative agreements.",
+   "local_preference": "Not found",
+   "local_document_on_federal_money": "Not found",
+   "state_rule": "Tennessee school districts need formal bids above $50,000 with central purchasing and a full-time purchasing agent, or $25,000 without. Three written quotes are needed above 40% of the limit, which is $20,000 or $10,000. The page found no source that confirms schools may use national co-op agreements.",
+   "which_rule_decides_local_money": "Local rule: formal at about $10,000. Tennessee caps the line at $50,000 with central purchasing and a full-time purchasing agent, and at $25,000 without. The local document is old, so confirm it.",
+   "with_federal_grant_money": "Quotes: local start not found; needed above $15,000 at the latest. Formal at about $10,000: stricter than the federal $350,000.",
+   "document_title": "Procurement Threshold Amounts for Purchases",
+   "document_number": "",
+   "effective_or_revision_date": "2021-03-19",
+   "source_link": "https://www.scsk12.org/procurement/uploads/resources/2015/Procurement%20Threshold%20Amounts%20for%20Purchases.pdf",
+   "read_date": "2026-12-26",
+   "pages_cited": "",
+   "not_confirmed": [
+    "no-quote limit"
+   ],
+   "notes": "This is a 2021 summary sheet. The 2021 Procurement Services Manual and Policy 2006 were found but not opened. The sheet does not say whether bids must be sealed.",
+   "document_has_personal_details": false,
+   "exact_quotes": [
+    {
+     "topic": "Formal bid",
+     "section": "",
+     "page": "",
+     "text": "A purchase of goods and services in excess of $10,000 must be competitively bid.",
+     "link": "https://www.scsk12.org/procurement/uploads/resources/2015/Procurement%20Threshold%20Amounts%20for%20Purchases.pdf"
+    },
+    {
+     "topic": "Quotes",
+     "section": "",
+     "page": "",
+     "text": "A minimum of three (3) competitive quotes in the open market is required",
+     "link": "https://www.scsk12.org/procurement/uploads/resources/2015/Procurement%20Threshold%20Amounts%20for%20Purchases.pdf"
+    },
+    {
+     "topic": "Who approves",
+     "section": "",
+     "page": "",
+     "text": "For Board approval of $100,000 or more",
+     "link": "https://www.scsk12.org/procurement/uploads/resources/2015/Procurement%20Threshold%20Amounts%20for%20Purchases.pdf"
+    },
+    {
+     "topic": "Co-ops and other governments' contracts",
+     "section": "",
+     "page": "",
+     "text": "Approved Piggyback or Cooperative Agreement",
+     "link": "https://www.scsk12.org/procurement/uploads/resources/2015/Procurement%20Threshold%20Amounts%20for%20Purchases.pdf"
+    }
+   ],
+   "save_by_hand": []
+  },
+  {
+   "metro": "Memphis",
+   "agency": "Memphis Area Transit Authority",
+   "type": "transit",
+   "county": "Shelby (TN)",
+   "completeness": "Complete",
+   "contracts_it_can_use": "Lists joint purchases and state or local government purchasing schedules as methods (Section IV, 5.0). The detailed terms were not read.",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": null,
+   "no_quote_rule": "There is no level without a quote. Under $2,500, get a quote from one or more reputable sources.",
+   "quote_rule": "From $2,500 to under $50,000, three or more quotes, except fuel and oil products. If three cannot be found, the file must say why.",
+   "formal_bid_starts_at": 50000,
+   "formal_rule": "Purchases of $50,000 or more need a formal request for bids or proposals.",
+   "elected_or_board_approval_above": 100000,
+   "who_approves": "The board or trustees approve purchases of $100,000 or more. The chief executive approves routine purchases of $50,000 or more in writing.",
+   "exceptions": "Sole source purchases of $50,000 or more must be formally advertised under city law (Section IV, 5.8.1(d)).",
+   "local_preference": "State and local geographic preferences are not allowed. Location can count only for architecture and engineering, if enough qualified firms remain.",
+   "local_document_on_federal_money": "Capital and planning payments over $50,000 need federal funds drawn down before payment (Section II, 10.3).",
+   "state_rule": "Tennessee state law for this kind of agency was not checked. The page covers cities, counties and school districts. The county guide says the $25,000 and $50,000 caps also reach other local governments.",
+   "which_rule_decides_local_money": "Local rule: formal at about $50,000. No Tennessee state dollar limit for this kind of agency was checked.",
+   "with_federal_grant_money": "Quotes: local start not found; needed above $15,000 at the latest. Formal at about $50,000: stricter than the federal $350,000.",
+   "document_title": "Procurement Manual (Policy)",
+   "document_number": "",
+   "effective_or_revision_date": "2026-04-02",
+   "source_link": "https://www.matatransit.com/assets/2/6/MATA_Procurement_Manual-Policy-Final_4.2.26.pdf",
+   "read_date": "2026-12-26",
+   "pages_cited": "IV-6, IV-5, III-1, II-8",
+   "not_confirmed": [],
+   "notes": "The last sixth of the manual was not read.",
+   "document_has_personal_details": false,
+   "exact_quotes": [
+    {
+     "topic": "Formal bid",
+     "section": "IV, 5.3",
+     "page": "IV-6",
+     "text": "For purchases $50,000.00 or more, a formal request for bids or proposals must be issued.",
+     "link": "https://www.matatransit.com/assets/2/6/MATA_Procurement_Manual-Policy-Final_4.2.26.pdf"
+    },
+    {
+     "topic": "No-quote limit",
+     "section": "IV, 5.3(a)",
+     "page": "IV-5",
+     "text": "Obtain a quote from one or more reputable sources.",
+     "link": "https://www.matatransit.com/assets/2/6/MATA_Procurement_Manual-Policy-Final_4.2.26.pdf"
+    },
+    {
+     "topic": "Quotes",
+     "section": "IV, 5.3",
+     "page": "IV-5",
+     "text": "Three or more quotations must be obtained from a price book, by written quote",
+     "link": "https://www.matatransit.com/assets/2/6/MATA_Procurement_Manual-Policy-Final_4.2.26.pdf"
+    },
+    {
+     "topic": "Who approves",
+     "section": "III, 1.0(b)",
+     "page": "III-1",
+     "text": "Approve all purchases of $100,000.00 or greater by awarding contracts and contract amendments",
+     "link": "https://www.matatransit.com/assets/2/6/MATA_Procurement_Manual-Policy-Final_4.2.26.pdf"
+    },
+    {
+     "topic": "Local preference",
+     "section": "II, 9.0",
+     "page": "II-8",
+     "text": "prohibits the use of statutorily or administratively imposed in-state or local geographical preferences",
+     "link": "https://www.matatransit.com/assets/2/6/MATA_Procurement_Manual-Policy-Final_4.2.26.pdf"
+    }
+   ],
+   "save_by_hand": []
+  }
+ ],
+ "coop_memberships": [],
+ "documents": [
+  {
+   "agency": "City of Memphis",
+   "document": "Purchasing Policies and Procedures Manual",
+   "date": "2020-03",
+   "link": "https://memphistn.gov/download/134/business/3640/purchasing-process-and-procedures-manual",
+   "kind": "PDF",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Memphis",
+   "document": "Updated Section 9.7, Public Opening and Announcement",
+   "date": "2023-06",
+   "link": "https://www.memphistn.gov/wp-content/uploads/2023/06/Updated-Purchasing-PP-Section-9.7-Public-Opening-and-Announcement.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Memphis",
+   "document": "Bid and Contracting Requirements",
+   "date": "",
+   "link": "https://memphistn.gov/?p=10890",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Memphis",
+   "document": "How We Do Business",
+   "date": "",
+   "link": "https://memphistn.gov/?p=10931",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Memphis",
+   "document": "Purchasing page",
+   "date": "",
+   "link": "https://memphistn.gov/purchasing/",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Memphis",
+   "document": "Procurement Card Manual",
+   "date": "",
+   "link": "https://memphistn.gov/download/134/business/3632/procurement-card-manual-pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Memphis",
+   "document": "Supplier FAQ",
+   "date": "2023-06",
+   "link": "https://www.memphistn.gov/wp-content/uploads/2023/06/SupplierFAQ.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Memphis",
+   "document": "Contract Compliance Policies",
+   "date": "2019",
+   "link": "https://memphisold.memphistn.gov/download/45/contract-compliance/3549/obdc-contract-compliance-policies-v2-19.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Save by hand. Found by search, not read. The site's reader rules were not checked",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "DeSoto County",
+   "document": "Procurement page, Purchasing Guidelines",
+   "date": "",
+   "link": "https://desotocountyms.gov/216/Procurement",
+   "kind": "Web page",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "DeSoto County",
+   "document": "Bids page",
+   "date": "",
+   "link": "https://www.desotocountyms.gov/Bids.aspx",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Shelby County",
+   "document": "Bidding Procedures web page",
+   "date": "",
+   "link": "https://www.shelbycountytn.gov/202/Bidding-Procedures",
+   "kind": "Web page",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Shelby County",
+   "document": "Contracts site",
+   "date": "",
+   "link": "https://contracts.shelbycountytn.gov/",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Found by search, not read. The site's reader rules were not checked",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Memphis-Shelby County Schools",
+   "document": "Procurement Threshold Amounts for Purchases",
+   "date": "2021-03-19",
+   "link": "https://www.scsk12.org/procurement/uploads/resources/2015/Procurement%20Threshold%20Amounts%20for%20Purchases.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Memphis-Shelby County Schools",
+   "document": "Procurement Services Manual with appendices",
+   "date": "2021-09-01",
+   "link": "https://scsk12.org/procurement/files/2021/Procurement Services Manual v 09.01.21 - wAppendices.pdf?PID=1152",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Memphis-Shelby County Schools",
+   "document": "Procurement Services Manual with appendices (older)",
+   "date": "2020-08-31",
+   "link": "https://www.scsk12.org/procurement/files/2020/Procurement Services Manual v 08.31.20 - wAppendices.pdf?PID=1152",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Memphis-Shelby County Schools",
+   "document": "Policy 2006, Purchasing Authority",
+   "date": "",
+   "link": "https://www.scsk12.org/procurement/uploads/resources/2015/2006 Purchasing Authority.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Memphis-Shelby County Schools",
+   "document": "Policy 2006 web page",
+   "date": "",
+   "link": "https://www.scsk12.org/policy/pm/2000/2006.html",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Memphis-Shelby County Schools",
+   "document": "Policy 2010, Supplier Diversity",
+   "date": "2024-02",
+   "link": "https://cftest.scsk12.org/procurement/files/24/2010 Supplier Diversity-Updated Feb.2024.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Save by hand. Found by search, not read. The site's reader rules were not checked",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Memphis-Shelby County Schools",
+   "document": "Local Preference",
+   "date": "",
+   "link": "https://www.scsk12.org/procurement/uploads/bids/2015/Local Preference.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Memphis-Shelby County Schools",
+   "document": "Procurement FAQs",
+   "date": "2020-08-12",
+   "link": "https://www.scsk12.org/procurement/uploads/resources/2015/Procurement FAQs -- Revised 08.12.20.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Memphis-Shelby County Schools",
+   "document": "RFP and RFQ Project Process",
+   "date": "2021-02-01",
+   "link": "https://www.scsk12.org/procurement/uploads/resources/2015/RFP-RFQ Project Process 02.01.21.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Memphis Area Transit Authority",
+   "document": "Procurement Manual (Policy)",
+   "date": "2026-04-02",
+   "link": "https://www.matatransit.com/assets/2/6/MATA_Procurement_Manual-Policy-Final_4.2.26.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Memphis Area Transit Authority",
+   "document": "MATA Procurement Methods",
+   "date": "",
+   "link": "https://www.matatransit.com/mata-procurement-methods/",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Memphis Area Transit Authority",
+   "document": "Doing Business",
+   "date": "",
+   "link": "https://matatransit.com/doing-business",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  }
+ ]
+}

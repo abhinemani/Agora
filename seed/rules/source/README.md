@@ -135,6 +135,8 @@ These were downloaded on December 25 and 26, 2026, from sites whose robots rules
 | `ar-preparing-for-audit-2025.pdf` | Arkansas Legislative Audit, Preparing for a Legislative Audit, December 2025 | https://arklegaudit.gov/docs/Prep_For_Audit.pdf |
 | `ar-school-finance-guide-2026-27.pdf` | Arkansas Department of Education, Tier 1 school finance guide, 2026-2027 | https://dese.ade.arkansas.gov/Files/Tier_I_Resource_Guide_for_2026-2027_FAS.pdf |
 | `aurora-purchasing-policy-2024.pdf` | City of Aurora, purchasing policy (BPM 2-08), January 31, 2024 | https://cdnsm5-hosted.civiclive.com/UserFiles/Servers/Server_1881137/File/Business%20Services/Purchasing%20Services/WCAG_BPM%202-08%20Purchasing%20Policy%20Effective%2001%2031%202024.pdf |
+| `az-ars-41-2535.pdf` | Arizona Revised Statutes § 41-2535 | https://www.azleg.gov/ars/41/02535.htm |
+| `ca-education-school-bid-threshold-letter-2026-12-03.pdf` | California Department of Education, school bid threshold letter, December 3, 2026 | https://www.cde.ca.gov/fg/ac/co/bidthreshold2026.asp |
 | `co-constitution-2024.pdf` | Colorado Constitution, 2024 edition | https://leg.colorado.gov/sites/default/files/images/olls/crs2024-title-00.pdf |
 | `co-crs-title-08-2024.pdf` | Colorado Revised Statutes 2024, title 8 (Labor and industry) | https://content.leg.colorado.gov/sites/default/files/images/olls/crs2024-title-08.pdf |
 | `co-crs-title-17-2024.pdf` | Colorado Revised Statutes 2024, title 17 (Corrections) | https://content.leg.colorado.gov/sites/default/files/images/olls/crs2024-title-17.pdf |
@@ -152,7 +154,16 @@ These were downloaded on December 25 and 26, 2026, from sites whose robots rules
 | `dallas-availability-disparity-study-2020.pdf` | City of Dallas, Availability and Disparity Study, July 31, 2020 | https://dallascityhall.com/departments/communication-outreach-marketing/DCH%20Documents/availability-disparity-study.pdf |
 | `dallas-county-purchasing-manual-2022.pdf` | Dallas County Purchasing Manual, as revised in 2022 | https://www.dallascounty.org/Assets/uploads/docs/purchasing/Purchasing-Manual-Revised-2022.pdf |
 | `collin-county-purchasing-manual-2025.pdf` | Collin County Purchasing Policies and Procedures Manual, revised by court order 2025-1108-10-6 | https://www.collincountytx.gov/docs/default-source/purchasing/documents/collin-county-purchasing-manual.pdf?sfvrsn=18b463e0_3 |
+| `fl-stat-189-053.pdf` | Florida Statutes 2026, § 189.053 | https://www.flsenate.gov/Laws/Statutes/2026/189.053 |
+| `fl-stat-287-017.pdf` | Florida Statutes 2026, § 287.017 | https://www.flsenate.gov/Laws/Statutes/2026/287.017 |
+| `fl-stat-287-057.pdf` | Florida Statutes 2026, § 287.057 | https://www.flsenate.gov/Laws/Statutes/2026/287.057 |
 | `frisco-supplier-guide-2018.pdf` | City of Frisco, Doing Business supplier guide, March 2018. Its amounts are older than the city's web page | https://www.friscotexas.gov/DocumentCenter/View/41034/Doing-Business-Brochure |
+| `mo-rsmo-34-040.pdf` | Revised Statutes of Missouri, § 34.040 | https://revisor.mo.gov/main/OneSection.aspx?section=34.040 |
+| `mo-rsmo-34-044.pdf` | Revised Statutes of Missouri, § 34.044 | https://revisor.mo.gov/main/OneSection.aspx?section=34.044 |
+| `mo-rsmo-34-045.pdf` | Revised Statutes of Missouri, § 34.045 | https://revisor.mo.gov/main/OneSection.aspx?section=34.045 |
+| `mo-rsmo-34-046.pdf` | Revised Statutes of Missouri, § 34.046 | https://revisor.mo.gov/main/OneSection.aspx?section=34.046 |
+| `nj-treasury-bid-thresholds-2-year-2025.pdf` | New Jersey Treasury, public bidding thresholds, two-year schedule, July 2025 | https://www.nj.gov/treasury/purchase/adjpubbid052yr.shtml |
+| `nj-treasury-bid-thresholds-5-year-2025.pdf` | New Jersey Treasury, public bidding thresholds, five-year schedule, July 1, 2025 | https://www.nj.gov/treasury/purchase/adjpubbid05.shtml |
 | `north-texas-municipal-water-district-finance-policies-2026.pdf` | North Texas Municipal Water District Finance Policies Manual, amended September 2026 | https://www.ntmwd.com/DocumentCenter/View/1844/Finance-Policies-Manual-PDF |
 | `denton-county-purchasing-manual-2025.pdf` | Denton County Purchasing Policies and Procedures, approved September 16, 2025 | https://www.dentoncounty.gov/DocumentCenter/View/11425/Purchasing-Policy-and-Procedure-Manual-PDF |
 | `frisco-cdbg-manual-2026.pdf` | City of Frisco community development grant manual, 2026-2027. Its amounts are for those federal grant purchases only, so no city rule rests on it | https://friscotexas.gov/DocumentCenter/View/25972/2026-2027-CDBG-Grant-Manual?bidId= |
@@ -240,6 +251,7 @@ These were downloaded on December 25 and 26, 2026, from sites whose robots rules
 | `phoenix-council-minutes-2024-06-12.pdf` | Phoenix City Council, formal minutes, June 12, 2024 | https://www.phoenix.gov/content/dam/phoenix/cityclerksite/city-council-meeting-files/2024/6-12-24%20Formal%20Minutes-FINAL.pdf |
 | `phoenix-council-minutes-2025-06-18.pdf` | Phoenix City Council, formal minutes, June 18, 2025 | https://www.phoenix.gov/content/dam/phoenix/cityclerksite/city-council-meeting-files/2025/6-18-25%20Formal%20Minutes-FINAL.pdf |
 | `phoenix-transit-procurement-policy.pdf` | Phoenix Public Transit Department, procurement policy for third-party contracting | https://www.phoenix.gov/content/dam/phoenix/publictransitsite/documents/City_of_Phoenix_Procurement_Policy_for_Third-Party_Contracting.pdf |
+| `sc-code-title-11-chapter-35-consolidated-procurement-code-2026.pdf` | South Carolina Code, title 11, chapter 35 (Consolidated Procurement Code) | https://www.scstatehouse.gov/code/t11c035.php |
 | `us-2-cfr-200-318-2025.xml` | 2 CFR 200.318, general procurement standards, 2025 annual edition | https://www.govinfo.gov/content/pkg/CFR-2025-title2-vol1/xml/CFR-2025-title2-vol1-sec200-318.xml |
 | `us-2-cfr-200-320-2025.xml` | 2 CFR 200.320, procurement methods, 2025 annual edition | https://www.govinfo.gov/content/pkg/CFR-2025-title2-vol1/xml/CFR-2025-title2-vol1-sec200-320.xml |
 | `us-fta-circular-4220-1g-2025.pdf` | Federal Transit Administration, Circular 4220.1G, Third Party Contracting Guidance (January 17, 2025). Saved by a person: the site turns automated readers away. Rests on it: US-FTA-01 | https://www.transit.dot.gov/regulations-and-guidance/fta-circulars/third-party-contracting-guidance |
@@ -251,6 +263,7 @@ These were downloaded on December 25 and 26, 2026, from sites whose robots rules
 | `wv-policy-8200-2017.pdf` | West Virginia Board of Education Policy 8200, purchasing manual for local education agencies | https://wvde.us/sites/default/files/2017/10/Policy8200_with_Cover.pdf |
 | `wy-constitution.pdf` | Wyoming Constitution | https://wyoleg.gov/statutes/compress/title97.pdf |
 | `wy-school-facilities-procurement-2025.pdf` | Wyoming, school facilities procurement requirements, August 2025 | https://wyoleg.gov/InterimCommittee/2025/SSF-2025082009-01_SchoolFacilitiesProcurementRequirements.pdf |
+| `wy-sf-46-2025.pdf` | Wyoming Senate File 46 (2025), enrolled, on water, irrigation and sewer district bids | https://www.wyoleg.gov/2025/Enroll/SF0046.pdf |
 | `wy-stat-title-07.pdf` | Wyoming Statutes, title 7 (Criminal procedure) | https://wyoleg.gov/statutes/compress/title07.pdf |
 | `wy-stat-title-09.pdf` | Wyoming Statutes, title 9 (Administration of the government) | https://wyoleg.gov/statutes/compress/title09.pdf |
 | `wy-stat-title-15.pdf` | Wyoming Statutes, title 15 (Cities and towns) | https://wyoleg.gov/statutes/compress/title15.pdf |
@@ -370,6 +383,7 @@ These were downloaded on December 25 and 26, 2026, from sites whose robots rules
 | `wa-state-auditor-buying-and-bidding-guide-for-local-governments-2026.pdf` | Washington: State Auditor, Buying and Bidding guide for local governments (2026) | https://sao.wa.gov/sites/default/files/2026-03/FINAL_Buying%20and%20Bidding-2024_1.13.pdf |
 | `wv-purchasing-division-state-agency-procedures-handbook-2026.pdf` | West Virginia: West Virginia Purchasing Division, State Agency Procedures Handbook (2026) | http://www.state.wv.us/admin/purchase/Handbook/2026/handbook.pdf |
 | `wi-administrative-code-adm-10-contractual-services-procurement-rules.pdf` | Wisconsin: Administrative Code Adm 10, Contractual services procurement rules (no date seen) | https://docs.legis.wisconsin.gov/code/admin_code/adm/10.pdf |
+| `wy-stat-title-41.pdf` | Wyoming Statutes, title 41 (Water) | https://wyoleg.gov/statutes/compress/title41.pdf |
 
 ## Gathered, and saying the same as a rule on file
 

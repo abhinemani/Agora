@@ -6667,6 +6667,71 @@
    "shown": false
   },
   {
+   "id": "scx-boycott",
+   "state": "SC",
+   "entity": null,
+   "does": "requires",
+   "name": "No-boycott statement in contracts",
+   "text": "A South Carolina public contract worth $10,000 or more includes the business’s statement that it isn’t boycotting anyone based in, or doing business with, a trade partner the law describes.",
+   "quote": "unless the contract includes a representation that the business is not currently engaged in, and an agreement that the business will not engage in, the boycott of a person or an entity",
+   "cite": "S.C. Code § 11-35-5300(A)",
+   "source": {
+    "label": "South Carolina Code, title 11, chapter 35, as published by the legislature",
+    "url": "https://www.scstatehouse.gov/code/t11c035.php",
+    "dated": "Read December 26, 2026",
+    "file": "sc-code-title-11-chapter-35-consolidated-procurement-code-2026.pdf"
+   },
+   "status": "confirmed",
+   "amount": {
+    "from": 10000,
+    "above": false,
+    "to": null,
+    "through": false
+   },
+   "counts": null,
+   "things": [],
+   "kind": null,
+   "route": null,
+   "legal": null,
+   "money": null,
+   "proof": null,
+   "since": "2015-06-04",
+   "check": null,
+   "fee": false,
+   "shown": true
+  },
+  {
+   "id": "scx-iron",
+   "state": "SC",
+   "entity": null,
+   "does": "requires",
+   "name": "American iron and steel on public works",
+   "text": "Since June 30, 2026, a South Carolina contract for a public works project paid with state money requires iron and steel made in the United States.",
+   "quote": "must include in the contract a requirement that any iron or steel product permanently incorporated in the project be produced in the United States",
+   "cite": "S.C. Code § 11-35-5350(B)(1)",
+   "source": {
+    "label": "South Carolina Code, title 11, chapter 35, as published by the legislature",
+    "url": "https://www.scstatehouse.gov/code/t11c035.php",
+    "dated": "Read December 26, 2026",
+    "file": "sc-code-title-11-chapter-35-consolidated-procurement-code-2026.pdf"
+   },
+   "status": "confirmed",
+   "amount": null,
+   "counts": null,
+   "things": [
+    "construction"
+   ],
+   "kind": "building",
+   "route": null,
+   "legal": null,
+   "money": null,
+   "proof": null,
+   "since": "2026-06-30",
+   "check": "It covers state money only, and there are exceptions for supply, cost and small amounts.",
+   "fee": false,
+   "shown": true
+  },
+  {
    "id": "njx-waiver",
    "state": "NJ",
    "entity": [

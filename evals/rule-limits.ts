@@ -98,7 +98,7 @@ export const RULE_LIMIT_CASES: Case[] = [
         illinois: head("IL"),
         ohio: head("OH"),
         dakota: head("ND"),
-        jersey: String(askersIn("NJ").some((a) => a.entity === "state_agency")),
+        york: String(askersIn("NY").some((a) => a.entity === "state_agency")),
         lent: agencies.flatMap((a) => routesOf(a.state, null, "state_agency").filter((r) => !r.entity && /\b(city|county|local government)\b/i.test(r.covers)).map((r) => r.id)).join(),
         virginia: routesOf("VA", null, "state_agency").filter((r) => r.path === "small").map((r) => r.id).join(),
         mexico: String(routesOf("NM", null, "state_agency").some((r) => r.id === "nm-small-direct")),
@@ -106,11 +106,39 @@ export const RULE_LIMIT_CASES: Case[] = [
       };
     },
     expect: [
-      is<S>("an answer for the agencies of 35 states and Puerto Rico", (v) => v.states === "36"),
+      is<S>("an answer for the agencies of 40 states and Puerto Rico", (v) => v.states === "41"),
       is<S>("each state's own line", (v) => /no bid up to \$100,000/.test(v.illinois!) && /\$50,000/.test(v.ohio!) && /\$100,000/.test(v.dakota!)),
       is<S>("no city or county rule lent to one, and none of its rules lent to a city", (v) => v.lent === "" && v.city === "" && v.virginia === "vas-small,vas-informal"),
       is<S>("a law that names state agencies to reach them", (v) => v.mexico === "true"),
-      is<S>("no answer where nothing on their limits has been read", (v) => v.jersey === "false"),
+      is<S>("no answer where nothing on their limits has been read", (v) => v.york === "false"),
+    ],
+  },
+  {
+    id: "limits.guard.state-files",
+    task: "rules_read",
+    title: "Five more states' agencies, this year's school limits, and the districts and colleges with a law of their own",
+    canned: {},
+    run: async () => {
+      const state = (code: string) => lines(ladderOf({ asker: askersIn(code).find((a) => a.entity === "state_agency")!, ...LOOK }));
+      const say = (name: string, code: string, entity: EntityType) => lines(ladderOf({ asker: named(name, code, entity)!, ...LOOK }));
+      const max = (id: string, who: Who, on: string) => String(waysFor(who, "", null, on).fits.find((f) => f.id === id)?.max);
+      const LAUSD = gov("Los Angeles Unified School District", "CA", "school_district"), NEWARK = gov("Newark Public School District", "NJ", "school_district");
+      const fits = (who: Who, id: string) => String(routesOf(who.state, null, who.entity).some((r) => r.id === id));
+      return {
+        carolina: state("SC"), arizona: state("AZ"), florida: state("FL"), missouri: state("MO"), jersey: state("NJ"),
+        thisYear: max("ca-sch-small", LAUSD, "2026-12-31"), nextYear: max("ca-sch-small", LAUSD, "2027-01-01"),
+        newark: max("nj-sch-small-2", NEWARK, DAY),
+        water: say("South Cheyenne Water and Sewer District", "WY", "special_district"),
+        lent: [fits(gov("City of Tampa", "FL"), "fld-piggyback"), fits(gov("City of Tampa", "FL"), "fls-small"), fits(gov("City of Laramie", "WY"), "wyd-water"), fits(NEWARK, "njh-county")].join(),
+      };
+    },
+    expect: [
+      is<S>("South Carolina's $10,000, $25,000 and $100,000", (v) => /Up to \$10,000: No state bid/.test(v.carolina!) && /up to \$25,000: 3 quotes/.test(v.carolina!) && /Over \$100,000: A formal bid/.test(v.carolina!)),
+      is<S>("Arizona's $100,000 with competition below it, and Florida's $35,000", (v) => /Up to \$100,000: Quotes/.test(v.arizona!) && /Over \$35,000: A formal bid/.test(v.florida!)),
+      is<S>("Missouri's two steps and New Jersey's $304,000", (v) => /Up to \$10,000: No state bid/.test(v.missouri!) && /\$100,000 or more: A formal bid/.test(v.missouri!) && /Over \$304,000: A formal bid/.test(v.jersey!)),
+      is<S>("California's school limit to rise on January 1, 2027, and New Jersey's to be the current one", (v) => v.thisYear === "119100" && v.nextYear === "123500" && v.newark === "39000"),
+      is<S>("a Wyoming water and sewer district's own $75,000", (v) => /\$75,000 or more: A formal bid/.test(v.water!)),
+      is<S>("none of them lent to a city or a school", (v) => v.lent === "false,false,false,false"),
     ],
   },
   {
@@ -337,7 +365,7 @@ export const RULE_LIMIT_CASES: Case[] = [
     expect: [
       is<Book>("no record or line is dropped, and every key is its own", (v) => v.kept === 0 && v.keys === 0 && !v.blank.length),
       is<Book>("two copies of one rule give the same amounts", (v) => !v.off.length),
-      is<Book>("the research differs from the laws read only where it is listed", (v) => v.research === "AR school_district,MI school_district,NJ school_district" && !v.dangling.length),
+      is<Book>("the research differs from the laws read only where it is listed", (v) => v.research === "AR school_district,MI school_district" && !v.dangling.length),
       is<Book>("Dallas gets all three layers, with a rule read twice shown once", (v) => v.dallas === "true,true,true" && v.once === "policy:dallas-quotes+route:da-quotes"),
       is<Book>("an unread city gets no local rule, and a county none written for cities", (v) => v.irving === 0 && !v.cityOnly && v.said === 2),
     ],

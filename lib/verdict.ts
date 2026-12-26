@@ -147,6 +147,8 @@ export function decide(f: VerdictFacts): Verdict {
   const quoted = small == null && limit != null && (f.cover === "join" || f.cover === "none") && total != null && !known.includes("bid") && (rules.above?.bid ? total <= rules.bid_threshold : total < rules.bid_threshold);
   const upTo = small == null ? "" : federal != null || rules.above?.quotes ? `${usd(small)} or less` : `under ${usd(small)}`;
 
+  // A rule that keeps this thing off a co-op's contract, whatever the contract says.
+  const banned = f.coop && (f.cover === "open" || f.cover === "join") ? (rules.also?.find((x) => x.does === "forbids" && x.money !== "transit" && !x.lead && x.route?.includes("coop")) ?? null) : null;
   const goods = kindOfThing(f.item) === "goods";
   const anyone = goods ? "any store" : "any supplier";
   if (small != null) {
@@ -234,8 +236,8 @@ export function decide(f: VerdictFacts): Verdict {
     reason = `${cost} would take a formal bid, but ${typical ? rules.limits!.name : `${whose(rulesOwner(rules))} own rules`} let${typical ? "s" : ""} this be bought without one, by name. ${exempt.text}`;
     rule = `${exempt.text} (${exempt.cite})`;
     approver = "Purchasing";
-    next.splice(0, next.length, "Purchasing confirms that the exemption fits this purchase.", "Then it can be bought without a bid.");
-  } else if (exempt && (kind === "quotes" || kind === "purchasing") && !onContract) notes.push(`The rules name this as something that can be bought without a bid: ${exempt.text} (${exempt.cite}) Ask purchasing whether it fits.`);
+    next.splice(0, next.length, exempt.grant ?? "Purchasing confirms that the exemption fits this purchase.", "Then it can be bought without a bid.");
+  } else if (exempt && (kind === "quotes" || kind === "purchasing") && !onContract) notes.push(`The rules name this as something that can be bought without a bid: ${exempt.text} (${exempt.cite}) ${exempt.grant ?? "Ask purchasing whether it fits."}`);
 
   // A co-op purchase the agency wants purchasing to look at first.
   if (!byThing && small == null && kind !== "purchasing" && f.cover === "open" && f.coop && rules.coop_signoff) {
@@ -262,6 +264,14 @@ export function decide(f: VerdictFacts): Verdict {
     reason = `${cap(f.contract ?? "The contract")} covers this at ${cost}. Agora hasn't read what ${whose(rulesOwner(rules))} own rules say about co-ops.`;
     approver = "Purchasing";
     next.splice(0, next.length, "Purchasing confirms that a co-op contract can be used, and who approves the order.", `Then the order goes ahead at ${cost}.`);
+  }
+
+  if (banned) {
+    kind = "act_first";
+    reason = banned.text;
+    rule = `${banned.text} (${banned.cite})`;
+    approver = "Purchasing";
+    next.splice(0, next.length, closed ? `Leave the co-op's contract aside. ${closed.text}` : "Leave the co-op's contract aside, and buy this another way.", "Send the packet to purchasing, which starts that.");
   }
 
   // Federal or grant money, and money nobody has traced yet.
@@ -300,7 +310,9 @@ export function decide(f: VerdictFacts): Verdict {
   if (f.closest) notes.push(`The closest item on file is “${f.closest}”. Confirm it is what is needed before buying.`);
   if (!f.buyer) notes.push("No agency is selected. These are typical limits, and which contracts are open depends on the agency.");
   const federalFirst = f.funding === "yes" || f.funding === "not_sure";
-  const answer = gate && !byThing && small == null
+  const answer = banned
+    ? "Not through a co-op"
+    : gate && !byThing && small == null
     ? gate.head!
     : kind === "staff"
       ? small != null

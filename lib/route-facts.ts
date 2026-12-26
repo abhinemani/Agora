@@ -26,6 +26,9 @@ interface Reach {
   withoutHomeRule?: boolean;
   /** The words name something else as well, which Agora can't check. */
   more?: boolean;
+  /** Words in the name that settle it, and words that only make it possible: a water district may buy under chapter 49. */
+  says?: string;
+  like?: string;
   /** It narrows the rule to one use, so it says nothing about an ordinary purchase. */
   purpose?: boolean;
 }
@@ -37,7 +40,14 @@ interface Facts {
   until?: { date: string; quote: string; url: string };
   /** The figure on file is a base the law raises: always, or from a date. */
   moves?: boolean | string;
-  buys?: "goods" | "services";
+  /** What its words reach. "works" is building work and goods, and leaves services out. */
+  buys?: "goods" | "services" | "works";
+  /** Kinds of agency the law names, beyond the cities and counties the records were read for. */
+  binds?: EntityType[];
+  /** What the amount is a total of: each contract, a year of buying, every renewal. */
+  counts?: string;
+  /** The figure in force until a date, for a purchase made before it. */
+  before?: { until: string; max: number; covers: string };
   /** The headline answer when a co-op contract counts only if the record's `only` holds, which Agora can't see. */
   head?: string;
 }
@@ -52,7 +62,8 @@ const day = (d: string) => new Date(`${d}T12:00:00Z`).toLocaleDateString("en-US"
 
 /** A record as it stands on a day: with the figure in force then, and what is coming next. */
 export function onDay(r: BuyRoute, on: string): BuyRoute {
-  const { later = [], until } = factsOf(r);
+  const { later = [], until, before } = factsOf(r);
+  if (before && on <= before.until) return { ...r, max: before.max, covers: before.covers };
   const now = later.filter((x) => x.from <= on).at(-1);
   const next = later.find((x) => x.from > on);
   const asks = later.length ? (next ? `This figure becomes $${next.max.toLocaleString("en-US")} on ${day(next.from)}.` : null) : r.asks;
@@ -84,10 +95,10 @@ const plain = (s: string) => s.toLowerCase().replace(/^(city|town|village|boroug
 const isPlace = (who: Who, place: string) => plain(who.name ?? "") === plain(place);
 
 /** Whether a rule reaches this government: "yes", "no", or "unknown" when it turns on something Agora can't see. */
-export function reaches(r: Pick<BuyRoute, "only" | "gov" | "entity" | "schools">, who: Who | null): "yes" | "no" | "unknown" {
+export function reaches(r: Pick<BuyRoute, "only" | "gov" | "entity" | "schools"> & { id?: string }, who: Who | null): "yes" | "no" | "unknown" {
   // The state records were read for cities and counties. A school district, a university or a state agency often has a law of its own,
   // so a record reaches one only if it was written for it or its law says so.
-  if (who && !r.gov && !r.schools && r.entity !== who.entity && who.entity !== "municipality" && who.entity !== "county") {
+  if (who && !r.gov && !r.schools && !(r.id && RECORDS[r.id]?.binds?.includes(who.entity)) && r.entity !== who.entity && who.entity !== "municipality" && who.entity !== "county") {
     const kinds = r.only ? ONLY[r.only]?.kinds : null;
     if (!kinds?.includes(kindOfGov(who)!)) return "unknown";
   }
@@ -99,6 +110,7 @@ export function reaches(r: Pick<BuyRoute, "only" | "gov" | "entity" | "schools">
     const k = kindOfGov(who);
     answers.push(k ? f.kinds.includes(k) : null);
   }
+  if (f.says) answers.push(who.name.toLowerCase().includes(f.says) ? true : f.like && new RegExp(f.like, "i").test(who.name) ? null : false);
   if (f.places) answers.push(f.places.some((p) => isPlace(who, p)));
   if (f.except) answers.push(!f.except.some((p) => isPlace(who, p)));
   if (f.unsure?.some((p) => isPlace(who, p))) answers.push(null);
@@ -128,7 +140,7 @@ export const unconfirmed = (r: BuyRoute): RouteLine[] => r.conditions.filter((c)
 /** Whether a rule's words reach goods, services or both. Null when they don't say. */
 export function buysOnly(r: BuyRoute): "goods" | "services" | null {
   const { buys } = factsOf(r);
-  if (buys) return buys;
+  if (buys) return buys === "works" ? null : buys;
   const said = `${r.covers} ${r.quote} ${r.things.join(" ")}`;
   return /\b(goods|supplies|materials|equipment|commodit\w+)\b/i.test(said) && !/\b(services?|labor|repair|construction|work)\b/i.test(said) ? "goods" : null;
 }

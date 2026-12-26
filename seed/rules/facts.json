@@ -452,7 +452,7 @@
   },
   "ne-sch-works": {
    "quotes": 0,
-   "moves": true
+   "moves": "2030-07-01"
   },
   "nj-sch-small-1": {
    "quotes": 0,
@@ -497,6 +497,73 @@
   "wy-sch-small-2": {
    "quotes": "some",
    "buys": "goods"
+  },
+  "pa-sch-small-1": {
+   "quotes": 0,
+   "later": [
+    {
+     "from": "2027-01-01",
+     "max": 13599.99,
+     "covers": "A school district can buy supplies and equipment for less than $13,600 with no bids and no quotes.",
+     "quote": "Public School Code (24 P.S. §§ 1-120, 5-511, 7-751, 8-807.1, 14-1405-A, 17-1715-A and 17-1749-A) $25,200 $13,600 $25,200",
+     "cite": "56 Pa.B. 7974, for 24 P.S. §§ 7-751 and 8-807.1",
+     "url": "https://www.pacodeandbulletin.gov/secure/pabulletin/data/vol56/56-50/1830.html"
+    }
+   ],
+   "buys": "goods"
+  },
+  "pa-sch-small-2": {
+   "quotes": 3,
+   "later": [
+    {
+     "from": "2027-01-01",
+     "max": 25199.99,
+     "covers": "A school district can buy supplies and equipment from $13,600 to just under $25,200 on written or telephone quotes.",
+     "quote": "Public School Code (24 P.S. §§ 1-120, 5-511, 7-751, 8-807.1, 14-1405-A, 17-1715-A and 17-1749-A) $25,200 $13,600 $25,200",
+     "cite": "56 Pa.B. 7974, for 24 P.S. §§ 7-751 and 8-807.1",
+     "url": "https://www.pacodeandbulletin.gov/secure/pabulletin/data/vol56/56-50/1830.html"
+    }
+   ],
+   "buys": "goods"
+  },
+  "pa-sch-works-1": {
+   "quotes": 0,
+   "later": [
+    {
+     "from": "2027-01-01",
+     "max": 13599.99,
+     "covers": "A school district can buy school building work or repairs for less than $13,600 with no bids and no quotes.",
+     "quote": "Public School Code (24 P.S. §§ 1-120, 5-511, 7-751, 8-807.1, 14-1405-A, 17-1715-A and 17-1749-A) $25,200 $13,600 $25,200",
+     "cite": "56 Pa.B. 7974, for 24 P.S. §§ 7-751 and 8-807.1",
+     "url": "https://www.pacodeandbulletin.gov/secure/pabulletin/data/vol56/56-50/1830.html"
+    }
+   ]
+  },
+  "pa-sch-works-2": {
+   "quotes": 3,
+   "later": [
+    {
+     "from": "2027-01-01",
+     "max": 25199.99,
+     "covers": "A school district can buy school building work or repairs from $13,600 to just under $25,200 on written or telephone quotes.",
+     "quote": "Public School Code (24 P.S. §§ 1-120, 5-511, 7-751, 8-807.1, 14-1405-A, 17-1715-A and 17-1749-A) $25,200 $13,600 $25,200",
+     "cite": "56 Pa.B. 7974, for 24 P.S. §§ 7-751 and 8-807.1",
+     "url": "https://www.pacodeandbulletin.gov/secure/pabulletin/data/vol56/56-50/1830.html"
+    }
+   ]
+  },
+  "ar-sch-small": {
+   "quotes": 0,
+   "moves": "2027-07-01"
+  },
+  "wv-sch-small-2": {
+   "quotes": 3
+  },
+  "wv-sch-small-3": {
+   "quotes": 3
+  },
+  "wv-sch-small-4": {
+   "quotes": 3
   },
   "nj-small-qpa": {
    "moves": "2030-07-01"

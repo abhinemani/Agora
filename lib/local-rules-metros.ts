@@ -236,7 +236,7 @@ export const METRO_POLICIES: LocalPolicy[] = [
       { id: "lsc-formal", kind: "formal", from: 100_000, above: false, text: "At $100,000 or more in 12 months, the college uses one of the state's competitive methods.", quote: "Goods and services purchases valued at $100,000 or more in the aggregate for each 12-month period shall be made by the following methods", source: read("Lone Star College Board Policy Manual, section III.D", "https://www.lonestar.edu/purchasing-acquisitions.htm", "November 1, 2018") },
     ],
     missing: ["Quotes for smaller purchases, which are in the chancellor's procedures."],
-    notes: [],
+    notes: ["Contracts, renewals included, can’t run past five years."],
   },
   {
     agency: "San Jacinto College District", aka: ["San Jacinto Community College District", "San Jacinto College"], state: "TX", entity: "higher_education", metro: "Houston", read_on: "2026-12-26", main: read("San Jacinto College Procedure III.3007.D.a, Bidding", "https://accessibilityapp.sanjac.edu/about/policies-procedures/III-3007-D-a-Bidding.pdf", "November 12, 2025"),
@@ -705,7 +705,7 @@ export const METRO_POLICIES: LocalPolicy[] = [
       { id: "brw-coop", kind: "coop", from: null, above: false, text: "The county can use State of Georgia contracts without its own bid, and doesn't have to.", quote: "These contracts are available to Barrow County for use but are not mandatory. Except as otherwise provided below, competitive bidding will not be required if these contracts are utilized.", source: read("Barrow County Purchasing and Procurement Policy", "https://barrowga.org/251/Purchasing-Policy-PDF", "April 25, 2023") },
     ],
     missing: [],
-    notes: [],
+    notes: ["On a bid of $25,000 or more, a local supplier within 4% of the lowest offer gets three business days to match it. Construction and roads are left out."],
   },
   {
     agency: "Gwinnett County Public Schools", state: "GA", entity: "school_district", metro: "Atlanta", read_on: "2026-12-25", main: once("Gwinnett County Public Schools Purchasing Procedure", "https://www.gcpsk12.org/about-us/divisions-and-teams/business-and-finance/bids-purchasing-opportunities/gcps-purchasing-policy-procedure/purchasing-procedure", "August 4, 2023"),
@@ -1095,7 +1095,7 @@ export const METRO_POLICIES: LocalPolicy[] = [
       { id: "scl-formal", kind: "formal", from: 50_000, above: false, text: "At $50,000 or more, Santa Clarita usually takes formal sealed bids.", quote: "Purchases $50,000 and Over Purchases over $50,000 usually require a formal bid.", source: read("How to Do Business With the City of Santa Clarita", "https://santaclarita.gov/informationservices/purchasing/how-to-do-business-with-the-city/", null) },
     ],
     missing: ["The city council's approval line for goods and services. For construction it is $220,000.", "Whether the city can use co-ops."],
-    notes: [],
+    notes: ["A 1991 council resolution bars the city from buying tropical hardwoods and products made from them, unless the council exempts the item.", "On bids and quotes, a local business within 10% of a lower outside offer gets a chance to match it."],
   },
   {
     agency: "City of Garden Grove", state: "CA", entity: "municipality", metro: "Los Angeles", read_on: "2026-12-25", main: read("City of Garden Grove, Doing Business with the City", "https://ggcity.org/sites/default/files/doing-business-with-the-city-rev-11-march-2024.pdf", "March 4, 2024"),
@@ -1125,7 +1125,7 @@ export const METRO_POLICIES: LocalPolicy[] = [
       { id: "irv-coop", kind: "coop", from: null, above: false, text: "The city can use a co-op or another agency's contract without its own bid.", quote: "The City may take advantage of cooperative or “piggyback” agreements. Competitive bidding is not required for orders covered by these contracts.", source: read("City of Irvine Doing Business Guide", "https://cityofirvine.gov/index.php/purchasing/doing-business-guide", null) },
     ],
     missing: ["The city council's approval line."],
-    notes: [],
+    notes: ["Construction has its own amounts: bids over $75,000.", "A new service contract of $200,000 or more in 12 months carries the city’s minimum wage rule."],
   },
   {
     agency: "City of West Covina", state: "CA", entity: "municipality", metro: "Los Angeles", read_on: "2026-12-26", main: read("City of West Covina, Let's Do Business", "https://www.westcovina.gov/262/Lets-Do-Business", null),

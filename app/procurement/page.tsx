@@ -4,15 +4,16 @@ import { lineListing, lineSupplier } from "@/lib/orders";
 import Link from "next/link";
 import { Upload } from "@/components/icons";
 import { useEffect } from "react";
+import { ActButton } from "@/components/ActButton";
 import { useStore } from "@/components/store";
 import { goHref } from "@/lib/coops";
 import { RenewalRadar } from "@/components/RenewalRadar";
 import { PurchasingInbox } from "@/components/PurchasingInbox";
 import { CartSummary } from "@/components/CartParts";
-import { Badge, Button, Card, IconCircle, LinkButton, Loading, PageTitle, RevenueTags, SourcePill, money } from "@/components/ui";
+import { Badge, Card, IconCircle, LinkButton, Loading, PageTitle, RevenueTags, SourcePill, money } from "@/components/ui";
 
 export default function ProcurementHome() {
-  const { db, act, role, setRole } = useStore();
+  const { db, role, setRole } = useStore();
   useEffect(() => {
     if (role !== "procurement") setRole("procurement");
   }, [role, setRole]);
@@ -128,7 +129,7 @@ export default function ProcurementHome() {
                 </div>
                 <div className="flex items-center gap-4">
                   <span className="text-lg font-bold text-navy">{money(o.total)}</span>
-                  <Button onClick={() => act("approveOrder", { orderId: o.id })}>Approve PO</Button>
+                  <ActButton action="approveOrder" args={{ orderId: o.id }}>Approve PO</ActButton>
                 </div>
               </div>
             );

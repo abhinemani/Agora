@@ -89,8 +89,12 @@ function NewSolicitation() {
                 <button
                   className="font-semibold underline"
                   onClick={async () => {
-                    await act("setPlan", { plan: "paid" });
-                    setError(null);
+                    try {
+                      await act("setPlan", { plan: "paid" });
+                      setError(null);
+                    } catch (e) {
+                      setError((e as Error).message);
+                    }
                   }}
                 >
                   upgrade (demo)

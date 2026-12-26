@@ -1,12 +1,13 @@
 "use client";
 
 import { lineListing } from "@/lib/orders";
+import { ActButton } from "@/components/ActButton";
 import { useStore } from "@/components/store";
-import { Badge, Button, Card, Loading, PageTitle, compact, money } from "@/components/ui";
+import { Badge, Card, Loading, PageTitle, compact, money } from "@/components/ui";
 import { NO_CONTRACT_CATEGORIES, OFF_CONTRACT_TOTAL, PEER_PRICES, PRICE_CHECKS, SPEND_BY_SOURCE } from "@/lib/spend";
 
 export default function Spend() {
-  const { db, act } = useStore();
+  const { db } = useStore();
   if (!db) return <Loading />;
 
   const live = (key: string) => db.orders.filter((o) => lineListing(db, o)?.source === key).reduce((n, o) => n + o.total, 0);
@@ -120,9 +121,9 @@ export default function Spend() {
                 </span>
                 <span className="flex items-center gap-3">
                   <span className="font-semibold">{money(o.total)}</span>
-                  <Button variant="secondary" onClick={() => act("approveOrder", { orderId: o.id })}>
+                  <ActButton variant="secondary" action="approveOrder" args={{ orderId: o.id }}>
                     Approve
-                  </Button>
+                  </ActButton>
                 </span>
               </div>
             );

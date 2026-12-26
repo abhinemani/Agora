@@ -587,6 +587,8 @@ export interface Request {
   funding?: FundingAnswer;
   /** The agency the request was made for. */
   agency?: string | null;
+  /** That agency's state: two states can each have a City of Dallas. */
+  agency_state?: string;
   /** When it went to purchasing: sent by the requester, or on its own because they weren't sure who pays. */
   sent_to_purchasing?: string;
   /** What was sent and what purchasing said. Absent when only the funding question went. */
@@ -710,6 +712,7 @@ export interface Order {
   /** The account that placed it and the agency it was placed for, when someone was signed in. Used for approval notices. */
   user_id?: string;
   agency?: string;
+  agency_state?: string;
   cart_id?: string | null;
   /** Each step the order has been through, oldest first. */
   events?: { status: OrderStatus; at: string; note: string }[];
@@ -756,6 +759,8 @@ export interface Cart {
   id: string;
   /** The agency it's bought for. Null while a visitor fills it: it's attached when they sign in, and follows the agency they buy for until checkout. */
   agency: string | null;
+  /** That agency's state, from checkout on. */
+  agency_state?: string;
   status: "draft" | "pending" | "approved" | "rejected";
   lines: CartLine[];
   created_by: string;

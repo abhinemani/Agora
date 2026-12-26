@@ -11,6 +11,7 @@ import { limitsFor } from "./buy-routes";
 import { stateRuleFor } from "./state-rules";
 import { currentScope, getDb, nextId, resetDb } from "./db";
 import { isAdmin } from "./admin";
+import { actingProblem } from "./membership";
 import { dedupe, extractFile, findSupplier, parseContract, type InputFile } from "./parser";
 import {
   onAppStarted,
@@ -95,6 +96,7 @@ function addRequest(raw: string, parsed: Omit<Request["parsed"], "est_total">, m
     parse_mode: mode,
     preference_answer: null,
     agency: db.session.buyer?.name ?? null,
+    agency_state: db.session.buyer?.state,
     created_at: now(),
     outcome: null,
     owner: currentScope()?.user?.id ?? (currentScope()?.visitor ? `v:${currentScope()!.visitor}` : undefined),
@@ -150,6 +152,22 @@ export function setDetails(args: { requestId: string } & RequestDetails) {
 }
 
 /** A request this visitor made, or a seeded one: what /api/state shows them. */
+/** The person asking has to work for the agency they are acting for (lib/membership.ts). Outside a request, as in the evals and
+ * the scripts, there is nobody to check. */
+function mustBeStaff() {
+  const s = currentScope();
+  const problem = s && actingProblem(s.user, getDb().session.buyer);
+  if (problem) fail(problem);
+}
+/** The same, for a record that already belongs to an agency. */
+function mustBeStaffFor(record: { agency?: string | null; agency_state?: string }) {
+  const db = getDb();
+  const buyer = db.session.buyer;
+  if (!currentScope()) return;
+  if ((record.agency ?? db.agency.name) !== (buyer?.name ?? db.agency.name) || (record.agency_state && buyer && record.agency_state !== buyer.state)) fail(`That belongs to ${record.agency ?? db.agency.name}. Select it as your agency first.`);
+  mustBeStaff();
+}
+
 function myRequest(id: string) {
   const s = currentScope();
   const mine = [s?.user?.id, s?.visitor ? `v:${s.visitor}` : undefined];
@@ -527,6 +545,7 @@ export function sharedPacket(args: { token: string }) {
 /** Purchasing records a signed participation agreement: the agency is then on the co-op, for every request. */
 export async function recordAgreement(args: { requestId: string; signedOn: string; reference?: string | null }) {
   const user = currentScope()?.user ?? fail("Sign in to record an agreement.");
+  mustBeStaff();
   const packet = await purchasePacket({ requestId: args.requestId });
   const db = getDb();
   const agency = db.session.buyer?.name ?? fail("Select an agency first.");
@@ -707,6 +726,7 @@ export async function startQuotes(args: { requestId: string; suppliers: NewAsk[]
   // The results were read above with awaits in between: another tab may have started the round.
   if (roundFor(request.id)) fail("Quotes have already been asked for on this request.");
   request.agency = agency;
+  request.agency_state = db.session.buyer?.state;
   const round: QuoteRound = {
     id: nextId(db, "quote_round", "RQ", 4).replace("_", "-"),
     request_id: request.id,
@@ -837,6 +857,7 @@ export async function sendToPurchasing(args: { requestId: string; note?: string 
   const route = await routeNow(request);
   const note = args.note?.trim().slice(0, REPLY_MAX) || null;
   request.agency = agency;
+  request.agency_state = getDb().session.buyer?.state;
   request.sent_to_purchasing = now();
   request.review = { sent_by: user.name, note, route, decision: null };
   tellPurchasing(agency, user, { subject: `A purchase for you to look at: ${request.parsed.item}`, lines: [`${user.name} sent a request to purchasing: "${request.raw_text}".`, `${route.label}.`, ...(note ? [`Their note: "${note}"`] : [])], path: `/request/${request.id}/packet`, label: "Open the packet" });
@@ -849,6 +870,7 @@ export async function decideRequest(args: { requestId: string; answer: "approved
   const user = currentScope()?.user ?? fail("Sign in to answer for purchasing.");
   const agency = db.session.buyer?.name;
   const request = db.requests.find((r) => r.id === args.requestId && r.sent_to_purchasing && r.agency && r.agency === agency) ?? fail("That request isn't waiting on this agency's purchasing office.");
+  mustBeStaffFor(request);
   if (request.review?.decision) fail("Purchasing has already answered this request.");
   const reply = args.reply?.trim().slice(0, REPLY_MAX) || null;
   if (args.answer === "returned" && !reply) fail("Say why, so the requester can fix it.");
@@ -1199,6 +1221,7 @@ function createOrder(
     requester: args.requester ?? REQUESTER,
     user_id: currentScope()?.user?.id,
     agency: db.session.buyer?.name,
+    agency_state: db.session.buyer?.state,
     cart_id: args.cartId ?? null,
     gl_code: glCode(db, args.department),
     ...(catalog ? { catalog } : {}),
@@ -1235,6 +1258,7 @@ function createOrder(
 export function approveOrder(orderId: string) {
   const db = getDb();
   const o = db.orders.find((o) => o.id === orderId) ?? fail("Order not found");
+  mustBeStaffFor(o);
   if (o.status !== "pending_approval") fail(`${o.id} isn't waiting on approval.`);
   o.status = "approved";
   (o.events ??= []).push({ status: "approved", at: now(), note: `PO approved by ${PURCHASER}, Purchasing` });
@@ -1246,6 +1270,8 @@ export function approveOrder(orderId: string) {
 export function advanceOrder(orderId: string) {
   const db = getDb();
   const o = db.orders.find((o) => o.id === orderId) ?? fail("Order not found");
+  // Whoever placed it can say it arrived; anyone else has to work for the agency.
+  if (!o.user_id || o.user_id !== currentScope()?.user?.id) mustBeStaffFor(o);
   const next = nextStep(o) ?? fail(o.status === "pending_approval" ? `${o.id} needs approval first.` : `${o.id} is already reconciled.`);
   const listing = lineListing(db, o);
   const supplier = o.catalog ? { name: o.catalog.supplier } : db.suppliers.find((s) => s.id === listing?.supplier_id);
@@ -1430,6 +1456,7 @@ export function submitCart(args: { total?: number | null } = {}) {
   const blocked = groups.find((g) => g.blocked);
   if (blocked) fail(blocked.blocked!);
   cart.submitted_at = now();
+  cart.agency_state = db.session.buyer?.state;
   cart.updated_at = now();
   cart.user_id ??= currentScope()?.user?.id;
   if (needsApproval(groups)) {
@@ -1471,6 +1498,7 @@ function placeCart(db: Db, cart: Cart, approved: boolean) {
 export function approveCart(cartId: string) {
   const db = getDb();
   const cart = cartById(db, cartId);
+  mustBeStaffFor(cart);
   if (cart.status !== "pending") fail(`Cart ${cart.id} isn't waiting on approval.`);
   cart.decided_by = PURCHASER;
   cart.decided_at = now();
@@ -1481,6 +1509,7 @@ export function approveCart(cartId: string) {
 export function rejectCart(args: { cartId: string; reason: string }) {
   const db = getDb();
   const cart = cartById(db, args.cartId);
+  mustBeStaffFor(cart);
   if (cart.status !== "pending") fail(`Cart ${cart.id} isn't waiting on approval.`);
   const reason = args.reason?.trim() || fail("Say why, so the requester can fix it.");
   Object.assign(cart, { status: "rejected", reject_reason: reason, decided_by: PURCHASER, decided_at: now(), updated_at: now() });
@@ -1492,6 +1521,7 @@ export function rejectCart(args: { cartId: string; reason: string }) {
 export function reviseCart(cartId: string) {
   const db = getDb();
   const cart = cartById(db, cartId);
+  if (!cart.user_id || cart.user_id !== currentScope()?.user?.id) mustBeStaffFor(cart);
   if (cart.status !== "rejected") fail("Only a rejected cart can be revised.");
   const open = myDraft(db);
   if (open && open.id !== cart.id) {
@@ -1579,6 +1609,7 @@ export function startRenewal(contractId: string) {
 export function publishSolicitation(draft: Solicitation) {
   const db = getDb();
   if (!draft.title?.trim()) fail("Give the solicitation a title.");
+  mustBeStaff();
   // Free intake covers FREE_RFP_LIMIT published RFPs a year; search is never limited.
   const settings = saveSettings(db, db.session.buyer?.name ?? db.agency.name);
   if (settings.plan === "free" && settings.rfp_used >= FREE_RFP_LIMIT)
@@ -1949,6 +1980,7 @@ export function respondToReview(reviewId: string, text: string) {
 export function importRegister(table: unknown[][], filename: string) {
   const db = getDb();
   const buyer = db.session.buyer ?? fail("Set your agency first, so Agora knows whose contracts these are.");
+  mustBeStaff();
   const parsed = parseRegister(table);
   let added = 0;
   let updated = 0;
@@ -2030,16 +2062,25 @@ const currentAgency = (db: Db) => db.session.buyer?.name ?? fail("Set your agenc
 export function setPlan(plan: "free" | "paid") {
   const db = getDb();
   if (plan !== "free" && plan !== "paid") fail("Pick the free or paid plan.");
+  mustBeStaff();
   const s = saveSettings(db, currentAgency(db));
   s.plan = plan;
   if (plan === "free") s.ad_free = false;
   return s;
 }
 
+/** Only the agency's own staff set its rules, and never over those of a same-named agency in another state. */
+function mustSetRulesFor(db: Db, agency: string) {
+  mustBeStaff();
+  const held = db.agency_settings.find((s) => s.agency === agency)?.rules_state;
+  if (held && held !== db.session.buyer?.state) fail(`The rules on file under that name belong to ${agency} in another state (${held}).`);
+}
+
 /** The agency's own buying rules, which decide the route of every request its staff make. */
 export function setBuyingRules(args: { rules: Partial<BuyingRules> | null }) {
   const db = getDb();
   const agency = currentAgency(db);
+  mustSetRulesFor(db, agency);
   if (args.rules === null) {
     const s = saveSettings(db, agency);
     delete s.rules;
@@ -2082,6 +2123,7 @@ export function savePolicy(args: { reading: string; keep: string[] }) {
   const read = readingById(args.reading);
   if (!read) fail("That reading is no longer on file. Read the policy again.");
   if (read.agency !== agency || read.state !== db.session.buyer?.state) fail(`These are ${read.agency}'s rules. Select it as your agency first.`);
+  mustSetRulesFor(db, agency);
   const policy = { ...read, rules: read.rules.filter((r) => args.keep.includes(r.id)) };
   if (!policy.rules.some((r) => r.kind === "quotes" || r.kind === "formal")) fail("Keep at least one line that says when quotes or formal bids start.");
   const { rules } = rulesFromPolicy(policy);
@@ -2097,6 +2139,7 @@ export function savePolicy(args: { reading: string; keep: string[] }) {
 /** Paid plans may hide sponsored placements from their staff. */
 export function setAdFree(on: boolean) {
   const db = getDb();
+  mustBeStaff();
   const s = saveSettings(db, currentAgency(db));
   if (on && s.plan !== "paid") fail("Ad-free search comes with the paid plan.");
   s.ad_free = on;
@@ -2383,6 +2426,7 @@ export function setMembership(args: { coopId: string; op: "confirm" | "add" | "r
   const agency = db.session.buyer?.name ?? fail("Set your agency first.");
   db.coops.find((c) => c.id === args.coopId) ?? fail("Co-op not found");
   if (!["confirm", "add", "remove"].includes(args.op)) fail("Say whether to confirm, add or remove the co-op.");
+  mustBeStaff();
   const existing = db.memberships.find((m) => m.agency === agency && m.coop_id === args.coopId);
   if (args.op === "remove") db.memberships = db.memberships.filter((m) => m !== existing);
   else if (existing) existing.confirmed = true;

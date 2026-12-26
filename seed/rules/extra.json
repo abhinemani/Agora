@@ -5338,6 +5338,504 @@
    "check": null,
    "fee": false,
    "shown": false
+  },
+  {
+   "id": "fhwax-build-bid",
+   "state": null,
+   "entity": null,
+   "does": "requires",
+   "name": "Highway money and competitive bids",
+   "text": "Building work paid with federal highway money goes out to competitive bids, unless the state shows another way costs less or there is an emergency.",
+   "quote": "Actual construction work shall be performed by contract awarded by competitive bidding",
+   "cite": "23 CFR 635.104(a)",
+   "source": {
+    "label": "23 CFR 635, subpart A, 2025 edition",
+    "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title23-vol1/pdf/CFR-2025-title23-vol1-part635-subpartA.pdf",
+    "dated": "2025",
+    "file": "us-23-cfr-635-subpart-highway-construction-contract-procedures-2025.pdf"
+   },
+   "status": "confirmed",
+   "amount": null,
+   "counts": null,
+   "things": [],
+   "kind": "building",
+   "route": [
+    "open_market"
+   ],
+   "legal": null,
+   "money": "named",
+   "proof": null,
+   "since": null,
+   "check": null,
+   "fee": false,
+   "shown": false
+  },
+  {
+   "id": "fhwax-build-notice",
+   "state": null,
+   "entity": null,
+   "does": "requires",
+   "name": "Three weeks to bid on a highway job",
+   "text": "A job paid with federal highway money is advertised for at least 3 weeks before bids are opened.",
+   "quote": "shall be available to bidders a minimum of 3 weeks prior to opening of bids",
+   "cite": "23 CFR 635.112(b)",
+   "source": {
+    "label": "23 CFR 635, subpart A, 2025 edition",
+    "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title23-vol1/pdf/CFR-2025-title23-vol1-part635-subpartA.pdf",
+    "dated": "2025",
+    "file": "us-23-cfr-635-subpart-highway-construction-contract-procedures-2025.pdf"
+   },
+   "status": "confirmed",
+   "amount": null,
+   "counts": null,
+   "things": [],
+   "kind": "building",
+   "route": [
+    "open_market"
+   ],
+   "legal": null,
+   "money": "named",
+   "proof": null,
+   "since": null,
+   "check": "The federal highway office can approve less time.",
+   "fee": false,
+   "shown": false
+  },
+  {
+   "id": "fhwax-build-low",
+   "state": null,
+   "entity": null,
+   "does": "requires",
+   "name": "The lowest bid on a highway job",
+   "text": "A contract paid with federal highway money goes to the lowest bid from a responsible bidder.",
+   "quote": "Federal-aid contracts shall be awarded only on the basis of the lowest responsive bid",
+   "cite": "23 CFR 635.114(a)",
+   "source": {
+    "label": "23 CFR 635, subpart A, 2025 edition",
+    "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title23-vol1/pdf/CFR-2025-title23-vol1-part635-subpartA.pdf",
+    "dated": "2025",
+    "file": "us-23-cfr-635-subpart-highway-construction-contract-procedures-2025.pdf"
+   },
+   "status": "confirmed",
+   "amount": null,
+   "counts": null,
+   "things": [],
+   "kind": "building",
+   "route": [
+    "open_market"
+   ],
+   "legal": null,
+   "money": "named",
+   "proof": null,
+   "since": null,
+   "check": null,
+   "fee": false,
+   "shown": false
+  },
+  {
+   "id": "fhwax-build-negotiate",
+   "state": null,
+   "entity": null,
+   "does": "forbids",
+   "name": "No bargaining after highway bids open",
+   "text": "On a job paid with federal highway money, nobody can negotiate with bidders between opening the bids and the award.",
+   "quote": "before the award of the contract shall not be permitted",
+   "cite": "23 CFR 635.113(a)",
+   "source": {
+    "label": "23 CFR 635, subpart A, 2025 edition",
+    "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title23-vol1/pdf/CFR-2025-title23-vol1-part635-subpartA.pdf",
+    "dated": "2025",
+    "file": "us-23-cfr-635-subpart-highway-construction-contract-procedures-2025.pdf"
+   },
+   "status": "confirmed",
+   "amount": null,
+   "counts": null,
+   "things": [],
+   "kind": "building",
+   "route": [
+    "open_market"
+   ],
+   "legal": null,
+   "money": "named",
+   "proof": null,
+   "since": null,
+   "check": null,
+   "fee": false,
+   "shown": false
+  },
+  {
+   "id": "fhwax-build-own",
+   "state": null,
+   "entity": null,
+   "does": "requires",
+   "name": "A contractor’s own share of a highway job",
+   "text": "The main contractor on a job paid with federal highway money does at least 30% of the work itself.",
+   "quote": "This percentage shall be not less than 30 percent of the total original contract price",
+   "cite": "23 CFR 635.116(a)",
+   "source": {
+    "label": "23 CFR 635, subpart A, 2025 edition",
+    "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title23-vol1/pdf/CFR-2025-title23-vol1-part635-subpartA.pdf",
+    "dated": "2025",
+    "file": "us-23-cfr-635-subpart-highway-construction-contract-procedures-2025.pdf"
+   },
+   "status": "confirmed",
+   "amount": null,
+   "counts": null,
+   "things": [],
+   "kind": "building",
+   "route": null,
+   "legal": null,
+   "money": "named",
+   "proof": null,
+   "since": null,
+   "check": null,
+   "fee": false,
+   "shown": false
+  },
+  {
+   "id": "fhwax-build-hiring",
+   "state": null,
+   "entity": null,
+   "does": "forbids",
+   "name": "No local hiring rule on highway jobs that shuts out other states",
+   "text": "A state can’t set a rule on a federal highway job that works against hiring people from another state.",
+   "quote": "which will operate to discriminate against the employment of labor from any other State",
+   "cite": "23 CFR 635.117(b)",
+   "source": {
+    "label": "23 CFR 635, subpart A, 2025 edition",
+    "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title23-vol1/pdf/CFR-2025-title23-vol1-part635-subpartA.pdf",
+    "dated": "2025",
+    "file": "us-23-cfr-635-subpart-highway-construction-contract-procedures-2025.pdf"
+   },
+   "status": "confirmed",
+   "amount": null,
+   "counts": null,
+   "things": [],
+   "kind": "building",
+   "route": null,
+   "legal": null,
+   "money": "named",
+   "proof": null,
+   "since": null,
+   "check": null,
+   "fee": false,
+   "shown": false
+  },
+  {
+   "id": "hudx-tribal",
+   "state": null,
+   "entity": [
+    "tribal"
+   ],
+   "does": "adds",
+   "name": "Tribal housing money and small purchases",
+   "text": "With a HUD tribal housing grant, a tribe can buy without quotes up to $15,000. It can certify a higher line each year, up to $50,000.",
+   "quote": "A Tribe or TDHE may self-certify a higher micro-purchase threshold up to $50,000",
+   "cite": "Notice PIH 2026-08",
+   "source": {
+    "label": "HUD, Notice PIH 2026-08",
+    "url": "https://www.hud.gov/sites/default/files/hudclips/documents/PIH-2026-08.pdf",
+    "dated": "2026",
+    "file": "us-hud-notice-pih-2026-08-procurement-thresholds-for-tribal.pdf"
+   },
+   "status": "confirmed",
+   "amount": null,
+   "counts": null,
+   "things": [],
+   "kind": null,
+   "route": null,
+   "legal": null,
+   "money": "named",
+   "proof": null,
+   "since": null,
+   "check": "Above $50,000, HUD has to approve the line in writing.",
+   "fee": false,
+   "shown": false
+  },
+  {
+   "id": "nyx-sch-works",
+   "state": "NY",
+   "entity": [
+    "school_district"
+   ],
+   "does": "forbids",
+   "name": "No piggybacking for school building work",
+   "text": "After a 2026 appeals court ruling, a New York school district can’t use another government’s contract for public works or construction. It still can for goods, and for services to install or repair them.",
+   "quote": "may no longer be utilized for future public works contracts, construction projects, or building infrastructure improvements",
+   "cite": "Memorandum of July 17, 2026, on General Municipal Law § 103(16)",
+   "source": {
+    "label": "New York State Education Department, memorandum on piggybacking for public works",
+    "url": "https://www.nysed.gov/sites/default/files/piggybacking-memorandum-7-17-2026.pdf",
+    "dated": "July 17, 2026",
+    "file": "ny-state-education-department-piggybacking-memorandum-for-school-districts-july-2026.pdf"
+   },
+   "status": "confirmed",
+   "amount": null,
+   "counts": null,
+   "things": [],
+   "kind": "building",
+   "route": [
+    "coop"
+   ],
+   "legal": null,
+   "money": null,
+   "proof": null,
+   "since": null,
+   "check": null,
+   "fee": false,
+   "shown": true
+  },
+  {
+   "id": "arx-legislature",
+   "state": "AR",
+   "entity": [
+    "state_agency"
+   ],
+   "does": "requires",
+   "name": "The legislature sees large service contracts",
+   "text": "A state agency’s service contract of $50,000 or more in a year, or $350,000 in all, goes to the legislature’s council or budget committee before it is signed.",
+   "quote": "if the contract amount is fifty thousand dollars ($50,000) or more in any one (1) year of the contract’s term",
+   "cite": "19 CAR § 1-113(a)",
+   "source": {
+    "label": "Arkansas Office of State Procurement rules, 19 CAR part 1",
+    "url": "https://sas.arkansas.gov/wp-content/uploads/FINAL.-Procurement-19CARpt.1-OSP.pdf",
+    "dated": "2026",
+    "file": "ar-state-procurement-office-of-state-procurement-rules-19-car-part-2026.pdf"
+   },
+   "status": "confirmed",
+   "amount": {
+    "from": 50000,
+    "above": false,
+    "to": null,
+    "through": false
+   },
+   "counts": null,
+   "things": [],
+   "kind": "service",
+   "route": null,
+   "legal": null,
+   "money": null,
+   "proof": null,
+   "since": null,
+   "check": null,
+   "fee": false,
+   "shown": false
+  },
+  {
+   "id": "arx-lawyer",
+   "state": "AR",
+   "entity": [
+    "state_agency"
+   ],
+   "does": "requires",
+   "name": "A lawyer reads contracts of $75,000 or more",
+   "text": "A state lawyer reviews a state agency’s contract before it is signed when it can cost $75,000 or more in a year.",
+   "quote": "be reviewed by any attorney employed by the state",
+   "cite": "19 CAR § 1-209(a)(1)",
+   "source": {
+    "label": "Arkansas Office of State Procurement rules, 19 CAR part 1",
+    "url": "https://sas.arkansas.gov/wp-content/uploads/FINAL.-Procurement-19CARpt.1-OSP.pdf",
+    "dated": "2026",
+    "file": "ar-state-procurement-office-of-state-procurement-rules-19-car-part-2026.pdf"
+   },
+   "status": "confirmed",
+   "amount": {
+    "from": 75000,
+    "above": false,
+    "to": null,
+    "through": false
+   },
+   "counts": null,
+   "things": [],
+   "kind": null,
+   "route": null,
+   "legal": null,
+   "money": null,
+   "proof": null,
+   "since": null,
+   "check": null,
+   "fee": false,
+   "shown": false
+  },
+  {
+   "id": "ksx-notice",
+   "state": "KS",
+   "entity": [
+    "state_agency"
+   ],
+   "does": "requires",
+   "name": "A public notice before a big purchase without bids",
+   "text": "Before a state agency spends more than $100,000 without a competitive bid, the state posts a notice online for at least seven days.",
+   "quote": "first posts an on-line notice of the proposed purchase or contract at least seven days before the purchase or contract is awarded",
+   "cite": "K.S.A. 75-3739(a)(7), as the manual quotes it",
+   "source": {
+    "label": "Kansas Department of Administration, prior authorization training manual",
+    "url": "https://admin.ks.gov/media/cms/Prior_Authorizations_Training_Manual_817a22634944a.pdf",
+    "dated": "No date on it",
+    "file": "ks-administration-prior-authorization-training-manual-for-non-competitive-procurements.pdf"
+   },
+   "status": "confirmed",
+   "amount": {
+    "from": 100000,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "counts": null,
+   "things": [],
+   "kind": null,
+   "route": null,
+   "legal": null,
+   "money": null,
+   "proof": null,
+   "since": null,
+   "check": null,
+   "fee": false,
+   "shown": false
+  },
+  {
+   "id": "mex-committee",
+   "state": "ME",
+   "entity": [
+    "state_agency"
+   ],
+   "does": "requires",
+   "name": "A committee reviews services of $1,000,000 or more",
+   "text": "Maine’s procurement review committee looks at a state agency’s service purchase of $1,000,000 or more before it asks for proposals or signs.",
+   "quote": "shall submit a request for review to the chair of the committee",
+   "cite": "5 M.R.S. § 1824-B(4)",
+   "source": {
+    "label": "Maine Revised Statutes, title 5, chapter 155",
+    "url": "https://www.legislature.maine.gov/statutes/5/title5ch155.pdf",
+    "dated": "Section added 2021, chapter 332",
+    "file": "me-title-5-ch-155-state-purchases-law.pdf"
+   },
+   "status": "confirmed",
+   "amount": {
+    "from": 1000000,
+    "above": false,
+    "to": null,
+    "through": false
+   },
+   "counts": null,
+   "things": [],
+   "kind": "service",
+   "route": null,
+   "legal": null,
+   "money": null,
+   "proof": null,
+   "since": null,
+   "check": null,
+   "fee": false,
+   "shown": false
+  },
+  {
+   "id": "idx-notice",
+   "state": "ID",
+   "entity": [
+    "state_agency"
+   ],
+   "does": "requires",
+   "name": "Thirty days’ notice of a very large deal",
+   "text": "An Idaho state agency gives public notice at least 30 days before it approves an agreement worth more than $25,000,000.",
+   "quote": "no less than thirty (30) days prior to such agreement being approved",
+   "cite": "Idaho Code 67-9234(1)",
+   "source": {
+    "label": "Idaho Code, title 67, chapter 92, State Procurement Act",
+    "url": "https://legislature.idaho.gov/wp-content/uploads/statutesrules/idstat/Title67/T67CH92.pdf",
+    "dated": "Amended 2026",
+    "file": "id-code-title-67-chapter-state-procurement-act.pdf"
+   },
+   "status": "confirmed",
+   "amount": {
+    "from": 25000000,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "counts": null,
+   "things": [],
+   "kind": null,
+   "route": null,
+   "legal": null,
+   "money": null,
+   "proof": null,
+   "since": null,
+   "check": null,
+   "fee": false,
+   "shown": false
+  },
+  {
+   "id": "gax-notice",
+   "state": "GA",
+   "entity": [
+    "state_agency"
+   ],
+   "does": "requires",
+   "name": "How long a Georgia state bid is posted",
+   "text": "A state agency posts a sole source notice for at least five business days from $25,000, and for 15 days from $250,000.",
+   "quote": "the notice is to be posted for a minimum of five (5) business days",
+   "cite": "Georgia Procurement Manual, Table 2.6",
+   "source": {
+    "label": "Georgia Procurement Manual, version 12",
+    "url": "https://doas.ga.gov/sites/default/files/2026-02/Georgia%20Procurement%20Manual%20V12%20February%202026.pdf",
+    "dated": "February 2026",
+    "file": "ga-administrative-services-georgia-procurement-manual-version-12-2026.pdf"
+   },
+   "status": "confirmed",
+   "amount": {
+    "from": 25000,
+    "above": false,
+    "to": null,
+    "through": false
+   },
+   "counts": null,
+   "things": [],
+   "kind": null,
+   "route": null,
+   "legal": null,
+   "money": null,
+   "proof": null,
+   "since": null,
+   "check": null,
+   "fee": false,
+   "shown": false
+  },
+  {
+   "id": "wix-cba-code",
+   "state": "WI",
+   "entity": [
+    "state_agency"
+   ],
+   "does": "requires",
+   "name": "A cost comparison for services over $25,000",
+   "text": "The state’s administrative code has an agency compare the cost of a service over $25,000 a year with having state employees do it.",
+   "quote": "A uniform cost-benefit analysis shall be completed by a contracting agency",
+   "cite": "Wis. Admin. Code Adm 10",
+   "source": {
+    "label": "Wisconsin Administrative Code, Adm 10",
+    "url": "https://docs.legis.wisconsin.gov/code/admin_code/adm/10.pdf",
+    "dated": "Register December 2006",
+    "file": "wi-administrative-code-adm-10-contractual-services-procurement-rules.pdf"
+   },
+   "status": "confirmed",
+   "amount": {
+    "from": 25000,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "counts": null,
+   "things": [],
+   "kind": "service",
+   "route": null,
+   "legal": null,
+   "money": null,
+   "proof": null,
+   "since": null,
+   "check": "The state’s 2026 desk guide says $50,000 a year.",
+   "fee": false,
+   "shown": false
   }
  ]
 }

@@ -931,6 +931,46 @@
   },
   "wvs-online": {
    "quotes": "some"
+  },
+  "wad-fire-small": {
+   "quotes": 0
+  },
+  "wad-fire-quotes": {
+   "quotes": "some"
+  },
+  "wad-parks-small": {
+   "quotes": 0
+  },
+  "wad-parks-quotes": {
+   "quotes": "some"
+  },
+  "wad-pud-small": {
+   "quotes": 0
+  },
+  "wad-pud-quotes": {
+   "quotes": "some"
+  },
+  "wad-water-small": {
+   "quotes": 0
+  },
+  "wad-water-quotes": {
+   "quotes": "some"
+  },
+  "wad-irrigation": {
+   "quotes": "some"
+  },
+  "mtd-small": {
+   "quotes": 0
+  },
+  "mtd-goods": {
+   "quotes": 0,
+   "buys": "works"
+  },
+  "mtd-quotes": {
+   "quotes": 3
+  },
+  "il-sch-small": {
+   "quotes": "some"
   }
  },
  "only": {

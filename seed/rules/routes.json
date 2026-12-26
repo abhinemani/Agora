@@ -30449,6 +30449,69 @@
    "asks": "The figure moves with prices, and this notice is from 2022. Check for a newer one."
   },
   {
+   "id": "il-sch-small",
+   "state": "IL",
+   "gov": null,
+   "entity": "school_district",
+   "use": "rule",
+   "path": "small",
+   "name": "School purchases up to $35,000",
+   "covers": "A public school district can buy supplies, equipment, services and food that keeps without a formal bid up to $35,000.",
+   "things": [],
+   "min": null,
+   "max": 35000,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Public Schools: purchase of non-perishable food/supplies/equipment/services is greater than $35,000.",
+   "cite": "Informal versus formal, page N-4",
+   "source": {
+    "label": "Illinois State Board of Education, procurement guidance for school food programs",
+    "url": "https://www.isbe.net/Documents/N-Procurement.pdf",
+    "dated": "January 26, 2026"
+   },
+   "asks": "The guide is written for school food programs. It gives the figure as the state’s own."
+  },
+  {
+   "id": "il-sch-perishable",
+   "state": "IL",
+   "gov": null,
+   "entity": "school_district",
+   "use": "rule",
+   "path": "exempt",
+   "name": "Food that spoils",
+   "covers": "Illinois law leaves food and drink that spoil out of formal bidding, so a school district follows the federal limit of $350,000 when federal meal money pays.",
+   "things": [
+    "produce",
+    "milk",
+    "fresh bread",
+    "perishable food"
+   ],
+   "min": null,
+   "max": 350000,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Up to $350,000, it asks at least three suppliers for prices.",
+     "quote": "obtain price quotes from a minimum of three potential suppliers",
+     "cite": "Questions and answers"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "exempts purchases of perishable foods and beverages from formal solicitation",
+   "cite": "Questions and answers",
+   "source": {
+    "label": "Illinois State Board of Education, procurement guidance for school food programs",
+    "url": "https://www.isbe.net/Documents/N-Procurement.pdf",
+    "dated": "January 26, 2026"
+   },
+   "asks": null
+  },
+  {
    "id": "in-land",
    "state": "IN",
    "gov": null,
@@ -43792,6 +43855,96 @@
    "asks": null
   },
   {
+   "id": "mtd-small",
+   "state": "MT",
+   "gov": null,
+   "entity": "special_district",
+   "use": "rule",
+   "path": "small",
+   "name": "Conservation district purchases up to $10,000",
+   "covers": "A conservation district can deal directly with one supplier up to $10,000.",
+   "things": [],
+   "min": null,
+   "max": 10000,
+   "only": "Only conservation districts",
+   "conditions": [],
+   "limits": [
+    {
+     "text": "Its own policy can set a lower line.",
+     "quote": "A lesser limit may be adopted via local policy",
+     "cite": "Small purchases, page 3"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "purchased by the CD by conducting direct negotiation with a selected vendor",
+   "cite": "Small purchases, page 3, on MCA 76-15-1011(3)",
+   "source": {
+    "label": "Montana Department of Natural Resources and Conservation, purchasing guide for conservation districts",
+    "url": "https://dnrc.mt.gov/_docs/conservation/CDBureau/cd-resource-documents/02-Purchasing-Procurement-Guide.pdf",
+    "dated": "September 2025"
+   },
+   "asks": null
+  },
+  {
+   "id": "mtd-goods",
+   "state": "MT",
+   "gov": null,
+   "entity": "special_district",
+   "use": "rule",
+   "path": "small",
+   "name": "Conservation district equipment and repairs up to $80,000",
+   "covers": "A conservation district can buy vehicles, machinery, equipment, materials or supplies, or repairs and building work, up to $80,000 with no quotes.",
+   "things": [],
+   "min": null,
+   "max": 80000,
+   "only": "Only conservation districts",
+   "conditions": [],
+   "limits": [
+    {
+     "text": "Its own policy can set a lower line.",
+     "quote": "A lesser limit may be adopted via local policy",
+     "cite": "Small purchases, page 3"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "up to $80,000 2for vehicles, machinery, equipment, materials, or supplies, or for construction, repair, restoration, or maintenance",
+   "cite": "Small purchases, page 3, on MCA 76-15-1011(3)(a)",
+   "source": {
+    "label": "Montana Department of Natural Resources and Conservation, purchasing guide for conservation districts",
+    "url": "https://dnrc.mt.gov/_docs/conservation/CDBureau/cd-resource-documents/02-Purchasing-Procurement-Guide.pdf",
+    "dated": "September 2025"
+   },
+   "asks": null
+  },
+  {
+   "id": "mtd-quotes",
+   "state": "MT",
+   "gov": null,
+   "entity": "special_district",
+   "use": "rule",
+   "path": "small",
+   "name": "Conservation district purchases to $100,000, on three quotes",
+   "covers": "From $10,000 to $100,000, a conservation district gets quotes or proposals from three vendors and keeps a record of them.",
+   "things": [],
+   "min": 10000,
+   "max": 100000,
+   "only": "Only conservation districts",
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "CDs are required to solicit and document quotes or proposals from three vendors",
+   "cite": "Limited solicitation, page 4, on MCA 76-15-1011(3)(c)(ii)",
+   "source": {
+    "label": "Montana Department of Natural Resources and Conservation, purchasing guide for conservation districts",
+    "url": "https://dnrc.mt.gov/_docs/conservation/CDBureau/cd-resource-documents/02-Purchasing-Procurement-Guide.pdf",
+    "dated": "September 2025"
+   },
+   "asks": null
+  },
+  {
    "id": "nc-small-1",
    "state": "NC",
    "gov": null,
@@ -46161,6 +46314,36 @@
     "label": "North Dakota State Procurement Manual",
     "url": "https://www.omb.nd.gov/sites/www/files/documents/doing-business-with-the-state/procurement/omb-state-procurement-manual.pdf",
     "dated": "2026"
+   },
+   "asks": null
+  },
+  {
+   "id": "nd-equipment",
+   "state": "ND",
+   "gov": null,
+   "entity": null,
+   "use": "rule",
+   "path": "interlocal",
+   "name": "Equipment, roads and bridges bought together",
+   "covers": "Two or more cities or counties can agree to buy equipment, or build roads and bridges, together.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "Each governing body approves the agreement.",
+    "quote": "by agreement entered into through action of their governing bodies",
+    "cite": "N.D.C.C. 54-40-01(2)"
+   },
+   "papers": [],
+   "quote": "for the purpose of acquiring equipment or constructing roads, bridges, and road and bridge improvements",
+   "cite": "N.D.C.C. 54-40-01(2)",
+   "source": {
+    "label": "North Dakota Century Code, chapter 54-40",
+    "url": "https://ndlegis.gov/cencode/t54c40.pdf",
+    "dated": "Read December 26, 2026"
    },
    "asks": null
   },
@@ -75969,6 +76152,294 @@
     "label": "Washington Department of Enterprise Services, Direct Buy policy DES-125-03",
     "url": "https://des.wa.gov/sites/default/files/policy-documents/POL-DES-125-03DirectBuy_0.pdf",
     "dated": "2025"
+   },
+   "asks": null
+  },
+  {
+   "id": "wad-fire-small",
+   "state": "WA",
+   "gov": null,
+   "entity": "special_district",
+   "use": "rule",
+   "path": "small",
+   "name": "Fire district purchases up to $75,500",
+   "covers": "A fire district can buy in any way its own rules accept up to $75,500.",
+   "things": [],
+   "min": null,
+   "max": 75500,
+   "only": "Only fire districts",
+   "conditions": [
+    {
+     "text": "Below the line, any method the district’s own rules accept will do.",
+     "quote": "A local government may use any internally acceptable method for procuring purchases less than the lower threshold in column two.",
+     "cite": "Table 1, page 8"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Fire District $75,500 $150,000",
+   "cite": "Table 1, page 9, on RCW 52.14.110",
+   "source": {
+    "label": "Washington State Auditor, Buying and Bidding: Essentials for making a purchase",
+    "url": "https://sao.wa.gov/sites/default/files/2026-03/FINAL_Buying%20and%20Bidding-2024_1.13.pdf",
+    "dated": "2026"
+   },
+   "asks": null
+  },
+  {
+   "id": "wad-fire-quotes",
+   "state": "WA",
+   "gov": null,
+   "entity": "special_district",
+   "use": "rule",
+   "path": "small",
+   "name": "Fire district purchases to $150,000, by the purchase contract process",
+   "covers": "A fire district can use the state’s purchase contract process instead of a formal bid over $75,500 and up to $150,000.",
+   "things": [],
+   "min": 75500,
+   "max": 150000,
+   "only": "Only fire districts",
+   "conditions": [
+    {
+     "text": "It follows the purchase contract process in RCW 39.04.190. Otherwise it has to bid.",
+     "quote": "If you do not use the purchase contract method or an alternative process, then you must formally competitively bid any purchases more than the lower bid threshold.",
+     "cite": "Table 1, page 8"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Fire District $75,500 $150,000",
+   "cite": "Table 1, page 9, on RCW 52.14.110",
+   "source": {
+    "label": "Washington State Auditor, Buying and Bidding: Essentials for making a purchase",
+    "url": "https://sao.wa.gov/sites/default/files/2026-03/FINAL_Buying%20and%20Bidding-2024_1.13.pdf",
+    "dated": "2026"
+   },
+   "asks": null
+  },
+  {
+   "id": "wad-parks-small",
+   "state": "WA",
+   "gov": null,
+   "entity": "special_district",
+   "use": "rule",
+   "path": "small",
+   "name": "Metropolitan parks district purchases up to $40,000",
+   "covers": "A metropolitan parks district can buy in any way its own rules accept up to $40,000.",
+   "things": [],
+   "min": null,
+   "max": 40000,
+   "only": "Only metropolitan parks districts",
+   "conditions": [
+    {
+     "text": "Below the line, any method the district’s own rules accept will do.",
+     "quote": "A local government may use any internally acceptable method for procuring purchases less than the lower threshold in column two.",
+     "cite": "Table 1, page 8"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Parks District, Metropolitan $40,000 $50,000",
+   "cite": "Table 1, page 10, on RCW 35.61.135",
+   "source": {
+    "label": "Washington State Auditor, Buying and Bidding: Essentials for making a purchase",
+    "url": "https://sao.wa.gov/sites/default/files/2026-03/FINAL_Buying%20and%20Bidding-2024_1.13.pdf",
+    "dated": "2026"
+   },
+   "asks": null
+  },
+  {
+   "id": "wad-parks-quotes",
+   "state": "WA",
+   "gov": null,
+   "entity": "special_district",
+   "use": "rule",
+   "path": "small",
+   "name": "Metropolitan parks district purchases to $50,000, by the purchase contract process",
+   "covers": "A metropolitan parks district can use the state’s purchase contract process instead of a formal bid over $40,000 and up to $50,000.",
+   "things": [],
+   "min": 40000,
+   "max": 50000,
+   "only": "Only metropolitan parks districts",
+   "conditions": [
+    {
+     "text": "It follows the purchase contract process in RCW 39.04.190. Otherwise it has to bid.",
+     "quote": "If you do not use the purchase contract method or an alternative process, then you must formally competitively bid any purchases more than the lower bid threshold.",
+     "cite": "Table 1, page 8"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Parks District, Metropolitan $40,000 $50,000",
+   "cite": "Table 1, page 10, on RCW 35.61.135",
+   "source": {
+    "label": "Washington State Auditor, Buying and Bidding: Essentials for making a purchase",
+    "url": "https://sao.wa.gov/sites/default/files/2026-03/FINAL_Buying%20and%20Bidding-2024_1.13.pdf",
+    "dated": "2026"
+   },
+   "asks": null
+  },
+  {
+   "id": "wad-pud-small",
+   "state": "WA",
+   "gov": null,
+   "entity": "special_district",
+   "use": "rule",
+   "path": "small",
+   "name": "Public utility district purchases up to $30,000",
+   "covers": "A public utility district can buy in any way its own rules accept up to $30,000.",
+   "things": [],
+   "min": null,
+   "max": 30000,
+   "only": "Only public utility districts",
+   "conditions": [
+    {
+     "text": "Below the line, any method the district’s own rules accept will do.",
+     "quote": "A local government may use any internally acceptable method for procuring purchases less than the lower threshold in column two.",
+     "cite": "Table 1, page 8"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Public Utility District (PUD) $30,000 $120,000",
+   "cite": "Table 1, page 10, on RCW 54.04.070 and 54.04.082",
+   "source": {
+    "label": "Washington State Auditor, Buying and Bidding: Essentials for making a purchase",
+    "url": "https://sao.wa.gov/sites/default/files/2026-03/FINAL_Buying%20and%20Bidding-2024_1.13.pdf",
+    "dated": "2026"
+   },
+   "asks": null
+  },
+  {
+   "id": "wad-pud-quotes",
+   "state": "WA",
+   "gov": null,
+   "entity": "special_district",
+   "use": "rule",
+   "path": "small",
+   "name": "Public utility district purchases to $120,000, by the purchase contract process",
+   "covers": "A public utility district can use the state’s purchase contract process instead of a formal bid over $30,000 and up to $120,000.",
+   "things": [],
+   "min": 30000,
+   "max": 120000,
+   "only": "Only public utility districts",
+   "conditions": [
+    {
+     "text": "It follows the purchase contract process in RCW 39.04.190. Otherwise it has to bid.",
+     "quote": "If you do not use the purchase contract method or an alternative process, then you must formally competitively bid any purchases more than the lower bid threshold.",
+     "cite": "Table 1, page 8"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Public Utility District (PUD) $30,000 $120,000",
+   "cite": "Table 1, page 10, on RCW 54.04.070 and 54.04.082",
+   "source": {
+    "label": "Washington State Auditor, Buying and Bidding: Essentials for making a purchase",
+    "url": "https://sao.wa.gov/sites/default/files/2026-03/FINAL_Buying%20and%20Bidding-2024_1.13.pdf",
+    "dated": "2026"
+   },
+   "asks": null
+  },
+  {
+   "id": "wad-water-small",
+   "state": "WA",
+   "gov": null,
+   "entity": "special_district",
+   "use": "rule",
+   "path": "small",
+   "name": "Water and sewer district purchases up to $40,000",
+   "covers": "A water-sewer district can buy in any way its own rules accept up to $40,000.",
+   "things": [],
+   "min": null,
+   "max": 40000,
+   "only": "Only water-sewer districts",
+   "conditions": [
+    {
+     "text": "Below the line, any method the district’s own rules accept will do.",
+     "quote": "A local government may use any internally acceptable method for procuring purchases less than the lower threshold in column two.",
+     "cite": "Table 1, page 8"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Water-Sewer District $40,000 $50,000",
+   "cite": "Table 1, page 10, on RCW 57.08.050",
+   "source": {
+    "label": "Washington State Auditor, Buying and Bidding: Essentials for making a purchase",
+    "url": "https://sao.wa.gov/sites/default/files/2026-03/FINAL_Buying%20and%20Bidding-2024_1.13.pdf",
+    "dated": "2026"
+   },
+   "asks": null
+  },
+  {
+   "id": "wad-water-quotes",
+   "state": "WA",
+   "gov": null,
+   "entity": "special_district",
+   "use": "rule",
+   "path": "small",
+   "name": "Water and sewer district purchases to $50,000, by the purchase contract process",
+   "covers": "A water-sewer district can use the state’s purchase contract process instead of a formal bid over $40,000 and up to $50,000.",
+   "things": [],
+   "min": 40000,
+   "max": 50000,
+   "only": "Only water-sewer districts",
+   "conditions": [
+    {
+     "text": "It follows the purchase contract process in RCW 39.04.190. Otherwise it has to bid.",
+     "quote": "If you do not use the purchase contract method or an alternative process, then you must formally competitively bid any purchases more than the lower bid threshold.",
+     "cite": "Table 1, page 8"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Water-Sewer District $40,000 $50,000",
+   "cite": "Table 1, page 10, on RCW 57.08.050",
+   "source": {
+    "label": "Washington State Auditor, Buying and Bidding: Essentials for making a purchase",
+    "url": "https://sao.wa.gov/sites/default/files/2026-03/FINAL_Buying%20and%20Bidding-2024_1.13.pdf",
+    "dated": "2026"
+   },
+   "asks": null
+  },
+  {
+   "id": "wad-irrigation",
+   "state": "WA",
+   "gov": null,
+   "entity": "special_district",
+   "use": "rule",
+   "path": "small",
+   "name": "Irrigation district purchases to $50,000",
+   "covers": "An irrigation district has to bid from the first dollar, unless it uses the state’s purchase contract process or its board has a policy, up to $50,000.",
+   "things": [],
+   "min": null,
+   "max": 50000,
+   "only": "Only irrigation districts",
+   "conditions": [
+    {
+     "text": "Its board can adopt a policy that waives sealed bids under $50,000.",
+     "quote": "adopt a policy to waive formal sealed bidding procedures for purchases less than $50,000",
+     "cite": "Table 1 notes, note 8"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Irrigation District $0 $50,000",
+   "cite": "Table 1, page 9, on RCW 87.03.437",
+   "source": {
+    "label": "Washington State Auditor, Buying and Bidding: Essentials for making a purchase",
+    "url": "https://sao.wa.gov/sites/default/files/2026-03/FINAL_Buying%20and%20Bidding-2024_1.13.pdf",
+    "dated": "2026"
    },
    "asks": null
   },

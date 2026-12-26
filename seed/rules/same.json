@@ -95,6 +95,9 @@
    "rules": ["route:nj-sch-small-2", "route:nj-sch-small-3", "research:NJ-bids"],
    "says": "New Jersey's school law prints $17,500, or $25,000 with a qualified purchasing agent, and lets the Governor raise both. Agora's 50-state research found $39,000 and $53,000 since July 1, 2025, in a state notice.",
    "uses": "Agora uses the lower ones and says to check the current figures."
-  }
+  },
+    {"state": "WI", "gov": null, "entity": "state_agency", "rules": ["extra:wix-cba", "extra:wix-cba-code"], "says": "The state's 2026 desk guide has an agency compare costs for a service over $50,000 a year. The administrative code, last changed in 2006, says $25,000.", "uses": "Agora shows both and settles neither."},
+    {"state": "MD", "gov": null, "entity": "state_agency", "rules": ["route:mds-small"], "says": "Maryland's 2026 law sets the small procurement limit at $100,000. The state's procurement manual of December 2022 says $50,000.", "uses": "Agora uses the law, which is newer."},
+    {"state": "AK", "gov": null, "entity": "state_agency", "rules": ["route:aks-small"], "says": "Alaska's 2024 matrix and its manual let a state agency buy without quotes up to $25,000. The copy of the state's regulations on file, from 2014, says $10,000.", "uses": "Agora uses the newer figure and says to check it."}
  ]
 }

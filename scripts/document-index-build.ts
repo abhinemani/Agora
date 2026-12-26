@@ -1,5 +1,6 @@
 import { existsSync, readFileSync, readdirSync } from "node:fs";
 import { join } from "node:path";
+import { readTable } from "./research-tables";
 import { allStateRules } from "../lib/state-rules";
 
 /** The list of everything held (DOCUMENTS.md), worked out from the README beside each set of files. */
@@ -8,6 +9,8 @@ export const INDEX_FILE = join(process.cwd(), "DOCUMENTS.md");
 const RULES = "seed/rules/source";
 const AGENCIES = "seed/agencies/source";
 const RESEARCH = "research";
+/** What `npm run fetch:documents` saved from the research's own links: described by the list of links, not by a README. */
+const FETCHED = `${RESEARCH}/documents`;
 const FEDERAL = "Federal";
 
 /** Places whose files are named for the government and not for the state. */
@@ -67,8 +70,11 @@ export function documentIndex() {
     ...rows.filter((r) => !NAMES.has(r.state)).map((r) => `${r.path}: no state for it (add the place to PLACES)`),
   ];
   const told = readFileSync(join(process.cwd(), RESEARCH, "README.md"), "utf8");
-  const research = filesIn(RESEARCH);
-  problems.push(...research.filter((f) => !f.includes("/raw/") && !f.startsWith("received/") && !told.includes(`\`${f.split("/").at(-1)}\``)).map((f) => `${RESEARCH}/${f} isn't described in its README`));
+  const research = filesIn(RESEARCH).filter((f) => !f.startsWith("documents/"));
+  const fetched = existsSync(join(process.cwd(), FETCHED)) ? filesIn(FETCHED).map((f) => `${FETCHED}/${f}`) : [];
+  const about = new Map(readTable(join(process.cwd(), RESEARCH, "document-links.csv")).filter((r) => r.kept_at.startsWith(FETCHED)).map((r) => [r.kept_at, r] as const));
+  problems.push(...fetched.filter((p) => !about.has(p)).map((p) => `${p} is in no row of document-links.csv (run npm run index:links)`));
+  problems.push(...research.filter((f) => !f.includes("/raw/") && !f.startsWith("received/") && !f.startsWith("download-results/") && !told.includes(`\`${f.split("/").at(-1)}\``)).map((f) => `${RESEARCH}/${f} isn't described in its README`));
 
   const states = [...new Set(rows.map((r) => r.state))].sort((a, b) => (a === "US" ? -1 : b === "US" ? 1 : (NAMES.get(a) ?? a).localeCompare(NAMES.get(b) ?? b)));
   const line = (r: Row) => `- [${r.title.replaceAll("[", "(").replaceAll("]", ")")}](${encodeURI(r.path)})${/^https?:\S+$/.test(r.link) ? ` ([official source](${r.link.replaceAll("(", "%28").replaceAll(")", "%29")}))` : ""}${r.read ? "" : ". Not yet used by a rule"}`;
@@ -77,7 +83,7 @@ export function documentIndex() {
     "",
     "The laws, codes, manuals, policies and contract papers Agora has collected, and the research done on them. Written by `npm run index:documents` from the README beside each set, so change those and run it again.",
     "",
-    `**${rows.length} documents**, ${rows.filter((r) => r.read).length} of them read for a rule or a contract, and **${research.length} research files**.`,
+    `**${rows.length} documents**, ${rows.filter((r) => r.read).length} of them read for a rule or a contract, and **${research.length} research files**. **${fetched.length} more** were saved from the research's links and [nobody has read them yet](#saved-and-not-read-yet).`,
     "",
     "What couldn't be stored, with its link and the reason, is under [Not kept here](seed/rules/source/README.md#not-kept-here).",
     "",
@@ -103,6 +109,15 @@ export function documentIndex() {
       return ["", `## ${NAMES.get(s)}`, ...agencies.flatMap((a) => ["", ...(a ? [`### ${a}`, ""] : []), ...mine.filter((r) => r.agency === a).sort((x, y) => x.file.localeCompare(y.file)).map(line)])];
     }),
     "",
+    "## Saved and not read yet",
+    "",
+    "Documents and web pages the research links to, kept as they were on the day. No rule in Agora rests on these copies.",
+    ...[...new Set(fetched.map((p) => p.split("/")[2]))].sort().flatMap((g) => ["", `### ${g.replaceAll("-", " ").replace(/^./, (c) => c.toUpperCase())}`, "", ...fetched.filter((p) => p.split("/")[2] === g).map((p) => {
+      const r = about.get(p);
+      const title = r ? [r.agency, r.document].filter(Boolean).join(": ").replaceAll("[", "(").replaceAll("]", ")") : "";
+      return `- [${title || p.split("/").at(-1)}](${encodeURI(p)})${r && /^https?:\S+$/.test(r.link) ? ` ([where it came from](${r.link.replaceAll("(", "%28").replaceAll(")", "%29")}))` : ""}`;
+    })]),
+    "",
   ].join("\n");
-  return { text, documents: rows.length, research: research.length, problems };
+  return { fetched: fetched.length, text, documents: rows.length, research: research.length, problems };
 }

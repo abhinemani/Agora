@@ -2,7 +2,7 @@
 
 The laws, codes, manuals, policies and contract papers Agora has collected, and the research done on them. Written by `npm run index:documents` from the README beside each set, so change those and run it again.
 
-**605 documents**, 514 of them read for a rule or a contract, and **217 research files**.
+**619 documents**, 528 of them read for a rule or a contract, and **220 research files**. **49 more** were saved from the research's links and [nobody has read them yet](#saved-and-not-read-yet).
 
 What couldn't be stored, with its link and the reason, is under [Not kept here](seed/rules/source/README.md#not-kept-here).
 
@@ -11,14 +11,14 @@ What couldn't be stored, with its link and the reason, is under [Not kept here](
 | [Federal](#federal) | 17 | 14 | 0 |
 | [Alabama](#alabama) | 7 | 7 | 0 |
 | [Alaska](#alaska) | 10 | 4 | 0 |
-| [Arizona](#arizona) | 34 | 29 | 9 |
+| [Arizona](#arizona) | 35 | 30 | 9 |
 | [Arkansas](#arkansas) | 19 | 18 | 1 |
-| [California](#california) | 5 | 4 | 2 |
+| [California](#california) | 6 | 5 | 2 |
 | [Colorado](#colorado) | 52 | 49 | 8 |
 | [Connecticut](#connecticut) | 6 | 3 | 0 |
 | [Delaware](#delaware) | 7 | 6 | 1 |
 | [District of Columbia](#district-of-columbia) | 4 | 1 | 0 |
-| [Florida](#florida) | 4 | 3 | 0 |
+| [Florida](#florida) | 7 | 6 | 0 |
 | [Georgia](#georgia) | 8 | 6 | 1 |
 | [Hawaii](#hawaii) | 8 | 6 | 0 |
 | [Idaho](#idaho) | 5 | 5 | 1 |
@@ -34,12 +34,12 @@ What couldn't be stored, with its link and the reason, is under [Not kept here](
 | [Michigan](#michigan) | 6 | 5 | 1 |
 | [Minnesota](#minnesota) | 7 | 4 | 0 |
 | [Mississippi](#mississippi) | 9 | 8 | 0 |
-| [Missouri](#missouri) | 1 | 1 | 0 |
+| [Missouri](#missouri) | 5 | 5 | 0 |
 | [Montana](#montana) | 5 | 4 | 3 |
 | [Nebraska](#nebraska) | 3 | 3 | 0 |
 | [Nevada](#nevada) | 4 | 2 | 2 |
 | [New Hampshire](#new-hampshire) | 4 | 4 | 2 |
-| [New Jersey](#new-jersey) | 9 | 5 | 0 |
+| [New Jersey](#new-jersey) | 11 | 7 | 0 |
 | [New Mexico](#new-mexico) | 11 | 6 | 3 |
 | [New York](#new-york) | 6 | 2 | 0 |
 | [North Carolina](#north-carolina) | 3 | 3 | 0 |
@@ -50,7 +50,7 @@ What couldn't be stored, with its link and the reason, is under [Not kept here](
 | [Pennsylvania](#pennsylvania) | 13 | 9 | 1 |
 | [Puerto Rico](#puerto-rico) | 4 | 3 | 0 |
 | [Rhode Island](#rhode-island) | 3 | 2 | 0 |
-| [South Carolina](#south-carolina) | 5 | 4 | 2 |
+| [South Carolina](#south-carolina) | 6 | 5 | 2 |
 | [South Dakota](#south-dakota) | 2 | 2 | 0 |
 | [Tennessee](#tennessee) | 9 | 9 | 1 |
 | [Texas](#texas) | 112 | 102 | 20 |
@@ -60,7 +60,7 @@ What couldn't be stored, with its link and the reason, is under [Not kept here](
 | [Washington](#washington) | 13 | 10 | 1 |
 | [West Virginia](#west-virginia) | 11 | 11 | 0 |
 | [Wisconsin](#wisconsin) | 12 | 11 | 0 |
-| [Wyoming](#wyoming) | 11 | 10 | 1 |
+| [Wyoming](#wyoming) | 13 | 12 | 1 |
 
 ## Research and analysis
 
@@ -73,8 +73,10 @@ What each file is, who made it and how far to trust it: [research/README.md](res
 - [agora-notes/download-results.json](research/agora-notes/download-results.json)
 - [agora-notes/north-texas-findings.md](research/agora-notes/north-texas-findings.md)
 - [agora-notes/sites-to-allow.txt](research/agora-notes/sites-to-allow.txt)
+- [agora-notes/state-files-compared.md](research/agora-notes/state-files-compared.md)
 - [agora-notes/txshare-pages.md](research/agora-notes/txshare-pages.md)
 - [document-links.csv](research/document-links.csv)
+- [download-results/2026-12-26-states-and-coops.csv](research/download-results/2026-12-26-states-and-coops.csv)
 - [handoff-2026-12-26/agencies.csv](research/handoff-2026-12-26/agencies.csv)
 - [handoff-2026-12-26/claude-code-to-do-list.md](research/handoff-2026-12-26/claude-code-to-do-list.md)
 - [handoff-2026-12-26/co-op-memberships.csv](research/handoff-2026-12-26/co-op-memberships.csv)
@@ -283,6 +285,7 @@ What each file is, who made it and how far to trust it: [research/README.md](res
 - [received/files.csv](research/received/files.csv)
 - [received/metro-research-loose-files/denver-buying-rules-by-agency.json](research/received/metro-research-loose-files/denver-buying-rules-by-agency.json)
 - [received/metro-research-loose-files/phoenix-buying-rules-by-agency.json](research/received/metro-research-loose-files/phoenix-buying-rules-by-agency.json)
+- [save-by-hand.md](research/save-by-hand.md)
 - [What each agency's documents were found to say](seed/rules/found/): 150 agencies, waiting for a person to check
 - [The 50-state cooperative purchasing research](seed/states/source/)
 - [The co-op directory's sources and member lists](seed/coops/source/)
@@ -333,6 +336,7 @@ What each file is, who made it and how far to trust it: [research/README.md](res
 
 ## Arizona
 
+- [Arizona Revised Statutes § 41-2535](seed/rules/source/az-ars-41-2535.pdf) ([official source](https://www.azleg.gov/ars/41/02535.htm))
 - [Arizona: Arizona Auditor General, Uniform System of Financial Records for Arizona School Districts, includes purchasing rules (2026)](seed/rules/source/az-auditor-general-uniform-system-of-financial-records-for-arizona-school-2026.pdf) ([official source](https://www.azauditor.gov/sites/default/files/2026-06/USFR63025_0_0.pdf))
 - [Arizona, Phoenix: Housing Authority of Maricopa County, board minutes (2025)](seed/rules/source/az-maricopa-county-housing-authority-minutes-2025.pdf) ([official source](https://maricopahousing.org/wp-content/uploads/2025/12/2025-Archived-BOC-Minutes.pdf)). Not yet used by a rule
 - [Arizona: Auditor General, school districts' financial records compliance questionnaire (fiscal year 2025)](seed/rules/source/az-usfr-compliance-questionnaire-2025.pdf) ([official source](https://www.azauditor.gov/sites/default/files/2025-09/FY_2025_USFR_Compliance_Questionnaire.pdf)). Not yet used by a rule
@@ -424,6 +428,7 @@ What each file is, who made it and how far to trust it: [research/README.md](res
 
 - [**OLD: dated 2016, so check for a newer one.** California, Los Angeles: County of Los Angeles, Purchasing Policy A-0300 Departmental Authority and dollar limits (2016)](seed/rules/source/ca-county-los-angeles-purchasing-policy-a-0300-departmental-authority-and-dollar-2016.pdf) ([official source](https://doingbusiness.lacounty.gov/wp-content/uploads/2018/01/A-0300.pdf))
 - [**OLD: dated 2004, so check for a newer one.** California, Los Angeles: County of Los Angeles, Purchasing Policy M-1100 Bid Protest (2004)](seed/rules/source/ca-county-los-angeles-purchasing-policy-m-1100-bid-protest-2004.pdf) ([official source](https://doingbusiness.lacounty.gov/wp-content/uploads/2018/01/M-1100.pdf)). Not yet used by a rule
+- [California Department of Education, school bid threshold letter, December 3, 2026](seed/rules/source/ca-education-school-bid-threshold-letter-2026-12-03.pdf) ([official source](https://www.cde.ca.gov/fg/ac/co/bidthreshold2026.asp))
 - [California: State Controller CUCCAC, Uniform Construction Cost Accounting Manual for local agencies, 2025 edition, copy on City of Ojai site (2025)](seed/rules/source/ca-state-controller-cuccac-uniform-construction-cost-accounting-manual-for-local-agencies-2025.pdf) ([official source](https://ojai.ca.gov/DocumentCenter/View/2715/cuccac-manual-2025-edition))
 
 ### City of San Diego
@@ -547,6 +552,9 @@ What each file is, who made it and how far to trust it: [research/README.md](res
 - [Florida: Florida Department of Financial Services, Reference guide for state expenditures (no date seen)](seed/rules/source/fl-financial-services-reference-guide-for-state-expenditures.pdf) ([official source](https://www.myfloridacfo.com/docs-sf/accounting-and-auditing-libraries/manuals/agencies/reference-guide-for-state-expenditures.pdf)). Not yet used by a rule
 - [Florida, Miami: Miami-Dade County, Implementing Order 3-38 procurement procedures (no date seen)](seed/rules/source/fl-miami-dade-county-implementing-order-3-38-procurement-procedures.pdf) ([official source](https://documents.miamidade.gov/ao-io/IO/IO-03-38.pdf))
 - [Florida, Miami: Miami-Dade County, Procurement Guidance and Best Practices Manual (no date seen)](seed/rules/source/fl-miami-dade-county-procurement-guidance-and-best-practices-manual.pdf) ([official source](https://www.miamidade.gov/resources/strategic-procurement/documents/procurement-guidance-and-best-practices-manual.pdf))
+- [Florida Statutes 2026, § 189.053](seed/rules/source/fl-stat-189-053.pdf) ([official source](https://www.flsenate.gov/Laws/Statutes/2026/189.053))
+- [Florida Statutes 2026, § 287.017](seed/rules/source/fl-stat-287-017.pdf) ([official source](https://www.flsenate.gov/Laws/Statutes/2026/287.017))
+- [Florida Statutes 2026, § 287.057](seed/rules/source/fl-stat-287-057.pdf) ([official source](https://www.flsenate.gov/Laws/Statutes/2026/287.057))
 - [Florida: Florida State Board of Education Rule 6A-1.012, School district purchasing rule including cooperative buying, St Johns County Schools copy (no date seen)](seed/rules/source/fl-state-board-education-rule-school-district-purchasing-rule-including-cooperative-buying-st.pdf) ([official source](https://www.stjohns.k12.fl.us/purchasing/wp-content/uploads/sites/30/2026/02/Florida-State-Board-of-Education-Rule-6A-1.012.pdf))
 
 ## Georgia
@@ -741,6 +749,10 @@ What each file is, who made it and how far to trust it: [research/README.md](res
 ## Missouri
 
 - [**OLD: dated 2018, so check for a newer one.** Missouri: Office of Administration, Cooperative procurement program manual for local governments (2018)](seed/rules/source/mo-administration-cooperative-procurement-program-manual-for-local-governments-2018.pdf) ([official source](https://oa.mo.gov/sites/default/files/cooperative-procurement-program-manual.pdf))
+- [Revised Statutes of Missouri, § 34.040](seed/rules/source/mo-rsmo-34-040.pdf) ([official source](https://revisor.mo.gov/main/OneSection.aspx?section=34.040))
+- [Revised Statutes of Missouri, § 34.044](seed/rules/source/mo-rsmo-34-044.pdf) ([official source](https://revisor.mo.gov/main/OneSection.aspx?section=34.044))
+- [Revised Statutes of Missouri, § 34.045](seed/rules/source/mo-rsmo-34-045.pdf) ([official source](https://revisor.mo.gov/main/OneSection.aspx?section=34.045))
+- [Revised Statutes of Missouri, § 34.046](seed/rules/source/mo-rsmo-34-046.pdf) ([official source](https://revisor.mo.gov/main/OneSection.aspx?section=34.046))
 
 ## Montana
 
@@ -802,6 +814,8 @@ What each file is, who made it and how far to trust it: [research/README.md](res
 - [New Jersey: Division of Purchase and Property, Circular 26-09-DPP waivers of advertising (2026)](seed/rules/source/nj-purchase-property-circular-26-09-dpp-waivers-of-advertising-2026.pdf) ([official source](https://nj.gov/infobank/circular/cir26-09-DPP.pdf))
 - [New Jersey: Division of Purchase and Property, State purchasing rules NJAC 17-12 (no date seen)](seed/rules/source/nj-purchase-property-state-purchasing-rules-njac-17-12.pdf) ([official source](https://nj.gov/treasury/purchase/pdf/NJAC1712.pdf))
 - [New Jersey, tables of local and school contracting thresholds, July 2025](seed/rules/source/nj-threshold-tables-2025.pdf) ([official source](https://www.nj.gov/dca/dlgs/programs/lpcl_docs/Contracting%20Threshold%20Tables.pdf))
+- [New Jersey Treasury, public bidding thresholds, two-year schedule, July 2025](seed/rules/source/nj-treasury-bid-thresholds-2-year-2025.pdf) ([official source](https://www.nj.gov/treasury/purchase/adjpubbid052yr.shtml))
+- [New Jersey Treasury, public bidding thresholds, five-year schedule, July 1, 2025](seed/rules/source/nj-treasury-bid-thresholds-5-year-2025.pdf) ([official source](https://www.nj.gov/treasury/purchase/adjpubbid05.shtml))
 
 ## New Mexico
 
@@ -959,6 +973,7 @@ What each file is, who made it and how far to trust it: [research/README.md](res
 
 ## South Carolina
 
+- [South Carolina Code, title 11, chapter 35 (Consolidated Procurement Code)](seed/rules/source/sc-code-title-11-chapter-35-consolidated-procurement-code-2026.pdf) ([official source](https://www.scstatehouse.gov/code/t11c035.php))
 - [South Carolina: SC Code of Regulations Chapter 19, Procurement regulations 19-445 within Chapter 19 regulations (no date seen)](seed/rules/source/sc-sc-code-regulations-chapter-procurement-regulations-19-445-within-chapter-19-regulations.pdf) ([official source](http://www.scstatehouse.gov/coderegs/Chapter%2019.pdf))
 - [South Carolina: SC Division of Procurement Services, Model School District Procurement Code 2021 compared to state code and regulations (2021)](seed/rules/source/sc-sc-procurement-services-model-school-district-procurement-code-2021-compared-to.pdf) ([official source](https://www.procurement.sc.gov/files/Redline%202021%20MSDC%20compared%20to%20Procurement%20Code%20and%20Regs.pdf))
 - [South Carolina: SC Division of Procurement Services, Table of legal exemptions from the procurement code (2025)](seed/rules/source/sc-sc-procurement-services-table-of-legal-exemptions-from-the-procurement-code-2025.pdf) ([official source](https://procurement.sc.gov/files/20250912_Legal_Exemption_Table_FINAL_.pdf)). Not yet used by a rule
@@ -1250,6 +1265,7 @@ What each file is, who made it and how far to trust it: [research/README.md](res
 - [Wyoming: Administration and Information, Procurement and Contracting White Paper (2019)](seed/rules/source/wy-administration-information-procurement-and-contracting-white-paper-2019.pdf) ([official source](https://wyoleg.gov/InterimCommittee/2019/02-201907092-01_Whitepaper-ProcurementContracting_Final_20190708v.2.pdf)). Not yet used by a rule
 - [Wyoming Constitution](seed/rules/source/wy-constitution.pdf) ([official source](https://wyoleg.gov/statutes/compress/title97.pdf))
 - [Wyoming, school facilities procurement requirements, August 2025](seed/rules/source/wy-school-facilities-procurement-2025.pdf) ([official source](https://wyoleg.gov/InterimCommittee/2025/SSF-2025082009-01_SchoolFacilitiesProcurementRequirements.pdf))
+- [Wyoming Senate File 46 (2025), enrolled, on water, irrigation and sewer district bids](seed/rules/source/wy-sf-46-2025.pdf) ([official source](https://www.wyoleg.gov/2025/Enroll/SF0046.pdf))
 - [Wyoming Statutes, title 7 (Criminal procedure)](seed/rules/source/wy-stat-title-07.pdf) ([official source](https://wyoleg.gov/statutes/compress/title07.pdf))
 - [Wyoming Statutes, title 9 (Administration of the government)](seed/rules/source/wy-stat-title-09.pdf) ([official source](https://wyoleg.gov/statutes/compress/title09.pdf))
 - [Wyoming Statutes, title 15 (Cities and towns)](seed/rules/source/wy-stat-title-15.pdf) ([official source](https://wyoleg.gov/statutes/compress/title15.pdf))
@@ -1257,7 +1273,127 @@ What each file is, who made it and how far to trust it: [research/README.md](res
 - [Wyoming Statutes, title 18 (Counties)](seed/rules/source/wy-stat-title-18.pdf) ([official source](https://wyoleg.gov/statutes/compress/title18.pdf))
 - [Wyoming Statutes, title 21 (Education)](seed/rules/source/wy-stat-title-21.pdf) ([official source](https://wyoleg.gov/statutes/compress/title21.pdf))
 - [Wyoming Statutes, title 24 (Highways)](seed/rules/source/wy-stat-title-24.pdf) ([official source](https://wyoleg.gov/statutes/compress/title24.pdf))
+- [Wyoming Statutes, title 41 (Water)](seed/rules/source/wy-stat-title-41.pdf) ([official source](https://wyoleg.gov/statutes/compress/title41.pdf))
 
 ### City of Cheyenne
 
 - [Wyoming, Cheyenne: City of Cheyenne, Purchasing Policy (no date seen)](seed/rules/source/wy-cheyenne-purchasing-policy.pdf) ([official source](https://www.cheyennecity.org/files/sharedassets/public/v/1/departments/city-treasurer/purchasing/city-of-cheyenne-purchasing-policy.pdf))
+
+## Saved and not read yet
+
+Documents and web pages the research links to, kept as they were on the day. No rule in Agora rests on these copies.
+
+### California
+
+- [California Department of Education: School Bidding Quick Reference](research/documents/california/california-department-of-education-school-bidding-quick-reference.html) ([where it came from](https://www.cde.ca.gov/ls/fa/biddingquickref.asp))
+
+### Colorado
+
+- [State Purchasing and Contracts Office: Colorado Procurement Code and Rules combined, unofficial copy updated August 2026](research/documents/colorado/state-purchasing-and-contracts-office-colorado-procurement-code-and-rules-combined-unofficial-copy-updated-a.pdf) ([where it came from](https://osc.colorado.gov/sites/osc/files/documents/Unofficial%20Code%20&%20Rules%20Updated%2008-01-2026.pdf))
+
+### Connecticut
+
+- [General Statutes Chapter 58: State purchasing law including cooperative purchasing 4a-53](research/documents/connecticut/general-statutes-chapter-58-state-purchasing-law-including-cooperative-purchasing-4a-53.html) ([where it came from](https://www.cga.ct.gov/current/pub/chap_058.htm))
+
+### Delaware
+
+- [Government Support Services: Small purchase thresholds and procedures](research/documents/delaware/government-support-services-small-purchase-thresholds-and-procedures.html) ([where it came from](https://mymarketplace.delaware.gov/agencies/spp.shtml))
+- [Title 29 Ch 69: State procurement code chapter](research/documents/delaware/title-29-ch-69-state-procurement-code-chapter.html) ([where it came from](https://delcode.delaware.gov/title29/c069/))
+
+### Federal
+
+- [Acquisition.gov: Table of effective dates for micro-purchase and simplified acquisition thresholds](research/documents/federal/acquisition-gov-table-of-effective-dates-for-micro-purchase-and-simplified-acquisition.html) ([where it came from](https://www.acquisition.gov/tableofeffectivedatesforMPTandSAT))
+- [GSA Multiple Award Schedule: Cooperative Purchasing, Disaste: GSAM subpart 538.70](research/documents/federal/gsa-multiple-award-schedule-cooperative-purchasing-gsam-subpart-538-70.html) ([where it came from](https://www.acquisition.gov/gsam/subpart-538.70))
+- [GSA Multiple Award Schedule: Cooperative Purchasing, Disaste: GSAR 552.238-80 Industrial Funding Fee](research/documents/federal/gsa-multiple-award-schedule-cooperative-purchasing-gsar-552-238-80-industrial-funding-fee.pdf) ([where it came from](https://www.acquisition.gov/node/58496/printable/pdf))
+
+### Florida
+
+- [Florida Statutes 255.20: Local public construction bidding law](research/documents/florida/florida-statutes-255-20-local-public-construction-bidding-law.html) ([where it came from](https://www.flsenate.gov/Laws/Statutes/2026/0255.20))
+- [Florida Statutes Chapter 163: Interlocal cooperation law section 163.01](research/documents/florida/florida-statutes-chapter-163-interlocal-cooperation-law-section-163-01.html) ([where it came from](https://www.flsenate.gov/Laws/Statutes/2026/Chapter163/All))
+- [Florida Statutes Chapter 287: Procurement of personal property and services](research/documents/florida/florida-statutes-chapter-287-procurement-of-personal-property-and-services.html) ([where it came from](https://www.flsenate.gov/Laws/Statutes/2026/Chapter287/All))
+
+### Hawaii
+
+- [HRS Chapter 103D: Hawaii Public Procurement Code, covers state and counties, current web version](research/documents/hawaii/hrs-chapter-103d-hawaii-public-procurement-code-covers-state-and-counties-current-web-v.html) ([where it came from](https://data.capitol.hawaii.gov/hrscurrent/Vol02_Ch0046-0115/HRS0103D/HRS_0103D-.htm))
+
+### Indiana
+
+- [Title 36 Article 1: Local government law including interlocal cooperation and public works bidding](research/documents/indiana/title-36-article-1-local-government-law-including-interlocal-cooperation-and-public-works.pdf) ([where it came from](https://iga.in.gov/ic/2026/Title_36/Article_1.pdf))
+
+### Kentucky
+
+- [KRS Chapter 45A: Kentucky Model Procurement Code section index](research/documents/kentucky/krs-chapter-45a-kentucky-model-procurement-code-section-index.html) ([where it came from](https://apps.legislature.ky.gov/law/statutes/chapter.aspx?id=37250))
+
+### Maryland
+
+- [State Finance and Procurement 13-102: Procurement methods law](research/documents/maryland/state-finance-and-procurement-13-102-procurement-methods-law.html) ([where it came from](https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gsf&section=13-102&enactments=false))
+
+### Massachusetts
+
+- [General Laws Ch 30B: Uniform Procurement Act for local governments section 1](research/documents/massachusetts/general-laws-ch-30b-uniform-procurement-act-for-local-governments-section-1.html) ([where it came from](https://malegislature.gov/Laws/GeneralLaws/PartI/TitleIII/Chapter30b/section1))
+- [General Laws Ch 40 s 4A: Intermunicipal agreements law](research/documents/massachusetts/general-laws-ch-40-s-4a-intermunicipal-agreements-law.html) ([where it came from](https://malegislature.gov/Laws/GeneralLaws/PartI/TitleVII/Chapter40/Section4A))
+
+### Missouri
+
+- [Section 34.046: State cooperative purchasing authority](research/documents/missouri/section-34-046-state-cooperative-purchasing-authority.html) ([where it came from](https://revisor.mo.gov/main/OneSection.aspx?bid=900&hl=&section=34.046))
+- [Section 50.660: County contract and bidding rules](research/documents/missouri/section-50-660-county-contract-and-bidding-rules.html) ([where it came from](https://revisor.mo.gov/main/OneSection.aspx?bid=1784&hl=&section=50.660))
+
+### Montana
+
+- [MCA 18-4 Part 3: Montana Procurement Act source selection](research/documents/montana/mca-18-4-part-3-montana-procurement-act-source-selection.html) ([where it came from](https://mca.legmt.gov/bills/mca/title_0180/chapter_0040/part_0030/sections_index.html))
+- [MCA 7-5-4302: City bidding law](research/documents/montana/mca-7-5-4302-city-bidding-law.html) ([where it came from](https://mca.legmt.gov/bills/mca/title_0070/chapter_0050/part_0430/section_0020/0070-0050-0430-0020.html))
+
+### National
+
+- [NASPO ValuePoint: Data Communications portfolio](research/documents/national/naspo-valuepoint-data-communications-portfolio.html) ([where it came from](https://www.naspovaluepoint.org/portfolios/data-communications-2019-2026/))
+- [NASPO ValuePoint: Equipment Rental portfolio](research/documents/national/naspo-valuepoint-equipment-rental-portfolio.html) ([where it came from](https://www.naspovaluepoint.org/portfolios/equipment-rental-services-standard-emergency/))
+- [NASPO ValuePoint: Facilities Maintenance and Industrial Supplies portfolio](research/documents/national/naspo-valuepoint-facilities-maintenance-and-industrial-supplies-portfolio.html) ([where it came from](https://www.naspovaluepoint.org/portfolios/facilities-mro-industrial-supplies/))
+- [NASPO ValuePoint: FAQs for Suppliers](research/documents/national/naspo-valuepoint-faqs-for-suppliers.html) ([where it came from](https://www.naspovaluepoint.org/faqs-for-suppliers/))
+- [NASPO ValuePoint: NASPO PA Process](research/documents/national/naspo-valuepoint-naspo-pa-process.pdf) ([where it came from](https://www.naspovaluepoint.org/wp-content/uploads/2026/07/NVP_PA_Process.pdf))
+- [NASPO ValuePoint: Who can use NASPO ValuePoint contracts](research/documents/national/naspo-valuepoint-who-can-use-naspo-valuepoint-contracts.html) ([where it came from](https://www.naspovaluepoint.org/faq/who-can-use-naspo-valuepoint-contracts/))
+
+### Nebraska
+
+- [Chapter 13: City and county law including Interlocal Cooperation Act](research/documents/nebraska/chapter-13-city-and-county-law-including-interlocal-cooperation-act.html) ([where it came from](https://nebraskalegislature.gov/laws/laws-index/chap13-full.html))
+- [Chapter 73: Public lettings and contracts including State Procurement Act](research/documents/nebraska/chapter-73-public-lettings-and-contracts-including-state-procurement-act.html) ([where it came from](https://nebraskalegislature.gov/laws/laws-index/chap73-full.html))
+
+### Nevada
+
+- [NAC Chapter 333: State Purchasing Regulations](research/documents/nevada/nac-chapter-333-state-purchasing-regulations.html) ([where it came from](https://www.leg.state.nv.us/nac/NAC-333.html))
+- [NRS Chapter 332: Local Government Purchasing, includes joinder and cooperative buying](research/documents/nevada/nrs-chapter-332-local-government-purchasing-includes-joinder-and-cooperative-buying.html) ([where it came from](https://www.leg.state.nv.us/Division/Legal/LawLibrary/NRS/NRS-332.html))
+- [NRS Chapter 333: State Purchasing Act](research/documents/nevada/nrs-chapter-333-state-purchasing-act.html) ([where it came from](https://www.leg.state.nv.us/nrs/NRS-333.html))
+
+### New jersey
+
+- [Division of Local Government Services: Local agency procurement laws page](research/documents/new-jersey/division-of-local-government-services-local-agency-procurement-laws-page.html) ([where it came from](https://www.nj.gov/dca/dlgs/programs/NJ_LAPL.shtml))
+
+### Oregon
+
+- [Department of Administrative Services: Oregon Procurement Manual](research/documents/oregon/department-of-administrative-services-oregon-procurement-manual.html) ([where it came from](https://www.oregon.gov/das/OPM/Pages/intro.aspx))
+- [ORS Chapter 190: Cooperation of Governmental Units, current edition web page](research/documents/oregon/ors-chapter-190-cooperation-of-governmental-units-current-edition-web-page.html) ([where it came from](https://www.oregonlegislature.gov/bills_laws/ors/ors190.html))
+- [ORS Chapter 279A: Public Contracting General Provisions, current edition web page](research/documents/oregon/ors-chapter-279a-public-contracting-general-provisions-current-edition-web-page.html) ([where it came from](https://www.oregonlegislature.gov/bills_laws/ors/ors279a.html))
+- [ORS Chapter 279B: Public Procurements of Goods and Services, current edition web page](research/documents/oregon/ors-chapter-279b-public-procurements-of-goods-and-services-current-edition-web-page.html) ([where it came from](https://www.oregonlegislature.gov/bills_laws/ors/ors279b.html))
+- [ORS Chapter 279C: Public Improvements and Related Contracts, current edition web page](research/documents/oregon/ors-chapter-279c-public-improvements-and-related-contracts-current-edition-web-page.html) ([where it came from](https://www.oregonlegislature.gov/bills_laws/ors/ors279c.html))
+
+### Pennsylvania
+
+- [Department of Community and Economic Development: Purchasing Handbook for local governments landing page](research/documents/pennsylvania/department-of-community-and-economic-development-purchasing-handbook-for-local-governments-landing-page.html) ([where it came from](https://dced.pa.gov/download/purchasing-handbook/))
+- [Title 53 Municipalities Generally: Municipalities title including Ch 23 intergovernmental cooperation](research/documents/pennsylvania/title-53-municipalities-generally-municipalities-title-including-ch-23-intergovernmental-cooperation.pdf) ([where it came from](https://www.legis.state.pa.us/WU01/LI/LI/CT/PDF/53/53.PDF))
+
+### Rhode island
+
+- [General Laws Ch 37-2: State Purchases Act](research/documents/rhode-island/general-laws-ch-37-2-state-purchases-act.html) ([where it came from](https://webserver.rilegislature.gov/Statutes/TITLE37/37-2/INDEX.htm))
+- [General Laws Ch 45-55: Award of municipal contracts law](research/documents/rhode-island/general-laws-ch-45-55-award-of-municipal-contracts-law.html) ([where it came from](https://webserver.rilegislature.gov/Statutes/TITLE45/45-55/INDEX.htm))
+
+### Texas
+
+- [BuyBoard (The Local Government Purchasing Cooperative): BuyBoard advisory: Purchasing with Federal Funds](research/documents/texas/buyboard-the-local-government-purchasing-cooperati-buyboard-advisory-purchasing-with-federal-funds.pdf) ([where it came from](https://assets-us-01.kc-usercontent.com:443/37044744-256f-009a-8039-e00bdaabaf39/77344d0f-0969-4ad9-8fce-fafdf5fd9ad3/BuyBoard%20Advisory-Purchasing%20with%20Federal%20Funds.%20v.1.05.2026.pdf))
+- [BuyBoard (The Local Government Purchasing Cooperative): BuyBoard Interlocal Participation Agreement (Texas)](research/documents/texas/buyboard-the-local-government-purchasing-cooperati-buyboard-interlocal-participation-agreement-texas.pdf) ([where it came from](https://assets-us-01.kc-usercontent.com:443/37044744-256f-009a-8039-e00bdaabaf39/e06a3b0a-2f78-412f-9139-cd8fe3745bb7/Interlocal%20Participation%20Agreement.pdf))
+- [BuyBoard (The Local Government Purchasing Cooperative): City of Dallas Procurement Accountability Report](research/documents/texas/buyboard-the-local-government-purchasing-cooperati-city-of-dallas-procurement-accountability-report.pdf) ([where it came from](https://dallascityhall.com/government/citymanager/Documents/Council%20Materials/Procurement%20Accountability%20Report%20April%202026.pdf))
+- [Local governments (statewide): Dallas City Council annotated agenda, October 22, 2025](research/documents/texas/local-governments-statewide-dallas-city-council-annotated-agenda-october-22-2025.pdf) ([where it came from](https://citysecretary2.dallascityhall.com/pdf/CC2025/102225AN.pdf))
+- [Texas DIR Cooperative Contracts (technology): City of Dallas annotated council agenda](research/documents/texas/texas-dir-cooperative-contracts-technology-city-of-dallas-annotated-council-agenda.pdf) ([where it came from](https://citysecretary2.dallascityhall.com/pdf/CC2025/121025AN.pdf))
+
+### Vermont
+
+- [16 VSA 559: School public bids law](research/documents/vermont/16-vsa-559-school-public-bids-law.html) ([where it came from](https://legislature.vermont.gov/statutes/section/16/009/00559))
+- [24 VSA Ch 121: Intermunicipal cooperation and services law](research/documents/vermont/24-vsa-ch-121-intermunicipal-cooperation-and-services-law.html) ([where it came from](https://legislature.vermont.gov/statutes/fullchapter/24/121))

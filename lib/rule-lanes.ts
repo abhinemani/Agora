@@ -3,7 +3,7 @@
 // and decide(), and this only lays their inputs side by side. Server only, for the state's limits. Not legal advice.
 
 import { govSlug, limitsFor } from "./buy-routes";
-import { bandFor, federalMicro, reaches, ruleAt, rulesAt, rulesFor, rulesOwner, stepAt, type ItemLimits, type RuleSet } from "./buying-rules";
+import { bandFor, federalMicro, reaches, ruleAt, rulesAt, rulesFor, rulesOwner, stepAt, type ItemLimits, type RuleSet, ceilingOf, pastSmall } from "./buying-rules";
 import { answerOf, type Answer } from "./answers";
 import { lawRead } from "./can-buy";
 import { findGovernment, getGovernment, peopleIn } from "./directory";
@@ -221,9 +221,11 @@ function localLane(asker: Asker, rules: RuleSet, total: number): Lane {
   const own = rules.limits?.whose === "own" ? rules.limits : null;
   if (own?.closed) return { ...base, spans: [], need: null, asks: own.closed.why, why: own.closed.text, doubt: null, source: { label: `${own.closed.label}, ${own.closed.cite}`, url: own.closed.url, quote: own.closed.quote } };
   const { steps } = ruleSteps(rules);
-  const spans: Span[] = own?.steps.length ? spansOf(own) : steps.map((s) => ({ from: s.from, above: s.above, need: s.kind, label: s.kind === "quotes" && s.assumed ? "Quotes, typical" : s.label }));
+  // A small limit of its own for this thing adds to the general rule: the general one draws the row and speaks above it.
+  const small = Boolean(own?.steps.length && ceilingOf(own).from < rules.bid_threshold);
+  const spans: Span[] = own?.steps.length && !small ? spansOf(own) : steps.map((s) => ({ from: s.from, above: s.above, need: s.kind, label: s.kind === "quotes" && s.assumed ? "Quotes, typical" : s.label }));
   const now = at(spans, total);
-  const step = own?.steps.length ? (stepAt(rules, total) ?? own.steps.at(-1)!) : null;
+  const step = own?.steps.length && !pastSmall(rules, total) ? (stepAt(rules, total) ?? own.steps.at(-1)!) : null;
   const rule = step ? null : ruleAt(rules.policy, now.need === "formal" ? "formal" : now.need === "quotes" ? "quotes" : "discretion", total) ?? (now.need === "none" ? (rules.policy.rules.find((r) => r.kind === "quotes" && r.from === spans[1].from) ?? null) : null);
   const guess = !step && ((rules.assumed?.includes("quotes") && now.need !== "formal") || (rules.assumed?.includes("bid") && now.need === "formal"));
   const text = step?.text ?? (now.need === "none" && rule?.kind === "quotes" ? undefined : rule?.text) ?? (now.need === "none" ? `Quotes start ${spans[1].above ? "above" : "at"} ${usd(spans[1].from)}.` : bandFor(total, rules, false).text);

@@ -54,8 +54,15 @@ export const ASK_CASES: Case[] = [
     task: "rules_read",
     title: "Dallas's $3,000 service order for repairs adds to its general rule and doesn't replace it",
     canned: {},
-    run: async () => Object.fromEntries([2000, 3001, 60000, 100000, 100001].map((n) => [n, ["roof repair", "office chairs"].map((i) => at("City of Dallas", "TX", i, n).map.method).join("|")])),
-    expect: [is<Record<string, string>>("no quotes, then three quotes up to $100,000, then a bid, the same as for goods", (v) => v[2000] === "No quotes needed|No quotes needed" && [3001, 60000, 100000].every((n) => v[n] === "Three quotes|Three quotes") && v[100001] === "A formal bid|A formal bid")],
+    run: async () => ({
+      ...Object.fromEntries([2000, 3001, 60000, 100000, 100001].map((n) => [n, ["roof repair", "office chairs"].map((i) => at("City of Dallas", "TX", i, n).map.method).join("|")])),
+      // What the page says beside the answer has to agree with it, layer by layer.
+      said: [3001, 60000, 150000].map((total) => ["roof repair", "office chairs"].map((item) => { const s = stackOf({ asker: askerOf("tx.city-of-dallas")!, item, total, grant: false, coop: false }); return [s.lanes[2].need, s.decides.join("+"), s.winner, s.map.why].join("|"); })).filter(([a, b]) => a !== b).map((x) => x.join(" <> ")).join("; "),
+    }),
+    expect: [
+      is<Record<string, string>>("the reason and the local row the same as for goods", (v) => v.said === ""),
+      is<Record<string, string>>("no quotes, then three quotes up to $100,000, then a bid, the same as for goods", (v) => v[2000] === "No quotes needed|No quotes needed" && [3001, 60000, 100000].every((n) => v[n] === "Three quotes|Three quotes") && v[100001] === "A formal bid|A formal bid"),
+    ],
   },
   {
     id: "ask.guard.next",

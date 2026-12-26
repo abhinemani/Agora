@@ -2643,7 +2643,7 @@ export const CASES: Case[] = [
   {
     id: "rules.guard.held",
     task: "rules_read",
-    title: "Seven governments' rules hold together: a quote or a caution behind each, the right state, and the right figure on each side of a line",
+    title: "Every read government's rules hold together: a quote or a caution behind each, the right state, and the right figure on each side of a line",
     canned: {},
     run: async () => {
       const bad: string[] = [];
@@ -2659,10 +2659,10 @@ export const CASES: Case[] = [
       return {
         bad,
         states: [heldPolicy({ name: "Dallas County", state: "AL" }), heldPolicy({ name: "City of Aurora", state: "TX" }), heldPolicy({ name: "Aurora", state: "CO" }), heldPolicy({ name: "Denver County", state: "CO" })].map((p) => p?.agency ?? "none").join(),
-        lines: [method("City of Dallas", 100_000), method("City of Dallas", 100_001), method("Dallas County", 49_999), method("Dallas County", 50_000), method("Jefferson County", 20_000), method("Jefferson County", 20_000, { funding: "yes" }), method("Maricopa County", 60_000), method("City of Phoenix", 20_000)].join(),
+        lines: [method("City of Dallas", 100_000), method("City of Dallas", 100_001), method("Dallas County", 49_999), method("Dallas County", 50_000), method("Jefferson County", 20_000), method("Jefferson County", 20_000, { funding: "yes" }), method("Maricopa County", 60_000), method("City of Phoenix", 20_000), method("City of Fort Worth", 100_000), method("City of Fort Worth", 100_001), method("City of Arlington", 100_000), method("City of Arlington", 100_001), method("City of Garland", 50_001), method("Denton County", 100_001)].join(),
       };
     },
-    expect: [is<{ bad: string[]; states: string; lines: string }>("held", (v) => !v.bad.length && v.states === "none,none,City of Aurora,none" && v.lines === "Three quotes,A formal bid,Quotes,A formal bid,No quotes needed,Three quotes,Five quotes,Quotes")],
+    expect: [is<{ bad: string[]; states: string; lines: string }>("held", (v) => !v.bad.length && v.states === "none,none,City of Aurora,none" && v.lines === "Three quotes,A formal bid,Quotes,A formal bid,No quotes needed,Three quotes,Five quotes,Quotes,Quotes,A formal bid,Quotes,A formal bid,A formal bid,A formal bid")],
   },
   {
     id: "rules.guard.examples",

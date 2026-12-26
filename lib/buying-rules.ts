@@ -4,7 +4,7 @@
 // agency's rules, the state's limits come before any typical figure (withLimits), and the answer says what is unread.
 //
 // An agency that sets its own in /procurement/setup, or takes them from its policy on /rules, uses those. The fictional
-// agencies carry a demo set. Seven real governments have rules read from their own documents (lib/local-rules.ts), with
+// agencies carry a demo set. The real governments in lib/local-rules.ts have rules read from their own documents, with
 // any figure not found there filled by a typical one and named in `assumed`. Everyone else gets a typical set, labelled
 // as one. Client-safe.
 
@@ -154,7 +154,10 @@ export const ceilingOf = (l: ItemLimits) => edge(Math.max(...l.steps.map((s) => 
  * state's only warn there. A state that asks for no quotes doesn't mean the government doesn't, so the typical line for
  * quotes stays wherever the state's is higher. */
 function withLimits(rules: RuleSet, limits: ItemLimits | null): RuleSet {
-  if (!limits || rules.basis === "agency" || rules.basis === "demo" || (rules.basis === "read") !== (limits.whose === "own")) return rules;
+  if (!limits || rules.basis === "agency" || rules.basis === "demo") return rules;
+  // A read government keeps its own amounts, but a law on how a profession is chosen still binds it.
+  if (rules.basis === "read" && limits.whose === "law") return limits.closed ? { ...rules, limits: { ...limits, steps: [], sure: false, doubt: null, exempt: null, coop: null } } : rules;
+  if ((rules.basis === "read") !== (limits.whose === "own")) return rules;
   if (!limits.steps.length) return { ...rules, limits };
   const bid = ceilingOf(limits);
   const free = edge(freeUpTo(limits.steps));
@@ -219,8 +222,8 @@ export const ruleAt = (policy: Policy | undefined, kind: PolicyRule["kind"], tot
 export function rulesAt(rules: RuleSet, total: number | null): RuleSet {
   const step = stepAt(rules, total);
   if (step && typeof step.quotes === "number" && step.quotes > 0) return { ...rules, quotes_required: step.quotes };
-  const n = total === null ? null : ruleAt(rules.policy, "quotes", total)?.quotes;
-  return n ? { ...rules, quotes_required: n } : rules;
+  const rule = total === null ? null : ruleAt(rules.policy, "quotes", total);
+  return rule ? { ...rules, quotes_required: rule.quotes ?? TYPICAL.quotes_required } : rules;
 }
 
 /** How many quotes to ask for: one price where the purchase needs none by the rules. */
@@ -233,7 +236,7 @@ export function stepAt(rules: RuleSet, total: number | null): LimitStep | null {
   return rules.limits.steps.filter((s) => total >= (s.from ?? 0) && total <= s.max).sort((a, b) => ask(a) - ask(b))[0] ?? null;
 }
 /** Whether nobody has read how many quotes this amount takes, so a typical number stands in. */
-export const countUnread = (rules: RuleSet, total: number | null) => (rules.limits?.steps.length ? stepAt(rules, total)?.quotes === "some" : Boolean(rules.policy && rules.assumed?.includes("count")));
+export const countUnread = (rules: RuleSet, total: number | null) => (rules.limits?.steps.length ? stepAt(rules, total)?.quotes === "some" : Boolean(rules.policy && (total === null || !ruleAt(rules.policy, "quotes", total) ? rules.assumed?.includes("count") : !ruleAt(rules.policy, "quotes", total)!.quotes)));
 
 /** The band by the limits on file for this thing. */
 function stepBand(total: number, rules: RuleSet): BandRule {

@@ -71,7 +71,9 @@ const coopOnly = (r: PolicyRule) => r.route === "coop" || /^A co-op purchase/.te
 const usd = (n: number) => `$${n.toLocaleString("en-US", { maximumFractionDigits: 2 })}`;
 const cite = (s: RuleSource, quote: string | null): CheckSource => ({ label: s.dated ? `${s.label}, ${s.dated}` : s.label, url: s.url, quote });
 const unread = (r: PolicyRule) => r.source.how === "excerpt";
-const flagged = (r: PolicyRule) => (unread(r) ? `${r.text} Agora saw this only in a search result, so check it before relying on it.` : r.text);
+/** Said beside a rule Agora's research read and nobody has opened a second time. */
+export const READ_ONCE = "Agora read this once and hasn't checked it a second time.";
+const flagged = (r: PolicyRule) => (unread(r) ? `${r.text} Agora saw this only in a search result, so check it before relying on it.` : r.source.how === "once" ? `${r.text} ${READ_ONCE}` : r.text);
 
 export function ruleMap(f: RuleFacts): RuleMap {
   const { total } = f;

@@ -8,7 +8,7 @@ import { findGovernment, getGovernment, peopleIn } from "./directory";
 import { homeRuleIn, homeRuleOf } from "./home-rule";
 import { heldPolicy, LOCAL_POLICIES, stateLaw } from "./local-rules";
 import { AS, aGov, plainFlags, theGov, type AsKind } from "./route-words";
-import { ruleMap, ruleSteps, type RuleLine, type RuleMap } from "./rule-map";
+import { READ_ONCE, ruleMap, ruleSteps, type RuleLine, type RuleMap } from "./rule-map";
 import { stateRule } from "./state-rules";
 import type { Buyer, CheckSource, EntityType } from "./types";
 import { decide, type Verdict } from "./verdict";
@@ -205,7 +205,7 @@ function localLane(asker: Asker, rules: RuleSet, total: number): Lane {
   const rule = step ? null : ruleAt(rules.policy, now.need === "formal" ? "formal" : now.need === "quotes" ? "quotes" : "discretion", total) ?? (now.need === "none" ? (rules.policy.rules.find((r) => r.kind === "quotes" && r.from === spans[1].from) ?? null) : null);
   const guess = !step && ((rules.assumed?.includes("quotes") && now.need !== "formal") || (rules.assumed?.includes("bid") && now.need === "formal"));
   const text = step?.text ?? (now.need === "none" && rule?.kind === "quotes" ? undefined : rule?.text) ?? (now.need === "none" ? `Quotes start ${spans[1].above ? "above" : "at"} ${usd(spans[1].from)}.` : bandFor(total, rules, false).text);
-  return { ...base, spans, need: now.need, asks: now.label, why: text, doubt: guess ? "Agora hasn't found this figure, so the picture uses a typical one." : rule?.source.how === "excerpt" ? "Agora saw this only in a search result, so check it." : null, source: step ? { label: `${step.label}, ${step.cite}`, url: step.url, quote: step.quote } : rule ? { label: rule.source.label, url: rule.source.url, quote: rule.quote } : null };
+  return { ...base, spans, need: now.need, asks: now.label, why: text, doubt: guess ? "Agora hasn't found this figure, so the picture uses a typical one." : rule?.source.how === "excerpt" ? "Agora saw this only in a search result, so check it." : rule?.source.how === "once" ? READ_ONCE : null, source: step ? { label: `${step.label}, ${step.cite}`, url: step.url, quote: step.quote } : rule ? { label: rule.source.label, url: rule.source.url, quote: rule.quote } : null };
 }
 
 function winnerOf(q: { lanes: Lane[]; decides: LaneId[]; asker: Asker; state: string; total: number; settled: Need; closed: boolean; coop: boolean }): string {

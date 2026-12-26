@@ -361,13 +361,13 @@ export interface BuyingRules {
 export type RuleKind = "discretion" | "quotes" | "formal" | "approval" | "coop" | "federal" | "paperwork";
 
 /** Where a rule was read. `official` is the government's own document, read whole; `excerpt` is only a passage a search
- * returned, so it still has to be checked; `upload` is a document a person handed over. */
+ * returned, so it still has to be checked; `once` was read by Agora's metro research and not opened again; `upload` is a document a person handed over. */
 export interface RuleSource {
   label: string;
   url: string | null;
   /** The document's own date, as a person would say it, or null. */
   dated: string | null;
-  how: "official" | "excerpt" | "upload";
+  how: "official" | "excerpt" | "once" | "upload";
 }
 
 /** One rule, with the words it rests on (lib/local-rules.ts, lib/policy-read.ts). */

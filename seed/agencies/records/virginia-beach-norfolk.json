@@ -149,7 +149,9 @@
     }
    ],
    "waiting": null,
-   "notes": [],
+   "notes": [
+    "These amounts come from slides on a contractor's site, not the city's, and have no date. Ask the city's Purchasing Division for the current ones."
+   ],
    "missing": [
     "A city document with these amounts. The slides aren't on a city site and have no date, so ask the city to confirm.",
     "The step from $5,000 to $30,000, except that a small, women-owned or minority-owned business can be bought from on a quote.",

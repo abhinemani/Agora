@@ -26,7 +26,7 @@ export const FOUND_NZ_POLICIES: LocalPolicy[] = [
       { id: "nsu-coop", kind: "coop", from: null, above: false, text: "Buying on a New York State contract needs no sealed bid of the county's own.", quote: "There are exceptions to the Formal Sealed Bid rules for documented “sole source” scenarios and NY State contract items or services.", source: NASSAU },
     ],
     missing: ["The county's current purchasing page, on a site closed to automated readers. This one is its archived page and has no date, so confirm the amounts first.", "Who approves a purchase under $100,000."],
-    notes: ["The county's newer bid board also lists formal solicitations from $10,000."],
+    notes: ["These amounts come from an archived page with no date. It announces a change for May 2007, so it is probably that old. Ask the county's Office of Purchasing for the current ones.", "The county's newer bid board also lists formal solicitations from $10,000."],
   },
   {
     agency: "King County", state: "WA", entity: "county", metro: "Seattle", read_on: READ, main: KING,
@@ -49,7 +49,7 @@ export const FOUND_NZ_POLICIES: LocalPolicy[] = [
       { id: "vab-formal", kind: "formal", from: 100_000, above: true, text: "Over $100,000, the city takes bids or formal proposals.", quote: "Invitation to Bid (ITB) > $100,000 Lowest cost", source: VIRGINIA_BEACH },
     ],
     missing: ["A city document with these amounts. The slides aren't on a city site and have no date, so ask the city to confirm.", "The step from $5,000 to $30,000, except that a small, women-owned or minority-owned business can be bought from on a quote.", "Who approves.", "Whether the city can use co-ops."],
-    notes: [],
+    notes: ["These amounts come from slides on a contractor's site, not the city's, and have no date. Ask the city's Purchasing Division for the current ones."],
   },
   {
     agency: "Grayson County Regional Mobility Authority", aka: ["GCRMA"], state: "TX", entity: "special_district", metro: "Sherman-Denison", read_on: READ, main: GRAYSON_RMA,

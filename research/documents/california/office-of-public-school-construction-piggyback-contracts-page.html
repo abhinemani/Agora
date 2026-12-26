@@ -1,0 +1,880 @@
+
+<!doctype html>
+<!--[if IE 9]>    <html class="no-js ie9 oldie" lang="en"> <![endif]-->
+<!--[if (gt IE 9)]><!-->
+<html lang="en" class="not-rich-text-editor">
+    <!--<![endif]-->
+    <head>
+        
+
+
+
+
+    <meta charset="utf-8">
+
+    <title>Piggyback Contracts for SAB-Administered Programs</title>
+
+
+
+
+
+
+
+    <!-- General purpose 16x16 .ico shortcut icon -->
+    <link rel="icon" href="/assets/img/icon/favicon.ico">
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- Use highest compatibility mode -->
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0">
+
+<!-- http://t.co/dKP3o1e -->
+<meta name="HandheldFriendly" content="True">
+<!-- for Blackberry, AvantGo -->
+<meta name="MobileOptimized" content="320">
+
+
+
+        <link href="https://fonts.googleapis.com/css?family=Source+Sans+Pro:100,200,300,400,500,600,700,800,900,100i,200i,300i,400i,500i,600i,700i,800i,900i" rel="stylesheet">
+        <link href="https://fonts.googleapis.com/css?family=Fira+Sans:100,200,300,400,500,600,700,800,900,100i,200i,300i,400i,500i,600i,700i,800i,900i" rel="stylesheet">
+        <link href="https://fonts.googleapis.com/css?family=Lato:100,200,300,400,500,600,700,800,900,100i,200i,300i,400i,500i,600i,700i,800i,900i" rel="stylesheet">
+
+<!-- jQueryUI Stylesheet -->
+<link rel="stylesheet" href="/assets/libs/jquery-ui/1.13.2/jquery-ui.min.css?v=2" type="text/css">
+
+<!-- Do not include the extension with cssPath -->
+<link href="/assets/css/app.min.css?v=1" rel="stylesheet">
+<link rel="stylesheet" href="/css/AuthoringUIExperience/sitecore-extra.css" type="text/css">
+
+    <!-- modernizr.com, feature detection -->
+    
+
+<link rel="stylesheet" href="/assets/css/custom.css" type="text/css">
+
+
+
+
+        
+    </head>
+    <body>
+
+        <div id="skip-to-content"><a href="#main-content">Skip to Main Content</a></div>
+        
+
+
+<nav class="utility-header "
+     aria-label="Utility Links">
+    <ul class="utility-header__menu">
+                    <li>
+
+
+
+
+    <div class="branding ">
+<a href ='http://www.ca.gov'>
+
+
+
+
+
+        <img style="height:28px;" class="icon" src="/assets/img/icons/cagov-logo-white.png" alt="CA.gov"/>
+
+<span class="sr-only">CA.gov</span>
+</a>    </div>
+
+</li>
+                    <li>
+        <div class="social-share">
+                <a href="#" class="social-share-facebook icon-facebook"><span class="social-share-label">Share via Facebook</span></a>
+                <a href="#" class="social-share-twitter-x icon-twitter-x"><span class="social-share-label">Share via X</span></a>
+                <a href="#" class="social-share-google-plus icon-google-plus"><span class="social-share-label">Share via Google+</span></a>
+                <a href="#" class="social-share-email icon-email"><span class="social-share-label">Share via Email</span></a>
+        </div>
+
+
+
+</li>
+                    <li>
+                        <button type="button" class="utility-header__drawer-toggle "
+                                aria-controls='translate' aria-haspopup = 'true' aria-expanded='false'>
+                            <span class='utlility-header_toggle-text'>Translate</span>
+                        </button>
+                    </li>
+    </ul>
+
+                <div id="translate" class="utility-header__drawer"><div>Translate this website to your preferred language:<br><div id="google_translate_element"></div></div></div>
+</nav>
+
+        <!-- Begin Content -->
+        
+
+
+<!-- Global header -->
+
+
+
+
+
+    <nav class="navigation navigation--global " aria-label="Global Menu">
+
+        
+        <button id="navigation-global-toggle"
+                class="navigation__toggle "
+                type="button"
+                tabindex="0"
+                aria-controls="navigation__list-global"
+                aria-haspopup="true"
+                aria-expanded="false"
+                >
+                <span class="navigation__toggle-text"><span class="navigation__toggle-open">View All</span><span class="navigation__toggle-close">Close</span></span>
+                            <span class="navigation__toggle-hamburger"><span class="navigation__toggle-hamburger-inner"></span></span>
+                    </button>
+        <ul id="navigation__list-global" class="navigation__list" aria-labelledby="navigation-global-toggle" role="menubar" aria-orientation="horizontal" >
+                        <li class="navigation__item" role="menuitem">
+                            <a class="navigation__item-link"
+                               href="/"
+                               tabindex="0"
+                               >
+                                <span>Home</span>
+                            </a>
+                        </li>
+                        <li class="navigation__item" role="menuitem">
+                            <a class="navigation__item-link"
+                               href="/Services"
+                               tabindex="0"
+                               >
+                                <span>Services</span>
+                            </a>
+                        </li>
+                        <li class="navigation__item" role="menuitem">
+                            <button class="navigation__item-link"
+                                    type="button"
+                                    role="menuitem"
+                                    tabindex="0"
+                                    aria-controls="E6ED6841C803456E8383CF3FC4CC49C7-sub-nav"
+                                    aria-haspopup="true"
+                                    aria-expanded="false"
+                                    aria-label="Divisions &amp; Offices">
+                                Divisions &amp; Offices
+                                <span class="navigation__sub-nav-toggle"></span>
+                                <span class="icon-plus"></span><span class="icon-minus"></span>
+                                <span class="sr-only">Sub Menu Toggle</span>
+                            </button>
+
+                            <ul id="E6ED6841C803456E8383CF3FC4CC49C7-sub-nav" class="navigation__sub-nav" role="menu" aria-label="Divisions &amp; Offices">
+                                    <li class="navigation__sub-nav-item" role="menuitem">
+                                        <a class="navigation__sub-nav-item-link"
+                                           href="/BSC"
+                                           tabindex="-1"
+                                           >
+                                            Building Standards Commission
+                                        </a>
+                                    </li>
+                                    <li class="navigation__sub-nav-item" role="menuitem">
+                                        <a class="navigation__sub-nav-item-link"
+                                           href="/CCDA"
+                                           tabindex="-1"
+                                           >
+                                            California Commission on Disability Access
+                                        </a>
+                                    </li>
+                                    <li class="navigation__sub-nav-item" role="menuitem">
+                                        <a class="navigation__sub-nav-item-link"
+                                           href="/DSA"
+                                           tabindex="-1"
+                                           >
+                                            Division of the State Architect
+                                        </a>
+                                    </li>
+                                    <li class="navigation__sub-nav-item" role="menuitem">
+                                        <a class="navigation__sub-nav-item-link"
+                                           href="/FMD"
+                                           tabindex="-1"
+                                           >
+                                            Facilities Management Division
+                                        </a>
+                                    </li>
+                                    <li class="navigation__sub-nav-item" role="menuitem">
+                                        <a class="navigation__sub-nav-item-link"
+                                           href="/OAH"
+                                           tabindex="-1"
+                                           >
+                                            Office of Administrative Hearings
+                                        </a>
+                                    </li>
+                                    <li class="navigation__sub-nav-item" role="menuitem">
+                                        <a class="navigation__sub-nav-item-link"
+                                           href="/OAS"
+                                           tabindex="-1"
+                                           >
+                                            Office of Audit Services
+                                        </a>
+                                    </li>
+                                    <li class="navigation__sub-nav-item" role="menuitem">
+                                        <a class="navigation__sub-nav-item-link"
+                                           href="/OBAS"
+                                           tabindex="-1"
+                                           >
+                                            Office of Business and Acquisition Services
+                                        </a>
+                                    </li>
+                                    <li class="navigation__sub-nav-item" role="menuitem">
+                                        <a class="navigation__sub-nav-item-link"
+                                           href="/OFS"
+                                           tabindex="-1"
+                                           >
+                                            Office of Fiscal Services
+                                        </a>
+                                    </li>
+                                    <li class="navigation__sub-nav-item" role="menuitem">
+                                        <a class="navigation__sub-nav-item-link"
+                                           href="/OFAM"
+                                           tabindex="-1"
+                                           >
+                                            Office of Fleet and Asset Management
+                                        </a>
+                                    </li>
+                                    <li class="navigation__sub-nav-item" role="menuitem">
+                                        <a class="navigation__sub-nav-item-link"
+                                           href="/OHR"
+                                           tabindex="-1"
+                                           >
+                                            Office of Human Resources
+                                        </a>
+                                    </li>
+                                    <li class="navigation__sub-nav-item" role="menuitem">
+                                        <a class="navigation__sub-nav-item-link"
+                                           href="/OLS"
+                                           tabindex="-1"
+                                           >
+                                            Office of Legal Services
+                                        </a>
+                                    </li>
+                                    <li class="navigation__sub-nav-item" role="menuitem">
+                                        <a class="navigation__sub-nav-item-link"
+                                           href="/OPSC"
+                                           tabindex="-1"
+                                           >
+                                            Office of Public School Construction
+                                        </a>
+                                    </li>
+                                    <li class="navigation__sub-nav-item" role="menuitem">
+                                        <a class="navigation__sub-nav-item-link"
+                                           href="/ORIM"
+                                           tabindex="-1"
+                                           >
+                                            Office of Risk and Insurance Management
+                                        </a>
+                                    </li>
+                                    <li class="navigation__sub-nav-item" role="menuitem">
+                                        <a class="navigation__sub-nav-item-link"
+                                           href="/OSP"
+                                           tabindex="-1"
+                                           >
+                                            Office of State Publishing
+                                        </a>
+                                    </li>
+                                    <li class="navigation__sub-nav-item" role="menuitem">
+                                        <a class="navigation__sub-nav-item-link"
+                                           href="/OoS"
+                                           tabindex="-1"
+                                           >
+                                            Office of Sustainability
+                                        </a>
+                                    </li>
+                                    <li class="navigation__sub-nav-item" role="menuitem">
+                                        <a class="navigation__sub-nav-item-link"
+                                           href="/OTAS"
+                                           tabindex="-1"
+                                           >
+                                            Office of Training and Administrative Standards
+                                        </a>
+                                    </li>
+                                    <li class="navigation__sub-nav-item" role="menuitem">
+                                        <a class="navigation__sub-nav-item-link"
+                                           href="/PD"
+                                           tabindex="-1"
+                                           >
+                                            Procurement Division
+                                        </a>
+                                    </li>
+                                    <li class="navigation__sub-nav-item" role="menuitem">
+                                        <a class="navigation__sub-nav-item-link"
+                                           href="/RESD"
+                                           tabindex="-1"
+                                           >
+                                            Real Estate Services Division
+                                        </a>
+                                    </li>
+                            </ul>
+                        </li>
+                        <li class="navigation__item" role="menuitem">
+                            <button class="navigation__item-link"
+                                    type="button"
+                                    role="menuitem"
+                                    tabindex="0"
+                                    aria-controls="033543813F6B4CCBAD196EA91F5FCE30-sub-nav"
+                                    aria-haspopup="true"
+                                    aria-expanded="false"
+                                    aria-label="Resources">
+                                Resources
+                                <span class="navigation__sub-nav-toggle"></span>
+                                <span class="icon-plus"></span><span class="icon-minus"></span>
+                                <span class="sr-only">Sub Menu Toggle</span>
+                            </button>
+
+                            <ul id="033543813F6B4CCBAD196EA91F5FCE30-sub-nav" class="navigation__sub-nav" role="menu" aria-label="Resources">
+                                    <li class="navigation__sub-nav-item" role="menuitem">
+                                        <a class="navigation__sub-nav-item-link"
+                                           href="/Resources/E-Signature-Toolkit"
+                                           tabindex="-1"
+                                           >
+                                            E-Signature Toolkit
+                                        </a>
+                                    </li>
+                                    <li class="navigation__sub-nav-item" role="menuitem">
+                                        <a class="navigation__sub-nav-item-link"
+                                           href="/RESD/Projects/Page-Content/Projects-List-Folder/Executive-Order-N-06-19-Affordable-Housing-Development"
+                                           tabindex="-1"
+                                           >
+                                            Affordable Housing Development
+                                        </a>
+                                    </li>
+                                    <li class="navigation__sub-nav-item" role="menuitem">
+                                        <a class="navigation__sub-nav-item-link"
+                                           href="/Resources/Legislative-Reports"
+                                           tabindex="-1"
+                                           >
+                                            Legislative Reports
+                                        </a>
+                                    </li>
+                                    <li class="navigation__sub-nav-item" role="menuitem">
+                                        <a class="navigation__sub-nav-item-link"
+                                           href="/Resources/ManagementMemos"
+                                           tabindex="-1"
+                                           >
+                                            Management Memos
+                                        </a>
+                                    </li>
+                                    <li class="navigation__sub-nav-item" role="menuitem">
+                                        <a class="navigation__sub-nav-item-link"
+                                           href="/Resources/SAM"
+                                           tabindex="-1"
+                                           >
+                                            State Administrative Manual (SAM)
+                                        </a>
+                                    </li>
+                                    <li class="navigation__sub-nav-item" role="menuitem">
+                                        <a class="navigation__sub-nav-item-link"
+                                           href="/PD/Resources/Page-Content/Procurement-Division-Resources-List-Folder/State-Contracting-Manual"
+                                           tabindex="-1"
+                                           >
+                                            State Contracting Manual
+                                        </a>
+                                    </li>
+                                    <li class="navigation__sub-nav-item" role="menuitem">
+                                        <a class="navigation__sub-nav-item-link"
+                                           href="/Resources/Statewide-Forms"
+                                           tabindex="-1"
+                                           >
+                                            Statewide Forms Program
+                                        </a>
+                                    </li>
+                                    <li class="navigation__sub-nav-item" role="menuitem">
+                                        <a class="navigation__sub-nav-item-link"
+                                           href="/About/Strategic-Plan"
+                                           tabindex="-1"
+                                           >
+                                            Strategic Plan
+                                        </a>
+                                    </li>
+                            </ul>
+                        </li>
+                        <li class="navigation__item" role="menuitem">
+                            <a class="navigation__item-link"
+                               href="/Press-Releases"
+                               tabindex="0"
+                               >
+                                <span>Press Releases</span>
+                            </a>
+                        </li>
+                        <li class="navigation__item" role="menuitem">
+                            <a class="navigation__item-link"
+                               href="/OHR/Careers"
+                               tabindex="0"
+                               >
+                                <span>Careers</span>
+                            </a>
+                        </li>
+                        <li class="navigation__item" role="menuitem">
+                            <a class="navigation__item-link"
+                               href="/About"
+                               tabindex="0"
+                               >
+                                <span>About</span>
+                            </a>
+                        </li>
+                        <li class="navigation__item" role="menuitem">
+                            <a class="navigation__item-link"
+                               href="/Contact"
+                               tabindex="0"
+                               >
+                                <span>Contact</span>
+                            </a>
+                        </li>
+        </ul>
+    </nav>
+
+
+
+
+
+    <header class="global-header global-header--division">
+        
+            <div style="float: left; margin-top: 4px; margin-left: -6px;">
+                <a href="/">
+                    <img src="/assets/img/logo/DGS_Division_Logo.png?v=2" style="vertical-align: middle;" alt="California Department of General Services" />
+                </a>
+            </div>
+
+            <div class="global-header__division">
+<a href="https://www.dgs.ca.gov/OPSC">                                                        <span class="global-header__division-name">Office of Public School Construction</span>
+                </a>            </div>
+        
+
+
+
+
+<div class="site-search" >
+
+        <button id="site-search__toggle"
+                class="site-search__toggle button  "
+                type="button"
+                aria-controls="site-search__form7d4007a27420478994ca6e8de1449a37"
+                aria-haspopup="true"
+                
+                >
+            <span class="site-search__text sr-only">Site Search</span>
+                <span class="site-search__hamburger"><span class="site-search__hamburger-inner"></span></span>
+                            <span class="site-search__icon" aria-hidden="true"></span>
+                    </button>
+
+        
+            <span>
+                <label for="7d4007a27420478994ca6e8de1449a37">Search this site:</label>
+            </span>
+            <span>
+                
+            </span>
+
+            
+            <span class="site-search__submit">
+                
+
+
+
+
+    <button class="button "
+            type="submit"
+            name='Search'
+            value='Search'
+            
+            
+            
+            
+>
+        <span class="button__text ">Search</span>
+                    </button>
+
+            </span>
+            <button class="site-search__reset-search" aria-describedby="7d4007a27420478994ca6e8de1449a37" type="reset" style="display: none">Clear Search</button>
+        </form>
+
+</div>    </header>
+
+
+
+<!-- Navigation Main Navigation -->
+
+
+
+
+
+    <nav class="navigation navigation--main navigation--inverse" aria-label="Main Menu">
+
+        
+        <button id="navigation-main-toggle"
+                class="navigation__toggle "
+                type="button"
+                tabindex="0"
+                aria-controls="navigation__list-main"
+                aria-haspopup="true"
+                aria-expanded="false"
+                >
+                <span class="navigation__toggle-text"><span class="navigation__toggle-open">View All</span><span class="navigation__toggle-close">Close</span></span>
+                            <span class="navigation__toggle-hamburger"><span class="navigation__toggle-hamburger-inner"></span></span>
+                    </button>
+        <ul id="navigation__list-main" class="navigation__list" aria-labelledby="navigation-main-toggle" role="menubar" aria-orientation="horizontal" >
+                        <li class="navigation__item" role="menuitem">
+                            <a class="navigation__item-link"
+                               href="/"
+                               tabindex="0"
+                               >
+                                <span>DGS Home</span>
+                            </a>
+                        </li>
+                        <li class="navigation__item" role="menuitem">
+                            <a class="navigation__item-link"
+                               href="/OPSC"
+                               tabindex="0"
+                               >
+                                <span>Home</span>
+                            </a>
+                        </li>
+                        <li class="navigation__item" role="menuitem">
+                            <a class="navigation__item-link"
+                               href="/OPSC/Services"
+                               tabindex="0"
+                               >
+                                <span>Services</span>
+                            </a>
+                        </li>
+                        <li class="navigation__item" role="menuitem">
+                            <a class="navigation__item-link"
+                               href="/OPSC/Meetings"
+                               tabindex="0"
+                               >
+                                <span>Meetings</span>
+                            </a>
+                        </li>
+                        <li class="navigation__item" role="menuitem">
+                            <a class="navigation__item-link"
+                               href="/OPSC/Calendars"
+                               tabindex="0"
+                               >
+                                <span>Calendars</span>
+                            </a>
+                        </li>
+                        <li class="navigation__item" role="menuitem">
+                            <a class="navigation__item-link"
+                               href="/OPSC/Forms"
+                               tabindex="0"
+                               >
+                                <span>Forms</span>
+                            </a>
+                        </li>
+                        <li class="navigation__item" role="menuitem">
+                            <a class="navigation__item-link"
+                               href="/OPSC/Resources"
+                               tabindex="0"
+                               aria-current="page">
+                                <span>Resources</span>
+                            </a>
+                        </li>
+                        <li class="navigation__item" role="menuitem">
+                            <a class="navigation__item-link"
+                               href="/OPSC/News"
+                               tabindex="0"
+                               >
+                                <span>News</span>
+                            </a>
+                        </li>
+                        <li class="navigation__item" role="menuitem">
+                            <a class="navigation__item-link"
+                               href="/OPSC/About"
+                               tabindex="0"
+                               >
+                                <span>About</span>
+                            </a>
+                        </li>
+                        <li class="navigation__item" role="menuitem">
+                            <a class="navigation__item-link"
+                               href="/OPSC/Contact"
+                               tabindex="0"
+                               >
+                                <span>Contact</span>
+                            </a>
+                        </li>
+        </ul>
+    </nav>
+
+
+<div id="main-content" class="main-content">
+    
+
+
+
+    <div class="page-header " >
+        <div class="page-header-overlay"></div>
+            <div class="page-header-links">
+                
+
+
+        <nav name="bread-crumbhtml" class="breadcrumbs " aria-label="Breadcrumb">
+            <ol>
+                <li><a href="/">Home</a></li>
+                        <li><a href="https://www.dgs.ca.gov/OPSC">Office of Public School Construction</a></li>
+                        <li><a href="https://www.dgs.ca.gov/OPSC/Resources">Resources</a></li>
+                <li><a href="https://www.dgs.ca.gov/OPSC/Resources/Page-Content/Office-of-Public-School-Construction-Resources-List-Folder/Piggyback-Contracts-for-SAB-Administered-Programs" aria-current="page">Piggyback Contracts for SAB-Administered Programs</a></li>
+            </ol>
+        </nav>
+
+
+            </div>
+
+<h1 class="page-header-title">Piggyback Contracts for SAB-Administered Programs</h1>
+            <div class="page-header-lead">
+                <div class="lead"><p><span>Stakeholders can view the latest State Allocation Board (SAB) policies and procedures regarding the use of piggyback contracts on projects funded under SAB-Administered Programs.</span></p></div>
+
+            </div>
+
+    </div>
+
+
+
+
+
+
+
+    <main class="main-primary">
+        
+
+        <div class="rich-text">
+            <p><strong><span>School districts that use piggyback contracts for modular facilities are ineligible for state funding from State Allocation Board administered programs.</span></strong></p>
+<p>In 2006, Office of Public School Construction (OPSC) staff presented the Attorney General&rsquo;s (AG) Opinion 05-405 dated January 24, 2006 to the State Allocation Board (SAB), which concluded that school districts must competitively bid contracts to acquire modular school facilities for installation on a permanent foundation. At the direction of the SAB at the January and February 2006 meetings, staff provided numerous notices to ensure that school districts were aware that all contracts related to acquisition and installation of permanent modular facilities signed after January 25, 2006, must be competitively bid to receive funding consideration by the SAB.</p>
+<p>As a result of recent communications between staff and stakeholders, staff has learned that alternate interpretations of the AG opinion to acquire and install modular school facilities exist. On February 23, 2022, staff presented the current SAB members with a copy of the original Board reports and the AG&rsquo;s opinion, to remind all stakeholders of the Public Contract Code (PCC) requirements.</p>
+<p>The SAB requested that staff prepare a follow-up item to the report presented at the February 2022 meeting that discusses the following question:</p>
+<ul style="list-style-type: disc;">
+    <li><span>Should school districts be allowed to use piggyback contracts for modular school facilities?</span><span></span>&nbsp;</li>
+</ul>
+<p>At the June 22, 2022 SAB meeting, staff presented an item regarding piggyback contracts and PCC compliance relative to modular school facilities. After staff&rsquo;s presentation, discussion from the SAB members, and public comment, the SAB took the following action:</p>
+<ul>
+    <li>Provide a grace period for SAB-administered programs for projects with construction contracts signed on or within sixty calendar days (through August 21, 2022) of this Board action. Create a new process to begin after this grace period where Staff evaluates the contracts during the time of application processing and prior to fund release to ensure no piggyback contracts have been used for modular facilities.</li>
+</ul>
+<p>With this action, staff would:</p>
+<ul>
+    <li><span>Continue to process and present applications that signed piggyback contracts prior to the conclusion of the grace period.</span></li>
+    <li><span>Notify all District Superintendents and District Representatives on file with OPSC, as well as all stakeholders on OPSC&rsquo;s master email subscription list via email that consistent with the PCC and the AG Opinion, modular school facilities must be competitively bid.</span></li>
+    <li><span>Create this webpage to advise school districts of the Public Contract Code requirements and its applicability to state funding.</span></li>
+    <li><span>Establish a specific process during application processing and/or in advance of fund release for thoroughly reviewing contracts to ensure that funds are not released for projects that use piggyback contracts for modular school facilities.</span></li>
+    <li><span>For any contracts entered into after fund release (after OPSC&rsquo;s review), staff would work with the State Controller&rsquo;s Office to amend the K-12 Audit Guide for Appendices B and C, to ensure that as part of the project audit, and the K-12 local auditor would review the contracts for compliance.</span></li>
+</ul>
+<p><span>&nbsp;</span></p>
+<p><span><strong><span style="text-decoration: underline;">Definition of a Portable Classroom</span></strong></span></p>
+<p><span>For purposes of the School Facility Program and the California Preschool, Transitional Kindergarten and Full-Day Kindergarten Facilities Grant Program, please refer to Education Code (EC) Sections 17070.15(m) and 17375(f)(3) for the definition of a portable classroom.</span></p>
+<p style="margin-left: 40px;"><span><em>EC Section 17070.15(m) "Portable classroom" means a classroom building of one or more stories that is designed and constructed to be relocatable and transportable over public streets, and with respect to a single story portable classroom, is designed and constructed for relocation without the separation of the roof or floor from the building and when measured at the most exterior walls, has a floor area not in excess of 2,000 square feet.</em></span></p>
+<p style="margin-left: 40px;"><span><em>EC Section 17375(f)(3) "Portable classroom" means a classroom building of one or more stories that is designed and constructed to be relocatable and transportable over public streets, and for a single-story portable classroom, is designed and constructed for relocation without the separation of the roof or floor from the building and when measured at the most exterior walls, has a floor area that does not exceed 2,000 square feet.</em></span></p>
+<p><span>&nbsp;</span></p>
+<p><strong><span style="text-decoration: underline;">Application Intake</span></strong></p>
+<p><span>Beginning August 21, 2022, upon submittal of a new <em>Application for Funding</em> for any SAB-administered program, OPSC&rsquo;s Plan Verification Team will review the Division of the State Architect (DSA) approved plans to determine if the project includes modular facilities.</span></p>
+<p>If not already submitted, staff will request a copy of existing bid documents and construction contracts for the project as part of the application intake process. If construction contracts have not yet been entered into, the school district must provide a written statement to staff acknowledging that they have not yet signed contracts and that modular facilities cannot be procured via piggyback contract in order to continue processing the application.</p>
+<p>OPSC will review the bid documents and contracts to verify if piggyback contracts for modular facilities were entered into on or prior to August 21, 2022. If it is determined that the piggyback contracts are after August 21, 2022, the funding application will be returned to the school district and the application will not be assigned an &ldquo;Application Received Date&rdquo;.</p>
+<p>If the plans include modular facilities, OPSC&rsquo;s confirmation letter indicating the application has been received and determined to be a complete application will include a reminder that piggyback contracts for modular facilities are not eligible for funding if the contracts are entered into after August 21, 2022.</p>
+<p>&nbsp;</p>
+<p><strong><span style="text-decoration: underline;">Application Processing</span></strong></p>
+<p><span>Beginning August 21, 2022, OPSC&rsquo;s Plan Verification Team, will review the Division of the State Architect (DSA) approved plans to determine if the project includes modular facilities.</span></p>
+<p>If the plans include modular facilities, OPSC&rsquo;s 15/4-day letters will indicate that the application is being processed and determined to have modular facilities. The letter will include a reminder that piggyback contracts for modular facilities are not eligible for funding if the contracts were entered into after August 21, 2022.</p>
+<p>If not already submitted, staff will also request a copy of existing bid documents and construction contracts for the project as part of the application review process. If construction contracts have not yet been entered into, the school district must provide a written statement to staff acknowledging that they have not yet signed contracts and that modular facilities cannot be procured via piggyback contract in order to continue processing the application.</p>
+<p>OPSC will review the contracts to verify if piggyback contracts for modular facilities were entered into on or prior to August 21, 2022. If it is determined that the piggyback contracts are after August 21, 2022, the funding application will be returned to the school district and the application will considered &ldquo;Revoked&rdquo; by OPSC.</p>
+<p>&nbsp;</p>
+<p><strong><span style="text-decoration: underline;">Fund Release Processing</span></strong></p>
+<p><span>Beginning August 21, 2022, if not already submitted, school districts will be required to submit copies of the bid documents and the construction contracts for the project in order for the <em>Fund Release Authorization</em> (Form SAB 50-05) to be considered valid. Failure to submit copies of construction contracts will result in staff returning the unprocessed Form SAB 50-05 to the school district.</span></p>
+<p>OPSC will review the contracts to verify if piggyback contracts for modular facilities were entered into on or prior to August 21, 2022. If it is determined that the piggyback contracts are after August 21, 2022, the Form SAB 50-05 will be returned to the school district and the application will be presented to the next available SAB meeting for recission.</p>
+<p>&nbsp;</p>
+<p><strong><span style="text-decoration: underline;">K-12 Audit</span></strong></p>
+<p><span>Beginning August 21, 2022, if not already submitted, school districts will be required to submit copies of the construction contracts for the project.</span></p>
+<p>The school district&rsquo;s K-12 Auditor will review the bid documents and construction contracts to verify if piggyback contracts for modular facilities were entered into on or prior to August 21, 2022. If it is determined that the piggyback contracts are after August 21, 2022, the auditor will document the finding and recommend recission of the project or a reduction of funding for the project, as applicable.</p>
+<p>&nbsp;</p>
+<p><strong><span style="text-decoration: underline;">Policy Meetings</span></strong></p>
+<p><strong>OPSC Notification to School Districts, July 5, 2022</strong></p>
+<ul style="list-style-type: disc;">
+    <li><span><a href="/-/media/Divisions/OPSC/Resources/Piggybank-Contracts/Piggyback-Contract-Email-Blast-July-5-2022FINAL-ADA.pdf">Letter</a> (PDF)</span></li>
+</ul>
+<p><span></span><strong>State Allocation Board, June 22, 2022</strong></p>
+<ul style="list-style-type: disc;">
+    <li><span><a href="/-/media/Divisions/OPSC/Agenda-Items/2022/06-June/June_22_2022_SAB_Agenda_1.pdf">SAB Agenda</a> (PDF)</span></li>
+    <li><span><a href="/-/media/Divisions/OPSC/Resources/Piggybank-Contracts/06222022SAB-Meeting-Transcript-ADA.pdf">Transcript</a></span></li>
+    <li><span><a href="https://youtu.be/_mnSHjGub_I">Webcast</a></span></li>
+</ul>
+<p><span></span><strong>State Allocation Board, February 23, 2022</strong></p>
+<ul>
+    <li><span><a href="/-/media/Divisions/OPSC/Agenda-Items/2022/02-February/FINALFebruary232022Agenda-ADA.pdf">SAB Agenda</a> (PDF)</span></li>
+    <li><span><a href="/-/media/Divisions/OPSC/Resources/Piggybank-Contracts/02232022SAB-Meeting-Transcript-ADA.pdf">Transcript</a></span></li>
+    <li><span><a href="https://www.youtube.com/watch?v=QqMesQ-O6uc">Webcast</a></span></li>
+</ul>
+<p><span></span><strong>OPSC Advisory Actions Newsletter, April 26, 2006</strong></p>
+<ul style="list-style-type: disc;">
+    <li><span><a href="/-/media/Divisions/OPSC/Resources/Piggybank-Contracts/OPSC-Advisory-Action-Newsletter--February-2006-ADA.pdf">Newsletter</a> (PDF)</span></li>
+</ul>
+<p><span></span><strong>State Allocation Board, February 22, 2006</strong></p>
+<ul style="list-style-type: disc;">
+    <li><span><a href="/-/media/Divisions/OPSC/Resources/Piggybank-Contracts/SAB-Agenda-Item-Piggyback-Contracts-2222006-ADA.pdf">SAB Agenda</a> (PDF)</span></li>
+    <li><span><a href="/-/media/Divisions/OPSC/Resources/Piggybank-Contracts/SAB-Meeting--02222006--Consent-Special-Transcript-ADA.pdf">Transcript</a></span></li>
+</ul>
+<p><span></span><strong>OPSC Notification to School District, February 8, 2006</strong></p>
+<ul style="list-style-type: disc;">
+    <li><span><a href="/-/media/Divisions/OPSC/Resources/Piggybank-Contracts/OPSC-Notice-Letter-to-Districts--Piggyback-Contracts-282006-ADA.pdf">Letter</a> (PDF)</span></li>
+</ul>
+<p><strong>State Allocation Board, January 25, 2006</strong></p>
+<ul style="list-style-type: disc;">
+    <li><span><a href="/-/media/Divisions/OPSC/Resources/Piggybank-Contracts/SAB-Meeting--01262006--EO-Statement-Transcript-ADA.pdf">EO Statement Transcript</a> (PDF)</span></li>
+</ul>
+<p><span></span><strong>Attorney General Opinion 05-405, January 24, 2006</strong></p>
+<ul style="list-style-type: disc;">
+    <li><span><a href="https://oag.ca.gov/system/files/opinions/pdfs/05-405.pdf">Link</a></span></li>
+</ul>
+<p><span></span><strong>OPSC Advisory Actions Newsletter, January 26 and February 23, 2005</strong></p>
+<ul>
+    <li><span><a>Newsletter</a> (PDF)</span></li>
+</ul>
+<p><span></span><strong>State Allocation Board, February 23, 2005</strong></p>
+<ul>
+    <li><span><a href="/-/media/Divisions/OPSC/Resources/Piggybank-Contracts/SAB-Agenda-Item--Piggyback-Bids--02232005-ADA.pdf">SAB Agenda</a> (PDF)</span></li>
+    <li><span><a href="/-/media/Divisions/OPSC/Resources/Piggybank-Contracts/02232005SAB-Transcript-ADA.pdf">Transcript</a></span></li>
+</ul>
+<p><span><strong>State Allocation Board, December 8, 2004</strong></span></p>
+<ul>
+    <li><span><a href="/-/media/Divisions/OPSC/Resources/Piggybank-Contracts/SAB-Agenda-Item-Piggyback-Contracts-1282004-ADA.pdf">SAB Agenda</a> (PDF)</span></li>
+    <li><span><a href="/-/media/Divisions/OPSC/Resources/Piggybank-Contracts/December-8-2004-SAB-Meeting--Piggyback-Transcripts-ADA.pdf">Transcript</a></span></li>
+</ul>
+        </div>
+
+        
+    </main>
+
+        <div class="main-secondary">
+            
+
+
+        <div class="panel " >
+                <div class="panel-heading">
+                    <h2 class="panel-title">Contact</h2>
+                </div>
+            <div class="panel-body">
+
+                <div class="rich-text" >
+                    <strong>Office of Public School Construction</strong><br />
+                        <p>
+Department of General Services<br>
+                                                    </p>
+                    707 3rd Street - Third Floor
+                    
+                    <br>West Sacramento, CA 95605
+                    <br><p>Phone: (916) 376-1771</p>
+<p>E-mail:&nbsp;<a href="mailto:opsccommunications@dgs.ca.gov">opsccommunications@dgs.ca.gov</a></p>
+                </div>
+            </div>
+
+        </div>
+
+        </div>
+</div>
+
+
+
+        
+        
+
+
+<footer class="footer" role="contentinfo">
+    <div class="footer-links">
+        <ul class="footer-links-list">
+            <li><a href="#skip-to-content">Back to Top</a></li>
+                <li><a href="/Configuration/Footer-Utility-Links/Accessibility/Accessibility">Accessibility</a></li>
+                <li><a href="/Certification">Certification</a></li>
+                <li><a href="/Employee-Corner">Employee Corner</a></li>
+                <li><a href="/Privacy">Privacy Policy Statement</a></li>
+        </ul>
+    </div>
+    <div class="footer-social">
+        
+
+
+        <div class="social-connect social-connect--standout">
+            
+                <ul class="social-connect-body">
+                        <li><a href="https://www.facebook.com/CalDGS/?ref=settings"><span class="social-connect-icon icon-facebook" aria-hidden="true"></span><span class="social-connect-label">Facebook</span></a></li>
+                        <li><a href="https://x.com/califdgs?lang=en"><span class="social-connect-icon icon-twitter-x" aria-hidden="true"></span><span class="social-connect-label">X</span></a></li>
+                        <li><a href="https://www.youtube.com/user/CalifDGS"><span class="social-connect-icon icon-youtube" aria-hidden="true"></span><span class="social-connect-label">YouTube</span></a></li>
+                        <li><a href="https://www.instagram.com/dgscalif/?hl=en"><span class="social-connect-icon icon-instagram" aria-hidden="true"></span><span class="social-connect-label">Instagram</span></a></li>
+                        <li><a href="https://www.linkedin.com/company/cadgs"><span class="social-connect-icon icon-linkedin" aria-hidden="true"></span><span class="social-connect-label">LinkedIn</span></a></li>
+                </ul>
+        </div>
+
+    </div>
+    <div class="footer-copyright">Copyright &#169; 2018 State of California</div>
+</footer>
+
+
+        <!-- CDT emergency alerts : Start -->
+        
+        <!-- CDT emergency alerts : End -->
+        <!-- Google Tag Manager -->
+        
+        <!-- End Google Tag Manager -->
+        <!-- Google Tag Manager (noscript) -->
+        <noscript>
+            </iframe>
+        </noscript>
+        <!-- End Google Tag Manager (noscript) -->
+
+        
+        
+        
+        
+
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+
+        
+
+        
+        <!-- Your Script -->
+        
+
+            
+            
+
+        
+
+        <!-- Google Analytics -->
+        <!-- Uncomment out the following portion when it's in production -->
+        
+        <!-- Global site tag (gtag.js) - Google Analytics -->
+        
+        
+
+        
+        
+        
+
+        
+
+        <!-- Hiddenfield holding department id-->
+        
+            
+        
+
+    </body>
+</html>

@@ -1,0 +1,1246 @@
+ <!DOCTYPE html> <html lang="en"> <head> <meta charset="utf-8" /> <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no"> <title>
+	Food Services Cooperative
+</title> <link href="/ResourcePackages/Bootstrap5/assets/dist/css/main.min.css?package=PinPoint" rel="stylesheet" type="text/css" /> <link href="/ResourcePackages/Envise/MVC/Styles/EnviseMain.4.css" rel="stylesheet" type="text/css" />  <link rel="stylesheet" href="https://unpkg.com/@progress/kendo-theme-bootstrap/dist/all.css" /> <meta property="og:title" content="Food Services Cooperative" /><meta property="og:url" content="https://casb.org/food-services-cooperative" /><meta property="og:type" content="website" /><meta property="og:site_name" content="CASB" /><style type="text/css" media="all">@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,700;1,400&family=Montserrat:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap');
+ 
+ 
+/* ======================================================
+   CASB BRAND TOKENS — 2026
+====================================================== */
+:root {
+  --casb-green:      #163313;
+  --casb-green-mid:  #435B41;
+  --casb-parchment:  #F2E6D7;
+  --casb-off-white:  #EFE9E4;
+  --casb-white:      #FFFFFF;
+  --casb-orange:     #EA651B;
+  --casb-amber:      #EEA43A;
+  --casb-border:     #D4C9BC;
+  --casb-text:       #1A1A1A;
+}
+ 
+ 
+/* ======================================================
+   CORE TYPOGRAPHY
+====================================================== */
+ 
+body {
+  font-family: 'Montserrat', Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.7;
+  color: var(--casb-text);
+}
+ 
+h1 {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 2rem;
+  font-weight: 700;
+  color: var(--casb-green);
+  margin-bottom: .75em;
+  letter-spacing: -0.02em;
+}
+ 
+h2 {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 30px;
+  font-weight: 700;
+  color: var(--casb-green);
+  margin-bottom: .5em;
+  letter-spacing: -0.015em;
+}
+ 
+h3 {
+  font-family: 'Montserrat', Arial, sans-serif;
+  font-size: 24px;
+  text-transform: uppercase;
+  color: var(--casb-green);
+  font-weight: 600;
+  letter-spacing: 0.02em;
+}
+ 
+.accountsDropdown {
+  color: var(--casb-text);
+}
+ 
+.align-right {
+  text-align: right;
+}
+
+/* ======================================================
+   LINKS
+====================================================== */
+a {
+  color: var(--casb-green);
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.15s;
+}
+
+a:hover {
+  color: var(--casb-orange);
+  text-decoration: none;
+}
+
+/* ======================================================
+   PAGE CONTENT PADDING
+====================================================== */
+.remove-padding {
+  padding-left: 32px;
+  padding-right: 32px;
+}
+
+.sf_colsIn.col-lg-12.remove-padding {
+  max-width: 1200px;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 32px;
+  padding-right: 32px;
+  box-sizing: border-box;
+}
+
+@media (max-width: 768px) {
+  .remove-padding,
+  .sf_colsIn.col-lg-12.remove-padding {
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+}
+
+/* ======================================================
+   HERO
+====================================================== */
+#featured-content {
+  background: var(--casb-green) url(/assets/site/hero.jpg) center top no-repeat;
+  background-size: cover;
+  position: relative;
+}
+
+#featured-content h3,
+#featured-content p {
+  color: var(--casb-parchment);
+}
+
+#featured-content .color-overlay {
+  background: rgba(22, 51, 19, 0.55);
+}
+
+/* ======================================================
+   NAVBAR
+====================================================== */
+.navbar {
+  background-color: var(--casb-green);
+  justify-content: flex-end;
+  padding: 0 16px; 
+  font-size: 17px; 
+  letter-spacing: -0.02em;
+}
+
+/* Cancel remove-padding inside navbar so it doesn't get indented */
+.new-header-content-2.remove-padding {
+  padding-left: 0;
+  padding-right: 0;
+}
+
+.navbar * {
+  color: var(--casb-white) !important;
+}
+
+.nav-item {
+  padding: .5em 1em; !important; 
+}
+
+.nav-item:hover {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.nav-item:hover > a {
+  color: var(--casb-orange) !important;
+}
+
+/* Logo */
+.navbar-brand img,
+.new-header-content-2 img {
+  height: 56px;
+  width: auto;
+  padding: 6px 0 6px 8px;
+}
+
+/* Login button */
+.new-header-content-2 a[href*="login"],
+.new-header-content-2 a[href*="Login"],
+.navbar a[href*="login"],
+.navbar a[href*="Login"] {
+  background-color: var(--casb-orange) !important;
+  color: var(--casb-white) !important;
+  font-size: 14px !important;
+  font-weight: 600 !important;
+  letter-spacing: 0.05em !important;
+  text-transform: uppercase !important;
+  padding: 9px 18px !important;
+  border-radius: 4px !important;
+  transition: background-color 0.2s !important;
+}
+
+.new-header-content-2 a[href*="login"]:hover,
+.navbar a[href*="login"]:hover {
+  background-color: #C4530F !important;
+}
+
+/* ======================================================
+   DROPDOWN MENU
+====================================================== */
+.dropdown-menu {
+  background-color: var(--casb-white);
+  border: none;
+  border-top: 3px solid var(--casb-orange);
+  border-radius: 0 0 6px 6px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+  margin-top: 0;
+  padding: 6px 0;
+}
+
+.dropdown-item {
+  font-family: 'Montserrat', Arial, sans-serif;
+  font-size: 14px;
+  font-weight: 400;
+  color: var(--casb-green) !important;
+  background-color: transparent;
+  padding: 10px 20px;
+  white-space: nowrap;
+  transition: background-color 0.15s, color 0.15s;
+}
+
+.dropdown-item:hover,
+.dropdown-item.active {
+  background-color: rgba(22, 51, 19, 0.06);
+  color: var(--casb-orange) !important;
+}
+
+ul.navbar-nav li.nav-item:first-of-type {
+  display: block;
+}
+
+.navbar-toggler-icon {
+  filter: invert(1);
+}
+
+/* ======================================================
+   FOOTER
+====================================================== */
+.footer-content-2 {
+  padding: 40px 32px 32px;
+  background-color: var(--casb-green);
+  color: #ffffff;
+  font-size: 14px;
+  margin-top: 0;
+}
+
+/* Cancel remove-padding inside footer */
+.footer-content-2.remove-padding,
+#Contentplaceholder1_T9D92DB26037_Col00.remove-padding {
+  padding-left: 32px;
+  padding-right: 32px;
+}
+
+.footer-content-2 .navbar {
+  width: 100%;
+  justify-content: center;
+}
+
+.footer-content-2 #navbar-1 {
+  justify-content: center;
+}
+
+/* Footer headings */
+.footer-content-2 h3,
+.footer-content-2 h4,
+.footer-content-2 h5,
+.footer-content-2 strong {
+  font-size: 11px !important;
+  font-weight: 700 !important;
+  letter-spacing: 0.12em !important;
+  text-transform: uppercase !important;
+  color: var(--casb-white) !important;
+  margin-bottom: 10px !important;
+}
+
+/* Footer links */
+.footer-content-2 a {
+  color: rgba(242, 230, 215, 0.75);
+  font-weight: 400;
+  display: inline;
+  padding: 2px 0;
+  line-height: 1.5;
+  transition: color 0.15s;
+}
+.footer-content-2 a:hover {
+  color: var(--casb-orange);
+}
+
+/* Footer body text */
+.footer-content-2 p,
+.footer-content-2 address {
+  font-size: 14px;
+  line-height: 1.6;
+  color: var(--casb-white);
+  font-style: normal;
+}
+
+/* Footer lists */
+.footer-content-2 ul {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 12px 0;
+}
+
+.footer-content-2 li {
+  padding: 1px 0;
+  margin: 0;
+  line-height: 1.5;
+}
+
+/* Footer logo */
+.footer-content-2 img {
+  height: 18px;
+  width: auto;
+  opacity: 1;
+  margin-bottom: 16px;
+}
+
+/* MY CASB LOGIN button in footer */
+.footer-content-2 a[href*="login"],
+.footer-content-2 a[href*="Login"],
+#Contentplaceholder1_T9D92DB26037_Col00 a[href*="login"],
+#Contentplaceholder1_T9D92DB26037_Col00 a[href*="Login"] {
+  display: inline-block !important;
+  background-color: var(--casb-orange) !important;
+  color: var(--casb-white) !important;
+  font-weight: 600 !important;
+  font-size: 13px !important;
+  letter-spacing: 0.05em !important;
+  text-transform: uppercase !important;
+  padding: 10px 20px !important;
+  border-radius: 4px !important;
+  border: none !important;
+  line-height: normal !important;
+  transition: background-color 0.2s !important;
+}
+
+.footer-content-2 a[href*="login"]:hover,
+#Contentplaceholder1_T9D92DB26037_Col00 a[href*="login"]:hover {
+  background-color: #C4530F !important;
+  color: var(--casb-white) !important;
+}
+
+/* Back to top */
+#RTT {
+  color: rgba(242, 230, 215, 0.75);
+  text-decoration: none;
+  float: right;
+  clear: right;
+}
+
+#RTT span {
+  font-size: 16px;
+  position: relative;
+  top: 3px;
+  left: 1px;
+}
+
+/* ======================================================
+   ✅ NAVIGATION HOVER DROPDOWNS (WITH POLISH)
+====================================================== */
+@media (min-width: 768px) {
+
+  /* Ensure dropdown positions correctly */
+  .nav-item {
+    position: relative;
+    padding: 0.5em 1em;
+  }
+
+  /* Base hidden state */
+  .nav-item > .dropdown-menu {
+    display: block;
+    opacity: 0;
+    visibility: hidden;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    min-width: 220px;
+    border-radius: 6px;
+    transition: opacity 0.15s ease, visibility 0.15s ease;
+    z-index: 1000;
+  }
+
+  /* Show on hover */
+  .nav-item:hover > .dropdown-menu {
+    opacity: 1;
+    visibility: visible;
+  }
+
+  /* Prevent wrap and flicker */
+  .dropdown-item {
+    white-space: nowrap;
+    border-radius: 0;
+  }
+
+  /* Desktop only — hide hamburger behavior */
+  .navbar-toggler {
+    display: none;
+  }
+
+  /* Soften first & last items */
+  .dropdown-menu .dropdown-item:first-child {
+    border-top-left-radius: 6px;
+    border-top-right-radius: 6px;
+  }
+
+  .dropdown-menu .dropdown-item:last-child {
+    border-bottom-left-radius: 6px;
+    border-bottom-right-radius: 6px;
+  }
+
+}
+
+/* ======================================================
+   ICON FONT
+====================================================== */
+@font-face {
+  font-family: 'icomoon';
+  src: url('https://cdn.icomoon.io/2584/MCFrontEnd/icomoon.eot?p279bq');
+  src:
+    url('https://cdn.icomoon.io/2584/MCFrontEnd/icomoon.eot?p279bq#iefix') format('embedded-opentype'),
+    url('https://cdn.icomoon.io/2584/MCFrontEnd/icomoon.woff2?p279bq') format('woff2'),
+    url('https://cdn.icomoon.io/2584/MCFrontEnd/icomoon.ttf?p279bq') format('truetype'),
+    url('https://cdn.icomoon.io/2584/MCFrontEnd/icomoon.woff?p279bq') format('woff'),
+    url('https://cdn.icomoon.io/2584/MCFrontEnd/icomoon.svg?p279bq#icomoon') format('svg');
+  font-weight: normal;
+  font-style: normal;
+}
+
+[class^="icon-"],
+[class*=" icon-"] {
+  font-family: 'icomoon' !important;
+  font-style: normal;
+  font-weight: normal;
+  line-height: 1;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+/* ======================================================
+   SOCIAL NETWORK MENU
+====================================================== */
+.socnets {
+  overflow: hidden;
+  float: left;
+  font-size: 16px;
+}
+
+.socnets ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.socnets li {
+  margin-left: .25em;
+  float: left;
+}
+
+.socnets li:first-child {
+  margin-left: 0;
+}
+
+.socnets a {
+  font-size: 1em;
+  width: 2em;
+  height: 2em;
+  line-height: 2em;
+  padding: .5em;
+  border-radius: 50%;
+  display: block;
+  color: var(--casb-green);
+  background: var(--casb-white);
+  transition: 0.2s;
+  text-decoration: none;
+  font-weight: 400;
+}
+
+.socnets a span {
+  width: 1em;
+  height: 1em;
+  display: block;
+  overflow: hidden;
+  text-transform: lowercase;
+}
+
+.socnets a span:before {
+  display: block;
+  width: 1em;
+  height: 1em;
+}
+
+.socnets a:hover {
+  background: var(--casb-green-mid);
+  color: var(--casb-white);
+}
+
+.socnets .rounded-sq a {
+  border-radius: 3px;
+}
+
+/* ======================================================
+   ICON GLYPHS
+====================================================== */
+.icon-facebook:before   { content: "\e498"; }
+.icon-twitter:before    { content: "\e49d"; }
+.icon-instagram:before  { content: "\e49c"; }
+.icon-youtube:before    { content: "\e4a3"; }
+.icon-vimeo:before      { content: "\e4a5"; }
+.icon-flickr:before     { content: "\e4a9"; }
+.icon-wordpress:before  { content: "\e4bd"; }
+.icon-linkedin:before   { content: "\e4cf"; }
+.icon-linkedin2:before  { content: "\e600"; }
+.icon-pinterest:before  { content: "\e601"; }
+.icon-googleplus:before { content: "\e493"; }
+.icon-feed:before       { content: "\e4a0"; }
+
+/* ======================================================
+   RICH TEXT EDITOR CALLOUT STYLES
+====================================================== */
+.editor-warning {
+  background: #fff4e5;
+  border-left: 5px solid #f5a623;
+  padding: 12px 16px;
+  margin: 16px 0;
+  font-weight: 600;
+  color: #7a4a00;
+}
+
+.editor-info {
+  background: #eef7ff;
+  border-left: 5px solid #2f80ed;
+  padding: 12px 16px;
+  margin: 16px 0;
+  color: #1c4f91;
+}
+
+.editor-success {
+  background: #edf8f0;
+  border-left: 5px solid #27ae60;
+  padding: 12px 16px;
+  margin: 16px 0;
+  color: #1e6b3f;
+}
+
+/* editor-styles*/
+
+/* Forest Green */
+.bg-forest-green {
+    background-color: #163313;
+    color: #FFFFFF;
+    padding: 0.15em 0.3em;
+    display: inline-block;
+}
+
+/* Burnt Orange */
+.bg-burnt-orange {
+    background-color: #EA651B;
+    color: #FFFFFF;
+    padding: 0.15em 0.3em;
+    display: inline-block;
+}
+
+/* Parchment */
+.bg-parchment {
+    background-color: #F2E0D7;
+    color: #163313;
+    padding: 0.15em 0.3em;
+    display: inline-block;
+}
+
+/* Off-White */
+.bg-off-white {
+    background-color: #EFE9E4;
+    color: #163313;
+    padding: 0.15em 0.3em;
+    display: inline-block;
+}
+
+/* White */
+.bg-white {
+    background-color: #FFFFFF;
+    color: #163313;
+    padding: 0.15em 0.3em;
+    display: inline-block;
+}
+
+.hero-split {
+    display: flex;
+    align-items: stretch;
+    width: 100%;
+}
+
+.hero-text {
+    flex: 1;
+    background: #163313; /* green */
+    color: white;
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.hero-image {
+  height: 500px !important;
+  min-height: 500px !important;
+  overflow: hidden;
+  background-size: cover !important;
+  background-position: center center !important;
+}
+
+.hero-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.convention-hero {
+    display: flex;
+    width: 100%;
+    min-height: 650px;
+    overflow: hidden;
+    align-items: stretch;
+}
+
+.convention-content {
+    width: 50%;
+    background: #163313;
+    color: white;
+    padding: 70px 60px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.convention-image {
+    width: 50%;
+    min-height: 650px
+}
+
+.convention-image img {
+  width: 100% !important;
+  height: 100% !important;
+  min-height: 650px;
+  object-fit: cover !important;
+  display: block;
+} 
+
+/* Orange top text */
+.convention-content .eyebrow {
+    color: #ea651b;
+    font-size: 18px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    margin-bottom: 60px;
+}
+
+/* Large serif heading */
+.convention-content h1 {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 76px;
+    line-height: 1.05;
+    font-weight: 400;
+    margin-bottom: 60px;
+    color: white;
+}
+
+/* White subheading */
+.convention-content h3 {
+    font-size: 28px;
+    font-weight: 700;
+    margin-bottom: 25px;
+    color: white;
+}
+
+/* Body text */
+.convention-content p {
+    font-size: 24px;
+    line-height: 1.6;
+    max-width: 700px;
+    color: white;
+}
+
+/* Mobile */
+@media (max-width: 991px) {
+
+    .convention-hero {
+        flex-direction: column;
+    }
+
+    .convention-content,
+    .convention-image {
+        width: 100%;
+    }
+
+    .convention-content {
+        padding: 50px 30px;
+    }
+
+    .convention-content h1 {
+        font-size: 48px;
+    }
+
+    .convention-content p {
+        font-size: 20px;
+    }
+}
+
+
+/* =================================
+   EDITOR CALLOUT ICONS (ICOMOON)
+================================= */
+.editor-warning::before,
+.editor-info::before,
+.editor-success::before {
+  font-family: 'icomoon';
+  left: 16px;
+  top: 16px;
+  line-height: 1;
+  padding-right: 10px;
+}
+
+.editor-warning::before {
+  content: "\e1d5";
+  font-family: 'icomoon';
+}
+
+.editor-info::before {
+  content: "\e4a0";
+  color: #2f80ed;
+}
+
+.editor-success::before {
+  content: "\e3b0";
+  color: #27ae60;
+}
+
+.editor-section-blue-gradient {
+  background-image: linear-gradient(90deg, #006f97 0%, #07b6c3 100%);
+}
+
+.editor-section-orange-gradient {
+  background-image: linear-gradient(90deg, #C56B37 0%, #C9C7C7 100%);
+}
+
+.editor-section-gray-gradient {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 60px 20px;
+  background: linear-gradient(135deg, #f8f9fa, #e9ecef);
+  font-family: 'Georgia', serif;
+  color: #343a40;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  animation: fadeIn 1.2s ease-out;
+}
+/* Footer content links only — not navbar */
+.footer-content-2 li:not(.nav-item) {
+  padding: 1px 0 !important;
+  margin: 0 !important;
+  line-height: 1.5 !important;
+}
+
+/* Restore navbar link padding */
+.navbar .nav-link {
+  padding: 0.5em 1em !important;
+}
+/* ======================================================
+   CASB CARD STYLE
+   Targets Sitefinity's built-in Card widget.
+   White background, Forest Green top border.
+====================================================== */
+
+.card {
+  background-color: #ffffff;
+  border: none;
+  border-top: 3px solid #163313;
+  border-radius: 0 0 4px 4px;
+  box-shadow: 0 2px 8px rgba(22, 51, 19, 0.08);
+}
+
+.card-body {
+  padding: 1.5rem;
+}
+
+.card-title {
+  font-family: 'Montserrat', Arial, sans-serif;
+  font-size: 1rem;
+  font-weight: 700;
+  color: #163313;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-bottom: 0.75rem;
+}
+
+.card-text {
+  font-family: 'Montserrat', Arial, sans-serif;
+  font-size: 0.9375rem;
+  color: #444444;
+  line-height: 1.6;
+}
+
+/* Cards inside parchment sections */
+.section-parchment .card {
+  box-shadow: 0 2px 8px rgba(22, 51, 19, 0.12);
+}
+/* Card widget button — override Bootstrap blue with CASB Orange */
+.card .btn-primary,
+.card a.btn-primary {
+  background-color: var(--casb-green) !important;
+  border-color: var(--casb-green) !important;
+  color: #ffffff !important;
+  font-family: 'Montserrat', Arial, sans-serif;
+  font-weight: 600;
+  font-size: 0.875rem;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  border-radius: 4px;
+  transition: background-color 0.2s;
+}
+
+.card .btn-primary:hover,
+.card a.btn-primary:hover {
+  background-color: var(--casb-green-mid) !important;
+  border-color: var(--casb-green-mid) !important;
+  color: #ffffff !important;
+}
+
+.casb-card .btn-primary {
+  background-color: var(--casb-green) !important;
+  border-color: var(--casb-green) !important;
+}
+
+.card {
+  margin-bottom: 1.5rem;
+}
+
+.sf_colsIn .card {
+  height: 100%;
+}
+/* ======================================================
+   SECTION FOREST
+   Add class "section-forest" to any Container
+====================================================== */
+.section-forest {
+  background-color: #163313 !important;
+  color: #ffffff;
+  padding-left: 40px !important;
+  padding-right: 40px !important;
+  box-sizing: border-box !important;
+}
+.section-forest h1,
+.section-forest h2,
+.section-forest h3,
+.section-forest h4,
+.section-forest h5,
+.section-forest h6 {
+  color: #ffffff !important;
+}
+.section-forest p,
+.section-forest li {
+  color: rgba(255, 255, 255, 0.88);
+}
+.section-forest a,
+.section-forest a:visited {
+  color: rgba(255, 255, 255, 0.85) !important;
+  text-decoration: underline;
+}
+.section-forest a:hover {
+  color: #EA651B !important;
+}
+
+/* ======================================================
+   SECTION PARCHMENT
+   Add class "section-parchment" to any Container
+====================================================== */
+.section-parchment {
+  background-color: #F2E6D7 !important;
+  color: #163313;
+  padding-top: 2rem !important;
+  padding-bottom: 0 !important;
+  padding-left: 40px !important;
+  padding-right: 40px !important;
+  box-sizing: border-box !important;
+}
+.section-parchment h1,
+.section-parchment h2,
+.section-parchment h3,
+.section-parchment h4,
+.section-parchment h5,
+.section-parchment h6 {
+  color: #163313 !important;
+}
+.section-parchment p,
+.section-parchment li {
+  color: #163313;
+}
+.section-parchment .btn-primary,
+.section-parchment .btn-orange,
+.section-parchment a.btn-primary,
+.section-parchment a.btn-orange {
+  color: #ffffff !important;
+  text-decoration: none !important;
+}
+
+/* ======================================================
+   SECTION SPACING — Bootstrap cleanup
+====================================================== */
+.section-parchment .row,
+.sf_colsIn:last-child,
+.row:last-child {
+  margin-bottom: 0 !important;
+  padding-bottom: 0 !important;
+}
+.footer-content-2 {
+  margin-top: 0 !important;
+}
+
+/* ======================================================
+   BUTTONS
+   Use class "btn btn-orange" for any Orange CTA button
+====================================================== */
+.btn-primary {
+  background-color: #EA651B !important;
+  border-color: #EA651B !important;
+  color: #ffffff !important;
+}
+
+.btn-primary:hover,
+.btn-primary:focus {
+  background-color: #C4530F !important;
+  border-color: #C4530F !important;
+  color: #ffffff !important;
+}
+
+.btn-orange {
+  display: inline-block;
+  background-color: #EA651B;
+  border: none;
+  color: #ffffff !important;
+  font-family: 'Montserrat', Arial, sans-serif;
+  font-weight: 600;
+  font-size: 0.875rem;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  border-radius: 4px;
+  padding: 10px 20px;
+  text-decoration: none !important;
+  transition: background-color 0.2s;
+}
+
+.btn-orange:hover,
+.btn-orange:focus,
+.btn-orange:visited {
+  background-color: #C4530F;
+  color: #ffffff !important;
+  text-decoration: none !important;
+}</style><style type="text/css" media="all">span.k-widget.k-dropdown {
+    padding-left: 20px;
+}</style><meta name="Generator" content="Sitefinity 15.4.8634.0 DX" /><link rel="canonical" href="https://casb.org/food-services-cooperative" /></head> <body> <style>
+        .k-pager-numbers-wrap {
+            float: left;
+            height: 2.3EM;
+        }
+
+            .k-pager-numbers-wrap .k-pager-numbers .k-link.k-state-selected {
+                height: 100%;
+                width: 100%;
+            }
+    </style>  <div> 
+<div class="row footer-content-2 nav-header new-header-content-2" data-sf-element="Row">
+    <div id="Contentplaceholder1_T9D92DB26021_Col00" class="sf_colsIn col-lg-3 accountselectorspacing" data-sf-element="Column 1" data-placeholder-label="Column 1">
+
+
+
+<link href="https://kendo.cdn.telerik.com/2022.1.301/styles/kendo.common-bootstrap.min.css" rel="stylesheet" type="text/css">
+<link href="https://kendo.cdn.telerik.com/2022.1.301/styles/kendo.bootstrap.min.css" rel="stylesheet" type="text/css">
+<link href="https://kendo.cdn.telerik.com/2022.1.301/styles/kendo.bootstrap.mobile.min.css" rel="stylesheet" type="text/css">
+<link href="https://netdna.bootstrapcdn.com/font-awesome/4.6.3/css/font-awesome.min.css" rel="stylesheet" type="text/css">
+<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css" />
+
+    
+    
+    
+    <div id="accountsDropDown"></div>
+    
+
+<div >
+    <div ><a href="/home" style="max-width: 100%; height: auto"><img sf-image-responsive="true" src="/images/default-source/casb-brand-2026/casb_secondary-logo-white.png?sfvrsn=266cf056_1" height="711" style="max-width: 100%; height: auto" title="CASB_Secondary Logo White" width="2161" alt="" sf-size="50377"></a></div>    
+</div>
+    </div>
+    <div id="Contentplaceholder1_T9D92DB26021_Col01" class="sf_colsIn col-lg-9" data-sf-element="Column 2" data-placeholder-label="Column 2"><div class="row" data-sf-element="Row">
+    <div id="Contentplaceholder1_T8B90545B098_Col00" class="sf_colsIn col-lg-9" data-sf-element="Column 1" data-placeholder-label="Column 1">
+
+
+
+
+
+<div class="no-print footer-content-2 remove-padding">
+    <nav class="navbar navbar-expand-md">
+        <div class="container-fluid">
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target='#navbar-1' aria-controls='navbar-1' aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+            </button>
+            <div class="collapse navbar-collapse" id='navbar-1'>
+                <ul class="nav navbar-nav flex-wrap">
+        <li class="nav-item dropdown ">
+            <!--<a class="nav-link"  href="/about-casb" target="_self" id='navbarDropdownMenuLink0-1' role="button" data-bs-toggle="dropdown" data-bs-auto-close="outside" aria-haspopup="true" aria-expanded="false">About</a>-->
+<a class="nav-link " href="/about-casb" target="_self">About</a>
+            <ul class="dropdown-menu" aria-labelledby='navbarDropdownMenuLink0-1'>
+                            <li>
+                <a class="dropdown-item pe-4 " href="/about-casb/board-of-directors" target="_self">Board of Directors</a>
+            </li>
+            <li>
+                <a class="dropdown-item pe-4 " href="/about-casb/partners" target="_self">Partners</a>
+            </li>
+            <li>
+                <a class="dropdown-item pe-4 " href="/about-casb/staff" target="_self">Staff</a>
+            </li>
+
+            </ul>
+        </li>
+        <li class="nav-item dropdown ">
+            <!--<a class="nav-link"  href="/services-resources" target="_self" id='navbarDropdownMenuLink1-1' role="button" data-bs-toggle="dropdown" data-bs-auto-close="outside" aria-haspopup="true" aria-expanded="false">Services &amp; Resources</a>-->
+<a class="nav-link " href="/services-resources" target="_self">Services &amp; Resources</a>
+            <ul class="dropdown-menu" aria-labelledby='navbarDropdownMenuLink1-1'>
+                            <li>
+                <a class="dropdown-item pe-4 " href="/services-resources/legal" target="_self">Legal</a>
+            </li>
+            <li>
+                <a class="dropdown-item pe-4 " href="/services-resources/policy" target="_self">Policy</a>
+            </li>
+            <li>
+                <a class="dropdown-item pe-4 " href="/services-resources/superintendent-services" target="_self">Superintendent Search &amp; Support</a>
+            </li>
+
+            </ul>
+        </li>
+        <li class="nav-item dropdown ">
+            <!--<a class="nav-link"  href="/advocacy" target="_self" id='navbarDropdownMenuLink2-1' role="button" data-bs-toggle="dropdown" data-bs-auto-close="outside" aria-haspopup="true" aria-expanded="false">Advocacy</a>-->
+<a class="nav-link " href="/advocacy" target="_self">Advocacy</a>
+            <ul class="dropdown-menu" aria-labelledby='navbarDropdownMenuLink2-1'>
+                            <li>
+                <a class="dropdown-item pe-4 " href="/advocacy/bill-tracker" target="_self">Bill Tracker</a>
+            </li>
+
+            </ul>
+        </li>
+        <li class="nav-item dropdown ">
+            <!--<a class="nav-link"  href="/learning-development" target="_self" id='navbarDropdownMenuLink3-1' role="button" data-bs-toggle="dropdown" data-bs-auto-close="outside" aria-haspopup="true" aria-expanded="false">Learning &amp; Development</a>-->
+<a class="nav-link " href="/learning-development" target="_self">Learning &amp; Development</a>
+            <ul class="dropdown-menu" aria-labelledby='navbarDropdownMenuLink3-1'>
+                            <li>
+                <a class="dropdown-item pe-4 " href="/events" target="_self">Events</a>
+            </li>
+
+            </ul>
+        </li>
+
+                </ul>
+            </div>
+        </div>
+    </nav>
+</div>
+
+
+
+
+
+
+
+
+
+
+    </div>
+    <div id="Contentplaceholder1_T8B90545B098_Col01" class="sf_colsIn col-lg-3" data-sf-element="Column 2" data-placeholder-label="Column 2">
+
+
+<div class="no-print navbar">
+    <div data-sf-role="sf-logged-in-view" style="display: none">
+        <span><!--Logged as--> Welcome </span>
+        <a href="https://casb.org/my_membership/contact/change-password" data-sf-role="sf-logged-in-name" class="sf-mr-m"></a>
+        <a href="/food-services-cooperative/SignOut/">Logout</a>
+    </div>
+
+    <div data-sf-role="sf-logged-out-view" style="display: none">
+        <a href="https://casb.org/login" class="sf-mr-m">Login</a>
+        <!--<a href="https://casb.org/create-user">Register now</a>-->
+    </div>
+</div>
+
+
+
+
+
+
+
+    </div>
+</div>
+<div class="row" data-sf-element="Row">
+    <div id="Contentplaceholder1_T8B90545B099_Col00" class="sf_colsIn col-lg-3" data-sf-element="Column 1" data-placeholder-label="Column 1">
+    </div>
+     <div id="Contentplaceholder1_T8B90545B099_Col01" class="sf_colsIn col-lg-3" data-sf-element="Column 2" data-placeholder-label="Column 2">
+    </div>
+     <div id="Contentplaceholder1_T8B90545B099_Col02" class="sf_colsIn col-lg-3" data-sf-element="Column 3" data-placeholder-label="Column 3">
+    </div>
+     <div id="Contentplaceholder1_T8B90545B099_Col03" class="sf_colsIn col-lg-3" data-sf-element="Column 4" data-placeholder-label="Column 4">
+    </div>
+</div>
+
+    </div>
+</div>
+
+ <!-- Google tag (gtag.js) -->
+
+
+  <div class="row" data-sf-element="Row">
+    <div id="Contentplaceholder1_T9D92DB26078_Col00" class="sf_colsIn w-100" data-sf-element="Column 1" data-placeholder-label="Column 1">
+    </div>
+</div>
+<div id="Contentplaceholder1_T9D92DB26059_Col00" class="sf_colsIn container" data-sf-element="Container" data-placeholder-label="Container"><div class="row" data-sf-element="Row">
+    <div id="Contentplaceholder1_T8B90545B102_Col00" class="sf_colsIn col-lg-4" data-sf-element="Column 1" data-placeholder-label="Column 1">
+    </div>
+    <div id="Contentplaceholder1_T8B90545B102_Col01" class="sf_colsIn col-lg-4" data-sf-element="Column 2" data-placeholder-label="Column 2">
+    </div>
+    <div id="Contentplaceholder1_T8B90545B102_Col02" class="sf_colsIn col-lg-4" data-sf-element="Column 3" data-placeholder-label="Column 3">
+    </div>
+</div>
+
+</div>
+<div id="Contentplaceholder1_T62BF9D3B004_Col00" class="sf_colsIn w-100" data-sf-element="Container" data-placeholder-label="Container">
+<div >
+    <div ><div id="content-padding"><div id="jmc-message"></div><div id="component-wrap"><table style="border-collapse: collapse; border: none" class="contentpaneopen k-table"><tbody><tr><td valign="top"><div style="width: 720px; margin: 0 auto" class="content-wrapper"><h1>&nbsp;</h1><h1>Food Services Cooperative</h1><p>School district leaders are all too familiar with having to do more with less money and fewer resources, which is why CASB, in partnership with Colorado BOCES, offers a food buying cooperative to all Colorado school districts.</p><p><strong>Through volume buying, school districts can save up to 25 percent.</strong> There is no fee to become a member and districts can join at any time. Districts can begin enjoying the savings associated with volume purchasing immediately after joining the Colorado cooperative. The more districts that join, the greater the savings.</p><p><span style="background-color: rgba(255, 255, 255, 1)">For more information, contact:</span><br><span style="background-color: rgba(255, 255, 255, 1)"><a href="mailto:dale.mccall@wildblue.net"><span style="background-color: rgba(255, 255, 255, 1)">Dale McCall</span></a>, Colorado BOCES, 970-381-0720</span><br><span style="background-color: rgba(255, 255, 255, 1)"><a href="mailto:paul_desena@fsafood.com"><span style="background-color: rgba(255, 255, 255, 1)">Paul DeSena</span></a>, Food Services of America, 970-420-0581</span></p><p><span style="background-color: rgba(255, 255, 255, 1)">&nbsp;</span></p></div></td></tr></tbody></table><span class="article_separator">&nbsp;</span>
+ </div></div></div>    
+</div>
+</div>
+<div id="Contentplaceholder1_T9D92DB26060_Col00" class="sf_colsIn container-fluid" data-sf-element="Container" data-placeholder-label="Container"><div class="row" data-sf-element="Row">
+    <div id="Contentplaceholder1_T8B90545B100_Col00" class="sf_colsIn col-lg-3" data-sf-element="Column 1" data-placeholder-label="Column 1">
+    </div>
+    <div id="Contentplaceholder1_T8B90545B100_Col01" class="sf_colsIn col-lg-6" data-sf-element="Column 2" data-placeholder-label="Column 2">
+    </div>
+    <div id="Contentplaceholder1_T8B90545B100_Col02" class="sf_colsIn col-lg-3" data-sf-element="Column 3" data-placeholder-label="Column 3">
+    </div>
+</div>
+
+<div >
+    <div ></div>    
+</div><div class="row" data-sf-element="Row">
+    <div id="Contentplaceholder1_T9D92DB26061_Col00" class="sf_colsIn container-fluid" data-sf-element="Column 1" data-placeholder-label="Column 1">
+    </div>
+</div>
+
+</div>
+<div id="Contentplaceholder1_T62BF9D3B005_Col00" class="sf_colsIn" data-sf-element="Container" data-placeholder-label="Container"><div class="row" data-sf-element="Row">
+    <div id="Contentplaceholder1_T62BF9D3B008_Col00" class="sf_colsIn container-fluid" data-sf-element="Column 1" data-placeholder-label="Column 1">
+    </div>
+</div>
+
+</div>
+<div class="row" data-sf-element="Row">
+    <div id="Contentplaceholder1_T9D92DB26043_Col00" class="sf_colsIn col-lg-12" data-sf-element="Column 1" data-placeholder-label="Column 1"><div id="Contentplaceholder1_T9D92DB26037_Col00" class="sf_colsIn footer-content-2" data-sf-element="Container" data-placeholder-label="Container"><div class="row" data-sf-element="Row">
+    <div id="Contentplaceholder1_T8B90545B096_Col00" class="sf_colsIn col-lg-3" data-sf-element="Column 1" data-placeholder-label="Column 1">
+        <picture>
+                            <source media="(max-width: 3px)" srcset="https://casb.org/images/default-source/casb-brand-2026/casb_primary-logo-white.tmb-size-160-1.png?Culture=en&amp;sfvrsn=2d7a0e34_1" type="image/png" width="3" height="1"/>
+                            <source media="(max-width: 636px)" srcset="https://casb.org/images/default-source/casb-brand-2026/casb_primary-logo-white.tmb-0.png?Culture=en&amp;sfvrsn=2d7a0e34_1" type="image/png" width="636" height="160"/>
+
+
+            <img src="/images/default-source/casb-brand-2026/casb_primary-logo-white.png?sfvrsn=2d7a0e34_1" class="mw-100 h-auto" title="CASB_Primary Logo White"/>
+        </picture>
+ 
+    </div>
+    <div id="Contentplaceholder1_T8B90545B096_Col01" class="sf_colsIn col-lg-6" data-sf-element="Column 2" data-placeholder-label="Column 2">
+    </div>
+    <div id="Contentplaceholder1_T8B90545B096_Col02" class="sf_colsIn col-lg-3" data-sf-element="Column 3" data-placeholder-label="Column 3">
+<div class="align-right">
+<div class="d-flex gap-3 my-3" role="search">
+
+    
+
+    <button type="button" class="btn btn-primary" id="9382f35f-d0d4-4148-afb0-90579e586e1f" >Search</button>
+    <span id='SearchInfo-1' aria-hidden="true" hidden>When autocomplete results are available use up and down arrows to review and enter to select.</span>
+
+
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+</div>
+</div>
+
+
+
+
+
+    </div>
+</div>
+<div class="row" data-sf-element="Row">
+    <div id="Contentplaceholder1_T9D92DB26046_Col00" class="sf_colsIn col-lg-3" data-sf-element="Column 1" data-placeholder-label="Column 1">
+<div >
+    <div ><div style="box-sizing: border-box" class="ContentItemContainer" id="ste_container_newsroom"><div style="box-sizing: border-box"></div><div style="box-sizing: border-box; padding: 10px"><strong>Resources</strong><br style="box-sizing: border-box"><a href="/cde-communications-toolkits" style="box-sizing: border-box; background: rgba(0, 0, 0, 0); color: rgba(255, 255, 255, 1); text-decoration-line: none; font-size: 12px">CDE Communication Toolkits</a><br style="box-sizing: border-box"><a href="/colorado-state-resources-for-districts" style="box-sizing: border-box; background: rgba(0, 0, 0, 0); color: rgba(255, 255, 255, 1); text-decoration-line: none; font-size: 12px">Colorado State Resources for Districts</a><br style="box-sizing: border-box"><br style="box-sizing: border-box"></div></div></div>    
+</div>
+    </div>
+     <div id="Contentplaceholder1_T9D92DB26046_Col01" class="sf_colsIn col-lg-3" data-sf-element="Column 2" data-placeholder-label="Column 2">
+<div >
+    <div ><div id="ste_container_Links" class="ContentItemContainer" style="box-sizing: border-box"><div style="box-sizing: border-box"></div><div style="box-sizing: border-box; padding: 10px"><p><strong style="box-sizing: border-box">Links</strong><br style="box-sizing: border-box"><a href="https://www.cde.state.co.us/" target="_blank" style="box-sizing: border-box; background: rgba(0, 0, 0, 0); color: rgba(255, 255, 255, 1); text-decoration-line: none; font-size: 12px" data-sf-ec-immutable="">Colorado Department of Education</a><br style="box-sizing: border-box"><a href="/policy" style="box-sizing: border-box; background: rgba(0, 0, 0, 0); color: rgba(255, 255, 255, 1); text-decoration-line: none; font-size: 12px" target="_blank">Policy Services</a></p><p><br style="box-sizing: border-box"></p></div></div></div>    
+</div>
+    </div>
+     <div id="Contentplaceholder1_T9D92DB26046_Col02" class="sf_colsIn col-lg-3" data-sf-element="Column 3" data-placeholder-label="Column 3">
+<div >
+    <div ><div id="ste_container_NewContentHtml21" class="ContentItemContainer" style="box-sizing: border-box"><div style="box-sizing: border-box"></div><div style="box-sizing: border-box; padding: 10px"><strong style="box-sizing: border-box">Contact</strong><br><div style="box-sizing: border-box; font-size: 12px">Colorado Association of School Boards<sup>®</sup><br>2253 S. Oneida St., Ste. 300<br>Denver, CO 80224<br>phone: (303) 832-1000<br><a href="/contact-casb">CASB Staff </a></div></div></div></div>    
+</div>
+    </div>
+     <div id="Contentplaceholder1_T9D92DB26046_Col03" class="sf_colsIn col-lg-3" data-sf-element="Column 4" data-placeholder-label="Column 4">
+<div >
+    <div ><a id="RTT" href="#" data-sf-ec-immutable="">Back to top <span class="icon-arrow-up"></span></a></div>    
+</div>
+<div >
+    <div ><div id="ctl01_FooterCommunications_Zone8PlaceHolder" style="box-sizing: border-box"><div id="ste_container_NewContentHtml6" class="ContentItemContainer" style="box-sizing: border-box"><div style="box-sizing: border-box"></div><br style="box-sizing: border-box"><a href="/login" style="box-sizing: border-box; background: rgba(179, 71, 15, 1); color: rgba(255, 255, 255, 1); text-decoration-line: none; font-size: 12px; border-radius: 10px; padding: 10px" class="ButtonItem">MY CASB LOGIN</a><br style="box-sizing: border-box"><br style="box-sizing: border-box"></div></div></div>    
+</div>
+    </div>
+</div>
+
+<div >
+    <div ><br><small style="margin-bottom: 15px; margin-left: 15px">© Copyright 2026 Colorado Association of School Boards. All rights reserved.<sup>®</sup></small></div>    
+</div>
+<div >
+    <div ><div id="footer"><div style="text-align: center" class="site-width"><p align="center">&nbsp;</p><hr width="100%"><a style="text-align: center" target="_blank" href="http://www.sparqdata.com"><img sf-image-responsive="true" src="/images/default-source/2026-fall-conference/sparq_logo_white.png?sfvrsn=c2b4fb5b_4" style="max-width: 100%; height: auto" title="sparq_logo_white" width="150" alt="Sparq Logo" sf-size="25093"></a>
+ <p>&nbsp;</p><p align="center"><a href="/privacy-policy" style="color: rgba(255, 255, 255, 1)" target="_blank">Privacy Policy</a>&nbsp;|&nbsp;<a href="/terms-of-use" style="color: rgba(255, 255, 255, 1)" target="_blank">Terms of Use</a></p></div></div><div id="vNumber"></div></div>    
+</div>
+</div>
+
+    </div>
+</div>
+<div id="Contentplaceholder1_T62BF9D3B006_Col00" class="sf_colsIn w-100" data-sf-element="Container" data-placeholder-label="Container"><div class="row" data-sf-element="Row">
+    <div id="Contentplaceholder1_T62BF9D3B009_Col00" class="sf_colsIn col-lg-12" data-sf-element="Column 1" data-placeholder-label="Column 1">
+    </div>
+</div>
+
+</div>
+
+
+ </div>      </body> </html>

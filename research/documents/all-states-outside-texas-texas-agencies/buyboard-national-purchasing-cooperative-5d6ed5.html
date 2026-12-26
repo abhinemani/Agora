@@ -1,0 +1,1170 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head id="head">
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width,initial-scale=1.0">
+    <link rel="preconnect" href="https://js.monitor.azure.com">
+    <link rel="preconnect" href="https://www.googletagmanager.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com">
+    <link rel="preload" as="style" href="https://www.buyboard.com/static/bootstrap.min.css?v=rcS57IHFDX-zcEdTHaawwAkq_RxwQjWIUlhaxu-1tQw">
+        <link rel="preload" as="style" href="https://www.buyboard.com/styles/styles_buyboard.css?v=pDxONiQj40z0_8xXSfQOGzxHzvtUYF4M_uSSaadXQI8">
+    <style>
+        @font-face {
+            font-family: 'icomoon';
+            src: url('https://www.buyboard.com/fonts/icons/icomoon.eot');
+            src: url('https://www.buyboard.com/fonts/icons/icomoon.eot#iefix') format('embedded-opentype'),
+            url('https://www.buyboard.com/fonts/icons/icomoon.ttf') format('truetype'),
+            url('https://www.buyboard.com/fonts/icons/icomoon.woff') format('woff'),
+            url('https://www.buyboard.com/fonts/icons/icomoon.svg#icomoon') format('svg');
+            font-weight: normal;
+            font-style: normal;
+            font-display: block;
+        }
+    </style>
+<!-- TASB.ORG Font File Preloads -->
+<link rel="preload" href="https://fonts.gstatic.com/s/publicsans/v15/ijwRs572Xtc6ZYQws9YVwnNGfJ4.woff2" as="font" type="font/woff2" crossorigin>
+<!-- TASB.ORG Font-Face Declarations -->
+<style>
+	@font-face {
+		font-family: 'Public Sans';
+		font-style: normal;
+		font-weight: 200;
+		font-display: swap;
+		src: url(https://fonts.gstatic.com/s/publicsans/v15/ijwRs572Xtc6ZYQws9YVwnNGfJ4.woff2) format('woff2');
+		unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+	}
+	@font-face {
+		font-family: 'Public Sans';
+		font-style: normal;
+		font-weight: 400;
+		font-display: swap;
+		src: url(https://fonts.gstatic.com/s/publicsans/v15/ijwRs572Xtc6ZYQws9YVwnNGfJ4.woff2) format('woff2');
+		unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+	}
+	@font-face {
+		font-family: 'Public Sans';
+		font-style: normal;
+		font-weight: 600;
+		font-display: swap;
+		src: url(https://fonts.gstatic.com/s/publicsans/v15/ijwRs572Xtc6ZYQws9YVwnNGfJ4.woff2) format('woff2');
+		unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+	}
+	@font-face {
+		font-family: 'Public Sans';
+		font-style: normal;
+		font-weight: 700;
+		font-display: swap;
+		src: url(https://fonts.gstatic.com/s/publicsans/v15/ijwRs572Xtc6ZYQws9YVwnNGfJ4.woff2) format('woff2');
+		unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+	}
+	@font-face {
+		font-family: 'Public Sans';
+		font-style: normal;
+		font-weight: 900;
+		font-display: swap;
+		src: url(https://fonts.gstatic.com/s/publicsans/v15/ijwRs572Xtc6ZYQws9YVwnNGfJ4.woff2) format('woff2');
+		unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+	}
+	@font-face {
+		font-family: 'Nunito Sans';
+		font-style: italic;
+		font-weight: 200;
+		font-stretch: 100%;
+		font-display: swap;
+		src: url(https://fonts.gstatic.com/s/nunitosans/v15/pe0RMImSLYBIv1o4X1M8cce4OdVisMz5nZRqy6cmmmU3t2FQWEAEOvV9wNvrwlNstMKW3Y6K5WMwd-laLQ.woff2) format('woff2');
+		unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+	}
+	@font-face {
+		font-family: 'Nunito Sans';
+		font-style: italic;
+		font-weight: 300;
+		font-stretch: 100%;
+		font-display: swap;
+		src: url(https://fonts.gstatic.com/s/nunitosans/v15/pe0RMImSLYBIv1o4X1M8cce4OdVisMz5nZRqy6cmmmU3t2FQWEAEOvV9wNvrwlNstMKW3Y6K5WMwd-laLQ.woff2) format('woff2');
+		unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+	}
+	@font-face {
+		font-family: 'Nunito Sans';
+		font-style: italic;
+		font-weight: 400;
+		font-stretch: 100%;
+		font-display: swap;
+		src: url(https://fonts.gstatic.com/s/nunitosans/v15/pe0RMImSLYBIv1o4X1M8cce4OdVisMz5nZRqy6cmmmU3t2FQWEAEOvV9wNvrwlNstMKW3Y6K5WMwd-laLQ.woff2) format('woff2');
+		unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+	}
+	@font-face {
+		font-family: 'Nunito Sans';
+		font-style: italic;
+		font-weight: 600;
+		font-stretch: 100%;
+		font-display: swap;
+		src: url(https://fonts.gstatic.com/s/nunitosans/v15/pe0RMImSLYBIv1o4X1M8cce4OdVisMz5nZRqy6cmmmU3t2FQWEAEOvV9wNvrwlNstMKW3Y6K5WMwd-laLQ.woff2) format('woff2');
+		unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+	}
+	@font-face {
+		font-family: 'Nunito Sans';
+		font-style: italic;
+		font-weight: 700;
+		font-stretch: 100%;
+		font-display: swap;
+		src: url(https://fonts.gstatic.com/s/nunitosans/v15/pe0RMImSLYBIv1o4X1M8cce4OdVisMz5nZRqy6cmmmU3t2FQWEAEOvV9wNvrwlNstMKW3Y6K5WMwd-laLQ.woff2) format('woff2');
+		unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+	}
+	@font-face {
+		font-family: 'Nunito Sans';
+		font-style: normal;
+		font-weight: 200;
+		font-stretch: 100%;
+		font-display: swap;
+		src: url(https://fonts.gstatic.com/s/nunitosans/v15/pe0TMImSLYBIv1o4X1M8ce2xCx3yop4tQpF_MeTm0lfGWVpNn64CL7U8upHZIbMV51Q42ptCp7t1R-s.woff2) format('woff2');
+		unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+	}
+	@font-face {
+		font-family: 'Nunito Sans';
+		font-style: normal;
+		font-weight: 300;
+		font-stretch: 100%;
+		font-display: swap;
+		src: url(https://fonts.gstatic.com/s/nunitosans/v15/pe0TMImSLYBIv1o4X1M8ce2xCx3yop4tQpF_MeTm0lfGWVpNn64CL7U8upHZIbMV51Q42ptCp7t1R-s.woff2) format('woff2');
+		unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+	}
+	@font-face {
+		font-family: 'Nunito Sans';
+		font-style: normal;
+		font-weight: 400;
+		font-stretch: 100%;
+		font-display: swap;
+		src: url(https://fonts.gstatic.com/s/nunitosans/v15/pe0TMImSLYBIv1o4X1M8ce2xCx3yop4tQpF_MeTm0lfGWVpNn64CL7U8upHZIbMV51Q42ptCp7t1R-s.woff2) format('woff2');
+		unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+	}
+	@font-face {
+		font-family: 'Nunito Sans';
+		font-style: normal;
+		font-weight: 600;
+		font-stretch: 100%;
+		font-display: swap;
+		src: url(https://fonts.gstatic.com/s/nunitosans/v15/pe0TMImSLYBIv1o4X1M8ce2xCx3yop4tQpF_MeTm0lfGWVpNn64CL7U8upHZIbMV51Q42ptCp7t1R-s.woff2) format('woff2');
+		unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+	}
+	@font-face {
+		font-family: 'Nunito Sans';
+		font-style: normal;
+		font-weight: 700;
+		font-stretch: 100%;
+		font-display: swap;
+		src: url(https://fonts.gstatic.com/s/nunitosans/v15/pe0TMImSLYBIv1o4X1M8ce2xCx3yop4tQpF_MeTm0lfGWVpNn64CL7U8upHZIbMV51Q42ptCp7t1R-s.woff2) format('woff2');
+		unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+	}
+	@font-face {
+		font-family: 'Roboto';
+		font-style: italic;
+		font-weight: 100;
+		font-display: swap;
+		src: url(https://fonts.gstatic.com/s/roboto/v30/KFOiCnqEu92Fr1Mu51QrEzAdLw.woff2) format('woff2');
+		unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+	}
+	@font-face {
+		font-family: 'Roboto';
+		font-style: italic;
+		font-weight: 300;
+		font-display: swap;
+		src: url(https://fonts.gstatic.com/s/roboto/v30/KFOjCnqEu92Fr1Mu51TjASc6CsQ.woff2) format('woff2');
+		unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+	}
+	@font-face {
+		font-family: 'Roboto';
+		font-style: italic;
+		font-weight: 400;
+		font-display: swap;
+		src: url(https://fonts.gstatic.com/s/roboto/v30/KFOkCnqEu92Fr1Mu51xIIzI.woff2) format('woff2');
+		unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+	}
+	@font-face {
+		font-family: 'Roboto';
+		font-style: normal;
+		font-weight: 100;
+		font-display: swap;
+		src: url(https://fonts.gstatic.com/s/roboto/v30/KFOkCnqEu92Fr1MmgVxIIzI.woff2) format('woff2');
+		unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+	}
+	@font-face {
+		font-family: 'Roboto';
+		font-style: normal;
+		font-weight: 300;
+		font-display: swap;
+		src: url(https://fonts.gstatic.com/s/roboto/v30/KFOlCnqEu92Fr1MmSU5fBBc4.woff2) format('woff2');
+		unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+	}
+	@font-face {
+		font-family: 'Roboto';
+		font-style: normal;
+		font-weight: 400;
+		font-display: swap;
+		src: url(https://fonts.gstatic.com/s/roboto/v30/KFOmCnqEu92Fr1Mu4mxK.woff2) format('woff2');
+		unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+	}
+	@font-face {
+		font-family: 'Roboto';
+		font-style: normal;
+		font-weight: 500;
+		font-display: swap;
+		src: url(https://fonts.gstatic.com/s/roboto/v30/KFOlCnqEu92Fr1MmEU9fBBc4.woff2) format('woff2');
+		unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+	}
+	@font-face {
+		font-family: 'Roboto';
+		font-style: normal;
+		font-weight: 700;
+		font-display: swap;
+		src: url(https://fonts.gstatic.com/s/roboto/v30/KFOlCnqEu92Fr1MmWUlfBBc4.woff2) format('woff2');
+		unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+	}
+</style>    <title>
+            Sponsoring Associations
+ | BuyBoard
+    </title>
+            <link rel="canonical" href="https://www.buyboard.com/national/sponsoring-associations">
+            <meta name="url" content="https://www.buyboard.com/national/sponsoring-associations">
+        <meta name="Description" content="The BuyBoard National Purchasing Cooperative is sponsored by various national and statewide associations that promote the benefits and value of the BuyBoard to their respective memberships.">
+    <!-- OG Tags -->
+    <meta property="og:title" content="Sponsoring Associations">
+    <meta property="og:description" content="The BuyBoard National Purchasing Cooperative is sponsored by various national and statewide associations that promote the benefits and value of the BuyBoard to their respective memberships.">
+    <meta property="og:url" content="https://www.buyboard.com/national/sponsoring-associations">
+    <meta property="og:site_name" content="BuyBoard">
+    <meta property="twitter:title" content="Sponsoring Associations">
+    <meta property="twitter:description" content="The BuyBoard National Purchasing Cooperative is sponsored by various national and statewide associations that promote the benefits and value of the BuyBoard to their respective memberships.">
+        <meta name="Keywords" content="National BuyBoard Purchasing Cooperative, BuyBoard National Purchasing Cooperative, National Purchasing Cooperative, National Cooperative Purchasing, cooperative purchasing organizations, Group purchasing, Group purchasing organization, GPO, Buy board, Buyboard, Buyboard.com, Buyboard login, ">
+    <!--TODO: For preview mode-->
+    <link rel="stylesheet" href="https://www.buyboard.com/static/bootstrap.min.css?v=rcS57IHFDX-zcEdTHaawwAkq_RxwQjWIUlhaxu-1tQw">
+    <link rel="stylesheet" href="https://www.buyboard.com/styles/styles_buyboard.css?v=pDxONiQj40z0_8xXSfQOGzxHzvtUYF4M_uSSaadXQI8">
+        <link rel="shortcut icon" type="image/png" href="https://assets-us-01.kc-usercontent.com:443/37044744-256f-009a-8039-e00bdaabaf39/6ea81d6f-5815-483b-a213-7971f8696fa0/BuyBoard%20favicon_32x32.png">
+        
+        
+        
+        
+
+    
+    <!-- GA/GTM JS -->
+<!-- Google Tag Manager -->
+
+<!-- End Google Tag Manager -->
+
+
+
+
+
+
+
+
+
+    
+
+    
+        <!-- Application Insights JS -->
+        
+</head>
+
+<body>
+        <!-- Google Tag Manager (noscript) -->
+<noscript></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+    <div class="page  page--BUY ">
+        <a class="btn nav-skip" href="#content" aria-label="Skip To Content"> <span class="nav-skip__text">Skip To
+                Content</span></a>
+<header class="header ">
+    
+    <div class="header__inner">
+        <div class="header__menu-container">
+            <div class="header__menus">
+                <div class="header__mobile-overlay"></div>
+                <nav class="header__util">
+                    <ul class="header__util-list">
+                        
+                        <span class="header__util-mobile-dropdown">
+<li class="header__util-item"><i class="header__util-icon  "></i><a class="header__util-link" href="/join" aria-label="How To Join Link">How To Join </a></li>
+<li class="header__util-item"><i class="header__util-icon  "></i><a class="header__util-link" href="/contact-us" aria-label="Contact Us Link">Contact Us </a></li>
+                        </span>
+                    </ul>
+                    <ul class="header__util-list">
+                        <li class="header__util-item header__util-item--mobile header__util-item--login">
+														<a class="header__util-link btn" href="https://app.buyboard.com/" aria-label="Go to Buyboard login portal" target="_blank">Log In</a>
+												</li>
+                    </ul>
+                </nav>
+                <div class="header__lower-nav">
+                    <div class="header__logo-container">
+                        <a class="header__logo-link" href="/" aria-label="Logo">
+                            <!-- TODO: Update to take first item only -->
+                            <img class="header__logo" src="https://assets-us-01.kc-usercontent.com:443/37044744-256f-009a-8039-e00bdaabaf39/fd48e85d-a682-488b-aacd-2ae2576b695a/BuyBoard%20Purchasing%20Coop%20Logo_white%20outline.svg" alt="BuyBoard Purchasing Cooperative logo, svg with white stroke" width="" height="">
+                        </a>
+                    </div>
+                    <button class="header__mobile-toggle" aria-label="Header Menu">
+                        <div class="header__mobile-bar"></div>
+                    </button>
+                    <nav class="header__main-nav">
+                        <ul class="header__main-list">
+<li class="header__main-item">
+    <button class="header__main-toggle">National Cooperative</button>
+    <div class="header__secondary">
+        <button class="header__secondary-back">Back to National Cooperative</button>
+        <div class="header__secondary-lists">
+        <ul class="header__secondary-list">
+<li class="header__secondary-item">
+
+
+
+    <a class="header__secondary-link" href="/national" aria-label="National Cooperative Link">
+        <span class="header__secondary-link-text">
+        National Cooperative
+        </span>
+    </a>
+</li>
+<li class="header__secondary-item">
+
+
+
+    <a class="header__secondary-link" href="/national/member-advantages" aria-label="Member Advantages Link">
+				<span class="header__secondary-link-text">
+					Member Advantages
+				</span>
+    </a>
+</li>
+<li class="header__secondary-item">
+    <a class="header__secondary-link" href="/vendors-by-state" aria-label="Vendors by State Link">
+        <span class="header__secondary-link-text">Vendors by State</span>
+    </a>
+
+
+
+</li>
+<li class="header__secondary-item">
+
+
+
+    <a class="header__secondary-link" href="/national/resources" aria-label="Resources Link">
+				<span class="header__secondary-link-text">
+					Resources
+				</span>
+    </a>
+</li>
+<li class="header__secondary-item">
+
+
+
+    <a class="header__secondary-link" href="/national/faq" aria-label="National Cooperative Member FAQ Link">
+				<span class="header__secondary-link-text">
+					Member FAQ
+				</span>
+    </a>
+</li>
+<li class="header__secondary-item">
+    <a class="header__secondary-link" href="/purchase-order-process" aria-label="Purchase Order Process Link">
+        <span class="header__secondary-link-text">Purchase Order Process</span>
+    </a>
+
+
+
+</li>
+        </ul>
+        <ul class="header__secondary-list">
+<li class="header__secondary-item">
+
+
+    
+    <a class="header__secondary-link" href="/national/about-us" aria-label="About Us Link">
+				<span class="header__secondary-link-text">
+					About Us
+				</span>
+    </a>
+</li>
+<li class="header__secondary-item">
+    <a class="header__secondary-link" href="/our-products" aria-label="Our Products Link">
+        <span class="header__secondary-link-text">Our Products</span>
+    </a>
+
+
+    
+</li>
+<li class="header__secondary-item">
+
+
+    
+    <a class="header__secondary-link" href="/national/how-to-join" aria-label="How To Join Link">
+				<span class="header__secondary-link-text">
+					How To Join
+				</span>
+    </a>
+</li>
+<li class="header__secondary-item">
+
+
+    
+    <a class="header__secondary-link" href="/national/sponsoring-associations" aria-label="Sponsoring Associations Link">
+				<span class="header__secondary-link-text">
+					Sponsoring Associations
+				</span>
+    </a>
+</li>
+<li class="header__secondary-item">
+
+
+    
+    <a class="header__secondary-link" href="/national/governance" aria-label="Governance Link">
+				<span class="header__secondary-link-text">
+					Governance
+				</span>
+    </a>
+</li>
+<li class="header__secondary-item">
+
+
+    
+    <a class="header__secondary-link" href="/national/contact-us" aria-label="Contact the BuyBoard National&#160;Purchasing Cooperative Link">
+				<span class="header__secondary-link-text">
+					Contact Us
+				</span>
+    </a>
+</li>
+        </ul>
+        </div>
+    </div>
+</li><li class="header__main-item">
+    <button class="header__main-toggle">Texas Cooperative</button>
+    <div class="header__secondary">
+        <button class="header__secondary-back">Back to Texas Cooperative</button>
+        <div class="header__secondary-lists">
+        <ul class="header__secondary-list">
+<li class="header__secondary-item">
+
+
+
+    <a class="header__secondary-link" href="/texas" aria-label="Texas Cooperative Link">
+        <span class="header__secondary-link-text">
+        Texas Cooperative
+        </span>
+    </a>
+</li>
+<li class="header__secondary-item">
+
+
+
+    <a class="header__secondary-link" href="/texas/member-advantages" aria-label="Member Advantages Link">
+				<span class="header__secondary-link-text">
+					Member Advantages
+				</span>
+    </a>
+</li>
+<li class="header__secondary-item">
+
+
+
+    <a class="header__secondary-link" href="/texas/rebates" aria-label="Rebates Link">
+				<span class="header__secondary-link-text">
+					Rebates
+				</span>
+    </a>
+</li>
+<li class="header__secondary-item">
+
+
+
+    <a class="header__secondary-link" href="/texas/resources" aria-label="Resources Link">
+				<span class="header__secondary-link-text">
+					Resources
+				</span>
+    </a>
+</li>
+<li class="header__secondary-item">
+
+
+
+    <a class="header__secondary-link" href="/texas/member-faq" aria-label="Texas Cooperative Member FAQ Link">
+				<span class="header__secondary-link-text">
+					Member FAQ
+				</span>
+    </a>
+</li>
+<li class="header__secondary-item">
+    <a class="header__secondary-link" href="/purchase-order-process" aria-label="Purchase Order Process Link">
+        <span class="header__secondary-link-text">Purchase Order Process</span>
+    </a>
+
+
+
+</li>
+        </ul>
+        <ul class="header__secondary-list">
+<li class="header__secondary-item">
+
+
+    
+    <a class="header__secondary-link" href="/texas/about-us" aria-label="About Us Link">
+				<span class="header__secondary-link-text">
+					About Us
+				</span>
+    </a>
+</li>
+<li class="header__secondary-item">
+    <a class="header__secondary-link" href="/our-products" aria-label="Our Products Link">
+        <span class="header__secondary-link-text">Our Products</span>
+    </a>
+
+
+    
+</li>
+<li class="header__secondary-item">
+
+
+    
+    <a class="header__secondary-link" href="/texas/how-to-join" aria-label="How To Join Link">
+				<span class="header__secondary-link-text">
+					How To Join
+				</span>
+    </a>
+</li>
+<li class="header__secondary-item">
+
+
+    
+    <a class="header__secondary-link" href="/texas/strategic-affiliations" aria-label="Strategic Affiliations Link">
+				<span class="header__secondary-link-text">
+					Strategic Affiliations
+				</span>
+    </a>
+</li>
+<li class="header__secondary-item">
+
+
+    
+    <a class="header__secondary-link" href="/texas/governance" aria-label="Texas BuyBoard Governance Link">
+				<span class="header__secondary-link-text">
+					Governance
+				</span>
+    </a>
+</li>
+<li class="header__secondary-item">
+
+
+    
+    <a class="header__secondary-link" href="/texas/contact-us" aria-label="Contact Us Link">
+				<span class="header__secondary-link-text">
+					Contact Us
+				</span>
+    </a>
+</li>
+        </ul>
+        </div>
+    </div>
+</li><li class="header__main-item">
+    <button class="header__main-toggle">Vendors</button>
+    <div class="header__secondary">
+        <button class="header__secondary-back">Back to Vendors</button>
+        <div class="header__secondary-lists">
+        <ul class="header__secondary-list">
+<li class="header__secondary-item">
+
+
+
+    <a class="header__secondary-link" href="/vendor" aria-label="Vendors Link">
+        <span class="header__secondary-link-text">
+        Vendors
+        </span>
+    </a>
+</li>
+<li class="header__secondary-item">
+
+
+
+    <a class="header__secondary-link" href="/vendor/proposal-invitations" aria-label="Current and Upcoming Proposal Invitations Link">
+				<span class="header__secondary-link-text">
+					Proposal Invitations
+				</span>
+    </a>
+</li>
+<li class="header__secondary-item">
+
+
+
+    <a class="header__secondary-link" href="/vendor/proposal-tabulation-sheets" aria-label="Proposal Tabulation Sheets Link">
+				<span class="header__secondary-link-text">
+					Proposal Tabulation Sheets
+				</span>
+    </a>
+</li>
+<li class="header__secondary-item">
+    <a class="header__secondary-link" href="/vendor/registered-vendor-login#submitting-proposals-just-got-easier" aria-label="Proposal Submission Instructions Link">
+        <span class="header__secondary-link-text">Proposal Submission Instructions</span>
+    </a>
+
+
+
+</li>
+<li class="header__secondary-item">
+
+
+
+    <a class="header__secondary-link" href="/vendor/resources" aria-label="Vendor Resources Link">
+				<span class="header__secondary-link-text">
+					Resources
+				</span>
+    </a>
+</li>
+<li class="header__secondary-item">
+
+
+
+    <a class="header__secondary-link" href="/vendor/vendor-faq" aria-label="Vendor FAQ Link">
+				<span class="header__secondary-link-text">
+					Vendor FAQ
+				</span>
+    </a>
+</li>
+<li class="header__secondary-item">
+    <a class="header__secondary-link" href="/vendors-by-state" aria-label="Vendors by State Link">
+        <span class="header__secondary-link-text">Vendors by State</span>
+    </a>
+
+
+
+</li>
+        </ul>
+        <ul class="header__secondary-list">
+<li class="header__secondary-item">
+
+
+    
+    <a class="header__secondary-link" href="/vendor/registered-vendor-login" aria-label="Registered Vendor Login Link">
+				<span class="header__secondary-link-text">
+					Registered Vendor Login
+				</span>
+    </a>
+</li>
+<li class="header__secondary-item">
+
+
+    
+    <a class="header__secondary-link" href="/vendor/how-to-register" aria-label="How To Register as a BuyBoard Purchasing Cooperative Vendor Link">
+				<span class="header__secondary-link-text">
+					How To Register
+				</span>
+    </a>
+</li>
+<li class="header__secondary-item">
+
+
+    
+    <a class="header__secondary-link" href="/vendor/about-us" aria-label="About Us Link">
+				<span class="header__secondary-link-text">
+					About Us
+				</span>
+    </a>
+</li>
+<li class="header__secondary-item">
+    <a class="header__secondary-link" href="/our-products" aria-label="Our Products Link">
+        <span class="header__secondary-link-text">Our Products</span>
+    </a>
+
+
+    
+</li>
+<li class="header__secondary-item">
+
+
+    
+    <a class="header__secondary-link" href="/vendor/promotion" aria-label="Promotion Link">
+				<span class="header__secondary-link-text">
+					Promotion
+				</span>
+    </a>
+</li>
+<li class="header__secondary-item">
+
+
+    
+    <a class="header__secondary-link" href="/vendor/contact-us" aria-label="Vendor BuyBoard Contacts Link">
+				<span class="header__secondary-link-text">
+					Contact Us
+				</span>
+    </a>
+</li>
+        </ul>
+        </div>
+    </div>
+</li><li class="header__main-item">
+    <a class="header__main-toggle" href="/insights" aria-label="BuyBoard Insights Link">
+        Insights
+    </a>
+</li>                        </ul>
+                    </nav>
+                    <!-- TODO: Check if this will be used for RMF -->
+                </div>
+            </div>
+        </div>
+    </div>
+</header>
+<main class="content" id="content">
+    
+    <div class="composition p--large">
+        <!--TODO: Need a better way to handle long-term-->
+        <section class="section section--padded section--padded-flush-top">
+            <div class="section__inner">
+                <div class="composition composition--padded composition--padded-flush-top">
+                    <div class="container">
+                        <div class="row">
+                            <div class="col-xs-12">
+<div class="breadcrumbs" bm-noindex>
+    <a class="breadcrumbs__link" href="/" aria-label="Home page link">
+        <span class="breadcrumbs__text">Home</span>
+    </a>
+    <a class="breadcrumbs__link" href="/national" aria-label="National Cooperative page link">
+        <span class="breadcrumbs__text">National Cooperative</span>
+    </a>
+    <div class="breadcrumbs__link">
+        <span class="breadcrumbs__text">Sponsoring Associations</span>
+    </div>  
+</div>                            </div>
+                        </div>
+                    </div>
+<div class="composition
+     
+     ">
+    <div class="container">
+        <div class="row">
+            <div class="col">
+                <div class="                 hero hero--interior  hero--fill-darkBlueBuy 
+                ">                
+                    <div class="hero__main">
+                        <div class="hero__inner">
+<div class="hero__content">
+						<h1 class="hero__heading" id="sponsoring-associations">Sponsoring Associations</h1>
+
+								<p class="hero__copy">The BuyBoard National Purchasing Cooperative is sponsored by various national and statewide associations that promote the benefits and value of the BuyBoard to their respective memberships.</p>
+
+    <div class="hero__ctas">
+
+    </div>
+</div>                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>                </div>
+                <div class='wysiwyg'><p>The BuyBoard National Purchasing Cooperative has more than 25 sponsoring associations across the country. These associations value the benefits that BuyBoard provides to the governmental entities within their state and promote the benefits of the BuyBoard locally. All sponsoring states and associations are listed below along with links to the current BuyBoard member list for each state.</p>
+<p><br></p></div>
+            </div>
+        </section>
+    </div>
+<section class="section
+         
+         
+         
+         
+          section  ">
+    <div class="section__inner">
+<div class="composition
+      org-list--no-contact     composition  ">
+    <div class="container">
+        <div class="row">
+            <div class="col-xs-12">
+            </div>
+            <div class="col-xs-12">
+                <div class="org-list">
+                    <div class="org-list__inner">
+                        <div class="org-list__list">
+<div class="org-list__item">
+                                        <a class="org-list__item-logo" href="https://aasb.org/" target="_blank" rel="noopener noreferrer" aria-label="">
+                                            <img src="https://assets-us-01.kc-usercontent.com:443/37044744-256f-009a-8039-e00bdaabaf39/7ad7a27b-47cf-4f6a-8a1b-72ce08dc70a4/AASB-logo.png" alt="" loading="lazy">
+                                        </a>
+                                    <div class="org-list__item-content">
+                                        <h4 class="org-list__item-name" id="association-of-alaska-school-boards">
+                                                    <a href="https://aasb.org/" target="blank" aria-label="Association of Alaska School Boards">Association of Alaska School Boards</a>
+                                           
+                                        </h4>
+                                    </div>
+                                        </div>
+<div class="org-list__item">
+                                        <a class="org-list__item-logo" href="https://www.csba.org/" target="_blank" rel="noopener noreferrer" aria-label="California SBA (CSBA)">
+                                            <img src="https://assets-us-01.kc-usercontent.com:443/37044744-256f-009a-8039-e00bdaabaf39/c503d653-ec05-426e-858a-98f84ee469bc/csba-logo-cmyk-2020.png" alt="California SBA (CSBA)" loading="lazy">
+                                        </a>
+                                    <div class="org-list__item-content">
+                                        <h4 class="org-list__item-name" id="california-school-boards-association">
+                                                    <a href="https://www.csba.org/" target="blank" aria-label="California School Boards Association">California School Boards Association</a>
+                                           
+                                        </h4>
+                                    </div>
+                                        </div>
+<div class="org-list__item">
+                                        <a class="org-list__item-logo" href="https://www.casb.org/" target="_blank" rel="noopener noreferrer" aria-label="Colorado Association of School Boards (CASB)">
+                                            <img src="https://assets-us-01.kc-usercontent.com:443/37044744-256f-009a-8039-e00bdaabaf39/9b079173-0f07-4701-95e8-3d8c0e1b6d05/casb-logo.png" alt="Colorado Association of School Boards (CASB)" loading="lazy">
+                                        </a>
+                                    <div class="org-list__item-content">
+                                        <h4 class="org-list__item-name" id="colorado-association-of-school-boards">
+                                                    <a href="https://www.casb.org/" target="blank" aria-label="Colorado Association of School Boards">Colorado Association of School Boards</a>
+                                           
+                                        </h4>
+                                    </div>
+                                        </div>
+<div class="org-list__item">
+                                        <a class="org-list__item-logo" href="https://fsba.org/" target="_blank" rel="noopener noreferrer" aria-label="Florida School Boards Association (FSBA)">
+                                            <img src="https://assets-us-01.kc-usercontent.com:443/37044744-256f-009a-8039-e00bdaabaf39/7901eaf3-f77e-42c1-a91a-cf4eb021c782/fsba-logo-horizontal.png" alt="Florida School Boards Association (FSBA)" loading="lazy">
+                                        </a>
+                                    <div class="org-list__item-content">
+                                        <h4 class="org-list__item-name" id="florida-school-boards-association">
+                                                    <a href="https://fsba.org/" target="blank" aria-label="Florida School Boards Association">Florida School Boards Association</a>
+                                           
+                                        </h4>
+                                    </div>
+                                        </div>
+<div class="org-list__item">
+                                        <a class="org-list__item-logo" href="https://gsba.com/" target="_blank" rel="noopener noreferrer" aria-label="Georgia School Boards Association (GSBA)">
+                                            <img src="https://assets-us-01.kc-usercontent.com:443/37044744-256f-009a-8039-e00bdaabaf39/ecc1040d-b031-4660-ade5-9f1d8e4ca4bb/GSBA-OG-Logo-150.png" alt="Georgia School Boards Association (GSBA)" loading="lazy">
+                                        </a>
+                                    <div class="org-list__item-content">
+                                        <h4 class="org-list__item-name" id="georgia-school-boards-association">
+                                                    <a href="https://gsba.com/" target="blank" aria-label="Georgia School Boards Association">Georgia School Boards Association</a>
+                                           
+                                        </h4>
+                                    </div>
+                                        </div>
+<div class="org-list__item">
+                                        <a class="org-list__item-logo" href="https://www.idsba.org/" target="_blank" rel="noopener noreferrer" aria-label="Idaho School Boards Association (ISBA)">
+                                            <img src="https://assets-us-01.kc-usercontent.com:443/37044744-256f-009a-8039-e00bdaabaf39/6c433c17-7c18-4085-a0fe-54f97b17a7cf/Idaho-ISBA-logo.png" alt="Idaho School Boards Association (ISBA)" loading="lazy">
+                                        </a>
+                                    <div class="org-list__item-content">
+                                        <h4 class="org-list__item-name" id="idaho-school-boards-association">
+                                                    <a href="https://www.idsba.org/" target="blank" aria-label="Idaho School Boards Association">Idaho School Boards Association</a>
+                                           
+                                        </h4>
+                                    </div>
+                                        </div>
+<div class="org-list__item">
+                                        <a class="org-list__item-logo" href="https://www.iasb.com" target="_blank" rel="noopener noreferrer" aria-label="Illinois Association of School Boards (IASB)">
+                                            <img src="https://assets-us-01.kc-usercontent.com:443/37044744-256f-009a-8039-e00bdaabaf39/4ff7f3f9-de9e-4b22-85e1-edbbba1b2ff6/IASB-logo.png" alt="Illinois Association of School Boards (IASB)" loading="lazy">
+                                        </a>
+                                    <div class="org-list__item-content">
+                                        <h4 class="org-list__item-name" id="illinois-association-of-school-boards">
+                                                    <a href="https://www.iasb.com" target="blank" aria-label="Illinois Association of School Boards">Illinois Association of School Boards</a>
+                                           
+                                        </h4>
+                                    </div>
+                                        </div>
+<div class="org-list__item">
+                                        <a class="org-list__item-logo" href="https://ilprincipals.org" target="_blank" rel="noopener noreferrer" aria-label="Illinois Principals Association (IPA)">
+                                            <img src="https://assets-us-01.kc-usercontent.com:443/37044744-256f-009a-8039-e00bdaabaf39/8a5421a5-fb64-454e-a113-f832deedaaa2/IPA-logo.jpg" alt="Illinois Principals Association (IPA)" loading="lazy">
+                                        </a>
+                                    <div class="org-list__item-content">
+                                        <h4 class="org-list__item-name" id="illinois-principals-association">
+                                                    <a href="https://ilprincipals.org" target="blank" aria-label="Illinois Principals Association">Illinois Principals Association</a>
+                                           
+                                        </h4>
+                                    </div>
+                                        </div>
+<div class="org-list__item">
+                                        <a class="org-list__item-logo" href="https://www.iasaedu.org/" target="_blank" rel="noopener noreferrer" aria-label="Illinois Association of School Administrators (IASA)">
+                                            <img src="https://assets-us-01.kc-usercontent.com:443/37044744-256f-009a-8039-e00bdaabaf39/a6b60de0-b368-40ee-a20a-f20b31d3a7ee/iasa-logo-327x116.png" alt="Illinois Association of School Administrators (IASA)" loading="lazy">
+                                        </a>
+                                    <div class="org-list__item-content">
+                                        <h4 class="org-list__item-name" id="illinois-association-of-school-administrators">
+                                                    <a href="https://www.iasaedu.org/" target="blank" aria-label="Illinois Association of School Administrators">Illinois Association of School Administrators</a>
+                                           
+                                        </h4>
+                                    </div>
+                                        </div>
+<div class="org-list__item">
+                                        <a class="org-list__item-logo" href="https://iarss.org/" target="_blank" rel="noopener noreferrer" aria-label="Illinois Association of Regional Superintendents of Schools (IARSS)">
+                                            <img src="https://assets-us-01.kc-usercontent.com:443/37044744-256f-009a-8039-e00bdaabaf39/1a6920ef-41ca-4191-84ee-e00c4f5d3d44/ROEISC_sml.png" alt="Illinois Association of Regional Superintendents of Schools (IARSS)" loading="lazy">
+                                        </a>
+                                    <div class="org-list__item-content">
+                                        <h4 class="org-list__item-name" id="illinois-association-of-regional-superintendents-of-schools">
+                                                    <a href="https://iarss.org/" target="blank" aria-label="Illinois Association of Regional Superintendents of Schools">Illinois Association of Regional Superintendents of Schools</a>
+                                           
+                                        </h4>
+                                    </div>
+                                        </div>
+<div class="org-list__item">
+                                        <a class="org-list__item-logo" href="https://www.isba-ind.org/" target="_blank" rel="noopener noreferrer" aria-label="Indiana School Boards Association (ISBA)">
+                                            <img src="https://assets-us-01.kc-usercontent.com:443/37044744-256f-009a-8039-e00bdaabaf39/65980b39-bfea-47f4-b839-51c81f2c6c45/Indiana-ISBA-logo.jpg" alt="Indiana School Boards Association (ISBA)" loading="lazy">
+                                        </a>
+                                    <div class="org-list__item-content">
+                                        <h4 class="org-list__item-name" id="indiana-school-boards-association">
+                                                    <a href="https://www.isba-ind.org/" target="blank" aria-label="Indiana School Boards Association">Indiana School Boards Association</a>
+                                           
+                                        </h4>
+                                    </div>
+                                        </div>
+<div class="org-list__item">
+                                        <a class="org-list__item-logo" href="https://www.kasb.org/" target="_blank" rel="noopener noreferrer" aria-label="Kansas Association of School Boards (KASB)">
+                                            <img src="https://assets-us-01.kc-usercontent.com:443/37044744-256f-009a-8039-e00bdaabaf39/12599209-1a70-4796-9400-9362dc7edcda/kasb-logo.png" alt="Kansas Association of School Boards (KASB)" loading="lazy">
+                                        </a>
+                                    <div class="org-list__item-content">
+                                        <h4 class="org-list__item-name" id="kansas-association-of-school-boards">
+                                                    <a href="https://www.kasb.org/" target="blank" aria-label="Kansas Association of School Boards">Kansas Association of School Boards</a>
+                                           
+                                        </h4>
+                                    </div>
+                                        </div>
+<div class="org-list__item">
+                                        <a class="org-list__item-logo" href="https://www.mabe.org/" target="_blank" rel="noopener noreferrer" aria-label="Maryland Association of Board of Education logo">
+                                            <img src="https://assets-us-01.kc-usercontent.com:443/37044744-256f-009a-8039-e00bdaabaf39/8a67dd95-2214-4a35-83c6-3feac16145db/MABE_logo_900x450.png" alt="Maryland Association of Board of Education logo" loading="lazy">
+                                        </a>
+                                    <div class="org-list__item-content">
+                                        <h4 class="org-list__item-name" id="maryland-association-of-boards-of-education">
+                                                    <a href="https://www.mabe.org/" target="blank" aria-label="Maryland Association of Boards of Education">Maryland Association of Boards of Education</a>
+                                           
+                                        </h4>
+                                    </div>
+                                        </div>
+<div class="org-list__item">
+                                        <a class="org-list__item-logo" href="https://www.masc.org/" target="_blank" rel="noopener noreferrer" aria-label="Massachusetts Association of School Committees (MASC)">
+                                            <img src="https://assets-us-01.kc-usercontent.com:443/37044744-256f-009a-8039-e00bdaabaf39/6002802e-9d0b-4334-a894-5d06080fdcdb/MASC-Logo.png" alt="Massachusetts Association of School Committees (MASC)" loading="lazy">
+                                        </a>
+                                    <div class="org-list__item-content">
+                                        <h4 class="org-list__item-name" id="massachusetts-association-of-school-committees">
+                                                    <a href="https://www.masc.org/" target="blank" aria-label="Massachusetts Association of School Committees">Massachusetts Association of School Committees</a>
+                                           
+                                        </h4>
+                                    </div>
+                                        </div>
+<div class="org-list__item">
+                                        <a class="org-list__item-logo" href="https://www.mosba.org/" target="_blank" rel="noopener noreferrer" aria-label="Missouri School Boards' Association (MSBA)">
+                                            <img src="https://assets-us-01.kc-usercontent.com:443/37044744-256f-009a-8039-e00bdaabaf39/848edbec-499f-40d9-a100-532fd65ee415/msba-logo-whitebg.png" alt="Missouri School Boards' Association (MSBA)" loading="lazy">
+                                        </a>
+                                    <div class="org-list__item-content">
+                                        <h4 class="org-list__item-name" id="missouri-school-boards-association">
+                                                    <a href="https://www.mosba.org/" target="blank" aria-label="Missouri School Boards' Association">Missouri School Boards' Association</a>
+                                           
+                                        </h4>
+                                    </div>
+                                        </div>
+<div class="org-list__item">
+                                        <a class="org-list__item-logo" href="https://www.mocities.com/" target="_blank" rel="noopener noreferrer" aria-label="Missouri Municipal League (MML)">
+                                            <img src="https://assets-us-01.kc-usercontent.com:443/37044744-256f-009a-8039-e00bdaabaf39/7b1ed8e3-779b-40fa-8e87-1fad6304f576/mml-logo.png" alt="Missouri Municipal League (MML)" loading="lazy">
+                                        </a>
+                                    <div class="org-list__item-content">
+                                        <h4 class="org-list__item-name" id="missouri-municipal-league">
+                                                    <a href="https://www.mocities.com/" target="blank" aria-label="Missouri Municipal League">Missouri Municipal League</a>
+                                           
+                                        </h4>
+                                    </div>
+                                        </div>
+<div class="org-list__item">
+                                        <a class="org-list__item-logo" href="https://www.nvasb.org" target="_blank" rel="noopener noreferrer" aria-label="Nevada Association of School Boards (NASB)">
+                                            <img src="https://assets-us-01.kc-usercontent.com:443/37044744-256f-009a-8039-e00bdaabaf39/d29046cc-4794-44fd-ac30-a24fc5944b05/NASB-Logo.png" alt="Nevada Association of School Boards (NASB)" loading="lazy">
+                                        </a>
+                                    <div class="org-list__item-content">
+                                        <h4 class="org-list__item-name" id="nevada-association-of-school-boards">
+                                                    <a href="https://www.nvasb.org" target="blank" aria-label="Nevada Association of School Boards">Nevada Association of School Boards</a>
+                                           
+                                        </h4>
+                                    </div>
+                                        </div>
+<div class="org-list__item">
+                                        <a class="org-list__item-logo" href="https://ncsba.org/" target="_blank" rel="noopener noreferrer" aria-label="North Carolina School Boards Association (NCSBA)">
+                                            <img src="https://assets-us-01.kc-usercontent.com:443/37044744-256f-009a-8039-e00bdaabaf39/ceed395b-7c4a-4eb3-be96-ee9993c132a2/ncsba-logo.png" alt="North Carolina School Boards Association (NCSBA)" loading="lazy">
+                                        </a>
+                                    <div class="org-list__item-content">
+                                        <h4 class="org-list__item-name" id="north-carolina-school-boards-association">
+                                                    <a href="https://ncsba.org/" target="blank" aria-label="North Carolina School Boards Association">North Carolina School Boards Association</a>
+                                           
+                                        </h4>
+                                    </div>
+                                        </div>
+<div class="org-list__item">
+                                        <a class="org-list__item-logo" href="https://www.ossba.org/" target="_blank" rel="noopener noreferrer" aria-label="Oklahoma State School Boards Association (OSSBA)">
+                                            <img src="https://assets-us-01.kc-usercontent.com:443/37044744-256f-009a-8039-e00bdaabaf39/c8eaea60-e5d6-453e-86ed-4bd7e4053c8b/ossba-logo.png" alt="Oklahoma State School Boards Association (OSSBA)" loading="lazy">
+                                        </a>
+                                    <div class="org-list__item-content">
+                                        <h4 class="org-list__item-name" id="oklahoma-state-school-boards-association">
+                                                    <a href="https://www.ossba.org/" target="blank" aria-label="Oklahoma State School Boards Association">Oklahoma State School Boards Association</a>
+                                           
+                                        </h4>
+                                    </div>
+                                        </div>
+<div class="org-list__item">
+                                        <a class="org-list__item-logo" href="https://www.okasbo.org/" target="_blank" rel="noopener noreferrer" aria-label="Oklahoma Association of School Business Officials (ASBO)">
+                                            <img src="https://assets-us-01.kc-usercontent.com:443/37044744-256f-009a-8039-e00bdaabaf39/dea7e353-e374-4123-b1b5-61402c5a21aa/OK-ASBO-logo.png" alt="Oklahoma Association of School Business Officials (ASBO)" loading="lazy">
+                                        </a>
+                                    <div class="org-list__item-content">
+                                        <h4 class="org-list__item-name" id="oklahoma-association-of-school-business-officials">
+                                                    <a href="https://www.okasbo.org/" target="blank" aria-label="Oklahoma Association of School Business Officials">Oklahoma Association of School Business Officials</a>
+                                           
+                                        </h4>
+                                    </div>
+                                        </div>
+<div class="org-list__item">
+                                        <a class="org-list__item-logo" href="https://www.ccosa.org/" target="_blank" rel="noopener noreferrer" aria-label="Cooperative Council for Oklahoma School Administration (CCOSA)">
+                                            <img src="https://assets-us-01.kc-usercontent.com:443/37044744-256f-009a-8039-e00bdaabaf39/218f2179-481e-418c-845c-826376d812a5/ccosa_logo_blue.png" alt="Cooperative Council for Oklahoma School Administration (CCOSA)" loading="lazy">
+                                        </a>
+                                    <div class="org-list__item-content">
+                                        <h4 class="org-list__item-name" id="cooperative-council-for-oklahoma-school-administration">
+                                                    <a href="https://www.ccosa.org/" target="blank" aria-label="Cooperative Council for Oklahoma School Administration">Cooperative Council for Oklahoma School Administration</a>
+                                           
+                                        </h4>
+                                    </div>
+                                        </div>
+<div class="org-list__item">
+                                        <a class="org-list__item-logo" href="https://www.oml.org/" target="_blank" rel="noopener noreferrer" aria-label="Oklahoma Municipal League (OML)">
+                                            <img src="https://assets-us-01.kc-usercontent.com:443/37044744-256f-009a-8039-e00bdaabaf39/52192fe2-4f91-41ee-b4a0-2a276b8fa7d3/OML-oklahoma-municipal-logo.jpg" alt="Oklahoma Municipal League (OML)" loading="lazy">
+                                        </a>
+                                    <div class="org-list__item-content">
+                                        <h4 class="org-list__item-name" id="oklahoma-municipal-league">
+                                                    <a href="https://www.oml.org/" target="blank" aria-label="Oklahoma Municipal League">Oklahoma Municipal League</a>
+                                           
+                                        </h4>
+                                    </div>
+                                        </div>
+<div class="org-list__item">
+                                        <a class="org-list__item-logo" href="https://www.ri-asc.org/" target="_blank" rel="noopener noreferrer" aria-label="Rhode Island Association of School Committees (RIASC)">
+                                            <img src="https://assets-us-01.kc-usercontent.com:443/37044744-256f-009a-8039-e00bdaabaf39/0b37fa8d-23c1-4700-9e17-90fc6af68c51/RIASC-Logo.png" alt="Rhode Island Association of School Committees (RIASC)" loading="lazy">
+                                        </a>
+                                    <div class="org-list__item-content">
+                                        <h4 class="org-list__item-name" id="rhode-island-association-of-school-committees">
+                                                    <a href="https://www.ri-asc.org/" target="blank" aria-label="Rhode Island Association of School Committees">Rhode Island Association of School Committees</a>
+                                           
+                                        </h4>
+                                    </div>
+                                        </div>
+<div class="org-list__item">
+                                        <a class="org-list__item-logo" href="https://asbsd.org" target="_blank" rel="noopener noreferrer" aria-label="Associated School Boards of South Dakota (ASBSD)">
+                                            <img src="https://assets-us-01.kc-usercontent.com:443/37044744-256f-009a-8039-e00bdaabaf39/beefc468-db01-408e-9ab7-02755ee1288e/ASBSD-Logo.png" alt="Associated School Boards of South Dakota (ASBSD)" loading="lazy">
+                                        </a>
+                                    <div class="org-list__item-content">
+                                        <h4 class="org-list__item-name" id="associated-school-boards-of-south-dakota">
+                                                    <a href="https://asbsd.org" target="blank" aria-label="Associated School Boards of South Dakota">Associated School Boards of South Dakota</a>
+                                           
+                                        </h4>
+                                    </div>
+                                        </div>
+<div class="org-list__item">
+                                        <a class="org-list__item-logo" href="https://www.trpa.net/" target="_blank" rel="noopener noreferrer" aria-label="Tennessee Recreation and Parks Association (TRPA)">
+                                            <img src="https://assets-us-01.kc-usercontent.com:443/37044744-256f-009a-8039-e00bdaabaf39/9fa767a4-5362-412b-8f04-bbf8ec436acd/trpra_logo.png" alt="Tennessee Recreation and Parks Association (TRPA)" loading="lazy">
+                                        </a>
+                                    <div class="org-list__item-content">
+                                        <h4 class="org-list__item-name" id="tennessee-recreation-and-parks-association">
+                                                    <a href="https://www.trpa.net/" target="blank" aria-label="Tennessee Recreation and Parks Association">Tennessee Recreation and Parks Association</a>
+                                           
+                                        </h4>
+                                    </div>
+                                        </div>
+<div class="org-list__item">
+                                        <a class="org-list__item-logo" href="https://tsba.net/" target="_blank" rel="noopener noreferrer" aria-label="Tennessee School Boards Association (TSBA)">
+                                            <img src="https://assets-us-01.kc-usercontent.com:443/37044744-256f-009a-8039-e00bdaabaf39/47677079-5b71-46c8-b134-f862d9b9bb57/TSBA_logo.png" alt="Tennessee School Boards Association (TSBA)" loading="lazy">
+                                        </a>
+                                    <div class="org-list__item-content">
+                                        <h4 class="org-list__item-name" id="tennessee-school-boards-association">
+                                                    <a href="https://tsba.net/" target="blank" aria-label="Tennessee School Boards Association">Tennessee School Boards Association</a>
+                                           
+                                        </h4>
+                                    </div>
+                                        </div>
+<div class="org-list__item">
+                                        <a class="org-list__item-logo" href="https://www.vsba.org/" target="_blank" rel="noopener noreferrer" aria-label="Virginia School Boards Association (VSBA)">
+                                            <img src="https://assets-us-01.kc-usercontent.com:443/37044744-256f-009a-8039-e00bdaabaf39/f2e0716b-8bf1-45b7-b79b-810afd3211c9/VSBA-logo.jpg" alt="Virginia School Boards Association (VSBA)" loading="lazy">
+                                        </a>
+                                    <div class="org-list__item-content">
+                                        <h4 class="org-list__item-name" id="virginia-school-boards-association">
+                                                    <a href="https://www.vsba.org/" target="blank" aria-label="Virginia School Boards Association">Virginia School Boards Association</a>
+                                           
+                                        </h4>
+                                    </div>
+                                        </div>
+<div class="org-list__item">
+                                        <a class="org-list__item-logo" href="https://wssda.org/" target="_blank" rel="noopener noreferrer" aria-label="Washington State School Directors' Association (WSSDA)">
+                                            <img src="https://assets-us-01.kc-usercontent.com:443/37044744-256f-009a-8039-e00bdaabaf39/13898bb2-a206-4bea-a24f-4e33121d70e7/wssda-logo.png" alt="Washington State School Directors' Association (WSSDA)" loading="lazy">
+                                        </a>
+                                    <div class="org-list__item-content">
+                                        <h4 class="org-list__item-name" id="washington-state-school-directors-association">
+                                                    <a href="https://wssda.org/" target="blank" aria-label="Washington State School Directors' Association">Washington State School Directors' Association</a>
+                                           
+                                        </h4>
+                                    </div>
+                                        </div>
+<div class="org-list__item">
+                                        <a class="org-list__item-logo" href="https://www.wsba-wy.org/" target="_blank" rel="noopener noreferrer" aria-label="Wyoming School Boards Association (WSBA)">
+                                            <img src="https://assets-us-01.kc-usercontent.com:443/37044744-256f-009a-8039-e00bdaabaf39/fbf39efc-d523-4aec-a0b1-ab623c759dc7/wsba_logo.png" alt="Wyoming School Boards Association (WSBA)" loading="lazy">
+                                        </a>
+                                    <div class="org-list__item-content">
+                                        <h4 class="org-list__item-name" id="wyoming-school-boards-association">
+                                                    <a href="https://www.wsba-wy.org/" target="blank" aria-label="Wyoming School Boards Association">Wyoming School Boards Association</a>
+                                           
+                                        </h4>
+                                    </div>
+                                        </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>    </div>
+</section>
+</main><footer class="footer">
+    <div class="footer__main">
+        <div class="footer__inner">
+            <div class="footer__col">
+                <!-- TODO: Update to take first item only -->
+                <a class="footer__logo" href="/" aria-label="Logo">
+									<img src="https://assets-us-01.kc-usercontent.com:443/37044744-256f-009a-8039-e00bdaabaf39/fd48e85d-a682-488b-aacd-2ae2576b695a/BuyBoard%20Purchasing%20Coop%20Logo_white%20outline.svg" alt="BuyBoard Purchasing Cooperative logo, svg with white stroke" width="" height="" loading="lazy">
+								</a>
+<div class="footer__address">
+    <div>P.O. Box 400</div>
+    <div>Austin, Texas 78767-0400</div>
+</div>            </div>
+            <div class="footer__col footer__col--2">
+                <ul class="footer__links">
+<li class="footer__link"><a href="/join" aria-label="How To Join Link">How To Join</a></li>
+<li class="footer__link"><a href="/contact-us" aria-label="Contact Us Link">Contact Us</a></li>
+                </ul>
+            </div>
+            <div class="footer__col">
+                <ul class="footer__links">
+                    <li class="footer__link-title">
+                        <h4 id="connect-with-us">Connect With Us</h4>
+                    </li>
+<li class="footer__link"><i class="blue-icon-phone"></i><a href="tel:1-800-695-2919" aria-label=" phone number Link">800-695-2919 </a></li>
+<li class="footer__link"><i class="blue-icon-envelope"></i><a href="mailto:info@buyboard.com" aria-label=" Email Link">info@buyboard.com</a></li>
+                    <li class="footer__link footer__link--socials">
+
+
+<a class="footer__link--social" href="https://x.com/buyboardcoop" aria-label="BuyBoard on X Link" target="_blank"><i class="blue-icon-x-logo"></i></a>
+
+
+
+<a class="footer__link--social" href="https://www.facebook.com/BuyBoardCoop/" aria-label="facebook Link" target="_blank"><i class="blue-icon-facebook"></i></a>
+
+
+
+<a class="footer__link--social" href="https://www.linkedin.com/company/buyboardcoop/" aria-label="linkedin Link" target="_blank"><i class="blue-icon-linked-in"></i></a>
+
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </div>
+    <div class="footer__legal">
+        <div class="footer__inner">
+            <div class="footer__legal-copyright">
+                Copyright 1995-2026 Texas Association of School Boards, Inc. All Rights Reserved
+            </div>
+            <div class="footer__legal-links">
+                <span>
+<a href="/privacy-policy" aria-label="Privacy Policy link">Privacy Policy</a>
+                </span>
+                <span>
+<a href="/terms-and-conditions-of-use" aria-label="Terms and Conditions of Use link">Terms and Conditions of Use</a>
+                </span>
+            </div>
+        </div>
+    </div>
+</footer>    </div>
+    
+    <link rel="stylesheet" href="https://www.buyboard.com/js/index.css?v=O0JCuGD8JXa9ZmwY_ixwlJy08z4HcGHHSWIiAXhUSh0">
+    
+    <!--For preview mode-->
+    
+</body>
+
+</html>

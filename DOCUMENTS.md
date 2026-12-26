@@ -2,7 +2,7 @@
 
 The laws, codes, manuals, policies and contract papers Agora has collected, and the research done on them. Written by `npm run index:documents` from the README beside each set, so change those and run it again.
 
-**814 documents**, 723 of them read for a rule or a contract, and **316 research files**. **1639 more** were saved from the research's links and [nobody has read them yet](#saved-and-not-read-yet).
+**814 documents**, 723 of them read for a rule or a contract, and **317 research files**. **2253 more** were saved from the research's links and [nobody has read them yet](#saved-and-not-read-yet).
 
 What couldn't be stored, with its link and the reason, is under [Not kept here](seed/rules/source/README.md#not-kept-here).
 
@@ -87,6 +87,7 @@ What each file is, who made it and how far to trust it: [research/README.md](res
 - [download-results/2026-12-26-run-51907457676.csv](research/download-results/2026-12-26-run-51907457676.csv)
 - [download-results/2026-12-26-run-51908096633.csv](research/download-results/2026-12-26-run-51908096633.csv)
 - [download-results/2026-12-26-run-51908350093.csv](research/download-results/2026-12-26-run-51908350093.csv)
+- [download-results/2026-12-26-run-51916978902.csv](research/download-results/2026-12-26-run-51916978902.csv)
 - [download-results/2026-12-26-states-and-coops.csv](research/download-results/2026-12-26-states-and-coops.csv)
 - [found-links.csv](research/found-links.csv)
 - [handoff-2026-12-26/agencies.csv](research/handoff-2026-12-26/agencies.csv)
@@ -1781,16 +1782,85 @@ What each file is, who made it and how far to trust it: [research/README.md](res
 
 Documents and web pages the research links to, kept as they were on the day. No rule in Agora rests on these copies.
 
+### 31 states
+
+- [Association of Educational Purchasing Agencies (AEPA)](research/documents/31-states/association-of-educational-purchasing-agencies-aepa-190909.html) ([where it came from](https://hopeprescott.com/?p=192510))
+- [Association of Educational Purchasing Agencies (AEPA)](research/documents/31-states/association-of-educational-purchasing-agencies-aepa.html) ([where it came from](https://sos.ks.gov/publications/Register/Volume-44/Issues/Issue-52/12-25-25-53716.html))
+- [Association of Educational Purchasing Agencies (AEPA)](research/documents/31-states/association-of-educational-purchasing-agencies-aepa.pdf) ([where it came from](https://www.kcda.org/file%20library/vendor%20bid%20documents/2025%20aepa/aepa_025-b_part-b_terms_conditions.pdf))
+
 ### Abilene
 
 - [Taylor County: Purchasing web page](research/documents/abilene/taylor-county-purchasing-web-page.html) ([where it came from](https://www.taylorcounty.texas.gov/172/Purchasing))
 - [Taylor County: Taylor County document 1604 (title not shown; from purchasing policy search)](research/documents/abilene/taylor-county-taylor-county-document-1604-title-not-shown-from-purchasing-policy-sea.docx) ([where it came from](https://www.taylorcounty.texas.gov/DocumentCenter/View/1604))
 - [Taylor County: Taylor County Policy and Procedures Manual (web page)](research/documents/abilene/taylor-county-taylor-county-policy-and-procedures-manual-web-page.html) ([where it came from](https://www.taylorcounty.texas.gov/413/Taylor-County-Policy-and-Procedures-Manu))
 
+### Alabama
+
+- [Alabama County Joint Bid Program](research/documents/alabama/alabama-county-joint-bid-program.pdf)
+- [Alabama K-12 Joint Purchasing Program (ALJP)](research/documents/alabama/alabama-k-12-joint-purchasing-program-aljp-aa97a2.html) ([where it came from](https://educational-technology.alsde.edu/home-edtech-programs/aljp/aljp-qa))
+- [Alabama K-12 Joint Purchasing Program (ALJP)](research/documents/alabama/alabama-k-12-joint-purchasing-program-aljp-ff46a0.html) ([where it came from](https://aljp.alsde.edu/Contracts.aspx))
+- [Alabama K-12 Joint Purchasing Program (ALJP)](research/documents/alabama/alabama-k-12-joint-purchasing-program-aljp.html) ([where it came from](https://educational-technology.alsde.edu/home-edtech-programs/aljp))
+- [Alabama SB115 enrolled, 2026 session](research/documents/alabama/alabama-sb115-enrolled-2026-session.pdf) ([where it came from](https://alaleg.gov/files/pdf/SearchableInstruments/2026RS/SB115-enr.pdf))
+- [Alabama Statewide Procurement for child nutrition](research/documents/alabama/alabama-statewide-procurement-for-child-nutrition.html) ([where it came from](https://www.alabamaachieves.org/?p=12388))
+- [East Alabama Cooperative Purchasing Association (EACPA)](research/documents/alabama/east-alabama-cooperative-purchasing-association-eacpa.html) ([where it came from](https://earpdc.org/co-op-purchasing/))
+- [East Alabama Cooperative Purchasing Association (EACPA)](research/documents/alabama/east-alabama-cooperative-purchasing-association-eacpa.pdf) ([where it came from](https://earpdc.org/wp-content/uploads/2020/11/EACPA_Brochure-Original.pdf))
+- [Examiners of Public Accounts, approved purchasing cooperatives page](research/documents/alabama/examiners-of-public-accounts-approved-purchasing-cooperatives-page.html) ([where it came from](https://alison.legislature.state.al.us/epa-purchasing-coops))
+- [Purchasing Association of Central Alabama (PACA), partners page](research/documents/alabama/purchasing-association-of-central-alabama-paca-partners-page.html) ([where it came from](https://jeffcobids.jccal.org/Partners.aspx))
+
+### Alaska
+
+- [4 AAC 31.080, Cornell LII copy](research/documents/alaska/4-aac-31-080-cornell-lii-copy.html) ([where it came from](https://www.law.cornell.edu/regulations/alaska/4-AAC-31.080))
+- [AS 36.30.850, Onecle copy](research/documents/alaska/as-36-30-850-onecle-copy.html) ([where it came from](https://law.onecle.com/alaska/title-36/36.30.850.html))
+- [BuyBoard through the Association of Alaska School Boards](research/documents/alaska/buyboard-through-the-association-of-alaska-school-boards.html) ([where it came from](https://aasb.org/news/streamline-your-districts-purchasing-with-buyboard/))
+
+### All 50 states and the district of columb
+
+- [Allied States Cooperative](research/documents/all-50-states-and-the-district-of-columb/allied-states-cooperative-7fb023.html) ([where it came from](https://www.alliedstatescooperative.com/membership.php))
+- [Allied States Cooperative](research/documents/all-50-states-and-the-district-of-columb/allied-states-cooperative.html) ([where it came from](https://www.alliedstatescooperative.com/membership_list.php))
+
+### All 50 states the district of columbia a
+
+- [NASPO ValuePoint](research/documents/all-50-states-the-district-of-columbia-a/naspo-valuepoint-0ec98d.html) ([where it came from](https://www.naspovaluepoint.org/?p=1408))
+- [NASPO ValuePoint](research/documents/all-50-states-the-district-of-columbia-a/naspo-valuepoint-6fa848.html) ([where it came from](https://www.naspovaluepoint.org/portfolios/software-value-added-reseller-svar/))
+- [NASPO ValuePoint](research/documents/all-50-states-the-district-of-columbia-a/naspo-valuepoint-b36cee.html) ([where it came from](https://www.naspovaluepoint.org/portfolios/office-supplies/))
+- [NASPO ValuePoint](research/documents/all-50-states-the-district-of-columbia-a/naspo-valuepoint.html) ([where it came from](https://www.naspovaluepoint.org/?p=1355))
+
+### All states
+
+- [NPPGov (National Purchasing Partners)](research/documents/all-states/nppgov-national-purchasing-partners.html) ([where it came from](https://www.orcities.org/programs-services/services/npp))
+- [NPPGov (National Purchasing Partners)](research/documents/all-states/nppgov-national-purchasing-partners.pdf) ([where it came from](https://www.carsoncity.gov/home/showpublisheddocument/80651/637903890812800000))
+- [Pavilion (formerly CoProcure), a contract search site](research/documents/all-states/pavilion-formerly-coprocure-a-contract-search-site-18765f.html) ([where it came from](https://withpavilion.com/about/resources/coprocure-is-now-pavilion))
+- [Pavilion (formerly CoProcure), a contract search site](research/documents/all-states/pavilion-formerly-coprocure-a-contract-search-site.html) ([where it came from](https://www.withpavilion.com/agencies))
+
+### All states and territories
+
+- [GSA Cooperative Purchasing](research/documents/all-states-and-territories/gsa-cooperative-purchasing.html) ([where it came from](https://www.gsa.gov/buy-through-us/purchasing-programs/programs-for-state-and-local-governments))
+
+### All states canada is served through cano
+
+- [Sourcewell](research/documents/all-states-canada-is-served-through-cano/register.html) ([where it came from](https://sourcewell-mn.gov/register))
+
+### All states outside texas texas agencies
+
+- [BuyBoard, National Purchasing Cooperative](research/documents/all-states-outside-texas-texas-agencies/buyboard-national-purchasing-cooperative-5d6ed5.html) ([where it came from](https://buyboard.com/national/sponsoring-associations))
+- [BuyBoard, National Purchasing Cooperative](research/documents/all-states-outside-texas-texas-agencies/buyboard-national-purchasing-cooperative-60caa6.html) ([where it came from](https://www.buyboard.com/national/resources/national-interlocal-participation-agreement))
+- [BuyBoard, National Purchasing Cooperative](research/documents/all-states-outside-texas-texas-agencies/buyboard-national-purchasing-cooperative-d54bc9.html) ([where it came from](https://www.buyboard.com/national/faq))
+- [BuyBoard, National Purchasing Cooperative](research/documents/all-states-outside-texas-texas-agencies/buyboard-national-purchasing-cooperative.html) ([where it came from](https://www.buyboard.com/national/how-to-join))
+- [BuyBoard, National Purchasing Cooperative](research/documents/all-states-outside-texas-texas-agencies/buyboard-national-purchasing-cooperative.pdf) ([where it came from](https://app.buyboard.com/Reports/CurrentCustomers_All.pdf))
+
 ### Amarillo
 
 - [Potter County: Potter County Purchasing Policy and Procedures Manual](research/documents/amarillo/potter-county-potter-county-purchasing-policy-and-procedures-manual.pdf) ([where it came from](https://newtools.cira.state.tx.us/upload/page/7483/docs/Purchasing/PU-policy.pdf))
 - [Potter County: Potter County Purchasing web page](research/documents/amarillo/potter-county-potter-county-purchasing-web-page.html) ([where it came from](https://newtools.cira.state.tx.us/page/potter.Purchasing))
+
+### Arizona
+
+- [Ariz. Admin. Code R7-2-1196, Cornell copy](research/documents/arizona/ariz-admin-code-r7-2-1196-cornell-copy.html) ([where it came from](https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R7-2-1196))
+
+### Arkansas
+
+- [Arkansas education service cooperatives (15)](research/documents/arkansas/arkansas-education-service-cooperatives-15-38b08a.html) ([where it came from](https://adedata.arkansas.gov/LEA/Home/coops))
+- [Arkansas education service cooperatives (15)](research/documents/arkansas/arkansas-education-service-cooperatives-15.html) ([where it came from](https://adedata.arkansas.gov/statewide/reportlist/Districts/CountyListCoop.aspx?page=12))
 
 ### Atlanta
 
@@ -1876,6 +1946,15 @@ Documents and web pages the research links to, kept as they were on the day. No 
 - [City of Austin: Procurement policies and programs page](research/documents/austin/city-of-austin-procurement-policies-and-programs-page.html) ([where it came from](https://www.austintexas.gov/page/procurement-policies-and-programs))
 - [City of Austin: Small Business Procurement Program](research/documents/austin/city-of-austin-small-business-procurement-program.html) ([where it came from](https://www.austintexas.gov/financial-services/small-business-procurement-program))
 
+### Az
+
+- [Greater Phoenix Purchasing Consortium of Schools (GPPCS)](research/documents/az/greater-phoenix-purchasing-consortium-of-schools-gppcs.html) ([where it came from](https://www.withpavilion.com/cooperatives/gppcs))
+- [Strategic Alliance for Volume Expenditures (SAVE)](research/documents/az/strategic-alliance-for-volume-expenditures-save.pdf) ([where it came from](https://tubacfire.specialdistrict.org/files/d02d4ade5/19-Tubac-Fire-District-SAVE-AGREEMENT.pdf))
+
+### Az 2015 list also has a few out of state
+
+- [Arizona State Purchasing Cooperative](research/documents/az-2015-list-also-has-a-few-out-of-state/arizona-state-purchasing-cooperative.html) ([where it came from](https://azdoa.gov/about/services/register-arizona-cooperative-membership))
+
 ### Baltimore
 
 - [Anne Arundel County: 1-21 final](research/documents/baltimore/anne-arundel-county-1-21-final.pdf) ([where it came from](https://aacounty.org/sites/default/files/2023-04/1-21-final.pdf))
@@ -1948,6 +2027,24 @@ Documents and web pages the research links to, kept as they were on the day. No 
 - [Niagara Frontier Transportation Authority: Procurement Guidelines of NFTA and NFTM](research/documents/buffalo/niagara-frontier-transportation-authority-procurement-guidelines-of-nfta-and-nftm.pdf) ([where it came from](https://elements.nfta.com/media/stpatulz/procurement-guidelines-of-nfta-and-nftm-effective-4-24-24.pdf))
 - [Niagara Frontier Transportation Authority: Procurement Guidelines (older)](research/documents/buffalo/niagara-frontier-transportation-authority-procurement-guidelines-older.pdf) ([where it came from](https://elements.nfta.com/media/1817/procurement-guidelines.pdf))
 
+### Built for pennsylvania open in all 50 st
+
+- [PEPPM](research/documents/built-for-pennsylvania-open-in-all-50-st/peppm.html) ([where it came from](https://www.dlt.com/government-it-contracts/pennsylvania-education-purchasing-program-microcomputers-peppm-california))
+
+### Ca
+
+- [Bay Area Chemical Consortium (BACC)](research/documents/ca/bay-area-chemical-consortium-bacc.pdf) ([where it came from](https://www.nidwater.com/files/6fa4b9aa7/01282026_BOD_4D-Final.pdf))
+- [CALACT/Basin Transit vehicle purchasing cooperative](research/documents/ca/calact-basin-transit-vehicle-purchasing-cooperative-554896.html) ([where it came from](https://calact.org/programs/mbta-bus-procurement/))
+- [CALACT/Basin Transit vehicle purchasing cooperative](research/documents/ca/calact-basin-transit-vehicle-purchasing-cooperative.html) ([where it came from](https://calact.org/programs/))
+- [California Multiple Award Schedules (CMAS) and other state leveraged agreements](research/documents/ca/california-multiple-award-schedules-cmas-and-other-state-leveraged-agr.html) ([where it came from](https://www.dgs.ca.gov/PD/About/Page-Content/PD-Branch-Intro-Accordion-List/Acquisitions/Leveraged-Procurement-Agreements))
+- [CollegeBuys](research/documents/ca/collegebuys.html) ([where it came from](https://foundationccc.org/CollegeBuys))
+- [Fallbrook Region Food Services Purchasing Cooperative](research/documents/ca/fallbrook-region-food-services-purchasing-cooperative.pdf) ([where it came from](https://www.fuesd.org/wp-content/uploads/2026/02/RFP-429-25-26-Complete-packet.pdf))
+- [LACOE Standard School Supplies and Equipment bid](research/documents/ca/lacoe-standard-school-supplies-and-equipment-bid.pdf)
+- [School Project for Utility Rate Reduction (SPURR)](research/documents/ca/school-project-for-utility-rate-reduction-spurr.html) ([where it came from](https://www.casbo.org/buyers-guide/spurr-school-project-for-utility-rate-reduction/))
+- [School Project for Utility Rate Reduction (SPURR)](research/documents/ca/school-project-for-utility-rate-reduction-spurr.pdf) ([where it came from](https://www.ccleague.org/wp-content/uploads/spurr_faq_final-1.pdf))
+- [SoCal Procurement Alliance](research/documents/ca/socal-procurement-alliance.html) ([where it came from](https://cpo.oc.gov/socal-procurement-alliance))
+- [SoCal Procurement Alliance](research/documents/ca/socal-procurement-alliance.pdf) ([where it came from](https://cpo.oc.gov/sites/cpo/files/2026-08/SoCal%20Procurement%20Alliance%20-%20Roster%208.19.26.pdf))
+
 ### California
 
 - [California Department of Education: School Bidding Quick Reference](research/documents/california/california-department-of-education-school-bidding-quick-reference.html) ([where it came from](https://www.cde.ca.gov/ls/fa/biddingquickref.asp))
@@ -1956,9 +2053,17 @@ Documents and web pages the research links to, kept as they were on the day. No 
 - [Department of General Services: State Administrative Manual 3503, Competitive Purchasing](research/documents/california/department-of-general-services-state-administrative-manual-3503-competitive-purchasing.html) ([where it came from](https://www.dgs.ca.gov/Resources/SAM/TOC/3500/3503))
 - [Department of General Services: State Contracting Manual 1611 Cooperative Agreements](research/documents/california/department-of-general-services-state-contracting-manual-1611-cooperative-agreements.html) ([where it came from](https://www.dgs.ca.gov/PD/Resources/SCM/TOC/16/16-11))
 - [Department of General Services: State Contracting Manual, chapter 1600, Acquisition Method, Leveraged Procurements](research/documents/california/department-of-general-services-state-contracting-manual-chapter-1600-acquisition-method-leveraged-pro.html) ([where it came from](https://www.dgs.ca.gov/PD/Resources/SCM/TOC/16/Chapter-View))
-- [Department of General Services: State Contracting Manual, Scope of Purchasing Authority, 100.2](research/documents/california/department-of-general-services-state-contracting-manual-scope-of-purchasing-authority-100-2.html) ([where it came from](https://www.dgs.ca.gov/PD/Resources/SCM/TOC/1/1-2))
+- [Department of General Services: State Contracting Manual, Chapter 1, section 1-2](research/documents/california/department-of-general-services-state-contracting-manual-scope-of-purchasing-authority-100-2.html) ([where it came from](https://www.dgs.ca.gov/PD/Resources/SCM/TOC/1/1-2))
 - [Department of General Services: State Contracting Manual Volume 1](research/documents/california/department-of-general-services-state-contracting-manual-volume-1.pdf) ([where it came from](https://www.dgs.ca.gov/-/media/Divisions/OLS/Resources/SCM-VI---06-2026-Update/SCM-V1-Full-Version-June-2026-Final.pdf))
 - [Department of General Services: State Contracting Manual Volume 2 Procurement](research/documents/california/department-of-general-services-state-contracting-manual-volume-2-procurement.pdf) ([where it came from](https://www.dgs.ca.gov/-/media/Divisions/PD/PTCS/OPPL/SCM/SCM-Vol2-PDF.pdf))
+- [Government Code 4526, public.law copy](research/documents/california/government-code-4526-public-law-copy.html) ([where it came from](https://california.public.law/codes/government_code_section_4526))
+- [Government Code 54202, public.law copy](research/documents/california/government-code-54202-public-law-copy.html) ([where it came from](https://california.public.law/codes/government_code_section_54202))
+- [Office of Public School Construction, Piggyback Contracts page](research/documents/california/office-of-public-school-construction-piggyback-contracts-page.html) ([where it came from](https://www.dgs.ca.gov/OPSC/Resources/Page-Content/Office-of-Public-School-Construction-Resources-List-Folder/Piggyback-Contracts-for-SAB-Administered-Programs))
+- [PCC 10298, public.law copy](research/documents/california/pcc-10298-public-law-copy.html) ([where it came from](https://california.public.law/codes/public_contract_code_section_10298))
+- [PCC 10299, public.law copy](research/documents/california/pcc-10299-public-law-copy.html) ([where it came from](https://california.public.law/codes/public_contract_code_section_10299))
+- [PCC 1100.7, public.law copy](research/documents/california/pcc-1100-7-public-law-copy.html) ([where it came from](https://california.public.law/codes/public_contract_code_section_1100.7))
+- [PCC 20111, public.law copy](research/documents/california/pcc-20111-public-law-copy.html) ([where it came from](https://california.public.law/codes/public_contract_code_section_20111))
+- [State Contracting Manual, section 14-05-1](research/documents/california/state-contracting-manual-section-14-05-1.html) ([where it came from](https://www.dgs.ca.gov/PD/Resources/SCM/TOC/14/14-05-1))
 - [University of California Santa Barbara: Federal funds dollar thresholds (one campus, not statewide)](research/documents/california/university-of-california-santa-barbara-federal-funds-dollar-thresholds-one-campus-not-statewide.html) ([where it came from](https://bfs.ucsb.edu/procurement/buying-goods-and-services/federal-funds/procurement-services/dollar-thresholds))
 
 ### Charlotte
@@ -2110,6 +2215,17 @@ Documents and web pages the research links to, kept as they were on the day. No 
 - [Northeast Ohio Regional Sewer District: Procurement page](research/documents/cleveland/northeast-ohio-regional-sewer-district-procurement-page.html) ([where it came from](https://www.neorsd.org/business-home/procurement/))
 - [Northeast Ohio Regional Sewer District: Small Business Enterprise Program policy](research/documents/cleveland/northeast-ohio-regional-sewer-district-small-business-enterprise-program-policy.pdf) ([where it came from](https://www.neorsd.org/wordpress/wp-content/uploads/2017/01/SBE-Policy-rev-02_08_16-1.pdf))
 
+### Co
+
+- [CASB Food Services Cooperative](research/documents/co/casb-food-services-cooperative.html) ([where it came from](https://casb.org/food-services-cooperative))
+- [Colorado BOCES Association Food Cooperative (and AEPA/CBA contracts)](research/documents/co/colorado-boces-association-food-cooperative-and-aepa-cba-contracts-5a31e2.html) ([where it came from](https://www.coloradoboces.org/?p=1838))
+- [Colorado BOCES Association Food Cooperative (and AEPA/CBA contracts)](research/documents/co/colorado-boces-association-food-cooperative-and-aepa-cba-contracts-e15fac.pdf) ([where it came from](https://www.coloradoboces.org/wp-content/uploads/2025/08/2025-26-CBA-Member-Directory.pdf))
+- [Colorado BOCES Association Food Cooperative (and AEPA/CBA contracts)](research/documents/co/colorado-boces-association-food-cooperative-and-aepa-cba-contracts.html) ([where it came from](https://www.coloradoboces.org/boces-amp-districts/))
+- [Colorado BOCES Association Food Cooperative (and AEPA/CBA contracts)](research/documents/co/colorado-boces-association-food-cooperative-and-aepa-cba-contracts.pdf) ([where it came from](https://www.coloradoboces.org/wp-content/uploads/2025/01/RFP-2025-26-FINAL-1.pdf))
+- [Colorado Multiple Assembly of Procurement Officials (MAPO)](research/documents/co/colorado-multiple-assembly-of-procurement-officials-mapo.pdf)
+- [Colorado State Price Agreements](research/documents/co/colorado-state-price-agreements-46b785.html) ([where it came from](https://osc.colorado.gov/spco/nonprofit-cooperative-agreements))
+- [Colorado State Price Agreements](research/documents/co/colorado-state-price-agreements.html) ([where it came from](https://osc.colorado.gov/spco/state-price-agreements))
+
 ### College station bryan
 
 - [City of College Station: Contracts and Procurement (web page)](research/documents/college-station-bryan/city-of-college-station-contracts-and-procurement-web-page.html) ([where it came from](https://www.cstx.gov/your-government/budget-and-finance/financial-transparency/contracts-and-procurement/))
@@ -2119,6 +2235,8 @@ Documents and web pages the research links to, kept as they were on the day. No 
 ### Colorado
 
 - [Office of the State Architect: Public Projects bidding statutes and policy](research/documents/colorado/office-of-the-state-architect-public-projects-bidding-statutes-and-policy.pdf) ([where it came from](https://osa.colorado.gov/sites/osa/files/documents/PublicProjects.pdf))
+- [State Purchasing and Contracts Office, Cooperative Purchasing Agreements](research/documents/colorado/state-purchasing-and-contracts-office-cooperative-purchasing-agreement.html) ([where it came from](https://osc.colorado.gov/cooperative-purchasing-agreements))
+- [State Purchasing and Contracts Office, Procurement Resources](research/documents/colorado/state-purchasing-and-contracts-office-procurement-resources.html) ([where it came from](https://osc.colorado.gov/spco/procurement-resources))
 - [University of Colorado: Procurement rule updates, January 1, 2026 (University of Colorado only)](research/documents/colorado/university-of-colorado-procurement-rule-updates-january-1-2026-university-of-colorado-only.html) ([where it came from](https://www.cu.edu/psc/psc-communicator/posts/procurement-rule-updates-coming-january-1-2026))
 
 ### Columbus
@@ -2139,7 +2257,11 @@ Documents and web pages the research links to, kept as they were on the day. No 
 ### Connecticut
 
 - [Department of Administrative Services: DAS Purchasing Policy and Procedures Manual](research/documents/connecticut/department-of-administrative-services-das-purchasing-policy-and-procedures-manual.html) ([where it came from](https://portal.ct.gov/das/knowledge-base/articles/policies/das-purchasing-policy/das-purchasing-policy-and-procedures-manual))
+- [General Statutes chapter 173, 2026 supplement](research/documents/connecticut/general-statutes-chapter-173-2026-supplement.html) ([where it came from](https://prdext3.cga.ct.gov/2026/sup/chap_173.htm))
 - [General Statutes Chapter 58: State purchasing law including cooperative purchasing 4a-53](research/documents/connecticut/general-statutes-chapter-58-state-purchasing-law-including-cooperative-purchasing-4a-53.html) ([where it came from](https://www.cga.ct.gov/current/pub/chap_058.htm))
+- [General Statutes chapter 98, 2026 supplement](research/documents/connecticut/general-statutes-chapter-98-2026-supplement.html) ([where it came from](https://www.cga.ct.gov/2026/sup/chap_098.htm))
+- [Legislative research report 2017-R-0360](research/documents/connecticut/legislative-research-report-2017-r-0360.pdf) ([where it came from](https://www.cga.ct.gov/2017/rpt/pdf/2017-R-0360.pdf))
+- [Legislative research report 2026-R-0021](research/documents/connecticut/legislative-research-report-2026-r-0021.pdf) ([where it came from](https://cga.ct.gov/2026/rpt/pdf/2026-R-0021.pdf))
 
 ### Corpus christi
 
@@ -2147,6 +2269,13 @@ Documents and web pages the research links to, kept as they were on the day. No 
 - [Nueces County: Nueces County document 22459 (title not shown; from purchasing manual search)](research/documents/corpus-christi/nueces-county-nueces-county-document-22459-title-not-shown-from-purchasing-manual-se.pdf) ([where it came from](https://nuecesco.com/home/showpublisheddocument/22459/636966439092930000))
 - [Nueces County: Nueces County Purchase Order Standard Terms and Conditions](research/documents/corpus-christi/nueces-county-nueces-county-purchase-order-standard-terms-and-conditions.pdf) ([where it came from](https://nuecesco.com/home/showpublisheddocument/31423/638531989855830000))
 - [Nueces County: Purchasing: description of office (web page)](research/documents/corpus-christi/nueces-county-purchasing-description-of-office-web-page.html) ([where it came from](https://www.nuecesco.com/county-services/purchasing/description-of-office))
+
+### Ct
+
+- [CREC Cooperative Purchasing (CREC Marketplace)](research/documents/ct/crec-cooperative-purchasing-crec-marketplace.html) ([where it came from](https://crec.org/coop))
+- [State contracts open to municipalities (CTsource)](research/documents/ct/state-contracts-open-to-municipalities-ctsource-4a2651.html) ([where it came from](https://portal.ct.gov/das/procurement/contracting/das-procurement-services-for-municipalities/how-to))
+- [State contracts open to municipalities (CTsource)](research/documents/ct/state-contracts-open-to-municipalities-ctsource-6e5c5f.html) ([where it came from](https://portal.ct.gov/DAS/CTSource/CTsource-Resources/FAQ))
+- [State contracts open to municipalities (CTsource)](research/documents/ct/state-contracts-open-to-municipalities-ctsource.html) ([where it came from](https://portal.ct.gov/das/procurement/contracting/das-procurement-services-for-municipalities))
 
 ### Dallas fort worth
 
@@ -2331,8 +2460,21 @@ Documents and web pages the research links to, kept as they were on the day. No 
 - [Trinity Metro: Trinity Metro board packet](research/documents/dallas-fort-worth/trinity-metro-trinity-metro-board-packet.pdf) ([where it came from](https://www.ridetrinitymetro.org/wp-content/uploads/2025/01/Board-Packet-March-17-2025.pdf))
 - [University of North Texas at Dallas: Post-payment audit, University of North Texas at Dallas, Report 773-21-01 (Texas Comptroller)](research/documents/dallas-fort-worth/university-of-north-texas-at-dallas-post-payment-audit-university-of-north-texas-at-dallas-report-773-21-0.pdf) ([where it came from](https://fmx.cpa.texas.gov/fm/audit/ar23-1q/UNTD.pdf))
 
+### Dc md va
+
+- [Mid-Atlantic Purchasing Team (MAPT)](research/documents/dc-md-va/mid-atlantic-purchasing-team-mapt-8679b9.pdf) ([where it came from](https://ocp.dc.gov/sites/default/files/dc/sites/ocp/publication/attachments/COG%20rider%20clause%202018.pdf))
+- [Mid-Atlantic Purchasing Team (MAPT)](research/documents/dc-md-va/mid-atlantic-purchasing-team-mapt.pdf) ([where it came from](https://ocp.dc.gov/sites/default/files/dc/sites/ocp/publication/attachments/MAPT_Cooperative_Rider_Clause.pdf))
+
 ### Delaware
 
+- [Delaware central contracts](research/documents/delaware/delaware-central-contracts-f33b0e.pdf) ([where it came from](https://bidcondocs.delaware.gov/GSS/GSS_19668A_Pizza_itb.pdf))
+- [Delaware central contracts](research/documents/delaware/delaware-central-contracts.pdf) ([where it came from](https://mymarketplace.delaware.gov/documents/selling-to-the-state-guide.pdf?ver=0618))
+- [Delaware Code title 22 chapter 8](research/documents/delaware/delaware-code-title-22-chapter-8.html) ([where it came from](https://www.delcode.delaware.gov/title22/c008/sc01/index.html))
+- [Delaware Code title 29 chapter 69 subchapter I](research/documents/delaware/delaware-code-title-29-chapter-69-subchapter-i.html) ([where it came from](https://delcode.delaware.gov/title29/c069/sc01/index.html))
+- [Delaware Code title 29 chapter 69 subchapter II](research/documents/delaware/delaware-code-title-29-chapter-69-subchapter-ii.html) ([where it came from](https://delcode.delaware.gov/title29/c069/sc02/index.html))
+- [Delaware Code title 29 chapter 69 subchapter III](research/documents/delaware/delaware-code-title-29-chapter-69-subchapter-iii.html) ([where it came from](https://delcode.delaware.gov/title29/c069/sc03/index.html))
+- [Delaware Code title 29 chapter 69 subchapter IV](research/documents/delaware/delaware-code-title-29-chapter-69-subchapter-iv.html) ([where it came from](https://delcode.delaware.gov/title29/c069/sc04/index.html))
+- [Delaware school district nutrition departments prime vendor contract](research/documents/delaware/delaware-school-district-nutrition-departments-prime-vendor-contract.pdf) ([where it came from](https://bidcondocs.delaware.gov/RCCD/RCCD24006-PRIMEVNDR-rfp.pdf))
 - [Government Support Services: Small purchase thresholds and procedures](research/documents/delaware/government-support-services-small-purchase-thresholds-and-procedures.html) ([where it came from](https://mymarketplace.delaware.gov/agencies/spp.shtml))
 - [Title 29 Ch 69: State procurement code chapter](research/documents/delaware/title-29-ch-69-state-procurement-code-chapter.html) ([where it came from](https://delcode.delaware.gov/title29/c069/))
 
@@ -2430,10 +2572,15 @@ Documents and web pages the research links to, kept as they were on the day. No 
 - [Town of Parker: Sourcewell evidence for Town of Parker](research/documents/denver/town-of-parker-6378.html) ([where it came from](https://www.sourcewell-mn.gov/en-US/agencies/6378))
 - [Westminster: Bidding Opportunities (Doing Business with the City)](research/documents/denver/westminster-bidding-opportunities-doing-business-with-the-city.html) ([where it came from](https://www.westminsterco.gov/652/Bidding-Opportunities))
 
+### Described as a national cooperative purc
+
+- [Keystone Purchasing Network (KPN)](research/documents/described-as-a-national-cooperative-purc/keystone-purchasing-network-kpn-57a38e.html) ([where it came from](https://www.psba.org/partner/keystone-purchasing-network))
+- [Keystone Purchasing Network (KPN)](research/documents/described-as-a-national-cooperative-purc/keystone-purchasing-network-kpn.html) ([where it came from](https://www.sportsfield.com/kpn-cooperative-purchasing/))
+
 ### Detroit
 
 - [Detroit Public Schools Community District: Policy 6320, Purchasing](research/documents/detroit/detroit-public-schools-community-district-policy-6320-purchasing.pdf) ([where it came from](https://resources.finalsite.net/images/v1727223153/detroitk12org/efjbksyjh5foughldpav/po6320_purchasing.pdf))
-- [Oakland County: Cooperative Purchasing Program](research/documents/detroit/oakland-county-cooperative-purchasing-program.html) ([where it came from](https://www.oakgov.com/government/purchasing/g2g-marketplace/contracts/cooperative-purchasing-program))
+- [Oakland County Cooperative Purchasing Program (G2G Marketplace)](research/documents/detroit/oakland-county-cooperative-purchasing-program.html) ([where it came from](https://www.oaklandcountymi.gov/government/purchasing/g2g-marketplace/contracts/cooperative-purchasing-program))
 - [Oakland County: Purchasing Policies and Procedures](research/documents/detroit/oakland-county-purchasing-policies-and-procedures.html) ([where it came from](https://oakgov.com/government/purchasing/about-us/policies-procedures))
 - [Wayne County Airport Authority: Procurement and Contracting Ordinance](research/documents/detroit/wayne-county-airport-authority-procurement-and-contracting-ordinance.pdf) ([where it came from](https://cdn.metroairport.com/uploads/Procurement%20and%20Contracting%20Ordinance%20Revisions%20RES%2026-93.pdf))
 - [Wayne County: Procurement FAQs](research/documents/detroit/wayne-county-procurement-faqs.html) ([where it came from](https://www.waynecountymi.gov/Government/Departments/Management-Budget/Procurement/FAQs))
@@ -2463,10 +2610,32 @@ Documents and web pages the research links to, kept as they were on the day. No 
 
 ### Florida
 
+- [Attorney General Opinion AGO 84-29 (March 26, 1984)](research/documents/florida/attorney-general-opinion-ago-84-29-march-26-1984.html) ([where it came from](https://www.myfloridalegal.com/node/3934))
 - [Florida Administrative Code 60A-1: State purchasing rules](research/documents/florida/florida-administrative-code-60a-1-state-purchasing-rules.html) ([where it came from](https://www.flrules.org/gateway/RuleNo.asp?ID=60A-1))
+- [Florida Buy (AEPA member for Florida)](research/documents/florida/florida-buy-aepa-member-for-florida-14098e.html) ([where it came from](https://www.paec.org/wp/?p=309))
+- [Florida Buy (AEPA member for Florida)](research/documents/florida/florida-buy-aepa-member-for-florida.html) ([where it came from](https://www.paec.org/wp/about-us/history-of-paec/))
+- [Florida Municipal Power Agency Joint Purchase Project](research/documents/florida/florida-municipal-power-agency-joint-purchase-project-553c25.pdf) ([where it came from](https://portal.fmpa.com/wp-content/uploads/2024/08/Substation-Miscellaneous-Items-ITB-2024-206-FINAL.pdf))
+- [Florida Municipal Power Agency Joint Purchase Project](research/documents/florida/florida-municipal-power-agency-joint-purchase-project-838860.pdf) ([where it came from](https://portal.fmpa.com/wp-content/uploads/2022/06/FMPA-Member-Services-Brochure-2022.pdf))
+- [Florida Municipal Power Agency Joint Purchase Project](research/documents/florida/florida-municipal-power-agency-joint-purchase-project.pdf) ([where it came from](https://portal.fmpa.com/wp-content/uploads/2024/10/Concrete-Poles-Bid-2024.pdf))
+- [Florida Sheriffs Association Cooperative Purchasing Program](research/documents/florida/florida-sheriffs-association-cooperative-purchasing-program-7e6704.html) ([where it came from](https://flsheriffs.org/cpp))
+- [Florida Sheriffs Association Cooperative Purchasing Program](research/documents/florida/florida-sheriffs-association-cooperative-purchasing-program.html) ([where it came from](https://www.fl-counties.com/fsa/))
+- [Florida Statutes 2024, section 189.053](research/documents/florida/florida-statutes-2024-section-189-053.html) ([where it came from](https://www.flsenate.gov/Laws/statutes/2024/189.053))
+- [Florida Statutes 2025, section 112.08](research/documents/florida/florida-statutes-2025-section-112-08.html) ([where it came from](https://flsenate.gov/Laws/Statutes/2025/112.08))
+- [Florida Statutes 2026, section 166.021](research/documents/florida/florida-statutes-2026-section-166-021.html) ([where it came from](https://www.flsenate.gov/Laws/Statutes/2026/166.021))
+- [Florida Statutes 2026, section 190.033](research/documents/florida/florida-statutes-2026-section-190-033.html) ([where it came from](https://www.flsenate.gov/Laws/Statutes/2026/0190.033))
 - [Florida Statutes 255.20: Local public construction bidding law](research/documents/florida/florida-statutes-255-20-local-public-construction-bidding-law.html) ([where it came from](https://www.flsenate.gov/Laws/Statutes/2026/0255.20))
 - [Florida Statutes Chapter 163: Interlocal cooperation law section 163.01](research/documents/florida/florida-statutes-chapter-163-interlocal-cooperation-law-section-163-01.html) ([where it came from](https://www.flsenate.gov/Laws/Statutes/2026/Chapter163/All))
 - [Florida Statutes Chapter 287: Procurement of personal property and services](research/documents/florida/florida-statutes-chapter-287-procurement-of-personal-property-and-services.html) ([where it came from](https://www.flsenate.gov/Laws/Statutes/2026/Chapter287/All))
+- [Heartland Educational Consortium](research/documents/florida/heartland-educational-consortium.html) ([where it came from](https://www.heartlanded.org/page/member-districts))
+- [Southeast Florida Governmental Purchasing Cooperative Group (SEFL-COOP)](research/documents/florida/southeast-florida-governmental-purchasing-cooperative-group-sefl-coop-41cc91.html) ([where it came from](https://withpavilion.com/about/resources/regional-models-for-collaboration-county-led-vs-a-regional-cooperative-651ca))
+- [Southeast Florida Governmental Purchasing Cooperative Group (SEFL-COOP)](research/documents/florida/southeast-florida-governmental-purchasing-cooperative-group-sefl-coop-436693.html) ([where it came from](https://nigpsefl.clubexpress.com/content.aspx?page_id=22&club_id=510383&module_id=567510))
+- [Southeast Florida Governmental Purchasing Cooperative Group (SEFL-COOP)](research/documents/florida/southeast-florida-governmental-purchasing-cooperative-group-sefl-coop-6b5bca.html) ([where it came from](https://nigpsefl.clubexpress.com/content.aspx?page_id=60))
+- [Southeast Florida Governmental Purchasing Cooperative Group (SEFL-COOP)](research/documents/florida/southeast-florida-governmental-purchasing-cooperative-group-sefl-coop.html) ([where it came from](https://withpavilion.com/cooperatives/southeast-florida-governmental-purchasing-cooperative-group))
+- [Tampa Bay Area joint bid cooperative purchasing agreement](research/documents/florida/tampa-bay-area-joint-bid-cooperative-purchasing-agreement.html) ([where it came from](https://hcfl.gov/businesses/doing-business-with-hillsborough/vendors/procurement-procedures/procurement-procedures-chapter-10-cooperative-procurements-and-use-of-other-government-contracts))
+
+### Florida plus some agencies in other stat
+
+- [Miami-Dade County User Access Program (UAP)](research/documents/florida-plus-some-agencies-in-other-stat/miami-dade-county-user-access-program-uap.pdf) ([where it came from](https://www.miamidade.gov/procurement/library/user-access-members.pdf))
 
 ### Fresno
 
@@ -2491,6 +2660,17 @@ Documents and web pages the research links to, kept as they were on the day. No 
 - [Madera County: County PDF found in a purchasing search (title not seen)](research/documents/fresno/madera-county-county-pdf-found-in-a-purchasing-search-title-not-seen-a56dcc.pdf) ([where it came from](https://maderacounty.com/home/showpublisheddocument/33937/638168869691900000))
 - [Madera County: County PDF found in a purchasing search (title not seen)](research/documents/fresno/madera-county-county-pdf-found-in-a-purchasing-search-title-not-seen.pdf) ([where it came from](https://maderacounty.com/home/showpublisheddocument/2070/636480251765070000))
 - [Madera County: Purchasing page](research/documents/fresno/madera-county-purchasing-page.html) ([where it came from](https://www.maderacounty.com/government/administrative-management/purchasing))
+
+### Georgia
+
+- [Association County Commissioners of Georgia purchasing programs](research/documents/georgia/association-county-commissioners-of-georgia-purchasing-programs.html) ([where it came from](https://www.accg.org/purchasingandsurplus.php))
+- [Georgia Procurement Manual 1.3.4.4, Cooperative Purchasing](research/documents/georgia/georgia-procurement-manual-1-3-4-4-cooperative-purchasing.html) ([where it came from](https://pur.doas.ga.gov/gpm/MyWebHelp/content/georgia_procurement_manual/chapter_1/13/134/1344.htm))
+- [Georgia regional educational service agencies (RESA) and school food co-ops](research/documents/georgia/georgia-regional-educational-service-agencies-resa-and-school-food-co-22f9bb.html) ([where it came from](http://www.ciclt.net/negaresa/services/cpa.html))
+- [Georgia regional educational service agencies (RESA) and school food co-ops](research/documents/georgia/georgia-regional-educational-service-agencies-resa-and-school-food-co.html) ([where it came from](https://nwgaresa.squarespace.com/collaboratives))
+- [Georgia statewide contracts (open to local governments)](research/documents/georgia/georgia-statewide-contracts-open-to-local-governments-d7f9b6.html) ([where it came from](https://doas.ga.gov/state-purchasing/statewide-contracts/convenience-statewide-contracts))
+- [Georgia statewide contracts (open to local governments)](research/documents/georgia/georgia-statewide-contracts-open-to-local-governments.html) ([where it came from](https://doas.ga.gov/state-purchasing/information-for-local-governments-and-municipalities))
+- [Griffin RESA supply bid](research/documents/georgia/griffin-resa-supply-bid.pdf) ([where it came from](https://griffinresa.net/Bids/IFB_2027_Art_Office_Copy_Paper_Ink_and_Toner_Janitorial.pdf))
+- [Nelson Mullins alert, 2026 Georgia construction legislation](research/documents/georgia/nelson-mullins-alert-2026-georgia-construction-legislation.html) ([where it came from](https://www.nelsonmullins.com/insights/alerts/additional_nelson_mullins_alerts/all/2026-georgia-construction-legislation-contractor-licensing-permit-review-and-public-roofing-1))
 
 ### Grand rapids
 
@@ -2529,6 +2709,15 @@ Documents and web pages the research links to, kept as they were on the day. No 
 
 ### Hawaii
 
+- [Hawaii Cooperative Purchasing Program, qualified nonprofits](research/documents/hawaii/hawaii-cooperative-purchasing-program-qualified-nonprofits.html) ([where it came from](https://spo.hawaii.gov/for-vendors/non-profits/cooperative-purchasing-program))
+- [Hawaii Cooperative Purchasing Program, qualified nonprofits](research/documents/hawaii/hawaii-cooperative-purchasing-program-qualified-nonprofits.pdf) ([where it came from](https://spo.hawaii.gov/wp-content/uploads/2026/05/WORK-COPY-Cooperative-Purchasing-Qualified-Nonprofit-Organizations-5.28.26.pdf))
+- [Hawaii Cooperative Purchasing Program (SPO price and vendor lists)](research/documents/hawaii/hawaii-cooperative-purchasing-program-spo-price-and-vendor-lists-c1fc3c.html) ([where it came from](https://hawaii.gov/spo/price-vendor-lists))
+- [Hawaii Cooperative Purchasing Program (SPO price and vendor lists)](research/documents/hawaii/hawaii-cooperative-purchasing-program-spo-price-and-vendor-lists.html) ([where it came from](https://spo.hawaii.gov/for-state-county-personnel/programs/cooperative-purchasing))
+- [Hawaii Cooperative Purchasing Program (SPO price and vendor lists)](research/documents/hawaii/hawaii-cooperative-purchasing-program-spo-price-and-vendor-lists.pdf) ([where it came from](https://spo.hawaii.gov/wp-content/uploads/2026/Price-List-24-09-Change-No.-4_Remediated-updated.pdf))
+- [HRS 103D-102](research/documents/hawaii/hrs-103d-102.html) ([where it came from](https://data.capitol.hawaii.gov/hrscurrent/Vol02_Ch0046-0115/HRS0103D/HRS_0103D-0102.htm))
+- [HRS 103D-304](research/documents/hawaii/hrs-103d-304.html) ([where it came from](https://data.capitol.hawaii.gov/hrscurrent/Vol02_Ch0046-0115/HRS0103D/HRS_0103D-0304.htm))
+- [HRS 103D-305](research/documents/hawaii/hrs-103d-305.html) ([where it came from](https://data.capitol.hawaii.gov/hrscurrent/Vol02_Ch0046-0115/HRS0103D/HRS_0103D-0305.htm))
+- [HRS 103D-802](research/documents/hawaii/hrs-103d-802.html) ([where it came from](https://data.capitol.hawaii.gov/hrscurrent/Vol02_Ch0046-0115/HRS0103D/HRS_0103D-0802.htm))
 - [HRS Chapter 103D: Hawaii Public Procurement Code, covers state and counties, current web version](research/documents/hawaii/hrs-chapter-103d-hawaii-public-procurement-code-covers-state-and-counties-current-web-v.html) ([where it came from](https://data.capitol.hawaii.gov/hrscurrent/Vol02_Ch0046-0115/HRS0103D/HRS_0103D-.htm))
 
 ### Houston
@@ -2644,8 +2833,64 @@ Documents and web pages the research links to, kept as they were on the day. No 
 - [The Woodlands Township: Cooperative Purchasing](research/documents/houston/the-woodlands-township-cooperative-purchasing.html) ([where it came from](https://www.thewoodlandstownship-tx.gov/Departments/Finance/Purchasing-Procurement/Cooperative-Purchasing))
 - [The Woodlands Township: Purchasing and Procurement (web page)](research/documents/houston/the-woodlands-township-purchasing-and-procurement-web-page.html) ([where it came from](https://www.thewoodlandstownship-tx.gov/Departments/Finance/Purchasing-Procurement))
 
+### Idaho
+
+- [Idaho Code 67-2320](research/documents/idaho/idaho-code-67-2320.html) ([where it came from](https://legislature.idaho.gov/statutesrules/idstat/Title67/T67CH23/SECT67-2320))
+- [Idaho Code 67-2803](research/documents/idaho/idaho-code-67-2803.html) ([where it came from](https://legislature.idaho.gov/statutesrules/idstat/Title67/T67CH28/SECT67-2803))
+- [Idaho Code 67-2805](research/documents/idaho/idaho-code-67-2805.html) ([where it came from](https://legislature.idaho.gov/statutesrules/idstat/title67/t67ch28/sect67-2805/))
+- [Idaho Code 67-2806](research/documents/idaho/idaho-code-67-2806.html) ([where it came from](https://legislature.idaho.gov/statutesrules/idstat/Title67/T67CH28/SECT67-2806))
+- [Idaho Code 67-2807](research/documents/idaho/idaho-code-67-2807.html) ([where it came from](https://legislature.idaho.gov/statutesrules/idstat/Title67/T67CH28/SECT67-2807))
+- [Idaho Code 67-9224](research/documents/idaho/idaho-code-67-9224.html) ([where it came from](https://legislature.idaho.gov/statutesrules/idstat/Title67/T67CH92/SECT67-9224))
+- [Idaho statewide contracts open to public agencies](research/documents/idaho/idaho-statewide-contracts-open-to-public-agencies-b7ecef.html) ([where it came from](https://purchasing.idaho.gov/purchasing-cooperatives/))
+- [Idaho statewide contracts open to public agencies](research/documents/idaho/idaho-statewide-contracts-open-to-public-agencies.html) ([where it came from](https://purchasing.idaho.gov/statewide-contracts/))
+- [Snake River Co-op (school food)](research/documents/idaho/snake-river-co-op-school-food.html) ([where it came from](https://www.readkong.com/page/snake-river-co-op-invitation-to-bid-7537821))
+
+### Idaho not confirmed
+
+- [Magic Valley Purchasing Co-Op (MVC, school food)](research/documents/idaho-not-confirmed/magic-valley-purchasing-co-op-mvc-school-food.pdf) ([where it came from](https://gsd231.org/wp-content/uploads/2024/07/MVC-Bid-Conditions-SY2025.pdf))
+
+### Illinois
+
+- [Central Illinois School Cooperative](research/documents/illinois/central-illinois-school-cooperative.pdf) ([where it came from](https://www.isbe.net/Documents/List-of-Known-Cooperatives.pdf))
+- [LTC Purchasing Program (formerly Illinois Learning Technology Purchase Program, ILTPP)](research/documents/illinois/ltc-purchasing-program-formerly-illinois-learning-technology-purchase-733e72.html) ([where it came from](https://www.ltcillinois.org/procure/how/))
+- [LTC Purchasing Program (formerly Illinois Learning Technology Purchase Program, ILTPP)](research/documents/illinois/ltc-purchasing-program-formerly-illinois-learning-technology-purchase.html) ([where it came from](https://www.ltcillinois.org/procure/about/))
+- [Northern Illinois Independent Purchasing Cooperative (NIIPC)](research/documents/illinois/northern-illinois-independent-purchasing-cooperative-niipc-dd6f9c.pdf) ([where it came from](https://filecabinet12.eschoolview.com/8605ED0F-0EAB-45E5-85F3-DB6F3B0A00B4/19151cf1-e078-46fe-b57e-07a3d4321473.pdf))
+- [Northern Illinois Independent Purchasing Cooperative (NIIPC)](research/documents/illinois/northern-illinois-independent-purchasing-cooperative-niipc.pdf) ([where it came from](https://filecabinet12.eschoolview.com/07247F3F-C299-49E1-8167-04DED55F4B09/0d1193dc-5978-40fb-a843-1929a5165f28.pdf))
+- [Northern Illinois Municipal Partnering Initiative](research/documents/illinois/northern-illinois-municipal-partnering-initiative.html) ([where it came from](https://icma.org/documents/northern-illinois-municipal-partnering-initiative))
+- [Northern Illinois Municipal Partnering Initiative](research/documents/illinois/northern-illinois-municipal-partnering-initiative.pdf) ([where it came from](https://www.icma.org/sites/default/files/303441_Northen%20Illinois%20Municipal%20Partnering%20Initiative%20-%20ICMA-Jan%202012.pdf))
+- [Suburban Purchasing Cooperative (SPC)](research/documents/illinois/suburban-purchasing-cooperative-spc-2aab78.html) ([where it came from](https://nwmc-cog.org/about-us/membership-list/))
+- [Suburban Purchasing Cooperative (SPC)](research/documents/illinois/suburban-purchasing-cooperative-spc-a80fb9.html) ([where it came from](https://ssmma.org/members))
+- [Suburban Purchasing Cooperative (SPC)](research/documents/illinois/suburban-purchasing-cooperative-spc-f3f222.html) ([where it came from](https://nwmc-cog.org/faq/))
+- [Suburban Purchasing Cooperative (SPC)](research/documents/illinois/suburban-purchasing-cooperative-spc.html) ([where it came from](https://nwmc-cog.org/suburban-purchasing-cooperative/about-suburban-purchasing-cooperative-spc/))
+- [Suburban Purchasing Cooperative (SPC)](research/documents/illinois/suburban-purchasing-cooperative-spc.pdf) ([where it came from](https://nwmc-cog.org/media/vfrcdike/2027-spc-program.pdf))
+
+### Illinois indiana iowa kansas michigan mi
+
+- [Midwestern Higher Education Compact (MHEC)](research/documents/illinois-indiana-iowa-kansas-michigan-mi/midwestern-higher-education-compact-mhec-929044.pdf) ([where it came from](https://www.sreb.org/sites/main/files/file-attachments/mhec_sreb_contract_overview_06262018-accessible.pdf))
+- [Midwestern Higher Education Compact (MHEC)](research/documents/illinois-indiana-iowa-kansas-michigan-mi/midwestern-higher-education-compact-mhec-caa2fe.html) ([where it came from](https://www.mhec.org/membership))
+- [Midwestern Higher Education Compact (MHEC)](research/documents/illinois-indiana-iowa-kansas-michigan-mi/midwestern-higher-education-compact-mhec.html) ([where it came from](https://mhec.org/contracts))
+- [Midwestern Higher Education Compact (MHEC)](research/documents/illinois-indiana-iowa-kansas-michigan-mi/midwestern-higher-education-compact-mhec.pdf) ([where it came from](https://mhec.org/wp-content/uploads/2026/07/Mhec-Technology-Contracts-By-Category_REV-July2026.pdf))
+
 ### Indiana
 
+- [Accelerate Indiana Municipalities, 2024 Purchasing Guide](research/documents/indiana/accelerate-indiana-municipalities-2024-purchasing-guide.pdf) ([where it came from](https://aimindiana.org/wp-content/uploads/2024/03/2024-Purchasing-Guide.pdf))
+- [Central Indiana Educational Service Center cooperative programs and contracts](research/documents/indiana/central-indiana-educational-service-center-cooperative-programs-and-co.html) ([where it came from](https://sites.google.com/ciesc.org/coopprogramscontracts/faq))
+- [ECPA Indiana (Educational Cooperative Purchasing Alliance)](research/documents/indiana/ecpa-indiana-educational-cooperative-purchasing-alliance-326749.html) ([where it came from](https://ecpaindiana.org/contracts/))
+- [ECPA Indiana (Educational Cooperative Purchasing Alliance)](research/documents/indiana/ecpa-indiana-educational-cooperative-purchasing-alliance-9c473d.html) ([where it came from](https://ecpaindiana.org/about-ecpa-indiana/))
+- [ECPA Indiana (Educational Cooperative Purchasing Alliance)](research/documents/indiana/ecpa-indiana-educational-cooperative-purchasing-alliance.html) ([where it came from](https://www.wciesc.k12.in.us/purchasing))
+- [Education Service Centers of Indiana](research/documents/indiana/education-service-centers-of-indiana.pdf) ([where it came from](https://secure.in.gov/sboe/files/2012-cons-purch-survey-bd-educ-0912.pdf))
+- [Indiana Code 36-1-3 (copy on a state website)](research/documents/indiana/indiana-code-36-1-3-copy-on-a-state-website.pdf) ([where it came from](https://www.in.gov/localhealth/miamicounty/files/IC-36-1-3-Home-Rule.pdf))
+- [Indiana road salt program, 2019-2020 season (Cargill contract)](research/documents/indiana/indiana-road-salt-program-2019-2020-season-cargill-contract.pdf) ([where it came from](https://contracts.idoa.in.gov/idoacontractsweb/PUBLIC/122766-000.pdf))
+- [Indiana road salt program (state quantity purchase agreements)](research/documents/indiana/indiana-road-salt-program-state-quantity-purchase-agreements-41f2e9.pdf) ([where it came from](https://contracts.idoa.in.gov/idoacontractsweb/PUBLIC/0000000000000000000064523-000.pdf))
+- [Indiana road salt program (state quantity purchase agreements)](research/documents/indiana/indiana-road-salt-program-state-quantity-purchase-agreements-d920bc.pdf) ([where it came from](https://contracts.idoa.in.gov/idoacontractsweb/PUBLIC/0000000000000000000064522-000.pdf))
+- [Indiana road salt program (state quantity purchase agreements)](research/documents/indiana/indiana-road-salt-program-state-quantity-purchase-agreements.html) ([where it came from](https://secure.in.gov/indot/doing-business-with-indot/procurement/indiana-road-salt-program/))
+- [Indiana road salt program (state quantity purchase agreements)](research/documents/indiana/indiana-road-salt-program-state-quantity-purchase-agreements.pdf) ([where it came from](https://contracts.idoa.in.gov/idoacontractsweb/PUBLIC/0000000000000000000064521-000.pdf))
+- [Region 8 Education Service Center dairy bid](research/documents/indiana/region-8-education-service-center-dairy-bid.html) ([where it came from](https://www.r8esc.k12.in.us/dairy-bid-2023))
+- [Region 8 Education Service Center dairy bid](research/documents/indiana/region-8-education-service-center-dairy-bid.pdf) ([where it came from](https://content.myconnectsuite.com/api/documents/1e7107c2c9434a85bfe159c04b956e94.pdf))
+- [Southern Indiana Education Center procurement](research/documents/indiana/southern-indiana-education-center-procurement-348e4d.html) ([where it came from](https://www.siec.k12.in.us/procurement-shopping))
+- [Southern Indiana Education Center procurement](research/documents/indiana/southern-indiana-education-center-procurement-606a3f.html) ([where it came from](https://www.siec.k12.in.us/bids))
+- [Southern Indiana Education Center procurement](research/documents/indiana/southern-indiana-education-center-procurement.html) ([where it came from](https://www.siec.k12.in.us/member-districts))
+- [State of Indiana quantity purchase agreements (QPAs)](research/documents/indiana/state-of-indiana-quantity-purchase-agreements-qpas.html) ([where it came from](https://www.in.gov/idoa/procurement/quantity-purchase-agreements-qpas/qpa-supplemental-information))
 - [Title 36 Article 1: Local government law including interlocal cooperation and public works bidding](research/documents/indiana/title-36-article-1-local-government-law-including-interlocal-cooperation-and-public-works.pdf) ([where it came from](https://iga.in.gov/ic/2026/Title_36/Article_1.pdf))
 
 ### Indianapolis
@@ -2659,6 +2904,23 @@ Documents and web pages the research links to, kept as they were on the day. No 
 - [IndyGo (Indianapolis Public Transportation Corporation): Purchase Order Terms and Conditions](research/documents/indianapolis/indygo-indianapolis-public-transportation-corporat-purchase-order-terms-and-conditions.pdf) ([where it came from](https://www.indygo.net/wp-content/uploads/2019/06/IndyGo_Purchase_Order_Terms_and_Conditions.pdf))
 - [IndyGo (Indianapolis Public Transportation Corporation): Responsible Bidder Policy](research/documents/indianapolis/indygo-indianapolis-public-transportation-corporat-responsible-bidder-policy.pdf) ([where it came from](https://www.indygo.net/wp-content/uploads/2019/06/Responsible-Bidder-Policy-signed.pdf))
 - [IndyGo (Indianapolis Public Transportation Corporation): Terms, Conditions and Rules page](research/documents/indianapolis/indygo-indianapolis-public-transportation-corporat-terms-conditions-and-rules-page.html) ([where it came from](https://www.indygo.net/procurement/terms-conditions-and-rules/))
+
+### Iowa
+
+- [AEA Purchasing](research/documents/iowa/aea-purchasing.pdf) ([where it came from](https://clarinda.iowaschoolfinance.com/sites/clarinda.iowaschoolfinance.com/files/FileUploads/2024%2025/AEA%20Purchase%20Agreement%202025-26.pdf))
+- [Central Buying Consortium (CBC)](research/documents/iowa/central-buying-consortium-cbc-6f050c.pdf) ([where it came from](https://bidopportunities.iowa.gov/Home/GetBidOpportunityDocument/3c4b6020-0f8c-4863-9b39-99f578c4db0a))
+- [Central Buying Consortium (CBC)](research/documents/iowa/central-buying-consortium-cbc.pdf) ([where it came from](https://bidopportunities.iowa.gov/Home/GetBidOpportunityDocument/8cbdb8bd-e70a-49a6-a1ea-57defdae0066))
+- [Iowa Administrative Code 11-117.3](research/documents/iowa/iowa-administrative-code-11-117-3.pdf) ([where it came from](https://www.legis.iowa.gov/docs/iac/rule/07-08-2026.11.117.3.pdf))
+- [Iowa City Rural Food Service Purchasing Group](research/documents/iowa/iowa-city-rural-food-service-purchasing-group.pdf) ([where it came from](https://bidopportunities.iowa.gov/Home/DownloadBidOpportunityDocument/0006866f-5bb7-45b5-a824-2d6fb7c8365c))
+- [Iowa Code 364.1](research/documents/iowa/iowa-code-364-1.pdf) ([where it came from](https://www.legis.iowa.gov/docs/code/2025/364.1.pdf))
+- [Iowa Code 8A.311 (2025)](research/documents/iowa/iowa-code-8a-311-2025.pdf) ([where it came from](https://www.legis.iowa.gov/docs/code/2025/8A.311.pdf))
+- [Iowa DAS Cooperative Purchasing Program](research/documents/iowa/iowa-das-cooperative-purchasing-program-89ef96.html) ([where it came from](https://bidopportunities.iowa.gov/Home/AwardedContracts))
+- [Iowa DAS, Cooperative Purchasing Program](research/documents/iowa/iowa-das-cooperative-purchasing-program.html) ([where it came from](https://das.iowa.gov/state-employees/procurement/cooperative-purchasing-program))
+- [Iowa DOT, Bid and quote thresholds](research/documents/iowa/iowa-dot-bid-and-quote-thresholds.html) ([where it came from](https://iowadot.gov/transportation-development/local-systems/bid-quote-thresholds))
+
+### Its purchasing page gives the enabling l
+
+- [Organization for Educational Technology and Curriculum (OETC)](research/documents/its-purchasing-page-gives-the-enabling-l/organization-for-educational-technology-and-curriculum-oetc.pdf) ([where it came from](https://www.americanheritagecharterschool.com/media/1145/2018-2019_oetc_membership_agreement_-_signed.pdf))
 
 ### Jacksonville
 
@@ -2680,6 +2942,12 @@ Documents and web pages the research links to, kept as they were on the day. No 
 - [Department of Administration: State procurement policies and procedures manual](research/documents/kansas/department-of-administration-state-procurement-policies-and-procedures-manual.html) ([where it came from](https://admin.ks.gov/media/cms/SoK_OPC_Procurement_Manual_11_3b8e718e2b77b.html))
 - [K.S.A. 72-1151: School district bidding law](research/documents/kansas/k-s-a-72-1151-school-district-bidding-law.html) ([where it came from](https://ksrevisor.gov/statutes/chapters/ch72/072_011_0051.html))
 - [K.S.A. 75-3739: State competitive bid law](research/documents/kansas/k-s-a-75-3739-state-competitive-bid-law.html) ([where it came from](https://www.ksrevisor.gov/statutes/chapters/ch75/075_037_0039.html))
+- [Kansas Legislative Research Department, Home Rule](research/documents/kansas/kansas-legislative-research-department-home-rule.html) ([where it came from](https://klrd.gov/2024/12/18/home-rule/))
+- [Kansas state cooperative purchasing agreements](research/documents/kansas/kansas-state-cooperative-purchasing-agreements.pdf) ([where it came from](https://admin.ks.gov/browse/files/751d5217c24640b387c6e0b1a96aec19/download))
+- [The Purchasing Cooperative at Greenbush](research/documents/kansas/the-purchasing-cooperative-at-greenbush-0fbba5.html) ([where it came from](https://www.greenbush.org/business-programs/the-purchasing-cooperative/registration-solicitation/))
+- [The Purchasing Cooperative at Greenbush](research/documents/kansas/the-purchasing-cooperative-at-greenbush-59c9f0.html) ([where it came from](https://www.greenbush.org/business-programs/the-purchasing-cooperative/))
+- [The Purchasing Cooperative at Greenbush](research/documents/kansas/the-purchasing-cooperative-at-greenbush-e73907.html) ([where it came from](https://www.greenbush.org/business-programs/purchasing-cooperative/aepa/))
+- [The Purchasing Cooperative at Greenbush](research/documents/kansas/the-purchasing-cooperative-at-greenbush.html) ([where it came from](https://www.sos.ks.gov/publications/Register/Volume-44/Issues/Issue-31/07-31-25-53366.html))
 
 ### Kansas city
 
@@ -2704,9 +2972,28 @@ Documents and web pages the research links to, kept as they were on the day. No 
 
 ### Kentucky
 
+- [Central Kentucky Educational Cooperative (CKEC)](research/documents/kentucky/central-kentucky-educational-cooperative-ckec.html) ([where it came from](https://www.ckec.org/member-directory))
+- [Green River Regional Educational Cooperative (GRREC)](research/documents/kentucky/green-river-regional-educational-cooperative-grrec-720000.html) ([where it came from](https://www.grrec.org/bids))
+- [Green River Regional Educational Cooperative (GRREC)](research/documents/kentucky/green-river-regional-educational-cooperative-grrec-c6a8bd.html) ([where it came from](https://www.grrec.org/service-pages/vendor-services))
+- [Green River Regional Educational Cooperative (GRREC)](research/documents/kentucky/green-river-regional-educational-cooperative-grrec.html) ([where it came from](https://www.grrec.org/member-districts))
 - [Kentucky Finance and Administration Cabinet: Commonwealth of Kentucky Procurement Manual](research/documents/kentucky/kentucky-finance-and-administration-cabinet-commonwealth-of-kentucky-procurement-manual.pdf) ([where it came from](https://finance.ky.gov/eProcurement/ResourcesSupport/Kentucky%20Procurement%20Manual.pdf))
 - [Kentucky Finance and Administration Cabinet: Manual of Policies and Procedures](research/documents/kentucky/kentucky-finance-and-administration-cabinet-manual-of-policies-and-procedures.pdf) ([where it came from](https://finance.ky.gov/office-of-the-secretary/Documents/FAP%20Manual_Rev%20May%202026.pdf))
+- [Kentucky's other regional educational cooperatives (KEDC, KVEC, NKCES, SESC)](research/documents/kentucky/kentucky-s-other-regional-educational-cooperatives-kedc-kvec-nkces-ses-71b0fe.pdf) ([where it came from](https://kcews.ky.gov/Content/Reports/Maps/EducationalCooperatives.pdf))
+- [Kentucky's other regional educational cooperatives (KEDC, KVEC, NKCES, SESC)](research/documents/kentucky/kentucky-s-other-regional-educational-cooperatives-kedc-kvec-nkces-ses.docx) ([where it came from](https://kvec.theholler.org/wp-content/uploads/2025/04/Facilities-Operations-Bids.docx))
+- [Kentucky's other regional educational cooperatives (KEDC, KVEC, NKCES, SESC)](research/documents/kentucky/kentucky-s-other-regional-educational-cooperatives-kedc-kvec-nkces-ses.html) ([where it came from](https://www.education.ky.gov/comm/about/Pages/Kentucky-Education-and-Special-Education-Cooperatives.aspx))
+- [Kentucky's other regional educational cooperatives (KEDC, KVEC, NKCES, SESC)](research/documents/kentucky/kentucky-s-other-regional-educational-cooperatives-kedc-kvec-nkces-ses.pdf) ([where it came from](https://apps.legislature.ky.gov/CommitteeDocuments/28/35689/EdCoops.pdf))
+- [KRS 45A.050](research/documents/kentucky/krs-45a-050.pdf) ([where it came from](https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=57791))
+- [KRS 45A.295](research/documents/kentucky/krs-45a-295.pdf) ([where it came from](https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=53572))
+- [KRS 45A.343](research/documents/kentucky/krs-45a-343.pdf) ([where it came from](https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=22399))
+- [KRS 45A.380](research/documents/kentucky/krs-45a-380.pdf) ([where it came from](https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=57559))
 - [KRS Chapter 45A: Kentucky Model Procurement Code section index](research/documents/kentucky/krs-chapter-45a-kentucky-model-procurement-code-section-index.html) ([where it came from](https://apps.legislature.ky.gov/law/statutes/chapter.aspx?id=37250))
+- [Ohio Valley Educational Cooperative (OVEC)](research/documents/kentucky/ohio-valley-educational-cooperative-ovec-5d722e.html) ([where it came from](https://www.ovec.org/about))
+- [Ohio Valley Educational Cooperative (OVEC)](research/documents/kentucky/ohio-valley-educational-cooperative-ovec-6df3e6.html) ([where it came from](https://www.ovec.org/bids))
+- [Ohio Valley Educational Cooperative (OVEC)](research/documents/kentucky/ohio-valley-educational-cooperative-ovec.html) ([where it came from](https://www.ovec.org/boardofdirectors))
+
+### Kentucky and others page says members in
+
+- [Kentucky Purchasing Cooperative (KPC)](research/documents/kentucky-and-others-page-says-members-in/kentucky-purchasing-cooperative-kpc.html) ([where it came from](https://www.kedc.org/article/828354))
 
 ### Killeen temple
 
@@ -2820,6 +3107,21 @@ Documents and web pages the research links to, kept as they were on the day. No 
 - [South Orange County Community College District: AR 6340, 2022 version](research/documents/los-angeles/south-orange-county-community-college-district-ar-6340-2022-version.pdf) ([where it came from](https://www.socccd.edu/sites/default/files/2022-12/6340-AR_Purchasing%2C%20Contracts%2C%20and%20Bids.pdf))
 - [Southern California Association of Governments (SCAG): Contracts Manual, second copy](research/documents/los-angeles/southern-california-association-of-governments-sca-contracts-manual.pdf) ([where it came from](https://ftip.scag.ca.gov/sites/default/files/2024-09/contracts_manual.pdf))
 
+### Louisiana
+
+- [Child Nutrition Purchasing Cooperative (CNPC)](research/documents/louisiana/child-nutrition-purchasing-cooperative-cnpc.html) ([where it came from](https://www.highergov.com/sl/contract-opportunity/la-cnpc-food-bid-fs2-27-67633197/))
+- [Legislative Auditor, Limitations of Home Rule Charter Authority (revised 08/2026)](research/documents/louisiana/legislative-auditor-limitations-of-home-rule-charter-authority-revised.pdf) ([where it came from](https://app.lla.la.gov/llala.nsf/CECBB689D15358A5862583EF005AD18F/$FILE/WP-Limitations%20of%20Home%20Rule%20Chtr%20Authority.pdf))
+- [Legislative Auditor training slides, Public Bid Law: Recurring Issues and Legal Solutions](research/documents/louisiana/legislative-auditor-training-slides-public-bid-law-recurring-issues-an.pdf) ([where it came from](https://cms.lla.la.gov/assets/documents/Day1_Session_4_Public_Bid_Law-Recurring_Issues_and_Legal_Solutions.pdf))
+- [Louisiana Constitution, Article VI, Section 44](research/documents/louisiana/louisiana-constitution-article-vi-section-44.html) ([where it came from](https://legis.la.gov/legis/Law.aspx?d=206519))
+- [Louisiana Cooperative Purchasing Commission (LACPC), run by LaMATS](research/documents/louisiana/louisiana-cooperative-purchasing-commission-lacpc-run-by-lamats-177f00.html) ([where it came from](https://www.lamats.net/single-post/lamats-cooperative-purchasing-joint-commission-welcomes-two-new-members))
+- [Louisiana Cooperative Purchasing Commission (LACPC), run by LaMATS](research/documents/louisiana/louisiana-cooperative-purchasing-commission-lacpc-run-by-lamats-c159ba.html) ([where it came from](https://www.lamats.net/single-post/join-lacpc-and-save))
+- [Louisiana Cooperative Purchasing Commission (LACPC), run by LaMATS](research/documents/louisiana/louisiana-cooperative-purchasing-commission-lacpc-run-by-lamats-c696c8.html) ([where it came from](https://www.lamats.net/lacpc))
+- [Louisiana Cooperative Purchasing Commission (LACPC), run by LaMATS](research/documents/louisiana/louisiana-cooperative-purchasing-commission-lacpc-run-by-lamats.html) ([where it came from](https://www.lamats.net/lacpcmembers))
+- [Louisiana R.S. 38:2212.1](research/documents/louisiana/louisiana-r-s-38-2212-1.html) ([where it came from](https://legis.la.gov/legis/Law.aspx?d=94917))
+- [Louisiana R.S. 38:2212](research/documents/louisiana/louisiana-r-s-38-2212.html) ([where it came from](https://legis.la.gov/legis/Law.aspx?d=166798))
+- [Louisiana R.S. 38:321.1](research/documents/louisiana/louisiana-r-s-38-321-1.html) ([where it came from](https://legis.la.gov/legis/LawPrint.aspx?d=762917))
+- [Louisiana R.S. 39:1554](research/documents/louisiana/louisiana-r-s-39-1554.html) ([where it came from](https://legis.la.gov/legis/Law.aspx?d=96047))
+
 ### Louisville
 
 - [Jefferson County Public Schools: JCPS policy manual page](research/documents/louisville/jefferson-county-public-schools-jcps-policy-manual-page.html) ([where it came from](https://www.jefferson.kyschools.us/page/jcps-policy-manual))
@@ -2834,14 +3136,49 @@ Documents and web pages the research links to, kept as they were on the day. No 
 
 - [Lubbock County: Lubbock County Purchasing Policy](research/documents/lubbock/lubbock-county-lubbock-county-purchasing-policy.pdf) ([where it came from](https://www.lubbockcounty.gov/egov/documents/1695648082_90079.pdf))
 
+### Ma
+
+- [Berkshire Regional Group Purchasing Program](research/documents/ma/berkshire-regional-group-purchasing-program.html) ([where it came from](https://berkshireplanning.org/programs/berkshire-regional-group-purchasing-program))
+- [Berkshire Regional Group Purchasing Program](research/documents/ma/berkshire-regional-group-purchasing-program.pdf) ([where it came from](https://berkshireplanning.org/wp-content/uploads/2026/06/FY27-Combined-Bid-Results.pdf))
+- [FRCOG Collective Highway Bid Program](research/documents/ma/frcog-collective-highway-bid-program.html) ([where it came from](https://www.highergov.com/sl/contract-opportunity/ma-h-1-aggregates-and-loam-frcog-fy26-49239262))
+- [Greater Boston Police Council cooperative purchasing (GBPC)](research/documents/ma/greater-boston-police-council-cooperative-purchasing-gbpc-0c1a17.pdf) ([where it came from](https://www.mapc.org/wp-content/uploads/2025/12/GBPC-2025-Vehicles-Contract-Liberty-signed.pdf))
+- [Greater Boston Police Council cooperative purchasing (GBPC)](research/documents/ma/greater-boston-police-council-cooperative-purchasing-gbpc-be77a9.pdf) ([where it came from](https://www.mapc.org/wp-content/uploads/2026/09/GBPC-2026-Trucks-Addenda-1.pdf))
+- [Greater Boston Police Council cooperative purchasing (GBPC)](research/documents/ma/greater-boston-police-council-cooperative-purchasing-gbpc.html) ([where it came from](https://www.mapc.org/public-works-collective-purchasing-program/))
+- [Greater Boston Police Council cooperative purchasing (GBPC)](research/documents/ma/greater-boston-police-council-cooperative-purchasing-gbpc.pdf) ([where it came from](https://www.mapc.org/wp-content/uploads/2023/11/GBPC-2023-Vehicles-Contract-CMG-1.pdf))
+- [MAPC Public Works Services collective purchasing (South Shore and MetroWest Regional Services Consortiums and others)](research/documents/ma/mapc-public-works-services-collective-purchasing-south-shore-and-metro-22addf.html) ([where it came from](https://projects.constructconnect.com/details/7438199-public-works-services-and-materials&find_loc=massachusetts-02110))
+- [MAPC Public Works Services collective purchasing (South Shore and MetroWest Regional Services Consortiums and others)](research/documents/ma/mapc-public-works-services-collective-purchasing-south-shore-and-metro-491a72.html) ([where it came from](https://projects.constructconnect.com/details/7334842-legal-notice-of-invitation-for-bids-for-public-works-services-mw-2026-pw3&find_loc=massachusetts-01760))
+- [MAPC Public Works Services collective purchasing (South Shore and MetroWest Regional Services Consortiums and others)](research/documents/ma/mapc-public-works-services-collective-purchasing-south-shore-and-metro.html) ([where it came from](https://www.mapc.org/about-mapc/legal-notices-meetings/))
+- [MAPC school food purchasing (School Produce and Seafood for Schools)](research/documents/ma/mapc-school-food-purchasing-school-produce-and-seafood-for-schools-bc9984.pdf) ([where it came from](https://www.mapc.org/wp-content/uploads/2025/09/MAPC-School-Produce-2025-CONTRACT-FreshPoint-Signed.pdf))
+- [MAPC school food purchasing (School Produce and Seafood for Schools)](research/documents/ma/mapc-school-food-purchasing-school-produce-and-seafood-for-schools-ed9bcc.pdf) ([where it came from](https://www.mapc.org/wp-content/uploads/2026/08/Award_Letter_and_contract_with_signatures__Gargiulo_Produce-Complete.pdf))
+- [MAPC school food purchasing (School Produce and Seafood for Schools)](research/documents/ma/mapc-school-food-purchasing-school-produce-and-seafood-for-schools.html) ([where it came from](https://www.mapc.org/public-works-collective-purchasing-program/school-food-purchasing))
+- [MAPC school food purchasing (School Produce and Seafood for Schools)](research/documents/ma/mapc-school-food-purchasing-school-produce-and-seafood-for-schools.pdf) ([where it came from](https://www.mapc.org/wp-content/uploads/2025/09/EMass-School-Produce-Contract-User-Guide-2025-26.pdf))
+- [Southeastern Regional Services Group (SERSG)](research/documents/ma/southeastern-regional-services-group-sersg-0742a9.pdf) ([where it came from](https://webgen1files.revize.com/seregionalservicesgroupma/2022%20Tree%20Service%20ProcurementDocs.pdf))
+- [Southeastern Regional Services Group (SERSG)](research/documents/ma/southeastern-regional-services-group-sersg-2fa550.pdf) ([where it came from](https://webgen1files.revize.com/seregionalservicesgroupma/Document_center/Member%20files/WaterSewerTreatmentChemicals_FY21_bid_records_for_procurement_files.pdf))
+- [Southeastern Regional Services Group (SERSG)](research/documents/ma/southeastern-regional-services-group-sersg.pdf) ([where it came from](https://www.mma.org/wp-content/uploads/2018/01/muni_cooperation_southeastern_regional_services_group.pdf))
+- [Statewide contracts open to eligible entities (COMMBUYS)](research/documents/ma/statewide-contracts-open-to-eligible-entities-commbuys-f5eae5.html) ([where it came from](https://mass.gov/info-details/statewide-contract-benefits-and-eligible-entities))
+- [Statewide contracts open to eligible entities (COMMBUYS)](research/documents/ma/statewide-contracts-open-to-eligible-entities-commbuys.html) ([where it came from](https://www.mass.gov/news/purchasing-from-statewide-contracts-tips-for-municipalities-and-other-eligible-entities))
+- [Statewide contracts open to eligible entities (COMMBUYS)](research/documents/ma/statewide-contracts-open-to-eligible-entities-commbuys.pdf) ([where it came from](https://www.mass.gov/doc/purchasing-from-statewide-contracts-tips-for-out-of-state-buyers/download))
+- [The Education Cooperative (TEC) cooperative purchasing](research/documents/ma/the-education-cooperative-tec-cooperative-purchasing-7984ad.html) ([where it came from](https://rwd1.needham.k12.ma.us/departments/business__operations/business_office/purchasing/procurement_information))
+- [The Education Cooperative (TEC) cooperative purchasing](research/documents/ma/the-education-cooperative-tec-cooperative-purchasing.html) ([where it came from](https://doe.mass.edu/edcollaboratives/membership.html))
+- [The Education Cooperative (TEC) cooperative purchasing](research/documents/ma/the-education-cooperative-tec-cooperative-purchasing.pdf) ([where it came from](https://www.mass.gov/doc/the-education-cooperative/download))
+
 ### Maine
 
 - [Department of Education: Child nutrition procurement quick guide](research/documents/maine/department-of-education-child-nutrition-procurement-quick-guide.pdf) ([where it came from](https://www.maine.gov/doe/sites/maine.gov.doe/files/inline-files/Child%20Nutrition%20-%20Procurement%20Quick%20Guide%20-%203.16.2026.pdf))
 - [Division of Procurement Services: Chapter 110 rules for purchase of services page](research/documents/maine/division-of-procurement-services-chapter-110-rules-for-purchase-of-services-page.html) ([where it came from](https://www.maine.gov/dafs/bbm/procurementservices/policies-procedures/chapter-110))
 - [Division of Procurement Services: Guide to procurement of services over 10000](research/documents/maine/division-of-procurement-services-guide-to-procurement-of-services-over-10000.pdf) ([where it came from](https://www.maine.gov/dafs/bbm/procurementservices/sites/maine.gov.dafs.bbm.procurementservices/files/inline-files/Procurement%20for%20Services%20Over%20%2410000.FINAL_.pdf))
+- [Maine Attorney General opinion, October 22, 1976](research/documents/maine/maine-attorney-general-opinion-october-22-1976.pdf) ([where it came from](https://lldc.mainelegislature.org/Open/AG/Opinions/1976/ag_19761022c.pdf))
+- [Maine Revised Statutes Title 5, section 1743-A](research/documents/maine/maine-revised-statutes-title-5-section-1743-a.html) ([where it came from](https://www.legislature.maine.gov/legis/statutes/5/title5sec1743-A.html))
+- [Regional School Unit 1 policy DJ, Bidding and Purchasing Requirements](research/documents/maine/regional-school-unit-1-policy-dj-bidding-and-purchasing-requirements.html) ([where it came from](https://bookstack.rsu1.org/books/board-policies/page/dj-bidding-purchasing-requirements))
+
+### Many states
+
+- [Washington DES Cooperative contracts (users outside Washington)](research/documents/many-states/washington-des-cooperative-contracts-users-outside-washington.html) ([where it came from](https://apps.des.wa.gov/DESContracts/Home/CooperativeCUA))
 
 ### Maryland
 
+- [Calvert County Procurement Laws page](research/documents/maryland/calvert-county-procurement-laws-page.html) ([where it came from](https://calvertcountymd.gov/259/Procurement-Laws))
+- [Legislative Handbook volume 6, Maryland Local Government](research/documents/maryland/legislative-handbook-volume-6-maryland-local-government.pdf) ([where it came from](https://dls.maryland.gov/pubs/prod/RecurRpt/Handbook_Volume_6_MD_Local_Government.pdf))
 - [Office of State Procurement: Maryland Procurement Manual web version updated October 2025](research/documents/maryland/office-of-state-procurement-maryland-procurement-manual-web-version-updated-october-2025.html) ([where it came from](https://procurement.maryland.gov/maryland-procurement-manual-table-of-contents/))
 - [State Finance and Procurement 13-102: Procurement methods law](research/documents/maryland/state-finance-and-procurement-13-102-procurement-methods-law.html) ([where it came from](https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gsf&section=13-102&enactments=false))
 
@@ -2849,6 +3186,9 @@ Documents and web pages the research links to, kept as they were on the day. No 
 
 - [General Laws Ch 30B: Uniform Procurement Act for local governments section 1](research/documents/massachusetts/general-laws-ch-30b-uniform-procurement-act-for-local-governments-section-1.html) ([where it came from](https://malegislature.gov/Laws/GeneralLaws/PartI/TitleIII/Chapter30b/section1))
 - [General Laws Ch 40 s 4A: Intermunicipal agreements law](research/documents/massachusetts/general-laws-ch-40-s-4a-intermunicipal-agreements-law.html) ([where it came from](https://malegislature.gov/Laws/GeneralLaws/PartI/TitleVII/Chapter40/Section4A))
+- [General Laws chapter 30B section 22](research/documents/massachusetts/general-laws-chapter-30b-section-22.html) ([where it came from](https://malegislature.gov/Laws/GeneralLaws/PartI/TitleIII/Chapter30B/Section22))
+- [General Laws chapter 30B section 5](research/documents/massachusetts/general-laws-chapter-30b-section-5.html) ([where it came from](https://malegislature.gov/Laws/GeneralLaws/PartI/TitleIII/Chapter30B/Section5))
+- [Operational Services Division Policy Guidance 26-01, November 20, 2025](research/documents/massachusetts/operational-services-division-policy-guidance-26-01-november-20-2025.pdf) ([where it came from](https://www.mass.gov/doc/operational-services-division-policy-guidance-26-01/download))
 
 ### Mcallen
 
@@ -2856,6 +3196,28 @@ Documents and web pages the research links to, kept as they were on the day. No 
 - [City of McAllen: Conducting Business with the City of McAllen (web page)](research/documents/mcallen/city-of-mcallen-conducting-business-with-the-city-of-mcallen-web-page.html) ([where it came from](https://mcallen.net/departments/purchasing/city-s-bidding-portal))
 - [City of McAllen: Purchase order terms and conditions](research/documents/mcallen/city-of-mcallen-purchase-order-terms-and-conditions.pdf) ([where it came from](https://www.mcallen.net/docs/default-source/purchasing-docs/terms-_-conditions---po-10-01-2025.pdf?sfvrsn=4))
 - [City of McAllen: Purchasing department web page](research/documents/mcallen/city-of-mcallen-purchasing-department-web-page.html) ([where it came from](https://mcallen.net/departments/purchasing))
+
+### Md
+
+- [Maryland Education Enterprise Consortium (MEEC)](research/documents/md/maryland-education-enterprise-consortium-meec-019ee4.html) ([where it came from](https://www.meec-edu.org/membership/current-members/))
+- [Maryland Education Enterprise Consortium (MEEC)](research/documents/md/maryland-education-enterprise-consortium-meec.html) ([where it came from](https://www.carahsoft.com/buy/slg-contracts/maryland-state-contracts/meec))
+- [Southern Maryland Cooperative Purchasing Committee](research/documents/md/southern-maryland-cooperative-purchasing-committee.html) ([where it came from](https://www.governmentcontracts.us/government-contracts/opportunity-details/92899494504914153.htm?catID=91))
+- [State contracts open to local governments](research/documents/md/state-contracts-open-to-local-governments.html) ([where it came from](https://procurement.maryland.gov/?p=3259))
+
+### Me
+
+- [KVCOG Joint Purchasing Program](research/documents/me/kvcog-joint-purchasing-program-0b5d96.pdf) ([where it came from](https://www.kvcog.org/images/Road_Salt.pdf))
+- [KVCOG Joint Purchasing Program](research/documents/me/kvcog-joint-purchasing-program-3bda97.html) ([where it came from](https://kvcog.org/services/joint-purchasing))
+- [KVCOG Joint Purchasing Program](research/documents/me/kvcog-joint-purchasing-program.html) ([where it came from](https://kvcog.org/about-us/member-communities))
+- [KVCOG Joint Purchasing Program](research/documents/me/kvcog-joint-purchasing-program.pdf) ([where it came from](https://kvcog.org/images/Heating_Fuel.pdf))
+- [Maine PowerOptions](research/documents/me/maine-poweroptions.html) ([where it came from](https://themainemonitor.org/boston-poweroptions-larger-more-transparent-version-mpo))
+- [NMDC joint purchasing](research/documents/me/nmdc-joint-purchasing.html) ([where it came from](https://nmdc.org/?p=518))
+- [NMDC joint purchasing](research/documents/me/nmdc-joint-purchasing.pdf) ([where it came from](https://www.nmdc.org/wp-content/uploads/2022/03/NMDC-Annual-Report-18-19-for-electronic-use.pdf))
+- [State contracts open to municipalities and schools, including road salt](research/documents/me/state-contracts-open-to-municipalities-and-schools-including-road-salt-1a1b28.pdf) ([where it came from](https://www.maine.gov/dafs/bbm/procurementservices/sites/maine.gov.dafs.bbm.procurementservices/files/inline-files/MA%20260630_0152%20Road%20Salt%20Municipalities_Eastern%20Salt%202026-2027%20RV1.pdf))
+- [State contracts open to municipalities and schools, including road salt](research/documents/me/state-contracts-open-to-municipalities-and-schools-including-road-salt-34f69e.pdf) ([where it came from](https://www.maine.gov/dafs/bbm/procurementservices/sites/maine.gov.dafs.bbm.procurementservices/files/inline-files/MA%20260630_0150%20Road%20Salt%20Municipalities_Morton%20Salt%202026-2027.pdf))
+- [State contracts open to municipalities and schools, including road salt](research/documents/me/state-contracts-open-to-municipalities-and-schools-including-road-salt-a0988c.pdf) ([where it came from](https://www.maine.gov/dafs/bbm/procurementservices/sites/maine.gov.dafs.bbm.procurementservices/files/inline-files/MA%20260630_0151%20Road%20Salt%20Municipalities_Kingsco%20Transport%202026-2027%20Rv1.pdf))
+- [State contracts open to municipalities and schools, including road salt](research/documents/me/state-contracts-open-to-municipalities-and-schools-including-road-salt.html) ([where it came from](https://www.maine.gov/dafs/procurementservices/reports/contract-search))
+- [State contracts open to municipalities and schools, including road salt](research/documents/me/state-contracts-open-to-municipalities-and-schools-including-road-salt.pdf) ([where it came from](https://www.maine.gov/dafs/bbm/procurementservices/sites/maine.gov.dafs.bbm.procurementservices/files/inline-files/MA%20260630_0153%20Road%20Salt%20Municipalities_New%20England%20Salt%202026-2027%20Rv1.pdf))
 
 ### Memphis
 
@@ -2982,8 +3344,29 @@ Documents and web pages the research links to, kept as they were on the day. No 
 
 ### Michigan
 
+- [Clark Hill, Michigan School Bidding Threshold 2026-27 (state memo itself not opened)](research/documents/michigan/clark-hill-michigan-school-bidding-threshold-2026-27-state-memo-itself.html) ([where it came from](https://www.clarkhill.com/news-events/news/michigan-school-bidding-threshold-2026-27/))
 - [Department of Education: School competitive bid dollar limits for fiscal year 2026](research/documents/michigan/department-of-education-school-competitive-bid-dollar-limits-for-fiscal-year-2026.pdf) ([where it came from](https://www.michigan.gov/mde/-/media/Project/Websites/mde/Memos/2025/10/Thresholds-for-Competitive-Bids-Posting.pdf?rev=a3c247168c334081bb2e5ea5953b5f04))
 - [Department of Technology Management and Budget: Administrative guide policy 0510 purchasing](research/documents/michigan/department-of-technology-management-and-budget-administrative-guide-policy-0510-purchasing.pdf) ([where it came from](https://www.michigan.gov/dtmb/-/media/Project/Websites/dtmb/Law-and-Policies/Admin-Guide/500/POLICY-0510-Purchasing.pdf))
+- [Michigan DTMB, About the MiDEAL program](research/documents/michigan/michigan-dtmb-about-the-mideal-program.html) ([where it came from](https://www.michigan.gov/dtmb/procurement/mideal-extended-purchasing-program/about))
+- [Michigan Municipal League, Handbook for Municipal Officials, chapter 20 Purchasing](research/documents/michigan/michigan-municipal-league-handbook-for-municipal-officials-chapter-20.pdf) ([where it came from](https://mml.org/wp-content/uploads/2024/12/HMO-CH-20-Finance-Purchasing.pdf))
+- [MiDEAL (Michigan Delivering Extended Agreements Locally)](research/documents/michigan/mideal-michigan-delivering-extended-agreements-locally-5982ea.html) ([where it came from](https://www.michigan.gov/dtmb/procurement/mideal-Extended-Purchasing-Program/member-center))
+- [MiDEAL (Michigan Delivering Extended Agreements Locally)](research/documents/michigan/mideal-michigan-delivering-extended-agreements-locally.html) ([where it came from](https://www.michigan.gov/dtmb/procurement/mideal-extended-purchasing-program/member-center/membership-fees))
+- [MiDEAL (Michigan Delivering Extended Agreements Locally)](research/documents/michigan/mideal-michigan-delivering-extended-agreements-locally.pdf) ([where it came from](https://ctt.mtu.edu/sites/default/files/resources/hmc/2024/04_MiDEAL_-_An_All-Access_Pass_to_State_of_MI_Contracts.pdf))
+- [MiDEAL road salt contract (bulk salt, contract 180000000787)](research/documents/michigan/mideal-road-salt-contract-bulk-salt-contract-180000000787-79cde6.pdf) ([where it came from](https://www.michigan.gov/dtmb/-/media/Project/Websites/dtmb/Procurement/Contracts/MiDEAL/002/260000000712.pdf?rev=8d4ed14d634d466fa9207bb1d92c2458&hash=AAB40CFD3A7E1C61C7C17CA7044DBB4B))
+- [MiDEAL road salt contract (bulk salt, contract 180000000787)](research/documents/michigan/mideal-road-salt-contract-bulk-salt-contract-180000000787-b42001.pdf) ([where it came from](https://www.michigan.gov/dtmb/-/media/Project/Websites/dtmb/Procurement/Contracts/022/260000000713.pdf?rev=044d384e33124f69856ff95f406d8b63&hash=EDE0618298A9461C637E9129261588D0))
+- [MiDEAL road salt contract (bulk salt, contract 180000000787)](research/documents/michigan/mideal-road-salt-contract-bulk-salt-contract-180000000787.html) ([where it came from](https://www.michigan.gov/dtmb/procurement/mideal-extended-purchasing-program/mideal-contract-search/categories/folder-2/salt-bulk-rock))
+- [MiDEAL road salt contract (bulk salt, contract 180000000787)](research/documents/michigan/mideal-road-salt-contract-bulk-salt-contract-180000000787.pdf) ([where it came from](https://www.michigan.gov/documents/dtmb/180000000787_631382_7.pdf))
+- [MITN Purchasing Cooperative](research/documents/michigan/mitn-purchasing-cooperative.pdf) ([where it came from](https://www.fhgov.com/media/uimjdnvf/mitn-purchasing-cooperative-members-2025-updated.pdf))
+- [MSBO school bus purchasing program](research/documents/michigan/msbo-school-bus-purchasing-program.pdf) ([where it came from](https://www.msbo.org/wp-content/uploads/2026/08/ITB-26-27-phase-1-with-virtual-bid-opening.pdf))
+- [REMC SAVE](research/documents/michigan/remc-save-42c027.html) ([where it came from](https://monroeisd.us/departments/instruction/remc))
+- [REMC SAVE](research/documents/michigan/remc-save.html) ([where it came from](https://www.remc.org/remc-save/))
+- [SPARC (School Purchasing and Resource Consortium)](research/documents/michigan/sparc-school-purchasing-and-resource-consortium.pdf) ([where it came from](https://www.michigan.gov/documents/mde/USDA_Foods_and_Consortia_Facts_SY22-23_723103_7.pdf))
+- [Wayne RESA cooperative contracts](research/documents/michigan/wayne-resa-cooperative-contracts-8ce841.html) ([where it came from](https://www.resa.net/administrative-support/purchasing/))
+- [Wayne RESA cooperative contracts](research/documents/michigan/wayne-resa-cooperative-contracts.html) ([where it came from](https://www.resa.net/administrative-support/purchasing/approved-contracts))
+
+### Michigan indiana ohio
+
+- [MOR Cooperative (school food consortium)](research/documents/michigan-indiana-ohio/mor-cooperative-school-food-consortium.pdf) ([where it came from](https://wayneresa-cdn.fxbrt.com/downloads/purchasing/mor_rfp_wr-967-38-120125_sy_2026-2027-_final.pdf))
 
 ### Midland
 
@@ -3035,21 +3418,90 @@ Documents and web pages the research links to, kept as they were on the day. No 
 
 ### Minnesota
 
+- [Authority for Local Purchase Manual](research/documents/minnesota/authority-for-local-purchase-manual.pdf) ([where it came from](https://mn.gov/admin/assets/alpmanual_tcm36-516947.pdf))
+- [Metro Counties Cooperative Purchasing Group (MCCPG)](research/documents/minnesota/metro-counties-cooperative-purchasing-group-mccpg.html) ([where it came from](https://dakotacountymn.gov/businesses/doing-business/purchasing/cooperative-purchasing))
+- [Minn. Stat. 16C.11](research/documents/minnesota/minn-stat-16c-11.html) ([where it came from](https://www.revisor.mn.gov/statutes/cite/16C.11))
+- [Minn. Stat. chapter 16C](research/documents/minnesota/minn-stat-chapter-16c.html) ([where it came from](https://www.revisor.mn.gov/statutes/cite/16C/full))
 - [Sourcewell: Sourcewell compliance and legal](research/documents/minnesota/sourcewell-compliance-and-legal-statutes-by-state.html) ([where it came from](https://sourcewell-mn.gov/compliance-legal))
 - [Sourcewell: Sourcewell FAQ](research/documents/minnesota/sourcewell-frequently-asked-questions.html) ([where it came from](https://www.sourcewell-mn.gov/frequently-asked-questions))
+
+### Minnesota entities another state authori
+
+- [Cooperative Purchasing Venture (CPV)](research/documents/minnesota-entities-another-state-authori/cooperative-purchasing-venture-cpv.pdf) ([where it came from](https://mn.gov/admin/assets/CPVSubscribe2_tcm36-521414.pdf))
+
+### Minnesota it is also the minnesota agenc
+
+- [Cooperative Purchasing Connection (CPC)](research/documents/minnesota-it-is-also-the-minnesota-agenc/cooperative-purchasing-connection-cpc.html) ([where it came from](https://www.resourcecoop-mn.gov/post/cooperative-purchasing-connection-2))
+
+### Minnesota north dakota south dakota
+
+- [Cooperative Purchasing Connection (CPC)](research/documents/minnesota-north-dakota-south-dakota/cooperative-purchasing-connection-cpc-5b6b63.html) ([where it came from](https://resourcecoop-mn.gov/cooperative-purchasing))
+- [Cooperative Purchasing Connection (CPC)](research/documents/minnesota-north-dakota-south-dakota/cooperative-purchasing-connection-cpc-a609d5.pdf) ([where it came from](https://purchasingconnection.org/wp-content/uploads/2025/06/Participants-List.pdf))
+- [Cooperative Purchasing Connection (CPC)](research/documents/minnesota-north-dakota-south-dakota/cooperative-purchasing-connection-cpc.html) ([where it came from](https://purchasingconnection.org/legal-authority/))
+- [Cooperative Purchasing Connection (CPC)](research/documents/minnesota-north-dakota-south-dakota/cooperative-purchasing-connection-cpc.pdf) ([where it came from](https://purchasingconnection.org/wp-content/uploads/2026/08/CPC-Participating-Agencies-for-Web-Posting-2026-08.pdf))
+
+### Mississippi
+
+- [M-RESA internet service consortium](research/documents/mississippi/m-resa-internet-service-consortium-15f0b7.html) ([where it came from](https://sites.google.com/view/mresa/service-providers/bid-information/bid-summary))
+- [M-RESA internet service consortium](research/documents/mississippi/m-resa-internet-service-consortium-50ebfa.html) ([where it came from](https://sites.google.com/view/mresa/members/instructions-for-use-of-the-contract))
+- [M-RESA internet service consortium](research/documents/mississippi/m-resa-internet-service-consortium-a9270b.html) ([where it came from](https://sites.google.com/view/mresa/members/member-lists/list-of-member-libraries))
+- [M-RESA internet service consortium](research/documents/mississippi/m-resa-internet-service-consortium.html) ([where it came from](https://sites.google.com/view/mresa/members/member-lists/list-of-member-school-districts))
+- [Mississippi RESA technology bulk purchasing (follows Mississippi Connects)](research/documents/mississippi/mississippi-resa-technology-bulk-purchasing-follows-mississippi-connec-ea3a41.html) ([where it came from](https://www.howardcomputers.com/INFO/news/2024/10/01/mississippi-resas-award-multi-year-bulk-purchasing-project-to-howard-technology-solutions.cfm))
+- [Mississippi RESA technology bulk purchasing (follows Mississippi Connects)](research/documents/mississippi/mississippi-resa-technology-bulk-purchasing-follows-mississippi-connec.html) ([where it came from](https://www.law.cornell.edu/regulations/mississippi/7-Miss-Code-R-SS-3-49-1))
+- [Mississippi state contracts and approved cooperative contracts](research/documents/mississippi/mississippi-state-contracts-and-approved-cooperative-contracts-21e829.html) ([where it came from](https://www.dfa.ms.gov/statewide-agency-contracts))
+- [Mississippi state contracts and approved cooperative contracts](research/documents/mississippi/mississippi-state-contracts-and-approved-cooperative-contracts.html) ([where it came from](https://www.dfa.ms.gov/node/1152))
+- [Mississippi statewide food purchasing system for schools](research/documents/mississippi/mississippi-statewide-food-purchasing-system-for-schools.html) ([where it came from](https://www.law.cornell.edu/regulations/mississippi/7-Miss-Code-R-SS-3-17-8))
+- [Mississippi statewide food purchasing system for schools](research/documents/mississippi/mississippi-statewide-food-purchasing-system-for-schools.pdf) ([where it came from](https://peer.ms.gov/sites/default/files/peer_publications/rpt505.pdf))
 
 ### Missouri
 
 - [1 CSR 40-1: State purchasing and materials management rules](research/documents/missouri/1-csr-40-1-state-purchasing-and-materials-management-rules.pdf) ([where it came from](https://www.sos.mo.gov/cmsimages/adrules/csr/current/1csr/1c40-1.pdf))
+- [Bill summary, truly agreed HB 2474 (2026)](research/documents/missouri/bill-summary-truly-agreed-hb-2474-2026.pdf) ([where it came from](https://documents.house.mo.gov/billtracking/bills261/sumpdf/HB2474T.pdf))
+- [Cooperative Procurement Program FAQs, Office of Administration](research/documents/missouri/cooperative-procurement-program-faqs-office-of-administration.pdf) ([where it came from](https://oa.mo.gov/sites/default/files/cooperative-procurement-program-faqs.pdf))
 - [Department of Elementary and Secondary Education: School meals questions and answers on cooperative purchasing](research/documents/missouri/department-of-elementary-and-secondary-education-school-meals-questions-and-answers-on-cooperative-purchasing.html) ([where it came from](https://dese.mo.gov/media/pdf/sp-05-2017-qa-purchasing-goods-and-services-using-cooperative-agreements-agents-and-third))
+- [Missouri Constitution, Art. VI, Sec. 19(a)](research/documents/missouri/missouri-constitution-art-vi-sec-19-a.html) ([where it came from](https://revisor.mo.gov/main/OneSection.aspx?section=VI+19%28a%29))
+- [Missouri Cooperative Procurement Program](research/documents/missouri/missouri-cooperative-procurement-program-e84064.html) ([where it came from](https://purch.oa.mo.gov/cooperative-procurement-program))
+- [Missouri Cooperative Procurement Program](research/documents/missouri/missouri-cooperative-procurement-program-f47918.html) ([where it came from](https://purch.oa.mo.gov/cooperative-procurement-program-faqs))
+- [Missouri Cooperative Procurement Program](research/documents/missouri/missouri-cooperative-procurement-program.html) ([where it came from](https://oa.mo.gov/node/411))
+- [Missouri Cooperative Procurement Program](research/documents/missouri/missouri-cooperative-procurement-program.pdf) ([where it came from](https://oa.mo.gov/sites/default/files/coopmemlist.pdf))
+- [RSMo 177.086](research/documents/missouri/rsmo-177-086.html) ([where it came from](https://www.revisor.mo.gov/main/OneSection.aspx?section=177.086))
+- [RSMo 50.660](research/documents/missouri/rsmo-50-660.html) ([where it came from](https://www.revisor.mo.gov/main/OneSection.aspx?section=50.660))
+- [RSMo 67.360](research/documents/missouri/rsmo-67-360.html) ([where it came from](https://revisor.mo.gov/main/OneSection.aspx?section=67.360))
 - [Section 34.046: State cooperative purchasing authority](research/documents/missouri/section-34-046-state-cooperative-purchasing-authority.html) ([where it came from](https://revisor.mo.gov/main/OneSection.aspx?bid=900&hl=&section=34.046))
 - [Section 50.660: County contract and bidding rules](research/documents/missouri/section-50-660-county-contract-and-bidding-rules.html) ([where it came from](https://revisor.mo.gov/main/OneSection.aspx?bid=1784&hl=&section=50.660))
 
+### Missouri kansas
+
+- [Kansas City Regional Purchasing Cooperative (KCRPC)](research/documents/missouri-kansas/kansas-city-regional-purchasing-cooperative-kcrpc-bbd8a0.html) ([where it came from](https://marc2.org/assets/kcrpc/index.htm))
+- [Kansas City Regional Purchasing Cooperative (KCRPC)](research/documents/missouri-kansas/kansas-city-regional-purchasing-cooperative-kcrpc-fa6d2e.pdf) ([where it came from](https://marc.org/document/2026-marc-kcrpc-contract-list))
+- [Kansas City Regional Purchasing Cooperative (KCRPC)](research/documents/missouri-kansas/kansas-city-regional-purchasing-cooperative-kcrpc.html) ([where it came from](https://www.marc.org/local-government/cooperative-purchasing))
+- [Kansas City Regional Purchasing Cooperative (KCRPC)](research/documents/missouri-kansas/kansas-city-regional-purchasing-cooperative-kcrpc.pdf) ([where it came from](https://www.marc.org/sites/default/files/2022-06/KCRPC-bid-format.pdf))
+- [KCRPC tires bid](research/documents/missouri-kansas/kcrpc-tires-bid.pdf) ([where it came from](https://www.marc.org/document/rfp-kcrpc-invitation-bid-tires))
+- [KCRPC waste water chemicals bid](research/documents/missouri-kansas/kcrpc-waste-water-chemicals-bid.pdf) ([where it came from](https://www.marc.org/document/invitation-bid-waste-water-chemicals))
+
 ### Montana
 
+- [2025 Session Laws, chapter 710 (HB 683)](research/documents/montana/2025-session-laws-chapter-710-hb-683.pdf) ([where it came from](https://archive.legmt.gov/content/Sessions/69th/Contractor_index/CH0710.pdf))
+- [Legislative Services memo on the $80,000 limit (May 2022)](research/documents/montana/legislative-services-memo-on-the-80-000-limit-may-2022.pdf) ([where it came from](https://archive.legmt.gov/content/Committees/Interim/2021-2022/Local-Gov/22_May/PD4_80KExplanation.pdf))
 - [MCA 18-4 Part 3: Montana Procurement Act source selection](research/documents/montana/mca-18-4-part-3-montana-procurement-act-source-selection.html) ([where it came from](https://mca.legmt.gov/bills/mca/title_0180/chapter_0040/part_0030/sections_index.html))
 - [MCA 7-5-2301: County bidding law](research/documents/montana/mca-7-5-2301-county-bidding-law.html) ([where it came from](https://archive.legmt.gov/bills/MCA/title_0070/chapter_0050/part_0230/section_0010/0070-0050-0230-0010.html))
 - [MCA 7-5-4302: City bidding law](research/documents/montana/mca-7-5-4302-city-bidding-law.html) ([where it came from](https://mca.legmt.gov/bills/mca/title_0070/chapter_0050/part_0430/section_0020/0070-0050-0430-0020.html))
+- [Montana Code Annotated 18-4-402](research/documents/montana/montana-code-annotated-18-4-402.html) ([where it came from](https://mca.legmt.gov/bills/mca/title_0180/chapter_0040/part_0040/section_0020/0180-0040-0040-0020.html))
+- [Montana Code Annotated 20-9-204](research/documents/montana/montana-code-annotated-20-9-204.html) ([where it came from](https://mca.legmt.gov/bills/mca/title_0200/chapter_0090/part_0020/section_0040/0200-0090-0020-0040.html))
+- [Montana Code Annotated 7-5-2304](research/documents/montana/montana-code-annotated-7-5-2304.html) ([where it came from](https://mca.legmt.gov/bills/mca/title_0070/chapter_0050/part_0230/section_0040/0070-0050-0230-0040.html))
+- [Montana Code Annotated 7-5-4303](research/documents/montana/montana-code-annotated-7-5-4303.html) ([where it came from](https://mca.legmt.gov/bills/mca/title_0070/chapter_0050/part_0430/section_0030/0070-0050-0430-0030.html))
+- [Montana State Cooperative Purchasing Program](research/documents/montana/montana-department-of-administration-cooperative-purchasing.html) ([where it came from](https://gsd.mt.gov/SPSD/cooperative-purchasing))
+- [Montana State Cooperative Purchasing Program](research/documents/montana/montana-state-cooperative-purchasing-program.docx) ([where it came from](https://doa.mt.gov/_docs/spsd/Cooperative-Purchasing/Cooperative_MOU1.docx))
+- [Montana State Cooperative Purchasing Program](research/documents/montana/montana-state-cooperative-purchasing-program.pdf) ([where it came from](https://gsd.mt.gov/_docs/spsd/Cooperative-Purchasing/Active-MOUs_6.15.2022.pdf))
+
+### Mostly washington
+
+- [City of Kirkland interlocal purchasing agreements](research/documents/mostly-washington/city-of-kirkland-interlocal-purchasing-agreements.html) ([where it came from](https://www.kirklandwa.gov/Government/Departments/Finance-and-Administration/City-Clerk/Interlocal-Agreements))
+- [City of Lynnwood interlocal agreements](research/documents/mostly-washington/city-of-lynnwood-interlocal-agreements-84d6b8.html) ([where it came from](https://www.lynnwoodwa.gov/Government/Departments/Finance/Procurement-Contracts-Division/Interlocal-Agreements/Other-Interlocal-Agreements))
+- [City of Lynnwood interlocal agreements](research/documents/mostly-washington/city-of-lynnwood-interlocal-agreements.html) ([where it came from](https://www.lynnwoodwa.gov/Government/Departments/Finance/Procurement-Contracts-Division/Interlocal-Agreements))
+- [City of Yakima intergovernmental cooperative purchasing agreements](research/documents/mostly-washington/city-of-yakima-intergovernmental-cooperative-purchasing-agreements-aa63c6.pdf) ([where it came from](https://www.yakimawa.gov/services/purchasing/files/County-Interlocal-Agreements-09-01-16.pdf))
+- [City of Yakima intergovernmental cooperative purchasing agreements](research/documents/mostly-washington/city-of-yakima-intergovernmental-cooperative-purchasing-agreements.pdf) ([where it came from](https://www.yakimawa.gov/services/purchasing/files/000-INDEX-City-ILAS-03-07-22.pdf))
+- [Kitsap County purchasing agreements](research/documents/mostly-washington/kitsap-county-purchasing-agreements.html) ([where it came from](https://kitsap.gov/das/Pages/Purchasing-Agreements.aspx))
 
 ### Nashville
 
@@ -3065,6 +3517,8 @@ Documents and web pages the research links to, kept as they were on the day. No 
 
 ### National
 
+- [1Government Procurement Alliance (1GPA)](research/documents/national/1government-procurement-alliance-1gpa.html) ([where it came from](https://www.casbo.org/buyers-guide/1gpa/))
+- [1Government Procurement Alliance (1GPA)](research/documents/national/1government-procurement-alliance-1gpa.pdf) ([where it came from](https://select.schoolspecialty.com/wcsstore/SSIB2BStorefrontAssetStore/documents/co-op/1GPA_Comprehensive_Brochure.pdf))
 - [1GPA (1 Government Procurement Alliance): 1GPA FAQ](research/documents/national/1gpa-1-government-procurement-alliance-1gpa-faq.html) ([where it came from](https://1gpa.org/about-us/faq/))
 - [1GPA (1 Government Procurement Alliance): 1GPA letter of compliance, 2 CFR 200 and FEMA](research/documents/national/1gpa-1-government-procurement-alliance-1gpa-letter-of-compliance-2-cfr-200-and-fema.pdf) ([where it came from](https://1gpa.org/wp-content/uploads/2023/01/Letter-of-Compliance-2-CFR-Part-200-and-FEMA.pdf))
 - [1GPA (1 Government Procurement Alliance): 1GPA membership agreement](research/documents/national/1gpa-1-government-procurement-alliance-1gpa-membership-agreement.html) ([where it came from](https://1gpa.org/membership-agreement/print-agreement/))
@@ -3075,17 +3529,25 @@ Documents and web pages the research links to, kept as they were on the day. No 
 - [Centennial: Centennial study session packet — redline draft of 2026-AP-01](research/documents/national/centennial-centennial-study-session-packet-redline-draft-of-2026-ap-01.pdf) ([where it came from](https://onbase.centennialco.gov/OnBaseAgendaOnline/Documents/DownloadFileBytes/Study_Session_2791_Agenda_Packet_2_17_2026_6_00_00_PM.pdf?documentType=5&isAttachment=True&meetingId=2791))
 - [City of Irving: 2 CFR §200.317 — Procurements by States and Indian Tribes](research/documents/national/city-of-irving-2-cfr-200-317-procurements-by-states-and-indian-tribes.html) ([where it came from](https://www.ecfr.gov/current/title-2/subtitle-A/chapter-II/part-200/subpart-D/subject-group-ECFR45ddd4419ad436d/section-200.317))
 - [Commerce City: Commerce City — Bid Postings and Procurement](research/documents/national/commerce-city-commerce-city-bid-postings-and-procurement.html) ([where it came from](https://www.c3gov.com/Government/Departments-Divisions/Finance-Department/Bid-Postings-and-Procurement))
+- [Community Purchasing Alliance (CPA)](research/documents/national/community-purchasing-alliance-cpa-19ed75.html) ([where it came from](https://www.cpa.coop/cpama))
+- [Community Purchasing Alliance (CPA)](research/documents/national/community-purchasing-alliance-cpa-b3a877.html) ([where it came from](https://www.cpa.coop/about-3))
+- [Community Purchasing Alliance (CPA)](research/documents/national/community-purchasing-alliance-cpa.html) ([where it came from](https://www.cpa.coop/dcschools))
 - [E&I Cooperative Services: E&I EDGAR and Uniform Guidance letter](research/documents/national/e-and-i-cooperative-services-e-and-i-edgar-and-uniform-guidance-letter.pdf) ([where it came from](https://www.eandi.org/wp-content/uploads/EI_EDGAR_Uniform_Guidance_Compliance_Letter_5.18.pdf))
 - [E&I Cooperative Services: E&I member FAQ](research/documents/national/e-and-i-cooperative-services-e-and-i-member-faq.html) ([where it came from](https://www.eandi.org/member-center/frequently-asked-questions/))
 - [E&I Cooperative Services: E&I membership article](research/documents/national/e-and-i-cooperative-services-e-and-i-membership-article.html) ([where it came from](https://www.eandi.org/resources/ei-blog/procurement-savings-gpo-membership/))
 - [Equalis Group: Equalis legal authority, lead agencies](research/documents/national/equalis-group-equalis-legal-authority-lead-agencies.pdf) ([where it came from](https://crcpl.libnet.info/frontend-images/pdfs/crcpl/Legal-Equalis-Group-Legal-Authority-Lead-Agencies-1.pdf))
 - [Equalis Group: Equalis overview, public sector compliance](research/documents/national/equalis-group-equalis-overview-public-sector-compliance.pdf) ([where it came from](https://www.mascotmedia.net/wp-content/uploads/2021/02/Collateral-Equalis-Group-Overview-Public-Sector-Compliance.pdf))
+- [FireRescue GPO](research/documents/national/firerescue-gpo.pdf) ([where it came from](https://msfca.memberclicks.net/assets/docs/FRGPO_Quarterly_Piece_Q2.pdf))
+- [Hospital buying groups (Vizient, Premier, HealthTrust and others)](research/documents/national/hospital-buying-groups-vizient-premier-healthtrust-and-others-c76adb.html) ([where it came from](https://www.vizientinc.com/About-us))
+- [Hospital buying groups (Vizient, Premier, HealthTrust and others)](research/documents/national/hospital-buying-groups-vizient-premier-healthtrust-and-others.html) ([where it came from](https://premierinc.com/aggregation-program))
+- [Hospital buying groups (Vizient, Premier, HealthTrust and others)](research/documents/national/hospital-buying-groups-vizient-premier-healthtrust-and-others.pdf) ([where it came from](https://www.hhsc.org/wp-content/uploads/EX-209-Vizient.pdf))
 - [Johnson County: Johnson County Purchasing Policy Amendment — Competitive Bidding Threshold from 50000 to 100000](research/documents/national/johnson-county-johnson-county-purchasing-policy-amendment-competitive-bidding-thresho.pdf) ([where it came from](https://www.johnsoncountytx.org/home/showpublisheddocument/20027/639122660548300000))
 - [JPS Health Network: Tarrant County Hospital District Finance Committee minutes](research/documents/national/jps-health-network-tarrant-county-hospital-district-finance-committee-minutes.pdf) ([where it came from](https://www.jpshealthnet.org/sites/default/files/inline-files/TCHD%20Finance%20Comm%20Minutes%2007%2023%202020%20FINAL%20SIGNED%20ocr.pdf))
 - [Littleton Public Schools: Littleton Public Schools — Purchasing & Warehouse](research/documents/national/littleton-public-schools-littleton-public-schools-purchasing-and-warehouse.html) ([where it came from](https://www.littletonpublicschools.net/page/purchasing-warehouse))
 - [Louisiana Office of State Procurement: Procurement Handbook, revised July 2024](research/documents/national/louisiana-office-of-state-procurement-procurement-handbook-revised-july-2024.pdf) ([where it came from](https://www.doa.la.gov/media/q05pg2ym/procurement-handbook-revised-2024.pdf))
 - [Metro Water Recovery: Metro Water Recovery 2023 Annual Comprehensive Financial Report](research/documents/national/metro-water-recovery-metro-water-recovery-2023-annual-comprehensive-financial-report.pdf) ([where it came from](https://www.metrowaterrecovery.com/wp-content/uploads/2024/08/Metro-2023-Annual-Comp-Financial-Report_Final_Molly-Kostelecky.pdf))
 - [Metro Water Recovery: Metro Water Recovery — Contractors & Consultants](research/documents/national/metro-water-recovery-metro-water-recovery-contractors-and-consultants.html) ([where it came from](https://www.metrowaterrecovery.com/business/engineering-construction/))
+- [MiCTA](research/documents/national/micta.pdf) ([where it came from](https://www.mictatech.org/_data/n_0002/images/K-12_districts_benefit_from_MiCTA_ISD_membership.pdf))
 - [NASPO ValuePoint: Data Communications portfolio](research/documents/national/naspo-valuepoint-data-communications-portfolio.html) ([where it came from](https://www.naspovaluepoint.org/portfolios/data-communications-2019-2026/))
 - [NASPO ValuePoint: Equipment Rental portfolio](research/documents/national/naspo-valuepoint-equipment-rental-portfolio.html) ([where it came from](https://www.naspovaluepoint.org/portfolios/equipment-rental-services-standard-emergency/))
 - [NASPO ValuePoint: Facilities Maintenance and Industrial Supplies portfolio](research/documents/national/naspo-valuepoint-facilities-maintenance-and-industrial-supplies-portfolio.html) ([where it came from](https://www.naspovaluepoint.org/portfolios/facilities-mro-industrial-supplies/))
@@ -3093,6 +3555,7 @@ Documents and web pages the research links to, kept as they were on the day. No 
 - [NASPO ValuePoint: NASPO PA Process](research/documents/national/naspo-valuepoint-naspo-pa-process.pdf) ([where it came from](https://www.naspovaluepoint.org/wp-content/uploads/2026/07/NVP_PA_Process.pdf))
 - [NASPO ValuePoint: NASPO ValuePoint FAQ](research/documents/national/naspo-valuepoint-naspo-valuepoint-faq.html) ([where it came from](https://naspovaluepoint.org/faq/))
 - [NASPO ValuePoint: Who can use NASPO ValuePoint contracts](research/documents/national/naspo-valuepoint-who-can-use-naspo-valuepoint-contracts.html) ([where it came from](https://www.naspovaluepoint.org/faq/who-can-use-naspo-valuepoint-contracts/))
+- [Ohio Mid-Eastern Regional Education Service Agency (OME-RESA) cooperative purchasing](research/documents/national/ohio-mid-eastern-regional-education-service-agency-ome-resa-cooperativ.html) ([where it came from](https://www.omeresa.net/services/cooperative-purchasing-programs/180))
 - [Rockwall County: Commissioners Court Minutes, Regular Meeting](research/documents/national/rockwall-county-commissioners-court-minutes-regular-meeting.pdf) ([where it came from](https://www.rockwallcountytexas.com/Archive/ViewFile/Item/6062))
 - [Salt River Project: SRP Contractor Safety Management Program Standard](research/documents/national/salt-river-project-srp-contractor-safety-management-program-standard.pdf) ([where it came from](https://www.srpnet.com/v3/assets/bltefc1fc708dcc94e7/bltb8aab81ef291d8d8/SRP-Contractor-Safety-Management-Program-Standard.pdf))
 - [Salt River Project: SRP — Procurement services and process](research/documents/national/salt-river-project-srp-procurement-services-and-process.html) ([where it came from](https://www.srpnet.com/doing-business/suppliers/purchasing-services))
@@ -3100,27 +3563,82 @@ Documents and web pages the research links to, kept as they were on the day. No 
 - [Town of Gilbert: Gilbert, AZ Code of Ordinances, §2-357 — Applicability](research/documents/national/town-of-gilbert-gilbert-az-code-of-ordinances-2-357-applicability.pdf) ([where it came from](https://www.gilbertaz.gov/home/showpublisheddocument/35893/637184833768400000))
 - [Town of Gilbert: Gilbert, AZ Code of Ordinances, Article IV — Purchasing](research/documents/national/town-of-gilbert-gilbert-az-code-of-ordinances-article-iv-purchasing.pdf) ([where it came from](https://www.gilbertaz.gov/home/showpublisheddocument/35885/637184833380100000))
 
+### National through equalis group
+
+- [The Cooperative Council of Governments, Inc. (CCOG), lead agency for Equalis Group](research/documents/national-through-equalis-group/the-cooperative-council-of-governments-inc-ccog-lead-agency-for-equali.html) ([where it came from](https://cooperativecogohio.gov/?p=2))
+
 ### Nebraska
 
+- [2026 Legislative Bill 1108, as approved](research/documents/nebraska/2026-legislative-bill-1108-as-approved.pdf) ([where it came from](https://nebraskalegislature.gov/FloorDocs/109/PDF/Slip/LB1108.pdf))
 - [Chapter 13: City and county law including Interlocal Cooperation Act](research/documents/nebraska/chapter-13-city-and-county-law-including-interlocal-cooperation-act.html) ([where it came from](https://nebraskalegislature.gov/laws/laws-index/chap13-full.html))
 - [Chapter 23: County law including County Purchasing Act](research/documents/nebraska/chapter-23-county-law-including-county-purchasing-act.html) ([where it came from](https://www.nebraskalegislature.gov/laws/laws-index/chap23-full.html))
 - [Chapter 73: Public lettings and contracts including State Procurement Act](research/documents/nebraska/chapter-73-public-lettings-and-contracts-including-state-procurement-act.html) ([where it came from](https://nebraskalegislature.gov/laws/laws-index/chap73-full.html))
+- [ESUCC Cooperative Purchasing](research/documents/nebraska/esucc-cooperative-purchasing-93dbda.html) ([where it came from](https://esucc.org/cooperative-purchasing/))
+- [ESUCC Cooperative Purchasing](research/documents/nebraska/esucc-cooperative-purchasing.html) ([where it came from](https://www.esucc.org/cooperative-purchasing/membership))
+- [ESUCC Food Program](research/documents/nebraska/esucc-food-program.html) ([where it came from](https://www.esucc.org/cooperative-purchasing/contract/202))
+- [Nebraska DAS Materiel Division, What is Cooperative Purchasing?](research/documents/nebraska/nebraska-das-materiel-division-what-is-cooperative-purchasing.html) ([where it came from](https://das.nebraska.gov/materiel/cooperative-information.html))
+- [Nebraska Revised Statute 13-804, Interlocal Cooperation Act](research/documents/nebraska/nebraska-revised-statute-13-804-interlocal-cooperation-act.html) ([where it came from](https://nebraskalegislature.gov/laws/statutes.php?statute=13-804))
+- [Nebraska Revised Statute 14-564](research/documents/nebraska/nebraska-revised-statute-14-564.html) ([where it came from](https://nebraskalegislature.gov/laws/statutes.php?statute=14-564))
+- [Nebraska Revised Statute 16-321](research/documents/nebraska/nebraska-revised-statute-16-321.html) ([where it came from](https://nebraskalegislature.gov/laws/statutes.php?statute=16-321))
+- [Nebraska Revised Statute 17-568.01](research/documents/nebraska/nebraska-revised-statute-17-568-01.html) ([where it came from](https://www.nebraskalegislature.gov/laws/statutes.php?statute=17-568.01))
+- [Nebraska Revised Statute 18-1756](research/documents/nebraska/nebraska-revised-statute-18-1756.html) ([where it came from](https://nebraskalegislature.gov/laws/statutes.php?statute=18-1756&print=true))
+- [Nebraska Revised Statute 23-3108](research/documents/nebraska/nebraska-revised-statute-23-3108.html) ([where it came from](https://nebraskalegislature.gov/laws/statutes.php?statute=23-3108))
+- [Nebraska Revised Statute 23-3109](research/documents/nebraska/nebraska-revised-statute-23-3109.html) ([where it came from](https://nebraskalegislature.gov/laws/statutes.php?statute=23-3109))
+- [Nebraska State Constitution, Article XI-2](research/documents/nebraska/nebraska-state-constitution-article-xi-2.html) ([where it came from](https://nebraskalegislature.gov/laws/articles.php?article=XI-2))
 
 ### Nevada
 
 - [NAC Chapter 333: State Purchasing Regulations](research/documents/nevada/nac-chapter-333-state-purchasing-regulations.html) ([where it came from](https://www.leg.state.nv.us/nac/NAC-333.html))
-- [NRS Chapter 332: Local Government Purchasing, includes joinder and cooperative buying](research/documents/nevada/nrs-chapter-332-local-government-purchasing-includes-joinder-and-cooperative-buying.html) ([where it came from](https://www.leg.state.nv.us/Division/Legal/LawLibrary/NRS/NRS-332.html))
+- [NRS 338.143, public.law copy](research/documents/nevada/nrs-338-143-public-law-copy.html) ([where it came from](https://nevada.public.law/statutes/nrs_338.143))
+- [NRS Chapter 268, Powers and Duties Common to Cities](research/documents/nevada/nrs-chapter-268-powers-and-duties-common-to-cities.html) ([where it came from](https://www.leg.state.nv.us/nrs/NRS-268.html))
+- [City of Las Vegas: NRS Chapter 332, Purchasing: Local Governments (state law that covers the city)](research/documents/nevada/nrs-chapter-332-local-government-purchasing-includes-joinder-and-cooperative-buying.html) ([where it came from](https://www.leg.state.nv.us/nrs/nrs-332.html))
 - [NRS Chapter 333: State Purchasing Act](research/documents/nevada/nrs-chapter-333-state-purchasing-act.html) ([where it came from](https://www.leg.state.nv.us/nrs/NRS-333.html))
 
 ### New hampshire
 
 - [Department of Education: Procurement fact sheet for federal education fund recipients](research/documents/new-hampshire/department-of-education-procurement-fact-sheet-for-federal-education-fund-recipients.pdf) ([where it came from](https://www.education.nh.gov/sites/g/files/ehbemt326/files/inline-documents/sonh/procurement-fact-sheet-0220_0.pdf))
+- [New Hampshire Municipal Association, Contracting 101](research/documents/new-hampshire/new-hampshire-municipal-association-contracting-101.html) ([where it came from](https://www.nhmunicipal.org/node/661))
+- [New Hampshire RSA 21-I:11](research/documents/new-hampshire/new-hampshire-rsa-21-i-11.html) ([where it came from](https://gc.nh.gov/rsa/html/I/21-I/21-I-11.htm))
+- [New Hampshire RSA 21-I:17](research/documents/new-hampshire/new-hampshire-rsa-21-i-17.html) ([where it came from](https://gc.nh.gov/rsa/html/I/21-I/21-I-17.htm))
+- [New Hampshire RSA 21-I:80](research/documents/new-hampshire/new-hampshire-rsa-21-i-80.html) ([where it came from](https://gc.nh.gov/rsa/html/I/21-I/21-I-80.htm))
 - [RSA 28-8: County competitive bidding law](research/documents/new-hampshire/rsa-28-8-county-competitive-bidding-law.html) ([where it came from](https://gc.nh.gov/rsa/html/II/28/28-8.htm))
 
 ### New jersey
 
+- [Belleville Public Schools Cooperative Pricing System](research/documents/new-jersey/belleville-public-schools-cooperative-pricing-system.html) ([where it came from](https://bellevilleschools.org/page/coop-new))
+- [Bergen County Cooperative Pricing System (CK04)](research/documents/new-jersey/bergen-county-cooperative-pricing-system-ck04.pdf) ([where it came from](https://www.franklintownshipnj.org/DocumentCenter/View/6590/Resolution-133-24-CoOp-Member-Agreement-PDF))
+- [Camden County Cooperative Pricing System (57-CCCPS)](research/documents/new-jersey/camden-county-cooperative-pricing-system-57-cccps.pdf) ([where it came from](https://procurements.camdencounty.com/uploads/procurement/advertisement/3475/Bid__A19-24_HVAC_Services_Advertisement.pdf))
+- [Cranford Police Cooperative Pricing System (47-CPCPS)](research/documents/new-jersey/cranford-police-cooperative-pricing-system-47-cpcps.html) ([where it came from](https://www.cranfordnj.org/2401/Cranford-Police-Cooperative-Pricing-Syst))
+- [Cranford Police Cooperative Pricing System (47-CPCPS)](research/documents/new-jersey/cranford-police-cooperative-pricing-system-47-cpcps.pdf) ([where it came from](https://www.cranfordnj.org/DocumentCenter/View/10505))
 - [Division of Local Government Services: Local agency procurement laws page](research/documents/new-jersey/division-of-local-government-services-local-agency-procurement-laws-page.html) ([where it came from](https://www.nj.gov/dca/dlgs/programs/NJ_LAPL.shtml))
+- [Energy supply cooperative pricing systems (8 systems)](research/documents/new-jersey/energy-supply-cooperative-pricing-systems-8-systems.pdf) ([where it came from](https://nj.gov/dca/divisions/dlgs/programs/lpcl_docs/power_coops_list.pdf))
+- [ESCNJ Co-op (New Jersey State Approved Co-op 65MCESCCPS)](research/documents/new-jersey/escnj-co-op-new-jersey-state-approved-co-op-65mcesccps-a39077.pdf) ([where it came from](https://resources.finalsite.net/images/v1730487291/escnjus/liibjsauqadtaagchy6i/ESCNJCOOPMembersList11-1-24.pdf))
+- [ESCNJ Co-op (New Jersey State Approved Co-op 65MCESCCPS)](research/documents/new-jersey/escnj-co-op-new-jersey-state-approved-co-op-65mcesccps.html) ([where it came from](https://www.nj.gov/comptroller/reports/2026/20260116b.shtml))
+- [ESCNJ Co-op (New Jersey State Approved Co-op 65MCESCCPS)](research/documents/new-jersey/escnj-co-op-new-jersey-state-approved-co-op-65mcesccps.pdf) ([where it came from](https://resources.finalsite.net/images/v1768569180/escnjus/zzn7wrwgefwnkeucchsx/NEWMembershipListFY25-261-16-26.pdf))
+- [HCESC Cooperative Purchasing (34HUNCCP)](research/documents/new-jersey/hcesc-cooperative-purchasing-34hunccp-0c4fb2.html) ([where it came from](https://www.hunterdonesc.org/page/purchasing))
+- [HCESC Cooperative Purchasing (34HUNCCP)](research/documents/new-jersey/hcesc-cooperative-purchasing-34hunccp.html) ([where it came from](https://purchasing.hcesc.com/member_list.html))
+- [Local Finance Notice 2026-04, January 29, 2026](research/documents/new-jersey/local-finance-notice-2026-04-january-29-2026.pdf) ([where it came from](https://www.nj.gov/dca/dlgs/lfns/2026/2026-04.pdf))
+- [Morris County Cooperative Pricing Council (6MOCCP)](research/documents/new-jersey/morris-county-cooperative-pricing-council-6moccp-79c2e8.html) ([where it came from](https://mccpc.org/how-to-join/))
+- [Morris County Cooperative Pricing Council (6MOCCP)](research/documents/new-jersey/morris-county-cooperative-pricing-council-6moccp.html) ([where it came from](https://mccpc.org/about-us/))
+- [Morris County Cooperative Pricing Council (6MOCCP)](research/documents/new-jersey/morris-county-cooperative-pricing-council-6moccp.pdf) ([where it came from](https://randolphnj.org/DocumentCenter/View/2059))
 - [New Jersey State League of Municipalities: Public purchasing thresholds for 2026](research/documents/new-jersey/new-jersey-state-league-of-municipalities-public-purchasing-thresholds-for-2026.pdf) ([where it came from](https://www.njlm.org/DocumentCenter/View/12248/1-1-26-Purchasing-Thresholds-effective))
+- [NJSBA Cooperative Pricing System](research/documents/new-jersey/njsba-cooperative-pricing-system.html) ([where it came from](https://www.njsba.org/services/njsba-cooperative-pricing-system/))
+- [NJSBA Cooperative Pricing System](research/documents/new-jersey/njsba-cooperative-pricing-system.pdf) ([where it came from](https://njsba.org/wp-content/uploads/2016/02/ModelCPagreementFinal32116.pdf))
+- [North Jersey Wastewater Cooperative Pricing System](research/documents/new-jersey/north-jersey-wastewater-cooperative-pricing-system-2cd7c2.pdf) ([where it came from](https://www.nj.gov/pvsc/home/forms/pdf/NJWCPS.pdf))
+- [North Jersey Wastewater Cooperative Pricing System](research/documents/new-jersey/north-jersey-wastewater-cooperative-pricing-system.pdf) ([where it came from](https://www.nj.gov/pvsc/home/forms/pdf/NORTH%20JERSEY%20WASTEWATER%20COOPERATIVE%20INFORMATION%20-31324.pdf))
+- [P.L. 2011, c.139, New Jersey Legislature](research/documents/new-jersey/p-l-2011-c-139-new-jersey-legislature.html) ([where it came from](https://pub.njleg.gov/bills/2010/AL11/139_.HTM))
+- [Somerset County Cooperative Pricing System (2SOCCP)](research/documents/new-jersey/somerset-county-cooperative-pricing-system-2soccp-7fb6e3.pdf) ([where it came from](https://www.somersetcountynj.gov/home/showpublisheddocument/66127/639159016251000000))
+- [Somerset County Cooperative Pricing System (2SOCCP)](research/documents/new-jersey/somerset-county-cooperative-pricing-system-2soccp-9d692c.pdf) ([where it came from](https://www.somersetcountynj.gov/home/showpublisheddocument/64666/639092631761870000))
+- [Somerset County Cooperative Pricing System (2SOCCP)](research/documents/new-jersey/somerset-county-cooperative-pricing-system-2soccp.pdf) ([where it came from](https://www.somersetcountynj.gov/home/showpublisheddocument/64660/639092479433900000))
+- [State Cooperative Purchasing Program (state contracts open to local governments)](research/documents/new-jersey/state-cooperative-purchasing-program-state-contracts-open-to-local-gov.html) ([where it came from](https://www.nj.gov/treasury/purchase/coop_agency.shtml))
+- [State Cooperative Purchasing Program (state contracts open to local governments)](research/documents/new-jersey/state-cooperative-purchasing-program-state-contracts-open-to-local-gov.pdf) ([where it came from](https://www.nj.gov/comptroller/library/Resources/Cooperative_Purchasing_Summary_Sheet.pdf))
+- [Union County Cooperative Pricing System (8UCCP)](research/documents/new-jersey/union-county-cooperative-pricing-system-8uccp-87e9d9.html) ([where it came from](https://ucnj.org/vendor-opportunities/join-8uccp-union-county-cooperative-pricing-system/))
+- [Union County Cooperative Pricing System (8UCCP)](research/documents/new-jersey/union-county-cooperative-pricing-system-8uccp.html) ([where it came from](https://ucnj.org/vendor-opportunities/cooperative-pricing/))
+
+### New mexico
+
+- [2026 Senate Bill 153, existing-law text of 13-1-154.1 (the bill died)](research/documents/new-mexico/2026-senate-bill-153-existing-law-text-of-13-1-154-1-the-bill-died.html) ([where it came from](https://www.nmlegis.gov/Sessions/26%20Regular/bills/senate/SB0153.html))
+- [City of Santa Fe Ordinance 2026-08, procurement](research/documents/new-mexico/city-of-santa-fe-ordinance-2026-08-procurement.pdf) ([where it came from](https://santafenm.gov/media/ordinances_resolutions/2026-08_%28O%29.pdf))
 
 ### New orleans
 
@@ -3139,6 +3657,7 @@ Documents and web pages the research links to, kept as they were on the day. No 
 
 ### New york
 
+- [CiTi BOCES Cooperative Purchasing](research/documents/new-york/citi-boces-cooperative-purchasing.html) ([where it came from](https://citiboces.org/cooperativepurchasing))
 - [City of Jersey City: Division of Purchasing (web page)](research/documents/new-york/city-of-jersey-city-division-of-purchasing-web-page.html) ([where it came from](https://www.jerseycitynj.gov/purchasing))
 - [City of Jersey City: Public Contracts](research/documents/new-york/city-of-jersey-city-public-contracts.html) ([where it came from](https://www.jerseycitynj.gov/publiccontracts))
 - [City of Jersey City: Purchasing page (city hall, finance)](research/documents/new-york/city-of-jersey-city-purchasing-page-city-hall-finance.html) ([where it came from](https://jerseycitynj.gov/cityhall/finance/purchasing))
@@ -3153,6 +3672,17 @@ Documents and web pages the research links to, kept as they were on the day. No 
 - [City of New York: Procurement Policy Board page](research/documents/new-york/city-of-new-york-procurement-policy-board-page.html) ([where it came from](https://www.nyc.gov/ppb))
 - [City of New York: Procurement Policy Board Rules, full book](research/documents/new-york/city-of-new-york-procurement-policy-board-rules-full-book.pdf) ([where it came from](https://www.nyc.gov/assets/mocs/downloads/Regulations/PPB/PPBRules.pdf))
 - [City of New York: Procurement Policy Board Rules, Section 3-08 Small Purchases (Notice of Adoption)](research/documents/new-york/city-of-new-york-procurement-policy-board-rules-section-3-08-small-purchases-notice-of.pdf) ([where it came from](https://www.nyc.gov/assets/mocs/downloads/Regulations/PPB/PPBRule3-08.pdf))
+- [County contracts extended to local governments (Onondaga, Erie and others)](research/documents/new-york/county-contracts-extended-to-local-governments-onondaga-erie-and-other-4112bf.html) ([where it came from](https://onondaga.gov/purchase/?p=13))
+- [County contracts extended to local governments (Onondaga, Erie and others)](research/documents/new-york/county-contracts-extended-to-local-governments-onondaga-erie-and-other.html) ([where it came from](https://www3.erie.gov/purchasing/purchases-other-local-governments-or-special-districts))
+- [Dutchess County BOCES cooperative bids](research/documents/new-york/dutchess-county-boces-cooperative-bids.html) ([where it came from](https://www.dcboces.org/node/63))
+- [Dutchess County BOCES cooperative bids](research/documents/new-york/dutchess-county-boces-cooperative-bids.pdf) ([where it came from](https://www.dcboces.org/sites/default/files/dcboces/BIDS/RFB%202526-01%20-%20Food%20&%20Grocery%20Items%20.pdf))
+- [Empire State Purchasing Group](research/documents/new-york/empire-state-purchasing-group.html) ([where it came from](https://governmentbids.us/participating-agencies/))
+- [Genesee Valley BOCES cooperative bidding](research/documents/new-york/genesee-valley-boces-cooperative-bidding.html) ([where it came from](https://www.p12.nysed.gov/mgtserv/purchasing/coopurch.htm))
+- [Hudson Valley Municipal Purchasing Group](research/documents/new-york/hudson-valley-municipal-purchasing-group-20f021.html) ([where it came from](https://www.putnamcountyny.gov/putnam-county-purchasing))
+- [Hudson Valley Municipal Purchasing Group](research/documents/new-york/hudson-valley-municipal-purchasing-group.doc) ([where it came from](https://dos.ny.gov/hudson-valley-municipal-purchasing-group))
+- [Hudson Valley Municipal Purchasing Group](research/documents/new-york/hudson-valley-municipal-purchasing-group.html) ([where it came from](https://dutchessny.gov/Departments/County-Executive/CE20030911purchasecoop.htm))
+- [LISNDA Cooperative Bid (Long Island school food)](research/documents/new-york/lisnda-cooperative-bid-long-island-school-food-9e97f4.pdf) ([where it came from](https://agriculture.ny.gov/system/files/documents/2026/04/bidlistingform_lisnda_2026.pdf))
+- [LISNDA Cooperative Bid (Long Island school food)](research/documents/new-york/lisnda-cooperative-bid-long-island-school-food.pdf) ([where it came from](https://nysna.memberclicks.net/assets/2024%20REVISED%20Long%20Island%20Co-Op%20Paperwork%20FOR%20INDUSTRY.pdf))
 - [Metropolitan Transportation Authority: All Agency General Contract Procurement Guidelines](research/documents/new-york/metropolitan-transportation-authority-all-agency-general-contract-procurement-guidelines.pdf) ([where it came from](https://www.mta.info/document/50901))
 - [Metropolitan Transportation Authority: MTA document 108251](research/documents/new-york/metropolitan-transportation-authority-mta-document-108251.pdf) ([where it came from](https://new.mta.info/document/108251))
 - [Metropolitan Transportation Authority: MTA document 135256](research/documents/new-york/metropolitan-transportation-authority-mta-document-135256.pdf) ([where it came from](https://mta.info/document/135256))
@@ -3160,15 +3690,69 @@ Documents and web pages the research links to, kept as they were on the day. No 
 - [Metropolitan Transportation Authority: MTA document 208011](research/documents/new-york/metropolitan-transportation-authority-mta-document-208011.pdf) ([where it came from](https://www.mta.info/document/208011))
 - [Metropolitan Transportation Authority: MTA document 50906](research/documents/new-york/metropolitan-transportation-authority-mta-document-50906.pdf) ([where it came from](https://mta.info/document/50906))
 - [Metropolitan Transportation Authority: MTA document 79461](research/documents/new-york/metropolitan-transportation-authority-mta-document-79461.pdf) ([where it came from](https://new.mta.info/document/79461))
+- [Nassau County Directors of School Facilities Purchasing Consortium](research/documents/new-york/nassau-county-directors-of-school-facilities-purchasing-consortium.pdf) ([where it came from](https://resources.finalsite.net/images/v1774384810/westburyschoolsorg/jetnmduhbulvqka6g7mu/ElevatorSouthBidInvitation2026-2027.pdf))
 - [Nassau County: Formal Solicitation Board](research/documents/new-york/nassau-county-formal-solicitation-board.html) ([where it came from](https://app.nassaucountyny.gov/Purchasing/eProc))
 - [Nassau County: Older purchasing page](research/documents/new-york/nassau-county-older-purchasing-page.html) ([where it came from](https://archive.nassaucountyny.gov/agencies/Purchasing/index.html))
 - [New York City Department of Education: Vendors page](research/documents/new-york/new-york-city-department-of-education-vendors-page.html) ([where it came from](https://infohub.nyced.org/in-our-schools/working-with-the-doe/vendors))
+- [OGS centralized contracts (open to authorized users)](research/documents/new-york/ogs-centralized-contracts-open-to-authorized-users-21fadd.html) ([where it came from](https://ogs.ny.gov/procurement/buyer-information))
+- [OGS centralized contracts (open to authorized users)](research/documents/new-york/ogs-centralized-contracts-open-to-authorized-users.html) ([where it came from](https://ogs.ny.gov/procurement/ogs-centralized-contracts))
 - [Port Authority of New York and New Jersey: A Guide to Procurement at the Port Authority of New York and New Jersey](research/documents/new-york/port-authority-of-new-york-and-new-jersey-a-guide-to-procurement-at-the-port-authority-of-new-york-and-new-jerse.pdf) ([where it came from](https://www.panynj.gov/content/dam/port-authority/pdfs/become-a-vendor/guide-to-procurement.pdf))
 - [Port Authority of New York and New Jersey: Bidding and Understanding Construction Contracts](research/documents/new-york/port-authority-of-new-york-and-new-jersey-bidding-and-understanding-construction-contracts.pdf) ([where it came from](https://www.panynj.gov/business-opportunities/pdf/Understanding-Construction-Contracts.pdf))
 - [Port Authority of New York and New Jersey: Guide to Procurement (older address)](research/documents/new-york/port-authority-of-new-york-and-new-jersey-guide-to-procurement-older-address.pdf) ([where it came from](https://www.panynj.gov/business-opportunities/pdf/guide-to-procurement.pdf))
 - [Port Authority of New York and New Jersey: PA3764B](research/documents/new-york/port-authority-of-new-york-and-new-jersey-pa3764b.pdf) ([where it came from](https://www.panynj.gov/content/dam/port-authority/pdfs/PA3764B.pdf))
 - [Port Authority of New York and New Jersey: Procurement process, websites and portals](research/documents/new-york/port-authority-of-new-york-and-new-jersey-procurement-process-websites-and-portals.pdf) ([where it came from](https://www.panynj.gov:443/content/dam/port-authority/business-opportunities/procurement-process-websites-and-portals.pdf))
+- [St. Lawrence-Lewis BOCES Cooperative Purchasing](research/documents/new-york/st-lawrence-lewis-boces-cooperative-purchasing.html) ([where it came from](https://www.sllboces.org/district-support-services/programs-services/cooperative-purchasing/))
 - [State Education Department: School Purchasing Handbook](research/documents/new-york/state-education-department-school-purchasing-handbook.html) ([where it came from](https://www.p12.nysed.gov/mgtserv/purchasing/handbook.htm))
+- [Wayne-Finger Lakes BOCES cooperative bidding](research/documents/new-york/wayne-finger-lakes-boces-cooperative-bidding-133f91.pdf) ([where it came from](https://resources.finalsite.net/images/v1758132419/wflbocesorg/zggsrdkqeqf9suvygics/GeneralInformationWFL2026-11-R.pdf))
+- [Wayne-Finger Lakes BOCES cooperative bidding](research/documents/new-york/wayne-finger-lakes-boces-cooperative-bidding-e955bc.pdf) ([where it came from](https://resources.finalsite.net/images/v1777555317/wflbocesorg/wdcva7s9jvy8snehtbf3/GeneralInformationWFL2026-61.pdf))
+- [Wayne-Finger Lakes BOCES cooperative bidding](research/documents/new-york/wayne-finger-lakes-boces-cooperative-bidding.pdf) ([where it came from](https://resources.finalsite.net/images/v1767199993/wflbocesorg/lztkrzc7eshz4hil7i1y/GeneralInformation_2.pdf))
+
+### Nh
+
+- [Nashua Region Electricity Supply Aggregation](research/documents/nh/nashua-region-electricity-supply-aggregation.html) ([where it came from](https://www.nhmunicipal.org/node/992))
+- [State contracts open to local bodies](research/documents/nh/state-contracts-open-to-local-bodies.html) ([where it came from](https://prd.blogs.nh.gov/das/bopp/?p=14))
+- [Tri-city region resource pooling](research/documents/nh/tri-city-region-resource-pooling.html) ([where it came from](https://www.nhpr.org/nh-news/2015-04-27/tri-city-region-pools-resources-to-reduce-costs))
+
+### Nm
+
+- [New Mexico Regional Education Cooperatives (10 RECs)](research/documents/nm/new-mexico-regional-education-cooperatives-10-recs.pdf) ([where it came from](https://www.nmlegis.gov/handouts/ALESC%20111721%20Item%205%20.1b%20-%20NM%20RECA%20Booklet%20printed%20book.pdf))
+- [New Mexico statewide price agreements](research/documents/nm/new-mexico-statewide-price-agreements.html) ([where it came from](https://www.generalservices.state.nm.us/?p=2214))
+
+### Nm ut id
+
+- [Cooperative Educational Services (CES)](research/documents/nm-ut-id/cooperative-educational-services-ces-00fdff.html) ([where it came from](https://www.ces.org/who-we-are/))
+- [Cooperative Educational Services (CES)](research/documents/nm-ut-id/cooperative-educational-services-ces-494d98.html) ([where it came from](https://www.ces.org/utah/))
+- [Cooperative Educational Services (CES)](research/documents/nm-ut-id/cooperative-educational-services-ces.html) ([where it came from](https://www.nmcounties.org/cooperative-educational-services/))
+
+### None stated on the page read
+
+- [E&I Cooperative Services](research/documents/none-stated-on-the-page-read/e-and-i-cooperative-services-364c34.html) ([where it came from](https://www.eandi.org/company/about-us/))
+- [E&I Cooperative Services](research/documents/none-stated-on-the-page-read/e-and-i-cooperative-services.html) ([where it came from](https://www.eandi.org/member-center/membership-benefits/))
+
+### North carolina
+
+- [G.S. 115C-522](research/documents/north-carolina/g-s-115c-522.html) ([where it came from](https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_115C/GS_115C-522.html))
+- [G.S. 143-129 (PDF)](research/documents/north-carolina/g-s-143-129-pdf.pdf) ([where it came from](https://www.ncleg.gov/EnactedLegislation/Statutes/PDF/BySection/Chapter_143/GS_143-129.pdf))
+- [G.S. 143-129 (web page)](research/documents/north-carolina/g-s-143-129-web-page.html) ([where it came from](https://www.ncleg.gov/enactedlegislation/statutes/html/bysection/chapter_143/gs_143-129.html))
+- [G.S. Chapter 143 Article 3](research/documents/north-carolina/g-s-chapter-143-article-3.html) ([where it came from](https://www.ncleg.gov/enactedlegislation/statutes/html/byarticle/chapter_143/article_3.html))
+- [North Carolina Procurement Alliance (school nutrition)](research/documents/north-carolina/north-carolina-procurement-alliance-school-nutrition.html) ([where it came from](https://www.dpi.nc.gov/districts-schools/district-operations/school-nutrition/procurement-alliance))
+- [North Carolina Procurement Alliance (school nutrition)](research/documents/north-carolina/north-carolina-procurement-alliance-school-nutrition.xlsx) ([where it came from](https://www.dpi.nc.gov/3-directory-member-districts092025xlsx/download?attachment))
+- [North Carolina statewide term contracts and NC eProcurement](research/documents/north-carolina/north-carolina-statewide-term-contracts-and-nc-eprocurement-01fc77.html) ([where it came from](https://eprocurement.nc.gov/entities-using-nc-eprocurement))
+- [North Carolina statewide term contracts and NC eProcurement](research/documents/north-carolina/north-carolina-statewide-term-contracts-and-nc-eprocurement.html) ([where it came from](https://doa.nc.gov/divisions/purchase-contract/statewide-term-contracts))
+
+### North carolina open nationwide
+
+- [North Carolina Sheriffs' Association procurement program](research/documents/north-carolina-open-nationwide/north-carolina-sheriffs-association-procurement-program.html) ([where it came from](https://ncsheriffs.org/procurement))
+
+### North dakota
+
+- [North Dakota OMB, State Contracts and Cooperative Purchasing](research/documents/north-dakota/north-dakota-omb-state-contracts-and-cooperative-purchasing.html) ([where it came from](https://www.omb.nd.gov/doing-business-state/procurement/state-contracts-and-cooperative-purchasing))
+- [North Dakota state cooperative contracts](research/documents/north-dakota/north-dakota-state-cooperative-contracts.html) ([where it came from](https://www.omb.nd.gov/doing-business-state/procurement/state-sources-supply))
+- [North Dakota state cooperative contracts](research/documents/north-dakota/north-dakota-state-cooperative-contracts.pdf) ([where it came from](https://ugpti.org/resources/proceedings/downloads/2022-01-NDACE-cooperative-purchasing.pdf))
+
+### Nv
+
+- [Nevada statewide contracts open to local governments](research/documents/nv/nevada-statewide-contracts-open-to-local-governments.html) ([where it came from](https://purchasing.nv.gov/LocalGovernments))
 
 ### Odessa
 
@@ -3178,7 +3762,26 @@ Documents and web pages the research links to, kept as they were on the day. No 
 
 ### Ohio
 
+- [Community University Education Purchasing COG (CUE)](research/documents/ohio/community-university-education-purchasing-cog-cue.html) ([where it came from](https://www.bidexpress.com/businesses/73359/home))
 - [Department of Administrative Services: State procurement handbook](research/documents/ohio/department-of-administrative-services-state-procurement-handbook.pdf) ([where it came from](https://procure.ohio.gov/wps/wcm/connect/gov/a70395d9-6286-445b-a497-fb1e4b977d63/State+of+Ohio+Procurement+Manual_CY+23_v1_0.pdf?MOD=AJPERES))
+- [META Solutions Purchasing Cooperative](research/documents/ohio/meta-solutions-purchasing-cooperative-1d729d.html) ([where it came from](http://aepacoop.org/directory/name/ohio/))
+- [META Solutions Purchasing Cooperative](research/documents/ohio/meta-solutions-purchasing-cooperative-78e305.html) ([where it came from](https://www.metasolutions.net/member-resources/meta-purchasing-cooperative))
+- [META Solutions Purchasing Cooperative](research/documents/ohio/meta-solutions-purchasing-cooperative-99dd2d.html) ([where it came from](https://www.metasolutions.net/two-ways-to-join/))
+- [META Solutions Purchasing Cooperative](research/documents/ohio/meta-solutions-purchasing-cooperative.html) ([where it came from](https://www.metasolutions.net/about-us/view-meta-members/))
+- [Ohio Attorney General Opinion 2024-003](research/documents/ohio/ohio-attorney-general-opinion-2024-003.pdf) ([where it came from](https://ohioattorneygeneral.gov/getattachment/58a42215-79a1-4013-8294-eabdf3d0f4ff/2024-003.aspx))
+- [Ohio DAS policy PM-01 Purchasing Goods and Services](research/documents/ohio/ohio-das-policy-pm-01-purchasing-goods-and-services.pdf) ([where it came from](https://dam.assets.ohio.gov/image/upload/procure.ohio.gov/pdf/About_Procurement/Procurement_Policies/PM-01_Purchasing_Goods_and_Services.pdf))
+- [Ohio Schools Council](research/documents/ohio/ohio-schools-council-e3abb7.html) ([where it came from](https://issuu.com/gcssa/docs/2024-25_osc_annual_report))
+- [Ohio Schools Council](research/documents/ohio/ohio-schools-council.html) ([where it came from](https://issuu.com/gcssa/docs/ohio_schools_annual_report_9_24))
+- [State of Ohio Cooperative Purchasing Program](research/documents/ohio/state-of-ohio-cooperative-purchasing-program.pdf) ([where it came from](https://dam.assets.ohio.gov/image/upload/procure.ohio.gov/pdf/Enrollment%20Form%20112222.pdf))
+- [Union County Council of Governments](research/documents/ohio/union-county-council-of-governments-7ad58a.html) ([where it came from](https://www.unioncountyohio.gov/UCCOGCooperativePurchasingContracts))
+- [Union County Council of Governments](research/documents/ohio/union-county-council-of-governments-f6a6d8.html) ([where it came from](https://www.unioncountyohio.gov/CooperativePurchasingMembershipForm))
+- [Union County Council of Governments](research/documents/ohio/union-county-council-of-governments.html) ([where it came from](https://www.unioncountyohio.gov/UCCOGAboutUs))
+
+### Oklahoma
+
+- [Inceptia flyer quoting 61 O.S. 139 and 74 O.S. 1001 to 1008 (Nov. 2019)](research/documents/oklahoma/inceptia-flyer-quoting-61-o-s-139-and-74-o-s-1001-to-1008-nov-2019.pdf) ([where it came from](https://www.inceptia.org/PDF/VG/Cooperative%20Purchasing_Oklahoma_112519.pdf))
+- [Oklahoma Purchasing Group](research/documents/oklahoma/oklahoma-purchasing-group.html) ([where it came from](https://www.govcon.com/doc/city-of-enid-joins-community-of-local-buyers-with-the-oklahoma-purchasing-group-0001))
+- [OMES Capital Assets Management newsletter, May 2026](research/documents/oklahoma/omes-capital-assets-management-newsletter-may-2026.html) ([where it came from](https://oklahoma.gov/omes/divisions/capital-assets-management/newsletter/2026/may.html))
 
 ### Oklahoma city
 
@@ -3196,10 +3799,30 @@ Documents and web pages the research links to, kept as they were on the day. No 
 ### Oregon
 
 - [Department of Administrative Services: Oregon Procurement Manual](research/documents/oregon/department-of-administrative-services-oregon-procurement-manual.html) ([where it came from](https://www.oregon.gov/das/OPM/Pages/intro.aspx))
+- [Oregon Child Nutrition Coalition](research/documents/oregon/oregon-child-nutrition-coalition-042672.html) ([where it came from](https://sites.google.com/view/ocncorg/home))
+- [Oregon Child Nutrition Coalition](research/documents/oregon/oregon-child-nutrition-coalition.html) ([where it came from](https://sites.google.com/view/ocncorg/member-information))
 - [ORS Chapter 190: Cooperation of Governmental Units, current edition web page](research/documents/oregon/ors-chapter-190-cooperation-of-governmental-units-current-edition-web-page.html) ([where it came from](https://www.oregonlegislature.gov/bills_laws/ors/ors190.html))
 - [ORS Chapter 279A: Public Contracting General Provisions, current edition web page](research/documents/oregon/ors-chapter-279a-public-contracting-general-provisions-current-edition-web-page.html) ([where it came from](https://www.oregonlegislature.gov/bills_laws/ors/ors279a.html))
 - [ORS Chapter 279B: Public Procurements of Goods and Services, current edition web page](research/documents/oregon/ors-chapter-279b-public-procurements-of-goods-and-services-current-edition-web-page.html) ([where it came from](https://www.oregonlegislature.gov/bills_laws/ors/ors279b.html))
 - [ORS Chapter 279C: Public Improvements and Related Contracts, current edition web page](research/documents/oregon/ors-chapter-279c-public-improvements-and-related-contracts-current-edition-web-page.html) ([where it came from](https://www.oregonlegislature.gov/bills_laws/ors/ors279c.html))
+- [Southern Oregon ESD cooperative purchasing](research/documents/oregon/southern-oregon-esd-cooperative-purchasing.html) ([where it came from](https://www.soesd.k12.or.us/cooperative-purchasing/))
+
+### Oregon a washington and oregon interstat
+
+- [Oregon Cooperative Procurement Program (OrCPP)](research/documents/oregon-a-washington-and-oregon-interstat/oregon-cooperative-procurement-program-orcpp-010f4d.html) ([where it came from](https://www.oregon.gov/das/Procurement/Pages/Orcppmembrspecl.aspx))
+- [Oregon Cooperative Procurement Program (OrCPP)](research/documents/oregon-a-washington-and-oregon-interstat/oregon-cooperative-procurement-program-orcpp-268569.html) ([where it came from](https://www.oregon.gov/das/Procurement/Pages/Orcppmembrcnty.aspx))
+- [Oregon Cooperative Procurement Program (OrCPP)](research/documents/oregon-a-washington-and-oregon-interstat/oregon-cooperative-procurement-program-orcpp-2a6cfe.html) ([where it came from](https://www.oregon.gov/das/Procurement/Pages/Orcppmembrschl.aspx))
+- [Oregon Cooperative Procurement Program (OrCPP)](research/documents/oregon-a-washington-and-oregon-interstat/oregon-cooperative-procurement-program-orcpp-40ce05.html) ([where it came from](https://www.oregon.gov/das/Procurement/Pages/Orcppmembrqrf.aspx))
+- [Oregon Cooperative Procurement Program (OrCPP)](research/documents/oregon-a-washington-and-oregon-interstat/oregon-cooperative-procurement-program-orcpp-851d2b.html) ([where it came from](https://www.oregon.gov/das/Procurement/Pages/Orcppmembrothr.aspx))
+- [Oregon Cooperative Procurement Program (OrCPP)](research/documents/oregon-a-washington-and-oregon-interstat/oregon-cooperative-procurement-program-orcpp-b3f0dd.html) ([where it came from](https://www.oregon.gov/das/Procurement/Pages/ORCPP.aspx))
+- [Oregon Cooperative Procurement Program (OrCPP)](research/documents/oregon-a-washington-and-oregon-interstat/oregon-cooperative-procurement-program-orcpp-b40621.html) ([where it came from](https://www.oregon.gov/das/Procurement/Pages/Orcppmembrcity.aspx))
+- [Oregon Cooperative Procurement Program (OrCPP)](research/documents/oregon-a-washington-and-oregon-interstat/oregon-cooperative-procurement-program-orcpp-e8e663.html) ([where it came from](https://www.oregon.gov/das/Procurement/Pages/Orcppmembrnonprof.aspx))
+- [Oregon Cooperative Procurement Program (OrCPP)](research/documents/oregon-a-washington-and-oregon-interstat/oregon-cooperative-procurement-program-orcpp.html) ([where it came from](https://www.oregon.gov/das/Procurement/Pages/Orcppmember.aspx))
+- [Oregon Cooperative Procurement Program (OrCPP)](research/documents/oregon-a-washington-and-oregon-interstat/oregon-cooperative-procurement-program-orcpp.pdf) ([where it came from](https://www.oregon.gov/das/ORBuys/Documents/OrCPPListNEWSLETTER.pdf))
+
+### Oregon and others not confirmed
+
+- [OETC (Organization for Educational Technology and Curriculum)](research/documents/oregon-and-others-not-confirmed/oetc-organization-for-educational-technology-and-curriculum.html) ([where it came from](https://oetc.org/join-oetc/))
 
 ### Orlando
 
@@ -3230,8 +3853,27 @@ Documents and web pages the research links to, kept as they were on the day. No 
 
 ### Pennsylvania
 
+- [2026 Bid Limits Published Early, state association of township supervisors](research/documents/pennsylvania/2026-bid-limits-published-early-state-association-of-township-supervis.html) ([where it came from](https://www.psats.org/2026-bid-limits-published-early/))
+- [2027 Bid Thresholds Announced, state association of township supervisors](research/documents/pennsylvania/2027-bid-thresholds-announced-state-association-of-township-supervisor.html) ([where it came from](https://www.psats.org/2027-bid-thresholds-announced/))
+- [Abington COG joint purchasing](research/documents/pennsylvania/abington-cog-joint-purchasing.pdf) ([where it came from](https://pacog.com/wp-content/uploads/2020/02/2019-pacog-directory.pdf))
+- [Berks County Cooperative Purchasing Council](research/documents/pennsylvania/berks-county-cooperative-purchasing-council.html) ([where it came from](https://www.berkspa.gov/Departments/Purchasing))
+- [Boroughs association notice on 2026 bid amounts](research/documents/pennsylvania/boroughs-association-notice-on-2026-bid-amounts.html) ([where it came from](https://www.boroughs.org/fullnotice.php?id=979))
+- [COSTARS Cooperative Purchasing Program](research/documents/pennsylvania/costars-cooperative-purchasing-program-1711f9.html) ([where it came from](https://www.pa.gov/agencies/dgs/programs-and-services/costars/member-information))
+- [COSTARS Cooperative Purchasing Program](research/documents/pennsylvania/costars-cooperative-purchasing-program-9aa5fc.html) ([where it came from](https://www.pa.gov/services/dgs/request-costars-member-association))
+- [COSTARS Cooperative Purchasing Program](research/documents/pennsylvania/costars-cooperative-purchasing-program.html) ([where it came from](https://www.pa.gov/agencies/dgs/programs-and-services/costars))
+- [COSTARS member FAQs, Department of General Services](research/documents/pennsylvania/costars-member-faqs-department-of-general-services.pdf) ([where it came from](https://www.pa.gov/content/dam/copapwp-pagov/en/dgs/documents/costars/member-information/documents/potentialpurchasermember.pdf))
+- [COSTARS sodium chloride (road salt) contract, 2025-2026 season](research/documents/pennsylvania/costars-sodium-chloride-road-salt-contract-2025-2026-season.pdf) ([where it came from](https://www.pa.gov/content/dam/copapwp-pagov/en/dgs/documents/documents/costars/2025-2026%20sodium%20chloride%20%28road%20salt%29%20season%20contract.pdf))
 - [Department of Community and Economic Development: Purchasing Handbook for local governments landing page](research/documents/pennsylvania/department-of-community-and-economic-development-purchasing-handbook-for-local-governments-landing-page.html) ([where it came from](https://dced.pa.gov/download/purchasing-handbook/))
+- [Laws page, Pennsylvania Municipal Authorities Association](research/documents/pennsylvania/laws-page-pennsylvania-municipal-authorities-association.html) ([where it came from](https://www.municipalauthorities.org/laws/))
+- [NEPA Purchasing Alliance](research/documents/pennsylvania/nepa-purchasing-alliance.pdf) ([where it came from](https://ww2.lackawannacounty.org/uploads/NEPA_Purchasing_Alliance.pdf))
+- [North Hills Council of Governments joint purchasing](research/documents/pennsylvania/north-hills-council-of-governments-joint-purchasing.html) ([where it came from](https://northhillscog.org/index.php/project-a-programs/joint-purchasing-program))
+- [Public School Code of 1949, article VIII, Pennsylvania General Assembly](research/documents/pennsylvania/public-school-code-of-1949-article-viii-pennsylvania-general-assembly.pdf) ([where it came from](https://www.palegis.us/statutes/unconsolidated/law-information/view-statute&txtType=PDF&SessYr=1949&SessInd=0&ActNum=0014.&chpt=008.))
+- [Title 53 chapter 23, Pennsylvania General Assembly](research/documents/pennsylvania/title-53-chapter-23-pennsylvania-general-assembly.html) ([where it came from](https://www.legis.state.pa.us/WU01/LI/LI/CT/HTM/53/00.023..HTM))
 - [Title 53 Municipalities Generally: Municipalities title including Ch 23 intergovernmental cooperation](research/documents/pennsylvania/title-53-municipalities-generally-municipalities-title-including-ch-23-intergovernmental-cooperation.pdf) ([where it came from](https://www.legis.state.pa.us/WU01/LI/LI/CT/PDF/53/53.PDF))
+- [Title 53 section 2962, Pennsylvania General Assembly](research/documents/pennsylvania/title-53-section-2962-pennsylvania-general-assembly.html) ([where it came from](https://www.legis.state.pa.us/WU01/LI/LI/CT/HTM/53/00.029.062.000..HTM))
+- [Title 62 chapter 19, Pennsylvania General Assembly](research/documents/pennsylvania/title-62-chapter-19-pennsylvania-general-assembly.html) ([where it came from](https://www.legis.state.pa.us/WU01/LI/LI/CT/HTM/62/00.019..HTM))
+- [Title 8 chapter 14, Pennsylvania General Assembly](research/documents/pennsylvania/title-8-chapter-14-pennsylvania-general-assembly.html) ([where it came from](https://legis.state.pa.us/WU01/LI/LI/CT/HTM/08/00.014..HTM?10=))
+- [Washington County Joint Municipal Purchasing Program](research/documents/pennsylvania/washington-county-joint-municipal-purchasing-program.html) ([where it came from](https://www.washcopa.gov/planning/joint-municipal-purchasing))
 
 ### Philadelphia
 
@@ -3305,7 +3947,7 @@ Documents and web pages the research links to, kept as they were on the day. No 
 - [City of Phoenix: Arizona State Purchasing Cooperative evidence for City of Phoenix](research/documents/phoenix/city-of-phoenix-arizona-state-purchasing-cooperative-evidence-for-city-of-phoenix-fbfef0.pdf) ([where it came from](https://www.phoenix.gov/content/dam/phoenix/cityclerksite/city-council-meeting-files/2026/8-26-26%20Formal%20AGENDA-FINAL.pdf))
 - [City of Phoenix: Arizona State Purchasing Cooperative evidence for City of Phoenix](research/documents/phoenix/city-of-phoenix-arizona-state-purchasing-cooperative-evidence-for-city-of-phoenix.pdf) ([where it came from](https://www.phoenix.gov/content/dam/phoenix/cityclerksite/city-council-meeting-files/2026/9-23-26%20Formal%20Agenda-FINAL.pdf))
 - [City of Phoenix: Award notices and recommendations for recent solicitations (number, title, department, status). It is not a list of contracts in force and s](research/documents/phoenix/city-of-phoenix-award-notices-and-recommendations-for-recent-solicitations-number-titl.html) ([where it came from](https://solicitations.phoenix.gov/Awards))
-- [City of Phoenix: SAVE (Strategic Alliance for Volume Expenditures) evidence for City of Phoenix](research/documents/phoenix/city-of-phoenix-save-strategic-alliance-for-volume-expenditures-evidence-for-city-of-p.pdf) ([where it came from](https://www.mesaaz.gov/files/assets/public/v/6/business-development/procurement/save-member-agency-list.pdf))
+- [Strategic Alliance for Volume Expenditures (SAVE)](research/documents/phoenix/city-of-phoenix-save-strategic-alliance-for-volume-expenditures-evidence-for-city-of-p.pdf) ([where it came from](https://www.mesaaz.gov/files/assets/public/v/1/business-development/procurement/save-member-agency-list.pdf))
 - [City of Phoenix: Simplified acquisition form for federally funded transit purchases (6/2026)](research/documents/phoenix/city-of-phoenix-simplified-acquisition-form-for-federally-funded-transit-purchases-6-2.pdf) ([where it came from](https://www.phoenix.gov/content/dam/phoenix/publictransitsite/documents/Pre-Solicitation_Subrecipient_Simplified_Acquisition_Procurement_Form.pdf))
 - [City of Scottsdale: Mohave Educational Services Cooperative evidence for City of Scottsdale](research/documents/phoenix/city-of-scottsdale-mohave-educational-services-cooperative-evidence-for-city-of-scottsdal.pdf) ([where it came from](https://eservices.scottsdaleaz.gov/cityclerk/DocumentViewer/Show/a96d8430-a8b8-48c4-a60a-7a443894824b))
 - [City of Surprise: Sourcewell evidence for City of Surprise](research/documents/phoenix/city-of-surprise-27010.html) ([where it came from](https://www.sourcewell-mn.gov/en-US/agencies/27010))
@@ -3380,6 +4022,15 @@ Documents and web pages the research links to, kept as they were on the day. No 
 - [City of Providence: Purchasing policies page (points to the Code of Ordinances, Chapter 21, Article II, Contracts, Purchases and Sales)](research/documents/providence/city-of-providence-purchasing-policies-page-points-to-the-code-of-ordinances-chapter-21-a.html) ([where it came from](https://www.providenceri.gov/purchasing/policies/))
 - [Rhode Island Public Transit Authority: State register page for the policy (inactive, repealed 04/17/2017)](research/documents/providence/rhode-island-public-transit-authority-state-register-page-for-the-policy-inactive-repealed-04-17-2017.html) ([where it came from](https://rules.sos.ri.gov/regulations/part/840-XXX-XX-1309))
 
+### Public agencies from across the country
+
+- [GovMVMT](research/documents/public-agencies-from-across-the-country/govmvmt.html) ([where it came from](https://www.bciburke.com/resources/purchasing-contracts/govmvmt-purchasing-cooperative))
+- [GovMVMT](research/documents/public-agencies-from-across-the-country/govmvmt.pdf) ([where it came from](https://indianafurniture.com/sites/default/files/content/media/document/2025-07/GovMVMT%20Flyer%20New%20Digital%207.16.pdf))
+
+### Public entities in all 50 states the u s
+
+- [Purchasing Cooperative of America (PCA)](research/documents/public-entities-in-all-50-states-the-u-s/purchasing-cooperative-of-america-pca.html) ([where it came from](https://esc3.net/purchasing-cooperatives))
+
 ### Raleigh
 
 - [Raleigh-Durham Airport Authority: Current Contract Opportunities page](research/documents/raleigh/raleigh-durham-airport-authority-current-contract-opportunities-page.html) ([where it came from](https://www.rdu.com/do-business-with-rdu/business-opportunities/))
@@ -3391,8 +4042,26 @@ Documents and web pages the research links to, kept as they were on the day. No 
 ### Rhode island
 
 - [Division of Purchases: Selecting the appropriate procurement type](research/documents/rhode-island/division-of-purchases-selecting-the-appropriate-procurement-type.pdf) ([where it came from](https://ridop.ri.gov/media/121/download?language=en))
+- [FastDemocracy bill page, Rhode Island 2026 H 7224](research/documents/rhode-island/fastdemocracy-bill-page-rhode-island-2026-h-7224.html) ([where it came from](https://fastdemocracy.com/bill-search/ri/2026/bills/RIB00033890/))
 - [General Laws Ch 37-2: State Purchases Act](research/documents/rhode-island/general-laws-ch-37-2-state-purchases-act.html) ([where it came from](https://webserver.rilegislature.gov/Statutes/TITLE37/37-2/INDEX.htm))
 - [General Laws Ch 45-55: Award of municipal contracts law](research/documents/rhode-island/general-laws-ch-45-55-award-of-municipal-contracts-law.html) ([where it came from](https://webserver.rilegislature.gov/Statutes/TITLE45/45-55/INDEX.htm))
+- [Rhode Island Constitution, Article XIII](research/documents/rhode-island/rhode-island-constitution-article-xiii.html) ([where it came from](https://rilegislature.gov/riconstitution/Constitution/C13.aspx))
+- [Rhode Island General Laws 16-2-9.2](research/documents/rhode-island/rhode-island-general-laws-16-2-9-2.html) ([where it came from](https://webserver.rilegislature.gov/Statutes/TITLE16/16-2/16-2-9.2.htm))
+- [Rhode Island General Laws 37-2-22](research/documents/rhode-island/rhode-island-general-laws-37-2-22.html) ([where it came from](https://webserver.rilegislature.gov/Statutes/TITLE37/37-2/37-2-22.htm))
+- [Rhode Island General Laws 37-2-54](research/documents/rhode-island/rhode-island-general-laws-37-2-54.html) ([where it came from](https://webserver.rilegislature.gov/Statutes/TITLE37/37-2/37-2-54.htm))
+- [Rhode Island General Laws 37-2-56](research/documents/rhode-island/rhode-island-general-laws-37-2-56.html) ([where it came from](https://webserver.rilegislature.gov/Statutes/TITLE37/37-2/37-2-56.htm))
+- [Rhode Island General Laws 45-55-2](research/documents/rhode-island/rhode-island-general-laws-45-55-2.html) ([where it came from](https://webserver.rilegislature.gov/Statutes/TITLE45/45-55/45-55-2.htm))
+- [Rhode Island General Laws 45-55-4](research/documents/rhode-island/rhode-island-general-laws-45-55-4.html) ([where it came from](https://webserver.rilegislature.gov/Statutes/TITLE45/45-55/45-55-4.htm))
+- [Rhode Island General Laws 45-55-8.1](research/documents/rhode-island/rhode-island-general-laws-45-55-8-1.html) ([where it came from](https://webserver.rilegislature.gov/Statutes/TITLE45/45-55/45-55-8.1.htm))
+- [Rhode Island General Laws 45-55-9](research/documents/rhode-island/rhode-island-general-laws-45-55-9.html) ([where it came from](https://webserver.rilegislature.gov/Statutes/TITLE45/45-55/45-55-9.htm))
+
+### Ri
+
+- [Regional school collaboratives (joint purchasing)](research/documents/ri/regional-school-collaboratives-joint-purchasing-287511.html) ([where it came from](https://webserver.rilegislature.gov/Statutes/TITLE16/16-60/16-60-7.3.htm))
+- [Regional school collaboratives (joint purchasing)](research/documents/ri/regional-school-collaboratives-joint-purchasing.html) ([where it came from](https://webserver.rilegislature.gov/Statutes/TITLE16/16-3.1/16-3.1-9.htm))
+- [Rhode Island Energy Aggregation Program](research/documents/ri/rhode-island-energy-aggregation-program-7d9bf4.html) ([where it came from](https://associations.constellation.com/rilct/))
+- [Rhode Island Energy Aggregation Program](research/documents/ri/rhode-island-energy-aggregation-program.html) ([where it came from](https://solect.com/reap-for-ri-cities-and-towns/))
+- [State master price agreements](research/documents/ri/state-master-price-agreements.html) ([where it came from](https://ridop.ri.gov/master-price-agreements))
 
 ### Richmond
 
@@ -3586,6 +4255,20 @@ Documents and web pages the research links to, kept as they were on the day. No 
 - [Grayson County: Comprehensive Policy Code](research/documents/sherman-denison/grayson-county-comprehensive-policy-code.pdf) ([where it came from](https://www.co.grayson.tx.us/upload/page/0348/docs/Comprehensive_Policy_Code_Approved_10.02.2023.pdf))
 - [Grayson County: Grayson County Purchasing Office (web page)](research/documents/sherman-denison/grayson-county-grayson-county-purchasing-office-web-page.html) ([where it came from](https://www.co.grayson.tx.us/page/pur.home))
 
+### South carolina
+
+- [Municipal Association of South Carolina, procurement FAQs, April 2021](research/documents/south-carolina/municipal-association-of-south-carolina-procurement-faqs-april-2021.html) ([where it came from](https://www.masc.sc/uptown/04-2021/procurement-faqs))
+- [Municipal Association of South Carolina, Small Cities Summit 2026, procurement and ethics slides](research/documents/south-carolina/municipal-association-of-south-carolina-small-cities-summit-2026-procu.pdf) ([where it came from](https://www.masc.sc/sites/default/files/uploads/small-city-summit/2026/small-cities-summit-2026-procurement-and-ethics-web.pdf))
+- [S.C. Code Title 5 Chapter 7, municipal powers](research/documents/south-carolina/s-c-code-title-5-chapter-7-municipal-powers.html) ([where it came from](https://www.scstatehouse.gov/code/t05c007.php))
+- [South Carolina interlocal cooperative purchasing pilot for school districts](research/documents/south-carolina/south-carolina-interlocal-cooperative-purchasing-pilot-for-school-dist.pdf) ([where it came from](https://ed.sc.gov/newsroom/school-district-memoranda-archive/interlocal-cooperative-purchasing-pilot-program-application-to-participate/interlocal-cooperative-purchasing-pilot-program-memo/))
+- [South Carolina School Food Service Purchasing Alliance](research/documents/south-carolina/south-carolina-school-food-service-purchasing-alliance.html) ([where it came from](https://scbo.sc.gov/printad?a=64865))
+
+### South dakota
+
+- [2026 Senate Bill 26, enrolled text](research/documents/south-dakota/2026-senate-bill-26-enrolled-text.pdf) ([where it came from](https://mylrc.sdlegislature.gov/api/Documents/304660.pdf))
+- [BuyBoard, South Dakota school members](research/documents/south-dakota/buyboard-south-dakota-school-members.html) ([where it came from](https://asbsd.org/?p=3910))
+- [BuyBoard, South Dakota school members](research/documents/south-dakota/buyboard-south-dakota-school-members.pdf) ([where it came from](https://asbsd.org/wp-content/uploads/2014/08/Interlocal-Participation-Agreement-Form.pdf))
+
 ### St louis
 
 - [Bi-State Development Agency (Metro Transit): Collected Board Policies, Chapter 50, Purchasing](research/documents/st-louis/bi-state-development-agency-metro-transit-collected-board-policies-chapter-50-purchasing.pdf) ([where it came from](https://www.bistatedev.org/wp-content/uploads/Chapter-50-Purchasing-REVISED-CLEAN-06-24-22.pdf))
@@ -3629,6 +4312,10 @@ Documents and web pages the research links to, kept as they were on the day. No 
 - [Pinellas County: SBE procedure for professional services (CCNA)](research/documents/tampa/pinellas-county-sbe-procedure-for-professional-services-ccna.pdf) ([where it came from](https://pinellas.gov/wp-content/uploads/2026/05/SBE_CCNA_SOP.pdf))
 - [Pinellas County: Small Business Enterprise Program](research/documents/tampa/pinellas-county-small-business-enterprise-program.html) ([where it came from](https://pinellas.gov/small-business-enterprise-program/))
 
+### Tennessee
+
+- [East Tennessee Purchasing Association (ETPA)](research/documents/tennessee/east-tennessee-purchasing-association-etpa.html) ([where it came from](https://etpa.clubexpress.com/content.aspx?page_id=4))
+
 ### Texarkana
 
 - [Bowie County: Bowie County Purchasing web page](research/documents/texarkana/bowie-county-bowie-county-purchasing-web-page.html) ([where it came from](https://newtools.cira.state.tx.us/page/bowie.Purchasing))
@@ -3664,6 +4351,17 @@ Documents and web pages the research links to, kept as they were on the day. No 
 - [TXMAS, Texas Multiple Award Schedule (Comptroller): Tex. Gov't Code 2155.502 (public.law copy)](research/documents/texas/txmas-texas-multiple-award-schedule-comptroller-tex-gov-t-code-2155-502-public-law-copy.html) ([where it came from](https://texas.public.law/statutes/tex._gov't_code_section_2155.502))
 - [TXMAS, Texas Multiple Award Schedule (Comptroller): TXMAS Quote Order Process](research/documents/texas/txmas-texas-multiple-award-schedule-comptroller-txmas-quote-order-process.pdf) ([where it came from](https://spdedu.cpa.texas.gov/wp-content/uploads/2023/01/V_6.2022_TXMAS-Quote-Order-Process-2022.pdf))
 
+### Texas and other states
+
+- [Choice Partners](research/documents/texas-and-other-states/choice-partners.html) ([where it came from](https://blog.hcde-texas.org/category/choice-partners/))
+- [Choice Partners](research/documents/texas-and-other-states/choice-partners.pdf) ([where it came from](https://txu.com/-/media/Project/VistraApps/DT/Files/Content-Pages/Business/CP-Brochure-Pages-1-4%281%29.pdf))
+
+### Texas and other states no list of states
+
+- [HGACBuy](research/documents/texas-and-other-states-no-list-of-states/hgacbuy-44cab1.html) ([where it came from](https://hgacbuy.org/ilc-form))
+- [HGACBuy](research/documents/texas-and-other-states-no-list-of-states/hgacbuy-8dcfa7.html) ([where it came from](https://hgacbuy.org/resources/vendormap))
+- [HGACBuy](research/documents/texas-and-other-states-no-list-of-states/hgacbuy.html) ([where it came from](https://hgacbuy.org/about/end-users))
+
 ### Tucson
 
 - [City of Tucson: About Procurement](research/documents/tucson/city-of-tucson-about-procurement.html) ([where it came from](https://www.tucsonaz.gov/Departments/Business-Services-Department/Procurement/About-Procurement))
@@ -3682,16 +4380,67 @@ Documents and web pages the research links to, kept as they were on the day. No 
 - [City of Tulsa: Vendor FAQs (City of Tulsa Finance, Selling to the City)](research/documents/tulsa/city-of-tulsa-vendor-faqs-city-of-tulsa-finance-selling-to-the-city.html) ([where it came from](https://cityoftulsa.org/government/departments/finance/selling-to-the-city/vendor-faqs/))
 - [MetroLink Tulsa (Metropolitan Tulsa Transit Authority): Procurement page](research/documents/tulsa/metrolink-tulsa-metropolitan-tulsa-transit-authori-procurement-page.html) ([where it came from](https://www.metrolinkok.org/rfps/))
 
+### Tx
+
+- [791 Purchasing Cooperative](research/documents/tx/791-purchasing-cooperative.html) ([where it came from](https://www.withpavilion.com/cooperatives/791-coop))
+- [Central Texas Purchasing Alliance (CTPA)](research/documents/tx/central-texas-purchasing-alliance-ctpa-6ebd19.html) ([where it came from](https://www.txctpa.org/how-to-join-the-ctpa))
+- [Central Texas Purchasing Alliance (CTPA)](research/documents/tx/central-texas-purchasing-alliance-ctpa-980477.html) ([where it came from](https://www.txctpa.org/cooperative-entity-competitive-assurance-program-cecap))
+- [Central Texas Purchasing Alliance (CTPA)](research/documents/tx/central-texas-purchasing-alliance-ctpa.html) ([where it came from](https://www.txctpa.org/ctpa-member-list))
+- [ESC Region 13 Purchasing Cooperative](research/documents/tx/esc-region-13-purchasing-cooperative.html) ([where it came from](https://esc13.net/services/purchasing-membership))
+- [ESC Region 13 Purchasing Cooperative](research/documents/tx/esc-region-13-purchasing-cooperative.pdf) ([where it came from](https://esc13.net/assets/uploads/docs/Region_13_Coop_Member_Agreement.pdf))
+- [ESC Region 7 Purchasing Cooperative](research/documents/tx/esc-region-7-purchasing-cooperative-1da28f.html) ([where it came from](https://purchasing.esc7.net/pages/1))
+- [ESC Region 7 Purchasing Cooperative](research/documents/tx/esc-region-7-purchasing-cooperative-77f20b.html) ([where it came from](https://purchasing.esc7.net/pages/7))
+- [ESC Region 7 Purchasing Cooperative](research/documents/tx/esc-region-7-purchasing-cooperative.html) ([where it came from](https://purchasing.esc7.net/pages/3))
+- [PACE Purchasing Cooperative](research/documents/tx/pace-purchasing-cooperative.html) ([where it came from](https://pace.esc20.net/apps/pages/about-us))
+- [Region 20 Purchasing Cooperative (2013 Purchasing Cooperative)](research/documents/tx/region-20-purchasing-cooperative-2013-purchasing-cooperative-917a3e.html) ([where it came from](https://www.esc20.net/apps/pages/index.jsp?uREC_ID=1667758&type=d&pREC_ID=1817276))
+- [Region 20 Purchasing Cooperative (2013 Purchasing Cooperative)](research/documents/tx/region-20-purchasing-cooperative-2013-purchasing-cooperative.html) ([where it came from](https://www.esc20.net/apps/pages/2013-purchasing-cooperative))
+- [Southeast Texas Purchasing Cooperative (SETX)](research/documents/tx/southeast-texas-purchasing-cooperative-setx.html) ([where it came from](https://app.smore.com/n/ephs0m?embed=1))
+- [TASB Energy Cooperative](research/documents/tx/tasb-energy-cooperative.html) ([where it came from](https://tasb.org/solutions-services/tasb-solutions-services-listing/tasb-energy-cooperative))
+- [TASB Energy Cooperative](research/documents/tx/tasb-energy-cooperative.pdf) ([where it came from](https://nctcog.org/getmedia/be7378ac-181e-489f-8639-41e41b23b1be/Handout-ElectricityPurchasingCoops.pdf))
+- [Texas 20 child nutrition purchasing cooperative](research/documents/tx/texas-20-child-nutrition-purchasing-cooperative-166fc3.html) ([where it came from](https://www.esc20.net/apps/pages/cooperatives))
+- [Texas 20 child nutrition purchasing cooperative](research/documents/tx/texas-20-child-nutrition-purchasing-cooperative.html) ([where it came from](https://texas20.esc20.net/apps/pages/about-us))
+- [Texas Coalition for Affordable Power (TCAP)](research/documents/tx/texas-coalition-for-affordable-power-tcap.pdf) ([where it came from](https://interchange.puc.texas.gov/Documents/26280_1671_1415864.PDF))
+- [Texas Conference of Urban Counties electricity program](research/documents/tx/texas-conference-of-urban-counties-electricity-program.html) ([where it came from](https://cuc.org/ELECTRICITY))
+- [Texas Interlocal Purchasing Cooperative (TIPC)](research/documents/tx/texas-interlocal-purchasing-cooperative-tipc.html) ([where it came from](https://www.austintexas.gov/tipc))
+- [West Texas Food Service Cooperative](research/documents/tx/west-texas-food-service-cooperative.html) ([where it came from](https://wtfsc.esc17.net/page/fs.wtfsc))
+
+### Tx and a few members in other states
+
+- [EPIC6, Educational Purchasing Interlocal Cooperative](research/documents/tx-and-a-few-members-in-other-states/epic6-educational-purchasing-interlocal-cooperative-243fcf.html) ([where it came from](https://www.esc6.net/epic6-home))
+- [EPIC6, Educational Purchasing Interlocal Cooperative](research/documents/tx-and-a-few-members-in-other-states/epic6-educational-purchasing-interlocal-cooperative-fb67cf.html) ([where it came from](https://www.esc6.net/membervendor-registration))
+- [EPIC6, Educational Purchasing Interlocal Cooperative](research/documents/tx-and-a-few-members-in-other-states/epic6-educational-purchasing-interlocal-cooperative.html) ([where it came from](https://www.esc6.net/current-members))
+
+### Ut
+
+- [Utah state cooperative contracts](research/documents/ut/utah-state-cooperative-contracts.html) ([where it came from](https://purchasing.utah.gov/about/affiliated-agencies))
+
+### Utah
+
+- [Utah Admin. Code R33-105-102, Cornell copy](research/documents/utah/utah-admin-code-r33-105-102-cornell-copy.html) ([where it came from](https://www.law.cornell.edu/regulations/utah/Utah-Admin-Code-R33-105-102))
+- [Utah Admin. Code R33-105-103, Cornell copy](research/documents/utah/utah-admin-code-r33-105-103-cornell-copy.html) ([where it came from](https://www.law.cornell.edu/regulations/utah/Utah-Admin-Code-R33-105-103))
+- [Utah Admin. Code R33-105-106, Cornell copy](research/documents/utah/utah-admin-code-r33-105-106-cornell-copy.html) ([where it came from](https://www.law.cornell.edu/regulations/utah/Utah-Admin-Code-R33-105-106))
+- [Utah Code 11-39-101 (effective 5/1/2024)](research/documents/utah/utah-code-11-39-101-effective-5-1-2024.pdf) ([where it came from](https://le.utah.gov/xcode/Title11/Chapter39/C11-39-S101_2024050120240501.pdf))
+- [Utah State Auditor, Utah Procurement Code: Brief Explanation](research/documents/utah/utah-state-auditor-utah-procurement-code-brief-explanation.html) ([where it came from](https://auditor.utah.gov/local-government/explanations-checklists-and-templates/utah-procurement-code/))
+
 ### Vermont
 
 - [16 VSA 559: School public bids law](research/documents/vermont/16-vsa-559-school-public-bids-law.html) ([where it came from](https://legislature.vermont.gov/statutes/section/16/009/00559))
 - [24 VSA Ch 121: Intermunicipal cooperation and services law](research/documents/vermont/24-vsa-ch-121-intermunicipal-cooperation-and-services-law.html) ([where it came from](https://legislature.vermont.gov/statutes/fullchapter/24/121))
+- [Vermont Statutes 29 V.S.A. chapter 49](research/documents/vermont/vermont-statutes-29-v-s-a-chapter-49.html) ([where it came from](https://legislature.vermont.gov/statutes/fullchapter/29/049))
 
 ### Victoria
 
 - [City of Victoria: Procurement Flow Chart](research/documents/victoria/city-of-victoria-procurement-flow-chart.pdf) ([where it came from](https://victoriatx.org/DocumentCenter/View/10937/Procurement-Flow-Chart))
 - [City of Victoria: Procurement Manual](research/documents/victoria/city-of-victoria-procurement-manual.pdf) ([where it came from](https://victoriatx.org/DocumentCenter/View/4609/Procurement-Manual))
 - [City of Victoria: Procurement Quick Reference Card](research/documents/victoria/city-of-victoria-procurement-quick-reference-card.pdf) ([where it came from](https://victoriatx.org/DocumentCenter/View/5876/Procurement-Quick-Reference-Card-PDF))
+
+### Virginia
+
+- [eVA and Virginia state contracts (local governments)](research/documents/virginia/eva-and-virginia-state-contracts-local-governments.html) ([where it came from](https://eva.virginia.gov/local-government.html))
+- [Va. Code 2.2-4303](research/documents/virginia/va-code-2-2-4303.html) ([where it came from](https://law.lis.virginia.gov/vacode/title2.2/chapter43/section2.2-4303/))
+- [Va. Code 2.2-4304](research/documents/virginia/va-code-2-2-4304.html) ([where it came from](https://law.lis.virginia.gov/vacode/title2.2/chapter43/section2.2-4304/))
+- [Va. Code 2.2-4343](research/documents/virginia/va-code-2-2-4343.html) ([where it came from](https://law.lis.virginia.gov/vacode/title2.2/chapter43/section2.2-4343/))
+- [VASCUPP (Virginia Association of State College and University Purchasing Professionals)](research/documents/virginia/vascupp-virginia-association-of-state-college-and-university-purchasin.html) ([where it came from](https://vascupp.org/members))
 
 ### Virginia beach norfolk
 
@@ -3702,13 +4451,50 @@ Documents and web pages the research links to, kept as they were on the day. No 
 - [City of Virginia Beach: Vendor Information and Opportunities](research/documents/virginia-beach-norfolk/city-of-virginia-beach-vendor-information-and-opportunities.html) ([where it came from](https://finance.virginiabeach.gov/swam-business/vendor-information-and-opportunities))
 - [Hampton Roads Transit: Procurement Policy and Procedures Manual, PRO-001 Rev. 16](research/documents/virginia-beach-norfolk/hampton-roads-transit-procurement-policy-and-procedures-manual-pro-001-rev-16.pdf) ([where it came from](https://gohrt.com/wp-content/uploads/2021/10/PRO-001-Procurement-Policy-and-Procedures-Manual-Rev.-16.pdf))
 
+### Virginia plus one tennessee city
+
+- [SAM Co-op (Southern Appalachian Mountain food buying co-op)](research/documents/virginia-plus-one-tennessee-city/sam-co-op-southern-appalachian-mountain-food-buying-co-op-d260ab.html) ([where it came from](https://www.doe.virginia.gov/programs-services/school-operations-support-services/school-and-community-nutrition/virginia-school-and-community-nutrition-programs-procurement/procurement-methods-options))
+- [SAM Co-op (Southern Appalachian Mountain food buying co-op)](research/documents/virginia-plus-one-tennessee-city/sam-co-op-southern-appalachian-mountain-food-buying-co-op.html) ([where it came from](https://www.russell.k12.va.us/o/lhs/article/2779879))
+
+### Vt
+
+- [BuyBoard through the Vermont School Boards Association](research/documents/vt/buyboard-through-the-vermont-school-boards-association.html) ([where it came from](https://www.vsba.org/services/partners/buyboard-national-purchasing-cooperative/))
+- [Cooperative education service agencies, seven regions set in law (CESA)](research/documents/vt/cooperative-education-service-agencies-seven-regions-set-in-law-cesa-d3f70e.pdf) ([where it came from](https://legislature.vermont.gov/Documents/2026/Docs/ACTS/ACT170/ACT170%20As%20Enacted.pdf))
+- [Cooperative education service agencies, seven regions set in law (CESA)](research/documents/vt/cooperative-education-service-agencies-seven-regions-set-in-law-cesa.pdf) ([where it came from](https://legislature.vermont.gov/Documents/2026/Docs/BILLS/H-0955/H-0955%20As%20Passed%20by%20Both%20House%20and%20Senate%20Official.pdf))
+- [State contracts open to local users, including road salt](research/documents/vt/state-contracts-open-to-local-users-including-road-salt.html) ([where it came from](https://legislature.vermont.gov/statutes/section/29/049/00905))
+- [Vermont Learning Collaborative (first BOCES)](research/documents/vt/vermont-learning-collaborative-first-boces-f52d86.html) ([where it came from](https://mtnviews.org/press-releases/post/2026/1/30/vermont-agency-of-education-approves-launch-of-states-first-board-of-cooperative-education-services-boces))
+- [Vermont Learning Collaborative (first BOCES)](research/documents/vt/vermont-learning-collaborative-first-boces.html) ([where it came from](https://legislature.vermont.gov/statutes/fullchapter/16/010))
+
 ### Waco
 
 - [City of Waco: Purchasing, City of Waco (web page)](research/documents/waco/city-of-waco-purchasing-city-of-waco-web-page.html) ([where it came from](https://www.waco-texas.com/purchasing-rules.asp))
 
 ### Washington
 
+- [2026 session law, SSB 6076](research/documents/washington/2026-session-law-ssb-6076.pdf) ([where it came from](https://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/Session%20Laws/Senate/6076-S.SL.pdf))
 - [Department of Enterprise Services: Washington State Procurement Manual](research/documents/washington/department-of-enterprise-services-washington-state-procurement-manual.html) ([where it came from](https://des.wa.gov/purchase/washington-state-procurement-manual))
+- [MRSC, 2026 Legislation: Procurement](research/documents/washington/mrsc-2026-legislation-procurement.html) ([where it came from](https://mrsc.org/stay-informed/mrsc-insight/june-2026/2026-legislation-procurement))
+- [MRSC, Intergovernmental Procurement and Piggybacking](research/documents/washington/mrsc-intergovernmental-procurement-and-piggybacking.html) ([where it came from](https://mrsc.org/Explore-Topics/procurement/basics/Piggybacking))
+- [MRSC Rosters (shared small works, consultant and vendor rosters)](research/documents/washington/mrsc-rosters-shared-small-works-consultant-and-vendor-rosters-aa7fa2.html) ([where it came from](https://www.mrscrosters.org/participating-agencies))
+- [MRSC Rosters (shared small works, consultant and vendor rosters)](research/documents/washington/mrsc-rosters-shared-small-works-consultant-and-vendor-rosters.html) ([where it came from](https://mrscrosters.org/public-agencies/legal-notices/))
+- [MRSC Rosters (shared small works, consultant and vendor rosters)](research/documents/washington/mrsc-rosters-shared-small-works-consultant-and-vendor-rosters.pdf) ([where it came from](https://mrscrosters.org/wp-content/uploads/2026/01/The-Olympian-Affidavit_Jan_2026.pdf))
+- [Puget Sound Joint Purchasing Cooperative](research/documents/washington/puget-sound-joint-purchasing-cooperative-6b3ca2.pdf) ([where it came from](https://www.seattleschools.org/wp-content/uploads/2021/07/I13_20200624_2020-21-Puget-Sound-Joint-Purchasing-Coop-Interlocal-Agreement.pdf))
+- [Puget Sound Joint Purchasing Cooperative](research/documents/washington/puget-sound-joint-purchasing-cooperative.pdf) ([where it came from](https://wsna.memberclicks.net/assets/JobDescriptions/PSJPC%20Executive%20Director%20%28ED%29%20Job%20Posting%20Final.pdf))
+- [RCW 39.32.090 (PDF)](research/documents/washington/rcw-39-32-090-pdf.pdf) ([where it came from](https://lawfilesext.leg.wa.gov/Law/RCWPDF/RCW%20%2039%20%20TITLE/RCW%20%2039%20.%2032%20%20CHAPTER/RCW%20%2039%20.%2032%20.090.pdf))
+- [RCW 39.34.030 (PDF)](research/documents/washington/rcw-39-34-030-pdf.pdf) ([where it came from](https://lawfilesext.leg.wa.gov/Law/RCWPDF/RCW%20%2039%20%20TITLE/RCW%20%2039%20.%2034%20%20CHAPTER/RCW%20%2039%20.%2034%20.030.pdf))
+- [Snohomish County purchasing interlocal agreements](research/documents/washington/snohomish-county-purchasing-interlocal-agreements.html) ([where it came from](https://www.snohomishcountywa.gov/377))
+- [Snohomish County purchasing interlocal agreements](research/documents/washington/snohomish-county-purchasing-interlocal-agreements.pdf) ([where it came from](https://www.snohomishcountywa.gov/DocumentCenter/View/128676))
+- [State Auditor, Piggybacking under Washington state law](research/documents/washington/state-auditor-piggybacking-under-washington-state-law.pdf) ([where it came from](https://www.sao.wa.gov/sites/default/files/2023-05/Piggybacking-under-Washington-state-law.pdf))
+- [Washington DES statewide contracts (Contract Usage Agreement, formerly MCUA)](research/documents/washington/washington-des-statewide-contracts-contract-usage-agreement-formerly-m-602b27.html) ([where it came from](https://apps.des.wa.gov/DESContracts/Home/MCUAListing))
+- [Washington DES statewide contracts (Contract Usage Agreement, formerly MCUA)](research/documents/washington/washington-des-statewide-contracts-contract-usage-agreement-formerly-m.html) ([where it came from](https://des.wa.gov/purchase/how-use-statewide-contracts/contract-usage-agreements/entities-within-washington))
+- [Washington DES statewide contracts (Contract Usage Agreement, formerly MCUA)](research/documents/washington/washington-des-statewide-contracts-contract-usage-agreement-formerly-m.pdf) ([where it came from](https://des.wa.gov/sites/default/files/2026-03/CUA-sample-Govt.pdf))
+- [Washington Learning Source (WLS)](research/documents/washington/washington-learning-source-wls-d28055.pdf) ([where it came from](https://www.esd112.org/wp-content/uploads/WLS-Overview.pdf))
+- [Washington Learning Source (WLS)](research/documents/washington/washington-learning-source-wls.html) ([where it came from](https://www.esd112.org/purchasing))
+- [Washington Learning Source (WLS)](research/documents/washington/washington-learning-source-wls.pdf) ([where it came from](https://www.esd112.org/wp-content/uploads/WLS-membership.pdf))
+
+### Washington and other states
+
+- [University of Washington intergovernmental cooperative purchasing agreements](research/documents/washington-and-other-states/university-of-washington-intergovernmental-cooperative-purchasing-agre.html) ([where it came from](https://finance.uw.edu/ps/node/2290))
 
 ### Washington dc
 
@@ -3737,3 +4523,54 @@ Documents and web pages the research links to, kept as they were on the day. No 
 - [Washington Metropolitan Area Transit Authority (WMATA): Board, Procurement Process Update](research/documents/washington-dc/washington-metropolitan-area-transit-authority-wma-board-procurement-process-update.pdf) ([where it came from](https://www.wmata.com/content/dam/wmata-com/migrated-assets/about/board/meetings/board-pdfs/upload/20200709-exec-4a-procurement-process-update.pdf))
 - [Washington Metropolitan Area Transit Authority (WMATA): Federal Terms and Conditions](research/documents/washington-dc/washington-metropolitan-area-transit-authority-wma-federal-terms-and-conditions.pdf) ([where it came from](https://www.wmata.com/content/dam/wmata-com/business/Procurement/Federal-Terms-and-Conditions_051926.pdf))
 - [Washington Metropolitan Area Transit Authority (WMATA): Procurement and Materials Best Practices Manual](research/documents/washington-dc/washington-metropolitan-area-transit-authority-wma-procurement-and-materials-best-practices-manual.pdf) ([where it came from](https://www.wmata.com/content/dam/wmata-com/migrated-assets/business/procurement/upload/best-practices-manual.pdf))
+
+### Washington oregon idaho alaska montana w
+
+- [KCDA Purchasing Cooperative (King County Directors Association)](research/documents/washington-oregon-idaho-alaska-montana-w/kcda-purchasing-cooperative-king-county-directors-association-53787b.html) ([where it came from](https://www.kcda.org/membership/members-by-state/oregon-members))
+- [KCDA Purchasing Cooperative (King County Directors Association)](research/documents/washington-oregon-idaho-alaska-montana-w/kcda-purchasing-cooperative-king-county-directors-association-5a18ce.html) ([where it came from](https://www.kcda.org/membership/members-by-state/wyoming-members))
+- [KCDA Purchasing Cooperative (King County Directors Association)](research/documents/washington-oregon-idaho-alaska-montana-w/kcda-purchasing-cooperative-king-county-directors-association-748526.html) ([where it came from](https://www.kcda.org/membership/members-by-state/washington-state-members))
+- [KCDA Purchasing Cooperative (King County Directors Association)](research/documents/washington-oregon-idaho-alaska-montana-w/kcda-purchasing-cooperative-king-county-directors-association-7bf0a7.html) ([where it came from](https://www.kcda.org/membership/members-by-state/montana-members))
+- [KCDA Purchasing Cooperative (King County Directors Association)](research/documents/washington-oregon-idaho-alaska-montana-w/kcda-purchasing-cooperative-king-county-directors-association-acf556.html) ([where it came from](https://www.kcda.org/about-kcda))
+- [KCDA Purchasing Cooperative (King County Directors Association)](research/documents/washington-oregon-idaho-alaska-montana-w/kcda-purchasing-cooperative-king-county-directors-association-cc72a2.html) ([where it came from](https://www.kcda.org/membership/members-by-state/idaho-members))
+- [KCDA Purchasing Cooperative (King County Directors Association)](research/documents/washington-oregon-idaho-alaska-montana-w/kcda-purchasing-cooperative-king-county-directors-association-f4abd0.html) ([where it came from](https://www.kcda.org/membership/members-by-state/alaska))
+- [KCDA Purchasing Cooperative (King County Directors Association)](research/documents/washington-oregon-idaho-alaska-montana-w/kcda-purchasing-cooperative-king-county-directors-association.html) ([where it came from](https://www.kcda.org/membership/members-by-state))
+
+### West virginia
+
+- [W. Va. Code 5-22-1](research/documents/west-virginia/w-va-code-5-22-1.pdf) ([where it came from](https://code.wvlegislature.gov/pdf/5-22-1/))
+- [West Virginia educational services cooperatives](research/documents/west-virginia/west-virginia-educational-services-cooperatives.html) ([where it came from](https://code.wvlegislature.gov/18-5-13c/))
+- [West Virginia statewide contracts (open to local governments)](research/documents/west-virginia/west-virginia-statewide-contracts-open-to-local-governments-951bb4.html) ([where it came from](https://www.state.wv.us/admin/purchase/LocalGovt/LocalGovtFAQs.html))
+- [West Virginia statewide contracts (open to local governments)](research/documents/west-virginia/west-virginia-statewide-contracts-open-to-local-governments.html) ([where it came from](https://www.state.wv.us/admin/purchase/LocalGovt/default.html))
+
+### Wisconsin
+
+- [2025 Assembly Bill 217 as enacted](research/documents/wisconsin/2025-assembly-bill-217-as-enacted.pdf) ([where it came from](https://content.govdelivery.com/attachments/WIGOV/2026/04/03/file_attachments/3606403/ab217.pdf))
+- [Attorney General Opinion OAG 5-09](research/documents/wisconsin/attorney-general-opinion-oag-5-09.pdf) ([where it came from](https://docs.legis.wisconsin.gov/document/oag/oag5-09.pdf))
+- [CESA Purchasing](research/documents/wisconsin/cesa-purchasing.html) ([where it came from](https://cesa-purchasing.squarespace.com/about))
+- [State of Wisconsin collaborative contracts (VendorNet)](research/documents/wisconsin/state-of-wisconsin-collaborative-contracts-vendornet.html) ([where it came from](https://doa.wi.gov/Pages/StateEmployees/CooperativePurchasing.aspx))
+- [State of Wisconsin collaborative contracts (VendorNet)](research/documents/wisconsin/state-of-wisconsin-collaborative-contracts-vendornet.pdf) ([where it came from](https://doa.wi.gov/Documents/DEO/VendorNetMunicipalityParticipation.pdf))
+- [State Procurement Manual PRO-101](research/documents/wisconsin/state-procurement-manual-pro-101.pdf) ([where it came from](https://doa.wi.gov/ProcurementManual/Documents/PRO-101.pdf))
+- [State Procurement Manual PRO-502](research/documents/wisconsin/state-procurement-manual-pro-502.pdf) ([where it came from](https://doa.wi.gov/ProcurementManual/Documents/PRO-502.pdf))
+- [Wis. Stat. 16.73 to 16.75](research/documents/wisconsin/wis-stat-16-73-to-16-75.html) ([where it came from](https://docs.legis.wisconsin.gov/document/statutes/16.73))
+- [Wisconsin DOA, Municipal Governments](research/documents/wisconsin/wisconsin-doa-municipal-governments.html) ([where it came from](https://doa.wi.gov/Pages/StateEmployees/SBOP-Policy.aspx))
+- [Wisconsin road salt bid for counties and municipalities](research/documents/wisconsin/wisconsin-road-salt-bid-for-counties-and-municipalities.html) ([where it came from](https://www.wisconsindot.gov/Pages/doing-bus/local-gov/hwy-mnt/winter-maintenance/rd-slt-strg.aspx))
+- [Wisconsin road salt bid for counties and municipalities](research/documents/wisconsin/wisconsin-road-salt-bid-for-counties-and-municipalities.pdf) ([where it came from](https://wisconsindot.gov/Documents/doing-bus/local-gov/hwy-mnt/winter-maintenance/finalrfbscosalt26-27.pdf))
+- [Wisconsin School Nutrition Purchasing Cooperative (WiSNP)](research/documents/wisconsin/wisconsin-school-nutrition-purchasing-cooperative-wisnp-174e94.html) ([where it came from](https://sites.google.com/wisnp.org/rfpsy27produce/home))
+- [Wisconsin School Nutrition Purchasing Cooperative (WiSNP)](research/documents/wisconsin/wisconsin-school-nutrition-purchasing-cooperative-wisnp-20322a.html) ([where it came from](https://dpi.state.wi.us/media/27147))
+- [Wisconsin School Nutrition Purchasing Cooperative (WiSNP)](research/documents/wisconsin/wisconsin-school-nutrition-purchasing-cooperative-wisnp-8e69bb.html) ([where it came from](https://dpi.state.wi.us/school-nutrition/program-requirements/procurement/buying-groups))
+- [Wisconsin School Nutrition Purchasing Cooperative (WiSNP)](research/documents/wisconsin/wisconsin-school-nutrition-purchasing-cooperative-wisnp.html) ([where it came from](https://sites.google.com/huhs.org/rfp-wisnp))
+
+### Wyoming
+
+- [2023 Senate File 164, enrolled act](research/documents/wyoming/2023-senate-file-164-enrolled-act.pdf) ([where it came from](https://www.wyoleg.gov/2023/Enroll/SF0164.pdf))
+- [Legislative Service Office memo on home rule (Sept. 2023)](research/documents/wyoming/legislative-service-office-memo-on-home-rule-sept-2023.pdf) ([where it came from](https://wyoleg.gov/InterimCommittee/2023/S37-2023092012-02HomeRuleMemo.pdf))
+- [NEW BOCES 2024 awarded contracts catalog, filed with the legislature](research/documents/wyoming/new-boces-2024-awarded-contracts-catalog-filed-with-the-legislature.pdf) ([where it came from](https://wyoleg.gov/InterimCommittee/2024/SSF-2024062510-02_NEWB_2024AwardedContractsCatalog.pdf))
+- [Wyoming Department of Education cooperative purchasing page](research/documents/wyoming/wyoming-department-of-education-cooperative-purchasing-page-408139.html) ([where it came from](https://edu.wyoming.gov/boce-boche/northeast-wyoming-board-of-cooperative-educational-services/))
+- [Wyoming Department of Education cooperative purchasing page](research/documents/wyoming/wyoming-department-of-education-cooperative-purchasing-page-dab865.html) ([where it came from](https://edu.wyoming.gov/boce-boche/buyboard-through-wsba/))
+- [Wyoming Department of Education cooperative purchasing page](research/documents/wyoming/wyoming-department-of-education-cooperative-purchasing-page.html) ([where it came from](https://edu.wyoming.gov/facility-purchased-service/cooperative-purchasing/))
+- [Wyoming Department of Education cooperative purchasing page](research/documents/wyoming/wyoming-department-of-education-cooperative-purchasing-page.pdf) ([where it came from](https://wyoleg.gov/docs/SchoolFinance/K12BulkPurchasingFeasibilityStudy.pdf))
+
+### Wyoming and possibly others
+
+- [NEW BOCES cooperative purchasing (Northeast Wyoming BOCES)](research/documents/wyoming-and-possibly-others/new-boces-cooperative-purchasing-northeast-wyoming-boces-33f8e7.pdf) ([where it came from](https://www.wyoleg.gov/InterimCommittee/2019/02-20191216201-164-LSO-BOCESSummary.pdf))
+- [NEW BOCES cooperative purchasing (Northeast Wyoming BOCES)](research/documents/wyoming-and-possibly-others/new-boces-cooperative-purchasing-northeast-wyoming-boces.pdf) ([where it came from](https://www.wyoleg.gov/InterimCommittee/2019/04-2019060510-02_NEWBOCESPublicComment.pdf))

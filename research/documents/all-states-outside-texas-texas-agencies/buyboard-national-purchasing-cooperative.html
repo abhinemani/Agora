@@ -1,0 +1,857 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head id="head">
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width,initial-scale=1.0">
+    <link rel="preconnect" href="https://js.monitor.azure.com">
+    <link rel="preconnect" href="https://www.googletagmanager.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com">
+    <link rel="preload" as="style" href="https://www.buyboard.com/static/bootstrap.min.css?v=rcS57IHFDX-zcEdTHaawwAkq_RxwQjWIUlhaxu-1tQw">
+        <link rel="preload" as="style" href="https://www.buyboard.com/styles/styles_buyboard.css?v=pDxONiQj40z0_8xXSfQOGzxHzvtUYF4M_uSSaadXQI8">
+    <style>
+        @font-face {
+            font-family: 'icomoon';
+            src: url('https://www.buyboard.com/fonts/icons/icomoon.eot');
+            src: url('https://www.buyboard.com/fonts/icons/icomoon.eot#iefix') format('embedded-opentype'),
+            url('https://www.buyboard.com/fonts/icons/icomoon.ttf') format('truetype'),
+            url('https://www.buyboard.com/fonts/icons/icomoon.woff') format('woff'),
+            url('https://www.buyboard.com/fonts/icons/icomoon.svg#icomoon') format('svg');
+            font-weight: normal;
+            font-style: normal;
+            font-display: block;
+        }
+    </style>
+<!-- TASB.ORG Font File Preloads -->
+<link rel="preload" href="https://fonts.gstatic.com/s/publicsans/v15/ijwRs572Xtc6ZYQws9YVwnNGfJ4.woff2" as="font" type="font/woff2" crossorigin>
+<!-- TASB.ORG Font-Face Declarations -->
+<style>
+	@font-face {
+		font-family: 'Public Sans';
+		font-style: normal;
+		font-weight: 200;
+		font-display: swap;
+		src: url(https://fonts.gstatic.com/s/publicsans/v15/ijwRs572Xtc6ZYQws9YVwnNGfJ4.woff2) format('woff2');
+		unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+	}
+	@font-face {
+		font-family: 'Public Sans';
+		font-style: normal;
+		font-weight: 400;
+		font-display: swap;
+		src: url(https://fonts.gstatic.com/s/publicsans/v15/ijwRs572Xtc6ZYQws9YVwnNGfJ4.woff2) format('woff2');
+		unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+	}
+	@font-face {
+		font-family: 'Public Sans';
+		font-style: normal;
+		font-weight: 600;
+		font-display: swap;
+		src: url(https://fonts.gstatic.com/s/publicsans/v15/ijwRs572Xtc6ZYQws9YVwnNGfJ4.woff2) format('woff2');
+		unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+	}
+	@font-face {
+		font-family: 'Public Sans';
+		font-style: normal;
+		font-weight: 700;
+		font-display: swap;
+		src: url(https://fonts.gstatic.com/s/publicsans/v15/ijwRs572Xtc6ZYQws9YVwnNGfJ4.woff2) format('woff2');
+		unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+	}
+	@font-face {
+		font-family: 'Public Sans';
+		font-style: normal;
+		font-weight: 900;
+		font-display: swap;
+		src: url(https://fonts.gstatic.com/s/publicsans/v15/ijwRs572Xtc6ZYQws9YVwnNGfJ4.woff2) format('woff2');
+		unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+	}
+	@font-face {
+		font-family: 'Nunito Sans';
+		font-style: italic;
+		font-weight: 200;
+		font-stretch: 100%;
+		font-display: swap;
+		src: url(https://fonts.gstatic.com/s/nunitosans/v15/pe0RMImSLYBIv1o4X1M8cce4OdVisMz5nZRqy6cmmmU3t2FQWEAEOvV9wNvrwlNstMKW3Y6K5WMwd-laLQ.woff2) format('woff2');
+		unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+	}
+	@font-face {
+		font-family: 'Nunito Sans';
+		font-style: italic;
+		font-weight: 300;
+		font-stretch: 100%;
+		font-display: swap;
+		src: url(https://fonts.gstatic.com/s/nunitosans/v15/pe0RMImSLYBIv1o4X1M8cce4OdVisMz5nZRqy6cmmmU3t2FQWEAEOvV9wNvrwlNstMKW3Y6K5WMwd-laLQ.woff2) format('woff2');
+		unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+	}
+	@font-face {
+		font-family: 'Nunito Sans';
+		font-style: italic;
+		font-weight: 400;
+		font-stretch: 100%;
+		font-display: swap;
+		src: url(https://fonts.gstatic.com/s/nunitosans/v15/pe0RMImSLYBIv1o4X1M8cce4OdVisMz5nZRqy6cmmmU3t2FQWEAEOvV9wNvrwlNstMKW3Y6K5WMwd-laLQ.woff2) format('woff2');
+		unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+	}
+	@font-face {
+		font-family: 'Nunito Sans';
+		font-style: italic;
+		font-weight: 600;
+		font-stretch: 100%;
+		font-display: swap;
+		src: url(https://fonts.gstatic.com/s/nunitosans/v15/pe0RMImSLYBIv1o4X1M8cce4OdVisMz5nZRqy6cmmmU3t2FQWEAEOvV9wNvrwlNstMKW3Y6K5WMwd-laLQ.woff2) format('woff2');
+		unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+	}
+	@font-face {
+		font-family: 'Nunito Sans';
+		font-style: italic;
+		font-weight: 700;
+		font-stretch: 100%;
+		font-display: swap;
+		src: url(https://fonts.gstatic.com/s/nunitosans/v15/pe0RMImSLYBIv1o4X1M8cce4OdVisMz5nZRqy6cmmmU3t2FQWEAEOvV9wNvrwlNstMKW3Y6K5WMwd-laLQ.woff2) format('woff2');
+		unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+	}
+	@font-face {
+		font-family: 'Nunito Sans';
+		font-style: normal;
+		font-weight: 200;
+		font-stretch: 100%;
+		font-display: swap;
+		src: url(https://fonts.gstatic.com/s/nunitosans/v15/pe0TMImSLYBIv1o4X1M8ce2xCx3yop4tQpF_MeTm0lfGWVpNn64CL7U8upHZIbMV51Q42ptCp7t1R-s.woff2) format('woff2');
+		unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+	}
+	@font-face {
+		font-family: 'Nunito Sans';
+		font-style: normal;
+		font-weight: 300;
+		font-stretch: 100%;
+		font-display: swap;
+		src: url(https://fonts.gstatic.com/s/nunitosans/v15/pe0TMImSLYBIv1o4X1M8ce2xCx3yop4tQpF_MeTm0lfGWVpNn64CL7U8upHZIbMV51Q42ptCp7t1R-s.woff2) format('woff2');
+		unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+	}
+	@font-face {
+		font-family: 'Nunito Sans';
+		font-style: normal;
+		font-weight: 400;
+		font-stretch: 100%;
+		font-display: swap;
+		src: url(https://fonts.gstatic.com/s/nunitosans/v15/pe0TMImSLYBIv1o4X1M8ce2xCx3yop4tQpF_MeTm0lfGWVpNn64CL7U8upHZIbMV51Q42ptCp7t1R-s.woff2) format('woff2');
+		unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+	}
+	@font-face {
+		font-family: 'Nunito Sans';
+		font-style: normal;
+		font-weight: 600;
+		font-stretch: 100%;
+		font-display: swap;
+		src: url(https://fonts.gstatic.com/s/nunitosans/v15/pe0TMImSLYBIv1o4X1M8ce2xCx3yop4tQpF_MeTm0lfGWVpNn64CL7U8upHZIbMV51Q42ptCp7t1R-s.woff2) format('woff2');
+		unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+	}
+	@font-face {
+		font-family: 'Nunito Sans';
+		font-style: normal;
+		font-weight: 700;
+		font-stretch: 100%;
+		font-display: swap;
+		src: url(https://fonts.gstatic.com/s/nunitosans/v15/pe0TMImSLYBIv1o4X1M8ce2xCx3yop4tQpF_MeTm0lfGWVpNn64CL7U8upHZIbMV51Q42ptCp7t1R-s.woff2) format('woff2');
+		unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+	}
+	@font-face {
+		font-family: 'Roboto';
+		font-style: italic;
+		font-weight: 100;
+		font-display: swap;
+		src: url(https://fonts.gstatic.com/s/roboto/v30/KFOiCnqEu92Fr1Mu51QrEzAdLw.woff2) format('woff2');
+		unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+	}
+	@font-face {
+		font-family: 'Roboto';
+		font-style: italic;
+		font-weight: 300;
+		font-display: swap;
+		src: url(https://fonts.gstatic.com/s/roboto/v30/KFOjCnqEu92Fr1Mu51TjASc6CsQ.woff2) format('woff2');
+		unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+	}
+	@font-face {
+		font-family: 'Roboto';
+		font-style: italic;
+		font-weight: 400;
+		font-display: swap;
+		src: url(https://fonts.gstatic.com/s/roboto/v30/KFOkCnqEu92Fr1Mu51xIIzI.woff2) format('woff2');
+		unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+	}
+	@font-face {
+		font-family: 'Roboto';
+		font-style: normal;
+		font-weight: 100;
+		font-display: swap;
+		src: url(https://fonts.gstatic.com/s/roboto/v30/KFOkCnqEu92Fr1MmgVxIIzI.woff2) format('woff2');
+		unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+	}
+	@font-face {
+		font-family: 'Roboto';
+		font-style: normal;
+		font-weight: 300;
+		font-display: swap;
+		src: url(https://fonts.gstatic.com/s/roboto/v30/KFOlCnqEu92Fr1MmSU5fBBc4.woff2) format('woff2');
+		unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+	}
+	@font-face {
+		font-family: 'Roboto';
+		font-style: normal;
+		font-weight: 400;
+		font-display: swap;
+		src: url(https://fonts.gstatic.com/s/roboto/v30/KFOmCnqEu92Fr1Mu4mxK.woff2) format('woff2');
+		unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+	}
+	@font-face {
+		font-family: 'Roboto';
+		font-style: normal;
+		font-weight: 500;
+		font-display: swap;
+		src: url(https://fonts.gstatic.com/s/roboto/v30/KFOlCnqEu92Fr1MmEU9fBBc4.woff2) format('woff2');
+		unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+	}
+	@font-face {
+		font-family: 'Roboto';
+		font-style: normal;
+		font-weight: 700;
+		font-display: swap;
+		src: url(https://fonts.gstatic.com/s/roboto/v30/KFOlCnqEu92Fr1MmWUlfBBc4.woff2) format('woff2');
+		unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+	}
+</style>    <title>
+            How to Join
+ | BuyBoard
+    </title>
+            <link rel="canonical" href="https://www.buyboard.com/national/how-to-join">
+            <meta name="url" content="https://www.buyboard.com/national/how-to-join">
+        <meta name="Description" content="Becoming a member of the National Purchasing Cooperative, (National BuyBoard® or BuyBoard®), requires only a few simple steps. BuyBoard membership is free! ">
+    <!-- OG Tags -->
+    <meta property="og:title" content="How to Join">
+    <meta property="og:description" content="Becoming a member of the National Purchasing Cooperative, (National BuyBoard® or BuyBoard®), requires only a few simple steps. BuyBoard membership is free! ">
+    <meta property="og:url" content="https://www.buyboard.com/national/how-to-join">
+    <meta property="og:site_name" content="BuyBoard">
+    <meta property="twitter:title" content="How to Join">
+    <meta property="twitter:description" content="Becoming a member of the National Purchasing Cooperative, (National BuyBoard® or BuyBoard®), requires only a few simple steps. BuyBoard membership is free! ">
+        <meta name="Keywords" content="buyboard national cooperative, purchasing, national, bids, RFP, bidding, buying, National BuyBoard Purchasing Cooperative, BuyBoard National Purchasing Cooperative, National Purchasing Cooperative, National Cooperative Purchasing, cooperative purchasing organizations, Group purchasing, Group purchasing organization, GPO, Buy board, Buyboard, Buyboard.com, Buyboard login, how to join, membership">
+    <!--TODO: For preview mode-->
+    <link rel="stylesheet" href="https://www.buyboard.com/static/bootstrap.min.css?v=rcS57IHFDX-zcEdTHaawwAkq_RxwQjWIUlhaxu-1tQw">
+    <link rel="stylesheet" href="https://www.buyboard.com/styles/styles_buyboard.css?v=pDxONiQj40z0_8xXSfQOGzxHzvtUYF4M_uSSaadXQI8">
+        <link rel="shortcut icon" type="image/png" href="https://assets-us-01.kc-usercontent.com:443/37044744-256f-009a-8039-e00bdaabaf39/6ea81d6f-5815-483b-a213-7971f8696fa0/BuyBoard%20favicon_32x32.png">
+        
+        
+        
+        
+
+    
+    <!-- GA/GTM JS -->
+<!-- Google Tag Manager -->
+
+<!-- End Google Tag Manager -->
+
+
+
+
+
+
+
+
+
+    
+
+    
+        <!-- Application Insights JS -->
+        
+</head>
+
+<body>
+        <!-- Google Tag Manager (noscript) -->
+<noscript></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+    <div class="page  page--BUY ">
+        <a class="btn nav-skip" href="#content" aria-label="Skip To Content"> <span class="nav-skip__text">Skip To
+                Content</span></a>
+<header class="header ">
+    
+    <div class="header__inner">
+        <div class="header__menu-container">
+            <div class="header__menus">
+                <div class="header__mobile-overlay"></div>
+                <nav class="header__util">
+                    <ul class="header__util-list">
+                        
+                        <span class="header__util-mobile-dropdown">
+<li class="header__util-item"><i class="header__util-icon  "></i><a class="header__util-link" href="/join" aria-label="How To Join Link">How To Join </a></li>
+<li class="header__util-item"><i class="header__util-icon  "></i><a class="header__util-link" href="/contact-us" aria-label="Contact Us Link">Contact Us </a></li>
+                        </span>
+                    </ul>
+                    <ul class="header__util-list">
+                        <li class="header__util-item header__util-item--mobile header__util-item--login">
+														<a class="header__util-link btn" href="https://app.buyboard.com/" aria-label="Go to Buyboard login portal" target="_blank">Log In</a>
+												</li>
+                    </ul>
+                </nav>
+                <div class="header__lower-nav">
+                    <div class="header__logo-container">
+                        <a class="header__logo-link" href="/" aria-label="Logo">
+                            <!-- TODO: Update to take first item only -->
+                            <img class="header__logo" src="https://assets-us-01.kc-usercontent.com:443/37044744-256f-009a-8039-e00bdaabaf39/fd48e85d-a682-488b-aacd-2ae2576b695a/BuyBoard%20Purchasing%20Coop%20Logo_white%20outline.svg" alt="BuyBoard Purchasing Cooperative logo, svg with white stroke" width="" height="">
+                        </a>
+                    </div>
+                    <button class="header__mobile-toggle" aria-label="Header Menu">
+                        <div class="header__mobile-bar"></div>
+                    </button>
+                    <nav class="header__main-nav">
+                        <ul class="header__main-list">
+<li class="header__main-item">
+    <button class="header__main-toggle">National Cooperative</button>
+    <div class="header__secondary">
+        <button class="header__secondary-back">Back to National Cooperative</button>
+        <div class="header__secondary-lists">
+        <ul class="header__secondary-list">
+<li class="header__secondary-item">
+
+
+
+    <a class="header__secondary-link" href="/national" aria-label="National Cooperative Link">
+        <span class="header__secondary-link-text">
+        National Cooperative
+        </span>
+    </a>
+</li>
+<li class="header__secondary-item">
+
+
+
+    <a class="header__secondary-link" href="/national/member-advantages" aria-label="Member Advantages Link">
+				<span class="header__secondary-link-text">
+					Member Advantages
+				</span>
+    </a>
+</li>
+<li class="header__secondary-item">
+    <a class="header__secondary-link" href="/vendors-by-state" aria-label="Vendors by State Link">
+        <span class="header__secondary-link-text">Vendors by State</span>
+    </a>
+
+
+
+</li>
+<li class="header__secondary-item">
+
+
+
+    <a class="header__secondary-link" href="/national/resources" aria-label="Resources Link">
+				<span class="header__secondary-link-text">
+					Resources
+				</span>
+    </a>
+</li>
+<li class="header__secondary-item">
+
+
+
+    <a class="header__secondary-link" href="/national/faq" aria-label="National Cooperative Member FAQ Link">
+				<span class="header__secondary-link-text">
+					Member FAQ
+				</span>
+    </a>
+</li>
+<li class="header__secondary-item">
+    <a class="header__secondary-link" href="/purchase-order-process" aria-label="Purchase Order Process Link">
+        <span class="header__secondary-link-text">Purchase Order Process</span>
+    </a>
+
+
+
+</li>
+        </ul>
+        <ul class="header__secondary-list">
+<li class="header__secondary-item">
+
+
+    
+    <a class="header__secondary-link" href="/national/about-us" aria-label="About Us Link">
+				<span class="header__secondary-link-text">
+					About Us
+				</span>
+    </a>
+</li>
+<li class="header__secondary-item">
+    <a class="header__secondary-link" href="/our-products" aria-label="Our Products Link">
+        <span class="header__secondary-link-text">Our Products</span>
+    </a>
+
+
+    
+</li>
+<li class="header__secondary-item">
+
+
+    
+    <a class="header__secondary-link" href="/national/how-to-join" aria-label="How To Join Link">
+				<span class="header__secondary-link-text">
+					How To Join
+				</span>
+    </a>
+</li>
+<li class="header__secondary-item">
+
+
+    
+    <a class="header__secondary-link" href="/national/sponsoring-associations" aria-label="Sponsoring Associations Link">
+				<span class="header__secondary-link-text">
+					Sponsoring Associations
+				</span>
+    </a>
+</li>
+<li class="header__secondary-item">
+
+
+    
+    <a class="header__secondary-link" href="/national/governance" aria-label="Governance Link">
+				<span class="header__secondary-link-text">
+					Governance
+				</span>
+    </a>
+</li>
+<li class="header__secondary-item">
+
+
+    
+    <a class="header__secondary-link" href="/national/contact-us" aria-label="Contact the BuyBoard National&#160;Purchasing Cooperative Link">
+				<span class="header__secondary-link-text">
+					Contact Us
+				</span>
+    </a>
+</li>
+        </ul>
+        </div>
+    </div>
+</li><li class="header__main-item">
+    <button class="header__main-toggle">Texas Cooperative</button>
+    <div class="header__secondary">
+        <button class="header__secondary-back">Back to Texas Cooperative</button>
+        <div class="header__secondary-lists">
+        <ul class="header__secondary-list">
+<li class="header__secondary-item">
+
+
+
+    <a class="header__secondary-link" href="/texas" aria-label="Texas Cooperative Link">
+        <span class="header__secondary-link-text">
+        Texas Cooperative
+        </span>
+    </a>
+</li>
+<li class="header__secondary-item">
+
+
+
+    <a class="header__secondary-link" href="/texas/member-advantages" aria-label="Member Advantages Link">
+				<span class="header__secondary-link-text">
+					Member Advantages
+				</span>
+    </a>
+</li>
+<li class="header__secondary-item">
+
+
+
+    <a class="header__secondary-link" href="/texas/rebates" aria-label="Rebates Link">
+				<span class="header__secondary-link-text">
+					Rebates
+				</span>
+    </a>
+</li>
+<li class="header__secondary-item">
+
+
+
+    <a class="header__secondary-link" href="/texas/resources" aria-label="Resources Link">
+				<span class="header__secondary-link-text">
+					Resources
+				</span>
+    </a>
+</li>
+<li class="header__secondary-item">
+
+
+
+    <a class="header__secondary-link" href="/texas/member-faq" aria-label="Texas Cooperative Member FAQ Link">
+				<span class="header__secondary-link-text">
+					Member FAQ
+				</span>
+    </a>
+</li>
+<li class="header__secondary-item">
+    <a class="header__secondary-link" href="/purchase-order-process" aria-label="Purchase Order Process Link">
+        <span class="header__secondary-link-text">Purchase Order Process</span>
+    </a>
+
+
+
+</li>
+        </ul>
+        <ul class="header__secondary-list">
+<li class="header__secondary-item">
+
+
+    
+    <a class="header__secondary-link" href="/texas/about-us" aria-label="About Us Link">
+				<span class="header__secondary-link-text">
+					About Us
+				</span>
+    </a>
+</li>
+<li class="header__secondary-item">
+    <a class="header__secondary-link" href="/our-products" aria-label="Our Products Link">
+        <span class="header__secondary-link-text">Our Products</span>
+    </a>
+
+
+    
+</li>
+<li class="header__secondary-item">
+
+
+    
+    <a class="header__secondary-link" href="/texas/how-to-join" aria-label="How To Join Link">
+				<span class="header__secondary-link-text">
+					How To Join
+				</span>
+    </a>
+</li>
+<li class="header__secondary-item">
+
+
+    
+    <a class="header__secondary-link" href="/texas/strategic-affiliations" aria-label="Strategic Affiliations Link">
+				<span class="header__secondary-link-text">
+					Strategic Affiliations
+				</span>
+    </a>
+</li>
+<li class="header__secondary-item">
+
+
+    
+    <a class="header__secondary-link" href="/texas/governance" aria-label="Texas BuyBoard Governance Link">
+				<span class="header__secondary-link-text">
+					Governance
+				</span>
+    </a>
+</li>
+<li class="header__secondary-item">
+
+
+    
+    <a class="header__secondary-link" href="/texas/contact-us" aria-label="Contact Us Link">
+				<span class="header__secondary-link-text">
+					Contact Us
+				</span>
+    </a>
+</li>
+        </ul>
+        </div>
+    </div>
+</li><li class="header__main-item">
+    <button class="header__main-toggle">Vendors</button>
+    <div class="header__secondary">
+        <button class="header__secondary-back">Back to Vendors</button>
+        <div class="header__secondary-lists">
+        <ul class="header__secondary-list">
+<li class="header__secondary-item">
+
+
+
+    <a class="header__secondary-link" href="/vendor" aria-label="Vendors Link">
+        <span class="header__secondary-link-text">
+        Vendors
+        </span>
+    </a>
+</li>
+<li class="header__secondary-item">
+
+
+
+    <a class="header__secondary-link" href="/vendor/proposal-invitations" aria-label="Current and Upcoming Proposal Invitations Link">
+				<span class="header__secondary-link-text">
+					Proposal Invitations
+				</span>
+    </a>
+</li>
+<li class="header__secondary-item">
+
+
+
+    <a class="header__secondary-link" href="/vendor/proposal-tabulation-sheets" aria-label="Proposal Tabulation Sheets Link">
+				<span class="header__secondary-link-text">
+					Proposal Tabulation Sheets
+				</span>
+    </a>
+</li>
+<li class="header__secondary-item">
+    <a class="header__secondary-link" href="/vendor/registered-vendor-login#submitting-proposals-just-got-easier" aria-label="Proposal Submission Instructions Link">
+        <span class="header__secondary-link-text">Proposal Submission Instructions</span>
+    </a>
+
+
+
+</li>
+<li class="header__secondary-item">
+
+
+
+    <a class="header__secondary-link" href="/vendor/resources" aria-label="Vendor Resources Link">
+				<span class="header__secondary-link-text">
+					Resources
+				</span>
+    </a>
+</li>
+<li class="header__secondary-item">
+
+
+
+    <a class="header__secondary-link" href="/vendor/vendor-faq" aria-label="Vendor FAQ Link">
+				<span class="header__secondary-link-text">
+					Vendor FAQ
+				</span>
+    </a>
+</li>
+<li class="header__secondary-item">
+    <a class="header__secondary-link" href="/vendors-by-state" aria-label="Vendors by State Link">
+        <span class="header__secondary-link-text">Vendors by State</span>
+    </a>
+
+
+
+</li>
+        </ul>
+        <ul class="header__secondary-list">
+<li class="header__secondary-item">
+
+
+    
+    <a class="header__secondary-link" href="/vendor/registered-vendor-login" aria-label="Registered Vendor Login Link">
+				<span class="header__secondary-link-text">
+					Registered Vendor Login
+				</span>
+    </a>
+</li>
+<li class="header__secondary-item">
+
+
+    
+    <a class="header__secondary-link" href="/vendor/how-to-register" aria-label="How To Register as a BuyBoard Purchasing Cooperative Vendor Link">
+				<span class="header__secondary-link-text">
+					How To Register
+				</span>
+    </a>
+</li>
+<li class="header__secondary-item">
+
+
+    
+    <a class="header__secondary-link" href="/vendor/about-us" aria-label="About Us Link">
+				<span class="header__secondary-link-text">
+					About Us
+				</span>
+    </a>
+</li>
+<li class="header__secondary-item">
+    <a class="header__secondary-link" href="/our-products" aria-label="Our Products Link">
+        <span class="header__secondary-link-text">Our Products</span>
+    </a>
+
+
+    
+</li>
+<li class="header__secondary-item">
+
+
+    
+    <a class="header__secondary-link" href="/vendor/promotion" aria-label="Promotion Link">
+				<span class="header__secondary-link-text">
+					Promotion
+				</span>
+    </a>
+</li>
+<li class="header__secondary-item">
+
+
+    
+    <a class="header__secondary-link" href="/vendor/contact-us" aria-label="Vendor BuyBoard Contacts Link">
+				<span class="header__secondary-link-text">
+					Contact Us
+				</span>
+    </a>
+</li>
+        </ul>
+        </div>
+    </div>
+</li><li class="header__main-item">
+    <a class="header__main-toggle" href="/insights" aria-label="BuyBoard Insights Link">
+        Insights
+    </a>
+</li>                        </ul>
+                    </nav>
+                    <!-- TODO: Check if this will be used for RMF -->
+                </div>
+            </div>
+        </div>
+    </div>
+</header>
+<main class="content" id="content">
+    
+    <div class="composition p--large">
+        <!--TODO: Need a better way to handle long-term-->
+        <section class="section section--padded section--padded-flush-top">
+            <div class="section__inner">
+                <div class="composition composition--padded composition--padded-flush-top">
+                    <div class="container">
+                        <div class="row">
+                            <div class="col-xs-12">
+<div class="breadcrumbs" bm-noindex>
+    <a class="breadcrumbs__link" href="/" aria-label="Home page link">
+        <span class="breadcrumbs__text">Home</span>
+    </a>
+    <a class="breadcrumbs__link" href="/national" aria-label="National Cooperative page link">
+        <span class="breadcrumbs__text">National Cooperative</span>
+    </a>
+    <div class="breadcrumbs__link">
+        <span class="breadcrumbs__text">How To Join</span>
+    </div>  
+</div>                            </div>
+                        </div>
+                    </div>
+<div class="composition
+     
+     ">
+    <div class="container">
+        <div class="row">
+            <div class="col">
+                <div class="                 hero hero--interior  hero--fill-darkBlueBuy 
+                ">                
+                    <div class="hero__main">
+                        <div class="hero__inner">
+<div class="hero__content">
+						<h1 class="hero__heading" id="how-to-join">How To Join</h1>
+
+								<p class="hero__copy">Becoming a member of the National Purchasing Cooperative (National BuyBoard® or BuyBoard®) requires only a few simple steps — and membership is free! </p>
+
+    <div class="hero__ctas">
+
+    </div>
+</div>                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>                </div>
+                <div class='wysiwyg'><p>If you are a governmental entity outside the state of Texas, please follow the steps below to join BuyBoard.</p>
+<p>If you have any questions about the process or agreement, please reach out to us at <a href="mailto:membership@buyboard.com">membership@buyboard.com</a> or call <a data-phone-number="800-695-2919" href="tel:800-695-2919">800-695-2919</a>. We will guide you through the process, which includes executing the National Purchasing Cooperative <a data-item-id="a983daed-da12-4de7-832c-9ac679866583" href="/national/resources/national-interlocal-participation-agreement">Interlocal Participation Agreement</a> on behalf of your entity to become a BuyBoard member.</p>
+<h2 id="eligible-entity-types">Eligible Entity Types</h2>
+<ul>
+  <li>Community Colleges</li>
+  <li>Counties</li>
+  <li>Municipalities</li>
+  <li>Public Universities</li>
+  <li>School Districts</li>
+  <li>Towns</li>
+  <li>Villages</li>
+  <li>Other Local Government Agencies</li>
+</ul>
+<p><strong>If action by your entity’s governing body is required prior to joining,</strong> follow your policy/procedure before agreeing and submitting the Interlocal Participation Agreement to establish your membership.</p>
+<h2 id="joining-is-free-and-easy">Joining is Free and Easy!</h2>
+<span class="content-block-wrapper">
+						<div class='wysiwyg'><ol>
+  <li><strong>Download</strong> the <a data-item-id="a983daed-da12-4de7-832c-9ac679866583" href="/national/resources/national-interlocal-participation-agreement">Interlocal Participation Agreement</a> for the BuyBoard National Purchasing Cooperative.</li>
+  <li><strong>Receive your entity's approvals</strong> as required by your governing body.</li>
+  <li><strong>Submit</strong> the completed and signed Interlocal Participation Agreement (IPA) to <a data-email-address="membership@buyboard.com" data-email-subject="BuyBoard National IPA Submission" href="mailto:membership@buyboard.com?subject=BuyBoard%20National%20IPA%20Submission">membership@buyboard.com</a>.</li>
+  <li>Once the IPA is <strong>signed by each party's duly authorized representative</strong>, the new member is eligible to start purchasing through BuyBoard contracts.</li>
+</ol>
+<a class="btn btn--yellowBuy " href="/national/resources/national-interlocal-participation-agreement" aria-label="National Purchasing Cooperative Interlocal Participation Agreement Link">Download the IPA Now</a>
+</div>
+</span>
+<p><strong>DO NOT COMPLETE </strong>the Interlocal Participation Agreement if you are a:</p>
+<ul>
+  <li><strong>Nonprofit: </strong>Complete the <a data-asset-id="11d59685-3727-4a4a-a922-63652f20d29a" href="https://assets-us-01.kc-usercontent.com:443/37044744-256f-009a-8039-e00bdaabaf39/599dd6d2-d6ff-4cc8-892e-0d62b4ab07c3/BuyBoard-Nonprofit-Subscriber-Agreement.pdf">Nonprofit Subscriber Agreement instead</a>.</li>
+  <li><strong>Texas governmental entity:</strong> Complete The <a data-asset-id="1a10ce7d-24b8-4eb9-9476-fdd6bbf59ea4" href="https://assets-us-01.kc-usercontent.com:443/37044744-256f-009a-8039-e00bdaabaf39/e06a3b0a-2f78-412f-9139-cd8fe3745bb7/Interlocal%20Participation%20Agreement.pdf">Local Government Purchasing Cooperative Interlocal Participation Agreement</a>.</li>
+  <li><strong>Vendor:</strong> <a data-item-id="6d109fa7-fba7-4d17-a9e2-c5aed77af07b" href="/vendor/how-to-register">Register to receive proposal notifications</a>. Vendors must be awarded a contract to sell through the BuyBoard. Registration is only the first step.</li>
+</ul>
+<h3 id="need-help">Need Help?</h3>
+<p>If you need assistance, please email <a href="mailto:info@buyboard.com">info@buyboard.com</a> or call <a data-phone-number="800-695-2919" href="tel:800-695-2919">800-695-2919</a>.</p></div>
+            </div>
+        </section>
+    </div>
+</main><footer class="footer">
+    <div class="footer__main">
+        <div class="footer__inner">
+            <div class="footer__col">
+                <!-- TODO: Update to take first item only -->
+                <a class="footer__logo" href="/" aria-label="Logo">
+									<img src="https://assets-us-01.kc-usercontent.com:443/37044744-256f-009a-8039-e00bdaabaf39/fd48e85d-a682-488b-aacd-2ae2576b695a/BuyBoard%20Purchasing%20Coop%20Logo_white%20outline.svg" alt="BuyBoard Purchasing Cooperative logo, svg with white stroke" width="" height="" loading="lazy">
+								</a>
+<div class="footer__address">
+    <div>P.O. Box 400</div>
+    <div>Austin, Texas 78767-0400</div>
+</div>            </div>
+            <div class="footer__col footer__col--2">
+                <ul class="footer__links">
+<li class="footer__link"><a href="/join" aria-label="How To Join Link">How To Join</a></li>
+<li class="footer__link"><a href="/contact-us" aria-label="Contact Us Link">Contact Us</a></li>
+                </ul>
+            </div>
+            <div class="footer__col">
+                <ul class="footer__links">
+                    <li class="footer__link-title">
+                        <h4 id="connect-with-us">Connect With Us</h4>
+                    </li>
+<li class="footer__link"><i class="blue-icon-phone"></i><a href="tel:1-800-695-2919" aria-label=" phone number Link">800-695-2919 </a></li>
+<li class="footer__link"><i class="blue-icon-envelope"></i><a href="mailto:info@buyboard.com" aria-label=" Email Link">info@buyboard.com</a></li>
+                    <li class="footer__link footer__link--socials">
+
+
+<a class="footer__link--social" href="https://x.com/buyboardcoop" aria-label="BuyBoard on X Link" target="_blank"><i class="blue-icon-x-logo"></i></a>
+
+
+
+<a class="footer__link--social" href="https://www.facebook.com/BuyBoardCoop/" aria-label="facebook Link" target="_blank"><i class="blue-icon-facebook"></i></a>
+
+
+
+<a class="footer__link--social" href="https://www.linkedin.com/company/buyboardcoop/" aria-label="linkedin Link" target="_blank"><i class="blue-icon-linked-in"></i></a>
+
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </div>
+    <div class="footer__legal">
+        <div class="footer__inner">
+            <div class="footer__legal-copyright">
+                Copyright 1995-2026 Texas Association of School Boards, Inc. All Rights Reserved
+            </div>
+            <div class="footer__legal-links">
+                <span>
+<a href="/privacy-policy" aria-label="Privacy Policy link">Privacy Policy</a>
+                </span>
+                <span>
+<a href="/terms-and-conditions-of-use" aria-label="Terms and Conditions of Use link">Terms and Conditions of Use</a>
+                </span>
+            </div>
+        </div>
+    </div>
+</footer>    </div>
+    
+    <link rel="stylesheet" href="https://www.buyboard.com/js/index.css?v=O0JCuGD8JXa9ZmwY_ixwlJy08z4HcGHHSWIiAXhUSh0">
+    
+    <!--For preview mode-->
+    
+</body>
+
+</html>

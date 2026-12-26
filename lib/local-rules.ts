@@ -429,16 +429,30 @@ const plain = (s: string) => s.toLowerCase().replace(/ *\([^)]*\)/g, "").replace
 /** "Dallas County", and not "Denton County Transportation Authority". */
 const isCounty = (name: string) => /\bcounty\b/i.test(name) && !/^city and county/i.test(name) && !/\b(districts?|authority|college|hospital|library|department|office|isd|mud|schools?|education|health)\b/i.test(name);
 
+let BY_NAME: Map<string, LocalPolicy> | null = null;
+/** Every name a government on file goes by. Where two records share one, the first keeps it. */
+function byName() {
+  if (BY_NAME) return BY_NAME;
+  BY_NAME = new Map();
+  for (const p of LOCAL_POLICIES)
+    for (const n of [p.agency, ...(p.aka ?? [])]) {
+      const key = `${p.state} ${p.entity === "county"} ${plain(n)}`;
+      if (!BY_NAME.has(key)) BY_NAME.set(key, p);
+    }
+  return BY_NAME;
+}
+
 /** The held policy for a government, by its name and state together: there is a Dallas County in five states. */
 export function heldPolicy(b: Partial<Pick<Buyer, "name" | "state">> | null | undefined): LocalPolicy | null {
   if (!b?.name || !b.state) return null;
   // Louisiana's parishes and Alaska's boroughs are their counties. A borough in New Jersey, Pennsylvania or Connecticut is a town.
   const county = isCounty(b.name) || (b.state === "LA" && /\bparish$/i.test(b.name.trim())) || (b.state === "AK" && /\bborough$/i.test(b.name.trim()));
-  return LOCAL_POLICIES.find((p) => p.state === b.state && (p.entity === "county") === county && [p.agency, ...(p.aka ?? [])].some((n) => plain(n) === plain(b.name!))) ?? null;
+  return byName().get(`${b.state} ${county} ${plain(b.name)}`) ?? null;
 }
 
 /** What Agora tried for a government whose rules it hasn't read, or null where nobody has looked. */
-export const localGap = (state: string, name: string): LocalGap | null => [...DFW_GAPS, ...WEST_GAPS, ...METRO_GAPS, ...METRO_MORE_GAPS, ...METRO_FINAL_GAPS, ...TEXAS_GAPS, ...HANDOFF_GAPS].find((g) => g.state === state && plain(g.agency) === plain(name)) ?? null;
+export const LOCAL_GAPS: LocalGap[] = [...DFW_GAPS, ...WEST_GAPS, ...METRO_GAPS, ...METRO_MORE_GAPS, ...METRO_FINAL_GAPS, ...TEXAS_GAPS, ...HANDOFF_GAPS];
+export const localGap = (state: string, name: string): LocalGap | null => LOCAL_GAPS.find((g) => g.state === state && plain(g.agency) === plain(name)) ?? null;
 
 /** One state's lines for one kind of government, as they stood on a day when one is given. */
 export const stateLaw = (state: string | null | undefined, entity: EntityType, on?: string): StateLaw[] =>

@@ -2,7 +2,7 @@
 
 The laws, codes, manuals, policies and contract papers Agora has collected, and the research done on them. Written by `npm run index:documents` from the README beside each set, so change those and run it again.
 
-**701 documents**, 610 of them read for a rule or a contract, and **244 research files**. **1503 more** were saved from the research's links and [nobody has read them yet](#saved-and-not-read-yet).
+**705 documents**, 614 of them read for a rule or a contract, and **273 research files**. **1506 more** were saved from the research's links and [nobody has read them yet](#saved-and-not-read-yet).
 
 What couldn't be stored, with its link and the reason, is under [Not kept here](seed/rules/source/README.md#not-kept-here).
 
@@ -13,7 +13,7 @@ What couldn't be stored, with its link and the reason, is under [Not kept here](
 | [Alaska](#alaska) | 10 | 4 | 0 |
 | [Arizona](#arizona) | 36 | 31 | 9 |
 | [Arkansas](#arkansas) | 19 | 18 | 1 |
-| [California](#california) | 27 | 26 | 13 |
+| [California](#california) | 31 | 30 | 13 |
 | [Colorado](#colorado) | 54 | 51 | 8 |
 | [Connecticut](#connecticut) | 6 | 3 | 0 |
 | [Delaware](#delaware) | 7 | 6 | 1 |
@@ -80,6 +80,7 @@ What each file is, who made it and how far to trust it: [research/README.md](res
 - [download-results/2026-12-26-run-51904864811.csv](research/download-results/2026-12-26-run-51904864811.csv)
 - [download-results/2026-12-26-run-51905072805.csv](research/download-results/2026-12-26-run-51905072805.csv)
 - [download-results/2026-12-26-run-51906444239.csv](research/download-results/2026-12-26-run-51906444239.csv)
+- [download-results/2026-12-26-run-51907038621.csv](research/download-results/2026-12-26-run-51907038621.csv)
 - [download-results/2026-12-26-states-and-coops.csv](research/download-results/2026-12-26-states-and-coops.csv)
 - [found-links.csv](research/found-links.csv)
 - [handoff-2026-12-26/agencies.csv](research/handoff-2026-12-26/agencies.csv)
@@ -304,6 +305,34 @@ What each file is, who made it and how far to trust it: [research/README.md](res
 - [received/2026-12-25-second-handoff/Read me first.md](research/received/2026-12-25-second-handoff/Read%20me%20first.md)
 - [received/2026-12-25-second-handoff/Source documents - all links.json](research/received/2026-12-25-second-handoff/Source%20documents%20-%20all%20links.json)
 - [received/2026-12-25-second-handoff/TXShare - Contracts.json](research/received/2026-12-25-second-handoff/TXShare%20-%20Contracts.json)
+- [received/2026-12-26-25-metros-final/Baltimore - Buying Rules by Agency.json](research/received/2026-12-26-25-metros-final/Baltimore%20-%20Buying%20Rules%20by%20Agency.json)
+- [received/2026-12-26-25-metros-final/Birmingham - Buying Rules by Agency.json](research/received/2026-12-26-25-metros-final/Birmingham%20-%20Buying%20Rules%20by%20Agency.json)
+- [received/2026-12-26-25-metros-final/Columbus - Buying Rules by Agency.json](research/received/2026-12-26-25-metros-final/Columbus%20-%20Buying%20Rules%20by%20Agency.json)
+- [received/2026-12-26-25-metros-final/Fresno - Buying Rules by Agency.json](research/received/2026-12-26-25-metros-final/Fresno%20-%20Buying%20Rules%20by%20Agency.json)
+- [received/2026-12-26-25-metros-final/Grand Rapids - Buying Rules by Agency.json](research/received/2026-12-26-25-metros-final/Grand%20Rapids%20-%20Buying%20Rules%20by%20Agency.json)
+- [received/2026-12-26-25-metros-final/Greenville - Buying Rules by Agency.json](research/received/2026-12-26-25-metros-final/Greenville%20-%20Buying%20Rules%20by%20Agency.json)
+- [received/2026-12-26-25-metros-final/Hartford - Buying Rules by Agency.json](research/received/2026-12-26-25-metros-final/Hartford%20-%20Buying%20Rules%20by%20Agency.json)
+- [received/2026-12-26-25-metros-final/Indianapolis - Buying Rules by Agency.json](research/received/2026-12-26-25-metros-final/Indianapolis%20-%20Buying%20Rules%20by%20Agency.json)
+- [received/2026-12-26-25-metros-final/Kansas City - Buying Rules by Agency.json](research/received/2026-12-26-25-metros-final/Kansas%20City%20-%20Buying%20Rules%20by%20Agency.json)
+- [received/2026-12-26-25-metros-final/Las Vegas - Buying Rules by Agency.json](research/received/2026-12-26-25-metros-final/Las%20Vegas%20-%20Buying%20Rules%20by%20Agency.json)
+- [received/2026-12-26-25-metros-final/Looked for and not found.md](research/received/2026-12-26-25-metros-final/Looked%20for%20and%20not%20found.md)
+- [received/2026-12-26-25-metros-final/Louisville - Buying Rules by Agency.json](research/received/2026-12-26-25-metros-final/Louisville%20-%20Buying%20Rules%20by%20Agency.json)
+- [received/2026-12-26-25-metros-final/Memphis - Buying Rules by Agency.json](research/received/2026-12-26-25-metros-final/Memphis%20-%20Buying%20Rules%20by%20Agency.json)
+- [received/2026-12-26-25-metros-final/Omaha - Buying Rules by Agency.json](research/received/2026-12-26-25-metros-final/Omaha%20-%20Buying%20Rules%20by%20Agency.json)
+- [received/2026-12-26-25-metros-final/Orlando - Buying Rules by Agency.json](research/received/2026-12-26-25-metros-final/Orlando%20-%20Buying%20Rules%20by%20Agency.json)
+- [received/2026-12-26-25-metros-final/Philadelphia - Buying Rules by Agency.json](research/received/2026-12-26-25-metros-final/Philadelphia%20-%20Buying%20Rules%20by%20Agency.json)
+- [received/2026-12-26-25-metros-final/Pittsburgh - Buying Rules by Agency.json](research/received/2026-12-26-25-metros-final/Pittsburgh%20-%20Buying%20Rules%20by%20Agency.json)
+- [received/2026-12-26-25-metros-final/Read me first.md](research/received/2026-12-26-25-metros-final/Read%20me%20first.md)
+- [received/2026-12-26-25-metros-final/Richmond - Buying Rules by Agency.json](research/received/2026-12-26-25-metros-final/Richmond%20-%20Buying%20Rules%20by%20Agency.json)
+- [received/2026-12-26-25-metros-final/Salt Lake City - Buying Rules by Agency.json](research/received/2026-12-26-25-metros-final/Salt%20Lake%20City%20-%20Buying%20Rules%20by%20Agency.json)
+- [received/2026-12-26-25-metros-final/San Antonio - Buying Rules by Agency.json](research/received/2026-12-26-25-metros-final/San%20Antonio%20-%20Buying%20Rules%20by%20Agency.json)
+- [received/2026-12-26-25-metros-final/San Francisco - Buying Rules by Agency.json](research/received/2026-12-26-25-metros-final/San%20Francisco%20-%20Buying%20Rules%20by%20Agency.json)
+- [received/2026-12-26-25-metros-final/Source documents - all links.json](research/received/2026-12-26-25-metros-final/Source%20documents%20-%20all%20links.json)
+- [received/2026-12-26-25-metros-final/St. Louis - Buying Rules by Agency.json](research/received/2026-12-26-25-metros-final/St.%20Louis%20-%20Buying%20Rules%20by%20Agency.json)
+- [received/2026-12-26-25-metros-final/Tucson - Buying Rules by Agency.json](research/received/2026-12-26-25-metros-final/Tucson%20-%20Buying%20Rules%20by%20Agency.json)
+- [received/2026-12-26-25-metros-final/Tulsa - Buying Rules by Agency.json](research/received/2026-12-26-25-metros-final/Tulsa%20-%20Buying%20Rules%20by%20Agency.json)
+- [received/2026-12-26-25-metros-final/Virginia Beach-Norfolk - Buying Rules by Agency.json](research/received/2026-12-26-25-metros-final/Virginia%20Beach-Norfolk%20-%20Buying%20Rules%20by%20Agency.json)
+- [received/2026-12-26-25-metros-final/Washington DC - Buying Rules by Agency.json](research/received/2026-12-26-25-metros-final/Washington%20DC%20-%20Buying%20Rules%20by%20Agency.json)
 - [received/2026-12-26-gemini-six-states/Gemini six state systems.md](research/received/2026-12-26-gemini-six-states/Gemini%20six%20state%20systems.md)
 - [received/files.csv](research/received/files.csv)
 - [received/metro-research-loose-files/2026-12-25-gemini-six-states.md](research/received/metro-research-loose-files/2026-12-25-gemini-six-states.md)
@@ -462,6 +491,10 @@ What each file is, who made it and how far to trust it: [research/README.md](res
 - [California, Los Angeles: Metrolink Procurement and Contracting Policies, April 1, 2026.](seed/rules/source/ca-metrolink-procurement-and-contracting-policies.pdf) ([official source](https://metrolinktrains.com/globalassets/about/dbe/contract-documents/procurement-and-contracting-policies-rev-2026-04-01.pdf))
 - [California, Los Angeles: County of Orange, Contract paragraph 74A, Cooperative Contract. No rule rests on it yet](seed/rules/source/ca-orange-contract-paragraph-74a-cooperative-contract.pdf) ([official source](https://cpo.oc.gov/sites/cpo/files/2022-03/74A%20-%20Cooperative%20Contract.pdf))
 - [California, Los Angeles: SCAG Contracts Manual, July 2021.](seed/rules/source/ca-scag-contracts-manual.pdf) ([official source](https://sp.scag.ca.gov/sites/default/files/2024-09/contracts_manual.pdf))
+- [California State Contracting Manual, Volume 2, chapter 100, Purchasing Authority (the page as it stood on December 26, 2026)](seed/rules/source/ca-scm-volume-2-chapter-100.html) ([official source](https://www.dgs.ca.gov/PD/Resources/SCM/TOC/1/Chapter-View))
+- [California State Contracting Manual, Volume 2, chapter 1400, Acquisition Method, Competitive (the page as it stood on December 26, 2026)](seed/rules/source/ca-scm-volume-2-chapter-1400.html) ([official source](https://www.dgs.ca.gov/PD/Resources/SCM/TOC/14/Chapter-View))
+- [California State Contracting Manual, Volume 2, chapter 1500, Acquisition Method, Non-Competitive (the page as it stood on December 26, 2026)](seed/rules/source/ca-scm-volume-2-chapter-1500.html) ([official source](https://www.dgs.ca.gov/PD/Resources/SCM/TOC/15/Chapter-View))
+- [California State Contracting Manual, Volume 2, chapter 800, Emergency Purchases (the page as it stood on December 26, 2026)](seed/rules/source/ca-scm-volume-2-chapter-800.html) ([official source](https://www.dgs.ca.gov/PD/Resources/SCM/TOC/8/Chapter-View))
 - [California: State Controller CUCCAC, Uniform Construction Cost Accounting Manual for local agencies, 2025 edition, copy on City of Ojai site (2025)](seed/rules/source/ca-state-controller-cuccac-uniform-construction-cost-accounting-manual-for-local-agencies-2025.pdf) ([official source](https://ojai.ca.gov/DocumentCenter/View/2715/cuccac-manual-2025-edition))
 
 ### City of Anaheim
@@ -1660,11 +1693,7 @@ Documents and web pages the research links to, kept as they were on the day. No 
 - [Department of General Services: Leveraged Procurement Agreements Brochure, how local agencies buy from state contracts](research/documents/california/department-of-general-services-leveraged-procurement-agreements-brochure-how-local-agencies-buy-from.pdf) ([where it came from](https://www.dgs.ca.gov/-/media/Divisions/PD/Acquisitions/LPA/LPA_Brochure_1.pdf))
 - [Department of General Services: State Administrative Manual 3503, Competitive Purchasing](research/documents/california/department-of-general-services-state-administrative-manual-3503-competitive-purchasing.html) ([where it came from](https://www.dgs.ca.gov/Resources/SAM/TOC/3500/3503))
 - [Department of General Services: State Contracting Manual 1611 Cooperative Agreements](research/documents/california/department-of-general-services-state-contracting-manual-1611-cooperative-agreements.html) ([where it came from](https://www.dgs.ca.gov/PD/Resources/SCM/TOC/16/16-11))
-- [Department of General Services: State Contracting Manual, chapter 100, Purchasing Authority](research/documents/california/department-of-general-services-state-contracting-manual-chapter-100-purchasing-authority.html) ([where it came from](https://www.dgs.ca.gov/PD/Resources/SCM/TOC/1/Chapter-View))
-- [Department of General Services: State Contracting Manual, chapter 1400, Acquisition Method, Competitive](research/documents/california/department-of-general-services-state-contracting-manual-chapter-1400-acquisition-method-competitive.html) ([where it came from](https://www.dgs.ca.gov/PD/Resources/SCM/TOC/14/Chapter-View))
-- [Department of General Services: State Contracting Manual, chapter 1500, Acquisition Method, Non-Competitive](research/documents/california/department-of-general-services-state-contracting-manual-chapter-1500-acquisition-method-non-competiti.html) ([where it came from](https://www.dgs.ca.gov/PD/Resources/SCM/TOC/15/Chapter-View))
 - [Department of General Services: State Contracting Manual, chapter 1600, Acquisition Method, Leveraged Procurements](research/documents/california/department-of-general-services-state-contracting-manual-chapter-1600-acquisition-method-leveraged-pro.html) ([where it came from](https://www.dgs.ca.gov/PD/Resources/SCM/TOC/16/Chapter-View))
-- [Department of General Services: State Contracting Manual, chapter 800, Emergency Purchases](research/documents/california/department-of-general-services-state-contracting-manual-chapter-800-emergency-purchases.html) ([where it came from](https://www.dgs.ca.gov/PD/Resources/SCM/TOC/8/Chapter-View))
 - [Department of General Services: State Contracting Manual, Scope of Purchasing Authority, 100.2](research/documents/california/department-of-general-services-state-contracting-manual-scope-of-purchasing-authority-100-2.html) ([where it came from](https://www.dgs.ca.gov/PD/Resources/SCM/TOC/1/1-2))
 - [Department of General Services: State Contracting Manual Volume 1](research/documents/california/department-of-general-services-state-contracting-manual-volume-1.pdf) ([where it came from](https://www.dgs.ca.gov/-/media/Divisions/OLS/Resources/SCM-VI---06-2026-Update/SCM-V1-Full-Version-June-2026-Final.pdf))
 - [Department of General Services: State Contracting Manual Volume 2 Procurement](research/documents/california/department-of-general-services-state-contracting-manual-volume-2-procurement.pdf) ([where it came from](https://www.dgs.ca.gov/-/media/Divisions/PD/PTCS/OPPL/SCM/SCM-Vol2-PDF.pdf))
@@ -1949,6 +1978,7 @@ Documents and web pages the research links to, kept as they were on the day. No 
 - [EPCNT: EPCNT current members](research/documents/dallas-fort-worth/epcnt-epcnt-current-members.html) ([where it came from](https://epcnt.esc11.net/current_members.php))
 - [Fort Worth ISD: Sourcewell evidence for Fort Worth ISD](research/documents/dallas-fort-worth/fort-worth-isd-186368.html) ([where it came from](https://www.sourcewell-mn.gov/en-US/agencies/186368))
 - [Frisco ISD: Sourcewell evidence for Frisco ISD](research/documents/dallas-fort-worth/frisco-isd-66192.html) ([where it came from](https://www.sourcewell-mn.gov/en-US/agencies/66192))
+- [Frisco ISD: Extra document](research/documents/dallas-fort-worth/frisco-isd-extra-document-5584d2.html) ([where it came from](https://www.friscoisd.org/page/doing-business-with-fisd))
 - [Frisco ISD: Extra document](research/documents/dallas-fort-worth/frisco-isd-extra-document.html) ([where it came from](https://www.friscoisd.org/page/rules-and-regulations))
 - [Garland ISD: Sourcewell evidence for Garland ISD](research/documents/dallas-fort-worth/garland-isd-10899.html) ([where it came from](https://www.sourcewell-mn.gov/en-US/agencies/10899))
 - [Garland ISD: BuyBoard evidence for Garland ISD](research/documents/dallas-fort-worth/garland-isd-buyboard-evidence-for-garland-isd.pdf) ([where it came from](https://garlandisd.net/media/18784/download))
@@ -2247,6 +2277,7 @@ Documents and web pages the research links to, kept as they were on the day. No 
 - [City of Sugar Land: Doing Business with the City of Sugar Land (Vendor Guide)](research/documents/houston/city-of-sugar-land-doing-business-with-the-city-of-sugar-land-vendor-guide.pdf) ([where it came from](https://sugarlandtx.gov/DocumentCenter/View/38133/Vendor-Guide))
 - [City of Sugar Land: Guidelines for FTA Procurement](research/documents/houston/city-of-sugar-land-guidelines-for-fta-procurement.pdf) ([where it came from](https://www.sugarlandtx.gov/DocumentCenter/View/40842/COSL-Guidelines-for-FTA-Procurement---FINAL))
 - [City of Sugar Land: Procurement of Professional Services and Consulting](research/documents/houston/city-of-sugar-land-procurement-of-professional-services-and-consulting.pdf) ([where it came from](https://www.sugarlandtx.gov/DocumentCenter/View/30894/Procurement-of-Professional-Services-and-Consulting))
+- [Conroe Independent School District: Contracts and Procurement Transparency](research/documents/houston/conroe-independent-school-district-contracts-and-procurement-transparency.html) ([where it came from](https://www.conroeisd.net/o/cisd/page/contracts-procurement-transparency))
 - [Conroe Independent School District: Purchasing (web page)](research/documents/houston/conroe-independent-school-district-purchasing-web-page.html) ([where it came from](https://www.conroeisd.net/page/purchasing/))
 - [Fort Bend County: Purchasing Manual, 2011 draft](research/documents/houston/fort-bend-county-purchasing-manual-2011-draft.pdf) ([where it came from](https://agendalink.fortbendcountytx.gov/docs/2011/CCTR/20110927_2302/4954%5Fpurchasing%20manual%2E2011%2Edraft%2Epdf))
 - [Fort Bend County: Purchasing Manual, 2015](research/documents/houston/fort-bend-county-purchasing-manual-2015.pdf) ([where it came from](https://agendalink.fortbendcountytx.gov/docs/2015/CCTR/20150728_2711/18633%5FPurchasing%20Manual%2Epdf))
@@ -2327,6 +2358,7 @@ Documents and web pages the research links to, kept as they were on the day. No 
 - [Duval County Public Schools: Older purchasing page](research/documents/jacksonville/duval-county-public-schools-older-purchasing-page.html) ([where it came from](https://dcps.duvalschools.org/Domain/4449))
 - [Duval County Public Schools: Policy and Compliance page](research/documents/jacksonville/duval-county-public-schools-policy-and-compliance-page.html) ([where it came from](https://www.duvalschools.org/page/policy-and-compliance))
 - [Duval County Public Schools: Purchase Order Special Conditions](research/documents/jacksonville/duval-county-public-schools-purchase-order-special-conditions.html) ([where it came from](https://dcps.duvalschools.org/page/purchase-order-special-conditions/))
+- [Duval County Public Schools: Purchasing page](research/documents/jacksonville/duval-county-public-schools-purchasing-page.html) ([where it came from](https://www.duvalschools.org/page/purchasing/))
 - [Jacksonville Transportation Authority: Procurement Rule (Rule No. 002)](research/documents/jacksonville/jacksonville-transportation-authority-procurement-rule-rule-no-002.pdf) ([where it came from](https://sustainability.jtafla.com/media/y1xptpos/procurement-rule-no-002-final-082322.pdf))
 - [St. Johns County: Full Purchasing Policy](research/documents/jacksonville/st-johns-county-full-purchasing-policy.html) ([where it came from](https://www.sjcfl.us/resource_library/purchasing-policy))
 - [St. Johns County: Ordinance 2022-22](research/documents/jacksonville/st-johns-county-ordinance-2022-22.pdf) ([where it came from](https://stjohnsclerk.com/minrec/OrdinanceBooks/2022/ORD2022-22.pdf))
@@ -2462,6 +2494,7 @@ Documents and web pages the research links to, kept as they were on the day. No 
 ### Louisville
 
 - [Jefferson County Public Schools: JCPS policy manual page](research/documents/louisville/jefferson-county-public-schools-jcps-policy-manual-page.html) ([where it came from](https://www.jefferson.kyschools.us/page/jcps-policy-manual))
+- [Jefferson County Public Schools: JCPS Purchasing page](research/documents/louisville/jefferson-county-public-schools-jcps-purchasing-page.html) ([where it came from](https://www.jefferson.kyschools.us/page/purchasing))
 - [Jefferson County Public Schools: Policy and Procedure Manual (linked from the purchasing page)](research/documents/louisville/jefferson-county-public-schools-policy-and-procedure-manual-linked-from-the-purchasing-page.html) ([where it came from](https://policy.ksba.org/Chapter.aspx?distid=56))
 - [Transit Authority of River City (TARC): April 2025 Finance Committee packet (came up in searches for the policy)](research/documents/louisville/transit-authority-of-river-city-tarc-april-2025-finance-committee-packet-came-up-in-searches-for-the-policy.pdf) ([where it came from](https://www.ridetarc.org/wp-content/uploads/2025/04/April-Finance-Committee-Meeting-Packet-4.15.2025.pdf))
 - [Transit Authority of River City (TARC): Doing Business with TARC](research/documents/louisville/transit-authority-of-river-city-tarc-doing-business-with-tarc.html) ([where it came from](https://ridetarc.org/?p=687))
@@ -2656,6 +2689,7 @@ Documents and web pages the research links to, kept as they were on the day. No 
 
 ### Montana
 
+- [Department of Administration: 2025 purchasing delegation agreement, with the state's small purchase and limited solicitation amounts](research/documents/montana/department-of-administration-2025-purchasing-delegation-agreement-with-the-state-s-small-purchase-a.pdf) ([where it came from](https://archive.legmt.gov/content/Committees/Interim/2025-2026/Legislative-Council/October_28-29_2025/1.3_2025_DOA_DELEGATIONAGR.pdf))
 - [MCA 18-4 Part 3: Montana Procurement Act source selection](research/documents/montana/mca-18-4-part-3-montana-procurement-act-source-selection.html) ([where it came from](https://mca.legmt.gov/bills/mca/title_0180/chapter_0040/part_0030/sections_index.html))
 - [MCA 7-5-4302: City bidding law](research/documents/montana/mca-7-5-4302-city-bidding-law.html) ([where it came from](https://mca.legmt.gov/bills/mca/title_0070/chapter_0050/part_0430/section_0020/0070-0050-0430-0020.html))
 
@@ -3227,10 +3261,15 @@ Documents and web pages the research links to, kept as they were on the day. No 
 
 ### Tulsa
 
+- [City of Broken Arrow: Logistics Division page (no limits on it)](research/documents/tulsa/city-of-broken-arrow-logistics-division-page-no-limits-on-it.html) ([where it came from](https://brokenarrowok.gov/business/purchasing-division))
 - [City of Tulsa: Purchasing page](research/documents/tulsa/city-of-tulsa-purchasing-page.html) ([where it came from](https://cityoftulsa.org/purchasing))
 - [City of Tulsa: Surplus policies and procedures](research/documents/tulsa/city-of-tulsa-surplus-policies-and-procedures.pdf) ([where it came from](https://cityoftulsa.org/media/15440/surplus-policies-and-procedures.pdf))
 - [City of Tulsa: Vendor FAQs (City of Tulsa Finance, Selling to the City)](research/documents/tulsa/city-of-tulsa-vendor-faqs-city-of-tulsa-finance-selling-to-the-city.html) ([where it came from](https://cityoftulsa.org/government/departments/finance/selling-to-the-city/vendor-faqs/))
 - [MetroLink Tulsa (Metropolitan Tulsa Transit Authority): Procurement page](research/documents/tulsa/metrolink-tulsa-metropolitan-tulsa-transit-authori-procurement-page.html) ([where it came from](https://www.metrolinkok.org/rfps/))
+
+### Utah
+
+- [Office of Administrative Rules: Utah State Bulletin, September 15, 2024, with the new purchasing rules](research/documents/utah/office-of-administrative-rules-utah-state-bulletin-september-15-2024-with-the-new-purchasing-rules.pdf) ([where it came from](https://rules.utah.gov/wp-content/uploads/b20240915.pdf))
 
 ### Vermont
 

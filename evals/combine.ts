@@ -26,6 +26,7 @@ const buy = (w: Who, item: string, amount: number, x: Partial<Purchase> = {}) =>
 const through = (...programs: string[]) => ({ by: { programs } });
 type B = Record<string, Bought>;
 const has = (b: Bought, re: RegExp) => b.answer.needs.some((n) => re.test(n));
+const line = (b: Bought, id: string) => b.map.lines.some((l) => l.id === `also-${id}`);
 const BID = /^Run a formal bid/;
 
 /** Where Agora and the method the purchases came with give different answers, and why. A new one is a finding, not a fix. */
@@ -94,6 +95,23 @@ export const COMBINE_CASES: Case[] = [
       is<{ read: number }>("all 64 read", (v) => v.read === 64),
       is<{ differ: string[] }>(`only the explained differences (${Object.keys(DIFFER).join(", ")})`, (v) => v.differ.join() === Object.keys(DIFFER).join()),
       is<{ silent: string[] }>("every “can't tell yet” names the missing fact and who has it", (v) => !v.silent.length),
+    ],
+  },
+  {
+    id: "combine.guard.federal",
+    task: "rules_read",
+    title: "Federal money adds its own rules to a purchase, by amount and by thing, and takes nothing away",
+    canned: {},
+    run: async () => {
+      const at = (item: string, amount: number, x: Partial<Purchase> = {}) => buy(who("City of Phoenix", "municipality"), item, amount, { who: { state: "AZ", name: "City of Phoenix", entity: "municipality", population: null }, money: "federal", ...x });
+      return { small: at("office chairs", 5000), edge: at("office chairs", 350000), large: at("office chairs", 350001), shared: at("office chairs", 350001, through("omnia")), roof: at("roof repair", 400000), camera: at("security cameras", 5000), local: at("security cameras", 400000, { money: "local" }) } as B;
+    },
+    expect: [
+      is<B>("the over-$350,000 rules start above $350,000", (v) => !line(v.edge, "fedx-formal") && !line(v.edge, "fedx-cost") && line(v.large, "fedx-formal") && line(v.large, "fedx-cost")),
+      is<B>("a shared contract is asked for its own bid file", (v) => line(v.shared, "fedx-formal-shared") && !line(v.shared, "fedx-formal")),
+      is<B>("bonds only on building work, and the camera rule only on cameras", (v) => line(v.roof, "fedx-bonds") && !line(v.large, "fedx-bonds") && line(v.camera, "fedx-telecom") && !line(v.small, "fedx-telecom")),
+      is<B>("none of them without federal money", (v) => !v.local.map.lines.some((l) => l.id.startsWith("also-fed"))),
+      is<B>("Phoenix's own council vote still stands beside them", (v) => v.large.map.lines.some((l) => l.id === "phx-council" && l.status === "needed")),
     ],
   },
   {

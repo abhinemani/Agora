@@ -59,11 +59,16 @@ export interface Asker {
 const KIND: Record<string, string> = { municipality: "city", county: "county", school_district: "school district" };
 /** Kinds with a law of their own that has been read in one state, offered there and nowhere else. */
 const ALSO: Record<string, { key: string; name: string; entity: EntityType }[]> = {
+  PR: [{ key: "agency", name: "a Puerto Rico government agency", entity: "state_agency" }],
   TX: [
     { key: "water", name: "a Texas water district under chapter 49", entity: "special_district" },
     { key: "agency", name: "a Texas state agency", entity: "state_agency" },
   ],
 };
+/** Places without every kind: the District of Columbia is one government, and Puerto Rico's schools and services belong to it or to a municipality. */
+const KINDS_IN: Record<string, AsKind[]> = { DC: ["city", "school"], PR: ["city"] };
+/** What those places call them. */
+const CALLED: Record<string, string> = { "dc.city": "a District of Columbia agency", "dc.school": "a District of Columbia public school", "pr.city": "a Puerto Rico municipality" };
 const KIND_WORD: Partial<Record<EntityType, string>> = { ...KIND, special_district: "district", state_agency: "agency" };
 
 /** Everyone the page can answer for: the governments whose rules are read, and any city, county or school district of a state. */
@@ -71,7 +76,11 @@ export function askersIn(code: string): Asker[] {
   const st = stateRule(code);
   if (!st) return [];
   const read = LOCAL_POLICIES.filter((p) => p.state === code).map((p) => ({ key: `${code.toLowerCase()}.${govSlug(p.agency)}`, state: code, name: p.agency, said: theGov(p.agency), entity: p.entity, read: true, named: true }));
-  const any = (Object.keys(AS) as AsKind[]).map((k) => ({ key: `${code.toLowerCase()}.${k}`, state: code, name: aGov(st.state, KIND[AS[k].entity]), said: aGov(st.state, KIND[AS[k].entity]), entity: AS[k].entity as EntityType, read: false, named: false }));
+  const any = (KINDS_IN[code] ?? (Object.keys(AS) as AsKind[])).map((k) => {
+    const key = `${code.toLowerCase()}.${k}`;
+    const name = CALLED[key] ?? aGov(st.state, KIND[AS[k].entity]);
+    return { key, state: code, name, said: name, entity: AS[k].entity as EntityType, read: false, named: false };
+  });
   const also = (ALSO[code] ?? []).map((x) => ({ key: `${code.toLowerCase()}.${x.key}`, state: code, name: x.name, said: x.name, entity: x.entity, read: false, named: false }));
   return [...read, ...any, ...also];
 }

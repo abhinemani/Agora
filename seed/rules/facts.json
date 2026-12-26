@@ -711,6 +711,27 @@
   },
   "add-r-small": {
    "quotes": 0
+  },
+  "wdc-small": {
+   "quotes": 0
+  },
+  "wdc-quotes": {
+   "quotes": "some"
+  },
+  "prm-quotes": {
+   "quotes": 3,
+   "counts": "A year's purchases"
+  },
+  "prm-works": {
+   "quotes": 3,
+   "buys": "works",
+   "counts": "The whole project"
+  },
+  "pra-micro": {
+   "quotes": 1
+  },
+  "pra-informal": {
+   "quotes": 3
   }
  },
  "only": {
@@ -995,6 +1016,9 @@
   "Only water districts under Water Code chapter 49": {
    "says": "chapter 49",
    "like": "water|utility|drainage|levee|flood"
+  },
+  "Up to the level the Chief Procurement Officer has set, which may be lower": {
+   "more": true
   }
  }
 }

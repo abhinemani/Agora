@@ -57684,6 +57684,187 @@
    "asks": null
   },
   {
+   "id": "sfe-utilities",
+   "state": "NM",
+   "gov": "City of Santa Fe",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Utilities, internet and cable",
+   "covers": "Utility and information services need no competition.",
+   "things": [
+    "electricity",
+    "natural gas",
+    "water service",
+    "sewer service",
+    "telephone service",
+    "refuse collection",
+    "internet service",
+    "cable television"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Purchases of publicly provided or publicly regulated utilities and information services, including but not limited to: gas, electricity, water, sewer, telecommunications, refuse collection services, internet, and cable television;",
+   "cite": "SFCC 11-13(B)(1)",
+   "source": {
+    "label": "City of Santa Fe Ordinance 2026-8, Procurement Code",
+    "url": "https://santafenm.gov/media/ordinances_resolutions/2026-08_%28O%29.pdf",
+    "dated": "March 25, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "sfe-legal",
+   "state": "NM",
+   "gov": "City of Santa Fe",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Legal services and court costs",
+   "covers": "Lawyers, experts, mediators and court reporters need no competition.",
+   "things": [
+    "legal services",
+    "expert witness",
+    "mediator services",
+    "court reporters",
+    "process servers"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Legal services but not limited to, advice, consultation, representation, research services, and litigation expenses",
+   "cite": "SFCC 11-13(B)(2)",
+   "source": {
+    "label": "City of Santa Fe Ordinance 2026-8, Procurement Code",
+    "url": "https://santafenm.gov/media/ordinances_resolutions/2026-08_%28O%29.pdf",
+    "dated": "March 25, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "sfe-prepaid",
+   "state": "NM",
+   "gov": "City of Santa Fe",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Subscriptions, dues and conference fees",
+   "covers": "A subscription, membership or conference fee that must be paid up front needs no competition, up to $100,000.",
+   "things": [
+    "subscriptions",
+    "memberships",
+    "dues",
+    "conference registration",
+    "online subscriptions"
+   ],
+   "min": null,
+   "max": 100000,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "Not if the subscription comes with setup costs or service fees.",
+     "quote": "This exemption does not apply if the subscription includes implementation costs or service fees.",
+     "cite": "SFCC 11-13(B)(3)"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "Initial purchases not exceeding one hundred thousand dollars ($100,000) for prepayment- required items, such as magazine subscriptions, organizational membership fees, web- based or electronic subscriptions, and conference registration fees, are exempt from competitive procurement.",
+   "cite": "SFCC 11-13(B)(3)",
+   "source": {
+    "label": "City of Santa Fe Ordinance 2026-8, Procurement Code",
+    "url": "https://santafenm.gov/media/ordinances_resolutions/2026-08_%28O%29.pdf",
+    "dated": "March 25, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "sfe-lobbying",
+   "state": "NM",
+   "gov": "City of Santa Fe",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Lobbying",
+   "covers": "A registered lobbyist for the city needs no competition.",
+   "things": [
+    "lobbying",
+    "lobbyist"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Lobbying services performed by a registered lobbyists for the purpose of representing the city’s interests",
+   "cite": "SFCC 11-13(B)(4)",
+   "source": {
+    "label": "City of Santa Fe Ordinance 2026-8, Procurement Code",
+    "url": "https://santafenm.gov/media/ordinances_resolutions/2026-08_%28O%29.pdf",
+    "dated": "March 25, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "sfe-emergency",
+   "state": "NM",
+   "gov": "City of Santa Fe",
+   "entity": null,
+   "use": "rule",
+   "path": "emergency",
+   "name": "Emergencies",
+   "covers": "A supplier can start work before a contract is signed, once an emergency is declared in writing and a purchase order is issued.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Someone with authority finds the emergency in writing.",
+     "quote": "Upon a written determination that an emergency condition exists, executed in accordance with this section and approved by the appropriate person",
+     "cite": "SFCC 11-13(M)(1)"
+    }
+   ],
+   "limits": [
+    {
+     "text": "Only the work the emergency needs.",
+     "quote": "shall be limited to work necessary to mitigate or resolve the emergency condition",
+     "cite": "SFCC 11-13(M)(2)"
+    }
+   ],
+   "approver": {
+    "text": "The city manager ratifies one within their limit, and the Governing Body ratifies a larger one.",
+    "quote": "The governing body, when the total procurement amount exceeds the city manager’s approval authority.",
+    "cite": "SFCC 11-13(M)(3)"
+   },
+   "papers": [],
+   "quote": "the city may authorize a vendor to commence work prior to the execution of a separate contract, but following issuance of a PO, to the extent necessary to address the emergency.",
+   "cite": "SFCC 11-13(M)(1)",
+   "source": {
+    "label": "City of Santa Fe Ordinance 2026-8, Procurement Code",
+    "url": "https://santafenm.gov/media/ordinances_resolutions/2026-08_%28O%29.pdf",
+    "dated": "March 25, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
    "id": "nv-small-1",
    "state": "NV",
    "gov": null,
@@ -85277,6 +85458,129 @@
     "url": "https://sao.wa.gov/sites/default/files/2026-03/FINAL_Buying%20and%20Bidding-2024_1.13.pdf",
     "dated": "2026"
    },
+   "asks": null
+  },
+  {
+   "id": "wad-pud-works-one",
+   "state": "WA",
+   "gov": null,
+   "entity": "special_district",
+   "use": "rule",
+   "path": "small",
+   "name": "Public utility district work in one trade",
+   "covers": "A public utility district needs no bid contract for work in one trade up to $75,500.",
+   "things": [
+    "electrical work",
+    "roof replacement",
+    "roof repair",
+    "painting",
+    "plumbing work",
+    "paving"
+   ],
+   "min": null,
+   "max": 75500,
+   "only": "Only public utility districts",
+   "conditions": [],
+   "limits": [
+    {
+     "text": "Not counting sales tax.",
+     "quote": "exclusive of sales tax if only a single craft or trade is involved",
+     "cite": "RCW 54.04.070(2)"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "a public works project in excess of $75,500 exclusive of sales tax if only a single craft or trade is involved with the public works project, shall be by contract.",
+   "cite": "RCW 54.04.070(2)",
+   "source": {
+    "label": "Washington Laws of 2026, chapter 183 (SSB 6076)",
+    "url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/Session%20Laws/Senate/6076-S.SL.pdf",
+    "dated": "in effect June 11, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "wad-pud-works-more",
+   "state": "WA",
+   "gov": null,
+   "entity": "special_district",
+   "use": "rule",
+   "path": "small",
+   "name": "Public utility district work in several trades",
+   "covers": "A public utility district needs no bid contract for work in more than one trade up to $150,000.",
+   "things": [
+    "building construction",
+    "remodel",
+    "building renovation"
+   ],
+   "min": null,
+   "max": 150000,
+   "only": "Only public utility districts",
+   "conditions": [],
+   "limits": [
+    {
+     "text": "Not counting sales tax.",
+     "quote": "in excess of $150,000 exclusive of sales tax if more than a single craft or trade is involved",
+     "cite": "RCW 54.04.070(2)"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "Any work ordered by a district commission, the estimated cost of which is in excess of $150,000 exclusive of sales tax if more than a single craft or trade is involved with the public works project",
+   "cite": "RCW 54.04.070(2)",
+   "source": {
+    "label": "Washington Laws of 2026, chapter 183 (SSB 6076)",
+    "url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/Session%20Laws/Senate/6076-S.SL.pdf",
+    "dated": "in effect June 11, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "wad-pud-energy",
+   "state": "WA",
+   "gov": null,
+   "entity": "special_district",
+   "use": "rule",
+   "path": "small",
+   "name": "Public utility district clean energy, storage and power line work",
+   "covers": "Work on clean power, energy storage, transmission or distribution needs no bid contract up to $500,000.",
+   "things": [
+    "energy storage",
+    "battery storage",
+    "solar installation",
+    "transmission line",
+    "power line",
+    "distribution line",
+    "substation"
+   ],
+   "min": null,
+   "max": 500000,
+   "only": "Only public utility districts",
+   "conditions": [],
+   "limits": [
+    {
+     "text": "The higher line ends on January 1, 2045.",
+     "quote": "Until January 1, 2045, any work ordered by a district",
+     "cite": "RCW 54.04.070(3)"
+    },
+    {
+     "text": "Not counting sales tax.",
+     "quote": "exclusive of sales tax, shall be by contract. However, a",
+     "cite": "RCW 54.04.070(3)"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "any work ordered by a district commission for the construction, maintenance, operation, or repair of new or existing nonemitting electric generation, electric generation from a renewable resource, energy storage, or transmission or",
+   "cite": "RCW 54.04.070(3)",
+   "source": {
+    "label": "Washington Laws of 2026, chapter 183 (SSB 6076)",
+    "url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/Session%20Laws/Senate/6076-S.SL.pdf",
+    "dated": "in effect June 11, 2026"
+   },
+   "how": "official",
    "asks": null
   },
   {

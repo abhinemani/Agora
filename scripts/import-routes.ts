@@ -95,10 +95,16 @@ const plainText = (file: string) => {
   if (/\.html?$/.test(file)) return unmarked(text, " ");
   return file.endsWith(".xml") ? text.replace(/<[^>]*>/g, " ") : text;
 };
+/** Bills and ordinances number their lines, and the numbers fall inside sentences. The words are kept both with and without them. */
+const unnumbered = (text: string) => {
+  const lines = text.split("\n").filter((l) => l.trim());
+  const numbered = /^\s*\d{1,2}(?=\s|$)/;
+  return lines.length > 40 && lines.filter((l) => numbered.test(l)).length > lines.length * 0.6 ? `${text}\n${lines.map((l) => l.replace(numbered, "")).join("\n")}` : text;
+};
 const textOf = (file: string) => {
   if (!texts.has(file)) {
     const at = docs.map((d) => join(d, file)).find((p) => existsSync(p));
-    texts.set(file, at ? flat(at.endsWith(".pdf") ? pdfText(at) : plainText(at)) : null);
+    texts.set(file, at ? flat(at.endsWith(".pdf") ? unnumbered(pdfText(at)) : plainText(at)) : null);
   }
   return texts.get(file);
 };

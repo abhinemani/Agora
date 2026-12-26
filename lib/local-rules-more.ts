@@ -18,6 +18,7 @@ const BILLINGS = doc("City of Billings Purchasing Procedures", "https://billings
 const YELLOWSTONE = doc("Yellowstone County Purchasing Policy 25-139", "https://www.yellowstonecountymt.gov/BOCCDocs/2025/BOCCREG/20251230_1525/15899_Yellowstone_County_Purchasing_Policy_25-139.pdf", "December 30, 2025");
 const MISSOULA_COUNTY = doc("Missoula County Purchasing Policy 2022-2", "https://www.missoulacounty.us/media/yi4p4wko/purchasing-policy-20222.pdf", "April 12, 2022");
 const ALBUQUERQUE = doc("City of Albuquerque Procurement Manual", "https://www.cabq.gov/dfa/documents/city-of-albuquerque-procurement-manual_final-oct2025.pdf", "October 2025");
+const SANTA_FE_CODE = doc("City of Santa Fe Ordinance 2026-8, Procurement Code", "https://santafenm.gov/media/ordinances_resolutions/2026-08_%28O%29.pdf", "March 25, 2026");
 const SANTA_FE = doc("City of Santa Fe Procurement Manual", "https://santafenm.gov/2020_Procurement_Manual.pdf", "2020");
 const PORTLAND = doc("City of Portland, procurement methods and thresholds", "https://www.portland.gov/procurement/inclusivecontracting/documents/procurement-methods-used-city-contracting/download", "January 1, 2025");
 const MULTNOMAH = doc("Multnomah County Public Contract Review Board Rules", "https://multco.us/file/resolution_adopting_revised_multnomah_county_public_contract_review_board_rules_effective_may_21,_2026/download", "May 21, 2026");
@@ -203,17 +204,17 @@ export const MORE_POLICIES: LocalPolicy[] = [
     notes: ["The city is home rule and says its own ordinance replaces New Mexico's Procurement Code.", "Professional and technical services under $100,000 can be contracted without competition."],
   },
   {
-    agency: "City of Santa Fe", state: "NM", entity: "municipality", metro: null, read_on: "2026-12-26", main: SANTA_FE,
+    agency: "City of Santa Fe", state: "NM", entity: "municipality", metro: null, read_on: "2026-12-26", main: SANTA_FE_CODE,
     rules: [
-      { id: "sfe-one", kind: "quotes", from: 0, above: false, quotes: 1, text: "Up to $20,000 before tax, the department gets one written quote.", quote: "shall submit one (1) valid written quote (best obtainable) for issuance of a direct purchase order", source: SANTA_FE },
-      { id: "sfe-three", kind: "quotes", from: 20_000, above: true, quotes: 3, text: "Over $20,000 and up to $60,000, it gets at least three written quotes.", quote: "above $20,000 and up to $60,000, not including gross receipts taxes, the Requesting Department shall obtain at least three (3) valid written quotes", source: SANTA_FE },
-      { id: "sfe-formal", kind: "formal", from: 60_000, above: true, text: "Over $60,000, the city asks for formal proposals.", quote: "construction over $60,000 the Requesting Department, upon determination from the Central Purchasing Office, shall solicit a formal request for proposal before entering into a contract", source: SANTA_FE },
+      { id: "sfe-one", kind: "quotes", from: 0, above: false, quotes: 1, text: "Up to $60,000 before tax, the city can buy straight from a supplier with a purchase order. Its 2020 manual asks for one written quote.", quote: "a value not exceeding sixty thousand dollars ($60,000), excluding applicable state and local gross receipts taxes, by issuing a direct purchase order to a contractor", source: SANTA_FE_CODE },
+      { id: "sfe-three", kind: "quotes", from: 60_000, above: true, quotes: 3, text: "Over $60,000 and up to $100,000, the city follows the small purchase steps in its manual. The 2020 manual asks for at least three written quotes.", quote: "value not exceeding one hundred thousand dollars ($100,000), or more if the New Mexico Legislature increases the threshold in NMSA 1978, Section 13-1-125.", source: SANTA_FE_CODE },
+      { id: "sfe-formal", kind: "formal", from: 100_000, above: true, text: "Over $100,000, the city takes formal bids or proposals. The line rises if the state raises its own.", quote: "value not exceeding one hundred thousand dollars ($100,000), or more if the New Mexico Legislature increases the threshold in NMSA 1978, Section 13-1-125.", source: SANTA_FE_CODE },
       { id: "sfe-manager", kind: "approval", from: 0, above: false, who: "City manager", text: "The city manager can approve up to $60,000.", quote: "For purchases that exceed the approval authority for the City Manager, above $60,000", source: SANTA_FE },
       { id: "sfe-body", kind: "approval", from: 60_000, above: true, who: "Governing Body", elected: true, text: "Over $60,000, the Governing Body approves.", quote: "Any amount exceeding the purchase amount permitted for the City Manager’s approval must be approved by the Governing Body", source: SANTA_FE },
       { id: "sfe-coop", kind: "coop", from: null, above: false, text: "The city may use existing contracts, federal supply contracts among them, but not for professional services.", quote: "The City may contract for goods, services or construction using existing contracts as follows with the exception of professional services", source: SANTA_FE },
     ],
-    missing: ["A newer edition. This one is from 2020."],
-    notes: ["The sentence on the Governing Body sits in the manual's section on emergencies. Its section on contracts sets the same $60,000 line."],
+    missing: ["The procurement manual as it stands today. The one on file is from 2020."],
+    notes: ["An ordinance of March 2026 raised the city's limits from $20,000 and $60,000 to $60,000 and $100,000. Who approves still comes from the 2020 manual.", "The sentence on the Governing Body sits in the manual's section on emergencies. Its section on contracts sets the same $60,000 line."],
   },
   {
     agency: "City of Portland", state: "OR", entity: "municipality", metro: "Portland", read_on: "2026-12-26", main: PORTLAND,

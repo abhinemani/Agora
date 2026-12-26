@@ -971,4 +971,28 @@ export const RULE_LIMIT_CASES: Case[] = [
       is<S>("Houston's community college to use another government's contract", (v) => /^(if|open)$/.test(v.texas!)),
     ],
   },
+  {
+    id: "limits.guard.new-laws-2026",
+    task: "rules_read",
+    title: "Santa Fe's 2026 ordinance and Washington's 2026 law on utility districts set the lines they print",
+    canned: {},
+    run: async () => {
+      const sf = gov("City of Santa Fe", "NM");
+      const pud = gov("Example Public Utility District", "WA", "special_district");
+      const at = (who: Who, item: string, total: number, id: string) => fitOf(who, item, total, id)?.fit ?? "none";
+      const line = (id: string) => LOCAL_POLICIES.find((p) => p.agency === "City of Santa Fe")?.rules.find((r) => r.id === id)?.from;
+      return {
+        lines: [line("sfe-three"), line("sfe-formal")].join(),
+        prepaid: [at(sf, "conference registration", 100_000, "sfe-prepaid"), at(sf, "conference registration", 100_001, "sfe-prepaid"), at(sf, "office chairs", 5_000, "sfe-prepaid")].join(),
+        energy: [500_000, 500_001].map((n) => at(pud, "battery storage", n, "wad-pud-energy")).join(),
+        cities: at(gov("City of Tacoma", "WA"), "battery storage", 400_000, "wad-pud-energy"),
+      };
+    },
+    expect: [
+      is<S>("Santa Fe's lines at $60,000 and $100,000", (v) => v.lines === "60000,100000"),
+      is<S>("prepaid fees exempt up to $100,000, and chairs never", (v) => /^(if|open),closed,none$/.test(v.prepaid!)),
+      is<S>("clean energy work to need a bid above $500,000", (v) => /^(if|open),closed$/.test(v.energy!)),
+      is<S>("no utility district rule for a city", (v) => /^(none|closed)$/.test(v.cities!)),
+    ],
+  },
 ];

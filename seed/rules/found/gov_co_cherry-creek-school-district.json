@@ -1,0 +1,253 @@
+{
+ "id": "gov_co_cherry-creek-school-district",
+ "agency": "Cherry Creek School District",
+ "state": "CO",
+ "entity": "school_district",
+ "read_on": "2026-12-25",
+ "docs": [
+  {
+   "id": "b21b81d0",
+   "label": "Purchasing Guide (Strategic Sourcing and Supplier Management)",
+   "url": "https://www.cherrycreekschools.org/programs-and-services/purchasingstrategic-sourcing-and-supplier-management/strategic-sourcing-and-supplier-management/purchasing-guide",
+   "file": null,
+   "sha": "",
+   "chars": 0,
+   "dated": "No revision date shown; page data gives February 23, 2026",
+   "read_on": "2026-12-25",
+   "kind": "manual",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  }
+ ],
+ "rules": [
+  {
+   "id": "7d6fc33a09",
+   "about": "amount",
+   "does": "exempts",
+   "name": "No quotes",
+   "says": null,
+   "quote": "Purchases under $5,000 are processed through a procurement card.",
+   "lead": null,
+   "cite": "Solicitations, page web page",
+   "amount": {
+    "from": null,
+    "above": false,
+    "to": 5000,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "b21b81d0",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "8ccbf2bbbc",
+   "about": "amount",
+   "does": "exempts",
+   "name": "No quotes",
+   "says": null,
+   "quote": "While competitive quotes may be obtained, they are not required.",
+   "lead": null,
+   "cite": "Solicitations, page web page",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "b21b81d0",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "2a5cde78c5",
+   "about": "amount",
+   "does": "requires",
+   "name": "Quotes",
+   "says": null,
+   "quote": "Informal purchases over $5,000 are processed by soliciting at least three competitive quotations.",
+   "lead": null,
+   "cite": "Solicitations, page web page",
+   "amount": {
+    "from": 5000,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "b21b81d0",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "a65271c9b0",
+   "about": "amount",
+   "does": "requires",
+   "name": "Formal bid",
+   "says": null,
+   "quote": "Formal bids for purchase over $25,000 are processed by issuing public Requests for Proposals (RFPs).",
+   "lead": null,
+   "cite": "Solicitations, page web page",
+   "amount": {
+    "from": 25000,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "b21b81d0",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "cea04b4f7c",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "In an effort to achieve better pricing through quantity purchasing, Cherry Creek School District reserves the right to participate in cooperative bids with other local and national entities in lieu of initiating its own bid solicitation.",
+   "lead": null,
+   "cite": "Cooperative Purchasing, page web page",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "b21b81d0",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "d51ef53a04",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "The District is a participating member of two cooperative purchasing groups: the Cooperative Educational Purchasing Council (CEPC) and the Colorado Front Range Multiple Assembly of Procurement Officials (MAPO).",
+   "lead": null,
+   "cite": "Cooperative Purchasing, page web page",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "b21b81d0",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "63214abff1",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "Additionally, the District frequently purchases from State of Colorado pricing agreements, as well as other school district, cities, counties and General Services (GSA), bids.",
+   "lead": null,
+   "cite": "Cooperative Purchasing, page web page",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "b21b81d0",
+   "review": null,
+   "seen_on": "2026-12-25"
+  }
+ ],
+ "wanted": [
+  {
+   "kind": "code",
+   "name": "Board policy on purchasing",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "manual",
+   "name": "Purchasing policy or manual",
+   "status": "read",
+   "url": "https://www.cherrycreekschools.org/programs-and-services/purchasingstrategic-sourcing-and-supplier-management/strategic-sourcing-and-supplier-management/purchasing-guide",
+   "why": null
+  },
+  {
+   "kind": "signers",
+   "name": "Who can sign and approve, by amount",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "coop",
+   "name": "The vote or agreement to use each co-op",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "grants",
+   "name": "Rules for spending federal grants",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "card",
+   "name": "Purchasing card policy",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "page:9ad44c51",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://simbli.eboardsolutions.com/Policy/PolicyListing.aspx?S=36031898&ptid=muNUlKiR2jsXcslsh28JpBkiw==",
+   "why": "Save by hand. Page loads without its policy list; a person can open it and save the DJ-series policies"
+  }
+ ]
+}

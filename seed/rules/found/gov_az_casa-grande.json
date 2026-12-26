@@ -1,0 +1,162 @@
+{
+ "id": "gov_az_casa-grande",
+ "agency": "City of Casa Grande",
+ "state": "AZ",
+ "entity": "municipality",
+ "read_on": "2026-12-25",
+ "docs": [
+  {
+   "id": "1689462f",
+   "label": "Rules not found; read from two city solicitations (IFB 1054-26-CG and RFQ 1078-27-CG)",
+   "url": "https://casagrandeaz.gov/DocumentCenter/View/5073/Firework-Display-IFB-1054-26-CG-Final?bidId=",
+   "file": null,
+   "sha": "",
+   "chars": 0,
+   "dated": "not shown; solicitation numbers suggest fiscal years 2026 and 2027",
+   "read_on": "2026-12-25",
+   "kind": "manual",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  }
+ ],
+ "rules": [
+  {
+   "id": "41b42d11ac",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "A contract is not created until the submittal is accepted in writing by the Casa Grande City Council.",
+   "lead": null,
+   "cite": "IFB 1054-26-CG, section 14.C, page 11",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "1689462f",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "980e37da68",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "accepted by the Casa Grande City Council, if required by the City Code or Regulations",
+   "lead": null,
+   "cite": "RFQ 1078-27-CG, On-Call Professional Services, page 8",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "1689462f",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "c24ba2e486",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "intends that the contracts resulting from this solicitation be extended for cooperative use by other municipalities",
+   "lead": null,
+   "cite": "RFQ 1078-27-CG, On-Call Professional Services, page 6",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "1689462f",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "16eb0374df",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "City of Casa Grande",
+   "lead": null,
+   "cite": "S.A.V.E. member agency list, as of September 25, 2026 (kept by the City of Mesa), page PDF",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "1689462f",
+   "review": null,
+   "seen_on": "2026-12-25"
+  }
+ ],
+ "wanted": [
+  {
+   "kind": "manual",
+   "name": "Purchasing policy or manual",
+   "status": "read",
+   "url": "https://casagrandeaz.gov/DocumentCenter/View/5073/Firework-Display-IFB-1054-26-CG-Final?bidId=",
+   "why": null
+  },
+  {
+   "kind": "code",
+   "name": "City code and charter on purchasing",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "signers",
+   "name": "Who can sign and approve, by amount",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "coop",
+   "name": "The vote or agreement to use each co-op",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "grants",
+   "name": "Rules for spending federal grants",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "card",
+   "name": "Purchasing card policy",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  }
+ ]
+}

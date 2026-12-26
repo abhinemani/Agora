@@ -1,0 +1,202 @@
+{
+ "id": "gov_az_tempe",
+ "agency": "City of Tempe",
+ "state": "AZ",
+ "entity": "municipality",
+ "read_on": "2026-12-25",
+ "docs": [
+  {
+   "id": "1b6ad5cc",
+   "label": "Procurement FAQ (city web page)",
+   "url": "https://www.tempe.gov/government/financial-services/procurement/procurement-faq",
+   "file": null,
+   "sha": "",
+   "chars": 0,
+   "dated": "No date shown; stored copy, date unknown",
+   "read_on": "2026-12-25",
+   "kind": "manual",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  }
+ ],
+ "rules": [
+  {
+   "id": "9d18804036",
+   "about": "amount",
+   "does": "requires",
+   "name": "Formal bid",
+   "says": null,
+   "quote": "When conducting procurements that exceed the formal limit of $100,000,",
+   "lead": null,
+   "cite": "Procurement FAQ, page web page",
+   "amount": {
+    "from": 100000,
+    "above": false,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "1b6ad5cc",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "7997fae018",
+   "about": "amount",
+   "does": "requires",
+   "name": "Quotes",
+   "says": null,
+   "quote": "For procurements that are valued under the formal limit of $100,000,",
+   "lead": null,
+   "cite": "Procurement FAQ, page web page",
+   "amount": {
+    "from": 100000,
+    "above": false,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "1b6ad5cc",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "0fd40028ed",
+   "about": "amount",
+   "does": "requires",
+   "name": "Quotes",
+   "says": null,
+   "quote": "only three quotes are required.",
+   "lead": null,
+   "cite": "Procurement FAQ, page web page",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "1b6ad5cc",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "0593fd81e1",
+   "about": "special",
+   "does": "adds",
+   "name": "Local preference",
+   "says": null,
+   "quote": "The City recognizes the importance of involving local businesses in the procurement process.",
+   "lead": null,
+   "cite": "Procurement FAQ, page web page",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "1b6ad5cc",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "747d040529",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "City of Tempe",
+   "lead": null,
+   "cite": "S.A.V.E. member agency list, as of September 25, 2026 (kept by the City of Mesa), page PDF",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "1b6ad5cc",
+   "review": null,
+   "seen_on": "2026-12-25"
+  }
+ ],
+ "wanted": [
+  {
+   "kind": "manual",
+   "name": "Purchasing policy or manual",
+   "status": "read",
+   "url": "https://www.tempe.gov/government/financial-services/procurement/procurement-faq",
+   "why": null
+  },
+  {
+   "kind": "code",
+   "name": "City code and charter on purchasing",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "signers",
+   "name": "Who can sign and approve, by amount",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "coop",
+   "name": "The vote or agreement to use each co-op",
+   "status": "found",
+   "url": "https://www.tempe.gov/government/financial-services/procurement/supplier-outreach",
+   "why": "Save by hand. Site's robots file could not be fetched, so not opened; 'Supplier Outreach & Cooperative Procurement', likely holds the co-op rules"
+  },
+  {
+   "kind": "grants",
+   "name": "Rules for spending federal grants",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "card",
+   "name": "Purchasing card policy",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "page:4529a663",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://www.tempe.gov/government/financial-services/procurement",
+   "why": "Save by hand. Site's robots file could not be fetched, so not opened; the city's main procurement page"
+  }
+ ]
+}

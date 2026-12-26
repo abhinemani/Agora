@@ -1,0 +1,60 @@
+{
+ "id": "gov_az_phoenix-uhsd-210",
+ "agency": "Phoenix Union High School District",
+ "state": "AZ",
+ "entity": "school_district",
+ "read_on": "2026-12-25",
+ "docs": [],
+ "rules": [],
+ "wanted": [
+  {
+   "kind": "code",
+   "name": "Board policy on purchasing",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "manual",
+   "name": "Purchasing policy or manual",
+   "status": "found",
+   "url": "https://www.pxu.org/page/purchasing/",
+   "why": "Save by hand. page opens without its text; a person can open and save it"
+  },
+  {
+   "kind": "signers",
+   "name": "Who can sign and approve, by amount",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "coop",
+   "name": "The vote or agreement to use each co-op",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "grants",
+   "name": "Rules for spending federal grants",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "card",
+   "name": "Purchasing card policy",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "page:08363685",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://www.phoenixunion.org/Page/4503",
+   "why": "Save by hand. The district's older site; its robots file could not be read, so it was skipped"
+  }
+ ]
+}

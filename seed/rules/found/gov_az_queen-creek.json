@@ -1,0 +1,215 @@
+{
+ "id": "gov_az_queen-creek",
+ "agency": "Town of Queen Creek",
+ "state": "AZ",
+ "entity": "municipality",
+ "read_on": "2026-12-25",
+ "docs": [
+  {
+   "id": "ad3bdafa",
+   "label": "Procurement Process (town web page)",
+   "url": "https://www.queencreekaz.gov/government/finance/procurement/procurement-process",
+   "file": null,
+   "sha": "",
+   "chars": 0,
+   "dated": "No date shown; stored copy, date unknown",
+   "read_on": "2026-12-25",
+   "kind": "manual",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  }
+ ],
+ "rules": [
+  {
+   "id": "0066dc83d3",
+   "about": "amount",
+   "does": "exempts",
+   "name": "No quotes",
+   "says": null,
+   "quote": "Direct Select",
+   "lead": null,
+   "cite": "Procurement Threshold Table, $0 - $10,000, page web page",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "ad3bdafa",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "8366f07f8d",
+   "about": "amount",
+   "does": "requires",
+   "name": "Quotes",
+   "says": null,
+   "quote": "Minimum Three Written Quotes",
+   "lead": null,
+   "cite": "Procurement Threshold Table, $10,001 - $50,000, page web page",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "ad3bdafa",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "2a9e4eb4d4",
+   "about": "amount",
+   "does": "requires",
+   "name": "Quotes",
+   "says": null,
+   "quote": "Procurement Competitive Quote",
+   "lead": null,
+   "cite": "Procurement Threshold Table, $50,001 - $100,000, page web page",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "ad3bdafa",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "5488d8d7ab",
+   "about": "amount",
+   "does": "requires",
+   "name": "Formal bid",
+   "says": null,
+   "quote": "Formal Solicitation",
+   "lead": null,
+   "cite": "Procurement Threshold Table, $100,001 and above, page web page",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "ad3bdafa",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "4684f509a6",
+   "about": "amount",
+   "does": "requires",
+   "name": "Formal bid",
+   "says": null,
+   "quote": "The amount of the individual expenditures for a specific commodity or service determines the level of competition required.",
+   "lead": null,
+   "cite": "Procurement Process, page web page",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "ad3bdafa",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "f2e297acde",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "Town of Queen Creek",
+   "lead": null,
+   "cite": "S.A.V.E. member agency list, as of September 25, 2026 (kept by the City of Mesa), page PDF",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "ad3bdafa",
+   "review": null,
+   "seen_on": "2026-12-25"
+  }
+ ],
+ "wanted": [
+  {
+   "kind": "manual",
+   "name": "Purchasing policy or manual",
+   "status": "read",
+   "url": "https://www.queencreekaz.gov/government/finance/procurement/procurement-process",
+   "why": null
+  },
+  {
+   "kind": "code",
+   "name": "City code and charter on purchasing",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "signers",
+   "name": "Who can sign and approve, by amount",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "coop",
+   "name": "The vote or agreement to use each co-op",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "grants",
+   "name": "Rules for spending federal grants",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "card",
+   "name": "Purchasing card policy",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "page:de0787bb",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://www.queencreekaz.gov/government/finance/procurement",
+   "why": "Save by hand. Site's robots file could not be fetched, so not opened; the town's main procurement page"
+  }
+ ]
+}

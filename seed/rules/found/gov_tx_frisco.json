@@ -1,0 +1,181 @@
+{
+ "id": "gov_tx_frisco",
+ "agency": "City of Frisco",
+ "state": "TX",
+ "entity": "municipality",
+ "read_on": "2026-12-25",
+ "docs": [
+  {
+   "id": "4fac50d8",
+   "label": "Second source: Supplier guide",
+   "url": "https://www.friscotexas.gov/DocumentCenter/View/41034/Doing-Business-Brochure",
+   "file": "frisco-supplier-guide-2018.pdf",
+   "sha": "7c7653d1e3ca529c",
+   "chars": 9881,
+   "dated": "",
+   "read_on": "2026-12-25",
+   "kind": "manual",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  }
+ ],
+ "rules": [
+  {
+   "id": "c9f5ebf0b6",
+   "about": "amount",
+   "does": "exempts",
+   "name": "No quotes",
+   "says": null,
+   "quote": "$0 - $999.99 [...] one (1) quotation",
+   "lead": null,
+   "cite": "Supplier guide",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [],
+   "doc": "4fac50d8",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "7d5f150451",
+   "about": "amount",
+   "does": "requires",
+   "name": "Quotes",
+   "says": null,
+   "quote": "$1,000 - $2,999.99 [...] minimum of three (3) quotes",
+   "lead": null,
+   "cite": "Supplier guide",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [],
+   "doc": "4fac50d8",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "5b1f26bedf",
+   "about": "amount",
+   "does": "requires",
+   "name": "Quotes",
+   "says": null,
+   "quote": "$3,000 - $49,999.99 may be made on the basis of a minimum of three (3) quotes",
+   "lead": null,
+   "cite": "Supplier guide",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "These words aren't in the copy Agora keeps."
+   ],
+   "doc": "4fac50d8",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "9b18f8decd",
+   "about": "amount",
+   "does": "requires",
+   "name": "Formal bid",
+   "says": null,
+   "quote": "$50,000 or greater are subject to requirements of the competitive bid process",
+   "lead": null,
+   "cite": "Supplier guide (older limit)",
+   "amount": {
+    "from": 50000,
+    "above": false,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "These words aren't in the copy Agora keeps."
+   ],
+   "doc": "4fac50d8",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "9a8cd689c5",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "The City may \"piggyback\" on contracts established by governmental jurisdictions or approved cooperatives.",
+   "lead": null,
+   "cite": "Supplier guide",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "These words aren't in the copy Agora keeps."
+   ],
+   "doc": "4fac50d8",
+   "review": null,
+   "seen_on": "2026-12-25"
+  }
+ ],
+ "wanted": [
+  {
+   "kind": "manual",
+   "name": "Purchasing policy or manual",
+   "status": "read",
+   "url": "https://www.friscotexas.gov/DocumentCenter/View/41034/Doing-Business-Brochure",
+   "why": null
+  },
+  {
+   "kind": "code",
+   "name": "City code and charter on purchasing",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "signers",
+   "name": "Who can sign and approve, by amount",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "coop",
+   "name": "The vote or agreement to use each co-op",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "grants",
+   "name": "Rules for spending federal grants",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "card",
+   "name": "Purchasing card policy",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  }
+ ]
+}

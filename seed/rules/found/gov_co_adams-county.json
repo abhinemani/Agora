@@ -1,0 +1,396 @@
+{
+ "id": "gov_co_adams-county",
+ "agency": "Adams County",
+ "state": "CO",
+ "entity": "county",
+ "read_on": "2026-12-25",
+ "docs": [
+  {
+   "id": "a9f07b2c",
+   "label": "Purchasing Policies and Procedures Manual: Policy 1010 Approval Authorization Levels for Purchasing Transactions (with Policy 1000, Policy 1080 and Appendix E)",
+   "url": "https://adamscountyco.gov/our-county/budget-finance/finance/purchasing/1010-approval-authorization-levels-for-purchasing-transactions/",
+   "file": null,
+   "sha": "",
+   "chars": 0,
+   "dated": "web version last modified 2026-08-24; the text gives no adoption date",
+   "read_on": "2026-12-25",
+   "kind": "manual",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  }
+ ],
+ "rules": [
+  {
+   "id": "bf2ae3d854",
+   "about": "amount",
+   "does": "exempts",
+   "name": "No quotes",
+   "says": null,
+   "quote": "Under $10,000 – it is recommended to obtain more than one quote, when feasible.",
+   "lead": null,
+   "cite": "Policy 1010, Solicitation Thresholds, page web page",
+   "amount": {
+    "from": null,
+    "above": false,
+    "to": 10000,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "a9f07b2c",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "eb960352a4",
+   "about": "amount",
+   "does": "requires",
+   "name": "Quotes",
+   "says": null,
+   "quote": "$10,000 – $50,000 – requires the documented request (or attempted request) of a minimum of 3 quotes; which can be obtained by the end user or Purchasing.",
+   "lead": null,
+   "cite": "Policy 1010, Solicitation Thresholds, page web page",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "a9f07b2c",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "8fed4c7217",
+   "about": "amount",
+   "does": "requires",
+   "name": "Formal bid",
+   "says": null,
+   "quote": "Over $50,000 – requires public advertisement using the County’s e-purchasing system; which is processed by Purchasing in accordance with Policies #1060 and #1070.",
+   "lead": null,
+   "cite": "Policy 1010, Solicitation Thresholds, page web page",
+   "amount": {
+    "from": 50000,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "a9f07b2c",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "9cb30191f3",
+   "about": "amount",
+   "does": "requires",
+   "name": "Formal bid",
+   "says": null,
+   "quote": "Formal Bids/Proposals are required for all projects $50,000 and up.",
+   "lead": null,
+   "cite": "Purchasing landing page, page web page",
+   "amount": {
+    "from": 50000,
+    "above": false,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "a9f07b2c",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "3f1db326d3",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "However, BOCC approval is required on all purchases in excess of $250,000.",
+   "lead": null,
+   "cite": "Policy 1010, Policy, page web page",
+   "amount": {
+    "from": 250000,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "a9f07b2c",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "0a241916f6",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "Board of County Commissioners | NO LIMIT [...] County Manager | $250,000 [...] Deputy County Managers | $100,000 [...] Department & Deputy Directors | $50,000",
+   "lead": null,
+   "cite": "Policy 1010, table, page web page",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "a9f07b2c",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "1934fb0bdc",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "A Single/Sole/Cooperative/Emergency Purchase, that does not comply with these solicitation thresholds, requires written justification and approval in accordance with Policy 1080.",
+   "lead": null,
+   "cite": "Policy 1010, Solicitation Thresholds, page web page",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "a9f07b2c",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "26c3d2ed16",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "We encourage our employees to purchase through these Agreements whenever possible.",
+   "lead": null,
+   "cite": "Appendix E, page web page",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "a9f07b2c",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "7d492f53c8",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "FERTILIZER AND HERBICIDES – Cooperative MAPO Agreement [...] PAPER – State Agreements [...] Heavy Equipment – Colorado Department of Transportation (CDOT)",
+   "lead": null,
+   "cite": "Appendix E, Cooperative Purchases, page web page",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "a9f07b2c",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "f1af6150fa",
+   "about": "exempt",
+   "does": "exempts",
+   "name": "Exceptions",
+   "says": null,
+   "quote": "This process supersedes all bidding requirements.",
+   "lead": null,
+   "cite": "Policy 1080, Purpose, page web page",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "a9f07b2c",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "ee3d056254",
+   "about": "exempt",
+   "does": "exempts",
+   "name": "Exceptions",
+   "says": null,
+   "quote": "When the product or service is of a unique nature, or allows for standardization with existing equipment and will provide exceptional value to Adams County.",
+   "lead": null,
+   "cite": "Policy 1080, Policy item 1, page web page",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "a9f07b2c",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "64d14d5c20",
+   "about": "exempt",
+   "does": "exempts",
+   "name": "Exceptions",
+   "says": null,
+   "quote": "Where Adams County currently has a contract in place with a vendor for like products or services.",
+   "lead": null,
+   "cite": "Policy 1080, Policy item 3, page web page",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "a9f07b2c",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "9dae5bcbb0",
+   "about": "fit",
+   "does": "adds",
+   "name": "Federal money",
+   "says": null,
+   "quote": "Federally funded projects shall be handled within the laws, rules and regulations as promulgated by the United States Government, which includes but is not limited to; 2 CFR 200.318 (a) / 2 CFR 200.323 (d) et seq (prohibits the use of cost plus percentage contracts); and A133 and Uniform Grant Guidance (audit compliance requirements) as amended.",
+   "lead": null,
+   "cite": "Policy 1000 Manual Introduction, page web page",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": true,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "a9f07b2c",
+   "review": null,
+   "seen_on": "2026-12-25"
+  }
+ ],
+ "wanted": [
+  {
+   "kind": "manual",
+   "name": "Purchasing policy or manual",
+   "status": "read",
+   "url": "https://adamscountyco.gov/our-county/budget-finance/finance/purchasing/1010-approval-authorization-levels-for-purchasing-transactions/",
+   "why": null
+  },
+  {
+   "kind": "code",
+   "name": "Court or board orders on purchasing",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "signers",
+   "name": "Who can sign and approve, by amount",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "coop",
+   "name": "The vote or agreement to use each co-op",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "grants",
+   "name": "Rules for spending federal grants",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "card",
+   "name": "Purchasing card policy",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "page:0454e4a4",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://adamscountyco.gov/wp-content/uploads/2025/09/BF-Policy-Purchasing-Manual-2025.pdf",
+   "why": "Save by hand. PDF refused (client error)"
+  }
+ ]
+}

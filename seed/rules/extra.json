@@ -436,7 +436,7 @@
    "entity": null,
    "does": "forbids",
    "name": "Transit grants and other states' contracts",
-   "text": "Federal transit money can't be spent through a schedule that several states set up together. Buying across state lines from a co-op contract is allowed only for transit vehicles and the equipment that runs them.",
+   "text": "Federal transit money can buy across state lines from a co-op contract only for transit vehicles and the equipment that runs them. For anything else, a contract led in another state is closed, and so is a schedule that several states set up together.",
    "quote": "The FAST Act authorizes interstate ordering from cooperative procurements only for rolling stock and related equipment.",
    "cite": "FTA C 4220.1G, page V-30, section 3.d",
    "source": {

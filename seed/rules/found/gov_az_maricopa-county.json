@@ -1,0 +1,153 @@
+{
+ "id": "gov_az_maricopa-county",
+ "agency": "Maricopa County",
+ "state": "AZ",
+ "entity": "county",
+ "read_on": "2026-12-25",
+ "docs": [
+  {
+   "id": "5bc037e6",
+   "label": "Maricopa County Procurement Code",
+   "url": "https://www.maricopa.gov/DocumentCenter/View/8358/Maricopa-County-Procurement-Code-PDF",
+   "file": "maricopa-county-procurement-code-2021.pdf",
+   "sha": "e3d2b42fa2b49bbb",
+   "chars": 319689,
+   "dated": "Revised February 24, 2021; the county's current FAQ agrees",
+   "read_on": "2026-12-25",
+   "kind": "manual",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  },
+  {
+   "id": "c2fc9e55",
+   "label": "Second source: County FAQ",
+   "url": "https://www.maricopa.gov/2365/FAQs",
+   "file": null,
+   "sha": "",
+   "chars": 0,
+   "dated": null,
+   "read_on": "2026-12-25",
+   "kind": "manual",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  }
+ ],
+ "rules": [
+  {
+   "id": "3cd42c91c7",
+   "about": "amount",
+   "does": "requires",
+   "name": "Quotes",
+   "says": null,
+   "quote": "The Procurement Officer shall solicit written quotations by issuing a Request For Quotations to at least five vendors, if possible.",
+   "lead": null,
+   "cite": "MC1-347.B",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [],
+   "doc": "5bc037e6",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "196ad33b88",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "All Cooperative Purchasing agreements entered into, pursuant to Article 10 of this Code, by Maricopa County shall be approved by the Board of Supervisors.",
+   "lead": null,
+   "cite": "MC1-1002",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [],
+   "doc": "5bc037e6",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "3b394d41ba",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "The County Board of Supervisors approves all contracts for goods and services in excess of $500,000.",
+   "lead": null,
+   "cite": "County FAQ",
+   "amount": {
+    "from": 500000,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "c2fc9e55",
+   "review": null,
+   "seen_on": "2026-12-25"
+  }
+ ],
+ "wanted": [
+  {
+   "kind": "manual",
+   "name": "Purchasing policy or manual",
+   "status": "read",
+   "url": "https://www.maricopa.gov/DocumentCenter/View/8358/Maricopa-County-Procurement-Code-PDF",
+   "why": null
+  },
+  {
+   "kind": "code",
+   "name": "Court or board orders on purchasing",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "signers",
+   "name": "Who can sign and approve, by amount",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "coop",
+   "name": "The vote or agreement to use each co-op",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "grants",
+   "name": "Rules for spending federal grants",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "card",
+   "name": "Purchasing card policy",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  }
+ ]
+}

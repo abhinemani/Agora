@@ -1,0 +1,205 @@
+{
+ "id": "gov_co_south-metro-fire-rescue",
+ "agency": "South Metro Fire Rescue",
+ "state": "CO",
+ "entity": "special_district",
+ "read_on": "2026-12-25",
+ "docs": [
+  {
+   "id": "4e334bfe",
+   "label": "Resolution No. 2025-13 Delegating Authority to the Fire Chief to Expend Funds and Execute Contracts (read with Restated Bylaws, Section 15)",
+   "url": "https://www.southmetro.org/files/9c3fb7ea8/11:17:25+Special+Meeting+Packet.pdf",
+   "file": null,
+   "sha": "",
+   "chars": 0,
+   "dated": "November 17, 2025 (on the approved consent agenda); bylaws version of November 10, 2025",
+   "read_on": "2026-12-25",
+   "kind": "manual",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  }
+ ],
+ "rules": [
+  {
+   "id": "61971c95cb",
+   "about": "amount",
+   "does": "requires",
+   "name": "Formal bid",
+   "says": null,
+   "quote": "Except in cases in which the District will receive aid from a government agency, a notice shall be published for bids on all construction contracts for work, materials, or both, involving an expense of one-hundred and twenty thousand dollars ($120,000) or more of District funds; such amount to be adjusted every five (5) years for inflation as prescribed by § 32-1-1001(1)(d), C.R.S.",
+   "lead": null,
+   "cite": "Restated Bylaws, Section 15, page 19-20",
+   "amount": {
+    "from": 120000,
+    "above": false,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "4e334bfe",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "3c491bed10",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "$500,000 per transaction for expenditures that have been specifically budgeted and appropriated within the total expenditures that are budgeted and appropriated in the General Fund, Building Rental Fund, and Capital Improvement Fund, not including construction projects;",
+   "lead": null,
+   "cite": "Resolution 2025-13, Section 1(a), page not numbered",
+   "amount": {
+    "from": 500000,
+    "above": false,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "4e334bfe",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "ed1d5eb168",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "$100,000 per transaction for expenditures that have not been specifically budgeted and appropriated, but which are within the total expenditures that are budgeted and appropriated in the General Fund, Building Rental Fund, and Capital Improvement Fund, not including construction projects;",
+   "lead": null,
+   "cite": "Resolution 2025-13, Section 1(b), page not numbered",
+   "amount": {
+    "from": 100000,
+    "above": false,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "4e334bfe",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "e8180ebf6c",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "$100,000 per transaction for construction projects, whether specifically budgeted or not, but which are within the total expenditures that are budgeted and appropriated in the General Fund, Building Rental Fund, or the Capital improvement Fund.",
+   "lead": null,
+   "cite": "Resolution 2025-13, Section 1(c), page not numbered",
+   "amount": {
+    "from": 100000,
+    "above": false,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "4e334bfe",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "c7c24d5a37",
+   "about": "exempt",
+   "does": "exempts",
+   "name": "Exceptions",
+   "says": null,
+   "quote": "Notwithstanding the foregoing, the District may award an integrated project delivery contract pursuant to § 32-1-1801, et seq., C.R.S. upon (i) the determination of the Board that integrated project delivery represents a timely or cost-effective alternative for a project; (ii) publication of a request for qualifications and/or request for proposals; and (iii) compliance with Part 18 of Article 1, Title 32, C.R.S.",
+   "lead": null,
+   "cite": "Restated Bylaws, Section 15, page 20",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "4e334bfe",
+   "review": null,
+   "seen_on": "2026-12-25"
+  }
+ ],
+ "wanted": [
+  {
+   "kind": "manual",
+   "name": "Purchasing policy or manual",
+   "status": "read",
+   "url": "https://www.southmetro.org/files/9c3fb7ea8/11:17:25+Special+Meeting+Packet.pdf",
+   "why": null
+  },
+  {
+   "kind": "code",
+   "name": "The law that set it up, and its board's rules",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "signers",
+   "name": "Who can sign and approve, by amount",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "coop",
+   "name": "The vote or agreement to use each co-op",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "grants",
+   "name": "Rules for spending federal grants",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "card",
+   "name": "Purchasing card policy",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  }
+ ]
+}

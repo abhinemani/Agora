@@ -1,0 +1,167 @@
+{
+ "id": "gov_co_arapahoe-library-district",
+ "agency": "Arapahoe Libraries",
+ "state": "CO",
+ "entity": "special_district",
+ "read_on": "2026-12-25",
+ "docs": [
+  {
+   "id": "e83dd7fe",
+   "label": "Authorization of Expenditures policy",
+   "url": "https://arapahoelibraries.org/library-policies/authorization-of-expenditures/",
+   "file": null,
+   "sha": "",
+   "chars": 0,
+   "dated": "Revised May 2025",
+   "read_on": "2026-12-25",
+   "kind": "manual",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  }
+ ],
+ "rules": [
+  {
+   "id": "f429e612b7",
+   "about": "amount",
+   "does": "requires",
+   "name": "Formal bid",
+   "says": null,
+   "quote": "Procedures for competitive bidding are developed and implemented by management to ensure the selection of the best vendors, products and services for the Library District.",
+   "lead": null,
+   "cite": "Policy, page web page",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "e83dd7fe",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "dde916e4db",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "The Executive Director, or designee, is authorized to expend the approved Budget with the following limitations:",
+   "lead": null,
+   "cite": "Policy, page web page",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "e83dd7fe",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "afcae84169",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "Expenditures with a single vendor which exceed $100,000 (or 1% of the annual operating budget, whichever is lower)",
+   "lead": null,
+   "cite": "Policy, page web page",
+   "amount": {
+    "from": 100000,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "e83dd7fe",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "2aab92bdf9",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "Intergovernmental agreements (financial and non-financial) with the exception of: Financial IGAs with a total dollar value less than the Library District’s current Purchase Order (PO) threshold may follow the Library District’s standard financial and purchasing procedures and do not require separate Board approval",
+   "lead": null,
+   "cite": "Policy, page web page",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "e83dd7fe",
+   "review": null,
+   "seen_on": "2026-12-25"
+  }
+ ],
+ "wanted": [
+  {
+   "kind": "manual",
+   "name": "Purchasing policy or manual",
+   "status": "read",
+   "url": "https://arapahoelibraries.org/library-policies/authorization-of-expenditures/",
+   "why": null
+  },
+  {
+   "kind": "code",
+   "name": "The law that set it up, and its board's rules",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "signers",
+   "name": "Who can sign and approve, by amount",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "coop",
+   "name": "The vote or agreement to use each co-op",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "grants",
+   "name": "Rules for spending federal grants",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "card",
+   "name": "Purchasing card policy",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  }
+ ]
+}

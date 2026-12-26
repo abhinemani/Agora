@@ -1,0 +1,435 @@
+{
+ "id": "gov_co_douglas-county-school-district-re-1",
+ "agency": "Douglas County School District",
+ "state": "CO",
+ "entity": "school_district",
+ "read_on": "2026-12-25",
+ "docs": [
+  {
+   "id": "789267ad",
+   "label": "Board File DJ: District Purchasing (read with DJA Purchasing Authority and DJ-R Purchasing Procedures)",
+   "url": "https://douglaspublic.ic-board.com/attachments/5e382bbf-ed0d-4868-ab43-5065f5d05d7f.pdf",
+   "file": null,
+   "sha": "",
+   "chars": 0,
+   "dated": "DJ version read: revised August 20, 2019. The district's policy list shows a newer DJ dated January 24, 2023, which was not found. DJA revised September 4, 2019; DJ-R revised January 23, 2006.",
+   "read_on": "2026-12-25",
+   "kind": "signers",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  }
+ ],
+ "rules": [
+  {
+   "id": "06ab482540",
+   "about": "amount",
+   "does": "exempts",
+   "name": "No quotes",
+   "says": null,
+   "quote": "Small purchases up to $5,000 shall be made in a commercially prudent manner but do not require a competitive process.",
+   "lead": null,
+   "cite": "General Competitive purchasing, page 1",
+   "amount": {
+    "from": null,
+    "above": false,
+    "to": 5000,
+    "through": true
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "789267ad",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "71f45295df",
+   "about": "amount",
+   "does": "requires",
+   "name": "Quotes",
+   "says": null,
+   "quote": "$5,001 to $10,000 - Purchases in which the estimated total of goods or services falls within this range shall require one written quote.",
+   "lead": null,
+   "cite": "General Competitive purchasing, page 1",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "789267ad",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "ea5356997f",
+   "about": "amount",
+   "does": "requires",
+   "name": "Quotes",
+   "says": null,
+   "quote": "$10,001 to $50,000 - Purchases in which the estimated total of goods or services falls within this range shall require three written quotes.",
+   "lead": null,
+   "cite": "General Competitive purchasing, page 1",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "789267ad",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "c312cd4425",
+   "about": "amount",
+   "does": "requires",
+   "name": "Quotes",
+   "says": null,
+   "quote": "$10,001 to $100,000 - Purchases in which the estimated total of goods or services falls within this range shall require three written quotes.",
+   "lead": null,
+   "cite": "Construction/Operation and Maintenance purchasing, page 2",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "789267ad",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "44edeba1bc",
+   "about": "amount",
+   "does": "requires",
+   "name": "Formal bid",
+   "says": null,
+   "quote": "$50,001 to $500,000 - Purchases in which the estimated total cost of the goods or services falls within this range shall require a formal competitive process (RFQ or RFP).",
+   "lead": null,
+   "cite": "General Competitive purchasing, page 1",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "789267ad",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "6ed16dfc36",
+   "about": "amount",
+   "does": "requires",
+   "name": "Formal bid",
+   "says": null,
+   "quote": "$100,001 to $500,000 - Purchases in which the estimated total cost of the goods or services falls within this range shall require a formal competitive process (RFQ or RFP).",
+   "lead": null,
+   "cite": "Construction/Operation and Maintenance purchasing, page 2",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "789267ad",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "7d9d4069c2",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "$500,000 and greater - In addition to the formal competitive process (RFQ or RFP), the Board shall approve all single contractual purchase obligations of $500,000 or greater, and all purchases with an aggregated annual amount payable to a single vendor of $500,000 or greater.",
+   "lead": null,
+   "cite": "General Competitive purchasing, page 1",
+   "amount": {
+    "from": 500000,
+    "above": false,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "789267ad",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "0301a0f5fd",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "This delegation is limited to goods and service contracts, construction contracts, and professional services contracts up to five hundred thousand dollars ($500,000).",
+   "lead": null,
+   "cite": "DJA Purchasing Authority, page 1",
+   "amount": {
+    "from": 500000,
+    "above": false,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "789267ad",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "98d0f7dc32",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "All requests for payment, purchase requisitions and contracted agreements up to $500,000, must be approved by budget holders and the Director of Purchasing or designee.",
+   "lead": null,
+   "cite": "DJA Purchasing Authority, page 1",
+   "amount": {
+    "from": null,
+    "above": false,
+    "to": 500000,
+    "through": true
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "789267ad",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "eae7e99cb5",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "The Board shall specifically authorize all contract awards that exceed this delegated dollar threshold.",
+   "lead": null,
+   "cite": "DJA Purchasing Authority, page 1",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "789267ad",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "a0b1eb3c6d",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "If purchases are made in cooperation with federal, state, other local government units, other school districts or other approved cooperative purchasing organizations when it is in the best economic interest of the district as determined by the superintendent or designee.",
+   "lead": null,
+   "cite": "Sole source guideline 5, page 3",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "789267ad",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "f134225bc0",
+   "about": "exempt",
+   "does": "exempts",
+   "name": "Exceptions",
+   "says": null,
+   "quote": "Any deviation from competitive purchasing requirements must be authorized by the SSCM Director.",
+   "lead": null,
+   "cite": "Sole source, page 2",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "789267ad",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "db78cb7680",
+   "about": "exempt",
+   "does": "exempts",
+   "name": "Exceptions",
+   "says": null,
+   "quote": "In the case of an emergency requiring the immediate purchase of goods or services, the employee managing the emergency shall have the authority to authorize the purchase of necessary goods or services in the open market regardless of the amount of the expenditure.",
+   "lead": null,
+   "cite": "Emergency purchases, page 3",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "789267ad",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "caeb6346f7",
+   "about": "special",
+   "does": "adds",
+   "name": "Local preference",
+   "says": null,
+   "quote": "If two or more bidding firms are equal in price and other factors and one firm is located within the boundaries of the district, the local firm will receive the order.",
+   "lead": null,
+   "cite": "Award, page 3-4",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "789267ad",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "2405e1ef3f",
+   "about": "fit",
+   "does": "adds",
+   "name": "Federal money",
+   "says": null,
+   "quote": "In the event that construction or operation and maintenance purchases are made using Federal Funds the General Competitive Purchasing guideline ranges above will apply.",
+   "lead": null,
+   "cite": "Construction/Operation and Maintenance purchasing, page 2",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": true,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "789267ad",
+   "review": null,
+   "seen_on": "2026-12-25"
+  }
+ ],
+ "wanted": [
+  {
+   "kind": "code",
+   "name": "Board policy on purchasing",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "manual",
+   "name": "Purchasing policy or manual",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "signers",
+   "name": "Who can sign and approve, by amount",
+   "status": "read",
+   "url": "https://douglaspublic.ic-board.com/attachments/5e382bbf-ed0d-4868-ab43-5065f5d05d7f.pdf",
+   "why": null
+  },
+  {
+   "kind": "coop",
+   "name": "The vote or agreement to use each co-op",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "grants",
+   "name": "Rules for spending federal grants",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "card",
+   "name": "Purchasing card policy",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  }
+ ]
+}

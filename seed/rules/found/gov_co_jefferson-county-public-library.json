@@ -1,0 +1,366 @@
+{
+ "id": "gov_co_jefferson-county-public-library",
+ "agency": "Jefferson County Public Library",
+ "state": "CO",
+ "entity": "special_district",
+ "read_on": "2026-12-25",
+ "docs": [
+  {
+   "id": "b5db0f54",
+   "label": "JCPL Procurement Manual",
+   "url": "https://jeffcolibrary.org/wp-content/uploads/sites/46/2025/11/Procurement-Manual.pdf",
+   "file": null,
+   "sha": "",
+   "chars": 0,
+   "dated": "Revised August 2024 (posted November 2025)",
+   "read_on": "2026-12-25",
+   "kind": "manual",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  }
+ ],
+ "rules": [
+  {
+   "id": "826ad61697",
+   "about": "amount",
+   "does": "exempts",
+   "name": "No quotes",
+   "says": null,
+   "quote": "Competitive process discretionary. Informal documentation.",
+   "lead": null,
+   "cite": "Approvals, Dollar Limits and Requirements, page not numbered",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "b5db0f54",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "613e7a4242",
+   "about": "amount",
+   "does": "exempts",
+   "name": "No quotes",
+   "says": null,
+   "quote": "Up to $25,000",
+   "lead": null,
+   "cite": "Approvals, Dollar Limits and Requirements, page not numbered",
+   "amount": {
+    "from": null,
+    "above": false,
+    "to": 25000,
+    "through": true
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "b5db0f54",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "9120d088ee",
+   "about": "amount",
+   "does": "requires",
+   "name": "Quotes",
+   "says": null,
+   "quote": "Quotes from at least 3 suppliers; informal: such as emails from vendors with itemization.",
+   "lead": null,
+   "cite": "Approvals, Dollar Limits and Requirements ($25,000 to $99,999), page not numbered",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "b5db0f54",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "851fd8718e",
+   "about": "amount",
+   "does": "requires",
+   "name": "Formal bid",
+   "says": null,
+   "quote": "Procurement will lead a formal competitive solicitation, either RFP or RFQ",
+   "lead": null,
+   "cite": "Approvals, Dollar Limits and Requirements ($100,000 and above), page not numbered",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "b5db0f54",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "eca967f383",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "Contracts of $100,000 or more require JCPL Board of Trustees (BOT) approval.",
+   "lead": null,
+   "cite": "General Procurement Guidelines, X, page not numbered",
+   "amount": {
+    "from": 100000,
+    "above": false,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "b5db0f54",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "b532b1aa59",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "JCPL Board of Trustees is also responsible for approval of any contract in excess of $100,000.",
+   "lead": null,
+   "cite": "Procurement Policy, II, page not numbered",
+   "amount": {
+    "from": 100000,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "b5db0f54",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "6ad826a763",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "Entered requisitions/purchase orders over $50,000 will flow to the JCPL Executive Director",
+   "lead": null,
+   "cite": "General Procurement Guidelines/Procedures, I, page not numbered",
+   "amount": {
+    "from": 50000,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "b5db0f54",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "4459c3f73e",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "Cooperative Agreement: such as piggybacking County or State Contract.",
+   "lead": null,
+   "cite": "Purchasing Requirements, $25,000 to $100,000 and $100,000 and over, page not numbered",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "b5db0f54",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "84f5b9337c",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "Contracts and price agreements that have been awarded by the state are acceptable as satisfying bid and quotation requirements of JCPL.",
+   "lead": null,
+   "cite": "General Procurement Guidelines, V, page not numbered",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "b5db0f54",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "f04c4af5b0",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "JCPL may also participate in joint bidding and/or other cooperative purchasing ventures with other library organizations and government agencies if it is deemed in the best interests of JCPL, and on approval by Chief Strategy & Operating Officer.",
+   "lead": null,
+   "cite": "General Procurement Guidelines, V, page not numbered",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "b5db0f54",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "f54de48aa0",
+   "about": "exempt",
+   "does": "exempts",
+   "name": "Exceptions",
+   "says": null,
+   "quote": "All sole source purchases must have written justification and approval by the Chief Strategy & Operating Officer or her/his designee.",
+   "lead": null,
+   "cite": "General Procurement Guidelines, II, page not numbered",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "b5db0f54",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "ff43cdf076",
+   "about": "exempt",
+   "does": "exempts",
+   "name": "Exceptions",
+   "says": null,
+   "quote": "Emergency purchases are confined to a limited quantity of those supplies, services or construction items necessary to meet the emergency and not to meet long term requirements.",
+   "lead": null,
+   "cite": "General Procurement Guidelines, VI, page not numbered",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "b5db0f54",
+   "review": null,
+   "seen_on": "2026-12-25"
+  }
+ ],
+ "wanted": [
+  {
+   "kind": "manual",
+   "name": "Purchasing policy or manual",
+   "status": "read",
+   "url": "https://jeffcolibrary.org/wp-content/uploads/sites/46/2025/11/Procurement-Manual.pdf",
+   "why": null
+  },
+  {
+   "kind": "code",
+   "name": "The law that set it up, and its board's rules",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "signers",
+   "name": "Who can sign and approve, by amount",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "coop",
+   "name": "The vote or agreement to use each co-op",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "grants",
+   "name": "Rules for spending federal grants",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "card",
+   "name": "Purchasing card policy",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  }
+ ]
+}

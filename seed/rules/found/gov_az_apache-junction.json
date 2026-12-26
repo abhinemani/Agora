@@ -1,0 +1,384 @@
+{
+ "id": "gov_az_apache-junction",
+ "agency": "City of Apache Junction",
+ "state": "AZ",
+ "entity": "municipality",
+ "read_on": "2026-12-25",
+ "docs": [
+  {
+   "id": "80c58018",
+   "label": "Apache Junction City Code, Article 3-7: Procurement Procedure",
+   "url": "https://www.apachejunctionaz.gov/829/Procurement-Code",
+   "file": null,
+   "sha": "",
+   "chars": 0,
+   "dated": "Ord. 1462, passed 9-18-2018; section 3-7-19 added by Ord. 1522, passed 2-15-2022",
+   "read_on": "2026-12-25",
+   "kind": "manual",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  }
+ ],
+ "rules": [
+  {
+   "id": "a53c988656",
+   "about": "amount",
+   "does": "exempts",
+   "name": "No quotes",
+   "says": null,
+   "quote": "Purchases, leases, rentals and contracts for supplies, services, equipment, materials, professional services and the sale of personal property of an estimated value in the amount of less than $5,000, may be made directly by the City Manager or his or her designee without quotes.",
+   "lead": null,
+   "cite": "3-7-3, page web page",
+   "amount": {
+    "from": null,
+    "above": false,
+    "to": 5000,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "80c58018",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "fdab1ec7a7",
+   "about": "amount",
+   "does": "requires",
+   "name": "Quotes",
+   "says": null,
+   "quote": "Purchases, leases, rentals and contracts for supplies, services, equipment, materials, professional services and the sale of personal property of an estimated value of $5,000 but less than $10,000, may be made by the City Manager, or his or her designee, by soliciting at least 3 informal written quotes, and shall be awarded to the lowest responsive and responsible quote.",
+   "lead": null,
+   "cite": "3-7-4, page web page",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "80c58018",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "9956a97a54",
+   "about": "amount",
+   "does": "requires",
+   "name": "Quotes",
+   "says": null,
+   "quote": "Purchases, leases, rentals and contracts for supplies, services, equipment, materials, professional services and the sale of personal property of an estimated value of $10,000, but less than $50,000, may be made by the City Manager, or his or her designee, by soliciting at least 3 formal written quotes, and shall be awarded to the lowest responsive and responsible quote.",
+   "lead": null,
+   "cite": "3-7-5, page web page",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "80c58018",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "d0d63e343b",
+   "about": "amount",
+   "does": "requires",
+   "name": "Quotes",
+   "says": null,
+   "quote": "A hard copy, on official business letterhead and with the signature of the vendor, directed to city staff member.",
+   "lead": null,
+   "cite": "3-7-2, definition of formal written quote, page web page",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "80c58018",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "51a2e7b599",
+   "about": "amount",
+   "does": "requires",
+   "name": "Formal bid",
+   "says": null,
+   "quote": "An IFB/RFP/SOQ shall be published at least 10 calendar days before the date of opening the bids.",
+   "lead": null,
+   "cite": "3-7-6, page web page",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "80c58018",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "2c4068365f",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "Purchases, leases, rentals and contracts for supplies, services, equipment, materials, professional services and the sale of personal property of $50,000 or more in estimated value, shall be made by written contract, approved by the Mayor and City Council, pursuant to the following provisions:",
+   "lead": null,
+   "cite": "3-7-6, page web page",
+   "amount": {
+    "from": 50000,
+    "above": false,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "80c58018",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "4cf7d66528",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "The City Manager or his or her designee may authorize change orders to any contract if the amount does not exceed 10% of the cumulative amount of the contract.",
+   "lead": null,
+   "cite": "3-7-11, page web page",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "80c58018",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "dd27d5018a",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "When deemed to be in the best interest of the city, supplies, materials and equipment and services not otherwise exempted herein, may be purchased pursuant to specifications, solicitation or contracts issued by other local, state or federal governmental entities, or through the state bid procurement lists, or by quasi-governmental units, school districts or special districts which have used procurement procedures that are equal to or stricter than the provisions set forth herein.",
+   "lead": null,
+   "cite": "3-7-7(H), page web page",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "80c58018",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "fda720ebd0",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "The city may either participate in, sponsor, conduct or administer a cooperative purchasing agreement for the procurement of any materials, services or construction with one or more eligible procurement units in accordance with an agreement entered into between the participants, or within existing participatory language contained in agreements and intended for use by other municipal, county, state, educational and special district entities.",
+   "lead": null,
+   "cite": "3-7-17(B), page web page",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "80c58018",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "85f1892c04",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "PIGGYBACK PURCHASING is a form of intergovernmental, cooperative purchasing in which an entity will be extended the pricing and terms of a contract entered into by another entity.",
+   "lead": null,
+   "cite": "3-7-17(D), page web page",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "80c58018",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "dc918584ce",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "City of Apache Junction",
+   "lead": null,
+   "cite": "S.A.V.E. member agency list, as of September 25, 2026 (kept by the City of Mesa), page PDF",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "80c58018",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "f78c9be907",
+   "about": "exempt",
+   "does": "exempts",
+   "name": "Exceptions",
+   "says": null,
+   "quote": "The following services, materials, contracts, and incidents are exempt from this article.",
+   "lead": null,
+   "cite": "3-7-7, page web page",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "80c58018",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "c3816091ff",
+   "about": "exempt",
+   "does": "exempts",
+   "name": "Exceptions",
+   "says": null,
+   "quote": "constructed with the use of the city's regularly employed personnel or contractors in an amount up to and including $100,000, excluding materials and equipment previously acquired by bid.",
+   "lead": null,
+   "cite": "3-7-7(E)(1), page web page",
+   "amount": {
+    "from": 100000,
+    "above": false,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "80c58018",
+   "review": null,
+   "seen_on": "2026-12-25"
+  }
+ ],
+ "wanted": [
+  {
+   "kind": "manual",
+   "name": "Purchasing policy or manual",
+   "status": "read",
+   "url": "https://www.apachejunctionaz.gov/829/Procurement-Code",
+   "why": null
+  },
+  {
+   "kind": "code",
+   "name": "City code and charter on purchasing",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "signers",
+   "name": "Who can sign and approve, by amount",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "coop",
+   "name": "The vote or agreement to use each co-op",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "grants",
+   "name": "Rules for spending federal grants",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "card",
+   "name": "Purchasing card policy",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  }
+ ]
+}

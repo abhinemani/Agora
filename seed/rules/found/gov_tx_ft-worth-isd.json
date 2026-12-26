@@ -1,0 +1,587 @@
+{
+ "id": "gov_tx_ft-worth-isd",
+ "agency": "Fort Worth Independent School District",
+ "state": "TX",
+ "entity": "school_district",
+ "read_on": "2026-12-25",
+ "docs": [
+  {
+   "id": "6076a5dc",
+   "label": "Procurement Training for Administrators (with companion decks: Procurement & Grants Collaborative Training; Procurement Training for Secretaries)",
+   "url": "https://resources.finalsite.net/images/v1789579029/fwisdorg/mu8er0fss5csgexc89qx/POFirst_AdministratorTraining_9-14-2026_1.pdf",
+   "file": null,
+   "sha": "",
+   "chars": 0,
+   "dated": "September 15, 2026",
+   "read_on": "2026-12-25",
+   "kind": "grants",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  }
+ ],
+ "rules": [
+  {
+   "id": "dab7a923c3",
+   "about": "amount",
+   "does": "exempts",
+   "name": "No quotes",
+   "says": null,
+   "quote": "Micro-purchase threshold (MPT): $15,000 (federal-wide open market).",
+   "lead": null,
+   "cite": "Procurement & Grants Collaborative Training, slide 7, page 7",
+   "amount": {
+    "from": 15000,
+    "above": false,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "6076a5dc",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "fa0a92940b",
+   "about": "amount",
+   "does": "exempts",
+   "name": "No quotes",
+   "says": null,
+   "quote": "Below this, purchases can be made via micro-purchases without competitive bidding, provided the price is reasonable and documented.",
+   "lead": null,
+   "cite": "Procurement & Grants Collaborative Training, slide 7, page 7",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "6076a5dc",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "00a642db88",
+   "about": "amount",
+   "does": "requires",
+   "name": "Quotes",
+   "says": null,
+   "quote": "Request for Quote for Purchases less than $100,000.00",
+   "lead": null,
+   "cite": "Procurement Training for Administrators, slide 9, page 9",
+   "amount": {
+    "from": null,
+    "above": false,
+    "to": 100000,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "6076a5dc",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "6828bc1052",
+   "about": "amount",
+   "does": "requires",
+   "name": "Quotes",
+   "says": null,
+   "quote": "Purchases Under $100,000 must obtain at least a quote from one of those awarded vendors.",
+   "lead": null,
+   "cite": "Procurement & Grants Collaborative Training, slide 11, page 11",
+   "amount": {
+    "from": null,
+    "above": false,
+    "to": 100000,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "6076a5dc",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "80f4845fbf",
+   "about": "amount",
+   "does": "requires",
+   "name": "Quotes",
+   "says": null,
+   "quote": "Purchases Above $100,000 must obtain three (3) quotes from approved coop vendors in order to assure we are getting the best possible price and/or value.",
+   "lead": null,
+   "cite": "Procurement & Grants Collaborative Training, slide 11, page 11",
+   "amount": {
+    "from": 100000,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "6076a5dc",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "9317ceac38",
+   "about": "amount",
+   "does": "requires",
+   "name": "Formal bid",
+   "says": null,
+   "quote": "Except as provided by this subchapter, all school district contracts, except contracts for the purchase of produce or vehicle fuel, valued at $100,000 or more in the aggregate for each 12-month period shall be made by the method, of the following methods, that provides the best value for the district:",
+   "lead": null,
+   "cite": "Procurement Training for Administrators, slide 9, page 9",
+   "amount": {
+    "from": 100000,
+    "above": false,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "6076a5dc",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "e280b0d342",
+   "about": "amount",
+   "does": "requires",
+   "name": "Formal bid",
+   "says": null,
+   "quote": "Purchases Above $100,000 must be Solicited through the District's e-Bidding Platform (IonWave) in order to Facilitate and properly Document the process",
+   "lead": null,
+   "cite": "Procurement & Grants Collaborative Training, slide 11, page 11",
+   "amount": {
+    "from": 100000,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "6076a5dc",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "5786eca0d4",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "In accordance with Board Policy CH (Local), any purchase order or contract that exceeds the sum of $250,000 shall require Board approval before a purchase order is issued so that a transaction may take place.",
+   "lead": null,
+   "cite": "Procurement Training for Administrators, slide 22, page 22",
+   "amount": {
+    "from": 250000,
+    "above": false,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "6076a5dc",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "7244d9095f",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "If the expenditure exceeds $250,000, Board Ratification will be required.",
+   "lead": null,
+   "cite": "Procurement Training for Secretaries, slide 19, page 19",
+   "amount": {
+    "from": 250000,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "6076a5dc",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "6ac7c69cb7",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "Procurement Services Maintains a list of Approved Cooperatives for District Administrator to utilize for the Purpose of Obtaining Quotes for certain items from Vendors approved through those Cooperatives.",
+   "lead": null,
+   "cite": "Procurement & Grants Collaborative Training, slide 10, page 10",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "6076a5dc",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "5f7d7391c2",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "Simply holding a Cooperative Agreement does not automatically qualify a vendor as an Approved Vendor with FWISD for the purchase of Goods & Services.",
+   "lead": null,
+   "cite": "Procurement & Grants Collaborative Training, slide 10, page 10",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "6076a5dc",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "6965064ddd",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "Purchases using Federal and State Grant monies Must be Competed, even using the Cooperative method.",
+   "lead": null,
+   "cite": "Procurement & Grants Collaborative Training, slide 10, page 10",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "6076a5dc",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "8d84357ed9",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "In cases where the needed products or services are not available from a District awarded contract we will utilize cooperative agreements when possible.",
+   "lead": null,
+   "cite": "Procurement & Grants Collaborative Training, slide 11, page 11",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "6076a5dc",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "3436f29922",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "Any purchase $250,000 and over will be evaluated by Procurement Services to determine if best to utilize a Cooperative Agreement or issue an RFP.",
+   "lead": null,
+   "cite": "Procurement & Grants Collaborative Training, slide 11, page 11",
+   "amount": {
+    "from": 250000,
+    "above": false,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "6076a5dc",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "c910c74e16",
+   "about": "exempt",
+   "does": "exempts",
+   "name": "Exceptions",
+   "says": null,
+   "quote": "If the Department is requesting a Sole Source or Single Proposal purchase Award, a Documented Justification/Waiver for Single/Sole Source procurement will be required.",
+   "lead": null,
+   "cite": "Procurement & Grants Collaborative Training, slide 12, page 12",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "6076a5dc",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "116d3db72a",
+   "about": "exempt",
+   "does": "exempts",
+   "name": "Exceptions",
+   "says": null,
+   "quote": "Emergency Needs/Urgent Needs",
+   "lead": null,
+   "cite": "Procurement & Grants Collaborative Training, slide 12, page 12",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "6076a5dc",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "28c2d844b9",
+   "about": "exempt",
+   "does": "exempts",
+   "name": "Exceptions",
+   "says": null,
+   "quote": "Product Brand Required – Compatible with Existing Equipment",
+   "lead": null,
+   "cite": "Procurement & Grants Collaborative Training, slide 12, page 12",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "6076a5dc",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "33d60e8895",
+   "about": "fit",
+   "does": "adds",
+   "name": "Federal money",
+   "says": null,
+   "quote": "Simplified Acquisition Threshold (SAT): $350,000.",
+   "lead": null,
+   "cite": "Procurement & Grants Collaborative Training, slide 7, page 7",
+   "amount": {
+    "from": 350000,
+    "above": false,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": true,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "6076a5dc",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "fa4a6a4a49",
+   "about": "fit",
+   "does": "adds",
+   "name": "Federal money",
+   "says": null,
+   "quote": "Between MPT and SAT, purchases use small purchase procedures (informal, with competitive quotes).",
+   "lead": null,
+   "cite": "Procurement & Grants Collaborative Training, slide 7, page 7",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": true,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "6076a5dc",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "dc1a887cfe",
+   "about": "fit",
+   "does": "adds",
+   "name": "Federal money",
+   "says": null,
+   "quote": "Formal procurement methods (sealed bids or competitive proposals) apply at $150,000 for most federal awards",
+   "lead": null,
+   "cite": "Procurement & Grants Collaborative Training, slide 7, page 7",
+   "amount": {
+    "from": 150000,
+    "above": false,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": true,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "6076a5dc",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "3c33bfc778",
+   "about": "fit",
+   "does": "adds",
+   "name": "Federal money",
+   "says": null,
+   "quote": "To qualify for a District Purchase using Federal Funds (Grants), the Vendor and the Cooperative RFP Contract must be EDGAR Compliant",
+   "lead": null,
+   "cite": "Procurement & Grants Collaborative Training, slide 10, page 10",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": true,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "6076a5dc",
+   "review": null,
+   "seen_on": "2026-12-25"
+  }
+ ],
+ "wanted": [
+  {
+   "kind": "code",
+   "name": "Board policy on purchasing",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "manual",
+   "name": "Purchasing policy or manual",
+   "status": "found",
+   "url": "https://pol.tasb.org/PolicyOnline/PolicyDetails?key=1101&code=CH",
+   "why": "The policy host pol.tasb.org refused the page. A person can open and save it."
+  },
+  {
+   "kind": "signers",
+   "name": "Who can sign and approve, by amount",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "coop",
+   "name": "The vote or agreement to use each co-op",
+   "status": "found",
+   "url": "https://docs.google.com/spreadsheets/d/1YtbTEnGowrzquUeN5CGBvW9uUMfxppYj/edit?gid=1170203750#gid=1170203750",
+   "why": "Not opened: co-op list that the district page places in a staff-only section."
+  },
+  {
+   "kind": "grants",
+   "name": "Rules for spending federal grants",
+   "status": "read",
+   "url": "https://resources.finalsite.net/images/v1789579029/fwisdorg/mu8er0fss5csgexc89qx/POFirst_AdministratorTraining_9-14-2026_1.pdf",
+   "why": null
+  },
+  {
+   "kind": "card",
+   "name": "Purchasing card policy",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  }
+ ]
+}

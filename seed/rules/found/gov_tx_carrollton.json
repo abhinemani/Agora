@@ -1,0 +1,503 @@
+{
+ "id": "gov_tx_carrollton",
+ "agency": "City of Carrollton",
+ "state": "TX",
+ "entity": "municipality",
+ "read_on": "2026-12-25",
+ "docs": [
+  {
+   "id": "fb0d3686",
+   "label": "Purchasing Policy Manual, City of Carrollton",
+   "url": "https://cityofcarrollton.com/home/showpublisheddocument/37961/638513883946570000",
+   "file": null,
+   "sha": "",
+   "chars": 0,
+   "dated": "March 2024",
+   "read_on": "2026-12-25",
+   "kind": "manual",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  }
+ ],
+ "rules": [
+  {
+   "id": "6189a67df2",
+   "about": "amount",
+   "does": "exempts",
+   "name": "No quotes",
+   "says": null,
+   "quote": "Requisitions from $3,000 - $49,999: State law mandates that purchases in this range must have three vendor contacts, with two of them from HUB (Historically Underutilized Businesses) vendors if there are any in our counties.",
+   "lead": null,
+   "cite": "VI, Purchase Orders, page 10-16",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "fb0d3686",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "18b23471ec",
+   "about": "amount",
+   "does": "requires",
+   "name": "Quotes",
+   "says": null,
+   "quote": "Cities making expenditures of more than $3,000, but less than $50,000, must contact at least two (2) disadvantaged businesses (HUB vendors) on a rotating basis.",
+   "lead": null,
+   "cite": "IV, page 3-6",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "fb0d3686",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "af2cc31d9b",
+   "about": "amount",
+   "does": "requires",
+   "name": "Quotes",
+   "says": null,
+   "quote": "Informal process used for the purchase of goods or services not to exceed $50,000. [...] Award is made to the vendor providing the lowest bid or best value. Negotiations are not permitted.",
+   "lead": null,
+   "cite": "V, Informal Quote Requests, page 7-10",
+   "amount": {
+    "from": null,
+    "above": false,
+    "to": 50000,
+    "through": true
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "fb0d3686",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "7ec939e759",
+   "about": "amount",
+   "does": "requires",
+   "name": "Quotes",
+   "says": null,
+   "quote": "Also responsible for monitoring and approving all purchases over $3,000 to insure price competitiveness and state law compliance.",
+   "lead": null,
+   "cite": "II, page 1-2",
+   "amount": {
+    "from": 3000,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "fb0d3686",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "32695ee51c",
+   "about": "amount",
+   "does": "requires",
+   "name": "Formal bid",
+   "says": null,
+   "quote": "Cities must competitively bid out any goods or services with a cumulative total spend equal to or greater than $50,000.",
+   "lead": null,
+   "cite": "IV, page 3-6",
+   "amount": {
+    "from": 50000,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "fb0d3686",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "8cb5b9ed91",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "Coordinate with each department the process to obtain City Council approval for all single or cumulative purchases over $50,000.",
+   "lead": null,
+   "cite": "II, page 1-2",
+   "amount": {
+    "from": 50000,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "fb0d3686",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "4243ca6548",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "If an exempt process is used, and the total cost of services is greater than $50,000, Council approval is required to enter into a contract.",
+   "lead": null,
+   "cite": "IV, page 3-6",
+   "amount": {
+    "from": 50000,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "fb0d3686",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "0b4366ba57",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "Level 1 – Accounting Unit Supervisor: $0 - $5,000 [...] Level 2 – Accounting Unit Manager: $5,000.01 - $49,999.99 [...] Level 3 – Director: Greater than or equal to $50,000",
+   "lead": null,
+   "cite": "VI, Approval Workflow Thresholds, page 10-16",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "fb0d3686",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "85c543eab8",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "g. Cooperative Purchases: Supplies, equipment, or services utilizing an approved cooperative purchasing program which meets all applicable laws and regulations (see Section “TLGC 271: COOPERATIVE PURCHASES”).",
+   "lead": null,
+   "cite": "IV.2(g), page 5",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "fb0d3686",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "70348223b4",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "Cooperative purchasing can occur through interlocal agreements, state contracts, piggybacking, and joint purchases.",
+   "lead": null,
+   "cite": "IV.3, page 5",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "fb0d3686",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "3173cbcff4",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "Piggybacking occurs when one governmental agency purchases for itself and for others as a convenience to the others. Both governmental agencies should protect themselves by establishing an agreement in writing, even when the arrangement is informal.",
+   "lead": null,
+   "cite": "IV.3(c), page 6",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "fb0d3686",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "06a95aabfc",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "Purchasing will help locate cooperative options upon request, but the requesting department is responsible for verifying that a current cooperative remains available for use throughout the life of the purchase. The department is also responsible for verifying that any resulting purchase orders and invoices reflect the pricing and terms contained in the referenced cooperative and, in the case of negotiable cooperatives such as State of Texas DIR, the vendor, pricing, scope must be detailed prior to issuance of the Purchase order.",
+   "lead": null,
+   "cite": "IV.3, page 6",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "fb0d3686",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "a270c0e6d0",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "These programs include term contracts, Texas Multiple Award Schedule (TXMAS) purchases, and Department of Information Resources.",
+   "lead": null,
+   "cite": "IV.2(i), page 5",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "fb0d3686",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "af6b1b765e",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "The City of Carrollton currently contracts City furniture purchases with Collin County College through the Collin County Governmental Purchaser's Forum (CCGPF).",
+   "lead": null,
+   "cite": "Council file 6910, Oct 22, 2024, page web page",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "fb0d3686",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "4bd012d526",
+   "about": "exempt",
+   "does": "exempts",
+   "name": "Exceptions",
+   "says": null,
+   "quote": "Direct exemptions from the competitive bidding requirements as identified in the Texas Local Government Code Section 252.022, as amended, include but are not limited to: a. Emergency Purchases: [...] b. Personal Services: [...] c. Professional Services: [...] d. Planning Services: [...] e. Sole Source Purchases: [...] f. Library Purchases: [...] j. Personal Property: Property sold a) at an auction by a state licensed auctioneer; [...] k. Retail Sale: Goods purchased for subsequent retail sale by the City. l. Advertising: Advertisements, other than legal notices.",
+   "lead": null,
+   "cite": "IV.2, page 4-5",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "fb0d3686",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "88a9329c92",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "The purchase must be approved before placing an order and all sole source purchases over $50,000 must be approved by City Council prior to a requisition being prepared.",
+   "lead": null,
+   "cite": "V, Sole Source Purchases, page 7-10",
+   "amount": {
+    "from": 50000,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "fb0d3686",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "685cc6a1b3",
+   "about": "special",
+   "does": "adds",
+   "name": "Local preference",
+   "says": null,
+   "quote": "Therefore, it is the policy of the City to encourage the use of local and/or minority vendors whenever possible.",
+   "lead": null,
+   "cite": "VIII(c), page 19",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "fb0d3686",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "2f319066db",
+   "about": "fit",
+   "does": "adds",
+   "name": "Federal money",
+   "says": null,
+   "quote": "Program managers are required to follow State and local procurement guidelines when making purchases with grant funds. When a purchase is made with grant funds, the Program Manager must review the Excluded Parties Listing Service (EPLS) prior to the purchase to ensure that the vendor has not been suspended or debarred from Federal awards",
+   "lead": null,
+   "cite": "X, page 20",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": true,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "fb0d3686",
+   "review": null,
+   "seen_on": "2026-12-25"
+  }
+ ],
+ "wanted": [
+  {
+   "kind": "manual",
+   "name": "Purchasing policy or manual",
+   "status": "read",
+   "url": "https://cityofcarrollton.com/home/showpublisheddocument/37961/638513883946570000",
+   "why": null
+  },
+  {
+   "kind": "code",
+   "name": "City code and charter on purchasing",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "signers",
+   "name": "Who can sign and approve, by amount",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "coop",
+   "name": "The vote or agreement to use each co-op",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "grants",
+   "name": "Rules for spending federal grants",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "card",
+   "name": "Purchasing card policy",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "page:e3aafcca",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://www.cityofcarrollton.com/departments/departments-a-f/finance/purchasing/purchasing-policies",
+   "why": "Site returned an error; open by hand to check for a newer manual"
+  }
+ ]
+}

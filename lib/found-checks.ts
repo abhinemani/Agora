@@ -8,7 +8,7 @@ import { flat } from "./quote-text";
 import type { PolicyRule } from "./types";
 
 export type Standing = NonNullable<FoundDoc["standing"]>;
-const ABOUT_IT = /\b(audit|briefing|presentation|memo|memorandum|accountability report|monthly report|study|staff report)\b/i;
+const ABOUT_IT = /\b(audit|briefing|presentation|memo|memorandum|accountability report|report|study|staff report)\b/i;
 
 /** Whether a document is a draft, or describes the rules without being one of them. Null when it is the rule itself. */
 export function standingOf(label: string, text = ""): Standing | null {

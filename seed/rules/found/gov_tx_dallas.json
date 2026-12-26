@@ -33,7 +33,7 @@
    "chars": 11219,
    "dated": "Adopted October 8, 2025",
    "read_on": "2026-12-25",
-   "kind": "manual",
+   "kind": "code",
    "unturned": [],
    "dropped": 0,
    "unread_parts": 0,
@@ -49,7 +49,7 @@
    "chars": 0,
    "dated": "",
    "read_on": "2026-12-25",
-   "kind": "manual",
+   "kind": "other",
    "unturned": [],
    "dropped": 0,
    "unread_parts": 0,
@@ -70,7 +70,8 @@
    "dropped": 0,
    "unread_parts": 0,
    "by": "research",
-   "names": []
+   "names": [],
+   "standing": "describes"
   },
   {
    "id": "f4aee2e3",
@@ -81,7 +82,7 @@
    "chars": 20575,
    "dated": null,
    "read_on": "2026-12-26",
-   "kind": "manual",
+   "kind": "other",
    "unturned": [],
    "dropped": 0,
    "unread_parts": 0,
@@ -91,17 +92,19 @@
    "id": "1eeeda3f",
    "label": "Living Wage Policy, revised draft in the September 8, 2026 memo to the city council",
    "url": "https://dallascityhall.com/government/citymanager/Documents/FY25-26%20Memos/Combined%20Memos_09032026.pdf",
-   "file": null,
+   "file": "tx-dallas-council-memos-2026-09.pdf",
    "sha": "a77ae634a8d78202",
    "chars": 9110,
    "dated": null,
    "read_on": "2026-12-26",
-   "kind": "manual",
+   "kind": "other",
    "unturned": [],
    "dropped": 0,
    "unread_parts": 0,
    "standing": "draft",
-   "names": []
+   "names": [
+    "Administrative Directive 4-05"
+   ]
   },
   {
    "id": "2822025d",
@@ -2157,7 +2160,9 @@
    "way": "coop",
    "federal": false,
    "things": [],
-   "doubts": [],
+   "doubts": [
+    "The document describes this rule and isn't the rule itself, so it may be out of date."
+   ],
    "doc": "8c67d089",
    "review": null,
    "seen_on": "2026-12-25"
@@ -4398,9 +4403,9 @@
   {
    "kind": "manual",
    "name": "Purchasing policy or manual",
-   "status": "read",
-   "url": "https://files.amlegal.com/pdffiles/Dallas/33255.pdf",
-   "why": null
+   "status": "unsearched",
+   "url": null,
+   "why": "Agora holds a paper about it, and not the document."
   },
   {
    "kind": "code",

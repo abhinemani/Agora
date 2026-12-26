@@ -15,9 +15,9 @@ import { execFileSync } from "node:child_process";
 import { createHash } from "node:crypto";
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { basename, dirname, join } from "node:path";
-import { gatherDocs, kindOf, toSeek, wantedNow, type Gathered } from "../lib/agency-docs";
+import { gatherDocs, kindOf, sitesOf, toSeek, wantedNow, type Gathered } from "../lib/agency-docs";
 import { aiRecords } from "../lib/ai-log";
-import { getGovernment } from "../lib/directory";
+import { getGovernment, governmentDomains } from "../lib/directory";
 import { readBuffer } from "../lib/doc-fetch";
 import { namedIn, namedWanted, standingOf, withDoubts } from "../lib/found-checks";
 import { compare, foundPath, heldLines, mergeFound, type FoundDoc, type FoundFile, type FoundRule } from "../lib/found-rules";
@@ -30,8 +30,8 @@ const all = (name: string) => args.flatMap((a, i) => (a === `--${name}` ? [args[
 const has = (name: string) => args.includes(`--${name}`);
 /** Dollars for a million tokens on the model the reader uses (checked December 26, 2026). A cached read is a twentieth. */
 const PRICE = { input: 2, cache_write: 2.5, cache_read: 0.1, output: 10 };
-/** Measured on the Dallas County manual: about this much for each thousand characters, both looks included. */
 const shaOf = (text: string) => createHash("sha256").update(flat(text)).digest("hex").slice(0, 16);
+/** Measured on the Dallas County manual: about this much for each thousand characters, both looks included. */
 const PER_THOUSAND = 0.0047;
 /** The manual and the code first: they hold the amounts. */
 const ORDER = ["manual", "code", "signers", "coop", "grants", "card", "other"];
@@ -67,10 +67,11 @@ async function textOf(path: string): Promise<string> {
     if (!path) throw new Error(`No such file: ${file}`);
     sources.push({ kind, label, url: url || null, file: path.startsWith("seed/rules/source") ? basename(path) : null, text: await textOf(path) });
   }
-  if (has("find") && has("dry")) console.log("A search costs about $0.30, and each document it opens about $0.05 for ten pages.");
+  if (has("find") && has("dry")) console.log("A search costs about $0.65, and each document it opens about $0.05 for ten pages.");
   const path = foundPath(gov.id);
   const had = existsSync(path) ? (JSON.parse(readFileSync(path, "utf8")) as FoundFile) : null;
   const law = heldPolicy(who);
+  const sites = sitesOf([...governmentDomains(who), gov.domain, ...all("site")], [...(law?.rules ?? []).map((r) => r.source.url), law?.main.url, ...(had?.docs ?? []).map((d) => d.url)]);
   // What the rules on file say wasn't found may name a policy too.
   const listed = { label: "the list of what Agora couldn't find", url: null, names: namedIn((law?.missing ?? []).map((m) => `${m} (purchasing)`).join(" ")) };
   if (has("recheck")) {
@@ -78,7 +79,9 @@ async function textOf(path: string): Promise<string> {
     const docs: FoundDoc[] = [];
     for (const d of had.docs) {
       const text = d.file && existsSync(join("seed/rules/source", d.file)) ? await textOf(join("seed/rules/source", d.file)) : "";
-      docs.push({ ...d, standing: standingOf(d.label, text) ?? undefined, names: text ? namedIn(text) : (d.names ?? []) });
+      // An ordinance that research gave as an agency's main document is its code, and not the manual.
+      const kind = d.kind === "manual" && kindOf(gov.entity_type, d.label, null) === "code" ? "code" : d.kind;
+      docs.push({ ...d, kind, standing: standingOf(d.label, text) ?? undefined, names: text ? namedIn(text) : (d.names ?? []) });
     }
     const rules = had.rules.map((r) => withDoubts(r, docs.find((d) => d.id === r.doc) ?? {}, law));
     // A document that turned out not to be the rule leaves its place on the list open again.
@@ -89,11 +92,14 @@ async function textOf(path: string): Promise<string> {
     console.log(`${rules.filter((r) => r.doubts.length).length} of ${rules.length} rules carry a doubt. Still to find: ${toSeek(gov.entity_type, out.wanted).map((k) => k.name).join("; ") || "nothing"}.`);
     return;
   }
+  if (has("find")) console.log(`Looking on ${sites.join(", ")}.`);
   if (has("find")) console.log(`Still to find for ${gov.name}: ${toSeek(gov.entity_type, had?.wanted).map((k) => k.name).join("; ") || "nothing"}.`);
   let gathered: Gathered | null = null;
   if (has("find") && !has("dry")) {
-    gathered = await gatherDocs(who, had?.wanted, had?.docs.flatMap((d) => (d.url && d.sha ? [d.url] : [])));
+    gathered = await gatherDocs(who, had?.wanted, had?.docs.flatMap((d) => (d.url && d.sha ? [d.url] : [])), sites);
     if (!gathered) throw new Error("The search didn't finish. Nothing was written.");
+    // The search is paid for, so what it opened elsewhere is named rather than lost.
+    for (const u of gathered.elsewhere) console.log(`Opened, and not read, because the site isn't known to be the agency's: ${u}  (add --site <host> if it is)`);
     const pages = join("seed/rules/found/pages", gov.id);
     mkdirSync(pages, { recursive: true });
     for (const p of gathered.pages) {

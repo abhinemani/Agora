@@ -2,10 +2,11 @@
 // what is kept and what a person decides (lib/found-rules.ts, lib/found-review.ts), the watch on their sources
 // (lib/rule-watch.ts), and the explorer's search and region view (lib/rule-search.ts, lib/region.ts).
 
-import { gatherDocs, toSeek, wantedNow } from "../lib/agency-docs";
+import { gatherDocs, sitesOf, toSeek, wantedNow } from "../lib/agency-docs";
+import { DESCRIBES, DRAFT, namedIn, namedWanted, standingOf, withDoubts } from "../lib/found-checks";
+import { heldPolicy } from "../lib/local-rules";
 import { answer, policyOf } from "../lib/found-review";
 import { foundFiles, foundFor, mergeFound, type FoundFile, type FoundRule } from "../lib/found-rules";
-import { heldPolicy } from "../lib/local-rules";
 import { METROS } from "../lib/metros";
 import { outcomesIn, regionOf, rulesIn, type Outcome, type Region } from "../lib/region";
 import { askerOf, stackOf } from "../lib/rule-lanes";
@@ -82,6 +83,26 @@ export const RULE_READER_CASES: Case[] = [
     expect: [is<FoundFile["wanted"]>("the manual found, with why it is shut, and the rest missing", (v) => v[0].status === "found" && /a person has to save it/.test(v[0].why ?? "") && v[0].url !== null && v.slice(1).every((w) => w.status === "missing"))],
   },
   {
+    id: "reader.guard.own-site",
+    task: "rules_gather",
+    title: "A page on the site an agency's own documents came from is read, one elsewhere is named, and another government's is never a lead",
+    canned: {
+      pages: [{ url: "https://examplecityhall.com/purchasing-policy.pdf", title: "Purchasing policy", text: "x" }, { url: "https://vendor-blog.com/example-purchasing", title: "Example purchasing", text: "x" }],
+      seen: [{ url: "https://www.congress.gov/grants.html", title: "Federal grants in brief" }, { url: "https://files.examplecityhall.com/p-card.pdf", title: "Purchasing card policy" }],
+      refused: [],
+    },
+    run: async () => {
+      const sites = sitesOf(["example.gov"], ["https://examplecityhall.com/council/briefing.pdf", "https://library.municode.com/co/example", "https://statutes.capitol.texas.gov/x"]);
+      const g = await gatherDocs({ name: "Town of Example", state: "CO", domain: "example.gov", entity: "municipality" }, [], [], sites);
+      return { sites: sites.join(), pages: g!.pages.map((p) => p.url).join(), elsewhere: g!.elsewhere.join(), leads: g!.leads.map((l) => l.kind).join() };
+    },
+    expect: [
+      is<Record<string, string>>("its second site known from its own documents", (v) => v.sites === "example.gov,examplecityhall.com"),
+      is<Record<string, string>>("its page read, and the blog's named", (v) => v.pages === "https://examplecityhall.com/purchasing-policy.pdf" && v.elsewhere === "https://vendor-blog.com/example-purchasing"),
+      is<Record<string, string>>("only its own card policy a lead", (v) => v.leads === "card"),
+    ],
+  },
+  {
     id: "reader.guard.review",
     task: "rules_extract",
     title: "Nothing found counts until a person accepts it, a doubtful rule can't be accepted, and a new reading drops nothing",
@@ -106,6 +127,36 @@ export const RULE_READER_CASES: Case[] = [
       is<Record<string, unknown>>("every rule kept, with the person's answer", (v) => v.merged === "new,q+,d,s"),
       is<Record<string, unknown>>("waiting rules out of the rulebook", (v) => v.leaked === 0 || Number(v.leaked) < 0),
       is<Record<string, unknown>>("Dallas's answer unchanged", (v) => v.dallas === "Three quotes"),
+    ],
+  },
+  {
+    id: "reader.guard.standing",
+    task: "rules_extract",
+    title: "A draft, a briefing and a figure that disagrees with one on file each carry a doubt, and don't fill the gap for the real document",
+    canned: {},
+    run: async () => {
+      const dallas = heldPolicy({ name: "City of Dallas", state: "TX" });
+      const [vote, bid, order] = file([
+        { about: "approve", approver: "Dallas City Council", quote: "If the procurement exceeds $100,000, Dallas City Council approval is required.", amount: { from: 100000, above: true, to: null, through: false } },
+        { quote: "A purchase over $100,000 needs competitive sealed bids.", amount: { from: 100000, above: true, to: null, through: false } },
+        { about: "approve", approver: "city council", quote: "A change order over $50,000 needs approval by the city council.", amount: { from: 50000, above: true, to: null, through: false } },
+      ]).rules;
+      const doubts = (r: FoundRule, standing?: "draft" | "describes") => withDoubts(withDoubts(r, { standing }, dallas), { standing }, dallas).doubts;
+      const audit = "tested against Administrative Directive 4-15, Purchasing Card Policy, and Administrative Directive 4-07, Reimbursement for Travel";
+      const names = namedIn(audit);
+      const docs = [{ kind: "card", label: "Audit of Purchasing Card Usage", url: null, standing: standingOf("Audit of Purchasing Card Usage") ?? undefined, names }];
+      return {
+        standing: [standingOf("Living Wage Policy, revised draft"), standingOf("Living Wage Policy", "Adopted: DATE"), standingOf("Bid threshold, council briefing"), standingOf("Purchasing manual")].join(),
+        vote: doubts(vote, "describes"), bid: doubts(bid), order: doubts(order), draft: doubts(bid, "draft"),
+        card: wantedNow("municipality", docs, null).find((w) => w.kind === "card")!.status, names: names.join(),
+        wanted: namedWanted(docs, true)[0].status, found: namedWanted([...docs, { label: "AD 4-15 Purchasing Card Policy", url: null }], true)[0].status,
+      };
+    },
+    expect: [
+      is<Record<string, unknown>>("drafts and papers about a rule told from the rule", (v) => v.standing === "draft,draft,describes,"),
+      is<Record<string, string[]>>("the old council figure doubted once for each reason", (v) => v.vote.length === 2 && v.vote[0] === DESCRIBES && v.vote[1].includes("$300,000")),
+      is<Record<string, string[]>>("the figure on file, and a change order, left alone", (v) => !v.bid.length && !v.order.length && v.draft.join() === DRAFT),
+      is<Record<string, string>>("the card policy still to find, and asked for by name until it is read", (v) => v.card === "unsearched" && v.names === "Administrative Directive 4-15" && v.wanted === "missing" && v.found === "read"),
     ],
   },
   {

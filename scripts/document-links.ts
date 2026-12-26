@@ -39,17 +39,19 @@ RESTS_ON.push(...readdirSync("lib").filter((f) => /^(local-rules|region|agency-c
 const inApp = new Set(RESTS_ON.flatMap((f) => [...readFileSync(f, "utf8").matchAll(/https?:\/\/[^\s"'`<>\\]+/g)].map((m) => keyOf(m[0]))));
 
 const files = readTable("research/received/files.csv");
+// Links found later, mostly the same document on another official site that lets programs read it.
+if (existsSync("research/found-links.csv")) files.push({ package: "found-later", file: "source-list.csv", kept_at: "research/found-links.csv" });
 const seen = new Set<string>();
 const rows = new Map<string, Cells & { from: string }>();
 const counts: Record<string, { links: number; saved: number }> = {};
 for (const f of files) {
   const name = basename(f.file);
-  const list = /^Source documents - all links.*\.json$/.test(name) ? "json" : /^(source|downloads)-list\.csv$/.test(name) ? "csv" : /Documents to download\.tsv$/.test(name) ? "tsv" : null;
+  const list = /^Source documents - all links.*\.json$/.test(name) ? "json" : /^(source|downloads)-list\.csv$|_documents\.csv$/.test(name) ? "csv" : /Documents to download\.tsv$/.test(name) ? "tsv" : null;
   if (!list || seen.has(f.kept_at)) continue;
   seen.add(f.kept_at);
   const entries: Cells[] =
     list === "json" ? (JSON.parse(readFileSync(f.kept_at, "utf8")) as Cells[])
-    : list === "csv" ? readTable(f.kept_at)
+    : list === "csv" ? readTable(f.kept_at).map((e) => (e["direct link"] ? { ...e, link: e["direct link"], document: e["document title"], how_to_get_it: "" } : e))
     : readFileSync(f.kept_at, "utf8").split("\n").filter(Boolean).map((l) => l.split("\t")).map(([metro, document, link]) => ({ metro, document, link }));
   const from = `${f.package}/${name}`;
   counts[from] = { links: 0, saved: 0 };

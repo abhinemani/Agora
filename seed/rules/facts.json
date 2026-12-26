@@ -1176,6 +1176,12 @@
   },
   "txh-small": {
    "quotes": 0
+  },
+  "cos-small-1": {
+   "quotes": 0
+  },
+  "cos-small-2": {
+   "quotes": "some"
   }
  },
  "only": {
@@ -1540,6 +1546,18 @@
    "except": [
     "Texas State Technical College"
    ]
+  },
+  "Only food grown or processed in New York, or textiles from New York fiber": {
+   "purpose": true,
+   "more": true
+  },
+  "Only from a small business, or for recycled or remanufactured goods": {
+   "purpose": true,
+   "more": true
+  },
+  "Only from a certified minority, women or service-disabled veteran owned business": {
+   "purpose": true,
+   "more": true
   }
  }
 }

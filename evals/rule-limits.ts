@@ -98,7 +98,7 @@ export const RULE_LIMIT_CASES: Case[] = [
         illinois: head("IL"),
         ohio: head("OH"),
         dakota: head("ND"),
-        york: String(askersIn("NY").some((a) => a.entity === "state_agency")),
+        massachusetts: String(askersIn("MA").some((a) => a.entity === "state_agency")),
         lent: agencies.flatMap((a) => routesOf(a.state, null, "state_agency").filter((r) => !r.entity && /\b(city|county|local government)\b/i.test(r.covers)).map((r) => r.id)).join(),
         virginia: routesOf("VA", null, "state_agency").filter((r) => r.path === "small").map((r) => r.id).join(),
         mexico: String(routesOf("NM", null, "state_agency").some((r) => r.id === "nm-small-direct")),
@@ -106,11 +106,11 @@ export const RULE_LIMIT_CASES: Case[] = [
       };
     },
     expect: [
-      is<S>("an answer for the agencies of 40 states and Puerto Rico", (v) => v.states === "41"),
+      is<S>("an answer for the agencies of 42 states and Puerto Rico", (v) => v.states === "43"),
       is<S>("each state's own line", (v) => /no bid up to \$100,000/.test(v.illinois!) && /\$50,000/.test(v.ohio!) && /\$100,000/.test(v.dakota!)),
       is<S>("no city or county rule lent to one, and none of its rules lent to a city", (v) => v.lent === "" && v.city === "" && v.virginia === "vas-small,vas-informal"),
       is<S>("a law that names state agencies to reach them", (v) => v.mexico === "true"),
-      is<S>("no answer where nothing on their limits has been read", (v) => v.york === "false"),
+      is<S>("no answer where nothing on their limits has been read", (v) => v.massachusetts === "false"),
     ],
   },
   {
@@ -125,7 +125,7 @@ export const RULE_LIMIT_CASES: Case[] = [
       const LAUSD = gov("Los Angeles Unified School District", "CA", "school_district"), NEWARK = gov("Newark Public School District", "NJ", "school_district");
       const fits = (who: Who, id: string) => String(routesOf(who.state, null, who.entity).some((r) => r.id === id));
       return {
-        carolina: state("SC"), arizona: state("AZ"), florida: state("FL"), missouri: state("MO"), jersey: state("NJ"),
+        carolina: state("SC"), arizona: state("AZ"), florida: state("FL"), missouri: state("MO"), jersey: state("NJ"), colorado: state("CO"), york: state("NY"),
         thisYear: max("ca-sch-small", LAUSD, "2026-12-31"), nextYear: max("ca-sch-small", LAUSD, "2027-01-01"),
         newark: max("nj-sch-small-2", NEWARK, DAY),
         water: say("South Cheyenne Water and Sewer District", "WY", "special_district"),
@@ -136,6 +136,7 @@ export const RULE_LIMIT_CASES: Case[] = [
       is<S>("South Carolina's $10,000, $25,000 and $100,000", (v) => /Up to \$10,000: No state bid/.test(v.carolina!) && /up to \$25,000: 3 quotes/.test(v.carolina!) && /Over \$100,000: A formal bid/.test(v.carolina!)),
       is<S>("Arizona's $100,000 with competition below it, and Florida's $35,000", (v) => /Up to \$100,000: Quotes/.test(v.arizona!) && /Over \$35,000: A formal bid/.test(v.florida!)),
       is<S>("Missouri's two steps and New Jersey's $304,000", (v) => /Up to \$10,000: No state bid/.test(v.missouri!) && /\$100,000 or more: A formal bid/.test(v.missouri!) && /Over \$304,000: A formal bid/.test(v.jersey!)),
+      is<S>("Colorado's $50,000 and $350,000, and New York's $150,000", (v) => /Up to \$50,000: No state bid/.test(v.colorado!) && /up to \$350,000: Quotes/i.test(v.colorado!) && /Over \$350,000: A formal bid/.test(v.colorado!) && /Over \$150,000: A formal bid/.test(v.york!)),
       is<S>("California's school limit to rise on January 1, 2027, and New Jersey's to be the current one", (v) => v.thisYear === "119100" && v.nextYear === "123500" && v.newark === "39000"),
       is<S>("a Wyoming water and sewer district's own $75,000", (v) => /\$75,000 or more: A formal bid/.test(v.water!)),
       is<S>("none of them lent to a city or a school", (v) => v.lent === "false,false,false,false"),
@@ -219,16 +220,16 @@ export const RULE_LIMIT_CASES: Case[] = [
       const why = (who: Who, item: string, total: number, id: string) => ["open", "if"].includes(fitOf(who, item, total, id)?.fit ?? "") ? "open" : "shut";
       return {
         ladder: ladder("az.school").rungs.map((r) => `${rungAmount(r)}: ${r.need}`).join("; "),
-        free: why(school, "library shelving", 9999, "az-sch-under10"),
-        ten: why(school, "library shelving", 10000, "az-sch-under10"),
+        free: why(school, "library shelving", 14999, "az-sch-under10"),
+        ten: why(school, "library shelving", 15000, "az-sch-under10"),
         works: why(water, "roof repair", 119999, "co-sd-works"),
         over: why(water, "roof repair", 120000, "co-sd-works"),
         city: String(Boolean(fitOf(MOBILE, "library shelving", 5000, "az-sch-under10"))),
       };
     },
     expect: [
-      is<S>("no quotes, then quotes, then a bid", (v) => v.ladder === "Under $10,000: none; From $10,000, up to $100,000: quotes; Over $100,000: formal"),
-      is<S>("the $10,000 line is under, not up to", (v) => v.free === "open" && v.ten === "shut"),
+      is<S>("no quotes, then quotes, then a bid", (v) => v.ladder === "Under $15,000: none; From $15,000, up to $100,000: quotes; Over $100,000: formal"),
+      is<S>("the $15,000 line is under, not up to", (v) => v.free === "open" && v.ten === "shut"),
       is<S>("a special district's building work is open below $120,000 only", (v) => v.works === "open" && v.over === "shut"),
       is<S>("and it reaches no other state", (v) => v.city === "false"),
     ],

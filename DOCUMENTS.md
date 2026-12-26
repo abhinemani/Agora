@@ -2,7 +2,7 @@
 
 The laws, codes, manuals, policies and contract papers Agora has collected, and the research done on them. Written by `npm run index:documents` from the README beside each set, so change those and run it again.
 
-**603 documents**, 512 of them read for a rule or a contract, and **221 research files**. **64 more** were saved from the research's links and [nobody has read them yet](#saved-and-not-read-yet).
+**605 documents**, 514 of them read for a rule or a contract, and **241 research files**. **63 more** were saved from the research's links and [nobody has read them yet](#saved-and-not-read-yet).
 
 What couldn't be stored, with its link and the reason, is under [Not kept here](seed/rules/source/README.md#not-kept-here).
 
@@ -14,7 +14,7 @@ What couldn't be stored, with its link and the reason, is under [Not kept here](
 | [Arizona](#arizona) | 35 | 30 | 9 |
 | [Arkansas](#arkansas) | 19 | 18 | 1 |
 | [California](#california) | 6 | 5 | 2 |
-| [Colorado](#colorado) | 52 | 49 | 8 |
+| [Colorado](#colorado) | 53 | 50 | 8 |
 | [Connecticut](#connecticut) | 6 | 3 | 0 |
 | [Delaware](#delaware) | 7 | 6 | 1 |
 | [District of Columbia](#district-of-columbia) | 4 | 1 | 0 |
@@ -41,7 +41,7 @@ What couldn't be stored, with its link and the reason, is under [Not kept here](
 | [New Hampshire](#new-hampshire) | 4 | 4 | 2 |
 | [New Jersey](#new-jersey) | 11 | 7 | 0 |
 | [New Mexico](#new-mexico) | 11 | 6 | 3 |
-| [New York](#new-york) | 6 | 2 | 0 |
+| [New York](#new-york) | 7 | 3 | 0 |
 | [North Carolina](#north-carolina) | 3 | 3 | 0 |
 | [North Dakota](#north-dakota) | 18 | 18 | 0 |
 | [Ohio](#ohio) | 18 | 18 | 0 |
@@ -78,6 +78,7 @@ What each file is, who made it and how far to trust it: [research/README.md](res
 - [document-links.csv](research/document-links.csv)
 - [download-results/2026-12-26-run-51904864811.csv](research/download-results/2026-12-26-run-51904864811.csv)
 - [download-results/2026-12-26-states-and-coops.csv](research/download-results/2026-12-26-states-and-coops.csv)
+- [found-links.csv](research/found-links.csv)
 - [handoff-2026-12-26/agencies.csv](research/handoff-2026-12-26/agencies.csv)
 - [handoff-2026-12-26/claude-code-to-do-list.md](research/handoff-2026-12-26/claude-code-to-do-list.md)
 - [handoff-2026-12-26/co-op-memberships.csv](research/handoff-2026-12-26/co-op-memberships.csv)
@@ -151,6 +152,23 @@ What each file is, who made it and how far to trust it: [research/README.md](res
 - [received/2026-12-25-batch-4/Source documents - all links.json](research/received/2026-12-25-batch-4/Source%20documents%20-%20all%20links.json)
 - [received/2026-12-25-batch-4/St. Louis - Buying Rules by Agency.json](research/received/2026-12-25-batch-4/St.%20Louis%20-%20Buying%20Rules%20by%20Agency.json)
 - [received/2026-12-25-batch-4/Virginia Beach-Norfolk - Buying Rules by Agency.json](research/received/2026-12-25-batch-4/Virginia%20Beach-Norfolk%20-%20Buying%20Rules%20by%20Agency.json)
+- [received/2026-12-25-batch-5-part-done/Birmingham - Buying Rules by Agency.json](research/received/2026-12-25-batch-5-part-done/Birmingham%20-%20Buying%20Rules%20by%20Agency.json)
+- [received/2026-12-25-batch-5-part-done/Fresno - Buying Rules by Agency.json](research/received/2026-12-25-batch-5-part-done/Fresno%20-%20Buying%20Rules%20by%20Agency.json)
+- [received/2026-12-25-batch-5-part-done/Grand Rapids - Buying Rules by Agency.json](research/received/2026-12-25-batch-5-part-done/Grand%20Rapids%20-%20Buying%20Rules%20by%20Agency.json)
+- [received/2026-12-25-batch-5-part-done/Greenville - Buying Rules by Agency.json](research/received/2026-12-25-batch-5-part-done/Greenville%20-%20Buying%20Rules%20by%20Agency.json)
+- [received/2026-12-25-batch-5-part-done/Hartford - Buying Rules by Agency.json](research/received/2026-12-25-batch-5-part-done/Hartford%20-%20Buying%20Rules%20by%20Agency.json)
+- [received/2026-12-25-batch-5-part-done/Looked for and not found.md](research/received/2026-12-25-batch-5-part-done/Looked%20for%20and%20not%20found.md)
+- [received/2026-12-25-batch-5-part-done/Louisville - Buying Rules by Agency.json](research/received/2026-12-25-batch-5-part-done/Louisville%20-%20Buying%20Rules%20by%20Agency.json)
+- [received/2026-12-25-batch-5-part-done/Memphis - Buying Rules by Agency.json](research/received/2026-12-25-batch-5-part-done/Memphis%20-%20Buying%20Rules%20by%20Agency.json)
+- [received/2026-12-25-batch-5-part-done/Omaha - Buying Rules by Agency.json](research/received/2026-12-25-batch-5-part-done/Omaha%20-%20Buying%20Rules%20by%20Agency.json)
+- [received/2026-12-25-batch-5-part-done/Read me first.md](research/received/2026-12-25-batch-5-part-done/Read%20me%20first.md)
+- [received/2026-12-25-batch-5-part-done/Richmond - Buying Rules by Agency.json](research/received/2026-12-25-batch-5-part-done/Richmond%20-%20Buying%20Rules%20by%20Agency.json)
+- [received/2026-12-25-batch-5-part-done/Rochester - Buying Rules by Agency.json](research/received/2026-12-25-batch-5-part-done/Rochester%20-%20Buying%20Rules%20by%20Agency.json)
+- [received/2026-12-25-batch-5-part-done/Salt Lake City - Buying Rules by Agency.json](research/received/2026-12-25-batch-5-part-done/Salt%20Lake%20City%20-%20Buying%20Rules%20by%20Agency.json)
+- [received/2026-12-25-batch-5-part-done/Source documents - all links.json](research/received/2026-12-25-batch-5-part-done/Source%20documents%20-%20all%20links.json)
+- [received/2026-12-25-batch-5-part-done/Tulsa - Buying Rules by Agency.json](research/received/2026-12-25-batch-5-part-done/Tulsa%20-%20Buying%20Rules%20by%20Agency.json)
+- [received/2026-12-25-chatgpt-texas-colorado-arizona/public_agency_purchasing_documents.csv](research/received/2026-12-25-chatgpt-texas-colorado-arizona/public_agency_purchasing_documents.csv)
+- [received/2026-12-25-chatgpt-texas-colorado-arizona/public_agency_purchasing_facts.csv](research/received/2026-12-25-chatgpt-texas-colorado-arizona/public_agency_purchasing_facts.csv)
 - [received/2026-12-25-coops-limits-contracts-v2/Agora rules handoff v2/Agencies.csv](research/received/2026-12-25-coops-limits-contracts-v2/Agora%20rules%20handoff%20v2/Agencies.csv)
 - [received/2026-12-25-coops-limits-contracts-v2/Agora rules handoff v2/Agency-to-agency sharing.csv](research/received/2026-12-25-coops-limits-contracts-v2/Agora%20rules%20handoff%20v2/Agency-to-agency%20sharing.csv)
 - [received/2026-12-25-coops-limits-contracts-v2/Agora rules handoff v2/Claude Code to-do list.md](research/received/2026-12-25-coops-limits-contracts-v2/Agora%20rules%20handoff%20v2/Claude%20Code%20to-do%20list.md)
@@ -283,7 +301,9 @@ What each file is, who made it and how far to trust it: [research/README.md](res
 - [received/2026-12-25-second-handoff/Read me first.md](research/received/2026-12-25-second-handoff/Read%20me%20first.md)
 - [received/2026-12-25-second-handoff/Source documents - all links.json](research/received/2026-12-25-second-handoff/Source%20documents%20-%20all%20links.json)
 - [received/2026-12-25-second-handoff/TXShare - Contracts.json](research/received/2026-12-25-second-handoff/TXShare%20-%20Contracts.json)
+- [received/2026-12-26-gemini-six-states/Gemini six state systems.md](research/received/2026-12-26-gemini-six-states/Gemini%20six%20state%20systems.md)
 - [received/files.csv](research/received/files.csv)
+- [received/metro-research-loose-files/2026-12-25-gemini-six-states.md](research/received/metro-research-loose-files/2026-12-25-gemini-six-states.md)
 - [received/metro-research-loose-files/denver-buying-rules-by-agency.json](research/received/metro-research-loose-files/denver-buying-rules-by-agency.json)
 - [received/metro-research-loose-files/phoenix-buying-rules-by-agency.json](research/received/metro-research-loose-files/phoenix-buying-rules-by-agency.json)
 - [save-by-hand.md](research/save-by-hand.md)
@@ -466,6 +486,7 @@ What each file is, who made it and how far to trust it: [research/README.md](res
 - [Colorado, Denver: Mile High Flood District, prequalified contractor information sheet](seed/rules/source/co-mile-high-flood-contractor-sheet.pdf) ([official source](https://www.mhfd.org/files/92bff9bfa/Prequalified+Contractor+Information+Sheet.pdf)). Not yet used by a rule
 - [Colorado, Denver: Regional Transportation District, Resolution 10 of 2022, who can approve purchases](seed/rules/source/co-rtd-resolution-10-2022.pdf) ([official source](https://cdn.rtd-denver.com/image/upload/v1727116932/2022-010_Amended_and_Restated_Delegation_of_Authority_and_Competative_Selection_kmwjh9.pdf))
 - [Colorado, Denver: South Metro Fire Rescue, special meeting packet with Resolution 2025-13 (November 17, 2025)](seed/rules/source/co-south-metro-fire-packet-2025-11-17.pdf) ([official source](https://www.southmetro.org/files/9c3fb7ea8/11:17:25+Special+Meeting+Packet.pdf))
+- [Colorado Procurement Code and Rules, the state's own combined copy (updated August 1, 2026)](seed/rules/source/co-state-procurement-code-and-rules-2026.pdf) ([official source](https://osc.colorado.gov/sites/osc/files/documents/Unofficial%20Code%20&%20Rules%20Updated%2008-01-2026.pdf))
 - [Colorado, Denver: West Metro Fire Protection District, 2027 proposed budget](seed/rules/source/co-west-metro-fire-proposed-budget-2027.pdf) ([official source](https://www.westmetrofire.org/files/22f573976/WMFR+2027+Proposed+Budget.pdf)). Not yet used by a rule
 - [The Word file from the code site that `denver-code-20-61-to-20-69.pdf` was made from](seed/rules/source/denver-code-20-61-to-20-69.docx) ([official source](https://library.municode.com/co/denver/codes/code_of_ordinances?nodeId=TITIIREMUCO_CH20FI_ARTIVCOPUCO_DIV2PU))
 
@@ -843,6 +864,7 @@ What each file is, who made it and how far to trust it: [research/README.md](res
 
 ## New York
 
+- [New York State Comptroller, Guide to Financial Operations, XI.2.A Thresholds (revised June 23, 2026)](seed/rules/source/ny-comptroller-guide-to-financial-operations-xi-2-a-thresholds-2026.pdf) ([official source](https://www.osc.ny.gov/state-agencies/gfo/chapter-xi/xi2a-thresholds))
 - [New York State Comptroller, on the piggybacking law](seed/rules/source/ny-comptroller-piggybacking.pdf) ([official source](https://www.osc.ny.gov/localgov/pubs/piggybackinglaw.pdf))
 - [New York: Office of General Services, New York State Procurement Guidelines (2025)](seed/rules/source/ny-general-services-new-york-state-procurement-guidelines-2025.pdf) ([official source](https://ogs.ny.gov/system/files/documents/2025/01/february-2025-nys-procurement-guidelines.pdf)). Not yet used by a rule
 - [New York: State Comptroller, Professional Service Procurement guide (no date seen)](seed/rules/source/ny-state-comptroller-professional-service-procurement-guide.pdf) ([official source](https://www.osc.ny.gov/files/local-government/publications/pdf/professional-service-procurement.pdf)). Not yet used by a rule
@@ -1271,10 +1293,6 @@ Documents and web pages the research links to, kept as they were on the day. No 
 ### California
 
 - [California Department of Education: School Bidding Quick Reference](research/documents/california/california-department-of-education-school-bidding-quick-reference.html) ([where it came from](https://www.cde.ca.gov/ls/fa/biddingquickref.asp))
-
-### Colorado
-
-- [State Purchasing and Contracts Office: Colorado Procurement Code and Rules combined, unofficial copy updated August 2026](research/documents/colorado/state-purchasing-and-contracts-office-colorado-procurement-code-and-rules-combined-unofficial-copy-updated-a.pdf) ([where it came from](https://osc.colorado.gov/sites/osc/files/documents/Unofficial%20Code%20&%20Rules%20Updated%2008-01-2026.pdf))
 
 ### Connecticut
 

@@ -49,7 +49,10 @@ None of this is legal advice, and nothing on the site reads these files. A findi
 | `2026-12-25-everything-saved` | The same eight metros with Excel copies, one file for each of the 50 states, an earlier TXShare file, and the raw research |
 | `2026-12-25-batch-2`, `2026-12-25-batch-3`, `2026-12-25-batch-4` | The core agencies of 12 more metros each, with their document links |
 | `2026-12-25-coops-limits-contracts-v2` | The second version of the Dallas-Fort Worth handoff, with Denver and Phoenix added: memberships, dollar limits, contracts and sharing |
-| `metro-research-loose-files` | The first three metros, as first sent |
+| `2026-12-25-chatgpt-texas-colorado-arizona` | Answers from another assistant on 24 local agencies: facts and documents. Leads until each quotation is found in its document |
+| `2026-12-25-batch-5-part-done` | 12 more metros, unfinished. Finished versions replace it for loading; this one is kept as it came |
+| `2026-12-26-gemini-six-states` | Another assistant's answer on six states' own agencies, read from search results. Leads only: the rules Agora took came from the official sources |
+| `metro-research-loose-files` | The first three metros, as first sent, and a summary of six states' own agencies with no links, which is only leads |
 
 Many rows in the state files cite Agora's own pages, so they aren't a second source. Quotations came through a page reader that can shorten text: check one in its document before relying on it.
 
@@ -62,6 +65,8 @@ To add a package: `npm run store:research -- <folder>`, look at any email addres
 `documents/`, by metro area or state. Copies of the documents and web pages those links lead to, saved by `npm run fetch:documents` as they were on the day, without a page's scripts. Nobody has read them yet and no rule rests on them. One that a rule comes to rest on belongs in `seed/rules/source/`.
 
 `download-results/` says what became of each link that was tried: where it is kept, or why it isn't. The `sort` column in `document-links.csv` tells a file from a web page, a site that only a person can save from, and a link that isn't a purchasing document; `rule` marks a link that something in the app already names.
+
+`found-links.csv` holds links found later, each with the document it stands in for: usually another official site that has it, or the nearest thing to it.
 
 `save-by-hand.md` is the list of what only a person can save, most useful first.
 

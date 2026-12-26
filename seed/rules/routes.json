@@ -10188,31 +10188,25 @@
    "entity": "school_district",
    "use": "rule",
    "path": "small",
-   "name": "School purchases under $10,000",
-   "covers": "A school district needs no quotes for a purchase under $10,000. It uses reasonable judgment.",
+   "name": "School purchases under $15,000",
+   "covers": "A school district needs no written quotes for a purchase under $15,000. The state’s quote guidelines start there.",
    "things": [],
    "min": null,
-   "max": 9999.99,
+   "max": 14999.99,
    "only": null,
    "conditions": [],
-   "limits": [
-    {
-     "text": "This doesn’t cover purchases from employees or board members, or with federal grant money.",
-     "quote": "Except for purchases from employees and governing board members and purchases using federal grant monies",
-     "cite": "VI-G-10"
-    }
-   ],
+   "limits": [],
    "approver": null,
    "papers": [],
-   "quote": "competitive purchasing is not required for purchases less than $10,000.",
-   "cite": "Uniform System of Financial Records, VI-G-10",
+   "quote": "For purchases costing at least $15,000 and less than $100,000, districts should obtain written price quotes from at least 3 vendors.",
+   "cite": "Uniform System of Financial Records, Procurement, page 6 (A.R.S. 15-271)",
    "source": {
-    "label": "Arizona Auditor General, Uniform System of Financial Records for Arizona School Districts",
-    "url": "https://www.azauditor.gov/sites/default/files/2026-06/USFR63025_0_0.pdf",
-    "dated": "Pages dated June 2019, in the 2026 edition"
+    "label": "Arizona Auditor General, Uniform System of Financial Records for school districts, issued June 30, 2026",
+    "url": "https://www.azauditor.gov/sites/default/files/2026-10/USFR_Issued_63026_0.pdf",
+    "dated": "June 30, 2026"
    },
    "how": "official",
-   "asks": "The district’s own policy can be stricter."
+   "asks": "The auditor’s questionnaire for the year that ended June 30, 2026 still tests at $10,000. The district’s own policy can be stricter."
   },
   {
    "id": "az-sch-quotes3",
@@ -10221,31 +10215,36 @@
    "entity": "school_district",
    "use": "rule",
    "path": "small",
-   "name": "School purchases from $10,000 to under $100,000",
+   "name": "School purchases from $15,000 to under $100,000",
    "covers": "A school district gets written quotes from at least three vendors.",
    "things": [],
-   "min": 10000,
+   "min": 15000,
    "max": 99999.99,
    "only": null,
    "conditions": [
     {
-     "text": "Keep each vendor’s name, the person asked and the price. If three quotes couldn’t be had, keep the reasons.",
-     "quote": "If three written quotes were requested but could not be obtained, districts should document the vendors contacted and their reasons for not providing quotes",
-     "cite": "VI-G-10"
+     "text": "Keep the quotes, and the name and contact details of every vendor asked, with the reason if one gave no quote.",
+     "quote": "Documents to support all vendors contacted, including the vendor name, person(s) contacted, email address or telephone number, and the specifications provided in the request for quotes",
+     "cite": "Uniform System of Financial Records, Procurement, page 6 (A.R.S. 15-271)"
+    },
+    {
+     "text": "Pick the one most advantageous to the district, and write down why if it isn’t the cheapest.",
+     "quote": "document the rationale for the determination if a vendor is selected based on factors other than the lowest price",
+     "cite": "Uniform System of Financial Records, Procurement, page 6 (A.R.S. 15-271)"
     }
    ],
    "limits": [],
    "approver": null,
    "papers": [],
-   "quote": "The district should obtain written quotes from at least three vendors for purchases costing at least $10,000, and less than $100,000.",
-   "cite": "Uniform System of Financial Records, VI-G-9",
+   "quote": "For purchases costing at least $15,000 and less than $100,000, districts should obtain written price quotes from at least 3 vendors.",
+   "cite": "Uniform System of Financial Records, Procurement, page 6 (A.R.S. 15-271)",
    "source": {
-    "label": "Arizona Auditor General, Uniform System of Financial Records for Arizona School Districts",
-    "url": "https://www.azauditor.gov/sites/default/files/2026-06/USFR63025_0_0.pdf",
-    "dated": "Pages dated June 2019, in the 2026 edition"
+    "label": "Arizona Auditor General, Uniform System of Financial Records for school districts, issued June 30, 2026",
+    "url": "https://www.azauditor.gov/sites/default/files/2026-10/USFR_Issued_63026_0.pdf",
+    "dated": "June 30, 2026"
    },
    "how": "official",
-   "asks": "The district’s own policy can be stricter."
+   "asks": "The auditor’s questionnaire for the year that ended June 30, 2026 still tests at $10,000. The district’s own policy can be stricter."
   },
   {
    "id": "az-sch-gsa",
@@ -22060,6 +22059,202 @@
    },
    "how": "official",
    "asks": null
+  },
+  {
+   "id": "cos-small-1",
+   "state": "CO",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "small",
+   "name": "State purchases up to $50,000",
+   "covers": "A Colorado state agency with delegated purchasing authority can buy goods or services up to $50,000 without competition. One without it can buy up to $5,000.",
+   "things": [],
+   "min": null,
+   "max": 50000,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Without delegated purchasing authority, the limit is $5,000.",
+     "quote": "A governmental body without delegated purchasing authority may purchase goods or services up to a limit of $5,000",
+     "cite": "Rule R-24-103-201-01(a)(i)"
+    },
+    {
+     "text": "The price has to be fair and reasonable.",
+     "quote": "Small purchases are subject to the requirement that prices paid be fair and reasonable",
+     "cite": "Rule R-24-103-201-02(a)"
+    },
+    {
+     "text": "If a mandatory state price agreement covers it, use that, unless the chief procurement officer agrees in writing.",
+     "quote": "Mandatory price agreements shall be used by all governmental bodies if and when the supplies or services are needed",
+     "cite": "Rule R-24-102-202-01(c)"
+    }
+   ],
+   "limits": [
+    {
+     "text": "Don’t divide a purchase to make it small.",
+     "quote": "Procurements shall not be artificially divided so as to constitute small purchases under this rule",
+     "cite": "Rule R-24-103-204"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "A governmental body with delegated purchasing authority may purchase goods or services up to$50,000",
+   "cite": "Rule R-24-103-201-01(a)(ii)",
+   "source": {
+    "label": "Colorado Procurement Code and Rules, the state’s own combined copy, updated August 1, 2026",
+    "url": "https://osc.colorado.gov/sites/osc/files/documents/Unofficial%20Code%20&%20Rules%20Updated%2008-01-2026.pdf",
+    "dated": "Rule change effective July 1, 2026"
+   },
+   "how": "official",
+   "asks": "Does your agency have delegated purchasing authority? Some state colleges and universities have chosen to follow their own rules."
+  },
+  {
+   "id": "cos-small-2",
+   "state": "CO",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "small",
+   "name": "State purchases over $50,000, up to $350,000",
+   "covers": "A Colorado state agency can use a documented quote: it posts the request on the state’s electronic system and picks the best acceptable answer.",
+   "things": [],
+   "min": 50000.01,
+   "max": 350000,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Post the request on the electronic procurement system for at least three business days in a row.",
+     "quote": "shall be published for at least three consecutive business days",
+     "cite": "Rule R-24-103-201-05(a)"
+    },
+    {
+     "text": "Write down why the answer chosen is the most advantageous. Price is the main consideration.",
+     "quote": "The basis for the selection must be documented",
+     "cite": "Rule R-24-103-204-01(c)"
+    },
+    {
+     "text": "For services, the procurement official checks that the price is fair and reasonable.",
+     "quote": "Procurement of services greater than $50,000 must be reviewed by the procurement official or his or her designee to determine if prices or rates are fair and reasonable",
+     "cite": "Rule R-24-103-201-02(c)"
+    },
+    {
+     "text": "If a mandatory state price agreement covers it, use that, unless the chief procurement officer agrees in writing.",
+     "quote": "Mandatory price agreements shall be used by all governmental bodies if and when the supplies or services are needed",
+     "cite": "Rule R-24-102-202-01(c)"
+    }
+   ],
+   "limits": [
+    {
+     "text": "Don’t divide a purchase to make it small.",
+     "quote": "Procurements shall not be artificially divided so as to constitute small purchases under this rule",
+     "cite": "Rule R-24-103-204"
+    },
+    {
+     "text": "Only a procurement official, or someone they name, runs the request.",
+     "quote": "Solicitations shall be conducted only by a procurement official or his or her designee",
+     "cite": "Rule R-24-103-201-04(c)"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "Goods and services up to $350,000 may be purchased using a documented quote process",
+   "cite": "Rule R-24-103-201-01(b)",
+   "source": {
+    "label": "Colorado Procurement Code and Rules, the state’s own combined copy, updated August 1, 2026",
+    "url": "https://osc.colorado.gov/sites/osc/files/documents/Unofficial%20Code%20&%20Rules%20Updated%2008-01-2026.pdf",
+    "dated": "Rule change effective July 1, 2026"
+   },
+   "how": "official",
+   "asks": "Some state colleges and universities have chosen to follow their own rules."
+  },
+  {
+   "id": "cos-sole",
+   "state": "CO",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "sole_source",
+   "name": "Only one supplier",
+   "covers": "A Colorado state agency can buy without competition when only one good or service meets the need and only one vendor can provide it.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "The procurement official writes down why there is only one source.",
+     "quote": "The procurement official or his or her designee shall make a written determination that a procurement is sole source, setting forth the reasons",
+     "cite": "Rule R-24-103-205(b)"
+    },
+    {
+     "text": "Where it applies, post a notice for at least three business days.",
+     "quote": "shall publish a notice of the sole source on an electronic procurement system for not less than three business days",
+     "cite": "Rule R-24-103-205(d)"
+    }
+   ],
+   "limits": [
+    {
+     "text": "A brand name alone isn’t enough.",
+     "quote": "A requirement for a particular proprietary item (i.e., a brand name specification) does not justify a sole source procurement if there is more than one potential bidder or offeror for that item",
+     "cite": "Rule R-24-103-205(a)"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "A sole source procurement is justified when there is only one good or service that can reasonably meet the need and there is only one vendor who can provide the good or service",
+   "cite": "Rule R-24-103-205(a)",
+   "source": {
+    "label": "Colorado Procurement Code and Rules, the state’s own combined copy, updated August 1, 2026",
+    "url": "https://osc.colorado.gov/sites/osc/files/documents/Unofficial%20Code%20&%20Rules%20Updated%2008-01-2026.pdf",
+    "dated": "Rule change effective July 1, 2026"
+   },
+   "how": "official",
+   "asks": "Some state colleges and universities have chosen to follow their own rules."
+  },
+  {
+   "id": "cos-emergency",
+   "state": "CO",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "emergency",
+   "name": "Emergency",
+   "covers": "A Colorado state agency can buy without the usual process when public health, welfare or safety is threatened and the need can’t wait.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Get as much competition as the time allows.",
+     "quote": "such emergency procurements shall be made with such competition as is practicable under the circumstances",
+     "cite": "C.R.S. 24-103-206"
+    },
+    {
+     "text": "Put the reason for the emergency and for the contractor in the file.",
+     "quote": "A written determination of the basis for the emergency and for the selection of the particular contractor shall be included in the contract file",
+     "cite": "C.R.S. 24-103-206"
+    }
+   ],
+   "limits": [
+    {
+     "text": "Buy only what the emergency needs.",
+     "quote": "in such quantities as are necessary to meet the emergency",
+     "cite": "Rule R-24-103-206-02"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "make or authorize others to make emergency procurements when there exists a threat to public health, welfare, or safety under emergency conditions",
+   "cite": "C.R.S. 24-103-206",
+   "source": {
+    "label": "Colorado Procurement Code and Rules, the state’s own combined copy, updated August 1, 2026",
+    "url": "https://osc.colorado.gov/sites/osc/files/documents/Unofficial%20Code%20&%20Rules%20Updated%2008-01-2026.pdf",
+    "dated": "Rule change effective July 1, 2026"
+   },
+   "how": "official",
+   "asks": "Some state colleges and universities have chosen to follow their own rules."
   },
   {
    "id": "ct-small",
@@ -55693,6 +55888,188 @@
    },
    "how": "official",
    "asks": null
+  },
+  {
+   "id": "nys-small",
+   "state": "NY",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "small",
+   "name": "State purchases up to $150,000",
+   "covers": "A New York state agency can buy commodities or services up to $150,000 without a formal competition.",
+   "things": [],
+   "min": null,
+   "max": 150000,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Look first at the state’s preferred sources: Corcraft, and the programs for people who are blind or disabled.",
+     "quote": "First: Preferred source offerings",
+     "cite": "NYS Procurement Guidelines, 2.3 (State Finance Law 163(3) and (4))",
+     "url": "https://ogs.ny.gov/system/files/documents/2025/01/february-2025-nys-procurement-guidelines.pdf"
+    },
+    {
+     "text": "Then use an OGS centralized contract if one meets the need. Agencies whose head the governor doesn’t appoint have a choice on services and technology.",
+     "quote": "State Finance Law requires that Agencies utilize OGS centralized contracts to purchase commodities, services, and technology that meet the Agency’s form, function, and utility requirements",
+     "cite": "NYS Procurement Guidelines, 2.3.2",
+     "url": "https://ogs.ny.gov/system/files/documents/2025/01/february-2025-nys-procurement-guidelines.pdf"
+    }
+   ],
+   "limits": [],
+   "approver": {
+    "text": "The State Comptroller, over $50,000",
+    "quote": "State Agency contracts over $50,000 (State Finance Law (SFL) § 112(2))",
+    "cite": "State Finance Law 112(2)"
+   },
+   "papers": [],
+   "quote": "State Agency purchases of commodities or services not exceeding $150,000 (SFL § 163(6))",
+   "cite": "State Finance Law 163(6), as the State Comptroller sets it out",
+   "source": {
+    "label": "New York State Comptroller, Guide to Financial Operations, XI.2.A Thresholds",
+    "url": "https://www.osc.ny.gov/state-agencies/gfo/chapter-xi/xi2a-thresholds",
+    "dated": "Revised June 23, 2026"
+   },
+   "how": "official",
+   "asks": "The state’s own Discretionary Purchasing Guidelines of August 2025 still say $50,000 where the Comptroller’s page of June 2026 says $150,000, so ask your finance office which your agency follows, and whether the purchase must be advertised in the Contract Reporter. SUNY and CUNY have rules of their own."
+  },
+  {
+   "id": "nys-small-food",
+   "state": "NY",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "small",
+   "name": "New York food and textiles up to $200,000",
+   "covers": "A New York state agency can buy food grown or processed in the state, or textiles from fiber grown there, up to $200,000 without a formal competition.",
+   "things": [],
+   "min": null,
+   "max": 200000,
+   "only": "Only food grown or processed in New York, or textiles from New York fiber",
+   "conditions": [
+    {
+     "text": "Look first at the state’s preferred sources: Corcraft, and the programs for people who are blind or disabled.",
+     "quote": "First: Preferred source offerings",
+     "cite": "NYS Procurement Guidelines, 2.3 (State Finance Law 163(3) and (4))",
+     "url": "https://ogs.ny.gov/system/files/documents/2025/01/february-2025-nys-procurement-guidelines.pdf"
+    },
+    {
+     "text": "Then use an OGS centralized contract if one meets the need. Agencies whose head the governor doesn’t appoint have a choice on services and technology.",
+     "quote": "State Finance Law requires that Agencies utilize OGS centralized contracts to purchase commodities, services, and technology that meet the Agency’s form, function, and utility requirements",
+     "cite": "NYS Procurement Guidelines, 2.3.2",
+     "url": "https://ogs.ny.gov/system/files/documents/2025/01/february-2025-nys-procurement-guidelines.pdf"
+    }
+   ],
+   "limits": [
+    {
+     "text": "The Comptroller has to approve a state agency’s contract over $50,000. Contracts the state’s Business Services Center handles have a $150,000 line.",
+     "quote": "State Agency contracts over $50,000 (State Finance Law (SFL) § 112(2))",
+     "cite": "State Finance Law 112(2)"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "For commodities that are food, including milk and milk products or animal or plant fiber products, that are grown, produced, harvested or processed in New York State or textile products manufactured from animal or plant fiber grown or produced predominantly in New York State: State Agencies (including OGS) Not exceeding $200,000",
+   "cite": "State Finance Law 163(6), as the State Comptroller sets it out",
+   "source": {
+    "label": "New York State Comptroller, Guide to Financial Operations, XI.2.A Thresholds",
+    "url": "https://www.osc.ny.gov/state-agencies/gfo/chapter-xi/xi2a-thresholds",
+    "dated": "Revised June 23, 2026"
+   },
+   "how": "official",
+   "asks": "The state’s own Discretionary Purchasing Guidelines of August 2025 still say $50,000 where the Comptroller’s page of June 2026 says $150,000, so ask your finance office which your agency follows, and whether the purchase must be advertised in the Contract Reporter. SUNY and CUNY have rules of their own."
+  },
+  {
+   "id": "nys-small-business",
+   "state": "NY",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "small",
+   "name": "From a small business, or recycled goods, up to $500,000",
+   "covers": "A New York state agency can buy from a small business, or buy recycled or remanufactured goods, up to $500,000 without a formal competition.",
+   "things": [],
+   "min": null,
+   "max": 500000,
+   "only": "Only from a small business, or for recycled or remanufactured goods",
+   "conditions": [
+    {
+     "text": "Look first at the state’s preferred sources: Corcraft, and the programs for people who are blind or disabled.",
+     "quote": "First: Preferred source offerings",
+     "cite": "NYS Procurement Guidelines, 2.3 (State Finance Law 163(3) and (4))",
+     "url": "https://ogs.ny.gov/system/files/documents/2025/01/february-2025-nys-procurement-guidelines.pdf"
+    },
+    {
+     "text": "Then use an OGS centralized contract if one meets the need. Agencies whose head the governor doesn’t appoint have a choice on services and technology.",
+     "quote": "State Finance Law requires that Agencies utilize OGS centralized contracts to purchase commodities, services, and technology that meet the Agency’s form, function, and utility requirements",
+     "cite": "NYS Procurement Guidelines, 2.3.2",
+     "url": "https://ogs.ny.gov/system/files/documents/2025/01/february-2025-nys-procurement-guidelines.pdf"
+    }
+   ],
+   "limits": [
+    {
+     "text": "The Comptroller has to approve a state agency’s contract over $50,000. Contracts the state’s Business Services Center handles have a $150,000 line.",
+     "quote": "State Agency contracts over $50,000 (State Finance Law (SFL) § 112(2))",
+     "cite": "State Finance Law 112(2)"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "Discretionary purchases of commodities or services from Small Business Concerns; purchases of Recycled or Remanufactured commodities or technology: State Agencies (including OGS) Not exceeding $500,000",
+   "cite": "State Finance Law 163(6), as the State Comptroller sets it out",
+   "source": {
+    "label": "New York State Comptroller, Guide to Financial Operations, XI.2.A Thresholds",
+    "url": "https://www.osc.ny.gov/state-agencies/gfo/chapter-xi/xi2a-thresholds",
+    "dated": "Revised June 23, 2026"
+   },
+   "how": "official",
+   "asks": "The state’s own Discretionary Purchasing Guidelines of August 2025 still say $50,000 where the Comptroller’s page of June 2026 says $150,000, so ask your finance office which your agency follows, and whether the purchase must be advertised in the Contract Reporter. SUNY and CUNY have rules of their own."
+  },
+  {
+   "id": "nys-small-mwbe",
+   "state": "NY",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "small",
+   "name": "From a certified minority, women or disabled-veteran owned business, up to $1,500,000",
+   "covers": "A New York state agency can buy from a certified minority or women-owned business, or a certified business owned by a service-disabled veteran, up to $1,500,000 without a formal competition.",
+   "things": [],
+   "min": null,
+   "max": 1500000,
+   "only": "Only from a certified minority, women or service-disabled veteran owned business",
+   "conditions": [
+    {
+     "text": "Look first at the state’s preferred sources: Corcraft, and the programs for people who are blind or disabled.",
+     "quote": "First: Preferred source offerings",
+     "cite": "NYS Procurement Guidelines, 2.3 (State Finance Law 163(3) and (4))",
+     "url": "https://ogs.ny.gov/system/files/documents/2025/01/february-2025-nys-procurement-guidelines.pdf"
+    },
+    {
+     "text": "Then use an OGS centralized contract if one meets the need. Agencies whose head the governor doesn’t appoint have a choice on services and technology.",
+     "quote": "State Finance Law requires that Agencies utilize OGS centralized contracts to purchase commodities, services, and technology that meet the Agency’s form, function, and utility requirements",
+     "cite": "NYS Procurement Guidelines, 2.3.2",
+     "url": "https://ogs.ny.gov/system/files/documents/2025/01/february-2025-nys-procurement-guidelines.pdf"
+    }
+   ],
+   "limits": [
+    {
+     "text": "The Comptroller has to approve a state agency’s contract over $50,000. Contracts the state’s Business Services Center handles have a $150,000 line.",
+     "quote": "State Agency contracts over $50,000 (State Finance Law (SFL) § 112(2))",
+     "cite": "State Finance Law 112(2)"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "certified Service-Disabled Veteran-Owned Businesses (SDVOBs): State Agencies (including OGS) Not exceeding $1,500,000",
+   "cite": "State Finance Law 163(6), as the State Comptroller sets it out",
+   "source": {
+    "label": "New York State Comptroller, Guide to Financial Operations, XI.2.A Thresholds",
+    "url": "https://www.osc.ny.gov/state-agencies/gfo/chapter-xi/xi2a-thresholds",
+    "dated": "Revised June 23, 2026"
+   },
+   "how": "official",
+   "asks": "The state’s own Discretionary Purchasing Guidelines of August 2025 still say $50,000 where the Comptroller’s page of June 2026 says $150,000, so ask your finance office which your agency follows, and whether the purchase must be advertised in the Contract Reporter. SUNY and CUNY have rules of their own."
   },
   {
    "id": "oh-county-small",

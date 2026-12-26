@@ -135,6 +135,8 @@ These were downloaded on December 25 and 26, 2026, from sites whose robots rules
 | `ar-preparing-for-audit-2025.pdf` | Arkansas Legislative Audit, Preparing for a Legislative Audit, December 2025 | https://arklegaudit.gov/docs/Prep_For_Audit.pdf |
 | `ar-school-finance-guide-2026-27.pdf` | Arkansas Department of Education, Tier 1 school finance guide, 2026-2027 | https://dese.ade.arkansas.gov/Files/Tier_I_Resource_Guide_for_2026-2027_FAS.pdf |
 | `aurora-purchasing-policy-2024.pdf` | City of Aurora, purchasing policy (BPM 2-08), January 31, 2024 | https://cdnsm5-hosted.civiclive.com/UserFiles/Servers/Server_1881137/File/Business%20Services/Purchasing%20Services/WCAG_BPM%202-08%20Purchasing%20Policy%20Effective%2001%2031%202024.pdf |
+| `co-state-procurement-code-and-rules-2026.pdf` | Colorado Procurement Code and Rules, the state's own combined copy (updated August 1, 2026) | https://osc.colorado.gov/sites/osc/files/documents/Unofficial%20Code%20&%20Rules%20Updated%2008-01-2026.pdf |
+| `ny-comptroller-guide-to-financial-operations-xi-2-a-thresholds-2026.pdf` | New York State Comptroller, Guide to Financial Operations, XI.2.A Thresholds (revised June 23, 2026) | https://www.osc.ny.gov/state-agencies/gfo/chapter-xi/xi2a-thresholds |
 | `az-ars-41-2535.pdf` | Arizona Revised Statutes § 41-2535 | https://www.azleg.gov/ars/41/02535.htm |
 | `ca-education-school-bid-threshold-letter-2026-12-03.pdf` | California Department of Education, school bid threshold letter, December 3, 2026 | https://www.cde.ca.gov/fg/ac/co/bidthreshold2026.asp |
 | `co-constitution-2024.pdf` | Colorado Constitution, 2024 edition | https://leg.colorado.gov/sites/default/files/images/olls/crs2024-title-00.pdf |

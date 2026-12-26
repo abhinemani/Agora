@@ -24,7 +24,8 @@
   "tx-formal-county": ["txk-small"],
   "tx-coop": ["tx-coop"],
   "co-coop": ["co-coop-local"],
-  "az-formal-county": ["azco-small"]
+  "az-formal-county": ["azco-small"],
+  "txx-construction": ["tx-construction"]
  },
  "differ": [
   {

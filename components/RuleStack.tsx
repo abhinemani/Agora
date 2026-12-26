@@ -4,7 +4,8 @@
 
 import Link from "next/link";
 import type { ReactNode } from "react";
-import { homeRuleLine, type Lane, type LaneId, type Need, type Span, type Stack } from "@/lib/rule-lanes";
+import { CONTRACT_CHECKS } from "@/lib/answers";
+import { addedTitle, homeRuleLine, isAdded, type Lane, type LaneId, type Need, type Span, type Stack } from "@/lib/rule-lanes";
 import type { RuleLine } from "@/lib/rule-map";
 import { stateRule } from "@/lib/state-rules";
 import type { CheckSource } from "@/lib/types";
@@ -19,7 +20,7 @@ const FILL: Record<Need, string> = { none: "bg-primary-lighter text-ink", quotes
 const LOW = 1_000, HIGH = 1_000_000;
 const x = (n: number) => Math.min(100, Math.max(0, (Math.log10(Math.max(n, 1) / LOW) / Math.log10(HIGH / LOW)) * 100));
 
-export function RuleStack({ stack, item, total, grant, coop, grantHref, coopHref }: { stack: Stack; item: string; total: number; grant: boolean; coop: boolean; grantHref: string; coopHref: string }) {
+export function RuleStack({ stack, item, total, grant, coop, grantHref, coopHref, viaHref }: { stack: Stack; item: string; total: number; grant: boolean; coop: boolean; grantHref: string; coopHref: string; /** The same purchase through one program, or through none in particular. */ viaHref: (id: string | null) => string }) {
   const { asker, verdict, map, lanes, decides, winner } = stack;
   const state = stateRule(asker.state)!.state;
   const home = homeRuleLine(asker, state);
@@ -59,6 +60,7 @@ export function RuleStack({ stack, item, total, grant, coop, grantHref, coopHref
       </section>
 
       <Takes stack={stack} coop={coop} />
+      {coop && <Shared stack={stack} viaHref={viaHref} />}
 
       {notes.length > 0 && (
         <details className="border border-base-light bg-white px-4 sm:px-5">
@@ -94,30 +96,13 @@ function LaneRow({ lane, total, decides }: { lane: Lane; total: number; decides:
           <span className="eyebrow block text-base-darker">{LEVEL[lane.id]}</span>
           <span className="block text-body-sm font-bold text-ink">{lane.name}</span>
         </h3>
-        {decides && <span className="shrink-0 bg-primary px-2 py-0.5 text-ui-4xs font-bold text-white">Decides</span>}
+        {decides && <span className="shrink-0 bg-primary px-2 py-0.5 text-ui-4xs font-bold text-white">Strictest</span>}
       </div>
       <Bar lane={lane} total={total} />
       <p className="max-w-[65ch] text-ui-xs leading-relaxed text-ink">{lane.why}</p>
       {lane.doubt && <p className="mt-1 max-w-[65ch] text-ui-2xs font-bold text-ink">Check this figure before relying on it.</p>}
       <Words source={lane.source} />
     </li>
-  );
-}
-
-/** The three lanes on their own, with no purchase marked: where each level of rules asks for more. */
-export function LaneBars({ lanes }: { lanes: Lane[] }) {
-  return (
-    <ol className="divide-y divide-base-lighter border border-base-light bg-white">
-      {lanes.map((l) => (
-        <li key={l.id} data-lane={l.id} className="px-4 pb-1 pt-4 sm:px-6">
-          <h3 className="text-body-sm font-bold text-ink">
-            <span className="eyebrow block text-base-darker">{LEVEL[l.id]}</span>
-            {l.name}
-          </h3>
-          <Bar lane={l} total={null} />
-        </li>
-      ))}
-    </ol>
   );
 }
 
@@ -160,20 +145,37 @@ const sayOf = (s: Span) => (s.from === 0 ? s.label : `${s.label} ${s.above ? "ab
 
 /** What has to happen, with whose rule asks for it: the part where the rules add up. */
 function Takes({ stack, coop }: { stack: Stack; coop: boolean }) {
-  const { map, decides, lines, asker } = stack;
+  const { map, decides, lines, asker, answer } = stack;
+  const barred = answer.word === "No";
   const known = map.approver_known;
-  const rows: { tags: string[]; title: string; text: ReactNode; source?: CheckSource | null }[] = [];
-  rows.push({ tags: coop ? ["Contract"] : decides.length ? decides.map((d) => LEVEL[d]) : asker.read ? ["Local"] : ["Typical"], title: stack.takes.title, text: stack.takes.text });
-  const more = (tag: string, ls: RuleLine[]) => ls.filter((l) => ADDS.test(l.id)).forEach((l) => rows.push({ tags: [tag], title: ADD_TITLE[l.id] ?? l.label, text: l.text, source: l.source }));
-  more("Local", lines.local.filter((l) => l.layer !== "approval"));
-  more("State", lines.state);
-  more("Contract", lines.contract);
-  more("Federal", lines.federal);
-  const sign = lines.local.find((l) => l.layer === "approval");
-  rows.push({ tags: ["Local"], title: known ? `${map.vote ? "A vote" : "Approval"}: ${map.approver}` : "Approval", text: known ? sign?.text : "Agora hasn't found who approves this amount. Purchasing can say.", source: known ? sign?.source : null });
+  const rows: { tags: string[]; title: string; text: ReactNode; source?: CheckSource | null; proof?: string | null }[] = [];
+  if (answer.guess) rows.push({ tags: ["Local"], title: "Ask whether quotes are needed", text: "Nothing Agora has read asks for quotes at this price. The agency's own rules might, and Agora hasn't read them." });
+  else if (!barred) rows.push({ tags: coop ? ["Contract"] : decides.length ? decides.map((d) => LEVEL[d]) : asker.read ? ["Local"] : ["Typical"], title: stack.takes.title, text: stack.takes.text });
+  const more = (tag: string, ls: RuleLine[]) => ls.filter(isAdded).forEach((l) => rows.push({ tags: [tag], title: addedTitle(l), text: l.text, source: l.source, proof: l.proof }));
+  if (barred) rows.push(...[...lines.state, ...lines.federal].filter((l) => l.status === "blocked").map((l) => ({ tags: [l.layer === "money" ? "Federal" : "State"], title: l.label, text: l.text, source: l.source })), ...answer.needs.map((n) => ({ tags: ["Instead"], title: "Another way", text: n })));
+  else {
+    more("Local", lines.local.filter((l) => l.layer !== "approval"));
+    more("State", lines.state);
+    more("Contract", lines.contract);
+    more("Federal", lines.federal);
+    const sign = lines.local.find((l) => l.layer === "approval");
+    rows.push({ tags: ["Local"], title: known ? `${map.vote ? "A vote" : "Approval"}: ${map.approver}` : "Approval", text: known ? sign?.text : "Agora hasn't found who approves this amount. Purchasing can say.", source: known ? sign?.source : null });
+  }
   return (
     <section data-how-takes>
-      <h2 className="font-heading text-heading-lg font-bold text-ink">Added together, this purchase takes</h2>
+      <h2 data-answer={answer.word} className="font-heading text-heading-lg font-bold text-ink">
+        {TITLE[answer.word]}
+      </h2>
+      {answer.missing.length > 0 && (
+        <ul data-missing className="mt-3 space-y-2 border-l-4 border-primary bg-white px-4 py-3 text-ui-xs leading-relaxed text-ink">
+          {answer.missing.map((m) => (
+            <li key={m.fact}>
+              <span className="font-bold">{m.fact}.</span> Ask {m.who}.
+            </li>
+          ))}
+        </ul>
+      )}
+      {answer.missing.length > 0 && <p className="mt-4 text-body-sm font-bold text-ink">What it takes either way</p>}
       <ol className="mt-3 divide-y divide-base-lighter border border-base-light bg-white">
         {rows.map((r, i) => (
           <li key={i} className="flex gap-3 px-4 py-4 sm:px-5">
@@ -190,6 +192,12 @@ function Takes({ stack, coop }: { stack: Stack; coop: boolean }) {
                 ))}
               </p>
               <p className="mt-1 max-w-[65ch] text-ui-xs leading-relaxed text-ink">{r.text}</p>
+              {r.proof && (
+                <p className="mt-1 max-w-[65ch] text-ui-xs leading-relaxed text-ink">
+                  <span className="font-bold">For the file: </span>
+                  {r.proof}.
+                </p>
+              )}
               {r.source && <Words source={r.source} />}
             </div>
           </li>
@@ -198,10 +206,78 @@ function Takes({ stack, coop }: { stack: Stack; coop: boolean }) {
     </section>
   );
 }
-/** The rule map's lines that add a step of their own. The others are the amounts, which the lanes already show. */
-const ADDS = /coop|contract-ask|money-clauses|thing-exempt|^(dc-pricing|tx-1295|az-cancel|az-everify|az-israel)$/;
-const ADD_TITLE: Record<string, string> = { "contract-ask": "Check the contract", "coop-unread": "Ask about co-ops" };
+const TITLE: Record<Stack["answer"]["word"], string> = { Yes: "Yes. This purchase takes", "Yes, if": "Yes, if these are done", No: "No, not this way", "Can't tell yet": "Can't tell yet" };
 
+/** Which law lets the agency use a contract somebody else bid, and what to check on the contract itself. */
+function Shared({ stack, viaHref }: { stack: Stack; viaHref: (id: string | null) => string }) {
+  const { laws, programs, program } = stack;
+  const fold = "border border-base-light bg-white px-4 sm:px-5";
+  const summary = "flex min-h-[52px] cursor-pointer items-center text-body-sm font-bold text-ink";
+  const pill = (on: boolean) => `inline-flex min-h-[44px] items-center border px-3 text-ui-2xs font-bold no-underline ${on ? "border-primary bg-primary text-white" : "border-base-light bg-white text-ink hover:border-primary"}`;
+  return (
+    <section data-shared className="space-y-2">
+      <h2 className="font-heading text-heading-lg font-bold text-ink">Whose contract is it?</h2>
+      {programs.length > 0 && (
+        <>
+          <p className="max-w-[62ch] text-body-sm text-base-darker">The law behind the contract decides which steps apply, and it differs by program.</p>
+          <details className={fold}>
+            <summary className={summary}>{program ? `Through ${program.name}. Pick another` : `Pick the program (${programs.length})`}</summary>
+            <ul className="flex flex-wrap gap-2 pb-4">
+              {programs.map((p) => (
+              <li key={p.id}>
+                <Link href={viaHref(p === program ? null : p.id)} scroll={false} data-via={p.id} aria-current={p === program || undefined} className={pill(p === program)}>
+                  {p.name}
+                </Link>
+              </li>
+            ))}
+            </ul>
+          </details>
+          {program?.note && <p className="max-w-[65ch] pb-2 text-ui-xs leading-relaxed text-ink">{program.note}</p>}
+        </>
+      )}
+      {(laws.length > 0 || program) && (
+        <details className={fold} open={Boolean(program)}>
+          <summary className={summary}>{program ? `The law behind ${program.name}` : `The laws that can allow it (${laws.filter((l) => l.fit !== "no").length})`}</summary>
+          {laws.length === 0 && <p className="pb-4 text-ui-xs text-ink">Agora hasn&apos;t found which law it rests on. Ask the program.</p>}
+          <ul className="divide-y divide-base-lighter">
+            {[...laws].sort((a, b) => FIT_RANK[a.fit] - FIT_RANK[b.fit]).map((l) => (
+              <li key={l.id} data-law={l.id} data-fit={l.fit} className="py-4 text-ui-xs leading-relaxed text-ink">
+                <p className="flex flex-wrap items-center gap-x-2 gap-y-1">
+                  <span className="text-body-sm font-bold">{l.name}</span>
+                  <span className="bg-base-lighter px-1.5 py-0.5 text-ui-4xs font-bold">{l.why}</span>
+                </p>
+                {l.fit !== "no" && (
+                  <>
+                    <p className="mt-1 max-w-[65ch]">
+                      {l.use}. <span className="font-bold">It needs:</span> {l.needs}.
+                    </p>
+                    <p className="mt-1 max-w-[65ch]">
+                      <span className="font-bold">It stands in for: </span>
+                      {l.satisfies}
+                    </p>
+                    {l.open && <p className="mt-1 max-w-[65ch] font-bold">{l.open}</p>}
+                    {l.source && <Words source={{ label: `${l.source.label}, ${l.cite}`, url: l.source.url, quote: l.quote }} />}
+                  </>
+                )}
+              </li>
+            ))}
+          </ul>
+        </details>
+      )}
+      <details data-contract-checks className={fold}>
+        <summary className={summary}>Eight things to check on the contract</summary>
+        <ol className="list-decimal space-y-1.5 pb-4 pl-5 text-ui-xs leading-relaxed text-ink">
+          {CONTRACT_CHECKS.map((c) => (
+            <li key={c}>{c}</li>
+          ))}
+        </ol>
+      </details>
+    </section>
+  );
+}
+const FIT_RANK = { yes: 0, check: 1, no: 2 };
+
+/** The rule map's lines that add a step of their own. The others are the amounts, which the lanes already show. */
 export function Words({ source }: { source: CheckSource | null }) {
   if (!source) return null;
   return (

@@ -1,0 +1,496 @@
+{
+ "about": "Rules that are not a way to buy, but change what a purchase needs: a step to add, a route that is barred, a rule about which law wins, or how to count the amount. `does` says which. `route`, `legal`, `kind`, `things`, `money` and `amount` say what sets a rule off, and a null narrows nothing. `fee` marks one written for a program that is paid a fee. `legal` holds the legal routes in shared-routes.json. `since` is the day it took effect, where the law gives one. A `lead` is something nobody has read, and is shown as one. scripts/import-routes.ts checks every quote against its file. Read by lib/extra-rules.ts.",
+ "read_on": "2026-12-26",
+ "rules": [
+  {
+   "id": "txx-hub",
+   "state": "TX",
+   "entity": [
+    "municipality"
+   ],
+   "does": "adds",
+   "name": "Contact two certified small businesses",
+   "text": "Over $3,000 and under $100,000, a Texas city contacts at least two historically underutilized businesses, taking turns through the state's list. A city is exempt when that list names none in its county.",
+   "quote": "A municipality, in making an expenditure of more than $3,000 but less than $100,000, shall contact at least two historically underutilized businesses on a rotating basis",
+   "cite": "Local Government Code 252.0215",
+   "source": {
+    "label": "Texas Local Government Code, chapter 252, as published by the state",
+    "url": "https://tcss.legis.texas.gov/resources/LG/htm/LG.252.htm",
+    "dated": "Read December 26, 2026",
+    "file": "tx-local-gov-code-252.pdf"
+   },
+   "status": "confirmed",
+   "amount": {
+    "from": 3000,
+    "above": true,
+    "to": 100000,
+    "through": false
+   },
+   "counts": "Each purchase",
+   "things": [],
+   "kind": null,
+   "route": null,
+   "legal": null,
+   "money": null,
+   "proof": "A note of which two were contacted, or that the list names none in the county",
+   "since": "2025-09-01",
+   "check": null,
+   "fee": false,
+   "shown": true
+  },
+  {
+   "id": "txx-cdbg",
+   "state": "TX",
+   "entity": [
+    "municipality"
+   ],
+   "does": "exempts",
+   "name": "Community development grants",
+   "text": "The city bidding chapter doesn't apply to federal or state grant money for a community development program under chapter 373, when things are bought by its request-for-proposal process. The contact with two certified small businesses still applies.",
+   "quote": "This chapter does not apply to the expenditure of municipal funds that are derived from an appropriation, loan, or grant received by a municipality from the federal or state government for conducting a community development program established under Chapter 373",
+   "cite": "Local Government Code 252.021(d)",
+   "source": {
+    "label": "Texas Local Government Code, chapter 252, as published by the state",
+    "url": "https://tcss.legis.texas.gov/resources/LG/htm/LG.252.htm",
+    "dated": "Read December 26, 2026",
+    "file": "tx-local-gov-code-252.pdf"
+   },
+   "status": "confirmed",
+   "amount": null,
+   "counts": null,
+   "things": [],
+   "kind": null,
+   "route": null,
+   "legal": null,
+   "money": "named",
+   "proof": "The grant agreement and the request-for-proposal file",
+   "since": null,
+   "check": null,
+   "fee": false,
+   "shown": false
+  },
+  {
+   "id": "txx-split",
+   "state": "TX",
+   "entity": [
+    "county"
+   ],
+   "does": "requires",
+   "name": "Split orders count as one",
+   "text": "Separate orders made to avoid bidding count as one purchase and one contract, when they come from the same supplier and the same county officer, department or institution. A department's own office supplies are left out.",
+   "quote": "all separate, sequential, or component purchases of items ordered or purchased, with the intent of avoiding the requirements of this subchapter, from the same supplier by the same county officer, department, or institution are treated as if they are part of a single purchase and of a single contract",
+   "cite": "Local Government Code 262.023(c)",
+   "source": {
+    "label": "Texas Local Government Code, chapter 262, as published by the state",
+    "url": "https://tcss.legis.texas.gov/resources/LG/htm/LG.262.htm",
+    "dated": "Read December 26, 2026",
+    "file": "tx-local-gov-code-262.pdf"
+   },
+   "status": "confirmed",
+   "amount": null,
+   "counts": "Every split order added together",
+   "things": [],
+   "kind": null,
+   "route": null,
+   "legal": null,
+   "money": null,
+   "proof": null,
+   "since": null,
+   "check": null,
+   "fee": false,
+   "shown": false
+  },
+  {
+   "id": "txx-school-prevails",
+   "state": "TX",
+   "entity": [
+    "school_district"
+   ],
+   "does": "conflict",
+   "name": "School buying law comes first",
+   "text": "Where they conflict, the school purchasing law beats any other purchasing law, except the law on historically underutilized businesses.",
+   "quote": "this subchapter prevails over any other law relating to the purchasing of goods and services except a law relating to contracting with historically underutilized businesses",
+   "cite": "Education Code 44.031(e)",
+   "source": {
+    "label": "Texas Education Code, chapter 44, as published by the state",
+    "url": "https://statutes.capitol.texas.gov/Docs/ED/htm/ED.44.htm",
+    "dated": "Read December 26, 2026",
+    "file": "tx-ed-code-44.pdf"
+   },
+   "status": "confirmed",
+   "amount": null,
+   "counts": null,
+   "things": [],
+   "kind": null,
+   "route": null,
+   "legal": null,
+   "money": null,
+   "proof": null,
+   "since": null,
+   "check": null,
+   "fee": false,
+   "shown": false
+  },
+  {
+   "id": "txx-school-fees",
+   "state": "TX",
+   "entity": [
+    "school_district"
+   ],
+   "does": "adds",
+   "name": "Report the co-op's fees",
+   "text": "For a co-op contract worth $25,000 or more, a school district writes down every fee under it, and reports them to the board in an open meeting once a year.",
+   "quote": "shall document a contract-related fee, including a management fee, paid by or to the district and the purpose of each fee under the contract",
+   "cite": "Education Code 44.0331(a)",
+   "source": {
+    "label": "Texas Education Code, chapter 44, as published by the state",
+    "url": "https://statutes.capitol.texas.gov/Docs/ED/htm/ED.44.htm",
+    "dated": "Read December 26, 2026",
+    "file": "tx-ed-code-44.pdf"
+   },
+   "status": "confirmed",
+   "amount": {
+    "from": 25000,
+    "above": false,
+    "to": null,
+    "through": false
+   },
+   "counts": "Each purchasing contract",
+   "things": [],
+   "kind": null,
+   "route": [
+    "coop"
+   ],
+   "legal": null,
+   "money": null,
+   "proof": "The fee record, and the yearly report to the board",
+   "since": "2021-09-01",
+   "check": null,
+   "fee": false,
+   "shown": true
+  },
+  {
+   "id": "txx-agreement",
+   "state": "TX",
+   "entity": null,
+   "does": "adds",
+   "name": "The agreement behind the contract",
+   "text": "Buying under an agreement with another government takes the approval of each side's governing body. The agreement says what each side does, and payment comes from current revenue. A city-owned electric utility can set its own steps for agreements up to $100,000.",
+   "quote": "be authorized by the governing body of each party to the contract",
+   "cite": "Government Code 791.011(d)",
+   "source": {
+    "label": "Texas Government Code, chapter 791, as published by the state",
+    "url": "https://tcss.legis.texas.gov/resources/GV/htm/GV.791.htm",
+    "dated": "Read December 26, 2026",
+    "file": "tx-gov-code-791.pdf"
+   },
+   "status": "confirmed",
+   "amount": null,
+   "counts": null,
+   "things": [],
+   "kind": null,
+   "route": [
+    "coop"
+   ],
+   "legal": [
+    "A",
+    "C"
+   ],
+   "money": null,
+   "proof": "The signed agreement, and the vote that approved it",
+   "since": null,
+   "check": null,
+   "fee": false,
+   "shown": true
+  },
+  {
+   "id": "txx-design",
+   "state": "TX",
+   "entity": null,
+   "does": "forbids",
+   "name": "No architects or engineers through a co-op",
+   "text": "An agreement with a purchasing co-op can't be used to buy engineering or architectural services. Choose the firm on its qualifications instead. Whether this also reaches a program joined only under Local Government Code chapter 271 is a question for a lawyer.",
+   "quote": "An interlocal contract between a governmental entity and a purchasing cooperative may not be used to purchase engineering or architectural services",
+   "cite": "Government Code 791.011(h)",
+   "source": {
+    "label": "Texas Government Code, chapter 791, as published by the state",
+    "url": "https://tcss.legis.texas.gov/resources/GV/htm/GV.791.htm",
+    "dated": "Read December 26, 2026",
+    "file": "tx-gov-code-791.pdf"
+   },
+   "status": "confirmed",
+   "amount": null,
+   "counts": null,
+   "things": [
+    "architects",
+    "engineers",
+    "architectural services",
+    "engineering services"
+   ],
+   "kind": null,
+   "route": [
+    "coop"
+   ],
+   "legal": [
+    "A",
+    "C"
+   ],
+   "money": null,
+   "proof": null,
+   "since": null,
+   "check": null,
+   "fee": false,
+   "shown": true
+  },
+  {
+   "id": "txx-construction",
+   "state": "TX",
+   "entity": null,
+   "does": "adds",
+   "name": "A certificate for building work",
+   "text": "Building work over $50,000 through a purchasing co-op needs a written certificate first: that the project needs no architect's or engineer's plans, or that the plans are done. The law means a group governments join as members, whose manager is paid fees by members or vendors. A plain agreement with another city, with no fee, may fall outside it.",
+   "quote": "may not enter into a contract to purchase construction-related goods or services through a purchasing cooperative under this chapter in an amount greater than $50,000 unless a person designated by the local government certifies in writing",
+   "cite": "Government Code 791.011(j)",
+   "source": {
+    "label": "Texas Government Code, chapter 791, as published by the state",
+    "url": "https://tcss.legis.texas.gov/resources/GV/htm/GV.791.htm",
+    "dated": "Read December 26, 2026",
+    "file": "tx-gov-code-791.pdf"
+   },
+   "status": "confirmed",
+   "amount": {
+    "from": 50000,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "counts": "Each contract",
+   "things": [],
+   "kind": "building",
+   "route": [
+    "coop"
+   ],
+   "legal": null,
+   "money": null,
+   "proof": "The signed certificate",
+   "since": null,
+   "check": null,
+   "fee": true,
+   "shown": true
+  },
+  {
+   "id": "txx-works",
+   "state": "TX",
+   "entity": null,
+   "does": "conflict",
+   "name": "Which law governs public works",
+   "text": "For a public works contract, chapter 2269 beats other laws. The law names exceptions, for historically underutilized businesses, some utilities, river authorities and water districts.",
+   "quote": "this chapter prevails over any other law relating to a public work contract",
+   "cite": "Government Code 2269.003(a)",
+   "source": {
+    "label": "Texas Government Code, chapter 2269, as published by the state",
+    "url": "https://tcss.legis.texas.gov/resources/GV/htm/GV.2269.htm",
+    "dated": "Read December 26, 2026",
+    "file": "tx-gov-code-2269.pdf"
+   },
+   "status": "confirmed",
+   "amount": null,
+   "counts": null,
+   "things": [],
+   "kind": "building",
+   "route": null,
+   "legal": null,
+   "money": null,
+   "proof": null,
+   "since": null,
+   "check": null,
+   "fee": false,
+   "shown": false
+  },
+  {
+   "id": "txx-dir-fee",
+   "state": "TX",
+   "entity": null,
+   "does": "adds",
+   "name": "The state technology department's fee",
+   "text": "The Department of Information Resources may charge a reasonable fee on what a local government buys through it.",
+   "quote": "The department may charge a reasonable administrative fee to a state agency, local government, or governmental entity of another state that purchases commodity items through the department",
+   "cite": "Government Code 2157.068(d)",
+   "source": {
+    "label": "Texas Government Code, chapter 2157, as published by the state",
+    "url": "https://statutes.capitol.texas.gov/Docs/GV/htm/GV.2157.htm",
+    "dated": "Read December 26, 2026",
+    "file": "tx-gov-code-2157.pdf"
+   },
+   "status": "confirmed",
+   "amount": null,
+   "counts": null,
+   "things": [],
+   "kind": null,
+   "route": null,
+   "legal": null,
+   "money": null,
+   "proof": null,
+   "since": null,
+   "check": null,
+   "fee": false,
+   "shown": false
+  },
+  {
+   "id": "fedx-procedures",
+   "state": null,
+   "entity": null,
+   "does": "adds",
+   "name": "The agency's own written procedures",
+   "text": "A grant asks the agency to keep written buying procedures and follow them. They have to fit state, local and tribal law as well as the federal rules, so none of the layers drops away.",
+   "quote": "These documented procurement procedures must be consistent with State, local, and tribal laws and regulations and the standards identified in",
+   "cite": "2 CFR 200.318(a)",
+   "source": {
+    "label": "2 CFR 200.318, 2025 edition",
+    "url": "https://www.ecfr.gov/current/title-2/part-200/section-200.318",
+    "dated": "Read December 26, 2026",
+    "file": "us-2-cfr-200-318-2025.xml"
+   },
+   "status": "confirmed",
+   "amount": null,
+   "counts": null,
+   "things": [],
+   "kind": null,
+   "route": null,
+   "legal": null,
+   "money": "federal",
+   "proof": "The agency's written purchasing procedures",
+   "since": null,
+   "check": null,
+   "fee": false,
+   "shown": true
+  },
+  {
+   "id": "fedx-shared",
+   "state": null,
+   "entity": null,
+   "does": "replaces",
+   "name": "Agreements between governments",
+   "text": "The federal rules encourage agreements between governments. A purchase made that way can meet the federal competition rules when the file shows how it was done.",
+   "quote": "Documented procurement actions of this type (using strategic sourcing, shared services, and other similar procurement arrangements) will meet the competition requirements of this part",
+   "cite": "2 CFR 200.318(e)",
+   "source": {
+    "label": "2 CFR 200.318, 2025 edition",
+    "url": "https://www.ecfr.gov/current/title-2/part-200/section-200.318",
+    "dated": "Read December 26, 2026",
+    "file": "us-2-cfr-200-318-2025.xml"
+   },
+   "status": "confirmed",
+   "amount": null,
+   "counts": null,
+   "things": [],
+   "kind": null,
+   "route": [
+    "coop"
+   ],
+   "legal": null,
+   "money": "federal",
+   "proof": "The contract's own bid file and federal terms",
+   "since": null,
+   "check": null,
+   "fee": false,
+   "shown": true
+  },
+  {
+   "id": "fedx-micro",
+   "state": null,
+   "entity": null,
+   "does": "requires",
+   "name": "A higher small-purchase limit, if certified",
+   "text": "An agency can certify its own federal small-purchase limit each year, up to $50,000, where state and local law allow it. It keeps the reasons on file.",
+   "quote": "may self-certify a threshold up to $50,000 on an annual basis and must maintain documentation",
+   "cite": "2 CFR 200.320(a)(1)(iv)",
+   "source": {
+    "label": "2 CFR 200.320, 2025 edition",
+    "url": "https://www.ecfr.gov/current/title-2/part-200/section-200.320",
+    "dated": "Read December 26, 2026",
+    "file": "us-2-cfr-200-320-2025.xml"
+   },
+   "status": "confirmed",
+   "amount": {
+    "from": null,
+    "above": false,
+    "to": 50000,
+    "through": true
+   },
+   "counts": "The whole purchase",
+   "things": [],
+   "kind": null,
+   "route": null,
+   "legal": null,
+   "money": "federal",
+   "proof": "This year's signed certification",
+   "since": null,
+   "check": null,
+   "fee": false,
+   "shown": false
+  },
+  {
+   "id": "fedx-transit",
+   "state": null,
+   "entity": null,
+   "does": "forbids",
+   "name": "Federal transit money and other states' contracts",
+   "text": "Federal transit money generally can't be spent through another state's purchasing schedule or co-op contract. Vehicles and the equipment that goes with them are the exception.",
+   "quote": "Interstate purchasing schedules generally are ineligible for FTA funding because they curtail opportunities for competitive procurements. Section 3019(b) of the FAST Act makes an exception for interstate purchases of rolling stock and related equipment",
+   "cite": "90 Fed. Reg. 4845, response on chapter V, section 4.d",
+   "source": {
+    "label": "Federal Transit Administration, 90 Fed. Reg. 4845",
+    "url": "https://www.govinfo.gov/content/pkg/FR-2025-01-16/pdf/2025-00992.pdf",
+    "dated": "January 16, 2025",
+    "file": "us-fta-circulars-notice-2025.pdf"
+   },
+   "status": "confirmed",
+   "amount": null,
+   "counts": null,
+   "things": [],
+   "kind": null,
+   "route": [
+    "coop"
+   ],
+   "legal": null,
+   "money": "transit",
+   "proof": null,
+   "since": "2025-01-16",
+   "check": "Agora hasn't read the circular itself (FTA C 4220.1G, pages V-29 to V-34). This is the agency's own summary of it.",
+   "fee": false,
+   "shown": true
+  },
+  {
+   "id": "fedx-transit-terms",
+   "state": null,
+   "entity": null,
+   "does": "adds",
+   "name": "Quantities and terms on a transit contract",
+   "text": "An undated Federal Transit Administration page says a grant can't use a co-op contract with no minimum and maximum quantities, or one without the federal clauses.",
+   "quote": null,
+   "cite": "FTA cooperative purchasing page",
+   "source": {
+    "label": "Federal Transit Administration, cooperative purchasing page",
+    "url": "https://www.transit.dot.gov/procurement/third-party-procurement/cooperative-purchase",
+    "dated": "Undated",
+    "file": null
+   },
+   "status": "lead",
+   "amount": null,
+   "counts": null,
+   "things": [],
+   "kind": null,
+   "route": [
+    "coop"
+   ],
+   "legal": null,
+   "money": "transit",
+   "proof": null,
+   "since": null,
+   "check": "Agora hasn't read this page. It may be out of date, so check the current circular.",
+   "fee": false,
+   "shown": true
+  }
+ ]
+}

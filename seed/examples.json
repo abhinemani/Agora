@@ -13,7 +13,7 @@
     "quantity": 80,
     "needed_by": null,
     "department": "Justice of the Peace courts",
-    "made_at": "2026-12-26T02:14:40.803Z",
+    "made_at": "2026-12-26T02:47:11.586Z",
     "funding": "no",
     "details": {
      "from": "Example requester",
@@ -136,6 +136,19 @@
        "url": "https://tcss.legis.texas.gov/resources/LG/htm/LG.271.htm",
        "quote": "A local government that purchases goods or services under this subchapter satisfies any state law requiring the local government to seek competitive bids"
       }
+     },
+     {
+      "layer": "state",
+      "id": "also-txx-agreement",
+      "label": "The agreement behind the contract",
+      "status": "needed",
+      "text": "Buying under an agreement with another government takes the approval of each side's governing body. The agreement says what each side does, and payment comes from current revenue. A city-owned electric utility can set its own steps for agreements up to $100,000.",
+      "source": {
+       "label": "Texas Government Code, chapter 791, as published by the state, Read December 26, 2026, Government Code 791.011(d)",
+       "url": "https://tcss.legis.texas.gov/resources/GV/htm/GV.791.htm",
+       "quote": "be authorized by the governing body of each party to the contract"
+      },
+      "proof": "The signed agreement, and the vote that approved it"
      },
      {
       "layer": "contract",
@@ -414,11 +427,11 @@
      "kind": "memo",
      "written_by": "template",
      "title": "Purchase justification memo",
-     "text": "MEMORANDUM\n\nTo: Purchasing, Dallas County\nFrom: Example requester, Justice of the Peace courts\nDate: December 26, 2026\nSubject: 80 copiers\n\n1. Decision needed\n  Approve 80 copiers from Canon USA on Sourcewell 112124-CAN for $59,440.\n  Yes, through purchasing. $59,440 is over the amount staff can order on their own. Canon USA's Sourcewell 112124-CAN covers it, so purchasing may not need a new bid.\n\n2. The purchase\n  What it's for: Replaces desktop copiers that are out of service life\n  Supplier: Canon USA\n  Contract: Sourcewell 112124-CAN\n  Allowed by: Purchasing co-ops (Dallas County, Section 1.A.6(l))\n  Price basis: Published price\n  Needed by: June 1, 2027\n  Deliver to: [Deliver to]\n  Grant or federal money: No\n  Account code: [Account code]\n  Total: $59,440\n\n3. Before anything is ordered\n  - Using a co-op: The county may use a co-op once the Commissioners Court has approved an interlocal contract with it.\n  - Written pricing: Every requisition carries written pricing.\n  - Form 1295: The supplier files Form 1295 with the state ethics commission. It is needed at $1 million, and at any amount the governing body votes on.\n  - Competitively awarded: Listed as awarded by Sourcewell. No document on file can be read for this.\n  - Cooperative or piggyback language: No document on file can be read for this.\n\nWhat lets it be bought this way\n  Purchasing co-ops, Dallas County: Goods and services, even ones that would need a bid, can be bought through a co-op.\n  - The co-op's bid stands in for the county's.\n  - Purchasing decides the method, not the department.\n  - Over $50,000 the Commissioners Court approves.\n  - “may be procured through a Cooperative Purchasing Program (such as the TASB Buy Board) if the Commissioners Court has approved an Interlocal Contract with the Cooperative Purchasing Program” Section 1.A.6(l)\n\n4. Options considered\n  - Get a quote through BuyBoard (Texas). No price on file, so it starts with a quote.\n  - Ask purchasing about E&I Cooperative Services. The agency isn't on that program yet.\n\n5. What is not known\n  - From the requester: deliver to, account code.\n  - Whether a quote would beat Canon USA's price. No price file is loaded for BuyBoard (Texas) and E&I Cooperative Services, so those contracts are compared by scope only.\n  - Whether BuyBoard (Texas) 813-26, E&I Cooperative Services EI00382 and E&I Cooperative Services EI00383 are current. They are research leads: confirm the term with purchasing before ordering.\n  - How many quotes the county wants from $3,001 to $49,999.\n  - Which co-ops the Commissioners Court has approved a contract with.",
+     "text": "MEMORANDUM\n\nTo: Purchasing, Dallas County\nFrom: Example requester, Justice of the Peace courts\nDate: December 26, 2026\nSubject: 80 copiers\n\n1. Decision needed\n  Approve 80 copiers from Canon USA on Sourcewell 112124-CAN for $59,440.\n  Yes, through purchasing. $59,440 is over the amount staff can order on their own. Canon USA's Sourcewell 112124-CAN covers it, so purchasing may not need a new bid.\n\n2. The purchase\n  What it's for: Replaces desktop copiers that are out of service life\n  Supplier: Canon USA\n  Contract: Sourcewell 112124-CAN\n  Allowed by: Purchasing co-ops (Dallas County, Section 1.A.6(l))\n  Price basis: Published price\n  Needed by: June 1, 2027\n  Deliver to: [Deliver to]\n  Grant or federal money: No\n  Account code: [Account code]\n  Total: $59,440\n\n3. Before anything is ordered\n  - Using a co-op: The county may use a co-op once the Commissioners Court has approved an interlocal contract with it.\n  - The agreement behind the contract: Buying under an agreement with another government takes the approval of each side's governing body. The agreement says what each side does, and payment comes from current revenue. A city-owned electric utility can set its own steps for agreements up to $100,000.\n  - Written pricing: Every requisition carries written pricing.\n  - Form 1295: The supplier files Form 1295 with the state ethics commission. It is needed at $1 million, and at any amount the governing body votes on.\n  - Competitively awarded: Listed as awarded by Sourcewell. No document on file can be read for this.\n  - Cooperative or piggyback language: No document on file can be read for this.\n\nWhat lets it be bought this way\n  Purchasing co-ops, Dallas County: Goods and services, even ones that would need a bid, can be bought through a co-op.\n  - The co-op's bid stands in for the county's.\n  - Purchasing decides the method, not the department.\n  - Over $50,000 the Commissioners Court approves.\n  - “may be procured through a Cooperative Purchasing Program (such as the TASB Buy Board) if the Commissioners Court has approved an Interlocal Contract with the Cooperative Purchasing Program” Section 1.A.6(l)\n\n4. Options considered\n  - Get a quote through BuyBoard (Texas). No price on file, so it starts with a quote.\n  - Ask purchasing about E&I Cooperative Services. The agency isn't on that program yet.\n\n5. What is not known\n  - From the requester: deliver to, account code.\n  - Whether a quote would beat Canon USA's price. No price file is loaded for BuyBoard (Texas) and E&I Cooperative Services, so those contracts are compared by scope only.\n  - Whether BuyBoard (Texas) 813-26, E&I Cooperative Services EI00382 and E&I Cooperative Services EI00383 are current. They are research leads: confirm the term with purchasing before ordering.\n  - How many quotes the county wants from $3,001 to $49,999.\n  - Which co-ops the Commissioners Court has approved a contract with.",
      "label": "Justification memo"
     }
    ],
-   "built_at": "2026-12-26T02:14:42.231Z"
+   "built_at": "2026-12-26T02:47:13.035Z"
   }
  },
  {
@@ -435,7 +448,7 @@
     "quantity": 60,
     "needed_by": null,
     "department": "Park and Recreation",
-    "made_at": "2026-12-26T02:14:42.238Z",
+    "made_at": "2026-12-26T02:47:13.044Z",
     "funding": "no",
     "details": {
      "from": "Example requester",
@@ -558,6 +571,32 @@
        "url": "https://tcss.legis.texas.gov/resources/LG/htm/LG.271.htm",
        "quote": "A local government that purchases goods or services under this subchapter satisfies any state law requiring the local government to seek competitive bids"
       }
+     },
+     {
+      "layer": "state",
+      "id": "also-txx-hub",
+      "label": "Contact two certified small businesses",
+      "status": "needed",
+      "text": "Over $3,000 and under $100,000, a Texas city contacts at least two historically underutilized businesses, taking turns through the state's list. A city is exempt when that list names none in its county.",
+      "source": {
+       "label": "Texas Local Government Code, chapter 252, as published by the state, Read December 26, 2026, Local Government Code 252.0215",
+       "url": "https://tcss.legis.texas.gov/resources/LG/htm/LG.252.htm",
+       "quote": "A municipality, in making an expenditure of more than $3,000 but less than $100,000, shall contact at least two historically underutilized businesses on a rotating basis"
+      },
+      "proof": "A note of which two were contacted, or that the list names none in the county"
+     },
+     {
+      "layer": "state",
+      "id": "also-txx-agreement",
+      "label": "The agreement behind the contract",
+      "status": "needed",
+      "text": "Buying under an agreement with another government takes the approval of each side's governing body. The agreement says what each side does, and payment comes from current revenue. A city-owned electric utility can set its own steps for agreements up to $100,000.",
+      "source": {
+       "label": "Texas Government Code, chapter 791, as published by the state, Read December 26, 2026, Government Code 791.011(d)",
+       "url": "https://tcss.legis.texas.gov/resources/GV/htm/GV.791.htm",
+       "quote": "be authorized by the governing body of each party to the contract"
+      },
+      "proof": "The signed agreement, and the vote that approved it"
      },
      {
       "layer": "contract",
@@ -786,11 +825,11 @@
      "kind": "memo",
      "written_by": "template",
      "title": "Purchase justification memo",
-     "text": "MEMORANDUM\n\nTo: Purchasing, City of Dallas\nFrom: Example requester, Park and Recreation\nDate: December 26, 2026\nSubject: 60 picnic tables\n\n1. Decision needed\n  Approve 60 picnic tables from BCI Burke Company, LLC on OMNIA Partners R220201 for $42,408.\n  Yes, once purchasing agrees. BCI Burke Company, LLC's OMNIA Partners R220201 belongs to OMNIA Partners, a co-op.\n\n2. The purchase\n  What it's for: Replaces broken tables in neighborhood parks\n  Supplier: BCI Burke Company, LLC\n  Contract: OMNIA Partners R220201\n  Allowed by: Purchasing co-ops (City of Dallas, City Code 2-32(h))\n  Price basis: Contract net price\n  Needed by: April 15, 2027\n  Deliver to: [Deliver to]\n  Grant or federal money: No\n  Account code: [Account code]\n  Total: $42,408\n\n3. Before anything is ordered\n  - Using a co-op: The city may buy goods through a co-op once the council has authorized it by resolution. That meets the city's bidding rule.\n  - Competitively awarded: Listed as awarded by Region 4 Education Service Center. No document on file can be read for this.\n  - Cooperative or piggyback language: No document on file can be read for this.\n\nWhat lets it be bought this way\n  Purchasing co-ops, City of Dallas: Goods, including high technology items, can be bought through a co-op the council has authorized.\n  - The council must have authorized it by resolution first.\n  - Using the co-op meets the city's bidding rule.\n  - “purchase goods, including high technology items, through a cooperative purchasing program established pursuant to Chapter 271, Subchapter D, F, or G, Texas Local Government Code” City Code 2-32(h)\n\n4. Options considered\n  - Quotes from suppliers that sell it. Works only if the total stays under the formal-bid threshold.\n  - A new solicitation. The slowest route: for when nothing already in place fits.\n\n5. What is not known\n  - From the requester: deliver to, account code.\n  - Dallas's internal steps for purchases under $100,000 (Administrative Directive 4-05). They may add to the city code.\n  - The city council resolution that names the co-ops Dallas may use.",
+     "text": "MEMORANDUM\n\nTo: Purchasing, City of Dallas\nFrom: Example requester, Park and Recreation\nDate: December 26, 2026\nSubject: 60 picnic tables\n\n1. Decision needed\n  Approve 60 picnic tables from BCI Burke Company, LLC on OMNIA Partners R220201 for $42,408.\n  Yes, once purchasing agrees. BCI Burke Company, LLC's OMNIA Partners R220201 belongs to OMNIA Partners, a co-op.\n\n2. The purchase\n  What it's for: Replaces broken tables in neighborhood parks\n  Supplier: BCI Burke Company, LLC\n  Contract: OMNIA Partners R220201\n  Allowed by: Purchasing co-ops (City of Dallas, City Code 2-32(h))\n  Price basis: Contract net price\n  Needed by: April 15, 2027\n  Deliver to: [Deliver to]\n  Grant or federal money: No\n  Account code: [Account code]\n  Total: $42,408\n\n3. Before anything is ordered\n  - Using a co-op: The city may buy goods through a co-op once the council has authorized it by resolution. That meets the city's bidding rule.\n  - Contact two certified small businesses: Over $3,000 and under $100,000, a Texas city contacts at least two historically underutilized businesses, taking turns through the state's list. A city is exempt when that list names none in its county.\n  - The agreement behind the contract: Buying under an agreement with another government takes the approval of each side's governing body. The agreement says what each side does, and payment comes from current revenue. A city-owned electric utility can set its own steps for agreements up to $100,000.\n  - Competitively awarded: Listed as awarded by Region 4 Education Service Center. No document on file can be read for this.\n  - Cooperative or piggyback language: No document on file can be read for this.\n\nWhat lets it be bought this way\n  Purchasing co-ops, City of Dallas: Goods, including high technology items, can be bought through a co-op the council has authorized.\n  - The council must have authorized it by resolution first.\n  - Using the co-op meets the city's bidding rule.\n  - “purchase goods, including high technology items, through a cooperative purchasing program established pursuant to Chapter 271, Subchapter D, F, or G, Texas Local Government Code” City Code 2-32(h)\n\n4. Options considered\n  - Quotes from suppliers that sell it. Works only if the total stays under the formal-bid threshold.\n  - A new solicitation. The slowest route: for when nothing already in place fits.\n\n5. What is not known\n  - From the requester: deliver to, account code.\n  - Dallas's internal steps for purchases under $100,000 (Administrative Directive 4-05). They may add to the city code.\n  - The city council resolution that names the co-ops Dallas may use.",
      "label": "Justification memo"
     }
    ],
-   "built_at": "2026-12-26T02:14:42.273Z"
+   "built_at": "2026-12-26T02:47:13.084Z"
   }
  },
  {
@@ -807,7 +846,7 @@
     "quantity": 25,
     "needed_by": null,
     "department": "Public Health",
-    "made_at": "2026-12-26T02:14:42.279Z",
+    "made_at": "2026-12-26T02:47:13.091Z",
     "funding": "yes",
     "details": {
      "from": "Example requester",
@@ -927,6 +966,32 @@
       "status": "info",
       "text": "Agora found no Colorado bid figure for this kind of government, so its own rules set the amount.",
       "source": null
+     },
+     {
+      "layer": "money",
+      "id": "also-fedx-procedures",
+      "label": "The agency's own written procedures",
+      "status": "needed",
+      "text": "A grant asks the agency to keep written buying procedures and follow them. They have to fit state, local and tribal law as well as the federal rules, so none of the layers drops away.",
+      "source": {
+       "label": "2 CFR 200.318, 2025 edition, Read December 26, 2026, 2 CFR 200.318(a)",
+       "url": "https://www.ecfr.gov/current/title-2/part-200/section-200.318",
+       "quote": "These documented procurement procedures must be consistent with State, local, and tribal laws and regulations and the standards identified in"
+      },
+      "proof": "The agency's written purchasing procedures"
+     },
+     {
+      "layer": "money",
+      "id": "also-fedx-shared",
+      "label": "Agreements between governments",
+      "status": "info",
+      "text": "The federal rules encourage agreements between governments. A purchase made that way can meet the federal competition rules when the file shows how it was done.",
+      "source": {
+       "label": "2 CFR 200.318, 2025 edition, Read December 26, 2026, 2 CFR 200.318(e)",
+       "url": "https://www.ecfr.gov/current/title-2/part-200/section-200.318",
+       "quote": "Documented procurement actions of this type (using strategic sourcing, shared services, and other similar procurement arrangements) will meet the competition requirements of this part"
+      },
+      "proof": "The contract's own bid file and federal terms"
      },
      {
       "layer": "contract",
@@ -1272,11 +1337,11 @@
      "kind": "memo",
      "written_by": "template",
      "title": "Purchase justification memo",
-     "text": "MEMORANDUM\n\nTo: Purchasing, Jefferson County\nFrom: Example requester, Public Health\nDate: December 26, 2026\nSubject: 25 copiers\n\n1. Decision needed\n  Confirm the federal terms, then approve 25 copiers from Canon USA on Sourcewell 112124-CAN for $18,575.\n  Yes, once purchasing agrees. Federal or grant money pays for this. Agora has not confirmed that Canon USA's Sourcewell 112124-CAN carries the federal procurement terms, so it doesn't count as ready.\n\n2. The purchase\n  What it's for: Equips clinics under a federal health grant\n  Supplier: Canon USA\n  Contract: Sourcewell 112124-CAN\n  Allowed by: Cooperative contracts (Jefferson County, Procedures L.11.a)\n  Price basis: Published price\n  Needed by: March 31, 2027\n  Deliver to: [Deliver to]\n  Grant or federal money: Yes\n  Account code: [Account code]\n  Total: $18,575\n\n3. Before anything is ordered\n  - Quotes start sooner: With federal money, quotes start above $15,000, not $25,000.\n  - Federal micro-purchase: $18,575 is over the $15,000 federal micro-purchase threshold, so the federal procurement standard applies.\n  - Competitively awarded: Listed as awarded by Sourcewell. No document on file can be read for this.\n  - Cooperative or piggyback language: No document on file can be read for this.\n  - Colorado's rule: Express statute with procedural steps or limits. Purchasing should confirm.\n  - Federal contract terms: A contract counts for federal money only when its own text carries the federal terms.\n\nWhat lets it be bought this way\n  Cooperative contracts, Jefferson County: Goods or services on a purchasing cooperative's contract that was competitively awarded, at any dollar amount.\n  - Any dollar amount.\n  - Limit: The cooperative must have run a competition and made an award.\n  - “Goods or services may be purchased through contracts or price agreements established by a governmental procurement entity or purchasing cooperative that has completed a competitive solicitation and award.” Procedures L.11.a\n\n4. Options considered\n  - Get a quote through BuyBoard (Texas). No price on file, so it starts with a quote.\n  - Ask purchasing about E&I Cooperative Services. The agency isn't on that program yet.\n\n5. What is not known\n  - From the requester: deliver to, account code.\n  - Whether a quote would beat Canon USA's price. No price file is loaded for BuyBoard (Texas) and E&I Cooperative Services, so those contracts are compared by scope only.\n  - Whether BuyBoard (Texas) 813-26, E&I Cooperative Services EI00382 and E&I Cooperative Services EI00383 are current. They are research leads: confirm the term with purchasing before ordering.",
+     "text": "MEMORANDUM\n\nTo: Purchasing, Jefferson County\nFrom: Example requester, Public Health\nDate: December 26, 2026\nSubject: 25 copiers\n\n1. Decision needed\n  Confirm the federal terms, then approve 25 copiers from Canon USA on Sourcewell 112124-CAN for $18,575.\n  Yes, once purchasing agrees. Federal or grant money pays for this. Agora has not confirmed that Canon USA's Sourcewell 112124-CAN carries the federal procurement terms, so it doesn't count as ready.\n\n2. The purchase\n  What it's for: Equips clinics under a federal health grant\n  Supplier: Canon USA\n  Contract: Sourcewell 112124-CAN\n  Allowed by: Cooperative contracts (Jefferson County, Procedures L.11.a)\n  Price basis: Published price\n  Needed by: March 31, 2027\n  Deliver to: [Deliver to]\n  Grant or federal money: Yes\n  Account code: [Account code]\n  Total: $18,575\n\n3. Before anything is ordered\n  - The agency's own written procedures: A grant asks the agency to keep written buying procedures and follow them. They have to fit state, local and tribal law as well as the federal rules, so none of the layers drops away.\n  - Quotes start sooner: With federal money, quotes start above $15,000, not $25,000.\n  - Federal micro-purchase: $18,575 is over the $15,000 federal micro-purchase threshold, so the federal procurement standard applies.\n  - Competitively awarded: Listed as awarded by Sourcewell. No document on file can be read for this.\n  - Cooperative or piggyback language: No document on file can be read for this.\n  - Colorado's rule: Express statute with procedural steps or limits. Purchasing should confirm.\n  - Federal contract terms: A contract counts for federal money only when its own text carries the federal terms.\n\nWhat lets it be bought this way\n  Cooperative contracts, Jefferson County: Goods or services on a purchasing cooperative's contract that was competitively awarded, at any dollar amount.\n  - Any dollar amount.\n  - Limit: The cooperative must have run a competition and made an award.\n  - “Goods or services may be purchased through contracts or price agreements established by a governmental procurement entity or purchasing cooperative that has completed a competitive solicitation and award.” Procedures L.11.a\n\n4. Options considered\n  - Get a quote through BuyBoard (Texas). No price on file, so it starts with a quote.\n  - Ask purchasing about E&I Cooperative Services. The agency isn't on that program yet.\n\n5. What is not known\n  - From the requester: deliver to, account code.\n  - Whether a quote would beat Canon USA's price. No price file is loaded for BuyBoard (Texas) and E&I Cooperative Services, so those contracts are compared by scope only.\n  - Whether BuyBoard (Texas) 813-26, E&I Cooperative Services EI00382 and E&I Cooperative Services EI00383 are current. They are research leads: confirm the term with purchasing before ordering.",
      "label": "Justification memo"
     }
    ],
-   "built_at": "2026-12-26T02:14:42.327Z"
+   "built_at": "2026-12-26T02:47:13.145Z"
   }
  },
  {
@@ -1293,7 +1358,7 @@
     "quantity": 40,
     "needed_by": null,
     "department": "Police",
-    "made_at": "2026-12-26T02:14:42.333Z",
+    "made_at": "2026-12-26T02:47:13.151Z",
     "funding": "no",
     "details": {
      "from": "Example requester",
@@ -1643,7 +1708,7 @@
      "label": "Justification memo"
     }
    ],
-   "built_at": "2026-12-26T02:14:42.357Z"
+   "built_at": "2026-12-26T02:47:13.178Z"
   }
  },
  {
@@ -1660,7 +1725,7 @@
     "quantity": 12,
     "needed_by": null,
     "department": "Parks and Recreation",
-    "made_at": "2026-12-26T02:14:42.361Z",
+    "made_at": "2026-12-26T02:47:13.183Z",
     "funding": "no",
     "details": {
      "from": "Example requester",
@@ -2006,7 +2071,7 @@
      "label": "Justification memo"
     }
    ],
-   "built_at": "2026-12-26T02:14:42.380Z"
+   "built_at": "2026-12-26T02:47:13.205Z"
   }
  },
  {
@@ -2023,7 +2088,7 @@
     "quantity": 1,
     "needed_by": null,
     "department": "Flood Control",
-    "made_at": "2026-12-26T02:14:42.384Z",
+    "made_at": "2026-12-26T02:47:13.210Z",
     "funding": "no",
     "details": {
      "from": "Example requester",
@@ -2216,7 +2281,7 @@
      "label": "Purchase record"
     }
    ],
-   "built_at": "2026-12-26T02:14:42.402Z"
+   "built_at": "2026-12-26T02:47:13.232Z"
   }
  }
 ]

@@ -8,6 +8,7 @@ import { tokens } from "./assistant";
 import { capText, floorText, plainFlags } from "./route-words";
 import { stateFigure, type ItemLimits, type LimitStep } from "./buying-rules";
 import { isRealBuyer } from "./demo";
+import { extraRules } from "./extra-rules";
 import { homeRuleDoubt } from "./home-rule";
 import { heldPolicy, LOCAL_POLICIES, type LocalPolicy } from "./local-rules";
 import { buysOnly, endedOn, factsOf, farOver, figureMoves, onDay, reaches, today, unconfirmed, forOneUse, type Who } from "./route-facts";
@@ -210,6 +211,7 @@ export function fitRoutes(all: BuyRoute[], item: string, total: number | null, a
     else if (r.use === "precedent") put("before", "A purchase it made this way");
     else if (bar) put("closed", bar.why);
     else if (only === "goods" && kind !== "goods" && !named) put(factsOf(r).buys ? "closed" : "if", factsOf(r).buys ? "Goods, not services" : `Written for goods, so check that it covers ${kind === "service" ? "a service" : "building work"}`);
+    else if (factsOf(r).buys === "works" && kind === "service") put("closed", "Building work and goods, not services");
     else if (only === "services" && kind === "goods") put("closed", "Services, not goods");
     else if (passed && r.path === "small" && !r.things.length) put("closed", "This has its own, lower limit");
     else if (building && r.path === "small" && !r.things.length && !COVERS_WORK.test(r.covers)) put("closed", "Construction has its own rules");
@@ -320,6 +322,9 @@ export function limitsFor(who: Who, item: string, on = today()): ItemLimits | nu
   const { fits } = fitRoutes(mine ? own : law, item, null, mine ? law : own, who, on);
   const rule = stateRule(who.state);
   const name = mine ? who.name : `${rule?.state ?? who.state} law`;
+  const kindOf = kindOfThing(item);
+  // Steps, bans and conditions that aren't a way to buy, for this kind of government and this thing.
+  const also = extraRules(who, on).filter((x) => (!x.kind || x.kind === kindOf) && (!x.things.length || (Boolean(item) && x.things.some((t) => names(t, item)))));
   const line = (f: FittedRoute, l: RouteLine | null, why: string) => ({ why, text: l?.text ?? f.covers, cite: l?.cite ?? f.cite, quote: l?.quote ?? f.quote, label: f.source.label, url: f.source.url });
   const small = fits.filter((f) => f.path === "small" && f.max !== null && !forOneUse(f));
   const apart = (f: FittedRoute) => f.things.length > 0;
@@ -345,7 +350,7 @@ export function limitsFor(who: Who, item: string, on = today()): ItemLimits | nu
     sure: steps.length > 0 && !doubt,
     doubt: steps.length ? doubt : null,
     closed: barred ? line(barred, barred.bars, barred.why) : skilled ? line(skilled, null, "Chosen on qualifications first, not on price") : null,
-    exempt: exempt ? line(exempt, null, exempt.name) : null,
+    exempt: exempt ? { ...line(exempt, null, exempt.name), grant: exempt.approver && /\bgrant/i.test(exempt.approver.text) ? exempt.approver.text : null } : null,
     coop: coopLimit(waysFor(who, item, null, on).fits),
   };
   // No record gives this government a figure for goods, or none written for schools: the 50-state research sometimes does.
@@ -365,5 +370,5 @@ export function limitsFor(who: Who, item: string, on = today()): ItemLimits | nu
       out.doubt = `This is a figure from Agora's 50-state research, not read from the law itself.`;
     }
   }
-  return out.steps.length || out.closed || out.exempt || out.coop ? out : null;
+  return out.steps.length || out.closed || out.exempt || out.coop || also.length ? { ...out, also } : null;
 }

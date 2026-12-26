@@ -10,8 +10,9 @@ import { stateFigure, type ItemLimits, type LimitStep } from "./buying-rules";
 import { isRealBuyer } from "./demo";
 import { heldPolicy, LOCAL_POLICIES, type LocalPolicy } from "./local-rules";
 import { buysOnly, endedOn, factsOf, farOver, figureMoves, onDay, reaches, today, unconfirmed, yields, forOneUse, type Who } from "./route-facts";
+import { forSchoolDistrict, UNPROVEN } from "./school-reach";
 import { stateRule } from "./state-rules";
-import { BUILDING, kindOfThing, thingOf, WORK } from "./things";
+import { BUILDING, COVERS_WORK, kindOfThing, thingOf, WORK } from "./things";
 import type { EntityType } from "./types";
 
 export { BUILDING };
@@ -51,6 +52,8 @@ export interface BuyRoute {
   source: { label: string; url: string; dated: string | null };
   how: "official" | "excerpt";
   asks: string | null;
+  /** Set for a school district, on a statewide rule whose law says it reaches school districts. */
+  schools?: boolean;
 }
 
 const DATA = data as unknown as { read_on: string; routes: BuyRoute[]; missing: { state: string; gov: string | null; text: string }[] };
@@ -84,15 +87,17 @@ export const govSlug = (name: string) => name.toLowerCase().replace(/[^a-z]+/g, 
 export const localGovs = (state: string) => LOCAL_POLICIES.filter((p) => p.state === state.toUpperCase());
 export const localGov = (state: string, slug: string): LocalPolicy | null => localGovs(state).find((p) => govSlug(p.agency) === slug) ?? null;
 
-/** The statewide routes (`gov` null), for one kind of government or all, or one government's own. */
+/** The statewide routes (`gov` null), for one kind of government or all, or one government's own. For school districts,
+ * each says whether the law reaches them (lib/school-reach.ts). */
 export function routesOf(state: string, gov: string | null, entity: EntityType | null = null): BuyRoute[] {
   const code = state.toUpperCase();
-  return DATA.routes.filter((r) => r.state === code && r.gov === gov && (gov !== null || !entity || !r.entity || r.entity === entity));
+  const routes = DATA.routes.filter((r) => r.state === code && r.gov === gov && (gov !== null || !entity || !r.entity || r.entity === entity));
+  return gov === null && entity === "school_district" ? forSchoolDistrict(routes) : routes;
 }
 export const missingFor = (state: string, gov: string | null) => DATA.missing.filter((m) => m.state === state.toUpperCase() && m.gov === gov).map((m) => m.text);
 /** Whether state law, as Agora read it, sets a dollar limit for goods. Where it doesn't, the city's or county's own rules do.
  * Wisconsin's figures for goods bind its towns, and leave cities and villages to their own rules. */
-export const goodsLimit = (routes: BuyRoute[]) => routes.some((r) => r.path === "small" && r.use === "rule" && !r.things.length && !/^Only towns/.test(r.only ?? ""));
+export const goodsLimit = (routes: BuyRoute[]) => routes.some((r) => r.path === "small" && r.use === "rule" && !r.things.length && !/^Only towns/.test(r.only ?? "") && r.only !== UNPROVEN && !(r.entity === "school_district" && r.max === null));
 export const deepStates = () => [...new Set(DATA.routes.map((r) => r.state))];
 
 export interface FittedRoute extends BuyRoute {
@@ -110,8 +115,6 @@ export interface FittedRoute extends BuyRoute {
   bars: RouteLine | null;
 }
 
-/** A general rule that says it reaches building work too. */
-const COVERS_WORK = /construct|repair|public work|improvement/i;
 const GENERIC = new Set(tokens("service services product products equipment supplies item items purchase contract goods other general related public local government"));
 /** The search drops "software" as filler, but to a rule it is the thing itself: many states exempt it by name. */
 const read = (s: string) => s.split(/\b(software)\b/i).flatMap((part) => (/^software$/i.test(part) ? ["software"] : tokens(part)));
@@ -220,7 +223,7 @@ export function fitRoutes(all: BuyRoute[], item: string, total: number | null, a
     }
     else if (total === null && r.min !== null) put("if", floorText(r.min));
     // A small-purchase rule with no figure has one that moves each year, so nobody is told it is open.
-    else if (r.path === "small" && r.max === null) put("if", "Up to a limit that changes");
+    else if (r.path === "small" && r.max === null) put("if", r.entity === "school_district" ? "Up to a limit set outside this law" : "Up to a limit that changes");
     else if (r.path === "interlocal") put("if", "Only from another government");
     else if (first.length) put("if", `First: ${first[0].text.replace(/\.$/, "")}${first.length > 1 ? `, and ${first.length - 1} more to confirm` : ""}`);
     else if (ON_CONTRACT.has(r.path)) put("open", "On a contract that sells it");
@@ -327,8 +330,10 @@ export function limitsFor(who: Who, item: string, on = today()): ItemLimits | nu
   // No record gives this government a figure for goods, or none written for schools: the 50-state research sometimes does.
   // It is never sure, and never stands in where a record says this government is left out.
   const school = who.entity === "school_district";
+  // Where a law that binds school districts gives the limit, that is the answer, and the research isn't needed.
+  const theirs = school && use.some((f) => f.schools || f.entity === "school_district");
   const leftOut = small.some((f) => !apart(f) && f.fit === "closed" && f.why === f.only);
-  if (!mine && (school || ((who.entity === "municipality" || who.entity === "county") && !steps.length && !leftOut)) && rule && kindOfThing(item) === "goods") {
+  if (!mine && !theirs && (school || ((who.entity === "municipality" || who.entity === "county") && !steps.length && !leftOut)) && rule && kindOfThing(item) === "goods") {
     const bid = stateFigure(rule.formal_bid, who.entity);
     if (bid !== null) {
       const quotes = stateFigure(rule.quotes, who.entity);

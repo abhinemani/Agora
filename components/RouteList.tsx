@@ -3,6 +3,7 @@
 
 import { BUILDING, fitRoutes, goodsLimit, PATHS, type BuyRoute } from "@/lib/buy-routes";
 import type { Who } from "@/lib/route-facts";
+import { UNPROVEN } from "@/lib/school-reach";
 import { capText, whoFor } from "@/lib/route-words";
 import { RouteCard } from "./RouteCard";
 
@@ -46,7 +47,7 @@ export function RouteList({ routes, item, total, who, gov = null, heading }: { r
   const small = open.find((f) => f.path === "small");
   const lead = exempt ?? small ?? open[0];
   // A shared contract the law allows, with something to confirm first.
-  const shared = lead ? undefined : fits.find((f) => (f.path === "coop" || f.path === "state") && f.fit === "if");
+  const shared = lead ? undefined : fits.find((f) => (f.path === "coop" || f.path === "state") && f.fit === "if" && f.only !== UNPROVEN);
   const thing = item || "this";
   // Some rules bind only some governments, such as those without their own buying code. That is a yes for them.
   const forSome = (path: string) => fits.find((f) => f.path === path && f.fit === "if" && /^(Only|Unless|Depends|Cit|Count|Villag|Borough|Third)/.test(f.only ?? ""));
@@ -64,7 +65,7 @@ export function RouteList({ routes, item, total, who, gov = null, heading }: { r
       <section data-route-answer aria-live="polite">
         <h2 className={h2}>{some ? "Yes, for some of them" : strings ? "Yes, if it meets the conditions" : local ? "That depends on its own rules" : exempt || (small && total !== null) ? "Yes, without a bid" : small?.max ? `Yes, ${capText(small.max).replace(/^U/, "u")}` : lead ? "Yes, on a contract someone else has bid" : shared ? "Yes, on a shared contract that meets the conditions" : fits.some((f) => f.fit === "if") ? "Only if the facts fit" : "Not without a bid, from what Agora has read"}</h2>
         <p className="mt-1 max-w-[65ch] text-body-sm text-ink">
-          {some ? `${some.covers} ${some.only}.` : strings ? `The rules name it: ${strings.covers}` : local ? `Agora found no dollar limit in state law for what ${who} buys, so its own code or policy says when a bid is needed.${lead || shared ? " State law also opens these." : ""}` : exempt ? `The rules name it: ${exempt.covers}` : small ? `${small.covers}${total === null ? " Past that, one of the other ways has to fit." : ""}` : lead || shared ? `From what Agora has read, ${who} needs at this amount a contract that is already in place for ${thing}, or facts that fit one of these.` : "Nothing is open on what is known. A person can still show the facts one of these needs."}
+          {some ? `${some.covers} ${some.only}.` : strings ? `The rules name it: ${strings.covers}` : local && gov?.entity === "school_district" ? `Agora hasn't found a dollar limit for ${who} in the state laws it has read, so the board's own policy says when a bid is needed. What wasn't read is listed at the end of this page.${lead || shared ? " State law also opens these." : ""}` : local ? `Agora found no dollar limit in state law for what ${who} buys, so its own code or policy says when a bid is needed.${lead || shared ? " State law also opens these." : ""}` : exempt ? `The rules name it: ${exempt.covers}` : small ? `${small.covers}${total === null ? " Past that, one of the other ways has to fit." : ""}` : lead || shared ? `From what Agora has read, ${who} needs at this amount a contract that is already in place for ${thing}, or facts that fit one of these.` : "Nothing is open on what is known. A person can still show the facts one of these needs."}
         </p>
         <div className={top.length ? box : "hidden"}>
           {top.map((f) => (

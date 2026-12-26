@@ -10,7 +10,7 @@ import { Flagged } from "@/components/StateRuleBits";
 import { Prose } from "@/components/StateRulesTable";
 import { govSlug, localGovs, missingFor, ROUTES_READ_ON, routesOf } from "@/lib/buy-routes";
 import { programSummaries } from "@/lib/programs";
-import { aGov } from "@/lib/route-words";
+import { aGov, AS, asKind } from "@/lib/route-words";
 import { STATE_RULES_RESEARCHED, stateRule } from "@/lib/state-rules";
 import { blankFinding, coopWord, dollars } from "@/lib/state-words";
 
@@ -34,11 +34,14 @@ export default async function StatePage({ params, searchParams }: Props) {
   const item = one(q.item).trim().slice(0, 120);
   const cost = one(q.cost).trim().slice(0, 14);
   const total = dollars(cost);
-  const kind = one(q.as) === "county" ? "county" : "city";
+  const kind = asKind(one(q.as));
   const asked = Boolean(item) || total !== null;
   const all = routesOf(code, null);
-  // State law often sets one figure for cities and another for counties, so an answer is for one of them.
-  const routes = asked ? routesOf(code, null, kind === "county" ? "county" : "municipality") : all;
+  // State law often sets one figure for cities, another for counties and another for schools, so an answer is for one of them.
+  const { entity, noun } = AS[kind];
+  const routes = asked || kind === "school" ? routesOf(code, null, entity) : all;
+  // A law that names only some school districts can't be settled without knowing which one is asking.
+  const who = kind === "school" ? { state: code, name: null, entity } : null;
   const govs = localGovs(code).filter((g) => routesOf(code, g.agency).length);
   const metros = [...new Set(govs.map((g) => g.metro))];
   const programs = programSummaries().filter((p) => p.kind === "state" && p.state === code);
@@ -54,7 +57,7 @@ export default async function StatePage({ params, searchParams }: Props) {
   ];
   const amounts: [string, string][] = [["No quotes needed", r.no_competition], ["Quotes", r.quotes], ["Formal bid", r.formal_bid]];
   const ways = all.length > 0 ? (
-        <RouteList routes={routes} item={item} total={total} who={aGov(r.state, kind)} heading={`What ${r.state} law lets you buy without a bid`} />
+        <RouteList routes={routes} item={item} total={total} who={aGov(r.state, kind === "city" ? "city" : noun)} gov={who} heading={kind === "school" ? `What ${r.state} law lets a school district buy without a bid` : `What ${r.state} law lets you buy without a bid`} />
       ) : (
         <p className="border-l-4 border-warning bg-warning-lighter px-4 py-3 text-ui-xs text-ink">Agora has read {r.state}&apos;s law on shared contracts and bid amounts. It hasn&apos;t yet read which purchases {r.state} exempts, such as sole source, emergencies and professional services.</p>
       );
@@ -68,7 +71,7 @@ export default async function StatePage({ params, searchParams }: Props) {
         </p>
         <h1 className="mt-2 font-heading text-heading-xl font-bold leading-tight text-ink">Buying without a bid in {r.state}</h1>
       </header>
-      {all.length > 0 && <AskRules action={`/rules/${state.toLowerCase()}`} who={aGov(r.state, "city or county")} item={item} cost={cost} kind={kind} />}
+      {all.length > 0 && <AskRules action={`/rules/${state.toLowerCase()}`} who={aGov(r.state, "city, county or school district")} item={item} cost={cost} kind={kind} />}
       {asked && ways}
 
       {govs.length > 0 && (
@@ -128,7 +131,7 @@ export default async function StatePage({ params, searchParams }: Props) {
 
       <section>
         <h2 className={h2}>What the amount decides</h2>
-        <p className="mt-1 max-w-[62ch] text-body-sm text-base-darker">State law&apos;s figures. A city or county can set lower ones.</p>
+        <p className="mt-1 max-w-[62ch] text-body-sm text-base-darker">State law&apos;s figures, mostly for cities and counties. A government&apos;s own rules can set lower ones, and school districts often have limits of their own.</p>
         <dl className="mt-3 grid gap-px border border-base-light bg-base-lighter sm:grid-cols-3">
           {amounts.map(([k, v]) => (
             <div key={k} className="bg-white px-4 py-3">

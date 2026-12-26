@@ -1,5 +1,5 @@
 {
- "read_on": "2026-12-25",
+ "read_on": "2026-12-26",
  "routes": [
   {
    "id": "ak-coop",
@@ -173,6 +173,33 @@
     "label": "Alaska Statutes, title 36, chapter 30, article 9",
     "url": "https://www.akleg.gov/basis/statutes.asp#36.30.700",
     "dated": "Read December 25, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "ak-sch-policy",
+   "state": "AK",
+   "gov": null,
+   "entity": "school_district",
+   "use": "rule",
+   "path": "small",
+   "name": "The school board’s own purchasing policy",
+   "covers": "State law sets no figure for supplies and equipment. A school board in a borough makes its own policy.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "School boards within the borough may determine their own policy separate from the borough for the purchase of supplies and equipment.",
+   "cite": "AS 14.14.060(h)",
+   "source": {
+    "label": "Alaska Statutes, title 14, as published by the legislature",
+    "url": "https://www.akleg.gov/basis/statutes.asp#14.14.060",
+    "dated": "Read December 26, 2026"
    },
    "how": "official",
    "asks": null
@@ -1257,6 +1284,143 @@
     "label": "Code of Alabama, as published by the Legislature",
     "url": "https://alaleg.gov/code-of-alabama?section=39-2-2",
     "dated": "Read December 25, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "al-sch-small",
+   "state": "AL",
+   "gov": null,
+   "entity": "school_district",
+   "use": "rule",
+   "path": "small",
+   "name": "Anything under $40,000",
+   "covers": "A school board can buy goods, services, labor or equipment for less than $40,000 without sealed bids.",
+   "things": [],
+   "min": null,
+   "max": 39999.99,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "Public works follow title 39 instead, with its own limit.",
+     "quote": "With the exception of contracts for public works whose competitive bidding requirements are governed exclusively by Title 39",
+     "cite": "Ala. Code § 16-13B-1(a)(1)"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "involving forty thousand dollars ($40,000) or more",
+   "cite": "Ala. Code § 16-13B-1(a)(1)",
+   "source": {
+    "label": "Code of Alabama, title 16, chapter 13B, as published by the legislature",
+    "url": "https://alaleg.gov/code-of-alabama?section=16-13B-1",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": "The $40,000 can be adjusted for inflation from October 1, 2027, so check the figure after that."
+  },
+  {
+   "id": "al-sch-farm",
+   "state": "AL",
+   "gov": null,
+   "entity": "school_district",
+   "use": "rule",
+   "path": "exempt",
+   "name": "Fresh farm products",
+   "covers": "A school board can buy unprocessed agricultural products without bids, up to the federal simplified acquisition threshold.",
+   "things": [
+    "produce",
+    "fresh fruit",
+    "fresh vegetables",
+    "farm products"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "The food costs no more than the federal simplified acquisition threshold.",
+     "quote": "the cost of the food purchased is equal to or less than the federal simplified acquisition threshold",
+     "cite": "Ala. Code § 16-13B-2(a)(14)"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Purchases of unprocessed agricultural products as defined in subsection (b) of Section 16-1-46",
+   "cite": "Ala. Code § 16-13B-2(a)(14)",
+   "source": {
+    "label": "Code of Alabama, title 16, chapter 13B, as published by the legislature",
+    "url": "https://alaleg.gov/code-of-alabama?section=16-13B-2",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "al-sch-gsa",
+   "state": "AL",
+   "gov": null,
+   "entity": "school_district",
+   "use": "rule",
+   "path": "federal",
+   "name": "Suppliers on a GSA contract",
+   "covers": "A school board can buy goods or services from a supplier that holds a current federal GSA contract, without its own bid.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "The price can’t be higher than the lowest competitively bid price, or the price on an existing state program.",
+     "quote": "may not exceed the price on an existing state purchasing program",
+     "cite": "Ala. Code § 16-13B-2(a)(15)"
+    }
+   ],
+   "limits": [
+    {
+     "text": "Not for voice or data wireless service.",
+     "quote": "other than voice or data wireless communication services",
+     "cite": "Ala. Code § 16-13B-2(a)(15)"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "Purchase of goods or services, other than voice or data wireless communication services, from vendors that have been awarded a current and valid general services administration contract.",
+   "cite": "Ala. Code § 16-13B-2(a)(15)",
+   "source": {
+    "label": "Code of Alabama, title 16, chapter 13B, as published by the legislature",
+    "url": "https://alaleg.gov/code-of-alabama?section=16-13B-2",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "al-sch-campus",
+   "state": "AL",
+   "gov": null,
+   "entity": "school_district",
+   "use": "rule",
+   "path": "special",
+   "name": "Bought by one school with its own money",
+   "covers": "An individual school can buy outside the bid law with money that didn’t come from taxes or state or county appropriations.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Purchases made by individual schools of the county or municipal public school systems from monies other than those raised by taxation or received through appropriations from state or county sources.",
+   "cite": "Ala. Code § 16-13B-2(b)(2)",
+   "source": {
+    "label": "Code of Alabama, title 16, chapter 13B, as published by the legislature",
+    "url": "https://alaleg.gov/code-of-alabama?section=16-13B-2",
+    "dated": "Read December 26, 2026"
    },
    "how": "official",
    "asks": null
@@ -7293,6 +7457,112 @@
    "asks": "City Code § 2-4(B) gives $32,000 for settling claims and doesn't mention contracts. The charter's note is what ties it to spending, so confirm the figure with the city."
   },
   {
+   "id": "az-sch-small",
+   "state": "AZ",
+   "gov": null,
+   "entity": "school_district",
+   "use": "rule",
+   "path": "small",
+   "name": "Up to the state’s $100,000 line",
+   "covers": "A school district can buy without sealed bids or proposals up to the state’s dollar limit, which 41-2535 sets at $100,000, by the State Board of Education’s rules on quotes.",
+   "things": [],
+   "min": null,
+   "max": 100000,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "The rules shall specify the total cost of a procurement that is subject to invitations for bids, requests for proposals and requests for clarification, using the aggregate dollar amount limits for procurements prescribed in section 41-2535.",
+   "cite": "A.R.S. 15-213(A)(1)",
+   "source": {
+    "label": "Arizona Revised Statutes 15-213, as published by the legislature",
+    "url": "https://www.azleg.gov/ars/15/00213.htm",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": "How many quotes, and from what price, is in the State Board of Education’s rules (A.A.C. R7-2-1002 and following), which Agora hasn’t read."
+  },
+  {
+   "id": "az-sch-works",
+   "state": "AZ",
+   "gov": null,
+   "entity": "school_district",
+   "use": "rule",
+   "path": "small",
+   "name": "Building work up to $150,000",
+   "covers": "A school district can hire building work of up to $150,000 through the simplified school construction program, from contractors on the county superintendent’s list.",
+   "things": [
+    "construction",
+    "building repair",
+    "renovation",
+    "remodeling"
+   ],
+   "min": null,
+   "max": 150000,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Send the job to everyone on the county school superintendent’s list.",
+     "quote": "a school district shall submit information on each project to all persons listed with the county school superintendent by any school district within that county",
+     "cite": "A.R.S. 15-213(A)(2)(f)"
+    },
+    {
+     "text": "Open the bids in public.",
+     "quote": "All bids for construction be opened at a public opening",
+     "cite": "A.R.S. 15-213(A)(2)(d)"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "The state board of education shall adopt rules for procurements involving construction not exceeding $150,000, which shall be known as the simplified school construction procurement program.",
+   "cite": "A.R.S. 15-213(A)(2)",
+   "source": {
+    "label": "Arizona Revised Statutes 15-213, as published by the legislature",
+    "url": "https://www.azleg.gov/ars/15/00213.htm",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "az-sch-placement",
+   "state": "AZ",
+   "gov": null,
+   "entity": "school_district",
+   "use": "rule",
+   "path": "exempt",
+   "name": "Private special education placements",
+   "covers": "A placement in an approved private special education school, written into a student’s education program, needs no bid.",
+   "things": [
+    "private school placement",
+    "special education placement"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "The placement is in the student’s individualized education program, and the state has approved the school.",
+     "quote": "if such a placement is prescribed in the pupil's individualized education program and the private school has been approved by the department of education",
+     "cite": "A.R.S. 15-213(A)(1)"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "school districts are not required to engage in competitive bidding in order to place a pupil in a private school that provides special education services",
+   "cite": "A.R.S. 15-213(A)(1)",
+   "source": {
+    "label": "Arizona Revised Statutes 15-213, as published by the legislature",
+    "url": "https://www.azleg.gov/ars/15/00213.htm",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
    "id": "cac-small-works",
    "state": "CA",
    "gov": null,
@@ -9082,6 +9352,330 @@
    },
    "how": "official",
    "asks": "The board can also let the county engineer approve smaller changes under section 20142."
+  },
+  {
+   "id": "ca-sch-small",
+   "state": "CA",
+   "gov": null,
+   "entity": "school_district",
+   "use": "rule",
+   "path": "small",
+   "name": "Goods, services and repairs up to the yearly limit",
+   "covers": "A school district can buy equipment, supplies, services and repairs without formal bids up to $50,000, a figure the state raises every year.",
+   "things": [],
+   "min": null,
+   "max": 50000,
+   "only": null,
+   "conditions": [
+    {
+     "text": "The state superintendent adjusts this figure each year.",
+     "quote": "the Superintendent of Public Instruction shall annually adjust the dollar amounts specified in subdivision (a)",
+     "cite": "Pub. Contract Code 20111(e)"
+    }
+   ],
+   "limits": [
+    {
+     "text": "Construction has its own rules and a lower limit.",
+     "quote": "Services, except construction services.",
+     "cite": "Pub. Contract Code 20111(a)(1)(B)"
+    },
+    {
+     "text": "Don’t split a purchase to stay under a limit.",
+     "quote": "It shall be unlawful to split or separate into smaller work orders or projects any work, project, service, or purchase",
+     "cite": "Pub. Contract Code 20116"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "shall let any contracts involving an expenditure of more than fifty thousand dollars ($50,000)",
+   "cite": "Pub. Contract Code 20111(a)(1)",
+   "source": {
+    "label": "California Public Contract Code 20111, from the legislature’s published database",
+    "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=PCC&sectionNum=20111.",
+    "dated": "Text in force January 1, 2027, read December 26, 2026"
+   },
+   "how": "official",
+   "asks": "The adjusted figure is published each year by the California Department of Education, and is well above $50,000. Check this year’s."
+  },
+  {
+   "id": "ca-sch-works",
+   "state": "CA",
+   "gov": null,
+   "entity": "school_district",
+   "use": "rule",
+   "path": "small",
+   "name": "Building work under $15,000",
+   "covers": "A school district can hire a public project of less than $15,000 without formal bids.",
+   "things": [
+    "construction",
+    "building repair",
+    "renovation",
+    "remodeling"
+   ],
+   "min": null,
+   "max": 14999.99,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "involving an expenditure of fifteen thousand dollars ($15,000) or more, to the lowest responsible bidder",
+   "cite": "Pub. Contract Code 20111(b)(1)",
+   "source": {
+    "label": "California Public Contract Code 20111, from the legislature’s published database",
+    "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=PCC&sectionNum=20111.",
+    "dated": "Text in force January 1, 2027, read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "ca-sch-exempt",
+   "state": "CA",
+   "gov": null,
+   "entity": "school_district",
+   "use": "rule",
+   "path": "exempt",
+   "name": "Professional services and insurance",
+   "covers": "Professional services or advice, and insurance, sit outside the school bid law.",
+   "things": [
+    "consulting",
+    "insurance",
+    "legal services",
+    "architect",
+    "engineer",
+    "audit"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "This section shall not apply to professional services or advice, insurance services",
+   "cite": "Pub. Contract Code 20111(d)",
+   "source": {
+    "label": "California Public Contract Code 20111, from the legislature’s published database",
+    "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=PCC&sectionNum=20111.",
+    "dated": "Text in force January 1, 2027, read December 26, 2026"
+   },
+   "how": "official",
+   "asks": "Architects and engineers are chosen on qualifications under Government Code 4526."
+  },
+  {
+   "id": "ca-sch-piggyback",
+   "state": "CA",
+   "gov": null,
+   "entity": "school_district",
+   "use": "rule",
+   "path": "piggyback",
+   "name": "Another public agency’s contract",
+   "covers": "A school district can buy goods and equipment through another public agency, or directly from the supplier on that agency’s contract, without advertising.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "The board first decides this is in the district’s best interests.",
+     "quote": "if the board has determined it to be in the best interests of the district",
+     "cite": "Pub. Contract Code 20118"
+    },
+    {
+     "text": "The terms are the ones the other agency has.",
+     "quote": "under the same terms that are available to the public corporation or agency under the contract",
+     "cite": "Pub. Contract Code 20118"
+    }
+   ],
+   "limits": [
+    {
+     "text": "It covers goods and other personal property, not construction or services.",
+     "quote": "purchase materials, supplies, equipment, automotive vehicles, tractors, and other personal property for the district",
+     "cite": "Pub. Contract Code 20118"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "if there is an existing contract between a public corporation or agency and a vendor for the lease or purchase of the personal property, a school district may authorize the lease or purchase of personal property directly from the vendor",
+   "cite": "Pub. Contract Code 20118",
+   "source": {
+    "label": "California Public Contract Code 20118, from the legislature’s published database",
+    "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=PCC&sectionNum=20118.",
+    "dated": "Text in force January 1, 2027, read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "ca-sch-tech",
+   "state": "CA",
+   "gov": null,
+   "entity": "school_district",
+   "use": "rule",
+   "path": "special",
+   "name": "Technology by negotiation",
+   "covers": "A school district can choose computers, software and telecom equipment by competitive negotiation instead of the lowest bid.",
+   "things": [
+    "technology",
+    "software",
+    "telecommunications",
+    "computers"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "The board finds that the purchase qualifies.",
+     "quote": "after a finding is made by the governing board that a particular procurement qualifies under subdivision (b)",
+     "cite": "Pub. Contract Code 20118.2(c)"
+    },
+    {
+     "text": "The request for proposals is published at least twice.",
+     "quote": "Notice of the request for proposals shall be published at least twice in a newspaper of general circulation",
+     "cite": "Pub. Contract Code 20118.2(d)(2)"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "authorize the procurement of the product through competitive negotiation as described in subdivision (d)",
+   "cite": "Pub. Contract Code 20118.2(c)",
+   "source": {
+    "label": "California Public Contract Code 20118.2, from the legislature’s published database",
+    "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=PCC&sectionNum=20118.2.",
+    "dated": "Text in force January 1, 2027, read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "ca-sch-emergency",
+   "state": "CA",
+   "gov": null,
+   "entity": "school_district",
+   "use": "rule",
+   "path": "emergency",
+   "name": "Emergency repairs",
+   "covers": "A school board can hire urgent repairs without bids, to keep classes going or protect life or property.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "The board votes unanimously, and the county superintendent of schools approves.",
+    "quote": "the board may, by unanimous vote, with the approval of the county superintendent of schools",
+    "cite": "Pub. Contract Code 20113(a)"
+   },
+   "papers": [],
+   "quote": "In an emergency when any repairs, alterations, work, or improvement is necessary to any facility of public schools to permit the continuance of existing school classes, or to avoid danger to life or property",
+   "cite": "Pub. Contract Code 20113(a)",
+   "source": {
+    "label": "California Public Contract Code 20113, from the legislature’s published database",
+    "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=PCC&sectionNum=20113.",
+    "dated": "Text in force January 1, 2027, read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "ca-sch-food",
+   "state": "CA",
+   "gov": null,
+   "entity": "school_district",
+   "use": "rule",
+   "path": "exempt",
+   "name": "Perishable food",
+   "covers": "Perishable and seasonal food for school cafeterias is bought by the board’s own rules.",
+   "things": [
+    "perishable food",
+    "produce",
+    "fresh fruit",
+    "milk"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "With federal meal money, the purchase also has to meet the federal rules.",
+     "quote": "shall be consistent with the federal procurement standards in Sections 200.317 to 200.327",
+     "cite": "Pub. Contract Code 20111(c)"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Perishable foodstuffs and seasonal commodities needed in the operation of cafeterias may be purchased by the school district in accordance with rules and regulations for such purchase adopted by the governing board",
+   "cite": "Educ. Code 38083",
+   "source": {
+    "label": "California Education Code 38083, from the legislature’s published database",
+    "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=EDC&sectionNum=38083.",
+    "dated": "Text in force January 1, 2027, read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "ca-sch-transport",
+   "state": "CA",
+   "gov": null,
+   "entity": "school_district",
+   "use": "rule",
+   "path": "small",
+   "name": "Student transportation up to $10,000",
+   "covers": "Hiring a private company to carry students needs no bids up to $10,000.",
+   "things": [
+    "student transportation",
+    "pupil transportation",
+    "school bus service"
+   ],
+   "min": null,
+   "max": 10000,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "whenever an expenditure of more than ten thousand dollars ($10,000) is involved, secure bids",
+   "cite": "Educ. Code 39802",
+   "source": {
+    "label": "California Education Code 39802, from the legislature’s published database",
+    "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=EDC&sectionNum=39802.",
+    "dated": "Text in force January 1, 2027, read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "ca-sch-state",
+   "state": "CA",
+   "gov": null,
+   "entity": "school_district",
+   "use": "rule",
+   "path": "state",
+   "name": "State contracts",
+   "covers": "A school district can use the contracts, master agreements and award schedules the state sets up for school districts, without its own bid.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "These school districts may, without further competitive bidding, utilize contracts, master agreements, multiple award schedules, cooperative agreements, or other types of agreements established by the department for use by school districts",
+   "cite": "Pub. Contract Code 10299(b)",
+   "source": {
+    "label": "California Public Contract Code 10299, from the legislature’s published database",
+    "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=PCC&sectionNum=10299.",
+    "dated": "Text in force January 1, 2027, read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
   },
   {
    "id": "den-g-pcard",
@@ -17767,6 +18361,65 @@
    "asks": "Purchases that skip bidding under § 20-64 are left out of this duty."
   },
   {
+   "id": "co-sch-policy",
+   "state": "CO",
+   "gov": null,
+   "entity": "school_district",
+   "use": "rule",
+   "path": "small",
+   "name": "The school board’s own bidding procedures",
+   "covers": "State law sets no figure. It tells each school board to adopt its own procedures for competitive bidding on goods and services.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "including procedures for competitive bidding in the purchase of goods and services, except professional services, for the district",
+   "cite": "C.R.S. § 22-32-109(1)(b)",
+   "source": {
+    "label": "Colorado Revised Statutes 2024, title 22, as published by the state",
+    "url": "https://content.leg.colorado.gov/sites/default/files/images/olls/crs2024-title-22.pdf",
+    "dated": "2024 edition, read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "co-sch-professional",
+   "state": "CO",
+   "gov": null,
+   "entity": "school_district",
+   "use": "rule",
+   "path": "exempt",
+   "name": "Professional services",
+   "covers": "The bidding procedures a school board must adopt leave out professional services.",
+   "things": [
+    "architect",
+    "engineer",
+    "attorney",
+    "audit"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "goods and services, except professional services",
+   "cite": "C.R.S. § 22-32-109(1)(b)",
+   "source": {
+    "label": "Colorado Revised Statutes 2024, title 22, as published by the state",
+    "url": "https://content.leg.colorado.gov/sites/default/files/images/olls/crs2024-title-22.pdf",
+    "dated": "2024 edition, read December 26, 2026"
+   },
+   "how": "official",
+   "asks": "The board’s own policy may still ask for proposals."
+  },
+  {
    "id": "ct-small",
    "state": "CT",
    "gov": null,
@@ -17936,6 +18589,38 @@
    },
    "how": "official",
    "asks": "Each legislative body must ratify the agreement after public comment (7-339c). The law allows the joint work; it does not say that purchases from private companies under it skip local bidding rules."
+  },
+  {
+   "id": "ct-sch-works",
+   "state": "CT",
+   "gov": null,
+   "entity": "school_district",
+   "use": "rule",
+   "path": "small",
+   "name": "State-aided building work under $10,000",
+   "covers": "A school building project that gets state money can place an order or contract under $10,000 without inviting bids.",
+   "things": [
+    "construction",
+    "building repair",
+    "renovation",
+    "remodeling"
+   ],
+   "min": null,
+   "max": 9999.99,
+   "only": "Only school buildings with a state grant",
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "change orders, those contracts or orders costing less than ten thousand dollars and those of an emergency nature",
+   "cite": "Conn. Gen. Stat. § 10-287(b)(1)",
+   "source": {
+    "label": "Connecticut General Statutes, chapter 173, as published by the General Assembly",
+    "url": "https://www.cga.ct.gov/current/pub/chap_173.htm",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
   },
   {
    "id": "dek-professional",
@@ -18160,6 +18845,64 @@
     "label": "Delaware Code, title 9, chapter 61 (Sussex County)",
     "url": "https://delcode.delaware.gov/title9/c061/index.html",
     "dated": "Read December 25, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "de-sch-small",
+   "state": "DE",
+   "gov": null,
+   "entity": "school_district",
+   "use": "rule",
+   "path": "small",
+   "name": "Below the state council’s limits",
+   "covers": "A school district can buy goods and services by the state’s small purchase steps below limits that a state council sets.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "whose annual probable cost is less than the threshold amount or amounts set by the Contracting and Purchasing Advisory Council pursuant to § 6913 of this title, may be made under small purchase procedures",
+   "cite": "29 Del. C. 6922(a)",
+   "source": {
+    "label": "Delaware Code, title 29, chapter 69, subchapter III, as published by the state",
+    "url": "https://delcode.delaware.gov/title29/c069/sc03/index.html",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": "The council’s current figures weren’t read at the source."
+  },
+  {
+   "id": "de-sch-books",
+   "state": "DE",
+   "gov": null,
+   "entity": "school_district",
+   "use": "rule",
+   "path": "sole_source",
+   "name": "Textbooks and teaching materials",
+   "covers": "Textbooks and related instructional materials count as sole source purchases by law.",
+   "things": [
+    "textbooks",
+    "instructional materials",
+    "curriculum"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Textbooks and related instructional materials are sole source purchases.",
+   "cite": "29 Del. C. 6925(a)",
+   "source": {
+    "label": "Delaware Code, title 29, chapter 69, subchapter III, as published by the state",
+    "url": "https://delcode.delaware.gov/title29/c069/sc03/index.html",
+    "dated": "Read December 26, 2026"
    },
    "how": "official",
    "asks": null
@@ -19307,6 +20050,99 @@
    "asks": null
   },
   {
+   "id": "fl-sch-state",
+   "state": "FL",
+   "gov": null,
+   "entity": "school_district",
+   "use": "rule",
+   "path": "state",
+   "name": "State term contracts",
+   "covers": "A school board can use the state’s purchasing agreements and term contracts, and has to look at them before it buys anything that isn’t academic.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [
+    {
+     "text": "Each bid specification says the state’s contracts were reviewed.",
+     "quote": "must include a statement indicating that the purchasing agreements and state term contracts available under s. 287.056 have been reviewed",
+     "cite": "s. 1010.04(1)(b), Fla. Stat."
+    }
+   ],
+   "quote": "shall review the purchasing agreements and state term contracts available under s. 287.056 to determine whether it is in the school board’s or the board of trustees’ economic advantage to use the agreements and contracts",
+   "cite": "s. 1010.04(1)(b), Fla. Stat.",
+   "source": {
+    "label": "Florida Statutes 1010.04, as published by the Florida Senate",
+    "url": "https://www.flsenate.gov/Laws/Statutes/2026/1010.04",
+    "dated": "2026 statutes, read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "fl-sch-consortium",
+   "state": "FL",
+   "gov": null,
+   "entity": "school_district",
+   "use": "rule",
+   "path": "coop",
+   "name": "Regional consortium programs",
+   "covers": "A school board can use the cooperative purchasing programs run by the state’s regional consortium service organizations.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Each district school board may also use the cooperative state purchasing programs managed through the regional consortium service organizations",
+   "cite": "s. 1010.04(1)(b), Fla. Stat.",
+   "source": {
+    "label": "Florida Statutes 1010.04, as published by the Florida Senate",
+    "url": "https://www.flsenate.gov/Laws/Statutes/2026/1010.04",
+    "dated": "2026 statutes, read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "fl-sch-county",
+   "state": "FL",
+   "gov": null,
+   "entity": "school_district",
+   "use": "rule",
+   "path": "piggyback",
+   "name": "The county’s contracts",
+   "covers": "Where the county’s purchasing agent buys for other governments, a school board can buy from the county’s current contracts at the same unit price.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "The county purchasing agent must have authority in law to buy for other governments.",
+     "quote": "In districts in which the county purchasing agent is authorized by law to make purchases for the benefit of other governmental agencies within the county",
+     "cite": "s. 1010.04(3), Fla. Stat."
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "shall have the option to purchase from the current county contracts at the unit price stated therein",
+   "cite": "s. 1010.04(3), Fla. Stat.",
+   "source": {
+    "label": "Florida Statutes 1010.04, as published by the Florida Senate",
+    "url": "https://www.flsenate.gov/Laws/Statutes/2026/1010.04",
+    "dated": "2026 statutes, read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
    "id": "ga-change",
    "state": "GA",
    "gov": null,
@@ -19708,6 +20544,38 @@
    },
    "how": "official",
    "asks": "This says where to advertise a bid. It doesn't say when one is needed. Public works notices go on the registry too, under § 36-91-20(b)(1)."
+  },
+  {
+   "id": "ga-sch-works",
+   "state": "GA",
+   "gov": null,
+   "entity": "school_district",
+   "use": "rule",
+   "path": "small",
+   "name": "School construction up to $250,000",
+   "covers": "A school board has to advertise a construction contract only when it is over $250,000.",
+   "things": [
+    "construction",
+    "building repair",
+    "renovation",
+    "remodeling"
+   ],
+   "min": null,
+   "max": 250000,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "shall be publicly advertised and awarded through an open and competitive process, regardless of the funding source",
+   "cite": "O.C.G.A. § 20-2-520(a)",
+   "source": {
+    "label": "Georgia House Bill 137 (2025), as passed by both houses",
+    "url": "https://www.legis.ga.gov/api/legislation/document/20252026/238483",
+    "dated": "2025 session, LC 47 3227/AP"
+   },
+   "how": "official",
+   "asks": "The board’s own policy can ask for bids or quotes at a lower price."
   },
   {
    "id": "hi-small-goods",
@@ -21034,6 +21902,47 @@
    "asks": null
   },
   {
+   "id": "hi-sch-cte",
+   "state": "HI",
+   "gov": null,
+   "entity": "school_district",
+   "use": "rule",
+   "path": "exempt",
+   "name": "Career and technical education materials",
+   "covers": "The Department of Education can buy materials, tools and training for career and technical classes outside the bidding code.",
+   "things": [
+    "career and technical education materials",
+    "vocational equipment",
+    "shop tools"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Purchases over $100,000 need three written quotes.",
+     "quote": "shall acquire three written quotes for purchases that exceed $100,000",
+     "cite": "Haw. Rev. Stat. 103D-102(b)(4)(L)(i)"
+    }
+   ],
+   "limits": [],
+   "approver": {
+    "text": "The superintendent of education approves awards over $500,000.",
+    "quote": "Awards over $500,000 shall be approved by the superintendent of education",
+    "cite": "Haw. Rev. Stat. 103D-102(b)(4)(L)(iii)"
+   },
+   "papers": [],
+   "quote": "Educational materials and related training for direct student instruction in career and technical education programs",
+   "cite": "Haw. Rev. Stat. 103D-102(b)(4)(L)",
+   "source": {
+    "label": "Hawaii Revised Statutes 103D-102, as published by the legislature",
+    "url": "https://data.capitol.hawaii.gov/hrscurrent/Vol02_Ch0046-0115/HRS0103D/HRS_0103D-0102.htm",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
    "id": "iac-build-big-1",
    "state": "IA",
    "gov": null,
@@ -22289,6 +23198,76 @@
    },
    "how": "official",
    "asks": "Check the city’s own code and purchasing policy: they set the real limit for goods and services."
+  },
+  {
+   "id": "ia-sch-build-1",
+   "state": "IA",
+   "gov": null,
+   "entity": "school_district",
+   "use": "rule",
+   "path": "small",
+   "name": "Smaller building work",
+   "covers": "State law asks for neither sealed bids nor quotes when a school district has building work estimated at $36,000 or less, or $51,000 where the district has 50,000 people or more.",
+   "things": [
+    "construction",
+    "building repair",
+    "renovation",
+    "remodeling"
+   ],
+   "min": null,
+   "max": 36000,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "for a school district having a population of less than fifty thousand, and for any other governmental entity.",
+   "cite": "Iowa Code 26.14(2)(e)",
+   "source": {
+    "label": "Iowa Code 2027, chapter 26, as published by the state",
+    "url": "https://www.legis.iowa.gov/docs/code/26.pdf",
+    "dated": "Iowa Code 2027 edition, read December 26, 2026"
+   },
+   "how": "official",
+   "asks": "The state can adjust these figures every other year under Iowa Code 314.1B, so check the ones in effect now."
+  },
+  {
+   "id": "ia-sch-build-2",
+   "state": "IA",
+   "gov": null,
+   "entity": "school_district",
+   "use": "rule",
+   "path": "small",
+   "name": "Building work on two quotes",
+   "covers": "Building work by a school district above $36,000 and up to $100,000 can go out on competitive quotes instead of sealed bids. The lower figure is $51,000 where the district has 50,000 people or more.",
+   "things": [
+    "construction",
+    "building repair",
+    "renovation",
+    "remodeling"
+   ],
+   "min": 36000.01,
+   "max": 100000,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Make a good faith effort to get quotes from at least two contractors who regularly do such work.",
+     "quote": "the governmental entity shall make a good faith effort to obtain quotations for the work from at least two contractors regularly engaged in such work prior to letting a contract",
+     "cite": "Iowa Code 26.14(3)(a)"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Competitive quotations shall be required for a public improvement having an estimated total cost that exceeds the applicable threshold amount provided in this section, but is less than the competitive bid threshold established in section 26.3.",
+   "cite": "Iowa Code 26.14(1), 26.14(2)(e) and 26.3(1)",
+   "source": {
+    "label": "Iowa Code 2027, chapter 26, as published by the state",
+    "url": "https://www.legis.iowa.gov/docs/code/26.pdf",
+    "dated": "Iowa Code 2027 edition, read December 26, 2026"
+   },
+   "how": "official",
+   "asks": "The state can adjust these figures every other year under Iowa Code 314.1B, so check the ones in effect now."
   },
   {
    "id": "id-small",
@@ -23547,6 +24526,38 @@
    },
    "how": "official",
    "asks": "This is still a published competition; it only changes how the winner is picked."
+  },
+  {
+   "id": "id-sch-books",
+   "state": "ID",
+   "gov": null,
+   "entity": "school_district",
+   "use": "rule",
+   "path": "exempt",
+   "name": "Curricular materials",
+   "covers": "A school district buys its textbooks and other curricular materials outside the state bidding steps.",
+   "things": [
+    "curricular materials",
+    "textbooks",
+    "instructional materials",
+    "curriculum"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Except for the purchase of curricular materials as defined in section 33-118A",
+   "cite": "Idaho Code 33-601(2)",
+   "source": {
+    "label": "Idaho Code 33-601, as published by the legislature",
+    "url": "https://legislature.idaho.gov/statutesrules/idstat/Title33/T33CH6/SECT33-601/",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
   },
   {
    "id": "ilk-small",
@@ -25520,6 +26531,36 @@
    "asks": null
   },
   {
+   "id": "in-sch-ag",
+   "state": "IN",
+   "gov": null,
+   "entity": "school_district",
+   "use": "rule",
+   "path": "exempt",
+   "name": "Food grown by a student agriculture program",
+   "covers": "A school can buy up to $10,000 a year of food from a youth agricultural education program, with no bids or quotes.",
+   "things": [
+    "food from a student farm",
+    "student-grown food"
+   ],
+   "min": null,
+   "max": 10000,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "a purchasing agency may purchase up to ten thousand dollars ($10,000) of the food per fiscal year from the youth agricultural education program",
+   "cite": "IC 5-22-8-1.5(b)",
+   "source": {
+    "label": "Indiana Code 2026, title 5, article 22, as published by the state",
+    "url": "https://iga.in.gov/ic/2026/Title_5.pdf",
+    "dated": "2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
    "id": "ks-county-works",
    "state": "KS",
    "gov": null,
@@ -25873,6 +26914,236 @@
     "label": "Kansas Statutes 13-1017",
     "url": "https://ksrevisor.gov/statutes/chapters/ch13/013_010_0017.html",
     "dated": "Read December 25, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "ks-sch-small",
+   "state": "KS",
+   "gov": null,
+   "entity": "school_district",
+   "use": "rule",
+   "path": "small",
+   "name": "Goods up to $20,000",
+   "covers": "A school district can buy materials and goods for $20,000 or less without sealed proposals.",
+   "things": [],
+   "min": null,
+   "max": 20000,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "no expenditure involving an amount greater than $20,000 for construction, reconstruction or remodeling or for the purchase of materials, goods or wares shall be made by the board of education of any school district except upon sealed proposals",
+   "cite": "K.S.A. 72-1151(a)",
+   "source": {
+    "label": "Kansas Statutes 72-1151, as published by the Revisor of Statutes",
+    "url": "https://ksrevisor.gov/statutes/chapters/ch72/072_011_0051.html",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "ks-sch-works",
+   "state": "KS",
+   "gov": null,
+   "entity": "school_district",
+   "use": "rule",
+   "path": "small",
+   "name": "Construction up to $20,000",
+   "covers": "A school district can build, rebuild or remodel for $20,000 or less without sealed proposals.",
+   "things": [
+    "construction",
+    "building repair",
+    "renovation",
+    "remodeling"
+   ],
+   "min": null,
+   "max": 20000,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "no expenditure involving an amount greater than $20,000 for construction, reconstruction or remodeling or for the purchase of materials, goods or wares shall be made by the board of education of any school district except upon sealed proposals",
+   "cite": "K.S.A. 72-1151(a)",
+   "source": {
+    "label": "Kansas Statutes 72-1151, as published by the Revisor of Statutes",
+    "url": "https://ksrevisor.gov/statutes/chapters/ch72/072_011_0051.html",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "ks-sch-services",
+   "state": "KS",
+   "gov": null,
+   "entity": "school_district",
+   "use": "rule",
+   "path": "exempt",
+   "name": "Services",
+   "covers": "The school bid law doesn’t cover services, at any price.",
+   "things": [
+    "janitorial services",
+    "cleaning",
+    "consulting",
+    "training",
+    "maintenance",
+    "inspection",
+    "printing",
+    "security services",
+    "student transportation"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "Construction, reconstruction and remodeling still need sealed proposals over $20,000.",
+     "quote": "greater than $20,000 for construction, reconstruction or remodeling",
+     "cite": "K.S.A. 72-1151(a)"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "The provisions of subsection (a) do not apply to expenditures by a board of education for the purchase of: (1) Services;",
+   "cite": "K.S.A. 72-1151(b)(1)",
+   "source": {
+    "label": "Kansas Statutes 72-1151, as published by the Revisor of Statutes",
+    "url": "https://ksrevisor.gov/statutes/chapters/ch72/072_011_0051.html",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "ks-sch-curriculum",
+   "state": "KS",
+   "gov": null,
+   "entity": "school_district",
+   "use": "rule",
+   "path": "exempt",
+   "name": "Copyrighted curriculum",
+   "covers": "Teaching materials that are tied to the curriculum and under copyright need no sealed proposals.",
+   "things": [
+    "curriculum",
+    "textbooks",
+    "instructional materials"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "educational materials directly related to curriculum and secured by copyright",
+   "cite": "K.S.A. 72-1151(b)(3)",
+   "source": {
+    "label": "Kansas Statutes 72-1151, as published by the Revisor of Statutes",
+    "url": "https://ksrevisor.gov/statutes/chapters/ch72/072_011_0051.html",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "ks-sch-food",
+   "state": "KS",
+   "gov": null,
+   "entity": "school_district",
+   "use": "rule",
+   "path": "exempt",
+   "name": "Food and motor fuel",
+   "covers": "Food for a child nutrition program, and motor fuel for transportation, need no sealed proposals under state law.",
+   "things": [
+    "cafeteria food",
+    "school food",
+    "motor fuel",
+    "diesel",
+    "gasoline"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "food and foodstuffs necessary for the implementation or operation of any child nutrition program",
+   "cite": "K.S.A. 72-1151(b)(4) and (5)",
+   "source": {
+    "label": "Kansas Statutes 72-1151, as published by the Revisor of Statutes",
+    "url": "https://ksrevisor.gov/statutes/chapters/ch72/072_011_0051.html",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": "Federal meal money brings its own federal buying rules."
+  },
+  {
+   "id": "ks-sch-state",
+   "state": "KS",
+   "gov": null,
+   "entity": "school_district",
+   "use": "rule",
+   "path": "state",
+   "name": "State contracts and state prices",
+   "covers": "A school district can buy goods from a supplier on a state contract, or from one that honors the state’s price, without its own bid.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "From vendors who have entered into contracts with the state director of purchases pursuant to state purchasing statutes",
+   "cite": "K.S.A. 72-1151(b)(9)(A)",
+   "source": {
+    "label": "Kansas Statutes 72-1151, as published by the Revisor of Statutes",
+    "url": "https://ksrevisor.gov/statutes/chapters/ch72/072_011_0051.html",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "ks-sch-coop",
+   "state": "KS",
+   "gov": null,
+   "entity": "school_district",
+   "use": "rule",
+   "path": "coop",
+   "name": "Federal, national and other state contracts",
+   "covers": "A school district can buy goods at the prices in a federal, national or other state contract that a government agency runs.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "The supplier agrees to honor the contract’s prices.",
+     "quote": "Agreement of the vendor to honor the contract prices",
+     "cite": "K.S.A. 72-1151(b)(9)(C)(i)"
+    }
+   ],
+   "limits": [],
+   "approver": {
+    "text": "The school board approves a purchase over $20,000.",
+    "quote": "approval by the board of education for expenditures in an amount greater than $20,000",
+    "cite": "K.S.A. 72-1151(b)(9)(C)(ii)"
+   },
+   "papers": [],
+   "quote": "under the same pricing provisions established in federal, national or other state contracts facilitated by a federal or local governmental entity or agency",
+   "cite": "K.S.A. 72-1151(b)(9)(C)",
+   "source": {
+    "label": "Kansas Statutes 72-1151, as published by the Revisor of Statutes",
+    "url": "https://ksrevisor.gov/statutes/chapters/ch72/072_011_0051.html",
+    "dated": "Read December 26, 2026"
    },
    "how": "official",
    "asks": null
@@ -27033,6 +28304,33 @@
    },
    "how": "official",
    "asks": "The section says to give preference. It does not say in words that no bids are needed. KRS 197.210 was not read."
+  },
+  {
+   "id": "ky-sch-below",
+   "state": "KY",
+   "gov": null,
+   "entity": "school_district",
+   "use": "rule",
+   "path": "special",
+   "name": "A better price than the state, GSA or co-op contract",
+   "covers": "A school board can buy supplies and equipment without advertising when a supplier beats the price on a state, federal or co-op contract for the same specification.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "are available for purchase elsewhere at a lower price. A board of education may purchase those supplies and equipment without advertising for bids if",
+   "cite": "KRS 424.260(3)(a)",
+   "source": {
+    "label": "Kentucky Revised Statutes 424.260, as published by the legislature",
+    "url": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=57560",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
   },
   {
    "id": "la-small-1",
@@ -28405,6 +29703,39 @@
    },
    "how": "official",
    "asks": "Larger changes must also be recorded with the parish recorder of mortgages (38:2222)."
+  },
+  {
+   "id": "la-sch-group",
+   "state": "LA",
+   "gov": null,
+   "entity": "school_district",
+   "use": "rule",
+   "path": "coop",
+   "name": "A school group purchasing organization",
+   "covers": "A school board can buy materials, equipment and supplies through a qualified group purchasing organization.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "The price is lower than the state contract’s, or the state has no contract for it.",
+     "quote": "if either the price is less than that for the same or substantially similar materials, equipment, or supplies on the state contract or bid list",
+     "cite": "La. R.S. 38:2212.1(N)(4)"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "A school board may purchase materials, equipment, or supplies directly from or through a qualified group purchasing organization",
+   "cite": "La. R.S. 38:2212.1(N)(4)",
+   "source": {
+    "label": "Louisiana Revised Statutes 38:2212.1, as published by the legislature",
+    "url": "https://legis.la.gov/legis/Law.aspx?d=94917",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
   },
   {
    "id": "ma-small-1",
@@ -30216,6 +31547,104 @@
    "asks": "This is a competition on qualifications, with public notice. A project under $300,000 is exempt from it."
   },
   {
+   "id": "ma-sch-small-1",
+   "state": "MA",
+   "gov": null,
+   "entity": "school_district",
+   "use": "rule",
+   "path": "small",
+   "name": "Under $10,000",
+   "covers": "A school district can buy a supply or service under $10,000 on sound business practices, with no set number of quotes.",
+   "things": [],
+   "min": null,
+   "max": 9999.99,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "A procurement in the amount of less than $10,000 shall be obtained through the exercise of sound business practices.",
+   "cite": "G.L. c. 30B, s. 4(c)",
+   "source": {
+    "label": "Massachusetts General Laws, chapter 30B, section 4, as published by the legislature",
+    "url": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleIII/Chapter30B/Section4",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "ma-sch-small-2",
+   "state": "MA",
+   "gov": null,
+   "entity": "school_district",
+   "use": "rule",
+   "path": "small",
+   "name": "Three written quotes, up to $100,000",
+   "covers": "A school district can buy a supply or service from $10,000 to $100,000 on three written quotes. Other local governments stop at $50,000.",
+   "things": [],
+   "min": 10000,
+   "max": 100000,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [
+    {
+     "text": "Keep the names, dates and amounts of the quotes.",
+     "quote": "The procurement officer shall record the: (i) names and addresses of all person from whom quotations were sought",
+     "cite": "G.L. c. 30B, s. 4(a)"
+    }
+   ],
+   "quote": "for the procurement of a supply or service for a municipal or regional school district, such amount shall be $10,000 or greater but not more than $100,000",
+   "cite": "G.L. c. 30B, s. 4(a)",
+   "source": {
+    "label": "Massachusetts General Laws, chapter 30B, section 4, as published by the legislature",
+    "url": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleIII/Chapter30B/Section4",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "ma-sch-sole-books",
+   "state": "MA",
+   "gov": null,
+   "entity": "school_district",
+   "use": "rule",
+   "path": "sole_source",
+   "name": "Books, curriculum and educational software from one source",
+   "covers": "A school can buy library books, textbooks, courses and educational software without competition, at any price, when only one source sells it.",
+   "things": [
+    "textbooks",
+    "library books",
+    "curriculum",
+    "educational software"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "The procurement officer writes down that only one practicable source exists, after looking.",
+     "quote": "the procurement officer determines in writing that only one practicable source for the required supply or service exists",
+     "cite": "G.L. c. 30B, s. 7(a)"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "any contract for the procurement of library books, school textbooks, educational programs, educational courses, educational curricula in any media including educational software",
+   "cite": "G.L. c. 30B, s. 7(a)",
+   "source": {
+    "label": "Massachusetts General Laws, chapter 30B, section 7, as published by the legislature",
+    "url": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleIII/Chapter30B/Section7",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
    "id": "mdk-small",
    "state": "MD",
    "gov": null,
@@ -30551,6 +31980,157 @@
    },
    "how": "official",
    "asks": "An outside purchase made under the agreement still follows the buying rules that apply."
+  },
+  {
+   "id": "md-sch-small",
+   "state": "MD",
+   "gov": null,
+   "entity": "school_district",
+   "use": "rule",
+   "path": "small",
+   "name": "Goods up to $100,000",
+   "covers": "A county school board can buy supplies and equipment for $100,000 or less without advertising for bids.",
+   "things": [],
+   "min": null,
+   "max": 100000,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "if the cost of any school building, improvement, supplies, or equipment is more than $100,000, the county board, at least 2 weeks before bids are to be filed, shall advertise for bids",
+   "cite": "Md. Educ. § 5-112(b)(1)",
+   "source": {
+    "label": "Maryland Education Article 5-112, as published by the General Assembly",
+    "url": "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=ged&section=5-112",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": "The county board’s own policy can ask for quotes below this."
+  },
+  {
+   "id": "md-sch-works",
+   "state": "MD",
+   "gov": null,
+   "entity": "school_district",
+   "use": "rule",
+   "path": "small",
+   "name": "School building work up to $100,000",
+   "covers": "A county school board can build or improve a school for $100,000 or less without advertising for bids.",
+   "things": [
+    "construction",
+    "building repair",
+    "renovation",
+    "remodeling"
+   ],
+   "min": null,
+   "max": 100000,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "if the cost of any school building, improvement, supplies, or equipment is more than $100,000, the county board, at least 2 weeks before bids are to be filed, shall advertise for bids",
+   "cite": "Md. Educ. § 5-112(b)(1)",
+   "source": {
+    "label": "Maryland Education Article 5-112, as published by the General Assembly",
+    "url": "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=ged&section=5-112",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": "The county board’s own policy can ask for quotes below this."
+  },
+  {
+   "id": "md-sch-books",
+   "state": "MD",
+   "gov": null,
+   "entity": "school_district",
+   "use": "rule",
+   "path": "exempt",
+   "name": "Books and teaching materials",
+   "covers": "Books and other materials of instruction are outside the school bid law.",
+   "things": [
+    "books",
+    "textbooks",
+    "instructional materials",
+    "curriculum"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Contracts for the purchase of books and other materials of instruction",
+   "cite": "Md. Educ. § 5-112(a)(1)",
+   "source": {
+    "label": "Maryland Education Article 5-112, as published by the General Assembly",
+    "url": "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=ged&section=5-112",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "md-sch-emergency",
+   "state": "MD",
+   "gov": null,
+   "entity": "school_district",
+   "use": "rule",
+   "path": "emergency",
+   "name": "Emergency repairs",
+   "covers": "Emergency repairs are outside the school bid law.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Emergency repairs",
+   "cite": "Md. Educ. § 5-112(a)(2)",
+   "source": {
+    "label": "Maryland Education Article 5-112, as published by the General Assembly",
+    "url": "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=ged&section=5-112",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "md-sch-coop",
+   "state": "MD",
+   "gov": null,
+   "entity": "school_district",
+   "use": "rule",
+   "path": "coop",
+   "name": "Contracts other public agencies bid",
+   "covers": "A county school board can join a contract for goods awarded by another public agency or a public purchasing group.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "The lead agency must have used public bidding.",
+     "quote": "if the lead agency for the contract follows public bidding procedures",
+     "cite": "Md. Educ. § 5-112(a)(3)"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "a county board’s participation in contracts for goods or commodities that are awarded by other public agencies or by intergovernmental purchasing organizations",
+   "cite": "Md. Educ. § 5-112(a)(3)",
+   "source": {
+    "label": "Maryland Education Article 5-112, as published by the General Assembly",
+    "url": "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=ged&section=5-112",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
   },
   {
    "id": "mek-small-1",
@@ -30917,6 +32497,106 @@
    },
    "how": "official",
    "asks": "Above $250,000, architects, engineers and energy conservation contracts are still outside this rule. Local and state school funding rules may ask for bids at lower amounts."
+  },
+  {
+   "id": "me-sch-works",
+   "state": "ME",
+   "gov": null,
+   "entity": "school_district",
+   "use": "rule",
+   "path": "small",
+   "name": "School building work up to $250,000",
+   "covers": "Building, altering or repairing a school needs competitive bids only when the total is over $250,000.",
+   "things": [
+    "construction",
+    "building repair",
+    "renovation",
+    "remodeling"
+   ],
+   "min": null,
+   "max": 250000,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "Projects within six months count together.",
+     "quote": "within a 6-month period and the total of those projects exceeds $250,000, the contracts for those projects must be awarded by competitive bid",
+     "cite": "5 M.R.S. 1743-A"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "Any contract for the construction, major alteration or repair of school buildings involving a total cost in excess of $250,000",
+   "cite": "5 M.R.S. 1743-A",
+   "source": {
+    "label": "Maine Revised Statutes, title 5, section 1743-A, as published by the legislature",
+    "url": "https://legislature.maine.gov/statutes/5/title5sec1743-A.html",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "me-sch-professional",
+   "state": "ME",
+   "gov": null,
+   "entity": "school_district",
+   "use": "rule",
+   "path": "exempt",
+   "name": "Architects, engineers and energy services",
+   "covers": "Professional, architectural, engineering and energy conservation contracts on a school building are outside the bid rule.",
+   "things": [
+    "architect",
+    "engineer",
+    "energy conservation"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "except contracts for professional, architectural and engineering services and contracts for energy conservation services",
+   "cite": "5 M.R.S. 1743-A",
+   "source": {
+    "label": "Maine Revised Statutes, title 5, section 1743-A, as published by the legislature",
+    "url": "https://legislature.maine.gov/statutes/5/title5sec1743-A.html",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "me-sch-bus",
+   "state": "ME",
+   "gov": null,
+   "entity": "school_district",
+   "use": "rule",
+   "path": "small",
+   "name": "Bus service under $4,000",
+   "covers": "A contract for school bus service under $4,000 needs no sealed bids.",
+   "things": [
+    "bus service",
+    "student transportation",
+    "school bus service"
+   ],
+   "min": null,
+   "max": 3999.99,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Contracts for bus services under $4,000",
+   "cite": "20-A M.R.S. 5402(5)(A)",
+   "source": {
+    "label": "Maine Revised Statutes, title 20-A, section 5402, as published by the legislature",
+    "url": "https://legislature.maine.gov/statutes/20-A/title20-Asec5402.html",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
   },
   {
    "id": "mic-road-small",
@@ -31352,6 +33032,123 @@
    },
    "how": "official",
    "asks": "The section allows the sale. It does not say that a local bidding rule is waived, so check the charter or local policy."
+  },
+  {
+   "id": "mi-sch-small",
+   "state": "MI",
+   "gov": null,
+   "entity": "school_district",
+   "use": "rule",
+   "path": "small",
+   "name": "Supplies and equipment up to the yearly limit",
+   "covers": "A school district can buy supplies, materials and equipment without competitive bids when one transaction costs less than $20,959, a figure that is adjusted each year.",
+   "things": [],
+   "min": null,
+   "max": 20958.99,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "shall not purchase an item or a group of items in a single transaction costing $20,959.00 or more unless competitive bids are obtained for those items and the purchase of those items is approved by the school board",
+   "cite": "MCL 380.1274(2)",
+   "source": {
+    "label": "Michigan Compiled Laws 380.1274, as published by the legislature",
+    "url": "https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-380-1274",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": "The figure rises every year with prices. The state publishes the current one, which is well above the $20,959 printed in the law, so check this year’s."
+  },
+  {
+   "id": "mi-sch-works",
+   "state": "MI",
+   "gov": null,
+   "entity": "school_district",
+   "use": "rule",
+   "path": "small",
+   "name": "Repairs and building work up to the yearly limit",
+   "covers": "A school district can build, renovate or repair for less than $20,959 without competitive bids, a figure that is adjusted each year.",
+   "things": [
+    "construction",
+    "building repair",
+    "renovation",
+    "remodeling"
+   ],
+   "min": null,
+   "max": 20958.99,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "This section does not apply to buildings, renovations, or repairs costing less than $20,959.00 or to repair work normally performed by school district",
+   "cite": "MCL 380.1267(8)",
+   "source": {
+    "label": "Michigan Compiled Laws 380.1267, as published by the legislature",
+    "url": "https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-380-1267",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": "The figure rises every year with prices. The state publishes the current one, which is well above the $20,959 printed in the law, so check this year’s."
+  },
+  {
+   "id": "mi-sch-food",
+   "state": "MI",
+   "gov": null,
+   "entity": "school_district",
+   "use": "rule",
+   "path": "small",
+   "name": "Food under $100,000",
+   "covers": "A school district can buy food without competitive bids when one transaction is under $100,000.",
+   "things": [
+    "food",
+    "cafeteria food",
+    "school food"
+   ],
+   "min": null,
+   "max": 99999.99,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "is not required to obtain competitive bids for purchasing food unless the food is purchased in a single transaction costing $100,000.00 or more",
+   "cite": "MCL 380.1274(5)",
+   "source": {
+    "label": "Michigan Compiled Laws 380.1274, as published by the legislature",
+    "url": "https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-380-1274",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "mi-sch-state",
+   "state": "MI",
+   "gov": null,
+   "entity": "school_district",
+   "use": "rule",
+   "path": "state",
+   "name": "The state’s bulk purchasing program",
+   "covers": "Items bought through the state’s cooperative bulk purchasing program (MiDEAL) need no bids of the district’s own.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "is not required to obtain competitive bids for items purchased through the cooperative bulk purchasing program operated by the department of management and budget",
+   "cite": "MCL 380.1274(4)",
+   "source": {
+    "label": "Michigan Compiled Laws 380.1274, as published by the legislature",
+    "url": "https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-380-1274",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
   },
   {
    "id": "mn-small-1",
@@ -32521,6 +34318,125 @@
    "asks": null
   },
   {
+   "id": "mn-sch-books",
+   "state": "MN",
+   "gov": null,
+   "entity": "school_district",
+   "use": "rule",
+   "path": "exempt",
+   "name": "Copyrighted books and software",
+   "covers": "A school board buys copyrighted books and information systems software without advertising for bids, at any price.",
+   "things": [
+    "books",
+    "textbooks",
+    "software"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "except books registered under the copyright laws and information systems software",
+   "cite": "Minn. Stat. 123B.52, subd. 1",
+   "source": {
+    "label": "Minnesota Statutes 123B.52, as published by the Revisor of Statutes",
+    "url": "https://www.revisor.mn.gov/statutes/cite/123B.52",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "mn-sch-food",
+   "state": "MN",
+   "gov": null,
+   "entity": "school_district",
+   "use": "rule",
+   "path": "exempt",
+   "name": "Perishable food",
+   "covers": "Perishable food can be bought at any price by direct negotiation, on two or more written quotes when possible.",
+   "things": [
+    "perishable food",
+    "produce",
+    "fresh fruit",
+    "fresh vegetables"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Get two or more written quotes when possible, and keep them a year.",
+     "quote": "by obtaining two or more written quotations for the purchase or sale, when possible",
+     "cite": "Minn. Stat. 123B.52, subd. 1"
+    }
+   ],
+   "limits": [
+    {
+     "text": "Not milk for school lunches.",
+     "quote": "except milk for school lunches",
+     "cite": "Minn. Stat. 123B.52, subd. 1"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "Contracts for the purchase of perishable food items, except milk for school lunches and vocational training programs, in any amount may be made by direct negotiation",
+   "cite": "Minn. Stat. 123B.52, subd. 1",
+   "source": {
+    "label": "Minnesota Statutes 123B.52, as published by the Revisor of Statutes",
+    "url": "https://www.revisor.mn.gov/statutes/cite/123B.52",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "mn-sch-bus",
+   "state": "MN",
+   "gov": null,
+   "entity": "school_district",
+   "use": "rule",
+   "path": "exempt",
+   "name": "Student transportation and fuel",
+   "covers": "A contract to carry students, or for heating or vehicle fuel, can be negotiated directly instead of bid.",
+   "things": [
+    "student transportation",
+    "school bus service",
+    "heating fuel",
+    "diesel",
+    "gasoline"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Publish a request for quotes at least 30 days before a negotiated award.",
+     "quote": "At least 30 days before awarding a directly negotiated contract, the district must, by published notice, request quotations",
+     "cite": "Minn. Stat. 123B.52, subd. 3"
+    },
+    {
+     "text": "Get two or more written quotes when possible.",
+     "quote": "by obtaining two or more written quotations for the service when possible",
+     "cite": "Minn. Stat. 123B.52, subd. 3"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "a contract for the transportation of school children, or a contract for the purchase of petroleum heating fuel or fuel for vehicles may be made by direct negotiation",
+   "cite": "Minn. Stat. 123B.52, subd. 3",
+   "source": {
+    "label": "Minnesota Statutes 123B.52, as published by the Revisor of Statutes",
+    "url": "https://www.revisor.mn.gov/statutes/cite/123B.52",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
    "id": "mok-small",
    "state": "MO",
    "gov": null,
@@ -33421,6 +35337,38 @@
    },
    "how": "official",
    "asks": "The section allows the sale. It does not say local bidding is waived, so a county over $12,000 should check first."
+  },
+  {
+   "id": "mo-sch-works",
+   "state": "MO",
+   "gov": null,
+   "entity": "school_district",
+   "use": "rule",
+   "path": "small",
+   "name": "Building work up to $50,000",
+   "covers": "A school district has to advertise for bids on construction only when it may cost more than $50,000.",
+   "things": [
+    "construction",
+    "building repair",
+    "renovation",
+    "remodeling"
+   ],
+   "min": null,
+   "max": 50000,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Any school district authorizing the construction of facilities which may exceed an expenditure of fifty thousand dollars shall publicly advertise",
+   "cite": "RSMo 177.086.1",
+   "source": {
+    "label": "Missouri Revised Statutes 177.086, as published by the Revisor of Statutes",
+    "url": "https://revisor.mo.gov/main/OneSection.aspx?section=177.086",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
   },
   {
    "id": "ms-small-1",
@@ -35682,6 +37630,201 @@
    "asks": "This applies to a bid already run; it is not a way to skip bids."
   },
   {
+   "id": "mt-sch-small",
+   "state": "MT",
+   "gov": null,
+   "entity": "school_district",
+   "use": "rule",
+   "path": "small",
+   "name": "Up to $80,000",
+   "covers": "A school district can buy supplies, furnishings, building work or repairs for $80,000 or less without advertising for bids.",
+   "things": [],
+   "min": null,
+   "max": 80000,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "whenever any building, furnishing, repairing, or other work for the benefit of the district or purchasing of supplies for the district is necessary, the work done or the purchase made must be by contract if the sum exceeds $80,000",
+   "cite": "MCA 20-9-204(3)(a)",
+   "source": {
+    "label": "Montana Code Annotated 20-9-204, as published by the legislature",
+    "url": "https://mca.legmt.gov/bills/mca/title_0200/chapter_0090/part_0020/section_0040/0200-0090-0020-0040.html",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "mt-sch-professional",
+   "state": "MT",
+   "gov": null,
+   "entity": "school_district",
+   "use": "rule",
+   "path": "exempt",
+   "name": "Named professions",
+   "covers": "Engineers, architects, health care providers, attorneys, accountants and a few other professions are hired without bids.",
+   "things": [
+    "engineer",
+    "architect",
+    "surveyor",
+    "attorney",
+    "accountant",
+    "nurse",
+    "physician",
+    "real estate appraiser"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "The bidding requirements applicable to services performed for the benefit of the district under this section do not apply to: (i) a registered professional engineer, surveyor, real estate appraiser, or registered architect",
+   "cite": "MCA 20-9-204(3)(b)",
+   "source": {
+    "label": "Montana Code Annotated 20-9-204, as published by the legislature",
+    "url": "https://mca.legmt.gov/bills/mca/title_0200/chapter_0090/part_0020/section_0040/0200-0090-0020-0040.html",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "mt-sch-coop",
+   "state": "MT",
+   "gov": null,
+   "entity": "school_district",
+   "use": "rule",
+   "path": "coop",
+   "name": "A school purchasing co-op",
+   "covers": "A district in a cooperative purchasing group can buy supplies and services through it without its own bid.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "The group has a public master list of items with prices, and lets any vendor compete at least twice a year.",
+     "quote": "has a publicly available master list of items available with pricing included and provides an opportunity at least twice yearly for any vendor, including a Montana vendor, to compete",
+     "cite": "MCA 20-9-204(4)"
+    }
+   ],
+   "limits": [
+    {
+     "text": "The contract is one shared with other school districts.",
+     "quote": "A district may enter into a cooperative purchasing contract for the procurement of supplies or services with one or more districts.",
+     "cite": "MCA 20-9-204(4)"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "A district participating in a cooperative purchasing group may purchase supplies and services through the group without complying with the provisions of subsection (3) if",
+   "cite": "MCA 20-9-204(4)",
+   "source": {
+    "label": "Montana Code Annotated 20-9-204, as published by the legislature",
+    "url": "https://mca.legmt.gov/bills/mca/title_0200/chapter_0090/part_0020/section_0040/0200-0090-0020-0040.html",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "mt-sch-emergency",
+   "state": "MT",
+   "gov": null,
+   "entity": "school_district",
+   "use": "rule",
+   "path": "emergency",
+   "name": "Unforeseen emergencies",
+   "covers": "A need that must be met because of an unforeseen emergency is outside the bid rule.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Except for district needs that must be met because of an unforeseen emergency, as defined in 20-3-322(6)",
+   "cite": "MCA 20-9-204(3)(a)",
+   "source": {
+    "label": "Montana Code Annotated 20-9-204, as published by the legislature",
+    "url": "https://mca.legmt.gov/bills/mca/title_0200/chapter_0090/part_0020/section_0040/0200-0090-0020-0040.html",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "mt-sch-energy",
+   "state": "MT",
+   "gov": null,
+   "entity": "school_district",
+   "use": "rule",
+   "path": "exempt",
+   "name": "Energy audits and performance contracts",
+   "covers": "An investment grade energy audit or an energy performance contract is outside the bid rule.",
+   "things": [
+    "energy audit",
+    "energy performance contract"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Subsection (3) does not apply to the solicitation or award of a contract for an investment grade energy audit or an energy performance contract",
+   "cite": "MCA 20-9-204(6)",
+   "source": {
+    "label": "Montana Code Annotated 20-9-204, as published by the legislature",
+    "url": "https://mca.legmt.gov/bills/mca/title_0200/chapter_0090/part_0020/section_0040/0200-0090-0020-0040.html",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "mt-sch-bus",
+   "state": "MT",
+   "gov": null,
+   "entity": "school_district",
+   "use": "rule",
+   "path": "special",
+   "name": "Renewing the school bus contractor",
+   "covers": "A district can negotiate again with its current bus contractor instead of taking bids.",
+   "things": [
+    "student transportation",
+    "school bus service"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "It is approved at a public meeting that was advertised a week before.",
+     "quote": "Such a negotiated contract can be entered into only at a public meeting of the trustees",
+     "cite": "MCA 20-10-125(1)(b)"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "negotiate a new contract with the current school bus contractor, provided the negotiated contract costs do not exceed by more than 12% per year the basic costs of the previous year's contract",
+   "cite": "MCA 20-10-125(1)(b)",
+   "source": {
+    "label": "Montana Code Annotated 20-10-125, as published by the legislature",
+    "url": "https://mca.legmt.gov/bills/mca/title_0200/chapter_0100/part_0010/section_0250/0200-0100-0010-0250.html",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
    "id": "nc-small-1",
    "state": "NC",
    "gov": null,
@@ -36564,6 +38707,66 @@
    },
    "how": "official",
    "asks": "This lets governments act together. It does not by itself excuse them from bidding when they buy from a private seller."
+  },
+  {
+   "id": "nc-sch-books",
+   "state": "NC",
+   "gov": null,
+   "entity": "school_district",
+   "use": "rule",
+   "path": "exempt",
+   "name": "Published books and periodicals",
+   "covers": "A school board doesn’t have to follow the bidding article for published books, manuscripts, maps, pamphlets and periodicals.",
+   "things": [
+    "books",
+    "textbooks",
+    "library books",
+    "periodicals",
+    "maps"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Compliance with Article 8 of Chapter 143 of the General Statutes is not mandatory for the purchase of published books, manuscripts, maps, pamphlets, and periodicals.",
+   "cite": "N.C. Gen. Stat. § 115C-522(a)",
+   "source": {
+    "label": "North Carolina General Statutes 115C-522, as published by the General Assembly",
+    "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_115C/GS_115C-522.html",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "nc-sch-state",
+   "state": "NC",
+   "gov": null,
+   "entity": "school_district",
+   "use": "rule",
+   "path": "state",
+   "name": "State contracts",
+   "covers": "A school board can buy supplies, equipment and materials from the state’s own contracts.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "These purchases may be made from contracts made by the Department of Administration.",
+   "cite": "N.C. Gen. Stat. § 115C-522(a)",
+   "source": {
+    "label": "North Carolina General Statutes 115C-522, as published by the General Assembly",
+    "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_115C/GS_115C-522.html",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
   },
   {
    "id": "nd-works",
@@ -37645,6 +39848,227 @@
    },
    "how": "official",
    "asks": "The section gives the power to contract and does not mention bidding."
+  },
+  {
+   "id": "nd-sch-small",
+   "state": "ND",
+   "gov": null,
+   "entity": "school_district",
+   "use": "rule",
+   "path": "small",
+   "name": "Up to $50,000",
+   "covers": "A school district can sign a contract of $50,000 or less without notice and sealed bids.",
+   "things": [],
+   "min": null,
+   "max": 50000,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "may not enter a contract involving the expenditure of an aggregate amount greater than fifty thousand dollars unless the school board has given ten days' notice",
+   "cite": "N.D.C.C. 15.1-09-34(1)",
+   "source": {
+    "label": "North Dakota Century Code, chapter 15.1-09, as published by the legislature",
+    "url": "https://ndlegis.gov/cencode/t15-1c09.pdf",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "nd-sch-books",
+   "state": "ND",
+   "gov": null,
+   "entity": "school_district",
+   "use": "rule",
+   "path": "exempt",
+   "name": "Textbooks and reference books",
+   "covers": "Textbooks and reference books need no sealed bids.",
+   "things": [
+    "textbooks",
+    "reference books",
+    "books"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Textbooks and reference books.",
+   "cite": "N.D.C.C. 15.1-09-34(1)(b)",
+   "source": {
+    "label": "North Dakota Century Code, chapter 15.1-09, as published by the legislature",
+    "url": "https://ndlegis.gov/cencode/t15-1c09.pdf",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "nd-sch-usedbus",
+   "state": "ND",
+   "gov": null,
+   "entity": "school_district",
+   "use": "rule",
+   "path": "exempt",
+   "name": "A used bus or van",
+   "covers": "A used vehicle meant mainly to carry students needs no sealed bids.",
+   "things": [
+    "used school bus",
+    "used bus",
+    "used van"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "It has been owned or leased before and has more than 18,000 miles on it.",
+     "quote": "has an odometer reading in excess of eighteen thousand miles",
+     "cite": "N.D.C.C. 15.1-09-34(2)"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "The purchase of a used motor vehicle, including a schoolbus, motorbus, or van, intended primarily for the transportation of students.",
+   "cite": "N.D.C.C. 15.1-09-34(1)(j)",
+   "source": {
+    "label": "North Dakota Century Code, chapter 15.1-09, as published by the legislature",
+    "url": "https://ndlegis.gov/cencode/t15-1c09.pdf",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "nd-sch-fuel",
+   "state": "ND",
+   "gov": null,
+   "entity": "school_district",
+   "use": "rule",
+   "path": "exempt",
+   "name": "Vehicle and heating fuel, on quotes",
+   "covers": "A school board buys vehicle and heating fuel on written quotes from the vendors registered with it, not sealed bids.",
+   "things": [
+    "vehicle fuel",
+    "heating fuel",
+    "diesel",
+    "gasoline",
+    "propane"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Publish once a year how vendors can register.",
+     "quote": "At least once each year, the board of a school district shall publish in the official newspaper of the district information regarding the registration",
+     "cite": "N.D.C.C. 15.1-09-34.1"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "the board shall purchase vehicle fuel and heating fuel only after seeking written quotes from all vendors who registered with the district for that school year",
+   "cite": "N.D.C.C. 15.1-09-34.1",
+   "source": {
+    "label": "North Dakota Century Code, chapter 15.1-09, as published by the legislature",
+    "url": "https://ndlegis.gov/cencode/t15-1c09.pdf",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "nd-sch-state",
+   "state": "ND",
+   "gov": null,
+   "entity": "school_district",
+   "use": "rule",
+   "path": "state",
+   "name": "Cooperative purchases with the state",
+   "covers": "Buying together with the state’s Office of Management and Budget needs no sealed bids of the district’s own.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Cooperative purchases with the office of management and budget under chapter 54-44.4.",
+   "cite": "N.D.C.C. 15.1-09-34(1)(k)",
+   "source": {
+    "label": "North Dakota Century Code, chapter 15.1-09, as published by the legislature",
+    "url": "https://ndlegis.gov/cencode/t15-1c09.pdf",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "nd-sch-coop",
+   "state": "ND",
+   "gov": null,
+   "entity": "school_district",
+   "use": "rule",
+   "path": "coop",
+   "name": "Purchases under a joint powers agreement",
+   "covers": "Buying through a joint powers agreement needs no sealed bids of the district’s own.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "The district has a joint powers agreement under chapter 54-40.3.",
+     "quote": "pursuant to a joint-powers agreement under chapter 54-40.3",
+     "cite": "N.D.C.C. 15.1-09-34(1)(n)"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Cooperative purchases made pursuant to a joint-powers agreement under chapter 54-40.3.",
+   "cite": "N.D.C.C. 15.1-09-34(1)(n)",
+   "source": {
+    "label": "North Dakota Century Code, chapter 15.1-09, as published by the legislature",
+    "url": "https://ndlegis.gov/cencode/t15-1c09.pdf",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "nd-sch-sole",
+   "state": "ND",
+   "gov": null,
+   "entity": "school_district",
+   "use": "rule",
+   "path": "sole_source",
+   "name": "Only one brand will do",
+   "covers": "Patented or copyrighted articles so distinctive that only one brand can be bought need no sealed bids.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Patented, copyrighted, or exclusively sold articles so distinctive that only one brand can be purchased.",
+   "cite": "N.D.C.C. 15.1-09-34(1)(e)",
+   "source": {
+    "label": "North Dakota Century Code, chapter 15.1-09, as published by the legislature",
+    "url": "https://ndlegis.gov/cencode/t15-1c09.pdf",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
   },
   {
    "id": "nek-small-1",
@@ -39284,6 +41708,45 @@
    },
    "how": "official",
    "asks": null
+  },
+  {
+   "id": "ne-sch-works",
+   "state": "NE",
+   "gov": null,
+   "entity": "school_district",
+   "use": "rule",
+   "path": "small",
+   "name": "Building work up to $100,000, adjusted",
+   "covers": "A school district has to advertise for bids on construction, remodeling, repair or site work only when the whole project costs more than $100,000, a figure the state adjusts every five years.",
+   "things": [
+    "construction",
+    "building repair",
+    "renovation",
+    "remodeling",
+    "site improvements"
+   ],
+   "min": null,
+   "max": 100000,
+   "only": null,
+   "conditions": [
+    {
+     "text": "The state board of education adjusts the figure every fifth year.",
+     "quote": "The State Board of Education shall adjust the dollar amount in this subsection every fifth year.",
+     "cite": "Neb. Rev. Stat. 73-106(2)"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "in which the contemplated expenditure for the complete project does not exceed one hundred thousand dollars",
+   "cite": "Neb. Rev. Stat. 73-106(2)",
+   "source": {
+    "label": "Nebraska Revised Statutes 73-106, as published by the legislature",
+    "url": "https://nebraskalegislature.gov/laws/statutes.php?statute=73-106",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": "The last adjustment took effect July 1, 2025. The Department of Education publishes the current figure."
   },
   {
    "id": "nhk-small",
@@ -41510,6 +43973,369 @@
     "label": "New Jersey Local Public Contracts Law, chapter 40A:11, in the statute file published by the New Jersey Legislature",
     "url": "https://pub.njleg.state.nj.us/statutes/STATUTES-TEXT.zip",
     "dated": "Updated through P.L.2026, c.90; read December 25, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "nj-sch-small-1",
+   "state": "NJ",
+   "gov": null,
+   "entity": "school_district",
+   "use": "rule",
+   "path": "small",
+   "name": "Under 15 percent of the bid limit",
+   "covers": "A board of education can buy without asking for quotes when the total is under 15 percent of its bid limit: under $2,625 on the statute’s base figure.",
+   "things": [],
+   "min": null,
+   "max": 2624.99,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "The board authorizes it by resolution.",
+    "quote": "If authorized by the board of education by resolution",
+    "cite": "N.J.S.A. 18A:18A-37(c)"
+   },
+   "papers": [],
+   "quote": "all contracts that are in the aggregate less than 15 percent of the bid threshold may be awarded by the purchasing agent without soliciting competitive quotations",
+   "cite": "N.J.S.A. 18A:18A-37(c)",
+   "source": {
+    "label": "New Jersey Public School Contracts Law, N.J.S.A. 18A:18A, from the legislature’s statutes file",
+    "url": "https://pub.njleg.state.nj.us/statutes/STATUTES-TEXT.zip",
+    "dated": "Updated through P.L.2026, c.90; read December 26, 2026"
+   },
+   "how": "official",
+   "asks": "The Governor raises these figures every five years, so check the current ones before relying on the base in the statute."
+  },
+  {
+   "id": "nj-sch-small-2",
+   "state": "NJ",
+   "gov": null,
+   "entity": "school_district",
+   "use": "rule",
+   "path": "small",
+   "name": "Two quotes, up to the bid limit",
+   "covers": "A board of education can buy up to $17,500, a base figure that has been raised, on two quotes instead of bids.",
+   "things": [],
+   "min": 2625,
+   "max": 17500,
+   "only": null,
+   "conditions": [
+    {
+     "text": "The Governor adjusts the limit every five years.",
+     "quote": "every five years thereafter, the Governor, in consultation with the Department of the Treasury, shall adjust the threshold amount",
+     "cite": "N.J.S.A. 18A:18A-3(b)"
+    },
+    {
+     "text": "Ask for at least two quotes, if practicable.",
+     "quote": "the purchasing agent shall award the contract after soliciting at least two competitive quotations, if practicable",
+     "cite": "N.J.S.A. 18A:18A-37(a)"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "does not exceed in a contract year the total sum of $17,500, a board of education may authorize a purchasing agent to award the contract without public advertising for bids",
+   "cite": "N.J.S.A. 18A:18A-3(a)(1)",
+   "source": {
+    "label": "New Jersey Public School Contracts Law, N.J.S.A. 18A:18A, from the legislature’s statutes file",
+    "url": "https://pub.njleg.state.nj.us/statutes/STATUTES-TEXT.zip",
+    "dated": "Updated through P.L.2026, c.90; read December 26, 2026"
+   },
+   "how": "official",
+   "asks": "The Governor raises these figures every five years, so check the current ones before relying on the base in the statute."
+  },
+  {
+   "id": "nj-sch-small-3",
+   "state": "NJ",
+   "gov": null,
+   "entity": "school_district",
+   "use": "rule",
+   "path": "small",
+   "name": "A higher limit with a qualified purchasing agent",
+   "covers": "A board whose purchasing agent holds the state certificate can set a higher limit: $25,000 in the statute, and more since it was raised.",
+   "things": [],
+   "min": 17500.01,
+   "max": 25000,
+   "only": "Only with a qualified purchasing agent and adopted limit",
+   "conditions": [
+    {
+     "text": "The Governor adjusts the limit every five years.",
+     "quote": "every five years thereafter, the Governor, in consultation with the Department of the Treasury, shall adjust the threshold amount",
+     "cite": "N.J.S.A. 18A:18A-3(b)"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "the board of education may establish that the bid threshold may be up to $25,000, or the amount determined by the Governor",
+   "cite": "N.J.S.A. 18A:18A-3(a)(3)",
+   "source": {
+    "label": "New Jersey Public School Contracts Law, N.J.S.A. 18A:18A, from the legislature’s statutes file",
+    "url": "https://pub.njleg.state.nj.us/statutes/STATUTES-TEXT.zip",
+    "dated": "Updated through P.L.2026, c.90; read December 26, 2026"
+   },
+   "how": "official",
+   "asks": "The Governor raises these figures every five years, so check the current ones before relying on the base in the statute."
+  },
+  {
+   "id": "nj-sch-books",
+   "state": "NJ",
+   "gov": null,
+   "entity": "school_district",
+   "use": "rule",
+   "path": "exempt",
+   "name": "Library and educational goods and services",
+   "covers": "Library and educational goods and services are awarded by board resolution, without public bidding.",
+   "things": [
+    "textbooks",
+    "library books",
+    "educational software",
+    "curriculum",
+    "instructional materials"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "The board awards it by resolution at a public meeting.",
+     "quote": "shall be negotiated and awarded by the board of education by resolution at a public meeting without public advertising for bids",
+     "cite": "N.J.S.A. 18A:18A-5"
+    },
+    {
+     "text": "Ask for at least two quotes, if practicable.",
+     "quote": "for those contracts that are for subject matter enumerated in subsection a. of N.J.S.18A:18A-5",
+     "cite": "N.J.S.A. 18A:18A-37(a)"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Library and educational goods and services",
+   "cite": "N.J.S.A. 18A:18A-5(a)(5)",
+   "source": {
+    "label": "New Jersey Public School Contracts Law, N.J.S.A. 18A:18A, from the legislature’s statutes file",
+    "url": "https://pub.njleg.state.nj.us/statutes/STATUTES-TEXT.zip",
+    "dated": "Updated through P.L.2026, c.90; read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "nj-sch-professional",
+   "state": "NJ",
+   "gov": null,
+   "entity": "school_district",
+   "use": "rule",
+   "path": "professional",
+   "name": "Professional services",
+   "covers": "A board of education can hire professionals without public bidding, by resolution.",
+   "things": [
+    "architect",
+    "engineer",
+    "attorney",
+    "auditor"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [
+    {
+     "text": "Print a notice of the award once in an official newspaper.",
+     "quote": "shall forthwith cause to be printed once, in an official newspaper, a brief notice stating the nature, duration, service, and amount of the contract",
+     "cite": "N.J.S.A. 18A:18A-5(a)(1)"
+    }
+   ],
+   "quote": "Professional services. The board of education shall in each instance state supporting reasons for its action in the resolution awarding each contract",
+   "cite": "N.J.S.A. 18A:18A-5(a)(1)",
+   "source": {
+    "label": "New Jersey Public School Contracts Law, N.J.S.A. 18A:18A, from the legislature’s statutes file",
+    "url": "https://pub.njleg.state.nj.us/statutes/STATUTES-TEXT.zip",
+    "dated": "Updated through P.L.2026, c.90; read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "nj-sch-software",
+   "state": "NJ",
+   "gov": null,
+   "entity": "school_district",
+   "use": "rule",
+   "path": "exempt",
+   "name": "Support for proprietary software and hardware",
+   "covers": "Support or maintenance of proprietary computer hardware and software needs no public bidding.",
+   "things": [
+    "software support",
+    "software maintenance",
+    "hardware maintenance"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "It can’t be used to buy or upgrade hardware that isn’t proprietary.",
+     "quote": "this provision shall not be utilized to acquire or upgrade non-proprietary hardware",
+     "cite": "N.J.S.A. 18A:18A-5(a)(19)"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "The provision or performance of goods or services for the support or maintenance of proprietary computer hardware and software",
+   "cite": "N.J.S.A. 18A:18A-5(a)(19)",
+   "source": {
+    "label": "New Jersey Public School Contracts Law, N.J.S.A. 18A:18A, from the legislature’s statutes file",
+    "url": "https://pub.njleg.state.nj.us/statutes/STATUTES-TEXT.zip",
+    "dated": "Updated through P.L.2026, c.90; read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "nj-sch-state",
+   "state": "NJ",
+   "gov": null,
+   "entity": "school_district",
+   "use": "rule",
+   "path": "state",
+   "name": "State contracts",
+   "covers": "A board of education can buy on a state contract by resolution, without its own bid.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "The board passes a resolution.",
+    "quote": "by resolution may purchase any goods or services",
+    "cite": "N.J.S.A. 18A:18A-10(a)"
+   },
+   "papers": [
+    {
+     "text": "Write down why the goods best meet the board’s needs before ordering.",
+     "quote": "Prior to placing such an order, the board of education shall document with specificity that the goods or services selected best meet the requirements",
+     "cite": "N.J.S.A. 18A:18A-10(c)"
+    }
+   ],
+   "quote": "by resolution may purchase any goods or services pursuant to a contract or contracts for such goods or services entered into on behalf of the State by the Division of Purchase and Property",
+   "cite": "N.J.S.A. 18A:18A-10(a)",
+   "source": {
+    "label": "New Jersey Public School Contracts Law, N.J.S.A. 18A:18A, from the legislature’s statutes file",
+    "url": "https://pub.njleg.state.nj.us/statutes/STATUTES-TEXT.zip",
+    "dated": "Updated through P.L.2026, c.90; read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "nj-sch-federal",
+   "state": "NJ",
+   "gov": null,
+   "entity": "school_district",
+   "use": "rule",
+   "path": "federal",
+   "name": "GSA schedules",
+   "covers": "A board of education can use federal supply schedules the state has opened, without its own bid.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "The price is no higher than what federal agencies pay, or than the state contract’s price for the same thing.",
+     "quote": "the price of the goods or services being procured is no greater than the price offered to federal agencies",
+     "cite": "N.J.S.A. 18A:18A-10(b)(1)"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [
+    {
+     "text": "File the purchase order and price papers with the state within five working days.",
+     "quote": "within five working days of the award of any such contract by the board of education",
+     "cite": "N.J.S.A. 18A:18A-10(b)(5)"
+    }
+   ],
+   "quote": "A board of education may also use, without advertising for bids, or having rejected all bids obtained pursuant to advertising, the Federal Supply Schedules of the General Services Administration",
+   "cite": "N.J.S.A. 18A:18A-10(b)",
+   "source": {
+    "label": "New Jersey Public School Contracts Law, N.J.S.A. 18A:18A, from the legislature’s statutes file",
+    "url": "https://pub.njleg.state.nj.us/statutes/STATUTES-TEXT.zip",
+    "dated": "Updated through P.L.2026, c.90; read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "nj-sch-joint",
+   "state": "NJ",
+   "gov": null,
+   "entity": "school_district",
+   "use": "rule",
+   "path": "coop",
+   "name": "Joint purchasing with other boards or towns",
+   "covers": "Boards of education can buy together, or with a town or county, under a written agreement.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Each board or government adopts the agreement by resolution.",
+     "quote": "Such agreements shall be entered into by resolution adopted by each participating board of education, municipality or county",
+     "cite": "N.J.S.A. 18A:18A-12(a)"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "The boards of education of two or more districts may provide jointly by agreement for the provision and performance of goods and services",
+   "cite": "N.J.S.A. 18A:18A-11(a)",
+   "source": {
+    "label": "New Jersey Public School Contracts Law, N.J.S.A. 18A:18A, from the legislature’s statutes file",
+    "url": "https://pub.njleg.state.nj.us/statutes/STATUTES-TEXT.zip",
+    "dated": "Updated through P.L.2026, c.90; read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "nj-sch-emergency",
+   "state": "NJ",
+   "gov": null,
+   "entity": "school_district",
+   "use": "rule",
+   "path": "emergency",
+   "name": "Emergencies affecting health or safety",
+   "covers": "A contract can be awarded without bids when an emergency affects the health or safety of people in a school.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [
+    {
+     "text": "The official in charge notifies the purchasing agent, and puts it in writing.",
+     "quote": "Such notification shall be reduced to writing and filed with the purchasing agent as soon as practicable.",
+     "cite": "N.J.S.A. 18A:18A-7(a)"
+    }
+   ],
+   "quote": "when an emergency affecting the health or safety of occupants of school property requires the immediate delivery of goods or the performance of services",
+   "cite": "N.J.S.A. 18A:18A-7",
+   "source": {
+    "label": "New Jersey Public School Contracts Law, N.J.S.A. 18A:18A, from the legislature’s statutes file",
+    "url": "https://pub.njleg.state.nj.us/statutes/STATUTES-TEXT.zip",
+    "dated": "Updated through P.L.2026, c.90; read December 26, 2026"
    },
    "how": "official",
    "asks": null
@@ -44176,6 +47002,43 @@
    "asks": null
   },
   {
+   "id": "nv-sch-maintenance",
+   "state": "NV",
+   "gov": null,
+   "entity": "school_district",
+   "use": "rule",
+   "path": "exempt",
+   "name": "Normal maintenance of school property",
+   "covers": "A school district’s normal upkeep of its property sits outside the state’s public works chapter.",
+   "things": [
+    "maintenance",
+    "building maintenance",
+    "school maintenance"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "The work must be normal maintenance, not construction or a major repair.",
+     "quote": "Normal maintenance of the property of a school district",
+     "cite": "NRS 338.011 and following"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Normal maintenance of the property of a school district",
+   "cite": "NRS 338.011 and following",
+   "source": {
+    "label": "Nevada Revised Statutes, chapter 338, as published by the legislature",
+    "url": "https://www.leg.state.nv.us/nrs/nrs-338.html",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": "The limits for goods and services in chapter 332 can still apply."
+  },
+  {
    "id": "ny-small-goods",
    "state": "NY",
    "gov": null,
@@ -45096,6 +47959,87 @@
    "asks": "This lets a buyer pay more for recycled goods; it does not clearly say that bids can be skipped above the $20,000 limit."
   },
   {
+   "id": "ny-sch-farm",
+   "state": "NY",
+   "gov": null,
+   "entity": "school_district",
+   "use": "rule",
+   "path": "exempt",
+   "name": "Food from New York farms",
+   "covers": "A school district can buy eggs, meat, fish, juice, grains and produce grown in New York directly, for orders of $150,000 or less.",
+   "things": [
+    "farm food",
+    "produce",
+    "eggs",
+    "fresh fruit",
+    "fresh vegetables",
+    "meat"
+   ],
+   "min": null,
+   "max": 150000,
+   "only": null,
+   "conditions": [
+    {
+     "text": "The food must be grown, produced or harvested in New York.",
+     "quote": "grown, produced or harvested, in New York State",
+     "cite": "N.Y. General Municipal Law 103(9)(a)"
+    }
+   ],
+   "limits": [
+    {
+     "text": "Not milk.",
+     "quote": "dairy products (excluding milk)",
+     "cite": "N.Y. General Municipal Law 103(9)(a)"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "may separately purchase eggs, livestock, fish, dairy products (excluding milk), juice, grains, and species of fresh fruit and vegetables, grown, produced or harvested, in New York State",
+   "cite": "N.Y. General Municipal Law 103(9)(a)",
+   "source": {
+    "label": "New York General Municipal Law 103, as published by the State Senate",
+    "url": "https://www.nysenate.gov/legislation/laws/GMU/103",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "ny-sch-bus",
+   "state": "NY",
+   "gov": null,
+   "entity": "school_district",
+   "use": "rule",
+   "path": "special",
+   "name": "Student transportation by proposals",
+   "covers": "A district can choose a student transportation contract by a request for proposals instead of the lowest bid.",
+   "things": [
+    "student transportation",
+    "pupil transportation",
+    "school bus service"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "The state commissioner of education approves the contract.",
+    "quote": "shall be subject to the approval of the commissioner",
+    "cite": "N.Y. Education Law 305(14)(a)"
+   },
+   "papers": [],
+   "quote": "The requirement for competitive bidding shall not apply to an award of a contract for the transportation of pupils or a contract for mobile instructional units, if such award is based on an evaluation of proposals in response to a request for proposals",
+   "cite": "N.Y. Education Law 305(14)(a)",
+   "source": {
+    "label": "New York Education Law 305, as published by the State Senate",
+    "url": "https://www.nysenate.gov/legislation/laws/EDN/305",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
    "id": "oh-county-small",
    "state": "OH",
    "gov": null,
@@ -45949,6 +48893,130 @@
    },
    "how": "official",
    "asks": "The law ties this limit to R.C. 9.17: $75,000 through 2024, then 3 percent more each year. The state's figure for 2026 is $79,568, which Agora saw only in a search result. The limit rises again on January 1, 2027; check the Department of Commerce's figure."
+  },
+  {
+   "id": "oh-sch-works",
+   "state": "OH",
+   "gov": null,
+   "entity": "school_district",
+   "use": "rule",
+   "path": "small",
+   "name": "Building work up to the state’s yearly limit",
+   "covers": "A school board has to take bids on building, repairing or demolishing only when the cost is over the amount in section 9.17, which rises 3 percent a year.",
+   "things": [
+    "construction",
+    "building repair",
+    "renovation",
+    "remodeling",
+    "demolition"
+   ],
+   "min": null,
+   "max": 79568,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "the cost of which will exceed the amount specified in section 9.17 of the Revised Code",
+   "cite": "R.C. 3313.46(A)",
+   "source": {
+    "label": "Ohio Revised Code 3313.46, as published by the state",
+    "url": "https://codes.ohio.gov/ohio-revised-code/section-3313.46",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": "The figure on file is the one for 2026. It rises each year, so check the current one."
+  },
+  {
+   "id": "oh-sch-teaching",
+   "state": "OH",
+   "gov": null,
+   "entity": "school_district",
+   "use": "rule",
+   "path": "exempt",
+   "name": "Teaching materials and instructional technology",
+   "covers": "Educational materials used in teaching, and computer hardware and software for instruction, are outside the school bidding section.",
+   "things": [
+    "textbooks",
+    "instructional materials",
+    "curriculum",
+    "instructional software",
+    "educational software"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "The acquisition of educational materials used in teaching.",
+   "cite": "R.C. 3313.46(B)(1) and (4)",
+   "source": {
+    "label": "Ohio Revised Code 3313.46, as published by the state",
+    "url": "https://codes.ohio.gov/ohio-revised-code/section-3313.46",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "oh-sch-sole",
+   "state": "OH",
+   "gov": null,
+   "entity": "school_district",
+   "use": "rule",
+   "path": "sole_source",
+   "name": "Only one source",
+   "covers": "The board can declare that an item can be had from only one source, and skip bidding.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "Two-thirds of all the board’s members vote for the resolution.",
+    "quote": "If the board determines and declares by resolution adopted by two-thirds of all its members",
+    "cite": "R.C. 3313.46(B)(2)"
+   },
+   "papers": [],
+   "quote": "any item is available and can be acquired only from a single source",
+   "cite": "R.C. 3313.46(B)(2)",
+   "source": {
+    "label": "Ohio Revised Code 3313.46, as published by the state",
+    "url": "https://codes.ohio.gov/ohio-revised-code/section-3313.46",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "oh-sch-urgent",
+   "state": "OH",
+   "gov": null,
+   "entity": "school_district",
+   "use": "rule",
+   "path": "emergency",
+   "name": "Urgent necessity",
+   "covers": "Bids aren’t needed in cases of urgent necessity, or to protect school property.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "except in cases of urgent necessity, or for the security and protection of school property",
+   "cite": "R.C. 3313.46(A)",
+   "source": {
+    "label": "Ohio Revised Code 3313.46, as published by the state",
+    "url": "https://codes.ohio.gov/ohio-revised-code/section-3313.46",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
   },
   {
    "id": "ok-small-quotes",
@@ -47011,6 +50079,147 @@
    },
    "how": "official",
    "asks": "The text read is the 2019 edition; check for later changes before relying on it."
+  },
+  {
+   "id": "ok-sch-works-1",
+   "state": "OK",
+   "gov": null,
+   "entity": "school_district",
+   "use": "rule",
+   "path": "small",
+   "name": "Building work under $25,000",
+   "covers": "A school district can negotiate a construction contract under $25,000 with one qualified contractor.",
+   "things": [
+    "construction",
+    "building repair",
+    "renovation",
+    "remodeling"
+   ],
+   "min": null,
+   "max": 24999.99,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "The provisions of this subsection shall apply to public school districts only. Construction contracts for less than Twenty-five Thousand Dollars ($25,000.00) may be negotiated with a qualified contractor.",
+   "cite": "61 O.S. 103(E)",
+   "source": {
+    "label": "Oklahoma Statutes, title 61, as published by the legislature",
+    "url": "https://www.oklegislature.gov/OK_Statutes/CompleteTitles/os61.pdf",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "ok-sch-works-2",
+   "state": "OK",
+   "gov": null,
+   "entity": "school_district",
+   "use": "rule",
+   "path": "small",
+   "name": "Written bids or quotes, $25,000 to $50,000",
+   "covers": "A school district’s construction contract from $25,000 to just under $50,000 goes to the lowest responsible bidder on written bids or competitive quotes.",
+   "things": [
+    "construction",
+    "building repair",
+    "renovation",
+    "remodeling"
+   ],
+   "min": 25000,
+   "max": 49999.99,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "equal to or greater than Twenty-five Thousand Dollars ($25,000.00) and less than Fifty Thousand Dollars ($50,000.00) shall be let and awarded to the lowest responsible bidder by receipt of written bids or awarded on the basis of competitive quotes",
+   "cite": "61 O.S. 103(E)",
+   "source": {
+    "label": "Oklahoma Statutes, title 61, as published by the legislature",
+    "url": "https://www.oklegislature.gov/OK_Statutes/CompleteTitles/os61.pdf",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "ok-sch-works-3",
+   "state": "OK",
+   "gov": null,
+   "entity": "school_district",
+   "use": "rule",
+   "path": "small",
+   "name": "Written bids, $50,000 to $100,000",
+   "covers": "A school district’s construction contract from $50,000 to just under $100,000 goes to the lowest responsible bidder on written bids, not sealed ones.",
+   "things": [
+    "construction",
+    "building repair",
+    "renovation",
+    "remodeling"
+   ],
+   "min": 50000,
+   "max": 99999.99,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [
+    {
+     "text": "Sign a written contract and see proof of insurance before work starts.",
+     "quote": "No work shall be commenced on any construction contract until a written contract is executed and proof of insurance has been provided",
+     "cite": "61 O.S. 103(E)"
+    }
+   ],
+   "quote": "less than One Hundred Thousand Dollars ($100,000.00) shall be let and awarded to the lowest responsible bidder by receipt of written bids",
+   "cite": "61 O.S. 103(E)",
+   "source": {
+    "label": "Oklahoma Statutes, title 61, as published by the legislature",
+    "url": "https://www.oklegislature.gov/OK_Statutes/CompleteTitles/os61.pdf",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "ok-sch-coop",
+   "state": "OK",
+   "gov": null,
+   "entity": "school_district",
+   "use": "rule",
+   "path": "coop",
+   "name": "Cooperative purchasing",
+   "covers": "A school district can join or run a cooperative purchase of goods or services with other public agencies.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "The agencies sign an agreement.",
+     "quote": "in accordance with an agreement entered into between the participants",
+     "cite": "61 O.S. 139(A)"
+    }
+   ],
+   "limits": [
+    {
+     "text": "Not for new construction.",
+     "quote": "Cooperative purchasing shall not include new construction.",
+     "cite": "61 O.S. 139(A)"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "any school district, including a technology school district, may either participate in, sponsor, conduct or administer a cooperative purchasing agreement for the acquisition of any commodities or services",
+   "cite": "61 O.S. 139(A)",
+   "source": {
+    "label": "Oklahoma Statutes, title 61, as published by the legislature",
+    "url": "https://www.oklegislature.gov/OK_Statutes/CompleteTitles/os61.pdf",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
   },
   {
    "id": "or-small-1",
@@ -50386,6 +53595,72 @@
    "asks": "No other bus company is exempt."
   },
   {
+   "id": "ri-sch-state",
+   "state": "RI",
+   "gov": null,
+   "entity": "school_district",
+   "use": "rule",
+   "path": "state",
+   "name": "State master price agreements",
+   "covers": "A regional school district can buy on the state’s master price agreements.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "The supplier must be willing to extend the contract to the district.",
+     "quote": "provided, however, that the contractor is willing, when requested by the municipality or school district, to extend the terms and conditions of the contract",
+     "cite": "R.I. Gen. Laws 37-2-56"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Any municipality or regional school district of the state may participate in state master price agreement contracts",
+   "cite": "R.I. Gen. Laws 37-2-56",
+   "source": {
+    "label": "Rhode Island General Laws 37-2-56, as published by the legislature",
+    "url": "https://webserver.rilegislature.gov/Statutes/TITLE37/37-2/37-2-56.htm",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": "A town’s own school department buys as part of the town."
+  },
+  {
+   "id": "ri-sch-consortium",
+   "state": "RI",
+   "gov": null,
+   "entity": "school_district",
+   "use": "rule",
+   "path": "coop",
+   "name": "School purchasing consortia",
+   "covers": "A purchasing group formed by several school districts is outside the municipal bidding chapter.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "The group is a school consortium set up under § 16-2-9.2.",
+     "quote": "consortia established pursuant to § 16-2-9.2",
+     "cite": "R.I. Gen. Laws 45-55-13.3"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "The provisions of this chapter do not apply to purchases and contracts entered into by those consortia established pursuant to § 16-2-9.2",
+   "cite": "R.I. Gen. Laws 45-55-13.3",
+   "source": {
+    "label": "Rhode Island General Laws 45-55-13.3, as published by the legislature",
+    "url": "https://webserver.rilegislature.gov/Statutes/TITLE45/45-55/45-55-13.3.htm",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
    "id": "sc-ownrules",
    "state": "SC",
    "gov": null,
@@ -50720,6 +53995,39 @@
    },
    "how": "official",
    "asks": "The section does not say in words that no bids are needed. The city's or county's own purchasing ordinance decides whether this can be used in place of its own bids."
+  },
+  {
+   "id": "sc-sch-large",
+   "state": "SC",
+   "gov": null,
+   "entity": "school_district",
+   "use": "rule",
+   "path": "small",
+   "name": "The state code, for larger districts",
+   "covers": "A district that spends over $75 million a year follows the state procurement code and its limits, unless the state has approved the district’s own code. A smaller district sets its own.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "A district with its own code follows that instead, once the state finds it substantially similar.",
+     "quote": "the district is exempt from the provisions of the South Carolina Consolidated Procurement Code except for a procurement audit",
+     "cite": "S.C. Code § 11-35-5340"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "any school district whose budget of total expenditures, including debt service, exceeds seventy-five million dollars annually is subject to the provisions of Chapter 35, Title 11",
+   "cite": "S.C. Code § 11-35-5340",
+   "source": {
+    "label": "South Carolina Code, title 11, chapter 35, as published by the legislature",
+    "url": "https://www.scstatehouse.gov/code/t11c035.php",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
   },
   {
    "id": "sd-small-1",
@@ -52084,6 +55392,103 @@
    },
    "how": "official",
    "asks": "Section 1-33B-3.4 still asks for a public notice and the state’s procedure for professional services."
+  },
+  {
+   "id": "sd-sch-copyright",
+   "state": "SD",
+   "gov": null,
+   "entity": "school_district",
+   "use": "rule",
+   "path": "exempt",
+   "name": "Copyrighted material",
+   "covers": "A school board can buy copyrighted material without asking for bids.",
+   "things": [
+    "copyrighted material",
+    "textbooks",
+    "curriculum",
+    "software"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Only one company publishes it.",
+     "quote": "if only one company publishes the copyrighted material to be purchased",
+     "cite": "SDCL 13-20-6"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "The purchase of copyrighted material need not be submitted for bids as provided in § 13-20-3",
+   "cite": "SDCL 13-20-6",
+   "source": {
+    "label": "South Dakota Codified Laws, chapter 13-20, as published by the legislature",
+    "url": "https://sdlegislature.gov/api/Statutes/13-20.html?all=true",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "sd-sch-other",
+   "state": "SD",
+   "gov": null,
+   "entity": "school_district",
+   "use": "rule",
+   "path": "interlocal",
+   "name": "Buying from another school district",
+   "covers": "A school board can buy facilities, equipment and supplies from another school district without bids.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "A school board is authorized to purchase facilities, equipment, and supplies from another school district without advertising for bids",
+   "cite": "SDCL 13-20-5",
+   "source": {
+    "label": "South Dakota Codified Laws, chapter 13-20, as published by the legislature",
+    "url": "https://sdlegislature.gov/api/Statutes/13-20.html?all=true",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "sd-sch-food",
+   "state": "SD",
+   "gov": null,
+   "entity": "school_district",
+   "use": "rule",
+   "path": "exempt",
+   "name": "Perishable food and student transportation",
+   "covers": "A school district’s perishable food, and its transportation of students, are outside the bidding chapters.",
+   "things": [
+    "perishable food",
+    "produce",
+    "student transportation",
+    "school bus service"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Any purchase by a school district of perishable food, raw materials used in construction or manufacture of products for resale, or for transportation of students",
+   "cite": "SDCL 5-18A-22(13)",
+   "source": {
+    "label": "South Dakota Codified Laws, chapter 5-18A, as published by the legislature",
+    "url": "https://sdlegislature.gov/api/Statutes/5-18A.html?all=true",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
   },
   {
    "id": "tn-small",
@@ -54047,6 +57452,38 @@
    },
    "how": "official",
    "asks": "Agora read this in the guide the state university writes for counties, not in the code itself."
+  },
+  {
+   "id": "tn-sch-works",
+   "state": "TN",
+   "gov": null,
+   "entity": "school_district",
+   "use": "rule",
+   "path": "small",
+   "name": "School building work, by local or state limits",
+   "covers": "A school system can follow its local government’s bidding steps for a new school or an addition. If it doesn’t, it takes open bids above the limit in 12-3-1212.",
+   "things": [
+    "construction",
+    "building repair",
+    "renovation",
+    "remodeling"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "the board shall contract, following open bids, for the construction of school buildings or additions to existing buildings, the expenditure for which is in excess of applicable amounts established pursuant to § 12-3-1212",
+   "cite": "T.C.A. § 49-2-203(a)(3)(D)(i)(b), section 16 of the act",
+   "source": {
+    "label": "Tennessee Public Chapter 513 of 2024",
+    "url": "https://legiscan.com/TN/text/HB0284/id/2961191/Tennessee-2023-HB0284-Chaptered.pdf",
+    "dated": "March 2024"
+   },
+   "how": "official",
+   "asks": "The limit is up to $25,000, or up to $50,000 with central purchasing and a full-time purchasing agent."
   },
   {
    "id": "txc-calamity",
@@ -58727,6 +62164,279 @@
    "asks": null
   },
   {
+   "id": "tx-sch-small",
+   "state": "TX",
+   "gov": null,
+   "entity": "school_district",
+   "use": "rule",
+   "path": "small",
+   "name": "Under $100,000 in 12 months",
+   "covers": "A school district can buy goods and services without a formal method when they total less than $100,000 over 12 months.",
+   "things": [],
+   "min": null,
+   "max": 99999.99,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "It counts a year’s purchases together. Splitting them to stay under is a crime.",
+     "quote": "makes or authorizes separate, sequential, or component purchases to avoid the requirements of Section 44.031(a) or (b)",
+     "cite": "Education Code 44.032(b)"
+    },
+    {
+     "text": "School buses have a lower limit.",
+     "quote": "must be submitted to competitive bidding when the contract is valued at $20,000 or more",
+     "cite": "Education Code 44.031(l)"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "valued at $100,000 or more in the aggregate for each 12-month period shall be made by the method, of the following methods, that provides the best value for the district",
+   "cite": "Education Code 44.031(a)",
+   "source": {
+    "label": "Texas Education Code, chapter 44, as published by the legislature",
+    "url": "https://tcss.legis.texas.gov/resources/ED/htm/ED.44.htm",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": "The district’s own board policy often asks for quotes well below this."
+  },
+  {
+   "id": "tx-sch-bus",
+   "state": "TX",
+   "gov": null,
+   "entity": "school_district",
+   "use": "rule",
+   "path": "small",
+   "name": "School buses under $20,000",
+   "covers": "Buying or leasing school buses needs competitive bidding once the contract is worth $20,000.",
+   "things": [
+    "school buses",
+    "school bus"
+   ],
+   "min": null,
+   "max": 19999.99,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "for the purchase or lease of one or more school buses, including a lease with an option to purchase, must be submitted to competitive bidding when the contract is valued at $20,000 or more",
+   "cite": "Education Code 44.031(l)",
+   "source": {
+    "label": "Texas Education Code, chapter 44, as published by the legislature",
+    "url": "https://tcss.legis.texas.gov/resources/ED/htm/ED.44.htm",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "tx-sch-interlocal",
+   "state": "TX",
+   "gov": null,
+   "entity": "school_district",
+   "use": "rule",
+   "path": "coop",
+   "name": "An interlocal contract, such as a co-op",
+   "covers": "An interlocal contract is one of the ways the law lets a school district buy at any price. National and Texas co-ops are used this way.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "The district has signed an interlocal agreement with the co-op or government.",
+     "quote": "an interlocal contract",
+     "cite": "Education Code 44.031(a)(4)"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "(4) an interlocal contract;",
+   "cite": "Education Code 44.031(a)(4)",
+   "source": {
+    "label": "Texas Education Code, chapter 44, as published by the legislature",
+    "url": "https://tcss.legis.texas.gov/resources/ED/htm/ED.44.htm",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "tx-sch-exempt",
+   "state": "TX",
+   "gov": null,
+   "entity": "school_district",
+   "use": "rule",
+   "path": "exempt",
+   "name": "Produce and vehicle fuel",
+   "covers": "Produce and vehicle fuel are outside the school bidding law.",
+   "things": [
+    "produce",
+    "fresh fruit",
+    "fresh vegetables",
+    "vehicle fuel",
+    "diesel",
+    "gasoline"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "except contracts for the purchase of produce or vehicle fuel",
+   "cite": "Education Code 44.031(a)",
+   "source": {
+    "label": "Texas Education Code, chapter 44, as published by the legislature",
+    "url": "https://tcss.legis.texas.gov/resources/ED/htm/ED.44.htm",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "tx-sch-professional",
+   "state": "TX",
+   "gov": null,
+   "entity": "school_district",
+   "use": "rule",
+   "path": "professional",
+   "name": "Architects, attorneys, accountants, engineers",
+   "covers": "Professional services are outside the school bidding law, and are chosen under the state’s professional services law.",
+   "things": [
+    "architect",
+    "attorney",
+    "accountant",
+    "engineer",
+    "fiscal agent"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Architects and engineers are chosen on qualifications first.",
+     "quote": "professional services rendered, including services of an architect",
+     "cite": "Education Code 44.031(f)"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "This section does not apply to a contract for professional services rendered, including services of an architect, attorney, certified public accountant, engineer, or fiscal agent.",
+   "cite": "Education Code 44.031(f)",
+   "source": {
+    "label": "Texas Education Code, chapter 44, as published by the legislature",
+    "url": "https://tcss.legis.texas.gov/resources/ED/htm/ED.44.htm",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "tx-sch-sole",
+   "state": "TX",
+   "gov": null,
+   "entity": "school_district",
+   "use": "rule",
+   "path": "sole_source",
+   "name": "Only one source",
+   "covers": "A school district can buy an item that only one source sells, such as a book, a film, a utility or a captive part.",
+   "things": [
+    "captive replacement part"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "Not mainframe equipment over $15,000.",
+     "quote": "do not apply to mainframe data-processing equipment and peripheral attachments with a single-item purchase price in excess of $15,000",
+     "cite": "Education Code 44.031(k)"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "a school district may purchase an item that is available from only one source",
+   "cite": "Education Code 44.031(j)",
+   "source": {
+    "label": "Texas Education Code, chapter 44, as published by the legislature",
+    "url": "https://tcss.legis.texas.gov/resources/ED/htm/ED.44.htm",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "tx-sch-dir",
+   "state": "TX",
+   "gov": null,
+   "entity": "school_district",
+   "use": "rule",
+   "path": "state",
+   "name": "Computers and software on state contracts",
+   "covers": "A school district can buy computers, software and related equipment through the state Department of Information Resources.",
+   "things": [
+    "computers",
+    "laptops",
+    "software",
+    "computer equipment",
+    "technology"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "A school district may acquire computers and computer-related equipment, including computer software, through the Department of Information Resources",
+   "cite": "Education Code 44.031(i)",
+   "source": {
+    "label": "Texas Education Code, chapter 44, as published by the legislature",
+    "url": "https://tcss.legis.texas.gov/resources/ED/htm/ED.44.htm",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "tx-sch-emergency",
+   "state": "TX",
+   "gov": null,
+   "entity": "school_district",
+   "use": "rule",
+   "path": "emergency",
+   "name": "A school or its equipment is damaged",
+   "covers": "After destruction, severe damage or a major failure, repairs can be hired faster if waiting would disrupt classes.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "The board of trustees decides that the delay would do that.",
+    "quote": "the board of trustees determines that the delay posed by",
+    "cite": "Education Code 44.031(h)"
+   },
+   "papers": [],
+   "quote": "would prevent or substantially impair the conduct of classes or other essential school activities",
+   "cite": "Education Code 44.031(h)",
+   "source": {
+    "label": "Texas Education Code, chapter 44, as published by the legislature",
+    "url": "https://tcss.legis.texas.gov/resources/ED/htm/ED.44.htm",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
    "id": "ut-building-small",
    "state": "UT",
    "gov": null,
@@ -60010,6 +63720,33 @@
    "asks": "A city or county may write its own procurement code instead, and then its own rule is the one to read."
   },
   {
+   "id": "ut-sch-small",
+   "state": "UT",
+   "gov": null,
+   "entity": "school_district",
+   "use": "rule",
+   "path": "small",
+   "name": "Small purchases, up to the rule’s limit",
+   "covers": "A school district can make small purchases under limits set by rule, not by the statute.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Expenditures made under this section by a procurement unit may not exceed a threshold established by the rulemaking authority",
+   "cite": "Utah Code 63G-6a-506(3)",
+   "source": {
+    "label": "Utah Code 63G-6a-506, as published by the legislature",
+    "url": "https://le.utah.gov/xcode/Title63G/Chapter6A/63G-6a-S506.html",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": "The state board’s rules set the figures, except where the district has its own that don’t conflict. Neither was read."
+  },
+  {
    "id": "va-small-1",
    "state": "VA",
    "gov": null,
@@ -61102,6 +64839,41 @@
    "asks": null
   },
   {
+   "id": "va-sch-foundation",
+   "state": "VA",
+   "gov": null,
+   "entity": "school_district",
+   "use": "rule",
+   "path": "special",
+   "name": "Buying through a school foundation",
+   "covers": "A school board that buys through its public school foundation, or its educational technology foundation, is outside most of the state’s purchasing act.",
+   "things": [
+    "educational technology"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "The foundation is one set up under § 22.1-212.2:2.",
+     "quote": "either as may be established pursuant to § 22.1-212.2:2",
+     "cite": "Va. Code § 2.2-4343(A)(12)"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "A school board that makes purchases through its public school foundation or purchases educational technology through its educational technology foundation",
+   "cite": "Va. Code § 2.2-4343(A)(12)",
+   "source": {
+    "label": "Virginia Code, title 2.2, chapter 43, as published by the state",
+    "url": "https://law.lis.virginia.gov/vacodefull/title2.2/chapter43/",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
    "id": "vt-state-agent",
    "state": "VT",
    "gov": null,
@@ -61409,6 +65181,216 @@
    },
    "how": "official",
    "asks": "This is property the federal government gives up, not a way to buy from GSA schedules."
+  },
+  {
+   "id": "vt-sch-small",
+   "state": "VT",
+   "gov": null,
+   "entity": "school_district",
+   "use": "rule",
+   "path": "small",
+   "name": "Up to $40,000",
+   "covers": "A school board can buy goods, building work or services for $40,000 or less without advertising or inviting three bids.",
+   "things": [],
+   "min": null,
+   "max": 40000,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "shall publicly advertise or invite three or more bids from persons deemed capable of providing items or services if costs are in excess of $40,000.00",
+   "cite": "16 V.S.A. 559(a)",
+   "source": {
+    "label": "Vermont Statutes, title 16, section 559, as published by the legislature",
+    "url": "https://legislature.vermont.gov/statutes/section/16/009/00559",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "vt-sch-books",
+   "state": "VT",
+   "gov": null,
+   "entity": "school_district",
+   "use": "rule",
+   "path": "exempt",
+   "name": "Books and teaching materials",
+   "covers": "Books and other materials of instruction are outside the school bid law.",
+   "things": [
+    "books",
+    "textbooks",
+    "instructional materials",
+    "curriculum"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "shall not apply to contracts for the purchase of books or other materials of instruction",
+   "cite": "16 V.S.A. 559(e)(1)",
+   "source": {
+    "label": "Vermont Statutes, title 16, section 559, as published by the legislature",
+    "url": "https://legislature.vermont.gov/statutes/section/16/009/00559",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "vt-sch-food",
+   "state": "VT",
+   "gov": null,
+   "entity": "school_district",
+   "use": "rule",
+   "path": "exempt",
+   "name": "Food from the school food account",
+   "covers": "Food bought from a nonprofit school food account is outside the school bid law.",
+   "things": [
+    "food",
+    "cafeteria food",
+    "school food"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "shall not apply to contracts for the purchase of food made from a nonprofit school food services account",
+   "cite": "16 V.S.A. 559(e)(4)",
+   "source": {
+    "label": "Vermont Statutes, title 16, section 559, as published by the legislature",
+    "url": "https://legislature.vermont.gov/statutes/section/16/009/00559",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": "Federal meal money brings its own federal buying rules."
+  },
+  {
+   "id": "vt-sch-emergency",
+   "state": "VT",
+   "gov": null,
+   "entity": "school_district",
+   "use": "rule",
+   "path": "emergency",
+   "name": "Emergency repairs",
+   "covers": "The school bid law doesn’t apply to emergency repairs.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Nothing in this section shall apply to emergency repairs.",
+   "cite": "16 V.S.A. 559(e)(3)",
+   "source": {
+    "label": "Vermont Statutes, title 16, section 559, as published by the legislature",
+    "url": "https://legislature.vermont.gov/statutes/section/16/009/00559",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "vt-sch-state",
+   "state": "VT",
+   "gov": null,
+   "entity": "school_district",
+   "use": "rule",
+   "path": "state",
+   "name": "Buying through the state",
+   "covers": "A school board needs no bids when it buys goods through the Commissioner of Buildings and General Services.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "if it elects to purchase goods, materials, or supplies through the Commissioner of Buildings and General Services",
+   "cite": "16 V.S.A. 559(e)(6)",
+   "source": {
+    "label": "Vermont Statutes, title 16, section 559, as published by the legislature",
+    "url": "https://legislature.vermont.gov/statutes/section/16/009/00559",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "vt-sch-joint",
+   "state": "VT",
+   "gov": null,
+   "entity": "school_district",
+   "use": "rule",
+   "path": "coop",
+   "name": "Joint bidding with other districts",
+   "covers": "School districts can agree to bid together.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "The joint bidding follows the same school bid law.",
+     "quote": "to conduct joint bidding procedures otherwise consistent with this section",
+     "cite": "16 V.S.A. 559(e)(5)"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "entering into agreements with other school districts or supervisory unions to conduct joint bidding procedures",
+   "cite": "16 V.S.A. 559(e)(5)",
+   "source": {
+    "label": "Vermont Statutes, title 16, section 559, as published by the legislature",
+    "url": "https://legislature.vermont.gov/statutes/section/16/009/00559",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "vt-sch-renew",
+   "state": "VT",
+   "gov": null,
+   "entity": "school_district",
+   "use": "rule",
+   "path": "change",
+   "name": "Renewing a contract that was bid",
+   "covers": "A contract that was bid can be renewed without new bids, inside limits on the increase.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "The total can’t grow more than 30 percent over the original contract.",
+     "quote": "does not exceed an increase of 30 percent more than the total amount of the original contract",
+     "cite": "16 V.S.A. 559(e)(7)(B)"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "if it is renewing a contract entered into pursuant to subsection (a) of this section",
+   "cite": "16 V.S.A. 559(e)(7)",
+   "source": {
+    "label": "Vermont Statutes, title 16, section 559, as published by the legislature",
+    "url": "https://legislature.vermont.gov/statutes/section/16/009/00559",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
   },
   {
    "id": "wak-small-1",
@@ -62667,6 +66649,214 @@
     "label": "Revised Code of Washington, section 36.34.130, as published by the state",
     "url": "https://app.leg.wa.gov/rcw/default.aspx?cite=36.34.130",
     "dated": "Read December 25, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "wa-sch-small-1",
+   "state": "WA",
+   "gov": null,
+   "entity": "school_district",
+   "use": "rule",
+   "path": "small",
+   "name": "Goods up to $40,000",
+   "covers": "A school district can buy furniture, equipment or supplies for $40,000 or less without a competitive process under state law.",
+   "things": [],
+   "min": null,
+   "max": 40000,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Every purchase of furniture, equipment, or supplies, except books, the cost of which is estimated to be in excess of $40,000, shall be on a competitive basis.",
+   "cite": "RCW 28A.335.190(2)",
+   "source": {
+    "label": "Washington RCW 28A.335.190, as published by the state",
+    "url": "https://app.leg.wa.gov/rcw/default.aspx?cite=28A.335.190",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "wa-sch-small-2",
+   "state": "WA",
+   "gov": null,
+   "entity": "school_district",
+   "use": "rule",
+   "path": "small",
+   "name": "Three quotes, $40,000 to $75,000",
+   "covers": "A school district can buy furniture, equipment or supplies from $40,000 to $75,000 on three quotes, by phone or in writing.",
+   "things": [],
+   "min": 40000.01,
+   "max": 75000,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "the procedure shall require quotations from at least three different sources to be obtained in writing or by telephone, and recorded for public perusal",
+   "cite": "RCW 28A.335.190(2)",
+   "source": {
+    "label": "Washington RCW 28A.335.190, as published by the state",
+    "url": "https://app.leg.wa.gov/rcw/default.aspx?cite=28A.335.190",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "wa-sch-works",
+   "state": "WA",
+   "gov": null,
+   "entity": "school_district",
+   "use": "rule",
+   "path": "small",
+   "name": "Building work under $100,000",
+   "covers": "A school district can hire a building, repair or public works project of less than $100,000 without the public bidding process.",
+   "things": [
+    "construction",
+    "building repair",
+    "renovation",
+    "remodeling"
+   ],
+   "min": null,
+   "max": 99999.99,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Whenever the estimated cost of a building, improvement, repair, or other public works project is one hundred thousand dollars or more, the public bidding process provided in subsection (1) of this section shall be followed",
+   "cite": "RCW 28A.335.190(4)",
+   "source": {
+    "label": "Washington RCW 28A.335.190, as published by the state",
+    "url": "https://app.leg.wa.gov/rcw/default.aspx?cite=28A.335.190",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "wa-sch-books",
+   "state": "WA",
+   "gov": null,
+   "entity": "school_district",
+   "use": "rule",
+   "path": "exempt",
+   "name": "Books",
+   "covers": "Books are outside the school bidding law.",
+   "things": [
+    "books",
+    "textbooks",
+    "library books"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "or other purchases, except books, will equal or exceed the threshold levels",
+   "cite": "RCW 28A.335.190(1)",
+   "source": {
+    "label": "Washington RCW 28A.335.190, as published by the state",
+    "url": "https://app.leg.wa.gov/rcw/default.aspx?cite=28A.335.190",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "wa-sch-food",
+   "state": "WA",
+   "gov": null,
+   "entity": "school_district",
+   "use": "rule",
+   "path": "exempt",
+   "name": "Washington grown food",
+   "covers": "Food grown in Washington is outside the school bidding law.",
+   "things": [
+    "washington grown food",
+    "farm food"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "This section does not apply to the purchase of Washington grown food.",
+   "cite": "RCW 28A.335.190(8)",
+   "source": {
+    "label": "Washington RCW 28A.335.190, as published by the state",
+    "url": "https://app.leg.wa.gov/rcw/default.aspx?cite=28A.335.190",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "wa-sch-buses",
+   "state": "WA",
+   "gov": null,
+   "entity": "school_district",
+   "use": "rule",
+   "path": "state",
+   "name": "School buses on the state’s quotes",
+   "covers": "A district can buy school buses directly through the state superintendent’s yearly quotes.",
+   "things": [
+    "school buses",
+    "school bus"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "This section does not apply to the direct purchase of school buses by school districts and educational services in accordance with RCW 28A.160.195.",
+   "cite": "RCW 28A.335.190(7)",
+   "source": {
+    "label": "Washington RCW 28A.335.190, as published by the state",
+    "url": "https://app.leg.wa.gov/rcw/default.aspx?cite=28A.335.190",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "wa-sch-emergency",
+   "state": "WA",
+   "gov": null,
+   "entity": "school_district",
+   "use": "rule",
+   "path": "emergency",
+   "name": "Emergencies",
+   "covers": "The board can waive the bidding steps when delay would injure people or property.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "The board passes a resolution that states the facts.",
+    "quote": "upon resolution of the board declaring the existence of such an emergency and reciting the facts constituting the same",
+    "cite": "RCW 28A.335.190(6)"
+   },
+   "papers": [],
+   "quote": "the board may waive the requirements of this section with reference to any purchase or contract",
+   "cite": "RCW 28A.335.190(6)",
+   "source": {
+    "label": "Washington RCW 28A.335.190, as published by the state",
+    "url": "https://app.leg.wa.gov/rcw/default.aspx?cite=28A.335.190",
+    "dated": "Read December 26, 2026"
    },
    "how": "official",
    "asks": null
@@ -64445,6 +68635,121 @@
    },
    "how": "official",
    "asks": "The law does not say these purchases skip bidding, so follow local rules on quotes and bids."
+  },
+  {
+   "id": "wy-sch-small-1",
+   "state": "WY",
+   "gov": null,
+   "entity": "school_district",
+   "use": "rule",
+   "path": "small",
+   "name": "Supplies and insurance up to $25,000",
+   "covers": "A school district can buy supplies, materials or insurance for $25,000 or less without competitive bids.",
+   "things": [],
+   "min": null,
+   "max": 25000,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Obtain competitive bids when any purchase of insurance, supplies or materials other than textbooks costing more than twenty-five thousand dollars ($25,000.00)",
+   "cite": "W.S. 21-3-110(a)(viii)",
+   "source": {
+    "label": "Wyoming Statutes, title 21, as published by the legislature",
+    "url": "https://wyoleg.gov/statutes/compress/title21.pdf",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "wy-sch-small-2",
+   "state": "WY",
+   "gov": null,
+   "entity": "school_district",
+   "use": "rule",
+   "path": "small",
+   "name": "Competitive bids, no published call, $25,000 to $50,000",
+   "covers": "From $25,000 to just under $50,000, a school district takes competitive bids on supplies, materials or insurance but doesn’t have to publish a call for them.",
+   "things": [],
+   "min": 25000.01,
+   "max": 49999.99,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "costing more than twenty-five thousand dollars ($25,000.00) and less than fifty thousand dollars ($50,000.00) is contemplated unless precluded by other regulation or statute",
+   "cite": "W.S. 21-3-110(a)(viii)",
+   "source": {
+    "label": "Wyoming Statutes, title 21, as published by the legislature",
+    "url": "https://wyoleg.gov/statutes/compress/title21.pdf",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "wy-sch-works",
+   "state": "WY",
+   "gov": null,
+   "entity": "school_district",
+   "use": "rule",
+   "path": "small",
+   "name": "Capital construction up to $50,000",
+   "covers": "A school district has to publish a call for bids on capital construction only when it is estimated at more than $50,000.",
+   "things": [
+    "construction",
+    "building repair",
+    "renovation",
+    "remodeling"
+   ],
+   "min": null,
+   "max": 50000,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "For any contract for a capital construction project with an estimated value in excess of fifty thousand dollars ($50,000.00), the board shall publish a call for bids",
+   "cite": "W.S. 21-3-110(a)(viii)",
+   "source": {
+    "label": "Wyoming Statutes, title 21, as published by the legislature",
+    "url": "https://wyoleg.gov/statutes/compress/title21.pdf",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "wy-sch-books",
+   "state": "WY",
+   "gov": null,
+   "entity": "school_district",
+   "use": "rule",
+   "path": "exempt",
+   "name": "Textbooks",
+   "covers": "Textbooks are left out of the school bid law.",
+   "things": [
+    "textbooks"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "any purchase of insurance, supplies or materials other than textbooks",
+   "cite": "W.S. 21-3-110(a)(viii)",
+   "source": {
+    "label": "Wyoming Statutes, title 21, as published by the legislature",
+    "url": "https://wyoleg.gov/statutes/compress/title21.pdf",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
   }
  ],
  "missing": [
@@ -64457,6 +68762,11 @@
    "state": "AK",
    "gov": null,
    "text": "AS 29.35.010 and other municipal powers in title 29: not read."
+  },
+  {
+   "state": "AK",
+   "gov": null,
+   "text": "Alaska school districts outside a borough, and services: no state purchasing figure found in AS 14.14. The board’s own policy decides. State-aided school construction follows 4 AAC 31.080, which asks for sealed bids over $100,000."
   },
   {
    "state": "AL",
@@ -64502,6 +68812,11 @@
    "state": "AR",
    "gov": null,
    "text": "Arkansas: whether a first-class city's $42,921 bid limit or the $50,000 limit for public improvements governs building work between the two. The sections read don't say."
+  },
+  {
+   "state": "AR",
+   "gov": null,
+   "text": "Arkansas school purchasing law, Ark. Code 6-21-301 to 6-21-307, and the Department of Education’s yearly bid limit: not read. The education department’s site blocks this session."
   },
   {
    "state": "AZ",
@@ -64594,6 +68909,11 @@
    "text": "Phoenix: whether the $32,000 in City Code § 2-4(B) is the payment ordinance threshold for contracts. The charter's note points there, but the section's own words are about settling claims."
   },
   {
+   "state": "AZ",
+   "gov": null,
+   "text": "Arizona school procurement rules, A.A.C. title 7, chapter 2, articles 10 and 11 (quote steps under $100,000): not read. The state’s rules site blocks this session."
+  },
+  {
    "state": "CA",
    "gov": null,
    "text": "California: state law sets no dollar limit for goods. Every city and county must adopt its own purchasing rules by ordinance (Gov. Code 54202 and 54203), so the limits for supplies and equipment are in local codes and have to be read there."
@@ -64647,6 +68967,11 @@
    "state": "CA",
    "gov": null,
    "text": "California: the vote rules for city construction change orders were not found in state law."
+  },
+  {
+   "state": "CA",
+   "gov": null,
+   "text": "California’s adjusted school bid limit for 2027 (Public Contract Code 20111(e)): not read. The Department of Education’s page blocks this session. The figure on file is the $50,000 base in the statute."
   },
   {
    "state": "CO",
@@ -64789,6 +69114,11 @@
    "text": "Connecticut: bidding rules tied to state money for school buildings, roads and municipal public works were not read."
   },
   {
+   "state": "CT",
+   "gov": null,
+   "text": "Connecticut: no state bid limit for a school board’s ordinary goods and services found in chapters 170 and 173. The town’s or board’s own policy decides."
+  },
+  {
    "state": "DE",
    "gov": null,
    "text": "Delaware: the dollar limits. Counties must seek sealed proposals above the thresholds set by the state's Contracting and Purchasing Advisory Council (9 Del. C. 314(a), 29 Del. C. 6913(d)(4)). The code does not print the figures, and the council's current list was not on the code site, so no small purchase record gives a county a dollar limit."
@@ -64822,6 +69152,11 @@
    "state": "DE",
    "gov": null,
    "text": "Delaware: county ordinances of New Castle, Kent and Sussex, which may set stricter or different limits, were not read."
+  },
+  {
+   "state": "DE",
+   "gov": null,
+   "text": "Delaware’s current dollar limits, set by the Contracting and Purchasing Advisory Council: not read at the source. Agora’s research gives quotes from $50,000 and bids from $100,000 for goods and services."
   },
   {
    "state": "FL",
@@ -64874,6 +69209,11 @@
    "text": "Florida: no limit on change orders was found."
   },
   {
+   "state": "FL",
+   "gov": null,
+   "text": "Florida’s school purchasing rule, Rule 6A-1.012, F.A.C. (quote and bid limits, piggybacking and exemptions): not read. The state’s rules site blocks this session. Statute 1010.04 tells school boards to follow it."
+  },
+  {
    "state": "GA",
    "gov": null,
    "text": "Georgia sets no statewide bid amount for goods in what was read. Each city's or county's own code does."
@@ -64892,6 +69232,11 @@
    "state": "GA",
    "gov": null,
    "text": "Georgia O.C.G.A. § 36-91-22 as it stands today: only subsections (a) and (g) were read, in HB 137 of 2025. The other subsections cover emergencies, one supplier, inmate labor and federal money."
+  },
+  {
+   "state": "GA",
+   "gov": null,
+   "text": "Georgia: no state bid limit for a school board’s ordinary goods and services found. State Board of Education rules on school purchasing weren’t read. The board’s own policy decides."
   },
   {
    "state": "HI",
@@ -64964,6 +69309,11 @@
    "text": "Iowa: whether county emergency building repairs need anything beyond section 384.103(2). Section 331.341(1) refers to that section without restating it."
   },
   {
+   "state": "IA",
+   "gov": null,
+   "text": "Iowa: no state bid limit for a school district’s ordinary goods and services found in the chapters read (73, 73A, 279, 285). School buses follow chapter 285. The board’s own policy decides the rest."
+  },
+  {
    "state": "ID",
    "gov": null,
    "text": "Idaho: the $100,000 and $250,000 limits come from the 2025 amendment (2025, ch. 133). The site states no end date for them, and no later change showed on the pages read."
@@ -65019,6 +69369,11 @@
    "text": "Illinois: no state rule was found on sole source purchases by a city or county."
   },
   {
+   "state": "IL",
+   "gov": null,
+   "text": "Illinois School Code, 105 ILCS 5/10-20.21 (bids over the limit, and its exemptions): not read. The legislature’s site drops the connection from this session."
+  },
+  {
    "state": "IN",
    "gov": null,
    "text": "Indiana: IC 36-1-7 (agreements between governments), IC 36-1-10.5 (buying land) and IC 36-4-10-5.5 (attorneys for the clerk) were read only through the State Board of Accounts' guides, not the code."
@@ -65037,6 +69392,11 @@
    "state": "IN",
    "gov": null,
    "text": "Indiana: the public works law has separate rules for a board that does the work with its own crew (under $375,000 in 2025, rising each year with inflation), and for airports and hospitals. They are not listed as ways to buy."
+  },
+  {
+   "state": "IN",
+   "gov": null,
+   "text": "Indiana: whether the public works steps in IC 36-1-12 bind a school corporation in full: the chapter doesn’t name schools in the part read, so its limits are shown as ones to check."
   },
   {
    "state": "KS",
@@ -65102,6 +69462,11 @@
    "state": "KY",
    "gov": null,
    "text": "Kentucky: KRS 197.210 (prison industries) and the county road statutes in chapters 178 and 179 were not read."
+  },
+  {
+   "state": "KY",
+   "gov": null,
+   "text": "Kentucky: whether a given school district adopted the model procurement code (KRS 45A.345 to 45A.460) is the district’s choice, and Agora doesn’t know which did."
   },
   {
    "state": "LA",
@@ -65199,6 +69564,11 @@
    "text": "Massachusetts: no state law was found that lets a buyer use another government's services contract when that contract was not bid on its behalf."
   },
   {
+   "state": "MA",
+   "gov": null,
+   "text": "Massachusetts G.L. c. 30B, s. 7(a) prints a separate sole source figure for school districts, “more than $100,000”, where the sentence seems to need “not more than”. Agora shows the $50,000 that is clear for everyone."
+  },
+  {
    "state": "MD",
    "gov": null,
    "text": "Maryland: buying rules are mostly local. State law gives a dollar limit only to counties run by commissioners. Charter counties, code counties, Baltimore City and all cities and towns follow their own charters, codes and local laws, which were not read."
@@ -65279,6 +69649,11 @@
    "text": "Maine: road and bridge work under title 23, school purchasing under title 20-A, and the rules of the Bureau of General Services were not read."
   },
   {
+   "state": "ME",
+   "gov": null,
+   "text": "Maine: no state bid limit for a school unit’s ordinary goods and services found. Insurance has to be bid at least every five years (20-A M.R.S. 1001(14)). The board’s own policy decides the rest."
+  },
+  {
    "state": "MI",
    "gov": null,
    "text": "Michigan: state law sets no general bidding threshold for the goods, services or buildings that cities and counties buy. The Home Rule City Act (MCL 117.3, 117.4e, 117.5) and the county powers sections (MCL 46.11, 45.514, 45.515) were searched and give none, so the city charter, local ordinance or county purchasing policy decides. That is why this state has few records."
@@ -65317,6 +69692,11 @@
    "state": "MI",
    "gov": null,
    "text": "Michigan: pages for MCL 123.243 and 45.564a returned an error at the address tried. The township and general law village acts were only sampled, so a bidding rule for one kind of township or village could have been missed."
+  },
+  {
+   "state": "MI",
+   "gov": null,
+   "text": "Michigan: this year’s adjusted school bid limit wasn’t read at the source. Agora’s 50-state research gives $32,306 for 2026–27. No state bid limit for a school district’s ordinary services was found."
   },
   {
    "state": "MN",
@@ -65422,6 +69802,11 @@
    "state": "MO",
    "gov": null,
    "text": "Missouri: some class or population rules, such as RSMo 88.940 for one charter city size, were not recorded. Software, library books, used vehicles and land were not found as named exemptions."
+  },
+  {
+   "state": "MO",
+   "gov": null,
+   "text": "Missouri: no state bid limit for a school district’s ordinary goods and services found in the sections read. The board’s own policy decides."
   },
   {
    "state": "MS",
@@ -65619,6 +70004,16 @@
    "text": "Nebraska: limits on change orders or contract extensions for cities or counties. Not found."
   },
   {
+   "state": "NE",
+   "gov": null,
+   "text": "Nebraska’s adjusted school building limit was not read at the source, because the Department of Education’s site blocks this session. Agora’s research gives $136,000 from July 1, 2025."
+  },
+  {
+   "state": "NE",
+   "gov": null,
+   "text": "Nebraska: no state bid limit for a school district’s ordinary goods and services found in the sections read. The board’s own policy decides."
+  },
+  {
    "state": "NH",
    "gov": null,
    "text": "New Hampshire towns and cities: no state law read here sets a bid limit for what they buy, so the town's or city's own policy decides."
@@ -65632,6 +70027,11 @@
    "state": "NH",
    "gov": null,
    "text": "New Hampshire: whether a local government can use a state contract, outside Hillsborough County, was not found in the chapters read."
+  },
+  {
+   "state": "NH",
+   "gov": null,
+   "text": "New Hampshire: no statute setting bid limits for school districts was found, and the state’s statutes site couldn’t be reached to confirm there is none."
   },
   {
    "state": "NJ",
@@ -65814,6 +70214,16 @@
    "text": "Ohio township bid laws: not read."
   },
   {
+   "state": "OH",
+   "gov": null,
+   "text": "Ohio: no state bid limit for a school board’s ordinary goods and services found. School buses always go to competitive bids (R.C. 3327.08). The board’s own policy decides the rest."
+  },
+  {
+   "state": "OH",
+   "gov": null,
+   "text": "Ohio R.C. 2744.01, which says who counts as a political subdivision for the co-op law (R.C. 9.48): not read, so that law is shown as one to check for schools."
+  },
+  {
    "state": "OK",
    "gov": null,
    "text": "Oklahoma: the newest statute text the official Senate site offers is the 2019 edition (posted December 21, 2019). The current code sits on a site that bars automated readers, so every rule here should be checked against it."
@@ -65862,6 +70272,11 @@
    "state": "OK",
    "gov": null,
    "text": "Oklahoma: whether trash, insurance, utilities or software have their own exemption was not found in the parts read."
+  },
+  {
+   "state": "OK",
+   "gov": null,
+   "text": "Oklahoma: no state bid limit for a school district’s ordinary goods and services found in titles 61 and 70. The board’s own policy decides."
   },
   {
    "state": "OR",
@@ -65919,6 +70334,11 @@
    "text": "53 Pa.C.S. chapter 23 (agreements between governments): not read. Pennsylvania home rule charters: none has been read."
   },
   {
+   "state": "PA",
+   "gov": null,
+   "text": "Pennsylvania Public School Code, sections 751 and 807.1 (24 P.S. 7-751 and 8-807.1), and the yearly limits: not read. The legislature’s and the Bulletin’s sites block this session."
+  },
+  {
    "state": "RI",
    "gov": null,
    "text": "Rhode Island: the current small purchase figures could not be found. Section 45-55-9 prints $5,000 and $10,000 from 1992 and adjusts them yearly by the Boston consumer price index; the state law site gives no adjusted number."
@@ -65957,6 +70377,11 @@
    "state": "RI",
    "gov": null,
    "text": "Rhode Island: local charters, ordinances and purchasing regulations, which many of these routes depend on, were not read. Prevailing wage and school purchasing laws were not read."
+  },
+  {
+   "state": "RI",
+   "gov": null,
+   "text": "Rhode Island: the municipal bidding chapter, 45-55, speaks of cities and towns. Whether its $5,000 and $10,000 limits bind a regional school district wasn’t settled by the sections read."
   },
   {
    "state": "SC",
@@ -66042,6 +70467,11 @@
    "state": "TN",
    "gov": null,
    "text": "Tennessee county purchasing laws themselves (title 5, chapters 14 and 21, § 54-7-113, and private acts): read only through the guide for counties, apart from the sections the 2024 act changed. About 20 counties buy under a private act or a charter, and none of those has been read."
+  },
+  {
+   "state": "TN",
+   "gov": null,
+   "text": "Tennessee school purchasing, T.C.A. 49-2-203(a)(3) and 49-2-206: only the 2024 amendment for buildings and the limits in 12-3-1212 were read. A school system may follow its local government’s purchasing steps instead."
   },
   {
    "state": "TX",
@@ -66157,6 +70587,11 @@
    "state": "UT",
    "gov": null,
    "text": "Utah: no authority to use another government's contract after the fact. Section 63G-6a-2103(1)(c) says buying from a public body does not include buying under its contract."
+  },
+  {
+   "state": "UT",
+   "gov": null,
+   "text": "Utah’s small purchase figures for school districts are in rules under Utah Code 63G-6a-506, which weren’t read."
   },
   {
    "state": "VA",
@@ -66299,6 +70734,11 @@
    "text": "Wisconsin: the sections read say nothing on sole source purchases or on hiring engineers and architects."
   },
   {
+   "state": "WI",
+   "gov": null,
+   "text": "Wisconsin: no statute setting bid limits for school districts was found, and chapter 120 couldn’t be opened to confirm there is none. Wis. Stat. 66.0901 covers how bids work when they are taken."
+  },
+  {
    "state": "WV",
    "gov": null,
    "text": "West Virginia: for cities, section 8-12-10(b) leaves bidding on goods to each city's ordinance. No state dollar limit for city goods was found, and no ordinance was read."
@@ -66332,6 +70772,11 @@
    "state": "WV",
    "gov": null,
    "text": "West Virginia: resident vendor preference (5A-3-37) covers state purchases only. County rules adopted under 7-1-11(b), city charters and home rule ordinances were not read."
+  },
+  {
+   "state": "WV",
+   "gov": null,
+   "text": "West Virginia Board of Education Policy 8200 (126 CSR 202), the purchasing rules for county school boards: not read. The state’s rules and education sites block this session."
   },
   {
    "state": "WY",
@@ -66382,6 +70827,11 @@
    "state": "WY",
    "gov": null,
    "text": "Wyoming: no limit on change orders was found."
+  },
+  {
+   "state": "WY",
+   "gov": null,
+   "text": "Wyoming: no state bid limit for a school district’s services found. Buying through a board of cooperative educational services doesn’t replace the district’s own bids (W.S. 21-3-110(a)(viii))."
   }
  ]
 }

@@ -104,7 +104,7 @@ export default function ProgramPageView() {
           {p.data_anchor && (
             <>
               {" "}
-              <Link href={`/data#${p.data_anchor}`} className="font-semibold text-maroon hover:underline">
+              <Link href={`/data/coops#${p.data_anchor}`} className="font-semibold text-maroon hover:underline">
                 How Agora reads it
               </Link>
               .

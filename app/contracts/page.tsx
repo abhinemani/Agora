@@ -221,7 +221,7 @@ function Explorer() {
                 loaded contracts
               </Link>{" "}
               page.{" "}
-              <Link href="/data#catalog" className="underline">
+              <Link href="/data/coops#catalog" className="underline">
                 About the co-op catalog
               </Link>
             </p>

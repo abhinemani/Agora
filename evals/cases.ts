@@ -77,6 +77,7 @@ import type { ShopperText } from "../lib/shopper-ai";
 import { ANSWER_CASES } from "./answers";
 import { ASK_CASES } from "./ask";
 import { COMBINE_CASES } from "./combine";
+import { COMPILED_CASES } from "./compiled";
 import { MEMBERSHIP_CASES } from "./memberships";
 import { RULE_LIMIT_CASES } from "./rule-limits";
 import { RULE_READER_CASES } from "./rule-reader";
@@ -494,7 +495,7 @@ export const CASES: Case[] = [
   ...COMBINE_CASES,
   ...RULE_READER_CASES,
   ...ASK_CASES,
-  ...MEMBERSHIP_CASES,
+  ...COMPILED_CASES, ...MEMBERSHIP_CASES,
   // ---- Reading a request
   {
     id: "request.guard.logged",

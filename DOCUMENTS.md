@@ -2,7 +2,7 @@
 
 The laws, codes, manuals, policies and contract papers Agora has collected, and the research done on them. Written by `npm run index:documents` from the README beside each set, so change those and run it again.
 
-**701 documents**, 610 of them read for a rule or a contract, and **244 research files**. **1503 more** were saved from the research's links and [nobody has read them yet](#saved-and-not-read-yet).
+**701 documents**, 610 of them read for a rule or a contract, and **245 research files**. **1510 more** were saved from the research's links and [nobody has read them yet](#saved-and-not-read-yet).
 
 What couldn't be stored, with its link and the reason, is under [Not kept here](seed/rules/source/README.md#not-kept-here).
 
@@ -80,6 +80,7 @@ What each file is, who made it and how far to trust it: [research/README.md](res
 - [download-results/2026-12-26-run-51904864811.csv](research/download-results/2026-12-26-run-51904864811.csv)
 - [download-results/2026-12-26-run-51905072805.csv](research/download-results/2026-12-26-run-51905072805.csv)
 - [download-results/2026-12-26-run-51906444239.csv](research/download-results/2026-12-26-run-51906444239.csv)
+- [download-results/2026-12-26-run-51907038621.csv](research/download-results/2026-12-26-run-51907038621.csv)
 - [download-results/2026-12-26-states-and-coops.csv](research/download-results/2026-12-26-states-and-coops.csv)
 - [found-links.csv](research/found-links.csv)
 - [handoff-2026-12-26/agencies.csv](research/handoff-2026-12-26/agencies.csv)
@@ -1949,6 +1950,7 @@ Documents and web pages the research links to, kept as they were on the day. No 
 - [EPCNT: EPCNT current members](research/documents/dallas-fort-worth/epcnt-epcnt-current-members.html) ([where it came from](https://epcnt.esc11.net/current_members.php))
 - [Fort Worth ISD: Sourcewell evidence for Fort Worth ISD](research/documents/dallas-fort-worth/fort-worth-isd-186368.html) ([where it came from](https://www.sourcewell-mn.gov/en-US/agencies/186368))
 - [Frisco ISD: Sourcewell evidence for Frisco ISD](research/documents/dallas-fort-worth/frisco-isd-66192.html) ([where it came from](https://www.sourcewell-mn.gov/en-US/agencies/66192))
+- [Frisco ISD: Extra document](research/documents/dallas-fort-worth/frisco-isd-extra-document-5584d2.html) ([where it came from](https://www.friscoisd.org/page/doing-business-with-fisd))
 - [Frisco ISD: Extra document](research/documents/dallas-fort-worth/frisco-isd-extra-document.html) ([where it came from](https://www.friscoisd.org/page/rules-and-regulations))
 - [Garland ISD: Sourcewell evidence for Garland ISD](research/documents/dallas-fort-worth/garland-isd-10899.html) ([where it came from](https://www.sourcewell-mn.gov/en-US/agencies/10899))
 - [Garland ISD: BuyBoard evidence for Garland ISD](research/documents/dallas-fort-worth/garland-isd-buyboard-evidence-for-garland-isd.pdf) ([where it came from](https://garlandisd.net/media/18784/download))
@@ -2247,6 +2249,7 @@ Documents and web pages the research links to, kept as they were on the day. No 
 - [City of Sugar Land: Doing Business with the City of Sugar Land (Vendor Guide)](research/documents/houston/city-of-sugar-land-doing-business-with-the-city-of-sugar-land-vendor-guide.pdf) ([where it came from](https://sugarlandtx.gov/DocumentCenter/View/38133/Vendor-Guide))
 - [City of Sugar Land: Guidelines for FTA Procurement](research/documents/houston/city-of-sugar-land-guidelines-for-fta-procurement.pdf) ([where it came from](https://www.sugarlandtx.gov/DocumentCenter/View/40842/COSL-Guidelines-for-FTA-Procurement---FINAL))
 - [City of Sugar Land: Procurement of Professional Services and Consulting](research/documents/houston/city-of-sugar-land-procurement-of-professional-services-and-consulting.pdf) ([where it came from](https://www.sugarlandtx.gov/DocumentCenter/View/30894/Procurement-of-Professional-Services-and-Consulting))
+- [Conroe Independent School District: Contracts and Procurement Transparency](research/documents/houston/conroe-independent-school-district-contracts-and-procurement-transparency.html) ([where it came from](https://www.conroeisd.net/o/cisd/page/contracts-procurement-transparency))
 - [Conroe Independent School District: Purchasing (web page)](research/documents/houston/conroe-independent-school-district-purchasing-web-page.html) ([where it came from](https://www.conroeisd.net/page/purchasing/))
 - [Fort Bend County: Purchasing Manual, 2011 draft](research/documents/houston/fort-bend-county-purchasing-manual-2011-draft.pdf) ([where it came from](https://agendalink.fortbendcountytx.gov/docs/2011/CCTR/20110927_2302/4954%5Fpurchasing%20manual%2E2011%2Edraft%2Epdf))
 - [Fort Bend County: Purchasing Manual, 2015](research/documents/houston/fort-bend-county-purchasing-manual-2015.pdf) ([where it came from](https://agendalink.fortbendcountytx.gov/docs/2015/CCTR/20150728_2711/18633%5FPurchasing%20Manual%2Epdf))
@@ -2327,6 +2330,7 @@ Documents and web pages the research links to, kept as they were on the day. No 
 - [Duval County Public Schools: Older purchasing page](research/documents/jacksonville/duval-county-public-schools-older-purchasing-page.html) ([where it came from](https://dcps.duvalschools.org/Domain/4449))
 - [Duval County Public Schools: Policy and Compliance page](research/documents/jacksonville/duval-county-public-schools-policy-and-compliance-page.html) ([where it came from](https://www.duvalschools.org/page/policy-and-compliance))
 - [Duval County Public Schools: Purchase Order Special Conditions](research/documents/jacksonville/duval-county-public-schools-purchase-order-special-conditions.html) ([where it came from](https://dcps.duvalschools.org/page/purchase-order-special-conditions/))
+- [Duval County Public Schools: Purchasing page](research/documents/jacksonville/duval-county-public-schools-purchasing-page.html) ([where it came from](https://www.duvalschools.org/page/purchasing/))
 - [Jacksonville Transportation Authority: Procurement Rule (Rule No. 002)](research/documents/jacksonville/jacksonville-transportation-authority-procurement-rule-rule-no-002.pdf) ([where it came from](https://sustainability.jtafla.com/media/y1xptpos/procurement-rule-no-002-final-082322.pdf))
 - [St. Johns County: Full Purchasing Policy](research/documents/jacksonville/st-johns-county-full-purchasing-policy.html) ([where it came from](https://www.sjcfl.us/resource_library/purchasing-policy))
 - [St. Johns County: Ordinance 2022-22](research/documents/jacksonville/st-johns-county-ordinance-2022-22.pdf) ([where it came from](https://stjohnsclerk.com/minrec/OrdinanceBooks/2022/ORD2022-22.pdf))
@@ -2462,6 +2466,7 @@ Documents and web pages the research links to, kept as they were on the day. No 
 ### Louisville
 
 - [Jefferson County Public Schools: JCPS policy manual page](research/documents/louisville/jefferson-county-public-schools-jcps-policy-manual-page.html) ([where it came from](https://www.jefferson.kyschools.us/page/jcps-policy-manual))
+- [Jefferson County Public Schools: JCPS Purchasing page](research/documents/louisville/jefferson-county-public-schools-jcps-purchasing-page.html) ([where it came from](https://www.jefferson.kyschools.us/page/purchasing))
 - [Jefferson County Public Schools: Policy and Procedure Manual (linked from the purchasing page)](research/documents/louisville/jefferson-county-public-schools-policy-and-procedure-manual-linked-from-the-purchasing-page.html) ([where it came from](https://policy.ksba.org/Chapter.aspx?distid=56))
 - [Transit Authority of River City (TARC): April 2025 Finance Committee packet (came up in searches for the policy)](research/documents/louisville/transit-authority-of-river-city-tarc-april-2025-finance-committee-packet-came-up-in-searches-for-the-policy.pdf) ([where it came from](https://www.ridetarc.org/wp-content/uploads/2025/04/April-Finance-Committee-Meeting-Packet-4.15.2025.pdf))
 - [Transit Authority of River City (TARC): Doing Business with TARC](research/documents/louisville/transit-authority-of-river-city-tarc-doing-business-with-tarc.html) ([where it came from](https://ridetarc.org/?p=687))
@@ -2656,6 +2661,7 @@ Documents and web pages the research links to, kept as they were on the day. No 
 
 ### Montana
 
+- [Department of Administration: 2025 purchasing delegation agreement, with the state's small purchase and limited solicitation amounts](research/documents/montana/department-of-administration-2025-purchasing-delegation-agreement-with-the-state-s-small-purchase-a.pdf) ([where it came from](https://archive.legmt.gov/content/Committees/Interim/2025-2026/Legislative-Council/October_28-29_2025/1.3_2025_DOA_DELEGATIONAGR.pdf))
 - [MCA 18-4 Part 3: Montana Procurement Act source selection](research/documents/montana/mca-18-4-part-3-montana-procurement-act-source-selection.html) ([where it came from](https://mca.legmt.gov/bills/mca/title_0180/chapter_0040/part_0030/sections_index.html))
 - [MCA 7-5-4302: City bidding law](research/documents/montana/mca-7-5-4302-city-bidding-law.html) ([where it came from](https://mca.legmt.gov/bills/mca/title_0070/chapter_0050/part_0430/section_0020/0070-0050-0430-0020.html))
 
@@ -3227,10 +3233,15 @@ Documents and web pages the research links to, kept as they were on the day. No 
 
 ### Tulsa
 
+- [City of Broken Arrow: Logistics Division page (no limits on it)](research/documents/tulsa/city-of-broken-arrow-logistics-division-page-no-limits-on-it.html) ([where it came from](https://brokenarrowok.gov/business/purchasing-division))
 - [City of Tulsa: Purchasing page](research/documents/tulsa/city-of-tulsa-purchasing-page.html) ([where it came from](https://cityoftulsa.org/purchasing))
 - [City of Tulsa: Surplus policies and procedures](research/documents/tulsa/city-of-tulsa-surplus-policies-and-procedures.pdf) ([where it came from](https://cityoftulsa.org/media/15440/surplus-policies-and-procedures.pdf))
 - [City of Tulsa: Vendor FAQs (City of Tulsa Finance, Selling to the City)](research/documents/tulsa/city-of-tulsa-vendor-faqs-city-of-tulsa-finance-selling-to-the-city.html) ([where it came from](https://cityoftulsa.org/government/departments/finance/selling-to-the-city/vendor-faqs/))
 - [MetroLink Tulsa (Metropolitan Tulsa Transit Authority): Procurement page](research/documents/tulsa/metrolink-tulsa-metropolitan-tulsa-transit-authori-procurement-page.html) ([where it came from](https://www.metrolinkok.org/rfps/))
+
+### Utah
+
+- [Office of Administrative Rules: Utah State Bulletin, September 15, 2024, with the new purchasing rules](research/documents/utah/office-of-administrative-rules-utah-state-bulletin-september-15-2024-with-the-new-purchasing-rules.pdf) ([where it came from](https://rules.utah.gov/wp-content/uploads/b20240915.pdf))
 
 ### Vermont
 

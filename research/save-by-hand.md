@@ -113,7 +113,7 @@ These sites bar automated reading, ask for a sign-in or show a person check, so 
 - [ ] [Deer Valley Unified School District: portal.dvusd.org](https://portal.dvusd.org/cms/browser/file/secure/44279), Phoenix. Finance and Accounting Handbook; the site's robots file bars Claude, so it was skipped
 - [ ] [Town of Gilbert: gilbert.granicus.com](https://gilbert.granicus.com/GeneratedAgendaViewer.php?view_id=6&clip_id=559), Phoenix. The agenda host bars automated readers; on this host save the December 15, 2026 council item amending the purchasing code, with its ordinance and staff report
 
-## The other 541, most useful first
+## The other 544, most useful first
 
 - [ ] [City of Sandy Springs: Procurement portal](https://sandysprings.bonfirehub.com/portal), Atlanta. The site's robots.txt bars this page
 - [ ] [Cobb County: Procurement Services page](https://cobbcounty.org/procurement-services), Atlanta. County robots file names ClaudeBot, Claude-Web and anthropic-ai as barred
@@ -343,6 +343,7 @@ These sites bar automated reading, ask for a sign-in or show a person check, so 
 - [ ] [Cuyahoga County: County Code Chapter 501: Contracts and Purchasing Procedures](https://cuyahogacounty.gov/code/titles/title-5-contracts-and-purchasing/chapter-501-contracts-and-purchasing-procedures), Cleveland. Site refused the automated request
 - [ ] [City of Columbus: Columbus City Code, Chapter 329 (procurement)](https://library.municode.com/oh/columbus/codes/code_of_ordinances), Columbus. Code site not opened here
 - [ ] [Parker County: Earlier source: Comptroller Model Purchasing Manual, 2010, as posted by the county (located, not read)](https://parkercountytx.gov/DocumentCenter/View/21/Comptroller-96-449_Model_Purchasing_Manual_11_10?bidId=), Dallas-Fort Worth. The site shows a person check
+- [ ] [Council of the District of Columbia: D.C. Code 2-354.07, Small purchase procurements](https://code.dccouncil.gov/us/dc/council/code/sections/2-354.07), District of Columbia. The site's robots.txt bars this page
 - [ ] [Greenville County: Article VIII on the code site](https://codelibrary.amlegal.com/codes/greenvillecounty/latest/greenvilleco_sc/0-0-0-2734), Greenville. Code site, not opened by automated tools
 - [ ] [JEA: JEA Procurement Code 2025 with Resolution](https://www.jea.com/About/Procurement/Procurement_Code_2025_w_Resolution_5_27_25), Jacksonville. Site showed a human check
 - [ ] [JEA: JEA Procurement Code page](https://jea.com/JEA_Procurement_Code), Jacksonville. Site showed a human check
@@ -550,6 +551,7 @@ These sites bar automated reading, ask for a sign-in or show a person check, so 
 - [ ] [City of St. Petersburg: Procurement home](https://www.stpete.org/procurement), Tampa. Site bars automated reading
 - [ ] [City of St. Petersburg: Small Business Enterprise Program](https://www.stpete.org/business/procurement/small_business_enterprise_program.php), Tampa. Site bars automated reading
 - [ ] [City of St. Petersburg: Supplier Resources (city procurement pages, not read)](https://stpete.org/business/procurement/supplier_resources.php), Tampa. Site bars automated reading
+- [ ] [State Auditor: Vermont contracting updates](https://auditor.vermont.gov/sites/auditor/files/documents/2.VT%20Contracting%20Updates.pdf), Vermont. The site's robots.txt bars this page
 - [ ] [Virginia Beach City Public Schools: Procurement page](https://www.vbschools.com/budget/procurement), Virginia Beach-Norfolk. The site refused (403)
 - [ ] [District of Columbia (Office of Contracting and Procurement): D.C. Law 18-371 (Procurement Practices Reform Act)](https://code.dccouncil.gov/us/dc/council/laws/docs/18-371.pdf), Washington DC. Site bars Claude's reader; save by hand
 - [ ] [Fairfax County Public Schools: FCPS procurement services page](https://www.fcps.edu/get-involved/procurement-services), Washington DC. The site's robots.txt bars this page
@@ -635,6 +637,7 @@ These sites bar automated reading, ask for a sign-in or show a person check, so 
 - [ ] [Wake County: How to do Business with Wake County](https://wake.gov/departments-government/finance/how-do-business-wake-county), Raleigh. Wake.gov blocks ClaudeBot in robots.txt
 - [ ] [Bexar County: SBE SLOVBE Presentation](https://www.bexar.org/DocumentCenter/View/54938/44-SBE-SLOVBE-Presentation), San Antonio. The site refused (429)
 - [ ] [St. Louis County: Open Bids](https://stlouiscountymo.gov/st-louis-county-departments/administration/open-bids/), St. Louis. Site refused the automatic reader
+- [ ] [Agency of Administration: Bulletin 3.5 page](https://aoa.vermont.gov/bulletins/3point5), Vermont. The site's robots.txt bars this page
 - [ ] [Virginia Beach City Public Schools: Supplier Guide](https://www.vbschools.com/fs/resource-manager/view/496279b0-087b-42d0-89a5-c072ef6f517f), Virginia Beach-Norfolk. The site refused (403)
 - [ ] [Montgomery County: Informal solicitation procedure](https://montgomerycountymd.gov/exec/Resources/Files/audit/Informal-solicitation_proc_8-29-2025.pdf), Washington DC. Site bars Claude's reader; save by hand
 - [ ] [City of Glendale: Sourcewell evidence for City of Glendale](https://public.destinyhosted.com/glenddocs/2026/AACC/20260414_5946/12815_Unmanned_Vehicle_Technologies_LLC.pdf), Phoenix. The site's robots.txt bars this page

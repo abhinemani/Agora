@@ -332,6 +332,16 @@ export const DENVER_POLICIES: LocalPolicy[] = [
     missing: [],
     notes: [],
   },
+  {
+    agency: "Centennial Water and Sanitation District", aka: ["Highlands Ranch Water and Sanitation District", "Highlands Ranch Water"], state: "CO", entity: "special_district", metro: "Denver", read_on: "2026-12-26", main: read("Highlands Ranch Water 2025 Adopted Budget, Appendix 2", "https://www.highlandsranchwater.org/files/28d394740/HRWSD+2025+ADOPTED+BUDGET.pdf", "2025"),
+    rules: [
+      { id: "hrw-staff", kind: "approval", from: 0, above: false, who: "Staff, up to the general manager", text: "Staff approve up to $80,000: supervisors to $10,000, managers to $20,000, directors to $40,000 and the general manager to $80,000.", quote: "General Manager up to $80,000", source: read("Highlands Ranch Water 2025 Adopted Budget, Appendix 2", "https://www.highlandsranchwater.org/files/28d394740/HRWSD+2025+ADOPTED+BUDGET.pdf", "2025") },
+      { id: "hrw-treasurer", kind: "approval", from: 80_000, above: true, who: "Board treasurer", elected: true, text: "Over $80,000 and under $120,000, the board's treasurer approves.", quote: "Board Treasurer $80,001 to $119,999", source: read("Highlands Ranch Water 2025 Adopted Budget, Appendix 2", "https://www.highlandsranchwater.org/files/28d394740/HRWSD+2025+ADOPTED+BUDGET.pdf", "2025") },
+      { id: "hrw-chair", kind: "approval", from: 120_000, above: true, who: "Board chair", elected: true, text: "Over $120,000, the board's chair approves.", quote: "Board Chair over $120,000", source: read("Highlands Ranch Water 2025 Adopted Budget, Appendix 2", "https://www.highlandsranchwater.org/files/28d394740/HRWSD+2025+ADOPTED+BUDGET.pdf", "2025") },
+    ],
+    missing: ["Where quotes and formal bids start. The budget says the Purchasing Guidelines of July 25, 2023 set them, and doesn't print them."],
+    notes: ["The district is now called Highlands Ranch Water. No purchase can be approved unless the board has budgeted the money."],
+  },
 ];
 
 export const PHOENIX_POLICIES: LocalPolicy[] = [
@@ -504,7 +514,6 @@ export const WEST_GAPS: LocalGap[] = [
   { agency: "City of Lone Tree", state: "CO", looked_on: "2026-12-25", found: "The city's site asks automated readers not to use it.", url: "https://cityoflonetree.com/public-works/rfps-and-bids/" },
   { agency: "Littleton Public Schools", state: "CO", looked_on: "2026-12-25", found: "A page for vendors says the district belongs to CEPC and buys on MAPO and state contracts. It gives no amounts, and the board's policies weren't found.", url: "https://lpscom.littletonpublicschools.net/purchasing-warehouse" },
   { agency: "Metro Water Recovery", state: "CO", looked_on: "2026-12-25", found: "Board minutes put the chief executive's authority at $500,000. The purchasing policy itself isn't published.", url: "https://www.metrowaterrecovery.com/wp-content/uploads/2025/12/November-18-2025.pdf" },
-  { agency: "Centennial Water and Sanitation District", state: "CO", looked_on: "2026-12-25", found: "Now Highlands Ranch Water. Its purchasing policy is on pages 86 to 88 of the 2025 budget, which Agora hasn't read.", url: "https://www.highlandsranchwater.org/files/28d394740/HRWSD+2025+ADOPTED+BUDGET.pdf" },
   { agency: "E-470 Public Highway Authority", state: "CO", looked_on: "2026-12-25", found: "Its page for vendors gives no amounts, and no policy was found.", url: "https://e470.com/about-us/working-with-us/" },
   { agency: "West Metro Fire Protection District", state: "CO", looked_on: "2026-12-25", found: "Its budget names a purchasing policy, B-2502, that isn't posted.", url: "https://www.westmetrofire.org/files/22f573976/WMFR+2027+Proposed+Budget.pdf" },
   { agency: "Urban Drainage and Flood Control District", state: "CO", looked_on: "2026-12-25", found: "Now the Mile High Flood District. Only its rules for choosing construction contractors were found, not a purchasing policy.", url: "https://www.mhfd.org/files/92bff9bfa/Prequalified+Contractor+Information+Sheet.pdf" },

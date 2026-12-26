@@ -484,6 +484,7 @@ export const METRO_MORE_POLICIES: LocalPolicy[] = [
       "The city manager approves putting out any request over $50,000.",
       "At $5,000 or less, the purchase goes to a certified small business unless the chief procurement officer finds that impractical or too costly.",
       "A service contract of $20,000 or more pays the city's living wage, except for professional work.",
+      "The city's sewer district (MSDGC) has a manual of its own, also from 2016. For what only the sewer district buys, it follows Ohio's county bidding law: an emergency needs a unanimous vote of the county commissioners, and three estimates from $50,000 to $100,000.",
       "The manual is from 2016. The city code's chapter 321 may have newer amounts."],
   },
   {

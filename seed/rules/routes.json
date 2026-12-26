@@ -21496,6 +21496,38 @@
    "asks": null
   },
   {
+   "id": "ggubp-food",
+   "state": "CA",
+   "gov": "Garden Grove Unified School District",
+   "entity": null,
+   "use": "rule",
+   "path": "special",
+   "name": "Food for school meals, Garden Grove Unified School District",
+   "covers": "Garden Grove’s schools can negotiate bids for perishable food and seasonal items for school meals, in place of formal bids.",
+   "things": [
+    "produce",
+    "milk",
+    "bread",
+    "perishable food"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "operation of school meal programs may be purchased using the negotiated bid process",
+   "cite": "Board Policy 2115",
+   "source": {
+    "label": "Garden Grove Unified School District Board Policy 2115",
+    "url": "https://policy.ggusd.us/2115",
+    "dated": "September 19, 2000"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
    "id": "den-g-pcard",
    "state": "CO",
    "gov": "City and County of Denver",
@@ -72439,6 +72471,44 @@
     "label": "MAX Purchasing Policy & Manual, Rev 17",
     "url": "https://catchamax.org/wp-content/uploads/2025/11/Procurement-Policy-Rev-17.pdf",
     "dated": "November 24, 2025"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "grpsp-emergency",
+   "state": "MI",
+   "gov": "Grand Rapids Public Schools",
+   "entity": null,
+   "use": "rule",
+   "path": "emergency",
+   "name": "Emergencies, Grand Rapids Public Schools",
+   "covers": "Grand Rapids Public Schools can set its bid and quote rules aside in an emergency that could affect students’ or staff’s safety.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "The superintendent or chief of staff declares it.",
+     "quote": "Requirements, may be suspended if an emergency is declared by the Superintendent or",
+     "cite": "Policy 3610, Emergency Purchases"
+    },
+    {
+     "text": "Above the state’s bid limit, the board’s finance committee is told right away and the board at its next meeting.",
+     "quote": "telephone or electronic communication with members of the Finance Committee of the",
+     "cite": "Policy 3610, Emergency Purchases"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Requirements, may be suspended if an emergency is declared by the Superintendent or",
+   "cite": "Policy 3610, Emergency Purchases",
+   "source": {
+    "label": "Grand Rapids Public Schools Policy 3610, Purchasing Goods and Services",
+    "url": "https://grps-cdn.fxbrt.com/downloads/transparency/other_information/procurement_policy.pdf",
+    "dated": "April 10, 2017"
    },
    "how": "official",
    "asks": null

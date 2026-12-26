@@ -3846,7 +3846,7 @@ Grand Rapids,MI,Gaines Charter Township,municipality,374,not_looked,0,MI municip
 Grand Rapids,MI,Godfrey-Lee Public Schools,school_district,1737,not_looked,0,MI school_district,Sourcewell; BuyBoard National; E&I Cooperative Services; MITN Purchasing Cooperative,gov_mi_godfrey-lee-public-schools
 Grand Rapids,MI,Godwin Heights Public Schools,school_district,1993,not_looked,0,MI school_district,Sourcewell,gov_mi_godwin-heights-public-schools
 Grand Rapids,MI,Grand Haven Area Public School,school_district,5306,not_looked,0,MI school_district,Sourcewell; E&I Cooperative Services,gov_mi_grand-haven-area-public-school
-Grand Rapids,MI,Grand Rapids Public Schools,school_district,13802,read,1,MI school_district,Sourcewell; Choice Partners; E&I Cooperative Services; MITN Purchasing Cooperative,gov_mi_grand-rapids-public-schools
+Grand Rapids,MI,Grand Rapids Public Schools,school_district,13802,read,4,MI school_district,Sourcewell; Choice Partners; E&I Cooperative Services; MITN Purchasing Cooperative,gov_mi_grand-rapids-public-schools
 Grand Rapids,MI,Grandville Public Schools,school_district,5476,not_looked,0,MI school_district,Sourcewell; E&I Cooperative Services,gov_mi_grandville-public-schools
 Grand Rapids,MI,Greenville Public Schools,school_district,3561,not_looked,0,MI school_district,Sourcewell; BuyBoard National; E&I Cooperative Services,gov_mi_greenville-public-schools
 Grand Rapids,MI,Hastings Area School System,school_district,2519,not_looked,0,MI school_district,Sourcewell,gov_mi_hastings-area-school-system
@@ -5240,7 +5240,7 @@ Los Angeles,CA,Foothill Transit,special_district,,read,2,CA special_district,Sou
 Los Angeles,CA,Fountain Valley School District,school_district,6036,not_looked,0,CA school_district,Sourcewell,gov_ca_fountain-valley-school-district
 Los Angeles,CA,Fullerton Joint Union High School District,school_district,12826,not_looked,0,CA school_district,Sourcewell,gov_ca_fullerton-joint-union-high-school-district
 Los Angeles,CA,Fullerton School District,school_district,11439,not_looked,0,CA school_district,Sourcewell; Education Technology Joint Powers Authority (Ed Tech JPA); Super Co-Op Joint Powers Authority,gov_ca_fullerton-school-district
-Los Angeles,CA,Garden Grove Unified School District,school_district,37763,read,4,CA school_district,Sourcewell; Education Technology Joint Powers Authority (Ed Tech JPA),gov_ca_garden-grove-usd
+Los Angeles,CA,Garden Grove Unified School District,school_district,37763,read,5,CA school_district,Sourcewell; Education Technology Joint Powers Authority (Ed Tech JPA),gov_ca_garden-grove-usd
 Los Angeles,CA,Garvey School District,school_district,4266,not_looked,0,CA school_district,Sourcewell; Super Co-Op Joint Powers Authority,gov_ca_garvey-school-district
 Los Angeles,CA,Glendale Unified School District,school_district,25049,not_looked,0,CA school_district,Sourcewell; BuyBoard National; E&I Cooperative Services; Education Technology Joint Powers Authority (Ed Tech JPA),gov_ca_glendale-usd
 Los Angeles,CA,Glendora Unified School District,school_district,6363,not_looked,0,CA school_district,Sourcewell; BuyBoard National; 1GPA; Education Technology Joint Powers Authority (Ed Tech JPA); Super Co-Op Joint Powers Authority,gov_ca_glendora-usd

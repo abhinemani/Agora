@@ -3775,6 +3775,19 @@
      "read": "checked"
     },
     {
+     "id": "route:ggubp-food",
+     "topic": "special",
+     "text": "Garden Grove’s schools can negotiate bids for perishable food and seasonal items for school meals, in place of formal bids.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "operation of school meal programs may be purchased using the negotiated bid process",
+     "cite": "Board Policy 2115",
+     "url": "https://policy.ggusd.us/2115",
+     "read": "checked"
+    },
+    {
      "id": "policy:ggu-formal",
      "topic": "amount",
      "text": "Over the state's bid limit, $119,100 for 2026, the district advertises for formal bids.",

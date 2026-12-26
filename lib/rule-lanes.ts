@@ -2,7 +2,8 @@
 // (ladderOf), and one purchase with a lane each for federal, state and local rules (stackOf), and which one decides. It works nothing out about what a purchase needs: that is ruleMap()
 // and decide(), and this only lays their inputs side by side. Server only, for the state's limits. Not legal advice.
 
-import { govSlug, limitsFor } from "./buy-routes";
+import { agencyLawFor } from "./agency-reach";
+import { allRoutes, govSlug, limitsFor } from "./buy-routes";
 import { bandFor, federalMicro, reaches, ruleAt, rulesAt, rulesFor, rulesOwner, stepAt, type ItemLimits, type RuleSet, ceilingOf, pastSmall } from "./buying-rules";
 import { answerOf, type Answer } from "./answers";
 import { lawRead } from "./can-buy";
@@ -62,20 +63,14 @@ const KIND: Record<string, string> = { municipality: "city", county: "county", s
 const BY_LAW = new Set<EntityType>(["municipality", "county", "school_district"]);
 /** Kinds with a law of their own that has been read in one state, offered there and nowhere else. */
 const ALSO: Record<string, { key: string; name: string; entity: EntityType }[]> = {
-  AK: [{ key: "agency", name: "an Alaska state agency", entity: "state_agency" }],
-  CT: [{ key: "agency", name: "a Connecticut state agency", entity: "state_agency" }],
-  OK: [{ key: "agency", name: "an Oklahoma state agency", entity: "state_agency" }],
-  PR: [{ key: "agency", name: "a Puerto Rico government agency", entity: "state_agency" }],
-  TX: [
-    { key: "water", name: "a Texas water district under chapter 49", entity: "special_district" },
-    { key: "agency", name: "a Texas state agency", entity: "state_agency" },
-  ],
-  WI: [{ key: "agency", name: "a Wisconsin state agency", entity: "state_agency" }],
+  TX: [{ key: "water", name: "a Texas water district under chapter 49", entity: "special_district" }],
 };
+/** The states whose own agencies can be answered: those with a dollar limit on file that reaches one. */
+const AGENCY_STATES = new Set(allRoutes().filter((r) => !r.gov && r.path === "small" && r.use === "rule" && (r.entity === "state_agency" || (!r.entity && agencyLawFor(r)))).map((r) => r.state));
 /** Places without every kind: the District of Columbia is one government, and Puerto Rico's schools and services belong to it or to a municipality. */
 const KINDS_IN: Record<string, AsKind[]> = { DC: ["city", "school"], PR: ["city"] };
 /** What those places call them. */
-const CALLED: Record<string, string> = { "dc.city": "a District of Columbia agency", "dc.school": "a District of Columbia public school", "pr.city": "a Puerto Rico municipality" };
+const CALLED: Record<string, string> = { "dc.city": "a District of Columbia agency", "dc.school": "a District of Columbia public school", "pr.city": "a Puerto Rico municipality", "pr.agency": "a Puerto Rico government agency" };
 const KIND_WORD: Partial<Record<EntityType, string>> = { ...KIND, special_district: "district", state_agency: "agency" };
 
 /** Everyone the page can answer for: the governments whose rules are read, and any city, county or school district of a state. */
@@ -89,7 +84,9 @@ export function askersIn(code: string): Asker[] {
     return { key, state: code, name, said: name, entity: AS[k].entity as EntityType, read: false, named: false };
   });
   const also = (ALSO[code] ?? []).map((x) => ({ key: `${code.toLowerCase()}.${x.key}`, state: code, name: x.name, said: x.name, entity: x.entity, read: false, named: false }));
-  return [...read, ...any, ...also];
+  const key = `${code.toLowerCase()}.agency`;
+  const agency = AGENCY_STATES.has(code) ? [{ key, state: code, name: CALLED[key] ?? aGov(st.state, "state agency"), said: CALLED[key] ?? aGov(st.state, "state agency"), entity: "state_agency" as const, read: false, named: false }] : [];
+  return [...read, ...any, ...also, ...agency];
 }
 /** One of those by its key, or any city, county or school district by its directory id. */
 export function askerOf(key: string): Asker | null {

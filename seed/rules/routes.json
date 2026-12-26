@@ -1696,6 +1696,70 @@
    "asks": null
   },
   {
+   "id": "als-small",
+   "state": "AL",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "small",
+   "name": "State agency purchases under $5,000",
+   "covers": "Under $5,000, a state agency buys by its own written procedures.",
+   "things": [],
+   "min": null,
+   "max": 4999.99,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "Not when a current state contract has it.",
+     "quote": "Supplies or services which may be obtained under current State contracts shall be procured under such agreements",
+     "cite": "Ala. Admin. Code 355-4-3-.05(3)(b)"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "shall adopt operational procedures for making small purchases of less than $5,000",
+   "cite": "Ala. Admin. Code 355-4-3-.05(6)",
+   "source": {
+    "label": "Alabama Department of Finance, state procurement rules, chapter 355-4-3",
+    "url": "https://admincode.alaleg.gov/api/chapter/355-4-3",
+    "dated": "Revised May 15, 2026"
+   },
+   "asks": null
+  },
+  {
+   "id": "als-quotes",
+   "state": "AL",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "small",
+   "name": "State agency purchases from $5,000 to $25,000, on three quotes",
+   "covers": "From $5,000 to just under $25,000, a state agency asks at least three businesses for written quotes.",
+   "things": [],
+   "min": 4999.99,
+   "max": 24999.99,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "Not when a current state contract has it.",
+     "quote": "Supplies or services which may be obtained under current State contracts shall be procured under such agreements",
+     "cite": "Ala. Admin. Code 355-4-3-.05(3)(b)"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "no less than three businesses shall be solicited to submit written quotations",
+   "cite": "Ala. Admin. Code 355-4-3-.05(4)(a)",
+   "source": {
+    "label": "Alabama Department of Finance, state procurement rules, chapter 355-4-3",
+    "url": "https://admincode.alaleg.gov/api/chapter/355-4-3",
+    "dated": "Revised May 15, 2026"
+   },
+   "asks": null
+  },
+  {
    "id": "arc-small-first",
    "state": "AR",
    "gov": null,
@@ -3719,6 +3783,96 @@
     "dated": "2021 regular session, changed by Act 107 of 2025"
    },
    "how": "official",
+   "asks": null
+  },
+  {
+   "id": "ars-small",
+   "state": "AR",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "small",
+   "name": "State agency purchases up to $20,000",
+   "covers": "A state agency can place a small order, with no bids, up to $20,000.",
+   "things": [],
+   "min": null,
+   "max": 20000,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Small orders (SO) Up to $20,000",
+   "cite": "Procurement thresholds, page 1",
+   "source": {
+    "label": "Arkansas Office of State Procurement, procurement thresholds",
+    "url": "https://sas.arkansas.gov/wp-content/uploads/Procurement-Thresholds-070725.pdf",
+    "dated": "July 7, 2025"
+   },
+   "asks": null
+  },
+  {
+   "id": "ars-quotes",
+   "state": "AR",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "small",
+   "name": "State agency purchases to $75,000, on quote bids",
+   "covers": "Over $20,000 and up to $75,000, a state agency asks for quote bids instead of sealed bids.",
+   "things": [],
+   "min": 20000,
+   "max": 75000,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Competitive Bids required (Quote Bids) Over $20,000 up to $75,000",
+   "cite": "Procurement thresholds, page 1",
+   "source": {
+    "label": "Arkansas Office of State Procurement, procurement thresholds",
+    "url": "https://sas.arkansas.gov/wp-content/uploads/Procurement-Thresholds-070725.pdf",
+    "dated": "July 7, 2025"
+   },
+   "asks": null
+  },
+  {
+   "id": "ars-coop",
+   "state": "AR",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "coop",
+   "name": "Co-op contracts the state has approved",
+   "covers": "A state agency can use a co-op’s contract once the state’s procurement office has approved that contract.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "The director of state procurement approves it first.",
+     "quote": "must be approved by the OSP Director prior to being entered into by a state public procurement unit",
+     "cite": "Cooperative procurement policy, on 19 CAR § 1-801"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [
+    {
+     "text": "A written case that it costs less, with the comparison behind it",
+     "quote": "must include a verifiable economic justification as to why using the cooperative purchasing agreement is more cost effective",
+     "cite": "Cooperative procurement policy"
+    }
+   ],
+   "quote": "Only the contracts listed on the OSP website have been approved as statewide contracts.",
+   "cite": "Cooperative procurement policy",
+   "source": {
+    "label": "Arkansas Office of State Procurement, cooperative procurement policy",
+    "url": "https://sas.arkansas.gov/wp-content/uploads/OSP-Policy-Cooperative-Procurements-081925.pdf",
+    "dated": "August 19, 2025"
+   },
    "asks": null
   },
   {
@@ -25370,6 +25524,69 @@
    "asks": "The board’s own policy can ask for bids or quotes at a lower price."
   },
   {
+   "id": "gas-small",
+   "state": "GA",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "small",
+   "name": "State agency purchases under $25,000",
+   "covers": "A state agency can buy without bids under $25,000, though the state suggests comparing three suppliers.",
+   "things": [],
+   "min": null,
+   "max": 24999.99,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "It has to check the state’s own contracts first, in a set order.",
+     "quote": "Compliance with the order of precedence is mandatory",
+     "cite": "Georgia Procurement Manual 1.3"
+    },
+    {
+     "text": "A purchase can’t be split to get under the line.",
+     "quote": "may not split reasonably foreseeable or related purchases into two or more transactions",
+     "cite": "Georgia Procurement Manual 1.3.4.5.2"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "Although competition is not required for purchases less than $25,000",
+   "cite": "Georgia Procurement Manual 1.3.4.5.3",
+   "source": {
+    "label": "Georgia Procurement Manual, version 12",
+    "url": "https://doas.ga.gov/sites/default/files/2026-02/Georgia%20Procurement%20Manual%20V12%20February%202026.pdf",
+    "dated": "February 2026"
+   },
+   "asks": null
+  },
+  {
+   "id": "gas-sole",
+   "state": "GA",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "sole_source",
+   "name": "Only one supplier for a state agency",
+   "covers": "At $25,000 or more, a state agency can buy from the only supplier when it shows why open competition won’t work.",
+   "things": [],
+   "min": 24999.99,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "sole source purchases are prohibited unless the state entity establishes justification why the needed goods or services should not be procured through open competition",
+   "cite": "Georgia Procurement Manual 2.3.2.1",
+   "source": {
+    "label": "Georgia Procurement Manual, version 12",
+    "url": "https://doas.ga.gov/sites/default/files/2026-02/Georgia%20Procurement%20Manual%20V12%20February%202026.pdf",
+    "dated": "February 2026"
+   },
+   "asks": null
+  },
+  {
    "id": "hi-small-goods",
    "state": "HI",
    "gov": null,
@@ -26732,6 +26949,125 @@
     "dated": "Read December 26, 2026"
    },
    "how": "official",
+   "asks": null
+  },
+  {
+   "id": "his-small",
+   "state": "HI",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "small",
+   "name": "State agency purchases under $5,000",
+   "covers": "Under $5,000, a state agency buys with whatever competition is reasonable.",
+   "things": [],
+   "min": null,
+   "max": 4999.99,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Adequate and reasonable competition",
+   "cite": "Small purchases guide, page 1",
+   "source": {
+    "label": "Hawaii State Procurement Office, small purchases quick reference guide",
+    "url": "https://spo.hawaii.gov/wp-content/uploads/2021/01/HI-SPO-120_QRG_Small_Purchases_Method_of_Procurement.pdf",
+    "dated": "January 2021"
+   },
+   "asks": null
+  },
+  {
+   "id": "his-quotes",
+   "state": "HI",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "small",
+   "name": "State agency purchases from $5,000 to $15,000, on three quotes",
+   "covers": "From $5,000 to just under $15,000, a state agency gets three quotes.",
+   "things": [],
+   "min": 4999.99,
+   "max": 14999.99,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [
+    {
+     "text": "A record of the quotes on form SPO-010",
+     "quote": "Document the offers received on form SPO-010, Part B",
+     "cite": "Small purchases guide, page 1"
+    }
+   ],
+   "quote": "Obtain a minimum of three quotations (i.e. phone, fax, e-mail, etc.)",
+   "cite": "Small purchases guide, page 1",
+   "source": {
+    "label": "Hawaii State Procurement Office, small purchases quick reference guide",
+    "url": "https://spo.hawaii.gov/wp-content/uploads/2021/01/HI-SPO-120_QRG_Small_Purchases_Method_of_Procurement.pdf",
+    "dated": "January 2021"
+   },
+   "asks": null
+  },
+  {
+   "id": "his-online",
+   "state": "HI",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "small",
+   "name": "State agency purchases from $15,000 to $100,000, online",
+   "covers": "From $15,000 to just under $100,000, a state agency asks for quotes on the state’s electronic procurement system.",
+   "things": [],
+   "min": 14999.99,
+   "max": 99999.99,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Procurement conducted on the electronic procurement system",
+   "cite": "Small purchases guide, page 2",
+   "source": {
+    "label": "Hawaii State Procurement Office, small purchases quick reference guide",
+    "url": "https://spo.hawaii.gov/wp-content/uploads/2021/01/HI-SPO-120_QRG_Small_Purchases_Method_of_Procurement.pdf",
+    "dated": "January 2021"
+   },
+   "asks": null
+  },
+  {
+   "id": "his-works",
+   "state": "HI",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "small",
+   "name": "State agency building work from $15,000 to $250,000, online",
+   "covers": "From $15,000 to just under $250,000, a state agency asks for building work quotes on the state’s electronic procurement system.",
+   "things": [
+    "construction",
+    "building work"
+   ],
+   "min": 14999.99,
+   "max": 249999.99,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [
+    {
+     "text": "Performance and payment bonds above $50,000",
+     "quote": "Performance and payment bonds required for construction contracts",
+     "cite": "Small purchases guide, page 2"
+    }
+   ],
+   "quote": "Procurement conducted on the electronic procurement system",
+   "cite": "Small purchases guide, page 2",
+   "source": {
+    "label": "Hawaii State Procurement Office, small purchases quick reference guide",
+    "url": "https://spo.hawaii.gov/wp-content/uploads/2021/01/HI-SPO-120_QRG_Small_Purchases_Method_of_Procurement.pdf",
+    "dated": "January 2021"
+   },
    "asks": null
   },
   {
@@ -28100,6 +28436,128 @@
    "asks": "The state can adjust these figures every other year under Iowa Code 314.1B, so check the ones in effect now."
   },
   {
+   "id": "ias-small",
+   "state": "IA",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "small",
+   "name": "State agency goods up to $15,000",
+   "covers": "A state agency can buy goods costing $15,000 or less without competition.",
+   "things": [],
+   "min": null,
+   "max": 15000,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "This is for goods that aren’t on a state master agreement.",
+     "quote": "non-master agreement goods",
+     "cite": "11 IAC 117.15(1)"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "An agency may procure non-master agreement goods costing not greater than $15,000 without competition.",
+   "cite": "11 IAC 117.15(1)",
+   "source": {
+    "label": "Iowa Administrative Code 11, chapter 117",
+    "url": "https://www.legis.iowa.gov/docs/iac/chapter/11.117.pdf",
+    "dated": "July 8, 2026"
+   },
+   "asks": null
+  },
+  {
+   "id": "ias-informal",
+   "state": "IA",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "small",
+   "name": "State agency goods to $50,000, by informal competition",
+   "covers": "Over $15,000 and just under $50,000, a trained buyer at a state agency can use informal competition.",
+   "things": [],
+   "min": 15000,
+   "max": 49999.99,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Formal competition starts at $50,000.",
+     "quote": "costing $50,000 or more",
+     "cite": "11 IAC 117.3(2)"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "using either informal or formal competition provided the agency personnel engaged in the purchase of goods have completed enhanced procurement training",
+   "cite": "11 IAC 117.15(2)",
+   "source": {
+    "label": "Iowa Administrative Code 11, chapter 117",
+    "url": "https://www.legis.iowa.gov/docs/iac/chapter/11.117.pdf",
+    "dated": "July 8, 2026"
+   },
+   "asks": null
+  },
+  {
+   "id": "ias-master",
+   "state": "IA",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "state",
+   "name": "State master agreements",
+   "covers": "A state agency can order from a master agreement without any more competition.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Agencies may purchase from a master agreement without further competition.",
+   "cite": "11 IAC 117.2",
+   "source": {
+    "label": "Iowa Administrative Code 11, chapter 117",
+    "url": "https://www.legis.iowa.gov/docs/iac/chapter/11.117.pdf",
+    "dated": "July 8, 2026"
+   },
+   "asks": null
+  },
+  {
+   "id": "ias-tsb",
+   "state": "IA",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "special",
+   "name": "Certified targeted small businesses",
+   "covers": "A state agency can buy up to $25,000 from a certified targeted small business without competition.",
+   "things": [],
+   "min": null,
+   "max": 25000,
+   "only": "Only from a certified targeted small business",
+   "conditions": [
+    {
+     "text": "The agency checks the certification.",
+     "quote": "Agencies must confirm that the vendor is certified as a TSB",
+     "cite": "11 IAC 117.5(2)"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Agencies may purchase from a TSB without competition for a purchase up to $25,000",
+   "cite": "11 IAC 117.5(2)",
+   "source": {
+    "label": "Iowa Administrative Code 11, chapter 117",
+    "url": "https://www.legis.iowa.gov/docs/iac/chapter/11.117.pdf",
+    "dated": "July 8, 2026"
+   },
+   "asks": null
+  },
+  {
    "id": "id-small",
    "state": "ID",
    "gov": null,
@@ -29390,6 +29848,102 @@
    "asks": null
   },
   {
+   "id": "ids-small",
+   "state": "ID",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "small",
+   "name": "State agency purchases of goods under $15,000",
+   "covers": "Under $15,000, a state agency can buy goods or software without asking for bids.",
+   "things": [],
+   "min": null,
+   "max": 14999.99,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "The state’s small purchase policy still applies.",
+     "quote": "Agencies must comply with the division’s small purchase policy.",
+     "cite": "IDAPA 38.05.01.041.01.b"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "Property, excluding services, with a total cost less than fifteen thousand dollars ($15,000)",
+   "cite": "IDAPA 38.05.01.041.01.a.iii",
+   "source": {
+    "label": "Idaho Division of Purchasing rules, IDAPA 38.05.01",
+    "url": "https://adminrules.idaho.gov/rules/current/38/380501.pdf",
+    "dated": "Rules in force, sections dated to July 1, 2025"
+   },
+   "asks": null
+  },
+  {
+   "id": "ids-services",
+   "state": "ID",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "small",
+   "name": "State agency services under $25,000",
+   "covers": "Under $25,000, a state agency can buy services without asking for bids.",
+   "things": [],
+   "min": null,
+   "max": 24999.99,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "The state’s small purchase policy still applies.",
+     "quote": "Agencies must comply with the division’s small purchase policy.",
+     "cite": "IDAPA 38.05.01.041.01.b"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "Services with a total cost less than twenty-five thousand dollars ($25,000)",
+   "cite": "IDAPA 38.05.01.041.01.a.i",
+   "source": {
+    "label": "Idaho Division of Purchasing rules, IDAPA 38.05.01",
+    "url": "https://adminrules.idaho.gov/rules/current/38/380501.pdf",
+    "dated": "Rules in force, sections dated to July 1, 2025"
+   },
+   "asks": null
+  },
+  {
+   "id": "ids-informal",
+   "state": "ID",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "small",
+   "name": "State agency purchases to $150,000, informally",
+   "covers": "Above the small purchase line and up to $150,000, a state agency asks for quotes on the state’s electronic system instead of running a sealed bid.",
+   "things": [],
+   "min": 14999.99,
+   "max": 150000,
+   "only": null,
+   "conditions": [
+    {
+     "text": "The sealed process starts above $150,000.",
+     "quote": "The sealed procedure limit is one hundred fifty thousand dollars ($150,000).",
+     "cite": "IDAPA 38.05.01.041.03.a"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "An informal solicitation issued through e-procurement, unless exempted by the administrator",
+   "cite": "IDAPA 38.05.01.041.02.b.i",
+   "source": {
+    "label": "Idaho Division of Purchasing rules, IDAPA 38.05.01",
+    "url": "https://adminrules.idaho.gov/rules/current/38/380501.pdf",
+    "dated": "Rules in force, sections dated to July 1, 2025"
+   },
+   "asks": null
+  },
+  {
    "id": "ilk-small",
    "state": "IL",
    "gov": null,
@@ -29867,6 +30421,32 @@
    },
    "how": "official",
    "asks": "The $40,000 rises with inflation every year, so the current figure is higher. An emergency at any price needs a resolution."
+  },
+  {
+   "id": "ils-small",
+   "state": "IL",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "small",
+   "name": "State agency purchases up to $100,000",
+   "covers": "A state agency can buy supplies, services, building work or professional services at $100,000 or less without running a competition.",
+   "things": [],
+   "min": null,
+   "max": 100000,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Agencies do not need to use a competitive method of source selection for contracts valued at or below this amount.",
+   "cite": "Notice 2023.01",
+   "source": {
+    "label": "Illinois Chief Procurement Office, General Services, Notice 2023.01",
+    "url": "https://cpo-general.illinois.gov/content/dam/soi/en/web/cpo-general/general/documents/cpo-notice-2023-01-small-purchase-maximum.pdf",
+    "dated": "Effective from July 2022"
+   },
+   "asks": "The figure moves with prices, and this notice is from 2022. Check for a newer one."
   },
   {
    "id": "in-land",
@@ -31391,6 +31971,112 @@
    "asks": null
   },
   {
+   "id": "ins-small",
+   "state": "IN",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "small",
+   "name": "State agency purchases under $500",
+   "covers": "A state agency can make a one-time purchase under $500 with no competition.",
+   "things": [],
+   "min": null,
+   "max": 499.99,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "State contracts, prison industries and Ability Indiana come first at any price.",
+     "quote": "The requirement to purchase from a QPA, PEN Products, or Ability Indiana is applicable regardless of purchase dollar amount.",
+     "cite": "Section 5.4.1.5"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "One time purchases of less than $500 may be made without soliciting competition.",
+   "cite": "Section 5.4.1.5",
+   "source": {
+    "label": "Indiana State Board of Accounts, state agency manual, chapter 5",
+    "url": "https://www.in.gov/sboa/files/CH05-Procurement_9-25.pdf",
+    "dated": "September 2025"
+   },
+   "asks": null
+  },
+  {
+   "id": "ins-quotes",
+   "state": "IN",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "small",
+   "name": "State agency purchases to $5,000, on informal quotes",
+   "covers": "From $500 to $5,000, a state agency gets informal quotes for goods.",
+   "things": [],
+   "min": 499.99,
+   "max": 5000,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "State contracts, prison industries and Ability Indiana come first at any price.",
+     "quote": "The requirement to purchase from a QPA, PEN Products, or Ability Indiana is applicable regardless of purchase dollar amount.",
+     "cite": "Section 5.4.1.5"
+    },
+    {
+     "text": "A service contract over $2,500 needs a formal request.",
+     "quote": "Procurement Contract purchases over $2,500 require formal solicitation.",
+     "cite": "Section 5.4.1.5"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "Commodity purchases of $500 to $5,000 require informal quotes",
+   "cite": "Section 5.4.1.5",
+   "source": {
+    "label": "Indiana State Board of Accounts, state agency manual, chapter 5",
+    "url": "https://www.in.gov/sboa/files/CH05-Procurement_9-25.pdf",
+    "dated": "September 2025"
+   },
+   "asks": null
+  },
+  {
+   "id": "ins-written",
+   "state": "IN",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "small",
+   "name": "State agency purchases to $75,000, on written quotes",
+   "covers": "From $5,000 to just under $75,000, a state agency gets formal written quotes itself.",
+   "things": [],
+   "min": 5000,
+   "max": 74999.99,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "State contracts, prison industries and Ability Indiana come first at any price.",
+     "quote": "The requirement to purchase from a QPA, PEN Products, or Ability Indiana is applicable regardless of purchase dollar amount.",
+     "cite": "Section 5.4.1.5"
+    },
+    {
+     "text": "At $75,000 the state’s procurement division takes over.",
+     "quote": "must be solicited, awarded, and processed by the IDOA Procurement Division",
+     "cite": "Section 5.4.1.5"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "Purchases of $5,000 to $75,000 require formal written quotes (agency handles within their delegation).",
+   "cite": "Section 5.4.1.5",
+   "source": {
+    "label": "Indiana State Board of Accounts, state agency manual, chapter 5",
+    "url": "https://www.in.gov/sboa/files/CH05-Procurement_9-25.pdf",
+    "dated": "September 2025"
+   },
+   "asks": null
+  },
+  {
    "id": "ks-county-works",
    "state": "KS",
    "gov": null,
@@ -32063,6 +32749,32 @@
    },
    "how": "official",
    "asks": null
+  },
+  {
+   "id": "kss-small",
+   "state": "KS",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "small",
+   "name": "State agency purchases up to $5,000",
+   "covers": "A state agency can spend up to $5,000 a year with one supplier outside state contracts on its own authority.",
+   "things": [],
+   "min": null,
+   "max": 5000,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "up to $5,000.00 (or IDPA) per Supplier per Fiscal year of non-contract spend",
+   "cite": "Slide 5",
+   "source": {
+    "label": "Kansas Department of Administration, Understanding State of Kansas procurement processes",
+    "url": "https://admin.ks.gov/media/cms/Understanding_State_of_Kansas_Procurement_Processes_352b3b744a24e.pdf",
+    "dated": "No date on it"
+   },
+   "asks": "Some agencies have a higher limit in an agreement with the state. The document has no date."
   },
   {
    "id": "ky-small-1",
@@ -33246,6 +33958,70 @@
     "dated": "Read December 26, 2026"
    },
    "how": "official",
+   "asks": null
+  },
+  {
+   "id": "kys-small",
+   "state": "KY",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "small",
+   "name": "State agency purchases up to $1,000",
+   "covers": "Most Kentucky state agencies can use the small purchase rules up to $1,000, or $10,000 for a building project.",
+   "things": [],
+   "min": null,
+   "max": 1000,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "A purchase can’t be split to get under the line.",
+     "quote": "Procurement requirements shall not be artificially divided so as to constitute a small purchase under this section.",
+     "cite": "KRS 45A.100(2)"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "one thousand dollars ($1,000) for purchases by any state governmental body",
+   "cite": "KRS 45A.100(1)(a)",
+   "source": {
+    "label": "Kentucky Revised Statutes 45A.100",
+    "url": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=54630",
+    "dated": "Effective April 27, 2024"
+   },
+   "asks": "The Finance Cabinet can give an agency a higher limit, up to $100,000."
+  },
+  {
+   "id": "kys-large",
+   "state": "KY",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "small",
+   "name": "Finance Cabinet and university purchases up to $100,000",
+   "covers": "The Finance and Administration Cabinet, state universities and the legislature can use the small purchase rules up to $100,000.",
+   "things": [],
+   "min": null,
+   "max": 100000,
+   "only": "Only the Finance Cabinet, state universities, the legislature and agencies given a higher limit",
+   "conditions": [],
+   "limits": [
+    {
+     "text": "A purchase can’t be split to get under the line.",
+     "quote": "Procurement requirements shall not be artificially divided so as to constitute a small purchase under this section.",
+     "cite": "KRS 45A.100(2)"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "Up to one hundred thousand dollars ($100,000) per project for construction or purchases by the Finance and Administration Cabinet, state institutions of higher education, and the legislative branch of government.",
+   "cite": "KRS 45A.100(1)(b)",
+   "source": {
+    "label": "Kentucky Revised Statutes 45A.100",
+    "url": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=54630",
+    "dated": "Effective April 27, 2024"
+   },
    "asks": null
   },
   {
@@ -34657,6 +35433,84 @@
     "dated": "Read December 26, 2026"
    },
    "how": "official",
+   "asks": null
+  },
+  {
+   "id": "las-small",
+   "state": "LA",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "small",
+   "name": "State agency purchases up to $10,000",
+   "covers": "A state agency can buy without bids at $10,000 or less.",
+   "things": [],
+   "min": null,
+   "max": 10000,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "No competitive bidding is required.",
+   "cite": "Procurement Code summary, Q.17, on Executive Order JML 24-114",
+   "source": {
+    "label": "Louisiana Legislative Auditor, Louisiana Procurement Code summary",
+    "url": "https://app.lla.la.gov/llala.nsf/27670DBD4E563BE986257AC2004F9253/$FILE/Louisiana%20Procurement%20Code.pdf",
+    "dated": "August 2026"
+   },
+   "asks": null
+  },
+  {
+   "id": "las-quotes",
+   "state": "LA",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "small",
+   "name": "State agency purchases to $20,000, on three quotes",
+   "covers": "Over $10,000 and up to $20,000, a state agency gets quotes from three or more vendors, by phone, fax or other means.",
+   "things": [],
+   "min": 10000,
+   "max": 20000,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "vendors by telephone, facsimile, or other means",
+   "cite": "Procurement Code summary, Q.17, on Executive Order JML 24-114",
+   "source": {
+    "label": "Louisiana Legislative Auditor, Louisiana Procurement Code summary",
+    "url": "https://app.lla.la.gov/llala.nsf/27670DBD4E563BE986257AC2004F9253/$FILE/Louisiana%20Procurement%20Code.pdf",
+    "dated": "August 2026"
+   },
+   "asks": null
+  },
+  {
+   "id": "las-written",
+   "state": "LA",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "small",
+   "name": "State agency purchases to $25,000, on five written quotes",
+   "covers": "Over $20,000 and up to $25,000, a state agency gets written quotes from at least five vendors.",
+   "things": [],
+   "min": 20000,
+   "max": 25000,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Written quotes from at least 5 vendors",
+   "cite": "Procurement Code summary, Q.17, on Executive Order JML 24-114",
+   "source": {
+    "label": "Louisiana Legislative Auditor, Louisiana Procurement Code summary",
+    "url": "https://app.lla.la.gov/llala.nsf/27670DBD4E563BE986257AC2004F9253/$FILE/Louisiana%20Procurement%20Code.pdf",
+    "dated": "August 2026"
+   },
    "asks": null
   },
   {
@@ -37055,6 +37909,61 @@
    "asks": null
   },
   {
+   "id": "mds-small",
+   "state": "MD",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "small",
+   "name": "State agency small procurements up to $100,000",
+   "covers": "A Maryland state agency can use the small procurement rules at $100,000 or less. How many quotes that takes depends on the amount.",
+   "things": [],
+   "min": null,
+   "max": 100000,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "“small procurement” means a procurement for which: (1) a unit spends $100,000 or less",
+   "cite": "State Finance and Procurement § 13-109(a)(1)",
+   "source": {
+    "label": "Maryland State Finance and Procurement Article, section 13-109",
+    "url": "https://mgaleg.maryland.gov/2026RS/Statute_Web/gsf/13-109.pdf",
+    "dated": "2026 session"
+   },
+   "asks": "The state’s manual of December 2022 has two sellers’ prices above $5,000, written ones and a public notice above $15,000. It was written when the small limit was $50,000."
+  },
+  {
+   "id": "mds-works",
+   "state": "MD",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "small",
+   "name": "State building work up to $200,000",
+   "covers": "The Departments of General Services and Transportation can use the small procurement rules for building work of $200,000 or less.",
+   "things": [
+    "construction",
+    "building work"
+   ],
+   "min": null,
+   "max": 200000,
+   "only": "Only the Departments of General Services, Transportation and Natural Resources",
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "award a procurement contract for a construction with a value that is $200,000 or less",
+   "cite": "State Finance and Procurement § 13-109(a)(3)",
+   "source": {
+    "label": "Maryland State Finance and Procurement Article, section 13-109",
+    "url": "https://mgaleg.maryland.gov/2026RS/Statute_Web/gsf/13-109.pdf",
+    "dated": "2026 session"
+   },
+   "asks": null
+  },
+  {
    "id": "mek-small-1",
    "state": "ME",
    "gov": null,
@@ -37518,6 +38427,58 @@
     "dated": "Read December 26, 2026"
    },
    "how": "official",
+   "asks": null
+  },
+  {
+   "id": "mes-small",
+   "state": "ME",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "small",
+   "name": "State agency purchases up to $10,000",
+   "covers": "The state can buy from one supplier at $10,000 or less when that is the most economical way to meet the need.",
+   "things": [],
+   "min": null,
+   "max": 10000,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "expenditures of $10,000 or less, and procurement from a single source is the most economical, effective and appropriate means",
+   "cite": "5 M.R.S. § 1825-B(2)(G)",
+   "source": {
+    "label": "Maine Revised Statutes, title 5, chapter 155",
+    "url": "https://www.legislature.maine.gov/statutes/5/title5ch155.pdf",
+    "dated": "Section amended 2025, chapter 698"
+   },
+   "asks": null
+  },
+  {
+   "id": "mes-quotes",
+   "state": "ME",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "small",
+   "name": "State agency purchases to $25,000, on informal quotes",
+   "covers": "Up to $25,000, the state can take informal written quotes or bids.",
+   "things": [],
+   "min": 10000,
+   "max": 25000,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "expenditures of $25,000 or less, in which case the Director of the Bureau of General Services may accept informal written quotes or bids",
+   "cite": "5 M.R.S. § 1825-B(2)(F)",
+   "source": {
+    "label": "Maine Revised Statutes, title 5, chapter 155",
+    "url": "https://www.legislature.maine.gov/statutes/5/title5ch155.pdf",
+    "dated": "Section amended 2025, chapter 698"
+   },
    "asks": null
   },
   {
@@ -39356,6 +40317,90 @@
     "dated": "Read December 26, 2026"
    },
    "how": "official",
+   "asks": null
+  },
+  {
+   "id": "mns-small",
+   "state": "MN",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "small",
+   "name": "State agency purchases up to $5,000, on one quote",
+   "covers": "At $5,000 or less, any authorized state employee can buy on one price quote.",
+   "things": [],
+   "min": null,
+   "max": 5000,
+   "only": null,
+   "conditions": [
+    {
+     "text": "A targeted, disadvantaged or veteran-owned business comes first where there is one.",
+     "quote": "vendor must be utilized if one is reasonably available",
+     "cite": "ALP manual 2.5.1"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "A minimum of one price quote is required for purchases at $5,000.00 or less.",
+   "cite": "ALP manual 2.5.1",
+   "source": {
+    "label": "Minnesota Office of State Procurement, Authority for Local Purchase manual",
+    "url": "https://osp.admin.mn.gov/sites/osp/files/pdf/alpmanual.pdf",
+    "dated": "No date on it"
+   },
+   "asks": null
+  },
+  {
+   "id": "mns-two",
+   "state": "MN",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "small",
+   "name": "State agency purchases to $10,000, from two vendors",
+   "covers": "Over $5,000 and up to $10,000, a certified buyer asks at least two vendors.",
+   "things": [],
+   "min": 5000,
+   "max": 10000,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "A minimum of two vendors must be sent the solicitation",
+   "cite": "ALP manual 2.5.2",
+   "source": {
+    "label": "Minnesota Office of State Procurement, Authority for Local Purchase manual",
+    "url": "https://osp.admin.mn.gov/sites/osp/files/pdf/alpmanual.pdf",
+    "dated": "No date on it"
+   },
+   "asks": null
+  },
+  {
+   "id": "mns-three",
+   "state": "MN",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "small",
+   "name": "State agency purchases to $50,000, from three vendors",
+   "covers": "Over $10,000 and just under $50,000, a certified buyer asks at least three vendors on the state’s purchasing system and advertises the request.",
+   "things": [],
+   "min": 10000,
+   "max": 49999.99,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "A minimum of three vendors must be sent the solicitation",
+   "cite": "ALP manual 2.5.3",
+   "source": {
+    "label": "Minnesota Office of State Procurement, Authority for Local Purchase manual",
+    "url": "https://osp.admin.mn.gov/sites/osp/files/pdf/alpmanual.pdf",
+    "dated": "No date on it"
+   },
    "asks": null
   },
   {
@@ -43691,6 +44736,75 @@
    "asks": null
   },
   {
+   "id": "ncs-small",
+   "state": "NC",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "small",
+   "name": "State agency purchases up to $25,000",
+   "covers": "A state agency buys by its own procedures at $25,000 or less.",
+   "things": [],
+   "min": null,
+   "max": 25000,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "Mandatory state term contracts still apply.",
+     "quote": "STCs shall be used for small purchases if applicable and mandatory.",
+     "cite": "Procurement Manual 1.2.1"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "Small purchases are those that are valued at $25,000 or less, including the amount of any extensions or renewals.",
+   "cite": "Procurement Manual 1.2.1, on 01 NCAC 05B .0301",
+   "source": {
+    "label": "North Carolina Procurement Manual",
+    "url": "https://www.doa.nc.gov/pc-nc-procurement-manual-2022-pdf/open",
+    "dated": "2022"
+   },
+   "asks": "The agency’s own policy may ask for three quotes. The manual is from 2022."
+  },
+  {
+   "id": "ncs-informal",
+   "state": "NC",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "small",
+   "name": "State agency informal purchases to $100,000",
+   "covers": "Over $25,000 and up to the limit the state has given it, at most $100,000, a state agency asks for prices informally.",
+   "things": [],
+   "min": 25000,
+   "max": 100000,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "The state sets each agency’s limit, up to $100,000.",
+     "quote": "Agencies (excluding universities) are eligible for a maximum general delegation of $100,000.",
+     "cite": "Procurement Manual 1.1.1"
+    },
+    {
+     "text": "Mandatory state term contracts still apply.",
+     "quote": "STCs shall be used for informal purchases if applicable and “mandatory.”",
+     "cite": "Procurement Manual 1.2.2"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "between the small purchase benchmark of $25,000 and the agency’s general delegation or university’s bid value benchmark",
+   "cite": "Procurement Manual 1.2.2, on 01 NCAC 05B .0301",
+   "source": {
+    "label": "North Carolina Procurement Manual",
+    "url": "https://www.doa.nc.gov/pc-nc-procurement-manual-2022-pdf/open",
+    "dated": "2022"
+   },
+   "asks": "An agency’s own limit can be lower than $100,000. Ask its purchasing office."
+  },
+  {
    "id": "nd-works",
    "state": "ND",
    "gov": null,
@@ -44990,6 +46104,64 @@
     "dated": "Read December 26, 2026"
    },
    "how": "official",
+   "asks": null
+  },
+  {
+   "id": "nds-micro",
+   "state": "ND",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "small",
+   "name": "State agency purchases under $10,000, on one quote",
+   "covers": "Under $10,000, a state agency needs at least one fair and reasonable quote.",
+   "things": [],
+   "min": null,
+   "max": 9999.99,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "one fair and reasonable quote (N.D.C.C. § 54-44.4-11). No Alternate Procurement required.",
+   "cite": "Procurement thresholds, Level 1",
+   "source": {
+    "label": "North Dakota State Procurement Manual",
+    "url": "https://www.omb.nd.gov/sites/www/files/documents/doing-business-with-the-state/procurement/omb-state-procurement-manual.pdf",
+    "dated": "2026"
+   },
+   "asks": null
+  },
+  {
+   "id": "nds-small",
+   "state": "ND",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "small",
+   "name": "State agency purchases to $100,000, from three vendors",
+   "covers": "From $10,000 to just under $100,000, a state agency asks at least three vendors for informal bids or proposals.",
+   "things": [],
+   "min": 9999.99,
+   "max": 99999.99,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [
+    {
+     "text": "A record of who was asked, what came back and why the winner was picked",
+     "quote": "Document solicitation method used, vendors solicited, amendments, responses received, evaluation",
+     "cite": "Procurement thresholds, Level 2"
+    }
+   ],
+   "quote": "informal Request for Proposal (RFP) from at least three vendors",
+   "cite": "Procurement thresholds, Level 2",
+   "source": {
+    "label": "North Dakota State Procurement Manual",
+    "url": "https://www.omb.nd.gov/sites/www/files/documents/doing-business-with-the-state/procurement/omb-state-procurement-manual.pdf",
+    "dated": "2026"
+   },
    "asks": null
   },
   {
@@ -46668,6 +47840,100 @@
     "dated": "September 25, 2025"
    },
    "how": "official",
+   "asks": null
+  },
+  {
+   "id": "nes-small",
+   "state": "NE",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "small",
+   "name": "State agency purchases up to $50,000",
+   "covers": "A state agency’s contract of $50,000 or less doesn’t have to be put out to competitive bid.",
+   "things": [],
+   "min": null,
+   "max": 50000,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "with a total cost greater than fifty-thousand dollars ($50,000) must be competitively bid unless an exception applies",
+   "cite": "Procurement manual, Competitive bidding, A",
+   "source": {
+    "label": "Nebraska State Purchasing Bureau, procurement manual",
+    "url": "https://das.nebraska.gov/materiel/docs/NE_DAS_Materiel_SPB_Procedure-Procurement_Manual.pdf",
+    "dated": "2024"
+   },
+   "asks": null
+  },
+  {
+   "id": "nes-sole",
+   "state": "NE",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "sole_source",
+   "name": "Only one supplier for a state agency",
+   "covers": "A state agency can ask the state to excuse a contract from bidding when no other contractor can do it.",
+   "things": [],
+   "min": 50000,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "The director of administrative services or a designee.",
+    "quote": "The Director of Administrative Services or designee determines whether a Procuring Agency’s sole source contract request meets the definition",
+    "cite": "Exceptions policy, part II.A"
+   },
+   "papers": [
+    {
+     "text": "Proof that other contractors and the statewide contracts were looked at",
+     "quote": "The Procuring Agency researched contractor options, including Statewide Contracts",
+     "cite": "Exceptions policy, part II"
+    }
+   ],
+   "quote": "No other contractor can provide the desired service or personal property",
+   "cite": "Exceptions policy, part II",
+   "source": {
+    "label": "Nebraska State Purchasing Bureau, exceptions to competitive bidding",
+    "url": "https://das.nebraska.gov/materiel/docs/NE_DAS_Materiel_SPB_Policy-Exceptions_to_Competitive_Bidding.pdf",
+    "dated": "No date on it"
+   },
+   "asks": null
+  },
+  {
+   "id": "nes-gsa",
+   "state": "NE",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "federal",
+   "name": "Prices matched to the federal schedules",
+   "covers": "A state agency can contract without bids when the contractor gives Nebraska the same price it gives the federal General Services Administration.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "The state purchasing bureau runs the contract unless it says otherwise.",
+     "quote": "contracts with pricing established by the GSA are managed by State Purchasing Bureau",
+     "cite": "Exceptions policy"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "offers the State of Nebraska the same pricing that it is currently offering the General Services Administration (GSA)",
+   "cite": "Exceptions policy, on Neb. Rev. Stat. § 73-813(1)(a)",
+   "source": {
+    "label": "Nebraska State Purchasing Bureau, exceptions to competitive bidding",
+    "url": "https://das.nebraska.gov/materiel/docs/NE_DAS_Materiel_SPB_Policy-Exceptions_to_Competitive_Bidding.pdf",
+    "dated": "No date on it"
+   },
    "asks": null
   },
   {
@@ -54177,6 +55443,38 @@
    "asks": "A city may do this. A village must when the state's list has the thing (R.C. 125.60, 125.607)."
   },
   {
+   "id": "ohs-small",
+   "state": "OH",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "small",
+   "name": "State agency purchases under $50,000",
+   "covers": "A state agency can buy supplies or services under $50,000 without competitive selection.",
+   "things": [],
+   "min": null,
+   "max": 49999.99,
+   "only": null,
+   "conditions": [
+    {
+     "text": "It checks the state’s first and second choice programs first.",
+     "quote": "after complying with divisions (A) to (E) of section 125.035 of the Revised Code",
+     "cite": "Ohio Rev. Code 125.05(A)"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "A state agency may, without competitive selection, make any purchase of supplies or services that cost less than fifty thousand dollars",
+   "cite": "Ohio Rev. Code 125.05(A)",
+   "source": {
+    "label": "Ohio Revised Code 125.05",
+    "url": "https://codes.ohio.gov/assets/laws/revised-code/authenticated/1/125/125.05/10-3-2023/125.05-10-3-2023.pdf",
+    "dated": "2023"
+   },
+   "asks": null
+  },
+  {
    "id": "ok-small-quotes",
    "state": "OK",
    "gov": null,
@@ -58468,6 +59766,62 @@
    "asks": "The amount changes every January. The sections of the Public School Code themselves weren’t read, only the state’s notice of the amounts."
   },
   {
+   "id": "pas-small",
+   "state": "PA",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "small",
+   "name": "State agency purchases up to $10,000",
+   "covers": "A Commonwealth agency can buy materials or services at $10,000 or less without bids.",
+   "things": [],
+   "min": null,
+   "max": 10000,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "No Documents ≤ $10,000",
+   "cite": "Procurement Handbook, part I, chapter 7",
+   "source": {
+    "label": "Pennsylvania Procurement Handbook, part I, chapter 7",
+    "url": "https://www.pa.gov/content/dam/copapwp-pagov/en/dgs/documents/documents/procurement-forms/handbook/pt1/pt%20i%20ch%2007%20thresholds%20and%20delegations.pdf",
+    "dated": "July 2024"
+   },
+   "asks": null
+  },
+  {
+   "id": "pas-repair",
+   "state": "PA",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "special",
+   "name": "Equipment repair by its maker",
+   "covers": "A Commonwealth agency can buy repairs and parts from the equipment’s maker or its authorized dealer without bids, up to $25,000.",
+   "things": [
+    "equipment repair",
+    "equipment maintenance",
+    "repair parts"
+   ],
+   "min": null,
+   "max": 25000,
+   "only": "Only from the maker or its authorized dealer",
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "agencies are authorized to procure, on a no-bid basis, up to $25,000",
+   "cite": "Procurement Handbook, part I, chapter 7",
+   "source": {
+    "label": "Pennsylvania Procurement Handbook, part I, chapter 7",
+    "url": "https://www.pa.gov/content/dam/copapwp-pagov/en/dgs/documents/documents/procurement-forms/handbook/pt1/pt%20i%20ch%2007%20thresholds%20and%20delegations.pdf",
+    "dated": "July 2024"
+   },
+   "asks": null
+  },
+  {
    "id": "prm-quotes",
    "state": "PR",
    "gov": null,
@@ -59593,6 +60947,136 @@
     "dated": "Read December 26, 2026"
    },
    "how": "official",
+   "asks": null
+  },
+  {
+   "id": "ris-small",
+   "state": "RI",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "small",
+   "name": "State agency purchases up to $500",
+   "covers": "A state agency can buy without bids up to $500, if the price is reasonable.",
+   "things": [],
+   "min": null,
+   "max": 500,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "A purchase can’t be split to get under the line.",
+     "quote": "Under no circumstance shall purchases exceeding $500 be artificially divided into component parts",
+     "cite": "220-RICR-30-00-9.4(D)"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "Competitive bids shall not be required for purchase orders up to $500 in value if the prices are considered to be reasonable.",
+   "cite": "220-RICR-30-00-9.4(A)",
+   "source": {
+    "label": "Rhode Island purchasing regulation, 220-RICR-30-00-9",
+    "url": "https://risos-apa-production-public.s3.amazonaws.com/DOA/REG_13095_20240126162203690.pdf",
+    "dated": "2024"
+   },
+   "asks": null
+  },
+  {
+   "id": "ris-sole",
+   "state": "RI",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "sole_source",
+   "name": "Only one supplier for the state",
+   "covers": "The state can buy without competition when it finds in writing that only one source can supply it.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "The chief purchasing officer or a senior purchasing official, in writing.",
+    "quote": "the Chief Purchasing Officer or member of the executive department, above the level of purchasing officer determines, in writing",
+    "cite": "220-RICR-30-00-9.5(A)"
+   },
+   "papers": [],
+   "quote": "there is only one source for the required supply, service, or construction item",
+   "cite": "220-RICR-30-00-9.5(A)",
+   "source": {
+    "label": "Rhode Island purchasing regulation, 220-RICR-30-00-9",
+    "url": "https://risos-apa-production-public.s3.amazonaws.com/DOA/REG_13095_20240126162203690.pdf",
+    "dated": "2024"
+   },
+   "asks": null
+  },
+  {
+   "id": "ris-emergency",
+   "state": "RI",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "emergency",
+   "name": "Emergencies in Rhode Island state government",
+   "covers": "The state can buy at once when public health, welfare or safety is under threat.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "It still gets as much competition as it can.",
+     "quote": "such emergency procurements shall be made with such competition as is practicable under the circumstances",
+     "cite": "220-RICR-30-00-9.6(A)"
+    }
+   ],
+   "limits": [],
+   "approver": {
+    "text": "The purchasing agent, or someone the agent authorizes.",
+    "quote": "the Purchasing Agent may make or authorize others to make emergency procurements",
+    "cite": "220-RICR-30-00-9.6(A)"
+   },
+   "papers": [],
+   "quote": "there exists a threat to public health, welfare or safety under emergency conditions",
+   "cite": "220-RICR-30-00-9.6(A)",
+   "source": {
+    "label": "Rhode Island purchasing regulation, 220-RICR-30-00-9",
+    "url": "https://risos-apa-production-public.s3.amazonaws.com/DOA/REG_13095_20240126162203690.pdf",
+    "dated": "2024"
+   },
+   "asks": null
+  },
+  {
+   "id": "ris-oral",
+   "state": "RI",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "small",
+   "name": "State agency purchases under $1,000, on oral quotes",
+   "covers": "Over $500 and just under $1,000, the state can take prices by phone or in person.",
+   "things": [],
+   "min": 500,
+   "max": 999.99,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Sealed written quotes start above $1,000.",
+     "quote": "competitive bids shall be obtained in the form of sealed written quotations for all procurements exceeding one thousand dollars ($1,000)",
+     "cite": "220-RICR-30-00-5"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Oral quotations (including telephone) may be solicited for purchase orders with a value less than one thousand dollars ($1,000).",
+   "cite": "220-RICR-30-00-5",
+   "source": {
+    "label": "Rhode Island purchasing regulation, 220-RICR-30-00-5",
+    "url": "https://risos-apa-production-public.s3.amazonaws.com/DOA/REG_13094_20240126162312205.pdf",
+    "dated": "2024"
+   },
    "asks": null
   },
   {
@@ -61423,6 +62907,32 @@
     "dated": "Read December 26, 2026"
    },
    "how": "official",
+   "asks": null
+  },
+  {
+   "id": "sds-quotes",
+   "state": "SD",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "small",
+   "name": "State agency purchases up to $50,000, on informal quotes",
+   "covers": "Up to $50,000, a state agency can ask for quotes informally, online, in writing or by phone.",
+   "things": [],
+   "min": null,
+   "max": 50000,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "is utilized for the informal solicitation of prices for purchases of supplies and/or services that do not exceed $50,000",
+   "cite": "Vendor manual, Request for Quotation",
+   "source": {
+    "label": "South Dakota Office of Procurement Management, vendor manual",
+    "url": "https://www.sd.gov/sys_attachment.do?sys_id=e0445b091bd1f210df4edb1de54bcb47&sysparm_viewer_table=kb_knowledge&sysparm_viewer_id=484497091bd1f210df4edb1de54bcbb7",
+    "dated": "No date on it"
+   },
    "asks": null
   },
   {
@@ -72321,6 +73831,64 @@
    "asks": null
   },
   {
+   "id": "vas-small",
+   "state": "VA",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "small",
+   "name": "State agency purchases up to $10,000, on one quote",
+   "covers": "At $10,000 or less, a state agency can buy goods or nonprofessional services on one written or phone quote.",
+   "things": [],
+   "min": null,
+   "max": 10000,
+   "only": null,
+   "conditions": [
+    {
+     "text": "The quote comes from a certified micro business where there is one.",
+     "quote": "from a DSBSD-certified micro business, if available",
+     "cite": "APSPM 5.3(a)"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "purchases may be made upon receipt of a minimum of one (1) written or telephone (oral) quotation",
+   "cite": "APSPM 5.3(a)",
+   "source": {
+    "label": "Virginia Agency Procurement and Surplus Property Manual",
+    "url": "https://dgs.virginia.gov/globalassets/business-units/dps/documents/apspm/APSPM_2026_PIM46_Final_9.24.26.pdf",
+    "dated": "2026"
+   },
+   "asks": null
+  },
+  {
+   "id": "vas-informal",
+   "state": "VA",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "small",
+   "name": "State agency purchases to $100,000, by unsealed bids",
+   "covers": "Over $10,000 and up to $100,000, a state agency asks for unsealed bids or proposals on eVA, the state’s purchasing site.",
+   "things": [],
+   "min": 10000,
+   "max": 100000,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "eVA shall be used to solicit and receive bids for goods and nonprofessional services over $10,000 up to and including $100,000",
+   "cite": "APSPM 5.6(a)",
+   "source": {
+    "label": "Virginia Agency Procurement and Surplus Property Manual",
+    "url": "https://dgs.virginia.gov/globalassets/business-units/dps/documents/apspm/APSPM_2026_PIM46_Final_9.24.26.pdf",
+    "dated": "2026"
+   },
+   "asks": null
+  },
+  {
    "id": "vt-state-agent",
    "state": "VT",
    "gov": null,
@@ -74309,6 +75877,102 @@
    "asks": null
   },
   {
+   "id": "wax-direct",
+   "state": "WA",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "small",
+   "name": "State agency direct buys up to $40,000",
+   "covers": "A state agency can buy goods or services straight from any supplier up to $40,000.",
+   "things": [],
+   "min": null,
+   "max": 40000,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "Taxes don’t count toward the limit, and shipping does.",
+     "quote": "Direct Buy Levels include shipping and handling costs but exclude taxes and finance charges.",
+     "cite": "DES-125-03, 2(b)"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "Direct Buy Level 1: Up to $40,000",
+   "cite": "DES-125-03, 1(a)",
+   "source": {
+    "label": "Washington Department of Enterprise Services, Direct Buy policy DES-125-03",
+    "url": "https://des.wa.gov/sites/default/files/policy-documents/POL-DES-125-03DirectBuy_0.pdf",
+    "dated": "2025"
+   },
+   "asks": null
+  },
+  {
+   "id": "wax-local",
+   "state": "WA",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "small",
+   "name": "State agency direct buys to $50,000",
+   "covers": "Up to $50,000, a state agency can buy straight from a Washington small business or a veteran-owned one.",
+   "things": [],
+   "min": 40000,
+   "max": 50000,
+   "only": "Only from a Washington small business or a veteran-owned business",
+   "conditions": [],
+   "limits": [
+    {
+     "text": "Taxes don’t count toward the limit, and shipping does.",
+     "quote": "Direct Buy Levels include shipping and handling costs but exclude taxes and finance charges.",
+     "cite": "DES-125-03, 2(b)"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "Direct Buy Level 2: $40,001 - $50,000 if the purchase is being made from a Washington small business or from a Veteran-owned business.",
+   "cite": "DES-125-03, 1(b)",
+   "source": {
+    "label": "Washington Department of Enterprise Services, Direct Buy policy DES-125-03",
+    "url": "https://des.wa.gov/sites/default/files/policy-documents/POL-DES-125-03DirectBuy_0.pdf",
+    "dated": "2025"
+   },
+   "asks": null
+  },
+  {
+   "id": "wax-quotes",
+   "state": "WA",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "small",
+   "name": "State agency direct buys to $100,000, on three quotes",
+   "covers": "Up to $100,000, a state agency can buy after asking at least three Washington small businesses, or a certified veteran-owned one, for quotes.",
+   "things": [],
+   "min": 50000,
+   "max": 100000,
+   "only": "Only when Washington small or veteran-owned businesses are asked",
+   "conditions": [],
+   "limits": [
+    {
+     "text": "Taxes don’t count toward the limit, and shipping does.",
+     "quote": "Direct Buy Levels include shipping and handling costs but exclude taxes and finance charges.",
+     "cite": "DES-125-03, 2(b)"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "Direct Buy Level 3: $50,001 - $100,000",
+   "cite": "DES-125-03, 1(c)",
+   "source": {
+    "label": "Washington Department of Enterprise Services, Direct Buy policy DES-125-03",
+    "url": "https://des.wa.gov/sites/default/files/policy-documents/POL-DES-125-03DirectBuy_0.pdf",
+    "dated": "2025"
+   },
+   "asks": null
+  },
+  {
    "id": "wic-works-1",
    "state": "WI",
    "gov": null,
@@ -76206,6 +77870,102 @@
    },
    "how": "official",
    "asks": null
+  },
+  {
+   "id": "wvs-small",
+   "state": "WV",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "small",
+   "name": "State agency purchases up to $5,000",
+   "covers": "A state agency can buy without bids up to $5,000, though it is encouraged to get them.",
+   "things": [],
+   "min": null,
+   "max": 5000,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "Statewide contracts come first unless the state says otherwise.",
+     "quote": "Statewide contracts are mandatory for use unless otherwise noted",
+     "cite": "Procedures handbook, statewide contracts"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "Competitive bids are not required in this threshold but are encouraged when possible.",
+   "cite": "Procedures handbook 5.2.1.1",
+   "source": {
+    "label": "West Virginia Purchasing Division procedures handbook",
+    "url": "http://www.state.wv.us/admin/purchase/Handbook/2026/handbook.pdf",
+    "dated": "2026"
+   },
+   "asks": null
+  },
+  {
+   "id": "wvs-verbal",
+   "state": "WV",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "small",
+   "name": "State agency purchases to $20,000, on three verbal bids",
+   "covers": "Over $5,000 and up to $20,000, a state agency gets at least three verbal bids when it can.",
+   "things": [],
+   "min": 5000,
+   "max": 20000,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "Statewide contracts come first unless the state says otherwise.",
+     "quote": "Statewide contracts are mandatory for use unless otherwise noted",
+     "cite": "Procedures handbook, statewide contracts"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "A minimum of three verbal bids are required, when possible, and the lowest bid meeting specifications must be awarded the contract.",
+   "cite": "Procedures handbook 5.2.1.2",
+   "source": {
+    "label": "West Virginia Purchasing Division procedures handbook",
+    "url": "http://www.state.wv.us/admin/purchase/Handbook/2026/handbook.pdf",
+    "dated": "2026"
+   },
+   "asks": null
+  },
+  {
+   "id": "wvs-online",
+   "state": "WV",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "small",
+   "name": "State agency purchases to $50,000, by online bids",
+   "covers": "Over $20,000 and up to $50,000, a state agency asks for bids itself on the state’s purchasing system.",
+   "things": [],
+   "min": 20000,
+   "max": 50000,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "Statewide contracts come first unless the state says otherwise.",
+     "quote": "Statewide contracts are mandatory for use unless otherwise noted",
+     "cite": "Procedures handbook, statewide contracts"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "Bids must be solicited through wvOASIS, and the lowest bid meeting specifications must be awarded the contract.",
+   "cite": "Procedures handbook 5.2.1.3",
+   "source": {
+    "label": "West Virginia Purchasing Division procedures handbook",
+    "url": "http://www.state.wv.us/admin/purchase/Handbook/2026/handbook.pdf",
+    "dated": "2026"
+   },
+   "asks": "Some agencies have a higher limit, up to $100,000."
   },
   {
    "id": "wyc-small",

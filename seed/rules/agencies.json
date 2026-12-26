@@ -1,0 +1,100 @@
+{
+ "about": "State laws whose own words reach state agencies as well as local governments. Each entry covers the statewide records whose citation begins with one of cites; nots are records left out. A state agency is answered from these and from the records written for it, and from no others. Read by lib/agency-reach.ts.",
+ "laws": [
+  {
+   "state": "HI",
+   "cites": [
+    "Haw. Rev. Stat. 103D-"
+   ],
+   "text": "Hawaii’s code covers state agencies and counties alike.",
+   "quote": "This chapter shall apply to all procurement contracts made by governmental bodies",
+   "cite": "Haw. Rev. Stat. 103D-102(a)",
+   "source": {
+    "label": "Hawaii Revised Statutes, section 103D-305, as published by the state",
+    "url": "https://data.capitol.hawaii.gov/sessions/session2017/HRS-Chapter-PDF's/HRS_0103D.pdf",
+    "dated": "Read December 25, 2026"
+   },
+   "nots": [
+    "hi-small-goods",
+    "hi-small-goods-2",
+    "hi-small-works",
+    "hi-small-works-2"
+   ]
+  },
+  {
+   "state": "MS",
+   "cites": [
+    "Miss. Code § 31-7-13"
+   ],
+   "text": "The purchase law covers state agencies and local governments alike.",
+   "quote": "All agencies and governing authorities shall",
+   "cite": "Miss. Code § 31-7-13",
+   "source": {
+    "label": "Mississippi Code, title 31, chapter 7, as reprinted in House Bill 579 of 2026",
+    "url": "https://billstatus.ls.state.ms.us/documents/2026/pdf/HB/0500-0599/HB0579IN.pdf",
+    "dated": "January 2026. The bill, which only reprinted current law, died"
+   },
+   "nots": []
+  },
+  {
+   "state": "NM",
+   "cites": [
+    "NMSA 1978, § 13-1-"
+   ],
+   "text": "New Mexico’s code covers state agencies and local governments alike.",
+   "quote": "that code shall apply to every expenditure by state agencies and local public bodies",
+   "cite": "NMSA 1978, § 13-1-30(A)",
+   "source": {
+    "label": "New Mexico Statutes, chapter 13, article 1, Procurement Code",
+    "url": "https://nmonesource.com/nmos/nmsa-unanno/en/item/18513/index.do#!fragment/zoupio-_Toc233805081/BQCwhgziBcwM",
+    "dated": "Read December 25, 2026"
+   },
+   "nots": []
+  },
+  {
+   "state": "OK",
+   "cites": [
+    "61 O.S. 1"
+   ],
+   "text": "The public bidding law covers the state and local governments alike.",
+   "quote": "\"Public agency\" means the State of Oklahoma, and any county, city, town, school district or other political subdivision of the state",
+   "cite": "61 O.S. 102",
+   "source": {
+    "label": "Oklahoma Statutes, title 61, Public buildings and public works",
+    "url": "https://www.oklegislature.gov/OK_Statutes/CompleteTitles/os61.pdf",
+    "dated": "As the state published it on November 11, 2026"
+   },
+   "nots": []
+  },
+  {
+   "state": "TX",
+   "cites": [
+    "Government Code 2254.0"
+   ],
+   "text": "The professional services law names state agencies first.",
+   "quote": "a state agency or department;",
+   "cite": "Government Code 2254.002(1)(A)",
+   "source": {
+    "label": "Texas Government Code, chapter 2254, as published by the state",
+    "url": "https://statutes.capitol.texas.gov/Docs/GV/htm/GV.2254.htm",
+    "dated": "Read December 25, 2026"
+   },
+   "nots": []
+  },
+  {
+   "state": "TX",
+   "cites": [
+    "Government Code 2269."
+   ],
+   "text": "The building contract law names state agencies first.",
+   "quote": "a state agency as defined by Section 2151.002",
+   "cite": "Government Code 2269.002(1)",
+   "source": {
+    "label": "Texas Government Code, chapter 2269, as published by the state",
+    "url": "https://tcss.legis.texas.gov/resources/GV/htm/GV.2269.htm",
+    "dated": "Read December 25, 2026"
+   },
+   "nots": []
+  }
+ ]
+}

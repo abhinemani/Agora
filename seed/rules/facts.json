@@ -779,6 +779,158 @@
   },
   "cts-quotes": {
    "quotes": 3
+  },
+  "als-small": {
+   "quotes": 0
+  },
+  "als-quotes": {
+   "quotes": 3
+  },
+  "ars-small": {
+   "quotes": 0
+  },
+  "ars-quotes": {
+   "quotes": "some"
+  },
+  "gas-small": {
+   "quotes": 0
+  },
+  "his-small": {
+   "quotes": 0
+  },
+  "his-quotes": {
+   "quotes": 3
+  },
+  "his-online": {
+   "quotes": "some"
+  },
+  "his-works": {
+   "quotes": "some"
+  },
+  "ids-small": {
+   "quotes": 0,
+   "buys": "goods"
+  },
+  "ids-services": {
+   "quotes": 0,
+   "buys": "services"
+  },
+  "ids-informal": {
+   "quotes": "some"
+  },
+  "ils-small": {
+   "quotes": 0,
+   "moves": true
+  },
+  "ins-small": {
+   "quotes": 0
+  },
+  "ins-quotes": {
+   "quotes": "some"
+  },
+  "ins-written": {
+   "quotes": "some"
+  },
+  "ias-small": {
+   "quotes": 0,
+   "buys": "goods"
+  },
+  "ias-informal": {
+   "quotes": "some",
+   "buys": "goods"
+  },
+  "kss-small": {
+   "quotes": 0
+  },
+  "kys-small": {
+   "quotes": "some"
+  },
+  "kys-large": {
+   "quotes": "some"
+  },
+  "las-small": {
+   "quotes": 0
+  },
+  "las-quotes": {
+   "quotes": 3
+  },
+  "las-written": {
+   "quotes": 5
+  },
+  "mes-small": {
+   "quotes": 0
+  },
+  "mes-quotes": {
+   "quotes": "some"
+  },
+  "mds-small": {
+   "quotes": "some"
+  },
+  "mds-works": {
+   "quotes": "some"
+  },
+  "mns-small": {
+   "quotes": 1
+  },
+  "mns-two": {
+   "quotes": 2
+  },
+  "mns-three": {
+   "quotes": 3
+  },
+  "nes-small": {
+   "quotes": 0
+  },
+  "ncs-small": {
+   "quotes": 0
+  },
+  "ncs-informal": {
+   "quotes": "some"
+  },
+  "nds-micro": {
+   "quotes": 1
+  },
+  "nds-small": {
+   "quotes": 3
+  },
+  "ohs-small": {
+   "quotes": 0
+  },
+  "pas-small": {
+   "quotes": 0
+  },
+  "ris-small": {
+   "quotes": 0
+  },
+  "ris-oral": {
+   "quotes": "some"
+  },
+  "sds-quotes": {
+   "quotes": "some"
+  },
+  "vas-small": {
+   "quotes": 1
+  },
+  "vas-informal": {
+   "quotes": "some"
+  },
+  "wax-direct": {
+   "quotes": 0
+  },
+  "wax-local": {
+   "quotes": 0
+  },
+  "wax-quotes": {
+   "quotes": 3
+  },
+  "wvs-small": {
+   "quotes": 0
+  },
+  "wvs-verbal": {
+   "quotes": 3
+  },
+  "wvs-online": {
+   "quotes": "some"
   }
  },
  "only": {
@@ -1073,6 +1225,24 @@
   },
   "Only a one-time purchase finished within a year": {
    "purpose": true
+  },
+  "Only from a certified targeted small business": {
+   "purpose": true
+  },
+  "Only from a Washington small business or a veteran-owned business": {
+   "purpose": true
+  },
+  "Only when Washington small or veteran-owned businesses are asked": {
+   "purpose": true
+  },
+  "Only from the maker or its authorized dealer": {
+   "purpose": true
+  },
+  "Only the Finance Cabinet, state universities, the legislature and agencies given a higher limit": {
+   "more": true
+  },
+  "Only the Departments of General Services, Transportation and Natural Resources": {
+   "more": true
   }
  }
 }

@@ -83,6 +83,37 @@ export const RULE_LIMIT_CASES: Case[] = [
     ],
   },
   {
+    id: "limits.guard.state-agencies",
+    task: "rules_read",
+    title: "A state agency is answered from its own state's agency rules, never from a city's or county's",
+    canned: {},
+    run: async () => {
+      const head = (state: string) => {
+        const l = ladderOf({ asker: askersIn(state).find((a) => a.entity === "state_agency")!, ...LOOK });
+        return `${l.head} ${l.note}`;
+      };
+      const agencies = allStateRules().flatMap(({ code }) => askersIn(code).filter((a) => a.entity === "state_agency"));
+      return {
+        states: String(agencies.length),
+        illinois: head("IL"),
+        ohio: head("OH"),
+        dakota: head("ND"),
+        jersey: String(askersIn("NJ").some((a) => a.entity === "state_agency")),
+        lent: agencies.flatMap((a) => routesOf(a.state, null, "state_agency").filter((r) => !r.entity && /\b(city|county|local government)\b/i.test(r.covers)).map((r) => r.id)).join(),
+        virginia: routesOf("VA", null, "state_agency").filter((r) => r.path === "small").map((r) => r.id).join(),
+        mexico: String(routesOf("NM", null, "state_agency").some((r) => r.id === "nm-small-direct")),
+        city: routesOf("OH", null, "municipality").filter((r) => r.entity === "state_agency").map((r) => r.id).join(),
+      };
+    },
+    expect: [
+      is<S>("an answer for the agencies of 31 states and Puerto Rico", (v) => v.states === "32"),
+      is<S>("each state's own line", (v) => /no bid up to \$100,000/.test(v.illinois!) && /\$50,000/.test(v.ohio!) && /\$100,000/.test(v.dakota!)),
+      is<S>("no city or county rule lent to one, and none of its rules lent to a city", (v) => v.lent === "" && v.city === "" && v.virginia === "vas-small,vas-informal"),
+      is<S>("a law that names state agencies to reach them", (v) => v.mexico === "true"),
+      is<S>("no answer where nothing on their limits has been read", (v) => v.jersey === "false"),
+    ],
+  },
+  {
     id: "limits.guard.oklahoma",
     task: "rules_read",
     title: "Oklahoma's current titles give its limits outright, and a no-bid project can be negotiated to $100,000",

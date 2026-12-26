@@ -4248,6 +4248,438 @@
    }
   },
   {
+   "id": "gov_fl_broward-college",
+   "name": "Broward College",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "FL",
+    "kind": "higher_education",
+    "county": "Broward",
+    "metro": "Miami",
+    "people": 29140
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-26",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Up to $10,000",
+     "from": 0,
+     "needs": "One quote",
+     "set_by": [
+      "local"
+     ],
+     "approver": "President"
+    },
+    {
+     "amount": "Over $10,000, up to $35,000",
+     "from": 10000,
+     "needs": "Three quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": "President"
+    },
+    {
+     "amount": "Over $35,000, up to $65,000",
+     "from": 35000,
+     "needs": "Quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": "President"
+    },
+    {
+     "amount": "Over $65,000, up to $325,000",
+     "from": 65000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": "President"
+    },
+    {
+     "amount": "Over $325,000",
+     "from": 325000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": "District Board of Trustees"
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:brc-one",
+     "topic": "amount",
+     "text": "Up to $10,000, the department gets one quote.",
+     "from": null,
+     "above": false,
+     "quotes": 1,
+     "approver": null,
+     "quote": "The requesting department shall obtain one quote identifying the best value for the required commodity or service.",
+     "cite": null,
+     "url": "https://broward.edu/about/community/facilities/_docs/purchasing-bid-limits-12-2024.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:brc-president",
+     "topic": "approve",
+     "text": "The president, or someone they name, approves up to $325,000.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "President",
+     "quote": "The President (or his designee) may approve or reject recommendations for award up to Category Five",
+     "cite": null,
+     "url": "https://www.broward.edu/legal/policies-and-procedures/_docs/procedure/a6hx2-6.34.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:brc-coop",
+     "topic": "contract",
+     "text": "The college can buy at prices set by competition by any government or nonprofit co-op.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "established through competitive solicitations by any unit of government established by law or a non-profit buying cooperative.",
+     "cite": null,
+     "url": "https://www.broward.edu/legal/policies-and-procedures/_docs/procedure/a6hx2-6.34.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:brc-coop-contract",
+     "topic": "contract",
+     "text": "The college can buy at prices a government or a nonprofit buying co-op set by competition.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The president approves up to $325,000. The board of trustees approves more.",
+     "quote": "Purchases at the unit or contract prices established through competitive solicitations by any unit of government established by law or a non-profit buying cooperative.",
+     "cite": "Procedure A6Hx2-6.34, exceptions 3",
+     "url": "https://www.broward.edu/legal/policies-and-procedures/_docs/procedure/a6hx2-6.34.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:brc-piggyback",
+     "topic": "contract",
+     "text": "The college can use another government's contract, local, state or federal, that was bid.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The president approves up to $325,000. The board of trustees approves more.",
+     "quote": "enables the College to obtain goods and services using unit or contract pricing and terms established under contracts issued by other governmental entities (local, state, or federal)",
+     "cite": "Procedure A6Hx2-6.34, Piggybacking",
+     "url": "https://www.broward.edu/legal/policies-and-procedures/_docs/procedure/a6hx2-6.34.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:brc-books",
+     "topic": "exempt",
+     "text": "Textbooks, tests, teaching materials and equipment, and library books need no competition.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The president approves up to $325,000. The board of trustees approves more.",
+     "quote": "Educational tests, textbooks, instructional materials and equipment, films, filmstrips, video tapes, disc or tape recordings (or similar audio-visual materials), computer based instructional software.",
+     "cite": "Procedure A6Hx2-6.34, exceptions 1 and 2",
+     "url": "https://www.broward.edu/legal/policies-and-procedures/_docs/procedure/a6hx2-6.34.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:brc-food",
+     "topic": "exempt",
+     "text": "Food needs no competition.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The president approves up to $325,000. The board of trustees approves more.",
+     "quote": "4. Food.",
+     "cite": "Procedure A6Hx2-6.34, exceptions 4",
+     "url": "https://www.broward.edu/legal/policies-and-procedures/_docs/procedure/a6hx2-6.34.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:brc-professional",
+     "topic": "exempt",
+     "text": "These services need no competition.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The president approves up to $325,000. The board of trustees approves more.",
+     "quote": "Professional services, including but not limited to, artistic services, instructional services, health services, academic program reviews, lectures by individuals, attorneys, legal services, auditors, and management consultants.",
+     "cite": "Procedure A6Hx2-6.34, exceptions 6",
+     "url": "https://www.broward.edu/legal/policies-and-procedures/_docs/procedure/a6hx2-6.34.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:brc-technology",
+     "topic": "exempt",
+     "text": "Technology, and the services that support it, need no competition.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The president approves up to $325,000. The board of trustees approves more.",
+     "quote": "Information technology resources defined as all forms of technology used to create, process, store, transmit, exchange and use information",
+     "cite": "Procedure A6Hx2-6.34, exceptions 7",
+     "url": "https://www.broward.edu/legal/policies-and-procedures/_docs/procedure/a6hx2-6.34.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:brc-resale",
+     "topic": "exempt",
+     "text": "Items for resale need no competition.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The president approves up to $325,000. The board of trustees approves more.",
+     "quote": "Items for resale",
+     "cite": "Procedure A6Hx2-6.34, exceptions 9",
+     "url": "https://www.broward.edu/legal/policies-and-procedures/_docs/procedure/a6hx2-6.34.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:brc-sole",
+     "topic": "special",
+     "text": "A purchase can skip competition when one source has it, or when buying from one source keeps equipment standard.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The president approves up to $325,000. The board of trustees approves more.",
+     "quote": "Services or Commodities available only from a single or sole source.",
+     "cite": "Procedure A6Hx2-6.34, exceptions 5 and 8",
+     "url": "https://www.broward.edu/legal/policies-and-procedures/_docs/procedure/a6hx2-6.34.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:brc-emergency",
+     "topic": "special",
+     "text": "The president can waive bidding when people or buildings are at risk.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The president or someone they name.",
+     "quote": "may waive solicitation requirements in emergencies when there is imminent threat to students, employees, or public safety",
+     "cite": "Procedure A6Hx2-6.34, exceptions",
+     "url": "https://www.broward.edu/legal/policies-and-procedures/_docs/procedure/a6hx2-6.34.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:brc-three",
+     "topic": "amount",
+     "text": "Over $10,000 and up to $35,000, the department gets three quotes.",
+     "from": 10000,
+     "above": true,
+     "quotes": 3,
+     "approver": null,
+     "quote": "The requesting department shall obtain three (3)",
+     "cite": null,
+     "url": "https://broward.edu/about/community/facilities/_docs/purchasing-bid-limits-12-2024.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:brc-rtq",
+     "topic": "amount",
+     "text": "Over $35,000 and up to $65,000, the procurement department runs a request to quote.",
+     "from": 35000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "The Procurement Department shall process a Request to Quote (RTQ) with detailed specifications",
+     "cite": null,
+     "url": "https://www.broward.edu/legal/policies-and-procedures/_docs/procedure/a6hx2-6.34.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:brc-formal",
+     "topic": "amount",
+     "text": "Over $65,000, the college advertises for bids or proposals.",
+     "from": 65000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "The College must release a formal competitive solicitation for goods or services.",
+     "cite": null,
+     "url": "https://www.broward.edu/legal/policies-and-procedures/_docs/procedure/a6hx2-6.34.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:brc-board",
+     "topic": "approve",
+     "text": "The board of trustees approves over $325,000.",
+     "from": 325000,
+     "above": true,
+     "quotes": null,
+     "approver": "District Board of Trustees",
+     "quote": "Recommendations for award exceeding Category Five, section 287.017, Florida Statutes, shall be approved by The District Board of Trustees.",
+     "cite": null,
+     "url": "https://www.broward.edu/legal/policies-and-procedures/_docs/procedure/a6hx2-6.34.pdf",
+     "read": "checked"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 40611",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "BuyBoard National",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the BuyBoard National member list",
+       "url": "https://app.buyboard.com/Reports/CurrentCustomers_National.pdf",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "Choice Partners",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Choice Partners member table",
+       "url": "https://www.choicepartners.org/view-members/",
+       "as_of": "2026-11-14"
+      }
+     }
+    },
+    {
+     "name": "E&I Cooperative Services",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the E&I member directory",
+       "url": "https://www.eandi.org/member-center/member-locator/",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "Southeast Florida Governmental Purchasing Cooperative Group",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "On the group's own list of 56 agencies in good standing, based on taking part in 2024",
+       "url": "https://www.nigpsefl.org/content.aspx?page_id=22&club_id=510383&module_id=567509",
+       "as_of": "2024"
+      }
+     }
+    },
+    {
+     "name": "Miami-Dade County User Access Program",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Miami-Dade County User Access Program member list as \"Broward College\"",
+       "url": "https://www.miamidade.gov/resources/strategic-procurement/documents/uap-members-list.pdf",
+       "as_of": "2026-05-14"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Broward College purchasing bid limits",
+     "url": "https://broward.edu/about/community/facilities/_docs/purchasing-bid-limits-12-2024.pdf",
+     "dated": "December 18, 2024",
+     "saved_as": "research/documents/miami/broward-college-purchasing-bid-limits-december-2024.pdf",
+     "read": "checked"
+    },
+    {
+     "label": "Broward College Procurement Procedures, A6Hx2-6.34",
+     "url": "https://www.broward.edu/legal/policies-and-procedures/_docs/procedure/a6hx2-6.34.pdf",
+     "dated": "June 27, 2023",
+     "saved_as": "research/documents/miami/broward-college-procedure-a6hx2-6-34-purchasing.pdf",
+     "read": "checked"
+    },
+    {
+     "label": "Purchasing policy or manual",
+     "url": "https://www.broward.edu",
+     "dated": null,
+     "saved_as": null,
+     "read": "not_opened"
+    },
+    {
+     "label": "Another page to save by hand",
+     "url": "https://www.broward.edu/legal/policies-and-procedures/_docs/policy/6hx2-6.34.pdf",
+     "dated": null,
+     "saved_as": "research/documents/miami/broward-college-policy-6hx2-6-34.pdf",
+     "read": "not_opened"
+    },
+    {
+     "label": "Another page to save by hand",
+     "url": "https://www.broward.edu/about/community/facilities/_docs/purchasing-bid-limits-2020-11-18.pdf",
+     "dated": null,
+     "saved_as": null,
+     "read": "not_opened"
+    },
+    {
+     "label": "Another page to save by hand",
+     "url": "https://www.broward.edu/legal/policies-and-procedures/_docs/procedure/a6hx2-6.36.pdf",
+     "dated": null,
+     "saved_as": "research/documents/miami/broward-college-procedure-a6hx2-6-36.pdf",
+     "read": "not_opened"
+    },
+    {
+     "label": "Another page to save by hand",
+     "url": "https://www.broward.edu/legal/policies-and-procedures/_docs/policy/6hx2-6.40.pdf",
+     "dated": null,
+     "saved_as": "research/documents/miami/broward-college-policy-6hx2-6-40.pdf",
+     "read": "not_opened"
+    },
+    {
+     "label": "Another page to save by hand",
+     "url": "https://www.broward.edu/legal/policies-and-procedures/_docs/policy/6hx2-6.41.pdf",
+     "dated": null,
+     "saved_as": "research/documents/miami/broward-college-policy-6hx2-6-41.pdf",
+     "read": "not_opened"
+    }
+   ],
+   "waiting": null,
+   "notes": [
+    "The $35,000, $65,000 and $325,000 lines follow amounts in Florida law, so they move when the law does."
+   ],
+   "missing": [
+    "Purchasing policy or manual. robots.txt could not be read",
+    "Another page to save by hand. Save by hand. The site could not be reached by the reader",
+    "Another page to save by hand. Save by hand. The site could not be reached by the reader",
+    "Another page to save by hand. Save by hand. The site could not be reached by the reader",
+    "Another page to save by hand. Save by hand. The site could not be reached by the reader",
+    "Another page to save by hand. Save by hand. The site could not be reached by the reader",
+    "Another page to save by hand. Save by hand. The site could not be reached by the reader",
+    "Another page to save by hand. Save by hand. The site could not be reached by the reader"
+   ],
+   "law": {
+    "as": "FL higher_education",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
    "id": "gov_fl_broward-county-housing-authority",
    "name": "Broward County Housing Authority",
    "also_called": [],
@@ -5560,186 +5992,6 @@
    ],
    "law": {
     "as": "FL special_district",
-    "state": {
-     "more": [],
-     "not": []
-    },
-    "federal": {
-     "more": [],
-     "not": []
-    }
-   }
-  },
-  {
-   "id": "gov_fl_broward-college",
-   "name": "Broward College",
-   "also_called": [],
-   "jurisdiction": {
-    "state": "FL",
-    "kind": "higher_education",
-    "county": "Broward",
-    "metro": "Miami",
-    "people": 29140
-   },
-   "local": {
-    "status": "not_found",
-    "read_on": null,
-    "looked_on": "2026-12-25",
-    "found": "The college's site couldn't be read."
-   },
-   "limits": null,
-   "local_rules": [],
-   "disagreements": [],
-   "coops": [
-    {
-     "name": "Sourcewell",
-     "facts": {
-      "listed": {
-       "status": "yes",
-       "proof": "Named on the Sourcewell participating agency list, member 40611",
-       "url": "https://www.sourcewell-mn.gov/become-member/search",
-       "as_of": "2026-11-13"
-      }
-     }
-    },
-    {
-     "name": "BuyBoard National",
-     "facts": {
-      "listed": {
-       "status": "yes",
-       "proof": "Named on the BuyBoard National member list",
-       "url": "https://app.buyboard.com/Reports/CurrentCustomers_National.pdf",
-       "as_of": "2026-11-13"
-      }
-     }
-    },
-    {
-     "name": "Choice Partners",
-     "facts": {
-      "listed": {
-       "status": "yes",
-       "proof": "Named on the Choice Partners member table",
-       "url": "https://www.choicepartners.org/view-members/",
-       "as_of": "2026-11-14"
-      }
-     }
-    },
-    {
-     "name": "E&I Cooperative Services",
-     "facts": {
-      "listed": {
-       "status": "yes",
-       "proof": "Named on the E&I member directory",
-       "url": "https://www.eandi.org/member-center/member-locator/",
-       "as_of": "2026-11-13"
-      }
-     }
-    },
-    {
-     "name": "Southeast Florida Governmental Purchasing Cooperative Group",
-     "facts": {
-      "listed": {
-       "status": "yes",
-       "proof": "On the group's own list of 56 agencies in good standing, based on taking part in 2024",
-       "url": "https://www.nigpsefl.org/content.aspx?page_id=22&club_id=510383&module_id=567509",
-       "as_of": "2024"
-      }
-     }
-    },
-    {
-     "name": "Miami-Dade County User Access Program",
-     "facts": {
-      "listed": {
-       "status": "yes",
-       "proof": "Named on the Miami-Dade County User Access Program member list as \"Broward College\"",
-       "url": "https://www.miamidade.gov/resources/strategic-procurement/documents/uap-members-list.pdf",
-       "as_of": "2026-05-14"
-      }
-     }
-    }
-   ],
-   "contracts": {
-    "on_file": [],
-    "past_end_date": 0,
-    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
-   },
-   "documents": [
-    {
-     "label": "Its purchasing page",
-     "url": "https://www.broward.edu",
-     "dated": null,
-     "saved_as": null,
-     "read": "not_opened"
-    },
-    {
-     "label": "Another page to save by hand",
-     "url": "https://www.broward.edu/legal/policies-and-procedures/_docs/procedure/a6hx2-6.34.pdf",
-     "dated": null,
-     "saved_as": "research/documents/miami/broward-college-procedure-a6hx2-6-34-purchasing.pdf",
-     "read": "not_opened"
-    },
-    {
-     "label": "Another page to save by hand",
-     "url": "https://www.broward.edu/legal/policies-and-procedures/_docs/policy/6hx2-6.34.pdf",
-     "dated": null,
-     "saved_as": "research/documents/miami/broward-college-policy-6hx2-6-34.pdf",
-     "read": "not_opened"
-    },
-    {
-     "label": "Another page to save by hand",
-     "url": "https://broward.edu/about/community/facilities/_docs/purchasing-bid-limits-12-2024.pdf",
-     "dated": null,
-     "saved_as": "research/documents/miami/broward-college-purchasing-bid-limits-december-2024.pdf",
-     "read": "not_opened"
-    },
-    {
-     "label": "Another page to save by hand",
-     "url": "https://www.broward.edu/about/community/facilities/_docs/purchasing-bid-limits-2020-11-18.pdf",
-     "dated": null,
-     "saved_as": null,
-     "read": "not_opened"
-    },
-    {
-     "label": "Another page to save by hand",
-     "url": "https://www.broward.edu/legal/policies-and-procedures/_docs/procedure/a6hx2-6.36.pdf",
-     "dated": null,
-     "saved_as": "research/documents/miami/broward-college-procedure-a6hx2-6-36.pdf",
-     "read": "not_opened"
-    },
-    {
-     "label": "Another page to save by hand",
-     "url": "https://www.broward.edu/legal/policies-and-procedures/_docs/policy/6hx2-6.40.pdf",
-     "dated": null,
-     "saved_as": "research/documents/miami/broward-college-policy-6hx2-6-40.pdf",
-     "read": "not_opened"
-    },
-    {
-     "label": "Another page to save by hand",
-     "url": "https://www.broward.edu/legal/policies-and-procedures/_docs/policy/6hx2-6.41.pdf",
-     "dated": null,
-     "saved_as": "research/documents/miami/broward-college-policy-6hx2-6-41.pdf",
-     "read": "not_opened"
-    }
-   ],
-   "waiting": null,
-   "notes": [],
-   "missing": [
-    "Broward College's purchasing page. The college's site couldn't be read.",
-    "The law that set it up, and its board's rules. Nothing turned up on the agency's own site or in its published code.",
-    "Who can sign and approve, by amount. Nothing turned up on the agency's own site or in its published code.",
-    "The vote or agreement to use each co-op. Nothing turned up on the agency's own site or in its published code.",
-    "Rules for spending federal grants. Nothing turned up on the agency's own site or in its published code.",
-    "Purchasing card policy. Nothing turned up on the agency's own site or in its published code.",
-    "Another page to save by hand. Save by hand. The site could not be reached by the reader",
-    "Another page to save by hand. Save by hand. The site could not be reached by the reader",
-    "Another page to save by hand. Save by hand. The site could not be reached by the reader",
-    "Another page to save by hand. Save by hand. The site could not be reached by the reader",
-    "Another page to save by hand. Save by hand. The site could not be reached by the reader",
-    "Another page to save by hand. Save by hand. The site could not be reached by the reader",
-    "Another page to save by hand. Save by hand. The site could not be reached by the reader"
-   ],
-   "law": {
-    "as": "FL higher_education",
     "state": {
      "more": [],
      "not": []

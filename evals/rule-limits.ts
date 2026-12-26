@@ -944,4 +944,31 @@ export const RULE_LIMIT_CASES: Case[] = [
       is<S>("the lines each manual prints", (v) => v.lines === "190000,500000,177000,500000,25000"),
     ],
   },
+  {
+    id: "limits.guard.saved-documents-three",
+    task: "rules_read",
+    title: "Two agencies called MAX are kept apart, and three more agencies' exceptions come from their own manuals",
+    canned: {},
+    run: async () => {
+      const mi = gov("Macatawa Area Express Transportation Authority", "MI", "special_district");
+      const al = gov("Birmingham-Jefferson County Transit Authority", "AL", "special_district");
+      const brc = gov("Broward College", "FL", "higher_education");
+      const nft = gov("Niagara Frontier Transportation Authority", "NY", "special_district");
+      const hcc = gov("Houston Community College System", "TX", "higher_education");
+      const at = (who: Who, item: string, total: number, id: string) => fitOf(who, item, total, id)?.fit ?? "none";
+      const has = (who: Who) => LOCAL_POLICIES.some((p) => p.agency === who.name && p.state === who.state);
+      return {
+        max: [has(mi), has(al), at(al, "office chairs", 60_000, "mae-piggyback")].join(),
+        college: [at(brc, "laptops", 90_000, "brc-technology"), at(brc, "office chairs", 90_000, "brc-technology"), at(brc, "office chairs", 90_000, "brc-coop-contract")].join(),
+        waiver: [500_000, 500_001].map((n) => at(nft, "small businesses", n, "nft-small-firms")).join(),
+        texas: at(hcc, "office chairs", 150_000, "hcc-interlocal"),
+      };
+    },
+    expect: [
+      is<S>("the manual with the Michigan agency it was written for, and none for Birmingham's", (v) => v.max === "true,false,none"),
+      is<S>("Broward College's technology exception for laptops alone, and its co-op rule for both", (v) => /^(if|open),none,(if|open)$/.test(v.college!)),
+      is<S>("Niagara Frontier's waiver to stop at $500,000", (v) => /^(if|open),closed$/.test(v.waiver!)),
+      is<S>("Houston's community college to use another government's contract", (v) => /^(if|open)$/.test(v.texas!)),
+    ],
+  },
 ];

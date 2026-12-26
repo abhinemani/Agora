@@ -479,10 +479,7 @@
   {
    "id": "gov_al_birmingham-jefferson-county-transit-authority",
    "name": "Birmingham-Jefferson County Transit Authority",
-   "also_called": [
-    "MAX Transit",
-    "MAX"
-   ],
+   "also_called": [],
    "jurisdiction": {
     "state": "AL",
     "kind": "special_district",
@@ -491,117 +488,13 @@
     "people": null
    },
    "local": {
-    "status": "read",
-    "read_on": "2026-12-26",
-    "looked_on": null,
-    "found": null
+    "status": "not_found",
+    "read_on": null,
+    "looked_on": "2026-12-26",
+    "found": "The manual the research found belongs to another agency called MAX, in Holland, Michigan. Birmingham's own purchasing rules haven't been found."
    },
-   "limits": [
-    {
-     "amount": "Under $10,000",
-     "from": 0,
-     "needs": "No quotes needed",
-     "set_by": [
-      "local"
-     ],
-     "approver": null
-    },
-    {
-     "amount": "From $10,000, up to $50,000",
-     "from": 10000,
-     "needs": "Quotes",
-     "set_by": [
-      "local"
-     ],
-     "approver": null
-    },
-    {
-     "amount": "Over $50,000, under $250,000",
-     "from": 50000,
-     "needs": "Quotes",
-     "set_by": [
-      "local"
-     ],
-     "approver": "MAX Board"
-    },
-    {
-     "amount": "$250,000 or more",
-     "from": 250000,
-     "needs": "A formal bid",
-     "set_by": [
-      "state",
-      "local"
-     ],
-     "approver": "MAX Board"
-    }
-   ],
-   "local_rules": [
-    {
-     "id": "policy:max-small",
-     "topic": "amount",
-     "text": "Under $10,000, the authority needs no quotes if the price is fair and reasonable.",
-     "from": null,
-     "above": false,
-     "quotes": null,
-     "approver": null,
-     "quote": "may be made without obtaining competitive quotations",
-     "cite": null,
-     "url": "https://catchamax.org/wp-content/uploads/2025/11/Procurement-Policy-Rev-17.pdf",
-     "read": "once"
-    },
-    {
-     "id": "policy:max-coop",
-     "topic": "contract",
-     "text": "The authority can use state contracts and another agency's contract, and treats them the same as its own bid.",
-     "from": null,
-     "above": false,
-     "quotes": null,
-     "approver": null,
-     "quote": "these shall treated the same as an RFP",
-     "cite": null,
-     "url": "https://catchamax.org/wp-content/uploads/2025/11/Procurement-Policy-Rev-17.pdf",
-     "read": "once"
-    },
-    {
-     "id": "policy:max-quotes",
-     "topic": "amount",
-     "text": "From $10,000 to $250,000, the authority asks suppliers directly for quotes, without advertising.",
-     "from": 10000,
-     "above": false,
-     "quotes": null,
-     "approver": null,
-     "quote": "Small purchases are not advertised and are a direct solicitation through a Request for Quote (RFQ).",
-     "cite": null,
-     "url": "https://catchamax.org/wp-content/uploads/2025/11/Procurement-Policy-Rev-17.pdf",
-     "read": "once"
-    },
-    {
-     "id": "policy:max-board",
-     "topic": "approve",
-     "text": "The board approves purchases over $50,000 before any quote is accepted.",
-     "from": 50000,
-     "above": true,
-     "quotes": null,
-     "approver": "MAX Board",
-     "quote": "Purchases with an estimated cost over $50,000 will require board approval prior to accepting any quotes received.",
-     "cite": null,
-     "url": "https://catchamax.org/wp-content/uploads/2025/11/Procurement-Policy-Rev-17.pdf",
-     "read": "once"
-    },
-    {
-     "id": "policy:max-formal",
-     "topic": "amount",
-     "text": "At $250,000 or more, the authority takes bids or proposals.",
-     "from": 250000,
-     "above": false,
-     "quotes": null,
-     "approver": null,
-     "quote": "Purchases of $250,000 or more must be approved by the MAX Board prior to acceptance.",
-     "cite": null,
-     "url": "https://catchamax.org/wp-content/uploads/2025/11/Procurement-Policy-Rev-17.pdf",
-     "read": "once"
-    }
-   ],
+   "limits": null,
+   "local_rules": [],
    "disagreements": [],
    "coops": [
     {
@@ -623,18 +516,23 @@
    },
    "documents": [
     {
-     "label": "MAX Purchasing Policy & Manual, Rev 17",
-     "url": "https://catchamax.org/wp-content/uploads/2025/11/Procurement-Policy-Rev-17.pdf",
-     "dated": "November 24, 2025",
-     "saved_as": "research/documents/birmingham/birmingham-jefferson-county-transit-authority-max-purchasing-policy-and-manual-rev-17.pdf",
-     "read": "once"
+     "label": "Its purchasing page",
+     "url": "https://maxtransit.org/procurement/",
+     "dated": null,
+     "saved_as": "research/documents/birmingham/birmingham-jefferson-county-transit-authority-procurement-page.html",
+     "read": "not_opened"
     }
    ],
    "waiting": null,
    "notes": [],
    "missing": [
-    "How many quotes a small purchase takes.",
-    "The last part of the manual."
+    "Birmingham-Jefferson County Transit Authority's purchasing page. The manual the research found belongs to another agency called MAX, in Holland, Michigan. Birmingham's own purchasing rules haven't been found.",
+    "Purchasing policy or manual",
+    "The law that set it up, and its board's rules",
+    "Who can sign and approve, by amount",
+    "The vote or agreement to use each co-op",
+    "Rules for spending federal grants",
+    "Purchasing card policy"
    ],
    "law": {
     "as": "AL special_district",

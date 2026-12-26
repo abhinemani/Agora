@@ -438,7 +438,7 @@ Birmingham,AL,Bessemer City School District,school_district,3121,not_looked,0,AL
 Birmingham,AL,Bibb County,county,22258,not_looked,0,AL county,Sourcewell; BuyBoard National,gov_al_bibb-county
 Birmingham,AL,Bibb County Public School District,school_district,3077,not_looked,0,AL school_district,Sourcewell; BuyBoard National,gov_al_bibb-county-board-of-education
 Birmingham,AL,Birmingham City Schools,school_district,20884,not_found,0,AL school_district,Sourcewell; BuyBoard National; HGACBuy; E&I Cooperative Services,gov_al_birmingham-board-of-education
-Birmingham,AL,Birmingham-Jefferson County Transit Authority,special_district,,read,5,AL special_district,Sourcewell,gov_al_birmingham-jefferson-county-transit-authority
+Birmingham,AL,Birmingham-Jefferson County Transit Authority,special_district,,not_found,0,AL special_district,Sourcewell,gov_al_birmingham-jefferson-county-transit-authority
 Birmingham,AL,Blount County Commission,county,60163,not_looked,0,AL county,Sourcewell; BuyBoard National; HGACBuy,gov_al_blount-county
 Birmingham,AL,Blount County Schools,school_district,7706,not_looked,0,AL school_district,Sourcewell; BuyBoard National,gov_al_blount-county-board-of-education
 Birmingham,AL,Chilton County,county,47262,not_looked,0,AL county,Sourcewell,gov_al_chilton-county
@@ -1000,7 +1000,7 @@ Buffalo,NY,Lockport City School District,school_district,4274,not_looked,0,NY sc
 Buffalo,NY,Newfane Central School District,school_district,1352,not_looked,0,NY school_district,Sourcewell,gov_ny_newfane-csd
 Buffalo,NY,Niagara County,county,209570,not_looked,0,NY county,Sourcewell,gov_ny_niagara-county
 Buffalo,NY,Niagara Falls City School District,school_district,7029,not_looked,0,NY school_district,Sourcewell; BuyBoard National,gov_ny_niagara-falls-city-school-district
-Buffalo,NY,Niagara Frontier Transportation Authority (NFTA),special_district,,read,6,NY special_district,Sourcewell,gov_ny_niagara-frontier-transportation-authority
+Buffalo,NY,Niagara Frontier Transportation Authority (NFTA),special_district,,read,12,NY special_district,Sourcewell,gov_ny_niagara-frontier-transportation-authority
 Buffalo,NY,Niagara Wheatfield Central School District,school_district,3271,not_looked,0,NY school_district,Sourcewell,gov_ny_niagara-wheatfield-csd
 Buffalo,NY,North Collins Central School District,school_district,590,not_looked,0,NY school_district,Sourcewell,gov_ny_north-collins-csd
 Buffalo,NY,North Tonawanda City Schools,school_district,3198,not_looked,0,NY school_district,Sourcewell,gov_ny_north-tonawanda-city-schools
@@ -3862,6 +3862,7 @@ Grand Rapids,MI,Kentwood Public Schools,school_district,9422,not_looked,0,MI sch
 Grand Rapids,MI,Lakeview Community Schools,school_district,1017,not_looked,0,MI school_district,Sourcewell,gov_mi_lakeview-community-schools
 Grand Rapids,MI,Lakewood Public Schools,school_district,1622,not_looked,0,MI school_district,Sourcewell; E&I Cooperative Services,gov_mi_lakewood-public-schools
 Grand Rapids,MI,Lowell Area Schools,school_district,3436,not_looked,0,MI school_district,Sourcewell; E&I Cooperative Services,gov_mi_lowell-area-schools
+Grand Rapids,MI,Macatawa Area Express Transportation Authority,special_district,,read,8,MI special_district,Sourcewell,gov_mi_macatawa-area-express-transportation-authority
 Grand Rapids,MI,Montabella Community Schools,school_district,773,not_looked,0,MI school_district,Sourcewell,gov_mi_montabella-community-schools
 Grand Rapids,MI,Montcalm County Road Commission,county,69314,not_looked,0,MI county,Sourcewell,gov_mi_montcalm-county
 Grand Rapids,MI,Northview Public Schools,school_district,3139,not_looked,0,MI school_district,Sourcewell; E&I Cooperative Services,gov_mi_northview-public-schools
@@ -4300,7 +4301,7 @@ Houston,TX,Harris County Toll Road Authority,special_district,,not_found,0,TX sp
 Houston,TX,High Island Independent School District,school_district,159,not_looked,0,TX school_district,BuyBoard; HGACBuy,gov_tx_high-island-isd
 Houston,TX,Hitchcock ISD,school_district,1899,not_looked,0,TX school_district,Sourcewell; BuyBoard; HGACBuy; Choice Partners; 1GPA,gov_tx_hitchcock-isd
 Houston,TX,Houston Airport System,special_district,,not_found,0,TX special_district,,gov_tx_houston-airport-system
-Houston,TX,Houston City College,higher_education,49749,read,6,TX higher_education,Sourcewell; Choice Partners; BuyBoard; HGACBuy; E&I Cooperative Services,gov_tx_houston-city-college
+Houston,TX,Houston City College,higher_education,49749,read,11,TX higher_education,Sourcewell; Choice Partners; BuyBoard; HGACBuy; E&I Cooperative Services,gov_tx_houston-city-college
 Houston,TX,Houston Independent School District,school_district,184109,read,2,TX school_district,Sourcewell; BuyBoard; HGACBuy; Choice Partners; 1GPA; E&I Cooperative Services,gov_tx_houston-isd
 Houston,TX,Houston-Galveston Area Council,special_district,,read,6,TX special_district,Sourcewell; HGACBuy; Choice Partners,gov_tx_houston-galveston-area-council
 Houston,TX,Huffman Independent School District,school_district,3679,not_looked,0,TX school_district,Sourcewell; BuyBoard; HGACBuy; Choice Partners; 1GPA; E&I Cooperative Services,gov_tx_huffman-isd
@@ -5702,7 +5703,7 @@ Memphis,TN,Town of Oakland,municipality,10769,not_looked,0,TN municipality,Sourc
 Memphis,TN,Town of Rossville,municipality,1183,not_looked,0,TN municipality,Sourcewell,gov_tn_rossville
 Memphis,TN,Town of Somerville,municipality,3523,not_looked,0,TN municipality,Sourcewell,gov_tn_somerville
 Memphis,TN,Town of la Grange,municipality,120,not_looked,0,TN municipality,,gov_tn_la-grange
-Miami,FL,Broward College,higher_education,29140,not_found,0,FL higher_education,Sourcewell; BuyBoard National; Choice Partners; E&I Cooperative Services; Southeast Florida Governmental Purchasing Cooperative Group; Miami-Dade County User Access Program,gov_fl_broward-college
+Miami,FL,Broward College,higher_education,29140,read,16,FL higher_education,Sourcewell; BuyBoard National; Choice Partners; E&I Cooperative Services; Southeast Florida Governmental Purchasing Cooperative Group; Miami-Dade County User Access Program,gov_fl_broward-college
 Miami,FL,Broward County,county,2037472,not_found,0,FL county,Sourcewell; Southeast Florida Governmental Purchasing Cooperative Group; Miami-Dade County User Access Program,gov_fl_broward-county
 Miami,FL,Broward County Housing Authority,special_district,,read,5,FL special_district,Sourcewell; HGACBuy; Southeast Florida Governmental Purchasing Cooperative Group,gov_fl_broward-county-housing-authority
 Miami,FL,Broward County Public Schools,school_district,251408,not_found,0,FL school_district,Sourcewell; E&I Cooperative Services; Miami-Dade County User Access Program,gov_fl_broward-county-public-schools

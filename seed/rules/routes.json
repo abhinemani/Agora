@@ -14853,6 +14853,1274 @@
    "asks": "Has California signed an agreement with this supplier under the co-op contract? What does your department’s Purchasing Authority Approval Letter allow?"
   },
   {
+   "id": "sdc-r-utilities",
+   "state": "CA",
+   "gov": "San Diego County",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Utilities, San Diego County",
+   "covers": "The county can buy from the utility that serves the area without a competition.",
+   "things": [
+    "electricity",
+    "natural gas",
+    "water service",
+    "utilities"
+   ],
+   "min": null,
+   "max": null,
+   "only": "Only a utility that alone serves the area or may do the work",
+   "conditions": [
+    {
+     "text": "Name the exemption and say why it fits when asking for approval.",
+     "quote": "procuring department shall cite and justify the applicability of the categorical exemption in their request for approval of the procurement",
+     "cite": "Board Policy A-87, Categorical Exemptions"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "The item or service to be procured is from a utility company where service connections are allowed only in geographically defined service territories",
+   "cite": "Board Policy A-87, Utility Services",
+   "source": {
+    "label": "County of San Diego Board Policy A-87, Competitive Procurement",
+    "url": "https://www.sandiegocounty.gov/content/dam/sdc/cob/docs/policy/A-87.doc",
+    "dated": "August 6, 2013, with a review date of December 31, 2020"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "sdc-r-education",
+   "state": "CA",
+   "gov": "San Diego County",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Education from a nonprofit, San Diego County",
+   "covers": "The county can buy educational services from a nonprofit without a competition.",
+   "things": [
+    "educational services",
+    "training course"
+   ],
+   "min": null,
+   "max": null,
+   "only": "Only educational services from a nonprofit",
+   "conditions": [
+    {
+     "text": "Name the exemption and say why it fits when asking for approval.",
+     "quote": "procuring department shall cite and justify the applicability of the categorical exemption in their request for approval of the procurement",
+     "cite": "Board Policy A-87, Categorical Exemptions"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Procurement of educational services from a nonprofit organization.",
+   "cite": "Board Policy A-87, Educational Services",
+   "source": {
+    "label": "County of San Diego Board Policy A-87, Competitive Procurement",
+    "url": "https://www.sandiegocounty.gov/content/dam/sdc/cob/docs/policy/A-87.doc",
+    "dated": "August 6, 2013, with a review date of December 31, 2020"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "sdc-r-governments",
+   "state": "CA",
+   "gov": "San Diego County",
+   "entity": null,
+   "use": "rule",
+   "path": "piggyback",
+   "name": "Other governments and their contracts, San Diego County",
+   "covers": "The county can buy from another government, or on a contract that one awarded.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "The price is fair and reasonable.",
+     "quote": "when the price can be determined to be fair and reasonable.",
+     "cite": "Board Policy A-87, Services and Non-Services acquired from other governmental agencies"
+    },
+    {
+     "text": "Name the exemption and say why it fits when asking for approval.",
+     "quote": "procuring department shall cite and justify the applicability of the categorical exemption in their request for approval of the procurement",
+     "cite": "Board Policy A-87, Categorical Exemptions"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "acquired directly from another governmental agency, or under a contract awarded by the federal government or the State or another state government, or competitively by any governmental agency to a third party",
+   "cite": "Board Policy A-87, Services and Non-Services acquired from other governmental agencies",
+   "source": {
+    "label": "County of San Diego Board Policy A-87, Competitive Procurement",
+    "url": "https://www.sandiegocounty.gov/content/dam/sdc/cob/docs/policy/A-87.doc",
+    "dated": "August 6, 2013, with a review date of December 31, 2020"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "sdc-r-cots",
+   "state": "CA",
+   "gov": "San Diego County",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Off-the-shelf software and hardware, San Diego County",
+   "covers": "The county can buy ready-made software and hardware without a competition.",
+   "things": [
+    "software",
+    "computers",
+    "laptops",
+    "computer hardware"
+   ],
+   "min": null,
+   "max": null,
+   "only": "Only ready-made products that need no extensive customization",
+   "conditions": [
+    {
+     "text": "Name the exemption and say why it fits when asking for approval.",
+     "quote": "procuring department shall cite and justify the applicability of the categorical exemption in their request for approval of the procurement",
+     "cite": "Board Policy A-87, Categorical Exemptions"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Procurement of software or hardware products that are ready-made, and commercially available, for sale to the general public",
+   "cite": "Board Policy A-87, Standard Commercial Off-the-Shelf Software Packages",
+   "source": {
+    "label": "County of San Diego Board Policy A-87, Competitive Procurement",
+    "url": "https://www.sandiegocounty.gov/content/dam/sdc/cob/docs/policy/A-87.doc",
+    "dated": "August 6, 2013, with a review date of December 31, 2020"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "sdc-r-maintenance",
+   "state": "CA",
+   "gov": "San Diego County",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Maintenance by the maker, San Diego County",
+   "covers": "The county can buy equipment maintenance from the maker or its dealers without a competition.",
+   "things": [
+    "equipment maintenance"
+   ],
+   "min": null,
+   "max": null,
+   "only": "Only from the equipment’s manufacturer, dealers or distributors",
+   "conditions": [
+    {
+     "text": "Name the exemption and say why it fits when asking for approval.",
+     "quote": "procuring department shall cite and justify the applicability of the categorical exemption in their request for approval of the procurement",
+     "cite": "Board Policy A-87, Categorical Exemptions"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Maintenance Services Agreements provided by the equipment manufacturer or dealers/ distributors.",
+   "cite": "Board Policy A-87, Equipment Maintenance Services",
+   "source": {
+    "label": "County of San Diego Board Policy A-87, Competitive Procurement",
+    "url": "https://www.sandiegocounty.gov/content/dam/sdc/cob/docs/policy/A-87.doc",
+    "dated": "August 6, 2013, with a review date of December 31, 2020"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "sdc-r-software",
+   "state": "CA",
+   "gov": "San Diego County",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Software renewals and hosting, San Diego County",
+   "covers": "The county can renew and maintain software it already bought without a competition.",
+   "things": [
+    "software renewal",
+    "software license renewal",
+    "software maintenance",
+    "software hosting"
+   ],
+   "min": null,
+   "max": null,
+   "only": "Only software the county already bought, from its maker or an authorized reseller",
+   "conditions": [
+    {
+     "text": "Name the exemption and say why it fits when asking for approval.",
+     "quote": "procuring department shall cite and justify the applicability of the categorical exemption in their request for approval of the procurement",
+     "cite": "Board Policy A-87, Categorical Exemptions"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "procurement of the continuing maintenance, hosting, and upgrades of the software and operating systems, training and renewal of software licenses, from the developer, manufacturer, or authorized reseller.",
+   "cite": "Board Policy A-87, Software, Software Licenses, Hosting, and Operating System Maintenance Services",
+   "source": {
+    "label": "County of San Diego Board Policy A-87, Competitive Procurement",
+    "url": "https://www.sandiegocounty.gov/content/dam/sdc/cob/docs/policy/A-87.doc",
+    "dated": "August 6, 2013, with a review date of December 31, 2020"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "sdc-r-dvbe",
+   "state": "CA",
+   "gov": "San Diego County",
+   "entity": null,
+   "use": "rule",
+   "path": "preference",
+   "name": "Businesses owned by disabled veterans, San Diego County",
+   "covers": "The county can buy up to $50,000 from a certified local business owned by a disabled veteran.",
+   "things": [],
+   "min": null,
+   "max": 50000,
+   "only": "Only a state-certified disabled veteran business in San Diego County",
+   "conditions": [
+    {
+     "text": "Name the exemption and say why it fits when asking for approval.",
+     "quote": "procuring department shall cite and justify the applicability of the categorical exemption in their request for approval of the procurement",
+     "cite": "Board Policy A-87, Categorical Exemptions"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Procurements of up to $50,000 in goods and services from a DVBE located in San Diego County and certified as a DVBE by the State of California.",
+   "cite": "Board Policy A-87, Disabled Veteran Business Enterprises",
+   "source": {
+    "label": "County of San Diego Board Policy A-87, Competitive Procurement",
+    "url": "https://www.sandiegocounty.gov/content/dam/sdc/cob/docs/policy/A-87.doc",
+    "dated": "August 6, 2013, with a review date of December 31, 2020"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "sdc-r-medical",
+   "state": "CA",
+   "gov": "San Diego County",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Medical and surgical supplies, San Diego County",
+   "covers": "The county can buy medical equipment, supplies and services for its facilities without a competition.",
+   "things": [
+    "medical supplies",
+    "medical equipment",
+    "surgical supplies"
+   ],
+   "min": null,
+   "max": null,
+   "only": "Only for a county facility, and only what doctors or surgeons use",
+   "conditions": [
+    {
+     "text": "Name the exemption and say why it fits when asking for approval.",
+     "quote": "procuring department shall cite and justify the applicability of the categorical exemption in their request for approval of the procurement",
+     "cite": "Board Policy A-87, Categorical Exemptions"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Procurement of medical or surgical equipment or supplies or professional services for use by a County facility if funds for such use are appropriated.",
+   "cite": "Board Policy A-87, Medical or Surgical Equipment, Supplies or Professional Services",
+   "source": {
+    "label": "County of San Diego Board Policy A-87, Competitive Procurement",
+    "url": "https://www.sandiegocounty.gov/content/dam/sdc/cob/docs/policy/A-87.doc",
+    "dated": "August 6, 2013, with a review date of December 31, 2020"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "sdc-r-publications",
+   "state": "CA",
+   "gov": "San Diego County",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Notices and subscriptions, San Diego County",
+   "covers": "The county can buy legal notices, newspapers and journals without a competition.",
+   "things": [
+    "public notice",
+    "newspaper subscription",
+    "journal subscription",
+    "periodicals"
+   ],
+   "min": null,
+   "max": null,
+   "only": "Only legal notices, and subscriptions to newspapers, journals and periodicals",
+   "conditions": [
+    {
+     "text": "Name the exemption and say why it fits when asking for approval.",
+     "quote": "procuring department shall cite and justify the applicability of the categorical exemption in their request for approval of the procurement",
+     "cite": "Board Policy A-87, Categorical Exemptions"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Notices and publication services used to post notices required by law.",
+   "cite": "Board Policy A-87, Newspapers, Publications and Subscription Services",
+   "source": {
+    "label": "County of San Diego Board Policy A-87, Competitive Procurement",
+    "url": "https://www.sandiegocounty.gov/content/dam/sdc/cob/docs/policy/A-87.doc",
+    "dated": "August 6, 2013, with a review date of December 31, 2020"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "sdc-r-legal",
+   "state": "CA",
+   "gov": "San Diego County",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Legal research, San Diego County",
+   "covers": "The county can buy legal research services without a competition.",
+   "things": [
+    "legal research"
+   ],
+   "min": null,
+   "max": null,
+   "only": "Only legal research",
+   "conditions": [
+    {
+     "text": "Name the exemption and say why it fits when asking for approval.",
+     "quote": "procuring department shall cite and justify the applicability of the categorical exemption in their request for approval of the procurement",
+     "cite": "Board Policy A-87, Categorical Exemptions"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Legal research services and publications used for legal research and analysis.",
+   "cite": "Board Policy A-87, Legal Research Services and Publications",
+   "source": {
+    "label": "County of San Diego Board Policy A-87, Competitive Procurement",
+    "url": "https://www.sandiegocounty.gov/content/dam/sdc/cob/docs/policy/A-87.doc",
+    "dated": "August 6, 2013, with a review date of December 31, 2020"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "sdc-r-design",
+   "state": "CA",
+   "gov": "San Diego County",
+   "entity": null,
+   "use": "rule",
+   "path": "professional",
+   "name": "Architects and engineers, San Diego County",
+   "covers": "The county picks architects and engineers under a board policy of their own.",
+   "things": [
+    "architect",
+    "engineer"
+   ],
+   "min": null,
+   "max": null,
+   "only": "Only architects, engineers and related professions, under Board Policy F-40",
+   "conditions": [
+    {
+     "text": "Name the exemption and say why it fits when asking for approval.",
+     "quote": "procuring department shall cite and justify the applicability of the categorical exemption in their request for approval of the procurement",
+     "cite": "Board Policy A-87, Categorical Exemptions"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Professional services procured in accordance with Board Policy F",
+   "cite": "Board Policy A-87, Architectural, Engineering and Related Professional Services",
+   "source": {
+    "label": "County of San Diego Board Policy A-87, Competitive Procurement",
+    "url": "https://www.sandiegocounty.gov/content/dam/sdc/cob/docs/policy/A-87.doc",
+    "dated": "August 6, 2013, with a review date of December 31, 2020"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "sdc-r-sole-small",
+   "state": "CA",
+   "gov": "San Diego County",
+   "entity": null,
+   "use": "rule",
+   "path": "sole_source",
+   "name": "Only one supplier, up to $50,000 a year, San Diego County",
+   "covers": "The county can buy from the only supplier, up to $50,000 a year.",
+   "things": [],
+   "min": null,
+   "max": 50000,
+   "only": null,
+   "conditions": [
+    {
+     "text": "No other supplier would do.",
+     "quote": "Only one person, firm or manufacturer exists that can provide the needed item or services, and no equivalent person, firm or manufacturer is available",
+     "cite": "Board Policy A-87, Sole Source"
+    },
+    {
+     "text": "Show that the price is fair.",
+     "quote": "Determination of Fair and Reasonable Price.",
+     "cite": "Board Policy A-87, Letters Requesting an Exception"
+    }
+   ],
+   "limits": [],
+   "approver": {
+    "text": "The director of purchasing and contracting approves.",
+    "quote": "Contracts up to $50,000",
+    "cite": "Board Policy A-87, Threshold Amounts for Approving Exceptions"
+   },
+   "papers": [],
+   "quote": "The competitive procurement requirements of this policy may not apply if, under the particular circumstances of the procurement, a single/sole source exception is warranted.",
+   "cite": "Board Policy A-87, Exceptions to Competitive Procurement Policy",
+   "source": {
+    "label": "County of San Diego Board Policy A-87, Competitive Procurement",
+    "url": "https://www.sandiegocounty.gov/content/dam/sdc/cob/docs/policy/A-87.doc",
+    "dated": "August 6, 2013, with a review date of December 31, 2020"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "sdc-r-sole-mid",
+   "state": "CA",
+   "gov": "San Diego County",
+   "entity": null,
+   "use": "rule",
+   "path": "sole_source",
+   "name": "Only one supplier, $50,000 to $100,000 a year, San Diego County",
+   "covers": "The county can buy from the only supplier, $50,000 to $100,000 a year.",
+   "things": [],
+   "min": 50000.01,
+   "max": 100000,
+   "only": null,
+   "conditions": [
+    {
+     "text": "No other supplier would do.",
+     "quote": "Only one person, firm or manufacturer exists that can provide the needed item or services, and no equivalent person, firm or manufacturer is available",
+     "cite": "Board Policy A-87, Sole Source"
+    },
+    {
+     "text": "Show that the price is fair.",
+     "quote": "Determination of Fair and Reasonable Price.",
+     "cite": "Board Policy A-87, Letters Requesting an Exception"
+    }
+   ],
+   "limits": [],
+   "approver": {
+    "text": "The chief administrative officer approves.",
+    "quote": "Contracts between $50,000",
+    "cite": "Board Policy A-87, Threshold Amounts for Approving Exceptions"
+   },
+   "papers": [],
+   "quote": "The competitive procurement requirements of this policy may not apply if, under the particular circumstances of the procurement, a single/sole source exception is warranted.",
+   "cite": "Board Policy A-87, Exceptions to Competitive Procurement Policy",
+   "source": {
+    "label": "County of San Diego Board Policy A-87, Competitive Procurement",
+    "url": "https://www.sandiegocounty.gov/content/dam/sdc/cob/docs/policy/A-87.doc",
+    "dated": "August 6, 2013, with a review date of December 31, 2020"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "sdc-r-sole-large",
+   "state": "CA",
+   "gov": "San Diego County",
+   "entity": null,
+   "use": "rule",
+   "path": "sole_source",
+   "name": "Only one supplier, over $100,000 a year, San Diego County",
+   "covers": "The county can buy from the only supplier, over $100,000 a year.",
+   "things": [],
+   "min": 100000.01,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "No other supplier would do.",
+     "quote": "Only one person, firm or manufacturer exists that can provide the needed item or services, and no equivalent person, firm or manufacturer is available",
+     "cite": "Board Policy A-87, Sole Source"
+    },
+    {
+     "text": "Show that the price is fair.",
+     "quote": "Determination of Fair and Reasonable Price.",
+     "cite": "Board Policy A-87, Letters Requesting an Exception"
+    }
+   ],
+   "limits": [],
+   "approver": {
+    "text": "The Board of Supervisors approves.",
+    "quote": "Contracts over $100,000",
+    "cite": "Board Policy A-87, Threshold Amounts for Approving Exceptions"
+   },
+   "papers": [],
+   "quote": "The competitive procurement requirements of this policy may not apply if, under the particular circumstances of the procurement, a single/sole source exception is warranted.",
+   "cite": "Board Policy A-87, Exceptions to Competitive Procurement Policy",
+   "source": {
+    "label": "County of San Diego Board Policy A-87, Competitive Procurement",
+    "url": "https://www.sandiegocounty.gov/content/dam/sdc/cob/docs/policy/A-87.doc",
+    "dated": "August 6, 2013, with a review date of December 31, 2020"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "sdc-r-emergency",
+   "state": "CA",
+   "gov": "San Diego County",
+   "entity": null,
+   "use": "rule",
+   "path": "emergency",
+   "name": "Emergencies, San Diego County",
+   "covers": "In an emergency, the county can go to one supplier above $100,000 without the Board’s vote.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "There isn’t time to call a special meeting of the Board.",
+     "quote": "it is not possible or practical to convene a Special Meeting of the Board of Supervisors.",
+     "cite": "Board Policy A-87, Public Exigency"
+    }
+   ],
+   "limits": [],
+   "approver": {
+    "text": "The chief administrative officer approves.",
+    "quote": "the Chief Administrative Officer may approve Sole Source Procurements above the $100,000 threshold",
+    "cite": "Board Policy A-87, Threshold Amounts for Approving Exceptions"
+   },
+   "papers": [],
+   "quote": "An emergency situation when the health and safety of the public or persons in the custody or care of the County are at risk if immediate measures are not taken to resolve the problem situation",
+   "cite": "Board Policy A-87, Public Exigency",
+   "source": {
+    "label": "County of San Diego Board Policy A-87, Competitive Procurement",
+    "url": "https://www.sandiegocounty.gov/content/dam/sdc/cob/docs/policy/A-87.doc",
+    "dated": "August 6, 2013, with a review date of December 31, 2020"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "rvs-r-sole",
+   "state": "CA",
+   "gov": "City of Riverside",
+   "entity": null,
+   "use": "rule",
+   "path": "sole_source",
+   "name": "Only one supplier, Riverside",
+   "covers": "Riverside can buy from a sole source without competition.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "The purchasing manager is satisfied with the price and terms.",
+     "quote": "satisfied that the best price, terms and conditions have been negotiated",
+     "cite": "Resolution 24101 § 602(c)"
+    }
+   ],
+   "limits": [
+    {
+     "text": "A grant’s stricter rules come first.",
+     "quote": "the procedures necessary for the receipt of the grant funding shall be followed.",
+     "cite": "Resolution 24101 § 603"
+    }
+   ],
+   "approver": {
+    "text": "The purchasing manager agrees.",
+    "quote": "the Manager is satisfied",
+    "cite": "Resolution 24101 § 602(c)"
+   },
+   "papers": [],
+   "quote": "When the Procurement can only be obtained from a sole source and the Manager is satisfied that the best price, terms and conditions have been negotiated;",
+   "cite": "Resolution 24101 § 602(c)",
+   "source": {
+    "label": "City of Riverside Resolution 24101, Purchasing Resolution",
+    "url": "https://www.RiversideCa.gov/finance/investor/pdf/otherreports/Purchasing%20Resolution%2024101%20Searchable%20(1).pdf",
+    "dated": "March 19, 2024"
+   },
+   "how": "official",
+   "asks": "Is there only one source for this?"
+  },
+  {
+   "id": "rvs-r-emergency",
+   "state": "CA",
+   "gov": "City of Riverside",
+   "entity": null,
+   "use": "rule",
+   "path": "emergency",
+   "name": "Emergencies, Riverside",
+   "covers": "Riverside can buy without competition in an emergency.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "File a purchase requisition by the next business day.",
+     "quote": "no later than the following business day",
+     "cite": "Resolution 24101 § 302(a)"
+    }
+   ],
+   "limits": [
+    {
+     "text": "Building work over $50,000 needs five votes of the city council.",
+     "quote": "shall be authorized by resolution passed by at least five affirmative votes of the City Council",
+     "cite": "Resolution 24101 § 302(d)"
+    },
+    {
+     "text": "The council approves or ratifies anything past the city manager’s limit.",
+     "quote": "Items exceeding the authorization in section 203 require City Council approval or ratification.",
+     "cite": "Resolution 24101 § 302(a)"
+    }
+   ],
+   "approver": {
+    "text": "The purchasing manager authorizes it. After hours, the department head decides.",
+    "quote": "the Manager shall authorize the Procurement",
+    "cite": "Resolution 24101 § 302(a)"
+   },
+   "papers": [],
+   "quote": "A breakdown in machinery, facilities or essential services which requires the immediate Procurement of Goods, Services or Construction to protect the public health, welfare, safety, property, or personal/confidential information;",
+   "cite": "Resolution 24101 § 301(c)",
+   "source": {
+    "label": "City of Riverside Resolution 24101, Purchasing Resolution",
+    "url": "https://www.RiversideCa.gov/finance/investor/pdf/otherreports/Purchasing%20Resolution%2024101%20Searchable%20(1).pdf",
+    "dated": "March 19, 2024"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "rvs-r-software",
+   "state": "CA",
+   "gov": "City of Riverside",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Software and license renewals, Riverside",
+   "covers": "Riverside can renew software maintenance and licenses without competition.",
+   "things": [
+    "software renewal",
+    "software license renewal",
+    "software maintenance"
+   ],
+   "min": null,
+   "max": null,
+   "only": "Only renewing or maintaining software",
+   "conditions": [
+    {
+     "text": "The purchasing manager is satisfied with the price and terms.",
+     "quote": "where the Manager is satisfied that the best price, terms and condition for the Procurement thereof have been negotiated.",
+     "cite": "Resolution 24101 § 403"
+    }
+   ],
+   "limits": [
+    {
+     "text": "A grant’s stricter rules come first.",
+     "quote": "the procedures necessary for the receipt of the grant funding shall be followed.",
+     "cite": "Resolution 24101 § 603"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "Competitive Procurement shall not be required for Information Technology software maintenance and license renewals; training; advertising; or professional recruitment services",
+   "cite": "Resolution 24101 § 403",
+   "source": {
+    "label": "City of Riverside Resolution 24101, Purchasing Resolution",
+    "url": "https://www.RiversideCa.gov/finance/investor/pdf/otherreports/Purchasing%20Resolution%2024101%20Searchable%20(1).pdf",
+    "dated": "March 19, 2024"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "rvs-r-training",
+   "state": "CA",
+   "gov": "City of Riverside",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Training, advertising and recruiters, Riverside",
+   "covers": "Riverside can buy training, advertising and professional recruiting without competition.",
+   "things": [
+    "training course",
+    "advertising",
+    "recruitment services"
+   ],
+   "min": null,
+   "max": null,
+   "only": "Only training, advertising and professional recruiting",
+   "conditions": [
+    {
+     "text": "The purchasing manager is satisfied with the price and terms.",
+     "quote": "where the Manager is satisfied that the best price, terms and condition for the Procurement thereof have been negotiated.",
+     "cite": "Resolution 24101 § 403"
+    }
+   ],
+   "limits": [
+    {
+     "text": "A grant’s stricter rules come first.",
+     "quote": "the procedures necessary for the receipt of the grant funding shall be followed.",
+     "cite": "Resolution 24101 § 603"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "Competitive Procurement shall not be required for Information Technology software maintenance and license renewals; training; advertising; or professional recruitment services",
+   "cite": "Resolution 24101 § 403",
+   "source": {
+    "label": "City of Riverside Resolution 24101, Purchasing Resolution",
+    "url": "https://www.RiversideCa.gov/finance/investor/pdf/otherreports/Purchasing%20Resolution%2024101%20Searchable%20(1).pdf",
+    "dated": "March 19, 2024"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "rvs-r-parts",
+   "state": "CA",
+   "gov": "City of Riverside",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Fleet parts, Riverside",
+   "covers": "Riverside can buy replacement parts for its vehicles and aircraft without competition.",
+   "things": [
+    "vehicle parts",
+    "auto parts"
+   ],
+   "min": null,
+   "max": null,
+   "only": "Only replacement parts for the city’s fleet",
+   "conditions": [],
+   "limits": [
+    {
+     "text": "A grant’s stricter rules come first.",
+     "quote": "the procedures necessary for the receipt of the grant funding shall be followed.",
+     "cite": "Resolution 24101 § 603"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "When the Procurement consists of replacement parts for the City’s vehicles and aviation units, and other motorized Fleet related equipment;",
+   "cite": "Resolution 24101 § 602(e)",
+   "source": {
+    "label": "City of Riverside Resolution 24101, Purchasing Resolution",
+    "url": "https://www.RiversideCa.gov/finance/investor/pdf/otherreports/Purchasing%20Resolution%2024101%20Searchable%20(1).pdf",
+    "dated": "March 19, 2024"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "rvs-r-public",
+   "state": "CA",
+   "gov": "City of Riverside",
+   "entity": null,
+   "use": "rule",
+   "path": "state",
+   "name": "Government price contracts, Riverside",
+   "covers": "Riverside can buy from federal, state and other public contracts without its own competition.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "A grant’s stricter rules come first.",
+     "quote": "the procedures necessary for the receipt of the grant funding shall be followed.",
+     "cite": "Resolution 24101 § 603"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "When Cooperative Purchasing is available and undertaken or when Goods can be obtained through Federal, State and/or other public entity pricing contracts or price agreements;",
+   "cite": "Resolution 24101 § 602(f)",
+   "source": {
+    "label": "City of Riverside Resolution 24101, Purchasing Resolution",
+    "url": "https://www.RiversideCa.gov/finance/investor/pdf/otherreports/Purchasing%20Resolution%2024101%20Searchable%20(1).pdf",
+    "dated": "March 19, 2024"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "rvs-r-governments",
+   "state": "CA",
+   "gov": "City of Riverside",
+   "entity": null,
+   "use": "rule",
+   "path": "interlocal",
+   "name": "Other governments, Riverside",
+   "covers": "Riverside can buy from another public body without competition.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": "Only what another public body itself sells",
+   "conditions": [],
+   "limits": [
+    {
+     "text": "A grant’s stricter rules come first.",
+     "quote": "the procedures necessary for the receipt of the grant funding shall be followed.",
+     "cite": "Resolution 24101 § 603"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "Where payment for Goods is to be made to a Federal, State, and/or other public entity;",
+   "cite": "Resolution 24101 § 602(g)",
+   "source": {
+    "label": "City of Riverside Resolution 24101, Purchasing Resolution",
+    "url": "https://www.RiversideCa.gov/finance/investor/pdf/otherreports/Purchasing%20Resolution%2024101%20Searchable%20(1).pdf",
+    "dated": "March 19, 2024"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "rvs-r-library",
+   "state": "CA",
+   "gov": "City of Riverside",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Library books, Riverside",
+   "covers": "The library can buy books, journals and maps with quotes or by negotiation at any amount.",
+   "things": [
+    "library books",
+    "books",
+    "journal subscription",
+    "maps"
+   ],
+   "min": null,
+   "max": null,
+   "only": "Only the library’s books, journals, maps and similar supplies",
+   "conditions": [],
+   "limits": [
+    {
+     "text": "A grant’s stricter rules come first.",
+     "quote": "the procedures necessary for the receipt of the grant funding shall be followed.",
+     "cite": "Resolution 24101 § 603"
+    }
+   ],
+   "approver": {
+    "text": "The purchasing manager agrees that it saves the city money.",
+    "quote": "If it appears to the Manager to be in the best interest of overall economy and",
+    "cite": "Resolution 24101 § 405"
+   },
+   "papers": [],
+   "quote": "regardless of their estimated Procurement expenditure",
+   "cite": "Resolution 24101 § 405",
+   "source": {
+    "label": "City of Riverside Resolution 24101, Purchasing Resolution",
+    "url": "https://www.RiversideCa.gov/finance/investor/pdf/otherreports/Purchasing%20Resolution%2024101%20Searchable%20(1).pdf",
+    "dated": "March 19, 2024"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "rvs-r-art",
+   "state": "CA",
+   "gov": "City of Riverside",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Public art and museum artifacts, Riverside",
+   "covers": "Riverside can buy public art and museum artifacts without competition.",
+   "things": [
+    "public art",
+    "artwork"
+   ],
+   "min": null,
+   "max": null,
+   "only": "Only public art and museum artifacts",
+   "conditions": [],
+   "limits": [
+    {
+     "text": "A grant’s stricter rules come first.",
+     "quote": "the procedures necessary for the receipt of the grant funding shall be followed.",
+     "cite": "Resolution 24101 § 603"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "When the Procurement is for public art or Museum artifacts;",
+   "cite": "Resolution 24101 § 602(n)",
+   "source": {
+    "label": "City of Riverside Resolution 24101, Purchasing Resolution",
+    "url": "https://www.RiversideCa.gov/finance/investor/pdf/otherreports/Purchasing%20Resolution%2024101%20Searchable%20(1).pdf",
+    "dated": "March 19, 2024"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "rvs-r-lawyers",
+   "state": "CA",
+   "gov": "City of Riverside",
+   "entity": null,
+   "use": "rule",
+   "path": "professional",
+   "name": "Lawyers, Riverside",
+   "covers": "Riverside can hire outside lawyers without competition.",
+   "things": [
+    "attorney",
+    "legal services"
+   ],
+   "min": null,
+   "max": null,
+   "only": "Only outside legal counsel and services",
+   "conditions": [],
+   "limits": [
+    {
+     "text": "A grant’s stricter rules come first.",
+     "quote": "the procedures necessary for the receipt of the grant funding shall be followed.",
+     "cite": "Resolution 24101 § 603"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "When the Procurement is for the retention of outside legal counsel and services;",
+   "cite": "Resolution 24101 § 702(p)",
+   "source": {
+    "label": "City of Riverside Resolution 24101, Purchasing Resolution",
+    "url": "https://www.RiversideCa.gov/finance/investor/pdf/otherreports/Purchasing%20Resolution%2024101%20Searchable%20(1).pdf",
+    "dated": "March 19, 2024"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "rvs-r-litigation",
+   "state": "CA",
+   "gov": "City of Riverside",
+   "entity": null,
+   "use": "rule",
+   "path": "professional",
+   "name": "Court and claims services, Riverside",
+   "covers": "Riverside can hire expert witnesses, mediators and court reporters without competition.",
+   "things": [
+    "expert witness",
+    "mediator",
+    "court reporter"
+   ],
+   "min": null,
+   "max": null,
+   "only": "Only services for litigation and claims",
+   "conditions": [],
+   "limits": [
+    {
+     "text": "A grant’s stricter rules come first.",
+     "quote": "the procedures necessary for the receipt of the grant funding shall be followed.",
+     "cite": "Resolution 24101 § 603"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "including but not limited to expert witnesses, arbitrators, mediators, court transcripts, court reporters, process servers, private investigators, court filing and messenger services, and other legal support services;",
+   "cite": "Resolution 24101 § 702(q)",
+   "source": {
+    "label": "City of Riverside Resolution 24101, Purchasing Resolution",
+    "url": "https://www.RiversideCa.gov/finance/investor/pdf/otherreports/Purchasing%20Resolution%2024101%20Searchable%20(1).pdf",
+    "dated": "March 19, 2024"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "rvs-r-instructors",
+   "state": "CA",
+   "gov": "City of Riverside",
+   "entity": null,
+   "use": "rule",
+   "path": "professional",
+   "name": "Class instructors and performers, Riverside",
+   "covers": "Riverside can hire instructors and performers without competition.",
+   "things": [
+    "class instructor",
+    "performer"
+   ],
+   "min": null,
+   "max": null,
+   "only": "Only special instructors and performers",
+   "conditions": [],
+   "limits": [
+    {
+     "text": "A grant’s stricter rules come first.",
+     "quote": "the procedures necessary for the receipt of the grant funding shall be followed.",
+     "cite": "Resolution 24101 § 603"
+    }
+   ],
+   "approver": {
+    "text": "The purchasing manager approves.",
+    "quote": "When approved by the Manager and the Procurement is for the hiring of special",
+    "cite": "Resolution 24101 § 702(s)"
+   },
+   "papers": [],
+   "quote": "special instructors/performers, including but not limited to classes offered by the Library, Museum, or Park, Recreation, and Community Services departments.",
+   "cite": "Resolution 24101 § 702(s)",
+   "source": {
+    "label": "City of Riverside Resolution 24101, Purchasing Resolution",
+    "url": "https://www.RiversideCa.gov/finance/investor/pdf/otherreports/Purchasing%20Resolution%2024101%20Searchable%20(1).pdf",
+    "dated": "March 19, 2024"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "rvs-r-professional",
+   "state": "CA",
+   "gov": "City of Riverside",
+   "entity": null,
+   "use": "rule",
+   "path": "special",
+   "name": "Professional services under $50,000, Riverside",
+   "covers": "The city manager can waive competition for professional services under $50,000.",
+   "things": [
+    "consultant"
+   ],
+   "min": null,
+   "max": 49999.99,
+   "only": "Only professional services, with a written waiver",
+   "conditions": [],
+   "limits": [
+    {
+     "text": "A grant’s stricter rules come first.",
+     "quote": "the procedures necessary for the receipt of the grant funding shall be followed.",
+     "cite": "Resolution 24101 § 603"
+    }
+   ],
+   "approver": {
+    "text": "The city manager approves in writing.",
+    "quote": "waived with the written approval of the City Manager",
+    "cite": "Resolution 24101 § 702(v)"
+   },
+   "papers": [],
+   "quote": "When the Competitive Procurement of less than $50,000 for Professional Services is waived with the written approval of the City Manager;",
+   "cite": "Resolution 24101 § 702(v)",
+   "source": {
+    "label": "City of Riverside Resolution 24101, Purchasing Resolution",
+    "url": "https://www.RiversideCa.gov/finance/investor/pdf/otherreports/Purchasing%20Resolution%2024101%20Searchable%20(1).pdf",
+    "dated": "March 19, 2024"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "rvs-r-waiver",
+   "state": "CA",
+   "gov": "City of Riverside",
+   "entity": null,
+   "use": "rule",
+   "path": "special",
+   "name": "The city council’s waiver, Riverside",
+   "covers": "The city council can waive formal bids when that is best for the city.",
+   "things": [],
+   "min": 50000.01,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "The purchasing manager agrees first.",
+     "quote": "Reviews and concurs with request for bid waiver",
+     "cite": "Administrative Manual 07.016, step 2"
+    }
+   ],
+   "limits": [
+    {
+     "text": "Not for public works that state law covers.",
+     "quote": "Except for Public Works projects covered by State law",
+     "cite": "Administrative Manual 07.016"
+    }
+   ],
+   "approver": {
+    "text": "The city council decides.",
+    "quote": "Determines whether or not to waive formal competitive bidding",
+    "cite": "Administrative Manual 07.016, step 4"
+   },
+   "papers": [],
+   "quote": "the City Council may waive the formal competitive bidding procedures when, in its opinion, it is in the best interest of the City to do so.",
+   "cite": "Administrative Manual 07.016",
+   "source": {
+    "label": "City of Riverside Administrative Manual 07.016, Waiver of Formal Competitive Bids",
+    "url": "https://RiversideCA.gov/sites/default/files/Internal_Audit/admin-manual/2023/07.016.00.pdf",
+    "dated": "December 2022"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "sdg-r-sole",
+   "state": "CA",
+   "gov": "City of San Diego",
+   "entity": null,
+   "use": "rule",
+   "path": "sole_source",
+   "name": "Sole source, City of San Diego",
+   "covers": "San Diego can award without competition when a competition wouldn’t help.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Write down why asking for bids would be undesirable, impractical or impossible.",
+     "quote": "why soliciting bids or proposals would therefore be undesirable, impractical, or impossible.",
+     "cite": "Municipal Code § 22.3016(a)"
+    }
+   ],
+   "limits": [],
+   "approver": {
+    "text": "The city manager or purchasing agent certifies it, or someone they delegate.",
+    "quote": "the City Manager or the Purchasing Agent shall certify",
+    "cite": "Municipal Code § 22.3016(a)"
+   },
+   "papers": [],
+   "quote": "shall certify that the award of a sole source contract is necessary by memorializing in writing why strict compliance with a competitive process would be unavailing or would not produce an advantage",
+   "cite": "Municipal Code § 22.3016(a)",
+   "source": {
+    "label": "San Diego Municipal Code chapter 2, article 2, division 30",
+    "url": "https://docs.sandiego.gov/municode/MuniCodeChapter02/Ch02Art02Division30.pdf",
+    "dated": "August 2026"
+   },
+   "how": "official",
+   "asks": "Would a competition produce no advantage?"
+  },
+  {
+   "id": "oak-r-waiver",
+   "state": "CA",
+   "gov": "City of Oakland",
+   "entity": null,
+   "use": "rule",
+   "path": "special",
+   "name": "Professional services up to $50,000, Oakland",
+   "covers": "Oakland’s city administrator can waive competition for professional services up to $50,000.",
+   "things": [
+    "consultant"
+   ],
+   "min": null,
+   "max": 50000,
+   "only": "Only professional services, with a waiver",
+   "conditions": [
+    {
+     "text": "Skipping competition is best for the city.",
+     "quote": "upon a determination that it is in the City’s best interests to waive competition.",
+     "cite": "City Administrator’s Contract Authority Checklist, OMC 2.04.020.A"
+    }
+   ],
+   "limits": [],
+   "approver": {
+    "text": "The city administrator decides.",
+    "quote": "The City Administrator may waive the competitive process",
+    "cite": "City Administrator’s Contract Authority Checklist, OMC 2.04.020.A"
+   },
+   "papers": [],
+   "quote": "The City Administrator may waive the competitive process for professional services contracts up to $50,000",
+   "cite": "City Administrator’s Contract Authority Checklist, OMC 2.04.020.A",
+   "source": {
+    "label": "City of Oakland, City Administrator’s Contract Authority Checklist",
+    "url": "https://oaklandca.prelive.opencities.com/files/assets/city/v/1/workplace-employment-standards/documents/contract-compliance/city-administrator-contract-authority-oca-new_2023-03-16-183320_lvys.pdf",
+    "dated": "January 2023"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "mts-r-sole",
+   "state": "CA",
+   "gov": "San Diego Metropolitan Transit System",
+   "entity": null,
+   "use": "rule",
+   "path": "sole_source",
+   "name": "Only one supplier, San Diego MTS",
+   "covers": "MTS can go to one supplier when circumstances such as patents call for it.",
+   "things": [],
+   "min": 5000.01,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Get one quote from that supplier.",
+     "quote": "One (1) quote",
+     "cite": "Procurement Overview, Methods of Solicitation"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Permits noncompetitive proposals when circumstances warrant a sole source",
+   "cite": "Procurement Overview, Methods of Solicitation",
+   "source": {
+    "label": "San Diego Metropolitan Transit System, Procurement Overview",
+    "url": "https://www.sdmts.com/sites/default/files/attachments/mts-procurement-overview.pdf",
+    "dated": "2025"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "sbc-r-works",
+   "state": "CA",
+   "gov": "San Bernardino County",
+   "entity": null,
+   "use": "rule",
+   "path": "emergency",
+   "name": "Emergency building work, San Bernardino County",
+   "covers": "The county can start emergency construction without bids.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": "Only construction and other public work",
+   "conditions": [
+    {
+     "text": "Over $45,000, the board makes an emergency finding, or the work is bid.",
+     "quote": "If the total damage exceeds $45,000 then it is subject to competitive bidding unless exempted from a process under an approved emergency finding by the Board.",
+     "cite": "Standard Practice 11-04 SP4, 5(a)"
+    },
+    {
+     "text": "The board renews the emergency at every regular meeting.",
+     "quote": "to continue the emergency until all remediation and repairs are complete.",
+     "cite": "Standard Practice 11-04 SP4, 5(c)"
+    }
+   ],
+   "limits": [],
+   "approver": {
+    "text": "The chief executive tells the Board of Supervisors, which makes the finding.",
+    "quote": "The Chief Executive Officer or designee will inform the Board of Supervisors",
+    "cite": "Standard Practice 11-04 SP4, 4"
+   },
+   "papers": [],
+   "quote": "an unexpected occurrence that poses a clear and imminent danger, requiring immediate action to prevent or mitigate the loss or impairment of life, health, property, or essential public services.",
+   "cite": "Standard Practice 11-04 SP4, Definitions",
+   "source": {
+    "label": "San Bernardino County Standard Practice 11-04 SP4",
+    "url": "https://wp.sbcounty.gov/purchasing/wp-content/uploads/sites/3/2017/04/11-04SP4-Remediated_01142026.pdf",
+    "dated": "February 14, 2017"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
    "id": "den-g-pcard",
    "state": "CO",
    "gov": "City and County of Denver",
@@ -43212,6 +44480,173 @@
    "asks": null
   },
   {
+   "id": "nps-r-state",
+   "state": "LA",
+   "gov": "Orleans Parish School Board",
+   "entity": null,
+   "use": "rule",
+   "path": "state",
+   "name": "Louisiana state contracts, Orleans Parish schools",
+   "covers": "The district can buy from a Louisiana state contract without its own bids.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": "Only equipment, materials and supplies",
+   "conditions": [],
+   "limits": [
+    {
+     "text": "With federal money, the strictest of the federal, state and local steps applies.",
+     "quote": "shall employ the most restrictive of the procurement procedures",
+     "cite": "Policy DJE, Use of Federal Funds"
+    }
+   ],
+   "approver": {
+    "text": "The superintendent or a designee approves.",
+    "quote": "the Superintendent and/or his/her designee may approve the purchase",
+    "cite": "Policy DJE, Use of State Contract"
+   },
+   "papers": [],
+   "quote": "If equipment, materials or supplies are available from a State of Louisiana Contract, the Superintendent and/or his/her designee may approve the purchase without using one of the purchasing procedures outlined in statutory provisions, if advantageous to the School Board.",
+   "cite": "Policy DJE, Use of State Contract",
+   "source": {
+    "label": "Orleans Parish School Board Policy DJE, Purchasing",
+    "url": "https://nolapublicschools.com/CAPS/Policies/DJE_-_Purchasing_(Amended_11_17_22).htm",
+    "dated": "November 17, 2022"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "nps-r-piggyback",
+   "state": "LA",
+   "gov": "Orleans Parish School Board",
+   "entity": null,
+   "use": "rule",
+   "path": "piggyback",
+   "name": "Another local government’s contract, Orleans Parish schools",
+   "covers": "The district can buy materials and supplies on another Louisiana local government’s contract.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": "Only materials and supplies, under La. R.S. 33:1321-1337 or 38:321.1",
+   "conditions": [],
+   "limits": [
+    {
+     "text": "With federal money, the strictest of the federal, state and local steps applies.",
+     "quote": "shall employ the most restrictive of the procurement procedures",
+     "cite": "Policy DJE, Use of Federal Funds"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "The School Board may also piggyback, or purchase materials and supplies on valid contracts of other political subdivisions",
+   "cite": "Policy DJE, Piggyback Purchasing",
+   "source": {
+    "label": "Orleans Parish School Board Policy DJE, Purchasing",
+    "url": "https://nolapublicschools.com/CAPS/Policies/DJE_-_Purchasing_(Amended_11_17_22).htm",
+    "dated": "November 17, 2022"
+   },
+   "how": "official",
+   "asks": "Is the contract still valid, and does the state law cited cover it?"
+  },
+  {
+   "id": "nps-r-coop",
+   "state": "LA",
+   "gov": "Orleans Parish School Board",
+   "entity": null,
+   "use": "rule",
+   "path": "coop",
+   "name": "School buying groups, Orleans Parish schools",
+   "covers": "The district can buy through a qualified group purchasing organization with no further bid.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": "Only materials, equipment and supplies, with their installation",
+   "conditions": [
+    {
+     "text": "Two or more public school districts belong to the group.",
+     "quote": "of which two (2) or more public school districts are members",
+     "cite": "Policy DJE, Qualified Group Purchasing Organizations"
+    },
+    {
+     "text": "Its price beats the state contract, or the state has none for the item.",
+     "quote": "if the price is less than that for the same or substantially similar materials, equipment, or supplies on the state contract or bid list",
+     "cite": "Policy DJE, Qualified Group Purchasing Organizations"
+    },
+    {
+     "text": "The group’s price list holds for at least three months.",
+     "quote": "not less than three (3) months",
+     "cite": "Policy DJE, Qualified Group Purchasing Organizations"
+    }
+   ],
+   "limits": [
+    {
+     "text": "With federal money, the strictest of the federal, state and local steps applies.",
+     "quote": "shall employ the most restrictive of the procurement procedures",
+     "cite": "Policy DJE, Use of Federal Funds"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "The School Board may purchase materials, equipment, or supplies directly from or through a qualified group purchasing organization",
+   "cite": "Policy DJE, Qualified Group Purchasing Organizations",
+   "source": {
+    "label": "Orleans Parish School Board Policy DJE, Purchasing",
+    "url": "https://nolapublicschools.com/CAPS/Policies/DJE_-_Purchasing_(Amended_11_17_22).htm",
+    "dated": "November 17, 2022"
+   },
+   "how": "official",
+   "asks": "Is the group’s price lower than the state contract’s?"
+  },
+  {
+   "id": "nps-r-sole",
+   "state": "LA",
+   "gov": "Orleans Parish School Board",
+   "entity": null,
+   "use": "rule",
+   "path": "sole_source",
+   "name": "Only one supplier, Orleans Parish schools",
+   "covers": "The district can buy supplies, services or major repairs without competition when there is one source.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Keep a record of the reason and the choice of contractor.",
+     "quote": "making a written determination stating the basis for the sole source procurement and for the selection of a particular contractor.",
+     "cite": "Policy DJE, Sole Source Purchasing"
+    }
+   ],
+   "limits": [
+    {
+     "text": "A particular service doesn’t qualify if more than one company could bid.",
+     "quote": "A requirement for a particular service does not justify a sole source procurement if there is more than one potential bidder or offeror for the service.",
+     "cite": "Policy DJE, Sole Source Purchasing"
+    },
+    {
+     "text": "With federal money, the strictest of the federal, state and local steps applies.",
+     "quote": "shall employ the most restrictive of the procurement procedures",
+     "cite": "Policy DJE, Use of Federal Funds"
+    }
+   ],
+   "approver": {
+    "text": "The superintendent or a designated employee decides, in writing.",
+    "quote": "the Superintendent or designated employee has determined, in writing",
+    "cite": "Policy DJE, Sole Source Purchasing"
+   },
+   "papers": [],
+   "quote": "The School Board may award a contract for the purchase of supplies, services, or major repairs without competition when the Superintendent or designated employee has determined, in writing, that there is only one source",
+   "cite": "Policy DJE, Sole Source Purchasing",
+   "source": {
+    "label": "Orleans Parish School Board Policy DJE, Purchasing",
+    "url": "https://nolapublicschools.com/CAPS/Policies/DJE_-_Purchasing_(Amended_11_17_22).htm",
+    "dated": "November 17, 2022"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
    "id": "ma-small-1",
    "state": "MA",
    "gov": null,
@@ -45906,6 +47341,397 @@
     "url": "https://procurement.maryland.gov/wp-content/uploads/sites/12/2023/05/PP-Individual-Agency-Requests-for-ICPAs.v2-08.04.2023.pdf",
     "dated": "August 4, 2023"
    },
+   "asks": null
+  },
+  {
+   "id": "pgc-r-tiny",
+   "state": "MD",
+   "gov": "Prince George's County",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Purchases up to $2,500, Prince George's County",
+   "covers": "The county’s bidding rules don’t apply up to $2,500.",
+   "things": [],
+   "min": null,
+   "max": 2500,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Purchases that do not exceed two thousand five hundred dollars ($2500).",
+   "cite": "County Code § 10A-108(a)(16)",
+   "source": {
+    "label": "Prince George's County Bill CB-060-2024",
+    "url": "https://mgaleg.maryland.gov/pubs/LegisLegal/County-Legislation/2025-Prince-Georges-County-CB-060-2024.pdf",
+    "dated": "December 18, 2024"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "pgc-r-governments",
+   "state": "MD",
+   "gov": "Prince George's County",
+   "entity": null,
+   "use": "rule",
+   "path": "interlocal",
+   "name": "Other governments, Prince George's County",
+   "covers": "The county’s bidding rules don’t apply to what another government provides.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": "Only what another government itself provides",
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Services or goods that are to be provided by another government agency or",
+   "cite": "County Code § 10A-108(a)(17)",
+   "source": {
+    "label": "Prince George's County Bill CB-060-2024",
+    "url": "https://mgaleg.maryland.gov/pubs/LegisLegal/County-Legislation/2025-Prince-Georges-County-CB-060-2024.pdf",
+    "dated": "December 18, 2024"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "pgc-r-sole",
+   "state": "MD",
+   "gov": "Prince George's County",
+   "entity": null,
+   "use": "rule",
+   "path": "sole_source",
+   "name": "Only one supplier, Prince George's County",
+   "covers": "The county can negotiate with one supplier when only one source is available or practical.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Only one product or service meets the need, or a similar reason in the code.",
+     "quote": "When only one product or service will meet the technical and performance",
+     "cite": "County Code § 10A-114(a)(1)(F)"
+    },
+    {
+     "text": "Certified small businesses based in the county get at least 40%, unless that is waived.",
+     "quote": "forty percent (40%) certified County-based small business",
+     "cite": "County Code § 10A-114(c)"
+    }
+   ],
+   "limits": [],
+   "approver": {
+    "text": "The purchasing agent awards it.",
+    "quote": "the Purchasing Agent is authorized to award a contract by",
+    "cite": "County Code § 10A-114(a)(1)"
+   },
+   "papers": [],
+   "quote": "source for the subject contract, the Purchasing Agent is authorized to award a contract by",
+   "cite": "County Code § 10A-114(a)(1)",
+   "source": {
+    "label": "Prince George's County Bill CB-13-2020",
+    "url": "https://mgaleg.maryland.gov/pubs/LegisLegal/County-Legislation/2021-Prince-Georges-County-CB-13-2020.pdf",
+    "dated": "July 14, 2020"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "pgc-r-emergency",
+   "state": "MD",
+   "gov": "Prince George's County",
+   "entity": null,
+   "use": "rule",
+   "path": "emergency",
+   "name": "Emergencies, Prince George's County",
+   "covers": "The county can award without competition in a temporary public emergency.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Tell the county executive and the council’s clerk.",
+     "quote": "notice to the County Executive and Clerk of the County Council",
+     "cite": "County Code § 10A-114(e)"
+    }
+   ],
+   "limits": [
+    {
+     "text": "One year at most, with no renewal.",
+     "quote": "that the duration of the contract does not exceed one year and is not eligible for renewal or",
+     "cite": "County Code § 10A-114(e)"
+    }
+   ],
+   "approver": {
+    "text": "The purchasing agent finds it necessary, in writing.",
+    "quote": "deemed necessary by the Purchasing Agent in writing",
+    "cite": "County Code § 10A-114(e)"
+   },
+   "papers": [],
+   "quote": "condition of limited duration that requires immediate action to protect public health, safety,",
+   "cite": "County Code § 10A-114(e)",
+   "source": {
+    "label": "Prince George's County Bill CB-13-2020",
+    "url": "https://mgaleg.maryland.gov/pubs/LegisLegal/County-Legislation/2021-Prince-Georges-County-CB-13-2020.pdf",
+    "dated": "July 14, 2020"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "fck-r-sole-small",
+   "state": "MD",
+   "gov": "Frederick County Public Schools",
+   "entity": null,
+   "use": "rule",
+   "path": "sole_source",
+   "name": "Only one supplier, under $50,000, Frederick County schools",
+   "covers": "The district can buy from the only source under $50,000 with the purchasing manager’s approval.",
+   "things": [],
+   "min": null,
+   "max": 49999.99,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Only one source has it, and the reason is in writing.",
+     "quote": "The determination and the basis for the determination shall be in writing.",
+     "cite": "Regulation 205-01 § D.4.c"
+    }
+   ],
+   "limits": [
+    {
+     "text": "With federal grants, the federal rules apply too.",
+     "quote": "Federal grant funded purchases that are sole source procurements shall follow the Uniform Guidance",
+     "cite": "Regulation 205-01 § D.4.c.6"
+    }
+   ],
+   "approver": {
+    "text": "The purchasing manager approves.",
+    "quote": "Less than $50,000",
+    "cite": "Regulation 205-01 § D.4.c.4"
+   },
+   "papers": [],
+   "quote": "Sole source procurement is not permissible unless a requirement is available from only one source.",
+   "cite": "Regulation 205-01 § D.4.c.2",
+   "source": {
+    "label": "Frederick County Public Schools Regulation 205-01, Purchasing",
+    "url": "https://apps.fcps.org/legal/documents/205-01",
+    "dated": null
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "fck-r-sole-large",
+   "state": "MD",
+   "gov": "Frederick County Public Schools",
+   "entity": null,
+   "use": "rule",
+   "path": "sole_source",
+   "name": "Only one supplier, over $50,000, Frederick County schools",
+   "covers": "The district can buy from the only source over $50,000 once its top officers approve.",
+   "things": [],
+   "min": 50000,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Only one source has it, and the reason is in writing.",
+     "quote": "The determination and the basis for the determination shall be in writing.",
+     "cite": "Regulation 205-01 § D.4.c"
+    },
+    {
+     "text": "The school board is told.",
+     "quote": "The Board shall be informed of single and sole source procurements exceeding $50,000",
+     "cite": "Regulation 205-01 § D.4.c.5"
+    }
+   ],
+   "limits": [
+    {
+     "text": "With federal grants, the federal rules apply too.",
+     "quote": "Federal grant funded purchases that are sole source procurements shall follow the Uniform Guidance",
+     "cite": "Regulation 205-01 § D.4.c.6"
+    }
+   ],
+   "approver": {
+    "text": "The purchasing manager, the associate superintendent of fiscal services and the superintendent approve.",
+    "quote": "Exceeding $50,000",
+    "cite": "Regulation 205-01 § D.4.c.4"
+   },
+   "papers": [],
+   "quote": "Sole source procurement is not permissible unless a requirement is available from only one source.",
+   "cite": "Regulation 205-01 § D.4.c.2",
+   "source": {
+    "label": "Frederick County Public Schools Regulation 205-01, Purchasing",
+    "url": "https://apps.fcps.org/legal/documents/205-01",
+    "dated": null
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "fck-r-emergency",
+   "state": "MD",
+   "gov": "Frederick County Public Schools",
+   "entity": null,
+   "use": "rule",
+   "path": "emergency",
+   "name": "Emergency repairs, Frederick County schools",
+   "covers": "The district can make emergency repairs from one source when time matters for safety.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": "Only emergency repairs",
+   "conditions": [
+    {
+     "text": "Ask for quotes if there is time.",
+     "quote": "If time permits, solicitation of competitive quotes will be obtained.",
+     "cite": "Regulation 205-01 § D.4.d"
+    },
+    {
+     "text": "Tell the board and superintendent if it passes $50,000.",
+     "quote": "the need for single source procurements over $50,000.",
+     "cite": "Regulation 205-01 § D.4.d"
+    }
+   ],
+   "limits": [],
+   "approver": {
+    "text": "The associate superintendent of fiscal services and the superintendent authorize it.",
+    "quote": "the Associate Superintendent of Fiscal Services and the Superintendent",
+    "cite": "Regulation 205-01 § D.4.d"
+   },
+   "papers": [],
+   "quote": "will be authorized to make single source procurements, when time is of the essence in securing the building, occupants or nearby residents.",
+   "cite": "Regulation 205-01 § D.4.d",
+   "source": {
+    "label": "Frederick County Public Schools Regulation 205-01, Purchasing",
+    "url": "https://apps.fcps.org/legal/documents/205-01",
+    "dated": null
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "fck-r-services",
+   "state": "MD",
+   "gov": "Frederick County Public Schools",
+   "entity": null,
+   "use": "rule",
+   "path": "professional",
+   "name": "Services for people in need, Frederick County schools",
+   "covers": "The district can negotiate for human, social and educational services given directly to people in need.",
+   "things": [
+    "educational services",
+    "social services"
+   ],
+   "min": null,
+   "max": null,
+   "only": "Only services given directly to minors, people with disabilities and others the rule lists",
+   "conditions": [
+    {
+     "text": "Publish a request for expressions of interest first.",
+     "quote": "A request for general expressions of interest shall be published in the same manner as required for an invitation for bids.",
+     "cite": "Regulation 205-01 § D.4.b"
+    }
+   ],
+   "limits": [],
+   "approver": {
+    "text": "The superintendent or a designee awards it.",
+    "quote": "Award may be made by the Superintendent, or designee",
+    "cite": "Regulation 205-01 § D.4.b"
+   },
+   "papers": [],
+   "quote": "A contract for human, social, or educational services to be provided directly to individuals with disabilities",
+   "cite": "Regulation 205-01 § D.4.b",
+   "source": {
+    "label": "Frederick County Public Schools Regulation 205-01, Purchasing",
+    "url": "https://apps.fcps.org/legal/documents/205-01",
+    "dated": null
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "fck-r-books",
+   "state": "MD",
+   "gov": "Frederick County Public Schools",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Books and teaching materials, Frederick County schools",
+   "covers": "The district can buy books and other materials of instruction without bids.",
+   "things": [
+    "textbooks",
+    "books",
+    "instructional materials"
+   ],
+   "min": null,
+   "max": null,
+   "only": "Only books and other materials of instruction",
+   "conditions": [],
+   "limits": [
+    {
+     "text": "The district can still ask for bids or quotes when that helps it.",
+     "quote": "Purchasing may solicit bids, or requests for quotes, when, and if, it is in the advantage for FCPS to do so",
+     "cite": "Regulation 205-01 § D.7.c"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "Exceptions to competitive procurement, by state definition, apply to the purchase of books and other materials of instruction",
+   "cite": "Regulation 205-01 § D.7.a",
+   "source": {
+    "label": "Frederick County Public Schools Regulation 205-01, Purchasing",
+    "url": "https://apps.fcps.org/legal/documents/205-01",
+    "dated": null
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "fck-r-software",
+   "state": "MD",
+   "gov": "Frederick County Public Schools",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Teaching software, Frederick County schools",
+   "covers": "The district can buy instructional software without bids.",
+   "things": [
+    "instructional software",
+    "educational software"
+   ],
+   "min": null,
+   "max": null,
+   "only": "Only software used with or instead of textbooks",
+   "conditions": [
+    {
+     "text": "It meets the accessibility standards for students with disabilities.",
+     "quote": "must be consistent with the federal Rehabilitation Act",
+     "cite": "Regulation 205-01 § D"
+    }
+   ],
+   "limits": [
+    {
+     "text": "Other software isn’t exempt.",
+     "quote": "Other forms of software will be evaluated for its competitiveness and procured accordingly.",
+     "cite": "Regulation 205-01 § D.7.b"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "FCPS interprets instructional software, when used in addition to, or in lieu of, textbooks or materials of instruction, to be exempt from competitive procurement.",
+   "cite": "Regulation 205-01 § D.7.b",
+   "source": {
+    "label": "Frederick County Public Schools Regulation 205-01, Purchasing",
+    "url": "https://apps.fcps.org/legal/documents/205-01",
+    "dated": null
+   },
+   "how": "official",
    "asks": null
   },
   {
@@ -64636,6 +66462,188 @@
    "asks": null
   },
   {
+   "id": "mtny-r-sole",
+   "state": "NY",
+   "gov": "Metropolitan Transportation Authority",
+   "entity": null,
+   "use": "rule",
+   "path": "sole_source",
+   "name": "Only one supplier, over $1 million, MTA",
+   "covers": "The MTA can buy over $1 million without bids when one responsible source has the item.",
+   "things": [],
+   "min": 1000000.01,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Post the plan to buy without bids on the website.",
+     "quote": "a notice of the Authority’s intent to purchase such item without competitive bidding shall be posted on the Authority’s website",
+     "cite": "General Contract Guidelines, art. III.B.2"
+    },
+    {
+     "text": "Advertise it too if there were no bids in the past 12 months.",
+     "quote": "if bids have not been solicited for such item within the preceding twelve months, a notice must be published",
+     "cite": "General Contract Guidelines, art. III.B.2"
+    }
+   ],
+   "limits": [],
+   "approver": {
+    "text": "Over $1 million, two thirds of the MTA board votes for it.",
+    "quote": "such resolution shall be approved by two-thirds of the members of the Board then in office.",
+    "cite": "General Contract Guidelines, art. III.B"
+   },
+   "papers": [],
+   "quote": "The item to be purchased is available only from a single responsible source",
+   "cite": "General Contract Guidelines, art. III.B.2",
+   "source": {
+    "label": "MTA All Agency General Contract Procurement Guidelines",
+    "url": "https://www.mta.info/document/50901",
+    "dated": "May 28, 2025"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "mtny-r-emergency",
+   "state": "NY",
+   "gov": "Metropolitan Transportation Authority",
+   "entity": null,
+   "use": "rule",
+   "path": "emergency",
+   "name": "Emergencies, MTA",
+   "covers": "The MTA can buy at once in an emergency or for a critical need.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Tell the board promptly and ask it to ratify the purchase.",
+     "quote": "a request for ratification by the Board.",
+     "cite": "General Contract Guidelines, art. III.B.1"
+    }
+   ],
+   "limits": [],
+   "approver": {
+    "text": "An authorized officer can act before the board does.",
+    "quote": "where an Authorized Officer must take appropriate action and cannot await action by the Board",
+    "cite": "General Contract Guidelines, art. III.B.1"
+   },
+   "papers": [],
+   "quote": "The existence of an emergency involving danger to life, safety or property, or a critical need or unforeseen circumstance which requires immediate action and cannot await competitive bidding",
+   "cite": "General Contract Guidelines, art. III.B.1",
+   "source": {
+    "label": "MTA All Agency General Contract Procurement Guidelines",
+    "url": "https://www.mta.info/document/50901",
+    "dated": "May 28, 2025"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "mtny-r-small-business",
+   "state": "NY",
+   "gov": "Metropolitan Transportation Authority",
+   "entity": null,
+   "use": "rule",
+   "path": "preference",
+   "name": "Small, minority, women and disabled veteran firms, up to $1.5 million, MTA",
+   "covers": "The MTA can buy goods up to $1.5 million from these certified firms without a formal competition.",
+   "things": [],
+   "min": null,
+   "max": 1500000,
+   "only": "Only a small business, or a certified minority, women-owned or disabled veteran firm",
+   "conditions": [],
+   "limits": [
+    {
+     "text": "Not with federal money.",
+     "quote": "that is not federally funded",
+     "cite": "General Contract Guidelines, art. VII.B"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "where the proposed award is to a SBC, MWBE or SDVOB.",
+   "cite": "General Contract Guidelines, art. VII.B",
+   "source": {
+    "label": "MTA All Agency General Contract Procurement Guidelines",
+    "url": "https://www.mta.info/document/50901",
+    "dated": "May 28, 2025"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "mtny-r-recycled",
+   "state": "NY",
+   "gov": "Metropolitan Transportation Authority",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Recycled and remanufactured goods, up to $1.5 million, MTA",
+   "covers": "The MTA can buy recycled or remanufactured goods up to $1.5 million without a formal competition.",
+   "things": [],
+   "min": null,
+   "max": 1500000,
+   "only": "Only recycled or remanufactured goods",
+   "conditions": [],
+   "limits": [
+    {
+     "text": "Not with federal money.",
+     "quote": "that is not federally funded",
+     "cite": "General Contract Guidelines, art. III.D"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "involves goods or technology that are recycled or remanufactured.",
+   "cite": "General Contract Guidelines, art. III.D",
+   "source": {
+    "label": "MTA All Agency General Contract Procurement Guidelines",
+    "url": "https://www.mta.info/document/50901",
+    "dated": "May 28, 2025"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "mtny-r-test",
+   "state": "NY",
+   "gov": "Metropolitan Transportation Authority",
+   "entity": null,
+   "use": "rule",
+   "path": "special",
+   "name": "Trying a new product, MTA",
+   "covers": "The MTA can buy a product over $1 million to test it without bids.",
+   "things": [],
+   "min": 1000000.01,
+   "max": null,
+   "only": "Only to test or evaluate a product, technology or new source",
+   "conditions": [
+    {
+     "text": "Wait 30 days after the board says bids are impractical.",
+     "quote": "Such a General Contract may not be awarded until at least thirty days after the date the Board has declared competitive bidding to be impractical or inappropriate.",
+     "cite": "General Contract Guidelines, art. III.B.4"
+    }
+   ],
+   "limits": [],
+   "approver": {
+    "text": "Over $1 million, two thirds of the MTA board votes for it.",
+    "quote": "such resolution shall be approved by two-thirds of the members of the Board then in office.",
+    "cite": "General Contract Guidelines, art. III.B"
+   },
+   "papers": [],
+   "quote": "experiment with or test it",
+   "cite": "General Contract Guidelines, art. III.B.4",
+   "source": {
+    "label": "MTA All Agency General Contract Procurement Guidelines",
+    "url": "https://www.mta.info/document/50901",
+    "dated": "May 28, 2025"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
    "id": "oh-county-small",
    "state": "OH",
    "gov": null,
@@ -68825,6 +70833,1048 @@
    "asks": null
   },
   {
+   "id": "tri-r-special",
+   "state": "OR",
+   "gov": "Tri-County Metropolitan Transportation District of Oregon",
+   "entity": null,
+   "use": "rule",
+   "path": "special",
+   "name": "A waiver under $250,000, TriMet",
+   "covers": "TriMet can skip bids for one contract, or one class of contracts, worth less than $250,000 over five years.",
+   "things": [],
+   "min": null,
+   "max": 249999.99,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "Federal money has its own rules.",
+     "quote": "TriMet shall comply with applicable federal statutes and regulations for contracts funded with federal funds",
+     "cite": "Rule IV.G"
+    }
+   ],
+   "approver": {
+    "text": "The general manager or a designee approves it.",
+    "quote": "The General Manager, or a designee, may approve a contract-specific or Class Special Procurement",
+    "cite": "Rule V.A.1"
+   },
+   "papers": [],
+   "quote": "may approve a contract-specific or Class Special Procurement if the resulting Contract(s) value is less than $250,000",
+   "cite": "Rule V.A.1",
+   "source": {
+    "label": "TriMet Contract Review Board Rules",
+    "url": "https://www.tri-met.org/meetings/board/pdfs/2025-04-23/Exhibit%20A%20to%20Resolution%2025-04-23.pdf",
+    "dated": "April 23, 2025"
+   },
+   "how": "official",
+   "asks": "Has the general manager approved a special procurement for this?"
+  },
+  {
+   "id": "tri-r-ads",
+   "state": "OR",
+   "gov": "Tri-County Metropolitan Transportation District of Oregon",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Advertising, TriMet",
+   "covers": "TriMet can buy advertising without bids.",
+   "things": [
+    "advertising",
+    "public notice"
+   ],
+   "min": null,
+   "max": null,
+   "only": "Only advertising",
+   "conditions": [],
+   "limits": [
+    {
+     "text": "Five years at most.",
+     "quote": "The term of such contracts shall not exceed five years.",
+     "cite": "Rule V.C"
+    },
+    {
+     "text": "Federal money has its own rules.",
+     "quote": "TriMet shall comply with applicable federal statutes and regulations for contracts funded with federal funds",
+     "cite": "Rule IV.G"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "TriMet is authorized to contract for advertising from newspapers, magazines and other related print media and from radio and television stations, social media and related media without a competitive solicitation.",
+   "cite": "Rule V.C",
+   "source": {
+    "label": "TriMet Contract Review Board Rules",
+    "url": "https://www.tri-met.org/meetings/board/pdfs/2025-04-23/Exhibit%20A%20to%20Resolution%2025-04-23.pdf",
+    "dated": "April 23, 2025"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "tri-r-periodicals",
+   "state": "OR",
+   "gov": "Tri-County Metropolitan Transportation District of Oregon",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Subscriptions and periodicals, TriMet",
+   "covers": "TriMet can buy journals, magazines and online publications without bids.",
+   "things": [
+    "periodicals",
+    "magazine subscription",
+    "journal subscription"
+   ],
+   "min": null,
+   "max": null,
+   "only": "Only periodicals and publications",
+   "conditions": [],
+   "limits": [
+    {
+     "text": "Five years at most.",
+     "quote": "The term of such subscriptions shall not exceed five years.",
+     "cite": "Rule V.F"
+    },
+    {
+     "text": "Federal money has its own rules.",
+     "quote": "TriMet shall comply with applicable federal statutes and regulations for contracts funded with federal funds",
+     "cite": "Rule IV.G"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "TriMet may purchase subscriptions for periodicals, including journals, magazines, streaming services, on-line publications and similar publications without competitive solicitation.",
+   "cite": "Rule V.F",
+   "source": {
+    "label": "TriMet Contract Review Board Rules",
+    "url": "https://www.tri-met.org/meetings/board/pdfs/2025-04-23/Exhibit%20A%20to%20Resolution%2025-04-23.pdf",
+    "dated": "April 23, 2025"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "tri-r-copyright",
+   "state": "OR",
+   "gov": "Tri-County Metropolitan Transportation District of Oregon",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Copyrighted materials, TriMet",
+   "covers": "TriMet can buy textbooks, reference works, media and software without bids when only one supplier has them.",
+   "things": [
+    "textbooks",
+    "workbooks",
+    "reference materials"
+   ],
+   "min": null,
+   "max": null,
+   "only": "Only copyrighted material that one supplier sells",
+   "conditions": [
+    {
+     "text": "Write in the file which rule allows it.",
+     "quote": "Staff shall state in the contract file the subsection of this Rule that authorizes the contract.",
+     "cite": "Rule V.G.2"
+    }
+   ],
+   "limits": [
+    {
+     "text": "Three years at most.",
+     "quote": "The term of such contracts shall not exceed three years.",
+     "cite": "Rule V.G.2"
+    },
+    {
+     "text": "Federal money has its own rules.",
+     "quote": "TriMet shall comply with applicable federal statutes and regulations for contracts funded with federal funds",
+     "cite": "Rule IV.G"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "TriMet may purchase copyrighted materials without competitive solicitation if there is only one supplier available for such Goods.",
+   "cite": "Rule V.G",
+   "source": {
+    "label": "TriMet Contract Review Board Rules",
+    "url": "https://www.tri-met.org/meetings/board/pdfs/2025-04-23/Exhibit%20A%20to%20Resolution%2025-04-23.pdf",
+    "dated": "April 23, 2025"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "tri-r-manufacturer",
+   "state": "OR",
+   "gov": "Tri-County Metropolitan Transportation District of Oregon",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Straight from the manufacturer, TriMet",
+   "covers": "TriMet can buy from the maker without bids when its price beats the distributors’.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": "Only goods bought from their manufacturer at less than the distributors charge",
+   "conditions": [
+    {
+     "text": "Put the price comparison in writing.",
+     "quote": "TriMet shall set forth in writing the findings supporting the determination of lowest cost",
+     "cite": "Rule V.H.2"
+    }
+   ],
+   "limits": [
+    {
+     "text": "Five years at most.",
+     "quote": "The term of such contracts shall not exceed five years.",
+     "cite": "Rule V.H.2"
+    },
+    {
+     "text": "Federal money has its own rules.",
+     "quote": "TriMet shall comply with applicable federal statutes and regulations for contracts funded with federal funds",
+     "cite": "Rule IV.G"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "TriMet may purchase Goods directly from the manufacturer without competitive solicitation if the price from the manufacturer is less than that offered by distributors.",
+   "cite": "Rule V.H",
+   "source": {
+    "label": "TriMet Contract Review Board Rules",
+    "url": "https://www.tri-met.org/meetings/board/pdfs/2025-04-23/Exhibit%20A%20to%20Resolution%2025-04-23.pdf",
+    "dated": "April 23, 2025"
+   },
+   "how": "official",
+   "asks": "Is the manufacturer’s price lower than the distributors’?"
+  },
+  {
+   "id": "tri-r-warranty",
+   "state": "OR",
+   "gov": "Tri-County Metropolitan Transportation District of Oregon",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Warranty service, TriMet",
+   "covers": "TriMet can hire the original supplier for service that keeps a warranty in force.",
+   "things": [
+    "warranty service",
+    "warranty repair"
+   ],
+   "min": null,
+   "max": null,
+   "only": "Only service by the original supplier that a warranty needs",
+   "conditions": [],
+   "limits": [
+    {
+     "text": "Federal money has its own rules.",
+     "quote": "TriMet shall comply with applicable federal statutes and regulations for contracts funded with federal funds",
+     "cite": "Rule IV.G"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "if such a contract is necessary to preserve a warranty.",
+   "cite": "Rule V.I",
+   "source": {
+    "label": "TriMet Contract Review Board Rules",
+    "url": "https://www.tri-met.org/meetings/board/pdfs/2025-04-23/Exhibit%20A%20to%20Resolution%2025-04-23.pdf",
+    "dated": "April 23, 2025"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "tri-r-dues",
+   "state": "OR",
+   "gov": "Tri-County Metropolitan Transportation District of Oregon",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Memberships, TriMet",
+   "covers": "TriMet can join professional associations without bids.",
+   "things": [
+    "memberships",
+    "association dues"
+   ],
+   "min": null,
+   "max": null,
+   "only": "Only memberships in professional associations",
+   "conditions": [],
+   "limits": [
+    {
+     "text": "One year at most, or the shortest membership sold.",
+     "quote": "The term of each such membership shall not exceed one year or the minimum term of the membership.",
+     "cite": "Rule V.J"
+    },
+    {
+     "text": "Federal money has its own rules.",
+     "quote": "TriMet shall comply with applicable federal statutes and regulations for contracts funded with federal funds",
+     "cite": "Rule IV.G"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "Staff may join professional associations and organizations when such membership will enhance professionalism",
+   "cite": "Rule V.J",
+   "source": {
+    "label": "TriMet Contract Review Board Rules",
+    "url": "https://www.tri-met.org/meetings/board/pdfs/2025-04-23/Exhibit%20A%20to%20Resolution%2025-04-23.pdf",
+    "dated": "April 23, 2025"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "tri-r-artist",
+   "state": "OR",
+   "gov": "Tri-County Metropolitan Transportation District of Oregon",
+   "entity": null,
+   "use": "rule",
+   "path": "professional",
+   "name": "Artists, TriMet",
+   "covers": "TriMet can hire an artist without a formal competition.",
+   "things": [
+    "artist",
+    "artwork"
+   ],
+   "min": null,
+   "max": null,
+   "only": "Only the services of an artist",
+   "conditions": [
+    {
+     "text": "Compare artists where that is possible, and write down why if it isn’t.",
+     "quote": "Staff shall use competitive methods wherever possible to achieve best value and shall state in the contract file the reasons why a competitive process was deemed impractical.",
+     "cite": "Rule V.K.2"
+    }
+   ],
+   "limits": [
+    {
+     "text": "Five years at most.",
+     "quote": "The term of any such contract shall not exceed five years.",
+     "cite": "Rule V.K.1"
+    },
+    {
+     "text": "Federal money has its own rules.",
+     "quote": "TriMet shall comply with applicable federal statutes and regulations for contracts funded with federal funds",
+     "cite": "Rule IV.G"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "Staff may enter into Public Contracts for the services of an artist without conducting a competitive solicitation",
+   "cite": "Rule V.K",
+   "source": {
+    "label": "TriMet Contract Review Board Rules",
+    "url": "https://www.tri-met.org/meetings/board/pdfs/2025-04-23/Exhibit%20A%20to%20Resolution%2025-04-23.pdf",
+    "dated": "April 23, 2025"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "tri-r-governments",
+   "state": "OR",
+   "gov": "Tri-County Metropolitan Transportation District of Oregon",
+   "entity": null,
+   "use": "rule",
+   "path": "interlocal",
+   "name": "Other governments, TriMet",
+   "covers": "TriMet’s bidding rules don’t apply to its contracts with other governments.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": "Only what another government itself supplies",
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Contracts between TriMet and other governmental entities including the federal government;",
+   "cite": "Rule IV.E.6",
+   "source": {
+    "label": "TriMet Contract Review Board Rules",
+    "url": "https://www.tri-met.org/meetings/board/pdfs/2025-04-23/Exhibit%20A%20to%20Resolution%2025-04-23.pdf",
+    "dated": "April 23, 2025"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "tri-r-disability",
+   "state": "OR",
+   "gov": "Tri-County Metropolitan Transportation District of Oregon",
+   "entity": null,
+   "use": "rule",
+   "path": "preference",
+   "name": "Agencies that employ people with disabilities, TriMet",
+   "covers": "TriMet’s bidding rules don’t apply to these nonprofit agencies.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": "Only nonprofit agencies under Oregon’s program for people with disabilities",
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Contracts for Goods or Services with non-profit agencies providing employment opportunities for disabled individuals pursuant to ORS 279.835 to 279.855",
+   "cite": "Rule IV.E.8",
+   "source": {
+    "label": "TriMet Contract Review Board Rules",
+    "url": "https://www.tri-met.org/meetings/board/pdfs/2025-04-23/Exhibit%20A%20to%20Resolution%2025-04-23.pdf",
+    "dated": "April 23, 2025"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "tri-r-sole",
+   "state": "OR",
+   "gov": "Tri-County Metropolitan Transportation District of Oregon",
+   "entity": null,
+   "use": "rule",
+   "path": "sole_source",
+   "name": "Only one supplier, TriMet",
+   "covers": "TriMet can buy without competition when only one source has the item.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Write findings that show it, with current market research.",
+     "quote": "The determination shall be made based on written findings",
+     "cite": "Rule VI.2"
+    },
+    {
+     "text": "Over $25,000, post a public notice seven days before the award.",
+     "quote": "TriMet shall give public notice on all sole source Contracts in excess of $25,000.",
+     "cite": "Rule VI.3"
+    }
+   ],
+   "limits": [
+    {
+     "text": "Usually two years at most.",
+     "quote": "Unless unusual circumstances warrant a longer contractual period, this type of contract will not be approved for more than two years.",
+     "cite": "Rule VI.5"
+    },
+    {
+     "text": "Federal money has its own rules.",
+     "quote": "TriMet shall comply with applicable federal statutes and regulations for contracts funded with federal funds",
+     "cite": "Rule IV.G"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "TriMet may award a Contract for Goods, Services, or Personal Services without competition when it is determined that the Goods or Services, or class of Goods or Services, are available from only one source.",
+   "cite": "Rule VI.1",
+   "source": {
+    "label": "TriMet Contract Review Board Rules",
+    "url": "https://www.tri-met.org/meetings/board/pdfs/2025-04-23/Exhibit%20A%20to%20Resolution%2025-04-23.pdf",
+    "dated": "April 23, 2025"
+   },
+   "how": "official",
+   "asks": "Is this available from only one source?"
+  },
+  {
+   "id": "tri-r-emergency",
+   "state": "OR",
+   "gov": "Tri-County Metropolitan Transportation District of Oregon",
+   "entity": null,
+   "use": "rule",
+   "path": "emergency",
+   "name": "Emergencies, TriMet",
+   "covers": "TriMet can buy at any amount without bids in an emergency.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "It couldn’t have been foreseen, and it puts property, service, health or safety at risk.",
+     "quote": "circumstances that could not have been reasonably foreseen that create a substantial risk of loss, damage, interruption of services or threat to public health or safety",
+     "cite": "Rule VII.1"
+    },
+    {
+     "text": "Get what competition the time allows, and record it.",
+     "quote": "Seek competition to the extent reasonable and appropriate under the circumstances",
+     "cite": "Rule VII.2(b)"
+    }
+   ],
+   "limits": [
+    {
+     "text": "Federal money has its own rules.",
+     "quote": "TriMet shall comply with applicable federal statutes and regulations for contracts funded with federal funds",
+     "cite": "Rule IV.G"
+    }
+   ],
+   "approver": {
+    "text": "The general manager or an executive director signs a written declaration.",
+    "quote": "Make a written declaration of Emergency, signed by the General Manager or relevant Executive Director",
+    "cite": "Rule VII.2(a)"
+   },
+   "papers": [],
+   "quote": "TriMet may enter into a contract for any amount without competitive solicitation if an Emergency exists.",
+   "cite": "Rule VII.1",
+   "source": {
+    "label": "TriMet Contract Review Board Rules",
+    "url": "https://www.tri-met.org/meetings/board/pdfs/2025-04-23/Exhibit%20A%20to%20Resolution%2025-04-23.pdf",
+    "dated": "April 23, 2025"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "pdx-r-sole",
+   "state": "OR",
+   "gov": "City of Portland",
+   "entity": null,
+   "use": "rule",
+   "path": "sole_source",
+   "name": "Only one supplier, Portland",
+   "covers": "Portland can buy without competition when only one source has the item.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "The city administrator decides, in writing.",
+    "quote": "the LCRB designates that the City Administrator may determine in writing",
+    "cite": "City Code § 5.10.050"
+   },
+   "papers": [],
+   "quote": "may determine in writing that goods or services, or a class of goods or services, are available from only one source.",
+   "cite": "City Code § 5.10.050",
+   "source": {
+    "label": "Portland City Code chapter 5.10, Public Contracting",
+    "url": "https://www.portland.gov/code/5/10",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": "Is this available from only one source?"
+  },
+  {
+   "id": "pdx-r-ads",
+   "state": "OR",
+   "gov": "City of Portland",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Advertising, Portland",
+   "covers": "Portland can buy advertising without bids.",
+   "things": [
+    "advertising"
+   ],
+   "min": null,
+   "max": null,
+   "only": "Only advertising",
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "the City may award a contract for advertising in newspapers and written publications, web-based internet sites and other electronic formats.",
+   "cite": "City Code § 5.10.060(A)(1)",
+   "source": {
+    "label": "Portland City Code chapter 5.10, Public Contracting",
+    "url": "https://www.portland.gov/code/5/10",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "pdx-r-copyright",
+   "state": "OR",
+   "gov": "City of Portland",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Copyrighted materials, Portland",
+   "covers": "Portland can buy books, periodicals, media and specialist software without bids when only one supplier is known.",
+   "things": [
+    "books",
+    "periodicals",
+    "reference materials"
+   ],
+   "min": null,
+   "max": null,
+   "only": "Only copyrighted material with one known supplier",
+   "conditions": [],
+   "limits": [
+    {
+     "text": "Mass-marketed software isn’t included.",
+     "quote": "nonmass-marketed software from a particular publisher or its designated distributor",
+     "cite": "City Code § 5.10.060(A)(3)"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "The City may award a contract for copyrighted materials where there is only one known supplier available for the goods.",
+   "cite": "City Code § 5.10.060(A)(3)",
+   "source": {
+    "label": "Portland City Code chapter 5.10, Public Contracting",
+    "url": "https://www.portland.gov/code/5/10",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "pdx-r-repair",
+   "state": "OR",
+   "gov": "City of Portland",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Equipment repair, Portland",
+   "covers": "Portland can have equipment repaired without bids or quotes when the work can’t be priced until it is taken apart.",
+   "things": [
+    "equipment repair",
+    "vehicle repair",
+    "equipment overhaul"
+   ],
+   "min": null,
+   "max": null,
+   "only": "Only equipment repair whose cost can’t be known without taking it apart or testing it",
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "The City may award a contract for equipment maintenance, repair, or overhaul without competitive bidding and without obtaining competitive quotations if the extent of repair services, parts, maintenance or overhaul is unknown and cost cannot be determined without preliminary dismantling or testing.",
+   "cite": "City Code § 5.10.060(A)(6)",
+   "source": {
+    "label": "Portland City Code chapter 5.10, Public Contracting",
+    "url": "https://www.portland.gov/code/5/10",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "pdx-r-sponsor",
+   "state": "OR",
+   "gov": "City of Portland",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Event sponsorship, Portland",
+   "covers": "Portland can sponsor an event without bids.",
+   "things": [
+    "event sponsorship"
+   ],
+   "min": null,
+   "max": null,
+   "only": "Only sponsoring an event",
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "The City may award a contract to sponsor an event, whether or not the City receives goods or services in return for its payment.",
+   "cite": "City Code § 5.10.060(A)(7)",
+   "source": {
+    "label": "Portland City Code chapter 5.10, Public Contracting",
+    "url": "https://www.portland.gov/code/5/10",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "pdx-r-grant",
+   "state": "OR",
+   "gov": "City of Portland",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "What a federal grant names, Portland",
+   "covers": "Portland can buy the source or brand a federal grant requires.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": "Only what a federal grant agreement requires from one source",
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "when they are required to be purchased from a specific source or when a specific brand name is required and no competition is otherwise available.",
+   "cite": "City Code § 5.10.060(A)(10)",
+   "source": {
+    "label": "Portland City Code chapter 5.10, Public Contracting",
+    "url": "https://www.portland.gov/code/5/10",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "pdx-r-insurance",
+   "state": "OR",
+   "gov": "City of Portland",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Insurance, Portland",
+   "covers": "Portland can buy insurance directly once a consultant has gathered proposals.",
+   "things": [
+    "insurance"
+   ],
+   "min": null,
+   "max": null,
+   "only": "Only insurance",
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "The City may award contracts for insurance directly to an insurer after the City obtains proposals from an insurance consultant.",
+   "cite": "City Code § 5.10.060(A)(13)",
+   "source": {
+    "label": "Portland City Code chapter 5.10, Public Contracting",
+    "url": "https://www.portland.gov/code/5/10",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "pdx-r-manufacturer",
+   "state": "OR",
+   "gov": "City of Portland",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Straight from the manufacturer, Portland",
+   "covers": "Portland can buy from the maker when its price is no higher than what it charges distributors.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": "Only goods bought from their manufacturer at or below its distributor price",
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "The City may award a contract to a manufacturer if the cost from the manufacturer is the same or less than the cost the manufacturer charges to its distributor(s).",
+   "cite": "City Code § 5.10.060(A)(14)",
+   "source": {
+    "label": "Portland City Code chapter 5.10, Public Contracting",
+    "url": "https://www.portland.gov/code/5/10",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": "Is the manufacturer’s price at or below what its distributors pay?"
+  },
+  {
+   "id": "pdx-r-dues",
+   "state": "OR",
+   "gov": "City of Portland",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Memberships, Portland",
+   "covers": "Portland can pay dues without a competition.",
+   "things": [
+    "memberships",
+    "association dues"
+   ],
+   "min": null,
+   "max": null,
+   "only": "Only dues and memberships",
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "for dues or memberships in professional or community organizations for the benefit of the City.",
+   "cite": "City Code § 5.10.060(A)(16)",
+   "source": {
+    "label": "Portland City Code chapter 5.10, Public Contracting",
+    "url": "https://www.portland.gov/code/5/10",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "pdx-r-ip",
+   "state": "OR",
+   "gov": "City of Portland",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Changes to licensed software, Portland",
+   "covers": "Portland can have the licensor update or improve what the city already licenses.",
+   "things": [
+    "software upgrade"
+   ],
+   "min": null,
+   "max": null,
+   "only": "Only changes to something the city already licenses",
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "The City may award contracts for modifications, including updates, upgrades, and enhancements by the licensor of intellectual property licensed to the City",
+   "cite": "City Code § 5.10.060(A)(17)",
+   "source": {
+    "label": "Portland City Code chapter 5.10, Public Contracting",
+    "url": "https://www.portland.gov/code/5/10",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "pdx-r-performers",
+   "state": "OR",
+   "gov": "City of Portland",
+   "entity": null,
+   "use": "rule",
+   "path": "professional",
+   "name": "Performing artists, Portland",
+   "covers": "Portland can hire performers without bids.",
+   "things": [
+    "performer",
+    "musician"
+   ],
+   "min": null,
+   "max": null,
+   "only": "Only paid performances",
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "The City may award a contract for performance art whether vocal, instrumental, or visual",
+   "cite": "City Code § 5.10.060(A)(18)",
+   "source": {
+    "label": "Portland City Code chapter 5.10, Public Contracting",
+    "url": "https://www.portland.gov/code/5/10",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "pdx-r-utilities",
+   "state": "OR",
+   "gov": "City of Portland",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Utilities, Portland",
+   "covers": "Portland can buy utility service without a competition when a regulator sets the price or only one utility can supply it.",
+   "things": [
+    "electricity",
+    "natural gas",
+    "water service",
+    "utilities"
+   ],
+   "min": null,
+   "max": null,
+   "only": "Only utility services with a regulated price or a single provider",
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "where the rate or price for the goods and services is established by federal, state, or local regulatory authority or when the services can be provided only by a specific utility.",
+   "cite": "City Code § 5.10.060(A)(19)",
+   "source": {
+    "label": "Portland City Code chapter 5.10, Public Contracting",
+    "url": "https://www.portland.gov/code/5/10",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "pdx-r-used",
+   "state": "OR",
+   "gov": "City of Portland",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Used property and equipment, Portland",
+   "covers": "Portland can buy used equipment without bids.",
+   "things": [
+    "used vehicle",
+    "used equipment"
+   ],
+   "min": null,
+   "max": null,
+   "only": "Only used goods",
+   "conditions": [],
+   "limits": [
+    {
+     "text": "Not something the city itself used before, such as after a lease or trial.",
+     "quote": "generally does not include property or equipment if the City was the previous user",
+     "cite": "City Code § 5.10.060(A)(20)"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "The City may award a contract to purchase used personal property and equipment.",
+   "cite": "City Code § 5.10.060(A)(20)",
+   "source": {
+    "label": "Portland City Code chapter 5.10, Public Contracting",
+    "url": "https://www.portland.gov/code/5/10",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "pdx-r-training",
+   "state": "OR",
+   "gov": "City of Portland",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Seminars and conferences, Portland",
+   "covers": "Portland can pay for outside training and conferences without a competition.",
+   "things": [
+    "conference registration",
+    "seminar",
+    "training course"
+   ],
+   "min": null,
+   "max": null,
+   "only": "Only outside seminars, conferences and courses",
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "for seminar registrations and training session fees for attendance at seminars, conferences and training courses hosted by outside entities.",
+   "cite": "City Code § 5.10.060(A)(23)",
+   "source": {
+    "label": "Portland City Code chapter 5.10, Public Contracting",
+    "url": "https://www.portland.gov/code/5/10",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "pdx-r-law",
+   "state": "OR",
+   "gov": "City of Portland",
+   "entity": null,
+   "use": "rule",
+   "path": "professional",
+   "name": "Legal advice, Portland",
+   "covers": "Portland can hire outside lawyers and expert witnesses without a competition.",
+   "things": [
+    "attorney",
+    "legal services",
+    "expert witness"
+   ],
+   "min": null,
+   "max": null,
+   "only": "Only the city attorney’s outside counsel, experts and consultants",
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "to assist the City Attorney’s Office in providing legal advice to the City, and for outside legal counsel.",
+   "cite": "City Code § 5.10.060(A)(24)",
+   "source": {
+    "label": "Portland City Code chapter 5.10, Public Contracting",
+    "url": "https://www.portland.gov/code/5/10",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "pdx-r-software",
+   "state": "OR",
+   "gov": "City of Portland",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Software and hardware renewals, Portland",
+   "covers": "Portland can renew software and hardware maintenance, licenses and subscriptions without a competition.",
+   "things": [
+    "software renewal",
+    "software license renewal",
+    "software maintenance",
+    "hardware maintenance"
+   ],
+   "min": null,
+   "max": null,
+   "only": "Only from the single source, or from the city’s current provider",
+   "conditions": [
+    {
+     "text": "Write down why only one source has it, or why the current vendor’s knowledge matters.",
+     "quote": "The City will document the facts that justify either that maintenance, license(s), subscriptions and upgrades were available from only one source or, if from more than one source, from the current vendor.",
+     "cite": "City Code § 5.10.060(A)(26)"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "The City may award a contract or renew existing contracts for information technology hardware or software maintenance, licenses, subscriptions and upgrades without competitive solicitation",
+   "cite": "City Code § 5.10.060(A)(26)",
+   "source": {
+    "label": "Portland City Code chapter 5.10, Public Contracting",
+    "url": "https://www.portland.gov/code/5/10",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "pdx-r-postage",
+   "state": "OR",
+   "gov": "City of Portland",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Postage, Portland",
+   "covers": "Portland can buy postage from the US Postal Service without a competition.",
+   "things": [
+    "postage"
+   ],
+   "min": null,
+   "max": null,
+   "only": "Only what the US Postal Service sells",
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "for permits and postage meters, pre-stamped postcards, establish ongoing postage accounts, etc. from the US Postal Service.",
+   "cite": "City Code § 5.10.060(A)(28)",
+   "source": {
+    "label": "Portland City Code chapter 5.10, Public Contracting",
+    "url": "https://www.portland.gov/code/5/10",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "pdx-r-vet",
+   "state": "OR",
+   "gov": "City of Portland",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Vets for service animals, Portland",
+   "covers": "Portland can hire vets for its service animals without a competition.",
+   "things": [
+    "veterinary services"
+   ],
+   "min": null,
+   "max": null,
+   "only": "Only care for the city’s own service animals",
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "for providing general medical upkeep to a City-owned service animal.",
+   "cite": "City Code § 5.10.060(A)(29)",
+   "source": {
+    "label": "Portland City Code chapter 5.10, Public Contracting",
+    "url": "https://www.portland.gov/code/5/10",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
    "id": "pa-coop",
    "state": "PA",
    "gov": null,
@@ -70536,6 +73586,141 @@
     "dated": "March 15, 2024"
    },
    "asks": null
+  },
+  {
+   "id": "phs-r-emergency",
+   "state": "PA",
+   "gov": "School District of Philadelphia",
+   "entity": null,
+   "use": "rule",
+   "path": "emergency",
+   "name": "Emergencies, School District of Philadelphia",
+   "covers": "The district can skip bids in an emergency.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Ask for three quotes, unless Procurement Services allows fewer.",
+     "quote": "Three quotes shall be solicited unless",
+     "cite": "Procedures for Policy 611",
+     "url": "https://www.philasd.org/schoolboard/wp-content/uploads/sites/892/2020/01/611_Exception-to-Purchases-Subject-to-a-Competitive-Process_Procedures_November.pdf"
+    },
+    {
+     "text": "Report the reason to the board at its next meeting.",
+     "quote": "shall be submitted to the Board via an Action Item at the subsequent Board Meeting, and included in the procurement file within 30 days of the emergency procurement.",
+     "cite": "Procedures for Policy 611",
+     "url": "https://www.philasd.org/schoolboard/wp-content/uploads/sites/892/2020/01/611_Exception-to-Purchases-Subject-to-a-Competitive-Process_Procedures_November.pdf"
+    }
+   ],
+   "limits": [],
+   "approver": {
+    "text": "Procurement Services approves, with the general counsel’s office.",
+    "quote": "after approval from Procurement Services in consultation with the Office of General Counsel",
+    "cite": "Policy 611"
+   },
+   "papers": [],
+   "quote": "Procurement Services may make or authorize others to make an emergency procurement when there exists a threat to public health, welfare, or safety",
+   "cite": "Policy 611, Emergency Procurement",
+   "source": {
+    "label": "School District of Philadelphia Policy 611, Exceptions",
+    "url": "https://www.philasd.org/schoolboard/wp-content/uploads/sites/892/2020/01/611_Exception-to-Purchases-Subject-to-a-Competitive-Process_Policy_November.pdf",
+    "dated": "January 30, 2020"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "phs-r-sole",
+   "state": "PA",
+   "gov": "School District of Philadelphia",
+   "entity": null,
+   "use": "rule",
+   "path": "sole_source",
+   "name": "Only one supplier, School District of Philadelphia",
+   "covers": "The district can go to a sole source when its procurement manual lists the reason as valid.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Show that a competition isn’t feasible.",
+     "quote": "all options for a competitive solicitation have been evaluated and determined to be not feasible.",
+     "cite": "Procedures for Policy 611",
+     "url": "https://www.philasd.org/schoolboard/wp-content/uploads/sites/892/2020/01/611_Exception-to-Purchases-Subject-to-a-Competitive-Process_Procedures_November.pdf"
+    }
+   ],
+   "limits": [],
+   "approver": {
+    "text": "Procurement Services approves, with the general counsel’s office.",
+    "quote": "after approval from Procurement Services in consultation with the Office of General Counsel",
+    "cite": "Policy 611"
+   },
+   "papers": [],
+   "quote": "The District may obtain goods and services from sole source vendors when a valid condition set forth in the Procurement Manual exists, as determined by Procurement Services.",
+   "cite": "Policy 611, Sole Source/Proprietary Procurement",
+   "source": {
+    "label": "School District of Philadelphia Policy 611, Exceptions",
+    "url": "https://www.philasd.org/schoolboard/wp-content/uploads/sites/892/2020/01/611_Exception-to-Purchases-Subject-to-a-Competitive-Process_Policy_November.pdf",
+    "dated": "January 30, 2020"
+   },
+   "how": "official",
+   "asks": "Does only one supplier have what is needed?"
+  },
+  {
+   "id": "phs-r-coop",
+   "state": "PA",
+   "gov": "School District of Philadelphia",
+   "entity": null,
+   "use": "rule",
+   "path": "coop",
+   "name": "Co-op contracts, School District of Philadelphia",
+   "covers": "The district can use another public body’s co-op contract in place of its own bids.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "A public body awarded it.",
+     "quote": "Whether the contract was awarded by a public entity;",
+     "cite": "Policy 613, item 1"
+    },
+    {
+     "text": "That body followed its own buying law.",
+     "quote": "Whether the public entity followed its legally-required procurement process;",
+     "cite": "Policy 613, item 2"
+    },
+    {
+     "text": "The item was in the award.",
+     "quote": "Whether the item and/or service being purchased was included in the awarded bid.",
+     "cite": "Policy 613, item 3"
+    }
+   ],
+   "limits": [
+    {
+     "text": "Federal money can be used only if the agreement met federal bidding rules.",
+     "quote": "The District may not expend federal funds pursuant to a cooperative/joint purchasing agreement unless",
+     "cite": "Policy 613"
+    }
+   ],
+   "approver": {
+    "text": "The district’s purchasing agent oversees the decision.",
+    "quote": "exercises oversight of decisions concerning approval of any agreements for the joint purchasing of supplies, equipment and contractual services",
+    "cite": "Policy 613"
+   },
+   "papers": [],
+   "quote": "The District may utilize a cooperative purchasing agreement from an external public entity to satisfy the requirement to seek competitive bids for the purchase of goods and services.",
+   "cite": "Policy 613",
+   "source": {
+    "label": "School District of Philadelphia Policy 613, Cooperative Purchasing",
+    "url": "https://www.philasd.org/schoolboard/wp-content/uploads/sites/892/2020/01/613_Cooperative-Purchasing_Policy_November.pdf",
+    "dated": "January 30, 2020"
+   },
+   "how": "official",
+   "asks": "Was the co-op’s contract awarded by a public body, with this item in it?"
   },
   {
    "id": "prm-quotes",
@@ -87030,6 +90215,166 @@
    "asks": null
   },
   {
+   "id": "nfk-r-sole",
+   "state": "VA",
+   "gov": "City of Norfolk",
+   "entity": null,
+   "use": "rule",
+   "path": "sole_source",
+   "name": "Only one supplier, Norfolk",
+   "covers": "Norfolk can award directly when there is only one source.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "The city posts a notice of it.",
+     "quote": "Notices of sole source and emergency purchases approved by the city are available",
+     "cite": "Purchasing page"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "a direct award if there is only one source available",
+   "cite": "Purchasing page, Types of Purchases",
+   "source": {
+    "label": "City of Norfolk, Office of the Purchasing Agent",
+    "url": "https://norfolk.gov/4593/Purchasing",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "nfk-r-emergency",
+   "state": "VA",
+   "gov": "City of Norfolk",
+   "entity": null,
+   "use": "rule",
+   "path": "emergency",
+   "name": "Emergencies, Norfolk",
+   "covers": "Norfolk can buy with whatever competition is feasible when people or property are in danger.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "goods or services obtained with maximum feasible competition in situations of direct threat to people or property",
+   "cite": "Purchasing page, Types of Purchases",
+   "source": {
+    "label": "City of Norfolk, Office of the Purchasing Agent",
+    "url": "https://norfolk.gov/4593/Purchasing",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "ffx-r-manager",
+   "state": "VA",
+   "gov": "Fairfax County",
+   "entity": null,
+   "use": "rule",
+   "path": "special",
+   "name": "Construction management, Fairfax County",
+   "covers": "The county can choose a construction manager by proposals instead of sealed bids on projects expected to cost more than $10 million.",
+   "things": [
+    "construction manager",
+    "construction management at risk"
+   ],
+   "min": null,
+   "max": null,
+   "only": "Only construction management contracts",
+   "conditions": [
+    {
+     "text": "Decide in advance, in writing, that sealed bids aren’t practical or a good deal.",
+     "quote": "when it determines in advance that competitive sealed bidding is not practicable or fiscally advantageous",
+     "cite": "Construction Management Procurement Manual § 2"
+    },
+    {
+     "text": "Have a licensed architect or engineer advise on it first.",
+     "quote": "a licensed architect or engineer shall be employed or under contract",
+     "cite": "Construction Management Procurement Manual § 2"
+    }
+   ],
+   "limits": [
+    {
+     "text": "Under $10 million, the project must be complex and the Board of Supervisors must approve the method.",
+     "quote": "the project procurement method is approved by the Board of Supervisors.",
+     "cite": "Construction Management Procurement Manual § 3"
+    },
+    {
+     "text": "The manager can do no more than 10% of the work itself.",
+     "quote": "Not more than 10% of the construction work, as measured by cost of the work, will be performed by the CM with its own forces",
+     "cite": "Construction Management Procurement Manual § 6(a)"
+    }
+   ],
+   "approver": {
+    "text": "The purchasing agent approves the method in writing before asking for qualifications.",
+    "quote": "the Authorized Purchasing Agent must provide written approval for use of this",
+    "cite": "Construction Management Procurement Manual § 4"
+   },
+   "papers": [],
+   "quote": "CM contracts may be utilized on projects where the project cost is expected to be more than $10 million.",
+   "cite": "Construction Management Procurement Manual § 3",
+   "source": {
+    "label": "Fairfax County Construction Management and Design-Build Manuals",
+    "url": "https://www.fairfaxcounty.gov/procurement/sites/procurement/files/assets/documents/constructionresolution.pdf",
+    "dated": "September 12, 2017"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "ffx-r-design-build",
+   "state": "VA",
+   "gov": "Fairfax County",
+   "entity": null,
+   "use": "rule",
+   "path": "special",
+   "name": "Design-build, Fairfax County",
+   "covers": "The county can hire one team to design and build a project by proposals instead of sealed bids.",
+   "things": [
+    "design-build"
+   ],
+   "min": null,
+   "max": null,
+   "only": "Only design-build construction contracts",
+   "conditions": [
+    {
+     "text": "Have a licensed architect or engineer advise on it first.",
+     "quote": "a licensed architect or engineer shall be employed or under contract",
+     "cite": "Design-Build Procurement Manual § 2"
+    },
+    {
+     "text": "Run it in two steps: qualifications, then proposals from two to five teams.",
+     "quote": "The SOQ evaluation shall result in a short list of two to five offerors to receive the RFP.",
+     "cite": "Design-Build Procurement Manual § 4(c)(6)"
+    }
+   ],
+   "limits": [],
+   "approver": {
+    "text": "The purchasing agent approves the contract.",
+    "quote": "All proposed contracts for DB construction services shall be approved by the Authorized Purchasing Agent.",
+    "cite": "Design-Build Procurement Manual § 4(d)(11)"
+   },
+   "papers": [],
+   "quote": "the County is authorized to use competitive negotiations to procure design-build services when it determines in advance, and sets forth in writing, that competitive sealed bidding is not practical or fiscally advantageous.",
+   "cite": "Design-Build Procurement Manual § 2",
+   "source": {
+    "label": "Fairfax County Construction Management and Design-Build Manuals",
+    "url": "https://www.fairfaxcounty.gov/procurement/sites/procurement/files/assets/documents/constructionresolution.pdf",
+    "dated": "September 12, 2017"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
    "id": "vt-state-agent",
    "state": "VT",
    "gov": null,
@@ -89661,6 +93006,506 @@
    },
    "how": "official",
    "asks": "Has the Department of Enterprise Services joined this contract?"
+  },
+  {
+   "id": "sea-r-ads",
+   "state": "WA",
+   "gov": "City of Seattle",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Advertising, Seattle",
+   "covers": "A Seattle department can buy advertising without bids.",
+   "things": [
+    "advertising"
+   ],
+   "min": null,
+   "max": null,
+   "only": "Only advertising the city chooses to run",
+   "conditions": [],
+   "limits": [
+    {
+     "text": "Notices the charter sends to the city’s official newspaper aren’t included.",
+     "quote": "This exception does not include those public notices",
+     "cite": "Rule FAS-01-15 § IV(1)"
+    }
+   ],
+   "approver": {
+    "text": "The director of finance and administrative services lets the department decide, with no dollar limit.",
+    "quote": "delegates to City departments the authority to directly procure without competitive bidding and without a dollar limit",
+    "cite": "Rule FAS-01-15 § IV"
+   },
+   "papers": [],
+   "quote": "The cost of discretionary advertising in printed, audio, visual, and electronic media.",
+   "cite": "Rule FAS-01-15 § IV(1)",
+   "source": {
+    "label": "City of Seattle Rule FAS-01-15, Exceptions to City Purchases",
+    "url": "https://seattle.gov/documents/departments/fas/rules/cf-320017-fas-01-15.pdf",
+    "dated": "February 13, 2015"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "sea-r-experts",
+   "state": "WA",
+   "gov": "City of Seattle",
+   "entity": null,
+   "use": "rule",
+   "path": "professional",
+   "name": "Expert witnesses and arbitrators, Seattle",
+   "covers": "A Seattle department can hire arbitrators and expert witnesses without bids.",
+   "things": [
+    "expert witness",
+    "mediator"
+   ],
+   "min": null,
+   "max": null,
+   "only": "Only arbitration, litigation and expert witness services",
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "The director of finance and administrative services lets the department decide, with no dollar limit.",
+    "quote": "delegates to City departments the authority to directly procure without competitive bidding and without a dollar limit",
+    "cite": "Rule FAS-01-15 § IV"
+   },
+   "papers": [],
+   "quote": "Payments for arbitration and litigation services, witness expenses, or expert witness services",
+   "cite": "Rule FAS-01-15 § IV(3)",
+   "source": {
+    "label": "City of Seattle Rule FAS-01-15, Exceptions to City Purchases",
+    "url": "https://seattle.gov/documents/departments/fas/rules/cf-320017-fas-01-15.pdf",
+    "dated": "February 13, 2015"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "sea-r-art",
+   "state": "WA",
+   "gov": "City of Seattle",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Artwork and performers, Seattle",
+   "covers": "A Seattle department can buy artwork and pay performers without bids.",
+   "things": [
+    "artwork",
+    "artist",
+    "performer"
+   ],
+   "min": null,
+   "max": null,
+   "only": "Only art and performances",
+   "conditions": [],
+   "limits": [
+    {
+     "text": "Graphic artists aren’t included.",
+     "quote": "This exception does not include services of graphic artists.",
+     "cite": "Rule FAS-01-15 § IV(4)"
+    }
+   ],
+   "approver": {
+    "text": "The director of finance and administrative services lets the department decide, with no dollar limit.",
+    "quote": "delegates to City departments the authority to directly procure without competitive bidding and without a dollar limit",
+    "cite": "Rule FAS-01-15 § IV"
+   },
+   "papers": [],
+   "quote": "Costs for artwork, artist work and services including art conservation, and payments to performing artists.",
+   "cite": "Rule FAS-01-15 § IV(4)",
+   "source": {
+    "label": "City of Seattle Rule FAS-01-15, Exceptions to City Purchases",
+    "url": "https://seattle.gov/documents/departments/fas/rules/cf-320017-fas-01-15.pdf",
+    "dated": "February 13, 2015"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "sea-r-governments",
+   "state": "WA",
+   "gov": "City of Seattle",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Other governments, Seattle",
+   "covers": "A Seattle department can pay another government’s taxes, permits and fees without bids.",
+   "things": [
+    "permits"
+   ],
+   "min": null,
+   "max": null,
+   "only": "Only taxes, permits, fees and assessments",
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "The director of finance and administrative services lets the department decide, with no dollar limit.",
+    "quote": "delegates to City departments the authority to directly procure without competitive bidding and without a dollar limit",
+    "cite": "Rule FAS-01-15 § IV"
+   },
+   "papers": [],
+   "quote": "Payments made to other government jurisdictions including but not limited to taxes, claims, permit fees and other assessments levied by governmental agencies.",
+   "cite": "Rule FAS-01-15 § IV(10)",
+   "source": {
+    "label": "City of Seattle Rule FAS-01-15, Exceptions to City Purchases",
+    "url": "https://seattle.gov/documents/departments/fas/rules/cf-320017-fas-01-15.pdf",
+    "dated": "February 13, 2015"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "sea-r-shipping",
+   "state": "WA",
+   "gov": "City of Seattle",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Shipping and postage, Seattle",
+   "covers": "A Seattle department can buy shipping, delivery and postage without bids.",
+   "things": [
+    "postage",
+    "courier",
+    "freight"
+   ],
+   "min": null,
+   "max": null,
+   "only": "Only shipping, delivery and postage",
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "The director of finance and administrative services lets the department decide, with no dollar limit.",
+    "quote": "delegates to City departments the authority to directly procure without competitive bidding and without a dollar limit",
+    "cite": "Rule FAS-01-15 § IV"
+   },
+   "papers": [],
+   "quote": "Payments of freight and shipping costs, all types of delivery services, legal messengers, international custom fees, and postage.",
+   "cite": "Rule FAS-01-15 § IV(11)",
+   "source": {
+    "label": "City of Seattle Rule FAS-01-15, Exceptions to City Purchases",
+    "url": "https://seattle.gov/documents/departments/fas/rules/cf-320017-fas-01-15.pdf",
+    "dated": "February 13, 2015"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "sea-r-insurance",
+   "state": "WA",
+   "gov": "City of Seattle",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Insurance, Seattle",
+   "covers": "A Seattle department can buy insurance without bids.",
+   "things": [
+    "insurance"
+   ],
+   "min": null,
+   "max": null,
+   "only": "Only insurance",
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "The director of finance and administrative services lets the department decide, with no dollar limit.",
+    "quote": "delegates to City departments the authority to directly procure without competitive bidding and without a dollar limit",
+    "cite": "Rule FAS-01-15 § IV"
+   },
+   "papers": [],
+   "quote": "All insurance costs such as, but not limited to general liability insurance, fraud insurance, any premiums, service fees and similar.",
+   "cite": "Rule FAS-01-15 § IV(13)",
+   "source": {
+    "label": "City of Seattle Rule FAS-01-15, Exceptions to City Purchases",
+    "url": "https://seattle.gov/documents/departments/fas/rules/cf-320017-fas-01-15.pdf",
+    "dated": "February 13, 2015"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "sea-r-dues",
+   "state": "WA",
+   "gov": "City of Seattle",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Dues and licenses, Seattle",
+   "covers": "A Seattle department can pay professional dues and licenses without bids.",
+   "things": [
+    "memberships",
+    "association dues",
+    "accreditation"
+   ],
+   "min": null,
+   "max": null,
+   "only": "Only dues, licenses and accreditation",
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "The director of finance and administrative services lets the department decide, with no dollar limit.",
+    "quote": "delegates to City departments the authority to directly procure without competitive bidding and without a dollar limit",
+    "cite": "Rule FAS-01-15 § IV"
+   },
+   "papers": [],
+   "quote": "Payment of professional dues, memberships, professional licenses, accreditation and certifications.",
+   "cite": "Rule FAS-01-15 § IV(18)",
+   "source": {
+    "label": "City of Seattle Rule FAS-01-15, Exceptions to City Purchases",
+    "url": "https://seattle.gov/documents/departments/fas/rules/cf-320017-fas-01-15.pdf",
+    "dated": "February 13, 2015"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "sea-r-subscriptions",
+   "state": "WA",
+   "gov": "City of Seattle",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Publications and subscriptions, Seattle",
+   "covers": "A Seattle department can buy publications without bids.",
+   "things": [
+    "periodicals",
+    "magazine subscription",
+    "newspaper subscription",
+    "journal subscription"
+   ],
+   "min": null,
+   "max": null,
+   "only": "Only publications and subscriptions to them",
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "The director of finance and administrative services lets the department decide, with no dollar limit.",
+    "quote": "delegates to City departments the authority to directly procure without competitive bidding and without a dollar limit",
+    "cite": "Rule FAS-01-15 § IV"
+   },
+   "papers": [],
+   "quote": "Publications and subscription costs for subscriptions, newspapers, magazines, electronic publications",
+   "cite": "Rule FAS-01-15 § IV(19)",
+   "source": {
+    "label": "City of Seattle Rule FAS-01-15, Exceptions to City Purchases",
+    "url": "https://seattle.gov/documents/departments/fas/rules/cf-320017-fas-01-15.pdf",
+    "dated": "February 13, 2015"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "sea-r-instructors",
+   "state": "WA",
+   "gov": "City of Seattle",
+   "entity": null,
+   "use": "rule",
+   "path": "professional",
+   "name": "Referees and instructors, Seattle",
+   "covers": "A Seattle department can hire referees and class instructors without bids.",
+   "things": [
+    "referee",
+    "class instructor"
+   ],
+   "min": null,
+   "max": null,
+   "only": "Only for programs offered to the public",
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "The director of finance and administrative services lets the department decide, with no dollar limit.",
+    "quote": "delegates to City departments the authority to directly procure without competitive bidding and without a dollar limit",
+    "cite": "Rule FAS-01-15 § IV"
+   },
+   "papers": [],
+   "quote": "Payment to referees, trainers and instructors for programs offered to the public.",
+   "cite": "Rule FAS-01-15 § IV(20)",
+   "source": {
+    "label": "City of Seattle Rule FAS-01-15, Exceptions to City Purchases",
+    "url": "https://seattle.gov/documents/departments/fas/rules/cf-320017-fas-01-15.pdf",
+    "dated": "February 13, 2015"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "sea-r-training",
+   "state": "WA",
+   "gov": "City of Seattle",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Staff training and conferences, Seattle",
+   "covers": "A Seattle department can pay for staff training and conferences without bids.",
+   "things": [
+    "conference registration",
+    "seminar",
+    "training course"
+   ],
+   "min": null,
+   "max": null,
+   "only": "Only training and conventions for city staff",
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "The director of finance and administrative services lets the department decide, with no dollar limit.",
+    "quote": "delegates to City departments the authority to directly procure without competitive bidding and without a dollar limit",
+    "cite": "Rule FAS-01-15 § IV"
+   },
+   "papers": [],
+   "quote": "Payment of education, training and convention expenses for City employees.",
+   "cite": "Rule FAS-01-15 § IV(25)",
+   "source": {
+    "label": "City of Seattle Rule FAS-01-15, Exceptions to City Purchases",
+    "url": "https://seattle.gov/documents/departments/fas/rules/cf-320017-fas-01-15.pdf",
+    "dated": "February 13, 2015"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "sea-r-utilities",
+   "state": "WA",
+   "gov": "City of Seattle",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Utilities, phones and internet, Seattle",
+   "covers": "A Seattle department can pay for utilities, phones and internet without bids.",
+   "things": [
+    "electricity",
+    "natural gas",
+    "water service",
+    "utilities",
+    "internet service",
+    "cell phone service"
+   ],
+   "min": null,
+   "max": null,
+   "only": "Only utility and telecommunications services",
+   "conditions": [],
+   "limits": [
+    {
+     "text": "Phones and internet also need to follow the chief technology officer’s rules.",
+     "quote": "must be compliant to the authority of the Chief Technology Officer",
+     "cite": "Rule FAS-01-15 § IV(26)"
+    }
+   ],
+   "approver": {
+    "text": "The director of finance and administrative services lets the department decide, with no dollar limit.",
+    "quote": "delegates to City departments the authority to directly procure without competitive bidding and without a dollar limit",
+    "cite": "Rule FAS-01-15 § IV"
+   },
+   "papers": [],
+   "quote": "Utility payments, including but not limited to water, electricity, solid waste services, outsourced utility operations, natural gas, cable TV, internet services, cell phones, telephone and other telecommunications services.",
+   "cite": "Rule FAS-01-15 § IV(26)",
+   "source": {
+    "label": "City of Seattle Rule FAS-01-15, Exceptions to City Purchases",
+    "url": "https://seattle.gov/documents/departments/fas/rules/cf-320017-fas-01-15.pdf",
+    "dated": "February 13, 2015"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "sea-r-animals",
+   "state": "WA",
+   "gov": "City of Seattle",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Service animals and vets, Seattle",
+   "covers": "A Seattle department can buy service animals and their care without bids.",
+   "things": [
+    "police dog",
+    "veterinary services"
+   ],
+   "min": null,
+   "max": null,
+   "only": "Only service animals and animal care",
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "The director of finance and administrative services lets the department decide, with no dollar limit.",
+    "quote": "delegates to City departments the authority to directly procure without competitive bidding and without a dollar limit",
+    "cite": "Rule FAS-01-15 § IV"
+   },
+   "papers": [],
+   "quote": "All costs for service animals, including purchase and expenses.",
+   "cite": "Rule FAS-01-15 § IV(28)",
+   "source": {
+    "label": "City of Seattle Rule FAS-01-15, Exceptions to City Purchases",
+    "url": "https://seattle.gov/documents/departments/fas/rules/cf-320017-fas-01-15.pdf",
+    "dated": "February 13, 2015"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "sea-r-translation",
+   "state": "WA",
+   "gov": "City of Seattle",
+   "entity": null,
+   "use": "rule",
+   "path": "professional",
+   "name": "Translators and interpreters, Seattle",
+   "covers": "A Seattle department can hire translators and interpreters without bids.",
+   "things": [
+    "translation services",
+    "interpreter services"
+   ],
+   "min": null,
+   "max": null,
+   "only": "Only translation and interpretation",
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "The director of finance and administrative services lets the department decide, with no dollar limit.",
+    "quote": "delegates to City departments the authority to directly procure without competitive bidding and without a dollar limit",
+    "cite": "Rule FAS-01-15 § IV"
+   },
+   "papers": [],
+   "quote": "Translation and interpretation services provided by individuals or others.",
+   "cite": "Rule FAS-01-15 § IV(33)",
+   "source": {
+    "label": "City of Seattle Rule FAS-01-15, Exceptions to City Purchases",
+    "url": "https://seattle.gov/documents/departments/fas/rules/cf-320017-fas-01-15.pdf",
+    "dated": "February 13, 2015"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "sps-r-sole",
+   "state": "WA",
+   "gov": "Seattle Public Schools",
+   "entity": null,
+   "use": "rule",
+   "path": "sole_source",
+   "name": "Services from one source, Seattle Public Schools",
+   "covers": "The district can buy unique or sole source services without competition.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": "Only contracts for services",
+   "conditions": [
+    {
+     "text": "File the sole source papers and get approval.",
+     "quote": "the Initiator shall provide sole source documentation and receive appropriate approval.",
+     "cite": "Procedure 6220SP.D § II.E.2(d)"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Competition is not required for contracts for unique items, or sole source services",
+   "cite": "Procedure 6220SP.D § II.E.2(d)",
+   "source": {
+    "label": "Seattle Public Schools Procedure 6220SP.D, Contracting for Services",
+    "url": "https://www.seattleschools.org/wp-content/uploads/2021/08/6220SP.D.pdf",
+    "dated": "June 30, 2022"
+   },
+   "how": "official",
+   "asks": null
   },
   {
    "id": "wic-works-1",

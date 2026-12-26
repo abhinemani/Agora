@@ -84,6 +84,175 @@
      "read": "checked"
     },
     {
+     "id": "route:sdc-r-utilities",
+     "topic": "exempt",
+     "text": "The county can buy from the utility that serves the area without a competition.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "The item or service to be procured is from a utility company where service connections are allowed only in geographically defined service territories",
+     "cite": "Board Policy A-87, Utility Services",
+     "url": "https://www.sandiegocounty.gov/content/dam/sdc/cob/docs/policy/A-87.doc",
+     "read": "checked"
+    },
+    {
+     "id": "route:sdc-r-education",
+     "topic": "exempt",
+     "text": "The county can buy educational services from a nonprofit without a competition.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Procurement of educational services from a nonprofit organization.",
+     "cite": "Board Policy A-87, Educational Services",
+     "url": "https://www.sandiegocounty.gov/content/dam/sdc/cob/docs/policy/A-87.doc",
+     "read": "checked"
+    },
+    {
+     "id": "route:sdc-r-governments",
+     "topic": "contract",
+     "text": "The county can buy from another government, or on a contract that one awarded.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "acquired directly from another governmental agency, or under a contract awarded by the federal government or the State or another state government, or competitively by any governmental agency to a third party",
+     "cite": "Board Policy A-87, Services and Non-Services acquired from other governmental agencies",
+     "url": "https://www.sandiegocounty.gov/content/dam/sdc/cob/docs/policy/A-87.doc",
+     "read": "checked"
+    },
+    {
+     "id": "route:sdc-r-cots",
+     "topic": "exempt",
+     "text": "The county can buy ready-made software and hardware without a competition.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Procurement of software or hardware products that are ready-made, and commercially available, for sale to the general public",
+     "cite": "Board Policy A-87, Standard Commercial Off-the-Shelf Software Packages",
+     "url": "https://www.sandiegocounty.gov/content/dam/sdc/cob/docs/policy/A-87.doc",
+     "read": "checked"
+    },
+    {
+     "id": "route:sdc-r-maintenance",
+     "topic": "exempt",
+     "text": "The county can buy equipment maintenance from the maker or its dealers without a competition.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Maintenance Services Agreements provided by the equipment manufacturer or dealers/ distributors.",
+     "cite": "Board Policy A-87, Equipment Maintenance Services",
+     "url": "https://www.sandiegocounty.gov/content/dam/sdc/cob/docs/policy/A-87.doc",
+     "read": "checked"
+    },
+    {
+     "id": "route:sdc-r-software",
+     "topic": "exempt",
+     "text": "The county can renew and maintain software it already bought without a competition.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "procurement of the continuing maintenance, hosting, and upgrades of the software and operating systems, training and renewal of software licenses, from the developer, manufacturer, or authorized reseller.",
+     "cite": "Board Policy A-87, Software, Software Licenses, Hosting, and Operating System Maintenance Services",
+     "url": "https://www.sandiegocounty.gov/content/dam/sdc/cob/docs/policy/A-87.doc",
+     "read": "checked"
+    },
+    {
+     "id": "route:sdc-r-dvbe",
+     "topic": "exempt",
+     "text": "The county can buy up to $50,000 from a certified local business owned by a disabled veteran.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Procurements of up to $50,000 in goods and services from a DVBE located in San Diego County and certified as a DVBE by the State of California.",
+     "cite": "Board Policy A-87, Disabled Veteran Business Enterprises",
+     "url": "https://www.sandiegocounty.gov/content/dam/sdc/cob/docs/policy/A-87.doc",
+     "read": "checked"
+    },
+    {
+     "id": "route:sdc-r-medical",
+     "topic": "exempt",
+     "text": "The county can buy medical equipment, supplies and services for its facilities without a competition.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Procurement of medical or surgical equipment or supplies or professional services for use by a County facility if funds for such use are appropriated.",
+     "cite": "Board Policy A-87, Medical or Surgical Equipment, Supplies or Professional Services",
+     "url": "https://www.sandiegocounty.gov/content/dam/sdc/cob/docs/policy/A-87.doc",
+     "read": "checked"
+    },
+    {
+     "id": "route:sdc-r-publications",
+     "topic": "exempt",
+     "text": "The county can buy legal notices, newspapers and journals without a competition.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Notices and publication services used to post notices required by law.",
+     "cite": "Board Policy A-87, Newspapers, Publications and Subscription Services",
+     "url": "https://www.sandiegocounty.gov/content/dam/sdc/cob/docs/policy/A-87.doc",
+     "read": "checked"
+    },
+    {
+     "id": "route:sdc-r-legal",
+     "topic": "exempt",
+     "text": "The county can buy legal research services without a competition.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Legal research services and publications used for legal research and analysis.",
+     "cite": "Board Policy A-87, Legal Research Services and Publications",
+     "url": "https://www.sandiegocounty.gov/content/dam/sdc/cob/docs/policy/A-87.doc",
+     "read": "checked"
+    },
+    {
+     "id": "route:sdc-r-design",
+     "topic": "exempt",
+     "text": "The county picks architects and engineers under a board policy of their own.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Professional services procured in accordance with Board Policy F",
+     "cite": "Board Policy A-87, Architectural, Engineering and Related Professional Services",
+     "url": "https://www.sandiegocounty.gov/content/dam/sdc/cob/docs/policy/A-87.doc",
+     "read": "checked"
+    },
+    {
+     "id": "route:sdc-r-sole-small",
+     "topic": "special",
+     "text": "The county can buy from the only supplier, up to $50,000 a year.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The director of purchasing and contracting approves.",
+     "quote": "The competitive procurement requirements of this policy may not apply if, under the particular circumstances of the procurement, a single/sole source exception is warranted.",
+     "cite": "Board Policy A-87, Exceptions to Competitive Procurement Policy",
+     "url": "https://www.sandiegocounty.gov/content/dam/sdc/cob/docs/policy/A-87.doc",
+     "read": "checked"
+    },
+    {
+     "id": "route:sdc-r-emergency",
+     "topic": "special",
+     "text": "In an emergency, the county can go to one supplier above $100,000 without the Board’s vote.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The chief administrative officer approves.",
+     "quote": "An emergency situation when the health and safety of the public or persons in the custody or care of the County are at risk if immediate measures are not taken to resolve the problem situation",
+     "cite": "Board Policy A-87, Public Exigency",
+     "url": "https://www.sandiegocounty.gov/content/dam/sdc/cob/docs/policy/A-87.doc",
+     "read": "checked"
+    },
+    {
      "id": "policy:sdc-card",
      "topic": "amount",
      "text": "A purchasing card purchase over $4,000 needs at least three quotes.",
@@ -107,6 +276,32 @@
      "quote": "For procurements of goods and services up to $500,000 a Request for Quotation (RFQ) is typically used.",
      "cite": null,
      "url": "https://www.sandiegocounty.gov/content/sdc/purchasing/DoingBusiness.html",
+     "read": "checked"
+    },
+    {
+     "id": "route:sdc-r-sole-mid",
+     "topic": "special",
+     "text": "The county can buy from the only supplier, $50,000 to $100,000 a year.",
+     "from": 50000,
+     "above": true,
+     "quotes": null,
+     "approver": "The chief administrative officer approves.",
+     "quote": "The competitive procurement requirements of this policy may not apply if, under the particular circumstances of the procurement, a single/sole source exception is warranted.",
+     "cite": "Board Policy A-87, Exceptions to Competitive Procurement Policy",
+     "url": "https://www.sandiegocounty.gov/content/dam/sdc/cob/docs/policy/A-87.doc",
+     "read": "checked"
+    },
+    {
+     "id": "route:sdc-r-sole-large",
+     "topic": "special",
+     "text": "The county can buy from the only supplier, over $100,000 a year.",
+     "from": 100000,
+     "above": true,
+     "quotes": null,
+     "approver": "The Board of Supervisors approves.",
+     "quote": "The competitive procurement requirements of this policy may not apply if, under the particular circumstances of the procurement, a single/sole source exception is warranted.",
+     "cite": "Board Policy A-87, Exceptions to Competitive Procurement Policy",
+     "url": "https://www.sandiegocounty.gov/content/dam/sdc/cob/docs/policy/A-87.doc",
      "read": "checked"
     },
     {
@@ -205,6 +400,13 @@
      "url": "https://www.sandiegocounty.gov/content/dam/sdc/purchasing/docs/dpc_procurement_manual.pdf",
      "dated": "April 2026",
      "saved_as": "research/documents/san-diego/county-of-san-diego-procurement-manual-department-of-purchasing-and-contracting.pdf",
+     "read": "checked"
+    },
+    {
+     "label": "County of San Diego Board Policy A-87, Competitive Procurement",
+     "url": "https://www.sandiegocounty.gov/content/dam/sdc/cob/docs/policy/A-87.doc",
+     "dated": "August 6, 2013, with a review date of December 31, 2020",
+     "saved_as": "research/documents/san-diego/county-of-san-diego-board-policy-a-87.doc",
      "read": "checked"
     },
     {
@@ -325,6 +527,19 @@
      "quote": "SDMC allows the City to engage in cooperative purchasing agreements.",
      "cite": null,
      "url": "https://www.sandiego.gov/sites/default/files/sd_procurement_manual.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:sdg-r-sole",
+     "topic": "special",
+     "text": "San Diego can award without competition when a competition wouldn’t help.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The city manager or purchasing agent certifies it, or someone they delegate.",
+     "quote": "shall certify that the award of a sole source contract is necessary by memorializing in writing why strict compliance with a competitive process would be unavailing or would not produce an advantage",
+     "cite": "Municipal Code § 22.3016(a)",
+     "url": "https://docs.sandiego.gov/municode/MuniCodeChapter02/Ch02Art02Division30.pdf",
      "read": "checked"
     },
     {
@@ -449,6 +664,13 @@
      "url": "https://www.sandiego.gov/sites/default/files/sd_procurement_manual.pdf",
      "dated": null,
      "saved_as": "seed/rules/source/ca-san-diego-procurement-manual.pdf",
+     "read": "checked"
+    },
+    {
+     "label": "San Diego Municipal Code chapter 2, article 2, division 30",
+     "url": "https://docs.sandiego.gov/municode/MuniCodeChapter02/Ch02Art02Division30.pdf",
+     "dated": "August 2026",
+     "saved_as": "research/documents/san-diego/city-of-san-diego-municipal-code-chapter-2-article-2-division-30.pdf",
      "read": "checked"
     }
    ],
@@ -806,47 +1028,34 @@
    },
    "limits": [
     {
-     "amount": "Up to $3,500",
+     "amount": "Up to $5,000",
      "from": 0,
      "needs": "One quote",
      "set_by": [
       "local"
      ],
-     "approver": null
+     "approver": "Chief executive officer"
     },
     {
-     "amount": "Over $3,500, up to $100,000",
-     "from": 3500,
+     "amount": "Over $5,000, up to $150,000",
+     "from": 5000,
      "needs": "Three quotes",
      "set_by": [
       "local"
      ],
-     "approver": null
+     "approver": "Chief executive officer"
     },
     {
-     "amount": "Over $100,000",
-     "from": 100000,
+     "amount": "Over $150,000",
+     "from": 150000,
      "needs": "A formal bid",
      "set_by": [
       "local"
      ],
-     "approver": null
+     "approver": "Board of Directors"
     }
    ],
    "local_rules": [
-    {
-     "id": "policy:mts-one",
-     "topic": "amount",
-     "text": "At $3,500 or less, MTS gets at least one documented quote.",
-     "from": null,
-     "above": false,
-     "quotes": 1,
-     "approver": null,
-     "quote": "MTS shall solicit at least one documented quote.",
-     "cite": null,
-     "url": "https://www.sdmts.com/sites/default/files/policy.52.procurement_of_goods_and_services_0.pdf",
-     "read": "checked"
-    },
     {
      "id": "policy:mts-coop",
      "topic": "contract",
@@ -861,29 +1070,81 @@
      "read": "checked"
     },
     {
+     "id": "policy:mts-one",
+     "topic": "amount",
+     "text": "Up to $5,000, MTS gets one quote.",
+     "from": null,
+     "above": false,
+     "quotes": 1,
+     "approver": null,
+     "quote": "One (1) quote",
+     "cite": null,
+     "url": "https://www.sdmts.com/sites/default/files/attachments/mts-procurement-overview.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:mts-ceo",
+     "topic": "approve",
+     "text": "The chief executive approves contracts up to $150,000. Below that, directors sign to $7,500 and chief officers to $75,000.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "Chief executive officer",
+     "quote": "Chief Executive Officer Up To $ 150,000",
+     "cite": null,
+     "url": "https://sdmts.com/sites/default/files/policy-no.-41.pdf",
+     "read": "checked"
+    },
+    {
      "id": "policy:mts-three",
      "topic": "amount",
-     "text": "Over $3,500 and up to $100,000, goods and services need at least three documented quotes.",
-     "from": 3500,
+     "text": "Over $5,000 and up to $150,000, goods and services need at least three quotes.",
+     "from": 5000,
      "above": true,
      "quotes": 3,
      "approver": null,
-     "quote": "shall seek not less than three documented quotations/submissions",
+     "quote": "Minimum of three (3) quotes",
      "cite": null,
-     "url": "https://www.sdmts.com/sites/default/files/policy.52.procurement_of_goods_and_services_0.pdf",
+     "url": "https://www.sdmts.com/sites/default/files/attachments/mts-procurement-overview.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:mts-r-sole",
+     "topic": "special",
+     "text": "MTS can go to one supplier when circumstances such as patents call for it.",
+     "from": 5000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "Permits noncompetitive proposals when circumstances warrant a sole source",
+     "cite": "Procurement Overview, Methods of Solicitation",
+     "url": "https://www.sdmts.com/sites/default/files/attachments/mts-procurement-overview.pdf",
      "read": "checked"
     },
     {
      "id": "policy:mts-formal",
      "topic": "amount",
-     "text": "Over $100,000, goods and services need a formal, advertised procurement. The line for construction is $50,000.",
-     "from": 100000,
+     "text": "Over $150,000, goods and services need a formal procurement. The line for public works is $50,000.",
+     "from": 150000,
      "above": true,
      "quotes": null,
      "approver": null,
-     "quote": "More than $50,000 for construction services and more than $100,000 for goods and other services",
+     "quote": ">$150,000",
      "cite": null,
-     "url": "https://www.sdmts.com/sites/default/files/policy.52.procurement_of_goods_and_services_0.pdf",
+     "url": "https://www.sdmts.com/sites/default/files/attachments/mts-procurement-overview.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:mts-board",
+     "topic": "approve",
+     "text": "The Board of Directors approves contracts over $150,000.",
+     "from": 150000,
+     "above": true,
+     "quotes": null,
+     "approver": "Board of Directors",
+     "quote": "Board of Directors Over $ 150,000",
+     "cite": null,
+     "url": "https://sdmts.com/sites/default/files/policy-no.-41.pdf",
      "read": "checked"
     }
    ],
@@ -913,15 +1174,28 @@
      "dated": "January 1, 2018",
      "saved_as": "research/documents/san-diego/san-diego-metropolitan-transit-system-policies-and-procedures-no-52-procurement-of-goods-and-services.pdf",
      "read": "checked"
+    },
+    {
+     "label": "San Diego Metropolitan Transit System, Procurement Overview",
+     "url": "https://www.sdmts.com/sites/default/files/attachments/mts-procurement-overview.pdf",
+     "dated": "2025",
+     "saved_as": "research/documents/san-diego/san-diego-metropolitan-transit-system-mts-procurement-overview.pdf",
+     "read": "checked"
+    },
+    {
+     "label": "San Diego Metropolitan Transit System Policy 41, Signature Authority",
+     "url": "https://sdmts.com/sites/default/files/policy-no.-41.pdf",
+     "dated": "December 19, 2024",
+     "saved_as": "research/documents/san-diego/san-diego-metropolitan-transit-system-policy-41-signature-authority.pdf",
+     "read": "checked"
     }
    ],
    "waiting": null,
    "notes": [
-    "A second copy of this policy on the same site hasn't been read and may be newer."
+    "Policy 52 from 2018 printed lower lines, $3,500 and $100,000. The co-op rule still comes from it.",
+    "In an emergency, the chief executive can approve more than $150,000."
    ],
-   "missing": [
-    "Who approves by amount. It is in Board Policy 41, which hasn't been read."
-   ],
+   "missing": [],
    "law": {
     "as": "CA special_district",
     "state": {

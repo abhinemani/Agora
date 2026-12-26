@@ -78,6 +78,32 @@
      "read": "checked"
     },
     {
+     "id": "route:ffx-r-manager",
+     "topic": "special",
+     "text": "The county can choose a construction manager by proposals instead of sealed bids on projects expected to cost more than $10 million.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The purchasing agent approves the method in writing before asking for qualifications.",
+     "quote": "CM contracts may be utilized on projects where the project cost is expected to be more than $10 million.",
+     "cite": "Construction Management Procurement Manual § 3",
+     "url": "https://www.fairfaxcounty.gov/procurement/sites/procurement/files/assets/documents/constructionresolution.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:ffx-r-design-build",
+     "topic": "special",
+     "text": "The county can hire one team to design and build a project by proposals instead of sealed bids.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The purchasing agent approves the contract.",
+     "quote": "the County is authorized to use competitive negotiations to procure design-build services when it determines in advance, and sets forth in writing, that competitive sealed bidding is not practical or fiscally advantageous.",
+     "cite": "Design-Build Procurement Manual § 2",
+     "url": "https://www.fairfaxcounty.gov/procurement/sites/procurement/files/assets/documents/constructionresolution.pdf",
+     "read": "checked"
+    },
+    {
      "id": "policy:ffx-quiet",
      "topic": "amount",
      "text": "From $10,000 and under $200,000, the county still competes a service, without having to announce it.",
@@ -184,6 +210,13 @@
      "url": "https://www.fairfaxcounty.gov/procurement/sites/procurement/files/assets/documents/FY2027%20Purchasing%20Resolution.pdf",
      "dated": "July 14, 2026",
      "saved_as": "seed/rules/source/va-fairfax-county-fairfax-county-purchasing-resolution-2026.pdf",
+     "read": "checked"
+    },
+    {
+     "label": "Fairfax County Construction Management and Design-Build Manuals",
+     "url": "https://www.fairfaxcounty.gov/procurement/sites/procurement/files/assets/documents/constructionresolution.pdf",
+     "dated": "September 12, 2017",
+     "saved_as": "research/documents/washington-dc/fairfax-county-construction-resolution.pdf",
      "read": "checked"
     }
    ],
@@ -540,6 +573,333 @@
    }
   },
   {
+   "id": "gov_md_frederick-county-public-schools",
+   "name": "Frederick County Public Schools",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "MD",
+    "kind": "school_district",
+    "county": "Frederick",
+    "metro": "Washington, DC",
+    "people": 47681
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-26",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Up to $25,000",
+     "from": 0,
+     "needs": "No quotes needed",
+     "set_by": [
+      "local"
+     ],
+     "approver": "Purchasing manager"
+    },
+    {
+     "amount": "Over $25,000, up to $50,000",
+     "from": 25000,
+     "needs": "Two quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": "Purchasing manager"
+    },
+    {
+     "amount": "Over $50,000, up to $100,000",
+     "from": 50000,
+     "needs": "Quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": "Purchasing manager"
+    },
+    {
+     "amount": "Over $100,000",
+     "from": 100000,
+     "needs": "A formal bid",
+     "set_by": [
+      "state",
+      "local"
+     ],
+     "approver": "Purchasing manager"
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:fck-small",
+     "topic": "amount",
+     "text": "Up to $25,000, the regulation asks for no quotes.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "exceeds $25,000 but is not more than $50,000",
+     "cite": null,
+     "url": "https://apps.fcps.org/legal/documents/205-01",
+     "read": "checked"
+    },
+    {
+     "id": "policy:fck-manager",
+     "topic": "approve",
+     "text": "The purchasing manager can sign contracts of $50,000 or less.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "Purchasing manager",
+     "quote": "valued at $50,000, or less, on their behalf",
+     "cite": null,
+     "url": "https://apps.fcps.org/legal/documents/205-01",
+     "read": "checked"
+    },
+    {
+     "id": "policy:fck-coop",
+     "topic": "contract",
+     "text": "The district can buy from a contract another public body or a buying group awarded, as long as the lead agency followed public bidding procedures.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "as long as the lead agency for the contract follows public bidding procedures.",
+     "cite": null,
+     "url": "https://apps.fcps.org/legal/documents/205-01",
+     "read": "checked"
+    },
+    {
+     "id": "route:fck-r-sole-small",
+     "topic": "special",
+     "text": "The district can buy from the only source under $50,000 with the purchasing manager’s approval.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The purchasing manager approves.",
+     "quote": "Sole source procurement is not permissible unless a requirement is available from only one source.",
+     "cite": "Regulation 205-01 § D.4.c.2",
+     "url": "https://apps.fcps.org/legal/documents/205-01",
+     "read": "checked"
+    },
+    {
+     "id": "route:fck-r-emergency",
+     "topic": "special",
+     "text": "The district can make emergency repairs from one source when time matters for safety.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The associate superintendent of fiscal services and the superintendent authorize it.",
+     "quote": "will be authorized to make single source procurements, when time is of the essence in securing the building, occupants or nearby residents.",
+     "cite": "Regulation 205-01 § D.4.d",
+     "url": "https://apps.fcps.org/legal/documents/205-01",
+     "read": "checked"
+    },
+    {
+     "id": "route:fck-r-services",
+     "topic": "exempt",
+     "text": "The district can negotiate for human, social and educational services given directly to people in need.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The superintendent or a designee awards it.",
+     "quote": "A contract for human, social, or educational services to be provided directly to individuals with disabilities",
+     "cite": "Regulation 205-01 § D.4.b",
+     "url": "https://apps.fcps.org/legal/documents/205-01",
+     "read": "checked"
+    },
+    {
+     "id": "route:fck-r-books",
+     "topic": "exempt",
+     "text": "The district can buy books and other materials of instruction without bids.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Exceptions to competitive procurement, by state definition, apply to the purchase of books and other materials of instruction",
+     "cite": "Regulation 205-01 § D.7.a",
+     "url": "https://apps.fcps.org/legal/documents/205-01",
+     "read": "checked"
+    },
+    {
+     "id": "route:fck-r-software",
+     "topic": "exempt",
+     "text": "The district can buy instructional software without bids.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "FCPS interprets instructional software, when used in addition to, or in lieu of, textbooks or materials of instruction, to be exempt from competitive procurement.",
+     "cite": "Regulation 205-01 § D.7.b",
+     "url": "https://apps.fcps.org/legal/documents/205-01",
+     "read": "checked"
+    },
+    {
+     "id": "policy:fck-two",
+     "topic": "amount",
+     "text": "Over $25,000 and up to $50,000, the district asks at least two vendors for informal quotes.",
+     "from": 25000,
+     "above": true,
+     "quotes": 2,
+     "approver": null,
+     "quote": "an informal request for quotation will be issued to at least two vendors and documented.",
+     "cite": null,
+     "url": "https://apps.fcps.org/legal/documents/205-01",
+     "read": "checked"
+    },
+    {
+     "id": "policy:fck-written",
+     "topic": "amount",
+     "text": "Over $50,000 and up to $100,000, the Purchasing Department sends out a formal request for quotes. The regulation gives no number.",
+     "from": 50000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "a formal request for quotation will be issued.",
+     "cite": null,
+     "url": "https://apps.fcps.org/legal/documents/205-01",
+     "read": "checked"
+    },
+    {
+     "id": "route:fck-r-sole-large",
+     "topic": "special",
+     "text": "The district can buy from the only source over $50,000 once its top officers approve.",
+     "from": 50000,
+     "above": false,
+     "quotes": null,
+     "approver": "The purchasing manager, the associate superintendent of fiscal services and the superintendent approve.",
+     "quote": "Sole source procurement is not permissible unless a requirement is available from only one source.",
+     "cite": "Regulation 205-01 § D.4.c.2",
+     "url": "https://apps.fcps.org/legal/documents/205-01",
+     "read": "checked"
+    },
+    {
+     "id": "policy:fck-formal",
+     "topic": "amount",
+     "text": "Over $100,000, the district advertises for sealed bids or proposals.",
+     "from": 100000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "or services exceeding $100,000.",
+     "cite": null,
+     "url": "https://apps.fcps.org/legal/documents/205-01",
+     "read": "checked"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 14137",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "BuyBoard National",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the BuyBoard National member list",
+       "url": "https://app.buyboard.com/Reports/CurrentCustomers_National.pdf",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "Choice Partners",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Choice Partners member table",
+       "url": "https://www.choicepartners.org/view-members/",
+       "as_of": "2026-11-14"
+      }
+     }
+    },
+    {
+     "name": "E&I Cooperative Services",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the E&I member directory",
+       "url": "https://www.eandi.org/member-center/member-locator/",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "COG Cooperative Purchasing Program",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the member list COG Cooperative Purchasing Program publishes. The list has no date",
+       "url": "https://www.mwcog.org/purchasing-and-bids/cooperative-purchasing/member-links/",
+       "as_of": null
+      }
+     }
+    },
+    {
+     "name": "Maryland Education Enterprise Consortium (MEEC)",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the member list Maryland Education Enterprise Consortium (MEEC) publishes. The list has no date",
+       "url": "https://www.meec-edu.org/membership/current-members/",
+       "as_of": null
+      }
+     }
+    },
+    {
+     "name": "Mid-Atlantic Purchasing Team (MAPT)",
+     "facts": {
+      "listed": {
+       "status": "lead",
+       "proof": "Named in a shared-use clause of Mid-Atlantic Purchasing Team (MAPT). Use isn't shown. The list is from 2019, so check that it still holds",
+       "url": "https://ocp.dc.gov/sites/default/files/dc/sites/ocp/publication/attachments/MAPT_Cooperative_Rider_Clause.pdf",
+       "as_of": "2019-01-01"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Frederick County Public Schools Regulation 205-01, Purchasing",
+     "url": "https://apps.fcps.org/legal/documents/205-01",
+     "dated": null,
+     "saved_as": "research/documents/washington-dc/fairfax-county-public-schools-fcps-legal-document-205-01.pdf",
+     "read": "checked"
+    }
+   ],
+   "waiting": null,
+   "notes": [
+    "The regulation shows no date. State law sets the $100,000 line for school buildings, supplies and equipment."
+   ],
+   "missing": [
+    "The district's own co-op guidelines, Regulation 200-22, which this regulation points to."
+   ],
+   "law": {
+    "as": "MD school_district",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
    "id": "gov_md_prince-george-s-county-government",
    "name": "Prince George's County",
    "also_called": [
@@ -555,14 +915,23 @@
    },
    "local": {
     "status": "read",
-    "read_on": "2026-12-25",
+    "read_on": "2026-12-26",
     "looked_on": null,
     "found": null
    },
    "limits": [
     {
-     "amount": "Up to $30,000",
+     "amount": "Up to $10,000",
      "from": 0,
+     "needs": "No quotes needed",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $10,000, up to $100,000",
+     "from": 10000,
      "needs": "Quotes",
      "set_by": [
       "local"
@@ -570,10 +939,11 @@
      "approver": null
     },
     {
-     "amount": "Over $30,000",
-     "from": 30000,
+     "amount": "Over $100,000",
+     "from": 100000,
      "needs": "A formal bid",
      "set_by": [
+      "state",
       "local"
      ],
      "approver": null
@@ -581,33 +951,100 @@
    ],
    "local_rules": [
     {
-     "id": "policy:pgc-quotes",
+     "id": "policy:pgc-small",
      "topic": "amount",
-     "text": "Up to $30,000, the county can buy on phone or written quotes.",
+     "text": "Up to $10,000, the county's micro-purchase steps ask for no competition.",
      "from": null,
      "above": false,
      "quotes": null,
      "approver": null,
-     "quote": "may be competitively procured by telephone or written quotations.",
+     "quote": "not require competition.",
      "cite": null,
-     "url": "https://www.princegeorgescountymd.gov/faq/contract-administration-procurement-central-services/what-countys-small-procurement-threshold",
+     "url": "https://mgaleg.maryland.gov/pubs/LegisLegal/County-Legislation/2021-Prince-Georges-County-CB-13-2020.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:pgc-r-tiny",
+     "topic": "exempt",
+     "text": "The county’s bidding rules don’t apply up to $2,500.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Purchases that do not exceed two thousand five hundred dollars ($2500).",
+     "cite": "County Code § 10A-108(a)(16)",
+     "url": "https://mgaleg.maryland.gov/pubs/LegisLegal/County-Legislation/2025-Prince-Georges-County-CB-060-2024.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:pgc-r-governments",
+     "topic": "contract",
+     "text": "The county’s bidding rules don’t apply to what another government provides.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Services or goods that are to be provided by another government agency or",
+     "cite": "County Code § 10A-108(a)(17)",
+     "url": "https://mgaleg.maryland.gov/pubs/LegisLegal/County-Legislation/2025-Prince-Georges-County-CB-060-2024.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:pgc-r-sole",
+     "topic": "special",
+     "text": "The county can negotiate with one supplier when only one source is available or practical.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The purchasing agent awards it.",
+     "quote": "source for the subject contract, the Purchasing Agent is authorized to award a contract by",
+     "cite": "County Code § 10A-114(a)(1)",
+     "url": "https://mgaleg.maryland.gov/pubs/LegisLegal/County-Legislation/2021-Prince-Georges-County-CB-13-2020.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:pgc-r-emergency",
+     "topic": "special",
+     "text": "The county can award without competition in a temporary public emergency.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The purchasing agent finds it necessary, in writing.",
+     "quote": "condition of limited duration that requires immediate action to protect public health, safety,",
+     "cite": "County Code § 10A-114(e)",
+     "url": "https://mgaleg.maryland.gov/pubs/LegisLegal/County-Legislation/2021-Prince-Georges-County-CB-13-2020.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:pgc-quotes",
+     "topic": "amount",
+     "text": "Over $10,000 and up to $100,000, the county uses a simplified small purchase procedure. The code gives no number of quotes.",
+     "from": 10000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "may be entered into according to a",
+     "cite": null,
+     "url": "https://mgaleg.maryland.gov/pubs/LegisLegal/County-Legislation/2021-Prince-Georges-County-CB-13-2020.pdf",
      "read": "checked"
     },
     {
      "id": "policy:pgc-formal",
      "topic": "amount",
-     "text": "Over $30,000, a purchase is past the county's small purchase limit.",
-     "from": 30000,
+     "text": "Over $100,000, a purchase is past the county's small purchase limit.",
+     "from": 100000,
      "above": true,
      "quotes": null,
      "approver": null,
-     "quote": "The County's small procurement threshold is $30,000.",
+     "quote": "to exceed an aggregate amount of One Hundred",
      "cite": null,
-     "url": "https://www.princegeorgescountymd.gov/faq/contract-administration-procurement-central-services/what-countys-small-procurement-threshold",
+     "url": "https://mgaleg.maryland.gov/pubs/LegisLegal/County-Legislation/2021-Prince-Georges-County-CB-13-2020.pdf",
      "read": "checked"
     }
    ],
-   "disagreements": [],
+   "disagreements": [
+    "County Bill CB-13-2020 raises the small purchase limit to $100,000. A county web page still says $30,000."
+   ],
    "coops": [],
    "contracts": {
     "on_file": [],
@@ -616,17 +1053,28 @@
    },
    "documents": [
     {
-     "label": "Prince George's County, What is the County's small procurement threshold?",
-     "url": "https://www.princegeorgescountymd.gov/faq/contract-administration-procurement-central-services/what-countys-small-procurement-threshold",
-     "dated": null,
-     "saved_as": "research/documents/washington-dc/prince-george-s-county-what-is-the-county-s-small-procurement-threshold-county-faq.html",
+     "label": "Prince George's County Bill CB-13-2020, on County Code § 10A-115",
+     "url": "https://mgaleg.maryland.gov/pubs/LegisLegal/County-Legislation/2021-Prince-Georges-County-CB-13-2020.pdf",
+     "dated": "July 14, 2020",
+     "saved_as": "research/documents/washington-dc/prince-george-s-county-county-bill-cb-13-2020.pdf",
+     "read": "checked"
+    },
+    {
+     "label": "Prince George's County Bill CB-060-2024",
+     "url": "https://mgaleg.maryland.gov/pubs/LegisLegal/County-Legislation/2025-Prince-Georges-County-CB-060-2024.pdf",
+     "dated": "December 18, 2024",
+     "saved_as": "research/documents/washington-dc/prince-george-s-county-county-bill-cb-060-2024.pdf",
      "read": "checked"
     }
    ],
    "waiting": null,
-   "notes": [],
+   "notes": [
+    "The county's own web answer still says the small purchase line is $30,000. The council raised it to $100,000 in July 2020, so ask which one the buyer uses.",
+    "Purchases of $1 million or less are set aside for small businesses based in the county (CB-030-2023)."
+   ],
    "missing": [
-    "The county code's purchasing rules, subtitle 10A, including the approval line and co-ops."
+    "Who approves by amount, and whether the county can use co-ops.",
+    "The regulations that set the steps for small and micro-purchases."
    ],
    "law": {
     "as": "MD county",

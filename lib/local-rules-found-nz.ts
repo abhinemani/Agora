@@ -8,6 +8,7 @@ import type { RuleSource } from "./types";
 const read = (label: string, url: string, dated: string | null): RuleSource => ({ label, url, dated, how: "official" });
 const READ = "2026-12-26";
 
+const FREDERICK = read("Frederick County Public Schools Regulation 205-01, Purchasing", "https://apps.fcps.org/legal/documents/205-01", null);
 const NASSAU = read("Nassau County Purchasing, archived page", "https://archive.nassaucountyny.gov/agencies/Purchasing/index.html", null);
 const KING = read("King County Procurement of Goods and Services, policy CON 7-24-1-EP", "https://kingcounty.gov/-/media/king-county/depts/executive-services/policies/documents/con-7-24-1-ep.pdf", "May 6, 2026");
 const KING_CODE = read("King County Ordinance 18594, on Code section 2.93.050", "https://aqua.kingcounty.gov/Council/Clerk/OldOrdsMotions/Ordinance 18594.pdf", "October 30, 2017");
@@ -130,5 +131,19 @@ export const FOUND_NZ_POLICIES: LocalPolicy[] = [
     ],
     missing: [],
     notes: ["The manual was last revised on October 26, 2021. State law has asked for a bid only above $100,000 since September 1, 2025. The county's lower figure decides until it changes it."],
+  },
+  // Washington DC
+  {
+    agency: "Frederick County Public Schools", state: "MD", entity: "school_district", metro: "Washington DC", read_on: READ, main: FREDERICK,
+    rules: [
+      { id: "fck-small", kind: "discretion", from: 0, above: false, text: "Up to $25,000, the regulation asks for no quotes.", quote: "exceeds $25,000 but is not more than $50,000", source: FREDERICK },
+      { id: "fck-two", kind: "quotes", from: 25_000, above: true, quotes: 2, text: "Over $25,000 and up to $50,000, the district asks at least two vendors for informal quotes.", quote: "an informal request for quotation will be issued to at least two vendors and documented.", source: FREDERICK },
+      { id: "fck-written", kind: "quotes", from: 50_000, above: true, quotes: null, text: "Over $50,000 and up to $100,000, the Purchasing Department sends out a formal request for quotes. The regulation gives no number.", quote: "a formal request for quotation will be issued.", source: FREDERICK },
+      { id: "fck-formal", kind: "formal", from: 100_000, above: true, text: "Over $100,000, the district advertises for sealed bids or proposals.", quote: "or services exceeding $100,000.", source: FREDERICK },
+      { id: "fck-manager", kind: "approval", from: 0, above: false, who: "Purchasing manager", text: "The purchasing manager can sign contracts of $50,000 or less.", quote: "valued at $50,000, or less, on their behalf", source: FREDERICK },
+      { id: "fck-coop", kind: "coop", from: null, above: false, text: "The district can buy from a contract another public body or a buying group awarded, as long as the lead agency followed public bidding procedures.", quote: "as long as the lead agency for the contract follows public bidding procedures.", source: FREDERICK },
+    ],
+    missing: ["The district's own co-op guidelines, Regulation 200-22, which this regulation points to."],
+    notes: ["The regulation shows no date. State law sets the $100,000 line for school buildings, supplies and equipment."],
   },
 ];

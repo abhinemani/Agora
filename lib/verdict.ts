@@ -313,7 +313,8 @@ export function decide(f: VerdictFacts): Verdict {
           ? `${typical ? "Probably" : "Yes"}, if it costs ${upTo}`
           : total == null
             ? "Yes, once there's a price"
-            : `${unread && !onContract ? "Probably" : "Yes"}, with ${nQuotes}`
+            // A contract already covers it, so one quote under that contract is enough, however many a purchase off contract needs.
+              : onContract ? "Yes, with a quote" : `${unread ? "Probably" : "Yes"}, with ${nQuotes}`
         : f.cover === "join" || f.cover === "none" || kind === "act_first"
           ? kind === "act_first" && f.cover === "open"
             ? "Yes, once purchasing agrees"

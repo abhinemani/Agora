@@ -257,7 +257,7 @@ export function rulesReaching(who: Who, on = today()): RuleStackOf {
     return r && reach !== "no" ? [{ ...ruleOfRoute(r), reaches: reach === "yes" ? "yes" : "check", also: [] }] : [];
   });
   const byKey = new Map(routes.map((r) => [r.key, r]));
-  const mine = (r: Rule) => (r.layer === "federal" || r.reach.state === who.state) && r.reach.gov === null && (!r.reach.entity || r.reach.entity.includes(who.entity));
+  const mine = (r: Rule) => (r.layer === "federal" || r.reach.state === who.state) && r.reach.gov === null && (!r.reach.entity || r.reach.entity.includes(who.entity)) && (!r.reach.only || reaches({ only: r.reach.only, gov: null, entity: who.entity }, who) !== "no");
   const lines = [
     ...stateLaw(who.state, who.entity).map((r: StateLaw) => ruleOfLine(r, { state: who.state, gov: null, entity: r.entities })),
     ...(held?.rules ?? []).map((r) => ruleOfLine(r, { state: who.state, gov: held!.agency, entity: [held!.entity] })),

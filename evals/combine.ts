@@ -8,6 +8,7 @@ import { EXTRA_RULES } from "../lib/extra-rules";
 import { STATE_LAW } from "../lib/local-rules";
 import { askerOf, askersIn, ladderOf, stackOf } from "../lib/rule-lanes";
 import type { Who } from "../lib/route-facts";
+import { rulesReaching } from "../lib/rulebook";
 import { allStateRules } from "../lib/state-rules";
 import { legalRoutesOf, legalStates, programsOf } from "../lib/shared-routes";
 import type { EntityType } from "../lib/types";
@@ -171,6 +172,7 @@ export const COMBINE_CASES: Case[] = [
         const asker = askerOf("gov_tx_dallas-area-rapid-transit");
         return Boolean(asker) && stackOf({ asker: asker!, item: "radios", total: 80000, grant: true, coop: true, via: "sourcewell" }).answer.word === "No" && stackOf({ asker: asker!, item: "buses", total: 80000, grant: true, coop: true, via: "sourcewell" }).answer.word === "Yes, if";
       }),
+      is<B>("nor does its list of rules carry a water district's", () => !rulesReaching(who("Dallas Area Rapid Transit", "special_district")).rules.some((r) => /^txwx?-/.test(r.id)) && rulesReaching(WATER).rules.some((r) => r.id === "txwx-notice")),
       is<B>("an authority under a chapter nobody has read still can't be told", (v) => v.other.answer.word === "Can't tell yet"),
     ],
   },

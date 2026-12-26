@@ -239,6 +239,7 @@ const STATUS: Record<LineStatus, { mark: string; word: string; tone: string }> =
   needed: { mark: "→", word: "Needed", tone: "bg-primary-lighter text-primary-darker" },
   confirm: { mark: "?", word: "Check", tone: "bg-warning-lighter text-ink" },
   info: { mark: "i", word: "Note", tone: "bg-base-lightest text-base-darker" },
+  blocked: { mark: "✕", word: "Not allowed", tone: "bg-error-lighter text-error-darker" },
 };
 const ORDER: LayerId[] = ["agency", "state", "contract", "money", "approval", "paperwork"];
 

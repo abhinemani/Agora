@@ -55,9 +55,11 @@ export default async function BuyPage({ searchParams }: { searchParams: Search }
   const total = dollars(one(q.cost).slice(0, 14)) || null;
   const grant = one(q.grant) === "1";
   const coop = one(q.coop) === "1";
+  const via = coop ? one(q.via).slice(0, 40) : "";
   const who = own ? undefined : asker?.key;
   const flags = { ...(grant ? { grant: "1" } : {}), ...(coop ? { coop: "1" } : {}) };
   const here = { who, ...(item && total ? { item, cost: String(total) } : {}), ...flags };
+  const viaHref = (id: string | null) => href({ ...here, via: id ?? undefined });
   const swap = { grantHref: href({ ...here, grant: grant ? undefined : "1" }), coopHref: href({ ...here, coop: coop ? undefined : "1" }) };
   const metro = METROS.find((m) => m.id === one(q.metro)) ?? (asker ? metroOf(asker.state, asker.name) : null) ?? METROS[0];
   const savedAs = saved ? `${saved.name}, ${saved.state}` : null;
@@ -98,7 +100,7 @@ export default async function BuyPage({ searchParams }: { searchParams: Search }
               See everything {asker.said} can buy
             </Link>
           </p>
-          <RuleStack stack={stackOf({ asker, ...one_purchase, grant, coop })} {...one_purchase} grant={grant} coop={coop} {...swap} />
+          <RuleStack stack={stackOf({ asker, ...one_purchase, grant, coop, via })} {...one_purchase} grant={grant} coop={coop} {...swap} viaHref={viaHref} />
         </>
       )}
       {asker && !one_purchase && (

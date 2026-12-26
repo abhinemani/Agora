@@ -4,12 +4,15 @@
 
 import { govSlug, limitsFor } from "./buy-routes";
 import { bandFor, federalMicro, reaches, ruleAt, rulesAt, rulesFor, rulesOwner, stepAt, type ItemLimits, type RuleSet } from "./buying-rules";
+import { answerOf, type Answer } from "./answers";
+import { lawRead } from "./can-buy";
 import { findGovernment, getGovernment, peopleIn } from "./directory";
 import { homeRuleIn, homeRuleOf } from "./home-rule";
 import { heldPolicy, LOCAL_POLICIES, stateLaw } from "./local-rules";
 import { AS, aGov, plainFlags, theGov, type AsKind } from "./route-words";
 import { ruleMap, ruleSteps, type RuleLine, type RuleMap } from "./rule-map";
 import { stateRule } from "./state-rules";
+import { lawsFor, programsOf, sharedFacts, type FittedLaw, type Program } from "./shared-routes";
 import type { Buyer, CheckSource, EntityType } from "./types";
 import { decide, type Verdict } from "./verdict";
 
@@ -54,6 +57,14 @@ export interface Asker {
 }
 
 const KIND: Record<string, string> = { municipality: "city", county: "county", school_district: "school district" };
+/** Kinds with a law of their own that has been read in one state, offered there and nowhere else. */
+const ALSO: Record<string, { key: string; name: string; entity: EntityType }[]> = {
+  TX: [
+    { key: "water", name: "a Texas water district under chapter 49", entity: "special_district" },
+    { key: "agency", name: "a Texas state agency", entity: "state_agency" },
+  ],
+};
+const KIND_WORD: Partial<Record<EntityType, string>> = { ...KIND, special_district: "district", state_agency: "agency" };
 
 /** Everyone the page can answer for: the governments whose rules are read, and any city, county or school district of a state. */
 export function askersIn(code: string): Asker[] {
@@ -61,7 +72,8 @@ export function askersIn(code: string): Asker[] {
   if (!st) return [];
   const read = LOCAL_POLICIES.filter((p) => p.state === code).map((p) => ({ key: `${code.toLowerCase()}.${govSlug(p.agency)}`, state: code, name: p.agency, said: theGov(p.agency), entity: p.entity, read: true, named: true }));
   const any = (Object.keys(AS) as AsKind[]).map((k) => ({ key: `${code.toLowerCase()}.${k}`, state: code, name: aGov(st.state, KIND[AS[k].entity]), said: aGov(st.state, KIND[AS[k].entity]), entity: AS[k].entity as EntityType, read: false, named: false }));
-  return [...read, ...any];
+  const also = (ALSO[code] ?? []).map((x) => ({ key: `${code.toLowerCase()}.${x.key}`, state: code, name: x.name, said: x.name, entity: x.entity, read: false, named: false }));
+  return [...read, ...any, ...also];
 }
 /** One of those by its key, or any city, county or school district by its directory id. */
 export function askerOf(key: string): Asker | null {
@@ -116,12 +128,20 @@ export interface Stack {
   winner: string;
   /** The buying step itself, in a few words. */
   takes: { title: string; text: string };
+  /** Whether it is allowed, and what is left to do or to find out. */
+  answer: Answer;
+  /** The laws that can let it use somebody else's contract, and the programs to pick from. Empty where nobody has read them. */
+  laws: FittedLaw[];
+  programs: Program[];
+  program: Program | null;
   /** Lines under whose heading they belong. */
   lines: Record<LaneId | "contract", RuleLine[]>;
 }
 
-export function stackOf(q: { asker: Asker; item: string; total: number; grant: boolean; coop: boolean }): Stack {
+export function stackOf(q: { asker: Asker; item: string; total: number; grant: boolean; coop: boolean; via?: string }): Stack {
   const { asker, item, total, grant, coop } = q;
+  const programs = coop ? programsOf(asker.state) : [];
+  const program = programs.find((p) => p.id === q.via) ?? null;
   const st = stateRule(asker.state)!;
   const who = { state: asker.state, name: asker.name, entity: asker.entity, population: asker.read ? peopleIn({ name: asker.name, state: asker.state }) : (asker.population ?? null) };
   const limits = limitsFor(who, item);
@@ -129,7 +149,9 @@ export function stackOf(q: { asker: Asker; item: string; total: number; grant: b
   const buyer = { name: asker.name, state: asker.state, entity_type: asker.entity, population: who.population } as Buyer;
   const funding = grant ? ("yes" as const) : ("no" as const);
   const row = { state: st.state, authority: asker.entity === "school_district" ? st.schools : st.local, quotes: st.quotes, formal_bid: st.formal_bid, source: st.threshold_source };
-  const map = ruleMap({ rules, state: asker.state, entity: asker.entity, row, total, item, route: coop ? "coop" : "open_market", funding });
+  const facts = { rules, state: asker.state, entity: asker.entity, row, total, item, route: coop ? ("coop" as const) : ("open_market" as const), funding, shared: program ? sharedFacts(who, item, [program]) : null };
+  const map = ruleMap(facts);
+  const answer = answerOf(facts, map, { said: asker.said, law_unread: asker.named && !lawRead(who) });
   const verdict = decide({ rules, buyer, item, total, cover: coop ? "open" : "off_contract", contract: coop ? "a co-op contract" : null, supplier: null, coop: coop ? "a co-op" : null, funding, state: { state: st.state, quotes: st.quotes, formal_bid: st.formal_bid, source: st.threshold_source } });
 
   const lanes = [federalLane(rules, item, total, grant), stateLane(asker, item, total, st.state, limits), localLane(asker, rules, total)];
@@ -141,7 +163,7 @@ export function stackOf(q: { asker: Asker; item: string; total: number; grant: b
   const closed = rules.limits?.closed ? ((rules.limits.whose === "own" ? "local" : "state") as LaneId) : null;
   const decides: LaneId[] = closed ? [closed] : [...(fed ? (["federal"] as const) : []), ...said];
   const lines = { federal: map.lines.filter((l) => l.layer === "money"), state: map.lines.filter((l) => l.layer === "state" || isStatePaper(l, asker)), local: map.lines.filter((l) => l.layer === "agency" || l.layer === "approval" || (l.layer === "paperwork" && !isStatePaper(l, asker))), contract: coop ? map.lines.filter((l) => l.layer === "contract") : [] };
-  return { asker, verdict, map, lanes, decides, settled, winner: winnerOf({ lanes, decides, asker, state: st.state, total, settled, closed: Boolean(closed), coop }), takes: takesOf(map, settled, decides, Boolean(closed), coop), lines };
+  return { asker, verdict, map, answer, laws: coop ? lawsFor(who, item, program) : [], programs, program, lanes, decides, settled, winner: winnerOf({ lanes, decides, asker, state: st.state, total, settled, closed: Boolean(closed), coop }), takes: takesOf(map, settled, decides, Boolean(closed), coop), lines };
 }
 
 const isStatePaper = (l: RuleLine, who: Asker) => l.layer === "paperwork" && stateLaw(who.state, who.entity).some((r) => r.id === l.id);
@@ -193,7 +215,7 @@ function stateLane(asker: Asker, item: string, total: number, state: string, min
 }
 
 function localLane(asker: Asker, rules: RuleSet, total: number): Lane {
-  const kind = KIND[asker.entity];
+  const kind = KIND_WORD[asker.entity];
   if (!rules.policy) return { id: "local", name: asker.named ? `${cap(whose(asker.said))} own rules` : `The ${kind}'s own rules`, status: "unread", spans: [], need: null, asks: "Ask purchasing", why: `A ${kind} usually has limits of its own, which can be lower than the state's. Agora hasn't read them.`, doubt: null, source: null };
   const base = { id: "local" as const, name: rulesOwner(rules), status: "applies" as const };
   const own = rules.limits?.whose === "own" ? rules.limits : null;
@@ -212,7 +234,7 @@ function winnerOf(q: { lanes: Lane[]; decides: LaneId[]; asker: Asker; state: st
   const { lanes, decides, asker, state, settled, closed } = q;
   const [fed, st, local] = lanes;
   const me = cap(asker.said);
-  const kind = KIND[asker.entity];
+  const kind = KIND_WORD[asker.entity];
   const price = usd(q.total);
   const terms = fed.need === "quotes" ? " The grant adds the federal rules on top." : "";
   if (closed) return `${decides[0] === "local" ? me : `${state} law`} treats this apart, whatever it costs.${terms}`;
@@ -338,7 +360,7 @@ function rungOf(s: Stack, c: { from: number; above: boolean }, next: { from: num
   const setters = lanes.filter((l) => own !== null && own !== "none" && l.need === own && !(l === local && blank));
   const by = setters.length ? setters : own === "none" ? (local.need === "none" ? [local] : law.need === "none" ? [law] : [fed]) : [];
   const approval = map.approver_known ? map.lines.find((l) => l.layer === "approval") : undefined;
-  const kind = KIND[asker.entity];
+  const kind = KIND_WORD[asker.entity];
   // The government's own words say most, then the state's.
   const says = [...by].reverse()[0];
   const plain =

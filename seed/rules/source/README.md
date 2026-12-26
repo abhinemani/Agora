@@ -216,6 +216,9 @@ These were downloaded on December 25 and 26, 2026, from sites whose robots rules
 | `phoenix-council-minutes-2024-06-12.pdf` | Phoenix City Council, formal minutes, June 12, 2024 | https://www.phoenix.gov/content/dam/phoenix/cityclerksite/city-council-meeting-files/2024/6-12-24%20Formal%20Minutes-FINAL.pdf |
 | `phoenix-council-minutes-2025-06-18.pdf` | Phoenix City Council, formal minutes, June 18, 2025 | https://www.phoenix.gov/content/dam/phoenix/cityclerksite/city-council-meeting-files/2025/6-18-25%20Formal%20Minutes-FINAL.pdf |
 | `phoenix-transit-procurement-policy.pdf` | Phoenix Public Transit Department, procurement policy for third-party contracting | https://www.phoenix.gov/content/dam/phoenix/publictransitsite/documents/City_of_Phoenix_Procurement_Policy_for_Third-Party_Contracting.pdf |
+| `us-2-cfr-200-318-2025.xml` | 2 CFR 200.318, general procurement standards, 2025 annual edition | https://www.govinfo.gov/content/pkg/CFR-2025-title2-vol1/xml/CFR-2025-title2-vol1-sec200-318.xml |
+| `us-2-cfr-200-320-2025.xml` | 2 CFR 200.320, procurement methods, 2025 annual edition | https://www.govinfo.gov/content/pkg/CFR-2025-title2-vol1/xml/CFR-2025-title2-vol1-sec200-320.xml |
+| `us-fta-circulars-notice-2025.pdf` | Federal Transit Administration, notice on its procurement circular, 90 Fed. Reg. 4845 (January 16, 2025); that page only | https://www.govinfo.gov/content/pkg/FR-2025-01-16/pdf/2025-00992.pdf |
 | `ut-code-63g-6a-103.pdf` | Utah Code § 63G-6a-103, the version replaced on October 14, 2025 | https://le.utah.gov/xcode/Title63g/Chapter6a/C63G-6a-S103_2025050720250507.pdf |
 | `ut-sb-164-2026.pdf` | Utah Senate Bill 164 (2026), enrolled | https://le.utah.gov/Session/2026/bills/enrolled/SB0164.pdf |
 | `vt-league-model-purchasing-policy.pdf` | Vermont League of Cities and Towns, model purchasing policy | https://www.vlct.org/node/346 |

@@ -1,0 +1,346 @@
+{
+ "about": "Where each of the 35 Texas and federal rules in the handoff of December 26, 2026 lives in Agora, by record id. `law:` names a line in lib/local-rules.ts and `home:` one in home-rule.json. `new` lists the ones Agora didn't hold before, and `note` is where the row and the law's own words differ. No record was replaced or removed.",
+ "rules": [
+  {
+   "id": "TX-CITY-01",
+   "records": [
+    "txc-small",
+    "law:tx-formal-city"
+   ],
+   "new": []
+  },
+  {
+   "id": "TX-CITY-02",
+   "records": [
+    "txx-hub"
+   ],
+   "new": [
+    "txx-hub"
+   ]
+  },
+  {
+   "id": "TX-CITY-03",
+   "records": [
+    "txc-calamity",
+    "txc-safety",
+    "txc-damage",
+    "txc-services",
+    "txc-daywork",
+    "txc-land",
+    "txc-patent",
+    "txc-books",
+    "txc-utilities",
+    "txc-parts",
+    "txc-libexcl",
+    "txc-museum",
+    "txc-rare",
+    "txc-assess",
+    "txc-deficit",
+    "txc-developer",
+    "txc-auction",
+    "txc-closing",
+    "txc-surplus",
+    "txc-cog",
+    "txc-blind",
+    "txc-resale",
+    "txc-power",
+    "txc-ads"
+   ],
+   "new": []
+  },
+  {
+   "id": "TX-CITY-04",
+   "records": [
+    "txc-cog"
+   ],
+   "new": []
+  },
+  {
+   "id": "TX-CITY-05",
+   "records": [
+    "txc-change",
+    "txc-change50"
+   ],
+   "new": [
+    "txc-change50"
+   ]
+  },
+  {
+   "id": "TX-CITY-06",
+   "records": [
+    "txx-cdbg"
+   ],
+   "new": [
+    "txx-cdbg"
+   ]
+  },
+  {
+   "id": "TX-CITY-07",
+   "records": [
+    "home:TX"
+   ],
+   "new": []
+  },
+  {
+   "id": "TX-COUNTY-01",
+   "records": [
+    "txk-small",
+    "law:tx-formal-county"
+   ],
+   "new": []
+  },
+  {
+   "id": "TX-COUNTY-02",
+   "records": [
+    "txx-split"
+   ],
+   "new": [
+    "txx-split"
+   ],
+   "note": "The row leaves out part of the test. The law also asks whether the orders went to the same supplier or came from the same officer, and whether the split was meant to avoid a bid."
+  },
+  {
+   "id": "TX-COUNTY-03",
+   "records": [
+    "txk-calamity",
+    "txk-safety",
+    "txk-damage",
+    "txk-services",
+    "txk-daywork",
+    "txk-land",
+    "txk-patent",
+    "txk-books",
+    "txk-utilities",
+    "txk-parts",
+    "txk-food",
+    "txk-auction",
+    "txk-closing",
+    "txk-surplus",
+    "txk-econdev",
+    "txk-vehicle"
+   ],
+   "new": []
+  },
+  {
+   "id": "TX-SCHOOL-01",
+   "records": [
+    "tx-sch-small"
+   ],
+   "new": []
+  },
+  {
+   "id": "TX-SCHOOL-02",
+   "records": [
+    "txx-school-prevails"
+   ],
+   "new": [
+    "txx-school-prevails"
+   ]
+  },
+  {
+   "id": "TX-SCHOOL-03",
+   "records": [
+    "tx-sch-bus"
+   ],
+   "new": []
+  },
+  {
+   "id": "TX-SCHOOL-04",
+   "records": [
+    "txx-school-fees"
+   ],
+   "new": [
+    "txx-school-fees"
+   ]
+  },
+  {
+   "id": "TX-SCHOOL-05",
+   "records": [
+    "tx-sch-dir"
+   ],
+   "new": []
+  },
+  {
+   "id": "TX-WATER-01",
+   "records": [
+    "txw-three"
+   ],
+   "new": [
+    "txw-three"
+   ],
+   "note": "The statute covers construction, equipment, materials and machinery. The row reads as if it covered everything, so services are left as unread."
+  },
+  {
+   "id": "TX-WATER-02",
+   "records": [
+    "txw-three"
+   ],
+   "new": [
+    "txw-three"
+   ]
+  },
+  {
+   "id": "TX-WATER-03",
+   "records": [
+    "txw-small"
+   ],
+   "new": [
+    "txw-small"
+   ]
+  },
+  {
+   "id": "TX-COOP-01",
+   "records": [
+    "tx-coop",
+    "tx-coopstates"
+   ],
+   "new": []
+  },
+  {
+   "id": "TX-COOP-02",
+   "records": [
+    "tx-coop",
+    "tx-coopstates"
+   ],
+   "new": []
+  },
+  {
+   "id": "TX-COOP-03",
+   "records": [
+    "tx-gsa"
+   ],
+   "new": []
+  },
+  {
+   "id": "TX-COOP-04",
+   "records": [
+    "tx-state"
+   ],
+   "new": []
+  },
+  {
+   "id": "TX-COOP-05",
+   "records": [
+    "tx-dir",
+    "tx-dir2",
+    "txx-dir-fee"
+   ],
+   "new": [
+    "tx-dir2",
+    "txx-dir-fee"
+   ]
+  },
+  {
+   "id": "TX-INTER-01",
+   "records": [
+    "tx-interlocal"
+   ],
+   "new": []
+  },
+  {
+   "id": "TX-INTER-02",
+   "records": [
+    "txx-agreement"
+   ],
+   "new": [
+    "txx-agreement"
+   ],
+   "note": "The law has an exception the row leaves out: a city's electric utility may skip the governing body's vote up to $100,000."
+  },
+  {
+   "id": "TX-INTER-03",
+   "records": [
+    "txx-design"
+   ],
+   "new": [
+    "txx-design"
+   ]
+  },
+  {
+   "id": "TX-INTER-04",
+   "records": [
+    "txx-construction",
+    "tx-construction"
+   ],
+   "new": [
+    "txx-construction"
+   ]
+  },
+  {
+   "id": "TX-PROF-01",
+   "records": [
+    "tx-prof"
+   ],
+   "new": []
+  },
+  {
+   "id": "TX-WORKS-01",
+   "records": [
+    "txx-works"
+   ],
+   "new": [
+    "txx-works"
+   ]
+  },
+  {
+   "id": "TX-STATE-01",
+   "records": [
+    "txs-spot"
+   ],
+   "new": [
+    "txs-spot"
+   ]
+  },
+  {
+   "id": "TX-STATE-02",
+   "records": [
+    "txs-informal"
+   ],
+   "new": [
+    "txs-informal"
+   ]
+  },
+  {
+   "id": "US-GRANT-01",
+   "records": [
+    "fedx-procedures"
+   ],
+   "new": [
+    "fedx-procedures"
+   ],
+   "note": "The row was read through a page summary. It is now read in the 2025 edition of the regulation."
+  },
+  {
+   "id": "US-GRANT-02",
+   "records": [
+    "fedx-shared"
+   ],
+   "new": [
+    "fedx-shared"
+   ],
+   "note": "The row was read through a page summary. It is now read in the 2025 edition of the regulation."
+  },
+  {
+   "id": "US-GRANT-03",
+   "records": [
+    "fedx-micro"
+   ],
+   "new": [
+    "fedx-micro"
+   ],
+   "note": "The row was read through a page summary. It is now read in the 2025 edition of the regulation."
+  },
+  {
+   "id": "US-FTA-01",
+   "records": [
+    "fedx-transit",
+    "fedx-transit-terms"
+   ],
+   "new": [
+    "fedx-transit",
+    "fedx-transit-terms"
+   ],
+   "note": "The transit agency's own circular couldn't be opened, so the terms a contract must carry are still a lead. Its notice in the Federal Register was read."
+  }
+ ]
+}

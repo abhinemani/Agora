@@ -1,0 +1,123 @@
+// Guard cases for how one purchase is answered when federal, state and local rules all reach it (lib/can-buy.ts): the
+// invented test purchases from the owner's Texas handoff, its 64 real ones, and the legal routes behind shared contracts.
+
+import type { AnswerWord } from "../lib/answers";
+import { allRoutes } from "../lib/buy-routes";
+import { canBuy, type Bought, type Purchase } from "../lib/can-buy";
+import { EXTRA_RULES } from "../lib/extra-rules";
+import { STATE_LAW } from "../lib/local-rules";
+import { askerOf, stackOf } from "../lib/rule-lanes";
+import type { Who } from "../lib/route-facts";
+import { legalRoutesOf, legalStates, programsOf } from "../lib/shared-routes";
+import type { EntityType } from "../lib/types";
+import handoff from "../seed/rules/handoff/texas.json";
+import type { Case, Check } from "./cases";
+import real from "./fixtures/texas-purchases.json";
+
+const is = <T>(what: string, test: (v: T) => boolean): Check => (r) => (test(r.result as T) ? null : `expected ${what}`);
+const DAY = "2026-12-26";
+const who = (name: string, entity: EntityType): Who => ({ state: "TX", name, entity, population: null });
+const CITY = who("City of Example", "municipality");
+const SCHOOL = who("Example Independent School District", "school_district");
+const COUNTY = who("Example County", "county");
+const WATER = who("a Texas water district under chapter 49", "special_district");
+const buy = (w: Who, item: string, amount: number, x: Partial<Purchase> = {}) => canBuy({ who: w, item, amount: { amount }, money: "local", by: "open", on: DAY, ...x });
+const through = (...programs: string[]) => ({ by: { programs } });
+type B = Record<string, Bought>;
+const has = (b: Bought, re: RegExp) => b.answer.needs.some((n) => re.test(n));
+const BID = /^Run a formal bid/;
+
+/** Where Agora and the method the purchases came with give different answers, and why. A new one is a finding, not a fix. */
+const DIFFER: Record<string, string> = {
+  P61: "The method can't tell without knowing whether inspectors count as a professional service. At $72,000 no state bid is required either way, so Agora says what is left to do.",
+};
+
+export const COMBINE_CASES: Case[] = [
+  {
+    id: "combine.guard.test-purchases",
+    task: "rules_read",
+    title: "The 14 invented Texas purchases get the answers their laws give, on each side of each amount",
+    canned: {},
+    run: async () => ({
+      city100: buy(CITY, "office chairs", 100000),
+      city100c: buy(CITY, "office chairs", 100000.01),
+      city20: buy(CITY, "office chairs", 20000),
+      school: buy(SCHOOL, "furniture", 100000),
+      schoolUnder: buy(SCHOOL, "furniture", 99999.99),
+      bus: buy(SCHOOL, "school buses", 20000),
+      split: buy(COUNTY, "office chairs", 60000, { amount: { amount: 60000, parts: [60000] } }),
+      emergency: buy(COUNTY, "generator", 150000, { claim: "emergency" }),
+      water25: buy(WATER, "pumps", 25000),
+      water150: buy(WATER, "pumps", 150000),
+      water150c: buy(WATER, "pumps", 150000.01),
+      truck: buy(CITY, "fire truck", 400000, through("buyboard")),
+      architect: buy(CITY, "architect", 80000, through("buyboard")),
+      architect271: buy(CITY, "architect", 80000, through("sourcewell")),
+      roof: buy(CITY, "roof construction", 60000, through("buyboard")),
+      roofAt50: buy(CITY, "roof construction", 50000, through("buyboard")),
+      roofCity: buy(CITY, "roof construction", 60000, through("local-contract")),
+      transit: buy(who("Example Transit Authority", "special_district"), "radios", 300000, { ...through("omnia"), money: "transit" }),
+      agency: buy(who("a Texas state agency", "state_agency"), "software", 4000000, { amount: { amount: 4000000, years: 1, renewals: 3 } }),
+    }),
+    expect: [
+      is<B>("a city at exactly $100,000 owes no state bid, and a cent more does", (v) => !has(v.city100, BID) && has(v.city100c, BID)),
+      is<B>("a city at exactly $100,000 is still told to check its own rules", (v) => has(v.city100, /own rules/) && v.city100.answer.word === "Yes, if"),
+      is<B>("a $20,000 city purchase contacts two certified small businesses", (v) => has(v.city20, /two certified small businesses/) && !has(v.city100c, /two certified/)),
+      is<B>("a school at $100,000 needs a listed method, and a cent under doesn't", (v) => has(v.school, BID) && !has(v.schoolUnder, BID)),
+      is<B>("a $20,000 school bus needs competitive bidding", (v) => has(v.bus, BID)),
+      is<B>("two $60,000 county orders count as $120,000", (v) => v.split.counted === 120000 && has(v.split, BID)),
+      is<B>("a county emergency still needs the court's order", (v) => has(v.emergency, /commissioners court must grant/i)),
+      is<B>("a water district needs nothing at $25,000, three bids at $150,000 and a formal bid above it", (v) => !has(v.water25, /bid|Get three/i) && has(v.water150, /^Get three/) && has(v.water150c, BID)),
+      is<B>("a co-op contract stands in for the state's bid, with local rules still to check", (v) => v.truck.answer.word === "Yes, if" && !has(v.truck, BID) && has(v.truck, /own rules on co-ops/)),
+      is<B>("an architect can't be bought through an interlocal co-op", (v) => v.architect.answer.word === "No"),
+      is<B>("a program joined only under chapter 271 is an open question, not a no", (v) => v.architect271.answer.word === "Can't tell yet"),
+      is<B>("building work over $50,000 through a co-op needs the certificate, and at $50,000 doesn't", (v) => has(v.roof, /^A certificate for building work/) && !has(v.roofAt50, /certificate for building/)),
+      is<B>("a city's own contract with no fee only has to check whether the certificate applies", (v) => has(v.roofCity, /^Check whether this applies/) && !has(v.roofCity, /^A certificate/)),
+      is<B>("federal transit money on a co-op contract can't be told yet", (v) => v.transit.answer.word === "Can't tell yet"),
+      is<B>("a year and three renewals at $4 million count as $16 million", (v) => v.agency.counted === 16000000 && has(v.agency, BID)),
+    ],
+  },
+  {
+    id: "combine.guard.real-purchases",
+    task: "rules_read",
+    title: "The 64 real Dallas-Fort Worth purchases get the method's answer, except where a difference is explained",
+    canned: {},
+    run: async () => {
+      const got = real.purchases.map((p) => {
+        const r = canBuy({ who: who(p.agency, (p.law ?? p.entity) as EntityType), item: p.item, amount: p.amount, money: p.money as Purchase["money"], by: p.by as Purchase["by"], claim: (p.claim ?? undefined) as Purchase["claim"], on: p.date });
+        return { id: p.id, want: p.method as AnswerWord, word: r.answer.word, missing: r.answer.missing };
+      });
+      return { read: got.length, differ: got.filter((g) => g.word !== g.want).map((g) => g.id), silent: got.filter((g) => g.word === "Can't tell yet" && !g.missing.every((m) => m.fact && m.who)).map((g) => g.id) };
+    },
+    expect: [
+      is<{ read: number }>("all 64 read", (v) => v.read === 64),
+      is<{ differ: string[] }>(`only the explained differences (${Object.keys(DIFFER).join(", ")})`, (v) => v.differ.join() === Object.keys(DIFFER).join()),
+      is<{ silent: string[] }>("every “can't tell yet” names the missing fact and who has it", (v) => !v.silent.length),
+    ],
+  },
+  {
+    id: "combine.guard.handoff",
+    task: "rules_read",
+    title: "All 35 handoff rules are on file under a record, and every shared contract has its legal route",
+    canned: {},
+    run: async () => {
+      const ids = new Set([...allRoutes().map((r) => r.id), ...EXTRA_RULES.map((r) => r.id), ...STATE_LAW.TX.map((l) => `law:${l.id}`), "home:TX"]);
+      const asker = askerOf("tx.city")!;
+      return {
+        rules: handoff.rules.length,
+        lost: handoff.rules.flatMap((r) => r.records.filter((id) => !ids.has(id))),
+        unquoted: EXTRA_RULES.filter((r) => r.status !== "lead" && !(r.quote && r.cite && r.source.url)).map((r) => r.id),
+        stray: legalStates().flatMap((s) => programsOf(s).flatMap((p) => p.routes.filter((x) => !legalRoutesOf(s).some((l) => l.id === x)))),
+        bare: legalStates().flatMap((s) => legalRoutesOf(s).filter((l) => l.status === "confirmed" && !(l.quote && l.cite && l.source?.url)).map((l) => l.id)),
+        routes: legalRoutesOf("TX").map((l) => l.id).join(""),
+        page: stackOf({ asker, item: "architect", total: 80000, grant: false, coop: true, via: "buyboard" }).answer.word,
+      };
+    },
+    expect: [
+      is<{ rules: number; lost: string[] }>("35 rules, none without a record", (v) => v.rules === 35 && !v.lost.length),
+      is<{ unquoted: string[]; bare: string[] }>("nothing confirmed without its words", (v) => !v.unquoted.length && !v.bare.length),
+      is<{ stray: string[]; routes: string }>("routes A to H, and no program on one that isn't there", (v) => v.routes === "ABCDEFGH" && !v.stray.length),
+      is<{ page: string }>("the page gives the same no", (v) => v.page === "No"),
+    ],
+  },
+];

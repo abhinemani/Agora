@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <base href="/">
+
+    
+    <link rel="stylesheet" href="/tailwind-app.min.css" />
+
+    
+    <link href="https://cdn.syncfusion.com/blazor/31.1.20/styles/tailwind.css" rel="stylesheet">
+
+    
+    
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha384-sHL9NAb7lN7rfvG5lfHpm643Xkcjzp4jFvuavGOndn6pjVqS6ny56CAt3nsEVT4H" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css" integrity="sha384-pmjIAcz2bAn0xukfxADbZIb3t8oRT9Sv0rvO+BR5Csr6Dhqq+nZs59P0pPKQJkEV" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.Default.css" integrity="sha384-wgw+aLYNQ7dlhK47ZPK7FRACiq7ROZwgFNg0m04avm4CaXS+Z9Y7nMu8yNjBKYC+" crossorigin="anonymous">
+
+    
+    <link rel="stylesheet" href="/fontawesome/css/all.min.css">
+
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" integrity="sha384-Gu3KVV2H9d+yA4QDpVB7VcOyhJlAVrcXd0thEjr4KznfaFPLe0xQJyonVxONa4ZC" crossorigin="anonymous">
+
+    
+    <title>Learn about What the City Buys | Kansas City BizCare</title><meta name="theme-color" content="#ffffff">
+    <link rel="icon" type="image/x-icon" href="https://cms-prod.qwal.ly/kcmo-bizcare/media/Logos/favicon.ico" /><link rel="stylesheet" href="https://cms-prod.qwal.ly/kcmo-bizcare/media/wwwroot/css/bizcare_styles_070224.css" asp-append-version="true" /><meta property="og:type" content="website">
+    <meta property="og:url" content="https://bizcare.kcmo.gov/whatthecitybuys" />
+    <meta property="og:title" content="Learn about What the City Buys | Kansas City BizCare" />
+    <meta property="og:description" content="" /><meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://bizcare.kcmo.gov/whatthecitybuys" />
+    <meta property="twitter:title" content="Learn about What the City Buys | Kansas City BizCare" />
+    <meta property="twitter:description" content="" /></head>
+
+<body data-theme="qwally"><div class="qp-public"><!--Blazor:{"type":"server","prerenderId":"352ac70817e042adb5931e425632e537","key":{"locationHash":"D50E75622A56487D8B64126D0E2D8E7CF4199ACFE3F0530B757CA483D25CEF37:2","formattedComponentKey":""},"sequence":0,"descriptor":"CfDJ8IpNAt9eYShJqhp1SvxkYdGJmfL4Wwh1aqXLqDTtqgwDGOi564LvRoxXf1RRjaeD\u002BiCF4FgNtJHI6pr/\u002BCAYwRSpfQujodqQu4TOVcjcvIQ6VOTxvW0u\u002BpJOU3F9Gl52eEM7OvyelNNjh8s3ZyjzyQjGkgQTsp8TJRclVXWtFtKT0vSBGOaE0/mm3iP71RTVhTU4f6yl/JAdCYg1q/dIEolrm04KSlOwD5x3yRKFpw3jLNsIcgik9G4xPEBJwMW3F\u002BE28uaSgSzfcLn8IkiOv6wUAX0xd4kO/cwEfqNcyMAGgcALKZDGPxCgm2v3LOpOS3Q9Qe8QctYJJQea5QayN7xwUPq0UQ8Or8LMXa3ormqNQIi5f2btRRgDzeiPhdfb5h9IqzJaSkgG6CmoGgXwS4uczqWgomUXtgdV1OYFrgFdv5vvZ6D1Z6BjtsuVxRUUXiN4RUcsRiSnoAsLU6mawe9FuzkiHfx8MjOQkKnSp4W3/0in5hapH5GXSzKWPrhH5XRFVl2CVJrqEALe2h\u002BmRRsKOHiI76ks/X/C9xH2PKyUoRhI4SFzM2OFhFzpRvixZl3d8sOvxa2YW4EI0KBUSDI="}--><div class="site-announcements sticky top-0 inset-x-0" role="region" aria-label="Site announcements"><div class="banner bg-red-600" data-id="1"><div class="max-w-7xl mx-auto px-4 py-2 flex items-center gap-3 banner-content text-white"><div class="text-xs flex-1 min-w-0"><p>Happy Holidays! The BizCare office will close on Friday December 25th and will reopen on Monday December 28th.&nbsp;</p></div><button type="button" data-dismiss-banner class="ml-auto inline-flex h-8 w-8 items-center justify-center rounded hover:bg-black/10 text-2xl leading-none" aria-label="Dismiss">
+                            &times;
+                        </button></div></div></div><style>
+    .site-announcements {
+        position: sticky;
+        top: 0;
+        z-index: 2147483647 !important;
+        isolation: isolate;
+    }
+
+    .site-announcements .banner .banner-content {
+        font-size: 14px !important;
+        line-height: 1.25rem !important;
+    }
+
+    .site-announcements .banner .banner-content * {
+        font-size: inherit !important;
+        line-height: inherit !important;
+    }
+
+    .site-announcements .banner .banner-content.text-white,
+    .site-announcements .banner .banner-content.text-white * {
+        color: #fff !important;
+    }
+
+    .site-announcements .banner .banner-content.text-black,
+    .site-announcements .banner .banner-content.text-black * {
+        color: #111827 !important;
+    }
+
+    .site-announcements .banner .banner-content p {
+        margin: 0 !important;
+    }
+
+    /* Rich-text message formatting, ported from QP1's BroadcastBanner.razor. Tailwind's reset removes list bullets and
+       heading sizes, so without these a bulleted message shows as plain lines. The li margin also overrides the
+       public-site "li" spacing from qp1-compat.css, which is too large for a one-line bar. */
+    .site-announcements .banner .banner-content h1,
+    .site-announcements .banner .banner-content h2,
+    .site-announcements .banner .banner-content h3,
+    .site-announcements .banner .banner-content h4,
+    .site-announcements .banner .banner-content h5,
+    .site-announcements .banner .banner-content h6 {
+        font-size: 1em !important;
+        font-weight: 600;
+        margin: 0.125rem 0;
+    }
+
+    .site-announcements .banner .banner-content ul,
+    .site-announcements .banner .banner-content ol {
+        margin: .25rem 0 .25rem 1.25rem;
+        padding: 0;
+    }
+
+    .site-announcements .banner .banner-content ul {
+        list-style-type: disc !important;
+    }
+
+    .site-announcements .banner .banner-content ol {
+        list-style-type: decimal !important;
+    }
+
+    .site-announcements .banner .banner-content li {
+        margin: .125rem 0;
+    }
+
+    .site-announcements .banner .banner-content ul ul {
+        list-style-type: circle !important;
+    }
+
+    .site-announcements .banner .banner-content ul ul ul {
+        list-style-type: square !important;
+    }
+
+    .site-announcements .banner .banner-content a {
+        text-decoration: underline;
+    }
+
+    /* Dismiss button: without this, the "font-size: inherit" rule above shrinks the × to the 14px text size */
+    .site-announcements .banner .banner-content [data-dismiss-banner] {
+        width: 2rem !important;
+        height: 2rem !important;
+        font-size: 1.25rem !important;
+        line-height: 1 !important;
+        display: inline-flex !important;
+        align-items: center !important;
+        justify-content: center !important;
+    }
+</style><!--Blazor:{"prerenderId":"352ac70817e042adb5931e425632e537"}--><div class="flex flex-col min-h-screen"><noscript></iframe></noscript>
+
+        <!--Blazor:{"type":"server","prerenderId":"ed08c19ad1e34637b8eb4014d451bf3d","key":{"locationHash":"19B65E130E43FDC7EAF3EC453B3065475B634EBDE95246F1CE93DC041DAB77E3:8","formattedComponentKey":""},"sequence":1,"descriptor":"CfDJ8IpNAt9eYShJqhp1SvxkYdGIbloAblK5fI44Z4RfxH0r1ZCi07H\u002BYMHtVnr0JUz16FP8Z42zkI75DJ4xYXwMRomXkASv0zUO5VZe8MepDVg5c3boaqdpdp9nzLYTH89b8os\u002B3aRxr/qwXD6MzY\u002BsEhqKl7Y6RHeWV5kQYMasgQOaWExRHDhm\u002BZ4RjoksES8uHvNJIOIEh3O/pK/EyDZhC3\u002BEY5PzPAotjFMTA8BCA1mFqZgD/n6/hrlMdGzGGGj\u002BsOZBYCriNMZVtw6TmWqSy7E13Ubzxjd/Kq0UFgZqfsF9Bkbkwbl0uUapInwZWKq4ZySuRVRytLrwmEWm5v/VF/A0SEtd2C7zGNHVDEt9UjKP939Z4nsKfjtj4gQXjjW2rfcTz1RSVWpbGHItjHOOTVUPkD5Iag9JAk35ynGsL4ASMBdXfv8\u002BPvGXvZQky1K0AmzoMaAC/KibpzlwCz9ZkOxzA4vqKWNj2NxXU3zcDsx9G2kG3Met/PmtRqROMvjMhV6wPljgWEX59tLbwnLsefit6\u002BISFszjWmDtY2VHVu0L5EecCzMAeQQeE6DumjAYnw=="}--><!--Blazor:{"prerenderId":"ed08c19ad1e34637b8eb4014d451bf3d"}-->
+
+        
+        
+
+
+<header><a href="#main-anchor" class="skip-link" aria-label="Skip to main content">
+            Skip to main content
+        </a>
+
+        <div class="relative bg-mainColor-500  w-full"><div class="relative"><!--Blazor:{"type":"server","prerenderId":"3b2ad6781bc74181bbb17718fc73cb61","key":{"locationHash":"5AAB3589694C2B4B436726FFBCB94DCCA2C3E8D548E19C08B9E46BE169FAF1A5:19","formattedComponentKey":""},"sequence":2,"descriptor":"CfDJ8IpNAt9eYShJqhp1SvxkYdHI3okNSASVGgPQogEBshxF47nX5ABnRlKszQAGxWDeF/rldoha8wns1RyZ2ASRoEpVo8TgHQPASWoKOt357134C93l/Tjf113Ha49Uq9pVkgKREmU4Ki3EtFZdhfVipeVf6BJBFJBKWQVtWYEaynnbngvEJfFrf1/gcm5xolWoRtCaNULHZEuV85vLvJohQwiqcklH2JB8iXgTOWgg8ZCcmF0BVCQM9MauzF1sgwUsO/oHo1tSzR2k3eo2xdtDY7CEHuMJc3F22J6P/Us8ehXKmBb6iv6wIZqXBcjER1C2SR4Mtp7ZpJSWUv9ZwYiftWt\u002BhhTRPCOLurtYvMngEyF/EpWSZlKNczB1DerCjDsXzBhus8uyS/tifnVNDXgrXMi3FelIS\u002BE233HgkWZZxxdofunbSCvQzgU/G9jXG6/YLSVhdnl9JIM5lNy66bWNM4wL9hrCn8\u002Brws8ee7xxLfxhFH1XCGlFaw4cJG\u002BUbTff5MjDQbeZbGkz9wCoaeJE1bVOGnMyAl\u002BGIzJrMkAVmq3cbmb4hj16EwamHBTmHFBMWrkMBcH2SCH3r53NCqMLDD8npag1\u002B9K3JBurH1OoVSQPzQGCGe9xXoeNFsrdaammebk7O5KVUz356UzIURC9Fii\u002BW8Q/371s6ui23V7UgnhUrox1YmnqI0dLSowg/JeHMirE1d8qSUdfOoTbaEucc1cZFPjh0QJAgajT24376SW3hd0S3bkP2lgbpRy\u002BdV2dtx3KWYQ8IXWNLqA3j7LoU6wvT63zjJCVtpR1BAGmGYezKXikndqJdJ7Ifq15uMQKbWRbaewP800plJtNC35xP3JwsET\u002BKJ/iUWP5FzJNh5xGkfOfE8cPbDw3w9vqAPjXJqkNpioDnIW3eU7XZClNZvCg/7uS9MkAToO3L7vV4qtX6MRhtwot\u002BpnutmBYJXvDWmi8UKM1vIl109P/UwgnPMevLMbl/iBqZ1lkukPR12qvizInFm91DW7opNPNGD4H5aiuouZb3toOn4gpPHt/3EI7htzljKL2lj2aGkIS9Zxm\u002Bz8aawJrQgpgewREJG3VbIFrqQDnXdm9UFpQX6\u002BurgPxoOR2Iz/xNM9urrXWTe2aiycvDXlPnuk4m0fLqP4Ce5rbogiIfHiwf4PWmRaMkPdwiBinxw3COHMcb6w19i6ew5Wx2EzS/M/vPYesQf0zeg8/HwYwgcuhKRT9lbJe3xI20NaY4Cg77iG2MOUmLAHbr1BqsHg86eJX79EkVFg3QCPjx5xGZR29YnGXCkqXH8gPbNkXH05\u002BGlwIHuZGWXiZ/fTxux/SwDYkAX/AvOmyl7SrO1TDFAeCTYvzubVkJSjAB3123Fb8DMB9o4pUwL6CAEt3vBjyCq7GUW7UqM9NZZjruTG9S7WUdDvSBrYpUMLeo6h2d7ksCkxwmxHwFA82Bw3YXzUB4KVF07a2vL43D3sz02MyU8IILuzwmgdUfK444P9B5XcuCrWG/ga6XKOX/wjgYjewj5aIuh\u002BGcKLnSc/dxb34fnid5SEyVe6gCEq2NytIfP3yGU65e7m2pykmXuS2Mhpxfa0p1\u002BJi/pQUtUQLAVLjTVbWVHZUM3pfWB9SJMex1SmUu8tu6tLv0mNwLmBV1YELkbpZ1YO5uWid25uxY2c7BlcmiQDmsYJmLzJu2imRxSQwpfxnoFiY8YJyWP46x2KrnPXECEPAS7zVS9ujFd\u002BudL3zuLRq7AjURrNnN6fl64VE73mEP3ablEv1NbQFqf53IX3zOJ1yBMR0CTqnIFETpnN7UJERbunbEO9n1f/k4tgGR911\u002Bp22QKzXY\u002BC436BzkIH2WuTvx7vHYo6lb2FXK3uBwtMH7300fC0sEqjiHuA6wfZJlEJzbrp8tUr4VXvYvwjy0ekeknMKHx7aY/BwcNj\u002BbzzJuZTaBC3WLo22r6OAe1p9B0X9p8wxpd0VEAwUs/2IWi3CS3iwVSPm9ivF5AipXrCIrcFVdPByBf54fzvavdpjDQ/D38LGOzkFTuE0FGn1vsMiAbcRFqnGh9cdrG7f8m3tSn0w5xK593iQHBBNigWuLc74yNMkJ/Y52saQQD3iARHQ60qs2xaUmvdnG2E6Y1uV69ofc46o89RH7PnBTQ7u9TY5IFdDRHisAttMpU2Yx2neTWr7TwCjaeUuYnvalVCIgBxk4\u002BLdWqAXAvE8vE99PURP\u002Bj9Tm\u002BVqejxX2zuzSUYzZPtJMhFoOB/LuPCXl9KL4Xf0U20fRac5\u002B5nuZpvTiesCJ/2nqVGD76JqtdSP4hXPudY8Mge/vgj5cp9ChNV\u002BoofpFypxhKj8J7vP2jQJY3vxfAdU71\u002BDRZl2mmU5Av3bNkljlsKBey/Xp0MeUzx4U5OB5ojyPRpo0SPEcOofNYU2mfyUOUq3ISS0xLuvQkV/AkB69lfYNHhlnwdGuD7MGiKqvN17yMOMSFoT0ulIfj8HFIkuGPR3oNTfWKobu6VB5Sf7sLuo8V4hkraonziWY\u002BAAQbpuoRxGPKOcJw4SNakjGzH\u002BclXotbcZtHNTm2WpS04aZ6SoFqD5NnrVXs4B7cwYyZhmjjuEr3GYi1bw/Sd0Ha\u002BKLdWUBw\u002BK5MJ6NJgcQFnYfS1OrX1z2RoWVqvSP7HjZIkNL4bR583zjDueQ/WWplo0UPe\u002B14Zi8C744hEjaO\u002B0WkPpmRpgVVFu/pLhu\u002B8AtSS65\u002BS/0/bAusojlnIW8bW0XR0rmWCcJElBj31h2aMp/Bm5JZ\u002BblJhRj6j09IVxbR6EdyQ\u002Bswgx64VYm6MmtlR6fUcWSTiHx0Wus87QBhEXDXqvjId7tWLQbXUnXVvD\u002Bkk4wv3ElYbZDxJb5ysh2Nwdd/FNVQ/3d8GhzRdZQtaIDys0JBWjKcHsmVKDfU7vATvB/gWesZ\u002BocKGC7HsE2eDa7eeQlhr93Z6h5RgM\u002Bc/dNGqe2FdhqFE/0I7KA5d7Px8MRSShpruVehO5c5CCKs\u002BxjcmGj9MIAIxYe7FH8GT16vZ06Wqnck0M\u002BFoQpThkVBkToJtpmoiTx4lT9VABbzjgOoCfkyDw0WMcKMSbZfBwEuvJnKrqaf4JAw\u002BXV0MGZrPT5gGGFFUf\u002BWxwxAT3CuPZvhEiFq9BKt/OkDhewvAKrum1OKBAUKNdLihywgOgq\u002BD7kChnQXHS9v7qH4Woa4ouSEOF6sx40XS7mTFlhlrv4akANlAXygEGLSPDuvjBdX\u002B7CjdFKMI01rlnDuaXjQrXQ6DZTbfvp9qXqnUkHy0AihSHkv6TEetMQYS2xV3txRKqAzye2o4GQlXd3rwQMniTVs8wUexQT1JrGj0ly4sD5ASuOufAQZpI3xAVffi2E1oz3KqKh/PJZJMVxTUGiBZmaHezj/wnI3k8nbYcDgCGD/rs/D9gC29S1v8x9Dyin56bj\u002BZ2VoxUS9zxHam1wLD7yV52cii080SNutT7YznyKgvcE5caK8dGV3mpwMMbMp/OULUJgl2bM4wURBF3g2T/1NYd9V2bSX6ih8dCnOj7T2J\u002BTepHZBDGOZnpetCfdGDeklI22n8wiPiEnIxlGB6jwYDGqm/ei31tTFCU33\u002BsA3\u002B5RbTOKzIVeePtX\u002BayGgvWEX7LZA5GIGqui\u002BItMJ6nVNAQbc\u002BwqtK9ESdBHt5OwLo1YxptKqRGDNoBrvpnj/MbIcSqg1JjY/0fNNdI3BWMImqyJAMJeBWm\u002BKlR\u002BKkghfzUos0pgZsk/rQ8s2SDWHFtpHUNcRfvTJeJ9ecew/DmcbN9FSlYzwMbdJPsC3S9GbN/\u002BPGJSzt2teGP8v9ODCNfQ2NQ409ChE9XUs42l/w5InNxcZl17n\u002BFJrFb3wqkHtVwmhtHLpDHleUMeWf0eM7WOqNkCXetrfhqluJBO8HjTHuqlP\u002Bch7BhYh5dhWQPPEYjx1xI/RpkmkDs3ToAByrst8VvrNda5SRxJm2qeEnSdltU42q4ALSArPl3/v0r0FhYYkuU9ch1AvsTWI0GeG5m6B8xOexjaAlj9mOB5sp\u002BjM\u002Brcd8C0HCyc257T62lhqFD\u002B9JRxHBCUVCTouWTUI6TQnlP1K1Zq2X3dLNaSws6K/K7LO1HFCIymBr57i1iBtxnXTelmFRYX3UIlAvVcle2PH08Ek7jPWJZvmwfQno8bE53xugOhpxDzlRUCrym0DCnLDbvUsLp\u002BgjVeb4xwbUD6V5w3FiFhDLPFbz0jv8PZQNdEn8wreOQkdKiEqdBdsLFnqdSB3E60w/CmmA/2rhx0jxlwdyvAx6iWZFL3Fyb9M3pBgXfiTG1If412wWGQUNbPz3ec5c17UUoSC3yNOG57yTWOFTkwNV\u002Bf/XujmTpXnoJW\u002BT6XJSb1O\u002BWXaXTnyaVGT1A67HhXKA/tJbZMpUBMet1pYHDWrd7rzqckWPxRQ3WunNZIx\u002BAVYJceNMTPOuNK/ZTwbK2sRBpfkeQjPAZuZV9j2jpdI0Mv1vnkBYExBRH7s\u002BzrM6Lu91kY9Yi47qCfzABEYCF7jatJuXUHMxQweLLmpWB067GZNNVlwbzDY86yv7iq5gmnHuSFP4j1udA/6iYNE0\u002Buz1oVO97AQsRnSvoR6QfXKTpeJNhDeGnaLV\u002BMqr5aAupur\u002B/WutoyK3v39G4lNQUiqoC3WLU9ScVm4yJM8BJItXjvbKGAAvQmaB9xgTbXxMvizay1BEJcMqsLNVwBQTBUK8MdHcc/2thcsPva2MLLSImTKIzWu1pruNZDdqY\u002B4qvqzz3ibEDN67OZyRkPRNBdkasw9BLw4yLSStN5YV\u002BmNCa5IbUdSByOY\u002BMsNLi6SRynF1JfwMKPs7yI3nbNCJ6hZ3xdkZUULRPn1OOO9vBsqWFjSYDdcYhnUowycmz2hpTi/itV4ydPwzRJMa0b\u002BLBGq7igJAequIplTs5zoDqrAPqiKn9kjaqvtAZCqEfiNoCp6WmTbEt5ZkZr9Tqzja4Xupey7Pm9a1W/9DuOIsvBgmbrRp028WsiMLb02YdhpsfjjtJtdk2YoYiHFM8hHnDgmgpdLzWDASRJK5DHJNqKRrP\u002Bj4hS4/DiXlRuF4kBegLNqMOlZ6T2GsG4EHyLoKm0I2foHHc7WSSpeEKkeXY1/UF5hm3E\u002B2VO8BLmuCD4nai20qPeuFk2ibY\u002B4If8dCsqzwTqRRTVUDZIMxkys7TWN\u002BT5pRz//gc6KqJY\u002BYGOkyf8NdpRRcfI7GisceF62YUQE7apjyqhwh1rcjLxU4jW8to6hOtVxN0V4HSp54zoa6VV4embAxDAZwiu/sDesyaLXJUmtDvhAASUGCgPsD4A0bbUYJ0dXtCAiutjRrEZ\u002BmMsC5CZ1FzbaqFc9z5CjzwMnhD8\u002B5oOF7A94f2Z5BLVv8therZbv58NeJSb8i0WpAKcSegU6RK3bHePqDH6hxtd3cswSgYxuR25wyCee\u002BTAjg6dqeppy7XeMQHfdT6m\u002BXH\u002BjhAOS3QdCZ5ybAZNt60qUEJAjoVMBqcyjhgrWlnUwZCgdLMLi3t1h\u002BOmB983U5SVqKrNly5TV281LseLlaXOU\u002BxSzTb1fut\u002BvMNP6AuTG0l1YJMCOEjxSgEKsNSaEArZXxzcEdJd0yk6gD2JNqEe7AdRVDBgTlk2DwoUzxZtAUmbVkFjzkljsxRJEcGj0gbXG9PiGUI\u002BJf3aJMoWO5FNBg\u002BZtpiyFw/bQQRCN59\u002BTd/Axja\u002BNu906Ud/3okQ1lOO7lVk4ZumZAXzPKDZa2vu0x8eghKvzX0S5fmZpGt9NEbjOraVTLdELIsQapgqDZJB70YyJVXD6Z0VqXYAMjNDFk2zmrbt71L9BjhWLGCbea59u7r73KlM8PlVBOX9Wdmxe2XeHxl\u002BRGbFQ\u002BEfSfBqbFM4xblWffyI5IDSXZASxseSTBSV6o/PguT5Tise0xjq5h0vC9e1KLe4x/fXHat4vvf8O\u002BqQV6o/mDXvwiIyguPBBAk6PFEXZVEeL25HfEDgLNfzC5CrUG\u002BMyiFleoGGVHMJm95Vj1aZDPAgtNSr4Z6hvKK\u002BECOq7UHwvPqU0HGF7OIQHbN0kgeqCK5HR4ptBdnNiduWVDMmOEmnXBHjsh\u002BGyyIAAQe1UUM1hlv4lCvuZ0DcbEw7N2OxvZpMJ3\u002BI1X2ZE8vmdinjUqR6SXDHVTOyQZfKwz\u002BJBOUuUGWSN3p6GRdHkW0aqlaSNzMIdA5H32Q\u002BPsJs1M2Cfvkiu2qMamlYwkEr/QTvhzowxtlGjx/f4I1Bqpv2k07iub/8SMYjW/VxCu5z3lkO9XnXXIN9p5wOPxXmnBJydaiZZc6fu0AFaakZQzDVa2TnmfNp3KrLQjmM3og4WyXH9XJriQWAXLy6AH3ObJFjHHS8mVKsNaSMN6GL2NDZ9ixMk0QQA/heLF2\u002Bo2FcMRiKsJp8WFgyNrEIA42ugyC5cbZB9YjRA7\u002B\u002BgqUksHlwOWnbGBj2dKIb/5zkqmrcJM9t4H9l8G/0ysWl6eBD81sRY5Nexx1s1Rr02vIGZa8fUuF\u002BT61Yx27zwvNOEXMz70WBC66n26snUJou5riKkmGZjQVNQtfHf5lnvXbPCiN7d5fQAySt6eNQtNwuwVDjp2K3ZRagwg\u002BTAbLVPASOED/whpLSVSuamkUD9A9XJ6cfgkfNvEoTMKwZI9oLY5VtPdynsJIxPRupyXe\u002B2pAALyvgtkqEYQU/ViZZPfOgiQmKHbv2lCGPEfiKcRsc\u002BrrxUWM2qvcDfiH23l47DZ1QseqFxarCQa19sOHGbNbRdMm6EW9VeFnbw0GpDU1sm/bHIRee6txh61rf582RPiAGpPAiTDBrbzgfbQEQIpkOLl6LR8Sa3C0\u002BCGNPwmCWONrEV5h75qg\u002BL3a6\u002BC9C\u002BIOwV8ESpxQb0xPMw8nCgzts1vtCG2GG5okrWwPGYAEpRZju36LKKcajIut3UYOAuSlT1wJcgsOoGqxVqaErNPsetVX/KVxSJYLQMaFHque494in/CDOeW0NbvLIcX9DuCMejPEKTfIq7OT6zi4VdUO6U0MOXtIB2vCUJD3R5\u002BgL4wGqIz1uDQDRQeBaDa/\u002BjFX0hHYyyXebP9cK31nFeqr6aM3kQCpCP25PI/oQb6xS77XZeBIt3OpR6I/A2jmY2JkJjSVr\u002BRKwUXemqs7GWxTFhBnXlN63GfeNUmqMZvG4hxXNAIv/e9Y6j1obk2zAH\u002BaTQytaMhVGSBYMhpeoYnDuytxXjZgHWDLKOUQY14tX5lXbRfQ8QvUsaYRTJeQptwU3T6ya7JHLRT4BBs1bHXV4VjewA5bofq1nYZ2yXP4s0yMDBK3FUblRgJaR62nvNBCKJywsD3ZIuEvelfFq4yYhG4aTLLw/ESIDb8eAfVr5locAE\u002BqIdGpFrby\u002BAXwQQunH44ZwjLFQBPibyfKnV3/pa6dFyow3C9JDC0TXSmnlNX61MGUlsrVFB0OSebAp6mo0nNj8IyybLhVVajUsduKOdInvu5ML/HmKkTM/CW4iEjNK7pYsR5cf6Mqj50TVFNGP8YGHtCTorDt47umwWNYRGrLOFCqLmJzDIW4VZbLvyVh7eb7lWmFeSDDQNnCE93d1n3ncdT3XwPb0xQ13UBhHCC3RuGpBpDUcZE0yTr5UQlwDaRADttYLzElGf7aeOZbrFWsqEEPD1Ke/HRnQieYDlhQLA1QOi7bIb982fLjjow6rqkqjgCvadbSsJHKUv4Df5WCGMbLSplgNSlbNXAOzxX\u002BIIXp396La60/NtBJ83hEEwB9bA0q5kS5DDPdDmzuyG8MrXaFK0TOqzWu2c1Szeh\u002BwURuB4vtgi6s\u002BGzBBFrxrzZuxR0yYRUTfun\u002BeHUSQtn3zHxT9JcbWeW6jAui7xI1TMR\u002BANgy1amxGXM63D0I\u002BCi4b2tCXlHYSL\u002BB1nR/LhQ4QHYXLb01FQYfjXqPe\u002BRykeQqF/2DnmwlHrMe0p3yKbkVKVeLBLIC8x6DnaW\u002BxtLnxEwypa7O540fE/u9zMjXoYryXmObU7eKIfbulpMJ89JBqHZpNRLlaEzpyMdpFyyR06L\u002Bzfu71u0ABrhZhPk6HQZY/qE9nauhRfkMi3CX51hMo6UdLeROtzP8JgfFhQaE/tMY7aMqquQ8oI2F8DTy1/L5zuqQgR5blZkDx2jDVT1iC5zA2VOh/PxAHVw\u002BeMLeCLjFzJgyqfw60H/dTh6fJgeAYQZLYW6POfw3TUpbQ9ZVkKerWCSeH41Vai/V5zHZuPcxc6la8BsoSA1SsBa/EqUuhzwpTpHCwWcwxXYM31HNepI2vCx6dHe0ksy25XBjuJ1WdIhX\u002BAszhEQkPYbMp2z0Rw84hG2KECSaUJzf6lIoXMAHXSGPh9NHDoZoSxEB8RtWrOTzVbB8FRhJYsoKweKWzclQnaB7I6L7QFBH8loVzOskH5T6oiHr7u302RMoQ2xDhhj56LIRZkdNzXeQ2EH413QzviYkSbFt/xXRSe99jTinlkNYX4tfJxiDtaKmBGLozbiKy1XUbTffssvC\u002BHwcGaTE2kXfYVrHf4JyH1uCedp9Zmkgbr6UHNGAq9y5b\u002BISdm8ts\u002BVdlFb3UO3gTG9sNy7NBYIepQQw4IKh9a9thcuHlJGO7MR3zMWE4p1uZTf8MCl739/bh1R6xvG\u002B09wT4qm7NGmRUkhEhT7c2BCedfpVxcnaUCotynJvCtz2jCF9LTRyLRujA8hKrmUcK\u002BnxsdTBt66aTAhOKqIvVw7b99lJaPAp1wQQb6aKVsEexuJrBv1oPsSHdgJ6cRhF461e9rGJOobBn780\u002BXN8qtIA6Ov17Tud3Y6tOBxwCm2aV9A18DQOkUxKM/IwaIJMmKWfPH0qaYZacToLhedfzqSPhlTO8ate9O4GE/qT9LklVYZETZRQOE/4RFMO\u002Bm//9pt4TH6T\u002BWGj13PQI4\u002Bsvd9lLZdUsDXmQO7WTdTx1pgRBaI7BTTbE7CLheWWUhI7M24KextuaK23GIPfnWT4RgmwDxdT82KkpVVN/PsDjaTRH7OYRgq3kOust5qlWLNM3AX7E3jIpBuAI6y77V\u002BRAzn9myOGodKwZLVIQFHX0\u002BsH7EzlMK/2aLgTzUmUpdNVu6asoXGAH\u002B0CzBvz7jiE/ihEOnfL97zF32uOqiXhpdvfAY2wn/3beGhkA6ah88u8ru4Ff/QmG1UpF3B\u002BntE40qykEsEKesGYzyvVV0OYFEVtul2GgNM7TDyHxzEzuDiS6gF8uGz\u002Bp9QrTtP8ldXPtQPpYbKwoox7tvHyMmtNtmWxYXHNIGTQ\u002BdoBCk07zK9qsnHb0dT9iMpwn/LkfVUPmrMBNt9bAwIiLLAnB9aBaYbOOdCUpUUJ26i/M9mM\u002B6yIYUI4c10JHp\u002BBPe/gkRo4dlEJnGCjY1wbOpmIJMpdWna9YKtDFAUsAjPc4cQwGCXcsPpL0mUuHN\u002BpzO1ioxbVGyqL6lyGswc5zgvz14mGJ0FXuuL873oTEs8q2F9xD5IPtc0vyT8CkmLbFW3/rMLar2aWie3YOF46hsOzlueEJn8PNfvQgkV12O5tqxqmgNnbjAW0NlWlw0Z4SaPh2t5VecnxmrefquNU1smm1vh\u002B10XGLIrKgcP\u002BHVb1cSrvCgmYNqplgAbCItqfBYUPA9czvNCbGoGJVUFeU/sVBuqRj7YHkQmdAAu6rArybs5EPOhoKrKEoOSaKo0llAbqfFscp7vi6t4Y7atkGzBbptZj0p3KWUiMVrVlwAGWLskBjioonlNTUYDrB3mPh9OOzNNXTuvG9NY8O2GTkFGxoLIKBVXfktK6C0LKqp\u002BBvSexKdm3sXKLgFhqW9n4qkzkJGZnI\u002BmlbfxCFBl9zdwo6HQCQFz2sQwsqbDDfHm2Rt/RTsCgcaYyb2V904gDl38NIsSMxr9k7CDSId\u002BsUDUCIyIND8/LKrPuIZ79PczkW/LqgeoYUWtiSHjcUinkW9ke3S\u002B73dbwm87lw3qtRf5L6ivF\u002BTVXqkgnzc/Q7tu6nnuz3tfwJgB2MpUHhCtN8KbTZC9Bjd02gu1p1FogYJLbMQpmDJ95U9c1Pqk4dvpFlk3689FsijeSOc8/Q/31JXruHnDxEu4uAqIaeLjQs9PAXw4b0ysg8dcCPffhbf5OtLvNoPwxziqJB3ojlUtZuZ\u002BZ43OYXWS4J4v\u002BW4BcpjhnmPFHRGSe3pJ/tAbu/RAZ0zMLdQGTYqunNPIIqR7f\u002B1nso2u82Nlbscn2t/Hr5tPjLwBvw/Tx7tfRuOI0gSiLdVy72JXORylHIQ7xubJYo8xzx\u002B3MF\u002B3KvfjF\u002BSRP75fx8esvfEpdz6uZq9X5xNw0sxP2gwxOFqkM3jF3bHUlhIc6tCgicXKPM5psSjkWrSslHcUnKlzDFclkgzyeOGy/AnUg5IJeSZhFt\u002BLfJlBtzHaDAk8Vg58hRRsWRGxeZ/CGX1JX\u002Bq9PbcVdDHOTLYTKBPz8HOp3Bxyf2MOX94gV6jHoMytujEkScVbHtZfZHf1xQrnuchi\u002BUV5j\u002BEzMnoT8\u002B1DIUXIaVWdAXI\u002B0N4F2uGBKVpNOk5huCkQ2weIR63jOXEvSGXzwKLFXX4bzKN6hisPPZUtpvVGTHUg8c4SgwbpdqCUW6qoVDyhmkqk4A07\u002BVxlH5mdEWII0Xz5MqsmV8f6ytpgxo53a8kzcYfIRMp2h2J1oz1kPnBZENULqlOHpgnRysTqXAq6LXDTDS16aAFtDW\u002BO61d0/7i8gLZIHFwmr19UCpuIXM5\u002BpdMKTJjdj8OvbBYpu1aFXhD2KUL3ZwKEH1LkBroW7GbHC0s71QLT0gCZ0n3m0voGSlEZyMvW0ihK\u002BErK3FJY/CTfc3FS7Pf9yejjm0yWxLbFc06b/wSc16jLXENTdw3/bRBi/\u002BChPM\u002BsynZdJi/7IhGP1wjEeZJnPM07eqQoyU0hi4lRUN/h25PwmbpG3ie3XQx6f/jkil5XaloqilS0Mm1uDHz0fK0p7S5dWCikBG5h5NDPkLgOPbdE6CtolzVkHB2bDtyIx9t3zV/H5kihcrkQV1m1fbh\u002BqCrlE3ImtUexyWKbhm00v1mgfa4ThQDJ8zRtQ6e2OHSeQWHTg86vgOuSg1X\u002BcXY1odjLXpSrMKM2V1kI3C9j\u002BOoAcebRR0bWkrdOm/DlEfz/Jjd2KZwj25tjoxsrFxp/sXcWwFHk7oDHeZyOc\u002BgE5hr9fs/ypt/xJuIjnKl3YUjInFzrymmw7mqJpp/LkN6IxXPcuLSw9XM57IXUCAxxZlWY3nctHynq5Yri7suL2x0RrxC8Z9ypUYACTL8FqY5j\u002BioGbRfMX04XKiUzsfZvcqSioL5/QdWgWxk\u002Bw4\u002Bpo8obZgewkXZ5dAUb7ZUIs8pwsM1VCFgJIqq8joZMxmtFN8AnBBtadoKQSK3A4CPa9thxfA7aNr0iIV2nvbtxck\u002BsBP86GJqDJxKEMCTqK2\u002BAa4T0qBjW17z6iZzmzKnaDNqfdWgneRrZsPJV/rs1Kf3VXxskw0tHulo9j0OsWB2mLb69sRVGOR1a9AwCrBWZTQnvhvwaT4GvLahYfP3vEVTLUOTjISOgX1o0GVpPrJj4jNauS1CD\u002BMdnjpyDvbodP5TidIcD6B62XYO\u002BjTYSHMH\u002BzvTy/s9RjflJQ8ZurlDK\u002BrmvuYVIHUZ\u002BE02\u002BN/brWCARtE2Z0FDoI9P3MhKCGrgiljqWluS3\u002B2TyHKzdU10njYI9PrrN2FkpgXKSWeWysIU0MLmVg/00s4dEhpE7hTGE5eeIPHcb1jOqQXkFHA6Fw/2D/hE4u5nAPppxN/5oVDmZOFcQuzYi/oYY0xagSmh3h6/kO0uVbAG0\u002BPvtjcHvOjNxljkz8r/ilf0A8GQWs5ySEx/2oJ0QptBMXl3pzL7PylAT436HR54lctgtU/\u002Boe5EzayQR/Cxvm5BQg7PcRd6tOL2mcp4FLcS9aq33/waQjnkAaEQS3gRmOOj1uAK6ExQaU34CSmMKkeotmYvaLZ8m9nYfEvURJDG4maeAmGT5OCLlzrYX2F16TfM7gsD9r9WJwQXHl0IsNVOQ3TiZVmfCcZFP6OL6DXBaiuJk9LxTg\u002BupFgNdno\u002BogqbwpMm1gpXBXd0Wg9mfS5q8J0vf2mTmYfzWGIVdXLslgELSU\u002Bs1FIsdfGDDd2NzaDr2s2kxVGBknWJGeL2BIda2MgALZWjoLGeYRuSzxg\u002B1jbHgbFQ7JUYYBXg0\u002B3a3xHoG6Li55\u002B9XNmH5ix1eTwVBD0JP5SCpbPCcy85RGyxw4FRrDl8UWtL4IC98zu7p\u002B5OuHqTxwzpRCxEvTfGMSGbr77EjObJRtAFii3y\u002BrYz0ce0j//6cHYH65TxtkmUkqwdhavIOqhsLi/uP2jRgeEJlavpAu1u37CQB3BTE37iBX2IHkmtQdWq8jxVCx/Bn9mpbKFbE5gNOdz9spiB3aWzY6aME09cdQOeWW2yeuj\u002B57Fn9CoAa7eR5uI\u002BDwwHhzsv/WcLXSuVEj31VrX1RQR41YvBofmmawMj6lb6TOOCKn5Xrd2vDP58/kHy4d8Ns09ajw4K8H9F5h1IkobVkPRkdRF8ucBVVPfqOA4S6HGdwo\u002BAXymZ1b4aE\u002Bj1A8qGhJda/arC/r8uCsUtO0xTqws7jr1qEp5boDODZWgFdXaBW/2Po2HwUS77WJ7nvxcoL2gQJXRlsXuXGgeuJLXgITP/c3ZW\u002BXgex/welbFP8ALUDAu0i6teA8ZraI452N5u0eiJGDAReuTZCfShBGQN8bYoCPkddoyFECD4fpX/mh7c/lM2Cryl83vrzieUBerdBu5dENqDdxP5llAw1ymgx8/mhFl0xVX53g7n4X6lIHB3zoAnRQ2GO\u002BU6vZFsP8PwwpwuFZR0DSB6SYEDBFzei26B\u002BwgXhKduI8kYuBo\u002Bc\u002BTg5iQ/JWcXiTHOj7Vvdf\u002BtrP31jbLFCrO9kg5kY5bk9oX2iw7EXKWcu0O8o29UATuhSDGdmH7s4hOb\u002BNwygcQywXuWEXl3eEjZWaoQtK2vO/Kn50/QrInUK8FRaYzKE6t13MfEy9uuBkcLW/i/dabEHFBaPeSrk2acnrwTI56dvtalyOtOaCltHFJfyb6Hf84QUy1JkVgsepS07Igj8pSS2XVBnhsonyJvNnOP2pgdfKBA5R/znn0nAXVC093sQeGKAH40d3eUml5uC64z60o2Wewzo1gdESMsU9tdyASIFzvVpQlGs8bw0UATRoNBD\u002BtBLrGGvlwL8jdzY78gwhy62vHpWJNpRm9R7tCkAmKTwtm8qP0yjBujNNTyEhUxtX5HilMpu6RWKeewpx\u002Ba37Lx8O7cQe8\u002BbfOBJ6n5Dm4Ruc8Y0QaSZb9P92vCJyec7t8YsKU0On0\u002BouoUPW8\u002BrTGR70BHpzW9PbtS4pmvYuRPrNuAryCey1bf9JVccPHXq8QmyYcOhSEOBAQEKXR6O0rL5/Sb7pvFx1aoTkry4982oUT4M1CyLSAy4u8FvCBTPlt\u002BHQxzVfnUQhrH2NlhK9yLPLFJpIsd6bxjWZCzEPa6cpFpPbef/cZwf6j\u002BSZeRmQeM2SeRebOOSY5QxxmW5itoKtmWtKNLouGlnihjOjZiN0zgDQsZTCCyjG3CsoBGlIifKu87I0mks0h\u002BrWOEc6oOHCetIQOSqUHY/mFoxqx39u0cZYUFpeK/ALiuB1Hg1Ib2uppfeqEI6QpV3DQHDOdJP79zBazumcEtsvC/m\u002B4uKksv7XHBJSNaxPf6DGV5wiJL2wziUoH0idhn0ZTuLD2v\u002BfUELuYCqW2FKbN5ns0a0sY7KYL1N4FJr\u002BKM4kw4chWTINgdHKS3WC3JdEkKoMDK4BGb4YEa/fDiUcVzNv4J4GAyqu\u002BUznUZyoOynBchPaDxMkMcfvEgS77W2t1njA5PX7N8LrWhxGh250\u002BnEpUmjj9pr4m9eSAGdwp/7Z/Z45PoItZr7wphrosaSp6HKLUYtzQUAPtrCeKv5ZIBV4aVCV2FjWD2x/J5deI4fkFAzr7PaEejc2rtQ\u002BclEevlUe2iNQ1Onz\u002BT3IbaWXzz6p\u002B0rxTTRD4AV1tyAM/xgIXzyPYeE95Jxlr989bKKjRLYXshZhKp67D2Oxfxrv9MIKnCdBIBoXfr2E0uSh0SD/KZZoakX5K/rqDjnrw\u002BLVjLIW07aPAyqw8clQsiGfDKhR/vliVVqLt32IqWIc2fyrdxNZnUe1Bq4kefcHRQEgczqOmeDqLcoyQLnLg3OctHl9FBrJ2xmQzyBb62v5MAsckBWrpxlLNbm1HAgL7T0eBZlqDimaOuPID8clf33xPF8A/iT0/Tn929P/KBCC6K6lsP0MHBYU\u002B6zMhUm8xsbiwpAsJFBFBVatWkmoALDD/4yq/csBEVwpGq5iy9HWbYUwYc63RCuVoPVSDps7C8P\u002B\u002B37oQWLsxr6XSFbdDXnGOQmTX4Pft5TZYEeEzeMUl32ABqkYLHI6D2wsjJSuyz7a5uuGmii5OgjA5tQFS/DTCffWUTGlKaojIAMkiK7FT\u002BgJdkgeX7EC9g5ulrspeSgVsDph7cWxqp1KFhY//UQQtXlCgkYMJA4twaau9CnGKMZCuBuY2OXKr7uAm5q4U\u002BpbmXNVKB55Fs3To2pnc8deuutFgbYwly25gvWmFSDtOevckTPQOu5vjvt1J\u002BArCgLhL/2ENAnZYVuC1choDTukqFsqOlfN3N0lLqVt1Byy7jF2Mw3iNWQwPH8lyp1IQ4spsKK0fe2\u002B8UxCjY8\u002BfnfSnxG4vl66GotXsXd3FVAznCd34O8YSbZDFLGNyF9Fq19bk24wwS5O4l1vZxLcrH5LQVR/IzJimN1ZYZAttPbymSQ/Yv4jPwYohTVoGU2MRogE\u002B8\u002BC1AyBjl8qjzPg0BThSn5FQ0Ei5GEanY0W7O4dS4MpWV/Hc8dsUf24zRUgiG/t/xAvbMrzA9pi1\u002BszrPKWQho5/7A/TAtt2fIXAkq0bYfmE9kxk9CBx5Qn4cG/NI5JrOyq7epviFho1QfZIUq/Z1UlxVQriLLdugFNb/QWoHts\u002BNFN7627hUjqPndW0eXN/XaEYuLlujcmwo9qNbIeEZFweqcGpu5ya8MRkcDxP4pbDDGVIHQwWpPWDb56XhQeNvupTtivqUxJ/Nmvjp5QBcIyn/nBC/RXvIa2\u002BU83QHIKPIUZHIcm7H3oz5q3gbu\u002BX7YXWoSi3kLwfVK1ilbWoVqcsI\u002Be41opGAN\u002BlepZcteqmVE3kahA08hK/v4QzNU\u002B59EEE0ANRUGnThsa2kH9Yv/tCbgO/wGnt9QR9Fh0u6du3WGop39aj4Yw5EdjrrnJKSMQqjncQ9waaRhQC2CaB/QvjQU2NYCvIVU1YhIxMncNWNDd8FoD2UrFmOOK6FgsmXJAuf5F0gPwbQv1he1mExi8kvqA4A3xqy4nIa0cUKOp7CkJrQMLFHZ/b1wveUatVnn0Z0GUqB8SDuz1g9BVuHPA0A7SlO9/J7MzCL4rrV308tcgpw45SpcF8wubDBDucaPKt1hg9AWCoeHMFoaC49aHpWvAd5PlREYGlZYl77fasb5a/bnZkm3ajdpvEgxvpx9swLtKbFHx0OTHiHFR1h2FnVmUtS6YKDzc1B1XgwJ\u002BvDWYyhCo5dO3fkflblH2tUrB1TtvWrnBmbLWt/IFrdQKesTkDgMeG8c5aE9Em3etKQANFdDCt0kgkcYpETaiQ8ZoUehHyKkBppKP1P23mHnqk0EpuDnd9bTqMwi8d\u002BA3\u002Bwpd35oYNa0yTzBraTBKZbBYFEWw\u002BvwVI\u002Ba\u002BX0i9zHaggfeeAIC6adZnB\u002B7iP9E3nsTBjJjXV/DBBu8xyo/\u002BLHGRL4MFFUnoOrElOTS2Xe40qW1jour3ig/lsZlRyLsm5jmXxoQs1YVxdyxfhkZRfzo\u002BcD56cep1sOgSHj4NWxZXraNkI7h64W031BNnaksZZeUOSOu5On4hH4h\u002BDf1iL\u002BNgyP9hhfAtP78F0qnVRSi2O\u002BYywvPimS9K4AjXMfzEWQuvGUKDQ5/\u002BZzBW0wsbYwJMbo/jH5T6VNi\u002BY2WctjjTBOOPOo9Me7agRRcXQT9YgUnAS531l6jAHeoFBDo8\u002BMAMVj\u002BXQZUZGo13t7Dp2e3s9AVHe9EqUwyrF0tXeD0qwkxw3GGNaJWFVvV\u002Boo74Dk5Lr/0FOwOY1Ns1IIFv6NkVGZN2kF/wQBUVCC6VJgXYWdGhDlO\u002B8Xt5RswPgIy8s8cHJpqDs0r3V9jlpvaOipbw4Msmh\u002BGkfsPZne1pnqwnTZWP7bZO\u002BhFjT5wRe7pjZxBX\u002BNzsk6xa8BMYuTOA4b7fSyF4FUhY8gYDRFeatLFR0t2buh1E3ebfrHpeqfITJY0C0ee0arVDgrLp9EQoBBzGj74NDKvG7eIY\u002B0fCzaxWOrMdaG\u002BiUfYyCL4Pxn52Yxe5VdUpx85fVa6kD4GA1gtIEVgEvlnwhQKAeyOK6kp23yZX1/Ps04wP0QsKkhb/OW3V3kexXt77cvnSIv7zcHUD8h8\u002B6aWBf12zEoyZqSMbzt2Mwa8p6unxvhxaP9C9WCI5llHSPKD581JbFR2pRTAo\u002BJ8wmYPsWFLfJ2HGw9A5688mrJVcMX0Jk2GXm/mWw/1sWMMxfcej3P6Jo0hp/6UHCaU0ZA3ICW\u002BZ0esebYjoRNXp1qiGRGuvkt4Vjg0AoPcONTgAQWJ8w1GkrvFCmD0x9BAb/AvD1incnNI9csIAty4X1AYsOARFnTJjcSGamz\u002BJsobufFklBm\u002BJt/cSnkTprj5GwVrPCXgROpLpENiP\u002B7KJU6ypNvDz9GpIG42jempFGIzo38LgxLPKEZ\u002BiwRQZRwIYdgXPm\u002BYBEBddEb9YsbJQ90aGx8JWS7qFP97aaOqP9ta5q2mlfQ5h9CCHGvzDZGUcDScjyM\u002BYcxBKYGRKsr4j1IbVyFzaRlXgqEbR\u002BaG0usGWWXNrd\u002BeunYSI8xf8as4cSM70NHGnibtV454feyu1LJWGHdoXUbXp0PlDud9zmf09CS/jdRXu\u002BoDnw7hQKPjW4y\u002BR7EdBDZm3KHp3RWJFAd5IN0PcSaUBCSUv2Qtkk/ur3oZTonq3yFiV82qtj/NWlp8UsF9echbc\u002BmOAh\u002BuRxMLjSWpPhRqdHyi7RoGEJfcFKhmBXkhGXNFTmbHk9jXurXSPPzQH/lP5KMKH\u002Beh7PNJ4YItyShGMo5cNM5Iy87VeX8eVag5YFPQen7tazoPbdSdfyf8Lk32BgTzAgyAeV\u002Bl40jjGafk6ITIPlfZO3hyIEhCAc7AIlNHcLc2Gje/uubej0MBowQPykseY6Mror0/9N50rdWIUbLUL1YiJKf4ZO5ucFrbPFErUQ2SDh1LafBrJYk7q/i2/ywLb0sNA3nuk0wRujzUveFSdpp9AKwBqsKuklvRx\u002BrfWGKO\u002BaxubZILBAooYZ9JOu9gv9o4waH8P0nf7Y\u002BV2g4/7U3k28j5wU1Mi4H/T0RiP81L1ePYAm0QSf1YRP3UEBvrnUvsnQW\u002BdnvjZlgU\u002Bhk8Y4tClSzRGCrYK0I820vxndnBkIP/W6JicxYRrKzbGUVvSkIOdXkw1s7qHnuG7VI7ib81Vtc3nELLwLtwvna9JiRYWmgZkHoL/ushgLUi13U/ur5wkCfI3Veh5SA/Fl21pDpZ6ruw5hg\u002B7fcpCPSKlIAkVRWKEKDMrfCBoHcGVc/MQOIP8bGIrU0pKK\u002BLa12lhE8cXquLtJAoWUF8pF1Ts98uKV/fdT2WHIyr/RIPbEhgoqf2rXwQ9Iz2fcKfVgxtkgNKSBmjFtOxXAkQxixfekXAnRDCVzpEEk63dQTnrGeMMp1LYGQ7LyOL\u002BFmcAnGZ8Kc22twTmxPJAZkqZtrRVii80LpA//e/yX8K2azGnG66FMJxKmZjYKt7/mg9/hHbY/3fBTmrZbQmq\u002BbukcWLlapWkMIIY9Pxgbta7r4Z\u002B3F89WujKhJz5HS4OjVNVeWiwa5FQXMicgTSO2adAyyN\u002BbfedvDH4jXLPWLL8vDkCiSSNw9mRGXhAcVso9lMZ1K6FBcdYVP4rVfFgugtOXSK/t\u002B7c\u002BvsipT6jzOfSE1tbUIdcluF7HSSVrqaW2GAoGpBwZtV\u002BFoheMNrLyVpJOwU78vmtiCrkYcuVeY\u002Brw5urbCUpvW4T2MHMS1D/xDHKb00K4oK54X7X\u002Bk7XqY65AOPPzO1F1K0flrjBFMWQq0733/LxN62TdIVWr5H\u002Bbvhbefo/BNleawPcK5M7fNJ6GbPdug4gUjisDCxeV67Aye3IYVOa1eNGWrfBq/8xcd5DV6XZgrvZKkl7/CuTruL5MJSpbvKAK8zm6YXBNocC2f5jPvBZ/3YGt66nHThLO2Wk/8DyeSeR/WMlrSpy0D2PkxbvOz3lhfi9fIBuHJgHMyRY4RSaxrAkQIzGusUxB0Jn0g\u002BIiHb49ZOzxRgLfCR51RnlZcU="}--><nav class="relative z-50  "><div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8"><div class="flex justify-between items-center h-28 gap-6 min-w-0"><div class="min-w-0 flex-1 overflow-visible"><div class="flex min-w-0"><div class="flex-shrink-0 flex items-center"><a href="/"><img class="block lg:hidden h-16 w-auto" src="https://cms-prod.qwal.ly/kcmo-bizcare/media/wwwroot/img/kcb-logo-color.png" alt="City Logo Homepage Link" />
+                    <img class="hidden lg:block nav-logo-1260-height w-auto" src="https://cms-prod.qwal.ly/kcmo-bizcare/media/wwwroot/img/kc-bizcare-white-logo.png" alt="City Logo Homepage Link" /></a></div><ul class="hidden lg:flex nav-space-x-1260 nav-ml-1260 nav-py-1260 items-center min-w-0"><li class="mb-0"><div class="relative flex"><button type="button" class="group dropdown-nav-link nav-link-color text-white hover:text-accentColor-300 inline-flex items-center px-1 pt-1 text-lg rounded-lg font-bold focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-mainColor-300" aria-expanded="false" aria-controls="ddpop0"><span class="flex items-center nav-label-compact ">Start a Business
+            <svg class="text-white hover:text-accentColor-300 ml-2 my-auto h-5 w-5 group-hover:text-accentColor-300 transition-transform duration-150" style="" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z" clip-rule="evenodd"></path></svg></span></button></div></li><li class="mb-0"><div class="relative flex"><button type="button" class="group dropdown-nav-link nav-link-color text-white hover:text-accentColor-300 inline-flex items-center px-1 pt-1 text-lg rounded-lg font-bold focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-mainColor-300" aria-expanded="false" aria-controls="ddpop1"><span class="flex items-center nav-label-compact ">Business Resources
+            <svg class="text-white hover:text-accentColor-300 ml-2 my-auto h-5 w-5 group-hover:text-accentColor-300 transition-transform duration-150" style="" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z" clip-rule="evenodd"></path></svg></span></button></div></li><li class="mb-0"><div class="relative flex"><button type="button" class="group dropdown-nav-link nav-link-color text-white hover:text-accentColor-300 inline-flex items-center px-1 pt-1 text-lg rounded-lg font-bold focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-mainColor-300" aria-expanded="false" aria-controls="ddpop2"><span class="flex items-center nav-label-compact ">Information &amp; Events
+            <svg class="text-white hover:text-accentColor-300 ml-2 my-auto h-5 w-5 group-hover:text-accentColor-300 transition-transform duration-150" style="" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z" clip-rule="evenodd"></path></svg></span></button></div></li></ul></div>
+
+<style>
+    .nav-logo-1260-height {
+        height: 2.5rem;
+    }
+
+    .nav-py-1260 {
+        padding-top: 0.5rem;
+        padding-bottom: 0.5rem;
+    }
+
+    /* Compact: tight gaps between nav items and left margin */
+    .nav-space-x-1260 > * + * {
+        margin-left: 0.5rem;
+    }
+
+    .nav-ml-1260 {
+        margin-left: 0.5rem;
+    }
+
+    @media (min-width: 1260px) {
+        .nav-logo-1260-height {
+            height: 4rem; 
+        }
+
+        .nav-py-1260 {
+            padding-top: 2rem;
+            padding-bottom: 2rem;
+        }
+
+        .nav-space-x-1260 > * + * {
+            margin-left: 2rem;
+        }
+
+        .nav-ml-1260 {
+            margin-left: 3rem;
+        }
+    }
+
+    .nav-label-compact {
+        white-space: normal;
+        line-height: 1.15;
+        text-align: center;
+    }
+</style></div><div class="hidden lg:flex items-center flex-shrink-0 relative z-10 ml-4 whitespace-nowrap"><div class="hidden md:flex md:items-center md:space-x-3"><a aria-label="Sign In" href="MicrosoftIdentity/Account/SignIn"><svg role="img" aria-labelledby="signInLogoTitle" class="relative inline-flex items-center btn-sign-in-white" viewBox="0 0 73 26" fill="currentColor" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><title id="signInLogoTitle">Sign in icon</title>
+
+                <g><path d="M28.8405 10.146C28.6072 9.88466 28.2478 9.64666 27.7625 9.432C27.2772 9.21733 26.7358 9.11 26.1385 9.11C25.3732 9.11 24.8085 9.25467 24.4445 9.544C24.0805 9.83333 23.8985 10.23 23.8985 10.734C23.8985 11.0887 23.9918 11.3687 24.1785 11.574C24.3652 11.7793 24.6498 11.9473 25.0325 12.078C25.4245 12.2087 25.9192 12.344 26.5165 12.484C27.2072 12.6333 27.8045 12.8153 28.3085 13.03C28.8125 13.2447 29.1998 13.534 29.4705 13.898C29.7412 14.2527 29.8765 14.7287 29.8765 15.326C29.8765 15.9607 29.7178 16.4833 29.4005 16.894C29.0832 17.3047 28.6492 17.608 28.0985 17.804C27.5572 18 26.9458 18.098 26.2645 18.098C24.7152 18.098 23.3665 17.6313 22.2185 16.698L22.8205 15.634C23.0258 15.8393 23.3012 16.0447 23.6465 16.25C24.0012 16.4553 24.4025 16.628 24.8505 16.768C25.3078 16.8987 25.7885 16.964 26.2925 16.964C27.0018 16.964 27.5525 16.838 27.9445 16.586C28.3365 16.3247 28.5325 15.9467 28.5325 15.452C28.5325 15.0787 28.4205 14.78 28.1965 14.556C27.9818 14.332 27.6598 14.1453 27.2305 13.996C26.8012 13.8467 26.2785 13.6973 25.6625 13.548C24.9905 13.38 24.4258 13.198 23.9685 13.002C23.5112 12.7967 23.1658 12.5307 22.9325 12.204C22.7085 11.8773 22.5965 11.4527 22.5965 10.93C22.5965 10.2953 22.7505 9.75867 23.0585 9.32C23.3665 8.88133 23.7912 8.55 24.3325 8.326C24.8738 8.102 25.4852 7.99 26.1665 7.99C26.8292 7.99 27.4312 8.09267 27.9725 8.298C28.5232 8.50333 29.0085 8.77867 29.4285 9.124L28.8405 10.146Z"></path>
+                    <path d="M31.3378 9.32V7.78H32.5698V9.32H31.3378ZM31.3378 18V10.692H32.5698V18H31.3378Z"></path>
+                    <path d="M37.4763 18.084C36.8137 18.084 36.2257 17.9113 35.7123 17.566C35.2083 17.2113 34.8117 16.7493 34.5223 16.18C34.2423 15.6107 34.1023 15.004 34.1023 14.36C34.1023 13.6693 34.2423 13.0393 34.5223 12.47C34.8117 11.8913 35.213 11.4293 35.7263 11.084C36.2397 10.7387 36.8277 10.566 37.4903 10.566C38.097 10.566 38.6243 10.7153 39.0723 11.014C39.5297 11.3127 39.9123 11.6907 40.2203 12.148V10.692H41.3123V17.916C41.3123 18.6067 41.1443 19.19 40.8083 19.666C40.4817 20.142 40.0337 20.5013 39.4643 20.744C38.9043 20.996 38.279 21.122 37.5883 21.122C36.767 21.122 36.095 20.9773 35.5723 20.688C35.0497 20.3987 34.6157 20.0067 34.2703 19.512L34.9843 18.882C35.2737 19.3113 35.647 19.6333 36.1043 19.848C36.571 20.0627 37.0657 20.17 37.5883 20.17C38.0363 20.17 38.447 20.086 38.8203 19.918C39.203 19.7593 39.5063 19.512 39.7303 19.176C39.9637 18.84 40.0803 18.42 40.0803 17.916V16.628C39.8097 17.076 39.4363 17.4307 38.9603 17.692C38.4937 17.9533 37.999 18.084 37.4763 18.084ZM37.8543 17.076C38.1997 17.076 38.531 16.9967 38.8483 16.838C39.1657 16.6793 39.4317 16.474 39.6463 16.222C39.8703 15.97 40.015 15.7087 40.0803 15.438V13.338C39.8843 12.8433 39.567 12.4373 39.1283 12.12C38.6897 11.7933 38.2277 11.63 37.7423 11.63C37.2477 11.63 36.8183 11.7653 36.4543 12.036C36.0997 12.3067 35.8243 12.652 35.6283 13.072C35.4417 13.492 35.3483 13.9307 35.3483 14.388C35.3483 14.8733 35.4603 15.3213 35.6843 15.732C35.9083 16.1333 36.207 16.46 36.5803 16.712C36.963 16.9547 37.3877 17.076 37.8543 17.076Z"></path>
+                    <path d="M49.6426 18H48.4106V13.912C48.4106 13.1373 48.2893 12.5727 48.0466 12.218C47.8133 11.854 47.454 11.672 46.9686 11.672C46.6326 11.672 46.2966 11.756 45.9606 11.924C45.634 12.092 45.34 12.3207 45.0786 12.61C44.8266 12.89 44.6446 13.2167 44.5326 13.59V18H43.3006V10.692H44.4206V12.26C44.71 11.7467 45.1253 11.336 45.6666 11.028C46.2173 10.72 46.8146 10.566 47.4586 10.566C48.028 10.566 48.4666 10.7013 48.7746 10.972C49.092 11.2333 49.316 11.5973 49.4466 12.064C49.5773 12.5213 49.6426 13.044 49.6426 13.632V18Z"></path>
+                    <path d="M55.2955 18V8.06H56.5555V18H55.2955Z"></path>
+                    <path d="M65.0782 18H63.8462V13.912C63.8462 13.1373 63.7249 12.5727 63.4822 12.218C63.2489 11.854 62.8895 11.672 62.4042 11.672C62.0682 11.672 61.7322 11.756 61.3962 11.924C61.0695 12.092 60.7755 12.3207 60.5142 12.61C60.2622 12.89 60.0802 13.2167 59.9682 13.59V18H58.7362V10.692H59.8562V12.26C60.1455 11.7467 60.5609 11.336 61.1022 11.028C61.6529 10.72 62.2502 10.566 62.8942 10.566C63.4635 10.566 63.9022 10.7013 64.2102 10.972C64.5275 11.2333 64.7515 11.5973 64.8822 12.064C65.0129 12.5213 65.0782 13.044 65.0782 13.632V18Z"></path></g>
+
+                <path fill-rule="evenodd" clip-rule="evenodd" d="M0.5 3C0.5 1.61929 1.61929 0.5 3 0.5H70C71.3807 0.5 72.5 1.61929 72.5 3V23C72.5 24.3807 71.3807 25.5 70 25.5H3C1.61929 25.5 0.5 24.3807 0.5 23V21C0.5 20.7239 0.723858 20.5 1 20.5C1.27614 20.5 1.5 20.7239 1.5 21V23C1.5 23.8284 2.17157 24.5 3 24.5H70C70.8284 24.5 71.5 23.8284 71.5 23V3C71.5 2.17157 70.8284 1.5 70 1.5H3C2.17157 1.5 1.5 2.17157 1.5 3V5C1.5 5.27614 1.27614 5.5 1 5.5C0.723858 5.5 0.5 5.27614 0.5 5V3Z"></path>
+                <path fill-rule="evenodd" clip-rule="evenodd" d="M7.05884 6.63447C7.26072 6.44606 7.57711 6.45697 7.76553 6.65884L13.3655 12.6588C13.5448 12.8509 13.5448 13.1491 13.3655 13.3412L7.76553 19.3412C7.57711 19.543 7.26072 19.5539 7.05884 19.3655C6.85697 19.1771 6.84606 18.8607 7.03447 18.6588L11.8494 13.5H1C0.723858 13.5 0.5 13.2761 0.5 13C0.5 12.7239 0.723858 12.5 1 12.5H11.8494L7.03447 7.34116C6.84606 7.13929 6.85697 6.82289 7.05884 6.63447Z"></path></svg></a></div>
+
+
+<div class="md:hidden mt-2 border-t border-neutral-200"><a href="MicrosoftIdentity/Account/SignIn" class="block px-4 py-2 text-base font-medium text-gray-600 hover:text-gray-900 hover:bg-gray-50">
+            Sign in
+        </a></div></div><div class="flex lg:hidden items-center"><button aria-controls="mobile-menu" aria-expanded="false" class="inline-flex items-center justify-center p-2 rounded-md&#xD;&#xA;                               text-neutral-00 border border-neutral-00 hover:text-gray-500 hover:bg-gray-300&#xD;&#xA;                               focus:outline-none focus:ring-2 focus:ring-offset-2  transition-colors duration-150" style="--tw-ring-color:rgb(0 132 202 / 1);"><span class="sr-only">Open main menu</span><svg class="h-6 w-6" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="white" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5"></path></svg></button></div></div></div><div id="mobile-menu" tabindex="-1" class="lg:hidden fixed inset-y-0 right-0 bg-white w-full max-w-xs z-50 transform transition-transform ease-in-out duration-300 shadow-xl overflow-y-auto overscroll-contain translate-x-full" aria-modal="false" aria-label="Mobile menu" role="dialog"><div class="relative"><div class="sticky top-0 bg-white flex justify-end border-b border-gray-200 p-3 z-50"><button type="button" aria-label="Close Mobile Navigation Menu" class="first-focusable-element absolute top-1.5 right-1.5 text-sm md:text-lg font-bold btn btn-main-fill btn-icon light w-max whitespace-no-wrap"><i class="fas fa-times-circle mr-2"></i>Close
+    </button></div>
+
+<div class="pt-2 pb-3 space-y-1"><ul><li class="mb-0"><button type="button" class="border-transparent text-gray-500 hover:bg-gray-200 hover:border-gray-300 hover:text-gray-700 block pl-3 pr-4 py-2 border-l-4 text-base font-medium sm:pl-5 sm:pr-6 w-full flex flex-row justify-between items-center" aria-controls="nav-0"><span class="font-medium text-gray-500">Start a Business</span>
+                            <svg class="h-6 w-6 transform transition-transform duration-300 rotate-0" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg></button></li><li class="mb-0"><button type="button" class="border-transparent text-gray-500 hover:bg-gray-200 hover:border-gray-300 hover:text-gray-700 block pl-3 pr-4 py-2 border-l-4 text-base font-medium sm:pl-5 sm:pr-6 w-full flex flex-row justify-between items-center" aria-controls="nav-1"><span class="font-medium text-gray-500">Business Resources</span>
+                            <svg class="h-6 w-6 transform transition-transform duration-300 rotate-0" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg></button></li><li class="mb-0"><button type="button" class="border-transparent text-gray-500 hover:bg-gray-200 hover:border-gray-300 hover:text-gray-700 block pl-3 pr-4 py-2 border-l-4 text-base font-medium sm:pl-5 sm:pr-6 w-full flex flex-row justify-between items-center" aria-controls="nav-2"><span class="font-medium text-gray-500">Information &amp; Events</span>
+                            <svg class="h-6 w-6 transform transition-transform duration-300 rotate-0" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg></button></li></ul></div><div class="pt-4 pb-3 border-t border-gray-200"><div class="my-3 space-y-1"><div class="hidden"><a aria-label="Sign In" href="MicrosoftIdentity/Account/SignIn"><svg role="img" aria-labelledby="signInLogoTitle" class="relative inline-flex items-center btn-sign-in-white" viewBox="0 0 73 26" fill="currentColor" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><title id="signInLogoTitle">Sign in icon</title>
+
+                <g><path d="M28.8405 10.146C28.6072 9.88466 28.2478 9.64666 27.7625 9.432C27.2772 9.21733 26.7358 9.11 26.1385 9.11C25.3732 9.11 24.8085 9.25467 24.4445 9.544C24.0805 9.83333 23.8985 10.23 23.8985 10.734C23.8985 11.0887 23.9918 11.3687 24.1785 11.574C24.3652 11.7793 24.6498 11.9473 25.0325 12.078C25.4245 12.2087 25.9192 12.344 26.5165 12.484C27.2072 12.6333 27.8045 12.8153 28.3085 13.03C28.8125 13.2447 29.1998 13.534 29.4705 13.898C29.7412 14.2527 29.8765 14.7287 29.8765 15.326C29.8765 15.9607 29.7178 16.4833 29.4005 16.894C29.0832 17.3047 28.6492 17.608 28.0985 17.804C27.5572 18 26.9458 18.098 26.2645 18.098C24.7152 18.098 23.3665 17.6313 22.2185 16.698L22.8205 15.634C23.0258 15.8393 23.3012 16.0447 23.6465 16.25C24.0012 16.4553 24.4025 16.628 24.8505 16.768C25.3078 16.8987 25.7885 16.964 26.2925 16.964C27.0018 16.964 27.5525 16.838 27.9445 16.586C28.3365 16.3247 28.5325 15.9467 28.5325 15.452C28.5325 15.0787 28.4205 14.78 28.1965 14.556C27.9818 14.332 27.6598 14.1453 27.2305 13.996C26.8012 13.8467 26.2785 13.6973 25.6625 13.548C24.9905 13.38 24.4258 13.198 23.9685 13.002C23.5112 12.7967 23.1658 12.5307 22.9325 12.204C22.7085 11.8773 22.5965 11.4527 22.5965 10.93C22.5965 10.2953 22.7505 9.75867 23.0585 9.32C23.3665 8.88133 23.7912 8.55 24.3325 8.326C24.8738 8.102 25.4852 7.99 26.1665 7.99C26.8292 7.99 27.4312 8.09267 27.9725 8.298C28.5232 8.50333 29.0085 8.77867 29.4285 9.124L28.8405 10.146Z"></path>
+                    <path d="M31.3378 9.32V7.78H32.5698V9.32H31.3378ZM31.3378 18V10.692H32.5698V18H31.3378Z"></path>
+                    <path d="M37.4763 18.084C36.8137 18.084 36.2257 17.9113 35.7123 17.566C35.2083 17.2113 34.8117 16.7493 34.5223 16.18C34.2423 15.6107 34.1023 15.004 34.1023 14.36C34.1023 13.6693 34.2423 13.0393 34.5223 12.47C34.8117 11.8913 35.213 11.4293 35.7263 11.084C36.2397 10.7387 36.8277 10.566 37.4903 10.566C38.097 10.566 38.6243 10.7153 39.0723 11.014C39.5297 11.3127 39.9123 11.6907 40.2203 12.148V10.692H41.3123V17.916C41.3123 18.6067 41.1443 19.19 40.8083 19.666C40.4817 20.142 40.0337 20.5013 39.4643 20.744C38.9043 20.996 38.279 21.122 37.5883 21.122C36.767 21.122 36.095 20.9773 35.5723 20.688C35.0497 20.3987 34.6157 20.0067 34.2703 19.512L34.9843 18.882C35.2737 19.3113 35.647 19.6333 36.1043 19.848C36.571 20.0627 37.0657 20.17 37.5883 20.17C38.0363 20.17 38.447 20.086 38.8203 19.918C39.203 19.7593 39.5063 19.512 39.7303 19.176C39.9637 18.84 40.0803 18.42 40.0803 17.916V16.628C39.8097 17.076 39.4363 17.4307 38.9603 17.692C38.4937 17.9533 37.999 18.084 37.4763 18.084ZM37.8543 17.076C38.1997 17.076 38.531 16.9967 38.8483 16.838C39.1657 16.6793 39.4317 16.474 39.6463 16.222C39.8703 15.97 40.015 15.7087 40.0803 15.438V13.338C39.8843 12.8433 39.567 12.4373 39.1283 12.12C38.6897 11.7933 38.2277 11.63 37.7423 11.63C37.2477 11.63 36.8183 11.7653 36.4543 12.036C36.0997 12.3067 35.8243 12.652 35.6283 13.072C35.4417 13.492 35.3483 13.9307 35.3483 14.388C35.3483 14.8733 35.4603 15.3213 35.6843 15.732C35.9083 16.1333 36.207 16.46 36.5803 16.712C36.963 16.9547 37.3877 17.076 37.8543 17.076Z"></path>
+                    <path d="M49.6426 18H48.4106V13.912C48.4106 13.1373 48.2893 12.5727 48.0466 12.218C47.8133 11.854 47.454 11.672 46.9686 11.672C46.6326 11.672 46.2966 11.756 45.9606 11.924C45.634 12.092 45.34 12.3207 45.0786 12.61C44.8266 12.89 44.6446 13.2167 44.5326 13.59V18H43.3006V10.692H44.4206V12.26C44.71 11.7467 45.1253 11.336 45.6666 11.028C46.2173 10.72 46.8146 10.566 47.4586 10.566C48.028 10.566 48.4666 10.7013 48.7746 10.972C49.092 11.2333 49.316 11.5973 49.4466 12.064C49.5773 12.5213 49.6426 13.044 49.6426 13.632V18Z"></path>
+                    <path d="M55.2955 18V8.06H56.5555V18H55.2955Z"></path>
+                    <path d="M65.0782 18H63.8462V13.912C63.8462 13.1373 63.7249 12.5727 63.4822 12.218C63.2489 11.854 62.8895 11.672 62.4042 11.672C62.0682 11.672 61.7322 11.756 61.3962 11.924C61.0695 12.092 60.7755 12.3207 60.5142 12.61C60.2622 12.89 60.0802 13.2167 59.9682 13.59V18H58.7362V10.692H59.8562V12.26C60.1455 11.7467 60.5609 11.336 61.1022 11.028C61.6529 10.72 62.2502 10.566 62.8942 10.566C63.4635 10.566 63.9022 10.7013 64.2102 10.972C64.5275 11.2333 64.7515 11.5973 64.8822 12.064C65.0129 12.5213 65.0782 13.044 65.0782 13.632V18Z"></path></g>
+
+                <path fill-rule="evenodd" clip-rule="evenodd" d="M0.5 3C0.5 1.61929 1.61929 0.5 3 0.5H70C71.3807 0.5 72.5 1.61929 72.5 3V23C72.5 24.3807 71.3807 25.5 70 25.5H3C1.61929 25.5 0.5 24.3807 0.5 23V21C0.5 20.7239 0.723858 20.5 1 20.5C1.27614 20.5 1.5 20.7239 1.5 21V23C1.5 23.8284 2.17157 24.5 3 24.5H70C70.8284 24.5 71.5 23.8284 71.5 23V3C71.5 2.17157 70.8284 1.5 70 1.5H3C2.17157 1.5 1.5 2.17157 1.5 3V5C1.5 5.27614 1.27614 5.5 1 5.5C0.723858 5.5 0.5 5.27614 0.5 5V3Z"></path>
+                <path fill-rule="evenodd" clip-rule="evenodd" d="M7.05884 6.63447C7.26072 6.44606 7.57711 6.45697 7.76553 6.65884L13.3655 12.6588C13.5448 12.8509 13.5448 13.1491 13.3655 13.3412L7.76553 19.3412C7.57711 19.543 7.26072 19.5539 7.05884 19.3655C6.85697 19.1771 6.84606 18.8607 7.03447 18.6588L11.8494 13.5H1C0.723858 13.5 0.5 13.2761 0.5 13C0.5 12.7239 0.723858 12.5 1 12.5H11.8494L7.03447 7.34116C6.84606 7.13929 6.85697 6.82289 7.05884 6.63447Z"></path></svg></a></div>
+
+
+<div class="mt-2 border-t border-neutral-200"><a href="MicrosoftIdentity/Account/SignIn" class="block px-4 py-2 text-base font-medium text-gray-600 hover:text-gray-900 hover:bg-gray-50">
+            Sign in
+        </a></div></div></div></div></div></nav><!--Blazor:{"prerenderId":"3b2ad6781bc74181bbb17718fc73cb61"}--><nav class="hidden md:flex relative z-30" aria-label="Breadcrumb"><ol role="list" class="max-w-screen-xl w-full mx-auto px-4 flex space-x-2 sm:px-6 lg:px-8"><li class="flex"><div class="flex items-center"><a href="/" class="text-gray-400 hover:text-accentColor-500"><svg class="flex-shrink-0 h-5 w-5 text-white" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M10.707 2.293a1 1 0 00-1.414 0l-7 7a1 1 0 001.414 1.414L4 10.414V17a1 1 0 001 1h2a1 1 0 001-1v-2a1 1 0 011-1h2a1 1 0 011 1v2a1 1 0 001 1h2a1 1 0 001-1v-6.586l.293.293a1 1 0 001.414-1.414l-7-7z"></path></svg>
+                        <span class="sr-only">Home</span></a></div></li><li class="flex"><div class="flex items-center"><svg class="flex-shrink-0 h-5 w-5 text-white" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M7.293 14.707a1 1 0 010-1.414L10.586 10 7.293 6.707a1 1 0 011.414-1.414l4 4a1 1 0 010 1.414l-4 4a1 1 0 01-1.414 0z" clip-rule="evenodd"></path></svg><a href="workwithcityguide" class="ml-4 text-sm font-medium text-white hover:text-accentColor-500 hover:underline">Guide to Working with KCMO</a></div></li><li class="flex"><div class="flex items-center"><svg class="flex-shrink-0 h-5 w-5 text-white" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M7.293 14.707a1 1 0 010-1.414L10.586 10 7.293 6.707a1 1 0 011.414-1.414l4 4a1 1 0 010 1.414l-4 4a1 1 0 01-1.414 0z" clip-rule="evenodd"></path></svg><span class="ml-4 text-sm font-medium text-white cursor-default" aria-current="page">Learn what the City Buys</span></div></li></ol></nav><nav class="md:hidden flex z-50" aria-label="Breadcrumb"><ol role="list" class="max-w-screen-xl w-full mx-auto px-4 flex space-x-4 sm:px-6 lg:px-8"><li class="flex"><div class="flex items-center"><svg class="flex-shrink-0 h-5 w-5 text-white" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M12.79 5.23a.75.75 0 01-.02 1.06L8.832 10l3.938 3.71a.75.75 0 11-1.04 1.08l-4.5-4.25a.75.75 0 010-1.08l4.5-4.25a.75.75 0 011.06.02z" clip-rule="evenodd"></path></svg>
+                        <a href="workwithcityguide" class="ml-4 text-sm font-medium text-white hover:text-accentColor-500 hover:underline">Guide to Working with KCMO</a></div></li></ol></nav><div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mt-8 mb-0" style="padding-bottom: px"><div class="text-left"><h1 class="text-white text-4xl sm:text-5xl md:text-6xl" style="visibility: visible" aria-hidden="false">Learn about What the City Buys</h1>
+        <p class="text-white mt-3 text-base font-extralight sm:text-2xl md:mt-5 md:text-3xl" style="visibility: visible" aria-hidden="false">Discover what kind of contracting opportunities are available for your business type.</p></div></div><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMinYMin meet" viewBox="0 -2 1898 90" style="image-rendering: optimizeQuality; shape-rendering: crispEdges;"><defs><clipPath id="svgPath"><path fill="#ffffff" d="M1900.5 5.00005C1268.33 -5.69644 781.529 -0.612907 0.5 89.5001L1900.5 88.5001V5.00005Z"></path></clipPath></defs>
+                        <rect width="100%" height="100%" fill="#FFFFFF" clip-path="url(#svgPath)"></rect></svg></div></div></header><style>
+    .skip-link {
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        padding: 0;
+        margin: -1px;
+        overflow: hidden;
+        clip: rect(0, 0, 0, 0);
+        clip-path: inset(50%);
+        white-space: nowrap;
+        border: 0;
+    }
+
+        .skip-link:focus {
+            position: absolute;
+            top: 1rem;
+            left: 1rem;
+            width: auto;
+            height: auto;
+            padding: 0.5rem 1rem;
+            margin: 0;
+            overflow: visible;
+            clip: auto;
+            clip-path: none;
+            background: white;
+            color: black;
+            z-index: 1000;
+            text-decoration: underline;
+            box-shadow: 0 0 0 3px #2563eb;
+        }
+</style><main id="main-anchor" tabindex="-1" class="flex-grow"><div class="container mx-auto items-center max-w-prose px-6 xl:px-0 mb-10 mt-10"><div><div><section class="max-w-6xl mx-auto px-6"><div class="text-center py-12"><p class="text-gray-500 text-lg">Checklist item not found.</p></div></section>
+
+<style>
+    .checklist-detail-content p:has(> br) {
+        margin: 0 !important;
+        line-height: 0 !important;
+        min-height: 0 !important;
+        height: 0.25rem !important;
+        margin-top: 0.75rem !important;
+    }
+
+    .checklist-detail-content p:has(> br) + * {
+        margin-top: 0.75rem !important;
+    }
+
+</style></div></div></div><div class="container mx-auto items-center max-w-prose px-6 xl:px-0 mb-10 mt-10"><div class="text-center"><a href="" class="inline-flex px-4 py-2 rounded-lg shadow font-semibold hover:shadow-lg transition-all duration-150 ease-in-out bg-mainColor-500 border-2 border-mainColor-500 text-white hover:bg-white hover:text-mainColor-500"><span>Up Next: Become a City Vendor</span><i class="ml-2 mt-1 fa-solid fa-arrow-right" aria-hidden="true"></i></a></div></div><div class="bg-mainColor-500 my-24">
+  <div class="px-6 py-24 sm:px-6 sm:py-32 lg:px-8">
+    <div class="mx-auto max-w-2xl text-center">
+      <h2 class="text-3xl font-black text-white sm:text-4xl">Doing business in KCMO is easy!</h2>
+<h2 class="text-3xl font-bold tracking-tight text-mainColor-100 sm:text-4xl">Get a customized checklist of steps to launch your business today.</h2>
+      <div class="mt-10 flex items-center justify-center gap-x-6">
+<a href="/Intake/Request?alias=main-intake" class="inline-flex items-center px-3 py-2 md:px-6 md:py-3 shadow-xl text-lg text-white md:text-xl font-bold rounded-md bg-accentColor-500 hover:bg-accentColor-700 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-accentColor-700 transition">
+            Get Started
+            <!-- Heroicon name: solid/mail -->
+            <svg xmlns="http://www.w3.org/2000/svg" class="hidden md:block ml-3 -mr-1 h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="3">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3"></path>
+            </svg>
+        </a>
+      </div>
+    </div>
+  </div>
+</div></main><footer class="bg-white mt-20" aria-labelledby="footer-heading"><h2 style="display: none" id="footer-heading" class="sr-only">Footer</h2>
+        <div class="max-w-7xl mx-auto py-12 px-4 sm:px-6 lg:py-16 lg:px-8"><div class="xl:grid xl:grid-cols-3 xl:gap-8"><div class="space-y-8 xl:col-span-1"><img class="h-28" src="https://cms-prod.qwal.ly/kcmo-bizcare/media/wwwroot/img/kc-bizcare-logo-color-2.svg" alt="Kansas City BizCare Logo" /><p class="text-gray-500 text-base">An office of the City of Kansas City, Missouri</p><div class="flex space-x-6"><ul class="flex space-x-6"></ul></div></div>
+                <div class="mt-12 xl:mt-0 xl:col-span-2"><div class="grid md:grid-cols-2 xl:grid-cols-4 gap-8"><div class="space-y-3"></div><div class="space-y-3"></div><div class="space-y-3"><div class="prose"><p><span style="font-weight: bolder;">Stay in Touch</span></p>
+<p class="flex flex-col space-y-2"><a style="text-decoration: none; color:white;" href="https://kcmo.us11.list-manage.com/subscribe?u=3e4b5887e05b4ab725a02dc40&amp;id=34156ecc58" class="inline-flex items-center gap-x-1.5 px-2.5 rounded-md bg-accentColor-500 px-2.5 py-1.5 text-sm font-semibold text-white shadow-sm hover:bg-accentColor-700 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-600" target="_blank">
+    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-5 h-5 mr-2">
+      <path stroke-linecap="round" stroke-linejoin="round" d="M21.75 6.75v10.5a2.25 2.25 0 0 1-2.25 2.25h-15a2.25 2.25 0 0 1-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0 0 19.5 4.5h-15a2.25 2.25 0 0 0-2.25 2.25m19.5 0v.243a2.25 2.25 0 0 1-1.07 1.916l-7.5 4.615a2.25 2.25 0 0 1-2.36 0L3.32 8.91a2.25 2.25 0 0 1-1.07-1.916V6.75">
+      </path>
+    </svg>
+
+    Newsletter
+  </a>
+  <a style="text-decoration: none;" href="https://www.linkedin.com/company/kc-bizcare/" class="inline-flex items-center gap-x-1.5 px-2.5 text-sm font-semibold text-gray-900 hover:bg-gray-50" target="_blank">
+    <svg class="svg-inline--fa fa-linkedin  h-5 w-5 mr-2" aria-hidden="true" focusable="false" data-prefix="fab" data-icon="linkedin" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" data-fa-i2svg=""><path fill="#0a66c2" d="M416 32H31.9C14.3 32 0 46.5 0 64.3v383.4C0 465.5 14.3 480 31.9 480H416c17.6 0 32-14.5 32-32.3V64.3c0-17.8-14.4-32.3-32-32.3zM135.4 416H69V202.2h66.5V416zm-33.2-243c-21.3 0-38.5-17.3-38.5-38.5S80.9 96 102.2 96c21.2 0 38.5 17.3 38.5 38.5 0 21.3-17.2 38.5-38.5 38.5zm282.1 243h-66.4V312c0-24.8-.5-56.7-34.5-56.7-34.6 0-39.9 27-39.9 54.9V416h-66.4V202.2h63.7v29.2h.9c8.9-16.8 30.6-34.5 62.9-34.5 67.2 0 79.7 44.3 79.7 101.9V416z"></path></svg>
+    KC-BizCare
+  </a>
+  <a style="text-decoration: none;" href="https://www.instagram.com/KCBizcare" class="inline-flex items-center gap-x-1.5 px-2.5 text-sm font-semibold text-gray-900 hover:bg-gray-50" target="_blank">
+    <svg class="svg-inline--fa fa-instagram  h-5 w-5 mr-2" aria-hidden="true" focusable="false" data-prefix="fab" data-icon="instagram" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" data-fa-i2svg=""><path fill="#e4405f" d="M224.1 141c-63.6 0-114.9 51.3-114.9 114.9s51.3 114.9 114.9 114.9S339 319.5 339 255.9 287.7 141 224.1 141zm0 189.6c-41.1 0-74.7-33.5-74.7-74.7s33.5-74.7 74.7-74.7 74.7 33.5 74.7 74.7-33.6 74.7-74.7 74.7zm146.4-194.3c0 14.9-12 26.8-26.8 26.8-14.9 0-26.8-12-26.8-26.8s12-26.8 26.8-26.8 26.8 12 26.8 26.8zm76.1 27.2c-1.7-35.9-9.9-67.7-36.2-93.9-26.2-26.2-58-34.4-93.9-36.2-37-2.1-147.9-2.1-184.9 0-35.8 1.7-67.6 9.9-93.9 36.1s-34.4 58-36.2 93.9c-2.1 37-2.1 147.9 0 184.9 1.7 35.9 9.9 67.7 36.2 93.9s58 34.4 93.9 36.2c37 2.1 147.9 2.1 184.9 0 35.9-1.7 67.7-9.9 93.9-36.2 26.2-26.2 34.4-58 36.2-93.9 2.1-37 2.1-147.8 0-184.8zM398.8 388c-7.8 19.6-22.9 34.7-42.6 42.6-29.5 11.7-99.5 9-132.1 9s-102.7 2.6-132.1-9c-19.6-7.8-34.7-22.9-42.6-42.6-11.7-29.5-9-99.5-9-132.1s-2.6-102.7 9-132.1c7.8-19.6 22.9-34.7 42.6-42.6 29.5-11.7 99.5-9 132.1-9s102.7-2.6 132.1 9c19.6 7.8 34.7 22.9 42.6 42.6 11.7 29.5 9 99.5 9 132.1s2.7 102.7-9 132.1z"></path></svg>
+    
+    @kcbizcare
+  </a>
+  <a style="text-decoration: none;" href="https://www.facebook.com/KCBizCare/" class="inline-flex items-center gap-x-1.5 px-2.5 text-sm font-semibold text-gray-900 hover:bg-gray-50" target="_blank">
+
+    <svg class="svg-inline--fa fa-facebook  h-5 w-5 mr-2" aria-hidden="true" focusable="false" data-prefix="fab" data-icon="facebook" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" data-fa-i2svg=""><path fill="#1877f2" d="M504 256C504 119 393 8 256 8S8 119 8 256c0 123.8 90.69 226.4 209.3 245V327.7h-63V256h63v-54.64c0-62.15 37-96.48 93.67-96.48 27.14 0 55.52 4.84 55.52 4.84v61h-31.28c-30.8 0-40.41 19.12-40.41 38.73V256h68.78l-11 71.69h-57.78V501C413.3 482.4 504 379.8 504 256z"></path></svg>
+    KCBizCare
+  </a>
+  <a style="text-decoration: none;" href="https://x.com/KCBizcare" class="inline-flex items-center gap-x-1.5 px-2.5 text-sm font-semibold text-gray-900 hover:bg-gray-50" target="_blank">
+<svg class="svg-inline--fa fa-x-twitter h-5 w-5 mr-2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><path fill="#000000" d="M389.2 48h70.6L305.6 224.2 487 464H345L233.7 318.6 106.5 464H35.8L200.7 275.5 26.8 48H172.4L272.9 180.9 389.2 48zM364.4 421.8h39.1L151.1 88h-42L364.4 421.8z"></path></svg>
+    @KCBizcare
+  </a></p></div></div><div class="space-y-3"><div class="prose"><p><span style="font-weight: bolder;">KC BizCare Office</span></p>
+<p class="text-base text-gray-500 font-normal">City Hall<br>414 E 12th St<br>Kansas City, Missouri 64106<br><a href="tel:8165132491" style="font-weight: var(--bs-body-font-weight); text-align: var(--bs-body-text-align);">816-513-2491</a><br><a class="text-base" href="mailto:kcbizcare@kcmo.org" style="font-weight: var(--bs-body-font-weight); text-align: var(--bs-body-text-align);">kcbizcare@kcmo.org</a><br></p></div></div></div></div></div>
+            <div class="mt-12 border-t border-gray-200 pt-8 grid md:grid-cols-2"><div class="text-base text-gray-500 text-center md:text-left no-translate">&#xA9; 2026 City of Kansas City, Missouri. All rights reserved.</div><div class="flex"><div class="ml-auto mt-10 md:mt-0"><a href="https://qwal.ly/" target="_blank" aria-label="Made with magic by Qwally"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 377 40" width="260" height="20" preserveAspectRatio="xMinYMid meet" style="display:block; overflow:visible;" fill="none"><g transform="translate(0,8)"><path d="M0 0H3.33636L10.1878 17.4037L17.069 0H20.3756V20.825H17.9031V4.2245L11.29 20.825H9.08561L2.47248 4.2245V20.825H0V0Z" fill="#374151"></path></g>
+                                <g transform="translate(23,13)"><path d="M5.21306 15.47C3.64425 15.47 2.38311 15.0535 1.42987 14.2205C0.476624 13.3875 0 12.2967 0 10.948C0 9.50024 0.536201 8.34976 1.6086 7.497C2.70079 6.62426 4.16045 6.188 5.98757 6.188H9.44308C9.76075 6.188 9.98928 6.1285 10.1282 6.0095C10.2672 5.8905 10.3367 5.712 10.3367 5.474C10.3367 4.42276 9.97928 3.58976 9.26435 2.975C8.54941 2.34026 7.56638 2.023 6.31525 2.023C5.22306 2.023 4.2896 2.3205 3.51509 2.9155C2.74058 3.49074 2.32354 4.19475 2.26396 5.02775H0C0.0793661 4.07575 0.407044 3.22299 0.983033 2.46925C1.57881 1.69575 2.34332 1.09076 3.27678 0.654501C4.23002 0.218239 5.26263 0 6.37482 0C8.3211 0 9.86012 0.505749 10.9921 1.51725C12.1439 2.52875 12.7199 3.87749 12.7199 5.56325V15.232H10.3367V12.614C9.93949 13.4867 9.27435 14.1808 8.34089 14.6965C7.40743 15.2122 6.36482 15.47 5.21306 15.47ZM5.57052 13.447C7.07976 13.447 8.25152 13.0107 9.08561 12.138C9.9197 11.2455 10.3367 10.0258 10.3367 8.47875V8.12175H6.13651C5.00454 8.12175 4.10087 8.36974 3.42572 8.8655C2.77037 9.36126 2.44269 10.0455 2.44269 10.9182C2.44269 11.672 2.72079 12.2867 3.27678 12.7627C3.85277 13.219 4.61728 13.447 5.57052 13.447Z" fill="#374151"></path></g>
+                                <g transform="translate(38,7)"><path d="M7.17912 21.3902C5.68968 21.3902 4.39876 21.053 3.30657 20.3787C2.23417 19.7045 1.41008 18.7822 0.834089 17.612C0.278101 16.4418 0 15.123 0 13.6553C0 12.1875 0.278101 10.8687 0.834089 9.6985C1.41008 8.52826 2.23417 7.60601 3.30657 6.93175C4.39876 6.25749 5.69968 5.92025 7.20891 5.92025C8.26152 5.92025 9.24456 6.16824 10.158 6.664C11.0715 7.14 11.7566 7.78451 12.2134 8.59775V0H14.5966V21.1523H12.2134V18.683C11.7566 19.4962 11.0715 20.1507 10.158 20.6465C9.24456 21.1423 8.25152 21.3902 7.17912 21.3902ZM7.44722 19.2483C8.95646 19.2483 10.158 18.7425 11.0517 17.731C11.9651 16.6997 12.422 15.341 12.422 13.6553C12.422 11.9695 11.9651 10.6208 11.0517 9.60925C10.158 8.57799 8.95646 8.06225 7.44722 8.06225C5.93799 8.06225 4.72644 8.57799 3.81298 9.60925C2.91931 10.6208 2.47248 11.9695 2.47248 13.6553C2.47248 15.341 2.91931 16.6997 3.81298 17.731C4.72644 18.7425 5.93799 19.2483 7.44722 19.2483Z" fill="#374151"></path></g>
+                                <g transform="translate(55,13)"><path d="M7.41743 15.47C5.96778 15.47 4.67686 15.123 3.54488 14.4288C2.43269 13.7148 1.55902 12.7628 0.923452 11.5728C0.307885 10.363 0 9.044 0 7.616C0 6.16824 0.287885 4.86901 0.863874 3.71875C1.45965 2.54851 2.29375 1.63625 3.36615 0.98175C4.43855 0.32725 5.69968 0 7.14933 0C8.5792 0 9.82033 0.307488 10.8729 0.92225C11.9256 1.51725 12.7299 2.35025 13.2858 3.42125C13.8618 4.49225 14.1497 5.69224 14.1497 7.021C14.1497 7.27876 14.1299 7.62599 14.0901 8.06225H2.35332C2.45269 9.60925 2.96889 10.8785 3.90234 11.8702C4.8358 12.862 6.00736 13.3578 7.41743 13.3578C8.62878 13.3578 9.61181 13.1098 10.3665 12.614C11.141 12.0983 11.6375 11.3645 11.856 10.4125H14.2987C14.0406 11.9595 13.2858 13.1892 12.0347 14.1015C10.8034 15.0138 9.26434 15.47 7.41743 15.47ZM11.707 6.1285C11.6077 4.85924 11.151 3.85751 10.3367 3.12375C9.54244 2.38999 8.47983 2.023 7.14933 2.023C5.87841 2.023 4.8358 2.38 4.0215 3.094C3.2072 3.78824 2.691 4.79974 2.47248 6.1285H11.707Z" fill="#374151"></path></g>
+                                <g transform="translate(80,14)"><path d="M0 0H2.38311L5.68968 11.9L9.3835 0H11.707L15.3711 11.9L18.6478 0H21.0607L16.503 14.994H14.2093L10.5155 3.06425L6.85145 14.994H4.5577L0 0Z" fill="#374151"></path></g>
+                                <g transform="translate(104,7)"><path d="M0.178733 6.15825H2.56185V21.1523H0.178733V6.15825ZM2.74058 0V3.332H0V0H2.74058Z" fill="#374151"></path></g>
+                                <g transform="translate(109,9)"><path d="M7.83448 19.7838C6.38461 19.7838 5.23284 19.3673 4.37896 18.5343C3.54487 17.6815 3.12784 16.531 3.12784 15.0833V6.902H0V4.78975H3.12784V0H5.51094V4.78975H10.1282V6.902H5.51094V15.0238C5.51094 15.8568 5.72925 16.5113 6.1663 16.9873C6.60313 17.4435 7.18891 17.6715 7.92384 17.6715H10.1282V19.7838H7.83448Z" fill="#374151"></path></g>
+                                <g transform="translate(122,7)"><path d="M0 0H2.3831V9.044C2.78036 8.01274 3.40593 7.23924 4.25981 6.7235C5.13369 6.188 6.1663 5.92025 7.35786 5.92025C9.04582 5.92025 10.3963 6.47551 11.4091 7.58625C12.4418 8.69699 12.9582 10.1645 12.9582 11.9893V21.1523H10.5751V12.376C10.5751 11.0868 10.2276 10.0555 9.53244 9.282C8.85729 8.48874 7.95364 8.092 6.82166 8.092C5.53074 8.092 4.46833 8.55801 3.63424 9.49025C2.80016 10.4225 2.3831 11.6125 2.3831 13.0602V21.1523H0V0Z" fill="#374151"></path></g>
+                                <g transform="translate(145,0)"><path d="M14.0114 0.265625L14.7987 2.22063L16.7563 3.00688C16.9158 3.07062 17.0222 3.23 17.0222 3.4C17.0222 3.57 16.9158 3.72937 16.7563 3.79312L14.7987 4.57937L14.0114 6.53437C13.9476 6.69375 13.788 6.8 13.6178 6.8C13.4475 6.8 13.288 6.69375 13.2241 6.53437L12.4368 4.57937L10.4793 3.79312C10.3197 3.72937 10.2133 3.57 10.2133 3.4C10.2133 3.23 10.3197 3.07062 10.4793 3.00688L12.4368 2.22063L13.2241 0.265625C13.288 0.10625 13.4475 0 13.6178 0C13.788 0 13.9476 0.10625 14.0114 0.265625ZM5.88861 3.91531L7.03231 6.57688L9.69734 7.71906C10.0112 7.85187 10.2133 8.16 10.2133 8.5C10.2133 8.84 10.0112 9.14812 9.69734 9.28094L7.03231 10.4231L5.88861 13.0847C5.75563 13.3981 5.4471 13.6 5.10665 13.6C4.76621 13.6 4.45768 13.3981 4.32469 13.0847L3.18102 10.4231L0.515987 9.28094C0.20214 9.14812 0 8.84 0 8.5C0 8.16 0.20214 7.85187 0.515987 7.71906L3.18102 6.57688L4.32469 3.91531C4.45768 3.60187 4.76621 3.4 5.10665 3.4C5.4471 3.4 5.75563 3.60187 5.88861 3.91531ZM24.6822 17.85C25.0227 17.85 25.3312 18.0519 25.4642 18.3653L26.6079 21.0269L29.2729 22.1691C29.5868 22.3019 29.7889 22.61 29.7889 22.95C29.7889 23.29 29.5868 23.5981 29.2729 23.7309L26.6079 24.8731L25.4642 27.5347C25.3312 27.8481 25.0227 28.05 24.6822 28.05C24.3418 28.05 24.0332 27.8481 23.9003 27.5347L22.7566 24.8731L20.0915 23.7309C19.7777 23.5981 19.5756 23.29 19.5756 22.95C19.5756 22.61 19.7777 22.3019 20.0915 22.1691L22.7566 21.0269L23.9003 18.3653C24.0332 18.0519 24.3418 17.85 24.6822 17.85ZM24.4694 1.7C25.0546 1.7 25.6184 1.93375 26.0387 2.34812L28.2888 4.59531C28.7037 5.015 28.9378 5.57812 28.9378 6.1625C28.9378 6.74687 28.7037 7.31 28.2888 7.72969L23.597 12.4153L18.2084 7.03375L22.9002 2.34812C23.3204 1.93375 23.8843 1.7 24.4694 1.7ZM2.35119 22.8703L16.4052 8.83469L21.7938 14.2162L7.73979 28.2519C7.31955 28.6662 6.75568 28.9 6.17054 28.9C5.5854 28.9 5.02155 28.6662 4.60132 28.2519L2.35119 26.0047C1.93627 25.585 1.70221 25.0219 1.70221 24.4375C1.70221 23.8531 1.93627 23.29 2.35119 22.8703Z" fill="#BCA3F7"></path></g>
+                                <g transform="translate(185,7)"><path d="M7.41743 21.3902C6.36482 21.3902 5.372 21.1423 4.43854 20.6465C3.52509 20.1507 2.83993 19.4962 2.3831 18.683V21.1523H0V0H2.3831V8.59775C2.85972 7.78451 3.55488 7.14 4.46833 6.664C5.38179 6.16824 6.36482 5.92025 7.41743 5.92025C8.92667 5.92025 10.2176 6.25749 11.29 6.93175C12.3822 7.60601 13.2065 8.52826 13.7625 9.6985C14.3384 10.8687 14.6263 12.1875 14.6263 13.6553C14.6263 15.123 14.3384 16.4418 13.7625 17.612C13.2065 18.7822 12.3822 19.7045 11.29 20.3787C10.2176 21.053 8.92667 21.3902 7.41743 21.3902ZM7.17912 19.2483C8.68836 19.2483 9.88991 18.7425 10.7836 17.731C11.697 16.6997 12.1539 15.341 12.1539 13.6553C12.1539 11.9695 11.697 10.6208 10.7836 9.60925C9.88991 8.57799 8.68836 8.06225 7.17912 8.06225C5.66989 8.06225 4.45833 8.568 3.54488 9.5795C2.63142 10.591 2.17458 11.9495 2.17458 13.6553C2.17458 15.361 2.63142 16.7195 3.54488 17.731C4.45833 18.7425 5.66989 19.2483 7.17912 19.2483Z" fill="#374151"></path></g>
+                                <g transform="translate(202,13)"><path d="M5.48115 15.351L0 0H2.47247L6.6727 12.1677L10.8432 0H13.3156L5.80882 21.063H3.42572L5.48115 15.351Z" fill="#374151"></path></g>
+                                <g transform="translate(232,7)"><path d="M25.8738 22.984C25.0227 22.984 24.3588 22.7426 23.8843 22.2617C23.4098 21.781 23.1736 21.1029 23.1736 20.2319V0.462825H17.1775V1.513C15.4817 0.545275 13.4859 0 11.3219 0C4.92155 0 0 4.75214 0 11.138C0 17.5257 4.92155 22.2759 11.3219 22.2759C13.4859 22.2759 15.4838 21.7307 17.1775 20.7629V20.8837C17.1775 23.0303 17.8244 24.7163 19.1181 25.9456C20.4118 27.1749 22.1566 27.7886 24.3503 27.7886H27.4462V22.984H25.8738ZM11.8517 16.6485C8.68559 16.6485 6.24928 14.2987 6.24928 11.138C6.24928 7.97725 8.68559 5.62743 11.8517 5.62743C15.0157 5.62743 17.452 7.97725 17.452 11.138C17.452 14.2987 15.0157 16.6485 11.8517 16.6485Z" fill="#030712"></path></g>
+                                <g transform="translate(259,7)"><path d="M0 0H6.08757L9.86225 13.9889L13.5156 0H19.7266L23.4204 13.9124L27.1526 0H33.2401L27.0334 21.3503H20.0926L16.6435 7.78621L13.1943 21.3503H6.25354L0 0Z" fill="#030712"></path></g>
+                                <g transform="translate(294,6)"><path d="M25.8631 17.1092C25.0099 17.1092 24.3482 16.8678 23.8737 16.3869C23.397 15.9063 23.1609 15.2282 23.1609 14.3569V0.501077H17.1669V1.47879C15.4817 0.533162 13.505 0 11.3602 0C4.93858 0 0 4.76829 0 11.1762C0 17.5842 4.93858 22.3522 11.3602 22.3522C14.2412 22.3522 16.8243 21.3907 18.7946 19.7529C18.8947 19.8615 18.9968 19.9682 19.1074 20.0708C20.399 21.3001 22.1459 21.9136 24.3396 21.9136H27.4356V17.1092H25.8631ZM11.8283 16.6868C8.6622 16.6868 6.22801 14.337 6.22801 11.1762C6.22801 8.0155 8.6622 5.66546 11.8283 5.66546C14.9945 5.66546 17.4286 8.0155 17.4286 11.1762C17.4307 14.337 14.9945 16.6868 11.8283 16.6868Z" fill="#030712"></path></g>
+                                <g transform="translate(323,0)"><path d="M10.2687 28.0197H7.17274C4.979 28.0197 3.23424 27.4062 1.94268 26.1769C0.646865 24.9497 0 23.2616 0 21.1149V0H5.9961V20.463C5.9961 21.3342 6.23228 22.0102 6.70677 22.493C7.18127 22.976 7.84513 23.2153 8.69624 23.2153H10.2687V28.0197Z" fill="#030712"></path></g>
+                                <g transform="translate(335,0)"><path d="M10.2687 28.0197H7.17274C4.979 28.0197 3.23424 27.4062 1.94268 26.1769C0.646865 24.9497 0 23.2616 0 21.1149V0H5.9961V20.463C5.9961 21.3342 6.23228 22.0102 6.70677 22.493C7.18127 22.976 7.84513 23.2153 8.69624 23.2153H10.2687V28.0197Z" fill="#030712"></path></g>
+                                <g transform="translate(346,7)"><path d="M3.32998 22.1591H6.41528C7.18554 22.1591 7.67277 21.9279 7.99832 21.3885L0 0H6.37272L11.2432 14.4897L16.2371 0H22.6076L13.9625 22.6219C12.7858 25.7826 10.6347 27.1305 7.02382 27.1305H3.32998V22.1591Z" fill="#030712"></path></g></svg></a></div></div></div></div></footer><!--Blazor:{"type":"server","prerenderId":"85a64e9b642c4fd8b7dcefd786e5d646","key":{"locationHash":"B487EB858B876DEA6EDE8FE88E9450A924F743F439763040D46FFC1FD2D692A7:14","formattedComponentKey":""},"sequence":3,"descriptor":"CfDJ8IpNAt9eYShJqhp1SvxkYdH/8tUuFTqFqVCOgF4pQeq967LI8Fc\u002Bm2fZuonQgkRB2arO4EhuCD7vWywwyRrALe88DJZDN9\u002BRWF5ZFwkE8DmFegvi86G3VQ5ZrmHjkXKKupfzWejAKO5E/C27WLev\u002B6UDBhKxE57PwbnWLYkkctILPj6KppATTmE2AApnd98o959qD9WyU5RTooqK3UG2\u002BA8CTk6BxFUP1XV3eXPFUvA55USduC2LOQwuTLUJpHc34adrEqHoFoyoZTgot8O9XXi8bovjmVDfQDftyokh910SSAKmtlPieTDSEaON0U/1HL018hsnIo2ez7X4SakELdqqGsMgw4ZsYsodCTBWw6FxQ/dkSZcV\u002BDicOjKDhHXcCVWLfZQWFGcVbeNmnXwXLWzTv/t38VSk\u002B1Kr\u002BPXuloBuYpEb9ILS\u002BnoSSjjBYtPXzk1oBL\u002BK1P4GUa\u002BrruXaBn3NNf/t8IM9p0JdBGz/yHMnRXkrYmmYwcIJZ/Yu1yk2B/AwnZAQlywEUaa1zcZRkN\u002BtSEnegGgu7DeEE7mtwyWvjcbQ/qlaJFJcFab8\u002B/e8sE9KQ/5bNDicK/BESCSZVtlLl2Uo6Q9c\u002ByKHTvKKNQoifjsyPic1uhY9kaYvhbjEiUAl9JeOdEAzFC44VeE\u002B4klOey3swbtHrqEt64kL98oB37xSVplyk\u002BdNqdiCDOKwjv\u002Bsx8I4tpBokQG2ijDD7PM="}--><!--Blazor:{"prerenderId":"85a64e9b642c4fd8b7dcefd786e5d646"}--></div></div>
+    <citibot-chat uuid="062e8ba4-2585-4c66-afba-7b86a849463e" env="production" runtime-environment="production"></citibot-chat>
+
+<!--Blazor:{"type":"server","prerenderId":"b3ada980801b4f9ab48955c04ebf8c6e","key":{"locationHash":"BAF9A79123F5A8EB1E49E9E31AAC47E7B58E536A7D031609915F56B72EEE59E6:31","formattedComponentKey":""},"sequence":4,"descriptor":"CfDJ8IpNAt9eYShJqhp1SvxkYdGS7XPniVklUD7An5Mpyhh3ha3Vqbk3mcIm7SrdDCh4gmoQyjbULU4hZ/Hvvc4dDEQTP0w/xjrK55DKTlzAMlA9ZLYjrVVD3i3Ti2iR/o46dzQd9Tz9ZffSmlTGA1nDVgx0BUfA4E4YJLXnuE32fojIa7ZlF1EPICZ5KK\u002B/xzX2j0B\u002BwaWyz56mPcVZXk9CxZRl2YJlzyrdclxQ5fZP6JbW3NqJtHtD7cUXB5BzVaGurj\u002BAuCy5a3iir/lN2aY/MOVILxvvxa0nCcIyBfY3EKVEdIT\u002BA8I7rnSUQs1Nd2HlwwNPNW1pp9WG3die4GnwTHbeDTZ6AIE5x1b95rwtkF92vwrZDysn8T/gdANMzJSJCUd9paZ1/fOK2ZLqojeIFgfxJCOt9WUkqPgffDNb\u002ByDV7eYZ4jEdPxLVLk6J/xXIIlS9jv0s/4Vo6Ggp/tvKstK7PCCAamofn9\u002BJ5WTHik\u002Bn83TjYnXezn9XyQpUcy2/nZu2P02zMPpKSaTVnznsgur\u002B/E9N2kRqVBdbJo/sxnZSHPYZFtUL9FAHAy73EDuxxFDWKp\u002BAyAsQx7rPybuvfZs="}--><div id="toast-979f804e-fca3-4995-8d05-0eabc0377dd0" class="e-control e-toast e-lib e-toast-container   " style="position: fixed; "></div>
+
+<style>
+    .toast_success .e-toast {
+        border-radius: 10px;
+        border: 1px solid #235824;
+        background: #F2FBF2;
+    }
+
+    .toast_failed .e-toast {
+        border-radius: 10px;
+        border: 1px solid #971A39;
+        background: #FEF2F3;
+    }
+
+    .toast_warning .e-toast {
+        border-radius: 10px;
+        border: 1px solid #805013;
+        background: #FDFCE9;
+    }
+
+    .toast_info .e-toast {
+        border-radius: 10px;
+        border: 1px solid #3ea3f0;
+        background: #e9eefd;
+    }
+</style><!--Blazor:{"prerenderId":"b3ada980801b4f9ab48955c04ebf8c6e"}-->
+
+    
+    
+    
+    
+    
+
+    
+    
+    
+
+    
+    
+
+    
+    
+
+    
+    
+    
+    
+
+    
+    
+    
+
+    
+    
+    
+    
+    
+    
+
+    
+    <link rel="stylesheet" href="https://unpkg.com/@geoman-io/leaflet-geoman-free@2.20.8/dist/leaflet-geoman.css" integrity="sha384-++juJE6hRzkkV4Ri9H2C+3yjCTdEk4PaZxptm3cpgKKjuMcAHErn35Q/0sGitZCR" crossorigin="anonymous">
+    
+
+    
+    
+
+
+
+    
+    
+
+    
+
+    
+    </body></html><!--Blazor-Server-Component-State:CfDJ8IpNAt9eYShJqhp1SvxkYdEzOUazj8Mq13uCIA2j63+eEaRaN7WeGUhGL+YJn1dHByW1deZSknKd0BFJzbK1c0NiN9CesnyLTBN81kWTk8nevc4lqRBOYY13NAFV0K0WWv52gbCpytdfrdjJwN7NByshxtJ+9a6cm/vYEhAspgskm+9dw5vx0BOAcbiL1sh9t6i/T+Zw9GZ86d7U/yFLI7tfnhBbL+H667Oiu+FyFnMlWTDIxfBNR8rjOb7JgU7cmpFob78BOrsnZSJZjhlIhpXEttXYm0auMmxBcUXI2QIavJCngPdxxQStTmkPLSyPJp0TvgdecUB73J4phqwmyAFNGDAphed5TIfkJt7JJieKBZ0bnWGvuKixQZ2bAjsDvqFl8tAJw1q1S7w33Uv5gzJ21Yij5qvbJVZQXihJ/GjTfuxk4Oq3Viuo+2R2LVnf0B+aVpuYeGdZUDUSHo6pLgBBQ6l7q6aoGwMKlum2aSc2BHkYw5ZLAxLbCty0dlAvNpCEEa8wr8PFQT3llhef5MbkOYtxWz/J4TfhLNZ8Nhzq-->

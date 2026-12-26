@@ -452,8 +452,13 @@ export const METRO_MORE_POLICIES: LocalPolicy[] = [
       { id: "cin-manager", kind: "approval", from: 250_000, above: true, who: "City manager", text: "The city manager, or the board or commission buying, approves awards over $250,000.", quote: "additional formal approval by the City Manager or board or commission", source: read("City of Cincinnati Procurement Manual", "https://www.cincinnati-oh.gov/purchasing/purchasing-resources/procurement-manual/", "February 16, 2016") },
       { id: "cin-coop", kind: "coop", from: null, above: false, text: "The city can use state contracts, federal contracts and joint purchasing co-ops. Over $50,000, the city manager approves first.", quote: "shall seek City Manager approval prior to issuing the PO.", source: read("City of Cincinnati Procurement Manual", "https://www.cincinnati-oh.gov/purchasing/purchasing-resources/procurement-manual/", "February 16, 2016") },
     ],
-    missing: ["What a purchase of $5,000 or less from a business that isn't certified needs."],
-    notes: ["The manual is from 2016. The city code's chapter 321 may have newer amounts."],
+    missing: [],
+    notes: [
+      "Before using a co-op, the department checks whether a certified small, minority-owned or women-owned business can supply it.",
+      "The city manager approves putting out any request over $50,000.",
+      "At $5,000 or less, the purchase goes to a certified small business unless the chief procurement officer finds that impractical or too costly.",
+      "A service contract of $20,000 or more pays the city's living wage, except for professional work.",
+      "The manual is from 2016. The city code's chapter 321 may have newer amounts."],
   },
   {
     agency: "Hamilton County", aka: ["Hamilton County, Ohio"], state: "OH", entity: "county", metro: "Cincinnati", read_on: "2026-12-25", main: once("Hamilton County Purchasing Policy Manual", "https://hamiltoncountyohio.gov/UserFiles/Servers/Server_3788196/File/Government/Departments/Purchasing/Purchasing_Policy_Manual.pdf", "May 2023"),
@@ -530,12 +535,18 @@ export const METRO_MORE_POLICIES: LocalPolicy[] = [
       { id: "jta-small", kind: "discretion", from: 0, above: false, text: "Up to $35,000, or $10,000 with federal money, is a micro-purchase.", quote: "$10,000 or less for Federal funded or $35,000 or less for Non-Federal funded purchases.", source: read("Jacksonville Transportation Authority Procurement Rule 002", "https://sustainability.jtafla.com/media/y1xptpos/procurement-rule-no-002-final-082322.pdf", "September 1, 2022") },
       { id: "jta-quotes", kind: "quotes", from: 35_000, above: true, quotes: 3, text: "Over $35,000 and up to $250,000, the authority gets three quotes. With federal money, this starts at $10,000.", quote: "purchases over $10,000 for Federal funded or $35,000 for Non- Federal funded and up to $250,000.", source: read("Jacksonville Transportation Authority Procurement Rule 002", "https://sustainability.jtafla.com/media/y1xptpos/procurement-rule-no-002-final-082322.pdf", "September 1, 2022") },
       { id: "jta-formal", kind: "formal", from: 250_000, above: true, text: "Over $250,000, the authority takes sealed bids or proposals.", quote: "three (3) quote process in which the compensation or price to be paid by JTA is not reasonably expected to exceed $250,000.", source: read("Jacksonville Transportation Authority Procurement Rule 002", "https://sustainability.jtafla.com/media/y1xptpos/procurement-rule-no-002-final-082322.pdf", "September 1, 2022") },
+      { id: "jta-director", kind: "approval", from: 10_000, above: false, who: "Department director or assistant vice president", text: "From $10,000 to under $100,000, the department's director or assistant vice president approves. Under $10,000, its manager does.", quote: "Procurements between $10,000 and under $100,000 require approval of the Assistant Vice President/Director of the User Department (or designee).", source: read("Jacksonville Transportation Authority Procurement Rule 002", "https://sustainability.jtafla.com/media/y1xptpos/procurement-rule-no-002-final-082322.pdf", "September 1, 2022") },
+      { id: "jta-vp", kind: "approval", from: 100_000, above: false, who: "Department senior vice president or vice president", text: "From $100,000 to under $200,000, the department's senior vice president or vice president approves.", quote: "Procurements between $100,000 and under $200,000 require approval of the Senior Vice President/Vice President of the User Department (or designee).", source: read("Jacksonville Transportation Authority Procurement Rule 002", "https://sustainability.jtafla.com/media/y1xptpos/procurement-rule-no-002-final-082322.pdf", "September 1, 2022") },
       { id: "jta-ceo", kind: "approval", from: 200_000, above: false, who: "Chief executive officer", text: "The chief executive approves purchases from $200,000 to $325,000.", quote: "Procurements between $200,000 and up to $325,000 require approval of the CEO (or designee).", source: read("Jacksonville Transportation Authority Procurement Rule 002", "https://sustainability.jtafla.com/media/y1xptpos/procurement-rule-no-002-final-082322.pdf", "September 1, 2022") },
       { id: "jta-board", kind: "approval", from: 325_000, above: true, who: "Board", text: "The Board, or someone it names, approves purchases over $325,000.", quote: "Procurements over $325,000 require approval by the Board or as delegated by the Board.", source: read("Jacksonville Transportation Authority Procurement Rule 002", "https://sustainability.jtafla.com/media/y1xptpos/procurement-rule-no-002-final-082322.pdf", "September 1, 2022") },
       { id: "jta-coop", kind: "coop", from: null, above: false, text: "The authority can use co-op contracts bought in line with Florida law. The procurement director and the department's vice president approve.", quote: "Upon approval by the Director of Procurement and User Department Vice President", source: read("Jacksonville Transportation Authority Procurement Rule 002", "https://sustainability.jtafla.com/media/y1xptpos/procurement-rule-no-002-final-082322.pdf", "September 1, 2022") },
     ],
     missing: [],
-    notes: [],
+    notes: [
+      "Contracts paid only from the local gas tax can give a business in the five-county area a 5% price preference.",
+      "The Board hears each month about sole source and emergency purchases, and other purchases over $100,000 it didn't approve.",
+      "With federal money, the authority's list of things that need no competition doesn't apply.",
+    ],
   },
   // Kansas City
   {

@@ -76,7 +76,12 @@ export const METRO_FINAL_POLICIES: LocalPolicy[] = [
       { id: "msc-coop", kind: "coop", from: null, above: false, text: "An approved co-op agreement, or another government's contract, is an exception to bidding.", quote: "Approved Piggyback or Cooperative Agreement", source: read("Memphis-Shelby County Schools Procurement Threshold Amounts", "https://www.scsk12.org/procurement/uploads/resources/2015/Procurement%20Threshold%20Amounts%20for%20Purchases.pdf", "March 19, 2021") },
     ],
     missing: ["Who approves under $100,000."],
-    notes: ["An older sheet, from March 2021, puts the bid line at $10,000. The September 2021 manual says $25,000. Ask the procurement office which one it uses today."],
+    notes: [
+      "The board also approves any contract that runs longer than a year.",
+      "The board doesn't approve budgeted textbooks from the state's depository or standardized tests.",
+      "A business in Shelby County gets a 5% preference on bids over $25,000, worth up to $100,000.",
+      "Technology that isn't on the district's approved list needs the purchasing department's approval first.",
+      "An older sheet, from March 2021, puts the bid line at $10,000. The September 2021 manual says $25,000. Ask the procurement office which one it uses today."],
   },
   {
     agency: "Memphis Area Transit Authority", aka: ["MATA"], state: "TN", entity: "special_district", metro: "Memphis", read_on: "2026-12-26", main: read("MATA Procurement Manual", "https://www.matatransit.com/assets/2/6/MATA_Procurement_Manual-Policy-Final_4.2.26.pdf", "April 2, 2026"),

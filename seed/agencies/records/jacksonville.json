@@ -629,7 +629,7 @@
    },
    "limits": [
     {
-     "amount": "Up to $35,000",
+     "amount": "Under $10,000",
      "from": 0,
      "needs": "No quotes needed",
      "set_by": [
@@ -638,13 +638,31 @@
      "approver": null
     },
     {
-     "amount": "Over $35,000, under $200,000",
+     "amount": "From $10,000, up to $35,000",
+     "from": 10000,
+     "needs": "No quotes needed",
+     "set_by": [
+      "local"
+     ],
+     "approver": "Department director or assistant vice president"
+    },
+    {
+     "amount": "Over $35,000, under $100,000",
      "from": 35000,
      "needs": "Three quotes",
      "set_by": [
       "local"
      ],
-     "approver": null
+     "approver": "Department director or assistant vice president"
+    },
+    {
+     "amount": "From $100,000, under $200,000",
+     "from": 100000,
+     "needs": "Three quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": "Department senior vice president or vice president"
     },
     {
      "amount": "From $200,000, up to $250,000",
@@ -741,6 +759,84 @@
      "read": "checked"
     },
     {
+     "id": "route:jtaex-land",
+     "topic": "exempt",
+     "text": "The authority doesn’t have to compete buying land, title work or closing costs.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "the Procurement of real property interests, abstracts of titles for real property, closing costs",
+     "cite": "Procurement Rule 002 § 1.2(b)",
+     "url": "https://sustainability.jtafla.com/media/y1xptpos/procurement-rule-no-002-final-082322.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:jtaex-items",
+     "topic": "exempt",
+     "text": "The authority can buy a list of routine things without competing them.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "dues and memberships in trade or professional organizations, subscriptions for periodicals, advertisements, postage",
+     "cite": "Procurement Rule 002 § 1.2(c)",
+     "url": "https://sustainability.jtafla.com/media/y1xptpos/procurement-rule-no-002-final-082322.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:jtaex-staff",
+     "topic": "special",
+     "text": "The authority can hire individual contractors or consultants as temporary staff for up to 24 months without competing it.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Contracts with individual(s) serving as an Independent Contractor(s) or consultant(s) for temporary extension of staff (EOS) services that do not exceed twenty-four (24) months",
+     "cite": "Procurement Rule 002 § 1.2(d)",
+     "url": "https://sustainability.jtafla.com/media/y1xptpos/procurement-rule-no-002-final-082322.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:jtaex-ancillary",
+     "topic": "special",
+     "text": "The authority’s lawyers, engineers and other advisers can pick the provider of a supporting service, such as court reporting, title searches, surveys or lab work.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "Over $90,000, the chief executive approves in writing.",
+     "quote": "such procuring professionals shall make a determination of the best value provider of the necessary Ancillary Service",
+     "cite": "Procurement Rule 002 § 3.10",
+     "url": "https://sustainability.jtafla.com/media/y1xptpos/procurement-rule-no-002-final-082322.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:jtaex-onebid",
+     "topic": "special",
+     "text": "If an open request brings one good bid, or every bid is rejected, the authority can negotiate with any provider.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "the JTA may procure the Goods or Services by negotiating with any provider of such Goods or Services",
+     "cite": "Procurement Rule 002 § 5.18",
+     "url": "https://sustainability.jtafla.com/media/y1xptpos/procurement-rule-no-002-final-082322.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:jta-director",
+     "topic": "approve",
+     "text": "From $10,000 to under $100,000, the department's director or assistant vice president approves. Under $10,000, its manager does.",
+     "from": 10000,
+     "above": false,
+     "quotes": null,
+     "approver": "Department director or assistant vice president",
+     "quote": "Procurements between $10,000 and under $100,000 require approval of the Assistant Vice President/Director of the User Department (or designee).",
+     "cite": null,
+     "url": "https://sustainability.jtafla.com/media/y1xptpos/procurement-rule-no-002-final-082322.pdf",
+     "read": "checked"
+    },
+    {
      "id": "policy:jta-quotes",
      "topic": "amount",
      "text": "Over $35,000 and up to $250,000, the authority gets three quotes. With federal money, this starts at $10,000.",
@@ -749,6 +845,19 @@
      "quotes": 3,
      "approver": null,
      "quote": "purchases over $10,000 for Federal funded or $35,000 for Non- Federal funded and up to $250,000.",
+     "cite": null,
+     "url": "https://sustainability.jtafla.com/media/y1xptpos/procurement-rule-no-002-final-082322.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:jta-vp",
+     "topic": "approve",
+     "text": "From $100,000 to under $200,000, the department's senior vice president or vice president approves.",
+     "from": 100000,
+     "above": false,
+     "quotes": null,
+     "approver": "Department senior vice president or vice president",
+     "quote": "Procurements between $100,000 and under $200,000 require approval of the Senior Vice President/Vice President of the User Department (or designee).",
      "cite": null,
      "url": "https://sustainability.jtafla.com/media/y1xptpos/procurement-rule-no-002-final-082322.pdf",
      "read": "checked"
@@ -822,7 +931,11 @@
     }
    ],
    "waiting": null,
-   "notes": [],
+   "notes": [
+    "Contracts paid only from the local gas tax can give a business in the five-county area a 5% price preference.",
+    "The Board hears each month about sole source and emergency purchases, and other purchases over $100,000 it didn't approve.",
+    "With federal money, the authority's list of things that need no competition doesn't apply."
+   ],
    "missing": [],
    "law": {
     "as": "FL special_district",

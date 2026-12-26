@@ -113,7 +113,7 @@ export const MORE_POLICIES: LocalPolicy[] = [
       { id: "lr-coop", kind: "coop", from: null, above: false, text: "The city uses state contracts and several co-ops: Sourcewell, OMNIA Partners, NPP, H-GAC and Texas DIR.", quote: "currently utilizes the following partnerships for cooperative procurement", source: LITTLE_ROCK },
     ],
     missing: ["Who approves under $35,000."],
-    notes: ["The two approval amounts are printed in the guide's section on Dell computers. The guide gives no others.", "The guide's own table starts formal bids for goods and services at $50,000, while its text says $25,000. Agora uses the lower one.", "Professional services go through a request for qualifications from $5,000."],
+    notes: ["The guide prints the two approval amounts twice: for contracts, and for Dell computers. Its contracts page starts both at the amount itself ($35,000 and $50,000).", "The guide's own table starts formal bids for goods and services at $50,000, while its text says $25,000. Agora uses the lower one.", "Professional services go through a request for qualifications from $5,000."],
   },
   {
     agency: "City of Newark", state: "DE", entity: "municipality", metro: "Philadelphia", read_on: "2026-12-26", main: NEWARK,
@@ -366,7 +366,12 @@ export const MORE_POLICIES: LocalPolicy[] = [
       { id: "gvl-coop", kind: "coop", from: null, above: false, text: "The county may use co-op contracts, such as South Carolina's own and GSA's.", quote: "Examples of such cooperative purchasing is State of South Carolina contracts, General Services Administration (GSA) contracts", source: GREENVILLE },
     ],
     missing: [],
-    notes: [],
+    notes: [
+      "The county administrator approves any change of more than $25,000 to a building contract.",
+      "The county attorney and county administrator are consulted before a lawyer is hired.",
+      "A contract longer than five years needs the county administrator or county council.",
+      "The purchasing card stops at $2,000.",
+    ],
   },
   {
     agency: "Charleston County", aka: ["Charleston County Government"], state: "SC", entity: "county", metro: null, read_on: "2026-12-26", main: CHARLESTON_COUNTY,

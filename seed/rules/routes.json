@@ -4589,6 +4589,298 @@
    "asks": null
   },
   {
+   "id": "lrockx-maintenance",
+   "state": "AR",
+   "gov": "City of Little Rock",
+   "entity": null,
+   "use": "rule",
+   "path": "special",
+   "name": "Upkeep that keeps a warranty, City of Little Rock",
+   "covers": "Little Rock doesn’t have to compete a maintenance agreement with the maker when anyone else’s work would void the warranty.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": "Only where another contractor’s work would void the equipment’s warranty",
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "where maintenance from other contractors will void an equipment warranty",
+   "cite": "Purchasing Guidelines, Competitive Exemptions",
+   "source": {
+    "label": "City of Little Rock Purchasing Guidelines",
+    "url": "https://littlerock.gov/wp-content/uploads/procurment-policies-and-procedures.pdf",
+    "dated": "October 2022"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "lrockx-medical",
+   "state": "AR",
+   "gov": "City of Little Rock",
+   "entity": null,
+   "use": "rule",
+   "path": "professional",
+   "name": "Medical consultation, City of Little Rock",
+   "covers": "Little Rock doesn’t have to compete health services that involve medical consultation.",
+   "things": [
+    "medical services"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "The procurement manager.",
+    "quote": "as approved by the Procurement Manager",
+    "cite": "Purchasing Guidelines, Competitive Exemptions"
+   },
+   "papers": [],
+   "quote": "Health services involving medical consultation, as approved by the Procurement Manager.",
+   "cite": "Purchasing Guidelines, Competitive Exemptions",
+   "source": {
+    "label": "City of Little Rock Purchasing Guidelines",
+    "url": "https://littlerock.gov/wp-content/uploads/procurment-policies-and-procedures.pdf",
+    "dated": "October 2022"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "lrockx-feed",
+   "state": "AR",
+   "gov": "City of Little Rock",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Animal feed and breeding stock, City of Little Rock",
+   "covers": "Little Rock doesn’t have to compete unprocessed feed for livestock and poultry.",
+   "things": [
+    "animal feed"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Unprocessed feed for livestock and poultry.",
+   "cite": "Purchasing Guidelines, Competitive Exemptions",
+   "source": {
+    "label": "City of Little Rock Purchasing Guidelines",
+    "url": "https://littlerock.gov/wp-content/uploads/procurment-policies-and-procedures.pdf",
+    "dated": "October 2022"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "lrockx-livestock",
+   "state": "AR",
+   "gov": "City of Little Rock",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Livestock for breeding or research, City of Little Rock",
+   "covers": "Little Rock doesn’t have to compete livestock for breeding, research or experiments.",
+   "things": [
+    "livestock"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Livestock procured for breeding, research, or experimental purposes.",
+   "cite": "Purchasing Guidelines, Competitive Exemptions",
+   "source": {
+    "label": "City of Little Rock Purchasing Guidelines",
+    "url": "https://littlerock.gov/wp-content/uploads/procurment-policies-and-procedures.pdf",
+    "dated": "October 2022"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "lrockx-postage",
+   "state": "AR",
+   "gov": "City of Little Rock",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Postage and PO boxes, City of Little Rock",
+   "covers": "Little Rock doesn’t have to compete postage or post office box rent.",
+   "things": [
+    "postage"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Postage stamps, post office box rent, and related items.",
+   "cite": "Purchasing Guidelines, Competitive Exemptions",
+   "source": {
+    "label": "City of Little Rock Purchasing Guidelines",
+    "url": "https://littlerock.gov/wp-content/uploads/procurment-policies-and-procedures.pdf",
+    "dated": "October 2022"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "lrockx-speaker",
+   "state": "AR",
+   "gov": "City of Little Rock",
+   "entity": null,
+   "use": "rule",
+   "path": "professional",
+   "name": "Lectures, City of Little Rock",
+   "covers": "Little Rock doesn’t have to compete a lecture by an individual.",
+   "things": [
+    "speaker"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Lecture by individuals.",
+   "cite": "Purchasing Guidelines, Competitive Exemptions",
+   "source": {
+    "label": "City of Little Rock Purchasing Guidelines",
+    "url": "https://littlerock.gov/wp-content/uploads/procurment-policies-and-procedures.pdf",
+    "dated": "October 2022"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "lrockx-utilities",
+   "state": "AR",
+   "gov": "City of Little Rock",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Utilities, City of Little Rock",
+   "covers": "Little Rock doesn’t have to compete utilities.",
+   "things": [
+    "electricity",
+    "water service"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Utilities; and",
+   "cite": "Purchasing Guidelines, Competitive Exemptions",
+   "source": {
+    "label": "City of Little Rock Purchasing Guidelines",
+    "url": "https://littlerock.gov/wp-content/uploads/procurment-policies-and-procedures.pdf",
+    "dated": "October 2022"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "lrockx-travel",
+   "state": "AR",
+   "gov": "City of Little Rock",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Travel and registrations, City of Little Rock",
+   "covers": "Little Rock doesn’t have to compete registration, travel and tolls.",
+   "things": [
+    "travel",
+    "conference registration"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Registration, travel, tolls, and per diem.",
+   "cite": "Purchasing Guidelines, Competitive Exemptions",
+   "source": {
+    "label": "City of Little Rock Purchasing Guidelines",
+    "url": "https://littlerock.gov/wp-content/uploads/procurment-policies-and-procedures.pdf",
+    "dated": "October 2022"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "lrockx-federal",
+   "state": "AR",
+   "gov": "City of Little Rock",
+   "entity": null,
+   "use": "rule",
+   "path": "special",
+   "name": "Only the federal government sells it, City of Little Rock",
+   "covers": "Little Rock doesn’t have to compete goods available only from the federal government.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": "Only goods the federal government alone sells",
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Commodities available only from the United States Government.",
+   "cite": "Purchasing Guidelines, Competitive Exemptions",
+   "source": {
+    "label": "City of Little Rock Purchasing Guidelines",
+    "url": "https://littlerock.gov/wp-content/uploads/procurment-policies-and-procedures.pdf",
+    "dated": "October 2022"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "lrockx-space",
+   "state": "AR",
+   "gov": "City of Little Rock",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Meeting and training space, City of Little Rock",
+   "covers": "Little Rock doesn’t have to compete an agreement to use a space for training or meetings when the space doesn’t suit competition.",
+   "things": [
+    "meeting space"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "when the nature of the space or use does not reasonably lend itself to competitive solicitation",
+   "cite": "Purchasing Guidelines, Competitive Exemptions",
+   "source": {
+    "label": "City of Little Rock Purchasing Guidelines",
+    "url": "https://littlerock.gov/wp-content/uploads/procurment-policies-and-procedures.pdf",
+    "dated": "October 2022"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
    "id": "mc-small-1",
    "state": "AZ",
    "gov": "Maricopa County",
@@ -19957,6 +20249,114 @@
    "asks": null
   },
   {
+   "id": "pasadx-lobbying",
+   "state": "CA",
+   "gov": "City of Pasadena",
+   "entity": null,
+   "use": "rule",
+   "path": "professional",
+   "name": "Lobbyists, City of Pasadena",
+   "covers": "Pasadena doesn’t need a competition to hire a legislative liaison or lobbyist.",
+   "things": [
+    "lobbying services"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "The director of finance or purchasing administrator decides that the exemption fits.",
+    "quote": "upon a determination by the director of finance or purchasing administrator that the facts support the exemption",
+    "cite": "Pasadena Municipal Code § 4.08.049(A)"
+   },
+   "papers": [],
+   "quote": "Contracts for legislative liaison and lobbying",
+   "cite": "Pasadena Municipal Code § 4.08.049(A)(4)",
+   "source": {
+    "label": "Pasadena Ordinance 7428, the Purchasing Ordinance",
+    "url": "https://www.cityofpasadena.net/public-notices/wp-content/uploads/sites/16/2024-07-15-ORDINANCE-7428.pdf",
+    "dated": "July 15, 2024"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "lbusx-books",
+   "state": "CA",
+   "gov": "Long Beach Unified School District",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Books, films, tests and classroom software, Long Beach Unified School District",
+   "covers": "Long Beach Unified can buy library books, extra textbooks, films, test materials, workbooks, classroom software and periodicals in any amount without bids.",
+   "things": [
+    "textbook",
+    "library books",
+    "educational films",
+    "audiovisual materials",
+    "test materials",
+    "workbooks",
+    "instructional software",
+    "periodicals"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "in any amount needed for the operation of the schools of the district without taking estimates or advertising for bids",
+   "cite": "Purchasing Manual § II(U)",
+   "source": {
+    "label": "Long Beach Unified School District Purchasing and Contracts Manual, first edition",
+    "url": "https://resources.finalsite.net/images/v1715022639/lbusdk12caus/oqfzfuqnf0r1777kuicd/LBUSDPURCHASINGMANUAL_FINAL.pdf",
+    "dated": "February 19, 2024"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "lbusx-special",
+   "state": "CA",
+   "gov": "Long Beach Unified School District",
+   "entity": null,
+   "use": "rule",
+   "path": "professional",
+   "name": "Special and professional services, Long Beach Unified School District",
+   "covers": "Long Beach Unified doesn’t have to bid financial, legal, engineering, accounting or administrative advice from specially trained people.",
+   "things": [
+    "financial advice",
+    "accounting",
+    "engineering",
+    "legal services",
+    "administrative advice"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "With federal money these services are competed.",
+     "quote": "Special services and/or professional services agreements are NOT exempt from the competitive procurement process when using federal funds.",
+     "cite": "Purchasing Manual § II(I)"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "if such persons are specially trained and experienced and competent to perform the special services required",
+   "cite": "Purchasing Manual § II(I)",
+   "source": {
+    "label": "Long Beach Unified School District Purchasing and Contracts Manual, first edition",
+    "url": "https://resources.finalsite.net/images/v1715022639/lbusdk12caus/oqfzfuqnf0r1777kuicd/LBUSDPURCHASINGMANUAL_FINAL.pdf",
+    "dated": "February 19, 2024"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
    "id": "den-g-pcard",
    "state": "CO",
    "gov": "City and County of Denver",
@@ -31248,6 +31648,280 @@
    "asks": null
   },
   {
+   "id": "littx-ads",
+   "state": "CO",
+   "gov": "City of Littleton",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Advertising, City of Littleton",
+   "covers": "Littleton’s purchasing chapter doesn’t apply to advertising.",
+   "things": [
+    "advertising"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Advertising services",
+   "cite": "Littleton City Code § 1-15-3(B)(2)",
+   "source": {
+    "label": "Littleton Ordinance 33, Series 2023, Purchasing and Contracts",
+    "url": "https://www.littletonco.gov/files/sharedassets/public/v/1/legal-notices/2023-city-clerk/o-33-2023-repealing-and-reenacting-title-1-chapter-15-of-the-city-code_1st-reading.pdf",
+    "dated": "October 17, 2023 (first reading)"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "littx-art",
+   "state": "CO",
+   "gov": "City of Littleton",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Art, City of Littleton",
+   "covers": "Littleton’s purchasing chapter doesn’t apply to art it displays, buys or hires for a performance.",
+   "things": [
+    "artwork",
+    "performance",
+    "sculpture"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Art for display, purchase, or performance",
+   "cite": "Littleton City Code § 1-15-3(B)(3)",
+   "source": {
+    "label": "Littleton Ordinance 33, Series 2023, Purchasing and Contracts",
+    "url": "https://www.littletonco.gov/files/sharedassets/public/v/1/legal-notices/2023-city-clerk/o-33-2023-repealing-and-reenacting-title-1-chapter-15-of-the-city-code_1st-reading.pdf",
+    "dated": "October 17, 2023 (first reading)"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "littx-library",
+   "state": "CO",
+   "gov": "City of Littleton",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Library materials, City of Littleton",
+   "covers": "Littleton’s purchasing chapter doesn’t apply to books, maps and periodicals for a library.",
+   "things": [
+    "library books",
+    "periodicals",
+    "map"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Purchases of materials for any library collection",
+   "cite": "Littleton City Code § 1-15-3(B)(4)",
+   "source": {
+    "label": "Littleton Ordinance 33, Series 2023, Purchasing and Contracts",
+    "url": "https://www.littletonco.gov/files/sharedassets/public/v/1/legal-notices/2023-city-clerk/o-33-2023-repealing-and-reenacting-title-1-chapter-15-of-the-city-code_1st-reading.pdf",
+    "dated": "October 17, 2023 (first reading)"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "littx-legal-research",
+   "state": "CO",
+   "gov": "City of Littleton",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Legal research tools, City of Littleton",
+   "covers": "Littleton’s purchasing chapter doesn’t apply to legal research books and software.",
+   "things": [
+    "legal research"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Legal research tools, including books and software",
+   "cite": "Littleton City Code § 1-15-3(B)(5)",
+   "source": {
+    "label": "Littleton Ordinance 33, Series 2023, Purchasing and Contracts",
+    "url": "https://www.littletonco.gov/files/sharedassets/public/v/1/legal-notices/2023-city-clerk/o-33-2023-repealing-and-reenacting-title-1-chapter-15-of-the-city-code_1st-reading.pdf",
+    "dated": "October 17, 2023 (first reading)"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "littx-training",
+   "state": "CO",
+   "gov": "City of Littleton",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Training and memberships, City of Littleton",
+   "covers": "Littleton’s purchasing chapter doesn’t apply to continuing education, memberships and licenses for city staff.",
+   "things": [
+    "continuing education",
+    "membership dues",
+    "professional license"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Continuing education programs, and professional memberships",
+   "cite": "Littleton City Code § 1-15-3(B)(6)",
+   "source": {
+    "label": "Littleton Ordinance 33, Series 2023, Purchasing and Contracts",
+    "url": "https://www.littletonco.gov/files/sharedassets/public/v/1/legal-notices/2023-city-clerk/o-33-2023-repealing-and-reenacting-title-1-chapter-15-of-the-city-code_1st-reading.pdf",
+    "dated": "October 17, 2023 (first reading)"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "littx-professional",
+   "state": "CO",
+   "gov": "City of Littleton",
+   "entity": null,
+   "use": "rule",
+   "path": "professional",
+   "name": "Professional services, City of Littleton",
+   "covers": "Littleton’s purchasing chapter doesn’t apply to professional services, such as accountants, engineers, consultants and lawyers.",
+   "things": [
+    "accounting services",
+    "engineering services",
+    "consulting services",
+    "legal services",
+    "appraisal services"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Professional Services as defined in this chapter",
+   "cite": "Littleton City Code § 1-15-3(B)(9)",
+   "source": {
+    "label": "Littleton Ordinance 33, Series 2023, Purchasing and Contracts",
+    "url": "https://www.littletonco.gov/files/sharedassets/public/v/1/legal-notices/2023-city-clerk/o-33-2023-repealing-and-reenacting-title-1-chapter-15-of-the-city-code_1st-reading.pdf",
+    "dated": "October 17, 2023 (first reading)"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "littx-medical",
+   "state": "CO",
+   "gov": "City of Littleton",
+   "entity": null,
+   "use": "rule",
+   "path": "professional",
+   "name": "Vets and doctors, City of Littleton",
+   "covers": "Littleton’s purchasing chapter doesn’t apply to veterinary or physician services.",
+   "things": [
+    "veterinary services",
+    "physician services"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Veterinary or Physician services",
+   "cite": "Littleton City Code § 1-15-3(B)(11)",
+   "source": {
+    "label": "Littleton Ordinance 33, Series 2023, Purchasing and Contracts",
+    "url": "https://www.littletonco.gov/files/sharedassets/public/v/1/legal-notices/2023-city-clerk/o-33-2023-repealing-and-reenacting-title-1-chapter-15-of-the-city-code_1st-reading.pdf",
+    "dated": "October 17, 2023 (first reading)"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "littx-prequalified",
+   "state": "CO",
+   "gov": "City of Littleton",
+   "entity": null,
+   "use": "rule",
+   "path": "special",
+   "name": "A pre-qualified vendor, City of Littleton",
+   "covers": "Littleton can buy from a vendor it has already pre-qualified for on-call work.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": "Only from a vendor the city has already pre-qualified, when it is in the city’s best interests",
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "from a vendor who has been pre-qualified to perform work if it is in the best interests",
+   "cite": "Littleton City Code § 1-15-44(D)",
+   "source": {
+    "label": "Littleton Ordinance 33, Series 2023, Purchasing and Contracts",
+    "url": "https://www.littletonco.gov/files/sharedassets/public/v/1/legal-notices/2023-city-clerk/o-33-2023-repealing-and-reenacting-title-1-chapter-15-of-the-city-code_1st-reading.pdf",
+    "dated": "October 17, 2023 (first reading)"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "drcgx-nobids",
+   "state": "CO",
+   "gov": "Denver Regional Council of Governments",
+   "entity": null,
+   "use": "rule",
+   "path": "special",
+   "name": "No answers to a bid request, Denver Regional Council of Governments",
+   "covers": "If nobody answers a bid request, DRCOG can use the state’s vendor list or buy from one source.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": "Only after a bid request that drew no responses",
+   "conditions": [
+    {
+     "text": "The agency funding the project approves the method.",
+     "quote": "The granting agency that is funding the project will have to approve the method of selection.",
+     "cite": "Fiscal Policy § II, Unsuccessful Solicitations"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "If there are no responses received to a solicitation, the following options may be exercised.",
+   "cite": "Fiscal Policy § II, Unsuccessful Solicitations",
+   "source": {
+    "label": "DRCOG Fiscal Management Control Policy",
+    "url": "https://cognizance.drcog.org/sites/default/files/resources/AAF-POLICY-FISCAL-23-02-27-V1.pdf",
+    "dated": "October 2022"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
    "id": "ct-small",
    "state": "CT",
    "gov": null,
@@ -39032,6 +39706,207 @@
    "asks": null
   },
   {
+   "id": "jtaex-land",
+   "state": "FL",
+   "gov": "Jacksonville Transportation Authority",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Land and buildings, Jacksonville Transportation Authority",
+   "covers": "The authority doesn’t have to compete buying land, title work or closing costs.",
+   "things": [
+    "land",
+    "real estate",
+    "title insurance"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "Not with federal money.",
+     "quote": "for non-Federal funded Procurements only",
+     "cite": "Procurement Rule 002 § 1.2"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "the Procurement of real property interests, abstracts of titles for real property, closing costs",
+   "cite": "Procurement Rule 002 § 1.2(b)",
+   "source": {
+    "label": "JTA Procurement Rule 002",
+    "url": "https://sustainability.jtafla.com/media/y1xptpos/procurement-rule-no-002-final-082322.pdf",
+    "dated": "September 1, 2022"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "jtaex-items",
+   "state": "FL",
+   "gov": "Jacksonville Transportation Authority",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Dues, subscriptions, ads, postage, utilities, books, licenses, travel, benefits and legal services, Jacksonville Transportation Authority",
+   "covers": "The authority can buy a list of routine things without competing them.",
+   "things": [
+    "memberships",
+    "subscriptions",
+    "advertising",
+    "postage",
+    "utilities",
+    "books",
+    "videos",
+    "licenses",
+    "permits",
+    "travel",
+    "employee benefits",
+    "legal services"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "Not with federal money.",
+     "quote": "for non-Federal funded Procurements only",
+     "cite": "Procurement Rule 002 § 1.2"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "dues and memberships in trade or professional organizations, subscriptions for periodicals, advertisements, postage",
+   "cite": "Procurement Rule 002 § 1.2(c)",
+   "source": {
+    "label": "JTA Procurement Rule 002",
+    "url": "https://sustainability.jtafla.com/media/y1xptpos/procurement-rule-no-002-final-082322.pdf",
+    "dated": "September 1, 2022"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "jtaex-staff",
+   "state": "FL",
+   "gov": "Jacksonville Transportation Authority",
+   "entity": null,
+   "use": "rule",
+   "path": "special",
+   "name": "Temporary staff, Jacksonville Transportation Authority",
+   "covers": "The authority can hire individual contractors or consultants as temporary staff for up to 24 months without competing it.",
+   "things": [
+    "temporary staff",
+    "staff augmentation"
+   ],
+   "min": null,
+   "max": null,
+   "only": "Only for temporary staff help, up to 24 months",
+   "conditions": [],
+   "limits": [
+    {
+     "text": "Not with federal money.",
+     "quote": "for non-Federal funded Procurements only",
+     "cite": "Procurement Rule 002 § 1.2"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "Contracts with individual(s) serving as an Independent Contractor(s) or consultant(s) for temporary extension of staff (EOS) services that do not exceed twenty-four (24) months",
+   "cite": "Procurement Rule 002 § 1.2(d)",
+   "source": {
+    "label": "JTA Procurement Rule 002",
+    "url": "https://sustainability.jtafla.com/media/y1xptpos/procurement-rule-no-002-final-082322.pdf",
+    "dated": "September 1, 2022"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "jtaex-ancillary",
+   "state": "FL",
+   "gov": "Jacksonville Transportation Authority",
+   "entity": null,
+   "use": "rule",
+   "path": "special",
+   "name": "Services that support the authority’s own advisers, Jacksonville Transportation Authority",
+   "covers": "The authority’s lawyers, engineers and other advisers can pick the provider of a supporting service, such as court reporting, title searches, surveys or lab work.",
+   "things": [
+    "court reporting",
+    "title search",
+    "appraisal",
+    "surveying",
+    "laboratory testing",
+    "expert witness"
+   ],
+   "min": null,
+   "max": null,
+   "only": "Only for services that support the authority’s lawyers, engineers, auditors or other advisers",
+   "conditions": [
+    {
+     "text": "Quotes or other market information back up the price, where that fits.",
+     "quote": "quotes shall be obtained or other market information",
+     "cite": "Procurement Rule 002 § 3.10"
+    }
+   ],
+   "limits": [],
+   "approver": {
+    "text": "Over $90,000, the chief executive approves in writing.",
+    "quote": "reasonably expected to exceed $90,000, the Procurement must be approved in writing by the CEO or designee",
+    "cite": "Procurement Rule 002 § 3.10"
+   },
+   "papers": [],
+   "quote": "such procuring professionals shall make a determination of the best value provider of the necessary Ancillary Service",
+   "cite": "Procurement Rule 002 § 3.10",
+   "source": {
+    "label": "JTA Procurement Rule 002",
+    "url": "https://sustainability.jtafla.com/media/y1xptpos/procurement-rule-no-002-final-082322.pdf",
+    "dated": "September 1, 2022"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "jtaex-onebid",
+   "state": "FL",
+   "gov": "Jacksonville Transportation Authority",
+   "entity": null,
+   "use": "rule",
+   "path": "special",
+   "name": "One bid, or none, Jacksonville Transportation Authority",
+   "covers": "If an open request brings one good bid, or every bid is rejected, the authority can negotiate with any provider.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": "Only after an open request that brought one good bid or none",
+   "conditions": [
+    {
+     "text": "The request wasn’t too narrow.",
+     "quote": "has determined that the Solicitation was not unduly restrictive",
+     "cite": "Procurement Rule 002 § 5.18"
+    },
+    {
+     "text": "A cost analysis checks the price.",
+     "quote": "after preparing or obtaining a cost analysis",
+     "cite": "Procurement Rule 002 § 5.18"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "the JTA may procure the Goods or Services by negotiating with any provider of such Goods or Services",
+   "cite": "Procurement Rule 002 § 5.18",
+   "source": {
+    "label": "JTA Procurement Rule 002",
+    "url": "https://sustainability.jtafla.com/media/y1xptpos/procurement-rule-no-002-final-082322.pdf",
+    "dated": "September 1, 2022"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
    "id": "ga-change",
    "state": "GA",
    "gov": null,
@@ -41340,6 +42215,207 @@
     "label": "Housing Authority of DeKalb County Procurement Policy, Resolution 4646",
     "url": "http://www.dekalbhousing.org/pdfs/hadc_procurement_policy.pdf",
     "dated": "November 17, 2010"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "brkhx-single",
+   "state": "GA",
+   "gov": "City of Brookhaven",
+   "entity": null,
+   "use": "rule",
+   "path": "special",
+   "name": "One chosen supplier, City of Brookhaven",
+   "covers": "Brookhaven can pick one supplier where two or more sell the thing, if the department justifies why that one is best.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": "Only with a written reason why that supplier is best",
+   "conditions": [
+    {
+     "text": "The department head gives purchasing the reasons.",
+     "quote": "The Department Head must provide the justification for the Single Source Procurement to the Purchasing Department.",
+     "cite": "Purchasing Policy, Single Source"
+    }
+   ],
+   "limits": [],
+   "approver": {
+    "text": "Over $100,000, the mayor and city council.",
+    "quote": "All purchases over $100,000.00 must be approved by Mayor and City Council.",
+    "cite": "Purchasing Policy, Single Source"
+   },
+   "papers": [],
+   "quote": "although two or more vendors supply the commodities or services, the department selects one for justifiable reasons",
+   "cite": "Purchasing Policy, Single Source",
+   "source": {
+    "label": "City of Brookhaven Purchasing Policy",
+    "url": "https://www.brookhavenga.gov/DocumentCenter/View/850/2023-Purchasing-Policy-PDF",
+    "dated": "February 2023"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "brkhx-professional",
+   "state": "GA",
+   "gov": "City of Brookhaven",
+   "entity": null,
+   "use": "rule",
+   "path": "professional",
+   "name": "Licensed professional services, City of Brookhaven",
+   "covers": "Brookhaven doesn’t have to bid services from licensed professions.",
+   "things": [
+    "accounting",
+    "architecture",
+    "landscape architecture",
+    "interior design",
+    "appraisal",
+    "engineering",
+    "land surveying",
+    "legal services",
+    "medical services",
+    "veterinary services"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Except for licensed Professional Services (Title 43 professions, which are exempt from State Purchasing regulations)",
+   "cite": "Purchasing Policy, Contract Purchases",
+   "source": {
+    "label": "City of Brookhaven Purchasing Policy",
+    "url": "https://www.brookhavenga.gov/DocumentCenter/View/850/2023-Purchasing-Policy-PDF",
+    "dated": "February 2023"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "srtax-single",
+   "state": "GA",
+   "gov": "State Road and Tollway Authority",
+   "entity": null,
+   "use": "rule",
+   "path": "special",
+   "name": "One chosen supplier, State Road and Tollway Authority",
+   "covers": "The authority can pick one supplier over others where that saves money or fits what it already runs.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": "Only where the authority finds one supplier is in its best interest",
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "A single source procurement may be justified when two or more contractors can supply the commodity, technology, and/or perform the services required by SRTA",
+   "cite": "Procurement Policy § 3.10(a)(6)",
+   "source": {
+    "label": "SRTA Procurement Policy",
+    "url": "https://srta.ga.gov/wp-content/uploads/2026/02/State-Road-and-Tollway-Authority-SRTA-Procurement-Policy.pdf",
+    "dated": "2025"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "srtax-toll",
+   "state": "GA",
+   "gov": "State Road and Tollway Authority",
+   "entity": null,
+   "use": "rule",
+   "path": "special",
+   "name": "Tolling services, State Road and Tollway Authority",
+   "covers": "The authority can buy professional or tolling services without competing them.",
+   "things": [
+    "tolling services",
+    "toll collection"
+   ],
+   "min": null,
+   "max": null,
+   "only": "Only for professional or tolling services",
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "The executive director signs the reason.",
+    "quote": "Any such determination must be made in writing and signed by SRTA Executive Director.",
+    "cite": "Procurement Policy § 3.10(a)(5)"
+   },
+   "papers": [],
+   "quote": "noncompetitive procurement procedures may be utilized to acquire professional or other tolling-related services",
+   "cite": "Procurement Policy § 3.10(a)(5)",
+   "source": {
+    "label": "SRTA Procurement Policy",
+    "url": "https://srta.ga.gov/wp-content/uploads/2026/02/State-Road-and-Tollway-Authority-SRTA-Procurement-Policy.pdf",
+    "dated": "2025"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "srtax-gsa",
+   "state": "GA",
+   "gov": "State Road and Tollway Authority",
+   "entity": null,
+   "use": "rule",
+   "path": "federal",
+   "name": "Federal supply schedules, State Road and Tollway Authority",
+   "covers": "The authority can buy from federal GSA schedules only for technology, or to recover from a major disaster.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": "Only for technology, or recovery from a declared major disaster",
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "limited to the purchase of IT products and to products and services to facilitate recovery from a major disaster",
+   "cite": "Procurement Policy § 2.2(c)",
+   "source": {
+    "label": "SRTA Procurement Policy",
+    "url": "https://srta.ga.gov/wp-content/uploads/2026/02/State-Road-and-Tollway-Authority-SRTA-Procurement-Policy.pdf",
+    "dated": "2025"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "srtax-few",
+   "state": "GA",
+   "gov": "State Road and Tollway Authority",
+   "entity": null,
+   "use": "rule",
+   "path": "special",
+   "name": "No answers to a request, State Road and Tollway Authority",
+   "covers": "If several sources were asked and too few answered, the authority can treat the competition as adequate and buy.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": "Only after sources were asked and too few answered",
+   "conditions": [
+    {
+     "text": "It first checks that its specifications weren’t too narrow.",
+     "quote": "SRTA shall review its specifications to determine if they are unduly restrictive",
+     "cite": "Procurement Policy § 3.10(a)(1)"
+    },
+    {
+     "text": "It does a cost analysis.",
+     "quote": "A cost analysis must be performed in lieu of a price analysis",
+     "cite": "Procurement Policy § 3.10(a)(1)"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "SRTA may determine the original competition adequate and complete the purchase from among the sources that submitted a price quote, bid or proposal",
+   "cite": "Procurement Policy § 3.10(a)(1)",
+   "source": {
+    "label": "SRTA Procurement Policy",
+    "url": "https://srta.ga.gov/wp-content/uploads/2026/02/State-Road-and-Tollway-Authority-SRTA-Procurement-Policy.pdf",
+    "dated": "2025"
    },
    "how": "official",
    "asks": null
@@ -44676,6 +45752,38 @@
     "label": "Polk County Internal Procurement Policies",
     "url": "https://www.polkcountyiowa.gov/media/itjlvsob/internal-procurement-policies.pdf",
     "dated": "June 2023"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "polkx-dues",
+   "state": "IA",
+   "gov": "Polk County",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Subscriptions, dues, licenses and conferences, Polk County",
+   "covers": "Polk County offices can deal directly with the source for periodicals, membership dues, licensing fees and conference registration.",
+   "things": [
+    "subscription",
+    "membership dues",
+    "license fee",
+    "conference registration"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "may negotiate directly with the source of these good and services",
+   "cite": "Polk County Procurement Policies § V(C)(5)",
+   "source": {
+    "label": "Polk County Procurement Division, Internal Policies and Procedures",
+    "url": "https://www.polkcountyiowa.gov/media/itjlvsob/internal-procurement-policies.pdf",
+    "dated": "June 1, 2023"
    },
    "how": "official",
    "asks": null
@@ -50185,6 +51293,99 @@
     "label": "Village of Schaumburg Procurement Processes page",
     "url": "https://www.villageofschaumburg.com/government/finance/bids-and-proposals/procurement-processes",
     "dated": null
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "cookhx-surplus",
+   "state": "IL",
+   "gov": "Cook County Health",
+   "entity": null,
+   "use": "rule",
+   "path": "interlocal",
+   "name": "Government surplus, Cook County Health",
+   "covers": "Cook County Health can buy surplus supplies or equipment from a federal, state or local government.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": "Only surplus government property",
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "expressly authorized to procure from any Federal, State or local government unit or agency thereof such surplus materials, supplies, commodities, or equipment",
+   "cite": "Procurement Policy § 2.12",
+   "source": {
+    "label": "Cook County Health and Hospitals System Procurement Policy",
+    "url": "https://cookcountyhealth.org/wp-content/uploads/CCHHS-Procurement-Policy-1.pdf",
+    "dated": "October 27, 2011"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "cookhx-joint",
+   "state": "IL",
+   "gov": "Cook County Health",
+   "entity": null,
+   "use": "rule",
+   "path": "coop",
+   "name": "Joint purchasing and Cook County’s contracts, Cook County Health",
+   "covers": "Cook County Health can buy under Illinois’s joint purchasing law, or use a contract Cook County’s chief procurement officer made.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "The system’s board approves at $150,000 or more.",
+     "quote": "Such participation shall be subject to System Board approval if the amount applicable to the System is $150,000 or greater.",
+     "cite": "Procurement Policy § 2.9"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "the System may elect to utilize a Contract procured by the Cook County Chief Procurement Officer",
+   "cite": "Procurement Policy § 2.9",
+   "source": {
+    "label": "Cook County Health and Hospitals System Procurement Policy",
+    "url": "https://cookcountyhealth.org/wp-content/uploads/CCHHS-Procurement-Policy-1.pdf",
+    "dated": "October 27, 2011"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "kanex-onebid",
+   "state": "IL",
+   "gov": "Kane County",
+   "entity": null,
+   "use": "rule",
+   "path": "special",
+   "name": "Only one bid came in, Kane County",
+   "covers": "Kane County can award to the only bidder after an open request.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": "Only after an open request that drew one bid",
+   "conditions": [
+    {
+     "text": "Others had a fair chance to bid, or there’s no time to ask again.",
+     "quote": "other prospective bidders/offerors had reasonable opportunity to respond or that there is not sufficient time for initiating another solicitation",
+     "cite": "County Code § 2-223(F)"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "an award may be made to the single bidder/offeror if the director of purchasing determines in writing that the price submitted is fair and reasonable",
+   "cite": "County Code § 2-223(F)",
+   "source": {
+    "label": "Kane County Purchasing Ordinance",
+    "url": "https://kanecountyil.gov/Documents/Purchasing/Purchasing%20Ordinance.pdf",
+    "dated": "2023"
    },
    "how": "official",
    "asks": null
@@ -93272,6 +94473,565 @@
    "asks": null
   },
   {
+   "id": "gvlq-art",
+   "state": "SC",
+   "gov": "City of Greenville",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "One-of-a-kind art, City of Greenville",
+   "covers": "Greenville can buy paintings, antiques and sculptures without quotes or bids.",
+   "things": [
+    "artwork",
+    "painting",
+    "sculpture"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Artistic one-of-a-kind items, including paintings, antiques, and sculptures",
+   "cite": "Finance 4 § 2.4(J)(1)(a)",
+   "source": {
+    "label": "City of Greenville Administrative Procedures Manual, Finance 4, Procurement",
+    "url": "https://www.greenvillesc.gov/asset/84af6046-9877-4092-8cfe-96a6b508055b",
+    "dated": "June 8, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "gvlq-media",
+   "state": "SC",
+   "gov": "City of Greenville",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Books, maps and subscriptions, City of Greenville",
+   "covers": "Greenville can buy published books, maps, periodicals and subscriptions without quotes or bids.",
+   "things": [
+    "book",
+    "map",
+    "subscription"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Published books, maps, periodicals, subscriptions, and technical pamphlets",
+   "cite": "Finance 4 § 2.4(J)(1)(b)",
+   "source": {
+    "label": "City of Greenville Administrative Procedures Manual, Finance 4, Procurement",
+    "url": "https://www.greenvillesc.gov/asset/84af6046-9877-4092-8cfe-96a6b508055b",
+    "dated": "June 8, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "gvlq-dues",
+   "state": "SC",
+   "gov": "City of Greenville",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Dues, postage, conferences and advertising, City of Greenville",
+   "covers": "Greenville can pay membership fees, postage, conference registration, tuition and public advertising without quotes or bids.",
+   "things": [
+    "membership dues",
+    "postage",
+    "conference registration",
+    "tuition",
+    "advertising"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Postage, postage stamps and other delivery fees",
+   "cite": "Finance 4 § 2.4(J)(1)",
+   "source": {
+    "label": "City of Greenville Administrative Procedures Manual, Finance 4, Procurement",
+    "url": "https://www.greenvillesc.gov/asset/84af6046-9877-4092-8cfe-96a6b508055b",
+    "dated": "June 8, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "gvlq-government",
+   "state": "SC",
+   "gov": "City of Greenville",
+   "entity": null,
+   "use": "rule",
+   "path": "interlocal",
+   "name": "Another government, City of Greenville",
+   "covers": "Greenville can buy supplies or services from another government without quotes or bids.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Supplies/services from other governmental agencies",
+   "cite": "Finance 4 § 2.4(J)(1)(h)",
+   "source": {
+    "label": "City of Greenville Administrative Procedures Manual, Finance 4, Procurement",
+    "url": "https://www.greenvillesc.gov/asset/84af6046-9877-4092-8cfe-96a6b508055b",
+    "dated": "June 8, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "gvlq-medicine",
+   "state": "SC",
+   "gov": "City of Greenville",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Medicine, City of Greenville",
+   "covers": "Greenville can buy medicine and drugs without quotes or bids.",
+   "things": [
+    "medicine"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Medicine/drugs",
+   "cite": "Finance 4 § 2.4(J)(1)(i)",
+   "source": {
+    "label": "City of Greenville Administrative Procedures Manual, Finance 4, Procurement",
+    "url": "https://www.greenvillesc.gov/asset/84af6046-9877-4092-8cfe-96a6b508055b",
+    "dated": "June 8, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "gvlq-used",
+   "state": "SC",
+   "gov": "City of Greenville",
+   "entity": null,
+   "use": "rule",
+   "path": "special",
+   "name": "Government surplus and used goods, City of Greenville",
+   "covers": "Greenville can buy state or federal surplus, or used equipment, without quotes or bids.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": "Only state or federal surplus, or used equipment and supplies",
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "The Purchasing Division approves.",
+    "quote": "with the approval of the Purchasing Division",
+    "cite": "Finance 4 § 2.4(J)(1)(j)"
+   },
+   "papers": [],
+   "quote": "which have been secured in a commercially reasonable manner with the approval of the Purchasing Division",
+   "cite": "Finance 4 § 2.4(J)(1)(j)",
+   "source": {
+    "label": "City of Greenville Administrative Procedures Manual, Finance 4, Procurement",
+    "url": "https://www.greenvillesc.gov/asset/84af6046-9877-4092-8cfe-96a6b508055b",
+    "dated": "June 8, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "gvlq-maintenance",
+   "state": "SC",
+   "gov": "City of Greenville",
+   "entity": null,
+   "use": "rule",
+   "path": "special",
+   "name": "Upkeep from the maker, City of Greenville",
+   "covers": "Greenville can take a maintenance or service agreement from the equipment’s maker or its authorized agent without quotes or bids.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": "Only for equipment the city bought under this policy",
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Equipment maintenance or service agreement with the manufacturer or authorized service agent",
+   "cite": "Finance 4 § 2.4(J)(1)(k)",
+   "source": {
+    "label": "City of Greenville Administrative Procedures Manual, Finance 4, Procurement",
+    "url": "https://www.greenvillesc.gov/asset/84af6046-9877-4092-8cfe-96a6b508055b",
+    "dated": "June 8, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "gvlq-legal",
+   "state": "SC",
+   "gov": "City of Greenville",
+   "entity": null,
+   "use": "rule",
+   "path": "professional",
+   "name": "Lawyers, City of Greenville",
+   "covers": "Greenville’s city attorney can hire outside lawyers on competence, without a competition.",
+   "things": [
+    "attorney",
+    "legal services"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "The city attorney.",
+    "quote": "The City Attorney shall secure those services",
+    "cite": "Finance 4 § 2.4(J)(4)"
+   },
+   "papers": [],
+   "quote": "the City Attorney may select outside counsel based upon such counsel's competence",
+   "cite": "Finance 4 § 2.4(J)(4)",
+   "source": {
+    "label": "City of Greenville Administrative Procedures Manual, Finance 4, Procurement",
+    "url": "https://www.greenvillesc.gov/asset/84af6046-9877-4092-8cfe-96a6b508055b",
+    "dated": "June 8, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "gvlq-professional",
+   "state": "SC",
+   "gov": "City of Greenville",
+   "entity": null,
+   "use": "rule",
+   "path": "professional",
+   "name": "Professional services up to $25,000, City of Greenville",
+   "covers": "Up to $25,000 a term, a Greenville department can recommend one firm for professional services.",
+   "things": [
+    "architect",
+    "engineering services",
+    "consulting services",
+    "accounting services"
+   ],
+   "min": null,
+   "max": 25000,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "The Purchasing Division decides.",
+    "quote": "Final determination of the validity of a professional services contract will be made by the Purchasing Division.",
+    "cite": "Finance 4 § 2.4(H)"
+   },
+   "papers": [],
+   "quote": "the Department Director may recommend a single firm for consideration of award to the Purchasing Division",
+   "cite": "Finance 4 § 2.4(H)(1)",
+   "source": {
+    "label": "City of Greenville Administrative Procedures Manual, Finance 4, Procurement",
+    "url": "https://www.greenvillesc.gov/asset/84af6046-9877-4092-8cfe-96a6b508055b",
+    "dated": "June 8, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "gvlq-extraordinary",
+   "state": "SC",
+   "gov": "City of Greenville",
+   "entity": null,
+   "use": "rule",
+   "path": "special",
+   "name": "Extraordinary circumstances, City of Greenville",
+   "covers": "Greenville’s city manager can approve a purchase outside the policy in extraordinary circumstances.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": "Only in extraordinary circumstances the city manager puts on record",
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "The city manager.",
+    "quote": "the City Manager establishes, for the record, the basis of the determination",
+    "cite": "Finance 4 § 1.11"
+   },
+   "papers": [],
+   "quote": "In extraordinary circumstances the City Manager has the authority to approve procurements outside of this policy",
+   "cite": "Finance 4 § 1.11",
+   "source": {
+    "label": "City of Greenville Administrative Procedures Manual, Finance 4, Procurement",
+    "url": "https://www.greenvillesc.gov/asset/84af6046-9877-4092-8cfe-96a6b508055b",
+    "dated": "June 8, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "gvlcx-art",
+   "state": "SC",
+   "gov": "Greenville County",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Art and one-of-a-kind items, Greenville County",
+   "covers": "Greenville County doesn’t need its standard buying process for art, antiques and other one-of-a-kind items.",
+   "things": [
+    "works of art",
+    "antiques",
+    "sculpture"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Works of art and 1 of a kind items, such as paintings, antiques, sculptures and similar objects",
+   "cite": "County Code § 7-302(1)",
+   "source": {
+    "label": "Greenville County Procurement Ordinance",
+    "url": "https://greenvillecountysc.gov/Procurement/pdf/ProcurementOrdinance.pdf",
+    "dated": "January 22, 2019"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "gvlcx-books",
+   "state": "SC",
+   "gov": "Greenville County",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Published books, maps and periodicals, Greenville County",
+   "covers": "Greenville County doesn’t need its standard buying process for published books, maps, periodicals or technical pamphlets.",
+   "things": [
+    "books",
+    "maps",
+    "periodicals"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Published books, maps, periodicals, technical pamphlets, and other such materials",
+   "cite": "County Code § 7-302(2)",
+   "source": {
+    "label": "Greenville County Procurement Ordinance",
+    "url": "https://greenvillecountysc.gov/Procurement/pdf/ProcurementOrdinance.pdf",
+    "dated": "January 22, 2019"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "gvlcx-dues",
+   "state": "SC",
+   "gov": "Greenville County",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Memberships and postage, Greenville County",
+   "covers": "Greenville County doesn’t need its standard buying process for membership fees or postage.",
+   "things": [
+    "memberships",
+    "postage"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "(3) Membership fees; (4) Postage stamps and fees",
+   "cite": "County Code § 7-302(3), (4)",
+   "source": {
+    "label": "Greenville County Procurement Ordinance",
+    "url": "https://greenvillecountysc.gov/Procurement/pdf/ProcurementOrdinance.pdf",
+    "dated": "January 22, 2019"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "gvlcx-utilities",
+   "state": "SC",
+   "gov": "Greenville County",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Utility services, Greenville County",
+   "covers": "Greenville County doesn’t need its standard buying process for utility services.",
+   "things": [
+    "utilities",
+    "electricity",
+    "water service",
+    "natural gas"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "(5) Utility services",
+   "cite": "County Code § 7-302(5)",
+   "source": {
+    "label": "Greenville County Procurement Ordinance",
+    "url": "https://greenvillecountysc.gov/Procurement/pdf/ProcurementOrdinance.pdf",
+    "dated": "January 22, 2019"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "gvlcx-land",
+   "state": "SC",
+   "gov": "Greenville County",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Land and buildings, Greenville County",
+   "covers": "Greenville County doesn’t need its standard buying process to buy real property.",
+   "things": [
+    "land",
+    "real estate"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "The purchase and/or sale of real property by the County",
+   "cite": "County Code § 7-302(6)",
+   "source": {
+    "label": "Greenville County Procurement Ordinance",
+    "url": "https://greenvillecountysc.gov/Procurement/pdf/ProcurementOrdinance.pdf",
+    "dated": "January 22, 2019"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "gvlcx-maintenance",
+   "state": "SC",
+   "gov": "Greenville County",
+   "entity": null,
+   "use": "rule",
+   "path": "special",
+   "name": "Equipment maintenance by the maker, Greenville County",
+   "covers": "Greenville County doesn’t have to bid equipment maintenance or service from the maker or its authorized agent.",
+   "things": [
+    "equipment maintenance",
+    "equipment repair"
+   ],
+   "min": null,
+   "max": null,
+   "only": "Only from the maker or its authorized agent",
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Equipment Maintenance or service contracts which are made with the manufacturer or authorized service/agent",
+   "cite": "County Code § 7-303(3)",
+   "source": {
+    "label": "Greenville County Procurement Ordinance",
+    "url": "https://greenvillecountysc.gov/Procurement/pdf/ProcurementOrdinance.pdf",
+    "dated": "January 22, 2019"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "gvlcx-negotiate",
+   "state": "SC",
+   "gov": "Greenville County",
+   "entity": null,
+   "use": "rule",
+   "path": "special",
+   "name": "Bids that came in too high, Greenville County",
+   "covers": "If the bids are unreasonable or over budget and there’s no time to bid again, Greenville County can negotiate with the bidders.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": "Only after sealed bids that were unreasonable or over budget",
+   "conditions": [
+    {
+     "text": "Every qualified bidder gets the chance to negotiate.",
+     "quote": "is notified of the determination and is given reasonable opportunity to negotiate",
+     "cite": "County Code § 7-306(1)"
+    },
+    {
+     "text": "The price is below the lowest rejected bid.",
+     "quote": "The negotiated price is lower than the lowest rejected bid by any responsive/responsible bidder under the original solicitation",
+     "cite": "County Code § 7-306(2)"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "time or other circumstances will not permit the delay required to resolicit competitive sealed bids, a contract may be negotiated",
+   "cite": "County Code § 7-306",
+   "source": {
+    "label": "Greenville County Procurement Ordinance",
+    "url": "https://greenvillecountysc.gov/Procurement/pdf/ProcurementOrdinance.pdf",
+    "dated": "January 22, 2019"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "gvlcx-other-government",
+   "state": "SC",
+   "gov": "Greenville County",
+   "entity": null,
+   "use": "rule",
+   "path": "interlocal",
+   "name": "Supplies from another government, Greenville County",
+   "covers": "Greenville County can buy or use supplies that belong to another government, outside its usual buying steps.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "acquire from, or use any supplies belonging to another Public Procurement Unit",
+   "cite": "County Code § 7-902",
+   "source": {
+    "label": "Greenville County Procurement Ordinance",
+    "url": "https://greenvillecountysc.gov/Procurement/pdf/ProcurementOrdinance.pdf",
+    "dated": "January 22, 2019"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
    "id": "sd-small-1",
    "state": "SD",
    "gov": null,
@@ -97580,6 +99340,73 @@
    },
    "how": "official",
    "asks": "Has the Central Procurement Office joined this contract?"
+  },
+  {
+   "id": "mscx-insurance",
+   "state": "TN",
+   "gov": "Memphis-Shelby County Schools",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Liability insurance through a government plan, Memphis-Shelby County Schools",
+   "covers": "The district doesn’t have to bid liability insurance bought through a plan run by an organization of cities and counties.",
+   "things": [
+    "liability insurance"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Liability Insurance purchased through a plan authorized and approved by any organization of governmental entities representing cities and counties",
+   "cite": "Board Policy 2006, Exceptions to Competitive Bidding (2)",
+   "source": {
+    "label": "Procurement Services Reference Manual, with board policies 2006, 2010 and 2011",
+    "url": "https://scsk12.org/procurement/files/2021/Procurement Services Manual v 09.01.21 - wAppendices.pdf?PID=1152",
+    "dated": "September 1, 2021"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "mscx-special",
+   "state": "TN",
+   "gov": "Memphis-Shelby County Schools",
+   "entity": null,
+   "use": "rule",
+   "path": "special",
+   "name": "Unusual or unique situations, Memphis-Shelby County Schools",
+   "covers": "The procurement director can find that an unusual situation makes full sealed bidding unnecessary.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": "Only where the procurement director finds an unusual or unique situation",
+   "conditions": [
+    {
+     "text": "The district still gets what competition it can.",
+     "quote": "shall be made with such competition as is practicable under the circumstances",
+     "cite": "Reference Manual, Special Procurements"
+    },
+    {
+     "text": "The reason, and why this supplier, go in writing.",
+     "quote": "A written determination of the basis for the procurement and for the selection of the particular contractor shall be included",
+     "cite": "Reference Manual, Special Procurements"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "an unusual or unique situation exists that makes the application of all requirements of competitive sealed bidding unnecessary",
+   "cite": "Reference Manual, Special Procurements",
+   "source": {
+    "label": "Procurement Services Reference Manual, with board policies 2006, 2010 and 2011",
+    "url": "https://scsk12.org/procurement/files/2021/Procurement Services Manual v 09.01.21 - wAppendices.pdf?PID=1152",
+    "dated": "September 1, 2021"
+   },
+   "how": "official",
+   "asks": null
   },
   {
    "id": "txc-calamity",
@@ -110687,6 +112514,608 @@
     "label": "City of El Paso Amended and Restated Procurement and Sourcing Policy",
     "url": "https://www2.elpasotexas.gov/municipal-clerk/agenda/04-17-18/6.1.1.pdf",
     "dated": "April 17, 2018"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "garlx-small-exceptions",
+   "state": "TX",
+   "gov": "Garland Independent School District",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Travel, dues and registrations under $20,000, Garland ISD",
+   "covers": "Under $20,000, Garland ISD staff don’t have to look for an approved supplier first for travel, memberships, registrations, postage, licenses or delivery.",
+   "things": [
+    "travel",
+    "membership dues",
+    "conference registration",
+    "postage",
+    "professional license",
+    "delivery service"
+   ],
+   "min": null,
+   "max": 19999.99,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "negating the requirement to search for approved suppliers",
+   "cite": "CDAP Manual § 10.3.1",
+   "source": {
+    "label": "Garland ISD Campus and Department Accounting Procedures, sections 8 to 10",
+    "url": "https://garlandisd.net/media/17868/download",
+    "dated": "July 13, 2023"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "hchax-surplus",
+   "state": "TX",
+   "gov": "Harris County Housing Authority",
+   "entity": null,
+   "use": "rule",
+   "path": "interlocal",
+   "name": "Government surplus, Harris County Housing Authority",
+   "covers": "The authority can use federal or state surplus property instead of buying new.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": "Only federal or state surplus, where it lowers the project’s cost",
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "HCHA may use Federal or State excess and surplus property instead of purchasing new equipment and property",
+   "cite": "Procurement Policy § 6.7",
+   "source": {
+    "label": "Harris County Housing Authority Procurement Policy, revision 6",
+    "url": "https://hchatexas.org/wp-content/uploads/Action-Item-9-Procurement-Policy-accepted-05.15.2019.pdf",
+    "dated": "May 15, 2019"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "collx-repairs",
+   "state": "TX",
+   "gov": "Collin County",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Vehicle and equipment repairs, Collin County",
+   "covers": "Collin County can have vehicles and equipment repaired without sealed bids.",
+   "things": [
+    "vehicle repair",
+    "equipment repair"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "The commissioners court grants the exemption by order.",
+     "quote": "is exempt from Competitive Bidding if the Commissioners Court by order grants the exemption",
+     "cite": "Purchasing Manual § VII(G)(2)"
+    },
+    {
+     "text": "Purchasing still gets quotes.",
+     "quote": "Purchasing shall receive quotes on all items that may otherwise be exempt from Competitive Bidding.",
+     "cite": "Purchasing Manual § VII(G)(1)"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Vehicle and equipment repairs.",
+   "cite": "Purchasing Manual § VII(G)",
+   "source": {
+    "label": "Collin County Purchasing Policies and Procedures Manual",
+    "url": "https://www.collincountytx.gov/docs/default-source/purchasing/documents/collin-county-purchasing-manual.pdf?sfvrsn=18b463e0_3",
+    "dated": "2025"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "collx-land",
+   "state": "TX",
+   "gov": "Collin County",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Land and right-of-way, Collin County",
+   "covers": "Collin County can buy land or right-of-way without sealed bids.",
+   "things": [
+    "land",
+    "right-of-way"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "The commissioners court grants the exemption by order.",
+     "quote": "is exempt from Competitive Bidding if the Commissioners Court by order grants the exemption",
+     "cite": "Purchasing Manual § VII(G)(2)"
+    },
+    {
+     "text": "Purchasing still gets quotes.",
+     "quote": "Purchasing shall receive quotes on all items that may otherwise be exempt from Competitive Bidding.",
+     "cite": "Purchasing Manual § VII(G)(1)"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Any land or right-of-way.",
+   "cite": "Purchasing Manual § VII(G)",
+   "source": {
+    "label": "Collin County Purchasing Policies and Procedures Manual",
+    "url": "https://www.collincountytx.gov/docs/default-source/purchasing/documents/collin-county-purchasing-manual.pdf?sfvrsn=18b463e0_3",
+    "dated": "2025"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "collx-day",
+   "state": "TX",
+   "gov": "Collin County",
+   "entity": null,
+   "use": "rule",
+   "path": "special",
+   "name": "Work paid by the day, Collin County",
+   "covers": "Collin County can have work done without sealed bids when it pays by the day as the work goes on.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": "Only work paid for by the day as it progresses",
+   "conditions": [
+    {
+     "text": "The commissioners court grants the exemption by order.",
+     "quote": "is exempt from Competitive Bidding if the Commissioners Court by order grants the exemption",
+     "cite": "Purchasing Manual § VII(G)(2)"
+    },
+    {
+     "text": "Purchasing still gets quotes.",
+     "quote": "Purchasing shall receive quotes on all items that may otherwise be exempt from Competitive Bidding.",
+     "cite": "Purchasing Manual § VII(G)(1)"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Any work performed and paid for by the day, as the work progresses.",
+   "cite": "Purchasing Manual § VII(G)",
+   "source": {
+    "label": "Collin County Purchasing Policies and Procedures Manual",
+    "url": "https://www.collincountytx.gov/docs/default-source/purchasing/documents/collin-county-purchasing-manual.pdf?sfvrsn=18b463e0_3",
+    "dated": "2025"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "collx-auction",
+   "state": "TX",
+   "gov": "Collin County",
+   "entity": null,
+   "use": "rule",
+   "path": "special",
+   "name": "Auctions and closing sales, Collin County",
+   "covers": "Collin County can buy personal property at a licensed auction or a lawful going out of business sale without sealed bids.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": "Only at an auction run by a state-licensed auctioneer or a lawful going out of business sale",
+   "conditions": [
+    {
+     "text": "The commissioners court grants the exemption by order.",
+     "quote": "is exempt from Competitive Bidding if the Commissioners Court by order grants the exemption",
+     "cite": "Purchasing Manual § VII(G)(2)"
+    },
+    {
+     "text": "Purchasing still gets quotes.",
+     "quote": "Purchasing shall receive quotes on all items that may otherwise be exempt from Competitive Bidding.",
+     "cite": "Purchasing Manual § VII(G)(1)"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "At an auction by a State licensed auctioneer.",
+   "cite": "Purchasing Manual § VII(G)",
+   "source": {
+    "label": "Collin County Purchasing Policies and Procedures Manual",
+    "url": "https://www.collincountytx.gov/docs/default-source/purchasing/documents/collin-county-purchasing-manual.pdf?sfvrsn=18b463e0_3",
+    "dated": "2025"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "collx-government",
+   "state": "TX",
+   "gov": "Collin County",
+   "entity": null,
+   "use": "rule",
+   "path": "interlocal",
+   "name": "Goods sold by another government, Collin County",
+   "covers": "Collin County can buy personal property from a Texas local government, a state agency or the federal government without sealed bids.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "The commissioners court grants the exemption by order.",
+     "quote": "is exempt from Competitive Bidding if the Commissioners Court by order grants the exemption",
+     "cite": "Purchasing Manual § VII(G)(2)"
+    },
+    {
+     "text": "Purchasing still gets quotes.",
+     "quote": "Purchasing shall receive quotes on all items that may otherwise be exempt from Competitive Bidding.",
+     "cite": "Purchasing Manual § VII(G)(1)"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "By a political subdivision of this State, a State agency of this State, or an entity of the federal government.",
+   "cite": "Purchasing Manual § VII(G)",
+   "source": {
+    "label": "Collin County Purchasing Policies and Procedures Manual",
+    "url": "https://www.collincountytx.gov/docs/default-source/purchasing/documents/collin-county-purchasing-manual.pdf?sfvrsn=18b463e0_3",
+    "dated": "2025"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "collx-renewal",
+   "state": "TX",
+   "gov": "Collin County",
+   "entity": null,
+   "use": "rule",
+   "path": "special",
+   "name": "First renewal of a lease or equipment maintenance, Collin County",
+   "covers": "Collin County can renew a lease or an equipment maintenance agreement once, for up to a year, without new bids.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": "Only the first renewal, for a year or less, of a lease or equipment maintenance agreement bid within the past year",
+   "conditions": [
+    {
+     "text": "The commissioners court grants the exemption by order.",
+     "quote": "is exempt from Competitive Bidding if the Commissioners Court by order grants the exemption",
+     "cite": "Purchasing Manual § VII(G)(2)"
+    },
+    {
+     "text": "Purchasing still gets quotes.",
+     "quote": "Purchasing shall receive quotes on all items that may otherwise be exempt from Competitive Bidding.",
+     "cite": "Purchasing Manual § VII(G)(1)"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "The renewal or extension is the first renewal or extension of the Lease or agreement.",
+   "cite": "Purchasing Manual § VII(G)",
+   "source": {
+    "label": "Collin County Purchasing Policies and Procedures Manual",
+    "url": "https://www.collincountytx.gov/docs/default-source/purchasing/documents/collin-county-purchasing-manual.pdf?sfvrsn=18b463e0_3",
+    "dated": "2025"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "greggx-state",
+   "state": "TX",
+   "gov": "Gregg County",
+   "entity": null,
+   "use": "rule",
+   "path": "state",
+   "name": "State contracts, Gregg County",
+   "covers": "Gregg County can buy on the state’s term contracts on the same terms as the state, or from its multiple award schedule (TXMAS).",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "The purchasing agent issues a purchase order first.",
+     "quote": "County departments must submit a requisition and retrieve a purchase order by the Purchasing Agent before any goods are delivered",
+     "cite": "Purchasing Manual, State Purchasing Programs"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "The County may purchase from vendors on the same terms and conditions as the State.",
+   "cite": "Purchasing Manual, State Purchasing Programs",
+   "source": {
+    "label": "Gregg County Purchasing Policies and Procedures Manual",
+    "url": "https://greggcounty.texas.gov/assets/main/purchasing/purchasing-manual-adopted-2021.pdf",
+    "dated": "September 29, 2021"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "greggx-print",
+   "state": "TX",
+   "gov": "Gregg County",
+   "entity": null,
+   "use": "rule",
+   "path": "preference",
+   "name": "The county’s own print shop, Gregg County",
+   "covers": "Gregg County departments get a price from the county’s print shop before asking an outside printer.",
+   "things": [
+    "printing",
+    "copying"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "An outside printer can do the job if the shop can’t, or costs more.",
+     "quote": "if the quote from the internal print shop costs more than an outside printing source",
+     "cite": "Purchasing Manual, Print Shop Policy"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "all departments shall retrieve a quote from the internal print shop prior to requesting a quote from an outside printing source",
+   "cite": "Purchasing Manual, Print Shop Policy",
+   "source": {
+    "label": "Gregg County Purchasing Policies and Procedures Manual",
+    "url": "https://greggcounty.texas.gov/assets/main/purchasing/purchasing-manual-adopted-2021.pdf",
+    "dated": "September 29, 2021"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "pearx-state",
+   "state": "TX",
+   "gov": "City of Pearland",
+   "entity": null,
+   "use": "rule",
+   "path": "state",
+   "name": "State contracts, City of Pearland",
+   "covers": "Pearland doesn’t have to bid a purchase made on an existing state contract.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Purchases made through an existing State contract",
+   "cite": "Procurement Policy § 5.01",
+   "source": {
+    "label": "City of Pearland Procurement Policy",
+    "url": "https://pearlandtx.gov/home/showpublisheddocument/33773/638251818501400000",
+    "dated": "2023"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "pearx-pool",
+   "state": "TX",
+   "gov": "City of Pearland",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Coverage through a risk pool, City of Pearland",
+   "covers": "Pearland treats liability coverage from a group risk pool as outside the bidding rules for insurance.",
+   "things": [
+    "risk pool",
+    "liability coverage"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "the coverage provided by risk pools is not considered to be insurance or subject to the traditional requirements applicable to insurance policies",
+   "cite": "Procurement Policy § 12.04",
+   "source": {
+    "label": "City of Pearland Procurement Policy",
+    "url": "https://pearlandtx.gov/home/showpublisheddocument/33773/638251818501400000",
+    "dated": "2023"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "pearx-land",
+   "state": "TX",
+   "gov": "City of Pearland",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Land and right-of-way, City of Pearland",
+   "covers": "Pearland doesn’t have to bid a purchase of land or right-of-way.",
+   "things": [
+    "land",
+    "right-of-way"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "Over $100,000, the city council.",
+    "quote": "$100,001 + City Council Authorization",
+    "cite": "Procurement Policy § 1.01"
+   },
+   "papers": [],
+   "quote": "A purchase of land or a right-of-way.",
+   "cite": "Procurement Policy § 5.01",
+   "source": {
+    "label": "City of Pearland Procurement Policy",
+    "url": "https://pearlandtx.gov/home/showpublisheddocument/33773/638251818501400000",
+    "dated": "2023"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "pearx-disabled",
+   "state": "TX",
+   "gov": "City of Pearland",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Services by blind or severely disabled people, City of Pearland",
+   "covers": "Pearland doesn’t have to bid services performed by blind or severely disabled people.",
+   "things": [
+    "services by blind or disabled workers"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Services performed by blind or severely disabled persons.",
+   "cite": "Procurement Policy § 5.01",
+   "source": {
+    "label": "City of Pearland Procurement Policy",
+    "url": "https://pearlandtx.gov/home/showpublisheddocument/33773/638251818501400000",
+    "dated": "2023"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "pearx-resale",
+   "state": "TX",
+   "gov": "City of Pearland",
+   "entity": null,
+   "use": "rule",
+   "path": "special",
+   "name": "Goods to resell, City of Pearland",
+   "covers": "Pearland doesn’t have to bid goods it buys to sell again.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": "Only goods the city will sell at retail",
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Goods purchased by a municipality for subsequent retail sale by the municipality.",
+   "cite": "Procurement Policy § 5.01",
+   "source": {
+    "label": "City of Pearland Procurement Policy",
+    "url": "https://pearlandtx.gov/home/showpublisheddocument/33773/638251818501400000",
+    "dated": "2023"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "pearx-ads",
+   "state": "TX",
+   "gov": "City of Pearland",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Advertising, City of Pearland",
+   "covers": "Pearland doesn’t have to bid advertising, other than legal notices.",
+   "things": [
+    "advertising"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Advertising, other than legal notices.",
+   "cite": "Procurement Policy § 5.01",
+   "source": {
+    "label": "City of Pearland Procurement Policy",
+    "url": "https://pearlandtx.gov/home/showpublisheddocument/33773/638251818501400000",
+    "dated": "2023"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "midlx-suspend",
+   "state": "TX",
+   "gov": "City of Midland",
+   "entity": null,
+   "use": "rule",
+   "path": "special",
+   "name": "When quotes don’t help, City of Midland",
+   "covers": "From $3,000 to $100,000, Midland’s purchasing manager can skip the bids when taking them isn’t to the city’s advantage.",
+   "things": [],
+   "min": 3000,
+   "max": 99999.99,
+   "only": "Only where bids are not to the city’s advantage",
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "The general services director approves.",
+    "quote": "with the approval of the General Services Director",
+    "cite": "Purchasing Policy § 4, Suspension of Bidding"
+   },
+   "papers": [],
+   "quote": "may dispense with bidding if it is not to the advantage of the City to secure bids",
+   "cite": "Purchasing Policy § 4, Suspension of Bidding",
+   "source": {
+    "label": "City of Midland Purchasing Policy P-100",
+    "url": "https://midlandtexas.gov/DocumentCenter/View/10772/Purchasing-Policy-Rev-081225",
+    "dated": "September 1, 2025"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "midlx-few",
+   "state": "TX",
+   "gov": "City of Midland",
+   "entity": null,
+   "use": "rule",
+   "path": "special",
+   "name": "Fewer than three quotes, City of Midland",
+   "covers": "Where three bids can’t be had, Midland can take the best of the ones it got.",
+   "things": [],
+   "min": 3000,
+   "max": 99999.99,
+   "only": "Only where three bids are impossible to get",
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "The general services director approves.",
+    "quote": "the General Services Director may approve recommendation",
+    "cite": "Purchasing Policy § 4, Less Than Three Bids"
+   },
+   "papers": [],
+   "quote": "In situations where it is impossible to obtain three bids, the General Services Director may approve recommendation of the most advantageous bid for the City",
+   "cite": "Purchasing Policy § 4, Less Than Three Bids",
+   "source": {
+    "label": "City of Midland Purchasing Policy P-100",
+    "url": "https://midlandtexas.gov/DocumentCenter/View/10772/Purchasing-Policy-Rev-081225",
+    "dated": "September 1, 2025"
    },
    "how": "official",
    "asks": null

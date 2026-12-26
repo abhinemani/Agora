@@ -752,6 +752,32 @@
      "read": "checked"
     },
     {
+     "id": "route:mscx-insurance",
+     "topic": "exempt",
+     "text": "The district doesn’t have to bid liability insurance bought through a plan run by an organization of cities and counties.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Liability Insurance purchased through a plan authorized and approved by any organization of governmental entities representing cities and counties",
+     "cite": "Board Policy 2006, Exceptions to Competitive Bidding (2)",
+     "url": "https://scsk12.org/procurement/files/2021/Procurement Services Manual v 09.01.21 - wAppendices.pdf?PID=1152",
+     "read": "checked"
+    },
+    {
+     "id": "route:mscx-special",
+     "topic": "special",
+     "text": "The procurement director can find that an unusual situation makes full sealed bidding unnecessary.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "an unusual or unique situation exists that makes the application of all requirements of competitive sealed bidding unnecessary",
+     "cite": "Reference Manual, Special Procurements",
+     "url": "https://scsk12.org/procurement/files/2021/Procurement Services Manual v 09.01.21 - wAppendices.pdf?PID=1152",
+     "read": "checked"
+    },
+    {
      "id": "policy:msc-formal",
      "topic": "amount",
      "text": "Over $25,000, the district takes competitive bids.",
@@ -861,6 +887,10 @@
    ],
    "waiting": null,
    "notes": [
+    "The board also approves any contract that runs longer than a year.",
+    "The board doesn't approve budgeted textbooks from the state's depository or standardized tests.",
+    "A business in Shelby County gets a 5% preference on bids over $25,000, worth up to $100,000.",
+    "Technology that isn't on the district's approved list needs the purchasing department's approval first.",
     "An older sheet, from March 2021, puts the bid line at $10,000. The September 2021 manual says $25,000. Ask the procurement office which one it uses today."
    ],
    "missing": [

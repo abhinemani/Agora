@@ -755,6 +755,19 @@
      "read": "checked"
     },
     {
+     "id": "route:kanex-onebid",
+     "topic": "special",
+     "text": "Kane County can award to the only bidder after an open request.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "an award may be made to the single bidder/offeror if the director of purchasing determines in writing that the price submitted is fair and reasonable",
+     "cite": "County Code § 2-223(F)",
+     "url": "https://kanecountyil.gov/Documents/Purchasing/Purchasing%20Ordinance.pdf",
+     "read": "checked"
+    },
+    {
      "id": "policy:kan-quotes",
      "topic": "amount",
      "text": "From $10,000 to just under $30,000, the county gets at least three quotes.",
@@ -875,7 +888,12 @@
     "passages": 7,
     "file": "seed/rules/found/gov_il_kane-county.json"
    },
-   "notes": [],
+   "notes": [
+    "Professional services follow the same amounts: three quotes from $10,000 and an open request for proposals at $30,000.",
+    "The county board approves change orders that add $30,000 or more.",
+    "A contract longer than two years needs the purchasing and finance directors' approval first.",
+    "On public works that go to the county board, bidders show apprenticeship programs, safety training, insurance and past work."
+   ],
    "missing": [
     "Court or board orders on purchasing. Save by hand. Found by search, not read. The site's reader rules were not checked"
    ],
@@ -3498,6 +3516,32 @@
      "approver": null,
      "quote": "provided that the System Board has approved the System’s membership in such purchasing consortium",
      "cite": "Procurement Policy § 2.6",
+     "url": "https://cookcountyhealth.org/wp-content/uploads/CCHHS-Procurement-Policy-1.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:cookhx-surplus",
+     "topic": "contract",
+     "text": "Cook County Health can buy surplus supplies or equipment from a federal, state or local government.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "expressly authorized to procure from any Federal, State or local government unit or agency thereof such surplus materials, supplies, commodities, or equipment",
+     "cite": "Procurement Policy § 2.12",
+     "url": "https://cookcountyhealth.org/wp-content/uploads/CCHHS-Procurement-Policy-1.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:cookhx-joint",
+     "topic": "contract",
+     "text": "Cook County Health can buy under Illinois’s joint purchasing law, or use a contract Cook County’s chief procurement officer made.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "the System may elect to utilize a Contract procured by the Cook County Chief Procurement Officer",
+     "cite": "Procurement Policy § 2.9",
      "url": "https://cookcountyhealth.org/wp-content/uploads/CCHHS-Procurement-Policy-1.pdf",
      "read": "checked"
     },

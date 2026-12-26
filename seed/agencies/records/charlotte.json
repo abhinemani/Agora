@@ -82,6 +82,17 @@
        "as_of": "2026-11-13"
       }
      }
+    },
+    {
+     "name": "CPV Cooperative Purchasing Venture",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the member list Cooperative Purchasing Venture (CPV) publishes. The list has no date",
+       "url": "https://mn.gov/admin-stat/osp/download/cpvusers.csv",
+       "as_of": null
+      }
+     }
     }
    ],
    "contracts": {
@@ -267,6 +278,39 @@
    "disagreements": [],
    "coops": [
     {
+     "name": "Texas DIR contracts",
+     "facts": {
+      "agreed": {
+       "status": "yes",
+       "proof": "Named on the list of signed agreements for Texas DIR Cooperative Contracts, out-of-state buyers. The list has no date",
+       "url": "https://dir.texas.gov/it-solutions-and-services/organization-outside-texas/icc",
+       "as_of": null
+      }
+     }
+    },
+    {
+     "name": "NASPO ValuePoint",
+     "facts": {
+      "agreed": {
+       "status": "yes",
+       "proof": "Named on the list of signed agreements for NASPO ValuePoint. The list has no date",
+       "url": "https://www.naspovaluepoint.org/?p=1355",
+       "as_of": null
+      }
+     }
+    },
+    {
+     "name": "Washington DES Cooperative contracts (users outside Washington)",
+     "facts": {
+      "agreed": {
+       "status": "yes",
+       "proof": "Named on the list of signed agreements for Washington DES Cooperative contracts (users outside Washington), as \"CITY OF CHARLOTTE\"",
+       "url": "https://apps.des.wa.gov/DESContracts/Home/CooperativeCUA",
+       "as_of": "2026"
+      }
+     }
+    },
+    {
      "name": "Sourcewell",
      "facts": {
       "listed": {
@@ -307,6 +351,28 @@
        "proof": "Named on the Choice Partners member table",
        "url": "https://www.choicepartners.org/view-members/",
        "as_of": "2026-11-14"
+      }
+     }
+    },
+    {
+     "name": "CPV Cooperative Purchasing Venture",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the member list Cooperative Purchasing Venture (CPV) publishes. The list has no date",
+       "url": "https://mn.gov/admin-stat/osp/download/cpvusers.csv",
+       "as_of": null
+      }
+     }
+    },
+    {
+     "name": "OMNIA Partners",
+     "facts": {
+      "listed": {
+       "status": "lead",
+       "proof": "Runs bids for OMNIA Partners, Public Sector, which doesn't make it a buying member. The list has no date",
+       "url": "https://www.omniapartners.com/resources/public-sector-resources/contracting-process",
+       "as_of": null
       }
      }
     }
@@ -663,6 +729,17 @@
    "local_rules": [],
    "disagreements": [],
    "coops": [
+    {
+     "name": "Texas DIR contracts",
+     "facts": {
+      "agreed": {
+       "status": "yes",
+       "proof": "Named on the list of signed agreements for Texas DIR Cooperative Contracts, out-of-state buyers. The list has no date",
+       "url": "https://dir.texas.gov/it-solutions-and-services/organization-outside-texas/icc",
+       "as_of": null
+      }
+     }
+    },
     {
      "name": "Sourcewell",
      "facts": {

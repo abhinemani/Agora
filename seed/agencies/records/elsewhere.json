@@ -359,6 +359,17 @@
        "as_of": "2026-11-13"
       }
      }
+    },
+    {
+     "name": "CPV Cooperative Purchasing Venture",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the member list Cooperative Purchasing Venture (CPV) publishes. The list has no date",
+       "url": "https://mn.gov/admin-stat/osp/download/cpvusers.csv",
+       "as_of": null
+      }
+     }
     }
    ],
    "contracts": {
@@ -555,6 +566,28 @@
    "disagreements": [],
    "coops": [
     {
+     "name": "Texas DIR contracts",
+     "facts": {
+      "agreed": {
+       "status": "yes",
+       "proof": "Named on the list of signed agreements for Texas DIR Cooperative Contracts, out-of-state buyers. The list has no date",
+       "url": "https://dir.texas.gov/it-solutions-and-services/organization-outside-texas/icc",
+       "as_of": null
+      }
+     }
+    },
+    {
+     "name": "NASPO ValuePoint",
+     "facts": {
+      "agreed": {
+       "status": "yes",
+       "proof": "Named on the list of signed agreements for NASPO ValuePoint. The list has no date",
+       "url": "https://www.naspovaluepoint.org/?p=1355",
+       "as_of": null
+      }
+     }
+    },
+    {
      "name": "Sourcewell",
      "facts": {
       "listed": {
@@ -595,6 +628,17 @@
        "proof": "Named on the Choice Partners member table",
        "url": "https://www.choicepartners.org/view-members/",
        "as_of": "2026-11-14"
+      }
+     }
+    },
+    {
+     "name": "Cooperative Purchasing Connection (CPC)",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the member list Cooperative Purchasing Connection (CPC) publishes",
+       "url": "https://purchasingconnection.org/wp-content/uploads/2026/08/CPC-Participating-Agencies-for-Web-Posting-2026-08.pdf",
+       "as_of": "2026-08"
       }
      }
     }
@@ -978,6 +1022,17 @@
        "proof": "Named on the BuyBoard National member list",
        "url": "https://app.buyboard.com/Reports/CurrentCustomers_National.pdf",
        "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "CPV Cooperative Purchasing Venture",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the member list Cooperative Purchasing Venture (CPV) publishes, as \"Polk County Government\". The list has no date",
+       "url": "https://mn.gov/admin-stat/osp/download/cpvusers.csv",
+       "as_of": null
       }
      }
     }
@@ -1514,6 +1569,17 @@
        "as_of": "2026-11-13"
       }
      }
+    },
+    {
+     "name": "Montana State Cooperative Purchasing Program",
+     "facts": {
+      "agreed": {
+       "status": "lead",
+       "proof": "Named on the list of signed agreements for Montana State Cooperative Purchasing Program. The list is from 2022, so check that it still holds",
+       "url": "https://prod-spb.mt.gov/Cooperative-Purchasing/Active-MOUs_6.15.2022.pdf",
+       "as_of": "2022-06-15"
+      }
+     }
     }
    ],
    "contracts": {
@@ -1671,6 +1737,17 @@
    "disagreements": [],
    "coops": [
     {
+     "name": "Texas DIR contracts",
+     "facts": {
+      "agreed": {
+       "status": "yes",
+       "proof": "Named on the list of signed agreements for Texas DIR Cooperative Contracts, out-of-state buyers. The list has no date",
+       "url": "https://dir.texas.gov/it-solutions-and-services/organization-outside-texas/icc",
+       "as_of": null
+      }
+     }
+    },
+    {
      "name": "Sourcewell",
      "facts": {
       "listed": {
@@ -1733,6 +1810,28 @@
        "proof": "Named on the E&I member directory",
        "url": "https://www.eandi.org/member-center/member-locator/",
        "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "CPV Cooperative Purchasing Venture",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the member list Cooperative Purchasing Venture (CPV) publishes. The list has no date",
+       "url": "https://mn.gov/admin-stat/osp/download/cpvusers.csv",
+       "as_of": null
+      }
+     }
+    },
+    {
+     "name": "Arizona State Purchasing Cooperative",
+     "facts": {
+      "listed": {
+       "status": "lead",
+       "proof": "Named on the member list Arizona State Purchasing Cooperative publishes, as \"City of Albuquerque, New Mexico\". The list is from 2015, so check that it still holds",
+       "url": "https://spo.az.gov/sites/default/files/Entity_Coop_List_PUB%2012.10.15.pdf",
+       "as_of": "2015-12-10"
       }
      }
     }
@@ -1901,6 +2000,17 @@
    ],
    "disagreements": [],
    "coops": [
+    {
+     "name": "Texas DIR contracts",
+     "facts": {
+      "agreed": {
+       "status": "yes",
+       "proof": "Named on the list of signed agreements for Texas DIR Cooperative Contracts, out-of-state buyers. The list has no date",
+       "url": "https://dir.texas.gov/it-solutions-and-services/organization-outside-texas/icc",
+       "as_of": null
+      }
+     }
+    },
     {
      "name": "Sourcewell",
      "facts": {
@@ -2085,6 +2195,17 @@
    "disagreements": [],
    "coops": [
     {
+     "name": "Texas DIR contracts",
+     "facts": {
+      "agreed": {
+       "status": "yes",
+       "proof": "Named on the list of signed agreements for Texas DIR Cooperative Contracts, out-of-state buyers. The list has no date",
+       "url": "https://dir.texas.gov/it-solutions-and-services/organization-outside-texas/icc",
+       "as_of": null
+      }
+     }
+    },
+    {
      "name": "Sourcewell",
      "facts": {
       "listed": {
@@ -2228,6 +2349,17 @@
    ],
    "disagreements": [],
    "coops": [
+    {
+     "name": "Texas DIR contracts",
+     "facts": {
+      "agreed": {
+       "status": "yes",
+       "proof": "Named on the list of signed agreements for Texas DIR Cooperative Contracts, out-of-state buyers, as \"Charleston County Government\". The list has no date",
+       "url": "https://dir.texas.gov/it-solutions-and-services/organization-outside-texas/icc",
+       "as_of": null
+      }
+     }
+    },
     {
      "name": "Sourcewell",
      "facts": {
@@ -2617,6 +2749,17 @@
    ],
    "disagreements": [],
    "coops": [
+    {
+     "name": "Texas DIR contracts",
+     "facts": {
+      "agreed": {
+       "status": "yes",
+       "proof": "Named on the list of signed agreements for Texas DIR Cooperative Contracts, out-of-state buyers. The list has no date",
+       "url": "https://dir.texas.gov/it-solutions-and-services/organization-outside-texas/icc",
+       "as_of": null
+      }
+     }
+    },
     {
      "name": "Sourcewell",
      "facts": {

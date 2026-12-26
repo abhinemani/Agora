@@ -42,6 +42,17 @@
    "disagreements": [],
    "coops": [
     {
+     "name": "Texas DIR contracts",
+     "facts": {
+      "agreed": {
+       "status": "yes",
+       "proof": "Named on the list of signed agreements for Texas DIR Cooperative Contracts, out-of-state buyers, as \"County of Milwaukee\". The list has no date",
+       "url": "https://dir.texas.gov/it-solutions-and-services/organization-outside-texas/icc",
+       "as_of": null
+      }
+     }
+    },
+    {
      "name": "Sourcewell",
      "facts": {
       "listed": {
@@ -82,6 +93,17 @@
        "proof": "Named on the E&I member directory",
        "url": "https://www.eandi.org/member-center/member-locator/",
        "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "CPV Cooperative Purchasing Venture",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the member list Cooperative Purchasing Venture (CPV) publishes. The list has no date",
+       "url": "https://mn.gov/admin-stat/osp/download/cpvusers.csv",
+       "as_of": null
       }
      }
     }
@@ -633,6 +655,17 @@
        "as_of": "2026-11-13"
       }
      }
+    },
+    {
+     "name": "CPV Cooperative Purchasing Venture",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the member list Cooperative Purchasing Venture (CPV) publishes. The list has no date",
+       "url": "https://mn.gov/admin-stat/osp/download/cpvusers.csv",
+       "as_of": null
+      }
+     }
     }
    ],
    "contracts": {
@@ -706,6 +739,17 @@
        "proof": "Named on the HGACBuy member list",
        "url": "https://www.hgacbuy.org",
        "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "CPV Cooperative Purchasing Venture",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the member list Cooperative Purchasing Venture (CPV) publishes. The list has no date",
+       "url": "https://mn.gov/admin-stat/osp/download/cpvusers.csv",
+       "as_of": null
       }
      }
     }

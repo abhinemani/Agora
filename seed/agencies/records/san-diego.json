@@ -181,6 +181,17 @@
        "as_of": "2026-11-13"
       }
      }
+    },
+    {
+     "name": "SoCal Procurement Alliance",
+     "facts": {
+      "listed": {
+       "status": "lead",
+       "proof": "On a list of contacts or possible members of SoCal Procurement Alliance",
+       "url": "https://cpo.oc.gov/sites/cpo/files/2026-08/SoCal%20Procurement%20Alliance%20-%20Roster%208.19.26.pdf",
+       "as_of": "2026-08-19"
+      }
+     }
     }
    ],
    "contracts": {
@@ -414,6 +425,17 @@
        "as_of": "2026-11-14"
       }
      }
+    },
+    {
+     "name": "Yakima County interlocal purchasing agreements",
+     "facts": {
+      "agreed": {
+       "status": "lead",
+       "proof": "Named on a published list of two-way agreements: Yakima County interlocal purchasing agreements. The list is from 2016, so check that it still holds",
+       "url": "https://www.yakimawa.gov/services/purchasing/files/County-Interlocal-Agreements-09-01-16.pdf",
+       "as_of": "2016-09-01"
+      }
+     }
     }
    ],
    "contracts": {
@@ -491,6 +513,17 @@
    "disagreements": [],
    "coops": [
     {
+     "name": "Texas DIR contracts",
+     "facts": {
+      "agreed": {
+       "status": "yes",
+       "proof": "Named on the list of signed agreements for Texas DIR Cooperative Contracts, out-of-state buyers. The list has no date",
+       "url": "https://dir.texas.gov/it-solutions-and-services/organization-outside-texas/icc",
+       "as_of": null
+      }
+     }
+    },
+    {
      "name": "Sourcewell",
      "facts": {
       "listed": {
@@ -520,6 +553,17 @@
        "proof": "Named on the E&I member directory",
        "url": "https://www.eandi.org/member-center/member-locator/",
        "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "Education Technology Joint Powers Authority (Ed Tech JPA)",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the member list Education Technology Joint Powers Authority (Ed Tech JPA) publishes. The list has no date",
+       "url": "https://edtechjpa.org/about/our-ed-tech-jpa-members",
+       "as_of": null
       }
      }
     }

@@ -85,6 +85,7 @@ The `fetch documents` workflow does the same from GitHub, which can reach sites 
 | `documents-not-stored.md` | Documents linked but not saved then, with the reason | Some have been saved since: DOCUMENTS.md is current |
 | `north-texas-findings.md` | What search results said about 11 North Texas agencies | Leads only: none of those documents had been opened |
 | `second-handoff-loaded.md` | What the second rules handoff changed in Agora: what was loaded, every changed answer, every place where sources disagree, and the questions for a lawyer | Written while loading it, from the records themselves |
+| `state-coop-lists-loaded.md`, `state-coop-names-not-matched.csv` | What the 50-state co-op lists added, how each kind of list is read, and the 8,416 names not tied to one government | Counts come from the loader's own report |
 | `txshare-pages.md` | TXShare's 80 contract categories and 442 supplier pages, from its sitemap | Shows a page exists, not that its contract is current |
 | `state-files-compared.md` | The 50 state files set against Agora's rules: what was added, what couldn't be opened, and where they differed | Agora's own reading. The official source was opened for each addition |
 | `sites-to-allow.txt` | Sites that hold documents still to collect | A list |

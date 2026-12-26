@@ -127,6 +127,50 @@
        "as_of": "2026-11-13"
       }
      }
+    },
+    {
+     "name": "COG Cooperative Purchasing Program",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the member list COG Cooperative Purchasing Program publishes. The list has no date",
+       "url": "https://www.mwcog.org/purchasing-and-bids/cooperative-purchasing/member-links/",
+       "as_of": null
+      }
+     }
+    },
+    {
+     "name": "OMNIA Partners",
+     "facts": {
+      "listed": {
+       "status": "lead",
+       "proof": "Runs bids for OMNIA Partners, Public Sector, which doesn't make it a buying member. The list has no date",
+       "url": "https://www.omniapartners.com/resources/public-sector-resources/contracting-process",
+       "as_of": null
+      }
+     }
+    },
+    {
+     "name": "Mid-Atlantic Purchasing Team (MAPT)",
+     "facts": {
+      "listed": {
+       "status": "lead",
+       "proof": "Named in a shared-use clause of Mid-Atlantic Purchasing Team (MAPT). Use isn't shown. The list is from 2019, so check that it still holds",
+       "url": "https://ocp.dc.gov/sites/default/files/dc/sites/ocp/publication/attachments/MAPT_Cooperative_Rider_Clause.pdf",
+       "as_of": "2019-01-01"
+      }
+     }
+    },
+    {
+     "name": "City of Seattle interlocal purchasing agreements",
+     "facts": {
+      "agreed": {
+       "status": "lead",
+       "proof": "Named on a published list of two-way agreements: City of Seattle interlocal purchasing agreements. The list is from 2011, so check that it still holds",
+       "url": "https://www.seattle.gov/documents/departments/fas/purchasingandcontracting/purchasing/interlocal.pdf",
+       "as_of": "2011-05-25"
+      }
+     }
     }
    ],
    "contracts": {
@@ -210,6 +254,28 @@
        "proof": "Named on the HGACBuy member list",
        "url": "https://www.hgacbuy.org",
        "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "COG Cooperative Purchasing Program",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the member list COG Cooperative Purchasing Program publishes. The list has no date",
+       "url": "https://www.mwcog.org/purchasing-and-bids/cooperative-purchasing/member-links/",
+       "as_of": null
+      }
+     }
+    },
+    {
+     "name": "Mid-Atlantic Purchasing Team (MAPT)",
+     "facts": {
+      "listed": {
+       "status": "lead",
+       "proof": "Named in a shared-use clause of Mid-Atlantic Purchasing Team (MAPT). Use isn't shown. The list is from 2019, so check that it still holds",
+       "url": "https://ocp.dc.gov/sites/default/files/dc/sites/ocp/publication/attachments/MAPT_Cooperative_Rider_Clause.pdf",
+       "as_of": "2019-01-01"
       }
      }
     }
@@ -424,6 +490,17 @@
        "as_of": "2026-11-13"
       }
      }
+    },
+    {
+     "name": "Association of Educational Purchasing Agencies (AEPA)",
+     "facts": {
+      "listed": {
+       "status": "lead",
+       "proof": "Runs bids for Association of Educational Purchasing Agencies (AEPA), which doesn't make it a buying member",
+       "url": "https://www.kcda.org/file%20library/vendor%20bid%20documents/2025%20aepa/aepa_025-b_part-b_terms_conditions.pdf",
+       "as_of": "2025"
+      }
+     }
     }
    ],
    "contracts": {
@@ -604,6 +681,28 @@
        "proof": "Named on the HGACBuy member list",
        "url": "https://www.hgacbuy.org",
        "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "COG Cooperative Purchasing Program",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the member list COG Cooperative Purchasing Program publishes. The list has no date",
+       "url": "https://www.mwcog.org/purchasing-and-bids/cooperative-purchasing/member-links/",
+       "as_of": null
+      }
+     }
+    },
+    {
+     "name": "Mid-Atlantic Purchasing Team (MAPT)",
+     "facts": {
+      "listed": {
+       "status": "lead",
+       "proof": "Named in a shared-use clause of Mid-Atlantic Purchasing Team (MAPT). Use isn't shown. The list is from 2019, so check that it still holds",
+       "url": "https://ocp.dc.gov/sites/default/files/dc/sites/ocp/publication/attachments/MAPT_Cooperative_Rider_Clause.pdf",
+       "as_of": "2019-01-01"
       }
      }
     }

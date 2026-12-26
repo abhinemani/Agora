@@ -583,6 +583,17 @@
        "as_of": "2026-11-13"
       }
      }
+    },
+    {
+     "name": "Education Technology Joint Powers Authority (Ed Tech JPA)",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the member list Education Technology Joint Powers Authority (Ed Tech JPA) publishes. The list has no date",
+       "url": "https://edtechjpa.org/about/our-ed-tech-jpa-members",
+       "as_of": null
+      }
+     }
     }
    ],
    "contracts": {

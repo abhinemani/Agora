@@ -42,6 +42,23 @@
    "disagreements": [],
    "coops": [
     {
+     "name": "Texas DIR contracts",
+     "facts": {
+      "agreed": {
+       "status": "yes",
+       "proof": "Named on the list of signed agreements for Texas DIR Cooperative Contracts, out-of-state buyers. The list has no date",
+       "url": "https://dir.texas.gov/it-solutions-and-services/organization-outside-texas/icc",
+       "as_of": null
+      },
+      "bought": {
+       "status": "yes",
+       "proof": "Suppliers reported $11,972,449 of sales to it, September 2025 to September 2026",
+       "url": "https://data.texas.gov/resource/a743-wj72.json",
+       "as_of": "2026-09"
+      }
+     }
+    },
+    {
      "name": "Sourcewell",
      "facts": {
       "listed": {
@@ -104,17 +121,6 @@
        "proof": "Named on the Tarrant County list of participating entities as \"El Paso County\"",
        "url": "https://www.tarrantcountytx.gov/content/dam/main/purchasing/Cooperative_Purchasing/ParticipatingEntities.pdf",
        "as_of": "2026-11"
-      }
-     }
-    },
-    {
-     "name": "Texas DIR contracts",
-     "facts": {
-      "bought": {
-       "status": "yes",
-       "proof": "Suppliers reported $11,972,449 of sales to it, September 2025 to September 2026",
-       "url": "https://data.texas.gov/resource/a743-wj72.json",
-       "as_of": "2026-09"
       }
      }
     }

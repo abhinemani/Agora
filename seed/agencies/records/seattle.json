@@ -51,6 +51,17 @@
    "disagreements": [],
    "coops": [
     {
+     "name": "Washington DES statewide contracts (Contract Usage Agreement, formerly MCUA)",
+     "facts": {
+      "agreed": {
+       "status": "yes",
+       "proof": "Named on the list of signed agreements for Washington DES statewide contracts (Contract Usage Agreement, formerly MCUA), as \"KING COUNTY\". The list has no date",
+       "url": "https://apps.des.wa.gov/DESContracts/Home/MCUAListing",
+       "as_of": null
+      }
+     }
+    },
+    {
      "name": "Sourcewell",
      "facts": {
       "listed": {
@@ -80,6 +91,105 @@
        "proof": "Named on the HGACBuy member list",
        "url": "https://www.hgacbuy.org",
        "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "KCDA (King County Directors' Association)",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the member list KCDA Purchasing Cooperative (King County Directors Association) publishes, as \"King County, Seattle WA\". The list has no date",
+       "url": "https://www.kcda.org/membership/members-by-state",
+       "as_of": null
+      }
+     }
+    },
+    {
+     "name": "City of Kirkland interlocal purchasing agreements",
+     "facts": {
+      "agreed": {
+       "status": "yes",
+       "proof": "Named on a published list of two-way agreements: City of Kirkland interlocal purchasing agreements. The list has no date",
+       "url": "https://www.kirklandwa.gov/Government/Departments/Finance-and-Administration/City-Clerk/Interlocal-Agreements",
+       "as_of": null
+      }
+     }
+    },
+    {
+     "name": "Kitsap County purchasing agreements",
+     "facts": {
+      "agreed": {
+       "status": "yes",
+       "proof": "Named on a published list of two-way agreements: Kitsap County purchasing agreements",
+       "url": "https://kitsap.gov/das/Pages/Purchasing-Agreements.aspx",
+       "as_of": "2023-09-06"
+      }
+     }
+    },
+    {
+     "name": "City of Lynnwood interlocal agreements",
+     "facts": {
+      "agreed": {
+       "status": "yes",
+       "proof": "Named on a published list of two-way agreements: City of Lynnwood interlocal agreements. The list has no date",
+       "url": "https://www.lynnwoodwa.gov/Government/Departments/Finance/Procurement-Contracts-Division/Interlocal-Agreements",
+       "as_of": null
+      }
+     }
+    },
+    {
+     "name": "Snohomish County purchasing interlocal agreements",
+     "facts": {
+      "agreed": {
+       "status": "yes",
+       "proof": "Named on a published list of two-way agreements: Snohomish County purchasing interlocal agreements",
+       "url": "https://www.snohomishcountywa.gov/DocumentCenter/View/128676",
+       "as_of": "2025-01-17"
+      }
+     }
+    },
+    {
+     "name": "City of Seattle interlocal purchasing agreements",
+     "facts": {
+      "agreed": {
+       "status": "lead",
+       "proof": "Named on a published list of two-way agreements: City of Seattle interlocal purchasing agreements, as \"King (County)\". The list is from 2011, so check that it still holds",
+       "url": "https://www.seattle.gov/documents/departments/fas/purchasingandcontracting/purchasing/interlocal.pdf",
+       "as_of": "2011-05-25"
+      }
+     }
+    },
+    {
+     "name": "University of Washington intergovernmental cooperative purchasing agreements",
+     "facts": {
+      "agreed": {
+       "status": "lead",
+       "proof": "Named on a published list of two-way agreements: University of Washington intergovernmental cooperative purchasing agreements. The list is from 2006, so check that it still holds",
+       "url": "https://finance.uw.edu/ps/node/2290",
+       "as_of": "2006-06-07"
+      }
+     }
+    },
+    {
+     "name": "Yakima County interlocal purchasing agreements",
+     "facts": {
+      "agreed": {
+       "status": "lead",
+       "proof": "Named on a published list of two-way agreements: Yakima County interlocal purchasing agreements, as \"King County, WA\". The list is from 2016, so check that it still holds",
+       "url": "https://www.yakimawa.gov/services/purchasing/files/County-Interlocal-Agreements-09-01-16.pdf",
+       "as_of": "2016-09-01"
+      }
+     }
+    },
+    {
+     "name": "City of Yakima intergovernmental cooperative purchasing agreements",
+     "facts": {
+      "agreed": {
+       "status": "lead",
+       "proof": "Named on a published list of two-way agreements: City of Yakima intergovernmental cooperative purchasing agreements. The list is from 2022, so check that it still holds",
+       "url": "https://www.yakimawa.gov/services/purchasing/files/000-INDEX-City-ILAS-03-07-22.pdf",
+       "as_of": "2022-03-07"
       }
      }
     }
@@ -248,6 +358,17 @@
    "disagreements": [],
    "coops": [
     {
+     "name": "Washington DES statewide contracts (Contract Usage Agreement, formerly MCUA)",
+     "facts": {
+      "agreed": {
+       "status": "yes",
+       "proof": "Named on the list of signed agreements for Washington DES statewide contracts (Contract Usage Agreement, formerly MCUA), as \"SEATTLE, CITY OF\". The list has no date",
+       "url": "https://apps.des.wa.gov/DESContracts/Home/MCUAListing",
+       "as_of": null
+      }
+     }
+    },
+    {
      "name": "Sourcewell",
      "facts": {
       "listed": {
@@ -277,6 +398,105 @@
        "proof": "Named on the HGACBuy member list",
        "url": "https://www.hgacbuy.org",
        "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "CPV Cooperative Purchasing Venture",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the member list Cooperative Purchasing Venture (CPV) publishes. The list has no date",
+       "url": "https://mn.gov/admin-stat/osp/download/cpvusers.csv",
+       "as_of": null
+      }
+     }
+    },
+    {
+     "name": "KCDA (King County Directors' Association)",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the member list KCDA Purchasing Cooperative (King County Directors Association) publishes, as \"Seattle, City of, Seattle WA\". The list has no date",
+       "url": "https://www.kcda.org/membership/members-by-state",
+       "as_of": null
+      }
+     }
+    },
+    {
+     "name": "City of Kirkland interlocal purchasing agreements",
+     "facts": {
+      "agreed": {
+       "status": "yes",
+       "proof": "Named on a published list of two-way agreements: City of Kirkland interlocal purchasing agreements. The list has no date",
+       "url": "https://www.kirklandwa.gov/Government/Departments/Finance-and-Administration/City-Clerk/Interlocal-Agreements",
+       "as_of": null
+      }
+     }
+    },
+    {
+     "name": "Kitsap County purchasing agreements",
+     "facts": {
+      "agreed": {
+       "status": "yes",
+       "proof": "Named on a published list of two-way agreements: Kitsap County purchasing agreements",
+       "url": "https://kitsap.gov/das/Pages/Purchasing-Agreements.aspx",
+       "as_of": "2023-09-06"
+      }
+     }
+    },
+    {
+     "name": "City of Lynnwood interlocal agreements",
+     "facts": {
+      "agreed": {
+       "status": "yes",
+       "proof": "Named on a published list of two-way agreements: City of Lynnwood interlocal agreements, as \"Seattle, City of\". The list has no date",
+       "url": "https://www.lynnwoodwa.gov/Government/Departments/Finance/Procurement-Contracts-Division/Interlocal-Agreements",
+       "as_of": null
+      }
+     }
+    },
+    {
+     "name": "Snohomish County purchasing interlocal agreements",
+     "facts": {
+      "agreed": {
+       "status": "yes",
+       "proof": "Named on a published list of two-way agreements: Snohomish County purchasing interlocal agreements, as \"Seattle, City of\"",
+       "url": "https://www.snohomishcountywa.gov/DocumentCenter/View/128676",
+       "as_of": "2025-01-17"
+      }
+     }
+    },
+    {
+     "name": "University of Washington intergovernmental cooperative purchasing agreements",
+     "facts": {
+      "agreed": {
+       "status": "lead",
+       "proof": "Named on a published list of two-way agreements: University of Washington intergovernmental cooperative purchasing agreements. The list is from 2006, so check that it still holds",
+       "url": "https://finance.uw.edu/ps/node/2290",
+       "as_of": "2006-06-07"
+      }
+     }
+    },
+    {
+     "name": "Yakima County interlocal purchasing agreements",
+     "facts": {
+      "agreed": {
+       "status": "lead",
+       "proof": "Named on a published list of two-way agreements: Yakima County interlocal purchasing agreements, as \"City of Seattle, WA\". The list is from 2016, so check that it still holds",
+       "url": "https://www.yakimawa.gov/services/purchasing/files/County-Interlocal-Agreements-09-01-16.pdf",
+       "as_of": "2016-09-01"
+      }
+     }
+    },
+    {
+     "name": "City of Yakima intergovernmental cooperative purchasing agreements",
+     "facts": {
+      "agreed": {
+       "status": "lead",
+       "proof": "Named on a published list of two-way agreements: City of Yakima intergovernmental cooperative purchasing agreements. The list is from 2022, so check that it still holds",
+       "url": "https://www.yakimawa.gov/services/purchasing/files/000-INDEX-City-ILAS-03-07-22.pdf",
+       "as_of": "2022-03-07"
       }
      }
     }
@@ -364,6 +584,28 @@
    "disagreements": [],
    "coops": [
     {
+     "name": "Texas DIR contracts",
+     "facts": {
+      "agreed": {
+       "status": "yes",
+       "proof": "Named on the list of signed agreements for Texas DIR Cooperative Contracts, out-of-state buyers. The list has no date",
+       "url": "https://dir.texas.gov/it-solutions-and-services/organization-outside-texas/icc",
+       "as_of": null
+      }
+     }
+    },
+    {
+     "name": "Washington DES statewide contracts (Contract Usage Agreement, formerly MCUA)",
+     "facts": {
+      "agreed": {
+       "status": "yes",
+       "proof": "Named on the list of signed agreements for Washington DES statewide contracts (Contract Usage Agreement, formerly MCUA), as \"CITY OF TACOMA\". The list has no date",
+       "url": "https://apps.des.wa.gov/DESContracts/Home/MCUAListing",
+       "as_of": null
+      }
+     }
+    },
+    {
      "name": "Sourcewell",
      "facts": {
       "listed": {
@@ -393,6 +635,105 @@
        "proof": "Named on the HGACBuy member list",
        "url": "https://www.hgacbuy.org",
        "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "CPV Cooperative Purchasing Venture",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the member list Cooperative Purchasing Venture (CPV) publishes. The list has no date",
+       "url": "https://mn.gov/admin-stat/osp/download/cpvusers.csv",
+       "as_of": null
+      }
+     }
+    },
+    {
+     "name": "KCDA (King County Directors' Association)",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the member list KCDA Purchasing Cooperative (King County Directors Association) publishes, as \"Tacoma, City of, Tacoma WA\". The list has no date",
+       "url": "https://www.kcda.org/membership/members-by-state",
+       "as_of": null
+      }
+     }
+    },
+    {
+     "name": "Kitsap County purchasing agreements",
+     "facts": {
+      "agreed": {
+       "status": "yes",
+       "proof": "Named on a published list of two-way agreements: Kitsap County purchasing agreements",
+       "url": "https://kitsap.gov/das/Pages/Purchasing-Agreements.aspx",
+       "as_of": "2023-09-06"
+      }
+     }
+    },
+    {
+     "name": "City of Lynnwood interlocal agreements",
+     "facts": {
+      "agreed": {
+       "status": "yes",
+       "proof": "Named on a published list of two-way agreements: City of Lynnwood interlocal agreements, as \"Tacoma, City of\". The list has no date",
+       "url": "https://www.lynnwoodwa.gov/Government/Departments/Finance/Procurement-Contracts-Division/Interlocal-Agreements",
+       "as_of": null
+      }
+     }
+    },
+    {
+     "name": "Snohomish County purchasing interlocal agreements",
+     "facts": {
+      "agreed": {
+       "status": "yes",
+       "proof": "Named on a published list of two-way agreements: Snohomish County purchasing interlocal agreements, as \"Tacoma, City of\"",
+       "url": "https://www.snohomishcountywa.gov/DocumentCenter/View/128676",
+       "as_of": "2025-01-17"
+      }
+     }
+    },
+    {
+     "name": "City of Seattle interlocal purchasing agreements",
+     "facts": {
+      "agreed": {
+       "status": "lead",
+       "proof": "Named on a published list of two-way agreements: City of Seattle interlocal purchasing agreements, as \"Tacoma, City of\". The list is from 2011, so check that it still holds",
+       "url": "https://www.seattle.gov/documents/departments/fas/purchasingandcontracting/purchasing/interlocal.pdf",
+       "as_of": "2011-05-25"
+      }
+     }
+    },
+    {
+     "name": "University of Washington intergovernmental cooperative purchasing agreements",
+     "facts": {
+      "agreed": {
+       "status": "lead",
+       "proof": "Named on a published list of two-way agreements: University of Washington intergovernmental cooperative purchasing agreements. The list is from 2006, so check that it still holds",
+       "url": "https://finance.uw.edu/ps/node/2290",
+       "as_of": "2006-06-07"
+      }
+     }
+    },
+    {
+     "name": "Yakima County interlocal purchasing agreements",
+     "facts": {
+      "agreed": {
+       "status": "lead",
+       "proof": "Named on a published list of two-way agreements: Yakima County interlocal purchasing agreements. The list is from 2016, so check that it still holds",
+       "url": "https://www.yakimawa.gov/services/purchasing/files/County-Interlocal-Agreements-09-01-16.pdf",
+       "as_of": "2016-09-01"
+      }
+     }
+    },
+    {
+     "name": "City of Yakima intergovernmental cooperative purchasing agreements",
+     "facts": {
+      "agreed": {
+       "status": "lead",
+       "proof": "Named on a published list of two-way agreements: City of Yakima intergovernmental cooperative purchasing agreements. The list is from 2022, so check that it still holds",
+       "url": "https://www.yakimawa.gov/services/purchasing/files/000-INDEX-City-ILAS-03-07-22.pdf",
+       "as_of": "2022-03-07"
       }
      }
     }
@@ -500,6 +841,17 @@
    "disagreements": [],
    "coops": [
     {
+     "name": "Washington DES statewide contracts (Contract Usage Agreement, formerly MCUA)",
+     "facts": {
+      "agreed": {
+       "status": "yes",
+       "proof": "Named on the list of signed agreements for Washington DES statewide contracts (Contract Usage Agreement, formerly MCUA), as \"SEATTLE SCHOOL DISTRICT 1\". The list has no date",
+       "url": "https://apps.des.wa.gov/DESContracts/Home/MCUAListing",
+       "as_of": null
+      }
+     }
+    },
+    {
      "name": "Sourcewell",
      "facts": {
       "listed": {
@@ -562,6 +914,61 @@
        "proof": "Named on the E&I member directory",
        "url": "https://www.eandi.org/member-center/member-locator/",
        "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "KCDA (King County Directors' Association)",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the member list KCDA Purchasing Cooperative (King County Directors Association) publishes, as \"Seattle Public Schools, Seattle WA\". The list has no date",
+       "url": "https://www.kcda.org/membership/members-by-state",
+       "as_of": null
+      }
+     }
+    },
+    {
+     "name": "City of Seattle interlocal purchasing agreements",
+     "facts": {
+      "agreed": {
+       "status": "lead",
+       "proof": "Named on a published list of two-way agreements: City of Seattle interlocal purchasing agreements, as \"Seattle School District No. 1\". The list is from 2011, so check that it still holds",
+       "url": "https://www.seattle.gov/documents/departments/fas/purchasingandcontracting/purchasing/interlocal.pdf",
+       "as_of": "2011-05-25"
+      }
+     }
+    },
+    {
+     "name": "University of Washington intergovernmental cooperative purchasing agreements",
+     "facts": {
+      "agreed": {
+       "status": "lead",
+       "proof": "Named on a published list of two-way agreements: University of Washington intergovernmental cooperative purchasing agreements. The list is from 2006, so check that it still holds",
+       "url": "https://finance.uw.edu/ps/node/2290",
+       "as_of": "2006-06-07"
+      }
+     }
+    },
+    {
+     "name": "Yakima County interlocal purchasing agreements",
+     "facts": {
+      "agreed": {
+       "status": "lead",
+       "proof": "Named on a published list of two-way agreements: Yakima County interlocal purchasing agreements, as \"Seattle School District No. 1\". The list is from 2016, so check that it still holds",
+       "url": "https://www.yakimawa.gov/services/purchasing/files/County-Interlocal-Agreements-09-01-16.pdf",
+       "as_of": "2016-09-01"
+      }
+     }
+    },
+    {
+     "name": "City of Yakima intergovernmental cooperative purchasing agreements",
+     "facts": {
+      "agreed": {
+       "status": "lead",
+       "proof": "Named on a published list of two-way agreements: City of Yakima intergovernmental cooperative purchasing agreements. The list is from 2022, so check that it still holds",
+       "url": "https://www.yakimawa.gov/services/purchasing/files/000-INDEX-City-ILAS-03-07-22.pdf",
+       "as_of": "2022-03-07"
       }
      }
     }
@@ -755,6 +1162,28 @@
        "proof": "Named on the Miami-Dade County User Access Program member list as \"Sound Transit\"",
        "url": "https://www.miamidade.gov/resources/strategic-procurement/documents/uap-members-list.pdf",
        "as_of": "2026-05-14"
+      }
+     }
+    },
+    {
+     "name": "KCDA (King County Directors' Association)",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the member list KCDA Purchasing Cooperative (King County Directors Association) publishes, as \"Central Puget Sound Regional Transit Authority (Sound Transit), Seattle WA\". The list has no date",
+       "url": "https://www.kcda.org/membership/members-by-state",
+       "as_of": null
+      }
+     }
+    },
+    {
+     "name": "City of Lynnwood interlocal agreements",
+     "facts": {
+      "agreed": {
+       "status": "yes",
+       "proof": "Named on a published list of two-way agreements: City of Lynnwood interlocal agreements. The list has no date",
+       "url": "https://www.lynnwoodwa.gov/Government/Departments/Finance/Procurement-Contracts-Division/Interlocal-Agreements",
+       "as_of": null
       }
      }
     }

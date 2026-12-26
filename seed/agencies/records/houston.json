@@ -83,6 +83,17 @@
    "disagreements": [],
    "coops": [
     {
+     "name": "Texas Interlocal Purchasing Cooperative (TIPC)",
+     "facts": {
+      "agreed": {
+       "status": "yes",
+       "proof": "Named on the list of signed agreements for Texas Interlocal Purchasing Cooperative (TIPC), as \"HARRIS COUNTY\". The list has no date",
+       "url": "https://www.austintexas.gov/tipc",
+       "as_of": null
+      }
+     }
+    },
+    {
      "name": "Sourcewell",
      "facts": {
       "listed": {
@@ -452,6 +463,17 @@
    ],
    "disagreements": [],
    "coops": [
+    {
+     "name": "Texas Interlocal Purchasing Cooperative (TIPC)",
+     "facts": {
+      "agreed": {
+       "status": "yes",
+       "proof": "Named on the list of signed agreements for Texas Interlocal Purchasing Cooperative (TIPC), as \"CITY OF HOUSTON\". The list has no date",
+       "url": "https://www.austintexas.gov/tipc",
+       "as_of": null
+      }
+     }
+    },
     {
      "name": "Sourcewell",
      "facts": {
@@ -881,6 +903,28 @@
      }
     },
     {
+     "name": "Region 6 EPIC6",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the member list EPIC6, Educational Purchasing Interlocal Cooperative publishes. The list has no date",
+       "url": "https://www.esc6.net/current-members",
+       "as_of": null
+      }
+     }
+    },
+    {
+     "name": "Texas Coalition for Affordable Power (TCAP)",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the member list Texas Coalition for Affordable Power (TCAP) publishes",
+       "url": "https://interchange.puc.texas.gov/Documents/26280_1671_1415864.PDF",
+       "as_of": "2024-08-01"
+      }
+     }
+    },
+    {
      "name": "Texas DIR contracts",
      "facts": {
       "bought": {
@@ -1171,6 +1215,17 @@
        "proof": "Named on the Tarrant County list of participating entities as \"Brazoria County\"",
        "url": "https://www.tarrantcountytx.gov/content/dam/main/purchasing/Cooperative_Purchasing/ParticipatingEntities.pdf",
        "as_of": "2026-11"
+      }
+     }
+    },
+    {
+     "name": "Region 6 EPIC6",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the member list EPIC6, Educational Purchasing Interlocal Cooperative publishes. The list has no date",
+       "url": "https://www.esc6.net/current-members",
+       "as_of": null
       }
      }
     },
@@ -1661,6 +1716,28 @@
      }
     },
     {
+     "name": "Central Texas Purchasing Alliance",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the member list Central Texas Purchasing Alliance (CTPA) publishes. The list has no date",
+       "url": "https://docs.google.com/spreadsheets/d/1DkDiolsfcEdhHcMs62Lop8twp8CPb4GUBf_sETiJpzA/edit?usp=sharing",
+       "as_of": null
+      }
+     }
+    },
+    {
+     "name": "Region 6 EPIC6",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the member list EPIC6, Educational Purchasing Interlocal Cooperative publishes. The list has no date",
+       "url": "https://www.esc6.net/current-members",
+       "as_of": null
+      }
+     }
+    },
+    {
      "name": "Texas DIR contracts",
      "facts": {
       "bought": {
@@ -1858,6 +1935,17 @@
        "proof": "Named on the Tarrant County list of participating entities as \"City of Pasadena\"",
        "url": "https://www.tarrantcountytx.gov/content/dam/main/purchasing/Cooperative_Purchasing/ParticipatingEntities.pdf",
        "as_of": "2026-11"
+      }
+     }
+    },
+    {
+     "name": "Region 6 EPIC6",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the member list EPIC6, Educational Purchasing Interlocal Cooperative publishes. The list has no date",
+       "url": "https://www.esc6.net/current-members",
+       "as_of": null
       }
      }
     },
@@ -2292,6 +2380,28 @@
        "proof": "Named on the E&I member directory",
        "url": "https://www.eandi.org/member-center/member-locator/",
        "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "Central Texas Purchasing Alliance",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the member list Central Texas Purchasing Alliance (CTPA) publishes. The list has no date",
+       "url": "https://docs.google.com/spreadsheets/d/1DkDiolsfcEdhHcMs62Lop8twp8CPb4GUBf_sETiJpzA/edit?usp=sharing",
+       "as_of": null
+      }
+     }
+    },
+    {
+     "name": "Region 6 EPIC6",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the member list EPIC6, Educational Purchasing Interlocal Cooperative publishes, as \"Cypress-Fairbanks ISD\". The list has no date",
+       "url": "https://www.esc6.net/current-members",
+       "as_of": null
       }
      }
     },
@@ -2863,6 +2973,28 @@
        "as_of": "2026-09"
       }
      }
+    },
+    {
+     "name": "Region 6 EPIC6",
+     "facts": {
+      "listed": {
+       "status": "lead",
+       "proof": "Named on the member list EPIC6, Educational Purchasing Interlocal Cooperative publishes. The list has no date",
+       "url": "https://www.esc6.net/current-members",
+       "as_of": null
+      }
+     }
+    },
+    {
+     "name": "Texas Coalition for Affordable Power (TCAP)",
+     "facts": {
+      "listed": {
+       "status": "lead",
+       "proof": "Named on the member list Texas Coalition for Affordable Power (TCAP) publishes",
+       "url": "https://interchange.puc.texas.gov/Documents/26280_1671_1415864.PDF",
+       "as_of": "2024-08-01"
+      }
+     }
     }
    ],
    "contracts": {
@@ -3046,6 +3178,17 @@
        "proof": "Named on the Choice Partners member table",
        "url": "https://www.choicepartners.org/view-members/",
        "as_of": "2026-11-14"
+      }
+     }
+    },
+    {
+     "name": "Central Texas Purchasing Alliance",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the member list Central Texas Purchasing Alliance (CTPA) publishes. The list has no date",
+       "url": "https://docs.google.com/spreadsheets/d/1DkDiolsfcEdhHcMs62Lop8twp8CPb4GUBf_sETiJpzA/edit?usp=sharing",
+       "as_of": null
       }
      }
     },
@@ -3451,6 +3594,28 @@
        "proof": "Named on the E&I member directory",
        "url": "https://www.eandi.org/member-center/member-locator/",
        "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "Central Texas Purchasing Alliance",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the member list Central Texas Purchasing Alliance (CTPA) publishes. The list has no date",
+       "url": "https://docs.google.com/spreadsheets/d/1DkDiolsfcEdhHcMs62Lop8twp8CPb4GUBf_sETiJpzA/edit?usp=sharing",
+       "as_of": null
+      }
+     }
+    },
+    {
+     "name": "Region 6 EPIC6",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the member list EPIC6, Educational Purchasing Interlocal Cooperative publishes. The list has no date",
+       "url": "https://www.esc6.net/current-members",
+       "as_of": null
       }
      }
     },
@@ -3886,6 +4051,28 @@
      }
     },
     {
+     "name": "Central Texas Purchasing Alliance",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the member list Central Texas Purchasing Alliance (CTPA) publishes. The list has no date",
+       "url": "https://docs.google.com/spreadsheets/d/1DkDiolsfcEdhHcMs62Lop8twp8CPb4GUBf_sETiJpzA/edit?usp=sharing",
+       "as_of": null
+      }
+     }
+    },
+    {
+     "name": "Region 6 EPIC6",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the member list EPIC6, Educational Purchasing Interlocal Cooperative publishes. The list has no date",
+       "url": "https://www.esc6.net/current-members",
+       "as_of": null
+      }
+     }
+    },
+    {
      "name": "Texas DIR contracts",
      "facts": {
       "bought": {
@@ -4089,6 +4276,17 @@
        "proof": "Named on the E&I member directory",
        "url": "https://www.eandi.org/member-center/member-locator/",
        "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "Region 6 EPIC6",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the member list EPIC6, Educational Purchasing Interlocal Cooperative publishes. The list has no date",
+       "url": "https://www.esc6.net/current-members",
+       "as_of": null
       }
      }
     },
@@ -4800,6 +4998,28 @@
      }
     },
     {
+     "name": "Central Texas Purchasing Alliance",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the member list Central Texas Purchasing Alliance (CTPA) publishes. The list has no date",
+       "url": "https://docs.google.com/spreadsheets/d/1DkDiolsfcEdhHcMs62Lop8twp8CPb4GUBf_sETiJpzA/edit?usp=sharing",
+       "as_of": null
+      }
+     }
+    },
+    {
+     "name": "Region 6 EPIC6",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the member list EPIC6, Educational Purchasing Interlocal Cooperative publishes. The list has no date",
+       "url": "https://www.esc6.net/current-members",
+       "as_of": null
+      }
+     }
+    },
+    {
      "name": "Texas DIR contracts",
      "facts": {
       "bought": {
@@ -5045,6 +5265,17 @@
      }
     },
     {
+     "name": "Region 6 EPIC6",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the member list EPIC6, Educational Purchasing Interlocal Cooperative publishes. The list has no date",
+       "url": "https://www.esc6.net/current-members",
+       "as_of": null
+      }
+     }
+    },
+    {
      "name": "Texas DIR contracts",
      "facts": {
       "bought": {
@@ -5208,6 +5439,28 @@
        "proof": "Named on the Tarrant County list of participating entities as \"Clear Creek ISD\"",
        "url": "https://www.tarrantcountytx.gov/content/dam/main/purchasing/Cooperative_Purchasing/ParticipatingEntities.pdf",
        "as_of": "2026-11"
+      }
+     }
+    },
+    {
+     "name": "Central Texas Purchasing Alliance",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the member list Central Texas Purchasing Alliance (CTPA) publishes. The list has no date",
+       "url": "https://docs.google.com/spreadsheets/d/1DkDiolsfcEdhHcMs62Lop8twp8CPb4GUBf_sETiJpzA/edit?usp=sharing",
+       "as_of": null
+      }
+     }
+    },
+    {
+     "name": "Region 6 EPIC6",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the member list EPIC6, Educational Purchasing Interlocal Cooperative publishes. The list has no date",
+       "url": "https://www.esc6.net/current-members",
+       "as_of": null
       }
      }
     },
@@ -5612,6 +5865,28 @@
        "proof": "Named on the 1GPA member list, an old copy",
        "url": "https://1gpa.org/about-us/faq/",
        "as_of": "2023-08-28"
+      }
+     }
+    },
+    {
+     "name": "Central Texas Purchasing Alliance",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the member list Central Texas Purchasing Alliance (CTPA) publishes. The list has no date",
+       "url": "https://docs.google.com/spreadsheets/d/1DkDiolsfcEdhHcMs62Lop8twp8CPb4GUBf_sETiJpzA/edit?usp=sharing",
+       "as_of": null
+      }
+     }
+    },
+    {
+     "name": "Region 6 EPIC6",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the member list EPIC6, Educational Purchasing Interlocal Cooperative publishes. The list has no date",
+       "url": "https://www.esc6.net/current-members",
+       "as_of": null
       }
      }
     },
@@ -6199,6 +6474,17 @@
      }
     },
     {
+     "name": "Region 6 EPIC6",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the member list EPIC6, Educational Purchasing Interlocal Cooperative publishes. The list has no date",
+       "url": "https://www.esc6.net/current-members",
+       "as_of": null
+      }
+     }
+    },
+    {
      "name": "Texas DIR contracts",
      "facts": {
       "bought": {
@@ -6383,6 +6669,39 @@
        "proof": "Named on the E&I member directory",
        "url": "https://www.eandi.org/member-center/member-locator/",
        "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "Central Texas Purchasing Alliance",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the member list Central Texas Purchasing Alliance (CTPA) publishes. The list has no date",
+       "url": "https://docs.google.com/spreadsheets/d/1DkDiolsfcEdhHcMs62Lop8twp8CPb4GUBf_sETiJpzA/edit?usp=sharing",
+       "as_of": null
+      }
+     }
+    },
+    {
+     "name": "Region 6 EPIC6",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the member list EPIC6, Educational Purchasing Interlocal Cooperative publishes. The list has no date",
+       "url": "https://www.esc6.net/current-members",
+       "as_of": null
+      }
+     }
+    },
+    {
+     "name": "ESC Region 7 Purchasing Cooperative",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the member list ESC Region 7 Purchasing Cooperative publishes, as \"Texas City ISD*\"",
+       "url": "https://purchasing.esc7.net/pages/3",
+       "as_of": "2026-10-07"
       }
      }
     },
@@ -6732,6 +7051,17 @@
        "proof": "Named on the Tarrant County list of participating entities as \"Harris Health System\"",
        "url": "https://www.tarrantcountytx.gov/content/dam/main/purchasing/Cooperative_Purchasing/ParticipatingEntities.pdf",
        "as_of": "2026-11"
+      }
+     }
+    },
+    {
+     "name": "Region 6 EPIC6",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the member list EPIC6, Educational Purchasing Interlocal Cooperative publishes. The list has no date",
+       "url": "https://www.esc6.net/current-members",
+       "as_of": null
       }
      }
     },
@@ -7290,6 +7620,39 @@
        "proof": "Suppliers reported $1,568,865 of sales to it, September 2025 to September 2026",
        "url": "https://data.texas.gov/resource/a743-wj72.json",
        "as_of": "2026-09"
+      }
+     }
+    },
+    {
+     "name": "City of Kirkland interlocal purchasing agreements",
+     "facts": {
+      "agreed": {
+       "status": "yes",
+       "proof": "Named on a published list of two-way agreements: City of Kirkland interlocal purchasing agreements. The list has no date",
+       "url": "https://www.kirklandwa.gov/Government/Departments/Finance-and-Administration/City-Clerk/Interlocal-Agreements",
+       "as_of": null
+      }
+     }
+    },
+    {
+     "name": "Kitsap County purchasing agreements",
+     "facts": {
+      "agreed": {
+       "status": "yes",
+       "proof": "Named on a published list of two-way agreements: Kitsap County purchasing agreements",
+       "url": "https://kitsap.gov/das/Pages/Purchasing-Agreements.aspx",
+       "as_of": "2023-09-06"
+      }
+     }
+    },
+    {
+     "name": "City of Seattle interlocal purchasing agreements",
+     "facts": {
+      "agreed": {
+       "status": "lead",
+       "proof": "Named on a published list of two-way agreements: City of Seattle interlocal purchasing agreements. The list is from 2011, so check that it still holds",
+       "url": "https://www.seattle.gov/documents/departments/fas/purchasingandcontracting/purchasing/interlocal.pdf",
+       "as_of": "2011-05-25"
       }
      }
     }

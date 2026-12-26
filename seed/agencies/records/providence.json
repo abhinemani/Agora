@@ -84,6 +84,17 @@
        "as_of": "2026-11-14"
       }
      }
+    },
+    {
+     "name": "CPV Cooperative Purchasing Venture",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the member list Cooperative Purchasing Venture (CPV) publishes. The list has no date",
+       "url": "https://mn.gov/admin-stat/osp/download/cpvusers.csv",
+       "as_of": null
+      }
+     }
     }
    ],
    "contracts": {
@@ -258,6 +269,17 @@
        "proof": "Named on the HGACBuy member list",
        "url": "https://www.hgacbuy.org",
        "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "Massachusetts Higher Education Consortium (MHEC)",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the member list Massachusetts Higher Education Consortium (MHEC) publishes, as \"Fall River, City of\". The list has no date",
+       "url": "https://private.mhec.net/ListMembersConsortium.aspx",
+       "as_of": null
       }
      }
     }
@@ -538,6 +560,17 @@
        "proof": "Named on the Sourcewell participating agency list, member 112733",
        "url": "https://www.sourcewell-mn.gov/become-member/search",
        "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "CPV Cooperative Purchasing Venture",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the member list Cooperative Purchasing Venture (CPV) publishes. The list has no date",
+       "url": "https://mn.gov/admin-stat/osp/download/cpvusers.csv",
+       "as_of": null
       }
      }
     }

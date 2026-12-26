@@ -117,6 +117,17 @@
        "as_of": "2026-09"
       }
      }
+    },
+    {
+     "name": "West Texas Food Service Cooperative",
+     "facts": {
+      "listed": {
+       "status": "lead",
+       "proof": "On a list of contacts or possible members of West Texas Food Service Cooperative",
+       "url": "https://meetings.boardbook.org/Documents/DownloadPDF/8f173a74-aaa8-4c5f-a161-7c8097d6cef6?org=864",
+       "as_of": "2024-04-23"
+      }
+     }
     }
    ],
    "contracts": {
@@ -272,6 +283,17 @@
        "proof": "Suppliers reported $992,467 of sales to it, September 2025 to September 2026",
        "url": "https://data.texas.gov/resource/a743-wj72.json",
        "as_of": "2026-09"
+      }
+     }
+    },
+    {
+     "name": "Texas Coalition for Affordable Power (TCAP)",
+     "facts": {
+      "listed": {
+       "status": "lead",
+       "proof": "Named on the member list Texas Coalition for Affordable Power (TCAP) publishes",
+       "url": "https://interchange.puc.texas.gov/Documents/26280_1671_1415864.PDF",
+       "as_of": "2024-08-01"
       }
      }
     }

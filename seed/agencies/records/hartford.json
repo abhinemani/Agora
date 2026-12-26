@@ -145,6 +145,17 @@
        "as_of": "2026-11-13"
       }
      }
+    },
+    {
+     "name": "Capitol Region Purchasing Council (CRPC)",
+     "facts": {
+      "listed": {
+       "status": "lead",
+       "proof": "Named on the member list Capitol Region Purchasing Council (CRPC) publishes. The list is from 2022, so check that it still holds",
+       "url": "https://crcogct.gov/wp-content/uploads/2023/03/FINAL_22-23-Membership-List_website_withCRCOG.pdf",
+       "as_of": "2022"
+      }
+     }
     }
    ],
    "contracts": {
@@ -242,6 +253,17 @@
        "proof": "Named on the HGACBuy member list",
        "url": "https://www.hgacbuy.org",
        "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "Capitol Region Purchasing Council (CRPC)",
+     "facts": {
+      "listed": {
+       "status": "lead",
+       "proof": "Named on the member list Capitol Region Purchasing Council (CRPC) publishes. The list is from 2022, so check that it still holds",
+       "url": "https://crcogct.gov/wp-content/uploads/2023/03/FINAL_22-23-Membership-List_website_withCRCOG.pdf",
+       "as_of": "2022"
       }
      }
     }

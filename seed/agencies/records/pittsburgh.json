@@ -122,6 +122,17 @@
        "as_of": "2026-11-13"
       }
      }
+    },
+    {
+     "name": "COSTARS sodium chloride (road salt) contract, 2025-2026 season",
+     "facts": {
+      "bought": {
+       "status": "lead",
+       "proof": "Named as a buyer or participant in a bid of COSTARS sodium chloride (road salt) contract, 2025-2026 season. That isn't membership, and no order was checked",
+       "url": "https://www.pa.gov/content/dam/copapwp-pagov/en/dgs/documents/documents/costars/2025-2026%20sodium%20chloride%20(road%20salt)%20season%20contract.pdf",
+       "as_of": "2025-09-16"
+      }
+     }
     }
    ],
    "contracts": {
@@ -412,6 +423,17 @@
        "as_of": "2026-11-13"
       }
      }
+    },
+    {
+     "name": "COSTARS sodium chloride (road salt) contract, 2025-2026 season",
+     "facts": {
+      "bought": {
+       "status": "lead",
+       "proof": "Named as a buyer or participant in a bid of COSTARS sodium chloride (road salt) contract, 2025-2026 season. That isn't membership, and no order was checked",
+       "url": "https://www.pa.gov/content/dam/copapwp-pagov/en/dgs/documents/documents/costars/2025-2026%20sodium%20chloride%20(road%20salt)%20season%20contract.pdf",
+       "as_of": "2025-09-16"
+      }
+     }
     }
    ],
    "contracts": {
@@ -546,6 +568,17 @@
    "disagreements": [],
    "coops": [
     {
+     "name": "Washington DES Cooperative contracts (users outside Washington)",
+     "facts": {
+      "agreed": {
+       "status": "yes",
+       "proof": "Named on the list of signed agreements for Washington DES Cooperative contracts (users outside Washington), as \"ALLEGHENY COUNTY AIRPORT AUTHORITY\"",
+       "url": "https://apps.des.wa.gov/DESContracts/Home/CooperativeCUA",
+       "as_of": "2026"
+      }
+     }
+    },
+    {
      "name": "Sourcewell",
      "facts": {
       "listed": {
@@ -564,6 +597,17 @@
        "proof": "Named on the COSTARS member list, member 1357",
        "url": "https://www.dgs.pa.gov/COSTARS",
        "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "COSTARS sodium chloride (road salt) contract, 2025-2026 season",
+     "facts": {
+      "bought": {
+       "status": "lead",
+       "proof": "Named as a buyer or participant in a bid of COSTARS sodium chloride (road salt) contract, 2025-2026 season. That isn't membership, and no order was checked",
+       "url": "https://www.pa.gov/content/dam/copapwp-pagov/en/dgs/documents/documents/costars/2025-2026%20sodium%20chloride%20(road%20salt)%20season%20contract.pdf",
+       "as_of": "2025-09-16"
       }
      }
     }

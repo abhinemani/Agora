@@ -52,6 +52,45 @@
    "disagreements": [],
    "coops": [
     {
+     "name": "Miami-Dade County User Access Program",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Miami-Dade County User Access Program member list as \"Baltimore County, MD\"",
+       "url": "https://www.miamidade.gov/resources/strategic-procurement/documents/uap-members-list.pdf",
+       "as_of": "2026-05-14"
+      },
+      "agreed": {
+       "status": "yes",
+       "proof": "Named on the list of signed agreements for Miami-Dade County User Access Program (UAP), as \"Baltimore County, MD\"",
+       "url": "https://www.miamidade.gov/resources/strategic-procurement/documents/uap-members-list.pdf",
+       "as_of": "2026-05-14"
+      }
+     }
+    },
+    {
+     "name": "Texas DIR contracts",
+     "facts": {
+      "agreed": {
+       "status": "yes",
+       "proof": "Named on the list of signed agreements for Texas DIR Cooperative Contracts, out-of-state buyers. The list has no date",
+       "url": "https://dir.texas.gov/it-solutions-and-services/organization-outside-texas/icc",
+       "as_of": null
+      }
+     }
+    },
+    {
+     "name": "NASPO ValuePoint",
+     "facts": {
+      "agreed": {
+       "status": "yes",
+       "proof": "Named on the list of signed agreements for NASPO ValuePoint. The list has no date",
+       "url": "https://www.naspovaluepoint.org/?p=1355",
+       "as_of": null
+      }
+     }
+    },
+    {
      "name": "Sourcewell",
      "facts": {
       "listed": {
@@ -63,13 +102,35 @@
      }
     },
     {
-     "name": "Miami-Dade County User Access Program",
+     "name": "CPV Cooperative Purchasing Venture",
      "facts": {
       "listed": {
        "status": "yes",
-       "proof": "Named on the Miami-Dade County User Access Program member list as \"Baltimore County, MD\"",
-       "url": "https://www.miamidade.gov/resources/strategic-procurement/documents/uap-members-list.pdf",
-       "as_of": "2026-05-14"
+       "proof": "Named on the member list Cooperative Purchasing Venture (CPV) publishes, as \"County of Baltimore\". The list has no date",
+       "url": "https://mn.gov/admin-stat/osp/download/cpvusers.csv",
+       "as_of": null
+      }
+     }
+    },
+    {
+     "name": "Baltimore Regional Cooperative Purchasing Committee (BRCPC)",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the member list Baltimore Regional Cooperative Purchasing Committee (BRCPC) publishes",
+       "url": "https://baltometro.org/?p=570",
+       "as_of": "2025-07-09"
+      }
+     }
+    },
+    {
+     "name": "Mid-Atlantic Purchasing Team (MAPT)",
+     "facts": {
+      "listed": {
+       "status": "lead",
+       "proof": "Named in a shared-use clause of Mid-Atlantic Purchasing Team (MAPT). Use isn't shown. The list is from 2019, so check that it still holds",
+       "url": "https://ocp.dc.gov/sites/default/files/dc/sites/ocp/publication/attachments/MAPT_Cooperative_Rider_Clause.pdf",
+       "as_of": "2019-01-01"
       }
      }
     }
@@ -242,6 +303,28 @@
    "disagreements": [],
    "coops": [
     {
+     "name": "Texas DIR contracts",
+     "facts": {
+      "agreed": {
+       "status": "yes",
+       "proof": "Named on the list of signed agreements for Texas DIR Cooperative Contracts, out-of-state buyers. The list has no date",
+       "url": "https://dir.texas.gov/it-solutions-and-services/organization-outside-texas/icc",
+       "as_of": null
+      }
+     }
+    },
+    {
+     "name": "NASPO ValuePoint",
+     "facts": {
+      "agreed": {
+       "status": "yes",
+       "proof": "Named on the list of signed agreements for NASPO ValuePoint, as \"ANNE ARUNDEL COUNTY\". The list has no date",
+       "url": "https://www.naspovaluepoint.org/?p=1355",
+       "as_of": null
+      }
+     }
+    },
+    {
      "name": "Sourcewell",
      "facts": {
       "listed": {
@@ -260,6 +343,39 @@
        "proof": "Named on the BuyBoard National member list",
        "url": "https://app.buyboard.com/Reports/CurrentCustomers_National.pdf",
        "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "CPV Cooperative Purchasing Venture",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the member list Cooperative Purchasing Venture (CPV) publishes, as \"Anne Arundel County Government\". The list has no date",
+       "url": "https://mn.gov/admin-stat/osp/download/cpvusers.csv",
+       "as_of": null
+      }
+     }
+    },
+    {
+     "name": "Baltimore Regional Cooperative Purchasing Committee (BRCPC)",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the member list Baltimore Regional Cooperative Purchasing Committee (BRCPC) publishes",
+       "url": "https://baltometro.org/?p=570",
+       "as_of": "2025-07-09"
+      }
+     }
+    },
+    {
+     "name": "Mid-Atlantic Purchasing Team (MAPT)",
+     "facts": {
+      "listed": {
+       "status": "lead",
+       "proof": "Named in a shared-use clause of Mid-Atlantic Purchasing Team (MAPT). Use isn't shown. The list is from 2019, so check that it still holds",
+       "url": "https://ocp.dc.gov/sites/default/files/dc/sites/ocp/publication/attachments/MAPT_Cooperative_Rider_Clause.pdf",
+       "as_of": "2019-01-01"
       }
      }
     }
@@ -412,6 +528,28 @@
        "as_of": "2026-12-26"
       }
      }
+    },
+    {
+     "name": "Baltimore Regional Cooperative Purchasing Committee (BRCPC)",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the member list Baltimore Regional Cooperative Purchasing Committee (BRCPC) publishes",
+       "url": "https://baltometro.org/?p=570",
+       "as_of": "2025-07-09"
+      }
+     }
+    },
+    {
+     "name": "Mid-Atlantic Purchasing Team (MAPT)",
+     "facts": {
+      "listed": {
+       "status": "lead",
+       "proof": "Named in a shared-use clause of Mid-Atlantic Purchasing Team (MAPT). Use isn't shown. The list is from 2019, so check that it still holds",
+       "url": "https://ocp.dc.gov/sites/default/files/dc/sites/ocp/publication/attachments/MAPT_Cooperative_Rider_Clause.pdf",
+       "as_of": "2019-01-01"
+      }
+     }
     }
    ],
    "contracts": {
@@ -544,6 +682,34 @@
    "disagreements": [],
    "coops": [
     {
+     "name": "Miami-Dade County User Access Program",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Miami-Dade County User Access Program member list as \"Howard County, MD\"",
+       "url": "https://www.miamidade.gov/resources/strategic-procurement/documents/uap-members-list.pdf",
+       "as_of": "2026-05-14"
+      },
+      "agreed": {
+       "status": "yes",
+       "proof": "Named on the list of signed agreements for Miami-Dade County User Access Program (UAP), as \"Howard County, MD\"",
+       "url": "https://www.miamidade.gov/resources/strategic-procurement/documents/uap-members-list.pdf",
+       "as_of": "2026-05-14"
+      }
+     }
+    },
+    {
+     "name": "Texas DIR contracts",
+     "facts": {
+      "agreed": {
+       "status": "yes",
+       "proof": "Named on the list of signed agreements for Texas DIR Cooperative Contracts, out-of-state buyers. The list has no date",
+       "url": "https://dir.texas.gov/it-solutions-and-services/organization-outside-texas/icc",
+       "as_of": null
+      }
+     }
+    },
+    {
      "name": "Sourcewell",
      "facts": {
       "listed": {
@@ -555,13 +721,24 @@
      }
     },
     {
-     "name": "Miami-Dade County User Access Program",
+     "name": "Baltimore Regional Cooperative Purchasing Committee (BRCPC)",
      "facts": {
       "listed": {
        "status": "yes",
-       "proof": "Named on the Miami-Dade County User Access Program member list as \"Howard County, MD\"",
-       "url": "https://www.miamidade.gov/resources/strategic-procurement/documents/uap-members-list.pdf",
-       "as_of": "2026-05-14"
+       "proof": "Named on the member list Baltimore Regional Cooperative Purchasing Committee (BRCPC) publishes",
+       "url": "https://baltometro.org/?p=570",
+       "as_of": "2025-07-09"
+      }
+     }
+    },
+    {
+     "name": "Mid-Atlantic Purchasing Team (MAPT)",
+     "facts": {
+      "listed": {
+       "status": "lead",
+       "proof": "Named in a shared-use clause of Mid-Atlantic Purchasing Team (MAPT). Use isn't shown. The list is from 2019, so check that it still holds",
+       "url": "https://ocp.dc.gov/sites/default/files/dc/sites/ocp/publication/attachments/MAPT_Cooperative_Rider_Clause.pdf",
+       "as_of": "2019-01-01"
       }
      }
     }
@@ -705,6 +882,39 @@
        "proof": "Named on the E&I member directory",
        "url": "https://www.eandi.org/member-center/member-locator/",
        "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "Baltimore Regional Cooperative Purchasing Committee (BRCPC)",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the member list Baltimore Regional Cooperative Purchasing Committee (BRCPC) publishes",
+       "url": "https://baltometro.org/?p=570",
+       "as_of": "2025-07-09"
+      }
+     }
+    },
+    {
+     "name": "Maryland Education Enterprise Consortium (MEEC)",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the member list Maryland Education Enterprise Consortium (MEEC) publishes. The list has no date",
+       "url": "https://www.meec-edu.org/membership/current-members/",
+       "as_of": null
+      }
+     }
+    },
+    {
+     "name": "Mid-Atlantic Purchasing Team (MAPT)",
+     "facts": {
+      "listed": {
+       "status": "lead",
+       "proof": "Named in a shared-use clause of Mid-Atlantic Purchasing Team (MAPT). Use isn't shown. The list is from 2019, so check that it still holds",
+       "url": "https://ocp.dc.gov/sites/default/files/dc/sites/ocp/publication/attachments/MAPT_Cooperative_Rider_Clause.pdf",
+       "as_of": "2019-01-01"
       }
      }
     }

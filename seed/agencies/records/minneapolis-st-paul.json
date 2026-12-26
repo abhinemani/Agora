@@ -51,6 +51,17 @@
    "disagreements": [],
    "coops": [
     {
+     "name": "NASPO ValuePoint",
+     "facts": {
+      "agreed": {
+       "status": "yes",
+       "proof": "Named on the list of signed agreements for NASPO ValuePoint. The list has no date",
+       "url": "https://www.naspovaluepoint.org/?p=1355",
+       "as_of": null
+      }
+     }
+    },
+    {
      "name": "Sourcewell",
      "facts": {
       "listed": {
@@ -58,6 +69,39 @@
        "proof": "Named on the Sourcewell participating agency list, member 18633",
        "url": "https://www.sourcewell-mn.gov/become-member/search",
        "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "CPV Cooperative Purchasing Venture",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the member list Cooperative Purchasing Venture (CPV) publishes, as \"County of Hennepin\". The list has no date",
+       "url": "https://mn.gov/admin-stat/osp/download/cpvusers.csv",
+       "as_of": null
+      }
+     }
+    },
+    {
+     "name": "Cooperative Purchasing Connection (CPC)",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the member list Cooperative Purchasing Connection (CPC) publishes",
+       "url": "https://purchasingconnection.org/wp-content/uploads/2026/08/CPC-Participating-Agencies-for-Web-Posting-2026-08.pdf",
+       "as_of": "2026-08"
+      }
+     }
+    },
+    {
+     "name": "Metro Counties Cooperative Purchasing Group (MCCPG)",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the member list Metro Counties Cooperative Purchasing Group (MCCPG) publishes. The list has no date",
+       "url": "https://dakotacountymn.gov/businesses/doing-business/purchasing/cooperative-purchasing",
+       "as_of": null
       }
      }
     }
@@ -234,6 +278,17 @@
        "as_of": "2026-11-13"
       }
      }
+    },
+    {
+     "name": "CPV Cooperative Purchasing Venture",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the member list Cooperative Purchasing Venture (CPV) publishes. The list has no date",
+       "url": "https://mn.gov/admin-stat/osp/download/cpvusers.csv",
+       "as_of": null
+      }
+     }
     }
    ],
    "contracts": {
@@ -395,6 +450,28 @@
        "as_of": "2026-11-13"
       }
      }
+    },
+    {
+     "name": "CPV Cooperative Purchasing Venture",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the member list Cooperative Purchasing Venture (CPV) publishes. The list has no date",
+       "url": "https://mn.gov/admin-stat/osp/download/cpvusers.csv",
+       "as_of": null
+      }
+     }
+    },
+    {
+     "name": "Cooperative Purchasing Connection (CPC)",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the member list Cooperative Purchasing Connection (CPC) publishes, as \"City of St. Paul\"",
+       "url": "https://purchasingconnection.org/wp-content/uploads/2026/08/CPC-Participating-Agencies-for-Web-Posting-2026-08.pdf",
+       "as_of": "2026-08"
+      }
+     }
     }
    ],
    "contracts": {
@@ -482,6 +559,17 @@
    "disagreements": [],
    "coops": [
     {
+     "name": "Texas DIR contracts",
+     "facts": {
+      "agreed": {
+       "status": "yes",
+       "proof": "Named on the list of signed agreements for Texas DIR Cooperative Contracts, out-of-state buyers. The list has no date",
+       "url": "https://dir.texas.gov/it-solutions-and-services/organization-outside-texas/icc",
+       "as_of": null
+      }
+     }
+    },
+    {
      "name": "Sourcewell",
      "facts": {
       "listed": {
@@ -522,6 +610,17 @@
        "proof": "Named on the E&I member directory",
        "url": "https://www.eandi.org/member-center/member-locator/",
        "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "CPV Cooperative Purchasing Venture",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the member list Cooperative Purchasing Venture (CPV) publishes, as \"Independent School District #1\". The list has no date",
+       "url": "https://mn.gov/admin-stat/osp/download/cpvusers.csv",
+       "as_of": null
       }
      }
     }
@@ -716,6 +815,17 @@
    "disagreements": [],
    "coops": [
     {
+     "name": "Texas DIR contracts",
+     "facts": {
+      "agreed": {
+       "status": "yes",
+       "proof": "Named on the list of signed agreements for Texas DIR Cooperative Contracts, out-of-state buyers. The list has no date",
+       "url": "https://dir.texas.gov/it-solutions-and-services/organization-outside-texas/icc",
+       "as_of": null
+      }
+     }
+    },
+    {
      "name": "Sourcewell",
      "facts": {
       "listed": {
@@ -734,6 +844,17 @@
        "proof": "Named on the TXShare list of participating organizations as \"Metropolitan Council of Minnesota\"",
        "url": "https://www.txshare.org/participating-organizations",
        "as_of": "2026-12-26"
+      }
+     }
+    },
+    {
+     "name": "CPV Cooperative Purchasing Venture",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the member list Cooperative Purchasing Venture (CPV) publishes. The list has no date",
+       "url": "https://mn.gov/admin-stat/osp/download/cpvusers.csv",
+       "as_of": null
       }
      }
     }

@@ -139,6 +139,28 @@
    "disagreements": [],
    "coops": [
     {
+     "name": "Texas DIR contracts",
+     "facts": {
+      "agreed": {
+       "status": "yes",
+       "proof": "Named on the list of signed agreements for Texas DIR Cooperative Contracts, out-of-state buyers. The list has no date",
+       "url": "https://dir.texas.gov/it-solutions-and-services/organization-outside-texas/icc",
+       "as_of": null
+      }
+     }
+    },
+    {
+     "name": "NASPO ValuePoint",
+     "facts": {
+      "agreed": {
+       "status": "yes",
+       "proof": "Named on the list of signed agreements for NASPO ValuePoint. The list has no date",
+       "url": "https://www.naspovaluepoint.org/?p=1355",
+       "as_of": null
+      }
+     }
+    },
+    {
      "name": "Sourcewell",
      "facts": {
       "listed": {
@@ -168,6 +190,28 @@
        "proof": "Named on the Choice Partners member table",
        "url": "https://www.choicepartners.org/view-members/",
        "as_of": "2026-11-14"
+      }
+     }
+    },
+    {
+     "name": "CPV Cooperative Purchasing Venture",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the member list Cooperative Purchasing Venture (CPV) publishes, as \"County of Miami-Dade\". The list has no date",
+       "url": "https://mn.gov/admin-stat/osp/download/cpvusers.csv",
+       "as_of": null
+      }
+     }
+    },
+    {
+     "name": "OMNIA Partners",
+     "facts": {
+      "listed": {
+       "status": "lead",
+       "proof": "Runs bids for OMNIA Partners, Public Sector, which doesn't make it a buying member, as \"Miami Dade County\". The list has no date",
+       "url": "https://www.omniapartners.com/resources/public-sector-resources/contracting-process",
+       "as_of": null
       }
      }
     }
@@ -293,6 +337,39 @@
    "disagreements": [],
    "coops": [
     {
+     "name": "Texas DIR contracts",
+     "facts": {
+      "agreed": {
+       "status": "yes",
+       "proof": "Named on the list of signed agreements for Texas DIR Cooperative Contracts, out-of-state buyers. The list has no date",
+       "url": "https://dir.texas.gov/it-solutions-and-services/organization-outside-texas/icc",
+       "as_of": null
+      }
+     }
+    },
+    {
+     "name": "NASPO ValuePoint",
+     "facts": {
+      "agreed": {
+       "status": "yes",
+       "proof": "Named on the list of signed agreements for NASPO ValuePoint. The list has no date",
+       "url": "https://www.naspovaluepoint.org/?p=1355",
+       "as_of": null
+      }
+     }
+    },
+    {
+     "name": "Washington DES Cooperative contracts (users outside Washington)",
+     "facts": {
+      "agreed": {
+       "status": "yes",
+       "proof": "Named on the list of signed agreements for Washington DES Cooperative contracts (users outside Washington), as \"BROWARD COUNTY\"",
+       "url": "https://apps.des.wa.gov/DESContracts/Home/CooperativeCUA",
+       "as_of": "2026"
+      }
+     }
+    },
+    {
      "name": "Sourcewell",
      "facts": {
       "listed": {
@@ -300,6 +377,17 @@
        "proof": "Named on the Sourcewell participating agency list, member 21260",
        "url": "https://www.sourcewell-mn.gov/become-member/search",
        "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "CPV Cooperative Purchasing Venture",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the member list Cooperative Purchasing Venture (CPV) publishes, as \"Broward County Board of County Commissioners\". The list has no date",
+       "url": "https://mn.gov/admin-stat/osp/download/cpvusers.csv",
+       "as_of": null
       }
      }
     },
@@ -550,6 +638,17 @@
        "as_of": "2026-11-13"
       }
      }
+    },
+    {
+     "name": "CPV Cooperative Purchasing Venture",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the member list Cooperative Purchasing Venture (CPV) publishes, as \"County of Palm Beach\". The list has no date",
+       "url": "https://mn.gov/admin-stat/osp/download/cpvusers.csv",
+       "as_of": null
+      }
+     }
     }
    ],
    "contracts": {
@@ -678,6 +777,34 @@
    "disagreements": [],
    "coops": [
     {
+     "name": "Miami-Dade County User Access Program",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Miami-Dade County User Access Program member list as \"City of Miami\"",
+       "url": "https://www.miamidade.gov/resources/strategic-procurement/documents/uap-members-list.pdf",
+       "as_of": "2026-05-14"
+      },
+      "agreed": {
+       "status": "yes",
+       "proof": "Named on the list of signed agreements for Miami-Dade County User Access Program (UAP)",
+       "url": "https://www.miamidade.gov/resources/strategic-procurement/documents/uap-members-list.pdf",
+       "as_of": "2026-05-14"
+      }
+     }
+    },
+    {
+     "name": "NASPO ValuePoint",
+     "facts": {
+      "agreed": {
+       "status": "yes",
+       "proof": "Named on the list of signed agreements for NASPO ValuePoint. The list has no date",
+       "url": "https://www.naspovaluepoint.org/?p=1355",
+       "as_of": null
+      }
+     }
+    },
+    {
      "name": "Sourcewell",
      "facts": {
       "listed": {
@@ -718,17 +845,6 @@
        "proof": "Named on the 1GPA member list, an old copy",
        "url": "https://1gpa.org/about-us/faq/",
        "as_of": "2023-08-28"
-      }
-     }
-    },
-    {
-     "name": "Miami-Dade County User Access Program",
-     "facts": {
-      "listed": {
-       "status": "yes",
-       "proof": "Named on the Miami-Dade County User Access Program member list as \"City of Miami\"",
-       "url": "https://www.miamidade.gov/resources/strategic-procurement/documents/uap-members-list.pdf",
-       "as_of": "2026-05-14"
       }
      }
     }
@@ -819,6 +935,23 @@
    "disagreements": [],
    "coops": [
     {
+     "name": "Miami-Dade County User Access Program",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Miami-Dade County User Access Program member list as \"Miami-Dade County Public Schools\"",
+       "url": "https://www.miamidade.gov/resources/strategic-procurement/documents/uap-members-list.pdf",
+       "as_of": "2026-05-14"
+      },
+      "agreed": {
+       "status": "yes",
+       "proof": "Named on the list of signed agreements for Miami-Dade County User Access Program (UAP)",
+       "url": "https://www.miamidade.gov/resources/strategic-procurement/documents/uap-members-list.pdf",
+       "as_of": "2026-05-14"
+      }
+     }
+    },
+    {
      "name": "Sourcewell",
      "facts": {
       "listed": {
@@ -848,17 +981,6 @@
        "proof": "Named on the E&I member directory",
        "url": "https://www.eandi.org/member-center/member-locator/",
        "as_of": "2026-11-13"
-      }
-     }
-    },
-    {
-     "name": "Miami-Dade County User Access Program",
-     "facts": {
-      "listed": {
-       "status": "yes",
-       "proof": "Named on the Miami-Dade County User Access Program member list as \"Miami-Dade County Public Schools\"",
-       "url": "https://www.miamidade.gov/resources/strategic-procurement/documents/uap-members-list.pdf",
-       "as_of": "2026-05-14"
       }
      }
     }
@@ -1019,6 +1141,23 @@
    "disagreements": [],
    "coops": [
     {
+     "name": "Miami-Dade County User Access Program",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Miami-Dade County User Access Program member list as \"Broward County Schools\"",
+       "url": "https://www.miamidade.gov/resources/strategic-procurement/documents/uap-members-list.pdf",
+       "as_of": "2026-05-14"
+      },
+      "agreed": {
+       "status": "yes",
+       "proof": "Named on the list of signed agreements for Miami-Dade County User Access Program (UAP)",
+       "url": "https://www.miamidade.gov/resources/strategic-procurement/documents/uap-members-list.pdf",
+       "as_of": "2026-05-14"
+      }
+     }
+    },
+    {
      "name": "Sourcewell",
      "facts": {
       "listed": {
@@ -1037,17 +1176,6 @@
        "proof": "Named on the E&I member directory",
        "url": "https://www.eandi.org/member-center/member-locator/",
        "as_of": "2026-11-13"
-      }
-     }
-    },
-    {
-     "name": "Miami-Dade County User Access Program",
-     "facts": {
-      "listed": {
-       "status": "yes",
-       "proof": "Named on the Miami-Dade County User Access Program member list as \"Broward County Schools\"",
-       "url": "https://www.miamidade.gov/resources/strategic-procurement/documents/uap-members-list.pdf",
-       "as_of": "2026-05-14"
       }
      }
     }
@@ -1211,6 +1339,23 @@
    "disagreements": [],
    "coops": [
     {
+     "name": "Miami-Dade County User Access Program",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Miami-Dade County User Access Program member list as \"City of Hialeah\"",
+       "url": "https://www.miamidade.gov/resources/strategic-procurement/documents/uap-members-list.pdf",
+       "as_of": "2026-05-14"
+      },
+      "agreed": {
+       "status": "yes",
+       "proof": "Named on the list of signed agreements for Miami-Dade County User Access Program (UAP)",
+       "url": "https://www.miamidade.gov/resources/strategic-procurement/documents/uap-members-list.pdf",
+       "as_of": "2026-05-14"
+      }
+     }
+    },
+    {
      "name": "Sourcewell",
      "facts": {
       "listed": {
@@ -1251,17 +1396,6 @@
        "proof": "On the group's own list of 56 agencies in good standing, based on taking part in 2024",
        "url": "https://www.nigpsefl.org/content.aspx?page_id=22&club_id=510383&module_id=567509",
        "as_of": "2024"
-      }
-     }
-    },
-    {
-     "name": "Miami-Dade County User Access Program",
-     "facts": {
-      "listed": {
-       "status": "yes",
-       "proof": "Named on the Miami-Dade County User Access Program member list as \"City of Hialeah\"",
-       "url": "https://www.miamidade.gov/resources/strategic-procurement/documents/uap-members-list.pdf",
-       "as_of": "2026-05-14"
       }
      }
     }
@@ -1465,6 +1599,23 @@
    "disagreements": [],
    "coops": [
     {
+     "name": "Miami-Dade County User Access Program",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Miami-Dade County User Access Program member list as \"City of Fort Lauderdale\"",
+       "url": "https://www.miamidade.gov/resources/strategic-procurement/documents/uap-members-list.pdf",
+       "as_of": "2026-05-14"
+      },
+      "agreed": {
+       "status": "yes",
+       "proof": "Named on the list of signed agreements for Miami-Dade County User Access Program (UAP)",
+       "url": "https://www.miamidade.gov/resources/strategic-procurement/documents/uap-members-list.pdf",
+       "as_of": "2026-05-14"
+      }
+     }
+    },
+    {
      "name": "Sourcewell",
      "facts": {
       "listed": {
@@ -1516,17 +1667,6 @@
        "proof": "On the group's own list of 56 agencies in good standing, based on taking part in 2024",
        "url": "https://www.nigpsefl.org/content.aspx?page_id=22&club_id=510383&module_id=567509",
        "as_of": "2024"
-      }
-     }
-    },
-    {
-     "name": "Miami-Dade County User Access Program",
-     "facts": {
-      "listed": {
-       "status": "yes",
-       "proof": "Named on the Miami-Dade County User Access Program member list as \"City of Fort Lauderdale\"",
-       "url": "https://www.miamidade.gov/resources/strategic-procurement/documents/uap-members-list.pdf",
-       "as_of": "2026-05-14"
       }
      }
     }
@@ -1983,6 +2123,34 @@
    "disagreements": [],
    "coops": [
     {
+     "name": "Miami-Dade County User Access Program",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Miami-Dade County User Access Program member list as \"City of Hollywood\"",
+       "url": "https://www.miamidade.gov/resources/strategic-procurement/documents/uap-members-list.pdf",
+       "as_of": "2026-05-14"
+      },
+      "agreed": {
+       "status": "yes",
+       "proof": "Named on the list of signed agreements for Miami-Dade County User Access Program (UAP)",
+       "url": "https://www.miamidade.gov/resources/strategic-procurement/documents/uap-members-list.pdf",
+       "as_of": "2026-05-14"
+      }
+     }
+    },
+    {
+     "name": "Texas DIR contracts",
+     "facts": {
+      "agreed": {
+       "status": "yes",
+       "proof": "Named on the list of signed agreements for Texas DIR Cooperative Contracts, out-of-state buyers. The list has no date",
+       "url": "https://dir.texas.gov/it-solutions-and-services/organization-outside-texas/icc",
+       "as_of": null
+      }
+     }
+    },
+    {
      "name": "Sourcewell",
      "facts": {
       "listed": {
@@ -2023,17 +2191,6 @@
        "proof": "On the group's own list of 56 agencies in good standing, based on taking part in 2024",
        "url": "https://www.nigpsefl.org/content.aspx?page_id=22&club_id=510383&module_id=567509",
        "as_of": "2024"
-      }
-     }
-    },
-    {
-     "name": "Miami-Dade County User Access Program",
-     "facts": {
-      "listed": {
-       "status": "yes",
-       "proof": "Named on the Miami-Dade County User Access Program member list as \"City of Hollywood\"",
-       "url": "https://www.miamidade.gov/resources/strategic-procurement/documents/uap-members-list.pdf",
-       "as_of": "2026-05-14"
       }
      }
     }
@@ -2143,6 +2300,45 @@
    "disagreements": [],
    "coops": [
     {
+     "name": "Miami-Dade County User Access Program",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Miami-Dade County User Access Program member list as \"City of Miramar\"",
+       "url": "https://www.miamidade.gov/resources/strategic-procurement/documents/uap-members-list.pdf",
+       "as_of": "2026-05-14"
+      },
+      "agreed": {
+       "status": "yes",
+       "proof": "Named on the list of signed agreements for Miami-Dade County User Access Program (UAP)",
+       "url": "https://www.miamidade.gov/resources/strategic-procurement/documents/uap-members-list.pdf",
+       "as_of": "2026-05-14"
+      }
+     }
+    },
+    {
+     "name": "Texas DIR contracts",
+     "facts": {
+      "agreed": {
+       "status": "yes",
+       "proof": "Named on the list of signed agreements for Texas DIR Cooperative Contracts, out-of-state buyers. The list has no date",
+       "url": "https://dir.texas.gov/it-solutions-and-services/organization-outside-texas/icc",
+       "as_of": null
+      }
+     }
+    },
+    {
+     "name": "NASPO ValuePoint",
+     "facts": {
+      "agreed": {
+       "status": "yes",
+       "proof": "Named on the list of signed agreements for NASPO ValuePoint. The list has no date",
+       "url": "https://www.naspovaluepoint.org/?p=1355",
+       "as_of": null
+      }
+     }
+    },
+    {
      "name": "Sourcewell",
      "facts": {
       "listed": {
@@ -2187,6 +2383,17 @@
      }
     },
     {
+     "name": "CPV Cooperative Purchasing Venture",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the member list Cooperative Purchasing Venture (CPV) publishes. The list has no date",
+       "url": "https://mn.gov/admin-stat/osp/download/cpvusers.csv",
+       "as_of": null
+      }
+     }
+    },
+    {
      "name": "Southeast Florida Governmental Purchasing Cooperative Group",
      "facts": {
       "listed": {
@@ -2194,17 +2401,6 @@
        "proof": "On the group's own list of 56 agencies in good standing, based on taking part in 2024",
        "url": "https://www.nigpsefl.org/content.aspx?page_id=22&club_id=510383&module_id=567509",
        "as_of": "2024"
-      }
-     }
-    },
-    {
-     "name": "Miami-Dade County User Access Program",
-     "facts": {
-      "listed": {
-       "status": "yes",
-       "proof": "Named on the Miami-Dade County User Access Program member list as \"City of Miramar\"",
-       "url": "https://www.miamidade.gov/resources/strategic-procurement/documents/uap-members-list.pdf",
-       "as_of": "2026-05-14"
       }
      }
     }
@@ -2348,6 +2544,23 @@
    "disagreements": [],
    "coops": [
     {
+     "name": "Miami-Dade County User Access Program",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Miami-Dade County User Access Program member list as \"City of Coral Springs\"",
+       "url": "https://www.miamidade.gov/resources/strategic-procurement/documents/uap-members-list.pdf",
+       "as_of": "2026-05-14"
+      },
+      "agreed": {
+       "status": "yes",
+       "proof": "Named on the list of signed agreements for Miami-Dade County User Access Program (UAP)",
+       "url": "https://www.miamidade.gov/resources/strategic-procurement/documents/uap-members-list.pdf",
+       "as_of": "2026-05-14"
+      }
+     }
+    },
+    {
      "name": "Sourcewell",
      "facts": {
       "listed": {
@@ -2388,17 +2601,6 @@
        "proof": "On the group's own list of 56 agencies in good standing, based on taking part in 2024",
        "url": "https://www.nigpsefl.org/content.aspx?page_id=22&club_id=510383&module_id=567509",
        "as_of": "2024"
-      }
-     }
-    },
-    {
-     "name": "Miami-Dade County User Access Program",
-     "facts": {
-      "listed": {
-       "status": "yes",
-       "proof": "Named on the Miami-Dade County User Access Program member list as \"City of Coral Springs\"",
-       "url": "https://www.miamidade.gov/resources/strategic-procurement/documents/uap-members-list.pdf",
-       "as_of": "2026-05-14"
       }
      }
     }
@@ -2491,6 +2693,23 @@
    "disagreements": [],
    "coops": [
     {
+     "name": "Miami-Dade County User Access Program",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Miami-Dade County User Access Program member list as \"City of West Palm Beach\"",
+       "url": "https://www.miamidade.gov/resources/strategic-procurement/documents/uap-members-list.pdf",
+       "as_of": "2026-05-14"
+      },
+      "agreed": {
+       "status": "yes",
+       "proof": "Named on the list of signed agreements for Miami-Dade County User Access Program (UAP)",
+       "url": "https://www.miamidade.gov/resources/strategic-procurement/documents/uap-members-list.pdf",
+       "as_of": "2026-05-14"
+      }
+     }
+    },
+    {
      "name": "Sourcewell",
      "facts": {
       "listed": {
@@ -2509,17 +2728,6 @@
        "proof": "Named on the HGACBuy member list",
        "url": "https://www.hgacbuy.org",
        "as_of": "2026-11-13"
-      }
-     }
-    },
-    {
-     "name": "Miami-Dade County User Access Program",
-     "facts": {
-      "listed": {
-       "status": "yes",
-       "proof": "Named on the Miami-Dade County User Access Program member list as \"City of West Palm Beach\"",
-       "url": "https://www.miamidade.gov/resources/strategic-procurement/documents/uap-members-list.pdf",
-       "as_of": "2026-05-14"
       }
      }
     }
@@ -2613,6 +2821,23 @@
    "disagreements": [],
    "coops": [
     {
+     "name": "Miami-Dade County User Access Program",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Miami-Dade County User Access Program member list as \"City of Miami Gardens\"",
+       "url": "https://www.miamidade.gov/resources/strategic-procurement/documents/uap-members-list.pdf",
+       "as_of": "2026-05-14"
+      },
+      "agreed": {
+       "status": "yes",
+       "proof": "Named on the list of signed agreements for Miami-Dade County User Access Program (UAP)",
+       "url": "https://www.miamidade.gov/resources/strategic-procurement/documents/uap-members-list.pdf",
+       "as_of": "2026-05-14"
+      }
+     }
+    },
+    {
      "name": "Sourcewell",
      "facts": {
       "listed": {
@@ -2642,17 +2867,6 @@
        "proof": "On the group's own list of 56 agencies in good standing, based on taking part in 2024",
        "url": "https://www.nigpsefl.org/content.aspx?page_id=22&club_id=510383&module_id=567509",
        "as_of": "2024"
-      }
-     }
-    },
-    {
-     "name": "Miami-Dade County User Access Program",
-     "facts": {
-      "listed": {
-       "status": "yes",
-       "proof": "Named on the Miami-Dade County User Access Program member list as \"City of Miami Gardens\"",
-       "url": "https://www.miamidade.gov/resources/strategic-procurement/documents/uap-members-list.pdf",
-       "as_of": "2026-05-14"
       }
      }
     }
@@ -2807,6 +3021,23 @@
    "disagreements": [],
    "coops": [
     {
+     "name": "Miami-Dade County User Access Program",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Miami-Dade County User Access Program member list as \"Town of Davie\"",
+       "url": "https://www.miamidade.gov/resources/strategic-procurement/documents/uap-members-list.pdf",
+       "as_of": "2026-05-14"
+      },
+      "agreed": {
+       "status": "yes",
+       "proof": "Named on the list of signed agreements for Miami-Dade County User Access Program (UAP)",
+       "url": "https://www.miamidade.gov/resources/strategic-procurement/documents/uap-members-list.pdf",
+       "as_of": "2026-05-14"
+      }
+     }
+    },
+    {
      "name": "Sourcewell",
      "facts": {
       "listed": {
@@ -2847,17 +3078,6 @@
        "proof": "On the group's own list of 56 agencies in good standing, based on taking part in 2024",
        "url": "https://www.nigpsefl.org/content.aspx?page_id=22&club_id=510383&module_id=567509",
        "as_of": "2024"
-      }
-     }
-    },
-    {
-     "name": "Miami-Dade County User Access Program",
-     "facts": {
-      "listed": {
-       "status": "yes",
-       "proof": "Named on the Miami-Dade County User Access Program member list as \"Town of Davie\"",
-       "url": "https://www.miamidade.gov/resources/strategic-procurement/documents/uap-members-list.pdf",
-       "as_of": "2026-05-14"
       }
      }
     }
@@ -3010,6 +3230,23 @@
    "disagreements": [],
    "coops": [
     {
+     "name": "Miami-Dade County User Access Program",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Miami-Dade County User Access Program member list as \"City of Boca Raton\"",
+       "url": "https://www.miamidade.gov/resources/strategic-procurement/documents/uap-members-list.pdf",
+       "as_of": "2026-05-14"
+      },
+      "agreed": {
+       "status": "yes",
+       "proof": "Named on the list of signed agreements for Miami-Dade County User Access Program (UAP)",
+       "url": "https://www.miamidade.gov/resources/strategic-procurement/documents/uap-members-list.pdf",
+       "as_of": "2026-05-14"
+      }
+     }
+    },
+    {
      "name": "Sourcewell",
      "facts": {
       "listed": {
@@ -3050,17 +3287,6 @@
        "proof": "On the group's own list of 56 agencies in good standing, based on taking part in 2024",
        "url": "https://www.nigpsefl.org/content.aspx?page_id=22&club_id=510383&module_id=567509",
        "as_of": "2024"
-      }
-     }
-    },
-    {
-     "name": "Miami-Dade County User Access Program",
-     "facts": {
-      "listed": {
-       "status": "yes",
-       "proof": "Named on the Miami-Dade County User Access Program member list as \"City of Boca Raton\"",
-       "url": "https://www.miamidade.gov/resources/strategic-procurement/documents/uap-members-list.pdf",
-       "as_of": "2026-05-14"
       }
      }
     }
@@ -3353,6 +3579,23 @@
    "disagreements": [],
    "coops": [
     {
+     "name": "Miami-Dade County User Access Program",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Miami-Dade County User Access Program member list as \"City of Doral\"",
+       "url": "https://www.miamidade.gov/resources/strategic-procurement/documents/uap-members-list.pdf",
+       "as_of": "2026-05-14"
+      },
+      "agreed": {
+       "status": "yes",
+       "proof": "Named on the list of signed agreements for Miami-Dade County User Access Program (UAP)",
+       "url": "https://www.miamidade.gov/resources/strategic-procurement/documents/uap-members-list.pdf",
+       "as_of": "2026-05-14"
+      }
+     }
+    },
+    {
      "name": "Sourcewell",
      "facts": {
       "listed": {
@@ -3375,13 +3618,13 @@
      }
     },
     {
-     "name": "Miami-Dade County User Access Program",
+     "name": "CPV Cooperative Purchasing Venture",
      "facts": {
       "listed": {
        "status": "yes",
-       "proof": "Named on the Miami-Dade County User Access Program member list as \"City of Doral\"",
-       "url": "https://www.miamidade.gov/resources/strategic-procurement/documents/uap-members-list.pdf",
-       "as_of": "2026-05-14"
+       "proof": "Named on the member list Cooperative Purchasing Venture (CPV) publishes. The list has no date",
+       "url": "https://mn.gov/admin-stat/osp/download/cpvusers.csv",
+       "as_of": null
       }
      }
     },
@@ -3483,6 +3726,34 @@
    "disagreements": [],
    "coops": [
     {
+     "name": "Miami-Dade County User Access Program",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Miami-Dade County User Access Program member list as \"City of Miami Beach\"",
+       "url": "https://www.miamidade.gov/resources/strategic-procurement/documents/uap-members-list.pdf",
+       "as_of": "2026-05-14"
+      },
+      "agreed": {
+       "status": "yes",
+       "proof": "Named on the list of signed agreements for Miami-Dade County User Access Program (UAP)",
+       "url": "https://www.miamidade.gov/resources/strategic-procurement/documents/uap-members-list.pdf",
+       "as_of": "2026-05-14"
+      }
+     }
+    },
+    {
+     "name": "Texas DIR contracts",
+     "facts": {
+      "agreed": {
+       "status": "yes",
+       "proof": "Named on the list of signed agreements for Texas DIR Cooperative Contracts, out-of-state buyers. The list has no date",
+       "url": "https://dir.texas.gov/it-solutions-and-services/organization-outside-texas/icc",
+       "as_of": null
+      }
+     }
+    },
+    {
      "name": "Sourcewell",
      "facts": {
       "listed": {
@@ -3534,17 +3805,6 @@
        "proof": "On the group's own list of 56 agencies in good standing, based on taking part in 2024",
        "url": "https://www.nigpsefl.org/content.aspx?page_id=22&club_id=510383&module_id=567509",
        "as_of": "2024"
-      }
-     }
-    },
-    {
-     "name": "Miami-Dade County User Access Program",
-     "facts": {
-      "listed": {
-       "status": "yes",
-       "proof": "Named on the Miami-Dade County User Access Program member list as \"City of Miami Beach\"",
-       "url": "https://www.miamidade.gov/resources/strategic-procurement/documents/uap-members-list.pdf",
-       "as_of": "2026-05-14"
       }
      }
     }
@@ -3736,6 +3996,17 @@
      }
     },
     {
+     "name": "CPV Cooperative Purchasing Venture",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the member list Cooperative Purchasing Venture (CPV) publishes. The list has no date",
+       "url": "https://mn.gov/admin-stat/osp/download/cpvusers.csv",
+       "as_of": null
+      }
+     }
+    },
+    {
      "name": "Southeast Florida Governmental Purchasing Cooperative Group",
      "facts": {
       "listed": {
@@ -3858,17 +4129,6 @@
    "disagreements": [],
    "coops": [
     {
-     "name": "Sourcewell",
-     "facts": {
-      "listed": {
-       "status": "yes",
-       "proof": "Named on the Sourcewell participating agency list, member 73828",
-       "url": "https://www.sourcewell-mn.gov/become-member/search",
-       "as_of": "2026-11-13"
-      }
-     }
-    },
-    {
      "name": "Miami-Dade County User Access Program",
      "facts": {
       "listed": {
@@ -3876,6 +4136,23 @@
        "proof": "Named on the Miami-Dade County User Access Program member list as \"City of Palm Beach Gardens\"",
        "url": "https://www.miamidade.gov/resources/strategic-procurement/documents/uap-members-list.pdf",
        "as_of": "2026-05-14"
+      },
+      "agreed": {
+       "status": "yes",
+       "proof": "Named on the list of signed agreements for Miami-Dade County User Access Program (UAP)",
+       "url": "https://www.miamidade.gov/resources/strategic-procurement/documents/uap-members-list.pdf",
+       "as_of": "2026-05-14"
+      }
+     }
+    },
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 73828",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
       }
      }
     }
@@ -4027,6 +4304,34 @@
    "disagreements": [],
    "coops": [
     {
+     "name": "Miami-Dade County User Access Program",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Miami-Dade County User Access Program member list as \"City of Coral Gables\"",
+       "url": "https://www.miamidade.gov/resources/strategic-procurement/documents/uap-members-list.pdf",
+       "as_of": "2026-05-14"
+      },
+      "agreed": {
+       "status": "yes",
+       "proof": "Named on the list of signed agreements for Miami-Dade County User Access Program (UAP)",
+       "url": "https://www.miamidade.gov/resources/strategic-procurement/documents/uap-members-list.pdf",
+       "as_of": "2026-05-14"
+      }
+     }
+    },
+    {
+     "name": "Texas DIR contracts",
+     "facts": {
+      "agreed": {
+       "status": "yes",
+       "proof": "Named on the list of signed agreements for Texas DIR Cooperative Contracts, out-of-state buyers. The list has no date",
+       "url": "https://dir.texas.gov/it-solutions-and-services/organization-outside-texas/icc",
+       "as_of": null
+      }
+     }
+    },
+    {
      "name": "Sourcewell",
      "facts": {
       "listed": {
@@ -4056,17 +4361,6 @@
        "proof": "On the group's own list of 56 agencies in good standing, based on taking part in 2024",
        "url": "https://www.nigpsefl.org/content.aspx?page_id=22&club_id=510383&module_id=567509",
        "as_of": "2024"
-      }
-     }
-    },
-    {
-     "name": "Miami-Dade County User Access Program",
-     "facts": {
-      "listed": {
-       "status": "yes",
-       "proof": "Named on the Miami-Dade County User Access Program member list as \"City of Coral Gables\"",
-       "url": "https://www.miamidade.gov/resources/strategic-procurement/documents/uap-members-list.pdf",
-       "as_of": "2026-05-14"
       }
      }
     }
@@ -5304,6 +5598,23 @@
    "disagreements": [],
    "coops": [
     {
+     "name": "Miami-Dade County User Access Program",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Miami-Dade County User Access Program member list as \"South Florida Water Management District\"",
+       "url": "https://www.miamidade.gov/resources/strategic-procurement/documents/uap-members-list.pdf",
+       "as_of": "2026-05-14"
+      },
+      "agreed": {
+       "status": "yes",
+       "proof": "Named on the list of signed agreements for Miami-Dade County User Access Program (UAP)",
+       "url": "https://www.miamidade.gov/resources/strategic-procurement/documents/uap-members-list.pdf",
+       "as_of": "2026-05-14"
+      }
+     }
+    },
+    {
      "name": "Sourcewell",
      "facts": {
       "listed": {
@@ -5322,17 +5633,6 @@
        "proof": "On the group's own list of 56 agencies in good standing, based on taking part in 2024",
        "url": "https://www.nigpsefl.org/content.aspx?page_id=22&club_id=510383&module_id=567509",
        "as_of": "2024"
-      }
-     }
-    },
-    {
-     "name": "Miami-Dade County User Access Program",
-     "facts": {
-      "listed": {
-       "status": "yes",
-       "proof": "Named on the Miami-Dade County User Access Program member list as \"South Florida Water Management District\"",
-       "url": "https://www.miamidade.gov/resources/strategic-procurement/documents/uap-members-list.pdf",
-       "as_of": "2026-05-14"
       }
      }
     }
@@ -5394,6 +5694,34 @@
    "disagreements": [],
    "coops": [
     {
+     "name": "Miami-Dade County User Access Program",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Miami-Dade County User Access Program member list as \"Broward College\"",
+       "url": "https://www.miamidade.gov/resources/strategic-procurement/documents/uap-members-list.pdf",
+       "as_of": "2026-05-14"
+      },
+      "agreed": {
+       "status": "yes",
+       "proof": "Named on the list of signed agreements for Miami-Dade County User Access Program (UAP)",
+       "url": "https://www.miamidade.gov/resources/strategic-procurement/documents/uap-members-list.pdf",
+       "as_of": "2026-05-14"
+      }
+     }
+    },
+    {
+     "name": "Texas DIR contracts",
+     "facts": {
+      "agreed": {
+       "status": "yes",
+       "proof": "Named on the list of signed agreements for Texas DIR Cooperative Contracts, out-of-state buyers. The list has no date",
+       "url": "https://dir.texas.gov/it-solutions-and-services/organization-outside-texas/icc",
+       "as_of": null
+      }
+     }
+    },
+    {
      "name": "Sourcewell",
      "facts": {
       "listed": {
@@ -5445,17 +5773,6 @@
        "proof": "On the group's own list of 56 agencies in good standing, based on taking part in 2024",
        "url": "https://www.nigpsefl.org/content.aspx?page_id=22&club_id=510383&module_id=567509",
        "as_of": "2024"
-      }
-     }
-    },
-    {
-     "name": "Miami-Dade County User Access Program",
-     "facts": {
-      "listed": {
-       "status": "yes",
-       "proof": "Named on the Miami-Dade County User Access Program member list as \"Broward College\"",
-       "url": "https://www.miamidade.gov/resources/strategic-procurement/documents/uap-members-list.pdf",
-       "as_of": "2026-05-14"
       }
      }
     }
@@ -6135,17 +6452,6 @@
    "disagreements": [],
    "coops": [
     {
-     "name": "Sourcewell",
-     "facts": {
-      "listed": {
-       "status": "yes",
-       "proof": "Named on the Sourcewell participating agency list, member 129987",
-       "url": "https://www.sourcewell-mn.gov/become-member/search",
-       "as_of": "2026-11-13"
-      }
-     }
-    },
-    {
      "name": "Miami-Dade County User Access Program",
      "facts": {
       "listed": {
@@ -6153,6 +6459,23 @@
        "proof": "Named on the Miami-Dade County User Access Program member list as \"Miami Parking Authority\"",
        "url": "https://www.miamidade.gov/resources/strategic-procurement/documents/uap-members-list.pdf",
        "as_of": "2026-05-14"
+      },
+      "agreed": {
+       "status": "yes",
+       "proof": "Named on the list of signed agreements for Miami-Dade County User Access Program (UAP)",
+       "url": "https://www.miamidade.gov/resources/strategic-procurement/documents/uap-members-list.pdf",
+       "as_of": "2026-05-14"
+      }
+     }
+    },
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 129987",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
       }
      }
     }

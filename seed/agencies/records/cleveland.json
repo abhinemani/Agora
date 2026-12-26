@@ -51,6 +51,17 @@
        "as_of": "2026-11-13"
       }
      }
+    },
+    {
+     "name": "CPV Cooperative Purchasing Venture",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the member list Cooperative Purchasing Venture (CPV) publishes. The list has no date",
+       "url": "https://mn.gov/admin-stat/osp/download/cpvusers.csv",
+       "as_of": null
+      }
+     }
     }
    ],
    "contracts": {
@@ -341,6 +352,17 @@
        "as_of": "2026-11-13"
       }
      }
+    },
+    {
+     "name": "Ohio Schools Council",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the member list Ohio Schools Council publishes. The list has no date",
+       "url": "https://www.ohioauditor.gov/local/cog/COGDetail.aspx?id=49",
+       "as_of": null
+      }
+     }
     }
    ],
    "contracts": {
@@ -455,6 +477,17 @@
        "proof": "Named on the Sourcewell participating agency list, member 34553",
        "url": "https://www.sourcewell-mn.gov/become-member/search",
        "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "CPV Cooperative Purchasing Venture",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the member list Cooperative Purchasing Venture (CPV) publishes. The list has no date",
+       "url": "https://mn.gov/admin-stat/osp/download/cpvusers.csv",
+       "as_of": null
       }
      }
     }
@@ -580,6 +613,17 @@
    ],
    "disagreements": [],
    "coops": [
+    {
+     "name": "NASPO ValuePoint",
+     "facts": {
+      "agreed": {
+       "status": "yes",
+       "proof": "Named on the list of signed agreements for NASPO ValuePoint. The list has no date",
+       "url": "https://www.naspovaluepoint.org/?p=1355",
+       "as_of": null
+      }
+     }
+    },
     {
      "name": "Sourcewell",
      "facts": {

@@ -42,6 +42,17 @@
    "disagreements": [],
    "coops": [
     {
+     "name": "Texas DIR contracts",
+     "facts": {
+      "agreed": {
+       "status": "yes",
+       "proof": "Named on the list of signed agreements for Texas DIR Cooperative Contracts, out-of-state buyers, as \"St. Louis County\". The list has no date",
+       "url": "https://dir.texas.gov/it-solutions-and-services/organization-outside-texas/icc",
+       "as_of": null
+      }
+     }
+    },
+    {
      "name": "Sourcewell",
      "facts": {
       "listed": {
@@ -82,6 +93,28 @@
        "proof": "Named on the Choice Partners member table",
        "url": "https://www.choicepartners.org/view-members/",
        "as_of": "2026-11-14"
+      }
+     }
+    },
+    {
+     "name": "CPV Cooperative Purchasing Venture",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the member list Cooperative Purchasing Venture (CPV) publishes. The list has no date",
+       "url": "https://mn.gov/admin-stat/osp/download/cpvusers.csv",
+       "as_of": null
+      }
+     }
+    },
+    {
+     "name": "Missouri Cooperative Procurement Program",
+     "facts": {
+      "listed": {
+       "status": "lead",
+       "proof": "Named on the member list Missouri Cooperative Procurement Program publishes, as \"ST LOUIS COUNTY GOVERNMENT\". The list is from 2022, so check that it still holds",
+       "url": "https://oa.mo.gov/sites/default/files/coopmemlist.pdf",
+       "as_of": "2022-04-05"
       }
      }
     }
@@ -264,6 +297,17 @@
        "proof": "Named on the Sourcewell participating agency list, member 17735",
        "url": "https://www.sourcewell-mn.gov/become-member/search",
        "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "Missouri Cooperative Procurement Program",
+     "facts": {
+      "listed": {
+       "status": "lead",
+       "proof": "Named on the member list Missouri Cooperative Procurement Program publishes, as \"ST LOUIS, CITY OF\". The list is from 2022, so check that it still holds",
+       "url": "https://oa.mo.gov/sites/default/files/coopmemlist.pdf",
+       "as_of": "2022-04-05"
       }
      }
     }
@@ -501,6 +545,17 @@
        "proof": "Named on the E&I member directory",
        "url": "https://www.eandi.org/member-center/member-locator/",
        "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "Missouri Cooperative Procurement Program",
+     "facts": {
+      "listed": {
+       "status": "lead",
+       "proof": "Named on the member list Missouri Cooperative Procurement Program publishes, as \"ST LOUIS PUBLIC SCHOOLS\". The list is from 2022, so check that it still holds",
+       "url": "https://oa.mo.gov/sites/default/files/coopmemlist.pdf",
+       "as_of": "2022-04-05"
       }
      }
     }

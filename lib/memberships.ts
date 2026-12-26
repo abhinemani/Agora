@@ -2,9 +2,13 @@
 // link and date: whether it may join, whether a list names it, whether there is a signed agreement or a vote, whether it
 // has bought through the co-op, and whether an order was placed correctly. None of them proves another.
 //
-// Three sources, in this order: seed/coops/memberships.json (documents read by hand, and member lists for a region), the
-// co-ops' own lists in the directory (lib/directory.ts), and state law for who may join. Server only.
+// Four sources, in this order: seed/coops/memberships.json (documents read by hand, and member lists for a region), the
+// co-ops' own lists in the directory (lib/directory.ts), the 50-state lists (seed/coops/all-states.json.gz), and state law
+// for who may join. None of them says whether a purchase through a co-op is allowed: canBuy() does. Server only.
 
+import { readFileSync } from "node:fs";
+import { join } from "node:path";
+import { gunzipSync } from "node:zlib";
 import memberLists from "@/seed/coops/member-lists.json";
 import data from "@/seed/coops/memberships.json";
 import { PUBLISHED_COOPS, SEED_COOPS } from "./coops";
@@ -28,6 +32,8 @@ export interface Fact {
 }
 export interface MembershipRow extends Record<FactName, Fact> {
   coop: { id: string; name: string; url: string | null };
+  /** An agreement with one other government, not a shared group. It is shown, and never counted as belonging to a co-op. */
+  pair?: true;
   /** What a buyer should know about this co-op before relying on it. */
   note: string | null;
 }
@@ -92,6 +98,57 @@ interface Data {
 }
 export const MEMBERSHIP_DATA = data as Data;
 const { programs, law, agencies, facts } = MEMBERSHIP_DATA;
+
+/** The 50-state research: who each co-op's lists name. Written by scripts/load-state-lists.ts. */
+export interface StateLists {
+  read: string;
+  programs: { id: string; name: string; url: string | null; run_by: string; states: string; who: string | null; signs: string | null; note: string | null }[];
+  /** `doubt` says why a name isn't tied to one government. `directory` is empty where no one record matched. */
+  agencies: { id: string; name: string; state: string; type: string; directory: string[]; doubt?: string }[];
+  /** `kind` is the kind of list that names it. Only the first three show belonging. */
+  facts: { agency: string; coop: string; kind: "member" | "signed" | "two_way" | "buyer" | "service" | "contact" | "may_use" | "system" | "runs_bids" | "clause" | "region"; status: "yes" | "lead"; url: string; as_of: string | null; old?: true; printed?: string }[];
+}
+type Listing = StateLists["facts"][number];
+interface StateIndex {
+  data: StateLists;
+  programs: Map<string, StateLists["programs"][number]>;
+  doubts: Map<string, string>;
+  byRecord: Map<string, Listing[]>;
+  byName: Map<string, Listing[]>;
+}
+const cache = globalThis as unknown as { __agoraStateLists?: StateIndex };
+export function stateLists(): StateIndex {
+  if (cache.__agoraStateLists) return cache.__agoraStateLists;
+  const lists = JSON.parse(gunzipSync(readFileSync(join(process.cwd(), "seed/coops/all-states.json.gz"))).toString("utf8")) as StateLists;
+  const of = new Map<string, Listing[]>();
+  for (const f of lists.facts) of.set(f.agency, [...(of.get(f.agency) ?? []), f]);
+  const byRecord: StateIndex["byRecord"] = new Map();
+  const byName: StateIndex["byName"] = new Map();
+  for (const a of lists.agencies) {
+    const mine = of.get(a.id) ?? [];
+    for (const id of a.directory) byRecord.set(id, [...(byRecord.get(id) ?? []), ...mine]);
+    if (!a.directory.length && !a.doubt) byName.set(`${a.state}|${a.name.toLowerCase()}`, mine);
+  }
+  return (cache.__agoraStateLists = { data: lists, programs: new Map(lists.programs.map((p) => [p.id, p])), doubts: new Map(lists.agencies.flatMap((a) => (a.doubt ? [[a.id, a.doubt] as const] : []))), byRecord, byName });
+}
+const SAID: Record<Listing["kind"], { fact: "listed" | "agreed" | "bought"; proof: (coop: string) => string }> = {
+  member: { fact: "listed", proof: (c) => `Named on the member list ${c} publishes` },
+  signed: { fact: "agreed", proof: (c) => `Named on the list of signed agreements for ${c}` },
+  two_way: { fact: "agreed", proof: (c) => `Named on a published list of two-way agreements: ${c}` },
+  buyer: { fact: "bought", proof: (c) => `Named as a buyer or participant in a bid of ${c}. That isn't membership, and no order was checked` },
+  service: { fact: "listed", proof: (c) => `Belongs to ${c}. The list doesn't show that it uses the contracts` },
+  contact: { fact: "listed", proof: (c) => `On a list of contacts or possible members of ${c}` },
+  may_use: { fact: "listed", proof: (c) => `Belongs to a group whose members may use ${c}` },
+  system: { fact: "listed", proof: (c) => `Listed as a user of the ordering system for ${c}` },
+  runs_bids: { fact: "listed", proof: (c) => `Runs bids for ${c}, which doesn't make it a buying member` },
+  clause: { fact: "listed", proof: (c) => `Named in a shared-use clause of ${c}. Use isn't shown` },
+  region: { fact: "listed", proof: (c) => `Placed in the region of ${c} by law. Membership isn't shown` },
+};
+/** What one line of the 50-state research shows, in the shape every other proof has. */
+function fromList(f: Listing, coop: string, doubt?: string): Fact {
+  const { proof } = SAID[f.kind];
+  return fact(f.status, `${proof(coop)}${f.printed ? `, as "${f.printed}"` : ""}${f.old ? `. The list is from ${f.as_of!.slice(0, 4)}, so check that it still holds` : f.as_of ? "" : ". The list has no date"}${doubt ? `. Not confirmed, because ${doubt}` : ""}`, f.url, f.as_of, f.kind === "buyer" ? "a bid or contract" : f.kind === "signed" || f.kind === "two_way" ? "a published list of agreements" : "the co-op's own list");
+}
 
 const RANK: Record<FactStatus, number> = { yes: 4, no: 3, lead: 2, not_found: 1, not_checked: 0 };
 const best = (a: Fact, b: Fact | null | undefined) => (b && RANK[b.status] > RANK[a.status] ? b : a);
@@ -160,14 +217,22 @@ export function membershipsOf(who: Who): MembershipRow[] {
   const govs = (known?.directory.length ? known.directory : found ? [found.id] : []).map((id) => getGovernment(id)).filter((g): g is DirectoryGovernment => g !== null);
   const metro = known?.metro ?? metroOf(who.state, found?.name ?? who.name)?.id ?? null;
   const mine = known ? facts.filter((f) => f.agency === known.id) : [];
-  const kept = (coop: string, name: FactName) =>
-    mine.filter((f) => f.coop === coop && f.fact === name).map((f) => fact(f.status as FactStatus, f.proof, f.url, f.as_of, f.how)).reduce<Fact | null>((a, b) => (a ? best(a, b) : b), null);
+  const lists = stateLists();
+  const listings = govs.length ? govs.flatMap((g) => lists.byRecord.get(g.id) ?? []) : (lists.byName.get(`${who.state}|${who.name.toLowerCase()}`) ?? []);
+  // A row a person checked wins over the 50-state research on the same co-op and the same fact.
+  const kept = (coop: string, name: FactName) => {
+    const hand = mine.filter((f) => f.coop === coop && f.fact === name).map((f) => fact(f.status as FactStatus, f.proof, f.url, f.as_of, f.how));
+    const all = hand.length ? hand : listings.filter((f) => f.coop === coop && SAID[f.kind].fact === name).map((f) => fromList(f, lists.programs.get(coop)?.name ?? coop, lists.doubts.get(f.agency)));
+    return all.reduce<Fact | null>((a, b) => (a ? best(a, b) : b), null);
+  };
 
   // Co-ops the directory names for this government that have no entry of their own here.
-  const others: Program[] = [...new Set(govs.flatMap((g) => g.coops.map((c) => c.coop_id)))]
+  const others: Program[] = [...new Set([...govs.flatMap((g) => g.coops.map((c) => c.coop_id)), ...listings.map((f) => f.coop)])]
     .filter((id) => !programs.some((p) => p.id === id))
-    .flatMap((id) => {
+    .flatMap((id): Program[] => {
       const c = [...PUBLISHED_COOPS, ...SEED_COOPS].find((x) => x.id === id);
+      const s = lists.programs.get(id);
+      if (!c && s) return [{ id, name: s.name, url: s.url, scope: { known_only: true }, list: null, no_list: "Agora has no whole member list for this one.", eligible: [], note: [s.note, s.who && `Who may join, as the group puts it: ${s.who.replace(/\.$/, "")}.`, s.signs && `What a member signs: ${s.signs.replace(/\.$/, "")}.`].filter(Boolean).join(" ") || null }];
       return c ? [{ id, name: c.name, url: c.website || null, scope: { known_only: true }, list: { name: `${c.name} member list`, url: c.website, as_of: "2026-11-13", states: null }, no_list: null, eligible: [], note: null }] : [];
     });
 
@@ -183,6 +248,7 @@ export function membershipsOf(who: Who): MembershipRow[] {
       bought: best(bought(p, who, govs), kept(p.id, "bought")),
       ordered: best(fact("not_checked", "Nobody has checked an order against the co-op's own steps"), kept(p.id, "ordered")),
       note: p.note,
+      ...(listings.some((f) => f.coop === p.id && f.kind === "two_way") ? { pair: true as const } : {}),
     };
     const something = [row.listed, row.agreed, row.bought, row.ordered].some((f) => f.status === "yes" || f.status === "no" || f.status === "lead");
     return shown(p) || something ? [row] : [];
@@ -190,11 +256,11 @@ export function membershipsOf(who: Who): MembershipRow[] {
   return rows.sort((a, b) => strength(b) - strength(a));
 }
 
-const strength = (r: MembershipRow) => (r.agreed.status === "yes" ? 8 : 0) + (r.listed.status === "yes" ? 4 : 0) + (r.bought.status === "yes" ? 2 : 0) + ([r.agreed, r.listed, r.bought].some((f) => f.status === "lead") ? 1 : 0);
+const strength = (r: MembershipRow) => (r.pair ? -20 : 0) + (r.agreed.status === "yes" ? 8 : 0) + (r.listed.status === "yes" ? 4 : 0) + (r.bought.status === "yes" ? 2 : 0) + ([r.agreed, r.listed, r.bought].some((f) => f.status === "lead") ? 1 : 0);
 
 /** Whether anything shows that a government is in a co-op: a list that names it, or an agreement on record. Being allowed
  * to join is no proof, and neither is a purchase, which can go through another agency's contract. */
-export const shownToBelong = (r: MembershipRow) => r.listed.status === "yes" || r.agreed.status === "yes";
+export const shownToBelong = (r: MembershipRow) => !r.pair && (r.listed.status === "yes" || r.agreed.status === "yes");
 
 /** A metro's agencies: those in the directory, and those checked by hand. */
 export function metroAgencies(metroId: string): Who[] {
@@ -224,4 +290,27 @@ export function membershipCounts(whos: Who[]): { agencies: number; pairs: number
       by.set(r.coop.id, c);
     }
   return { agencies: whos.length, pairs, facts: out, byCoop: [...by.values()].sort((a, b) => b.listed - a.listed || b.bought - a.bought) };
+}
+
+export interface StateListCounts {
+  read: string;
+  coops: number;
+  agencies: number;
+  /** Agencies tied to one record in the directory. The rest show nowhere yet, or only under the exact name on the list. */
+  tied: number;
+  pairs: number;
+  /** Named on a published member list, on a list of signed agreements, in an agreement with one government, on a bid, or a weaker lead. */
+  member: number;
+  signed: number;
+  two_way: number;
+  bidders: number;
+  leads: number;
+}
+/** What the 50-state research holds, by the kind of proof. Never add the kinds into one count of "members". */
+export function stateListCounts(): StateListCounts {
+  const { data } = stateLists();
+  const n = (f: (x: Listing) => boolean) => data.facts.filter(f).length;
+  const firm = (k: Listing["kind"]) => n((f) => f.kind === k && f.status === "yes");
+  const [member, signed, two_way, bidders] = [firm("member"), firm("signed"), firm("two_way"), n((f) => f.kind === "buyer")];
+  return { read: data.read, coops: data.programs.length, agencies: data.agencies.length, tied: data.agencies.filter((a) => a.directory.length).length, pairs: data.facts.length, member, signed, two_way, bidders, leads: data.facts.length - member - signed - two_way - bidders };
 }

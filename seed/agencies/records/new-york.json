@@ -377,6 +377,50 @@
        "as_of": "2026-11-13"
       }
      }
+    },
+    {
+     "name": "ESCNJ Co-op (New Jersey State Approved Co-op 65MCESCCPS)",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the member list ESCNJ Co-op (New Jersey State Approved Co-op 65MCESCCPS) publishes",
+       "url": "https://resources.finalsite.net/images/v1768569180/escnjus/zzn7wrwgefwnkeucchsx/NEWMembershipListFY25-261-16-26.pdf",
+       "as_of": "2026-01-16"
+      }
+     }
+    },
+    {
+     "name": "HCESC Cooperative Purchasing (34HUNCCP)",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the member list HCESC Cooperative Purchasing (34HUNCCP) publishes, as \"County of Hudson\". The list has no date",
+       "url": "https://docs.google.com/spreadsheets/d/1Kc3VyB0jHmB-SK9SPpi1G1mlv4xAkxkJSOsNGmvh4Os/edit?gid=0#gid=0",
+       "as_of": null
+      }
+     }
+    },
+    {
+     "name": "North Jersey Wastewater Cooperative Pricing System",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the member list North Jersey Wastewater Cooperative Pricing System publishes, as \"County of Hudson\"",
+       "url": "https://www.nj.gov/pvsc/home/forms/pdf/NORTH%20JERSEY%20WASTEWATER%20COOPERATIVE%20INFORMATION%20-31324.pdf",
+       "as_of": "2023-03-01"
+      }
+     }
+    },
+    {
+     "name": "Union County Cooperative Pricing System (8UCCP)",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the member list Union County Cooperative Pricing System (8UCCP) publishes. The list has no date",
+       "url": "https://ucnj.org/vendor-opportunities/cooperative-pricing/",
+       "as_of": null
+      }
+     }
     }
    ],
    "contracts": {
@@ -462,6 +506,17 @@
    "disagreements": [],
    "coops": [
     {
+     "name": "NASPO ValuePoint",
+     "facts": {
+      "agreed": {
+       "status": "yes",
+       "proof": "Named on the list of signed agreements for NASPO ValuePoint, as \"Jersey City\". The list has no date",
+       "url": "https://www.naspovaluepoint.org/?p=1355",
+       "as_of": null
+      }
+     }
+    },
+    {
      "name": "Sourcewell",
      "facts": {
       "listed": {
@@ -491,6 +546,50 @@
        "proof": "Named on the HGACBuy member list",
        "url": "https://www.hgacbuy.org",
        "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "Bergen County Cooperative Pricing System (CK04)",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the member list Bergen County Cooperative Pricing System (CK04) publishes, as \"Jersey City\". The list has no date",
+       "url": "https://bergenbids.com/coop-members/",
+       "as_of": null
+      }
+     }
+    },
+    {
+     "name": "ESCNJ Co-op (New Jersey State Approved Co-op 65MCESCCPS)",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the member list ESCNJ Co-op (New Jersey State Approved Co-op 65MCESCCPS) publishes",
+       "url": "https://resources.finalsite.net/images/v1768569180/escnjus/zzn7wrwgefwnkeucchsx/NEWMembershipListFY25-261-16-26.pdf",
+       "as_of": "2026-01-16"
+      }
+     }
+    },
+    {
+     "name": "HCESC Cooperative Purchasing (34HUNCCP)",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the member list HCESC Cooperative Purchasing (34HUNCCP) publishes, as \"City of Jersey City, Hudson County\". The list has no date",
+       "url": "https://docs.google.com/spreadsheets/d/1Kc3VyB0jHmB-SK9SPpi1G1mlv4xAkxkJSOsNGmvh4Os/edit?gid=0#gid=0",
+       "as_of": null
+      }
+     }
+    },
+    {
+     "name": "Union County Cooperative Pricing System (8UCCP)",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the member list Union County Cooperative Pricing System (8UCCP) publishes, as \"City of Jersey City\". The list has no date",
+       "url": "https://ucnj.org/vendor-opportunities/cooperative-pricing/",
+       "as_of": null
       }
      }
     }

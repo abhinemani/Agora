@@ -368,6 +368,17 @@
        "as_of": "2026-09"
       }
      }
+    },
+    {
+     "name": "City of Seattle interlocal purchasing agreements",
+     "facts": {
+      "agreed": {
+       "status": "lead",
+       "proof": "Named on a published list of two-way agreements: City of Seattle interlocal purchasing agreements, as \"Austin, City of\". The list is from 2011, so check that it still holds",
+       "url": "https://www.seattle.gov/documents/departments/fas/purchasingandcontracting/purchasing/interlocal.pdf",
+       "as_of": "2011-05-25"
+      }
+     }
     }
    ],
    "contracts": {
@@ -723,6 +734,17 @@
        "proof": "Named on the E&I member directory",
        "url": "https://www.eandi.org/member-center/member-locator/",
        "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "Central Texas Purchasing Alliance",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the member list Central Texas Purchasing Alliance (CTPA) publishes. The list has no date",
+       "url": "https://docs.google.com/spreadsheets/d/1DkDiolsfcEdhHcMs62Lop8twp8CPb4GUBf_sETiJpzA/edit?usp=sharing",
+       "as_of": null
       }
      }
     },

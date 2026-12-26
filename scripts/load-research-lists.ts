@@ -16,31 +16,15 @@ import type { ContractList, HeldContract } from "../lib/agency-contracts";
 import { findGovernment } from "../lib/directory";
 import type { KnownAgency } from "../lib/memberships";
 import type { EntityType } from "../lib/types";
+import { readTable, type Row } from "./csv";
 
-type Row = Record<string, string>;
 const args = process.argv.slice(2);
 const dir = args.find((a, i) => !a.startsWith("--") && args[i - 1] !== "--report");
 if (!dir) throw new Error('Usage: npm run load:lists -- "<folder>" [--dry] [--report <file>]');
 const dry = args.includes("--dry");
 const reportTo = args.includes("--report") ? args[args.indexOf("--report") + 1] : null;
 
-function parseCsv(text: string): Row[] {
-  const rows: string[][] = [[""]];
-  let quoted = false;
-  const s = text.replace(/^\uFEFF/, "");
-  for (let i = 0; i < s.length; i++) {
-    const row = rows[rows.length - 1];
-    const ch = s[i];
-    if (quoted && ch === '"' && s[i + 1] === '"') (row[row.length - 1] += '"'), i++;
-    else if (ch === '"') quoted = !quoted;
-    else if (!quoted && ch === ",") row.push("");
-    else if (!quoted && ch === "\n") rows.push([""]);
-    else if (quoted || ch !== "\r") row[row.length - 1] += ch;
-  }
-  const [head, ...body] = rows.filter((r) => r.length > 1);
-  return body.map((r) => Object.fromEntries(head.map((h, i) => [h.trim(), (r[i] ?? "").trim()])));
-}
-const table = (name: string) => parseCsv(readFileSync(join(dir, name), "utf8"));
+const table = (name: string) => readTable(dir, name);
 
 const MEMBERSHIPS = join(process.cwd(), "seed/coops/memberships.json");
 const CONTRACTS = join(process.cwd(), "seed/agencies/contracts.json");

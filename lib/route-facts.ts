@@ -4,6 +4,7 @@
 
 import data from "@/seed/rules/facts.json";
 import type { BuyRoute, RouteLine } from "./buy-routes";
+import { homeRuleOf } from "./home-rule";
 import type { EntityType } from "./types";
 
 /** Who is buying, as far as a rule can turn on it. */
@@ -21,6 +22,8 @@ interface Reach {
   except?: string[];
   /** Places the words may or may not reach, which a person has to check. */
   unsure?: string[];
+  /** True when the rule leaves out a government with home rule. */
+  withoutHomeRule?: boolean;
   /** The words name something else as well, which Agora can't check. */
   more?: boolean;
   /** It narrows the rule to one use, so it says nothing about an ordinary purchase. */
@@ -97,6 +100,10 @@ export function reaches(r: Pick<BuyRoute, "only" | "gov" | "entity" | "schools">
   if (f.places) answers.push(f.places.some((p) => isPlace(who, p)));
   if (f.except) answers.push(!f.except.some((p) => isPlace(who, p)));
   if (f.unsure?.some((p) => isPlace(who, p))) answers.push(null);
+  if (f.withoutHomeRule) {
+    const has = homeRuleOf(who);
+    answers.push(has === "yes" ? false : has === "no" ? true : null);
+  }
   // The laws count the people who live there, not the students.
   const n = who.entity === "school_district" ? null : who.population;
   // Laws count people by the last census, and Agora's figure may be a later estimate: close to the line, a person checks.
@@ -108,14 +115,6 @@ export function reaches(r: Pick<BuyRoute, "only" | "gov" | "entity" | "schools">
 }
 
 export const forOneUse = (r: Pick<BuyRoute, "only">) => Boolean(r.only && ONLY[r.only]?.purpose);
-
-/** Whether a government with home rule may set a different figure, by the record's own caution. One that only says a local
- * charter can be stricter leaves the state's limit standing. */
-export const yields = (r: BuyRoute, entity: EntityType) => {
-  if (entity === "school_district") return false;
-  const said = [r.asks, ...r.limits.map((l) => l.text)].join(" ");
-  return /\bhome rule\b/i.test(said) && !(entity === "county" && /\bhome rule cit(y|ies)\b/i.test(said) && !/\bcount(y|ies)\b/i.test(said));
-};
 
 /** What a condition only explains, rather than something a person has to confirm before relying on the route. */
 const EXPLAINS = /\b(meets|satisfies) (the )?(state |city's |county's )?bidding|stands in for|^Any dollar amount|counts? as|^The law names|^Bids are not needed|^If federal money pays|still apply|^The terms are|^The same goes for|count(s)? too|^Cities, boroughs and other|^The law counts|^School law sends|^Governments can also|^A body created|^The public body can be|deals with the supplier itself|serve the city's best interests/i;

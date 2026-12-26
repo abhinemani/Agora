@@ -5,6 +5,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { AskRules } from "@/components/AskRules";
+import { HomeRuleSection } from "@/components/HomeRuleSection";
 import { RouteList } from "@/components/RouteList";
 import { Flagged, Linked } from "@/components/StateRuleBits";
 import { Prose } from "@/components/StateRulesTable";
@@ -141,6 +142,8 @@ export default async function StatePage({ params, searchParams }: Props) {
           ))}
         </dl>
       </section>
+
+      <HomeRuleSection state={r.state} code={code} />
 
       {!asked && ways}
 

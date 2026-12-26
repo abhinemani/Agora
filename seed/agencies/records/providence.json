@@ -1,0 +1,583 @@
+{
+ "metro": "Providence",
+ "agencies": [
+  {
+   "id": "gov_ri_providence",
+   "name": "City of Providence",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "RI",
+    "kind": "municipality",
+    "county": "Out of State",
+    "metro": "Providence",
+    "people": 194706
+   },
+   "local": {
+    "status": "not_found",
+    "read_on": null,
+    "looked_on": "2026-12-25",
+    "found": "The Board of Contract and Supply approves the city's contracts. The city's pages give no dollar limits, which are in a city code on a site closed to automated readers."
+   },
+   "limits": [
+    {
+     "amount": "Up to $5,000",
+     "from": 0,
+     "needs": "No state bid",
+     "set_by": [
+      "state"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $5,000",
+     "from": 5000,
+     "needs": "A formal bid",
+     "set_by": [
+      "state"
+     ],
+     "approver": null
+    }
+   ],
+   "local_rules": [],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 8058",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "BuyBoard National",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the BuyBoard National member list",
+       "url": "https://app.buyboard.com/Reports/CurrentCustomers_National.pdf",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "HGACBuy",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the HGACBuy member list",
+       "url": "https://www.hgacbuy.org",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "Choice Partners",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Choice Partners member table",
+       "url": "https://www.choicepartners.org/view-members/",
+       "as_of": "2026-11-14"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Its purchasing page",
+     "url": "https://www.providenceri.gov/purchasing/policies/",
+     "dated": null,
+     "saved_as": "research/documents/providence/city-of-providence-purchasing-policies-page-points-to-the-code-of-ordinances-chapter-21-a.html",
+     "read": "not_opened"
+    }
+   ],
+   "waiting": null,
+   "notes": [],
+   "missing": [
+    "City of Providence's purchasing page. The Board of Contract and Supply approves the city's contracts. The city's pages give no dollar limits, which are in a city code on a site closed to automated readers.",
+    "Purchasing policy or manual",
+    "City code and charter on purchasing",
+    "Who can sign and approve, by amount",
+    "The vote or agreement to use each co-op",
+    "Rules for spending federal grants",
+    "Purchasing card policy"
+   ],
+   "law": {
+    "as": "RI municipality",
+    "state": {
+     "more": [],
+     "not": [
+      "route:ri-ns-fire",
+      "route:ri-bus"
+     ]
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_ma_fall-river",
+   "name": "City of Fall River",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "MA",
+    "kind": "municipality",
+    "county": "Out of State",
+    "metro": "Providence",
+    "people": 94689
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-25",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Under $10,000",
+     "from": 0,
+     "needs": "No quotes needed",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "From $10,000, under $50,000",
+     "from": 10000,
+     "needs": "Three quotes",
+     "set_by": [
+      "state",
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Exactly $50,000",
+     "from": 50000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $50,000",
+     "from": 50000,
+     "needs": "A formal bid",
+     "set_by": [
+      "state",
+      "local"
+     ],
+     "approver": null
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:flr-small",
+     "topic": "amount",
+     "text": "Under $10,000, Fall River uses sound business practices and needs no quotes.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "must use Sound business practices",
+     "cite": null,
+     "url": "https://fallriverma.gov/departments/city_administration/purchasing/resources/policies_and_procedures.php",
+     "read": "once"
+    },
+    {
+     "id": "policy:flr-coop",
+     "topic": "contract",
+     "text": "The city can use Massachusetts statewide contracts.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Massachusetts statewide contracts, with the contract number and category on the purchase order.",
+     "cite": null,
+     "url": "https://fallriverma.gov/departments/city_administration/purchasing/resources/policies_and_procedures.php",
+     "read": "once"
+    },
+    {
+     "id": "policy:flr-three",
+     "topic": "amount",
+     "text": "From $10,000 to $50,000, Fall River asks at least three people for written quotes.",
+     "from": 10000,
+     "above": false,
+     "quotes": 3,
+     "approver": null,
+     "quote": "no fewer than 3 persons",
+     "cite": null,
+     "url": "https://fallriverma.gov/departments/city_administration/purchasing/resources/policies_and_procedures.php",
+     "read": "once"
+    },
+    {
+     "id": "policy:flr-formal",
+     "topic": "amount",
+     "text": "At $50,000 or more, Fall River takes sealed bids or proposals.",
+     "from": 50000,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Purchases $50,000 or more require a sealed bid or sealed proposal process",
+     "cite": null,
+     "url": "https://fallriverma.gov/departments/city_administration/purchasing/resources/policies_and_procedures.php",
+     "read": "once"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 42744",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "HGACBuy",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the HGACBuy member list",
+       "url": "https://www.hgacbuy.org",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "City of Fall River Purchasing Policies and Procedures page",
+     "url": "https://fallriverma.gov/departments/city_administration/purchasing/resources/policies_and_procedures.php",
+     "dated": null,
+     "saved_as": "research/documents/providence/city-of-fall-river-purchasing-policies-and-procedures-web-page.html",
+     "read": "once"
+    }
+   ],
+   "waiting": null,
+   "notes": [],
+   "missing": [
+    "Who approves by amount."
+   ],
+   "law": {
+    "as": "MA municipality",
+    "state": {
+     "more": [],
+     "not": [
+      "route:ma-photo"
+     ]
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_ri_warwick",
+   "name": "City of Warwick",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "RI",
+    "kind": "municipality",
+    "county": "Kent",
+    "metro": "Providence",
+    "people": 83554
+   },
+   "local": {
+    "status": "not_found",
+    "read_on": null,
+    "looked_on": "2026-12-25",
+    "found": "No purchasing rules turned up for the city."
+   },
+   "limits": [
+    {
+     "amount": "Up to $5,000",
+     "from": 0,
+     "needs": "No state bid",
+     "set_by": [
+      "state"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $5,000",
+     "from": 5000,
+     "needs": "A formal bid",
+     "set_by": [
+      "state"
+     ],
+     "approver": null
+    }
+   ],
+   "local_rules": [],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 18996",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "HGACBuy",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the HGACBuy member list",
+       "url": "https://www.hgacbuy.org",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Its purchasing page",
+     "url": "https://www.warwickri.gov/sites/g/files/vyhlif12206/f/agendas/pco-35-17_purchasing_update_bidder_list_0.pdf",
+     "dated": null,
+     "saved_as": null,
+     "read": "not_opened"
+    }
+   ],
+   "waiting": null,
+   "notes": [],
+   "missing": [
+    "City of Warwick's purchasing page. No purchasing rules turned up for the city.",
+    "Purchasing policy or manual",
+    "City code and charter on purchasing",
+    "Who can sign and approve, by amount",
+    "The vote or agreement to use each co-op",
+    "Rules for spending federal grants",
+    "Purchasing card policy"
+   ],
+   "law": {
+    "as": "RI municipality",
+    "state": {
+     "more": [],
+     "not": [
+      "route:ri-ns-fire",
+      "route:ri-bus"
+     ]
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_ri_providence-public-school-district",
+   "name": "Providence Public School District",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "RI",
+    "kind": "school_district",
+    "county": "Providence",
+    "metro": "Providence",
+    "people": 19856
+   },
+   "local": {
+    "status": "not_found",
+    "read_on": null,
+    "looked_on": "2026-12-25",
+    "found": "No purchasing policy turned up. The district's bids page is here."
+   },
+   "limits": [
+    {
+     "amount": "Any amount",
+     "from": 0,
+     "needs": "Not on file: ask purchasing",
+     "set_by": [],
+     "approver": null
+    }
+   ],
+   "local_rules": [],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 15873",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "BuyBoard National",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the BuyBoard National member list",
+       "url": "https://app.buyboard.com/Reports/CurrentCustomers_National.pdf",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "Choice Partners",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Choice Partners member table",
+       "url": "https://www.choicepartners.org/view-members/",
+       "as_of": "2026-11-14"
+      }
+     }
+    },
+    {
+     "name": "E&I Cooperative Services",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the E&I member directory",
+       "url": "https://www.eandi.org/member-center/member-locator/",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Its purchasing page",
+     "url": "https://www.providenceschools.org/Page/4633",
+     "dated": null,
+     "saved_as": null,
+     "read": "not_opened"
+    }
+   ],
+   "waiting": null,
+   "notes": [],
+   "missing": [
+    "Providence Public School District's purchasing page. No purchasing policy turned up. The district's bids page is here.",
+    "Board policy on purchasing",
+    "Purchasing policy or manual",
+    "Who can sign and approve, by amount",
+    "The vote or agreement to use each co-op",
+    "Rules for spending federal grants",
+    "Purchasing card policy"
+   ],
+   "law": {
+    "as": "RI school_district",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_ri_rhode-island-public-transit-authority",
+   "name": "Rhode Island Public Transit Authority",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "RI",
+    "kind": "special_district",
+    "county": "Providence",
+    "metro": "Providence",
+    "people": null
+   },
+   "local": {
+    "status": "not_found",
+    "read_on": null,
+    "looked_on": "2026-12-25",
+    "found": "The only policy found was repealed as a state regulation on April 17, 2017, so Agora doesn't use its limits. The current ones weren't found."
+   },
+   "limits": null,
+   "local_rules": [],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 112733",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Its purchasing page",
+     "url": "https://risos-apa-production-public.s3.amazonaws.com/RIPTA/8516.pdf",
+     "dated": null,
+     "saved_as": null,
+     "read": "not_opened"
+    }
+   ],
+   "waiting": null,
+   "notes": [],
+   "missing": [
+    "Rhode Island Public Transit Authority's purchasing page. The only policy found was repealed as a state regulation on April 17, 2017, so Agora doesn't use its limits. The current ones weren't found.",
+    "Purchasing policy or manual",
+    "The law that set it up, and its board's rules",
+    "Who can sign and approve, by amount",
+    "The vote or agreement to use each co-op",
+    "Rules for spending federal grants",
+    "Purchasing card policy"
+   ],
+   "law": {
+    "as": "RI special_district",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  }
+ ]
+}

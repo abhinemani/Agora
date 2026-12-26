@@ -1,0 +1,414 @@
+{
+ "metro": "Louisville",
+ "agencies": [
+  {
+   "id": "gov_ky_louisville",
+   "name": "Louisville Metro Government",
+   "also_called": [
+    "Louisville/Jefferson County Metro Government",
+    "Louisville Jefferson County Metro Government"
+   ],
+   "jurisdiction": {
+    "state": "KY",
+    "kind": "municipality",
+    "county": "Jefferson",
+    "metro": "Louisville",
+    "people": 793881
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-26",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Up to $7,500",
+     "from": 0,
+     "needs": "No quotes needed",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $7,500, up to $50,000",
+     "from": 7500,
+     "needs": "Three quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $50,000",
+     "from": 50000,
+     "needs": "A formal bid",
+     "set_by": [
+      "state",
+      "local"
+     ],
+     "approver": null
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:lou-small",
+     "topic": "amount",
+     "text": "Up to $7,500, a department can buy from the supplier of its choice.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "may make non-contract purchases of goods and services not to exceed $7,500 from the supplier of choice",
+     "cite": null,
+     "url": "https://louisvilleky.gov/sites/default/files/2026-06/Procurement%20Policy%20Manual%20202606.pdf",
+     "read": "once"
+    },
+    {
+     "id": "policy:lou-coop",
+     "topic": "contract",
+     "text": "The city can use state and co-op contracts, once purchasing checks the competition, the price and the terms.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "It is a best practice to consider the use of cooperative procurement contracts, on a case-by-case basis.",
+     "cite": null,
+     "url": "https://louisvilleky.gov/sites/default/files/2026-06/Procurement%20Policy%20Manual%20202606.pdf",
+     "read": "once"
+    },
+    {
+     "id": "policy:lou-federal",
+     "topic": "amount",
+     "text": "With federal money, the manual uses the federal limits of $15,000 and $350,000, and the city's stricter ones still apply.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "does not exceed the micro-purchase threshold (currently $15,000)",
+     "cite": null,
+     "url": "https://louisvilleky.gov/sites/default/files/2026-06/Procurement%20Policy%20Manual%20202606.pdf",
+     "read": "once"
+    },
+    {
+     "id": "policy:lou-three",
+     "topic": "amount",
+     "text": "Over $7,500 and up to $50,000, a department gets at least three quotes.",
+     "from": 7500,
+     "above": true,
+     "quotes": 3,
+     "approver": null,
+     "quote": "A minimum of three (3) quotes are required for goods and services between $7,501 and $50,000.",
+     "cite": null,
+     "url": "https://louisvilleky.gov/sites/default/files/2026-06/Procurement%20Policy%20Manual%20202606.pdf",
+     "read": "once"
+    },
+    {
+     "id": "policy:lou-formal",
+     "topic": "amount",
+     "text": "Over $50,000 in a fiscal year, the city takes bids or proposals, or uses an approved state or co-op contract.",
+     "from": 50000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "All purchases exceeding $50,000 in a fiscal year shall be made using one of the following four methods",
+     "cite": null,
+     "url": "https://louisvilleky.gov/sites/default/files/2026-06/Procurement%20Policy%20Manual%20202606.pdf",
+     "read": "once"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 205071",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "BuyBoard National",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the BuyBoard National member list",
+       "url": "https://app.buyboard.com/Reports/CurrentCustomers_National.pdf",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "HGACBuy",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the HGACBuy member list",
+       "url": "https://www.hgacbuy.org",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "Choice Partners",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Choice Partners member table",
+       "url": "https://www.choicepartners.org/view-members/",
+       "as_of": "2026-11-14"
+      }
+     }
+    },
+    {
+     "name": "TXShare",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the TXShare list of participating organizations as \"Louisville, KY\"",
+       "url": "https://www.txshare.org/participating-organizations",
+       "as_of": "2026-12-26"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Louisville Metro Procurement Policy & Manual, Revision 8",
+     "url": "https://louisvilleky.gov/sites/default/files/2026-06/Procurement%20Policy%20Manual%20202606.pdf",
+     "dated": "July 2026",
+     "saved_as": "research/documents/louisville/louisville-metro-government-louisville-jefferson-county-metro-government-procurement-policy-and-ma.pdf",
+     "read": "once"
+    }
+   ],
+   "waiting": null,
+   "notes": [],
+   "missing": [
+    "Who approves a competitively bid contract. The Metro Council approves non-competitive contracts over $50,000."
+   ],
+   "law": {
+    "as": "KY municipality",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_ky_jefferson-county",
+   "name": "Jefferson County Public Schools",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "KY",
+    "kind": "school_district",
+    "county": "Jefferson",
+    "metro": "Louisville",
+    "people": 94793
+   },
+   "local": {
+    "status": "not_found",
+    "read_on": null,
+    "looked_on": "2026-12-26",
+    "found": "The district's purchasing page gives no dollar limits. Its board policy manual wasn't read."
+   },
+   "limits": [
+    {
+     "amount": "Up to $50,000",
+     "from": 0,
+     "needs": "No state bid",
+     "set_by": [
+      "state"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $50,000",
+     "from": 50000,
+     "needs": "A formal bid",
+     "set_by": [
+      "state"
+     ],
+     "approver": null
+    }
+   ],
+   "local_rules": [],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 4595",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "BuyBoard National",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the BuyBoard National member list",
+       "url": "https://app.buyboard.com/Reports/CurrentCustomers_National.pdf",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "1GPA",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the 1GPA member list, an old copy",
+       "url": "https://1gpa.org/about-us/faq/",
+       "as_of": "2023-08-28"
+      }
+     }
+    },
+    {
+     "name": "E&I Cooperative Services",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the E&I member directory",
+       "url": "https://www.eandi.org/member-center/member-locator/",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Its purchasing page",
+     "url": "https://www.jefferson.kyschools.us/page/purchasing",
+     "dated": null,
+     "saved_as": "research/documents/louisville/jefferson-county-public-schools-jcps-purchasing-page.html",
+     "read": "not_opened"
+    }
+   ],
+   "waiting": null,
+   "notes": [],
+   "missing": [
+    "Jefferson County Public Schools's purchasing page. The district's purchasing page gives no dollar limits. Its board policy manual wasn't read.",
+    "Board policy on purchasing",
+    "Purchasing policy or manual",
+    "Who can sign and approve, by amount",
+    "The vote or agreement to use each co-op",
+    "Rules for spending federal grants",
+    "Purchasing card policy"
+   ],
+   "law": {
+    "as": "KY school_district",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_ky_transit-authority-of-river-city",
+   "name": "Transit Authority of River City",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "KY",
+    "kind": "special_district",
+    "county": "Out of State",
+    "metro": "Louisville",
+    "people": null
+   },
+   "local": {
+    "status": "not_found",
+    "read_on": null,
+    "looked_on": "2026-12-26",
+    "found": "A resolution of April 23, 2025 changed who approves at each amount, without printing the amounts. The policy itself wasn't found."
+   },
+   "limits": null,
+   "local_rules": [],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 39557",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "HGACBuy",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the HGACBuy member list",
+       "url": "https://www.hgacbuy.org",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Its purchasing page",
+     "url": "https://www.ridetarc.org/wp-content/uploads/2025/06/Resolution-2025-9-Procurement-Policy-2025.pdf",
+     "dated": null,
+     "saved_as": "research/documents/louisville/transit-authority-of-river-city-tarc-resolution-2025-9-amendment-3-to-tarc-procurement-policy.pdf",
+     "read": "not_opened"
+    }
+   ],
+   "waiting": null,
+   "notes": [],
+   "missing": [
+    "Transit Authority of River City's purchasing page. A resolution of April 23, 2025 changed who approves at each amount, without printing the amounts. The policy itself wasn't found.",
+    "Purchasing policy or manual",
+    "The law that set it up, and its board's rules",
+    "Who can sign and approve, by amount",
+    "The vote or agreement to use each co-op",
+    "Rules for spending federal grants",
+    "Purchasing card policy"
+   ],
+   "law": {
+    "as": "KY special_district",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,886 @@
+{
+ "metro": "Memphis",
+ "agencies": [
+  {
+   "id": "gov_tn_shelby-county",
+   "name": "Shelby County",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "TN",
+    "kind": "county",
+    "county": "Shelby",
+    "metro": "Memphis",
+    "people": 910530
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-26",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Under $50,000",
+     "from": 0,
+     "needs": "Quotes",
+     "set_by": [
+      "state",
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Exactly $50,000",
+     "from": 50000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $50,000",
+     "from": 50000,
+     "needs": "A formal bid",
+     "set_by": [
+      "state",
+      "local"
+     ],
+     "approver": null
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:shc-quotes",
+     "topic": "amount",
+     "text": "Under $50,000, the county asks vendors for informal bids.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Informal bids (quotes) are solicited from Vendors for any purchases below $50,000.",
+     "cite": null,
+     "url": "https://www.shelbycountytn.gov/202/Bidding-Procedures",
+     "read": "once"
+    },
+    {
+     "id": "policy:shc-formal",
+     "topic": "amount",
+     "text": "At $50,000 or more, the county takes formal bids or proposals.",
+     "from": 50000,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "any purchases at, or over, $50,000",
+     "cite": null,
+     "url": "https://www.shelbycountytn.gov/202/Bidding-Procedures",
+     "read": "once"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 7237",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "BuyBoard National",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the BuyBoard National member list",
+       "url": "https://app.buyboard.com/Reports/CurrentCustomers_National.pdf",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Shelby County Bidding Procedures page",
+     "url": "https://www.shelbycountytn.gov/202/Bidding-Procedures",
+     "dated": null,
+     "saved_as": null,
+     "read": "once"
+    }
+   ],
+   "waiting": null,
+   "notes": [
+    "The page shows no date."
+   ],
+   "missing": [
+    "How many quotes the county wants.",
+    "Who approves by amount, and whether the county can use co-ops."
+   ],
+   "law": {
+    "as": "TN county",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_tn_memphis",
+   "name": "City of Memphis",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "TN",
+    "kind": "municipality",
+    "county": "Shelby",
+    "metro": "Memphis",
+    "people": 610919
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-26",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Up to $5,000",
+     "from": 0,
+     "needs": "No quotes needed",
+     "set_by": [
+      "local"
+     ],
+     "approver": "Division director"
+    },
+    {
+     "amount": "Over $5,000, under $25,000",
+     "from": 5000,
+     "needs": "Quotes",
+     "set_by": [
+      "state",
+      "local"
+     ],
+     "approver": "Division director"
+    },
+    {
+     "amount": "From $25,000, under $50,000",
+     "from": 25000,
+     "needs": "Quotes",
+     "set_by": [
+      "state",
+      "local"
+     ],
+     "approver": "Division director"
+    },
+    {
+     "amount": "Exactly $50,000",
+     "from": 50000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": "Mayor"
+    },
+    {
+     "amount": "Over $50,000",
+     "from": 50000,
+     "needs": "A formal bid",
+     "set_by": [
+      "state",
+      "local"
+     ],
+     "approver": "Mayor"
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:mem-small",
+     "topic": "amount",
+     "text": "Up to $5,000 in a fiscal year, the division negotiates directly.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "may negotiate the purchase of such necessary goods or services directly with the vendor",
+     "cite": null,
+     "url": "https://memphistn.gov/download/134/business/3640/purchasing-process-and-procedures-manual",
+     "read": "checked"
+    },
+    {
+     "id": "policy:mem-director",
+     "topic": "approve",
+     "text": "The division director approves up to $5,000.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "Division director",
+     "quote": "The division, upon the division director's approval",
+     "cite": null,
+     "url": "https://memphistn.gov/download/134/business/3640/purchasing-process-and-procedures-manual",
+     "read": "checked"
+    },
+    {
+     "id": "policy:mem-coop",
+     "topic": "contract",
+     "text": "The city may use Tennessee's statewide contracts, and join other Tennessee governments' purchases.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "The City may purchase goods or services under a statewide contract entered into by the state of Tennessee Department of General Services.",
+     "cite": null,
+     "url": "https://memphistn.gov/download/134/business/3640/purchasing-process-and-procedures-manual",
+     "read": "checked"
+    },
+    {
+     "id": "policy:mem-bids",
+     "topic": "amount",
+     "text": "Over $5,000 and under $25,000, the purchasing department gets competing prices.",
+     "from": 5000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "Purchases costing between $5,000.01 and $24,999.99 (excluding construction services).",
+     "cite": null,
+     "url": "https://memphistn.gov/download/134/business/3640/purchasing-process-and-procedures-manual",
+     "read": "checked"
+    },
+    {
+     "id": "policy:mem-written",
+     "topic": "amount",
+     "text": "From $25,000 and under $50,000, it asks for written informal bids.",
+     "from": 25000,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "The purchasing department will solicit written, informal bids for the necessary goods and/or services.",
+     "cite": null,
+     "url": "https://memphistn.gov/download/134/business/3640/purchasing-process-and-procedures-manual",
+     "read": "checked"
+    },
+    {
+     "id": "policy:mem-formal",
+     "topic": "amount",
+     "text": "At $50,000 or more, or for more than one year, the city takes formal sealed bids.",
+     "from": 50000,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Goods or services costing $50,000 or more, or having an agreement/service term of more than one year, must be obtained via written formal sealed bids",
+     "cite": null,
+     "url": "https://memphistn.gov/download/134/business/3640/purchasing-process-and-procedures-manual",
+     "read": "checked"
+    },
+    {
+     "id": "policy:mem-mayor",
+     "topic": "approve",
+     "text": "At $50,000 or more, the mayor signs a written contract.",
+     "from": 50000,
+     "above": false,
+     "quotes": null,
+     "approver": "Mayor",
+     "quote": "such purchase must be consummated by a written contract signed by the Mayor",
+     "cite": null,
+     "url": "https://memphistn.gov/download/134/business/3640/purchasing-process-and-procedures-manual",
+     "read": "checked"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 5411",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "BuyBoard National",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the BuyBoard National member list",
+       "url": "https://app.buyboard.com/Reports/CurrentCustomers_National.pdf",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "Choice Partners",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Choice Partners member table",
+       "url": "https://www.choicepartners.org/view-members/",
+       "as_of": "2026-11-14"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "City of Memphis Purchasing Policies and Procedures",
+     "url": "https://memphistn.gov/download/134/business/3640/purchasing-process-and-procedures-manual",
+     "dated": "March 2020",
+     "saved_as": "seed/rules/source/tn-memphis-purchasing-process-and-procedures-manual.pdf",
+     "read": "checked"
+    }
+   ],
+   "waiting": null,
+   "notes": [
+    "The city's office of business diversity reviews a purchase over $5,000 before it goes out."
+   ],
+   "missing": [
+    "A newer edition. This one was last revised in March 2020.",
+    "Who approves from $5,000 to $50,000."
+   ],
+   "law": {
+    "as": "TN municipality",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_ms_desoto-county",
+   "name": "DeSoto County",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "MS",
+    "kind": "county",
+    "county": "Desoto",
+    "metro": "Memphis",
+    "people": 195871
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-26",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Up to $2,000",
+     "from": 0,
+     "needs": "No quotes needed",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $2,000, up to $5,000",
+     "from": 2000,
+     "needs": "One quote",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $5,000, under $75,000",
+     "from": 5000,
+     "needs": "Two quotes",
+     "set_by": [
+      "state",
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Exactly $75,000",
+     "from": 75000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $75,000",
+     "from": 75000,
+     "needs": "A formal bid",
+     "set_by": [
+      "state",
+      "local"
+     ],
+     "approver": null
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:dso-small",
+     "topic": "amount",
+     "text": "Up to $2,000, the county needs no quotes.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Quotes not required",
+     "cite": null,
+     "url": "https://desotocountyms.gov/216/Procurement",
+     "read": "once"
+    },
+    {
+     "id": "policy:dso-one",
+     "topic": "amount",
+     "text": "Over $2,000 and up to $5,000, the county gets at least one quote.",
+     "from": 2000,
+     "above": true,
+     "quotes": 1,
+     "approver": null,
+     "quote": "$2,001 to $5,000 needs at least one quote.",
+     "cite": null,
+     "url": "https://desotocountyms.gov/216/Procurement",
+     "read": "once"
+    },
+    {
+     "id": "policy:dso-two",
+     "topic": "amount",
+     "text": "Over $5,000 and under $75,000, the county gets at least two quotes.",
+     "from": 5000,
+     "above": true,
+     "quotes": 2,
+     "approver": null,
+     "quote": "At least two quotes are required",
+     "cite": null,
+     "url": "https://desotocountyms.gov/216/Procurement",
+     "read": "once"
+    },
+    {
+     "id": "policy:dso-formal",
+     "topic": "amount",
+     "text": "At $75,000 or more, the county advertises for bids.",
+     "from": 75000,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Bid process including public advertising",
+     "cite": null,
+     "url": "https://desotocountyms.gov/216/Procurement",
+     "read": "once"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 183505",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "DeSoto County Procurement page",
+     "url": "https://desotocountyms.gov/216/Procurement",
+     "dated": null,
+     "saved_as": "research/documents/memphis/desoto-county-procurement-page-purchasing-guidelines.html",
+     "read": "once"
+    }
+   ],
+   "waiting": null,
+   "notes": [
+    "The page shows no date."
+   ],
+   "missing": [
+    "Who approves by amount, and whether the county can use co-ops."
+   ],
+   "law": {
+    "as": "MS county",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_tn_memphis-shelby-county-schools",
+   "name": "Memphis-Shelby County Schools",
+   "also_called": [
+    "Shelby County Schools"
+   ],
+   "jurisdiction": {
+    "state": "TN",
+    "kind": "school_district",
+    "county": "Shelby",
+    "metro": "Memphis",
+    "people": 110057
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-26",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Up to $10,000",
+     "from": 0,
+     "needs": "Three quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $10,000, under $100,000",
+     "from": 10000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "$100,000 or more",
+     "from": 100000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": "School board"
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:msc-three",
+     "topic": "amount",
+     "text": "Up to $10,000, the district gets at least three quotes where it can.",
+     "from": null,
+     "above": false,
+     "quotes": 3,
+     "approver": null,
+     "quote": "A minimum of three (3) competitive quotes in the open market is required",
+     "cite": null,
+     "url": "https://www.scsk12.org/procurement/uploads/resources/2015/Procurement%20Threshold%20Amounts%20for%20Purchases.pdf",
+     "read": "once"
+    },
+    {
+     "id": "policy:msc-coop",
+     "topic": "contract",
+     "text": "An approved co-op agreement, or another government's contract, is an exception to bidding.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Approved Piggyback or Cooperative Agreement",
+     "cite": null,
+     "url": "https://www.scsk12.org/procurement/uploads/resources/2015/Procurement%20Threshold%20Amounts%20for%20Purchases.pdf",
+     "read": "once"
+    },
+    {
+     "id": "policy:msc-formal",
+     "topic": "amount",
+     "text": "Over $10,000, the district takes competitive bids.",
+     "from": 10000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "A purchase of goods and services in excess of $10,000 must be competitively bid.",
+     "cite": null,
+     "url": "https://www.scsk12.org/procurement/uploads/resources/2015/Procurement%20Threshold%20Amounts%20for%20Purchases.pdf",
+     "read": "once"
+    },
+    {
+     "id": "policy:msc-board",
+     "topic": "approve",
+     "text": "The school board approves at $100,000 or more.",
+     "from": 100000,
+     "above": false,
+     "quotes": null,
+     "approver": "School board",
+     "quote": "For Board approval of $100,000 or more",
+     "cite": null,
+     "url": "https://www.scsk12.org/procurement/uploads/resources/2015/Procurement%20Threshold%20Amounts%20for%20Purchases.pdf",
+     "read": "once"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 5233",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "BuyBoard National",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the BuyBoard National member list",
+       "url": "https://app.buyboard.com/Reports/CurrentCustomers_National.pdf",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "Choice Partners",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Choice Partners member table",
+       "url": "https://www.choicepartners.org/view-members/",
+       "as_of": "2026-11-14"
+      }
+     }
+    },
+    {
+     "name": "1GPA",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the 1GPA member list, an old copy",
+       "url": "https://1gpa.org/about-us/faq/",
+       "as_of": "2023-08-28"
+      }
+     }
+    },
+    {
+     "name": "E&I Cooperative Services",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the E&I member directory",
+       "url": "https://www.eandi.org/member-center/member-locator/",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Memphis-Shelby County Schools Procurement Threshold Amounts",
+     "url": "https://www.scsk12.org/procurement/uploads/resources/2015/Procurement%20Threshold%20Amounts%20for%20Purchases.pdf",
+     "dated": "March 19, 2021",
+     "saved_as": "research/documents/memphis/memphis-shelby-county-schools-procurement-threshold-amounts-for-purchases.pdf",
+     "read": "once"
+    }
+   ],
+   "waiting": null,
+   "notes": [
+    "The sheet is from March 2021. Ask whether its amounts have changed."
+   ],
+   "missing": [
+    "Who approves under $100,000."
+   ],
+   "law": {
+    "as": "TN school_district",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_tn_memphis-area-transit-authority",
+   "name": "Memphis Area Transit Authority",
+   "also_called": [
+    "MATA"
+   ],
+   "jurisdiction": {
+    "state": "TN",
+    "kind": "special_district",
+    "county": "Shelby",
+    "metro": "Memphis",
+    "people": null
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-26",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Under $2,500",
+     "from": 0,
+     "needs": "One quote",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "From $2,500, under $50,000",
+     "from": 2500,
+     "needs": "Three quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "From $50,000, under $100,000",
+     "from": 50000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "$100,000 or more",
+     "from": 100000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": "Board"
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:mat-one",
+     "topic": "amount",
+     "text": "Under $2,500, MATA gets a quote from at least one reputable source.",
+     "from": null,
+     "above": false,
+     "quotes": 1,
+     "approver": null,
+     "quote": "Obtain a quote from one or more reputable sources.",
+     "cite": null,
+     "url": "https://www.matatransit.com/assets/2/6/MATA_Procurement_Manual-Policy-Final_4.2.26.pdf",
+     "read": "once"
+    },
+    {
+     "id": "policy:mat-three",
+     "topic": "amount",
+     "text": "From $2,500 to $50,000, MATA gets three or more quotes, except for fuel and oil.",
+     "from": 2500,
+     "above": false,
+     "quotes": 3,
+     "approver": null,
+     "quote": "Three or more quotations must be obtained from a price book, by written quote",
+     "cite": null,
+     "url": "https://www.matatransit.com/assets/2/6/MATA_Procurement_Manual-Policy-Final_4.2.26.pdf",
+     "read": "once"
+    },
+    {
+     "id": "policy:mat-formal",
+     "topic": "amount",
+     "text": "At $50,000 or more, MATA takes formal bids or proposals.",
+     "from": 50000,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "For purchases $50,000.00 or more, a formal request for bids or proposals must be issued.",
+     "cite": null,
+     "url": "https://www.matatransit.com/assets/2/6/MATA_Procurement_Manual-Policy-Final_4.2.26.pdf",
+     "read": "once"
+    },
+    {
+     "id": "policy:mat-board",
+     "topic": "approve",
+     "text": "The board approves purchases of $100,000 or more.",
+     "from": 100000,
+     "above": false,
+     "quotes": null,
+     "approver": "Board",
+     "quote": "Approve all purchases of $100,000.00 or greater by awarding contracts and contract amendments",
+     "cite": null,
+     "url": "https://www.matatransit.com/assets/2/6/MATA_Procurement_Manual-Policy-Final_4.2.26.pdf",
+     "read": "once"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 161152",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "MATA Procurement Manual",
+     "url": "https://www.matatransit.com/assets/2/6/MATA_Procurement_Manual-Policy-Final_4.2.26.pdf",
+     "dated": "April 2, 2026",
+     "saved_as": "research/documents/memphis/memphis-area-transit-authority-procurement-manual-policy.pdf",
+     "read": "once"
+    }
+   ],
+   "waiting": null,
+   "notes": [],
+   "missing": [
+    "MATA's detailed terms for joint purchases and government price schedules, which its manual lists as methods."
+   ],
+   "law": {
+    "as": "TN special_district",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  }
+ ]
+}

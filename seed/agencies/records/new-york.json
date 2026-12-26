@@ -1,0 +1,748 @@
+{
+ "metro": "New York",
+ "agencies": [
+  {
+   "id": "gov_ny_new-york-city",
+   "name": "City of New York",
+   "also_called": [
+    "City of New York City",
+    "New York City"
+   ],
+   "jurisdiction": {
+    "state": "NY",
+    "kind": "municipality",
+    "county": "New York",
+    "metro": "New York",
+    "people": 8478072
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-26",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Up to $100,000",
+     "from": 0,
+     "needs": "Quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $100,000",
+     "from": 100000,
+     "needs": "A formal bid",
+     "set_by": [
+      "state",
+      "local"
+     ],
+     "approver": null
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:nyc-small",
+     "topic": "amount",
+     "text": "A purchase of up to $100,000 is a small purchase. This text gives no number of quotes, except at least three for the city's program for minority- and women-owned firms.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Small purchases are those procurements in value of not more than $100,000",
+     "cite": null,
+     "url": "https://www.nyc.gov/assets/mocs/downloads/Regulations/PPB/PPBRule3-08.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:nyc-formal",
+     "topic": "amount",
+     "text": "Over $100,000, the city's small purchase method doesn't apply.",
+     "from": 100000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "Small purchases are those procurements in value of not more than $100,000",
+     "cite": null,
+     "url": "https://www.nyc.gov/assets/mocs/downloads/Regulations/PPB/PPBRule3-08.pdf",
+     "read": "checked"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 15981",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "New York City Procurement Policy Board Rules, section 3-08",
+     "url": "https://www.nyc.gov/assets/mocs/downloads/Regulations/PPB/PPBRule3-08.pdf",
+     "dated": "2023",
+     "saved_as": "research/documents/new-york/city-of-new-york-procurement-policy-board-rules-section-3-08-small-purchases-notice-of.pdf",
+     "read": "checked"
+    }
+   ],
+   "waiting": null,
+   "notes": [
+    "Purchases of up to $1 million can go to a certified minority- or women-owned firm without full competition. Later changes, from 2024 and 2025, haven't been read."
+   ],
+   "missing": [
+    "The city's no-competition amount. The text read is an amendment and leaves it out.",
+    "Who approves by amount, and whether the city can use co-ops."
+   ],
+   "law": {
+    "as": "NY municipality",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_ny_nassau-county",
+   "name": "Nassau County",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "NY",
+    "kind": "county",
+    "county": "Nassau",
+    "metro": "New York",
+    "people": 1392438
+   },
+   "local": {
+    "status": "not_found",
+    "read_on": null,
+    "looked_on": "2026-12-25",
+    "found": "The county's site is closed to automated readers."
+   },
+   "limits": [
+    {
+     "amount": "Up to $20,000",
+     "from": 0,
+     "needs": "No state bid",
+     "set_by": [
+      "state"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $20,000",
+     "from": 20000,
+     "needs": "A formal bid",
+     "set_by": [
+      "state"
+     ],
+     "approver": null
+    }
+   ],
+   "local_rules": [],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 18158",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Its purchasing page",
+     "url": "https://www.nassaucountyny.gov/744/Purchasing",
+     "dated": null,
+     "saved_as": null,
+     "read": "not_opened"
+    }
+   ],
+   "waiting": null,
+   "notes": [],
+   "missing": [
+    "Nassau County's purchasing page. The county's site is closed to automated readers.",
+    "Purchasing policy or manual",
+    "Court or board orders on purchasing",
+    "Who can sign and approve, by amount",
+    "The vote or agreement to use each co-op",
+    "Rules for spending federal grants",
+    "Purchasing card policy"
+   ],
+   "law": {
+    "as": "NY county",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_ny_new-york-city-department-of-education",
+   "name": "New York City Department of Education",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "NY",
+    "kind": "school_district",
+    "county": "Kings",
+    "metro": "New York",
+    "people": 845509
+   },
+   "local": {
+    "status": "not_found",
+    "read_on": null,
+    "looked_on": "2026-12-25",
+    "found": "The department's Procurement Policy and Procedures didn't turn up."
+   },
+   "limits": [
+    {
+     "amount": "Up to $20,000",
+     "from": 0,
+     "needs": "No state bid",
+     "set_by": [
+      "state"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $20,000",
+     "from": 20000,
+     "needs": "A formal bid",
+     "set_by": [
+      "state"
+     ],
+     "approver": null
+    }
+   ],
+   "local_rules": [],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 161497",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "BuyBoard National",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the BuyBoard National member list",
+       "url": "https://app.buyboard.com/Reports/CurrentCustomers_National.pdf",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "E&I Cooperative Services",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the E&I member directory",
+       "url": "https://www.eandi.org/member-center/member-locator/",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Its purchasing page",
+     "url": "https://infohub.nyced.org/in-our-schools/working-with-the-doe/vendors",
+     "dated": null,
+     "saved_as": "research/documents/new-york/new-york-city-department-of-education-vendors-page.html",
+     "read": "not_opened"
+    }
+   ],
+   "waiting": null,
+   "notes": [],
+   "missing": [
+    "New York City Department of Education's purchasing page. The department's Procurement Policy and Procedures didn't turn up.",
+    "Board policy on purchasing",
+    "Purchasing policy or manual",
+    "Who can sign and approve, by amount",
+    "The vote or agreement to use each co-op",
+    "Rules for spending federal grants",
+    "Purchasing card policy"
+   ],
+   "law": {
+    "as": "NY school_district",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_nj_hudson-county",
+   "name": "Hudson County",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "NJ",
+    "kind": "county",
+    "county": "Hudson",
+    "metro": "New York",
+    "people": 736185
+   },
+   "local": {
+    "status": "not_found",
+    "read_on": null,
+    "looked_on": "2026-12-25",
+    "found": "No purchasing document turned up for the county."
+   },
+   "limits": [
+    {
+     "amount": "Under $2,625",
+     "from": 0,
+     "needs": "No state bid",
+     "set_by": [
+      "state"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "From $2,625, up to $17,500",
+     "from": 2625,
+     "needs": "2 quotes",
+     "set_by": [
+      "state"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $17,500",
+     "from": 17500,
+     "needs": "A formal bid",
+     "set_by": [
+      "state"
+     ],
+     "approver": null
+    }
+   ],
+   "local_rules": [],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 27978",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [],
+   "waiting": null,
+   "notes": [],
+   "missing": [
+    "Hudson County's purchasing page. No purchasing document turned up for the county.",
+    "Purchasing policy or manual",
+    "Court or board orders on purchasing",
+    "Who can sign and approve, by amount",
+    "The vote or agreement to use each co-op",
+    "Rules for spending federal grants",
+    "Purchasing card policy"
+   ],
+   "law": {
+    "as": "NJ county",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_nj_jersey-city",
+   "name": "City of Jersey City",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "NJ",
+    "kind": "municipality",
+    "county": "Out of State",
+    "metro": "New York",
+    "people": 302824
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-25",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Up to $53,000",
+     "from": 0,
+     "needs": "Not on file: ask purchasing",
+     "set_by": [],
+     "approver": null
+    },
+    {
+     "amount": "Over $53,000",
+     "from": 53000,
+     "needs": "A formal bid",
+     "set_by": [
+      "state",
+      "local"
+     ],
+     "approver": null
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:jcy-formal",
+     "topic": "amount",
+     "text": "The city posts bids over $53,000 on its online bid site.",
+     "from": 53000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "for all bids valued over $53,000.",
+     "cite": null,
+     "url": "https://www.jerseycitynj.gov/purchasing",
+     "read": "once"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 90998",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "BuyBoard National",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the BuyBoard National member list",
+       "url": "https://app.buyboard.com/Reports/CurrentCustomers_National.pdf",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "HGACBuy",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the HGACBuy member list",
+       "url": "https://www.hgacbuy.org",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "City of Jersey City Division of Purchasing page",
+     "url": "https://www.jerseycitynj.gov/purchasing",
+     "dated": null,
+     "saved_as": "research/documents/new-york/city-of-jersey-city-division-of-purchasing-web-page.html",
+     "read": "once"
+    }
+   ],
+   "waiting": null,
+   "notes": [],
+   "missing": [
+    "Quotes for smaller purchases, the council's approval line and co-ops. They are in a city code on a site closed to automated readers."
+   ],
+   "law": {
+    "as": "NJ municipality",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_ny_metropolitan-transportation-authority",
+   "name": "Metropolitan Transportation Authority",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "NY",
+    "kind": "special_district",
+    "county": "New York",
+    "metro": "New York",
+    "people": null
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-25",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Up to $1,000,000",
+     "from": 0,
+     "needs": "Quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $1,000,000",
+     "from": 1000000,
+     "needs": "A formal bid",
+     "set_by": [
+      "state",
+      "local"
+     ],
+     "approver": null
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:mtny-small",
+     "topic": "amount",
+     "text": "At $1 million or less, an authorized officer sets the steps, which should be competitive where practicable. The guidelines give no number of quotes.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "estimated to involve the expenditure of $1.0 million or less",
+     "cite": null,
+     "url": "https://www.mta.info/document/50901",
+     "read": "once"
+    },
+    {
+     "id": "policy:mtny-coop",
+     "topic": "contract",
+     "text": "The MTA can use a contract of another public authority, the federal government, New York State, New York City or Nassau County when its board records why.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "May ride a contract of another public authority, GSA, New York State, New York City or Nassau County if the Board documents the reason.",
+     "cite": null,
+     "url": "https://www.mta.info/document/50901",
+     "read": "once"
+    },
+    {
+     "id": "policy:mtny-formal",
+     "topic": "amount",
+     "text": "Over $1 million, the MTA takes competitive bids, advertised for at least 15 business days.",
+     "from": 1000000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "estimated to involve the expenditure in excess of $1 million",
+     "cite": null,
+     "url": "https://www.mta.info/document/50901",
+     "read": "once"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 123888",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "MTA All Agency General Contract Procurement Guidelines",
+     "url": "https://www.mta.info/document/50901",
+     "dated": "May 28, 2025",
+     "saved_as": "research/documents/new-york/metropolitan-transportation-authority-all-agency-general-contract-procurement-guidelines.pdf",
+     "read": "once"
+    }
+   ],
+   "waiting": null,
+   "notes": [
+    "The MTA board votes on awards over $1 million made without competition, and on change orders over $1 million."
+   ],
+   "missing": [
+    "The MTA's guidelines for services."
+   ],
+   "law": {
+    "as": "NY special_district",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_ny_port-authority-of-new-york-and-new-jersey",
+   "name": "Port Authority of New York and New Jersey",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "NY",
+    "kind": "special_district",
+    "county": "New York",
+    "metro": "New York",
+    "people": null
+   },
+   "local": {
+    "status": "not_found",
+    "read_on": null,
+    "looked_on": "2026-12-25",
+    "found": "The authority's guide for vendors says it advertises for bids whenever practical, and gives no amount where that starts."
+   },
+   "limits": null,
+   "local_rules": [],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 80818",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "BuyBoard National",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the BuyBoard National member list",
+       "url": "https://app.buyboard.com/Reports/CurrentCustomers_National.pdf",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "HGACBuy",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the HGACBuy member list",
+       "url": "https://www.hgacbuy.org",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Its purchasing page",
+     "url": "https://www.panynj.gov/content/dam/port-authority/pdfs/become-a-vendor/guide-to-procurement.pdf",
+     "dated": null,
+     "saved_as": "research/documents/new-york/port-authority-of-new-york-and-new-jersey-a-guide-to-procurement-at-the-port-authority-of-new-york-and-new-jerse.pdf",
+     "read": "not_opened"
+    }
+   ],
+   "waiting": null,
+   "notes": [],
+   "missing": [
+    "Port Authority of New York and New Jersey's purchasing page. The authority's guide for vendors says it advertises for bids whenever practical, and gives no amount where that starts.",
+    "Purchasing policy or manual",
+    "The law that set it up, and its board's rules",
+    "Who can sign and approve, by amount",
+    "The vote or agreement to use each co-op",
+    "Rules for spending federal grants",
+    "Purchasing card policy"
+   ],
+   "law": {
+    "as": "NY special_district",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  }
+ ]
+}

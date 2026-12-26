@@ -1,0 +1,932 @@
+{
+ "metro": "Sacramento",
+ "agencies": [
+  {
+   "id": "gov_ca_sacramento-county",
+   "name": "Sacramento County",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "CA",
+    "kind": "county",
+    "county": "Out of State",
+    "metro": "Sacramento",
+    "people": 1611231
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-26",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Up to $100,000",
+     "from": 0,
+     "needs": "Not on file: ask purchasing",
+     "set_by": [],
+     "approver": null
+    },
+    {
+     "amount": "Over $100,000, up to $200,000",
+     "from": 100000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $200,000",
+     "from": 200000,
+     "needs": "A formal bid",
+     "set_by": [
+      "state",
+      "local"
+     ],
+     "approver": null
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:scc-formal",
+     "topic": "amount",
+     "text": "Over $100,000, goods and services need a formal competitive solicitation.",
+     "from": 100000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "shall be made pursuant to formal competitive solicitation (bids, proposals, reverse auctions, etc.",
+     "cite": null,
+     "url": "https://oce.saccounty.gov/us/en/policies/general-services/county-purchasing.html",
+     "read": "checked"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 17855",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "BuyBoard National",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the BuyBoard National member list",
+       "url": "https://app.buyboard.com/Reports/CurrentCustomers_National.pdf",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "HGACBuy",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the HGACBuy member list",
+       "url": "https://www.hgacbuy.org",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "Choice Partners",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Choice Partners member table",
+       "url": "https://www.choicepartners.org/view-members/",
+       "as_of": "2026-11-14"
+      }
+     }
+    },
+    {
+     "name": "E&I Cooperative Services",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the E&I member directory",
+       "url": "https://www.eandi.org/member-center/member-locator/",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Sacramento County Administrative Policy 8-2101, County Purchasing",
+     "url": "https://oce.saccounty.gov/us/en/policies/general-services/county-purchasing.html",
+     "dated": "March 2022",
+     "saved_as": "research/documents/sacramento/sacramento-county-county-purchasing-administrative-policy-manual-8-2101.html",
+     "read": "checked"
+    }
+   ],
+   "waiting": null,
+   "notes": [],
+   "missing": [
+    "Quote steps. They are in a guide open only to county staff.",
+    "The Board of Supervisors' approval line, and whether the county can use co-ops."
+   ],
+   "law": {
+    "as": "CA county",
+    "state": {
+     "more": [],
+     "not": [
+      "route:cak-repair-2m",
+      "route:cak-repair-9m",
+      "route:cak-services-50k",
+      "route:cak-no-bids",
+      "route:cak-rejected",
+      "route:cak-small-informal"
+     ]
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_ca_sacramento",
+   "name": "City of Sacramento",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "CA",
+    "kind": "municipality",
+    "county": "Out of State",
+    "metro": "Sacramento",
+    "people": 535798
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-26",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Up to $15,000",
+     "from": 0,
+     "needs": "No quotes needed",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $15,000, up to $100,000",
+     "from": 15000,
+     "needs": "Three quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $100,000, under $250,000",
+     "from": 100000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "$250,000 or more",
+     "from": 250000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": "City council"
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:sac-small",
+     "topic": "amount",
+     "text": "Up to $15,000, goods need no set number of quotes.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "No minimum number of price quotations is required.",
+     "cite": null,
+     "url": "https://www.cityofsacramento.gov/content/dam/portal/city-government/policies-procedures/ProcurementOfGoodsPolicy.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:sac-coop",
+     "topic": "contract",
+     "text": "The city can use a co-op agreement that was competitively bid. The procurement manager reviews it first.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "may obtain goods through competitively procured cooperative purchasing agreements",
+     "cite": null,
+     "url": "https://www.cityofsacramento.gov/content/dam/portal/city-government/policies-procedures/ProcurementOfGoodsPolicy.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:sac-three",
+     "topic": "amount",
+     "text": "Over $15,000 and up to $100,000, Sacramento asks at least three suppliers for quotes.",
+     "from": 15000,
+     "above": true,
+     "quotes": 3,
+     "approver": null,
+     "quote": "$15,001 to $100,000: ask at least three contractors, unless the buyer documents that the goods are not reasonably available from that many.",
+     "cite": null,
+     "url": "https://www.cityofsacramento.gov/content/dam/portal/city-government/policies-procedures/ProcurementOfGoodsPolicy.pdf",
+     "read": "once"
+    },
+    {
+     "id": "policy:sac-formal",
+     "topic": "amount",
+     "text": "Over $100,000, goods need advertised bids.",
+     "from": 100000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "IFBs or RFBs are required for the procurement of goods costing more than $100,000",
+     "cite": null,
+     "url": "https://www.cityofsacramento.gov/content/dam/portal/city-government/policies-procedures/ProcurementOfGoodsPolicy.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:sac-council",
+     "topic": "approve",
+     "text": "The city council awards contracts of $250,000 or more.",
+     "from": 250000,
+     "above": false,
+     "quotes": null,
+     "approver": "City council",
+     "quote": "Contracts of $250,000 or more must be awarded by the City Council.",
+     "cite": null,
+     "url": "https://www.cityofsacramento.gov/content/dam/portal/city-government/policies-procedures/ProcurementOfGoodsPolicy.pdf",
+     "read": "checked"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 18730",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "BuyBoard National",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the BuyBoard National member list",
+       "url": "https://app.buyboard.com/Reports/CurrentCustomers_National.pdf",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "HGACBuy",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the HGACBuy member list",
+       "url": "https://www.hgacbuy.org",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "Choice Partners",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Choice Partners member table",
+       "url": "https://www.choicepartners.org/view-members/",
+       "as_of": "2026-11-14"
+      }
+     }
+    },
+    {
+     "name": "E&I Cooperative Services",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the E&I member directory",
+       "url": "https://www.eandi.org/member-center/member-locator/",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "NPPGov",
+     "facts": {
+      "bought": {
+       "status": "lead",
+       "proof": "Contract authorization recommended: Zoll Medical, $6,000,000",
+       "url": "https://sacramento.legistar.com/LegislationDetail.aspx?FullText=1&GUID=00DFC87C-2335-4F29-B2FB-F867ED018115&ID=8237014",
+       "as_of": "2026-09-29"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "City of Sacramento Procurement of Goods Policy",
+     "url": "https://www.cityofsacramento.gov/content/dam/portal/city-government/policies-procedures/ProcurementOfGoodsPolicy.pdf",
+     "dated": "September 1, 2026",
+     "saved_as": "research/documents/sacramento/city-of-sacramento-procurement-of-goods-policy.pdf",
+     "read": "checked"
+    }
+   ],
+   "waiting": null,
+   "notes": [],
+   "missing": [
+    "The city's separate policies for services and public projects. This one covers goods."
+   ],
+   "law": {
+    "as": "CA municipality",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_ca_placer-county",
+   "name": "Placer County",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "CA",
+    "kind": "county",
+    "county": "Placer",
+    "metro": "Sacramento",
+    "people": 433822
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-25",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Up to $9,500",
+     "from": 0,
+     "needs": "No quotes needed",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $9,500, up to $50,000",
+     "from": 9500,
+     "needs": "Three quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": "Purchasing agent"
+    },
+    {
+     "amount": "Over $50,000, up to $200,000",
+     "from": 50000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": "Purchasing agent"
+    },
+    {
+     "amount": "Over $200,000",
+     "from": 200000,
+     "needs": "A formal bid",
+     "set_by": [
+      "state",
+      "local"
+     ],
+     "approver": "Board of Supervisors"
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:plc-small",
+     "topic": "amount",
+     "text": "At $9,500 or less, a department head can buy directly.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "$9,500 or less",
+     "cite": null,
+     "url": "https://www.placer.ca.gov/DocumentCenter/View/115800/Placer-County-Procurement-Policy-8-11-2026",
+     "read": "once"
+    },
+    {
+     "id": "policy:plc-coop",
+     "topic": "contract",
+     "text": "The county can use co-op programs without its own bid. The purchasing agent approves each request.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "must be approved by the Purchasing Agent or designee",
+     "cite": null,
+     "url": "https://www.placer.ca.gov/DocumentCenter/View/115800/Placer-County-Procurement-Policy-8-11-2026",
+     "read": "once"
+    },
+    {
+     "id": "policy:plc-three",
+     "topic": "amount",
+     "text": "Over $9,500 and up to $50,000, the county seeks at least three quotes.",
+     "from": 9500,
+     "above": true,
+     "quotes": 3,
+     "approver": null,
+     "quote": "A minimum of three quotes for the goods or services must be sought and evaluated",
+     "cite": null,
+     "url": "https://www.placer.ca.gov/DocumentCenter/View/115800/Placer-County-Procurement-Policy-8-11-2026",
+     "read": "once"
+    },
+    {
+     "id": "policy:plc-agent",
+     "topic": "approve",
+     "text": "The purchasing agent approves contracts over $9,500 and up to $200,000.",
+     "from": 9500,
+     "above": true,
+     "quotes": null,
+     "approver": "Purchasing agent",
+     "quote": "The Purchasing Agent or designee up to $200,000.",
+     "cite": null,
+     "url": "https://www.placer.ca.gov/DocumentCenter/View/115800/Placer-County-Procurement-Policy-8-11-2026",
+     "read": "once"
+    },
+    {
+     "id": "policy:plc-formal",
+     "topic": "amount",
+     "text": "Over $50,000, the county runs a formal solicitation.",
+     "from": 50000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "with an estimated total cost of more than $50,000.",
+     "cite": null,
+     "url": "https://www.placer.ca.gov/DocumentCenter/View/115800/Placer-County-Procurement-Policy-8-11-2026",
+     "read": "once"
+    },
+    {
+     "id": "policy:plc-board",
+     "topic": "approve",
+     "text": "The Board of Supervisors approves contracts over $200,000.",
+     "from": 200000,
+     "above": true,
+     "quotes": null,
+     "approver": "Board of Supervisors",
+     "quote": "All contracts with a total cost of more than $200,000",
+     "cite": null,
+     "url": "https://www.placer.ca.gov/DocumentCenter/View/115800/Placer-County-Procurement-Policy-8-11-2026",
+     "read": "once"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 14609",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "HGACBuy",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the HGACBuy member list",
+       "url": "https://www.hgacbuy.org",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Placer County Procurement Policy",
+     "url": "https://www.placer.ca.gov/DocumentCenter/View/115800/Placer-County-Procurement-Policy-8-11-2026",
+     "dated": "August 11, 2026",
+     "saved_as": null,
+     "read": "once"
+    }
+   ],
+   "waiting": null,
+   "notes": [],
+   "missing": [],
+   "law": {
+    "as": "CA county",
+    "state": {
+     "more": [],
+     "not": [
+      "route:cak-small-500k",
+      "route:cak-repair-2m",
+      "route:cak-repair-9m",
+      "route:cak-services-50k"
+     ]
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_ca_sacramento-city-usd",
+   "name": "Sacramento City Unified School District",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "CA",
+    "kind": "school_district",
+    "county": "Sacramento",
+    "metro": "Sacramento",
+    "people": 38268
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-25",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Under $7,500",
+     "from": 0,
+     "needs": "One quote",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "From $7,500, under $20,000",
+     "from": 7500,
+     "needs": "Two quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "From $20,000, up to $114,800",
+     "from": 20000,
+     "needs": "Three quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $114,800, up to $119,100",
+     "from": 114800,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": "Board of Education"
+    },
+    {
+     "amount": "Over $119,100",
+     "from": 119100,
+     "needs": "A formal bid",
+     "set_by": [
+      "state",
+      "local"
+     ],
+     "approver": "Board of Education"
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:scs-one",
+     "topic": "amount",
+     "text": "Under $7,500, one price source is enough, such as a phone or email price.",
+     "from": null,
+     "above": false,
+     "quotes": 1,
+     "approver": null,
+     "quote": "Up to $7,499 needs only a price source, such as a phone or email price.",
+     "cite": null,
+     "url": "https://scusd.edu/sites/main/files/file-attachments/scusd_procurement_procedure_requirements_jan._2025.pdf",
+     "read": "once"
+    },
+    {
+     "id": "policy:scs-coop",
+     "topic": "contract",
+     "text": "The district can use state schedule, joint powers and other agencies' contracts. Another agency's contract needs a Board resolution.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "CMAS, joint powers and piggyback contracts are allowed at any amount. Piggyback use needs a Board resolution that it is in the district's best interest.",
+     "cite": null,
+     "url": "https://scusd.edu/sites/main/files/file-attachments/scusd_procurement_procedure_requirements_jan._2025.pdf",
+     "read": "once"
+    },
+    {
+     "id": "policy:scs-two",
+     "topic": "amount",
+     "text": "From $7,500 to $20,000, the district gets two quotes.",
+     "from": 7500,
+     "above": false,
+     "quotes": 2,
+     "approver": null,
+     "quote": "$7,500 to $19,999: two quotes.",
+     "cite": null,
+     "url": "https://scusd.edu/sites/main/files/file-attachments/scusd_procurement_procedure_requirements_jan._2025.pdf",
+     "read": "once"
+    },
+    {
+     "id": "policy:scs-three",
+     "topic": "amount",
+     "text": "From $20,000 to $114,800, the district gets three written quotes.",
+     "from": 20000,
+     "above": false,
+     "quotes": 3,
+     "approver": null,
+     "quote": "Provide three (3) written quotes,",
+     "cite": null,
+     "url": "https://scusd.edu/sites/main/files/file-attachments/scusd_procurement_procedure_requirements_jan._2025.pdf",
+     "read": "once"
+    },
+    {
+     "id": "policy:scs-formal",
+     "topic": "amount",
+     "text": "Over $114,800, the district takes formal bids. This is the state's 2025 line, which changes each January.",
+     "from": 114800,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "> $114,800",
+     "cite": null,
+     "url": "https://scusd.edu/sites/main/files/file-attachments/scusd_procurement_procedure_requirements_jan._2025.pdf",
+     "read": "once"
+    },
+    {
+     "id": "policy:scs-board",
+     "topic": "approve",
+     "text": "The Board of Education approves purchases over $114,800.",
+     "from": 114800,
+     "above": true,
+     "quotes": null,
+     "approver": "Board of Education",
+     "quote": "Board of Education approves all purchases that exceed the bid threshold of $114,800",
+     "cite": null,
+     "url": "https://scusd.edu/sites/main/files/file-attachments/scusd_procurement_procedure_requirements_jan._2025.pdf",
+     "read": "once"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 26156",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "E&I Cooperative Services",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the E&I member directory",
+       "url": "https://www.eandi.org/member-center/member-locator/",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Sacramento City Unified School District Procurement Threshold Limits",
+     "url": "https://scusd.edu/sites/main/files/file-attachments/scusd_procurement_procedure_requirements_jan._2025.pdf",
+     "dated": "January 2025",
+     "saved_as": null,
+     "read": "once"
+    }
+   ],
+   "waiting": null,
+   "notes": [],
+   "missing": [],
+   "law": {
+    "as": "CA school_district",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_ca_sacramento-regional-transit-district",
+   "name": "Sacramento Regional Transit District",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "CA",
+    "kind": "special_district",
+    "county": "Sacramento",
+    "metro": "Sacramento",
+    "people": null
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-26",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Up to $3,000",
+     "from": 0,
+     "needs": "No quotes needed",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $3,000, up to $125,000",
+     "from": 3000,
+     "needs": "Three quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $125,000, up to $150,000",
+     "from": 125000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $150,000",
+     "from": 150000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": "Board of Directors"
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:srtd-coop",
+     "topic": "contract",
+     "text": "The district can use other public entities' contracts if their bidding met its ordinance.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "enter into cooperative purchasing agreements for SUPPLIES or SERVICES through contracts of other public entities",
+     "cite": null,
+     "url": "https://www.sacrt.com/wp-content/uploads/ORD_2022-12-001.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:srtd-three",
+     "topic": "amount",
+     "text": "Over $3,000 and up to $125,000, supplies need at least three quotes, written or spoken, where practicable.",
+     "from": 3000,
+     "above": true,
+     "quotes": 3,
+     "approver": null,
+     "quote": "a minimum of three quotations shall be obtained, either written or oral, which permit prices and other terms to be compared.",
+     "cite": null,
+     "url": "https://www.sacrt.com/wp-content/uploads/ORD_2022-12-001.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:srtd-formal",
+     "topic": "amount",
+     "text": "Over $125,000, supplies need advertised bids or proposals. The line is $150,000 for nonprofessional services and $5,000 for public works.",
+     "from": 125000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "federally-funded PUBLIC WORKS CONTRACTS over $5,000 or SUPPLY CONTRACTS over $125,000",
+     "cite": null,
+     "url": "https://www.sacrt.com/wp-content/uploads/ORD_2022-12-001.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:srtd-board",
+     "topic": "approve",
+     "text": "The Board approves contracts over $150,000.",
+     "from": 150000,
+     "above": true,
+     "quotes": null,
+     "approver": "Board of Directors",
+     "quote": "all CONTRACTs involving an expenditure exceeding $150,000 must be awarded and/or approved by the BOARD.",
+     "cite": null,
+     "url": "https://www.sacrt.com/wp-content/uploads/ORD_2022-12-001.pdf",
+     "read": "checked"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 105094",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Sacramento Regional Transit District Procurement Ordinance",
+     "url": "https://www.sacrt.com/wp-content/uploads/ORD_2022-12-001.pdf",
+     "dated": "December 12, 2022",
+     "saved_as": "research/documents/sacramento/sacramento-regional-transit-district-procurement-ordinance-title-i-as-amended-and-restated.pdf",
+     "read": "checked"
+    }
+   ],
+   "waiting": null,
+   "notes": [],
+   "missing": [
+    "What a purchase of $3,000 or less needs."
+   ],
+   "law": {
+    "as": "CA special_district",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  }
+ ]
+}

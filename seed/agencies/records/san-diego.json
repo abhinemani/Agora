@@ -1,0 +1,894 @@
+{
+ "metro": "San Diego",
+ "agencies": [
+  {
+   "id": "gov_ca_san-diego-county",
+   "name": "San Diego County",
+   "also_called": [
+    "County of San Diego"
+   ],
+   "jurisdiction": {
+    "state": "CA",
+    "kind": "county",
+    "county": "Out of State",
+    "metro": "San Diego",
+    "people": 3298799
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-26",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Up to $4,000",
+     "from": 0,
+     "needs": "No quotes needed",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $4,000, up to $10,000",
+     "from": 4000,
+     "needs": "Three quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $10,000, up to $500,000",
+     "from": 10000,
+     "needs": "Quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $500,000, up to $2,000,000",
+     "from": 500000,
+     "needs": "A formal bid",
+     "set_by": [
+      "state",
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $2,000,000",
+     "from": 2000000,
+     "needs": "A formal bid",
+     "set_by": [
+      "state",
+      "local"
+     ],
+     "approver": "Board of Supervisors"
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:sdc-coop",
+     "topic": "contract",
+     "text": "The county can use another government's competitive contract or a co-op agreement, for the same goods at the same or a lower price.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "The County may use competitively awarded government contracts or cooperative agreements to acquire the same commodities or services at the same or lower price.",
+     "cite": null,
+     "url": "https://www.sandiegocounty.gov/content/dam/sdc/purchasing/docs/dpc_procurement_manual.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:sdc-card",
+     "topic": "amount",
+     "text": "A purchasing card purchase over $4,000 needs at least three quotes.",
+     "from": 4000,
+     "above": true,
+     "quotes": 3,
+     "approver": null,
+     "quote": "Cardholders are required to obtain at least three quotes for purchases",
+     "cite": null,
+     "url": "https://www.sandiegocounty.gov/content/dam/sdc/purchasing/docs/dpc_procurement_manual.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:sdc-rfq",
+     "topic": "amount",
+     "text": "Up to $500,000 a year, the county typically uses a request for quotes.",
+     "from": 10000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "For procurements of goods and services up to $500,000 a Request for Quotation (RFQ) is typically used.",
+     "cite": null,
+     "url": "https://www.sandiegocounty.gov/content/sdc/purchasing/DoingBusiness.html",
+     "read": "checked"
+    },
+    {
+     "id": "policy:sdc-formal",
+     "topic": "amount",
+     "text": "Over $500,000 a year, the county uses formal bids or proposals. The manual names no amount for these, so Agora reads it from where requests for quotes end.",
+     "from": 500000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "For procurements of goods and services up to $500,000 a Request for Quotation (RFQ) is typically used.",
+     "cite": null,
+     "url": "https://www.sandiegocounty.gov/content/sdc/purchasing/DoingBusiness.html",
+     "read": "checked"
+    },
+    {
+     "id": "policy:sdc-board",
+     "topic": "approve",
+     "text": "The Board of Supervisors approves negotiated awards over $2 million a year. Formal bids have no such limit.",
+     "from": 2000000,
+     "above": true,
+     "quotes": null,
+     "approver": "Board of Supervisors",
+     "quote": "requires Board of Supervisors approval where the annual value exceeds $2,000,000.",
+     "cite": null,
+     "url": "https://www.sandiegocounty.gov/content/dam/sdc/purchasing/docs/dpc_procurement_manual.pdf",
+     "read": "checked"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 45032",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "HGACBuy",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the HGACBuy member list",
+       "url": "https://www.hgacbuy.org",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "Choice Partners",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Choice Partners member table",
+       "url": "https://www.choicepartners.org/view-members/",
+       "as_of": "2026-11-14"
+      }
+     }
+    },
+    {
+     "name": "E&I Cooperative Services",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the E&I member directory",
+       "url": "https://www.eandi.org/member-center/member-locator/",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "County of San Diego Procurement Manual",
+     "url": "https://www.sandiegocounty.gov/content/dam/sdc/purchasing/docs/dpc_procurement_manual.pdf",
+     "dated": "April 2026",
+     "saved_as": "research/documents/san-diego/county-of-san-diego-procurement-manual-department-of-purchasing-and-contracting.pdf",
+     "read": "checked"
+    },
+    {
+     "label": "County of San Diego, Doing Business with the County",
+     "url": "https://www.sandiegocounty.gov/content/sdc/purchasing/DoingBusiness.html",
+     "dated": null,
+     "saved_as": "research/documents/san-diego/county-of-san-diego-doing-business-with-the-county.html",
+     "read": "checked"
+    }
+   ],
+   "waiting": null,
+   "notes": [],
+   "missing": [],
+   "law": {
+    "as": "CA county",
+    "state": {
+     "more": [],
+     "not": [
+      "route:cak-repair-9m",
+      "route:cak-services-50k",
+      "route:cak-no-bids",
+      "route:cak-rejected",
+      "route:cak-small-informal"
+     ]
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_ca_san-diego",
+   "name": "City of San Diego",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "CA",
+    "kind": "municipality",
+    "county": "Out of State",
+    "metro": "San Diego",
+    "people": 1404452
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-26",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Up to $25,000",
+     "from": 0,
+     "needs": "One quote",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $25,000, up to $50,000",
+     "from": 25000,
+     "needs": "Two quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $50,000, under $150,000",
+     "from": 50000,
+     "needs": "Five quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "From $150,000, up to $3,000,000",
+     "from": 150000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $3,000,000",
+     "from": 3000000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": "City Council"
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:sdg-one",
+     "topic": "amount",
+     "text": "Up to $25,000, the department gets one quote.",
+     "from": null,
+     "above": false,
+     "quotes": 1,
+     "approver": null,
+     "quote": "Up to $25,000 1 quote",
+     "cite": null,
+     "url": "https://www.sandiego.gov/sites/default/files/sd_procurement_manual.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:sdg-coop",
+     "topic": "contract",
+     "text": "The city may use co-op contracts.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "SDMC allows the City to engage in cooperative purchasing agreements.",
+     "cite": null,
+     "url": "https://www.sandiego.gov/sites/default/files/sd_procurement_manual.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:sdg-two",
+     "topic": "amount",
+     "text": "Over $25,000 and up to $50,000, it gets two quotes.",
+     "from": 25000,
+     "above": true,
+     "quotes": 2,
+     "approver": null,
+     "quote": "$25,000.01 - 2 quotes",
+     "cite": null,
+     "url": "https://www.sandiego.gov/sites/default/files/sd_procurement_manual.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:sdg-five",
+     "topic": "amount",
+     "text": "Over $50,000 and under $150,000, it gets five quotes.",
+     "from": 50000,
+     "above": true,
+     "quotes": 5,
+     "approver": null,
+     "quote": "$50,000.01 - 5 quotes",
+     "cite": null,
+     "url": "https://www.sandiego.gov/sites/default/files/sd_procurement_manual.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:sdg-formal",
+     "topic": "amount",
+     "text": "At $150,000 or more, the city takes formal bids.",
+     "from": 150000,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "$150,000 Formal Bid",
+     "cite": null,
+     "url": "https://www.sandiego.gov/sites/default/files/sd_procurement_manual.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:sdg-council",
+     "topic": "approve",
+     "text": "Over $3 million, the City Council approves.",
+     "from": 3000000,
+     "above": true,
+     "quotes": null,
+     "approver": "City Council",
+     "quote": "Contracts for goods and services worth over $3 million must go to City Council for approval.",
+     "cite": null,
+     "url": "https://www.sandiego.gov/sites/default/files/sd_procurement_manual.pdf",
+     "read": "checked"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 150786",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "BuyBoard National",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the BuyBoard National member list",
+       "url": "https://app.buyboard.com/Reports/CurrentCustomers_National.pdf",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "HGACBuy",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the HGACBuy member list",
+       "url": "https://www.hgacbuy.org",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "Choice Partners",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Choice Partners member table",
+       "url": "https://www.choicepartners.org/view-members/",
+       "as_of": "2026-11-14"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "City of San Diego Procurement Manual",
+     "url": "https://www.sandiego.gov/sites/default/files/sd_procurement_manual.pdf",
+     "dated": null,
+     "saved_as": "seed/rules/source/ca-san-diego-procurement-manual.pdf",
+     "read": "checked"
+    }
+   ],
+   "waiting": null,
+   "notes": [
+    "A contract longer than five years also goes to the City Council."
+   ],
+   "missing": [
+    "The manual's date.",
+    "Who approves under $3 million."
+   ],
+   "law": {
+    "as": "CA municipality",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_ca_san-diego-usd",
+   "name": "San Diego Unified School District",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "CA",
+    "kind": "school_district",
+    "county": "Out of State",
+    "metro": "San Diego",
+    "people": 95492
+   },
+   "local": {
+    "status": "not_found",
+    "read_on": null,
+    "looked_on": "2026-12-25",
+    "found": "The district has a purchasing regulation. The file couldn't be opened."
+   },
+   "limits": [
+    {
+     "amount": "Up to $119,100",
+     "from": 0,
+     "needs": "No state bid",
+     "set_by": [
+      "state"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $119,100",
+     "from": 119100,
+     "needs": "A formal bid",
+     "set_by": [
+      "state"
+     ],
+     "approver": null
+    }
+   ],
+   "local_rules": [],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 6121",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "HGACBuy",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the HGACBuy member list",
+       "url": "https://www.hgacbuy.org",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "E&I Cooperative Services",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the E&I member directory",
+       "url": "https://www.eandi.org/member-center/member-locator/",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Its purchasing page",
+     "url": "https://birdrock.sandiegounified.org//UserFiles/DBFiles/server_27732394/202001/28203563/3300_ar_procurement_system.pdf",
+     "dated": null,
+     "saved_as": null,
+     "read": "not_opened"
+    }
+   ],
+   "waiting": null,
+   "notes": [],
+   "missing": [
+    "San Diego Unified School District's purchasing page. The district has a purchasing regulation. The file couldn't be opened.",
+    "Board policy on purchasing",
+    "Purchasing policy or manual",
+    "Who can sign and approve, by amount",
+    "The vote or agreement to use each co-op",
+    "Rules for spending federal grants",
+    "Purchasing card policy"
+   ],
+   "law": {
+    "as": "CA school_district",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_ca_san-diego-association-of-governments",
+   "name": "San Diego Association of Governments",
+   "also_called": [
+    "SANDAG"
+   ],
+   "jurisdiction": {
+    "state": "CA",
+    "kind": "special_district",
+    "county": "San Diego",
+    "metro": "San Diego",
+    "people": null
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-26",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Up to $10,000",
+     "from": 0,
+     "needs": "One quote",
+     "set_by": [
+      "local"
+     ],
+     "approver": "Chief executive officer"
+    },
+    {
+     "amount": "Over $10,000, up to $150,000",
+     "from": 10000,
+     "needs": "Three quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": "Chief executive officer"
+    },
+    {
+     "amount": "Over $150,000, under $5,000,000",
+     "from": 150000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": "Chief executive officer"
+    },
+    {
+     "amount": "$5,000,000 or more",
+     "from": 5000000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": "Board of Directors"
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:sndg-small",
+     "topic": "amount",
+     "text": "Up to $10,000, SANDAG needs a bid only from the vendor it picks.",
+     "from": null,
+     "above": false,
+     "quotes": 1,
+     "approver": null,
+     "quote": "A bid is only required from the vendor of choice",
+     "cite": null,
+     "url": "https://www.sandag.org/-/media/SANDAG/Documents/PDF/about/about-SANDAG/bylaws-and-policies/board-policy-no-016.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:sndg-ceo",
+     "topic": "approve",
+     "text": "The chief executive approves awards.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "Chief executive officer",
+     "quote": "The CEO approves awards.",
+     "cite": null,
+     "url": "https://www.sandag.org/-/media/SANDAG/Documents/PDF/about/about-SANDAG/bylaws-and-policies/board-policy-no-016.pdf",
+     "read": "once"
+    },
+    {
+     "id": "policy:sndg-three",
+     "topic": "amount",
+     "text": "Over $10,000, goods need bids from at least three suppliers, written or documented. Services up to $150,000 need quotes from an adequate number of sources.",
+     "from": 10000,
+     "above": true,
+     "quotes": 3,
+     "approver": null,
+     "quote": "written bids or document oral bids from at least three suppliers",
+     "cite": null,
+     "url": "https://www.sandag.org/-/media/SANDAG/Documents/PDF/about/about-SANDAG/bylaws-and-policies/board-policy-no-016.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:sndg-formal",
+     "topic": "amount",
+     "text": "Over $150,000, services need written proposals. The line for construction is $50,000.",
+     "from": 150000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "solicit proposals in writing",
+     "cite": null,
+     "url": "https://www.sandag.org/-/media/SANDAG/Documents/PDF/about/about-SANDAG/bylaws-and-policies/board-policy-no-016.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:sndg-board",
+     "topic": "approve",
+     "text": "The Board approves service and job order awards of $5 million or more.",
+     "from": 5000000,
+     "above": false,
+     "quotes": null,
+     "approver": "Board of Directors",
+     "quote": "The Board approves service and job order solicitations or awards of $5,000,000 or more",
+     "cite": null,
+     "url": "https://www.sandag.org/-/media/SANDAG/Documents/PDF/about/about-SANDAG/bylaws-and-policies/board-policy-no-016.pdf",
+     "read": "once"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 18744",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "HGACBuy",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the HGACBuy member list",
+       "url": "https://www.hgacbuy.org",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "SANDAG Board Policy 016, Procurement and Contracting",
+     "url": "https://www.sandag.org/-/media/SANDAG/Documents/PDF/about/about-SANDAG/bylaws-and-policies/board-policy-no-016.pdf",
+     "dated": "April 2025",
+     "saved_as": "research/documents/san-diego/sandag-board-policy-no-016-procurement-and-contracting.pdf",
+     "read": "checked"
+    }
+   ],
+   "waiting": null,
+   "notes": [],
+   "missing": [
+    "The amount above which goods need formal bids, and whether SANDAG can use another agency's contract."
+   ],
+   "law": {
+    "as": "CA special_district",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_ca_san-diego-metropolitan-transit",
+   "name": "San Diego Metropolitan Transit System",
+   "also_called": [
+    "San Diego Metropolitan Transit"
+   ],
+   "jurisdiction": {
+    "state": "CA",
+    "kind": "special_district",
+    "county": "San Diego",
+    "metro": "San Diego",
+    "people": null
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-26",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Up to $3,500",
+     "from": 0,
+     "needs": "One quote",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $3,500, up to $100,000",
+     "from": 3500,
+     "needs": "Three quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $100,000",
+     "from": 100000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:mts-one",
+     "topic": "amount",
+     "text": "At $3,500 or less, MTS gets at least one documented quote.",
+     "from": null,
+     "above": false,
+     "quotes": 1,
+     "approver": null,
+     "quote": "MTS shall solicit at least one documented quote.",
+     "cite": null,
+     "url": "https://www.sdmts.com/sites/default/files/policy.52.procurement_of_goods_and_services_0.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:mts-coop",
+     "topic": "contract",
+     "text": "MTS can join other agencies in one joint solicitation.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "may also join other agencies in a joint procurement to issue a single solicitation",
+     "cite": null,
+     "url": "https://www.sdmts.com/sites/default/files/policy.52.procurement_of_goods_and_services_0.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:mts-three",
+     "topic": "amount",
+     "text": "Over $3,500 and up to $100,000, goods and services need at least three documented quotes.",
+     "from": 3500,
+     "above": true,
+     "quotes": 3,
+     "approver": null,
+     "quote": "shall seek not less than three documented quotations/submissions",
+     "cite": null,
+     "url": "https://www.sdmts.com/sites/default/files/policy.52.procurement_of_goods_and_services_0.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:mts-formal",
+     "topic": "amount",
+     "text": "Over $100,000, goods and services need a formal, advertised procurement. The line for construction is $50,000.",
+     "from": 100000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "More than $50,000 for construction services and more than $100,000 for goods and other services",
+     "cite": null,
+     "url": "https://www.sdmts.com/sites/default/files/policy.52.procurement_of_goods_and_services_0.pdf",
+     "read": "checked"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 46607",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "San Diego Metropolitan Transit System Policy 52, Procurement",
+     "url": "https://www.sdmts.com/sites/default/files/policy.52.procurement_of_goods_and_services_0.pdf",
+     "dated": "January 1, 2018",
+     "saved_as": "research/documents/san-diego/san-diego-metropolitan-transit-system-policies-and-procedures-no-52-procurement-of-goods-and-services.pdf",
+     "read": "checked"
+    }
+   ],
+   "waiting": null,
+   "notes": [
+    "A second copy of this policy on the same site hasn't been read and may be newer."
+   ],
+   "missing": [
+    "Who approves by amount. It is in Board Policy 41, which hasn't been read."
+   ],
+   "law": {
+    "as": "CA special_district",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  }
+ ]
+}

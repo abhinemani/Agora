@@ -1,0 +1,746 @@
+{
+ "metro": "Detroit",
+ "agencies": [
+  {
+   "id": "gov_mi_wayne-county",
+   "name": "Wayne County",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "MI",
+    "kind": "county",
+    "county": "Wayne",
+    "metro": "Detroit",
+    "people": 1771063
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-26",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Up to $5,000",
+     "from": 0,
+     "needs": "No quotes needed",
+     "set_by": [
+      "local"
+     ],
+     "approver": "County executive"
+    },
+    {
+     "amount": "Over $5,000, up to $50,000",
+     "from": 5000,
+     "needs": "Three quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": "County executive"
+    },
+    {
+     "amount": "Over $50,000, under $150,000",
+     "from": 50000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": "County executive"
+    },
+    {
+     "amount": "$150,000 or more",
+     "from": 150000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": "County Commission"
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:way-small",
+     "topic": "amount",
+     "text": "Up to $5,000, the county needs no quotes if the price is fair.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Any purchase not exceeding $5,000 may be accomplished without securing competitive quotations if the prices are considered to be fair and reasonable.",
+     "cite": null,
+     "url": "https://www.waynecountymi.gov/files/content/mainsite/v/12/government/departments/management-budget/procurement/procurement-ordinance.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:way-ceo",
+     "topic": "approve",
+     "text": "The county executive approves under $150,000.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "County executive",
+     "quote": "The Chief Executive Officer is delegated the authority to fully approve and execute contracts for or on behalf of the Executive Branch of less than $150,000.00 for supplies and services",
+     "cite": null,
+     "url": "https://www.waynecountymi.gov/files/content/mainsite/v/12/government/departments/management-budget/procurement/procurement-ordinance.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:way-coop",
+     "topic": "contract",
+     "text": "The purchasing director may use co-op contracts, such as Michigan's own and GSA's.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Examples of such cooperative purchasing is State of Michigan contracts, U.S. General Services Administration (GSA) contracts",
+     "cite": null,
+     "url": "https://www.waynecountymi.gov/files/content/mainsite/v/12/government/departments/management-budget/procurement/procurement-ordinance.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:way-quotes",
+     "topic": "amount",
+     "text": "Over $5,000 and up to $50,000, it asks at least three suppliers for quotes.",
+     "from": 5000,
+     "above": true,
+     "quotes": 3,
+     "approver": null,
+     "quote": "solicitations of verbal or written quotes from a minimum of three qualified sources of supply shall be made",
+     "cite": null,
+     "url": "https://www.waynecountymi.gov/files/content/mainsite/v/12/government/departments/management-budget/procurement/procurement-ordinance.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:way-formal",
+     "topic": "amount",
+     "text": "Over $50,000, the county takes sealed bids or proposals.",
+     "from": 50000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "Any contract not exceeding $50,000 may be made in accordance with the small purchase procedures",
+     "cite": null,
+     "url": "https://www.waynecountymi.gov/files/content/mainsite/v/12/government/departments/management-budget/procurement/procurement-ordinance.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:way-commission",
+     "topic": "approve",
+     "text": "At $150,000 or more, the County Commission votes.",
+     "from": 150000,
+     "above": false,
+     "quotes": null,
+     "approver": "County Commission",
+     "quote": "Payment requests of $150,000.00 or more shall require a resolution of the County Commission",
+     "cite": null,
+     "url": "https://www.waynecountymi.gov/files/content/mainsite/v/12/government/departments/management-budget/procurement/procurement-ordinance.pdf",
+     "read": "checked"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 8883",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "1GPA",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the 1GPA member list, an old copy",
+       "url": "https://1gpa.org/about-us/faq/",
+       "as_of": "2023-08-28"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Wayne County Procurement Ordinance",
+     "url": "https://www.waynecountymi.gov/files/content/mainsite/v/12/government/departments/management-budget/procurement/procurement-ordinance.pdf",
+     "dated": "March 2, 2026",
+     "saved_as": "seed/rules/source/mi-wayne-county-procurement-ordinance-2026.pdf",
+     "read": "checked"
+    }
+   ],
+   "waiting": null,
+   "notes": [
+    "Co-op purchases over $10,000 are reported to the County Commission every quarter."
+   ],
+   "missing": [],
+   "law": {
+    "as": "MI county",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_mi_oakland-county",
+   "name": "Oakland County",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "MI",
+    "kind": "county",
+    "county": "Oakland",
+    "metro": "Detroit",
+    "people": 1296888
+   },
+   "local": {
+    "status": "not_found",
+    "read_on": null,
+    "looked_on": "2026-12-25",
+    "found": "The county publishes its purchasing policies. The page couldn't be opened from here."
+   },
+   "limits": [
+    {
+     "amount": "Any amount",
+     "from": 0,
+     "needs": "Not on file: ask purchasing",
+     "set_by": [],
+     "approver": null
+    }
+   ],
+   "local_rules": [],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 54046",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "HGACBuy",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the HGACBuy member list",
+       "url": "https://www.hgacbuy.org",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Its purchasing page",
+     "url": "https://oakgov.com/government/purchasing/about-us/policies-procedures",
+     "dated": null,
+     "saved_as": "research/documents/detroit/oakland-county-purchasing-policies-and-procedures.html",
+     "read": "not_opened"
+    }
+   ],
+   "waiting": null,
+   "notes": [],
+   "missing": [
+    "Oakland County's purchasing page. The county publishes its purchasing policies. The page couldn't be opened from here.",
+    "Purchasing policy or manual",
+    "Court or board orders on purchasing",
+    "Who can sign and approve, by amount",
+    "The vote or agreement to use each co-op",
+    "Rules for spending federal grants",
+    "Purchasing card policy"
+   ],
+   "law": {
+    "as": "MI county",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_mi_detroit",
+   "name": "City of Detroit",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "MI",
+    "kind": "municipality",
+    "county": "Wayne",
+    "metro": "Detroit",
+    "people": 645705
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-25",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Up to $2,000",
+     "from": 0,
+     "needs": "No quotes needed",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $2,000, under $10,000",
+     "from": 2000,
+     "needs": "Three quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "From $10,000, under $25,000",
+     "from": 10000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "$25,000 or more",
+     "from": 25000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": "City council"
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:det-small",
+     "topic": "amount",
+     "text": "Up to $2,000, Detroit needs no quotes.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "No quotes necessary",
+     "cite": null,
+     "url": "https://detroitmi.gov/sites/detroitmi.localhost/files/2026-08/Procurement%20Planning%20and%20Management%20for%20HUD-Funded%20Programs_0.pdf",
+     "read": "once"
+    },
+    {
+     "id": "policy:det-quotes",
+     "topic": "amount",
+     "text": "From $2,001 to $9,999, Detroit gets three quotes.",
+     "from": 2000,
+     "above": true,
+     "quotes": 3,
+     "approver": null,
+     "quote": "Requires three quotes",
+     "cite": null,
+     "url": "https://detroitmi.gov/sites/detroitmi.localhost/files/2026-08/Procurement%20Planning%20and%20Management%20for%20HUD-Funded%20Programs_0.pdf",
+     "read": "once"
+    },
+    {
+     "id": "policy:det-formal",
+     "topic": "amount",
+     "text": "At $10,000 or more, Detroit takes competitive bids.",
+     "from": 10000,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "the City requires a competitive bid for all purchases equal to or greater than $10,000",
+     "cite": null,
+     "url": "https://detroitmi.gov/sites/detroitmi.localhost/files/2026-08/Procurement%20Planning%20and%20Management%20for%20HUD-Funded%20Programs_0.pdf",
+     "read": "once"
+    },
+    {
+     "id": "policy:det-council",
+     "topic": "approve",
+     "text": "The city council approves purchases of $25,000 or more.",
+     "from": 25000,
+     "above": false,
+     "quotes": null,
+     "approver": "City council",
+     "quote": "Requires City Council Approval",
+     "cite": null,
+     "url": "https://detroitmi.gov/sites/detroitmi.localhost/files/2026-08/Procurement%20Planning%20and%20Management%20for%20HUD-Funded%20Programs_0.pdf",
+     "read": "once"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 20806",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "BuyBoard National",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the BuyBoard National member list",
+       "url": "https://app.buyboard.com/Reports/CurrentCustomers_National.pdf",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "City of Detroit, Procurement Planning and Management for HUD-Funded Programs",
+     "url": "https://detroitmi.gov/sites/detroitmi.localhost/files/2026-08/Procurement%20Planning%20and%20Management%20for%20HUD-Funded%20Programs_0.pdf",
+     "dated": "June 23, 2026",
+     "saved_as": null,
+     "read": "once"
+    }
+   ],
+   "waiting": null,
+   "notes": [
+    "Contracts over $750,000 also go to a Mayor's office agenda, the research says."
+   ],
+   "missing": [
+    "The city's procurement ordinance, chapter 17. These lines come from its procedure for federally funded housing programs, which states the city's limits beside the federal ones.",
+    "Whether the city can use co-ops."
+   ],
+   "law": {
+    "as": "MI municipality",
+    "state": {
+     "more": [],
+     "not": [
+      "route:mic-township-fire"
+     ]
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_mi_detroit-public-schools-community-district",
+   "name": "Detroit Public Schools Community District",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "MI",
+    "kind": "school_district",
+    "county": "Wayne",
+    "metro": "Detroit",
+    "people": 48271
+   },
+   "local": {
+    "status": "not_found",
+    "read_on": null,
+    "looked_on": "2026-12-25",
+    "found": "The school board's purchasing policy, from February 2, 2018, names no everyday dollar limits. It points to a procurement manual that didn't turn up. It does encourage joint buying with other governments."
+   },
+   "limits": [
+    {
+     "amount": "Under $20,959",
+     "from": 0,
+     "needs": "No state bid",
+     "set_by": [
+      "state"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "$20,959 or more",
+     "from": 20959,
+     "needs": "A formal bid",
+     "set_by": [
+      "state"
+     ],
+     "approver": null
+    }
+   ],
+   "local_rules": [],
+   "disagreements": [
+    "Michigan's school law prints $20,959 and raises it every year. Agora's 50-state research found $32,306 for 2026–27, from a second-hand source."
+   ],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 12492",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "BuyBoard National",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the BuyBoard National member list",
+       "url": "https://app.buyboard.com/Reports/CurrentCustomers_National.pdf",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Its purchasing page",
+     "url": "https://resources.finalsite.net/images/v1727223153/detroitk12org/efjbksyjh5foughldpav/po6320_purchasing.pdf",
+     "dated": null,
+     "saved_as": "research/documents/detroit/detroit-public-schools-community-district-policy-6320-purchasing.pdf",
+     "read": "not_opened"
+    }
+   ],
+   "waiting": null,
+   "notes": [],
+   "missing": [
+    "Detroit Public Schools Community District's purchasing page. The school board's purchasing policy, from February 2, 2018, names no everyday dollar limits. It points to a procurement manual that didn't turn up. It does encourage joint buying with other governments.",
+    "Board policy on purchasing",
+    "Purchasing policy or manual",
+    "Who can sign and approve, by amount",
+    "The vote or agreement to use each co-op",
+    "Rules for spending federal grants",
+    "Purchasing card policy"
+   ],
+   "law": {
+    "as": "MI school_district",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_mi_wayne-county-airport-authority",
+   "name": "Wayne County Airport Authority",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "MI",
+    "kind": "special_district",
+    "county": "Out of State",
+    "metro": "Detroit",
+    "people": null
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-26",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Up to $50,000",
+     "from": 0,
+     "needs": "No quotes needed",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $50,000, up to $100,000",
+     "from": 50000,
+     "needs": "Quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $100,000, up to $250,000",
+     "from": 100000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $250,000",
+     "from": 250000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": "Authority Board"
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:wca-small",
+     "topic": "amount",
+     "text": "Contracts of $50,000 or less need no competition.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "any contract that may provide for the Airport Authority to pay or receive in excess of $50,000",
+     "cite": null,
+     "url": "https://cdn.metroairport.com/uploads/Procurement%20and%20Contracting%20Ordinance%20Revisions%20RES%2026-93.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:wca-coop",
+     "topic": "contract",
+     "text": "The authority can use another public agency's contract if that agency got its prices through a competition.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "obtained pricing through Competitive Solicitation.",
+     "cite": null,
+     "url": "https://cdn.metroairport.com/uploads/Procurement%20and%20Contracting%20Ordinance%20Revisions%20RES%2026-93.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:wca-quotes",
+     "topic": "amount",
+     "text": "Over $50,000 and up to $100,000, the authority can ask for quotes instead of taking full bids. The ordinance gives no number.",
+     "from": 50000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "A Solicitation for Quotations may be used where total cost will not exceed $100,000.",
+     "cite": null,
+     "url": "https://cdn.metroairport.com/uploads/Procurement%20and%20Contracting%20Ordinance%20Revisions%20RES%2026-93.pdf",
+     "read": "once"
+    },
+    {
+     "id": "policy:wca-formal",
+     "topic": "amount",
+     "text": "Over $100,000, the authority takes competitive bids or proposals.",
+     "from": 100000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "Between $50,000 and $100,000 it can be a Solicitation for Quotations instead of a full bid.",
+     "cite": null,
+     "url": "https://cdn.metroairport.com/uploads/Procurement%20and%20Contracting%20Ordinance%20Revisions%20RES%2026-93.pdf",
+     "read": "once"
+    },
+    {
+     "id": "policy:wca-board",
+     "topic": "approve",
+     "text": "The Authority Board approves contracts over $250,000 that came from a competition.",
+     "from": 250000,
+     "above": true,
+     "quotes": null,
+     "approver": "Authority Board",
+     "quote": "$250,000 – Contracts procured through Competitive Solicitation",
+     "cite": null,
+     "url": "https://cdn.metroairport.com/uploads/Procurement%20and%20Contracting%20Ordinance%20Revisions%20RES%2026-93.pdf",
+     "read": "checked"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 47725",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "BuyBoard National",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the BuyBoard National member list",
+       "url": "https://app.buyboard.com/Reports/CurrentCustomers_National.pdf",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "HGACBuy",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the HGACBuy member list",
+       "url": "https://www.hgacbuy.org",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Wayne County Airport Authority Procurement and Contracting Ordinance",
+     "url": "https://cdn.metroairport.com/uploads/Procurement%20and%20Contracting%20Ordinance%20Revisions%20RES%2026-93.pdf",
+     "dated": "July 15, 2026",
+     "saved_as": "research/documents/detroit/wayne-county-airport-authority-procurement-and-contracting-ordinance.pdf",
+     "read": "checked"
+    }
+   ],
+   "waiting": null,
+   "notes": [
+    "The cover says the ordinance takes effect July 15, 2026. One of its articles says September 17, 2025."
+   ],
+   "missing": [],
+   "law": {
+    "as": "MI special_district",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  }
+ ]
+}

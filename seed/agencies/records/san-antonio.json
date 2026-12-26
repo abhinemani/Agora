@@ -1,0 +1,967 @@
+{
+ "metro": "San Antonio",
+ "agencies": [
+  {
+   "id": "gov_tx_bexar-county",
+   "name": "Bexar County",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "TX",
+    "kind": "county",
+    "county": "Bexar",
+    "metro": "San Antonio",
+    "people": 2127737
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-26",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Up to $10,000",
+     "from": 0,
+     "needs": "One quote",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $10,000, under $50,000",
+     "from": 10000,
+     "needs": "Two quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "From $50,000, under $100,000",
+     "from": 50000,
+     "needs": "Three quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Exactly $100,000",
+     "from": 100000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": "Commissioners Court"
+    },
+    {
+     "amount": "Over $100,000",
+     "from": 100000,
+     "needs": "A formal bid",
+     "set_by": [
+      "state",
+      "local"
+     ],
+     "approver": "Commissioners Court"
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:bex-one",
+     "topic": "amount",
+     "text": "Up to $10,000, a requisition needs one quote.",
+     "from": null,
+     "above": false,
+     "quotes": 1,
+     "approver": null,
+     "quote": "Spot purchase $0 - $10,000: Tier 1, Informal Procurement. Requisitions require one quote",
+     "cite": null,
+     "url": "https://www.bexar.org/DocumentCenter/View/13194/Bexar-County-Administrative-Policy-81-Purchase-of-Goods-and-Services-and-Procurement-of-Professional",
+     "read": "once"
+    },
+    {
+     "id": "policy:bex-coop",
+     "topic": "contract",
+     "text": "A co-op can replace formal bids, with at least three quotes from its approved vendors.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "A co-op may be used in place of formal bidding with at least three quotes from its approved vendors",
+     "cite": null,
+     "url": "https://www.bexar.org/DocumentCenter/View/13194/Bexar-County-Administrative-Policy-81-Purchase-of-Goods-and-Services-and-Procurement-of-Professional",
+     "read": "once"
+    },
+    {
+     "id": "policy:bex-two",
+     "topic": "amount",
+     "text": "Over $10,000 and under $50,000, the county gets two quotes.",
+     "from": 10000,
+     "above": true,
+     "quotes": 2,
+     "approver": null,
+     "quote": "$10,000.01 to $49,999.99: two quotes.",
+     "cite": null,
+     "url": "https://www.bexar.org/DocumentCenter/View/13194/Bexar-County-Administrative-Policy-81-Purchase-of-Goods-and-Services-and-Procurement-of-Professional",
+     "read": "once"
+    },
+    {
+     "id": "policy:bex-three",
+     "topic": "amount",
+     "text": "From $50,000 and under $100,000, the county gets three quotes.",
+     "from": 50000,
+     "above": false,
+     "quotes": 3,
+     "approver": null,
+     "quote": "$50,000 to $99,999.99: three quotes.",
+     "cite": null,
+     "url": "https://www.bexar.org/DocumentCenter/View/13194/Bexar-County-Administrative-Policy-81-Purchase-of-Goods-and-Services-and-Procurement-of-Professional",
+     "read": "once"
+    },
+    {
+     "id": "policy:bex-formal",
+     "topic": "amount",
+     "text": "At $100,000 or more, the county runs a formal procurement.",
+     "from": 100000,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "$100,000 and above: Tier 4, Formal Procurement Requirement",
+     "cite": null,
+     "url": "https://www.bexar.org/DocumentCenter/View/13194/Bexar-County-Administrative-Policy-81-Purchase-of-Goods-and-Services-and-Procurement-of-Professional",
+     "read": "once"
+    },
+    {
+     "id": "policy:bex-court",
+     "topic": "approve",
+     "text": "The Commissioners Court awards purchases of $100,000 or more in total.",
+     "from": 100000,
+     "above": false,
+     "quotes": null,
+     "approver": "Commissioners Court",
+     "quote": "meeting or exceeding $100,000 in the aggregate",
+     "cite": null,
+     "url": "https://www.bexar.org/DocumentCenter/View/13194/Bexar-County-Administrative-Policy-81-Purchase-of-Goods-and-Services-and-Procurement-of-Professional",
+     "read": "once"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 106263",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "BuyBoard",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the BuyBoard Texas member list",
+       "url": "https://app.buyboard.com/Reports/CurrentCustomers_TX.pdf",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "HGACBuy",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the HGACBuy member list",
+       "url": "https://www.hgacbuy.org",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "Choice Partners",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Choice Partners member table",
+       "url": "https://www.choicepartners.org/view-members/",
+       "as_of": "2026-11-14"
+      }
+     }
+    },
+    {
+     "name": "Tarrant County Cooperative Purchasing Program",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Tarrant County list of participating entities as \"Bexar County\"",
+       "url": "https://www.tarrantcountytx.gov/content/dam/main/purchasing/Cooperative_Purchasing/ParticipatingEntities.pdf",
+       "as_of": "2026-11"
+      }
+     }
+    },
+    {
+     "name": "Texas DIR contracts",
+     "facts": {
+      "bought": {
+       "status": "yes",
+       "proof": "Suppliers reported $30,237,668 of sales to it, September 2025 to September 2026",
+       "url": "https://data.texas.gov/resource/a743-wj72.json",
+       "as_of": "2026-09"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Bexar County Administrative Policy 8.1",
+     "url": "https://www.bexar.org/DocumentCenter/View/13194/Bexar-County-Administrative-Policy-81-Purchase-of-Goods-and-Services-and-Procurement-of-Professional",
+     "dated": "August 4, 2026",
+     "saved_as": null,
+     "read": "once"
+    }
+   ],
+   "waiting": null,
+   "notes": [
+    "Slides from August 2023 gave $50,000 as the formal line. The August 2026 policy is newer."
+   ],
+   "missing": [
+    "Who approves under $100,000."
+   ],
+   "law": {
+    "as": "TX county",
+    "state": {
+     "more": [],
+     "not": [
+      "route:txk-golf"
+     ]
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_tx_san-antonio",
+   "name": "City of San Antonio",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "TX",
+    "kind": "municipality",
+    "county": "Bexar",
+    "metro": "San Antonio",
+    "people": 1526656
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-25",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Up to $3,000",
+     "from": 0,
+     "needs": "No quotes needed",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $3,000, up to $50,000",
+     "from": 3000,
+     "needs": "Quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $50,000, up to $100,000",
+     "from": 50000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": "City council"
+    },
+    {
+     "amount": "Over $100,000",
+     "from": 100000,
+     "needs": "A formal bid",
+     "set_by": [
+      "state",
+      "local"
+     ],
+     "approver": "City council"
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:sat-informal",
+     "topic": "amount",
+     "text": "Over $3,000 and up to $50,000, San Antonio takes informal bids. The page gives no number.",
+     "from": 3000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "more than $3,000 up to and including $50,000",
+     "cite": null,
+     "url": "https://www.sa.gov/Directory/Departments/Finance/About/Divisions/Procurement/Resources/Doing-Business",
+     "read": "once"
+    },
+    {
+     "id": "policy:sat-formal",
+     "topic": "amount",
+     "text": "Over $50,000, San Antonio takes formal bids.",
+     "from": 50000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "valued at more than $50,000",
+     "cite": null,
+     "url": "https://www.sa.gov/Directory/Departments/Finance/About/Divisions/Procurement/Resources/Doing-Business",
+     "read": "once"
+    },
+    {
+     "id": "policy:sat-council",
+     "topic": "approve",
+     "text": "The city council approves contracts over $50,000.",
+     "from": 50000,
+     "above": true,
+     "quotes": null,
+     "approver": "City council",
+     "quote": "All contracts in an amount of more than $50,000 must be approved by the City Council.",
+     "cite": null,
+     "url": "https://www.sa.gov/Directory/Departments/Finance/About/Divisions/Procurement/Resources/Doing-Business",
+     "read": "once"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 2515",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "BuyBoard",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the BuyBoard Texas member list",
+       "url": "https://app.buyboard.com/Reports/CurrentCustomers_TX.pdf",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "HGACBuy",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the HGACBuy member list",
+       "url": "https://www.hgacbuy.org",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "Texas DIR contracts",
+     "facts": {
+      "bought": {
+       "status": "yes",
+       "proof": "Suppliers reported $52,623,117 of sales to it, September 2025 to September 2026",
+       "url": "https://data.texas.gov/resource/a743-wj72.json",
+       "as_of": "2026-09"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "City of San Antonio, Doing Business with the City",
+     "url": "https://www.sa.gov/Directory/Departments/Finance/About/Divisions/Procurement/Resources/Doing-Business",
+     "dated": null,
+     "saved_as": "research/documents/san-antonio/city-of-san-antonio-vendor-handbook-doing-business-with-the-city-web-page.html",
+     "read": "once"
+    }
+   ],
+   "waiting": null,
+   "notes": [
+    "The state's own bidding line rose to $100,000 on September 1, 2025. Ask whether this one has."
+   ],
+   "missing": [
+    "What a purchase of $3,000 or less needs.",
+    "The city's procurement policy, and whether the city can use co-ops."
+   ],
+   "law": {
+    "as": "TX municipality",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_tx_new-braunfels",
+   "name": "City of New Braunfels",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "TX",
+    "kind": "municipality",
+    "county": "Comal/Guadalupe",
+    "metro": "San Antonio",
+    "people": 116477
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-25",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Under $3,000",
+     "from": 0,
+     "needs": "No quotes needed",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "From $3,000, up to $50,000",
+     "from": 3000,
+     "needs": "Three quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $50,000, up to $100,000",
+     "from": 50000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": "City council"
+    },
+    {
+     "amount": "Over $100,000",
+     "from": 100000,
+     "needs": "A formal bid",
+     "set_by": [
+      "state",
+      "local"
+     ],
+     "approver": "City council"
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:nbr-small",
+     "topic": "amount",
+     "text": "Up to $3,000, a department can buy directly from a vendor with its head's approval.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "purchase goods and/or services up to $3,000 directly from a vendor",
+     "cite": null,
+     "url": "https://newbraunfels.gov/3993/Purchasing-Policy-and-Procedures",
+     "read": "once"
+    },
+    {
+     "id": "policy:nbr-coop",
+     "topic": "contract",
+     "text": "The city can use state co-op agreements and contracts of other governments. The policy says these meet the state's bidding rule.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Purchasing may utilize State Cooperative Purchasing Agreements, Interlocal and City purchasing contracts",
+     "cite": null,
+     "url": "https://newbraunfels.gov/3993/Purchasing-Policy-and-Procedures",
+     "read": "once"
+    },
+    {
+     "id": "policy:nbr-quotes",
+     "topic": "amount",
+     "text": "From $3,000 to $50,000, New Braunfels gets three or more written quotes, at least two from historically underutilized businesses.",
+     "from": 3000,
+     "above": false,
+     "quotes": 3,
+     "approver": null,
+     "quote": "Three (3) or more competitive written quotes are required on all purchases of $3,000 or more.",
+     "cite": null,
+     "url": "https://newbraunfels.gov/3993/Purchasing-Policy-and-Procedures",
+     "read": "once"
+    },
+    {
+     "id": "policy:nbr-formal",
+     "topic": "amount",
+     "text": "Over $50,000, a purchase needs advance approval and may need sealed bids or proposals.",
+     "from": 50000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "Purchases of more than $50,000 (LGC 252.021) must be expressly approved in advance",
+     "cite": null,
+     "url": "https://newbraunfels.gov/3993/Purchasing-Policy-and-Procedures",
+     "read": "once"
+    },
+    {
+     "id": "policy:nbr-council",
+     "topic": "approve",
+     "text": "The city council approves contracts over $50,000.",
+     "from": 50000,
+     "above": true,
+     "quotes": null,
+     "approver": "City council",
+     "quote": "The City Council shall approve and award bids and contracts that require expenditure greater than $50,000.",
+     "cite": null,
+     "url": "https://newbraunfels.gov/3993/Purchasing-Policy-and-Procedures",
+     "read": "once"
+    },
+    {
+     "id": "policy:nbr-federal",
+     "topic": "amount",
+     "text": "With federal money, a purchase of $250,000 or more follows federal steps the policy lists.",
+     "from": 250000,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Federal regulations require the following for every procurement action equal to or above $250,000:",
+     "cite": null,
+     "url": "https://newbraunfels.gov/3993/Purchasing-Policy-and-Procedures",
+     "read": "once"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 102219",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "BuyBoard",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the BuyBoard Texas member list",
+       "url": "https://app.buyboard.com/Reports/CurrentCustomers_TX.pdf",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "HGACBuy",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the HGACBuy member list",
+       "url": "https://www.hgacbuy.org",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "Choice Partners",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Choice Partners member table",
+       "url": "https://www.choicepartners.org/view-members/",
+       "as_of": "2026-11-14"
+      }
+     }
+    },
+    {
+     "name": "TXShare",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the TXShare list of participating organizations as \"New Braunfels\"",
+       "url": "https://www.txshare.org/participating-organizations",
+       "as_of": "2026-12-26"
+      }
+     }
+    },
+    {
+     "name": "Tarrant County Cooperative Purchasing Program",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Tarrant County list of participating entities as \"City of New Braunfels\"",
+       "url": "https://www.tarrantcountytx.gov/content/dam/main/purchasing/Cooperative_Purchasing/ParticipatingEntities.pdf",
+       "as_of": "2026-11"
+      }
+     }
+    },
+    {
+     "name": "Texas DIR contracts",
+     "facts": {
+      "bought": {
+       "status": "yes",
+       "proof": "Suppliers reported $1,830,067 of sales to it, September 2025 to September 2026",
+       "url": "https://data.texas.gov/resource/a743-wj72.json",
+       "as_of": "2026-09"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "City of New Braunfels Purchasing Policy and Procedures",
+     "url": "https://newbraunfels.gov/3993/Purchasing-Policy-and-Procedures",
+     "dated": "September 2024",
+     "saved_as": null,
+     "read": "once"
+    }
+   ],
+   "waiting": null,
+   "notes": [
+    "The state's own bidding line rose to $100,000 on September 1, 2025. Ask whether this one has."
+   ],
+   "missing": [],
+   "law": {
+    "as": "TX municipality",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_tx_northside-isd",
+   "name": "Northside Independent School District",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "TX",
+    "kind": "school_district",
+    "county": "Bexar",
+    "metro": "San Antonio",
+    "people": 101095
+   },
+   "local": {
+    "status": "not_found",
+    "read_on": null,
+    "looked_on": "2026-12-25",
+    "found": "The district's manual for federal money, dated July 1, 2025, has a purchasing section. The file no longer opens at its address."
+   },
+   "limits": [
+    {
+     "amount": "Under $100,000",
+     "from": 0,
+     "needs": "No state bid",
+     "set_by": [
+      "state"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "$100,000 or more",
+     "from": 100000,
+     "needs": "A formal bid",
+     "set_by": [
+      "state"
+     ],
+     "approver": null
+    }
+   ],
+   "local_rules": [],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 9652",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "BuyBoard",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the BuyBoard Texas member list",
+       "url": "https://app.buyboard.com/Reports/CurrentCustomers_TX.pdf",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "HGACBuy",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the HGACBuy member list",
+       "url": "https://www.hgacbuy.org",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "Choice Partners",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Choice Partners member table",
+       "url": "https://www.choicepartners.org/view-members/",
+       "as_of": "2026-11-14"
+      }
+     }
+    },
+    {
+     "name": "E&I Cooperative Services",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the E&I member directory",
+       "url": "https://www.eandi.org/member-center/member-locator/",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "Texas DIR contracts",
+     "facts": {
+      "bought": {
+       "status": "yes",
+       "proof": "Suppliers reported $10,753,792 of sales to it, September 2025 to September 2026",
+       "url": "https://data.texas.gov/resource/a743-wj72.json",
+       "as_of": "2026-09"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Its purchasing page",
+     "url": "https://www.nisd.net/sites/default/files/attachments/file/2025/nisd-edgar-manual-20250701.pdf",
+     "dated": null,
+     "saved_as": null,
+     "read": "not_opened"
+    }
+   ],
+   "waiting": null,
+   "notes": [],
+   "missing": [
+    "Northside Independent School District's purchasing page. The district's manual for federal money, dated July 1, 2025, has a purchasing section. The file no longer opens at its address.",
+    "Board policy on purchasing",
+    "Purchasing policy or manual",
+    "Who can sign and approve, by amount",
+    "The vote or agreement to use each co-op",
+    "Rules for spending federal grants",
+    "Purchasing card policy"
+   ],
+   "law": {
+    "as": "TX school_district",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_tx_via-metropolitan-transit",
+   "name": "VIA Metropolitan Transit",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "TX",
+    "kind": "special_district",
+    "county": "Bexar",
+    "metro": "San Antonio",
+    "people": null
+   },
+   "local": {
+    "status": "not_found",
+    "read_on": null,
+    "looked_on": "2026-12-25",
+    "found": "No purchasing document turned up for the agency."
+   },
+   "limits": null,
+   "local_rules": [],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 125724",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "BuyBoard",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the BuyBoard Texas member list",
+       "url": "https://app.buyboard.com/Reports/CurrentCustomers_TX.pdf",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "HGACBuy",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the HGACBuy member list",
+       "url": "https://www.hgacbuy.org",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "Choice Partners",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Choice Partners member table",
+       "url": "https://www.choicepartners.org/view-members/",
+       "as_of": "2026-11-14"
+      }
+     }
+    },
+    {
+     "name": "Texas DIR contracts",
+     "facts": {
+      "bought": {
+       "status": "yes",
+       "proof": "Suppliers reported $2,864,430 of sales to it, September 2025 to September 2026",
+       "url": "https://data.texas.gov/resource/a743-wj72.json",
+       "as_of": "2026-09"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [],
+   "waiting": null,
+   "notes": [],
+   "missing": [
+    "VIA Metropolitan Transit's purchasing page. No purchasing document turned up for the agency.",
+    "Purchasing policy or manual",
+    "The law that set it up, and its board's rules",
+    "Who can sign and approve, by amount",
+    "The vote or agreement to use each co-op",
+    "Rules for spending federal grants",
+    "Purchasing card policy"
+   ],
+   "law": {
+    "as": "TX special_district",
+    "state": {
+     "more": [],
+     "not": [
+      "extra:txwx-split",
+      "extra:txwx-bonds",
+      "extra:txwx-retain",
+      "extra:txhx-own",
+      "extra:txhx-approval",
+      "extra:txtx-own",
+      "extra:txtx-works",
+      "extra:txrx-serve",
+      "extra:txax-consent",
+      "extra:txrt-rules",
+      "route:txw-small",
+      "route:txw-emergency",
+      "route:txw-auction",
+      "route:txw-services",
+      "route:txw-source",
+      "route:txw-power",
+      "route:txw-storm",
+      "route:txt-small",
+      "route:txt-source",
+      "route:txt-emergency",
+      "route:txt-services",
+      "route:txt-county-small",
+      "route:txt-county-source",
+      "route:txt-county-emergency",
+      "route:txt-county-services",
+      "route:txt-county-power",
+      "route:txt-county-auction",
+      "route:txr-small",
+      "route:txr-source",
+      "route:txr-emergency",
+      "route:txr-services",
+      "route:txa-small",
+      "route:txa-revenue",
+      "route:txa-furniture",
+      "route:txw-three",
+      "extra:txwx-deposit",
+      "extra:txwx-notice"
+     ]
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  }
+ ]
+}

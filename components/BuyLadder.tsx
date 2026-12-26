@@ -5,7 +5,8 @@ import Link from "next/link";
 import type { ReactNode } from "react";
 import { RuleGrid } from "./RuleGrid";
 import { LEVEL, Words } from "./RuleStack";
-import { rungAmount, type Ladder } from "@/lib/rule-lanes";
+import { limitsFor } from "@/lib/buy-routes";
+import { rungAmount, type Asker, type Ladder, type Rung } from "@/lib/rule-lanes";
 import type { RuleLine } from "@/lib/rule-map";
 
 const h2 = "font-heading text-heading-lg font-bold text-ink";
@@ -13,6 +14,7 @@ const tag = "bg-base-lighter px-1.5 py-0.5 text-ui-4xs font-bold text-ink";
 
 export function BuyLadder({ ladder, grant, coop, grantHref, coopHref, rulesHref, keep }: { ladder: Ladder; grant: boolean; coop: boolean; grantHref: string; coopHref: string; rulesHref: string; keep?: ReactNode }) {
   const { asker, rungs, missing } = ladder;
+  const named = namedOf(asker);
   const pill = (on: boolean) => `inline-flex min-h-[44px] items-center border px-3 text-ui-2xs font-bold no-underline ${on ? "border-primary bg-primary text-white" : "border-base-light bg-white text-ink hover:border-primary"}`;
   return (
     <div className="space-y-9">
@@ -27,28 +29,21 @@ export function BuyLadder({ ladder, grant, coop, grantHref, coopHref, rulesHref,
           <p className="mt-2 max-w-[60ch] text-body-sm text-onbrand">{ladder.note}</p>
           {keep}
         </div>
-        <div className="flex flex-wrap gap-2 border-b border-base-lighter px-4 py-3 sm:px-6">
-          <Link href={grantHref} scroll={false} aria-current={grant || undefined} className={pill(grant)}>
-            {grant ? "Take the grant away" : "What if a grant pays?"}
-          </Link>
-          <Link href={coopHref} scroll={false} aria-current={coop || undefined} className={pill(coop)}>
-            {coop ? "Take the contract away" : "What if it's on a co-op contract?"}
-          </Link>
-        </div>
         {ladder.doubt && (
           <p data-buy-doubt className="border-b border-base-lighter px-4 py-3 text-ui-xs leading-relaxed text-ink sm:px-6">
             <span className="font-bold">Check first: </span>
             {ladder.doubt}
           </p>
         )}
-        <RuleGrid grid={ladder.grid} coop={coop} />
         <ol data-buy-ladder className="divide-y divide-base-lighter">
           {rungs.map((r) => (
             <li key={`${r.from}${r.above}`} data-need={r.need ?? "unread"} className="grid gap-x-6 gap-y-2 px-4 py-4 sm:grid-cols-[11rem_1fr] sm:px-6">
               <h3 className="text-body-sm font-bold tabular-nums text-ink">{rungAmount(r)}</h3>
               <div className="min-w-0">
                 <p className="flex flex-wrap items-center gap-x-2 gap-y-1">
-                  <span className="text-body-md font-bold text-ink">{r.title}</span>
+                  <span className="text-body-md font-bold text-ink">
+                    {canWord(r, asker.read, coop)}
+                  </span>
                   {(r.by.length ? r.by.map((b) => LEVEL[b]) : ["Not read yet"]).map((t) => (
                     <span key={t} className={tag}>
                       {t}
@@ -66,7 +61,29 @@ export function BuyLadder({ ladder, grant, coop, grantHref, coopHref, rulesHref,
             </li>
           ))}
         </ol>
-        <p className="border-t border-base-lighter px-4 py-3 text-ui-3xs text-base-darker sm:px-6">For everyday goods. Building work and professional services often have rules of their own, so check those by name below.</p>
+        {named.map((n) => (
+          <div key={n.title} data-named={n.word} className="grid gap-x-6 gap-y-1 border-t border-base-lighter px-4 py-4 sm:grid-cols-[11rem_1fr] sm:px-6">
+            <h3 className="text-body-sm font-bold text-ink">{n.word}</h3>
+            <div className="min-w-0">
+              <p className="text-body-md font-bold text-ink">{n.title}</p>
+              <p className="mt-1 max-w-[65ch] text-ui-xs leading-relaxed text-ink">{n.text}</p>
+              <Words source={n.source} />
+            </div>
+          </div>
+        ))}
+        <p className="border-t border-base-lighter px-4 py-3 text-ui-3xs text-base-darker sm:px-6">For everyday goods. Building work and services can have rules of their own, so say what you need above.</p>
+      </section>
+
+      <section className="border border-base-light bg-white">
+        <RuleGrid grid={ladder.grid} coop={coop} />
+        <div className="flex flex-wrap gap-2 px-4 py-3 sm:px-6">
+          <Link href={grantHref} scroll={false} aria-current={grant || undefined} className={pill(grant)}>
+            {grant ? "Take the grant away" : "What if a grant pays?"}
+          </Link>
+          <Link href={coopHref} scroll={false} aria-current={coop || undefined} className={pill(coop)}>
+            {coop ? "Take the contract away" : "What if it's on a co-op contract?"}
+          </Link>
+        </div>
       </section>
 
       {ladder.coop.length > 0 && (
@@ -87,10 +104,9 @@ export function BuyLadder({ ladder, grant, coop, grantHref, coopHref, rulesHref,
       )}
 
       <section>
-        <h2 className={h2}>The rules behind the picture</h2>
-        <p className="mt-3">
+        <p>
           <Link href={rulesHref} data-every-rule className="inline-flex min-h-[48px] items-center border border-primary px-5 text-ui-xs font-bold text-primary no-underline hover:border-primary-dark hover:text-primary-dark">
-            See every rule by subject
+            See every rule for {asker.said}
           </Link>
         </p>
       </section>
@@ -135,6 +151,21 @@ export function BuyLadder({ ladder, grant, coop, grantHref, coopHref, rulesHref,
       )}
     </div>
   );
+}
+
+/** Can, can if, or can't on its own: the row in the plainest words. */
+function canWord(r: Rung, read: boolean, coop: boolean): string {
+  if (r.need === null) return `Can't tell yet. ${r.title}`;
+  if (coop) return `Can. ${r.title}`;
+  if (r.need === "formal") return "Can't without a formal bid, or a contract already bid";
+  if (r.need === "quotes") return `Can, if it gets ${r.title.charAt(0).toLowerCase()}${r.title.slice(1)}`;
+  return read ? `Can. ${r.title}` : `Can, if its own rules agree. ${r.title}`;
+}
+/** Things the law treats apart from everyday goods, whatever they cost. */
+function namedOf(asker: Asker) {
+  // The state's own words, not the agency's: a local rule on who may sign for design work says nothing of how it is chosen.
+  const l = limitsFor({ state: asker.state, name: "Any local government", entity: asker.entity, population: null }, "architect")?.closed;
+  return l && /qualif|never by price/i.test(`${l.text} ${l.quote}`) ? [{ word: "Can't", title: "Pick an architect or engineer on price", text: l.text, source: { label: `${l.label}, ${l.cite}`, url: l.url, quote: l.quote } }] : [];
 }
 
 /** The words behind one row, folded together: whose rule, then who approves. */

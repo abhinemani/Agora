@@ -4,7 +4,7 @@
 // agency's rules, the state's limits come before any typical figure (withLimits), and the answer says what is unread.
 //
 // An agency that sets its own in /procurement/setup, or takes them from its policy on /rules, uses those. The fictional
-// agencies carry a demo set. Seventeen real governments have rules read from their own documents (lib/local-rules.ts), with
+// agencies carry a demo set. The real governments in lib/local-rules.ts have rules read from their own documents, with
 // any figure not found there filled by a typical one and named in `assumed`. Everyone else gets a typical set, labelled
 // as one. Client-safe.
 
@@ -26,6 +26,8 @@ export interface RuleSet extends BuyingRules {
   policy?: Policy;
   /** The figures the policy doesn't give, where a typical one stands in. */
   assumed?: Threshold[];
+  /** Whose bid figure stands in for one the policy doesn't give: a law's, by name. */
+  bid_by?: string;
   /** What the rules on file say about this very purchase (limitsFor in lib/buy-routes.ts), already worked into the figures. */
   limits?: ItemLimits;
   /** Steps, bans and conditions that hold whoever's limits decide. */
@@ -184,9 +186,20 @@ export const ceilingOf = (l: ItemLimits) => edge(Math.max(...l.steps.map((s) => 
  * state's only warn there. A state that asks for no quotes doesn't mean the government doesn't, so the typical line for
  * quotes stays wherever the state's is higher. */
 function withLimits(rules: RuleSet, limits: ItemLimits | null): RuleSet {
-  if (!limits || rules.basis === "agency" || rules.basis === "demo" || (rules.basis === "read") !== (limits.whose === "own")) return rules;
+  if (!limits || rules.basis === "agency" || rules.basis === "demo") return rules;
+  // A read government keeps its own amounts, but a law on how a profession is chosen still binds it.
+  if (rules.basis === "read" && limits.whose === "law") {
+    // Where its own bid line hasn't been found, the law's stands in before a typical one.
+    const cap = rules.assumed?.includes("bid") && limits.steps.length ? ceilingOf(limits) : null;
+    const own = cap ? { ...rules, bid_threshold: Math.max(cap.from, rules.quote_threshold), above: { quotes: rules.above?.quotes ?? false, bid: cap.above }, bid_by: limits.name } : rules;
+    return limits.closed ? { ...own, limits: { ...limits, steps: [], sure: false, doubt: null, exempt: null, coop: null } } : own;
+  }
+  if ((rules.basis === "read") !== (limits.whose === "own")) return rules;
   if (!limits.steps.length) return { ...rules, limits };
   const bid = ceilingOf(limits);
+  // An agency's own limit that stops at or before its line for quotes only says what needs none. Above it the general rule
+  // carries on, so Dallas's $3,000 service order for repairs doesn't send a $60,000 repair to a formal bid.
+  if (limits.whose === "own" && bid.from <= rules.quote_threshold) return { ...rules, limits };
   const free = edge(freeUpTo(limits.steps));
   const quotes = limits.whose === "law" && free.from > TYPICAL.quote_threshold ? { from: Math.min(TYPICAL.quote_threshold, bid.from), above: false } : free.from >= bid.from ? bid : free;
   return { ...rules, limits, quick_buy_limit: quotes.from, quote_threshold: quotes.from, bid_threshold: bid.from, above: { quotes: quotes.above, bid: bid.above }, assumed: [] };
@@ -243,14 +256,14 @@ export const fromPhrase = (from: number, above = false) => (above ? `over ${mone
 
 /** The last written rule of a kind that an amount has reached. */
 export const ruleAt = (policy: Policy | undefined, kind: PolicyRule["kind"], total: number): PolicyRule | null =>
-  policy?.rules.filter((r) => r.kind === kind && r.from !== null && reaches(total, r.from, r.above)).sort((a, b) => b.from! - a.from!)[0] ?? null;
+  policy?.rules.filter((r) => r.kind === kind && r.from !== null && reaches(total, r.from, r.above)).sort((a, b) => b.from! - a.from! || Number(b.above) - Number(a.above))[0] ?? null;
 
 /** The same rules, with the number of quotes a written policy asks for at this amount. */
 export function rulesAt(rules: RuleSet, total: number | null): RuleSet {
   const step = stepAt(rules, total);
   if (step && typeof step.quotes === "number" && step.quotes > 0) return { ...rules, quotes_required: step.quotes };
-  const n = total === null ? null : ruleAt(rules.policy, "quotes", total)?.quotes;
-  return n ? { ...rules, quotes_required: n } : rules;
+  const rule = total === null ? null : ruleAt(rules.policy, "quotes", total);
+  return rule ? { ...rules, quotes_required: rule.quotes ?? TYPICAL.quotes_required } : rules;
 }
 
 /** How many quotes to ask for: one price where the purchase needs none by the rules. */
@@ -263,7 +276,10 @@ export function stepAt(rules: RuleSet, total: number | null): LimitStep | null {
   return rules.limits.steps.filter((s) => total >= (s.from ?? 0) && total <= s.max).sort((a, b) => ask(a) - ask(b))[0] ?? null;
 }
 /** Whether nobody has read how many quotes this amount takes, so a typical number stands in. */
-export const countUnread = (rules: RuleSet, total: number | null) => (rules.limits?.steps.length ? stepAt(rules, total)?.quotes === "some" : Boolean(rules.policy && rules.assumed?.includes("count")));
+export const countUnread = (rules: RuleSet, total: number | null) => (rules.limits?.steps.length ? stepAt(rules, total)?.quotes === "some" : Boolean(rules.policy && (total === null || !ruleAt(rules.policy, "quotes", total) ? rules.assumed?.includes("count") : !ruleAt(rules.policy, "quotes", total)!.quotes)));
+
+/** Past an agency's own small limit for this thing, where its general rule carries on (see withLimits). */
+export const pastSmall = (rules: RuleSet, total: number | null) => Boolean(rules.limits?.whose === "own" && rules.limits.steps.length && ceilingOf(rules.limits).from < rules.bid_threshold && !stepAt(rules, total));
 
 /** The band by the limits on file for this thing. */
 function stepBand(total: number, rules: RuleSet): BandRule {
@@ -285,8 +301,8 @@ function writtenBand(total: number, rules: RuleSet, onContract: boolean): BandRu
   const { policy, assumed = [], above } = rules;
   const who = rulesOwner(rules);
   const approver = ruleAt(policy, "approval", total)?.who ?? "Purchasing";
-  const said = (kind: PolicyRule["kind"], gap: Threshold, or: string) => ruleAt(policy, kind, total)?.text ?? (assumed.includes(gap) ? `Agora hasn't found ${who}'s figure here, so a typical one is used. ${or}` : or);
-  if (reaches(total, rules.bid_threshold, above?.bid)) return { band: "formal", text: said("formal", "bid", `A formal bid is typical at ${fromPhrase(rules.bid_threshold, above?.bid)}.`), approver };
+  const said = (kind: PolicyRule["kind"], gap: Threshold, or: string) => ruleAt(policy, kind, total)?.text ?? (assumed.includes(gap) ? `Agora hasn't found ${who}'s figure here, so ${gap === "bid" && rules.bid_by ? `${rules.bid_by}'s` : "a typical one"} is used. ${or}` : or);
+  if (reaches(total, rules.bid_threshold, above?.bid)) return { band: "formal", text: said("formal", "bid", `${rules.bid_by ? "A formal bid starts" : "A formal bid is typical"} at ${fromPhrase(rules.bid_threshold, above?.bid)}.`), approver };
   if (!reaches(total, rules.quote_threshold, above?.quotes)) return { band: "quick_buy", text: said("discretion", "quotes", `Quotes start at ${fromPhrase(rules.quote_threshold, above?.quotes)}.`), approver };
   if (onContract) return { band: "contract_po", text: `${who}'s formal bids start at ${fromPhrase(rules.bid_threshold, above?.bid)}, and a contract already in place covers this order.`, approver };
   return { band: "quotes", text: said("quotes", "quotes", `Quotes are typical at ${fromPhrase(rules.quote_threshold, above?.quotes)}.`), approver };
@@ -296,7 +312,7 @@ function writtenBand(total: number, rules: RuleSet, onContract: boolean): BandRu
 export function bandFor(total: number | null, given: RuleSet, onContract: boolean): BandRule {
   // A contract someone has bid already meets the state's bidding rule, so an order under one keeps the typical bands.
   const rules: RuleSet = onContract && given.basis === "typical" && given.limits ? { ...given, ...TYPICAL, above: undefined, limits: undefined } : given;
-  if (rules.limits?.steps.length && total !== null && !onContract) return stepBand(total, rules);
+  if (rules.limits?.steps.length && total !== null && !onContract && !pastSmall(rules, total)) return stepBand(total, rules);
   if (rules.limits?.steps.length && total === null && rules.basis === "typical")
     return { band: "quote_first", text: `The total decides. ${rules.limits.name} takes a formal bid at ${fromPhrase(rules.bid_threshold, rules.above?.bid)}, and the government's own rules may ask for quotes or a bid sooner.`, approver: rules.approvers.quotes };
   if (rules.policy && total !== null) return writtenBand(total, rules, onContract);

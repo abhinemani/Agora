@@ -38,13 +38,14 @@ const KINDS: EntityType[] = ["county", "municipality", "school_district"];
 const kept = new Map<string, MetroAgency[]>();
 
 /** A metro's cities, counties and school districts, largest first. A record needs a Census id, which leaves out charter
- * schools and city departments the co-op rosters name. */
+ * schools and city departments the co-op rosters name. Water, transit and college districts are in it once they are read. */
 export function agenciesIn(m: Metro): MetroAgency[] {
   const had = kept.get(m.id);
   if (had) return had;
   const out = directoryRows(m.state)
-    .filter((r) => KINDS.includes(r.entity_type) && r.ids?.census)
+    .filter((r) => (KINDS.includes(r.entity_type) && r.ids?.census) || heldPolicy({ name: r.name, state: m.state }))
     .filter((r) => {
+      if (heldPolicy({ name: r.name, state: m.state })?.metro === m.policy) return true;
       if (m.also.some((x) => r.id === `gov_${m.state.toLowerCase()}_${x}`)) return true;
       if (r.entity_type === "county") return m.counties.some((c) => r.name === `${c} County`);
       return (r.county ?? "").split("/").some((c) => m.counties.includes(c.trim()));
@@ -56,4 +57,4 @@ export function agenciesIn(m: Metro): MetroAgency[] {
 }
 export const readIn = (m: Metro) => LOCAL_POLICIES.filter((p) => p.metro === m.policy);
 /** The metro a government is in. */
-export const metroOf = (state: string, name: string): Metro | null => METROS.find((m) => m.state === state && (readIn(m).some((p) => p.agency === name) || agenciesIn(m).some((x) => x.name === name))) ?? null;
+export const metroOf = (state: string, name: string): Metro | null => METROS.find((m) => m.state === state && (heldPolicy({ name, state })?.metro === m.policy || agenciesIn(m).some((x) => x.name === name))) ?? null;

@@ -1,5 +1,5 @@
 {
-  "saved": "2026-12-24T15:16:42.611Z",
+  "saved": "2026-12-26T03:11:03.478Z",
   "model": "claude-sonnet-5-5",
   "prompts": {
     "request_parse": "cebcf585",
@@ -17,7 +17,8 @@
     "dive_understand": "dd04a125",
     "dive_fit": "46b9662b",
     "brief_read": "138b8016",
-    "brief_write": "42b6a58c"
+    "brief_write": "42b6a58c",
+    "ask_read": "22ee26c1"
   },
   "cases": {
     "agreement.guard.verdict": "pass",
@@ -32,6 +33,22 @@
     "answer.live.splitting": "pass",
     "answer.live.total": "pass",
     "answer.live.vouch": "pass",
+    "answers.guard.everyday-thing": "pass",
+    "answers.guard.plain-words": "pass",
+    "answers.guard.record": "pass",
+    "answers.guard.state-condition": "pass",
+    "answers.guard.stated-amount": "pass",
+    "answers.guard.typed-price": "pass",
+    "ask.ac": "pass",
+    "ask.budget": "pass",
+    "ask.guard.differ": "pass",
+    "ask.guard.next": "pass",
+    "ask.guard.repair": "pass",
+    "ask.guard.typed": "pass",
+    "ask.guard.words": "pass",
+    "ask.trucks": "pass",
+    "brand-awards.guard.found": "pass",
+    "brand-awards.guard.never-a-price": "pass",
     "brief.guard.bad-reference": "pass",
     "brief.guard.draft-file": "pass",
     "brief.guard.filled-gaps": "pass",
@@ -121,8 +138,6 @@
     "front-door.guard.size-variants": "pass",
     "off-target.guard.documents": "pass",
     "off-target.guard.everyday": "pass",
-    "brand-awards.guard.found": "pass",
-    "brand-awards.guard.never-a-price": "pass",
     "paperwork.guard.dropped-number": "pass",
     "paperwork.guard.filled-blank": "pass",
     "paperwork.guard.new-figure": "pass",
@@ -170,13 +185,7 @@
     "verdict.guard.threshold-changes-it": "pass",
     "verdict.live.chairs": "pass",
     "verdict.live.one-unpriced": "pass",
-    "verdict.live.tables": "pass",
-    "answers.guard.stated-amount": "pass",
-    "answers.guard.typed-price": "pass",
-    "answers.guard.state-condition": "pass",
-    "answers.guard.everyday-thing": "pass",
-    "answers.guard.record": "pass",
-    "answers.guard.plain-words": "pass"
+    "verdict.live.tables": "pass"
   },
   "rates": {
     "answer.live.facts-cached": "3/3",

@@ -1,0 +1,317 @@
+{
+ "metro": "Laredo",
+ "agencies": [
+  {
+   "id": "gov_tx_webb-county",
+   "name": "Webb County",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "TX",
+    "kind": "county",
+    "county": "Webb",
+    "metro": "Laredo",
+    "people": 272823
+   },
+   "local": {
+    "status": "not_found",
+    "read_on": null,
+    "looked_on": "2026-12-26",
+    "found": "A 2017 purchasing manual was found and not opened, because its site couldn't be reached. A newer one may exist."
+   },
+   "limits": [
+    {
+     "amount": "Up to $100,000",
+     "from": 0,
+     "needs": "No state bid",
+     "set_by": [
+      "state"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $100,000",
+     "from": 100000,
+     "needs": "A formal bid",
+     "set_by": [
+      "state"
+     ],
+     "approver": null
+    }
+   ],
+   "local_rules": [],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 28506",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "BuyBoard",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the BuyBoard Texas member list",
+       "url": "https://app.buyboard.com/Reports/CurrentCustomers_TX.pdf",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "HGACBuy",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the HGACBuy member list",
+       "url": "https://www.hgacbuy.org",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "Choice Partners",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Choice Partners member table",
+       "url": "https://www.choicepartners.org/view-members/",
+       "as_of": "2026-11-14"
+      }
+     }
+    },
+    {
+     "name": "1GPA",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the 1GPA member list, an old copy",
+       "url": "https://1gpa.org/about-us/faq/",
+       "as_of": "2023-08-28"
+      }
+     }
+    },
+    {
+     "name": "Texas DIR contracts",
+     "facts": {
+      "bought": {
+       "status": "yes",
+       "proof": "Suppliers reported $2,701,870 of sales to it, September 2025 to September 2026",
+       "url": "https://data.texas.gov/resource/a743-wj72.json",
+       "as_of": "2026-09"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Its purchasing page",
+     "url": "https://agenda.webbcountytx.gov:8085/docs/2017/REG/20170313_712/5574%5Fbackup%20%2D%20Purchasing%20Policy%20Manual%2Epdf",
+     "dated": null,
+     "saved_as": null,
+     "read": "not_opened"
+    }
+   ],
+   "waiting": null,
+   "notes": [],
+   "missing": [
+    "Webb County's purchasing page. A 2017 purchasing manual was found and not opened, because its site couldn't be reached. A newer one may exist.",
+    "Purchasing policy or manual",
+    "Court or board orders on purchasing",
+    "Who can sign and approve, by amount",
+    "The vote or agreement to use each co-op",
+    "Rules for spending federal grants",
+    "Purchasing card policy"
+   ],
+   "law": {
+    "as": "TX county",
+    "state": {
+     "more": [],
+     "not": [
+      "route:txk-golf"
+     ]
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_tx_laredo",
+   "name": "City of Laredo",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "TX",
+    "kind": "municipality",
+    "county": "Webb",
+    "metro": "Laredo",
+    "people": 261260
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-26",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Up to $100,000",
+     "from": 0,
+     "needs": "Three quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $100,000",
+     "from": 100000,
+     "needs": "A formal bid",
+     "set_by": [
+      "state"
+     ],
+     "approver": null
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:lar-three",
+     "topic": "amount",
+     "text": "The city gets at least three quotes for any purchase that isn't under a formal contract.",
+     "from": null,
+     "above": false,
+     "quotes": 3,
+     "approver": null,
+     "quote": "the City must secure a minimum of three price quotes for all purchases not under formal contract",
+     "cite": null,
+     "url": "https://cityoflaredo.com/home/showpublisheddocument/1646/638102819673400000",
+     "read": "once"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 20319",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "BuyBoard",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the BuyBoard Texas member list",
+       "url": "https://app.buyboard.com/Reports/CurrentCustomers_TX.pdf",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "HGACBuy",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the HGACBuy member list",
+       "url": "https://www.hgacbuy.org",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "Choice Partners",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Choice Partners member table",
+       "url": "https://www.choicepartners.org/view-members/",
+       "as_of": "2026-11-14"
+      }
+     }
+    },
+    {
+     "name": "1GPA",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the 1GPA member list, an old copy",
+       "url": "https://1gpa.org/about-us/faq/",
+       "as_of": "2023-08-28"
+      }
+     }
+    },
+    {
+     "name": "Tarrant County Cooperative Purchasing Program",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Tarrant County list of participating entities as \"City of Laredo\"",
+       "url": "https://www.tarrantcountytx.gov/content/dam/main/purchasing/Cooperative_Purchasing/ParticipatingEntities.pdf",
+       "as_of": "2026-11"
+      }
+     }
+    },
+    {
+     "name": "Texas DIR contracts",
+     "facts": {
+      "bought": {
+       "status": "yes",
+       "proof": "Suppliers reported $7,022,378 of sales to it, September 2025 to September 2026",
+       "url": "https://data.texas.gov/resource/a743-wj72.json",
+       "as_of": "2026-09"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "City of Laredo Vendor and Payment Guide",
+     "url": "https://cityoflaredo.com/home/showpublisheddocument/1646/638102819673400000",
+     "dated": null,
+     "saved_as": "research/documents/laredo/city-of-laredo-city-of-laredo-vendor-and-payment-guide.pdf",
+     "read": "once"
+    }
+   ],
+   "waiting": null,
+   "notes": [
+    "The guide shows no date."
+   ],
+   "missing": [
+    "The amount where formal bids start. The guide says there is one and doesn't print it.",
+    "Who approves by amount, and whether the city can use co-ops."
+   ],
+   "law": {
+    "as": "TX municipality",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  }
+ ]
+}

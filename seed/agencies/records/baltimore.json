@@ -1,0 +1,750 @@
+{
+ "metro": "Baltimore",
+ "agencies": [
+  {
+   "id": "gov_md_baltimore-county",
+   "name": "Baltimore County",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "MD",
+    "kind": "county",
+    "county": "Baltimore",
+    "metro": "Baltimore",
+    "people": 852425
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-25",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Up to $25,000",
+     "from": 0,
+     "needs": "Not on file: ask purchasing",
+     "set_by": [],
+     "approver": null
+    },
+    {
+     "amount": "Over $25,000",
+     "from": 25000,
+     "needs": "Not on file: ask purchasing",
+     "set_by": [],
+     "approver": "County council"
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:blc-council",
+     "topic": "approve",
+     "text": "The county council approves a service contract worth more than $25,000 in a year, or one longer than two years.",
+     "from": 25000,
+     "above": true,
+     "quotes": null,
+     "approver": "County council",
+     "quote": "For contracts exceeding $25,000 in value for any single year",
+     "cite": null,
+     "url": "https://www.baltimorecountymd.gov/departments/budfin/purchasing/vendor-resources",
+     "read": "once"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 1182",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "Miami-Dade County User Access Program",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Miami-Dade County User Access Program member list as \"Baltimore County, MD\"",
+       "url": "https://www.miamidade.gov/resources/strategic-procurement/documents/uap-members-list.pdf",
+       "as_of": "2026-05-14"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Baltimore County Purchasing Division, Vendor Resources",
+     "url": "https://www.baltimorecountymd.gov/departments/budfin/purchasing/vendor-resources",
+     "dated": null,
+     "saved_as": "research/documents/baltimore/baltimore-county-vendor-resources-division-of-purchasing.html",
+     "read": "once"
+    }
+   ],
+   "waiting": null,
+   "notes": [
+    "The council's line is for services only.",
+    "The county belongs to the Baltimore Regional Cooperative Purchasing Committee."
+   ],
+   "missing": [
+    "Quote and bid amounts. The page names the division's policies but doesn't link to them."
+   ],
+   "law": {
+    "as": "MD county",
+    "state": {
+     "more": [],
+     "not": [
+      "route:mdk-small",
+      "route:mdk-small-marys",
+      "route:mdk-somerset-design",
+      "route:mdk-garrett"
+     ]
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_md_anne-arundel-county",
+   "name": "Anne Arundel County",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "MD",
+    "kind": "county",
+    "county": "Anne Arundel",
+    "metro": "Baltimore",
+    "people": 602350
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-26",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Up to $10,000",
+     "from": 0,
+     "needs": "No quotes needed",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $10,000, up to $100,000",
+     "from": 10000,
+     "needs": "Three quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": "Purchasing Division"
+    },
+    {
+     "amount": "Over $100,000",
+     "from": 100000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": "Purchasing Division"
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:aac-small",
+     "topic": "amount",
+     "text": "Up to $10,000, the department can buy at the point of sale.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "If the procurement is $10,000 or less, the procurement can be made as a point of sale transaction by the Using Agency or by the Purchasing Division.",
+     "cite": null,
+     "url": "https://www.aacounty.org/sites/default/files/2023-03/purchasing-regulations.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:aac-coop",
+     "topic": "contract",
+     "text": "The purchasing agent may use another government's contract if it was set up in a way that fits the county's code.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "the Purchasing Agent may use Piggyback contracts established by other public jurisdictions if the Contract was established in a manner consistent with",
+     "cite": null,
+     "url": "https://www.aacounty.org/sites/default/files/2023-03/purchasing-regulations.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:aac-quotes",
+     "topic": "amount",
+     "text": "Over $10,000 and up to $100,000, the county tries for three written quotes.",
+     "from": 10000,
+     "above": true,
+     "quotes": 3,
+     "approver": null,
+     "quote": "If the Small Procurement is more than $10,000, and if practical, attempts must be made to obtain at least three (3) written price Quotations.",
+     "cite": null,
+     "url": "https://www.aacounty.org/sites/default/files/2023-03/purchasing-regulations.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:aac-division",
+     "topic": "approve",
+     "text": "Over $10,000 and up to $100,000, the Purchasing Division approves.",
+     "from": 10000,
+     "above": true,
+     "quotes": null,
+     "approver": "Purchasing Division",
+     "quote": "If the procurement is over $10,000 but equal to or less than $100,000 the procurement shall be approved by the Purchasing Division.",
+     "cite": null,
+     "url": "https://www.aacounty.org/sites/default/files/2023-03/purchasing-regulations.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:aac-funds",
+     "topic": "paper",
+     "text": "Over $10,000, the controller certifies the money first.",
+     "from": 10000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "Before making any Small Procurement in excess of $10,000, the Controller must certify the availability of funds.",
+     "cite": null,
+     "url": "https://www.aacounty.org/sites/default/files/2023-03/purchasing-regulations.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:aac-formal",
+     "topic": "amount",
+     "text": "Over $100,000, the county takes sealed bids.",
+     "from": 100000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "Competitive Sealed Bidding is the preferred formal Procurement method for procurements over $100,000.",
+     "cite": null,
+     "url": "https://www.aacounty.org/sites/default/files/2023-03/purchasing-regulations.pdf",
+     "read": "checked"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 1047",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "BuyBoard National",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the BuyBoard National member list",
+       "url": "https://app.buyboard.com/Reports/CurrentCustomers_National.pdf",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Anne Arundel County Purchasing Regulations",
+     "url": "https://www.aacounty.org/sites/default/files/2023-03/purchasing-regulations.pdf",
+     "dated": "August 13, 2026",
+     "saved_as": "seed/rules/source/md-anne-arundel-county-purchasing-regulations-2026.pdf",
+     "read": "checked"
+    }
+   ],
+   "waiting": null,
+   "notes": [],
+   "missing": [
+    "Who approves over $100,000."
+   ],
+   "law": {
+    "as": "MD county",
+    "state": {
+     "more": [],
+     "not": [
+      "route:mdk-small",
+      "route:mdk-small-marys",
+      "route:mdk-somerset-design",
+      "route:mdk-garrett"
+     ]
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_md_baltimore",
+   "name": "City of Baltimore",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "MD",
+    "kind": "municipality",
+    "county": "Baltimore City",
+    "metro": "Baltimore",
+    "people": 568271
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-26",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Up to $50,000",
+     "from": 0,
+     "needs": "Quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $50,000",
+     "from": 50000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": "Board of Estimates"
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:blt-informal",
+     "topic": "amount",
+     "text": "Up to $50,000, the city uses an informal solicitation.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Buys that need no advertising use an informal solicitation.",
+     "cite": null,
+     "url": "https://s3.amazonaws.com/baltimorecity.gov.if-us-east-1/s3fs-public/2024-02/final_regulations_0.pdf",
+     "read": "once"
+    },
+    {
+     "id": "policy:blt-formal",
+     "topic": "amount",
+     "text": "Over $50,000, the city runs a formal, advertised solicitation.",
+     "from": 50000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "A formal solicitation must be used for any procurement expected to result in a contract valued at more than $50,000",
+     "cite": null,
+     "url": "https://s3.amazonaws.com/baltimorecity.gov.if-us-east-1/s3fs-public/2024-02/final_regulations_0.pdf",
+     "read": "once"
+    },
+    {
+     "id": "policy:blt-board",
+     "topic": "approve",
+     "text": "The Board of Estimates approves the award of a formal bid.",
+     "from": 50000,
+     "above": true,
+     "quotes": null,
+     "approver": "Board of Estimates",
+     "quote": "The agency submits the recommended award to the Board of Estimates for consideration.",
+     "cite": null,
+     "url": "https://s3.amazonaws.com/baltimorecity.gov.if-us-east-1/s3fs-public/2024-02/final_regulations_0.pdf",
+     "read": "once"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 46793",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "Choice Partners",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Choice Partners member table",
+       "url": "https://www.choicepartners.org/view-members/",
+       "as_of": "2026-11-14"
+      }
+     }
+    },
+    {
+     "name": "TXShare",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the TXShare list of participating organizations as \"Baltimore, MD\"",
+       "url": "https://www.txshare.org/participating-organizations",
+       "as_of": "2026-12-26"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Baltimore Board of Estimates Regulations on Procurement",
+     "url": "https://s3.amazonaws.com/baltimorecity.gov.if-us-east-1/s3fs-public/2024-02/final_regulations_0.pdf",
+     "dated": "July 1, 2019",
+     "saved_as": null,
+     "read": "once"
+    }
+   ],
+   "waiting": null,
+   "notes": [
+    "The council can change the $50,000 line by ordinance, so ask for the current one."
+   ],
+   "missing": [
+    "How many quotes an informal purchase takes.",
+    "Whether the city can use co-ops."
+   ],
+   "law": {
+    "as": "MD municipality",
+    "state": {
+     "more": [],
+     "not": [
+      "route:mdc-state",
+      "route:mdc-coop"
+     ]
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_md_howard-county",
+   "name": "Howard County",
+   "also_called": [
+    "Howard County Government",
+    "Howard County Maryland"
+   ],
+   "jurisdiction": {
+    "state": "MD",
+    "kind": "county",
+    "county": "Howard",
+    "metro": "Baltimore",
+    "people": 339668
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-26",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Under $10,000",
+     "from": 0,
+     "needs": "No quotes needed",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "From $10,000, under $30,000",
+     "from": 10000,
+     "needs": "Three quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "$30,000 or more",
+     "from": 30000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:hwd-card",
+     "topic": "amount",
+     "text": "Under $10,000, departments buy directly with a purchasing card.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Procurement Card ($9,999 or less) User agencies make direct purchases using procurement cards issued to individuals.",
+     "cite": null,
+     "url": "https://www.howardcountymd.gov/procurement-contract-administration/resource/vendor-guide",
+     "read": "checked"
+    },
+    {
+     "id": "policy:hwd-quotes",
+     "topic": "amount",
+     "text": "From $10,000 to $29,999, the county gets written quotes from at least three bidders.",
+     "from": 10000,
+     "above": false,
+     "quotes": 3,
+     "approver": null,
+     "quote": "Informal Quotes ($10,000 - $29,999) Office of Procurement and Contract Administration obtains written quotations from a minimum of three bidders.",
+     "cite": null,
+     "url": "https://www.howardcountymd.gov/procurement-contract-administration/resource/vendor-guide",
+     "read": "checked"
+    },
+    {
+     "id": "policy:hwd-formal",
+     "topic": "amount",
+     "text": "At $30,000 or more, the county takes formal bids or proposals.",
+     "from": 30000,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Formal Bids ($30,000 and over) Formal solicitations, Invitations for Bid or Requests for Proposals",
+     "cite": null,
+     "url": "https://www.howardcountymd.gov/procurement-contract-administration/resource/vendor-guide",
+     "read": "checked"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 4394",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "Miami-Dade County User Access Program",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Miami-Dade County User Access Program member list as \"Howard County, MD\"",
+       "url": "https://www.miamidade.gov/resources/strategic-procurement/documents/uap-members-list.pdf",
+       "as_of": "2026-05-14"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Howard County Vendor Guide",
+     "url": "https://www.howardcountymd.gov/procurement-contract-administration/resource/vendor-guide",
+     "dated": null,
+     "saved_as": "research/documents/baltimore/howard-county-vendor-guide.html",
+     "read": "checked"
+    }
+   ],
+   "waiting": null,
+   "notes": [],
+   "missing": [
+    "Who approves by amount, and whether the county can use co-ops. This is the county's guide for vendors."
+   ],
+   "law": {
+    "as": "MD county",
+    "state": {
+     "more": [],
+     "not": [
+      "route:mdk-small",
+      "route:mdk-small-marys",
+      "route:mdk-somerset-design",
+      "route:mdk-garrett"
+     ]
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_md_baltimore-city-public-schools",
+   "name": "Baltimore City Public Schools",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "MD",
+    "kind": "school_district",
+    "county": "Baltimore City",
+    "metro": "Baltimore",
+    "people": 75811
+   },
+   "local": {
+    "status": "not_found",
+    "read_on": null,
+    "looked_on": "2026-12-25",
+    "found": "The district's procurement pages open, but their text doesn't load for automated readers."
+   },
+   "limits": [
+    {
+     "amount": "Up to $100,000",
+     "from": 0,
+     "needs": "No state bid",
+     "set_by": [
+      "state"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $100,000",
+     "from": 100000,
+     "needs": "A formal bid",
+     "set_by": [
+      "state"
+     ],
+     "approver": null
+    }
+   ],
+   "local_rules": [],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 1180",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "BuyBoard National",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the BuyBoard National member list",
+       "url": "https://app.buyboard.com/Reports/CurrentCustomers_National.pdf",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "HGACBuy",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the HGACBuy member list",
+       "url": "https://www.hgacbuy.org",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "Choice Partners",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Choice Partners member table",
+       "url": "https://www.choicepartners.org/view-members/",
+       "as_of": "2026-11-14"
+      }
+     }
+    },
+    {
+     "name": "1GPA",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the 1GPA member list, an old copy",
+       "url": "https://1gpa.org/about-us/faq/",
+       "as_of": "2023-08-28"
+      }
+     }
+    },
+    {
+     "name": "E&I Cooperative Services",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the E&I member directory",
+       "url": "https://www.eandi.org/member-center/member-locator/",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Its purchasing page",
+     "url": "https://www.baltimorecityschools.org/page/procurement",
+     "dated": null,
+     "saved_as": "research/documents/baltimore/baltimore-city-public-schools-procurement-department-page.html",
+     "read": "not_opened"
+    }
+   ],
+   "waiting": null,
+   "notes": [],
+   "missing": [
+    "Baltimore City Public Schools's purchasing page. The district's procurement pages open, but their text doesn't load for automated readers.",
+    "Board policy on purchasing",
+    "Purchasing policy or manual",
+    "Who can sign and approve, by amount",
+    "The vote or agreement to use each co-op",
+    "Rules for spending federal grants",
+    "Purchasing card policy"
+   ],
+   "law": {
+    "as": "MD school_district",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  }
+ ]
+}

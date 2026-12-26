@@ -1,0 +1,4428 @@
+{
+ "metro": "Atlanta",
+ "agencies": [
+  {
+   "id": "gov_ga_fulton-county",
+   "name": "Fulton County",
+   "also_called": [
+    "Fulton County Government"
+   ],
+   "jurisdiction": {
+    "state": "GA",
+    "kind": "county",
+    "county": "Out of State",
+    "metro": "Atlanta",
+    "people": 1090354
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-26",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Up to $5,000",
+     "from": 0,
+     "needs": "No quotes needed",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $5,000, up to $100,000",
+     "from": 5000,
+     "needs": "Quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $100,000",
+     "from": 100000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:ful-small",
+     "topic": "amount",
+     "text": "Up to $5,000, no quotes are needed.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "No bids or quotes required; however, competition should be obtained whenever practical.",
+     "cite": null,
+     "url": "https://fultoncountyga.gov/-/media/Departments/Purchasing-and-Contract-Compliance/Purchasing-SOP-Standard-Operating-Procedures-5-14-24.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:ful-services",
+     "topic": "paper",
+     "text": "The Board of Commissioners approves every professional or consultant contract, at any amount.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "must be approved by the Board of Commissioners and require a written contractual agreement regardless of the cost",
+     "cite": null,
+     "url": "https://fultoncountyga.gov/-/media/Departments/Purchasing-and-Contract-Compliance/Purchasing-SOP-Standard-Operating-Procedures-5-14-24.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:ful-coop",
+     "topic": "contract",
+     "text": "The county may use state contracts, and other governments' contracts that were bid. Over $100,000, the Board of Commissioners votes on their use.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "The Chief Purchasing Agent must ensure that the contract was competitively procured; is in the best interest of the County",
+     "cite": null,
+     "url": "https://fultoncountyga.gov/-/media/Departments/Purchasing-and-Contract-Compliance/Purchasing-SOP-Standard-Operating-Procedures-5-14-24.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:ful-quote",
+     "topic": "amount",
+     "text": "Over $5,000 and up to $100,000, Purchasing gets quotes online.",
+     "from": 5000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "Commodities and time and material services are procured via an electronic quote through Purchasing.",
+     "cite": null,
+     "url": "https://fultoncountyga.gov/-/media/Departments/Purchasing-and-Contract-Compliance/Purchasing-SOP-Standard-Operating-Procedures-5-14-24.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:ful-formal",
+     "topic": "amount",
+     "text": "Over $100,000, the county takes sealed bids or proposals.",
+     "from": 100000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "greater than $100,000 Formal sealed Invitation to Bid or Request for Proposal.",
+     "cite": null,
+     "url": "https://fultoncountyga.gov/-/media/Departments/Purchasing-and-Contract-Compliance/Purchasing-SOP-Standard-Operating-Procedures-5-14-24.pdf",
+     "read": "checked"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 19647",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "HGACBuy",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the HGACBuy member list",
+       "url": "https://www.hgacbuy.org",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Fulton County Purchasing Standard Operating Procedures",
+     "url": "https://fultoncountyga.gov/-/media/Departments/Purchasing-and-Contract-Compliance/Purchasing-SOP-Standard-Operating-Procedures-5-14-24.pdf",
+     "dated": "July 12, 2022",
+     "saved_as": "seed/rules/source/ga-fulton-county-purchasing-standard-operating-procedures-may-2024.pdf",
+     "read": "checked"
+    }
+   ],
+   "waiting": {
+    "passages": 6,
+    "file": "seed/rules/found/gov_ga_fulton-county.json"
+   },
+   "notes": [
+    "The county posted this in May 2024. The procedures themselves were last revised July 12, 2022.",
+    "County purchasing cards stop at $2,500."
+   ],
+   "missing": [
+    "Who approves goods at each amount."
+   ],
+   "law": {
+    "as": "GA county",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_ga_gwinnett-county",
+   "name": "Gwinnett County",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "GA",
+    "kind": "county",
+    "county": "Gwinnett",
+    "metro": "Atlanta",
+    "people": 1003869
+   },
+   "local": {
+    "status": "not_found",
+    "read_on": null,
+    "looked_on": "2026-12-25",
+    "found": "The county's site bars automated readers. Its guide for suppliers is posted there for a person to save."
+   },
+   "limits": [
+    {
+     "amount": "Any amount",
+     "from": 0,
+     "needs": "Not on file: ask purchasing",
+     "set_by": [],
+     "approver": null
+    }
+   ],
+   "local_rules": [],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 77850",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Its purchasing page",
+     "url": "https://www.gwinnettcounty.com/documents/d/gwinnett-county/gwinnett-county-business-opportunities-manual-pdf",
+     "dated": null,
+     "saved_as": null,
+     "read": "not_opened"
+    },
+    {
+     "label": "Another page to save by hand",
+     "url": "https://www.gwinnettcounty.com/government/departments/financial-services/purchasing/documents-forms/general-bidding/instructions",
+     "dated": null,
+     "saved_as": null,
+     "read": "not_opened"
+    }
+   ],
+   "waiting": null,
+   "notes": [],
+   "missing": [
+    "Gwinnett County's purchasing page. The county's site bars automated readers. Its guide for suppliers is posted there for a person to save.",
+    "Court or board orders on purchasing. Nothing turned up on the agency's own site or in its published code.",
+    "Who can sign and approve, by amount. Nothing turned up on the agency's own site or in its published code.",
+    "The vote or agreement to use each co-op. Nothing turned up on the agency's own site or in its published code.",
+    "Rules for spending federal grants. Nothing turned up on the agency's own site or in its published code.",
+    "Purchasing card policy. Nothing turned up on the agency's own site or in its published code.",
+    "Another page to save by hand. Site robots file names ClaudeBot as barred"
+   ],
+   "law": {
+    "as": "GA county",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_ga_cobb-county",
+   "name": "Cobb County",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "GA",
+    "kind": "county",
+    "county": "Cobb",
+    "metro": "Atlanta",
+    "people": 787538
+   },
+   "local": {
+    "status": "not_found",
+    "read_on": null,
+    "looked_on": "2026-12-25",
+    "found": "The county's site bars automated readers, so its purchasing files weren't opened."
+   },
+   "limits": [
+    {
+     "amount": "Any amount",
+     "from": 0,
+     "needs": "Not on file: ask purchasing",
+     "set_by": [],
+     "approver": null
+    }
+   ],
+   "local_rules": [],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 19031",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "BuyBoard National",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the BuyBoard National member list",
+       "url": "https://app.buyboard.com/Reports/CurrentCustomers_National.pdf",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "HGACBuy",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the HGACBuy member list",
+       "url": "https://www.hgacbuy.org",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Its purchasing page",
+     "url": "https://s3.amazonaws.com/cobbcounty.org.if-us-east-1/s3fs-public/2025-01/Policy_for_Procurement_of_Professional_Services_FINAL_111423.pdf",
+     "dated": null,
+     "saved_as": null,
+     "read": "not_opened"
+    },
+    {
+     "label": "Another page to save by hand",
+     "url": "https://s3.amazonaws.com/cobbcounty.org.if-us-east-1/s3fs-public/2025-11/2025%20Nov%20Chapter%202%20PH2%20Draft.pdf",
+     "dated": null,
+     "saved_as": null,
+     "read": "not_opened"
+    },
+    {
+     "label": "Another page to save by hand",
+     "url": "https://s3.us-west-2.amazonaws.com/cobbcounty.org.if-us-west-2/prod/2021-03/Purchasing-Policy-for-Procurement-of-Professional-Services_0.pdf",
+     "dated": null,
+     "saved_as": null,
+     "read": "not_opened"
+    },
+    {
+     "label": "Another page to save by hand",
+     "url": "https://cobbcounty.org/procurement-services",
+     "dated": null,
+     "saved_as": null,
+     "read": "not_opened"
+    },
+    {
+     "label": "Another page to save by hand",
+     "url": "https://cobbcounty.org/node/339",
+     "dated": null,
+     "saved_as": null,
+     "read": "not_opened"
+    },
+    {
+     "label": "Another page to save by hand",
+     "url": "https://cobbcounty.org/node/340",
+     "dated": null,
+     "saved_as": null,
+     "read": "not_opened"
+    }
+   ],
+   "waiting": null,
+   "notes": [],
+   "missing": [
+    "Cobb County's purchasing page. The county's site bars automated readers, so its purchasing files weren't opened.",
+    "Court or board orders on purchasing. Nothing turned up on the agency's own site or in its published code.",
+    "Who can sign and approve, by amount. Nothing turned up on the agency's own site or in its published code.",
+    "The vote or agreement to use each co-op. Nothing turned up on the agency's own site or in its published code.",
+    "Rules for spending federal grants. Nothing turned up on the agency's own site or in its published code.",
+    "Purchasing card policy. Nothing turned up on the agency's own site or in its published code.",
+    "Another page to save by hand. County robots file names ClaudeBot, Claude-Web and anthropic-ai as barred",
+    "Another page to save by hand. County robots file names ClaudeBot, Claude-Web and anthropic-ai as barred",
+    "Another page to save by hand. County robots file names ClaudeBot, Claude-Web and anthropic-ai as barred",
+    "Another page to save by hand. County robots file names ClaudeBot, Claude-Web and anthropic-ai as barred",
+    "Another page to save by hand. County robots file names ClaudeBot, Claude-Web and anthropic-ai as barred"
+   ],
+   "law": {
+    "as": "GA county",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_ga_dekalb-county",
+   "name": "DeKalb County",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "GA",
+    "kind": "county",
+    "county": "Dekalb",
+    "metro": "Atlanta",
+    "people": 770307
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-26",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Under $5,000",
+     "from": 0,
+     "needs": "No quotes needed",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "From $5,000, under $25,000",
+     "from": 5000,
+     "needs": "Three quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "From $25,000, up to $50,000",
+     "from": 25000,
+     "needs": "Five quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $50,000, up to $100,000",
+     "from": 50000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $100,000",
+     "from": 100000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": "Board of commissioners"
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:dkb-small",
+     "topic": "amount",
+     "text": "The policy asks for quotes from $5,000. It gives no step for a smaller purchase.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Three telephone quotations are required for purchases where cost is $5,000.00 or greater but less than $25,000.00.",
+     "cite": null,
+     "url": "https://www.dekalbcountyga.gov/sites/default/files/2019-03/2014%20Purchasing%20Policy%20Final.pdf",
+     "read": "once"
+    },
+    {
+     "id": "policy:dkb-coop",
+     "topic": "contract",
+     "text": "The county can join a co-op purchase.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "The County may participate in a cooperative purchase for the acquisition of commodities, supplies and services",
+     "cite": null,
+     "url": "https://www.dekalbcountyga.gov/sites/default/files/2019-03/2014%20Purchasing%20Policy%20Final.pdf",
+     "read": "once"
+    },
+    {
+     "id": "policy:dkb-three",
+     "topic": "amount",
+     "text": "From $5,000 to just under $25,000, the county gets three quotes by phone.",
+     "from": 5000,
+     "above": false,
+     "quotes": 3,
+     "approver": null,
+     "quote": "Three telephone quotations are required for purchases where cost is $5,000.00 or greater but less than $25,000.00.",
+     "cite": null,
+     "url": "https://www.dekalbcountyga.gov/sites/default/files/2019-03/2014%20Purchasing%20Policy%20Final.pdf",
+     "read": "once"
+    },
+    {
+     "id": "policy:dkb-five",
+     "topic": "amount",
+     "text": "From $25,000 to $50,000, the county gets at least five written quotes.",
+     "from": 25000,
+     "above": false,
+     "quotes": 5,
+     "approver": null,
+     "quote": "A minimum of five (5) written quotations is required unless adequate source supply is not available.",
+     "cite": null,
+     "url": "https://www.dekalbcountyga.gov/sites/default/files/2019-03/2014%20Purchasing%20Policy%20Final.pdf",
+     "read": "once"
+    },
+    {
+     "id": "policy:dkb-formal",
+     "topic": "amount",
+     "text": "Over $50,000, the county takes sealed bids or proposals.",
+     "from": 50000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "The County Purchasing Policy requires a competitive sealed bidding process for the purchase of goods and services with an estimated cost of more than $50,000",
+     "cite": null,
+     "url": "https://dekalbcountyga.gov/sites/default/files/2026-05/FINAL%20REPORT-Audit%20of%20Low%20Bid%20Procurement%20%20Report%20No.-%202024-0237-PC_0.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:dkb-board",
+     "topic": "approve",
+     "text": "The board of commissioners approves awards over $100,000, co-op purchases included.",
+     "from": 100000,
+     "above": true,
+     "quotes": null,
+     "approver": "Board of commissioners",
+     "quote": "The Governing Authority shall approve all awards where cost or revenue is in excess of $100,000.00.",
+     "cite": null,
+     "url": "https://www.dekalbcountyga.gov/sites/default/files/2019-03/2014%20Purchasing%20Policy%20Final.pdf",
+     "read": "once"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 18859",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "BuyBoard National",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the BuyBoard National member list",
+       "url": "https://app.buyboard.com/Reports/CurrentCustomers_National.pdf",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "HGACBuy",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the HGACBuy member list",
+       "url": "https://www.hgacbuy.org",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "DeKalb County Purchasing Policy",
+     "url": "https://www.dekalbcountyga.gov/sites/default/files/2019-03/2014%20Purchasing%20Policy%20Final.pdf",
+     "dated": "August 6, 2014",
+     "saved_as": null,
+     "read": "once"
+    },
+    {
+     "label": "DeKalb County Audit of Low Bid Procurement",
+     "url": "https://dekalbcountyga.gov/sites/default/files/2026-05/FINAL%20REPORT-Audit%20of%20Low%20Bid%20Procurement%20%20Report%20No.-%202024-0237-PC_0.pdf",
+     "dated": "May 2026",
+     "saved_as": "research/documents/atlanta/dekalb-county-audit-of-low-bid-procurement-report-2024-0237-pc.pdf",
+     "read": "checked"
+    }
+   ],
+   "waiting": {
+    "passages": 10,
+    "file": "seed/rules/found/gov_ga_dekalb-county.json"
+   },
+   "notes": [
+    "A county audit of May 2026 says this 2014 policy is still in use, and calls it out of date."
+   ],
+   "missing": [],
+   "law": {
+    "as": "GA county",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_ga_atlanta",
+   "name": "City of Atlanta",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "GA",
+    "kind": "municipality",
+    "county": "Out of State",
+    "metro": "Atlanta",
+    "people": 520070
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-25",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Up to $100,000",
+     "from": 0,
+     "needs": "Not on file: ask purchasing",
+     "set_by": [],
+     "approver": null
+    },
+    {
+     "amount": "Over $100,000",
+     "from": 100000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:atl-coop",
+     "topic": "contract",
+     "text": "The chief procurement officer can join a co-op agreement. In 2017 a co-op contract over $20,000 needed the city council's approval first.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "City code allows the chief procurement officer to participate in a cooperative purchasing agreement",
+     "cite": null,
+     "url": "https://citycouncil.atlantaga.gov/home/showpublisheddocument/322/636274285223000000",
+     "read": "once"
+    },
+    {
+     "id": "policy:atl-formal",
+     "topic": "amount",
+     "text": "The city code, as published in January 2022, treats purchases up to $100,000 as small. Atlanta takes formal bids or proposals above that.",
+     "from": 100000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "small purchases not exceeding $100,000.00 under section 2-1190.",
+     "cite": null,
+     "url": "https://atlantaga.gov/home/showpublisheddocument/53767/637774046506270000",
+     "read": "once"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 5443",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "HGACBuy",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the HGACBuy member list",
+       "url": "https://www.hgacbuy.org",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Atlanta City Auditor, Annual Contract Administration",
+     "url": "https://citycouncil.atlantaga.gov/home/showpublisheddocument/322/636274285223000000",
+     "dated": "March 2017",
+     "saved_as": "research/documents/atlanta/city-of-atlanta-performance-audit-annual-contract-administration-city-auditor-restatin.pdf",
+     "read": "once"
+    },
+    {
+     "label": "City of Atlanta Code, division on small business, as published",
+     "url": "https://atlantaga.gov/home/showpublisheddocument/53767/637774046506270000",
+     "dated": "January 2022",
+     "saved_as": "research/documents/atlanta/city-of-atlanta-city-code-chapter-2-article-x-division-12-equal-business-opportunity-p.pdf",
+     "read": "once"
+    }
+   ],
+   "waiting": {
+    "passages": 6,
+    "file": "seed/rules/found/gov_ga_atlanta.json"
+   },
+   "notes": [],
+   "missing": [
+    "The current text of the code on small purchases, on a site closed to automated readers, and how many quotes one needs.",
+    "The city council's approval line. A 2017 audit puts service contracts over $100,000 before the council."
+   ],
+   "law": {
+    "as": "GA municipality",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_ga_clayton-county",
+   "name": "Clayton County",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "GA",
+    "kind": "county",
+    "county": "Clayton",
+    "metro": "Atlanta",
+    "people": 297703
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-26",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Up to $5,000",
+     "from": 0,
+     "needs": "Three quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $5,000, under $75,000",
+     "from": 5000,
+     "needs": "Three quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "$75,000 or more",
+     "from": 75000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": "Board of commissioners"
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:cly-dept",
+     "topic": "amount",
+     "text": "Up to $5,000, the department gets quotes from three or more suppliers, written or by phone.",
+     "from": null,
+     "above": false,
+     "quotes": 3,
+     "approver": null,
+     "quote": "verbal and/or written quotes from three or more suppliers",
+     "cite": null,
+     "url": "https://claytoncountyga.gov/wp-content/uploads/2022/05/ClaytonCountyPurchasingOrd.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:cly-coop",
+     "topic": "contract",
+     "text": "The county can buy through a co-op. The board approves one over $74,999.99.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Cooperative purchases where cost is in excess of $74,999.99 or is expected to generate revenue greater than $74,999.99 shall be approved by the board of commissioners.",
+     "cite": null,
+     "url": "https://claytoncountyga.gov/wp-content/uploads/2022/05/ClaytonCountyPurchasingOrd.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:cly-quotes",
+     "topic": "amount",
+     "text": "Over $5,000 and up to $74,999.99, the county gets at least three written quotes.",
+     "from": 5000,
+     "above": true,
+     "quotes": 3,
+     "approver": null,
+     "quote": "staff shall obtain commodities, equipment and services competitively through written quotes where cost is up to $74,999.99 with a minimum of three quotes required unless adequate source supply is not available.",
+     "cite": null,
+     "url": "https://claytoncountyga.gov/wp-content/uploads/2022/05/ClaytonCountyPurchasingOrd.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:cly-formal",
+     "topic": "amount",
+     "text": "At $75,000 or more, the county takes competitive sealed bids.",
+     "from": 75000,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Any commodity, good or service that is expected to cost in excess of $74,999.99",
+     "cite": null,
+     "url": "https://claytoncountyga.gov/wp-content/uploads/2022/05/ClaytonCountyPurchasingOrd.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:cly-board",
+     "topic": "approve",
+     "text": "The board of commissioners approves purchases over $74,999.99.",
+     "from": 75000,
+     "above": false,
+     "quotes": null,
+     "approver": "Board of commissioners",
+     "quote": "The board of commissioners shall approve all purchases where cost is in excess of $74,999.99",
+     "cite": null,
+     "url": "https://claytoncountyga.gov/wp-content/uploads/2022/05/ClaytonCountyPurchasingOrd.pdf",
+     "read": "checked"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 2541",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "BuyBoard National",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the BuyBoard National member list",
+       "url": "https://app.buyboard.com/Reports/CurrentCustomers_National.pdf",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "HGACBuy",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the HGACBuy member list",
+       "url": "https://www.hgacbuy.org",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "Choice Partners",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Choice Partners member table",
+       "url": "https://www.choicepartners.org/view-members/",
+       "as_of": "2026-11-14"
+      }
+     }
+    },
+    {
+     "name": "TXShare",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the TXShare list of participating organizations as \"Clayton, GA\"",
+       "url": "https://www.txshare.org/participating-organizations",
+       "as_of": "2026-12-26"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Clayton County Purchasing Ordinance, 2017-45",
+     "url": "https://claytoncountyga.gov/wp-content/uploads/2022/05/ClaytonCountyPurchasingOrd.pdf",
+     "dated": "June 6, 2017",
+     "saved_as": "research/documents/atlanta/clayton-county-clayton-county-purchasing-ordinance-code-chapter-2-article-iv.pdf",
+     "read": "checked"
+    }
+   ],
+   "waiting": {
+    "passages": 8,
+    "file": "seed/rules/found/gov_ga_clayton-county.json"
+   },
+   "notes": [],
+   "missing": [],
+   "law": {
+    "as": "GA county",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_ga_cherokee-county",
+   "name": "Cherokee County",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "GA",
+    "kind": "county",
+    "county": "Out of State",
+    "metro": "Atlanta",
+    "people": 293513
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-26",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Up to $2,500",
+     "from": 0,
+     "needs": "One quote",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $2,500, up to $25,000",
+     "from": 2500,
+     "needs": "Three quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $25,000, up to $100,000",
+     "from": 25000,
+     "needs": "Three quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": "Board of commissioners"
+    },
+    {
+     "amount": "Over $100,000",
+     "from": 100000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": "Board of commissioners"
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:chk-one",
+     "topic": "amount",
+     "text": "Up to $2,500, one quote is enough if the price is reasonable.",
+     "from": null,
+     "above": false,
+     "quotes": 1,
+     "approver": null,
+     "quote": "Is $2,500, 1 quote, reasonable assessment of pricing required",
+     "cite": null,
+     "url": "https://cherokeecountyga.gov/Procurement/_resources//Procurement-Ordinance-Changes-100K-and-Federal-Grants186.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:chk-three",
+     "topic": "amount",
+     "text": "Over $2,500, the county gets three quotes.",
+     "from": 2500,
+     "above": true,
+     "quotes": 3,
+     "approver": null,
+     "quote": "$2,500, 3 quotes and award to the lowest priced quoting organization",
+     "cite": null,
+     "url": "https://cherokeecountyga.gov/Procurement/_resources//Procurement-Ordinance-Changes-100K-and-Federal-Grants186.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:chk-board",
+     "topic": "approve",
+     "text": "The board of commissioners approves purchases over $25,000.",
+     "from": 25000,
+     "above": true,
+     "quotes": null,
+     "approver": "Board of commissioners",
+     "quote": "BOC Still Approves actions >$25,000",
+     "cite": null,
+     "url": "https://cherokeecountyga.gov/Procurement/_resources//Procurement-Ordinance-Changes-100K-and-Federal-Grants186.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:chk-formal",
+     "topic": "amount",
+     "text": "Over $100,000, the county uses its formal process. The line was $25,000 before 2022.",
+     "from": 100000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "Large Procurement | Threshold Change: | Was Over $25,000 | Is Over $100,000",
+     "cite": null,
+     "url": "https://cherokeecountyga.gov/Procurement/_resources//Procurement-Ordinance-Changes-100K-and-Federal-Grants186.pdf",
+     "read": "checked"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 26677",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "HGACBuy",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the HGACBuy member list",
+       "url": "https://www.hgacbuy.org",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Cherokee County, Changes to County Procurement Practices",
+     "url": "https://cherokeecountyga.gov/Procurement/_resources//Procurement-Ordinance-Changes-100K-and-Federal-Grants186.pdf",
+     "dated": "February 9, 2022",
+     "saved_as": "research/documents/atlanta/cherokee-county-ordinance-update-changes-to-county-procurement-practices.pdf",
+     "read": "checked"
+    },
+    {
+     "label": "Another page to save by hand",
+     "url": "https://cherokeega.com/Procurement/Procurement-Terms-Conditions",
+     "dated": null,
+     "saved_as": null,
+     "read": "not_opened"
+    }
+   ],
+   "waiting": {
+    "passages": 4,
+    "file": "seed/rules/found/gov_ga_cherokee-county.json"
+   },
+   "notes": [
+    "An older county presentation, from March 2021, shows lower lines. Agora uses the 2022 update."
+   ],
+   "missing": [
+    "The county's procurement ordinance itself, and its rule on co-ops.",
+    "Another page to save by hand. Save by hand. Found by search, not read. The site's reader rules were not checked"
+   ],
+   "law": {
+    "as": "GA county",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_ga_forsyth-county",
+   "name": "Forsyth County",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "GA",
+    "kind": "county",
+    "county": "Forsyth",
+    "metro": "Atlanta",
+    "people": 280096
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-25",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Under $10,000",
+     "from": 0,
+     "needs": "No quotes needed",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "From $10,000, under $50,000",
+     "from": 10000,
+     "needs": "Three quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Exactly $50,000",
+     "from": 50000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $50,000",
+     "from": 50000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": "Board of commissioners"
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:fsy-small",
+     "topic": "amount",
+     "text": "Up to $2,500, procurement staff use their judgment on where to buy.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "the Procurement staff will use its best judgment as to source.",
+     "cite": null,
+     "url": "https://forsythco.com/DepartmentsOffices/Procurement/Handbook",
+     "read": "once"
+    },
+    {
+     "id": "policy:fsy-coop",
+     "topic": "contract",
+     "text": "The county can use State of Georgia contracts, and doesn't have to.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "These contracts are available to counties for use but are not mandatory.",
+     "cite": null,
+     "url": "https://forsythco.com/DepartmentsOffices/Procurement/PoliciesProcedures",
+     "read": "once"
+    },
+    {
+     "id": "policy:fsy-three",
+     "topic": "amount",
+     "text": "From $10,000 to $50,000, the county gets written quotes from three suppliers.",
+     "from": 10000,
+     "above": false,
+     "quotes": 3,
+     "approver": null,
+     "quote": "purchases of goods and services between $10,000 and $50,000",
+     "cite": null,
+     "url": "https://forsythco.com/DepartmentsOffices/Procurement/Handbook",
+     "read": "once"
+    },
+    {
+     "id": "policy:fsy-formal",
+     "topic": "amount",
+     "text": "At $50,000 or more, the county takes competitive sealed bids.",
+     "from": 50000,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Any commodity which is expected to cost $50,000 or more shall be acquired through the competitive sealed bid process",
+     "cite": null,
+     "url": "https://forsythco.com/DepartmentsOffices/Procurement/PoliciesProcedures",
+     "read": "once"
+    },
+    {
+     "id": "policy:fsy-board",
+     "topic": "approve",
+     "text": "The board of commissioners approves purchases over $50,000.",
+     "from": 50000,
+     "above": true,
+     "quotes": null,
+     "approver": "Board of commissioners",
+     "quote": "All procurements in excess of $50,000 will be presented to the Board of Commissioners for approval prior to award",
+     "cite": null,
+     "url": "https://forsythco.com/DepartmentsOffices/Procurement/PoliciesProcedures",
+     "read": "once"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 45091",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "BuyBoard National",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the BuyBoard National member list",
+       "url": "https://app.buyboard.com/Reports/CurrentCustomers_National.pdf",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Forsyth County Procurement Handbook",
+     "url": "https://forsythco.com/DepartmentsOffices/Procurement/Handbook",
+     "dated": "October 1, 2019",
+     "saved_as": null,
+     "read": "once"
+    },
+    {
+     "label": "Forsyth County Procurement Policies and Procedures",
+     "url": "https://forsythco.com/DepartmentsOffices/Procurement/PoliciesProcedures",
+     "dated": "April 28, 2015",
+     "saved_as": null,
+     "read": "once"
+    }
+   ],
+   "waiting": {
+    "passages": 8,
+    "file": "seed/rules/found/gov_ga_forsyth-county.json"
+   },
+   "notes": [],
+   "missing": [
+    "The exact words for $2,500 to $10,000. The research reads at least two quotes by phone.",
+    "A newer policy than these, from 2015 and 2019."
+   ],
+   "law": {
+    "as": "GA county",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_ga_gwinnett-county-public-schools",
+   "name": "Gwinnett County Public Schools",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "GA",
+    "kind": "school_district",
+    "county": "Gwinnett",
+    "metro": "Atlanta",
+    "people": 182214
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-25",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Up to $25,000",
+     "from": 0,
+     "needs": "One quote",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $25,000, up to $100,000",
+     "from": 25000,
+     "needs": "Two quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $100,000, up to $1,000,000",
+     "from": 100000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $1,000,000",
+     "from": 1000000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": "Board of education"
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:gcp-one",
+     "topic": "amount",
+     "text": "Up to $25,000, the district gets one or more written quotes.",
+     "from": null,
+     "above": false,
+     "quotes": 1,
+     "approver": null,
+     "quote": "One or more written or electronic commerce quotations should be obtained",
+     "cite": null,
+     "url": "https://www.gcpsk12.org/about-us/divisions-and-teams/business-and-finance/bids-purchasing-opportunities/gcps-purchasing-policy-procedure/purchasing-procedure",
+     "read": "once"
+    },
+    {
+     "id": "policy:gcp-coop",
+     "topic": "contract",
+     "text": "The district can buy from another local, state or federal agency's contract.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Items from an existing contract or bid from another local, state, or federal governmental agency",
+     "cite": null,
+     "url": "https://www.gcpsk12.org/about-us/divisions-and-teams/business-and-finance/bids-purchasing-opportunities/gcps-purchasing-policy-procedure/purchasing-procedure",
+     "read": "once"
+    },
+    {
+     "id": "policy:gcp-two",
+     "topic": "amount",
+     "text": "Over $25,000 and up to $100,000, the district gets two or more written quotes.",
+     "from": 25000,
+     "above": true,
+     "quotes": 2,
+     "approver": null,
+     "quote": "requires two or more written or electronic commerce quotations.",
+     "cite": null,
+     "url": "https://www.gcpsk12.org/about-us/divisions-and-teams/business-and-finance/bids-purchasing-opportunities/gcps-purchasing-policy-procedure/purchasing-procedure",
+     "read": "once"
+    },
+    {
+     "id": "policy:gcp-formal",
+     "topic": "amount",
+     "text": "Over $100,000, the district buys from an existing bid or takes two or more sealed bids.",
+     "from": 100000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "shall be made from existing bids or upon two or more sealed bids.",
+     "cite": null,
+     "url": "https://www.gcpsk12.org/about-us/divisions-and-teams/business-and-finance/bids-purchasing-opportunities/gcps-purchasing-policy-procedure/purchasing-procedure",
+     "read": "once"
+    },
+    {
+     "id": "policy:gcp-board",
+     "topic": "approve",
+     "text": "The board of education approves purchases over $1,000,000.",
+     "from": 1000000,
+     "above": true,
+     "quotes": null,
+     "approver": "Board of education",
+     "quote": "exceeding a value of $1,000,000 shall be submitted to the Board for approval.",
+     "cite": null,
+     "url": "https://www.gcpsk12.org/about-us/divisions-and-teams/business-and-finance/bids-purchasing-opportunities/gcps-purchasing-policy-procedure/purchasing-procedure",
+     "read": "once"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 4107",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "BuyBoard National",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the BuyBoard National member list",
+       "url": "https://app.buyboard.com/Reports/CurrentCustomers_National.pdf",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "HGACBuy",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the HGACBuy member list",
+       "url": "https://www.hgacbuy.org",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "Choice Partners",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Choice Partners member table",
+       "url": "https://www.choicepartners.org/view-members/",
+       "as_of": "2026-11-14"
+      }
+     }
+    },
+    {
+     "name": "E&I Cooperative Services",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the E&I member directory",
+       "url": "https://www.eandi.org/member-center/member-locator/",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Gwinnett County Public Schools Purchasing Procedure",
+     "url": "https://www.gcpsk12.org/about-us/divisions-and-teams/business-and-finance/bids-purchasing-opportunities/gcps-purchasing-policy-procedure/purchasing-procedure",
+     "dated": "August 4, 2023",
+     "saved_as": null,
+     "read": "once"
+    },
+    {
+     "label": "Another page to save by hand",
+     "url": "https://data.gwinnett.k12.ga.us/polproc.nsf/WebPages/8525684E004E2C298525826B00531414",
+     "dated": null,
+     "saved_as": null,
+     "read": "not_opened"
+    }
+   ],
+   "waiting": {
+    "passages": 7,
+    "file": "seed/rules/found/gov_ga_gwinnett-county-public-schools.json"
+   },
+   "notes": [],
+   "missing": [
+    "Another page to save by hand. Save by hand. Found by search, not read. The site's reader rules were not checked"
+   ],
+   "law": {
+    "as": "GA school_district",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_ga_douglas-county",
+   "name": "Douglas County",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "GA",
+    "kind": "county",
+    "county": "Out of State",
+    "metro": "Atlanta",
+    "people": 151887
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-26",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Up to $1,000",
+     "from": 0,
+     "needs": "One quote",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $1,000, up to $50,000",
+     "from": 1000,
+     "needs": "Three quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $50,000",
+     "from": 50000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:dga-one",
+     "topic": "amount",
+     "text": "Up to $1,000, one quote is enough.",
+     "from": null,
+     "above": false,
+     "quotes": 1,
+     "approver": null,
+     "quote": "$0 to $1,000 One (1) quote acceptable",
+     "cite": null,
+     "url": "https://douglascountyga.gov/DocumentCenter/View/1185",
+     "read": "checked"
+    },
+    {
+     "id": "policy:dga-three",
+     "topic": "amount",
+     "text": "Over $1,000 and up to $50,000, the county gets three quotes. From $1,501 they are in writing.",
+     "from": 1000,
+     "above": true,
+     "quotes": 3,
+     "approver": null,
+     "quote": "$1,001 to $1,501.00 Three (3) Telephone or written quotes c. $1,501 to $25,000.00 Three (3) written quotes required d $25,001 to $50,000.00 Three (3) written quotes responding to County RFQ/Specs/General Conditions",
+     "cite": null,
+     "url": "https://douglascountyga.gov/DocumentCenter/View/1185",
+     "read": "checked"
+    },
+    {
+     "id": "policy:dga-formal",
+     "topic": "amount",
+     "text": "Over $50,000, the county takes sealed bids or proposals.",
+     "from": 50000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "$50,001 and over Sealed Bids/Proposals",
+     "cite": null,
+     "url": "https://douglascountyga.gov/DocumentCenter/View/1185",
+     "read": "checked"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 24930",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "BuyBoard National",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the BuyBoard National member list",
+       "url": "https://app.buyboard.com/Reports/CurrentCustomers_National.pdf",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "HGACBuy",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the HGACBuy member list",
+       "url": "https://www.hgacbuy.org",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Douglas County Purchasing Department, General Information",
+     "url": "https://douglascountyga.gov/DocumentCenter/View/1185",
+     "dated": "January 2017",
+     "saved_as": "research/documents/atlanta/douglas-county-douglas-county-purchasing-department-general-information.pdf",
+     "read": "checked"
+    }
+   ],
+   "waiting": {
+    "passages": 3,
+    "file": "seed/rules/found/gov_ga_douglas-county.json"
+   },
+   "notes": [
+    "The research reads commissioners' approval starting at $10,000, and a majority of three commissioners after a bid over $50,000."
+   ],
+   "missing": [
+    "Whether the county can use co-ops.",
+    "A newer guide than this one, from 2017."
+   ],
+   "law": {
+    "as": "GA county",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_ga_fayette-county",
+   "name": "Fayette County",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "GA",
+    "kind": "county",
+    "county": "Fayette",
+    "metro": "Atlanta",
+    "people": 125107
+   },
+   "local": {
+    "status": "not_found",
+    "read_on": null,
+    "looked_on": "2026-12-25",
+    "found": "The county's purchasing page gives no limits, and no policy was found by search."
+   },
+   "limits": [
+    {
+     "amount": "Any amount",
+     "from": 0,
+     "needs": "Not on file: ask purchasing",
+     "set_by": [],
+     "approver": null
+    }
+   ],
+   "local_rules": [],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 19632",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Its purchasing page",
+     "url": "https://fayettecountyga.gov/departments/purchasing/index.php",
+     "dated": null,
+     "saved_as": "research/documents/atlanta/fayette-county-fayette-county-purchasing-page.html",
+     "read": "not_opened"
+    }
+   ],
+   "waiting": null,
+   "notes": [],
+   "missing": [
+    "Fayette County's purchasing page. The county's purchasing page gives no limits, and no policy was found by search.",
+    "Purchasing policy or manual. Nothing turned up on the agency's own site or in its published code.",
+    "Court or board orders on purchasing. Nothing turned up on the agency's own site or in its published code.",
+    "Who can sign and approve, by amount. Nothing turned up on the agency's own site or in its published code.",
+    "The vote or agreement to use each co-op. Nothing turned up on the agency's own site or in its published code.",
+    "Rules for spending federal grants. Nothing turned up on the agency's own site or in its published code.",
+    "Purchasing card policy. Nothing turned up on the agency's own site or in its published code."
+   ],
+   "law": {
+    "as": "GA county",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_ga_cobb-county-school-district",
+   "name": "Cobb County School District",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "GA",
+    "kind": "school_district",
+    "county": "Cobb",
+    "metro": "Atlanta",
+    "people": 106358
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-25",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Under $10,000",
+     "from": 0,
+     "needs": "No quotes needed",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "From $10,000, under $100,000",
+     "from": 10000,
+     "needs": "Quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "From $100,000, up to $200,000",
+     "from": 100000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $200,000",
+     "from": 200000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": "Board of education"
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:cob-small",
+     "topic": "amount",
+     "text": "Under $10,000, several quotes aren't needed.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Purchases less than $10,000 and not already on an existing contract may be accomplished without multiple quotes.",
+     "cite": null,
+     "url": "https://media.cobbk12.org/media/WWWCobb/medialib/purchasingregulationsfy27.2e93e8131493.pdf",
+     "read": "once"
+    },
+    {
+     "id": "policy:cob-coop",
+     "topic": "contract",
+     "text": "The district can join a co-op or use another government's contract.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "may participate in, sponsor, conduct, or administer a cooperative/piggyback purchasing agreement",
+     "cite": null,
+     "url": "https://media.cobbk12.org/media/WWWCobb/medialib/purchasingregulationsfy27.2e93e8131493.pdf",
+     "read": "once"
+    },
+    {
+     "id": "policy:cob-quotes",
+     "topic": "amount",
+     "text": "From $10,000 to $99,999.99, the purchase goes through the district's quote process. No number is given.",
+     "from": 10000,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Purchases from $10,000 to $99,999.99 and not already on an existing contract",
+     "cite": null,
+     "url": "https://media.cobbk12.org/media/WWWCobb/medialib/purchasingregulationsfy27.2e93e8131493.pdf",
+     "read": "once"
+    },
+    {
+     "id": "policy:cob-formal",
+     "topic": "amount",
+     "text": "At $100,000 or more, the district takes formal bids or proposals.",
+     "from": 100000,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Purchases of $100,000 or more that are not already on an existing contract require Procurement to issue a formal IFB or RFP.",
+     "cite": null,
+     "url": "https://media.cobbk12.org/media/WWWCobb/medialib/purchasingregulationsfy27.2e93e8131493.pdf",
+     "read": "once"
+    },
+    {
+     "id": "policy:cob-board",
+     "topic": "approve",
+     "text": "The board of education approves awards over $200,000.",
+     "from": 200000,
+     "above": true,
+     "quotes": null,
+     "approver": "Board of education",
+     "quote": "Board approval is required for the award of IFBs/RFPs greater than $200,000",
+     "cite": null,
+     "url": "https://media.cobbk12.org/media/WWWCobb/medialib/purchasingregulationsfy27.2e93e8131493.pdf",
+     "read": "once"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 13034",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "BuyBoard National",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the BuyBoard National member list",
+       "url": "https://app.buyboard.com/Reports/CurrentCustomers_National.pdf",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "E&I Cooperative Services",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the E&I member directory",
+       "url": "https://www.eandi.org/member-center/member-locator/",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Cobb County School District Purchasing Regulations",
+     "url": "https://media.cobbk12.org/media/WWWCobb/medialib/purchasingregulationsfy27.2e93e8131493.pdf",
+     "dated": "April 2026",
+     "saved_as": null,
+     "read": "once"
+    }
+   ],
+   "waiting": {
+    "passages": 8,
+    "file": "seed/rules/found/gov_ga_cobb-county-school-district.json"
+   },
+   "notes": [],
+   "missing": [],
+   "law": {
+    "as": "GA school_district",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_ga_sandy-springs",
+   "name": "City of Sandy Springs",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "GA",
+    "kind": "municipality",
+    "county": "Fulton",
+    "metro": "Atlanta",
+    "people": 105505
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-26",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Up to $5,000",
+     "from": 0,
+     "needs": "No quotes needed",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $5,000, up to $100,000",
+     "from": 5000,
+     "needs": "Three quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $100,000, up to $200,000",
+     "from": 100000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $200,000",
+     "from": 200000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": "City council"
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:sdy-small",
+     "topic": "amount",
+     "text": "Up to $5,000, a department can buy without competition.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "The Using Agency may acquire Goods and Services by direct negotiation or by some other non-competitive method, when the dollar value of the purchase does not exceed $5,000",
+     "cite": null,
+     "url": "https://up.sandyspringsga.gov/sites/default/files/2025-07/COSS%20Financial%20Management%20Policy%20-%20Final%20Copy%201.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:sdy-coop",
+     "topic": "contract",
+     "text": "The city can use contracts bid by the State of Georgia, national co-ops and other local governments.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "The Purchasing Agent may, independent of the requirements of process described in this section, procure Goods and Services or Construction items through a Contract established through Competitive means by the State of Georgia, national Co- Operatives (i.e.-U.S. Communities), and collaborative purchasing agreements with other local governments when deemed to be in the best interest of the City.",
+     "cite": null,
+     "url": "https://up.sandyspringsga.gov/sites/default/files/2025-07/COSS%20Financial%20Management%20Policy%20-%20Final%20Copy%201.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:sdy-quotes",
+     "topic": "amount",
+     "text": "Over $5,000, the city gets written quotes from at least three suppliers, and the city manager or a deputy approves.",
+     "from": 5000,
+     "above": true,
+     "quotes": 3,
+     "approver": null,
+     "quote": "For purchases of Goods and Services valued between $5,000 and $200,000, procurement shall be conducted to ensure transparency, competitiveness, and fiscal responsibility. All such purchases must be approved by the City Manager or designee and initiated through a Purchase Order, with the establishment of a Contract required when applicable. Written quotes must be obtained from at least three (3) Vendors",
+     "cite": null,
+     "url": "https://up.sandyspringsga.gov/sites/default/files/2025-07/COSS%20Financial%20Management%20Policy%20-%20Final%20Copy%201.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:sdy-formal",
+     "topic": "amount",
+     "text": "Over $100,000, Sandy Springs takes formal bids.",
+     "from": 100000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "Purchases exceeding $100,000 must go through a formal bidding process",
+     "cite": null,
+     "url": "https://up.sandyspringsga.gov/sites/default/files/2025-07/COSS%20Financial%20Management%20Policy%20-%20Final%20Copy%201.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:sdy-council",
+     "topic": "approve",
+     "text": "The city council approves every purchase over $200,000.",
+     "from": 200000,
+     "above": true,
+     "quotes": null,
+     "approver": "City council",
+     "quote": "All purchases exceeding $200,000 shall be approved by the City Council.",
+     "cite": null,
+     "url": "https://up.sandyspringsga.gov/sites/default/files/2025-07/COSS%20Financial%20Management%20Policy%20-%20Final%20Copy%201.pdf",
+     "read": "checked"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 20864",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "City of Sandy Springs Financial Management Policy",
+     "url": "https://up.sandyspringsga.gov/sites/default/files/2025-07/COSS%20Financial%20Management%20Policy%20-%20Final%20Copy%201.pdf",
+     "dated": "June 17, 2025",
+     "saved_as": "research/documents/atlanta/city-of-sandy-springs-city-of-sandy-springs-financial-management-policy-purchasing-chapters.pdf",
+     "read": "checked"
+    },
+    {
+     "label": "Another page to save by hand",
+     "url": "https://sandysprings.bonfirehub.com/portal",
+     "dated": null,
+     "saved_as": null,
+     "read": "not_opened"
+    }
+   ],
+   "waiting": {
+    "passages": 8,
+    "file": "seed/rules/found/gov_ga_sandy-springs.json"
+   },
+   "notes": [],
+   "missing": [
+    "Another page to save by hand. Save by hand. Found by search, not read. The site's reader rules were not checked"
+   ],
+   "law": {
+    "as": "GA municipality",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_ga_rockdale-county",
+   "name": "Rockdale County",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "GA",
+    "kind": "county",
+    "county": "Rockdale",
+    "metro": "Atlanta",
+    "people": 97610
+   },
+   "local": {
+    "status": "not_found",
+    "read_on": null,
+    "looked_on": "2026-12-25",
+    "found": "The county's site bars automated readers. Its policies are posted there for a person to save."
+   },
+   "limits": [
+    {
+     "amount": "Any amount",
+     "from": 0,
+     "needs": "Not on file: ask purchasing",
+     "set_by": [],
+     "approver": null
+    }
+   ],
+   "local_rules": [],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 26949",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "BuyBoard National",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the BuyBoard National member list",
+       "url": "https://app.buyboard.com/Reports/CurrentCustomers_National.pdf",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "HGACBuy",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the HGACBuy member list",
+       "url": "https://www.hgacbuy.org",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Its purchasing page",
+     "url": "https://rockdalecountyga.gov/county-policies",
+     "dated": null,
+     "saved_as": null,
+     "read": "not_opened"
+    },
+    {
+     "label": "Another page to save by hand",
+     "url": "https://rockdalecountyga.gov/procurement-division-bid-opportunities",
+     "dated": null,
+     "saved_as": null,
+     "read": "not_opened"
+    },
+    {
+     "label": "Another page to save by hand",
+     "url": "https://rockdalecountyga.gov/wp-content/uploads/2024/07/EBO-Power-Point-Presentation.pdf",
+     "dated": null,
+     "saved_as": null,
+     "read": "not_opened"
+    }
+   ],
+   "waiting": null,
+   "notes": [],
+   "missing": [
+    "Rockdale County's purchasing page. The county's site bars automated readers. Its policies are posted there for a person to save.",
+    "Court or board orders on purchasing. Nothing turned up on the agency's own site or in its published code.",
+    "Who can sign and approve, by amount. Nothing turned up on the agency's own site or in its published code.",
+    "The vote or agreement to use each co-op. Nothing turned up on the agency's own site or in its published code.",
+    "Rules for spending federal grants. Nothing turned up on the agency's own site or in its published code.",
+    "Purchasing card policy. Nothing turned up on the agency's own site or in its published code.",
+    "Another page to save by hand. Save by hand. Its robots file bars Claude",
+    "Another page to save by hand. Save by hand. Its robots file bars Claude"
+   ],
+   "law": {
+    "as": "GA county",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_ga_barrow-county",
+   "name": "Barrow County",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "GA",
+    "kind": "county",
+    "county": "Barrow",
+    "metro": "Atlanta",
+    "people": 96294
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-26",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Under $3,000",
+     "from": 0,
+     "needs": "Quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "From $3,000, under $25,000",
+     "from": 3000,
+     "needs": "Two quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "$25,000 or more",
+     "from": 25000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": "Board of commissioners"
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:brw-small",
+     "topic": "amount",
+     "text": "Under $3,000, the county asks an approved supplier for a price by phone or in writing.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Small purchases with a value of less than $3,000.00 may be made from approved vendors in the ordinary course of business and will be obtained through a telephone quotation or informal written solicitation.",
+     "cite": null,
+     "url": "https://barrowga.org/251/Purchasing-Policy-PDF",
+     "read": "checked"
+    },
+    {
+     "id": "policy:brw-coop",
+     "topic": "contract",
+     "text": "The county can use State of Georgia contracts without its own bid, and doesn't have to.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "These contracts are available to Barrow County for use but are not mandatory. Except as otherwise provided below, competitive bidding will not be required if these contracts are utilized.",
+     "cite": null,
+     "url": "https://barrowga.org/251/Purchasing-Policy-PDF",
+     "read": "checked"
+    },
+    {
+     "id": "policy:brw-two",
+     "topic": "amount",
+     "text": "From $3,000 to $24,999.99, the county gets written quotes from at least two approved suppliers.",
+     "from": 3000,
+     "above": false,
+     "quotes": 2,
+     "approver": null,
+     "quote": "For purchases and contracts with a value of at least $3,000.00, but under $25,000.00, written quotations from at least two approved vendors must be submitted",
+     "cite": null,
+     "url": "https://barrowga.org/251/Purchasing-Policy-PDF",
+     "read": "checked"
+    },
+    {
+     "id": "policy:brw-formal",
+     "topic": "amount",
+     "text": "At $25,000 or more, the county takes competitive sealed bids or proposals.",
+     "from": 25000,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "all purchases and contracts with a value of $25,000.00 or more shall be subject to competitive sealed bid or competitive sealed proposal",
+     "cite": null,
+     "url": "https://barrowga.org/251/Purchasing-Policy-PDF",
+     "read": "checked"
+    },
+    {
+     "id": "policy:brw-board",
+     "topic": "approve",
+     "text": "The board of commissioners approves contracts of $25,000 or more.",
+     "from": 25000,
+     "above": false,
+     "quotes": null,
+     "approver": "Board of commissioners",
+     "quote": "Contracts of $25,000.00 or more must be approved by the Board of Commissioners",
+     "cite": null,
+     "url": "https://barrowga.org/251/Purchasing-Policy-PDF",
+     "read": "checked"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 27850",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Barrow County Purchasing and Procurement Policy",
+     "url": "https://barrowga.org/251/Purchasing-Policy-PDF",
+     "dated": "April 25, 2023",
+     "saved_as": "research/documents/atlanta/barrow-county-barrow-county-purchasing-and-procurement-policy.pdf",
+     "read": "checked"
+    }
+   ],
+   "waiting": {
+    "passages": 8,
+    "file": "seed/rules/found/gov_ga_barrow-county.json"
+   },
+   "notes": [],
+   "missing": [],
+   "law": {
+    "as": "GA county",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_ga_roswell",
+   "name": "City of Roswell",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "GA",
+    "kind": "municipality",
+    "county": "Out of State",
+    "metro": "Atlanta",
+    "people": 92227
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-25",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Up to $2,500",
+     "from": 0,
+     "needs": "No quotes needed",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $2,500, up to $25,000",
+     "from": 2500,
+     "needs": "Three quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $25,000, up to $75,000",
+     "from": 25000,
+     "needs": "Three quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": "City administrator"
+    },
+    {
+     "amount": "Over $75,000",
+     "from": 75000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": "City administrator"
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:rsw-small",
+     "topic": "amount",
+     "text": "Up to $2,500, a purchase needs no competition.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "when the dollar value of the purchase does not exceed $2,500",
+     "cite": null,
+     "url": "https://roswellgov.com/home/showpublisheddocument/5290/636282904650430000",
+     "read": "once"
+    },
+    {
+     "id": "policy:rsw-coop",
+     "topic": "contract",
+     "text": "The purchasing agent can buy through state contracts, national co-ops and other local governments without a separate bid.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "The Purchasing Agent may, independent of the requirements of bid process of this article, procure",
+     "cite": null,
+     "url": "https://roswellgov.com/home/showpublisheddocument/5290/636282904650430000",
+     "read": "once"
+    },
+    {
+     "id": "policy:rsw-quotes",
+     "topic": "amount",
+     "text": "Over $2,500 and up to $75,000, Roswell gets at least three written quotes where possible.",
+     "from": 2500,
+     "above": true,
+     "quotes": 3,
+     "approver": null,
+     "quote": "the purchasing agent shall obtain, where possible, at least three written quotes.",
+     "cite": null,
+     "url": "https://roswellgov.com/home/showpublisheddocument/5290/636282904650430000",
+     "read": "once"
+    },
+    {
+     "id": "policy:rsw-administrator",
+     "topic": "approve",
+     "text": "The city administrator approves requests over $25,000.",
+     "from": 25000,
+     "above": true,
+     "quotes": null,
+     "approver": "City administrator",
+     "quote": "Review and approve all requisitions above $25,000. (City Administrator)",
+     "cite": null,
+     "url": "https://roswellgov.com/home/showpublisheddocument/5290/636282904650430000",
+     "read": "once"
+    },
+    {
+     "id": "policy:rsw-formal",
+     "topic": "amount",
+     "text": "Over $75,000, Roswell uses a formal process.",
+     "from": 75000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "For goods and services above $75,000, the purchasing agent will use a formal procurement process.",
+     "cite": null,
+     "url": "https://roswellgov.com/home/showpublisheddocument/5290/636282904650430000",
+     "read": "once"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 21356",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "BuyBoard National",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the BuyBoard National member list",
+       "url": "https://app.buyboard.com/Reports/CurrentCustomers_National.pdf",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "HGACBuy",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the HGACBuy member list",
+       "url": "https://www.hgacbuy.org",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "City of Roswell Purchasing Policy",
+     "url": "https://roswellgov.com/home/showpublisheddocument/5290/636282904650430000",
+     "dated": "April 2015",
+     "saved_as": null,
+     "read": "once"
+    },
+    {
+     "label": "Another page to save by hand",
+     "url": "https://form.jotform.com/91334585740157",
+     "dated": null,
+     "saved_as": null,
+     "read": "not_opened"
+    }
+   ],
+   "waiting": {
+    "passages": 8,
+    "file": "seed/rules/found/gov_ga_roswell.json"
+   },
+   "notes": [],
+   "missing": [
+    "A newer policy than this one, from 2015.",
+    "The amount above which the mayor and council approve.",
+    "Another page to save by hand. Save by hand. Found by search, not read. The site's reader rules were not checked"
+   ],
+   "law": {
+    "as": "GA municipality",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_ga_dekalb-county-school-district",
+   "name": "DeKalb County School District",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "GA",
+    "kind": "school_district",
+    "county": "DeKalb",
+    "metro": "Atlanta",
+    "people": 91398
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-25",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Up to $5,000",
+     "from": 0,
+     "needs": "No quotes needed",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $5,000, under $100,000",
+     "from": 5000,
+     "needs": "Two quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "$100,000 or more",
+     "from": 100000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": "Board of education"
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:dcs-small",
+     "topic": "amount",
+     "text": "The district's guide asks for quotes only over $5,000. It gives no step for a smaller purchase.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "$5,000.01 to $99,999.99 - must have 2 written quotes.",
+     "cite": null,
+     "url": "https://dekalbschoolsga.blob.core.windows.net/wpcontent/2024/10/2024-Oct-11-2024-Vendor-Seminar-Presentation-Doing-Business-w-DCSD-Final.pdf",
+     "read": "once"
+    },
+    {
+     "id": "policy:dcs-two",
+     "topic": "amount",
+     "text": "Over $5,000 and up to $99,999.99, the district gets two written quotes.",
+     "from": 5000,
+     "above": true,
+     "quotes": 2,
+     "approver": null,
+     "quote": "$5,000.01 to $99,999.99 - must have 2 written quotes.",
+     "cite": null,
+     "url": "https://dekalbschoolsga.blob.core.windows.net/wpcontent/2024/10/2024-Oct-11-2024-Vendor-Seminar-Presentation-Doing-Business-w-DCSD-Final.pdf",
+     "read": "once"
+    },
+    {
+     "id": "policy:dcs-formal",
+     "topic": "amount",
+     "text": "At $100,000 or more, the district takes competitive sealed bids or proposals.",
+     "from": 100000,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "$100,000.00 or more shall be awarded through a written competitive sealed bid process.",
+     "cite": null,
+     "url": "https://dekalbschoolsga.blob.core.windows.net/wpcontent/2024/10/2024-Oct-11-2024-Vendor-Seminar-Presentation-Doing-Business-w-DCSD-Final.pdf",
+     "read": "once"
+    },
+    {
+     "id": "policy:dcs-board",
+     "topic": "approve",
+     "text": "The board approves a full solicitation of $100,000 or more.",
+     "from": 100000,
+     "above": false,
+     "quotes": null,
+     "approver": "Board of education",
+     "quote": "Must be approved by the Board.",
+     "cite": null,
+     "url": "https://dekalbschoolsga.blob.core.windows.net/wpcontent/2024/10/2024-Oct-11-2024-Vendor-Seminar-Presentation-Doing-Business-w-DCSD-Final.pdf",
+     "read": "once"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 12268",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "Choice Partners",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Choice Partners member table",
+       "url": "https://www.choicepartners.org/view-members/",
+       "as_of": "2026-11-14"
+      }
+     }
+    },
+    {
+     "name": "E&I Cooperative Services",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the E&I member directory",
+       "url": "https://www.eandi.org/member-center/member-locator/",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Doing Business with DeKalb County School District",
+     "url": "https://dekalbschoolsga.blob.core.windows.net/wpcontent/2024/10/2024-Oct-11-2024-Vendor-Seminar-Presentation-Doing-Business-w-DCSD-Final.pdf",
+     "dated": "October 11, 2024",
+     "saved_as": null,
+     "read": "once"
+    }
+   ],
+   "waiting": {
+    "passages": 4,
+    "file": "seed/rules/found/gov_ga_dekalb-county-school-district.json"
+   },
+   "notes": [],
+   "missing": [
+    "The board's policy itself, DJE, and whether the district can use co-ops."
+   ],
+   "law": {
+    "as": "GA school_district",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_ga_fulton-county-schools",
+   "name": "Fulton County Schools",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "GA",
+    "kind": "school_district",
+    "county": "Fulton",
+    "metro": "Atlanta",
+    "people": 88043
+   },
+   "local": {
+    "status": "not_found",
+    "read_on": null,
+    "looked_on": "2026-12-25",
+    "found": "The district's page on contracting gives no limits. They are in board policy DJE, which wasn't found."
+   },
+   "limits": [
+    {
+     "amount": "Any amount",
+     "from": 0,
+     "needs": "Not on file: ask purchasing",
+     "set_by": [],
+     "approver": null
+    }
+   ],
+   "local_rules": [],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 14014",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Its purchasing page",
+     "url": "https://www.fultonschools.org/contracting",
+     "dated": null,
+     "saved_as": null,
+     "read": "not_opened"
+    },
+    {
+     "label": "Board policy on purchasing",
+     "url": "https://www.boarddocs.com/ga/fcss/Board.nsf/goto?open&id=8SNQ8B680B92#",
+     "dated": null,
+     "saved_as": null,
+     "read": "not_opened"
+    }
+   ],
+   "waiting": null,
+   "notes": [],
+   "missing": [
+    "Fulton County Schools's purchasing page. The district's page on contracting gives no limits. They are in board policy DJE, which wasn't found.",
+    "Board policy on purchasing. Save by hand. Found by search, not read. The site's reader rules were not checked",
+    "Purchasing policy or manual. Nothing turned up on the agency's own site or in its published code.",
+    "Who can sign and approve, by amount. Nothing turned up on the agency's own site or in its published code.",
+    "The vote or agreement to use each co-op. Nothing turned up on the agency's own site or in its published code.",
+    "Rules for spending federal grants. Nothing turned up on the agency's own site or in its published code.",
+    "Purchasing card policy. Nothing turned up on the agency's own site or in its published code."
+   ],
+   "law": {
+    "as": "GA school_district",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_ga_johns-creek",
+   "name": "City of Johns Creek",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "GA",
+    "kind": "municipality",
+    "county": "Fulton",
+    "metro": "Atlanta",
+    "people": 81167
+   },
+   "local": {
+    "status": "not_found",
+    "read_on": null,
+    "looked_on": "2026-12-25",
+    "found": "The city's site bars automated readers, so its purchasing policy wasn't opened. It is posted there for a person to save."
+   },
+   "limits": [
+    {
+     "amount": "Any amount",
+     "from": 0,
+     "needs": "Not on file: ask purchasing",
+     "set_by": [],
+     "approver": null
+    }
+   ],
+   "local_rules": [],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 38632",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "BuyBoard National",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the BuyBoard National member list",
+       "url": "https://app.buyboard.com/Reports/CurrentCustomers_National.pdf",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Its purchasing page",
+     "url": "https://johnscreekga.gov/app/uploads/2024/03/purchasing-policy.pdf",
+     "dated": null,
+     "saved_as": null,
+     "read": "not_opened"
+    }
+   ],
+   "waiting": null,
+   "notes": [],
+   "missing": [
+    "City of Johns Creek's purchasing page. The city's site bars automated readers, so its purchasing policy wasn't opened. It is posted there for a person to save.",
+    "City code and charter on purchasing. Nothing turned up on the agency's own site or in its published code.",
+    "Who can sign and approve, by amount. Nothing turned up on the agency's own site or in its published code.",
+    "The vote or agreement to use each co-op. Nothing turned up on the agency's own site or in its published code.",
+    "Rules for spending federal grants. Nothing turned up on the agency's own site or in its published code.",
+    "Purchasing card policy. Nothing turned up on the agency's own site or in its published code."
+   ],
+   "law": {
+    "as": "GA municipality",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_ga_marietta",
+   "name": "City of Marietta",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "GA",
+    "kind": "municipality",
+    "county": "Out of State",
+    "metro": "Atlanta",
+    "people": 63122
+   },
+   "local": {
+    "status": "not_found",
+    "read_on": null,
+    "looked_on": "2026-12-25",
+    "found": "The city posts its solicitations on BidNet Direct. No purchasing policy was found by search."
+   },
+   "limits": [
+    {
+     "amount": "Any amount",
+     "from": 0,
+     "needs": "Not on file: ask purchasing",
+     "set_by": [],
+     "approver": null
+    }
+   ],
+   "local_rules": [],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 26916",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "BuyBoard National",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the BuyBoard National member list",
+       "url": "https://app.buyboard.com/Reports/CurrentCustomers_National.pdf",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "HGACBuy",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the HGACBuy member list",
+       "url": "https://www.hgacbuy.org",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Its purchasing page",
+     "url": "https://mariettaga.gov/365/Proposals-Bids",
+     "dated": null,
+     "saved_as": "research/documents/atlanta/city-of-marietta-proposals-and-bids-page.html",
+     "read": "not_opened"
+    }
+   ],
+   "waiting": null,
+   "notes": [],
+   "missing": [
+    "City of Marietta's purchasing page. The city posts its solicitations on BidNet Direct. No purchasing policy was found by search.",
+    "Purchasing policy or manual. Nothing turned up on the agency's own site or in its published code.",
+    "City code and charter on purchasing. Nothing turned up on the agency's own site or in its published code.",
+    "Who can sign and approve, by amount. Nothing turned up on the agency's own site or in its published code.",
+    "The vote or agreement to use each co-op. Nothing turned up on the agency's own site or in its published code.",
+    "Rules for spending federal grants. Nothing turned up on the agency's own site or in its published code.",
+    "Purchasing card policy. Nothing turned up on the agency's own site or in its published code."
+   ],
+   "law": {
+    "as": "GA municipality",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_ga_stonecrest",
+   "name": "City of Stonecrest",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "GA",
+    "kind": "municipality",
+    "county": "DeKalb",
+    "metro": "Atlanta",
+    "people": 61015
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-26",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Under $5,000",
+     "from": 0,
+     "needs": "One quote",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "From $5,000, under $50,000",
+     "from": 5000,
+     "needs": "Three quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "$50,000 or more",
+     "from": 50000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": "City council"
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:stc-one",
+     "topic": "amount",
+     "text": "Under $5,000, one quote is enough, written or by phone.",
+     "from": null,
+     "above": false,
+     "quotes": 1,
+     "approver": null,
+     "quote": "Purchases made up to $4,999.99 are considered “Discretionary Purchases”. Within this threshold amount, End Users can obtain at least one quote/estimate/proposal written or verbal",
+     "cite": null,
+     "url": "https://www.stonecrestga.gov/DocumentCenter/View/1165/Purchasing-Policy-3-24-25-PDF",
+     "read": "checked"
+    },
+    {
+     "id": "policy:stc-coop",
+     "topic": "contract",
+     "text": "The city can use another government's contract. One above the city manager's limit goes to the council.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Piggyback Purchases exceeding the City Manager award authority will require City Council approval.",
+     "cite": null,
+     "url": "https://www.stonecrestga.gov/DocumentCenter/View/1165/Purchasing-Policy-3-24-25-PDF",
+     "read": "once"
+    },
+    {
+     "id": "policy:stc-three",
+     "topic": "amount",
+     "text": "From $5,000 to $49,999.99, Stonecrest gets at least three written quotes. From $10,000 the procurement office runs it.",
+     "from": 5000,
+     "above": false,
+     "quotes": 3,
+     "approver": null,
+     "quote": "A minimum of three written quotes/estimates/proposals are required.",
+     "cite": null,
+     "url": "https://www.stonecrestga.gov/DocumentCenter/View/1165/Purchasing-Policy-3-24-25-PDF",
+     "read": "checked"
+    },
+    {
+     "id": "policy:stc-formal",
+     "topic": "amount",
+     "text": "At $50,000 or more, Stonecrest runs a formal solicitation.",
+     "from": 50000,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Purchases from $50,000 and greater a Solicitation Request Package is required",
+     "cite": null,
+     "url": "https://www.stonecrestga.gov/DocumentCenter/View/1165/Purchasing-Policy-3-24-25-PDF",
+     "read": "checked"
+    },
+    {
+     "id": "policy:stc-council",
+     "topic": "approve",
+     "text": "The city council approves purchases of $50,000 or more.",
+     "from": 50000,
+     "above": false,
+     "quotes": null,
+     "approver": "City council",
+     "quote": "City Council must approve the purchase.",
+     "cite": null,
+     "url": "https://www.stonecrestga.gov/DocumentCenter/View/1165/Purchasing-Policy-3-24-25-PDF",
+     "read": "checked"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 195787",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "City of Stonecrest Purchasing Policy",
+     "url": "https://www.stonecrestga.gov/DocumentCenter/View/1165/Purchasing-Policy-3-24-25-PDF",
+     "dated": "March 10, 2025",
+     "saved_as": "research/documents/atlanta/city-of-stonecrest-purchasing-policy-of-the-city-of-stonecrest.pdf",
+     "read": "checked"
+    }
+   ],
+   "waiting": {
+    "passages": 7,
+    "file": "seed/rules/found/gov_ga_stonecrest.json"
+   },
+   "notes": [
+    "For $5,000 to $9,999.99, the policy's table says three quotes by phone and its text says three in writing. Agora uses the stricter one."
+   ],
+   "missing": [],
+   "law": {
+    "as": "GA municipality",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_ga_brookhaven",
+   "name": "City of Brookhaven",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "GA",
+    "kind": "municipality",
+    "county": "Out of State",
+    "metro": "Atlanta",
+    "people": 59370
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-25",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Under $2,500",
+     "from": 0,
+     "needs": "No quotes needed",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "From $2,500, up to $50,000",
+     "from": 2500,
+     "needs": "Three quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $50,000",
+     "from": 50000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": "Mayor and council"
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:bkh-small",
+     "topic": "amount",
+     "text": "Under $2,500, no competitive process is needed.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "These purchases do not require a competitive bid process.",
+     "cite": null,
+     "url": "https://www.brookhavenga.gov/sites/default/files/fileattachments/finance/page/2311/cob-_purchasing_policy_revised_march2020.pdf",
+     "read": "once"
+    },
+    {
+     "id": "policy:bkh-coop",
+     "topic": "contract",
+     "text": "The city can use a co-op, state or county contract that was competitively bid, with no bid of its own. All vehicles come from the state's contract.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Purchases under these contracts may be made without public advertisement or competitive bidding",
+     "cite": null,
+     "url": "https://www.brookhavenga.gov/sites/default/files/fileattachments/finance/page/2311/cob-_purchasing_policy_revised_march2020.pdf",
+     "read": "once"
+    },
+    {
+     "id": "policy:bkh-quotes",
+     "topic": "amount",
+     "text": "From $2,500 to $49,999, Brookhaven gets quotes from at least three suppliers. From $10,000 they are in writing.",
+     "from": 2500,
+     "above": false,
+     "quotes": 3,
+     "approver": null,
+     "quote": "Written quotes from at least three (3) suppliers are required.",
+     "cite": null,
+     "url": "https://www.brookhavenga.gov/sites/default/files/fileattachments/finance/page/2311/cob-_purchasing_policy_revised_march2020.pdf",
+     "read": "once"
+    },
+    {
+     "id": "policy:bkh-formal",
+     "topic": "amount",
+     "text": "Over $50,000, Brookhaven takes formal sealed bids.",
+     "from": 50000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "The Formal Sealed Bid process is required for all solicitations with a value greater than $50,000",
+     "cite": null,
+     "url": "https://www.brookhavenga.gov/sites/default/files/fileattachments/finance/page/2311/cob-_purchasing_policy_revised_march2020.pdf",
+     "read": "once"
+    },
+    {
+     "id": "policy:bkh-council",
+     "topic": "approve",
+     "text": "The mayor and council approve an award over $50,000.",
+     "from": 50000,
+     "above": true,
+     "quotes": null,
+     "approver": "Mayor and council",
+     "quote": "the bid award recommendation must be approved by the Mayor and Council.",
+     "cite": null,
+     "url": "https://www.brookhavenga.gov/sites/default/files/fileattachments/finance/page/2311/cob-_purchasing_policy_revised_march2020.pdf",
+     "read": "once"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 201237",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "HGACBuy",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the HGACBuy member list",
+       "url": "https://www.hgacbuy.org",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "City of Brookhaven Purchasing Policy",
+     "url": "https://www.brookhavenga.gov/sites/default/files/fileattachments/finance/page/2311/cob-_purchasing_policy_revised_march2020.pdf",
+     "dated": "March 2020",
+     "saved_as": null,
+     "read": "once"
+    }
+   ],
+   "waiting": {
+    "passages": 9,
+    "file": "seed/rules/found/gov_ga_brookhaven.json"
+   },
+   "notes": [],
+   "missing": [],
+   "law": {
+    "as": "GA municipality",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_ga_smyrna",
+   "name": "City of Smyrna",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "GA",
+    "kind": "municipality",
+    "county": "Cobb",
+    "metro": "Atlanta",
+    "people": 57177
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-25",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Under $5,000",
+     "from": 0,
+     "needs": "No quotes needed",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "From $5,000, up to $100,000",
+     "from": 5000,
+     "needs": "Three quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $100,000",
+     "from": 100000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": "Mayor and council"
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:smy-small",
+     "topic": "amount",
+     "text": "The page asks for quotes from $5,000. It gives no step for a smaller purchase.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "All purchases between $5,000 - $99,999.99 require a minimum of three quotes",
+     "cite": null,
+     "url": "https://www.smyrnaga.gov/departments/departments/finance/purchasing",
+     "read": "once"
+    },
+    {
+     "id": "policy:smy-coop",
+     "topic": "contract",
+     "text": "A state, county or co-op contract at a competitive price can take the place of three quotes.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "unless the product or service can be purchased at a competitive price from state, county, or cooperative contracts.",
+     "cite": null,
+     "url": "https://www.smyrnaga.gov/departments/departments/finance/purchasing",
+     "read": "once"
+    },
+    {
+     "id": "policy:smy-quotes",
+     "topic": "amount",
+     "text": "From $5,000 to $99,999.99, Smyrna gets at least three quotes.",
+     "from": 5000,
+     "above": false,
+     "quotes": 3,
+     "approver": null,
+     "quote": "All purchases between $5,000 - $99,999.99 require a minimum of three quotes",
+     "cite": null,
+     "url": "https://www.smyrnaga.gov/departments/departments/finance/purchasing",
+     "read": "once"
+    },
+    {
+     "id": "policy:smy-formal",
+     "topic": "amount",
+     "text": "Over $100,000, Smyrna takes competitive sealed bids.",
+     "from": 100000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "Purchases over $100,000 require a competitive sealed bid process and awards are approved by Mayor and Council.",
+     "cite": null,
+     "url": "https://www.smyrnaga.gov/departments/departments/finance/purchasing",
+     "read": "once"
+    },
+    {
+     "id": "policy:smy-council",
+     "topic": "approve",
+     "text": "The mayor and council approve awards over $100,000.",
+     "from": 100000,
+     "above": true,
+     "quotes": null,
+     "approver": "Mayor and council",
+     "quote": "Purchases over $100,000 require a competitive sealed bid process and awards are approved by Mayor and Council.",
+     "cite": null,
+     "url": "https://www.smyrnaga.gov/departments/departments/finance/purchasing",
+     "read": "once"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 18956",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "BuyBoard National",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the BuyBoard National member list",
+       "url": "https://app.buyboard.com/Reports/CurrentCustomers_National.pdf",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "HGACBuy",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the HGACBuy member list",
+       "url": "https://www.hgacbuy.org",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "City of Smyrna Purchasing page",
+     "url": "https://www.smyrnaga.gov/departments/departments/finance/purchasing",
+     "dated": null,
+     "saved_as": "research/documents/atlanta/city-of-smyrna-city-of-smyrna-purchasing-page.html",
+     "read": "once"
+    }
+   ],
+   "waiting": {
+    "passages": 3,
+    "file": "seed/rules/found/gov_ga_smyrna.json"
+   },
+   "notes": [],
+   "missing": [
+    "The city's purchasing policy itself, which the page names."
+   ],
+   "law": {
+    "as": "GA municipality",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_ga_dunwoody",
+   "name": "City of Dunwoody",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "GA",
+    "kind": "municipality",
+    "county": "Dekalb",
+    "metro": "Atlanta",
+    "people": 51795
+   },
+   "local": {
+    "status": "not_found",
+    "read_on": null,
+    "looked_on": "2026-12-25",
+    "found": "A search found only bid packets on the city's site, and no purchasing policy."
+   },
+   "limits": [
+    {
+     "amount": "Any amount",
+     "from": 0,
+     "needs": "Not on file: ask purchasing",
+     "set_by": [],
+     "approver": null
+    }
+   ],
+   "local_rules": [],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 26836",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "BuyBoard National",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the BuyBoard National member list",
+       "url": "https://app.buyboard.com/Reports/CurrentCustomers_National.pdf",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Its purchasing page",
+     "url": "https://www.dunwoodyga.gov/",
+     "dated": null,
+     "saved_as": null,
+     "read": "not_opened"
+    }
+   ],
+   "waiting": null,
+   "notes": [],
+   "missing": [
+    "City of Dunwoody's purchasing page. A search found only bid packets on the city's site, and no purchasing policy.",
+    "Purchasing policy or manual. Nothing turned up on the agency's own site or in its published code.",
+    "City code and charter on purchasing. Nothing turned up on the agency's own site or in its published code.",
+    "Who can sign and approve, by amount. Nothing turned up on the agency's own site or in its published code.",
+    "The vote or agreement to use each co-op. Nothing turned up on the agency's own site or in its published code.",
+    "Rules for spending federal grants. Nothing turned up on the agency's own site or in its published code.",
+    "Purchasing card policy. Nothing turned up on the agency's own site or in its published code."
+   ],
+   "law": {
+    "as": "GA municipality",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_ga_atlanta-regional-commission",
+   "name": "Atlanta Regional Commission",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "GA",
+    "kind": "special_district",
+    "county": "Fulton",
+    "metro": "Atlanta",
+    "people": null
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-26",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Up to $5,000",
+     "from": 0,
+     "needs": "No quotes needed",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $5,000",
+     "from": 5000,
+     "needs": "Quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:arc-small",
+     "topic": "amount",
+     "text": "Up to $5,000, a purchase follows the accounts payable steps, and no competition is described.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "The purchase of any item not requiring a Purchase Order and $ 5,000.00 or below in value shall comply with the Accounts Payable procedures.",
+     "cite": null,
+     "url": "https://procurement.atlantaregional.org/wp-content/uploads/2026/01/Purchasing-Procurement-Policy.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:arc-quotes",
+     "topic": "amount",
+     "text": "Over $5,000 and up to $25,000, ordinary goods follow the purchasing guidelines. The number of quotes wasn't found.",
+     "from": 5000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "The purchase of ordinary goods between $ 5,000.01 and $ 25,000.00, or those under $ 5,000.01 requiring a purchase order, shall comply with the purchasing guidelines.",
+     "cite": null,
+     "url": "https://procurement.atlantaregional.org/wp-content/uploads/2026/01/Purchasing-Procurement-Policy.pdf",
+     "read": "checked"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 41977",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Atlanta Regional Commission Purchasing and Procurement Policy",
+     "url": "https://procurement.atlantaregional.org/wp-content/uploads/2026/01/Purchasing-Procurement-Policy.pdf",
+     "dated": "July 1, 2021",
+     "saved_as": "research/documents/atlanta/atlanta-regional-commission-purchasing-and-procurement-policy.pdf",
+     "read": "checked"
+    },
+    {
+     "label": "Another page to save by hand",
+     "url": "https://atlantaregional.org/about-arc/procurement-department/",
+     "dated": null,
+     "saved_as": "research/documents/atlanta/atlanta-regional-commission-procurement-department-page.html",
+     "read": "not_opened"
+    },
+    {
+     "label": "Another page to save by hand",
+     "url": "https://atlantaregional.org/wp-content/uploads/arc-contract-requirements.pdf",
+     "dated": null,
+     "saved_as": null,
+     "read": "not_opened"
+    },
+    {
+     "label": "Another page to save by hand",
+     "url": "https://cdn.atlantaregional.org/wp-content/uploads/arc-dbe-program-plan-2025-draft2.pdf",
+     "dated": null,
+     "saved_as": null,
+     "read": "not_opened"
+    },
+    {
+     "label": "Another page to save by hand",
+     "url": "https://cdn.atlantaregional.org/wp-content/uploads/standards-of-ethical-conduct-draft-1.pdf",
+     "dated": null,
+     "saved_as": null,
+     "read": "not_opened"
+    }
+   ],
+   "waiting": {
+    "passages": 5,
+    "file": "seed/rules/found/gov_ga_atlanta-regional-commission.json"
+   },
+   "notes": [],
+   "missing": [
+    "Rules above $25,000. They are in separate contracting guidelines.",
+    "The board's approval line, and whether the commission can use co-ops.",
+    "Another page to save by hand. Save by hand. Found by search, not read. The site's reader rules were not checked",
+    "Another page to save by hand. Save by hand. Found by search, not read. The site's reader rules were not checked",
+    "Another page to save by hand. Save by hand. Found by search, not read. The site's reader rules were not checked",
+    "Another page to save by hand. Save by hand. Found by search, not read. The site's reader rules were not checked"
+   ],
+   "law": {
+    "as": "GA special_district",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_ga_housing-authority-of-dekalb-county",
+   "name": "Housing Authority of DeKalb County",
+   "also_called": [
+    "Housing Authority of Dekalb County",
+    "DeKalb Housing Authority"
+   ],
+   "jurisdiction": {
+    "state": "GA",
+    "kind": "special_district",
+    "county": "Dekalb",
+    "metro": "Atlanta",
+    "people": null
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-25",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Up to $2,000",
+     "from": 0,
+     "needs": "No quotes needed",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $2,000, up to $25,000",
+     "from": 2000,
+     "needs": "Three quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $25,000, up to $100,000",
+     "from": 25000,
+     "needs": "Three quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": "Executive director"
+    },
+    {
+     "amount": "Over $100,000",
+     "from": 100000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": "Executive director"
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:hdc-small",
+     "topic": "amount",
+     "text": "Up to $2,000, the authority uses its micro-purchase process.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "For any purchases not exceeding $2,000, the HADC will use the micro purchase procedure.",
+     "cite": null,
+     "url": "http://www.dekalbhousing.org/pdfs/hadc_procurement_policy.pdf",
+     "read": "once"
+    },
+    {
+     "id": "policy:hdc-coop",
+     "topic": "contract",
+     "text": "The authority can use state and local co-ops and other governments' agreements.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "The HADC may enter into State and/or local cooperative or intergovernmental agreements",
+     "cite": null,
+     "url": "http://www.dekalbhousing.org/pdfs/hadc_procurement_policy.pdf",
+     "read": "once"
+    },
+    {
+     "id": "policy:hdc-three",
+     "topic": "amount",
+     "text": "Over $2,000 and up to $100,000, the authority gets at least three quotes.",
+     "from": 2000,
+     "above": true,
+     "quotes": 3,
+     "approver": null,
+     "quote": "Under small purchase procedures, the HADC shall obtain a minimum of three (3) quotes.",
+     "cite": null,
+     "url": "http://www.dekalbhousing.org/pdfs/hadc_procurement_policy.pdf",
+     "read": "once"
+    },
+    {
+     "id": "policy:hdc-director",
+     "topic": "approve",
+     "text": "The executive director approves orders from $25,001 to $250,000.",
+     "from": 25000,
+     "above": true,
+     "quotes": null,
+     "approver": "Executive director",
+     "quote": "$25,001.00 - $250,000.00 Executive Director",
+     "cite": null,
+     "url": "http://www.dekalbhousing.org/pdfs/hadc_procurement_policy.pdf",
+     "read": "once"
+    },
+    {
+     "id": "policy:hdc-formal",
+     "topic": "amount",
+     "text": "Over $100,000, its small purchase limit, the authority takes sealed bids.",
+     "from": 100000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "Sealed bidding shall be used for all contracts that exceed the small purchase threshold",
+     "cite": null,
+     "url": "http://www.dekalbhousing.org/pdfs/hadc_procurement_policy.pdf",
+     "read": "once"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 229275",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Housing Authority of DeKalb County Procurement Policy, Resolution 4646",
+     "url": "http://www.dekalbhousing.org/pdfs/hadc_procurement_policy.pdf",
+     "dated": "November 17, 2010",
+     "saved_as": "research/documents/atlanta/housing-authority-of-dekalb-county-hadc-procurement-policy-federally-funded.pdf",
+     "read": "once"
+    }
+   ],
+   "waiting": {
+    "passages": 5,
+    "file": "seed/rules/found/gov_ga_housing-authority-of-dekalb-county.json"
+   },
+   "notes": [],
+   "missing": [
+    "A newer policy than this one, from 2010. It rests on federal limits that have since changed.",
+    "The board's approval line."
+   ],
+   "law": {
+    "as": "GA special_district",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_ga_metropolitan-atlanta-rapid-transit-authority",
+   "name": "Metropolitan Atlanta Rapid Transit Authority",
+   "also_called": [
+    "MARTA"
+   ],
+   "jurisdiction": {
+    "state": "GA",
+    "kind": "special_district",
+    "county": "Fulton",
+    "metro": "Atlanta",
+    "people": null
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-26",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Up to $20,000",
+     "from": 0,
+     "needs": "No quotes needed",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $20,000, up to $200,000",
+     "from": 20000,
+     "needs": "Quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $200,000",
+     "from": 200000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:mta-small",
+     "topic": "amount",
+     "text": "Up to $20,000 with local money, no competition is needed. With federal transit money the line is $10,000.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "The micro-purchase threshold for locally funded purchases is $20,000.00, and the micro-purchase threshold for FTA funded procurements is $10,000.00.",
+     "cite": null,
+     "url": "https://itsmarta.com/uploadedFiles/Procurement%20Procedure%20Manual%20-%20Updated%207.14.26%20REV%203.0.1%20New.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:mta-quotes",
+     "topic": "amount",
+     "text": "Over $20,000 and up to $200,000, MARTA uses its small purchase process.",
+     "from": 20000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "The procurement of supplies, materials, and equipment, with the estimated aggregate amount of which does not exceed $200,000 (small purchase threshold), shall be purchased by utilizing Small Purchases Procedures.",
+     "cite": null,
+     "url": "https://itsmarta.com/uploadedFiles/Procurement%20Procedure%20Manual%20-%20Updated%207.14.26%20REV%203.0.1%20New.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:mta-formal",
+     "topic": "amount",
+     "text": "Over $200,000, MARTA takes formal bids or proposals.",
+     "from": 200000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "Services, supplies, equipment and material procurements which do not exceed $200,000, the small purchase threshold.",
+     "cite": null,
+     "url": "https://itsmarta.com/uploadedFiles/Procurement%20Procedure%20Manual%20-%20Updated%207.14.26%20REV%203.0.1%20New.pdf",
+     "read": "checked"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 45823",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "MARTA Procurement Procedure Manual, revision 4.0",
+     "url": "https://itsmarta.com/uploadedFiles/Procurement%20Procedure%20Manual%20-%20Updated%207.14.26%20REV%203.0.1%20New.pdf",
+     "dated": "July 14, 2026",
+     "saved_as": "research/documents/atlanta/metropolitan-atlanta-rapid-transit-authority-marta-marta-procurement-procedure-manual.pdf",
+     "read": "checked"
+    },
+    {
+     "label": "MARTA bid site",
+     "url": "https://martabid.marta.net/Default.aspx",
+     "dated": "",
+     "saved_as": "research/documents/atlanta/metropolitan-atlanta-rapid-transit-authority-marta-marta-bid-site.html",
+     "read": "once"
+    }
+   ],
+   "waiting": {
+    "passages": 6,
+    "file": "seed/rules/found/gov_ga_metropolitan-atlanta-rapid-transit-authority.json"
+   },
+   "notes": [
+    "MARTA's bid site says purchases over $100,000 are advertised."
+   ],
+   "missing": [
+    "The board's approval line, which is in a separate document on delegated authority."
+   ],
+   "law": {
+    "as": "GA special_district",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "ga.state-road-and-tollway-authority",
+   "name": "State Road and Tollway Authority",
+   "also_called": [
+    "SRTA"
+   ],
+   "jurisdiction": {
+    "state": "GA",
+    "kind": "special_district",
+    "county": null,
+    "metro": "Atlanta",
+    "people": null
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-26",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Up to $10,000",
+     "from": 0,
+     "needs": "No quotes needed",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $10,000, up to $250,000",
+     "from": 10000,
+     "needs": "Two quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $250,000",
+     "from": 250000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": "Executive director"
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:srt-small",
+     "topic": "amount",
+     "text": "Up to $10,000, no competitive quotes are needed.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "SRTA may acquire products and services valued at $10,000 or less without obtaining competitive quotations.",
+     "cite": null,
+     "url": "https://srta.ga.gov/wp-content/uploads/2026/02/State-Road-and-Tollway-Authority-SRTA-Procurement-Policy.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:srt-coop",
+     "topic": "contract",
+     "text": "The authority can use a State of Georgia contract. It explains in writing when it doesn't.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "SRTA is not required to purchase from State contracts, however, if products or services are available under a statewide contract, SRTA staff shall provide justification as to why SRTA should not utilize the available statewide contract",
+     "cite": null,
+     "url": "https://srta.ga.gov/wp-content/uploads/2026/02/State-Road-and-Tollway-Authority-SRTA-Procurement-Policy.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:srt-two",
+     "topic": "amount",
+     "text": "Over $10,000 and up to $250,000, the authority gets quotes from at least two sources.",
+     "from": 10000,
+     "above": true,
+     "quotes": 2,
+     "approver": null,
+     "quote": "Price or rate quotations must be obtained from at least two (2) qualified sources.",
+     "cite": null,
+     "url": "https://srta.ga.gov/wp-content/uploads/2026/02/State-Road-and-Tollway-Authority-SRTA-Procurement-Policy.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:srt-formal",
+     "topic": "amount",
+     "text": "Over $250,000, the authority takes sealed bids or proposals.",
+     "from": 250000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "Large purchases are those purchases of products and services that cost greater than $250,000.",
+     "cite": null,
+     "url": "https://srta.ga.gov/wp-content/uploads/2026/02/State-Road-and-Tollway-Authority-SRTA-Procurement-Policy.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:srt-director",
+     "topic": "approve",
+     "text": "The executive director approves a purchase over $250,000 in writing.",
+     "from": 250000,
+     "above": true,
+     "quotes": null,
+     "approver": "Executive director",
+     "quote": "Large purchases must be approved in writing by the SRTA Executive Director.",
+     "cite": null,
+     "url": "https://srta.ga.gov/wp-content/uploads/2026/02/State-Road-and-Tollway-Authority-SRTA-Procurement-Policy.pdf",
+     "read": "checked"
+    }
+   ],
+   "disagreements": [],
+   "coops": [],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "State Road and Tollway Authority Procurement Policy",
+     "url": "https://srta.ga.gov/wp-content/uploads/2026/02/State-Road-and-Tollway-Authority-SRTA-Procurement-Policy.pdf",
+     "dated": null,
+     "saved_as": "research/documents/atlanta/state-road-and-tollway-authority-srta-srta-procurement-policy.pdf",
+     "read": "checked"
+    },
+    {
+     "label": "Who can sign and approve, by amount",
+     "url": "https://atltransit.ga.gov/wp-content/uploads/2019/04/ATL-Procurement-Policy-Clean-2-6-19.pdf",
+     "dated": null,
+     "saved_as": "research/documents/atlanta/state-road-and-tollway-authority-srta-atlanta-region-transit-link-authority-procurement-policy.pdf",
+     "read": "not_opened"
+    }
+   ],
+   "waiting": {
+    "passages": 7,
+    "file": "seed/rules/found/gov_ga_state-road-and-tollway-authority.json"
+   },
+   "notes": [
+    "This is a state authority that runs the metro area's toll lanes."
+   ],
+   "missing": [
+    "Who can sign and approve, by amount. Save by hand. Found by search, not read. The site's reader rules were not checked"
+   ],
+   "law": {
+    "as": "GA special_district",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "ga.grady-health-system-fulton-dekalb-hospital-authority",
+   "name": "Grady Health System (Fulton-DeKalb Hospital Authority)",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "GA",
+    "kind": "special_district",
+    "county": null,
+    "metro": "Atlanta",
+    "people": null
+   },
+   "local": {
+    "status": "not_found",
+    "read_on": null,
+    "looked_on": "2026-12-25",
+    "found": "The hospital's page for suppliers gives no buying limits, and no policy was found."
+   },
+   "limits": null,
+   "local_rules": [],
+   "disagreements": [],
+   "coops": [],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Its purchasing page",
+     "url": "https://www.gradyhealth.org/suppliers/",
+     "dated": null,
+     "saved_as": "research/documents/atlanta/grady-health-system-fulton-dekalb-hospital-authori-supplier-page.html",
+     "read": "not_opened"
+    }
+   ],
+   "waiting": null,
+   "notes": [],
+   "missing": [
+    "Grady Health System (Fulton-DeKalb Hospital Authority)'s purchasing page. The hospital's page for suppliers gives no buying limits, and no policy was found.",
+    "Purchasing policy or manual",
+    "The law that set it up, and its board's rules",
+    "Who can sign and approve, by amount",
+    "The vote or agreement to use each co-op",
+    "Rules for spending federal grants",
+    "Purchasing card policy"
+   ],
+   "law": {
+    "as": "GA special_district",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_ga_atlanta-housing-authority",
+   "name": "Atlanta Housing Authority",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "GA",
+    "kind": "special_district",
+    "county": "Fulton",
+    "metro": "Atlanta",
+    "people": null
+   },
+   "local": {
+    "status": "not_found",
+    "read_on": null,
+    "looked_on": "2026-12-25",
+    "found": "Its corporate policies cover housing partners, not ordinary purchases. No buying limits were found."
+   },
+   "limits": null,
+   "local_rules": [],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 164300",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Its purchasing page",
+     "url": "https://www.atlantahousing.org/wp-content/uploads/2020/07/Exhibit-26-11-A-Amended-and-Restated-SCP-March-2026-Clean.pdf",
+     "dated": null,
+     "saved_as": "research/documents/atlanta/housing-authority-of-the-city-of-atlanta-atlanta-h-amended-and-restated-statement-of-corporate-policies.pdf",
+     "read": "not_opened"
+    }
+   ],
+   "waiting": null,
+   "notes": [],
+   "missing": [
+    "Atlanta Housing Authority's purchasing page. Its corporate policies cover housing partners, not ordinary purchases. No buying limits were found.",
+    "Purchasing policy or manual",
+    "The law that set it up, and its board's rules",
+    "Who can sign and approve, by amount",
+    "The vote or agreement to use each co-op",
+    "Rules for spending federal grants",
+    "Purchasing card policy"
+   ],
+   "law": {
+    "as": "GA special_district",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  }
+ ]
+}

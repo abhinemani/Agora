@@ -1,0 +1,609 @@
+{
+ "metro": "Pittsburgh",
+ "agencies": [
+  {
+   "id": "gov_pa_allegheny-county",
+   "name": "Allegheny County",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "PA",
+    "kind": "county",
+    "county": "Allegheny County",
+    "metro": "Pittsburgh",
+    "people": 1231814
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-26",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Under $10,000",
+     "from": 0,
+     "needs": "Quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "From $10,000, under $30,000",
+     "from": 10000,
+     "needs": "Three quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "$30,000 or more",
+     "from": 30000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:alg-informal",
+     "topic": "amount",
+     "text": "Under $10,000 a year, the purchasing division gets spoken or written quotes informally.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "to issue a purchase order based on verbal or written quotations obtained through an informal process",
+     "cite": null,
+     "url": "https://www.alleghenycounty.us/files/assets/county/v/2/projects-and-initiatives/bids-and-solicitations/documents/suppliers-guide.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:alg-three",
+     "topic": "amount",
+     "text": "From $10,000 and under $30,000 a year, it asks for at least three quotes where it can.",
+     "from": 10000,
+     "above": false,
+     "quotes": 3,
+     "approver": null,
+     "quote": "Whenever possible there should be at least three (3) written or electronic quotes",
+     "cite": null,
+     "url": "https://www.alleghenycounty.us/files/assets/county/v/2/projects-and-initiatives/bids-and-solicitations/documents/suppliers-guide.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:alg-formal",
+     "topic": "amount",
+     "text": "At $30,000 or more a year, the county takes bids or proposals.",
+     "from": 30000,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "$30,000 or more, require a competitive solicitation",
+     "cite": null,
+     "url": "https://www.alleghenycounty.us/files/assets/county/v/2/projects-and-initiatives/bids-and-solicitations/documents/suppliers-guide.pdf",
+     "read": "checked"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 45146",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "HGACBuy",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the HGACBuy member list",
+       "url": "https://www.hgacbuy.org",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "COSTARS",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the COSTARS member list, member 1982",
+       "url": "https://www.dgs.pa.gov/COSTARS",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Allegheny County Supplier’s Guide",
+     "url": "https://www.alleghenycounty.us/files/assets/county/v/2/projects-and-initiatives/bids-and-solicitations/documents/suppliers-guide.pdf",
+     "dated": "May 12, 2020",
+     "saved_as": null,
+     "read": "checked"
+    }
+   ],
+   "waiting": null,
+   "notes": [
+    "The guide is from May 2020 and is written for suppliers."
+   ],
+   "missing": [
+    "Who approves at each amount.",
+    "Any rule on co-ops."
+   ],
+   "law": {
+    "as": "PA county",
+    "state": {
+     "more": [],
+     "not": [
+      "route:pa-county-small",
+      "route:pa-county-quotes"
+     ]
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_pa_pittsburgh",
+   "name": "City of Pittsburgh",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "PA",
+    "kind": "municipality",
+    "county": "Allegheny",
+    "metro": "Pittsburgh",
+    "people": 307668
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-26",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Up to $30,000",
+     "from": 0,
+     "needs": "Quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $30,000",
+     "from": 30000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:ptc-quotes",
+     "topic": "amount",
+     "text": "Up to $30,000, the city takes quotes for goods and services that aren't professional.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "for one-time purchases of commodities or nonprofessional services under $30,000",
+     "cite": null,
+     "url": "https://www.pittsburghpa.gov/files/assets/city/v/1/controller/documents/25256_waivers__contracts_report_final_with_cover_1.pdf",
+     "read": "once"
+    },
+    {
+     "id": "policy:ptc-formal",
+     "topic": "amount",
+     "text": "Over $30,000, the city advertises for proposals. The line is $5,000 for professional services and $250,000 for construction.",
+     "from": 30000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "in an amount in excess of $30,000 shall be awarded only after proposals have been advertised on Beacon",
+     "cite": null,
+     "url": "https://www.pittsburghpa.gov/files/assets/city/v/1/controller/documents/25256_waivers__contracts_report_final_with_cover_1.pdf",
+     "read": "once"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 123740",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "BuyBoard National",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the BuyBoard National member list",
+       "url": "https://app.buyboard.com/Reports/CurrentCustomers_National.pdf",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "HGACBuy",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the HGACBuy member list",
+       "url": "https://www.hgacbuy.org",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "COSTARS",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the COSTARS member list, member 3302",
+       "url": "https://www.dgs.pa.gov/COSTARS",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Pittsburgh City Controller, City Contracting & Waiver Procedures",
+     "url": "https://www.pittsburghpa.gov/files/assets/city/v/1/controller/documents/25256_waivers__contracts_report_final_with_cover_1.pdf",
+     "dated": "June 2024",
+     "saved_as": "research/documents/pittsburgh/city-of-pittsburgh-city-contracting-and-waiver-procedures-city-controller-special-report.pdf",
+     "read": "once"
+    }
+   ],
+   "waiting": null,
+   "notes": [
+    "The amounts come from the controller's report, which cites sections 161.01A, 161.02A and 161.02B of the city's code.",
+    "The city council authorizes contracts by resolution."
+   ],
+   "missing": [
+    "How many quotes the city wants.",
+    "Whether the city can use co-ops."
+   ],
+   "law": {
+    "as": "PA municipality",
+    "state": {
+     "more": [],
+     "not": [
+      "route:pa-city-small",
+      "route:pa-city-works",
+      "route:pa-city-patent",
+      "route:pa-city-insurance",
+      "route:pa-city-utility",
+      "route:pa-city-govs",
+      "route:pa-city-prof",
+      "route:pa-city-emergency",
+      "route:pa-city-used",
+      "route:pa-boro-small",
+      "route:pa-boro-works",
+      "route:pa-boro-emergworks",
+      "route:pa-boro-emergency",
+      "route:pa-boro-emergsupply",
+      "route:pa-boro-patent",
+      "route:pa-boro-used",
+      "route:pa-boro-insurance",
+      "route:pa-boro-utility",
+      "route:pa-boro-govs",
+      "route:pa-boro-prof",
+      "route:pa-boro-power",
+      "route:pa-boro-quotes"
+     ]
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_pa_pittsburgh-public-school-district",
+   "name": "Pittsburgh Public Schools",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "PA",
+    "kind": "school_district",
+    "county": "Allegheny",
+    "metro": "Pittsburgh",
+    "people": 19769
+   },
+   "local": {
+    "status": "not_found",
+    "read_on": null,
+    "looked_on": "2026-12-25",
+    "found": "No purchasing rules with dollar limits were found for the district."
+   },
+   "limits": [
+    {
+     "amount": "Under $13,200",
+     "from": 0,
+     "needs": "No state bid",
+     "set_by": [
+      "state"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "From $13,200, under $24,500",
+     "from": 13200,
+     "needs": "3 quotes",
+     "set_by": [
+      "state"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "$24,500 or more",
+     "from": 24500,
+     "needs": "A formal bid",
+     "set_by": [
+      "state"
+     ],
+     "approver": null
+    }
+   ],
+   "local_rules": [],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 78480",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "BuyBoard National",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the BuyBoard National member list",
+       "url": "https://app.buyboard.com/Reports/CurrentCustomers_National.pdf",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "COSTARS",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the COSTARS member list, member 2443",
+       "url": "https://www.dgs.pa.gov/COSTARS",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [],
+   "waiting": null,
+   "notes": [],
+   "missing": [
+    "Pittsburgh Public Schools's purchasing page. No purchasing rules with dollar limits were found for the district.",
+    "Board policy on purchasing",
+    "Purchasing policy or manual",
+    "Who can sign and approve, by amount",
+    "The vote or agreement to use each co-op",
+    "Rules for spending federal grants",
+    "Purchasing card policy"
+   ],
+   "law": {
+    "as": "PA school_district",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_pa_allegheny-county-port-authority",
+   "name": "Allegheny County Port Authority",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "PA",
+    "kind": "special_district",
+    "county": "Allegheny",
+    "metro": "Pittsburgh",
+    "people": null
+   },
+   "local": {
+    "status": "not_found",
+    "read_on": null,
+    "looked_on": "2026-12-25",
+    "found": "No purchasing policy turned up in a search."
+   },
+   "limits": null,
+   "local_rules": [],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 232212",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "COSTARS",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the COSTARS member list, member 2422",
+       "url": "https://www.dgs.pa.gov/COSTARS",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Its purchasing page",
+     "url": "https://www.rideprt.org/link/42b0694b36d64af692c60ca012d9b726.aspx",
+     "dated": null,
+     "saved_as": "research/documents/pittsburgh/pittsburgh-regional-transit.html",
+     "read": "not_opened"
+    }
+   ],
+   "waiting": null,
+   "notes": [],
+   "missing": [
+    "Allegheny County Port Authority's purchasing page. No purchasing policy turned up in a search.",
+    "Purchasing policy or manual",
+    "The law that set it up, and its board's rules",
+    "Who can sign and approve, by amount",
+    "The vote or agreement to use each co-op",
+    "Rules for spending federal grants",
+    "Purchasing card policy"
+   ],
+   "law": {
+    "as": "PA special_district",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_pa_allegheny-county-airport-authority",
+   "name": "Allegheny County Airport Authority",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "PA",
+    "kind": "special_district",
+    "county": "Allegheny",
+    "metro": "Pittsburgh",
+    "people": null
+   },
+   "local": {
+    "status": "not_found",
+    "read_on": null,
+    "looked_on": "2026-12-25",
+    "found": "No purchasing rules with dollar limits were found for the authority."
+   },
+   "limits": null,
+   "local_rules": [],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 54016",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "COSTARS",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the COSTARS member list, member 1357",
+       "url": "https://www.dgs.pa.gov/COSTARS",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Its purchasing page",
+     "url": "https://acaacapitalprograms.submittable.com/",
+     "dated": null,
+     "saved_as": null,
+     "read": "not_opened"
+    }
+   ],
+   "waiting": null,
+   "notes": [],
+   "missing": [
+    "Allegheny County Airport Authority's purchasing page. No purchasing rules with dollar limits were found for the authority.",
+    "Purchasing policy or manual",
+    "The law that set it up, and its board's rules",
+    "Who can sign and approve, by amount",
+    "The vote or agreement to use each co-op",
+    "Rules for spending federal grants",
+    "Purchasing card policy"
+   ],
+   "law": {
+    "as": "PA special_district",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  }
+ ]
+}

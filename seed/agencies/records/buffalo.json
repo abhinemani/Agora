@@ -1,0 +1,699 @@
+{
+ "metro": "Buffalo",
+ "agencies": [
+  {
+   "id": "gov_ny_erie-county",
+   "name": "Erie County",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "NY",
+    "kind": "county",
+    "county": "Erie",
+    "metro": "Buffalo",
+    "people": 950602
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-26",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Up to $20,000",
+     "from": 0,
+     "needs": "Three quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $20,000",
+     "from": 20000,
+     "needs": "A formal bid",
+     "set_by": [
+      "state",
+      "local"
+     ],
+     "approver": null
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:eri-informal",
+     "topic": "amount",
+     "text": "Under $20,000, the county asks for quotes, from at least three vendors whenever possible.",
+     "from": null,
+     "above": false,
+     "quotes": 3,
+     "approver": null,
+     "quote": "Whenever possible, we wish to have at least three vendor quotations.",
+     "cite": null,
+     "url": "https://www3.erie.gov/purchasing/our-process",
+     "read": "checked"
+    },
+    {
+     "id": "policy:eri-formal",
+     "topic": "amount",
+     "text": "Over $20,000, the county takes formal bids.",
+     "from": 20000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "Formal Bids request quotations for goods and services with a projected cost of over $20000.00.",
+     "cite": null,
+     "url": "https://www3.erie.gov/purchasing/our-process",
+     "read": "checked"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 13080",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Erie County Division of Purchase, Our Process",
+     "url": "https://www3.erie.gov/purchasing/our-process",
+     "dated": null,
+     "saved_as": "research/documents/buffalo/erie-county-our-process-division-of-purchase-web-page.html",
+     "read": "checked"
+    }
+   ],
+   "waiting": null,
+   "notes": [],
+   "missing": [
+    "Who approves by amount, and whether the county can use co-ops."
+   ],
+   "law": {
+    "as": "NY county",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_ny_buffalo",
+   "name": "City of Buffalo",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "NY",
+    "kind": "municipality",
+    "county": "Out of State",
+    "metro": "Buffalo",
+    "people": 276617
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-25",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Up to $20,000",
+     "from": 0,
+     "needs": "Quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $20,000",
+     "from": 20000,
+     "needs": "A formal bid",
+     "set_by": [
+      "state",
+      "local"
+     ],
+     "approver": null
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:bfl-informal",
+     "topic": "amount",
+     "text": "Under $20,000, Buffalo asks for quotes through informal bids. The page gives no number.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Informal bids request quotations for goods and services with a projected cost of under $20,000.",
+     "cite": null,
+     "url": "https://www.buffalony.gov/179/Division-of-Purchase",
+     "read": "once"
+    },
+    {
+     "id": "policy:bfl-formal",
+     "topic": "amount",
+     "text": "Over $20,000, Buffalo takes formal bids.",
+     "from": 20000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "Formal Bids request quotations for goods and services with a projected cost of over $20,000.",
+     "cite": null,
+     "url": "https://www.buffalony.gov/179/Division-of-Purchase",
+     "read": "once"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 76407",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "HGACBuy",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the HGACBuy member list",
+       "url": "https://www.hgacbuy.org",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "City of Buffalo Division of Purchase page",
+     "url": "https://www.buffalony.gov/179/Division-of-Purchase",
+     "dated": null,
+     "saved_as": null,
+     "read": "once"
+    }
+   ],
+   "waiting": null,
+   "notes": [],
+   "missing": [
+    "Who approves by amount, and whether the city can use co-ops."
+   ],
+   "law": {
+    "as": "NY municipality",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_ny_amherst",
+   "name": "Town of Amherst",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "NY",
+    "kind": "municipality",
+    "county": "Out of State",
+    "metro": "Buffalo",
+    "people": 130862
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-25",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Up to $5,000",
+     "from": 0,
+     "needs": "Quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $5,000, up to $10,000",
+     "from": 5000,
+     "needs": "One quote",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $10,000, up to $20,000",
+     "from": 10000,
+     "needs": "Two quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $20,000",
+     "from": 20000,
+     "needs": "A formal bid",
+     "set_by": [
+      "state",
+      "local"
+     ],
+     "approver": null
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:amh-verbal",
+     "topic": "amount",
+     "text": "At $5,000 or less, spoken quotes are enough. The research gives no number.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "$5,000 or less",
+     "cite": null,
+     "url": "https://amherst.ny.us/pdf/purchasing/260106_procurement.pdf",
+     "read": "once"
+    },
+    {
+     "id": "policy:amh-coop",
+     "topic": "contract",
+     "text": "The town can use county contracts, federal contracts and contracts other governments opened to it. It can't use one awarded to several vendors.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "made available for use by other governmental entities",
+     "cite": null,
+     "url": "https://amherst.ny.us/pdf/purchasing/260106_procurement.pdf",
+     "read": "once"
+    },
+    {
+     "id": "policy:amh-one",
+     "topic": "amount",
+     "text": "Over $5,000 and up to $10,000, Amherst gets one written quote.",
+     "from": 5000,
+     "above": true,
+     "quotes": 1,
+     "approver": null,
+     "quote": "$5,001 to $10,000 needs one written quote",
+     "cite": null,
+     "url": "https://amherst.ny.us/pdf/purchasing/260106_procurement.pdf",
+     "read": "once"
+    },
+    {
+     "id": "policy:amh-two",
+     "topic": "amount",
+     "text": "Over $10,000 and up to $20,000, Amherst gets two written quotes.",
+     "from": 10000,
+     "above": true,
+     "quotes": 2,
+     "approver": null,
+     "quote": "$10,001 to $20,000 needs two.",
+     "cite": null,
+     "url": "https://amherst.ny.us/pdf/purchasing/260106_procurement.pdf",
+     "read": "once"
+    },
+    {
+     "id": "policy:amh-formal",
+     "topic": "amount",
+     "text": "Over $20,000, Amherst takes sealed bids. The line for public works is $35,000.",
+     "from": 20000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "Over $20,000 (GML 103)",
+     "cite": null,
+     "url": "https://amherst.ny.us/pdf/purchasing/260106_procurement.pdf",
+     "read": "once"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 77341",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "HGACBuy",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the HGACBuy member list",
+       "url": "https://www.hgacbuy.org",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Town of Amherst Procurement Policy",
+     "url": "https://amherst.ny.us/pdf/purchasing/260106_procurement.pdf",
+     "dated": "January 5, 2026",
+     "saved_as": null,
+     "read": "once"
+    }
+   ],
+   "waiting": null,
+   "notes": [],
+   "missing": [
+    "The town board's approval line for ordinary purchases. It approves professional services, sole-source purchases, vehicles and equipment."
+   ],
+   "law": {
+    "as": "NY municipality",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_ny_buffalo-public-schools",
+   "name": "Buffalo Public Schools",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "NY",
+    "kind": "school_district",
+    "county": "Erie",
+    "metro": "Buffalo",
+    "people": 29866
+   },
+   "local": {
+    "status": "not_found",
+    "read_on": null,
+    "looked_on": "2026-12-25",
+    "found": "No purchasing policy with dollar limits was found for the district."
+   },
+   "limits": [
+    {
+     "amount": "Up to $20,000",
+     "from": 0,
+     "needs": "No state bid",
+     "set_by": [
+      "state"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $20,000",
+     "from": 20000,
+     "needs": "A formal bid",
+     "set_by": [
+      "state"
+     ],
+     "approver": null
+    }
+   ],
+   "local_rules": [],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 13261",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "Choice Partners",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Choice Partners member table",
+       "url": "https://www.choicepartners.org/view-members/",
+       "as_of": "2026-11-14"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Its purchasing page",
+     "url": "https://www.buffaloschools.org/o/dept-purchase/page/purchase",
+     "dated": null,
+     "saved_as": "research/documents/buffalo/buffalo-public-schools-purchase-department.html",
+     "read": "not_opened"
+    }
+   ],
+   "waiting": null,
+   "notes": [],
+   "missing": [
+    "Buffalo Public Schools's purchasing page. No purchasing policy with dollar limits was found for the district.",
+    "Board policy on purchasing",
+    "Purchasing policy or manual",
+    "Who can sign and approve, by amount",
+    "The vote or agreement to use each co-op",
+    "Rules for spending federal grants",
+    "Purchasing card policy"
+   ],
+   "law": {
+    "as": "NY school_district",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_ny_niagara-frontier-transportation-authority",
+   "name": "Niagara Frontier Transportation Authority",
+   "also_called": [
+    "Niagara Frontier Transportation Authority (NFTA)"
+   ],
+   "jurisdiction": {
+    "state": "NY",
+    "kind": "special_district",
+    "county": "Erie",
+    "metro": "Buffalo",
+    "people": null
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-26",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Under $5,000",
+     "from": 0,
+     "needs": "No quotes needed",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "From $5,000, under $50,000",
+     "from": 5000,
+     "needs": "Three quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "From $50,000, up to $150,000",
+     "from": 50000,
+     "needs": "A formal bid",
+     "set_by": [
+      "state",
+      "local"
+     ],
+     "approver": "Executive director"
+    },
+    {
+     "amount": "Over $150,000",
+     "from": 150000,
+     "needs": "A formal bid",
+     "set_by": [
+      "state",
+      "local"
+     ],
+     "approver": "Board"
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:nft-small",
+     "topic": "amount",
+     "text": "Under $5,000, the authority needs no quotes.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Purchases up to Five Thousand Dollars ($5,000.00) may be made without quotes",
+     "cite": null,
+     "url": "https://elements.nfta.com/media/stpatulz/procurement-guidelines-of-nfta-and-nftm-effective-4-24-24.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:nft-coop",
+     "topic": "contract",
+     "text": "The authority treats state and county contract prices as competitive prices.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "The State Office of General Services contract prices and County contract prices are deemed competitive prices.",
+     "cite": null,
+     "url": "https://elements.nfta.com/media/stpatulz/procurement-guidelines-of-nfta-and-nftm-effective-4-24-24.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:nft-quotes",
+     "topic": "amount",
+     "text": "From $5,000 to $50,000, the authority gets at least three written quotes.",
+     "from": 5000,
+     "above": false,
+     "quotes": 3,
+     "approver": null,
+     "quote": "At least three (3) written quotes must be solicited for purchases equal to or over Five Thousand Dollars ($5,000.00) and under Fifty Thousand Dollars ($50,000.00)",
+     "cite": null,
+     "url": "https://elements.nfta.com/media/stpatulz/procurement-guidelines-of-nfta-and-nftm-effective-4-24-24.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:nft-formal",
+     "topic": "amount",
+     "text": "At $50,000 or more, the authority takes formal bids.",
+     "from": 50000,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Contracts of $50,000 or more use formal bidding and must be published in the New York State Contract Reporter.",
+     "cite": null,
+     "url": "https://elements.nfta.com/media/stpatulz/procurement-guidelines-of-nfta-and-nftm-effective-4-24-24.pdf",
+     "read": "once"
+    },
+    {
+     "id": "policy:nft-director",
+     "topic": "approve",
+     "text": "The executive director approves awards from $50,000 to $150,000.",
+     "from": 50000,
+     "above": false,
+     "quotes": null,
+     "approver": "Executive director",
+     "quote": "The Executive Director or a designee may award from $50,000 to $150,000.",
+     "cite": null,
+     "url": "https://elements.nfta.com/media/stpatulz/procurement-guidelines-of-nfta-and-nftm-effective-4-24-24.pdf",
+     "read": "once"
+    },
+    {
+     "id": "policy:nft-board",
+     "topic": "approve",
+     "text": "The Board approves contracts over $150,000, and those longer than one year.",
+     "from": 150000,
+     "above": true,
+     "quotes": null,
+     "approver": "Board",
+     "quote": "Board approval is required for each of the following: (A) All Contracts for Goods or Services in the actual or estimated value of greater than One Hundred Fifty Thousand Dollars ($150,000.00)",
+     "cite": null,
+     "url": "https://elements.nfta.com/media/stpatulz/procurement-guidelines-of-nfta-and-nftm-effective-4-24-24.pdf",
+     "read": "checked"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 110204",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Niagara Frontier Transportation Authority Procurement Guidelines",
+     "url": "https://elements.nfta.com/media/stpatulz/procurement-guidelines-of-nfta-and-nftm-effective-4-24-24.pdf",
+     "dated": "April 24, 2024",
+     "saved_as": "research/documents/buffalo/niagara-frontier-transportation-authority-procurement-guidelines-of-nfta-and-nftm.pdf",
+     "read": "checked"
+    }
+   ],
+   "waiting": null,
+   "notes": [],
+   "missing": [],
+   "law": {
+    "as": "NY special_district",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  }
+ ]
+}

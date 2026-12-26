@@ -1,0 +1,559 @@
+{
+ "metro": "Indianapolis",
+ "agencies": [
+  {
+   "id": "gov_in_hamilton-county",
+   "name": "Hamilton County",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "IN",
+    "kind": "county",
+    "county": "Hamilton",
+    "metro": "Indianapolis",
+    "people": 379704
+   },
+   "local": {
+    "status": "not_found",
+    "read_on": null,
+    "looked_on": "2026-12-25",
+    "found": "No purchasing rules with dollar limits were found for the county."
+   },
+   "limits": [
+    {
+     "amount": "Under $50,000",
+     "from": 0,
+     "needs": "No state bid",
+     "set_by": [
+      "state"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "From $50,000, under $150,000",
+     "from": 50000,
+     "needs": "3 quotes",
+     "set_by": [
+      "state"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "$150,000 or more",
+     "from": 150000,
+     "needs": "A formal bid",
+     "set_by": [
+      "state"
+     ],
+     "approver": null
+    }
+   ],
+   "local_rules": [],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 31706",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [],
+   "waiting": null,
+   "notes": [],
+   "missing": [
+    "Hamilton County's purchasing page. No purchasing rules with dollar limits were found for the county.",
+    "Purchasing policy or manual",
+    "Court or board orders on purchasing",
+    "Who can sign and approve, by amount",
+    "The vote or agreement to use each co-op",
+    "Rules for spending federal grants",
+    "Purchasing card policy"
+   ],
+   "law": {
+    "as": "IN county",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_in_indianapolis-public-schools",
+   "name": "Indianapolis Public Schools",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "IN",
+    "kind": "school_district",
+    "county": "Marion",
+    "metro": "Indianapolis",
+    "people": 21863
+   },
+   "local": {
+    "status": "not_found",
+    "read_on": null,
+    "looked_on": "2026-12-25",
+    "found": "No purchasing rules with dollar limits were found for the district."
+   },
+   "limits": [
+    {
+     "amount": "Under $50,000",
+     "from": 0,
+     "needs": "No state bid",
+     "set_by": [
+      "state"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "From $50,000, under $150,000",
+     "from": 50000,
+     "needs": "3 quotes",
+     "set_by": [
+      "state"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "$150,000 or more",
+     "from": 150000,
+     "needs": "A formal bid",
+     "set_by": [
+      "state"
+     ],
+     "approver": null
+    }
+   ],
+   "local_rules": [],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 11035",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "BuyBoard National",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the BuyBoard National member list",
+       "url": "https://app.buyboard.com/Reports/CurrentCustomers_National.pdf",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "E&I Cooperative Services",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the E&I member directory",
+       "url": "https://www.eandi.org/member-center/member-locator/",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Its purchasing page",
+     "url": "https://www.myips.org/central-services/finance-doing-business-with-ips",
+     "dated": null,
+     "saved_as": null,
+     "read": "not_opened"
+    }
+   ],
+   "waiting": null,
+   "notes": [],
+   "missing": [
+    "Indianapolis Public Schools's purchasing page. No purchasing rules with dollar limits were found for the district.",
+    "Board policy on purchasing",
+    "Purchasing policy or manual",
+    "Who can sign and approve, by amount",
+    "The vote or agreement to use each co-op",
+    "Rules for spending federal grants",
+    "Purchasing card policy"
+   ],
+   "law": {
+    "as": "IN school_district",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "in.city-of-indianapolis",
+   "name": "City of Indianapolis",
+   "also_called": [
+    "City of Indianapolis - Marion County",
+    "City of Indianapolis and Marion County"
+   ],
+   "jurisdiction": {
+    "state": "IN",
+    "kind": "municipality",
+    "county": "Marion",
+    "metro": "Indianapolis",
+    "people": null
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-26",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Under $500",
+     "from": 0,
+     "needs": "One quote",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "From $500, under $50,000",
+     "from": 500,
+     "needs": "Three quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "From $50,000, under $150,000",
+     "from": 50000,
+     "needs": "Quotes",
+     "set_by": [
+      "state",
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Exactly $150,000",
+     "from": 150000,
+     "needs": "Quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $150,000",
+     "from": 150000,
+     "needs": "A formal bid",
+     "set_by": [
+      "state",
+      "local"
+     ],
+     "approver": "Governing board"
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:ind-one",
+     "topic": "amount",
+     "text": "Under $500, one quote is enough.",
+     "from": null,
+     "above": false,
+     "quotes": 1,
+     "approver": null,
+     "quote": "A quote shall be invited from at least one person known to deal in the goods and/or services",
+     "cite": null,
+     "url": "https://us-east-1-indy.graphassets.com/ActDBC5rvRWeCZlNNnLrDz/cmqtp2tne1ptt07lkj7djn4fy",
+     "read": "once"
+    },
+    {
+     "id": "policy:ind-three",
+     "topic": "amount",
+     "text": "From $500 to $50,000, the city gets informal quotes from at least three vendors. The Purchasing Division runs it from $2,500.",
+     "from": 500,
+     "above": false,
+     "quotes": 3,
+     "approver": null,
+     "quote": "$500 to $2,499.99: informal quotes from at least three vendors, by the agency. $2,500 to $49,999.99: informal quotes from three vendors, by Purchasing.",
+     "cite": null,
+     "url": "https://us-east-1-indy.graphassets.com/ActDBC5rvRWeCZlNNnLrDz/cmqtp2tne1ptt07lkj7djn4fy",
+     "read": "once"
+    },
+    {
+     "id": "policy:ind-sealed",
+     "topic": "amount",
+     "text": "From $50,000 to $150,000, the city takes sealed written quotes.",
+     "from": 50000,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "$50,000 to $149,999.99: sealed written quotes.",
+     "cite": null,
+     "url": "https://us-east-1-indy.graphassets.com/ActDBC5rvRWeCZlNNnLrDz/cmqtp2tne1ptt07lkj7djn4fy",
+     "read": "once"
+    },
+    {
+     "id": "policy:ind-formal",
+     "topic": "amount",
+     "text": "Over $150,000, the city takes public bids.",
+     "from": 150000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "PUBLIC BIDS (OVER $150,000)",
+     "cite": null,
+     "url": "https://us-east-1-indy.graphassets.com/ActDBC5rvRWeCZlNNnLrDz/cmqtp2tne1ptt07lkj7djn4fy",
+     "read": "once"
+    },
+    {
+     "id": "policy:ind-board",
+     "topic": "approve",
+     "text": "The governing board approves a public bid.",
+     "from": 150000,
+     "above": true,
+     "quotes": null,
+     "approver": "Governing board",
+     "quote": "Public Bids require submittal to the governing board for approval",
+     "cite": null,
+     "url": "https://us-east-1-indy.graphassets.com/ActDBC5rvRWeCZlNNnLrDz/cmqtp2tne1ptt07lkj7djn4fy",
+     "read": "once"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 898",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "BuyBoard National",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the BuyBoard National member list",
+       "url": "https://app.buyboard.com/Reports/CurrentCustomers_National.pdf",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "City of Indianapolis and Marion County Purchasing Manual",
+     "url": "https://us-east-1-indy.graphassets.com/ActDBC5rvRWeCZlNNnLrDz/cmqtp2tne1ptt07lkj7djn4fy",
+     "dated": "June 24, 2026",
+     "saved_as": null,
+     "read": "once"
+    }
+   ],
+   "waiting": null,
+   "notes": [
+    "Services follow their own steps with federal money: three quotes from $2,500, qualifications from $50,000 and proposals over $150,000."
+   ],
+   "missing": [
+    "Section 10.2 of the manual, on co-op, interlocal, state and GSA contracts."
+   ],
+   "law": {
+    "as": "IN municipality",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "in.indianapolis-public-transportation-corporation",
+   "name": "Indianapolis Public Transportation Corporation",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "IN",
+    "kind": "special_district",
+    "county": null,
+    "metro": "Indianapolis",
+    "people": null
+   },
+   "local": {
+    "status": "not_found",
+    "read_on": null,
+    "looked_on": "2026-12-25",
+    "found": "Slides from a 2021 webinar for vendors sort purchases as micro (up to $2,999), small ($3,000 to $49,999) and large (from $50,000). They don't say what each needs, and the policy itself wasn't found."
+   },
+   "limits": null,
+   "local_rules": [],
+   "disagreements": [],
+   "coops": [],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Its purchasing page",
+     "url": "https://www.indygo.net/wp-content/uploads/2021/06/Doing-Business-with-IndyGo-in-2021..pdf",
+     "dated": null,
+     "saved_as": null,
+     "read": "not_opened"
+    }
+   ],
+   "waiting": null,
+   "notes": [],
+   "missing": [
+    "Indianapolis Public Transportation Corporation's purchasing page. Slides from a 2021 webinar for vendors sort purchases as micro (up to $2,999), small ($3,000 to $49,999) and large (from $50,000). They don't say what each needs, and the policy itself wasn't found.",
+    "Purchasing policy or manual",
+    "The law that set it up, and its board's rules",
+    "Who can sign and approve, by amount",
+    "The vote or agreement to use each co-op",
+    "Rules for spending federal grants",
+    "Purchasing card policy"
+   ],
+   "law": {
+    "as": "IN special_district",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_in_indianapolis-airport-authority",
+   "name": "Indianapolis Airport Authority",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "IN",
+    "kind": "special_district",
+    "county": "Out of State",
+    "metro": "Indianapolis",
+    "people": null
+   },
+   "local": {
+    "status": "not_found",
+    "read_on": null,
+    "looked_on": "2026-12-25",
+    "found": "No purchasing rules with dollar limits were found for the authority."
+   },
+   "limits": null,
+   "local_rules": [],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 138858",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "HGACBuy",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the HGACBuy member list",
+       "url": "https://www.hgacbuy.org",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "Tarrant County Cooperative Purchasing Program",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Tarrant County list of participating entities as \"Indianapolis Airport Authority\"",
+       "url": "https://www.tarrantcountytx.gov/content/dam/main/purchasing/Cooperative_Purchasing/ParticipatingEntities.pdf",
+       "as_of": "2026-11"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Its purchasing page",
+     "url": "https://www.ind.com/business/faq-solicitation-system",
+     "dated": null,
+     "saved_as": "research/documents/indianapolis/indianapolis-airport-authority-online-solicitation-management-system-faq.html",
+     "read": "not_opened"
+    }
+   ],
+   "waiting": null,
+   "notes": [],
+   "missing": [
+    "Indianapolis Airport Authority's purchasing page. No purchasing rules with dollar limits were found for the authority.",
+    "Purchasing policy or manual",
+    "The law that set it up, and its board's rules",
+    "Who can sign and approve, by amount",
+    "The vote or agreement to use each co-op",
+    "Rules for spending federal grants",
+    "Purchasing card policy"
+   ],
+   "law": {
+    "as": "IN special_district",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  }
+ ]
+}

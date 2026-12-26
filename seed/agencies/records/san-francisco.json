@@ -1,0 +1,748 @@
+{
+ "metro": "San Francisco",
+ "agencies": [
+  {
+   "id": "gov_ca_alameda-county",
+   "name": "Alameda County",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "CA",
+    "kind": "county",
+    "county": "Alameda",
+    "metro": "San Francisco",
+    "people": 1649060
+   },
+   "local": {
+    "status": "not_found",
+    "read_on": null,
+    "looked_on": "2026-12-25",
+    "found": "The county's goods and services manual is posted. Its site couldn't be read."
+   },
+   "limits": [
+    {
+     "amount": "Up to $200,000",
+     "from": 0,
+     "needs": "No state bid",
+     "set_by": [
+      "state"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $200,000",
+     "from": 200000,
+     "needs": "A formal bid",
+     "set_by": [
+      "state"
+     ],
+     "approver": null
+    }
+   ],
+   "local_rules": [],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 2791",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "E&I Cooperative Services",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the E&I member directory",
+       "url": "https://www.eandi.org/member-center/member-locator/",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Its purchasing page",
+     "url": "https://aspawebq.acgov.org/gsa/documents/GoodsServicesPPManual.pdf",
+     "dated": null,
+     "saved_as": null,
+     "read": "not_opened"
+    }
+   ],
+   "waiting": null,
+   "notes": [],
+   "missing": [
+    "Alameda County's purchasing page. The county's goods and services manual is posted. Its site couldn't be read.",
+    "Purchasing policy or manual",
+    "Court or board orders on purchasing",
+    "Who can sign and approve, by amount",
+    "The vote or agreement to use each co-op",
+    "Rules for spending federal grants",
+    "Purchasing card policy"
+   ],
+   "law": {
+    "as": "CA county",
+    "state": {
+     "more": [],
+     "not": [
+      "route:cak-repair-2m",
+      "route:cak-repair-9m",
+      "route:cak-services-50k",
+      "route:cak-no-bids",
+      "route:cak-rejected",
+      "route:cak-small-informal"
+     ]
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_ca_san-francisco",
+   "name": "City and County of San Francisco",
+   "also_called": [
+    "City of San Francisco",
+    "San Francisco"
+   ],
+   "jurisdiction": {
+    "state": "CA",
+    "kind": "municipality",
+    "county": "San Francisco",
+    "metro": "San Francisco",
+    "people": 827526
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-25",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Up to $20,000",
+     "from": 0,
+     "needs": "No quotes needed",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $20,000, up to $200,000",
+     "from": 20000,
+     "needs": "Quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $200,000",
+     "from": 200000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:sfo-small",
+     "topic": "amount",
+     "text": "Up to $20,000, a department can buy with three written quotes encouraged but not required.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Where practical, departments are strongly encouraged to solicit three (3) written bids or written price quotations",
+     "cite": null,
+     "url": "https://media.api.sf.gov/documents/Chapter_21_Rules_and_Regulations_Dec_2026_FINAL.pdf",
+     "read": "once"
+    },
+    {
+     "id": "policy:sfo-coop",
+     "topic": "contract",
+     "text": "Departments can use another public agency's competitive contract, with a request to the Office of Contract Administration. It is generally not for professional services.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "City departments may use competitive solicitations conducted by or for the benefit of other public agencies",
+     "cite": null,
+     "url": "https://media.api.sf.gov/documents/Chapter_21_Rules_and_Regulations_Dec_2026_FINAL.pdf",
+     "read": "once"
+    },
+    {
+     "id": "policy:sfo-informal",
+     "topic": "amount",
+     "text": "Over $20,000, San Francisco takes informal bids, up to an amount its rules call the Minimum Competitive Amount.",
+     "from": 20000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "Over $20,000 and up to the Minimum Competitive Amount: informal bidding for general services, informal solicitation for professional services.",
+     "cite": null,
+     "url": "https://media.api.sf.gov/documents/Chapter_21_Rules_and_Regulations_Dec_2026_FINAL.pdf",
+     "read": "once"
+    },
+    {
+     "id": "policy:sfo-formal",
+     "topic": "amount",
+     "text": "Over $200,000, San Francisco takes formal bids for goods and professional services. The line for general services is $1,000,000.",
+     "from": 200000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "Minimum Competitive Amount: $200,000 for goods and professional services, $1,000,000 for general services.",
+     "cite": null,
+     "url": "https://sfbos.org/sites/default/files/o0123-25.pdf",
+     "read": "once"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 2075",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "BuyBoard National",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the BuyBoard National member list",
+       "url": "https://app.buyboard.com/Reports/CurrentCustomers_National.pdf",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "HGACBuy",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the HGACBuy member list",
+       "url": "https://www.hgacbuy.org",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "San Francisco Administrative Code chapter 21, Rules and Regulations",
+     "url": "https://media.api.sf.gov/documents/Chapter_21_Rules_and_Regulations_Dec_2026_FINAL.pdf",
+     "dated": "December 2026",
+     "saved_as": null,
+     "read": "once"
+    },
+    {
+     "label": "San Francisco Ordinance 123-25",
+     "url": "https://sfbos.org/sites/default/files/o0123-25.pdf",
+     "dated": "July 22, 2025",
+     "saved_as": null,
+     "read": "once"
+    }
+   ],
+   "waiting": null,
+   "notes": [
+    "The rules name a Minimum Competitive Amount without a figure. The amounts come from a marked-up scan of the 2025 ordinance, so check them against sections 21.02 and 6.40 of the code. They reset on July 1, 2030."
+   ],
+   "missing": [
+    "The amount above which the Board of Supervisors approves."
+   ],
+   "law": {
+    "as": "CA municipality",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_ca_oakland",
+   "name": "City of Oakland",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "CA",
+    "kind": "municipality",
+    "county": "Out of State",
+    "metro": "San Francisco",
+    "people": 443554
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-26",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Under $5,000",
+     "from": 0,
+     "needs": "Quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "From $5,000, up to $50,000",
+     "from": 5000,
+     "needs": "Quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $50,000, up to $250,000",
+     "from": 50000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $250,000",
+     "from": 250000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": "City council"
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:oak-direct",
+     "topic": "amount",
+     "text": "Under $5,000, staff ask vendors for quotes directly.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Under $5,000, staff contact vendors directly by Request for Quotation.",
+     "cite": null,
+     "url": "https://oaklandca.prelive.opencities.com/files/assets/city/v/1/workplace-employment-standards/documents/selling-to-the-city-of-oakland-2020-final.pdf",
+     "read": "once"
+    },
+    {
+     "id": "policy:oak-coop",
+     "topic": "contract",
+     "text": "The city uses co-op contracts as well as its own bids.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "The City of Oakland makes purchases with informal and formal competitive bids or utilizing cooperative contracts.",
+     "cite": null,
+     "url": "https://oaklandca.prelive.opencities.com/files/assets/city/v/1/workplace-employment-standards/documents/selling-to-the-city-of-oakland-2020-final.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:oak-informal",
+     "topic": "amount",
+     "text": "From $5,000 to $50,000, Oakland sends an informal request for quotes through its online system.",
+     "from": 5000,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "$5,000 to $50,000: informal Request for Quotation sent through iSupplier.",
+     "cite": null,
+     "url": "https://oaklandca.prelive.opencities.com/files/assets/city/v/1/workplace-employment-standards/documents/selling-to-the-city-of-oakland-2020-final.pdf",
+     "read": "once"
+    },
+    {
+     "id": "policy:oak-formal",
+     "topic": "amount",
+     "text": "Over $50,000, Oakland advertises a formal request.",
+     "from": 50000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "Over $50,000: formal Request for Quotation, advertised in the city's official newspaper.",
+     "cite": null,
+     "url": "https://oaklandca.prelive.opencities.com/files/assets/city/v/1/workplace-employment-standards/documents/selling-to-the-city-of-oakland-2020-final.pdf",
+     "read": "once"
+    },
+    {
+     "id": "policy:oak-council",
+     "topic": "approve",
+     "text": "The city council awards formal contracts over $250,000.",
+     "from": 250000,
+     "above": true,
+     "quotes": null,
+     "approver": "City council",
+     "quote": "The City Council awards all formal contracts exceeding $250,000",
+     "cite": null,
+     "url": "https://oaklandca.prelive.opencities.com/files/assets/city/v/1/workplace-employment-standards/documents/selling-to-the-city-of-oakland-2020-final.pdf",
+     "read": "checked"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 3200",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "BuyBoard National",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the BuyBoard National member list",
+       "url": "https://app.buyboard.com/Reports/CurrentCustomers_National.pdf",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "HGACBuy",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the HGACBuy member list",
+       "url": "https://www.hgacbuy.org",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "Choice Partners",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Choice Partners member table",
+       "url": "https://www.choicepartners.org/view-members/",
+       "as_of": "2026-11-14"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "City of Oakland, Selling to the City of Oakland",
+     "url": "https://oaklandca.prelive.opencities.com/files/assets/city/v/1/workplace-employment-standards/documents/selling-to-the-city-of-oakland-2020-final.pdf",
+     "dated": "2020",
+     "saved_as": "research/documents/san-francisco/city-of-oakland-selling-to-the-city-of-oakland.pdf",
+     "read": "once"
+    }
+   ],
+   "waiting": null,
+   "notes": [],
+   "missing": [
+    "The city's purchasing ordinance. This guide for vendors is from 2020, so its amounts may have changed."
+   ],
+   "law": {
+    "as": "CA municipality",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_ca_san-francisco-usd",
+   "name": "San Francisco Unified School District",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "CA",
+    "kind": "school_district",
+    "county": "San Francisco",
+    "metro": "San Francisco",
+    "people": 48736
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-26",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Under $25,000",
+     "from": 0,
+     "needs": "No quotes needed",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "From $25,000, under $114,800",
+     "from": 25000,
+     "needs": "Three quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "From $114,800, up to $119,100",
+     "from": 114800,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $119,100",
+     "from": 119100,
+     "needs": "A formal bid",
+     "set_by": [
+      "state",
+      "local"
+     ],
+     "approver": null
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:sfs-three",
+     "topic": "amount",
+     "text": "From $25,000 to $114,800, the district gets three quotes.",
+     "from": 25000,
+     "above": false,
+     "quotes": 3,
+     "approver": null,
+     "quote": "For purchases of services under $114,800, a school site or department must obtain three (3) quotes",
+     "cite": null,
+     "url": "https://www.sfusd.edu/ar/node/20729",
+     "read": "checked"
+    },
+    {
+     "id": "policy:sfs-formal",
+     "topic": "amount",
+     "text": "At $114,800 or more, the district takes formal bids. This is the state's 2025 line, which changes each January.",
+     "from": 114800,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "equal to or greater than $114,800",
+     "cite": null,
+     "url": "https://www.sfusd.edu/ar/node/20729",
+     "read": "checked"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 907",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "San Francisco Unified School District, Policy for Contracts",
+     "url": "https://www.sfusd.edu/ar/node/20729",
+     "dated": "September 5, 2025",
+     "saved_as": "research/documents/san-francisco/san-francisco-unified-school-district-policy-for-contracts.html",
+     "read": "checked"
+    }
+   ],
+   "waiting": null,
+   "notes": [],
+   "missing": [
+    "What a purchase under $25,000 needs. The memo gives two starting points for three quotes.",
+    "The board's approval line, and whether the district can use co-ops."
+   ],
+   "law": {
+    "as": "CA school_district",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_ca_san-francisco-bay-area-rapid-transit-district",
+   "name": "San Francisco Bay Area Rapid Transit District",
+   "also_called": [
+    "San Francisco Bay Area Rapid Transit District (BART)",
+    "Bay Area Rapid Transit District",
+    "BART"
+   ],
+   "jurisdiction": {
+    "state": "CA",
+    "kind": "special_district",
+    "county": "Alameda",
+    "metro": "San Francisco",
+    "people": null
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-26",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Up to $100,000",
+     "from": 0,
+     "needs": "Not on file: ask purchasing",
+     "set_by": [],
+     "approver": null
+    },
+    {
+     "amount": "Over $100,000",
+     "from": 100000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": "Board of Directors"
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:bart-federal",
+     "topic": "amount",
+     "text": "With federal money, BART gets competitive quotes from $2,500.",
+     "from": 2500,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "the threshold for obtaining competitive quotes shall be $2,500.",
+     "cite": null,
+     "url": "https://www.bart.gov/sites/default/files/docs/Procurement_Manual_2010.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:bart-formal",
+     "topic": "amount",
+     "text": "Over $100,000, supplies, materials and equipment are competitively bid. The line for public works is $10,000.",
+     "from": 100000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "contracts involving expenditures estimated to be above $100,000 must be competitively bid",
+     "cite": null,
+     "url": "https://www.bart.gov/sites/default/files/docs/Procurement_Manual_2010.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:bart-board",
+     "topic": "approve",
+     "text": "The Board of Directors approves contracts over $100,000.",
+     "from": 100000,
+     "above": true,
+     "quotes": null,
+     "approver": "Board of Directors",
+     "quote": "Board of Directors Competitive or non-competitive procurement actions Actions above $100,000",
+     "cite": null,
+     "url": "https://www.bart.gov/sites/default/files/docs/Procurement_Manual_2010.pdf",
+     "read": "checked"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 112934",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "BART Procurement Manual",
+     "url": "https://www.bart.gov/sites/default/files/docs/Procurement_Manual_2010.pdf",
+     "dated": "June 2010",
+     "saved_as": "research/documents/san-francisco/san-francisco-bay-area-rapid-transit-district-bart-procurement-manual.pdf",
+     "read": "checked"
+    }
+   ],
+   "waiting": null,
+   "notes": [
+    "This manual is from 2010, the newest one found. Ask whether its amounts have changed."
+   ],
+   "missing": [
+    "Quote steps for purchases without federal money, and whether BART can use co-ops."
+   ],
+   "law": {
+    "as": "CA special_district",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  }
+ ]
+}

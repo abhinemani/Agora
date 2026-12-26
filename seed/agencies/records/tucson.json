@@ -1,0 +1,890 @@
+{
+ "metro": "Tucson",
+ "agencies": [
+  {
+   "id": "gov_az_pima-county",
+   "name": "Pima County",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "AZ",
+    "kind": "county",
+    "county": "Out of State",
+    "metro": "Tucson",
+    "people": 1080149
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-26",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Under $10,000",
+     "from": 0,
+     "needs": "No quotes needed",
+     "set_by": [
+      "local"
+     ],
+     "approver": "Procurement director"
+    },
+    {
+     "amount": "Exactly $10,000",
+     "from": 10000,
+     "needs": "Quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": "Procurement director"
+    },
+    {
+     "amount": "Over $10,000, up to $250,000",
+     "from": 10000,
+     "needs": "A formal bid",
+     "set_by": [
+      "state"
+     ],
+     "approver": "Procurement director"
+    },
+    {
+     "amount": "Over $250,000",
+     "from": 250000,
+     "needs": "A formal bid",
+     "set_by": [
+      "state"
+     ],
+     "approver": "Board of Supervisors"
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:pma-director",
+     "topic": "approve",
+     "text": "The procurement director can award contracts up to $250,000 a year.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "Procurement director",
+     "quote": "The Procurement Director may award the rest.",
+     "cite": null,
+     "url": "https://oldcms.pima.gov/UserFiles/Servers/Server_6/File/Government/Procurement/Vendor%20Relations/rHowToDoBusinessWithPC_4.2019.pdf",
+     "read": "once"
+    },
+    {
+     "id": "policy:pma-quotes",
+     "topic": "amount",
+     "text": "From $10,000 a year and under $100,000 for the whole contract, the county sends out a request for quotes.",
+     "from": 10000,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "For Procurements that result in a contract amount of less than $100,000 for the term of the contract",
+     "cite": null,
+     "url": "https://oldcms.pima.gov/UserFiles/Servers/Server_6/File/Government/Procurement/Vendor%20Relations/rHowToDoBusinessWithPC_4.2019.pdf",
+     "read": "once"
+    },
+    {
+     "id": "policy:pma-board",
+     "topic": "approve",
+     "text": "The Board of Supervisors awards contracts over $250,000 a year, or of five years or more.",
+     "from": 250000,
+     "above": true,
+     "quotes": null,
+     "approver": "Board of Supervisors",
+     "quote": "contract awards greater than $250,000 per year, or for terms of five years or greater",
+     "cite": null,
+     "url": "https://oldcms.pima.gov/UserFiles/Servers/Server_6/File/Government/Procurement/Vendor%20Relations/rHowToDoBusinessWithPC_4.2019.pdf",
+     "read": "once"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 10168",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "HGACBuy",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the HGACBuy member list",
+       "url": "https://www.hgacbuy.org",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "Choice Partners",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Choice Partners member table",
+       "url": "https://www.choicepartners.org/view-members/",
+       "as_of": "2026-11-14"
+      }
+     }
+    },
+    {
+     "name": "1GPA",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the 1GPA member list, an old copy",
+       "url": "https://1gpa.org/about-us/faq/",
+       "as_of": "2023-08-28"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "How to Participate in the Pima County Procurement Process",
+     "url": "https://oldcms.pima.gov/UserFiles/Servers/Server_6/File/Government/Procurement/Vendor%20Relations/rHowToDoBusinessWithPC_4.2019.pdf",
+     "dated": "April 2019",
+     "saved_as": "research/documents/tucson/pima-county-how-to-participate-in-the-pima-county-procurement-process.pdf",
+     "read": "once"
+    }
+   ],
+   "waiting": null,
+   "notes": [
+    "The guide is from 2019. The board also approves professional services over $100,000.",
+    "Certified local small businesses have their bid compared at 95% of its amount."
+   ],
+   "missing": [
+    "The formal bid line. The guide only says requests for quotes stop at $100,000.",
+    "What the small purchase procedure asks for under $10,000 a year.",
+    "The county's procurement code, on a site closed to automated readers, and its co-op rule."
+   ],
+   "law": {
+    "as": "AZ county",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_az_tucson",
+   "name": "City of Tucson",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "AZ",
+    "kind": "municipality",
+    "county": "Pima",
+    "metro": "Tucson",
+    "people": 554013
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-26",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Up to $100,000",
+     "from": 0,
+     "needs": "Three quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $100,000",
+     "from": 100000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": "Business services director"
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:tuc-three",
+     "topic": "amount",
+     "text": "Up to $100,000, the city gets quotes from at least three vendors where possible.",
+     "from": null,
+     "above": false,
+     "quotes": 3,
+     "approver": null,
+     "quote": "securing quotes from at least three (3) vendors whenever possible",
+     "cite": null,
+     "url": "https://www.tucsonaz.gov/Departments/Business-Services-Department/Procurement/IFBRFPRFQs",
+     "read": "once"
+    },
+    {
+     "id": "policy:tuc-formal",
+     "topic": "amount",
+     "text": "Over $100,000, the city takes formal bids or proposals.",
+     "from": 100000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "Formal IFBs and RFPs are for purchases in excess of $100,000.",
+     "cite": null,
+     "url": "https://www.tucsonaz.gov/Departments/Business-Services-Department/Procurement/IFBRFPRFQs",
+     "read": "once"
+    },
+    {
+     "id": "policy:tuc-director",
+     "topic": "approve",
+     "text": "The business services director awards a formal solicitation.",
+     "from": 100000,
+     "above": true,
+     "quotes": null,
+     "approver": "Business services director",
+     "quote": "an award by the Business Services Director",
+     "cite": null,
+     "url": "https://www.tucsonaz.gov/Departments/Business-Services-Department/Procurement/IFBRFPRFQs",
+     "read": "once"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 18883",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "HGACBuy",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the HGACBuy member list",
+       "url": "https://www.hgacbuy.org",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "1GPA",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the 1GPA member list, an old copy",
+       "url": "https://1gpa.org/about-us/faq/",
+       "as_of": "2023-08-28"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "City of Tucson Methods of Purchasing page",
+     "url": "https://www.tucsonaz.gov/Departments/Business-Services-Department/Procurement/IFBRFPRFQs",
+     "dated": null,
+     "saved_as": null,
+     "read": "once"
+    }
+   ],
+   "waiting": null,
+   "notes": [
+    "The page shows no date."
+   ],
+   "missing": [
+    "Whether a small purchase needs no quotes. The page gives no amounts below $100,000.",
+    "The city's procurement code, chapter 28, on a site closed to automated readers. It holds the co-op rule and any vote by the mayor and council."
+   ],
+   "law": {
+    "as": "AZ municipality",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_az_tucson-usd",
+   "name": "Tucson Unified School District",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "AZ",
+    "kind": "school_district",
+    "county": "Pima",
+    "metro": "Tucson",
+    "people": 40929
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-26",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Under $10,000",
+     "from": 0,
+     "needs": "One quote",
+     "set_by": [
+      "local"
+     ],
+     "approver": "Director of Purchasing"
+    },
+    {
+     "amount": "From $10,000, under $15,000",
+     "from": 10000,
+     "needs": "Three quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": "Director of Purchasing"
+    },
+    {
+     "amount": "From $15,000, under $100,000",
+     "from": 15000,
+     "needs": "Three quotes",
+     "set_by": [
+      "state",
+      "local"
+     ],
+     "approver": "Director of Purchasing"
+    },
+    {
+     "amount": "Exactly $100,000",
+     "from": 100000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": "Director of Purchasing"
+    },
+    {
+     "amount": "Over $100,000, under $150,000",
+     "from": 100000,
+     "needs": "A formal bid",
+     "set_by": [
+      "state",
+      "local"
+     ],
+     "approver": "Director of Purchasing"
+    },
+    {
+     "amount": "From $150,000, up to $250,000",
+     "from": 150000,
+     "needs": "A formal bid",
+     "set_by": [
+      "state",
+      "local"
+     ],
+     "approver": "Chief financial officer or superintendent"
+    },
+    {
+     "amount": "Over $250,000",
+     "from": 250000,
+     "needs": "A formal bid",
+     "set_by": [
+      "state",
+      "local"
+     ],
+     "approver": "Governing Board"
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:tus-one",
+     "topic": "amount",
+     "text": "Under $10,000, the district gets one current price quote.",
+     "from": null,
+     "above": false,
+     "quotes": 1,
+     "approver": null,
+     "quote": "Obtain a current price quotation from a reasonable source.",
+     "cite": null,
+     "url": "https://govboard.tusd1.org/Policies-and-Regulations/Regulation-Code-DJE-R",
+     "read": "once"
+    },
+    {
+     "id": "policy:tus-director",
+     "topic": "approve",
+     "text": "The purchasing director approves under $150,000.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "Director of Purchasing",
+     "quote": "shall be approved by the Director of Purchasing or the Purchasing Manager when the transaction is less than $150,000",
+     "cite": null,
+     "url": "https://govboard.tusd1.org/Policies-and-Regulations/Regulation-Code-DJE-R",
+     "read": "once"
+    },
+    {
+     "id": "policy:tus-coop",
+     "topic": "contract",
+     "text": "The district can use state contracts and approved co-ops after its own checks.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "After appropriate due diligence has been performed by the District",
+     "cite": null,
+     "url": "https://govboard.tusd1.org/Policies-and-Regulations/Regulation-Code-DJE-R",
+     "read": "once"
+    },
+    {
+     "id": "policy:tus-three",
+     "topic": "amount",
+     "text": "From $10,000 to $100,000, the district gets three or more written quotes.",
+     "from": 10000,
+     "above": false,
+     "quotes": 3,
+     "approver": null,
+     "quote": "Solicit 3 or more current written quotations on vendor letterhead.",
+     "cite": null,
+     "url": "https://govboard.tusd1.org/Policies-and-Regulations/Regulation-Code-DJE-R",
+     "read": "once"
+    },
+    {
+     "id": "policy:tus-formal",
+     "topic": "amount",
+     "text": "At $100,000 or more, the district takes formal sealed bids or proposals.",
+     "from": 100000,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Must be procured by formal competitive sealed bid or proposal.",
+     "cite": null,
+     "url": "https://govboard.tusd1.org/Policies-and-Regulations/Regulation-Code-DJE-R",
+     "read": "once"
+    },
+    {
+     "id": "policy:tus-cfo",
+     "topic": "approve",
+     "text": "From $150,000 to $250,000, the chief financial officer or superintendent also approves.",
+     "from": 150000,
+     "above": false,
+     "quotes": null,
+     "approver": "Chief financial officer or superintendent",
+     "quote": "From $150,000 to $250,000 the Chief Financial Officer or Superintendent must also approve.",
+     "cite": null,
+     "url": "https://govboard.tusd1.org/Policies-and-Regulations/Regulation-Code-DJE-R",
+     "read": "once"
+    },
+    {
+     "id": "policy:tus-board",
+     "topic": "approve",
+     "text": "The Governing Board approves purchases over $250,000, and consultant contracts over $100,000.",
+     "from": 250000,
+     "above": true,
+     "quotes": null,
+     "approver": "Governing Board",
+     "quote": "The Governing Board approves procurements above $250,000 and consultant contracts above $100,000.",
+     "cite": null,
+     "url": "https://govboard.tusd1.org/Policies-and-Regulations/Regulation-Code-DJE-R",
+     "read": "once"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 9795",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "BuyBoard National",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the BuyBoard National member list",
+       "url": "https://app.buyboard.com/Reports/CurrentCustomers_National.pdf",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "Choice Partners",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Choice Partners member table",
+       "url": "https://www.choicepartners.org/view-members/",
+       "as_of": "2026-11-14"
+      }
+     }
+    },
+    {
+     "name": "1GPA",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the 1GPA member list, an old copy",
+       "url": "https://1gpa.org/about-us/faq/",
+       "as_of": "2023-08-28"
+      }
+     }
+    },
+    {
+     "name": "E&I Cooperative Services",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the E&I member directory",
+       "url": "https://www.eandi.org/member-center/member-locator/",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Tucson Unified School District Regulation DJE-R, Purchasing Procedures",
+     "url": "https://govboard.tusd1.org/Policies-and-Regulations/Regulation-Code-DJE-R",
+     "dated": "October 31, 2023",
+     "saved_as": null,
+     "read": "once"
+    }
+   ],
+   "waiting": null,
+   "notes": [
+    "One heading says bids start over $100,000, and another section says at $100,000."
+   ],
+   "missing": [
+    "The district's rules for federal money."
+   ],
+   "law": {
+    "as": "AZ school_district",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_az_pima-association-of-governments",
+   "name": "Pima Association of Governments",
+   "also_called": [
+    "PAG"
+   ],
+   "jurisdiction": {
+    "state": "AZ",
+    "kind": "special_district",
+    "county": "Pima",
+    "metro": "Tucson",
+    "people": null
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-26",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Under $500",
+     "from": 0,
+     "needs": "No quotes needed",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "From $500, under $1,000",
+     "from": 500,
+     "needs": "No quotes needed",
+     "set_by": [
+      "local"
+     ],
+     "approver": "Executive director"
+    },
+    {
+     "amount": "From $1,000, up to $50,000",
+     "from": 1000,
+     "needs": "Three quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": "Executive director"
+    },
+    {
+     "amount": "Over $50,000",
+     "from": 50000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": "Regional Council"
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:pag-small",
+     "topic": "amount",
+     "text": "Under $1,000, staff can choose one source or get three quotes.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "may obtain three quotes or may opt to sole source the purchase",
+     "cite": null,
+     "url": "https://pagregion.com/wp-content/docs/pag/2020/12/PAGProcurementGuidelines2016-03-31.pdf",
+     "read": "once"
+    },
+    {
+     "id": "policy:pag-coop",
+     "topic": "contract",
+     "text": "PAG can use another government's contract, or a co-op's, if its process was much like PAG's own.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "may purchase materials or services from existing contracts of other governmental entities",
+     "cite": null,
+     "url": "https://pagregion.com/wp-content/docs/pag/2020/12/PAGProcurementGuidelines2016-03-31.pdf",
+     "read": "once"
+    },
+    {
+     "id": "policy:pag-director",
+     "topic": "approve",
+     "text": "The executive director approves purchases of $500 or more.",
+     "from": 500,
+     "above": false,
+     "quotes": null,
+     "approver": "Executive director",
+     "quote": "The Executive Director approves purchases of $500 or more.",
+     "cite": null,
+     "url": "https://pagregion.com/wp-content/docs/pag/2020/12/PAGProcurementGuidelines2016-03-31.pdf",
+     "read": "once"
+    },
+    {
+     "id": "policy:pag-three",
+     "topic": "amount",
+     "text": "From $1,000 to $50,000, staff should get written quotes from three or more vendors.",
+     "from": 1000,
+     "above": false,
+     "quotes": 3,
+     "approver": null,
+     "quote": "should obtain written price quotations from three or more qualified vendors if possible",
+     "cite": null,
+     "url": "https://pagregion.com/wp-content/docs/pag/2020/12/PAGProcurementGuidelines2016-03-31.pdf",
+     "read": "once"
+    },
+    {
+     "id": "policy:pag-formal",
+     "topic": "amount",
+     "text": "Over $50,000, PAG uses a formal process.",
+     "from": 50000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "more than $50,000",
+     "cite": null,
+     "url": "https://pagregion.com/wp-content/docs/pag/2020/12/PAGProcurementGuidelines2016-03-31.pdf",
+     "read": "once"
+    },
+    {
+     "id": "policy:pag-council",
+     "topic": "approve",
+     "text": "The Regional Council approves purchases expected to cost over $50,000.",
+     "from": 50000,
+     "above": true,
+     "quotes": null,
+     "approver": "Regional Council",
+     "quote": "The Regional Council or the RTA Board approves procurements expected to exceed $50,000",
+     "cite": null,
+     "url": "https://pagregion.com/wp-content/docs/pag/2020/12/PAGProcurementGuidelines2016-03-31.pdf",
+     "read": "once"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 252865",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "PAG Procurement Policy, Revision 2016",
+     "url": "https://pagregion.com/wp-content/docs/pag/2020/12/PAGProcurementGuidelines2016-03-31.pdf",
+     "dated": "March 2016",
+     "saved_as": "research/documents/tucson/pima-association-of-governments-pag-procurement-policy-revision-2016.pdf",
+     "read": "once"
+    }
+   ],
+   "waiting": null,
+   "notes": [
+    "The policy is from 2016. Ask whether its amounts have changed."
+   ],
+   "missing": [
+    "The last part of the policy."
+   ],
+   "law": {
+    "as": "AZ special_district",
+    "state": {
+     "more": [],
+     "not": [
+      "extra:azx-rpta-own"
+     ]
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_az_pima-county-community-college",
+   "name": "Pima County Community College District",
+   "also_called": [
+    "Pima Community College",
+    "Pima County Community College"
+   ],
+   "jurisdiction": {
+    "state": "AZ",
+    "kind": "higher_education",
+    "county": null,
+    "metro": "Tucson",
+    "people": null
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-26",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Any amount",
+     "from": 0,
+     "needs": "Not on file: ask purchasing",
+     "set_by": [],
+     "approver": null
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:pcc-coop",
+     "topic": "contract",
+     "text": "The college must consider co-op or joint purchasing.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "including cooperative or joint purchasing arrangements",
+     "cite": null,
+     "url": "https://dreambig.pima.edu/about-pima/leadership-policies/policies/administrative-procedures/docs-ap-04/ap-4-01-05.pdf",
+     "read": "once"
+    },
+    {
+     "id": "policy:pcc-federal",
+     "topic": "amount",
+     "text": "With federal money, the college uses a method the federal rules name.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "one of the methods of source selection specified in the Uniform Guidance",
+     "cite": null,
+     "url": "https://dreambig.pima.edu/about-pima/leadership-policies/policies/administrative-procedures/docs-ap-04/ap-4-01-05.pdf",
+     "read": "once"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "1GPA",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the 1GPA member list, an old copy",
+       "url": "https://1gpa.org/about-us/faq/",
+       "as_of": "2023-08-28"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Pima Community College AP 4.01.05, Purchasing",
+     "url": "https://dreambig.pima.edu/about-pima/leadership-policies/policies/administrative-procedures/docs-ap-04/ap-4-01-05.pdf",
+     "dated": "May 11, 2022",
+     "saved_as": null,
+     "read": "once"
+    }
+   ],
+   "waiting": null,
+   "notes": [],
+   "missing": [
+    "Every amount. The procedure gives none. AP 1.05.02 may hold the signing limits, and it wasn't found."
+   ],
+   "law": {
+    "as": "AZ higher_education",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  }
+ ]
+}

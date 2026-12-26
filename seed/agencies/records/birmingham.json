@@ -1,0 +1,652 @@
+{
+ "metro": "Birmingham",
+ "agencies": [
+  {
+   "id": "gov_al_jefferson-county",
+   "name": "Jefferson County",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "AL",
+    "kind": "county",
+    "county": "Jefferson",
+    "metro": "Birmingham",
+    "people": 664744
+   },
+   "local": {
+    "status": "not_found",
+    "read_on": null,
+    "looked_on": "2026-12-26",
+    "found": "The county has a purchasing process paper for fiscal year 2025, on a site closed to automated readers."
+   },
+   "limits": [
+    {
+     "amount": "Under $30,000",
+     "from": 0,
+     "needs": "No state bid",
+     "set_by": [
+      "state"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "$30,000 or more",
+     "from": 30000,
+     "needs": "A formal bid",
+     "set_by": [
+      "state"
+     ],
+     "approver": null
+    }
+   ],
+   "local_rules": [],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 42649",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "BuyBoard National",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the BuyBoard National member list",
+       "url": "https://app.buyboard.com/Reports/CurrentCustomers_National.pdf",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "HGACBuy",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the HGACBuy member list",
+       "url": "https://www.hgacbuy.org",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Its purchasing page",
+     "url": "https://paca.jccal.org/Sites/PACA/Documents/Main/Purchasing%20Process%20Narrative%20FY25.pdf",
+     "dated": null,
+     "saved_as": null,
+     "read": "not_opened"
+    }
+   ],
+   "waiting": null,
+   "notes": [],
+   "missing": [
+    "Jefferson County's purchasing page. The county has a purchasing process paper for fiscal year 2025, on a site closed to automated readers.",
+    "Purchasing policy or manual",
+    "Court or board orders on purchasing",
+    "Who can sign and approve, by amount",
+    "The vote or agreement to use each co-op",
+    "Rules for spending federal grants",
+    "Purchasing card policy"
+   ],
+   "law": {
+    "as": "AL county",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_al_shelby-county",
+   "name": "Shelby County",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "AL",
+    "kind": "county",
+    "county": "Shelby",
+    "metro": "Birmingham",
+    "people": 235969
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-26",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Under $30,000",
+     "from": 0,
+     "needs": "Not on file: ask purchasing",
+     "set_by": [],
+     "approver": null
+    },
+    {
+     "amount": "$30,000 or more",
+     "from": 30000,
+     "needs": "A formal bid",
+     "set_by": [
+      "state"
+     ],
+     "approver": null
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:shb-federal",
+     "topic": "amount",
+     "text": "With federal money, the county needs no quotes up to $10,000, asks at least three suppliers from there to $30,000 where possible, and takes sealed bids over $30,000.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "price or rate quotations will be obtained, whenever possible, from not less than three (3) vendors",
+     "cite": null,
+     "url": "https://shelbyal.com/1257/Policies-Procedures-Applicable-to-Federa",
+     "read": "once"
+    },
+    {
+     "id": "policy:shb-coop",
+     "topic": "contract",
+     "text": "With federal money, the county's policy encourages agreements with other governments where they fit.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Entry into state and local intergovernmental agreements or inter-entity agreements, where appropriate.",
+     "cite": null,
+     "url": "https://shelbyal.com/1257/Policies-Procedures-Applicable-to-Federa",
+     "read": "once"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 29419",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "BuyBoard National",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the BuyBoard National member list",
+       "url": "https://app.buyboard.com/Reports/CurrentCustomers_National.pdf",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "HGACBuy",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the HGACBuy member list",
+       "url": "https://www.hgacbuy.org",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Shelby County Policies & Procedures Applicable to Federal Awards",
+     "url": "https://shelbyal.com/1257/Policies-Procedures-Applicable-to-Federa",
+     "dated": "November 13, 2024",
+     "saved_as": null,
+     "read": "once"
+    }
+   ],
+   "waiting": null,
+   "notes": [],
+   "missing": [
+    "The county's general rules. They are in Shelby County Purchasing Procedures, which wasn't found.",
+    "Who approves by amount."
+   ],
+   "law": {
+    "as": "AL county",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_al_birmingham",
+   "name": "City of Birmingham",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "AL",
+    "kind": "municipality",
+    "county": "Out of State",
+    "metro": "Birmingham",
+    "people": 196357
+   },
+   "local": {
+    "status": "not_found",
+    "read_on": null,
+    "looked_on": "2026-12-26",
+    "found": "The city's site is closed to automated readers, and two searches found no purchasing policy."
+   },
+   "limits": [
+    {
+     "amount": "Under $30,000",
+     "from": 0,
+     "needs": "No state bid",
+     "set_by": [
+      "state"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "$30,000 or more",
+     "from": 30000,
+     "needs": "A formal bid",
+     "set_by": [
+      "state"
+     ],
+     "approver": null
+    }
+   ],
+   "local_rules": [],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 111720",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "BuyBoard National",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the BuyBoard National member list",
+       "url": "https://app.buyboard.com/Reports/CurrentCustomers_National.pdf",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "HGACBuy",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the HGACBuy member list",
+       "url": "https://www.hgacbuy.org",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Its purchasing page",
+     "url": "https://www.birminghamal.gov/work/bidding-opportunities/",
+     "dated": null,
+     "saved_as": null,
+     "read": "not_opened"
+    }
+   ],
+   "waiting": null,
+   "notes": [],
+   "missing": [
+    "City of Birmingham's purchasing page. The city's site is closed to automated readers, and two searches found no purchasing policy.",
+    "Purchasing policy or manual",
+    "City code and charter on purchasing",
+    "Who can sign and approve, by amount",
+    "The vote or agreement to use each co-op",
+    "Rules for spending federal grants",
+    "Purchasing card policy"
+   ],
+   "law": {
+    "as": "AL municipality",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_al_birmingham-board-of-education",
+   "name": "Birmingham City Schools",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "AL",
+    "kind": "school_district",
+    "county": "Out of State",
+    "metro": "Birmingham",
+    "people": 20884
+   },
+   "local": {
+    "status": "not_found",
+    "read_on": null,
+    "looked_on": "2026-12-26",
+    "found": "The district's purchasing, bids and finance pages show no limits and no manual."
+   },
+   "limits": [
+    {
+     "amount": "Under $40,000",
+     "from": 0,
+     "needs": "No state bid",
+     "set_by": [
+      "state"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "$40,000 or more",
+     "from": 40000,
+     "needs": "A formal bid",
+     "set_by": [
+      "state"
+     ],
+     "approver": null
+    }
+   ],
+   "local_rules": [],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 10068",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "BuyBoard National",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the BuyBoard National member list",
+       "url": "https://app.buyboard.com/Reports/CurrentCustomers_National.pdf",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "HGACBuy",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the HGACBuy member list",
+       "url": "https://www.hgacbuy.org",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "E&I Cooperative Services",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the E&I member directory",
+       "url": "https://www.eandi.org/member-center/member-locator/",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Its purchasing page",
+     "url": "https://www.bhamcityschools.org/page/purchasing",
+     "dated": null,
+     "saved_as": "research/documents/birmingham/birmingham-city-schools-purchasing-page.html",
+     "read": "not_opened"
+    }
+   ],
+   "waiting": null,
+   "notes": [],
+   "missing": [
+    "Birmingham City Schools's purchasing page. The district's purchasing, bids and finance pages show no limits and no manual.",
+    "Board policy on purchasing",
+    "Purchasing policy or manual",
+    "Who can sign and approve, by amount",
+    "The vote or agreement to use each co-op",
+    "Rules for spending federal grants",
+    "Purchasing card policy"
+   ],
+   "law": {
+    "as": "AL school_district",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_al_birmingham-jefferson-county-transit-authority",
+   "name": "Birmingham-Jefferson County Transit Authority",
+   "also_called": [
+    "MAX Transit",
+    "MAX"
+   ],
+   "jurisdiction": {
+    "state": "AL",
+    "kind": "special_district",
+    "county": "Jefferson",
+    "metro": "Birmingham",
+    "people": null
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-26",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Under $10,000",
+     "from": 0,
+     "needs": "No quotes needed",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "From $10,000, up to $50,000",
+     "from": 10000,
+     "needs": "Quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $50,000, under $250,000",
+     "from": 50000,
+     "needs": "Quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": "MAX Board"
+    },
+    {
+     "amount": "$250,000 or more",
+     "from": 250000,
+     "needs": "A formal bid",
+     "set_by": [
+      "state",
+      "local"
+     ],
+     "approver": "MAX Board"
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:max-small",
+     "topic": "amount",
+     "text": "Under $10,000, the authority needs no quotes if the price is fair and reasonable.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "may be made without obtaining competitive quotations",
+     "cite": null,
+     "url": "https://catchamax.org/wp-content/uploads/2025/11/Procurement-Policy-Rev-17.pdf",
+     "read": "once"
+    },
+    {
+     "id": "policy:max-coop",
+     "topic": "contract",
+     "text": "The authority can use state contracts and another agency's contract, and treats them the same as its own bid.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "these shall treated the same as an RFP",
+     "cite": null,
+     "url": "https://catchamax.org/wp-content/uploads/2025/11/Procurement-Policy-Rev-17.pdf",
+     "read": "once"
+    },
+    {
+     "id": "policy:max-quotes",
+     "topic": "amount",
+     "text": "From $10,000 to $250,000, the authority asks suppliers directly for quotes, without advertising.",
+     "from": 10000,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Small purchases are not advertised and are a direct solicitation through a Request for Quote (RFQ).",
+     "cite": null,
+     "url": "https://catchamax.org/wp-content/uploads/2025/11/Procurement-Policy-Rev-17.pdf",
+     "read": "once"
+    },
+    {
+     "id": "policy:max-board",
+     "topic": "approve",
+     "text": "The board approves purchases over $50,000 before any quote is accepted.",
+     "from": 50000,
+     "above": true,
+     "quotes": null,
+     "approver": "MAX Board",
+     "quote": "Purchases with an estimated cost over $50,000 will require board approval prior to accepting any quotes received.",
+     "cite": null,
+     "url": "https://catchamax.org/wp-content/uploads/2025/11/Procurement-Policy-Rev-17.pdf",
+     "read": "once"
+    },
+    {
+     "id": "policy:max-formal",
+     "topic": "amount",
+     "text": "At $250,000 or more, the authority takes bids or proposals.",
+     "from": 250000,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Purchases of $250,000 or more must be approved by the MAX Board prior to acceptance.",
+     "cite": null,
+     "url": "https://catchamax.org/wp-content/uploads/2025/11/Procurement-Policy-Rev-17.pdf",
+     "read": "once"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 189129",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "MAX Purchasing Policy & Manual, Rev 17",
+     "url": "https://catchamax.org/wp-content/uploads/2025/11/Procurement-Policy-Rev-17.pdf",
+     "dated": "November 24, 2025",
+     "saved_as": "research/documents/birmingham/birmingham-jefferson-county-transit-authority-max-purchasing-policy-and-manual-rev-17.pdf",
+     "read": "once"
+    }
+   ],
+   "waiting": null,
+   "notes": [],
+   "missing": [
+    "How many quotes a small purchase takes.",
+    "The last part of the manual."
+   ],
+   "law": {
+    "as": "AL special_district",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  }
+ ]
+}

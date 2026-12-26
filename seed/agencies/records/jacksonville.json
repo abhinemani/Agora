@@ -1,0 +1,691 @@
+{
+ "metro": "Jacksonville",
+ "agencies": [
+  {
+   "id": "gov_fl_jacksonville",
+   "name": "City of Jacksonville",
+   "also_called": [
+    "City of Jacksonville and Duval County"
+   ],
+   "jurisdiction": {
+    "state": "FL",
+    "kind": "municipality",
+    "county": "Duval",
+    "metro": "Jacksonville",
+    "people": 1009833
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-25",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Up to $150,000",
+     "from": 0,
+     "needs": "Not on file: ask purchasing",
+     "set_by": [],
+     "approver": "Chief of procurement"
+    },
+    {
+     "amount": "Over $150,000",
+     "from": 150000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": "Mayor"
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:jax-chief",
+     "topic": "approve",
+     "text": "The chief of procurement awards informal purchases.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "Chief of procurement",
+     "quote": "For procurements under the informal thresholds, the Chief of Procurement is the awarding authority.",
+     "cite": null,
+     "url": "https://www.jacksonville.gov/departments/finance/docs/procurement/procurement-manual-07-01-2024.aspx",
+     "read": "once"
+    },
+    {
+     "id": "policy:jax-coop",
+     "topic": "contract",
+     "text": "The city can use another government's contract. Over the formal limit, the Office of General Counsel writes a formal contract.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "a formal contract drafted and executed by the Office of General Counsel is required",
+     "cite": null,
+     "url": "https://www.jacksonville.gov/departments/finance/docs/procurement/procurement-manual-07-01-2024.aspx",
+     "read": "once"
+    },
+    {
+     "id": "policy:jax-formal",
+     "topic": "amount",
+     "text": "Over $150,000, supplies and services go through the city's formal process. The city's page lists $200,000 for capital improvements and $325,000 for construction design.",
+     "from": 150000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "Per 126.301 (1), $150,000.",
+     "cite": null,
+     "url": "https://www.jacksonville.gov/departments/finance/docs/procurement/procurement-manual-07-01-2024.aspx",
+     "read": "once"
+    },
+    {
+     "id": "policy:jax-mayor",
+     "topic": "approve",
+     "text": "Over $150,000, an awards committee recommends and the mayor approves.",
+     "from": 150000,
+     "above": true,
+     "quotes": null,
+     "approver": "Mayor",
+     "quote": "Above the limit the Jacksonville Procurement Awards Committee recommends and the Mayor approves.",
+     "cite": null,
+     "url": "https://www.jacksonville.gov/departments/finance/docs/procurement/procurement-manual-07-01-2024.aspx",
+     "read": "once"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 4578",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "HGACBuy",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the HGACBuy member list",
+       "url": "https://www.hgacbuy.org",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "City of Jacksonville Procurement Operating Manual",
+     "url": "https://www.jacksonville.gov/departments/finance/docs/procurement/procurement-manual-07-01-2024.aspx",
+     "dated": "July 2024",
+     "saved_as": null,
+     "read": "once"
+    }
+   ],
+   "waiting": null,
+   "notes": [
+    "The city code's chapter 126 has a November 4, 2026 edition that hasn't been read."
+   ],
+   "missing": [
+    "Quote steps for purchases of $150,000 or less."
+   ],
+   "law": {
+    "as": "FL municipality",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_fl_st-johns-county",
+   "name": "St. Johns County",
+   "also_called": [
+    "Saint Johns County"
+   ],
+   "jurisdiction": {
+    "state": "FL",
+    "kind": "county",
+    "county": "Saint Johns",
+    "metro": "Jacksonville",
+    "people": 334928
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-25",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Up to $10,000",
+     "from": 0,
+     "needs": "No quotes needed",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $10,000, up to $250,000",
+     "from": 10000,
+     "needs": "Quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $250,000",
+     "from": 250000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:sjfl-small",
+     "topic": "amount",
+     "text": "At $10,000 or less, a purchase is a micro-purchase. The ordinance doesn't say whether it needs quotes.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "equal to or less than $10,000",
+     "cite": null,
+     "url": "https://www.sjcfl.us/wp-content/uploads/2026/01/ORD2025-50.pdf",
+     "read": "once"
+    },
+    {
+     "id": "policy:sjfl-coop",
+     "topic": "contract",
+     "text": "The county can use another entity's competitively awarded contract if its wording lets others use it.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "that has competitively awarded a contract that includes language allowing other entities to utilize the contract",
+     "cite": null,
+     "url": "https://www.sjcfl.us/wp-content/uploads/2026/01/ORD2025-50.pdf",
+     "read": "once"
+    },
+    {
+     "id": "policy:sjfl-informal",
+     "topic": "amount",
+     "text": "Over $10,000 and up to $250,000, the county uses informal solicitations.",
+     "from": 10000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "more than $10,000 and less than or equal to $250,000",
+     "cite": null,
+     "url": "https://www.sjcfl.us/wp-content/uploads/2026/01/ORD2025-50.pdf",
+     "read": "once"
+    },
+    {
+     "id": "policy:sjfl-formal",
+     "topic": "amount",
+     "text": "Over $250,000, the county uses formal solicitations.",
+     "from": 250000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "more than $250,000",
+     "cite": null,
+     "url": "https://www.sjcfl.us/wp-content/uploads/2026/01/ORD2025-50.pdf",
+     "read": "once"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 20998",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "BuyBoard National",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the BuyBoard National member list",
+       "url": "https://app.buyboard.com/Reports/CurrentCustomers_National.pdf",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "St. Johns County Ordinance 2025-50",
+     "url": "https://www.sjcfl.us/wp-content/uploads/2026/01/ORD2025-50.pdf",
+     "dated": "December 16, 2025",
+     "saved_as": null,
+     "read": "once"
+    }
+   ],
+   "waiting": null,
+   "notes": [],
+   "missing": [
+    "The county commission's approval line, and how many quotes an informal solicitation takes. The full policy hasn't been read."
+   ],
+   "law": {
+    "as": "FL county",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_fl_duval-county-public-schools",
+   "name": "Duval County Public Schools",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "FL",
+    "kind": "school_district",
+    "county": "Duval",
+    "metro": "Jacksonville",
+    "people": 127971
+   },
+   "local": {
+    "status": "not_found",
+    "read_on": null,
+    "looked_on": "2026-12-25",
+    "found": "No purchasing policy with dollar limits turned up. The district's purchasing page is here."
+   },
+   "limits": [
+    {
+     "amount": "Up to $50,000",
+     "from": 0,
+     "needs": "No state bid",
+     "set_by": [
+      "state"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $50,000",
+     "from": 50000,
+     "needs": "A formal bid",
+     "set_by": [
+      "state"
+     ],
+     "approver": null
+    }
+   ],
+   "local_rules": [],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 14138",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "BuyBoard National",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the BuyBoard National member list",
+       "url": "https://app.buyboard.com/Reports/CurrentCustomers_National.pdf",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "Choice Partners",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Choice Partners member table",
+       "url": "https://www.choicepartners.org/view-members/",
+       "as_of": "2026-11-14"
+      }
+     }
+    },
+    {
+     "name": "E&I Cooperative Services",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the E&I member directory",
+       "url": "https://www.eandi.org/member-center/member-locator/",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Its purchasing page",
+     "url": "https://www.duvalschools.org/page/purchasing/",
+     "dated": null,
+     "saved_as": "research/documents/jacksonville/duval-county-public-schools-purchasing-page.html",
+     "read": "not_opened"
+    }
+   ],
+   "waiting": null,
+   "notes": [],
+   "missing": [
+    "Duval County Public Schools's purchasing page. No purchasing policy with dollar limits turned up. The district's purchasing page is here.",
+    "Board policy on purchasing",
+    "Purchasing policy or manual",
+    "Who can sign and approve, by amount",
+    "The vote or agreement to use each co-op",
+    "Rules for spending federal grants",
+    "Purchasing card policy"
+   ],
+   "law": {
+    "as": "FL school_district",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_fl_jacksonville-transportation-authority",
+   "name": "Jacksonville Transportation Authority",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "FL",
+    "kind": "special_district",
+    "county": "Duval",
+    "metro": "Jacksonville",
+    "people": null
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-26",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Up to $35,000",
+     "from": 0,
+     "needs": "No quotes needed",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $35,000, under $200,000",
+     "from": 35000,
+     "needs": "Three quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "From $200,000, up to $250,000",
+     "from": 200000,
+     "needs": "Three quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": "Chief executive officer"
+    },
+    {
+     "amount": "Over $250,000, up to $325,000",
+     "from": 250000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": "Chief executive officer"
+    },
+    {
+     "amount": "Over $325,000",
+     "from": 325000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": "Board"
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:jta-small",
+     "topic": "amount",
+     "text": "Up to $35,000, or $10,000 with federal money, is a micro-purchase.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "$10,000 or less for Federal funded or $35,000 or less for Non-Federal funded purchases.",
+     "cite": null,
+     "url": "https://sustainability.jtafla.com/media/y1xptpos/procurement-rule-no-002-final-082322.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:jta-coop",
+     "topic": "contract",
+     "text": "The authority can use co-op contracts bought in line with Florida law. The procurement director and the department's vice president approve.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Upon approval by the Director of Procurement and User Department Vice President",
+     "cite": null,
+     "url": "https://sustainability.jtafla.com/media/y1xptpos/procurement-rule-no-002-final-082322.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:jta-quotes",
+     "topic": "amount",
+     "text": "Over $35,000 and up to $250,000, the authority gets three quotes. With federal money, this starts at $10,000.",
+     "from": 35000,
+     "above": true,
+     "quotes": 3,
+     "approver": null,
+     "quote": "purchases over $10,000 for Federal funded or $35,000 for Non- Federal funded and up to $250,000.",
+     "cite": null,
+     "url": "https://sustainability.jtafla.com/media/y1xptpos/procurement-rule-no-002-final-082322.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:jta-ceo",
+     "topic": "approve",
+     "text": "The chief executive approves purchases from $200,000 to $325,000.",
+     "from": 200000,
+     "above": false,
+     "quotes": null,
+     "approver": "Chief executive officer",
+     "quote": "The Chief Executive Officer or a designee approves from $200,000 to $325,000.",
+     "cite": null,
+     "url": "https://sustainability.jtafla.com/media/y1xptpos/procurement-rule-no-002-final-082322.pdf",
+     "read": "once"
+    },
+    {
+     "id": "policy:jta-formal",
+     "topic": "amount",
+     "text": "Over $250,000, the authority takes sealed bids or proposals.",
+     "from": 250000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "three (3) quote process in which the compensation or price to be paid by JTA is not reasonably expected to exceed $250,000.",
+     "cite": null,
+     "url": "https://sustainability.jtafla.com/media/y1xptpos/procurement-rule-no-002-final-082322.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:jta-board",
+     "topic": "approve",
+     "text": "The Board, or someone it names, approves purchases over $325,000.",
+     "from": 325000,
+     "above": true,
+     "quotes": null,
+     "approver": "Board",
+     "quote": "Procurements over $325,000 require approval by the Board or as delegated by the Board.",
+     "cite": null,
+     "url": "https://sustainability.jtafla.com/media/y1xptpos/procurement-rule-no-002-final-082322.pdf",
+     "read": "checked"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 174150",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Jacksonville Transportation Authority Procurement Rule 002",
+     "url": "https://sustainability.jtafla.com/media/y1xptpos/procurement-rule-no-002-final-082322.pdf",
+     "dated": "September 1, 2022",
+     "saved_as": "research/documents/jacksonville/jacksonville-transportation-authority-procurement-rule-rule-no-002.pdf",
+     "read": "checked"
+    }
+   ],
+   "waiting": null,
+   "notes": [],
+   "missing": [],
+   "law": {
+    "as": "FL special_district",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_fl_jacksonville-electric-authority",
+   "name": "Jacksonville Electric Authority",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "FL",
+    "kind": "special_district",
+    "county": "Duval",
+    "metro": "Jacksonville",
+    "people": null
+   },
+   "local": {
+    "status": "not_found",
+    "read_on": null,
+    "looked_on": "2026-12-25",
+    "found": "The utility's procurement code, from May 27, 2025, is on a site that checks for a person."
+   },
+   "limits": null,
+   "local_rules": [],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 189301",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Its purchasing page",
+     "url": "https://www.jea.com/About/Procurement/Procurement_Code_2025_w_Resolution_5_27_25",
+     "dated": null,
+     "saved_as": null,
+     "read": "not_opened"
+    }
+   ],
+   "waiting": null,
+   "notes": [],
+   "missing": [
+    "Jacksonville Electric Authority's purchasing page. The utility's procurement code, from May 27, 2025, is on a site that checks for a person.",
+    "Purchasing policy or manual",
+    "The law that set it up, and its board's rules",
+    "Who can sign and approve, by amount",
+    "The vote or agreement to use each co-op",
+    "Rules for spending federal grants",
+    "Purchasing card policy"
+   ],
+   "law": {
+    "as": "FL special_district",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  }
+ ]
+}

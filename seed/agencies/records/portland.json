@@ -1,0 +1,917 @@
+{
+ "metro": "Portland",
+ "agencies": [
+  {
+   "id": "gov_or_multnomah-county",
+   "name": "Multnomah County",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "OR",
+    "kind": "county",
+    "county": "Out of State",
+    "metro": "Portland",
+    "people": 795897
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-26",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Up to $25,000",
+     "from": 0,
+     "needs": "Quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $25,000, up to $250,000",
+     "from": 25000,
+     "needs": "Quotes",
+     "set_by": [
+      "state",
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $250,000",
+     "from": 250000,
+     "needs": "A formal bid",
+     "set_by": [
+      "state",
+      "local"
+     ],
+     "approver": null
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:mlt-quotes",
+     "topic": "amount",
+     "text": "Up to $250,000, the county asks for quotes. The smallest purchases are exempt, up to an amount kept in another county rule.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Small Procurements are exempt from Competitive Solicitation; however, Departments shall where practicable, obtain Quotes as provided in Rule 47-0270.",
+     "cite": null,
+     "url": "https://multco.us/file/resolution_adopting_revised_multnomah_county_public_contract_review_board_rules_effective_may_21,_2026/download",
+     "read": "checked"
+    },
+    {
+     "id": "policy:mlt-coop",
+     "topic": "contract",
+     "text": "The county may join co-op contracts.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "The County may participate in, sponsor, conduct or administer Interstate Cooperative Procurements to establish Contracts or Price Agreements for the acquisition of Goods or Services, but not Public Improvements",
+     "cite": null,
+     "url": "https://multco.us/file/resolution_adopting_revised_multnomah_county_public_contract_review_board_rules_effective_may_21,_2026/download",
+     "read": "checked"
+    },
+    {
+     "id": "policy:mlt-services",
+     "topic": "paper",
+     "text": "Personal services, such as consultants, take a competition by the department over $25,000 and by Central Purchasing over $250,000. Up to $25,000, the department can pick.",
+     "from": 25000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "Personal Services purchases less than or equal to the Small Purchase Threshold may be fulfilled by Departments without soliciting competitive offers.",
+     "cite": null,
+     "url": "https://multco.us/file/pur-1_effective_1-01-25/download",
+     "read": "checked"
+    },
+    {
+     "id": "policy:mlt-formal",
+     "topic": "amount",
+     "text": "Over $250,000, the county takes sealed bids or proposals.",
+     "from": 250000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "less than or equal to $250,000, a Department may Award a Contract as an Intermediate Procurement",
+     "cite": null,
+     "url": "https://multco.us/file/resolution_adopting_revised_multnomah_county_public_contract_review_board_rules_effective_may_21,_2026/download",
+     "read": "checked"
+    },
+    {
+     "id": "policy:mlt-notice",
+     "topic": "paper",
+     "text": "Over $250,000 on some co-op contracts, the county first posts a notice and takes comments.",
+     "from": 250000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "through a Permissive Cooperative Procurement if the estimated amount of the Procurement exceeds $250,000",
+     "cite": null,
+     "url": "https://multco.us/file/resolution_adopting_revised_multnomah_county_public_contract_review_board_rules_effective_may_21,_2026/download",
+     "read": "checked"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 25647",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "BuyBoard National",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the BuyBoard National member list",
+       "url": "https://app.buyboard.com/Reports/CurrentCustomers_National.pdf",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "HGACBuy",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the HGACBuy member list",
+       "url": "https://www.hgacbuy.org",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "Choice Partners",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Choice Partners member table",
+       "url": "https://www.choicepartners.org/view-members/",
+       "as_of": "2026-11-14"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Multnomah County Public Contract Review Board Rules",
+     "url": "https://multco.us/file/resolution_adopting_revised_multnomah_county_public_contract_review_board_rules_effective_may_21,_2026/download",
+     "dated": "May 21, 2026",
+     "saved_as": "seed/rules/source/or-multnomah-county-public-contract-review-board-rules-2026.pdf",
+     "read": "checked"
+    },
+    {
+     "label": "Multnomah County Procedure PUR-1, Personal Services Contracts",
+     "url": "https://multco.us/file/pur-1_effective_1-01-25/download",
+     "dated": "2025",
+     "saved_as": "seed/rules/source/or-multnomah-county-pur-1-personal-services-contract-procedures-2025.pdf",
+     "read": "checked"
+    }
+   ],
+   "waiting": null,
+   "notes": [
+    "Some goods and services must come from Oregon's qualified nonprofit agencies when they offer them, before any of these steps."
+   ],
+   "missing": [
+    "The county's small purchase amount for goods, which is in its rule FIN-16. For personal services it is $25,000.",
+    "Who approves at each amount."
+   ],
+   "law": {
+    "as": "OR county",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_or_portland",
+   "name": "City of Portland",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "OR",
+    "kind": "municipality",
+    "county": "Out of State",
+    "metro": "Portland",
+    "people": 635749
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-26",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Up to $25,000",
+     "from": 0,
+     "needs": "No quotes needed",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $25,000, up to $250,000",
+     "from": 25000,
+     "needs": "Quotes",
+     "set_by": [
+      "state",
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $250,000",
+     "from": 250000,
+     "needs": "A formal bid",
+     "set_by": [
+      "state",
+      "local"
+     ],
+     "approver": null
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:pdx-small",
+     "topic": "amount",
+     "text": "Up to $25,000 for goods and services, competing prices are encouraged and not required.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "encouraged but not required.",
+     "cite": null,
+     "url": "https://www.portland.gov/procurement/inclusivecontracting/documents/procurement-methods-used-city-contracting/download",
+     "read": "checked"
+    },
+    {
+     "id": "policy:pdx-coop",
+     "topic": "contract",
+     "text": "Staff look at the city's own price agreements first, then OregonForward, and use a co-op before a new bid.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "4. Direct Contracting 5. Cooperative Agreements 6. ORS 190 Agreements (IGA’s) 7. Solicitation",
+     "cite": null,
+     "url": "https://www.portland.gov/procurement/inclusivecontracting/documents/procurement-methods-used-city-contracting/download",
+     "read": "checked"
+    },
+    {
+     "id": "policy:pdx-informal",
+     "topic": "amount",
+     "text": "Over $25,000 and up to $250,000, the city asks for quotes or proposals by email. Nothing is advertised.",
+     "from": 25000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "conducted and includes emailed",
+     "cite": null,
+     "url": "https://www.portland.gov/procurement/inclusivecontracting/documents/procurement-methods-used-city-contracting/download",
+     "read": "checked"
+    },
+    {
+     "id": "policy:pdx-formal",
+     "topic": "amount",
+     "text": "Over $250,000, the city advertises.",
+     "from": 250000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "More than $250K; Solicitation is",
+     "cite": null,
+     "url": "https://www.portland.gov/procurement/inclusivecontracting/documents/procurement-methods-used-city-contracting/download",
+     "read": "checked"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 30784",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "BuyBoard National",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the BuyBoard National member list",
+       "url": "https://app.buyboard.com/Reports/CurrentCustomers_National.pdf",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "HGACBuy",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the HGACBuy member list",
+       "url": "https://www.hgacbuy.org",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "Choice Partners",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Choice Partners member table",
+       "url": "https://www.choicepartners.org/view-members/",
+       "as_of": "2026-11-14"
+      }
+     }
+    },
+    {
+     "name": "E&I Cooperative Services",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the E&I member directory",
+       "url": "https://www.eandi.org/member-center/member-locator/",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "City of Portland, procurement methods and thresholds",
+     "url": "https://www.portland.gov/procurement/inclusivecontracting/documents/procurement-methods-used-city-contracting/download",
+     "dated": "January 1, 2025",
+     "saved_as": "seed/rules/source/or-portland-procurement-methods-used-in-city-contracting-thresholds.pdf",
+     "read": "checked"
+    }
+   ],
+   "waiting": null,
+   "notes": [
+    "These figures are for goods and services. Design and personal services turn formal over $150,000, and construction goes to the city's purchasing office over $25,000.",
+    "They come from slides the city uses to train staff, not from its code."
+   ],
+   "missing": [
+    "Who approves at each amount."
+   ],
+   "law": {
+    "as": "OR municipality",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_or_washington-county",
+   "name": "Washington County",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "OR",
+    "kind": "county",
+    "county": "Out of State",
+    "metro": "Portland",
+    "people": 611272
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-25",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Up to $25,000",
+     "from": 0,
+     "needs": "No quotes needed",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $25,000, up to $250,000",
+     "from": 25000,
+     "needs": "Three quotes",
+     "set_by": [
+      "state",
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $250,000, up to $300,000",
+     "from": 250000,
+     "needs": "A formal bid",
+     "set_by": [
+      "state",
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $300,000",
+     "from": 300000,
+     "needs": "A formal bid",
+     "set_by": [
+      "state",
+      "local"
+     ],
+     "approver": "Board of County Commissioners"
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:wco-small",
+     "topic": "amount",
+     "text": "Up to $25,000, the county can award in any practical way, with quotes when feasible.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "may be awarded in any manner deemed practical or convenient by the County.",
+     "cite": null,
+     "url": "https://washingtoncountyor.gov/procurement/documents/2024-rules-procurement-approved-january-2024/download",
+     "read": "once"
+    },
+    {
+     "id": "policy:wco-three",
+     "topic": "amount",
+     "text": "Over $25,000 and up to $250,000, the county gets at least three informal written quotes or proposals.",
+     "from": 25000,
+     "above": true,
+     "quotes": 3,
+     "approver": null,
+     "quote": "seek at least three (3) informally solicited, written competitive price quotes or proposals.",
+     "cite": null,
+     "url": "https://washingtoncountyor.gov/procurement/documents/2024-rules-procurement-approved-january-2024/download",
+     "read": "once"
+    },
+    {
+     "id": "policy:wco-formal",
+     "topic": "amount",
+     "text": "Over $250,000, the county follows its full competitive rules.",
+     "from": 250000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "all purchases of goods or services exceeding $250,000 shall be awarded pursuant to the competitive requirements of these Rules.",
+     "cite": null,
+     "url": "https://washingtoncountyor.gov/procurement/documents/2024-rules-procurement-approved-january-2024/download",
+     "read": "once"
+    },
+    {
+     "id": "policy:wco-board",
+     "topic": "approve",
+     "text": "The Board of County Commissioners awards contracts over $300,000.",
+     "from": 300000,
+     "above": true,
+     "quotes": null,
+     "approver": "Board of County Commissioners",
+     "quote": "any expense contract more than $300,000 must be awarded by the Board.",
+     "cite": null,
+     "url": "https://washingtoncountyor.gov/procurement/documents/2024-rules-procurement-approved-january-2024/download",
+     "read": "once"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 30620",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "BuyBoard National",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the BuyBoard National member list",
+       "url": "https://app.buyboard.com/Reports/CurrentCustomers_National.pdf",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "HGACBuy",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the HGACBuy member list",
+       "url": "https://www.hgacbuy.org",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Washington County Rules of Procurement",
+     "url": "https://washingtoncountyor.gov/procurement/documents/2024-rules-procurement-approved-january-2024/download",
+     "dated": "January 23, 2024",
+     "saved_as": null,
+     "read": "once"
+    }
+   ],
+   "waiting": null,
+   "notes": [],
+   "missing": [
+    "The county's co-op rule, 30-175."
+   ],
+   "law": {
+    "as": "OR county",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_or_portland-public-schools",
+   "name": "Portland Public Schools",
+   "also_called": [
+    "Portland School District 1J",
+    "Portland School District"
+   ],
+   "jurisdiction": {
+    "state": "OR",
+    "kind": "school_district",
+    "county": "Multnomah County",
+    "metro": "Portland",
+    "people": 44039
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-25",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Up to $150,000",
+     "from": 0,
+     "needs": "Not on file: ask purchasing",
+     "set_by": [],
+     "approver": "Superintendent"
+    },
+    {
+     "amount": "Over $150,000, up to $250,000",
+     "from": 150000,
+     "needs": "Not on file: ask purchasing",
+     "set_by": [],
+     "approver": "School Board"
+    },
+    {
+     "amount": "Over $250,000",
+     "from": 250000,
+     "needs": "A formal bid",
+     "set_by": [
+      "state"
+     ],
+     "approver": "School Board"
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:pps-superintendent",
+     "topic": "approve",
+     "text": "The superintendent can approve contracts of $150,000 or less.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "Superintendent",
+     "quote": "The total amount payable by the District under the individual District Contract does not exceed $150,000",
+     "cite": null,
+     "url": "https://www.pps.net/cms/lib/OR01913224/Centricity/Domain/73/2024%20Portland%20Public%20Schools%20Public%20Contracting%20Rules.pdf",
+     "read": "once"
+    },
+    {
+     "id": "policy:pps-coop",
+     "topic": "contract",
+     "text": "The district can use co-ops. Some co-op purchases over $250,000 need a public notice.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Public notice is needed for permissive cooperative purchases over $250,000 (PPS 46-0440).",
+     "cite": null,
+     "url": "https://www.pps.net/cms/lib/OR01913224/Centricity/Domain/73/2024%20Portland%20Public%20Schools%20Public%20Contracting%20Rules.pdf",
+     "read": "once"
+    },
+    {
+     "id": "policy:pps-board",
+     "topic": "approve",
+     "text": "The School Board approves contracts over $150,000.",
+     "from": 150000,
+     "above": true,
+     "quotes": null,
+     "approver": "School Board",
+     "quote": "The School Board approves all district contracts, except that the Superintendent may approve contracts of $150,000 or less.",
+     "cite": null,
+     "url": "https://www.pps.net/cms/lib/OR01913224/Centricity/Domain/73/2024%20Portland%20Public%20Schools%20Public%20Contracting%20Rules.pdf",
+     "read": "once"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 13130",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "BuyBoard National",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the BuyBoard National member list",
+       "url": "https://app.buyboard.com/Reports/CurrentCustomers_National.pdf",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "HGACBuy",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the HGACBuy member list",
+       "url": "https://www.hgacbuy.org",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "Choice Partners",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Choice Partners member table",
+       "url": "https://www.choicepartners.org/view-members/",
+       "as_of": "2026-11-14"
+      }
+     }
+    },
+    {
+     "name": "1GPA",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the 1GPA member list, an old copy",
+       "url": "https://1gpa.org/about-us/faq/",
+       "as_of": "2023-08-28"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Portland Public Schools Public Contracting Rules",
+     "url": "https://www.pps.net/cms/lib/OR01913224/Centricity/Domain/73/2024%20Portland%20Public%20Schools%20Public%20Contracting%20Rules.pdf",
+     "dated": "January 1, 2024",
+     "saved_as": null,
+     "read": "once"
+    }
+   ],
+   "waiting": null,
+   "notes": [],
+   "missing": [
+    "Quote and bid amounts for goods and services, in rules 47-0265 and 47-0270."
+   ],
+   "law": {
+    "as": "OR school_district",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_or_tri-county-metropolitan-transportation-district-of-oregon",
+   "name": "Tri-County Metropolitan Transportation District of Oregon",
+   "also_called": [
+    "TriMet",
+    "Tri-Met",
+    "Tri-County Metropolitan Transportation District",
+    "Tri-County Metropolitan Transportation District of Oregon (TriMet)"
+   ],
+   "jurisdiction": {
+    "state": "OR",
+    "kind": "special_district",
+    "county": "Multnomah",
+    "metro": "Portland",
+    "people": null
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-25",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Up to $25,000",
+     "from": 0,
+     "needs": "No quotes needed",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $25,000, up to $250,000",
+     "from": 25000,
+     "needs": "Quotes",
+     "set_by": [
+      "state",
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $250,000",
+     "from": 250000,
+     "needs": "A formal bid",
+     "set_by": [
+      "state",
+      "local"
+     ],
+     "approver": null
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:tri-small",
+     "topic": "amount",
+     "text": "Goods and services of up to $25,000 are a small procurement. The page doesn't say whether quotes are needed.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Small procurement is used to purchase goods and services that do not exceed $25,000.",
+     "cite": null,
+     "url": "https://ko.trimet.org/procurement/index.htm",
+     "read": "once"
+    },
+    {
+     "id": "policy:tri-mid",
+     "topic": "amount",
+     "text": "Over $25,000 and up to $250,000, TriMet uses an intermediate procurement.",
+     "from": 25000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "contracts over $25,000 that do not to exceed $250,000",
+     "cite": null,
+     "url": "https://ko.trimet.org/procurement/index.htm",
+     "read": "once"
+    },
+    {
+     "id": "policy:tri-formal",
+     "topic": "amount",
+     "text": "Over $250,000, TriMet uses a formal procurement. The line for public improvements is $100,000.",
+     "from": 250000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "over $250,000",
+     "cite": null,
+     "url": "https://ko.trimet.org/procurement/index.htm",
+     "read": "once"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "BuyBoard National",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the BuyBoard National member list",
+       "url": "https://app.buyboard.com/Reports/CurrentCustomers_National.pdf",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "HGACBuy",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the HGACBuy member list",
+       "url": "https://www.hgacbuy.org",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "Choice Partners",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Choice Partners member table",
+       "url": "https://www.choicepartners.org/view-members/",
+       "as_of": "2026-11-14"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "TriMet Procurement and Contracts page",
+     "url": "https://ko.trimet.org/procurement/index.htm",
+     "dated": null,
+     "saved_as": null,
+     "read": "once"
+    }
+   ],
+   "waiting": null,
+   "notes": [],
+   "missing": [
+    "Who approves by amount, and whether TriMet can use co-ops. Its current contracting rules haven't been read."
+   ],
+   "law": {
+    "as": "OR special_district",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  }
+ ]
+}

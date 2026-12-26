@@ -1,0 +1,649 @@
+{
+ "metro": "Washington, DC",
+ "agencies": [
+  {
+   "id": "gov_va_fairfax-county",
+   "name": "Fairfax County",
+   "also_called": [
+    "Fairfax County Government"
+   ],
+   "jurisdiction": {
+    "state": "VA",
+    "kind": "county",
+    "county": "Out of State",
+    "metro": "Washington, DC",
+    "people": 1160925
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-26",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Under $10,000",
+     "from": 0,
+     "needs": "No quotes needed",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "From $10,000, up to $200,000",
+     "from": 10000,
+     "needs": "Quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $200,000",
+     "from": 200000,
+     "needs": "A formal bid",
+     "set_by": [
+      "state",
+      "local"
+     ],
+     "approver": null
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:ffx-small",
+     "topic": "amount",
+     "text": "Under $10,000, a purchase is small and free of the bidding rules.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "when the estimated cost is less than $10,000, shall be deemed a small purchase and shall not be subject to the rules governing the competitive bidding process",
+     "cite": null,
+     "url": "https://www.fairfaxcounty.gov/procurement/sites/procurement/files/assets/documents/FY2027%20Purchasing%20Resolution.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:ffx-coop",
+     "topic": "contract",
+     "text": "The county may join co-op purchases and use other governments' contracts, but not for architects, engineers or construction.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "may participate in, sponsor, conduct or administer a cooperative procurement agreement on behalf of or in conjunction with one or more other public bodies",
+     "cite": null,
+     "url": "https://www.fairfaxcounty.gov/procurement/sites/procurement/files/assets/documents/FY2027%20Purchasing%20Resolution.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:ffx-quiet",
+     "topic": "amount",
+     "text": "From $10,000 and under $200,000, the county still competes a service, without having to announce it.",
+     "from": 10000,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Requirements where the compensation for non-professional services is estimated to be less than $200,000 may be accomplished without public announcement.",
+     "cite": null,
+     "url": "https://www.fairfaxcounty.gov/procurement/sites/procurement/files/assets/documents/FY2027%20Purchasing%20Resolution.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:ffx-formal",
+     "topic": "amount",
+     "text": "Over $200,000, the county runs a formal, public competition.",
+     "from": 200000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "for non-professional services where the compensation is estimated to exceed $200,000",
+     "cite": null,
+     "url": "https://www.fairfaxcounty.gov/procurement/sites/procurement/files/assets/documents/FY2027%20Purchasing%20Resolution.pdf",
+     "read": "checked"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 13692",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "HGACBuy",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the HGACBuy member list",
+       "url": "https://www.hgacbuy.org",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Fairfax County Purchasing Resolution",
+     "url": "https://www.fairfaxcounty.gov/procurement/sites/procurement/files/assets/documents/FY2027%20Purchasing%20Resolution.pdf",
+     "dated": "July 14, 2026",
+     "saved_as": "seed/rules/source/va-fairfax-county-fairfax-county-purchasing-resolution-2026.pdf",
+     "read": "checked"
+    }
+   ],
+   "waiting": null,
+   "notes": [
+    "Professional services over $80,000 go through a selection committee."
+   ],
+   "missing": [
+    "Who approves goods at each amount."
+   ],
+   "law": {
+    "as": "VA county",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_md_montgomery-county",
+   "name": "Montgomery County",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "MD",
+    "kind": "county",
+    "county": "Montgomery",
+    "metro": "Washington, DC",
+    "people": 1082273
+   },
+   "local": {
+    "status": "not_found",
+    "read_on": null,
+    "looked_on": "2026-12-25",
+    "found": "The county's site is closed to automated readers, and its procurement regulations are on a code site that is too."
+   },
+   "limits": [
+    {
+     "amount": "Any amount",
+     "from": 0,
+     "needs": "Not on file: ask purchasing",
+     "set_by": [],
+     "approver": null
+    }
+   ],
+   "local_rules": [],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 42452",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "HGACBuy",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the HGACBuy member list",
+       "url": "https://www.hgacbuy.org",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Its purchasing page",
+     "url": "https://montgomerycountymd.gov/PRO/vendor-resources/laws-regulations.html",
+     "dated": null,
+     "saved_as": null,
+     "read": "not_opened"
+    }
+   ],
+   "waiting": null,
+   "notes": [],
+   "missing": [
+    "Montgomery County's purchasing page. The county's site is closed to automated readers, and its procurement regulations are on a code site that is too.",
+    "Purchasing policy or manual",
+    "Court or board orders on purchasing",
+    "Who can sign and approve, by amount",
+    "The vote or agreement to use each co-op",
+    "Rules for spending federal grants",
+    "Purchasing card policy"
+   ],
+   "law": {
+    "as": "MD county",
+    "state": {
+     "more": [],
+     "not": [
+      "route:mdk-small",
+      "route:mdk-small-marys",
+      "route:mdk-somerset-design",
+      "route:mdk-garrett"
+     ]
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_va_fairfax-county-public-schools",
+   "name": "Fairfax County Public Schools",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "VA",
+    "kind": "school_district",
+    "county": "Out of State",
+    "metro": "Washington, DC",
+    "people": 180714
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-26",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Under $10,000",
+     "from": 0,
+     "needs": "No quotes needed",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "From $10,000, up to $200,000",
+     "from": 10000,
+     "needs": "Quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $200,000",
+     "from": 200000,
+     "needs": "A formal bid",
+     "set_by": [
+      "state",
+      "local"
+     ],
+     "approver": null
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:fps-small",
+     "topic": "amount",
+     "text": "Under $10,000 is a small purchase, and the resolution asks for no quotes.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "when the estimated cost is less than $10,000, shall be deemed a small purchase",
+     "cite": null,
+     "url": "https://www.fairfaxcounty.gov/procurement/sites/procurement/files/assets/documents/FY2027%20Purchasing%20Resolution.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:fps-coop",
+     "topic": "contract",
+     "text": "The schools can use another public body's contract, except for construction and for architects and engineers.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "may purchase from another public body's contract",
+     "cite": null,
+     "url": "https://www.fairfaxcounty.gov/procurement/sites/procurement/files/assets/documents/FY2027%20Purchasing%20Resolution.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:fps-informal",
+     "topic": "amount",
+     "text": "From $10,000 to $200,000, goods and nonprofessional services can be bought informally. The resolution gives no number of quotes.",
+     "from": 10000,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "If the estimated contract value is $200,000 or less",
+     "cite": null,
+     "url": "https://www.fairfaxcounty.gov/procurement/sites/procurement/files/assets/documents/FY2027%20Purchasing%20Resolution.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:fps-formal",
+     "topic": "amount",
+     "text": "Over $200,000, contracts are awarded by sealed bids or competitive negotiation.",
+     "from": 200000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "shall be awarded after competitive sealed bidding or competitive negotiation",
+     "cite": null,
+     "url": "https://www.fairfaxcounty.gov/procurement/sites/procurement/files/assets/documents/FY2027%20Purchasing%20Resolution.pdf",
+     "read": "checked"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 45527",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "BuyBoard National",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the BuyBoard National member list",
+       "url": "https://app.buyboard.com/Reports/CurrentCustomers_National.pdf",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "HGACBuy",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the HGACBuy member list",
+       "url": "https://www.hgacbuy.org",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "Choice Partners",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Choice Partners member table",
+       "url": "https://www.choicepartners.org/view-members/",
+       "as_of": "2026-11-14"
+      }
+     }
+    },
+    {
+     "name": "1GPA",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the 1GPA member list, an old copy",
+       "url": "https://1gpa.org/about-us/faq/",
+       "as_of": "2023-08-28"
+      }
+     }
+    },
+    {
+     "name": "E&I Cooperative Services",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the E&I member directory",
+       "url": "https://www.eandi.org/member-center/member-locator/",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Fairfax County Purchasing Resolution",
+     "url": "https://www.fairfaxcounty.gov/procurement/sites/procurement/files/assets/documents/FY2027%20Purchasing%20Resolution.pdf",
+     "dated": "July 14, 2026",
+     "saved_as": "seed/rules/source/va-fairfax-county-fairfax-county-purchasing-resolution-2026.pdf",
+     "read": "checked"
+    }
+   ],
+   "waiting": null,
+   "notes": [
+    "The county's purchasing resolution covers the school system, except construction and related services, which the school board handles."
+   ],
+   "missing": [
+    "The school board's approval line."
+   ],
+   "law": {
+    "as": "VA school_district",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_md_prince-george-s-county-government",
+   "name": "Prince George's County",
+   "also_called": [
+    "Prince Georges County",
+    "Prince George's County Government"
+   ],
+   "jurisdiction": {
+    "state": "MD",
+    "kind": "county",
+    "county": null,
+    "metro": "Washington, DC",
+    "people": null
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-25",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Up to $30,000",
+     "from": 0,
+     "needs": "Quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $30,000",
+     "from": 30000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:pgc-quotes",
+     "topic": "amount",
+     "text": "Up to $30,000, the county can buy on phone or written quotes.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "may be competitively procured by telephone or written quotations.",
+     "cite": null,
+     "url": "https://www.princegeorgescountymd.gov/faq/contract-administration-procurement-central-services/what-countys-small-procurement-threshold",
+     "read": "once"
+    },
+    {
+     "id": "policy:pgc-formal",
+     "topic": "amount",
+     "text": "Over $30,000, a purchase is past the county's small purchase limit.",
+     "from": 30000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "The County's small procurement threshold is $30,000.",
+     "cite": null,
+     "url": "https://www.princegeorgescountymd.gov/faq/contract-administration-procurement-central-services/what-countys-small-procurement-threshold",
+     "read": "once"
+    }
+   ],
+   "disagreements": [],
+   "coops": [],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Prince George's County, What is the County's small procurement threshold?",
+     "url": "https://www.princegeorgescountymd.gov/faq/contract-administration-procurement-central-services/what-countys-small-procurement-threshold",
+     "dated": null,
+     "saved_as": "research/documents/washington-dc/prince-george-s-county-what-is-the-county-s-small-procurement-threshold-county-faq.html",
+     "read": "once"
+    }
+   ],
+   "waiting": null,
+   "notes": [],
+   "missing": [
+    "The county code's purchasing rules, subtitle 10A, including the approval line and co-ops."
+   ],
+   "law": {
+    "as": "MD county",
+    "state": {
+     "more": [],
+     "not": [
+      "route:mdk-small-marys",
+      "route:mdk-somerset-design",
+      "route:mdk-garrett"
+     ]
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_dc_washington-metropolitan-area-transit-authority",
+   "name": "Washington Metropolitan Area Transit Authority",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "DC",
+    "kind": "special_district",
+    "county": "Out of State",
+    "metro": "Washington, DC",
+    "people": null
+   },
+   "local": {
+    "status": "not_found",
+    "read_on": null,
+    "looked_on": "2026-12-25",
+    "found": "The authority's board has given the general manager and the chief procurement officer unlimited buying authority, says its Best Practices Manual of January 18, 2023. The dollar limits are in later sections, and the file no longer opens at its address. In July 2020 the board was asked to raise the no-quote limit to $10,000 and the small purchase limit to $250,000, and nobody has seen the final policy."
+   },
+   "limits": null,
+   "local_rules": [],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 39352",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "HGACBuy",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the HGACBuy member list",
+       "url": "https://www.hgacbuy.org",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Its purchasing page",
+     "url": "https://www.wmata.com/business/procurement/upload/Best-Practices-Manual_Version-4-signed.pdf",
+     "dated": null,
+     "saved_as": null,
+     "read": "not_opened"
+    }
+   ],
+   "waiting": null,
+   "notes": [],
+   "missing": [
+    "Washington Metropolitan Area Transit Authority's purchasing page. The authority's board has given the general manager and the chief procurement officer unlimited buying authority, says its Best Practices Manual of January 18, 2023. The dollar limits are in later sections, and the file no longer opens at its address. In July 2020 the board was asked to raise the no-quote limit to $10,000 and the small purchase limit to $250,000, and nobody has seen the final policy.",
+    "Purchasing policy or manual",
+    "The law that set it up, and its board's rules",
+    "Who can sign and approve, by amount",
+    "The vote or agreement to use each co-op",
+    "Rules for spending federal grants",
+    "Purchasing card policy"
+   ],
+   "law": {
+    "as": "DC special_district",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  }
+ ]
+}

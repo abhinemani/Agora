@@ -1,0 +1,600 @@
+{
+ "metro": "San Jose",
+ "agencies": [
+  {
+   "id": "gov_ca_santa-clara-county",
+   "name": "Santa Clara County",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "CA",
+    "kind": "county",
+    "county": "Santa Clara",
+    "metro": "San Jose",
+    "people": 1926325
+   },
+   "local": {
+    "status": "not_found",
+    "read_on": null,
+    "looked_on": "2026-12-25",
+    "found": "No purchasing rules turned up for the county."
+   },
+   "limits": [
+    {
+     "amount": "Up to $200,000",
+     "from": 0,
+     "needs": "No state bid",
+     "set_by": [
+      "state"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $200,000",
+     "from": 200000,
+     "needs": "A formal bid",
+     "set_by": [
+      "state"
+     ],
+     "approver": null
+    }
+   ],
+   "local_rules": [],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 30529",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "Choice Partners",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Choice Partners member table",
+       "url": "https://www.choicepartners.org/view-members/",
+       "as_of": "2026-11-14"
+      }
+     }
+    },
+    {
+     "name": "Miami-Dade County User Access Program",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Miami-Dade County User Access Program member list as \"County of Santa Clara California\"",
+       "url": "https://www.miamidade.gov/resources/strategic-procurement/documents/uap-members-list.pdf",
+       "as_of": "2026-05-14"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Its purchasing page",
+     "url": "https://santaclara.courts.ca.gov/system/files/civil/no-single-source-truth-county-santa-clara-countywide-procurement.pdf",
+     "dated": null,
+     "saved_as": "research/documents/san-jose/santa-clara-county-civil-grand-jury-report-no-single-source-of-truth.pdf",
+     "read": "not_opened"
+    }
+   ],
+   "waiting": null,
+   "notes": [],
+   "missing": [
+    "Santa Clara County's purchasing page. No purchasing rules turned up for the county.",
+    "Purchasing policy or manual",
+    "Court or board orders on purchasing",
+    "Who can sign and approve, by amount",
+    "The vote or agreement to use each co-op",
+    "Rules for spending federal grants",
+    "Purchasing card policy"
+   ],
+   "law": {
+    "as": "CA county",
+    "state": {
+     "more": [],
+     "not": [
+      "route:cak-repair-9m",
+      "route:cak-services-50k",
+      "route:cak-no-bids",
+      "route:cak-rejected",
+      "route:cak-small-informal"
+     ]
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_ca_san-jose",
+   "name": "City of San Jose",
+   "also_called": [
+    "City of San José"
+   ],
+   "jurisdiction": {
+    "state": "CA",
+    "kind": "municipality",
+    "county": "Santa Clara",
+    "metro": "San Jose",
+    "people": 997368
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-25",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Under $15,000",
+     "from": 0,
+     "needs": "No quotes needed",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "From $15,000, up to $380,000",
+     "from": 15000,
+     "needs": "Quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $380,000",
+     "from": 380000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:sjo-card",
+     "topic": "paper",
+     "text": "Staff can pay by purchasing card up to $15,000. The guide doesn't say whether these purchases need quotes.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "The 'P-Card Threshold' is $15,000",
+     "cite": null,
+     "url": "https://www.sanjoseca.gov/home/showpublisheddocument/17847/639070005617130000",
+     "read": "once"
+    },
+    {
+     "id": "policy:sjo-informal",
+     "topic": "amount",
+     "text": "From $15,000 to $380,000, San José asks for informal quotes. The guide gives no number.",
+     "from": 15000,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Informal requests for quotes cover $15,000 to $380,000.",
+     "cite": null,
+     "url": "https://www.sanjoseca.gov/home/showpublisheddocument/115630/639052009081130000",
+     "read": "once"
+    },
+    {
+     "id": "policy:sjo-formal",
+     "topic": "amount",
+     "text": "Over $380,000, San José takes formal bids or proposals.",
+     "from": 380000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "Formal bids and formal proposals are for estimated values above $380,000.",
+     "cite": null,
+     "url": "https://www.sanjoseca.gov/home/showpublisheddocument/115630/639052009081130000",
+     "read": "once"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 18525",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "BuyBoard National",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the BuyBoard National member list",
+       "url": "https://app.buyboard.com/Reports/CurrentCustomers_National.pdf",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "City of San José Purchasing Card Policy 5.1.2",
+     "url": "https://www.sanjoseca.gov/home/showpublisheddocument/17847/639070005617130000",
+     "dated": "February 18, 2026",
+     "saved_as": "research/documents/san-jose/city-of-san-jose-procurement-cards-policy-cpm-5-1-2.pdf",
+     "read": "once"
+    },
+    {
+     "label": "City of San José Vendor Guide",
+     "url": "https://www.sanjoseca.gov/home/showpublisheddocument/115630/639052009081130000",
+     "dated": null,
+     "saved_as": "research/documents/san-jose/city-of-san-jose-vendor-guide-to-doing-business-with-the-city-of-san-jose.pdf",
+     "read": "once"
+    }
+   ],
+   "waiting": null,
+   "notes": [],
+   "missing": [
+    "Who approves by amount, and whether the city can use co-ops. This is the city's guide for vendors, not its code."
+   ],
+   "law": {
+    "as": "CA municipality",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_ca_santa-clara",
+   "name": "City of Santa Clara",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "CA",
+    "kind": "municipality",
+    "county": "Out of State",
+    "metro": "San Jose",
+    "people": 133132
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-25",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Up to $100,000",
+     "from": 0,
+     "needs": "Quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $100,000",
+     "from": 100000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:sclr-informal",
+     "topic": "amount",
+     "text": "Under $100,000, supplies and equipment are bought on informal quotes. The line for services is $50,000.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Informal solicitation generally less than $100,000 for supplies and equipment and $50,000 for services.",
+     "cite": null,
+     "url": "https://santaclaraca.gov/home/showpublisheddocument/71183/637436171911970000",
+     "read": "once"
+    },
+    {
+     "id": "policy:sclr-formal",
+     "topic": "amount",
+     "text": "Over $100,000, supplies and equipment need formal bids.",
+     "from": 100000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "Formal solicitation for supplies and equipment greater than $100,000.",
+     "cite": null,
+     "url": "https://santaclaraca.gov/home/showpublisheddocument/71183/637436171911970000",
+     "read": "once"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 2427",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "HGACBuy",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the HGACBuy member list",
+       "url": "https://www.hgacbuy.org",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Doing Business with the City of Santa Clara",
+     "url": "https://santaclaraca.gov/home/showpublisheddocument/71183/637436171911970000",
+     "dated": null,
+     "saved_as": "research/documents/san-jose/city-of-santa-clara-doing-business-with-the-city-of-santa-clara.pdf",
+     "read": "once"
+    }
+   ],
+   "waiting": null,
+   "notes": [
+    "The guide has no date, and its link is from December 2020."
+   ],
+   "missing": [
+    "Who approves by amount, and whether the city can use co-ops."
+   ],
+   "law": {
+    "as": "CA municipality",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_ca_east-side-union-high-school-district",
+   "name": "East Side Union High School District",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "CA",
+    "kind": "school_district",
+    "county": "Santa Clara",
+    "metro": "San Jose",
+    "people": 20471
+   },
+   "local": {
+    "status": "not_found",
+    "read_on": null,
+    "looked_on": "2026-12-25",
+    "found": "The district's purchasing page gives no dollar limits. Only its purchasing department can issue purchase orders."
+   },
+   "limits": [
+    {
+     "amount": "Up to $119,100",
+     "from": 0,
+     "needs": "No state bid",
+     "set_by": [
+      "state"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $119,100",
+     "from": 119100,
+     "needs": "A formal bid",
+     "set_by": [
+      "state"
+     ],
+     "approver": null
+    }
+   ],
+   "local_rules": [],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 3240",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "BuyBoard National",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the BuyBoard National member list",
+       "url": "https://app.buyboard.com/Reports/CurrentCustomers_National.pdf",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "Choice Partners",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Choice Partners member table",
+       "url": "https://www.choicepartners.org/view-members/",
+       "as_of": "2026-11-14"
+      }
+     }
+    },
+    {
+     "name": "E&I Cooperative Services",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the E&I member directory",
+       "url": "https://www.eandi.org/member-center/member-locator/",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Its purchasing page",
+     "url": "https://www.esuhsd.org/Community/Purchasing/General-Purchasing/index.html",
+     "dated": null,
+     "saved_as": "research/documents/san-jose/east-side-union-high-school-district-general-purchasing-page.html",
+     "read": "not_opened"
+    }
+   ],
+   "waiting": null,
+   "notes": [],
+   "missing": [
+    "East Side Union High School District's purchasing page. The district's purchasing page gives no dollar limits. Only its purchasing department can issue purchase orders.",
+    "Board policy on purchasing",
+    "Purchasing policy or manual",
+    "Who can sign and approve, by amount",
+    "The vote or agreement to use each co-op",
+    "Rules for spending federal grants",
+    "Purchasing card policy"
+   ],
+   "law": {
+    "as": "CA school_district",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_ca_santa-clara-valley-transportation-authority",
+   "name": "Santa Clara Valley Transportation Authority",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "CA",
+    "kind": "special_district",
+    "county": "Santa Clara",
+    "metro": "San Jose",
+    "people": null
+   },
+   "local": {
+    "status": "not_found",
+    "read_on": null,
+    "looked_on": "2026-12-25",
+    "found": "The authority's procurement policy, from August 1, 2024, gives no buying limits. They may be in its administrative code."
+   },
+   "limits": null,
+   "local_rules": [],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 174631",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "E&I Cooperative Services",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the E&I member directory",
+       "url": "https://www.eandi.org/member-center/member-locator/",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Its purchasing page",
+     "url": "https://www.vta.org/media/41736",
+     "dated": null,
+     "saved_as": "research/documents/san-jose/santa-clara-valley-transportation-authority-policy-procurement.pdf",
+     "read": "not_opened"
+    }
+   ],
+   "waiting": null,
+   "notes": [],
+   "missing": [
+    "Santa Clara Valley Transportation Authority's purchasing page. The authority's procurement policy, from August 1, 2024, gives no buying limits. They may be in its administrative code.",
+    "Purchasing policy or manual",
+    "The law that set it up, and its board's rules",
+    "Who can sign and approve, by amount",
+    "The vote or agreement to use each co-op",
+    "Rules for spending federal grants",
+    "Purchasing card policy"
+   ],
+   "law": {
+    "as": "CA special_district",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  }
+ ]
+}

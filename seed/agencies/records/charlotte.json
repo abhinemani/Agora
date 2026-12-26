@@ -1,0 +1,727 @@
+{
+ "metro": "Charlotte",
+ "agencies": [
+  {
+   "id": "gov_nc_mecklenburg-county",
+   "name": "Mecklenburg County",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "NC",
+    "kind": "county",
+    "county": "Out of State",
+    "metro": "Charlotte",
+    "people": 1206285
+   },
+   "local": {
+    "status": "not_found",
+    "read_on": null,
+    "looked_on": "2026-12-25",
+    "found": "The county's site is closed to automated readers. The City of Charlotte says county commissioners approve formal contracts over $100,000, but the county's own rules haven't been read."
+   },
+   "limits": [
+    {
+     "amount": "Under $30,000",
+     "from": 0,
+     "needs": "No state bid",
+     "set_by": [
+      "state"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "From $30,000, under $90,000",
+     "from": 30000,
+     "needs": "Quotes",
+     "set_by": [
+      "state"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "$90,000 or more",
+     "from": 90000,
+     "needs": "A formal bid",
+     "set_by": [
+      "state"
+     ],
+     "approver": null
+    }
+   ],
+   "local_rules": [],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 31980",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "BuyBoard National",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the BuyBoard National member list",
+       "url": "https://app.buyboard.com/Reports/CurrentCustomers_National.pdf",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "HGACBuy",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the HGACBuy member list",
+       "url": "https://www.hgacbuy.org",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Its purchasing page",
+     "url": "https://fin.mecknc.gov/procurement",
+     "dated": null,
+     "saved_as": null,
+     "read": "not_opened"
+    }
+   ],
+   "waiting": null,
+   "notes": [],
+   "missing": [
+    "Mecklenburg County's purchasing page. The county's site is closed to automated readers. The City of Charlotte says county commissioners approve formal contracts over $100,000, but the county's own rules haven't been read.",
+    "Purchasing policy or manual",
+    "Court or board orders on purchasing",
+    "Who can sign and approve, by amount",
+    "The vote or agreement to use each co-op",
+    "Rules for spending federal grants",
+    "Purchasing card policy"
+   ],
+   "law": {
+    "as": "NC county",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_nc_charlotte",
+   "name": "City of Charlotte",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "NC",
+    "kind": "municipality",
+    "county": "Out of State",
+    "metro": "Charlotte",
+    "people": 943476
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-25",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Under $10,000",
+     "from": 0,
+     "needs": "No quotes needed",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "From $10,000, under $30,000",
+     "from": 10000,
+     "needs": "Quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "From $30,000, under $50,000",
+     "from": 30000,
+     "needs": "Quotes",
+     "set_by": [
+      "state",
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "From $50,000, under $90,000",
+     "from": 50000,
+     "needs": "Three quotes",
+     "set_by": [
+      "state",
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "From $90,000, up to $100,000",
+     "from": 90000,
+     "needs": "Three quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $100,000",
+     "from": 100000,
+     "needs": "A formal bid",
+     "set_by": [
+      "state",
+      "local"
+     ],
+     "approver": "City council"
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:clt-small",
+     "topic": "amount",
+     "text": "Goods under $10,000 can be bought by any reasonable means.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Goods costing less than $10,000 may be handled by requesting agencies by any reasonable means.",
+     "cite": null,
+     "url": "https://www.charlottenc.gov/Growth-and-Development/Doing-Business/ContractingFAQs",
+     "read": "once"
+    },
+    {
+     "id": "policy:clt-several",
+     "topic": "amount",
+     "text": "From $10,000 to $50,000, the city runs an informal solicitation with several quotes.",
+     "from": 10000,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "$10,000 to under $50,000: informal solicitation with multiple quotes.",
+     "cite": null,
+     "url": "https://www.charlottenc.gov/Growth-and-Development/Doing-Business/ContractingFAQs",
+     "read": "once"
+    },
+    {
+     "id": "policy:clt-three",
+     "topic": "amount",
+     "text": "From $50,000 to $100,000, goods need written quotes from at least three sources.",
+     "from": 50000,
+     "above": false,
+     "quotes": 3,
+     "approver": null,
+     "quote": "Goods costing $50,000 to $100,000 require written quotations from a minimum of three sources.",
+     "cite": null,
+     "url": "https://www.charlottenc.gov/Growth-and-Development/Doing-Business/ContractingFAQs",
+     "read": "once"
+    },
+    {
+     "id": "policy:clt-formal",
+     "topic": "amount",
+     "text": "Over $100,000, Charlotte takes formal sealed bids or proposals.",
+     "from": 100000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "a formal sealed bid process",
+     "cite": null,
+     "url": "https://www.charlottenc.gov/Growth-and-Development/Doing-Business/ContractingFAQs",
+     "read": "once"
+    },
+    {
+     "id": "policy:clt-council",
+     "topic": "approve",
+     "text": "The city council awards contracts over $100,000.",
+     "from": 100000,
+     "above": true,
+     "quotes": null,
+     "approver": "City council",
+     "quote": "Formal contracts (more than $100,000) are officially awarded upon approval by the City Council or County Commissioners.",
+     "cite": null,
+     "url": "https://www.charlottenc.gov/Growth-and-Development/Doing-Business/ContractingFAQs",
+     "read": "once"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 19071",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "BuyBoard National",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the BuyBoard National member list",
+       "url": "https://app.buyboard.com/Reports/CurrentCustomers_National.pdf",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "HGACBuy",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the HGACBuy member list",
+       "url": "https://www.hgacbuy.org",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "Choice Partners",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Choice Partners member table",
+       "url": "https://www.choicepartners.org/view-members/",
+       "as_of": "2026-11-14"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "City of Charlotte Contracting FAQs",
+     "url": "https://www.charlottenc.gov/Growth-and-Development/Doing-Business/ContractingFAQs",
+     "dated": null,
+     "saved_as": null,
+     "read": "once"
+    }
+   ],
+   "waiting": null,
+   "notes": [],
+   "missing": [
+    "The City Procurement Manual the page names.",
+    "Whether the city can use co-ops."
+   ],
+   "law": {
+    "as": "NC municipality",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_sc_york-county",
+   "name": "York County",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "SC",
+    "kind": "county",
+    "county": "York",
+    "metro": "Charlotte",
+    "people": 303001
+   },
+   "local": {
+    "status": "not_found",
+    "read_on": null,
+    "looked_on": "2026-12-25",
+    "found": "The rules are in the county code, on a site closed to automated readers."
+   },
+   "limits": [
+    {
+     "amount": "Any amount",
+     "from": 0,
+     "needs": "Not on file: ask purchasing",
+     "set_by": [],
+     "approver": null
+    }
+   ],
+   "local_rules": [],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 188047",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "HGACBuy",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the HGACBuy member list",
+       "url": "https://www.hgacbuy.org",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Its purchasing page",
+     "url": "https://codelibrary.amlegal.com/codes/yorkcounty/latest/yorkco_sc/0-0-0-28824",
+     "dated": null,
+     "saved_as": null,
+     "read": "not_opened"
+    }
+   ],
+   "waiting": null,
+   "notes": [],
+   "missing": [
+    "York County's purchasing page. The rules are in the county code, on a site closed to automated readers.",
+    "Purchasing policy or manual",
+    "Court or board orders on purchasing",
+    "Who can sign and approve, by amount",
+    "The vote or agreement to use each co-op",
+    "Rules for spending federal grants",
+    "Purchasing card policy"
+   ],
+   "law": {
+    "as": "SC county",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_nc_union-county",
+   "name": "Union County",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "NC",
+    "kind": "county",
+    "county": "Out of State",
+    "metro": "Charlotte",
+    "people": 263386
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-25",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Under $30,000",
+     "from": 0,
+     "needs": "One quote",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "From $30,000, under $90,000",
+     "from": 30000,
+     "needs": "Quotes",
+     "set_by": [
+      "state",
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "$90,000 or more",
+     "from": 90000,
+     "needs": "A formal bid",
+     "set_by": [
+      "state",
+      "local"
+     ],
+     "approver": null
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:unc-one",
+     "topic": "amount",
+     "text": "Goods under $30,000 need one written quote from the chosen vendor.",
+     "from": null,
+     "above": false,
+     "quotes": 1,
+     "approver": null,
+     "quote": "without soliciting multiple quotes or informal bids",
+     "cite": null,
+     "url": "https://www.unioncountync.gov/home/showpublisheddocument/11606/639142734278070000",
+     "read": "once"
+    },
+    {
+     "id": "policy:unc-coop",
+     "topic": "contract",
+     "text": "The county can use another agency's bid contract. The Board of County Commissioners approves it at a regular meeting, after 10 days' public notice.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "at a regular meeting upon 10 days' public notice",
+     "cite": null,
+     "url": "https://www.unioncountync.gov/home/showpublisheddocument/11606/639142734278070000",
+     "read": "once"
+    },
+    {
+     "id": "policy:unc-federal",
+     "topic": "amount",
+     "text": "With federal money, the strictest of the rules applies.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "the most restrictive purchasing requirement applies.",
+     "cite": null,
+     "url": "https://www.unioncountync.gov/home/showpublisheddocument/11606/639142734278070000",
+     "read": "once"
+    },
+    {
+     "id": "policy:unc-informal",
+     "topic": "amount",
+     "text": "Goods from $30,000 to $90,000 go through informal bids. Services from $50,000 to $150,000 need three written quotes or a request for proposals.",
+     "from": 30000,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Greater than or equal to $30,000, but less than $90,000",
+     "cite": null,
+     "url": "https://www.unioncountync.gov/home/showpublisheddocument/11606/639142734278070000",
+     "read": "once"
+    },
+    {
+     "id": "policy:unc-formal",
+     "topic": "amount",
+     "text": "At $90,000 or more, goods need formal bids. Services need a request for proposals at $150,000, and construction needs formal bids at $500,000.",
+     "from": 90000,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "$90,000+",
+     "cite": null,
+     "url": "https://www.unioncountync.gov/home/showpublisheddocument/11606/639142734278070000",
+     "read": "once"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 27270",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "BuyBoard National",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the BuyBoard National member list",
+       "url": "https://app.buyboard.com/Reports/CurrentCustomers_National.pdf",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "HGACBuy",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the HGACBuy member list",
+       "url": "https://www.hgacbuy.org",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Union County Procurement Policy",
+     "url": "https://www.unioncountync.gov/home/showpublisheddocument/11606/639142734278070000",
+     "dated": "December 8, 2025",
+     "saved_as": "research/documents/charlotte/union-county-union-county-procurement-policy.pdf",
+     "read": "once"
+    }
+   ],
+   "waiting": null,
+   "notes": [],
+   "missing": [
+    "The county manager's approval limit. Above it, the Board of County Commissioners approves."
+   ],
+   "law": {
+    "as": "NC county",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_nc_charlotte-mecklenburg-schools",
+   "name": "Charlotte Mecklenburg Schools",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "NC",
+    "kind": "school_district",
+    "county": "Mecklenburg",
+    "metro": "Charlotte",
+    "people": 144116
+   },
+   "local": {
+    "status": "not_found",
+    "read_on": null,
+    "looked_on": "2026-12-25",
+    "found": "The district has a guide for vendors, dated August 2023. The file no longer opens."
+   },
+   "limits": [
+    {
+     "amount": "Under $30,000",
+     "from": 0,
+     "needs": "No state bid",
+     "set_by": [
+      "state"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "From $30,000, under $90,000",
+     "from": 30000,
+     "needs": "Quotes",
+     "set_by": [
+      "state"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "$90,000 or more",
+     "from": 90000,
+     "needs": "A formal bid",
+     "set_by": [
+      "state"
+     ],
+     "approver": null
+    }
+   ],
+   "local_rules": [],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 11742",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "Choice Partners",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Choice Partners member table",
+       "url": "https://www.choicepartners.org/view-members/",
+       "as_of": "2026-11-14"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Its purchasing page",
+     "url": "https://www.cmsk12.org/cms/lib/NC50000755/Centricity/Domain/392/Doing%20Business%20with%20CMS%20-%20A%20Guide%20for%20Vendors%20JRaug23.pdf",
+     "dated": null,
+     "saved_as": null,
+     "read": "not_opened"
+    }
+   ],
+   "waiting": null,
+   "notes": [],
+   "missing": [
+    "Charlotte Mecklenburg Schools's purchasing page. The district has a guide for vendors, dated August 2023. The file no longer opens.",
+    "Board policy on purchasing",
+    "Purchasing policy or manual",
+    "Who can sign and approve, by amount",
+    "The vote or agreement to use each co-op",
+    "Rules for spending federal grants",
+    "Purchasing card policy"
+   ],
+   "law": {
+    "as": "NC school_district",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,625 @@
+{
+ "metro": "San Antonio",
+ "read_date": "2026-12-26",
+ "federal_and_state": [
+  {
+   "layer": "Federal",
+   "covers": "No quotes needed",
+   "rule": "$15,000 or less. An agency may certify its own limit up to $50,000 each year, in writing, if it meets the rule's conditions and state or local law allows it.",
+   "citation": "2 CFR 200.320(a)(1); amount from FAR 2.101, effective October 1, 2025",
+   "link": "https://www.law.cornell.edu/cfr/text/2/200.320"
+  },
+  {
+   "layer": "Federal",
+   "covers": "Quotes",
+   "rule": "Above $15,000 to $350,000: price or rate quotes from an adequate number of qualified sources",
+   "citation": "2 CFR 200.320(a)(2); amount from FAR 2.101",
+   "link": "https://www.federalregister.gov/documents/2025/08/27/2025-16412/"
+  },
+  {
+   "layer": "Federal",
+   "covers": "Formal",
+   "rule": "Above $350,000: public notice and formal competition",
+   "citation": "2 CFR 200.320(b)",
+   "link": "https://www.law.cornell.edu/cfr/text/2/200.320"
+  },
+  {
+   "layer": "Federal",
+   "covers": "Contracts already in place",
+   "rule": "Agencies are encouraged to use intergovernmental and inter-entity agreements, and documented use of them meets the federal competition rules",
+   "citation": "2 CFR 200.318(e)",
+   "link": "https://www.law.cornell.edu/cfr/text/2/200.318"
+  },
+  {
+   "layer": "Federal",
+   "covers": "When it applies",
+   "rule": "Only when the purchase uses federal grant money, including money passed through a state. The agency follows its own written rules and the federal ones, so the stricter line decides.",
+   "citation": "2 CFR 200.318(a)",
+   "link": "https://www.law.cornell.edu/cfr/text/2/200.318"
+  },
+  {
+   "layer": "Texas",
+   "covers": "Cities",
+   "rule": "Competitive bids or proposals for spending above $100,000. From more than $3,000 to under $100,000, contact at least two historically underutilized businesses on a rotating basis. No quotes step under $3,000.",
+   "citation": "Local Gov't Code 252.021(a) and 252.0215, as amended by S.B. 1173, effective September 1, 2025",
+   "link": "https://tcss.legis.texas.gov/resources/LG/htm/LG.252.htm"
+  },
+  {
+   "layer": "Texas",
+   "covers": "Counties",
+   "rule": "Competitive bids or proposals for spending above $100,000. No state quotes step was found below that.",
+   "citation": "Local Gov't Code 262.023(a), limit raised by S.B. 1173, effective September 1, 2025",
+   "link": "https://tcss.legis.texas.gov/resources/LG/htm/LG.262.htm"
+  },
+  {
+   "layer": "Texas",
+   "covers": "School districts",
+   "rule": "A competitive method is required at $100,000 or more in total over 12 months. School buses need competitive bids at $20,000 or more. Local board policy often asks for quotes well below $100,000.",
+   "citation": "Educ. Code 44.031(a) and (l), limit raised by S.B. 1173, effective September 1, 2025",
+   "link": "https://tcss.legis.texas.gov/resources/ED/htm/ED.44.htm"
+  },
+  {
+   "layer": "Texas",
+   "covers": "Junior college districts",
+   "rule": "The school district purchasing law applies, so a competitive method is required at $100,000 or more in total over 12 months. Library goods and services are exempt.",
+   "citation": "Educ. Code 44.031(a) and 44.0311, limit effective September 1, 2025",
+   "link": "https://tcss.legis.texas.gov/resources/ED/htm/ED.44.htm"
+  },
+  {
+   "layer": "Texas",
+   "covers": "Cities, counties and school districts: co-ops",
+   "rule": "A purchase through a co-op or an interlocal contract satisfies state bid law. Each governing body approves the interlocal contract. No architect or engineer services through a co-op. Construction co-op buys above $50,000 need a written certification. Schools must report fees on co-op contracts of $25,000 or more.",
+   "citation": "Local Gov't Code 271.083 and 271.102; Gov't Code 791.011 and 791.025; Educ. Code 44.031(a)(4) and 44.0331",
+   "link": "https://tcss.legis.texas.gov/resources/GV/htm/GV.791.htm"
+  },
+  {
+   "layer": "To check in the state record",
+   "covers": "Texas",
+   "rule": "Many local policies still show the old $50,000 state limit. That is allowed, since a local rule can be stricter, but confirm it is still in force.",
+   "citation": "Checked December 26, 2026",
+   "link": "https://agora.ethoslabs.us/rules/tx"
+  },
+  {
+   "layer": "To check in the state record",
+   "covers": "Texas",
+   "rule": "The page read the new $100,000 limits from the bill analysis. The state's own current text confirms them for cities, counties and school districts.",
+   "citation": "Checked December 26, 2026",
+   "link": "https://agora.ethoslabs.us/rules/tx"
+  },
+  {
+   "layer": "To check in the state record",
+   "covers": "Texas",
+   "rule": "The page says nothing on transit, water, hospital or housing agencies, which have their own Texas bid laws.",
+   "citation": "Checked December 26, 2026",
+   "link": "https://agora.ethoslabs.us/rules/tx"
+  }
+ ],
+ "agencies": [
+  {
+   "metro": "San Antonio",
+   "agency": "City of San Antonio",
+   "type": "city",
+   "county": "Bexar",
+   "completeness": "Partial",
+   "contracts_it_can_use": "Not found",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": null,
+   "no_quote_rule": "Not found",
+   "quote_rule": "Informal bids and requests for qualifications or proposals cover buys of more than 3,000 up to and including 50,000 dollars. The page does not say how many quotes.",
+   "formal_bid_starts_at": 50000,
+   "formal_rule": "Formal bids for goods and non-professional services valued at more than 50,000 dollars.",
+   "elected_or_board_approval_above": 50000,
+   "who_approves": "City Council approves all contracts of more than 50,000 dollars. The Procurement Division can contract above 3,000 up to 50,000 dollars without council.",
+   "exceptions": "Not found",
+   "local_preference": "A Local Preference Program gives local businesses preference in certain circumstances. No percent shown on the page.",
+   "local_document_on_federal_money": "Not found",
+   "state_rule": "Texas cities must take bids or proposals above $100,000, raised from $50,000 on September 1, 2025. From $3,000 to $100,000 they must contact at least two historically underutilized businesses. Contracts from a co-op or another government satisfy state bid law (Local Gov't Code ch. 271, Gov't Code ch. 791).",
+   "which_rule_decides_local_money": "Local rule: its $50,000 formal limit is stricter than the state's $100,000.",
+   "with_federal_grant_money": "Quotes: local start not found; needed above $15,000 at the latest. Formal at about $50,000: stricter than the federal $350,000.",
+   "document_title": "Vendor Handbook: Doing Business with the City (web page)",
+   "document_number": "",
+   "effective_or_revision_date": "no date shown (page footer 2026)",
+   "source_link": "https://www.sa.gov/Directory/Departments/Finance/About/Divisions/Procurement/Resources/Doing-Business",
+   "read_date": "2026-12-26",
+   "pages_cited": "",
+   "not_confirmed": [
+    "no-quote limit",
+    "co-op rules",
+    "federal grant rules"
+   ],
+   "notes": "This is the city's vendor handbook page, not the procurement policy itself. The policy page was found but not opened. The handbook does not say what applies at 3,000 dollars or less.",
+   "document_has_personal_details": false,
+   "exact_quotes": [
+    {
+     "topic": "Formal bid",
+     "section": "Procurement Methods table",
+     "page": "",
+     "text": "valued at more than $50,000",
+     "link": "https://www.sa.gov/Directory/Departments/Finance/About/Divisions/Procurement/Resources/Doing-Business"
+    },
+    {
+     "topic": "Quotes",
+     "section": "Procurement Methods table",
+     "page": "",
+     "text": "more than $3,000 up to and including $50,000",
+     "link": "https://www.sa.gov/Directory/Departments/Finance/About/Divisions/Procurement/Resources/Doing-Business"
+    },
+    {
+     "topic": "Who approves",
+     "section": "Evaluation & Award",
+     "page": "",
+     "text": "All contracts in an amount of more than $50,000 must be approved by the City Council.",
+     "link": "https://www.sa.gov/Directory/Departments/Finance/About/Divisions/Procurement/Resources/Doing-Business"
+    },
+    {
+     "topic": "Local preference",
+     "section": "Evaluation & Award, Preference Programs",
+     "page": "",
+     "text": "grants contracting preference to local businesses in certain circumstances",
+     "link": "https://www.sa.gov/Directory/Departments/Finance/About/Divisions/Procurement/Resources/Doing-Business"
+    }
+   ],
+   "save_by_hand": []
+  },
+  {
+   "metro": "San Antonio",
+   "agency": "City of New Braunfels",
+   "type": "city",
+   "county": "Comal",
+   "completeness": "Complete",
+   "contracts_it_can_use": "May use state cooperative purchasing agreements, interlocal contracts and city contracts. The policy says such buys meet the state bidding rule.",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": 3000,
+   "no_quote_rule": "Departments may buy up to 3,000 dollars directly from a vendor with department head approval.",
+   "quote_rule": "Three or more written quotes on buys of 3,000 dollars or more, up to 50,000. At least two must come from rotating HUB vendors.",
+   "formal_bid_starts_at": 50000,
+   "formal_rule": "Buys of more than 50,000 dollars need advance approval and may need public advertising and sealed bids or proposals.",
+   "elected_or_board_approval_above": 50000,
+   "who_approves": "City Council awards contracts greater than 50,000 dollars. The City Manager can sign budgeted items up to 50,000. The Purchasing Manager approves purchase orders.",
+   "exceptions": "Not found",
+   "local_preference": "Local preference resolution 2009-R61 applies where the contract is less than 100,000 dollars.",
+   "local_document_on_federal_money": "An independent estimate and a cost or price analysis for every buy of 250,000 dollars or more with federal money. A debarment check on federal or state funded buys greater than 50,000.",
+   "state_rule": "Texas cities must take bids or proposals above $100,000, raised from $50,000 on September 1, 2025. From $3,000 to $100,000 they must contact at least two historically underutilized businesses. Contracts from a co-op or another government satisfy state bid law (Local Gov't Code ch. 271, Gov't Code ch. 791).",
+   "which_rule_decides_local_money": "Local rule: its $50,000 formal limit is stricter than the state's $100,000.",
+   "with_federal_grant_money": "Quotes above $3,000: the local rule is stricter than the federal $15,000. Formal at about $50,000: stricter than the federal $350,000.",
+   "document_title": "Purchasing Policy and Procedures",
+   "document_number": "",
+   "effective_or_revision_date": "2024-09",
+   "source_link": "https://newbraunfels.gov/3993/Purchasing-Policy-and-Procedures",
+   "read_date": "2026-12-26",
+   "pages_cited": "8, 9, 21, 7, 24, 16, 17",
+   "not_confirmed": [],
+   "notes": "Cover says Revised September 2024, but the page headers say March 2024. The policy dates from 2024, so check it against the current state bid limit. Comal County was not used. A news headline said it approved a 100,000 dollar framework, not checked.",
+   "document_has_personal_details": false,
+   "exact_quotes": [
+    {
+     "topic": "No-quote limit",
+     "section": "Sec. 3",
+     "page": "8",
+     "text": "purchase goods and/or services up to $3,000 directly from a vendor",
+     "link": "https://newbraunfels.gov/3993/Purchasing-Policy-and-Procedures"
+    },
+    {
+     "topic": "Quotes",
+     "section": "Sec. 4(A)",
+     "page": "8",
+     "text": "Three (3) or more competitive written quotes are required on all purchases of $3,000 or more.",
+     "link": "https://newbraunfels.gov/3993/Purchasing-Policy-and-Procedures"
+    },
+    {
+     "topic": "Formal bid",
+     "section": "Sec. 5(A)(1)",
+     "page": "9",
+     "text": "Purchases of more than $50,000 (LGC 252.021) must be expressly approved in advance",
+     "link": "https://newbraunfels.gov/3993/Purchasing-Policy-and-Procedures"
+    },
+    {
+     "topic": "Who approves",
+     "section": "Sec. 21(A)(1)",
+     "page": "21",
+     "text": "The City Council shall approve and award bids and contracts that require expenditure greater than $50,000.",
+     "link": "https://newbraunfels.gov/3993/Purchasing-Policy-and-Procedures"
+    },
+    {
+     "topic": "Co-ops and other governments' contracts",
+     "section": "Sec. 2(B)(8)",
+     "page": "7",
+     "text": "Purchasing may utilize State Cooperative Purchasing Agreements, Interlocal and City purchasing contracts",
+     "link": "https://newbraunfels.gov/3993/Purchasing-Policy-and-Procedures"
+    },
+    {
+     "topic": "Co-ops and other governments' contracts",
+     "section": "Sec. 24(D)(3)",
+     "page": "24",
+     "text": "satisfies any state law requiring the local government to seek competitive bids",
+     "link": "https://newbraunfels.gov/3993/Purchasing-Policy-and-Procedures"
+    },
+    {
+     "topic": "Federal money",
+     "section": "Sec. 14(D)",
+     "page": "16",
+     "text": "Federal regulations require the following for every procurement action equal to or above $250,000:",
+     "link": "https://newbraunfels.gov/3993/Purchasing-Policy-and-Procedures"
+    },
+    {
+     "topic": "Local preference",
+     "section": "Sec. 16",
+     "page": "17",
+     "text": "total amount of the contract is less than $100,000",
+     "link": "https://newbraunfels.gov/3993/Purchasing-Policy-and-Procedures"
+    }
+   ],
+   "save_by_hand": []
+  },
+  {
+   "metro": "San Antonio",
+   "agency": "Bexar County",
+   "type": "county",
+   "county": "Bexar",
+   "completeness": "Complete",
+   "contracts_it_can_use": "A co-op may be used in place of formal bidding with at least three quotes from its approved vendors, one of them a small, local or veteran-owned business where available.",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": null,
+   "no_quote_rule": "No amount is free of quotes. Up to $10,000, one quote is enough. Card buys under $2,000 should consider two.",
+   "quote_rule": "$10,000.01 to $49,999.99: two quotes. $50,000 to $99,999.99: three quotes.",
+   "formal_bid_starts_at": 100000,
+   "formal_rule": "Formal procurement at $100,000 and above.",
+   "elected_or_board_approval_above": 100000,
+   "who_approves": "Commissioners Court awards purchases that meet or exceed $100,000 in total, on the Purchasing Agent's recommendation.",
+   "exceptions": "Not found",
+   "local_preference": "For personal property, a Bexar County bidder within 3 percent of the lowest outside bid may be chosen, if Commissioners Court finds in writing that it is the best mix of price and economic benefit.",
+   "local_document_on_federal_money": "Federally funded buys must follow 2 CFR Part 200, with a SAM.gov check before award. No separate dollar limits.",
+   "state_rule": "Texas counties must take bids or proposals above $100,000, raised from $50,000 on September 1, 2025. The state sets no quotes step. Contracts from a co-op or another government satisfy state bid law (Local Gov't Code ch. 271, Gov't Code ch. 791).",
+   "which_rule_decides_local_money": "State and local rules match: formal at about $100,000. Below that, the local quote and approval rules decide.",
+   "with_federal_grant_money": "Quotes: local start not found; needed above $15,000 at the latest. Formal at about $100,000: stricter than the federal $350,000.",
+   "document_title": "Administrative Policy No. 8.1, Procurement of Goods/Commodities, Equipment, Information Technology, Professional and Personal Services, Maintenance and Construction",
+   "document_number": "8.1",
+   "effective_or_revision_date": "2026-08-04",
+   "source_link": "https://www.bexar.org/DocumentCenter/View/13194/Bexar-County-Administrative-Policy-81-Purchase-of-Goods-and-Services-and-Procurement-of-Professional",
+   "read_date": "2026-12-26",
+   "pages_cited": "6, 5",
+   "not_confirmed": [],
+   "notes": "An August 2023 county slide deck gave $50,000 as the formal line. The August 2026 policy is newer and is used here.",
+   "document_has_personal_details": false,
+   "exact_quotes": [
+    {
+     "topic": "Formal bid",
+     "section": "3, item 25(e)",
+     "page": "6",
+     "text": "$100,000 and above: Tier 4, Formal Procurement Requirement",
+     "link": "https://www.bexar.org/DocumentCenter/View/13194/Bexar-County-Administrative-Policy-81-Purchase-of-Goods-and-Services-and-Procurement-of-Professional"
+    },
+    {
+     "topic": "No-quote limit",
+     "section": "3, item 25",
+     "page": "6",
+     "text": "Spot purchase $0 - $10,000: Tier 1, Informal Procurement. Requisitions require one quote",
+     "link": "https://www.bexar.org/DocumentCenter/View/13194/Bexar-County-Administrative-Policy-81-Purchase-of-Goods-and-Services-and-Procurement-of-Professional"
+    },
+    {
+     "topic": "Who approves",
+     "section": "3, item 8",
+     "page": "5",
+     "text": "meeting or exceeding $100,000 in the aggregate",
+     "link": "https://www.bexar.org/DocumentCenter/View/13194/Bexar-County-Administrative-Policy-81-Purchase-of-Goods-and-Services-and-Procurement-of-Professional"
+    }
+   ],
+   "save_by_hand": []
+  },
+  {
+   "metro": "San Antonio",
+   "agency": "Northside Independent School District",
+   "type": "school district",
+   "county": "Bexar",
+   "completeness": "Rules not found",
+   "contracts_it_can_use": "Not found",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": null,
+   "no_quote_rule": "Not found",
+   "quote_rule": "Not found",
+   "formal_bid_starts_at": null,
+   "formal_rule": "Not found",
+   "elected_or_board_approval_above": null,
+   "who_approves": "Not found",
+   "exceptions": "Not found",
+   "local_preference": "Not found",
+   "local_document_on_federal_money": "Not found",
+   "state_rule": "Texas school districts must use a competitive method at $100,000 or more in total over 12 months, raised from $50,000 on September 1, 2025. The state sets no quotes step, but board policy often does. Contracts from a co-op or another government satisfy state bid law (Local Gov't Code ch. 271, Gov't Code ch. 791).",
+   "which_rule_decides_local_money": "Not settled: the local formal limit was not found. State law sets the line at $100,000, and the agency may be stricter.",
+   "with_federal_grant_money": "Can't be worked out until the local limits are found. Federal lines: quotes above $15,000, formal above $350,000.",
+   "document_title": "EDGAR Manual: Policies and Procedures for the Fiscal Administration of Federal Education Awards",
+   "document_number": "",
+   "effective_or_revision_date": "2025-07-01",
+   "source_link": "https://www.nisd.net/sites/default/files/attachments/file/2025/nisd-edgar-manual-20250701.pdf",
+   "read_date": "2026-12-26",
+   "pages_cited": "",
+   "not_confirmed": [
+    "no-quote limit",
+    "quote rules",
+    "formal bid limit",
+    "who approves",
+    "co-op rules"
+   ],
+   "notes": "The manual has a Procurement section in its table of contents, but the reader cut the file off around page 42, before it. Open the PDF by hand to read the limits. The manual covers federal grant money.",
+   "document_has_personal_details": false,
+   "exact_quotes": [],
+   "save_by_hand": []
+  },
+  {
+   "metro": "San Antonio",
+   "agency": "VIA Metropolitan Transit",
+   "type": "transit",
+   "county": "Bexar",
+   "completeness": "Rules not found",
+   "contracts_it_can_use": "Not found",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": null,
+   "no_quote_rule": "Not found",
+   "quote_rule": "Not found",
+   "formal_bid_starts_at": null,
+   "formal_rule": "Not found",
+   "elected_or_board_approval_above": null,
+   "who_approves": "Not found",
+   "exceptions": "Not found",
+   "local_preference": "Not found",
+   "local_document_on_federal_money": "Not found",
+   "state_rule": "Texas state law for this kind of agency was not checked. The page covers cities, counties and school districts. Transit, water, hospital and housing agencies have bid laws of their own. The interlocal law (Gov't Code ch. 791) covers local governments in general.",
+   "which_rule_decides_local_money": "Not settled: the local formal limit was not found, and it is the rule that decides.",
+   "with_federal_grant_money": "Can't be worked out until the local limits are found. Federal lines: quotes above $15,000, formal above $350,000.",
+   "document_title": "",
+   "document_number": "",
+   "effective_or_revision_date": "",
+   "source_link": "",
+   "read_date": "2026-12-26",
+   "pages_cited": "",
+   "not_confirmed": [
+    "no-quote limit",
+    "quote rules",
+    "formal bid limit",
+    "who approves",
+    "co-op rules"
+   ],
+   "notes": "One search showed no VIA purchasing document at all, only state and federal transit guides. No second try was made because of the call limit.",
+   "document_has_personal_details": false,
+   "exact_quotes": [],
+   "save_by_hand": []
+  }
+ ],
+ "coop_memberships": [],
+ "documents": [
+  {
+   "agency": "City of San Antonio",
+   "document": "Vendor Handbook: Doing Business with the City (web page)",
+   "date": "no date shown (page footer 2026)",
+   "link": "https://www.sa.gov/Directory/Departments/Finance/About/Divisions/Procurement/Resources/Doing-Business",
+   "kind": "Web page",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of San Antonio",
+   "document": "Procurement policy page",
+   "date": "",
+   "link": "https://www.sa.gov/Directory/Departments/Finance/About/Divisions/Procurement/About/Policy",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Found by search, not read. The site limits automated reading in places",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of San Antonio",
+   "document": "Procurement Division page",
+   "date": "",
+   "link": "https://www.sa.gov/Directory/Departments/Finance/About/Divisions/Procurement",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Found by search, not read. The site limits automated reading in places",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of San Antonio",
+   "document": "Annual procurement guide",
+   "date": "",
+   "link": "https://www.sa.gov/files/assets/main/v/2/finance/documents/procurement/annual-procurement-guide.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Save by hand. Found by search, not read. The site limits automated reading in places",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of San Antonio",
+   "document": "Subrecipient procurement guide, rev 7",
+   "date": "",
+   "link": "https://www.sa.gov/files/assets/main/v/1/nhsd/documents/cosa-subrecipient-procurement-guide-rev-7.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Save by hand. Found by search, not read. The site limits automated reading in places",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of San Antonio",
+   "document": "Subgrantee procurement guide",
+   "date": "",
+   "link": "https://www.sa.gov/files/assets/main/v/1/nhsd/documents/subgrantee-procurement-guide.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Save by hand. Found by search, not read. The site limits automated reading in places",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of San Antonio",
+   "document": "SBEDA ordinance memo",
+   "date": "",
+   "link": "https://www.sa.gov/files/assets/main/v/1/edd/documents/sbeda-ordinance-memo.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Save by hand. Found by search, not read. The site limits automated reading in places",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of New Braunfels",
+   "document": "Purchasing Policy and Procedures",
+   "date": "2024-09",
+   "link": "https://newbraunfels.gov/3993/Purchasing-Policy-and-Procedures",
+   "kind": "Web page",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of New Braunfels",
+   "document": "Purchasing page",
+   "date": "",
+   "link": "https://newbraunfels.gov/531/Purchasing",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of New Braunfels",
+   "document": "Purchasing questions and answers",
+   "date": "",
+   "link": "https://newbraunfels.gov/2696/Questions-and-Answers",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of New Braunfels",
+   "document": "Purchasing Standard Terms and Conditions",
+   "date": "2024-01-11",
+   "link": "https://www.newbraunfels.gov/DocumentCenter/View/32967/CONB-Purchasing-Standard-Terms-and-Conditions1-11-24",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of New Braunfels",
+   "document": "P-Card Quick Reference Guide",
+   "date": "",
+   "link": "https://newbraunfels.gov/DocumentCenter/View/41800/P-Card-Quick-Reference-Guide",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of New Braunfels",
+   "document": "Contracts and Procurement Transparency",
+   "date": "",
+   "link": "https://newbraunfels.gov/3812/Contracts-and-Procurement-Transparency-S",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Bexar County",
+   "document": "Administrative Policy No. 8.1, Procurement of Goods/Commodities, Equipment, Information Technology, Professional and Personal Services, Maintenance and Construction",
+   "date": "2026-08-04",
+   "link": "https://www.bexar.org/DocumentCenter/View/13194/Bexar-County-Administrative-Policy-81-Purchase-of-Goods-and-Services-and-Procurement-of-Professional",
+   "kind": "PDF",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Bexar County",
+   "document": "Bexar County SLOVBE Policy 80",
+   "date": "",
+   "link": "https://www.bexar.org/DocumentCenter/View/13174/Bexar-County-SLOVBE-Policy-80",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Bexar County",
+   "document": "SBE SLOVBE Presentation",
+   "date": "",
+   "link": "https://www.bexar.org/DocumentCenter/View/54938/44-SBE-SLOVBE-Presentation",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Bexar County",
+   "document": "SLOVBE Program Policy and Procedures page",
+   "date": "",
+   "link": "https://www.bexar.org/4167/SLOVBE-Program-Policy-and-Procedures",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Bexar County",
+   "document": "SMWBE Policy PDF page",
+   "date": "",
+   "link": "https://www.bexar.org/585/SMWBE-Policy-PDF",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Bexar County",
+   "document": "Purchasing FAQ 470",
+   "date": "",
+   "link": "https://www.bexar.org/FAQ.aspx?QID=470",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Bexar County",
+   "document": "Purchasing FAQ 478",
+   "date": "",
+   "link": "https://www.bexar.org/FAQ.aspx?QID=478",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Bexar County",
+   "document": "Bexar County Administrative Policy (Purchasing Policy PDF)",
+   "date": "",
+   "link": "https://www.bexar.org/588/Purchasing-Policy-PDF",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Bexar County",
+   "document": "Bexar County Purchasing Manual",
+   "date": "2019-01",
+   "link": "https://www.bexar.org/DocumentCenter/View/14204/Purchasing-Manual-2019",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Bexar County",
+   "document": "Procurement Overview",
+   "date": "2023-08-28 (from link)",
+   "link": "https://www.bexar.org/DocumentCenter/View/38958/Procurement-Overview-FCC-082823",
+   "kind": "PDF",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Northside Independent School District",
+   "document": "EDGAR Manual: Policies and Procedures for the Fiscal Administration of Federal Education Awards",
+   "date": "2025-07-01",
+   "link": "https://www.nisd.net/sites/default/files/attachments/file/2025/nisd-edgar-manual-20250701.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Northside Independent School District",
+   "document": "EDGAR Manual (older)",
+   "date": "2021-07-01",
+   "link": "https://www.nisd.net/sites/default/files/documents/nisd-edgar-manual-20210701.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Northside Independent School District",
+   "document": "Purchasing department page",
+   "date": "",
+   "link": "https://www.nisd.net/district/purchasing",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  }
+ ]
+}

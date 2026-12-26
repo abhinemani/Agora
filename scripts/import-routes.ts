@@ -12,6 +12,7 @@
 import { execFileSync } from "node:child_process";
 import { existsSync, readdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
+import { PATHS } from "../lib/buy-routes";
 import { LOCAL_POLICIES } from "../lib/local-rules";
 import { mergeRoutes, type Note, type Removals } from "../lib/route-merge";
 import { allStateRules } from "../lib/state-rules";
@@ -83,10 +84,14 @@ const pdfText = (file: string) => {
   return /^\s*Sec\.A\d/m.test(text) ? text.replace(/(?<=[.);:])A{1,2}(?=\S)/g, " ").replace(/ (?=’)/g, "") : text;
 };
 const texts = new Map<string, string | null>();
+/** The words of a marked-up page, without its tags. */
+const unmarked = (text: string, gap: string) => text.replace(/<(style|script)[\s\S]*?<\/\1>/g, " ").replace(/<[^>]*>/g, gap).replace(/&nbsp;|&#160;/g, " ").replace(/&(rsquo|#8217);/g, "’").replace(/&(ndash|#8211);/g, "–").replace(/&quot;/g, '"').replace(/&amp;/g, "&");
 /** A text copy can carry the hidden hyphens its PDF broke lines with, and a page of the federal code comes with its tags. */
 const plainText = (file: string) => {
+  if (file.endsWith(".docx")) return unmarked(execFileSync("unzip", ["-p", file, "word/document.xml"], { encoding: "utf8", maxBuffer: 1 << 26 }).replace(/<\/w:p>/g, " ").replace(/<w:instrText[\s\S]*?<\/w:instrText>/g, ""), "");
   const text = readFileSync(file, "utf8").replace(/\x02|\u00ad/g, "");
-  return /\.(xml|html?)$/.test(file) ? text.replace(/<[^>]*>/g, " ") : text;
+  if (/\.html?$/.test(file)) return unmarked(text, " ");
+  return file.endsWith(".xml") ? text.replace(/<[^>]*>/g, " ") : text;
 };
 const textOf = (file: string) => {
   if (!texts.has(file)) {
@@ -128,6 +133,7 @@ for (const f of readdirSync(folder).filter((x) => x.endsWith(".json") && x !== "
     const { use, ...edit } = REVIEW.edit[raw.id] ?? {};
     const r = { ...raw, ...edit };
     if (seen.has(r.id)) bad.push(`${r.id}: used twice`);
+    if (!PATHS.some((p) => p.path === r.path)) bad.push(`${r.id}: no such path, ${r.path}`);
     seen.add(r.id);
     const at = r.gov.match(/^(.+?)(?: (cities|counties|schools|water districts|special districts|state agencies|colleges))?$/)!;
     const wide = STATES[at[1]] ? at : null;

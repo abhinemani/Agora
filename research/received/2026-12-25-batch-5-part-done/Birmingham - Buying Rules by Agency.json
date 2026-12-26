@@ -1,0 +1,445 @@
+{
+ "metro": "Birmingham",
+ "read_date": "2026-12-26",
+ "federal_and_state": [
+  {
+   "layer": "Federal",
+   "covers": "No quotes needed",
+   "rule": "$15,000 or less. An agency may certify its own limit up to $50,000 each year, in writing, if it meets the rule's conditions and state or local law allows it.",
+   "citation": "2 CFR 200.320(a)(1); amount from FAR 2.101, effective October 1, 2025",
+   "link": "https://www.law.cornell.edu/cfr/text/2/200.320"
+  },
+  {
+   "layer": "Federal",
+   "covers": "Quotes",
+   "rule": "Above $15,000 to $350,000: price or rate quotes from an adequate number of qualified sources",
+   "citation": "2 CFR 200.320(a)(2); amount from FAR 2.101",
+   "link": "https://www.federalregister.gov/documents/2025/08/27/2025-16412/"
+  },
+  {
+   "layer": "Federal",
+   "covers": "Formal",
+   "rule": "Above $350,000: public notice and formal competition",
+   "citation": "2 CFR 200.320(b)",
+   "link": "https://www.law.cornell.edu/cfr/text/2/200.320"
+  },
+  {
+   "layer": "Federal",
+   "covers": "Contracts already in place",
+   "rule": "Agencies are encouraged to use intergovernmental and inter-entity agreements, and documented use of them meets the federal competition rules",
+   "citation": "2 CFR 200.318(e)",
+   "link": "https://www.law.cornell.edu/cfr/text/2/200.318"
+  },
+  {
+   "layer": "Federal",
+   "covers": "When it applies",
+   "rule": "Only when the purchase uses federal grant money, including money passed through a state. The agency follows its own written rules and the federal ones, so the stricter line decides.",
+   "citation": "2 CFR 200.318(a)",
+   "link": "https://www.law.cornell.edu/cfr/text/2/200.318"
+  },
+  {
+   "layer": "Alabama",
+   "covers": "Cities, counties and their utility boards",
+   "rule": "Sealed bids are required at $30,000 or more. Below that, buy on the open market.",
+   "citation": "Ala. Code 41-16-50 and 41-16-54; Act 2023-135; state handbook, February 2025",
+   "link": "https://alaleg.gov/files/pdf/eopa/publications/county-local-bid.pdf"
+  },
+  {
+   "layer": "Alabama",
+   "covers": "School boards",
+   "rule": "Sealed bids are required at $40,000 or more.",
+   "citation": "Ala. Code 16-13B-1; state handbook, February 2025",
+   "link": "https://alaleg.gov/files/pdf/eopa/publications/county-local-bid.pdf"
+  },
+  {
+   "layer": "Alabama",
+   "covers": "Water, sewer, gas and electric systems",
+   "rule": "Routine operating supplies are exempt if the system used no tax money or government appropriations this fiscal year.",
+   "citation": "Ala. Code 41-16-51(b)(7); state handbook, February 2025",
+   "link": "https://alaleg.gov/files/pdf/eopa/publications/county-local-bid.pdf"
+  },
+  {
+   "layer": "Alabama",
+   "covers": "Public hospitals and nursing homes",
+   "rule": "Purchases for hospitals and nursing homes run by government boards are exempt.",
+   "citation": "Ala. Code 41-16-51(b)(5); state handbook, February 2025",
+   "link": "https://alaleg.gov/files/pdf/eopa/publications/county-local-bid.pdf"
+  },
+  {
+   "layer": "Alabama",
+   "covers": "Cities, counties and schools",
+   "rule": "National cooperative contracts may be used if the Examiners of Public Accounts approved the bid process. State and GSA contracts may be used at no more than their price.",
+   "citation": "Ala. Code 41-16-51(a)(16) to (18) and 16-13B-2; read December 26, 2026",
+   "link": "https://agora.ethoslabs.us/rules/al"
+  },
+  {
+   "layer": "Alabama",
+   "covers": "Cities and counties",
+   "rule": "Public works up to $100,000 need no sealed bid.",
+   "citation": "Ala. Code 39-2-2; read December 25, 2026",
+   "link": "https://agora.ethoslabs.us/rules/al"
+  },
+  {
+   "layer": "Alabama",
+   "covers": "To check in the state record",
+   "rule": "The $30,000 limit may rise with inflation from October 1, 2027, and the school limit may be indexed then too.",
+   "citation": "Read December 26, 2026",
+   "link": "https://agora.ethoslabs.us/rules/al"
+  },
+  {
+   "layer": "Alabama",
+   "covers": "To check in the state record",
+   "rule": "The rules page does not confirm that state law asks for no quotes below the bid limit.",
+   "citation": "Read December 26, 2026",
+   "link": "https://agora.ethoslabs.us/rules/al"
+  }
+ ],
+ "agencies": [
+  {
+   "metro": "Birmingham",
+   "agency": "City of Birmingham",
+   "type": "city",
+   "county": "Jefferson",
+   "completeness": "Rules not found",
+   "contracts_it_can_use": "Not found",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": null,
+   "no_quote_rule": "Not found",
+   "quote_rule": "Not found",
+   "formal_bid_starts_at": null,
+   "formal_rule": "Not found",
+   "elected_or_board_approval_above": null,
+   "who_approves": "Not found",
+   "exceptions": "Not found",
+   "local_preference": "Not found",
+   "local_document_on_federal_money": "Not found",
+   "state_rule": "Sealed bids are required at $30,000 or more. State law asks for no quotes below that. State contracts may be used. National co-op contracts may be used only if the state Examiners of Public Accounts approved the bid process (41-16-51).",
+   "which_rule_decides_local_money": "Not settled: the local formal limit was not found. State law sets the line at $30,000, and the agency may be stricter.",
+   "with_federal_grant_money": "Can't be worked out until the local limits are found. Federal lines: quotes above $15,000, formal above $350,000.",
+   "document_title": "Bidding opportunities page, not read",
+   "document_number": "",
+   "effective_or_revision_date": "",
+   "source_link": "https://www.birminghamal.gov/work/bidding-opportunities/",
+   "read_date": "2026-12-26",
+   "pages_cited": "",
+   "not_confirmed": [
+    "no-quote limit",
+    "quote rules",
+    "formal bid limit",
+    "who approves",
+    "co-op rules"
+   ],
+   "notes": "No limit read. The city's site bars Claude, and two searches found no purchasing policy or manual.",
+   "document_has_personal_details": false,
+   "exact_quotes": [],
+   "save_by_hand": [
+    {
+     "link": "https://www.birminghamal.gov/work/bidding-opportunities/",
+     "reason": "Site's robots.txt bars Claude; open it in your own browser"
+    },
+    {
+     "link": "https://www.birminghamal.gov/wp-content/uploads/2014/08/Updated-Vendor-Registration-Forms-pdf.pdf",
+     "reason": "Site's robots.txt bars Claude; open it in your own browser"
+    },
+    {
+     "link": "https://www.birminghamal.gov/wp-content/uploads/2014/08/Vendor-Application-in-Buyer-Folder-PDF.pdf",
+     "reason": "Site's robots.txt bars Claude; open it in your own browser"
+    }
+   ]
+  },
+  {
+   "metro": "Birmingham",
+   "agency": "Jefferson County AL",
+   "type": "county",
+   "county": "Jefferson",
+   "completeness": "Rules not found",
+   "contracts_it_can_use": "Not found",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": null,
+   "no_quote_rule": "Not found",
+   "quote_rule": "Not found",
+   "formal_bid_starts_at": null,
+   "formal_rule": "Not found",
+   "elected_or_board_approval_above": null,
+   "who_approves": "Not found",
+   "exceptions": "Not found",
+   "local_preference": "Not found",
+   "local_document_on_federal_money": "Not found",
+   "state_rule": "Sealed bids are required at $30,000 or more. State law asks for no quotes below that. State contracts may be used. National co-op contracts may be used only if the state Examiners of Public Accounts approved the bid process (41-16-51).",
+   "which_rule_decides_local_money": "Not settled: the local formal limit was not found. State law sets the line at $30,000, and the agency may be stricter.",
+   "with_federal_grant_money": "Can't be worked out until the local limits are found. Federal lines: quotes above $15,000, formal above $350,000.",
+   "document_title": "Purchasing Process Narrative FY25, not read",
+   "document_number": "",
+   "effective_or_revision_date": "FY25",
+   "source_link": "https://paca.jccal.org/Sites/PACA/Documents/Main/Purchasing%20Process%20Narrative%20FY25.pdf",
+   "read_date": "2026-12-26",
+   "pages_cited": "",
+   "not_confirmed": [
+    "no-quote limit",
+    "quote rules",
+    "formal bid limit",
+    "who approves",
+    "co-op rules"
+   ],
+   "notes": "No limit read. The site holding the FY25 purchasing narrative bars Claude. Older county files on a sister address were not opened because the hourly page-reading limit was hit.",
+   "document_has_personal_details": false,
+   "exact_quotes": [],
+   "save_by_hand": [
+    {
+     "link": "https://paca.jccal.org/Sites/PACA/Documents/Main/Purchasing%20Process%20Narrative%20FY25.pdf",
+     "reason": "Site's robots.txt bars Claude; open it in your own browser"
+    }
+   ]
+  },
+  {
+   "metro": "Birmingham",
+   "agency": "Shelby County AL",
+   "type": "county",
+   "county": "Shelby",
+   "completeness": "Partial",
+   "contracts_it_can_use": "Encourages state and local intergovernmental or inter-entity agreements where appropriate.",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": 10000,
+   "no_quote_rule": "Up to $10,000: no quotes needed if the price is reasonable.",
+   "quote_rule": "$10,000 to under $30,000: quotes from at least three vendors whenever possible.",
+   "formal_bid_starts_at": 30000,
+   "formal_rule": "Over $30,000: sealed bids.",
+   "elected_or_board_approval_above": null,
+   "who_approves": "Not found",
+   "exceptions": "Not found",
+   "local_preference": "Bars state, local or tribal preferences, except where a federal law requires or encourages them.",
+   "local_document_on_federal_money": "This whole policy covers buys with federal awards. It refers to the federal simplified acquisition threshold without a dollar figure.",
+   "state_rule": "Sealed bids are required at $30,000 or more. State law asks for no quotes below that. State contracts may be used. National co-op contracts may be used only if the state Examiners of Public Accounts approved the bid process (41-16-51).",
+   "which_rule_decides_local_money": "State and local rules match: formal at about $30,000. Below that, the local quote and approval rules decide.",
+   "with_federal_grant_money": "Quotes above $10,000: the local rule is stricter than the federal $15,000. Formal at about $30,000: stricter than the federal $350,000.",
+   "document_title": "Policies & Procedures Applicable to Federal Awards",
+   "document_number": "",
+   "effective_or_revision_date": "2024-11-13",
+   "source_link": "https://shelbyal.com/1257/Policies-Procedures-Applicable-to-Federa",
+   "read_date": "2026-12-26",
+   "pages_cited": "",
+   "not_confirmed": [
+    "who approves",
+    "Shelby County Purchasing Procedures (general rules)"
+   ],
+   "notes": "These limits are from the county's policy for federal awards. The county's general document, Shelby County Purchasing Procedures, is named in Section VI but not linked and was not found.",
+   "document_has_personal_details": false,
+   "exact_quotes": [
+    {
+     "topic": "No-quote limit",
+     "section": "V.D.1",
+     "page": "",
+     "text": "Procurement of materials, supplies, or services, the aggregate dollar amount of which does not exceed $10,000.00.",
+     "link": "https://shelbyal.com/1257/Policies-Procedures-Applicable-to-Federa"
+    },
+    {
+     "topic": "Quotes",
+     "section": "V.D.2",
+     "page": "",
+     "text": "price or rate quotations will be obtained, whenever possible, from not less than three (3) vendors",
+     "link": "https://shelbyal.com/1257/Policies-Procedures-Applicable-to-Federa"
+    },
+    {
+     "topic": "Formal bid",
+     "section": "V.D.3",
+     "page": "",
+     "text": "aggregate cost which is more than $30,000.",
+     "link": "https://shelbyal.com/1257/Policies-Procedures-Applicable-to-Federa"
+    },
+    {
+     "topic": "Co-ops and other governments' contracts",
+     "section": "V.B.4",
+     "page": "",
+     "text": "Entry into state and local intergovernmental agreements or inter-entity agreements, where appropriate.",
+     "link": "https://shelbyal.com/1257/Policies-Procedures-Applicable-to-Federa"
+    },
+    {
+     "topic": "Local preference",
+     "section": "V.C.2",
+     "page": "",
+     "text": "prohibits the use of statutorily or administratively imposed state, local, or tribal geographical preferences",
+     "link": "https://shelbyal.com/1257/Policies-Procedures-Applicable-to-Federa"
+    }
+   ],
+   "save_by_hand": []
+  },
+  {
+   "metro": "Birmingham",
+   "agency": "Birmingham-Jefferson County Transit Authority",
+   "type": "transit",
+   "county": "Jefferson",
+   "completeness": "Complete",
+   "contracts_it_can_use": "State contracts and piggybacks are allowed and are treated the same as an RFP or bid. The manual says MiDeal contracts may be considered for revenue vehicles only.",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": 9999,
+   "no_quote_rule": "Purchases of $9,999 and under need no quotes if the price is fair and reasonable.",
+   "quote_rule": "$10,000 to $250,000: small purchase, done by a direct Request for Quote and not advertised.",
+   "formal_bid_starts_at": 250000,
+   "formal_rule": "$250,000 and up: competitive bid or proposals.",
+   "elected_or_board_approval_above": 50000,
+   "who_approves": "The Executive Director approves small purchases first. The Board approves purchases over $50,000 before any quote is accepted, and all purchases of $250,000 or more.",
+   "exceptions": "Not found",
+   "local_preference": "Local and in-state preferences are barred on contracts paid with federal transit money. Micro-purchases should be spread among qualified local suppliers.",
+   "local_document_on_federal_money": "Independent cost estimate at $250,000 and above. Buy America on federally funded buys over $150,000 with steel, iron or manufactured goods. Davis-Bacon on construction over $2,000.",
+   "state_rule": "The Alabama rules page does not cover this kind of agency, so its state bid limit was not checked.",
+   "which_rule_decides_local_money": "Local rule: formal at about $250,000. The Alabama limit for this kind of agency was not checked.",
+   "with_federal_grant_money": "Quotes above $9,999: the local rule is stricter than the federal $15,000. Formal at about $250,000: stricter than the federal $350,000.",
+   "document_title": "MAX Purchasing Policy & Manual, Rev 17",
+   "document_number": "Rev 17",
+   "effective_or_revision_date": "2025-11-24",
+   "source_link": "https://catchamax.org/wp-content/uploads/2025/11/Procurement-Policy-Rev-17.pdf",
+   "read_date": "2026-12-26",
+   "pages_cited": "13, 14, 15, 6",
+   "not_confirmed": [],
+   "notes": "The last part of the manual was not read.",
+   "document_has_personal_details": false,
+   "exact_quotes": [
+    {
+     "topic": "No-quote limit",
+     "section": "",
+     "page": "13",
+     "text": "may be made without obtaining competitive quotations",
+     "link": "https://catchamax.org/wp-content/uploads/2025/11/Procurement-Policy-Rev-17.pdf"
+    },
+    {
+     "topic": "Quotes",
+     "section": "",
+     "page": "14",
+     "text": "Small purchases are not advertised and are a direct solicitation through a Request for Quote (RFQ).",
+     "link": "https://catchamax.org/wp-content/uploads/2025/11/Procurement-Policy-Rev-17.pdf"
+    },
+    {
+     "topic": "Formal bid",
+     "section": "",
+     "page": "15",
+     "text": "Purchases of $250,000 or more must be approved by the MAX Board prior to acceptance.",
+     "link": "https://catchamax.org/wp-content/uploads/2025/11/Procurement-Policy-Rev-17.pdf"
+    },
+    {
+     "topic": "Who approves",
+     "section": "",
+     "page": "14",
+     "text": "Purchases with an estimated cost over $50,000 will require board approval prior to accepting any quotes received.",
+     "link": "https://catchamax.org/wp-content/uploads/2025/11/Procurement-Policy-Rev-17.pdf"
+    },
+    {
+     "topic": "Co-ops and other governments' contracts",
+     "section": "",
+     "page": "15",
+     "text": "these shall treated the same as an RFP",
+     "link": "https://catchamax.org/wp-content/uploads/2025/11/Procurement-Policy-Rev-17.pdf"
+    },
+    {
+     "topic": "Local preference",
+     "section": "",
+     "page": "6",
+     "text": "The use of statutorily or administratively imposed local or in-state geographical preferences",
+     "link": "https://catchamax.org/wp-content/uploads/2025/11/Procurement-Policy-Rev-17.pdf"
+    }
+   ],
+   "save_by_hand": []
+  }
+ ],
+ "coop_memberships": [],
+ "documents": [
+  {
+   "agency": "City of Birmingham",
+   "document": "Bidding opportunities page, not read",
+   "date": "",
+   "link": "https://www.birminghamal.gov/work/bidding-opportunities/",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Site's robots.txt bars Claude; open it in your own browser",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Birmingham",
+   "document": "Vendor registration forms",
+   "date": "",
+   "link": "https://www.birminghamal.gov/wp-content/uploads/2014/08/Updated-Vendor-Registration-Forms-pdf.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Save by hand. Site's robots.txt bars Claude; open it in your own browser",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Birmingham",
+   "document": "Vendor application",
+   "date": "",
+   "link": "https://www.birminghamal.gov/wp-content/uploads/2014/08/Vendor-Application-in-Buyer-Folder-PDF.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Save by hand. Site's robots.txt bars Claude; open it in your own browser",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Jefferson County AL",
+   "document": "Purchasing Process Narrative FY25, not read",
+   "date": "FY25",
+   "link": "https://paca.jccal.org/Sites/PACA/Documents/Main/Purchasing%20Process%20Narrative%20FY25.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Save by hand. Site's robots.txt bars Claude; open it in your own browser",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Jefferson County AL",
+   "document": "County file 93-2 (title not seen)",
+   "date": "",
+   "link": "https://lawlib.jccal.org/Sites/Jefferson_County/AppData/DocLib/Main/93-2-80-82.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Save by hand. Found by search, not read. The site's reader rules were not checked",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Jefferson County AL",
+   "document": "County file 07-5, amended (title not seen)",
+   "date": "2010-12-14",
+   "link": "https://lawlib.jccal.org/Sites/Jefferson_County/AppData/DocLib/Main/07-5Amended12-14-10.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Save by hand. Found by search, not read. The site's reader rules were not checked",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Shelby County AL",
+   "document": "Policies & Procedures Applicable to Federal Awards",
+   "date": "2024-11-13",
+   "link": "https://shelbyal.com/1257/Policies-Procedures-Applicable-to-Federa",
+   "kind": "Web page",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Birmingham-Jefferson County Transit Authority",
+   "document": "MAX Purchasing Policy & Manual, Rev 17",
+   "date": "2025-11-24",
+   "link": "https://catchamax.org/wp-content/uploads/2025/11/Procurement-Policy-Rev-17.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Birmingham-Jefferson County Transit Authority",
+   "document": "Procurement Policy 14",
+   "date": "2023-08-28",
+   "link": "https://catchamax.org/wp-content/uploads/2023/10/Procurement-Policy-14_Aug-28_2023.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Birmingham-Jefferson County Transit Authority",
+   "document": "Procurement page",
+   "date": "",
+   "link": "https://maxtransit.org/procurement/",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Found by search, not read. The site's reader rules were not checked",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Birmingham-Jefferson County Transit Authority",
+   "document": "Procurement protest procedure",
+   "date": "",
+   "link": "https://maxtransit.org/?p=3721",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Found by search, not read. The site's reader rules were not checked",
+   "personal_details": "None seen in the parts read"
+  }
+ ]
+}

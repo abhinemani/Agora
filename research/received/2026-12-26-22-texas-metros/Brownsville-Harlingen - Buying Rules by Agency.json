@@ -1,0 +1,293 @@
+{
+ "metro": "Brownsville-Harlingen",
+ "read_date": "2026-12-26",
+ "federal_and_state": [
+  {
+   "layer": "Federal",
+   "covers": "No quotes needed",
+   "rule": "$15,000 or less. An agency may certify its own limit up to $50,000 each year, in writing, if it meets the rule's conditions and state or local law allows it.",
+   "citation": "2 CFR 200.320(a)(1); amount from FAR 2.101, effective October 1, 2025",
+   "link": "https://www.law.cornell.edu/cfr/text/2/200.320"
+  },
+  {
+   "layer": "Federal",
+   "covers": "Quotes",
+   "rule": "Above $15,000 to $350,000: price or rate quotes from an adequate number of qualified sources",
+   "citation": "2 CFR 200.320(a)(2); amount from FAR 2.101",
+   "link": "https://www.federalregister.gov/documents/2025/08/27/2025-16412/"
+  },
+  {
+   "layer": "Federal",
+   "covers": "Formal",
+   "rule": "Above $350,000: public notice and formal competition",
+   "citation": "2 CFR 200.320(b)",
+   "link": "https://www.law.cornell.edu/cfr/text/2/200.320"
+  },
+  {
+   "layer": "Federal",
+   "covers": "Contracts already in place",
+   "rule": "Agencies are encouraged to use intergovernmental and inter-entity agreements, and documented use of them meets the federal competition rules",
+   "citation": "2 CFR 200.318(e)",
+   "link": "https://www.law.cornell.edu/cfr/text/2/200.318"
+  },
+  {
+   "layer": "Federal",
+   "covers": "When it applies",
+   "rule": "Only when the purchase uses federal grant money, including money passed through a state. The agency follows its own written rules and the federal ones, so the stricter line decides.",
+   "citation": "2 CFR 200.318(a)",
+   "link": "https://www.law.cornell.edu/cfr/text/2/200.318"
+  },
+  {
+   "layer": "Texas",
+   "covers": "Cities",
+   "rule": "Competitive bids or proposals for spending above $100,000. From more than $3,000 to under $100,000, contact at least two historically underutilized businesses on a rotating basis. No quotes step under $3,000.",
+   "citation": "Local Gov't Code 252.021(a) and 252.0215, as amended by S.B. 1173, effective September 1, 2025",
+   "link": "https://tcss.legis.texas.gov/resources/LG/htm/LG.252.htm"
+  },
+  {
+   "layer": "Texas",
+   "covers": "Counties",
+   "rule": "Competitive bids or proposals for spending above $100,000. No state quotes step was found below that.",
+   "citation": "Local Gov't Code 262.023(a), limit raised by S.B. 1173, effective September 1, 2025",
+   "link": "https://tcss.legis.texas.gov/resources/LG/htm/LG.262.htm"
+  },
+  {
+   "layer": "Texas",
+   "covers": "School districts",
+   "rule": "A competitive method is required at $100,000 or more in total over 12 months. School buses need competitive bids at $20,000 or more. Local board policy often asks for quotes well below $100,000.",
+   "citation": "Educ. Code 44.031(a) and (l), limit raised by S.B. 1173, effective September 1, 2025",
+   "link": "https://tcss.legis.texas.gov/resources/ED/htm/ED.44.htm"
+  },
+  {
+   "layer": "Texas",
+   "covers": "Junior college districts",
+   "rule": "The school district purchasing law applies, so a competitive method is required at $100,000 or more in total over 12 months. Library goods and services are exempt.",
+   "citation": "Educ. Code 44.031(a) and 44.0311, limit effective September 1, 2025",
+   "link": "https://tcss.legis.texas.gov/resources/ED/htm/ED.44.htm"
+  },
+  {
+   "layer": "Texas",
+   "covers": "Cities, counties and school districts: co-ops",
+   "rule": "A purchase through a co-op or an interlocal contract satisfies state bid law. Each governing body approves the interlocal contract. No architect or engineer services through a co-op. Construction co-op buys above $50,000 need a written certification. Schools must report fees on co-op contracts of $25,000 or more.",
+   "citation": "Local Gov't Code 271.083 and 271.102; Gov't Code 791.011 and 791.025; Educ. Code 44.031(a)(4) and 44.0331",
+   "link": "https://tcss.legis.texas.gov/resources/GV/htm/GV.791.htm"
+  },
+  {
+   "layer": "To check in the state record",
+   "covers": "Texas",
+   "rule": "Many local policies still show the old $50,000 state limit. That is allowed, since a local rule can be stricter, but confirm it is still in force.",
+   "citation": "Checked December 26, 2026",
+   "link": "https://agora.ethoslabs.us/rules/tx"
+  },
+  {
+   "layer": "To check in the state record",
+   "covers": "Texas",
+   "rule": "The page read the new $100,000 limits from the bill analysis. The state's own current text confirms them for cities, counties and school districts.",
+   "citation": "Checked December 26, 2026",
+   "link": "https://agora.ethoslabs.us/rules/tx"
+  },
+  {
+   "layer": "To check in the state record",
+   "covers": "Texas",
+   "rule": "The page says nothing on transit, water, hospital or housing agencies, which have their own Texas bid laws.",
+   "citation": "Checked December 26, 2026",
+   "link": "https://agora.ethoslabs.us/rules/tx"
+  }
+ ],
+ "agencies": [
+  {
+   "metro": "Brownsville-Harlingen",
+   "agency": "City of Brownsville",
+   "type": "city",
+   "county": "Cameron",
+   "completeness": "Complete",
+   "contracts_it_can_use": "The city may use cooperative agreements and interlocal contracts. The page lists BuyBoard, HGAC, Sourcewell, DIR and OMNIA, plus other approved co-ops.",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": null,
+   "no_quote_rule": "There is no no-quote amount. Below $3,000 one quote is generally enough.",
+   "quote_rule": "$3,000 to $99,999.99: at least three written quotes, unless exempt under state law. At least two historically underutilized businesses must be asked when available.",
+   "formal_bid_starts_at": 100000,
+   "formal_rule": "Over $100,000: competitive sealed bids, sealed proposals or qualifications, unless a state exemption applies.",
+   "elected_or_board_approval_above": 100000,
+   "who_approves": "City Commission approval is needed for contracts over $100,000.",
+   "exceptions": "Not found",
+   "local_preference": "Applies to certain solicitations without federal money. A local business has its principal place of business or headquarters in Cameron County.",
+   "local_document_on_federal_money": "Local preference does not apply to federally funded buying. The page gives no federal dollar limits.",
+   "state_rule": "Texas cities must take bids or proposals above $100,000, raised from $50,000 on September 1, 2025. From $3,000 to $100,000 they must contact at least two historically underutilized businesses. Contracts from a co-op or another government satisfy state bid law (Local Gov't Code ch. 271, Gov't Code ch. 791).",
+   "which_rule_decides_local_money": "State and local rules match: formal at about $100,000. Below that, the local quote and approval rules decide.",
+   "with_federal_grant_money": "Quotes: local start not found; needed above $15,000 at the latest. Formal at about $100,000: stricter than the federal $350,000.",
+   "document_title": "Doing Business With the City (web page)",
+   "document_number": "",
+   "effective_or_revision_date": "",
+   "source_link": "https://www.brownsvilletx.gov/2230/Doing-Business-With-the-City",
+   "read_date": "2026-12-26",
+   "pages_cited": "",
+   "not_confirmed": [
+    "governing policy document"
+   ],
+   "notes": "Read from the city web page. It cites a City of Brownsville Procurement Policy but gives no link to it. It has no page date, and refers to state law effective September 1, 2025.",
+   "document_has_personal_details": false,
+   "exact_quotes": [
+    {
+     "topic": "No-quote limit",
+     "section": "Procurement Thresholds, Level 1",
+     "page": "",
+     "text": "A single quote is generally sufficient.",
+     "link": "https://www.brownsvilletx.gov/2230/Doing-Business-With-the-City"
+    },
+    {
+     "topic": "Quotes",
+     "section": "Procurement Thresholds, Level 2",
+     "page": "",
+     "text": "A minimum of three (3) written quotes is required, unless exempt under §252.022.",
+     "link": "https://www.brownsvilletx.gov/2230/Doing-Business-With-the-City"
+    },
+    {
+     "topic": "Formal bid",
+     "section": "Procurement Thresholds, Level 3",
+     "page": "",
+     "text": "Competitive sealed bids, competitive sealed proposals, or qualifications are required unless a statutory exemption applies.",
+     "link": "https://www.brownsvilletx.gov/2230/Doing-Business-With-the-City"
+    },
+    {
+     "topic": "Who approves",
+     "section": "Procurement Thresholds, Level 3",
+     "page": "",
+     "text": "City Commission approval is required for contracts exceeding $100,000",
+     "link": "https://www.brownsvilletx.gov/2230/Doing-Business-With-the-City"
+    },
+    {
+     "topic": "Co-ops and other governments' contracts",
+     "section": "Cooperative Purchasing",
+     "page": "",
+     "text": "The City may utilize cooperative purchasing agreements and interlocal contracts.",
+     "link": "https://www.brownsvilletx.gov/2230/Doing-Business-With-the-City"
+    }
+   ],
+   "save_by_hand": []
+  },
+  {
+   "metro": "Brownsville-Harlingen",
+   "agency": "Cameron County",
+   "type": "county",
+   "county": "Cameron",
+   "completeness": "Partial",
+   "contracts_it_can_use": "The county may enter into state and local intergovernmental agreements for shared goods and services (federal funding section).",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": null,
+   "no_quote_rule": "Not found",
+   "quote_rule": "Not found",
+   "formal_bid_starts_at": null,
+   "formal_rule": "Not found",
+   "elected_or_board_approval_above": null,
+   "who_approves": "Not found",
+   "exceptions": "Not found",
+   "local_preference": "No state or local preference in judging federally funded bids or proposals.",
+   "local_document_on_federal_money": "For federally funded buying only: under $500 is a micro-purchase; $500 to $14,999 takes three written quotes; $15,000 to $24,999 takes three written quotes and Commissioners Court approval; $25,000 and more takes sealed formal bids unless an exception applies. Bid, performance and payment bonds are needed on projects of $150,000 or more.",
+   "state_rule": "Texas counties must take bids or proposals above $100,000, raised from $50,000 on September 1, 2025. The state sets no quotes step. Contracts from a co-op or another government satisfy state bid law (Local Gov't Code ch. 271, Gov't Code ch. 791).",
+   "which_rule_decides_local_money": "Not settled: the local formal limit was not found. State law sets the line at $100,000, and the agency may be stricter.",
+   "with_federal_grant_money": "Can't be worked out until the local limits are found. Federal lines: quotes above $15,000, formal above $350,000.",
+   "document_title": "Purchasing manual, Section XII, Procurements Subject to Federal Funding (Revised)",
+   "document_number": "",
+   "effective_or_revision_date": "2022-10 (from the link; no date shown in the text)",
+   "source_link": "https://cameroncountytx.gov/wp-content/uploads/2022/10/12-Procurement-Subject-to-Federal-Funding-Revised.pdf",
+   "read_date": "2026-12-26",
+   "pages_cited": "3, 2, 1-2",
+   "not_confirmed": [
+    "no-quote limit",
+    "quote rules",
+    "formal bid limit",
+    "who approves",
+    "general limits for buying without federal money"
+   ],
+   "notes": "Only the federal funding section was read, so its $25,000 sealed bid line is not recorded as the county's general limit. The general limits are in other sections of the manual.",
+   "document_has_personal_details": false,
+   "exact_quotes": [
+    {
+     "topic": "Federal money",
+     "section": "12.05",
+     "page": "3",
+     "text": "Sealed Formal Bids= $25,000 and more unless exception applies",
+     "link": "https://cameroncountytx.gov/wp-content/uploads/2022/10/12-Procurement-Subject-to-Federal-Funding-Revised.pdf"
+    },
+    {
+     "topic": "Federal money",
+     "section": "12.05",
+     "page": "3",
+     "text": "Micro-purchase =County under $500",
+     "link": "https://cameroncountytx.gov/wp-content/uploads/2022/10/12-Procurement-Subject-to-Federal-Funding-Revised.pdf"
+    },
+    {
+     "topic": "Federal money",
+     "section": "12.05",
+     "page": "3",
+     "text": "Commissioners Court approval $15,000 to $24,999",
+     "link": "https://cameroncountytx.gov/wp-content/uploads/2022/10/12-Procurement-Subject-to-Federal-Funding-Revised.pdf"
+    },
+    {
+     "topic": "Local preference",
+     "section": "12.04.02",
+     "page": "2",
+     "text": "will not impose state or local geographical preferences",
+     "link": "https://cameroncountytx.gov/wp-content/uploads/2022/10/12-Procurement-Subject-to-Federal-Funding-Revised.pdf"
+    },
+    {
+     "topic": "Co-ops and other governments' contracts",
+     "section": "12.03.06",
+     "page": "1-2",
+     "text": "may enter into state and local intergovernmental agreement",
+     "link": "https://cameroncountytx.gov/wp-content/uploads/2022/10/12-Procurement-Subject-to-Federal-Funding-Revised.pdf"
+    }
+   ],
+   "save_by_hand": []
+  }
+ ],
+ "coop_memberships": [],
+ "documents": [
+  {
+   "agency": "City of Brownsville",
+   "document": "Doing Business With the City (web page)",
+   "date": "",
+   "link": "https://www.brownsvilletx.gov/2230/Doing-Business-With-the-City",
+   "kind": "Web page",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Brownsville",
+   "document": "Purchasing FAQs (web page)",
+   "date": "",
+   "link": "https://www.brownsvilletx.gov/m/faq?cat=19#question-449",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Cameron County",
+   "document": "Purchasing manual, Section XII, Procurements Subject to Federal Funding (Revised)",
+   "date": "2022-10 (from the link; no date shown in the text)",
+   "link": "https://cameroncountytx.gov/wp-content/uploads/2022/10/12-Procurement-Subject-to-Federal-Funding-Revised.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Cameron County",
+   "document": "Purchasing manual, section 2 Introduction",
+   "date": "",
+   "link": "https://cameroncountytx.gov/wp-content/uploads/Purchasing/2-Introduction.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Cameron County",
+   "document": "Cameron County web page (title not shown)",
+   "date": "",
+   "link": "https://www.cameroncountytx.gov/?p=26854",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  }
+ ]
+}

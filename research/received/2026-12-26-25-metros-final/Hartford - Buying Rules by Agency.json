@@ -1,0 +1,364 @@
+{
+ "metro": "Hartford",
+ "read_date": "2026-12-26",
+ "federal_and_state": [
+  {
+   "layer": "Federal",
+   "covers": "No quotes needed",
+   "rule": "$15,000 or less. An agency may certify its own limit up to $50,000 each year, in writing, if it meets the rule's conditions and state or local law allows it.",
+   "citation": "2 CFR 200.320(a)(1); amount from FAR 2.101, effective October 1, 2025",
+   "link": "https://www.law.cornell.edu/cfr/text/2/200.320"
+  },
+  {
+   "layer": "Federal",
+   "covers": "Quotes",
+   "rule": "Above $15,000 to $350,000: price or rate quotes from an adequate number of qualified sources",
+   "citation": "2 CFR 200.320(a)(2); amount from FAR 2.101",
+   "link": "https://www.federalregister.gov/documents/2025/08/27/2025-16412/"
+  },
+  {
+   "layer": "Federal",
+   "covers": "Formal",
+   "rule": "Above $350,000: public notice and formal competition",
+   "citation": "2 CFR 200.320(b)",
+   "link": "https://www.law.cornell.edu/cfr/text/2/200.320"
+  },
+  {
+   "layer": "Federal",
+   "covers": "Contracts already in place",
+   "rule": "Agencies are encouraged to use intergovernmental and inter-entity agreements, and documented use of them meets the federal competition rules",
+   "citation": "2 CFR 200.318(e)",
+   "link": "https://www.law.cornell.edu/cfr/text/2/200.318"
+  },
+  {
+   "layer": "Federal",
+   "covers": "When it applies",
+   "rule": "Only when the purchase uses federal grant money, including money passed through a state. The agency follows its own written rules and the federal ones, so the stricter line decides.",
+   "citation": "2 CFR 200.318(a)",
+   "link": "https://www.law.cornell.edu/cfr/text/2/200.318"
+  },
+  {
+   "layer": "Connecticut",
+   "covers": "Cities and towns",
+   "rule": "No statewide limit. A local ordinance may waive sealed bids only up to an amount of $35,000 or less.",
+   "citation": "C.G.S. 7-148v(a); Public Act 25-92",
+   "link": "https://www.cga.ct.gov/current/pub/chap_098.htm"
+  },
+  {
+   "layer": "Connecticut",
+   "covers": "Boards of education",
+   "rule": "No state limit for ordinary goods and services was found. Town or board policy decides.",
+   "citation": "C.G.S. chapters 170 and 173; read December 26, 2026",
+   "link": "https://agora.ethoslabs.us/rules/ct"
+  },
+  {
+   "layer": "Connecticut",
+   "covers": "School building projects",
+   "rule": "State-assisted building work under $10,000 may go ahead without bids.",
+   "citation": "C.G.S. 10-287(b)(1)",
+   "link": "https://www.cga.ct.gov/current/pub/chap_173.htm"
+  },
+  {
+   "layer": "Connecticut",
+   "covers": "Cities and towns",
+   "rule": "May buy from vendors on contracts of other states, Connecticut local governments, nonprofits or public purchasing groups.",
+   "citation": "C.G.S. 7-148v(b); read December 26, 2026",
+   "link": "https://www.cga.ct.gov/current/pub/chap_098.htm"
+  },
+  {
+   "layer": "Connecticut",
+   "covers": "To check in the state record",
+   "rule": "The rules page gives October 1, 2025 as the start of the $35,000 ceiling in one place and says the date is not confirmed in another.",
+   "citation": "Read December 26, 2026",
+   "link": "https://agora.ethoslabs.us/rules/ct"
+  }
+ ],
+ "agencies": [
+  {
+   "metro": "Hartford",
+   "agency": "City of Hartford",
+   "type": "city",
+   "county": "Hartford",
+   "completeness": "Partial",
+   "contracts_it_can_use": "Cooperative purchasing can replace a city solicitation if the Purchasing Agent finds it in the city's best interest. State and other local government contracts can also be used, with three price quotes from vendors on the state contract list.",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": 4999,
+   "no_quote_rule": "From $1 to $4,999, staff use sound business practices and judgment. No quotes are required.",
+   "quote_rule": "From $5,000 to $24,999, three informal quotes, choosing the lowest responsible respondent.",
+   "formal_bid_starts_at": 25000,
+   "formal_rule": "At $25,000 and above, an open competitive solicitation with an award justification. The document calls it an RFR.",
+   "elected_or_board_approval_above": null,
+   "who_approves": "Not found",
+   "exceptions": "Other governments' contracts cannot be used if the Purchasing Agent marks the purchase as a set-aside under Sec. 2-661 or Sec. 2-698.",
+   "local_preference": "The document points to Sec. 2-661, a bid preference for city-based small businesses. It does not give the amount.",
+   "local_document_on_federal_money": "Not found",
+   "state_rule": "Connecticut sets no single bid limit for cities and towns. Where local law calls for sealed bids, an ordinance may waive them only up to $35,000. Cities and towns may use contracts of other governments and public purchasing groups (C.G.S. 7-148v).",
+   "which_rule_decides_local_money": "Local rule: formal at about $25,000. Connecticut sets no single bid limit. A city ordinance may waive sealed bids only up to $35,000.",
+   "with_federal_grant_money": "Quotes above $4,999: the local rule is stricter than the federal $15,000. Formal at about $25,000: stricter than the federal $350,000.",
+   "document_title": "City of Hartford Procurement Regulations",
+   "document_number": "",
+   "effective_or_revision_date": "",
+   "source_link": "https://www.hartfordct.gov/files/assets/public/v/1/finance/procurement/procurement-documents/procurement_regulations.pdf",
+   "read_date": "2026-12-26",
+   "pages_cited": "",
+   "not_confirmed": [
+    "who approves",
+    "document date",
+    "council approval line",
+    "federal money rules",
+    "size of the local preference"
+   ],
+   "notes": "The document shows no date, so the limits may have changed since. The city code itself was not opened.",
+   "document_has_personal_details": false,
+   "exact_quotes": [
+    {
+     "topic": "No-quote limit",
+     "section": "Purchase tiers",
+     "page": "",
+     "text": "Sound business practices & judgment",
+     "link": "https://www.hartfordct.gov/files/assets/public/v/1/finance/procurement/procurement-documents/procurement_regulations.pdf"
+    },
+    {
+     "topic": "Quotes",
+     "section": "Requisitioned Purchases",
+     "page": "",
+     "text": "Three (3) informal quotes, selecting the lowest responsible respondent",
+     "link": "https://www.hartfordct.gov/files/assets/public/v/1/finance/procurement/procurement-documents/procurement_regulations.pdf"
+    },
+    {
+     "topic": "Formal bid",
+     "section": "Requisitioned Purchases, $25,000 and greater",
+     "page": "",
+     "text": "Open Competitive Solicitation - RFR (Award Justification Required)",
+     "link": "https://www.hartfordct.gov/files/assets/public/v/1/finance/procurement/procurement-documents/procurement_regulations.pdf"
+    },
+    {
+     "topic": "Co-ops and other governments' contracts",
+     "section": "Cooperative purchasing",
+     "page": "",
+     "text": "in the best interest of the city",
+     "link": "https://www.hartfordct.gov/files/assets/public/v/1/finance/procurement/procurement-documents/procurement_regulations.pdf"
+    },
+    {
+     "topic": "Local preference",
+     "section": "Sec. 2-661 reference",
+     "page": "",
+     "text": "Bid preference for City-based Small Businesses",
+     "link": "https://www.hartfordct.gov/files/assets/public/v/1/finance/procurement/procurement-documents/procurement_regulations.pdf"
+    }
+   ],
+   "save_by_hand": []
+  },
+  {
+   "metro": "Hartford",
+   "agency": "Town of West Hartford",
+   "type": "city",
+   "county": "Hartford",
+   "completeness": "Rules not found",
+   "contracts_it_can_use": "Not found",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": null,
+   "no_quote_rule": "Not found",
+   "quote_rule": "Not found",
+   "formal_bid_starts_at": null,
+   "formal_rule": "Not found",
+   "elected_or_board_approval_above": null,
+   "who_approves": "Not found",
+   "exceptions": "Not found",
+   "local_preference": "Not found",
+   "local_document_on_federal_money": "Not found",
+   "state_rule": "Connecticut sets no single bid limit for cities and towns. Where local law calls for sealed bids, an ordinance may waive them only up to $35,000. Cities and towns may use contracts of other governments and public purchasing groups (C.G.S. 7-148v).",
+   "which_rule_decides_local_money": "Not settled: the local formal limit was not found, and it is the rule that decides.",
+   "with_federal_grant_money": "Can't be worked out until the local limits are found. Federal lines: quotes above $15,000, formal above $350,000.",
+   "document_title": "Purchasing & Procurement web page",
+   "document_number": "",
+   "effective_or_revision_date": "2026-11-24",
+   "source_link": "https://www.westhartfordct.gov/town-departments/purchasing-procurement",
+   "read_date": "2026-12-26",
+   "pages_cited": "",
+   "not_confirmed": [
+    "no-quote limit",
+    "quote rules",
+    "formal bid limit",
+    "who approves",
+    "co-op rules",
+    "any dollar limit",
+    "federal money rules",
+    "local preference"
+   ],
+   "notes": "The town's purchasing page gives no dollar limits. The Town Code may hold them and was not opened. Since July 1, 2026 the town runs all solicitations through PlanetBids.",
+   "document_has_personal_details": false,
+   "exact_quotes": [],
+   "save_by_hand": [
+    {
+     "link": "https://www.ecode360.com/WE0900",
+     "reason": "code site we do not open automatically"
+    }
+   ]
+  },
+  {
+   "metro": "Hartford",
+   "agency": "Metropolitan District Commission",
+   "type": "water",
+   "county": "Hartford",
+   "completeness": "Partial",
+   "contracts_it_can_use": "The District may use contracts from state or federal agencies or cooperative purchasing groups when the savings are greater than the administrative costs.",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": null,
+   "no_quote_rule": "Not found",
+   "quote_rule": "Not found",
+   "formal_bid_starts_at": 25000,
+   "formal_rule": "Supplies and services costing more than $25,000 must be bought after public bids, under section 2-16 of the District Charter. Professional services above the Charter amount go through a request for qualifications or proposals.",
+   "elected_or_board_approval_above": null,
+   "who_approves": "Emergency awards are first capped at $1,000,000, and the District Board must approve anything beyond that. No Board dollar line for ordinary purchases was found.",
+   "exceptions": "Emergency purchases do not need full competitive bidding, but offers must be sought from as many sources as practical. Sections G8d, G8e and G8g are exceptions to the bid rule.",
+   "local_preference": "The Small Local Business Enterprise Program is limited to firms in the District's eight member towns.",
+   "local_document_on_federal_money": "Not found",
+   "state_rule": "The Connecticut rules page does not cover this kind of agency, so its state bid limit was not checked.",
+   "which_rule_decides_local_money": "Local rule: formal at about $25,000. The Connecticut limit for this kind of agency was not checked.",
+   "with_federal_grant_money": "Quotes: local start not found; needed above $15,000 at the latest. Formal at about $25,000: stricter than the federal $350,000.",
+   "document_title": "General Ordinances of the Metropolitan District, 2024 (sections G6 and G8)",
+   "document_number": "",
+   "effective_or_revision_date": "2024",
+   "source_link": "https://themdc.org/app/uploads/2024/02/General-Ordinances-2024.pdf",
+   "read_date": "2026-12-26",
+   "pages_cited": "33, 34, 36",
+   "not_confirmed": [
+    "no-quote limit",
+    "quote rules",
+    "federal money rules"
+   ],
+   "notes": "A 2014 District vendor guide also calls purchases under $25,000 small purchases. Neither document gives quote rules.",
+   "document_has_personal_details": false,
+   "exact_quotes": [
+    {
+     "topic": "Formal bid",
+     "section": "G8a",
+     "page": "33",
+     "text": "supplies and services which must be purchased following public bids, pursuant to Section 2-16 of the Charter",
+     "link": "https://themdc.org/app/uploads/2024/02/General-Ordinances-2024.pdf"
+    },
+    {
+     "topic": "Formal bid",
+     "section": "G8a",
+     "page": "33",
+     "text": "if the expenditure for such supplies and services exceeds twenty-five thousand dollars",
+     "link": "https://themdc.org/app/uploads/2024/02/General-Ordinances-2024.pdf"
+    },
+    {
+     "topic": "Who approves",
+     "section": "G8d",
+     "page": "34",
+     "text": "District Board approval shall be required",
+     "link": "https://themdc.org/app/uploads/2024/02/General-Ordinances-2024.pdf"
+    },
+    {
+     "topic": "Exceptions",
+     "section": "G8d",
+     "page": "34",
+     "text": "full and open competitive bidding shall not be required",
+     "link": "https://themdc.org/app/uploads/2024/02/General-Ordinances-2024.pdf"
+    },
+    {
+     "topic": "Co-ops and other governments' contracts",
+     "section": "G8f",
+     "page": "36",
+     "text": "the District shall be allowed to participate in and utilize such contract for the purchase of goods and/or services",
+     "link": "https://themdc.org/app/uploads/2024/02/General-Ordinances-2024.pdf"
+    },
+    {
+     "topic": "Local preference",
+     "section": "G8c",
+     "page": "33",
+     "text": "located within the District's eight member towns",
+     "link": "https://themdc.org/app/uploads/2024/02/General-Ordinances-2024.pdf"
+    }
+   ],
+   "save_by_hand": []
+  }
+ ],
+ "coop_memberships": [],
+ "documents": [
+  {
+   "agency": "City of Hartford",
+   "document": "City of Hartford Procurement Regulations",
+   "date": "",
+   "link": "https://www.hartfordct.gov/files/assets/public/v/1/finance/procurement/procurement-documents/procurement_regulations.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Hartford",
+   "document": "Section 4 Terms, Conditions and Miscellaneous",
+   "date": "",
+   "link": "https://www.hartfordct.gov/files/assets/public/v/1/finance/procurement/procurement-documents/section4_termsnconformisc.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Town of West Hartford",
+   "document": "Purchasing & Procurement web page",
+   "date": "2026-11-24",
+   "link": "https://www.westhartfordct.gov/town-departments/purchasing-procurement",
+   "kind": "Web page",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Town of West Hartford",
+   "document": "Town Code",
+   "date": "",
+   "link": "https://www.ecode360.com/WE0900",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Code site we do not open automatically",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Town of West Hartford",
+   "document": "Town bids on PlanetBids",
+   "date": "",
+   "link": "https://vendors.planetbids.com/portal/87556/bo/bo-search",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Found by search, not read. The site's reader rules were not checked",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Metropolitan District Commission",
+   "document": "General Ordinances of the Metropolitan District, 2024 (sections G6 and G8)",
+   "date": "2024",
+   "link": "https://themdc.org/app/uploads/2024/02/General-Ordinances-2024.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Metropolitan District Commission",
+   "document": "How to Do Business with the MDC",
+   "date": "2014-06-04",
+   "link": "https://themdc.org/app/uploads/2020/09/How-to-Business-with-the-MDC-ProcureWare-Edit.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Metropolitan District Commission",
+   "document": "Procurement brochure",
+   "date": "2013-09",
+   "link": "https://themdc.org/app/uploads/2020/09/MDC-ProcurementBrochure-web-revised.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Metropolitan District Commission",
+   "document": "Hearing notice, ordinance G8g",
+   "date": "",
+   "link": "https://themdc.org/app/uploads/2020/02/Hearing-Notice-G8g-Town-Clerks.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  }
+ ]
+}

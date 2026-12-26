@@ -1,0 +1,410 @@
+<style>.error_msg{display:none;}</style><style>#login_form{display:block;}#page_content{display:none;}</style>
+<!DOCTYPE html> 
+<html> 
+<head> 
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+  
+	<title>EPCNT - Educational Purchasing Cooperative of North Texas</title> 
+
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link rel="stylesheet" href="../css/tables.css" />
+	<link rel="stylesheet" href="../css/menu.css" />
+	<link rel="stylesheet" href="../css/styles.css" />
+
+	
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+  
+  
+
+	
+
+</head> 
+
+<body> 
+<div id="wrapper">
+
+	<div id='header'>
+		<div id='login'> <br /><a href='members_only.php' class='login'>Member Login</a></div>
+
+		<div id='logo'><a href='index.php'><img id="header-logo" src='../images/epcnt_logo.png' border='0' /></a></div>
+	
+		<div class="topnav_ep" id="myTopnav">
+			<a href="index.php" class="active_ep">Home</a>
+			<a href="current_members.php">Member Districts</a>
+			<div class="dropdown_ep">
+				<button class="dropbtn_ep">Bid Information 
+				<i class="fa fa-caret-down"></i>
+				</button>
+				<div class="dropdown-content_ep">
+					<a href="bid_opportunities.php">Current Bid Opportunities</a>
+					<a href="bid_procurement.php">Bid Procurement Sites</a>
+				</div>
+			</div> 
+			<div class="dropdown_ep">
+				<button class="dropbtn_ep">About EPCNT 
+				<i class="fa fa-caret-down"></i>
+				</button>
+				<div class="dropdown-content_ep">
+					<a href="about_epcnt.php">About EPCNT</a>
+					<a href="coop_officers.php">Cooperative Officers</a>
+					<a href="member_guide.php">Member Guide</a>
+					<a href="non_member_guide.php">Non-Member Guide</a>
+					<a href="#" style='display:none;'>Membership Information</a>
+				</div>
+			</div>
+			<!--<a href="#about">Contact</a> -->
+			<div class="dropdown_ep" id='members_only'>
+				<button class="dropbtn_ep">Admin Area 
+				<i class="fa fa-caret-down"></i>
+				</button>
+				<div class="dropdown-content_ep">
+					<a href="members_only.php">Member Dashboard</a>
+					<a href="vendor_search.php">Awarded Bids</a>
+					<a href="interlocal_agreements.php">Interlocal Agreements</a>
+				</div>
+			</div>
+
+			<a href="javascript:void(0);" class="icon_ep" onclick="myFunction()">&#9776;</a>
+		</div>
+		<hr />
+	</div>
+<div id='page-content'>
+
+<h1 style="text-align: left;">Current Member Districts</h1>
+
+<table id="tablepress-2" class="tablepress tablepress-id-2">
+<thead>
+<tr class="row-1 odd">
+<th class="column-1">District Name</th><th class="column-2">Address</th><th class="column-3">Contact Name</th><th class="column-4">Contact Phone</th>
+</tr>
+</thead>
+<tbody class="row-hover">
+
+<tr class='row-1 even'>
+<td class='column-1'><a href='https://www.apluscharterschools.org/' target='_blank' rel='noopener'>A+ Charter Schools (Rylie Family Faith Academy, Inc.)</a></td><td class='column-2'>P.O. Box 171626 Dallas, TX 75227</td><td class='column-3'><a href='mailto:lance.prothro@aplus-cs.org?subject=EPCNT%20contact%20'>Lance Prothro</a></td><td class='column-4'>214-275-1205</td>
+</tr>
+<tr class='row-2 odd'>
+<td class='column-1'><a href='https://www.aledoisd.org/aledoisd' target='_blank' rel='noopener'>Aledo ISD</a></td><td class='column-2'>1008 Bailey Ranch Rd. Aledo, TX 76008</td><td class='column-3'><a href='mailto:ehusfeld@aledoisd.org �?subject=EPCNT%20contact%20'>Earl H. Husfeld</a></td><td class='column-4'>817-441-5111</td>
+</tr>
+<tr class='row-3 even'>
+<td class='column-1'><a href='https://www.allenisd.org/Page/1' target='_blank' rel='noopener'>Allen ISD</a></td><td class='column-2'>P.O. Box 13 Allen, TX 75013</td><td class='column-3'><a href='mailto:ashley.westbrook@allenisd.org?subject=EPCNT%20contact%20'>Ashley Westbrook</a></td><td class='column-4'>972-908-8911</td>
+</tr>
+<tr class='row-4 odd'>
+<td class='column-1'><a href='https://www.alvaradoisd.net/' target='_blank' rel='noopener'>Alvarado ISD</a></td><td class='column-2'>P.O. Box 387 Alvarado, TX 76009</td><td class='column-3'><a href='mailto:rodneyt@alvaradoisd.net?subject=EPCNT%20contact%20'>Rodney Toon</a></td><td class='column-4'>817-783-6800</td>
+</tr>
+<tr class='row-5 even'>
+<td class='column-1'><a href='https://www.texanscan.org/schools-and-programs/dallas-oak-cliff/' target='_blank' rel='noopener'>America (Texans) Can!</a></td><td class='column-2'>325 W. 12th Street, LL Dallas, TX 75208</td><td class='column-3'><a href='mailto:mhamlett@texanscan.org?subject=EPCNT%20contact%20'>Marian P. Hamlett</a></td><td class='column-4'>214-944-1979</td>
+</tr>
+<tr class='row-6 odd'>
+<td class='column-1'><a href='http://www.annisd.org' target='_blank' rel='noopener'>Anna ISD</a></td><td class='column-2'>501 S. Sherley Ave Anna, TX 75409</td><td class='column-3'><a href='mailto:susan.williams@annaisd.org?subject=EPCNT%20contact%20'>Susan Williams</a></td><td class='column-4'>972-924-1072</td>
+</tr>
+<tr class='row-7 even'>
+<td class='column-1'><a href='https://www.argyleisd.com/' target='_blank' rel='noopener'>Argyle ISD</a></td><td class='column-2'>800 Eagle Drive Argyle, TX 76226</td><td class='column-3'><a href='mailto:lstewart@argyleisd.com?subject=EPCNT%20contact%20'>Elizabeth Stewart</a></td><td class='column-4'>940-464-7241</td>
+</tr>
+<tr class='row-8 odd'>
+<td class='column-1'><a href='https://www.aisd.net/' target='_blank' rel='noopener'>Arlington ISD</a></td><td class='column-2'>690 E. Lamar Blvd Arlington, TX 76011</td><td class='column-3'><a href='mailto:lphillip@aisd.net?subject=EPCNT%20contact%20'>Lisa Phillips</a></td><td class='column-4'>682-867-7352</td>
+</tr>
+<tr class='row-9 even'>
+<td class='column-1'><a href='http://www.aubreyisd.net/' target='_blank' rel='noopener'>Aubrey ISD</a></td><td class='column-2'>415 Tisdell Ln. Aubrey, TX 76227</td><td class='column-3'><a href='mailto:ndeleon@aubreyisd.net?subject=EPCNT%20contact%20'>Nessa DeLeon</a></td><td class='column-4'>940-365-2721 Ext. 1803</td>
+</tr>
+<tr class='row-10 odd'>
+<td class='column-1'><a href='http://www.azleisd.net/Page/1' target='_blank' rel='noopener'>Azle ISD</a></td><td class='column-2'>300 Rode Street Azle, TX 76020</td><td class='column-3'><a href='mailto:beaster@azleisd.net?subject=EPCNT%20contact%20'>Beverly Easter</a></td><td class='column-4'>817-444-2167</td>
+</tr>
+<tr class='row-11 even'>
+<td class='column-1'><a href='https://www.birdvilleschools.net/Page/16946' target='_blank' rel='noopener'>Birdville ISD</a></td><td class='column-2'>3125 Carson Street Haltom City, TX 76117</td><td class='column-3'><a href='mailto:shelley.freeman@birdvilleschools.net?subject=EPCNT%20contact%20'>Shelley Freeman</a></td><td class='column-4'>817-547-5629</td>
+</tr>
+<tr class='row-12 odd'>
+<td class='column-1'><a href='https://www.bonhamisd.org/' target='_blank' rel='noopener'>Bonham ISD</a></td><td class='column-2'>1005 Chestnut Street Bonham, TX 75418</td><td class='column-3'><a href='mailto:alicia.lang@bonhamisd.org?subject=EPCNT%20contact%20'>Alicia Lang</a></td><td class='column-4'>903-640-9158</td>
+</tr>
+<tr class='row-13 even'>
+<td class='column-1'><a href='https://www.bridgeportisd.net/' target='_blank' rel='noopener'>Bridgeport ISD</a></td><td class='column-2'>2107 15th St. Bridgeport, TX 76426</td><td class='column-3'><a href='mailto:dmeng@bridgeportisd.net?subject=EPCNT%20contact%20'>Debi Meng</a></td><td class='column-4'>940-683-5124</td>
+</tr>
+<tr class='row-14 odd'>
+<td class='column-1'><a href='http://www.burlesonisd.net/' target='_blank' rel='noopener'>Burleson ISD</a></td><td class='column-2'>1160 SW Wilshire Blvd Burleson, TX 76028</td><td class='column-3'><a href='mailto:celeste.arriaga@bisdmail.net?subject=EPCNT%20contact%20'>Celeste Arriaga</a></td><td class='column-4'>817-245-1053</td>
+</tr>
+<tr class='row-15 even'>
+<td class='column-1'><a href='http://www.cantonisd.net/' target='_blank' rel='noopener'>Canton ISD</a></td><td class='column-2'>1045 S. Buffalo St. Canton, TX 75103</td><td class='column-3'><a href='mailto:dstone@cantonisd.com?subject=EPCNT%20contact%20'>Denise Stone</a></td><td class='column-4'>903-267-4179 Ext. 5006</td>
+</tr>
+<tr class='row-16 odd'>
+<td class='column-1'><a href='https://www.southlakecarroll.edu/' target='_blank' rel='noopener'>Carroll ISD</a></td><td class='column-2'>2400 N. Carroll Ave. Southlake, TX 76092</td><td class='column-3'><a href='mailto:alysia.campbell@southlakecarroll.edu?subject=EPCNT%20contact%20'>Alysia Campbell</a></td><td class='column-4'>817-949-8275</td>
+</tr>
+<tr class='row-17 even'>
+<td class='column-1'><a href='https://cfbisd.edu/' target='_blank' rel='noopener'>Carrollton-Farmers Branch ISD</a></td><td class='column-2'>1505 Randolph St. Carrollton, TX 75011</td><td class='column-3'><a href='mailto:allens@cfbisd.edu?subject=EPCNT%20contact%20'>Shannon Allen</a></td><td class='column-4'>972-968-6336</td>
+</tr>
+<tr class='row-18 odd'>
+<td class='column-1'><a href='http://www.castleberryisd.net/' target='_blank' rel='noopener'>Castleberry ISD</a></td><td class='column-2'>5228 Ohio Garden River Oaks, TX 76114</td><td class='column-3'><a href='mailto:paged@castleberryisd.net?subject=EPCNT%20contact%20'>DeAnne Page</a></td><td class='column-4'>817-252-2000 Ext. 2025</td>
+</tr>
+<tr class='row-19 even'>
+<td class='column-1'><a href='http://www.chisd.com/' target='_blank' rel='noopener'>Cedar Hill ISD</a></td><td class='column-2'>P.O. Box 248 Cedar Hill, TX 75106</td><td class='column-3'><a href='mailto:caleb.pape@chisd.net?subject=EPCNT%20contact%20'>Caleb Pape</a></td><td class='column-4'>972-291-1581 Ext. 4032</td>
+</tr>
+<tr class='row-20 odd'>
+<td class='column-1'><a href='https://www.celinaisd.com' target='_blank' rel='noopener'>Celina ISD</a></td><td class='column-2'>205 S. Colorado Celina, TX 75009</td><td class='column-3'><a href='mailto:raquelpierce@celinaisd.com?subject=EPCNT%20contact%20'>Raquel Pierce</a></td><td class='column-4'>469-742-9100</td>
+</tr>
+<tr class='row-21 even'>
+<td class='column-1'><a href='https://www.c-isd.com/' target='_blank' rel='noopener'>Cleburne ISD</a></td><td class='column-2'>505 N. Ridgeway,  Ste. 100 Cleburne, TX 76033</td><td class='column-3'><a href='mailto:cfuchs@c-isd.com?subject=EPCNT%20contact%20'>Candace Fuchs</a></td><td class='column-4'>817-202-1118</td>
+</tr>
+<tr class='row-22 odd'>
+<td class='column-1'><a href='http://www.commerceisd.org/' target='_blank' rel='noopener'>Commerce ISD</a></td><td class='column-2'>P.O. Box 1251 Commerce, TX 75429</td><td class='column-3'><a href='mailto:John.Walker@commerceisd.org?subject=EPCNT%20contact%20'>John Walker</a></td><td class='column-4'>903-886-0951</td>
+</tr>
+<tr class='row-23 even'>
+<td class='column-1'><a href='http://www.communityisd.org/' target='_blank' rel='noopener'>Community ISD</a></td><td class='column-2'>P.O. Box 400 Nevada, TX 75173</td><td class='column-3'><a href='mailto:bryan.moore@communityisd.org?subject=EPCNT%20contact%20'>Bryan Moore</a></td><td class='column-4'>972-843-8400</td>
+</tr>
+<tr class='row-24 odd'>
+<td class='column-1'><a href='https://www.coppellisd.com/' target='_blank' rel='noopener'>Coppell ISD</a></td><td class='column-2'>1303 Wrangler Circle Coppell, TX 75019</td><td class='column-3'><a href='mailto:jrhill@coppellisd.com?subject=EPCNT%20contact%20'>Justin Hill</a></td><td class='column-4'>214-496-8077</td>
+</tr>
+<tr class='row-25 even'>
+<td class='column-1'><a href='https://www.crandall-isd.net/' target='_blank' rel='noopener'>Crandall ISD</a></td><td class='column-2'>400 West Lewis Street Crandall, TX 75114</td><td class='column-3'><a href='mailto:asmith@crandall-isd.net?subject=EPCNT%20contact%20'>Ashley Smith</a></td><td class='column-4'>972-427-6010</td>
+</tr>
+<tr class='row-26 odd'>
+<td class='column-1'><a href='http://www.crowley.k12.tx.us/' target='_blank' rel='noopener'>Crowley ISD</a></td><td class='column-2'>P.O. Box 688 Crowley, TX 76036</td><td class='column-3'><a href='mailto:dwaynejones@crowley.k12.tx.us?subject=EPCNT%20contact%20'>Dwayne Jones</a></td><td class='column-4'>817-297-5800</td>
+</tr>
+<tr class='row-27 even'>
+<td class='column-1'><a href='https://www.dallasisd.org/site/default.aspx?PageID=1' target='_blank' rel='noopener'>Dallas ISD</a></td><td class='column-2'>3700 Ross Avenue, Box 89 Dallas, TX 75204</td><td class='column-3'><a href='mailto:cyarbough@dallasisd.org?subject=EPCNT%20contact%20'>Candace Yarbough</a></td><td class='column-4'>972-925-4109</td>
+</tr>
+<tr class='row-28 odd'>
+<td class='column-1'><a href='http://www.decaturisd.us/site/default.aspx?PageID=1' target='_blank' rel='noopener'>Decatur ISD</a></td><td class='column-2'>501 East Collins Decatur, TX 76234</td><td class='column-3'><a href='mailto:cindy.tatum@decatur.esc11.net?subject=EPCNT%20contact%20'>Cindy Tatum</a></td><td class='column-4'>940-393-7100</td>
+</tr>
+<tr class='row-29 even'>
+<td class='column-1'><a href='https://www.denisonisd.net/' target='_blank' rel='noopener'>Denison ISD</a></td><td class='column-2'>- Denison, TX 75020</td><td class='column-3'><a href='mailto:pjacobs@denisonisd.net?subject=EPCNT%20contact%20'>Peggy Jacobs</a></td><td class='column-4'>903-462-7040</td>
+</tr>
+<tr class='row-30 odd'>
+<td class='column-1'><a href='http://www.dentonisd.org/index.html' target='_blank' rel='noopener'>Denton ISD</a></td><td class='column-2'>1213 N. Locust Denton, TX 76201</td><td class='column-3'><a href='mailto:dcasper@dentonisd.org?subject=EPCNT%20contact%20'>Dianna Casper</a></td><td class='column-4'>940-369-0121</td>
+</tr>
+<tr class='row-31 even'>
+<td class='column-1'><a href='http://www.desotoisd.org/' target='_blank' rel='noopener'>DeSoto ISD</a></td><td class='column-2'>200 West Parkerville Road DeSoto, TX 75115</td><td class='column-3'><a href='mailto:dscott@desotoisd.org?subject=EPCNT%20contact%20'>David C. Scott</a></td><td class='column-4'>972-274-8266</td>
+</tr>
+<tr class='row-32 odd'>
+<td class='column-1'><a href='http://www.duncanvilleisd.org/' target='_blank' rel='noopener'>Duncanville ISD</a></td><td class='column-2'>802 South Main Duncanville, TX 75137</td><td class='column-3'><a href='mailto:ccourson@duncanvilleisd.org?subject=EPCNT%20contact%20'>Christi Courson</a></td><td class='column-4'>972-708-2272</td>
+</tr>
+<tr class='row-33 even'>
+<td class='column-1'><a href='https://www.advantageacademy.org/' target='_blank' rel='noopener'>Eagle Advantage Schools</a></td><td class='column-2'>618 W. Wheatland Rd. Duncanville, TX 75116</td><td class='column-3'><a href='mailto:johnny.mooring@advantageisd.org?subject=EPCNT%20contact%20'>John Mooring</a></td><td class='column-4'>214-276-5830</td>
+</tr>
+<tr class='row-34 odd'>
+<td class='column-1'><a href='http://www.emsisd.com/' target='_blank' rel='noopener'>Eagle Mountain-Saginaw ISD</a></td><td class='column-2'>1600 Mustang Rock Rd.  Fort Worth, TX 76179</td><td class='column-3'><a href='mailto:tshaw@ems-isd.net?subject=EPCNT%20contact%20'>Taylor Shaw</a></td><td class='column-4'>817-232-0880</td>
+</tr>
+<tr class='row-35 even'>
+<td class='column-1'><a href='http://www.esc11.net/' target='_blank' rel='noopener'>Educational Service Center Region 11</a></td><td class='column-2'>1451 S Cherry Lane White Settlement, TX 76108</td><td class='column-3'><a href='mailto:lweir@esc11.net?subject=EPCNT%20contact%20'>Laura Weir</a></td><td class='column-4'>817-740-3617</td>
+</tr>
+<tr class='row-36 odd'>
+<td class='column-1'><a href='https://www.region10.org//' target='_blank' rel='noopener'>Educational Service Center Region X</a></td><td class='column-2'>400 East Spring Valley Rd. Richardson, TX 75081</td><td class='column-3'><a href='mailto:sue.hayes@region10.org?subject=EPCNT%20contact%20'>Sue Hayes</a></td><td class='column-4'>972-348-1110</td>
+</tr>
+<tr class='row-37 even'>
+<td class='column-1'><a href='https://www.ennis.k12.tx.us/' target='_blank' rel='noopener'>Ennis ISD</a></td><td class='column-2'>303 W. Knox St. Ennis, TX 75119</td><td class='column-3'><a href='mailto:lisa.fincher@ennis.k12.tx.us?subject=EPCNT%20contact%20'>Lisa Fincher</a></td><td class='column-4'>972-875-1377 Ext. 204</td>
+</tr>
+<tr class='row-38 odd'>
+<td class='column-1'><a href='https://www.eisd.org/eisd' target='_blank' rel='noopener'>Everman ISD</a></td><td class='column-2'>608 Townley Drive Everman, TX 76140</td><td class='column-3'><a href='mailto:bohiagu@eisd.org?subject=EPCNT%20contact%20'>Bridget Ohiagu</a></td><td class='column-4'>817-568-3500</td>
+</tr>
+<tr class='row-39 even'>
+<td class='column-1'><a href='https://www.faithfamilyacademy.org/' target='_blank' rel='noopener'>Faith Family Academy of Oak Cliff & Waxahachie</a></td><td class='column-2'>1620 Falcon Drive DeSoto, TX 75115</td><td class='column-3'><a href='mailto:asubjinski@faithfamilyacademy.org?subject=EPCNT%20contact%20'>Amanda Subjinski Ed.D.</a></td><td class='column-4'>972-224-4110</td>
+</tr>
+<tr class='row-40 odd'>
+<td class='column-1'><a href='https://www.farmersvilleisd.net/' target='_blank' rel='noopener'>Farmersville ISD</a></td><td class='column-2'>501A North State Hwy 78 Farmersville, TX 75442</td><td class='column-3'><a href='mailto:apennell@farmersvilleisd.org?subject=EPCNT%20contact%20'>Amber Pennell</a></td><td class='column-4'>972-782-6601</td>
+</tr>
+<tr class='row-41 even'>
+<td class='column-1'><a href='https://www.forneyisd.net/' target='_blank' rel='noopener'>Forney ISD</a></td><td class='column-2'>600 South Bois D Forney, TX 75126</td><td class='column-3'><a href='mailto:smmarcoe@forneyisd.net?subject=EPCNT%20contact%20'>Susan Marcoe</a></td><td class='column-4'>972-564-4055</td>
+</tr>
+<tr class='row-42 odd'>
+<td class='column-1'><a href='https://www.fwisd.org/Page/1' target='_blank' rel='noopener'>Fort Worth ISD</a></td><td class='column-2'>100 N. University Dr., Ste. NW 140-F Fort Worth, TX 76107-1360</td><td class='column-3'><a href='mailto:jonathan.bey@fwisd.org?subject=EPCNT%20contact%20'>Jonathan Bey</a></td><td class='column-4'>817-871-2153</td>
+</tr>
+<tr class='row-43 even'>
+<td class='column-1'><a href='http://www.friscoisd.org/' target='_blank' rel='noopener'>Frisco ISD</a></td><td class='column-2'>5515 Ohio Drive Frisco, TX 75035</td><td class='column-3'><a href='mailto:pattersons@friscoisd.org?subject=EPCNT%20contact%20'>Susan Patterson</a></td><td class='column-4'>469-633-6381</td>
+</tr>
+<tr class='row-44 odd'>
+<td class='column-1'><a href='http://www.gainesvilleisd.org/' target='_blank' rel='noopener'>Gainesville ISD</a></td><td class='column-2'>800 South Morris Gainesville, TX 76240</td><td class='column-3'><a href='mailto:jhill@gainesvilleisd.org?subject=EPCNT%20contact%20'>Jon Hill</a></td><td class='column-4'>940-665-4362</td>
+</tr>
+<tr class='row-45 even'>
+<td class='column-1'><a href='https://www.garlandisd.net/' target='_blank' rel='noopener'>Garland ISD</a></td><td class='column-2'>P.O. Box 469026 Garland, TX 75046-9026</td><td class='column-3'><a href='mailto:mabooker@garlandisd.net?subject=EPCNT%20contact%20'>Mark Booker</a></td><td class='column-4'>972-487-3086</td>
+</tr>
+<tr class='row-46 odd'>
+<td class='column-1'><a href='https://www.godleyisd.net/' target='_blank' rel='noopener'>Godley ISD</a></td><td class='column-2'>313 N Pearson Godley, TX 76044</td><td class='column-3'><a href='mailto:spencerdavis@godleyisd.net?subject=EPCNT%20contact%20'>Spencer Davis</a></td><td class='column-4'>8175924203</td>
+</tr>
+<tr class='row-47 even'>
+<td class='column-1'><a href='https://www.granburyisd.org/' target='_blank' rel='noopener'>Granbury ISD</a></td><td class='column-2'>217 N. Jones Street Granbury, TX 76048</td><td class='column-3'><a href='mailto:houcine.chraibi@granburyisd.org?subject=EPCNT%20contact%20'>Houcine Chraibi</a></td><td class='column-4'>817-408-4029</td>
+</tr>
+<tr class='row-48 odd'>
+<td class='column-1'><a href='https://www.gpisd.org/' target='_blank' rel='noopener'>Grand Prairie ISD</a></td><td class='column-2'>P. O. Box 531170 Grand Prairie, TX 75053</td><td class='column-3'><a href='mailto:debbie.Torres@gpisd.org?subject=EPCNT%20contact%20'>Debbie Torres</a></td><td class='column-4'>972-237-5515</td>
+</tr>
+<tr class='row-49 even'>
+<td class='column-1'><a href='http://www.gcisd-k12.org/gcisd/site/default.asp' target='_blank' rel='noopener'>Grapevine-Colleyville ISD</a></td><td class='column-2'>3051 Ira E. Woods Avenue Grapevine, TX 76051</td><td class='column-3'><a href='mailto:donna.brennan@gcisd.net?subject=EPCNT%20contact%20'>Donna Brennan</a></td><td class='column-4'>817-251-5562</td>
+</tr>
+<tr class='row-50 odd'>
+<td class='column-1'><a href='http://www.greenvilleisd.com/' target='_blank' rel='noopener'>Greenville ISD</a></td><td class='column-2'>P.O. Box 1022 Greenville, TX 75402</td><td class='column-3'><a href='mailto:goodenc@greenvilleisd.com?subject=EPCNT%20contact%20'>Chanel Gooden</a></td><td class='column-4'>903-408-4420</td>
+</tr>
+<tr class='row-51 even'>
+<td class='column-1'><a href='https://new.harmonytx.org/' target='_blank' rel='noopener'>Harmony Public Schools</a></td><td class='column-2'>1255 Enclave Pkwy Houston, TX 77077</td><td class='column-3'><a href='mailto:purchasing@harmonytx.org?subject=EPCNT%20contact%20'>Norah Yavuz</a></td><td class='column-4'>713-343-3333</td>
+</tr>
+<tr class='row-52 odd'>
+<td class='column-1'><a href='https://www.hpisd.org/' target='_blank' rel='noopener'>Highland Park ISD</a></td><td class='column-2'>7015 Westchester Drive Dallas, TX 75205</td><td class='column-3'><a href='mailto:witchem@hpisd.org?subject=EPCNT%20contact%20'>Mary B. Witcher</a></td><td class='column-4'>214-780-3021</td>
+</tr>
+<tr class='row-53 even'>
+<td class='column-1'><a href='https://www.howieisd.net/' target='_blank' rel='noopener'>Howe ISD</a></td><td class='column-2'>105 W. Tutt Street Howe, TX 75459</td><td class='column-3'><a href='mailto:robinson.jennifer@howeisd.net?subject=EPCNT%20contact%20'>Jennifer Robinson</a></td><td class='column-4'>903-745-4016</td>
+</tr>
+<tr class='row-54 odd'>
+<td class='column-1'><a href='https://www.hebisd.edu/index.cfm' target='_blank' rel='noopener'>Hurst-Euless-Bedford ISD</a></td><td class='column-2'>1849 Central Drive Bedford, TX 76022-6096</td><td class='column-3'><a href='mailto:purchasing@hebisd.edu?subject=EPCNT%20contact%20'>Cindy Willis</a></td><td class='column-4'>817-399-2036</td>
+</tr>
+<tr class='row-55 even'>
+<td class='column-1'><a href='#' target='_blank' rel='noopener'>International Leadership of Texas</a></td><td class='column-2'>- Richardson, TX 75081</td><td class='column-3'><a href='mailto:mcontreras@iltexas.org?subject=EPCNT%20contact%20'>Marisol Contreras</a></td><td class='column-4'>972-479-9078</td>
+</tr>
+<tr class='row-56 odd'>
+<td class='column-1'><a href='https://www.irvingisd.net/Page/1' target='_blank' rel='noopener'>Irving ISD</a></td><td class='column-2'>P.O. Box 152637 Irving, TX 75015-2637</td><td class='column-3'><a href='mailto:jpilgrim@irvingisd.net?subject=EPCNT%20contact%20'>Jerome Pilgrim</a></td><td class='column-4'>972-600-5440</td>
+</tr>
+<tr class='row-57 even'>
+<td class='column-1'><a href='https://www.joshuaisd.org/' target='_blank' rel='noopener'>Joshua ISD</a></td><td class='column-2'>310 E. 18th Street Joshua, TX 76058</td><td class='column-3'><a href='mailto:martinc@joshuaisd.org?subject=EPCNT%20contact%20'>Carla Martin</a></td><td class='column-4'>817-202-2500</td>
+</tr>
+<tr class='row-58 odd'>
+<td class='column-1'><a href='https://www.kaufmanisd.net/' target='_blank' rel='noopener'>Kaufman ISD</a></td><td class='column-2'>1000 S Houston St. Kaufman, TX 75142</td><td class='column-3'><a href='mailto:afaz@kaufman-isd.net?subject=EPCNT%20contact%20'>Adriana Faz</a></td><td class='column-4'>972-932-2622</td>
+</tr>
+<tr class='row-59 even'>
+<td class='column-1'><a href='https://www.kellerisd.net/' target='_blank' rel='noopener'>Keller ISD</a></td><td class='column-2'>350 Keller Parkway Keller, TX 76248</td><td class='column-3'><a href='mailto:lori.vechione@kellerisd.net?subject=EPCNT%20contact%20'>Lori Vechione</a></td><td class='column-4'>817-744-1132</td>
+</tr>
+<tr class='row-60 odd'>
+<td class='column-1'><a href='https://www.kennedaleisd.net/Page/9' target='_blank' rel='noopener'>Kennedale ISD</a></td><td class='column-2'>P.O. Box 467 Kennedale, TX 76060</td><td class='column-3'><a href='mailto:rampys@kisdtx.net?subject=EPCNT%20contact%20'>Stephanie Rampy</a></td><td class='column-4'>817-563-8021</td>
+</tr>
+<tr class='row-61 even'>
+<td class='column-1'><a href='http://www.ldisd.net/' target='_blank' rel='noopener'>Lake Dallas ISD</a></td><td class='column-2'>P.O. Box 548 Lake Dallas, TX 75065</td><td class='column-3'><a href='mailto:weversole@ldisd.net?subject=EPCNT%20contact%20'>Wes Eversole</a></td><td class='column-4'>940-497-4039</td>
+</tr>
+<tr class='row-62 odd'>
+<td class='column-1'><a href='http://www.lwisd.org/' target='_blank' rel='noopener'>Lake Worth ISD</a></td><td class='column-2'>6800 Telephone Rd. Lake Worth, TX 76135</td><td class='column-3'><a href='mailto:hvillarrreal@lwisd.org?subject=EPCNT%20contact%20'>Heather Villarreal</a></td><td class='column-4'>817-306-4262</td>
+</tr>
+<tr class='row-63 even'>
+<td class='column-1'><a href='https://www.lancasterisd.org/' target='_blank' rel='noopener'>Lancaster ISD</a></td><td class='column-2'>422 Centre St. Lancaster, TX 75146</td><td class='column-3'><a href='mailto:dellise.kennedy@lancasterisd.org?subject=EPCNT%20contact%20'>Dellise Kennedy</a></td><td class='column-4'>972-218-1416</td>
+</tr>
+<tr class='row-64 odd'>
+<td class='column-1'><a href='https://www.lisd.net/' target='_blank' rel='noopener'>Lewisville ISD</a></td><td class='column-2'>P.O. Box 217 Lewisville, TX 75067</td><td class='column-3'><a href='mailto:martincs@lisd.net?subject=EPCNT%20contact%20'>Craig Martin</a></td><td class='column-4'>972-350-4797</td>
+</tr>
+<tr class='row-65 even'>
+<td class='column-1'><a href='https://www.lifeschools.net/' target='_blank' rel='noopener'>Life School</a></td><td class='column-2'>132 East Ovilla Road, Suite A Red Oak, TX 75154</td><td class='column-3'><a href='mailto:bryon.ding@lifeschools.net?subject=EPCNT%20contact%20'>Byron Ding</a></td><td class='column-4'>469-850-5433 Ext. 7220</td>
+</tr>
+<tr class='row-66 odd'>
+<td class='column-1'><a href='http://www.littleelmisd.net/' target='_blank' rel='noopener'>Little Elm ISD</a></td><td class='column-2'>400 Lobo Lane Little Elm, TX 75068</td><td class='column-3'><a href='mailto:bsanchezgonzales@littleelmisd.net?subject=EPCNT%20contact%20'>Bernice Gonzales</a></td><td class='column-4'>972-947-9340 x10504</td>
+</tr>
+<tr class='row-67 even'>
+<td class='column-1'><a href='https://www.lovejoyisd.net/' target='_blank' rel='noopener'>Lovejoy ISD</a></td><td class='column-2'>259 Country Club Rd. Allen, TX 75002</td><td class='column-3'><a href='mailto:tina_tomson@lovejoyisd.net?subject=EPCNT%20contact%20'>Tina Tomson</a></td><td class='column-4'>469-742-8018</td>
+</tr>
+<tr class='row-68 odd'>
+<td class='column-1'><a href='https://www.mabankisd.net/' target='_blank' rel='noopener'>Mabank ISD</a></td><td class='column-2'>310 E. Market St. Mabank, TX 75147</td><td class='column-3'><a href='mailto:sshyde@mabankisd.net?subject=EPCNT%20contact%20'>Scott Hyde</a></td><td class='column-4'>903-880-1300</td>
+</tr>
+<tr class='row-69 even'>
+<td class='column-1'><a href='https://www.mansfieldisd.org/page.cfm?p=1' target='_blank' rel='noopener'>Mansfield ISD</a></td><td class='column-2'>1920 N. Main St. Mansfield, TX 76063</td><td class='column-3'><a href='mailto:edwardharper@misdmail.org?subject=EPCNT%20contact%20'>Ed Harper</a></td><td class='column-4'>817-299-6090</td>
+</tr>
+<tr class='row-70 odd'>
+<td class='column-1'><a href='https://www.maypearlisd.org' target='_blank' rel='noopener'>Maypearl ISD</a></td><td class='column-2'>PO Box 40 Maypearl, TX 76064</td><td class='column-3'><a href='mailto:joshua.boone@maypearlisd.org?subject=EPCNT%20contact%20'>Josh Boone</a></td><td class='column-4'>972-435-1000</td>
+</tr>
+<tr class='row-71 even'>
+<td class='column-1'><a href='https://www.mckinneyisd.net/page/purchasing' target='_blank' rel='noopener'>McKinney ISD</a></td><td class='column-2'>#1 Duvall Street McKinney, TX 75069</td><td class='column-3'><a href='mailto:lduree@mckinneyisd.net?subject=EPCNT%20contact%20'>Laura Duree</a></td><td class='column-4'>469-302-4009</td>
+</tr>
+<tr class='row-72 odd'>
+<td class='column-1'><a href='http://www.mesquiteisd.org/' target='_blank' rel='noopener'>Mesquite ISD</a></td><td class='column-2'>800 East Kearney Mesquite, TX 75149</td><td class='column-3'><a href='mailto:dhooten@mesquiteisd.org?subject=EPCNT%20contact%20'>Darci Hooten</a></td><td class='column-4'>972-882-5544</td>
+</tr>
+<tr class='row-73 even'>
+<td class='column-1'><a href='http://www.midlothian-isd.net/' target='_blank' rel='noopener'>Midlothian ISD</a></td><td class='column-2'>100 Walter Stephenson Rd Midlothian, TX 76065</td><td class='column-3'><a href='mailto:shana_volentine@misd.gs?subject=EPCNT%20contact%20'>Shana Volentine</a></td><td class='column-4'>972-775-8296 Ext. 1116</td>
+</tr>
+<tr class='row-74 odd'>
+<td class='column-1'><a href='https://www.newmanacademy.org/' target='_blank' rel='noopener'>Newman International Academy of Arlington</a></td><td class='column-2'>2011 S Fielder Rd. Arlington Arlington, TX 76013</td><td class='column-3'><a href='mailto:jgreen@newmanacademy.org?subject=EPCNT%20contact%20'>Julie Green</a></td><td class='column-4'>-</td>
+</tr>
+<tr class='row-75 even'>
+<td class='column-1'><a href='http://www.nctc.edu/' target='_blank' rel='noopener'>North Central Texas College (NCTC)</a></td><td class='column-2'>- Gainesville, TX 76240</td><td class='column-3'><a href='mailto:ddoss@nctc.edu?subject=EPCNT%20contact%20'>Dan Doss</a></td><td class='column-4'>940-668-7731 Ext. 4249</td>
+</tr>
+<tr class='row-76 odd'>
+<td class='column-1'><a href='http://www.nisdtx.org/' target='_blank' rel='noopener'>Northwest ISD</a></td><td class='column-2'>P.O. Box 77070 Fort Worth, TX 76177-0070</td><td class='column-3'><a href='mailto:mvechione@nisdtx.org?subject=EPCNT%20contact%20'>Mark Vechione</a></td><td class='column-4'>817-215-0095</td>
+</tr>
+<tr class='row-77 even'>
+<td class='column-1'><a href='http://www.pisd.net/' target='_blank' rel='noopener'>Paradise ISD</a></td><td class='column-2'>3338 School House Rd. Paradise, TX 76073</td><td class='column-3'><a href='mailto:smathis@pisd.net?subject=EPCNT%20contact%20'>Summer Mathis</a></td><td class='column-4'>940-969-5005</td>
+</tr>
+<tr class='row-78 odd'>
+<td class='column-1'><a href='https://www.pisd.edu/' target='_blank' rel='noopener'>Plano ISD</a></td><td class='column-2'>6600 Alma Drive Plano, TX 75023</td><td class='column-3'><a href='mailto:john.orr@pisd.edu?subject=EPCNT%20contact%20'>John Orr</a></td><td class='column-4'>469-752-0285</td>
+</tr>
+<tr class='row-79 even'>
+<td class='column-1'><a href='http://www.ponderisd.net/' target='_blank' rel='noopener'>Ponder ISD</a></td><td class='column-2'>P.O. Box 278 Ponder, TX 76289</td><td class='column-3'><a href='mailto:kantle@ponderisd.net?subject=EPCNT%20contact%20'>Karen Antle</a></td><td class='column-4'>940-479-8206</td>
+</tr>
+<tr class='row-80 odd'>
+<td class='column-1'><a href='https://www.pottsboroisd.org/' target='_blank' rel='noopener'>Pottsboro ISD</a></td><td class='column-2'>1401 Katy Ln. Pottsboro, TX 75076</td><td class='column-3'><a href='mailto:TBD?subject=EPCNT%20contact%20'>TBD</a></td><td class='column-4'>903-771-0083</td>
+</tr>
+<tr class='row-81 even'>
+<td class='column-1'><a href='http://www.prosper-isd.net/' target='_blank' rel='noopener'>Prosper ISD</a></td><td class='column-2'>605 East 7th St. Prosper, TX 75078</td><td class='column-3'><a href='mailto:kdstemac@prosper-isd.net?subject=EPCNT%20contact%20'>Kellee Stemac</a></td><td class='column-4'>469-219-2010 Ext. 12114</td>
+</tr>
+<tr class='row-82 odd'>
+<td class='column-1'><a href='https://www.quinlanisd.net/' target='_blank' rel='noopener'>Quinlan ISD</a></td><td class='column-2'>401 E. Richmond Quinlan, TX 75474</td><td class='column-3'><a href='mailto:rebecca.pfeil@quinlanisd.net?subject=EPCNT%20contact%20'>Rebecca Pfeil</a></td><td class='column-4'>903-356-1203</td>
+</tr>
+<tr class='row-83 even'>
+<td class='column-1'><a href='http://www.redoakisd.org/' target='_blank' rel='noopener'>Red Oak ISD</a></td><td class='column-2'>P.O. Box 9000 Red Oak, TX 75154</td><td class='column-3'><a href='mailto:julie.phillips@redoakisd.org?subject=EPCNT%20contact%20'>Julie Phillips</a></td><td class='column-4'>972-617-2941</td>
+</tr>
+<tr class='row-84 odd'>
+<td class='column-1'><a href='https://responsiveed.com/' target='_blank' rel='noopener'>ResponsiveED</a></td><td class='column-2'>1301 Waters Ridge Drive Lewisville, TX 75057</td><td class='column-3'><a href='mailto:tstone@responsiveed.com?subject=EPCNT%20contact%20'>Teri Stone</a></td><td class='column-4'>972-316-3663</td>
+</tr>
+<tr class='row-85 even'>
+<td class='column-1'><a href='http://www.risd.org/' target='_blank' rel='noopener'>Richardson ISD</a></td><td class='column-2'>1123 S. Greenville Ave. Richardson, TX 75081</td><td class='column-3'><a href='mailto:melody.greig@risd.org?subject=EPCNT%20contact%20'>Melody Greig</a></td><td class='column-4'>469-593-0578</td>
+</tr>
+<tr class='row-86 odd'>
+<td class='column-1'><a href='http://www.rockwallisd.com/' target='_blank' rel='noopener'>Rockwall ISD</a></td><td class='column-2'>1050 Williams St. Rockwall, TX 75087</td><td class='column-3'><a href='mailto:jana.hunter@rockwallisd.org?subject=EPCNT%20contact%20'>Jana Hunter</a></td><td class='column-4'>972-771-0605 Ext. 7022</td>
+</tr>
+<tr class='row-87 even'>
+<td class='column-1'><a href='https://www.rcisd.org/' target='_blank' rel='noopener'>Royce City ISD</a></td><td class='column-2'>810 Old Greenville Rd. Royce City, TX 75189</td><td class='column-3'><a href='mailto:-?subject=EPCNT%20contact%20'>-</a></td><td class='column-4'>-</td>
+</tr>
+<tr class='row-88 odd'>
+<td class='column-1'><a href='https://sscisd.net/' target='_blank' rel='noopener'>S&S Consolidated ISD</a></td><td class='column-2'>P.O. Box 837 Sadler, TX 76264</td><td class='column-3'><a href='mailto:stephanie.maher@sscisd.net?subject=EPCNT%20contact%20'>Stephanie Maher</a></td><td class='column-4'>903-564-6051 Ext. 4009</td>
+</tr>
+<tr class='row-89 even'>
+<td class='column-1'><a href='https://www.sangerisd.net/' target='_blank' rel='noopener'>Sanger ISD</a></td><td class='column-2'>601 Elm St. Sanger, TX 76266</td><td class='column-3'><a href='mailto:monica.herren@sangerisd.net?subject=EPCNT%20contact%20'>Monica Herren</a></td><td class='column-4'>940-458-7438</td>
+</tr>
+<tr class='row-90 odd'>
+<td class='column-1'><a href='https://www.shermanisd.net/' target='_blank' rel='noopener'>Sherman ISD</a></td><td class='column-2'>P.O. Box 1176 Sherman, TX 75091-1176</td><td class='column-3'><a href='mailto:mtaylor@shermanisd.net?subject=EPCNT%20contact%20'>Marvin Taylor</a></td><td class='column-4'>903-891-6418</td>
+</tr>
+<tr class='row-91 even'>
+<td class='column-1'><a href='https://www.sville.us/' target='_blank' rel='noopener'>Stephenville ISD</a></td><td class='column-2'>2655 West Overhill Drive Stephenville, TX 76401</td><td class='column-3'><a href='mailto:julie.griffin@sville.us?subject=EPCNT%20contact%20'>Julie Griffin</a></td><td class='column-4'>254-968-7990</td>
+</tr>
+<tr class='row-92 odd'>
+<td class='column-1'><a href='http://www.terrellisd.org/' target='_blank' rel='noopener'>Terrell ISD</a></td><td class='column-2'>700 North Catherine Street Terrell, TX 75160</td><td class='column-3'><a href='mailto:donna.wilcox@terrellisd.org?subject=EPCNT%20contact%20'>Donna Wilcox</a></td><td class='column-4'>972-563-7504 Ext. 13323</td>
+</tr>
+<tr class='row-93 even'>
+<td class='column-1'><a href='http://www.TexansCan.org' target='_blank' rel='noopener'>Texas Can Academies</a></td><td class='column-2'>325 W. 12th St. Dallas, TX 75208</td><td class='column-3'><a href='mailto:mhamlett@texascan.org?subject=EPCNT%20contact%20'>Marian  Halett</a></td><td class='column-4'>214-944-1947</td>
+</tr>
+<tr class='row-94 odd'>
+<td class='column-1'><a href='https://www.uplifteducation.org/' target='_blank' rel='noopener'>Uplift Education</a></td><td class='column-2'>1825 Market Center Dallas, TX 75207</td><td class='column-3'><a href='mailto:sparmer@uplifteducation.org?subject=EPCNT%20contact%20'>Stephen Parmer</a></td><td class='column-4'>469-398-0148</td>
+</tr>
+<tr class='row-95 even'>
+<td class='column-1'><a href='http://www.venusisd.net/' target='_blank' rel='noopener'>Venus ISD</a></td><td class='column-2'>P.O. Box 364 Venus, TX 76084</td><td class='column-3'><a href='mailto:salazarm@venusisd.net?subject=EPCNT%20contact%20'>Michelle Salazar</a></td><td class='column-4'>972-366-3448</td>
+</tr>
+<tr class='row-96 odd'>
+<td class='column-1'><a href='http://www.wisd.org/' target='_blank' rel='noopener'>Waxahachie ISD</a></td><td class='column-2'>411 N. Gibson Street Waxahachie, TX 75165</td><td class='column-3'><a href='mailto:wross@wisd.org?subject=EPCNT%20contact%20'>Wendy Ross</a></td><td class='column-4'>972-923-4631</td>
+</tr>
+<tr class='row-97 even'>
+<td class='column-1'><a href='https://www.weatherfordisd.com/' target='_blank' rel='noopener'>Weatherford ISD</a></td><td class='column-2'>1100 Longhorn Drive Weatherford, TX 76086</td><td class='column-3'><a href='mailto:slandrum@weatherfordisd.com?subject=EPCNT%20contact%20'>Sharon Landrum</a></td><td class='column-4'>817-598-2801 Ext. 3019</td>
+</tr>
+<tr class='row-98 odd'>
+<td class='column-1'><a href='https://www.wsisd.com/' target='_blank' rel='noopener'>White Settlement ISD</a></td><td class='column-2'>8224 White Settlement Road White Settlement, TX 76108</td><td class='column-3'><a href='mailto:nancy.escobar@wsisd.net?subject=EPCNT%20contact%20'>Nancy Escobar</a></td><td class='column-4'>817-367-5305</td>
+</tr>
+<tr class='row-99 even'>
+<td class='column-1'><a href='https://www.wpisd.com' target='_blank' rel='noopener'>Wills Point ISD</a></td><td class='column-2'>338 W. North Commerce Wills Point, TX 75169</td><td class='column-3'><a href='mailto:jeff.russell@wpisd.com?subject=EPCNT%20contact%20'>Jeff Russell</a></td><td class='column-4'>903-873-5100 Ext. 7003</td>
+</tr>
+<tr class='row-100 odd'>
+<td class='column-1'><a href='http://www.wcisd.net/' target='_blank' rel='noopener'>Wolfe City</a></td><td class='column-2'>505 West Dallas St. Wolfe City, TX 75496</td><td class='column-3'><a href='mailto:richardsonv@wcisd.net?subject=EPCNT%20contact%20'>Vernon A. Richardson</a></td><td class='column-4'>903-496-7333</td>
+</tr>
+<tr class='row-101 even'>
+<td class='column-1'><a href='https://www.wylieisd.net/' target='_blank' rel='noopener'>Wylie ISD</a></td><td class='column-2'>951 S. Ballard St. Wylie, TX 75098</td><td class='column-3'><a href='mailto:gina.smilie@wylieisd.net?subject=EPCNT%20contact%20'>Gina Smilie</a></td><td class='column-4'>972-429-3020</td>
+</tr>
+
+</tbody>
+</table>
+
+</div>
+
+
+
+
+<div id='footer'>
+<hr />
+<p>EPCNT Educational Purchasing Cooperative of North Texas. &copy; 2024</p><p>Links to this site are permitted only as direct links displaying the full and correct URL. Rewriting or masking our URL when linking back to us or embedding our site, in part or full, into another site is not permitted and is a violation of the copyright. </p>
+<p>This site is optimized for and best viewed with the current version of Google chrome with a screen resolution of 1920 x 1080. But every reasonable effort is made to keep it functional for the current versions of most modern browsers and screen resolutions, including smart phones and tablets. However, the use of alternative browsers and devices may reduce and/or restrict functionality.</p>
+<p>Every reasonable effort has been made to ensure this site meets and/or exceeds all applicable provisions, standards, and guidelines of the</p>
+	<li>Web Content Accessibility Guidelines (WCAG)</li>
+	<li>Web Accessibility Initiative (WAI)</li>
+	<li>Americans with Disabilities Act (ADA)</li>
+	<li>United States Access Board</li>
+<p>as well as other authorities and organizations.</p>
+</div>
+</div>
+</body>
+</html>
+

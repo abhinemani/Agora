@@ -48,6 +48,13 @@
    "status": "missing",
    "url": null,
    "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "page:0d031584",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://www.kaufmancounty.net/AgendaCenter/ViewFile/Minutes/_08192025-17",
+   "why": "Browser check, access denied; August 19, 2025 court minutes that came up in the purchasing search"
   }
  ]
 }

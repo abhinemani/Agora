@@ -1,0 +1,185 @@
+{
+ "id": "gov_co_centennial",
+ "agency": "City of Centennial",
+ "state": "CO",
+ "entity": "municipality",
+ "read_on": "2026-12-25",
+ "docs": [
+  {
+   "id": "f545f1fc",
+   "label": "Procurement (city web page); 2026 Budget Appendix (Resolution 2025-R-69)",
+   "url": "https://www.centennialco.gov/Government/Departments/Finance/Procurement",
+   "file": null,
+   "sha": "",
+   "chars": 0,
+   "dated": "web page undated; budget appendix is for 2026",
+   "read_on": "2026-12-25",
+   "kind": "manual",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  }
+ ],
+ "rules": [
+  {
+   "id": "79946743c7",
+   "about": "amount",
+   "does": "requires",
+   "name": "Quotes",
+   "says": null,
+   "quote": "Requests for verbal or faxed quotations, written quotations and/or formal Invitations for Bid and Requests for Proposals may be used in competitive selection processes.",
+   "lead": null,
+   "cite": "Procurement, page web page",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "f545f1fc",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "2c6e1783a9",
+   "about": "amount",
+   "does": "requires",
+   "name": "Formal bid",
+   "says": null,
+   "quote": "As such, whenever practical, the City uses competitive methods for purchasing certain products and services, depending on the dollar value of the transaction.",
+   "lead": null,
+   "cite": "Procurement, page web page",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "f545f1fc",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "eaebfd08c3",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "the Budgeted Amount for most of the 2026 Projects exceeds the contracting authority of the City Manager",
+   "lead": null,
+   "cite": "2026 Budget Appendix, Resolution 2025-R-69, page 197",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "f545f1fc",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "c02af8d1f3",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "Sections 2-2-130(b)(1) and 2-2-130(c)(1) of the Centennial Municipal Code place limits on the authority of the City Manager",
+   "lead": null,
+   "cite": "August 18, 2026 council packet, Resolution 2026-R-22, page 50",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "f545f1fc",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "99163af987",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "We also utilize contracts established by the State of Colorado and other governmental cooperative agreements when it is in the best interest of the City.",
+   "lead": null,
+   "cite": "Procurement, page web page",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "f545f1fc",
+   "review": null,
+   "seen_on": "2026-12-25"
+  }
+ ],
+ "wanted": [
+  {
+   "kind": "manual",
+   "name": "Purchasing policy or manual",
+   "status": "read",
+   "url": "https://www.centennialco.gov/Government/Departments/Finance/Procurement",
+   "why": null
+  },
+  {
+   "kind": "code",
+   "name": "City code and charter on purchasing",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "signers",
+   "name": "Who can sign and approve, by amount",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "coop",
+   "name": "The vote or agreement to use each co-op",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "grants",
+   "name": "Rules for spending federal grants",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "card",
+   "name": "Purchasing card policy",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  }
+ ]
+}

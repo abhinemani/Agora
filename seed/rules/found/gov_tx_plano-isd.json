@@ -442,6 +442,13 @@
    "status": "missing",
    "url": null,
    "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "page:7e937363",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://pol.tasb.org (Plano ISD, policy CH (LOCAL); exact link not confirmed)",
+   "why": "Not attempted: the host pol.tasb.org refused every policy page tried for other districts in this list. A person can open and save it."
   }
  ]
 }

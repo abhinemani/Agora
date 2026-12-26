@@ -4,7 +4,7 @@
 
 import { gatherDocs, toSeek, wantedNow } from "../lib/agency-docs";
 import { answer, policyOf } from "../lib/found-review";
-import { foundFiles, mergeFound, type FoundFile, type FoundRule } from "../lib/found-rules";
+import { foundFiles, foundFor, mergeFound, type FoundFile, type FoundRule } from "../lib/found-rules";
 import { heldPolicy } from "../lib/local-rules";
 import { METROS } from "../lib/metros";
 import { outcomesIn, regionOf, rulesIn, type Outcome, type Region } from "../lib/region";
@@ -13,7 +13,7 @@ import { readAllRules, type Reading } from "../lib/rule-reader";
 import { bearsOn, searchRules } from "../lib/rule-search";
 import { allowedBy, look, type Seen } from "../lib/rule-watch";
 import { rulesReaching } from "../lib/rulebook";
-import { fromResearch, UNCHECKED, type Research } from "../lib/research-load";
+import { fromResearch, MAIN_LINK, readResearch, UNCHECKED, type Research } from "../lib/research-load";
 import type { Case, Check } from "./cases";
 
 const is = <T>(what: string, test: (v: T) => boolean): Check => (r) => (test(r.result as T) ? null : `expected ${what}`);
@@ -138,6 +138,30 @@ export const RULE_READER_CASES: Case[] = [
       is<Record<string, unknown>>("each quote unchecked until the document's own copy has it", (v) => v.bare === true && v.copy === "0,0,1"),
       is<Record<string, unknown>>("one amount read, and two left for a person", (v) => v.amounts === ">5000,none,>90000"),
       is<{ card: FoundFile["wanted"][number]; seek: string }>("the card policy a lead with its address, and the manual not searched for again", (v) => v.card.status === "found" && v.card.url !== null && v.seek === "code,signers,coop,grants,card"),
+    ],
+  },
+  {
+    id: "reader.guard.workbook",
+    task: "rules_extract",
+    title: "Research kept as a workbook loads too, says its links may name the wrong document, and every research file is found under its agency's own name",
+    canned: {},
+    run: async () => {
+      const link = "https://www.example.gov/manual.pdf";
+      const r = readResearch({
+        "Buying rules": [{ Agency: "Town of Example", Document: "Purchasing manual", "Effective or revised": 2024, "Source link": link, "Date read": NOW }],
+        "Exact quotes": [{ Agency: "Town of Example", Topic: "Quotes", Section: "Council memo", Page: 2, "Exact words": "For purchases over $5,000, the department shall obtain three written quotations.", "Main document link; section or notes name any other source": link }],
+        "Documents to save": [{ Agency: "Town of Example", Document: "To save by hand", Date: null, "Direct link": "https://www.example.gov/code", "How to get it": "Save by hand. The site bars automated readers" }],
+      });
+      const f = fromResearch(r, r.agencies[0], { id: "gov_co_example", name: "Town of Example", state: "CO", entity: "municipality" });
+      return {
+        doubts: f.rules[0].doubts, lead: f.wanted.some((w) => w.status === "found" && w.url === "https://www.example.gov/code"),
+        lost: foundFiles().filter((x) => foundFor(x.state, heldPolicy({ name: x.agency, state: x.state })?.agency ?? x.agency) !== x).map((x) => x.id),
+      };
+    },
+    expect: [
+      is<{ doubts: string[] }>("the quote unchecked, with the caution about its link", (v) => v.doubts.includes(UNCHECKED) && v.doubts.includes(MAIN_LINK)),
+      is<{ lead: boolean }>("the page to save by hand kept as a lead", (v) => v.lead),
+      is<{ lost: string[] }>("no research file out of reach of its agency's page", (v) => v.lost.length === 0),
     ],
   },
   {

@@ -1,0 +1,440 @@
+{
+ "id": "gov_co_northglenn",
+ "agency": "City of Northglenn",
+ "state": "CO",
+ "entity": "municipality",
+ "read_on": "2026-12-25",
+ "docs": [
+  {
+   "id": "e6cdd742",
+   "label": "City of Northglenn Purchasing Policy (attached to Resolution CR-184); Municipal Code Chapter 6, Articles 6-2 and 6-5",
+   "url": "https://webdocs.northglenn.org/file/94602/packet/Cr-184.pdf",
+   "file": null,
+   "sha": "",
+   "chars": 0,
+   "dated": "December 9, 2024 (Finance Memorandum #12-2024)",
+   "read_on": "2026-12-25",
+   "kind": "manual",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  }
+ ],
+ "rules": [
+  {
+   "id": "3ce5a65fb2",
+   "about": "amount",
+   "does": "exempts",
+   "name": "No quotes",
+   "says": null,
+   "quote": "All purchases under $10,000 will be made based on prices obtained from vendor hardcopy or online catalogs.",
+   "lead": null,
+   "cite": "Spending thresholds, page 4",
+   "amount": {
+    "from": null,
+    "above": false,
+    "to": 10000,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "e6cdd742",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "5965697211",
+   "about": "amount",
+   "does": "exempts",
+   "name": "No quotes",
+   "says": null,
+   "quote": "$0 - $9,999 $10,000 - $24,999 $25,000 > [...] Bid/Proposals None Required 3 Formal Quotes Sealed Bid Process (publication) Approval Authority Supervisor/Manager Department Director See Municipal Code Section 6-2-4 for City Manager spending authority or by City Council",
+   "lead": null,
+   "cite": "Spending thresholds table, page 4",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "e6cdd742",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "cf9b580f46",
+   "about": "amount",
+   "does": "requires",
+   "name": "Quotes",
+   "says": null,
+   "quote": "(Purchases from $10,000 to $24,999) - Formal quotations are to be requested from at least three vendors (whenever possible) for any purchase within this range.",
+   "lead": null,
+   "cite": "Spending thresholds, page 4",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "e6cdd742",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "3010dcc4de",
+   "about": "amount",
+   "does": "requires",
+   "name": "Formal bid",
+   "says": null,
+   "quote": "(Purchases more than $25,000) - All purchases of materials, supplies, equipment, and services with a value in excess of $25,000 shall be subject to competitive bid.",
+   "lead": null,
+   "cite": "Spending thresholds, page 4",
+   "amount": {
+    "from": 25000,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "e6cdd742",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "01ebff4d94",
+   "about": "amount",
+   "does": "requires",
+   "name": "Formal bid",
+   "says": null,
+   "quote": "All sales and purchases of City property, of whatever kind and nature, shall be based on competitive bidding whenever the estimated cost of the same exceeds twenty-five thousand dollars ($25,000.00).",
+   "lead": null,
+   "cite": "Code 6-5-2, page web page",
+   "amount": {
+    "from": 25000,
+    "above": false,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "e6cdd742",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "fce93349d9",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "The City Manager signing authority is up to $75,000.",
+   "lead": null,
+   "cite": "Signing authority, page 4",
+   "amount": {
+    "from": null,
+    "above": false,
+    "to": 75000,
+    "through": true
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "e6cdd742",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "4dc03395b3",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "All purchases including contracted personal services pursuant to this article shall be made only with approval of City Council if such purchase is in excess of seventy-five thousand dollars ($75,000.00), or is not included in the budget, or may obligate the City beyond the current fiscal year.",
+   "lead": null,
+   "cite": "Code 6-2-4 (Ord. 1506, 2008; 1716, 2016; 1840, 2022), page web page",
+   "amount": {
+    "from": 75000,
+    "above": false,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "e6cdd742",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "946c21b582",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "The City Manager or designee shall have authority to join with other governmental bodies to the extent authorized by the Municipal Code, including but not limited to, the State of Colorado, other local governments, and quasi-municipal corporations, in cooperative purchasing in the best interest of the City, providing the bids are obtained as the result of a competitive bid process.",
+   "lead": null,
+   "cite": "Cooperative Purchasing, page 8",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "e6cdd742",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "09fb822164",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "The City Manager shall have the authority to join with other governmental entities, including the State of Colorado, in cooperative purchasing in the best interests of the City, notwithstanding any provisions of this ordinance to the contrary.",
+   "lead": null,
+   "cite": "Code 6-2-3 (Ord. 824, 1986; 1697, 2015), page web page",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "e6cdd742",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "7acdafa9af",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "Sealed bids shall be obtained pursuant to section 6-5-2(a) except where Council shall determine by majority resolution of those present at the meeting that the public interest will best be served by joint purchase with or purchase from another unit of government.",
+   "lead": null,
+   "cite": "Code 6-5-2, page web page",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "e6cdd742",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "af2eafac9b",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "The City utilizes cooperative purchasing to leverage larger contracts. [...] a resolution authorizing the City Manager to issue purchase orders for capital equipment purchases budgeted for 2026.",
+   "lead": null,
+   "cite": "CR-70 fleet memo, April 27, 2026 (https://webdocs.northglenn.org/file/117707/packet/CR-70_Capital_Equipment_Fleet_Vehicles.pdf), page not noted",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "e6cdd742",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "793641011d",
+   "about": "exempt",
+   "does": "exempts",
+   "name": "Exceptions",
+   "says": null,
+   "quote": "When sole source or emergency procurement situations arise or when standard competitive processes are deemed non-practical, the City Manager or designee may enter noncompetitive negotiations in the best interest of the City.",
+   "lead": null,
+   "cite": "Noncompetitive Negotiation, page 9",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "e6cdd742",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "9877e81f89",
+   "about": "exempt",
+   "does": "exempts",
+   "name": "Exceptions",
+   "says": null,
+   "quote": "The following are exempt from the solicitation process: [...] Contracts for the services of consultants, lawyers, engineers, architects, accountants, City planners, economists, or public information specialists. [...] Contract for policies of insurance.",
+   "lead": null,
+   "cite": "Professional Service Agreements, page 9-10",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "e6cdd742",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "0847441214",
+   "about": "special",
+   "does": "adds",
+   "name": "Local preference",
+   "says": null,
+   "quote": "If two or more bids received are competitive in amount or unit price, and the quality and service is determined to be equal, the contract shall be awarded to a bidder having a place of business in the City of Northglenn.",
+   "lead": null,
+   "cite": "Local preference, page 8",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "e6cdd742",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "6a8c95312a",
+   "about": "special",
+   "does": "adds",
+   "name": "Local preference",
+   "says": null,
+   "quote": "The City Manager shall have the authority to solicit bids from vendors having a place of business in Northglenn to compare to those bids received from a cooperative purchasing arrangement with other governmental entities, and the City Manager is authorized to award a contract to a Northglenn business that can provide an equal or better price on the same product or equipment than that received as a result of a cooperative purchasing arrangement.",
+   "lead": null,
+   "cite": "Cooperative Purchasing, page 8",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "e6cdd742",
+   "review": null,
+   "seen_on": "2026-12-25"
+  }
+ ],
+ "wanted": [
+  {
+   "kind": "manual",
+   "name": "Purchasing policy or manual",
+   "status": "read",
+   "url": "https://webdocs.northglenn.org/file/94602/packet/Cr-184.pdf",
+   "why": null
+  },
+  {
+   "kind": "code",
+   "name": "City code and charter on purchasing",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "signers",
+   "name": "Who can sign and approve, by amount",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "coop",
+   "name": "The vote or agreement to use each co-op",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "grants",
+   "name": "Rules for spending federal grants",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "card",
+   "name": "Purchasing card policy",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  }
+ ]
+}

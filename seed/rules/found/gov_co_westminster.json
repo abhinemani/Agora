@@ -1,0 +1,144 @@
+{
+ "id": "gov_co_westminster",
+ "agency": "City of Westminster",
+ "state": "CO",
+ "entity": "municipality",
+ "read_on": "2026-12-25",
+ "docs": [
+  {
+   "id": "5d20e7c8",
+   "label": "Bidding Opportunities (Doing Business with the City)",
+   "url": "https://www.westminsterco.gov/652/Bidding-Opportunities",
+   "file": null,
+   "sha": "",
+   "chars": 0,
+   "dated": "not shown",
+   "read_on": "2026-12-25",
+   "kind": "manual",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  }
+ ],
+ "rules": [
+  {
+   "id": "5b42c5f11d",
+   "about": "amount",
+   "does": "requires",
+   "name": "Quotes",
+   "says": null,
+   "quote": "For transactions exceeding $10,000 and up to $50,000, each City Department may solicit, at a minimum, three documented quotes.",
+   "lead": null,
+   "cite": "City's Bid Process, page web page",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "5d20e7c8",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "bb33e2bf4d",
+   "about": "amount",
+   "does": "requires",
+   "name": "Formal bid",
+   "says": null,
+   "quote": "To ensure the responsible use of public funds, as well as fair, transparent and equitable competition for all vendors, the City shall issue an open, formal solicitation for goods and services exceeding $50,000.",
+   "lead": null,
+   "cite": "City's Bid Process, page web page",
+   "amount": {
+    "from": 50000,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "5d20e7c8",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "776f42a368",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "The city also uses contracts and price agreements established by the State of Colorado, the Multiple Assembly of Procurement Officials, and other cooperatives or agencies.",
+   "lead": null,
+   "cite": "Doing Business with the City, page web page",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "5d20e7c8",
+   "review": null,
+   "seen_on": "2026-12-25"
+  }
+ ],
+ "wanted": [
+  {
+   "kind": "manual",
+   "name": "Purchasing policy or manual",
+   "status": "read",
+   "url": "https://www.westminsterco.gov/652/Bidding-Opportunities",
+   "why": null
+  },
+  {
+   "kind": "code",
+   "name": "City code and charter on purchasing",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "signers",
+   "name": "Who can sign and approve, by amount",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "coop",
+   "name": "The vote or agreement to use each co-op",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "grants",
+   "name": "Rules for spending federal grants",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "card",
+   "name": "Purchasing card policy",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  }
+ ]
+}

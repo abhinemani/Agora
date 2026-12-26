@@ -1,0 +1,616 @@
+{
+ "id": "gov_az_pinal-county",
+ "agency": "Pinal County",
+ "state": "AZ",
+ "entity": "county",
+ "read_on": "2026-12-25",
+ "docs": [
+  {
+   "id": "82248faa",
+   "label": "Pinal County Procurement Code; read with Article 10 (Intergovernmental Procurement) and the Cooperative Contracts FAQ",
+   "url": "https://pinal.gov/DocumentCenter/View/359/Pinal-County-Procurement-Code-PDF",
+   "file": null,
+   "sha": "",
+   "chars": 0,
+   "dated": "Revised 4/22/2026 (Article 1); Article 3 pages dated 2/28/18",
+   "read_on": "2026-12-25",
+   "kind": "manual",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  }
+ ],
+ "rules": [
+  {
+   "id": "641ecc8d0a",
+   "about": "amount",
+   "does": "exempts",
+   "name": "No quotes",
+   "says": null,
+   "quote": "Purchases less than $5,000 may utilize a single selection process based on vendor contract, stock availability and delivery requirements.",
+   "lead": null,
+   "cite": "PC1-345.D.1, page 34",
+   "amount": {
+    "from": null,
+    "above": false,
+    "to": 5000,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "82248faa",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "0be4bd52f4",
+   "about": "amount",
+   "does": "requires",
+   "name": "Quotes",
+   "says": null,
+   "quote": "If practical, purchases estimated to cost $5,000 or more, but less than $50,000, shall be made in accordance with the following procedures: [...] The Procurement Officer shall solicit written quotations by issuing a Request for Quotations to at least three vendors, if possible.",
+   "lead": null,
+   "cite": "PC1-345.C, page 34",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "82248faa",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "d97729c994",
+   "about": "amount",
+   "does": "requires",
+   "name": "Quotes",
+   "says": null,
+   "quote": "If practical, purchases estimated to cost $50,000 or more, not exceeding $100,000, shall be made in accordance with the following procedures: [...] The Procurement Officer shall solicit written quotations by issuing a Request for Quotation to at least five vendors, if possible.",
+   "lead": null,
+   "cite": "PC1-345.B, page 33-34",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "82248faa",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "e43eb30735",
+   "about": "amount",
+   "does": "requires",
+   "name": "Formal bid",
+   "says": null,
+   "quote": "Any procurement other than a Procurement under Article 5, which does not exceed an aggregate dollar amount of $100,000 may be made in accordance with the following procedures except that the procurement shall be made with such competition as is practicable under the circumstances.",
+   "lead": null,
+   "cite": "PC1-345.A, page 33",
+   "amount": {
+    "from": 100000,
+    "above": false,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "82248faa",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "2e01df6c5a",
+   "about": "amount",
+   "does": "requires",
+   "name": "Formal bid",
+   "says": null,
+   "quote": "Unless otherwise authorized by law, all Pinal County contracts shall be awarded by competitive sealed bidding as provided in PC1-315, except as provided in PC1-328 through 355, PC1-371 through 377, and PC1-504 or as otherwise provided in this Code.",
+   "lead": null,
+   "cite": "PC1-314, page 20",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "82248faa",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "7615cd5a9d",
+   "about": "amount",
+   "does": "requires",
+   "name": "Formal bid",
+   "says": null,
+   "quote": "The following thresholds denote the procurement activity required based upon aggregate spend over the course of 12 months.",
+   "lead": null,
+   "cite": "Doing Business with Pinal County, page web page",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "82248faa",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "3969e8a561",
+   "about": "amount",
+   "does": "requires",
+   "name": "Formal bid",
+   "says": null,
+   "quote": "$100,000 plus | Formal Solicitation",
+   "lead": null,
+   "cite": "Doing Business with Pinal County, table, page web page",
+   "amount": {
+    "from": 100000,
+    "above": false,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "82248faa",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "014c18b6fb",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "The County Manager, or the Director, are authorized to: [...] execute and sign binding contracts on behalf of the County without prior Board of Supervisor approval in amounts not to exceed $250,000",
+   "lead": null,
+   "cite": "PC1-105.A, page 11",
+   "amount": {
+    "from": null,
+    "above": false,
+    "to": 250000,
+    "through": true
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "82248faa",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "f725be10c1",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "Except as provided in provision “A” above or specifically authorized elsewhere in this Code, all contracts must be approved by the Board of Supervisors.",
+   "lead": null,
+   "cite": "PC1-105.B, page 11",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "82248faa",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "ab981a4477",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "The County may participate in, sponsor, conduct or administer a cooperative purchasing agreement for the procurement of any materials or services with one or more public procurement units in accordance with an agreement entered into between the participants.",
+   "lead": null,
+   "cite": "Article 10 (separate PDF, dated 2/28/18), PC1-1003, page 74",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "82248faa",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "590bb7b738",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "All cooperative purchasing agreements entered into pursuant to this Article by Pinal County shall be approved by the Board of Supervisors or the Finance Director in accordance with delegated authority provisions.",
+   "lead": null,
+   "cite": "Article 10 (separate PDF, dated 2/28/18), PC1-1002, page 74",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "82248faa",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "c677c7bf73",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "Pinal County shall not use a state contract as a method for obtaining additional concessions or reduced prices for similar material or services.",
+   "lead": null,
+   "cite": "Article 10 (separate PDF, dated 2/28/18), PC1-1004(D), page 75",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "82248faa",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "fb8a4e3989",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "If the vendor has been awarded through a competitive solicitation by another entity on behalf of a cooperative organization of which we are a member or another public agency with which we have an Intergovernmental Agreement (IGA), you may be able to \"piggyback\" on that contract and avoid obtaining multiple quotes.",
+   "lead": null,
+   "cite": "Cooperative Contracts FAQ, page PDF, undated",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "82248faa",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "6d9d4e2c2e",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "1GPA, APEXUS PVP 340B, BuyBoard, Choice Partners, GSA, HGABUY, MMCAP, Mohave, NASPO, NCPA, NJPA, NPPGOV OMNIA Partners, S.A.V.E., Sourcewell, TIPS-USA",
+   "lead": null,
+   "cite": "Cooperative Contracts FAQ, page PDF, undated",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "82248faa",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "a1ceae5fd9",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "When a vendor provides their cooperative contract information to you, contact your assigned Buyer or Procurement Officer so that they can research the contract to ensure that it was competitively solicited, allows \"piggybacking\" and covers the item(s) and/or service(s) that you are seeking to purchase.",
+   "lead": null,
+   "cite": "Cooperative Contracts FAQ, page PDF, undated",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "82248faa",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "979618b42b",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "All cooperative purchases greater than $100,000 but less than $250,000 will be placed on the Purchasing Division Report as an informational item only.",
+   "lead": null,
+   "cite": "Cooperative Contracts FAQ, page PDF, undated",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "82248faa",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "427e763223",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "All cooperative purchases greater than $250,000 will be placed on the Purchasing Division Report for approval by the BOS prior to issuance of a PO.",
+   "lead": null,
+   "cite": "Cooperative Contracts FAQ, page PDF, undated",
+   "amount": {
+    "from": 250000,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "82248faa",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "69b39b7d7a",
+   "about": "exempt",
+   "does": "exempts",
+   "name": "Exceptions",
+   "says": null,
+   "quote": "The Director may make the determination that the sole source procedure set forth in PC1-348 shall be used if a commodity or service is available from only one vendor, and the purchase is estimated to cost not more than $100,000.",
+   "lead": null,
+   "cite": "PC1-346, page 35",
+   "amount": {
+    "from": null,
+    "above": false,
+    "to": 100000,
+    "through": true
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "82248faa",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "afd15e2279",
+   "about": "exempt",
+   "does": "exempts",
+   "name": "Exceptions",
+   "says": null,
+   "quote": "The Board of Supervisors may award a contract for a commodity or service that is available from more than one vendor without competition.",
+   "lead": null,
+   "cite": "PC1-350 (competition impracticable over $100,000), page 36",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "82248faa",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "1acb80ffd1",
+   "about": "exempt",
+   "does": "exempts",
+   "name": "Exceptions",
+   "says": null,
+   "quote": "All emergency procurements in excess of $100,000 must be approved by the County Manager or designee.",
+   "lead": null,
+   "cite": "PC1-353.B, page 37",
+   "amount": {
+    "from": 100000,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "82248faa",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "2b01a0bc7d",
+   "about": "exempt",
+   "does": "exempts",
+   "name": "Exceptions",
+   "says": null,
+   "quote": "Aggregate amount of the purchase does not exceed $50,000.",
+   "lead": null,
+   "cite": "PC1-354.B (used equipment), page 38",
+   "amount": {
+    "from": null,
+    "above": false,
+    "to": 50000,
+    "through": true
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "82248faa",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "e2a7a6430d",
+   "about": "fit",
+   "does": "adds",
+   "name": "Federal money",
+   "says": null,
+   "quote": "Nothing in this Code or in regulations or policies and procedures adopted under this Code shall prevent any County governmental unit from complying with the terms and conditions of any grant, gift, bequest or cooperative agreement.",
+   "lead": null,
+   "cite": "PC1-102.A, page 10",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": true,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "82248faa",
+   "review": null,
+   "seen_on": "2026-12-25"
+  }
+ ],
+ "wanted": [
+  {
+   "kind": "manual",
+   "name": "Purchasing policy or manual",
+   "status": "read",
+   "url": "https://pinal.gov/DocumentCenter/View/359/Pinal-County-Procurement-Code-PDF",
+   "why": null
+  },
+  {
+   "kind": "code",
+   "name": "Court or board orders on purchasing",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "signers",
+   "name": "Who can sign and approve, by amount",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "coop",
+   "name": "The vote or agreement to use each co-op",
+   "status": "found",
+   "url": "https://pinal.gov/DocumentCenter/View/359/Pinal-County-Procurement-Code-PDF",
+   "why": "Save by hand. readable, but everything after Article 3, section PC1-371 (page 45) lies beyond the length limit; save by hand"
+  },
+  {
+   "kind": "grants",
+   "name": "Rules for spending federal grants",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "card",
+   "name": "Purchasing card policy",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  }
+ ]
+}

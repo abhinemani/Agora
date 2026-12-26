@@ -1,0 +1,402 @@
+{
+ "id": "gov_az_chandler",
+ "agency": "City of Chandler",
+ "state": "AZ",
+ "entity": "municipality",
+ "read_on": "2026-12-25",
+ "docs": [
+  {
+   "id": "29a6d610",
+   "label": "Purchasing Procedures (city web page)",
+   "url": "https://www.chandleraz.gov/business/vendor-services/purchasing/purchasing-procedures",
+   "file": null,
+   "sha": "",
+   "chars": 0,
+   "dated": "not shown",
+   "read_on": "2026-12-25",
+   "kind": "manual",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  }
+ ],
+ "rules": [
+  {
+   "id": "6630b708d9",
+   "about": "amount",
+   "does": "requires",
+   "name": "Quotes",
+   "says": null,
+   "quote": "$10,000 - $99,999",
+   "lead": null,
+   "cite": "Solicitation Thresholds, page web page",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "29a6d610",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "9bf8ffb0e1",
+   "about": "amount",
+   "does": "requires",
+   "name": "Quotes",
+   "says": null,
+   "quote": "Three Quotes",
+   "lead": null,
+   "cite": "Solicitation Thresholds, page web page",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "29a6d610",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "895f428754",
+   "about": "amount",
+   "does": "requires",
+   "name": "Formal bid",
+   "says": null,
+   "quote": "$100,000 and above",
+   "lead": null,
+   "cite": "Solicitation Thresholds, page web page",
+   "amount": {
+    "from": 100000,
+    "above": false,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "29a6d610",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "5488d8d7ab",
+   "about": "amount",
+   "does": "requires",
+   "name": "Formal bid",
+   "says": null,
+   "quote": "Formal Solicitation",
+   "lead": null,
+   "cite": "Solicitation Thresholds, page web page",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "29a6d610",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "4a60697dca",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "$100,000",
+   "lead": null,
+   "cite": "City Council Approval Thresholds, page web page",
+   "amount": {
+    "from": 100000,
+    "above": false,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "29a6d610",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "889970df15",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "Contracts for materials, supplies, equipment, services and construction.",
+   "lead": null,
+   "cite": "City Council Approval Thresholds, page web page",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "29a6d610",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "6ab26ac752",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "Contracts for consulting services.",
+   "lead": null,
+   "cite": "City Council Approval Thresholds, page web page",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "29a6d610",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "a75856d4ca",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "The Central Procurement Office in the Management Services Department, Purchasing Division, conducts all procurements except procurements for construction and construction services.",
+   "lead": null,
+   "cite": "Council minutes, July 2018, item 6 background (Ordinance No. 4820), page 11",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "29a6d610",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "5ca345793d",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "utilizing The Cooperative Purchasing Network (TCPN) Contract No. R141801",
+   "lead": null,
+   "cite": "Council minutes, July 12, 2018, item 24, page 3",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "29a6d610",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "9085226391",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "utilizing the Maricopa County Contract No. 16015",
+   "lead": null,
+   "cite": "Council minutes, July 12, 2018, item 25, page 3",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "29a6d610",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "c3c4912259",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "utilizing City of Peoria Contract No. ACON29214C",
+   "lead": null,
+   "cite": "Council minutes, July 12, 2018, item 26, page 3",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "29a6d610",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "a7ef8141ba",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "utilizing National Intergovernmental Purchasing Alliance NIPA) Contract No. 150063-SK",
+   "lead": null,
+   "cite": "Council minutes, July 12, 2018, item 27, page 4",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "29a6d610",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "45f70a5595",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "City of Chandler",
+   "lead": null,
+   "cite": "S.A.V.E. member agency list, as of September 25, 2026 (kept by the City of Mesa), page PDF",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "29a6d610",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "1b5db08bc4",
+   "about": "exempt",
+   "does": "exempts",
+   "name": "Exceptions",
+   "says": null,
+   "quote": "SOLE SOURCE PURCHASE of sound system equipment",
+   "lead": null,
+   "cite": "Council minutes, July 12, 2018, item 28, page 4",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "29a6d610",
+   "review": null,
+   "seen_on": "2026-12-25"
+  }
+ ],
+ "wanted": [
+  {
+   "kind": "manual",
+   "name": "Purchasing policy or manual",
+   "status": "read",
+   "url": "https://www.chandleraz.gov/business/vendor-services/purchasing/purchasing-procedures",
+   "why": null
+  },
+  {
+   "kind": "code",
+   "name": "City code and charter on purchasing",
+   "status": "found",
+   "url": "https://library.municode.com/az/chandler/codes/code_of_ordinances",
+   "why": "Save by hand. Code host may not be read by automated tools; Chapter 3, sections 3-10 to 3-13, hold the full rules"
+  },
+  {
+   "kind": "signers",
+   "name": "Who can sign and approve, by amount",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "coop",
+   "name": "The vote or agreement to use each co-op",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "grants",
+   "name": "Rules for spending federal grants",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "card",
+   "name": "Purchasing card policy",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  }
+ ]
+}

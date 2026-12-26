@@ -1,0 +1,146 @@
+{
+ "id": "gov_az_valley-metro-regional-public-transportation-authority",
+ "agency": "Valley Metro Regional Public Transportation Authority",
+ "state": "AZ",
+ "entity": "special_district",
+ "read_on": "2026-12-25",
+ "docs": [
+  {
+   "id": "62eceb00",
+   "label": "Invitation for Bid: Buy America Bus Inspection Services (one solicitation, not the policy)",
+   "url": "https://procurement.opengov.com/portal/valleymetro/projects/288760/document",
+   "file": null,
+   "sha": "",
+   "chars": 0,
+   "dated": "Released September 28, 2026; later canceled, to be rebid",
+   "read_on": "2026-12-25",
+   "kind": "manual",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  }
+ ],
+ "rules": [
+  {
+   "id": "3da5780e64",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "upon award by the Board of Directors of Valley Metro, conditioned upon signature by an authorized representative, whichever is later.",
+   "lead": null,
+   "cite": "1.1, page web page",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "62eceb00",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "cc7455044d",
+   "about": "fit",
+   "does": "adds",
+   "name": "Federal money",
+   "says": null,
+   "quote": "small purchases at or below the Simplified Acquisition Threshold.",
+   "lead": null,
+   "cite": "1.19, page web page",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": true,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "62eceb00",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "504d88e9e5",
+   "about": "fit",
+   "does": "adds",
+   "name": "Federal money",
+   "says": null,
+   "quote": "Availability of FTA review of protests of Valley Metro procurement decisions is described in FTA Circular 4220.1G",
+   "lead": null,
+   "cite": "1.19, page web page",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": true,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "62eceb00",
+   "review": null,
+   "seen_on": "2026-12-25"
+  }
+ ],
+ "wanted": [
+  {
+   "kind": "manual",
+   "name": "Purchasing policy or manual",
+   "status": "read",
+   "url": "https://procurement.opengov.com/portal/valleymetro/projects/288760/document",
+   "why": null
+  },
+  {
+   "kind": "code",
+   "name": "The law that set it up, and its board's rules",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "signers",
+   "name": "Who can sign and approve, by amount",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "coop",
+   "name": "The vote or agreement to use each co-op",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "grants",
+   "name": "Rules for spending federal grants",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "card",
+   "name": "Purchasing card policy",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "page:4140425d",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://www.valleymetro.org/about/working-valley-metro/contracts-and-procurement/contracts-and-procurement-faq",
+   "why": "Save by hand. Page opens without its text; a person can open and save it"
+  }
+ ]
+}

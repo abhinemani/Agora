@@ -48,6 +48,13 @@
    "status": "missing",
    "url": null,
    "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "page:8b4dedce",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://irvingtx.gov/doing-business-with-irving",
+   "why": "City vendor page. Same reason."
   }
  ]
 }

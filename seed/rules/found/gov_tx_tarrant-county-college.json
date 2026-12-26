@@ -1,6 +1,6 @@
 {
  "id": "gov_tx_tarrant-county-college",
- "agency": "Tarrant County College District",
+ "agency": "Tarrant County College",
  "state": "TX",
  "entity": "higher_education",
  "read_on": "2026-12-25",
@@ -356,6 +356,13 @@
    "status": "missing",
    "url": null,
    "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "page:9f386631",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://pol.tasb.org/Policy/Code/1097?filter=CF",
+   "why": "Not attempted: the host pol.tasb.org refused every policy page tried for other districts in this list. A person can open and save it."
   }
  ]
 }

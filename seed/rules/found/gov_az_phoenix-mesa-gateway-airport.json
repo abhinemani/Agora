@@ -1,0 +1,575 @@
+{
+ "id": "gov_az_phoenix-mesa-gateway-airport",
+ "agency": "Mesa Gateway Airport Authority",
+ "state": "AZ",
+ "entity": "special_district",
+ "read_on": "2026-12-25",
+ "docs": [
+  {
+   "id": "37635bef",
+   "label": "Procurement Policy",
+   "url": "https://www.gatewayairport.com/wp-content/uploads/2026/07/procurement_policy.pdf",
+   "file": null,
+   "sha": "",
+   "chars": 0,
+   "dated": "Effective December 17, 2024",
+   "read_on": "2026-12-25",
+   "kind": "manual",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  }
+ ],
+ "rules": [
+  {
+   "id": "b1a1be7bac",
+   "about": "amount",
+   "does": "exempts",
+   "name": "No quotes",
+   "says": null,
+   "quote": "For purchases up to $10,000, PMGAA may obtain the goods or general services as needed without further formality.",
+   "lead": null,
+   "cite": "V(C)(1), page 11",
+   "amount": {
+    "from": null,
+    "above": false,
+    "to": 10000,
+    "through": true
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "37635bef",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "a6a1819340",
+   "about": "amount",
+   "does": "exempts",
+   "name": "No quotes",
+   "says": null,
+   "quote": "For purchases under $10,000, airport staff obtain at least one quote, where that price is fair and reasonable.",
+   "lead": null,
+   "cite": "How to Do Business With Gateway (vendor guide), page not shown",
+   "amount": {
+    "from": null,
+    "above": false,
+    "to": 10000,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "37635bef",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "29c6f2c3bf",
+   "about": "amount",
+   "does": "requires",
+   "name": "Quotes",
+   "says": null,
+   "quote": "Purchases exceeding $10,000 and up to $50,000. [...] the authorized employee shall obtain at least three written price quotes for the same or substantially similar items or services.",
+   "lead": null,
+   "cite": "V(C)(2), page 11",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "37635bef",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "7a7172b0a7",
+   "about": "amount",
+   "does": "requires",
+   "name": "Formal bid",
+   "says": null,
+   "quote": "For purchases of goods or general services that will exceed $50,000, the Purchasing Director shall require a Competitive Procurement process, except as otherwise provided in this Policy.",
+   "lead": null,
+   "cite": "V(C)(3), page 12",
+   "amount": {
+    "from": 50000,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "37635bef",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "9e6da24d34",
+   "about": "amount",
+   "does": "requires",
+   "name": "Formal bid",
+   "says": null,
+   "quote": "contracts with architects or engineers in excess of $500,000 require advertising and selection through an RFQ.",
+   "lead": null,
+   "cite": "V(D)(2), page 12",
+   "amount": {
+    "from": 500000,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "37635bef",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "f2b5c7d6d1",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "Except as provided in this policy, purchases or contracts that exceed $50,000 may not be awarded without the Board's prior approval.",
+   "lead": null,
+   "cite": "IV, page 9",
+   "amount": {
+    "from": 50000,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "37635bef",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "7fe9cc0da4",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "The Executive Director/CEO will delegate purchasing authorizations, including spending limits to designated PMGAA staff at the beginning of each fiscal year.",
+   "lead": null,
+   "cite": "IV, page 9",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "37635bef",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "28d87877c9",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "leases and amendments where rent exceeds $50,000 annually require the approval of the Board.",
+   "lead": null,
+   "cite": "Resolution 16-47, Agreement Approval Authority, page 1",
+   "amount": {
+    "from": 50000,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "37635bef",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "605499b365",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "When appropriate for the procurement or use of common or shared goods and services, PMGAA may, where appropriate, enter into intergovernmental agreements or cooperative purchasing agreements with state and local governments and other procurement units for the procurement transactions.",
+   "lead": null,
+   "cite": "VI(G), page 20",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "37635bef",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "fdc815614c",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "Documented procurement actions of this type will meet the competition requirements of this policy.",
+   "lead": null,
+   "cite": "VI(G), page 20",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "37635bef",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "99f468502d",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "The Purchasing Director or designee shall exercise reasonable efforts to ensure that the original contract was solicited with the intent to be used for cooperative procurement, that the process was conducted in a manner consistent with this policy, and that the contract provides the best value for PMGAA.",
+   "lead": null,
+   "cite": "VI(G), page 21",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "37635bef",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "d06479dab4",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "MGAA participates in many cooperative purchase agreements, including the State of Arizona [...] National Cooperative Purchasing Alliance, [...] other political subdivisions with cooperative language in their bids.",
+   "lead": null,
+   "cite": "How to Do Business With Gateway (vendor guide), page not shown",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "37635bef",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "80af7be88e",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "MGAA is also a member of the Strategic Alliance for Volume Expenditures (SAVE),",
+   "lead": null,
+   "cite": "How to Do Business With Gateway (vendor guide), page not shown",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "37635bef",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "dea058f7ec",
+   "about": "exempt",
+   "does": "exempts",
+   "name": "Exceptions",
+   "says": null,
+   "quote": "The following items are excluded from the requirement of multiple quotes or competitive selection.",
+   "lead": null,
+   "cite": "V(K), page 14",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "37635bef",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "d18a2135d4",
+   "about": "exempt",
+   "does": "exempts",
+   "name": "Exceptions",
+   "says": null,
+   "quote": "11. Hardware and software upgrades, licensing renewals and maintenance support.",
+   "lead": null,
+   "cite": "V(K), page 14",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "37635bef",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "f36b2d2265",
+   "about": "exempt",
+   "does": "exempts",
+   "name": "Exceptions",
+   "says": null,
+   "quote": "When there is only one person or entity capable of providing a particular good or service, or when sole source procurement is needed to maintain program continuity or compatibility with existing equipment, these circumstances must be documented.",
+   "lead": null,
+   "cite": "VI(B), page 16",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "37635bef",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "e2b55f1d37",
+   "about": "exempt",
+   "does": "exempts",
+   "name": "Exceptions",
+   "says": null,
+   "quote": "A written determination of the basis for the emergency must be included in the procurement file, and if the procurement exceeds 10,000, a report explaining the emergency and the procurement's outcome must be made to the Board at the next scheduled Board meeting.",
+   "lead": null,
+   "cite": "V(I), page 13",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "37635bef",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "9a739b2368",
+   "about": "fit",
+   "does": "adds",
+   "name": "Federal money",
+   "says": null,
+   "quote": "do not exceed the micro-purchase threshold of $10,000",
+   "lead": null,
+   "cite": "V(B)(1), page 10",
+   "amount": {
+    "from": 10000,
+    "above": false,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": true,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "37635bef",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "c062f6aa6d",
+   "about": "fit",
+   "does": "adds",
+   "name": "Federal money",
+   "says": null,
+   "quote": "Purchases exceeding the Micro-purchase threshold and up to $50,000. [...] the authorized employee will obtain at least three price or rate quotes from qualified sources",
+   "lead": null,
+   "cite": "V(B)(2), page 10-11",
+   "amount": {
+    "from": null,
+    "above": false,
+    "to": 50000,
+    "through": true
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": true,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "37635bef",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "b19eb45cd6",
+   "about": "fit",
+   "does": "adds",
+   "name": "Federal money",
+   "says": null,
+   "quote": "For procurements under the Simplified Acquisition Threshold (SAT), set at 2 CFR Part 2, Subpart 2.1, which is currently set at $250,000, PMGAA shall obtain an adequate number of price quotes for the same or substantially similar services.",
+   "lead": null,
+   "cite": "V(B)(5), page 11",
+   "amount": {
+    "from": 250000,
+    "above": false,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": true,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "37635bef",
+   "review": null,
+   "seen_on": "2026-12-25"
+  }
+ ],
+ "wanted": [
+  {
+   "kind": "manual",
+   "name": "Purchasing policy or manual",
+   "status": "read",
+   "url": "https://www.gatewayairport.com/wp-content/uploads/2026/07/procurement_policy.pdf",
+   "why": null
+  },
+  {
+   "kind": "code",
+   "name": "The law that set it up, and its board's rules",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "signers",
+   "name": "Who can sign and approve, by amount",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "coop",
+   "name": "The vote or agreement to use each co-op",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "grants",
+   "name": "Rules for spending federal grants",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "card",
+   "name": "Purchasing card policy",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  }
+ ]
+}

@@ -1,0 +1,130 @@
+{
+ "id": "gov_co_jefferson-county",
+ "agency": "Jefferson County",
+ "state": "CO",
+ "entity": "county",
+ "read_on": "2026-12-25",
+ "docs": [
+  {
+   "id": "b3d8ade2",
+   "label": "Second source: Procurement Procedures, December 2026",
+   "url": "https://www.jeffco.us/DocumentCenter/View/303/Purchasing-Procedure-PDF",
+   "file": "jefferson-county-co-procurement-procedures.pdf",
+   "sha": "61eb7c29ec455819",
+   "chars": 333362,
+   "dated": null,
+   "read_on": "2026-12-25",
+   "kind": "manual",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  },
+  {
+   "id": "10fb7abe",
+   "label": "Procurement Policy, read with the Purchasing Procedure",
+   "url": "https://www.jeffco.us/DocumentCenter/View/302/Procurement-Policy-PDF",
+   "file": "jefferson-county-co-procurement-policy.pdf",
+   "sha": "0bab7a0278e083b2",
+   "chars": 16887,
+   "dated": "Policy effective December 8, 2026; procedures revised December 2026",
+   "read_on": "2026-12-25",
+   "kind": "manual",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  }
+ ],
+ "rules": [
+  {
+   "id": "2f154398ce",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "Goods or services may be purchased through contracts or price agreements established by a governmental procurement entity or purchasing cooperative that has completed a competitive solicitation and award.",
+   "lead": null,
+   "cite": "Procurement Procedures, December 2026",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [],
+   "doc": "b3d8ade2",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "3d238c5120",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": ">$500,000 Board of County Commissioners",
+   "lead": null,
+   "cite": "Procurement Policy, approval chart",
+   "amount": {
+    "from": 500000,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [],
+   "doc": "10fb7abe",
+   "review": null,
+   "seen_on": "2026-12-25"
+  }
+ ],
+ "wanted": [
+  {
+   "kind": "manual",
+   "name": "Purchasing policy or manual",
+   "status": "read",
+   "url": "https://www.jeffco.us/DocumentCenter/View/303/Purchasing-Procedure-PDF",
+   "why": null
+  },
+  {
+   "kind": "code",
+   "name": "Court or board orders on purchasing",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "signers",
+   "name": "Who can sign and approve, by amount",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "coop",
+   "name": "The vote or agreement to use each co-op",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "grants",
+   "name": "Rules for spending federal grants",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "card",
+   "name": "Purchasing card policy",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  }
+ ]
+}

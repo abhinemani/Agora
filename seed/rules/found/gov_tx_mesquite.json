@@ -410,6 +410,13 @@
    "status": "missing",
    "url": null,
    "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "page:d7281bf3",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://www.cityofmesquite.com/DocumentCenter/View/9783",
+   "why": "Purchasing Manual is a scanned file with no readable text; needs a person or text recognition"
   }
  ]
 }

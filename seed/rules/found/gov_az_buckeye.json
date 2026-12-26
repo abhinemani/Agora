@@ -1,0 +1,253 @@
+{
+ "id": "gov_az_buckeye",
+ "agency": "City of Buckeye",
+ "state": "AZ",
+ "entity": "municipality",
+ "read_on": "2026-12-25",
+ "docs": [
+  {
+   "id": "951f5f46",
+   "label": "How to Do Business With Buckeye (city web page)",
+   "url": "https://www.buckeyeaz.gov/government/finance/purchasing/how-to-do-business-with-buckeye",
+   "file": null,
+   "sha": "",
+   "chars": 0,
+   "dated": "No date shown; stored copy, date unknown",
+   "read_on": "2026-12-25",
+   "kind": "manual",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  }
+ ],
+ "rules": [
+  {
+   "id": "ee3fd6053d",
+   "about": "amount",
+   "does": "exempts",
+   "name": "No quotes",
+   "says": null,
+   "quote": "Competitive quotations are not required for purchases of goods & services or repairs/maintenance under $10,000.",
+   "lead": null,
+   "cite": "How to Do Business With Buckeye, page web page",
+   "amount": {
+    "from": null,
+    "above": false,
+    "to": 10000,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "951f5f46",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "ed1c7679c3",
+   "about": "amount",
+   "does": "requires",
+   "name": "Quotes",
+   "says": null,
+   "quote": "Informal competitive quotes are obtained for the purchase of goods and services or repairs/maintenance [...] between $10,000 and $100,000 in value.",
+   "lead": null,
+   "cite": "How to Do Business With Buckeye, page web page",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "951f5f46",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "04ee2254b8",
+   "about": "amount",
+   "does": "requires",
+   "name": "Quotes",
+   "says": null,
+   "quote": "Quotations will be solicited from at least three sources, when available.",
+   "lead": null,
+   "cite": "How to Do Business With Buckeye, page web page",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "951f5f46",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "91563b8355",
+   "about": "amount",
+   "does": "requires",
+   "name": "Quotes",
+   "says": null,
+   "quote": "Responses to a quote request exceeding $25,000 must be in writing.",
+   "lead": null,
+   "cite": "How to Do Business With Buckeye, page web page",
+   "amount": {
+    "from": 25000,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "951f5f46",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "9c91e9ae45",
+   "about": "amount",
+   "does": "requires",
+   "name": "Formal bid",
+   "says": null,
+   "quote": "One option used for the purchase of goods and services or repair/maintenance exceeding $100,000.",
+   "lead": null,
+   "cite": "How to Do Business With Buckeye, page web page",
+   "amount": {
+    "from": 100000,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "951f5f46",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "820224b568",
+   "about": "amount",
+   "does": "requires",
+   "name": "Formal bid",
+   "says": null,
+   "quote": "(exceeding $100,000 for any professional service or exceeding $500,000 for Architectural and Engineering services).",
+   "lead": null,
+   "cite": "How to Do Business With Buckeye, page web page",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "951f5f46",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "20a4a96dbd",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "Town of Buckeye",
+   "lead": null,
+   "cite": "S.A.V.E. member agency list, as of September 25, 2026 (kept by the City of Mesa), page PDF",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "951f5f46",
+   "review": null,
+   "seen_on": "2026-12-25"
+  }
+ ],
+ "wanted": [
+  {
+   "kind": "manual",
+   "name": "Purchasing policy or manual",
+   "status": "read",
+   "url": "https://www.buckeyeaz.gov/government/finance/purchasing/how-to-do-business-with-buckeye",
+   "why": null
+  },
+  {
+   "kind": "code",
+   "name": "City code and charter on purchasing",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "signers",
+   "name": "Who can sign and approve, by amount",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "coop",
+   "name": "The vote or agreement to use each co-op",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "grants",
+   "name": "Rules for spending federal grants",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "card",
+   "name": "Purchasing card policy",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "page:ffae2b71",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://www.buckeyeaz.gov/business/construction-contracting/contracting-purchasing",
+   "why": "Save by hand. Site's robots file could not be fetched, so not opened; the city's procurement page"
+  }
+ ]
+}

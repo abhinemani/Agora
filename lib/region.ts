@@ -82,7 +82,7 @@ const groupsIn = (id: string) => (data.regions as Record<string, { groups: { id:
 /** The documents still to find for one agency: what the last search left open, or the whole list when nobody has looked. */
 export function gapsOf(state: string, name: string, entity: EntityType): RegionAgency["gaps"] {
   const held = heldPolicy({ name, state });
-  const found = foundFor(state, name);
+  const found = foundFor(state, held?.agency ?? name);
   const kinds = wantedFor(entity);
   // For an agency read by hand, a person has already written down what is missing.
   const lead = (w: Wanted) => ({ name: w.name, holds: kinds.find((k) => k.kind === w.kind)?.holds ?? null, url: w.url, why: w.why });
@@ -96,7 +96,7 @@ export function gapsOf(state: string, name: string, entity: EntityType): RegionA
 
 function agency(m: Metro, a: { id: string | null; name: string; entity: EntityType; size: number; kind?: string }, local: string[]): RegionAgency {
   const held = heldPolicy({ name: a.name, state: m.state });
-  const found = foundFor(m.state, a.name);
+  const found = foundFor(m.state, held?.agency ?? a.name);
   const waiting = found?.rules.filter((r) => !r.review).length ?? 0;
   const mine = membershipsOf({ name: a.name, state: m.state, entity: a.entity });
   const state = STATE_READ.includes(a.entity) && a.kind === undefined;

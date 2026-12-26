@@ -1,0 +1,424 @@
+{
+ "id": "gov_co_aurora-public-schools",
+ "agency": "Aurora Public Schools",
+ "state": "CO",
+ "entity": "school_district",
+ "read_on": "2026-12-25",
+ "docs": [
+  {
+   "id": "dd1fa719",
+   "label": "DJB Purchasing Guidelines, with regulations DJB-1-R (Purchasing Guidelines) and DJB-2-R (Solicitation Guidelines)",
+   "url": "https://cdnsm5-ss20.sharpschool.com/UserFiles/Servers/Server_3217444/File/policies/DJB.pdf",
+   "file": null,
+   "sha": "",
+   "chars": 0,
+   "dated": "DJB revised May 2024; DJB-1-R and DJB-2-R revised July 2022",
+   "read_on": "2026-12-25",
+   "kind": "manual",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  }
+ ],
+ "rules": [
+  {
+   "id": "b876ee8121",
+   "about": "amount",
+   "does": "exempts",
+   "name": "No quotes",
+   "says": null,
+   "quote": "Less than $20,000: This would be considered a small-dollar purchase that may be awarded at the Purchasing Department buyer’s discretion.",
+   "lead": null,
+   "cite": "DJB-2-R, page 1",
+   "amount": {
+    "from": null,
+    "above": false,
+    "to": 20000,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "dd1fa719",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "6b51f4aa9a",
+   "about": "amount",
+   "does": "requires",
+   "name": "Quotes",
+   "says": null,
+   "quote": "Any procurement of goods or services exceeding $20,000 but not exceeding $100,000 may be awarded in accordance with informal procurement procedures.",
+   "lead": null,
+   "cite": "DJB-2-R, page 1",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "dd1fa719",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "39e57a244f",
+   "about": "amount",
+   "does": "requires",
+   "name": "Quotes",
+   "says": null,
+   "quote": "When conducting an informal procurement, the purchaser shall seek at least three informally solicited competitive price quotes or competitive proposals from prospective contractors.",
+   "lead": null,
+   "cite": "DJB-2-R, page 2",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "dd1fa719",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "08e26c0e6f",
+   "about": "amount",
+   "does": "requires",
+   "name": "Formal bid",
+   "says": null,
+   "quote": "Greater than $100,000: Formal bid/proposal.",
+   "lead": null,
+   "cite": "DJB-2-R, page 1",
+   "amount": {
+    "from": 100000,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "dd1fa719",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "a0776c9f84",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "Department leaders, including the principal, director, program manager, or designee, can sign contracts up to $24,999.",
+   "lead": null,
+   "cite": "DJB, Signing Authority, page not numbered",
+   "amount": {
+    "from": null,
+    "above": false,
+    "to": 24999,
+    "through": true
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "dd1fa719",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "38a239320f",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "The Division Chief must sign any contract equal to or more than $25,000 up to $749,999.",
+   "lead": null,
+   "cite": "DJB, Signing Authority, page not numbered",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "dd1fa719",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "f2dc47ac19",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "Any contract equal to or more than $750,000 requires board approval first",
+   "lead": null,
+   "cite": "DJB, Signing Authority, page not numbered",
+   "amount": {
+    "from": 750000,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "dd1fa719",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "436e674a3b",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "$750,000 and over Purchase Order Must be approved by the board.",
+   "lead": null,
+   "cite": "DJB-1-R, Purchase Authorization, page 2",
+   "amount": {
+    "from": 750000,
+    "above": false,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "dd1fa719",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "7933c10738",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "Cooperative purchasing with other school districts or governmental agencies is encouraged.",
+   "lead": null,
+   "cite": "DJB-1-R, page 1",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "dd1fa719",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "72fb24b0d7",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "Purchases are made in cooperation with federal, state, other local government units, other school districts, the Cooperative Education Purchasing Council, U.S. communities, Western States Contracting Alliance or the Multiple Assembly of Procurement Officials when it is in the best economic interest of the District as determined by the Director of Materials Management.",
+   "lead": null,
+   "cite": "DJB-1-R, item 5, page 4",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "dd1fa719",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "e1c3aa473b",
+   "about": "exempt",
+   "does": "exempts",
+   "name": "Exceptions",
+   "says": null,
+   "quote": "The Director of Materials Management or designee is responsible for approval of requests for sole source purchases.",
+   "lead": null,
+   "cite": "DJB-1-R, page 3",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "dd1fa719",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "2954750a38",
+   "about": "exempt",
+   "does": "exempts",
+   "name": "Exceptions",
+   "says": null,
+   "quote": "In the case of an emergency requiring the immediate purchase of goods or services, the employee managing the emergency shall have the authority to authorize the purchase of necessary goods or services in the open market regardless of the amount of the purchase.",
+   "lead": null,
+   "cite": "DJB-1-R, page 5",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "dd1fa719",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "e47a6b362c",
+   "about": "special",
+   "does": "adds",
+   "name": "Local preference",
+   "says": null,
+   "quote": "If a non-resident bidder is from a state that gives a preference to its own resident bidders, a comparable percentage disadvantage shall be applied to the bid.",
+   "lead": null,
+   "cite": "DJB-2-R, Resident Bidder Reciprocity, page 3",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "dd1fa719",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "f347aeb2eb",
+   "about": "special",
+   "does": "adds",
+   "name": "Local preference",
+   "says": null,
+   "quote": "Colorado labor shall perform at least 80 percent of the work of each separate construction phase for any public works contract.",
+   "lead": null,
+   "cite": "DJB-2-R, page 3",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "dd1fa719",
+   "review": null,
+   "seen_on": "2026-12-25"
+  }
+ ],
+ "wanted": [
+  {
+   "kind": "code",
+   "name": "Board policy on purchasing",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "manual",
+   "name": "Purchasing policy or manual",
+   "status": "read",
+   "url": "https://cdnsm5-ss20.sharpschool.com/UserFiles/Servers/Server_3217444/File/policies/DJB.pdf",
+   "why": null
+  },
+  {
+   "kind": "signers",
+   "name": "Who can sign and approve, by amount",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "coop",
+   "name": "The vote or agreement to use each co-op",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "grants",
+   "name": "Rules for spending federal grants",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "card",
+   "name": "Purchasing card policy",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "page:944d77fb",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://docs.google.com/document/d/1I08ex4fE7ZiWKRUG7VisDLdQWjFqNiRo2YhxdnabPD4/",
+   "why": "Save by hand. Aurora 'Purchasing Guidelines': host's robots rules bar automated reading"
+  }
+ ]
+}

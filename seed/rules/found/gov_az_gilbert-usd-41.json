@@ -1,0 +1,169 @@
+{
+ "id": "gov_az_gilbert-usd-41",
+ "agency": "Gilbert Public Schools",
+ "state": "AZ",
+ "entity": "school_district",
+ "read_on": "2026-12-25",
+ "docs": [
+  {
+   "id": "0178ae8f",
+   "label": "Purchasing page",
+   "url": "https://www.gilbertschools.net/about/purchasing",
+   "file": null,
+   "sha": "",
+   "chars": 0,
+   "dated": "No date shown",
+   "read_on": "2026-12-25",
+   "kind": "manual",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  }
+ ],
+ "rules": [
+  {
+   "id": "ea483c6b3e",
+   "about": "amount",
+   "does": "requires",
+   "name": "Formal bid",
+   "says": null,
+   "quote": "Invitation for Bids (IFB) and Request for Proposals (RFP) are officially issued by the District.",
+   "lead": null,
+   "cite": "Bids, page web page",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "0178ae8f",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "757fefa9ff",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "Find out information on what GPPCS is, and see a listing of available contracts.",
+   "lead": null,
+   "cite": "GPPCS, page web page",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "0178ae8f",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "dfe1b64262",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "Find information on the cooperative, as well as contracts awarded and more.",
+   "lead": null,
+   "cite": "MESC, page web page",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "0178ae8f",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "d68a69e386",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "Find out more about this purchasing cooperative, and see a listing of available contracts.",
+   "lead": null,
+   "cite": "S.A.V.E., page web page",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "0178ae8f",
+   "review": null,
+   "seen_on": "2026-12-25"
+  }
+ ],
+ "wanted": [
+  {
+   "kind": "code",
+   "name": "Board policy on purchasing",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "manual",
+   "name": "Purchasing policy or manual",
+   "status": "read",
+   "url": "https://www.gilbertschools.net/about/purchasing",
+   "why": null
+  },
+  {
+   "kind": "signers",
+   "name": "Who can sign and approve, by amount",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "coop",
+   "name": "The vote or agreement to use each co-op",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "grants",
+   "name": "Rules for spending federal grants",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "card",
+   "name": "Purchasing card policy",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "page:15e67ff2",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://policy.azsba.org/asba/diff/diffFullnepn1gilbert.html",
+   "why": "Save by hand. The policy host's robots file could not be read, so the site was skipped; it is the host for Arizona school board policies"
+  }
+ ]
+}

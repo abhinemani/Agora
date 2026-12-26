@@ -454,6 +454,13 @@
    "status": "missing",
    "url": null,
    "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "page:62275151",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://www.elliscountytx.gov/DocumentCenter/View/4203",
+   "why": "Scanned file with no readable text; needs a person or text recognition"
   }
  ]
 }

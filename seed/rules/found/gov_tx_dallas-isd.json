@@ -579,6 +579,13 @@
    "status": "missing",
    "url": null,
    "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "page:d2781b0e",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://www.dallasisd.org/departments/procurement/contracts-forms-ead-login/procurement-faq",
+   "why": "Staff log-in required."
   }
  ]
 }

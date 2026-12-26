@@ -300,6 +300,20 @@
    "status": "missing",
    "url": null,
    "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "page:cef4aa80",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://inside.collin.edu/purchasing/general_procedures.html",
+   "why": "The site's robots file could not be read, so no page on this host was opened."
+  },
+  {
+   "kind": "page:f7b9481f",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://inside.collin.edu/purchasing/pdfs/Frequently_Asked_Questions_3.pdf",
+   "why": "Same host: robots file could not be read."
   }
  ]
 }

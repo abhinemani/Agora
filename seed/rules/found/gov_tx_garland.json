@@ -9,9 +9,9 @@
    "id": "77c6d79b",
    "label": "2026 City Council Rules and Policies (approval level), read with City Auditor report 202303 (April 2023)",
    "url": "https://www.garlandtx.gov/DocumentCenter/View/23163/2026-Council-rules-of-order-and-policies-FINAL-APPROVED",
-   "file": null,
-   "sha": "",
-   "chars": 0,
+   "file": "garland-council-policies-2026.pdf",
+   "sha": "26c4abc494982351",
+   "chars": 171216,
    "dated": "Council policies: 2026. Audit: April 27, 2023",
    "read_on": "2026-12-25",
    "kind": "manual",
@@ -57,9 +57,7 @@
    "way": "any",
    "federal": false,
    "things": [],
-   "doubts": [
-    "Quoted by the research, and not yet compared with the document."
-   ],
+   "doubts": [],
    "doc": "77c6d79b",
    "review": null,
    "seen_on": "2026-12-25"

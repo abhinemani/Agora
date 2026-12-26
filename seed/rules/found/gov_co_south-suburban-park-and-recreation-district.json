@@ -1,0 +1,292 @@
+{
+ "id": "gov_co_south-suburban-park-and-recreation-district",
+ "agency": "South Suburban Park and Recreation District",
+ "state": "CO",
+ "entity": "special_district",
+ "read_on": "2026-12-25",
+ "docs": [
+  {
+   "id": "95ca79eb",
+   "label": "2027 Budget: Authority to Contract and Procure; Bidding Requirements",
+   "url": "https://www.ssprd.org/Portals/0/Accounting/2027-Budget.pdf",
+   "file": null,
+   "sha": "",
+   "chars": 0,
+   "dated": "Bidding policy approved by the Board June 10, 2026",
+   "read_on": "2026-12-25",
+   "kind": "manual",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  }
+ ],
+ "rules": [
+  {
+   "id": "6ab632a421",
+   "about": "amount",
+   "does": "requires",
+   "name": "Quotes",
+   "says": null,
+   "quote": "$10,000 - $59,999 At least three verbal bids or price quotations are required.",
+   "lead": null,
+   "cite": "Bidding Requirements, page 51",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "95ca79eb",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "f0218be3b9",
+   "about": "amount",
+   "does": "exempts",
+   "name": "No quotes",
+   "says": null,
+   "quote": "A Verbal Bid Record form (VBR) must be completed for purchases or services of $10,000 or more.",
+   "lead": null,
+   "cite": "Verbal Bid Record, page 51-52",
+   "amount": {
+    "from": 10000,
+    "above": false,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "95ca79eb",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "a28f8531b8",
+   "about": "amount",
+   "does": "requires",
+   "name": "Formal bid",
+   "says": null,
+   "quote": "$60,000 & above A minimum of three written bids are required, along with Department Director approval.",
+   "lead": null,
+   "cite": "Bidding Requirements, page 51",
+   "amount": {
+    "from": 60000,
+    "above": false,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "95ca79eb",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "138dbf5452",
+   "about": "amount",
+   "does": "requires",
+   "name": "Formal bid",
+   "says": null,
+   "quote": "$120,000 & above Staff shall follow the formal bid procedure for construction contracts for work or material, or both, involving an expense of $120,000 or more as required by § 32-1-1001(d)(I) or § 32-1-1801 et seq., CRS.",
+   "lead": null,
+   "cite": "Bidding Requirements, Construction Contracts, page 51",
+   "amount": {
+    "from": 120000,
+    "above": false,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "95ca79eb",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "fba3b1b7a4",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "Under the direction of the Board of Directors, the Executive Director is responsible for awarding all contracts",
+   "lead": null,
+   "cite": "Authority to Contract and Procure, page 50",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "95ca79eb",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "885d3bae20",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "The Executive Director may delegate this responsibility to District staff as deemed necessary and appropriate.",
+   "lead": null,
+   "cite": "Authority to Contract and Procure, page 50",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "95ca79eb",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "3ec4fd916a",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "Examples of acceptable no-bid purchases include: State contracts or intergovernmental agreements.",
+   "lead": null,
+   "cite": "Sole Source or No Bid Exclusions, page 52",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "95ca79eb",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "df77660d24",
+   "about": "exempt",
+   "does": "exempts",
+   "name": "Exceptions",
+   "says": null,
+   "quote": "Software subscriptions, proprietary systems, maintenance agreements, or equipment compatible with existing District infrastructure.",
+   "lead": null,
+   "cite": "Sole Source or No Bid Exclusions, page 52",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "95ca79eb",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "26ad939610",
+   "about": "exempt",
+   "does": "exempts",
+   "name": "Exceptions",
+   "says": null,
+   "quote": "Emergency purchases necessary to protect public health, safety, property, or essential operations.",
+   "lead": null,
+   "cite": "Sole Source or No Bid Exclusions, page 52",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "95ca79eb",
+   "review": null,
+   "seen_on": "2026-12-25"
+  }
+ ],
+ "wanted": [
+  {
+   "kind": "manual",
+   "name": "Purchasing policy or manual",
+   "status": "read",
+   "url": "https://www.ssprd.org/Portals/0/Accounting/2027-Budget.pdf",
+   "why": null
+  },
+  {
+   "kind": "code",
+   "name": "The law that set it up, and its board's rules",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "signers",
+   "name": "Who can sign and approve, by amount",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "coop",
+   "name": "The vote or agreement to use each co-op",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "grants",
+   "name": "Rules for spending federal grants",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "card",
+   "name": "Purchasing card policy",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  }
+ ]
+}

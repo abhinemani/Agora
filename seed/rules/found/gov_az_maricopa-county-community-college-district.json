@@ -1,0 +1,580 @@
+{
+ "id": "gov_az_maricopa-county-community-college-district",
+ "agency": "Maricopa County Community College District",
+ "state": "AZ",
+ "entity": "higher_education",
+ "read_on": "2026-12-25",
+ "docs": [
+  {
+   "id": "32fdce0b",
+   "label": "Purchasing Procedures Manual",
+   "url": "https://procurement.maricopa.edu/sites/default/files/documents/pb-fft-file/purchasing-procedures-manual-1132026.pdf",
+   "file": null,
+   "sha": "",
+   "chars": 0,
+   "dated": "Revised November 2, 2026",
+   "read_on": "2026-12-25",
+   "kind": "manual",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  }
+ ],
+ "rules": [
+  {
+   "id": "c3d1e78e37",
+   "about": "amount",
+   "does": "exempts",
+   "name": "No quotes",
+   "says": null,
+   "quote": "Purchasing transactions of less than $10,000 are not subject to the competitive process.",
+   "lead": null,
+   "cite": "104.5, page not shown",
+   "amount": {
+    "from": null,
+    "above": false,
+    "to": 10000,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "32fdce0b",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "da537a25b5",
+   "about": "amount",
+   "does": "exempts",
+   "name": "No quotes",
+   "says": null,
+   "quote": "Software licensing under $25,000 does not require multiple quotes",
+   "lead": null,
+   "cite": "104.4A, exceptions, page not shown",
+   "amount": {
+    "from": null,
+    "above": false,
+    "to": 25000,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "32fdce0b",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "49b4348883",
+   "about": "amount",
+   "does": "exempts",
+   "name": "No quotes",
+   "says": null,
+   "quote": "Professional services contracts under $25,000 do not require multiple quotes when using standard MCCCD Professional Services Agreement or MCCCD Speaker Agreement.",
+   "lead": null,
+   "cite": "104.4A, exceptions, page not shown",
+   "amount": {
+    "from": null,
+    "above": false,
+    "to": 25000,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "32fdce0b",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "b809837ae7",
+   "about": "amount",
+   "does": "requires",
+   "name": "Quotes",
+   "says": null,
+   "quote": "The procurement of goods and services in amounts greater than $10,000 and under $50,000 shall be made with as much competition as is practical and deemed necessary by the Director of Procurement and Auxiliary Services or authorized designee.",
+   "lead": null,
+   "cite": "104.4A, page not shown",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "32fdce0b",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "7812700f58",
+   "about": "amount",
+   "does": "requires",
+   "name": "Quotes",
+   "says": null,
+   "quote": "The procurement of goods and services in amounts greater than $50,000 and under$100,000 shall be made with as much competition as is practical and deemed necessary by the Director of Procurement and Auxiliary Services or authorized designee.",
+   "lead": null,
+   "cite": "104.4, page not shown",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "32fdce0b",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "1af4e6a94a",
+   "about": "amount",
+   "does": "requires",
+   "name": "Quotes",
+   "says": null,
+   "quote": "The definition of as much competition as practical, for the purpose of this manual, has been determined to be acquiring a minimum of three (3) written quotations.",
+   "lead": null,
+   "cite": "104.4, page not shown",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "32fdce0b",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "2649cf2b78",
+   "about": "amount",
+   "does": "requires",
+   "name": "Quotes",
+   "says": null,
+   "quote": "Purchasing transactions for construction, remodeling and maintenance projects from $10,000 - $500,000 [...] shall require a minimum of three (3) written quotations.",
+   "lead": null,
+   "cite": "Appendix FM-2 (regulation, amended August 3, 2023), page web page",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "32fdce0b",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "dae51f40f2",
+   "about": "amount",
+   "does": "requires",
+   "name": "Formal bid",
+   "says": null,
+   "quote": "Procurement transactions exceeding $100,000 require competitive, sealed bidding utilizing the Invitation for Bid (IFB) process.",
+   "lead": null,
+   "cite": "104.1, page not shown",
+   "amount": {
+    "from": 100000,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "32fdce0b",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "7af59fd606",
+   "about": "amount",
+   "does": "requires",
+   "name": "Formal bid",
+   "says": null,
+   "quote": "Procurement transactions exceeding $100,000 in which it is determined not to be advantageous or practical to use the sealed bidding process, may be purchased through the use of sealed competitive proposals.",
+   "lead": null,
+   "cite": "104.2, page not shown",
+   "amount": {
+    "from": 100000,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "32fdce0b",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "dd7092315e",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "Most contracts/purchases that exceed $250,000 require Governing Board approval prior to award of a contract or issuance of a Purchase Order.",
+   "lead": null,
+   "cite": "104.3, page not shown",
+   "amount": {
+    "from": 250000,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "32fdce0b",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "928af9f7d1",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "A construction contract or construction consulting services contract, including those for architects and engineers, exceeding $250,000.",
+   "lead": null,
+   "cite": "104.3, page not shown",
+   "amount": {
+    "from": 250000,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "32fdce0b",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "1ec1b16a24",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "Any purchase of a single piece of information technology equipment or software exceeding $250,000.",
+   "lead": null,
+   "cite": "104.3, page not shown",
+   "amount": {
+    "from": 250000,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "32fdce0b",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "dc242c1e5a",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "Any purchase of services exceeding $250,000, other than recurring annual services for support of District-wide systems or operations such as utilities, equipment, or software maintenance.",
+   "lead": null,
+   "cite": "104.3, page not shown",
+   "amount": {
+    "from": 250000,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "32fdce0b",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "d99ebd1e83",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "MCCCD IFB/RFP awarded contracts and Cooperative contracts previously approved by Procurement may be used at any dollar amount and would not require additional quotes",
+   "lead": null,
+   "cite": "104.4A, exceptions, page not shown",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "32fdce0b",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "9c03b7e2f6",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "Cooperative agreements with outside entities requiring a significant commitment of District funds or that may impair the District's bonding capacity",
+   "lead": null,
+   "cite": "104.3, page not shown",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "32fdce0b",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "7947f3209c",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "All cooperative contracts must be reviewed by purchasing prior to use.",
+   "lead": null,
+   "cite": "Reference Guide for Cooperative Purchasing, July 2022, page not shown",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "32fdce0b",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "614e3558c8",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "Be aware that if a cooperative purchase of services exceeds $250,000 or a single good/item is purchased that exceeds $250,000, an approval by the Governing Board may be necessary before the purchase can proceed.",
+   "lead": null,
+   "cite": "Reference Guide for Cooperative Purchasing, July 2022, page not shown",
+   "amount": {
+    "from": 250000,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "32fdce0b",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "18a4a640bd",
+   "about": "exempt",
+   "does": "exempts",
+   "name": "Exceptions",
+   "says": null,
+   "quote": "Products or services may be procured without competition if there is documentation that there is limited suitable options available.",
+   "lead": null,
+   "cite": "304, page not shown",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "32fdce0b",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "0fb045ddf0",
+   "about": "exempt",
+   "does": "exempts",
+   "name": "Exceptions",
+   "says": null,
+   "quote": "In these instances, the customary quotation, proposal or bid process may be waived.",
+   "lead": null,
+   "cite": "305, page not shown",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "32fdce0b",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "86d3b485c5",
+   "about": "fit",
+   "does": "adds",
+   "name": "Federal money",
+   "says": null,
+   "quote": "For federal grants this may include, but is not limited to, following the guidelines as detailed in the US Office of Management and Budget (OMB) Uniform Guidance.",
+   "lead": null,
+   "cite": "108, page not shown",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": true,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "32fdce0b",
+   "review": null,
+   "seen_on": "2026-12-25"
+  }
+ ],
+ "wanted": [
+  {
+   "kind": "manual",
+   "name": "Purchasing policy or manual",
+   "status": "read",
+   "url": "https://procurement.maricopa.edu/sites/default/files/documents/pb-fft-file/purchasing-procedures-manual-1132026.pdf",
+   "why": null
+  },
+  {
+   "kind": "code",
+   "name": "The law that set it up, and its board's rules",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "signers",
+   "name": "Who can sign and approve, by amount",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "coop",
+   "name": "The vote or agreement to use each co-op",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "grants",
+   "name": "Rules for spending federal grants",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "card",
+   "name": "Purchasing card policy",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  }
+ ]
+}

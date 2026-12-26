@@ -29,7 +29,7 @@ export function wantedFor(entity: EntityType): Kind[] {
   if (entity === "school_district")
     return [{ kind: "code", name: "Board policy on purchasing", holds: "What goes to the board, and the amounts it has set", like: /board policy|policy (ch|dj)|\b(ch|dj)\b ?\((local|legal)\)/i }, MANUAL, SIGNERS, COOP, GRANTS, CARD];
   if (entity === "municipality" || entity === "county") return [MANUAL, { kind: "code", name: entity === "county" ? "Court or board orders on purchasing" : "City code and charter on purchasing", holds: "What the elected body has to vote on", like: /ordinance|charter|code of ordinances|municipal code|city code|court order|resolution/i }, SIGNERS, COOP, GRANTS, CARD];
-  return [MANUAL, { kind: "code", name: "The law that set it up, and its board's rules", holds: "Which state law it buys under, and what goes to its board", like: /enabling|bylaws|board (policy|rules)|act\b|chapter/i }, SIGNERS, COOP, GRANTS, CARD];
+  return [MANUAL, { kind: "code", name: "The law that set it up, and its board's rules", holds: "Which state law it buys under, and what goes to its board", like: /enabling|bylaws|board (policy|rules)|\bact\b|chapter/i }, SIGNERS, COOP, GRANTS, CARD];
 }
 
 /** Which of the wanted documents one is, by its title and its address. The narrow kinds are tried before the manual. */

@@ -1,0 +1,228 @@
+{
+ "id": "gov_co_thornton",
+ "agency": "City of Thornton",
+ "state": "CO",
+ "entity": "municipality",
+ "read_on": "2026-12-25",
+ "docs": [
+  {
+   "id": "b46b2d1d",
+   "label": "Contracts & Purchasing (city web page); Information for Suppliers and Service Providers (Rev. 9-2022)",
+   "url": "https://www.thorntonco.gov/business-development/contracts-purchasing",
+   "file": null,
+   "sha": "",
+   "chars": 0,
+   "dated": "web page undated; supplier guide Rev. 9-2022",
+   "read_on": "2026-12-25",
+   "kind": "manual",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  }
+ ],
+ "rules": [
+  {
+   "id": "c3ec3af258",
+   "about": "amount",
+   "does": "exempts",
+   "name": "No quotes",
+   "says": null,
+   "quote": "Some of our employees have been issued City Procurement Cards for use when making purchases under $5,000.",
+   "lead": null,
+   "cite": "Contracts & Purchasing, page web page",
+   "amount": {
+    "from": null,
+    "above": false,
+    "to": 5000,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "b46b2d1d",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "d71f3951ae",
+   "about": "amount",
+   "does": "requires",
+   "name": "Quotes",
+   "says": null,
+   "quote": "For procurements above $5,000, we must solicit quotes, bids, or proposals.",
+   "lead": null,
+   "cite": "Contracts & Purchasing, page web page",
+   "amount": {
+    "from": 5000,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "b46b2d1d",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "db2cdf7078",
+   "about": "amount",
+   "does": "requires",
+   "name": "Quotes",
+   "says": null,
+   "quote": "In the City of Thornton, all procurements exceeding $10,000 are the responsibility of the Contracts & Purchasing Division.",
+   "lead": null,
+   "cite": "Contracts & Purchasing, page web page",
+   "amount": {
+    "from": 10000,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "b46b2d1d",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "1b42b6b5a0",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "The City of Thornton is committed to cooperative purchasing efforts. We actively participate with the following associations: State of Colorado Division of Purchasing | Multiple Assembly of Procurement Officials | Rocky Mountain Governmental Purchasing Association (RMGPA) | MiCTA | Omnia",
+   "lead": null,
+   "cite": "Cooperative purchasing, page web page",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "b46b2d1d",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "2cbed22032",
+   "about": "special",
+   "does": "adds",
+   "name": "Local preference",
+   "says": null,
+   "quote": "When evaluating bid prices to determine who wins the award, the bid price from a Thornton-based business will be given consideration by discounting it by the lesser of 5 percent or $10,000.",
+   "lead": null,
+   "cite": "Thornton Local Preference, page web page",
+   "amount": {
+    "from": 10000,
+    "above": false,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "b46b2d1d",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "c49f9b8553",
+   "about": "fit",
+   "does": "adds",
+   "name": "Federal money",
+   "says": null,
+   "quote": "Note that the local business consideration will not apply to procurements that are federally funded, to cooperative procurements conducted jointly with or for the benefit of another governmental agency, to qualifications-based selections, or when prohibited by law.",
+   "lead": null,
+   "cite": "Thornton Local Preference, page web page",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": true,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "b46b2d1d",
+   "review": null,
+   "seen_on": "2026-12-25"
+  }
+ ],
+ "wanted": [
+  {
+   "kind": "manual",
+   "name": "Purchasing policy or manual",
+   "status": "read",
+   "url": "https://www.thorntonco.gov/business-development/contracts-purchasing",
+   "why": null
+  },
+  {
+   "kind": "code",
+   "name": "City code and charter on purchasing",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "signers",
+   "name": "Who can sign and approve, by amount",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "coop",
+   "name": "The vote or agreement to use each co-op",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "grants",
+   "name": "Rules for spending federal grants",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "card",
+   "name": "Purchasing card policy",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  }
+ ]
+}

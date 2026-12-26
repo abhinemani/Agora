@@ -1,0 +1,53 @@
+{
+ "id": "gov_az_maricopa-association-of-governments",
+ "agency": "Maricopa Association of Governments",
+ "state": "AZ",
+ "entity": "state_agency",
+ "read_on": "2026-12-25",
+ "docs": [],
+ "rules": [],
+ "wanted": [
+  {
+   "kind": "manual",
+   "name": "Purchasing policy or manual",
+   "status": "found",
+   "url": "https://azmag.gov/Portals/0/Documents/MagContent/MAG-SARP-2024.pdf",
+   "why": "Save by hand. Single Audit Report 2024; folder closed to automated readers by the site's robots file; may describe procurement rules"
+  },
+  {
+   "kind": "code",
+   "name": "The law that set it up, and its board's rules",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "signers",
+   "name": "Who can sign and approve, by amount",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "coop",
+   "name": "The vote or agreement to use each co-op",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "grants",
+   "name": "Rules for spending federal grants",
+   "status": "found",
+   "url": "https://azmag.gov/Portals/0/Documents/MagContent/1333-FY2026-28-Transportation-Planning-and-Projects-Federal-On-Call.pdf",
+   "why": "Save by hand. Federal on-call request for qualifications; same reason"
+  },
+  {
+   "kind": "card",
+   "name": "Purchasing card policy",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  }
+ ]
+}

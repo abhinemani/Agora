@@ -491,6 +491,13 @@
    "status": "missing",
    "url": null,
    "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "page:e3aafcca",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://www.cityofcarrollton.com/departments/departments-a-f/finance/purchasing/purchasing-policies",
+   "why": "Site returned an error; open by hand to check for a newer manual"
   }
  ]
 }

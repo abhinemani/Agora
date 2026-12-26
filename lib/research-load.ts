@@ -17,6 +17,8 @@ const day = z.string().regex(/^\d{4}-\d\d-\d\d$/);
 const text = z.string().nullish();
 export const Research = z.object({
   metro: z.string(),
+  /** Set where each quote carries only its agency's main link, so the document named may not be the one quoted. */
+  main_links: z.boolean().optional(),
   read_date: day,
   agencies: z.array(
     z.object({
@@ -34,6 +36,28 @@ export const Research = z.object({
 export type Research = z.infer<typeof Research>;
 type Row = Research["agencies"][number];
 
+const LINK = "Main document link; section or notes name any other source";
+const cell = z.union([z.string(), z.number()]).nullish().transform((v) => (v == null || v === "" ? null : String(v)));
+const Workbook = z.object({
+  "Buying rules": z.array(z.object({ Agency: z.string(), Document: cell, "Effective or revised": cell, "Source link": cell, "Date read": day })).min(1),
+  "Exact quotes": z.array(z.object({ Agency: z.string(), Topic: z.string(), Section: cell, Page: cell, "Exact words": z.string(), [LINK]: cell })),
+  "Documents to save": z.array(z.object({ Agency: z.string(), Document: z.string(), Date: cell, "Direct link": z.string(), "How to get it": cell })),
+});
+
+/** The same research kept as a workbook, one list for each sheet, in the shape above. */
+export function readResearch(raw: unknown, metro = ""): Research {
+  if (!raw || typeof raw !== "object" || !("Exact quotes" in raw)) return Research.parse(raw);
+  const w = Workbook.parse(raw);
+  return Research.parse({
+    metro, main_links: true, read_date: w["Buying rules"][0]["Date read"],
+    agencies: w["Buying rules"].map((r) => ({
+      agency: r.Agency, document_title: r.Document, effective_or_revision_date: r["Effective or revised"], source_link: r["Source link"], read_date: r["Date read"],
+      exact_quotes: w["Exact quotes"].filter((q) => q.Agency === r.Agency).map((q) => ({ topic: q.Topic, section: q.Section, page: q.Page, text: q["Exact words"], link: q[LINK] })),
+    })),
+    documents: w["Documents to save"].map((d) => ({ agency: d.Agency, document: d.Document, date: d.Date, link: d["Direct link"], how_to_get_it: d["How to get it"] })),
+  });
+}
+
 /** What each subject of the research is about, in the reader's terms. A subject it doesn't know is left for a person as a paper. */
 const TOPIC: [RegExp, Pick<FoundRule, "about" | "does">][] = [
   [/no quotes/i, { about: "amount", does: "exempts" }],
@@ -45,6 +69,7 @@ const TOPIC: [RegExp, Pick<FoundRule, "about" | "does">][] = [
   [/preference/i, { about: "special", does: "adds" }],
 ];
 export const UNCHECKED = "Quoted by the research, and not yet compared with the document.";
+export const MAIN_LINK = "The research links every quote to the agency's main document, so these words may come from another one. The section says which.";
 const hash = (s: string, n: number) => createHash("sha256").update(s).digest("hex").slice(0, n);
 const web = (s: string | null | undefined) => (s && /^https?:\/\//.test(s) ? s : null);
 
@@ -89,12 +114,20 @@ export function fromResearch(r: Research, row: Row, gov: { id: string; name: str
     rules.set(id, {
       id, ...kind, name: q.topic, says: null, quote, lead: null, cite: [q.section, q.page ? `page ${q.page}` : null].filter(Boolean).join(", ") || null,
       amount: amountIn(quote), quotes: null, approver: null, way: kind.about === "contract" ? "coop" : "any", federal: /federal/i.test(q.topic), things: [],
-      doubts: there ? [] : [page ? "These words aren't in the copy Agora keeps." : UNCHECKED], doc: doc.id, review: null, seen_on: on,
+      doubts: there ? [] : [page ? "These words aren't in the copy Agora keeps." : UNCHECKED, ...(r.main_links ? [MAIN_LINK] : [])], doc: doc.id, review: null, seen_on: on,
     });
   }
   // What a person has to save is a lead with its address, not a document nobody could find.
-  const leads = [...(row.save_by_hand ?? []).map((s) => ({ url: s.link, title: s.reason, why: s.reason })), ...listed.filter((d) => /^save by hand/i.test(d.how_to_get_it ?? "")).map((d) => ({ url: d.link, title: d.document, why: d.how_to_get_it! }))]
+  const leads = [...(row.save_by_hand ?? []).map((s) => ({ url: s.link, title: s.reason, why: s.reason })), ...listed.filter((d) => /^save by hand/i.test(d.how_to_get_it ?? "")).map((d) => ({ url: d.link, title: /^(to save by hand|not found)$/i.test(d.document) ? d.how_to_get_it! : d.document, why: d.how_to_get_it! }))]
     .filter((l) => web(l.url))
     .map((l) => ({ ...l, why: l.why.replace(/Claude's readers/g, "automated readers"), kind: kindOf(gov.entity, l.title, l.url) ?? "manual" }));
-  return { id: gov.id, agency: gov.name, state: gov.state, entity: gov.entity, read_on: on, docs: [...docs.values()], rules: [...rules.values()], wanted: wantedNow(gov.entity, [...docs.values()], leads) };
+  const wanted = wantedNow(gov.entity, [...docs.values()], leads);
+  // One page stands for each kind of document. The rest are kept beside them, so none of the pages to save is lost.
+  const shown = new Set(wanted.map((w) => w.url));
+  for (const l of leads) {
+    if (shown.has(l.url)) continue;
+    shown.add(l.url);
+    wanted.push({ kind: `page:${hash(l.url, 8)}`, name: "Another page to save by hand", status: "found", url: l.url, why: l.why });
+  }
+  return { id: gov.id, agency: gov.name, state: gov.state, entity: gov.entity, read_on: on, docs: [...docs.values()], rules: [...rules.values()], wanted };
 }

@@ -1,12 +1,12 @@
 // One way to buy without a bid: what it covers, what it takes and what it can't be used for, each with the words it rests
 // on. No hooks, so the server's rules pages and the answer on a request both use it.
 
-import { capText, floorText, whoFor } from "@/lib/route-words";
+import { capText, floorText, ruleOf, whoFor } from "@/lib/route-words";
 import type { BuyRoute, FittedRoute, RouteLine } from "@/lib/buy-routes";
 
 const FIT = {
   open: { word: "Open", tone: "bg-success-lighter text-success-darker" },
-  if: { word: "If the facts fit", tone: "bg-warning-lighter text-ink" },
+  if: { word: "Has a condition", tone: "bg-warning-lighter text-ink" },
   before: { word: "Done before", tone: "bg-primary-lighter text-primary-darker" },
   closed: { word: "Closed", tone: "bg-base-lighter text-base-darker" },
 };
@@ -34,7 +34,8 @@ export function RouteCard({ route: r, label, watch = [], fit, why, open = false 
       <summary className="flex min-h-[64px] cursor-pointer list-none items-start gap-3 px-4 py-3.5 hover:bg-base-lightest sm:px-5 [&::-webkit-details-marker]:hidden">
         <span className="min-w-0 flex-1">
           <span className="flex flex-wrap items-center gap-x-2 gap-y-1">
-            <span className="text-body-sm font-bold text-ink">{r.name}</span>
+            <span className="w-full text-body-sm font-bold text-ink">{r.name}</span>
+            <span data-whose className="border border-base-light px-1.5 py-px text-ui-4xs font-bold text-base-darker">{ruleOf(r.gov)}</span>
             {fit && <span className={`px-1.5 py-0.5 text-ui-4xs font-bold ${FIT[fit].tone}`}>{FIT[fit].word}</span>}
             {why ? <span className="text-ui-3xs text-base-darker">{[why, why === r.only && cap].filter(Boolean).join(". ")}</span> : <span className="text-ui-3xs tabular-nums text-base-darker">{[whoFor(r), cap].filter(Boolean).join(". ")}</span>}
           </span>

@@ -14,6 +14,7 @@ import { PAPERWORK_LABEL, paperworkKinds, type Paperwork, type PaperworkKind } f
 import { Annotation, BestFit, Mark, RefTag, TickFrame } from "./blueprint";
 import { useStore } from "./store";
 import { ErrorNote, sourceLabel } from "./ui";
+import { PhoneFold } from "./results/PhoneFold";
 import { eligibilityFact, leadTimeFact, requirementFact, type Fact } from "./results/OptionsTable";
 
 const label = "eyebrow";
@@ -66,7 +67,7 @@ function Tile({ name, fact, big = false }: { name: string; fact: Fact; big?: boo
  * summary is worded by the model and questions are answered; without one, the rule-based wording stands.
  * A close match skips the item confirmation; the item stays open to change. `children` is the rest of the
  * page (every option, other sources), laid out under the route at full width. */
-export function Shopper({ results, requestId, onChanged, options, children }: { results: Results; requestId: string; onChanged: () => void; options: ResultOption[]; children?: React.ReactNode }) {
+export function Shopper({ results, requestId, onChanged, options, confirming = false, compare = false, children }: { results: Results; requestId: string; onChanged: () => void; options: ResultOption[]; /** The item is still to be confirmed, so that part opens by itself. */ confirming?: boolean; /** The purchase needs no contract, so what is on one is only for comparison. */ compare?: boolean; children?: React.ReactNode }) {
   const { db, act, llm } = useStore();
   const request = db?.requests.find((r) => r.id === requestId);
   const [sel, setSel] = useState<ShopperSelection>(() => defaultSelection(results, request ?? results.request));
@@ -159,8 +160,9 @@ export function Shopper({ results, requestId, onChanged, options, children }: { 
       : undefined;
 
   return (
-    <div className="grid items-start gap-x-6 gap-y-8 lg:grid-cols-[minmax(0,1fr)_320px]">
+    <div className="grid items-start gap-x-6 gap-y-3 lg:gap-y-8 lg:grid-cols-[minmax(0,1fr)_320px]">
       <section aria-label="Recommended route" className="min-w-0 space-y-4 lg:col-start-1 lg:row-start-1">
+        <PhoneFold title={confirming ? "Confirm the item" : compare ? "On contract, to compare" : "The contract behind this"} note={plan.file.items} defaultOpen={confirming}>
         {!showPlan ? (
           <>
             <div className="border border-primary-darker bg-white">
@@ -424,16 +426,31 @@ export function Shopper({ results, requestId, onChanged, options, children }: { 
             </div>
           </div>
         )}
+        </PhoneFold>
         <ErrorNote message={error} />
       </section>
 
-      <aside className="order-last min-w-0 space-y-4 lg:order-none lg:col-start-2 lg:row-start-1">
-        <PurchaseFile results={results} plan={plan} confirmedAt={confirmedAt} shown={showPlan} />
-        {showPlan && <PaperworkCard plan={plan} results={results} requestId={requestId} />}
-        <AskBox plan={plan} requestId={requestId} enabled={llm} supplier={chosen?.supplier.name ?? null} />
+      <aside className="order-last min-w-0 space-y-3 lg:space-y-4 lg:order-none lg:col-start-2 lg:row-start-1">
+        <PhoneFold title="Purchase file" note="Record of this request">
+          <PurchaseFile results={results} plan={plan} confirmedAt={confirmedAt} shown={showPlan} />
+        </PhoneFold>
+        {showPlan && (
+          <PhoneFold title="Paperwork" note="Drafts to copy and send">
+            <PaperworkCard plan={plan} results={results} requestId={requestId} />
+          </PhoneFold>
+        )}
+        <PhoneFold title="Ask a question" note="About a supplier, a co-op or the route">
+          <AskBox plan={plan} requestId={requestId} enabled={llm} supplier={chosen?.supplier.name ?? null} />
+        </PhoneFold>
       </aside>
 
-      {children && <div className="min-w-0 space-y-8 lg:col-span-2">{children}</div>}
+      {children && (
+        <div className="min-w-0 lg:col-span-2">
+          <PhoneFold title="Other contracts and suppliers" note={options.length ? `${options.length} priced option${options.length === 1 ? "" : "s"}, and what else is on file` : "What else is on file"}>
+            <div className="space-y-8">{children}</div>
+          </PhoneFold>
+        </div>
+      )}
 
       <nav aria-label="Purchase file and questions" className="fixed inset-x-0 bottom-0 z-30 flex gap-2 border-t border-primary-darker bg-white px-4 py-2.5 shadow-4 lg:hidden">
         <a href="#purchase-file" className="flex min-h-[44px] flex-1 items-center justify-center border border-base-light text-ui-xs font-bold text-ink no-underline">

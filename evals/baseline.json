@@ -174,7 +174,9 @@
     "answers.guard.stated-amount": "pass",
     "answers.guard.typed-price": "pass",
     "answers.guard.state-condition": "pass",
-    "answers.guard.everyday-thing": "pass"
+    "answers.guard.everyday-thing": "pass",
+    "answers.guard.record": "pass",
+    "answers.guard.plain-words": "pass"
   },
   "rates": {
     "answer.live.facts-cached": "3/3",

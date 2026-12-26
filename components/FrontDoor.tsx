@@ -23,6 +23,8 @@ import type { DiveFilter, DiveItem, DiveQuestion, DiveState } from "@/lib/dive";
 import { foldVariants, offRamp, routeFor, ROUTE_LABEL, toSearch, type FrontDoorUrl, type OffRampPath, type Route, type VariantGroup } from "@/lib/front-door";
 import type { FundingAnswer, Request } from "@/lib/types";
 import { rulesFor, type RuleSet } from "@/lib/buying-rules";
+import { PhoneFold } from "./results/PhoneFold";
+import { plainFlags } from "@/lib/route-words";
 import { statedAmount } from "@/lib/stated-amount";
 import { decide, itemFacts, itemOthers, leadItem } from "@/lib/verdict";
 import { VerdictCard } from "./VerdictCard";
@@ -265,7 +267,7 @@ export function FrontDoor({ initial, onNewSearch }: { initial: FrontDoorUrl; onN
   // A product on a contract the agency can't use yet is there to compare, never what to buy.
   const recommend = Boolean(rec && (!buyer || shown?.usable) && !small);
   // The ways out open by themselves only when there is no product to recommend.
-  const rampLoud = Boolean(ramp?.loud && !rec && !small);
+  const rampLoud = Boolean(ramp?.loud && !rec && !small && verdict?.cover !== "open");
   // The step left for a person. The product goes with the request only when the verdict is about it, not about a contract
   // that sells a match by quote.
   const mine = lead && facts?.total != null ? { listingId: lead.listing_id, offeringId: lead.offering_id } : {};
@@ -556,8 +558,10 @@ export function FrontDoor({ initial, onNewSearch }: { initial: FrontDoorUrl; onN
                   <Feedback id={state.reading.log_id} className="ml-auto" />
                 </div>
               )}
-              {groups.length > (recommend ? 1 : 0) && <h2 className={`${label} pt-2 text-base-dark`}>{recommend ? "Other options" : "Products on contract, for comparison"}</h2>}
-
+              {(groups.length > (recommend ? 1 : 0) || (state.set_aside ?? []).length > 0) && (
+              <PhoneFold key={recommend ? "others" : "compare"} title={recommend ? "Other options" : "Products on contract, to compare"} note={`${groups.length - (recommend ? 1 : 0)} shown, of ${state.matched} that match`}>
+              <div className="space-y-3">
+              <h2 className={`${label} pt-2 text-base-dark max-lg:hidden`}>{recommend ? "Other options" : "Products on contract, to compare"}</h2>
               {groups
                 .filter((g) => !recommend || g !== recGroup)
                 .map((g) => (
@@ -565,6 +569,9 @@ export function FrontDoor({ initial, onNewSearch }: { initial: FrontDoorUrl; onN
                 ))}
               {state.matched > state.items.length && <p className="text-ui-2xs text-base-dark">Showing the top {state.items.length}. Answer another question to narrow the other {state.matched - state.items.length}.</p>}
               <SetAside items={state.set_aside ?? []} />
+              </div>
+              </PhoneFold>
+              )}
               {state.fit_log && (
                 <p className="flex flex-wrap items-center gap-x-3 gap-y-1 text-ui-3xs text-base-dark">
                   <span>Fit judged by AI. Prices from the contracts.</span>
@@ -847,7 +854,7 @@ function OffRampPanel({
           <p className="text-ui-2xs text-base-darker">For a make or size no contract carries. The purchase file records the request, and the plan drafts the paperwork.</p>
           {ctx?.rule && (
             <p className="text-ui-3xs text-base-dark">
-              {ctx.rule.state} quotes: {ctx.rule.quotes}. Source: {ctx.rule.source}.
+              {ctx.rule.state} quotes: {plainFlags(ctx.rule.quotes)}. Source: {plainFlags(ctx.rule.source)}.
             </p>
           )}
           <button type="button" disabled={busy} onClick={() => onOpen({ hash: "purchase-file" })} className={`mt-auto self-start ${isRec("informal_quotes") ? primaryBtn : outlineBtn}`}>
@@ -860,7 +867,7 @@ function OffRampPanel({
           <p className="text-ui-2xs text-base-darker">Starts from the closest past award in Agora. Once awarded, the contract joins Agora for the next agency that needs it.</p>
           {ctx?.rule && (
             <p className="text-ui-3xs text-base-dark">
-              {ctx.rule.state} formal bids: {ctx.rule.formal_bid}. Source: {ctx.rule.source}.
+              {ctx.rule.state} formal bids: {plainFlags(ctx.rule.formal_bid)}. Source: {plainFlags(ctx.rule.source)}.
             </p>
           )}
           <button type="button" disabled={busy} onClick={() => onOpen({ to: (rid) => `/solicitations/new?request=${rid}` })} className={`mt-auto self-start ${isRec("solicitation") ? primaryBtn : outlineBtn}`}>

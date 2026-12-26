@@ -7,6 +7,7 @@
 import { countWord } from "./buying-rules";
 import type { Packet } from "./packet";
 import { usd } from "./shopper";
+import { plainFlags } from "./route-words";
 import type { RuleLine } from "./rule-map";
 import type { FundingAnswer, RequestDetails } from "./types";
 
@@ -17,6 +18,8 @@ export interface MemoFact {
   blank?: boolean;
 }
 export interface Memo {
+  /** A purchase staff can make from anyone: nobody has to decide anything, so it is a one-page record for the file. */
+  record: boolean;
   title: string;
   to: string;
   from: string | null;
@@ -81,7 +84,7 @@ function request(p: Packet): string {
   }
   const buy = p.route.total === null ? `use of ${p.route.contract ?? "this route"} for ${what}${from}, at a price still to be quoted` : `${what}${from}${on}${at}`;
   if (v.kind === "staff") return `Order ${what}${from}${on}${at}.`;
-  if (v.gate) return `Confirm this contract meets ${v.gate}'s condition, then approve ${buy}.`;
+  if (v.gate) return `Confirm this contract meets ${v.gate}'s condition, then approve ${what}${from}${on}${at}.`;
   if (p.request.funding === "yes") return `Confirm the federal terms, then approve ${buy}.`;
   if (p.request.funding === "not_sure") return `Confirm what money pays, then approve ${buy}.`;
   return `Approve ${buy}.`;
@@ -102,7 +105,7 @@ export function memoOf(p: Packet): Memo {
     { label: "What it's for", ...said(d.purpose) },
     { label: "Supplier", value: starting || unchosen ? "To be chosen" : (p.route.supplier ?? "To be chosen") },
     { label: "Contract", value: starting ? "None fits" : v.small ? "None needed" : unchosen && v.cover === "join" ? "None in place" : `${p.route.contract ?? "None"}${demo ? " (an invented record, for demonstration)" : ""}` },
-    ...(p.relied ? [{ label: "Allowed by", value: `${p.relied.name} (${p.relied.gov ?? "state law"}, ${p.relied.cite})${v.amount === null && p.relied.max !== null ? ", if the price fits" : ""}` }] : []),
+    ...(p.relied ? [{ label: "Allowed by", value: `${p.relied.name} (${p.relied.gov ?? "state law"}, ${p.relied.cite})${v.amount === null && p.relied.max !== null ? ", if the price fits" : v.gate ? ", if its condition is met" : ""}` }] : []),
     { label: "Price basis", value: total !== null ? p.price_basis : v.amount_stated ? "The requester's own figure" : "No price on file" },
     { label: "Needed by", ...said(d.needed_by ?? p.request.needed_by) },
     { label: "Deliver to", ...said(d.deliver_to) },
@@ -111,7 +114,7 @@ export function memoOf(p: Packet): Memo {
   ];
 
   // What a person must do before ordering, most binding first. The approval itself is the signature block.
-  const waiting = map.lines.filter((l) => l.layer !== "approval" && l.id !== "state-row" && !(starting && l.id === "agency-unpriced") && (l.status === "needed" || l.status === "confirm"));
+  const waiting = map.lines.filter((l) => l.layer !== "approval" && l.id !== "state-row" && l.label !== "What it would need off contract" && !(starting && l.id === "agency-unpriced") && (l.status === "needed" || l.status === "confirm"));
   const first = [...waiting.filter((l) => l.status === "needed"), ...waiting.filter((l) => l.status === "confirm")].map((l) => ({ label: l.label, text: sentences(l.text) }));
 
   const blanks = facts.filter((f) => f.blank && f.label !== "Grant or federal money").map((f) => f.label.charAt(0).toLowerCase() + f.label.slice(1));
@@ -138,7 +141,9 @@ export function memoOf(p: Packet): Memo {
     seen: r.how === "excerpt" ? "Seen only in a search excerpt. Read the code itself before relying on it." : r.asks,
   };
 
+  if (v.small) return recordOf({ p, facts, first, unknowns, way });
   return {
+    record: false,
     title: cap(p.request.quantity <= 1 ? p.request.item : amountOf(p.request.quantity, p.request.item)),
     to: `Purchasing${p.agency ? `, ${p.agency.name}` : ""}`,
     from: [p.made_by ?? d.from, (p.made_by ?? d.from) && p.request.department].filter(Boolean).join(", ") || null,
@@ -159,7 +164,7 @@ export function memoOf(p: Packet): Memo {
     basis: p.rules_basis,
     options: p.others.map((o) => ({ label: o.label, why: stop(o.why) })),
     looked: p.looked,
-    notes: [...v.notes.map(stop), ...v.state_warnings.map((w) => `${stop(w.text)} State research says: “${w.state_text}” Source: ${w.source}.`)],
+    notes: [...v.notes.map(stop), ...v.state_warnings.map((w) => `${stop(w.text)} State research says: “${plainFlags(w.state_text)}” Source: ${plainFlags(w.source)}.`)],
     unknowns: [...new Set(unknowns)].length ? [...new Set(unknowns)] : [`Nothing Agora can see. ${agency}'s own knowledge of the supplier isn't in its records.`],
     sources: p.sources.map((s) => (s.n === null ? s.label : `Ref ${s.n}. ${s.label}`)),
   };
@@ -167,9 +172,60 @@ export function memoOf(p: Packet): Memo {
 
 export const STATUS_WORD: Record<RuleLine["status"], string> = { met: "Met", needed: "To do", confirm: "To check", info: "Note" };
 
+/** The record of a small purchase: what was bought and for how much, the rule that allows it, and what to keep with it. It
+ * leaves out the proof purchasing would want, since nothing goes to purchasing. */
+function recordOf({ p, facts, first, unknowns, way }: { p: Packet; facts: MemoFact[]; first: Memo["first"]; unknowns: string[]; way: Memo["way"] }): Memo {
+  const v = p.verdict;
+  const by = p.made_by ?? p.request.details?.from ?? null;
+  const has = (label: string) => facts.find((f) => f.label === label)!;
+  const money = v.sure ? [] : [{ label: "The agency's own limit", text: `Agora hasn't read it. Check that a purchase ${v.small!.limit} needs no quotes.` }];
+  return {
+    record: true,
+    title: cap(p.request.quantity <= 1 ? p.request.item : amountOf(p.request.quantity, p.request.item)),
+    to: `The file${p.agency ? `, ${p.agency.name}` : ""}`,
+    from: [by, by && p.request.department].filter(Boolean).join(", ") || null,
+    date: day(p.built_at),
+    ask: askOf(p),
+    cost: v.amount === null ? null : `About ${usd(v.amount)}`,
+    cost_note: v.amount === null ? `Any price ${v.small!.limit} can be bought this way.` : "The requester's own figure. The receipt sets the final cost.",
+    facts: [has("What it's for"), { label: "Bought from", value: "", blank: true }, ...facts.filter((f) => f.label === "Allowed by"), has("Grant or federal money"), has("Account code")],
+    why: `${v.answer}. ${stop(v.reason)}`,
+    first: [...money, ...first.filter((x) => /federal|grant|quotes start/i.test(x.label)), { label: "Keep with this", text: "The receipt or invoice, and the price that was found." }],
+    signers: [{ role: "Bought by", name: by }],
+    way,
+    lines: [],
+    overlaps: [],
+    basis: p.rules_basis,
+    options: [],
+    looked: [],
+    notes: v.notes.map(stop),
+    unknowns: [...new Set(unknowns.filter((u) => /^Which agency/.test(u) || (v.amount === null && /^What (it|this) will cost/.test(u))))],
+    sources: way ? [way.source] : [],
+  };
+}
+
 /** The memo in plain text, for an email or a system that takes nothing else. */
 export function memoText(m: Memo): string {
   const list = (xs: string[]) => xs.map((x) => `  - ${x}`);
+  if (m.record)
+    return [
+      "PURCHASE RECORD",
+      "",
+      `For: ${m.to}`,
+      `From: ${m.from ?? "[Your name, department]"}`,
+      `Date: ${m.date}`,
+      `Subject: ${m.title}`,
+      "",
+      `${m.ask} ${m.why}`,
+      "",
+      ...m.facts.map((f) => `  ${f.label}: ${f.blank ? `[${f.label}]` : f.value}`),
+      `  Total: ${m.cost ?? "[Total]"}`,
+      ...(m.way ? ["", "The rule", `  ${m.way.name}, ${m.way.whose}: ${m.way.covers}`, `  “${m.way.quote}” ${m.way.cite}`] : []),
+      "",
+      "To do",
+      ...list(m.first.map((x) => `${x.label}: ${x.text}`)),
+      ...(m.unknowns.length ? ["", "Not known yet", ...list(m.unknowns)] : []),
+    ].join("\n");
   return [
     "MEMORANDUM",
     "",

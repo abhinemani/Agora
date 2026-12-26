@@ -63,9 +63,9 @@ export function RouteList({ routes, item, total, who, gov = null, heading }: { r
   return (
     <>
       <section data-route-answer aria-live="polite">
-        <h2 className={h2}>{some ? "Yes, for some of them" : strings ? "Yes, if it meets the conditions" : local ? "That depends on its own rules" : exempt || (small && total !== null) ? "Yes, without a bid" : small?.max ? `Yes, ${capText(small.max).replace(/^U/, "u")}` : lead ? "Yes, on a contract someone else has bid" : shared ? "Yes, on a shared contract that meets the conditions" : fits.some((f) => f.fit === "if") ? "Only if the facts fit" : "Not without a bid, from what Agora has read"}</h2>
+        <h2 className={h2}>{some ? "Yes, for some of them" : strings ? "Yes, if it meets the conditions" : local ? "That depends on its own rules" : exempt || (small && total !== null) ? "Yes, without a bid" : small?.max ? `Yes, ${capText(small.max).replace(/^U/, "u")}` : lead ? "Only on an existing contract" : shared ? "Only on a shared contract that meets the conditions" : fits.some((f) => f.fit === "if") ? "Only if it meets a condition" : "Not without a bid, from what Agora has read"}</h2>
         <p className="mt-1 max-w-[65ch] text-body-sm text-ink">
-          {some ? `${some.covers} ${some.only}.` : strings ? `The rules name it: ${strings.covers}` : local && gov?.entity === "school_district" ? `Agora hasn't found a dollar limit for ${who} in the state laws it has read, so the board's own policy says when a bid is needed. What wasn't read is listed at the end of this page.${lead || shared ? " State law also opens these." : ""}` : local ? `Agora found no dollar limit in state law for what ${who} buys, so its own code or policy says when a bid is needed.${lead || shared ? " State law also opens these." : ""}` : exempt ? `The rules name it: ${exempt.covers}` : small ? `${small.covers}${total === null ? " Past that, one of the other ways has to fit." : ""}` : lead || shared ? `From what Agora has read, ${who} needs at this amount a contract that is already in place for ${thing}, or facts that fit one of these.` : "Nothing is open on what is known. A person can still show the facts one of these needs."}
+          {some ? `${some.covers} ${some.only}.` : strings ? `The rules name it: ${strings.covers}` : local && gov?.entity === "school_district" ? `Agora hasn't found a dollar limit for ${who} in the state laws it has read, so the board's own policy says when a bid is needed. What wasn't read is listed at the end of this page.${lead || shared ? " State law also opens these." : ""}` : local ? `Agora found no dollar limit in state law for what ${who} buys, so its own code or policy says when a bid is needed.${lead || shared ? " State law also opens these." : ""}` : exempt ? `The rules name it: ${exempt.covers}` : small ? `${small.covers}${total === null ? " Past that, one of the other ways has to fit." : ""}` : lead || shared ? `From what Agora has read, ${who} needs at this amount a contract that is already in place for ${thing}, or one of these with its condition met.` : "Nothing is open on what is known. Each of these has a condition a person can still show is met."}
         </p>
         <div className={top.length ? box : "hidden"}>
           {top.map((f) => (
@@ -74,7 +74,7 @@ export function RouteList({ routes, item, total, who, gov = null, heading }: { r
         </div>
         {(
           [
-            ["Open if someone can show the facts", ifs],
+            ["Open if a condition is met", ifs],
             ["Closed at this amount or for this thing", closed],
           ] as const
         ).map(

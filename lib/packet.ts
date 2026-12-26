@@ -9,8 +9,9 @@ import { reliedOn, type FittedRoute } from "./buy-routes";
 import { peopleIn } from "./directory";
 import { countUnread, rulesAt, rulesFor } from "./buying-rules";
 import { contractCheck } from "./contract-check";
+import { plainFlags } from "./route-words";
 import { memoOf, memoText } from "./memo";
-import { packetKinds, paperworkTemplate, PAPERWORK_LABEL, priceBasis, routesChecked, type Paperwork, type PaperworkAuthor } from "./paperwork";
+import { packetKinds, paperworkTemplate, paperLabel, priceBasis, routesChecked, type Paperwork, type PaperworkAuthor } from "./paperwork";
 import { ruleMap, type RuleMap, type RuleRoute } from "./rule-map";
 import { stateRule } from "./state-rules";
 import { shopperCandidates, type Plan } from "./shopper";
@@ -103,7 +104,7 @@ export async function buildPacket(db: Db, results: Results, found: Plan, author:
   const listingHref = (key: string) => (key.startsWith("contract:") ? `/contracts/${key.slice(9)}` : null);
   const sources: Packet["sources"] = plan.refs.map((r) => ({ n: r.n, label: r.label, href: listingHref(r.key) }));
   if (check && !sources.some((s) => s.href === `/contracts/${check.contract_id}` || s.label.includes(check.contract))) sources.push({ n: null, label: `${check.contract} · ${check.supplier}`, href: `/contracts/${check.contract_id}` });
-  for (const w of verdict.state_warnings) sources.push({ n: null, label: `State rule: ${w.source}`, href: "/data" });
+  for (const w of verdict.state_warnings) sources.push({ n: null, label: `State rule: ${plainFlags(w.source)}`, href: "/data" });
   if (!sources.length) sources.push({ n: null, label: `Agora's contract records, searched ${new Date().toLocaleDateString("en-US", { month: "long", day: "numeric", year: "numeric" })}. Nothing in them covers this request.`, href: "/data" });
 
   const stored = db.contracts.find((c) => c.id === contractId);
@@ -154,7 +155,7 @@ export async function buildPacket(db: Db, results: Results, found: Plan, author:
     similar: starting && buyer ? await similarContracts(db, buyer, request.parsed.item, request.parsed.category) : null,
     agreement,
     quotes: round ? publicRound(round) : null,
-    drafts: packetKinds(verdict).map((k) => ({ ...paperworkTemplate(results, plan, k, author ? { ...author, department } : (details.from ? { name: details.from, department } : null), verdict), label: PAPERWORK_LABEL[k] })),
+    drafts: packetKinds(verdict).map((k) => ({ ...paperworkTemplate(results, plan, k, author ? { ...author, department } : (details.from ? { name: details.from, department } : null), verdict), label: paperLabel(k, verdict) })),
     built_at: new Date().toISOString(),
   };
   for (const d of packet.drafts) {

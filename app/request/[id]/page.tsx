@@ -11,6 +11,7 @@ import { ExpiredNote, InviteAdminBanner, NextSteps, OwnContractsCard } from "@/c
 import { Shopper } from "@/components/Shopper";
 import { Fold, FoldGroup } from "@/components/results/Fold";
 import { OptionsTable } from "@/components/results/OptionsTable";
+import { PhoneFold } from "@/components/results/PhoneFold";
 import { RequestSummary } from "@/components/results/RequestSummary";
 import { buildPlan, clearMatch, defaultSelection, shopperApplies, shopperCandidates, shopperRefs } from "@/lib/shopper";
 import { rulesFor } from "@/lib/buying-rules";
@@ -410,11 +411,13 @@ export default function RequestResults() {
 
       {results &&
         (shopperApplies(results) && !currentQuotes(results.request)?.chosen ? (
-          <Shopper results={results} requestId={id} onChanged={() => setResults(null)} options={all}>
+          <Shopper results={results} requestId={id} onChanged={() => setResults(null)} options={all} confirming={step === "confirm"} compare={Boolean(verdict?.small)}>
             {main}
           </Shopper>
         ) : (
-          <div className="space-y-8">{main}</div>
+          <PhoneFold title="Contracts and suppliers" note={counts ?? undefined}>
+            <div className="space-y-8">{main}</div>
+          </PhoneFold>
         ))}
     </div>
   );

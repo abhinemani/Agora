@@ -1997,7 +1997,7 @@ export const CASES: Case[] = [
     run: async () => {
       const said = (p: Packet) => {
         const m = memoOf(p);
-        return { ask: m.ask, unknowns: m.unknowns.join(" "), first: m.first.map((x) => x.label).join(), sign: m.signers[1].role, blanks: m.facts.filter((f) => f.blank).length, contract: m.facts.find((f) => f.label === "Contract")!.value, options: m.options.length + m.looked.length, rules: p.map.lines.map((l) => l.text).join(" "), text: p.drafts.map((d) => d.text).join("\n") };
+        return { ask: m.ask, unknowns: m.unknowns.join(" "), first: m.first.map((x) => x.label).join(), sign: m.signers.at(-1)!.role, blanks: m.facts.filter((f) => f.blank).length, contract: m.facts.find((f) => f.label === "Contract")?.value ?? "", options: m.options.length + m.looked.length, rules: p.map.lines.map((l) => l.text).join(" "), text: p.drafts.map((d) => d.text).join("\n") };
       };
       const of = async (buyer: Parameters<typeof A.setBuyer>[0], text: string, funding?: string, details = {}) => {
         A.setBuyer(buyer);
@@ -2686,7 +2686,7 @@ export const CASES: Case[] = [
       is<Record<string, ReturnType<typeof ruleMap>>>("the county's $50,000 governs over the state's $100,000", (v) => v.small.method === "A formal bid" && v.small.overlaps.some((o) => /\$50,000/.test(o) && /\$100,000/.test(o) && /stricter/.test(o))),
       is<Record<string, ReturnType<typeof ruleMap>>>("the court still votes on a co-op purchase, and only there", (v) => v.county.vote && v.county.approver === "Commissioners Court" && v.county.overlaps.some((o) => /doesn't replace the vote/.test(o)) && !v.small.vote),
       is<Record<string, ReturnType<typeof ruleMap>>>("what nobody has read or said is to check", (v) => v.phoenix.lines.filter((l) => ["approval-unread", "money-ask", "contract-ask"].includes(l.id)).every((l) => l.status === "confirm") && v.phoenix.missing.length > 0),
-      is<Record<string, ReturnType<typeof ruleMap>>>("typical figures are never called met", (v) => v.typical.lines.filter((l) => l.layer === "agency" || l.layer === "state" || l.layer === "approval").every((l) => l.status === "confirm") && v.typical.lines.some((l) => /\[secondary\]/.test(l.text))),
+      is<Record<string, ReturnType<typeof ruleMap>>>("typical figures are never called met", (v) => v.typical.lines.filter((l) => l.layer === "agency" || l.layer === "state" || l.layer === "approval").every((l) => l.status === "confirm") && v.typical.lines.some((l) => /\(second-hand source\)/.test(l.text))),
     ],
   },
   {

@@ -178,7 +178,8 @@ button:focus-visible {
 @media print {
   @page { size: letter; margin: 0.65in 0.7in; }
   body > header, body > div > header, footer, .bp-ruler, .bp-fade, .print\:hidden { display: none !important; }
-  body { background: #fff !important; font-size: 10pt; }
+  /* A body as tall as a screen adds an empty page after a short record. */
+  body { background: #fff !important; font-size: 10pt; min-height: 0 !important; }
   main, main > div { padding: 0 !important; margin: 0 !important; max-width: none !important; }
   .packet { line-height: 1.35; }
   .packet > * + * { margin-top: 12pt !important; }

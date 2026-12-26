@@ -30,18 +30,18 @@ function Blank({ label }: { label: string }) {
   );
 }
 
-export function MemoSheet({ packet: p, status }: { packet: Packet; status?: React.ReactNode }) {
+export function MemoSheet({ packet: p, status, details }: { packet: Packet; status?: React.ReactNode; /** The form for what only the requester knows, between the decision and the proof. */ details?: React.ReactNode }) {
   const m: Memo = memoOf(p);
   const shown = m.first.slice(0, 5);
   const lines = p.route.lines;
   return (
-    <section aria-label="Memo to purchasing" data-memo data-verdict={p.verdict.kind} id="draft-memo" className="scroll-mt-24 border border-base-light bg-white px-4 py-6 sm:px-10 sm:py-9 print:border-0 print:p-0">
+    <section aria-label={m.record ? "Purchase record" : "Memo to purchasing"} data-record={m.record || undefined} data-memo data-verdict={p.verdict.kind} id="draft-memo" className="scroll-mt-24 border border-base-light bg-white px-4 py-6 sm:px-10 sm:py-9 print:border-0 print:p-0">
       <div className="memo-page space-y-6">
         <header className="border-b-2 border-primary-darker pb-4">
-          <p className="eyebrow text-primary">Memo to purchasing</p>
+          <p className="eyebrow text-primary">{m.record ? "Purchase record" : "Memo to purchasing"}</p>
           <dl className="mt-3 grid gap-x-8 gap-y-1 text-ui-xs text-ink sm:grid-cols-2 print:grid-cols-2">
             {[
-              ["To", m.to],
+              [m.record ? "For" : "To", m.to],
               ["Date", m.date],
               ["From", m.from],
               ["About", m.title],
@@ -55,9 +55,18 @@ export function MemoSheet({ packet: p, status }: { packet: Packet; status?: Reac
         </header>
 
         <div>
-          <p className="eyebrow text-base-dark">{p.verdict.kind === "staff" ? "The order" : "Decision needed"}</p>
+          <p className="eyebrow text-base-dark">{m.record ? "The purchase" : p.verdict.kind === "staff" ? "The order" : "Decision needed"}</p>
           <h1 className="mt-1.5 max-w-[34ch] font-heading text-heading-lg font-bold leading-tight text-ink sm:text-heading-xl">{m.ask}</h1>
           <p className="mt-3 max-w-[68ch] text-body-sm leading-relaxed text-ink">{m.why}</p>
+          {m.record && m.way && (
+            <p data-way className="mt-3 max-w-[68ch] border-l-4 border-primary-light pl-3 text-ui-xs text-base-darker">
+              “{m.way.quote}” {m.way.cite}.{" "}
+              <a href={m.way.url} target="_blank" rel="noreferrer" className="underline underline-offset-2 hover:text-primary">
+                {m.way.source}
+              </a>
+              {m.way.seen && ` ${m.way.seen}`}
+            </p>
+          )}
         </div>
 
         {status}
@@ -90,7 +99,7 @@ export function MemoSheet({ packet: p, status }: { packet: Packet; status?: Reac
 
         {shown.length > 0 && (
           <div>
-            <h2 className={H}>Before anything is ordered</h2>
+            <h2 className={H}>{m.record ? "To do" : "Before anything is ordered"}</h2>
             <ul className="mt-2 space-y-2 text-ui-xs text-ink">
               {shown.map((x) => (
                 <li key={x.label + x.text} className="grid grid-cols-[1rem_minmax(0,1fr)] gap-2.5">
@@ -116,7 +125,14 @@ export function MemoSheet({ packet: p, status }: { packet: Packet; status?: Reac
         </div>
       </div>
 
-      <div className="memo-proof mt-9 space-y-7 border-t-2 border-primary-darker pt-7">
+      {details && <div className="mt-6 print:hidden">{details}</div>}
+      {m.record && m.unknowns.length > 0 && (
+        <div className="mt-6">
+          <Bullets title="Not known yet" items={m.unknowns} />
+        </div>
+      )}
+
+      {!m.record && <div className="memo-proof mt-9 space-y-7 border-t-2 border-primary-darker pt-7">
         {m.way && (
           <div data-way>
             <h2 className={H}>What lets it be bought this way</h2>
@@ -220,7 +236,7 @@ export function MemoSheet({ packet: p, status }: { packet: Packet; status?: Reac
           </ul>
           <p className="mt-2 text-ui-3xs text-base-dark">Agora&apos;s records as of {m.date}. State rules are research findings, not legal advice.</p>
         </div>
-      </div>
+      </div>}
     </section>
   );
 }
@@ -307,8 +323,8 @@ export function DetailsForm({ packet: p, onDone }: { packet: Packet; onDone: () 
       }}
       className="border border-primary bg-primary-lighter px-4 py-4 print:hidden sm:px-6"
     >
-      <h2 className={H}>Purchasing will ask for these</h2>
-      <p className="mt-0.5 text-ui-xs text-base-darker">They go straight onto the memo and its attachments. Leave any blank to fill in by hand.</p>
+      <h2 className={H}>{p.verdict.small ? "Add these to the record" : "Purchasing will ask for these"}</h2>
+      <p className="mt-0.5 text-ui-xs text-base-darker">They go straight onto the {p.verdict.small ? "record" : "memo and its attachments"}. Leave any blank to fill in by hand.</p>
       <div className="mt-3 grid gap-x-5 gap-y-3 sm:grid-cols-2">
         {fields.map((f) => (
           <label key={f.key} className="block text-ui-xs font-bold text-ink">
@@ -329,7 +345,7 @@ export function DetailsForm({ packet: p, onDone }: { packet: Packet; onDone: () 
       </div>
       <div className="mt-4 flex flex-wrap items-center gap-4">
         <Button type="submit" disabled={busy}>
-          {busy ? "Adding them" : "Put them on the memo"}
+          {busy ? "Adding them" : p.verdict.small ? "Put them on the record" : "Put them on the memo"}
         </Button>
         <button type="button" onClick={() => setOpen(false)} className="min-h-[44px] text-ui-xs font-bold text-primary">
           Skip for now

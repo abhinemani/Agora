@@ -987,7 +987,7 @@ export interface DirectoryGovernment {
   /** Census of Governments population (general-purpose governments) or school enrollment. */
   population?: number;
   enrollment?: number;
-  coops: { coop_id: string; evidence: MembershipEvidence; member_id?: string; source_url?: string }[];
+  coops: { coop_id: string; evidence: MembershipEvidence; member_id?: string; source_url?: string; /** On the co-op's own published list, whatever else shows it. */ listed: boolean }[];
   /** Contract routes that aren't co-ops (GSA, Texas DIR, TXMAS…), with the strongest evidence for each. */
   routes: Record<string, MembershipEvidence>;
   /** Texas DIR reported sales, September 2025–September 2026. */

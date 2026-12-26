@@ -31,7 +31,7 @@ interface Row {
   enr?: number;
   /** The county this office belongs to. */
   pt?: { i: string; n: string };
-  p: { c: string; e: MembershipEvidence; m?: string; u?: string }[];
+  p: { c: string; e: MembershipEvidence; m?: string; u?: string; l?: 1 }[];
   r?: Record<string, MembershipEvidence>;
   x?: { sales: number; lines: number; first: string; last: string };
   b?: DirectoryGovernment["purchases"];
@@ -89,7 +89,7 @@ function toGovernment(r: Row): DirectoryGovernment {
     parent: r.pt ? { id: r.pt.i, name: r.pt.n } : undefined,
     population: r.pop,
     enrollment: r.enr,
-    coops: r.p.map((p) => ({ coop_id: p.c, evidence: p.e, member_id: p.m, source_url: p.u })).sort((a, b) => RANK[b.evidence] - RANK[a.evidence]),
+    coops: r.p.map((p) => ({ coop_id: p.c, evidence: p.e, member_id: p.m, source_url: p.u, listed: p.e === "roster" || Boolean(p.l) })).sort((a, b) => RANK[b.evidence] - RANK[a.evidence]),
     routes: r.r ?? {},
     dir: r.x,
     purchases: r.b,

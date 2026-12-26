@@ -73,6 +73,7 @@ import { readPriceSheet } from "../lib/price-sheets";
 import { stubModel } from "../lib/llm";
 import type { ShopperText } from "../lib/shopper-ai";
 import { ANSWER_CASES } from "./answers";
+import { MEMBERSHIP_CASES } from "./memberships";
 import { RULE_LIMIT_CASES } from "./rule-limits";
 
 // ------------------------------------------------------------------ fixtures
@@ -478,6 +479,7 @@ const draftParts = (user: string) => ({
 export const CASES: Case[] = [
   ...ANSWER_CASES,
   ...RULE_LIMIT_CASES,
+  ...MEMBERSHIP_CASES,
   // ---- Reading a request
   {
     id: "request.guard.logged",

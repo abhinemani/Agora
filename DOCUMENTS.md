@@ -2,7 +2,7 @@
 
 The laws, codes, manuals, policies and contract papers Agora has collected, and the research done on them. Written by `npm run index:documents` from the README beside each set, so change those and run it again.
 
-**814 documents**, 722 of them read for a rule or a contract, and **305 research files**. **1639 more** were saved from the research's links and [nobody has read them yet](#saved-and-not-read-yet).
+**814 documents**, 722 of them read for a rule or a contract, and **316 research files**. **1639 more** were saved from the research's links and [nobody has read them yet](#saved-and-not-read-yet).
 
 What couldn't be stored, with its link and the reason, is under [Not kept here](seed/rules/source/README.md#not-kept-here).
 
@@ -364,6 +364,17 @@ What each file is, who made it and how far to trust it: [research/README.md](res
 - [received/2026-12-26-25-metros-final/Tulsa - Buying Rules by Agency.json](research/received/2026-12-26-25-metros-final/Tulsa%20-%20Buying%20Rules%20by%20Agency.json)
 - [received/2026-12-26-25-metros-final/Virginia Beach-Norfolk - Buying Rules by Agency.json](research/received/2026-12-26-25-metros-final/Virginia%20Beach-Norfolk%20-%20Buying%20Rules%20by%20Agency.json)
 - [received/2026-12-26-25-metros-final/Washington DC - Buying Rules by Agency.json](research/received/2026-12-26-25-metros-final/Washington%20DC%20-%20Buying%20Rules%20by%20Agency.json)
+- [received/2026-12-26-50-states/Agencies - all states.csv](research/received/2026-12-26-50-states/Agencies%20-%20all%20states.csv)
+- [received/2026-12-26-50-states/Agencies to check by hand.csv](research/received/2026-12-26-50-states/Agencies%20to%20check%20by%20hand.csv)
+- [received/2026-12-26-50-states/Co-op memberships - all states.csv](research/received/2026-12-26-50-states/Co-op%20memberships%20-%20all%20states.csv)
+- [received/2026-12-26-50-states/Co-ops.csv](research/received/2026-12-26-50-states/Co-ops.csv)
+- [received/2026-12-26-50-states/Member lists to get by hand.csv](research/received/2026-12-26-50-states/Member%20lists%20to%20get%20by%20hand.csv)
+- [received/2026-12-26-50-states/Pages that failed or refused.csv](research/received/2026-12-26-50-states/Pages%20that%20failed%20or%20refused.csv)
+- [received/2026-12-26-50-states/Read me.md](research/received/2026-12-26-50-states/Read%20me.md)
+- [received/2026-12-26-50-states/Second check of rules.csv](research/received/2026-12-26-50-states/Second%20check%20of%20rules.csv)
+- [received/2026-12-26-50-states/Sources.csv](research/received/2026-12-26-50-states/Sources.csv)
+- [received/2026-12-26-50-states/State buying rules.csv](research/received/2026-12-26-50-states/State%20buying%20rules.csv)
+- [received/2026-12-26-50-states/State by state answers.csv](research/received/2026-12-26-50-states/State%20by%20state%20answers.csv)
 - [received/2026-12-26-gemini-six-states/Gemini six state systems.md](research/received/2026-12-26-gemini-six-states/Gemini%20six%20state%20systems.md)
 - [received/files.csv](research/received/files.csv)
 - [received/metro-research-loose-files/2026-12-25-gemini-six-states.md](research/received/metro-research-loose-files/2026-12-25-gemini-six-states.md)

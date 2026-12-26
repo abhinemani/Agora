@@ -13,7 +13,7 @@
     "quantity": 80,
     "needed_by": null,
     "department": "Justice of the Peace courts",
-    "made_at": "2026-12-26T06:15:29.670Z",
+    "made_at": "2026-12-26T07:36:23.878Z",
     "funding": "no",
     "details": {
      "from": "Example requester",
@@ -199,7 +199,7 @@
       "text": "Open: express statute, light conditions.",
       "source": {
        "label": "Agora's state research, 2026-11-13. Not legal advice",
-       "url": "/data",
+       "url": "/data/coops#states",
        "quote": "Express, LGC § 271.102; Gov't Code § 791.025 (unofficial copy)"
       }
      },
@@ -398,7 +398,7 @@
       "text": "Open: express statute, light conditions.",
       "source": {
        "label": "Agora's state research, 2026-11-13. Not legal advice",
-       "url": "/data",
+       "url": "/data/coops#states",
        "quote": "Express, LGC § 271.102; Gov't Code § 791.025 (unofficial copy)"
       }
      }
@@ -432,7 +432,7 @@
      "label": "Justification memo"
     }
    ],
-   "built_at": "2026-12-26T06:15:30.857Z"
+   "built_at": "2026-12-26T07:36:25.265Z"
   }
  },
  {
@@ -449,7 +449,7 @@
     "quantity": 60,
     "needed_by": null,
     "department": "Park and Recreation",
-    "made_at": "2026-12-26T06:15:30.865Z",
+    "made_at": "2026-12-26T07:36:25.273Z",
     "funding": "no",
     "details": {
      "from": "Example requester",
@@ -648,7 +648,7 @@
       "text": "Open: express statute, light conditions.",
       "source": {
        "label": "Agora's state research, 2026-11-13. Not legal advice",
-       "url": "/data",
+       "url": "/data/coops#states",
        "quote": "Express, LGC § 271.102; Gov't Code § 791.025 (unofficial copy)"
       }
      },
@@ -797,7 +797,7 @@
       "text": "Open: express statute, light conditions.",
       "source": {
        "label": "Agora's state research, 2026-11-13. Not legal advice",
-       "url": "/data",
+       "url": "/data/coops#states",
        "quote": "Express, LGC § 271.102; Gov't Code § 791.025 (unofficial copy)"
       }
      }
@@ -831,7 +831,7 @@
      "label": "Justification memo"
     }
    ],
-   "built_at": "2026-12-26T06:15:30.898Z"
+   "built_at": "2026-12-26T07:36:25.315Z"
   }
  },
  {
@@ -848,7 +848,7 @@
     "quantity": 25,
     "needed_by": null,
     "department": "Public Health",
-    "made_at": "2026-12-26T06:15:30.903Z",
+    "made_at": "2026-12-26T07:36:25.319Z",
     "funding": "yes",
     "details": {
      "from": "Example requester",
@@ -1069,7 +1069,7 @@
       "text": "Express statute with procedural steps or limits. Purchasing should confirm.",
       "source": {
        "label": "Agora's state research, 2026-11-13. Not legal advice",
-       "url": "/data",
+       "url": "/data/coops#states",
        "quote": "Enabling only, § 24-110-201 (unofficial copy)"
       }
      },
@@ -1258,7 +1258,7 @@
       "text": "Express statute with procedural steps or limits. Purchasing should confirm.",
       "source": {
        "label": "Agora's state research, 2026-11-13. Not legal advice",
-       "url": "/data",
+       "url": "/data/coops#states",
        "quote": "Enabling only, § 24-110-201 (unofficial copy)"
       }
      }
@@ -1369,7 +1369,7 @@
      "label": "Justification memo"
     }
    ],
-   "built_at": "2026-12-26T06:15:30.946Z"
+   "built_at": "2026-12-26T07:36:25.375Z"
   }
  },
  {
@@ -1386,7 +1386,7 @@
     "quantity": 40,
     "needed_by": null,
     "department": "Police",
-    "made_at": "2026-12-26T06:15:30.951Z",
+    "made_at": "2026-12-26T07:36:25.380Z",
     "funding": "no",
     "details": {
      "from": "Example requester",
@@ -1542,7 +1542,7 @@
       "text": "Express statute with procedural steps or limits. Purchasing should confirm.",
       "source": {
        "label": "Agora's state research, 2026-11-13. Not legal advice",
-       "url": "/data",
+       "url": "/data/coops#states",
        "quote": "Enabling only, § 24-110-201 (unofficial copy)"
       }
      },
@@ -1703,7 +1703,7 @@
       "text": "Express statute with procedural steps or limits. Purchasing should confirm.",
       "source": {
        "label": "Agora's state research, 2026-11-13. Not legal advice",
-       "url": "/data",
+       "url": "/data/coops#states",
        "quote": "Enabling only, § 24-110-201 (unofficial copy)"
       }
      }
@@ -1737,7 +1737,7 @@
      "label": "Justification memo"
     }
    ],
-   "built_at": "2026-12-26T06:15:30.973Z"
+   "built_at": "2026-12-26T07:36:25.406Z"
   }
  },
  {
@@ -1754,7 +1754,7 @@
     "quantity": 12,
     "needed_by": null,
     "department": "Parks and Recreation",
-    "made_at": "2026-12-26T06:15:30.978Z",
+    "made_at": "2026-12-26T07:36:25.412Z",
     "funding": "no",
     "details": {
      "from": "Example requester",
@@ -1936,7 +1936,7 @@
       "text": "Open: express statute, light conditions.",
       "source": {
        "label": "Agora's state research, 2026-11-13. Not legal advice",
-       "url": "/data",
+       "url": "/data/coops#states",
        "quote": "Express, A.R.S. § 41-2632"
       }
      },
@@ -2093,7 +2093,7 @@
       "text": "Open: express statute, light conditions.",
       "source": {
        "label": "Agora's state research, 2026-11-13. Not legal advice",
-       "url": "/data",
+       "url": "/data/coops#states",
        "quote": "Express, A.R.S. § 41-2632"
       }
      }
@@ -2127,7 +2127,7 @@
      "label": "Justification memo"
     }
    ],
-   "built_at": "2026-12-26T06:15:30.995Z"
+   "built_at": "2026-12-26T07:36:25.431Z"
   }
  },
  {
@@ -2144,7 +2144,7 @@
     "quantity": 1,
     "needed_by": null,
     "department": "Flood Control",
-    "made_at": "2026-12-26T06:15:30.999Z",
+    "made_at": "2026-12-26T07:36:25.435Z",
     "funding": "no",
     "details": {
      "from": "Example requester",
@@ -2324,7 +2324,7 @@
     {
      "n": null,
      "label": "Agora's contract records, searched December 26, 2026. Nothing in them covers this request.",
-     "href": "/data"
+     "href": "/data/coops#catalog"
     }
    ],
    "unknowns": [],
@@ -2350,7 +2350,7 @@
      "label": "Purchase record"
     }
    ],
-   "built_at": "2026-12-26T06:15:31.016Z"
+   "built_at": "2026-12-26T07:36:25.455Z"
   }
  }
 ]

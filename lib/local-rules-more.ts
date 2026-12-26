@@ -235,7 +235,7 @@ export const MORE_POLICIES: LocalPolicy[] = [
       { id: "sfe-coop", kind: "coop", from: null, above: false, text: "The city may use existing contracts, federal supply contracts among them, but not for professional services.", quote: "The City may contract for goods, services or construction using existing contracts as follows with the exception of professional services", source: SANTA_FE },
     ],
     missing: ["The procurement manual as it stands today. The one on file is from 2020."],
-    notes: ["An ordinance of March 2026 raised the city's limits from $20,000 and $60,000 to $60,000 and $100,000. Who approves still comes from the 2020 manual.", "The sentence on the Governing Body sits in the manual's section on emergencies. Its section on contracts sets the same $60,000 line."],
+    notes: ["An ordinance of March 2026 raised the city's limits from $20,000 and $60,000 to $60,000 and $100,000. Who approves still comes from the 2020 manual.", "The sentence on the Governing Body sits in the manual's section on emergencies. Its section on contracts sets the same $60,000 line.", "A bid from a Santa Fe business counts as 3 percent lower than it is, and up to 6 percent with local subcontractors.", "A contract for professional services can run up to eight years."],
   },
   {
     agency: "City of Portland", state: "OR", entity: "municipality", metro: "Portland", read_on: "2026-12-26", main: PORTLAND,

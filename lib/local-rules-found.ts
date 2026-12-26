@@ -132,6 +132,15 @@ export const FOUND_POLICIES: LocalPolicy[] = [
     notes: ["The 2021 manual starts phone quotes at $1,001. The county's web page starts them at $3,000, and Agora uses the page.", "The state's own bidding line rose to $100,000 on September 1, 2025. Ask whether this one has."],
   },
   {
+    agency: "Detroit Public Schools Community District", aka: ["Detroit Public Schools"], state: "MI", entity: "school_district", metro: "Detroit", read_on: "2026-12-26", main: read("Detroit Public Schools Community District Policy 6320, Purchasing", "https://resources.finalsite.net/images/v1727223153/detroitk12org/efjbksyjh5foughldpav/po6320_purchasing.pdf", "February 2, 2018"),
+    rules: [
+      { id: "dpsc-super", kind: "approval", from: null, above: false, who: "Superintendent or a delegate", text: "The superintendent or a delegate can buy whatever the budget covers.", quote: "are authorized to purchase all items within the budget allocations.", source: read("Detroit Public Schools Community District Policy 6320, Purchasing", "https://resources.finalsite.net/images/v1727223153/detroitk12org/efjbksyjh5foughldpav/po6320_purchasing.pdf", "February 2, 2018") },
+      { id: "dpsc-coop", kind: "coop", from: null, above: false, text: "The school board encourages buying through joint agreements with other governments.", quote: "The Board encourages the administration to seek advantages in savings that may accrue to this District through joint agreements for the purchase of supplies, equipment, or services", source: read("Detroit Public Schools Community District Policy 6320, Purchasing", "https://resources.finalsite.net/images/v1727223153/detroitk12org/efjbksyjh5foughldpav/po6320_purchasing.pdf", "February 2, 2018") },
+    ],
+    missing: ["Every everyday dollar limit. The policy points to a procurement manual that isn't posted."],
+    notes: ["If two offers are otherwise equal, the policy strongly encourages the local one."],
+  },
+  {
     agency: "Taylor County", state: "TX", entity: "county", metro: "Abilene", read_on: "2026-12-26", main: TAYLOR,
     rules: [
       { id: "tay-small", kind: "discretion", from: 0, above: false, text: "Under $5,000, no quote is needed if the purchasing agent finds the price reasonable.", quote: "Any purchase under $5,000.00 requires no quotation if the Purchasing Agent considers the price to be reasonable based on research, experience, and purchase history.", source: TAYLOR },
@@ -142,7 +151,7 @@ export const FOUND_POLICIES: LocalPolicy[] = [
       { id: "tay-coop", kind: "coop", step: "Go through the purchasing department, which sets up the co-op contract.", from: 100_000, above: true, text: "Over $100,000, a co-op contract set up by the purchasing department can take the place of bids.", quote: "All items exceeding $100,000.00 must be bid or purchased from a Cooperative purchasing contract generated from the Purchasing Department.", source: TAYLOR },
     ],
     missing: ["Which co-ops the county uses."],
-    notes: [],
+    notes: ["Some things always go through the purchasing department, whatever they cost: vehicles, computers, office supplies, furniture, phones, tools, fuel, insurance, service contracts and design services among them."],
   },
   {
     agency: "Nueces County", state: "TX", entity: "county", metro: "Corpus Christi", read_on: "2026-12-26", main: NUECES,

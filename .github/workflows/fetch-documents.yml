@@ -15,6 +15,10 @@ on:
         description: Most links to try (blank for all)
         type: string
         required: false
+      metro:
+        description: Only one metro area, named as in document-links.csv (blank for all)
+        type: string
+        required: false
 
 concurrency:
   group: fetch-documents
@@ -45,9 +49,10 @@ jobs:
         shell: bash
         env:
           MAX: ${{ inputs.max }}
+          METRO: ${{ inputs.metro }}
         run: |
           set -o pipefail
-          npm run fetch:documents -- --pages --retry --mb 1500 --max "${MAX:-0}" --log "$(date +%F)-run-$GITHUB_RUN_ID" 2>&1 | tee fetch.log
+          npm run fetch:documents -- --pages --retry --mb 1500 --max "${MAX:-0}" ${METRO:+--metro "$METRO"} --log "$(date +%F)-run-$GITHUB_RUN_ID" 2>&1 | tee fetch.log
           npm run index:links | tee -a fetch.log
           npm run index:documents | tee -a fetch.log
 

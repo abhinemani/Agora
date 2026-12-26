@@ -19597,6 +19597,142 @@
    "asks": null
   },
   {
+   "id": "anhp-sole",
+   "state": "CA",
+   "gov": "City of Anaheim",
+   "entity": null,
+   "use": "rule",
+   "path": "sole_source",
+   "name": "One source, City of Anaheim",
+   "covers": "Anaheim can limit a purchase to one source, or to named sources, when the city council agrees.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "The city council, at or before it approves the contract.",
+    "quote": "at the time of, or at any time prior to, approval of the contract by the City Council",
+    "cite": "Council Policy 4.0, § 3.D"
+   },
+   "papers": [],
+   "quote": "justification therefore shall be presented to the City Council for approval",
+   "cite": "Council Policy 4.0, § 3.D",
+   "source": {
+    "label": "City of Anaheim Council Policy 4.0",
+    "url": "https://local.anaheim.net/docs_agend/questys_pub/MG35546/AS35585/AS35588/AI36749/DO36752/DO_36752.pdf",
+    "dated": "November 9, 2010"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "anhp-waiver",
+   "state": "CA",
+   "gov": "City of Anaheim",
+   "entity": null,
+   "use": "rule",
+   "path": "special",
+   "name": "Bidding isn’t practical, City of Anaheim",
+   "covers": "Anaheim can skip bids when its purchasing agent finds them impractical or against the city’s interest.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "The city council, before the order is placed.",
+    "quote": "shall be brought to Council for approval prior to executing the purchase order or service agreement",
+    "cite": "Council Policy 4.0, § 5"
+   },
+   "papers": [],
+   "quote": "if the Purchasing Agent finds it impractical, undesirable, or otherwise not in the City’s best interest to request competitive bids for any specific procurement",
+   "cite": "Council Policy 4.0, § 5",
+   "source": {
+    "label": "City of Anaheim Council Policy 4.0",
+    "url": "https://local.anaheim.net/docs_agend/questys_pub/MG35546/AS35585/AS35588/AI36749/DO36752/DO_36752.pdf",
+    "dated": "November 9, 2010"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "anhp-professional",
+   "state": "CA",
+   "gov": "City of Anaheim",
+   "entity": null,
+   "use": "rule",
+   "path": "professional",
+   "name": "Lawyers and professional services, City of Anaheim",
+   "covers": "Anaheim’s bidding policy doesn’t cover legal or other professional services. They follow Council Policy 4.1.",
+   "things": [
+    "attorney",
+    "architect",
+    "engineering services",
+    "accounting services"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Any contract for legal or other professional services, or for services as governed by the provisions of City Council Policy 4.1.",
+   "cite": "Council Policy 4.0, § 6.B",
+   "source": {
+    "label": "City of Anaheim Council Policy 4.0",
+    "url": "https://local.anaheim.net/docs_agend/questys_pub/MG35546/AS35585/AS35588/AI36749/DO36752/DO_36752.pdf",
+    "dated": "November 9, 2010"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "anhp-cooperative",
+   "state": "CA",
+   "gov": "City of Anaheim",
+   "entity": null,
+   "use": "rule",
+   "path": "coop",
+   "name": "Co-ops and other agencies’ contracts, City of Anaheim",
+   "covers": "Anaheim can use a co-op or another agency’s contract in place of its own bids.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "The contract came from bids that would meet the city’s own rules.",
+     "quote": "resulted from competitive bids that would meet the bidding requirements of City purchasing regulations",
+     "cite": "Council Policy 4.0, § 6.F"
+    },
+    {
+     "text": "It was bid for the same or a larger quantity, on similar terms.",
+     "quote": "when their solicitation was for equal or greater quantities of like items or services, purchased under similar terms and conditions",
+     "cite": "Council Policy 4.0, § 6.F"
+    }
+   ],
+   "limits": [],
+   "approver": {
+    "text": "The purchasing agent decides it is in the city’s interest.",
+    "quote": "the Purchasing Agent determines it is in the best interest of the City to do so",
+    "cite": "Council Policy 4.0, § 6.F"
+   },
+   "papers": [],
+   "quote": "Such agreements or contracts may be used in lieu of competitive bidding by the City",
+   "cite": "Council Policy 4.0, § 6.F",
+   "source": {
+    "label": "City of Anaheim Council Policy 4.0",
+    "url": "https://local.anaheim.net/docs_agend/questys_pub/MG35546/AS35585/AS35588/AI36749/DO36752/DO_36752.pdf",
+    "dated": "November 9, 2010"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
    "id": "den-g-pcard",
    "state": "CO",
    "gov": "City and County of Denver",
@@ -30648,6 +30784,210 @@
    "asks": null
   },
   {
+   "id": "rtdr-sole",
+   "state": "CO",
+   "gov": "Regional Transportation District",
+   "entity": null,
+   "use": "rule",
+   "path": "sole_source",
+   "name": "One source, Regional Transportation District",
+   "covers": "RTD can go to one source over $250,000 only as an exception it fully documents.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "The purchase meets a circumstance listed in RTD’s Procurement Standards Manual.",
+     "quote": "all sole source procurements must meet the circumstances specified in RTD’s Procurement Standards Manual",
+     "cite": "Resolution 10, § D(3)"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "shall be allowed only on an exceptional and fully documented basis",
+   "cite": "Resolution 10, § D(3)",
+   "source": {
+    "label": "RTD Resolution No. 10, Series of 2022",
+    "url": "https://cdn.rtd-denver.com/image/upload/v1727116932/2022-010_Amended_and_Restated_Delegation_of_Authority_and_Competative_Selection_kmwjh9.pdf",
+    "dated": "2022"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "brmp-professional",
+   "state": "CO",
+   "gov": "City and County of Broomfield",
+   "entity": null,
+   "use": "rule",
+   "path": "professional",
+   "name": "Professional services, City and County of Broomfield",
+   "covers": "Broomfield can negotiate with architects, engineers, lawyers and consultants on fair fees and proven skill.",
+   "things": [
+    "architect",
+    "engineering services",
+    "attorney",
+    "consulting services"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "may be negotiated on the basis of fair and reasonable fees, and demonstrated competency and qualifications",
+   "cite": "Solicitations",
+   "source": {
+    "label": "How to do Business with Broomfield",
+    "url": "https://www.broomfield.org/1737/How-to-do-Business-with-Broomfield",
+    "dated": null
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "csro-sole",
+   "state": "CO",
+   "gov": "Town of Castle Rock",
+   "entity": null,
+   "use": "rule",
+   "path": "sole_source",
+   "name": "One source, Town of Castle Rock",
+   "covers": "Castle Rock can skip quotes and bids when only one supplier will do. The town manager approves it up to $250,000, and the town council above that.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "on the basis of sole source, emergency or unresponsive bidders",
+   "cite": "Municipal Code § 3.02.060(A)",
+   "source": {
+    "label": "Castle Rock Ordinance 2022-015",
+    "url": "https://mcclibraryfunctions.azurewebsites.us/api/ordinanceDownload/18037/1175951/pdf",
+    "dated": "August 16, 2022"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "csro-emergency",
+   "state": "CO",
+   "gov": "Town of Castle Rock",
+   "entity": null,
+   "use": "rule",
+   "path": "emergency",
+   "name": "Emergencies, Town of Castle Rock",
+   "covers": "Castle Rock can skip quotes and bids in an emergency. The town manager approves it up to $250,000, and the town council above that.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "on the basis of sole source, emergency or unresponsive bidders",
+   "cite": "Municipal Code § 3.02.060(A)",
+   "source": {
+    "label": "Castle Rock Ordinance 2022-015",
+    "url": "https://mcclibraryfunctions.azurewebsites.us/api/ordinanceDownload/18037/1175951/pdf",
+    "dated": "August 16, 2022"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "csro-unresponsive",
+   "state": "CO",
+   "gov": "Town of Castle Rock",
+   "entity": null,
+   "use": "rule",
+   "path": "special",
+   "name": "No responsive bidder, Town of Castle Rock",
+   "covers": "Castle Rock can skip quotes and bids when no bidder responds properly. The town manager approves it up to $250,000, and the town council above that.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "on the basis of sole source, emergency or unresponsive bidders",
+   "cite": "Municipal Code § 3.02.060(A)",
+   "source": {
+    "label": "Castle Rock Ordinance 2022-015",
+    "url": "https://mcclibraryfunctions.azurewebsites.us/api/ordinanceDownload/18037/1175951/pdf",
+    "dated": "August 16, 2022"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "lkwb-professional",
+   "state": "CO",
+   "gov": "City of Lakewood",
+   "entity": null,
+   "use": "rule",
+   "path": "professional",
+   "name": "Architects, engineers and IT consultants, City of Lakewood",
+   "covers": "Lakewood’s quote and bid steps don’t cover architects, engineers and IT consultants.",
+   "things": [
+    "architect",
+    "engineering services",
+    "it consulting"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Professional services (architect, engineering, IT Consulting) are exempt from above requirements",
+   "cite": "Purchasing Dollar Thresholds",
+   "source": {
+    "label": "Doing Business with the City of Lakewood",
+    "url": "https://www.lakewoodco.gov/files/assets/public/v/3/finance/pdfs/doing-business-with-the-city-of-lakewood-july-2026.pdf",
+    "dated": "July 13, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "lkwb-sole",
+   "state": "CO",
+   "gov": "City of Lakewood",
+   "entity": null,
+   "use": "rule",
+   "path": "sole_source",
+   "name": "One source, City of Lakewood",
+   "covers": "From $12,500 to $84,999, a sole source can take the place of three quotes.",
+   "things": [],
+   "min": null,
+   "max": 84999,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Sole Source; or",
+   "cite": "Purchasing Dollar Thresholds",
+   "source": {
+    "label": "Doing Business with the City of Lakewood",
+    "url": "https://www.lakewoodco.gov/files/assets/public/v/3/finance/pdfs/doing-business-with-the-city-of-lakewood-july-2026.pdf",
+    "dated": "July 13, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
    "id": "ct-small",
    "state": "CT",
    "gov": null,
@@ -37705,6 +38045,728 @@
     "label": "Miami-Dade County Implementing Order 3-38",
     "url": "https://documents.miamidade.gov/ao-io/IO/IO-03-38.pdf",
     "dated": "April 11, 2025"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "pbcr-pharma",
+   "state": "FL",
+   "gov": "Palm Beach County",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Medicine and medical supplies, Palm Beach County",
+   "covers": "County departments can buy medicine and medical supplies they give to patients outside the purchasing code.",
+   "things": [
+    "pharmaceuticals",
+    "medical supplies"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "At $150,000 or more, the purchasing director or the county commission still approves an exempt purchase.",
+     "quote": "that exempt purchases above the Mandatory Bid Amount must be approved by the Purchasing Director or BCC, as applicable",
+     "cite": "Substantive Changes: Exemptions"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "pharmaceuticals and medical supplies to be administered by County departments",
+   "cite": "Substantive Changes: Exemptions",
+   "source": {
+    "label": "Palm Beach County, Revisions to the County’s Purchasing Code",
+    "url": "https://discover.pbc.gov/onecountyonepenny/PDF/FDO_Purchasing_Ordinance_Revisions-February_2024.pdf",
+    "dated": "February 15, 2024"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "pbcr-software",
+   "state": "FL",
+   "gov": "Palm Beach County",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Additions to proprietary software, Palm Beach County",
+   "covers": "The county can buy enhancements to proprietary software it uses outside the purchasing code.",
+   "things": [
+    "software enhancement",
+    "software upgrade"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "At $150,000 or more, the purchasing director or the county commission still approves an exempt purchase.",
+     "quote": "that exempt purchases above the Mandatory Bid Amount must be approved by the Purchasing Director or BCC, as applicable",
+     "cite": "Substantive Changes: Exemptions"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "enhancements to proprietary software",
+   "cite": "Substantive Changes: Exemptions",
+   "source": {
+    "label": "Palm Beach County, Revisions to the County’s Purchasing Code",
+    "url": "https://discover.pbc.gov/onecountyonepenny/PDF/FDO_Purchasing_Ordinance_Revisions-February_2024.pdf",
+    "dated": "February 15, 2024"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "pbcr-fuel",
+   "state": "FL",
+   "gov": "Palm Beach County",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Fuel and energy pilot programs, Palm Beach County",
+   "covers": "The county can try out fuel and energy programs outside the purchasing code.",
+   "things": [
+    "fuel pilot program",
+    "energy pilot program"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "At $150,000 or more, the purchasing director or the county commission still approves an exempt purchase.",
+     "quote": "that exempt purchases above the Mandatory Bid Amount must be approved by the Purchasing Director or BCC, as applicable",
+     "cite": "Substantive Changes: Exemptions"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "pilot programs for fuel/energy",
+   "cite": "Substantive Changes: Exemptions",
+   "source": {
+    "label": "Palm Beach County, Revisions to the County’s Purchasing Code",
+    "url": "https://discover.pbc.gov/onecountyonepenny/PDF/FDO_Purchasing_Ordinance_Revisions-February_2024.pdf",
+    "dated": "February 15, 2024"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "pbcr-training",
+   "state": "FL",
+   "gov": "Palm Beach County",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Training, conferences and events, Palm Beach County",
+   "covers": "The county can pay for training, conferences and events of a specific kind outside the purchasing code.",
+   "things": [
+    "training course",
+    "conference registration"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "At $150,000 or more, the purchasing director or the county commission still approves an exempt purchase.",
+     "quote": "that exempt purchases above the Mandatory Bid Amount must be approved by the Purchasing Director or BCC, as applicable",
+     "cite": "Substantive Changes: Exemptions"
+    }
+   ],
+   "limits": [],
+   "approver": {
+    "text": "The purchasing director.",
+    "quote": "subject to the approval of the Purchasing Director",
+    "cite": "Substantive Changes: Exemptions"
+   },
+   "papers": [],
+   "quote": "exemptions for training, events, conferences, summits, conventions, conference or programs of specific nature are subject to the approval of the Purchasing Director",
+   "cite": "Substantive Changes: Exemptions",
+   "source": {
+    "label": "Palm Beach County, Revisions to the County’s Purchasing Code",
+    "url": "https://discover.pbc.gov/onecountyonepenny/PDF/FDO_Purchasing_Ordinance_Revisions-February_2024.pdf",
+    "dated": "February 15, 2024"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "pbcr-subscriptions",
+   "state": "FL",
+   "gov": "Palm Beach County",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Subscriptions and copyrighted material, Palm Beach County",
+   "covers": "The county can buy subscriptions and copyrighted material outside the purchasing code.",
+   "things": [
+    "subscription",
+    "copyrighted material"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "At $150,000 or more, the purchasing director or the county commission still approves an exempt purchase.",
+     "quote": "that exempt purchases above the Mandatory Bid Amount must be approved by the Purchasing Director or BCC, as applicable",
+     "cite": "Substantive Changes: Exemptions"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "exemptions for subscriptions and copyrighted material",
+   "cite": "Substantive Changes: Exemptions",
+   "source": {
+    "label": "Palm Beach County, Revisions to the County’s Purchasing Code",
+    "url": "https://discover.pbc.gov/onecountyonepenny/PDF/FDO_Purchasing_Ordinance_Revisions-February_2024.pdf",
+    "dated": "February 15, 2024"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "pbcr-emergency",
+   "state": "FL",
+   "gov": "Palm Beach County",
+   "entity": null,
+   "use": "rule",
+   "path": "emergency",
+   "name": "Emergencies, Palm Beach County",
+   "covers": "The county can buy in an emergency, and the county commission approves or confirms a large one.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "From $300,000, the county commission approves or confirms it.",
+     "quote": "The requirements for BCC approval/ratification of Emergency Purchases from $200,000 to $300,000.",
+     "cite": "Substantive Changes: Source Selection"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "The requirements for BCC approval/ratification of Emergency Purchases from $200,000 to $300,000.",
+   "cite": "Substantive Changes: Source Selection",
+   "source": {
+    "label": "Palm Beach County, Revisions to the County’s Purchasing Code",
+    "url": "https://discover.pbc.gov/onecountyonepenny/PDF/FDO_Purchasing_Ordinance_Revisions-February_2024.pdf",
+    "dated": "February 15, 2024"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "pbcr-sole",
+   "state": "FL",
+   "gov": "Palm Beach County",
+   "entity": null,
+   "use": "rule",
+   "path": "sole_source",
+   "name": "One source, Palm Beach County",
+   "covers": "The county can name a sole source after posting a notice that it means to.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Post the notice first.",
+     "quote": "requirement to post a Notice of Intent to Designate a Sole Source",
+     "cite": "Substantive Changes: Source Selection"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "requirement to post a Notice of Intent to Designate a Sole Source",
+   "cite": "Substantive Changes: Source Selection",
+   "source": {
+    "label": "Palm Beach County, Revisions to the County’s Purchasing Code",
+    "url": "https://discover.pbc.gov/onecountyonepenny/PDF/FDO_Purchasing_Ordinance_Revisions-February_2024.pdf",
+    "dated": "February 15, 2024"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "sfwl-leases",
+   "state": "FL",
+   "gov": "South Florida Water Management District",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Small office leases, South Florida Water Management District",
+   "covers": "The district can lease an office of less than 5,000 square feet without competition.",
+   "things": [
+    "office lease"
+   ],
+   "min": null,
+   "max": null,
+   "only": "Only under 5,000 square feet",
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Less than 5,000 Sq. Ft.: No competition required",
+   "cite": "Procurement Thresholds and Categories, Office Leases",
+   "source": {
+    "label": "South Florida Water Management District, Doing Business with the District",
+    "url": "https://www.sfwmd.gov/sites/default/files/documents/doing_business_with_the_district.pdf",
+    "dated": "June 2024"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "hiab-professional",
+   "state": "FL",
+   "gov": "City of Hialeah",
+   "entity": null,
+   "use": "rule",
+   "path": "professional",
+   "name": "Consultants, accountants and lawyers, City of Hialeah",
+   "covers": "Hialeah can hire consultants, accountants and lawyers without bids.",
+   "things": [
+    "consulting services",
+    "accounting services",
+    "attorney"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "competitive bidding is excepted for professional services in the nature of consultants, accountants, and attorneys",
+   "cite": "Bidding Guidelines, Exceptions to Bid",
+   "source": {
+    "label": "City of Hialeah Bidding Guidelines",
+    "url": "https://www.hialeahfl.gov/310/Bidding-Guidelines",
+    "dated": null
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "hiab-sole",
+   "state": "FL",
+   "gov": "City of Hialeah",
+   "entity": null,
+   "use": "rule",
+   "path": "sole_source",
+   "name": "One source, City of Hialeah",
+   "covers": "Hialeah can skip bids when only one supplier provides something.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "sole source providers",
+   "cite": "Bidding Guidelines, Exceptions to Bid",
+   "source": {
+    "label": "City of Hialeah Bidding Guidelines",
+    "url": "https://www.hialeahfl.gov/310/Bidding-Guidelines",
+    "dated": null
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "hiab-emergency",
+   "state": "FL",
+   "gov": "City of Hialeah",
+   "entity": null,
+   "use": "rule",
+   "path": "emergency",
+   "name": "Emergencies, City of Hialeah",
+   "covers": "Hialeah can skip bids in an emergency that rests on facts.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "emergencies based on objective facts",
+   "cite": "Bidding Guidelines, Exceptions to Bid",
+   "source": {
+    "label": "City of Hialeah Bidding Guidelines",
+    "url": "https://www.hialeahfl.gov/310/Bidding-Guidelines",
+    "dated": null
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "hiab-credit",
+   "state": "FL",
+   "gov": "City of Hialeah",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Credit, City of Hialeah",
+   "covers": "Hialeah can arrange credit without bids.",
+   "things": [
+    "line of credit"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "credit facilities",
+   "cite": "Bidding Guidelines, Exceptions to Bid",
+   "source": {
+    "label": "City of Hialeah Bidding Guidelines",
+    "url": "https://www.hialeahfl.gov/310/Bidding-Guidelines",
+    "dated": null
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "hiab-dues",
+   "state": "FL",
+   "gov": "City of Hialeah",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Memberships, City of Hialeah",
+   "covers": "Hialeah can pay dues to professional organizations without bids.",
+   "things": [
+    "membership dues"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "procurement of dues and memberships in professional organizations",
+   "cite": "Bidding Guidelines, Exceptions to Bid",
+   "source": {
+    "label": "City of Hialeah Bidding Guidelines",
+    "url": "https://www.hialeahfl.gov/310/Bidding-Guidelines",
+    "dated": null
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "hiab-fairs",
+   "state": "FL",
+   "gov": "City of Hialeah",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Trade and career fairs, City of Hialeah",
+   "covers": "Hialeah can pay to register for trade and career fairs without bids.",
+   "things": [
+    "trade fair registration"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "registration fees for trade and career fairs",
+   "cite": "Bidding Guidelines, Exceptions to Bid",
+   "source": {
+    "label": "City of Hialeah Bidding Guidelines",
+    "url": "https://www.hialeahfl.gov/310/Bidding-Guidelines",
+    "dated": null
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "hiab-subscriptions",
+   "state": "FL",
+   "gov": "City of Hialeah",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Subscriptions, City of Hialeah",
+   "covers": "Hialeah can buy periodicals, printed or electronic, without bids.",
+   "things": [
+    "subscription",
+    "magazine"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "subscriptions for electronic or printed periodicals",
+   "cite": "Bidding Guidelines, Exceptions to Bid",
+   "source": {
+    "label": "City of Hialeah Bidding Guidelines",
+    "url": "https://www.hialeahfl.gov/310/Bidding-Guidelines",
+    "dated": null
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "hiab-postage",
+   "state": "FL",
+   "gov": "City of Hialeah",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Postage, City of Hialeah",
+   "covers": "Hialeah can buy postage and mailing without bids.",
+   "things": [
+    "postage",
+    "mailing services"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "postage and mailing",
+   "cite": "Bidding Guidelines, Exceptions to Bid",
+   "source": {
+    "label": "City of Hialeah Bidding Guidelines",
+    "url": "https://www.hialeahfl.gov/310/Bidding-Guidelines",
+    "dated": null
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "hiab-utilities",
+   "state": "FL",
+   "gov": "City of Hialeah",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Utilities, City of Hialeah",
+   "covers": "Hialeah can buy water, sewer, electricity and gas service without bids.",
+   "things": [
+    "electricity",
+    "natural gas",
+    "water service"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "water, sewer, electrical and gas utility services",
+   "cite": "Bidding Guidelines, Exceptions to Bid",
+   "source": {
+    "label": "City of Hialeah Bidding Guidelines",
+    "url": "https://www.hialeahfl.gov/310/Bidding-Guidelines",
+    "dated": null
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "hiab-training",
+   "state": "FL",
+   "gov": "City of Hialeah",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Training, City of Hialeah",
+   "covers": "Hialeah can buy job training, courses and seminars without bids.",
+   "things": [
+    "training course",
+    "seminar"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "job-related seminars, courses and/or training",
+   "cite": "Bidding Guidelines, Exceptions to Bid",
+   "source": {
+    "label": "City of Hialeah Bidding Guidelines",
+    "url": "https://www.hialeahfl.gov/310/Bidding-Guidelines",
+    "dated": null
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "hiab-art",
+   "state": "FL",
+   "gov": "City of Hialeah",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Art and artists, City of Hialeah",
+   "covers": "Hialeah can buy art and hire artists without bids.",
+   "things": [
+    "artist",
+    "artwork"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "artistic services including, but not limited to, works of art or all performing, fine and/or written works of art",
+   "cite": "Bidding Guidelines, Exceptions to Bid",
+   "source": {
+    "label": "City of Hialeah Bidding Guidelines",
+    "url": "https://www.hialeahfl.gov/310/Bidding-Guidelines",
+    "dated": null
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "hiab-events",
+   "state": "FL",
+   "gov": "City of Hialeah",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Entertainment for city events, City of Hialeah",
+   "covers": "Hialeah can hire entertainment for its events without bids.",
+   "things": [
+    "entertainment",
+    "musician"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "entertainment services for city events",
+   "cite": "Bidding Guidelines, Exceptions to Bid",
+   "source": {
+    "label": "City of Hialeah Bidding Guidelines",
+    "url": "https://www.hialeahfl.gov/310/Bidding-Guidelines",
+    "dated": null
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "hiab-fireworks",
+   "state": "FL",
+   "gov": "City of Hialeah",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Fireworks for city events, City of Hialeah",
+   "covers": "Hialeah can buy fireworks for its events without bids.",
+   "things": [
+    "fireworks"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "fireworks and/or fireworks services for city events",
+   "cite": "Bidding Guidelines, Exceptions to Bid",
+   "source": {
+    "label": "City of Hialeah Bidding Guidelines",
+    "url": "https://www.hialeahfl.gov/310/Bidding-Guidelines",
+    "dated": null
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "hiab-software",
+   "state": "FL",
+   "gov": "City of Hialeah",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Keeping software it already uses, City of Hialeah",
+   "covers": "Hialeah can renew licenses, maintenance and upgrades for proprietary software it uses without bids.",
+   "things": [
+    "software renewal",
+    "software maintenance"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "maintenance and/or licensing agreements and/or upgrades to support continued, on-going use of proprietary software",
+   "cite": "Bidding Guidelines, Exceptions to Bid",
+   "source": {
+    "label": "City of Hialeah Bidding Guidelines",
+    "url": "https://www.hialeahfl.gov/310/Bidding-Guidelines",
+    "dated": null
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "hiab-legal",
+   "state": "FL",
+   "gov": "City of Hialeah",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Legal support, City of Hialeah",
+   "covers": "Hialeah can hire expert witnesses, court reporters and other legal support without bids.",
+   "things": [
+    "expert witness",
+    "court reporter",
+    "legal services"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "all legal support services including, but not limited to, special counsel, paralegal, expert witness, jury consultant, legal research, court reporter and/or stenographer",
+   "cite": "Bidding Guidelines, Exceptions to Bid",
+   "source": {
+    "label": "City of Hialeah Bidding Guidelines",
+    "url": "https://www.hialeahfl.gov/310/Bidding-Guidelines",
+    "dated": null
    },
    "how": "official",
    "asks": null
@@ -48328,6 +49390,183 @@
    "asks": null
   },
   {
+   "id": "cokp-coop",
+   "state": "IL",
+   "gov": "Cook County",
+   "entity": null,
+   "use": "rule",
+   "path": "coop",
+   "name": "Purchasing groups, Cook County",
+   "covers": "Cook County can buy through a purchasing group it belongs to.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "The county board approved joining the group.",
+     "quote": "so long as the Board has approved the membership or participation",
+     "cite": "The Procurement Process, Non-Competitive Process"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "These are procurements made pursuant to the County’s membership or participation in a purchasing consortium",
+   "cite": "The Procurement Process, Non-Competitive Process",
+   "source": {
+    "label": "Cook County, The Procurement Process",
+    "url": "https://www.cookcountyil.gov/service/procurement-process",
+    "dated": null
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "cokp-piggyback",
+   "state": "IL",
+   "gov": "Cook County",
+   "entity": null,
+   "use": "rule",
+   "path": "piggyback",
+   "name": "Another public agency’s contract, Cook County",
+   "covers": "Cook County can use the prices, terms and scope of another public agency’s contract.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "the county is utilizing the pricing, terms, and scope of work of another public agency’s (lead agency) contract",
+   "cite": "The Procurement Process, Non-Competitive Process",
+   "source": {
+    "label": "Cook County, The Procurement Process",
+    "url": "https://www.cookcountyil.gov/service/procurement-process",
+    "dated": null
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "cokp-sole",
+   "state": "IL",
+   "gov": "Cook County",
+   "entity": null,
+   "use": "rule",
+   "path": "sole_source",
+   "name": "One source, Cook County",
+   "covers": "Cook County can go to one supplier when no other can do the work.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Typically, there is one vendor or supplier who possesses the unique skills or capacity to meet the particular requirements",
+   "cite": "The Procurement Process, Non-Competitive Process",
+   "source": {
+    "label": "Cook County, The Procurement Process",
+    "url": "https://www.cookcountyil.gov/service/procurement-process",
+    "dated": null
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "cokp-emergency",
+   "state": "IL",
+   "gov": "Cook County",
+   "entity": null,
+   "use": "rule",
+   "path": "emergency",
+   "name": "Emergencies, Cook County",
+   "covers": "Cook County can skip competition for a threat to health or safety, urgent repairs, or to keep services running.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "The chief procurement officer can also decide it is in the county’s best interests.",
+    "quote": "in the reasonable opinion of the CPO, for the best interests of the County",
+    "cite": "The Procurement Process, Non-Competitive Process"
+   },
+   "papers": [],
+   "quote": "Used when necessary due to a threat to public health or safety, for repairs to County property",
+   "cite": "The Procurement Process, Non-Competitive Process",
+   "source": {
+    "label": "Cook County, The Procurement Process",
+    "url": "https://www.cookcountyil.gov/service/procurement-process",
+    "dated": null
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "schb-emergency",
+   "state": "IL",
+   "gov": "Village of Schaumburg",
+   "entity": null,
+   "use": "rule",
+   "path": "emergency",
+   "name": "Emergencies, Village of Schaumburg",
+   "covers": "Schaumburg can skip formal bids over $20,000 in an emergency.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "unless special circumstances exist such as emergencies, and contracts for professional services",
+   "cite": "Procurement Processes, Bid/Proposal",
+   "source": {
+    "label": "Village of Schaumburg Procurement Processes page",
+    "url": "https://www.villageofschaumburg.com/government/finance/bids-and-proposals/procurement-processes",
+    "dated": null
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "schb-professional",
+   "state": "IL",
+   "gov": "Village of Schaumburg",
+   "entity": null,
+   "use": "rule",
+   "path": "professional",
+   "name": "Professional services, Village of Schaumburg",
+   "covers": "Schaumburg can hire professionals without formal bids.",
+   "things": [
+    "architect",
+    "engineering services",
+    "attorney",
+    "accounting services"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "unless special circumstances exist such as emergencies, and contracts for professional services",
+   "cite": "Procurement Processes, Bid/Proposal",
+   "source": {
+    "label": "Village of Schaumburg Procurement Processes page",
+    "url": "https://www.villageofschaumburg.com/government/finance/bids-and-proposals/procurement-processes",
+    "dated": null
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
    "id": "in-land",
    "state": "IN",
    "gov": null,
@@ -57471,6 +58710,44 @@
    "asks": null
   },
   {
+   "id": "bosq-inclusive",
+   "state": "MA",
+   "gov": "City of Boston",
+   "entity": null,
+   "use": "rule",
+   "path": "preference",
+   "name": "Quotes from certified businesses, City of Boston",
+   "covers": "Boston can go by written quotes up to $250,000 when it asks only certified businesses.",
+   "things": [],
+   "min": null,
+   "max": 250000,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Every business asked for a quote is certified.",
+     "quote": "if we only get quotes from certified businesses",
+     "cite": "Rules for award, Inclusive Quote Contract"
+    },
+    {
+     "text": "It isn’t construction, which Boston always bids.",
+     "quote": "All construction work is awarded using the Invitation for Bids process.",
+     "cite": "Construction projects"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "lets us use the written quote process for work up to $250,000 if we only get quotes from certified businesses",
+   "cite": "Rules for award, Inclusive Quote Contract",
+   "source": {
+    "label": "City of Boston, How Boston’s Bidding Process Works",
+    "url": "https://www.boston.gov/departments/procurement/how-bostons-bidding-process-works",
+    "dated": "October 30, 2025"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
    "id": "mdk-small",
    "state": "MD",
    "gov": null,
@@ -60613,6 +61890,76 @@
    "asks": null
   },
   {
+   "id": "dpsd-emergency",
+   "state": "MI",
+   "gov": "Detroit Public Schools Community District",
+   "entity": null,
+   "use": "rule",
+   "path": "emergency",
+   "name": "Emergencies, Detroit public schools",
+   "covers": "The superintendent can buy what an emergency needs to keep schools running, without asking the board first.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Tell the school board right after.",
+     "quote": "The Superintendent will notify the School Board immediately after emergency purchases.",
+     "cite": "Policy 6320"
+    }
+   ],
+   "limits": [
+    {
+     "text": "An emergency school repair can run up to $500,000.",
+     "quote": "authorized to make emergency purchases of up to $500,000 for school repair",
+     "cite": "Policy 6320"
+    }
+   ],
+   "approver": {
+    "text": "The superintendent.",
+    "quote": "the Superintendent is authorized to make purchases, without prior approval",
+    "cite": "Policy 6320"
+   },
+   "papers": [],
+   "quote": "the Superintendent is authorized to make purchases, without prior approval, of those goods and/or services needed in emergency circumstances",
+   "cite": "Policy 6320",
+   "source": {
+    "label": "Detroit Public Schools Community District Policy 6320",
+    "url": "https://resources.finalsite.net/images/v1727223153/detroitk12org/efjbksyjh5foughldpav/po6320_purchasing.pdf",
+    "dated": "February 2, 2018"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "dpsd-coop",
+   "state": "MI",
+   "gov": "Detroit Public Schools Community District",
+   "entity": null,
+   "use": "rule",
+   "path": "coop",
+   "name": "Buying with other governments, Detroit public schools",
+   "covers": "The district can buy through joint agreements with other governments.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "joint agreements for the purchase of supplies, equipment, or services with the governing body(ies) of other governmental units",
+   "cite": "Policy 6320",
+   "source": {
+    "label": "Detroit Public Schools Community District Policy 6320",
+    "url": "https://resources.finalsite.net/images/v1727223153/detroitk12org/efjbksyjh5foughldpav/po6320_purchasing.pdf",
+    "dated": "February 2, 2018"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
    "id": "mn-small-1",
    "state": "MN",
    "gov": null,
@@ -62108,6 +63455,93 @@
     "label": "Minnesota Statutes, chapter 16C",
     "url": "https://www.revisor.mn.gov/statutes/cite/16C/pdf",
     "dated": "2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "mcnm-sole",
+   "state": "MN",
+   "gov": "Metropolitan Council",
+   "entity": null,
+   "use": "rule",
+   "path": "sole_source",
+   "name": "One source, Metropolitan Council",
+   "covers": "The council can skip competition with an approved sole source.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "An approved Sole Source or a Declaration of Emergency eliminates the need for a competitive process.",
+   "cite": "Procurement Matrix, Non-Competitive Procurements",
+   "source": {
+    "label": "Metropolitan Council Procurement Matrix",
+    "url": "https://content.govdelivery.com/attachments/MNORGMETC/2024/01/09/file_attachments/2740417/How_to_Purchase_Matrix_2024.pdf",
+    "dated": "January 2024"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "mcnm-emergency",
+   "state": "MN",
+   "gov": "Metropolitan Council",
+   "entity": null,
+   "use": "rule",
+   "path": "emergency",
+   "name": "Emergencies, Metropolitan Council",
+   "covers": "The council can skip competition once an emergency is declared.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "An approved Sole Source or a Declaration of Emergency eliminates the need for a competitive process.",
+   "cite": "Procurement Matrix, Non-Competitive Procurements",
+   "source": {
+    "label": "Metropolitan Council Procurement Matrix",
+    "url": "https://content.govdelivery.com/attachments/MNORGMETC/2024/01/09/file_attachments/2740417/How_to_Purchase_Matrix_2024.pdf",
+    "dated": "January 2024"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "mcnm-joint",
+   "state": "MN",
+   "gov": "Metropolitan Council",
+   "entity": null,
+   "use": "rule",
+   "path": "coop",
+   "name": "Joint purchasing agreements, Metropolitan Council",
+   "covers": "The council can buy through a joint or co-op agreement with other governments in place of its own competition.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "With federal transit money, only the State of Minnesota’s co-op counts.",
+     "quote": "The FTA prohibits using any cooperatives except the State Circular, which is the State CPV.",
+     "cite": "Procurement Matrix, Non-Competitive Procurements"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Procurements made through Joint Purchasing Agreements satisfy the Council’s competitive procurement requirements.",
+   "cite": "Procurement Matrix, Non-Competitive Procurements",
+   "source": {
+    "label": "Metropolitan Council Procurement Matrix",
+    "url": "https://content.govdelivery.com/attachments/MNORGMETC/2024/01/09/file_attachments/2740417/How_to_Purchase_Matrix_2024.pdf",
+    "dated": "January 2024"
    },
    "how": "official",
    "asks": null
@@ -81761,6 +83195,84 @@
     "label": "State of Ohio Procurement Handbook",
     "url": "https://procure.ohio.gov/wps/wcm/connect/gov/a70395d9-6286-445b-a497-fb1e4b977d63/State+of+Ohio+Procurement+Manual_CY+23_v1_0.pdf?MOD=AJPERES",
     "dated": "2023"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "gcrt-sole",
+   "state": "OH",
+   "gov": "Greater Cleveland Regional Transit Authority",
+   "entity": null,
+   "use": "rule",
+   "path": "sole_source",
+   "name": "One source, Greater Cleveland RTA",
+   "covers": "The authority can skip competition for a sole source that state and federal law allow.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "The price is fair and reasonable.",
+     "quote": "Price must be fair and reasonable",
+     "cite": "Chapter 410, Non-Competitive Procurements"
+    }
+   ],
+   "limits": [
+    {
+     "text": "Above the small purchase limit, the board approves it.",
+     "quote": "Board approval above small purchase threshold",
+     "cite": "Chapter 410, Non-Competitive Procurements"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "Must be justified under state and federal law",
+   "cite": "Chapter 410, Non-Competitive Procurements",
+   "source": {
+    "label": "Greater Cleveland RTA, Code of Regulations Update",
+    "url": "https://www.riderta.com/sites/default/files/pdf/presentations/2017-11-14BoardPolicyUpdate.pdf",
+    "dated": "November 14, 2017"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "gcrt-emergency",
+   "state": "OH",
+   "gov": "Greater Cleveland Regional Transit Authority",
+   "entity": null,
+   "use": "rule",
+   "path": "emergency",
+   "name": "Emergencies, Greater Cleveland RTA",
+   "covers": "The authority can skip competition in an emergency that state and federal law allow.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "The price is fair and reasonable.",
+     "quote": "Price must be fair and reasonable",
+     "cite": "Chapter 410, Non-Competitive Procurements"
+    }
+   ],
+   "limits": [
+    {
+     "text": "Above the small purchase limit, the board approves it.",
+     "quote": "Board approval above small purchase threshold",
+     "cite": "Chapter 410, Non-Competitive Procurements"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "Must be justified under state and federal law",
+   "cite": "Chapter 410, Non-Competitive Procurements",
+   "source": {
+    "label": "Greater Cleveland RTA, Code of Regulations Update",
+    "url": "https://www.riderta.com/sites/default/files/pdf/presentations/2017-11-14BoardPolicyUpdate.pdf",
+    "dated": "November 14, 2017"
    },
    "how": "official",
    "asks": null
@@ -106349,6 +107861,200 @@
     "label": "City of Mesquite Procurement Procedures",
     "url": "https://intranet.cityofmesquite.com/DocumentCenter/View/3652/Procurement-Procedures",
     "dated": "September 12, 2025"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "leec-professional",
+   "state": "TX",
+   "gov": "Lee College District",
+   "entity": null,
+   "use": "rule",
+   "path": "professional",
+   "name": "Professional services Texas law names, Lee College",
+   "covers": "Lee College’s quote and bid steps don’t cover the nine professions Texas law names.",
+   "things": [
+    "accounting services",
+    "engineering services",
+    "architect",
+    "landscape architect",
+    "real estate appraisal",
+    "land surveying",
+    "physician",
+    "nursing services",
+    "optometrist"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "With federal money, only architects and engineers are left out of price competition.",
+     "quote": "there are only two professions where you are not required to conduct formal price based procurement under federal law: architects and engineers",
+     "cite": "Purchasing Thresholds FAQ 10"
+    },
+    {
+     "text": "The purchasing department handles it.",
+     "quote": "All professional service procurements and contracts should be handled by the Purchasing Department.",
+     "cite": "Purchasing Thresholds FAQ 6"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Different procurement rules apply to professional services.",
+   "cite": "Purchasing Thresholds FAQ 6",
+   "source": {
+    "label": "Lee College, Purchasing Thresholds and Required Actions",
+    "url": "https://lee.edu/purchasing/po-thresholds",
+    "dated": null
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "leec-emergency",
+   "state": "TX",
+   "gov": "Lee College District",
+   "entity": null,
+   "use": "rule",
+   "path": "emergency",
+   "name": "Emergencies, Lee College",
+   "covers": "Lee College’s quote and bid steps don’t cover a true emergency as Texas law defines it.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "true emergency procurements as defined by Texas law",
+   "cite": "Purchasing Thresholds FAQ 1",
+   "source": {
+    "label": "Lee College, Purchasing Thresholds and Required Actions",
+    "url": "https://lee.edu/purchasing/po-thresholds",
+    "dated": null
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "leec-coop",
+   "state": "TX",
+   "gov": "Lee College District",
+   "entity": null,
+   "use": "rule",
+   "path": "coop",
+   "name": "Co-ops, Lee College",
+   "covers": "Lee College can use a co-op’s competition in place of its own once it has checked it.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Ask the co-op for its solicitation, and check it meets the college’s own steps.",
+     "quote": "Ask the Co-Op for their solicitation and check that they competitively procured the vendor according to Lee College's thresholds.",
+     "cite": "Purchasing Thresholds FAQ 8"
+    },
+    {
+     "text": "With federal money, also get the co-op’s federal certifications.",
+     "quote": "If using federal funds, ask for the Co-Op's EDGAR Certifications",
+     "cite": "Purchasing Thresholds FAQ 8"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Lee College must verify that the Co-Op has done so",
+   "cite": "Purchasing Thresholds FAQ 8",
+   "source": {
+    "label": "Lee College, Purchasing Thresholds and Required Actions",
+    "url": "https://lee.edu/purchasing/po-thresholds",
+    "dated": null
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "dcolf-sole",
+   "state": "TX",
+   "gov": "Dallas College",
+   "entity": null,
+   "use": "rule",
+   "path": "sole_source",
+   "name": "One source, Dallas College",
+   "covers": "From $50,000 and under $100,000, a sole source reason can take the place of three quotes.",
+   "things": [],
+   "min": null,
+   "max": 99999,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Purchases between $50,000 - $99,000 require three (3) quotes, the use of a cooperative contract or a sole source justification.",
+   "cite": "Small-dollar purchases",
+   "source": {
+    "label": "Dallas College purchasing questions and answers",
+    "url": "https://www.dallascollege.edu/business-industry/purchasing/faq/",
+    "dated": null
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "kilb-coop",
+   "state": "TX",
+   "gov": "City of Killeen",
+   "entity": null,
+   "use": "rule",
+   "path": "coop",
+   "name": "Co-ops, City of Killeen",
+   "covers": "Under $50,000, a vendor on a co-op contract can take the place of three quotes.",
+   "things": [],
+   "min": null,
+   "max": 49999,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "is on a cooperative contract or",
+   "cite": "Informal vs. Formal Procurement",
+   "source": {
+    "label": "Doing Business with Killeen, council presentation",
+    "url": "https://www.killeentexas.gov/627/How-to-do-Business-with-the-City",
+    "dated": "August 2, 2022"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "kilb-sole",
+   "state": "TX",
+   "gov": "City of Killeen",
+   "entity": null,
+   "use": "rule",
+   "path": "sole_source",
+   "name": "One source, City of Killeen",
+   "covers": "Under $50,000, Killeen can skip three quotes when only one source exists.",
+   "things": [],
+   "min": null,
+   "max": 49999,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "a sole source",
+   "cite": "Informal vs. Formal Procurement",
+   "source": {
+    "label": "Doing Business with Killeen, council presentation",
+    "url": "https://www.killeentexas.gov/627/How-to-do-Business-with-the-City",
+    "dated": "August 2, 2022"
    },
    "how": "official",
    "asks": null

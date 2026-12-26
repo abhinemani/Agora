@@ -5,8 +5,9 @@
 import Link from "next/link";
 import type { ReactNode } from "react";
 import { CONTRACT_CHECKS } from "@/lib/answers";
-import { addedTitle, homeRuleLine, isAdded, type Lane, type LaneId, type Need, type Span, type Stack } from "@/lib/rule-lanes";
+import { addedTitle, homeRuleLine, isAdded, type Grid, type Lane, type LaneId, type Need, type Span, type Stack } from "@/lib/rule-lanes";
 import type { RuleLine } from "@/lib/rule-map";
+import { RuleGrid } from "./RuleGrid";
 import { stateRule } from "@/lib/state-rules";
 import type { CheckSource } from "@/lib/types";
 
@@ -20,8 +21,8 @@ const FILL: Record<Need, string> = { none: "bg-primary-lighter text-ink", quotes
 const LOW = 1_000, HIGH = 1_000_000;
 const x = (n: number) => Math.min(100, Math.max(0, (Math.log10(Math.max(n, 1) / LOW) / Math.log10(HIGH / LOW)) * 100));
 
-export function RuleStack({ stack, item, total, grant, coop, grantHref, coopHref, viaHref }: { stack: Stack; item: string; total: number; grant: boolean; coop: boolean; grantHref: string; coopHref: string; /** The same purchase through one program, or through none in particular. */ viaHref: (id: string | null) => string }) {
-  const { asker, verdict, map, lanes, decides, winner } = stack;
+export function RuleStack({ stack, item, total, grant, coop, grantHref, coopHref, viaHref, next, ways, grid, rulesHref }: { /** Every amount for this thing, for the picture. */ grid: Grid; rulesHref: string; /** What to do now, under the answer, and the ways to get it, before the steps. */ next?: ReactNode; ways?: ReactNode; stack: Stack; item: string; total: number; grant: boolean; coop: boolean; grantHref: string; coopHref: string; /** The same purchase through one program, or through none in particular. */ viaHref: (id: string | null) => string }) {
+  const { asker, map, lanes, decides, winner } = stack;
   const state = stateRule(asker.state)!.state;
   const home = homeRuleLine(asker, state);
   const notes = [...map.overlaps, ...lanes.flatMap((l) => (l.doubt ? [`${l.name}: ${l.doubt}`] : [])), ...(home ? [home] : [])];
@@ -29,62 +30,78 @@ export function RuleStack({ stack, item, total, grant, coop, grantHref, coopHref
   const pill = (on: boolean) => `${chip} ${on ? "border-primary bg-primary text-white" : "border-base-light bg-white text-ink hover:border-primary"}`;
   return (
     <div className="space-y-9">
-      <section aria-label="The answer and the rules behind it" className="border border-base-light bg-white">
+      <section aria-label="The answer" className="border border-base-light bg-white">
         <div data-how-answer className="bg-brand px-4 py-5 text-onbrand sm:px-6 sm:py-6">
           <p className="text-ui-2xs text-onbrand-soft">
             {asker.said.charAt(0).toUpperCase() + asker.said.slice(1)} · {item} · {usd(total)}
             {grant && " · federal grant"}
             {coop && " · co-op contract"}
           </p>
-          <h2 className="mt-1 font-heading text-heading-xl font-bold leading-tight text-onbrand">{verdict.answer}</h2>
+          <h2 data-answer={stack.answer.word} className="mt-1 font-heading text-heading-xl font-bold leading-tight text-onbrand">
+            {headline(stack, coop)}
+          </h2>
           <p data-how-winner className="mt-2 max-w-[60ch] text-body-sm text-onbrand">
-            {winner}
+            {stack.answer.word === "No" ? stack.answer.why : winner}
           </p>
         </div>
-        <ol className="divide-y divide-base-lighter">
+        {next}
+        <div className="flex flex-wrap gap-2 px-4 py-3 sm:px-6">
+          <Link href={grantHref} scroll={false} aria-current={grant || undefined} className={pill(grant)}>
+            {grant ? "Take the grant away" : "What if a grant pays?"}
+          </Link>
+          <Link href={coopHref} scroll={false} aria-current={coop || undefined} className={pill(coop)}>
+            {coop ? "Take the contract away" : "What if it's on a co-op contract?"}
+          </Link>
+        </div>
+      </section>
+
+      {coop && <Shared stack={stack} viaHref={viaHref} />}
+      {ways}
+      <Takes stack={stack} coop={coop} />
+
+      <section data-why>
+        <h2 className="font-heading text-heading-lg font-bold text-ink">Why</h2>
+        <p className="mt-1 max-w-[62ch] text-body-sm text-base-darker">Each level of government adds its own rules, and all of them count.</p>
+        <ol className="mt-3 divide-y divide-base-lighter border border-base-light bg-white">
           {lanes.map((l) => (
             <LaneRow key={l.id} lane={l} total={total} decides={!coop && decides.includes(l.id)} />
           ))}
         </ol>
-        <div className="border-t border-base-lighter px-4 py-3 sm:px-6">
-          <p className="text-ui-3xs text-base-darker">Bigger purchases are to the right. The dark line marks this one.</p>
-          <div className="mt-2 flex flex-wrap gap-2">
-            <Link href={grantHref} scroll={false} aria-current={grant || undefined} className={pill(grant)}>
-              {grant ? "Take the grant away" : "What if a grant pays?"}
-            </Link>
-            <Link href={coopHref} scroll={false} aria-current={coop || undefined} className={pill(coop)}>
-              {coop ? "Take the contract away" : "What if it's on a co-op contract?"}
-            </Link>
-          </div>
-        </div>
-      </section>
-
-      <Takes stack={stack} coop={coop} />
-      {coop && <Shared stack={stack} viaHref={viaHref} />}
-
-      {notes.length > 0 && (
-        <details className="border border-base-light bg-white px-4 sm:px-5">
-          <summary className="flex min-h-[52px] cursor-pointer items-center text-body-sm font-bold text-ink">Where the rules disagree or need checking ({notes.length})</summary>
-          <ul className="list-disc space-y-1.5 pb-4 pl-5 text-ui-xs leading-relaxed text-ink">
-            {notes.map((n) => (
-              <li key={n}>{n}</li>
-            ))}
-          </ul>
+        <details data-overlap className="mt-2 border border-base-light bg-white">
+          <summary className="flex min-h-[52px] cursor-pointer items-center px-4 text-body-sm font-bold text-ink sm:px-5">See how the rules overlap at every amount</summary>
+          <RuleGrid grid={grid} coop={coop} total={total} />
         </details>
-      )}
-      <p className="text-ui-xs text-ink">
-        {asker.read ? (
-          <Link href={`/rules/policy?${new URLSearchParams({ for: asker.name, state: asker.state, amount: String(Math.round(total)), coop: coop ? "1" : "0", grant: grant ? "1" : "0" })}`} className={link}>
-            See every rule on this purchase
-          </Link>
-        ) : (
-          <Link href="/rules/policy" className={link}>
-            Add your own government&apos;s rules
-          </Link>
+        {notes.length > 0 && (
+          <details className="mt-2 border border-base-light bg-white px-4 sm:px-5">
+            <summary className="flex min-h-[52px] cursor-pointer items-center text-body-sm font-bold text-ink">Where the rules disagree or need checking ({notes.length})</summary>
+            <ul className="list-disc space-y-1.5 pb-4 pl-5 text-ui-xs leading-relaxed text-ink">
+              {notes.map((n) => (
+                <li key={n}>{n}</li>
+              ))}
+            </ul>
+          </details>
         )}
-      </p>
+        <p className="mt-3 text-ui-xs text-ink">
+          <Link href={rulesHref} data-every-rule className={link}>
+            See every rule for {asker.said}
+          </Link>
+        </p>
+      </section>
     </div>
   );
+}
+
+/** The answer in the four words, and what it hangs on. */
+function headline({ answer, map, takes }: Stack, coop: boolean): string {
+  if (answer.word === "Yes") return "Yes";
+  if (answer.word === "No") return coop ? "No, not on a co-op contract" : "No, not this way";
+  if (answer.word === "Can't tell yet") return "Can't tell yet";
+  if (answer.guess) return "Yes, if the agency's own rules allow it";
+  if (coop) return "Yes, if the contract checks out";
+  if (/^Purchasing decides/.test(takes.title)) return "Yes, if it's chosen the way the law says";
+  if (map.method === "A formal bid") return "Yes, if it's put out to bid or on a contract already bid";
+  if (/quote/i.test(takes.title)) return `Yes, if it gets ${takes.title.charAt(0).toLowerCase()}${takes.title.slice(1)}`;
+  return "Yes, if the steps below are done";
 }
 
 function LaneRow({ lane, total, decides }: { lane: Lane; total: number; decides: boolean }) {
@@ -163,8 +180,8 @@ function Takes({ stack, coop }: { stack: Stack; coop: boolean }) {
   }
   return (
     <section data-how-takes>
-      <h2 data-answer={answer.word} className="font-heading text-heading-lg font-bold text-ink">
-        {TITLE[answer.word]}
+      <h2 className="font-heading text-heading-lg font-bold text-ink">
+        {!coop && answer.word === "Yes, if" ? "What it takes without a shared contract" : TITLE[answer.word]}
       </h2>
       {answer.missing.length > 0 && (
         <ul data-missing className="mt-3 space-y-2 border-l-4 border-primary bg-white px-4 py-3 text-ui-xs leading-relaxed text-ink">
@@ -206,7 +223,7 @@ function Takes({ stack, coop }: { stack: Stack; coop: boolean }) {
     </section>
   );
 }
-const TITLE: Record<Stack["answer"]["word"], string> = { Yes: "Yes. This purchase takes", "Yes, if": "Yes, if these are done", No: "No, not this way", "Can't tell yet": "Can't tell yet" };
+const TITLE: Record<Stack["answer"]["word"], string> = { Yes: "What to do", "Yes, if": "What it takes", No: "What the rules say", "Can't tell yet": "What isn't known yet" };
 
 /** Which law lets the agency use a contract somebody else bid, and what to check on the contract itself. */
 function Shared({ stack, viaHref }: { stack: Stack; viaHref: (id: string | null) => string }) {

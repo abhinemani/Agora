@@ -187,6 +187,9 @@ function withLimits(rules: RuleSet, limits: ItemLimits | null): RuleSet {
   if (!limits || rules.basis === "agency" || rules.basis === "demo" || (rules.basis === "read") !== (limits.whose === "own")) return rules;
   if (!limits.steps.length) return { ...rules, limits };
   const bid = ceilingOf(limits);
+  // An agency's own limit that stops at or before its line for quotes only says what needs none. Above it the general rule
+  // carries on, so Dallas's $3,000 service order for repairs doesn't send a $60,000 repair to a formal bid.
+  if (limits.whose === "own" && bid.from <= rules.quote_threshold) return { ...rules, limits };
   const free = edge(freeUpTo(limits.steps));
   const quotes = limits.whose === "law" && free.from > TYPICAL.quote_threshold ? { from: Math.min(TYPICAL.quote_threshold, bid.from), above: false } : free.from >= bid.from ? bid : free;
   return { ...rules, limits, quick_buy_limit: quotes.from, quote_threshold: quotes.from, bid_threshold: bid.from, above: { quotes: quotes.above, bid: bid.above }, assumed: [] };

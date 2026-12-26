@@ -14,6 +14,7 @@ import { pool, schema } from "./pg";
 
 export const TASKS = {
   request_parse: "Reading a request",
+  ask_read: "Reading \"Can I get this?\"",
   shopper_brief: "Writing the buying plan",
   shopper_answer: "Answering about a purchase",
   dive_read: "Reading a product-dive message",

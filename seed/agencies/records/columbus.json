@@ -124,18 +124,27 @@
     "people": 933263
    },
    "local": {
-    "status": "not_found",
-    "read_on": null,
-    "looked_on": "2026-12-25",
-    "found": "The city's rules are in chapter 329 of its code, on a site closed to automated readers. A March 2026 city manual says construction and professional services under $50,000 use informal quotes, and gives no line for goods."
+    "status": "read",
+    "read_on": "2026-12-26",
+    "looked_on": null,
+    "found": null
    },
    "limits": [
     {
-     "amount": "Up to $79,568",
+     "amount": "Up to $50,000",
      "from": 0,
-     "needs": "No state bid",
+     "needs": "Three quotes",
      "set_by": [
-      "state"
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $50,000, up to $79,568",
+     "from": 50000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
      ],
      "approver": null
     },
@@ -144,12 +153,40 @@
      "from": 79568,
      "needs": "A formal bid",
      "set_by": [
-      "state"
+      "state",
+      "local"
      ],
      "approver": null
     }
    ],
-   "local_rules": [],
+   "local_rules": [
+    {
+     "id": "policy:cbus-three",
+     "topic": "amount",
+     "text": "Up to $50,000, the city asks at least three bidders, and one of them must be certified as a small regional business.",
+     "from": null,
+     "above": false,
+     "quotes": 3,
+     "approver": null,
+     "quote": "In the informal solicitation process, the contracting department is required to solicit participation from no less than three (3) bidders, including at least one SRBE-certified firm.",
+     "cite": null,
+     "url": "https://www.columbus.gov/files/sharedassets/city/v/1/diversity-and-inclusion/2026-odi-supplier-development-program-manual-march-2026.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:cbus-formal",
+     "topic": "amount",
+     "text": "Over $50,000, goods and services go to a formal sealed bid or proposal.",
+     "from": 50000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "A competitive bid, price quotation, or proposal for goods or services valued at $50,000 or less that does not require a formal sealed bid or proposal",
+     "cite": null,
+     "url": "https://www.columbus.gov/files/sharedassets/city/v/1/diversity-and-inclusion/2026-odi-supplier-development-program-manual-march-2026.pdf",
+     "read": "checked"
+    }
+   ],
    "disagreements": [],
    "coops": [
     {
@@ -171,23 +208,21 @@
    },
    "documents": [
     {
-     "label": "Its purchasing page",
-     "url": "https://library.municode.com/oh/columbus/codes/code_of_ordinances",
-     "dated": null,
-     "saved_as": null,
-     "read": "not_opened"
+     "label": "City of Columbus Supplier Development Program Manual",
+     "url": "https://www.columbus.gov/files/sharedassets/city/v/1/diversity-and-inclusion/2026-odi-supplier-development-program-manual-march-2026.pdf",
+     "dated": "March 2026",
+     "saved_as": "research/documents/columbus/city-of-columbus-supplier-development-program-manual-weak-may-only-mention-limits.pdf",
+     "read": "checked"
     }
    ],
    "waiting": null,
-   "notes": [],
+   "notes": [
+    "These lines come from the city's manual for its small business program, which describes how the city buys. The code itself hasn't been read.",
+    "City Council must approve spending over $100,000 on one of the city's own term contracts, by section 329.19(g) of the code, as cited in the City Bulletin of December 12, 2026."
+   ],
    "missing": [
-    "City of Columbus's purchasing page. The city's rules are in chapter 329 of its code, on a site closed to automated readers. A March 2026 city manual says construction and professional services under $50,000 use informal quotes, and gives no line for goods.",
-    "Purchasing policy or manual",
-    "City code and charter on purchasing",
-    "Who can sign and approve, by amount",
-    "The vote or agreement to use each co-op",
-    "Rules for spending federal grants",
-    "Purchasing card policy"
+    "Chapter 329 of the city code, which holds the full rules. It is on a site closed to automated readers.",
+    "What the smallest purchases need, who approves, and the rule on co-ops."
    ],
    "law": {
     "as": "OH municipality",

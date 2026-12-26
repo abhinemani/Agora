@@ -161,7 +161,7 @@ If there is time for only a few, save these, from the top.
 - [ ] [Deer Valley Unified School District: portal.dvusd.org](https://portal.dvusd.org/cms/browser/file/secure/44279), Phoenix. Finance and Accounting Handbook; the site's robots file bars Claude, so it was skipped
 - [ ] [Town of Gilbert: gilbert.granicus.com](https://gilbert.granicus.com/GeneratedAgendaViewer.php?view_id=6&clip_id=559), Phoenix. The agenda host bars automated readers; on this host save the December 15, 2026 council item amending the purchasing code, with its ordinance and staff report
 
-## The other 566, most useful first
+## The other 567, most useful first
 
 - [ ] [City of Sandy Springs: Procurement portal](https://sandysprings.bonfirehub.com/portal), Atlanta. The site's robots.txt bars this page
 - [ ] [Cobb County: Procurement Services page](https://cobbcounty.org/procurement-services), Atlanta. County robots file names ClaudeBot, Claude-Web and anthropic-ai as barred
@@ -476,6 +476,7 @@ If there is time for only a few, save these, from the top.
 - [ ] [Rochester City School District: Purchasing guidelines and policies](https://www.rcsdk12.org/Page/58188), Rochester. The site refused (403)
 - [ ] [Rochester City School District: Purchasing Manual 2017-18](https://www.rcsdk12.org/cms/lib/NY01001156/Centricity/Domain/32/2017-18%20Purchasing%20Manual.pdf), Rochester. The site refused (429)
 - [ ] [Rochester City School District: Purchasing policy page](https://www.rcsdk12.org/Page/669), Rochester. The site refused (403)
+- [ ] [Rochester City School District: Purchasing policy page](https://www.rcsdk12.org/departments/finance/purchasing/purchasing-policy), Rochester. The site refused (403)
 - [ ] [City of Salt Lake City: City Code page found in procurement searches](https://codelibrary.amlegal.com/codes/saltlakecityut/latest/saltlakecity_ut/0-0-0-44731), Salt Lake City. Code host bars Claude; open it in your own browser
 - [ ] [City of Salt Lake City: City policy manual 53-1A-6: Solicitation process](https://codelibrary.amlegal.com/codes/saltlakecityut/latest/saltlakecity_manual_ut/0-0-0-3428), Salt Lake City. Code host bars Claude; open it in your own browser
 - [ ] [City of Salt Lake City: City policy manual page found in procurement searches](https://codelibrary.amlegal.com/codes/saltlakecityut/latest/saltlakecity_manual_ut/0-0-0-3320), Salt Lake City. Code host bars Claude; open it in your own browser

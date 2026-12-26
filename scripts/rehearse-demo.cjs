@@ -123,7 +123,11 @@ require('fs').mkdirSync(OUT, { recursive: true });
     const [on, join] = txt.split("Co-ops you could join");
     if (!/23004/.test(on) || !/Sourcewell/.test(on)) throw new Error('Dell 23004 and Sourcewell should be under Co-ops you\'re on');
     if (!/Equalis/.test(join)) throw new Error('no catalog co-op under Co-ops you could join');
-    await sec.locator('button:has-text("Confirm")').first().click(); await p.waitForTimeout(1500);
+    // Crested Butte is a real town, so an account that isn't its staff can't confirm its co-ops, and the page says why.
+    const before = errors.length;
+    await sec.locator('button:has-text("Confirm")').first().click(); await sec.locator('text=Confirm your email address first').waitFor({ timeout: 15000 });
+    // The browser logs that one refusal as a failed request.
+    const logged = errors.splice(before); errors.push(...logged.filter((e) => !/status of 400/.test(e)));
     await p.locator('#coops li:has-text("Equalis") button:has-text("Ask purchasing")').first().click(); await p.waitForTimeout(800);
     await role('Procurement'); await p.goto(B + '/procurement'); await p.waitForTimeout(1000);
     const req = await p.locator('text=Requests to join a co-op contract').count();
@@ -132,6 +136,10 @@ require('fs').mkdirSync(OUT, { recursive: true });
   });
   await step(10, 'Harmon Lake register + vests', async () => {
     await p.goto(B + '/procurement/setup'); await p.waitForTimeout(800); await agency('Harmon Lake Township'); await p.goto(B + '/procurement/setup'); await p.waitForTimeout(1000);
+    // Harmon Lake is invented, so any account can add a co-op for it, and take it off again.
+    const added = await p.evaluate(() => fetch('/api/act', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ action: 'setMembership', coopId: 'coop_sourcewell', op: 'add' }) }).then((r) => r.status));
+    if (added !== 200) throw new Error('Harmon Lake could not add a co-op');
+    await p.evaluate(() => fetch('/api/act', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ action: 'setMembership', coopId: 'coop_sourcewell', op: 'remove' }) }));
     await p.locator('button:has-text("Try the sample register")').click(); await p.waitForSelector("text=couldn't be read");
     const rep = await p.locator("text=/added, \\d+ couldn't be read/").innerText();
     await role('Buyer'); await search('bulletproof vests for patrol');

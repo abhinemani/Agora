@@ -247,10 +247,11 @@ export const METRO_MORE_POLICIES: LocalPolicy[] = [
     rules: [
       { id: "sfo-small", kind: "discretion", from: 0, above: false, text: "Up to $20,000, a department can buy with three written quotes encouraged but not required.", quote: "Where practical, departments are strongly encouraged to solicit three (3) written bids or written price quotations", source: once("San Francisco Administrative Code chapter 21, Rules and Regulations", "https://media.api.sf.gov/documents/Chapter_21_Rules_and_Regulations_Dec_2026_FINAL.pdf", "December 2026") },
       { id: "sfo-informal", kind: "quotes", from: 20_000, above: true, quotes: null, text: "Over $20,000, San Francisco takes informal bids, up to an amount its rules call the Minimum Competitive Amount.", quote: "Over $20,000 and up to the Minimum Competitive Amount: informal bidding for general services, informal solicitation for professional services.", source: once("San Francisco Administrative Code chapter 21, Rules and Regulations", "https://media.api.sf.gov/documents/Chapter_21_Rules_and_Regulations_Dec_2026_FINAL.pdf", "December 2026") },
+      { id: "sfo-formal", kind: "formal", from: 200_000, above: true, text: "Over $200,000, San Francisco takes formal bids for goods and professional services. The line for general services is $1,000,000.", quote: "Minimum Competitive Amount: $200,000 for goods and professional services, $1,000,000 for general services.", source: once("San Francisco Ordinance 123-25", "https://sfbos.org/sites/default/files/o0123-25.pdf", "July 22, 2025") },
       { id: "sfo-coop", kind: "coop", from: null, above: false, text: "Departments can use another public agency's competitive contract, with a request to the Office of Contract Administration. It is generally not for professional services.", quote: "City departments may use competitive solicitations conducted by or for the benefit of other public agencies", source: once("San Francisco Administrative Code chapter 21, Rules and Regulations", "https://media.api.sf.gov/documents/Chapter_21_Rules_and_Regulations_Dec_2026_FINAL.pdf", "December 2026") },
     ],
-    missing: ["The Minimum Competitive Amount, above which formal bids are required. The rules don't print the figure."],
-    notes: [],
+    missing: ["The amount above which the Board of Supervisors approves."],
+    notes: ["The rules name a Minimum Competitive Amount without a figure. The amounts come from a marked-up scan of the 2025 ordinance, so check them against sections 21.02 and 6.40 of the code. They reset on July 1, 2030."],
   },
   {
     agency: "San Francisco Unified School District", state: "CA", entity: "school_district", metro: "San Francisco", read_on: "2026-12-26", main: read("San Francisco Unified School District, Policy for Contracts", "https://www.sfusd.edu/ar/node/20729", "September 5, 2025"),
@@ -636,7 +637,7 @@ export const METRO_MORE_POLICIES: LocalPolicy[] = [
       { id: "ocf-quotes", kind: "quotes", from: 0, above: false, quotes: 3, text: "Up to $100,000, departments can get quotes from at least three vendors, one of them a minority- or women-owned business.", quote: "up to $100,000, from at least three (3) vendors", source: once("Orange County Procurement Procedures Manual", "https://www.ocfl.net/Portals/0/resource%20library/vendor%20services/ProceduresManualwExhibitsREV1120-Final-CERT.pdf", "January 27, 2022") },
     ],
     missing: ["The amount above which formal bids are required, and the Board of County Commissioners' approval line. The manual points to its exhibits and the county's procurement ordinance.", "Whether the county can use co-ops."],
-    notes: [],
+    notes: ["The $100,000 comes from the 2022 manual. The December 2026 manual still asks for three quotes, now with one from a certified small business, and leaves the amounts to an exhibit nobody has read."],
   },
   {
     agency: "Osceola County", state: "FL", entity: "county", metro: "Orlando", read_on: "2026-12-25", main: once("Osceola County Procurement Authority Thresholds", "https://osceola.org/files/assets/county/v/1/doing-business/bids-amp-solicitations/documents/092623_procurement-authority-thresholds-and-guidelines-signed-09-26-2023.pdf", "September 26, 2023"),
@@ -957,11 +958,9 @@ export const METRO_MORE_GAPS: LocalGap[] = [
   { agency: "New York City Department of Education", state: "NY", looked_on: "2026-12-25", found: "The department's Procurement Policy and Procedures didn't turn up.", url: "https://infohub.nyced.org/in-our-schools/working-with-the-doe/vendors" },
   { agency: "Port Authority of New York and New Jersey", state: "NY", looked_on: "2026-12-25", found: "The authority's guide for vendors says it advertises for bids whenever practical, and gives no amount where that starts.", url: "https://www.panynj.gov/content/dam/port-authority/pdfs/become-a-vendor/guide-to-procurement.pdf" },
   // Philadelphia
-  { agency: "City of Philadelphia", state: "PA", looked_on: "2026-12-25", found: "The city's site couldn't be read, and its charter and code are on a site closed to automated readers.", url: "https://www.phila.gov/services/business-self-employment/bid-on-a-supplies-equipment-and-non-professional-services-contract/" },
   { agency: "Montgomery County", state: "PA", looked_on: "2026-12-25", found: "The county's site is closed to automated readers, and no purchasing policy turned up in a search.", url: "https://www.montgomerycountypa.gov/495/Procurement" },
   { agency: "Southeastern Pennsylvania Transportation Authority", state: "PA", looked_on: "2026-12-25", found: "No procurement manual or dollar limit turned up.", url: "https://www.septa.org/procurement/" },
   // San Antonio
-  { agency: "Bexar County", state: "TX", looked_on: "2026-12-25", found: "No purchasing policy with dollar limits turned up for the county.", url: "https://www.bexar.org/DocumentCenter/View/13174/Bexar-County-SLOVBE-Policy-80" },
   { agency: "Northside Independent School District", state: "TX", looked_on: "2026-12-25", found: "The district's manual for federal money, dated July 1, 2025, has a purchasing section. The file no longer opens at its address.", url: "https://www.nisd.net/sites/default/files/attachments/file/2025/nisd-edgar-manual-20250701.pdf" },
   { agency: "VIA Metropolitan Transit", state: "TX", looked_on: "2026-12-25", found: "No purchasing document turned up for the agency.", url: null },
   // San Francisco
@@ -973,9 +972,8 @@ export const METRO_MORE_GAPS: LocalGap[] = [
   { agency: "City of St. Petersburg", state: "FL", looked_on: "2026-12-25", found: "The city's site is closed to automated readers.", url: "https://stpete.org/business/procurement/supplier_resources.php" },
   // Washington DC
   { agency: "Montgomery County", state: "MD", looked_on: "2026-12-25", found: "The county's site is closed to automated readers, and its procurement regulations are on a code site that is too.", url: "https://montgomerycountymd.gov/PRO/vendor-resources/laws-regulations.html" },
-  { agency: "Washington Metropolitan Area Transit Authority", state: "DC", looked_on: "2026-12-25", found: "The authority's board has given the general manager and the chief procurement officer unlimited buying authority, says its Best Practices Manual of January 18, 2023. The dollar limits are in later sections, and the file no longer opens at its address.", url: "https://www.wmata.com/business/procurement/upload/Best-Practices-Manual_Version-4-signed.pdf" },
+  { agency: "Washington Metropolitan Area Transit Authority", state: "DC", looked_on: "2026-12-25", found: "The authority's board has given the general manager and the chief procurement officer unlimited buying authority, says its Best Practices Manual of January 18, 2023. The dollar limits are in later sections, and the file no longer opens at its address. In July 2020 the board was asked to raise the no-quote limit to $10,000 and the small purchase limit to $250,000, and nobody has seen the final policy.", url: "https://www.wmata.com/business/procurement/upload/Best-Practices-Manual_Version-4-signed.pdf" },
   // Baltimore
-  { agency: "City of Baltimore", state: "MD", looked_on: "2026-12-25", found: "The Board of Estimates opens the city's formal bids and approves its awards. The city's page on this gives no dollar limits. They should be in the city charter, article VI, section 11, on a site closed to automated readers.", url: "https://www.baltimorecity.gov/comptroller/our-work/board-of-estimates/bids" },
   { agency: "Baltimore City Public Schools", state: "MD", looked_on: "2026-12-25", found: "The district's procurement pages open, but their text doesn't load for automated readers.", url: "https://www.baltimorecityschools.org/page/procurement" },
   // Buffalo
   { agency: "Buffalo Public Schools", state: "NY", looked_on: "2026-12-25", found: "No purchasing policy with dollar limits was found for the district.", url: "https://www.buffaloschools.org/o/dept-purchase/page/purchase" },
@@ -987,7 +985,6 @@ export const METRO_MORE_GAPS: LocalGap[] = [
   { agency: "Cuyahoga County", state: "OH", looked_on: "2026-12-25", found: "The county's code has a chapter on contracts and purchasing. Its site couldn't be read.", url: "https://cuyahogacounty.gov/code/titles/title-5-contracts-and-purchasing/chapter-501-contracts-and-purchasing-procedures" },
   { agency: "Cleveland Metropolitan School District", state: "OH", looked_on: "2026-12-25", found: "The district's purchasing policy, from December 17, 2019, gives no quote or bid amounts. The chief financial officer certifies funds for every contract.", url: "https://www.clevelandmetroschools.org/Page/19854" },
   // Indianapolis
-  { agency: "City of Indianapolis and Marion County", state: "IN", looked_on: "2026-12-25", found: "No purchasing rules with dollar limits were found for the city and county.", url: "https://www.indy.gov/activity/the-contract-bidding-process" },
   { agency: "Hamilton County", state: "IN", looked_on: "2026-12-25", found: "No purchasing rules with dollar limits were found for the county.", url: null },
   { agency: "Indianapolis Public Schools", state: "IN", looked_on: "2026-12-25", found: "No purchasing rules with dollar limits were found for the district.", url: "https://www.myips.org/central-services/finance-doing-business-with-ips" },
   { agency: "Indianapolis Public Transportation Corporation", state: "IN", looked_on: "2026-12-25", found: "Slides from a 2021 webinar for vendors sort purchases as micro (up to $2,999), small ($3,000 to $49,999) and large (from $50,000). They don't say what each needs, and the policy itself wasn't found.", url: "https://www.indygo.net/wp-content/uploads/2021/06/Doing-Business-with-IndyGo-in-2021..pdf" },
@@ -996,12 +993,10 @@ export const METRO_MORE_GAPS: LocalGap[] = [
   { agency: "Duval County Public Schools", state: "FL", looked_on: "2026-12-25", found: "No purchasing policy with dollar limits turned up. The district's purchasing page is here.", url: "https://www.duvalschools.org/page/purchasing/" },
   { agency: "Jacksonville Electric Authority", state: "FL", looked_on: "2026-12-25", found: "The utility's procurement code, from May 27, 2025, is on a site that checks for a person.", url: "https://www.jea.com/About/Procurement/Procurement_Code_2025_w_Resolution_5_27_25" },
   // Kansas City
-  { agency: "City of Kansas City", state: "MO", looked_on: "2026-12-25", found: "No purchasing rules with dollar limits were found for the city.", url: "https://kcmo.gov/city-hall/departments/general-services/procurement-services/procurement-frequently-asked-questions" },
   { agency: "Johnson County", state: "KS", looked_on: "2026-12-25", found: "The county's purchasing page gives no limits. Its supplier manual is on a site closed to automated readers.", url: "https://public.powerdms.com/JohnsonCDC/tree" },
   { agency: "Kansas City Public Schools", state: "MO", looked_on: "2026-12-25", found: "No purchasing rules with dollar limits were found for the district.", url: "https://www.kcpublicschools.org/about/departments/business-finance/purchasing" },
   { agency: "Kansas City Area Transportation Authority", state: "MO", looked_on: "2026-12-25", found: "No purchasing rules with dollar limits were found for the authority.", url: "https://ridekc.org/kcata/business-procurement/" },
   // Las Vegas
-  { agency: "City of Las Vegas", state: "NV", looked_on: "2026-12-25", found: "The city's guide for vendors gives no dollar limits. It says the city follows state law, chapters 332 and 338, and its own policies.", url: "https://files.lasvegasnevada.gov/purchasing/Purchasing-Business-Guide.pdf" },
   { agency: "City of Henderson", state: "NV", looked_on: "2026-12-25", found: "The city's purchasing page gives no dollar limits. It points to state law and city policies without linking to them.", url: "https://www.cityofhenderson.com/government/departments/finance/purchasing" },
   { agency: "Regional Transportation Commission of Southern Nevada", state: "NV", looked_on: "2026-12-25", found: "No purchasing rules with dollar limits were found for the commission.", url: null },
   // Milwaukee
@@ -1014,12 +1009,11 @@ export const METRO_MORE_GAPS: LocalGap[] = [
   // New Orleans
   { agency: "New Orleans Regional Transit Authority", state: "LA", looked_on: "2026-12-25", found: "No purchasing rules with dollar limits were found for the authority.", url: "https://www.norta.com/getattachment/41c19a02-e181-42a4-8c63-e34efde7586e/RFP-2026-003-Community-Outreach-Engagement.pdf" },
   // Pittsburgh
-  { agency: "City of Pittsburgh", state: "PA", looked_on: "2026-12-25", found: "The city's procurement pages give no dollar limits and link to no policy or code.", url: "https://www.pittsburghpa.gov/Business-Development/Procurement" },
   { agency: "Pittsburgh Public Schools", state: "PA", looked_on: "2026-12-25", found: "No purchasing rules with dollar limits were found for the district.", url: null },
   { agency: "Allegheny County Port Authority", state: "PA", looked_on: "2026-12-25", found: "No purchasing policy turned up in a search.", url: "https://www.rideprt.org/link/42b0694b36d64af692c60ca012d9b726.aspx" },
   { agency: "Allegheny County Airport Authority", state: "PA", looked_on: "2026-12-25", found: "No purchasing rules with dollar limits were found for the authority.", url: "https://acaacapitalprograms.submittable.com/" },
   // Columbus
-  { agency: "City of Columbus", state: "OH", looked_on: "2026-12-25", found: "The city's rules are in its code, on a site closed to automated readers.", url: "https://library.municode.com/oh/columbus/codes/code_of_ordinances" },
+  { agency: "City of Columbus", state: "OH", looked_on: "2026-12-25", found: "The city's rules are in chapter 329 of its code, on a site closed to automated readers. A March 2026 city manual says construction and professional services under $50,000 use informal quotes, and gives no line for goods.", url: "https://library.municode.com/oh/columbus/codes/code_of_ordinances" },
   { agency: "Franklin County", state: "OH", looked_on: "2026-12-25", found: "The link to the county's 2023 purchasing policy now opens the auditor's home page, so the policy couldn't be read.", url: "https://franklincountyauditor.com/AUDR-website/media/Documents/Fiscally%20Speaking/County%20Policies%20and%20Procedures/2023-Purchasing-Policy.pdf" },
   { agency: "Columbus City Schools", state: "OH", looked_on: "2026-12-25", found: "The district publishes a guide for vendors. Its site couldn't be read.", url: "https://oh01913306.schoolwires.net/cms/lib/OH01913306/Centricity/Domain/1706/Guide%20to%20Doing%20Business%20121125.pdf" },
   { agency: "Central Ohio Transit Authority", state: "OH", looked_on: "2026-12-25", found: "No procurement policy or manual turned up. The authority's procurement page is here.", url: "https://www.cota.com/community-business/procurement/" },
@@ -1055,5 +1049,5 @@ export const METRO_MORE_GAPS: LocalGap[] = [
   { agency: "Saint Charles County", state: "MO", looked_on: "2026-12-25", found: "The rules appear to be in the county's code, which hasn't been read.", url: "https://ecode360.com/27751441" },
   { agency: "Saint Louis Public Schools", state: "MO", looked_on: "2026-12-25", found: "The district has an October 2025 procurement manual. The file no longer opens at its address.", url: "https://www.slps.org/cms/lib/MO01001157/Centricity/Domain/101/Procurement%20Manual_10_20_2025_2.pdf" },
   // Virginia Beach-Norfolk
-  { agency: "City of Virginia Beach", state: "VA", looked_on: "2026-12-25", found: "No purchasing rules turned up for the city.", url: "https://finance.virginiabeach.gov/swam-business/vendor-information-and-opportunities" },
+  { agency: "City of Virginia Beach", state: "VA", looked_on: "2026-12-25", found: "No city document with limits turned up. Slides on a contractor's site, undated, say the city takes quotes under $100,000 and formal bids above it. Ask the city to confirm.", url: "https://finance.virginiabeach.gov/swam-business/vendor-information-and-opportunities" },
 ];

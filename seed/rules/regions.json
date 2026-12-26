@@ -1370,6 +1370,242 @@
      "kind": "Water"
     }
    ]
+  },
+  "birmingham": {
+   "groups": [],
+   "bodies": [
+    {
+     "directory": "gov_al_birmingham-jefferson-county-transit-authority",
+     "name": "Birmingham-Jefferson County Transit Authority",
+     "kind": "Transit"
+    }
+   ]
+  },
+  "fresno": {
+   "groups": [],
+   "bodies": [
+    {
+     "directory": "gov_ca_fresno-council-of-governments",
+     "name": "Fresno Council of Governments",
+     "kind": "Planning"
+    }
+   ]
+  },
+  "grand-rapids": {
+   "groups": [],
+   "bodies": []
+  },
+  "greenville": {
+   "groups": [],
+   "bodies": []
+  },
+  "hartford": {
+   "groups": [],
+   "bodies": [
+    {
+     "directory": "gov_ct_hartford-county-metropolitan-district",
+     "name": "Hartford County Metropolitan District",
+     "kind": "Water"
+    }
+   ]
+  },
+  "louisville": {
+   "groups": [],
+   "bodies": [
+    {
+     "directory": "gov_ky_transit-authority-of-river-city",
+     "name": "Transit Authority of River City",
+     "kind": "Transit"
+    },
+    {
+     "directory": "gov_ky_louisville-jefferson-county-metropolitan-sewer-district",
+     "name": "Louisville Jefferson County Metropolitan Sewer District",
+     "kind": "Water"
+    },
+    {
+     "directory": "gov_ky_louisville-regional-airport-authority",
+     "name": "Louisville Regional Airport Authority",
+     "kind": "Airport"
+    }
+   ]
+  },
+  "memphis": {
+   "groups": [],
+   "bodies": [
+    {
+     "directory": "gov_tn_memphis-area-transit-authority",
+     "name": "Memphis Area Transit Authority",
+     "kind": "Transit"
+    },
+    {
+     "directory": "gov_tn_memphis-light-gas-and-water",
+     "name": "Memphis Light Gas and Water",
+     "kind": "Utility"
+    },
+    {
+     "directory": "gov_tn_memphis-shelby-county-airport-authority",
+     "name": "Memphis Shelby County Airport Authority",
+     "kind": "Airport"
+    }
+   ]
+  },
+  "omaha": {
+   "groups": [],
+   "bodies": [
+    {
+     "directory": "gov_ne_omaha-metropolitan-transit-authority",
+     "name": "Omaha Metropolitan Transit Authority",
+     "kind": "Transit"
+    },
+    {
+     "directory": "gov_ne_omaha-airport-authority",
+     "name": "Omaha Airport Authority",
+     "kind": "Airport"
+    }
+   ]
+  },
+  "richmond": {
+   "groups": [],
+   "bodies": [
+    {
+     "directory": "gov_va_greater-richmond-transit-company",
+     "name": "Greater Richmond Transit Company (GRTC)",
+     "kind": "Transit"
+    }
+   ]
+  },
+  "rochester": {
+   "groups": [],
+   "bodies": [
+    {
+     "directory": "gov_ny_rochester-genesee-regional-transportation-authority",
+     "name": "Rochester-Genesee Regional Transportation Authority",
+     "kind": "Transit"
+    }
+   ]
+  },
+  "salt-lake-city": {
+   "groups": [],
+   "bodies": [
+    {
+     "directory": "gov_ut_utah-transit-authority",
+     "name": "Utah Transit Authority",
+     "kind": "Transit"
+    }
+   ]
+  },
+  "tucson": {
+   "groups": [],
+   "bodies": [
+    {
+     "directory": "gov_az_pima-association-of-governments",
+     "name": "Pima Association of Governments",
+     "kind": "Planning"
+    },
+    {
+     "directory": "gov_az_pima-county-regional-transportation-authority",
+     "name": "Pima County Regional Transportation Authority",
+     "kind": "Transit"
+    }
+   ]
+  },
+  "tulsa": {
+   "groups": [],
+   "bodies": [
+    {
+     "directory": "gov_ok_metropolitan-tulsa-transit-authority",
+     "name": "Metropolitan Tulsa Transit Authority",
+     "kind": "Transit"
+    }
+   ]
+  },
+  "abilene": {
+   "groups": [],
+   "bodies": []
+  },
+  "amarillo": {
+   "groups": [],
+   "bodies": []
+  },
+  "beaumont-port-arthur": {
+   "groups": [],
+   "bodies": []
+  },
+  "brownsville-harlingen": {
+   "groups": [],
+   "bodies": []
+  },
+  "college-station-bryan": {
+   "groups": [],
+   "bodies": []
+  },
+  "corpus-christi": {
+   "groups": [],
+   "bodies": []
+  },
+  "eagle-pass": {
+   "groups": [],
+   "bodies": []
+  },
+  "el-paso": {
+   "groups": [],
+   "bodies": []
+  },
+  "killeen-temple": {
+   "groups": [],
+   "bodies": []
+  },
+  "laredo": {
+   "groups": [],
+   "bodies": []
+  },
+  "longview": {
+   "groups": [],
+   "bodies": []
+  },
+  "lubbock": {
+   "groups": [],
+   "bodies": []
+  },
+  "mcallen": {
+   "groups": [],
+   "bodies": []
+  },
+  "midland": {
+   "groups": [],
+   "bodies": []
+  },
+  "odessa": {
+   "groups": [],
+   "bodies": []
+  },
+  "san-angelo": {
+   "groups": [],
+   "bodies": []
+  },
+  "sherman-denison": {
+   "groups": [],
+   "bodies": []
+  },
+  "texarkana": {
+   "groups": [],
+   "bodies": []
+  },
+  "tyler": {
+   "groups": [],
+   "bodies": []
+  },
+  "victoria": {
+   "groups": [],
+   "bodies": []
+  },
+  "waco": {
+   "groups": [],
+   "bodies": []
+  },
+  "wichita-falls": {
+   "groups": [],
+   "bodies": []
   }
  }
 }

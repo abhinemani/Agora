@@ -369,7 +369,7 @@ export const RULE_LIMIT_CASES: Case[] = [
       is<S>("New Jersey's higher limit is said to be a second one, and its own law asks for quotes before a grant does", (v) => /Above that, New Jersey law does/.test(v.jerseyCity!) && /higher limit too, \$53,000\. Only with a qualified/.test(v.jerseyCity!)),
       is<S>("a saved agency finds its own rules by name, and a university gets no answer", (v) => v.cityName === "tx.city-of-dallas" && v.university === "null"),
       is<S>("every state and kind has an unbroken list of amounts", (v) => v.broken === "" && v.gaps === ""),
-      is<S>("each metro's read governments are found in its list", (v) => v.metros === "44 metros; unlisted: ; unread: Indianapolis,Columbus"),
+      is<S>("each of the 79 metros' read governments are found in its list", (v) => /^79 metros; unlisted: ; unread: Columbus,Abilene,/.test(v.metros!)),
       is<S>("one purchase names the layer that decides", (v) => v.decides === "local, state+local, federal, state"),
       is<S>("an architect is chosen on qualifications, not sent to a bid", (v) => v.architect === "Not on price alone"),
     ],

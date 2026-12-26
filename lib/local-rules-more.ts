@@ -329,7 +329,7 @@ export const MORE_POLICIES: LocalPolicy[] = [
     notes: ["Co-op purchases over $10,000 are reported to the County Commission every quarter."],
   },
   {
-    agency: "Greenville County", state: "SC", entity: "county", metro: null, read_on: "2026-12-26", main: GREENVILLE,
+    agency: "Greenville County", state: "SC", entity: "county", metro: "Greenville", read_on: "2026-12-26", main: GREENVILLE,
     rules: [
       { id: "gvl-small", kind: "discretion", from: 0, above: false, text: "Up to $2,000, the county needs no quotes if the price is fair.", quote: "Any purchase not exceeding $2,000 may be accomplished without securing competitive quotations if the prices are considered to be fair and reasonable.", source: GREENVILLE },
       { id: "gvl-two", kind: "quotes", from: 2000, above: true, quotes: 2, text: "Over $2,000 and up to $7,500, it asks at least two suppliers.", quote: "solicitations of verbal or written quotes from a minimum of 2 qualified sources of supply shall be made", source: GREENVILLE },
@@ -352,7 +352,7 @@ export const MORE_POLICIES: LocalPolicy[] = [
     notes: [],
   },
   {
-    agency: "City of Memphis", state: "TN", entity: "municipality", metro: null, read_on: "2026-12-26", main: MEMPHIS,
+    agency: "City of Memphis", state: "TN", entity: "municipality", metro: "Memphis", read_on: "2026-12-26", main: MEMPHIS,
     rules: [
       { id: "mem-small", kind: "discretion", from: 0, above: false, text: "Up to $5,000 in a fiscal year, the division negotiates directly.", quote: "may negotiate the purchase of such necessary goods or services directly with the vendor", source: MEMPHIS },
       { id: "mem-bids", kind: "quotes", from: 5000, above: true, quotes: null, text: "Over $5,000 and under $25,000, the purchasing department gets competing prices.", quote: "Purchases costing between $5,000.01 and $24,999.99 (excluding construction services).", source: MEMPHIS },
@@ -422,14 +422,16 @@ export const MORE_POLICIES: LocalPolicy[] = [
     notes: ["The guide is from May 2020 and is written for suppliers."],
   },
   {
-    agency: "Salt Lake County", state: "UT", entity: "county", metro: null, read_on: "2026-12-26", main: SALT_LAKE_COUNTY,
+    agency: "Salt Lake County", state: "UT", entity: "county", metro: "Salt Lake City", read_on: "2026-12-26", main: SALT_LAKE_COUNTY,
     rules: [
       { id: "slc-small", kind: "discretion", from: 0, above: false, text: "Small purchases are left to the county's agencies.", quote: "County agencies may make small-cost purchases to acquire goods or services below the small-cost limit.", source: SALT_LAKE_COUNTY },
       { id: "slc-quotes", kind: "quotes", from: 5000, above: true, quotes: 3, text: "Over $5,000 and under the amount for a formal bid, the county should ask at least three suppliers for written quotes.", quote: "should solicit written quotes from at least three", source: SALT_LAKE_COUNTY },
+      { id: "slc-formal", kind: "formal", from: 50_000, above: true, text: "Over $50,000, the county runs a formal solicitation.", quote: "Formal Bid Limit requires formal solicitation.", source: { label: "Salt Lake County Procurement 101 training slides", url: "https://prod.saltlakecounty.gov/globalassets/1-site-files/contracts---new/county-employees/training-resources/procurement-101-2025-01-27-slides.pdf", dated: "January 27, 2025", how: "once" } },
+      { id: "slc-mayor", kind: "approval", from: 0, above: false, who: "Mayor or a delegate", text: "Only the mayor or someone the mayor names can sign a contract.", quote: "only the Mayor or her Designee", source: { label: "Salt Lake County Procurement 101 training slides", url: "https://prod.saltlakecounty.gov/globalassets/1-site-files/contracts---new/county-employees/training-resources/procurement-101-2025-01-27-slides.pdf", dated: "January 27, 2025", how: "once" } },
       { id: "slc-coop", kind: "coop", from: null, above: false, text: "The county may use state contracts and co-ops, once it has the reviews and signatures its ordinance asks for.", quote: "or by cooperative associations of government entities within the scope of the contract", source: SALT_LAKE_COOPS },
     ],
-    missing: ["The amounts where a small purchase ends and a formal bid starts, which are in the county's ordinance.", "Who approves at each amount."],
-    notes: [],
+    missing: ["Whether the county council approves any purchase."],
+    notes: ["The $50,000 line comes from the county's own training slides, read once. Policy 7021 leaves that limit to the county's ordinance."],
   },
   {
     agency: "City of New Orleans", state: "LA", entity: "municipality", metro: "New Orleans", read_on: "2026-12-26", main: NEW_ORLEANS,

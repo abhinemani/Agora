@@ -53786,14 +53786,14 @@
    "entity": null,
    "use": "rule",
    "path": "small",
-   "name": "Construction of $100,000 or less",
-   "covers": "Public construction of $100,000 or less can go to the lowest responsible contractor on written bids or competitive quotes, without sealed bids.",
+   "name": "Construction from $10,000 to $100,000",
+   "covers": "Public construction from $10,000 to $100,000 can go to the lowest responsible contractor on written bids or competitive quotes, without sealed bids.",
    "things": [
     "construction"
    ],
-   "min": null,
+   "min": 10000,
    "max": 100000,
-   "only": "Check the current limit first",
+   "only": null,
    "conditions": [
     {
      "text": "Written bids or competitive quotes are needed, and the work goes to the lowest responsible contractor.",
@@ -53810,15 +53810,15 @@
    ],
    "approver": null,
    "papers": [],
-   "quote": "HB 2862 (Wallace/Pemberton) raises the thresholds for completive bidding requirements. For public construction contracts, the amount is raised from $50,000.00 to $100,000.00.",
-   "cite": "2021 HB 2862, amending 61 O.S. 103",
+   "quote": "other construction contracts for between Ten Thousand Dollars ($10,000.00) and One Hundred Thousand Dollars ($100,000.00)",
+   "cite": "61 O.S. 103(C)",
    "source": {
-    "label": "Oklahoma Senate, 2021 session overview, read with Title 61",
-    "url": "https://www.oksenate.gov/sites/default/files/2022-08/2021%20Session%20Overview.pdf",
-    "dated": "2021 session; statute text is the 2019 edition"
+    "label": "Oklahoma Statutes, title 61, Public buildings and public works",
+    "url": "https://www.oklegislature.gov/OK_Statutes/CompleteTitles/os61.pdf",
+    "dated": "As the state published it on November 11, 2026"
    },
    "how": "official",
-   "asks": "The $100,000 figure comes from the Senate's summary of the 2021 change; confirm it in the current text of 61 O.S. 103."
+   "asks": "The state prints this section as changed by a 2026 law that takes effect November 1, 2027. The $100,000 limit has been law since 2021."
   },
   {
    "id": "ok-small-negotiated",
@@ -53834,7 +53834,7 @@
    ],
    "min": null,
    "max": 9999.99,
-   "only": "Check the current limit first",
+   "only": null,
    "conditions": [
     {
      "text": "Work starts under the agency's own purchasing policies.",
@@ -53851,15 +53851,15 @@
    ],
    "approver": null,
    "papers": [],
-   "quote": "The limit that may be negotiated with a qualified contractor is raised from $5,000.00 to $10,000.00.",
-   "cite": "2021 HB 2862, amending 61 O.S. 103",
+   "quote": "other construction contracts for less than Ten Thousand Dollars ($10,000.00) may be negotiated with a qualified contractor.",
+   "cite": "61 O.S. 103(D)",
    "source": {
-    "label": "Oklahoma Senate, 2021 session overview, read with Title 61",
-    "url": "https://www.oksenate.gov/sites/default/files/2022-08/2021%20Session%20Overview.pdf",
-    "dated": "2021 session; statute text is the 2019 edition"
+    "label": "Oklahoma Statutes, title 61, Public buildings and public works",
+    "url": "https://www.oklegislature.gov/OK_Statutes/CompleteTitles/os61.pdf",
+    "dated": "As the state published it on November 11, 2026"
    },
    "how": "official",
-   "asks": "The $10,000 figure comes from the Senate's summary of the 2021 change; confirm it in the current text of 61 O.S. 103."
+   "asks": "The state prints this section as changed by a 2026 law that takes effect November 1, 2027. The $10,000 limit has been law since 2021."
   },
   {
    "id": "ok-materials",
@@ -53881,12 +53881,12 @@
    "quote": "The term does not include the direct purchase of materials, equipment or supplies by a public agency, or any personal property",
    "cite": "61 O.S. 102(7)",
    "source": {
-    "label": "Oklahoma Statutes, Title 61, Public works",
-    "url": "https://www.oksenate.gov/sites/default/files/2019-12/os61.pdf",
-    "dated": "2019 edition, posted December 21, 2019"
+    "label": "Oklahoma Statutes, title 61, Public buildings and public works",
+    "url": "https://www.oklegislature.gov/OK_Statutes/CompleteTitles/os61.pdf",
+    "dated": "As the state published it on November 11, 2026"
    },
    "how": "official",
-   "asks": "A city's own purchasing rules, or a county's purchasing law, may still call for bids. The text read is the 2019 edition; check for later changes before relying on it."
+   "asks": "A city's own purchasing rules, or a county's purchasing law, may still call for bids."
   },
   {
    "id": "ok-no-bids",
@@ -53896,12 +53896,12 @@
    "use": "rule",
    "path": "special",
    "name": "Construction project, no bids received",
-   "covers": "When an advertised project of $50,000 or less draws no bid, the governing body can have staff negotiate the contract.",
+   "covers": "When an advertised project of $100,000 or less draws no bid or quote, the governing body can have staff negotiate the contract.",
    "things": [
     "construction"
    ],
    "min": null,
-   "max": 50000,
+   "max": 100000,
    "only": null,
    "conditions": [
     {
@@ -53911,7 +53911,7 @@
     },
     {
      "text": "The contract must be signed within six months of the planned bid opening.",
-     "quote": "The contract shall be executed within six (6) months after the date initially set for opening of bids",
+     "quote": "The contract shall be executed within six (6)",
      "cite": "61 O.S. 119.1(B)"
     }
    ],
@@ -53922,15 +53922,15 @@
     "cite": "61 O.S. 119.1(A)(1)"
    },
    "papers": [],
-   "quote": "If no timely bid is received after bid notices have been published on any proposed public construction contract which does not exceed Fifty Thousand Dollars ($50,000.00)",
+   "quote": "If no timely bid or quote is received after bid notices have been published or quotes have been solicited on any proposed public construction contract which does not exceed One Hundred Thousand Dollars ($100,000.00)",
    "cite": "61 O.S. 119.1(A)",
    "source": {
-    "label": "Oklahoma Statutes, Title 61, Public works",
-    "url": "https://www.oksenate.gov/sites/default/files/2019-12/os61.pdf",
-    "dated": "2019 edition, posted December 21, 2019"
+    "label": "Oklahoma Statutes, title 61, Public buildings and public works",
+    "url": "https://www.oklegislature.gov/OK_Statutes/CompleteTitles/os61.pdf",
+    "dated": "As the state published it on November 11, 2026"
    },
    "how": "official",
-   "asks": "Other limits in this law rose in 2021, so check whether this $50,000 cap has changed too."
+   "asks": "The state prints this section as changed by a 2026 law that takes effect November 1, 2027. The 2019 text said $50,000, and Agora can't tell from the document which year raised it. Above $50,000, ask the city or county attorney."
   },
   {
    "id": "ok-emergency",
@@ -53963,7 +53963,7 @@
    ],
    "approver": {
     "text": "Two-thirds of all members of the governing body.",
-    "quote": "declares by a two- thirds (2/3) majority vote of all of the members of the governing body that an emergency exists",
+    "quote": "majority vote of all of the members of the governing body that an emergency exists",
     "cite": "61 O.S. 130(A)(1)"
    },
    "papers": [
@@ -53976,12 +53976,12 @@
    "quote": "The provisions of the Public Competitive Bidding Act of 1974 with reference to notice and bids shall not apply to an emergency",
    "cite": "61 O.S. 130(A)",
    "source": {
-    "label": "Oklahoma Statutes, Title 61, Public works",
-    "url": "https://www.oksenate.gov/sites/default/files/2019-12/os61.pdf",
-    "dated": "2019 edition, posted December 21, 2019"
+    "label": "Oklahoma Statutes, title 61, Public buildings and public works",
+    "url": "https://www.oklegislature.gov/OK_Statutes/CompleteTitles/os61.pdf",
+    "dated": "As the state published it on November 11, 2026"
    },
    "how": "official",
-   "asks": "This covers construction only, and the text read is the 2019 edition. A 2021 change raised the limit for delegated emergencies from $75,000 to $150,000."
+   "asks": "This covers construction only. A 2021 change raised the limit for delegated emergencies from $75,000 to $150,000."
   },
   {
    "id": "ok-coop",
@@ -54006,7 +54006,7 @@
    "limits": [
     {
      "text": "Construction bought through a cooperative still needs open bidding under the state's construction bidding law.",
-     "quote": "to any contractor affiliated with a purchasing cooperative unless the purchasing cooperative and the contractor have complied with all of the provisions of the Competitive Bidding Act of 1974",
+     "quote": "to any contractor affiliated with a purchasing cooperative unless the purchasing cooperative and the contractor have complied with all of the provisions of the Public Competitive Bidding Act of 1974",
      "cite": "61 O.S. 103(G)(1)"
     },
     {
@@ -54020,12 +54020,12 @@
    "quote": "Any local public procurement unit may either participate in, sponsor, conduct or administer a cooperative or piggybacking purchasing agreement for the acquisition of any commodities or services, including construction services",
    "cite": "61 O.S. 139(B)",
    "source": {
-    "label": "Oklahoma Statutes, Title 61, Public works",
-    "url": "https://www.oksenate.gov/sites/default/files/2019-12/os61.pdf",
-    "dated": "2019 edition, posted December 21, 2019"
+    "label": "Oklahoma Statutes, title 61, Public buildings and public works",
+    "url": "https://www.oklegislature.gov/OK_Statutes/CompleteTitles/os61.pdf",
+    "dated": "As the state published it on November 11, 2026"
    },
    "how": "official",
-   "asks": "Confirm the cooperative's contract was bid competitively. The text read is the 2019 edition; check for later changes before relying on it."
+   "asks": "Confirm the cooperative's contract was bid competitively."
   },
   {
    "id": "ok-piggyback",
@@ -54059,12 +54059,12 @@
    "quote": "shall mean an agreement between a local public procurement unit and another local public procurement unit or an external procurement unit to authorize the use of a contract procured by one of the parties to the agreement to benefit the other party",
    "cite": "61 O.S. 139(C)(3)",
    "source": {
-    "label": "Oklahoma Statutes, Title 61, Public works",
-    "url": "https://www.oksenate.gov/sites/default/files/2019-12/os61.pdf",
-    "dated": "2019 edition, posted December 21, 2019"
+    "label": "Oklahoma Statutes, title 61, Public buildings and public works",
+    "url": "https://www.oklegislature.gov/OK_Statutes/CompleteTitles/os61.pdf",
+    "dated": "As the state published it on November 11, 2026"
    },
    "how": "official",
-   "asks": "Check that the other government's contract allows it, and do not assume it covers construction. The text read is the 2019 edition; check for later changes before relying on it."
+   "asks": "Check that the other government's contract allows it, and do not assume it covers construction."
   },
   {
    "id": "ok-state-contracts",
@@ -54092,12 +54092,12 @@
    "quote": "make use of statewide contracts and the services of the Purchasing Division and the State Purchasing Director",
    "cite": "74 O.S. 85.12(C)",
    "source": {
-    "label": "Oklahoma Statutes, Title 74, State government",
-    "url": "https://www.oksenate.gov/sites/default/files/2019-12/os74.pdf",
-    "dated": "2019 edition, posted December 21, 2019"
+    "label": "Oklahoma Statutes, title 74, State government",
+    "url": "https://www.oklegislature.gov/OK_Statutes/CompleteTitles/os74.pdf",
+    "dated": "Read December 26, 2026"
    },
    "how": "official",
-   "asks": "The text read is the 2019 edition; check for later changes before relying on it."
+   "asks": null
   },
   {
    "id": "ok-state-agent",
@@ -54119,12 +54119,12 @@
    "quote": "Any political subdivision or rural fire protection district may designate the State Purchasing Director as its agent for any acquisition from a statewide contract or otherwise available to the state.",
    "cite": "74 O.S. 85.12(C)",
    "source": {
-    "label": "Oklahoma Statutes, Title 74, State government",
-    "url": "https://www.oksenate.gov/sites/default/files/2019-12/os74.pdf",
-    "dated": "2019 edition, posted December 21, 2019"
+    "label": "Oklahoma Statutes, title 74, State government",
+    "url": "https://www.oklegislature.gov/OK_Statutes/CompleteTitles/os74.pdf",
+    "dated": "Read December 26, 2026"
    },
    "how": "official",
-   "asks": "The text read is the 2019 edition; check for later changes before relying on it."
+   "asks": null
   },
   {
    "id": "ok-interlocal",
@@ -54156,12 +54156,12 @@
    "quote": "Any one or more public agencies may contract with any one or more other public agencies to perform any governmental service, activity, or undertaking which any of the public agencies entering into the contract is authorized by law to perform",
    "cite": "74 O.S. 1008(A)",
    "source": {
-    "label": "Oklahoma Statutes, Title 74, State government",
-    "url": "https://www.oksenate.gov/sites/default/files/2019-12/os74.pdf",
-    "dated": "2019 edition, posted December 21, 2019"
+    "label": "Oklahoma Statutes, title 74, State government",
+    "url": "https://www.oklegislature.gov/OK_Statutes/CompleteTitles/os74.pdf",
+    "dated": "Read December 26, 2026"
    },
    "how": "official",
-   "asks": "The text read is the 2019 edition; check for later changes before relying on it."
+   "asks": null
   },
   {
    "id": "ok-joint-action",
@@ -54199,12 +54199,12 @@
    "quote": "Any two or more public agencies may enter into agreements with one another for joint or cooperative action pursuant to the provisions of this act",
    "cite": "74 O.S. 1004(B)",
    "source": {
-    "label": "Oklahoma Statutes, Title 74, State government",
-    "url": "https://www.oksenate.gov/sites/default/files/2019-12/os74.pdf",
-    "dated": "2019 edition, posted December 21, 2019"
+    "label": "Oklahoma Statutes, title 74, State government",
+    "url": "https://www.oklegislature.gov/OK_Statutes/CompleteTitles/os74.pdf",
+    "dated": "Read December 26, 2026"
    },
    "how": "official",
-   "asks": "The text read is the 2019 edition; check for later changes before relying on it."
+   "asks": null
   },
   {
    "id": "ok-energy-savings",
@@ -54306,22 +54306,22 @@
    "conditions": [
     {
      "text": "Bids are not required for these purchases.",
-     "quote": "The procurements made pursuant to the provisions of this measure shall not be subject to competitive bid requirements.",
-     "cite": "2022 State Use Program act"
+     "quote": "Procurements made pursuant to the provisions of this section shall not be subject to competitive bid requirements.",
+     "cite": "74 O.S. 3007(D)"
     }
    ],
    "limits": [],
    "approver": null,
    "papers": [],
-   "quote": "The measure authorizes any county or municipality to purchase goods and services from qualified organizations.",
-   "cite": "2022 State Use Program act, amending 74 O.S. 3001 and following",
+   "quote": "Any municipality or county agency of this state is authorized to purchase products and services from any qualified organization as defined in Section 3003 of this title.",
+   "cite": "74 O.S. 3007(D)",
    "source": {
-    "label": "Oklahoma Senate, 2022 session highlights",
-    "url": "https://www.oksenate.gov/sites/default/files/2023-11/2022%20Session%20Highlights_0.pdf",
-    "dated": "2022 session"
+    "label": "Oklahoma Statutes, title 74, State government",
+    "url": "https://www.oklegislature.gov/OK_Statutes/CompleteTitles/os74.pdf",
+    "dated": "Read December 26, 2026"
    },
    "how": "official",
-   "asks": "This comes from the Senate's summary of the 2022 law, not the law itself; check the program's current list and rules."
+   "asks": "Check that the organization is on the program's current list."
   },
   {
    "id": "ok-change-orders",
@@ -54348,7 +54348,7 @@
    "limits": [
     {
      "text": "Going over the ceiling means bidding the unfinished work again.",
-     "quote": "shall require a readvertising for bids on the incomplete portions of the contract",
+     "quote": "shall require a readvertising for bids or re-solicitation of quotes on the incomplete portions of the contract",
      "cite": "61 O.S. 121(C)"
     }
    ],
@@ -54361,12 +54361,12 @@
    "quote": "Change orders or addenda to public construction contracts of One Million Dollars ($1,000,000.00) or less shall not exceed a fifteen percent (15%) cumulative increase in the original contract amount.",
    "cite": "61 O.S. 121(A)",
    "source": {
-    "label": "Oklahoma Statutes, Title 61, Public works",
-    "url": "https://www.oksenate.gov/sites/default/files/2019-12/os61.pdf",
-    "dated": "2019 edition, posted December 21, 2019"
+    "label": "Oklahoma Statutes, title 61, Public buildings and public works",
+    "url": "https://www.oklegislature.gov/OK_Statutes/CompleteTitles/os61.pdf",
+    "dated": "As the state published it on November 11, 2026"
    },
    "how": "official",
-   "asks": "The text read is the 2019 edition; check for later changes before relying on it."
+   "asks": null
   },
   {
    "id": "okc-reverse-auction",
@@ -54413,7 +54413,7 @@
    "things": [],
    "min": null,
    "max": 25000,
-   "only": "Check the current limit first",
+   "only": null,
    "conditions": [
     {
      "text": "The purchase must be made on one purchase order.",
@@ -54430,15 +54430,15 @@
    ],
    "approver": null,
    "papers": [],
-   "quote": "increases the cap for county agents making purchases or lease agreements without following bidding procedures from $15,000.00 to $25,000.00",
-   "cite": "2021 SB 840, amending 19 O.S. 1501(A)(3)(a)",
+   "quote": "when the purchase does not exceed Twenty-five Thousand Dollars ($25,000.00) by department.",
+   "cite": "19 O.S. 1501(A)(3)(a)",
    "source": {
-    "label": "Oklahoma Senate, 2021 session overview, read with Title 19",
-    "url": "https://www.oksenate.gov/sites/default/files/2022-08/2021%20Session%20Overview.pdf",
-    "dated": "2021 session; statute text is the 2019 edition"
+    "label": "Oklahoma Statutes, title 19, Counties",
+    "url": "https://www.oklegislature.gov/OK_Statutes/CompleteTitles/os19.pdf",
+    "dated": "Read December 26, 2026"
    },
    "how": "official",
-   "asks": "A 2026 law (HB 3418) changed some county dollar limits for bids and quotes; its new figures were not found, so confirm the current limit first."
+   "asks": "The limit counts by department."
   },
   {
    "id": "okk-single-source",
@@ -54460,12 +54460,12 @@
    "quote": "when articles and items are covered by single-source contracts",
    "cite": "19 O.S. 1501(A)(3)(c)",
    "source": {
-    "label": "Oklahoma Statutes, Title 19, Counties",
-    "url": "https://www.oksenate.gov/sites/default/files/2019-12/os19.pdf",
-    "dated": "2019 edition, posted December 21, 2019"
+    "label": "Oklahoma Statutes, title 19, Counties",
+    "url": "https://www.oklegislature.gov/OK_Statutes/CompleteTitles/os19.pdf",
+    "dated": "Read December 26, 2026"
    },
    "how": "official",
-   "asks": "The law read does not say how to prove a single source, so ask the county clerk or district attorney. The text read is the 2019 edition; check for later changes before relying on it."
+   "asks": "The law read does not say how to prove a single source, so ask the county clerk or district attorney."
   },
   {
    "id": "okk-maintenance",
@@ -54492,12 +54492,12 @@
    "quote": "service or maintenance contracts on equipment or machinery which are entered into at the time of the purchase of the equipment or machinery",
    "cite": "19 O.S. 1501(A)(3)(d)",
    "source": {
-    "label": "Oklahoma Statutes, Title 19, Counties",
-    "url": "https://www.oksenate.gov/sites/default/files/2019-12/os19.pdf",
-    "dated": "2019 edition, posted December 21, 2019"
+    "label": "Oklahoma Statutes, title 19, Counties",
+    "url": "https://www.oklegislature.gov/OK_Statutes/CompleteTitles/os19.pdf",
+    "dated": "Read December 26, 2026"
    },
    "how": "official",
-   "asks": "The text read is the 2019 edition; check for later changes before relying on it."
+   "asks": null
   },
   {
    "id": "okk-road-materials",
@@ -54525,12 +54525,12 @@
    "quote": "when materials for road or bridge improvements do not exceed Seven Dollars ($7.00) per yard or per ton",
    "cite": "19 O.S. 1501(A)(3)(f)",
    "source": {
-    "label": "Oklahoma Statutes, Title 19, Counties",
-    "url": "https://www.oksenate.gov/sites/default/files/2019-12/os19.pdf",
-    "dated": "2019 edition, posted December 21, 2019"
+    "label": "Oklahoma Statutes, title 19, Counties",
+    "url": "https://www.oklegislature.gov/OK_Statutes/CompleteTitles/os19.pdf",
+    "dated": "Read December 26, 2026"
    },
    "how": "official",
-   "asks": "Confirm the $7 figure, which comes from the 2019 edition."
+   "asks": null
   },
   {
    "id": "okk-fuel",
@@ -54561,15 +54561,15 @@
      "cite": "19 O.S. 1501(A)(3)(g)"
     }
    ],
-   "quote": "purchases of fuel if the county purchasing agent obtains telephone quotes from at least three vendors prior to the purchase and the lowest and best quote is selected",
+   "quote": "purchases of fuel if the county purchasing agent obtains quotes from at least three vendors prior to the purchase and the lowest and best quote is selected.",
    "cite": "19 O.S. 1501(A)(3)(g)",
    "source": {
-    "label": "Oklahoma Statutes, Title 19, Counties",
-    "url": "https://www.oksenate.gov/sites/default/files/2019-12/os19.pdf",
-    "dated": "2019 edition, posted December 21, 2019"
+    "label": "Oklahoma Statutes, title 19, Counties",
+    "url": "https://www.oklegislature.gov/OK_Statutes/CompleteTitles/os19.pdf",
+    "dated": "Read December 26, 2026"
    },
    "how": "official",
-   "asks": "The text read is the 2019 edition; check for later changes before relying on it."
+   "asks": null
   },
   {
    "id": "okk-jail-food",
@@ -54592,7 +54592,7 @@
    "conditions": [
     {
      "text": "Counties over 100,000 people need telephone quotes or bids.",
-     "quote": "in counties having a population in excess of one hundred thousand (100,000) persons, the county purchasing agent shall follow bidding procedures as provided by law unless the county purchasing agent obtains telephone quotes",
+     "quote": "the county purchasing agent shall follow bidding procedures as provided by law unless the county purchasing agent obtains quotes pursuant to the whole total of food items requisitioned prior to the purchase",
      "cite": "19 O.S. 1501(A)(3)(i)"
     }
    ],
@@ -54602,12 +54602,12 @@
    "quote": "purchases of food for prisoners incarcerated in the county jail",
    "cite": "19 O.S. 1501(A)(3)(i)",
    "source": {
-    "label": "Oklahoma Statutes, Title 19, Counties",
-    "url": "https://www.oksenate.gov/sites/default/files/2019-12/os19.pdf",
-    "dated": "2019 edition, posted December 21, 2019"
+    "label": "Oklahoma Statutes, title 19, Counties",
+    "url": "https://www.oklegislature.gov/OK_Statutes/CompleteTitles/os19.pdf",
+    "dated": "Read December 26, 2026"
    },
    "how": "official",
-   "asks": "The text read is the 2019 edition; check for later changes before relying on it."
+   "asks": null
   },
   {
    "id": "okk-used-equipment",
@@ -54630,22 +54630,27 @@
    "conditions": [],
    "limits": [
     {
-     "text": "The selling government must be under the state purchasing act or similar bidding rules.",
-     "quote": "from a political subdivision of the state if the political subdivision is subject to such act or a similar competitive bidding procedure",
+     "text": "A state agency that sells must be under the state purchasing act.",
+     "quote": "may purchase materials, tools, apparatus, machinery or equipment from a state agency, if the agency is subject to the Oklahoma Central Purchasing Act.",
      "cite": "19 O.S. 421.1(D)"
+    },
+    {
+     "text": "Another county or local government can sell at a price both governing bodies agree on.",
+     "quote": "enter into an agreement with any tribal governmental entity or other county or political subdivision for the purpose of selling, transferring, trading or otherwise disposing of equipment or materials at a price agreed upon by both governing bodies",
+     "cite": "19 O.S. 421.1(E)"
     }
    ],
    "approver": null,
    "papers": [],
-   "quote": "purchases of tools, apparatus, machinery or equipment from a state agency or a political subdivision of the state as provided for in subsection C of Section 421.1 of this title",
+   "quote": "h. purchases of tools, apparatus, machinery, or equipment from a state agency or a political subdivision of the state as provided for in subsection C of Section 421.1 of this title",
    "cite": "19 O.S. 1501(A)(3)(h)",
    "source": {
-    "label": "Oklahoma Statutes, Title 19, Counties",
-    "url": "https://www.oksenate.gov/sites/default/files/2019-12/os19.pdf",
-    "dated": "2019 edition, posted December 21, 2019"
+    "label": "Oklahoma Statutes, title 19, Counties",
+    "url": "https://www.oklegislature.gov/OK_Statutes/CompleteTitles/os19.pdf",
+    "dated": "Read December 26, 2026"
    },
    "how": "official",
-   "asks": "A 2021 law widened this to more local sellers at a price both governing bodies agree on; check the current text of 19 O.S. 421.1."
+   "asks": "The county law points to 421.1(C), which is about selling. The rules on buying from another government are in 421.1(D) and (E)."
   },
   {
    "id": "okk-state-price",
@@ -54667,12 +54672,12 @@
    "quote": "any item or items bid by the Office of Management and Enterprise Services which may be purchased by the county, provided the vendor is willing to supply the item or items to the county at the bid price",
    "cite": "19 O.S. 1501(A)(3)(m)",
    "source": {
-    "label": "Oklahoma Statutes, Title 19, Counties",
-    "url": "https://www.oksenate.gov/sites/default/files/2019-12/os19.pdf",
-    "dated": "2019 edition, posted December 21, 2019"
+    "label": "Oklahoma Statutes, title 19, Counties",
+    "url": "https://www.oklegislature.gov/OK_Statutes/CompleteTitles/os19.pdf",
+    "dated": "Read December 26, 2026"
    },
    "how": "official",
-   "asks": "The text read is the 2019 edition; check for later changes before relying on it."
+   "asks": null
   },
   {
    "id": "okk-local-match",
@@ -54694,12 +54699,12 @@
    "quote": "if the same exact item is available from a local vendor at or below the price listed on the state bid list or the General Services Administration list, the item may be obtained from the vendor",
    "cite": "19 O.S. 1501(A)(3)(l)",
    "source": {
-    "label": "Oklahoma Statutes, Title 19, Counties",
-    "url": "https://www.oksenate.gov/sites/default/files/2019-12/os19.pdf",
-    "dated": "2019 edition, posted December 21, 2019"
+    "label": "Oklahoma Statutes, title 19, Counties",
+    "url": "https://www.oklegislature.gov/OK_Statutes/CompleteTitles/os19.pdf",
+    "dated": "Read December 26, 2026"
    },
    "how": "official",
-   "asks": "This does not by itself let a county order from a federal contract. The text read is the 2019 edition; check for later changes before relying on it."
+   "asks": "This does not by itself let a county order from a federal contract."
   },
   {
    "id": "okk-national-coop",
@@ -54721,12 +54726,12 @@
    "quote": "counties may participate in a nationwide purchasing program sponsored by the national association representing counties and local cooperative procurement agreements entered into by the counties and other local jurisdictions or any other competitively bid nationwide purchasing program",
    "cite": "19 O.S. 1501(A)(3)(p)",
    "source": {
-    "label": "Oklahoma Statutes, Title 19, Counties",
-    "url": "https://www.oksenate.gov/sites/default/files/2019-12/os19.pdf",
-    "dated": "2019 edition, posted December 21, 2019"
+    "label": "Oklahoma Statutes, title 19, Counties",
+    "url": "https://www.oklegislature.gov/OK_Statutes/CompleteTitles/os19.pdf",
+    "dated": "Read December 26, 2026"
    },
    "how": "official",
-   "asks": "Construction bought this way still needs open bidding under 61 O.S. 103(G). The text read is the 2019 edition; check for later changes before relying on it."
+   "asks": "Construction bought this way still needs open bidding under 61 O.S. 103(G)."
   },
   {
    "id": "okk-multi-county",
@@ -54764,12 +54769,12 @@
    "quote": "when an item or items have been competitively bid by a county, or on behalf of a group of counties",
    "cite": "19 O.S. 1501(A)(3)(o)",
    "source": {
-    "label": "Oklahoma Statutes, Title 19, Counties",
-    "url": "https://www.oksenate.gov/sites/default/files/2019-12/os19.pdf",
-    "dated": "2019 edition, posted December 21, 2019"
+    "label": "Oklahoma Statutes, title 19, Counties",
+    "url": "https://www.oklegislature.gov/OK_Statutes/CompleteTitles/os19.pdf",
+    "dated": "Read December 26, 2026"
    },
    "how": "official",
-   "asks": "The text read is the 2019 edition; check for later changes before relying on it."
+   "asks": null
   },
   {
    "id": "okk-emergency",
@@ -54795,12 +54800,12 @@
    "quote": "when the Governor declares an emergency in a county, the district attorney of that county shall have the authority to temporarily waive competitive bidding procedures for purchases that may expedite a response to the emergency situation",
    "cite": "19 O.S. 1501(A)(3)(q)",
    "source": {
-    "label": "Oklahoma Statutes, Title 19, Counties",
-    "url": "https://www.oksenate.gov/sites/default/files/2019-12/os19.pdf",
-    "dated": "2019 edition, posted December 21, 2019"
+    "label": "Oklahoma Statutes, title 19, Counties",
+    "url": "https://www.oklegislature.gov/OK_Statutes/CompleteTitles/os19.pdf",
+    "dated": "Read December 26, 2026"
    },
    "how": "official",
-   "asks": "The text read is the 2019 edition; check for later changes before relying on it."
+   "asks": null
   },
   {
    "id": "okk-no-bids",
@@ -54834,12 +54839,12 @@
    "quote": "the purchasing agent shall solicit and record at least three quotes of current prices available to the county and authorize the purchase of goods or services based on the lowest and best quote",
    "cite": "19 O.S. 1505(B)(6)(b)",
    "source": {
-    "label": "Oklahoma Statutes, Title 19, Counties",
-    "url": "https://www.oksenate.gov/sites/default/files/2019-12/os19.pdf",
-    "dated": "2019 edition, posted December 21, 2019"
+    "label": "Oklahoma Statutes, title 19, Counties",
+    "url": "https://www.oklegislature.gov/OK_Statutes/CompleteTitles/os19.pdf",
+    "dated": "Read December 26, 2026"
    },
    "how": "official",
-   "asks": "The text read is the 2019 edition; check for later changes before relying on it."
+   "asks": null
   },
   {
    "id": "ok-sch-works-1",
@@ -54977,6 +54982,263 @@
    "source": {
     "label": "Oklahoma Statutes, title 61, as published by the legislature",
     "url": "https://www.oklegislature.gov/OK_Statutes/CompleteTitles/os61.pdf",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "oks-fair",
+   "state": "OK",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "small",
+   "name": "State agency purchases up to $25,000",
+   "covers": "A state agency can make a purchase of $25,000 or less without bids when the process is fair and reasonable.",
+   "things": [],
+   "min": null,
+   "max": 25000,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "Splitting a purchase to avoid bidding can cost a state employee the job.",
+     "quote": "No agency shall use split purchasing for the purpose of evading the requirement of competitive bidding",
+     "cite": "74 O.S. 85.7(A)(4)"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "state agencies shall make acquisitions not exceeding Twenty-five Thousand Dollars ($25,000.00), provided the acquisition process is fair and reasonable",
+   "cite": "74 O.S. 85.5",
+   "source": {
+    "label": "Oklahoma Statutes, title 74, State government",
+    "url": "https://www.oklegislature.gov/OK_Statutes/CompleteTitles/os74.pdf",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": "Follow the state purchasing office's rules on what counts as fair and reasonable."
+  },
+  {
+   "id": "oks-certified",
+   "state": "OK",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "small",
+   "name": "State agency purchases up to $250,000 run by the agency",
+   "covers": "An agency with a certified procurement officer and approved procedures can run its own purchase from $25,000 up to $250,000.",
+   "things": [],
+   "min": 25000.01,
+   "max": 250000,
+   "only": "Only agencies with a certified procurement officer and approved procedures",
+   "conditions": [],
+   "limits": [
+    {
+     "text": "Splitting a purchase to avoid bidding can cost a state employee the job.",
+     "quote": "No agency shall use split purchasing for the purpose of evading the requirement of competitive bidding",
+     "cite": "74 O.S. 85.7(A)(4)"
+    },
+    {
+     "text": "An agency without its own higher limit sends anything above $50,000 to the state purchasing office.",
+     "quote": "no state agency shall make an acquisition for an amount exceeding Fifty Thousand Dollars ($50,000.00) or the limit determined by the State Purchasing Director",
+     "cite": "74 O.S. 85.7(A)(1)(b)"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "state agencies with certified procurement officers and internal purchasing procedures found compliant by the State Purchasing Director may make acquisitions in excess of the fair and reasonable acquisition threshold amount",
+   "cite": "74 O.S. 85.5",
+   "source": {
+    "label": "Oklahoma Statutes, title 74, State government",
+    "url": "https://www.oklegislature.gov/OK_Statutes/CompleteTitles/os74.pdf",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": "The state's administrative rules say how bids are taken at each amount."
+  },
+  {
+   "id": "oks-sole",
+   "state": "OK",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "sole",
+   "name": "Only one supplier for a state agency",
+   "covers": "A state agency can buy without bids when only one supplier can provide what it needs.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "Wanting one brand is different: that still takes bids.",
+     "quote": "a sole brand acquisition is subject to such competitive bidding requirements",
+     "cite": "74 O.S. 85.44D.1(A)(1)"
+    }
+   ],
+   "approver": null,
+   "papers": [
+    {
+     "text": "A signed certification that this is the only supplier, and why.",
+     "quote": "a certification signed by the chief administrative officer of the state agency",
+     "cite": "74 O.S. 85.44D.1(A)(2)"
+    }
+   ],
+   "quote": "A sole source acquisition is exempt from competitive bidding procedures",
+   "cite": "74 O.S. 85.44D.1(A)(1)",
+   "source": {
+    "label": "Oklahoma Statutes, title 74, State government",
+    "url": "https://www.oklegislature.gov/OK_Statutes/CompleteTitles/os74.pdf",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "ok-sch-own-crew",
+   "state": "OK",
+   "gov": null,
+   "entity": "school_district",
+   "use": "rule",
+   "path": "special",
+   "name": "School building work by its own staff",
+   "covers": "A school district can put up a building or make improvements with its own workers instead of bidding the work.",
+   "things": [
+    "construction"
+   ],
+   "min": null,
+   "max": null,
+   "only": "Only work done by the district’s own staff",
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "school district from erecting a building or making improvements on a force account basis.",
+   "cite": "61 O.S. 103.4",
+   "source": {
+    "label": "Oklahoma Statutes, title 61, Public buildings and public works",
+    "url": "https://www.oklegislature.gov/OK_Statutes/CompleteTitles/os61.pdf",
+    "dated": "As the state published it on November 11, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "okk-officer-emergency",
+   "state": "OK",
+   "gov": null,
+   "entity": "county",
+   "use": "rule",
+   "path": "emergency",
+   "name": "County officer’s emergency, up to $5,000",
+   "covers": "A county officer who certifies an emergency can spend up to $5,000 at once without the usual steps.",
+   "things": [],
+   "min": null,
+   "max": 5000,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [
+    {
+     "text": "A written explanation of the emergency, attached to the purchase order.",
+     "quote": "The county officer shall give the county purchasing agent a written explanation of the emergency.",
+     "cite": "19 O.S. 1505(I)"
+    }
+   ],
+   "quote": "The procedures provided for in this section shall not apply when a county officer certifies that an emergency exists requiring an immediate expenditure of funds.",
+   "cite": "19 O.S. 1505(I)",
+   "source": {
+    "label": "Oklahoma Statutes, title 19, Counties",
+    "url": "https://www.oklegislature.gov/OK_Statutes/CompleteTitles/os19.pdf",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "okk-second-bidder",
+   "state": "OK",
+   "gov": null,
+   "entity": "county",
+   "use": "rule",
+   "path": "special",
+   "name": "The winning supplier can’t deliver",
+   "covers": "When the lowest bidder can’t supply an item, the county can take quotes or go to the next best bidder.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": "Only when the winning bidder can’t deliver",
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "the purchasing agent may solicit quotes for the item or items needed or select the next lowest and best bidder from the list of qualified bidders",
+   "cite": "19 O.S. 1501(A)(3)(k)",
+   "source": {
+    "label": "Oklahoma Statutes, title 19, Counties",
+    "url": "https://www.oklegislature.gov/OK_Statutes/CompleteTitles/os19.pdf",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": "A 2025 law changed this part."
+  },
+  {
+   "id": "okk-engineering-district",
+   "state": "OK",
+   "gov": null,
+   "entity": "county",
+   "use": "rule",
+   "path": "interlocal",
+   "name": "Work by a Circuit Engineering District",
+   "covers": "A county can sign an agreement with its Circuit Engineering District for the services that district offers.",
+   "things": [
+    "engineering",
+    "road work",
+    "bridge work"
+   ],
+   "min": null,
+   "max": null,
+   "only": "Only services a Circuit Engineering District offers",
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "shall prohibit counties from requesting and entering into interlocal agreements pursuant to the Interlocal Cooperation Act for services offered by Circuit Engineering Districts",
+   "cite": "19 O.S. 1505",
+   "source": {
+    "label": "Oklahoma Statutes, title 19, Counties",
+    "url": "https://www.oklegislature.gov/OK_Statutes/CompleteTitles/os19.pdf",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "okk-auction-cash",
+   "state": "OK",
+   "gov": null,
+   "entity": "county",
+   "use": "rule",
+   "path": "special",
+   "name": "Buying with the money from the county’s own auction",
+   "covers": "A county can use what it earned selling property at a public auction to buy items at that same auction.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": "Only at the same auction, for items already listed as needed",
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "that county may use those proceeds to acquire items previously identified as needed by the county at the same public auction",
+   "cite": "19 O.S. 1501(A)(3)(n)",
+   "source": {
+    "label": "Oklahoma Statutes, title 19, Counties",
+    "url": "https://www.oklegislature.gov/OK_Statutes/CompleteTitles/os19.pdf",
     "dated": "Read December 26, 2026"
    },
    "how": "official",
@@ -77286,16 +77548,6 @@
   {
    "state": "OK",
    "gov": null,
-   "text": "Oklahoma: a 2025 law (SB 403) dropped the rule that counties bid technology goods and changed what happens when a winning vendor cannot deliver; only the summary was found, so neither is recorded."
-  },
-  {
-   "state": "OK",
-   "gov": null,
-   "text": "Oklahoma: a 2025 law (SB 1014) requires local bid preferences on construction over $100,000; its terms were not found."
-  },
-  {
-   "state": "OK",
-   "gov": null,
    "text": "Oklahoma: whether trash, insurance, utilities or software have their own exemption was not found in the parts read."
   },
   {
@@ -77306,12 +77558,12 @@
   {
    "state": "OK",
    "gov": null,
-   "text": "Oklahoma: every rule here comes from the 2019 edition of the statutes. The current text is on the legislature's site, which bars automated readers, so a person has to save it: [title 19, counties](https://www.oklegislature.gov/OK_Statutes/CompleteTitles/os19.pdf), [title 61, public works](https://www.oklegislature.gov/OK_Statutes/CompleteTitles/os61.pdf) and [title 74, the state's purchasing law](https://www.oklegislature.gov/OK_Statutes/CompleteTitles/os74.pdf)."
+   "text": "Oklahoma: titles 11 (reverse auctions), 57 (prison industries) and 62 (energy savings contracts) were read in the 2019 edition. A person has to save the current ones: [title 11](https://www.oklegislature.gov/OK_Statutes/CompleteTitles/os11.pdf), [title 57](https://www.oklegislature.gov/OK_Statutes/CompleteTitles/os57.pdf) and [title 62](https://www.oklegislature.gov/OK_Statutes/CompleteTitles/os62.pdf)."
   },
   {
    "state": "OK",
    "gov": null,
-   "text": "Oklahoma: two 2026 bills, HB 3416 on county purchasing and HB 3418 on public works, were not read. Bill trackers disagree on whether HB 3416 became law."
+   "text": "Oklahoma: the city of Oklahoma City’s purchasing manual (2023), Oklahoma County’s bidding rules and the state’s administrative purchasing rules are held and not read yet."
   },
   {
    "state": "OR",

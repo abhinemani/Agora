@@ -442,15 +442,6 @@
   "cak-temp-help": {
    "only": "If the county's ordinance asks for no bids"
   },
-  "ok-small-quotes": {
-   "only": "Check the current limit first"
-  },
-  "ok-small-negotiated": {
-   "only": "Check the current limit first"
-  },
-  "okk-small": {
-   "only": "Check the current limit first"
-  },
   "id-auction": {
    "only": "Only once the governing board authorizes it"
   },

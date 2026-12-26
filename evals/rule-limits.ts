@@ -46,6 +46,31 @@ const lines = (l: Ladder) => l.rungs.map((r) => `${rungAmount(r)}: ${r.title} ($
 
 export const RULE_LIMIT_CASES: Case[] = [
   {
+    id: "limits.guard.oklahoma",
+    task: "rules_read",
+    title: "Oklahoma's current titles give its limits outright, and a no-bid project can be negotiated to $100,000",
+    canned: {},
+    run: async () => {
+      const city = gov("City of Norman", "OK");
+      const county = gov("an Oklahoma county", "OK", "county");
+      const agency = gov("an Oklahoma state agency", "OK", "state_agency");
+      const at = (who: Who, item: string, total: number, id: string) => fitOf(who, item, total, id)?.fit ?? "none";
+      return {
+        works: [9_999, 10_000].map((n) => at(city, "roof repair", n, "ok-small-negotiated")).concat([10_000, 100_000, 100_001].map((n) => at(city, "roof repair", n, "ok-small-quotes"))).join(),
+        county: [25_000, 25_001].map((n) => at(county, "office chairs", n, "okk-small")).join(),
+        agency: [25_000, 25_001].map((n) => at(agency, "office chairs", n, "oks-fair")).join(),
+        cityGoods: at(city, "office chairs", 5_000, "okk-small"),
+        old: allRoutes().filter((r) => r.state === "OK" && /2019/.test(r.source.dated ?? "")).map((r) => r.id).join(),
+      };
+    },
+    expect: [
+      is<S>("building work to be negotiated under $10,000 and quoted to $100,000", (v) => v.works === "open,closed,open,open,closed"),
+      is<S>("a county to buy up to $25,000 without bids, and a state agency too", (v) => v.county === "open,closed" && v.agency === "open,closed"),
+      is<S>("a county's limit never given to a city", (v) => v.cityGoods === "none"),
+      is<S>("only the titles nobody has saved since to rest on 2019 text", (v) => v.old === "ok-energy-savings,ok-prison-industry,okc-reverse-auction"),
+    ],
+  },
+  {
     id: "documents.guard.index",
     task: "rules_read",
     title: "Every document and research file held is described, and in the one list by state and agency",

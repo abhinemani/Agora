@@ -2,7 +2,7 @@
 
 The laws, codes, manuals, policies and contract papers Agora has collected, and the research done on them. Written by `npm run index:documents` from the README beside each set, so change those and run it again.
 
-**526 documents**, 281 of them read for a rule or a contract, and **35 research files**.
+**526 documents**, 284 of them read for a rule or a contract, and **35 research files**.
 
 What couldn't be stored, with its link and the reason, is under [Not kept here](seed/rules/source/README.md#not-kept-here).
 
@@ -45,7 +45,7 @@ What couldn't be stored, with its link and the reason, is under [Not kept here](
 | [North Carolina](#north-carolina) | 3 | 0 | 0 |
 | [North Dakota](#north-dakota) | 18 | 16 | 0 |
 | [Ohio](#ohio) | 18 | 16 | 0 |
-| [Oklahoma](#oklahoma) | 16 | 8 | 2 |
+| [Oklahoma](#oklahoma) | 16 | 11 | 2 |
 | [Oregon](#oregon) | 8 | 0 | 2 |
 | [Pennsylvania](#pennsylvania) | 13 | 6 | 1 |
 | [Puerto Rico](#puerto-rico) | 4 | 1 | 0 |
@@ -664,13 +664,13 @@ What each file is, who made it and how far to trust it: [research/README.md](res
 - [Oklahoma Senate, 2021 session overview](seed/rules/source/ok-senate-session-overview-2021.pdf) ([official source](https://www.oksenate.gov/sites/default/files/2022-08/2021%20Session%20Overview.pdf))
 - [Oklahoma Statutes, title 11 (Cities and towns), 2019 copy](seed/rules/source/ok-title-11-2019.pdf) ([official source](https://www.oksenate.gov/sites/default/files/2019-12/os11.pdf))
 - [Oklahoma Statutes, title 19 (Counties), 2019 copy](seed/rules/source/ok-title-19-2019.pdf) ([official source](https://www.oksenate.gov/sites/default/files/2019-12/os19.pdf))
-- [Oklahoma: Title 19, County law including county purchasing procedures (no date seen)](seed/rules/source/ok-title-19-county-law-including-county-purchasing-procedures.pdf) ([official source](https://www.oklegislature.gov/OK_Statutes/CompleteTitles/os19.pdf)). Not yet used by a rule
+- [Oklahoma: Title 19, County law including county purchasing procedures (no date seen)](seed/rules/source/ok-title-19-county-law-including-county-purchasing-procedures.pdf) ([official source](https://www.oklegislature.gov/OK_Statutes/CompleteTitles/os19.pdf))
 - [Oklahoma Statutes, title 57 (Prisons), 2019 copy](seed/rules/source/ok-title-57-2019.pdf) ([official source](https://www.oksenate.gov/sites/default/files/2019-12/os57.pdf))
 - [Oklahoma Statutes, title 61 (Public buildings and public works), 2019 copy](seed/rules/source/ok-title-61-2019.pdf) ([official source](https://www.oksenate.gov/sites/default/files/2019-12/os61.pdf))
-- [Oklahoma: Title 61, Public buildings and works including Public Competitive Bidding Act (no date seen)](seed/rules/source/ok-title-61-public-buildings-and-works-including-public-competitive-bidding.pdf) ([official source](https://www.oklegislature.gov/OK_Statutes/CompleteTitles/os61.pdf)). Not yet used by a rule
+- [Oklahoma: Title 61, Public buildings and works including Public Competitive Bidding Act (no date seen)](seed/rules/source/ok-title-61-public-buildings-and-works-including-public-competitive-bidding.pdf) ([official source](https://www.oklegislature.gov/OK_Statutes/CompleteTitles/os61.pdf))
 - [Oklahoma Statutes, title 62 (Public finance), 2019 copy](seed/rules/source/ok-title-62-2019.pdf) ([official source](https://www.oksenate.gov/sites/default/files/2019-12/os62.pdf))
 - [Oklahoma Statutes, title 74 (State government), 2019 copy](seed/rules/source/ok-title-74-2019.pdf) ([official source](https://www.oksenate.gov/sites/default/files/2019-12/os74.pdf))
-- [Oklahoma: Title 74, State government law including Central Purchasing Act and Interlocal Cooperation Act (no date seen)](seed/rules/source/ok-title-74-state-government-law-including-central-purchasing-act-and.pdf) ([official source](https://www.oklegislature.gov/OK_Statutes/CompleteTitles/os74.pdf)). Not yet used by a rule
+- [Oklahoma: Title 74, State government law including Central Purchasing Act and Interlocal Cooperation Act (no date seen)](seed/rules/source/ok-title-74-state-government-law-including-central-purchasing-act-and.pdf) ([official source](https://www.oklegislature.gov/OK_Statutes/CompleteTitles/os74.pdf))
 
 ### City of Oklahoma City
 

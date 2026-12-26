@@ -165,6 +165,18 @@
   "ok-small-quotes": {
    "quotes": "some"
   },
+  "oks-fair": {
+   "quotes": 0
+  },
+  "oks-certified": {
+   "quotes": "some"
+  },
+  "ok-small-negotiated": {
+   "quotes": 0
+  },
+  "okk-small": {
+   "quotes": 0
+  },
   "wa-works-roster": {
    "quotes": "some",
    "later": [

@@ -275,6 +275,9 @@ These were downloaded on December 25 and 26, 2026, from sites whose robots rules
 | `ar-act-465-2013.pdf` | Arkansas Act 465 of 2013. Adds § 14-22-106(22), single-source purchases | https://arkleg.state.ar.us/Home/FTPDocument?path=%2FACTS%2F2013%2FPublic%2FACT465.pdf |
 | `ar-act-561-2015.pdf` | Arkansas Act 561 of 2015. Changes § 14-22-106(11), used vehicles and equipment | https://arkleg.state.ar.us/Home/FTPDocument?path=%2FACTS%2F2015%2FPublic%2FACT561.pdf |
 | `ar-act-910-2019.pdf` | Arkansas Act 910 of 2019. Section 846, on page 316, changes § 14-22-106(16) | https://arkleg.state.ar.us/Home/FTPDocument?path=%2FACTS%2F2019R%2FPublic%2FACT910.pdf |
+| `ok-title-19-county-law-including-county-purchasing-procedures.pdf` | Oklahoma: Title 19, County law including county purchasing procedures (no date seen) | https://www.oklegislature.gov/OK_Statutes/CompleteTitles/os19.pdf |
+| `ok-title-61-public-buildings-and-works-including-public-competitive-bidding.pdf` | Oklahoma: Title 61, Public buildings and works including Public Competitive Bidding Act (no date seen) | https://www.oklegislature.gov/OK_Statutes/CompleteTitles/os61.pdf |
+| `ok-title-74-state-government-law-including-central-purchasing-act-and.pdf` | Oklahoma: Title 74, State government law including Central Purchasing Act and Interlocal Cooperation Act (no date seen) | https://www.oklegislature.gov/OK_Statutes/CompleteTitles/os74.pdf |
 
 ## Gathered, with no rule resting on them yet
 
@@ -446,9 +449,6 @@ Downloaded in December 2026 from a list of purchasing laws, codes and manuals fo
 | `ok-management-enterprise-services-central-purchasing-administrative-rules-2024.pdf` | Oklahoma: Office of Management and Enterprise Services, Central purchasing administrative rules (2024) | https://oklahoma.gov/content/dam/ok/en/omes/documents/CentralPurchasingAdminRules.pdf |
 | `ok-management-enterprise-services-oklahoma-purchasing-manual.pdf` | Oklahoma: Office of Management and Enterprise Services, Oklahoma purchasing manual (no date seen) | https://oklahoma.gov/content/dam/ok/en/omes/documents/oklahoma-purchasing-manual-UA.pdf |
 | `ok-management-enterprise-services-purchasing-reference-guide.pdf` | Oklahoma: Office of Management and Enterprise Services, Purchasing reference guide (no date seen) | https://oklahoma.gov/content/dam/ok/en/omes/documents/Purchasing-Reference-Guide-ditamap.pdf |
-| `ok-title-19-county-law-including-county-purchasing-procedures.pdf` | Oklahoma: Title 19, County law including county purchasing procedures (no date seen) | https://www.oklegislature.gov/OK_Statutes/CompleteTitles/os19.pdf |
-| `ok-title-61-public-buildings-and-works-including-public-competitive-bidding.pdf` | Oklahoma: Title 61, Public buildings and works including Public Competitive Bidding Act (no date seen) | https://www.oklegislature.gov/OK_Statutes/CompleteTitles/os61.pdf |
-| `ok-title-74-state-government-law-including-central-purchasing-act-and.pdf` | Oklahoma: Title 74, State government law including Central Purchasing Act and Interlocal Cooperation Act (no date seen) | https://www.oklegislature.gov/OK_Statutes/CompleteTitles/os74.pdf |
 | `or-portland-procurement-methods-used-in-city-contracting-thresholds.pdf` | Oregon, Portland: City of Portland, Procurement Methods Used in City Contracting, thresholds (no date seen) | https://www.portland.gov/procurement/inclusivecontracting/documents/procurement-methods-used-city-contracting/download |
 | `or-multnomah-county-pur-1-personal-services-contract-procedures-2025.pdf` | Oregon, Portland: Multnomah County, PUR-1 Personal Services Contract Procedures (2025) | https://multco.us/file/pur-1_effective_1-01-25/download |
 | `or-multnomah-county-public-contract-review-board-rules-2026.pdf` | Oregon, Portland: Multnomah County, Public Contract Review Board Rules (2026) | https://multco.us/file/resolution_adopting_revised_multnomah_county_public_contract_review_board_rules_effective_may_21,_2026/download |

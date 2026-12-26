@@ -6542,7 +6542,7 @@ New Orleans,LA,City of New Orleans,municipality,362701,read,6,LA municipality,So
 New Orleans,LA,City of Westwego,municipality,8231,not_looked,0,LA municipality,Sourcewell,gov_la_westwego
 New Orleans,LA,Jefferson Parish,county,427253,read,3,LA county,Sourcewell; HGACBuy,gov_la_jefferson-parish
 New Orleans,LA,Jefferson Parish Public School System,school_district,50467,not_looked,0,LA school_district,Sourcewell,gov_la_jefferson-parish-public-school-system
-New Orleans,LA,New Orleans Public Schools,school_district,,read,2,LA school_district,Sourcewell,gov_la_new-orleans-public-schools
+New Orleans,LA,New Orleans Public Schools,school_district,,read,8,LA school_district,Sourcewell,gov_la_new-orleans-public-schools
 New Orleans,LA,New Orleans Regional Transit Authority,special_district,,not_found,0,LA special_district,Sourcewell; HGACBuy,gov_la_new-orleans-regional-transit-authority
 New Orleans,LA,Plaquemines Parish,county,22289,not_looked,0,LA county,Sourcewell,gov_la_plaquemines-parish
 New Orleans,LA,Plaquemines Parish Schools,school_district,3933,not_looked,0,LA school_district,Sourcewell; E&I Cooperative Services,gov_la_plaquemines-parish-schools
@@ -7408,7 +7408,7 @@ New York,NY,Manhasset Union Free School District,school_district,3038,not_looked
 New York,NY,Massapequa Union Free School District,school_district,6542,not_looked,0,NY school_district,Sourcewell; BuyBoard National,gov_ny_massapequa-public-schools
 New York,NY,Mattituck-Cutchogue Union Free School District,school_district,974,not_looked,0,NY school_district,Sourcewell,gov_ny_mattituck-cutchogue-union-free-school-district
 New York,NY,Merrick Union Free School District,school_district,1686,not_looked,0,NY school_district,Sourcewell,gov_ny_merrick-union-free-school-district
-New York,NY,Metropolitan Transportation Authority,special_district,,read,3,NY special_district,Sourcewell,gov_ny_metropolitan-transportation-authority
+New York,NY,Metropolitan Transportation Authority,special_district,,read,8,NY special_district,Sourcewell,gov_ny_metropolitan-transportation-authority
 New York,NY,Middle Country Central School District,school_district,9467,not_looked,0,NY school_district,Sourcewell; Eastern Suffolk BOCES Cooperative Bidding Program,gov_ny_middle-country-csd
 New York,NY,Miller Place Union Free School District,school_district,2318,not_looked,0,NY school_district,,gov_ny_miller-place-union-free-school-district
 New York,NY,Mineola Union Free School District,school_district,2827,not_looked,0,NY school_district,Sourcewell,gov_ny_mineola-union-free-school-district
@@ -8453,7 +8453,7 @@ Philadelphia,PA,Rose Tree Media School District,school_district,4188,not_looked,
 Philadelphia,PA,Rose Valley Borough,municipality,1020,not_looked,0,PA municipality,COSTARS,gov_pa_rose-valley-borough
 Philadelphia,PA,Rutledge Borough,municipality,788,not_looked,0,PA municipality,COSTARS,gov_pa_rutledge-borough
 Philadelphia,PA,School District of Jenkintown,school_district,712,not_looked,0,PA school_district,Sourcewell; COSTARS,gov_pa_school-district-of-jenkintown
-Philadelphia,PA,School District of Philadelphia,school_district,117907,read,3,PA school_district,Sourcewell; BuyBoard National; Choice Partners; E&I Cooperative Services; COSTARS,gov_pa_school-district-of-philadelphia
+Philadelphia,PA,School District of Philadelphia,school_district,117907,read,7,PA school_district,Sourcewell; BuyBoard National; Choice Partners; E&I Cooperative Services; COSTARS,gov_pa_school-district-of-philadelphia
 Philadelphia,PA,Schuylkill Township,municipality,8959,not_looked,0,PA municipality,COSTARS,gov_pa_schuylkill-township
 Philadelphia,PA,Silverdale Borough,municipality,801,not_looked,0,PA municipality,COSTARS,gov_pa_silverdale-borough
 Philadelphia,PA,Souderton Area School District,school_district,6064,not_looked,0,PA school_district,Sourcewell; BuyBoard National; COSTARS,gov_pa_souderton-area-school-district
@@ -8700,7 +8700,7 @@ Phoenix,AZ,Town of Cave Creek,municipality,5177,not_looked,0,AZ municipality,Sou
 Phoenix,AZ,Town of Florence,municipality,24891,not_looked,0,AZ municipality,Sourcewell; BuyBoard National; HGACBuy; Choice Partners; 1GPA; Mohave Educational Services Cooperative; SAVE (Strategic Alliance for Volume Expenditures),gov_az_florence
 Phoenix,AZ,Town of Fountain Hills,municipality,23696,not_looked,0,AZ municipality,Sourcewell; BuyBoard National; HGACBuy; 1GPA; Mohave Educational Services Cooperative; SAVE (Strategic Alliance for Volume Expenditures),gov_az_fountain-hills
 Phoenix,AZ,Town of Gila Bend,municipality,1847,not_looked,0,AZ municipality,Sourcewell; Mohave Educational Services Cooperative; SAVE (Strategic Alliance for Volume Expenditures),gov_az_gila-bend
-Phoenix,AZ,Town of Gilbert,municipality,288790,read,5,AZ municipality,Texas DIR contracts; Sourcewell; HGACBuy; 1GPA; KCDA (King County Directors' Association); Mohave Educational Services Cooperative; SAVE (Strategic Alliance for Volume Expenditures),gov_az_gilbert
+Phoenix,AZ,Town of Gilbert,municipality,288790,read,7,AZ municipality,Texas DIR contracts; Sourcewell; HGACBuy; 1GPA; KCDA (King County Directors' Association); Mohave Educational Services Cooperative; SAVE (Strategic Alliance for Volume Expenditures),gov_az_gilbert
 Phoenix,AZ,Town of Guadalupe,municipality,5197,not_looked,0,AZ municipality,Sourcewell; CPV Cooperative Purchasing Venture; Mohave Educational Services Cooperative; SAVE (Strategic Alliance for Volume Expenditures),gov_az_guadalupe
 Phoenix,AZ,Town of Kearny,municipality,1898,not_looked,0,AZ municipality,Sourcewell; Mohave Educational Services Cooperative,gov_az_kearny
 Phoenix,AZ,Town of Mammoth,municipality,1181,not_looked,0,AZ municipality,,gov_az_mammoth
@@ -9359,7 +9359,7 @@ Portland,OR,City of Molalla,municipality,10134,not_looked,0,OR municipality,Sour
 Portland,OR,City of Newberg,municipality,27136,not_looked,0,OR municipality,Sourcewell; HGACBuy; KCDA (King County Directors' Association); Oregon Cooperative Procurement Program (OrCPP),gov_or_newberg
 Portland,OR,City of North Plains,municipality,3424,not_looked,0,OR municipality,Sourcewell; Oregon Cooperative Procurement Program (OrCPP),gov_or_north-plains
 Portland,OR,City of Oregon City,municipality,38327,not_looked,0,OR municipality,Sourcewell; HGACBuy; CPV Cooperative Purchasing Venture; Oregon Cooperative Procurement Program (OrCPP),gov_or_oregon-city
-Portland,OR,City of Portland,municipality,635749,read,4,OR municipality,Texas DIR contracts; Sourcewell; BuyBoard National; HGACBuy; Choice Partners; E&I Cooperative Services; CPV Cooperative Purchasing Venture; KCDA (King County Directors' Association); Oregon Cooperative Procurement Program (OrCPP),gov_or_portland
+Portland,OR,City of Portland,municipality,635749,read,22,OR municipality,Texas DIR contracts; Sourcewell; BuyBoard National; HGACBuy; Choice Partners; E&I Cooperative Services; CPV Cooperative Purchasing Venture; KCDA (King County Directors' Association); Oregon Cooperative Procurement Program (OrCPP),gov_or_portland
 Portland,OR,City of Prescott,municipality,82,not_looked,0,OR municipality,,gov_or_prescott
 Portland,OR,City of Rainier,municipality,1932,not_looked,0,OR municipality,Sourcewell; Oregon Cooperative Procurement Program (OrCPP),gov_or_rainier
 Portland,OR,City of Rivergrove,municipality,538,not_looked,0,OR municipality,,gov_or_rivergrove
@@ -9411,7 +9411,7 @@ Portland,OR,Scappoose School District No. 1J,school_district,2255,not_looked,0,O
 Portland,OR,Sheridan School District 48J,school_district,981,not_looked,0,OR school_district,Sourcewell; HGACBuy; KCDA (King County Directors' Association); Oregon Cooperative Procurement Program (OrCPP),gov_or_sheridan-school-district
 Portland,OR,Sherwood School District 88J,school_district,4843,not_looked,0,OR school_district,Sourcewell; KCDA (King County Directors' Association); Oregon Cooperative Procurement Program (OrCPP),gov_or_sherwood-school-district-88j
 Portland,OR,Tigard-Tualatin School District,school_district,11593,not_looked,0,OR school_district,Sourcewell; BuyBoard National; Choice Partners; E&I Cooperative Services; KCDA (King County Directors' Association); Oregon Cooperative Procurement Program (OrCPP),gov_or_tigard-tualatin-school-district
-Portland,OR,Tri-County Metropolitan Transportation District of Oregon (TriMet),special_district,,read,3,OR special_district,Washington DES Cooperative contracts (users outside Washington); BuyBoard National; HGACBuy; Choice Partners; KCDA (King County Directors' Association),gov_or_tri-county-metropolitan-transportation-district-of-oregon
+Portland,OR,Tri-County Metropolitan Transportation District of Oregon (TriMet),special_district,,read,16,OR special_district,Washington DES Cooperative contracts (users outside Washington); BuyBoard National; HGACBuy; Choice Partners; KCDA (King County Directors' Association),gov_or_tri-county-metropolitan-transportation-district-of-oregon
 Portland,OR,Vernonia School District 47J,school_district,578,not_looked,0,OR school_district,Sourcewell; Oregon Cooperative Procurement Program (OrCPP),gov_or_vernonia-school-district-47j
 Portland,OR,Washington County,county,611272,read,4,OR county,Sourcewell; BuyBoard National; HGACBuy; KCDA (King County Directors' Association); Oregon Cooperative Procurement Program (OrCPP),gov_or_washington-county
 Portland,OR,West Linn-Wilsonville School District,school_district,9057,not_looked,0,OR school_district,Sourcewell; HGACBuy; KCDA (King County Directors' Association); Oregon Cooperative Procurement Program (OrCPP),gov_or_west-linn-wilsonville-school-district
@@ -9606,7 +9606,7 @@ Richmond,VA,Goochland County,county,28223,not_looked,0,VA county,Sourcewell; HGA
 Richmond,VA,Goochland County Public Schools,school_district,2571,not_looked,0,VA school_district,Sourcewell; BuyBoard National; E&I Cooperative Services,gov_va_goochland-county-public-schools
 Richmond,VA,Hanover County,county,115309,not_looked,0,VA county,Sourcewell; BuyBoard National; HGACBuy; Choice Partners,gov_va_hanover
 Richmond,VA,Hanover County Public Schools,school_district,16820,not_looked,0,VA school_district,Sourcewell,gov_va_hanover-county-public-schools
-Richmond,VA,Henrico County,county,338696,read,2,VA county,Sourcewell; HGACBuy; TXShare,gov_va_henrico-county
+Richmond,VA,Henrico County,county,338696,read,5,VA county,Sourcewell; HGACBuy; TXShare,gov_va_henrico-county
 Richmond,VA,Henrico County Public Schools,school_district,50463,not_looked,0,VA school_district,Sourcewell; Choice Partners,gov_va_henrico-county-public-schools
 Richmond,VA,King William County,county,19232,not_looked,0,VA county,Sourcewell; HGACBuy,gov_va_king-william-county
 Richmond,VA,King William County Public Schools,school_district,2106,not_looked,0,VA school_district,Sourcewell; BuyBoard National; 1GPA; E&I Cooperative Services,gov_va_king-william-county-public-schools
@@ -9681,7 +9681,7 @@ Riverside–San Bernardino,CA,City of Rancho Cucamonga,municipality,176675,not_l
 Riverside–San Bernardino,CA,City of Rancho Mirage,municipality,18001,not_looked,0,CA municipality,Sourcewell,gov_ca_rancho-mirage
 Riverside–San Bernardino,CA,City of Redlands,municipality,74279,not_looked,0,CA municipality,Sourcewell,gov_ca_redlands
 Riverside–San Bernardino,CA,City of Rialto,municipality,104918,not_looked,0,CA municipality,Sourcewell; HGACBuy,gov_ca_rialto
-Riverside–San Bernardino,CA,City of Riverside,municipality,323757,read,6,CA municipality,Sourcewell; BuyBoard National; HGACBuy,gov_ca_riverside
+Riverside–San Bernardino,CA,City of Riverside,municipality,323757,read,20,CA municipality,Sourcewell; BuyBoard National; HGACBuy,gov_ca_riverside
 Riverside–San Bernardino,CA,City of San Bernardino,municipality,224775,not_looked,0,CA municipality,Sourcewell,gov_ca_san-bernardino
 Riverside–San Bernardino,CA,City of San Jacinto,municipality,55515,not_looked,0,CA municipality,Sourcewell,gov_ca_san-jacinto
 Riverside–San Bernardino,CA,City of Temecula,municipality,112431,not_looked,0,CA municipality,Sourcewell; BuyBoard National; HGACBuy,gov_ca_temecula
@@ -9727,7 +9727,7 @@ Riverside–San Bernardino,CA,Riverside County Office of Education,school_distri
 Riverside–San Bernardino,CA,Riverside Unified School District,school_district,38855,not_looked,0,CA school_district,NASPO ValuePoint; Sourcewell; E&I Cooperative Services; Super Co-Op Joint Powers Authority,gov_ca_riverside-usd
 Riverside–San Bernardino,CA,Romoland School District,school_district,4617,not_looked,0,CA school_district,Sourcewell; E&I Cooperative Services; Education Technology Joint Powers Authority (Ed Tech JPA); Super Co-Op Joint Powers Authority,gov_ca_romoland-school-district
 Riverside–San Bernardino,CA,San Bernardino City Unified School District,school_district,44712,not_looked,0,CA school_district,Sourcewell; E&I Cooperative Services; Super Co-Op Joint Powers Authority,gov_ca_san-bernardino-city-usd
-Riverside–San Bernardino,CA,San Bernardino County,county,2214281,read,4,CA county,Sourcewell; HGACBuy,gov_ca_san-bernardino-county
+Riverside–San Bernardino,CA,San Bernardino County,county,2214281,read,5,CA county,Sourcewell; HGACBuy,gov_ca_san-bernardino-county
 Riverside–San Bernardino,CA,San Bernardino County Superintendent of Schools,school_district,2259,not_looked,0,CA school_district,Sourcewell,gov_ca_san-bernardino-county-superintendent-of-schools
 Riverside–San Bernardino,CA,San Jacinto Unified School District,school_district,10401,not_looked,0,CA school_district,Sourcewell; Education Technology Joint Powers Authority (Ed Tech JPA); Super Co-Op Joint Powers Authority,gov_ca_san-jacinto-usd
 Riverside–San Bernardino,CA,Silver Valley Unified School District,school_district,2030,not_looked,0,CA school_district,Sourcewell,gov_ca_silver-valley-usd
@@ -10173,13 +10173,13 @@ San Diego,CA,City of Lemon Grove,municipality,27867,not_looked,0,CA municipality
 San Diego,CA,City of National City,municipality,58460,not_looked,0,CA municipality,Sourcewell; HGACBuy,gov_ca_national-city
 San Diego,CA,City of Oceanside,municipality,170941,not_looked,0,CA municipality,Sourcewell; HGACBuy,gov_ca_oceanside
 San Diego,CA,City of Poway,municipality,49435,not_looked,0,CA municipality,Sourcewell; HGACBuy,gov_ca_poway
-San Diego,CA,City of San Diego,municipality,1404452,read,6,CA municipality,Sourcewell; BuyBoard National; HGACBuy; Choice Partners,gov_ca_san-diego
+San Diego,CA,City of San Diego,municipality,1404452,read,7,CA municipality,Sourcewell; BuyBoard National; HGACBuy; Choice Partners,gov_ca_san-diego
 San Diego,CA,City of San Marcos,municipality,96620,not_looked,0,CA municipality,Sourcewell; BuyBoard National; HGACBuy,gov_ca_san-marcos
 San Diego,CA,City of Santee,municipality,59104,not_looked,0,CA municipality,Sourcewell; HGACBuy,gov_ca_santee
 San Diego,CA,City of Solana Beach,municipality,12868,not_looked,0,CA municipality,Sourcewell,gov_ca_solana-beach
 San Diego,CA,City of Vista,municipality,99322,not_looked,0,CA municipality,Sourcewell; HGACBuy,gov_ca_vista
 San Diego,CA,Coronado Unified School District,school_district,2739,not_looked,0,CA school_district,Sourcewell; Education Technology Joint Powers Authority (Ed Tech JPA); Super Co-Op Joint Powers Authority,gov_ca_coronado-usd
-San Diego,CA,County of San Diego,county,3298799,read,5,CA county,Sourcewell; HGACBuy; Choice Partners; E&I Cooperative Services,gov_ca_san-diego-county
+San Diego,CA,County of San Diego,county,3298799,read,20,CA county,Sourcewell; HGACBuy; Choice Partners; E&I Cooperative Services,gov_ca_san-diego-county
 San Diego,CA,Dehesa Elementary,school_district,223,not_looked,0,CA school_district,,gov_ca_dehesa-elementary
 San Diego,CA,Del Mar Union School District,school_district,3662,not_looked,0,CA school_district,Sourcewell; Education Technology Joint Powers Authority (Ed Tech JPA),gov_ca_del-mar-union-school-district
 San Diego,CA,Encinitas Union School District,school_district,4444,not_looked,0,CA school_district,Sourcewell,gov_ca_encinitas-union-school-district
@@ -10202,7 +10202,7 @@ San Diego,CA,Ramona Unified School District,school_district,5077,not_looked,0,CA
 San Diego,CA,Rancho Santa Fe Elementary,school_district,543,not_looked,0,CA school_district,,gov_ca_rancho-santa-fe-elementary
 San Diego,CA,San Diego Association of Governments,special_district,,read,5,CA special_district,Sourcewell; HGACBuy,gov_ca_san-diego-association-of-governments
 San Diego,CA,San Diego County Office of Education,school_district,1064,not_looked,0,CA school_district,Sourcewell; E&I Cooperative Services; Education Technology Joint Powers Authority (Ed Tech JPA),gov_ca_san-diego-county-office-of-education
-San Diego,CA,San Diego Metropolitan Transit,special_district,,read,4,CA special_district,Sourcewell,gov_ca_san-diego-metropolitan-transit
+San Diego,CA,San Diego Metropolitan Transit,special_district,,read,7,CA special_district,Sourcewell,gov_ca_san-diego-metropolitan-transit
 San Diego,CA,San Diego Unified School District,school_district,95492,not_found,0,CA school_district,Texas DIR contracts; Sourcewell; HGACBuy; E&I Cooperative Services; Education Technology Joint Powers Authority (Ed Tech JPA),gov_ca_san-diego-usd
 San Diego,CA,San Dieguito Union High School District,school_district,12364,not_looked,0,CA school_district,Sourcewell; BuyBoard National; E&I Cooperative Services; Education Technology Joint Powers Authority (Ed Tech JPA); Super Co-Op Joint Powers Authority,gov_ca_san-dieguito-union-high-school-district
 San Diego,CA,San Marcos Unified School District,school_district,19374,not_looked,0,CA school_district,Sourcewell; BuyBoard National; Education Technology Joint Powers Authority (Ed Tech JPA),gov_ca_san-marcos-usd
@@ -10264,7 +10264,7 @@ San Francisco,CA,City of Mill Valley,municipality,13904,not_looked,0,CA municipa
 San Francisco,CA,City of Millbrae,municipality,23321,not_looked,0,CA municipality,Sourcewell; HGACBuy,gov_ca_millbrae
 San Francisco,CA,City of Newark,municipality,46254,not_looked,0,CA municipality,Sourcewell,gov_ca_newark
 San Francisco,CA,City of Novato,municipality,52311,not_looked,0,CA municipality,Sourcewell,gov_ca_novato
-San Francisco,CA,City of Oakland,municipality,443554,read,5,CA municipality,Sourcewell; BuyBoard National; HGACBuy; Choice Partners,gov_ca_oakland
+San Francisco,CA,City of Oakland,municipality,443554,read,7,CA municipality,Sourcewell; BuyBoard National; HGACBuy; Choice Partners,gov_ca_oakland
 San Francisco,CA,City of Oakley,municipality,47158,not_looked,0,CA municipality,Sourcewell,gov_ca_oakley
 San Francisco,CA,City of Orinda,municipality,19573,not_looked,0,CA municipality,Sourcewell; HGACBuy,gov_ca_orinda
 San Francisco,CA,City of Pacifica,municipality,37056,not_looked,0,CA municipality,Sourcewell,gov_ca_pacifica
@@ -10337,7 +10337,7 @@ San Francisco,CA,Ross Valley Unified School District,school_district,1739,not_lo
 San Francisco,CA,San Bruno Park School District,school_district,1950,not_looked,0,CA school_district,Sourcewell,gov_ca_san-bruno-park-school-district
 San Francisco,CA,San Carlos School District,school_district,2770,not_looked,0,CA school_district,Sourcewell; E&I Cooperative Services,gov_ca_san-carlos-school-district
 San Francisco,CA,San Francisco Bay Area Rapid Transit District,special_district,,read,3,CA special_district,Sourcewell,gov_ca_san-francisco-bay-area-rapid-transit-district
-San Francisco,CA,San Francisco Unified School District,school_district,48736,read,2,CA school_district,Sourcewell; Education Technology Joint Powers Authority (Ed Tech JPA),gov_ca_san-francisco-usd
+San Francisco,CA,San Francisco Unified School District,school_district,48736,read,5,CA school_district,Sourcewell; Education Technology Joint Powers Authority (Ed Tech JPA),gov_ca_san-francisco-usd
 San Francisco,CA,San Leandro Unified School District,school_district,8741,not_looked,0,CA school_district,Sourcewell,gov_ca_san-leandro-usd
 San Francisco,CA,San Lorenzo Unified School District,school_district,8123,not_looked,0,CA school_district,Sourcewell; E&I Cooperative Services; Education Technology Joint Powers Authority (Ed Tech JPA),gov_ca_san-lorenzo-usd
 San Francisco,CA,San Mateo County Office of Education,school_district,77,not_looked,0,CA school_district,Sourcewell,gov_ca_san-mateo-county-office-of-education
@@ -10490,7 +10490,7 @@ Seattle,WA,City of Roy,municipality,803,not_looked,0,WA municipality,,gov_wa_roy
 Seattle,WA,City of Ruston,municipality,1048,not_looked,0,WA municipality,"Washington DES statewide contracts (Contract Usage Agreement, formerly MCUA); Sourcewell",gov_wa_ruston
 Seattle,WA,City of Sammamish,municipality,66474,not_looked,0,WA municipality,"Washington DES statewide contracts (Contract Usage Agreement, formerly MCUA); Sourcewell; BuyBoard National; KCDA (King County Directors' Association)",gov_wa_sammamish
 Seattle,WA,City of SeaTac,municipality,34024,not_looked,0,WA municipality,"Washington DES statewide contracts (Contract Usage Agreement, formerly MCUA); Sourcewell; HGACBuy; KCDA (King County Directors' Association)",gov_wa_seatac
-Seattle,WA,City of Seattle,municipality,780995,read,5,WA municipality,"Washington DES statewide contracts (Contract Usage Agreement, formerly MCUA); Sourcewell; BuyBoard National; HGACBuy; CPV Cooperative Purchasing Venture; KCDA (King County Directors' Association)",gov_wa_seattle
+Seattle,WA,City of Seattle,municipality,780995,read,18,WA municipality,"Washington DES statewide contracts (Contract Usage Agreement, formerly MCUA); Sourcewell; BuyBoard National; HGACBuy; CPV Cooperative Purchasing Venture; KCDA (King County Directors' Association)",gov_wa_seattle
 Seattle,WA,City of Shoreline,municipality,66251,not_looked,0,WA municipality,"Washington DES statewide contracts (Contract Usage Agreement, formerly MCUA); Sourcewell; HGACBuy; KCDA (King County Directors' Association)",gov_wa_shoreline
 Seattle,WA,City of Snohomish,municipality,10534,not_looked,0,WA municipality,"Washington DES statewide contracts (Contract Usage Agreement, formerly MCUA); Sourcewell; HGACBuy; KCDA (King County Directors' Association)",gov_wa_snohomish
 Seattle,WA,City of Snoqualmie,municipality,13748,not_looked,0,WA municipality,"Washington DES statewide contracts (Contract Usage Agreement, formerly MCUA); Sourcewell; HGACBuy; KCDA (King County Directors' Association)",gov_wa_snoqualmie
@@ -10531,7 +10531,7 @@ Seattle,WA,Pierce County,county,941170,not_looked,0,WA county,"Texas DIR contrac
 Seattle,WA,Puyallup School District,school_district,22905,not_looked,0,WA school_district,"Washington DES statewide contracts (Contract Usage Agreement, formerly MCUA); Sourcewell; BuyBoard National; Choice Partners; 1GPA; E&I Cooperative Services; KCDA (King County Directors' Association)",gov_wa_puyallup-school-district
 Seattle,WA,Renton School District #403,school_district,15081,not_looked,0,WA school_district,"Washington DES statewide contracts (Contract Usage Agreement, formerly MCUA); Sourcewell; BuyBoard National; HGACBuy; E&I Cooperative Services; KCDA (King County Directors' Association)",gov_wa_renton-school-district-403
 Seattle,WA,Riverview School District 407,school_district,3055,not_looked,0,WA school_district,"Washington DES statewide contracts (Contract Usage Agreement, formerly MCUA); Sourcewell; E&I Cooperative Services; KCDA (King County Directors' Association)",gov_wa_riverview-school-district-407
-Seattle,WA,Seattle Public Schools,school_district,50770,read,1,WA school_district,"Washington DES statewide contracts (Contract Usage Agreement, formerly MCUA); Sourcewell; BuyBoard National; HGACBuy; Choice Partners; 1GPA; E&I Cooperative Services; KCDA (King County Directors' Association)",gov_wa_seattle-public-schools
+Seattle,WA,Seattle Public Schools,school_district,50770,read,4,WA school_district,"Washington DES statewide contracts (Contract Usage Agreement, formerly MCUA); Sourcewell; BuyBoard National; HGACBuy; Choice Partners; 1GPA; E&I Cooperative Services; KCDA (King County Directors' Association)",gov_wa_seattle-public-schools
 Seattle,WA,Shoreline School District,school_district,9612,not_looked,0,WA school_district,"Washington DES statewide contracts (Contract Usage Agreement, formerly MCUA); Sourcewell; BuyBoard National; Choice Partners; KCDA (King County Directors' Association)",gov_wa_shoreline-school-district
 Seattle,WA,Skykomish School District,school_district,47,not_looked,0,WA school_district,"Washington DES statewide contracts (Contract Usage Agreement, formerly MCUA); Sourcewell; KCDA (King County Directors' Association)",gov_wa_skykomish-school-district
 Seattle,WA,Snohomish County,county,864113,not_looked,0,WA county,"Texas DIR contracts; Washington DES statewide contracts (Contract Usage Agreement, formerly MCUA); Sourcewell; KCDA (King County Directors' Association)",gov_wa_snohomish-county
@@ -11386,7 +11386,7 @@ Virginia Beach–Norfolk,VA,Chesapeake Public Schools,school_district,40576,not_
 Virginia Beach–Norfolk,VA,City of Chesapeake,municipality,254997,read,2,VA municipality,Texas DIR contracts; Sourcewell; BuyBoard National; HGACBuy; Choice Partners; CPV Cooperative Purchasing Venture,gov_va_chesapeake
 Virginia Beach–Norfolk,VA,City of Hampton,municipality,137596,not_looked,0,VA municipality,Texas DIR contracts; Sourcewell; BuyBoard National; HGACBuy; 1GPA; E&I Cooperative Services,gov_va_hampton
 Virginia Beach–Norfolk,VA,City of Newport News,municipality,183056,not_looked,0,VA municipality,Sourcewell; BuyBoard National; HGACBuy; 1GPA; TXShare; E&I Cooperative Services,gov_va_newport-news
-Virginia Beach–Norfolk,VA,City of Norfolk,municipality,231105,read,5,VA municipality,Sourcewell; HGACBuy,gov_va_norfolk
+Virginia Beach–Norfolk,VA,City of Norfolk,municipality,231105,read,7,VA municipality,Sourcewell; HGACBuy,gov_va_norfolk
 Virginia Beach–Norfolk,VA,City of Poquoson,municipality,12854,not_looked,0,VA municipality,Sourcewell,gov_va_poquoson
 Virginia Beach–Norfolk,VA,City of Portsmouth,municipality,96482,not_looked,0,VA municipality,Sourcewell; BuyBoard National; HGACBuy,gov_va_portsmouth
 Virginia Beach–Norfolk,VA,City of Suffolk,municipality,103105,not_looked,0,VA municipality,Sourcewell; BuyBoard National; HGACBuy; Choice Partners,gov_va_suffolk
@@ -11501,10 +11501,10 @@ Waco,TX,Westphalia Independent School District,school_district,156,not_looked,0,
 "Washington, DC",MD,City of Seat Pleasant,municipality,4518,not_looked,0,MD municipality,Sourcewell,gov_md_seat-pleasant
 "Washington, DC",MD,City of Takoma Park,municipality,17856,not_looked,0,MD municipality,Sourcewell; BuyBoard National; HGACBuy; COG Cooperative Purchasing Program,gov_md_takoma-park
 "Washington, DC",MD,Frederick County,county,299317,not_looked,0,MD county,Sourcewell; BuyBoard National; HGACBuy; COG Cooperative Purchasing Program,gov_md_frederick-county
-"Washington, DC",MD,Frederick County Public Schools,school_district,47681,not_looked,0,MD school_district,Sourcewell; BuyBoard National; Choice Partners; E&I Cooperative Services; COG Cooperative Purchasing Program; Maryland Education Enterprise Consortium (MEEC),gov_md_frederick-county-public-schools
+"Washington, DC",MD,Frederick County Public Schools,school_district,47681,read,12,MD school_district,Sourcewell; BuyBoard National; Choice Partners; E&I Cooperative Services; COG Cooperative Purchasing Program; Maryland Education Enterprise Consortium (MEEC),gov_md_frederick-county-public-schools
 "Washington, DC",MD,Montgomery County,county,1082273,not_found,0,MD county,Sourcewell; HGACBuy; COG Cooperative Purchasing Program,gov_md_montgomery-county
 "Washington, DC",MD,Montgomery County Public Schools,school_district,160223,not_looked,0,MD school_district,Sourcewell; BuyBoard National; E&I Cooperative Services; COG Cooperative Purchasing Program; Maryland Education Enterprise Consortium (MEEC),gov_md_montgomery-county-public-schools
-"Washington, DC",MD,Prince George's County Government,county,,read,2,MD county,,gov_md_prince-george-s-county-government
+"Washington, DC",MD,Prince George's County Government,county,,read,7,MD county,,gov_md_prince-george-s-county-government
 "Washington, DC",MD,Prince Georges County Public Schools,school_district,131310,not_looked,0,MD school_district,Sourcewell; BuyBoard National; Choice Partners; 1GPA; E&I Cooperative Services; COG Cooperative Purchasing Program; Maryland Education Enterprise Consortium (MEEC),gov_md_prince-george-s-county-board-of-education
 "Washington, DC",MD,The Town of New Market,municipality,1609,not_looked,0,MD municipality,HGACBuy,gov_md_new-market
 "Washington, DC",MD,Town of Barnesville,municipality,145,not_looked,0,MD municipality,,gov_md_barnesville
@@ -11564,7 +11564,7 @@ Waco,TX,Westphalia Independent School District,school_district,156,not_looked,0,
 "Washington, DC",VA,Clarke County,county,15598,not_looked,0,VA county,Sourcewell; HGACBuy,gov_va_clarke-county
 "Washington, DC",VA,Clarke County School District,school_district,1921,not_looked,0,VA school_district,Sourcewell,gov_va_clarke-county-school-district
 "Washington, DC",VA,Culpeper County,county,56125,not_looked,0,VA county,Sourcewell; HGACBuy,gov_va_culpeper-county
-"Washington, DC",VA,Fairfax County,county,1160925,read,4,VA county,Sourcewell; HGACBuy; COG Cooperative Purchasing Program,gov_va_fairfax-county
+"Washington, DC",VA,Fairfax County,county,1160925,read,6,VA county,Sourcewell; HGACBuy; COG Cooperative Purchasing Program,gov_va_fairfax-county
 "Washington, DC",VA,Fairfax County Public Schools,school_district,180714,read,4,VA school_district,Sourcewell; BuyBoard National; HGACBuy; Choice Partners; 1GPA; E&I Cooperative Services,gov_va_fairfax-county-public-schools
 "Washington, DC",VA,Falls Church City Public Schools,school_district,2610,not_looked,0,VA school_district,Sourcewell; Choice Partners,gov_va_falls-church-city-public-schools
 "Washington, DC",VA,Fauquier County,county,75865,not_looked,0,VA county,Sourcewell; HGACBuy; CPV Cooperative Purchasing Venture,gov_va_fauquier-county

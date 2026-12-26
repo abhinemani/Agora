@@ -241,6 +241,19 @@
      "read": "checked"
     },
     {
+     "id": "route:sbc-r-works",
+     "topic": "special",
+     "text": "The county can start emergency construction without bids.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The chief executive tells the Board of Supervisors, which makes the finding.",
+     "quote": "an unexpected occurrence that poses a clear and imminent danger, requiring immediate action to prevent or mitigate the loss or impairment of life, health, property, or essential public services.",
+     "cite": "Standard Practice 11-04 SP4, Definitions",
+     "url": "https://wp.sbcounty.gov/purchasing/wp-content/uploads/sites/3/2017/04/11-04SP4-Remediated_01142026.pdf",
+     "read": "checked"
+    },
+    {
      "id": "policy:sbc-compete",
      "topic": "amount",
      "text": "From $1,000, the county uses a competitive process. At $5,000 or more, the department gives the purchasing agent proof of it.",
@@ -316,6 +329,13 @@
      "url": "https://wp.sbcounty.gov/purchasing/wp-content/uploads/sites/3/2017/04/11-04-Remediated_01142026.pdf",
      "dated": "June 28, 2022",
      "saved_as": "research/documents/riverside-san-bernardino/san-bernardino-county-policy-manual-no-11-04-procurement-of-goods-supplies-equipment-and-ser.pdf",
+     "read": "checked"
+    },
+    {
+     "label": "San Bernardino County Standard Practice 11-04 SP4",
+     "url": "https://wp.sbcounty.gov/purchasing/wp-content/uploads/sites/3/2017/04/11-04SP4-Remediated_01142026.pdf",
+     "dated": "February 14, 2017",
+     "saved_as": "research/documents/riverside-san-bernardino/san-bernardino-county-standard-practice-11-04-sp4.pdf",
      "read": "checked"
     }
    ],
@@ -438,6 +458,175 @@
      "read": "checked"
     },
     {
+     "id": "route:rvs-r-sole",
+     "topic": "special",
+     "text": "Riverside can buy from a sole source without competition.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The purchasing manager agrees.",
+     "quote": "When the Procurement can only be obtained from a sole source and the Manager is satisfied that the best price, terms and conditions have been negotiated;",
+     "cite": "Resolution 24101 § 602(c)",
+     "url": "https://www.RiversideCa.gov/finance/investor/pdf/otherreports/Purchasing%20Resolution%2024101%20Searchable%20(1).pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:rvs-r-emergency",
+     "topic": "special",
+     "text": "Riverside can buy without competition in an emergency.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The purchasing manager authorizes it. After hours, the department head decides.",
+     "quote": "A breakdown in machinery, facilities or essential services which requires the immediate Procurement of Goods, Services or Construction to protect the public health, welfare, safety, property, or personal/confidential information;",
+     "cite": "Resolution 24101 § 301(c)",
+     "url": "https://www.RiversideCa.gov/finance/investor/pdf/otherreports/Purchasing%20Resolution%2024101%20Searchable%20(1).pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:rvs-r-software",
+     "topic": "exempt",
+     "text": "Riverside can renew software maintenance and licenses without competition.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Competitive Procurement shall not be required for Information Technology software maintenance and license renewals; training; advertising; or professional recruitment services",
+     "cite": "Resolution 24101 § 403",
+     "url": "https://www.RiversideCa.gov/finance/investor/pdf/otherreports/Purchasing%20Resolution%2024101%20Searchable%20(1).pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:rvs-r-training",
+     "topic": "exempt",
+     "text": "Riverside can buy training, advertising and professional recruiting without competition.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Competitive Procurement shall not be required for Information Technology software maintenance and license renewals; training; advertising; or professional recruitment services",
+     "cite": "Resolution 24101 § 403",
+     "url": "https://www.RiversideCa.gov/finance/investor/pdf/otherreports/Purchasing%20Resolution%2024101%20Searchable%20(1).pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:rvs-r-parts",
+     "topic": "exempt",
+     "text": "Riverside can buy replacement parts for its vehicles and aircraft without competition.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "When the Procurement consists of replacement parts for the City’s vehicles and aviation units, and other motorized Fleet related equipment;",
+     "cite": "Resolution 24101 § 602(e)",
+     "url": "https://www.RiversideCa.gov/finance/investor/pdf/otherreports/Purchasing%20Resolution%2024101%20Searchable%20(1).pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:rvs-r-public",
+     "topic": "contract",
+     "text": "Riverside can buy from federal, state and other public contracts without its own competition.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "When Cooperative Purchasing is available and undertaken or when Goods can be obtained through Federal, State and/or other public entity pricing contracts or price agreements;",
+     "cite": "Resolution 24101 § 602(f)",
+     "url": "https://www.RiversideCa.gov/finance/investor/pdf/otherreports/Purchasing%20Resolution%2024101%20Searchable%20(1).pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:rvs-r-governments",
+     "topic": "contract",
+     "text": "Riverside can buy from another public body without competition.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Where payment for Goods is to be made to a Federal, State, and/or other public entity;",
+     "cite": "Resolution 24101 § 602(g)",
+     "url": "https://www.RiversideCa.gov/finance/investor/pdf/otherreports/Purchasing%20Resolution%2024101%20Searchable%20(1).pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:rvs-r-library",
+     "topic": "exempt",
+     "text": "The library can buy books, journals and maps with quotes or by negotiation at any amount.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The purchasing manager agrees that it saves the city money.",
+     "quote": "regardless of their estimated Procurement expenditure",
+     "cite": "Resolution 24101 § 405",
+     "url": "https://www.RiversideCa.gov/finance/investor/pdf/otherreports/Purchasing%20Resolution%2024101%20Searchable%20(1).pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:rvs-r-art",
+     "topic": "exempt",
+     "text": "Riverside can buy public art and museum artifacts without competition.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "When the Procurement is for public art or Museum artifacts;",
+     "cite": "Resolution 24101 § 602(n)",
+     "url": "https://www.RiversideCa.gov/finance/investor/pdf/otherreports/Purchasing%20Resolution%2024101%20Searchable%20(1).pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:rvs-r-lawyers",
+     "topic": "exempt",
+     "text": "Riverside can hire outside lawyers without competition.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "When the Procurement is for the retention of outside legal counsel and services;",
+     "cite": "Resolution 24101 § 702(p)",
+     "url": "https://www.RiversideCa.gov/finance/investor/pdf/otherreports/Purchasing%20Resolution%2024101%20Searchable%20(1).pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:rvs-r-litigation",
+     "topic": "exempt",
+     "text": "Riverside can hire expert witnesses, mediators and court reporters without competition.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "including but not limited to expert witnesses, arbitrators, mediators, court transcripts, court reporters, process servers, private investigators, court filing and messenger services, and other legal support services;",
+     "cite": "Resolution 24101 § 702(q)",
+     "url": "https://www.RiversideCa.gov/finance/investor/pdf/otherreports/Purchasing%20Resolution%2024101%20Searchable%20(1).pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:rvs-r-instructors",
+     "topic": "exempt",
+     "text": "Riverside can hire instructors and performers without competition.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The purchasing manager approves.",
+     "quote": "special instructors/performers, including but not limited to classes offered by the Library, Museum, or Park, Recreation, and Community Services departments.",
+     "cite": "Resolution 24101 § 702(s)",
+     "url": "https://www.RiversideCa.gov/finance/investor/pdf/otherreports/Purchasing%20Resolution%2024101%20Searchable%20(1).pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:rvs-r-professional",
+     "topic": "special",
+     "text": "The city manager can waive competition for professional services under $50,000.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The city manager approves in writing.",
+     "quote": "When the Competitive Procurement of less than $50,000 for Professional Services is waived with the written approval of the City Manager;",
+     "cite": "Resolution 24101 § 702(v)",
+     "url": "https://www.RiversideCa.gov/finance/investor/pdf/otherreports/Purchasing%20Resolution%2024101%20Searchable%20(1).pdf",
+     "read": "checked"
+    },
+    {
      "id": "policy:rvs-three",
      "topic": "amount",
      "text": "From $10,000 to $50,000, Riverside takes informal bids from at least three vendors if possible.",
@@ -461,6 +650,19 @@
      "quote": "is estimated to be more than Fifty Thousand Dollars ($50,000.00).",
      "cite": null,
      "url": "https://www.RiversideCa.gov/finance/investor/pdf/otherreports/Purchasing%20Resolution%2024101%20Searchable%20(1).pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:rvs-r-waiver",
+     "topic": "special",
+     "text": "The city council can waive formal bids when that is best for the city.",
+     "from": 50000,
+     "above": true,
+     "quotes": null,
+     "approver": "The city council decides.",
+     "quote": "the City Council may waive the formal competitive bidding procedures when, in its opinion, it is in the best interest of the City to do so.",
+     "cite": "Administrative Manual 07.016",
+     "url": "https://RiversideCA.gov/sites/default/files/Internal_Audit/admin-manual/2023/07.016.00.pdf",
      "read": "checked"
     },
     {
@@ -535,6 +737,13 @@
      "url": "https://www.RiversideCa.gov/finance/investor/pdf/otherreports/Purchasing%20Resolution%2024101%20Searchable%20(1).pdf",
      "dated": "March 19, 2024",
      "saved_as": "research/documents/riverside-san-bernardino/city-of-riverside-resolution-no-24101-purchasing-resolution-rules-and-regulations.pdf",
+     "read": "checked"
+    },
+    {
+     "label": "City of Riverside Administrative Manual 07.016, Waiver of Formal Competitive Bids",
+     "url": "https://RiversideCA.gov/sites/default/files/Internal_Audit/admin-manual/2023/07.016.00.pdf",
+     "dated": "December 2022",
+     "saved_as": "research/documents/riverside-san-bernardino/city-of-riverside-administrative-manual-07-016.pdf",
      "read": "checked"
     }
    ],

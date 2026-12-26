@@ -434,6 +434,84 @@
    ],
    "local_rules": [
     {
+     "id": "policy:nps-coop",
+     "topic": "contract",
+     "text": "The district can use Louisiana state contracts, other Louisiana local governments' contracts, and school buying groups whose price beats the state contract.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "The School Board may purchase materials, equipment, or supplies directly from or through a qualified group purchasing organization",
+     "cite": null,
+     "url": "https://nolapublicschools.com/CAPS/Policies/DJE_-_Purchasing_(Amended_11_17_22).htm",
+     "read": "checked"
+    },
+    {
+     "id": "policy:nps-federal",
+     "topic": "amount",
+     "text": "With federal money, the district follows whichever is strictest: the federal, state or local steps.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "All procurements using federal funds, in whole or in part, shall employ the most restrictive of the procurement procedures",
+     "cite": null,
+     "url": "https://nolapublicschools.com/CAPS/Policies/DJE_-_Purchasing_(Amended_11_17_22).htm",
+     "read": "checked"
+    },
+    {
+     "id": "route:nps-r-state",
+     "topic": "contract",
+     "text": "The district can buy from a Louisiana state contract without its own bids.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The superintendent or a designee approves.",
+     "quote": "If equipment, materials or supplies are available from a State of Louisiana Contract, the Superintendent and/or his/her designee may approve the purchase without using one of the purchasing procedures outlined in statutory provisions, if advantageous to the School Board.",
+     "cite": "Policy DJE, Use of State Contract",
+     "url": "https://nolapublicschools.com/CAPS/Policies/DJE_-_Purchasing_(Amended_11_17_22).htm",
+     "read": "checked"
+    },
+    {
+     "id": "route:nps-r-piggyback",
+     "topic": "contract",
+     "text": "The district can buy materials and supplies on another Louisiana local government’s contract.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "The School Board may also piggyback, or purchase materials and supplies on valid contracts of other political subdivisions",
+     "cite": "Policy DJE, Piggyback Purchasing",
+     "url": "https://nolapublicschools.com/CAPS/Policies/DJE_-_Purchasing_(Amended_11_17_22).htm",
+     "read": "checked"
+    },
+    {
+     "id": "route:nps-r-coop",
+     "topic": "contract",
+     "text": "The district can buy through a qualified group purchasing organization with no further bid.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "The School Board may purchase materials, equipment, or supplies directly from or through a qualified group purchasing organization",
+     "cite": "Policy DJE, Qualified Group Purchasing Organizations",
+     "url": "https://nolapublicschools.com/CAPS/Policies/DJE_-_Purchasing_(Amended_11_17_22).htm",
+     "read": "checked"
+    },
+    {
+     "id": "route:nps-r-sole",
+     "topic": "special",
+     "text": "The district can buy supplies, services or major repairs without competition when there is one source.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The superintendent or a designated employee decides, in writing.",
+     "quote": "The School Board may award a contract for the purchase of supplies, services, or major repairs without competition when the Superintendent or designated employee has determined, in writing, that there is only one source",
+     "cite": "Policy DJE, Sole Source Purchasing",
+     "url": "https://nolapublicschools.com/CAPS/Policies/DJE_-_Purchasing_(Amended_11_17_22).htm",
+     "read": "checked"
+    },
+    {
      "id": "policy:nps-quotes",
      "topic": "amount",
      "text": "From $10,000 to $30,000, materials and supplies need at least three documented quotes.",
@@ -481,6 +559,13 @@
    },
    "documents": [
     {
+     "label": "Orleans Parish School Board Policy DJE, Purchasing",
+     "url": "https://nolapublicschools.com/CAPS/Policies/DJE_-_Purchasing_(Amended_11_17_22).htm",
+     "dated": "November 17, 2022",
+     "saved_as": "research/documents/new-orleans/orleans-parish-school-board-nola-public-schools-dje-purchasing-amended.html",
+     "read": "checked"
+    },
+    {
      "label": "Orleans Parish School Board Policy DJED, Bids and Quotations",
      "url": "https://www.nolapublicschools.com/CAPS/Policies/DJED_-_Bids_and_Quotations_(Amended_12_17_20).htm",
      "dated": "December 17, 2020",
@@ -493,8 +578,7 @@
     "Staff report bids to the School Board with a recommendation, unless the Board lets staff award."
    ],
    "missing": [
-    "What a purchase under $10,000 needs.",
-    "Whether the current policy allows co-ops. The 2017 text allowed other governments' contracts, and the 2020 text doesn't mention them."
+    "What a purchase under $10,000 needs."
    ],
    "law": {
     "as": "LA school_district",

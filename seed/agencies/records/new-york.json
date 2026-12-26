@@ -925,6 +925,45 @@
      "read": "checked"
     },
     {
+     "id": "route:mtny-r-emergency",
+     "topic": "special",
+     "text": "The MTA can buy at once in an emergency or for a critical need.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "An authorized officer can act before the board does.",
+     "quote": "The existence of an emergency involving danger to life, safety or property, or a critical need or unforeseen circumstance which requires immediate action and cannot await competitive bidding",
+     "cite": "General Contract Guidelines, art. III.B.1",
+     "url": "https://www.mta.info/document/50901",
+     "read": "checked"
+    },
+    {
+     "id": "route:mtny-r-small-business",
+     "topic": "exempt",
+     "text": "The MTA can buy goods up to $1.5 million from these certified firms without a formal competition.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "where the proposed award is to a SBC, MWBE or SDVOB.",
+     "cite": "General Contract Guidelines, art. VII.B",
+     "url": "https://www.mta.info/document/50901",
+     "read": "checked"
+    },
+    {
+     "id": "route:mtny-r-recycled",
+     "topic": "exempt",
+     "text": "The MTA can buy recycled or remanufactured goods up to $1.5 million without a formal competition.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "involves goods or technology that are recycled or remanufactured.",
+     "cite": "General Contract Guidelines, art. III.D",
+     "url": "https://www.mta.info/document/50901",
+     "read": "checked"
+    },
+    {
      "id": "policy:mtny-formal",
      "topic": "amount",
      "text": "Over $1 million, the MTA takes competitive bids, advertised for at least 15 business days.",
@@ -934,6 +973,32 @@
      "approver": null,
      "quote": "estimated to involve the expenditure in excess of $1 million",
      "cite": null,
+     "url": "https://www.mta.info/document/50901",
+     "read": "checked"
+    },
+    {
+     "id": "route:mtny-r-sole",
+     "topic": "special",
+     "text": "The MTA can buy over $1 million without bids when one responsible source has the item.",
+     "from": 1000000,
+     "above": true,
+     "quotes": null,
+     "approver": "Over $1 million, two thirds of the MTA board votes for it.",
+     "quote": "The item to be purchased is available only from a single responsible source",
+     "cite": "General Contract Guidelines, art. III.B.2",
+     "url": "https://www.mta.info/document/50901",
+     "read": "checked"
+    },
+    {
+     "id": "route:mtny-r-test",
+     "topic": "special",
+     "text": "The MTA can buy a product over $1 million to test it without bids.",
+     "from": 1000000,
+     "above": true,
+     "quotes": null,
+     "approver": "Over $1 million, two thirds of the MTA board votes for it.",
+     "quote": "experiment with or test it",
+     "cite": "General Contract Guidelines, art. III.B.4",
      "url": "https://www.mta.info/document/50901",
      "read": "checked"
     }

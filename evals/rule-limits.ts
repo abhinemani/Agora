@@ -387,6 +387,43 @@ export const RULE_LIMIT_CASES: Case[] = [
     ],
   },
   {
+    id: "buy.guard.read-in-full",
+    task: "rules_read",
+    title: "Agencies whose documents were read in full answer from the current amounts, and an exception opens only for what it names",
+    canned: {},
+    run: async () => {
+      const steps = (state: string, name: string) => (heldPolicy({ state, name })?.rules ?? []).filter((r) => r.kind !== "approval" && r.from !== null && r.kind !== "federal").map((r) => `${r.above ? ">" : ""}${r.from}:${r.quotes ?? r.kind}`).join(" ");
+      const at = (name: string, st: string, item: string, total: number, id: string, entity: EntityType = "municipality") => fitOf(gov(name, st, entity), item, total, id)?.fit ?? "none";
+      const council = (state: string, name: string) => String((heldPolicy({ state, name })?.rules ?? []).find((r) => r.kind === "approval" && r.elected)?.from ?? "none");
+      return {
+        tampa: `${steps("FL", "City of Tampa")} council ${council("FL", "City of Tampa")}`,
+        philadelphia: steps("PA", "City of Philadelphia"),
+        norfolk: steps("VA", "City of Norfolk"),
+        henrico: steps("VA", "Henrico County"),
+        georges: steps("MD", "Prince George's County"),
+        schools: steps("CA", "San Francisco Unified School District"),
+        mts: steps("CA", "San Diego Metropolitan Transit System"),
+        frederick: steps("MD", "Frederick County Public Schools"),
+        frederickCounty: String(heldPolicy({ state: "MD", name: "Frederick County" })?.agency ?? "none"),
+        braunfels: council("TX", "City of New Braunfels"),
+        books: ["textbooks", "office chairs"].map((i) => at("Frederick County Public Schools", "MD", i, 90_000, "fck-r-books", "school_district")).join(),
+        ads: [at("City of Portland", "OR", "advertising", 90_000, "pdx-r-ads"), at("City of Portland", "OR", "office chairs", 90_000, "pdx-r-ads"), at("City of Portland", "ME", "advertising", 90_000, "pdx-r-ads")].join(),
+        sole: [40_000, 60_000].map((n) => `${at("Frederick County Public Schools", "MD", "science kits", n, "fck-r-sole-small", "school_district")}-${at("Frederick County Public Schools", "MD", "science kits", n, "fck-r-sole-large", "school_district")}`).join(),
+      };
+    },
+    expect: [
+      is<S>("Tampa: bids from $25,000, and the council from $200,000", (v) => v.tampa === "0:1 2000:quotes 25000:formal council 200000"),
+      is<S>("Philadelphia's $75,000, not the $34,000 on its older pages", (v) => v.philadelphia === ">500:quotes 75000:formal"),
+      is<S>("Norfolk, Henrico and Prince George's: the steps each one prints", (v) => v.norfolk === "0:1 10000:3 50000:quotes 200000:formal" && v.henrico === "0:1 >10000:4 >200000:formal" && v.georges === "0:discretion >10000:quotes >100000:formal"),
+      is<S>("the San Francisco schools and San Diego's transit system", (v) => v.schools === "0:1 25000:3 119100:formal" && v.mts === "0:1 >5000:3 >150000:formal"),
+      is<S>("the Frederick schools have their own rules, and Frederick County none", (v) => v.frederick === "0:discretion >25000:2 >50000:quotes >100000:formal" && v.frederickCounty === "none"),
+      is<S>("New Braunfels' council above $100,000", (v) => v.braunfels === "100000"),
+      is<S>("textbooks without bids, and never chairs", (v) => /^(if|open),none$/.test(v.books!)),
+      is<S>("advertising in Portland, Oregon, never chairs and never Maine", (v) => /^(if|open),none,none$/.test(v.ads!)),
+      is<S>("one supplier: the manager under $50,000, three officers over it", (v) => /^(if|open|ask)-closed,closed-(if|open|ask)$/.test(v.sole!)),
+    ],
+  },
+  {
     id: "documents.guard.index",
     task: "rules_read",
     title: "Every document and research file held is described, and in the one list by state and agency",

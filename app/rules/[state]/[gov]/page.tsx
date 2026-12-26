@@ -67,6 +67,11 @@ export default async function GovPage({ params, searchParams }: Props) {
         </p>
       )}
       <Ladder rules={rulesFor({ agency_settings: [] }, { name: g.agency, state: g.state })} sum={total} coop={false} grant={false} />
+      <p className="text-ui-xs">
+        <Link href={`/rules/how?${new URLSearchParams({ who: `${state.toLowerCase()}.${gov}`, ...(item ? { item } : {}), ...(total !== null ? { cost: String(total) } : {}) })}`} className={link}>
+          See how these add up with federal and state rules
+        </Link>
+      </p>
       <section className="space-y-3">
         <details className="border border-base-light bg-white px-4 sm:px-5">
           <summary className="flex min-h-[52px] cursor-pointer items-center text-body-sm font-bold text-ink">The documents Agora read ({sources.length})</summary>

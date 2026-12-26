@@ -5,7 +5,7 @@ import { SITE } from "@/lib/site";
 import { allStateRules } from "@/lib/state-rules";
 
 /** The public pages worth finding in a search engine. Contracts, requests and anything behind an account are left out. */
-const PAGES = ["", "/guide", "/rules", "/examples", "/data", "/browse", "/contracts", "/programs", "/dive", "/ask", "/quote-check", "/spend-check", "/brief", "/marketplaces", "/storefronts"];
+const PAGES = ["", "/guide", "/rules", "/rules/how", "/examples", "/data", "/browse", "/contracts", "/programs", "/dive", "/ask", "/quote-check", "/spend-check", "/brief", "/marketplaces", "/storefronts"];
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const rules = [...allStateRules().map((r) => `/rules/${r.code.toLowerCase()}`), ...LOCAL_POLICIES.filter((p) => routesOf(p.state, p.agency).length).map((p) => `/rules/${p.state.toLowerCase()}/${govSlug(p.agency)}`)];

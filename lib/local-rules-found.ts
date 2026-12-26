@@ -19,6 +19,8 @@ const GREGG = read("Gregg County Purchasing Policies and Procedures Manual", "ht
 const GREGG_WEB = read("Gregg County, How to do business", "https://greggcounty.texas.gov/departments/purchasing/how-to-do-business", null);
 const TAYLOR = read("Taylor County Policy and Procedures Manual", "https://www.taylorcounty.texas.gov/DocumentCenter/View/1604", "December 1, 2026");
 const NUECES = read("Nueces County Purchasing Policy and Procedures Manual", "https://nuecesco.com/home/showpublisheddocument/22459/636966439092930000", "February 7, 2018");
+const EL_PASO_COUNTY = read("El Paso County Vendor Guide", "https://www.epcounty.com/DocumentCenter/View/1290", null);
+const COLUMBUS = read("City of Columbus Supplier Development Program Manual", "https://www.columbus.gov/files/sharedassets/city/v/1/diversity-and-inclusion/2026-odi-supplier-development-program-manual-march-2026.pdf", "March 2026");
 const LEWISVILLE = read("City of Lewisville, How to do business", "https://www.cityoflewisville.com/city-hall/city-departments/purchasing/how-to-do-business", null);
 const MILWAUKEE_COUNTY = read("Milwaukee County Administrative Manual, procedure 15.01", "https://county.milwaukee.gov/files/county/administrative-services/AMOP/Chapter-15--CBDP/15.01---Contracting-Administration-Process.pdf", "July 21, 2026");
 const WMATA = read("WMATA Procurement and Materials Best Practices Manual, revision 10", "https://www.wmata.com/content/dam/wmata-com/migrated-assets/business/procurement/upload/best-practices-manual.pdf", "May 28, 2026");
@@ -215,5 +217,25 @@ export const FOUND_POLICIES: LocalPolicy[] = [
     ],
     missing: ["What the district asks for up to $25,000, and who approves at each amount."],
     notes: ["The figure is the state's own bid limit for school districts, which changes each January."],
+  },
+  {
+    agency: "El Paso County", state: "TX", entity: "county", metro: "El Paso", read_on: "2026-12-26", main: EL_PASO_COUNTY,
+    rules: [
+      { id: "epc-quotes", kind: "quotes", from: 0, above: false, quotes: null, text: "Up to $100,000, the county's buyers take quotes. The guide sets no number.", quote: "QUOTATIONS (Informal Bids; <$100,000)", source: EL_PASO_COUNTY },
+      { id: "epc-formal", kind: "formal", from: 100_000, above: true, text: "Over $100,000, the county takes sealed bids or proposals.", quote: "FORMAL SOLICITATIONS (Bids, Proposals, Qualifications; >$100,000)", source: EL_PASO_COUNTY },
+      { id: "epc-agent", kind: "approval", from: 0, above: false, who: "Purchasing agent", text: "The purchasing agent approves every purchase.", quote: "all purchases must be approved and coordinated through the Purchasing Agent", source: EL_PASO_COUNTY },
+      { id: "epc-court", kind: "approval", from: 100_000, above: true, who: "Commissioners Court", elected: true, text: "The Commissioners Court also approves purchases over $100,000.", quote: "any purchases greater than $100,000 require additional approval from the County Commissioners Court", source: EL_PASO_COUNTY },
+    ],
+    missing: ["How many quotes the county asks for, and whether very small purchases need any.", "The county's rule on co-ops, and its purchasing policy manual."],
+    notes: ["This is the county's guide for vendors, with no date on it."],
+  },
+  {
+    agency: "City of Columbus", state: "OH", entity: "municipality", metro: "Columbus", read_on: "2026-12-26", main: COLUMBUS,
+    rules: [
+      { id: "cbus-three", kind: "quotes", from: 0, above: false, quotes: 3, text: "Up to $50,000, the city asks at least three bidders, and one of them must be certified as a small regional business.", quote: "In the informal solicitation process, the contracting department is required to solicit participation from no less than three (3) bidders, including at least one SRBE-certified firm.", source: COLUMBUS },
+      { id: "cbus-formal", kind: "formal", from: 50_000, above: true, text: "Over $50,000, goods and services go to a formal sealed bid or proposal.", quote: "A competitive bid, price quotation, or proposal for goods or services valued at $50,000 or less that does not require a formal sealed bid or proposal", source: COLUMBUS },
+    ],
+    missing: ["Chapter 329 of the city code, which holds the full rules. It is on a site closed to automated readers.", "What the smallest purchases need, who approves, and the rule on co-ops."],
+    notes: ["These lines come from the city's manual for its small business program, which describes how the city buys. The code itself hasn't been read.", "City Council must approve spending over $100,000 on one of the city's own term contracts, by section 329.19(g) of the code, as cited in the City Bulletin of December 12, 2026."],
   },
 ];

@@ -160,6 +160,8 @@ export const RULE_LIMIT_CASES: Case[] = [
         gregg: at("Gregg County", "TX", "county"),
         milwaukee: at("Milwaukee County", "WI", "county"),
         wmata: at("Washington Metropolitan Area Transit Authority", "DC", "special_district"),
+        elPasoCounty: at("El Paso County", "TX", "county"),
+        columbus: at("City of Columbus", "OH"),
         namesake: String(heldPolicy({ name: "City of Midland", state: "MI" })?.agency),
         both: LOCAL_GAPS.filter((g) => heldPolicy({ state: g.state, name: g.agency })).map((g) => g.agency).join(),
         lost: FOUND_POLICIES.filter((p) => heldPolicy({ state: p.state, name: p.agency }) !== p).map((p) => p.agency).join(),
@@ -170,6 +172,7 @@ export const RULE_LIMIT_CASES: Case[] = [
       is<S>("El Paso and Gregg County start bids below the state's $100,000", (v) => /From \$50,000, up to \$100,000: A formal bid \(local/.test(v.elPaso!) && /Over \$50,000, up to \$100,000: A formal bid \(local/.test(v.gregg!)),
       is<S>("Milwaukee County's bids start at $25,000", (v) => /From \$25,000, up to \$50,000: A formal bid \(local/.test(v.milwaukee!)),
       is<S>("no D.C. purchasing law over an authority three governments made by compact", (v) => /Over \$350,000/.test(v.wmata!) && !/state/.test(v.wmata!)),
+      is<S>("El Paso County takes quotes to $100,000, then a bid and a vote; Columbus asks three bidders to $50,000", (v) => /^Up to \$100,000: Quotes \(local/.test(v.elPasoCounty!) && /Over \$100,000: A formal bid \(state\+local, Commissioners Court/.test(v.elPasoCounty!) && /^Up to \$50,000: Three quotes \(local/.test(v.columbus!) && /Over \$50,000.*A formal bid/.test(v.columbus!)),
       is<S>("no namesake, no second record, and nobody both read and listed as a gap", (v) => v.namesake === "undefined" && v.both === "" && v.lost === ""),
     ],
   },
@@ -301,21 +304,21 @@ export const RULE_LIMIT_CASES: Case[] = [
     canned: {},
     run: async () => {
       const dallas = agencyRecord({ id: "gov_tx_dallas", name: "City of Dallas", state: "TX", entity: "municipality" });
-      const elPaso = agencyRecord({ id: "gov_tx_el-paso-county", name: "El Paso County", state: "TX", entity: "county" });
-      const all = JSON.stringify([dallas, elPaso]);
+      const webb = agencyRecord({ id: "gov_tx_webb-county", name: "Webb County", state: "TX", entity: "county" });
+      const all = JSON.stringify([dallas, webb]);
       return {
         layers: [dallas.local_rules.length, dallas.state_rules.length, dallas.federal_rules.length].map((n) => n > 0).join(),
         limits: dallas.limits!.map((l) => `${l.amount}: ${l.needs}`).join("; "),
         same: String(dallas.limits!.map((l) => l.from).join() === ladder("tx.city-of-dallas").rungs.map((r) => r.from).join()),
         unquoted: dallas.local_rules.filter((r) => r.read !== "excerpt" && !r.quote).map((r) => r.id).join(),
-        elPaso: `${elPaso.local.status} ${elPaso.local_rules.length} ${elPaso.state_rules.length > 0} ${elPaso.documents[0].read}`,
+        webb: `${webb.local.status} ${webb.local_rules.length} ${webb.state_rules.length > 0} ${webb.documents[0].read}`,
         unproven: String(/"status":"(not_found|not_checked)","proof"/.test(all)),
       };
     },
     expect: [
       is<S>("Dallas has all three layers and the same limits as its page", (v) => v.layers === "true,true,true" && v.same === "true" && /Over \$100,000, up to \$300,000: A formal bid/.test(v.limits!)),
       is<S>("a rule read in its document carries the words it rests on", (v) => v.unquoted === ""),
-      is<S>("El Paso County keeps Texas law, has no local rule, and its policy is listed as not opened", (v) => v.elPaso === "not_found 0 true not_opened"),
+      is<S>("Webb County keeps Texas law, has no local rule, and its policy is listed as not opened", (v) => v.webb === "not_found 0 true not_opened"),
       is<S>("a co-op with nothing on file is left out, and never called a no", (v) => v.unproven === "false"),
     ],
   },
@@ -336,8 +339,8 @@ export const RULE_LIMIT_CASES: Case[] = [
         centennial: notes("CO", "City of Centennial"),
         repeated: ids.filter((x, i) => ids.indexOf(x) !== i).join(),
         lost: LOCAL_POLICIES.filter((p) => at(p.state, p.agency) !== p).map((p) => `${p.state} ${p.agency}`).join(),
-        texas: [ladder("tx.city-of-waco"), ladder("gov_tx_el-paso-county")].map((l) => `${l.asker.read}`).join(),
-        elPaso: ladder("gov_tx_el-paso-county").missing.join(" "),
+        texas: [ladder("tx.city-of-waco"), ladder("gov_tx_webb-county")].map((l) => `${l.asker.read}`).join(),
+        webb: ladder("gov_tx_webb-county").missing.join(" "),
         indianapolis: ladder("in.city-of-indianapolis").rungs.map((r) => `${r.from}:${r.need}`).join(" "),
         across: ["KS Johnson County", "WA Clark County"].map((x) => metroOf(x.slice(0, 2), x.slice(3))?.name).join("; "),
       };
@@ -348,7 +351,7 @@ export const RULE_LIMIT_CASES: Case[] = [
       is<S>("every line from ChatGPT says it was read once and not checked", (v) => v.chatgpt === ""),
       is<S>("an old code and an unsigned draft say what they are", (v) => /from 2019/.test(v.gilbert!) && /\$150,000 on December 15, 2026/.test(v.gilbert!) && /unsigned draft/.test(v.centennial!)),
       is<S>("every government on file finds its own rules by its own name", (v) => v.lost === ""),
-      is<S>("Waco is read; El Paso County isn't, keeps Texas law, and says what was tried", (v) => v.texas === "true,false" && /returned an error/.test(v.elPaso!)),
+      is<S>("Waco is read; Webb County isn't, keeps Texas law, and says what was tried", (v) => v.texas === "true,false" && /couldn't be reached/.test(v.webb!)),
       is<S>("Indianapolis asks for quotes to $150,000 and bids above", (v) => /^(\d+:quotes ){2,}150000:formal$/.test(v.indianapolis!)),
       is<S>("no two governments share a rule id, and a metro area can cross a state line", (v) => v.repeated === "" && v.across === "Kansas City; Portland"),
     ],
@@ -468,7 +471,7 @@ export const RULE_LIMIT_CASES: Case[] = [
       is<S>("New Jersey's higher limit is said to be a second one, and its own law asks for quotes before a grant does", (v) => /Above that, New Jersey law does/.test(v.jerseyCity!) && /higher limit too, \$53,000\. Only with a qualified/.test(v.jerseyCity!)),
       is<S>("a saved agency finds its own rules by name, and a university gets no answer", (v) => v.cityName === "tx.city-of-dallas" && v.university === "null"),
       is<S>("every state and kind has an unbroken list of amounts", (v) => v.broken === "" && v.gaps === ""),
-      is<S>("each of the 79 metros' read governments are found in its list", (v) => /^79 metros; unlisted: ; unread: Columbus,Eagle Pass,San Angelo,/.test(v.metros!)),
+      is<S>("each of the 79 metros' read governments are found in its list", (v) => /^79 metros; unlisted: ; unread: Eagle Pass,San Angelo,/.test(v.metros!)),
       is<S>("one purchase names the layer that decides", (v) => v.decides === "local, state+local, federal, state"),
       is<S>("an architect is chosen on qualifications, not sent to a bid", (v) => v.architect === "Not on price alone"),
     ],

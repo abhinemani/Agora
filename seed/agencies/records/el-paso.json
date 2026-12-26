@@ -13,32 +13,86 @@
     "people": 875784
    },
    "local": {
-    "status": "not_found",
-    "read_on": null,
-    "looked_on": "2026-12-26",
-    "found": "The link to the county's purchasing policy returned an error, so it may have moved."
+    "status": "read",
+    "read_on": "2026-12-26",
+    "looked_on": null,
+    "found": null
    },
    "limits": [
     {
      "amount": "Up to $100,000",
      "from": 0,
-     "needs": "No state bid",
+     "needs": "Quotes",
      "set_by": [
-      "state"
+      "local"
      ],
-     "approver": null
+     "approver": "Purchasing agent"
     },
     {
      "amount": "Over $100,000",
      "from": 100000,
      "needs": "A formal bid",
      "set_by": [
-      "state"
+      "state",
+      "local"
      ],
-     "approver": null
+     "approver": "Commissioners Court"
     }
    ],
-   "local_rules": [],
+   "local_rules": [
+    {
+     "id": "policy:epc-quotes",
+     "topic": "amount",
+     "text": "Up to $100,000, the county's buyers take quotes. The guide sets no number.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "QUOTATIONS (Informal Bids; <$100,000)",
+     "cite": null,
+     "url": "https://www.epcounty.com/DocumentCenter/View/1290",
+     "read": "checked"
+    },
+    {
+     "id": "policy:epc-agent",
+     "topic": "approve",
+     "text": "The purchasing agent approves every purchase.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "Purchasing agent",
+     "quote": "all purchases must be approved and coordinated through the Purchasing Agent",
+     "cite": null,
+     "url": "https://www.epcounty.com/DocumentCenter/View/1290",
+     "read": "checked"
+    },
+    {
+     "id": "policy:epc-formal",
+     "topic": "amount",
+     "text": "Over $100,000, the county takes sealed bids or proposals.",
+     "from": 100000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "FORMAL SOLICITATIONS (Bids, Proposals, Qualifications; >$100,000)",
+     "cite": null,
+     "url": "https://www.epcounty.com/DocumentCenter/View/1290",
+     "read": "checked"
+    },
+    {
+     "id": "policy:epc-court",
+     "topic": "approve",
+     "text": "The Commissioners Court also approves purchases over $100,000.",
+     "from": 100000,
+     "above": true,
+     "quotes": null,
+     "approver": "Commissioners Court",
+     "quote": "any purchases greater than $100,000 require additional approval from the County Commissioners Court",
+     "cite": null,
+     "url": "https://www.epcounty.com/DocumentCenter/View/1290",
+     "read": "checked"
+    }
+   ],
    "disagreements": [],
    "coops": [
     {
@@ -126,23 +180,20 @@
    },
    "documents": [
     {
-     "label": "Its purchasing page",
-     "url": "https://www.epcounty.com/Purchasing/documents/Updated%20Purchasing%20Policies%20and%20Procedures.pdf",
+     "label": "El Paso County Vendor Guide",
+     "url": "https://www.epcounty.com/DocumentCenter/View/1290",
      "dated": null,
-     "saved_as": null,
-     "read": "not_opened"
+     "saved_as": "research/documents/el-paso/el-paso-county-vendor-guide-documentcenter-1290.pdf",
+     "read": "checked"
     }
    ],
    "waiting": null,
-   "notes": [],
+   "notes": [
+    "This is the county's guide for vendors, with no date on it."
+   ],
    "missing": [
-    "El Paso County's purchasing page. The link to the county's purchasing policy returned an error, so it may have moved.",
-    "Purchasing policy or manual",
-    "Court or board orders on purchasing",
-    "Who can sign and approve, by amount",
-    "The vote or agreement to use each co-op",
-    "Rules for spending federal grants",
-    "Purchasing card policy"
+    "How many quotes the county asks for, and whether very small purchases need any.",
+    "The county's rule on co-ops, and its purchasing policy manual."
    ],
    "law": {
     "as": "TX county",

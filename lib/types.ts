@@ -318,6 +318,8 @@ export interface Referral {
   agency: string;
   need: string;
   fit: number;
+  /** The account that asked. */
+  user_id?: string;
   created_at: string;
   /** Kept on the referral for catalog contracts, which live on the server, not in the db. */
   contract_number?: string;
@@ -428,6 +430,8 @@ export interface Invite {
   agency: string;
   email: string;
   request_id: string | null;
+  /** The account that asked. */
+  user_id?: string;
   created_at: string;
 }
 
@@ -438,6 +442,8 @@ export interface RfpHandoff {
   request_id: string;
   tool: "sovra_rfp" | "euna" | "opengov" | "bonfire";
   title: string;
+  /** The account that asked. */
+  user_id?: string;
   created_at: string;
 }
 
@@ -545,6 +551,8 @@ export interface QuoteRequest {
   buyer: Buyer;
   quantity: number;
   note: string;
+  /** The account that asked. */
+  user_id?: string;
   created_at: string;
 }
 

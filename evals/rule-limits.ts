@@ -1403,4 +1403,25 @@ export const RULE_LIMIT_CASES: Case[] = [
       is<S>("the Jacksonville authority names a director from $10,000 and a vice president from $100,000", (v) => { const [a, b, c] = v.jta!.split(" | "); return a !== b && /director/i.test(b!) && /vice president/i.test(c!); }),
     ],
   },
+  {
+    id: "limits.guard.own-exceptions-longest-manuals",
+    task: "rules_read",
+    title: "Exceptions read in the longest manuals reach their own agency, thing and amount",
+    canned: {},
+    run: async () => {
+      const at = (name: string, st: string, item: string, total: number, id: string, entity: Who["entity"] = "municipality") => fitOf(gov(name, st, entity), item, total, id)?.fit ?? "none";
+      return {
+        parker: [at("Town of Parker", "CO", "temporary staffing", 60_000, "parkx-temps"), at("Town of Parker", "CO", "office chairs", 60_000, "parkx-temps")].join(),
+        parkerTexas: at("City of Parker", "TX", "temporary staffing", 60_000, "parkx-temps"),
+        lake: [40_000, 60_000].map((n) => at("Lake County Health Department and Community Health Center", "IL", "consultant", n, "lkhdx-professional", "special_district")).join(),
+        buffalo: at("Niagara Frontier Transportation Authority", "NY", "catering", 60_000, "nftx-catering", "special_district"),
+      };
+    },
+    expect: [
+      is<S>("temporary staff in Parker, and never chairs", (v) => /^(if|open),none$/.test(v.parker!)),
+      is<S>("Parker, Colorado's list never reaches Parker, Texas", (v) => v.parkerTexas === "none"),
+      is<S>("the health department's professional services stop at $50,000", (v) => /^(if|open),(none|closed|no|over)/.test(v.lake!)),
+      is<S>("catering at Buffalo's transit authority", (v) => /^(if|open)$/.test(v.buffalo!)),
+    ],
+  },
 ];

@@ -171,7 +171,10 @@ export const LOCAL_POLICIES: LocalPolicy[] = [
       { id: "gar-coop", kind: "coop", from: null, above: false, text: "A purchase through a co-op or another government's contract doesn't need a bid of its own.", quote: "exemptions include interlocal and cooperative purchase agreements", source: GARLAND_AUDIT },
     ],
     missing: ["Garland's Purchasing Directive 1, its own rulebook: the current bid limit, and how many quotes it wants below that.", "Which co-ops the city uses, and on what conditions."],
-    notes: ["The 2023 audit gives older approval steps, since replaced: directors under $25,000, managing directors under $50,000, deputy and assistant city managers under $75,000. The city raised them in a directive that isn't on file.", "The $50,000 bid limit comes from a 2023 audit, before the state's limit rose to $100,000 on September 1, 2025. Agora uses it until the city's directive is read, because it is the stricter one."],
+    notes: [
+      "No contract that needs the council's approval goes to a person convicted of a felony in the last three years, unless six council members waive it.",
+      "The city does no business with anyone behind on a city account.",
+      "The 2023 audit gives older approval steps, since replaced: directors under $25,000, managing directors under $50,000, deputy and assistant city managers under $75,000. The city raised them in a directive that isn't on file.", "The $50,000 bid limit comes from a 2023 audit, before the state's limit rose to $100,000 on September 1, 2025. Agora uses it until the city's directive is read, because it is the stricter one."],
   },
   {
     agency: "Denton County", state: "TX", entity: "county", metro: "Dallas", read_on: "2026-12-26", main: DENTON_COUNTY,

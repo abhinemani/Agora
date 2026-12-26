@@ -223,7 +223,12 @@ export const MORE_POLICIES: LocalPolicy[] = [
       { id: "abq-coop", kind: "coop", from: null, above: false, text: "The city may use another public contract or a co-op's when the price is as good or better.", quote: "Goods or services may be purchased from an entity under a contract with a public agency or cooperative procurement agency at prices that are equal or better", source: ALBUQUERQUE },
     ],
     missing: ["Who approves at each amount. The manual sends a single-source purchase over the ordinance's limit to the City Council, and doesn't give that amount."],
-    notes: ["The city is home rule and says its own ordinance replaces New Mexico's Procurement Code.", "Professional and technical services under $100,000 can be contracted without competition."],
+    notes: [
+      "The manual doesn't cover construction in the capital program, social services, redevelopment, real estate or sponsorships. Each has rules of its own.",
+      "A department can handle an emergency of up to $75,000 itself. Above that the chief procurement officer approves (ch. 1).",
+      "For a GSA contract, the contractor itself must agree in writing to give the city its price, and the city issues its own price agreement first (ch. 6).",
+      "A small purchase goes to a local vendor unless that isn't feasible or costs too much. A local price within 20% of the other price is close enough (ch. 1).",
+      "The city is home rule and says its own ordinance replaces New Mexico's Procurement Code.", "Professional and technical services under $100,000 can be contracted without competition."],
   },
   {
     agency: "City of Santa Fe", state: "NM", entity: "municipality", metro: null, read_on: "2026-12-26", main: SANTA_FE_CODE,
@@ -380,7 +385,11 @@ export const MORE_POLICIES: LocalPolicy[] = [
       { id: "chs-coop", kind: "coop", from: null, above: false, text: "The county may use co-op contracts, and South Carolina's own.", quote: "may participate in, sponsor, conduct or administer a cooperative purchasing agreement for the procurement of supplies, services, or construction with one or more public procurement units", source: CHARLESTON_COUNTY },
     ],
     missing: ["The county's small purchase amount and when bidding starts. The ordinance leaves both to its regulations.", "Who approves other purchases."],
-    notes: [],
+    notes: [
+      "One of the three quotes for a small purchase comes from a certified small business, if there is one (§ 2-279(b)).",
+      "Delinquent property taxes can bar a firm.",
+      "Design-build style contracts over $5,000,000 go to the council.",
+    ],
   },
   {
     agency: "City of Memphis", state: "TN", entity: "municipality", metro: "Memphis", read_on: "2026-12-26", main: MEMPHIS,

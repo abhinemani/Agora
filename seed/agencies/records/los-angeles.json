@@ -5238,6 +5238,32 @@
      "read": "checked"
     },
     {
+     "id": "route:octax-government",
+     "topic": "contract",
+     "text": "The authority’s agreements with a city, county, state or federal agency aren’t bid.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "These contracts are not competitively bid because they involve",
+     "cite": "CAMM Policy Manual § II(N)",
+     "url": "https://cammnet.octa.net/files/OCTA CAMM Procurement Policy Manual.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:octax-inadequate",
+     "topic": "special",
+     "text": "The authority can buy without competing after it asked several sources and got too little competition.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "After solicitation of a number of sources, competition is determined",
+     "cite": "CAMM Policy Manual § V(E)(1)",
+     "url": "https://cammnet.octa.net/files/OCTA CAMM Procurement Policy Manual.pdf",
+     "read": "checked"
+    },
+    {
      "id": "policy:octa-quotes",
      "topic": "amount",
      "text": "Over $5,000 and up to $100,000, the authority can ask for quotes. The manual's quoted words give no number.",
@@ -5345,7 +5371,11 @@
     "passages": 8,
     "file": "seed/rules/found/gov_ca_orange-county-transportation-authority.json"
    },
-   "notes": [],
+   "notes": [
+    "Without competition, the board approves from $100,000. For something not in the budget, it approves over $25,000 (§ III).",
+    "Public works over $50,000 goes to the board and to the lowest responsible bidder. Bus parts bought by competition can be approved by staff in any amount (§ VII(B)).",
+    "The board also approves the release of any bid or proposal request over $1,000,000 (§ III(B))."
+   ],
    "missing": [
     "Purchasing card policy. Save by hand. Found by search, not read. The site's reader rules were not checked",
     "Another page to save by hand. Save by hand. Found by search, not read. Site rules could not be read or bar it (unreachable)"

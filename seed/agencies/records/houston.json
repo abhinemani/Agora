@@ -1106,9 +1106,18 @@
    },
    "limits": [
     {
-     "amount": "Under $25,000",
+     "amount": "Under $10,000",
      "from": 0,
      "needs": "No quotes needed",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "From $10,000, under $25,000",
+     "from": 10000,
+     "needs": "Quotes",
      "set_by": [
       "local"
      ],
@@ -1153,6 +1162,19 @@
     }
    ],
    "local_rules": [
+    {
+     "id": "policy:bzc-small",
+     "topic": "amount",
+     "text": "Below $10,000, the purchasing department decides whether quotes are needed.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Amounts below $10,000: Informal quotations are at the discretion of the Purchasing Department.",
+     "cite": null,
+     "url": "https://www.bctra-tx.com/page/open/878/0/BCTRA%20Purchasing%20Policy%2011-13-2025",
+     "read": "checked"
+    },
     {
      "id": "policy:bzc-coop",
      "topic": "contract",
@@ -1202,6 +1224,58 @@
      "approver": null,
      "quote": "These may be used to purchase goods and services for the County, including construction utilizing Job Order Contracting",
      "cite": "Purchasing Policy and Procedure Manual, XII, Cooperative Purchasing",
+     "url": "https://www.bctra-tx.com/page/open/878/0/BCTRA%20Purchasing%20Policy%2011-13-2025",
+     "read": "checked"
+    },
+    {
+     "id": "route:brazcx-repair",
+     "topic": "special",
+     "text": "Brazoria County can have its own property repaired without quotes when the work can’t be defined beforehand.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Bids or quotes may not be required for repairs (to County owned property) that cannot reasonably be defined prior to an actual repair",
+     "cite": "Manual § VIII(D)(1)",
+     "url": "https://www.bctra-tx.com/page/open/878/0/BCTRA%20Purchasing%20Policy%2011-13-2025",
+     "read": "checked"
+    },
+    {
+     "id": "route:brazcx-nobids",
+     "topic": "special",
+     "text": "If two formal tries bring no usable bid, Brazoria County can ask three vendors for quotes instead.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "Commissioners court.",
+     "quote": "If no responsive bids are received after two (2) formal procurement attempts, the County Purchasing Agent shall solicit at least three (3) vendors for informal quotes without advertisement.",
+     "cite": "Manual § XVII(A)(1)(b)",
+     "url": "https://www.bctra-tx.com/page/open/878/0/BCTRA%20Purchasing%20Policy%2011-13-2025",
+     "read": "checked"
+    },
+    {
+     "id": "route:brazcx-food",
+     "topic": "special",
+     "text": "When commissioners court grants the exemption, Brazoria County can buy food on three informal bids.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "When the exemption for an item of food is granted by Commissioners Court, the purchasing agent will attempt to solicit at least three informal bids",
+     "cite": "Manual § VIII(A)(3)(c)",
+     "url": "https://www.bctra-tx.com/page/open/878/0/BCTRA%20Purchasing%20Policy%2011-13-2025",
+     "read": "checked"
+    },
+    {
+     "id": "policy:bzc-phone",
+     "topic": "amount",
+     "text": "From $10,000 to $25,000, the county must get prices by phone or email. The manual doesn't say how many.",
+     "from": 10000,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Amounts between $10,000 and $25,000: Telephone or email price quotations are mandatory, with documented telephone quotes.",
+     "cite": null,
      "url": "https://www.bctra-tx.com/page/open/878/0/BCTRA%20Purchasing%20Policy%2011-13-2025",
      "read": "checked"
     },
@@ -1451,10 +1525,13 @@
     "file": "seed/rules/found/gov_tx_brazoria-county.json"
    },
    "notes": [
+    "The purchasing director can set the manual's steps aside for a purchase under $100,000 when that serves the county and the law allows it.",
+    "With federal money, three written quotes are needed over $10,000, not $25,000.",
+    "Travel, training, postage and professional memberships need a check request, not a purchase order.",
+    "A blanket order over $50,000 needs the purchasing director's approval first.",
     "Read from the copy the Brazoria County Toll Road Authority adopted on November 13, 2025. The county's own site couldn't be reached."
    ],
    "missing": [
-    "What a purchase under $25,000 needs. The manual gives only how long it takes, and says purchasing gets competing quotes when appropriate.",
     "Another page to save by hand. site rules could not be read, so the tool would not open it",
     "Another page to save by hand. Save by hand. The site could not be reached here",
     "Another page to save by hand. Save by hand. The site could not be reached here",
@@ -3341,8 +3418,10 @@
     {
      "amount": "Under $100,000",
      "from": 0,
-     "needs": "Not on file: ask purchasing",
-     "set_by": [],
+     "needs": "One quote",
+     "set_by": [
+      "local"
+     ],
      "approver": null
     },
     {
@@ -3367,6 +3446,19 @@
     }
    ],
    "local_rules": [
+    {
+     "id": "policy:kty-one",
+     "topic": "amount",
+     "text": "Under $100,000 in a year, a supplier without a district contract needs one written quote. Ask the district's buyer first: it is allowed only when no awarded supplier has the item.",
+     "from": null,
+     "above": false,
+     "quotes": 1,
+     "approver": null,
+     "quote": "Schools and departments should contact the appropriate Buyer for authorization prior to obtaining a written quote for a non-awarded vendor.",
+     "cite": null,
+     "url": "https://resources.finalsite.net/images/v1788120556/katyisdorg/zw29xrv9e7sl5p0m6izr/purchasing_procedures_manual.pdf",
+     "read": "checked"
+    },
     {
      "id": "policy:kty-coop",
      "topic": "contract",
@@ -3403,6 +3495,71 @@
      "approver": null,
      "quote": "Such contracts, if competitively procured by the cooperative administration or a purchasing alliance member, satisfy the requirements under Education Code, Section 44.031",
      "cite": "Purchasing Procedures Manual, Cooperative Purchasing and Purchasing Alliance Contracts",
+     "url": "https://resources.finalsite.net/images/v1788120556/katyisdorg/zw29xrv9e7sl5p0m6izr/purchasing_procedures_manual.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:katyx-registration",
+     "topic": "exempt",
+     "text": "Registering staff for a conference or event sits outside the district’s purchase limits.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Purchases for registrations to events and conferences",
+     "cite": "Manual § 12(c)",
+     "url": "https://resources.finalsite.net/images/v1788120556/katyisdorg/zw29xrv9e7sl5p0m6izr/purchasing_procedures_manual.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:katyx-outings",
+     "topic": "special",
+     "text": "A school activity at a one-of-a-kind public place, such as the Houston Zoo, sits outside the purchase limits.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Purchases for District-organized activities at unique",
+     "cite": "Manual § 12(d)",
+     "url": "https://resources.finalsite.net/images/v1788120556/katyisdorg/zw29xrv9e7sl5p0m6izr/purchasing_procedures_manual.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:katyx-activity",
+     "topic": "special",
+     "text": "Money that belongs to a student group (fund 865) is exempt from the buying rules.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "so they are exempt from all public procurement requirements",
+     "cite": "Manual § 12(b)",
+     "url": "https://resources.finalsite.net/images/v1788120556/katyisdorg/zw29xrv9e7sl5p0m6izr/purchasing_procedures_manual.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:katyx-emergency",
+     "topic": "special",
+     "text": "After damage or a major breakdown, the district can use another method if waiting would stop classes or essential activities.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The school board or its designee decides that the delay would do harm.",
+     "quote": "then other procurement methods may be utilized as needed",
+     "cite": "Manual § 14(D)",
+     "url": "https://resources.finalsite.net/images/v1788120556/katyisdorg/zw29xrv9e7sl5p0m6izr/purchasing_procedures_manual.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:katyx-waiver",
+     "topic": "special",
+     "text": "The purchasing director can waive the district’s own steps when time is short or few suppliers are known.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "the Director of Purchasing shall have the right to waive the",
+     "cite": "Manual § 12(e)",
      "url": "https://resources.finalsite.net/images/v1788120556/katyisdorg/zw29xrv9e7sl5p0m6izr/purchasing_procedures_manual.pdf",
      "read": "checked"
     },
@@ -3521,11 +3678,12 @@
     "file": "seed/rules/found/gov_tx_katy-isd.json"
    },
    "notes": [
+    "Any vendor contract of $3,000 or more goes through the district's contract approval before anyone signs (§ 19).",
+    "A job order contract over $500,000 for one project needs the school board (§ 16).",
+    "A purchase of school buses of $20,000 or more is bid, or bought through a co-op (§ 14(E)).",
     "For federal money, the district's table asks for three written quotes above the micro-purchase limit."
    ],
-   "missing": [
-    "Quotes for a purchase under $100,000. They are in a table that reads differently for local and federal money: ask the district's buyer."
-   ],
+   "missing": [],
    "law": {
     "as": "TX school_district",
     "state": {
@@ -4961,6 +5119,32 @@
      "read": "checked"
     },
     {
+     "id": "route:galvx-auction",
+     "topic": "special",
+     "text": "Galveston can buy at a publicly advertised auction without bids.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "not apply to purchases made at publicly advertised auctions",
+     "cite": "City Charter art. VII § 17, in the Purchasing Policy",
+     "url": "https://galvestontx.gov/DocumentCenter/View/18367/Purchasing-Policy-Updated-for-2024",
+     "read": "checked"
+    },
+    {
+     "id": "route:galvx-professional",
+     "topic": "exempt",
+     "text": "Galveston doesn’t need bids for personal or professional services.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Personal and Professional Services contracts are exempt from the competitive bidding requirements",
+     "cite": "Purchasing Policy, Personal and Professional Services",
+     "url": "https://galvestontx.gov/DocumentCenter/View/18367/Purchasing-Policy-Updated-for-2024",
+     "read": "checked"
+    },
+    {
      "id": "policy:gvc-quotes",
      "topic": "amount",
      "text": "Over $1,000, the department gets three quotes. From $3,001 they go on a form, and two must be asked of historically underutilized businesses.",
@@ -5099,7 +5283,11 @@
     "passages": 7,
     "file": "seed/rules/found/gov_tx_galveston.json"
    },
-   "notes": [],
+   "notes": [
+    "A contract can run three years. Up to five needs the votes of five council members (charter, article VII).",
+    "The charter rules out design-build and construction manager at risk for public works.",
+    "The purchase card stops at $1,000. Computers, phones and software go through IT, and furniture through Facilities."
+   ],
    "missing": [
     "A dollar figure for sealed bids. The policy says they start at the state law's level.",
     "Another page to save by hand. Save by hand. Found by search, not read. The site limits automated reading in places",
@@ -5451,6 +5639,10 @@
     "file": "seed/rules/found/gov_tx_houston-city-college.json"
    },
    "notes": [
+    "For computers and software on a state technology contract, the college compares three catalog proposals when it can.",
+    "A contract longer than a year needs the board's approval.",
+    "Limits count everything of one kind bought across the college in a fiscal year.",
+    "An approved cell phone needs a vice chancellor, a president or the police chief to sign.",
     "For a co-op contract, the research puts the board's approval at $500,000."
    ],
    "missing": [
@@ -5782,6 +5974,32 @@
      "read": "checked"
     },
     {
+     "id": "route:rosenx-professional",
+     "topic": "exempt",
+     "text": "Rosenberg picks these firms on skill, then agrees a fair price. It can’t take price bids for them.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "on the basis of demonstrated competence and qualifications to perform the services",
+     "cite": "Procurement Policies § 2-105",
+     "url": "https://rosenbergtx.gov/DocumentCenter/View/5668/Procurement-Policy---May-7-2024?bidId=",
+     "read": "checked"
+    },
+    {
+     "id": "route:rosenx-exempt",
+     "topic": "special",
+     "text": "Rosenberg can skip bids for what state law exempts, such as sole source items, library materials, advertising and goods for resale.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "State law provisions exist for the exemption of following types of procurements",
+     "cite": "Procurement Policies § 2-105",
+     "url": "https://rosenbergtx.gov/DocumentCenter/View/5668/Procurement-Policy---May-7-2024?bidId=",
+     "read": "checked"
+    },
+    {
      "id": "policy:rsn-quotes",
      "topic": "amount",
      "text": "From $3,000 to $49,999.99, the department gets at least three written quotes.",
@@ -5933,7 +6151,11 @@
     "passages": 7,
     "file": "seed/rules/found/gov_tx_rosenberg.json"
    },
-   "notes": [],
+   "notes": [
+    "Requisitions under $50,000: the department director signs below $3,000, the chief procurement officer below $10,000, the finance director below $25,000, then the assistant city manager and city manager (§ 2-102).",
+    "A local bidder can win within 5% of the low bid on goods and services under $500,000 or construction under $100,000, and within 3% on goods over $500,000, if the council finds it the better deal (§ 9-104).",
+    "Anything technical, from software to a keyboard, needs the IT director's approval first, whatever it costs (§ 3-114)."
+   ],
    "missing": [
     "Another page to save by hand. Save by hand. Found by search, not read. The site limits automated reading in places",
     "Another page to save by hand. Save by hand. Found by search, not read. The site limits automated reading in places"
@@ -7489,9 +7711,18 @@
    },
    "limits": [
     {
-     "amount": "Under $25,000",
+     "amount": "Under $10,000",
      "from": 0,
      "needs": "No quotes needed",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "From $10,000, under $25,000",
+     "from": 10000,
+     "needs": "Quotes",
      "set_by": [
       "local"
      ],
@@ -7526,6 +7757,32 @@
     }
    ],
    "local_rules": [
+    {
+     "id": "policy:bct-small",
+     "topic": "amount",
+     "text": "Below $10,000, the purchasing department decides whether quotes are needed.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Amounts below $10,000: Informal quotations are at the discretion of the Purchasing Department.",
+     "cite": null,
+     "url": "https://www.bctra-tx.com/page/open/878/0/BCTRA%20Purchasing%20Policy%2011-13-2025",
+     "read": "checked"
+    },
+    {
+     "id": "policy:bct-phone",
+     "topic": "amount",
+     "text": "From $10,000 to $25,000, the authority must get prices by phone or email. The manual doesn't say how many.",
+     "from": 10000,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Amounts between $10,000 and $25,000: Telephone or email price quotations are mandatory, with documented telephone quotes.",
+     "cite": null,
+     "url": "https://www.bctra-tx.com/page/open/878/0/BCTRA%20Purchasing%20Policy%2011-13-2025",
+     "read": "checked"
+    },
     {
      "id": "policy:bct-quotes",
      "topic": "amount",
@@ -7600,11 +7857,11 @@
     "file": "seed/rules/found/gov_tx_brazoria-county-toll-road-authority.json"
    },
    "notes": [
+    "The purchasing director can set the manual's steps aside for a purchase under $100,000 when that serves the county and the law allows it.",
+    "With federal money, three written quotes are needed over $10,000, not $25,000.",
     "The authority adopted Brazoria County's purchasing manual as its own."
    ],
-   "missing": [
-    "What a purchase under $25,000 needs."
-   ],
+   "missing": [],
    "law": {
     "as": "TX special_district",
     "state": {

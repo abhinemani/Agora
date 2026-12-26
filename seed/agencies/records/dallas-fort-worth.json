@@ -8865,6 +8865,8 @@
     "file": "seed/rules/found/gov_tx_garland.json"
    },
    "notes": [
+    "No contract that needs the council's approval goes to a person convicted of a felony in the last three years, unless six council members waive it.",
+    "The city does no business with anyone behind on a city account.",
     "The 2023 audit gives older approval steps, since replaced: directors under $25,000, managing directors under $50,000, deputy and assistant city managers under $75,000. The city raised them in a directive that isn't on file.",
     "The $50,000 bid limit comes from a 2023 audit, before the state's limit rose to $100,000 on September 1, 2025. Agora uses it until the city's directive is read, because it is the stricter one."
    ],
@@ -13355,6 +13357,10 @@
     "file": "seed/rules/found/gov_tx_dallas-isd.json"
    },
    "notes": [
+    "A catalog order under $500 with an awarded supplier goes out without a buyer's review, once the budget owner approves (section 9, item 9b).",
+    "Any technology purchase, pilots included, needs the technology office's approval first (section 9, item 6).",
+    "Buying from a single source needs Legal Services' approval at any amount, and the state education agency's when the money is federal (section 6).",
+    "Proof of insurance is required above $150,000, and at any amount for legal, medical and other licensed work (section 9, item 18).",
     "The manual sends staff to vendors the district has already awarded first, and says to compare three of them (section on end users, item 15c)."
    ],
    "missing": [
@@ -21078,6 +21084,45 @@
      "read": "checked"
     },
     {
+     "id": "route:ntmwx-utilities",
+     "topic": "exempt",
+     "text": "The district’s purchasing policy doesn’t cover utilities.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Utilities;",
+     "cite": "Finance Policies Manual § 6.9(4)",
+     "url": "https://www.ntmwd.com/DocumentCenter/View/1844/Finance-Policies-Manual-PDF",
+     "read": "checked"
+    },
+    {
+     "id": "route:ntmwx-land",
+     "topic": "exempt",
+     "text": "The district’s purchasing policy doesn’t cover land or right-of-way.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "A purchase of land or right-of-way",
+     "cite": "Finance Policies Manual § 6.9(3)",
+     "url": "https://www.ntmwd.com/DocumentCenter/View/1844/Finance-Policies-Manual-PDF",
+     "read": "checked"
+    },
+    {
+     "id": "route:ntmwx-waiver",
+     "topic": "special",
+     "text": "The district can make an exception to its own purchasing policy.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "An assistant general manager or the general manager, in writing.",
+     "quote": "Exceptions to this Policy must be approved by",
+     "cite": "Finance Policies Manual § 6.18",
+     "url": "https://www.ntmwd.com/DocumentCenter/View/1844/Finance-Policies-Manual-PDF",
+     "read": "checked"
+    },
+    {
      "id": "policy:ntm-quotes",
      "topic": "amount",
      "text": "From $3,000 and under $100,000, the department gets written quotes from at least three sources. A year's spending with one supplier is counted together.",
@@ -21979,7 +22024,10 @@
     "passages": 22,
     "file": "seed/rules/found/gov_tx_north-texas-municipal-water-district.json"
    },
-   "notes": [],
+   "notes": [
+    "In an emergency outside the budget, the general manager can spend up to $25,000, the executive committee up to $100,000, and the board above that (§ 1.5).",
+    "Construction of $25,000 or more always goes through the procurement department (§ 6.2)."
+   ],
    "missing": [
     "Which co-ops are on the district's approved list."
    ],

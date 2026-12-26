@@ -115,13 +115,17 @@ export const METRO_MORE_POLICIES: LocalPolicy[] = [
     agency: "Wayne County Airport Authority", state: "MI", entity: "special_district", metro: "Detroit", read_on: "2026-12-26", main: read("Wayne County Airport Authority Procurement and Contracting Ordinance", "https://cdn.metroairport.com/uploads/Procurement%20and%20Contracting%20Ordinance%20Revisions%20RES%2026-93.pdf", "July 15, 2026"),
     rules: [
       { id: "wca-small", kind: "discretion", from: 0, above: false, text: "Contracts of $50,000 or less need no competition.", quote: "any contract that may provide for the Airport Authority to pay or receive in excess of $50,000", source: read("Wayne County Airport Authority Procurement and Contracting Ordinance", "https://cdn.metroairport.com/uploads/Procurement%20and%20Contracting%20Ordinance%20Revisions%20RES%2026-93.pdf", "July 15, 2026") },
-      { id: "wca-quotes", kind: "quotes", from: 50_000, above: true, quotes: null, text: "Over $50,000 and up to $100,000, the authority can ask for quotes instead of taking full bids. The ordinance gives no number.", quote: "A Solicitation for Quote may be used for Competitive Solicitation of the following: (1) contracts for Construction, Goods, or Services, the total costs of which will", source: read("Wayne County Airport Authority Procurement and Contracting Ordinance", "https://cdn.metroairport.com/uploads/Procurement%20and%20Contracting%20Ordinance%20Revisions%20RES%2026-93.pdf", "July 15, 2026") },
+      { id: "wca-quotes", kind: "quotes", from: 50_000, above: true, quotes: 3, text: "Over $50,000 and up to $100,000, the authority can ask at least three businesses for written quotes instead of taking full bids.", quote: "A Solicitation for Quote may be used for Competitive Solicitation of the following: (1) contracts for Construction, Goods, or Services, the total costs of which will", source: read("Wayne County Airport Authority Procurement and Contracting Ordinance", "https://cdn.metroairport.com/uploads/Procurement%20and%20Contracting%20Ordinance%20Revisions%20RES%2026-93.pdf", "July 15, 2026") },
       { id: "wca-formal", kind: "formal", from: 100_000, above: true, text: "Over $100,000, the authority takes competitive bids or proposals.", quote: "any contract that may provide for the Airport Authority to pay or receive in excess of $50,000, shall be let through a Competitive Solicitation process.", source: read("Wayne County Airport Authority Procurement and Contracting Ordinance", "https://cdn.metroairport.com/uploads/Procurement%20and%20Contracting%20Ordinance%20Revisions%20RES%2026-93.pdf", "July 15, 2026") },
       { id: "wca-board", kind: "approval", from: 250_000, above: true, who: "Authority Board", text: "The Authority Board approves contracts over $250,000 that came from a competition.", quote: "$250,000 – Contracts procured through Competitive Solicitation", source: read("Wayne County Airport Authority Procurement and Contracting Ordinance", "https://cdn.metroairport.com/uploads/Procurement%20and%20Contracting%20Ordinance%20Revisions%20RES%2026-93.pdf", "July 15, 2026") },
       { id: "wca-coop", kind: "coop", from: null, above: false, text: "The authority can use another public agency's contract if that agency got its prices through a competition.", quote: "obtained pricing through Competitive Solicitation.", source: read("Wayne County Airport Authority Procurement and Contracting Ordinance", "https://cdn.metroairport.com/uploads/Procurement%20and%20Contracting%20Ordinance%20Revisions%20RES%2026-93.pdf", "July 15, 2026") },
     ],
     missing: [],
-    notes: ["The cover says the ordinance takes effect July 15, 2026. One of its articles says September 17, 2025."],
+    notes: [
+      "The board also approves emergencies over $500,000. A senior vice president can approve contracts up to $50,000 if the board has named them, and the procurement administrator up to $10,000.",
+      "Certified small businesses get a 7% scoring credit, and local veteran-owned ones 2%, where no federal money is used.",
+      "For quotes, the authority asks at least three businesses in writing (exhibit E, § 3).",
+      "The cover says the ordinance takes effect July 15, 2026. One of its articles says September 17, 2025."],
   },
   // Minneapolis-St. Paul
   {
@@ -440,7 +444,12 @@ export const METRO_MORE_POLICIES: LocalPolicy[] = [
       { id: "nft-coop", kind: "coop", from: null, above: false, text: "The authority treats state and county contract prices as competitive prices.", quote: "The State Office of General Services contract prices and County contract prices are deemed competitive prices.", source: read("Niagara Frontier Transportation Authority Procurement Guidelines", "https://elements.nfta.com/media/stpatulz/procurement-guidelines-of-nfta-and-nftm-effective-4-24-24.pdf", "April 24, 2024") },
     ],
     missing: [],
-    notes: [],
+    notes: [
+      "Without competition, a contract over $1,000,000 also goes to the State Comptroller for review (article 12).",
+      "The board also approves single-source awards that add up to more than $150,000 a year to one supplier.",
+      "A general manager or director can award contracts under $15,000.",
+      "Goods with steel parts over $50,000 need American steel, and so do public works over $100,000 (article 2).",
+    ],
   },
   // Cincinnati
   {
@@ -527,7 +536,10 @@ export const METRO_MORE_POLICIES: LocalPolicy[] = [
       { id: "sjfl-coop", kind: "coop", from: null, above: false, text: "The county can use another entity's competitively awarded contract if its wording lets others use it.", quote: "that has competitively awarded a contract that includes language allowing other entities to utilize the contract", source: once("St. Johns County Ordinance 2025-50", "https://www.sjcfl.us/wp-content/uploads/2026/01/ORD2025-50.pdf", "December 16, 2025") },
     ],
     missing: [],
-    notes: ["An emergency purchase over $250,000 goes to the Board afterward.", "The amounts match the county's Ordinance 2025-50 of December 16, 2025."],
+    notes: [
+      "The Board also awards insurance, employee health benefits, debt service and government affairs contracts at any amount (§ 4.1).",
+      "On quotes up to $250,000 judged on price, a local business wins if it is within 10% of the lowest quote (§ 16.3).",
+      "An emergency purchase over $250,000 goes to the Board afterward.", "The amounts match the county's Ordinance 2025-50 of December 16, 2025."],
   },
   {
     agency: "Jacksonville Transportation Authority", state: "FL", entity: "special_district", metro: "Jacksonville", read_on: "2026-12-26", main: read("Jacksonville Transportation Authority Procurement Rule 002", "https://sustainability.jtafla.com/media/y1xptpos/procurement-rule-no-002-final-082322.pdf", "September 1, 2022"),
@@ -593,7 +605,10 @@ export const METRO_MORE_POLICIES: LocalPolicy[] = [
       { id: "wks-coop", kind: "coop", from: null, above: false, text: "The county can take part in, sponsor or run a co-op agreement.", quote: "Waukesha County may participate in, sponsor, conduct, or administer a cooperative purchasing agreement", source: read("Waukesha County Code, chapter 7, Purchasing Policy", "https://www.waukeshacounty.gov/media/bhyh5gc4/chapter-7-administration.pdf", null) },
     ],
     missing: ["The county board's approval line for other purchases."],
-    notes: ["The $25,000 is in 1990 dollars, and the purchasing director can raise it each year. Ask for the amount in use.", "The finance committee's review is for professional services only."],
+    notes: [
+      "Public work up to $25,000 goes to a prequalified bidder, and the public works director asks for three bids when practical (§ 7-15).",
+      "If the finance committee hasn't acted within 45 days, the county executive may (§ 7-87(c)(3)).",
+      "The $25,000 is in 1990 dollars, and the purchasing director can raise it each year. Ask for the amount in use.", "The finance committee's review is for professional services only."],
   },
   {
     agency: "Milwaukee Public Schools", aka: ["Milwaukee School District"], state: "WI", entity: "school_district", metro: "Milwaukee", read_on: "2026-12-25", main: once("Milwaukee Public Schools Administrative Policy 3.09", "https://milwaukeepublic.ic-board.com//Reference_Library/ESB_Policies_and_Regulations/Policies/Administrative_Policy_03_09.pdf", "March 18, 2016"),

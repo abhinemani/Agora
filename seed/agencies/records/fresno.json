@@ -287,6 +287,58 @@
      "read": "checked"
     },
     {
+     "id": "route:fnox-sole",
+     "topic": "special",
+     "text": "Fresno can buy a product without competition when only one supplier has it.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "In the event that there is one, and only one, source for a product, a sole-source contract may be used.",
+     "cite": "Handbook, Section 9",
+     "url": "https://www.fresno.gov/wp-content/uploads/2025/07/Purchasing-Handbook-FY26-10w870.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:fnox-support",
+     "topic": "contract",
+     "text": "Fresno can get software and hardware support through a co-op contract instead of its request for proposals.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Technology software and hardware support/maintenance may be procured through cooperative contracts",
+     "cite": "Handbook, Non-Professional Services, Exceptions",
+     "url": "https://www.fresno.gov/wp-content/uploads/2025/07/Purchasing-Handbook-FY26-10w870.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:fnox-government",
+     "topic": "contract",
+     "text": "Fresno’s request for proposals isn’t needed for a service contract with another government.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Contracts with other governmental agencies.",
+     "cite": "Handbook, Non-Professional Services, Exceptions",
+     "url": "https://www.fresno.gov/wp-content/uploads/2025/07/Purchasing-Handbook-FY26-10w870.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:fnox-discretion",
+     "topic": "special",
+     "text": "Below the formal bid limit, Fresno’s purchasing manager can waive quotes or an informal bid that isn’t practical.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The purchasing manager.",
+     "quote": "The Purchasing Manager has discretionary authority to approve informal procurements under the formal bid threshold when strict adherence to standard procedures",
+     "cite": "Handbook, Discretionary Purchasing Authority",
+     "url": "https://www.fresno.gov/wp-content/uploads/2025/07/Purchasing-Handbook-FY26-10w870.pdf",
+     "read": "checked"
+    },
+    {
      "id": "policy:fno-three",
      "topic": "amount",
      "text": "From $5,000 to $50,000, the city gets three written quotes and takes the lowest.",
@@ -413,6 +465,9 @@
    ],
    "waiting": null,
    "notes": [
+    "Even under $5,000, software, computers, remodeling, vehicles and printing need the city's own department for them to sign off first.",
+    "Where the city already has a citywide contract, a department can't buy from someone else without the purchasing manager's written yes.",
+    "A purchasing card stops at $2,500 a purchase and $10,000 a month.",
     "A department can keep one open purchase order a year with a supplier, up to $10,000.",
     "Local businesses get a 5% bid preference, except where federal or state money pays."
    ],

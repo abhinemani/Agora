@@ -2992,6 +2992,97 @@
      "read": "checked"
     },
     {
+     "id": "route:cparkx-catering",
+     "topic": "exempt",
+     "text": "The park district can hire caterers without advertising for bids.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "catering services; and",
+     "cite": "Park District Code, ch. XI, § D.1.b(2)",
+     "url": "https://www.chicagoparkdistrict.com/media/49521/download?inline",
+     "read": "checked"
+    },
+    {
+     "id": "route:cparkx-finance",
+     "topic": "exempt",
+     "text": "The park district can hire financial professionals, for debt or otherwise, without advertising for bids.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "for professional financial services and training",
+     "cite": "Park District Code, ch. XI, § D.1.b(2)",
+     "url": "https://www.chicagoparkdistrict.com/media/49521/download?inline",
+     "read": "checked"
+    },
+    {
+     "id": "route:cparkx-professional",
+     "topic": "exempt",
+     "text": "The park district can choose a professional without competing when one of four written reasons applies.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "makes it appropriate to retain that contractor without recourse to competitive procedures",
+     "cite": "Park District Code, ch. XI, § D.1.b(2)",
+     "url": "https://www.chicagoparkdistrict.com/media/49521/download?inline",
+     "read": "checked"
+    },
+    {
+     "id": "route:cparkx-trial",
+     "topic": "special",
+     "text": "The park district can skip bids to try or test an item only one supplier has.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "where a sole supplier's item is needed for trial use or testing",
+     "cite": "Park District Code, ch. XI, § D.1.b(2)",
+     "url": "https://www.chicagoparkdistrict.com/media/49521/download?inline",
+     "read": "checked"
+    },
+    {
+     "id": "route:cparkx-interest",
+     "topic": "special",
+     "text": "The park district can suspend advertising and bidding when that serves the public better.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The general superintendent.",
+     "quote": "if the General Superintendent finds that the public interest will be better served",
+     "cite": "Park District Code, ch. XI, § D.1.b(2)",
+     "url": "https://www.chicagoparkdistrict.com/media/49521/download?inline",
+     "read": "checked"
+    },
+    {
+     "id": "route:cparkx-art",
+     "topic": "exempt",
+     "text": "Public art and artistic services are outside the park district’s purchasing chapter.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The general superintendent or a designee.",
+     "quote": "works of art for public display",
+     "cite": "Park District Code, ch. XI, § A.2",
+     "url": "https://www.chicagoparkdistrict.com/media/49521/download?inline",
+     "read": "checked"
+    },
+    {
+     "id": "route:cparkx-utilities",
+     "topic": "exempt",
+     "text": "Electricity, water, gas and phone service are outside the park district’s purchasing chapter.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The general superintendent or a designee.",
+     "quote": "purchase of electricity, water, gas, telecommunications service, or other rate regulated public utility",
+     "cite": "Park District Code, ch. XI, § A.2",
+     "url": "https://www.chicagoparkdistrict.com/media/49521/download?inline",
+     "read": "checked"
+    },
+    {
      "id": "policy:cpd-quotes",
      "topic": "amount",
      "text": "From $15,000 to $20,000, the park district gets three written quotes. A change introduced on September 9, 2026 would make that $20,000 to $50,000.",
@@ -3078,6 +3169,7 @@
     "file": "seed/rules/found/gov_il_chicago-park-district.json"
    },
    "notes": [
+    "Contracts bid by the park district carry goals of 25% for minority-owned and 5% for women-owned firms, and some are limited to certified firms.",
     "Changes introduced on September 9, 2026 would raise these lines to $20,000 and $50,000. The posted copy is a marked-up draft, so Agora uses the figures it strikes out, in force since January 25, 2023. Ask whether the changes have passed."
    ],
    "missing": [
@@ -3915,6 +4007,84 @@
      "read": "checked"
     },
     {
+     "id": "route:lkhdx-professional",
+     "topic": "exempt",
+     "text": "Area directors can award professional services under $50,000 and choose whether to take proposals.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "have the authority to award Professional Services Contracts of less than",
+     "cite": "§ 5-102(1)",
+     "url": "https://www.lakecountyil.gov/DocumentCenter/View/4447",
+     "read": "checked"
+    },
+    {
+     "id": "route:lkhdx-legal",
+     "topic": "exempt",
+     "text": "The buying rules leave out legal services and employment contracts with physicians.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "do not apply to the procurement of legal services or employment contracts",
+     "cite": "§ 1-102",
+     "url": "https://www.lakecountyil.gov/DocumentCenter/View/4447",
+     "read": "checked"
+    },
+    {
+     "id": "route:lkhdx-software",
+     "topic": "special",
+     "text": "The deputy executive director can sign up to five more years for existing computer equipment, phone equipment and software.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "existing data processing equipment, telecommunications equipment, and software services",
+     "cite": "§ 6-102(b)",
+     "url": "https://www.lakecountyil.gov/DocumentCenter/View/4447",
+     "read": "checked"
+    },
+    {
+     "id": "route:lkhdx-trial",
+     "topic": "special",
+     "text": "A trial or test of one supplier’s item may not need bids.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The materials manager reviews and approves each request.",
+     "quote": "A sole supplier’s item is needed for trial use or testing",
+     "cite": "§ 6-102(c)",
+     "url": "https://www.lakecountyil.gov/DocumentCenter/View/4447",
+     "read": "checked"
+    },
+    {
+     "id": "route:lkhdx-auction",
+     "topic": "special",
+     "text": "The health department can buy at an auction without bids.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Notice and competitive selection are not a requirement",
+     "cite": "§ 3-104",
+     "url": "https://www.lakecountyil.gov/DocumentCenter/View/4447",
+     "read": "checked"
+    },
+    {
+     "id": "route:lkhdx-government",
+     "topic": "contract",
+     "text": "The health department can buy or borrow goods from another public body outside these rules.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "The Health Department may sell to, acquire from, or use any goods belonging to another public",
+     "cite": "§ 10-102",
+     "url": "https://www.lakecountyil.gov/DocumentCenter/View/4447",
+     "read": "checked"
+    },
+    {
      "id": "policy:lch-quotes",
      "topic": "amount",
      "text": "From $5,000 to $30,000, the department gets three quotes whenever possible.",
@@ -3998,7 +4168,8 @@
     "file": "seed/rules/found/gov_il_lake-county-health-department-and-community-health-center.json"
    },
    "notes": [
-    "Section 4-101 also names a $35,000 line. Agora uses the lower one: ask which purchases the other covers."
+    "For computers, data processing and telecommunications, sealed bids start above $35,000 instead of $30,000 (§ 4-101).",
+    "Professional services: the area director can award under $50,000 without proposals. From $50,000 the department takes sealed proposals and the board of health approves (§ 5-102)."
    ],
    "missing": [],
    "law": {

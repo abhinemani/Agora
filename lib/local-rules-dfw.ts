@@ -126,7 +126,12 @@ export const DFW_POLICIES: LocalPolicy[] = [
       { id: "disd-coop", kind: "coop", step: "Check that the board has approved this co-op, and that the vendor's award covers this exact item.", from: null, above: false, text: "The board approves each co-op agreement first. The vendor has to hold the co-op's award for the exact goods, and at $250,000 the district compares three co-ops.", quote: "All interlocal agreements require board approval and must be approved by the Dallas ISD Board of Trustees, per CH (LOCAL).", source: doc("Dallas ISD Purchasing Manual", "https://resources.finalsite.net/images/v1790783638/dallasisdorg/pk0zcl7h9sa8pprgwghp/PurchasingManual_September2026_2.pdf", "September 2026", "official") },
     ],
     missing: ["A set number of quotes for local money under $100,000. The manual says three is prudent and doesn’t require it.", "The board's purchasing policy, CH (LOCAL)."],
-    notes: ["The manual sends staff to vendors the district has already awarded first, and says to compare three of them (section on end users, item 15c)."],
+    notes: [
+      "A catalog order under $500 with an awarded supplier goes out without a buyer's review, once the budget owner approves (section 9, item 9b).",
+      "Any technology purchase, pilots included, needs the technology office's approval first (section 9, item 6).",
+      "Buying from a single source needs Legal Services' approval at any amount, and the state education agency's when the money is federal (section 6).",
+      "Proof of insurance is required above $150,000, and at any amount for legal, medical and other licensed work (section 9, item 18).",
+      "The manual sends staff to vendors the district has already awarded first, and says to compare three of them (section on end users, item 15c)."],
   },
   {
     agency: "Fort Worth Independent School District", state: "TX", entity: "school_district", metro: "Dallas", read_on: "2026-12-26", main: doc("Fort Worth ISD procurement training for administrators", "https://resources.finalsite.net/images/v1789579029/fwisdorg/mu8er0fss5csgexc89qx/POFirst_AdministratorTraining_9-14-2026_1.pdf", "September 15, 2026", "official"),
@@ -258,7 +263,10 @@ export const DFW_POLICIES: LocalPolicy[] = [
       { id: "ntm-coop", kind: "coop", step: "Check that this co-op is on the district's approved list, and compare prices among co-ops.", from: null, above: false, text: "The district uses co-ops on its approved list, and compares prices among them. They can't be used for construction that needs sealed plans.", quote: "Departments must garner competition within cooperatives to obtain the best value for NTMWD. c. Cooperative contracts are prohibited from being used for construction projects when sealed plans and specifications are needed.", source: doc("North Texas Municipal Water District Finance Policies Manual, section 6", "https://www.ntmwd.com/DocumentCenter/View/1844/Finance-Policies-Manual-PDF", "September 2026", "official") },
     ],
     missing: ["Which co-ops are on the district's approved list."],
-    notes: [],
+    notes: [
+      "In an emergency outside the budget, the general manager can spend up to $25,000, the executive committee up to $100,000, and the board above that (§ 1.5).",
+      "Construction of $25,000 or more always goes through the procurement department (§ 6.2).",
+    ],
   },
   {
     agency: "Tarrant Regional Water District", state: "TX", entity: "special_district", metro: "Dallas", read_on: "2026-12-26", main: doc("Tarrant Regional Water District Purchasing and Procurement Policy", "https://www.trwd.com/wp-content/uploads/2025/12/201-Board-Approved-Purchasing-Policy.pdf", "January 1, 2026", "official"),

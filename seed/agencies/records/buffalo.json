@@ -689,6 +689,97 @@
      "read": "checked"
     },
     {
+     "id": "route:nftx-subscriptions",
+     "topic": "exempt",
+     "text": "The authority’s buying rules leave out periodicals, reference works and research tools.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "the purchase of periodicals, reference materials, treatises or professional",
+     "cite": "Definitions 23(A)",
+     "url": "https://metro.nfta.com/sites/default/files/DocLibMediaFileUpload/Procurement%20Info/Procurement%20Guidelines%202024.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:nftx-training",
+     "topic": "exempt",
+     "text": "The authority’s buying rules leave out membership fees, courses and conferences.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "the payment of membership fees, fees, or tuition associated with continuing",
+     "cite": "Definitions 23(B)",
+     "url": "https://metro.nfta.com/sites/default/files/DocLibMediaFileUpload/Procurement%20Info/Procurement%20Guidelines%202024.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:nftx-advertising",
+     "topic": "exempt",
+     "text": "The authority’s buying rules leave out advertising space and time.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "the purchase of advertising space or advertising time in any medium",
+     "cite": "Definitions 23(D)",
+     "url": "https://metro.nfta.com/sites/default/files/DocLibMediaFileUpload/Procurement%20Info/Procurement%20Guidelines%202024.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:nftx-catering",
+     "topic": "exempt",
+     "text": "The authority’s buying rules leave out catering.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "the purchase of catering services",
+     "cite": "Definitions 23(E)",
+     "url": "https://metro.nfta.com/sites/default/files/DocLibMediaFileUpload/Procurement%20Info/Procurement%20Guidelines%202024.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:nftx-utilities",
+     "topic": "exempt",
+     "text": "The chief financial officer can approve telephone, water, power and gas service without the board.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "may be purchased upon the authorization of the CFO or their",
+     "cite": "Article 30(A)",
+     "url": "https://metro.nfta.com/sites/default/files/DocLibMediaFileUpload/Procurement%20Info/Procurement%20Guidelines%202024.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:nftx-surplus",
+     "topic": "special",
+     "text": "The authority can buy surplus or used goods from a federal, state or local government without bids or quotes.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "The Authority may purchase surplus and second-hand supplies, materials or",
+     "cite": "Article 30(B)",
+     "url": "https://metro.nfta.com/sites/default/files/DocLibMediaFileUpload/Procurement%20Info/Procurement%20Guidelines%202024.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:nftx-waiver",
+     "topic": "special",
+     "text": "Two thirds of the board members present can set the buying rules aside for one purchase.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "special and limited circumstances",
+     "cite": "Article 24(A)",
+     "url": "https://metro.nfta.com/sites/default/files/DocLibMediaFileUpload/Procurement%20Info/Procurement%20Guidelines%202024.pdf",
+     "read": "checked"
+    },
+    {
      "id": "policy:nft-quotes",
      "topic": "amount",
      "text": "From $5,000 to $50,000, the authority gets at least three written quotes.",
@@ -777,7 +868,12 @@
     }
    ],
    "waiting": null,
-   "notes": [],
+   "notes": [
+    "Without competition, a contract over $1,000,000 also goes to the State Comptroller for review (article 12).",
+    "The board also approves single-source awards that add up to more than $150,000 a year to one supplier.",
+    "A general manager or director can award contracts under $15,000.",
+    "Goods with steel parts over $50,000 need American steel, and so do public works over $100,000 (article 2)."
+   ],
    "missing": [],
    "law": {
     "as": "NY special_district",

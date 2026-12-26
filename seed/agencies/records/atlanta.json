@@ -847,7 +847,10 @@
     "passages": 6,
     "file": "seed/rules/found/gov_ga_atlanta.json"
    },
-   "notes": [],
+   "notes": [
+    "Bidders must show they reached out to small, minority-owned and women-owned firms, or the bid is rejected. Sole-source, special and emergency buys are left out. As published in January 2022, this part of the code ends on December 31, 2026: ask whether it was renewed (§§ 2-1448, 2-1460).",
+    "On projects of $5,000,000 or more, the city can ask bidders to form a joint venture (§ 2-1450)."
+   ],
    "missing": [
     "The current text of the code on small purchases, on a site closed to automated readers, and how many quotes one needs.",
     "The city council's approval line. A 2017 audit puts service contracts over $100,000 before the council."

@@ -548,6 +548,58 @@
      "read": "checked"
     },
     {
+     "id": "route:wauksx-talent",
+     "topic": "special",
+     "text": "Waukesha County can skip competition for work that needs individual talent, training or professional skill.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The department of administration decides.",
+     "quote": "Creative or individual talents, scientific knowledge, special skills or training, artistic or professional skills are required.",
+     "cite": "County Code § 7-81(c)(2)(D)",
+     "url": "https://www.waukeshacounty.gov/media/bhyh5gc4/chapter-7-administration.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:wauksx-technical",
+     "topic": "special",
+     "text": "Waukesha County can skip competition for something technical or experimental.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The department of administration decides.",
+     "quote": "Is of a technical or experimental nature.",
+     "cite": "County Code § 7-81(c)(2)(C)",
+     "url": "https://www.waukeshacounty.gov/media/bhyh5gc4/chapter-7-administration.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:wauksx-chance",
+     "topic": "special",
+     "text": "Waukesha County can skip competition when a unique or opportune chance to buy comes up.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The department of administration decides.",
+     "quote": "A unique or opportune buying condition exists.",
+     "cite": "County Code § 7-81(c)(2)(E)",
+     "url": "https://www.waukeshacounty.gov/media/bhyh5gc4/chapter-7-administration.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:wauksx-nobids",
+     "topic": "special",
+     "text": "Waukesha County can buy without competing again after sealed bidding was tried and failed.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The department of administration decides.",
+     "quote": "After unsuccessful competitive sealed bidding.",
+     "cite": "County Code § 7-81(c)(4)",
+     "url": "https://www.waukeshacounty.gov/media/bhyh5gc4/chapter-7-administration.pdf",
+     "read": "checked"
+    },
+    {
      "id": "policy:wks-formal",
      "topic": "amount",
      "text": "At $25,000 or more, the county publishes a notice for bids or proposals where that is practicable.",
@@ -626,6 +678,8 @@
    ],
    "waiting": null,
    "notes": [
+    "Public work up to $25,000 goes to a prequalified bidder, and the public works director asks for three bids when practical (§ 7-15).",
+    "If the finance committee hasn't acted within 45 days, the county executive may (§ 7-87(c)(3)).",
     "The $25,000 is in 1990 dollars, and the purchasing director can raise it each year. Ask for the amount in use.",
     "The finance committee's review is for professional services only."
    ],

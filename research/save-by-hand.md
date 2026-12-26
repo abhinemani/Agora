@@ -2,7 +2,32 @@
 
 These sites bar automated reading, ask for a sign-in or show a person check, so Agora never downloads them. Open each one, save the page or file, and attach it in the project. Written by `npm run index:links`.
 
-## Start here: 111 that a rule or an agency's page in Agora already names
+## The short list: 20 documents that would help most
+
+If there is time for only a few, save these, from the top.
+
+- [ ] [Kaufman County: kaufmancounty.net](https://kaufmancounty.net/DocumentCenter/View/9910/Kaufman-County-Purchasing-Policy---121625), Dallas-Fort Worth. Kaufman County: no rules on file. This one file gives them all
+- [ ] [DART (Dallas Area Rapid Transit): dart.org](https://www.dart.org/docs/default-source/procurement/dartprocurementregulations.pdf), Dallas-Fort Worth. Dallas Area Rapid Transit: the full rulebook. Check that it includes the changes of August 26, 2025
+- [ ] [City of Allen: cms3.revize.com](https://cms3.revize.com/revize/allentx/Documents/Departments/Finance/Purchasing/Administrative%20Directive%20-%20Procurement%20Policy%202021.pdf), Dallas-Fort Worth. Allen: the city's own policy. Agora's rules for it rest on a bid document
+- [ ] [Dallas ISD: pol.tasb.org](https://pol.tasb.org/Policy/Download/361?filename=CH%28LOCAL%29.html&title=PURCHASING+AND+ACQUISITION), Dallas-Fort Worth. Dallas ISD: what the board approves
+- [ ] [City of Irving: City of Irving Code of Ordinances, Chapter 16, Article II — Purchasing](https://ecode360.com/45691503). Irving: the city's purchasing code itself
+- [ ] [City of Maricopa: Maricopa City Code, chapter 3.65](https://maricopa.municipal.codes/MCC/3.65.030), Phoenix. City of Maricopa: its $50,000 manager limit needs the exact words
+- [ ] [Adams 12 Five Star Schools: District Policy 3320: Procurement Competition Requirements (read with Policy 3300: Procurement Policies)](https://www.adams12.org/our-district/search-policies/policies/~board/3000-business/post/3320-procurement-competition-requirements), Denver. Adams 12 schools: read once, with no copy saved
+- [ ] [School District 27J: Bidding Requirements: DJE (read with DJE-R Bidding Vendors, DJG-R Support of Local Community Businesses, DJ-DJA Purchasing Authority, DJB-R, FED-R, and governance Policy 3.E)](https://www.sd27j.org/policy-details/~board/district-policies/post/bidding-requirements-dje), Denver. School District 27J: read once, with no copy saved
+- [ ] [Agency of Administration: Bulletin 3.5 procurement and contracting manual](https://aoa.vermont.gov/sites/aoa/files/documents/03-22-24_Revised_2023-12-07_Bulletin_3.5_Vermont_Edit_Manual.pdf), Vermont. Vermont is the one state with no limit on file for its own agencies
+- [ ] [District of Columbia (Office of Contracting and Procurement): D.C. Code title 2, chapter 3A, Procurement Practices Reform](https://code.dccouncil.gov/us/dc/council/code/titles/2/chapters/3A/index.full.html), Washington DC. The District of Columbia has no limit on file for its own agencies. The page holds the whole law
+- [ ] [Pennsylvania Bulletin: Notice 26-1830 likely 2027 bid thresholds (unconfirmed, page not opened)](https://www.pacodeandbulletin.gov/secure/pabulletin/data/vol56/56-50/1830.html), Pennsylvania. Pennsylvania's bid limits for 2027, for every local government there
+- [ ] [Harris County: Harris County Procurement Policy Manual](https://purchasing.harriscountytx.gov/Portals/purchasing/Documents/HC%20Local%20Procurement%20Policy%20-%20Final%20for%2010.30.2025.pdf?ver=v30ejYG-v2Wq95ECU5tz3A%3d%3d), Houston. Harris County, the largest county in Texas
+- [ ] [City of McKinney: Procurement manual](https://www.mckinneytexas.org/DocumentCenter/View/10132/Procurement-Services-Policy), Dallas-Fort Worth. McKinney: pages 52 to 54 on co-ops and page 71 on exemptions
+- [ ] [City of Chicago: Linked document (not opened)](https://codelibrary.amlegal.com/codes/chicago/latest/chicago_il/0-0-0-2600902), Chicago. Chicago's purchasing code, chapter 2-92
+- [ ] [Chicago Housing Authority: CHA Board Approved Procurement Policy](https://thecha.org/sites/default/files/2024-09/2022ProcurementPolicy_11.22_BoardApprovedPolicies.pdf), Chicago. Chicago Housing Authority: no rules on file
+- [ ] [Miami-Dade County: County Code Sec. 2-8.1 Contracts and purchases generally](https://www.municode.com/library/fl/miami_-_dade_county/codes/code_of_ordinances?nodeId=PTIIICOOR_CH2AD_ARTIINGE_S2-8.1COPUGE), Miami. Miami-Dade County's purchasing code
+- [ ] [City of Hollywood: 2026 Procurement Manual](https://hollywoodfl.org/DocumentCenter/View/18539/2026-Procurement-Manual?bidId=), Miami. Hollywood, Florida: no rules on file. This is the 2026 manual
+- [ ] [JEA: JEA Procurement Code 2025 with Resolution](https://www.jea.com/About/Procurement/Procurement_Code_2025_w_Resolution_5_27_25), Jacksonville. JEA, the utility in Jacksonville
+- [ ] [Montgomery County: COMCOR 11B, section](https://codelibrary.amlegal.com/codes/montgomerycounty/latest/montgomeryco_md_comcor/0-0-0-4495), Washington DC. Montgomery County, Maryland: its procurement regulations
+- [ ] [City of Johns Creek: City of Johns Creek Purchasing Policy](https://johnscreekga.gov/app/uploads/2024/03/purchasing-policy.pdf), Atlanta. Johns Creek, Georgia: no rules on file
+
+## Next: 111 that a rule or an agency's page in Agora already names
 
 - [ ] [City of Johns Creek: City of Johns Creek Purchasing Policy](https://johnscreekga.gov/app/uploads/2024/03/purchasing-policy.pdf), Atlanta. Site robots file names ClaudeBot, Claude-Web and anthropic-ai as barred
 - [ ] [Cobb County: Chapter 2 code changes, public hearing 2 draft](https://s3.amazonaws.com/cobbcounty.org.if-us-east-1/s3fs-public/2025-11/2025%20Nov%20Chapter%202%20PH2%20Draft.pdf), Atlanta. County robots file names ClaudeBot, Claude-Web and anthropic-ai as barred

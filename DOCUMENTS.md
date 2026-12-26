@@ -2,7 +2,7 @@
 
 The laws, codes, manuals, policies and contract papers Agora has collected, and the research done on them. Written by `npm run index:documents` from the README beside each set, so change those and run it again.
 
-**727 documents**, 636 of them read for a rule or a contract, and **301 research files**. **1608 more** were saved from the research's links and [nobody has read them yet](#saved-and-not-read-yet).
+**727 documents**, 636 of them read for a rule or a contract, and **302 research files**. **1608 more** were saved from the research's links and [nobody has read them yet](#saved-and-not-read-yet).
 
 What couldn't be stored, with its link and the reason, is under [Not kept here](seed/rules/source/README.md#not-kept-here).
 
@@ -367,6 +367,7 @@ What each file is, who made it and how far to trust it: [research/README.md](res
 - [received/metro-research-loose-files/denver-buying-rules-by-agency.json](research/received/metro-research-loose-files/denver-buying-rules-by-agency.json)
 - [received/metro-research-loose-files/phoenix-buying-rules-by-agency.json](research/received/metro-research-loose-files/phoenix-buying-rules-by-agency.json)
 - [save-by-hand.md](research/save-by-hand.md)
+- [save-first.csv](research/save-first.csv)
 - [What each agency's documents were found to say](seed/rules/found/): 289 agencies, waiting for a person to check
 - [The 50-state cooperative purchasing research](seed/states/source/)
 - [The co-op directory's sources and member lists](seed/coops/source/)

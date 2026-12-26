@@ -70,7 +70,7 @@ To add a package: `npm run store:research -- <folder>`, look at any email addres
 
 `found-links.csv` holds links found later, each with the document it stands in for: usually another official site that has it, or the nearest thing to it.
 
-`save-by-hand.md` is the list of what only a person can save, most useful first.
+`save-by-hand.md` is the list of what only a person can save. `save-first.csv` names the few at its top, picked by a person reading the list; one that gets saved drops off by itself.
 
 The `fetch documents` workflow does the same from GitHub, which can reach sites a cloud session can't. It leaves its results on a branch.
 

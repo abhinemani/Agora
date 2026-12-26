@@ -96,12 +96,15 @@ const txshare = byHand.filter((r) => new URL(r.link).hostname.endsWith("txshare.
 const listed = byHand.filter((r) => !txshare.includes(r)).sort((a, b) => score(b) - score(a));
 const first = listed.filter((r) => score(r) >= 6);
 const row = (r: Cells) => `- [ ] [${[r.agency, /^to save by hand$/i.test(r.document) ? new URL(r.link).hostname.replace(/^www\./, "") : r.document].filter(Boolean).join(": ").replace(/[[\]]/g, "") || r.link}](${r.link.replaceAll("(", "%28").replaceAll(")", "%29").replaceAll(" ", "%20")})${r.metro || r.state ? `, ${r.metro || r.state}` : ""}. ${r.reason.replace(/^A person has to save it\.\s*/, "")}`;
+/** The few a person picked as the most useful, in order. One that has since been saved drops off by itself. */
+const picks = readTable("research/save-first.csv").flatMap((p) => all.filter((r) => r.link === p.link && r.saved === "no").slice(0, 1).map((r) => ({ ...r, reason: p.why })));
 writeFileSync("research/save-by-hand.md", [
   "# Documents a person has to save",
   "",
   "These sites bar automated reading, ask for a sign-in or show a person check, so Agora never downloads them. Open each one, save the page or file, and attach it in the project. Written by `npm run index:links`.",
   "",
-  `## Start here: ${first.length} that a rule or an agency's page in Agora already names`, "", ...first.map(row), "",
+  `## The short list: ${picks.length} documents that would help most`, "", "If there is time for only a few, save these, from the top.", "", ...picks.map(row), "",
+  `## Next: ${first.length} that a rule or an agency's page in Agora already names`, "", ...first.map(row), "",
   `## The other ${listed.length - first.length}, most useful first`, "", ...listed.slice(first.length).map(row), "",
   "## TXShare", "", `${txshare.length} files on [TXShare's site](https://txshare.org), which shows programs a check. Its contracts are already in Agora with their numbers, suppliers and dates; these are the papers behind them.`, "",
 ].join("\n"));

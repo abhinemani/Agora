@@ -54,6 +54,7 @@ None of this is legal advice, and nothing on the site reads these files. A findi
 | `2026-12-26-25-metros-final` | Tucson, 11 of the 12 unfinished metros now finished, and newer versions of 13 metros sent before. Load these; the earlier versions are kept as they came. Rochester has not changed, so its file is in batch 5 |
 | `2026-12-26-22-texas-metros` | The main city and county of 22 smaller Texas metros: 44 agencies, 10 of them with a bid limit. For eleven of the metros it has links or names only, and nothing was read |
 | `2026-12-26-gemini-six-states` | Another assistant's answer on six states' own agencies, read from search results. Leads only: the rules Agora took came from the official sources |
+| `2026-12-26-50-states` | All 50 states and DC: 1,106 rows on state buying rules, 28,676 agency and co-op pairs, 368 co-ops and 1,206 sources. Not complete, and its read-me says what is missing. Its quotations came through a page reader |
 | `metro-research-loose-files` | The first three metros, as first sent, and a summary of six states' own agencies with no links, which is only leads |
 
 Many rows in the state files cite Agora's own pages, so they aren't a second source. Quotations came through a page reader that can shorten text: check one in its document before relying on it.

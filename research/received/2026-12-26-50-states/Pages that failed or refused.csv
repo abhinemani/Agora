@@ -1,0 +1,48 @@
+﻿state,link,what_happened
+Alabama,https://alison.legislature.state.al.us/files/pdf/eopa/purchcoop/PlaygroundMemo.pdf,"Not read. Our page-reading budget ran out, the site did not refuse."
+Alabama,https://law.counselstack.com/statute/al/41-4-171,"Not read. Our page-reading budget ran out, the site did not refuse."
+Alabama,https://alalm.sophicity.com/Assets/Files/LegalSelectedReadings/45.The-Competitive-Bid-Law-REVISED-2023_V2.pdf,"Not read. Our page-reading budget ran out, the site did not refuse."
+Arizona,https://www.azauditor.gov/sites/default/files/2026-06/USFR63025_0_0.pdf,"Opened, but the reader stops before the purchasing section."
+California,https://www.sco.ca.gov/Files-ARD-Local/new_informal_bid_limit_increase_pursuant_to_pcc22032.pdf,Failed to load (client error).
+California,https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=4526,Failed to load (client error). Legal publisher copy used.
+Colorado,https://osc.colorado.gov/sites/osc/files/documents/Unofficial%20Code%20&%20Rules%20Updated%2008-01-2026.pdf,Failed to load (client error).
+Florida,https://www.myfloridalegal.com/ag-opinions/counties-procurement-policies,"site returned an error, page not read"
+Florida,https://flrules.org/gateway/ruleNo.asp?id=60A-1.005,"page opened, but the rule was repealed 1-29-17 and shows no text"
+Florida,https://flsenate.gov/Session/Bill/2026/405/Analyses/h0405d.COM.PDF,document not found on the site
+Florida,https://flsenate.gov/Session/Bill/2026/803/Analyses/h0803z.IPA.PDF,document not found on the site
+Georgia,https://www.legis.ga.gov/api/legislation/document/20252026/230498,"opened, but no readable text"
+Georgia,https://www.legis.ga.gov/api/legislation/document/20252026/243259,"opened, but no readable text"
+Georgia,https://www.GaDOE.org/Finance-and-Business-Operations/Financial-Review/Documents/LUAS%20Manual/FMGLUA%20Chapt%20IV-4%20Purchases.pdf,"site returned an error, page not read"
+Georgia,https://pur.doas.ga.gov/gpm/MyWebHelp/content/georgia_procurement_manual/chapter_1/12/122/1221.htm,"not read, page-read limit reached"
+Iowa,https://iowadot.gov/media/13038/download?inline,spreadsheet of current and past construction limits; the reader could not open it. Worth opening by hand.
+Illinois,https://www.ilga.gov/legislation/ilcs/fulltext?DocName=005500050K5-1022,"site error, other ilga.gov page used"
+Illinois,https://ilga.gov/documents/legislation/ilcs/documents/006500050K8-9-1.htm,"site error, other ilga.gov page used"
+Illinois,https://www.ilga.gov/Legislation/ILCS/Articles?ActID=537&ChapterID=7&Print=True,"site error, section pages used"
+Illinois,https://my.ilga.gov/ftp/ILCS/Ch%200030/Act%200525/003005250F.html,"only the act title, no text"
+Indiana,https://iga.in.gov/ic/2026/Title_5.html,"Script-only page, no text"
+Indiana,https://iga.in.gov/ic/2026/Title_36/Article_1.pdf,"Script-only page, no text"
+Kansas,https://ksrevisor.gov/statutes/chapters/ch72/072_011_0051.html,site could not be read; publisher's copy used
+Massachusetts,https://www.mass.gov/doc/oig-charts-on-procurement-procedures-july-2025/download,"The site returned an error, nothing was read. The 2026 manual was used instead."
+Minnesota,https://mn.gov/admin/osp/other-purchasers/cpv/cpv-eligibility.jsp,sent to a bot check; not followed
+Montana,https://mca.legmt.gov/bills/mca/title_0070/chapter_0050/part_0230/section_0100/0070-0050-0230-0100.html,"Server error, twice. This is 7-5-2310, the county co-op section."
+New Mexico,https://nmonesource.com/nmos/nmsa/en/item/4378/index.do,The official statute site returned an error to the reader. No copy of that page was used.
+Nevada,https://www.leg.state.nv.us/nrs/NRS-333.html,"Opened, but the page is cut off before NRS 333.469."
+Nevada,https://www.leg.state.nv.us/nrs/nrs-338.html,"Opened, but the page is cut off before the bidding sections."
+Nevada,https://law.justia.com/codes/nevada/chapter-338/statute-338-143/,Failed to load (client error).
+New York,https://osc.ny.gov/node/72616,Page holds only a link to the bulletin; the bulletin PDF was read instead.
+Oklahoma,https://www.oklegislature.gov/cf_pdf/2025-26 ENR/SB/SB752 ENR.PDF,The site does not allow automated reading. Not fetched another way.
+Pennsylvania,https://www.pacodeandbulletin.gov/secure/pabulletin/data/vol56/56-50/1830.html,The site does not allow automated reading. This is the 2027 bid limit notice. Two associations that cite it were read instead.
+Pennsylvania,https://www.pacodeandbulletin.gov/Display/pabull?file=/secure/pabulletin/data/vol55/55-48/1617.html,The site does not allow automated reading. This is likely the 2026 bid limit notice.
+Pennsylvania,https://www.pa.gov/content/dam/copapwp-pagov/en/dgs/documents/costars/documents/title62.pdf,"The site returned an error, nothing was read."
+Pennsylvania,https://dgs.pa.gov/COSTARS/Member-Information/Documents/PotentialPurchaserMember.pdf,"Old address, redirects to a search page."
+Rhode Island,https://risos-apa-production-public.s3.amazonaws.com/DOA/REG_13095_20240126162203690.pdf,"Two tries stopped by fetch limits, not by the site"
+South Carolina,https://www.scstatehouse.gov/code/t11c035.php,"Opened, but the reader stops at 120,000 characters, in 11-35-1550. Articles 9, 19 and 21 could not be read there."
+South Carolina,https://www.procurement.sc.gov/files/Redline%202021%20MSDC%20compared%20to%20Procurement%20Code%20and%20Regs.pdf,Not read. The sections were read elsewhere and page reads were short. The site did not refuse.
+Tennessee,https://www.tn.gov/content/dam/tn/generalservices/documents/cpo/library/2026/Procurement_Procedures_Manual_ADA.pdf,"The page reader stops at 120,000 characters, before section 6.4 where the state purchase levels are."
+Vermont,https://aoa.vermont.gov/sites/aoa/files/documents/03-22-24_Revised_2023-12-07_Bulletin_3.5_Vermont_Edit_Manual.pdf,"Site error, nothing retrieved"
+Vermont,https://bgs.vermont.gov/sites/bgs/files/documents/Buyers%20Resource%20Guide%20-%20020926.pdf,"Site error, nothing retrieved"
+Vermont,https://aoa.vermont.gov/sites/aoa/files/Bulletins/3point5/3.5Rewrite121619FINAL.pdf,"Site error, nothing retrieved"
+Wisconsin,https://docs.legis.wisconsin.gov/statutes/statutes/59/v/52/29/a,"site could not be read, other page on the same site used"
+Wisconsin,https://docs.legis.wisconsin.gov/statutes/statutes/62.pdf,"cut off before 62.15, section page used"
+West Virginia,https://code.wvlegislature.gov/pdf/5G-1-3/,Shared fetch budget ran out.
+West Virginia,https://code.wvlegislature.gov/signed_bills/2024\2024-RS-SB544-SUB1_signed.pdf,"The site returned an error for this 2024 act, so any change it made was not checked."

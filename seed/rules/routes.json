@@ -15162,7 +15162,7 @@
    ],
    "min": null,
    "max": null,
-   "only": "Only legal notices, and subscriptions to newspapers, journals and periodicals",
+   "only": null,
    "conditions": [
     {
      "text": "Name the exemption and say why it fits when asking for approval.",
@@ -15197,7 +15197,7 @@
    ],
    "min": null,
    "max": null,
-   "only": "Only legal research",
+   "only": null,
    "conditions": [
     {
      "text": "Name the exemption and say why it fits when asking for approval.",
@@ -15233,7 +15233,7 @@
    ],
    "min": null,
    "max": null,
-   "only": "Only architects, engineers and related professions, under Board Policy F-40",
+   "only": null,
    "conditions": [
     {
      "text": "Name the exemption and say why it fits when asking for approval.",
@@ -15524,7 +15524,7 @@
    ],
    "min": null,
    "max": null,
-   "only": "Only renewing or maintaining software",
+   "only": null,
    "conditions": [
     {
      "text": "The purchasing manager is satisfied with the price and terms.",
@@ -15567,7 +15567,7 @@
    ],
    "min": null,
    "max": null,
-   "only": "Only training, advertising and professional recruiting",
+   "only": null,
    "conditions": [
     {
      "text": "The purchasing manager is satisfied with the price and terms.",
@@ -15753,7 +15753,7 @@
    ],
    "min": null,
    "max": null,
-   "only": "Only public art and museum artifacts",
+   "only": null,
    "conditions": [],
    "limits": [
     {
@@ -15789,7 +15789,7 @@
    ],
    "min": null,
    "max": null,
-   "only": "Only outside legal counsel and services",
+   "only": null,
    "conditions": [],
    "limits": [
     {
@@ -15862,7 +15862,7 @@
    ],
    "min": null,
    "max": null,
-   "only": "Only special instructors and performers",
+   "only": null,
    "conditions": [],
    "limits": [
     {
@@ -47671,7 +47671,7 @@
    ],
    "min": null,
    "max": null,
-   "only": "Only books and other materials of instruction",
+   "only": null,
    "conditions": [],
    "limits": [
     {
@@ -70884,7 +70884,7 @@
    ],
    "min": null,
    "max": null,
-   "only": "Only advertising",
+   "only": null,
    "conditions": [],
    "limits": [
     {
@@ -70926,7 +70926,7 @@
    ],
    "min": null,
    "max": null,
-   "only": "Only periodicals and publications",
+   "only": null,
    "conditions": [],
    "limits": [
     {
@@ -71095,7 +71095,7 @@
    ],
    "min": null,
    "max": null,
-   "only": "Only memberships in professional associations",
+   "only": null,
    "conditions": [],
    "limits": [
     {
@@ -71136,7 +71136,7 @@
    ],
    "min": null,
    "max": null,
-   "only": "Only the services of an artist",
+   "only": null,
    "conditions": [
     {
      "text": "Compare artists where that is possible, and write down why if it isn’t.",
@@ -71364,7 +71364,7 @@
    ],
    "min": null,
    "max": null,
-   "only": "Only advertising",
+   "only": null,
    "conditions": [],
    "limits": [],
    "approver": null,
@@ -71461,7 +71461,7 @@
    ],
    "min": null,
    "max": null,
-   "only": "Only sponsoring an event",
+   "only": null,
    "conditions": [],
    "limits": [],
    "approver": null,
@@ -71517,7 +71517,7 @@
    ],
    "min": null,
    "max": null,
-   "only": "Only insurance",
+   "only": null,
    "conditions": [],
    "limits": [],
    "approver": null,
@@ -71574,7 +71574,7 @@
    ],
    "min": null,
    "max": null,
-   "only": "Only dues and memberships",
+   "only": null,
    "conditions": [],
    "limits": [],
    "approver": null,
@@ -71633,7 +71633,7 @@
    ],
    "min": null,
    "max": null,
-   "only": "Only paid performances",
+   "only": null,
    "conditions": [],
    "limits": [],
    "approver": null,
@@ -71695,7 +71695,7 @@
    ],
    "min": null,
    "max": null,
-   "only": "Only used goods",
+   "only": null,
    "conditions": [],
    "limits": [
     {
@@ -71732,7 +71732,7 @@
    ],
    "min": null,
    "max": null,
-   "only": "Only outside seminars, conferences and courses",
+   "only": null,
    "conditions": [],
    "limits": [],
    "approver": null,
@@ -71830,7 +71830,7 @@
    ],
    "min": null,
    "max": null,
-   "only": "Only what the US Postal Service sells",
+   "only": null,
    "conditions": [],
    "limits": [],
    "approver": null,
@@ -90289,7 +90289,7 @@
    ],
    "min": null,
    "max": null,
-   "only": "Only construction management contracts",
+   "only": null,
    "conditions": [
     {
      "text": "Decide in advance, in writing, that sealed bids aren’t practical or a good deal.",
@@ -90344,7 +90344,7 @@
    ],
    "min": null,
    "max": null,
-   "only": "Only design-build construction contracts",
+   "only": null,
    "conditions": [
     {
      "text": "Have a licensed architect or engineer advise on it first.",
@@ -93021,7 +93021,7 @@
    ],
    "min": null,
    "max": null,
-   "only": "Only advertising the city chooses to run",
+   "only": null,
    "conditions": [],
    "limits": [
     {
@@ -93061,7 +93061,7 @@
    ],
    "min": null,
    "max": null,
-   "only": "Only arbitration, litigation and expert witness services",
+   "only": null,
    "conditions": [],
    "limits": [],
    "approver": {
@@ -93096,7 +93096,7 @@
    ],
    "min": null,
    "max": null,
-   "only": "Only art and performances",
+   "only": null,
    "conditions": [],
    "limits": [
     {
@@ -93135,7 +93135,7 @@
    ],
    "min": null,
    "max": null,
-   "only": "Only taxes, permits, fees and assessments",
+   "only": null,
    "conditions": [],
    "limits": [],
    "approver": {
@@ -93170,7 +93170,7 @@
    ],
    "min": null,
    "max": null,
-   "only": "Only shipping, delivery and postage",
+   "only": null,
    "conditions": [],
    "limits": [],
    "approver": {
@@ -93203,7 +93203,7 @@
    ],
    "min": null,
    "max": null,
-   "only": "Only insurance",
+   "only": null,
    "conditions": [],
    "limits": [],
    "approver": {
@@ -93238,7 +93238,7 @@
    ],
    "min": null,
    "max": null,
-   "only": "Only dues, licenses and accreditation",
+   "only": null,
    "conditions": [],
    "limits": [],
    "approver": {
@@ -93274,7 +93274,7 @@
    ],
    "min": null,
    "max": null,
-   "only": "Only publications and subscriptions to them",
+   "only": null,
    "conditions": [],
    "limits": [],
    "approver": {
@@ -93343,7 +93343,7 @@
    ],
    "min": null,
    "max": null,
-   "only": "Only training and conventions for city staff",
+   "only": null,
    "conditions": [],
    "limits": [],
    "approver": {
@@ -93381,7 +93381,7 @@
    ],
    "min": null,
    "max": null,
-   "only": "Only utility and telecommunications services",
+   "only": null,
    "conditions": [],
    "limits": [
     {
@@ -93421,7 +93421,7 @@
    ],
    "min": null,
    "max": null,
-   "only": "Only service animals and animal care",
+   "only": null,
    "conditions": [],
    "limits": [],
    "approver": {
@@ -93455,7 +93455,7 @@
    ],
    "min": null,
    "max": null,
-   "only": "Only translation and interpretation",
+   "only": null,
    "conditions": [],
    "limits": [],
    "approver": {

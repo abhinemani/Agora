@@ -1,0 +1,618 @@
+
+
+
+
+<!DOCTYPE html>
+<!--[if IE 8]><html class="no-js lt-ie9 lt-ie10" lang="en"><![endif]-->
+<!--[if IE 9]><html class="no-js lt-ie10" lang="en"><![endif]-->
+<!--[if gt IE 9]><!-->
+<html class="no-js" lang="en">
+<!--<![endif]-->
+
+<html>
+<head><meta charset="utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><title>
+	MARTA
+</title><link rel="icon" href="./images/marta-icon.png" /><meta name="description" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <!-- Place favicon.ico and apple-touch-icon.png in the root directory -->
+
+    <link rel="stylesheet" href="styles/main.css" />
+
+    
+
+    
+    
+    
+    <title>jQuery UI Accordion - Default functionality</title>
+    <link rel="stylesheet" href="styles/jquery-ui-1.12.1.css" />
+    
+    
+    
+
+
+    
+    <style>
+        .sofware {
+            background-color: #646464;
+            color: #ff7225;
+        }
+    </style>
+</head>
+<body>
+    
+<div class="aspNetHidden">
+
+</div>
+
+<div class="aspNetHidden">
+
+	
+</div>
+        <header class="site-header">
+            <div class="container">
+                <div class="site-header__primary">
+                    <div class="row">
+                        <div class="col-xs-12 col-md-4 col-lg-3">
+                            <div class="brand">
+                                <h1><a class="brand__link" href="http://www.itsmarta.com">MARTA</a></h1>
+                            </div>
+                            <a class="main-nav__trigger js-main-nav__trigger" href="http://www.itsmarta.com">Menu</a>
+                        </div>
+                        <div class="col-xs-12 col-md-8 col-lg-9">
+                            <div class="main-nav js-main-nav">
+                                <ul class="main-nav__nav">
+                                    <li class="main-nav__level1"><a tabindex="0" href="http://www.itsmarta.com/planatrip.aspx">Plan a Trip</a> </li>
+                                    <li class="main-nav__level1" tabindex="0">
+                                        <div class="main-nav__dropdown-trigger"><span class="main-nav__label-with-arrow">Get to Know MARTA</span> </div>
+                                        <div class="main-nav__dropdown">
+                                            <div class="row">
+                                                <div class="col-xs-12 col-sm-3">
+                                                    <!--Col1-->
+                                                    <div class="main-nav__dropdown-highlight">
+                                                        <div class="main-nav__schedule">
+                                                            <div class="main-nav__schedule-heading">Train Hours</div>
+                                                            <ul class="main-nav__schedule-list">
+                                                                <li>Weekday: 4:45 AM - 1 AM</li>
+                                                                <li>Weekend: 6 AM - 1 AM</li>
+                                                            </ul>
+                                                        </div>
+                                                        <div class="main-nav__schedule">
+                                                            <div class="main-nav__schedule-heading">Train Frequency</div>
+                                                            <ul class="main-nav__schedule-list">
+                                                                <li>Rush Hours: 10 min<br>
+                                                                    <i>(6-9AM & 3-7PM)</i></li>
+                                                                <li>Non-Rush Hour: 15 min</li>
+                                                                <li>Nights &amp; Weekends: 20 min</li>
+                                                            </ul>
+                                                        </div>
+                                                        <div class="main-nav__schedule">
+                                                            <div class="main-nav__schedule-heading">Bus Hours</div>
+                                                            <ul class="main-nav__schedule-list">
+                                                                <li>Weekday: 5 AM - 1 AM</li>
+                                                                <li>Weekend: 5 AM - 12:30 AM</li>
+                                                            </ul>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                                <div class="col-xs-12 col-sm-3">
+                                                    <!--Col2-->
+                                                    <div class="main-nav__category">
+                                                        <div class="main-nav__category-heading">System Information</div>
+                                                        <ul class="main-nav__category-list">
+                                                            <li><a tabindex="0" href="http://www.itsmarta.com/train-stations-and-schedules.aspx" target="_self">Train Stations &amp; Schedules</a> </li>
+                                                            <li><a tabindex="0" href="http://www.itsmarta.com/railline-schedules.aspx" target="_self">Train Lines &amp; Schedules</a> </li>
+                                                            <li><a tabindex="0" href="http://www.itsmarta.com/Atlanta-Street-Car-Info.aspx" target="_self">Atlanta Streetcar Route Information</a> </li>
+                                                            <li><a tabindex="0" href="http://www.itsmarta.com/bus-schedules.aspx" target="_self">Bus Routes &amp; Schedules</a> </li>
+                                                            <li><a tabindex="0" title="Accessible Services" href="http://www.itsmarta.com/marta-mobility.aspx" target="_self">Accessible Services</a>
+                                                                <br />
+                                                            </li>
+                                                            <li><a tabindex="0" href="http://www.itsmarta.com/holiday-operating-schedule.aspx" target="_self">Holiday Operating Schedule</a> </li>
+                                                            <li><a tabindex="0" href="http://www.itsmarta.com/regional-connections.aspx" target="_self">Regional Connections/Maps</a> </li>
+                                                            <li><a tabindex="0" href="http://www.itsmarta.com/singletracking.aspx" target="_self">Service Updates - Single tracking</a> </li>
+                                                            <li><a tabindex="0" href="http://www.martaalerts.com/Logon.aspx" target="_blank">Sign-up for MARTA Alerts</a> </li>
+                                                            <li><a tabindex="0" href="http://www.itsmarta.com/elevator-and-escalators.aspx" target="_self">Elevator & Escalator Updates</a> </li>
+                                                            <li><a tabindex="0" href="http://www.itsmarta.com/getting-to-airport.aspx" target="_self">Getting to &amp; from the Airport</a> </li>
+                                                        </ul>
+                                                    </div>
+                                                    <div class="main-nav__category">
+                                                        <div class="main-nav__category-heading">Why MARTA?</div>
+                                                        <ul class="main-nav__category-list">
+                                                            <li><a tabindex="0" href="http://www.itsmarta.com/benefits-public-transit.aspx" target="_self">Benefits of Public Transit</a> </li>
+                                                            <li><a href="http://www.itsmarta.com/moremarta.aspx" target="_self">More MARTA</a></li>
+                                                        </ul>
+                                                    </div>
+                                                    <div class="main-nav__category">
+                                                        <div class="main-nav__category-heading">Latest Videos</div>
+                                                        <ul class="main-nav__category-list">
+                                                            <li><a tabindex="0" title="MARTA Youtube Channel" href="https://www.youtube.com/user/itsmartanews?feature=mhum" target="_blank">MARTA Youtube Channel</a> </li>
+                                                        </ul>
+                                                    </div>
+                                                </div>
+                                                <div class="col-xs-12 col-sm-3">
+                                                    <!--Col3-->
+                                                    <div class="main-nav__category">
+                                                        <div class="main-nav__category-heading">Trip Ideas</div>
+                                                        <ul class="main-nav__category-list">
+                                                            <li><a tabindex="0" href="http://www.itsmarta.com/food-bar-crawl.aspx" target="_self">Food &amp; Bar Crawl</a> </li>
+                                                            <li><a tabindex="0" href="http://www.itsmarta.com/history-tour.aspx" target="_self">History Tour</a> </li>
+                                                            <li><a tabindex="0" href="http://www.itsmarta.com/music-venues.aspx" target="_self">Music Venues</a> </li>
+                                                            <li><a tabindex="0" href="http://www.itsmarta.com/outdoor-escapes.aspx" target="_self">Outdoor Escapes</a> </li>
+                                                            <li><a tabindex="0" href="http://www.itsmarta.com/scavenger-hunt.aspx" target="_self">Scavenger Hunt</a> </li>
+                                                            <li><a tabindex="0" href="http://www.itsmarta.com/sights-worth-seeing.aspx" target="_self">Sights Worth Seeing</a> </li>
+                                                        </ul>
+                                                    </div>
+                                                    <div class="main-nav__category">
+                                                        <div class="main-nav__category-heading">Mobile Apps</div>
+                                                        <ul class="main-nav__category-list">
+                                                            <li><a tabindex="0" href="http://www.itsmarta.com/marta-on-the-go.aspx" target="_self">MARTA On the Go</a> </li>
+                                                            <li><a tabindex="0" href="http://www.itsmarta.com/marta-see-say.aspx" target="_self">MARTA See & Say</a> </li>
+                                                            <li><a tabindex="0" href="http://www.itsmarta.com/app-developer-resources.aspx" target="_self">App Developer Resources</a> </li>
+                                                        </ul>
+                                                    </div>
+                                                </div>
+                                                <div class="col-xs-12 col-sm-3">
+                                                    <!--Col4-->
+                                                    <div class="main-nav__category">
+                                                        <div class="main-nav__category-heading">Helpful Articles</div>
+                                                        <ul class="main-nav__category-list">
+                                                            <li><a tabindex="0" title="How to Ride Guide" href="https://itsmarta.com/uploadedfiles/RideGuideJULY2018v3.pdf" target="_blank">How to Ride Guide</a> </li>
+                                                            <li><a tabindex="0" title="Take Your bike for a Ride" href="https://itsmarta.com/bring-your-bike.aspx" target="_self">Take Your Bike For A Ride</a> </li>
+                                                            <li><a tabindex="0" href="https://itsmarta.com/common-questions.aspx" target="_self">Common Questions</a> </li>
+                                                            <li><a tabindex="0" href="https://itsmarta.com/lost-and-found.aspx" target="_self">Lost &amp; Found Items</a> </li>
+                                                            <li><a tabindex="0" href="https://itsmarta.com/photography-and-film.aspx" target="_self">Photography &amp; Film Policy</a> </li>
+                                                            <li><a tabindex="0" href="https://itsmarta.com/ride-with-respect.aspx" target="_self">Ride with Respect</a> </li>
+                                                            <li><a tabindex="0" href="https://itsmarta.com/safety-and-security.aspx" target="_self">Safety &amp; Security</a> </li>
+                                                            <li><a tabindex="0" href="https://itsmarta.com/traveling-with-kids-pets.aspx" target="_self">Riding with Kids and Pets</a> </li>
+                                                        </ul>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </li>
+                                    <li class="main-nav__level1" tabindex="0">
+                                        <div class="main-nav__dropdown-trigger"><span class="main-nav__label-with-arrow">Fares &amp; Reload</span> </div>
+                                        <div class="main-nav__dropdown">
+                                            <div class="row">
+                                                <div class="col-xs-12 col-sm-3">
+                                                    <div class="main-nav__category">
+                                                        <div class="main-nav__category-heading">Breeze Cards</div>
+                                                        <ul class="main-nav__category-list">
+                                                            <li><a tabindex="0" href="https://itsmarta.com/how-to-guide.aspx" target="_self">Using Your Breeze Card</a> </li>
+                                                            <li><a tabindex="0" href="https://itsmarta.com/where-to-buy.aspx" target="_self">Where to Buy</a> </li>
+                                                            <li><a tabindex="0" href="https://itsmarta.com/manage-your-cards.aspx" target="_self">Managing Your Cards and Balances</a> </li>
+                                                            <li><a tabindex="0" href="https://itsmarta.com/place-group-order.aspx" target="_self">Place Group Orders</a> </li>
+                                                        </ul>
+                                                    </div>
+                                                    <div class="main-nav__category">
+                                                        <div class="main-nav__category-heading">Breeze Tickets</div>
+                                                        <ul class="main-nav__category-list">
+                                                            <li><a href="https://itsmarta.com/breeze-tickets.aspx" target="_self">Breeze Tickets Information</a> </li>
+                                                            <li><a href="http://www.breezecard.com/" target="_blank">Breezecard.com</a> </li>
+                                                        </ul>
+                                                    </div>
+                                                </div>
+                                                <div class="col-xs-12 col-sm-3">
+                                                    <div class="main-nav__category">
+                                                        <div class="main-nav__category-heading">Fare Programs</div>
+                                                        <ul class="main-nav__category-list">
+                                                            <li><a tabindex="0" href="https://itsmarta.com/fare-programs.aspx" target="_self">Overview</a> </li>
+                                                            <li><a tabindex="0" href="https://itsmarta.com/reduced-fare-program.aspx" target="_self">Reduced Fare Program</a> </li>
+                                                            <li><a tabindex="0" href="https://itsmarta.com/mobility-fares.aspx" target="_self">Mobility Fares</a> </li>
+                                                            <li><a tabindex="0" href="https://itsmarta.com/passpartnership.aspx" target="_self">Partnership Program</a> </li>
+                                                            <li><a tabindex="0" href="https://itsmarta.com/university-program.aspx" target="_self">University Program</a> </li>
+                                                            <li><a tabindex="0" href="https://itsmarta.com/student-program.aspx" target="_self">Student Program (K-12)</a> </li>
+                                                            <li><a tabindex="0" href="https://itsmarta.com/group-discount.aspx" target="_self">Group Discount</a> </li>
+                                                        </ul>
+                                                    </div>
+                                                </div>
+                                                <div class="col-xs-12 col-sm-2">
+                                                    <div class="main-nav__category">
+                                                        <div class="main-nav__category-heading">Parking</div>
+                                                        <ul class="main-nav__category-list">
+                                                            <li><a tabindex="0" href="https://itsmarta.com/parking-availability.aspx" target="_self">Parking Availability</a> </li>
+                                                            <li><a tabindex="0" href="https://itsmarta.com/parking-fees.aspx" target="_self">Parking Fees</a> </li>
+                                                            <li><a tabindex="0" href="parking.aspx" target="_self">Key Parking Status</a> </li>
+                                                        </ul>
+                                                    </div>
+                                                </div>
+                                                <div class="col-xs-12 col-sm-4">
+                                                    <div class="main-nav__banner banner">
+                                                        <img class="responsive-image"
+                                                            alt="Banner" src="images/breeze-cool1.jpg" />
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </li>
+                                    <li class="main-nav__level1" tabindex="0">
+                                        <div class="main-nav__dropdown-trigger"><span class="main-nav__label-with-arrow">More</span> </div>
+                                        <div class="main-nav__dropdown">
+                                            <div class="row">
+                                                <div class="col-xs-12 col-sm-3">
+                                                    <div class="main-nav__category">
+                                                        <div class="main-nav__category-heading">About MARTA</div>
+                                                        <ul class="main-nav__category-list">
+                                                            <li><a tabindex="0" href="https://itsmarta.com/marta-leadership.aspx" target="_self">Leadership</a> </li>
+                                                            <li><a tabindex="0" title="History &amp; Vision" href="https://itsmarta.com/marta-history-vision.aspx" target="_self">History & Vision</a> </li>
+                                                            <li><a tabindex="0" href="https://itsmarta.com/MARTA-at-a-Glance.aspx" target="_self">MARTA at a Glance</a> </li>
+                                                            <li><a tabindex="0" href="https://itsmarta.com/uploadedfiles/ServiceStandardsFY18_2017-10-05.pdf " target="_blank">MARTA Service Standards</a> </li>
+                                                            <li><a tabindex="0" href="https://itsmarta.com/kpihome.aspx" target="_self">Key Performance Indicators</a> </li>
+                                                            <li><a tabindex="0" href="https://itsmarta.com/marta-in-your-community.aspx" target="_self">MARTA in Your Community</a> </li>
+                                                            <li><a tabindex="0" href="https://itsmarta.com/marta-Sustainability.aspx" target="_self">MARTA Sustainability</a> </li>
+                                                            <li><a tabindex="0" href="http://www.itsmarta.com/marta-ems.aspx" target="_self">MARTA EMS</a> </li>
+                                                            <li><a tabindex="0" href="https://itsmarta.com/News-Press.aspx" target="_self">News &amp;  Press</a> </li>
+                                                            <li><a tabindex="0" href="https://itsmarta.com/reports-and-publications.aspx" target="_self">Reports &amp; Publications</a> </li>
+                                                            <li><a tabindex="0" href="https://itsmarta.com/EventCalendar.aspx" target="_self">Calendar of Events</a> </li>
+                                                            <li><a tabindex="0" href="https://itsmarta.com/public-hearings-meetings.aspx" target="_self">Public Hearings and Meetings</a> </li>
+                                                        </ul>
+                                                    </div>
+                                                    <div class="main-nav__category">
+                                                        <div class="main-nav__category-heading">Board of Directors</div>
+                                                        <ul class="main-nav__category-list">
+                                                            <li><a tabindex="0" href="https://itsmarta.com/bod-overview.aspx" target="_self">Board Leadership and Overview</a> </li>
+                                                            <li><a tabindex="0" title="Board Documents" href="http://www.itsmarta.com/board-documents.aspx" target="_self">Board Documents</a> </li>
+                                                        </ul>
+                                                    </div>
+                                                    <div class="main-nav__category">
+                                                        <div class="main-nav__category-heading">Projects</div>
+                                                        <ul class="main-nav__category-list">
+                                                            <li><a tabindex="0" href="https://itsmarta.com/current-projects.aspx" target="_self">Projects Overview</a> </li>
+                                                        </ul>
+                                                    </div>
+                                                </div>
+                                                <div class="col-xs-12 col-sm-3">
+                                                    <div class="main-nav__category">
+                                                        <div class="main-nav__category-heading">Careers at MARTA</div>
+                                                        <ul class="main-nav__category-list">
+                                                            <li><a tabindex="0" href="https://itsmarta.com/how-to-apply.aspx" target="_self">How to Apply</a> </li>
+                                                            <li><a tabindex="0" title="Current Job Openings" href="https://itsmarta.com/current-job-openings.aspx" target="_self">Current Job Openings</a> </li>
+                                                            <li><a tabindex="0" href="https://itsmarta.com/marta-internship-program.aspx" target="_self">MARTA Internship Program</a> </li>
+                                                            <li><a tabindex="0" href="https://itsmarta.com/benefits.aspx" target="_self">Benefits</a> </li>
+                                                            <li><a tabindex="0" href="https://itsmarta.com/culture.aspx" target="_self">Culture</a> </li>
+                                                        </ul>
+                                                    </div>
+                                                    <div class="main-nav__category">
+                                                        <div class="main-nav__category-heading">Diversity &amp; Inclusion</div>
+                                                        <ul class="main-nav__category-list">
+                                                            <li><a tabindex="0" title="Overview" href="https://itsmarta.com/deo-overview.aspx" target="_self">Overview</a> </li>
+                                                            <li><a tabindex="0" href="https://itsmarta.com/affirmative-action-plan.aspx" target="_self">Affirmative Action Plan</a> </li>
+                                                            <li><a tabindex="0" href="https://itsmarta.com/dbe-program.aspx" target="_self">Disadvantaged Business Enterprises (DBE) Program</a> </li>
+                                                            <li><a tabindex="0" href="https://itsmarta.com/marta-accessibility-committee.aspx" target="_self">MARTA Accessibility Committee</a> </li>
+                                                        </ul>
+                                                    </div>
+                                                    <div class="main-nav__category">
+                                                        <div class="main-nav__category-heading">Employee Links</div>
+                                                        <ul class="main-nav__category-list">
+                                                            <li><a tabindex="0" href="http://www.itsmarta.com/employee-portal.aspx " target="_self">Employee Portal</a> </li>
+                                                            <li><a tabindex="0" href="https://itsmarta.com/marta-pension-information.aspx" target="_self">Pension Information</a> </li>
+                                                        </ul>
+                                                    </div>
+                                                </div>
+                                                <div class="col-xs-12 col-sm-3">
+                                                    <div class="main-nav__category">
+                                                        <div class="main-nav__category-heading">MARTA Police</div>
+                                                        <ul class="main-nav__category-list">
+                                                            <li><a tabindex="0" href="https://itsmarta.com/police-overview.aspx" target="_self">Overview</a> </li>
+                                                            <li><a tabindex="0" href="https://itsmarta.com/police-mission.aspx" target="_self">Our Mission</a> </li>
+                                                            <li><a tabindex="0" href="https://itsmarta.com/chief-of-police.aspx" target="_self">Chief of Police</a> </li>
+                                                            <li><a tabindex="0" href="https://itsmarta.com/mpd-operations.aspx" target="_self">Police Operations</a> </li>
+                                                            <li><a tabindex="0" href="https://itsmarta.com/mpd-administration2.aspx" target="_self">Police Administration</a> </li>
+                                                            <li><a tabindex="0" href="https://itsmarta.com/crimestats.aspx" target="_self">Crime Analysis</a> </li>
+                                                            <li><a tabindex="0" href="https://itsmarta.com/join-the-force.aspx" target="_self">Join the Force</a> </li>
+                                                            <li><a tabindex="0" href="https://itsmarta.com/awards-and-recognition.aspx" target="_self">Awards &amp; Recognition</a> </li>
+                                                            <li><a tabindex="0" href="https://itsmarta.com/office-professional-standards.aspx" target="_self">Compliments &amp; Complaints</a> </li>
+                                                            <li><a tabindex="0" href="https://itsmarta.com/police-community-outreach.aspx" target="_self">Community Outreach</a> </li>
+                                                            <li><a tabindex="0" href="https://itsmarta.com/police-FAQs.aspx" target="_self">FAQs</a> </li>
+                                                        </ul>
+                                                    </div>
+                                                    <div class="main-nav__category">
+                                                        <div class="main-nav__category-heading">Transit Oriented Development</div>
+                                                        <ul class="main-nav__category-list">
+                                                            <li><a tabindex="0" href="http://www.itsmarta.com/tod.aspx" target="_self">TOD</a> </li>
+                                                            <li><a tabindex="0" title="Real Estate" href="https://itsmarta.com/real-estate.aspx" target="_self">Real Estate</a> </li>
+                                                            <li><a tabindex="0" href="http://www.itsmarta.com/artbound1.aspx" target="_self">Artbound</a> </li>
+                                                            <li><a tabindex="0" href="http://www.itsmarta.com/tod-staff.aspx" target="_self">Contacts</a> </li>
+                                                            
+                                                        </ul>
+                                                    </div>
+                                                </div>
+                                                <div class="col-xs-12 col-sm-3">
+                                                    <div class="main-nav__category">
+                                                        <div class="main-nav__category-heading">Procurement</div>
+                                                        <ul class="main-nav__category-list">
+                                                            <li><a tabindex="0" href="/Default.aspx" target="_self">Overview</a> </li>
+                                                            <li><a tabindex="0" href="/CurrentOpportunities.aspx" target="_self">Current Opportunities</a> </li>
+                                                            <li><a tabindex="0" href="/BidResults.aspx" target="_self">Bid Results</a> </li>
+                                                            <li><a tabindex="0" href="/RecentlyAwarded.aspx" target="_self">Recently Awarded</a> </li>
+                                                            <li><a tabindex="0" href="/CONTRACTCANCELLED.aspx" target="_self">Cancelled Opportunities </a> </li>
+                                                            <li><a tabindex="0" href="/AnticipatedProcurement.aspx" target="_self">Anticipated Procurement</a> </li>
+                                                            <li><a tabindex="0" href="/iSupplierRegistration.aspx" target="_self">iSupplier Registration</a> </li>
+                                                            <li><a tabindex="0" href="/iSupplierLogin.aspx" target="_self">iSupplier Login</a> </li>
+                                                           </ul>
+                                                    </div>
+                                                    <div class="main-nav__category">
+                                                        <div class="main-nav__category-heading">Advertising</div>
+                                                        <ul class="main-nav__category-list">
+                                                            <li><a tabindex="0" href="https://itsmarta.com/advertising-on-marta.aspx" target="_self">Advertising on MARTA</a> </li>
+                                                        </ul>
+                                                    </div>
+                                                    <div class="main-nav__category">
+                                                        <div class="main-nav__category-heading">Contact</div>
+                                                        <ul class="main-nav__category-list">
+                                                            <li><a tabindex="0" href="https://itsmarta.com/helpful-numbers.aspx" target="_self">Helpful Phone #s &amp; Emails</a> </li>
+                                                            <li><a tabindex="0" href="https://itsmarta.com/mailing-address.aspx" target="_self">Mailing Addresses</a> </li>
+                                                            <li><a tabindex="0" href="https://www.itsmarta.com/ht_login.aspx" target="_self">Comments &amp; Suggestions</a> </li>
+                                                            <li><a tabindex="0" href="https://itsmarta.com/lost-found.aspx" target="_self">Lost Item Inquiry Form</a> </li>
+                                                        </ul>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </header>
+        <div class="l-page">
+            <div class="mantle mantle--procurement">
+                <div class="container">
+                    <div class="row">
+                        <div class="col-xs-12">
+                            <h2 class="mantle__heading">
+                                <br>
+                                <div class="mantle__heading-slash mantle__heading-slash--yellow"></div>
+                                <div class="mantle__heading-text">
+                                    MARTA
+                                    <br>
+                                    Bid Portal
+                                </div>
+                            </h2>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="l-page-body">
+                <div class="container">
+                    <div class="row">
+                        <div class="col-xs-12 col-sm-3 col-lg-3">
+                            <div class="l-sidebar">
+                                <div class="subnav">
+                                    <div class="subnav__list">
+                                        <ul class="subnav__primary">
+                                            <li><a id="Home" href="../Default.aspx">General Information</a></li>
+                                            <li><a id="Overview" href="../Overview.aspx">Bid Overview</a>
+                                                
+                                                <ul style="background-color: #343434;">
+                                                    
+                                                    <li><a id="CurrentOpportunities" href="../CurrentOpportunities.aspx">Current Opportunities</a></li>
+                                                    <li><a id="BidResults" href="../BidResults.aspx">Bid Results</a></li>
+                                                    <li><a id="RecentlyAwarded" href="../RecentlyAwarded.aspx">Recently Awarded</a></li>
+                                                     <li><a id="ContractCancelled" href="../CONTRACTCANCELLED.aspx">Cancelled Opportunities</a></li>
+                                                    
+                                                    <li><a id="Hlogin"></a></li>
+                                                </ul>
+                                            </li>
+                                            </li>
+                                            <li><a id="TermsConditions" href="../TermsConditions.aspx">Terms & Conditions</a></li>
+                                            <li><a id="IndustryDay" href="../IndustryDay.aspx">Industry Days</a></li>
+                                            <li><a id="AnticipatedProcurement" href="../AnticipatedProcurement.aspx">Anticipated Procurements</a></li>
+                                            <li><a id="iSupplier" href="../iSupplierRegistration.aspx">iSupplier Portal</a>
+                                                <ul style="background-color: #343434;">
+                                                    <li><a id="iSupplierLogin" href="../iSupplierLogin.aspx">iSupplier Login</a></li>
+                                                </ul>
+                                            </li>
+                                              <li><a tabindex="0" href="https://forms.office.com/g/1a5VEuNdYC" target="_blank">Request for Assistance</a> </li>
+                                                      
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-xs-12 col-sm-8 col-md-offset-1 col-md-8 col-lg-8">
+                            <div class="l-main">
+                                <div class="introduction">
+
+                                    <div class="introduction__content content">
+                                        
+    <h1>General Information</h1>
+    <hr />
+    <br />
+    <span id="ContentPlaceHolder1_lblBody"><div class="ExternalClassAFF110FA275E479DAD59E2EE46FA990C"><p>When you collaborate with MARTA, you're not just securing a deal; you're embracing an opportunity to touch the lives of millions of riders every week. Imagine the impact and the immense satisfaction of knowing that your organization is playing a pivotal role in connecting dreams, destinations, and communities across metro Atlanta.</p><p>High-value contracts? Absolutely! But beyond that, it's the value of being a part of a larger mission. A mission to ensure that every individual in metro Atlanta has access to dependable and top-notch transit services.</p><p>So, let's make a difference together! We warmly invite you to be a part of our journey, to co-create a future where transit isn't just about moving from point A to B, but about enriching lives and fostering connections. Partner with us and let's drive a brighter, more connected Atlanta!<br></p><h2>Contracts &amp; Procurement</h2><p>MARTA's procurement method, which primarily revolves around a competitive quote or bid process, is a strategic approach designed to uphold both fairness and efficiency. By casting a wide net and inviting submissions from various vendors, we aim to maintain a comprehensive understanding of the market's offerings.</p><p>This inclusivity guarantees that every interested party, regardless of size or stature, has the opportunity to present their proposal. It is our way of promoting diversity, encouraging competition, and ensuring that innovation and value propositions are not overlooked.</p><p>Once all submissions are received, they undergo a thorough evaluation. Beyond just the cost, we consider other vital factors such as quality, vendor experience, timeline feasibility, and post-sales support. This holistic evaluation ensures that the selected option isn't just the cheapest, but rather the one that offers the best overall value and compatibility with MARTA's operational requirements and long-term goals.</p><p>By adopting this approach, MARTA reaffirms its commitment to transparency, fiscal responsibility, and its pursuit of partnerships that are beneficial not just for the organization but also for the communities we serve.<br></p><p>
+      <br>
+   </p><div class="faqs"><div class="faqs__items"><div class="faqs__item js-expando">
+            <a class="faqs__question js-expando__trigger js-expando__trigger--later" aria-expanded="false" href="#">Contact information for CPM</a>
+            <div class="faqs__answer js-expando__content" aria-expanded="false"><div class="content"><ul><li>Jacqueline A. Holland (Assistant General Manager, AGM)</li><li>Rickey Beasley (Director of CPEI Contract Management) - rbeasley1@itsmartac.om</li><li>Roderick Lyles (Sr. Manager of Materials) -<span style="color&#58;#0072c6;">rlyles@itsmarta.com</span></li><li>Jacquelyn H. Bentley (Sr. Manager of Purchasing &amp; Procurement Project Support) -<span style="color&#58;#0072c6;">jbentley@itsmarta.com</span></li><li>Peris Cannon (Manager of Contracts) -&#160;<span style="color&#58;#0072c6;">pcannon@itsmarta.com</span></li><li>Adrianna Holland (Manager of Invoicing) - aholland1@itsmarta.com</li><li>Charlette DavisonMoore (Manager of Contracts) -&#160;<span style="color&#58;#0072c6;">cdavison@itsmarta.com</span>&#160;</li><li>Nicci Golden (Purchasing Card Administrator) -<span style="color&#58;#0072c6;">ngolden@itsmarta.com</span></li></ul> 
+                  <br> 
+               </div>
+               <br>
+            </div><div class="faqs__item js-expando">
+               <a class="faqs__question js-expando__trigger js-expando__trigger--later" aria-expanded="false" href="#">Solicitation Methods</a>
+               <div class="faqs__answer js-expando__content" aria-expanded="false"><div class="content"><p>There are a few ways we solicit goods and services from potential vendors&#58; </p><ul><li>Request for Quotations (RFQ)</li><li>Sealed Bids (IFB)</li><li>Request for Proposals (RFP)</li><li>GSA/State Procurements</li><li>Emergency Procurements </li></ul></div>
+                  <br>
+               </div></div><div class="faqs__item js-expando">
+               <a class="faqs__question js-expando__trigger js-expando__trigger--later" aria-expanded="false" href="#">Vendor Selection</a>
+               <div class="faqs__answer js-expando__content" aria-expanded="false"><div class="content"><p>Along with general solicitation, there are also a few ways we select vendors to solicit directly&#58; </p><ul><li>Using our vendor database</li><li>Soliciting planholders from prior contracts</li><li>Following leads from requester recommendations</li><li>Following leads from DEO recommendations</li><li>Using industry publications</li><li>Using other transit properties</li><li>Conducting market research online</li></ul></div>
+                  <br>
+               </div></div><div class="faqs__item js-expando">
+               <a class="faqs__question js-expando__trigger js-expando__trigger--later" aria-expanded="false" href="#">Directly Notifying Vendors of Solicitations</a>
+               <div class="faqs__answer js-expando__content" aria-expanded="false"><div class="content"><p>In certain cases, preferred vendors will receive direct or early notice of upcoming solicitations. For solicitations greater than $100K&#58; </p><ul><li>Solicitations are advertised in the AJC Legal Notice section</li><li>Recommended vendors receive advanced notice </li></ul></div>
+                  <br>
+               </div></div><div class="faqs__item js-expando">
+               <a class="faqs__question js-expando__trigger js-expando__trigger--later" aria-expanded="false" href="#">For solicitations less than $200K&#58; </a>
+               <div class="faqs__answer js-expando__content" aria-expanded="false"><div class="content"><ul><li>Recommended vendors receive copies of the RFQ via email, fax or regular mail</li></ul></div>
+                  <br>
+               </div></div><div class="faqs__item js-expando">
+               <a class="faqs__question js-expando__trigger js-expando__trigger--later" aria-expanded="false" href="#">General Notification</a>
+               <div class="faqs__answer js-expando__content" aria-expanded="false"><div class="content"><p>Prospective vendors can also view any current opportunities in a few places&#58; </p><ul><li>
+                           <a href="https&#58;//www.glga.org/" target="_blank">Local Government Access Marketplace</a></li><li>Our 
+                           <a href="https&#58;//martabid.marta.net/CurrentOpportunities.aspx" target="_blank">Current Opportunities</a> page</li></ul></div>
+                  <br>
+               </div></div><div class="faqs__item js-expando">
+               <a class="faqs__question js-expando__trigger js-expando__trigger--later" aria-expanded="false" href="#">Bid Package Content </a>
+               <div class="faqs__answer js-expando__content" aria-expanded="false"><div class="content"><p>Every solicitation comes with five key components that help prospective vendors work through the bidding process thoroughly and accurately. </p><ul><li>Instructions for bidders/proponents/quoters</li><li>Terms and conditions of the contract</li><li>Scope of work or technical requirements</li><li>Forms for bidding and submitting proposals/quotes</li><li>Disadvantage Business Enterprise (DBE) Goal</li></ul></div>
+                  <br>
+               </div></div></div></div><h2>Invitations for&#160;Sealed Bid (IFB)</h2><p>In&#160;<span style="font-size&#58;10pt;line-height&#58;107%;font-family&#58;&quot;segoe ui&quot;, sans-serif;">these cases, bids are actively and transparently sought from the public. After careful assessment, a firm-fixed price contract, which may be a lump sum or based on unit price, is awarded. The chosen bidder is not just selected based on price alone, but also on their ability to adhere to the essential terms and conditions outlined in the Invitation for Bids.</span><br></p><div class="faqs"><div class="faqs__items"><div class="faqs__item js-expando">
+               <a class="faqs__question js-expando__trigger js-expando__trigger--later" aria-expanded="false" href="#">Submitting Your Information</a>
+               <div class="faqs__answer js-expando__content" aria-expanded="false"><div class="content"><p>A completed bid requires the following&#58; </p><ul><li>Bid/Proposal/Quote Form</li><li>Certification of No Conflict of Interest</li><li>Statement of Business Qualifications</li><li>List of Proposed Subcontractors</li><li>DEO Requirements and DBE Participation Certification</li><li>Any other Required Information requested in the instructions</li></ul></div>
+                  <br>
+               </div></div><div class="faqs__item js-expando">
+               <a class="faqs__question js-expando__trigger js-expando__trigger--later" aria-expanded="false" href="#">Time</a>
+               <div class="faqs__answer js-expando__content" aria-expanded="false"><div class="content"><p>Processing for sealed bids takes approximately 120 days.</p></div>
+                  <br>
+               </div></div><div class="faqs__item js-expando">
+               <a class="faqs__question js-expando__trigger js-expando__trigger--later" aria-expanded="false" href="#">Sealed Bid Evaluation </a>
+               <div class="faqs__answer js-expando__content" aria-expanded="false"><div class="content"><p>Evaluation always starts with the lowest bid. Responsibility is determined by MARTA’s requesting office and whether the vendor is capable of performing the contract. Responsiveness is determined by MARTA’s Legal Department, and bid submittals must&#58; </p><ul><li>Meet all material terms and conditions</li><li>Take no exceptions</li><li>Acknowledge all addenda</li></ul></div>
+                  <br>
+               </div></div></div></div><h2>Request for Proposal (RFP)</h2><p>When engaging in procurement, there are instances where the decision isn't solely based on price. Instead, we utilize negotiated procurements, a comprehensive method that evaluates various factors in addition to the price. Factors such as the quality of the goods or services, the reputation of the provider, and their track record in the industry are taken into consideration. Typically, this method is favored by us, especially when procuring professional services, as it provides a more holistic assessment of potential vendors.<br></p><div class="faqs"><div class="faqs__items"><div class="faqs__item js-expando">
+               <a class="faqs__question js-expando__trigger js-expando__trigger--later" aria-expanded="false" href="#">Evaluation Factors</a>
+               <div class="faqs__answer js-expando__content" aria-expanded="false"><div class="content"><p>The requesting office is responsible for identifying the evaluation factors and their relative importance. These factors are tailored to each procurement and may include (but are not limited to) the following&#58; </p><ul><li>Quality and responsiveness of proposal</li><li>Approach</li><li>Organization, personnel and facilities</li><li>Cost</li></ul></div>
+                  <br>
+               </div></div><div class="faqs__item js-expando">
+               <a class="faqs__question js-expando__trigger js-expando__trigger--later" aria-expanded="false" href="#">Time</a>
+               <div class="faqs__answer js-expando__content" aria-expanded="false"><div class="content"><p>Processing for proposals takes approximately 180 days.</p></div>
+                  <br>
+               </div></div><div class="faqs__item js-expando">
+               <a class="faqs__question js-expando__trigger js-expando__trigger--later" aria-expanded="false" href="#">Request for Proposals Evaluation </a>
+               <div class="faqs__answer js-expando__content" aria-expanded="false"><div class="content"><p>Request for Proposals are reviewed by evaluation teams and are awarded based on pre-established criteria. The RFPs are negotiable.</p></div>
+                  <br>
+               </div></div></div></div><h2>Other Matters</h2><div class="faqs"><div class="faqs__items"><div class="faqs__item js-expando">
+               <a class="faqs__question js-expando__trigger js-expando__trigger--later" aria-expanded="false" href="#">MARTA Procurement Procedure Manual</a>
+               <div class="faqs__answer js-expando__content" aria-expanded="false"><div class="content">
+                     <span id="ms-rterangecursor-start"></span><a href="https&#58;//itsmarta.com/uploadedFiles/Procurement-Procedure-Manual-Updated-10.2.26-REV-3.5.pdf" target="_blank" title="MARTA Procurement Procedure Manual"><span id="ms-rterangecursor-end"></span>MARTA Procurement Procedure Manual</a> </div></div></div><div class="faqs__item js-expando">
+               <a class="faqs__question js-expando__trigger js-expando__trigger--later" aria-expanded="false" href="#">Bid Protest Procedures</a>
+               <div class="faqs__answer js-expando__content" aria-expanded="false"><div class="content">
+                     <a href="https&#58;//itsmarta.com/uploadedfiles/Bid%20Protest%20Procedure.pdf" target="_blank" title="Bid Protest Procedures">Bid Protest Procedures</a> </div></div></div><div class="faqs__item js-expando">
+               <a class="faqs__question js-expando__trigger js-expando__trigger--later" aria-expanded="false" href="#">Code of Ethics</a>
+               <div class="faqs__answer js-expando__content" aria-expanded="false"><div class="content">
+                     <a href="https&#58;//www.itsmarta.com/uploadedFiles/More/About_MARTA/Code%20of%20Ethics%2010-10-24.pdf" target="_blank" title="Code of Ethics">Code of Ethics</a> </div>
+                  <br>
+               </div></div><div class="faqs__item js-expando"> 
+               <a class="faqs__question js-expando__trigger js-expando__trigger--later" aria-expanded="false" href="#">MARTA Corporate Compliance &amp; Engagement Program</a> 
+               <div class="faqs__answer js-expando__content" aria-expanded="false"><div class="content"> 
+                     <a href="https&#58;//www.itsmarta.com/dbe-program.aspx" target="_blank">MARTA Corporate Compliance &amp; Engagement Program</a> </div></div></div><div class="faqs__item js-expando">
+               <a class="faqs__question js-expando__trigger js-expando__trigger--later" aria-expanded="false" href="#">Conflicts of Interest</a>
+               <div class="faqs__answer js-expando__content" aria-expanded="false"><div class="content"><p>Depending on their roles and connections, certain individuals are prohibited from having an interest in MARTA's procurement. These individuals include&#58; </p><ul><li>Members of the Board of Directors</li><li>Officers</li><li>MARTA employees</li><li>Elected, appointed and employed officials or employees of the State of Georgia or of a governing body, instrumentality or political subdivision within the territory comprising the Counties of Fulton, Dekalb, Clayton and Gwinnett</li><li>Relatives of a person described above</li><li>Members of or delegates to the Congress of the U.S.</li><li>People who are or who, during the past 6 months, have been members of the Board of Directors, officer, MARTA employees or employed by or on behalf of the bidder<br></li></ul></div>Contractors may utilize the attached 
+                  <a href="https&#58;//itsmarta.com/uploadedFiles/MARTA%20Contractor%20Conflict%20of%20Interest%20Guidance.pdf" target="_blank">guidance document</a> to assist with understanding and proactively disclosing actual or perceived conflicts of interest.<br></div></div></div></div>
+      <br> 
+   </div></div></span>
+
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+        <footer class="site-footer">
+            <div class="site-footer__primary">
+                <div class="container">
+                    <div class="row">
+                        <div class="col-xs-12 col-sm-6 col-md-8">
+                            <div class="row">
+                                <div class="col-xs-12 col-md-6">
+                                    <div class="site-footer__mission">
+                                        <h4 class="site-footer__heading">Our Mission</h4>
+                                        <p>To spur economic growth, enhance the lives of all citizens and lead the way to a less congested and more connected future.</p>
+                                    </div>
+                                </div>
+                                <div class="col-xs-12 col-md-6">
+                                    <div class="site-footer__quick-links">
+                                        <h4 class="site-footer__heading">Quick Links</h4>
+                                        <ul>
+                                            <li><a href="https://www.itsmarta.com/marta-leadership.aspx" tabindex="0">About MARTA</a> </li>
+                                            <li><a href="https://www.itsmarta.com/employee-portal.aspx" tabindex="0">Employee Links</a> </li>
+                                            <li><a href="https://www.itsmarta.com/how-to-apply.aspx" tabindex="0">Careers</a> </li>
+                                            <li><a href="https://www.itsmarta.com/deo-overview.aspx" tabindex="0">Diversity & Inclusion</a> </li>
+                                            <li><a href="https://www.itsmarta.com/police-overview.aspx" tabindex="0">MARTA Police</a> </li>
+                                            <li><a href="https://www.itsmarta.com/tod-overview.aspx" tabindex="0">Transit Oriented Development</a> </li>
+                                            <li><a href="https://www.itsmarta.com/procurement-overview.aspx" tabindex="0">Procurement</a> </li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-xs-12 col-sm-6 col-md-4">
+                            <div class="row">
+                                <div class="col-xs-12">
+                                    <div class="site-footer__contact">
+                                        <h4 class="site-footer__heading">Contact</h4>
+                                        <ul>
+                                            <li tabindex="0">
+                                                <div class="site-footer__contact-label">Route & Schedule Info</div>
+                                                <div class="site-footer__contact-number">404-848-5000 </div>
+                                            </li>
+                                            <li tabindex="0">
+                                                <div class="site-footer__contact-label">Customer Service</div>
+                                                <div class="site-footer__contact-number">404-848-5000 </div>
+                                            </li>
+                                            <li tabindex="0">
+                                                <div class="site-footer__contact-label">MARTA Police</div>
+                                                <div class="site-footer__contact-number">404-848-4900</div>
+                                            </li>
+                                        </ul>
+                                    </div>
+                                    <div class="social-links">
+                                        <ul class="social-links__items">
+                                            <li class="social-links__item"><a class="social-links__item-link social-links__item-link--tw"
+                                                href="https://twitter.com/MARTASERVICE" title="”Service”" target="_blank" tabindex="0">MARTA Service</a> </li>
+
+                                            <li class="social-links__item"><a class="social-links__item-link social-links__item-link--tw"
+                                                href="https://twitter.com/CEOMARTA" title="”CEO”" target="_blank" tabindex="0">CEO</a> </li>
+
+                                            <li class="social-links__item"><a class="social-links__item-link social-links__item-link--fb"
+                                                href="https://www.facebook.com/pages/MARTA/64214098113?v=wall" title="Facebook page" target="_blank" tabindex="0">Facebook</a> </li>
+                                            <li class="social-links__item"><a class="social-links__item-link social-links__item-link--ig"
+                                                href="https://www.instagram.com/marta_explorer/" title="Instagram page" target="_blank" tabindex="0">Instagram</a> </li>
+                                            <li class="social-links__item"><a class="social-links__item-link social-links__item-link--li"
+                                                href="https://www.linkedin.com/company/metropolitan-atlanta-rapid-transit-authority" title="LinkedIN page" target="_blank" tabindex="0">LinkedIn</a> </li>
+                                            <li class="social-links__item"><a class="social-links__item-link social-links__item-link--pt"
+                                                href="https://www.pinterest.com/MARTATRANSIT/" title="Pinterest page" target="_blank" tabindex="0">Pinterest</a> </li>
+                                            <li class="social-links__item"><a class="social-links__item-link social-links__item-link--yt"
+                                                href="https://www.youtube.com/user/itsmartanews?feature=mhum" title="YouTube page" target="_blank" tabindex="0">YouTube</a> </li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="site-footer__secondary">
+                <div class="container">
+                    <div class="row">
+                        <div class="col-xs-12">
+                            <div class="site-footer__secondary-nav">
+                                <ul>
+                                    <li><a href="https://www.itsmarta.com/privacy-and-legal.aspx" tabindex="0">Privacy and Legal</a> </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </footer>
+        <a class="back-to-top js-back-to-top"  href="#">      
+    <div class="back-to-top__text">Back to top</div>
+</a>
+
+
+        
+
+
+        
+        
+
+        
+
+        
+
+        
+
+    </form>
+</body>
+</html>

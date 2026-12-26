@@ -1,0 +1,303 @@
+{
+ "metro": "Richmond",
+ "read_date": "2026-12-26",
+ "federal_and_state": [
+  {
+   "layer": "Federal",
+   "covers": "No quotes needed",
+   "rule": "$15,000 or less. An agency may certify its own limit up to $50,000 each year, in writing, if it meets the rule's conditions and state or local law allows it.",
+   "citation": "2 CFR 200.320(a)(1); amount from FAR 2.101, effective October 1, 2025",
+   "link": "https://www.law.cornell.edu/cfr/text/2/200.320"
+  },
+  {
+   "layer": "Federal",
+   "covers": "Quotes",
+   "rule": "Above $15,000 to $350,000: price or rate quotes from an adequate number of qualified sources",
+   "citation": "2 CFR 200.320(a)(2); amount from FAR 2.101",
+   "link": "https://www.federalregister.gov/documents/2025/08/27/2025-16412/"
+  },
+  {
+   "layer": "Federal",
+   "covers": "Formal",
+   "rule": "Above $350,000: public notice and formal competition",
+   "citation": "2 CFR 200.320(b)",
+   "link": "https://www.law.cornell.edu/cfr/text/2/200.320"
+  },
+  {
+   "layer": "Federal",
+   "covers": "Contracts already in place",
+   "rule": "Agencies are encouraged to use intergovernmental and inter-entity agreements, and documented use of them meets the federal competition rules",
+   "citation": "2 CFR 200.318(e)",
+   "link": "https://www.law.cornell.edu/cfr/text/2/200.318"
+  },
+  {
+   "layer": "Federal",
+   "covers": "When it applies",
+   "rule": "Only when the purchase uses federal grant money, including money passed through a state. The agency follows its own written rules and the federal ones, so the stricter line decides.",
+   "citation": "2 CFR 200.318(a)",
+   "link": "https://www.law.cornell.edu/cfr/text/2/200.318"
+  },
+  {
+   "layer": "Virginia",
+   "covers": "Cities, counties, towns and other public bodies",
+   "rule": "Formal bids or negotiation above $200,000 for goods and nonprofessional services, and above $80,000 for professional services. Below that, the buyer's own written small purchase procedures decide.",
+   "citation": "Va. Code 2.2-4303(G), last amended 2024",
+   "link": "https://law.lis.virginia.gov/vacode/title2.2/chapter43/section2.2-4303/"
+  },
+  {
+   "layer": "Virginia",
+   "covers": "The same buyers: construction",
+   "rule": "Formal process above $300,000 for construction that is not transportation work, and above $25,000 for transportation work.",
+   "citation": "Va. Code 2.2-4303(G), last amended 2024",
+   "link": "https://law.lis.virginia.gov/vacode/title2.2/chapter43/section2.2-4303/"
+  },
+  {
+   "layer": "Virginia",
+   "covers": "School districts, authorities and special districts",
+   "rule": "The same public body limits apply. The act covers authorities, boards and political subdivisions created by law. The page gives no separate figures.",
+   "citation": "Va. Code 2.2-4303(G)",
+   "link": "https://law.lis.virginia.gov/vacode/title2.2/chapter43/section2.2-4303/"
+  },
+  {
+   "layer": "Virginia",
+   "covers": "Towns under 3,500 people",
+   "rule": "Mostly outside the procurement act.",
+   "citation": "Va. Code 2.2-4343(A)(9)",
+   "link": "https://law.lis.virginia.gov/vacodefull/title2.2/chapter43/"
+  },
+  {
+   "layer": "Virginia",
+   "covers": "All public bodies: co-ops",
+   "rule": "Another public body's contract may be used if its solicitation said it was a cooperative procurement. Architect and engineer services and most construction are excluded. Federal contracts are open for goods and nonprofessional services when federal rules allow.",
+   "citation": "Va. Code 2.2-4304",
+   "link": "https://law.lis.virginia.gov/vacode/2.2-4304/"
+  },
+  {
+   "layer": "To check in the state record",
+   "covers": "Virginia",
+   "rule": "The page gives no school figures. The statute's limits apply to every public body.",
+   "citation": "Checked December 26, 2026",
+   "link": "https://agora.ethoslabs.us/rules/va"
+  },
+  {
+   "layer": "To check in the state record",
+   "covers": "Virginia",
+   "rule": "The page's note and its listing disagree on whether co-op contracts can cover roofing or only roof repair from July 1, 2026.",
+   "citation": "Checked December 26, 2026",
+   "link": "https://agora.ethoslabs.us/rules/va"
+  },
+  {
+   "layer": "To check in the state record",
+   "covers": "Virginia",
+   "rule": "A city or county with its own adopted purchasing policy follows that policy, which may be stricter.",
+   "citation": "Checked December 26, 2026",
+   "link": "https://agora.ethoslabs.us/rules/va"
+  }
+ ],
+ "agencies": [
+  {
+   "metro": "Richmond",
+   "agency": "City of Richmond",
+   "type": "city",
+   "county": "",
+   "completeness": "Rules not found",
+   "contracts_it_can_use": "Not found",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": null,
+   "no_quote_rule": "Not found",
+   "quote_rule": "Not found",
+   "formal_bid_starts_at": null,
+   "formal_rule": "Not found",
+   "elected_or_board_approval_above": null,
+   "who_approves": "Not found",
+   "exceptions": "Not found",
+   "local_preference": "Not found",
+   "local_document_on_federal_money": "Not found",
+   "state_rule": "Virginia needs formal bids or negotiation above $200,000 for goods and nonprofessional services, and above $80,000 for professional services. The state sets no quotes step for local buyers; written local procedures do. Another public body's contract may be used if its solicitation said it was a cooperative procurement (Va. Code 2.2-4304).",
+   "which_rule_decides_local_money": "Not settled: the local formal limit was not found. State law sets the line at $200,000, and the agency may be stricter.",
+   "with_federal_grant_money": "Can't be worked out until the local limits are found. Federal lines: quotes above $15,000, formal above $350,000.",
+   "document_title": "City Code Chapter 21, Public Procurement",
+   "document_number": "",
+   "effective_or_revision_date": "",
+   "source_link": "https://library.municode.com/va/richmond/codes/code_of_ordinances?nodeId=PTIICICO_CH21PUPR_ARTVIIIETPUCO",
+   "read_date": "2026-12-26",
+   "pages_cited": "",
+   "not_confirmed": [
+    "no-quote limit",
+    "quote rules",
+    "formal bid limit",
+    "who approves",
+    "co-op rules"
+   ],
+   "notes": "The rules are in City Code Chapter 21, on a code site that has to be opened by hand. The city's own procurement page was opened and shows no dollar limits. The last part of that page was not read. Three searches turned up no city manual with limits. The code link goes to the ethics article of Chapter 21.",
+   "document_has_personal_details": true,
+   "exact_quotes": [],
+   "save_by_hand": [
+    {
+     "link": "https://library.municode.com/va/richmond/codes/code_of_ordinances?nodeId=PTIICICO_CH21PUPR_ARTVIIIETPUCO",
+     "reason": "code site is not opened by our tools"
+    }
+   ]
+  },
+  {
+   "metro": "Richmond",
+   "agency": "Henrico County",
+   "type": "county",
+   "county": "Henrico",
+   "completeness": "Partial",
+   "contracts_it_can_use": "Can buy from another public body's contract if that solicitation said it was a cooperative procurement (Section 16-49(b)). Can buy goods and nonprofessional services from federal GSA contracts (Section 16-49(d)).",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": null,
+   "no_quote_rule": "Not found",
+   "quote_rule": "Not found",
+   "formal_bid_starts_at": null,
+   "formal_rule": "The county code gives no dollar figure for goods and services. Section 16-45(c) points to the limits in Code of Virginia 2.2-4303(G). Construction using more than $50,000 in state funds needs sealed bids or competitive negotiation.",
+   "elected_or_board_approval_above": null,
+   "who_approves": "The purchasing director awards contracts for the board of supervisors, except construction expected to exceed $200,000 and professional services expected to exceed $80,000 (Section 16-43(a)).",
+   "exceptions": "Not found",
+   "local_preference": "Not found",
+   "local_document_on_federal_money": "Not found",
+   "state_rule": "Virginia needs formal bids or negotiation above $200,000 for goods and nonprofessional services, and above $80,000 for professional services. The state sets no quotes step for local buyers; written local procedures do. Another public body's contract may be used if its solicitation said it was a cooperative procurement (Va. Code 2.2-4304).",
+   "which_rule_decides_local_money": "Not settled: the local formal limit was not found. State law sets the line at $200,000, and the agency may be stricter.",
+   "with_federal_grant_money": "Can't be worked out until the local limits are found. Federal lines: quotes above $15,000, formal above $350,000.",
+   "document_title": "County Code Chapter 16, Public Procurement",
+   "document_number": "Chapter 16",
+   "effective_or_revision_date": "2024-05-29",
+   "source_link": "https://henrico.gov/pdfs/countyattorney/Chpt016PublicProcurement.pdf",
+   "read_date": "2026-12-26",
+   "pages_cited": "",
+   "not_confirmed": [
+    "no-quote limit",
+    "quote rules",
+    "dollar figure for formal bids on goods and services",
+    "Procurement Manual"
+   ],
+   "notes": "The county also has a Procurement Manual, named on its purchasing page with no link. It was not found.",
+   "document_has_personal_details": false,
+   "exact_quotes": [
+    {
+     "topic": "Formal bid",
+     "section": "16-45(c)",
+     "page": "",
+     "text": "more than $50,000.00 in state funds",
+     "link": "https://henrico.gov/pdfs/countyattorney/Chpt016PublicProcurement.pdf"
+    },
+    {
+     "topic": "Who approves",
+     "section": "16-43(a)",
+     "page": "",
+     "text": "expected to exceed $200,000.00",
+     "link": "https://henrico.gov/pdfs/countyattorney/Chpt016PublicProcurement.pdf"
+    },
+    {
+     "topic": "Who approves",
+     "section": "16-43(a)",
+     "page": "",
+     "text": "expected to exceed $80,000.00",
+     "link": "https://henrico.gov/pdfs/countyattorney/Chpt016PublicProcurement.pdf"
+    },
+    {
+     "topic": "Co-ops and other governments' contracts",
+     "section": "16-49(b)",
+     "page": "",
+     "text": "specified that the procurement was a cooperative procurement",
+     "link": "https://henrico.gov/pdfs/countyattorney/Chpt016PublicProcurement.pdf"
+    }
+   ],
+   "save_by_hand": []
+  }
+ ],
+ "coop_memberships": [],
+ "documents": [
+  {
+   "agency": "City of Richmond",
+   "document": "City Code Chapter 21, Public Procurement",
+   "date": "",
+   "link": "https://library.municode.com/va/richmond/codes/code_of_ordinances?nodeId=PTIICICO_CH21PUPR_ARTVIIIETPUCO",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Code site is not opened by our tools",
+   "personal_details": "Yes: check before posting"
+  },
+  {
+   "agency": "City of Richmond",
+   "document": "Procurement Services, About Us",
+   "date": "",
+   "link": "https://rva.gov/procurement-services/about-us",
+   "kind": "Web page",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "Yes: check before posting"
+  },
+  {
+   "agency": "City of Richmond",
+   "document": "Procurement Services home",
+   "date": "",
+   "link": "https://rva.gov/node/448",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Richmond",
+   "document": "Supplier Registration Guide",
+   "date": "2025-05",
+   "link": "https://www.rva.gov/sites/default/files/2025-05/Supplier%20Registration%20Guide.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Richmond",
+   "document": "Purchase Terms and Conditions",
+   "date": "2019-09",
+   "link": "https://rva.gov/sites/default/files/2019-09/PurchaseTermsAndConditions.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Henrico County",
+   "document": "County Code Chapter 16, Public Procurement",
+   "date": "2024-05-29",
+   "link": "https://henrico.gov/pdfs/countyattorney/Chpt016PublicProcurement.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Henrico County",
+   "document": "Purchasing Division page",
+   "date": "",
+   "link": "https://henrico.gov/finance/divisions/purchasing/",
+   "kind": "Web page",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Henrico County",
+   "document": "Purchasing FAQ",
+   "date": "",
+   "link": "https://henrico.us/finance/divisions/purchasing/frequently-asked-questions/",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Found by search, not read. The site's reader rules were not checked",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Henrico County",
+   "document": "Miscellaneous purchasing documents",
+   "date": "",
+   "link": "https://henrico.gov/finance/divisions/purchasing/misc-purchasing-documents",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Henrico County",
+   "document": "Available cooperative contracts",
+   "date": "",
+   "link": "https://henrico.gov/finance/divisions/purchasing/available-cooperative-contracts",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  }
+ ]
+}

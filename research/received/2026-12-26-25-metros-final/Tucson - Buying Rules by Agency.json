@@ -1,0 +1,781 @@
+{
+ "metro": "Tucson",
+ "read_date": "2026-12-26",
+ "federal_and_state": [
+  {
+   "layer": "Federal",
+   "covers": "No quotes needed",
+   "rule": "$15,000 or less. An agency may certify its own limit up to $50,000 each year, in writing, if it meets the rule's conditions and state or local law allows it.",
+   "citation": "2 CFR 200.320(a)(1); amount from FAR 2.101, effective October 1, 2025",
+   "link": "https://www.law.cornell.edu/cfr/text/2/200.320"
+  },
+  {
+   "layer": "Federal",
+   "covers": "Quotes",
+   "rule": "Above $15,000 to $350,000: price or rate quotes from an adequate number of qualified sources",
+   "citation": "2 CFR 200.320(a)(2); amount from FAR 2.101",
+   "link": "https://www.federalregister.gov/documents/2025/08/27/2025-16412/"
+  },
+  {
+   "layer": "Federal",
+   "covers": "Formal",
+   "rule": "Above $350,000: public notice and formal competition",
+   "citation": "2 CFR 200.320(b)",
+   "link": "https://www.law.cornell.edu/cfr/text/2/200.320"
+  },
+  {
+   "layer": "Federal",
+   "covers": "Contracts already in place",
+   "rule": "Agencies are encouraged to use intergovernmental and inter-entity agreements, and documented use of them meets the federal competition rules",
+   "citation": "2 CFR 200.318(e)",
+   "link": "https://www.law.cornell.edu/cfr/text/2/200.318"
+  },
+  {
+   "layer": "Federal",
+   "covers": "When it applies",
+   "rule": "Only when the purchase uses federal grant money, including money passed through a state. The agency follows its own written rules and the federal ones, so the stricter line decides.",
+   "citation": "2 CFR 200.318(a)",
+   "link": "https://www.law.cornell.edu/cfr/text/2/200.318"
+  },
+  {
+   "layer": "Arizona",
+   "covers": "Cities",
+   "rule": "No state dollar limit for goods and services. The city code decides.",
+   "citation": "Rules page, researched November 13, 2026",
+   "link": "https://agora.ethoslabs.us/rules/az"
+  },
+  {
+   "layer": "Arizona",
+   "covers": "Counties",
+   "rule": "Sealed bids are required above $10,000. The board may adopt a $100,000 limit.",
+   "citation": "A.R.S. 11-254.01; read December 26, 2026",
+   "link": "https://www.azleg.gov/ars/11/00254-01.htm"
+  },
+  {
+   "layer": "Arizona",
+   "covers": "School districts",
+   "rule": "Sealed bids or proposals are required above $100,000. Quotes apply below that under State Board rules, starting at $15,000 by a second-hand source.",
+   "citation": "A.R.S. 15-213(A)(1); Auditor General slides, June 2026",
+   "link": "https://www.azleg.gov/ars/15/00213.htm"
+  },
+  {
+   "layer": "Arizona",
+   "covers": "Any public buyer",
+   "rule": "May use another public agency's contract through a cooperative agreement. Its own rules still apply.",
+   "citation": "A.R.S. 41-2632; read December 26, 2026",
+   "link": "https://www.azleg.gov/ars/41/02632.htm"
+  },
+  {
+   "layer": "Arizona",
+   "covers": "To check in the state record",
+   "rule": "The $15,000 start for school quotes comes from Auditor General slides. The State Board rule was not read.",
+   "citation": "Read December 26, 2026",
+   "link": "https://agora.ethoslabs.us/rules/az"
+  },
+  {
+   "layer": "Arizona",
+   "covers": "To check in the state record",
+   "rule": "House Bill 2482 (2026), on school procurement, was vetoed, so it changed nothing.",
+   "citation": "Read December 26, 2026",
+   "link": "https://agora.ethoslabs.us/rules/az"
+  }
+ ],
+ "agencies": [
+  {
+   "metro": "Tucson",
+   "agency": "City of Tucson",
+   "type": "city",
+   "county": "Pima",
+   "completeness": "Partial",
+   "contracts_it_can_use": "Not found",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": null,
+   "no_quote_rule": "Not found",
+   "quote_rule": "Informal quotes should come from at least three vendors whenever possible. The page gives no dollar steps.",
+   "formal_bid_starts_at": 100000,
+   "formal_rule": "Formal invitations for bids and requests for proposals are for purchases above $100,000.",
+   "elected_or_board_approval_above": null,
+   "who_approves": "Formal solicitations need an award by the Business Services Director. The page gives no Mayor and Council dollar line.",
+   "exceptions": "Not found",
+   "local_preference": "Not found",
+   "local_document_on_federal_money": "Notices for federally funded projects and construction must run as legal notices in the official newspaper. No federal dollar limits are given.",
+   "state_rule": "Arizona sets no dollar limit for city goods and services. The city code decides. Governments may use another public agency's contract through a cooperative agreement (A.R.S. 41-2632).",
+   "which_rule_decides_local_money": "Local rule: formal at about $100,000. Arizona sets no dollar limit for city goods and services. The city code decides.",
+   "with_federal_grant_money": "Quotes: local start not found; needed above $15,000 at the latest. Formal at about $100,000: stricter than the federal $350,000.",
+   "document_title": "Methods of Purchasing (IFBs, RFPs and RFQs) web page",
+   "document_number": "",
+   "effective_or_revision_date": "",
+   "source_link": "https://www.tucsonaz.gov/Departments/Business-Services-Department/Procurement/IFBRFPRFQs",
+   "read_date": "2026-12-26",
+   "pages_cited": "",
+   "not_confirmed": [
+    "no-quote limit",
+    "co-op rules",
+    "co-op rules, local preference and the code's own wording, all in City Code chapter 28"
+   ],
+   "notes": "Read from an undated city web page. The Tucson Procurement Code (City Code chapter 28) governs and was not opened.",
+   "document_has_personal_details": false,
+   "exact_quotes": [
+    {
+     "topic": "Formal bid",
+     "section": "Methods of Purchasing",
+     "page": "",
+     "text": "Formal IFBs and RFPs are for purchases in excess of $100,000.",
+     "link": "https://www.tucsonaz.gov/Departments/Business-Services-Department/Procurement/IFBRFPRFQs"
+    },
+    {
+     "topic": "Quotes",
+     "section": "Methods of Purchasing",
+     "page": "",
+     "text": "securing quotes from at least three (3) vendors whenever possible",
+     "link": "https://www.tucsonaz.gov/Departments/Business-Services-Department/Procurement/IFBRFPRFQs"
+    },
+    {
+     "topic": "Who approves",
+     "section": "Methods of Purchasing",
+     "page": "",
+     "text": "an award by the Business Services Director",
+     "link": "https://www.tucsonaz.gov/Departments/Business-Services-Department/Procurement/IFBRFPRFQs"
+    }
+   ],
+   "save_by_hand": [
+    {
+     "link": "https://codelibrary.amlegal.com/codes/tucson/latest/tucson_az/0-0-0-20967",
+     "reason": "code site we do not open automatically"
+    },
+    {
+     "link": "https://codelibrary.amlegal.com/codes/tucson/latest/tucson_az/0-0-0-20798",
+     "reason": "code site we do not open automatically"
+    },
+    {
+     "link": "https://codelibrary.amlegal.com/codes/tucson/latest/tucson_az/0-0-0-21022",
+     "reason": "code site we do not open automatically"
+    },
+    {
+     "link": "https://codelibrary.amlegal.com/codes/tucson/latest/tucson_az/0-0-0-21041",
+     "reason": "code site we do not open automatically"
+    },
+    {
+     "link": "https://codelibrary.amlegal.com/codes/tucson/latest/tucson_az/0-0-0-21044",
+     "reason": "code site we do not open automatically"
+    },
+    {
+     "link": "https://codelibrary.amlegal.com/codes/tucson/latest/tucson_az/0-0-0-21045",
+     "reason": "code site we do not open automatically"
+    },
+    {
+     "link": "https://codelibrary.amlegal.com/codes/tucson/latest/tucson_az/0-0-0-21049",
+     "reason": "code site we do not open automatically"
+    },
+    {
+     "link": "https://codelibrary.amlegal.com/codes/tucson/latest/tucson_az/0-0-0-21069",
+     "reason": "code site we do not open automatically"
+    },
+    {
+     "link": "https://codelibrary.amlegal.com/codes/tucson/latest/tucson_az/0-0-0-21370",
+     "reason": "code site we do not open automatically"
+    },
+    {
+     "link": "https://codelibrary.amlegal.com/codes/tucson/latest/tucson_az/0-0-0-21636",
+     "reason": "code site we do not open automatically"
+    },
+    {
+     "link": "https://codelibrary.amlegal.com/codes/tucson/latest/tucson_az/0-0-0-21661",
+     "reason": "code site we do not open automatically"
+    },
+    {
+     "link": "https://codelibrary.amlegal.com/codes/tucson/latest/tucson_az/0-0-0-24801",
+     "reason": "code site we do not open automatically"
+    }
+   ]
+  },
+  {
+   "metro": "Tucson",
+   "agency": "Pima County",
+   "type": "county",
+   "county": "Pima",
+   "completeness": "Partial",
+   "contracts_it_can_use": "Not found",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": null,
+   "no_quote_rule": "Not found",
+   "quote_rule": "Most needs under $10,000 a year may use the Small Purchase Procedure, when no county contract exists. Contracts under $100,000 for the whole term use a request for quotations, which is not posted publicly.",
+   "formal_bid_starts_at": null,
+   "formal_rule": "The guide does not state a formal limit outright. Requests for quotations stop at $100,000 for the contract term, which suggests advertised bids or proposals start there. Check the Pima County Procurement Code.",
+   "elected_or_board_approval_above": 250000,
+   "who_approves": "The Board of Supervisors awards contracts above $250,000 a year or with terms of five years or more, and agreements with other governments, grant awards and professional services above $100,000. The Procurement Director may award the rest.",
+   "exceptions": "Not found",
+   "local_preference": "Certified local small businesses have their bid compared at 95 percent of the amount bid. The contract is still awarded at the full bid.",
+   "local_document_on_federal_money": "Not found",
+   "state_rule": "Sealed bids are required above $10,000, or above $100,000 if the county board adopted that limit. Governments may use another public agency's contract through a cooperative agreement (A.R.S. 41-2632).",
+   "which_rule_decides_local_money": "Not settled: the local formal limit was not found, and it is the rule that decides.",
+   "with_federal_grant_money": "Can't be worked out until the local limits are found. Federal lines: quotes above $15,000, formal above $350,000.",
+   "document_title": "How to Participate in the Pima County Procurement Process",
+   "document_number": "",
+   "effective_or_revision_date": "2019-04",
+   "source_link": "https://oldcms.pima.gov/UserFiles/Servers/Server_6/File/Government/Procurement/Vendor%20Relations/rHowToDoBusinessWithPC_4.2019.pdf",
+   "read_date": "2026-12-26",
+   "pages_cited": "7, 5, 9",
+   "not_confirmed": [
+    "no-quote limit",
+    "co-op rules",
+    "formal limit in the county code",
+    "federal money rules"
+   ],
+   "notes": "This is a 2019 vendor guide. The Procurement Code (County Code title 11) governs, may be newer, and was not opened.",
+   "document_has_personal_details": false,
+   "exact_quotes": [
+    {
+     "topic": "Quotes",
+     "section": "",
+     "page": "7",
+     "text": "For Procurements that result in a contract amount of less than $100,000 for the term of the contract",
+     "link": "https://oldcms.pima.gov/UserFiles/Servers/Server_6/File/Government/Procurement/Vendor%20Relations/rHowToDoBusinessWithPC_4.2019.pdf"
+    },
+    {
+     "topic": "Quotes",
+     "section": "",
+     "page": "7",
+     "text": "most Procurements for requirements of less than $10,000 per year may be conducted",
+     "link": "https://oldcms.pima.gov/UserFiles/Servers/Server_6/File/Government/Procurement/Vendor%20Relations/rHowToDoBusinessWithPC_4.2019.pdf"
+    },
+    {
+     "topic": "Who approves",
+     "section": "",
+     "page": "5",
+     "text": "contract awards greater than $250,000 per year, or for terms of five years or greater",
+     "link": "https://oldcms.pima.gov/UserFiles/Servers/Server_6/File/Government/Procurement/Vendor%20Relations/rHowToDoBusinessWithPC_4.2019.pdf"
+    },
+    {
+     "topic": "Local preference",
+     "section": "",
+     "page": "9",
+     "text": "calculating 95% of the submitted total bid amount",
+     "link": "https://oldcms.pima.gov/UserFiles/Servers/Server_6/File/Government/Procurement/Vendor%20Relations/rHowToDoBusinessWithPC_4.2019.pdf"
+    }
+   ],
+   "save_by_hand": [
+    {
+     "link": "https://codelibrary.amlegal.com/codes/pimacounty/latest/pimacounty_az/0-0-0-7073",
+     "reason": "code site we do not open automatically"
+    },
+    {
+     "link": "https://codelibrary.amlegal.com/codes/pimacounty/latest/pimacounty_az/0-0-0-7091",
+     "reason": "code site we do not open automatically"
+    },
+    {
+     "link": "https://codelibrary.amlegal.com/codes/pimacounty/latest/pimacounty_az/0-0-0-7107",
+     "reason": "code site we do not open automatically"
+    },
+    {
+     "link": "https://codelibrary.amlegal.com/codes/pimacounty/latest/pimacounty_az/0-0-0-7139",
+     "reason": "code site we do not open automatically"
+    },
+    {
+     "link": "https://codelibrary.amlegal.com/codes/pimacounty/latest/pimacounty_az/0-0-0-7218",
+     "reason": "code site we do not open automatically"
+    },
+    {
+     "link": "https://codelibrary.amlegal.com/codes/pimacounty/latest/pimacounty_az/0-0-0-7228",
+     "reason": "code site we do not open automatically"
+    },
+    {
+     "link": "https://codelibrary.amlegal.com/codes/pimacounty/latest/pimacounty_az/0-0-0-7257",
+     "reason": "code site we do not open automatically"
+    },
+    {
+     "link": "https://codelibrary.amlegal.com/codes/pimacounty/latest/pimacounty_az/0-0-0-7310",
+     "reason": "code site we do not open automatically"
+    },
+    {
+     "link": "https://codelibrary.amlegal.com/codes/pimacounty/latest/pimacounty_az/0-0-0-25876",
+     "reason": "code site we do not open automatically"
+    }
+   ]
+  },
+  {
+   "metro": "Tucson",
+   "agency": "Tucson Unified School District",
+   "type": "school district",
+   "county": "Pima",
+   "completeness": "Complete",
+   "contracts_it_can_use": "The district may use Arizona State Procurement Office contracts and approved cooperatives after due diligence.",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": null,
+   "no_quote_rule": "No quote-free amount. Purchases under $10,000 with no existing contract still need one current price quotation.",
+   "quote_rule": "Under $10,000: one quotation. From $10,000 to $99,999: three or more current written quotations on vendor letterhead.",
+   "formal_bid_starts_at": 100000,
+   "formal_rule": "Purchases over $100,000 must use formal competitive sealed bids or proposals.",
+   "elected_or_board_approval_above": 250000,
+   "who_approves": "The Director of Purchasing or Purchasing Manager approves transactions under $150,000. From $150,000 to $250,000 the Chief Financial Officer or Superintendent must also approve. The Governing Board approves procurements above $250,000 and consultant contracts above $100,000.",
+   "exceptions": "Not found",
+   "local_preference": "Not found",
+   "local_document_on_federal_money": "Not found",
+   "state_rule": "Sealed bids or proposals are required above $100,000. Quotes are used below that, starting at $15,000 by a second-hand source. Governments may use another public agency's contract through a cooperative agreement (A.R.S. 41-2632). State Board rules add a due diligence step.",
+   "which_rule_decides_local_money": "State and local rules match: formal at about $100,000. Below that, the local quote and approval rules decide.",
+   "with_federal_grant_money": "Quotes: local start not found; needed above $15,000 at the latest. Formal at about $100,000: stricter than the federal $350,000.",
+   "document_title": "Purchasing Procedures",
+   "document_number": "DJE-R",
+   "effective_or_revision_date": "2023-10-31",
+   "source_link": "https://govboard.tusd1.org/Policies-and-Regulations/Regulation-Code-DJE-R",
+   "read_date": "2026-12-26",
+   "pages_cited": "",
+   "not_confirmed": [
+    "federal money rules",
+    "local preference"
+   ],
+   "notes": "One heading says over $100,000 and the contact section says $100,000 and above, so treat exactly $100,000 as formal.",
+   "document_has_personal_details": false,
+   "exact_quotes": [
+    {
+     "topic": "Quotes",
+     "section": "Under $10,000",
+     "page": "",
+     "text": "Obtain a current price quotation from a reasonable source.",
+     "link": "https://govboard.tusd1.org/Policies-and-Regulations/Regulation-Code-DJE-R"
+    },
+    {
+     "topic": "Quotes",
+     "section": "$10,000 to $99,999",
+     "page": "",
+     "text": "Solicit 3 or more current written quotations on vendor letterhead.",
+     "link": "https://govboard.tusd1.org/Policies-and-Regulations/Regulation-Code-DJE-R"
+    },
+    {
+     "topic": "Formal bid",
+     "section": "Over $100,000",
+     "page": "",
+     "text": "Must be procured by formal competitive sealed bid or proposal.",
+     "link": "https://govboard.tusd1.org/Policies-and-Regulations/Regulation-Code-DJE-R"
+    },
+    {
+     "topic": "Who approves",
+     "section": "Authorization to Approve",
+     "page": "",
+     "text": "shall be approved by the Director of Purchasing or the Purchasing Manager when the transaction is less than $150,000",
+     "link": "https://govboard.tusd1.org/Policies-and-Regulations/Regulation-Code-DJE-R"
+    },
+    {
+     "topic": "Who approves",
+     "section": "Authorization to Approve",
+     "page": "",
+     "text": "all consultant contracts that exceed $100,000 shall require the approval of the Governing Board",
+     "link": "https://govboard.tusd1.org/Policies-and-Regulations/Regulation-Code-DJE-R"
+    },
+    {
+     "topic": "Co-ops and other governments' contracts",
+     "section": "",
+     "page": "",
+     "text": "After appropriate due diligence has been performed by the District",
+     "link": "https://govboard.tusd1.org/Policies-and-Regulations/Regulation-Code-DJE-R"
+    }
+   ],
+   "save_by_hand": []
+  },
+  {
+   "metro": "Tucson",
+   "agency": "Pima Community College",
+   "type": "college district",
+   "county": "Pima",
+   "completeness": "Partial",
+   "contracts_it_can_use": "The college must consider cooperative or joint purchasing arrangements.",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": null,
+   "no_quote_rule": "Not found",
+   "quote_rule": "Not found",
+   "formal_bid_starts_at": null,
+   "formal_rule": "Not found",
+   "elected_or_board_approval_above": null,
+   "who_approves": "The Chief Financial Officer delegates purchasing authority to the Director of Procurement and Payment Services. Reports go to the Governing Board as AP 1.05.02 requires. No dollar line is given.",
+   "exceptions": "Not found",
+   "local_preference": "Not found",
+   "local_document_on_federal_money": "Contracts are awarded through a source selection method in the federal Uniform Guidance. No dollar amounts are given.",
+   "state_rule": "The Arizona rules page does not cover this kind of agency, so its state bid limit was not checked.",
+   "which_rule_decides_local_money": "Not settled: the local formal limit was not found, and it is the rule that decides.",
+   "with_federal_grant_money": "Can't be worked out until the local limits are found. Federal lines: quotes above $15,000, formal above $350,000.",
+   "document_title": "AP 4.01.05, Purchasing",
+   "document_number": "AP 4.01.05",
+   "effective_or_revision_date": "2022-05-11",
+   "source_link": "https://dreambig.pima.edu/about-pima/leadership-policies/policies/administrative-procedures/docs-ap-04/ap-4-01-05.pdf",
+   "read_date": "2026-12-26",
+   "pages_cited": "4, 5",
+   "not_confirmed": [
+    "no-quote limit",
+    "quote rules",
+    "formal bid limit",
+    "any dollar limit",
+    "local preference"
+   ],
+   "notes": "The purchasing procedure gives no dollar limits. AP 1.05.02 may hold the signing limits; no link was found for it.",
+   "document_has_personal_details": false,
+   "exact_quotes": [
+    {
+     "topic": "Co-ops and other governments' contracts",
+     "section": "4.3",
+     "page": "4",
+     "text": "including cooperative or joint purchasing arrangements",
+     "link": "https://dreambig.pima.edu/about-pima/leadership-policies/policies/administrative-procedures/docs-ap-04/ap-4-01-05.pdf"
+    },
+    {
+     "topic": "Federal money",
+     "section": "5.1",
+     "page": "5",
+     "text": "one of the methods of source selection specified in the Uniform Guidance",
+     "link": "https://dreambig.pima.edu/about-pima/leadership-policies/policies/administrative-procedures/docs-ap-04/ap-4-01-05.pdf"
+    }
+   ],
+   "save_by_hand": []
+  },
+  {
+   "metro": "Tucson",
+   "agency": "Pima Association of Governments",
+   "type": "regional council",
+   "county": "Pima",
+   "completeness": "Complete, older document",
+   "contracts_it_can_use": "PAG may buy from other governments' contracts if their process substantially meets PAG's own policies, and from cooperative vendor contracts under listed conditions.",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": 1000,
+   "no_quote_rule": "Petty cash purchases under $50 need no quotes. From $50 to under $1,000, staff may get three quotes or choose one source.",
+   "quote_rule": "From $1,000 to $50,000, staff should get written price quotes from three or more qualified vendors if possible.",
+   "formal_bid_starts_at": 50000,
+   "formal_rule": "Purchases above $50,000 need a formal process.",
+   "elected_or_board_approval_above": 50000,
+   "who_approves": "The Executive Director approves purchases of $500 or more. The Regional Council or the RTA Board approves procurements expected to exceed $50,000, and contract increases above 20 percent or $50,000, whichever is greater.",
+   "exceptions": "Not found",
+   "local_preference": "No local preference found in the part read. At least one quote should come from a minority- or woman-owned business if possible.",
+   "local_document_on_federal_money": "Contracts over five years using federal grant money need the federal agency's written approval. Federal labor rules are listed for construction contracts.",
+   "state_rule": "The Arizona rules page does not cover this kind of agency, so its state bid limit was not checked.",
+   "which_rule_decides_local_money": "Local rule: formal at about $50,000. The Arizona limit for this kind of agency was not checked. The local document is old, so confirm it.",
+   "with_federal_grant_money": "Quotes above $1,000: the local rule is stricter than the federal $15,000. Formal at about $50,000: stricter than the federal $350,000.",
+   "document_title": "PAG Procurement Policy, Revision 2016",
+   "document_number": "",
+   "effective_or_revision_date": "2016-03",
+   "source_link": "https://pagregion.com/wp-content/docs/pag/2020/12/PAGProcurementGuidelines2016-03-31.pdf",
+   "read_date": "2026-12-26",
+   "pages_cited": "23, 22, 11, 24",
+   "not_confirmed": [],
+   "notes": "The last part of the document (about the final sixth) was not read.",
+   "document_has_personal_details": false,
+   "exact_quotes": [
+    {
+     "topic": "No-quote limit",
+     "section": "4.4.4",
+     "page": "23",
+     "text": "Quotes are not required for petty cash purchases",
+     "link": "https://pagregion.com/wp-content/docs/pag/2020/12/PAGProcurementGuidelines2016-03-31.pdf"
+    },
+    {
+     "topic": "No-quote limit",
+     "section": "4.4.3",
+     "page": "22",
+     "text": "may obtain three quotes or may opt to sole source the purchase",
+     "link": "https://pagregion.com/wp-content/docs/pag/2020/12/PAGProcurementGuidelines2016-03-31.pdf"
+    },
+    {
+     "topic": "Quotes",
+     "section": "4.4.2",
+     "page": "22",
+     "text": "should obtain written price quotations from three or more qualified vendors if possible",
+     "link": "https://pagregion.com/wp-content/docs/pag/2020/12/PAGProcurementGuidelines2016-03-31.pdf"
+    },
+    {
+     "topic": "Formal bid",
+     "section": "4.2",
+     "page": "11",
+     "text": "more than $50,000",
+     "link": "https://pagregion.com/wp-content/docs/pag/2020/12/PAGProcurementGuidelines2016-03-31.pdf"
+    },
+    {
+     "topic": "Co-ops and other governments' contracts",
+     "section": "5.1",
+     "page": "24",
+     "text": "may purchase materials or services from existing contracts of other governmental entities",
+     "link": "https://pagregion.com/wp-content/docs/pag/2020/12/PAGProcurementGuidelines2016-03-31.pdf"
+    }
+   ],
+   "save_by_hand": []
+  }
+ ],
+ "coop_memberships": [],
+ "documents": [
+  {
+   "agency": "City of Tucson",
+   "document": "Methods of Purchasing (IFBs, RFPs and RFQs) web page",
+   "date": "",
+   "link": "https://www.tucsonaz.gov/Departments/Business-Services-Department/Procurement/IFBRFPRFQs",
+   "kind": "Web page",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Tucson",
+   "document": "About Procurement",
+   "date": "",
+   "link": "https://www.tucsonaz.gov/Departments/Business-Services-Department/Procurement/About-Procurement",
+   "kind": "Web page",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Tucson",
+   "document": "Procurement main page",
+   "date": "",
+   "link": "https://www.tucsonaz.gov/Departments/Business-Services-Department/Procurement",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Found by search, not read. The site limits automated reading in places",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Tucson",
+   "document": "City Code supplement 108 proof",
+   "date": "",
+   "link": "https://www.tucsonaz.gov/files/sharedassets/public/v/1/government/city-clerks-office/documents/supp108_proof.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Save by hand. Found by search, not read. The site limits automated reading in places",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Tucson",
+   "document": "Tucson City Code page found by a procurement search (20967)",
+   "date": "",
+   "link": "https://codelibrary.amlegal.com/codes/tucson/latest/tucson_az/0-0-0-20967",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Code site we do not open automatically",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Tucson",
+   "document": "Tucson City Code page found by a procurement search (20798)",
+   "date": "",
+   "link": "https://codelibrary.amlegal.com/codes/tucson/latest/tucson_az/0-0-0-20798",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Code site we do not open automatically",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Tucson",
+   "document": "Tucson City Code page found by a procurement search (21022)",
+   "date": "",
+   "link": "https://codelibrary.amlegal.com/codes/tucson/latest/tucson_az/0-0-0-21022",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Code site we do not open automatically",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Tucson",
+   "document": "Tucson City Code page found by a procurement search (21041)",
+   "date": "",
+   "link": "https://codelibrary.amlegal.com/codes/tucson/latest/tucson_az/0-0-0-21041",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Code site we do not open automatically",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Tucson",
+   "document": "Tucson City Code page found by a procurement search (21044)",
+   "date": "",
+   "link": "https://codelibrary.amlegal.com/codes/tucson/latest/tucson_az/0-0-0-21044",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Code site we do not open automatically",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Tucson",
+   "document": "Tucson City Code page found by a procurement search (21045)",
+   "date": "",
+   "link": "https://codelibrary.amlegal.com/codes/tucson/latest/tucson_az/0-0-0-21045",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Code site we do not open automatically",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Tucson",
+   "document": "Tucson City Code page found by a procurement search (21049)",
+   "date": "",
+   "link": "https://codelibrary.amlegal.com/codes/tucson/latest/tucson_az/0-0-0-21049",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Code site we do not open automatically",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Tucson",
+   "document": "Tucson City Code page found by a procurement search (21069)",
+   "date": "",
+   "link": "https://codelibrary.amlegal.com/codes/tucson/latest/tucson_az/0-0-0-21069",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Code site we do not open automatically",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Tucson",
+   "document": "Tucson City Code page found by a procurement search (21370)",
+   "date": "",
+   "link": "https://codelibrary.amlegal.com/codes/tucson/latest/tucson_az/0-0-0-21370",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Code site we do not open automatically",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Tucson",
+   "document": "Tucson City Code page found by a procurement search (21636)",
+   "date": "",
+   "link": "https://codelibrary.amlegal.com/codes/tucson/latest/tucson_az/0-0-0-21636",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Code site we do not open automatically",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Tucson",
+   "document": "Tucson City Code page found by a procurement search (21661)",
+   "date": "",
+   "link": "https://codelibrary.amlegal.com/codes/tucson/latest/tucson_az/0-0-0-21661",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Code site we do not open automatically",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Tucson",
+   "document": "Tucson City Code page found by a procurement search (24801)",
+   "date": "",
+   "link": "https://codelibrary.amlegal.com/codes/tucson/latest/tucson_az/0-0-0-24801",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Code site we do not open automatically",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Pima County",
+   "document": "How to Participate in the Pima County Procurement Process",
+   "date": "2019-04",
+   "link": "https://oldcms.pima.gov/UserFiles/Servers/Server_6/File/Government/Procurement/Vendor%20Relations/rHowToDoBusinessWithPC_4.2019.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Pima County",
+   "document": "Pima County Code page found by a procurement search (7073)",
+   "date": "",
+   "link": "https://codelibrary.amlegal.com/codes/pimacounty/latest/pimacounty_az/0-0-0-7073",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Code site we do not open automatically",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Pima County",
+   "document": "Pima County Code page found by a procurement search (7091)",
+   "date": "",
+   "link": "https://codelibrary.amlegal.com/codes/pimacounty/latest/pimacounty_az/0-0-0-7091",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Code site we do not open automatically",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Pima County",
+   "document": "Pima County Code page found by a procurement search (7107)",
+   "date": "",
+   "link": "https://codelibrary.amlegal.com/codes/pimacounty/latest/pimacounty_az/0-0-0-7107",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Code site we do not open automatically",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Pima County",
+   "document": "Pima County Code page found by a procurement search (7139)",
+   "date": "",
+   "link": "https://codelibrary.amlegal.com/codes/pimacounty/latest/pimacounty_az/0-0-0-7139",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Code site we do not open automatically",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Pima County",
+   "document": "Pima County Code page found by a procurement search (7218)",
+   "date": "",
+   "link": "https://codelibrary.amlegal.com/codes/pimacounty/latest/pimacounty_az/0-0-0-7218",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Code site we do not open automatically",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Pima County",
+   "document": "Pima County Code page found by a procurement search (7228)",
+   "date": "",
+   "link": "https://codelibrary.amlegal.com/codes/pimacounty/latest/pimacounty_az/0-0-0-7228",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Code site we do not open automatically",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Pima County",
+   "document": "Pima County Code page found by a procurement search (7257)",
+   "date": "",
+   "link": "https://codelibrary.amlegal.com/codes/pimacounty/latest/pimacounty_az/0-0-0-7257",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Code site we do not open automatically",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Pima County",
+   "document": "Pima County Code page found by a procurement search (7310)",
+   "date": "",
+   "link": "https://codelibrary.amlegal.com/codes/pimacounty/latest/pimacounty_az/0-0-0-7310",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Code site we do not open automatically",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Pima County",
+   "document": "Pima County Code page found by a procurement search (25876)",
+   "date": "",
+   "link": "https://codelibrary.amlegal.com/codes/pimacounty/latest/pimacounty_az/0-0-0-25876",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Code site we do not open automatically",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Tucson Unified School District",
+   "document": "Purchasing Procedures",
+   "date": "2023-10-31",
+   "link": "https://govboard.tusd1.org/Policies-and-Regulations/Regulation-Code-DJE-R",
+   "kind": "Web page",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Pima Community College",
+   "document": "AP 4.01.05, Purchasing",
+   "date": "2022-05-11",
+   "link": "https://dreambig.pima.edu/about-pima/leadership-policies/policies/administrative-procedures/docs-ap-04/ap-4-01-05.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Pima Community College",
+   "document": "AP 4.01.03, Contracts",
+   "date": "2026-01-14",
+   "link": "https://mail.pima.edu/about-pima/leadership-policies/policies/administrative-procedures/docs-ap-04/ap-4-01-03.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Pima Community College",
+   "document": "AP 4.01.03, Contracts, draft",
+   "date": "2025-09-23",
+   "link": "https://mail.pima.edu/about-pima/leadership-policies/policies/board-policies/docs-bp-04/ap-4-01-03-draft-9-23-25.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Pima Association of Governments",
+   "document": "PAG Procurement Policy, Revision 2016",
+   "date": "2016-03",
+   "link": "https://pagregion.com/wp-content/docs/pag/2020/12/PAGProcurementGuidelines2016-03-31.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  }
+ ]
+}

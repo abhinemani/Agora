@@ -1,0 +1,661 @@
+{
+ "metro": "Grand Rapids",
+ "read_date": "2026-12-26",
+ "federal_and_state": [
+  {
+   "layer": "Federal",
+   "covers": "No quotes needed",
+   "rule": "$15,000 or less. An agency may certify its own limit up to $50,000 each year, in writing, if it meets the rule's conditions and state or local law allows it.",
+   "citation": "2 CFR 200.320(a)(1); amount from FAR 2.101, effective October 1, 2025",
+   "link": "https://www.law.cornell.edu/cfr/text/2/200.320"
+  },
+  {
+   "layer": "Federal",
+   "covers": "Quotes",
+   "rule": "Above $15,000 to $350,000: price or rate quotes from an adequate number of qualified sources",
+   "citation": "2 CFR 200.320(a)(2); amount from FAR 2.101",
+   "link": "https://www.federalregister.gov/documents/2025/08/27/2025-16412/"
+  },
+  {
+   "layer": "Federal",
+   "covers": "Formal",
+   "rule": "Above $350,000: public notice and formal competition",
+   "citation": "2 CFR 200.320(b)",
+   "link": "https://www.law.cornell.edu/cfr/text/2/200.320"
+  },
+  {
+   "layer": "Federal",
+   "covers": "Contracts already in place",
+   "rule": "Agencies are encouraged to use intergovernmental and inter-entity agreements, and documented use of them meets the federal competition rules",
+   "citation": "2 CFR 200.318(e)",
+   "link": "https://www.law.cornell.edu/cfr/text/2/200.318"
+  },
+  {
+   "layer": "Federal",
+   "covers": "When it applies",
+   "rule": "Only when the purchase uses federal grant money, including money passed through a state. The agency follows its own written rules and the federal ones, so the stricter line decides.",
+   "citation": "2 CFR 200.318(a)",
+   "link": "https://www.law.cornell.edu/cfr/text/2/200.318"
+  },
+  {
+   "layer": "Michigan",
+   "covers": "Cities and counties",
+   "rule": "No state dollar limit for goods and services. Charter or policy decides.",
+   "citation": "Rules page, researched November 13, 2026",
+   "link": "https://agora.ethoslabs.us/rules/mi"
+  },
+  {
+   "layer": "Michigan",
+   "covers": "School districts",
+   "rule": "Bids are required at $31,321 or more for supplies, equipment and building work in fiscal year 2026.",
+   "citation": "MCL 380.1267 and 380.1274; state letter of October 2, 2025",
+   "link": "https://www.michigan.gov/mde/-/media/Project/Websites/mde/OFM/State-Aid/Chad/Thresholds-for-Competitive-Bids-Posting.pdf"
+  },
+  {
+   "layer": "Michigan",
+   "covers": "School districts",
+   "rule": "The limit for fiscal year 2026 to 2027 is reported as $32,306.",
+   "citation": "Clark Hill law firm notice, second-hand",
+   "link": "https://www.clarkhill.com/news-events/news/michigan-school-bidding-threshold-2026-27/"
+  },
+  {
+   "layer": "Michigan",
+   "covers": "School districts",
+   "rule": "Food bought in one transaction needs bids only at $100,000 or more.",
+   "citation": "MCL 380.1274(5); read December 26, 2026",
+   "link": "https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-380-1274"
+  },
+  {
+   "layer": "Michigan",
+   "covers": "Cities",
+   "rule": "Road building work above $100,000 must be bid unless the city finds another method serves the public.",
+   "citation": "MCL 247.661c(2); read December 25, 2026",
+   "link": "https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-247-661c"
+  },
+  {
+   "layer": "Michigan",
+   "covers": "School districts",
+   "rule": "Purchases through the state's MiDEAL program need no bid.",
+   "citation": "MCL 380.1274(4); read December 26, 2026",
+   "link": "https://agora.ethoslabs.us/rules/mi"
+  },
+  {
+   "layer": "Michigan",
+   "covers": "To check in the state record",
+   "rule": "The $32,306 school limit for 2026 to 2027 comes from a law firm. The state letter that could be opened still shows $31,321.",
+   "citation": "Read December 26, 2026",
+   "link": "https://agora.ethoslabs.us/rules/mi"
+  },
+  {
+   "layer": "Michigan",
+   "covers": "To check in the state record",
+   "rule": "The statute prints an old base figure of $20,959, which is not the current limit.",
+   "citation": "Read December 26, 2026",
+   "link": "https://agora.ethoslabs.us/rules/mi"
+  }
+ ],
+ "agencies": [
+  {
+   "metro": "Grand Rapids",
+   "agency": "City of Grand Rapids",
+   "type": "city",
+   "county": "Kent",
+   "completeness": "Partial",
+   "contracts_it_can_use": "Not found",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": 500,
+   "no_quote_rule": "Competition is needed on all purchases of goods and services over $500.",
+   "quote_rule": "Goods and services under $10,000 go through an informal solicitation on the MITN bid site. Written quotes may be used for goods only, up to $50,000, and the order goes to the lowest bidder that meets the specifications. The page is unclear on which method applies between $10,000 and $50,000. An older policy (700-09, 1999) lets trained employees buy goods up to $2,500 on the lowest quote.",
+   "formal_bid_starts_at": 50000,
+   "formal_rule": "Purchases of goods and services valued over $50,000 go through a formal sealed solicitation, open for at least two weeks.",
+   "elected_or_board_approval_above": null,
+   "who_approves": "On formal solicitations the Purchasing Department recommends an award and the City Commission approves it before the purchase order is issued. No separate Commission dollar line is given. Under policy 700-09, the Purchasing Agent approves sole suppliers.",
+   "exceptions": "Sole supplier purchases by departments need the Purchasing Agent's approval first (policy 700-09).",
+   "local_preference": "Not found",
+   "local_document_on_federal_money": "Not found",
+   "state_rule": "Michigan sets no dollar limit for city goods and services. Charter or policy decides. The state's extended purchasing program is open to local units (MCL 18.1263). Joint buying needs an interlocal agreement.",
+   "which_rule_decides_local_money": "Local rule: formal at about $50,000. Michigan sets no dollar limit for city goods and services. Charter or policy decides.",
+   "with_federal_grant_money": "Quotes above $500: the local rule is stricter than the federal $15,000. Formal at about $50,000: stricter than the federal $350,000.",
+   "document_title": "Doing Business with the City web page",
+   "document_number": "",
+   "effective_or_revision_date": "",
+   "source_link": "https://www.grandrapidsmi.gov/grow-and-thrive/doing-business-with-the-city/",
+   "read_date": "2026-12-26",
+   "pages_cited": "2, 1",
+   "not_confirmed": [
+    "co-op rules",
+    "federal money rules",
+    "local preference (bid discount packet found, not opened)"
+   ],
+   "notes": "The limits come from an undated city web page. Policy 700-09 (1999) covers small purchases by departments. The city's corridor and business improvement districts have their own rules: no quotes under $1,000, three quotes from $1,000 to $15,000, bids above $15,000.",
+   "document_has_personal_details": false,
+   "exact_quotes": [
+    {
+     "topic": "No-quote limit",
+     "section": "",
+     "page": "",
+     "text": "All purchases of goods and services over $500 require competition.",
+     "link": "https://www.grandrapidsmi.gov/grow-and-thrive/doing-business-with-the-city/"
+    },
+    {
+     "topic": "Formal bid",
+     "section": "",
+     "page": "",
+     "text": "Purchases for goods and services valued over $50,000 will be solicited through a Formal Solicitation.",
+     "link": "https://www.grandrapidsmi.gov/grow-and-thrive/doing-business-with-the-city/"
+    },
+    {
+     "topic": "Quotes",
+     "section": "Policy 4",
+     "page": "2",
+     "text": "Competition in pricing is required by the City Charter and must be solicited and documented.",
+     "link": "https://www.grandrapidsmi.gov/media/u3vn3are/ccp-700-09-delegation-of-purchasing-authority.pdf"
+    },
+    {
+     "topic": "Who approves",
+     "section": "Policy 6",
+     "page": "2",
+     "text": "the City Manager may authorize a trained employee to exercise the authority provided for",
+     "link": "https://www.grandrapidsmi.gov/media/u3vn3are/ccp-700-09-delegation-of-purchasing-authority.pdf"
+    },
+    {
+     "topic": "Quotes",
+     "section": "Purpose",
+     "page": "1",
+     "text": "of goods in an amount of up to $2,500",
+     "link": "https://www.grandrapidsmi.gov/media/u3vn3are/ccp-700-09-delegation-of-purchasing-authority.pdf"
+    }
+   ],
+   "save_by_hand": []
+  },
+  {
+   "metro": "Grand Rapids",
+   "agency": "Kent County",
+   "type": "county",
+   "county": "Kent",
+   "completeness": "Rules not found",
+   "contracts_it_can_use": "Not found",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": null,
+   "no_quote_rule": "Not found",
+   "quote_rule": "Not found",
+   "formal_bid_starts_at": null,
+   "formal_rule": "Not found",
+   "elected_or_board_approval_above": null,
+   "who_approves": "Not found",
+   "exceptions": "Not found",
+   "local_preference": "Not found",
+   "local_document_on_federal_money": "Not found",
+   "state_rule": "Michigan sets no dollar limit for county goods and services. Charter or policy decides. The state's extended purchasing program is open to local units (MCL 18.1263). Joint buying needs an interlocal agreement.",
+   "which_rule_decides_local_money": "Not settled: the local formal limit was not found, and it is the rule that decides.",
+   "with_federal_grant_money": "Can't be worked out until the local limits are found. Federal lines: quotes above $15,000, formal above $350,000.",
+   "document_title": "Kent County Purchasing Policy and Procedures 2023",
+   "document_number": "",
+   "effective_or_revision_date": "2023",
+   "source_link": "https://www.accesskent.com/Departments/Purchasing/pdfs/KCPurchasingPolicyProcedures-2023.pdf",
+   "read_date": "2026-12-26",
+   "pages_cited": "",
+   "not_confirmed": [
+    "no-quote limit",
+    "quote rules",
+    "formal bid limit",
+    "who approves",
+    "co-op rules"
+   ],
+   "notes": "The county site did not answer on two tries, so nothing was read. The 2023 policy was found by search. The date is from its file name.",
+   "document_has_personal_details": false,
+   "exact_quotes": [],
+   "save_by_hand": [
+    {
+     "link": "https://www.accesskent.com/Departments/Purchasing/pdfs/KCPurchasingPolicyProcedures-2023.pdf",
+     "reason": "county site did not answer here"
+    },
+    {
+     "link": "https://accesskent.com/Departments/Purchasing",
+     "reason": "county site did not answer here"
+    }
+   ]
+  },
+  {
+   "metro": "Grand Rapids",
+   "agency": "Ottawa County",
+   "type": "county",
+   "county": "Ottawa",
+   "completeness": "Rules not found",
+   "contracts_it_can_use": "Not found",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": null,
+   "no_quote_rule": "Not found",
+   "quote_rule": "Not found",
+   "formal_bid_starts_at": null,
+   "formal_rule": "Not found",
+   "elected_or_board_approval_above": null,
+   "who_approves": "Not found",
+   "exceptions": "Not found",
+   "local_preference": "Not found",
+   "local_document_on_federal_money": "Not found",
+   "state_rule": "Michigan sets no dollar limit for county goods and services. Charter or policy decides. The state's extended purchasing program is open to local units (MCL 18.1263). Joint buying needs an interlocal agreement.",
+   "which_rule_decides_local_money": "Not settled: the local formal limit was not found, and it is the rule that decides.",
+   "with_federal_grant_money": "Can't be worked out until the local limits are found. Federal lines: quotes above $15,000, formal above $350,000.",
+   "document_title": "Purchasing web page",
+   "document_number": "",
+   "effective_or_revision_date": "",
+   "source_link": "https://miottawa.org/Departments/FiscalServices/bids.htm",
+   "read_date": "2026-12-26",
+   "pages_cited": "",
+   "not_confirmed": [
+    "no-quote limit",
+    "quote rules",
+    "formal bid limit",
+    "who approves",
+    "co-op rules",
+    "any dollar limit",
+    "federal money rules",
+    "local preference"
+   ],
+   "notes": "The county's Purchasing Guide PDF opened but gave no readable text, probably because it is scanned. The purchasing page gives no dollar limits.",
+   "document_has_personal_details": false,
+   "exact_quotes": [],
+   "save_by_hand": [
+    {
+     "link": "https://miottawa.org/departments/fiscalservices/pdf/Purchasing-Guide-HTDB-OC.pdf",
+     "reason": "opens, but no text could be read from it"
+    }
+   ]
+  },
+  {
+   "metro": "Grand Rapids",
+   "agency": "Grand Rapids Public Schools",
+   "type": "school district",
+   "county": "Kent",
+   "completeness": "Partial",
+   "contracts_it_can_use": "Cooperative purchasing groups may be used. The Board approves memberships, and third party bidding counts as a competitive bid.",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": null,
+   "no_quote_rule": "Purchases under the federal micro-purchase limit need no competing quotes if the price is reasonable. No dollar figure is given.",
+   "quote_rule": "Above the federal micro-purchase limit and up to the state bid limit, written quotes from at least three vendors are needed.",
+   "formal_bid_starts_at": null,
+   "formal_rule": "Competitive bids are needed above the amount the Michigan Department of Education publishes each year. The policy gives no dollar figure.",
+   "elected_or_board_approval_above": null,
+   "who_approves": "The Board approves purchases above that yearly state amount. The Superintendent or designee approves purchases at or below it (Policy 3610).",
+   "exceptions": "Not found",
+   "local_preference": "Local vendors get a 5 percent bid discount, for Michigan firms based mainly in Grand Rapids for at least six months or certified by the city as micro-local businesses. On construction the discount stops at $25,000 per bid. It does not apply to purchases with federal money.",
+   "local_document_on_federal_money": "Federally funded purchases follow the federal Uniform Guidance (2 CFR Part 200).",
+   "state_rule": "Bids are required at a figure the state adjusts each year. It is reported as $32,306 for 2026 to 2027, after $31,321 in fiscal year 2026. State law sets no quote tier below it. MiDEAL state contracts need no bid. Whether a national co-op's bid counts is not settled.",
+   "which_rule_decides_local_money": "Not settled: the local formal limit was not found. State law sets the line at $32,306, and the agency may be stricter.",
+   "with_federal_grant_money": "Can't be worked out until the local limits are found. Federal lines: quotes above $15,000, formal above $350,000.",
+   "document_title": "Policy 3660, Bids, Quotations, and Local Preference",
+   "document_number": "3660",
+   "effective_or_revision_date": "2018-06-18",
+   "source_link": "https://grps-cdn.fxbrt.com/downloads/boe/section_3000_fiscal_management/policy_3660-_bidsquotations_and_local_preference_6-2018_ada.pdf",
+   "read_date": "2026-12-26",
+   "pages_cited": "1, 2, 5, 3660-R-2, 3610",
+   "not_confirmed": [
+    "formal limit in dollars (set each year by the state)"
+   ],
+   "notes": "The limit moves each year with the state figure, so the dollar amount must come from the Michigan Department of Education.",
+   "document_has_personal_details": false,
+   "exact_quotes": [
+    {
+     "topic": "Formal bid",
+     "section": "",
+     "page": "1",
+     "text": "exceeding the amount published annually by the Michigan Department of Education",
+     "link": "https://grps-cdn.fxbrt.com/downloads/boe/section_3000_fiscal_management/policy_3660-_bidsquotations_and_local_preference_6-2018_ada.pdf"
+    },
+    {
+     "topic": "Quotes",
+     "section": "",
+     "page": "1",
+     "text": "a minimum of three vendors",
+     "link": "https://grps-cdn.fxbrt.com/downloads/boe/section_3000_fiscal_management/policy_3660-_bidsquotations_and_local_preference_6-2018_ada.pdf"
+    },
+    {
+     "topic": "Co-ops and other governments' contracts",
+     "section": "",
+     "page": "1",
+     "text": "Third party bidding shall constitute a competitive bid",
+     "link": "https://grps-cdn.fxbrt.com/downloads/boe/section_3000_fiscal_management/policy_3660-_bidsquotations_and_local_preference_6-2018_ada.pdf"
+    },
+    {
+     "topic": "Local preference",
+     "section": "",
+     "page": "2",
+     "text": "The District provides a 5% preference (bid discount)",
+     "link": "https://grps-cdn.fxbrt.com/downloads/boe/section_3000_fiscal_management/policy_3660-_bidsquotations_and_local_preference_6-2018_ada.pdf"
+    },
+    {
+     "topic": "Local preference",
+     "section": "",
+     "page": "5",
+     "text": "The local preference shall not be applied to purchases of goods and services made with federal funds",
+     "link": "https://grps-cdn.fxbrt.com/downloads/boe/section_3000_fiscal_management/policy_3660-_bidsquotations_and_local_preference_6-2018_ada.pdf"
+    },
+    {
+     "topic": "No-quote limit",
+     "section": "",
+     "page": "3660-R-2",
+     "text": "without soliciting competitive quotes if the District considers the price to be reasonable",
+     "link": "https://grps-cdn.fxbrt.com/downloads/boe/section_3000_fiscal_management/rules_3660-_bids_and_quotation_requirements_ada.pdf"
+    },
+    {
+     "topic": "Who approves",
+     "section": "",
+     "page": "3610",
+     "text": "The Board shall approve the purchase of goods and services, property leases, and inter-agency agreements",
+     "link": "https://grps-cdn.fxbrt.com/downloads/transparency/other_information/procurement_policy.pdf"
+    }
+   ],
+   "save_by_hand": []
+  }
+ ],
+ "coop_memberships": [],
+ "documents": [
+  {
+   "agency": "City of Grand Rapids",
+   "document": "Doing Business with the City web page",
+   "date": "",
+   "link": "https://www.grandrapidsmi.gov/grow-and-thrive/doing-business-with-the-city/",
+   "kind": "Web page",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Grand Rapids",
+   "document": "CCP 700-09 Delegation of Purchasing Authority",
+   "date": "1999-08-10",
+   "link": "https://www.grandrapidsmi.gov/media/u3vn3are/ccp-700-09-delegation-of-purchasing-authority.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Grand Rapids",
+   "document": "CIA and Bid Procurement Policy, updated",
+   "date": "",
+   "link": "https://www.grandrapidsmi.gov/media/drxbsijx/cia-and-bid-procurement-policy-updated.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Grand Rapids",
+   "document": "ADP 73-09 Professional Services Contracting",
+   "date": "",
+   "link": "https://www.grandrapidsmi.gov/media/sfyd4c1p/adp-73-09-professional-services-contracting.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Grand Rapids",
+   "document": "CCP 600-15 Goods and Services Guidelines",
+   "date": "",
+   "link": "https://www.grandrapidsmi.gov/files/assets/public/v/2/documents/policies/city-commission-policies/ccp-600-15-goods-and-services-guidelines.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Grand Rapids",
+   "document": "600-15 Equal Business Opportunity, Goods and Services",
+   "date": "",
+   "link": "https://www.grandrapidsmi.gov/media/qdcgzgfv/600-15-equal-business-opportunity-goods-and-services.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Grand Rapids",
+   "document": "600-15 Equal Business Opportunity, Goods and Services (second copy)",
+   "date": "",
+   "link": "https://www.grandrapidsmi.gov/media/v2scommi/600-15-equal-business-opportunity-goods-and-services.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Grand Rapids",
+   "document": "600-15 Goods and Services, 2015 version",
+   "date": "2015",
+   "link": "https://www.grandrapidsmi.gov/files/assets/public/departments/human-resources/odi/600-15-goods-and-services-2015.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Grand Rapids",
+   "document": "600-12 Equal Business Opportunity, Construction",
+   "date": "",
+   "link": "https://www.grandrapidsmi.gov/media/vuflaarp/600-12-equal-business-opportunity-construction.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Grand Rapids",
+   "document": "CCP 600-12 Equal Business Opportunity, Construction",
+   "date": "",
+   "link": "https://www.grandrapidsmi.gov/media/kauk40b4/ccp-600-12-equal-business-opportunity-construction.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Grand Rapids",
+   "document": "Bid Discount Packet",
+   "date": "",
+   "link": "https://www.grandrapidsmi.gov/media/nzodkljd/city-of-grand-rapids-bid-discount-packet.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Grand Rapids",
+   "document": "AP 75-01 Purchasing with the State of Michigan",
+   "date": "",
+   "link": "https://www.grandrapidsmi.gov/media-manager/media-pages/policies-and-orders/ap-75-01-purchasing-with-the-state-of-michigan/",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Grand Rapids",
+   "document": "General Terms and Conditions",
+   "date": "",
+   "link": "https://www.grandrapidsmi.gov/files/assets/public/departments/oversight-and-public-accountabillity/files/evidence-based-violence-reduction-rfp/general-terms-and-conditions.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Grand Rapids",
+   "document": "Purchasing Department page",
+   "date": "",
+   "link": "https://www.grandrapidsmi.gov/Government/Departments/Purchasing",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Grand Rapids",
+   "document": "City Commission Policies list",
+   "date": "",
+   "link": "https://www.grandrapidsmi.gov/Government/Policies/City-Commission-Policies",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Grand Rapids",
+   "document": "Purchase order terms and conditions",
+   "date": "2021-05-25",
+   "link": "https://www.grandrapidsmi.gov/media/yegf11bq/grand-rapids-po-terms-and-conditions-052521.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Grand Rapids",
+   "document": "Construction project opportunities and bidding",
+   "date": "",
+   "link": "https://www.grandrapidsmi.gov/departments/engineering/partner-with-us/construction-project-opportunities-bidding/",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Kent County",
+   "document": "Kent County Purchasing Policy and Procedures 2023",
+   "date": "2023",
+   "link": "https://www.accesskent.com/Departments/Purchasing/pdfs/KCPurchasingPolicyProcedures-2023.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Save by hand. County site did not answer here",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Kent County",
+   "document": "Purchasing Division page",
+   "date": "",
+   "link": "https://accesskent.com/Departments/Purchasing",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. County site did not answer here",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Ottawa County",
+   "document": "Purchasing web page",
+   "date": "",
+   "link": "https://miottawa.org/Departments/FiscalServices/bids.htm",
+   "kind": "Web page",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Ottawa County",
+   "document": "Purchasing Guide: How to Do Business with Ottawa County",
+   "date": "",
+   "link": "https://miottawa.org/departments/fiscalservices/pdf/Purchasing-Guide-HTDB-OC.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Save by hand. Opens, but no text could be read from it",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Ottawa County",
+   "document": "Vendor Insurance Requirements",
+   "date": "",
+   "link": "https://miottawa.org/wp-content/uploads/Vendor-Insurance-Requirements.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Ottawa County",
+   "document": "Vendor Insurance Info",
+   "date": "",
+   "link": "https://miottawa.org/departments/fiscalservices/pdf/Vendor_Insurance_Info.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Grand Rapids Public Schools",
+   "document": "Policy 3660, Bids, Quotations, and Local Preference",
+   "date": "2018-06-18",
+   "link": "https://grps-cdn.fxbrt.com/downloads/boe/section_3000_fiscal_management/policy_3660-_bidsquotations_and_local_preference_6-2018_ada.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Grand Rapids Public Schools",
+   "document": "Rules 3660-R, Bids, Quotations, and Local Preference",
+   "date": "2018-06-18",
+   "link": "https://grps-cdn.fxbrt.com/downloads/boe/section_3000_fiscal_management/rules_3660-_bids_and_quotation_requirements_ada.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Grand Rapids Public Schools",
+   "document": "Policy 3610, Purchasing Goods and Services",
+   "date": "2017-04-10",
+   "link": "https://grps-cdn.fxbrt.com/downloads/transparency/other_information/procurement_policy.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Grand Rapids Public Schools",
+   "document": "Rules 3610, Purchasing Goods and Services",
+   "date": "2011-11-02",
+   "link": "https://grps-cdn.fxbrt.com/downloads/boe/section_3000_fiscal_management/rules_3610-_purchasing_goods_and_services__11-2-11_.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Grand Rapids Public Schools",
+   "document": "Policy 3665, Food and Nutrition Service Procurement",
+   "date": "",
+   "link": "https://grps-cdn.fxbrt.com/downloads/boe/section_3000_fiscal_management/policy_3665_food_and_nutrition_service_procurement.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Grand Rapids Public Schools",
+   "document": "Policy 3670, Local Contracting",
+   "date": "",
+   "link": "https://grps-cdn.fxbrt.com/downloads/facilities__operations/grps_policy_3670_local_contracting.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Grand Rapids Public Schools",
+   "document": "Rules 3670, Local Construction Contracting",
+   "date": "2012-09-12",
+   "link": "https://grps-cdn.fxbrt.com/downloads/boe/section_3000_fiscal_management/rules_3670-_local_construction_contracting__9-12-12_.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Grand Rapids Public Schools",
+   "document": "Rules 3690, Local Purchasing Preference",
+   "date": "2012-09-12",
+   "link": "https://grps-cdn.fxbrt.com/downloads/boe/section_3000_fiscal_management/rules_3690_-_local_purchasing_preference__9-12-12_.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Grand Rapids Public Schools",
+   "document": "Policy 4760, Responsible Qualified Contractor",
+   "date": "2009-06-29",
+   "link": "https://grps-cdn.fxbrt.com/downloads/boe/section_4000_business_management/policy_4760-_responsible-qualified_contractor_policy__6-29-09_.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Grand Rapids Public Schools",
+   "document": "Business Services purchasing page",
+   "date": "",
+   "link": "https://www.grps.org/purchasing",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Found by search, not read. The site's reader rules were not checked",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Grand Rapids Public Schools",
+   "document": "Requests for proposals page",
+   "date": "",
+   "link": "https://grps.org/departments/facilities/request-for-proposals",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Found by search, not read. The site's reader rules were not checked",
+   "personal_details": "None seen in the parts read"
+  }
+ ]
+}

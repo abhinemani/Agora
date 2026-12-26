@@ -1,0 +1,556 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <title>City of Tulsa</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <link href="/css/bootstrap/bootstrap.cot.css" rel="stylesheet" media="screen" />
+    <link href="/css/cot.style.css" rel="stylesheet" />
+	 <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700;900&family=Montserrat:wght@500;600;700;800;900&display=swap" rel="stylesheet">
+	<link rel="icon" type="image/png" href="/favicon.png">
+		
+    <link href="/css/cot.page.css" rel="stylesheet" />		
+	
+	
+	
+
+
+
+    
+    <!-- HTML5 shim and Respond.js IE8 support of HTML5 elements and media queries -->
+    <!--[if lt IE 9]>
+      
+      
+    <![endif]-->
+</head>
+<body>
+	<!--<div id="LgTest" class="visible-lg-block test-block"><span class="label label-primary">Large</span></div>
+	<div id="MdTest" class="visible-md-block test-block"><span class="label label-primary">Medium</span></div>
+	<div id="SmTest" class="visible-sm-block test-block"><span class="label label-primary">Small</span></div>
+	<div id="XsTest" class="visible-xs-block test-block"><span class="label label-primary">X-Small</span></div>-->
+	<div id="GlobalMenu" class="navbar navbar-default navbar-fixed-top">
+        <div class="container">
+			<div class="navbar-header">
+			  <button class="navbar-toggle collapsed" type="button" data-toggle="collapse" data-target="#navbar-main" aria-expanded="false">
+				<span class="icon-bar"></span>
+				<span class="icon-bar"></span>
+				<span class="icon-bar"></span>
+			  </button>
+			</div>
+            <div class="navbar-collapse collapse text-lg-center text-md-center text-sm-center text-xs-left" id="navbar-main">
+                <ul class="nav navbar-nav">
+							<li class="dropdown">
+								<a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false">Residents <span class="glyphicon glyphicon-chevron-down " aria-hidden="true"></span></a>
+								<ul class="dropdown-menu">
+										    <li><a href="/residents/utilities-and-e-services/">Utilities and E-Services</a></li>
+										    <li><a href="/residents/arts-recreation/">Arts &amp; Recreation</a></li>
+                                                    <li><a href="/connect/i-want-to/">Services</a></li>
+                                                    <li><a href="/government/departments/planning-and-neighborhoods/neighborhoods/">Neighborhoods</a></li>
+										    <li><a href="/residents/public-safety/">Public Safety</a></li>
+										    <li><a href="/residents/transportation/">Transportation</a></li>
+                                                    <li><a href="/path-to-home/">Path to Home</a></li>
+								</ul>
+							</li>
+							<li class="dropdown">
+								<a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false">Development/Business <span class="glyphicon glyphicon-chevron-down " aria-hidden="true"></span></a>
+								<ul class="dropdown-menu">
+                                                    <li><a href="/government/departments/finance/business-licensing/">Business Licensing</a></li>
+                                                    <li><a href="/government/departments/development-services/">Development Services</a></li>
+										    <li><a href="/developmentbusiness/economic-development/">Economic Development</a></li>
+                                                    <li><a href="/government/departments/public-works/engineering-services/">Engineering Services</a></li>
+                                                    <li><a href="/government/departments/finance/grants/">Grants</a></li>
+										    <li><a href="/developmentbusiness/housing-office/">Housing Office</a></li>
+                                                    <li><a href="/government/departments/finance/selling-to-the-city/">Selling to the City</a></li>
+										    <li><a href="/developmentbusiness/special-events-office/">Special Events Office</a></li>
+                                            <li><a href="http://tulsaplanning.org">Tulsa Planning Office</a></li>
+										    <li><a href="/developmentbusiness/small-business-enterprise-program/">Small Business Enterprise Program</a></li>
+								</ul>
+							</li>
+							<li class="dropdown">
+								<a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false">Government <span class="glyphicon glyphicon-chevron-down " aria-hidden="true"></span></a>
+								<ul class="dropdown-menu">
+										    <li><a href="/government/departments/">Departments</a></li>
+                                                    <li><a href="/mayor/">Mayor of Tulsa</a></li>
+                                            <li><a href="http://www.tulsacouncil.org/">City Council</a></li>
+                                            <li><a href="https://www.tulsacityauditor.org/">City Auditor</a></li>
+										    <li><a href="/government/authorities-boards-and-commissions/">Authorities, Boards and Commissions</a></li>
+										    <li><a href="/government/meeting-agendas/">Meeting Agendas</a></li>
+										    <li><a href="/government/city-charter-ordinances-and-executive-orders/">City Charter, Ordinances, and Executive Orders</a></li>
+										    <li><a href="/government/capital-programs/">Capital Programs</a></li>
+								</ul>
+							</li>
+							<li class="dropdown">
+								<a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false">Connect <span class="glyphicon glyphicon-chevron-down " aria-hidden="true"></span></a>
+								<ul class="dropdown-menu">
+										    <li><a href="/connect/contact-the-city/">Contact the City</a></li>
+                                                    <li><a href="/government/departments/human-resources/employment/">Careers at the City</a></li>
+                                            <li><a href="https://maps.cityoftulsa.org">Map Gallery</a></li>
+                                                    <li><a href="/government/departments/information-technology/open-tulsa/">Open Tulsa Data Portal</a></li>
+                                                    <li><a href="/government/departments/human-resources/tulsa-blue-employee-recognition-award/">Nominate and Recognize</a></li>
+                                                    <li><a href="/government/departments/finance/open-records/">Public Records</a></li>
+										    <li><a href="/connect/social-media/">Social Media</a></li>
+                                            <li><a href="http://www.tgovonline.org/">TGOV Online</a></li>
+                                            <li><a href="https://experience.arcgis.com/experience/d40d79d1d6df4c6aa89cc548913098b9">Live Traffic Map</a></li>
+										    <li><a href="/connect/i-want-to/">I Want to...</a></li>
+										    <li><a href="/connect/tulsa-traffic/">Tulsa Traffic</a></li>
+								</ul>
+							</li>
+							<li><a href="/connect/i-want-to/">I Want to...</a></li>
+							<li><a href="/connect/contact-the-city/">Contact Us - 311</a></li>
+                </ul>
+            </div>
+        </div>
+    </div>
+	
+	
+	<div class="jumbotron header-jumbotron" style="background-image: url(/media/1013/cot-banner-5.jpg)">
+		<div class="container main-container">
+			<div class="row text-left">
+				<div class="col-xs-6 banner-logo">
+					<a href="/"><img src="/img/COT-banner-logo-1x.png" border="0" /></a>
+				</div>
+				<div class="col-xs-6 text-right search-mobile">
+					
+						
+					</form>
+			 	</div>
+			</div>
+		</div>
+	</div>
+
+	<div class="jumbotron social-jumbotron">
+
+        <div class="sectionContainer container">
+
+            <div class="row">
+
+              <div class="col-xs-6 col-sm-3 col-md-3">
+
+                    <a href=https://www.facebook.com/cityoftulsa target="_blank"><img src="/img/facebook(8).png" border="0" alt"facebook icon" /></a>
+
+                    <a href=https://twitter.com/cityoftulsagov target="_blank"><img src="/img/twitter.png" border="0"  alt="twitter icon"/></a>
+
+                    <a href=https://www.youtube.com/user/CityofTulsa target="_blank"><img src="/img/youtube.png" border="0" alt="youtube icon" /></a>
+
+                    <a href=https://www.instagram.com/cityoftulsa/ target="_blank"><img src="/img/instagram.png" border="0"alt="instagram icon"  /></a>
+
+                </div>
+
+                                                                <div class="col-xs-3 col-sm-3 col-md-3" style="text-align: center;">
+
+                                                                                <a href=tel:311 target="_blank"><img src="/img/call.png" border="0" alt="phone icon" />
+
+                                                                                <span class="visible-xs-inline hidden-md hidden-lg">Call</span>
+
+                    <span class="hidden-xs text-primary">Call 311</span></a>                                                                                                                                                   
+
+                </div>
+
+                               
+
+                <div class="col-xs-3 col-sm-3 col-md-3 chat-box" style="text-align: center;">
+
+                                                                                <a href=https://tulsa311.com target="_blank"><img src="/img/livechat.png" border="0" alt="speech bubble" />
+
+                                                                                <span class="visible-xs-inline hidden-md hidden-lg">Chat</span>
+
+                    <span class="hidden-xs text-primary">Start Chat</span></a>                                                                        
+
+                </div>
+
+                                                               
+
+                                                                <div class="col-md-3 col-sm-3 hidden-xs" style="text-align: right;">
+
+                    <div id="google_translate_element"></div>
+
+                    
+
+ 
+
+                    
+
+                </div>
+
+            </div>
+
+        </div>
+
+                                <div class="semi-circle hidden-sm hidden-xs">   
+
+            <a href=https://www.cityoftulsa.org/connect/contact-the-city/ >
+
+                <img class="311-sidebar" src="\img\tombstone311.png" alt="311">
+
+            </a>
+
+        </div>
+
+    </div>
+
+ 
+	
+	
+
+
+	<div class="container main-container">
+		
+
+		
+			<div class="col-lg-8 col-md-8 col-sm-7 left-content-block">
+				<div class="breadcrumbs">
+					<ol class="breadcrumb">
+                            <li><a href="/">Home</a></li>
+                            <li><a href="/government/departments/">Departments</a></li>
+                            <li><a href="/government/departments/finance/">Finance</a></li>
+                            <li><a href="/government/departments/finance/selling-to-the-city/">Selling to the City</a></li>
+						<li class="active">Vendor FAQs</li>
+					</ol>
+				</div>
+				
+
+<h3>Vendor FAQs</h3>
+<p style="line-height: 0%;"><strong style="font-size: 12px;">Updated May 29, 2024 | 2:40 p.m.</strong></p>
+<hr />
+<div id="accordion" class="panel-group">
+<div class="panel panel-default">
+<div class="panel-heading">
+<h4 class="panel-title"><a href="#collapse1" title="What does the Purchasing Division do?" data-toggle="collapse" data-parent="#accordion"><span class="glyphicon glyphicon-plus"></span> What does the Purchasing Division do?</a></h4>
+</div>
+<div id="collapse1" class="panel-collapse collapse">
+<div class="panel-body">
+<p>The Purchasing Division within the Finance Department is responsible for buying supplies, equipment, vehicles, information technology systems, and services for all City of Tulsa departments. It oversees all of the City’s purchasing outside of public construction and architectural/engineering services, which fall under Tulsa’s Engineering Services department.</p>
+<p>Purchasing’s mission is to obtain the "Best Value" in procurement: buying equipment, supplies, and services at a fair price that meets the City’s needs. The Purchasing team oversees an open, ethical, and professional procurement process to assure responsible use of Tulsa taxpayer funds.</p>
+<p>The Purchasing Director oversees a team of buyers, service coordinators, and administrative staff to realize this mission. You can find their <a data-id="1438" href="/government/departments/finance/selling-to-the-city/contact-us/" title="Contact Us">contact information online</a>.</p>
+</div>
+</div>
+</div>
+<div class="panel panel-default">
+<div class="panel-heading">
+<h4 class="panel-title"><a href="#collapse2" title="What does the City buy?" data-toggle="collapse" data-parent="#accordion"><span class="glyphicon glyphicon-plus"></span> What does the City buy?</a></h4>
+</div>
+<div id="collapse2" class="panel-collapse collapse">
+<div class="panel-body">
+<p>The City buys all kinds of things! Purchasing has overseen contracts and small purchases of items ranging from trucks to piping to lawn maintenance to professional consulting services. You can visit our “<a data-id="3761" href="/government/departments/finance/selling-to-the-city/bid-opportunities-and-results/" title="Bid Opportunities and Results">Bid Opportunities</a>” to see an updated list of contracts Purchasing manages. Contact Andrea Evans at (918) 596-7564 or <a href="mailto:aevans@cityoftulsa.org" title="email aevans@cityoftulsa.org">aevans@cityoftulsa.org</a> if you have any questions about these contracts.</p>
+</div>
+</div>
+</div>
+<div class="panel panel-default">
+<div class="panel-heading">
+<h4 class="panel-title"><a href="#collapse3" data-toggle="collapse" data-parent="#accordion"><span class="glyphicon glyphicon-plus"></span><strong> How does the City buy products and services?</strong></a></h4>
+</div>
+<div id="collapse3" class="panel-collapse collapse">
+<div class="panel-body">
+<p><strong>Under $2,500 – P-Cards</strong><br />City staff use a “p-card” (a City-administered credit card) to purchase low price, over-the-counter goods.</p>
+<p><strong>Between $2,500 and $24,999 – Informal Competitive Process</strong><br />Buyers collect at least four price quotes over email for the given product or service using a request for quote (RFQ). Generally, whoever has the lowest quote wins the bid.</p>
+<p><strong>$25,000 or Above – Formal Competitive Process</strong><br />Purchasing publishes a solicitation – either an Invitation for Bid (IFB), Competitive Sealed Proposal (CSP), or Request for Proposal (RFP) – with specifications and scope of work detailing the project’s needs and who bids or proposals will be evaluated. Prospective vendors respond to these business opportunities by submitting hard-copy bids detailing how their product or services addresses the City’s needs. Typically, the bid award goes to the “lowest secure value”: the lowest cost that meets the department’s needs.</p>
+</div>
+</div>
+</div>
+<div class="panel panel-default">
+<div class="panel-heading">
+<h4 class="panel-title"><a href="#collapse4" data-toggle="collapse" data-parent="#accordion"><span class="glyphicon glyphicon-plus"></span> What is the difference between an IFB and an RFP or CSP?</a></h4>
+</div>
+<div id="collapse4" class="panel-collapse collapse">
+<div class="panel-body">
+<p>Each of these solicitation types is distinct:</p>
+<ul>
+<li>Invitations for Bid (IFBs) are our most commonly used solicitation type. We use these when the City knows what specifications they need, and those specifications can be adequately met by multiple suppliers. IFBs are often used for products such as trucks, pumps, iron fittings, and occasionally services like janitorial and mowing. IFBs are in effect contracts, so there is no negotiation of material requirements or contract terms. The award typically goes to the lowest price – given the specifications are met.</li>
+<li>Requests for Proposal (RFPs) and Certified Sealed Proposals (CSPs) are used for qualitative services, including financial audits, IT, and economic development consultancies, among others. For these services, considerations such as expertise, staff capacity and skill, creativity, and past performance are critical and factor heavily into bid evaluation in addition to price. RFPs and CSPs will match their specifications and scopes of work to evaluation criteria and performance metrics.</li>
+</ul>
+<p>The only difference between a CSP and an RFP is contract negotiation. Due to the qualitative nature of such services, RFPs and CSPs are NOT set contracts like IFB and allow negotiation of final contract terms upon bid award. With CSPs, selected bidders cannot negotiate price. With RFPs, selected bidders can negotiate all contract terms, including price.</p>
+<p>Note that ANY purchase equal or above $100,000 requires a contract signed by the Mayor.</p>
+</div>
+</div>
+</div>
+<div class="panel panel-default">
+<div class="panel-heading">
+<h4 class="panel-title"><a href="#collapse5" data-toggle="collapse" data-parent="#accordion"><span class="glyphicon glyphicon-plus"></span><strong> What does TAC stand for?</strong></a></h4>
+</div>
+<div id="collapse5" class="panel-collapse collapse">
+<div class="panel-body">
+<p>TAC stands for Tulsa Annual Contract. We use this acronym for any bid opportunity with renewal options, as the City of Tulsa can only initially contract with a vendor for one year at a time. If renewals are not included, then we label the bid opportunity with the solicitation type and product number, e.g., IFB XX-XXXX or RFP XX-XXX.</p>
+</div>
+</div>
+</div>
+<div class="panel panel-default">
+<div class="panel-heading">
+<h4 class="panel-title"><a href="#collapse6" data-toggle="collapse" data-parent="#accordion"><span class="glyphicon glyphicon-plus"></span> Why is there a procurement process? Why can’t the City just buy directly from a company?</a></h4>
+</div>
+<div id="collapse6" class="panel-collapse collapse">
+<div class="panel-body">
+<p>The procurement process helps the City of Tulsa ensure that taxpayer dollars are spent fairly and for the betterment of the City as a whole. It prevents corruption and bias in government spending. In accordance with the <a href="https://library.municode.com/ok/tulsa/codes/code_of_ordinances?nodeId=CD_ORD_TIT6FIDE_CH4PU_S400DE" target="_blank" title="City’s Purchasing Ordinance">City’s Purchasing Ordinance</a>, the competitive process ensures that government purchases are transparent, accessible, and best meet the City’s needs.</p>
+</div>
+</div>
+</div>
+<div class="panel panel-default">
+<div class="panel-heading">
+<h4 class="panel-title"><a href="#collapse7" data-toggle="collapse" data-parent="#accordion"><span class="glyphicon glyphicon-plus"></span> Where can I find bid opportunities?</a></h4>
+</div>
+<div id="collapse7" class="panel-collapse collapse">
+<div class="panel-body">
+<p>You can find bid opportunities on the <a data-id="3761" href="/government/departments/finance/selling-to-the-city/bid-opportunities-and-results/" title="Bid Opportunities and Results">“Bid Opportunities” page</a> on our website. It lists responses deadlines and allows you to download the solicitation documents.</p>
+<p>The City will also notify registered vendors by email if they have selected an <a href="https://www.cityoftulsa.org/media/8344/commoditycodes-2018.pdf" target="_blank" title="NIGP commodity code">NIGP commodity code</a> that matches with the purchase being requested.</p>
+</div>
+</div>
+</div>
+<div class="panel panel-default">
+<div class="panel-heading">
+<h4 class="panel-title"><a href="#collapse8" data-toggle="collapse" data-parent="#accordion"><span class="glyphicon glyphicon-plus"></span> How do I register as a new vendor? </a></h4>
+</div>
+<div id="collapse8" class="panel-collapse collapse">
+<div class="panel-body">
+<p>You can register online: visit the <a data-id="1439" href="/government/departments/finance/selling-to-the-city/register-as-a-vendor/" title="Register as a Vendor">vendor registration webpage</a> to find links to our supplementary materials. Registration ensures that you will hear about future bid opportunities over email.</p>
+<p>When you register, you will select a few <a href="https://www.cityoftulsa.org/media/8344/commoditycodes-2018.pdf" target="_blank" title="NIGP commodity codes">NIGP commodity codes</a>, which indicate what products or services you sell. You can review NIGP commodity codes here.</p>
+</div>
+</div>
+</div>
+<div class="panel panel-default">
+<div class="panel-heading">
+<h4 class="panel-title"><a href="#collapse9" data-toggle="collapse" data-parent="#accordion"><span class="glyphicon glyphicon-plus"></span> Do I need to be a Tulsa or Oklahoma-based firm to conduct business with the City?</a></h4>
+</div>
+<div id="collapse9" class="panel-collapse collapse">
+<div class="panel-body">
+<p>No – any firm, regardless of location, can pursue a business opportunity with the City. Make sure to <a data-id="1439" href="/government/departments/finance/selling-to-the-city/register-as-a-vendor/" title="Register as a Vendor">register as a vendor</a> so you hear about future bid opportunities.</p>
+<p>However, if you are a Tulsa-based small business, then you should consider joining Tulsa’s Small Business Enterprise (SBE) Program. Learn more <a data-id="21455" href="#" title="Small Business Enterprise Program">online</a>.</p>
+</div>
+</div>
+</div>
+<div class="panel panel-default">
+<div class="panel-heading">
+<h4 class="panel-title"><a href="#collapse10" data-toggle="collapse" data-parent="#accordion"><span class="glyphicon glyphicon-plus"></span> Does Tulsa have a small/local business certification program?</a></h4>
+</div>
+<div id="collapse10" class="panel-collapse collapse">
+<div class="panel-body">
+<p>Yes! You can learn more about Tulsa’s Small Business Enterprise (SBE) program <a data-id="30943" href="/developmentbusiness/small-business-enterprise-program/" title="Small Business Enterprise Program">online</a>.</p>
+</div>
+</div>
+</div>
+<div class="panel panel-default">
+<div class="panel-heading">
+<h4 class="panel-title"><a href="#collapse11" data-toggle="collapse" data-parent="#accordion"><span class="glyphicon glyphicon-plus"></span> Do I need to attend the pre-bid meeting or site visit?</a></h4>
+</div>
+<div id="collapse11" class="panel-collapse collapse">
+<div class="panel-body">
+<p>Check your solicitation document (IFB, RFP, or CSP) to see whether the pre-bid meeting is mandatory. If it is not mandatory, we still encourage you to attend, as it is a great opportunity to ask the buyer and department project managers clarifying questions about the bid opportunity. The more you know about the product or service requested, the better you can customize your bid to the City’s needs.</p>
+</div>
+</div>
+</div>
+<div class="panel panel-default">
+<div class="panel-heading">
+<h4 class="panel-title"><a href="#collapse12" data-toggle="collapse" data-parent="#accordion"><span class="glyphicon glyphicon-plus"></span> How is a bid award determined?</a></h4>
+</div>
+<div id="collapse12" class="panel-collapse collapse">
+<div class="panel-body">
+<p>For informal purchases ($2,500-$24,999 purchases) and Invitations for Bid (IFBs), the bid award typically goes to the “lowest secure bid”: the lowest price that meets the department’s needs. Bids are primarily evaluated on price.</p>
+<p>For RFPs and CSPs, other qualitative factors are as crucial to bid evaluation as price: experience, staff capacity and experience, methodology, creativity, and training, among others. The solicitation document will detail how each of these factors are weighted in bid evaluation. The bid award will go to the bidder that scores best in the set evaluation criteria.</p>
+</div>
+</div>
+</div>
+<div class="panel panel-default">
+<div class="panel-heading">
+<h4 class="panel-title"><a href="#collapse13" data-toggle="collapse" data-parent="#accordion"><span class="glyphicon glyphicon-plus"></span><strong> How will I find out if my bid or proposal was successful?</strong></a></h4>
+</div>
+<div id="collapse13" class="panel-collapse collapse">
+<div class="panel-body">
+<p>Upon confirming the bid recommended for selection, the assigned buyer will email all participating bidders a memo announcing the recommended bid. The email will also share the time, date, and virtual meeting link for the Standard, Specifications, and Award (SSA) committee meeting where the bid award recommendation will be reviewed.</p>
+<p>If approved by SSA, the award recommendation is then sent to the Mayor for the Mayor’s final approval. SSA meetings are held Thursdays at 8:30 a.m. in the City of Tulsa Council Meeting Room, 175 East 2nd Street, 2nd Floor, Tulsa, Oklahoma. The meeting will be held on a given Thursday at 8:30 a.m., depending on when the Bid award has been determined.</p>
+</div>
+</div>
+</div>
+<div class="panel panel-default">
+<div class="panel-heading">
+<h4 class="panel-title"><a href="#collapse14" data-toggle="collapse" data-parent="#accordion"><span class="glyphicon glyphicon-plus"></span> How can I appeal an award recommendation?</a></h4>
+</div>
+<div id="collapse14" class="panel-collapse collapse">
+<div class="panel-body">
+<p>You can appeal a bid award recommendation at the Standard, Specifications, and Award (SSA) committee meeting. SSA meetings are held Thursdays at 8:30am in the City of Tulsa Council Meeting Room, 175 East 2nd Street, 2nd Floor, Tulsa, Oklahoma.</p>
+<p>During this meeting, bidders who are not recommended for award can issue an appeal and ask that the bid award be reconsidered. Bidders who are not recommended for award can also email the Assigned Buyer prior to the SSA meeting if they have any questions or concerns regarding the award recommendation.</p>
+</div>
+</div>
+</div>
+<div class="panel panel-default">
+<div class="panel-heading">
+<h4 class="panel-title"><a href="#collapse15" data-toggle="collapse" data-parent="#accordion"><span class="glyphicon glyphicon-plus"></span> Do I have to attend the Standards, Specifications, and Awards (SSA) committee meeting?</a></h4>
+</div>
+<div id="collapse15" class="panel-collapse collapse">
+<div class="panel-body">
+<p>No. You only have to attend if you would like to appeal the bid award recommendation. You should also attend the meeting if you have any questions or concerns regarding award recommendation.</p>
+</div>
+</div>
+<div class="panel panel-default">
+<div class="panel-heading">
+<h4 class="panel-title"><a href="#collapse16" data-toggle="collapse" data-parent="#accordion"><span class="glyphicon glyphicon-plus"></span> NEW: Who is considered an authorized agent for my business? </a></h4>
+</div>
+<div id="collapse16" class="panel-collapse collapse">
+<div class="panel-body">
+<p><strong>Authorized Agent</strong><br /> Several parts of the Bid (Affidavits, Purchase Agreement) must be signed by an “Authorized Agent.” An Authorized Agent means an agent who is legally authorized to bind the Seller under the law of the state in which the Seller is legally organized. For instance, under Oklahoma law, the Authorized Agent for each of the following types of entities is as stated below:</p>
+<ul>
+<li>Corporations – the president, board chair or board vice chair (or the vice president if the corporation was formed in Oklahoma) can sign; others can sign if they have and provide the City with (i) a corporate resolution giving them authority to bind the Seller, and (ii) a recent certificate of secretary indicating the authority is still valid and was in full force and effect on the date of the signature. (<a data-id="38416" href="/media/24883/certificate-of-sec-and-consent-of-members-samples.pdf" target="_blank" title="Certificate of Sec and Consent of Members Samples.pdf">Certificate of Secretary Sample</a>)</li>
+<li>General Partnerships – any partner can sign to bind all partners.</li>
+<li>Limited Partnerships – the general partner must sign.</li>
+<li>Individuals – no additional authorization is required, but signatures must be witnessed and notarized.</li>
+<li>Sole Proprietorship – the owner can sign. Any other person can sign if s/he provides a recent Power of Attorney, signed by the owner, authorizing him/her to bind the sole proprietorship.</li>
+<li>Limited Liability Company (LLC) – any manager of the LLC elected by the members of the LLC, or any member signing as manager of the LLC. All other signers will need a Consent of Members signed by all the Members of the LLC authorizing their signature on or up to 30 days before the date of their signature. (Sample of a Consent of Members attached)</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="panel panel-default">
+<div class="panel-heading">
+<h4 class="panel-title"><a href="#collapse17" data-toggle="collapse" data-parent="#accordion"><span class="glyphicon glyphicon-plus"></span> Whom should I reach out to if I have questions? </a></h4>
+</div>
+<div id="collapse17" class="panel-collapse collapse">
+<div class="panel-body">
+<p>It depends on the question you have:</p>
+<ul>
+<li>A specific bid opportunity: ANY questions about a bid opportunity should only be directed to the assigned buyer indicated on the solicitation document (IFB, RFP, CSP, TAC). You can find all their <a data-id="1438" href="/government/departments/finance/selling-to-the-city/contact-us/" title="Contact Us">contact information online</a>.</li>
+<li>Products or services the City buys: You can also visit our “Bid Opportunities” page to see an updated list of contracts the Purchasing team manages.</li>
+<li>Finalizing a contract: Reach out to Jina Djahedian, Purchasing Contract Coordinator, at (918) 596-7557 or <a href="mailto:jdjahedian@cityoftulsa.org" target="_blank" title="email jdjahedian@cityoftulsa.org">jdjahedian@cityoftulsa.org</a>.</li>
+<li>Invoices and payment: Reach out to Accounts Payable at <a href="mailto:apinvoices@cityoftulsa.org" target="_blank" title="email apinvoices@cityoftulsa.org">apinvoices@cityoftulsa.org</a>.</li>
+<li>All other questions unrelated to bid opportunities and award: Email <a href="mailto:purchasing@cityoftulsa.org" target="_blank" title="email purchasing@cityoftulsa.org">purchasing@cityoftulsa.org</a>.</li>
+</ul>
+</div>
+<p>In addition to our vendor FAQs, you can learn more about responding to bids with the City of Tulsa by reviewing the <a href="http://www.cityoftulsa.org/media/17648/vendor-bid-webinar-12-6-21.pdf" target="_blank" title="slides">slides</a> and watching the recording from our “<a href="https://youtu.be/i12jkq7dJdY" target="_blank" title="Responding to Bids 101">Responding to Bids 101</a>” webinar (December 2021), which aims demystify the procurement process and help firms learn best practices for pursuing bid opportunities with the City.</p>
+</div>
+</div>
+
+	
+
+			</div>
+
+			<div class="col-lg-4 col-md-4 col-sm-5">
+
+						<div class="cot-panel">
+						    <div class="sidebar-heading">
+    Government
+</div>
+
+    <ul class="side-nav-list">
+        <li>
+                    <a href="/government/departments/">Departments</a>
+            
+
+            <ul>
+        <li>
+                    <a href="/government/departments/finance/">Finance</a>
+            
+
+            <ul>
+        <li>
+                    <a href="/government/departments/finance/selling-to-the-city/">Selling to the City</a>
+            
+
+            <ul>
+        <li>
+                <div class="sidebar-nav-item-active">Vendor FAQs</div>
+            
+
+            <ul>
+            </ul>
+        </li>
+            </ul>
+        </li>
+            </ul>
+        </li>
+            </ul>
+        </li>
+    </ul>
+						</div>
+    					<div class="vertical-break">&nbsp;</div>
+						<div class="cot-panel">
+							<div class="cot-cs-links">
+		<div class="cot-cs-link"><a href="tel:311">Dial 311</a></div>
+		<div class="cot-cs-link"><a href="https://tulsa.portal.us.empro.verintcloudservices.com/site/tulsaweb/home">Report Online</a></div>
+		<div class="cot-cs-link"><a href="mailto:Tulsa311@cityoftulsa.org">Email 311</a></div>
+</div>
+						</div>
+    					<div class="vertical-break">&nbsp;</div>
+						<div class="cot-panel">
+							<h4>Share</h4>
+<div class="share-link">
+    <a href="https://www.facebook.com/sharer/sharer.php?u=https%3a%2f%2fcityoftulsa.org%2fgovernment%2fdepartments%2ffinance%2fselling-to-the-city%2fvendor-faqs%2f"><img src="/img/icon-gray-facebook.png" /> Facebook</a>
+</div>
+<div class="share-link">
+    <a href="https://twitter.com/home?status=https%3a%2f%2fcityoftulsa.org%2fgovernment%2fdepartments%2ffinance%2fselling-to-the-city%2fvendor-faqs%2f"><img src="/img/icon-gray-twitter.png" /> Twitter</a>
+</div>
+<div class="share-link">
+    <a href="mailto:?&subject=Check out this City of Tulsa link&body=https%3a%2f%2fcityoftulsa.org%2fgovernment%2fdepartments%2ffinance%2fselling-to-the-city%2fvendor-faqs%2f"><img src="/img/icon-gray-mail.png" /> Mail</a>
+</div>
+						</div>
+			</div>
+	
+
+
+	</div>
+		
+
+
+					
+    <footer>
+
+        <div class="container main-container">
+            <div class="footer-title">Sitemap</div>
+            <div>
+                <div class="col-sm-3 col-xs-12 footer-section">                    
+                                    <div class="footer-link"><a href="/connect/i-want-to/">I Want to...</a></div>
+                                    <div class="footer-link"><a href="/government/departments/communications/privacy-policy/">Privacy Policy</a></div>
+                                    <div class="footer-link"><a href="/government/departments/communications/accessibility-policy/">Accessibility Policy</a></div>
+                                    <div class="footer-link"><a href="/government/departments/communications/link-policy/">Link Policy</a></div>
+                                    <div class="footer-link"><a href="/government/departments/communications/legal-disclaimer/">Legal Disclaimer</a></div>
+                </div>
+                <div class="col-sm-3 col-xs-12 footer-section">     
+                                    <div class="footer-link"><a href="/government/departments/human-resources/employment/">Employment</a></div>
+                                    <div class="footer-link"><a href=""></a></div>
+                                    <div class="footer-link"><a href="/government/departments/municipal-court/tickets/">Pay a Ticket</a></div>
+                                    <div class="footer-link"><a href="/government/departments/public-works/refuse-recycling/residential-services/trash-collection-schedule/">Trash Collection Schedule</a></div>
+                                    <div class="footer-link"><a href="/government/departments/finance/selling-to-the-city/bid-opportunities-and-results/">Bid Opportunities and Results</a></div>
+                </div>
+                <div class="col-sm-3 col-xs-12 footer-section">                    
+                                    <div class="footer-link"><a href="/government/departments/finance/open-records/">Open Records</a></div>
+							<div class="footer-link"><a href="http://www.tulsa311.com">Report a Service Issue</a></div>
+                                    <div class="footer-link"><a href="/government/departments/information-technology/report-website-problem/">Report Website Problem</a></div>
+                                    <div class="footer-link"><a href="/government/departments/resilience-and-equity/justice-and-human-rights/human-rights-discrimination-complaints/">Human Rights Discrimination Complaints</a></div>
+                </div>
+                <div class="col-sm-3 col-xs-12 footer-section">
+                    <div class="row">
+                        
+                            
+                        </form>
+                    </div>
+                    <div id="FooterContactInformation">
+                        <div class="address-block">
+                            <small>
+                                &#169; City of Tulsa 2026 | All Rights Reserved<br />
+                                175 East 2nd Street, Suite 690<br />
+                                Tulsa, OK 74103<br />
+                                --<br />
+                            </small>
+                        </div>
+                        <div class="phone-number text-primary">
+                            <small>Customer Care #: <strong><a href="tel:311">311</a></strong></small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    
+    
+    
+	
+	
+	
+	
+	
+
+
+
+    
+</body>
+</html>

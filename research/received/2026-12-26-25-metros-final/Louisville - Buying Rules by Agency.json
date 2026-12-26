@@ -1,0 +1,341 @@
+{
+ "metro": "Louisville",
+ "read_date": "2026-12-26",
+ "federal_and_state": [
+  {
+   "layer": "Federal",
+   "covers": "No quotes needed",
+   "rule": "$15,000 or less. An agency may certify its own limit up to $50,000 each year, in writing, if it meets the rule's conditions and state or local law allows it.",
+   "citation": "2 CFR 200.320(a)(1); amount from FAR 2.101, effective October 1, 2025",
+   "link": "https://www.law.cornell.edu/cfr/text/2/200.320"
+  },
+  {
+   "layer": "Federal",
+   "covers": "Quotes",
+   "rule": "Above $15,000 to $350,000: price or rate quotes from an adequate number of qualified sources",
+   "citation": "2 CFR 200.320(a)(2); amount from FAR 2.101",
+   "link": "https://www.federalregister.gov/documents/2025/08/27/2025-16412/"
+  },
+  {
+   "layer": "Federal",
+   "covers": "Formal",
+   "rule": "Above $350,000: public notice and formal competition",
+   "citation": "2 CFR 200.320(b)",
+   "link": "https://www.law.cornell.edu/cfr/text/2/200.320"
+  },
+  {
+   "layer": "Federal",
+   "covers": "Contracts already in place",
+   "rule": "Agencies are encouraged to use intergovernmental and inter-entity agreements, and documented use of them meets the federal competition rules",
+   "citation": "2 CFR 200.318(e)",
+   "link": "https://www.law.cornell.edu/cfr/text/2/200.318"
+  },
+  {
+   "layer": "Federal",
+   "covers": "When it applies",
+   "rule": "Only when the purchase uses federal grant money, including money passed through a state. The agency follows its own written rules and the federal ones, so the stricter line decides.",
+   "citation": "2 CFR 200.318(a)",
+   "link": "https://www.law.cornell.edu/cfr/text/2/200.318"
+  },
+  {
+   "layer": "Kentucky",
+   "covers": "Cities and counties without the model code",
+   "rule": "Bids must be advertised above $50,000 for goods, equipment and services.",
+   "citation": "KRS 424.260(1), in force July 15, 2026",
+   "link": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=57560"
+  },
+  {
+   "layer": "Kentucky",
+   "covers": "Cities and counties with the model code",
+   "rule": "Small purchase steps may be used up to $50,000 for the whole contract.",
+   "citation": "KRS 45A.385(1), in force July 15, 2026",
+   "link": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=57307"
+  },
+  {
+   "layer": "Kentucky",
+   "covers": "School districts",
+   "rule": "The same $50,000 limit is given.",
+   "citation": "KRS 424.260; read December 26, 2026",
+   "link": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=57560"
+  },
+  {
+   "layer": "Kentucky",
+   "covers": "All of these",
+   "rule": "The limit rises by $10,000 every five years from 2030.",
+   "citation": "2026 Ky. Acts chapter 39",
+   "link": "https://apps.legislature.ky.gov/law/acts/26RS/documents/0039.pdf"
+  },
+  {
+   "layer": "Kentucky",
+   "covers": "Any public buyer",
+   "rule": "May join a cooperative purchase with other public units by agreement.",
+   "citation": "KRS 45A.300; read December 26, 2026",
+   "link": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=57792"
+  },
+  {
+   "layer": "Kentucky",
+   "covers": "School districts",
+   "rule": "May skip advertising when a state, federal, local or cooperative contract has the same item at a lower price and the finance officer certifies it first.",
+   "citation": "KRS 424.260(3); read December 26, 2026",
+   "link": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=57560"
+  },
+  {
+   "layer": "Kentucky",
+   "covers": "To check in the state record",
+   "rule": "The limit rose from $40,000 to $50,000 on July 15, 2026, so many local policies may still show the older figure.",
+   "citation": "Read December 26, 2026",
+   "link": "https://agora.ethoslabs.us/rules/ky"
+  },
+  {
+   "layer": "Kentucky",
+   "covers": "To check in the state record",
+   "rule": "The rules page applies the $50,000 limit to school districts from the statute text and did not confirm it separately.",
+   "citation": "Read December 26, 2026",
+   "link": "https://agora.ethoslabs.us/rules/ky"
+  }
+ ],
+ "agencies": [
+  {
+   "metro": "Louisville",
+   "agency": "Louisville Metro Government",
+   "type": "city and county",
+   "county": "Jefferson",
+   "completeness": "Complete",
+   "contracts_it_can_use": "State and cooperative contracts are allowed above $50,000. The purchasing office must check that the contract was competed, review price and terms, confirm eligibility with the lead agency and add local terms. Use of federal GSA contracts is limited to information technology and law enforcement products.",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": 7500,
+   "no_quote_rule": "Up to $7,500, a department may buy goods and services without a contract from the supplier of its choice.",
+   "quote_rule": "From $7,501 to $50,000, at least three quotes are needed. One should come from the list of certified suppliers. The lowest quote normally wins; otherwise a written reason is needed.",
+   "formal_bid_starts_at": 50000,
+   "formal_rule": "Purchases above $50,000 in a fiscal year must use a competitive bid, a request for proposals, a non-competitive negotiation (professional service or sole source), or an approved state or cooperative contract. Bids and proposals are posted for at least 7 days.",
+   "elected_or_board_approval_above": null,
+   "who_approves": "The Procurement Director approves non-competitive purchases above $7,500 in writing. Non-competitive contracts expected to exceed $50,000 in a fiscal year also need Metro Council approval and are limited to one year. The parts read give no Metro Council dollar line for competitively bid contracts.",
+   "exceptions": "Emergency purchases above $50,000 need the Mayor's approval unless a State of Emergency is declared. Sole source and professional service contracts follow the non-competitive steps.",
+   "local_preference": "No required preference. The manual lists use of local businesses as encouraged, but the distance is left blank.",
+   "local_document_on_federal_money": "Section 6.5 gives a federal micro-purchase limit of $15,000 and a simplified acquisition limit of $350,000. The city's stricter limits still apply.",
+   "state_rule": "Bids must be advertised above $50,000. The limit was $40,000 before July 15, 2026. State law sets no quote tier. Governments may join cooperative purchases by agreement (KRS 45A.300) and may use state price contracts for goods.",
+   "which_rule_decides_local_money": "State and local rules match: formal at about $50,000. Below that, the local quote and approval rules decide.",
+   "with_federal_grant_money": "Quotes above $7,500: the local rule is stricter than the federal $15,000. Formal at about $50,000: stricter than the federal $350,000.",
+   "document_title": "Louisville / Jefferson County Metro Government Procurement Policy & Manual",
+   "document_number": "Revision 8",
+   "effective_or_revision_date": "2026-07",
+   "source_link": "https://louisvilleky.gov/sites/default/files/2026-06/Procurement%20Policy%20Manual%20202606.pdf",
+   "read_date": "2026-12-26",
+   "pages_cited": "20, 23, 27, 33",
+   "not_confirmed": [],
+   "notes": "",
+   "document_has_personal_details": false,
+   "exact_quotes": [
+    {
+     "topic": "No-quote limit",
+     "section": "6.1.1",
+     "page": "20",
+     "text": "may make non-contract purchases of goods and services not to exceed $7,500 from the supplier of choice",
+     "link": "https://louisvilleky.gov/sites/default/files/2026-06/Procurement%20Policy%20Manual%20202606.pdf"
+    },
+    {
+     "topic": "Quotes",
+     "section": "6.1.2",
+     "page": "20",
+     "text": "A minimum of three (3) quotes are required for goods and services between $7,501 and $50,000.",
+     "link": "https://louisvilleky.gov/sites/default/files/2026-06/Procurement%20Policy%20Manual%20202606.pdf"
+    },
+    {
+     "topic": "Formal bid",
+     "section": "6.2",
+     "page": "23",
+     "text": "All purchases exceeding $50,000 in a fiscal year shall be made using one of the following four methods",
+     "link": "https://louisvilleky.gov/sites/default/files/2026-06/Procurement%20Policy%20Manual%20202606.pdf"
+    },
+    {
+     "topic": "Who approves",
+     "section": "6.2.2.3",
+     "page": "27",
+     "text": "Contracts greater than $50,000 require additional approval of the Metro Council before the agreement can be completed.",
+     "link": "https://louisvilleky.gov/sites/default/files/2026-06/Procurement%20Policy%20Manual%20202606.pdf"
+    },
+    {
+     "topic": "Co-ops and other governments' contracts",
+     "section": "6.2.2.4",
+     "page": "27",
+     "text": "It is a best practice to consider the use of cooperative procurement contracts, on a case-by-case basis.",
+     "link": "https://louisvilleky.gov/sites/default/files/2026-06/Procurement%20Policy%20Manual%20202606.pdf"
+    },
+    {
+     "topic": "Federal money",
+     "section": "6.5 A.1",
+     "page": "33",
+     "text": "does not exceed the micro-purchase threshold (currently $15,000)",
+     "link": "https://louisvilleky.gov/sites/default/files/2026-06/Procurement%20Policy%20Manual%20202606.pdf"
+    },
+    {
+     "topic": "Federal money",
+     "section": "6.5 A.2",
+     "page": "33",
+     "text": "do not cost more than the Simplified Acquisition Threshold (currently $350,000)",
+     "link": "https://louisvilleky.gov/sites/default/files/2026-06/Procurement%20Policy%20Manual%20202606.pdf"
+    }
+   ],
+   "save_by_hand": []
+  },
+  {
+   "metro": "Louisville",
+   "agency": "Jefferson County Public Schools",
+   "type": "school district",
+   "county": "Jefferson",
+   "completeness": "Rules not found",
+   "contracts_it_can_use": "Not found",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": null,
+   "no_quote_rule": "Not found",
+   "quote_rule": "Not found",
+   "formal_bid_starts_at": null,
+   "formal_rule": "Not found",
+   "elected_or_board_approval_above": null,
+   "who_approves": "Not found",
+   "exceptions": "Not found",
+   "local_preference": "Not found",
+   "local_document_on_federal_money": "Not found",
+   "state_rule": "Bids must be advertised above $50,000. The limit was $40,000 before July 15, 2026. State law sets no quote tier. A district may use a state, federal, local or co-op contract without advertising if the price is lower and the finance officer certifies it first (KRS 424.260).",
+   "which_rule_decides_local_money": "Not settled: the local formal limit was not found. State law sets the line at $50,000, and the agency may be stricter.",
+   "with_federal_grant_money": "Can't be worked out until the local limits are found. Federal lines: quotes above $15,000, formal above $350,000.",
+   "document_title": "JCPS Purchasing page",
+   "document_number": "",
+   "effective_or_revision_date": "",
+   "source_link": "https://www.jefferson.kyschools.us/page/purchasing",
+   "read_date": "2026-12-26",
+   "pages_cited": "",
+   "not_confirmed": [
+    "no-quote limit",
+    "quote rules",
+    "formal bid limit",
+    "who approves",
+    "co-op rules"
+   ],
+   "notes": "The official purchasing page was opened and shows no dollar limits. It links to the board policy manual, which was not opened because the hourly page-reading limit was reached.",
+   "document_has_personal_details": true,
+   "exact_quotes": [],
+   "save_by_hand": []
+  },
+  {
+   "metro": "Louisville",
+   "agency": "Transit Authority of River City (TARC)",
+   "type": "transit",
+   "county": "Jefferson",
+   "completeness": "Partial",
+   "contracts_it_can_use": "Not found",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": null,
+   "no_quote_rule": "Not found",
+   "quote_rule": "Not found",
+   "formal_bid_starts_at": null,
+   "formal_rule": "Not found",
+   "elected_or_board_approval_above": null,
+   "who_approves": "The 2025 amendment changed spending approval levels for directors, the chief operating officer, the chief financial and administrative officer, the executive director and the board. The dollar levels are not in the resolution.",
+   "exceptions": "Not found",
+   "local_preference": "Not found",
+   "local_document_on_federal_money": "The memo says the amendment updates the federal simplified acquisition limits and adds model Federal Transit Administration clauses. No figures are shown.",
+   "state_rule": "The Kentucky rules page does not cover this kind of agency, so its state bid limit was not checked.",
+   "which_rule_decides_local_money": "Not settled: the local formal limit was not found, and it is the rule that decides.",
+   "with_federal_grant_money": "Can't be worked out until the local limits are found. Federal lines: quotes above $15,000, formal above $350,000.",
+   "document_title": "Resolution 2025-9, Amendment 3 to TARC Procurement Policy",
+   "document_number": "Resolution 2025-9",
+   "effective_or_revision_date": "2025-04-23",
+   "source_link": "https://www.ridetarc.org/wp-content/uploads/2025/06/Resolution-2025-9-Procurement-Policy-2025.pdf",
+   "read_date": "2026-12-26",
+   "pages_cited": "",
+   "not_confirmed": [
+    "no-quote limit",
+    "quote rules",
+    "formal bid limit",
+    "co-op rules",
+    "dollar limits"
+   ],
+   "notes": "The resolution and its memo were read. The amended policy itself is not attached, so no dollar limits were found.",
+   "document_has_personal_details": false,
+   "exact_quotes": [
+    {
+     "topic": "Who approves",
+     "section": "Memorandum",
+     "page": "",
+     "text": "changes the approvals for monetary spending thresholds for respective Directors",
+     "link": "https://www.ridetarc.org/wp-content/uploads/2025/06/Resolution-2025-9-Procurement-Policy-2025.pdf"
+    },
+    {
+     "topic": "Federal money",
+     "section": "Memorandum",
+     "page": "",
+     "text": "new threshold limits for federally funded and non-federally funded procurements",
+     "link": "https://www.ridetarc.org/wp-content/uploads/2025/06/Resolution-2025-9-Procurement-Policy-2025.pdf"
+    }
+   ],
+   "save_by_hand": []
+  }
+ ],
+ "coop_memberships": [],
+ "documents": [
+  {
+   "agency": "Louisville Metro Government",
+   "document": "Louisville / Jefferson County Metro Government Procurement Policy & Manual",
+   "date": "2026-07",
+   "link": "https://louisvilleky.gov/sites/default/files/2026-06/Procurement%20Policy%20Manual%20202606.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Jefferson County Public Schools",
+   "document": "JCPS Purchasing page",
+   "date": "",
+   "link": "https://www.jefferson.kyschools.us/page/purchasing",
+   "kind": "Web page",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "Yes: check before posting"
+  },
+  {
+   "agency": "Jefferson County Public Schools",
+   "document": "Policy and Procedure Manual (linked from the purchasing page)",
+   "date": "",
+   "link": "https://policy.ksba.org/Chapter.aspx?distid=56",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Found by search, not read. The site's reader rules were not checked",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Jefferson County Public Schools",
+   "document": "JCPS policy manual page",
+   "date": "",
+   "link": "https://www.jefferson.kyschools.us/page/jcps-policy-manual",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Transit Authority of River City (TARC)",
+   "document": "Resolution 2025-9, Amendment 3 to TARC Procurement Policy",
+   "date": "2025-04-23",
+   "link": "https://www.ridetarc.org/wp-content/uploads/2025/06/Resolution-2025-9-Procurement-Policy-2025.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Transit Authority of River City (TARC)",
+   "document": "Doing Business with TARC",
+   "date": "",
+   "link": "https://ridetarc.org/?p=687",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Transit Authority of River City (TARC)",
+   "document": "April 2025 Finance Committee packet (came up in searches for the policy)",
+   "date": "2025-04-15",
+   "link": "https://www.ridetarc.org/wp-content/uploads/2025/04/April-Finance-Committee-Meeting-Packet-4.15.2025.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  }
+ ]
+}

@@ -1,0 +1,617 @@
+{
+ "metro": "Salt Lake City",
+ "read_date": "2026-12-26",
+ "federal_and_state": [
+  {
+   "layer": "Federal",
+   "covers": "No quotes needed",
+   "rule": "$15,000 or less. An agency may certify its own limit up to $50,000 each year, in writing, if it meets the rule's conditions and state or local law allows it.",
+   "citation": "2 CFR 200.320(a)(1); amount from FAR 2.101, effective October 1, 2025",
+   "link": "https://www.law.cornell.edu/cfr/text/2/200.320"
+  },
+  {
+   "layer": "Federal",
+   "covers": "Quotes",
+   "rule": "Above $15,000 to $350,000: price or rate quotes from an adequate number of qualified sources",
+   "citation": "2 CFR 200.320(a)(2); amount from FAR 2.101",
+   "link": "https://www.federalregister.gov/documents/2025/08/27/2025-16412/"
+  },
+  {
+   "layer": "Federal",
+   "covers": "Formal",
+   "rule": "Above $350,000: public notice and formal competition",
+   "citation": "2 CFR 200.320(b)",
+   "link": "https://www.law.cornell.edu/cfr/text/2/200.320"
+  },
+  {
+   "layer": "Federal",
+   "covers": "Contracts already in place",
+   "rule": "Agencies are encouraged to use intergovernmental and inter-entity agreements, and documented use of them meets the federal competition rules",
+   "citation": "2 CFR 200.318(e)",
+   "link": "https://www.law.cornell.edu/cfr/text/2/200.318"
+  },
+  {
+   "layer": "Federal",
+   "covers": "When it applies",
+   "rule": "Only when the purchase uses federal grant money, including money passed through a state. The agency follows its own written rules and the federal ones, so the stricter line decides.",
+   "citation": "2 CFR 200.318(a)",
+   "link": "https://www.law.cornell.edu/cfr/text/2/200.318"
+  },
+  {
+   "layer": "Utah",
+   "covers": "Cities",
+   "rule": "The state sets no dollar limit for goods and services. The city ordinance decides.",
+   "citation": "Utah Code 10-6-122",
+   "link": "https://agora.ethoslabs.us/rules/ut"
+  },
+  {
+   "layer": "Utah",
+   "covers": "Counties",
+   "rule": "The state sets no dollar limit for goods and services. The county ordinance, or the parts of the state code it adopted, decides.",
+   "citation": "Utah Code 17-63-506 and 63G-6a-107.4",
+   "link": "https://agora.ethoslabs.us/rules/ut"
+  },
+  {
+   "layer": "Utah",
+   "covers": "School districts",
+   "rule": "They follow the state procurement code, which leaves the small purchase limit to rules. The state rule allows direct award up to $5,000 an item, $10,000 a purchase and $50,000 a year from one source. Whether that rule or the district's own applies was not confirmed.",
+   "citation": "Utah Code 63G-6a-506, read December 26, 2026",
+   "link": "https://le.utah.gov/xcode/Title63G/Chapter6A/63G-6a-S506.html"
+  },
+  {
+   "layer": "Utah",
+   "covers": "Buyers under the state purchasing rules",
+   "rule": "Direct award up to $5,000 an item, $10,000 a purchase and $50,000 a year from one source.",
+   "citation": "Utah Admin. Code R33-105-102, effective October 22, 2024",
+   "link": "https://www.law.cornell.edu/regulations/utah/Utah-Admin-Code-R33-105-102"
+  },
+  {
+   "layer": "Utah",
+   "covers": "All public bodies: co-ops",
+   "rule": "Any Utah public body may use state cooperative contracts. Other co-op contracts need the buyer named in the solicitation and a signed participating addendum. Buying from another public body does not open its vendor contracts.",
+   "citation": "Utah Code 63G-6a-2103 and 63G-6a-2105",
+   "link": "https://le.utah.gov/xcode/Title63G/Chapter6A/63G-6a.html"
+  },
+  {
+   "layer": "To check in the state record",
+   "covers": "Utah",
+   "rule": "The page did not read the state small purchase rule (R33-105-102). It sets $5,000 an item, $10,000 a purchase and $50,000 a year. Whether it binds school districts was not confirmed.",
+   "citation": "Checked December 26, 2026",
+   "link": "https://agora.ethoslabs.us/rules/ut"
+  },
+  {
+   "layer": "To check in the state record",
+   "covers": "Utah",
+   "rule": "The 2026 construction bid limits, which are indexed each year, were not found.",
+   "citation": "Checked December 26, 2026",
+   "link": "https://agora.ethoslabs.us/rules/ut"
+  }
+ ],
+ "agencies": [
+  {
+   "metro": "Salt Lake City",
+   "agency": "City of Salt Lake City",
+   "type": "city",
+   "county": "Salt Lake",
+   "completeness": "Rules not found",
+   "contracts_it_can_use": "Not found",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": null,
+   "no_quote_rule": "Not found",
+   "quote_rule": "Not found",
+   "formal_bid_starts_at": null,
+   "formal_rule": "Not found",
+   "elected_or_board_approval_above": null,
+   "who_approves": "Not found",
+   "exceptions": "Not found",
+   "local_preference": "Not found",
+   "local_document_on_federal_money": "Not found",
+   "state_rule": "Utah sets no dollar limit for city goods and services. The city ordinance decides. State cooperative contracts are open to any Utah public body, and co-op contracts can be used with a participating addendum (Utah Code 63G-6a-2105).",
+   "which_rule_decides_local_money": "Not settled: the local formal limit was not found, and it is the rule that decides.",
+   "with_federal_grant_money": "Can't be worked out until the local limits are found. Federal lines: quotes above $15,000, formal above $350,000.",
+   "document_title": "City Code Chapter 3.24 (procurement), not read",
+   "document_number": "",
+   "effective_or_revision_date": "",
+   "source_link": "https://codelibrary.amlegal.com/codes/saltlakecityut/latest/saltlakecity_ut/0-0-0-44758",
+   "read_date": "2026-12-26",
+   "pages_cited": "",
+   "not_confirmed": [
+    "no-quote limit",
+    "quote rules",
+    "formal bid limit",
+    "who approves",
+    "co-op rules"
+   ],
+   "notes": "No limit read. The city's own site and its code host both bar Claude, so the chapter has to be opened by hand.",
+   "document_has_personal_details": false,
+   "exact_quotes": [],
+   "save_by_hand": [
+    {
+     "link": "https://codelibrary.amlegal.com/codes/saltlakecityut/latest/saltlakecity_ut/0-0-0-44758",
+     "reason": "Code host bars Claude; open it in your own browser"
+    },
+    {
+     "link": "https://codelibrary.amlegal.com/codes/saltlakecityut/latest/saltlakecity_manual_ut/0-0-0-3428",
+     "reason": "Code host bars Claude; open it in your own browser"
+    },
+    {
+     "link": "https://codelibrary.amlegal.com/codes/saltlakecityut/latest/saltlakecity_ut/0-0-0-44731",
+     "reason": "Code host bars Claude; open it in your own browser"
+    },
+    {
+     "link": "https://codelibrary.amlegal.com/codes/saltlakecityut/latest/saltlakecity_manual_ut/0-0-0-3320",
+     "reason": "Code host bars Claude; open it in your own browser"
+    },
+    {
+     "link": "https://www.slc.gov/Finance/purchasing",
+     "reason": "Site's robots.txt bars Claude; open it in your own browser"
+    },
+    {
+     "link": "https://www.slc.gov/Finance/purchasing/business-guide/",
+     "reason": "Site's robots.txt bars Claude; open it in your own browser"
+    }
+   ]
+  },
+  {
+   "metro": "Salt Lake City",
+   "agency": "West Valley City",
+   "type": "city",
+   "county": "Salt Lake",
+   "completeness": "Rules not found",
+   "contracts_it_can_use": "Not found",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": null,
+   "no_quote_rule": "Not found",
+   "quote_rule": "Not found",
+   "formal_bid_starts_at": null,
+   "formal_rule": "Not found",
+   "elected_or_board_approval_above": null,
+   "who_approves": "Not found",
+   "exceptions": "Not found",
+   "local_preference": "Not found",
+   "local_document_on_federal_money": "Not found",
+   "state_rule": "Utah sets no dollar limit for city goods and services. The city ordinance decides. State cooperative contracts are open to any Utah public body, and co-op contracts can be used with a participating addendum (Utah Code 63G-6a-2105).",
+   "which_rule_decides_local_money": "Not settled: the local formal limit was not found, and it is the rule that decides.",
+   "with_federal_grant_money": "Can't be worked out until the local limits are found. Federal lines: quotes above $15,000, formal above $350,000.",
+   "document_title": "City Code 5-3-101, Competitive Sealed Bidding, not read",
+   "document_number": "",
+   "effective_or_revision_date": "",
+   "source_link": "https://westvalleycity.municipal.codes/Code/5-3-101",
+   "read_date": "2026-12-26",
+   "pages_cited": "",
+   "not_confirmed": [
+    "no-quote limit",
+    "quote rules",
+    "formal bid limit",
+    "who approves",
+    "co-op rules"
+   ],
+   "notes": "No limit read. The rules are in the city code, on a code site that has to be opened by hand. Two searches found no separate policy or manual.",
+   "document_has_personal_details": false,
+   "exact_quotes": [],
+   "save_by_hand": [
+    {
+     "link": "https://westvalleycity.municipal.codes/Code/5-3-101",
+     "reason": "code site is not opened by our tools"
+    },
+    {
+     "link": "https://westvalleycity.municipal.codes/Code/5-3-102",
+     "reason": "code site is not opened by our tools"
+    },
+    {
+     "link": "https://westvalleycity.municipal.codes/Code/5-1-103",
+     "reason": "code site is not opened by our tools"
+    }
+   ]
+  },
+  {
+   "metro": "Salt Lake City",
+   "agency": "Salt Lake County",
+   "type": "county",
+   "county": "Salt Lake",
+   "completeness": "Complete",
+   "contracts_it_can_use": "Agencies may use state and cooperative contracts and must meet the requirements of the contract they use.",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": 5000,
+   "no_quote_rule": "Under $5,000: quotes are encouraged but not required.",
+   "quote_rule": "$5,000 to $10,000: the agency gets at least three quotes and keeps them on file. $10,000 to $50,000: quotes go through Contracts and Procurement, which issues the purchase order.",
+   "formal_bid_starts_at": 50000,
+   "formal_rule": "Over $50,000 needs a formal solicitation. Bids stay open at least 10 calendar days and requests for proposals at least 20 days.",
+   "elected_or_board_approval_above": null,
+   "who_approves": "Only the Mayor or an authorized designee can sign a contract. The Purchasing Agent approves sole source. No County Council dollar line was found.",
+   "exceptions": "Sole source over $50,000 must be advertised for at least 7 days.",
+   "local_preference": "Low-bid buys use the preference system in County Ordinance 3.24. Best value bidders get a bonus of 2 percent of total points for each preference they qualify for. The policy does not say which preferences are local.",
+   "local_document_on_federal_money": "Not found",
+   "state_rule": "Utah sets no dollar limit for county goods and services. The county ordinance decides. State cooperative contracts are open to any Utah public body, and co-op contracts can be used with a participating addendum (Utah Code 63G-6a-2105).",
+   "which_rule_decides_local_money": "Local rule: formal at about $50,000. Utah sets no dollar limit for county goods and services.",
+   "with_federal_grant_money": "Quotes above $5,000: the local rule is stricter than the federal $15,000. Formal at about $50,000: stricter than the federal $350,000.",
+   "document_title": "Procurement 101 training slides, Contracts and Procurement",
+   "document_number": "",
+   "effective_or_revision_date": "2025-01-27",
+   "source_link": "https://prod.saltlakecounty.gov/globalassets/1-site-files/contracts---new/county-employees/training-resources/procurement-101-2025-01-27-slides.pdf",
+   "read_date": "2026-12-26",
+   "pages_cited": "1",
+   "not_confirmed": [
+    "County Council dollar line",
+    "federal rules"
+   ],
+   "notes": "The dollar limits come from county staff training slides. Policy 7021 backs the $5,000 line and the three quotes but leaves the formal limit undefined, and Policy 7010 gives no dollar limits.",
+   "document_has_personal_details": false,
+   "exact_quotes": [
+    {
+     "topic": "No-quote limit",
+     "section": "slide 10",
+     "page": "",
+     "text": "Quotes encouraged but not required.",
+     "link": "https://prod.saltlakecounty.gov/globalassets/1-site-files/contracts---new/county-employees/training-resources/procurement-101-2025-01-27-slides.pdf"
+    },
+    {
+     "topic": "Quotes",
+     "section": "slide 7",
+     "page": "",
+     "text": "Purchases made between $5,000 - $10,000 require agency to get at least 3 quotes.",
+     "link": "https://prod.saltlakecounty.gov/globalassets/1-site-files/contracts---new/county-employees/training-resources/procurement-101-2025-01-27-slides.pdf"
+    },
+    {
+     "topic": "Quotes",
+     "section": "slide 7",
+     "page": "",
+     "text": "Purchases over $10,000, the quotes come through Contracts & Procurement.",
+     "link": "https://prod.saltlakecounty.gov/globalassets/1-site-files/contracts---new/county-employees/training-resources/procurement-101-2025-01-27-slides.pdf"
+    },
+    {
+     "topic": "Formal bid",
+     "section": "slide 10",
+     "page": "",
+     "text": "Formal Bid Limit requires formal solicitation.",
+     "link": "https://prod.saltlakecounty.gov/globalassets/1-site-files/contracts---new/county-employees/training-resources/procurement-101-2025-01-27-slides.pdf"
+    },
+    {
+     "topic": "Who approves",
+     "section": "slide 15",
+     "page": "",
+     "text": "only the Mayor or her Designee who has been authorized can sign a contract",
+     "link": "https://prod.saltlakecounty.gov/globalassets/1-site-files/contracts---new/county-employees/training-resources/procurement-101-2025-01-27-slides.pdf"
+    },
+    {
+     "topic": "Co-ops and other governments' contracts",
+     "section": "slide 6",
+     "page": "",
+     "text": "must fulfill the requirements of any state or cooperative contract",
+     "link": "https://prod.saltlakecounty.gov/globalassets/1-site-files/contracts---new/county-employees/training-resources/procurement-101-2025-01-27-slides.pdf"
+    },
+    {
+     "topic": "Exceptions",
+     "section": "slide 11",
+     "page": "",
+     "text": "must be advertised for at least 7 days",
+     "link": "https://prod.saltlakecounty.gov/globalassets/1-site-files/contracts---new/county-employees/training-resources/procurement-101-2025-01-27-slides.pdf"
+    },
+    {
+     "topic": "Quotes",
+     "section": "1.1.2",
+     "page": "1",
+     "text": "solicit written quotes from at least three qualified vendors",
+     "link": "https://prod.saltlakecounty.gov/globalassets/1-site-files/policiesordinances/countywide/7021.pdf"
+    },
+    {
+     "topic": "Local preference",
+     "section": "20.1.1",
+     "page": "",
+     "text": "An award shall be made to the responsive and responsible vendor that qualifies for the most Preferences.",
+     "link": "https://prod.saltlakecounty.gov/globalassets/1-site-files/policiesordinances/countywide/7010.pdf"
+    },
+    {
+     "topic": "Local preference",
+     "section": "21.3",
+     "page": "",
+     "text": "a bonus of two percent (2%) of the total points available",
+     "link": "https://prod.saltlakecounty.gov/globalassets/1-site-files/policiesordinances/countywide/7010.pdf"
+    }
+   ],
+   "save_by_hand": []
+  },
+  {
+   "metro": "Salt Lake City",
+   "agency": "Granite School District",
+   "type": "school district",
+   "county": "Salt Lake",
+   "completeness": "Rules not found",
+   "contracts_it_can_use": "Not found",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": null,
+   "no_quote_rule": "Not found",
+   "quote_rule": "Not found",
+   "formal_bid_starts_at": null,
+   "formal_rule": "Not found",
+   "elected_or_board_approval_above": null,
+   "who_approves": "Not found",
+   "exceptions": "Not found",
+   "local_preference": "Not found",
+   "local_document_on_federal_money": "Not found",
+   "state_rule": "Utah school districts follow the state procurement code, which leaves small purchase limits to rules. The state rule allows direct award up to $5,000 an item, $10,000 a purchase and $50,000 a year from one source, but whether it binds districts was not confirmed. State cooperative contracts are open to any Utah public body, and co-op contracts can be used with a participating addendum (Utah Code 63G-6a-2105).",
+   "which_rule_decides_local_money": "Not settled: the local formal limit was not found, and it is the rule that decides.",
+   "with_federal_grant_money": "Can't be worked out until the local limits are found. Federal lines: quotes above $15,000, formal above $350,000.",
+   "document_title": "Purchasing policy and procedure page, not read",
+   "document_number": "",
+   "effective_or_revision_date": "",
+   "source_link": "https://graniteschools.org/purchasingwarehouse/policy-and-procedure",
+   "read_date": "2026-12-26",
+   "pages_cited": "",
+   "not_confirmed": [
+    "no-quote limit",
+    "quote rules",
+    "formal bid limit",
+    "who approves",
+    "co-op rules"
+   ],
+   "notes": "No limit read. The district's site could not be reached on two tries. A search for Salt Lake City School District found no policy of its own.",
+   "document_has_personal_details": false,
+   "exact_quotes": [],
+   "save_by_hand": [
+    {
+     "link": "https://graniteschools.org/purchasingwarehouse/policy-and-procedure",
+     "reason": "Site's robots.txt could not be reached, tried twice; open it in your own browser"
+    },
+    {
+     "link": "https://graniteschools.org/purchasingwarehouse/vendor-information",
+     "reason": "Site's robots.txt could not be reached, tried twice; open it in your own browser"
+    }
+   ]
+  },
+  {
+   "metro": "Salt Lake City",
+   "agency": "Utah Transit Authority",
+   "type": "transit",
+   "county": "Salt Lake",
+   "completeness": "Partial",
+   "contracts_it_can_use": "Not found",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": null,
+   "no_quote_rule": "Not found",
+   "quote_rule": "Not found",
+   "formal_bid_starts_at": null,
+   "formal_rule": "Not found",
+   "elected_or_board_approval_above": 250000,
+   "who_approves": "The Board of Trustees approves contracts over $250,000 in total value and payments of $250,000 or more. The Chief Financial Officer is the Chief Procurement Officer.",
+   "exceptions": "Not found",
+   "local_preference": "Not found",
+   "local_document_on_federal_money": "The Executive Director tells the Board when a discretionary grant of $250,000 or more is being sought.",
+   "state_rule": "Utah state law for this kind of agency was not checked. The page covers cities, counties and school districts. The state procurement code covers many local districts, with limits set by rule.",
+   "which_rule_decides_local_money": "Not settled: the local formal limit was not found, and it is the rule that decides.",
+   "with_federal_grant_money": "Can't be worked out until the local limits are found. Federal lines: quotes above $15,000, formal above $350,000.",
+   "document_title": "Board Policy 2.2, Contract Authority, Procurement and Grants",
+   "document_number": "2.2 (R2025-05-03)",
+   "effective_or_revision_date": "2025-05-28",
+   "source_link": "https://accounts.rideuta.com/-/media/Files/Board-of-Trustees/Policies/MASTER_Board_Policies_May_2025.pdf",
+   "read_date": "2026-12-26",
+   "pages_cited": "",
+   "not_confirmed": [
+    "no-quote limit",
+    "quote rules",
+    "formal bid limit",
+    "co-op rules"
+   ],
+   "notes": "Quote and formal bid limits are not in the board policies. They point to a separate policy, UTA.02.05 Procurement, which was not found.",
+   "document_has_personal_details": false,
+   "exact_quotes": [
+    {
+     "topic": "Who approves",
+     "section": "III.D.1",
+     "page": "",
+     "text": "The Board of Trustees will review and approve contracts that exceed a total value of $250,000",
+     "link": "https://accounts.rideuta.com/-/media/Files/Board-of-Trustees/Policies/MASTER_Board_Policies_May_2025.pdf"
+    },
+    {
+     "topic": "Who approves",
+     "section": "III.D.3",
+     "page": "",
+     "text": "The Board of Trustees will review and approve expense or payment disbursements with a value of $250,000 or more.",
+     "link": "https://accounts.rideuta.com/-/media/Files/Board-of-Trustees/Policies/MASTER_Board_Policies_May_2025.pdf"
+    }
+   ],
+   "save_by_hand": []
+  }
+ ],
+ "coop_memberships": [],
+ "documents": [
+  {
+   "agency": "City of Salt Lake City",
+   "document": "City Code Chapter 3.24 (procurement), not read",
+   "date": "",
+   "link": "https://codelibrary.amlegal.com/codes/saltlakecityut/latest/saltlakecity_ut/0-0-0-44758",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Code host bars Claude; open it in your own browser",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Salt Lake City",
+   "document": "City policy manual 53-1A-6: Solicitation process",
+   "date": "",
+   "link": "https://codelibrary.amlegal.com/codes/saltlakecityut/latest/saltlakecity_manual_ut/0-0-0-3428",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Code host bars Claude; open it in your own browser",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Salt Lake City",
+   "document": "City Code page found in procurement searches",
+   "date": "",
+   "link": "https://codelibrary.amlegal.com/codes/saltlakecityut/latest/saltlakecity_ut/0-0-0-44731",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Code host bars Claude; open it in your own browser",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Salt Lake City",
+   "document": "City policy manual page found in procurement searches",
+   "date": "",
+   "link": "https://codelibrary.amlegal.com/codes/saltlakecityut/latest/saltlakecity_manual_ut/0-0-0-3320",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Code host bars Claude; open it in your own browser",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Salt Lake City",
+   "document": "City purchasing page",
+   "date": "",
+   "link": "https://www.slc.gov/Finance/purchasing",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Site's robots.txt bars Claude; open it in your own browser",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Salt Lake City",
+   "document": "City business guide",
+   "date": "",
+   "link": "https://www.slc.gov/Finance/purchasing/business-guide/",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Site's robots.txt bars Claude; open it in your own browser",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "West Valley City",
+   "document": "City Code 5-3-101, Competitive Sealed Bidding, not read",
+   "date": "",
+   "link": "https://westvalleycity.municipal.codes/Code/5-3-101",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Code site is not opened by our tools",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "West Valley City",
+   "document": "City Code 5-3-102, Competitive Sealed Proposals",
+   "date": "",
+   "link": "https://westvalleycity.municipal.codes/Code/5-3-102",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Code site is not opened by our tools",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "West Valley City",
+   "document": "City Code 5-1-103, Definitions",
+   "date": "",
+   "link": "https://westvalleycity.municipal.codes/Code/5-1-103",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Code site is not opened by our tools",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "West Valley City",
+   "document": "Bid postings",
+   "date": "",
+   "link": "https://wvc-ut.gov/Bids.aspx?CatID=All&Status=&showAllBids=on&txtSort=Date",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Found by search, not read. The site's reader rules were not checked",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Salt Lake County",
+   "document": "Procurement 101 training slides, Contracts and Procurement",
+   "date": "2025-01-27",
+   "link": "https://prod.saltlakecounty.gov/globalassets/1-site-files/contracts---new/county-employees/training-resources/procurement-101-2025-01-27-slides.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Salt Lake County",
+   "document": "Policy 7021, Small Cost Purchasing Procedures",
+   "date": "",
+   "link": "https://prod.saltlakecounty.gov/globalassets/1-site-files/policiesordinances/countywide/7021.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Salt Lake County",
+   "document": "Policy 7010, Procurement",
+   "date": "",
+   "link": "https://prod.saltlakecounty.gov/globalassets/1-site-files/policiesordinances/countywide/7010.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Salt Lake County",
+   "document": "Policy 7020 (title not seen)",
+   "date": "",
+   "link": "https://prod.saltlakecounty.gov/globalassets/1-site-files/policiesordinances/countywide/7020.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Salt Lake County",
+   "document": "Policy 7030 (title not seen)",
+   "date": "",
+   "link": "https://prod.saltlakecounty.gov/globalassets/1-site-files/policiesordinances/countywide/7030.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Salt Lake County",
+   "document": "Policy 7035 (title not seen)",
+   "date": "",
+   "link": "https://prod.saltlakecounty.gov/globalassets/1-site-files/policiesordinances/countywide/7035.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Salt Lake County",
+   "document": "Resource guide 2020",
+   "date": "2020",
+   "link": "https://prod.saltlakecounty.gov/contentassets/55107c4ccc584606ac25831e8ede375e/resourceguide2020.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Salt Lake County",
+   "document": "County contracts ordinances and policies page",
+   "date": "",
+   "link": "https://intg.saltlakecounty.gov/contracts/ordinances--policies/",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Found by search, not read. The site's reader rules were not checked",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Granite School District",
+   "document": "Purchasing policy and procedure page, not read",
+   "date": "",
+   "link": "https://graniteschools.org/purchasingwarehouse/policy-and-procedure",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Site's robots.txt could not be reached, tried twice; open it in your own browser",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Granite School District",
+   "document": "Vendor information",
+   "date": "",
+   "link": "https://graniteschools.org/purchasingwarehouse/vendor-information",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Site's robots.txt could not be reached, tried twice; open it in your own browser",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Utah Transit Authority",
+   "document": "Board Policy 2.2, Contract Authority, Procurement and Grants",
+   "date": "2025-05-28",
+   "link": "https://accounts.rideuta.com/-/media/Files/Board-of-Trustees/Policies/MASTER_Board_Policies_May_2025.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Utah Transit Authority",
+   "document": "Master Board Policies, December 2024",
+   "date": "2024-12",
+   "link": "https://buyapass.rideuta.com/-/media/Files/Board-of-Trustees/Policies/MASTER_Board_Policies_Dec_2024.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Save by hand. Found by search, not read. The site's reader rules were not checked",
+   "personal_details": "None seen in the parts read"
+  }
+ ]
+}

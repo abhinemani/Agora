@@ -27,6 +27,7 @@ import { buildResults, offlineParse, parseRequest, tokens, titleNames } from "..
 import type { Request } from "../lib/types";
 import { getDb, inScope } from "../lib/db";
 import type { User } from "../lib/auth";
+import { readableBy } from "../lib/membership";
 import { conflictsWith, diveSearch, type DiveItem, type DiveState } from "../lib/dive";
 
 import { catalogAwardedPrices, catalogCoopHits, catalogIndex } from "../lib/catalog";
@@ -2742,7 +2743,7 @@ export const CASES: Case[] = [
   {
     id: "membership.guard.acting",
     task: "rules_read",
-    title: "Approving for a real agency, or changing its records, takes a confirmed address on its own domain; the demo's agencies take any account",
+    title: "Reading a real agency's inbox, approving for it or changing its records takes a confirmed address on its own domain; the demo's agencies take any account",
     canned: {},
     run: async () => {
       const db = getDb();
@@ -2769,12 +2770,24 @@ export const CASES: Case[] = [
           const { request } = await A.createRequest("25 laptops for city staff");
           return A.sendToPurchasing({ requestId: request.id });
         });
+        const inbox = (buyer: Buyer, user: User) => as(buyer, user, () => A.purchasingInbox());
+        const packet = (buyer: Buyer, user: User) => as(buyer, user, () => said(() => A.purchasePacket({ requestId: sent.id })));
+        const stranger = account("stranger@example.net");
+        const seen = {
+          inbox: { stranger: inbox(dallas, stranger), staff: inbox(dallas, staff), namesake: inbox({ ...dallas, state: "GA" }, account("staff@dallasga.gov")), demo: inbox(riverbend, stranger) },
+          packet: [await packet(dallas, stranger), await packet(dallas, other), await packet(dallas, staff)],
+        };
+        const record = { agency: dallas.name, agency_state: "TX", user_id: other.id };
+        const reads = (user: User | null, buyer = dallas) => readableBy(user, buyer, riverbend.name, new Set())(record);
+        const records = [reads(stranger), reads(null), reads(staff, { ...dallas, state: "GA" }), reads(stranger, riverbend), reads(other), reads(staff), readableBy(null, null, riverbend.name, new Set())({})];
         const decide = (buyer: Buyer, user: User) => as(buyer, user, () => said(() => A.decideRequest({ requestId: sent.id, answer: "returned", reply: "Say who they are for." })));
         const order = { ...db.orders[0], id: "EVAL-1", status: "pending_approval" as const, agency: dallas.name, agency_state: "TX", user_id: other.id, events: [] };
         const cart = { ...(db.carts[0] ?? {}), id: "cart_eval", agency: dallas.name, agency_state: "TX", status: "pending" as const, lines: [], created_by: "Eval", user_id: other.id, holder: "Eval", order_ids: [], created_at: "", updated_at: "" };
         db.orders = [order, ...db.orders];
         db.carts = [cart, ...db.carts];
         return {
+          seen,
+          records,
           refused: await Promise.all([
             save(dallas, null),
             save(dallas, other),
@@ -2804,6 +2817,11 @@ export const CASES: Case[] = [
     },
     expect: [
       is<{ refused: string[] }>("every one refused, for who is asking", (v) => v.refused.every((x) => /^(Sign in first|Confirm your email|Only someone at|That belongs to)/.test(x))),
+      is<{ seen: { inbox: Record<"stranger" | "staff" | "namesake" | "demo", { closed: string | null; items: unknown[] }>; packet: string[] } }>(
+        "the inbox and what is in it open to staff, and the packet to whoever made it",
+        ({ seen: { inbox: i, packet } }) => i.stranger.items.length === 0 && /^Only someone at/.test(i.stranger.closed ?? "") && i.staff.items.length === 1 && i.namesake.items.length === 0 && i.demo.closed === null && packet.join() === "Request not found,done,done",
+      ),
+      is<{ records: boolean[] }>("orders and carts go to staff, to whoever made them, and to anyone in the demo", (v) => v.records.join() === "false,false,false,false,true,true,true"),
       is<{ staff: string[] }>("the agency's own confirmed staff can", (v) => v.staff.every((x) => x === "done")),
       is<{ namesake: string }>("a same-named agency in another state can't write over the rules", (v) => /another state/.test(v.namesake)),
       is<{ demo: string[] }>("the demo's agencies take any account, and still need one", (v) => v.demo[0] === "done" && v.demo[1] === "Sign in first."),

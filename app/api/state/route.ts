@@ -3,6 +3,7 @@ import { withSession } from "@/lib/session";
 import { currentScope, getDb, hasApiKey } from "@/lib/db";
 import type { Db, OpsSummary } from "@/lib/types";
 import { isAdmin } from "@/lib/admin";
+import { readableBy } from "@/lib/membership";
 import { cartOwner } from "@/lib/orders";
 
 export const dynamic = "force-dynamic";
@@ -32,19 +33,20 @@ export const GET = withSession(
   // which is also where seed records without an agency belong (lib/orders.ts cartAgency falls back the same way).
   const home = me ?? db.agency.name;
   const admin = isAdmin(s?.user);
-  const ours = (agency: string | null | undefined) => (agency ?? db.agency.name) === home;
+  // Naming a real agency opens none of its activity: that takes working there. Anyone still sees what they made themselves.
+  const ours = readableBy(s?.user, db.session.buyer, db.agency.name, new Set(requests.filter((r) => r.owner).map((r) => r.id)));
   const scoped: Partial<Db> = {
-    invites: db.invites.filter((i) => ours(i.agency)),
+    invites: db.invites.filter((i) => ours(i)),
     // A draft cart is its owner's alone. Submitted carts are the agency's, for its signed-in people.
-    carts: db.carts.filter((c) => (c.status === "draft" ? mine.has(cartOwner(c)) : Boolean(s?.user) && ours(c.agency))),
-    orders: db.orders.filter((o) => ours(o.agency)),
-    quotes: db.quotes.filter((q) => ours(q.buyer?.name)),
-    handoffs: db.handoffs.filter((h) => ours(h.agency)),
-    referrals: db.referrals.filter((r) => ours(r.agency)),
+    carts: db.carts.filter((c) => (c.status === "draft" ? mine.has(cartOwner(c)) : Boolean(s?.user) && ours(c))),
+    orders: db.orders.filter((o) => ours(o)),
+    quotes: db.quotes.filter((q) => ours({ agency: q.buyer?.name, agency_state: q.buyer?.state, user_id: q.user_id })),
+    handoffs: db.handoffs.filter((h) => ours(h)),
+    referrals: db.referrals.filter((r) => ours(r)),
     // A claimant's email is theirs and Sovra's: other visitors see the claim without it.
     suppliers: db.suppliers.map((x) => (x.claim && !(admin || (s?.user && x.claim.user_id === s.user.id)) ? { ...x, claim: { ...x.claim, email: "" } } : x)),
     // Which co-ops an agency is on is public; who recorded its agreement, and its number, are its own.
-    memberships: db.memberships.map((m) => (m.agreement && !(s?.user && m.agency === home) ? { ...m, agreement: undefined } : m)),
+    memberships: db.memberships.map((m) => (m.agreement && !(s?.user && ours({ agency: m.agency })) ? { ...m, agreement: undefined } : m)),
     // The passages an agency's rules were read from may come from a document only it holds.
     agency_settings: db.agency_settings.map((x) => (x.policy && x.agency !== home ? { ...x, policy: undefined } : x)),
     // Read one at a time, by whoever holds the link.

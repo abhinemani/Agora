@@ -318,6 +318,45 @@
      "read": "checked"
     },
     {
+     "id": "route:pottc-emergency",
+     "topic": "special",
+     "text": "Potter County can buy in an emergency, with a commissioners court order at larger amounts.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "Over $50,000, commissioners court grants an exemption order first. The manual is from 2014, and the state’s bid line for counties has since risen from $50,000 to $100,000.",
+     "quote": "Emergency purchases exceeding $50,000 require an exemption order granted by the Commissioners Court before a purchase order can be issued.",
+     "cite": "Purchasing Policy and Procedures Manual, Emergency Purchases",
+     "url": "https://newtools.cira.state.tx.us/upload/page/7483/docs/Purchasing/PU-policy.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:pottc-sole",
+     "topic": "special",
+     "text": "Potter County can buy something with only one source, such as a patented item, books, utilities or the maker’s own parts.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Goods and services for which competition is precluded from bidding because of the existence of patents, copyrights, secret processes, or monopolies",
+     "cite": "Purchasing Policy and Procedures Manual, Sole-source Goods and Services",
+     "url": "https://newtools.cira.state.tx.us/upload/page/7483/docs/Purchasing/PU-policy.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:pottc-coop",
+     "topic": "contract",
+     "text": "Potter County buys through co-ops such as H-GAC and BuyBoard.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "The County participates in the purchasing programs of various local, state, and national cooperatives",
+     "cite": "Purchasing Policy and Procedures Manual, Interlocal Agreements",
+     "url": "https://newtools.cira.state.tx.us/upload/page/7483/docs/Purchasing/PU-policy.pdf",
+     "read": "checked"
+    },
+    {
      "id": "policy:pot-formal",
      "topic": "amount",
      "text": "Over $50,000, the county takes sealed bids. Purchases of one kind across a year count together.",

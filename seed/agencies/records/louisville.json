@@ -92,6 +92,45 @@
      "read": "checked"
     },
     {
+     "id": "route:louis-sole",
+     "topic": "special",
+     "text": "Louisville Metro can buy without competition when nothing else will meet the need.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "Over $7,500, the procurement director approves in writing.",
+     "quote": "A sole-source contract or purchase may be considered when no other viable alternatives exist for the required goods or services.",
+     "cite": "Procurement Policy & Manual § 6.2.2.2",
+     "url": "https://louisvilleky.gov/sites/default/files/2026-06/Procurement%20Policy%20Manual%20202606.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:louis-professional",
+     "topic": "exempt",
+     "text": "Louisville Metro can hire lawyers, doctors, accountants, engineers and artists without a competition.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "Over $7,500, the procurement director approves in writing.",
+     "quote": "Licensed professional services may include, but are not limited to, those of an attorney, physician, psychiatrist, psychologist, certified public accountant, registered nurse, or education specialist.",
+     "cite": "Procurement Policy & Manual § 6.2.2.1",
+     "url": "https://louisvilleky.gov/sites/default/files/2026-06/Procurement%20Policy%20Manual%20202606.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:louis-emergency",
+     "topic": "special",
+     "text": "Louisville Metro can skip its usual steps when health, public safety or public resources are at risk.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "Over $50,000, the mayor approves.",
+     "quote": "to meet an urgent or unexpected requirement where health and public safety or the conservation of public resources is at risk",
+     "cite": "Procurement Policy & Manual § 6.2.2.5",
+     "url": "https://louisvilleky.gov/sites/default/files/2026-06/Procurement%20Policy%20Manual%20202606.pdf",
+     "read": "checked"
+    },
+    {
      "id": "policy:lou-three",
      "topic": "amount",
      "text": "Over $7,500 and up to $50,000, a department gets at least three quotes.",

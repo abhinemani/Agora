@@ -54,6 +54,8 @@ export interface LimitLine {
   quote: string | null;
   label: string;
   url: string;
+  /** Whose rule it is, where the government's and the state's stand side by side. Otherwise the limits say (`whose`). */
+  by?: ItemLimits["whose"];
 }
 /** A rule that isn't a way to buy but changes what a purchase needs (seed/rules/extra.json): a step to add, a route it bars,
  * or how it fits the others. The nulls narrow nothing. */
@@ -105,6 +107,8 @@ export interface ItemLimits {
   coop?: (LimitLine & { head: string | null }) | null;
   /** The other rules this thing can set off. */
   also?: ExtraLine[];
+  /** What state law says, where the government's own records name exceptions and give no dollar limit. */
+  law?: ItemLimits;
 }
 
 /** The federal micro-purchase threshold Agora uses where an agency hasn't entered its own. Read at the source on December
@@ -178,7 +182,8 @@ export function ruleSetOf(policy: Policy, basis: RulesBasis): RuleSet {
 /** The agency's rules, and with `limits` what they or its state's law say about the thing being bought. */
 export function rulesFor(db: Pick<Db, "agency_settings">, buyer: (Pick<Buyer, "name"> & Partial<Pick<Buyer, "state">>) | null | undefined, limits?: ItemLimits | null): RuleSet {
   const rules = withLimits(baseRules(db, buyer), limits ?? null);
-  const law = rules.basis === "read" && limits?.whose === "law" && limits.sure ? limits : null;
+  const state = limits?.whose === "law" ? limits : limits?.law;
+  const law = rules.basis === "read" && state?.sure ? state : null;
   return { ...rules, ...(limits?.also?.length && rules.basis !== "demo" ? { also: limits.also } : {}), ...(law ? { law } : {}) };
 }
 
@@ -203,6 +208,14 @@ function withLimits(rules: RuleSet, limits: ItemLimits | null): RuleSet {
     const cap = rules.assumed?.includes("bid") && limits.steps.length ? ceilingOf(limits) : null;
     const own = cap ? { ...rules, bid_threshold: Math.max(cap.from, rules.quote_threshold), above: { quotes: rules.above?.quotes ?? false, bid: cap.above }, bid_by: limits.name } : rules;
     return limits.closed ? { ...own, limits: { ...limits, steps: [], sure: false, doubt: null, exempt: null, coop: null } } : own;
+  }
+  // Its own exceptions leave the state's figures standing, whether its policy has been read or not.
+  if (limits.law) {
+    const base = withLimits(rules, limits.law);
+    const closed = limits.closed ? { ...limits.closed, by: "own" as const } : limits.law.closed ? { ...limits.law.closed, by: "law" as const } : null;
+    const exempt = limits.exempt ? { ...limits.exempt, by: "own" as const } : null;
+    if (rules.basis === "read") return { ...base, limits: { ...limits, closed, exempt } };
+    return base.limits ? { ...base, limits: { ...base.limits, closed, exempt: exempt ?? base.limits.exempt } } : base;
   }
   if ((rules.basis === "read") !== (limits.whose === "own")) return rules;
   if (!limits.steps.length) return { ...rules, limits };

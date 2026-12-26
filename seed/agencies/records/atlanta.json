@@ -90,6 +90,84 @@
      "read": "checked"
     },
     {
+     "id": "route:ful-sole",
+     "topic": "special",
+     "text": "Fulton County can buy without competition when a market study shows only one supplier can do it.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "the Purchasing Representative may determine that only one supplier is capable of providing the required work, labor, or service to be done or the supplies, materials, or equipment to be furnished",
+     "cite": "Standard Operating Procedures § 2.4.2",
+     "url": "https://fultoncountyga.gov/-/media/Departments/Purchasing-and-Contract-Compliance/Purchasing-SOP-Standard-Operating-Procedures-5-14-24.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:ful-emergency",
+     "topic": "special",
+     "text": "Fulton County can buy without bids when public health or safety, or an essential service, is at risk.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The county manager approves it first.",
+     "quote": "when a threat to public health, welfare or safety or the loss of an essential governmental service exists",
+     "cite": "Standard Operating Procedures § 1.2.6",
+     "url": "https://fultoncountyga.gov/-/media/Departments/Purchasing-and-Contract-Compliance/Purchasing-SOP-Standard-Operating-Procedures-5-14-24.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:ful-state",
+     "topic": "contract",
+     "text": "Fulton County can buy supplies, services and construction items from Georgia’s statewide contracts.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Purchasing can procure supplies, services or construction items through contracts established by the Purchasing Division of the State of Georgia",
+     "cite": "Standard Operating Procedures § 1.2.1",
+     "url": "https://fultoncountyga.gov/-/media/Departments/Purchasing-and-Contract-Compliance/Purchasing-SOP-Standard-Operating-Procedures-5-14-24.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:ful-piggyback",
+     "topic": "contract",
+     "text": "Fulton County can use another government’s contract that fits the need.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The chief purchasing agent decides.",
+     "quote": "the Chief Purchasing Agent can determine whether another governmental entity has an existing contract that can meet the needs of a user department",
+     "cite": "Standard Operating Procedures § 1.2.2",
+     "url": "https://fultoncountyga.gov/-/media/Departments/Purchasing-and-Contract-Compliance/Purchasing-SOP-Standard-Operating-Procedures-5-14-24.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:ful-coop",
+     "topic": "contract",
+     "text": "Fulton County can join or run a co-op agreement with other public buyers.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Purchasing may participate in, sponsor, conduct or administer a cooperative purchasing agreement for the procurement of supplies, services or construction with one or more public procurement units",
+     "cite": "Standard Operating Procedures § 1.2.3",
+     "url": "https://fultoncountyga.gov/-/media/Departments/Purchasing-and-Contract-Compliance/Purchasing-SOP-Standard-Operating-Procedures-5-14-24.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:ful-interlocal",
+     "topic": "contract",
+     "text": "Fulton County can contract with other governments, in Georgia or another state.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The Board of Commissioners approves every one.",
+     "quote": "IGAs between Fulton County and other government entities within the State of Georgia (city, county, etc.), in addition to other states of the United States of America are allowable.",
+     "cite": "Standard Operating Procedures § 1.2.4",
+     "url": "https://fultoncountyga.gov/-/media/Departments/Purchasing-and-Contract-Compliance/Purchasing-SOP-Standard-Operating-Procedures-5-14-24.pdf",
+     "read": "checked"
+    },
+    {
      "id": "policy:ful-quote",
      "topic": "amount",
      "text": "Over $5,000 and up to $100,000, Purchasing gets quotes online.",
@@ -856,6 +934,84 @@
      "approver": null,
      "quote": "Cooperative purchases where cost is in excess of $74,999.99 or is expected to generate revenue greater than $74,999.99 shall be approved by the board of commissioners.",
      "cite": null,
+     "url": "https://claytoncountyga.gov/wp-content/uploads/2022/05/ClaytonCountyPurchasingOrd.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:clay-sole",
+     "topic": "special",
+     "text": "Clayton County can buy from the only supplier able to meet its need.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The central services director authorizes it.",
+     "quote": "A sole source purchase may be used when only one supplier is able to fill the requirements for the intended commodities, goods and/or services.",
+     "cite": "Purchasing Ordinance § 2-111",
+     "url": "https://claytoncountyga.gov/wp-content/uploads/2022/05/ClaytonCountyPurchasingOrd.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:clay-special",
+     "topic": "special",
+     "text": "Clayton County can skip sealed bids in an unusual situation where bidding would work against the public interest.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The central services director decides.",
+     "quote": "an unusual or unique situation exists that make the application of all requirements of competitive sealed bidding or competitive sealed proposals contrary to the public interest",
+     "cite": "Purchasing Ordinance § 2-117",
+     "url": "https://claytoncountyga.gov/wp-content/uploads/2022/05/ClaytonCountyPurchasingOrd.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:clay-emergency",
+     "topic": "special",
+     "text": "Clayton County can buy without bids when people, public property or essential services are at risk.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The central services director or a designee authorizes it.",
+     "quote": "there exists an emergency constituting a threat to the health, welfare or safety of people or to the soundness and integrity of public property or to the delivery of essential services",
+     "cite": "Purchasing Ordinance § 2-118",
+     "url": "https://claytoncountyga.gov/wp-content/uploads/2022/05/ClaytonCountyPurchasingOrd.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:clay-coop",
+     "topic": "contract",
+     "text": "Clayton County can use a contract another federal, state or local body has bid.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The central services director decides it is in the county’s interest.",
+     "quote": "must have performed a competitive procurement process and entered into a contract that stipulates allowance for other governmental entities to purchase the same commodity, equipment or service",
+     "cite": "Purchasing Ordinance § 2-119",
+     "url": "https://claytoncountyga.gov/wp-content/uploads/2022/05/ClaytonCountyPurchasingOrd.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:clay-interlocal",
+     "topic": "contract",
+     "text": "Clayton County can buy services, and goods that come with them, from another government.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "The county may purchase services and incidental commodities from other federal and state or local governments when determined to be in the best interest of the county.",
+     "cite": "Purchasing Ordinance § 2-120",
+     "url": "https://claytoncountyga.gov/wp-content/uploads/2022/05/ClaytonCountyPurchasingOrd.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:clay-professional",
+     "topic": "exempt",
+     "text": "Clayton County doesn’t have to compete professional services, though it should when it can.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "professional services do not require a competitive procurement process",
+     "cite": "Purchasing Ordinance § 2-123",
      "url": "https://claytoncountyga.gov/wp-content/uploads/2022/05/ClaytonCountyPurchasingOrd.pdf",
      "read": "checked"
     },
@@ -1660,6 +1816,58 @@
      "read": "checked"
     },
     {
+     "id": "route:dougg-state",
+     "topic": "contract",
+     "text": "Douglas County can buy from an existing state or federal contract without its own bids, at any price.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "without utilizing the bid procedures established herein",
+     "cite": "County Code § 9-25(f)",
+     "url": "https://douglascountyga.gov/DocumentCenter/View/1958/01-06-2009-Adopted-Revisions-to-the-Purchasing-Section-of-the-Code-of-Ordinances-PDF",
+     "read": "checked"
+    },
+    {
+     "id": "route:dougg-professional",
+     "topic": "exempt",
+     "text": "Douglas County’s bidding rules don’t cover services that need particular knowledge or technical skill.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "A majority of the commissioners.",
+     "quote": "The provisions of this article are not applicable to professional services",
+     "cite": "County Code § 9-28(i)",
+     "url": "https://douglascountyga.gov/DocumentCenter/View/1958/01-06-2009-Adopted-Revisions-to-the-Purchasing-Section-of-the-Code-of-Ordinances-PDF",
+     "read": "checked"
+    },
+    {
+     "id": "route:dougg-sole",
+     "topic": "special",
+     "text": "Douglas County can skip bids when only one source can supply it.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The Board of Commissioners.",
+     "quote": "equipment is available through only one (1) source or supplier",
+     "cite": "County Code § 9-25(e)",
+     "url": "https://douglascountyga.gov/DocumentCenter/View/1958/01-06-2009-Adopted-Revisions-to-the-Purchasing-Section-of-the-Code-of-Ordinances-PDF",
+     "read": "checked"
+    },
+    {
+     "id": "route:dougg-emergency",
+     "topic": "special",
+     "text": "Douglas County can buy in an emergency nobody could foresee, at any price.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The county manager or administrator.",
+     "quote": "made necessary by situations which could not be anticipated by the department head",
+     "cite": "County Code § 9-26(a)",
+     "url": "https://douglascountyga.gov/DocumentCenter/View/1958/01-06-2009-Adopted-Revisions-to-the-Purchasing-Section-of-the-Code-of-Ordinances-PDF",
+     "read": "checked"
+    },
+    {
      "id": "policy:dga-three",
      "topic": "amount",
      "text": "Over $1,000 and up to $50,000, the county gets three quotes. From $1,501 they are in writing.",
@@ -1733,6 +1941,13 @@
      "url": "https://douglascountyga.gov/DocumentCenter/View/1185",
      "dated": "January 2017",
      "saved_as": "research/documents/atlanta/douglas-county-douglas-county-purchasing-department-general-information.pdf",
+     "read": "checked"
+    },
+    {
+     "label": "Douglas County, revisions to the purchasing article of its code",
+     "url": "https://douglascountyga.gov/DocumentCenter/View/1958/01-06-2009-Adopted-Revisions-to-the-Purchasing-Section-of-the-Code-of-Ordinances-PDF",
+     "dated": null,
+     "saved_as": "research/documents/atlanta/douglas-county-adopted-revisions-to-the-purchasing-section-of-the-code-of-ordinances.pdf",
      "read": "checked"
     }
    ],
@@ -2110,6 +2325,19 @@
      "read": "checked"
     },
     {
+     "id": "route:sandy-emergency",
+     "topic": "special",
+     "text": "Sandy Springs can negotiate directly when health, safety, public property or essential services are at imminent risk.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The city manager or a designee.",
+     "quote": "The City may acquire Goods and Services by directly negotiating Award pursuant to an Emergency Procurement.",
+     "cite": "Emergency Procurement (C)",
+     "url": "https://up.sandyspringsga.gov/sites/default/files/2025-07/COSS%20Financial%20Management%20Policy%20-%20Final%20Copy%201.pdf",
+     "read": "checked"
+    },
+    {
      "id": "policy:sdy-quotes",
      "topic": "amount",
      "text": "Over $5,000, the city gets written quotes from at least three suppliers, and the city manager or a deputy approves.",
@@ -2389,6 +2617,19 @@
      "approver": null,
      "quote": "These contracts are available to Barrow County for use but are not mandatory. Except as otherwise provided below, competitive bidding will not be required if these contracts are utilized.",
      "cite": null,
+     "url": "https://barrowga.org/251/Purchasing-Policy-PDF",
+     "read": "checked"
+    },
+    {
+     "id": "route:barrw-emergency",
+     "topic": "special",
+     "text": "Barrow County departments can buy in an emergency with a number from the purchasing office.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "shall contact the purchasing office and obtain an emergency purchase order number",
+     "cite": "Policy § 1-5",
      "url": "https://barrowga.org/251/Purchasing-Policy-PDF",
      "read": "checked"
     },
@@ -3196,6 +3437,45 @@
      "read": "checked"
     },
     {
+     "id": "route:stonc-sole",
+     "topic": "special",
+     "text": "Stonecrest can use a sole source when its City Council finds the policy’s conditions are met.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "The Governing Authority may authorize the use of Sole Source Procurement only if it determines that such use fully complies with the requirements stated herein.",
+     "cite": "Purchasing Policy § VII, Sole Source",
+     "url": "https://www.stonecrestga.gov/DocumentCenter/View/1165/Purchasing-Policy-3-24-25-PDF",
+     "read": "checked"
+    },
+    {
+     "id": "route:stonc-emergency",
+     "topic": "special",
+     "text": "Stonecrest can buy in an emergency, with as much competition as the moment allows.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The city manager decides whether it is an emergency.",
+     "quote": "Such emergency procurements shall be made with as much competition as is practicable under the circumstances.",
+     "cite": "Purchasing Policy § VII, Emergency",
+     "url": "https://www.stonecrestga.gov/DocumentCenter/View/1165/Purchasing-Policy-3-24-25-PDF",
+     "read": "checked"
+    },
+    {
+     "id": "route:stonc-piggyback",
+     "topic": "contract",
+     "text": "Stonecrest can piggyback on another government’s contract.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "goods, services, or construction items may be obtained through piggybacking",
+     "cite": "Purchasing Policy § VII, Piggyback",
+     "url": "https://www.stonecrestga.gov/DocumentCenter/View/1165/Purchasing-Policy-3-24-25-PDF",
+     "read": "checked"
+    },
+    {
      "id": "policy:stc-three",
      "topic": "amount",
      "text": "From $5,000 to $49,999.99, Stonecrest gets at least three written quotes. From $10,000 the procurement office runs it.",
@@ -3296,7 +3576,7 @@
    },
    "local": {
     "status": "read",
-    "read_on": "2026-12-25",
+    "read_on": "2026-12-26",
     "looked_on": null,
     "found": null
    },
@@ -3311,7 +3591,7 @@
      "approver": null
     },
     {
-     "amount": "From $2,500, up to $50,000",
+     "amount": "From $2,500, under $10,000",
      "from": 2500,
      "needs": "Three quotes",
      "set_by": [
@@ -3320,8 +3600,17 @@
      "approver": null
     },
     {
-     "amount": "Over $50,000",
-     "from": 50000,
+     "amount": "From $10,000, up to $100,000",
+     "from": 10000,
+     "needs": "Three quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": "City manager or chief financial officer"
+    },
+    {
+     "amount": "Over $100,000",
+     "from": 100000,
      "needs": "A formal bid",
      "set_by": [
       "local"
@@ -3333,15 +3622,15 @@
     {
      "id": "policy:bkh-small",
      "topic": "amount",
-     "text": "Under $2,500, no competitive process is needed.",
+     "text": "Under $2,500, no competitive process is needed. A department director approves.",
      "from": null,
      "above": false,
      "quotes": null,
      "approver": null,
      "quote": "These purchases do not require a competitive bid process.",
      "cite": null,
-     "url": "https://www.brookhavenga.gov/sites/default/files/fileattachments/finance/page/2311/cob-_purchasing_policy_revised_march2020.pdf",
-     "read": "once"
+     "url": "https://www.brookhavenga.gov/DocumentCenter/View/850/2023-Purchasing-Policy-PDF",
+     "read": "checked"
     },
     {
      "id": "policy:bkh-coop",
@@ -3353,47 +3642,125 @@
      "approver": null,
      "quote": "Purchases under these contracts may be made without public advertisement or competitive bidding",
      "cite": null,
-     "url": "https://www.brookhavenga.gov/sites/default/files/fileattachments/finance/page/2311/cob-_purchasing_policy_revised_march2020.pdf",
-     "read": "once"
+     "url": "https://www.brookhavenga.gov/DocumentCenter/View/850/2023-Purchasing-Policy-PDF",
+     "read": "checked"
+    },
+    {
+     "id": "route:brkhv-contracts",
+     "topic": "contract",
+     "text": "Brookhaven can use federal, state, county and co-op contracts without its own bids.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Purchases under these contracts may be made without public advertisement or competitive bidding if the contracts were originally competitively bid.",
+     "cite": "Purchasing Policy, Special Types of Purchase Transactions",
+     "url": "https://www.brookhavenga.gov/DocumentCenter/View/850/2023-Purchasing-Policy-PDF",
+     "read": "checked"
+    },
+    {
+     "id": "route:brkhv-vehicles",
+     "topic": "contract",
+     "text": "Brookhaven buys all its vehicles from Georgia’s statewide contract.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The city manager, within the budget the council approved.",
+     "quote": "All vehicles will be purchased using the Georgia Statewide Contract.",
+     "cite": "Purchasing Policy, Special Types of Purchase Transactions",
+     "url": "https://www.brookhavenga.gov/DocumentCenter/View/850/2023-Purchasing-Policy-PDF",
+     "read": "checked"
+    },
+    {
+     "id": "route:brkhv-maker",
+     "topic": "special",
+     "text": "Brookhaven doesn’t need bids to buy from the original manufacturer when no other source has it.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "Over $50,000, the mayor and council.",
+     "quote": "Competitive bids are not required for purchases when the purchase is made from the original equipment manufacturer (OEM) and other sources are not available.",
+     "cite": "Purchasing Policy, Special Types of Purchase Transactions",
+     "url": "https://www.brookhavenga.gov/DocumentCenter/View/850/2023-Purchasing-Policy-PDF",
+     "read": "checked"
+    },
+    {
+     "id": "route:brkhv-sole",
+     "topic": "special",
+     "text": "Brookhaven can buy from the only source with a written statement.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "Over $100,000, the mayor and council.",
+     "quote": "a written statement verifying the Supplier is the only source",
+     "cite": "Purchasing Policy, Special Types of Purchase Transactions",
+     "url": "https://www.brookhavenga.gov/DocumentCenter/View/850/2023-Purchasing-Policy-PDF",
+     "read": "checked"
+    },
+    {
+     "id": "route:brkhv-emergency",
+     "topic": "special",
+     "text": "Brookhaven can buy up to $100,000 without bids when health, safety or an essential service is at risk.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The city manager, before you buy.",
+     "quote": "shall have the authority to purchase necessary goods and services with values up to $100,000 without competitive bidding",
+     "cite": "Purchasing Policy, Special Types of Purchase Transactions",
+     "url": "https://www.brookhavenga.gov/DocumentCenter/View/850/2023-Purchasing-Policy-PDF",
+     "read": "checked"
     },
     {
      "id": "policy:bkh-quotes",
      "topic": "amount",
-     "text": "From $2,500 to $49,999, Brookhaven gets quotes from at least three suppliers. From $10,000 they are in writing.",
+     "text": "From $2,500 to $99,999, Brookhaven gets quotes from at least three suppliers. From $10,000 they are in writing.",
      "from": 2500,
      "above": false,
      "quotes": 3,
      "approver": null,
      "quote": "Written quotes from at least three (3) suppliers are required.",
      "cite": null,
-     "url": "https://www.brookhavenga.gov/sites/default/files/fileattachments/finance/page/2311/cob-_purchasing_policy_revised_march2020.pdf",
-     "read": "once"
+     "url": "https://www.brookhavenga.gov/DocumentCenter/View/850/2023-Purchasing-Policy-PDF",
+     "read": "checked"
+    },
+    {
+     "id": "policy:bkh-manager",
+     "topic": "approve",
+     "text": "From $10,000 to $99,999, the city manager or the chief financial officer gives final approval.",
+     "from": 10000,
+     "above": false,
+     "quotes": null,
+     "approver": "City manager or chief financial officer",
+     "quote": "Final approval from the City Manager and/or Chief Financial Officer is required.",
+     "cite": null,
+     "url": "https://www.brookhavenga.gov/DocumentCenter/View/850/2023-Purchasing-Policy-PDF",
+     "read": "checked"
     },
     {
      "id": "policy:bkh-formal",
      "topic": "amount",
-     "text": "Over $50,000, Brookhaven takes formal sealed bids.",
-     "from": 50000,
+     "text": "Over $100,000, Brookhaven takes formal sealed bids.",
+     "from": 100000,
      "above": true,
      "quotes": null,
      "approver": null,
-     "quote": "The Formal Sealed Bid process is required for all solicitations with a value greater than $50,000",
+     "quote": "The Formal Sealed Bid process is required for all solicitations with a value greater than $100,000",
      "cite": null,
-     "url": "https://www.brookhavenga.gov/sites/default/files/fileattachments/finance/page/2311/cob-_purchasing_policy_revised_march2020.pdf",
-     "read": "once"
+     "url": "https://www.brookhavenga.gov/DocumentCenter/View/850/2023-Purchasing-Policy-PDF",
+     "read": "checked"
     },
     {
      "id": "policy:bkh-council",
      "topic": "approve",
-     "text": "The mayor and council approve an award over $50,000.",
-     "from": 50000,
+     "text": "The mayor and council approve an award over $100,000.",
+     "from": 100000,
      "above": true,
      "quotes": null,
      "approver": "Mayor and council",
-     "quote": "the bid award recommendation must be approved by the Mayor and Council.",
+     "quote": "recommendation must be approved by the Mayor and Council.",
      "cite": null,
-     "url": "https://www.brookhavenga.gov/sites/default/files/fileattachments/finance/page/2311/cob-_purchasing_policy_revised_march2020.pdf",
-     "read": "once"
+     "url": "https://www.brookhavenga.gov/DocumentCenter/View/850/2023-Purchasing-Policy-PDF",
+     "read": "checked"
     }
    ],
    "disagreements": [],
@@ -3429,8 +3796,15 @@
    "documents": [
     {
      "label": "City of Brookhaven Purchasing Policy",
+     "url": "https://www.brookhavenga.gov/DocumentCenter/View/850/2023-Purchasing-Policy-PDF",
+     "dated": "February 2023",
+     "saved_as": "research/documents/atlanta/city-of-brookhaven-purchasing-policy-revised-february-2023.pdf",
+     "read": "checked"
+    },
+    {
+     "label": "City of Brookhaven Purchasing Policy",
      "url": "https://www.brookhavenga.gov/sites/default/files/fileattachments/finance/page/2311/cob-_purchasing_policy_revised_march2020.pdf",
-     "dated": "March 2020",
+     "dated": "Revised March 2020",
      "saved_as": null,
      "read": "once"
     }
@@ -3439,7 +3813,9 @@
     "passages": 9,
     "file": "seed/rules/found/gov_ga_brookhaven.json"
    },
-   "notes": [],
+   "notes": [
+    "An older policy, of March 2020, set the bid limit at $50,000. The city's February 2023 policy raised it to $100,000."
+   ],
    "missing": [],
    "law": {
     "as": "GA municipality",
@@ -3957,6 +4333,45 @@
      "read": "checked"
     },
     {
+     "id": "route:hadcg-coop",
+     "topic": "contract",
+     "text": "The authority can use state or local co-op agreements for common supplies, equipment or services.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "HADC may enter into State and/or local cooperative or intergovernmental agreements to purchase or use common supplies, equipment, or services.",
+     "cite": "Procurement Policy, Cooperative Purchasing",
+     "url": "http://www.dekalbhousing.org/pdfs/hadc_procurement_policy_nonfederal.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:hadcg-sole",
+     "topic": "special",
+     "text": "The authority can buy without competition when a good faith look finds only one source.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The contracting officer, in writing.",
+     "quote": "The item is available only from a single source, based on a good faith review of available sources",
+     "cite": "Procurement Policy, Noncompetitive Proposals",
+     "url": "http://www.dekalbhousing.org/pdfs/hadc_procurement_policy_nonfederal.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:hadcg-emergency",
+     "topic": "special",
+     "text": "The authority can buy without competition when health, safety or property is seriously threatened.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The contracting officer, in writing.",
+     "quote": "An emergency exists that seriously threatens the public health, welfare, or safety, or endangers property",
+     "cite": "Procurement Policy, Noncompetitive Proposals",
+     "url": "http://www.dekalbhousing.org/pdfs/hadc_procurement_policy_nonfederal.pdf",
+     "read": "checked"
+    },
+    {
      "id": "policy:hdc-three",
      "topic": "amount",
      "text": "Over $2,000 and up to $100,000, the authority gets at least three quotes.",
@@ -4021,6 +4436,13 @@
      "url": "http://www.dekalbhousing.org/pdfs/hadc_procurement_policy.pdf",
      "dated": "November 17, 2010",
      "saved_as": "research/documents/atlanta/housing-authority-of-dekalb-county-hadc-procurement-policy-federally-funded.pdf",
+     "read": "checked"
+    },
+    {
+     "label": "Housing Authority of DeKalb County Procurement Policy, non-federal funds, Resolution 4774",
+     "url": "http://www.dekalbhousing.org/pdfs/hadc_procurement_policy_nonfederal.pdf",
+     "dated": "September 27, 2013",
+     "saved_as": "research/documents/atlanta/housing-authority-of-dekalb-county-procurement-policy-non-federal-funds.pdf",
      "read": "checked"
     }
    ],
@@ -4104,6 +4526,45 @@
      "approver": null,
      "quote": "The micro-purchase threshold for locally funded purchases is $20,000.00, and the micro-purchase threshold for FTA funded procurements is $10,000.00.",
      "cite": null,
+     "url": "https://itsmarta.com/uploadedFiles/Procurement%20Procedure%20Manual%20-%20Updated%207.14.26%20REV%203.0.1%20New.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:marta-sole",
+     "topic": "special",
+     "text": "MARTA can negotiate with one contractor when its needs can only be met by that supplier.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "there is a reasonable basis to conclude that MARTA's minimum needs can only be satisfied by the supplies or services proposed to be procured",
+     "cite": "Procurement Procedure Manual § 12.4(B)",
+     "url": "https://itsmarta.com/uploadedFiles/Procurement%20Procedure%20Manual%20-%20Updated%207.14.26%20REV%203.0.1%20New.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:marta-emergency",
+     "topic": "special",
+     "text": "MARTA can waive bidding when an emergency affects customer service, public health or safety.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The general manager decides in writing.",
+     "quote": "an emergency directly and immediately affecting customer service or public health, safety or welfare requires immediate delivery of supplies, materials, equipment or services",
+     "cite": "Procurement Procedure Manual § 12.5(A)",
+     "url": "https://itsmarta.com/uploadedFiles/Procurement%20Procedure%20Manual%20-%20Updated%207.14.26%20REV%203.0.1%20New.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:marta-schedules",
+     "topic": "contract",
+     "text": "MARTA can buy from a federal GSA contract or a State of Georgia contract.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "The Authority may purchase utilizing a Federal General Services Administration or the State of Georgia contract.",
+     "cite": "Procurement Procedure Manual § 12.6(A)",
      "url": "https://itsmarta.com/uploadedFiles/Procurement%20Procedure%20Manual%20-%20Updated%207.14.26%20REV%203.0.1%20New.pdf",
      "read": "checked"
     },
@@ -4263,6 +4724,58 @@
      "approver": null,
      "quote": "SRTA is not required to purchase from State contracts, however, if products or services are available under a statewide contract, SRTA staff shall provide justification as to why SRTA should not utilize the available statewide contract",
      "cite": null,
+     "url": "https://srta.ga.gov/wp-content/uploads/2026/02/State-Road-and-Tollway-Authority-SRTA-Procurement-Policy.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:srta-sole",
+     "topic": "special",
+     "text": "The authority can award without competition when only one responsible source has what it needs.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The executive director signs.",
+     "quote": "When SRTA requires products or services available from only one responsible source, and no other products or services will satisfy its requirements, SRTA may make a sole source award.",
+     "cite": "Procurement Policy § 3.10(a)(2)",
+     "url": "https://srta.ga.gov/wp-content/uploads/2026/02/State-Road-and-Tollway-Authority-SRTA-Procurement-Policy.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:srta-piggyback",
+     "topic": "contract",
+     "text": "The authority can use a contract any federal, state or local government has bid in the last 36 months.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "purchases from contracts entered into by any federal, state, or local government in U.S. that have been competitively bid",
+     "cite": "Procurement Policy § 3.10(a)(7)",
+     "url": "https://srta.ga.gov/wp-content/uploads/2026/02/State-Road-and-Tollway-Authority-SRTA-Procurement-Policy.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:srta-state",
+     "topic": "contract",
+     "text": "The authority can buy straight from State of Georgia contract vendors.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "SRTA may acquire products and services directly from State contract vendors in lieu of competitively procuring such products and services itself",
+     "cite": "Procurement Policy § 2",
+     "url": "https://srta.ga.gov/wp-content/uploads/2026/02/State-Road-and-Tollway-Authority-SRTA-Procurement-Policy.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:srta-professional",
+     "topic": "exempt",
+     "text": "The authority doesn’t have to compete personal or professional services.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Personal or professional services; Such services may also be bid out if SRTA determines it is appropriate and practicable under the circumstances.",
+     "cite": "Procurement Policy § 2(f)",
      "url": "https://srta.ga.gov/wp-content/uploads/2026/02/State-Road-and-Tollway-Authority-SRTA-Procurement-Policy.pdf",
      "read": "checked"
     },

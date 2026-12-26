@@ -102,6 +102,20 @@ export const COMBINE_CASES: Case[] = [
     ],
   },
   {
+    id: "combine.guard.own-exceptions-keep-state-limits",
+    task: "rules_read",
+    title: "An agency's own exceptions go beside the state's dollar limits and never hide them",
+    canned: {},
+    run: async () => {
+      const at = (state: string, name: string, entity: EntityType, item: string) => canBuy({ who: { state, name, entity, population: null }, item, amount: { amount: 40_000 }, money: "local", by: "open", on: DAY }).map.lines.map((l) => `${l.layer}:${l.id}`);
+      return { water: at("TX", "Tarrant Regional Water District", "special_district", "office chairs"), school: at("TX", "Dallas Independent School District", "school_district", "office chairs"), lawyer: at("AR", "City of Little Rock", "municipality", "attorney") };
+    },
+    expect: [
+      is<Record<string, string[]>>("the state's limit still shown for a water district and a school district with exceptions of their own", (v) => v.water.includes("state:state-limit") && v.school.includes("state:state-limit")),
+      is<Record<string, string[]>>("the city's exception for lawyers and the state's rule on choosing them, each under its own layer", (v) => v.lawyer.includes("agency:thing-exempt") && v.lawyer.includes("state:thing-closed")),
+    ],
+  },
+  {
     id: "combine.guard.state-coop-bans",
     task: "rules_read",
     title: "What a state bars from a shared contract is a no, and one that turns on who ran the bid asks first",

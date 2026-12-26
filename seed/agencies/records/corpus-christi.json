@@ -81,6 +81,45 @@
      "read": "checked"
     },
     {
+     "id": "route:nuecc-sole",
+     "topic": "special",
+     "text": "Nueces County can buy from the only source once its purchasing agent signs a statement.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Sole-source goods and services require a signed statement from the Purchasing Agent about the existence of only one source",
+     "cite": "Purchasing Policy and Procedures Manual, chapter 14",
+     "url": "https://nuecesco.com/home/showpublisheddocument/22459/636966439092930000",
+     "read": "checked"
+    },
+    {
+     "id": "route:nuecc-emergency",
+     "topic": "special",
+     "text": "Nueces County can buy in an emergency, with a commissioners court order over $50,000.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "Under $50,000 the purchasing agent rushes it. Above that, commissioners court orders the exemption. The manual is from 2018, and the state’s bid line for counties has since risen to $100,000.",
+     "quote": "Emergency purchases exceeding $50,000 require a discretionary exemption order granted by the Commissioners Court before a purchase order can be issued.",
+     "cite": "Purchasing Policy and Procedures Manual, chapter 14",
+     "url": "https://nuecesco.com/home/showpublisheddocument/22459/636966439092930000",
+     "read": "checked"
+    },
+    {
+     "id": "route:nuecc-professional",
+     "topic": "exempt",
+     "text": "Nueces County picks listed professionals on competence, and commissioners court can exempt other professional services.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "Commissioners court grants it at a public meeting.",
+     "quote": "may grant by Order at a noticed meeting a discretionary exemption for a personal or professional service",
+     "cite": "Purchasing Policy and Procedures Manual, Professional Services",
+     "url": "https://nuecesco.com/home/showpublisheddocument/22459/636966439092930000",
+     "read": "checked"
+    },
+    {
      "id": "policy:nue-three",
      "topic": "amount",
      "text": "From $5,000 to $49,999, the department gets three quotes.",

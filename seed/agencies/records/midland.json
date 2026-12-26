@@ -245,6 +245,45 @@
      "read": "checked"
     },
     {
+     "id": "route:midlp-sole",
+     "topic": "special",
+     "text": "Midland can buy from the only vendor that can supply the need.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Purchases where only one vendor can supply the requirement must include a Sole Source Justification Form.",
+     "cite": "Policy P-100, Sole source",
+     "url": "https://midlandtexas.gov/DocumentCenter/View/10772/Purchasing-Policy-Rev-081225",
+     "read": "checked"
+    },
+    {
+     "id": "route:midlp-coop",
+     "topic": "contract",
+     "text": "Midland can buy through a co-op on its purchasing division’s list.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "The Purchasing Division has a list of authorized purchasing cooperatives.",
+     "cite": "Policy P-100, Cooperative Purchasing Programs",
+     "url": "https://midlandtexas.gov/DocumentCenter/View/10772/Purchasing-Policy-Rev-081225",
+     "read": "checked"
+    },
+    {
+     "id": "route:midlp-emergency",
+     "topic": "special",
+     "text": "Midland department directors can buy what an emergency needs.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The general services director up to $30,000, and the city manager above it.",
+     "quote": "may make such purchases or obligations as necessary",
+     "cite": "Policy P-100, Emergency Purchases",
+     "url": "https://midlandtexas.gov/DocumentCenter/View/10772/Purchasing-Policy-Rev-081225",
+     "read": "checked"
+    },
+    {
      "id": "policy:mid-three",
      "topic": "amount",
      "text": "From $3,000 to $100,000, the department gets at least three quotes.",

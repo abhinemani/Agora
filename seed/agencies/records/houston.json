@@ -747,6 +747,19 @@
    ],
    "local_rules": [
     {
+     "id": "route:fbctm-emergency",
+     "topic": "special",
+     "text": "Fort Bend County can use an expedited order when equipment is down or public health, safety or welfare is at extreme risk.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "also be used for extreme emergency cases involving public health, safety,",
+     "cite": "Purchasing Manual § 5.3.1",
+     "url": "https://agendalink.fortbendcountytx.gov/docs/2021/CCTR/20210706_3518/46148%5Fpurchasing%5Fmanual%2E7%2E6%2E21%2Epdf",
+     "read": "checked"
+    },
+    {
      "id": "policy:fbc-formal",
      "topic": "amount",
      "text": "The manual calls $50,000 the county's bid limit.",
@@ -1150,6 +1163,45 @@
      "read": "checked"
     },
     {
+     "id": "route:brazc-emergency",
+     "topic": "special",
+     "text": "Brazoria County can buy to answer a public calamity, protect health or safety, or repair unforeseen damage.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "The item is necessary to preserve or protect the public health or safety of the residents of the County.",
+     "cite": "Purchasing Policy and Procedure Manual, Emergency Purchases",
+     "url": "https://www.bctra-tx.com/page/open/878/0/BCTRA%20Purchasing%20Policy%2011-13-2025",
+     "read": "checked"
+    },
+    {
+     "id": "route:brazc-sole",
+     "topic": "special",
+     "text": "Brazoria County can buy from the only practical source.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The purchasing director signs the justification.",
+     "quote": "that only one practical source of supply exists or state the reasons why only one source of supply exists",
+     "cite": "Purchasing Policy and Procedure Manual, Sole Source",
+     "url": "https://www.bctra-tx.com/page/open/878/0/BCTRA%20Purchasing%20Policy%2011-13-2025",
+     "read": "checked"
+    },
+    {
+     "id": "route:brazc-coop",
+     "topic": "contract",
+     "text": "Brazoria County belongs to several co-ops and can buy goods, services and job order construction through them.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "These may be used to purchase goods and services for the County, including construction utilizing Job Order Contracting",
+     "cite": "Purchasing Policy and Procedure Manual, XII, Cooperative Purchasing",
+     "url": "https://www.bctra-tx.com/page/open/878/0/BCTRA%20Purchasing%20Policy%2011-13-2025",
+     "read": "checked"
+    },
+    {
      "id": "policy:bzc-quotes",
      "topic": "amount",
      "text": "From $25,000 to $50,000, the county asks for at least three written quotes when practical.",
@@ -1443,7 +1495,7 @@
      "set_by": [
       "local"
      ],
-     "approver": null
+     "approver": "Office of Information Technology"
     },
     {
      "amount": "From $5,000, under $50,000",
@@ -1452,7 +1504,7 @@
      "set_by": [
       "local"
      ],
-     "approver": null
+     "approver": "Office of Information Technology"
     },
     {
      "amount": "From $50,000, up to $100,000",
@@ -1461,7 +1513,7 @@
      "set_by": [
       "local"
      ],
-     "approver": null
+     "approver": "Office of Information Technology"
     },
     {
      "amount": "Over $100,000",
@@ -1486,6 +1538,19 @@
      "quote": "No formal quotations are required.",
      "cite": null,
      "url": "https://www.galvestoncountytx.gov/home/showpublisheddocument/28733/638925102302300000",
+     "read": "checked"
+    },
+    {
+     "id": "policy:glv-tech",
+     "topic": "approve",
+     "text": "The county's Office of Information Technology approves every purchase of technology or technical services, grant money included.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "Office of Information Technology",
+     "quote": "Purchases of all technology and technical services for Galveston County, including grant-funded items, must be approved and coordinated through the Galveston County Office of Information Technology (OIT).",
+     "cite": null,
+     "url": "https://galvestoncountytx.gov/home/showpublisheddocument/16732/638155052789700000",
      "read": "checked"
     },
     {
@@ -1632,6 +1697,13 @@
      "url": "https://www.galvestoncountytx.gov/home/showpublisheddocument/28733/638925102302300000",
      "dated": null,
      "saved_as": "research/documents/houston/galveston-county-galveston-county-purchasing-policy.pdf",
+     "read": "checked"
+    },
+    {
+     "label": "Galveston County Technology Procurement Policy",
+     "url": "https://galvestoncountytx.gov/home/showpublisheddocument/16732/638155052789700000",
+     "dated": "March 24, 2023",
+     "saved_as": "research/documents/houston/galveston-county-county-purchasing-document-16732.pdf",
      "read": "checked"
     }
    ],
@@ -2202,6 +2274,32 @@
      "approver": null,
      "quote": "A purchaser may use a vendor's co-op membership as purchasing compliance in lieu of obtaining quotes as long as:",
      "cite": null,
+     "url": "https://pearlandtx.gov/home/showpublisheddocument/33773/638251818501400000",
+     "read": "checked"
+    },
+    {
+     "id": "route:pearl-emergency",
+     "topic": "special",
+     "text": "Pearland’s emergency purchases are exempt from bids.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Pursuant to State law, emergency purchases are exempt from the bidding process.",
+     "cite": "Procurement Policy § 12.02",
+     "url": "https://pearlandtx.gov/home/showpublisheddocument/33773/638251818501400000",
+     "read": "checked"
+    },
+    {
+     "id": "route:pearl-sole",
+     "topic": "special",
+     "text": "Pearland doesn’t have to bid items only one source has because of a patent, copyright, secret process or natural monopoly.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "competitive bidding requirements do not apply to items that are available from only one source due to patents, copyrights, secret processes, or natural monopolies",
+     "cite": "Procurement Policy § 12.03",
      "url": "https://pearlandtx.gov/home/showpublisheddocument/33773/638251818501400000",
      "read": "checked"
     },
@@ -3193,6 +3291,32 @@
      "read": "checked"
     },
     {
+     "id": "route:katyi-sole",
+     "topic": "special",
+     "text": "Katy ISD can buy a patented item, a book, a utility or a captive part from its only source.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The purchasing department.",
+     "quote": "An item for which competition is precluded because of the existence of a patent, copyright, secret process, or monopoly",
+     "cite": "Purchasing Procedures Manual, Sole Source",
+     "url": "https://resources.finalsite.net/images/v1788120556/katyisdorg/zw29xrv9e7sl5p0m6izr/purchasing_procedures_manual.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:katyi-coop",
+     "topic": "contract",
+     "text": "Katy ISD can use a co-op’s contract if the co-op competed it.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Such contracts, if competitively procured by the cooperative administration or a purchasing alliance member, satisfy the requirements under Education Code, Section 44.031",
+     "cite": "Purchasing Procedures Manual, Cooperative Purchasing and Purchasing Alliance Contracts",
+     "url": "https://resources.finalsite.net/images/v1788120556/katyisdorg/zw29xrv9e7sl5p0m6izr/purchasing_procedures_manual.pdf",
+     "read": "checked"
+    },
+    {
      "id": "policy:kty-formal",
      "topic": "amount",
      "text": "At $100,000 or more in twelve months, the district uses a formal method from the state's education code.",
@@ -3856,6 +3980,19 @@
      "approver": null,
      "quote": "Purchases of goods and services through co-ops satisfy any state law requiring the City to seek competitive bids",
      "cite": null,
+     "url": "https://missouricitytx.gov/DocumentCenter/View/6808/Purchasing-Policy-30117?bidId=",
+     "read": "checked"
+    },
+    {
+     "id": "route:moccp-coop",
+     "topic": "contract",
+     "text": "Missouri City can buy through co-ops, and that meets the state’s bidding law.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Purchases of goods and services through co-ops satisfy any state law requiring the City to seek competitive bids for the purchase of the goods or services.",
+     "cite": "Procurement Policy § 3-106",
      "url": "https://missouricitytx.gov/DocumentCenter/View/6808/Purchasing-Policy-30117?bidId=",
      "read": "checked"
     },
@@ -4550,6 +4687,45 @@
      "approver": null,
      "quote": "The City of Galveston belongs to several different Purchasing Cooperatives. These may be used to purchase goods and services for the City.",
      "cite": null,
+     "url": "https://galvestontx.gov/DocumentCenter/View/18367/Purchasing-Policy-Updated-for-2024",
+     "read": "checked"
+    },
+    {
+     "id": "route:galvp-coop",
+     "topic": "contract",
+     "text": "Galveston can buy through the co-ops it belongs to, or join another government’s agreement.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "The City of Galveston belongs to several different Purchasing Cooperatives. These may be used to purchase goods and services for the City.",
+     "cite": "Purchasing Policy, Cooperative Purchases",
+     "url": "https://galvestontx.gov/DocumentCenter/View/18367/Purchasing-Policy-Updated-for-2024",
+     "read": "checked"
+    },
+    {
+     "id": "route:galvp-sole",
+     "topic": "special",
+     "text": "Galveston can buy from one source once the reason is in writing and purchasing approves.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "Purchasing approves before the order.",
+     "quote": "Such items may be purchased from a sole/single source without competitive bidding only after the department head obtains written documentation of the sole/single source justification.",
+     "cite": "Purchasing Policy, Sole Source",
+     "url": "https://galvestontx.gov/DocumentCenter/View/18367/Purchasing-Policy-Updated-for-2024",
+     "read": "checked"
+    },
+    {
+     "id": "route:galvp-emergency",
+     "topic": "special",
+     "text": "Galveston can buy fast to keep city services going or protect public health and safety.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Emergency purchases are those needed to avoid interruption in City Services or to protect public health and safety.",
+     "cite": "Purchasing Policy, Emergency Purchases",
      "url": "https://galvestontx.gov/DocumentCenter/View/18367/Purchasing-Policy-Updated-for-2024",
      "read": "checked"
     },
@@ -5349,6 +5525,32 @@
      "read": "checked"
     },
     {
+     "id": "route:rosen-coop",
+     "topic": "contract",
+     "text": "Rosenberg can buy through co-ops, and that meets the state’s bidding law.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Purchases of goods and services through co-ops satisfy any state law requiring the City to seek competitive bids for the purchase of the goods or services.",
+     "cite": "Procurement Policies § 3-106",
+     "url": "https://rosenbergtx.gov/DocumentCenter/View/5668/Procurement-Policy---May-7-2024?bidId=",
+     "read": "checked"
+    },
+    {
+     "id": "route:rosen-emergency",
+     "topic": "special",
+     "text": "Rosenberg’s emergency purchases are exempt from its standard steps if they meet the state’s exemption.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Emergency purchases are exempt from standard procurement procedures and must qualify for exemption as outlined in LGC 252.022.",
+     "cite": "Procurement Policies, Definitions",
+     "url": "https://rosenbergtx.gov/DocumentCenter/View/5668/Procurement-Policy---May-7-2024?bidId=",
+     "read": "checked"
+    },
+    {
      "id": "policy:rsn-quotes",
      "topic": "amount",
      "text": "From $3,000 to $49,999.99, the department gets at least three written quotes.",
@@ -5753,7 +5955,6 @@
      "from": 100000,
      "needs": "A formal bid",
      "set_by": [
-      "state",
       "local"
      ],
      "approver": "Board of trustees"
@@ -5784,6 +5985,19 @@
      "quote": "The College may participate in an inter-local agreement with another local government agency, educational institution or a purchasing cooperative organization.",
      "cite": null,
      "url": "https://accessibilityapp.sanjac.edu/about/policies-procedures/III-3007-A-a-Purchasing.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:sanjc-emergency",
+     "topic": "special",
+     "text": "San Jacinto College can repair or replace destroyed or failed property without the usual methods.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The board decides that waiting would hurt classes.",
+     "quote": "may be made by other means than those required in Section 44.031 of the Texas Education Code",
+     "cite": "Procedure III.3007.D.a, Emergency Purchases",
+     "url": "https://accessibilityapp.sanjac.edu/about/policies-procedures/III-3007-D-a-Bidding.pdf",
      "read": "checked"
     },
     {
@@ -6254,6 +6468,32 @@
      "approver": null,
      "quote": "The City of Freeport may satisfy the competitive bid requirement of state law by purchasing goods and services through any of the following, including but not limited to: a. The Texas Building and Procurement Commission b. The Houston-Galveston Area Council",
      "cite": null,
+     "url": "https://www.freeporttx.gov/media/pdf/Financial%20Documents/Policy%20Docs/Purchasing%20Policy%202025.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:freep-emergency",
+     "topic": "special",
+     "text": "A Freeport department head can go ahead with an emergency purchase.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "In an emergency, the Department Head may proceed with an emergency acquisition.",
+     "cite": "Purchasing Policy, Emergency",
+     "url": "https://www.freeporttx.gov/media/pdf/Financial%20Documents/Policy%20Docs/Purchasing%20Policy%202025.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:freep-coop",
+     "topic": "contract",
+     "text": "Freeport can buy through state contracts and co-ops such as H-GAC to meet the bidding law.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "The City of Freeport may satisfy the competitive bid requirement of state law by purchasing goods and services through any of the following, including but not limited to",
+     "cite": "Purchasing Policy, Interlocal Contracts and Cooperative Purchasing",
      "url": "https://www.freeporttx.gov/media/pdf/Financial%20Documents/Policy%20Docs/Purchasing%20Policy%202025.pdf",
      "read": "checked"
     },
@@ -7474,6 +7714,45 @@
      "read": "checked"
     },
     {
+     "id": "route:hchap-sole",
+     "topic": "special",
+     "text": "The authority can buy without competition when only one source has it, after a real search.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "The item is available only from a single source, based on a good faith review of available sources",
+     "cite": "Procurement Policy § 6.6",
+     "url": "https://hchatexas.org/wp-content/uploads/Action-Item-9-Procurement-Policy-accepted-05.15.2019.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:hchap-emergency",
+     "topic": "special",
+     "text": "The authority can buy without competition when an emergency seriously threatens people or property.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "An emergency exists that seriously threatens the public health, welfare, or safety, or endangers property",
+     "cite": "Procurement Policy § 6.6",
+     "url": "https://hchatexas.org/wp-content/uploads/Action-Item-9-Procurement-Policy-accepted-05.15.2019.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:hchap-coop",
+     "topic": "contract",
+     "text": "The authority can use state and local co-op agreements for common supplies, equipment and services.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "may enter into State and/or local cooperative or intergovernmental agreements to purchase or use common supplies, equipment, or services",
+     "cite": "Procurement Policy § 6.7",
+     "url": "https://hchatexas.org/wp-content/uploads/Action-Item-9-Procurement-Policy-accepted-05.15.2019.pdf",
+     "read": "checked"
+    },
+    {
      "id": "policy:hch-three",
      "topic": "amount",
      "text": "Over $10,000 and up to $150,000, the authority gets a reasonable number of quotes, preferably three.",
@@ -8182,6 +8461,71 @@
      "read": "checked"
     },
     {
+     "id": "route:phou-sole",
+     "topic": "special",
+     "text": "Port Houston can buy an item that has no functional equivalent and comes from one source.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "there is no functionally equivalent item",
+     "cite": "Procurement Manual § 10.2.3",
+     "url": "https://porthouston.com/wp-content/uploads/2024/11/Procurement-Manual-11-6-24.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:phou-emergency",
+     "topic": "special",
+     "text": "Port Houston can buy over $100,000 without bids to protect health, safety or its property, or to answer a security directive or supply shortage.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The executive director, or an officer the port commission has authorized.",
+     "quote": "Texas law provides that these types of purchases, even if they are in excess of $100,000, are exempt from procurement law requirements.",
+     "cite": "Procurement Manual § 10.1",
+     "url": "https://porthouston.com/wp-content/uploads/2024/11/Procurement-Manual-11-6-24.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:phou-coop",
+     "topic": "contract",
+     "text": "Port Houston can buy through a co-op, and that meets the state’s bidding rule.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "The Port Authority is deemed to have satisfied state bid laws for the purchase of goods and services",
+     "cite": "Procurement Manual § 10.4",
+     "url": "https://porthouston.com/wp-content/uploads/2024/11/Procurement-Manual-11-6-24.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:phou-interlocal",
+     "topic": "contract",
+     "text": "Port Houston can buy under an agreement with another government.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Procurement Services may issue a purchase order if the goods or services to be purchased are up to $100,000.",
+     "cite": "Procurement Manual § 10.3.1",
+     "url": "https://porthouston.com/wp-content/uploads/2024/11/Procurement-Manual-11-6-24.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:phou-gsa",
+     "topic": "contract",
+     "text": "Port Houston can buy technology, security, fire, rescue and law enforcement items from GSA contracts.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Schedule 70 (for purchasing Information Technology supplies and services) and Schedule 84",
+     "cite": "Procurement Manual § 10.6",
+     "url": "https://porthouston.com/wp-content/uploads/2024/11/Procurement-Manual-11-6-24.pdf",
+     "read": "checked"
+    },
+    {
      "id": "policy:pha-formal",
      "topic": "amount",
      "text": "At $100,000 or more, Port Houston uses formal bids or proposals. Below that it uses informal ones.",
@@ -8411,6 +8755,45 @@
      "approver": null,
      "quote": "Purchases of goods or services under an approved interlocal agreement or cooperative purchasing program shall be conducted in accordance with Texas Government Code Chapters 791 & 792 and shall satisfy the Authority's 2 Procurement Policy February 26, 2026 requirement to seek competitive bids or proposals.",
      "cite": null,
+     "url": "https://www.sjra.net/wp-content/uploads/2026/06/Procurement-Policy-Resolution-2026-R-02.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:sjrap-sole",
+     "topic": "special",
+     "text": "The authority doesn’t have to compete something with one source, or that must match equipment it has.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "purchases for which a specific single source is required to maintain compatibility or standardization with existing equipment or systems",
+     "cite": "Procurement Policy, Exemptions from Competitive Procurement",
+     "url": "https://www.sjra.net/wp-content/uploads/2026/06/Procurement-Policy-Resolution-2026-R-02.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:sjrap-coop",
+     "topic": "contract",
+     "text": "The authority can use an approved co-op or agreement with another government to meet its bidding rule.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Purchases of goods or services under an approved interlocal agreement or cooperative purchasing program",
+     "cite": "Procurement Policy, Exemptions from Competitive Procurement",
+     "url": "https://www.sjra.net/wp-content/uploads/2026/06/Procurement-Policy-Resolution-2026-R-02.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:sjrap-security",
+     "topic": "exempt",
+     "text": "The authority can buy security or surveillance systems for its facilities without competing them.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "is exempt from competitive solicitation, if the General Manager finds that doing so would compromise the safety and security of Authority facilities or residents",
+     "cite": "Procurement Policy, Exemptions from Competitive Procurement",
      "url": "https://www.sjra.net/wp-content/uploads/2026/06/Procurement-Policy-Resolution-2026-R-02.pdf",
      "read": "checked"
     },

@@ -4248,6 +4248,221 @@
    }
   },
   {
+   "id": "ga.atlanta-region-transit-link-authority",
+   "name": "Atlanta-region Transit Link Authority",
+   "also_called": [
+    "The ATL"
+   ],
+   "jurisdiction": {
+    "state": "GA",
+    "kind": "special_district",
+    "county": null,
+    "metro": "Atlanta",
+    "people": null
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-26",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Up to $10,000",
+     "from": 0,
+     "needs": "No quotes needed",
+     "set_by": [
+      "local"
+     ],
+     "approver": "Department director"
+    },
+    {
+     "amount": "Over $10,000, up to $250,000",
+     "from": 10000,
+     "needs": "Two quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": "Department director"
+    },
+    {
+     "amount": "Over $250,000",
+     "from": 250000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": "Executive director"
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:atlk-micro",
+     "topic": "amount",
+     "text": "Up to $10,000, the authority buys without quotes. Someone writes down why the price is fair.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "The ATL may acquire products and services valued at $10,000 or less without obtaining competitive quotations.",
+     "cite": null,
+     "url": "https://atltransit.ga.gov/wp-content/uploads/2019/04/ATL-Procurement-Policy-Clean-2-6-19.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:atlk-director",
+     "topic": "approve",
+     "text": "The director of the department that pays, or the executive director, approves up to $250,000.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "Department director",
+     "quote": "Small purchases must be approved in writing by one of the following ATL employees: (1) Executive Director (2) Director of the ATL Department that will fund the products or services being acquired.",
+     "cite": null,
+     "url": "https://atltransit.ga.gov/wp-content/uploads/2019/04/ATL-Procurement-Policy-Clean-2-6-19.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:atlk-state",
+     "topic": "contract",
+     "text": "The authority can buy straight from a State of Georgia contract instead of running its own competition.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "The ATL may acquire products and services directly from State contract vendors in lieu of competitively procuring such products and services itself",
+     "cite": null,
+     "url": "https://atltransit.ga.gov/wp-content/uploads/2019/04/ATL-Procurement-Policy-Clean-2-6-19.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:atlk-state",
+     "topic": "contract",
+     "text": "The authority can buy from State of Georgia contracts instead of holding its own competition, at any price.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "The ATL may acquire products and services directly from State contract vendors in lieu of competitively procuring such products and services itself",
+     "cite": "Procurement and Contracting Policy § 1.6.2(f)",
+     "url": "https://atltransit.ga.gov/wp-content/uploads/2019/04/ATL-Procurement-Policy-Clean-2-6-19.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:atlk-professional",
+     "topic": "exempt",
+     "text": "The authority’s policy exempts personal and professional services from bids and proposals.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Personal or professional services",
+     "cite": "Procurement and Contracting Policy § 1.2",
+     "url": "https://atltransit.ga.gov/wp-content/uploads/2019/04/ATL-Procurement-Policy-Clean-2-6-19.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:atlk-sole",
+     "topic": "special",
+     "text": "The authority can buy without competition where its sole source tests are met.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The executive director signs the justification.",
+     "quote": "Sole source purchases or acquisitions that meet the sole source justification requirements of this Policy",
+     "cite": "Procurement and Contracting Policy § 1.2",
+     "url": "https://atltransit.ga.gov/wp-content/uploads/2019/04/ATL-Procurement-Policy-Clean-2-6-19.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:atlk-emergency",
+     "topic": "special",
+     "text": "The authority can make emergency purchases without bids or proposals.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Emergency purchases",
+     "cite": "Procurement and Contracting Policy § 1.2",
+     "url": "https://atltransit.ga.gov/wp-content/uploads/2019/04/ATL-Procurement-Policy-Clean-2-6-19.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:atlk-quotes",
+     "topic": "amount",
+     "text": "Over $10,000 and up to $250,000, the authority gets two price quotes. Without federal transit money, it can skip them up to $24,999.99.",
+     "from": 10000,
+     "above": true,
+     "quotes": 2,
+     "approver": null,
+     "quote": "For small purchases two (2) price quotes shall be an adequate number of qualified sources.",
+     "cite": null,
+     "url": "https://atltransit.ga.gov/wp-content/uploads/2019/04/ATL-Procurement-Policy-Clean-2-6-19.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:atlk-formal",
+     "topic": "amount",
+     "text": "Over $250,000, the authority takes sealed bids or competitive proposals.",
+     "from": 250000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "Large purchases are those purchases of products and services that cost greater than $250,000.",
+     "cite": null,
+     "url": "https://atltransit.ga.gov/wp-content/uploads/2019/04/ATL-Procurement-Policy-Clean-2-6-19.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:atlk-executive",
+     "topic": "approve",
+     "text": "The executive director approves anything over $250,000 and can't hand that on.",
+     "from": 250000,
+     "above": true,
+     "quotes": null,
+     "approver": "Executive director",
+     "quote": "Large purchases must be approved in writing by the ATL Executive Director.",
+     "cite": null,
+     "url": "https://atltransit.ga.gov/wp-content/uploads/2019/04/ATL-Procurement-Policy-Clean-2-6-19.pdf",
+     "read": "checked"
+    }
+   ],
+   "disagreements": [],
+   "coops": [],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Atlanta-region Transit Link Authority Procurement and Contracting Policy",
+     "url": "https://atltransit.ga.gov/wp-content/uploads/2019/04/ATL-Procurement-Policy-Clean-2-6-19.pdf",
+     "dated": "February 6, 2019",
+     "saved_as": "research/documents/atlanta/state-road-and-tollway-authority-srta-atlanta-region-transit-link-authority-procurement-policy.pdf",
+     "read": "checked"
+    }
+   ],
+   "waiting": null,
+   "notes": [
+    "The authority says it is exempt from the State of Georgia's purchasing requirements."
+   ],
+   "missing": [
+    "A newer policy. This one took effect on February 6, 2019."
+   ],
+   "law": {
+    "as": "GA special_district",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
    "id": "gov_ga_housing-authority-of-dekalb-county",
    "name": "Housing Authority of DeKalb County",
    "also_called": [

@@ -262,7 +262,7 @@
     "status": "not_found",
     "read_on": null,
     "looked_on": "2026-12-25",
-    "found": "The county's purchasing page gives no limits. Its supplier manual is on a site closed to automated readers."
+    "found": "The county's purchasing page gives no limits. Its supplier manual is on a site closed to automated readers. An old copy of its purchasing policy, with no date, is saved: quotes from $10,000 and public bids from $50,000. It is too old to rely on."
    },
    "limits": [
     {
@@ -371,7 +371,7 @@
    "waiting": null,
    "notes": [],
    "missing": [
-    "Johnson County's purchasing page. The county's purchasing page gives no limits. Its supplier manual is on a site closed to automated readers.",
+    "Johnson County's purchasing page. The county's purchasing page gives no limits. Its supplier manual is on a site closed to automated readers. An old copy of its purchasing policy, with no date, is saved: quotes from $10,000 and public bids from $50,000. It is too old to rely on.",
     "Purchasing policy or manual",
     "Court or board orders on purchasing",
     "Who can sign and approve, by amount",
@@ -412,21 +412,56 @@
    },
    "limits": [
     {
-     "amount": "Up to $400,000",
+     "amount": "Up to $5,000",
      "from": 0,
-     "needs": "Not on file: ask purchasing",
-     "set_by": [],
+     "needs": "No quotes needed",
+     "set_by": [
+      "local"
+     ],
+     "approver": "Department director"
+    },
+    {
+     "amount": "Over $5,000, under $160,000",
+     "from": 5000,
+     "needs": "Three quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": "Department director"
+    },
+    {
+     "amount": "From $160,000, up to $400,000",
+     "from": 160000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
      "approver": "Department director"
     },
     {
      "amount": "Over $400,000",
      "from": 400000,
-     "needs": "Not on file: ask purchasing",
-     "set_by": [],
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
      "approver": "City council"
     }
    ],
    "local_rules": [
+    {
+     "id": "policy:kcm-small",
+     "topic": "amount",
+     "text": "Under $5,000, a department can buy with its purchasing card.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Contracts/Service needs estimated to be less than $5K, perfect for P-Card",
+     "cite": null,
+     "url": "https://kcmo.gov/home/showpublisheddocument/12686/638485081203900000",
+     "read": "checked"
+    },
     {
      "id": "policy:kcm-director",
      "topic": "approve",
@@ -438,6 +473,32 @@
      "quote": "$400,000.00 for all other contracts",
      "cite": null,
      "url": "https://clerk.kcmo.gov/LegislationDetail.aspx?ID=6306332&GUID=C80B9E48-F755-44EC-857C-AB7BD943B458&Options=&Search=&FullText=1",
+     "read": "checked"
+    },
+    {
+     "id": "policy:kcm-three",
+     "topic": "amount",
+     "text": "From $5,000.01 to $160,000, the city can go by three bids, if no contract it holds covers the need.",
+     "from": 5000,
+     "above": true,
+     "quotes": 3,
+     "approver": null,
+     "quote": "Contracts/service needs estimated to be between $5,000.01 and $160K can have three bids",
+     "cite": null,
+     "url": "https://kcmo.gov/home/showpublisheddocument/12686/638485081203900000",
+     "read": "checked"
+    },
+    {
+     "id": "policy:kcm-formal",
+     "topic": "amount",
+     "text": "From $160,000, the city runs a formal solicitation.",
+     "from": 160000,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "$160K is the formal solicitation threshold",
+     "cite": null,
+     "url": "https://kcmo.gov/home/showpublisheddocument/12686/638485081203900000",
      "read": "checked"
     },
     {
@@ -530,6 +591,13 @@
    },
    "documents": [
     {
+     "label": "Kansas City Procurement Services, workshop slides",
+     "url": "https://kcmo.gov/home/showpublisheddocument/12686/638485081203900000",
+     "dated": null,
+     "saved_as": "research/documents/kansas-city/city-of-kansas-city-missouri-city-document-12686-title-not-shown-by-the-search.pdf",
+     "read": "checked"
+    },
+    {
      "label": "Kansas City Ordinance 230652, City Contracting Processes",
      "url": "https://clerk.kcmo.gov/LegislationDetail.aspx?ID=6306332&GUID=C80B9E48-F755-44EC-857C-AB7BD943B458&Options=&Search=&FullText=1",
      "dated": "August 3, 2023",
@@ -539,12 +607,12 @@
    ],
    "waiting": null,
    "notes": [
+    "The quote and bid amounts come from slides the city showed vendors, with no date on them.",
     "Co-op agreements fall under the same signing limits.",
     "Sole-source professional services over $50,000 need notice to the council."
    ],
    "missing": [
-    "Quote and bid amounts. The city's questions page for vendors gives none.",
-    "The current code. This is the 2023 ordinance."
+    "The current code. The signing limits come from the 2023 ordinance."
    ],
    "law": {
     "as": "MO municipality",

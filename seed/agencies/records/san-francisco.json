@@ -312,7 +312,7 @@
      "set_by": [
       "local"
      ],
-     "approver": null
+     "approver": "City administrator"
     },
     {
      "amount": "From $5,000, up to $50,000",
@@ -321,7 +321,7 @@
      "set_by": [
       "local"
      ],
-     "approver": null
+     "approver": "City administrator"
     },
     {
      "amount": "Over $50,000, up to $250,000",
@@ -330,7 +330,7 @@
      "set_by": [
       "local"
      ],
-     "approver": null
+     "approver": "City administrator"
     },
     {
      "amount": "Over $250,000",
@@ -367,6 +367,32 @@
      "quote": "The City of Oakland makes purchases with informal and formal competitive bids or utilizing cooperative contracts.",
      "cite": null,
      "url": "https://oaklandca.prelive.opencities.com/files/assets/city/v/1/workplace-employment-standards/documents/selling-to-the-city-of-oakland-2020-final.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:oak-admin",
+     "topic": "approve",
+     "text": "The city administrator can award contracts up to $250,000 when they were competed.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "City administrator",
+     "quote": "provided a competitive solicitation is done.",
+     "cite": null,
+     "url": "https://oaklandca.prelive.opencities.com/files/assets/city/v/1/workplace-employment-standards/documents/contract-compliance/city-administrator-contract-authority-oca-new_2023-03-16-183320_lvys.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:oak-r-waiver",
+     "topic": "special",
+     "text": "Oakland’s city administrator can waive competition for professional services up to $50,000.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The city administrator decides.",
+     "quote": "The City Administrator may waive the competitive process for professional services contracts up to $50,000",
+     "cite": "City Administrator’s Contract Authority Checklist, OMC 2.04.020.A",
+     "url": "https://oaklandca.prelive.opencities.com/files/assets/city/v/1/workplace-employment-standards/documents/contract-compliance/city-administrator-contract-authority-oca-new_2023-03-16-183320_lvys.pdf",
      "read": "checked"
     },
     {
@@ -468,10 +494,19 @@
      "dated": "2020",
      "saved_as": "research/documents/san-francisco/city-of-oakland-selling-to-the-city-of-oakland.pdf",
      "read": "checked"
+    },
+    {
+     "label": "City of Oakland, City Administrator's Contract Authority Checklist",
+     "url": "https://oaklandca.prelive.opencities.com/files/assets/city/v/1/workplace-employment-standards/documents/contract-compliance/city-administrator-contract-authority-oca-new_2023-03-16-183320_lvys.pdf",
+     "dated": "January 2023",
+     "saved_as": "research/documents/san-francisco/city-of-oakland-city-administrator-contract-authority.pdf",
+     "read": "checked"
     }
    ],
    "waiting": null,
-   "notes": [],
+   "notes": [
+    "The city's checklist of January 2023 repeats the $50,000 and $250,000 lines. From $50,000, goods and professional services also carry a requirement for local businesses."
+   ],
    "missing": [
     "The city's purchasing ordinance. This guide for vendors is from 2020, so its amounts may have changed."
    ],
@@ -508,14 +543,14 @@
     {
      "amount": "Under $25,000",
      "from": 0,
-     "needs": "No quotes needed",
+     "needs": "One quote",
      "set_by": [
       "local"
      ],
      "approver": null
     },
     {
-     "amount": "From $25,000, under $114,800",
+     "amount": "From $25,000, under $119,100",
      "from": 25000,
      "needs": "Three quotes",
      "set_by": [
@@ -524,8 +559,8 @@
      "approver": null
     },
     {
-     "amount": "From $114,800, up to $119,100",
-     "from": 114800,
+     "amount": "Exactly $119,100",
+     "from": 119100,
      "needs": "A formal bid",
      "set_by": [
       "local"
@@ -545,29 +580,68 @@
    ],
    "local_rules": [
     {
+     "id": "policy:sfs-one",
+     "topic": "amount",
+     "text": "Goods up to $119,100 need one quote. Services under $25,000 need none.",
+     "from": null,
+     "above": false,
+     "quotes": 1,
+     "approver": null,
+     "quote": "Services less than $25,000.00 no quotes required",
+     "cite": null,
+     "url": "https://www.sfusd.edu/es/node/8992",
+     "read": "checked"
+    },
+    {
+     "id": "policy:sfs-coop",
+     "topic": "contract",
+     "text": "Over the bid line, the district can use another agency's contract in place of its own competition.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Formal competitive solicitation, sole source or piggybacking",
+     "cite": null,
+     "url": "https://www.sfusd.edu/es/node/8992",
+     "read": "checked"
+    },
+    {
+     "id": "policy:sfs-federal",
+     "topic": "amount",
+     "text": "With federal money, the district gets three quotes over $15,000.",
+     "from": 15000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "If making a federally funded purchase (Title I) of $15,000.01 or greater, but less than $119,100, you are required to obtain three quotes.",
+     "cite": null,
+     "url": "https://www.sfusd.edu/es/node/8992",
+     "read": "checked"
+    },
+    {
      "id": "policy:sfs-three",
      "topic": "amount",
-     "text": "From $25,000 to $114,800, the district gets three quotes.",
+     "text": "From $25,000 to $119,100, services need three tries at a quote, kept on file. Goods still need one.",
      "from": 25000,
      "above": false,
      "quotes": 3,
      "approver": null,
-     "quote": "For purchases of services under $114,800, a school site or department must obtain three (3) quotes",
+     "quote": "Managers must attempt to get three quotes and keep time & date evidence of the quotes on site",
      "cite": null,
-     "url": "https://www.sfusd.edu/ar/node/20729",
+     "url": "https://www.sfusd.edu/es/node/8992",
      "read": "checked"
     },
     {
      "id": "policy:sfs-formal",
      "topic": "amount",
-     "text": "At $114,800 or more, the district takes formal bids. This is the state's 2025 line, which changes each January.",
-     "from": 114800,
+     "text": "At $119,100 or more, the district takes formal bids. This is the state's 2026 line, which changes each January.",
+     "from": 119100,
      "above": false,
      "quotes": null,
      "approver": null,
-     "quote": "equal to or greater than $114,800",
+     "quote": "The bid threshold that requires formal bidding (also known as a competitive solicitation) is in the amount equal to or greater than $119,100 (for calendar year 2026)",
      "cite": null,
-     "url": "https://www.sfusd.edu/ar/node/20729",
+     "url": "https://www.sfusd.edu/es/node/8992",
      "read": "checked"
     }
    ],
@@ -603,18 +677,19 @@
    },
    "documents": [
     {
-     "label": "San Francisco Unified School District, Policy for Contracts",
-     "url": "https://www.sfusd.edu/ar/node/20729",
-     "dated": "September 5, 2025",
-     "saved_as": "research/documents/san-francisco/san-francisco-unified-school-district-policy-for-contracts.html",
+     "label": "San Francisco Unified School District, Procurement Department",
+     "url": "https://www.sfusd.edu/es/node/8992",
+     "dated": "July 30, 2026",
+     "saved_as": "research/documents/san-francisco/san-francisco-unified-school-district-procurement-department.html",
      "read": "checked"
     }
    ],
    "waiting": null,
-   "notes": [],
+   "notes": [
+    "Educational materials don't need bids. Computers come only from the district's two approved vendors."
+   ],
    "missing": [
-    "What a purchase under $25,000 needs. The memo gives two starting points for three quotes.",
-    "The board's approval line, and whether the district can use co-ops."
+    "The board's approval line, and which contracts and co-ops the district accepts."
    ],
    "law": {
     "as": "CA school_district",

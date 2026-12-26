@@ -452,7 +452,7 @@
    },
    "local": {
     "status": "read",
-    "read_on": "2026-12-25",
+    "read_on": "2026-12-26",
     "looked_on": null,
     "found": null
    },
@@ -482,7 +482,7 @@
      "set_by": [
       "local"
      ],
-     "approver": "City council"
+     "approver": null
     },
     {
      "amount": "Over $100,000",
@@ -551,15 +551,15 @@
     {
      "id": "policy:nbr-council",
      "topic": "approve",
-     "text": "The city council approves contracts over $50,000.",
-     "from": 50000,
+     "text": "The city council approves purchases over $100,000. Up to that, the city manager can approve what is in the budget.",
+     "from": 100000,
      "above": true,
      "quotes": null,
      "approver": "City council",
-     "quote": "The City Council shall approve and award bids and contracts that require expenditure greater than $50,000.",
+     "quote": "All items or services over $100,000 require City Council approval.",
      "cite": null,
-     "url": "https://newbraunfels.gov/3993/Purchasing-Policy-and-Procedures",
-     "read": "once"
+     "url": "https://newbraunfels.gov/2696/Questions-and-Answers",
+     "read": "checked"
     },
     {
      "id": "policy:nbr-federal",
@@ -575,7 +575,9 @@
      "read": "once"
     }
    ],
-   "disagreements": [],
+   "disagreements": [
+    "The city's purchasing policy sends purchases over $50,000 for approval. Its charter page says the city council approves those over $100,000."
+   ],
    "coops": [
     {
      "name": "Sourcewell",
@@ -667,11 +669,20 @@
      "dated": "September 2024",
      "saved_as": null,
      "read": "once"
+    },
+    {
+     "label": "New Braunfels Purchasing, Frequently Asked Questions",
+     "url": "https://newbraunfels.gov/2696/Questions-and-Answers",
+     "dated": null,
+     "saved_as": "research/documents/san-antonio/city-of-new-braunfels-purchasing-questions-and-answers.html",
+     "read": "checked"
     }
    ],
    "waiting": null,
    "notes": [
-    "The state's own bidding line rose to $100,000 on September 1, 2025. Ask whether this one has."
+    "The state's own bidding line rose to $100,000 on September 1, 2025. Ask whether this one has.",
+    "The city's September 2024 policy put the council's line at $50,000. The city's page quotes its charter, section 9.17, which says $100,000.",
+    "The page names the city's co-ops: BuyBoard, Choice Partners, Sourcewell, OMNIA Partners, H-GAC, NPP, TX SmartBuy and TCPN."
    ],
    "missing": [],
    "law": {

@@ -373,13 +373,13 @@
    },
    "local": {
     "status": "read",
-    "read_on": "2026-12-25",
+    "read_on": "2026-12-26",
     "looked_on": null,
     "found": null
    },
    "limits": [
     {
-     "amount": "Up to $1,000",
+     "amount": "Under $10,000",
      "from": 0,
      "needs": "One quote",
      "set_by": [
@@ -388,8 +388,8 @@
      "approver": null
     },
     {
-     "amount": "Over $1,000, up to $15,000",
-     "from": 1000,
+     "amount": "From $10,000, under $50,000",
+     "from": 10000,
      "needs": "Three quotes",
      "set_by": [
       "local"
@@ -397,17 +397,17 @@
      "approver": null
     },
     {
-     "amount": "Over $15,000, up to $50,000",
-     "from": 15000,
-     "needs": "Three quotes",
-     "set_by": [
-      "local"
-     ],
-     "approver": null
-    },
-    {
-     "amount": "Over $50,000, up to $200,000",
+     "amount": "From $50,000, under $200,000",
      "from": 50000,
+     "needs": "Quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Exactly $200,000",
+     "from": 200000,
      "needs": "A formal bid",
      "set_by": [
       "local"
@@ -429,67 +429,93 @@
     {
      "id": "policy:nfk-one",
      "topic": "amount",
-     "text": "Up to $1,000, one written or phone quote is enough.",
+     "text": "Under $10,000, one quote is enough. From $5,000 it comes from a certified small, women-owned or minority-owned business.",
      "from": null,
      "above": false,
      "quotes": 1,
      "approver": null,
-     "quote": "purchases may be made upon receipt of one written or telephone quotation",
+     "quote": "$0.00-$9,999: direct quotes from one vendor.",
      "cite": null,
-     "url": "https://dhcd.ko.virginia.gov/sites/default/files/Docx/procurement/norfolks-procurement-policy-and-procedures.pdf",
-     "read": "once"
+     "url": "https://norfolk.gov/4593/Purchasing",
+     "read": "checked"
     },
     {
      "id": "policy:nfk-coop",
      "topic": "contract",
-     "text": "The city can use another public body's contract if that body bought on behalf of others too. This isn't for architects and engineers.",
+     "text": "The city can join or buy from a contract another jurisdiction bid.",
      "from": null,
      "above": false,
      "quotes": null,
      "approver": null,
-     "quote": "specified that the procurement was being conducted on behalf of other public bodies",
+     "quote": "the City may participate in or purchase from an appropriate competitively bid contract issued by another jurisdiction",
      "cite": null,
-     "url": "https://dhcd.ko.virginia.gov/sites/default/files/Docx/procurement/norfolks-procurement-policy-and-procedures.pdf",
-     "read": "once"
+     "url": "https://norfolk.gov/4593/Purchasing",
+     "read": "checked"
+    },
+    {
+     "id": "route:nfk-r-sole",
+     "topic": "special",
+     "text": "Norfolk can award directly when there is only one source.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "a direct award if there is only one source available",
+     "cite": "Purchasing page, Types of Purchases",
+     "url": "https://norfolk.gov/4593/Purchasing",
+     "read": "checked"
+    },
+    {
+     "id": "route:nfk-r-emergency",
+     "topic": "special",
+     "text": "Norfolk can buy with whatever competition is feasible when people or property are in danger.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "goods or services obtained with maximum feasible competition in situations of direct threat to people or property",
+     "cite": "Purchasing page, Types of Purchases",
+     "url": "https://norfolk.gov/4593/Purchasing",
+     "read": "checked"
     },
     {
      "id": "policy:nfk-three",
      "topic": "amount",
-     "text": "Over $1,000 and up to $15,000, Norfolk gets three quotes, which can be spoken.",
-     "from": 1000,
-     "above": true,
+     "text": "From $10,000 to $50,000, Norfolk gets three quotes, one of them from a certified small, women-owned or minority-owned business.",
+     "from": 10000,
+     "above": false,
      "quotes": 3,
      "approver": null,
-     "quote": "three quotes must be obtained and documented",
+     "quote": "$10,000-$49,999: direct quotes from 3 vendors, one of which must be from a SWaM certified vendor",
      "cite": null,
-     "url": "https://dhcd.ko.virginia.gov/sites/default/files/Docx/procurement/norfolks-procurement-policy-and-procedures.pdf",
-     "read": "once"
+     "url": "https://norfolk.gov/4593/Purchasing",
+     "read": "checked"
     },
     {
      "id": "policy:nfk-written",
      "topic": "amount",
-     "text": "Over $15,000 and up to $50,000, Norfolk asks at least three sources for written quotes.",
-     "from": 15000,
-     "above": true,
-     "quotes": 3,
+     "text": "From $50,000 to $200,000, Norfolk sends out a request for quotes, and the lowest wins. The page gives no number.",
+     "from": 50000,
+     "above": false,
+     "quotes": null,
      "approver": null,
-     "quote": "at least three valid sources to submit written quotes",
+     "quote": "Request for Quotes (RFQ) – competitive low bid award, $199,999 and under",
      "cite": null,
-     "url": "https://dhcd.ko.virginia.gov/sites/default/files/Docx/procurement/norfolks-procurement-policy-and-procedures.pdf",
-     "read": "once"
+     "url": "https://norfolk.gov/4593/Purchasing",
+     "read": "checked"
     },
     {
      "id": "policy:nfk-formal",
      "topic": "amount",
-     "text": "Over $50,000, Norfolk takes sealed bids unless its code says otherwise.",
-     "from": 50000,
-     "above": true,
+     "text": "At $200,000 or more, Norfolk takes bids or proposals.",
+     "from": 200000,
+     "above": false,
      "quotes": null,
      "approver": null,
-     "quote": "All contracts of the city shall be awarded by competitive sealed bidding",
+     "quote": "Invitation for Bid (IFB) – competitive low-bid award, $200,000 and greater",
      "cite": null,
-     "url": "https://dhcd.ko.virginia.gov/sites/default/files/Docx/procurement/norfolks-procurement-policy-and-procedures.pdf",
-     "read": "once"
+     "url": "https://norfolk.gov/4593/Purchasing",
+     "read": "checked"
     }
    ],
    "disagreements": [],
@@ -524,16 +550,17 @@
    },
    "documents": [
     {
-     "label": "City of Norfolk Procurement Manual",
-     "url": "https://dhcd.ko.virginia.gov/sites/default/files/Docx/procurement/norfolks-procurement-policy-and-procedures.pdf",
-     "dated": "July 1, 2009",
-     "saved_as": null,
-     "read": "once"
+     "label": "City of Norfolk, Office of the Purchasing Agent",
+     "url": "https://norfolk.gov/4593/Purchasing",
+     "dated": null,
+     "saved_as": "research/documents/virginia-beach-norfolk/city-of-norfolk-norfolk-purchasing-page.html",
+     "read": "checked"
     }
    ],
    "waiting": null,
    "notes": [
-    "This copy is from 2009. The state's lines have risen since, so ask for the current chapter 33.1."
+    "The city's manual from 2009 had lower lines and a condition on co-ops: the other government had to say it was buying on behalf of others too. Ask whether that still holds.",
+    "Only the city manager and a few authorized staff can sign a purchase agreement."
    ],
    "missing": [
     "Whether the city council approves by amount."

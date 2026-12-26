@@ -236,10 +236,21 @@
    },
    "limits": [
     {
-     "amount": "Up to $200,000",
+     "amount": "Up to $10,000",
      "from": 0,
-     "needs": "Not on file: ask purchasing",
-     "set_by": [],
+     "needs": "One quote",
+     "set_by": [
+      "local"
+     ],
+     "approver": "Purchasing director"
+    },
+    {
+     "amount": "Over $10,000, up to $200,000",
+     "from": 10000,
+     "needs": "Four quotes",
+     "set_by": [
+      "local"
+     ],
      "approver": "Purchasing director"
     },
     {
@@ -247,7 +258,8 @@
      "from": 200000,
      "needs": "A formal bid",
      "set_by": [
-      "state"
+      "state",
+      "local"
      ],
      "approver": "Purchasing director"
     }
@@ -277,6 +289,45 @@
      "quote": "specified that the procurement was a cooperative procurement",
      "cite": null,
      "url": "https://henrico.gov/pdfs/countyattorney/Chpt016PublicProcurement.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:hnr-one",
+     "topic": "amount",
+     "text": "Up to $10,000, the department asks for one quote, spoken or written.",
+     "from": null,
+     "above": false,
+     "quotes": 1,
+     "approver": null,
+     "quote": "Departments shall solicit a minimum of one (1) quote/proposal (written or oral).",
+     "cite": null,
+     "url": "https://henrico.us/finance/divisions/purchasing/frequently-asked-questions/",
+     "read": "checked"
+    },
+    {
+     "id": "policy:hnr-four",
+     "topic": "amount",
+     "text": "Over $10,000 and up to $200,000, the county asks for four written quotes, one from a county, small, women-owned or minority-owned business. Over $100,000, the Purchasing Division does it.",
+     "from": 10000,
+     "above": true,
+     "quotes": 4,
+     "approver": null,
+     "quote": "Departments shall solicit a minimum of four (4) written quotes/proposals.",
+     "cite": null,
+     "url": "https://henrico.us/finance/divisions/purchasing/frequently-asked-questions/",
+     "read": "checked"
+    },
+    {
+     "id": "policy:hnr-formal",
+     "topic": "amount",
+     "text": "Over $200,000, the Purchasing Division takes formal bids or proposals. The line for professional services is $80,000.",
+     "from": 200000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "Purchases greater than $200,000 The Purchasing Division completes a formal IFB",
+     "cite": null,
+     "url": "https://henrico.us/finance/divisions/purchasing/frequently-asked-questions/",
      "read": "checked"
     }
    ],
@@ -328,13 +379,20 @@
      "dated": "May 29, 2024",
      "saved_as": "research/documents/richmond/henrico-county-county-code-chapter-16-public-procurement.pdf",
      "read": "checked"
+    },
+    {
+     "label": "Henrico County Purchasing, Frequently Asked Questions",
+     "url": "https://henrico.us/finance/divisions/purchasing/frequently-asked-questions/",
+     "dated": null,
+     "saved_as": "research/documents/richmond/henrico-county-purchasing-faq.html",
+     "read": "checked"
     }
    ],
    "waiting": null,
-   "notes": [],
-   "missing": [
-    "Quote and bid amounts for goods and services. The county's code points to state law, and its procurement manual wasn't found."
+   "notes": [
+    "For professional services, one written proposal is enough up to $10,000, and four firms are asked up to $80,000."
    ],
+   "missing": [],
    "law": {
     "as": "VA county",
     "state": {

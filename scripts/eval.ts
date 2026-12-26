@@ -1,5 +1,7 @@
 // Runs the fixed test set in evals/cases.ts and compares it with the last
-// saved baseline. Run it before changing a prompt, and again after.
+// saved baseline. Live cases are billed to the API key: while changing a prompt,
+// run only the cases it touches (--only), and the full set once before shipping.
+// CLAUDE.md says when to ask the owner first.
 //
 //   npm run eval                  every case (live cases need ANTHROPIC_API_KEY, or
 //                                 AGORA_ANTHROPIC_API_KEY in a Claude Code cloud session)

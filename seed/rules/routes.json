@@ -2617,6 +2617,274 @@
    "asks": "These are the words as enacted in 2009. Later changes to § 14-58-104 weren't read, and the list is longer today."
   },
   {
+   "id": "ar-sch-small",
+   "state": "AR",
+   "gov": null,
+   "entity": "school_district",
+   "use": "rule",
+   "path": "small",
+   "name": "Under $27,300",
+   "covers": "A school district can buy goods and most services on the open market for less than $27,300.",
+   "things": [],
+   "min": null,
+   "max": 27299.99,
+   "only": null,
+   "conditions": [
+    {
+     "text": "The figure is the one from July 1, 2026.",
+     "quote": "Effective July 1, 2026, the threshold is adjusted to $27,300.",
+     "cite": "Department of Education guide, page 30"
+    }
+   ],
+   "limits": [
+    {
+     "text": "Not personal or professional services, which have rules of their own.",
+     "quote": "services other than personal and professional services purchased for or on behalf of the school district",
+     "cite": "Department of Education guide, page 28"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "Open market purchases may be made when purchase price is less than the purchase price threshold as adjusted in A.C.A. § 6-21-304 (a)(1)(B).",
+   "cite": "Ark. Code § 6-21-304(a)(1), as the Department of Education’s guide gives it",
+   "source": {
+    "label": "Arkansas Department of Education, Tier 1 School Finance Resource Guide, 2026–2027",
+    "url": "https://dese.ade.arkansas.gov/Files/Tier_I_Resource_Guide_for_2026-2027_FAS.pdf",
+    "dated": "May 2026"
+   },
+   "how": "official",
+   "asks": "The state adjusts the figure each July."
+  },
+  {
+   "id": "ar-sch-state",
+   "state": "AR",
+   "gov": null,
+   "entity": "school_district",
+   "use": "rule",
+   "path": "state",
+   "name": "State contracts",
+   "covers": "A public school can buy off the statewide contracts.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Public schools may purchase off the statewide contracts.",
+   "cite": "Department of Education guide, page 29",
+   "source": {
+    "label": "Arkansas Department of Education, Tier 1 School Finance Resource Guide, 2026–2027",
+    "url": "https://dese.ade.arkansas.gov/Files/Tier_I_Resource_Guide_for_2026-2027_FAS.pdf",
+    "dated": "May 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "ar-sch-piggyback",
+   "state": "AR",
+   "gov": null,
+   "entity": "school_district",
+   "use": "rule",
+   "path": "piggyback",
+   "name": "Another government’s purchasing agreement",
+   "covers": "A public school can use a purchasing agreement another governmental entity set up, such as a co-op.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "Building work through a co-op is capped at $1,000,000 a year without a waiver.",
+     "quote": "do not exceed a total aggregate amount of one million dollars ($1,000,000) for a public procurement unit in a fiscal year",
+     "cite": "Ark. Code § 19-11-206, as quoted in the guide"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "Public schools may use a purchasing agreement established by another governmental entity",
+   "cite": "Department of Education guide, page 29",
+   "source": {
+    "label": "Arkansas Department of Education, Tier 1 School Finance Resource Guide, 2026–2027",
+    "url": "https://dese.ade.arkansas.gov/Files/Tier_I_Resource_Guide_for_2026-2027_FAS.pdf",
+    "dated": "May 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "ar-sch-exempt",
+   "state": "AR",
+   "gov": null,
+   "entity": "school_district",
+   "use": "rule",
+   "path": "exempt",
+   "name": "Utilities, used school buses and used equipment",
+   "covers": "Utility services, used school buses, and used equipment and machinery can be bought without bids.",
+   "things": [
+    "utilities",
+    "electricity",
+    "used school bus",
+    "used equipment",
+    "used machinery"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Used school buses, used equipment and machinery",
+   "cite": "Ark. Code § 6-21-305, as the Department of Education’s guide gives it",
+   "source": {
+    "label": "Arkansas Department of Education, Tier 1 School Finance Resource Guide, 2026–2027",
+    "url": "https://dese.ade.arkansas.gov/Files/Tier_I_Resource_Guide_for_2026-2027_FAS.pdf",
+    "dated": "May 2026"
+   },
+   "how": "official",
+   "asks": "A bus counts as used two years after its certificate of origin."
+  },
+  {
+   "id": "ar-sch-vehicle",
+   "state": "AR",
+   "gov": null,
+   "entity": "school_district",
+   "use": "rule",
+   "path": "special",
+   "name": "A new vehicle at the state’s fleet price",
+   "covers": "A school district can buy a new vehicle from a dealer when the price is no higher than the state’s fleet price.",
+   "things": [
+    "vehicle",
+    "truck",
+    "van",
+    "car"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "the purchase price does not exceed the fleet price awarded by the Office of State Procurement",
+   "cite": "Ark. Code § 6-21-307, as the Department of Education’s guide gives it",
+   "source": {
+    "label": "Arkansas Department of Education, Tier 1 School Finance Resource Guide, 2026–2027",
+    "url": "https://dese.ade.arkansas.gov/Files/Tier_I_Resource_Guide_for_2026-2027_FAS.pdf",
+    "dated": "May 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "ar-sch-sole",
+   "state": "AR",
+   "gov": null,
+   "entity": "school_district",
+   "use": "rule",
+   "path": "sole_source",
+   "name": "Only one source",
+   "covers": "Something only one source sells can be bought without bids.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "The purchasing official decides it in writing.",
+    "quote": "The purchasing official must determine in writing that it is not practicable to use other than the required or designated commodity or service",
+    "cite": "Department of Education guide, page 28"
+   },
+   "papers": [
+    {
+     "text": "Attach the written reason to the purchase order.",
+     "quote": "a copy of this statement shall be attached to the purchase order",
+     "cite": "Department of Education guide, page 28"
+    }
+   ],
+   "quote": "Commodities are available only from a single source.",
+   "cite": "Ark. Code § 6-21-305, as the Department of Education’s guide gives it",
+   "source": {
+    "label": "Arkansas Department of Education, Tier 1 School Finance Resource Guide, 2026–2027",
+    "url": "https://dese.ade.arkansas.gov/Files/Tier_I_Resource_Guide_for_2026-2027_FAS.pdf",
+    "dated": "May 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "ar-sch-emergency",
+   "state": "AR",
+   "gov": null,
+   "entity": "school_district",
+   "use": "rule",
+   "path": "emergency",
+   "name": "Unforeseen emergencies",
+   "covers": "An unforeseen and unavoidable emergency needs no bids.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Commodities in instances of an unforeseen and unavoidable emergency",
+   "cite": "Ark. Code § 6-21-305, as the Department of Education’s guide gives it",
+   "source": {
+    "label": "Arkansas Department of Education, Tier 1 School Finance Resource Guide, 2026–2027",
+    "url": "https://dese.ade.arkansas.gov/Files/Tier_I_Resource_Guide_for_2026-2027_FAS.pdf",
+    "dated": "May 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "ar-sch-professional",
+   "state": "AR",
+   "gov": null,
+   "entity": "school_district",
+   "use": "rule",
+   "path": "professional",
+   "name": "Architects, engineers, lawyers and advisers",
+   "covers": "Legal, financial, architectural, engineering, construction management and surveying services can’t be bought by competitive bids.",
+   "things": [
+    "attorney",
+    "architect",
+    "engineer",
+    "surveyor",
+    "financial adviser",
+    "construction management"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Choose on qualifications, by the steps in § 19-11-801.",
+     "quote": "shall follow the procedures for professional services stated in A.C.A. § 19-11- 801 et seq.",
+     "cite": "Department of Education guide, page 29"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "competitive bidding shall not be used for the procurement of legal, financial advisory, architectural, engineering, construction management, and land surveying professional consultant services",
+   "cite": "Ark. Code § 19-11-801, as the Department of Education’s guide gives it",
+   "source": {
+    "label": "Arkansas Department of Education, Tier 1 School Finance Resource Guide, 2026–2027",
+    "url": "https://dese.ade.arkansas.gov/Files/Tier_I_Resource_Guide_for_2026-2027_FAS.pdf",
+    "dated": "May 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
    "id": "mc-small-1",
    "state": "AZ",
    "gov": "Maricopa County",
@@ -20138,6 +20406,349 @@
     "label": "Florida Statutes 1010.04, as published by the Florida Senate",
     "url": "https://www.flsenate.gov/Laws/Statutes/2026/1010.04",
     "dated": "2026 statutes, read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "fl-sch-small",
+   "state": "FL",
+   "gov": null,
+   "entity": "school_district",
+   "use": "rule",
+   "path": "small",
+   "name": "Up to $50,000",
+   "covers": "A school district can buy goods and services for $50,000 or less without asking three or more sources for bids or proposals.",
+   "things": [],
+   "min": null,
+   "max": 50000,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "Splitting a purchase to stay under is not allowed.",
+     "quote": "Districts may not divide the procurement of commodities or contractual services so as to avoid this monetary threshold requirement.",
+     "cite": "Fla. Admin. Code 6A-1.012(7)"
+    },
+    {
+     "text": "The school board sets its own steps below that, and can set a lower limit.",
+     "quote": "District school boards, by rule, shall set this amount or a lesser amount",
+     "cite": "Fla. Admin. Code 6A-1.012(7)"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "competitive solicitations shall be requested from three (3) or more sources for any authorized commodities or contractual services exceeding $50,000",
+   "cite": "Fla. Admin. Code 6A-1.012(7)",
+   "source": {
+    "label": "Florida Administrative Code 6A-1.012, Purchasing Policies, as published by the Department of State",
+    "url": "https://flrules.org/gateway/RuleNo.asp?id=6A-1.012",
+    "dated": "Effective February 25, 2009; the version in force on December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "fl-sch-piggyback",
+   "state": "FL",
+   "gov": null,
+   "entity": "school_district",
+   "use": "rule",
+   "path": "piggyback",
+   "name": "Another government’s contract",
+   "covers": "A school board can buy at or below the price on a contract awarded by a city, county, another school board, a college, a federal agency or any state’s public agencies.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "The supplier agrees to the same terms, conditions and prices.",
+     "quote": "will permit purchases by a district school board at the same terms, conditions, and prices (or below such prices) awarded in such contract",
+     "cite": "Fla. Admin. Code 6A-1.012(6)"
+    },
+    {
+     "text": "It is to the district’s economic advantage.",
+     "quote": "such purchases are to the economic advantage of the district school board",
+     "cite": "Fla. Admin. Code 6A-1.012(6)"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "district school boards may make purchases at or below the specified prices from contracts awarded by other city or county governmental agencies, other district school boards, community colleges, federal agencies, the public or governmental agencies of any state",
+   "cite": "Fla. Admin. Code 6A-1.012(6)",
+   "source": {
+    "label": "Florida Administrative Code 6A-1.012, Purchasing Policies, as published by the Department of State",
+    "url": "https://flrules.org/gateway/RuleNo.asp?id=6A-1.012",
+    "dated": "Effective February 25, 2009; the version in force on December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "fl-sch-professional",
+   "state": "FL",
+   "gov": null,
+   "entity": "school_district",
+   "use": "rule",
+   "path": "exempt",
+   "name": "Professional and health services",
+   "covers": "Legal, health, artistic and some auditing services, lectures and academic reviews need no competitive solicitation.",
+   "things": [
+    "legal services",
+    "attorney",
+    "health services",
+    "nurse",
+    "auditor",
+    "court reporting",
+    "mediator",
+    "artistic services"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "The purchase by district school boards of professional services which shall include, without limitation, artistic services; academic program reviews; lectures by individuals",
+   "cite": "Fla. Admin. Code 6A-1.012(11)(a)",
+   "source": {
+    "label": "Florida Administrative Code 6A-1.012, Purchasing Policies, as published by the Department of State",
+    "url": "https://flrules.org/gateway/RuleNo.asp?id=6A-1.012",
+    "dated": "Effective February 25, 2009; the version in force on December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "fl-sch-copyright",
+   "state": "FL",
+   "gov": null,
+   "entity": "school_district",
+   "use": "rule",
+   "path": "exempt",
+   "name": "Textbooks, software and educational services",
+   "covers": "Educational services and copyrighted materials, such as textbooks, tests and computer software, need no competitive solicitation when they come from the publisher or the owner of the copyright.",
+   "things": [
+    "textbooks",
+    "software",
+    "educational services",
+    "instructional materials",
+    "library books",
+    "educational tests"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Bought from the publisher, the copyright owner, its only agent in the state, a government agency or a recognized school.",
+     "quote": "where such materials are purchased directly from the producer or publisher, the owner of the copyright, an exclusive agent within the state",
+     "cite": "Fla. Admin. Code 6A-1.012(11)(b)"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "The purchase by district school boards of educational services and any type of copyrighted materials including, without limitation, educational tests, textbooks, printed instructional materials, computer software",
+   "cite": "Fla. Admin. Code 6A-1.012(11)(b)",
+   "source": {
+    "label": "Florida Administrative Code 6A-1.012, Purchasing Policies, as published by the Department of State",
+    "url": "https://flrules.org/gateway/RuleNo.asp?id=6A-1.012",
+    "dated": "Effective February 25, 2009; the version in force on December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "fl-sch-it",
+   "state": "FL",
+   "gov": null,
+   "entity": "school_district",
+   "use": "rule",
+   "path": "special",
+   "name": "Information technology by negotiation",
+   "covers": "A school board can buy information technology by negotiating directly with a supplier instead of taking bids.",
+   "things": [
+    "information technology",
+    "computers",
+    "laptops",
+    "software",
+    "computer equipment"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "may make any acquisition through the competitive solicitation process as described herein or by direct negotiation and contract with a vendor or supplier",
+   "cite": "Fla. Admin. Code 6A-1.012(14)",
+   "source": {
+    "label": "Florida Administrative Code 6A-1.012, Purchasing Policies, as published by the Department of State",
+    "url": "https://flrules.org/gateway/RuleNo.asp?id=6A-1.012",
+    "dated": "Effective February 25, 2009; the version in force on December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "fl-sch-insurance",
+   "state": "FL",
+   "gov": null,
+   "entity": "school_district",
+   "use": "rule",
+   "path": "exempt",
+   "name": "Insurance",
+   "covers": "A school board can buy insurance and risk management by negotiating directly.",
+   "things": [
+    "insurance",
+    "risk management"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "when purchasing insurance, entering risk management programs, or contracting with third party administrators, may make any such acquisitions through the competitive solicitation process as described herein or by direct negotiations and contract",
+   "cite": "Fla. Admin. Code 6A-1.012(15)",
+   "source": {
+    "label": "Florida Administrative Code 6A-1.012, Purchasing Policies, as published by the Department of State",
+    "url": "https://flrules.org/gateway/RuleNo.asp?id=6A-1.012",
+    "dated": "Effective February 25, 2009; the version in force on December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "fl-sch-sole",
+   "state": "FL",
+   "gov": null,
+   "entity": "school_district",
+   "use": "rule",
+   "path": "sole_source",
+   "name": "Only one source",
+   "covers": "A school board can buy from the only supplier, after asking the public whether anyone else can supply it.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Post a description of what is needed for at least 7 business days.",
+     "quote": "publicly post a description of the commodities or contractual services sought for a period of at least 7 business days",
+     "cite": "Fla. Admin. Code 6A-1.012(12)(d)"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Commodities or contractual services available only from a single source may be exempted from the competitive solicitation requirements.",
+   "cite": "Fla. Admin. Code 6A-1.012(12)(d)",
+   "source": {
+    "label": "Florida Administrative Code 6A-1.012, Purchasing Policies, as published by the Department of State",
+    "url": "https://flrules.org/gateway/RuleNo.asp?id=6A-1.012",
+    "dated": "Effective February 25, 2009; the version in force on December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "fl-sch-emergency",
+   "state": "FL",
+   "gov": null,
+   "entity": "school_district",
+   "use": "rule",
+   "path": "emergency",
+   "name": "Emergency purchases",
+   "covers": "A school board can skip bids when an immediate danger or a substantial loss calls for it.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Get prices from at least two suppliers, unless that would increase the danger.",
+     "quote": "such an emergency purchase shall be made by obtaining pricing information from at least two prospective vendors",
+     "cite": "Fla. Admin. Code 6A-1.012(12)(e)"
+    }
+   ],
+   "limits": [],
+   "approver": {
+    "text": "The superintendent puts the danger in writing.",
+    "quote": "when the superintendent determines in writing that an immediate danger to the public health, safety, or welfare or other substantial loss to the school district requires emergency action",
+    "cite": "Fla. Admin. Code 6A-1.012(12)(e)"
+   },
+   "papers": [],
+   "quote": "District school boards may dispense with requirements for competitive solicitations for the emergency purchase of commodities or contractual services",
+   "cite": "Fla. Admin. Code 6A-1.012(12)(e)",
+   "source": {
+    "label": "Florida Administrative Code 6A-1.012, Purchasing Policies, as published by the Department of State",
+    "url": "https://flrules.org/gateway/RuleNo.asp?id=6A-1.012",
+    "dated": "Effective February 25, 2009; the version in force on December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "fl-sch-utilities",
+   "state": "FL",
+   "gov": null,
+   "entity": "school_district",
+   "use": "rule",
+   "path": "exempt",
+   "name": "Regulated utilities",
+   "covers": "Regulated utilities and franchised services need no competitive solicitation.",
+   "things": [
+    "utilities",
+    "electricity",
+    "water service"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "A contract for regulated utilities or government franchised services may be awarded without competitive solicitations.",
+   "cite": "Fla. Admin. Code 6A-1.012(12)(g)",
+   "source": {
+    "label": "Florida Administrative Code 6A-1.012, Purchasing Policies, as published by the Department of State",
+    "url": "https://flrules.org/gateway/RuleNo.asp?id=6A-1.012",
+    "dated": "Effective February 25, 2009; the version in force on December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "fl-sch-nobids",
+   "state": "FL",
+   "gov": null,
+   "entity": "school_district",
+   "use": "rule",
+   "path": "special",
+   "name": "No acceptable offers came in",
+   "covers": "After asking for bids and getting none that are acceptable, a school board can negotiate with suppliers.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "The district school board has made a finding that no valid or acceptable firm proposal has been received within the prescribed time.",
+   "cite": "Fla. Admin. Code 6A-1.012(12)(a)",
+   "source": {
+    "label": "Florida Administrative Code 6A-1.012, Purchasing Policies, as published by the Department of State",
+    "url": "https://flrules.org/gateway/RuleNo.asp?id=6A-1.012",
+    "dated": "Effective February 25, 2009; the version in force on December 26, 2026"
    },
    "how": "official",
    "asks": null
@@ -41716,8 +42327,8 @@
    "entity": "school_district",
    "use": "rule",
    "path": "small",
-   "name": "Building work up to $100,000, adjusted",
-   "covers": "A school district has to advertise for bids on construction, remodeling, repair or site work only when the whole project costs more than $100,000, a figure the state adjusts every five years.",
+   "name": "Building work up to $136,000",
+   "covers": "A school district has to advertise for bids on construction, remodeling or repair only when the project costs more than $136,000. The state sets that figure every five years.",
    "things": [
     "construction",
     "building repair",
@@ -41726,27 +42337,27 @@
     "site improvements"
    ],
    "min": null,
-   "max": 100000,
+   "max": 136000,
    "only": null,
    "conditions": [
     {
-     "text": "The state board of education adjusts the figure every fifth year.",
-     "quote": "The State Board of Education shall adjust the dollar amount in this subsection every fifth year.",
+     "text": "The law’s base is $100,000, and the state board adjusts it every fifth year.",
+     "quote": "directs the State Board of Education to adjust the dollar amount every fifth year",
      "cite": "Neb. Rev. Stat. 73-106(2)"
     }
    ],
    "limits": [],
    "approver": null,
    "papers": [],
-   "quote": "in which the contemplated expenditure for the complete project does not exceed one hundred thousand dollars",
-   "cite": "Neb. Rev. Stat. 73-106(2)",
+   "quote": "involve costs in excess of one hundred and thirty-six thousand dollars",
+   "cite": "Neb. Rev. Stat. 73-106, as set by the Department of Education",
    "source": {
-    "label": "Nebraska Revised Statutes 73-106, as published by the legislature",
-    "url": "https://nebraskalegislature.gov/laws/statutes.php?statute=73-106",
-    "dated": "Read December 26, 2026"
+    "label": "Nebraska Department of Education, School District Advertising for Construction, Remodeling or Repair, September 25, 2025",
+    "url": "https://www.education.ne.gov/wp-content/uploads/2025/09/SchDistBidReqDoc_9-25-2025.pdf",
+    "dated": "September 25, 2025"
    },
    "how": "official",
-   "asks": "The last adjustment took effect July 1, 2025. The Department of Education publishes the current figure."
+   "asks": null
   },
   {
    "id": "nhk-small",
@@ -52928,6 +53539,124 @@
    },
    "how": "official",
    "asks": null
+  },
+  {
+   "id": "pa-sch-small-1",
+   "state": "PA",
+   "gov": null,
+   "entity": "school_district",
+   "use": "rule",
+   "path": "small",
+   "name": "Goods under the quote amount",
+   "covers": "A school district can buy supplies and equipment for less than $13,200 with no bids and no quotes.",
+   "things": [],
+   "min": null,
+   "max": 13199.99,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "The other two prior PABs, which are this year's bases for a variety of bid types, were $13,240.42 and $33,101.07",
+   "cite": "56 Pa.B. 7974, for 24 P.S. §§ 7-751 and 8-807.1",
+   "source": {
+    "label": "Pennsylvania Bulletin, 56 Pa.B. 7974, bid amounts for 2027",
+    "url": "https://www.pacodeandbulletin.gov/secure/pabulletin/data/vol56/56-50/1830.html",
+    "dated": "December 12, 2026"
+   },
+   "how": "official",
+   "asks": "The amount changes every January. The sections of the Public School Code themselves weren’t read, only the state’s notice of the amounts."
+  },
+  {
+   "id": "pa-sch-small-2",
+   "state": "PA",
+   "gov": null,
+   "entity": "school_district",
+   "use": "rule",
+   "path": "small",
+   "name": "Goods on three quotes",
+   "covers": "A school district can buy supplies and equipment from $13,200 to just under $24,500 on written or telephone quotes.",
+   "things": [],
+   "min": 13200,
+   "max": 24499.99,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "A common value for the base amount in 2026 for a public bid is $24,494.80",
+   "cite": "56 Pa.B. 7974, for 24 P.S. §§ 7-751 and 8-807.1",
+   "source": {
+    "label": "Pennsylvania Bulletin, 56 Pa.B. 7974, bid amounts for 2027",
+    "url": "https://www.pacodeandbulletin.gov/secure/pabulletin/data/vol56/56-50/1830.html",
+    "dated": "December 12, 2026"
+   },
+   "how": "official",
+   "asks": "The amount changes every January. The sections of the Public School Code themselves weren’t read, only the state’s notice of the amounts."
+  },
+  {
+   "id": "pa-sch-works-1",
+   "state": "PA",
+   "gov": null,
+   "entity": "school_district",
+   "use": "rule",
+   "path": "small",
+   "name": "School building work under the quote amount",
+   "covers": "A school district can buy school building work or repairs for less than $13,200 with no bids and no quotes.",
+   "things": [
+    "construction",
+    "building repair",
+    "renovation",
+    "remodeling"
+   ],
+   "min": null,
+   "max": 13199.99,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "The other two prior PABs, which are this year's bases for a variety of bid types, were $13,240.42 and $33,101.07",
+   "cite": "56 Pa.B. 7974, for 24 P.S. §§ 7-751 and 8-807.1",
+   "source": {
+    "label": "Pennsylvania Bulletin, 56 Pa.B. 7974, bid amounts for 2027",
+    "url": "https://www.pacodeandbulletin.gov/secure/pabulletin/data/vol56/56-50/1830.html",
+    "dated": "December 12, 2026"
+   },
+   "how": "official",
+   "asks": "The amount changes every January. The sections of the Public School Code themselves weren’t read, only the state’s notice of the amounts."
+  },
+  {
+   "id": "pa-sch-works-2",
+   "state": "PA",
+   "gov": null,
+   "entity": "school_district",
+   "use": "rule",
+   "path": "small",
+   "name": "School building work on three quotes",
+   "covers": "A school district can buy school building work or repairs from $13,200 to just under $24,500 on written or telephone quotes.",
+   "things": [
+    "construction",
+    "building repair",
+    "renovation",
+    "remodeling"
+   ],
+   "min": 13200,
+   "max": 24499.99,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "A common value for the base amount in 2026 for a public bid is $24,494.80",
+   "cite": "56 Pa.B. 7974, for 24 P.S. §§ 7-751 and 8-807.1",
+   "source": {
+    "label": "Pennsylvania Bulletin, 56 Pa.B. 7974, bid amounts for 2027",
+    "url": "https://www.pacodeandbulletin.gov/secure/pabulletin/data/vol56/56-50/1830.html",
+    "dated": "December 12, 2026"
+   },
+   "how": "official",
+   "asks": "The amount changes every January. The sections of the Public School Code themselves weren’t read, only the state’s notice of the amounts."
   },
   {
    "id": "ri-small",
@@ -68001,6 +68730,288 @@
    "asks": "The section does not say in words that no bids are needed. A county over $15,000 should ask counsel."
   },
   {
+   "id": "wv-sch-small-1",
+   "state": "WV",
+   "gov": null,
+   "entity": "school_district",
+   "use": "rule",
+   "path": "small",
+   "name": "Under $5,000",
+   "covers": "A county school board can buy goods or services for less than $5,000 without competitive bids.",
+   "things": [],
+   "min": null,
+   "max": 4999.99,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [
+    {
+     "text": "An approved purchase order comes first.",
+     "quote": "An approved purchase order is required before the merchandise or service is ordered.",
+     "cite": "W. Va. Policy 8200, § 7.11.1"
+    }
+   ],
+   "quote": "Competitive bids are encouraged but not required.",
+   "cite": "W. Va. Policy 8200, § 7.11.1",
+   "source": {
+    "label": "West Virginia Board of Education Policy 8200, Purchasing Policies and Procedures Manual",
+    "url": "https://wvde.us/sites/default/files/2017/10/Policy8200_with_Cover.pdf",
+    "dated": "Effective August 13, 2012"
+   },
+   "how": "official",
+   "asks": "The state has been planning to change the $5,000 step to $10,000. Agora found no adopted version, so check the policy in force."
+  },
+  {
+   "id": "wv-sch-small-2",
+   "state": "WV",
+   "gov": null,
+   "entity": "school_district",
+   "use": "rule",
+   "path": "small",
+   "name": "Three quotes by phone, $5,000 to $10,000",
+   "covers": "A county school board can buy goods or services from $5,000 to just under $10,000 on three verbal quotes.",
+   "things": [],
+   "min": 5000,
+   "max": 9999.99,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "A minimum of three (3) verbal quotes must be obtained, whenever practical.",
+   "cite": "W. Va. Policy 8200, § 7.11.2",
+   "source": {
+    "label": "West Virginia Board of Education Policy 8200, Purchasing Policies and Procedures Manual",
+    "url": "https://wvde.us/sites/default/files/2017/10/Policy8200_with_Cover.pdf",
+    "dated": "Effective August 13, 2012"
+   },
+   "how": "official",
+   "asks": "The state has been planning to change the $5,000 step to $10,000. Agora found no adopted version, so check the policy in force."
+  },
+  {
+   "id": "wv-sch-small-3",
+   "state": "WV",
+   "gov": null,
+   "entity": "school_district",
+   "use": "rule",
+   "path": "small",
+   "name": "Three written bids, $10,000 to $25,000",
+   "covers": "A county school board can buy goods or services from $10,000 to just under $25,000 on three written bids.",
+   "things": [],
+   "min": 10000,
+   "max": 24999.99,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "A minimum of three (3) written bids must be obtained, whenever practical.",
+   "cite": "W. Va. Policy 8200, § 7.11.3",
+   "source": {
+    "label": "West Virginia Board of Education Policy 8200, Purchasing Policies and Procedures Manual",
+    "url": "https://wvde.us/sites/default/files/2017/10/Policy8200_with_Cover.pdf",
+    "dated": "Effective August 13, 2012"
+   },
+   "how": "official",
+   "asks": "The state has been planning to change the $5,000 step to $10,000. Agora found no adopted version, so check the policy in force."
+  },
+  {
+   "id": "wv-sch-small-4",
+   "state": "WV",
+   "gov": null,
+   "entity": "school_district",
+   "use": "rule",
+   "path": "small",
+   "name": "Advertised bids, not sealed, $25,000 to $50,000",
+   "covers": "From $25,000 to just under $50,000 a county school board asks at least three known suppliers and advertises. From $50,000 the bids must be sealed.",
+   "things": [],
+   "min": 25000,
+   "max": 49999.99,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Competitive bids are required and bids shall be solicited from at least three known suppliers whenever practical",
+   "cite": "W. Va. Policy 8200, § 7.11.4",
+   "source": {
+    "label": "West Virginia Board of Education Policy 8200, Purchasing Policies and Procedures Manual",
+    "url": "https://wvde.us/sites/default/files/2017/10/Policy8200_with_Cover.pdf",
+    "dated": "Effective August 13, 2012"
+   },
+   "how": "official",
+   "asks": "The state has been planning to change the $5,000 step to $10,000. Agora found no adopted version, so check the policy in force."
+  },
+  {
+   "id": "wv-sch-state",
+   "state": "WV",
+   "gov": null,
+   "entity": "school_district",
+   "use": "rule",
+   "path": "state",
+   "name": "Statewide contracts",
+   "covers": "A county school board can buy from a statewide contract that lets local governments use it.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "The contract has to say local governments can use it.",
+     "quote": "“piggybacking” by local governmental entities is permitted in the contract",
+     "cite": "W. Va. Policy 8200, § 8.1.4"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "The item is available from a statewide contract and “piggybacking” by local governmental entities is permitted in the contract",
+   "cite": "W. Va. Policy 8200, § 8.1.4",
+   "source": {
+    "label": "West Virginia Board of Education Policy 8200, Purchasing Policies and Procedures Manual",
+    "url": "https://wvde.us/sites/default/files/2017/10/Policy8200_with_Cover.pdf",
+    "dated": "Effective August 13, 2012"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "wv-sch-federal",
+   "state": "WV",
+   "gov": null,
+   "entity": "school_district",
+   "use": "rule",
+   "path": "federal",
+   "name": "GSA schedules",
+   "covers": "A county school board can buy off a GSA schedule when the supplier will sell to it at the same price or less.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "The supplier agrees to the schedule’s price or a lower one.",
+     "quote": "the supplier is willing to sell to an LEA in the state at the same or lower price",
+     "cite": "W. Va. Policy 8200, § 8.1.5"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "The item is available from a General Services Administration (GSA) schedule",
+   "cite": "W. Va. Policy 8200, § 8.1.5",
+   "source": {
+    "label": "West Virginia Board of Education Policy 8200, Purchasing Policies and Procedures Manual",
+    "url": "https://wvde.us/sites/default/files/2017/10/Policy8200_with_Cover.pdf",
+    "dated": "Effective August 13, 2012"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "wv-sch-coop",
+   "state": "WV",
+   "gov": null,
+   "entity": "school_district",
+   "use": "rule",
+   "path": "coop",
+   "name": "Purchasing co-ops",
+   "covers": "A county school board can buy through a government purchasing co-op that already took bids.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "The co-op’s bidding has to meet this policy’s own requirements.",
+     "quote": "already obtained competitive bids that meet the requirements of this policy",
+     "cite": "W. Va. Policy 8200, § 8.1.8"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "The item is available from a legitimate government purchasing cooperative that has already obtained competitive bids that meet the requirements of this policy",
+   "cite": "W. Va. Policy 8200, § 8.1.8",
+   "source": {
+    "label": "West Virginia Board of Education Policy 8200, Purchasing Policies and Procedures Manual",
+    "url": "https://wvde.us/sites/default/files/2017/10/Policy8200_with_Cover.pdf",
+    "dated": "Effective August 13, 2012"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "wv-sch-sole",
+   "state": "WV",
+   "gov": null,
+   "entity": "school_district",
+   "use": "rule",
+   "path": "sole_source",
+   "name": "Unique items and only one source",
+   "covers": "Something unique, or sold by only one source, can be bought directly.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [
+    {
+     "text": "Keep the reason on file.",
+     "quote": "Documentation of the justification for using these alternative competitive procurement procedures must be maintained.",
+     "cite": "W. Va. Policy 8200, § 8.2"
+    }
+   ],
+   "quote": "The item is unique, or is not available from any other source (sole source).",
+   "cite": "W. Va. Policy 8200, § 8.1.2",
+   "source": {
+    "label": "West Virginia Board of Education Policy 8200, Purchasing Policies and Procedures Manual",
+    "url": "https://wvde.us/sites/default/files/2017/10/Policy8200_with_Cover.pdf",
+    "dated": "Effective August 13, 2012"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "wv-sch-exempt",
+   "state": "WV",
+   "gov": null,
+   "entity": "school_district",
+   "use": "rule",
+   "path": "exempt",
+   "name": "Named services, software maintenance and publications",
+   "covers": "Attorneys, accountants, medical fees for students, software maintenance, postage, and textbooks bought from the publisher need no competitive bids.",
+   "things": [
+    "attorney",
+    "accounting services",
+    "software maintenance",
+    "postage",
+    "subscriptions",
+    "advertising",
+    "artwork",
+    "facilities rental"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "The following items or services may be purchased by LEAs without advertisement or obtaining competitive bids.",
+   "cite": "W. Va. Policy 8200, § 9.1",
+   "source": {
+    "label": "West Virginia Board of Education Policy 8200, Purchasing Policies and Procedures Manual",
+    "url": "https://wvde.us/sites/default/files/2017/10/Policy8200_with_Cover.pdf",
+    "dated": "Effective August 13, 2012"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
    "id": "wyc-small",
    "state": "WY",
    "gov": null,
@@ -68816,7 +69827,7 @@
   {
    "state": "AR",
    "gov": null,
-   "text": "Arkansas school purchasing law, Ark. Code 6-21-301 to 6-21-307, and the Department of Education’s yearly bid limit: not read. The education department’s site blocks this session."
+   "text": "Arkansas’s school purchasing law itself, Ark. Code 6-21-301 to 6-21-307: read through the Department of Education’s 2026–2027 guide, not in the code’s own words."
   },
   {
    "state": "AZ",
@@ -69211,7 +70222,7 @@
   {
    "state": "FL",
    "gov": null,
-   "text": "Florida’s school purchasing rule, Rule 6A-1.012, F.A.C. (quote and bid limits, piggybacking and exemptions): not read. The state’s rules site blocks this session. Statute 1010.04 tells school boards to follow it."
+   "text": "Florida’s school building work: the day-labor and construction limits in s. 1013.45 rise each year, and the current figure wasn’t read."
   },
   {
    "state": "GA",
@@ -70006,11 +71017,6 @@
   {
    "state": "NE",
    "gov": null,
-   "text": "Nebraska’s adjusted school building limit was not read at the source, because the Department of Education’s site blocks this session. Agora’s research gives $136,000 from July 1, 2025."
-  },
-  {
-   "state": "NE",
-   "gov": null,
    "text": "Nebraska: no state bid limit for a school district’s ordinary goods and services found in the sections read. The board’s own policy decides."
   },
   {
@@ -70336,7 +71342,7 @@
   {
    "state": "PA",
    "gov": null,
-   "text": "Pennsylvania Public School Code, sections 751 and 807.1 (24 P.S. 7-751 and 8-807.1), and the yearly limits: not read. The legislature’s and the Bulletin’s sites block this session."
+   "text": "Pennsylvania Public School Code, sections 751 and 807.1 (24 P.S. 7-751 and 8-807.1): their dollar amounts are read from the state’s yearly notice, but not their own words, conditions or exemptions. The legislature’s site couldn’t be opened."
   },
   {
    "state": "RI",
@@ -70736,7 +71742,7 @@
   {
    "state": "WI",
    "gov": null,
-   "text": "Wisconsin: no statute setting bid limits for school districts was found, and chapter 120 couldn’t be opened to confirm there is none. Wis. Stat. 66.0901 covers how bids work when they are taken."
+   "text": "Wisconsin: the Department of Public Instruction’s 2015 list of what state law requires of school districts names no general bid limit for purchases. It lists a bidding policy for Milwaukee only (Wis. Stat. 119.16(4)) and sealed bids for employee health benefits (120.12(24)). Chapter 120 itself couldn’t be opened to confirm it."
   },
   {
    "state": "WV",
@@ -70776,7 +71782,7 @@
   {
    "state": "WV",
    "gov": null,
-   "text": "West Virginia Board of Education Policy 8200 (126 CSR 202), the purchasing rules for county school boards: not read. The state’s rules and education sites block this session."
+   "text": "West Virginia Policy 8200: read in the 2012 edition the Department of Education still posts. A 2025 presentation describes a planned change to a $10,000 bid limit, and no adopted text was found."
   },
   {
    "state": "WY",

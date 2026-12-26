@@ -12,6 +12,7 @@ import { rulesReaching } from "../lib/rulebook";
 import { allStateRules } from "../lib/state-rules";
 import { legalRoutesOf, legalStates, programsOf } from "../lib/shared-routes";
 import type { EntityType } from "../lib/types";
+import west from "../seed/rules/handoff/colorado-arizona.json";
 import handoff from "../seed/rules/handoff/texas.json";
 import type { Case, Check } from "./cases";
 import real from "./fixtures/texas-purchases.json";
@@ -31,17 +32,9 @@ const line = (b: Bought, id: string) => b.map.lines.some((l) => l.id === `also-$
 const BID = /^Run a formal bid/;
 
 /** Where Agora and the method the purchases came with give different answers, and why. A new one is a finding, not a fix. */
-const LAW = "The method hadn't read the authority's own law. Agora now has (Transportation Code chapters 452 and 460), so it says what is left to do.";
 const DIFFER: Record<string, string> = {
-  P34: LAW,
-  P35: LAW,
-  P36: LAW,
-  P44: "The method hadn't read the authority's law or the federal transit circular. The circular lets a transit grant buy buses from another state's contract, with the federal terms added to the order.",
-  P45: LAW,
-  P46: LAW,
+  P44: "The method asks whether the contract itself passes the federal test. The federal transit circular lets a grant buy buses from another state's contract with the federal terms added to the order, so Agora names that as a step.",
   P61: "The method can't tell without knowing whether inspectors count as a professional service. At $72,000 no state bid is required either way, so Agora says what is left to do.",
-  P63: LAW,
-  P64: LAW,
 };
 
 export const COMBINE_CASES: Case[] = [
@@ -218,16 +211,51 @@ export const COMBINE_CASES: Case[] = [
     ],
   },
   {
-    id: "combine.guard.handoff",
+    id: "combine.guard.handoff-two",
     task: "rules_read",
-    title: "All 35 handoff rules are on file under a record, and every shared contract has its legal route",
+    title: "The second handoff's invented purchases: who must approve a co-op purchase, whose limit applies, and what silence means",
     canned: {},
     run: async () => {
-      const ids = new Set([...allRoutes().map((r) => r.id), ...EXTRA_RULES.map((r) => r.id), ...STATE_LAW.TX.map((l) => `law:${l.id}`), "home:TX"]);
+      const az = (entity: EntityType, amount: number, on = DAY) => buy(who("", entity), "office chairs", amount, { who: { state: "AZ", name: `an Arizona ${entity === "county" ? "county" : "school district"}`, entity, population: null }, on });
+      const co = (name: string) => buy(CITY, "office chairs", 40000, { who: { state: "CO", name, entity: "municipality", population: null }, ...through("sourcewell") });
+      const special = (name: string, amount: number, x: Partial<Purchase> = {}) => buy(who(name, "special_district"), "office chairs", amount, x);
+      return {
+        fw: buy(who("City of Fort Worth", "municipality"), "office chairs", 60000, through("buyboard")), fwSmall: buy(who("City of Fort Worth", "municipality"), "office chairs", 2000, through("buyboard")),
+        court: buy(who("Tarrant County", "county"), "office chairs", 75000, through("buyboard")), agent: buy(who("Tarrant County", "county"), "office chairs", 49000, through("buyboard")),
+        dart: special("Dallas Area Rapid Transit", 75000), dcta: special("Denton County Transportation Authority", 75000),
+        school26: az("school_district", 12000, "2026-05-15"), school27: az("school_district", 12000), school15: az("school_district", 15000), county: az("county", 40000),
+        silent: co("a Colorado city"), says: co("City of Lakewood"),
+        council: special("Central Texas Council of Governments", 100000), councilOver: special("Central Texas Council of Governments", 100000.01), councilOld: special("Central Texas Council of Governments", 60000, { on: "2025-08-01" }), nctcog: special("North Central Texas Council of Governments", 60000),
+        airport: special("Dallas Fort Worth International Airport", 100000.01), hospital: special("Tarrant County Hospital District", 500000), other: special("Harris County Hospital District", 500000),
+        vizient: special("Tarrant County Hospital District", 500000, { by: { programs: ["local-contract"], facts: { legal: ["H"], public_bid: false } } }), hospitalShared: special("Tarrant County Hospital District", 500000, through("buyboard")),
+      } as B;
+    },
+    expect: [
+      is<B>("Fort Worth's waiver comes before a co-op purchase over $3,000, and not at $2,000", (v) => has(v.fw, /City Manager's Office waiver before ordering/) && !has(v.fwSmall, /waiver/)),
+      is<B>("Tarrant County's court votes on a co-op purchase over $50,000, and not under", (v) => has(v.court, /Commissioners Court votes/) && has(v.agent, /Purchasing agent approves/)),
+      is<B>("a regional transit authority keeps its $50,000 bid line, whatever the city limit is", (v) => has(v.dart, BID)),
+      is<B>("an Arizona school's $12,000 purchase needs three quotes before July 1, 2026 and none after, and $15,000 still does", (v) => has(v.school26, /^Get three quotes/) && !has(v.school27, /^Get three/) && has(v.school15, /^Get three quotes/)),
+      is<B>("an Arizona county at $40,000 needs a bid unless its board adopted the higher figure", (v) => has(v.county, BID)),
+      is<B>("a Colorado city whose rules nobody has read can't be told yet, and one whose rules allow co-ops can", (v) => v.silent.answer.word === "Can't tell yet" && /own purchasing rules allow/.test(v.silent.answer.why) && v.says.answer.word === "Yes, if"),
+      is<B>("a regional council buys by the city limit, $50,000 before September 2025", (v) => !has(v.council, BID) && has(v.councilOver, BID) && has(v.councilOld, BID)),
+      is<B>("DCTA and NCTCOG keep a $50,000 line of their own below the state's, and both lines are shown", (v) => [v.dcta, v.nctcog].every((b) => has(b, BID) && b.map.lines.some((l) => l.layer === "state" && l.label === "Competitive bids" && l.status === "met"))),
+      is<B>("the airport bids over $100,000", (v) => has(v.airport, BID)),
+      is<B>("Tarrant County's hospital district sets its own rules, and another county's is still unread", (v) => v.hospital.answer.word === "Yes, if" && !has(v.hospital, BID) && v.other.answer.word === "Can't tell yet"),
+      is<B>("the court's approval stands before the hospital's shared contract, and a private buying group is an open question", (v) => has(v.hospitalShared, /county's approval/i) && v.vizient.answer.word === "Can't tell yet"),
+    ],
+  },
+  {
+    id: "combine.guard.handoff",
+    task: "rules_read",
+    title: "All 122 handoff rules are on file under a record or say why not, and every shared contract has its legal route",
+    canned: {},
+    run: async () => {
+      const all = [...handoff.rules, ...west.rules] as { id: string; records: string[]; note?: string }[];
+      const ids = new Set([...allRoutes().map((r) => r.id), ...EXTRA_RULES.map((r) => r.id), ...["TX", "CO", "AZ"].flatMap((s) => STATE_LAW[s].map((l) => `law:${l.id}`)), "home:TX", "home:AZ"]);
       const asker = askerOf("tx.city")!;
       return {
-        rules: handoff.rules.length,
-        lost: handoff.rules.flatMap((r) => r.records.filter((id) => !ids.has(id))),
+        rules: all.length,
+        lost: all.flatMap((r) => (r.records.length || r.note ? r.records.filter((id) => !ids.has(id)) : [r.id])),
         unquoted: EXTRA_RULES.filter((r) => r.status !== "lead" && !(r.quote && r.cite && r.source.url)).map((r) => r.id),
         stray: legalStates().flatMap((s) => programsOf(s).flatMap((p) => p.routes.filter((x) => !legalRoutesOf(s).some((l) => l.id === x)))),
         bare: legalStates().flatMap((s) => legalRoutesOf(s).filter((l) => l.status === "confirmed" && !(l.quote && l.cite && l.source?.url)).map((l) => l.id)),
@@ -236,7 +264,7 @@ export const COMBINE_CASES: Case[] = [
       };
     },
     expect: [
-      is<{ rules: number; lost: string[] }>("35 rules, none without a record", (v) => v.rules === 35 && !v.lost.length),
+      is<{ rules: number; lost: string[] }>("122 rules, each with a record or a reason", (v) => v.rules === 122 && !v.lost.length),
       is<{ unquoted: string[]; bare: string[] }>("nothing confirmed without its words", (v) => !v.unquoted.length && !v.bare.length),
       is<{ stray: string[]; routes: string }>("routes A to H, and no program on one that isn't there", (v) => v.routes === "ABCDEFGH" && !v.stray.length),
       is<{ page: string }>("the page gives the same no", (v) => v.page === "No"),

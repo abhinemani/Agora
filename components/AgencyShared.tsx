@@ -2,7 +2,7 @@
 // (lib/agency-contracts.ts). Five facts stay apart, and none is read as proof of another. A server component, both parts
 // folded: the page above them is about what the agency can buy.
 
-import { contractsOf } from "@/lib/agency-contracts";
+import { contractsOf, hasEnded, type HeldContract } from "@/lib/agency-contracts";
 import { FACTS, membershipsOf, shownToBelong, type Fact, type FactName, type FactStatus, type Who } from "@/lib/memberships";
 
 const FACT: Record<FactName, string> = { eligible: "Can it join?", listed: "Is it on a member list?", agreed: "Is there a signed agreement?", bought: "Has it bought this way?", ordered: "Was an order placed correctly?" };
@@ -17,6 +17,8 @@ const day = (iso: string) => (/^\d{4}-\d\d-\d\d$/.test(iso) ? new Date(`${iso}T1
 export function AgencyShared({ who, said }: { who: Who; said: string }) {
   const coops = membershipsOf(who);
   const { contracts, lists, caution } = contractsOf(who);
+  const ended = contracts.filter((c) => hasEnded(c));
+  const current = contracts.filter((c) => !hasEnded(c));
   const shown = coops.filter(shownToBelong).length;
   return (
     <section data-agency-shared>
@@ -49,23 +51,14 @@ export function AgencyShared({ who, said }: { who: Who; said: string }) {
           </details>
         )}
         <details data-agency-contracts className="border border-base-light bg-white px-4 sm:px-6">
-          <summary className={summary}>Contracts on file ({contracts.length})</summary>
+          <summary className={summary}>Contracts on file ({current.length})</summary>
           <p className="max-w-[65ch] pb-3 text-ui-xs font-bold leading-relaxed text-ink">{caution}</p>
-          {contracts.length > 0 && (
-            <ul className="divide-y divide-base-lighter border-t border-base-lighter">
-              {contracts.map((c, i) => (
-                <li key={i} className="py-3 text-ui-xs leading-relaxed text-ink">
-                  <p className="flex flex-wrap items-center gap-x-2 gap-y-1">
-                    <span className="font-bold">{c.covers}</span>
-                    <span className={`${tag} ${c.status === "proposed" ? "bg-warning-lighter" : "bg-base-lighter"}`}>{CONTRACT[c.status]}</span>
-                  </p>
-                  <p>{[c.supplier, c.value === null ? null : `$${Math.round(c.value).toLocaleString("en-US")}`, c.end ? `ends ${day(c.end)}` : null, c.award].filter(Boolean).join(" · ")}</p>
-                  <a href={c.url} target="_blank" rel="noreferrer" className={link}>
-                    Open the record
-                  </a>
-                </li>
-              ))}
-            </ul>
+          <ContractRows contracts={current} />
+          {ended.length > 0 && (
+            <details data-ended-contracts className="border-t border-base-lighter">
+              <summary className={summary}>Past the end date on file ({ended.length})</summary>
+              <ContractRows contracts={ended} />
+            </details>
           )}
           {lists.map((l) => (
             <p key={l.url} className="border-t border-base-lighter py-3 text-ui-xs leading-relaxed text-ink">
@@ -81,6 +74,49 @@ export function AgencyShared({ who, said }: { who: Who; said: string }) {
         </details>
       </div>
     </section>
+  );
+}
+
+/** How many contracts show before the rest fold, so a long list doesn't bury what follows it on a phone. */
+const FIRST = 20;
+function ContractRows({ contracts }: { contracts: HeldContract[] }) {
+  if (!contracts.length) return null;
+  const rest = contracts.slice(FIRST);
+  return (
+    <>
+      <ul className="divide-y divide-base-lighter border-t border-base-lighter">
+        {contracts.slice(0, FIRST).map((c, i) => (
+          <ContractRow key={i} c={c} />
+        ))}
+      </ul>
+      {rest.length > 0 && (
+        <details className="border-t border-base-lighter">
+          <summary className={summary}>Show {rest.length} more</summary>
+          <ul className="divide-y divide-base-lighter border-t border-base-lighter">
+            {rest.map((c, i) => (
+              <ContractRow key={i} c={c} />
+            ))}
+          </ul>
+        </details>
+      )}
+    </>
+  );
+}
+
+function ContractRow({ c }: { c: HeldContract }) {
+  const ending = !c.end ? "no end date on file" : hasEnded(c) ? `ended ${day(c.end)}` : `ends ${day(c.end)}`;
+  return (
+    <li className="py-3 text-ui-xs leading-relaxed text-ink">
+      <p className="flex flex-wrap items-center gap-x-2 gap-y-1">
+        <span className="min-w-0 break-words font-bold">{c.covers_unknown ? (c.supplier ?? "Supplier not shown") : c.covers}</span>
+        <span className={`${tag} ${c.status === "proposed" ? "bg-warning-lighter" : "bg-base-lighter"}`}>{CONTRACT[c.status]}</span>
+      </p>
+      {c.covers_unknown && <p>The list doesn&apos;t say what it is for.</p>}
+      <p className="break-words">{[c.covers_unknown ? null : c.supplier, c.value === null ? null : `$${Math.round(c.value).toLocaleString("en-US")}`, ending, c.award === "not stated" ? null : c.award].filter(Boolean).join(" · ")}</p>
+      <a href={c.url} target="_blank" rel="noreferrer" className={link}>
+        Open the record
+      </a>
+    </li>
   );
 }
 

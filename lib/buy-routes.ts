@@ -8,7 +8,7 @@ import { tokens } from "./assistant";
 import { capText, floorText, plainFlags } from "./route-words";
 import { stateFigure, type ItemLimits, type LimitStep } from "./buying-rules";
 import { isRealBuyer } from "./demo";
-import { extraRules } from "./extra-rules";
+import { extraRules, leftToItself } from "./extra-rules";
 import { homeRuleDoubt } from "./home-rule";
 import { heldPolicy, LOCAL_POLICIES, type LocalPolicy } from "./local-rules";
 import { forStateAgency } from "./agency-reach";
@@ -316,7 +316,11 @@ function coopLimit(fits: FittedRoute[]): ItemLimits["coop"] {
 const COVERED: EntityType[] = ["municipality", "county", "school_district"];
 
 /** Whether a law written for this kind of agency has been read. A city's or a county's is never lent to another kind. */
-export const lawRead = (who: Who): boolean => COVERED.includes(who.entity) || Boolean(limitsFor(who, "")?.sure);
+export const lawRead = (who: Who): boolean => COVERED.includes(who.entity) || leftToItself(who) || Boolean(limitsFor(who, "")?.sure);
+
+/** Whether the state lets this government use a co-op only as far as its own rules allow. */
+export const ownRulesDecide = (who: Who): boolean =>
+  who.entity !== "state_agency" && routesOf(who.state, null).some((r) => r.path === "coop" && factsOf(r).own_rules);
 
 /** What the rules say about the size of a purchase of this thing: the government's own where they treat it apart from
  * everything else, or its state's where its own haven't been read. The verdict follows these before any typical figure.

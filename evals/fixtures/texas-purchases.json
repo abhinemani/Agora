@@ -1,5 +1,5 @@
 {
- "about": "Real Dallas-Fort Worth purchases, read once from public agendas, with the answer the owner's method gives. No agency has confirmed an answer. `item`, `by` and `claim` are how a person put each purchase to the rules; `law` names the law an agency says it follows when it isn't its own kind's. Read by evals/combine.ts.",
+ "about": "Real Dallas-Fort Worth purchases, read once from public agendas, with the answer the owner's method gives as of its second version, December 26, 2026. No agency has confirmed an answer. `item`, `by` and `claim` are how a person put each purchase to the rules; `law` names the law an agency says it follows when it isn't its own kind's. Read by evals/combine.ts.",
  "purchases": [
   {
    "id": "P01",
@@ -694,7 +694,7 @@
    "money": "local",
    "by": "open",
    "claim": "own_bid",
-   "method": "Can't tell yet",
+   "method": "Yes, if",
    "source": "DART Board agenda packet, 30 Sept 2025",
    "url": "https://dartorgcmsblob.dart.org/prod/docs/default-source/about-dart/2025-09-30-dart-board-of-directors-agenda-packet.pdf?sfvrsn=3e09d47b_1"
   },
@@ -715,7 +715,7 @@
     ]
    },
    "claim": null,
-   "method": "Can't tell yet",
+   "method": "Yes, if",
    "source": "DART Committee-of-the-Whole packet, 28 Oct 2025",
    "url": "https://dartorgcmsblob.dart.org/prod/docs/default-source/about-dart/2025-10-28-committee-of-the-whole-agenda-packet36b1431b-4179-48d1-b240-0a278491058d.pdf?sfvrsn=32151899_1"
   },
@@ -732,7 +732,7 @@
    "money": "local",
    "by": "open",
    "claim": "sole_source",
-   "method": "Can't tell yet",
+   "method": "Yes, if",
    "source": "DART Board agenda packet, 16 June 2026",
    "url": "https://dartorgcmsblob.dart.org/prod/docs/default-source/about-dart/2026-06-16-dart-board-of-directors-agenda-packetb5afbb93-fe5b-4c7d-a42e-af88ebeadaf5.pdf?sfvrsn=69d4d49c_1"
   },
@@ -925,7 +925,7 @@
    "money": "local",
    "by": "open",
    "claim": "qualifications",
-   "method": "Can't tell yet",
+   "method": "Yes, if",
    "source": "DCTA Board agenda packet, 28 May 2026",
    "url": "https://www.dcta.net/sites/default/files/2026-05/2026-05-28%20FINAL%20Board%20Meeting%20Agenda%20Packet%20604pm.pdf"
   },
@@ -947,7 +947,7 @@
     ]
    },
    "claim": null,
-   "method": "Can't tell yet",
+   "method": "Yes, if",
    "source": "DCTA Board agenda packet, 28 May 2026",
    "url": "https://www.dcta.net/sites/default/files/2026-05/2026-05-28%20FINAL%20Board%20Meeting%20Agenda%20Packet%20604pm.pdf"
   },
@@ -1033,7 +1033,7 @@
    "money": "local",
    "by": "open",
    "claim": "sole_source",
-   "method": "Can't tell yet",
+   "method": "Yes, if",
    "source": "NCTCOG Executive Board agenda, 25 Sept 2025",
    "url": "https://www.nctcog.org/getmedia/bb8298de-e3b4-406a-8601-ebc7a23714ab/2025-09-COMPLETE-Agenda.pdf?ext=.pdf"
   },
@@ -1071,7 +1071,7 @@
    "money": "federal",
    "by": "open",
    "claim": "own_bid",
-   "method": "Can't tell yet",
+   "method": "Yes, if",
    "source": "NCTCOG Executive Board packet, October 2025 (contains September minutes)",
    "url": "https://www.nctcog.org/getmedia/dc3a2ed0-4fd8-4b38-af35-aae057b59e62/2025-10-COMPLETE-Agenda.pdf?ext=.pdf"
   },
@@ -1166,7 +1166,7 @@
     ]
    },
    "claim": null,
-   "method": "Can't tell yet",
+   "method": "Yes, if",
    "source": "JPS Board of Managers agenda, 9 April 2026",
    "url": "https://jpshealthnet.org/sites/default/files/2026-04/Board-of-Managers-Meeting-agenda-April-9-2026.pdf"
   },
@@ -1187,7 +1187,7 @@
     ]
    },
    "claim": null,
-   "method": "Can't tell yet",
+   "method": "Yes, if",
    "source": "TRWD Board agenda packet, November 2025",
    "url": "https://www.trwd.com/wp-content/uploads/2025/11/TRWD-November-2025-Board-Agenda-Packet.pdf"
   },
@@ -1211,7 +1211,7 @@
     }
    },
    "claim": null,
-   "method": "Can't tell yet",
+   "method": "Yes, if",
    "source": "TRWD Board agenda packet, November 2025",
    "url": "https://www.trwd.com/wp-content/uploads/2025/11/TRWD-November-2025-Board-Agenda-Packet.pdf"
   },
@@ -1228,7 +1228,7 @@
    "money": "local",
    "by": "open",
    "claim": "own_bid",
-   "method": "Can't tell yet",
+   "method": "Yes, if",
    "source": "TRWD Board agenda packet, March 2026",
    "url": "https://www.trwd.com/wp-content/uploads/2026/03/TRWD-March-2026-Board-Agenda-Packet-WEBSITE.pdf"
   },
@@ -1296,7 +1296,7 @@
    "money": "transit",
    "by": "open",
    "claim": "own_bid",
-   "method": "Can't tell yet",
+   "method": "Yes, if",
    "source": "Trinity Metro Board packet, 20 Oct 2025",
    "url": "https://ridetrinitymetro.org/wp-content/uploads/2025/10/Board-Packet-October-20-2025_FINAL.pdf"
   },
@@ -1311,7 +1311,7 @@
    "money": "transit",
    "by": "open",
    "claim": "own_bid",
-   "method": "Can't tell yet",
+   "method": "Yes, if",
    "source": "Trinity Metro Board packet, 15 June 2026",
    "url": "https://ridetrinitymetro.org/wp-content/uploads/2026/06/Board-Packet-June-15-2026-FINAL.pdf"
   }

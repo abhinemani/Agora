@@ -24,6 +24,8 @@ export interface RuleLine {
   source: CheckSource | null;
   /** What goes in the file to show it was done. */
   proof?: string | null;
+  /** What a buyer does about it, in one line. */
+  step?: string | null;
 }
 
 /** What is known about a contract somebody else bid (lib/shared-routes.ts). */
@@ -108,7 +110,7 @@ export function ruleMap(f: RuleFacts): RuleMap {
   const shared = f.route === "coop" || f.route === "state";
   const band = bandFor(total, rules, onContract);
   const lines: RuleLine[] = [];
-  const add = (layer: LayerId, id: string, label: string, status: LineStatus, text: string, source: CheckSource | null = null) => lines.push({ layer, id, label, status, text, source });
+  const add = (layer: LayerId, id: string, label: string, status: LineStatus, text: string, source: CheckSource | null = null, step: string | null = null) => lines.push({ layer, id, label, status, text, source, ...(step && { step }) });
   const laws = stateLaw(f.state, f.entity, f.on);
   const federal = f.funding === "yes";
 
@@ -135,8 +137,10 @@ export function ruleMap(f: RuleFacts): RuleMap {
   else if (own) add("agency", own.id, "What it would need off contract", "info", flagged(own), cite(own.source, own.quote));
   else if (total === null) add("agency", "agency-unpriced", "The amount decides", "confirm", band.text);
   else add("agency", "agency-band", need === "formal" ? "Formal bid" : need === "quotes" ? "Quotes" : need === "contract_po" ? "What it would need off contract" : "No quotes needed", policy || rules.basis === "typical" ? "confirm" : freed || need === "quick_buy" || need === "po" || need === "contract_po" ? "met" : "needed", rules.basis === "typical" && !steps ? `${band.text} This is a typical figure, not the agency's.` : band.text);
-  const coop = policy?.rules.find((r) => r.kind === "coop");
-  if (coop && f.route === "coop") add("agency", coop.id, "Using a co-op", /approv|authoriz|determination|show/i.test(coop.text) ? "needed" : "met", flagged(coop), cite(coop.source, coop.quote));
+  // Every line it has on co-ops, less one written for a larger purchase.
+  const coops = policy?.rules.filter((r) => r.kind === "coop") ?? [];
+  const coop = coops[0];
+  if (f.route === "coop") for (const r of coops) if (r.from === null || total === null || reaches(total, r.from, r.above)) add("agency", r.id, "Using a co-op", r.step || /approv|authoriz|determination|show/i.test(r.text) ? "needed" : "met", flagged(r), cite(r.source, r.quote), r.step ?? null);
   if (f.route === "coop" && policy && !coop) add("agency", "coop-unread", "Using a co-op", "confirm", `Agora hasn't read what ${who}'s own rules say about co-ops.`);
   if (f.route === "coop" && !policy && rules.coop_signoff) add("agency", "coop-signoff", "Using a co-op", "needed", `${who} wants purchasing's sign-off first.`);
 

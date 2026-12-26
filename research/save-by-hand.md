@@ -2,7 +2,7 @@
 
 These sites bar automated reading, ask for a sign-in or show a person check, so Agora never downloads them. Open each one, save the page or file, and attach it in the project. Written by `npm run index:links`.
 
-## Start here: 92 that a rule or an agency's page in Agora already names
+## Start here: 95 that a rule or an agency's page in Agora already names
 
 - [ ] [City of Johns Creek: City of Johns Creek Purchasing Policy](https://johnscreekga.gov/app/uploads/2024/03/purchasing-policy.pdf), Atlanta. Site robots file names ClaudeBot, Claude-Web and anthropic-ai as barred
 - [ ] [Cobb County: Chapter 2 code changes, public hearing 2 draft](https://s3.amazonaws.com/cobbcounty.org.if-us-east-1/s3fs-public/2025-11/2025%20Nov%20Chapter%202%20PH2%20Draft.pdf), Atlanta. County robots file names ClaudeBot, Claude-Web and anthropic-ai as barred
@@ -80,6 +80,9 @@ These sites bar automated reading, ask for a sign-in or show a person check, so 
 - [ ] [City of Mesa: library.municode.com](https://library.municode.com/az/mesa/codes/code_of_ordinances?nodeId=COOR_TIT1AD_CH21THPRMANOFCOSECAIM), Phoenix. Code host may not be read by automated tools; Mesa City Code Title 1, Chapter 21
 - [ ] [City of Mesa: library.municode.com](https://library.municode.com/az/mesa/codes/code_of_ordinances?nodeId=MECH_ARTVIFITA_S609PR), Phoenix. Code host may not be read by automated tools; Mesa City Charter section 609
 - [ ] [City of Surprise: library.municode.com](https://library.municode.com/az/surprise/codes/municipal_code?nodeId=PTIGEOR_CH2AD_ARTIXPRCO), Phoenix. Code host may not be read by automated tools; the city's full Procurement Code
+- [ ] [City of Maricopa: Maricopa City Code, chapter 3.65](https://maricopa.municipal.codes/MCC/3.65.050), Phoenix. A web page. Not saved yet
+- [ ] [City of Maricopa: Maricopa City Code, chapter 3.65](https://maricopa.municipal.codes/MCC/3.65.030), Phoenix. A web page. Not saved yet
+- [ ] [City of Maricopa: Maricopa City Code, chapter 3.65](https://maricopa.municipal.codes/MCC/3.65.150), Phoenix. A web page. Not saved yet
 - [ ] [City of Phoenix: City Code Chapter 43 Procurement](https://phoenix.municipal.codes/CC/43), Phoenix. A web page, with no file to download
 - [ ] [City of Phoenix: Phoenix City Code](https://phoenix.municipal.codes/CC/43-11), Phoenix. A web page. Not saved yet
 - [ ] [City of Phoenix: Phoenix City Code](https://phoenix.municipal.codes/CC/43-31), Phoenix. A web page. Not saved yet
@@ -97,7 +100,7 @@ These sites bar automated reading, ask for a sign-in or show a person check, so 
 - [ ] [Deer Valley Unified School District: portal.dvusd.org](https://portal.dvusd.org/cms/browser/file/secure/44279), Phoenix. Finance and Accounting Handbook; the site's robots file bars Claude, so it was skipped
 - [ ] [Town of Gilbert: gilbert.granicus.com](https://gilbert.granicus.com/GeneratedAgendaViewer.php?view_id=6&clip_id=559), Phoenix. The agenda host bars automated readers; on this host save the December 15, 2026 council item amending the purchasing code, with its ordinance and staff report
 
-## The other 274, most useful first
+## The other 271, most useful first
 
 - [ ] [Cobb County: Procurement Services page](https://cobbcounty.org/procurement-services), Atlanta. County robots file names ClaudeBot, Claude-Web and anthropic-ai as barred
 - [ ] [Cobb County: Purchasing frequently asked questions](https://cobbcounty.org/node/339), Atlanta. County robots file names ClaudeBot, Claude-Web and anthropic-ai as barred
@@ -150,6 +153,8 @@ These sites bar automated reading, ask for a sign-in or show a person check, so 
 - [ ] [City of Pembroke Pines: Purchasing page](https://www.ppines.com/index.aspx?nid=784), Miami. The site turned the reader away
 - [ ] [Palm Beach State College: Purchasing 101, requisition and buying guide](https://www.palmbeachstate.edu/purchasing/documents/purchasing-101-requisition-buying-guide.pdf), Miami. The documents folder is barred to readers
 - [ ] [Palm Beach State College: employees.pbsc.edu](https://employees.pbsc.edu/procurement/purchasing/index.php), Miami. Needs a college sign-in
+- [ ] [City of Mesa: OMNIA Partners evidence for City of Mesa](https://www.omniapartners.com/resources/public-sector-resources/contracting-process/city-of-mesa), Phoenix. A web page. Not saved yet
+- [ ] [Mesa Unified School District: Published contract list](https://docs.google.com/spreadsheets/d/10BFRvjzjNqkSmKk2fyHqpyttrnwkek7Bp0kZAO-Kg4c/edit#gid=656305595), Phoenix. A web page. Not saved yet
 - [ ] [City of Chicago: Procurement fundamentals resource guide](https://www.chicago.gov/content/dam/city/depts/dps/Outreach/Resource%20Guide_ProcurementFundamentals_Aug2023_FINAL.pdf), Chicago. The site refused the August 2023 guide to an AI reader
 - [ ] [OMNIA Partners, Public Sector: OMNIA and Region 4](https://www.omniapartners.com/resources/public-sector-resources/contracting-process/region-4), National. A web page. Not saved yet
 - [ ] [General Municipal Law 103: Local government competitive bidding law](https://nysenate.gov/legislation/laws/GMU/103), New York. A web page, with no file to download
@@ -159,9 +164,11 @@ These sites bar automated reading, ask for a sign-in or show a person check, so 
 - [ ] [Texas SmartBuy Membership Program (Comptroller term contract: Comptroller, new members page](https://comptroller.texas.gov/purchasing/members/new-members.php), Texas. A web page. Not saved yet
 - [ ] [TXMAS, Texas Multiple Award Schedule (Comptroller): Comptroller statewide contracts page](https://www.comptroller.texas.gov/purchasing/contracts/), Texas. A web page. Not saved yet
 - [ ] [TXMAS, Texas Multiple Award Schedule (Comptroller): Comptroller TXMAS page](https://comptroller.texas.gov/purchasing/contracts/txmas/), Texas. A web page. Not saved yet
+- [ ] [City of Richardson: Texas DIR contracts evidence for City of Richardson](https://www.cor.net/home/showpublisheddocument/45861/639111761280530000), Dallas-Fort Worth. Not downloaded yet
 - [ ] [Collin County Purchasing publishes the list; no governing do: Collin County bid attribute: Cooperative Contracts](https://eagenda.collincountytx.gov/docs/2016/CC/20160125_1850/41081%5FAttributes%20%2D%20Disclosure%20of%20Interested%20Parties%20and%20Cooperative%20Contracts%2Epdf), Dallas-Fort Worth. A web page. Not saved yet
 - [ ] [Collin County Purchasing publishes the list; no governing do: Frisco ISD cooperative fees report 2023-24](https://meetings.boardbook.org/Documents/DownloadPDF/89c187e0-552b-4cf3-8262-76689733943e?org=2014), Dallas-Fort Worth. Not downloaded yet
 - [ ] [Denton ISD: Board meeting purchase list, 9 June 2026 (BoardBook org 949)](https://meetings.boardbook.org/Documents/DownloadPDF/9f9b320c-9457-47e4-b636-b5a3ab83e747?org=949), Dallas-Fort Worth. Not downloaded yet
+- [ ] [Denton ISD: Central Texas Purchasing Alliance (CTPA) evidence for Denton ISD](https://meetings.boardbook.org/Documents/DownloadPDF/9dbe1216-647d-49da-9a75-5bc6ea55777d?org=949), Dallas-Fort Worth. Not downloaded yet
 - [ ] [None (pairs of cities): Richardson: Doing Business with the City](https://www.cor.net/departments/purchasing/doing-business-with-the-city), Dallas-Fort Worth. A web page. Not saved yet
 - [ ] [North Central Texas Council of Governments (NCTCOG): Purchase Request #2, purchasing cooperatives for FY2027 (district not named in text)](https://meetings.boardbook.org/Documents/DownloadPDF/14308407?org=1010), Dallas-Fort Worth. Not downloaded yet
 - [ ] [Rockdale County: Equal Business Opportunity presentation](https://rockdalecountyga.gov/wp-content/uploads/2024/07/EBO-Power-Point-Presentation.pdf), Atlanta. Its robots file bars Claude
@@ -221,6 +228,8 @@ These sites bar automated reading, ask for a sign-in or show a person check, so 
 - [ ] [TXMAS, Texas Multiple Award Schedule (Comptroller): Collin County Commissioners Court minutes of 2019-10-21 (filed by order 2020-605-07-06)](https://eagenda.collincountytx.gov/docs/2020/CC/20200706_2499/48644_605%20-%2048644.pdf), Texas. Not downloaded yet
 - [ ] [City of Fort Worth: Fort Worth - Collin County Community College District draft](https://meetings.boardbook.org/Documents/DownloadPDF/2abe3db9-8084-4527-91fc-03f1b7cd1bcb?org=1010), Dallas-Fort Worth. Not downloaded yet
 - [ ] [City of Fort Worth: Fort Worth - Ector County ISD agreement](https://meetings.boardbook.org/Documents/DownloadPDF/d1500fb9-6413-4b2a-9a25-4b3478d04ef9?org=1406), Dallas-Fort Worth. Not downloaded yet
+- [ ] [City of Richardson: BuyBoard evidence for City of Richardson](https://www.cor.net/home/showpublisheddocument/46387/639172924205300000), Dallas-Fort Worth. Not downloaded yet
+- [ ] [City of Richardson: BuyBoard evidence for City of Richardson](https://www.cor.net/home/showpublisheddocument/45316/639051168265730000), Dallas-Fort Worth. Not downloaded yet
 - [ ] [Collin County Purchasing publishes the list; no governing do: Collin County IFB 2025-056](https://eagenda.collincountytx.gov/docs/2025/CC/20250310_3065/57646%5FBidPacket3%5FIFB2025056%2Epdf), Dallas-Fort Worth. A web page. Not saved yet
 - [ ] [Collin County: Collin County Commissioners Court minutes, 2 Feb 2026](https://eagenda.collincountytx.gov/docs/2026/CC/20260109_3166/3206%5FCommissioners%20Court%20Minutes%2002%2D02%2D2026%20Supplemental%2Epdf), Dallas-Fort Worth. A web page. Not saved yet
 - [ ] [Collin County: Collin County Commissioners Court order 2026-214-02-23](https://eagenda.collincountytx.gov/docs/2026/CC/20260223_3179/59613%5F214%20%2D%2059613%2Epdf), Dallas-Fort Worth. A web page. Not saved yet
@@ -229,6 +238,7 @@ These sites bar automated reading, ask for a sign-in or show a person check, so 
 - [ ] [Collin County: Hurst - Collin County agreement](https://eagenda.collincountytx.gov/docs/2024/CC/20240122_2910/55295_046%20-%2055295%20ILA.pdf), Dallas-Fort Worth. Not downloaded yet
 - [ ] [Collin County: Lewisville - Collin County agreement](https://eagenda.collincountytx.gov/docs/2025/CC/20250428_3084/57856%5F417%20%2D%2057856%20ILA%2Epdf), Dallas-Fort Worth. A web page. Not saved yet
 - [ ] [Collin County: Rowlett - Collin County agreement](https://eagenda.collincountytx.gov/docs/2023/CC/20231218_2906/55216%5F1259%20%2D%2055216%20ILA%2Epdf), Dallas-Fort Worth. A web page. Not saved yet
+- [ ] [Denton ISD: OMNIA Partners evidence for Denton ISD](https://meetings.boardbook.org/Documents/DownloadPDF/7497138c-6b0a-4e0a-8bee-2bb169ebc9cd?org=949), Dallas-Fort Worth. Not downloaded yet
 - [ ] [Education Service Center Region 10: Frisco ISD agenda item on R10MRPC](https://meetings.boardbook.org/Documents/DownloadPDF/c43664b4-6d18-470f-b5cc-d7b46dd7533f?org=2014), Dallas-Fort Worth. Not downloaded yet
 - [ ] [Education Service Center Region 10: R10MRPC SY 2025-26 packet, Celina ISD](https://meetings.boardbook.org/Documents/DownloadPDF/9ce6d5b0-f71f-466a-a791-34fc2ca09210?org=758), Dallas-Fort Worth. Not downloaded yet
 - [ ] [No administrator; ESC Region 11 is fiscal agent: EPCNT Master Agreement and Exhibits A, B](https://meetings.boardbook.org/Documents/DownloadPDF/cd245170-05d5-48f4-862d-2fe639c4cf22?org=1294), Dallas-Fort Worth. Not downloaded yet
@@ -304,9 +314,6 @@ These sites bar automated reading, ask for a sign-in or show a person check, so 
 - [ ] [Montgomery County: County Code chapter 11B](https://codelibrary.amlegal.com/codes/montgomerycounty/latest/montgomeryco_md/0-0-0-122695), Washington DC. Code site we do not open; save by hand
 - [ ] [Montgomery County: Montgomery County Procurement Regulations (COMCOR 11B)](https://montgomerycountymd.gov/PRO/vendor-resources/laws-regulations.html), Washington DC. Site bars Claude's reader; save by hand
 - [ ] [Montgomery County: Procurement manual (fire and rescue)](https://montgomerycountymd.gov/frs-ql/Resources/Files/fiscal/procurement-manual.pdf), Washington DC. Site bars Claude's reader; save by hand
-- [ ] [City of Maricopa: Maricopa City Code, chapter 3.65](https://maricopa.municipal.codes/MCC/3.65.050), Phoenix. A web page. Not saved yet
-- [ ] [City of Maricopa: Maricopa City Code, chapter 3.65](https://maricopa.municipal.codes/MCC/3.65.030), Phoenix. A web page. Not saved yet
-- [ ] [City of Maricopa: Maricopa City Code, chapter 3.65](https://maricopa.municipal.codes/MCC/3.65.150), Phoenix. A web page. Not saved yet
 - [ ] [City of Peoria: Peoria City Code](https://codelibrary.amlegal.com/codes/peoriaaz/latest/peoria_az/0-0-0-46686), Phoenix. A web page. Not saved yet
 - [ ] [California Legislature: Public Contract Code table of contents, state and local bidding law](https://www.leginfo.legislature.ca.gov/faces/codesTOCSelected.xhtml?tocCode=PCC&tocTitle=+Public+Contract+Code+-+PCC), California. A web page, with no file to download
 - [ ] [City of Allen: City of Allen Policy Manual](https://cms3.revize.com/revize/allentx/Documents/Departments/Human%20Resources/COA%20Policy%20Manual%20-%20February%202024_202402201400214468.pdf), Dallas-Fort Worth. Not downloaded yet
@@ -337,8 +344,6 @@ These sites bar automated reading, ask for a sign-in or show a person check, so 
 - [ ] [City of St. Petersburg: Supplier Resources (city procurement pages, not read)](https://stpete.org/business/procurement/supplier_resources.php), Tampa. Site bars automated reading
 - [ ] [District of Columbia (Office of Contracting and Procurement): D.C. Law 18-371 (Procurement Practices Reform Act)](https://code.dccouncil.gov/us/dc/council/laws/docs/18-371.pdf), Washington DC. Site bars Claude's reader; save by hand
 - [ ] [Montgomery County: Procurement terminology](https://montgomerycountymd.gov/PRO/vendor-resources/terminology.html), Washington DC. Site bars Claude's reader; save by hand
-- [ ] [City of Mesa: OMNIA Partners evidence for City of Mesa](https://www.omniapartners.com/resources/public-sector-resources/contracting-process/city-of-mesa), Phoenix. A web page. Not saved yet
-- [ ] [Mesa Unified School District: Published contract list](https://docs.google.com/spreadsheets/d/10BFRvjzjNqkSmKk2fyHqpyttrnwkek7Bp0kZAO-Kg4c/edit#gid=656305595), Phoenix. A web page. Not saved yet
 - [ ] [Aurora Public Schools: Aurora Public Schools Purchasing Guidelines](https://docs.google.com/document/d/1I08ex4fE7ZiWKRUG7VisDLdQWjFqNiRo2YhxdnabPD4/preview), Denver. A web page. Not saved yet
 - [ ] [Colorado law: C.R.S. 24-30-1401, 24-30-1403](https://codes.findlaw.com/co/title-24-government-state/co-rev-st-sect-24-30-1403/), Denver. A web page. Not saved yet
 - [ ] [General Municipal Law Article 5-G: Municipal cooperation law](https://nysenate.gov/legislation/laws/GMU/A5-G), New York. A web page, with no file to download
@@ -352,8 +357,6 @@ These sites bar automated reading, ask for a sign-in or show a person check, so 
 - [ ] [Comptroller: Procurement Guide v4.0 Supplement No 1](https://comptroller.texas.gov/purchasing/docs/96-1809-4.0-supplement.pdf), Texas. A download was tried and failed: off limits
 - [ ] [Comptroller: State Procurement and Contract Management Guide v4.0](https://comptroller.texas.gov/purchasing/docs/96-1809-4.0.pdf), Texas. Not downloaded yet
 - [ ] [City of Richardson: No contract list described; downloadable spreadsheet of posted bids and totals only](https://www.cor.net/government/transparency-initiative/contracts-and-procurement), Dallas-Fort Worth. A web page. Not saved yet
-- [ ] [City of Richardson: Texas DIR contracts evidence for City of Richardson](https://www.cor.net/home/showpublisheddocument/45861/639111761280530000), Dallas-Fort Worth. Not downloaded yet
-- [ ] [Denton ISD: Central Texas Purchasing Alliance (CTPA) evidence for Denton ISD](https://meetings.boardbook.org/Documents/DownloadPDF/9dbe1216-647d-49da-9a75-5bc6ea55777d?org=949), Dallas-Fort Worth. Not downloaded yet
 - [ ] [Denton ISD: Purchasing Cooperative of America evidence for Denton ISD](https://meetings.boardbook.org/Documents/DownloadPDF/5a61a4f7-963b-4d9b-8f4d-7b40e717aa4d?org=949), Dallas-Fort Worth. Not downloaded yet
 - [ ] [JEA: JEA document 12884937171 (title not shown)](https://www.jea.com/Pdf/Download/12884937171), Jacksonville. Site showed a human check
 - [ ] [JEA: JEA document 12884937172 (title not shown)](https://www.jea.com/Pdf/Download/12884937172), Jacksonville. Site showed a human check
@@ -369,10 +372,7 @@ These sites bar automated reading, ask for a sign-in or show a person check, so 
 - [ ] [Montgomery County: Informal solicitation procedure](https://montgomerycountymd.gov/exec/Resources/Files/audit/Informal-solicitation_proc_8-29-2025.pdf), Washington DC. Site bars Claude's reader; save by hand
 - [ ] [City of Austin (outside DFW): City of Austin v. Utility Associates, Inc., Nos. 03-16-00565-CV and 03-16-00586-CV (Tex. App.-Austin)](https://law.justia.com/cases/texas/third-court-of-appeals/2017/03-16-00586-cv.html), Texas. A web page. Not saved yet
 - [ ] [City of Waco (outside DFW; binding interest statewide): City of Waco and Texas Document Solutions, Inc. v. CTWP, No. 07-21-00280-CV (Tex. App.-Amarillo)](https://law.justia.com/cases/texas/seventh-court-of-appeals/2021/07-21-00280-cv.html), Texas. A web page. Not saved yet
-- [ ] [City of Richardson: BuyBoard evidence for City of Richardson](https://www.cor.net/home/showpublisheddocument/46387/639172924205300000), Dallas-Fort Worth. Not downloaded yet
-- [ ] [City of Richardson: BuyBoard evidence for City of Richardson](https://www.cor.net/home/showpublisheddocument/45316/639051168265730000), Dallas-Fort Worth. Not downloaded yet
 - [ ] [Denton ISD: Equalis Group evidence for Denton ISD](https://meetings.boardbook.org/Documents/DownloadPDF/4c646b38-fcb6-48bf-a603-03049202a8c2?org=949), Dallas-Fort Worth. Not downloaded yet
-- [ ] [Denton ISD: OMNIA Partners evidence for Denton ISD](https://meetings.boardbook.org/Documents/DownloadPDF/7497138c-6b0a-4e0a-8bee-2bb169ebc9cd?org=949), Dallas-Fort Worth. Not downloaded yet
 
 ## TXShare
 

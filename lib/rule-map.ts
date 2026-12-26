@@ -22,6 +22,8 @@ export interface RuleLine {
   status: LineStatus;
   text: string;
   source: CheckSource | null;
+  /** The fact a ban turns on, where nobody has given it. */
+  turns_on?: { fact: string; who: string };
   /** What goes in the file to show it was done. */
   proof?: string | null;
   /** What a buyer does about it, in one line. */
@@ -175,7 +177,7 @@ export function ruleMap(f: RuleFacts): RuleMap {
   // The rules that aren't an amount: a step, a ban, or how a grant's rules fit (seed/rules/extra.json).
   for (const x of rules.also ?? []) {
     const status = extraStatus(x, f, total);
-    if (status) lines.push({ layer: x.layer === "federal" ? "money" : x.layer === "local" ? "agency" : "state", id: `also-${x.id}`, label: x.label, status, text: x.check && status !== "info" ? `${x.text} ${x.check}` : x.text, source: { label: `${x.source}, ${x.cite}`, url: x.url, quote: x.quote }, proof: x.proof });
+    if (status) lines.push({ layer: x.layer === "federal" ? "money" : x.layer === "local" ? "agency" : "state", id: `also-${x.id}`, label: x.label, status, text: x.check && status !== "info" ? `${x.text} ${x.check}` : x.text, source: { label: `${x.source}, ${x.cite}`, url: x.url, quote: x.quote }, proof: x.proof, ...(status !== "confirm" ? {} : x.outside ? { turns_on: { fact: `Which state's government ran the bid. ${x.text.replace(/\.$/, "")}`, who: "the program" } } : x.ask ? { turns_on: { fact: `${x.ask} ${x.text.replace(/\.$/, "")}`, who: "purchasing" } } : {}) });
   }
 
   // 3. The contract's own answers, or what a person must check.
@@ -250,6 +252,9 @@ function extraStatus(x: ExtraLine, f: RuleFacts, total: number | null): LineStat
     if (vehicle === "yes") return "info";
     return f.shared?.lead && vehicle === "no" ? "blocked" : "confirm";
   }
+  // A ban on contracts bid outside the state turns on who ran the bid, so ask where nobody has said.
+  if (x.outside && (!f.shared?.lead || f.shared.lead === f.state)) return f.shared?.lead ? null : "confirm";
+  if (x.does === "forbids" && x.ask) return "confirm";
   if (x.does === "forbids") return other || f.shared?.fee === false ? "confirm" : "blocked";
   return x.fee && f.shared?.fee === false ? "confirm" : "needed";
 }

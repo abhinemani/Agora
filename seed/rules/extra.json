@@ -7473,6 +7473,604 @@
    "shown": true,
    "only": "Only Valley Metro, the regional public transportation authority",
    "leaves": true
+  },
+  {
+   "id": "nvx-license",
+   "state": "NV",
+   "entity": [
+    "municipality",
+    "county",
+    "special_district",
+    "school_district"
+   ],
+   "does": "forbids",
+   "name": "No shared contract for licensed work",
+   "text": "A Nevada local government can’t use a co-op’s or another government’s contract when any part of the work needs a contractor’s license. Construction, roofing and paving do.",
+   "quote": "issued pursuant to chapter 624 of NRS is required for any portion of the work to be performed under the contract",
+   "cite": "NRS 332.195(2)",
+   "source": {
+    "label": "Nevada Revised Statutes, chapter 332, as published by the Legislature",
+    "url": "https://www.leg.state.nv.us/nrs/nrs-332.html",
+    "dated": "Read December 25, 2026",
+    "file": "nevada/nrs-chapter-332-local-government-purchasing-includes-joinder-and-cooperative-buying.html"
+   },
+   "status": "confirmed",
+   "amount": null,
+   "counts": null,
+   "things": [],
+   "kind": "building",
+   "route": [
+    "coop"
+   ],
+   "legal": null,
+   "money": null,
+   "proof": null,
+   "since": null,
+   "check": null,
+   "fee": false,
+   "shown": true
+  },
+  {
+   "id": "nyx-works",
+   "state": "NY",
+   "entity": [
+    "municipality",
+    "county",
+    "special_district"
+   ],
+   "does": "forbids",
+   "name": "No piggybacking for public works",
+   "text": "New York’s law on using another government’s contract doesn’t reach public works, so construction, roofing and paving take the government’s own bid. The state comptroller says so after a 2026 appeals court ruling.",
+   "quote": "is not available for public works, public works contracts, and public works projects",
+   "cite": "Comptroller’s guide to General Municipal Law § 103(16)",
+   "source": {
+    "label": "New York State Comptroller, guide to piggybacking",
+    "url": "https://www.osc.ny.gov/localgov/pubs/piggybackinglaw.pdf",
+    "dated": null,
+    "file": "ny-comptroller-piggybacking.pdf"
+   },
+   "status": "confirmed",
+   "amount": null,
+   "counts": null,
+   "things": [],
+   "kind": "building",
+   "route": [
+    "coop"
+   ],
+   "legal": null,
+   "money": null,
+   "proof": null,
+   "since": null,
+   "check": null,
+   "fee": false,
+   "shown": true
+  },
+  {
+   "id": "vax-works",
+   "state": "VA",
+   "entity": [
+    "municipality",
+    "county",
+    "special_district",
+    "school_district"
+   ],
+   "does": "forbids",
+   "name": "No construction from another body’s contract",
+   "text": "A Virginia public body can’t order construction from a contract it didn’t help bid. Turf and tracks, stream restoration, stormwater work, playgrounds and roof repair on existing buildings are allowed.",
+   "quote": "Construction. This subdivision shall not be construed to prohibit sole source or emergency procurements",
+   "cite": "Va. Code § 2.2-4304(B)(1)(b)",
+   "source": {
+    "label": "Virginia Public Procurement Act, July 1, 2026 edition, Department of General Services",
+    "url": "https://law.lis.virginia.gov/vacodefull/title2.2/chapter43/",
+    "dated": "July 1, 2026",
+    "file": "va-general-services-virginia-public-procurement-act-july-1-2026.pdf"
+   },
+   "status": "confirmed",
+   "amount": null,
+   "counts": null,
+   "things": [],
+   "kind": "building",
+   "route": [
+    "coop"
+   ],
+   "legal": null,
+   "money": null,
+   "proof": null,
+   "since": null,
+   "check": null,
+   "fee": false,
+   "shown": true,
+   "unless": [
+    "roof",
+    "turf",
+    "track",
+    "stream restoration",
+    "stormwater",
+    "playground"
+   ],
+   "ask": "Whether this locality runs on its own buying rules instead of the state’s."
+  },
+  {
+   "id": "vax-design",
+   "state": "VA",
+   "entity": [
+    "municipality",
+    "county",
+    "special_district",
+    "school_district"
+   ],
+   "does": "forbids",
+   "name": "No design work from another body’s contract",
+   "text": "A Virginia public body can’t hire architects or engineers from a contract it didn’t help bid.",
+   "quote": "Contracts for architectural or engineering services",
+   "cite": "Va. Code § 2.2-4304(B)(1)(a)",
+   "source": {
+    "label": "Virginia Public Procurement Act, July 1, 2026 edition, Department of General Services",
+    "url": "https://law.lis.virginia.gov/vacodefull/title2.2/chapter43/",
+    "dated": "July 1, 2026",
+    "file": "va-general-services-virginia-public-procurement-act-july-1-2026.pdf"
+   },
+   "status": "confirmed",
+   "amount": null,
+   "counts": null,
+   "things": [
+    "architects",
+    "engineers",
+    "architectural services",
+    "engineering services"
+   ],
+   "kind": null,
+   "route": [
+    "coop"
+   ],
+   "legal": null,
+   "money": null,
+   "proof": null,
+   "since": null,
+   "check": null,
+   "fee": false,
+   "shown": true,
+   "ask": "Whether this locality runs on its own buying rules instead of the state’s."
+  },
+  {
+   "id": "tnx-works",
+   "state": "TN",
+   "entity": [
+    "municipality",
+    "county",
+    "special_district",
+    "school_district"
+   ],
+   "does": "forbids",
+   "name": "No building work through an out-of-state co-op",
+   "text": "A Tennessee local government can’t use a national co-op or another state’s contract for construction, design work or construction materials. A joint purchase with other Tennessee governments can cover it.",
+   "quote": "Purchases of construction, engineering or architectural services, or construction materials",
+   "cite": "T.C.A. § 12-3-1205(b)(4)(B)",
+   "source": {
+    "label": "Tennessee Public Chapter 403 of 2013, as enacted",
+    "url": "https://publications.tnsosfiles.com/acts/108/pub/pc0403.pdf",
+    "dated": "2013",
+    "file": "tn-public-chapter-403-2013.pdf"
+   },
+   "status": "confirmed",
+   "amount": null,
+   "counts": null,
+   "things": [],
+   "kind": "building",
+   "route": [
+    "coop"
+   ],
+   "legal": null,
+   "money": null,
+   "proof": null,
+   "since": null,
+   "check": null,
+   "fee": false,
+   "shown": true,
+   "outside": true,
+   "unless": [
+    "repair",
+    "maintenance"
+   ]
+  },
+  {
+   "id": "tnx-design",
+   "state": "TN",
+   "entity": [
+    "municipality",
+    "county",
+    "special_district",
+    "school_district"
+   ],
+   "does": "forbids",
+   "name": "No design work through an out-of-state co-op",
+   "text": "A Tennessee local government can’t use a national co-op or another state’s contract for architects or engineers.",
+   "quote": "Purchases of construction, engineering or architectural services, or construction materials",
+   "cite": "T.C.A. § 12-3-1205(b)(4)(B)",
+   "source": {
+    "label": "Tennessee Public Chapter 403 of 2013, as enacted",
+    "url": "https://publications.tnsosfiles.com/acts/108/pub/pc0403.pdf",
+    "dated": "2013",
+    "file": "tn-public-chapter-403-2013.pdf"
+   },
+   "status": "confirmed",
+   "amount": null,
+   "counts": null,
+   "things": [
+    "architects",
+    "engineers",
+    "architectural services",
+    "engineering services"
+   ],
+   "kind": null,
+   "route": [
+    "coop"
+   ],
+   "legal": null,
+   "money": null,
+   "proof": null,
+   "since": null,
+   "check": null,
+   "fee": false,
+   "shown": true,
+   "outside": true
+  },
+  {
+   "id": "tnx-vehicles",
+   "state": "TN",
+   "entity": [
+    "municipality",
+    "county",
+    "special_district",
+    "school_district"
+   ],
+   "does": "forbids",
+   "name": "No ordinary new vehicles through an out-of-state co-op",
+   "text": "A Tennessee local government can’t use a national co-op or another state’s contract for new motor vehicles, unless they are made for a special purpose, such as school buses and ambulances.",
+   "quote": "Purchases of new or unused motor vehicles, unless the motor vehicles are manufactured for a special purpose",
+   "cite": "T.C.A. § 12-3-1205(b)(4)(A)",
+   "source": {
+    "label": "Tennessee Public Chapter 403 of 2013, as enacted",
+    "url": "https://publications.tnsosfiles.com/acts/108/pub/pc0403.pdf",
+    "dated": "2013",
+    "file": "tn-public-chapter-403-2013.pdf"
+   },
+   "status": "confirmed",
+   "amount": null,
+   "counts": null,
+   "things": [
+    "vehicles",
+    "cars",
+    "trucks",
+    "pickup trucks",
+    "police cars",
+    "patrol cars",
+    "vans"
+   ],
+   "kind": null,
+   "route": [
+    "coop"
+   ],
+   "legal": null,
+   "money": null,
+   "proof": null,
+   "since": null,
+   "check": null,
+   "fee": false,
+   "shown": true,
+   "outside": true,
+   "unless": [
+    "school bus",
+    "ambulance",
+    "fire truck",
+    "fire engine"
+   ]
+  },
+  {
+   "id": "orx-works",
+   "state": "OR",
+   "entity": [
+    "municipality",
+    "county",
+    "special_district",
+    "school_district"
+   ],
+   "does": "forbids",
+   "name": "No public improvements through an interstate co-op",
+   "text": "An Oregon government can’t use a national or other open co-op contract for a public improvement, such as construction or paving. A joint bid that named the government up front can cover it.",
+   "quote": "but not public improvements",
+   "cite": "ORS 279A.205(2)",
+   "source": {
+    "label": "Oregon Revised Statutes, chapter 279A, 2023 edition",
+    "url": "https://www.oregonlegislature.gov/bills_laws/ors/ors279A.html",
+    "dated": "2023 edition; the 2025 edition reads the same",
+    "file": "or-ors-chapter-279a-public-contracting-general-provisions-includes-cooperative-procurement-2023.pdf"
+   },
+   "status": "confirmed",
+   "amount": null,
+   "counts": null,
+   "things": [],
+   "kind": "building",
+   "route": [
+    "coop"
+   ],
+   "legal": null,
+   "money": null,
+   "proof": null,
+   "since": null,
+   "check": "The ban doesn’t reach a joint bid that named this government from the start.",
+   "fee": false,
+   "shown": true,
+   "outside": true
+  },
+  {
+   "id": "wix-coop-works",
+   "state": "WI",
+   "entity": [
+    "municipality",
+    "county",
+    "special_district",
+    "school_district"
+   ],
+   "does": "forbids",
+   "name": "No bid-required building work on a joint contract",
+   "text": "A Wisconsin local government can’t use a joint contract with the state or other governments for construction the law says must be bid.",
+   "quote": "This subsection does not apply to construction contracts that are subject to s. 16.855 or 66.0901",
+   "cite": "Wis. Stat. 16.73(1)",
+   "source": {
+    "label": "Wisconsin Statutes, chapter 16, Department of Administration",
+    "url": "https://docs.legis.wisconsin.gov/statutes/statutes/16.pdf",
+    "dated": "Statutes as updated through December 4, 2026",
+    "file": "wi-chapter-16-department-of-administration-statute-including-state-purchasing.pdf"
+   },
+   "status": "confirmed",
+   "amount": {
+    "from": 50000,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "counts": null,
+   "things": [],
+   "kind": "building",
+   "route": [
+    "coop"
+   ],
+   "legal": null,
+   "money": null,
+   "proof": null,
+   "since": null,
+   "check": "Work below the state’s bid amount isn’t barred.",
+   "fee": false,
+   "shown": true
+  },
+  {
+   "id": "njx-works",
+   "state": "NJ",
+   "entity": [
+    "municipality",
+    "county",
+    "special_district",
+    "school_district"
+   ],
+   "does": "forbids",
+   "name": "Public works only through a New Jersey co-op",
+   "text": "A New Jersey government can buy public works construction through a co-op only when a New Jersey contracting unit bid it. A national co-op’s contract can’t be used.",
+   "quote": "may only purchase and contract for construction services for a public works project through a cooperative purchasing agreement competitively bid in compliance with P.L.2025, c.180",
+   "cite": "N.J.S.A. 52:34-6.2(b)(3)",
+   "source": {
+    "label": "N.J.S.A. 52:34-6.2, in the statute file published by the New Jersey Legislature",
+    "url": "https://pub.njleg.state.nj.us/statutes/STATUTES-TEXT.zip",
+    "dated": "Updated through P.L.2026, c.90; read December 25, 2026",
+    "file": "nj-statutes-52-34-6-2-cooperative-purchasing.txt"
+   },
+   "status": "confirmed",
+   "amount": null,
+   "counts": null,
+   "things": [],
+   "kind": "building",
+   "route": [
+    "coop"
+   ],
+   "legal": null,
+   "money": null,
+   "proof": null,
+   "since": null,
+   "check": null,
+   "fee": false,
+   "shown": true,
+   "outside": true
+  },
+  {
+   "id": "okx-sch-new",
+   "state": "OK",
+   "entity": [
+    "school_district"
+   ],
+   "does": "forbids",
+   "name": "No new school construction through a co-op",
+   "text": "A school district can’t use a cooperative purchasing agreement for new construction.",
+   "quote": "Cooperative purchasing shall not include new construction.",
+   "cite": "61 O.S. 139(A)",
+   "source": {
+    "label": "Oklahoma Statutes, title 61, Public buildings and public works",
+    "url": "https://www.oklegislature.gov/OK_Statutes/CompleteTitles/os61.pdf",
+    "dated": "As the state published it on November 11, 2026",
+    "file": "ok-title-61-public-buildings-and-works-including-public-competitive-bidding.pdf"
+   },
+   "status": "confirmed",
+   "amount": null,
+   "counts": null,
+   "things": [],
+   "kind": "building",
+   "route": [
+    "coop"
+   ],
+   "legal": null,
+   "money": null,
+   "proof": null,
+   "since": null,
+   "check": null,
+   "fee": false,
+   "shown": true,
+   "unless": [
+    "repair",
+    "renovation",
+    "remodel",
+    "roof",
+    "storage building",
+    "bus barn",
+    "agriculture barn",
+    "batting cage"
+   ]
+  },
+  {
+   "id": "arx-sch-works",
+   "state": "AR",
+   "entity": [
+    "school_district"
+   ],
+   "does": "forbids",
+   "name": "A yearly cap on school building work through co-ops",
+   "text": "An Arkansas school district can’t buy more than $1,000,000 of construction a year through co-ops without a waiver.",
+   "quote": "do not exceed a total aggregate amount of one million dollars ($1,000,000) for a public procurement unit in a fiscal year",
+   "cite": "Ark. Code § 19-11-206, as quoted in the guide",
+   "source": {
+    "label": "Arkansas Department of Education, Tier 1 School Finance Resource Guide, 2026–2027",
+    "url": "https://dese.ade.arkansas.gov/Files/Tier_I_Resource_Guide_for_2026-2027_FAS.pdf",
+    "dated": "May 2026",
+    "file": "ar-school-finance-guide-2026-27.pdf"
+   },
+   "status": "confirmed",
+   "amount": {
+    "from": 1000000,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "counts": "Everything of the kind bought through co-ops in one fiscal year.",
+   "things": [],
+   "kind": "building",
+   "route": [
+    "coop"
+   ],
+   "legal": null,
+   "money": null,
+   "proof": null,
+   "since": null,
+   "check": null,
+   "fee": false,
+   "shown": true
+  },
+  {
+   "id": "max-services",
+   "state": "MA",
+   "entity": [
+    "municipality",
+    "county",
+    "special_district",
+    "school_district"
+   ],
+   "does": "forbids",
+   "name": "Supplies only from another body’s contract",
+   "text": "A Massachusetts local government can use a finished contract another body bid for supplies, but not for services. A group bid it joined from the start, or a statewide contract, can cover services.",
+   "quote": "purchase supplies (but not services) from contracts that have already been procured",
+   "cite": "G.L. c. 30B, § 22, in the Inspector General’s manual",
+   "source": {
+    "label": "Massachusetts Inspector General, Chapter 30B Manual, 2026",
+    "url": "https://maoig.gov/wp-content/uploads/Chapter-30B-Manual-2026.pdf",
+    "dated": "2026",
+    "file": "ma-inspector-general-chapter-30b-manual-for-local-purchasing-2026.pdf"
+   },
+   "status": "confirmed",
+   "amount": null,
+   "counts": null,
+   "things": [],
+   "kind": "service",
+   "route": [
+    "coop"
+   ],
+   "legal": null,
+   "money": null,
+   "proof": null,
+   "since": null,
+   "check": null,
+   "fee": false,
+   "shown": true,
+   "outside": true
+  },
+  {
+   "id": "max-works",
+   "state": "MA",
+   "entity": [
+    "municipality",
+    "county",
+    "special_district",
+    "school_district"
+   ],
+   "does": "forbids",
+   "name": "Supplies only from another body’s contract, so no building work",
+   "text": "A Massachusetts local government can use a finished contract another body bid for supplies, but not for services or building work. Construction follows its own bidding laws.",
+   "quote": "purchase supplies (but not services) from contracts that have already been procured",
+   "cite": "G.L. c. 30B, § 22, in the Inspector General’s manual",
+   "source": {
+    "label": "Massachusetts Inspector General, Chapter 30B Manual, 2026",
+    "url": "https://maoig.gov/wp-content/uploads/Chapter-30B-Manual-2026.pdf",
+    "dated": "2026",
+    "file": "ma-inspector-general-chapter-30b-manual-for-local-purchasing-2026.pdf"
+   },
+   "status": "confirmed",
+   "amount": null,
+   "counts": null,
+   "things": [],
+   "kind": "building",
+   "route": [
+    "coop"
+   ],
+   "legal": null,
+   "money": null,
+   "proof": null,
+   "since": null,
+   "check": null,
+   "fee": false,
+   "shown": true,
+   "outside": true
+  },
+  {
+   "id": "hix-notice",
+   "state": "HI",
+   "entity": [
+    "municipality",
+    "county",
+    "special_district",
+    "school_district"
+   ],
+   "does": "requires",
+   "name": "In the co-op from the start",
+   "text": "Hawaii’s rules don’t let an agency use a co-op or another government’s contract that is already in place unless it gave public notice and said it would take part before the award.",
+   "quote": null,
+   "cite": "HAR 3-128-2(d)",
+   "source": {
+    "label": "Hawaii Administrative Rules, chapter 3-128, a marked-up scan read in a summary",
+    "url": "https://spo.hawaii.gov/wp-content/uploads/2013/11/har3-128ram.pdf",
+    "dated": null,
+    "file": "hi-state-procurement-office-har-3-128-governmental-relations-and-cooperative-purchasing.pdf"
+   },
+   "status": "lead",
+   "amount": null,
+   "counts": null,
+   "things": [],
+   "kind": null,
+   "route": [
+    "coop"
+   ],
+   "legal": null,
+   "money": null,
+   "proof": "The public notice, dated before the award, that named this agency",
+   "since": null,
+   "check": null,
+   "fee": false,
+   "shown": true
   }
  ]
 }

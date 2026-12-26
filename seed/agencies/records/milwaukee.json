@@ -281,7 +281,9 @@
    "law": {
     "as": "WI municipality",
     "state": {
-     "more": [],
+     "more": [
+      "research:WI-WORKS-04"
+     ],
      "not": [
       "route:wi-t-small-1",
       "route:wi-t-small-2"

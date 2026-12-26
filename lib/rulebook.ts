@@ -14,6 +14,7 @@ import { acceptedIn, foundFiles, foundFor, samePassage, type FoundFile, type Fou
 import { homeRuleIn, homeRuleOf, type HomeRule } from "./home-rule";
 import { heldPolicy, LOCAL_POLICIES, STATE_LAW, stateLaw, type StateLaw } from "./local-rules";
 import { endedOn, factsOf, onDay, reaches, today, type Who } from "./route-facts";
+import { cautionOf, RESEARCH_ROWS, type ResearchRow } from "./research-rows";
 import { capText, floorText, plainFlags } from "./route-words";
 import { SCHOOL_LAWS } from "./school-reach";
 import { allStateRules, STATE_RULES_RESEARCHED } from "./state-rules";
@@ -166,6 +167,27 @@ function researched(): Rule[] {
   });
 }
 
+const ROW_TOPIC: [RegExp, Topic, string][] = [
+  [/co-?op|piggyback|open to locals|schedules|interlocal|joint proc|across state|regional council|DIR |joining|membership|local government contracts|intergovernmental|another buyer/i, "contract", "Co-ops and shared contracts"],
+  [/home rule|which law wins/i, "fit", "Which law applies"],
+  [/construction/i, "amount", "Building work"],
+  [/formal|quotes|no competition|micro|informal|three written/i, "amount", "Bids and quotes"],
+  [/exempt|professional|school buses|computers|rolling stock/i, "exempt", "Left out of bidding"],
+];
+const NEED: Record<string, NonNullable<Rule["asks"]>["need"]> = { "requires formal process": "formal", "requires competitive bidding": "formal", "requires quotes": "quotes", "allows direct purchase": "none" };
+/** A row of the 50-state research. It keeps the researcher's words and says how far to trust them. */
+function ruleOfRow(r: ResearchRow): Rule {
+  const [, topic, name] = ROW_TOPIC.find(([re]) => re.test(r.topic)) ?? [null, "paper" as const, "Other rules"];
+  const need = NEED[r.effect];
+  return {
+    ...NOTHING,
+    id: r.id, key: `research:${r.id}`, layer: "state", reach: { state: r.state, gov: null, entity: r.entity, only: null },
+    topic, name: `Research note: ${name.charAt(0).toLowerCase()}${name.slice(1)}`, text: r.text, amount: r.amount, asks: need ? { need, quotes: null } : null, counts: r.counts,
+    check: `Written for: ${r.for || "any government in the state"}. ${cautionOf(r)}`,
+    quote: r.quote, cite: r.cite, source: { ...r.source, dated: null }, since: r.since, how: "research", fit: "example", status: r.kept ? "partly" : "lead",
+  };
+}
+
 function homeRules(): Rule[] {
   return Object.entries(home.states as unknown as Record<string, { city: HomeRule; county: HomeRule }>).flatMap(([state, both]) =>
     ([["city", CITY], ["county", COUNTY]] as const).map(([k, entity]): Rule => {
@@ -210,6 +232,7 @@ export const rulebook = (): Rule[] =>
     ...LOCAL_POLICIES.flatMap((p) => p.rules.map((r) => ruleOfLine(r, { state: p.state, gov: p.agency, entity: [p.entity] }))),
     ...allRoutes().map(ruleOfRoute),
     ...researched(),
+    ...RESEARCH_ROWS.map(ruleOfRow),
     ...homeRules(),
     ...schoolRules(),
     ...EXTRA_RULES.map(ruleOfExtra),
@@ -263,6 +286,14 @@ export function rulesReaching(who: Who, on = today()): RuleStackOf {
     ...(held?.rules ?? []).map((r) => ruleOfLine(r, { state: who.state, gov: held!.agency, entity: [held!.entity] })),
   ].map((r): StackedRule => ({ ...r, reaches: "yes", also: (SAME[r.id] ?? []).flatMap((id) => byKey.get(`route:${id}`) ?? []) }));
   const rest = rulebook().filter((r) => /^(federal|research|home|school|extra):/.test(r.key) && mine(r)).map((r): StackedRule => ({ ...r, reaches: "yes", also: (SAME[r.id] ?? []).flatMap((id) => byKey.get(`route:${id}`) ?? []) }));
+  // A research row that says what a record says joins it, or the line that record is already part of.
+  const said = new Map(RESEARCH_ROWS.filter((r) => r.twins.length).map((r) => [`research:${r.id}`, r.twins.map((id) => `route:${id}`)]));
+  const joined = new Set<string>();
+  for (const r of rest) {
+    const keys = said.get(r.key);
+    const twin = keys && ([...lines, ...rest].find((l) => l.also.some((x) => keys.includes(x.key))) ?? routes.find((x) => keys.includes(x.key)));
+    if (twin) joined.add((twin.also.push(r), r.key));
+  }
   // One found in its own document joins the line that says the same, and otherwise stands by itself.
   const file = who.name ? foundFor(who.state, held?.agency ?? who.name) : null;
   const more = acceptedIn(file).flatMap((x): StackedRule[] => {
@@ -273,7 +304,7 @@ export function rulesReaching(who: Who, on = today()): RuleStackOf {
   });
   const paired = new Set([...lines, ...rest].flatMap((l) => l.also.map((r) => r.key)));
   const order: Layer[] = ["federal", "state", "local"];
-  const rules = [...rest.filter((r) => r.how !== "research"), ...lines, ...routes.filter((r) => !paired.has(r.key)), ...more, ...rest.filter((r) => r.how === "research")]
+  const rules = [...rest.filter((r) => r.how !== "research"), ...lines, ...routes.filter((r) => !paired.has(r.key)), ...more, ...rest.filter((r) => r.how === "research" && !joined.has(r.key))]
     .map((r) => (r.layer === "state" && r.fit === "floor" ? { ...r, fit: state } : r))
     .sort((a, b) => order.indexOf(a.layer) - order.indexOf(b.layer) || Number(a.fit === "example") - Number(b.fit === "example") || (a.amount?.from ?? 0) - (b.amount?.from ?? 0));
   const differences = DIFFERENCES.filter((d) => d.state === who.state && d.entity === who.entity && (d.gov === null || d.gov === held?.agency));

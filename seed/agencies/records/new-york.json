@@ -889,7 +889,9 @@
   {
    "id": "gov_ny_port-authority-of-new-york-and-new-jersey",
    "name": "Port Authority of New York and New Jersey",
-   "also_called": [],
+   "also_called": [
+    "PANYNJ"
+   ],
    "jurisdiction": {
     "state": "NY",
     "kind": "special_district",
@@ -898,13 +900,95 @@
     "people": null
    },
    "local": {
-    "status": "not_found",
-    "read_on": null,
-    "looked_on": "2026-12-25",
-    "found": "The authority's guide for vendors says it advertises for bids whenever practical, and gives no amount where that starts."
+    "status": "read",
+    "read_on": "2026-12-26",
+    "looked_on": null,
+    "found": null
    },
-   "limits": null,
-   "local_rules": [],
+   "limits": [
+    {
+     "amount": "Up to $500,000",
+     "from": 0,
+     "needs": "No quotes needed",
+     "set_by": [
+      "local"
+     ],
+     "approver": "Executive director"
+    },
+    {
+     "amount": "Over $500,000, up to $1,500,000",
+     "from": 500000,
+     "needs": "Quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": "Executive director"
+    },
+    {
+     "amount": "Over $1,500,000",
+     "from": 1500000,
+     "needs": "A formal bid",
+     "set_by": [
+      "state",
+      "local"
+     ],
+     "approver": "Executive director"
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:pny-director",
+     "topic": "approve",
+     "text": "The executive director approves up to $2,500,000, counting renewals and extensions.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "Executive director",
+     "quote": "contract, or purchase order (inclusive of any renewal or extension) is not in excess of $2,500,000",
+     "cite": null,
+     "url": "https://www.panynj.gov/content/dam/corporate/governance-&-ethics/by-laws-pdfs/by-laws-pa.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:pny-coop",
+     "topic": "contract",
+     "text": "A government co-op contract can stand in for an advertised bid.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "or through cooperative governmental purchasing arrangements",
+     "cite": null,
+     "url": "https://www.panynj.gov/content/dam/corporate/governance-&-ethics/by-laws-pdfs/by-laws-pa.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:pny-compete",
+     "topic": "amount",
+     "text": "Over $500,000 and up to $1,500,000, the executive director can award only after competitive bids or proposals.",
+     "from": 500000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "$500,000 but not in excess of $1,500,000, unless the agreement, contract, or purchase order is awarded to the lowest qualified bidder",
+     "cite": null,
+     "url": "https://www.panynj.gov/content/dam/corporate/governance-&-ethics/by-laws-pdfs/by-laws-pa.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:pny-formal",
+     "topic": "amount",
+     "text": "Over $1,500,000, the executive director can award only to the lowest qualified bidder after a public advertisement, or through a co-op.",
+     "from": 1500000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "unless the agreement, contract, or purchase order is awarded to the lowest qualified bidder after public advertisement, or through cooperative governmental purchasing arrangements",
+     "cite": null,
+     "url": "https://www.panynj.gov/content/dam/corporate/governance-&-ethics/by-laws-pdfs/by-laws-pa.pdf",
+     "read": "checked"
+    }
+   ],
    "disagreements": [],
    "coops": [
     {
@@ -948,23 +1032,21 @@
    },
    "documents": [
     {
-     "label": "Its purchasing page",
-     "url": "https://www.panynj.gov/content/dam/port-authority/pdfs/become-a-vendor/guide-to-procurement.pdf",
-     "dated": null,
-     "saved_as": "research/documents/new-york/port-authority-of-new-york-and-new-jersey-a-guide-to-procurement-at-the-port-authority-of-new-york-and-new-jerse.pdf",
-     "read": "not_opened"
+     "label": "By-Laws of the Port Authority of New York and New Jersey, article X",
+     "url": "https://www.panynj.gov/content/dam/corporate/governance-&-ethics/by-laws-pdfs/by-laws-pa.pdf",
+     "dated": "September 20, 2012",
+     "saved_as": "research/documents/new-york/port-authority-of-new-york-and-new-jersey-by-laws.pdf",
+     "read": "checked"
     }
    ],
    "waiting": null,
-   "notes": [],
+   "notes": [
+    "This copy of the by-laws is corrected to September 20, 2012. Ask the authority's Procurement Department for the current amounts."
+   ],
    "missing": [
-    "Port Authority of New York and New Jersey's purchasing page. The authority's guide for vendors says it advertises for bids whenever practical, and gives no amount where that starts.",
-    "Purchasing policy or manual",
-    "The law that set it up, and its board's rules",
-    "Who can sign and approve, by amount",
-    "The vote or agreement to use each co-op",
-    "Rules for spending federal grants",
-    "Purchasing card policy"
+    "What a purchase of $500,000 or less needs. Staff rules set that, and they weren't found.",
+    "Who approves over $2,500,000. The by-laws leave it outside the executive director's authority.",
+    "Whether New York's or New Jersey's bidding law reaches the authority, which the two states made together."
    ],
    "law": {
     "as": "NY special_district",

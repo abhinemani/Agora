@@ -175,7 +175,7 @@
      "label": "King County Procurement of Goods and Services, policy CON 7-24-1-EP",
      "url": "https://kingcounty.gov/-/media/king-county/depts/executive-services/policies/documents/con-7-24-1-ep.pdf",
      "dated": "May 6, 2026",
-     "saved_as": "seed/rules/source/wa-king-county-procurement-of-goods-and-services-con-7-24-1-ep-2026.pdf",
+     "saved_as": null,
      "read": "checked"
     },
     {
@@ -410,7 +410,9 @@
   {
    "id": "gov_wa_tacoma",
    "name": "City of Tacoma",
-   "also_called": [],
+   "also_called": [
+    "Tacoma Public Utilities"
+   ],
    "jurisdiction": {
     "state": "WA",
     "kind": "municipality",
@@ -419,32 +421,166 @@
     "people": 228202
    },
    "local": {
-    "status": "not_found",
-    "read_on": null,
-    "looked_on": "2026-12-25",
-    "found": "The city has a purchasing policy page. Its site couldn't be read."
+    "status": "read",
+    "read_on": "2026-12-26",
+    "looked_on": null,
+    "found": null
    },
    "limits": [
     {
-     "amount": "Up to $40,000",
+     "amount": "Up to $10,000",
      "from": 0,
-     "needs": "3 quotes",
+     "needs": "No quotes needed",
      "set_by": [
-      "state"
+      "local"
      ],
-     "approver": null
+     "approver": "City manager, or the utilities director"
     },
     {
-     "amount": "Over $40,000",
+     "amount": "Over $10,000, up to $40,000",
+     "from": 10000,
+     "needs": "Three quotes",
+     "set_by": [
+      "state",
+      "local"
+     ],
+     "approver": "City manager, or the utilities director"
+    },
+    {
+     "amount": "Over $40,000, up to $50,000",
      "from": 40000,
+     "needs": "Three quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": "City manager, or the utilities director"
+    },
+    {
+     "amount": "Over $50,000, up to $500,000",
+     "from": 50000,
+     "needs": "Quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": "City manager, or the utilities director"
+    },
+    {
+     "amount": "Over $500,000",
+     "from": 500000,
      "needs": "A formal bid",
      "set_by": [
-      "state"
+      "state",
+      "local"
      ],
-     "approver": null
+     "approver": "City council, or the utility board"
     }
    ],
-   "local_rules": [],
+   "local_rules": [
+    {
+     "id": "policy:tcm-small",
+     "topic": "amount",
+     "text": "Up to $10,000, a department can make its own one-time purchases of supplies, materials and some services.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "are delegated purchasing authority less than or equal to $10,000 for non- repetitive purchases of supplies, materials, and limited services",
+     "cite": null,
+     "url": "https://cms.tacoma.gov/Purchasing/COT_Purchasing_Policy_FIN_2.1_01_29_2024.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:tcm-manager",
+     "topic": "approve",
+     "text": "The city manager approves up to $500,000, and the utilities director does for Tacoma Public Utilities.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "City manager, or the utilities director",
+     "quote": "are authorized to approve purchases and to sign contracts and amendments less than or equal to $500,000.",
+     "cite": null,
+     "url": "https://cms.tacoma.gov/Purchasing/COT_Purchasing_Policy_FIN_2.1_01_29_2024.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:tcm-coop",
+     "topic": "contract",
+     "text": "The city joins co-ops and uses other governments' competitively bid contracts, through an interlocal agreement.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "will join cooperative purchasing programs in order to make interlocal purchases using the other governmental agency’s competitively solicited contract.",
+     "cite": null,
+     "url": "https://cms.tacoma.gov/Purchasing/COT_Purchasing_Policy_FIN_2.1_01_29_2024.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:tcm-federal",
+     "topic": "amount",
+     "text": "Purchases with federal money follow the federal rules too.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Supplies and services procurement with federal funds must comply with all applicable federal terms and conditions and contracting requirements contained in 2 Code of Federal Regulations Part 200",
+     "cite": null,
+     "url": "https://cms.tacoma.gov/Purchasing/COT_Purchasing_Policy_FIN_2.1_01_29_2024.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:tcm-three",
+     "topic": "amount",
+     "text": "Over $10,000 and up to $50,000, the city can buy supplies and some services on three written quotes.",
+     "from": 10000,
+     "above": true,
+     "quotes": 3,
+     "approver": null,
+     "quote": "Purchases and contracts for supplies and some services with an estimated cost of less than or equal to $50,000 may be obtained with a competitive three written quote process",
+     "cite": null,
+     "url": "https://cms.tacoma.gov/Purchasing/COT_Purchasing_Policy_FIN_2.1_01_29_2024.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:tcm-unsealed",
+     "topic": "amount",
+     "text": "Over $50,000 and up to $500,000, the city posts a solicitation online. It is usually unsealed.",
+     "from": 50000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "Purchases with an estimated cost of less than or equal to $500,000, are generally conducted as unsealed solicitations",
+     "cite": null,
+     "url": "https://cms.tacoma.gov/Purchasing/COT_Purchasing_Policy_FIN_2.1_01_29_2024.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:tcm-formal",
+     "topic": "amount",
+     "text": "Over $500,000, the city takes sealed bids or proposals, with a newspaper notice.",
+     "from": 500000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "Purchases with an estimated cost over $500,000 shall be conducted as sealed solicitations",
+     "cite": null,
+     "url": "https://cms.tacoma.gov/Purchasing/COT_Purchasing_Policy_FIN_2.1_01_29_2024.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:tcm-council",
+     "topic": "approve",
+     "text": "The city council approves over $500,000, and the Public Utility Board does for Tacoma Public Utilities.",
+     "from": 500000,
+     "above": true,
+     "quotes": null,
+     "approver": "City council, or the utility board",
+     "quote": "has final award approval on all purchases, contracts, and sales of surplus personal property over $500,000",
+     "cite": null,
+     "url": "https://cms.tacoma.gov/Purchasing/COT_Purchasing_Policy_FIN_2.1_01_29_2024.pdf",
+     "read": "checked"
+    }
+   ],
    "disagreements": [],
    "coops": [
     {
@@ -488,24 +624,19 @@
    },
    "documents": [
     {
-     "label": "Its purchasing page",
-     "url": "https://cityoftacoma.org/government/city_departments/finance/procurement_and_payables_division/purchasing/purchasing_policy",
-     "dated": null,
-     "saved_as": "research/documents/seattle/city-of-tacoma-purchasing-glossary.html",
-     "read": "not_opened"
+     "label": "City of Tacoma Purchasing Policy FIN 2.1",
+     "url": "https://cms.tacoma.gov/Purchasing/COT_Purchasing_Policy_FIN_2.1_01_29_2024.pdf",
+     "dated": "January 29, 2024",
+     "saved_as": "research/documents/seattle/city-of-tacoma-purchasing-policy-fin-2-1-january-29-2024.pdf",
+     "read": "checked"
     }
    ],
    "waiting": null,
-   "notes": [],
-   "missing": [
-    "City of Tacoma's purchasing page. The city has a purchasing policy page. Its site couldn't be read.",
-    "Purchasing policy or manual",
-    "City code and charter on purchasing",
-    "Who can sign and approve, by amount",
-    "The vote or agreement to use each co-op",
-    "Rules for spending federal grants",
-    "Purchasing card policy"
+   "notes": [
+    "Up to $200,000, the city can also buy supplies or services without a competition from a business the state certifies as minority-owned or women-owned.",
+    "The amounts leave out sales tax and count shipping."
    ],
+   "missing": [],
    "law": {
     "as": "WA municipality",
     "state": {

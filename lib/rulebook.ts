@@ -250,14 +250,14 @@ export function rulesReaching(who: Who, on = today()): RuleStackOf {
   const h = homeRuleIn(who.state, who.entity);
   const state: Fit = !h ? "floor" : homeRuleOf(who) === "no" ? "floor" : fitOf(h.effect);
   const dated = (r: BuyRoute) => (endedOn(r, on) ? null : onDay(r, on));
-  const records = [...routesOf(who.state, null, who.entity), ...(held ? routesOf(who.state, held.agency) : [])];
+  const records = [...(held?.apart ? [] : routesOf(who.state, null, who.entity)), ...(held ? routesOf(who.state, held.agency) : [])];
   const routes = records.flatMap((raw): StackedRule[] => {
     const r = dated(raw);
     const reach = r ? reaches(r, who) : "no";
     return r && reach !== "no" ? [{ ...ruleOfRoute(r), reaches: reach === "yes" ? "yes" : "check", also: [] }] : [];
   });
   const byKey = new Map(routes.map((r) => [r.key, r]));
-  const mine = (r: Rule) => (r.layer === "federal" || r.reach.state === who.state) && r.reach.gov === null && (!r.reach.entity || r.reach.entity.includes(who.entity)) && (!r.reach.only || reaches({ only: r.reach.only, gov: null, entity: who.entity }, who) !== "no");
+  const mine = (r: Rule) => (r.layer === "federal" || (r.reach.state === who.state && !held?.apart)) && r.reach.gov === null && (!r.reach.entity || r.reach.entity.includes(who.entity)) && (!r.reach.only || reaches({ only: r.reach.only, gov: null, entity: who.entity }, who) !== "no");
   const lines = [
     ...stateLaw(who.state, who.entity).map((r: StateLaw) => ruleOfLine(r, { state: who.state, gov: null, entity: r.entities })),
     ...(held?.rules ?? []).map((r) => ruleOfLine(r, { state: who.state, gov: held!.agency, entity: [held!.entity] })),

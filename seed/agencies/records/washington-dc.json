@@ -567,7 +567,9 @@
   {
    "id": "gov_dc_washington-metropolitan-area-transit-authority",
    "name": "Washington Metropolitan Area Transit Authority",
-   "also_called": [],
+   "also_called": [
+    "WMATA"
+   ],
    "jurisdiction": {
     "state": "DC",
     "kind": "special_district",
@@ -576,13 +578,116 @@
     "people": null
    },
    "local": {
-    "status": "not_found",
-    "read_on": null,
-    "looked_on": "2026-12-25",
-    "found": "The authority's board has given the general manager and the chief procurement officer unlimited buying authority, says its Best Practices Manual of January 18, 2023. The dollar limits are in later sections, and the file no longer opens at its address. In July 2020 the board was asked to raise the no-quote limit to $10,000 and the small purchase limit to $250,000, and nobody has seen the final policy."
+    "status": "read",
+    "read_on": "2026-12-26",
+    "looked_on": null,
+    "found": null
    },
-   "limits": null,
-   "local_rules": [],
+   "limits": [
+    {
+     "amount": "Up to $15,000",
+     "from": 0,
+     "needs": "No quotes needed",
+     "set_by": [
+      "local"
+     ],
+     "approver": "The general manager or the chief procurement officer"
+    },
+    {
+     "amount": "Over $15,000, up to $350,000",
+     "from": 15000,
+     "needs": "Quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": "The general manager or the chief procurement officer"
+    },
+    {
+     "amount": "Over $350,000, under $15,000,000",
+     "from": 350000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": "The general manager or the chief procurement officer"
+    },
+    {
+     "amount": "$15,000,000 or more",
+     "from": 15000000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": "The board's finance committee"
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:wma-micro",
+     "topic": "amount",
+     "text": "Up to $15,000, no competing quotes are needed if the price is fair and reasonable. For construction under the federal wage law the line is $2,000.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "may be awarded without obtaining competitive quotes, if the Contracting Officer considers the price to be fair and reasonable",
+     "cite": null,
+     "url": "https://www.wmata.com/content/dam/wmata-com/migrated-assets/business/procurement/upload/best-practices-manual.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:wma-cpo",
+     "topic": "approve",
+     "text": "The board gave the general manager and the chief procurement officer authority to buy with no limit.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The general manager or the chief procurement officer",
+     "quote": "the Board of Directors has delegated unlimited procurement authority to the General Manager & Chief Executive Officer and the Chief Procurement Officer",
+     "cite": null,
+     "url": "https://www.wmata.com/content/dam/wmata-com/migrated-assets/business/procurement/upload/best-practices-manual.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:wma-simple",
+     "topic": "amount",
+     "text": "Over $15,000 and up to $350,000, the authority uses its simplified steps and seeks as much competition as is practical.",
+     "from": 15000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "the Authority will promote competition to the maximum extent practicable",
+     "cite": null,
+     "url": "https://www.wmata.com/content/dam/wmata-com/migrated-assets/business/procurement/upload/best-practices-manual.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:wma-formal",
+     "topic": "amount",
+     "text": "Over $350,000, the simplified steps can't be used and the authority runs a formal competition. The line follows federal rules, whoever pays.",
+     "from": 350000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "simplified acquisition threshold shall be in accordance with federal law, as published at 2 CFR 200 (currently $350,000) for both Federally funded and Operating funded procurements",
+     "cite": null,
+     "url": "https://www.wmata.com/content/dam/wmata-com/migrated-assets/business/procurement/upload/best-practices-manual.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:wma-board",
+     "topic": "approve",
+     "text": "New awards of $15 million or more go to the board's finance and capital committee first. So do sole-source contracts of $500,000 or more.",
+     "from": 15000000,
+     "above": false,
+     "quotes": null,
+     "approver": "The board's finance committee",
+     "quote": "for new awards of $15 million or more",
+     "cite": null,
+     "url": "https://www.wmata.com/content/dam/wmata-com/migrated-assets/about/board/meetings/board-pdfs/upload/3a-procurement-activity-concurrence.pdf",
+     "read": "checked"
+    }
+   ],
    "disagreements": [],
    "coops": [
     {
@@ -615,29 +720,55 @@
    },
    "documents": [
     {
-     "label": "Its purchasing page",
-     "url": "https://www.wmata.com/business/procurement/upload/Best-Practices-Manual_Version-4-signed.pdf",
-     "dated": null,
-     "saved_as": null,
-     "read": "not_opened"
+     "label": "WMATA Procurement and Materials Best Practices Manual, revision 10",
+     "url": "https://www.wmata.com/content/dam/wmata-com/migrated-assets/business/procurement/upload/best-practices-manual.pdf",
+     "dated": "May 28, 2026",
+     "saved_as": "research/documents/washington-dc/washington-metropolitan-area-transit-authority-wma-procurement-and-materials-best-practices-manual.pdf",
+     "read": "checked"
+    },
+    {
+     "label": "WMATA board, procurement activity concurrence",
+     "url": "https://www.wmata.com/content/dam/wmata-com/migrated-assets/about/board/meetings/board-pdfs/upload/3a-procurement-activity-concurrence.pdf",
+     "dated": "January 29, 2026",
+     "saved_as": "research/documents/washington-dc/washington-metropolitan-area-transit-authority-wma-board-procurement-activity-concurrence.pdf",
+     "read": "checked"
     }
    ],
    "waiting": null,
-   "notes": [],
-   "missing": [
-    "Washington Metropolitan Area Transit Authority's purchasing page. The authority's board has given the general manager and the chief procurement officer unlimited buying authority, says its Best Practices Manual of January 18, 2023. The dollar limits are in later sections, and the file no longer opens at its address. In July 2020 the board was asked to raise the no-quote limit to $10,000 and the small purchase limit to $250,000, and nobody has seen the final policy.",
-    "Purchasing policy or manual",
-    "The law that set it up, and its board's rules",
-    "Who can sign and approve, by amount",
-    "The vote or agreement to use each co-op",
-    "Rules for spending federal grants",
-    "Purchasing card policy"
+   "notes": [
+    "Maryland, Virginia and the District of Columbia made this authority by compact, and section 73 of the compact covers how it buys. So Agora doesn't lay D.C. purchasing law over these rules."
    ],
+   "missing": [],
    "law": {
     "as": "DC special_district",
     "state": {
      "more": [],
-     "not": []
+     "not": [
+      "route:wdc-small",
+      "route:wdc-quotes",
+      "route:wdc-sole",
+      "route:wdc-emergency",
+      "route:wdc-coop",
+      "route:wdc-gsa",
+      "route:wdc-dcss",
+      "route:wdc-human",
+      "route:wdc-ex-art",
+      "route:wdc-ex-legal",
+      "route:wdc-ex-copyright",
+      "route:wdc-ex-members",
+      "route:wdc-ex-entertain",
+      "route:wdc-ex-training",
+      "route:wdc-ex-software",
+      "route:wdc-ex-transit",
+      "route:wdc-ex-public",
+      "route:wdc-ex-postage",
+      "route:wdc-ex-ads",
+      "route:wdc-ex-fairs",
+      "route:wdc-ex-venues",
+      "route:wdc-ex-subs",
+      "route:wdc-ex-tickets",
+      "research:DC-bids"
+     ]
     },
     "federal": {
      "more": [],

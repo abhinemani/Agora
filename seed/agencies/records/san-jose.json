@@ -405,18 +405,27 @@
     "people": 20471
    },
    "local": {
-    "status": "not_found",
-    "read_on": null,
-    "looked_on": "2026-12-25",
-    "found": "The district's purchasing page gives no dollar limits. Only its purchasing department can issue purchase orders."
+    "status": "read",
+    "read_on": "2026-12-26",
+    "looked_on": null,
+    "found": null
    },
    "limits": [
     {
-     "amount": "Up to $119,100",
+     "amount": "Up to $25,000",
      "from": 0,
-     "needs": "No state bid",
+     "needs": "No quotes needed",
      "set_by": [
-      "state"
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $25,000, up to $119,100",
+     "from": 25000,
+     "needs": "Three quotes",
+     "set_by": [
+      "local"
      ],
      "approver": null
     },
@@ -425,12 +434,40 @@
      "from": 119100,
      "needs": "A formal bid",
      "set_by": [
-      "state"
+      "state",
+      "local"
      ],
      "approver": null
     }
    ],
-   "local_rules": [],
+   "local_rules": [
+    {
+     "id": "policy:esu-three",
+     "topic": "amount",
+     "text": "From $25,001 to $119,100, equipment, materials and supplies need three written quotes.",
+     "from": 25000,
+     "above": true,
+     "quotes": 3,
+     "approver": null,
+     "quote": "$25,001 - $119,100 Three (3) Written Quotes",
+     "cite": null,
+     "url": "https://esuhsd.org/Community/Purchasing",
+     "read": "checked"
+    },
+    {
+     "id": "policy:esu-formal",
+     "topic": "amount",
+     "text": "Over $119,100, the district runs a formal written solicitation. The state changes this figure each January.",
+     "from": 119100,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "Three (3) Written Quotes Over $119,100",
+     "cite": null,
+     "url": "https://esuhsd.org/Community/Purchasing",
+     "read": "checked"
+    }
+   ],
    "disagreements": [],
    "coops": [
     {
@@ -485,23 +522,19 @@
    },
    "documents": [
     {
-     "label": "Its purchasing page",
-     "url": "https://www.esuhsd.org/Community/Purchasing/General-Purchasing/index.html",
-     "dated": null,
-     "saved_as": "research/documents/san-jose/east-side-union-high-school-district-general-purchasing-page.html",
-     "read": "not_opened"
+     "label": "East Side Union High School District Purchasing page",
+     "url": "https://esuhsd.org/Community/Purchasing",
+     "dated": "2026",
+     "saved_as": "research/documents/san-jose/east-side-union-high-school-district-purchasing-page.html",
+     "read": "checked"
     }
    ],
    "waiting": null,
-   "notes": [],
+   "notes": [
+    "The figure is the state's own bid limit for school districts, which changes each January."
+   ],
    "missing": [
-    "East Side Union High School District's purchasing page. The district's purchasing page gives no dollar limits. Only its purchasing department can issue purchase orders.",
-    "Board policy on purchasing",
-    "Purchasing policy or manual",
-    "Who can sign and approve, by amount",
-    "The vote or agreement to use each co-op",
-    "Rules for spending federal grants",
-    "Purchasing card policy"
+    "What the district asks for up to $25,000, and who approves at each amount."
    ],
    "law": {
     "as": "CA school_district",

@@ -13001,18 +13001,36 @@
     "people": 135983
    },
    "local": {
-    "status": "not_found",
-    "read_on": null,
-    "looked_on": "2026-12-25",
-    "found": "The city's purchasing pages returned an error, and no posted policy was found."
+    "status": "read",
+    "read_on": "2026-12-26",
+    "looked_on": null,
+    "found": null
    },
    "limits": [
     {
-     "amount": "Up to $100,000",
+     "amount": "Under $3,000",
      "from": 0,
-     "needs": "No state bid",
+     "needs": "Quotes",
      "set_by": [
-      "state"
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "From $3,000, under $50,000",
+     "from": 3000,
+     "needs": "Quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "From $50,000, up to $100,000",
+     "from": 50000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
      ],
      "approver": null
     },
@@ -13021,12 +13039,53 @@
      "from": 100000,
      "needs": "A formal bid",
      "set_by": [
-      "state"
+      "state",
+      "local"
      ],
      "approver": null
     }
    ],
-   "local_rules": [],
+   "local_rules": [
+    {
+     "id": "policy:lew-verbal",
+     "topic": "amount",
+     "text": "Up to $1,000, the city takes quotes by phone or in person.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Verbal quotations are taken for items valued up to $1,000.",
+     "cite": null,
+     "url": "https://www.cityoflewisville.com/city-hall/city-departments/purchasing/how-to-do-business",
+     "read": "checked"
+    },
+    {
+     "id": "policy:lew-written",
+     "topic": "amount",
+     "text": "From $3,000 to $50,000, written quotes are required. The page sets no number.",
+     "from": 3000,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Written quotations are required for items valued between $3,000 and $50,000.",
+     "cite": null,
+     "url": "https://www.cityoflewisville.com/city-hall/city-departments/purchasing/how-to-do-business",
+     "read": "checked"
+    },
+    {
+     "id": "policy:lew-formal",
+     "topic": "amount",
+     "text": "At $50,000 or more, the city takes formal sealed bids.",
+     "from": 50000,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Formal sealed bids are required for all goods and services costing $50,000 or more.",
+     "cite": null,
+     "url": "https://www.cityoflewisville.com/city-hall/city-departments/purchasing/how-to-do-business",
+     "read": "checked"
+    }
+   ],
    "disagreements": [],
    "coops": [
     {
@@ -13125,11 +13184,11 @@
    },
    "documents": [
     {
-     "label": "Its purchasing page",
+     "label": "City of Lewisville, How to do business",
      "url": "https://www.cityoflewisville.com/city-hall/city-departments/purchasing/how-to-do-business",
      "dated": null,
      "saved_as": "research/documents/dallas-fort-worth/city-of-lewisville-how-to-do-business-web-page-located-not-read.html",
-     "read": "not_opened"
+     "read": "checked"
     },
     {
      "label": "Another page to save by hand",
@@ -13147,14 +13206,14 @@
     }
    ],
    "waiting": null,
-   "notes": [],
+   "notes": [
+    "This is the city's web page. Its written policy wasn't found.",
+    "The state's own bidding line rose to $100,000 on September 1, 2025. Ask whether this one has."
+   ],
    "missing": [
-    "City of Lewisville's purchasing page. The city's purchasing pages returned an error, and no posted policy was found.",
-    "City code and charter on purchasing. Nothing turned up on the agency's own site or in its published code.",
-    "Who can sign and approve, by amount. Nothing turned up on the agency's own site or in its published code.",
-    "The vote or agreement to use each co-op. Nothing turned up on the agency's own site or in its published code.",
-    "Rules for spending federal grants. Nothing turned up on the agency's own site or in its published code.",
-    "Purchasing card policy. Nothing turned up on the agency's own site or in its published code.",
+    "What the city asks for between $1,000 and $3,000, and how many written quotes it wants.",
+    "Who approves at each amount, and the city's rule on co-ops.",
+    "Purchasing policy or manual. Site returned an error. Save the page; its title suggests it explains quotes and bids to sellers.",
     "Another page to save by hand. Site returned an error. Save the page and any policy it links to.",
     "Another page to save by hand. Agenda host returned an error. In a browser, search this calendar for \"purchasing policy\" from August 2025 on."
    ],
@@ -15380,7 +15439,8 @@
    ],
    "waiting": null,
    "notes": [
-    "This is the October 2023 policy, and the city changed it in March 2025. State law has asked for a bid only above $100,000 since September 1, 2025, so the city's $50,000 line may have moved. Ask purchasing."
+    "This is the October 2023 policy, and the city changed it in March 2025. State law has asked for a bid only above $100,000 since September 1, 2025, so the city's $50,000 line may have moved. Ask purchasing.",
+    "Purchases over $25,000 are reported to the city council each month."
    ],
    "missing": [
     "The March 2025 version of this policy. The research found that the city changed it then, and Agora has only the October 2023 one."

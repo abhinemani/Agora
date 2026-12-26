@@ -957,17 +957,15 @@ export const METRO_MORE_GAPS: LocalGap[] = [
   // New York
   { agency: "Hudson County", state: "NJ", looked_on: "2026-12-25", found: "No purchasing document turned up for the county.", url: null },
   { agency: "New York City Department of Education", state: "NY", looked_on: "2026-12-25", found: "The department's Procurement Policy and Procedures didn't turn up.", url: "https://infohub.nyced.org/in-our-schools/working-with-the-doe/vendors" },
-  { agency: "Port Authority of New York and New Jersey", state: "NY", looked_on: "2026-12-25", found: "The authority's guide for vendors says it advertises for bids whenever practical, and gives no amount where that starts.", url: "https://www.panynj.gov/content/dam/port-authority/pdfs/become-a-vendor/guide-to-procurement.pdf" },
   // Philadelphia
   { agency: "Montgomery County", state: "PA", looked_on: "2026-12-25", found: "The county's site is closed to automated readers, and no purchasing policy turned up in a search.", url: "https://www.montgomerycountypa.gov/495/Procurement" },
-  { agency: "Southeastern Pennsylvania Transportation Authority", state: "PA", looked_on: "2026-12-25", found: "No procurement manual or dollar limit turned up.", url: "https://www.septa.org/procurement/" },
+  { agency: "Southeastern Pennsylvania Transportation Authority", state: "PA", looked_on: "2026-12-25", found: "Its procurement page was read and gives no dollar limit. No procurement manual turned up.", url: "https://www5.septa.org/business/procurement/" },
   // San Antonio
   { agency: "Northside Independent School District", state: "TX", looked_on: "2026-12-25", found: "The district's manual for federal money, dated July 1, 2025, has a purchasing section. The file no longer opens at its address.", url: "https://www.nisd.net/sites/default/files/attachments/file/2025/nisd-edgar-manual-20250701.pdf" },
   { agency: "VIA Metropolitan Transit", state: "TX", looked_on: "2026-12-25", found: "No purchasing document turned up for the agency.", url: null },
   // San Francisco
   { agency: "Alameda County", state: "CA", looked_on: "2026-12-25", found: "The county's goods and services manual is posted. Its site couldn't be read.", url: "https://aspawebq.acgov.org/gsa/documents/GoodsServicesPPManual.pdf" },
   // Seattle
-  { agency: "City of Tacoma", state: "WA", looked_on: "2026-12-25", found: "The city has a purchasing policy page. Its site couldn't be read.", url: "https://cityoftacoma.org/government/city_departments/finance/procurement_and_payables_division/purchasing/purchasing_policy" },
   // Tampa
   { agency: "City of St. Petersburg", state: "FL", looked_on: "2026-12-25", found: "The city's site is closed to automated readers.", url: "https://stpete.org/business/procurement/supplier_resources.php" },
   // Washington DC
@@ -1019,7 +1017,6 @@ export const METRO_MORE_GAPS: LocalGap[] = [
   { agency: "Central Ohio Transit Authority", state: "OH", looked_on: "2026-12-25", found: "No procurement policy or manual turned up. The authority's procurement page is here.", url: "https://www.cota.com/community-business/procurement/" },
   { agency: "Columbus Regional Airport Authority", state: "OH", looked_on: "2026-12-25", found: "No purchasing rules turned up for the authority.", url: "https://flycolumbus.com/wp-content/uploads/2023/11/20191122074451-lck-dbe-program-8-23-19.pdf" },
   // Oklahoma City
-  { agency: "City of Norman", state: "OK", looked_on: "2026-12-25", found: "The city's bids page lists open bids only. No purchasing policy was found.", url: "https://www.normanok.gov/businesses/bids-rfps-rfqs" },
   { agency: "Oklahoma County", state: "OK", looked_on: "2026-12-25", found: "The county's bidding guidelines give no dollar limits. Oklahoma counties buy under state law, and the county commissioners sign the award letter.", url: "https://oklahomacounty.org/Portals/0/Bidding%20Guidelines_OklahomaCounty-Purchasing_1.pdf" },
   { agency: "Central Oklahoma Transportation and Parking Authority", state: "OK", looked_on: "2026-12-25", found: "No purchasing policy was found. The agency is a public trust of Oklahoma City.", url: "https://www.embarkok.com/procurement-opportunities" },
   // Orlando

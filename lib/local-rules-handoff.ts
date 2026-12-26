@@ -110,7 +110,7 @@ export const HANDOFF_POLICIES: LocalPolicy[] = [
       { id: "bur-coop-price", kind: "coop", step: "Attach proof that the co-op price is competitive with the current market.", from: 50_000, above: true, text: "A co-op quote over $50,000 needs written proof of the steps taken to check that its price is competitive.", quote: "Cooperative quotes that exceed $50,000 must also be accompanied by documentation of steps taken to provide assurance that the cooperative price is competitive with current market pricing.", source: BURLESON },
     ],
     missing: ["The March 2025 version of this policy. The research found that the city changed it then, and Agora has only the October 2023 one."],
-    notes: ["This is the October 2023 policy, and the city changed it in March 2025. State law has asked for a bid only above $100,000 since September 1, 2025, so the city's $50,000 line may have moved. Ask purchasing."],
+    notes: ["This is the October 2023 policy, and the city changed it in March 2025. State law has asked for a bid only above $100,000 since September 1, 2025, so the city's $50,000 line may have moved. Ask purchasing.", "Purchases over $25,000 are reported to the city council each month."],
   },
   {
     agency: "Deer Valley Unified School District 97", state: "AZ", entity: "school_district", aka: ["Deer Valley Unified School District", "Deer Valley USD 97"], metro: "Phoenix", read_on: READ, main: DEER_VALLEY,

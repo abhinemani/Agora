@@ -1,7 +1,7 @@
 /**
  * Compares every local rule's quote with the document it came from, word for word, where that
  * document is saved in the repository. Run `npm run build:agencies` first: the agency records say
- * which file belongs to which address. Needs `pdftotext` (poppler-utils).
+ * which file belongs to which address. Needs `pdftotext` (poppler-utils) and `unzip`.
  *
  *   npm run check:quotes             every rule marked as checked
  *   npm run check:quotes -- --once   rules read only once, to find those that can be marked checked
@@ -36,6 +36,9 @@ function textOf(file: string): string {
   } else if (/\.(html?|txt|md)$/.test(file)) {
     const raw = readFileSync(file, "utf8").replace(/<(script|style)[\s\S]*?<\/\1>/g, " ").replace(/<[^>]+>/g, " ");
     text = plain(raw.replace(/&#(\d+);/g, (_, n) => String.fromCodePoint(Number(n))).replace(/&[a-z]+;/g, " "));
+  }
+  if (file.endsWith(".docx")) {
+    text = plain(execFileSync("unzip", ["-p", file, "word/document.xml"], { maxBuffer: 1 << 28 }).toString().replace(/<[^>]+>/g, "").replace(/&[a-z]+;/g, " "));
   }
   texts.set(file, text);
   return text;

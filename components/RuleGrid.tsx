@@ -80,7 +80,7 @@ export function RuleGrid({ grid, coop }: { grid: Grid; coop: boolean }) {
             <dt className="text-ui-2xs font-bold tabular-nums text-ink">{c.amount}</dt>
             <dd className="mt-1 text-ui-xs leading-relaxed text-ink sm:mt-0">
               <span className="font-bold">{c.title}</span> + {c.approver ?? "approval, which isn't on file"}
-              {c.steps.length > 3 ? ` + the ${c.steps.length} added steps above` : c.steps.map((x) => ` + ${/^Form \d/.test(x) ? x : x.charAt(0).toLowerCase() + x.slice(1)}`)}
+              {c.steps.length > 3 ? ` + the ${c.steps.length} added steps above` : c.steps.map((x) => ` + ${/^(Form \d|\w+'s |\S+[A-Z])/.test(x) ? x : x.charAt(0).toLowerCase() + x.slice(1)}`)}
             </dd>
           </div>
         ))}

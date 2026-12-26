@@ -2,7 +2,7 @@
 // figures that change on a date, which governments a rule reaches, and conditions still to be confirmed. The governments
 // are real and the purchases are made up.
 
-import { readFileSync } from "node:fs";
+import { existsSync, readFileSync } from "node:fs";
 import { INDEX_FILE, documentIndex } from "../scripts/document-index-build";
 import { allRoutes, PATHS, deepStates, fitRoutes, limitsFor, localGovs, missingFor, routesOf, waysFor } from "../lib/buy-routes";
 import { agencyRecord } from "../lib/agency-record";
@@ -875,5 +875,37 @@ export const RULE_LIMIT_CASES: Case[] = [
       };
     },
     expect: [is<Record<string, string[]>>("nothing stray, nothing unmarked", (v) => Object.values(v).every((x) => !x.length))],
+  },
+  {
+    id: "limits.guard.saved-documents",
+    task: "rules_read",
+    title: "The saved documents add what six agencies allow beyond their bid limits, and every saved document has a reading status",
+    canned: {},
+    run: async () => {
+      const nyc = gov("City of New York", "NY");
+      const lac = gov("Los Angeles County", "CA", "county");
+      const cps = gov("Chicago Public Schools", "IL", "school_district");
+      const cta = gov("Chicago Transit Authority", "IL", "special_district");
+      const at = (who: Who, item: string, total: number, id: string) => fitOf(who, item, total, id)?.fit ?? "none";
+      const line = (agency: string, id: string) => LOCAL_POLICIES.find((p) => p.agency === agency)?.rules.find((r) => r.id === id)?.from;
+      const log = readFileSync("research/document-reading.csv", "utf8").trim().split("\n").slice(1).map((l) => l.split(",")[0]);
+      return {
+        mwbe: [1_500_000, 1_500_001].map((n) => at(nyc, "minority-owned businesses", n, "nyc-mwbe")).join(),
+        certified: [5_000, 24_999, 25_000].map((n) => at(lac, "certified small businesses", n, "lac-certified")).join(),
+        software: [at(cps, "software", 60_000, "cps-technology"), at(cps, "office chairs", 60_000, "cps-technology")].join(),
+        apart: [at(gov("City of Chicago", "IL"), "office chairs", 60_000, "cta-piggyback"), at(gov("City of Houston", "TX"), "office chairs", 60_000, "tmp-coop")].join(),
+        transit: at(cta, "office chairs", 60_000, "cta-piggyback"),
+        lines: [line("City of New York", "nyc-small"), line("Los Angeles County", "lac-formal"), line("Chicago Transit Authority", "cta-board")].join(),
+        log: String(log.length === new Set(log).size && log.every((f) => existsSync(f))),
+      };
+    },
+    expect: [
+      is<S>("New York City to buy from a certified firm up to $1.5 million, and no further", (v) => v.mwbe === "if,closed"),
+      is<S>("Los Angeles County's certified small business rule to hold from $5,001 to $24,999", (v) => v.certified === "closed,if,closed"),
+      is<S>("Chicago's schools' software rule for software alone", (v) => v.software === "if,none"),
+      is<S>("one agency's rule never given to another in the same place", (v) => v.apart === "none,none" && v.transit !== "none"),
+      is<S>("the three corrected limits", (v) => v.lines === "20000,10000,250000"),
+      is<S>("each saved document listed once in the reading record", (v) => v.log === "true"),
+    ],
   },
 ];

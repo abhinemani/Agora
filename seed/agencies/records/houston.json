@@ -411,6 +411,71 @@
      "read": "checked"
     },
     {
+     "id": "route:hou-emergency",
+     "topic": "special",
+     "text": "The chief procurement officer may sign a contract without competition when a threat to health or safety, a repair, a serious disruption or the city's records can't wait.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "Over $50,000, city council approves it, before the order if at all possible.",
+     "quote": "execute contracts without the use of a competitive method without prior approval of city council when procurements are necessary",
+     "cite": "AP 5-11, 5.1.1",
+     "url": "https://houstontx.gov/policies/adminpolicies/5-11.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:hou-sole",
+     "topic": "special",
+     "text": "A purchase can skip competition when it must match what the city has, nothing equivalent exists, only one source will do, or the city has standardized on it after competing it.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The chief procurement officer approves it. Over $50,000, city council approves it before the order.",
+     "quote": "Sole source purchases are permissible under the following circumstances",
+     "cite": "AP 5-11, 5.3.1",
+     "url": "https://houstontx.gov/policies/adminpolicies/5-11.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:hou-coop",
+     "topic": "contract",
+     "text": "The city can buy through a co-op it belongs to, at the best value it can get.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Determine whether the City is a member of a cooperative purchasing program through which the goods or services may be purchased.",
+     "cite": "AP 5-11, 5.4.1.1",
+     "url": "https://houstontx.gov/policies/adminpolicies/5-11.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:hou-interlocal",
+     "topic": "contract",
+     "text": "The city can buy through an agreement with another government. If one isn't in place, city council approves a new one first.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "City council approves a purchase over $50,000, unless the agreement's ordinance says otherwise.",
+     "quote": "SPD identifies whether an interlocal agreement exists through which the goods or services may be purchased",
+     "cite": "AP 5-11, 5.5.1",
+     "url": "https://houstontx.gov/policies/adminpolicies/5-11.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:hou-design",
+     "topic": "exempt",
+     "text": "These are chosen on their qualifications first, and the price is negotiated after.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The mayor decides whether the choice goes to city council.",
+     "quote": "They must first be evaluated on the basis of demonstrated competence and qualifications with no consideration of price.",
+     "cite": "AP 5-10, 5.1.1.1",
+     "url": "https://houstontx.gov/policies/adminpolicies/5-10.pdf",
+     "read": "checked"
+    },
+    {
      "id": "policy:hou-quotes",
      "topic": "amount",
      "text": "Over $3,000, Houston posts the purchase for informal bids. Where the chief procurement officer lets a department ask for quotes instead, it needs at least three in writing.",
@@ -537,6 +602,13 @@
      "url": "https://houstontx.gov/policies/adminpolicies/5-11.pdf",
      "dated": "December 12, 2022",
      "saved_as": "research/documents/houston/city-of-houston-ap-5-11-exceptions-to-competitive-procurements.pdf",
+     "read": "checked"
+    },
+    {
+     "label": "City of Houston Administrative Policy 5-10, Requests for Qualifications and Proposals",
+     "url": "https://houstontx.gov/policies/adminpolicies/5-10.pdf",
+     "dated": "July 10, 2018",
+     "saved_as": "research/documents/houston/city-of-houston-ap-5-10.pdf",
      "read": "checked"
     },
     {

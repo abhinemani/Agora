@@ -32,6 +32,15 @@ export default async function RulesPage({ searchParams }: { searchParams: Search
         <p className="mt-2 max-w-[62ch] text-body-md text-base-darker">Most things a government needs can be bought without running a bid. The rules say which, and how. Pick a state, then who is buying: school districts often have a law of their own.</p>
       </header>
       <AskRules action="/rules" who="we" item="" cost="" kind="city" states={states} />
+      <p>
+        <Link href="/what-can-i-buy" data-how-link className="flex min-h-[64px] items-center justify-between gap-3 border border-base-light bg-white px-4 py-3 no-underline hover:border-primary sm:px-5">
+          <span>
+            <span className="block text-body-sm font-bold text-ink">What can I buy?</span>
+            <span className="block text-ui-xs text-base-darker">Pick your agency. See what it can buy, up to what amount, who approves and which rule says so.</span>
+          </span>
+          <span aria-hidden className="shrink-0 text-body-md font-bold text-primary">→</span>
+        </Link>
+      </p>
       {deep.length > 0 && (
         <section>
           <h2 className="font-heading text-heading-lg font-bold text-ink">Read down to the city and county</h2>

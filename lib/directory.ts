@@ -105,6 +105,9 @@ export function getGovernment(id: string | undefined | null): DirectoryGovernmen
   return r ? toGovernment(r) : null;
 }
 
+/** Every government the directory lists in a state. */
+export const directoryRows = (state: string): DirectoryGovernment[] => load().rows.filter((r) => r.s === state).map(toGovernment);
+
 /** How many people a government serves: as the buyer gave it, or as the directory has it under the same kind of name. */
 export function peopleIn(buyer: Pick<Buyer, "name" | "state" | "domain" | "directory_id"> & { population?: number | null }): number | null {
   if (buyer.population) return buyer.population;

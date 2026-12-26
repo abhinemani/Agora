@@ -11,12 +11,15 @@ export function DirectorySearch({
   state,
   autoFocus,
   label = "Find your agency",
+  empty = "Not in the directory. Enter it by hand below.",
 }: {
   onPick: (g: DirectoryGovernment) => void;
   placeholder?: string;
   state?: string;
   autoFocus?: boolean;
   label?: string;
+  /** What to say when nothing matches. */
+  empty?: string;
 }) {
   const [q, setQ] = useState("");
   const [results, setResults] = useState<DirectoryGovernment[]>([]);
@@ -88,7 +91,7 @@ export function DirectorySearch({
       </label>
       {open && q.trim().length >= 2 && (
         <ul id="directory-results" role="listbox" className="absolute z-30 mt-1 max-h-80 w-full overflow-auto rounded-md border border-base-lighter bg-white shadow-card">
-          {!results.length && <li className="px-3 py-2 text-sm text-slate">{loading ? "Searching…" : "Not in the directory. Enter it by hand below."}</li>}
+          {!results.length && <li className="px-3 py-2 text-sm text-slate">{loading ? "Searching…" : empty}</li>}
           {results.map((g, i) => (
             <li
               key={g.id}

@@ -1,0 +1,307 @@
+// "What can I buy?": what one government can buy, up to what amount, who approves and why, on federal, state and local
+// rules together (lib/rule-lanes.ts). It opens on the agency this browser or account already named, and otherwise asks once.
+// Naming a thing and a price turns it into the answer for that purchase. Metro areas are a way to browse.
+
+import type { Metadata } from "next";
+import Link from "next/link";
+import { AgencyBox, KeepAgency } from "@/components/AgencyBox";
+import { BuyLadder } from "@/components/BuyLadder";
+import { RuleStack } from "@/components/RuleStack";
+import { govSlug, routesOf } from "@/lib/buy-routes";
+import { agenciesIn, METROS, metroOf, readIn } from "@/lib/metros";
+import { askerFor, askerOf, askersIn, ladderOf, stackOf, type Asker } from "@/lib/rule-lanes";
+import { savedAgency } from "@/lib/session";
+import { allStateRules, stateRule } from "@/lib/state-rules";
+import { dollars } from "@/lib/state-words";
+
+export const metadata: Metadata = {
+  title: "What can I buy? · Agora",
+  description: "What a city, county or school district can buy, up to what amount, who approves it, and which federal, state or local rule says so.",
+  alternates: { canonical: "/what-can-i-buy" },
+};
+
+type Search = Promise<Record<string, string | string[] | undefined>>;
+const PATH = "/what-can-i-buy";
+const one = (v: string | string[] | undefined) => (Array.isArray(v) ? v[0] : v) ?? "";
+const href = (x: Record<string, string | undefined>) => {
+  const q = new URLSearchParams(Object.entries(x).filter((e): e is [string, string] => Boolean(e[1]))).toString();
+  return q ? `${PATH}?${q}` : PATH;
+};
+const h2 = "font-heading text-heading-lg font-bold text-ink";
+const label = "block text-ui-2xs font-bold text-ink";
+const field = "mt-1 h-12 w-full bg-white text-body-md text-ink";
+const link = "font-bold text-primary underline underline-offset-2 hover:text-primary-dark";
+const pick = (on: boolean) => `flex min-h-[44px] items-center border px-3 py-1 text-ui-2xs font-bold no-underline ${on ? "border-primary bg-primary text-white" : "border-base-light bg-white text-ink hover:border-primary"}`;
+const submit = "min-h-[48px] bg-primary px-6 text-ui-xs font-bold text-white hover:bg-primary-dark";
+const short = (n: string) => n.replace(/^(City and County|City|Town) of /, "").replace(/ Independent School District$/, " ISD");
+const KINDS = [["county", "Counties"], ["municipality", "Cities and towns"], ["school_district", "School districts"]] as const;
+
+/** Each one ends differently, so pressing through them teaches how the rules meet. */
+const EXAMPLES: { title: string; text: string; q: Record<string, string> }[] = [
+  { title: "The city is stricter", text: "Dallas, $45,000 of chairs", q: { who: "tx.city-of-dallas", item: "office chairs", cost: "45000" } },
+  { title: "State and city agree", text: "Dallas, $150,000 of chairs", q: { who: "tx.city-of-dallas", item: "office chairs", cost: "150000" } },
+  { title: "A grant changes it", text: "Aurora, $20,000 of chairs", q: { who: "co.city-of-aurora", item: "office chairs", cost: "20000", grant: "1" } },
+  { title: "The city isn't read yet", text: "Fort Worth, $150,000 of chairs", q: { who: "gov_tx_ft-worth", item: "office chairs", cost: "150000" } },
+];
+
+export default async function BuyPage({ searchParams }: { searchParams: Search }) {
+  const q = await searchParams;
+  const saved = await savedAgency();
+  const mine = saved ? askerFor(saved) : null;
+  const looked = askerOf(one(q.who));
+  const asker = looked ?? mine;
+  const own = Boolean(asker && (!looked || looked.key === mine?.key));
+  const item = one(q.item).trim().slice(0, 80);
+  const total = dollars(one(q.cost).slice(0, 14)) || null;
+  const grant = one(q.grant) === "1";
+  const coop = one(q.coop) === "1";
+  const who = own ? undefined : asker?.key;
+  const flags = { ...(grant ? { grant: "1" } : {}), ...(coop ? { coop: "1" } : {}) };
+  const here = { who, ...(item && total ? { item, cost: String(total) } : {}), ...flags };
+  const swap = { grantHref: href({ ...here, grant: grant ? undefined : "1" }), coopHref: href({ ...here, coop: coop ? undefined : "1" }) };
+  const metro = METROS.find((m) => m.id === one(q.metro)) ?? (asker ? metroOf(asker.state, asker.name) : null) ?? METROS[0];
+  const savedAs = saved ? `${saved.name}, ${saved.state}` : null;
+  const one_purchase = asker && item && total ? { item, total } : null;
+
+  return (
+    <div className="mx-auto max-w-4xl space-y-9 pb-12">
+      <header>
+        <h1 className="font-heading text-heading-xl font-bold leading-tight text-ink">What can I buy?</h1>
+        {!asker && <p className="mt-2 max-w-[58ch] text-body-md text-base-darker">What an agency can buy, up to what amount, who approves, and which federal, state or local rule says so.</p>}
+        {saved && !mine && !looked && <p className="mt-2 max-w-[58ch] text-body-sm text-ink">Agora covers cities, counties and school districts so far, not {saved.name}.</p>}
+        {asker ? (
+          <details className="mt-2" data-change-agency>
+            <summary className="flex min-h-[44px] cursor-pointer items-center text-ui-xs font-bold text-primary">{asker.named ? asker.name : asker.said.charAt(0).toUpperCase() + asker.said.slice(1)}. Change agency</summary>
+            <div className="max-w-xl pb-2">
+              <AgencyBox mine={savedAs} label="Where do you work?" />
+              {!own && mine && (
+                <p className="mt-2 text-ui-xs">
+                  <Link href={PATH} className={link}>
+                    Back to {mine.name}
+                  </Link>
+                </p>
+              )}
+            </div>
+          </details>
+        ) : (
+          <div className="mt-5 max-w-xl">
+            <AgencyBox mine={savedAs} label="Where do you work?" />
+            <p className="mt-2 text-ui-2xs text-base-darker">No account needed. Agora remembers it on this device.</p>
+          </div>
+        )}
+      </header>
+
+      {asker && one_purchase && (
+        <>
+          <p className="text-ui-xs">
+            <Link href={href({ who, ...flags })} className={link}>
+              See everything {asker.said} can buy
+            </Link>
+          </p>
+          <RuleStack stack={stackOf({ asker, ...one_purchase, grant, coop })} {...one_purchase} grant={grant} coop={coop} {...swap} />
+        </>
+      )}
+      {asker && !one_purchase && (
+        <BuyLadder ladder={ladderOf({ asker, grant, coop })} grant={grant} coop={coop} {...swap} keep={!own && asker.named ? <KeepAgency buyer={{ name: asker.name, state: asker.state, entity_type: asker.entity, population: null, ...(asker.key.startsWith("gov_") ? { directory_id: asker.key } : {}) }} /> : undefined} />
+      )}
+
+      {asker && (
+        <section id="check" className="scroll-mt-20">
+          <h2 className={h2}>Check one purchase</h2>
+          <p className="mt-1 max-w-[62ch] text-body-sm text-base-darker">What it is can change the answer, not only what it costs.</p>
+          <form action={PATH} data-buy-form className="mt-3 grid gap-4 border border-base-light bg-white p-4 sm:grid-cols-2 sm:p-6">
+            {who && <input type="hidden" name="who" value={who} />}
+            <div>
+              <label htmlFor="buy-item" className={label}>
+                What is it?
+              </label>
+              <input id="buy-item" name="item" required defaultValue={item} key={item} placeholder="office chairs" maxLength={80} className={field} />
+            </div>
+            <div>
+              <label htmlFor="buy-cost" className={label}>
+                About how much?
+              </label>
+              <input id="buy-cost" name="cost" required defaultValue={total ? `$${total.toLocaleString("en-US")}` : ""} key={total} placeholder="$20,000" inputMode="numeric" maxLength={14} className={`${field} tabular-nums`} />
+            </div>
+            <label className="flex min-h-[44px] items-center gap-3 text-body-sm text-ink">
+              <input type="checkbox" name="grant" value="1" defaultChecked={grant} key={`g${grant}`} /> A federal grant pays for it
+            </label>
+            <label className="flex min-h-[44px] items-center gap-3 text-body-sm text-ink">
+              <input type="checkbox" name="coop" value="1" defaultChecked={coop} key={`c${coop}`} /> It is on a co-op&apos;s contract
+            </label>
+            <button type="submit" className={`${submit} sm:col-span-2 sm:justify-self-start`}>
+              Can we buy it?
+            </button>
+          </form>
+        </section>
+      )}
+
+      {asker && !one_purchase && <ByName asker={asker} />}
+
+      <section id="browse" className="scroll-mt-20">
+        <h2 className={h2}>{asker ? "Other agencies" : "Or look around"}</h2>
+        <ul className="mt-3 flex flex-wrap gap-2">
+          {METROS.map((m) => (
+            <li key={m.id}>
+              <Link href={`${href({ who, metro: m.id, ...flags })}#browse`} scroll={false} data-metro={m.id} aria-current={m === metro || undefined} className={pick(m === metro)}>
+                {m.name}
+              </Link>
+            </li>
+          ))}
+        </ul>
+        <Metro id={metro.id} at={asker?.key ?? ""} />
+        <details className="mt-4 border border-base-light bg-white px-4 sm:px-5">
+          <summary className="flex min-h-[52px] cursor-pointer items-center text-body-sm font-bold text-ink">Any other state</summary>
+          <form action={PATH} data-state-form className="flex flex-wrap items-end gap-3 pb-4">
+            <div className="min-w-0 flex-1 basis-56">
+              <label htmlFor="buy-state" className={label}>
+                By state law
+              </label>
+              <select id="buy-state" name="who" className={field}>
+                {allStateRules()
+                  .sort((x, y) => x.state.localeCompare(y.state))
+                  .map((s) => (
+                    <optgroup key={s.code} label={s.state}>
+                      {askersIn(s.code)
+                        .filter((x) => !x.named)
+                        .map((x) => (
+                          <option key={x.key} value={x.key}>
+                            {x.name.replace(/^an? /, "Any ")}
+                          </option>
+                        ))}
+                    </optgroup>
+                  ))}
+              </select>
+            </div>
+            <button type="submit" className={submit}>
+              Show
+            </button>
+          </form>
+        </details>
+      </section>
+
+      {one_purchase && (
+        <section>
+          <h2 className={h2}>See it turn out differently</h2>
+          <ul className="mt-3 grid grid-cols-2 gap-2 lg:grid-cols-4" aria-label="Examples">
+            {EXAMPLES.map((e) => (
+              <li key={e.title}>
+                <Link href={href(e.q)} className="flex h-full min-h-[64px] flex-col border border-base-light bg-white px-3 py-2 no-underline hover:border-primary">
+                  <span className="text-ui-xs font-bold text-ink">{e.title}</span>
+                  <span className="mt-0.5 text-ui-3xs text-base-darker">{e.text}</span>
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
+      <p className="text-ui-3xs leading-relaxed text-base-darker">
+        Agora&apos;s reading of public documents, to help a person ask the right questions. It isn&apos;t legal advice, and the governments named are examples, not customers.{" "}
+        <Link href="/rules" className={link}>
+          Every state&apos;s rules
+        </Link>
+      </p>
+    </div>
+  );
+}
+
+/** A metro's agencies: the ones whose own rules are read, the largest that aren't, and all of them in a list. */
+function Metro({ id, at }: { id: string; at: string }) {
+  const m = METROS.find((x) => x.id === id)!;
+  const all = agenciesIn(m);
+  const read = readIn(m);
+  const top = all.filter((g) => !g.read && g.entity !== "school_district").slice(0, 6);
+  return (
+    <div className="mt-4">
+      <h3 className="text-ui-xs font-bold text-ink">Local rules read</h3>
+      <ul className="mt-2 flex flex-wrap gap-2">
+        {read.map((p) => {
+          const key = `${m.state.toLowerCase()}.${govSlug(p.agency)}`;
+          return (
+            <li key={key}>
+              <Link href={href({ who: key })} aria-current={key === at || undefined} className={pick(key === at)}>
+                {short(p.agency)}
+              </Link>
+            </li>
+          );
+        })}
+      </ul>
+      <h3 className="mt-4 text-ui-xs font-bold text-ink">Not read yet</h3>
+      <p className="text-ui-2xs text-base-darker">
+        Federal and state law only. Agora has read {read.length} of the {all.length} cities, counties and school districts here.
+      </p>
+      <ul className="mt-2 flex flex-wrap gap-2">
+        {top.map((g) => (
+          <li key={g.id}>
+            <Link href={href({ who: g.id })} aria-current={g.id === at || undefined} className={`${pick(g.id === at)} ${g.id === at ? "" : "border-dashed border-base-dark"}`}>
+              {short(g.name)}
+            </Link>
+          </li>
+        ))}
+      </ul>
+      <form action={PATH} data-metro-form className="mt-3 flex flex-wrap items-end gap-3">
+        <div className="min-w-0 flex-1 basis-56">
+          <label htmlFor="buy-metro" className={label}>
+            All {all.length} in {m.name}
+          </label>
+          <select id="buy-metro" name="who" key={m.id} className={field}>
+            {KINDS.map(([kind, name]) => (
+              <optgroup key={kind} label={name}>
+                {all
+                  .filter((g) => g.entity === kind)
+                  .map((g) => (
+                    <option key={g.id} value={g.id}>
+                      {g.name}
+                      {g.read ? " (rules read)" : ""}
+                    </option>
+                  ))}
+              </optgroup>
+            ))}
+          </select>
+        </div>
+        <button type="submit" className={submit}>
+          Show
+        </button>
+      </form>
+    </div>
+  );
+}
+
+/** What the rules let through without a bid by name, whatever it costs: the agency's own list, then its state's. */
+function ByName({ asker }: { asker: Asker }) {
+  const st = asker.state.toLowerCase();
+  const exempt = (gov: string | null) => routesOf(asker.state, gov, gov ? null : asker.entity).filter((r) => r.path === "exempt" && r.use === "rule");
+  const lists = [
+    ...(asker.read ? [{ title: `${short(asker.name)}'s own list`, rows: exempt(asker.name), href: `/rules/${st}/${govSlug(asker.name)}` }] : []),
+    { title: `${stateRule(asker.state)!.state} law's list`, rows: exempt(null), href: `/rules/${st}?as=${asker.entity === "county" ? "county" : asker.entity === "school_district" ? "school" : "city"}` },
+  ].filter((l) => l.rows.length);
+  if (!lists.length) return null;
+  return (
+    <section data-buy-names>
+      <h2 className={h2}>Named as not needing a bid</h2>
+      <p className="mt-1 max-w-[62ch] text-body-sm text-base-darker">The rules let some things through by name. Each has conditions, so read them first.</p>
+      <div className="mt-3 space-y-2">
+        {lists.map((l) => (
+          <details key={l.title} className="border border-base-light bg-white px-4 sm:px-5">
+            <summary className="flex min-h-[52px] cursor-pointer items-center text-body-sm font-bold text-ink">
+              {l.title} ({l.rows.length})
+            </summary>
+            <ul className="list-disc space-y-1 pl-5 text-ui-xs text-ink">
+              {l.rows.map((r) => (
+                <li key={r.id}>
+                  {r.name}
+                  {r.only ? ` (${r.only.charAt(0).toLowerCase() + r.only.slice(1)})` : ""}
+                </li>
+              ))}
+            </ul>
+            <p className="py-4 text-ui-xs">
+              <Link href={l.href} className={link}>
+                Read the conditions on each
+              </Link>
+            </p>
+          </details>
+        ))}
+      </div>
+    </section>
+  );
+}

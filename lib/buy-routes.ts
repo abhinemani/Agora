@@ -330,7 +330,7 @@ export function limitsFor(who: Who, item: string, on = today()): ItemLimits | nu
   const higher = sure.length ? use.find((f) => f.doubt && f.max! > top(sure)) : use[0];
   const moving = use.some((f) => figureMoves(f, on));
   // Home rule is a second reason to check, so it is said beside the first.
-  const doubt = [higher ? reachText(higher.doubt!) : moving ? "The figure on file has been going up, so check the current one." : null, mine ? null : homeRuleDoubt(who)].filter(Boolean).join(" ") || null;
+  const doubt = [higher ? `${sure.length ? `The law has a higher limit too, $${higher.max!.toLocaleString("en-US")}. ` : ""}${reachText(higher.doubt!)}` : moving ? "The figure on file has been going up, so check the current one." : null, mine ? null : homeRuleDoubt(who)].filter(Boolean).join(" ") || null;
 
   const barred = mine && !use.length ? small.find((f) => f.bars) : undefined;
   const named = fits.filter((f) => /^Named/.test(f.why) && !f.doubt);

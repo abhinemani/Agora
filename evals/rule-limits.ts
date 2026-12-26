@@ -1102,18 +1102,19 @@ export const RULE_LIMIT_CASES: Case[] = [
     ],
   },
   {
-    id: "limits.guard.state-agencies-twelve",
+    id: "limits.guard.state-agencies-exceptions",
     task: "rules_read",
-    title: "Twelve more states' agencies get their own exceptions, their cities don't, and Maryland's emergency line holds",
+    title: "More states' agencies get their own exceptions, their cities don't, and Maryland's emergency line holds",
     canned: {},
     run: async () => {
       const at = (st: string, item: string, total: number, id: string, entity: Who["entity"] = "state_agency") => fitOf(gov(`Example Agency of ${st}`, st, entity), item, total, id)?.fit ?? "none";
-      const sole = { AL: "als", HI: "his", MD: "mds", MS: "mss", NJ: "njs", NY: "nys", PA: "pas" };
-      const shared = { HI: "his-coop", MD: "mds-coop-approval", MI: "mis-coop", NJ: "njs-coop-join", NY: "nys-piggyback", NE: "nes-coop", CO: "cos-coop", IL: "ils-coop" };
+      const sole = { AL: "als", HI: "his", MD: "mds", MS: "mss", NJ: "njs", NY: "nys", PA: "pas", OR: "ors", NC: "ncs" };
+      const shared = { HI: "his-coop", MD: "mds-coop-approval", MI: "mis-coop", NJ: "njs-coop-join", NY: "nys-piggyback", NE: "nes-coop", CO: "cos-coop", IL: "ils-coop", OR: "ors-coop", CT: "cts-coop", FL: "fls-coop", OK: "oks-coop", TN: "tns-coop", MT: "mts-coop", KY: "kys-coop", AZ: "azs-coop", NC: "ncs-coop" };
       return {
         sole: Object.entries(sole).filter(([st, p]) => !/^(if|open)$/.test(at(st, "office chairs", 200_000, `${p}-sole`))).map(([st]) => st).join(),
         cities: Object.entries(sole).filter(([st, p]) => at(st, "office chairs", 200_000, `${p}-sole`, "municipality") !== "none").map(([st]) => st).join(),
         shared: Object.entries(shared).filter(([st, id]) => { const f = fitOf(gov(`Example Agency of ${st}`, st, "state_agency"), "office chairs", 200_000, id); return !f || f.fit === "closed" || !f.asks; }).map(([st]) => st).join(),
+        dakota: at("SD", "office chairs", 200_000, "sds-shared"),
         maryland: [50_000, 50_001].map((n) => at("MD", "generator", n, "mds-emergency")).join(),
       };
     },
@@ -1121,7 +1122,30 @@ export const RULE_LIMIT_CASES: Case[] = [
       is<S>("a sole source rule in each state, never plainly closed", (v) => v.sole === ""),
       is<S>("no state agency rule for a city", (v) => v.cities === ""),
       is<S>("a shared contract is on offer in each state, always with its question", (v) => v.shared === ""),
+      is<S>("a South Dakota agency can use a contract another government bid", (v) => /^(if|open)$/.test(v.dakota!)),
       is<S>("Maryland's emergency rule starts above $50,000", (v) => /^closed,(if|open)$/.test(v.maryland!)),
+    ],
+  },
+  {
+    id: "limits.guard.saved-documents-five",
+    task: "rules_read",
+    title: "Osceola County's exceptions hold, and Brookhaven answers from its 2023 policy, not its 2020 one",
+    canned: {},
+    run: async () => {
+      const at = (name: string, st: string, item: string, total: number, id: string, entity: Who["entity"] = "municipality") => fitOf(gov(name, st, entity), item, total, id)?.fit ?? "none";
+      return {
+        emergency: [100_000, 100_001].map((n) => `${at("City of Brookhaven", "GA", "generator", n, "bkh-emergency-small")}-${at("City of Brookhaven", "GA", "generator", n, "bkh-emergency-large")}`).join(),
+        formal: /50000\b/.test(JSON.stringify(rulesFor({ agency_settings: [] }, { name: "City of Brookhaven", state: "GA" }))) ? "2020" : "2023",
+        renewal: [at("Osceola County", "FL", "software license renewal", 200_000, "osc-software", "county"), at("Osceola County", "FL", "office chairs", 200_000, "osc-software", "county")].join(),
+        shared: at("Osceola County", "FL", "office chairs", 200_000, "osc-share", "county"),
+        neighbor: at("Orange County", "FL", "office chairs", 200_000, "osc-share", "county"),
+      };
+    },
+    expect: [
+      is<S>("no $50,000 line is left from the 2020 policy", (v) => v.formal === "2023"),
+      is<S>("an emergency splits at $100,000", (v) => /^(if|open)-closed,closed-(if|open)$/.test(v.emergency!)),
+      is<S>("a software renewal, and never chairs", (v) => /^(if|open),none$/.test(v.renewal!)),
+      is<S>("a co-op is on offer in Osceola and not next door", (v) => v.shared !== "none" && v.shared !== "closed" && v.neighbor === "none"),
     ],
   },
   {

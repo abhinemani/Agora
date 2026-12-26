@@ -11089,6 +11089,39 @@
    "asks": null
   },
   {
+   "id": "azs-coop",
+   "state": "AZ",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "coop",
+   "name": "Co-op and other governments’ contracts, state agencies",
+   "covers": "The state of Arizona can join a cooperative purchasing agreement with other governments.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "There is an agreement between those taking part.",
+     "quote": "in accordance with an agreement entered into between the participants.",
+     "cite": "A.R.S. § 41-2632(A)"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Any public procurement unit may either participate in, sponsor, conduct or administer a cooperative purchasing agreement to procure any materials, services, professional services, construction or construction services",
+   "cite": "A.R.S. § 41-2632(A)",
+   "source": {
+    "label": "A.R.S. § 41-2632",
+    "url": "https://www.azleg.gov/ars/41/02632.htm",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": "Has the Department of Administration joined this contract?"
+  },
+  {
    "id": "cac-small-works",
    "state": "CA",
    "gov": null,
@@ -25276,6 +25309,80 @@
    "asks": null
   },
   {
+   "id": "cts-coop",
+   "state": "CT",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "coop",
+   "name": "Co-op and other governments’ contracts, state agencies",
+   "covers": "A Connecticut state agency can buy on a contract held by another state, a city or a co-op.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Buy on that contract’s terms.",
+     "quote": "in accordance with the terms and conditions of such contract.",
+     "cite": "Conn. Gen. Stat. § 4a-53(b)"
+    }
+   ],
+   "limits": [],
+   "approver": {
+    "text": "The Commissioner of Administrative Services or a designee approves.",
+    "quote": "with the approval of the Commissioner of Administrative Services or",
+    "cite": "Conn. Gen. Stat. § 4a-53(b)"
+   },
+   "papers": [],
+   "quote": "a person who has a contract to sell such property or services to other state governments, other branches, divisions or departments of this state, political subdivisions of this state, nonprofit organizations or public purchasing consortia",
+   "cite": "Conn. Gen. Stat. § 4a-53(b)",
+   "source": {
+    "label": "Connecticut General Statutes, chapter 58",
+    "url": "https://www.cga.ct.gov/current/pub/chap_058.htm",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": "Has the Department of Administrative Services approved the use of this contract?"
+  },
+  {
+   "id": "cts-waiver",
+   "state": "CT",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "emergency",
+   "name": "Emergencies and unusual markets over $25,000, state agencies",
+   "covers": "Connecticut can waive bids for a state purchase in an emergency or an unusual market.",
+   "things": [],
+   "min": 25000.01,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "The purchase is posted on the state’s website.",
+     "quote": "shall be posted on the Internet web site of the Department of Administrative Services",
+     "cite": "Conn. Gen. Stat. § 4a-58(b)"
+    }
+   ],
+   "limits": [],
+   "approver": {
+    "text": "The Commissioner of Administrative Services waives the bids, and a state committee approves at $100,000 or more.",
+    "quote": "If any such procurement is estimated to cost one hundred thousand dollars or more, such waiver shall be subject to the approval of the Standardization Committee.",
+    "cite": "Conn. Gen. Stat. § 4a-58(b)"
+   },
+   "papers": [],
+   "quote": "Whenever an emergency exists by reason of extraordinary conditions or contingencies that could not reasonably be foreseen and guarded against, or because of unusual trade or market conditions",
+   "cite": "Conn. Gen. Stat. § 4a-58(b)",
+   "source": {
+    "label": "Connecticut General Statutes, chapter 58",
+    "url": "https://www.cga.ct.gov/current/pub/chap_058.htm",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
    "id": "wdc-small",
    "state": "DC",
    "gov": null,
@@ -30461,6 +30568,678 @@
    "asks": null
   },
   {
+   "id": "osc-share",
+   "state": "FL",
+   "gov": "Osceola County",
+   "entity": null,
+   "use": "rule",
+   "path": "coop",
+   "name": "Co-op contracts, Osceola County",
+   "covers": "Osceola County can join a purchase with other governments under an agreement.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "The County may participate in, sponsor, conduct or administer a Solicitation for the Procurement of any Goods, Services, or Construction with one or more eligible governmental agencies, in accordance with an agreement entered into between the participants.",
+   "cite": "Procurement Code § 3.4-1(F)",
+   "source": {
+    "label": "Osceola County Administrative Code, chapter 3, Procurement Code",
+    "url": "https://osceola.org/files/assets/county/v/1/government/policies/admin-code/2024-06-12_chapter-3-procurement-code.pdf",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": "Has the county signed an agreement to take part in this contract?"
+  },
+  {
+   "id": "osc-piggyback",
+   "state": "FL",
+   "gov": "Osceola County",
+   "entity": null,
+   "use": "rule",
+   "path": "piggyback",
+   "name": "Other governments’ contracts, Osceola County",
+   "covers": "Osceola County can use another government’s contract at the same price and terms.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "The other contract was bid and is still active.",
+     "quote": "the pricing and terms of a competitively solicited active Contract of another governmental entity.",
+     "cite": "Procurement Code § 3.4-1(F)"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "the pricing and terms of a competitively solicited active Contract of another governmental entity.",
+   "cite": "Procurement Code § 3.4-1(F)",
+   "source": {
+    "label": "Osceola County Administrative Code, chapter 3, Procurement Code",
+    "url": "https://osceola.org/files/assets/county/v/1/government/policies/admin-code/2024-06-12_chapter-3-procurement-code.pdf",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "osc-gsa",
+   "state": "FL",
+   "gov": "Osceola County",
+   "entity": null,
+   "use": "rule",
+   "path": "federal",
+   "name": "Federal schedule contracts, Osceola County",
+   "covers": "Osceola County can buy straight from a supplier with a federal schedule contract at its federal price.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "The price equals the supplier’s current federal price.",
+     "quote": "at prices equal to the vendor’s current GSA price.",
+     "cite": "Procurement Code § 3.1-1(B)(16)"
+    }
+   ],
+   "limits": [
+    {
+     "text": "State law can still ask for bids.",
+     "quote": "the following are exempt from the Competitive Solicitation provisions, except as regulated by Ordinance or State Statute as amended",
+     "cite": "Procurement Code § 3.1-1(B)"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "purchases made directly from vendors awarded a GSA Schedule Contract at prices equal to the vendor’s current GSA price.",
+   "cite": "Procurement Code § 3.1-1(B)(16)",
+   "source": {
+    "label": "Osceola County Administrative Code, chapter 3, Procurement Code",
+    "url": "https://osceola.org/files/assets/county/v/1/government/policies/admin-code/2024-06-12_chapter-3-procurement-code.pdf",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "osc-sole",
+   "state": "FL",
+   "gov": "Osceola County",
+   "entity": null,
+   "use": "rule",
+   "path": "sole_source",
+   "name": "Only one supplier, Osceola County",
+   "covers": "Osceola County can skip competition when only one source has what it needs.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Look for other sources first and put the finding in writing.",
+     "quote": "determines, in writing, after conducting a good faith review of available sources",
+     "cite": "Procurement Code § 3.4-1(G)"
+    }
+   ],
+   "limits": [],
+   "approver": {
+    "text": "The county manager or a designee decides.",
+    "quote": "A Contract may be awarded without competition when the County Manager, or Designee, determines, in writing",
+    "cite": "Procurement Code § 3.4-1(G)"
+   },
+   "papers": [],
+   "quote": "there is only one source for the required Goods, Services, or Construction.",
+   "cite": "Procurement Code § 3.4-1(G)",
+   "source": {
+    "label": "Osceola County Administrative Code, chapter 3, Procurement Code",
+    "url": "https://osceola.org/files/assets/county/v/1/government/policies/admin-code/2024-06-12_chapter-3-procurement-code.pdf",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "osc-emergency",
+   "state": "FL",
+   "gov": "Osceola County",
+   "entity": null,
+   "use": "rule",
+   "path": "emergency",
+   "name": "Emergencies, Osceola County",
+   "covers": "Osceola County can buy without the usual steps in an emergency.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Use an existing contract, or get as much competition as is practical.",
+     "quote": "shall be made utilizing any existing contracts or whatever competition as is practicable under the circumstances.",
+     "cite": "Procurement Code § 3.4-1(H)(1)"
+    },
+    {
+     "text": "Write down the emergency and why this supplier.",
+     "quote": "A written determination of the basis for the emergency and for the selection of the particular Vendor shall be maintained",
+     "cite": "Procurement Code § 3.4-1(H)(2)"
+    }
+   ],
+   "limits": [],
+   "approver": {
+    "text": "The county manager or a designee authorizes it.",
+    "quote": "the County Manager, or Designee, may make or authorize others to make Emergency Procurements",
+    "cite": "Procurement Code § 3.4-1(H)(1)"
+   },
+   "papers": [],
+   "quote": "there exists a threat to public health, welfare, or safety or if a situation exists which makes compliance with source selection methods contrary to the public interest.",
+   "cite": "Procurement Code § 3.4-1(H)(1)",
+   "source": {
+    "label": "Osceola County Administrative Code, chapter 3, Procurement Code",
+    "url": "https://osceola.org/files/assets/county/v/1/government/policies/admin-code/2024-06-12_chapter-3-procurement-code.pdf",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "osc-software",
+   "state": "FL",
+   "gov": "Osceola County",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Software renewals, Osceola County",
+   "covers": "Osceola County can buy software renewals, maintenance and support without asking for bids.",
+   "things": [
+    "software renewal",
+    "software license renewal",
+    "software maintenance",
+    "software support"
+   ],
+   "min": null,
+   "max": null,
+   "only": "Only renewals, maintenance and support of software",
+   "conditions": [],
+   "limits": [
+    {
+     "text": "State law can still ask for bids.",
+     "quote": "the following are exempt from the Competitive Solicitation provisions, except as regulated by Ordinance or State Statute as amended",
+     "cite": "Procurement Code § 3.1-1(B)"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "Software license/subscription renewal, software annual maintenance, and software support costs.",
+   "cite": "Procurement Code § 3.1-1(B)(35)",
+   "source": {
+    "label": "Osceola County Administrative Code, chapter 3, Procurement Code",
+    "url": "https://osceola.org/files/assets/county/v/1/government/policies/admin-code/2024-06-12_chapter-3-procurement-code.pdf",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "osc-used",
+   "state": "FL",
+   "gov": "Osceola County",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Used equipment, Osceola County",
+   "covers": "Osceola County can buy used equipment without asking for bids.",
+   "things": [
+    "used equipment",
+    "used vehicle"
+   ],
+   "min": null,
+   "max": null,
+   "only": "Only used equipment",
+   "conditions": [],
+   "limits": [
+    {
+     "text": "State law can still ask for bids.",
+     "quote": "the following are exempt from the Competitive Solicitation provisions, except as regulated by Ordinance or State Statute as amended",
+     "cite": "Procurement Code § 3.1-1(B)"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "Used or pre-owned equipment.",
+   "cite": "Procurement Code § 3.1-1(B)(38)",
+   "source": {
+    "label": "Osceola County Administrative Code, chapter 3, Procurement Code",
+    "url": "https://osceola.org/files/assets/county/v/1/government/policies/admin-code/2024-06-12_chapter-3-procurement-code.pdf",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "osc-standard",
+   "state": "FL",
+   "gov": "Osceola County",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Standardized equipment, Osceola County",
+   "covers": "Osceola County can buy standardized equipment and its repairs without asking for bids.",
+   "things": [
+    "standardized equipment"
+   ],
+   "min": null,
+   "max": null,
+   "only": "Only equipment the county has standardized on",
+   "conditions": [],
+   "limits": [
+    {
+     "text": "State law can still ask for bids.",
+     "quote": "the following are exempt from the Competitive Solicitation provisions, except as regulated by Ordinance or State Statute as amended",
+     "cite": "Procurement Code § 3.1-1(B)"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "Standardized equipment, annual maintenance repairs, and support costs.",
+   "cite": "Procurement Code § 3.1-1(B)(37)",
+   "source": {
+    "label": "Osceola County Administrative Code, chapter 3, Procurement Code",
+    "url": "https://osceola.org/files/assets/county/v/1/government/policies/admin-code/2024-06-12_chapter-3-procurement-code.pdf",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "osc-clubs",
+   "state": "FL",
+   "gov": "Osceola County",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Warehouse stores, Osceola County",
+   "covers": "Osceola County can buy from warehouse stores it belongs to without asking for bids.",
+   "things": [
+    "warehouse store"
+   ],
+   "min": null,
+   "max": null,
+   "only": "Only purchases from a membership warehouse store",
+   "conditions": [],
+   "limits": [
+    {
+     "text": "State law can still ask for bids.",
+     "quote": "the following are exempt from the Competitive Solicitation provisions, except as regulated by Ordinance or State Statute as amended",
+     "cite": "Procurement Code § 3.1-1(B)"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "Purchases from paid membership retailers.",
+   "cite": "Procurement Code § 3.1-1(B)(40)",
+   "source": {
+    "label": "Osceola County Administrative Code, chapter 3, Procurement Code",
+    "url": "https://osceola.org/files/assets/county/v/1/government/policies/admin-code/2024-06-12_chapter-3-procurement-code.pdf",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "osc-ads",
+   "state": "FL",
+   "gov": "Osceola County",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Advertising and public notices, Osceola County",
+   "covers": "Osceola County can buy advertising and public notices without asking for bids.",
+   "things": [
+    "advertising",
+    "public notice"
+   ],
+   "min": null,
+   "max": null,
+   "only": "Only advertising",
+   "conditions": [],
+   "limits": [
+    {
+     "text": "State law can still ask for bids.",
+     "quote": "the following are exempt from the Competitive Solicitation provisions, except as regulated by Ordinance or State Statute as amended",
+     "cite": "Procurement Code § 3.1-1(B)"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "Advertisements.",
+   "cite": "Procurement Code § 3.1-1(B)(3)",
+   "source": {
+    "label": "Osceola County Administrative Code, chapter 3, Procurement Code",
+    "url": "https://osceola.org/files/assets/county/v/1/government/policies/admin-code/2024-06-12_chapter-3-procurement-code.pdf",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "osc-insurance",
+   "state": "FL",
+   "gov": "Osceola County",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Insurance, Osceola County",
+   "covers": "Osceola County can buy insurance without asking for bids.",
+   "things": [
+    "insurance"
+   ],
+   "min": null,
+   "max": null,
+   "only": "Only insurance",
+   "conditions": [],
+   "limits": [
+    {
+     "text": "State law can still ask for bids.",
+     "quote": "the following are exempt from the Competitive Solicitation provisions, except as regulated by Ordinance or State Statute as amended",
+     "cite": "Procurement Code § 3.1-1(B)"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "Insurance.",
+   "cite": "Procurement Code § 3.1-1(B)(19)",
+   "source": {
+    "label": "Osceola County Administrative Code, chapter 3, Procurement Code",
+    "url": "https://osceola.org/files/assets/county/v/1/government/policies/admin-code/2024-06-12_chapter-3-procurement-code.pdf",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "osc-legal",
+   "state": "FL",
+   "gov": "Osceola County",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Legal services, Osceola County",
+   "covers": "Osceola County can buy legal services, such as lawyers and interpreters without asking for bids.",
+   "things": [
+    "attorney",
+    "interpreter",
+    "translation",
+    "court reporter"
+   ],
+   "min": null,
+   "max": null,
+   "only": "Only legal services",
+   "conditions": [],
+   "limits": [
+    {
+     "text": "State law can still ask for bids.",
+     "quote": "the following are exempt from the Competitive Solicitation provisions, except as regulated by Ordinance or State Statute as amended",
+     "cite": "Procurement Code § 3.1-1(B)"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "Legal Services, including attorneys, paralegals, expert witnesses, interpreters, translation services, mediators, appraisal services, real estate title services, and court reporters.",
+   "cite": "Procurement Code § 3.1-1(B)(21)",
+   "source": {
+    "label": "Osceola County Administrative Code, chapter 3, Procurement Code",
+    "url": "https://osceola.org/files/assets/county/v/1/government/policies/admin-code/2024-06-12_chapter-3-procurement-code.pdf",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "osc-medical",
+   "state": "FL",
+   "gov": "Osceola County",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Medical services, Osceola County",
+   "covers": "Osceola County can buy medical and mental health services without asking for bids.",
+   "things": [
+    "medical services",
+    "counseling"
+   ],
+   "min": null,
+   "max": null,
+   "only": "Only medical or health services",
+   "conditions": [],
+   "limits": [
+    {
+     "text": "State law can still ask for bids.",
+     "quote": "the following are exempt from the Competitive Solicitation provisions, except as regulated by Ordinance or State Statute as amended",
+     "cite": "Procurement Code § 3.1-1(B)"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "Medical or health Services, including services mandated through the court system",
+   "cite": "Procurement Code § 3.1-1(B)(17)",
+   "source": {
+    "label": "Osceola County Administrative Code, chapter 3, Procurement Code",
+    "url": "https://osceola.org/files/assets/county/v/1/government/policies/admin-code/2024-06-12_chapter-3-procurement-code.pdf",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "osc-utilities",
+   "state": "FL",
+   "gov": "Osceola County",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Utilities, Osceola County",
+   "covers": "Osceola County can buy utilities, internet and cable without asking for bids.",
+   "things": [
+    "utilities",
+    "internet service"
+   ],
+   "min": null,
+   "max": null,
+   "only": "Only utilities, internet and cable",
+   "conditions": [],
+   "limits": [
+    {
+     "text": "State law can still ask for bids.",
+     "quote": "the following are exempt from the Competitive Solicitation provisions, except as regulated by Ordinance or State Statute as amended",
+     "cite": "Procurement Code § 3.1-1(B)"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "Utilities including internet and cable television access.",
+   "cite": "Procurement Code § 3.1-1(B)(39)",
+   "source": {
+    "label": "Osceola County Administrative Code, chapter 3, Procurement Code",
+    "url": "https://osceola.org/files/assets/county/v/1/government/policies/admin-code/2024-06-12_chapter-3-procurement-code.pdf",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "osc-dues",
+   "state": "FL",
+   "gov": "Osceola County",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Memberships and subscriptions, Osceola County",
+   "covers": "Osceola County can buy memberships and subscriptions without asking for bids.",
+   "things": [
+    "membership dues",
+    "subscriptions"
+   ],
+   "min": null,
+   "max": null,
+   "only": "Only dues, memberships and subscriptions",
+   "conditions": [],
+   "limits": [
+    {
+     "text": "State law can still ask for bids.",
+     "quote": "the following are exempt from the Competitive Solicitation provisions, except as regulated by Ordinance or State Statute as amended",
+     "cite": "Procurement Code § 3.1-1(B)"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "Dues, memberships, and subscriptions.",
+   "cite": "Procurement Code § 3.1-1(B)(9)",
+   "source": {
+    "label": "Osceola County Administrative Code, chapter 3, Procurement Code",
+    "url": "https://osceola.org/files/assets/county/v/1/government/policies/admin-code/2024-06-12_chapter-3-procurement-code.pdf",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "osc-art",
+   "state": "FL",
+   "gov": "Osceola County",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Artistic services, Osceola County",
+   "covers": "Osceola County can buy artistic services without asking for bids.",
+   "things": [
+    "artwork",
+    "performer"
+   ],
+   "min": null,
+   "max": null,
+   "only": "Only artistic services",
+   "conditions": [],
+   "limits": [
+    {
+     "text": "State law can still ask for bids.",
+     "quote": "the following are exempt from the Competitive Solicitation provisions, except as regulated by Ordinance or State Statute as amended",
+     "cite": "Procurement Code § 3.1-1(B)"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "Artistic Services.",
+   "cite": "Procurement Code § 3.1-1(B)(1)",
+   "source": {
+    "label": "Osceola County Administrative Code, chapter 3, Procurement Code",
+    "url": "https://osceola.org/files/assets/county/v/1/government/policies/admin-code/2024-06-12_chapter-3-procurement-code.pdf",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "osc-governments",
+   "state": "FL",
+   "gov": "Osceola County",
+   "entity": null,
+   "use": "rule",
+   "path": "interlocal",
+   "name": "From other governments, Osceola County",
+   "covers": "Osceola County can buy what another government provides or awarded without its own bids.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": "Only what another government provides or awarded",
+   "conditions": [],
+   "limits": [
+    {
+     "text": "State law can still ask for bids.",
+     "quote": "the following are exempt from the Competitive Solicitation provisions, except as regulated by Ordinance or State Statute as amended",
+     "cite": "Procurement Code § 3.1-1(B)"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "Commodities or Services provided or awarded by other governmental agencies including, but not limited to: federal, states, counties, cities, school boards, community colleges, and state university systems.",
+   "cite": "Procurement Code § 3.1-1(B)(6)",
+   "source": {
+    "label": "Osceola County Administrative Code, chapter 3, Procurement Code",
+    "url": "https://osceola.org/files/assets/county/v/1/government/policies/admin-code/2024-06-12_chapter-3-procurement-code.pdf",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "fls-coop",
+   "state": "FL",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "piggyback",
+   "name": "Co-op and other governments’ contracts, state agencies",
+   "covers": "A Florida state agency can buy on a federal, state or local contract once the state approves it.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "The contract is the best value for the state.",
+     "quote": "to be cost-effective and the best value to the state",
+     "cite": "Fla. Stat. § 287.042(16)"
+    }
+   ],
+   "limits": [],
+   "approver": {
+    "text": "The Secretary of Management Services approves in writing.",
+    "quote": "if it is determined by the Secretary of Management Services in writing",
+    "cite": "Fla. Stat. § 287.042(16)"
+   },
+   "papers": [],
+   "quote": "To evaluate contracts let by the Federal Government, another state, or a political subdivision for the provision of commodities and contract services",
+   "cite": "Fla. Stat. § 287.042(16)",
+   "source": {
+    "label": "Florida Statutes, chapter 287",
+    "url": "https://www.flsenate.gov/Laws/Statutes/2026/Chapter287/All",
+    "dated": "2026"
+   },
+   "how": "official",
+   "asks": "Has the Department of Management Services authorized this contract in writing?"
+  },
+  {
+   "id": "fls-term",
+   "state": "FL",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "state",
+   "name": "State term contracts, Florida agencies",
+   "covers": "A Florida state agency can buy from a state term contract without its own bids.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "The purchase is made by an agency from a state term contract procured, pursuant to this section, by the department or by an agency",
+   "cite": "Fla. Stat. § 287.057(3)(b)",
+   "source": {
+    "label": "Florida Statutes, chapter 287",
+    "url": "https://www.flsenate.gov/Laws/Statutes/2026/Chapter287/All",
+    "dated": "2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
    "id": "ga-change",
    "state": "GA",
    "gov": null,
@@ -31007,6 +31786,278 @@
     "label": "Georgia Procurement Manual, section 1.3.4.4",
     "url": "https://pur.doas.ga.gov/gpm/MyWebHelp/content/georgia_procurement_manual/chapter_1/13/134/1344.htm",
     "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "bkh-shared",
+   "state": "GA",
+   "gov": "City of Brookhaven",
+   "entity": null,
+   "use": "rule",
+   "path": "coop",
+   "name": "Shared contracts, Brookhaven",
+   "covers": "Brookhaven can buy under a contract another government or a co-op bid.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "The contract was competitively bid.",
+     "quote": "if the contracts were originally competitively bid.",
+     "cite": "Purchasing Policy, Special Types: Cooperative Procurement"
+    },
+    {
+     "text": "Name the co-op and the contract number on the requisition.",
+     "quote": "and the contract number must be included on the purchase requisition",
+     "cite": "Purchasing Policy, Special Types: Cooperative Procurement"
+    }
+   ],
+   "limits": [],
+   "approver": {
+    "text": "The amount still decides who approves.",
+    "quote": "Depending on dollar threshold, customary purchasing methods are followed.",
+    "cite": "Purchasing Policy, Special Types: Cooperative Procurement"
+   },
+   "papers": [],
+   "quote": "Purchases under these contracts may be made without public advertisement or competitive bidding if the contracts were originally competitively bid.",
+   "cite": "Purchasing Policy, Special Types: Cooperative Procurement",
+   "source": {
+    "label": "City of Brookhaven Purchasing Policy",
+    "url": "https://www.brookhavenga.gov/DocumentCenter/View/850/2023-Purchasing-Policy-PDF",
+    "dated": "February 2023"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "bkh-vehicles",
+   "state": "GA",
+   "gov": "City of Brookhaven",
+   "entity": null,
+   "use": "rule",
+   "path": "state",
+   "name": "Vehicles on the state contract, Brookhaven",
+   "covers": "Brookhaven buys all its vehicles from Georgia’s statewide contract.",
+   "things": [
+    "vehicle",
+    "police vehicle",
+    "pickup truck"
+   ],
+   "min": null,
+   "max": null,
+   "only": "Only vehicles",
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "The city manager can approve it within the budget.",
+    "quote": "The City Manager has the authority to approve this particular purchase",
+    "cite": "Purchasing Policy, Special Types: Statewide Contract"
+   },
+   "papers": [],
+   "quote": "All vehicles will be purchased using the Georgia Statewide Contract.",
+   "cite": "Purchasing Policy, Special Types: Statewide Contract",
+   "source": {
+    "label": "City of Brookhaven Purchasing Policy",
+    "url": "https://www.brookhavenga.gov/DocumentCenter/View/850/2023-Purchasing-Policy-PDF",
+    "dated": "February 2023"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "bkh-sole",
+   "state": "GA",
+   "gov": "City of Brookhaven",
+   "entity": null,
+   "use": "rule",
+   "path": "sole_source",
+   "name": "Only one supplier, Brookhaven",
+   "covers": "Brookhaven can buy from the only supplier without bids.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Send a letter from the supplier or the city’s sole source form.",
+     "quote": "A copy of the Sole Source letter from the Vendor or the completed Sole Source/Brand form must be scanned into the requisition",
+     "cite": "Purchasing Policy, Special Types: Sole Source/Brand Specific Procurement"
+    }
+   ],
+   "limits": [],
+   "approver": {
+    "text": "The mayor and council approve it over $100,000.",
+    "quote": "Approval is required by Mayor and Council for all purchases over $100,000.00.",
+    "cite": "Purchasing Policy, Special Types: Sole Source/Brand Specific Procurement"
+   },
+   "papers": [],
+   "quote": "Sole source procurement is initiated by a department with the completion of a written statement verifying the Supplier is the only source.",
+   "cite": "Purchasing Policy, Special Types: Sole Source/Brand Specific Procurement",
+   "source": {
+    "label": "City of Brookhaven Purchasing Policy",
+    "url": "https://www.brookhavenga.gov/DocumentCenter/View/850/2023-Purchasing-Policy-PDF",
+    "dated": "February 2023"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "bkh-emergency-small",
+   "state": "GA",
+   "gov": "City of Brookhaven",
+   "entity": null,
+   "use": "rule",
+   "path": "emergency",
+   "name": "Emergencies up to $100,000, Brookhaven",
+   "covers": "Brookhaven can buy without bids in an emergency, up to $100,000.",
+   "things": [],
+   "min": null,
+   "max": 100000,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Explain the emergency and the choice of supplier in writing.",
+     "quote": "including a written explanation of the basis for the emergency and the Supplier selection",
+     "cite": "Purchasing Policy, Special Types: Emergency Purchases"
+    }
+   ],
+   "limits": [],
+   "approver": {
+    "text": "The city manager approves first.",
+    "quote": "with pre-approval of the City Manager",
+    "cite": "Purchasing Policy, Special Types: Emergency Purchases"
+   },
+   "papers": [],
+   "quote": "the Department Directors shall have the authority to purchase necessary goods and services with values up to $100,000 without competitive bidding.",
+   "cite": "Purchasing Policy, Special Types: Emergency Purchases",
+   "source": {
+    "label": "City of Brookhaven Purchasing Policy",
+    "url": "https://www.brookhavenga.gov/DocumentCenter/View/850/2023-Purchasing-Policy-PDF",
+    "dated": "February 2023"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "bkh-emergency-large",
+   "state": "GA",
+   "gov": "City of Brookhaven",
+   "entity": null,
+   "use": "rule",
+   "path": "emergency",
+   "name": "Emergencies over $100,000, Brookhaven",
+   "covers": "Over $100,000 in an emergency, Brookhaven buys from a contract an agency already has.",
+   "things": [],
+   "min": 100000.01,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "An existing contract covers it.",
+     "quote": "are authorized when an existing agency contract is available for use.",
+     "cite": "Purchasing Policy, Special Types: Emergency Purchases"
+    }
+   ],
+   "limits": [],
+   "approver": {
+    "text": "The city manager approves first, and the council confirms it at its next meeting.",
+    "quote": "require affirmation at the next available City Council meeting for ratification of the emergency action.",
+    "cite": "Purchasing Policy, Special Types: Emergency Purchases"
+   },
+   "papers": [],
+   "quote": "Purchases greater than $100,000 must be pre-approved by the City Manager and are authorized when an existing agency contract is available for use.",
+   "cite": "Purchasing Policy, Special Types: Emergency Purchases",
+   "source": {
+    "label": "City of Brookhaven Purchasing Policy",
+    "url": "https://www.brookhavenga.gov/DocumentCenter/View/850/2023-Purchasing-Policy-PDF",
+    "dated": "February 2023"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "bkh-oem",
+   "state": "GA",
+   "gov": "City of Brookhaven",
+   "entity": null,
+   "use": "rule",
+   "path": "sole_source",
+   "name": "From the original maker, Brookhaven",
+   "covers": "Brookhaven can buy from the original equipment manufacturer without bids when no one else sells it.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "The mayor and council approve it over $50,000.",
+    "quote": "Approval is required by Mayor and Council for purchases over $50,000.",
+    "cite": "Purchasing Policy, Special Types: Original Equipment Manufacturer Purchases"
+   },
+   "papers": [],
+   "quote": "Competitive bids are not required for purchases when the purchase is made from the original equipment manufacturer (OEM) and other sources are not available.",
+   "cite": "Purchasing Policy, Special Types: Original Equipment Manufacturer Purchases",
+   "source": {
+    "label": "City of Brookhaven Purchasing Policy",
+    "url": "https://www.brookhavenga.gov/DocumentCenter/View/850/2023-Purchasing-Policy-PDF",
+    "dated": "February 2023"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "gas-emergency",
+   "state": "GA",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "emergency",
+   "name": "Emergencies, state agencies",
+   "covers": "A Georgia state agency can buy without the usual bids in an emergency.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Use a contract that was already bid where you can.",
+     "quote": "State entities should utilize competitively bid contracts to the extent feasible.",
+     "cite": "Georgia Procurement Manual § 1.3.5.2"
+    }
+   ],
+   "limits": [
+    {
+     "text": "Buy only what the emergency needs.",
+     "quote": "Emergency purchases shall be limited to those supplies, services, or items necessary to respond to the emergency.",
+     "cite": "Georgia Procurement Manual § 1.3.5.1"
+    },
+    {
+     "text": "Poor planning or expiring money doesn’t count.",
+     "quote": "does not constitute a valid justification for an emergency purchase.",
+     "cite": "Georgia Procurement Manual § 1.3.5.1"
+    },
+    {
+     "text": "A contract over 12 months needs the state’s approval.",
+     "quote": "No emergency contract with a term in excess of twelve (12) months",
+     "cite": "Georgia Procurement Manual § 1.3.5.3"
+    }
+   ],
+   "approver": {
+    "text": "The agency can act without asking the state first.",
+    "quote": "SPD approval is not required in advance of the emergency purchase.",
+    "cite": "Georgia Procurement Manual § 1.3.5.1"
+   },
+   "papers": [],
+   "quote": "SPD has granted the authority to state entities to purchase urgently needed items during emergencies.",
+   "cite": "Georgia Procurement Manual § 1.3.5.1",
+   "source": {
+    "label": "Georgia Procurement Manual, version 12",
+    "url": "https://doas.ga.gov/sites/default/files/2026-02/Georgia%20Procurement%20Manual%20V12%20February%202026.pdf",
+    "dated": "February 2026"
    },
    "how": "official",
    "asks": null
@@ -41891,6 +42942,43 @@
    },
    "how": "official",
    "asks": null
+  },
+  {
+   "id": "kys-coop",
+   "state": "KY",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "coop",
+   "name": "Co-op and other governments’ contracts, state agencies",
+   "covers": "A Kentucky state agency can use another government’s or a co-op’s contract once the state sets it up.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "An agency can’t sign up by itself.",
+     "quote": "Agencies are not permitted to enter into cooperative agreements",
+     "cite": "Kentucky Procurement Manual § 2.5.5"
+    }
+   ],
+   "approver": {
+    "text": "The Office of Procurement Services sets up the contract first.",
+    "quote": "In all cases, OPS is required to create an MA on behalf of the agency or the state to enable use of cooperative contracts.",
+    "cite": "Kentucky Procurement Manual § 2.5.5"
+   },
+   "papers": [],
+   "quote": "It can be one agency seeking the use of a contract held by another state agency, political subdivision, agencies of other states, or agencies of the federal government.",
+   "cite": "Kentucky Procurement Manual § 2.5.5",
+   "source": {
+    "label": "Commonwealth of Kentucky Procurement Manual",
+    "url": "https://finance.ky.gov/eProcurement/ResourcesSupport/Kentucky%20Procurement%20Manual.pdf",
+    "dated": "March 11, 2024"
+   },
+   "how": "official",
+   "asks": "Has the Office of Procurement Services set up an agreement for this contract?"
   },
   {
    "id": "la-small-1",
@@ -53201,6 +54289,43 @@
    "asks": "These amounts come from the state’s 2025 agreement with one agency. Check your agency’s own agreement with the State Procurement Services Division."
   },
   {
+   "id": "mts-coop",
+   "state": "MT",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "coop",
+   "name": "Co-op and other governments’ contracts, state agencies",
+   "covers": "The state of Montana can buy through a co-op or a federal schedule contract without its own bids.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "There is an agreement between those taking part.",
+     "quote": "in accordance with an agreement entered into between the participants",
+     "cite": "MCA 18-4-402"
+    }
+   ],
+   "limits": [],
+   "approver": {
+    "text": "The Department of Administration takes part for the state.",
+    "quote": "The department may participate in, sponsor, conduct, or administer",
+    "cite": "MCA 18-4-402"
+   },
+   "papers": [],
+   "quote": "The department may participate in, sponsor, conduct, or administer a cooperative purchasing agreement for the procurement of any supplies or services with one or more public procurement units",
+   "cite": "MCA 18-4-402",
+   "source": {
+    "label": "Montana Code § 18-4-402",
+    "url": "https://mca.legmt.gov/bills/mca/title_0180/chapter_0040/part_0040/section_0020/0180-0040-0040-0020.html",
+    "dated": "2025"
+   },
+   "how": "official",
+   "asks": "Has the Department of Administration joined this contract?"
+  },
+  {
    "id": "nc-small-1",
    "state": "NC",
    "gov": null,
@@ -54212,6 +55337,231 @@
     "dated": "2022"
    },
    "asks": "An agency’s own limit can be lower than $100,000. Ask its purchasing office."
+  },
+  {
+   "id": "ncs-sole",
+   "state": "NC",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "sole_source",
+   "name": "Only one supplier, state agencies",
+   "covers": "A North Carolina state agency can skip bids when only one source can supply what it needs.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Ask for a waiver with the facts that support it.",
+     "quote": "the request shall identify those specific facts or circumstances that support a waiver",
+     "cite": "N.C. Procurement Manual § 2.1.6"
+    }
+   ],
+   "limits": [],
+   "approver": {
+    "text": "The State Purchasing Officer approves, or the agency’s procurement chief within its own limit.",
+    "quote": "a signed and dated approval from the SPO or agency Procurement Chief, depending on whether the request exceeds the agency’s general delegation.",
+    "cite": "N.C. Procurement Manual § 2.1.6"
+   },
+   "papers": [],
+   "quote": "A needed product or service is available from only one source of supply",
+   "cite": "N.C. Procurement Manual § 2.1.6.1(2)",
+   "source": {
+    "label": "North Carolina Procurement Manual",
+    "url": "https://www.doa.nc.gov/pc-nc-procurement-manual-2022-pdf/open",
+    "dated": "2022"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "ncs-emergency",
+   "state": "NC",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "emergency",
+   "name": "Emergencies, state agencies",
+   "covers": "A North Carolina state agency can buy without the usual bids in an emergency.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Bargain for the best price, terms and delivery.",
+     "quote": "agencies should negotiate with potential vendors in an effort to acquire the quality of good or service needed at the best possible price",
+     "cite": "N.C. Procurement Manual § 2.1.8"
+    }
+   ],
+   "limits": [],
+   "approver": {
+    "text": "Get the state’s verbal approval first when it is over the agency’s limit and there is time.",
+    "quote": "prior verbal approval should be obtained from P&C, if time permits.",
+    "cite": "N.C. Procurement Manual § 2.1.8"
+   },
+   "papers": [],
+   "quote": "An emergency is a situation that endangers lives, property, or causes the immediate discontinuation of a vital program",
+   "cite": "N.C. Procurement Manual § 2.1.8",
+   "source": {
+    "label": "North Carolina Procurement Manual",
+    "url": "https://www.doa.nc.gov/pc-nc-procurement-manual-2022-pdf/open",
+    "dated": "2022"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "ncs-coop",
+   "state": "NC",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "coop",
+   "name": "Joint projects with other governments, North Carolina agencies",
+   "covers": "A North Carolina state agency can use a contract from an approved joint project with another government or a nonprofit.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Keep to the state’s own terms and papers.",
+     "quote": "should still follow procurement rules, including use of solicitation documents",
+     "cite": "N.C. Procurement Manual § 2.4.4"
+    }
+   ],
+   "limits": [],
+   "approver": {
+    "text": "The State Purchasing Officer permits it.",
+    "quote": "should be procured through normal processes unless the SPO permits one of the following alternative acquisition methods",
+    "cite": "N.C. Procurement Manual § 2.4.4"
+   },
+   "papers": [],
+   "quote": "Where an agency is a participant in an approved cooperative project with another governmental entity or with a non-profit organization, that contract may be established pursuant to a waiver of competition.",
+   "cite": "N.C. Procurement Manual § 2.4.4",
+   "source": {
+    "label": "North Carolina Procurement Manual",
+    "url": "https://www.doa.nc.gov/pc-nc-procurement-manual-2022-pdf/open",
+    "dated": "2022"
+   },
+   "how": "official",
+   "asks": "Has the State Purchasing Officer approved this joint project?"
+  },
+  {
+   "id": "ncs-installed",
+   "state": "NC",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "exempt",
+   "name": "Equipment already installed, North Carolina agencies",
+   "covers": "A North Carolina state agency can skip competition to buy equipment that is already installed and working.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": "Only equipment already installed and in service",
+   "conditions": [
+    {
+     "text": "Ask for a waiver with the facts that support it.",
+     "quote": "the request shall identify those specific facts or circumstances that support a waiver",
+     "cite": "N.C. Procurement Manual § 2.1.6"
+    }
+   ],
+   "limits": [],
+   "approver": {
+    "text": "The State Purchasing Officer approves, or the agency’s procurement chief within its own limit.",
+    "quote": "a signed and dated approval from the SPO or agency Procurement Chief, depending on whether the request exceeds the agency’s general delegation.",
+    "cite": "N.C. Procurement Manual § 2.1.6"
+   },
+   "papers": [],
+   "quote": "Equipment is already installed, connected and in service, and it is determined advantageous to purchase it",
+   "cite": "N.C. Procurement Manual § 2.1.6.1(13)",
+   "source": {
+    "label": "North Carolina Procurement Manual",
+    "url": "https://www.doa.nc.gov/pc-nc-procurement-manual-2022-pdf/open",
+    "dated": "2022"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "ncs-used",
+   "state": "NC",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "exempt",
+   "name": "Used goods on short notice, North Carolina agencies",
+   "covers": "A North Carolina state agency can skip competition for used goods that may sell first.",
+   "things": [
+    "used equipment",
+    "used vehicle"
+   ],
+   "min": null,
+   "max": null,
+   "only": "Only used goods",
+   "conditions": [
+    {
+     "text": "Ask for a waiver with the facts that support it.",
+     "quote": "the request shall identify those specific facts or circumstances that support a waiver",
+     "cite": "N.C. Procurement Manual § 2.1.6"
+    }
+   ],
+   "limits": [],
+   "approver": {
+    "text": "The State Purchasing Officer approves, or the agency’s procurement chief within its own limit.",
+    "quote": "a signed and dated approval from the SPO or agency Procurement Chief, depending on whether the request exceeds the agency’s general delegation.",
+    "cite": "N.C. Procurement Manual § 2.1.6"
+   },
+   "papers": [],
+   "quote": "Used good(s) is available on short notice and subject to prior sale",
+   "cite": "N.C. Procurement Manual § 2.1.6.1(18)",
+   "source": {
+    "label": "North Carolina Procurement Manual",
+    "url": "https://www.doa.nc.gov/pc-nc-procurement-manual-2022-pdf/open",
+    "dated": "2022"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "ncs-standard",
+   "state": "NC",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "sole_source",
+   "name": "Parts and systems that must match, North Carolina agencies",
+   "covers": "A North Carolina state agency can skip competition when matching what it has matters most.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": "Only where a match with what the agency has decides it",
+   "conditions": [
+    {
+     "text": "Ask for a waiver with the facts that support it.",
+     "quote": "the request shall identify those specific facts or circumstances that support a waiver",
+     "cite": "N.C. Procurement Manual § 2.1.6"
+    }
+   ],
+   "limits": [],
+   "approver": {
+    "text": "The State Purchasing Officer approves, or the agency’s procurement chief within its own limit.",
+    "quote": "a signed and dated approval from the SPO or agency Procurement Chief, depending on whether the request exceeds the agency’s general delegation.",
+    "cite": "N.C. Procurement Manual § 2.1.6"
+   },
+   "papers": [],
+   "quote": "Standardization or compatibility is the overriding consideration",
+   "cite": "N.C. Procurement Manual § 2.1.6.1(5)",
+   "source": {
+    "label": "North Carolina Procurement Manual",
+    "url": "https://www.doa.nc.gov/pc-nc-procurement-manual-2022-pdf/open",
+    "dated": "2022"
+   },
+   "how": "official",
+   "asks": null
   },
   {
    "id": "nd-works",
@@ -67041,6 +68391,54 @@
    "asks": null
   },
   {
+   "id": "ohs-emergency",
+   "state": "OH",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "emergency",
+   "name": "Emergencies, state agencies",
+   "covers": "An Ohio state agency can buy without the usual bids in an emergency.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Explain how urgent it is and why normal buying is too slow.",
+     "quote": "A description of the items that cannot be Purchased through normal procurement methods in a timely manner.",
+     "cite": "State of Ohio Procurement Handbook, State Procurement Emergencies"
+    },
+    {
+     "text": "Report to the Controlling Board within 90 days after it ends.",
+     "quote": "must file a report with the Controlling Board President within 90 days",
+     "cite": "State of Ohio Procurement Handbook, After an Emergency"
+    }
+   ],
+   "limits": [
+    {
+     "text": "Buy only what the emergency needs.",
+     "quote": "Purchases must be limited to only those necessary to respond to the Emergency or State Procurement Emergency.",
+     "cite": "State of Ohio Procurement Handbook, State Procurement Emergencies"
+    }
+   ],
+   "approver": {
+    "text": "The Department of Administrative Services suspends the rules first.",
+    "quote": "Once the suspension is granted, a State Agency may proceed with the necessary Purchase(s).",
+    "cite": "State of Ohio Procurement Handbook, State Procurement Emergencies"
+   },
+   "papers": [],
+   "quote": "In the event of a State Procurement Emergency, the Director or administrative head of the relevant State Agency must submit a request to DAS to suspend the purchasing and contracting requirements contained in ORC Chapter 125.",
+   "cite": "State of Ohio Procurement Handbook, State Procurement Emergencies",
+   "source": {
+    "label": "State of Ohio Procurement Handbook",
+    "url": "https://procure.ohio.gov/wps/wcm/connect/gov/a70395d9-6286-445b-a497-fb1e4b977d63/State+of+Ohio+Procurement+Manual_CY+23_v1_0.pdf?MOD=AJPERES",
+    "dated": "2023"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
    "id": "ok-small-quotes",
    "state": "OK",
    "gov": null,
@@ -68506,6 +69904,37 @@
    "asks": null
   },
   {
+   "id": "oks-coop",
+   "state": "OK",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "coop",
+   "name": "Co-op and other governments’ contracts, state agencies",
+   "covers": "An Oklahoma state agency can use a multistate or another government’s contract the state has opened to it.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "The State Purchasing Director designates the contract.",
+    "quote": "The State Purchasing Director may designate, for use by state agencies, contracts described in this subsection",
+    "cite": "74 O.S. § 85.5(G)(3)"
+   },
+   "papers": [],
+   "quote": "may also utilize contracts awarded by other governmental agencies including, but not limited to, agencies of the United States of America.",
+   "cite": "74 O.S. § 85.5(G)(2)",
+   "source": {
+    "label": "Oklahoma Statutes, Title 74",
+    "url": "https://www.oklegislature.gov/OK_Statutes/CompleteTitles/os74.pdf",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": "Has the State Purchasing Director opened this contract to state agencies?"
+  },
+  {
    "id": "or-small-1",
    "state": "OR",
    "gov": null,
@@ -69783,6 +71212,118 @@
     "dated": "January 1, 2024"
    },
    "asks": null
+  },
+  {
+   "id": "ors-sole",
+   "state": "OR",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "sole_source",
+   "name": "Only one supplier, state agencies",
+   "covers": "An Oregon state agency can skip bids when only one source can supply what it needs.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Base it on written findings.",
+     "quote": "The determination of a sole source must be based on written findings",
+     "cite": "ORS 279B.075(2)"
+    },
+    {
+     "text": "Negotiate terms that favor the agency.",
+     "quote": "To the extent reasonably practical, the contracting agency shall negotiate",
+     "cite": "ORS 279B.075(3)"
+    }
+   ],
+   "limits": [],
+   "approver": {
+    "text": "The Department of Administrative Services’ director decides, or an agency with its own buying authority.",
+    "quote": "a state contracting agency, if the state contracting agency has procurement authority under ORS 279A.050",
+    "cite": "ORS 279B.075(1)"
+   },
+   "papers": [],
+   "quote": "the goods or services, or class of goods or services, are available from only one source.",
+   "cite": "ORS 279B.075(1)",
+   "source": {
+    "label": "ORS chapter 279B, Public Procurements",
+    "url": "https://www.oregonlegislature.gov/bills_laws/ors/ors279b.html",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "ors-emergency",
+   "state": "OR",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "emergency",
+   "name": "Emergencies, state agencies",
+   "covers": "An Oregon state agency can buy without the usual bids in an emergency.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Write down the emergency and how the supplier was picked.",
+     "quote": "The contracting agency shall document the nature of the emergency and describe the method used for the selection of the particular contractor.",
+     "cite": "ORS 279B.080(1)"
+    }
+   ],
+   "limits": [],
+   "approver": {
+    "text": "The head of the agency or a designee authorizes it.",
+    "quote": "The head of a contracting agency, or a person designated under ORS 279A.075",
+    "cite": "ORS 279B.080(1)"
+   },
+   "papers": [],
+   "quote": "may make or authorize others to make emergency procurements of goods or services in an emergency.",
+   "cite": "ORS 279B.080(1)",
+   "source": {
+    "label": "ORS chapter 279B, Public Procurements",
+    "url": "https://www.oregonlegislature.gov/bills_laws/ors/ors279b.html",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "ors-coop",
+   "state": "OR",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "coop",
+   "name": "Co-op and other governments’ contracts, state agencies",
+   "covers": "An Oregon state agency can buy goods and services through a co-op or an interstate contract.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "Not for public improvements, unless the agency is named in a joint purchase.",
+     "quote": "but not public improvements.",
+     "cite": "ORS 279A.205(2)"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "A contracting agency may participate in, sponsor, conduct or administer a permissive or interstate cooperative procurement for the procurement of any goods or services, but not public improvements.",
+   "cite": "ORS 279A.205(2)",
+   "source": {
+    "label": "ORS chapter 279A, Public Contracting",
+    "url": "https://www.oregonlegislature.gov/bills_laws/ors/ors279a.html",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": "Was the contract bid in a way Oregon law accepts, and does it let other agencies use it?"
   },
   {
    "id": "pa-coop",
@@ -75173,6 +76714,123 @@
    "asks": null
   },
   {
+   "id": "sds-shared",
+   "state": "SD",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "piggyback",
+   "name": "Contracts another government bid, South Dakota agencies",
+   "covers": "A South Dakota state agency can buy goods and most services on an active contract another government bid.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "Not for professional services.",
+     "quote": "Any purchase of supplies or services, other than professional services",
+     "cite": "SDCL 5-18A-22(4)"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "from any active contract that has been awarded by any government entity by competitive sealed bids or competitive sealed proposals",
+   "cite": "SDCL 5-18A-22(4)",
+   "source": {
+    "label": "South Dakota Senate Bill 26 (2026), amending SDCL 5-18A-22",
+    "url": "https://mylrc.sdlegislature.gov/api/Documents/304660.pdf",
+    "dated": "2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "sds-federal",
+   "state": "SD",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "federal",
+   "name": "Federal contracts, South Dakota agencies",
+   "covers": "A South Dakota state agency can buy supplies from the federal government or on its contracts without bids.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Any contract for the purchase of supplies from the United States or its agencies or any contract issued by the General Services Administration;",
+   "cite": "SDCL 5-18A-22(3)",
+   "source": {
+    "label": "South Dakota Senate Bill 26 (2026), amending SDCL 5-18A-22",
+    "url": "https://mylrc.sdlegislature.gov/api/Documents/304660.pdf",
+    "dated": "2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "sds-mhec",
+   "state": "SD",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "coop",
+   "name": "Midwestern Higher Education Compact contracts, South Dakota agencies",
+   "covers": "A South Dakota state agency can buy on a Midwestern Higher Education Compact contract that was competitively bid.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Any purchase of supplies or services from a contract established through a Midwestern Higher Education Compact group purchasing program by a competitive sealed bid or a competitive sealed proposal;",
+   "cite": "SDCL 5-18A-22(18)",
+   "source": {
+    "label": "South Dakota Senate Bill 26 (2026), amending SDCL 5-18A-22",
+    "url": "https://mylrc.sdlegislature.gov/api/Documents/304660.pdf",
+    "dated": "2026"
+   },
+   "how": "official",
+   "asks": "Is this a Midwestern Higher Education Compact contract?"
+  },
+  {
+   "id": "sds-repair",
+   "state": "SD",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "exempt",
+   "name": "Equipment repair, South Dakota agencies",
+   "covers": "A South Dakota state agency can have equipment repaired without bids.",
+   "things": [
+    "equipment repair",
+    "repair"
+   ],
+   "min": null,
+   "max": null,
+   "only": "Only repairing equipment",
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Any equipment repair contract;",
+   "cite": "SDCL 5-18A-22(5)",
+   "source": {
+    "label": "South Dakota Senate Bill 26 (2026), amending SDCL 5-18A-22",
+    "url": "https://mylrc.sdlegislature.gov/api/Documents/304660.pdf",
+    "dated": "2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
    "id": "tn-small",
    "state": "TN",
    "gov": null,
@@ -77566,6 +79224,48 @@
    },
    "how": "official",
    "asks": null
+  },
+  {
+   "id": "tns-coop",
+   "state": "TN",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "coop",
+   "name": "Co-op and other governments’ contracts, state agencies",
+   "covers": "The state of Tennessee can join a co-op contract that was bid the way its law asks.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "It was bid in line with Tennessee law.",
+     "quote": "was procured consistent with applicable Tennessee law.",
+     "cite": "Tennessee Procurement Procedures Manual § 6.8.3.1"
+    },
+    {
+     "text": "Its prices and terms are as good as a bid would bring.",
+     "quote": "are equal to or more favorable than those that Tennessee could procure by engaging in a separate procurement.",
+     "cite": "Tennessee Procurement Procedures Manual § 6.8.3.1"
+    }
+   ],
+   "limits": [],
+   "approver": {
+    "text": "The Central Procurement Office joins for the state.",
+    "quote": "the Central Procurement Office shall first determine whether the Cooperative Purchasing Agreement",
+    "cite": "Tennessee Procurement Procedures Manual § 6.8.3.1"
+   },
+   "papers": [],
+   "quote": "The Central Procurement Office may enter into an existing Cooperative Purchasing Agreement or may act as the lead state",
+   "cite": "Tennessee Procurement Procedures Manual § 6.8.2",
+   "source": {
+    "label": "Tennessee Procurement Procedures Manual",
+    "url": "https://www.tn.gov/content/dam/tn/generalservices/documents/cpo/library/2026/Procurement_Procedures_Manual_ADA.pdf",
+    "dated": "June 24, 2026"
+   },
+   "how": "official",
+   "asks": "Has the Central Procurement Office joined this contract?"
   },
   {
    "id": "txc-calamity",

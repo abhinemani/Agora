@@ -67,7 +67,7 @@ export interface RuleMap {
 export const LAYER_LABEL: Record<LayerId, string> = { agency: "The agency's own rules", state: "State law", contract: "The contract", money: "The money", approval: "Who approves", paperwork: "Papers to attach" };
 
 /** An approval written for co-op purchases, by the words Agora gives one. */
-const coopOnly = (r: PolicyRule) => /^A co-op purchase/.test(r.text);
+const coopOnly = (r: PolicyRule) => r.route === "coop" || /^A co-op purchase/.test(r.text);
 const usd = (n: number) => `$${n.toLocaleString("en-US", { maximumFractionDigits: 2 })}`;
 const cite = (s: RuleSource, quote: string | null): CheckSource => ({ label: s.dated ? `${s.label}, ${s.dated}` : s.label, url: s.url, quote });
 const unread = (r: PolicyRule) => r.source.how === "excerpt";
@@ -152,7 +152,7 @@ export function ruleMap(f: RuleFacts): RuleMap {
   }
 
   // 5. Who signs. An approval written for co-op purchases only counts on one.
-  const reached = total === null ? [] : (policy?.rules ?? []).filter((r) => r.kind === "approval" && reaches(total, r.from!, r.above) && (f.route === "coop" || !coopOnly(r))).sort((a, b) => b.from! - a.from!);
+  const reached = total === null ? [] : (policy?.rules ?? []).filter((r) => r.kind === "approval" && reaches(total, r.from!, r.above) && (f.route === "coop" ? r.route !== "open" : !coopOnly(r))).sort((a, b) => b.from! - a.from!);
   const top = reached[0] ?? null;
   const vote = Boolean(top?.elected);
   const approver = policy ? (top?.who ?? "Purchasing") : band.approver;

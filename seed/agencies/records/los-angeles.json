@@ -38,7 +38,7 @@
      "approver": "Department"
     },
     {
-     "amount": "Over $5,000, up to $200,000",
+     "amount": "Over $5,000, up to $10,000",
      "from": 5000,
      "needs": "Three quotes",
      "set_by": [
@@ -47,13 +47,42 @@
      "approver": "Purchasing agent"
     },
     {
-     "amount": "Over $200,000",
+     "amount": "Over $10,000, up to $100,000",
+     "from": 10000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": "Purchasing agent"
+    },
+    {
+     "amount": "Over $100,000, up to $200,000",
+     "from": 100000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": "Board of Supervisors, for services"
+    },
+    {
+     "amount": "Over $200,000, under $250,000",
      "from": 200000,
      "needs": "A formal bid",
      "set_by": [
-      "state"
+      "state",
+      "local"
      ],
-     "approver": "Purchasing agent"
+     "approver": "Board of Supervisors, for services"
+    },
+    {
+     "amount": "$250,000 or more",
+     "from": 250000,
+     "needs": "A formal bid",
+     "set_by": [
+      "state",
+      "local"
+     ],
+     "approver": "Board of Supervisors, for equipment and services"
     }
    ],
    "local_rules": [
@@ -81,6 +110,84 @@
      "quote": "County departments with Level One authority may purchase non-agreement goods or services up to $5000 without the direct involvement of the Purchasing Agent.",
      "cite": null,
      "url": "https://doingbusiness.lacounty.gov/wp-content/uploads/2018/01/A-0300.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:lac-coop-order",
+     "topic": "contract",
+     "text": "The county can order from a state or co-op contract without bidding again. A department can do so itself up to $5,000 on a contract the purchasing agent has approved.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "County departments are authorized to purchase items from cooperative contracts approved by the Purchasing Agent, up to $5,000.",
+     "cite": null,
+     "url": "https://lacounty.gov/wp-content/uploads/2022/03/Purchasing-Policy-and-Procedure-Manual.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:lac-sole-buy",
+     "topic": "special",
+     "text": "A purchase can skip bids when only one source has the item and nothing else would do in its place.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "Over $5,000, the purchasing agent approves it and reports it to the Board of Supervisors.",
+     "quote": "Sole source purchases can be awarded without bidding when the item can be obtained from only one source, and the item does not economically lend itself to substitution.",
+     "cite": "Manual 6.7",
+     "url": "https://lacounty.gov/wp-content/uploads/2022/03/Purchasing-Policy-and-Procedure-Manual.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:lac-emergency",
+     "topic": "special",
+     "text": "In a real emergency, a department can buy at once, without bids if it has to.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "A materials manager or someone more senior in the department approves it.",
+     "quote": "In a bonafide emergency, departments may take immediate measures to purchase the items or services required (without bidding if circumstances dictate or when availability is limited)",
+     "cite": "Manual 6.9.3",
+     "url": "https://lacounty.gov/wp-content/uploads/2022/03/Purchasing-Policy-and-Procedure-Manual.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:lac-coop",
+     "topic": "contract",
+     "text": "The county can order from a co-op's or the state's contract without bidding it again, once its prices are judged to be in the county's interest.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "A department can use an approved co-op contract up to $5,000. Over that, the purchasing agent handles it.",
+     "quote": "may, without having to solicit the requirement, request a copy of the cooperative contract from the contractor of choice or cooperative agency",
+     "cite": "Manual 8.1",
+     "url": "https://lacounty.gov/wp-content/uploads/2022/03/Purchasing-Policy-and-Procedure-Manual.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:lac-piggyback",
+     "topic": "contract",
+     "text": "The county can buy the same item at the same price from the supplier on an existing order or agreement, without competing it again.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "the County may negotiate with the supplier to provide the same item(s) at the same price(s) without need for a competitive process",
+     "cite": "Manual 6.6",
+     "url": "https://lacounty.gov/wp-content/uploads/2022/03/Purchasing-Policy-and-Procedure-Manual.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:lac-agreement",
+     "topic": "special",
+     "text": "A department can order from a county agreement without a limit on the amount in most cases, because the prices are already set.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "In most cases*, departments are not limited as to the amount they may purchase against an agreement",
+     "cite": "Manual 4.3.1",
+     "url": "https://lacounty.gov/wp-content/uploads/2022/03/Purchasing-Policy-and-Procedure-Manual.pdf",
      "read": "checked"
     },
     {
@@ -136,6 +243,19 @@
      "read": "checked"
     },
     {
+     "id": "route:lac-certified",
+     "topic": "exempt",
+     "text": "A department can buy from a certified local small business, disabled veteran business or social enterprise from $5,001 to $24,999, with two bids.",
+     "from": 5001,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "$5,001 up to $24,999 directly from a certified Local Small Business Enterprise, a certified Disabled Veteran Business Enterprise, or a certified Social Enterprise",
+     "cite": "Report of March 25, 2025, page 1",
+     "url": "https://file.lacounty.gov/SDSInter/bos/bc/1179687_ISD-2ndQuarterlyReportIncreasedDelegatedAuthoritySimplifiedAcquisitionProgram-March2025.pdf",
+     "read": "checked"
+    },
+    {
      "id": "policy:lac-web",
      "topic": "paper",
      "text": "A request for prices over $10,000 is posted on the county’s bid page.",
@@ -146,6 +266,45 @@
      "quote": "Any solicitation over $10,000 must be posted on the County’s bid webpage",
      "cite": null,
      "url": "https://doingbusiness.lacounty.gov/wp-content/uploads/2018/01/A-0300.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:lac-formal",
+     "topic": "amount",
+     "text": "Over $10,000, the county takes formal sealed bids when no county agreement covers the item. A single source, an emergency and a purchase from a certified small business are left out.",
+     "from": 10000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "for non-agreement purchases exceeding $10,000 and for all applicable agreement purchases",
+     "cite": null,
+     "url": "https://lacounty.gov/wp-content/uploads/2022/03/Purchasing-Policy-and-Procedure-Manual.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:lac-services",
+     "topic": "approve",
+     "text": "Services over $100,000 a year for one project go to the Board of Supervisors as a contract. Goods don't have this limit, and neither does a purchase where services are 30% of the cost or less.",
+     "from": 100000,
+     "above": true,
+     "quotes": null,
+     "approver": "Board of Supervisors, for services",
+     "quote": "Service requirements that are projected to exceed this threshold must be processed for Board approval as a service contract by the respective County department(s).",
+     "cite": null,
+     "url": "https://lacounty.gov/wp-content/uploads/2022/03/Purchasing-Policy-and-Procedure-Manual.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:lac-equipment",
+     "topic": "approve",
+     "text": "The Board of Supervisors approves equipment that costs $250,000 or more each before the request goes to the purchasing agent.",
+     "from": 250000,
+     "above": false,
+     "quotes": null,
+     "approver": "Board of Supervisors, for equipment and services",
+     "quote": "County departments must obtain Board approval to purchase or finance any equipment with a unit cost, or a fixed asset system with an aggregate total cost, of $250,000 or greater",
+     "cite": null,
+     "url": "https://lacounty.gov/wp-content/uploads/2022/03/Purchasing-Policy-and-Procedure-Manual.pdf",
      "read": "checked"
     }
    ],
@@ -177,17 +336,24 @@
      "read": "checked"
     },
     {
+     "label": "Los Angeles County Purchasing Policy and Procedure Manual",
+     "url": "https://lacounty.gov/wp-content/uploads/2022/03/Purchasing-Policy-and-Procedure-Manual.pdf",
+     "dated": "March 2019",
+     "saved_as": "research/documents/los-angeles/county-of-los-angeles-purchasing-policy-and-procedure-manual-second-copy.pdf",
+     "read": "checked"
+    },
+    {
+     "label": "Los Angeles County report on the Simplified Acquisition Program",
+     "url": "https://file.lacounty.gov/SDSInter/bos/bc/1179687_ISD-2ndQuarterlyReportIncreasedDelegatedAuthoritySimplifiedAcquisitionProgram-March2025.pdf",
+     "dated": "March 25, 2025",
+     "saved_as": "research/documents/los-angeles/county-of-los-angeles-report-on-the-simplified-acquisition-program-march-2025.pdf",
+     "read": "checked"
+    },
+    {
      "label": "Report on the Simplified Acquisition Program, September 2025",
      "url": "https://file.lacounty.gov/SDSInter/bos/bc/1192916_ISD-4thQuarterlyReportIncreasedDelegatedAuthoritySimplifiedAcquisitionProgram-September2025.pdf",
      "dated": "2025-09-26",
      "saved_as": "research/documents/los-angeles/county-of-los-angeles-report-on-the-simplified-acquisition-program-september-2025.pdf",
-     "read": "once"
-    },
-    {
-     "label": "Purchasing Policy and Procedure Manual",
-     "url": "https://lacounty.gov/wp-content/uploads/2022/03/Purchasing-Policy-and-Procedure-Manual.pdf",
-     "dated": "March 2019",
-     "saved_as": "research/documents/los-angeles/county-of-los-angeles-purchasing-policy-and-procedure-manual-second-copy.pdf",
      "read": "once"
     },
     {
@@ -205,11 +371,11 @@
    "notes": [
     "County agreements come first. Buying the same thing elsewhere is allowed only at a lower price (page 2).",
     "Orders on a county agreement have limits of their own: $250,000 for copiers, and $100,000 for computers and for furniture (page 1).",
-    "A county purchasing manual from March 2019 uses a request for bids, its preferred kind of bidding, over $10,000. This 2016 policy asks for three quotes up to $15,000. The two weren’t reconciled: ask the Purchasing Division."
+    "The county’s manual of March 2019 takes formal bids over $10,000. The 2016 policy lets a department cleared for $15,000 get three quotes up to that amount. Ask the Purchasing Division which one applies between the two."
    ],
    "missing": [
-    "A newer edition. This one took effect November 22, 2016.",
-    "The amount where the county’s Purchasing Division takes formal bids, and which co-ops the county uses.",
+    "A newer edition of the policy, which took effect November 22, 2016. The manual is from March 2019.",
+    "Which co-op contracts the purchasing agent has approved.",
     "Another page to save by hand. Save by hand. Found by search, not read. The site's reader rules were not checked"
    ],
    "law": {

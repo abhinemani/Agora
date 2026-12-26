@@ -10473,6 +10473,370 @@
    "asks": "The number of quotes at each amount is in the state’s procurement rules (A.A.C. title 2, chapter 7), which Agora hasn’t read. Ask the State Procurement Office."
   },
   {
+   "id": "tmp-sole",
+   "state": "AZ",
+   "gov": "City of Tempe",
+   "entity": null,
+   "use": "rule",
+   "path": "sole_source",
+   "name": "Only one source",
+   "covers": "Tempe can buy without competition when a good-faith look finds only one reasonable, practical source.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "Avoid it unless there is no reasonable alternative.",
+     "quote": "Sole source procurement shall be avoided, except when no reasonable alternative sources exist.",
+     "cite": "TCC 26A-12(a)"
+    }
+   ],
+   "approver": {
+    "text": "The department director, the procurement officer and the procurement administrator all put it in writing.",
+    "quote": "a department director, procurement officer and Procurement Administrator determines in writing",
+    "cite": "TCC 26A-12(a)"
+   },
+   "papers": [
+    {
+     "text": "Give written evidence that there is one source.",
+     "quote": "The department requesting the sole source procurement shall provide written evidence to support a sole source determination.",
+     "cite": "TCC 26A-12(a)"
+    }
+   ],
+   "quote": "after conducting a good faith review of available sources, that there is only one (1) reasonable and practicable source for the required material or service",
+   "cite": "TCC 26A-12(a)",
+   "source": {
+    "label": "Tempe City Code, chapter 26A, Procurement",
+    "url": "https://tempe.gov/home/showpublisheddocument/50638/636300134965530000",
+    "dated": "current through November 3, 2016"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "tmp-match",
+   "state": "AZ",
+   "gov": "City of Tempe",
+   "entity": null,
+   "use": "rule",
+   "path": "sole_source",
+   "name": "Parts, renewals and repairs for what the city owns",
+   "covers": "Add-on parts that must match, license renewals, and repair of city equipment can be bought from the original seller or maker.",
+   "things": [
+    "software license renewal",
+    "equipment repair",
+    "equipment maintenance",
+    "repair parts"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Interface upgrades, add-on parts and components to existing, city owned equipment which requires total compatibility assurance; license renewals for city owned software, and repair and maintenance for city owned equipment and software",
+   "cite": "TCC 26A-12(b)(1)",
+   "source": {
+    "label": "Tempe City Code, chapter 26A, Procurement",
+    "url": "https://tempe.gov/home/showpublisheddocument/50638/636300134965530000",
+    "dated": "current through November 3, 2016"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "tmp-emergency",
+   "state": "AZ",
+   "gov": "City of Tempe",
+   "entity": null,
+   "use": "rule",
+   "path": "emergency",
+   "name": "Emergency purchase",
+   "covers": "A department director can buy at once when health, welfare or safety is threatened, or the usual steps would be impractical or against the public interest.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Get as much competition as is practical.",
+     "quote": "such emergency procurements shall be made with such competition as is practicable under the circumstances",
+     "cite": "TCC 26A-13"
+    }
+   ],
+   "limits": [
+    {
+     "text": "Buy only what the emergency needs.",
+     "quote": "An emergency procurement shall be limited to those materials, goods or services necessary to satisfy the emergency need.",
+     "cite": "TCC 26A-13"
+    }
+   ],
+   "approver": {
+    "text": "One over the council's limit goes to the next council meeting.",
+    "quote": "Any emergency procurement exceeding the dollar limit for Council approval shall be scheduled for review at the next available Council meeting.",
+    "cite": "TCC 26A-13"
+   },
+   "papers": [
+    {
+     "text": "Write down the emergency and why this supplier was chosen.",
+     "quote": "A written determination of the basis for the emergency and for the selection of the particular contractor shall be submitted to the Procurement Office and included in the purchase file.",
+     "cite": "TCC 26A-13"
+    }
+   ],
+   "quote": "a department director or designee may make or authorize others to make emergency procurements of materials, goods or services when there exists a threat or severe impairment to the quality of public health, welfare or safety",
+   "cite": "TCC 26A-13",
+   "source": {
+    "label": "Tempe City Code, chapter 26A, Procurement",
+    "url": "https://tempe.gov/home/showpublisheddocument/50638/636300134965530000",
+    "dated": "current through November 3, 2016"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "tmp-coop",
+   "state": "AZ",
+   "gov": "City of Tempe",
+   "entity": null,
+   "use": "rule",
+   "path": "coop",
+   "name": "Co-op purchase",
+   "covers": "The city can join a co-op agreement with one or more other public purchasing bodies.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "The internal services director or a delegate approves the agreement, or city council where needed.",
+    "quote": "shall be approved by the Internal Services Director or designee or City Council as necessary",
+    "cite": "TCC 26A-24(b)"
+   },
+   "papers": [],
+   "quote": "The City may either participate in, sponsor, conduct or administer a cooperative purchasing agreement for the procurement of any materials, goods or services with one (1) or more eligible procurement units",
+   "cite": "TCC 26A-24(c)",
+   "source": {
+    "label": "Tempe City Code, chapter 26A, Procurement",
+    "url": "https://tempe.gov/home/showpublisheddocument/50638/636300134965530000",
+    "dated": "current through November 3, 2016"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "tmp-library",
+   "state": "AZ",
+   "gov": "City of Tempe",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Library books, films and online references",
+   "covers": "Books, magazines, films and online reference services for the library can be bought without competition where bids aren't practical.",
+   "things": [
+    "library books",
+    "magazine subscriptions",
+    "library databases"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "Not the main book supplier's contract, which is bid.",
+     "quote": "Does not include major book provider contracts which are competitively bid",
+     "cite": "TCC 26A-1(b)(5)"
+    }
+   ],
+   "approver": {
+    "text": "City council approves a purchase of $100,000 or more.",
+    "quote": "any procurements at or in excess of one hundred thousand dollars ($100,000.00) require formal Council approval",
+    "cite": "TCC 26A-1(b)"
+   },
+   "papers": [],
+   "quote": "The purchase of miscellaneous books, magazines, newspapers, subscriptions, on-line library reference services, film, videos and assorted materials for library customer check-out purposes",
+   "cite": "TCC 26A-1(b)(5)",
+   "source": {
+    "label": "Tempe City Code, chapter 26A, Procurement",
+    "url": "https://tempe.gov/home/showpublisheddocument/50638/636300134965530000",
+    "dated": "current through November 3, 2016"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "tmp-training",
+   "state": "AZ",
+   "gov": "City of Tempe",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Seminars, training and classes",
+   "covers": "Specialized seminars, training and classes are outside the city's purchasing chapter.",
+   "things": [
+    "training",
+    "seminars"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "City council approves a purchase of $100,000 or more.",
+    "quote": "any procurements at or in excess of one hundred thousand dollars ($100,000.00) require formal Council approval",
+    "cite": "TCC 26A-1(b)"
+   },
+   "papers": [],
+   "quote": "Specialized seminar, training and educational classes",
+   "cite": "TCC 26A-1(b)(8)",
+   "source": {
+    "label": "Tempe City Code, chapter 26A, Procurement",
+    "url": "https://tempe.gov/home/showpublisheddocument/50638/636300134965530000",
+    "dated": "current through November 3, 2016"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "tmp-utilities",
+   "state": "AZ",
+   "gov": "City of Tempe",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Water, power and related utility services",
+   "covers": "Water, power and related services from a public utility are outside the purchasing chapter.",
+   "things": [
+    "electricity",
+    "water service"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "City council approves a purchase of $100,000 or more.",
+    "quote": "any procurements at or in excess of one hundred thousand dollars ($100,000.00) require formal Council approval",
+    "cite": "TCC 26A-1(b)"
+   },
+   "papers": [],
+   "quote": "Public utility purchases of water, power and related services",
+   "cite": "TCC 26A-1(b)(7)",
+   "source": {
+    "label": "Tempe City Code, chapter 26A, Procurement",
+    "url": "https://tempe.gov/home/showpublisheddocument/50638/636300134965530000",
+    "dated": "current through November 3, 2016"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "tmp-advertising",
+   "state": "AZ",
+   "gov": "City of Tempe",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Advertising",
+   "covers": "Magazine and media advertising is outside the purchasing chapter.",
+   "things": [
+    "advertising"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "City council approves a purchase of $100,000 or more.",
+    "quote": "any procurements at or in excess of one hundred thousand dollars ($100,000.00) require formal Council approval",
+    "cite": "TCC 26A-1(b)"
+   },
+   "papers": [],
+   "quote": "Magazine and media advertisement",
+   "cite": "TCC 26A-1(b)(9)",
+   "source": {
+    "label": "Tempe City Code, chapter 26A, Procurement",
+    "url": "https://tempe.gov/home/showpublisheddocument/50638/636300134965530000",
+    "dated": "current through November 3, 2016"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "tmp-art",
+   "state": "AZ",
+   "gov": "City of Tempe",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Works of art and performances",
+   "covers": "Fine art that isn't part of a building, and performances, are outside the purchasing chapter.",
+   "things": [
+    "artwork",
+    "entertainers"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "City council approves a purchase of $100,000 or more.",
+    "quote": "any procurements at or in excess of one hundred thousand dollars ($100,000.00) require formal Council approval",
+    "cite": "TCC 26A-1(b)"
+   },
+   "papers": [],
+   "quote": "Works of fine art which are not physically a part of functional construction features, and performing art entertainment",
+   "cite": "TCC 26A-1(b)(4)",
+   "source": {
+    "label": "Tempe City Code, chapter 26A, Procurement",
+    "url": "https://tempe.gov/home/showpublisheddocument/50638/636300134965530000",
+    "dated": "current through November 3, 2016"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "tmp-professional",
+   "state": "AZ",
+   "gov": "City of Tempe",
+   "entity": null,
+   "use": "rule",
+   "path": "professional",
+   "name": "Professional services",
+   "covers": "Professional services go out for proposals or bids, unless the department director shows in writing that competition can't reasonably work.",
+   "things": [
+    "consulting"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "The procurement officer and the procurement administrator approve a choice made without competition.",
+    "quote": "a limited source determination that is approved by the procurement officer and Procurement Administrator",
+    "cite": "TCC 26A-9(b)"
+   },
+   "papers": [],
+   "quote": "A contract for professional services may be awarded by means of competitive sealed proposals, by an invitation for bids or by limited source selection if the director of the using department determines in writing",
+   "cite": "TCC 26A-9(a)",
+   "source": {
+    "label": "Tempe City Code, chapter 26A, Procurement",
+    "url": "https://tempe.gov/home/showpublisheddocument/50638/636300134965530000",
+    "dated": "current through November 3, 2016"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
    "id": "cac-small-works",
    "state": "CA",
    "gov": null,
@@ -12791,6 +13155,281 @@
    },
    "how": "official",
    "asks": "What does your department’s Purchasing Authority Approval Letter allow? Services other than technology follow Volume 1 of the manual."
+  },
+  {
+   "id": "lac-sole-buy",
+   "state": "CA",
+   "gov": "Los Angeles County",
+   "entity": null,
+   "use": "rule",
+   "path": "sole_source",
+   "name": "Only one source",
+   "covers": "A purchase can skip bids when only one source has the item and nothing else would do in its place.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "A department can do this itself only up to $5,000, whatever its usual limit.",
+     "quote": "Departments with delegated authority up to $15,000 are not authorized to process sole source purchases for more than $5,000.",
+     "cite": "Manual 6.7.6"
+    }
+   ],
+   "approver": {
+    "text": "Over $5,000, the purchasing agent approves it and reports it to the Board of Supervisors.",
+    "quote": "Any sole source purchase over $5,000 must be approved by the Purchasing Agent and reported to the Board of Supervisors on a monthly basis.",
+    "cite": "Manual 6.7.1"
+   },
+   "papers": [
+    {
+     "text": "Send the sole source justification checklist with the request.",
+     "quote": "Departments must provide ISD Purchasing with a sole source justification checklist",
+     "cite": "Manual 6.7.3"
+    }
+   ],
+   "quote": "Sole source purchases can be awarded without bidding when the item can be obtained from only one source, and the item does not economically lend itself to substitution.",
+   "cite": "Manual 6.7",
+   "source": {
+    "label": "Los Angeles County Purchasing Policy and Procedure Manual",
+    "url": "https://lacounty.gov/wp-content/uploads/2022/03/Purchasing-Policy-and-Procedure-Manual.pdf",
+    "dated": "March 2019"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "lac-emergency",
+   "state": "CA",
+   "gov": "Los Angeles County",
+   "entity": null,
+   "use": "rule",
+   "path": "emergency",
+   "name": "Emergency purchase",
+   "covers": "In a real emergency, a department can buy at once, without bids if it has to.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "In working hours, call or email the purchasing agent first.",
+     "quote": "Department shall call or email to alert the Purchasing Agent of the urgent purchase order request.",
+     "cite": "Manual 6.9.1"
+    },
+    {
+     "text": "After hours, report it the next business day.",
+     "quote": "report the transaction to ISD Purchasing during the next regular business day",
+     "cite": "Manual 6.9.3"
+    }
+   ],
+   "limits": [
+    {
+     "text": "Buy only what the immediate need calls for.",
+     "quote": "emergency equipment or services are only authorized to repair or address the immediate need",
+     "cite": "Manual 6.9"
+    }
+   ],
+   "approver": {
+    "text": "A materials manager or someone more senior in the department approves it.",
+    "quote": "The emergency purchase must be approved by a departmental manager at the level of Materials Manager or higher.",
+    "cite": "Manual 6.9.3"
+   },
+   "papers": [
+    {
+     "text": "Keep papers that show the emergency.",
+     "quote": "Department shall maintain adequate documentation of the emergency",
+     "cite": "Manual 6.9.3"
+    }
+   ],
+   "quote": "In a bonafide emergency, departments may take immediate measures to purchase the items or services required (without bidding if circumstances dictate or when availability is limited)",
+   "cite": "Manual 6.9.3",
+   "source": {
+    "label": "Los Angeles County Purchasing Policy and Procedure Manual",
+    "url": "https://lacounty.gov/wp-content/uploads/2022/03/Purchasing-Policy-and-Procedure-Manual.pdf",
+    "dated": "March 2019"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "lac-coop",
+   "state": "CA",
+   "gov": "Los Angeles County",
+   "entity": null,
+   "use": "rule",
+   "path": "coop",
+   "name": "Co-op or state contract",
+   "covers": "The county can order from a co-op's or the state's contract without bidding it again, once its prices are judged to be in the county's interest.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Show the prices are fair, reasonable and competitive.",
+     "quote": "before participation, the County must determine that prices are fair, reasonable and competitive",
+     "cite": "Manual 8.1"
+    },
+    {
+     "text": "Count the co-op's fee in the price.",
+     "quote": "Fees should be included in the price analysis when determining if prices are fair and reasonable.",
+     "cite": "Manual 8.6"
+    }
+   ],
+   "limits": [
+    {
+     "text": "The county's own rules still apply to the order.",
+     "quote": "The use of cooperative contracts does not reduce or relieve the department of its responsibility to meet County requirements",
+     "cite": "Manual 8.4.1"
+    }
+   ],
+   "approver": {
+    "text": "A department can use an approved co-op contract up to $5,000. Over that, the purchasing agent handles it.",
+    "quote": "Any purchase that exceeds $5,000 shall be reviewed and processed by the Purchasing Agent",
+    "cite": "Manual 8.4.1"
+   },
+   "papers": [
+    {
+     "text": "Send the purchasing agent the complete contract and what is to be ordered.",
+     "quote": "Forward copies of all documentation and requested purchase details (i.e. description of products, quantities, etc.) to the Purchasing Agent for review.",
+     "cite": "Manual 8.4"
+    }
+   ],
+   "quote": "may, without having to solicit the requirement, request a copy of the cooperative contract from the contractor of choice or cooperative agency",
+   "cite": "Manual 8.1",
+   "source": {
+    "label": "Los Angeles County Purchasing Policy and Procedure Manual",
+    "url": "https://lacounty.gov/wp-content/uploads/2022/03/Purchasing-Policy-and-Procedure-Manual.pdf",
+    "dated": "March 2019"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "lac-piggyback",
+   "state": "CA",
+   "gov": "Los Angeles County",
+   "entity": null,
+   "use": "rule",
+   "path": "piggyback",
+   "name": "Same item, same price as an earlier purchase",
+   "covers": "The county can buy the same item at the same price from the supplier on an existing order or agreement, without competing it again.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "Every term of the first purchase stays the same.",
+     "quote": "All terms and conditions of original purchase must remain the same for the negotiated purchase.",
+     "cite": "Manual 6.6"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "the County may negotiate with the supplier to provide the same item(s) at the same price(s) without need for a competitive process",
+   "cite": "Manual 6.6",
+   "source": {
+    "label": "Los Angeles County Purchasing Policy and Procedure Manual",
+    "url": "https://lacounty.gov/wp-content/uploads/2022/03/Purchasing-Policy-and-Procedure-Manual.pdf",
+    "dated": "March 2019"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "lac-agreement",
+   "state": "CA",
+   "gov": "Los Angeles County",
+   "entity": null,
+   "use": "rule",
+   "path": "change",
+   "name": "The county's own agreements",
+   "covers": "A department can order from a county agreement without a limit on the amount in most cases, because the prices are already set.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "Copiers over $250,000 go back to the agreement's suppliers through the purchasing division.",
+     "quote": "Any aggregate total of photocopy equipment that exceeds $250,000 must be processed, via electronic requisition, through ISD Purchasing Division",
+     "cite": "Manual 4.3.1(a)"
+    },
+    {
+     "text": "So do computers and software over $100,000.",
+     "quote": "Any aggregate total of computer, software or peripheral equipment that exceeds $100,000 must be processed",
+     "cite": "Manual 4.3.1(b)"
+    },
+    {
+     "text": "So does furniture over $100,000.",
+     "quote": "Any aggregate total of furniture that exceeds $100,000 must be processed",
+     "cite": "Manual 4.3.1(c)"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "In most cases*, departments are not limited as to the amount they may purchase against an agreement",
+   "cite": "Manual 4.3.1",
+   "source": {
+    "label": "Los Angeles County Purchasing Policy and Procedure Manual",
+    "url": "https://lacounty.gov/wp-content/uploads/2022/03/Purchasing-Policy-and-Procedure-Manual.pdf",
+    "dated": "March 2019"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "lac-certified",
+   "state": "CA",
+   "gov": "Los Angeles County",
+   "entity": null,
+   "use": "rule",
+   "path": "preference",
+   "name": "Certified local small businesses",
+   "covers": "A department can buy from a certified local small business, disabled veteran business or social enterprise from $5,001 to $24,999, with two bids.",
+   "things": [
+    "certified small businesses",
+    "disabled veteran businesses",
+    "social enterprises"
+   ],
+   "min": 5001,
+   "max": 24999,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Get two bids.",
+     "quote": "using a two-bid process",
+     "cite": "Report of March 25, 2025, page 1"
+    }
+   ],
+   "limits": [
+    {
+     "text": "Not for medical or patient care services.",
+     "quote": "Personal services agreements for medical or health-related patient care services are excluded from the SAP.",
+     "cite": "Report of March 25, 2025, page 2"
+    },
+    {
+     "text": "Not for an ongoing service that comes to more than $25,000 in all.",
+     "quote": "Any service that is, or will, be ongoing and over $25,000 in the aggregate is excluded from the SAP.",
+     "cite": "Report of March 25, 2025, page 2"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "$5,001 up to $24,999 directly from a certified Local Small Business Enterprise, a certified Disabled Veteran Business Enterprise, or a certified Social Enterprise",
+   "cite": "Report of March 25, 2025, page 1",
+   "source": {
+    "label": "Los Angeles County report on the Simplified Acquisition Program",
+    "url": "https://file.lacounty.gov/SDSInter/bos/bc/1179687_ISD-2ndQuarterlyReportIncreasedDelegatedAuthoritySimplifiedAcquisitionProgram-March2025.pdf",
+    "dated": "March 25, 2025"
+   },
+   "how": "official",
+   "asks": null
   },
   {
    "id": "den-g-pcard",
@@ -31540,6 +32179,645 @@
     "url": "https://www.isbe.net/Documents/N-Procurement.pdf",
     "dated": "January 26, 2026"
    },
+   "asks": null
+  },
+  {
+   "id": "cps-piggyback",
+   "state": "IL",
+   "gov": "Chicago Public Schools",
+   "entity": null,
+   "use": "rule",
+   "path": "piggyback",
+   "name": "Another government's contract",
+   "covers": "The district can buy from a contract another government competed, if that competition largely met the district's own rules.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "The other government's process must largely meet the district's rules and every law that binds the board.",
+     "quote": "The procurement process used to form the Reference Contract shall substantially comply with the competitive procurement requirements of these Rules",
+     "cite": "Rule 7-4(b)"
+    },
+    {
+     "text": "The district signs a contract of its own before anything is bought.",
+     "quote": "A separate contract between the Board and the governmental entity’s vendor that includes all of the material terms in the Reference Contract shall be executed prior to any purchases.",
+     "cite": "Rule 7-4(b)"
+    }
+   ],
+   "limits": [],
+   "approver": {
+    "text": "The chief procurement officer approves it. Over $500,000 a year, the board approves it too.",
+    "quote": "All purchases pursuant to this subsection must be approved by the CPO and require a contract, and those purchases over $500,000 per year require Board approval.",
+    "cite": "Rule 7-4(b)"
+   },
+   "papers": [
+    {
+     "text": "The general counsel reviews the contract.",
+     "quote": "The contract between the Board and the governmental entity’s vendor is subject to the review and approval of the General Counsel.",
+     "cite": "Rule 7-4(b)"
+    }
+   ],
+   "quote": "The CPO is authorized to approve the purchase of Non-biddable Items and Biddable Items based on contracts between another governmental entity and its respective vendors",
+   "cite": "Rule 7-4(b)",
+   "source": {
+    "label": "Chicago Board of Education Rule 7-4",
+    "url": "https://cps.edu/sites/cps-policy-rules/board-rules/chapter-7/7-4",
+    "dated": "April 26, 2023"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "cps-coop",
+   "state": "IL",
+   "gov": "Chicago Public Schools",
+   "entity": null,
+   "use": "rule",
+   "path": "coop",
+   "name": "Co-op contract",
+   "covers": "The district can buy through the Illinois School Purchasing Network, or from another government's contract offered through a government co-op.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "The chief procurement officer approves it. Over $500,000 a year, the board approves it too.",
+    "quote": "Any expenditure over $500,000 per year further requires Board approval.",
+    "cite": "Rule 7-4(e)"
+   },
+   "papers": [
+    {
+     "text": "The general counsel reviews the contract.",
+     "quote": "is subject to the review and approval of the General Counsel",
+     "cite": "Rule 7-4(e)"
+    }
+   ],
+   "quote": "procured from another governmental agency and offered by or through a government purchasing cooperative in which the contracts were entered into in accordance with the purchasing laws and regulations of the procuring government entity",
+   "cite": "Rule 7-4(e)",
+   "source": {
+    "label": "Chicago Board of Education Rule 7-4",
+    "url": "https://cps.edu/sites/cps-policy-rules/board-rules/chapter-7/7-4",
+    "dated": "April 26, 2023"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "cps-sole",
+   "state": "IL",
+   "gov": "Chicago Public Schools",
+   "entity": null,
+   "use": "rule",
+   "path": "sole_source",
+   "name": "Only one source, or one chosen source",
+   "covers": "Over $35,000, a purchase that doesn't need a bid can go to one supplier when a review committee finds it meets the district's reasons.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "The district discourages it.",
+     "quote": "Non-Competitive Procurements are defined as those that have not been competitively procured and are discouraged.",
+     "cite": "Manual, chapter 7"
+    }
+   ],
+   "approver": {
+    "text": "The chief procurement officer approves it after the committee's review.",
+    "quote": "for a recommendation to the Chief Procurement Officer",
+    "cite": "Manual, chapter 7"
+   },
+   "papers": [],
+   "quote": "A sole or single source contract or purchase may be approved by the Chief Procurement Officer after the Single/Sole Source Committee determines that it meets one or more of the following criteria",
+   "cite": "Manual, chapter 7",
+   "source": {
+    "label": "Chicago Public Schools Procurement Manual",
+    "url": "https://cps.edu/globalassets/cps-pages/procurement/external-procurement-manual-2024-.pdf",
+    "dated": "January 2024"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "cps-emergency",
+   "state": "IL",
+   "gov": "Chicago Public Schools",
+   "entity": null,
+   "use": "rule",
+   "path": "emergency",
+   "name": "Emergency purchase",
+   "covers": "The district can buy at once after a fire, an accident or a threat to health, safety or the school day.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Look for an existing contract first, then for time to take bids.",
+     "quote": "the first step is to determine if the need may be met through an existing contract even if this requires a modification to the contract",
+     "cite": "Manual 6.1"
+    }
+   ],
+   "limits": [],
+   "approver": {
+    "text": "A chief officer and the chief procurement officer approve it, and then three quarters of the board.",
+    "quote": "obtain approval of the Emergency Expenditure by a ¾ vote of the Board",
+    "cite": "Manual 6.1"
+   },
+   "papers": [
+    {
+     "text": "Complete the emergency request form after the work.",
+     "quote": "complete a Request to Approve Emergency Expenditure on a form approved by the Chief Procurement Officer",
+     "cite": "Manual 6.1"
+    }
+   ],
+   "quote": "such action is necessary to prevent material loss or damage to property, bodily injury or loss of life",
+   "cite": "Manual 6.1",
+   "source": {
+    "label": "Chicago Public Schools Procurement Manual",
+    "url": "https://cps.edu/globalassets/cps-pages/procurement/external-procurement-manual-2024-.pdf",
+    "dated": "January 2024"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "cps-technology",
+   "state": "IL",
+   "gov": "Chicago Public Schools",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Computers, software and phone systems",
+   "covers": "Data processing and telecommunications equipment, software and services need no sealed bid. Over $35,000, they need three written quotes.",
+   "things": [
+    "computers",
+    "laptops",
+    "software",
+    "software subscriptions",
+    "telephones",
+    "network equipment"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "From $35,001 to $500,000, get at least three written price quotes.",
+     "quote": "at least three (3) written price quotations are submitted to Procurement",
+     "cite": "Manual 4.5",
+     "url": "https://cps.edu/globalassets/cps-pages/procurement/external-procurement-manual-2024-.pdf"
+    }
+   ],
+   "limits": [],
+   "approver": {
+    "text": "The board approves anything over $500,000.",
+    "quote": "Purchases of Non-biddable Items valued $500,001 and above must be approved by the Board.",
+    "cite": "Manual 4.5",
+    "url": "https://cps.edu/globalassets/cps-pages/procurement/external-procurement-manual-2024-.pdf"
+   },
+   "papers": [],
+   "quote": "purchases and contracts for the use, purchase, delivery, movement or installation of data processing equipment, software or services and telecommunications and interconnect equipment, software and services",
+   "cite": "Rule 7-2(c)",
+   "source": {
+    "label": "Chicago Board of Education Rule 7-2",
+    "url": "https://www.cps.edu/sites/cps-policy-rules/board-rules/chapter-7/7-2",
+    "dated": "December 14, 2023"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "cps-food",
+   "state": "IL",
+   "gov": "Chicago Public Schools",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Fresh food and drinks",
+   "covers": "Perishable food and drinks need no sealed bid.",
+   "things": [
+    "perishable food",
+    "fresh produce",
+    "milk"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "From $35,001 to $500,000, get at least three written price quotes.",
+     "quote": "at least three (3) written price quotations are submitted to Procurement",
+     "cite": "Manual 4.5",
+     "url": "https://cps.edu/globalassets/cps-pages/procurement/external-procurement-manual-2024-.pdf"
+    }
+   ],
+   "limits": [],
+   "approver": {
+    "text": "The board approves anything over $500,000.",
+    "quote": "Purchases of Non-biddable Items valued $500,001 and above must be approved by the Board.",
+    "cite": "Manual 4.5",
+    "url": "https://cps.edu/globalassets/cps-pages/procurement/external-procurement-manual-2024-.pdf"
+   },
+   "papers": [],
+   "quote": "contracts for the purchase of perishable foods and perishable beverages",
+   "cite": "Rule 7-2(c)",
+   "source": {
+    "label": "Chicago Board of Education Rule 7-2",
+    "url": "https://www.cps.edu/sites/cps-policy-rules/board-rules/chapter-7/7-2",
+    "dated": "December 14, 2023"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "cps-professional",
+   "state": "IL",
+   "gov": "Chicago Public Schools",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Skilled professional services",
+   "covers": "Services that turn on a person's high professional skill need no sealed bid.",
+   "things": [
+    "consulting"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "From $35,001 to $500,000, get at least three written price quotes.",
+     "quote": "at least three (3) written price quotations are submitted to Procurement",
+     "cite": "Manual 4.5",
+     "url": "https://cps.edu/globalassets/cps-pages/procurement/external-procurement-manual-2024-.pdf"
+    }
+   ],
+   "limits": [],
+   "approver": {
+    "text": "The board approves anything over $500,000.",
+    "quote": "Purchases of Non-biddable Items valued $500,001 and above must be approved by the Board.",
+    "cite": "Manual 4.5",
+    "url": "https://cps.edu/globalassets/cps-pages/procurement/external-procurement-manual-2024-.pdf"
+   },
+   "papers": [],
+   "quote": "contracts for the services of individuals possessing a high degree of professional skill where the ability or fitness of the individual plays an important part",
+   "cite": "Rule 7-2(c)",
+   "source": {
+    "label": "Chicago Board of Education Rule 7-2",
+    "url": "https://www.cps.edu/sites/cps-policy-rules/board-rules/chapter-7/7-2",
+    "dated": "December 14, 2023"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "cps-maker",
+   "state": "IL",
+   "gov": "Chicago Public Schools",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Repair by the maker",
+   "covers": "The maker of a piece of equipment, or its authorized agent, can service it or supply its parts without a sealed bid.",
+   "things": [
+    "equipment repair",
+    "equipment maintenance",
+    "repair parts"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "From $35,001 to $500,000, get at least three written price quotes.",
+     "quote": "at least three (3) written price quotations are submitted to Procurement",
+     "cite": "Manual 4.5",
+     "url": "https://cps.edu/globalassets/cps-pages/procurement/external-procurement-manual-2024-.pdf"
+    }
+   ],
+   "limits": [],
+   "approver": {
+    "text": "The board approves anything over $500,000.",
+    "quote": "Purchases of Non-biddable Items valued $500,001 and above must be approved by the Board.",
+    "cite": "Manual 4.5",
+    "url": "https://cps.edu/globalassets/cps-pages/procurement/external-procurement-manual-2024-.pdf"
+   },
+   "papers": [],
+   "quote": "where such contracts are made with the manufacturer or authorized service agent of that equipment",
+   "cite": "Rule 7-2(c)",
+   "source": {
+    "label": "Chicago Board of Education Rule 7-2",
+    "url": "https://www.cps.edu/sites/cps-policy-rules/board-rules/chapter-7/7-2",
+    "dated": "December 14, 2023"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "cps-government",
+   "state": "IL",
+   "gov": "Chicago Public Schools",
+   "entity": null,
+   "use": "rule",
+   "path": "interlocal",
+   "name": "Bought from another government",
+   "covers": "Goods or services from another governmental agency need no sealed bid.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "From $35,001 to $500,000, get at least three written price quotes.",
+     "quote": "at least three (3) written price quotations are submitted to Procurement",
+     "cite": "Manual 4.5",
+     "url": "https://cps.edu/globalassets/cps-pages/procurement/external-procurement-manual-2024-.pdf"
+    }
+   ],
+   "limits": [],
+   "approver": {
+    "text": "The board approves anything over $500,000.",
+    "quote": "Purchases of Non-biddable Items valued $500,001 and above must be approved by the Board.",
+    "cite": "Manual 4.5",
+    "url": "https://cps.edu/globalassets/cps-pages/procurement/external-procurement-manual-2024-.pdf"
+   },
+   "papers": [],
+   "quote": "contracts for goods or services procured from another governmental agency",
+   "cite": "Rule 7-2(c)",
+   "source": {
+    "label": "Chicago Board of Education Rule 7-2",
+    "url": "https://www.cps.edu/sites/cps-policy-rules/board-rules/chapter-7/7-2",
+    "dated": "December 14, 2023"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "cta-sole",
+   "state": "IL",
+   "gov": "Chicago Transit Authority",
+   "entity": null,
+   "use": "rule",
+   "path": "sole_source",
+   "name": "Only one source",
+   "covers": "The CTA can negotiate with one supplier when it is the only reasonable source for what the agency needs.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "It can't be used to avoid competing other things.",
+     "quote": "shall not be used to avoid competitive procedures for obtaining other goods or services",
+     "cite": "CTA 9.2(C)"
+    }
+   ],
+   "approver": {
+    "text": "A review committee approves the reason, or the purchasing director for a small purchase. The board approves anything over $100,000.",
+    "quote": "sole source contracts over $100,000; construction contracts over",
+    "cite": "CTA 1.7(M)"
+   },
+   "papers": [
+    {
+     "text": "Put the written justification in the contract file.",
+     "quote": "Each sole source justification which shall be included in the contract file shall include the following",
+     "cite": "CTA 9.2(D)"
+    }
+   ],
+   "quote": "only one reasonably available source for goods or services, including construction",
+   "cite": "CTA 9.2(A)",
+   "source": {
+    "label": "CTA Procurement Policies and Procedures, version 7.07",
+    "url": "https://www.transitchicago.com/assets/1/28/CTA_Procurement_Policies_and_Procedures.pdf",
+    "dated": "May 7, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "cta-emergency",
+   "state": "IL",
+   "gov": "Chicago Transit Authority",
+   "entity": null,
+   "use": "rule",
+   "path": "emergency",
+   "name": "Emergency purchase",
+   "covers": "In an emergency, the CTA can negotiate with one source or get limited competition.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "Poor planning, slow paperwork or money about to expire is not an emergency.",
+     "quote": "The justification for an emergency procurement shall not be based solely on internal CTA circumstances.",
+     "cite": "CTA 4.3(C)"
+    },
+    {
+     "text": "Buy only enough to meet the immediate threat.",
+     "quote": "shall be limited to quantities or a time period sufficient to meet the immediate threat",
+     "cite": "CTA 4.3(D)"
+    }
+   ],
+   "approver": {
+    "text": "The president or the vice president of purchasing authorizes it, with the general counsel's agreement and the chairman's approval.",
+    "quote": "with the concurrence of the General Counsel and approval of the Chairman",
+    "cite": "CTA 4.3(A)"
+   },
+   "papers": [
+    {
+     "text": "Report it to the board promptly.",
+     "quote": "will be promptly reported to the Board",
+     "cite": "CTA 4.3(H)"
+    }
+   ],
+   "quote": "Emergency procurements may be negotiated with one source or on a limited competition basis depending upon the circumstances.",
+   "cite": "CTA 4.3(A)",
+   "source": {
+    "label": "CTA Procurement Policies and Procedures, version 7.07",
+    "url": "https://www.transitchicago.com/assets/1/28/CTA_Procurement_Policies_and_Procedures.pdf",
+    "dated": "May 7, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "cta-piggyback",
+   "state": "IL",
+   "gov": "Chicago Transit Authority",
+   "entity": null,
+   "use": "rule",
+   "path": "piggyback",
+   "name": "Another agency's or a co-op's contract",
+   "covers": "The CTA can buy on a contract another government, a transit agency or a public co-op awarded, if that contract lets other agencies join.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "With federal money, not for services.",
+     "quote": "Piggybacking is not permitted for contracts for services.",
+     "cite": "CTA 4.4(A)(ii)(c)"
+    },
+    {
+     "text": "With federal money, not on a contract for an open-ended quantity.",
+     "quote": "Piggybacking is not permitted for indefinite quantity/indefinite delivery contracts.",
+     "cite": "CTA 4.4(A)(ii)(b)"
+    },
+    {
+     "text": "With federal money, the contract carries every federal clause.",
+     "quote": "All federal requirements, required clauses, and certifications must be followed and included in CTA’s contract",
+     "cite": "CTA 4.4(A)(ii)(a)"
+    }
+   ],
+   "approver": {
+    "text": "The usual approval limits apply.",
+    "quote": "All joint procurement contracts are subject to the approval and execution limits otherwise outlined in these Regulations.",
+    "cite": "CTA 4.4(D)"
+   },
+   "papers": [],
+   "quote": "Contracts awarded by other governmental agencies, transportation agencies, or public cooperative purchasing organizations if such contracts permit participation by other government agencies.",
+   "cite": "CTA 4.4(A)(i)",
+   "source": {
+    "label": "CTA Procurement Policies and Procedures, version 7.07",
+    "url": "https://www.transitchicago.com/assets/1/28/CTA_Procurement_Policies_and_Procedures.pdf",
+    "dated": "May 7, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "cta-state",
+   "state": "IL",
+   "gov": "Chicago Transit Authority",
+   "entity": null,
+   "use": "rule",
+   "path": "state",
+   "name": "State of Illinois contract",
+   "covers": "The CTA can buy goods, supplies and services on a contract the State of Illinois let.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "For purchases of personal property, supplies and services under any contract let by the State of Illinois pursuant to lawful procurement procedures.",
+   "cite": "CTA 1.4(H)",
+   "source": {
+    "label": "CTA Procurement Policies and Procedures, version 7.07",
+    "url": "https://www.transitchicago.com/assets/1/28/CTA_Procurement_Policies_and_Procedures.pdf",
+    "dated": "May 7, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "cta-gsa",
+   "state": "IL",
+   "gov": "Chicago Transit Authority",
+   "entity": null,
+   "use": "rule",
+   "path": "federal",
+   "name": "Federal schedule, for technology services",
+   "covers": "The CTA can order information technology services from the federal government's schedule 70.",
+   "things": [
+    "information technology services",
+    "it services"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "For information technology services only, orders may be placed under United States General Services Administration Schedule 70.",
+   "cite": "CTA 4.4(B)",
+   "source": {
+    "label": "CTA Procurement Policies and Procedures, version 7.07",
+    "url": "https://www.transitchicago.com/assets/1/28/CTA_Procurement_Policies_and_Procedures.pdf",
+    "dated": "May 7, 2026"
+   },
+   "how": "official",
+   "asks": "Is schedule 70 still the right one? The federal government has since folded it into one schedule."
+  },
+  {
+   "id": "cta-professional",
+   "state": "IL",
+   "gov": "Chicago Transit Authority",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Professional, technical or artistic services",
+   "covers": "Professional services, and work that needs technical or artistic skill, need no competitive bid when no federal money is used.",
+   "things": [
+    "consulting"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Where the procurement is for professional services, or requires technical or artistic skill, and federal funds are not utilized.",
+   "cite": "CTA 1.4(B)",
+   "source": {
+    "label": "CTA Procurement Policies and Procedures, version 7.07",
+    "url": "https://www.transitchicago.com/assets/1/28/CTA_Procurement_Policies_and_Procedures.pdf",
+    "dated": "May 7, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "cps-categories",
+   "state": "IL",
+   "gov": "Chicago Public Schools",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Utilities, airfare, conferences and advertising",
+   "covers": "The chief procurement officer keeps a list of things that can't sensibly be competed. The rule names utility costs, airfare, conferences and seminars, advertising and marketing.",
+   "things": [
+    "utilities",
+    "airfare",
+    "conference",
+    "seminar",
+    "advertising",
+    "marketing services"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "The chief procurement officer approves the category first.",
+    "quote": "The CPO shall pre-approve certain categories of goods and services which have been deemed not to be adaptable to competitive procurement procedures",
+    "cite": "Rule 7-1(e)"
+   },
+   "papers": [],
+   "quote": "including but not limited to public utility costs, airfare, conference or seminar attendance, advertising, and/or marketing services",
+   "cite": "Rule 7-1(e)",
+   "source": {
+    "label": "Chicago Board of Education Rule 7-1",
+    "url": "https://cps.edu/sites/cps-policy-rules/board-rules/chapter-7/7-1",
+    "dated": "April 26, 2023"
+   },
+   "how": "official",
    "asks": null
   },
   {
@@ -56851,6 +58129,261 @@
    "asks": "The state’s own Discretionary Purchasing Guidelines of August 2025 still say $50,000 where the Comptroller’s page of June 2026 says $150,000, so ask your finance office which your agency follows, and whether the purchase must be advertised in the Contract Reporter. SUNY and CUNY have rules of their own."
   },
   {
+   "id": "nyc-sole",
+   "state": "NY",
+   "gov": "City of New York",
+   "entity": null,
+   "use": "rule",
+   "path": "sole_source",
+   "name": "Only one source",
+   "covers": "A purchase above the micropurchase limit can be negotiated with one vendor when there is only one source for it.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Post notice in the City Record at least ten days before talks begin. If another source comes forward, the purchase is competed.",
+     "quote": "shall be published at least once in the City Record at least ten calendar days before negotiations are expected to begin",
+     "cite": "9 RCNY § 3-05(c)(1)(i)"
+    }
+   ],
+   "limits": [],
+   "approver": {
+    "text": "The agency head or its chief contracting officer approves it, and can't pass that on.",
+    "quote": "The award of any sole source contracts shall be approved by the Agency Head or the ACCO or other designated senior official. This authority shall not be further delegated.",
+    "cite": "9 RCNY § 3-05(d)"
+   },
+   "papers": [
+    {
+     "text": "Send the written determination to the Comptroller within five days.",
+     "quote": "A copy of the determination shall be forwarded within five (5) days of completion to the Comptroller.",
+     "cite": "9 RCNY § 3-05(b)(2)"
+    }
+   ],
+   "quote": "Sole source procurement shall be used only when there is only one source for the required goods, service, or construction.",
+   "cite": "9 RCNY § 3-05(a)",
+   "source": {
+    "label": "New York City Procurement Policy Board Rules",
+    "url": "https://www.nyc.gov/assets/mocs/downloads/Regulations/PPB/PPBRules.pdf",
+    "dated": "with changes through January 11, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "nyc-emergency",
+   "state": "NY",
+   "gov": "City of New York",
+   "entity": null,
+   "use": "rule",
+   "path": "emergency",
+   "name": "Emergency purchase",
+   "covers": "An agency can buy what it needs to avoid serious danger to life, safety, property or a necessary service when the usual steps are too slow.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Get as much competition as is possible.",
+     "quote": "such competition as is possible and practicable shall be obtained",
+     "cite": "9 RCNY § 3-06(d)"
+    }
+   ],
+   "limits": [
+    {
+     "text": "Buy only what the danger calls for.",
+     "quote": "An emergency procurement shall be limited to the procurement of those items necessary to avoid or mitigate serious danger to life, safety, property, or a necessary service.",
+     "cite": "9 RCNY § 3-06(b)"
+    }
+   ],
+   "approver": {
+    "text": "The Comptroller and the city's lawyer approve it first.",
+    "quote": "The Agency shall obtain the prior approval of the Comptroller and the Corporation Counsel.",
+    "cite": "9 RCNY § 3-06(c)(2)"
+   },
+   "papers": [
+    {
+     "text": "Send the City Council the reasons within fifteen days of the award.",
+     "quote": "must further be submitted to the City Council no later than fifteen days following the contract award",
+     "cite": "9 RCNY § 3-06(e)(3)"
+    }
+   ],
+   "quote": "Any agency may make an emergency procurement when an emergency arises and the agency’s resulting need cannot be met through normal procurement methods.",
+   "cite": "9 RCNY § 3-06(c)(1)",
+   "source": {
+    "label": "New York City Procurement Policy Board Rules",
+    "url": "https://www.nyc.gov/assets/mocs/downloads/Regulations/PPB/PPBRules.pdf",
+    "dated": "with changes through January 11, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "nyc-state",
+   "state": "NY",
+   "gov": "City of New York",
+   "entity": null,
+   "use": "rule",
+   "path": "state",
+   "name": "State or federal contract",
+   "covers": "An agency can buy through the state's Office of General Services, the federal General Services Administration or another state or federal agency.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "For goods, the price must beat the market price.",
+     "quote": "for goods the price is lower than the prevailing market price",
+     "cite": "9 RCNY § 3-09(a)"
+    },
+    {
+     "text": "For services and construction, the price must be fair and reasonable.",
+     "quote": "for services or construction, the price is fair and reasonable",
+     "cite": "9 RCNY § 3-09(a)"
+    }
+   ],
+   "limits": [],
+   "approver": {
+    "text": "Above the small purchase limit, the agency's chief contracting officer approves it.",
+    "quote": "for procurements above the small purchase limits, approval has been obtained from the ACCO",
+    "cite": "9 RCNY § 3-09(a)"
+   },
+   "papers": [
+    {
+     "text": "Keep how the price was judged.",
+     "quote": "including an explanation of how such determination was made",
+     "cite": "9 RCNY § 3-09(e)(1)"
+    }
+   ],
+   "quote": "An agency may procure goods, services, construction, or construction-related services through the United States General Services Administration or any other federal agency or the New York State Office of General Services or any other State agency",
+   "cite": "9 RCNY § 3-09(a)",
+   "source": {
+    "label": "New York City Procurement Policy Board Rules",
+    "url": "https://www.nyc.gov/assets/mocs/downloads/Regulations/PPB/PPBRules.pdf",
+    "dated": "with changes through January 11, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "nyc-coop",
+   "state": "NY",
+   "gov": "City of New York",
+   "entity": null,
+   "use": "rule",
+   "path": "coop",
+   "name": "Co-op purchase",
+   "covers": "A city agency can join a co-op agreement with one or more public agencies.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "If the co-op didn't use sealed bids or proposals, the file says why the purchase still fits the city's policy.",
+     "quote": "such determination shall provide the basis for the determination that the purchase is consistent with general New York City procurement policy",
+     "cite": "9 RCNY § 3-09(b)(3)"
+    }
+   ],
+   "approver": {
+    "text": "The agency's chief contracting officer decides it is in the city's best interest, and the city's chief procurement officer approves.",
+    "quote": "A cooperative purchase may be made when the ACCO determines, with CCPO approval, that such purchase is consistent with general New York City procurement policy",
+    "cite": "9 RCNY § 3-09(b)(3)"
+   },
+   "papers": [],
+   "quote": "Any City agency may participate in, sponsor, conduct, or administer a cooperative purchasing agreement for the procurement of goods, services, or construction with one or more public agencies or governmental entities.",
+   "cite": "9 RCNY § 3-09(b)(2)",
+   "source": {
+    "label": "New York City Procurement Policy Board Rules",
+    "url": "https://www.nyc.gov/assets/mocs/downloads/Regulations/PPB/PPBRules.pdf",
+    "dated": "with changes through January 11, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "nyc-government",
+   "state": "NY",
+   "gov": "City of New York",
+   "entity": null,
+   "use": "rule",
+   "path": "interlocal",
+   "name": "Buying from another government",
+   "covers": "An agency can negotiate a purchase straight from another government.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "The city's chief procurement officer approves it.",
+    "quote": "Such determinations shall be approved by the CCPO, which approval shall not be delegated.",
+    "cite": "9 RCNY § 3-13(c)"
+   },
+   "papers": [],
+   "quote": "government-to- government purchases may be made pursuant to this section when it is in the City’s best interest to procure from another governmental entity goods, services, construction, or construction-related services",
+   "cite": "9 RCNY § 3-13(a)",
+   "source": {
+    "label": "New York City Procurement Policy Board Rules",
+    "url": "https://www.nyc.gov/assets/mocs/downloads/Regulations/PPB/PPBRules.pdf",
+    "dated": "with changes through January 11, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "nyc-mwbe",
+   "state": "NY",
+   "gov": "City of New York",
+   "entity": null,
+   "use": "rule",
+   "path": "preference",
+   "name": "Minority- and women-owned firms, without competition",
+   "covers": "An agency can buy from a certified minority- or women-owned firm without competition, above the micropurchase limit and up to $1.5 million.",
+   "things": [
+    "minority-owned businesses",
+    "women-owned businesses"
+   ],
+   "min": null,
+   "max": 1500000,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Try for at least three prices from certified firms, or write down why there weren't three.",
+     "quote": "the Contracting Officer must attempt to obtain at least three price quotes from M/WBE vendors or document their inability to do so",
+     "cite": "9 RCNY § 3-08(c)(1)(iv)"
+    }
+   ],
+   "limits": [
+    {
+     "text": "The City Charter sets the most at $1.5 million.",
+     "quote": "not exceeding one million five hundred thousand dollars from businesses certified as minority or women-owned business enterprises",
+     "cite": "City Charter § 311(i)(1)"
+    },
+    {
+     "text": "Not for human services.",
+     "quote": "agencies shall not make purchases pursuant to this subparagraph for human services",
+     "cite": "9 RCNY § 3-08(c)(1)(iv)"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "No competition is required for the procurement of goods, services, and construction from M/WBE vendors",
+   "cite": "9 RCNY § 3-08(c)(1)(iv)",
+   "source": {
+    "label": "New York City Procurement Policy Board Rules",
+    "url": "https://www.nyc.gov/assets/mocs/downloads/Regulations/PPB/PPBRules.pdf",
+    "dated": "with changes through January 11, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
    "id": "oh-county-small",
    "state": "OH",
    "gov": null,
@@ -75318,6 +76851,214 @@
     "label": "Texas Education Code, chapter 44",
     "url": "https://tcss.legis.texas.gov/resources/ED/htm/ED.44.htm",
     "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "hou-emergency",
+   "state": "TX",
+   "gov": "City of Houston",
+   "entity": null,
+   "use": "rule",
+   "path": "emergency",
+   "name": "Emergency purchase",
+   "covers": "The chief procurement officer may sign a contract without competition when a threat to health or safety, a repair, a serious disruption or the city's records can't wait.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Tell the chief procurement officer as soon as things are stable, and within 8 hours.",
+     "quote": "must discuss the purchase with the CPO (not a designee) as soon as the situation has stabilized but at least within 8 hours",
+     "cite": "AP 5-11, 5.1.2"
+    },
+    {
+     "text": "Get informal competition where there is time.",
+     "quote": "when practicable, conduct informal competition for the award of an emergency contract",
+     "cite": "AP 5-11, 5.1.1"
+    }
+   ],
+   "limits": [],
+   "approver": {
+    "text": "Over $50,000, city council approves it, before the order if at all possible.",
+    "quote": "For EPOs over $50,000, the Strategic Procurement Division (SPD) shall obtain city council approval before issuing the EPO, if at all possible.",
+    "cite": "AP 5-11, 5.2.3"
+   },
+   "papers": [
+    {
+     "text": "Send the emergency justification form within 24 hours.",
+     "quote": "to the CPO within 24 hours of the incident",
+     "cite": "AP 5-11, 5.1.2.1"
+    }
+   ],
+   "quote": "execute contracts without the use of a competitive method without prior approval of city council when procurements are necessary",
+   "cite": "AP 5-11, 5.1.1",
+   "source": {
+    "label": "City of Houston Administrative Policy 5-11, Exceptions to Competitive Procurements",
+    "url": "https://houstontx.gov/policies/adminpolicies/5-11.pdf",
+    "dated": "December 12, 2022"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "hou-sole",
+   "state": "TX",
+   "gov": "City of Houston",
+   "entity": null,
+   "use": "rule",
+   "path": "sole_source",
+   "name": "Only one source",
+   "covers": "A purchase can skip competition when it must match what the city has, nothing equivalent exists, only one source will do, or the city has standardized on it after competing it.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "One supplier nearby isn't enough if others elsewhere sell it.",
+     "quote": "This should not be confused with a single source when only one source may be available locally, but many suppliers/contractors are located elsewhere.",
+     "cite": "AP 5-11, 4"
+    }
+   ],
+   "approver": {
+    "text": "The chief procurement officer approves it. Over $50,000, city council approves it before the order.",
+    "quote": "Sole source purchases in excess of $50,000 (or other amount set by state law) must be approved by city council before a purchase order is issued.",
+    "cite": "AP 5-11, 5.3.4"
+   },
+   "papers": [
+    {
+     "text": "Complete the sole source justification form.",
+     "quote": "it must complete a Sole Source Justification form, with enough evidence to demonstrate that the unique specifications, qualities, or capabilities of the item substantiates a sole source exception",
+     "cite": "AP 5-11, 5.3.2"
+    }
+   ],
+   "quote": "Sole source purchases are permissible under the following circumstances",
+   "cite": "AP 5-11, 5.3.1",
+   "source": {
+    "label": "City of Houston Administrative Policy 5-11, Exceptions to Competitive Procurements",
+    "url": "https://houstontx.gov/policies/adminpolicies/5-11.pdf",
+    "dated": "December 12, 2022"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "hou-coop",
+   "state": "TX",
+   "gov": "City of Houston",
+   "entity": null,
+   "use": "rule",
+   "path": "coop",
+   "name": "Co-op contract",
+   "covers": "The city can buy through a co-op it belongs to, at the best value it can get.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Over $3,000, try for three quotes from the co-op's own suppliers.",
+     "quote": "the City shall attempt to obtain at least three quotes from contractors/vendors on the cooperative program that may be utilized before making the purchase",
+     "cite": "AP 5-11, 5.4.1.2"
+    }
+   ],
+   "limits": [
+    {
+     "text": "With federal money, ask the chief procurement officer or the city attorney first whether the co-op will do.",
+     "quote": "Departments shall consult with the CPO or designee or City Attorney or designee to determine if a cooperative purchasing program is an acceptable procurement vehicle.",
+     "cite": "AP 5-11, 5.4.2"
+    }
+   ],
+   "approver": null,
+   "papers": [
+    {
+     "text": "Send the request to purchase from a co-op or interlocal form to the chief procurement officer.",
+     "quote": "must submit the Request to Purchase from Cooperative/Interlocal form to the CPO",
+     "cite": "AP 5-11, 5.4.3"
+    }
+   ],
+   "quote": "Determine whether the City is a member of a cooperative purchasing program through which the goods or services may be purchased.",
+   "cite": "AP 5-11, 5.4.1.1",
+   "source": {
+    "label": "City of Houston Administrative Policy 5-11, Exceptions to Competitive Procurements",
+    "url": "https://houstontx.gov/policies/adminpolicies/5-11.pdf",
+    "dated": "December 12, 2022"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "hou-interlocal",
+   "state": "TX",
+   "gov": "City of Houston",
+   "entity": null,
+   "use": "rule",
+   "path": "interlocal",
+   "name": "Agreement with another government",
+   "covers": "The city can buy through an agreement with another government. If one isn't in place, city council approves a new one first.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "City council approves a purchase over $50,000, unless the agreement's ordinance says otherwise.",
+    "quote": "If the purchase is over $50,000, SPD shall seek city council approval before issuing",
+    "cite": "AP 5-11, 5.5.2.2"
+   },
+   "papers": [
+    {
+     "text": "Use the request to purchase from a co-op or interlocal form.",
+     "quote": "shall complete the Request to Purchase from Cooperative/Interlocal form and submit it to the CPO",
+     "cite": "AP 5-11, 5.5.1"
+    }
+   ],
+   "quote": "SPD identifies whether an interlocal agreement exists through which the goods or services may be purchased",
+   "cite": "AP 5-11, 5.5.1",
+   "source": {
+    "label": "City of Houston Administrative Policy 5-11, Exceptions to Competitive Procurements",
+    "url": "https://houstontx.gov/policies/adminpolicies/5-11.pdf",
+    "dated": "December 12, 2022"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "hou-design",
+   "state": "TX",
+   "gov": "City of Houston",
+   "entity": null,
+   "use": "rule",
+   "path": "professional",
+   "name": "Architects, engineers and land surveyors",
+   "covers": "These are chosen on their qualifications first, and the price is negotiated after.",
+   "things": [
+    "architect",
+    "engineer",
+    "land surveying"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "The mayor decides whether the choice goes to city council.",
+    "quote": "The Mayor will determine whether to place the item on an agenda for City Council approval.",
+    "cite": "AP 5-10, 5.1.6"
+   },
+   "papers": [],
+   "quote": "They must first be evaluated on the basis of demonstrated competence and qualifications with no consideration of price.",
+   "cite": "AP 5-10, 5.1.1.1",
+   "source": {
+    "label": "City of Houston Administrative Policy 5-10, Requests for Qualifications and Proposals",
+    "url": "https://houstontx.gov/policies/adminpolicies/5-10.pdf",
+    "dated": "July 10, 2018"
    },
    "how": "official",
    "asks": null

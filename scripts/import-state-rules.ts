@@ -30,12 +30,17 @@ for (const part of report.split(/\n### /).slice(1)) {
   sections.set(head.trim(), rest.join("\n").split(/\n#{2,3} /)[0].trim());
 }
 
+const places = JSON.parse(readFileSync(join(SRC, "places.json"), "utf8")) as Record<string, unknown>;
 const rules: Record<string, unknown> = {};
 const auth = new Map(sheet("Authority").map((r) => [s(r["State code"]), r]));
 const cond = new Map(sheet("Conditions").map((r) => [s(r["State code"]), r]));
 const thr = new Map(sheet("Thresholds").map((r) => [s(r["State code"]), r]));
 for (const [code, name] of STATES) {
-  if (code === "DC") continue;
+  // The research covers the 50 states. D.C. and Puerto Rico were written later, from their own laws.
+  if (places[code]) {
+    rules[code] = places[code];
+    continue;
+  }
   const a = auth.get(code), c = cond.get(code), t = thr.get(code);
   const detail = sections.get(name);
   if (!a || !c || !t || !detail) throw new Error(`${code}: missing from the research (${[!a && "authority", !c && "conditions", !t && "thresholds", !detail && "report section"].filter(Boolean).join(", ")})`);
@@ -77,4 +82,4 @@ writeFileSync(
   JSON.stringify({ researched: "2026-11-13", source: `seed/states/source/${REPORT}`, rules }, null, 1) + "\n",
 );
 const tiers = Object.values(rules).reduce<Record<number, number>>((m, r: any) => ((m[r.tier] = (m[r.tier] ?? 0) + 1), m), {});
-console.log(`${Object.keys(rules).length} states; by openness tier:`, tiers);
+console.log(`${Object.keys(rules).length} states and other places; by openness tier:`, tiers);

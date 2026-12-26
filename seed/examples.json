@@ -13,7 +13,7 @@
     "quantity": 80,
     "needed_by": null,
     "department": "Justice of the Peace courts",
-    "made_at": "2026-12-26T02:47:11.586Z",
+    "made_at": "2026-12-26T03:26:42.320Z",
     "funding": "no",
     "details": {
      "from": "Example requester",
@@ -431,7 +431,7 @@
      "label": "Justification memo"
     }
    ],
-   "built_at": "2026-12-26T02:47:13.035Z"
+   "built_at": "2026-12-26T03:26:43.564Z"
   }
  },
  {
@@ -448,7 +448,7 @@
     "quantity": 60,
     "needed_by": null,
     "department": "Park and Recreation",
-    "made_at": "2026-12-26T02:47:13.044Z",
+    "made_at": "2026-12-26T03:26:43.571Z",
     "funding": "no",
     "details": {
      "from": "Example requester",
@@ -829,7 +829,7 @@
      "label": "Justification memo"
     }
    ],
-   "built_at": "2026-12-26T02:47:13.084Z"
+   "built_at": "2026-12-26T03:26:43.606Z"
   }
  },
  {
@@ -846,7 +846,7 @@
     "quantity": 25,
     "needed_by": null,
     "department": "Public Health",
-    "made_at": "2026-12-26T02:47:13.091Z",
+    "made_at": "2026-12-26T03:26:43.612Z",
     "funding": "yes",
     "details": {
      "from": "Example requester",
@@ -992,6 +992,32 @@
        "quote": "Documented procurement actions of this type (using strategic sourcing, shared services, and other similar procurement arrangements) will meet the competition requirements of this part"
       },
       "proof": "The contract's own bid file and federal terms"
+     },
+     {
+      "layer": "money",
+      "id": "also-fedx-records",
+      "label": "The file behind a federal purchase",
+      "status": "needed",
+      "text": "The file shows why this way of buying was used, why the contract type and supplier were chosen, and what the price rests on. The rule covers every federal purchase. On a small one, a note that the price is reasonable does the job.",
+      "source": {
+       "label": "2 CFR 200.318, 2026 edition, January 1, 2026, 2 CFR 200.318(i)",
+       "url": "https://www.ecfr.gov/current/title-2/part-200/section-200.318",
+       "quote": "These records must include the rationale for the procurement method, contract type selection, contractor selection or rejection, and the basis for the contract price."
+      },
+      "proof": "A short note giving the method, the choice and the basis for the price"
+     },
+     {
+      "layer": "money",
+      "id": "also-fedx-domestic",
+      "label": "A preference for goods made in the United States",
+      "status": "needed",
+      "text": "With federal money the agency should prefer goods made in the United States, to the greatest extent practicable. The preference goes in the contract or purchase order. Building projects can carry stricter Buy America rules of their own.",
+      "source": {
+       "label": "2 CFR 200.322, 2026 edition, January 1, 2026, 2 CFR 200.322(a)",
+       "url": "https://www.ecfr.gov/current/title-2/part-200/section-200.322",
+       "quote": "The requirements of this section must be included in all subawards, contracts, and purchase orders under Federal awards."
+      },
+      "proof": "The domestic preference clause in the order"
      },
      {
       "layer": "contract",
@@ -1337,11 +1363,11 @@
      "kind": "memo",
      "written_by": "template",
      "title": "Purchase justification memo",
-     "text": "MEMORANDUM\n\nTo: Purchasing, Jefferson County\nFrom: Example requester, Public Health\nDate: December 26, 2026\nSubject: 25 copiers\n\n1. Decision needed\n  Confirm the federal terms, then approve 25 copiers from Canon USA on Sourcewell 112124-CAN for $18,575.\n  Yes, once purchasing agrees. Federal or grant money pays for this. Agora has not confirmed that Canon USA's Sourcewell 112124-CAN carries the federal procurement terms, so it doesn't count as ready.\n\n2. The purchase\n  What it's for: Equips clinics under a federal health grant\n  Supplier: Canon USA\n  Contract: Sourcewell 112124-CAN\n  Allowed by: Cooperative contracts (Jefferson County, Procedures L.11.a)\n  Price basis: Published price\n  Needed by: March 31, 2027\n  Deliver to: [Deliver to]\n  Grant or federal money: Yes\n  Account code: [Account code]\n  Total: $18,575\n\n3. Before anything is ordered\n  - The agency's own written procedures: A grant asks the agency to keep written buying procedures and follow them. They have to fit state, local and tribal law as well as the federal rules, so none of the layers drops away.\n  - Quotes start sooner: With federal money, quotes start above $15,000, not $25,000.\n  - Federal micro-purchase: $18,575 is over the $15,000 federal micro-purchase threshold, so the federal procurement standard applies.\n  - Competitively awarded: Listed as awarded by Sourcewell. No document on file can be read for this.\n  - Cooperative or piggyback language: No document on file can be read for this.\n  - Colorado's rule: Express statute with procedural steps or limits. Purchasing should confirm.\n  - Federal contract terms: A contract counts for federal money only when its own text carries the federal terms.\n\nWhat lets it be bought this way\n  Cooperative contracts, Jefferson County: Goods or services on a purchasing cooperative's contract that was competitively awarded, at any dollar amount.\n  - Any dollar amount.\n  - Limit: The cooperative must have run a competition and made an award.\n  - “Goods or services may be purchased through contracts or price agreements established by a governmental procurement entity or purchasing cooperative that has completed a competitive solicitation and award.” Procedures L.11.a\n\n4. Options considered\n  - Get a quote through BuyBoard (Texas). No price on file, so it starts with a quote.\n  - Ask purchasing about E&I Cooperative Services. The agency isn't on that program yet.\n\n5. What is not known\n  - From the requester: deliver to, account code.\n  - Whether a quote would beat Canon USA's price. No price file is loaded for BuyBoard (Texas) and E&I Cooperative Services, so those contracts are compared by scope only.\n  - Whether BuyBoard (Texas) 813-26, E&I Cooperative Services EI00382 and E&I Cooperative Services EI00383 are current. They are research leads: confirm the term with purchasing before ordering.",
+     "text": "MEMORANDUM\n\nTo: Purchasing, Jefferson County\nFrom: Example requester, Public Health\nDate: December 26, 2026\nSubject: 25 copiers\n\n1. Decision needed\n  Confirm the federal terms, then approve 25 copiers from Canon USA on Sourcewell 112124-CAN for $18,575.\n  Yes, once purchasing agrees. Federal or grant money pays for this. Agora has not confirmed that Canon USA's Sourcewell 112124-CAN carries the federal procurement terms, so it doesn't count as ready.\n\n2. The purchase\n  What it's for: Equips clinics under a federal health grant\n  Supplier: Canon USA\n  Contract: Sourcewell 112124-CAN\n  Allowed by: Cooperative contracts (Jefferson County, Procedures L.11.a)\n  Price basis: Published price\n  Needed by: March 31, 2027\n  Deliver to: [Deliver to]\n  Grant or federal money: Yes\n  Account code: [Account code]\n  Total: $18,575\n\n3. Before anything is ordered\n  - The agency's own written procedures: A grant asks the agency to keep written buying procedures and follow them. They have to fit state, local and tribal law as well as the federal rules, so none of the layers drops away.\n  - The file behind a federal purchase: The file shows why this way of buying was used, why the contract type and supplier were chosen, and what the price rests on. The rule covers every federal purchase. On a small one, a note that the price is reasonable does the job.\n  - A preference for goods made in the United States: With federal money the agency should prefer goods made in the United States, to the greatest extent practicable. The preference goes in the contract or purchase order. Building projects can carry stricter Buy America rules of their own.\n  - Quotes start sooner: With federal money, quotes start above $15,000, not $25,000.\n  - Federal micro-purchase: $18,575 is over the $15,000 federal micro-purchase threshold, so the federal procurement standard applies.\n  - Competitively awarded: Listed as awarded by Sourcewell. No document on file can be read for this.\n  - Cooperative or piggyback language: No document on file can be read for this.\n  - Colorado's rule: Express statute with procedural steps or limits. Purchasing should confirm.\n  - Federal contract terms: A contract counts for federal money only when its own text carries the federal terms.\n\nWhat lets it be bought this way\n  Cooperative contracts, Jefferson County: Goods or services on a purchasing cooperative's contract that was competitively awarded, at any dollar amount.\n  - Any dollar amount.\n  - Limit: The cooperative must have run a competition and made an award.\n  - “Goods or services may be purchased through contracts or price agreements established by a governmental procurement entity or purchasing cooperative that has completed a competitive solicitation and award.” Procedures L.11.a\n\n4. Options considered\n  - Get a quote through BuyBoard (Texas). No price on file, so it starts with a quote.\n  - Ask purchasing about E&I Cooperative Services. The agency isn't on that program yet.\n\n5. What is not known\n  - From the requester: deliver to, account code.\n  - Whether a quote would beat Canon USA's price. No price file is loaded for BuyBoard (Texas) and E&I Cooperative Services, so those contracts are compared by scope only.\n  - Whether BuyBoard (Texas) 813-26, E&I Cooperative Services EI00382 and E&I Cooperative Services EI00383 are current. They are research leads: confirm the term with purchasing before ordering.",
      "label": "Justification memo"
     }
    ],
-   "built_at": "2026-12-26T02:47:13.145Z"
+   "built_at": "2026-12-26T03:26:43.658Z"
   }
  },
  {
@@ -1358,7 +1384,7 @@
     "quantity": 40,
     "needed_by": null,
     "department": "Police",
-    "made_at": "2026-12-26T02:47:13.151Z",
+    "made_at": "2026-12-26T03:26:43.663Z",
     "funding": "no",
     "details": {
      "from": "Example requester",
@@ -1708,7 +1734,7 @@
      "label": "Justification memo"
     }
    ],
-   "built_at": "2026-12-26T02:47:13.178Z"
+   "built_at": "2026-12-26T03:26:43.687Z"
   }
  },
  {
@@ -1725,7 +1751,7 @@
     "quantity": 12,
     "needed_by": null,
     "department": "Parks and Recreation",
-    "made_at": "2026-12-26T02:47:13.183Z",
+    "made_at": "2026-12-26T03:26:43.691Z",
     "funding": "no",
     "details": {
      "from": "Example requester",
@@ -2071,7 +2097,7 @@
      "label": "Justification memo"
     }
    ],
-   "built_at": "2026-12-26T02:47:13.205Z"
+   "built_at": "2026-12-26T03:26:43.711Z"
   }
  },
  {
@@ -2088,7 +2114,7 @@
     "quantity": 1,
     "needed_by": null,
     "department": "Flood Control",
-    "made_at": "2026-12-26T02:47:13.210Z",
+    "made_at": "2026-12-26T03:26:43.716Z",
     "funding": "no",
     "details": {
      "from": "Example requester",
@@ -2281,7 +2307,7 @@
      "label": "Purchase record"
     }
    ],
-   "built_at": "2026-12-26T02:47:13.232Z"
+   "built_at": "2026-12-26T03:26:43.735Z"
   }
  }
 ]

@@ -1,0 +1,116 @@
+{
+ "id": "gov_fl_miami-dade-county-public-school-district",
+ "agency": "Miami Dade County Public School District",
+ "state": "FL",
+ "entity": "school_district",
+ "read_on": "2026-12-26",
+ "docs": [],
+ "rules": [],
+ "wanted": [
+  {
+   "kind": "code",
+   "name": "Board policy on purchasing",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "manual",
+   "name": "Purchasing policy or manual",
+   "status": "found",
+   "url": "https://pdfs.dadeschools.net",
+   "why": "site rules refuse automated reading"
+  },
+  {
+   "kind": "signers",
+   "name": "Who can sign and approve, by amount",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "coop",
+   "name": "The vote or agreement to use each co-op",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "grants",
+   "name": "Rules for spending federal grants",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "card",
+   "name": "Purchasing card policy",
+   "status": "found",
+   "url": "https://ehandbooks.dadeschools.net/policies/72.pdf",
+   "why": "Save by hand. Found by search, not read. The site's reader rules were not checked"
+  },
+  {
+   "kind": "page:f106dc2e",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "http://procurement.dadeschools.net",
+   "why": "robots.txt could not be read"
+  },
+  {
+   "kind": "page:a6ef2ccd",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "http://procurement.dadeschools.net/PDF/procurement_procedure_manual.pdf",
+   "why": "Save by hand. The site could not be reached by the reader"
+  },
+  {
+   "kind": "page:61a9c4cf",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "http://procurement.dadeschools.net/pdf/howto.pdf",
+   "why": "Save by hand. The site could not be reached by the reader"
+  },
+  {
+   "kind": "page:e8764a21",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://pdfs.dadeschools.net/Bdarch/2026/Bd090926/agenda/g5.pdf",
+   "why": "Save by hand. The site refuses automated reading"
+  },
+  {
+   "kind": "page:5b81cdb2",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://pdfs.dadeschools.net/Bdarch/2026/Bd031126/agenda/g1rev2-old.pdf",
+   "why": "Save by hand. The site refuses automated reading"
+  },
+  {
+   "kind": "page:2da83a07",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://pdfs.dadeschools.net/Bdarch/2023/Bd101123/agenda/g6.pdf",
+   "why": "Save by hand. The site refuses automated reading"
+  },
+  {
+   "kind": "page:ad662cec",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://pdfs.dadeschools.net/Bdarch/2023/Bd041923/agenda/g3.pdf",
+   "why": "Save by hand. The site refuses automated reading"
+  },
+  {
+   "kind": "page:f13baee9",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://pdfs.dadeschools.net/Bdarch/2023/Bd031523/agenda/g1.pdf",
+   "why": "Save by hand. The site refuses automated reading"
+  },
+  {
+   "kind": "page:e63c879c",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://api.dadeschools.net/WMSFiles/17/24-25%20Procedures/C/C-24%20%20USDA%20COMPLIANCE%20REGULATIONS%20FOR%20OBTAINING%20PRICE%20QUOTES.pdf",
+   "why": "Save by hand. Found by search, not read. The site's reader rules were not checked"
+  }
+ ]
+}

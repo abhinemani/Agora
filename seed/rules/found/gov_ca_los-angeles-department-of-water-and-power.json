@@ -1,0 +1,92 @@
+{
+ "id": "gov_ca_los-angeles-department-of-water-and-power",
+ "agency": "Los Angeles Department of Water and Power",
+ "state": "CA",
+ "entity": "special_district",
+ "read_on": "2026-12-26",
+ "docs": [
+  {
+   "id": "64775dce",
+   "label": "Overview of the Procurement Process",
+   "url": "https://www.ladwp.com/doing-business-ladwp/vendors-and-bidders/overview-procurement-process",
+   "file": null,
+   "sha": "",
+   "chars": 0,
+   "dated": "",
+   "read_on": "2026-12-26",
+   "kind": "manual",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  }
+ ],
+ "rules": [
+  {
+   "id": "bcca2683b4",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "Only the Director of Supply Chain Services or an action of the Board of Water and Power Commissioners",
+   "lead": null,
+   "cite": "Overview",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "64775dce",
+   "review": null,
+   "seen_on": "2026-12-26"
+  }
+ ],
+ "wanted": [
+  {
+   "kind": "manual",
+   "name": "Purchasing policy or manual",
+   "status": "read",
+   "url": "https://www.ladwp.com/doing-business-ladwp/vendors-and-bidders/overview-procurement-process",
+   "why": null
+  },
+  {
+   "kind": "code",
+   "name": "The law that set it up, and its board's rules",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "signers",
+   "name": "Who can sign and approve, by amount",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "coop",
+   "name": "The vote or agreement to use each co-op",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "grants",
+   "name": "Rules for spending federal grants",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "card",
+   "name": "Purchasing card policy",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  }
+ ]
+}

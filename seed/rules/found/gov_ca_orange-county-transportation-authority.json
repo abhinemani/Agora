@@ -1,0 +1,268 @@
+{
+ "id": "gov_ca_orange-county-transportation-authority",
+ "agency": "Orange County Transportation Authority",
+ "state": "CA",
+ "entity": "special_district",
+ "read_on": "2026-12-26",
+ "docs": [
+  {
+   "id": "2e42af48",
+   "label": "CAMM Procurement Policy Manual",
+   "url": "https://cammnet.octa.net/files/OCTA CAMM Procurement Policy Manual.pdf",
+   "file": null,
+   "sha": "",
+   "chars": 0,
+   "dated": "May 2026",
+   "read_on": "2026-12-26",
+   "kind": "manual",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  }
+ ],
+ "rules": [
+  {
+   "id": "c78e0126e8",
+   "about": "amount",
+   "does": "requires",
+   "name": "No-quote limit",
+   "says": null,
+   "quote": "A Micro-Purchase is an informal method of procuring goods and services with a value of $5,000 or under.",
+   "lead": null,
+   "cite": "V.B.1, page 29",
+   "amount": {
+    "from": null,
+    "above": false,
+    "to": 5000,
+    "through": true
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "2e42af48",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "b9369d46d3",
+   "about": "amount",
+   "does": "requires",
+   "name": "Quotes",
+   "says": null,
+   "quote": "For those purchases of $5,001 to $100,000, the Request for Quotes (RFQ) process may be used.",
+   "lead": null,
+   "cite": "V.C.1.a, page 30",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "2e42af48",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "59dfbdfa34",
+   "about": "amount",
+   "does": "requires",
+   "name": "Formal bid",
+   "says": null,
+   "quote": "Public works/construction projects $50,000 or greater.",
+   "lead": null,
+   "cite": "VI.A.2.a, page 36",
+   "amount": {
+    "from": 50000,
+    "above": false,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "2e42af48",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "ab787618b9",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "All procurements that exceed, or will exceed, $500,000 require approval by the Authority's Board of Directors.",
+   "lead": null,
+   "cite": "III.B.3, page 17",
+   "amount": {
+    "from": 500000,
+    "above": false,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "2e42af48",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "723dea1fee",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "CAMM will make the determination to purchase goods and services from other public agencies",
+   "lead": null,
+   "cite": "VI.D.1, page 47",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "2e42af48",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "5c7d9c8294",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "using competitive bidding procedures substantially the same as or similar to those normally utilized by the Authority",
+   "lead": null,
+   "cite": "VII.L.1, page 52",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "2e42af48",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "21036ceab2",
+   "about": "exempt",
+   "does": "exempts",
+   "name": "Exceptions",
+   "says": null,
+   "quote": "The item is available only from a single source.",
+   "lead": null,
+   "cite": "V.E.1.a, page 30",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "2e42af48",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "d7a1906201",
+   "about": "fit",
+   "does": "adds",
+   "name": "Federal money",
+   "says": null,
+   "quote": "Federal procurement requirements apply to all federally funded procurements.",
+   "lead": null,
+   "cite": "II.M, page 10",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": true,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "2e42af48",
+   "review": null,
+   "seen_on": "2026-12-26"
+  }
+ ],
+ "wanted": [
+  {
+   "kind": "manual",
+   "name": "Purchasing policy or manual",
+   "status": "read",
+   "url": "https://cammnet.octa.net/files/OCTA CAMM Procurement Policy Manual.pdf",
+   "why": null
+  },
+  {
+   "kind": "code",
+   "name": "The law that set it up, and its board's rules",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "signers",
+   "name": "Who can sign and approve, by amount",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "coop",
+   "name": "The vote or agreement to use each co-op",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "grants",
+   "name": "Rules for spending federal grants",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "card",
+   "name": "Purchasing card policy",
+   "status": "found",
+   "url": "https://octa.net/pdf/IntAud-12-04-24-Purchasing-Cards-Internal-Audit-Report-25-505.pdf",
+   "why": "Save by hand. Found by search, not read. The site's reader rules were not checked"
+  },
+  {
+   "kind": "page:4edda682",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://legacy.cityofirvine.org/civica/filebank/blobdload.asp?BlobID=16203",
+   "why": "Save by hand. Found by search, not read. Site rules could not be read or bar it (unreachable)"
+  }
+ ]
+}

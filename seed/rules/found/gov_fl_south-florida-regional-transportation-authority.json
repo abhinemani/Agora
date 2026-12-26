@@ -1,0 +1,74 @@
+{
+ "id": "gov_fl_south-florida-regional-transportation-authority",
+ "agency": "South Florida Regional Transportation Authority",
+ "state": "FL",
+ "entity": "special_district",
+ "read_on": "2026-12-26",
+ "docs": [],
+ "rules": [],
+ "wanted": [
+  {
+   "kind": "manual",
+   "name": "Purchasing policy or manual",
+   "status": "found",
+   "url": "https://media.tri-rail.com",
+   "why": "robots.txt names ClaudeBot as barred"
+  },
+  {
+   "kind": "code",
+   "name": "The law that set it up, and its board's rules",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "signers",
+   "name": "Who can sign and approve, by amount",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "coop",
+   "name": "The vote or agreement to use each co-op",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "grants",
+   "name": "Rules for spending federal grants",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "card",
+   "name": "Purchasing card policy",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "page:b5c34bdf",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "http://www.sfrta.fl.gov/Procurement/How-todo-business.aspx",
+   "why": "Save by hand. The site could not be reached by the reader"
+  },
+  {
+   "kind": "page:f350e889",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://media.tri-rail.com/connector?_t=1737043388&cmd=file&target=v1_XEhvbWUgUGFnZVxCeWxhd3MgQW1lbmRlZCAxMi0xMy0yMDI0X0ZJTkFMLnBkZg2",
+   "why": "Save by hand. The site bars AI readers"
+  },
+  {
+   "kind": "page:d2678066",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://media.tri-rail.com/Files/About/SFRTA/Meetings/Board%20Meetings/2026/Agenda%20Summary%202.27.2026.pdf",
+   "why": "Save by hand. The site bars AI readers"
+  }
+ ]
+}

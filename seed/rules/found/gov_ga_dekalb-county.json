@@ -1,0 +1,323 @@
+{
+ "id": "gov_ga_dekalb-county",
+ "agency": "DeKalb County",
+ "state": "GA",
+ "entity": "county",
+ "read_on": "2026-12-26",
+ "docs": [
+  {
+   "id": "db0c297d",
+   "label": "DeKalb County Purchasing Policy",
+   "url": "https://www.dekalbcountyga.gov/sites/default/files/2019-03/2014%20Purchasing%20Policy%20Final.pdf",
+   "file": null,
+   "sha": "",
+   "chars": 0,
+   "dated": "August 6, 2014",
+   "read_on": "2026-12-26",
+   "kind": "manual",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  },
+  {
+   "id": "3a2fe2be",
+   "label": "Audit of Low Bid Procurement, Report 2024-0237-PC",
+   "url": "https://dekalbcountyga.gov/sites/default/files/2026-05/FINAL%20REPORT-Audit%20of%20Low%20Bid%20Procurement%20%20Report%20No.-%202024-0237-PC_0.pdf",
+   "file": "ga-dekalb-county-audit-of-low-bid-procurement.pdf",
+   "sha": "c1383fb5cfa7175c",
+   "chars": 109800,
+   "dated": "Published May 2026",
+   "read_on": "2026-12-26",
+   "kind": "manual",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  }
+ ],
+ "rules": [
+  {
+   "id": "8405ff4253",
+   "about": "amount",
+   "does": "requires",
+   "name": "Quotes",
+   "says": null,
+   "quote": "Three telephone quotations are required for purchases where cost is $5,000.00 or greater but less than $25,000.00.",
+   "lead": null,
+   "cite": "Part 3, VI.E.1, page 21",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "db0c297d",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "4ddcf61cfa",
+   "about": "amount",
+   "does": "requires",
+   "name": "Quotes",
+   "says": null,
+   "quote": "A minimum of five (5) written quotations is required unless adequate source supply is not available.",
+   "lead": null,
+   "cite": "Part 3, VI.F, page 21",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "db0c297d",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "9ff69f2cc2",
+   "about": "amount",
+   "does": "requires",
+   "name": "Formal bid",
+   "says": null,
+   "quote": "Procurements that involve amounts less than $50,000.00 do not require a formal sealed bid/proposal process.",
+   "lead": null,
+   "cite": "Part 3, VI.A, page 20",
+   "amount": {
+    "from": null,
+    "above": false,
+    "to": 50000,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "db0c297d",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "d96a626c09",
+   "about": "amount",
+   "does": "requires",
+   "name": "Formal bid",
+   "says": null,
+   "quote": "more than $50,000, and/or revenue of more than $100,000",
+   "lead": null,
+   "cite": "Audit summary, page 4",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [],
+   "doc": "3a2fe2be",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "6e71a99762",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "The Governing Authority shall approve all awards where cost or revenue is in excess of $100,000.00.",
+   "lead": null,
+   "cite": "Part 3, V.H.2, page 19",
+   "amount": {
+    "from": 100000,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "db0c297d",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "d237b2376e",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "The County may participate in a cooperative purchase for the acquisition of commodities, supplies and services",
+   "lead": null,
+   "cite": "Part 3, II.F, page 12",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "db0c297d",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "543364251e",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "Purchases exceeding $50,000.00 may be made without formal sealed solicitations provided",
+   "lead": null,
+   "cite": "Part 3, II.G, page 13",
+   "amount": {
+    "from": 50000,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "db0c297d",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "695ee5b137",
+   "about": "exempt",
+   "does": "exempts",
+   "name": "Exceptions",
+   "says": null,
+   "quote": "Emergency purchases of $100,000.00 or greater must be ratified by official action of the Governing Authority",
+   "lead": null,
+   "cite": "Part 3, II.E, page 12",
+   "amount": {
+    "from": 100000,
+    "above": false,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "db0c297d",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "963c7c15a4",
+   "about": "special",
+   "does": "adds",
+   "name": "Local preference",
+   "says": null,
+   "quote": "two (2) additional points will be added to the graded average score of any local firm.",
+   "lead": null,
+   "cite": "Part 3, V.H.1, page 19",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "db0c297d",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "7b971baec7",
+   "about": "fit",
+   "does": "adds",
+   "name": "Federal money",
+   "says": null,
+   "quote": "The expenditure of grant funds is subject to the requirements of this policy",
+   "lead": null,
+   "cite": "Part 1, X, page 7",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": true,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "db0c297d",
+   "review": null,
+   "seen_on": "2026-12-26"
+  }
+ ],
+ "wanted": [
+  {
+   "kind": "manual",
+   "name": "Purchasing policy or manual",
+   "status": "read",
+   "url": "https://www.dekalbcountyga.gov/sites/default/files/2019-03/2014%20Purchasing%20Policy%20Final.pdf",
+   "why": null
+  },
+  {
+   "kind": "code",
+   "name": "Court or board orders on purchasing",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "signers",
+   "name": "Who can sign and approve, by amount",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "coop",
+   "name": "The vote or agreement to use each co-op",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "grants",
+   "name": "Rules for spending federal grants",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "card",
+   "name": "Purchasing card policy",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  }
+ ]
+}

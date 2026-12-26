@@ -1,0 +1,97 @@
+{
+ "id": "gov_ca_port-of-los-angeles",
+ "agency": "Port of Los Angeles",
+ "state": "CA",
+ "entity": "special_district",
+ "read_on": "2026-12-26",
+ "docs": [
+  {
+   "id": "5e65e388",
+   "label": "Board report: Revise the Contract Authority of the Executive Director",
+   "url": "https://kentico.portoflosangeles.org/getmedia/b701710c-cc06-44b8-b087-34fe7a09072e/Item-1_Executive-Office_Revise-the-Contract-Authority-of-the-Executive-Director_Board-Report",
+   "file": null,
+   "sha": "",
+   "chars": 0,
+   "dated": "2023-04-05",
+   "read_on": "2026-12-26",
+   "kind": "manual",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  }
+ ],
+ "rules": [
+  {
+   "id": "b4fb616efd",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "provided that the value of any such contracts do not exceed $150,000 annually or per change order.",
+   "lead": null,
+   "cite": "Recommendation, page 1",
+   "amount": {
+    "from": null,
+    "above": false,
+    "to": 150000,
+    "through": true
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "5e65e388",
+   "review": null,
+   "seen_on": "2026-12-26"
+  }
+ ],
+ "wanted": [
+  {
+   "kind": "manual",
+   "name": "Purchasing policy or manual",
+   "status": "read",
+   "url": "https://kentico.portoflosangeles.org/getmedia/b701710c-cc06-44b8-b087-34fe7a09072e/Item-1_Executive-Office_Revise-the-Contract-Authority-of-the-Executive-Director_Board-Report",
+   "why": null
+  },
+  {
+   "kind": "code",
+   "name": "The law that set it up, and its board's rules",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "signers",
+   "name": "Who can sign and approve, by amount",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "coop",
+   "name": "The vote or agreement to use each co-op",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "grants",
+   "name": "Rules for spending federal grants",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "card",
+   "name": "Purchasing card policy",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  }
+ ]
+}

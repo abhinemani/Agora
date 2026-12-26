@@ -1,0 +1,238 @@
+{
+ "id": "gov_ca_long-beach",
+ "agency": "City of Long Beach",
+ "state": "CA",
+ "entity": "municipality",
+ "read_on": "2026-12-26",
+ "docs": [
+  {
+   "id": "755dd5dd",
+   "label": "Purchasing Division guidelines, revised August 25, 2015",
+   "url": "https://www.longbeach.gov/globalassets/edo/talent--workforce/policies/procurement-of-equipment/AttachmentA",
+   "file": null,
+   "sha": "",
+   "chars": 0,
+   "dated": "2015-08-25",
+   "read_on": "2026-12-26",
+   "kind": "manual",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  },
+  {
+   "id": "6e32faca",
+   "label": "Press release on local preference and the $40,000 line",
+   "url": "https://longbeach.gov/press-releases/city-expands-local-preference-program-for-procurements-to-enhance-opportunities-for-long-beach-businesses/",
+   "file": "ca-long-beach-announcement-on-local-preference.pdf",
+   "sha": "b9e734216da13ac7",
+   "chars": 7583,
+   "dated": "2024-10-07",
+   "read_on": "2026-12-26",
+   "kind": "manual",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  },
+  {
+   "id": "c7f6f813",
+   "label": "Ordinance ORD-22-0001, amending Municipal Code 2.84.010",
+   "url": "https://www.longbeach.gov/globalassets/city-clerk/media-library/documents/public-notices/ordinances/ord-22-0001",
+   "file": null,
+   "sha": "",
+   "chars": 0,
+   "dated": "2022-01-04",
+   "read_on": "2026-12-26",
+   "kind": "manual",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  }
+ ],
+ "rules": [
+  {
+   "id": "1152aa384f",
+   "about": "amount",
+   "does": "requires",
+   "name": "No-quote limit",
+   "says": null,
+   "quote": "No bidding required.",
+   "lead": null,
+   "cite": "Purchasing guidelines, $0 to $2,500",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "755dd5dd",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "fd4a53fa58",
+   "about": "amount",
+   "does": "requires",
+   "name": "Quotes",
+   "says": null,
+   "quote": "increasing the threshold for small-dollar purchases from $25,000 to $40,000.",
+   "lead": null,
+   "cite": "Press release, October 7, 2024",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [],
+   "doc": "6e32faca",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "41bf0c7ca3",
+   "about": "amount",
+   "does": "requires",
+   "name": "Formal bid",
+   "says": null,
+   "quote": "amounts not exceeding one hundred thousand dollars ($100,000.00)",
+   "lead": null,
+   "cite": "2.84.010, page 1",
+   "amount": {
+    "from": 100000,
+    "above": false,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "c7f6f813",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "4cc60afd60",
+   "about": "amount",
+   "does": "requires",
+   "name": "Formal bid",
+   "says": null,
+   "quote": "at least three (3) bids or proposals conducted in conformance with this Code",
+   "lead": null,
+   "cite": "2.84.010, page 2",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "c7f6f813",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "09967b4d81",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "City Council approval is required.",
+   "lead": null,
+   "cite": "Purchasing guidelines, over $200,000",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "755dd5dd",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "d69da190cd",
+   "about": "special",
+   "does": "adds",
+   "name": "Local preference",
+   "says": null,
+   "quote": "up to a $50,000 discount on their bid.",
+   "lead": null,
+   "cite": "Press release, October 7, 2024",
+   "amount": {
+    "from": 50000,
+    "above": false,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [],
+   "doc": "6e32faca",
+   "review": null,
+   "seen_on": "2026-12-26"
+  }
+ ],
+ "wanted": [
+  {
+   "kind": "manual",
+   "name": "Purchasing policy or manual",
+   "status": "read",
+   "url": "https://www.longbeach.gov/globalassets/edo/talent--workforce/policies/procurement-of-equipment/AttachmentA",
+   "why": null
+  },
+  {
+   "kind": "code",
+   "name": "City code and charter on purchasing",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "signers",
+   "name": "Who can sign and approve, by amount",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "coop",
+   "name": "The vote or agreement to use each co-op",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "grants",
+   "name": "Rules for spending federal grants",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "card",
+   "name": "Purchasing card policy",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  }
+ ]
+}

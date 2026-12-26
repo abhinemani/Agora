@@ -1,0 +1,182 @@
+{
+ "id": "gov_ca_santa-clarita",
+ "agency": "City of Santa Clarita",
+ "state": "CA",
+ "entity": "municipality",
+ "read_on": "2026-12-26",
+ "docs": [
+  {
+   "id": "eec07d14",
+   "label": "How to Do Business With the City",
+   "url": "https://santaclarita.gov/informationservices/purchasing/how-to-do-business-with-the-city/",
+   "file": "ca-how-to-do-business-with-the-city-of-santa-clarita.pdf",
+   "sha": "c907a2c4d7d1e025",
+   "chars": 44335,
+   "dated": "",
+   "read_on": "2026-12-26",
+   "kind": "manual",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  }
+ ],
+ "rules": [
+  {
+   "id": "555cff925d",
+   "about": "amount",
+   "does": "requires",
+   "name": "No-quote limit",
+   "says": null,
+   "quote": "City employees are authorized to make purchases under $5,000.00 with a City issued Procurement Card",
+   "lead": null,
+   "cite": "General purchases",
+   "amount": {
+    "from": null,
+    "above": false,
+    "to": 5000,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [],
+   "doc": "eec07d14",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "08a8e170f0",
+   "about": "amount",
+   "does": "requires",
+   "name": "Quotes",
+   "says": null,
+   "quote": "require a minimum of three competitive quotes.",
+   "lead": null,
+   "cite": "General purchases",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [],
+   "doc": "eec07d14",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "88864b6d3f",
+   "about": "amount",
+   "does": "requires",
+   "name": "Formal bid",
+   "says": null,
+   "quote": "usually require a formal bid,",
+   "lead": null,
+   "cite": "General purchases",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "These words aren't in the copy Agora keeps."
+   ],
+   "doc": "eec07d14",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "cb4531999f",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "Construction contracts exceeding $220,000 must receive City Council approval.",
+   "lead": null,
+   "cite": "Public works",
+   "amount": {
+    "from": 220000,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [],
+   "doc": "eec07d14",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "aadac5ca5d",
+   "about": "special",
+   "does": "adds",
+   "name": "Local preference",
+   "says": null,
+   "quote": "has come within 10% of the non-local bid",
+   "lead": null,
+   "cite": "Shop Local",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [],
+   "doc": "eec07d14",
+   "review": null,
+   "seen_on": "2026-12-26"
+  }
+ ],
+ "wanted": [
+  {
+   "kind": "manual",
+   "name": "Purchasing policy or manual",
+   "status": "read",
+   "url": "https://santaclarita.gov/informationservices/purchasing/how-to-do-business-with-the-city/",
+   "why": null
+  },
+  {
+   "kind": "code",
+   "name": "City code and charter on purchasing",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "signers",
+   "name": "Who can sign and approve, by amount",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "coop",
+   "name": "The vote or agreement to use each co-op",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "grants",
+   "name": "Rules for spending federal grants",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "card",
+   "name": "Purchasing card policy",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  }
+ ]
+}

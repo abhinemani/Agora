@@ -1,0 +1,347 @@
+{
+ "id": "gov_il_chicago",
+ "agency": "City of Chicago",
+ "state": "IL",
+ "entity": "municipality",
+ "read_on": "2026-12-26",
+ "docs": [
+  {
+   "id": "1a181529",
+   "label": "Procurement Fundamentals (workshop slides)",
+   "url": "https://www.chicago.gov/content/dam/city/depts/dps/Workshops/PROCUREMENT%20FUNDAMENTALS_CourtneyDelGiudice_4112023.pdf",
+   "file": null,
+   "sha": "",
+   "chars": 0,
+   "dated": "April 11, 2023",
+   "read_on": "2026-12-26",
+   "kind": "manual",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  },
+  {
+   "id": "24098cf3",
+   "label": "Procurement Fundamentals Resource Guide 2022",
+   "url": "https://www.chicago.gov/content/dam/city/depts/dps/RulesRegulations/ResourceGuide_ProcurementFundamentals_FINAL_2022.pdf",
+   "file": null,
+   "sha": "",
+   "chars": 0,
+   "dated": "2022",
+   "read_on": "2026-12-26",
+   "kind": "manual",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  },
+  {
+   "id": "ed5c3bc9",
+   "label": "Reference Contract Policy",
+   "url": "https://www.chicago.gov/content/dam/city/depts/dps/RulesRegulations/ReferenceContractPolicy.pdf",
+   "file": null,
+   "sha": "",
+   "chars": 0,
+   "dated": "June 2, 2015",
+   "read_on": "2026-12-26",
+   "kind": "manual",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  },
+  {
+   "id": "d8fe1f60",
+   "label": "Emergency contracts page",
+   "url": "https://chicago.gov/city/en/depts/dps/provdrs/contract/svcs/emergency_contracts.html",
+   "file": null,
+   "sha": "",
+   "chars": 0,
+   "dated": "",
+   "read_on": "2026-12-26",
+   "kind": "manual",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  }
+ ],
+ "rules": [
+  {
+   "id": "c24ed5cd3e",
+   "about": "amount",
+   "does": "requires",
+   "name": "Quotes",
+   "says": null,
+   "quote": "Procurement of goods or services (<$250,000)",
+   "lead": null,
+   "cite": "Small Orders, page slide 15",
+   "amount": {
+    "from": null,
+    "above": false,
+    "to": 250000,
+    "through": true
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "1a181529",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "72ecfc2682",
+   "about": "amount",
+   "does": "requires",
+   "name": "Formal bid",
+   "says": null,
+   "quote": "Formal bid solicitation (> $250,000)",
+   "lead": null,
+   "cite": "Formal bid solicitation, page slide 16",
+   "amount": {
+    "from": 250000,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "1a181529",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "00f8bbef62",
+   "about": "amount",
+   "does": "requires",
+   "name": "Quotes",
+   "says": null,
+   "quote": "For procurements with an estimated cost of no more than $250,000, a small order procurement process can be used.",
+   "lead": null,
+   "cite": "Small orders, page 28",
+   "amount": {
+    "from": null,
+    "above": false,
+    "to": 250000,
+    "through": true
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "24098cf3",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "4cc3e71695",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "DPS is the contracting authority for the procurement of goods and services for the City of Chicago.",
+   "lead": null,
+   "cite": "Department overview, page slide 7",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "1a181529",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "e0f5c9762e",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "If a City contract for the same goods or services already exists, a reference contract cannot be used as the basis for entering into a new City contract.",
+   "lead": null,
+   "cite": "Reference Contract Policy, page 1",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "ed5c3bc9",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "35275ff47a",
+   "about": "exempt",
+   "does": "exempts",
+   "name": "Exceptions",
+   "says": null,
+   "quote": "in an amount not in excess of $1,000,000 without advertising or competitive bidding.",
+   "lead": null,
+   "cite": "Emergency Contracts, page web page",
+   "amount": {
+    "from": 1000000,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "d8fe1f60",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "4b34cf1b96",
+   "about": "exempt",
+   "does": "exempts",
+   "name": "Exceptions",
+   "says": null,
+   "quote": "All requests to award sole source contracts must be reviewed and approved by the NCRB",
+   "lead": null,
+   "cite": "Non-Competitive Review Board, page 28",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "24098cf3",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "a89c46948f",
+   "about": "special",
+   "does": "adds",
+   "name": "Local preference",
+   "says": null,
+   "quote": "A bid incentive is an artificial price reduction of a bid for the purposes of bid evaluation only.",
+   "lead": null,
+   "cite": "Bid incentives, page 9",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "24098cf3",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "991dfba52b",
+   "about": "fit",
+   "does": "adds",
+   "name": "Federal money",
+   "says": null,
+   "quote": "When contracts are funded through state or federal agencies, additional laws and regulations may apply",
+   "lead": null,
+   "cite": "Laws, page 6",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": true,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "24098cf3",
+   "review": null,
+   "seen_on": "2026-12-26"
+  }
+ ],
+ "wanted": [
+  {
+   "kind": "manual",
+   "name": "Purchasing policy or manual",
+   "status": "read",
+   "url": "https://www.chicago.gov/content/dam/city/depts/dps/Workshops/PROCUREMENT%20FUNDAMENTALS_CourtneyDelGiudice_4112023.pdf",
+   "why": null
+  },
+  {
+   "kind": "code",
+   "name": "City code and charter on purchasing",
+   "status": "found",
+   "url": "https://codelibrary.amlegal.com/codes/chicago/latest/chicago_il/0-0-0-2600902",
+   "why": "city code chapter 2-92; the code host bars AI readers"
+  },
+  {
+   "kind": "signers",
+   "name": "Who can sign and approve, by amount",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "coop",
+   "name": "The vote or agreement to use each co-op",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "grants",
+   "name": "Rules for spending federal grants",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "card",
+   "name": "Purchasing card policy",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "page:77371d33",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://www.chicago.gov/content/dam/city/depts/dps/Outreach/Resource%20Guide_ProcurementFundamentals_Aug2023_FINAL.pdf",
+   "why": "the site refused the August 2023 guide to an AI reader"
+  },
+  {
+   "kind": "page:490584d9",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://codelibrary.amlegal.com/codes/chicago/latest/chicago_il/0-0-0-2601954",
+   "why": "city code chapter 2-92; the code host bars AI readers"
+  }
+ ]
+}

@@ -9,9 +9,9 @@
    "id": "53b842bb",
    "label": "Prequalified Contractor Information Sheet",
    "url": "https://www.mhfd.org/files/92bff9bfa/Prequalified+Contractor+Information+Sheet.pdf",
-   "file": null,
-   "sha": "",
-   "chars": 0,
+   "file": "co-mile-high-flood-contractor-sheet.pdf",
+   "sha": "ca747008ccc54a8f",
+   "chars": 16762,
    "dated": "No issue date; 2026 cycle (submissions due April 9, 2026)",
    "read_on": "2026-12-25",
    "kind": "manual",
@@ -42,10 +42,7 @@
    "way": "any",
    "federal": false,
    "things": [],
-   "doubts": [
-    "Quoted by the research, and not yet compared with the document.",
-    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
-   ],
+   "doubts": [],
    "doc": "53b842bb",
    "review": null,
    "seen_on": "2026-12-25"
@@ -65,10 +62,7 @@
    "way": "any",
    "federal": false,
    "things": [],
-   "doubts": [
-    "Quoted by the research, and not yet compared with the document.",
-    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
-   ],
+   "doubts": [],
    "doc": "53b842bb",
    "review": null,
    "seen_on": "2026-12-25"
@@ -89,8 +83,7 @@
    "federal": false,
    "things": [],
    "doubts": [
-    "Quoted by the research, and not yet compared with the document.",
-    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+    "These words aren't in the copy Agora keeps."
    ],
    "doc": "53b842bb",
    "review": null,

@@ -1,5 +1,5 @@
 // What real governments' own documents say about buying, and the state laws that sit on top of them, each with the words
-// it rests on. Most are in three metro areas: Dallas, Denver and Phoenix. Every line was read on the policy's `read_on` date,
+// it rests on. Most are in the metro areas lib/metros.ts lists. Every line was read on the policy's `read_on` date,
 // from the address it names; one marked `excerpt` was seen only as a passage a search returned, and one marked `once` was read by
 // Agora's metro research and not opened a second time. The page says which. Nothing here
 // is legal advice, and these governments are examples, not customers.
@@ -10,6 +10,7 @@
 import accepted from "@/seed/rules/accepted.json";
 import { HANDOFF_POLICIES } from "./local-rules-handoff";
 import { DFW_GAPS, DFW_POLICIES } from "./local-rules-dfw";
+import { METRO_GAPS, METRO_POLICIES } from "./local-rules-metros";
 import { MORE_POLICIES } from "./local-rules-more";
 import { DENVER_POLICIES, PHOENIX_POLICIES, WEST_GAPS } from "./local-rules-west";
 import type { Buyer, EntityType, Policy, PolicyRule, RuleSource } from "./types";
@@ -55,12 +56,16 @@ const GLENDALE = doc("City of Glendale Finance Administrative Policy 1, Procurem
 const MESA = doc("City of Mesa Management Policy 200, Procurement", "https://www.mesaaz.gov/files/assets/public/v/1/business-development/procurement/managementpolicy200.pdf", "July 1, 2023");
 const SCOTTSDALE = doc("City of Scottsdale Procurement Code", "https://ww2.scottsdaleaz.gov/Assets/ScottsdaleAZ/Purchasing/Procurement+Code.pdf", "May 10, 2023");
 
+/** The metro areas, in the order the pages list them. */
+export const METRO_NAMES = ["Dallas", "Denver", "Phoenix", "Houston", "Los Angeles", "Chicago", "Atlanta", "Miami"] as const;
+export type MetroName = (typeof METRO_NAMES)[number];
+
 export interface LocalPolicy extends Policy {
   entity: EntityType;
   /** Other names the directory or a member list knows it by. */
   aka?: string[];
-  /** Null for one outside the three metro areas. */
-  metro: "Dallas" | "Denver" | "Phoenix" | null;
+  /** Null for one outside the metro areas. */
+  metro: MetroName | null;
   /** The document that carries most of it. */
   main: RuleSource;
 }
@@ -382,6 +387,7 @@ export const LOCAL_POLICIES: LocalPolicy[] = [
     notes: ["Under $10,000, the policy's definitions speak of three verbal quotes where practical, and its section 701 allows a direct purchase at a fair price. Agora follows section 701.", "The city's web page is stricter than its policy: it starts quotes at $5,000, with at least three, spoken or written, up to $9,999. Ask purchasing which it follows (glendaleaz.gov, read December 25, 2026)."],
   },
   ...PHOENIX_POLICIES,
+  ...METRO_POLICIES,
   ...MORE_POLICIES,
   ...(accepted as unknown as LocalPolicy[]),
 ];
@@ -414,7 +420,7 @@ export const STATE_LAW: Record<string, StateLaw[]> = {
 
 const plain = (s: string) => s.toLowerCase().replace(/ *\([^)]*\)/g, "").replace(/^(the )?(city and county|city|town|county) of /, "").replace(/[^a-z ]/g, "").replace(/\s+/g, " ").trim().replace(/^ft /, "fort ").replace(/ independent school district$/, " isd").replace(/ college district$/, " college");
 /** "Dallas County", and not "Denton County Transportation Authority". */
-const isCounty = (name: string) => /\bcounty\b/i.test(name) && !/^city and county/i.test(name) && !/\b(district|authority|college|hospital|library|department|office|isd|mud)\b/i.test(name);
+const isCounty = (name: string) => /\bcounty\b/i.test(name) && !/^city and county/i.test(name) && !/\b(districts?|authority|college|hospital|library|department|office|isd|mud|schools?|education|health)\b/i.test(name);
 
 /** The held policy for a government, by its name and state together: there is a Dallas County in five states. */
 export function heldPolicy(b: Partial<Pick<Buyer, "name" | "state">> | null | undefined): LocalPolicy | null {
@@ -425,7 +431,7 @@ export function heldPolicy(b: Partial<Pick<Buyer, "name" | "state">> | null | un
 }
 
 /** What Agora tried for a government whose rules it hasn't read, or null where nobody has looked. */
-export const localGap = (state: string, name: string): LocalGap | null => [...DFW_GAPS, ...WEST_GAPS].find((g) => g.state === state && plain(g.agency) === plain(name)) ?? null;
+export const localGap = (state: string, name: string): LocalGap | null => [...DFW_GAPS, ...WEST_GAPS, ...METRO_GAPS].find((g) => g.state === state && plain(g.agency) === plain(name)) ?? null;
 
 /** One state's lines for one kind of government, as they stood on a day when one is given. */
 export const stateLaw = (state: string | null | undefined, entity: EntityType, on?: string): StateLaw[] =>

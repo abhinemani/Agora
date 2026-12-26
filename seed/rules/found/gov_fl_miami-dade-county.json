@@ -1,0 +1,373 @@
+{
+ "id": "gov_fl_miami-dade-county",
+ "agency": "Miami-Dade County",
+ "state": "FL",
+ "entity": "county",
+ "read_on": "2026-12-26",
+ "docs": [
+  {
+   "id": "d3bdfe46",
+   "label": "Implementing Order 3-38, Master Procurement Implementing Order",
+   "url": "https://documents.miamidade.gov/ao-io/IO/IO-03-38.pdf",
+   "file": "fl-miami-dade-county-implementing-order-3-38-procurement-procedures.pdf",
+   "sha": "6e4b00ee738b2118",
+   "chars": 34882,
+   "dated": "2025-04-11",
+   "read_on": "2026-12-26",
+   "kind": "manual",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  },
+  {
+   "id": "9101205a",
+   "label": "Procurement Guidance Document and Best Practices Manual",
+   "url": "https://miamidade.gov/procurement/library/procurement-guidance-and-best-practices-manual.pdf",
+   "file": null,
+   "sha": "",
+   "chars": 0,
+   "dated": "2025-07-02",
+   "read_on": "2026-12-26",
+   "kind": "manual",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  }
+ ],
+ "rules": [
+  {
+   "id": "7e62fff7a9",
+   "about": "amount",
+   "does": "requires",
+   "name": "No-quote limit",
+   "says": null,
+   "quote": "Small purchase orders may not exceed $25,000 per purchase",
+   "lead": null,
+   "cite": "Purchases Up to $25,000 (Small Purchase Orders)",
+   "amount": {
+    "from": null,
+    "above": false,
+    "to": 25000,
+    "through": true
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [],
+   "doc": "d3bdfe46",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "09329d16dc",
+   "about": "amount",
+   "does": "requires",
+   "name": "Quotes",
+   "says": null,
+   "quote": "A competitive SPO is accomplished through a Spot Market Competition.",
+   "lead": null,
+   "cite": "3.7.4, page 34",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "9101205a",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "2735420742",
+   "about": "amount",
+   "does": "requires",
+   "name": "Quotes",
+   "says": null,
+   "quote": "bids will be solicited from an adequate number of known suppliers",
+   "lead": null,
+   "cite": "3.7.5, page 36",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "9101205a",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "24d471469c",
+   "about": "amount",
+   "does": "requires",
+   "name": "Formal bid",
+   "says": null,
+   "quote": "Formal sealed written bids shall be solicited from vendors for purchases over $250,000",
+   "lead": null,
+   "cite": "Purchases Over $250,000",
+   "amount": {
+    "from": 250000,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [],
+   "doc": "d3bdfe46",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "44668f798c",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "Award contracts and/or reject bids/proposals up to $5,000,000",
+   "lead": null,
+   "cite": "Authority to Award Contracts",
+   "amount": {
+    "from": null,
+    "above": false,
+    "to": 5000000,
+    "through": true
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [],
+   "doc": "d3bdfe46",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "bbbb9762d2",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "the Board of County Commissioners shall award all contracts greater than $5,000,000",
+   "lead": null,
+   "cite": "Authority to Award Contracts",
+   "amount": {
+    "from": 5000000,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [],
+   "doc": "d3bdfe46",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "96ea7e600b",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "the goods or services are not available through an existing Miami-Dade County contract at same or lower price",
+   "lead": null,
+   "cite": "Accessing Contracts from Other Government Entities",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [],
+   "doc": "d3bdfe46",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "28ed60095f",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "Accessing another entity’s contract that meets the County standards for competition is considered a competitive award.",
+   "lead": null,
+   "cite": "3.7.1, page 33",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "9101205a",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "b8df3a7419",
+   "about": "exempt",
+   "does": "exempts",
+   "name": "Exceptions",
+   "says": null,
+   "quote": "Formal competition may be waived by the SPD for expenditures up to $250,000",
+   "lead": null,
+   "cite": "Bid Waivers",
+   "amount": {
+    "from": null,
+    "above": false,
+    "to": 250000,
+    "through": true
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [],
+   "doc": "d3bdfe46",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "b22cf4a36b",
+   "about": "exempt",
+   "does": "exempts",
+   "name": "Exceptions",
+   "says": null,
+   "quote": "a contract may be awarded without utilizing the competitive bid procedures regardless of the amount of expenditure",
+   "lead": null,
+   "cite": "Emergency Purchases",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [],
+   "doc": "d3bdfe46",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "4624009e07",
+   "about": "fit",
+   "does": "adds",
+   "name": "Federal money",
+   "says": null,
+   "quote": "These Pools shall not be used for federally funded purchases",
+   "lead": null,
+   "cite": "3.7.6, page 37",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": true,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "9101205a",
+   "review": null,
+   "seen_on": "2026-12-26"
+  }
+ ],
+ "wanted": [
+  {
+   "kind": "manual",
+   "name": "Purchasing policy or manual",
+   "status": "read",
+   "url": "https://documents.miamidade.gov/ao-io/IO/IO-03-38.pdf",
+   "why": null
+  },
+  {
+   "kind": "code",
+   "name": "Court or board orders on purchasing",
+   "status": "found",
+   "url": "https://library.municode.com/fl/miami_-_dade_county/codes/code_of_ordinances",
+   "why": "code host bars AI readers"
+  },
+  {
+   "kind": "signers",
+   "name": "Who can sign and approve, by amount",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "coop",
+   "name": "The vote or agreement to use each co-op",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "grants",
+   "name": "Rules for spending federal grants",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "card",
+   "name": "Purchasing card policy",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "page:cc18a614",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://www.municode.com/library/fl/miami_-_dade_county/codes/code_of_ordinances?nodeId=PTIIICOOR_CH2AD_ARTIINGE_S2-8.1COPUGE",
+   "why": "Save by hand. The code host bars AI readers"
+  },
+  {
+   "kind": "page:fdcc0f64",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://www.municode.com/library/fl/miami_-_dade_county/codes/code_of_ordinances?nodeId=PTIIICOOR_CH2AD_ARTIINGE_S2-8.5PRPRPRLOBUCOCO",
+   "why": "Save by hand. The code host bars AI readers"
+  },
+  {
+   "kind": "page:2c106fcf",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://www.municode.com/library/fl/miami_-_dade_county/codes/code_of_ordinances?nodeId=PTIIICOOR_CH2AD_ARTIINGE_S2-8.1.6PREXPU",
+   "why": "Save by hand. The code host bars AI readers"
+  },
+  {
+   "kind": "page:1f05c5bd",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://www.municode.com/library/fl/miami_-_dade_county/codes/code_of_ordinances?nodeId=PTIIICOOR_CH2AD_ARTIINGE_S2-8.4PRPR",
+   "why": "Save by hand. The code host bars AI readers"
+  },
+  {
+   "kind": "page:79ae523c",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://library.municode.com/fl/miami_-_dade_county/codes/code_of_ordinances?nodeId=PTIIICOOR_CH2AD_ARTIINGE_S2-8.10USACPRCOPU",
+   "why": "Save by hand. The code host bars AI readers"
+  }
+ ]
+}

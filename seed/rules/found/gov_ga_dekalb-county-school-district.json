@@ -1,0 +1,168 @@
+{
+ "id": "gov_ga_dekalb-county-school-district",
+ "agency": "DeKalb County School District",
+ "state": "GA",
+ "entity": "school_district",
+ "read_on": "2026-12-26",
+ "docs": [
+  {
+   "id": "33bd3a17",
+   "label": "Doing Business with DeKalb County School District (vendor seminar)",
+   "url": "https://dekalbschoolsga.blob.core.windows.net/wpcontent/2024/10/2024-Oct-11-2024-Vendor-Seminar-Presentation-Doing-Business-w-DCSD-Final.pdf",
+   "file": null,
+   "sha": "",
+   "chars": 0,
+   "dated": "October 11, 2024",
+   "read_on": "2026-12-26",
+   "kind": "manual",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  }
+ ],
+ "rules": [
+  {
+   "id": "9a37ccda4e",
+   "about": "amount",
+   "does": "requires",
+   "name": "Quotes",
+   "says": null,
+   "quote": "$5,000.01 to $99,999.99 - must have 2 written quotes.",
+   "lead": null,
+   "cite": "Slide: Purchasing Goods and Services, page not shown",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "33bd3a17",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "54b8ec6950",
+   "about": "amount",
+   "does": "requires",
+   "name": "Formal bid",
+   "says": null,
+   "quote": "$100,000.00 or more shall be awarded through a written competitive sealed bid process.",
+   "lead": null,
+   "cite": "Slide: Bids and Solicitations, page not shown",
+   "amount": {
+    "from": 100000,
+    "above": false,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "33bd3a17",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "bab42aadbb",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "Must be approved by the Board.",
+   "lead": null,
+   "cite": "Slide: Full Solicitation Process - $100,000+, page not shown",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "33bd3a17",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "03fe7f60d9",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "Over $50,000 must be approved by Board at monthly meeting and prepared two months ahead.",
+   "lead": null,
+   "cite": "Slide: Contracts, page not shown",
+   "amount": {
+    "from": 50000,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "33bd3a17",
+   "review": null,
+   "seen_on": "2026-12-26"
+  }
+ ],
+ "wanted": [
+  {
+   "kind": "code",
+   "name": "Board policy on purchasing",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "manual",
+   "name": "Purchasing policy or manual",
+   "status": "read",
+   "url": "https://dekalbschoolsga.blob.core.windows.net/wpcontent/2024/10/2024-Oct-11-2024-Vendor-Seminar-Presentation-Doing-Business-w-DCSD-Final.pdf",
+   "why": null
+  },
+  {
+   "kind": "signers",
+   "name": "Who can sign and approve, by amount",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "coop",
+   "name": "The vote or agreement to use each co-op",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "grants",
+   "name": "Rules for spending federal grants",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "card",
+   "name": "Purchasing card policy",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  }
+ ]
+}

@@ -1,0 +1,232 @@
+{
+ "id": "gov_il_cook-county-health",
+ "agency": "Cook County Health",
+ "state": "IL",
+ "entity": "special_district",
+ "read_on": "2026-12-26",
+ "docs": [
+  {
+   "id": "f4331be1",
+   "label": "Cook County Health and Hospitals System Procurement Policy",
+   "url": "https://cookcountyhealth.org/wp-content/uploads/CCHHS-Procurement-Policy-1.pdf",
+   "file": "il-cook-county-health-and-hospitals-system-procurement-policy.pdf",
+   "sha": "8d4d2818aae814fb",
+   "chars": 80635,
+   "dated": "October 27, 2011",
+   "read_on": "2026-12-26",
+   "kind": "manual",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  }
+ ],
+ "rules": [
+  {
+   "id": "9bbc8533e1",
+   "about": "amount",
+   "does": "requires",
+   "name": "No-quote limit",
+   "says": null,
+   "quote": "less than $5,000 in the same fiscal year",
+   "lead": null,
+   "cite": "2.3, page 13",
+   "amount": {
+    "from": null,
+    "above": false,
+    "to": 5000,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [],
+   "doc": "f4331be1",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "2865f5dc90",
+   "about": "amount",
+   "does": "requires",
+   "name": "Formal bid",
+   "says": null,
+   "quote": "$150,000 or more",
+   "lead": null,
+   "cite": "2.2, page 11",
+   "amount": {
+    "from": 150000,
+    "above": false,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [],
+   "doc": "f4331be1",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "b19e56bd19",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "All Contracts for Purchases of $150,000.00 or more shall be approved by the System Board.",
+   "lead": null,
+   "cite": "1.2, page 8",
+   "amount": {
+    "from": 150000,
+    "above": false,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "These words aren't in the copy Agora keeps."
+   ],
+   "doc": "f4331be1",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "d254aa01bf",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "subject to System Board approval if the amount applicable to the System is $150,000 or greater.",
+   "lead": null,
+   "cite": "2.9, page 15",
+   "amount": {
+    "from": 150000,
+    "above": false,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [],
+   "doc": "f4331be1",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "0e86942511",
+   "about": "exempt",
+   "does": "exempts",
+   "name": "Exceptions",
+   "says": null,
+   "quote": "only one feasible source for the item or service.",
+   "lead": null,
+   "cite": "2.7, page 15",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [],
+   "doc": "f4331be1",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "6479792d96",
+   "about": "special",
+   "does": "adds",
+   "name": "Local preference",
+   "says": null,
+   "quote": "does not exceed the Bid of the lowest Responsive and Responsible Bidder by more than 2%.",
+   "lead": null,
+   "cite": "5.1, page 19",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [],
+   "doc": "f4331be1",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "451538a4bd",
+   "about": "fit",
+   "does": "adds",
+   "name": "Federal money",
+   "says": null,
+   "quote": "if a Procurement will be paid for using federal funds",
+   "lead": null,
+   "cite": "3.3, page 17",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": true,
+   "things": [],
+   "doubts": [],
+   "doc": "f4331be1",
+   "review": null,
+   "seen_on": "2026-12-26"
+  }
+ ],
+ "wanted": [
+  {
+   "kind": "manual",
+   "name": "Purchasing policy or manual",
+   "status": "read",
+   "url": "https://cookcountyhealth.org/wp-content/uploads/CCHHS-Procurement-Policy-1.pdf",
+   "why": null
+  },
+  {
+   "kind": "code",
+   "name": "The law that set it up, and its board's rules",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "signers",
+   "name": "Who can sign and approve, by amount",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "coop",
+   "name": "The vote or agreement to use each co-op",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "grants",
+   "name": "Rules for spending federal grants",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "card",
+   "name": "Purchasing card policy",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  }
+ ]
+}

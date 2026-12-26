@@ -3,16 +3,195 @@
  "agency": "Parker County",
  "state": "TX",
  "entity": "county",
- "read_on": "2026-12-25",
- "docs": [],
- "rules": [],
+ "read_on": "2026-12-26",
+ "docs": [
+  {
+   "id": "a0edebee",
+   "label": "News report of the August 25, 2025 Commissioners Court meeting (not an official document); court packets for co-op use",
+   "url": "https://citizenportal.ai/articles/8753682/texas/parker-county/commissioners-update-purchasing-policy-to-reflect-state-change-raising-bid-threshold-to-100000",
+   "file": null,
+   "sha": "",
+   "chars": 0,
+   "dated": "August 25, 2025",
+   "read_on": "2026-12-26",
+   "kind": "manual",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  },
+  {
+   "id": "cf39981d",
+   "label": "Second source: March 24, 2025 packet, bid recommendation",
+   "url": "https://swagit-attachments.granicus.com/uploads/video/agenda_file/338162/PCCC_CivicClerk_FINAL_Agenda_PACKET_for_3.24.25_FM.pdf",
+   "file": null,
+   "sha": "",
+   "chars": 0,
+   "dated": "",
+   "read_on": "2026-12-26",
+   "kind": "manual",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  },
+  {
+   "id": "27556fe0",
+   "label": "Second source: December 14, 2026 packet, BUY PC27-24",
+   "url": "https://d3n9y02raazwpg.cloudfront.net/parker/809133b8-f7b9-11f0-bb28-005056a89546-63518a94-caf0-449d-b382-8912e6215d65-1797042221.pdf",
+   "file": null,
+   "sha": "",
+   "chars": 0,
+   "dated": "",
+   "read_on": "2026-12-26",
+   "kind": "manual",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  }
+ ],
+ "rules": [
+  {
+   "id": "70bc2f3e57",
+   "about": "amount",
+   "does": "requires",
+   "name": "Formal bid",
+   "says": null,
+   "quote": "Senate Bill 1173 raises Parker County's purchasing threshold from $50,000 to $100,000 effective Sept. 1",
+   "lead": null,
+   "cite": "News report, not an official document, page web",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "a0edebee",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "d1719c4d89",
+   "about": "amount",
+   "does": "requires",
+   "name": "Formal bid",
+   "says": null,
+   "quote": "commissioners approved the amendment to match the statute effective Sept. 1.",
+   "lead": null,
+   "cite": "News report, not an official document, page web",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "a0edebee",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "39d8cfda4a",
+   "about": "amount",
+   "does": "requires",
+   "name": "Quotes",
+   "says": null,
+   "quote": "requested corresponding updates to the county's written-quote bands for goods and services.",
+   "lead": null,
+   "cite": "News report, not an official document, page web",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "a0edebee",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "4c30246a30",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "It is recommended the Commissioners Court award the bid to GRod Construction, as the lowest bid.",
+   "lead": null,
+   "cite": "March 24, 2025 packet, bid recommendation, page 20",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "cf39981d",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "4680ec86ac",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "through the Buyboard Coop Contract #723-23 from Volvo & Mack Trucks of Waco.",
+   "lead": null,
+   "cite": "December 14, 2026 packet, BUY PC27-24, page 30",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "27556fe0",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "2d2a493f6b",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "Sourcewell Coop #093020-TTI",
+   "lead": null,
+   "cite": "March 24, 2025 packet, change order, page 42",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "cf39981d",
+   "review": null,
+   "seen_on": "2026-12-26"
+  }
+ ],
  "wanted": [
   {
    "kind": "manual",
    "name": "Purchasing policy or manual",
-   "status": "found",
-   "url": "https://www.parkercountytx.gov/135/Doing-Business-with-the-County",
-   "why": "Browser check on the site; start here by hand"
+   "status": "read",
+   "url": "https://citizenportal.ai/articles/8753682/texas/parker-county/commissioners-update-purchasing-policy-to-reflect-state-change-raising-bid-threshold-to-100000",
+   "why": null
   },
   {
    "kind": "code",
@@ -55,6 +234,27 @@
    "status": "found",
    "url": "https://www.parkercountytx.gov/DocumentCenter/View/21",
    "why": "Browser check on the site; save by hand"
+  },
+  {
+   "kind": "page:687dbbed",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://www.parkercountytx.gov/133/Purchasing",
+   "why": "Purchasing page; the site shows a browser check. Save it and any purchasing policy it links to, dated September 2025 or later."
+  },
+  {
+   "kind": "page:baeef629",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://parkercountytx.new.swagit.com/videos/353478",
+   "why": "August 25, 2025 Commissioners Court video page; it returned an error. Open it and save the agenda packet, which should hold the policy change and the new quote bands."
+  },
+  {
+   "kind": "page:051e2de3",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://www.parkercountytx.gov/135/Doing-Business-with-the-County",
+   "why": "Browser check on the site; start here by hand"
   }
  ]
 }

@@ -103,8 +103,7 @@
    "federal": false,
    "things": [],
    "doubts": [
-    "These words aren't in the copy Agora keeps.",
-    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+    "These words aren't in the copy Agora keeps."
    ],
    "doc": "6e34519b",
    "review": null,
@@ -146,8 +145,7 @@
    "federal": false,
    "things": [],
    "doubts": [
-    "These words aren't in the copy Agora keeps.",
-    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+    "These words aren't in the copy Agora keeps."
    ],
    "doc": "6e34519b",
    "review": null,
@@ -299,8 +297,7 @@
    "federal": false,
    "things": [],
    "doubts": [
-    "These words aren't in the copy Agora keeps.",
-    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+    "These words aren't in the copy Agora keeps."
    ],
    "doc": "6e34519b",
    "review": null,
@@ -322,8 +319,7 @@
    "federal": false,
    "things": [],
    "doubts": [
-    "These words aren't in the copy Agora keeps.",
-    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+    "These words aren't in the copy Agora keeps."
    ],
    "doc": "6e34519b",
    "review": null,
@@ -345,8 +341,7 @@
    "federal": false,
    "things": [],
    "doubts": [
-    "These words aren't in the copy Agora keeps.",
-    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+    "These words aren't in the copy Agora keeps."
    ],
    "doc": "6e34519b",
    "review": null,
@@ -368,8 +363,7 @@
    "federal": false,
    "things": [],
    "doubts": [
-    "These words aren't in the copy Agora keeps.",
-    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+    "These words aren't in the copy Agora keeps."
    ],
    "doc": "6e34519b",
    "review": null,
@@ -391,8 +385,7 @@
    "federal": false,
    "things": [],
    "doubts": [
-    "These words aren't in the copy Agora keeps.",
-    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+    "These words aren't in the copy Agora keeps."
    ],
    "doc": "6e34519b",
    "review": null,
@@ -439,8 +432,7 @@
    "federal": false,
    "things": [],
    "doubts": [
-    "These words aren't in the copy Agora keeps.",
-    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+    "These words aren't in the copy Agora keeps."
    ],
    "doc": "6e34519b",
    "review": null,
@@ -482,8 +474,7 @@
    "federal": false,
    "things": [],
    "doubts": [
-    "These words aren't in the copy Agora keeps.",
-    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+    "These words aren't in the copy Agora keeps."
    ],
    "doc": "6e34519b",
    "review": null,
@@ -505,8 +496,7 @@
    "federal": false,
    "things": [],
    "doubts": [
-    "These words aren't in the copy Agora keeps.",
-    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+    "These words aren't in the copy Agora keeps."
    ],
    "doc": "6e34519b",
    "review": null,
@@ -528,8 +518,7 @@
    "federal": true,
    "things": [],
    "doubts": [
-    "These words aren't in the copy Agora keeps.",
-    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+    "These words aren't in the copy Agora keeps."
    ],
    "doc": "6e34519b",
    "review": null,
@@ -549,7 +538,7 @@
    "name": "City code and charter on purchasing",
    "status": "found",
    "url": "https://library.municode.com/az/mesa/codes/code_of_ordinances?nodeId=COOR_TIT1AD_CH21THPRMANOFCOSECAIM",
-   "why": "Save by hand. Code host may not be read by automated tools; Mesa City Code Title 1, Chapter 21"
+   "why": "code host may not be read by automated tools; Mesa City Code Title 1, Chapter 21"
   },
   {
    "kind": "signers",
@@ -584,7 +573,7 @@
    "name": "Another page to save by hand",
    "status": "found",
    "url": "https://library.municode.com/az/mesa/codes/code_of_ordinances?nodeId=MECH_ARTVIFITA_S609PR",
-   "why": "Save by hand. Code host may not be read by automated tools; Mesa City Charter section 609"
+   "why": "code host may not be read by automated tools; Mesa City Charter section 609"
   }
  ]
 }

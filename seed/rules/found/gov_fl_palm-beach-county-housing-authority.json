@@ -1,0 +1,190 @@
+{
+ "id": "gov_fl_palm-beach-county-housing-authority",
+ "agency": "Palm Beach County Housing Authority",
+ "state": "FL",
+ "entity": "special_district",
+ "read_on": "2026-12-26",
+ "docs": [
+  {
+   "id": "e72da082",
+   "label": "Procurement Policy, Policy No. 2",
+   "url": "https://www.pbchafl.org/wp-content/uploads/PBCHA-Procurement-Policy-1.16.24.pdf",
+   "file": null,
+   "sha": "",
+   "chars": 0,
+   "dated": "2021-01-14",
+   "read_on": "2026-12-26",
+   "kind": "manual",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  }
+ ],
+ "rules": [
+  {
+   "id": "85bfe61a18",
+   "about": "amount",
+   "does": "requires",
+   "name": "No-quote limit",
+   "says": null,
+   "quote": "$10,000 or less for all other contracts, goods, and services.",
+   "lead": null,
+   "cite": "D.1.b, page 8",
+   "amount": {
+    "from": null,
+    "above": false,
+    "to": 10000,
+    "through": true
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "e72da082",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "1ea529717c",
+   "about": "amount",
+   "does": "requires",
+   "name": "Quotes",
+   "says": null,
+   "quote": "obtain price or rate quotes from an adequate number (normally at least 3) of qualified sources",
+   "lead": null,
+   "cite": "D.1.c.i, page 8",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "e72da082",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "10abead1d1",
+   "about": "amount",
+   "does": "requires",
+   "name": "Formal bid",
+   "says": null,
+   "quote": "Sealed bidding shall be used for all contracts that exceed the Small Purchase Threshold",
+   "lead": null,
+   "cite": "D.2.a, page 9",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "e72da082",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "1f1e68dcc1",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "approval by the Board of Commissioners is needed for contracts in excess of $100,000",
+   "lead": null,
+   "cite": "P.1, page 25",
+   "amount": {
+    "from": 100000,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "e72da082",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "7610ff35c1",
+   "about": "fit",
+   "does": "adds",
+   "name": "Federal money",
+   "says": null,
+   "quote": "All contracts will include mandatory contract clauses as required by 2 CFR 200",
+   "lead": null,
+   "cite": "K.2, page 21",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": true,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "e72da082",
+   "review": null,
+   "seen_on": "2026-12-26"
+  }
+ ],
+ "wanted": [
+  {
+   "kind": "manual",
+   "name": "Purchasing policy or manual",
+   "status": "read",
+   "url": "https://www.pbchafl.org/wp-content/uploads/PBCHA-Procurement-Policy-1.16.24.pdf",
+   "why": null
+  },
+  {
+   "kind": "code",
+   "name": "The law that set it up, and its board's rules",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "signers",
+   "name": "Who can sign and approve, by amount",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "coop",
+   "name": "The vote or agreement to use each co-op",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "grants",
+   "name": "Rules for spending federal grants",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "card",
+   "name": "Purchasing card policy",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  }
+ ]
+}

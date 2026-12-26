@@ -1,0 +1,113 @@
+{
+ "id": "gov_tx_conroe-isd",
+ "agency": "Conroe Independent School District",
+ "state": "TX",
+ "entity": "school_district",
+ "read_on": "2026-12-26",
+ "docs": [
+  {
+   "id": "b43fc5f7",
+   "label": "Purchasing (web page)",
+   "url": "https://www.conroeisd.net/page/purchasing/",
+   "file": null,
+   "sha": "",
+   "chars": 0,
+   "dated": "not dated",
+   "read_on": "2026-12-26",
+   "kind": "manual",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  }
+ ],
+ "rules": [
+  {
+   "id": "9ff058b21c",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "Awarded via a cooperative contract in which CISD is a member",
+   "lead": null,
+   "cite": "page text, page web page",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "b43fc5f7",
+   "review": null,
+   "seen_on": "2026-12-26"
+  }
+ ],
+ "wanted": [
+  {
+   "kind": "code",
+   "name": "Board policy on purchasing",
+   "status": "found",
+   "url": "https://policyconnect.org/org/conroe-isd",
+   "why": "Save by hand. Found by search, not read. The site's reader rules were not checked"
+  },
+  {
+   "kind": "manual",
+   "name": "Purchasing policy or manual",
+   "status": "read",
+   "url": "https://www.conroeisd.net/page/purchasing/",
+   "why": null
+  },
+  {
+   "kind": "signers",
+   "name": "Who can sign and approve, by amount",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "coop",
+   "name": "The vote or agreement to use each co-op",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "grants",
+   "name": "Rules for spending federal grants",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "card",
+   "name": "Purchasing card policy",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "page:2afa5485",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://5il.co/34jme",
+   "why": "robots rules refuse automated reading"
+  },
+  {
+   "kind": "page:e9e9fc5c",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://5il.co/331gj",
+   "why": "Save by hand. The file host bars automated reading"
+  },
+  {
+   "kind": "page:a4049261",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://5il.co/313oh",
+   "why": "Save by hand. The file host bars automated reading"
+  }
+ ]
+}

@@ -216,6 +216,244 @@
      "kind": "College"
     }
    ]
+  },
+  "houston": {
+   "groups": [
+    {
+     "id": "coop_hgacbuy",
+     "name": "HGACBuy",
+     "run_by": "Houston-Galveston Area Council",
+     "says": "The council of governments bids the contracts. A local government can take part where its state’s law allows.",
+     "source": {
+      "label": "HGACBuy handbook for contractors and customers",
+      "url": "https://hgacbuy.org/getmedia/de0540b4-3aa8-435d-b76c-57d5fd1b36c0/HGACBuy-Contractor-and-Customer-Handbook.pdf",
+      "how": "excerpt"
+     }
+    },
+    {
+     "id": "coop_choice",
+     "name": "Choice Partners",
+     "run_by": "Harris County Department of Education",
+     "says": "A co-op run by the county’s department of education. Houston’s community college system counts it among the co-ops it can use.",
+     "source": {
+      "label": "Houston City College guideline on co-ops",
+      "url": "https://cms.hccs.edu/media/hccsedu/content-assets/documents/about-us/departments-amp-offices/Procurement-Guideline-No.13-Cooperative-Contracts.pdf",
+      "how": "excerpt"
+     }
+    }
+   ],
+   "bodies": [
+    {
+     "directory": "gov_tx_houston-galveston-area-council",
+     "name": "Houston-Galveston Area Council",
+     "kind": "Council of governments"
+    },
+    {
+     "directory": "gov_tx_metropolitan-transit-authority-of-harris-county",
+     "name": "METRO",
+     "kind": "Transit"
+    },
+    {
+     "directory": "gov_tx_port-of-houston-authority",
+     "name": "Port Houston",
+     "kind": "Port"
+    },
+    {
+     "directory": "gov_tx_san-jacinto-river-authority",
+     "name": "San Jacinto River Authority",
+     "kind": "Water"
+    },
+    {
+     "directory": "gov_tx_harris-county-hospital-district",
+     "name": "Harris Health",
+     "kind": "Hospital"
+    },
+    {
+     "directory": "gov_tx_houston-city-college",
+     "name": "Houston City College",
+     "kind": "College"
+    },
+    {
+     "directory": "gov_tx_lone-star-college-system",
+     "name": "Lone Star College System",
+     "kind": "College"
+    }
+   ]
+  },
+  "los-angeles": {
+   "groups": [],
+   "bodies": [
+    {
+     "directory": "gov_ca_southern-california-association-of-governments",
+     "name": "Southern California Association of Governments",
+     "kind": "Council of governments"
+    },
+    {
+     "directory": "gov_ca_los-angeles-county-metropolitan-transportation-authority",
+     "name": "LA Metro",
+     "kind": "Transit"
+    },
+    {
+     "directory": "gov_ca_orange-county-transportation-authority",
+     "name": "Orange County Transportation Authority",
+     "kind": "Transit"
+    },
+    {
+     "directory": "gov_ca_southern-california-regional-rail-authority-metrolink",
+     "name": "Metrolink",
+     "kind": "Transit"
+    },
+    {
+     "directory": "gov_ca_metropolitan-water-district-of-southern-california",
+     "name": "Metropolitan Water District of Southern California",
+     "kind": "Water"
+    },
+    {
+     "directory": "gov_ca_los-angeles-county-sanitation-districts",
+     "name": "Los Angeles County Sanitation Districts",
+     "kind": "Sewer and waste"
+    },
+    {
+     "directory": "gov_ca_port-of-los-angeles",
+     "name": "Port of Los Angeles",
+     "kind": "Port"
+    },
+    {
+     "directory": "gov_ca_port-of-long-beach",
+     "name": "Port of Long Beach",
+     "kind": "Port"
+    }
+   ]
+  },
+  "chicago": {
+   "groups": [
+    {
+     "id": null,
+     "name": "Suburban Purchasing Cooperative",
+     "run_by": "Northwest Municipal Conference, with three other groups of suburbs",
+     "says": "Four groups of suburbs bid contracts together. Any Illinois public agency can use them, with no dues.",
+     "source": {
+      "label": "About the Suburban Purchasing Cooperative",
+      "url": "https://nwmc-cog.org/suburban-purchasing-cooperative/about-suburban-purchasing-cooperative-spc/",
+      "how": "excerpt"
+     }
+    }
+   ],
+   "bodies": [
+    {
+     "directory": "gov_il_chicago-metropolitan-agency-for-planning",
+     "name": "Chicago Metropolitan Agency for Planning",
+     "kind": "Regional planning"
+    },
+    {
+     "directory": "gov_il_chicago-transit-authority",
+     "name": "Chicago Transit Authority",
+     "kind": "Transit"
+    },
+    {
+     "directory": "gov_il_metra-commuter-rail-board",
+     "name": "Metra",
+     "kind": "Transit"
+    },
+    {
+     "directory": "gov_il_pace-bus",
+     "name": "Pace",
+     "kind": "Transit"
+    },
+    {
+     "directory": "gov_il_metropolitan-water-reclamation-district-of-greater-chicago",
+     "name": "Metropolitan Water Reclamation District",
+     "kind": "Water"
+    },
+    {
+     "directory": "gov_il_chicago-park-district",
+     "name": "Chicago Park District",
+     "kind": "Parks"
+    }
+   ]
+  },
+  "atlanta": {
+   "groups": [],
+   "bodies": [
+    {
+     "directory": "gov_ga_atlanta-regional-commission",
+     "name": "Atlanta Regional Commission",
+     "kind": "Council of governments"
+    },
+    {
+     "directory": "gov_ga_metropolitan-atlanta-rapid-transit-authority",
+     "name": "MARTA",
+     "kind": "Transit"
+    },
+    {
+     "directory": "gov_ga_atlanta-housing-authority",
+     "name": "Atlanta Housing",
+     "kind": "Housing"
+    }
+   ]
+  },
+  "miami": {
+   "groups": [
+    {
+     "id": "coop_sefl",
+     "name": "Southeast Florida Governmental Purchasing Cooperative Group",
+     "run_by": "Its member governments",
+     "says": "Open to governments in Miami-Dade, Broward and Palm Beach counties. Its page names 56 agencies in good standing.",
+     "source": {
+      "label": "The group’s page and member list",
+      "url": "https://www.nigpsefl.org/content.aspx?page_id=22&club_id=510383&module_id=567509",
+      "how": "excerpt"
+     }
+    },
+    {
+     "id": "coop_uap",
+     "name": "Miami-Dade County User Access Program",
+     "run_by": "Miami-Dade County",
+     "says": "Members sign the county’s Joint Purchase and Entity Revenue Sharing Agreement.",
+     "source": {
+      "label": "The county’s member list, May 14, 2026",
+      "url": "https://www.miamidade.gov/resources/strategic-procurement/documents/uap-members-list.pdf",
+      "how": "excerpt"
+     }
+    }
+   ],
+   "bodies": [
+    {
+     "directory": "gov_fl_south-florida-regional-transportation-authority",
+     "name": "Tri-Rail",
+     "kind": "Transit"
+    },
+    {
+     "directory": "gov_fl_south-florida-water-management-district",
+     "name": "South Florida Water Management District",
+     "kind": "Water"
+    },
+    {
+     "directory": "gov_fl_broward-metro-planning-organization",
+     "name": "Broward Metropolitan Planning Organization",
+     "kind": "Regional planning"
+    },
+    {
+     "directory": "gov_fl_palm-beach-metropolitan-planning-organization-dba-palm-beach",
+     "name": "Palm Beach Transportation Planning Agency",
+     "kind": "Regional planning"
+    },
+    {
+     "directory": "gov_fl_port-everglades-authority",
+     "name": "Port Everglades",
+     "kind": "Port"
+    },
+    {
+     "directory": null,
+     "name": "Jackson Health System",
+     "kind": "Hospital"
+    },
+    {
+     "directory": null,
+     "name": "Memorial Healthcare System",
+     "kind": "Hospital"
+    }
+   ]
   }
  }
 }

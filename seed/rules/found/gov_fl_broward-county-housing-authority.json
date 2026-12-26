@@ -1,0 +1,184 @@
+{
+ "id": "gov_fl_broward-county-housing-authority",
+ "agency": "Broward County Housing Authority",
+ "state": "FL",
+ "entity": "special_district",
+ "read_on": "2026-12-26",
+ "docs": [
+  {
+   "id": "9a3419a8",
+   "label": "Procurement Policy",
+   "url": "https://bchafl.org/wp-content/uploads/2024/06/BCHA-Procurement-Policy-rev-2-21-23-Final.pdf",
+   "file": "fl-broward-county-housing-authority-procurement-policy.pdf",
+   "sha": "991ff472849accb3",
+   "chars": 56881,
+   "dated": "2023-02-21",
+   "read_on": "2026-12-26",
+   "kind": "manual",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  }
+ ],
+ "rules": [
+  {
+   "id": "210781c0d3",
+   "about": "amount",
+   "does": "requires",
+   "name": "No-quote limit",
+   "says": null,
+   "quote": "For any purchase not exceeding $10,000, BCHA will use the micro purchase procedure.",
+   "lead": null,
+   "cite": "IV, Micro Purchase Procedures",
+   "amount": {
+    "from": null,
+    "above": false,
+    "to": 10000,
+    "through": true
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [],
+   "doc": "9a3419a8",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "7bcb001d5c",
+   "about": "amount",
+   "does": "requires",
+   "name": "Quotes",
+   "says": null,
+   "quote": "BCHA shall obtain a minimum of three (3) quotes.",
+   "lead": null,
+   "cite": "IV, Small Purchase Procedures",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [],
+   "doc": "9a3419a8",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "10abead1d1",
+   "about": "amount",
+   "does": "requires",
+   "name": "Formal bid",
+   "says": null,
+   "quote": "Sealed bidding shall be used for all contracts that exceed the small purchase threshold.",
+   "lead": null,
+   "cite": "IV, Sealed Bids",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "These words aren't in the copy Agora keeps."
+   ],
+   "doc": "9a3419a8",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "1a19218c6a",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "All contracts where the base contract amount or any option exceeds One Hundred Thousand Dollars ($100,000)",
+   "lead": null,
+   "cite": "XIII",
+   "amount": {
+    "from": 100000,
+    "above": false,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [],
+   "doc": "9a3419a8",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "db752769cb",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "BCHA may enter into State and/or local cooperative or intergovernmental agreements to purchase or use common supplies.",
+   "lead": null,
+   "cite": "IV, Cooperative Purchasing",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "These words aren't in the copy Agora keeps."
+   ],
+   "doc": "9a3419a8",
+   "review": null,
+   "seen_on": "2026-12-26"
+  }
+ ],
+ "wanted": [
+  {
+   "kind": "manual",
+   "name": "Purchasing policy or manual",
+   "status": "read",
+   "url": "https://bchafl.org/wp-content/uploads/2024/06/BCHA-Procurement-Policy-rev-2-21-23-Final.pdf",
+   "why": null
+  },
+  {
+   "kind": "code",
+   "name": "The law that set it up, and its board's rules",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "signers",
+   "name": "Who can sign and approve, by amount",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "coop",
+   "name": "The vote or agreement to use each co-op",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "grants",
+   "name": "Rules for spending federal grants",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "card",
+   "name": "Purchasing card policy",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  }
+ ]
+}

@@ -1,0 +1,193 @@
+{
+ "id": "gov_fl_miami-dade-college",
+ "agency": "Miami Dade College",
+ "state": "FL",
+ "entity": "higher_education",
+ "read_on": "2026-12-26",
+ "docs": [
+  {
+   "id": "1b4aa707",
+   "label": "Procedure 6000, Procurement of Goods and Services",
+   "url": "https://www.mdc.edu/procedures/Chapter6/6000.pdf",
+   "file": null,
+   "sha": "",
+   "chars": 0,
+   "dated": "2023-01-18",
+   "read_on": "2026-12-26",
+   "kind": "manual",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  },
+  {
+   "id": "2f2bf450",
+   "label": "Procurement process page",
+   "url": "https://mdc.edu/purchasing/procurement-process/",
+   "file": "fl-miami-dade-college-procurement-process-page.pdf",
+   "sha": "77bc41e1e0f20f95",
+   "chars": 9451,
+   "dated": "",
+   "read_on": "2026-12-26",
+   "kind": "manual",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  }
+ ],
+ "rules": [
+  {
+   "id": "36f3bad9e8",
+   "about": "amount",
+   "does": "requires",
+   "name": "No-quote limit",
+   "says": null,
+   "quote": "One quote is required for all purchases that do not exceed Category One.",
+   "lead": null,
+   "cite": "II.D.1.i, page 3",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "1b4aa707",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "8842ed1338",
+   "about": "amount",
+   "does": "requires",
+   "name": "Formal bid",
+   "says": null,
+   "quote": "competitive solicitations are required when purchasing services and commodities which exceed Category Three.",
+   "lead": null,
+   "cite": "II.D.1, page 3",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "1b4aa707",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "9ea9222856",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "The College President or designee must approve all purchases which exceed Category Three.",
+   "lead": null,
+   "cite": "II.D.1.iii, page 3",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "1b4aa707",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "e68a74e9e4",
+   "about": "fit",
+   "does": "adds",
+   "name": "Federal money",
+   "says": null,
+   "quote": "Purchases that exceed the simplified acquisition threshold require a formal competitive selection process.",
+   "lead": null,
+   "cite": "II.D.2.ii, page 4",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": true,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "1b4aa707",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "9f1f809623",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "State contracts, other Florida Community College or University contracts, School Board contracts, and County contracts.",
+   "lead": null,
+   "cite": "Procurement process page",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [],
+   "doc": "2f2bf450",
+   "review": null,
+   "seen_on": "2026-12-26"
+  }
+ ],
+ "wanted": [
+  {
+   "kind": "manual",
+   "name": "Purchasing policy or manual",
+   "status": "read",
+   "url": "https://www.mdc.edu/procedures/Chapter6/6000.pdf",
+   "why": null
+  },
+  {
+   "kind": "code",
+   "name": "The law that set it up, and its board's rules",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "signers",
+   "name": "Who can sign and approve, by amount",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "coop",
+   "name": "The vote or agreement to use each co-op",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "grants",
+   "name": "Rules for spending federal grants",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "card",
+   "name": "Purchasing card policy",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  }
+ ]
+}

@@ -1,0 +1,224 @@
+{
+ "id": "gov_tx_brazoria-county",
+ "agency": "Brazoria County",
+ "state": "TX",
+ "entity": "county",
+ "read_on": "2026-12-26",
+ "docs": [
+  {
+   "id": "ab824159",
+   "label": "Brazoria County Purchasing Policy and Procedure Manual (as adopted by the county toll road authority)",
+   "url": "https://www.bctra-tx.com/page/open/878/0/BCTRA%20Purchasing%20Policy%2011-13-2025",
+   "file": "tx-brazoria-county-toll-road-authority-purchasing-policy-resolution-r2025-35.pdf",
+   "sha": "7f9a34bc96eaf9e5",
+   "chars": 161397,
+   "dated": "November 13, 2025",
+   "read_on": "2026-12-26",
+   "kind": "manual",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  }
+ ],
+ "rules": [
+  {
+   "id": "99fb79bbb8",
+   "about": "amount",
+   "does": "requires",
+   "name": "Quotes",
+   "says": null,
+   "quote": "with at least three (3) quotes solicited when practical.",
+   "lead": null,
+   "cite": "IV.C.4.c, page 12",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "These words aren't in the copy Agora keeps."
+   ],
+   "doc": "ab824159",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "cda02be017",
+   "about": "amount",
+   "does": "requires",
+   "name": "Quotes",
+   "says": null,
+   "quote": "a minimum of three (3) quotes to be obtained.",
+   "lead": null,
+   "cite": "IV.C.4.d(1), page 12",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "These words aren't in the copy Agora keeps."
+   ],
+   "doc": "ab824159",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "b0ffbf3722",
+   "about": "amount",
+   "does": "requires",
+   "name": "Formal bid",
+   "says": null,
+   "quote": "Formal bids or proposals are required.",
+   "lead": null,
+   "cite": "IV.C.4.e, page 13",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [],
+   "doc": "ab824159",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "755fadbb82",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "The Commissioners Court must approve all competitive bid contracts before final execution.",
+   "lead": null,
+   "cite": "XIII.C.6.b, page 26",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [],
+   "doc": "ab824159",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "30a7cc70fb",
+   "about": "exempt",
+   "does": "exempts",
+   "name": "Exceptions",
+   "says": null,
+   "quote": "Emergency or exempted purchases may be made without competitive bidding under Texas Statutes.",
+   "lead": null,
+   "cite": "VII.F.4.a, page 20",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "These words aren't in the copy Agora keeps."
+   ],
+   "doc": "ab824159",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "1ab598bde6",
+   "about": "fit",
+   "does": "adds",
+   "name": "Federal money",
+   "says": null,
+   "quote": "For purchases involving federal funds, the County Purchasing Director shall ensure compliance",
+   "lead": null,
+   "cite": "IV.A.1.a, page 10",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": true,
+   "things": [],
+   "doubts": [],
+   "doc": "ab824159",
+   "review": null,
+   "seen_on": "2026-12-26"
+  }
+ ],
+ "wanted": [
+  {
+   "kind": "manual",
+   "name": "Purchasing policy or manual",
+   "status": "read",
+   "url": "https://www.bctra-tx.com/page/open/878/0/BCTRA%20Purchasing%20Policy%2011-13-2025",
+   "why": null
+  },
+  {
+   "kind": "code",
+   "name": "Court or board orders on purchasing",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "signers",
+   "name": "Who can sign and approve, by amount",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "coop",
+   "name": "The vote or agreement to use each co-op",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "grants",
+   "name": "Rules for spending federal grants",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "card",
+   "name": "Purchasing card policy",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "page:768527f5",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://brazoria-county.prod-as.govaccess.org/",
+   "why": "site rules could not be read, so the tool would not open it"
+  },
+  {
+   "kind": "page:592c6cda",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://brazoria-county.prod-as.govaccess.org/home/showpublisheddocument/20320/638932692049530000",
+   "why": "Save by hand. The site could not be reached here"
+  },
+  {
+   "kind": "page:0eb2253a",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://brazoria-county.prod-as.govaccess.org/home/showpublisheddocument/20367/638953635199870000",
+   "why": "Save by hand. The site could not be reached here"
+  },
+  {
+   "kind": "page:8bef3b42",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://brazoria-county.prod-as.govaccess.org/departments/purchasing/about-us",
+   "why": "Save by hand. The site could not be reached here"
+  }
+ ]
+}

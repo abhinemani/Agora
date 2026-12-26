@@ -1,0 +1,225 @@
+{
+ "id": "gov_ga_stonecrest",
+ "agency": "City of Stonecrest",
+ "state": "GA",
+ "entity": "municipality",
+ "read_on": "2026-12-26",
+ "docs": [
+  {
+   "id": "1d156813",
+   "label": "Purchasing Policy of the City of Stonecrest",
+   "url": "https://www.stonecrestga.gov/DocumentCenter/View/1165/Purchasing-Policy-3-24-25-PDF",
+   "file": "ga-stonecrest-purchasing-policy.pdf",
+   "sha": "685fa491138a0b0c",
+   "chars": 209265,
+   "dated": "Revised March 10, 2025",
+   "read_on": "2026-12-26",
+   "kind": "manual",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  }
+ ],
+ "rules": [
+  {
+   "id": "f46c425eaf",
+   "about": "amount",
+   "does": "requires",
+   "name": "No-quote limit",
+   "says": null,
+   "quote": "Within this threshold amount, End Users can obtain at least one quote/estimate/proposal written or verbal.",
+   "lead": null,
+   "cite": "V(2)(A), page 28",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "These words aren't in the copy Agora keeps."
+   ],
+   "doc": "1d156813",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "ee4cbfb285",
+   "about": "amount",
+   "does": "requires",
+   "name": "Quotes",
+   "says": null,
+   "quote": "A minimum of three written quotes/estimates/proposals are required.",
+   "lead": null,
+   "cite": "V(2)(B), page 28",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [],
+   "doc": "1d156813",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "f974e43c24",
+   "about": "amount",
+   "does": "requires",
+   "name": "Formal bid",
+   "says": null,
+   "quote": "Purchases from $50,000 and greater a Solicitation Request Package is required.",
+   "lead": null,
+   "cite": "VI(2), page 31",
+   "amount": {
+    "from": 50000,
+    "above": false,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "These words aren't in the copy Agora keeps."
+   ],
+   "doc": "1d156813",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "0a6871cee7",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "City Council must approve the purchase.",
+   "lead": null,
+   "cite": "V, page 30",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [],
+   "doc": "1d156813",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "86b52513a1",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "Piggyback Purchases exceeding the City Manager award authority will require City Council approval.",
+   "lead": null,
+   "cite": "V, page 27",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "These words aren't in the copy Agora keeps."
+   ],
+   "doc": "1d156813",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "88392f1364",
+   "about": "special",
+   "does": "adds",
+   "name": "Local preference",
+   "says": null,
+   "quote": "a tie Bidder having an office within the limits of the City would be recommended to the City Council.",
+   "lead": null,
+   "cite": "VI(2)(A)(18)(iii), page 37",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "These words aren't in the copy Agora keeps."
+   ],
+   "doc": "1d156813",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "8b69d4d283",
+   "about": "fit",
+   "does": "adds",
+   "name": "Federal money",
+   "says": null,
+   "quote": "Both federal and state procurement supersedes the purchasing requirements of the City.",
+   "lead": null,
+   "cite": "V(2)(F), page 30",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": true,
+   "things": [],
+   "doubts": [
+    "These words aren't in the copy Agora keeps."
+   ],
+   "doc": "1d156813",
+   "review": null,
+   "seen_on": "2026-12-26"
+  }
+ ],
+ "wanted": [
+  {
+   "kind": "manual",
+   "name": "Purchasing policy or manual",
+   "status": "read",
+   "url": "https://www.stonecrestga.gov/DocumentCenter/View/1165/Purchasing-Policy-3-24-25-PDF",
+   "why": null
+  },
+  {
+   "kind": "code",
+   "name": "City code and charter on purchasing",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "signers",
+   "name": "Who can sign and approve, by amount",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "coop",
+   "name": "The vote or agreement to use each co-op",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "grants",
+   "name": "Rules for spending federal grants",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "card",
+   "name": "Purchasing card policy",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  }
+ ]
+}

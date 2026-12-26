@@ -19,7 +19,7 @@
    "name": "Purchasing policy or manual",
    "status": "found",
    "url": "https://www.peoriaunified.org/page/purchase-order-terms-conditions/",
-   "why": "Save by hand. page opens without its text; a person can open and save it"
+   "why": "page opens without its text; a person can open and save it"
   },
   {
    "kind": "signers",
@@ -54,14 +54,14 @@
    "name": "Another page to save by hand",
    "status": "found",
    "url": "https://www.peoriaunified.org//cms/lib/AZ01924969/Centricity//Domain/63/Vendor Information - How to do Business with Peoria Unified 2022.pdf",
-   "why": "Save by hand. Would not open (error from the site)"
+   "why": "would not open (error from the site)"
   },
   {
    "kind": "page:712d2576",
    "name": "Another page to save by hand",
    "status": "found",
    "url": "https://policy.azsba.org/asba/diff/diffFullnepn1peoria.html",
-   "why": "Save by hand. The policy host's robots file could not be read, so the site was skipped"
+   "why": "the policy host's robots file could not be read, so the site was skipped"
   }
  ]
 }

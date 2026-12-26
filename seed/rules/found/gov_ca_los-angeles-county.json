@@ -1,0 +1,265 @@
+{
+ "id": "gov_ca_los-angeles-county",
+ "agency": "Los Angeles County",
+ "state": "CA",
+ "entity": "county",
+ "read_on": "2026-12-26",
+ "docs": [
+  {
+   "id": "188d3fa1",
+   "label": "Policy A-0300, Departmental Authority",
+   "url": "https://doingbusiness.lacounty.gov/wp-content/uploads/2018/01/A-0300.pdf",
+   "file": "ca-county-los-angeles-purchasing-policy-a-0300-departmental-authority-and-dollar-2016.pdf",
+   "sha": "58ea07645ca339aa",
+   "chars": 21877,
+   "dated": "2016-11-22",
+   "read_on": "2026-12-26",
+   "kind": "signers",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  },
+  {
+   "id": "1a246e8c",
+   "label": "Report on the Simplified Acquisition Program, September 2025",
+   "url": "https://file.lacounty.gov/SDSInter/bos/bc/1192916_ISD-4thQuarterlyReportIncreasedDelegatedAuthoritySimplifiedAcquisitionProgram-September2025.pdf",
+   "file": "ca-los-angeles-report-on-the-simplified-acquisition-program-september-2025.pdf",
+   "sha": "a0fd072022ef9b3f",
+   "chars": 5744,
+   "dated": "2025-09-26",
+   "read_on": "2026-12-26",
+   "kind": "signers",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  },
+  {
+   "id": "8408ae80",
+   "label": "Purchasing Policy and Procedure Manual",
+   "url": "https://lacounty.gov/wp-content/uploads/2022/03/Purchasing-Policy-and-Procedure-Manual.pdf",
+   "file": null,
+   "sha": "",
+   "chars": 0,
+   "dated": "March 2019",
+   "read_on": "2026-12-26",
+   "kind": "manual",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  }
+ ],
+ "rules": [
+  {
+   "id": "9a166c39fa",
+   "about": "amount",
+   "does": "requires",
+   "name": "No-quote limit",
+   "says": null,
+   "quote": "Only one quote is required",
+   "lead": null,
+   "cite": "Policy A-0300, Solicitation Criteria a, page 3",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [],
+   "doc": "188d3fa1",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "d918d41031",
+   "about": "amount",
+   "does": "requires",
+   "name": "Quotes",
+   "says": null,
+   "quote": "A Minimum of three quotes are required",
+   "lead": null,
+   "cite": "Policy A-0300, Solicitation Criteria b, page 3",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [],
+   "doc": "188d3fa1",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "b1f3d64059",
+   "about": "amount",
+   "does": "requires",
+   "name": "Quotes",
+   "says": null,
+   "quote": "through a two-bid process",
+   "lead": null,
+   "cite": "Report to the Board, page 1",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [],
+   "doc": "1a246e8c",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "7bf916760a",
+   "about": "amount",
+   "does": "requires",
+   "name": "Formal bid",
+   "says": null,
+   "quote": "used for acquisitions over $10,000. This is the preferred method of bidding.",
+   "lead": null,
+   "cite": "Chapter 6, page 35",
+   "amount": {
+    "from": 10000,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "8408ae80",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "ac26699413",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "up to $5,000 without the direct involvement of the Purchasing Agent",
+   "lead": null,
+   "cite": "4.3.3, page 29",
+   "amount": {
+    "from": null,
+    "above": false,
+    "to": 5000,
+    "through": true
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "8408ae80",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "1521981ae1",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "a form of intergovernmental cooperative purchasing",
+   "lead": null,
+   "cite": "Definitions, page 15",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "8408ae80",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "1a0af1a597",
+   "about": "fit",
+   "does": "adds",
+   "name": "Federal money",
+   "says": null,
+   "quote": "Goods or services that are unallowable per regulations of the authority providing the funding",
+   "lead": null,
+   "cite": "4.3.7, page 30",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": true,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "8408ae80",
+   "review": null,
+   "seen_on": "2026-12-26"
+  }
+ ],
+ "wanted": [
+  {
+   "kind": "manual",
+   "name": "Purchasing policy or manual",
+   "status": "read",
+   "url": "https://lacounty.gov/wp-content/uploads/2022/03/Purchasing-Policy-and-Procedure-Manual.pdf",
+   "why": null
+  },
+  {
+   "kind": "code",
+   "name": "Court or board orders on purchasing",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "signers",
+   "name": "Who can sign and approve, by amount",
+   "status": "read",
+   "url": "https://doingbusiness.lacounty.gov/wp-content/uploads/2018/01/A-0300.pdf",
+   "why": null
+  },
+  {
+   "kind": "coop",
+   "name": "The vote or agreement to use each co-op",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "grants",
+   "name": "Rules for spending federal grants",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "card",
+   "name": "Purchasing card policy",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "page:e84c5aef",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://dpw.lacounty.gov/aed/construction_manual.pdf",
+   "why": "Save by hand. Found by search, not read. The site's reader rules were not checked"
+  }
+ ]
+}

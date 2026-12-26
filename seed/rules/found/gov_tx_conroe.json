@@ -1,0 +1,74 @@
+{
+ "id": "gov_tx_conroe",
+ "agency": "City of Conroe",
+ "state": "TX",
+ "entity": "municipality",
+ "read_on": "2026-12-26",
+ "docs": [],
+ "rules": [],
+ "wanted": [
+  {
+   "kind": "manual",
+   "name": "Purchasing policy or manual",
+   "status": "found",
+   "url": "https://www.cityofconroe.org/services/purchasing/index.php",
+   "why": "robots.txt redirects to a host that bars automated reading"
+  },
+  {
+   "kind": "code",
+   "name": "City code and charter on purchasing",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "signers",
+   "name": "Who can sign and approve, by amount",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "coop",
+   "name": "The vote or agreement to use each co-op",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "grants",
+   "name": "Rules for spending federal grants",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "card",
+   "name": "Purchasing card policy",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "page:4cb87ec5",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://www.cityofconroe.org/services/purchasing/doing_business_with_conroe.php",
+   "why": "Save by hand. The site bars automated reading"
+  },
+  {
+   "kind": "page:6296c4b0",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://www.cityofconroe.org/services/purchasing/bid_opportunities.php",
+   "why": "Save by hand. The site bars automated reading"
+  },
+  {
+   "kind": "page:ab0b195d",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://cityofconroe.org/services/purchasing/purchasing_glossary_of_terms.php",
+   "why": "Save by hand. The site bars automated reading"
+  }
+ ]
+}

@@ -1,0 +1,102 @@
+{
+ "id": "gov_fl_broward-college",
+ "agency": "Broward College",
+ "state": "FL",
+ "entity": "higher_education",
+ "read_on": "2026-12-26",
+ "docs": [],
+ "rules": [],
+ "wanted": [
+  {
+   "kind": "manual",
+   "name": "Purchasing policy or manual",
+   "status": "found",
+   "url": "https://www.broward.edu",
+   "why": "robots.txt could not be read"
+  },
+  {
+   "kind": "code",
+   "name": "The law that set it up, and its board's rules",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "signers",
+   "name": "Who can sign and approve, by amount",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "coop",
+   "name": "The vote or agreement to use each co-op",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "grants",
+   "name": "Rules for spending federal grants",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "card",
+   "name": "Purchasing card policy",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "page:b55872c9",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://www.broward.edu/legal/policies-and-procedures/_docs/procedure/a6hx2-6.34.pdf",
+   "why": "Save by hand. The site could not be reached by the reader"
+  },
+  {
+   "kind": "page:fca17e5e",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://www.broward.edu/legal/policies-and-procedures/_docs/policy/6hx2-6.34.pdf",
+   "why": "Save by hand. The site could not be reached by the reader"
+  },
+  {
+   "kind": "page:b4c4c16e",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://broward.edu/about/community/facilities/_docs/purchasing-bid-limits-12-2024.pdf",
+   "why": "Save by hand. The site could not be reached by the reader"
+  },
+  {
+   "kind": "page:8c0fe499",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://www.broward.edu/about/community/facilities/_docs/purchasing-bid-limits-2020-11-18.pdf",
+   "why": "Save by hand. The site could not be reached by the reader"
+  },
+  {
+   "kind": "page:34a9992f",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://www.broward.edu/legal/policies-and-procedures/_docs/procedure/a6hx2-6.36.pdf",
+   "why": "Save by hand. The site could not be reached by the reader"
+  },
+  {
+   "kind": "page:e9fe215c",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://www.broward.edu/legal/policies-and-procedures/_docs/policy/6hx2-6.40.pdf",
+   "why": "Save by hand. The site could not be reached by the reader"
+  },
+  {
+   "kind": "page:bfa3e4a5",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://www.broward.edu/legal/policies-and-procedures/_docs/policy/6hx2-6.41.pdf",
+   "why": "Save by hand. The site could not be reached by the reader"
+  }
+ ]
+}

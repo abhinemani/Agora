@@ -1,0 +1,136 @@
+{
+ "id": "gov_tx_woodlands-township",
+ "agency": "The Woodlands Township",
+ "state": "TX",
+ "entity": "special_district",
+ "read_on": "2026-12-26",
+ "docs": [
+  {
+   "id": "f9cce7f9",
+   "label": "Purchasing and Procurement (web page)",
+   "url": "https://www.thewoodlandstownship-tx.gov/Departments/Finance/Purchasing-Procurement",
+   "file": null,
+   "sha": "",
+   "chars": 0,
+   "dated": "not dated",
+   "read_on": "2026-12-26",
+   "kind": "manual",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  },
+  {
+   "id": "b74066ee",
+   "label": "Cooperative Purchasing",
+   "url": "https://www.thewoodlandstownship-tx.gov/Departments/Finance/Purchasing-Procurement/Cooperative-Purchasing",
+   "file": null,
+   "sha": "",
+   "chars": 0,
+   "dated": "",
+   "read_on": "2026-12-26",
+   "kind": "coop",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  }
+ ],
+ "rules": [
+  {
+   "id": "49b8255bd8",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "by policy must approve any expenditure over $75,000 in annual operating funds or $100,000 in Capital",
+   "lead": null,
+   "cite": "page text, page web page",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "f9cce7f9",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "f539422739",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "a member in good standing of multiple local governmental purchasing cooperatives",
+   "lead": null,
+   "cite": "page text, page web page",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "b74066ee",
+   "review": null,
+   "seen_on": "2026-12-26"
+  }
+ ],
+ "wanted": [
+  {
+   "kind": "manual",
+   "name": "Purchasing policy or manual",
+   "status": "read",
+   "url": "https://www.thewoodlandstownship-tx.gov/Departments/Finance/Purchasing-Procurement",
+   "why": null
+  },
+  {
+   "kind": "code",
+   "name": "The law that set it up, and its board's rules",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "signers",
+   "name": "Who can sign and approve, by amount",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "coop",
+   "name": "The vote or agreement to use each co-op",
+   "status": "read",
+   "url": "https://www.thewoodlandstownship-tx.gov/Departments/Finance/Purchasing-Procurement/Cooperative-Purchasing",
+   "why": null
+  },
+  {
+   "kind": "grants",
+   "name": "Rules for spending federal grants",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "card",
+   "name": "Purchasing card policy",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "page:abc46e3b",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://www.thewoodlandstownship-tx.gov/Departments/Finance/Purchasing-Procurement/Bids",
+   "why": "Save by hand. Found by search, not read. The site limits automated reading in places"
+  }
+ ]
+}

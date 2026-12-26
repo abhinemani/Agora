@@ -27,12 +27,12 @@ export const HANDOFF_POLICIES: LocalPolicy[] = [
   {
     agency: "City of Irving", state: "TX", entity: "municipality", metro: "Dallas", read_on: READ, main: IRVING,
     rules: [
-      { id: "irv-small", kind: "discretion", from: 0, above: false, text: "Under $3,000, the department or Purchasing buys without competitive bids.", quote: "No competitive bids required.", source: IRVING },
-      { id: "irv-quotes", kind: "quotes", from: 3_000, above: false, quotes: 3, text: "From $3,000 to $100,000, Irving gets at least three quotes. Two come from state-certified historically underutilized businesses, if there are any.", quote: "at least three quotes, with at least two coming from State of Texas HUB-certified businesses", source: IRVING },
-      { id: "irv-formal", kind: "formal", from: 100_000, above: true, text: "Over $100,000, Irving takes formal sealed bids or proposals. Its code ties the figure to state law.", quote: "A formal sealed bid or proposal process is required.", source: IRVING },
-      { id: "irv-manager", kind: "approval", from: 0, above: false, who: "City manager", text: "The city manager can sign agreements up to $100,000.", quote: "less than or equal to one hundred thousand dollars ($100,000.00)", source: IRVING_CODE },
-      { id: "irv-council", kind: "approval", from: 100_000, above: true, who: "City council", elected: true, text: "The city council approves an award over $100,000 before it is final.", quote: "For awards over $100,000, the City Council must approve the award before it's finalized.", source: IRVING },
-      { id: "irv-coop", kind: "coop", from: null, above: false, text: "The city uses contracts awarded by other agencies, cities, counties and state co-op programs.", quote: "awarded by other agencies, cities, counties, and state cooperative programs", source: IRVING },
+      { id: "irvtx-small", kind: "discretion", from: 0, above: false, text: "Under $3,000, the department or Purchasing buys without competitive bids.", quote: "No competitive bids required.", source: IRVING },
+      { id: "irvtx-quotes", kind: "quotes", from: 3_000, above: false, quotes: 3, text: "From $3,000 to $100,000, Irving gets at least three quotes. Two come from state-certified historically underutilized businesses, if there are any.", quote: "at least three quotes, with at least two coming from State of Texas HUB-certified businesses", source: IRVING },
+      { id: "irvtx-formal", kind: "formal", from: 100_000, above: true, text: "Over $100,000, Irving takes formal sealed bids or proposals. Its code ties the figure to state law.", quote: "A formal sealed bid or proposal process is required.", source: IRVING },
+      { id: "irvtx-manager", kind: "approval", from: 0, above: false, who: "City manager", text: "The city manager can sign agreements up to $100,000.", quote: "less than or equal to one hundred thousand dollars ($100,000.00)", source: IRVING_CODE },
+      { id: "irvtx-council", kind: "approval", from: 100_000, above: true, who: "City council", elected: true, text: "The city council approves an award over $100,000 before it is final.", quote: "For awards over $100,000, the City Council must approve the award before it's finalized.", source: IRVING },
+      { id: "irvtx-coop", kind: "coop", from: null, above: false, text: "The city uses contracts awarded by other agencies, cities, counties and state co-op programs.", quote: "awarded by other agencies, cities, counties, and state cooperative programs", source: IRVING },
     ],
     missing: ["Any condition the city puts on a co-op contract. The part of its code that was read has no section on co-ops."],
     notes: ["The page has no date. It shows the $100,000 figure that state law has used since September 1, 2025."],
@@ -76,7 +76,7 @@ export const HANDOFF_POLICIES: LocalPolicy[] = [
       { id: "drt-formal", kind: "formal", from: 50_000, above: true, text: "Over $50,000, DART runs a formal procurement, as its state law asks.", quote: "which are expected to be greater than $50,000.", source: DART },
     ],
     missing: ["The Procurement Regulations themselves, which DART's site keeps from automated readers: the quotes a small purchase takes, who approves, and what they say about co-ops."],
-    notes: [],
+    notes: ["The board was asked to change the regulations on August 26, 2025, so what this presentation says may be out of date."],
   },
   {
     agency: "City of Longmont", state: "CO", entity: "municipality", metro: "Denver", read_on: READ, main: LONGMONT,

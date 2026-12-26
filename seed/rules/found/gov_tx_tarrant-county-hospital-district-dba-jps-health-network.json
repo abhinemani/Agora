@@ -9,9 +9,9 @@
    "id": "db9e3de2",
    "label": "No purchasing policy found. Evidence read: Board of Managers meeting agenda, May 8, 2025",
    "url": "https://www.jpshealthnet.org/sites/default/files/2025-05/Board-of-Managers-meeting-agenda-May-8-2025.pdf",
-   "file": null,
-   "sha": "",
-   "chars": 0,
+   "file": "tx-jps-health-board-agenda-2025-05-08.pdf",
+   "sha": "1ca828019a60d542",
+   "chars": 9368,
    "dated": "May 8, 2025",
    "read_on": "2026-12-25",
    "kind": "manual",
@@ -37,9 +37,7 @@
    "way": "any",
    "federal": false,
    "things": [],
-   "doubts": [
-    "Quoted by the research, and not yet compared with the document."
-   ],
+   "doubts": [],
    "doc": "db9e3de2",
    "review": null,
    "seen_on": "2026-12-25"
@@ -65,7 +63,7 @@
    "federal": false,
    "things": [],
    "doubts": [
-    "Quoted by the research, and not yet compared with the document."
+    "These words aren't in the copy Agora keeps."
    ],
    "doc": "db9e3de2",
    "review": null,
@@ -86,9 +84,7 @@
    "way": "coop",
    "federal": false,
    "things": [],
-   "doubts": [
-    "Quoted by the research, and not yet compared with the document."
-   ],
+   "doubts": [],
    "doc": "db9e3de2",
    "review": null,
    "seen_on": "2026-12-25"
@@ -108,9 +104,7 @@
    "way": "any",
    "federal": false,
    "things": [],
-   "doubts": [
-    "Quoted by the research, and not yet compared with the document."
-   ],
+   "doubts": [],
    "doc": "db9e3de2",
    "review": null,
    "seen_on": "2026-12-25"

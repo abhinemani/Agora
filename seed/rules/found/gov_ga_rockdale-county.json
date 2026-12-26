@@ -1,0 +1,67 @@
+{
+ "id": "gov_ga_rockdale-county",
+ "agency": "Rockdale County",
+ "state": "GA",
+ "entity": "county",
+ "read_on": "2026-12-26",
+ "docs": [],
+ "rules": [],
+ "wanted": [
+  {
+   "kind": "manual",
+   "name": "Purchasing policy or manual",
+   "status": "found",
+   "url": "https://rockdalecountyga.gov/county-policies",
+   "why": "Site robots file names ClaudeBot, anthropic-ai and Claude-Web as barred"
+  },
+  {
+   "kind": "code",
+   "name": "Court or board orders on purchasing",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "signers",
+   "name": "Who can sign and approve, by amount",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "coop",
+   "name": "The vote or agreement to use each co-op",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "grants",
+   "name": "Rules for spending federal grants",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "card",
+   "name": "Purchasing card policy",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "page:cdee037b",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://rockdalecountyga.gov/procurement-division-bid-opportunities",
+   "why": "Save by hand. Its robots file bars Claude"
+  },
+  {
+   "kind": "page:4003b4ee",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://rockdalecountyga.gov/wp-content/uploads/2024/07/EBO-Power-Point-Presentation.pdf",
+   "why": "Save by hand. Its robots file bars Claude"
+  }
+ ]
+}

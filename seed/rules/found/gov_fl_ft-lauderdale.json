@@ -1,0 +1,239 @@
+{
+ "id": "gov_fl_ft-lauderdale",
+ "agency": "City of Fort Lauderdale",
+ "state": "FL",
+ "entity": "municipality",
+ "read_on": "2026-12-26",
+ "docs": [
+  {
+   "id": "89b8dfaf",
+   "label": "Procurement Manual, Rev. 13",
+   "url": "https://fortlauderdale.gov/home/showpublisheddocument/85960/638677760880770000",
+   "file": null,
+   "sha": "",
+   "chars": 0,
+   "dated": "2024-08-13",
+   "read_on": "2026-12-26",
+   "kind": "manual",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  }
+ ],
+ "rules": [
+  {
+   "id": "f0f6d3154b",
+   "about": "amount",
+   "does": "requires",
+   "name": "No-quote limit",
+   "says": null,
+   "quote": "small purchases up to $5,000.00 by use of the City's Procurement Card (P-Card) or requisition",
+   "lead": null,
+   "cite": "D.1, page 6",
+   "amount": {
+    "from": null,
+    "above": false,
+    "to": 5000,
+    "through": true
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "89b8dfaf",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "dde3eea74c",
+   "about": "amount",
+   "does": "requires",
+   "name": "Quotes",
+   "says": null,
+   "quote": "Telephone (verbal) quotes are NOT acceptable for purchases $5,000 and above.",
+   "lead": null,
+   "cite": "I.4.b.2, page 19",
+   "amount": {
+    "from": 5000,
+    "above": false,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "89b8dfaf",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "63ff1762e7",
+   "about": "amount",
+   "does": "requires",
+   "name": "Formal bid",
+   "says": null,
+   "quote": "Competitive sealed bids or proposals, or other competitive method, as determined by the CPO.",
+   "lead": null,
+   "cite": "Table of competition levels, page 12",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "89b8dfaf",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "cb8198d670",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "Awards $100,000.00 and above must be approved by the City Commission",
+   "lead": null,
+   "cite": "Table of competition levels, page 12",
+   "amount": {
+    "from": 100000,
+    "above": false,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "89b8dfaf",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "f3e080c864",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "Perform due diligence to determine if there is a State or Co-op contract that can be utilized.",
+   "lead": null,
+   "cite": "M.2, page 34",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "89b8dfaf",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "561400bd09",
+   "about": "exempt",
+   "does": "exempts",
+   "name": "Exceptions",
+   "says": null,
+   "quote": "Exception: When by State Law, City Ordinance, or this Purchasing Manual, commodities or services are bid exempt.",
+   "lead": null,
+   "cite": "H.2.a.1, page 11",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "89b8dfaf",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "3d0b51c09c",
+   "about": "special",
+   "does": "adds",
+   "name": "Local preference",
+   "says": null,
+   "quote": "Local business with the highest-class designation (i.e. Class A, Class B, Class C, or Class D)",
+   "lead": null,
+   "cite": "M.15.a, page 40",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "89b8dfaf",
+   "review": null,
+   "seen_on": "2026-12-26"
+  }
+ ],
+ "wanted": [
+  {
+   "kind": "manual",
+   "name": "Purchasing policy or manual",
+   "status": "read",
+   "url": "https://fortlauderdale.gov/home/showpublisheddocument/85960/638677760880770000",
+   "why": null
+  },
+  {
+   "kind": "code",
+   "name": "City code and charter on purchasing",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "signers",
+   "name": "Who can sign and approve, by amount",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "coop",
+   "name": "The vote or agreement to use each co-op",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "grants",
+   "name": "Rules for spending federal grants",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "card",
+   "name": "Purchasing card policy",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  }
+ ]
+}

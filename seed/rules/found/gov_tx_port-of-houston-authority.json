@@ -1,0 +1,157 @@
+{
+ "id": "gov_tx_port-of-houston-authority",
+ "agency": "Port of Houston Authority",
+ "state": "TX",
+ "entity": "special_district",
+ "read_on": "2026-12-26",
+ "docs": [
+  {
+   "id": "c19eab17",
+   "label": "Proposal process and procedures",
+   "url": "https://porthouston.com/business/strategic-sourcing/procedures/",
+   "file": "tx-port-houston-procurement-procedures-page.pdf",
+   "sha": "ad3de6ee6b0ae81b",
+   "chars": 17640,
+   "dated": "",
+   "read_on": "2026-12-26",
+   "kind": "manual",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  },
+  {
+   "id": "3e03b6a9",
+   "label": "Procurement Manual",
+   "url": "https://porthouston.com/wp-content/uploads/2024/11/Procurement-Manual-11-6-24.pdf",
+   "file": "tx-port-houston-procurement-manual.pdf",
+   "sha": "830e187bb8d58400",
+   "chars": 578056,
+   "dated": "November 6, 2024",
+   "read_on": "2026-12-26",
+   "kind": "manual",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  }
+ ],
+ "rules": [
+  {
+   "id": "897e205118",
+   "about": "amount",
+   "does": "requires",
+   "name": "Formal bid",
+   "says": null,
+   "quote": "Formal methods are required when the value of the purchase is estimated to be $100,000 or greater.",
+   "lead": null,
+   "cite": "page text, page web page",
+   "amount": {
+    "from": 100000,
+    "above": false,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [],
+   "doc": "c19eab17",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "2cf315e114",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "any change order or amendment in excess of $100,000 must be approved by the Port Commission.",
+   "lead": null,
+   "cite": "2.9 C.4.a, page 50",
+   "amount": {
+    "from": 100000,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [],
+   "doc": "3e03b6a9",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "e9de1e10f9",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "Cooperative Purchasing Program (Coop) is a method whereby Port Houston may make certain purchases.",
+   "lead": null,
+   "cite": "page text, page web page",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "These words aren't in the copy Agora keeps."
+   ],
+   "doc": "c19eab17",
+   "review": null,
+   "seen_on": "2026-12-26"
+  }
+ ],
+ "wanted": [
+  {
+   "kind": "manual",
+   "name": "Purchasing policy or manual",
+   "status": "read",
+   "url": "https://porthouston.com/business/strategic-sourcing/procedures/",
+   "why": null
+  },
+  {
+   "kind": "code",
+   "name": "The law that set it up, and its board's rules",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "signers",
+   "name": "Who can sign and approve, by amount",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "coop",
+   "name": "The vote or agreement to use each co-op",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "grants",
+   "name": "Rules for spending federal grants",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "card",
+   "name": "Purchasing card policy",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  }
+ ]
+}

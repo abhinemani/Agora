@@ -3,16 +3,77 @@
  "agency": "Dallas Area Rapid Transit",
  "state": "TX",
  "entity": "special_district",
- "read_on": "2026-12-25",
- "docs": [],
- "rules": [],
+ "read_on": "2026-12-26",
+ "docs": [
+  {
+   "id": "fe6751ae",
+   "label": "DART Board of Directors agenda, August 26, 2025, as filed with the Dallas County Clerk (not the regulations)",
+   "url": "https://www.dallascounty.org/Assets/uploads/docs/county-clerk/official-and-legal-notices/08-26-2025%20DART%20Board%20of%20Directors%20Meeting.pdf",
+   "file": null,
+   "sha": "",
+   "chars": 0,
+   "dated": "August 26, 2025",
+   "read_on": "2026-12-26",
+   "kind": "manual",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  }
+ ],
+ "rules": [
+  {
+   "id": "9cb2e134b0",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "for a Cooperative Purchasing Program",
+   "lead": null,
+   "cite": "Consent item 6, page not numbered",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "fe6751ae",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "ff786d1479",
+   "about": "amount",
+   "does": "requires",
+   "name": "Formal bid",
+   "says": null,
+   "quote": "Approval of Modifications to the DART Procurement Regulations – Chapters 1, 2, 4, 6, 7 and 9",
+   "lead": null,
+   "cite": "Individual item 13, page not numbered",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "fe6751ae",
+   "review": null,
+   "seen_on": "2026-12-26"
+  }
+ ],
  "wanted": [
   {
    "kind": "manual",
    "name": "Purchasing policy or manual",
-   "status": "found",
-   "url": "https://www.dart.org/docs/default-source/procurement/dartprocurementregulations.pdf",
-   "why": "Robots file disallows /docs/ for all automated readers; the main document to save by hand"
+   "status": "read",
+   "url": "https://www.dallascounty.org/Assets/uploads/docs/county-clerk/official-and-legal-notices/08-26-2025%20DART%20Board%20of%20Directors%20Meeting.pdf",
+   "why": null
   },
   {
    "kind": "code",
@@ -54,7 +115,14 @@
    "name": "Another page to save by hand",
    "status": "found",
    "url": "https://dartorgcmsblob.dart.org/prod/docs/default-source/about-dart/(item-13)-mod-to-dart-procurement-reg-1-2-4-6-7-9_board-presentation.pdf?sfvrsn=4b5fd71a_1",
-   "why": "Same document library, not read; board presentation on changes to the regulations"
+   "why": "Board presentation on those changes, from the same library. Save the PDF."
+  },
+  {
+   "kind": "page:9c8c1397",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://www.dart.org/docs/default-source/procurement/dartprocurementregulations.pdf",
+   "why": "The regulations. The site's robots file bars automated reading of this folder. Save the whole PDF and check that it includes the August 26, 2025 changes."
   }
  ]
 }

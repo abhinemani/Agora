@@ -1,0 +1,174 @@
+{
+ "id": "gov_tx_sugar-land",
+ "agency": "City of Sugar Land",
+ "state": "TX",
+ "entity": "municipality",
+ "read_on": "2026-12-26",
+ "docs": [
+  {
+   "id": "199376a0",
+   "label": "Doing Business with the City of Sugar Land (Vendor Guide)",
+   "url": "https://sugarlandtx.gov/DocumentCenter/View/38133/Vendor-Guide",
+   "file": "tx-doing-business-with-the-city-of-sugar-land.pdf",
+   "sha": "8f16143cbcfd101f",
+   "chars": 5774,
+   "dated": "not dated",
+   "read_on": "2026-12-26",
+   "kind": "manual",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  }
+ ],
+ "rules": [
+  {
+   "id": "20ec0c77ff",
+   "about": "amount",
+   "does": "requires",
+   "name": "No-quote limit",
+   "says": null,
+   "quote": "City departments will request informal quotes for purchases less than $3,000.",
+   "lead": null,
+   "cite": null,
+   "amount": {
+    "from": null,
+    "above": false,
+    "to": 3000,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [],
+   "doc": "199376a0",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "e0865183ea",
+   "about": "amount",
+   "does": "requires",
+   "name": "Quotes",
+   "says": null,
+   "quote": "Formal quotes are sought for commodities and services that cost between $3,000 and $50,000 annually.",
+   "lead": null,
+   "cite": null,
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [],
+   "doc": "199376a0",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "75cd0117f2",
+   "about": "amount",
+   "does": "requires",
+   "name": "Formal bid",
+   "says": null,
+   "quote": "The City's formal bid process is required when annual purchases of a commodity or service exceed $50,000.",
+   "lead": null,
+   "cite": null,
+   "amount": {
+    "from": 50000,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [],
+   "doc": "199376a0",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "1a0b37f191",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "Council makes the final decision requesting the award of the contract.",
+   "lead": null,
+   "cite": null,
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [],
+   "doc": "199376a0",
+   "review": null,
+   "seen_on": "2026-12-26"
+  }
+ ],
+ "wanted": [
+  {
+   "kind": "manual",
+   "name": "Purchasing policy or manual",
+   "status": "read",
+   "url": "https://sugarlandtx.gov/DocumentCenter/View/38133/Vendor-Guide",
+   "why": null
+  },
+  {
+   "kind": "code",
+   "name": "City code and charter on purchasing",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "signers",
+   "name": "Who can sign and approve, by amount",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "coop",
+   "name": "The vote or agreement to use each co-op",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "grants",
+   "name": "Rules for spending federal grants",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "card",
+   "name": "Purchasing card policy",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "page:198e4257",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://www.sugarlandtx.gov/DocumentCenter/View/40842/COSL-Guidelines-for-FTA-Procurement---FINAL",
+   "why": "Save by hand. Found by search, not read. The site limits automated reading in places"
+  },
+  {
+   "kind": "page:0bab92cd",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://www.sugarlandtx.gov/DocumentCenter/View/30894/Procurement-of-Professional-Services-and-Consulting",
+   "why": "Save by hand. Found by search, not read. The site limits automated reading in places"
+  }
+ ]
+}

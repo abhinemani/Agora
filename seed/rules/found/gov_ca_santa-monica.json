@@ -1,0 +1,140 @@
+{
+ "id": "gov_ca_santa-monica",
+ "agency": "City of Santa Monica",
+ "state": "CA",
+ "entity": "municipality",
+ "read_on": "2026-12-26",
+ "docs": [
+  {
+   "id": "66c3d28b",
+   "label": "Competitive Bidding Thresholds",
+   "url": "https://santamonica.gov/competitive-bidding-thresholds",
+   "file": "ca-santa-monica-competitive-bidding-thresholds.pdf",
+   "sha": "d6ffbd771a0172ad",
+   "chars": 11291,
+   "dated": "2022-07-27",
+   "read_on": "2026-12-26",
+   "kind": "manual",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  }
+ ],
+ "rules": [
+  {
+   "id": "8545eeff12",
+   "about": "amount",
+   "does": "requires",
+   "name": "Quotes",
+   "says": null,
+   "quote": "Informal Bid: $25,000-$250,000",
+   "lead": null,
+   "cite": "Goods and Contractual Services",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [],
+   "doc": "66c3d28b",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "937930b7f5",
+   "about": "amount",
+   "does": "requires",
+   "name": "Formal bid",
+   "says": null,
+   "quote": "Formal Request for Bid & Council Authorization: >$250,000",
+   "lead": null,
+   "cite": "Goods and Contractual Services",
+   "amount": {
+    "from": 250000,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [],
+   "doc": "66c3d28b",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "64370e35d2",
+   "about": "amount",
+   "does": "requires",
+   "name": "Formal bid",
+   "says": null,
+   "quote": "Formal Request for Proposal & Council Authorization: >$95,000",
+   "lead": null,
+   "cite": "Professional Services",
+   "amount": {
+    "from": 95000,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [],
+   "doc": "66c3d28b",
+   "review": null,
+   "seen_on": "2026-12-26"
+  }
+ ],
+ "wanted": [
+  {
+   "kind": "manual",
+   "name": "Purchasing policy or manual",
+   "status": "read",
+   "url": "https://santamonica.gov/competitive-bidding-thresholds",
+   "why": null
+  },
+  {
+   "kind": "code",
+   "name": "City code and charter on purchasing",
+   "status": "found",
+   "url": "http://qcode.us/codes/santamonica/view.php?topic=2-2_24&frames=on",
+   "why": "Save by hand. Found by search, not read. The site's reader rules were not checked"
+  },
+  {
+   "kind": "signers",
+   "name": "Who can sign and approve, by amount",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "coop",
+   "name": "The vote or agreement to use each co-op",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "grants",
+   "name": "Rules for spending federal grants",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "card",
+   "name": "Purchasing card policy",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  }
+ ]
+}

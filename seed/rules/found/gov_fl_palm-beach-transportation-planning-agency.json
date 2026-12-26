@@ -1,0 +1,224 @@
+{
+ "id": "gov_fl_palm-beach-transportation-planning-agency",
+ "agency": "Palm Beach Transportation Planning Agency",
+ "state": "FL",
+ "entity": "special_district",
+ "read_on": "2026-12-26",
+ "docs": [
+  {
+   "id": "43581667",
+   "label": "Procurement Policy",
+   "url": "https://palmbeachtpa.org/wp-content/uploads/2024/04/2024.03.21-TPA-Procurement-Policy.pdf",
+   "file": null,
+   "sha": "",
+   "chars": 0,
+   "dated": "2024-03-21",
+   "read_on": "2026-12-26",
+   "kind": "manual",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  }
+ ],
+ "rules": [
+  {
+   "id": "97bc45a711",
+   "about": "amount",
+   "does": "requires",
+   "name": "No-quote limit",
+   "says": null,
+   "quote": "Purchases not exceeding one thousand dollars ($1,000) require two (2) published or solicited quotes.",
+   "lead": null,
+   "cite": "3.I, page 9",
+   "amount": {
+    "from": 1000,
+    "above": false,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "43581667",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "3ad94b1ecd",
+   "about": "amount",
+   "does": "requires",
+   "name": "Quotes",
+   "says": null,
+   "quote": "require three (3) solicited quotes",
+   "lead": null,
+   "cite": "3.I, page 9",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "43581667",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "3c37162269",
+   "about": "amount",
+   "does": "requires",
+   "name": "Formal bid",
+   "says": null,
+   "quote": "with an estimated price exceeding thirty-five thousand dollars ($35,000)",
+   "lead": null,
+   "cite": "3.K.1, page 11",
+   "amount": {
+    "from": 35000,
+    "above": false,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "43581667",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "9926430737",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "Greater than $35,000 TPA Governing Board.",
+   "lead": null,
+   "cite": "1, Table 1, page 3",
+   "amount": {
+    "from": 35000,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "43581667",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "4eab5ca8c4",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "Goods and/or services that may be piggybacked or purchased using an existing contract.",
+   "lead": null,
+   "cite": "4, page 20",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "43581667",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "ca2b2619de",
+   "about": "fit",
+   "does": "adds",
+   "name": "Federal money",
+   "says": null,
+   "quote": "federal requirements take precedence unless state or local requirements are more stringent",
+   "lead": null,
+   "cite": "1, page 3",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": true,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "43581667",
+   "review": null,
+   "seen_on": "2026-12-26"
+  }
+ ],
+ "wanted": [
+  {
+   "kind": "manual",
+   "name": "Purchasing policy or manual",
+   "status": "read",
+   "url": "https://palmbeachtpa.org/wp-content/uploads/2024/04/2024.03.21-TPA-Procurement-Policy.pdf",
+   "why": null
+  },
+  {
+   "kind": "code",
+   "name": "The law that set it up, and its board's rules",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "signers",
+   "name": "Who can sign and approve, by amount",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "coop",
+   "name": "The vote or agreement to use each co-op",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "grants",
+   "name": "Rules for spending federal grants",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "card",
+   "name": "Purchasing card policy",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "page:607e2554",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://palmbeachtpa.org/wp-content/uploads/2022/08/TPA_Procurement_Policy.pdf",
+   "why": "Save by hand. Found by search, not read. The site's reader rules were not checked"
+  }
+ ]
+}

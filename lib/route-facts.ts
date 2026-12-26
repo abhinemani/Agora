@@ -30,7 +30,7 @@ interface Facts {
   /** How many quotes the law asks for in this range, or "some" when it gives no number. None when the record is silent. */
   quotes?: number | "some";
   /** The amounts it changes to, each from a date, as the law prints them. */
-  later?: { from: string; max: number; covers: string; quote: string; cite: string; url: string }[];
+  later?: { from: string; min?: number; max: number; covers: string; quote: string; cite: string; url: string }[];
   until?: { date: string; quote: string; url: string };
   /** The figure on file is a base the law raises: always, or from a date. */
   moves?: boolean | string;
@@ -52,7 +52,7 @@ export function onDay(r: BuyRoute, on: string): BuyRoute {
   const next = later.find((x) => x.from > on);
   const asks = later.length ? (next ? `This figure becomes $${next.max.toLocaleString("en-US")} on ${day(next.from)}.` : null) : r.asks;
   const ends = until ? `This law ends on ${day(until.date)}, unless it is extended.` : null;
-  return { ...r, ...(now ? { max: now.max, covers: now.covers, quote: now.quote, cite: now.cite, source: { ...r.source, url: now.url } } : {}), asks: [asks, ends].filter(Boolean).join(" ") || null };
+  return { ...r, ...(now ? { min: now.min ?? r.min, max: now.max, covers: now.covers, quote: now.quote, cite: now.cite, source: { ...r.source, url: now.url } } : {}), asks: [asks, ends].filter(Boolean).join(" ") || null };
 }
 export const endedOn = (r: BuyRoute, on: string) => {
   const { until } = factsOf(r);

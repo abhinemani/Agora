@@ -22,6 +22,8 @@ interface Line {
   cite: string;
   /** The document this line was read from, where it isn't the record's own. */
   file?: string;
+  /** Where a person can read that document. */
+  url?: string;
 }
 interface Raw {
   gov: string;
@@ -61,7 +63,7 @@ const METROS: Record<string, string> = { dallas: "TX", denver: "CO", phoenix: "A
 const NAMES: Record<string, string> = { Phoenix: "City of Phoenix", Denver: "City and County of Denver", Dallas: "City of Dallas", Aurora: "City of Aurora" };
 const REVIEW = JSON.parse(readFileSync("seed/rules/review.json", "utf8")) as { drop: Record<string, string>; edit: Record<string, Partial<Raw> & { use?: string }> };
 const GENERIC = /^(small purchase|goods|supplies|materials|equipment|(general |city |county )?services|commodities|request for quote|price quotations|cooperative (purchasing|agreement)|interlocal (agreement|contract)|intergovernmental agreements?|memorandums of understanding|state (contract|law exemption)|(purchasing|credit) card|sole source|single supplier|emergency|disaster|piggyback|BuyBoard|GSA schedule|federal supply schedule|TXMAS|multiple award schedule|volume purchase|joint purchase|change order|contract (renewal|amendment)|no bids received|blanket purchase order|out-of-state contract|professional services|personal services|personal property)$/i;
-const line = ({ text, quote, cite }: Line) => ({ text, quote, cite });
+const line = ({ text, quote, cite, url }: Line) => ({ text, quote, cite, ...(url ? { url } : {}) });
 const flat = (s: string) => s.replace(/\s+/g, " ").trim();
 const dry = process.argv.includes("--dry");
 const [folder, ...docs] = process.argv.slice(2).filter((a) => a !== "--dry");

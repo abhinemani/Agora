@@ -141,6 +141,31 @@ export const RULE_LIMIT_CASES: Case[] = [
     ],
   },
   {
+    id: "limits.guard.yearly-figures",
+    task: "rules_read",
+    title: "The figures states publish each year or two are the ones in force, not the base the law prints",
+    canned: {},
+    run: async () => {
+      const newark = gov("City of Newark", "NJ");
+      const roof = (who: Who, total: number, id: string, on = DAY) => fitOf(who, "roof replacement", total, id, on)?.fit;
+      const ames = gov("City of Ames", "IA", "municipality", 66_000);
+      const pella = gov("City of Pella", "IA", "municipality", 10_500);
+      return {
+        njAgent: `${fitOf(newark, "office chairs", 53_000, "nj-small-3")?.fit} ${fitOf(newark, "office chairs", 53_001, "nj-small-3")?.fit}`,
+        njPlain: `${fitOf(newark, "office chairs", 17_500, "nj-small-2")?.fit} ${fitOf(newark, "office chairs", 17_501, "nj-small-2")?.fit}`,
+        njQuotes: `${fitOf(newark, "office chairs", 7_949, "nj-small-qpa")?.fit} ${fitOf(newark, "office chairs", 7_950, "nj-small-qpa")?.fit}`,
+        la: `${roof(gov("City of Shreveport", "LA"), 260_000, "la-works-small")} ${roof(gov("City of Shreveport", "LA"), 260_001, "la-works-small")}`,
+        ames: ["2026-12-31", "2027-01-01"].map((on) => `${roof(ames, 114_001, "iac-build-big-1", on)}/${roof(ames, 114_001, "iac-build-big-2", on)}`).join(" "),
+        pella: ["2026-12-31", "2027-01-01"].map((on) => `${roof(pella, 210_000, "iac-build-other-2", on)}`).join(" "),
+      };
+    },
+    expect: [
+      is<S>("New Jersey's $53,000 and $7,950 wait on a certified agent, and $17,500 holds without one", (v) => v.njAgent === "if closed" && v.njPlain === "open closed" && v.njQuotes === "if closed"),
+      is<S>("Louisiana's building work limit is $260,000", (v) => v.la === "open closed"),
+      is<S>("Iowa's city figures rise on January 1, 2027, at both ends of the quotes range", (v) => v.ames === "closed/open open/closed" && v.pella === "closed open"),
+    ],
+  },
+  {
     id: "limits.guard.which-government",
     task: "rules_read",
     title: "A rule reaches the governments it names: by population, by kind, by place, and never a school board by default",

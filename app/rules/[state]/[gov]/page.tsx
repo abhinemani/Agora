@@ -6,6 +6,7 @@ import { notFound } from "next/navigation";
 import { AskRules } from "@/components/AskRules";
 import { RouteList } from "@/components/RouteList";
 import { Ladder } from "@/components/RulesExplorer";
+import { Linked } from "@/components/StateRuleBits";
 import { localGov, missingFor, ROUTES_READ_ON, routesOf } from "@/lib/buy-routes";
 import { rulesFor } from "@/lib/buying-rules";
 import { peopleIn } from "@/lib/directory";
@@ -89,7 +90,9 @@ export default async function GovPage({ params, searchParams }: Props) {
             <summary className="flex min-h-[52px] cursor-pointer items-center text-body-sm font-bold text-ink">What Agora hasn&apos;t read ({missing.length})</summary>
             <ul className="list-disc space-y-1.5 pb-4 pl-5 text-ui-xs text-ink">
               {missing.map((m) => (
-                <li key={m}>{m}</li>
+                <li key={m}>
+                  <Linked text={m} />
+                </li>
               ))}
             </ul>
           </details>

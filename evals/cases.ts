@@ -1937,6 +1937,32 @@ export const CASES: Case[] = [
     ],
   },
   {
+    id: "routes.guard.gaps",
+    task: "rules_read",
+    title: "Arkansas cities, Delaware and Kansas counties, and Ohio's shared contracts answer from the law read for them",
+    canned: {},
+    run: async () => {
+      const fit = (state: string, name: string, item: string, total: number, ...ids: string[]) => {
+        const { fits } = waysFor({ state, name, entity: name.endsWith("County") ? "county" : "municipality" }, item, total);
+        return ids.map((id) => fits.find((f) => f.id === id)?.fit).join();
+      };
+      return {
+        arkansas: [fit("AR", "City of Conway", "used truck", 60_000, "arc-used", "arc-newcar"), fit("AR", "City of Conway", "office chairs", 60_000, "arc-used", "arc-others", "arc-sole"), fit("AR", "Pulaski County", "used truck", 60_000, "arc-used")].join(" "),
+        delaware: [49_999, 50_000, 99_999, 100_000].map((n) => fit("DE", "Kent County", "office chairs", n, "dek-small", "dek-quotes")).join(" "),
+        works: [149_999, 150_000, 250_000].map((n) => fit("DE", "Kent County", "roof replacement", n, "dek-works", "dek-works-quotes")).join(" "),
+        dover: fit("DE", "City of Dover", "office chairs", 5_000, "dek-small"),
+        kansas: [25_000, 25_001].map((n) => fit("KS", "Reno County", "road repair", n, "ks-county-road")).join() + " " + fit("KS", "Reno County", "roof replacement", 100_000, "ks-county-works", "ks-county-road"),
+        ohio: fit("OH", "City of Dayton", "road salt", 100_000, "oh-odot", "oh-region"),
+      };
+    },
+    expect: [
+      is<Record<string, string>>("an Arkansas city buys a used truck without bids, and joins another government's contract only by resolution", (v) => /^open,if (closed)?,if,if $/.test(v.arkansas)),
+      is<Record<string, string>>("a Delaware county takes three quotes from $50,000 and bids from $100,000, with building work at $150,000 and $250,000, and a city isn't answered by the county's rule", (v) => v.delaware === "open,closed closed,open closed,open closed,closed" && v.works === "open,closed closed,open closed,closed" && v.dover === ""),
+      is<Record<string, string>>("a Kansas county lets road work over $25,000 and building work over $100,000", (v) => /^open,closed open,(closed|)$/.test(v.kansas)),
+      is<Record<string, string>>("Ohio's transportation and regional contracts wait on a resolution", (v) => v.ohio === "if,if"),
+    ],
+  },
+  {
     id: "routes.guard.merge",
     task: "rules_read",
     title: "Adding one Aurora record leaves every other record as it was, and nothing leaves the file unless it is listed with a reason",

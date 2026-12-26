@@ -23,6 +23,8 @@ export interface RouteLine {
   text: string;
   quote: string;
   cite: string;
+  /** Where this line can be read, when it isn't the record's own document. */
+  url?: string;
 }
 export interface BuyRoute {
   id: string;

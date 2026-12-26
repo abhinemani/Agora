@@ -28,7 +28,7 @@ function Lines({ title, lines, tone }: { title: string; lines: RouteLine[]; tone
 export function RouteCard({ route: r, label, watch = [], fit, why, open = false }: { route: BuyRoute; label: string; watch?: string[]; fit?: FittedRoute["fit"]; why?: string; open?: boolean }) {
   const limits = [...r.limits].sort((a, b) => Number(watch.includes(b.text)) - Number(watch.includes(a.text)));
   const cap = r.min !== null && r.max !== null ? `${floorText(r.min)}, ${capText(r.max).toLowerCase()}` : r.max !== null ? capText(r.max) : r.min !== null ? floorText(r.min) : null;
-  const quoted = [{ text: r.covers, quote: r.quote, cite: r.cite }, ...r.conditions, ...r.limits, ...(r.approver ? [r.approver] : []), ...r.papers].filter((l) => l.quote);
+  const quoted: RouteLine[] = [{ text: r.covers, quote: r.quote, cite: r.cite }, ...r.conditions, ...r.limits, ...(r.approver ? [r.approver] : []), ...r.papers].filter((l) => l.quote);
   return (
     <details open={open || undefined} data-route={r.path} data-fit={fit} className="group border-b border-base-lighter last:border-b-0">
       <summary className="flex min-h-[64px] cursor-pointer list-none items-start gap-3 px-4 py-3.5 hover:bg-base-lightest sm:px-5 [&::-webkit-details-marker]:hidden">
@@ -55,7 +55,13 @@ export function RouteCard({ route: r, label, watch = [], fit, why, open = false 
           <ul className="space-y-3 border-l-4 border-base-lighter pl-3 text-base-darker">
             {quoted.map((l, i) => (
               <li key={i}>
-                <q>{l.quote}</q> <span className="whitespace-nowrap font-bold">{l.cite}</span>
+                <q>{l.quote}</q> {l.url ? (
+                  <a href={l.url} target="_blank" rel="noreferrer" className="font-bold text-primary underline underline-offset-2">
+                    {l.cite}
+                  </a>
+                ) : (
+                  <span className="font-bold">{l.cite}</span>
+                )}
               </li>
             ))}
           </ul>

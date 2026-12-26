@@ -130,32 +130,149 @@
     "people": 1392438
    },
    "local": {
-    "status": "not_found",
-    "read_on": null,
-    "looked_on": "2026-12-25",
-    "found": "The county's site is closed to automated readers."
+    "status": "read",
+    "read_on": "2026-12-26",
+    "looked_on": null,
+    "found": null
    },
    "limits": [
     {
-     "amount": "Up to $20,000",
+     "amount": "Under $500",
      "from": 0,
-     "needs": "No state bid",
+     "needs": "One quote",
      "set_by": [
-      "state"
+      "local"
      ],
      "approver": null
     },
     {
-     "amount": "Over $20,000",
+     "amount": "From $500, under $3,000",
+     "from": 500,
+     "needs": "Three quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "From $3,000, under $10,000",
+     "from": 3000,
+     "needs": "Three quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "From $10,000, up to $20,000",
+     "from": 10000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $20,000, under $100,000",
      "from": 20000,
      "needs": "A formal bid",
      "set_by": [
-      "state"
+      "state",
+      "local"
      ],
      "approver": null
+    },
+    {
+     "amount": "$100,000 or more",
+     "from": 100000,
+     "needs": "A formal bid",
+     "set_by": [
+      "state",
+      "local"
+     ],
+     "approver": "Legislature's Rules Committee"
     }
    ],
-   "local_rules": [],
+   "local_rules": [
+    {
+     "id": "policy:nsu-one",
+     "topic": "amount",
+     "text": "Under $500, one recorded quote is enough.",
+     "from": null,
+     "above": false,
+     "quotes": 1,
+     "approver": null,
+     "quote": "Purchases under $500 do not require competitive bids. Only one recorded quote is required.",
+     "cite": null,
+     "url": "https://archive.nassaucountyny.gov/agencies/Purchasing/index.html",
+     "read": "checked"
+    },
+    {
+     "id": "policy:nsu-coop",
+     "topic": "contract",
+     "text": "Buying on a New York State contract needs no sealed bid of the county's own.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "There are exceptions to the Formal Sealed Bid rules for documented “sole source” scenarios and NY State contract items or services.",
+     "cite": null,
+     "url": "https://archive.nassaucountyny.gov/agencies/Purchasing/index.html",
+     "read": "checked"
+    },
+    {
+     "id": "policy:nsu-verbal",
+     "topic": "amount",
+     "text": "From $500 to $2,999, the buyer gets at least three spoken quotes.",
+     "from": 500,
+     "above": false,
+     "quotes": 3,
+     "approver": null,
+     "quote": "Purchases $500 to $2999 require three informal competitive bids. The Buyer must obtain and record at least three verbal quotations.",
+     "cite": null,
+     "url": "https://archive.nassaucountyny.gov/agencies/Purchasing/index.html",
+     "read": "checked"
+    },
+    {
+     "id": "policy:nsu-written",
+     "topic": "amount",
+     "text": "From $3,000 to $9,999, the buyer gets at least three written quotes.",
+     "from": 3000,
+     "above": false,
+     "quotes": 3,
+     "approver": null,
+     "quote": "The Buyer must obtain and record at least three written informal quotations from the vendors.",
+     "cite": null,
+     "url": "https://archive.nassaucountyny.gov/agencies/Purchasing/index.html",
+     "read": "checked"
+    },
+    {
+     "id": "policy:nsu-formal",
+     "topic": "amount",
+     "text": "At $10,000 or more, the county takes formal sealed bids. State contract items are an exception.",
+     "from": 10000,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Purchases $10,000 or more - The Buyer must prepare a Formal Sealed Bid",
+     "cite": null,
+     "url": "https://archive.nassaucountyny.gov/agencies/Purchasing/index.html",
+     "read": "checked"
+    },
+    {
+     "id": "policy:nsu-legislature",
+     "topic": "approve",
+     "text": "The county legislature's Rules Committee approves purchases of $100,000 or more, unless they are on a state contract.",
+     "from": 100000,
+     "above": false,
+     "quotes": null,
+     "approver": "Legislature's Rules Committee",
+     "quote": "Purchases of $100,000 or more must be presented to the Nassau County Legislature Rules Committee for approval unless ordered under NYS contract authority.",
+     "cite": null,
+     "url": "https://archive.nassaucountyny.gov/agencies/Purchasing/index.html",
+     "read": "checked"
+    }
+   ],
    "disagreements": [],
    "coops": [
     {
@@ -177,23 +294,20 @@
    },
    "documents": [
     {
-     "label": "Its purchasing page",
-     "url": "https://www.nassaucountyny.gov/744/Purchasing",
+     "label": "Nassau County Purchasing, archived page",
+     "url": "https://archive.nassaucountyny.gov/agencies/Purchasing/index.html",
      "dated": null,
-     "saved_as": null,
-     "read": "not_opened"
+     "saved_as": "research/documents/new-york/nassau-county-older-purchasing-page.html",
+     "read": "checked"
     }
    ],
    "waiting": null,
-   "notes": [],
+   "notes": [
+    "The county's newer bid board also lists formal solicitations from $10,000."
+   ],
    "missing": [
-    "Nassau County's purchasing page. The county's site is closed to automated readers.",
-    "Purchasing policy or manual",
-    "Court or board orders on purchasing",
-    "Who can sign and approve, by amount",
-    "The vote or agreement to use each co-op",
-    "Rules for spending federal grants",
-    "Purchasing card policy"
+    "The county's current purchasing page, on a site closed to automated readers. This one is its archived page and has no date, so confirm the amounts first.",
+    "Who approves a purchase under $100,000."
    ],
    "law": {
     "as": "NY county",
@@ -456,7 +570,7 @@
      "quote": "for all bids valued over $53,000.",
      "cite": null,
      "url": "https://www.jerseycitynj.gov/purchasing",
-     "read": "once"
+     "read": "checked"
     }
    ],
    "disagreements": [],
@@ -506,7 +620,7 @@
      "url": "https://www.jerseycitynj.gov/purchasing",
      "dated": null,
      "saved_as": "research/documents/new-york/city-of-jersey-city-division-of-purchasing-web-page.html",
-     "read": "once"
+     "read": "checked"
     }
    ],
    "waiting": null,
@@ -576,20 +690,20 @@
      "quote": "estimated to involve the expenditure of $1.0 million or less",
      "cite": null,
      "url": "https://www.mta.info/document/50901",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:mtny-coop",
      "topic": "contract",
-     "text": "The MTA can use a contract of another public authority, the federal government, New York State, New York City or Nassau County when its board records why.",
+     "text": "The MTA can use a contract of another public authority, the federal government, New York State, New York City or Nassau County when an authorized officer records why.",
      "from": null,
      "above": false,
      "quotes": null,
      "approver": null,
-     "quote": "May ride a contract of another public authority, GSA, New York State, New York City or Nassau County if the Board documents the reason.",
+     "quote": "it is in the public interest to purchase an item through an existing General Contract of the State of New York, the City of New York, a different Authority, or any other public authority, where price and other commercial terms specified in such General Contract are satisfactory to the Authorized Officer.",
      "cite": null,
      "url": "https://www.mta.info/document/50901",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:mtny-formal",
@@ -602,7 +716,7 @@
      "quote": "estimated to involve the expenditure in excess of $1 million",
      "cite": null,
      "url": "https://www.mta.info/document/50901",
-     "read": "once"
+     "read": "checked"
     }
    ],
    "disagreements": [],
@@ -630,7 +744,7 @@
      "url": "https://www.mta.info/document/50901",
      "dated": "May 28, 2025",
      "saved_as": "research/documents/new-york/metropolitan-transportation-authority-all-agency-general-contract-procurement-guidelines.pdf",
-     "read": "once"
+     "read": "checked"
     }
    ],
    "waiting": null,

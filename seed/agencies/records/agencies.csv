@@ -4149,7 +4149,7 @@ Houston,TX,Angleton ISD,school_district,7068,not_looked,0,TX school_district,Sou
 Houston,TX,Austin County,county,32546,not_looked,0,TX county,Sourcewell; BuyBoard; HGACBuy; Choice Partners,gov_tx_austin-county
 Houston,TX,Barbers Hill ISD,school_district,7723,not_looked,0,TX school_district,Sourcewell; BuyBoard; HGACBuy; Choice Partners; 1GPA; E&I Cooperative Services,gov_tx_barbers-hill-independent-school-district
 Houston,TX,Bellville ISD,school_district,2283,not_looked,0,TX school_district,Sourcewell; BuyBoard; HGACBuy; Choice Partners; 1GPA,gov_tx_bellville-isd
-Houston,TX,Brazoria County,county,413224,read,4,TX county,Sourcewell; BuyBoard; HGACBuy; TIPS; OMNIA Partners; Choice Partners; 1GPA; TXShare; Tarrant County Cooperative Purchasing Program; Equalis Group; PACE Purchasing Cooperative,gov_tx_brazoria-county
+Houston,TX,Brazoria County,county,413224,read,5,TX county,Sourcewell; BuyBoard; HGACBuy; TIPS; OMNIA Partners; Choice Partners; 1GPA; TXShare; Tarrant County Cooperative Purchasing Program; Equalis Group; PACE Purchasing Cooperative,gov_tx_brazoria-county
 Houston,TX,Brazoria County Toll Road Authority,special_district,,read,4,TX special_district,,tx.brazoria-county-toll-road-authority
 Houston,TX,Brazos ISD,school_district,859,not_looked,0,TX school_district,Sourcewell; BuyBoard; Choice Partners,gov_tx_brazos-isd
 Houston,TX,Brazosport ISD,school_district,11357,not_looked,0,TX school_district,Sourcewell; BuyBoard; HGACBuy; Choice Partners; 1GPA,gov_tx_brazosport-isd
@@ -4217,7 +4217,7 @@ Houston,TX,City of Liverpool,municipality,551,not_looked,0,TX municipality,BuyBo
 Houston,TX,City of Magnolia,municipality,6506,not_looked,0,TX municipality,Sourcewell; BuyBoard; HGACBuy; TXShare,gov_tx_magnolia
 Houston,TX,City of Manvel,municipality,19309,not_looked,0,TX municipality,Sourcewell; BuyBoard; HGACBuy; Choice Partners,gov_tx_manvel
 Houston,TX,City of Meadows Place,municipality,4630,not_looked,0,TX municipality,Sourcewell; BuyBoard; HGACBuy; Choice Partners,gov_tx_meadows-place
-Houston,TX,City of Missouri City,municipality,78582,read,5,TX municipality,Sourcewell; BuyBoard; HGACBuy; Choice Partners; TXShare,gov_tx_missouri-city
+Houston,TX,City of Missouri City,municipality,78582,read,6,TX municipality,Sourcewell; BuyBoard; HGACBuy; Choice Partners; TXShare,gov_tx_missouri-city
 Houston,TX,City of Mont Belvieu,municipality,10229,not_looked,0,TX municipality,Sourcewell; BuyBoard; HGACBuy; Choice Partners,gov_tx_mont-belvieu
 Houston,TX,City of Montgomery,municipality,2860,not_looked,0,TX municipality,Sourcewell; BuyBoard; HGACBuy,gov_tx_montgomery
 Houston,TX,City of Morgans Point,municipality,273,not_looked,0,TX municipality,Sourcewell; BuyBoard; HGACBuy; Choice Partners,gov_tx_morgan-s-point
@@ -4313,7 +4313,7 @@ Houston,TX,Lamar Consolidated Independent School District,school_district,44512,
 Houston,TX,Lee College,higher_education,8143,read,5,TX higher_education,Sourcewell; BuyBoard; HGACBuy; Choice Partners; 1GPA; E&I Cooperative Services,gov_tx_lee-college-baytown
 Houston,TX,Liberty County,county,115042,not_looked,0,TX county,Sourcewell; BuyBoard; HGACBuy; Choice Partners; Tarrant County Cooperative Purchasing Program,gov_tx_liberty-county
 Houston,TX,Liberty ISD,school_district,2424,not_looked,0,TX school_district,Sourcewell; BuyBoard; HGACBuy; Choice Partners,gov_tx_liberty-isd
-Houston,TX,Lone Star College System,higher_education,70991,read,2,TX higher_education,Sourcewell; BuyBoard; HGACBuy; Choice Partners; E&I Cooperative Services,gov_tx_lone-star-college-system
+Houston,TX,Lone Star College System,higher_education,70991,read,3,TX higher_education,Sourcewell; BuyBoard; HGACBuy; Choice Partners; E&I Cooperative Services,gov_tx_lone-star-college-system
 Houston,TX,Magnolia Independent School District,school_district,14468,not_looked,0,TX school_district,Sourcewell; BuyBoard; HGACBuy; Choice Partners; 1GPA; E&I Cooperative Services,gov_tx_magnolia-isd
 Houston,TX,Metropolitan Transit Authority of Harris County,special_district,,read,1,TX special_district,Sourcewell; BuyBoard; HGACBuy,gov_tx_metropolitan-transit-authority-of-harris-county
 Houston,TX,Montgomery County,county,749613,not_found,0,TX county,Sourcewell; BuyBoard; HGACBuy; Choice Partners; Tarrant County Cooperative Purchasing Program,gov_tx_montgomery-county
@@ -5307,7 +5307,7 @@ Los Angeles,CA,Savanna Elementary School District,school_district,1735,not_looke
 Los Angeles,CA,South Orange County Community College District,higher_education,27841,read,5,CA higher_education,Sourcewell; E&I Cooperative Services,gov_ca_south-orange-county-community-college-district
 Los Angeles,CA,South Pasadena Unified,school_district,4687,not_looked,0,CA school_district,,gov_ca_south-pasadena-unified
 Los Angeles,CA,South Whittier School District,school_district,2272,not_looked,0,CA school_district,Sourcewell,gov_ca_south-whittier-school-district
-Los Angeles,CA,Southern California Association of Governments,special_district,,read,4,CA special_district,Sourcewell,gov_ca_southern-california-association-of-governments
+Los Angeles,CA,Southern California Association of Governments,special_district,,read,5,CA special_district,Sourcewell,gov_ca_southern-california-association-of-governments
 Los Angeles,CA,Southern California Regional Rail Authority/MetroLink,special_district,,read,5,CA special_district,Sourcewell,gov_ca_southern-california-regional-rail-authority-metrolink
 Los Angeles,CA,Sulphur Springs Union School District,school_district,5211,not_looked,0,CA school_district,Sourcewell,gov_ca_sulphur-springs-union-school-district
 Los Angeles,CA,Temple City Unified School District,school_district,5253,not_looked,0,CA school_district,Sourcewell,gov_ca_temple-city-usd
@@ -5715,7 +5715,7 @@ Miami,FL,City of Boynton Beach,municipality,83095,not_looked,0,FL municipality,S
 Miami,FL,City of Coconut Creek,municipality,59721,not_looked,0,FL municipality,Sourcewell; BuyBoard National; HGACBuy; Miami-Dade County User Access Program,gov_fl_coconut-creek
 Miami,FL,City of Cooper City,municipality,35541,not_looked,0,FL municipality,Sourcewell; BuyBoard National; HGACBuy,gov_fl_cooper-city
 Miami,FL,City of Coral Gables,municipality,50379,read,4,FL municipality,Sourcewell; HGACBuy; Southeast Florida Governmental Purchasing Cooperative Group; Miami-Dade County User Access Program,gov_fl_coral-gables
-Miami,FL,City of Coral Springs,municipality,140808,read,4,FL municipality,Sourcewell; BuyBoard National; HGACBuy; Southeast Florida Governmental Purchasing Cooperative Group; Miami-Dade County User Access Program,gov_fl_coral-springs
+Miami,FL,City of Coral Springs,municipality,140808,read,6,FL municipality,Sourcewell; BuyBoard National; HGACBuy; Southeast Florida Governmental Purchasing Cooperative Group; Miami-Dade County User Access Program,gov_fl_coral-springs
 Miami,FL,City of Dania Beach,municipality,33076,not_looked,0,FL municipality,Sourcewell,gov_fl_dania-beach
 Miami,FL,City of Deerfield Beach,municipality,90507,not_looked,0,FL municipality,Sourcewell; BuyBoard National; HGACBuy; Choice Partners; TXShare; Miami-Dade County User Access Program,gov_fl_deerfield-beach
 Miami,FL,City of Delray Beach,municipality,70140,read,3,FL municipality,Sourcewell; BuyBoard National; Southeast Florida Governmental Purchasing Cooperative Group,gov_fl_delray-beach
@@ -5733,7 +5733,7 @@ Miami,FL,City of Lauderdale Lakes,municipality,37333,not_looked,0,FL municipalit
 Miami,FL,City of Lauderhill,municipality,76627,not_looked,0,FL municipality,Sourcewell,gov_fl_lauderhill
 Miami,FL,City of Lighthouse Point,municipality,10878,not_looked,0,FL municipality,Sourcewell,gov_fl_lighthouse-point
 Miami,FL,City of Margate,municipality,60650,not_looked,0,FL municipality,Sourcewell; BuyBoard National,gov_fl_margate
-Miami,FL,City of Miami,municipality,487014,read,2,FL municipality,Sourcewell; BuyBoard National; HGACBuy; 1GPA; Miami-Dade County User Access Program,gov_fl_miami
+Miami,FL,City of Miami,municipality,487014,read,4,FL municipality,Sourcewell; BuyBoard National; HGACBuy; 1GPA; Miami-Dade County User Access Program,gov_fl_miami
 Miami,FL,City of Miami Beach,municipality,83251,not_found,0,FL municipality,Sourcewell; BuyBoard National; HGACBuy; Choice Partners; Southeast Florida Governmental Purchasing Cooperative Group; Miami-Dade County User Access Program,gov_fl_miami-beach
 Miami,FL,City of Miami Gardens,municipality,116173,not_found,0,FL municipality,Sourcewell; HGACBuy; Southeast Florida Governmental Purchasing Cooperative Group; Miami-Dade County User Access Program,gov_fl_miami-gardens
 Miami,FL,City of Miami Springs,municipality,13901,not_looked,0,FL municipality,Sourcewell; HGACBuy; Miami-Dade County User Access Program,gov_fl_miami-springs
@@ -5744,7 +5744,7 @@ Miami,FL,City of North Miami Beach,municipality,45655,not_looked,0,FL municipali
 Miami,FL,City of Oakland Park,municipality,45771,not_looked,0,FL municipality,Sourcewell; BuyBoard National; HGACBuy; Miami-Dade County User Access Program,gov_fl_oakland-park
 Miami,FL,City of Opa-Locka,municipality,16507,not_looked,0,FL municipality,Sourcewell,gov_fl_opa-locka
 Miami,FL,City of Pahokee,municipality,5829,not_looked,0,FL municipality,Sourcewell,gov_fl_pahokee
-Miami,FL,City of Palm Beach Gardens,municipality,63284,read,2,FL municipality,Sourcewell; Miami-Dade County User Access Program,gov_fl_palm-beach-gardens
+Miami,FL,City of Palm Beach Gardens,municipality,63284,read,4,FL municipality,Sourcewell; Miami-Dade County User Access Program,gov_fl_palm-beach-gardens
 Miami,FL,City of Parkland,municipality,39700,not_looked,0,FL municipality,Sourcewell,gov_fl_parkland
 Miami,FL,City of Pembroke Pines,municipality,179326,not_found,0,FL municipality,Sourcewell; BuyBoard National; Southeast Florida Governmental Purchasing Cooperative Group,gov_fl_pembroke-pines
 Miami,FL,City of Plantation,municipality,100694,not_looked,0,FL municipality,Sourcewell,gov_fl_plantation
@@ -5753,7 +5753,7 @@ Miami,FL,City of Riviera Beach,municipality,39620,not_looked,0,FL municipality,S
 Miami,FL,City of South Bay,municipality,5160,not_looked,0,FL municipality,Sourcewell,gov_fl_south-bay
 Miami,FL,City of South Miami,municipality,13207,not_looked,0,FL municipality,Sourcewell; HGACBuy; Choice Partners; Miami-Dade County User Access Program,gov_fl_south-miami
 Miami,FL,City of Sunny Isles Beach,municipality,22903,not_looked,0,FL municipality,Sourcewell; HGACBuy; Choice Partners; Miami-Dade County User Access Program,gov_fl_sunny-isles-beach
-Miami,FL,City of Sunrise,municipality,100128,read,2,FL municipality,Sourcewell; BuyBoard National; HGACBuy; Choice Partners; Southeast Florida Governmental Purchasing Cooperative Group,gov_fl_sunrise
+Miami,FL,City of Sunrise,municipality,100128,read,5,FL municipality,Sourcewell; BuyBoard National; HGACBuy; Choice Partners; Southeast Florida Governmental Purchasing Cooperative Group,gov_fl_sunrise
 Miami,FL,City of Sweetwater,municipality,21321,not_looked,0,FL municipality,Sourcewell,gov_fl_sweetwater
 Miami,FL,City of Tamarac,municipality,75147,not_looked,0,FL municipality,Sourcewell; BuyBoard National; HGACBuy; Choice Partners; Miami-Dade County User Access Program,gov_fl_tamarac
 Miami,FL,City of West Palm Beach,municipality,127744,read,1,FL municipality,Sourcewell; HGACBuy; Miami-Dade County User Access Program,gov_fl_west-palm-beach
@@ -5778,7 +5778,7 @@ Miami,FL,Port Everglades Authority,special_district,,not_found,0,FL special_dist
 Miami,FL,School District of Palm Beach County,school_district,189777,read,4,FL school_district,Sourcewell; BuyBoard National; HGACBuy; Choice Partners; E&I Cooperative Services,gov_fl_palm-beach-county-school-district
 Miami,FL,Solid Waste Authority of Palm Beach County,special_district,,not_found,0,FL special_district,HGACBuy; Southeast Florida Governmental Purchasing Cooperative Group,gov_fl_solid-waste-authority-of-palm-beach-county
 Miami,FL,South Broward Hospital District,special_district,,read,2,FL special_district,,gov_fl_south-broward-hospital-district
-Miami,FL,South Florida Water Management District,special_district,,read,3,FL special_district,Sourcewell; Southeast Florida Governmental Purchasing Cooperative Group; Miami-Dade County User Access Program,gov_fl_south-florida-water-management-district
+Miami,FL,South Florida Water Management District,special_district,,read,4,FL special_district,Sourcewell; Southeast Florida Governmental Purchasing Cooperative Group; Miami-Dade County User Access Program,gov_fl_south-florida-water-management-district
 Miami,FL,Town of Bay Harbor Islands,municipality,5937,not_looked,0,FL municipality,Sourcewell; BuyBoard National,gov_fl_bay-harbor-islands
 Miami,FL,Town of Briny Breezes,municipality,532,not_looked,0,FL municipality,,gov_fl_briny-breezes
 Miami,FL,Town of Cloud Lake,municipality,141,not_looked,0,FL municipality,,gov_fl_cloud-lake
@@ -7416,7 +7416,7 @@ New York,NY,Mount Sinai School District,school_district,2074,not_looked,0,NY sch
 New York,NY,Mount Vernon City School District,school_district,6813,not_looked,0,NY school_district,Sourcewell; HGACBuy,gov_ny_mt-vernon-city-school-district
 New York,NY,Mt. Pleasant Central School District,school_district,1954,not_looked,0,NY school_district,Sourcewell,gov_ny_mt-pleasant-csd
 New York,NY,Nanuet Union Free School District,school_district,2193,not_looked,0,NY school_district,Sourcewell,gov_ny_nanuet-union-free-school-district
-New York,NY,Nassau County,county,1392438,not_found,0,NY county,Sourcewell,gov_ny_nassau-county
+New York,NY,Nassau County,county,1392438,read,6,NY county,Sourcewell,gov_ny_nassau-county
 New York,NY,New Hyde Park Garden City Park Union Free School District,school_district,1613,not_looked,0,NY school_district,Sourcewell,gov_ny_new-hyde-park-garden-city-park-union-free-school-district
 New York,NY,New Suffolk Common School District 15,school_district,8,not_looked,0,NY school_district,Sourcewell,gov_ny_new-suffolk-csd-15
 New York,NY,New York City Department of Education,school_district,845509,not_found,0,NY school_district,Sourcewell; BuyBoard National; E&I Cooperative Services,gov_ny_new-york-city-department-of-education
@@ -10514,7 +10514,7 @@ Seattle,WA,Highline School District 401,school_district,17823,not_looked,0,WA sc
 Seattle,WA,Index Elementary School District 63,school_district,23,not_looked,0,WA school_district,,gov_wa_index-elementary-school-district-63
 Seattle,WA,Issaquah School District 411,school_district,19452,not_looked,0,WA school_district,Sourcewell; BuyBoard National; HGACBuy; 1GPA,gov_wa_issaquah-school-district-411
 Seattle,WA,Kent School District,school_district,25700,not_looked,0,WA school_district,Sourcewell; BuyBoard National; Choice Partners; E&I Cooperative Services,gov_wa_kent-school-district-415
-Seattle,WA,King County,county,2340211,not_found,0,WA county,Sourcewell; BuyBoard National; HGACBuy,gov_wa_king-county
+Seattle,WA,King County,county,2340211,read,6,WA county,Sourcewell; BuyBoard National; HGACBuy,gov_wa_king-county
 Seattle,WA,Lake Stevens School District 4,school_district,9788,not_looked,0,WA school_district,Sourcewell; BuyBoard National,gov_wa_lake-stevens-school-district
 Seattle,WA,Lake Washington School District,school_district,30882,not_looked,0,WA school_district,Sourcewell; Choice Partners,gov_wa_lake-washington-school-district
 Seattle,WA,Lakewood School District 306,school_district,2671,not_looked,0,WA school_district,Sourcewell; BuyBoard National; E&I Cooperative Services,gov_wa_lakewood-school-district-306
@@ -10577,6 +10577,7 @@ Sherman–Denison,TX,City of Whitewright,municipality,1761,not_looked,0,TX munic
 Sherman–Denison,TX,Collinsville ISD,school_district,574,not_looked,0,TX school_district,BuyBoard,gov_tx_collinsville-isd
 Sherman–Denison,TX,Denison ISD,school_district,4940,not_looked,0,TX school_district,Sourcewell; BuyBoard; Choice Partners; Tarrant County Cooperative Purchasing Program; Educational Purchasing Cooperative of North Texas,gov_tx_denison-isd
 Sherman–Denison,TX,Grayson County,county,150532,not_found,0,TX county,Sourcewell; BuyBoard; HGACBuy; Choice Partners; TXShare; Tarrant County Cooperative Purchasing Program,gov_tx_grayson-county
+Sherman–Denison,TX,Grayson County Regional Mobility Authority,special_district,,read,4,TX special_district,,gov_tx_grayson-county-regional-mobility-authority
 Sherman–Denison,TX,Gunter Independent School District,school_district,1140,not_looked,0,TX school_district,Sourcewell; BuyBoard,gov_tx_gunter-isd
 Sherman–Denison,TX,Howe ISD,school_district,1282,not_looked,0,TX school_district,Sourcewell; BuyBoard; Choice Partners; 1GPA; Educational Purchasing Cooperative of North Texas,gov_tx_howe-isd
 Sherman–Denison,TX,Pottsboro ISD,school_district,1441,not_looked,0,TX school_district,Sourcewell; BuyBoard; 1GPA; Educational Purchasing Cooperative of North Texas,gov_tx_pottsboro-isd
@@ -11387,7 +11388,7 @@ Virginia Beach–Norfolk,VA,City of Norfolk,municipality,231105,read,5,VA munici
 Virginia Beach–Norfolk,VA,City of Poquoson,municipality,12854,not_looked,0,VA municipality,Sourcewell,gov_va_poquoson
 Virginia Beach–Norfolk,VA,City of Portsmouth,municipality,96482,not_looked,0,VA municipality,Sourcewell; BuyBoard National; HGACBuy,gov_va_portsmouth
 Virginia Beach–Norfolk,VA,City of Suffolk,municipality,103105,not_looked,0,VA municipality,Sourcewell; BuyBoard National; HGACBuy; Choice Partners,gov_va_suffolk
-Virginia Beach–Norfolk,VA,City of Virginia Beach,municipality,454808,not_found,0,VA municipality,Sourcewell; BuyBoard National; HGACBuy,gov_va_virginia-beach
+Virginia Beach–Norfolk,VA,City of Virginia Beach,municipality,454808,read,3,VA municipality,Sourcewell; BuyBoard National; HGACBuy,gov_va_virginia-beach
 Virginia Beach–Norfolk,VA,City of Williamsburg,municipality,16030,not_looked,0,VA municipality,Sourcewell; HGACBuy,gov_va_williamsburg
 Virginia Beach–Norfolk,VA,Eastern Virginia Medical School,school_district,1216,not_looked,0,VA school_district,,gov_va_eastern-virginia-medical-school
 Virginia Beach–Norfolk,VA,Gloucester County,county,40154,not_looked,0,VA county,Sourcewell; BuyBoard National; HGACBuy; Choice Partners,gov_va_gloucester

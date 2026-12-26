@@ -1021,6 +1021,19 @@
    ],
    "local_rules": [
     {
+     "id": "policy:bzc-coop",
+     "topic": "contract",
+     "text": "The county can buy through co-ops it belongs to, or join another government by an interlocal agreement.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Brazoria County belongs to several different Purchasing Cooperatives. These may be used to purchase goods and services for the County",
+     "cite": null,
+     "url": "https://www.bctra-tx.com/page/open/878/0/BCTRA%20Purchasing%20Policy%2011-13-2025",
+     "read": "checked"
+    },
+    {
      "id": "policy:bzc-quotes",
      "topic": "amount",
      "text": "From $25,000 to $50,000, the county asks for at least three written quotes when practical.",
@@ -1258,8 +1271,7 @@
     "Read from the copy the Brazoria County Toll Road Authority adopted on November 13, 2025. The county's own site couldn't be reached."
    ],
    "missing": [
-    "What a purchase under $25,000 needs.",
-    "The exact words on co-ops, in section XII.",
+    "What a purchase under $25,000 needs. The manual gives only how long it takes, and says purchasing gets competing quotes when appropriate.",
     "Another page to save by hand. site rules could not be read, so the tool would not open it",
     "Another page to save by hand. Save by hand. The site could not be reached here",
     "Another page to save by hand. Save by hand. The site could not be reached here",
@@ -1347,7 +1359,7 @@
      "quote": "No formal quotations are required.",
      "cite": null,
      "url": "https://www.galvestoncountytx.gov/home/showpublisheddocument/28733/638925102302300000",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:glv-two",
@@ -1360,7 +1372,7 @@
      "quote": "A minimum of two written quotations must be obtained.",
      "cite": null,
      "url": "https://www.galvestoncountytx.gov/home/showpublisheddocument/28733/638925102302300000",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:glv-three",
@@ -1373,7 +1385,7 @@
      "quote": "A minimum of three written quotations must be obtained.",
      "cite": null,
      "url": "https://www.galvestoncountytx.gov/home/showpublisheddocument/28733/638925102302300000",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:glv-formal",
@@ -1386,7 +1398,7 @@
      "quote": "Formal sealed competitive procurement",
      "cite": null,
      "url": "https://www.galvestoncountytx.gov/home/showpublisheddocument/28733/638925102302300000",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:glv-court",
@@ -1399,7 +1411,7 @@
      "quote": "Final acceptance or rejection of the Purchasing Agent's recommendation rests solely with the Commissioners Court.",
      "cite": null,
      "url": "https://www.galvestoncountytx.gov/home/showpublisheddocument/28733/638925102302300000",
-     "read": "once"
+     "read": "checked"
     }
    ],
    "disagreements": [],
@@ -1493,7 +1505,7 @@
      "url": "https://www.galvestoncountytx.gov/home/showpublisheddocument/28733/638925102302300000",
      "dated": null,
      "saved_as": "research/documents/houston/galveston-county-galveston-county-purchasing-policy.pdf",
-     "read": "once"
+     "read": "checked"
     }
    ],
    "waiting": {
@@ -2018,7 +2030,7 @@
      "quote": "Compare pricing and quality to obtain the best value for the City",
      "cite": null,
      "url": "https://pearlandtx.gov/home/showpublisheddocument/33773/638251818501400000",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:prl-coop",
@@ -2031,7 +2043,7 @@
      "quote": "A purchaser may use a vendor's co-op membership as purchasing compliance in lieu of obtaining quotes as long as:",
      "cite": null,
      "url": "https://pearlandtx.gov/home/showpublisheddocument/33773/638251818501400000",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:prl-quotes",
@@ -2044,7 +2056,7 @@
      "quote": "At least (3) three written quotes for like items or services",
      "cite": null,
      "url": "https://pearlandtx.gov/home/showpublisheddocument/33773/638251818501400000",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:prl-formal",
@@ -2057,7 +2069,7 @@
      "quote": "Purchases and contracts estimated at or greater than $50,000 require advertising.",
      "cite": null,
      "url": "https://pearlandtx.gov/home/showpublisheddocument/33773/638251818501400000",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:prl-council",
@@ -2070,7 +2082,7 @@
      "quote": "Only City Council has the authority to award bids, proposals, and contracts that exceed $50,000",
      "cite": null,
      "url": "https://pearlandtx.gov/home/showpublisheddocument/33773/638251818501400000",
-     "read": "once"
+     "read": "checked"
     }
    ],
    "disagreements": [],
@@ -2142,7 +2154,7 @@
      "url": "https://pearlandtx.gov/home/showpublisheddocument/33773/638251818501400000",
      "dated": "2023",
      "saved_as": "research/documents/houston/city-of-pearland-city-of-pearland-procurement-policy.pdf",
-     "read": "once"
+     "read": "checked"
     }
    ],
    "waiting": {
@@ -3570,7 +3582,7 @@
      "set_by": [
       "local"
      ],
-     "approver": "City manager"
+     "approver": "City council"
     },
     {
      "amount": "Over $100,000",
@@ -3580,7 +3592,7 @@
       "state",
       "local"
      ],
-     "approver": "City manager"
+     "approver": "City council"
     }
    ],
    "local_rules": [
@@ -3645,6 +3657,19 @@
      "quotes": null,
      "approver": null,
      "quote": "Contracts shall be awarded by competitive sealed bidding for any solicitation that is projected to exceed $50,000",
+     "cite": null,
+     "url": "https://missouricitytx.gov/DocumentCenter/View/6808/Purchasing-Policy-30117?bidId=",
+     "read": "checked"
+    },
+    {
+     "id": "policy:mcy-council",
+     "topic": "approve",
+     "text": "The city council approves any request over $50,000.",
+     "from": 50000,
+     "above": true,
+     "quotes": null,
+     "approver": "City council",
+     "quote": "any request over $50,000 must be presented to City Council for approval prior to transacting a purchase.",
      "cite": null,
      "url": "https://missouricitytx.gov/DocumentCenter/View/6808/Purchasing-Policy-30117?bidId=",
      "read": "checked"
@@ -3761,7 +3786,6 @@
    "notes": [],
    "missing": [
     "A newer policy than this one, from 2017.",
-    "The exact words on when the city council approves. The research puts it at $50,000.",
     "Another page to save by hand. Save by hand. Found by search, not read. The site limits automated reading in places",
     "Another page to save by hand. Save by hand. Found by search, not read. The site limits automated reading in places",
     "Another page to save by hand. Save by hand. Found by search, not read. The site limits automated reading in places"
@@ -3825,7 +3849,7 @@
      "quote": "Awarded via a cooperative contract in which CISD is a member",
      "cite": null,
      "url": "https://www.conroeisd.net/page/purchasing/",
-     "read": "once"
+     "read": "checked"
     }
    ],
    "disagreements": [],
@@ -3908,7 +3932,7 @@
      "url": "https://www.conroeisd.net/page/purchasing/",
      "dated": null,
      "saved_as": "research/documents/houston/conroe-independent-school-district-purchasing-web-page.html",
-     "read": "once"
+     "read": "checked"
     },
     {
      "label": "Board policy on purchasing",
@@ -3993,7 +4017,8 @@
      "from": 100000,
      "needs": "A formal bid",
      "set_by": [
-      "state"
+      "state",
+      "local"
      ],
      "approver": null
     },
@@ -4002,7 +4027,8 @@
      "from": 250000,
      "needs": "A formal bid",
      "set_by": [
-      "state"
+      "state",
+      "local"
      ],
      "approver": "Board of trustees"
     }
@@ -4019,7 +4045,20 @@
      "quote": "The System may participate in cooperative purchasing programs with a local cooperative organization.",
      "cite": null,
      "url": "https://www.lonestar.edu/purchasing-acquisitions.htm",
-     "read": "once"
+     "read": "checked"
+    },
+    {
+     "id": "policy:lsc-formal",
+     "topic": "amount",
+     "text": "At $100,000 or more in 12 months, the college uses one of the state's competitive methods.",
+     "from": 100000,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Goods and services purchases valued at $100,000 or more in the aggregate for each 12-month period shall be made by the following methods",
+     "cite": null,
+     "url": "https://www.lonestar.edu/purchasing-acquisitions.htm",
+     "read": "checked"
     },
     {
      "id": "policy:lsc-board",
@@ -4032,7 +4071,7 @@
      "quote": "The Board must approve purchases or contracts of $250,000 or more over the contract term, including renewal options.",
      "cite": null,
      "url": "https://www.lonestar.edu/purchasing-acquisitions.htm",
-     "read": "once"
+     "read": "checked"
     }
    ],
    "disagreements": [],
@@ -4115,7 +4154,7 @@
      "url": "https://www.lonestar.edu/purchasing-acquisitions.htm",
      "dated": "November 1, 2018",
      "saved_as": "research/documents/houston/lone-star-college-system-board-policy-manual-section-iii-d-purchasing.html",
-     "read": "once"
+     "read": "checked"
     },
     {
      "label": "Another page to save by hand",
@@ -4145,7 +4184,6 @@
    },
    "notes": [],
    "missing": [
-    "The exact words on formal bids. The research puts the line at $100,000.",
     "Quotes for smaller purchases, which are in the chancellor's procedures.",
     "Another page to save by hand. Save by hand. Found by search, not read. The site limits automated reading in places",
     "Another page to save by hand. Save by hand. Found by search, not read. The site limits automated reading in places",
@@ -6658,7 +6696,7 @@
      "quote": "Houston-Galveston Area Council (H-GAC) Cooperative Purchasing Program",
      "cite": null,
      "url": "https://www.harrishealth.org/about-us-hh/board/Documents/2026/Board%20Documents/Packets/12.14.26_non-confidential_board_packet_v2.pdf",
-     "read": "once"
+     "read": "checked"
     }
    ],
    "disagreements": [],
@@ -6786,7 +6824,7 @@
      "url": "https://www.harrishealth.org/about-us-hh/board/Documents/2026/Board%20Documents/Packets/12.14.26_non-confidential_board_packet_v2.pdf",
      "dated": "December 14, 2026",
      "saved_as": "research/documents/houston/harris-county-hospital-district-harris-health-board-of-trustees-meeting-packet-purchasing-items.pdf",
-     "read": "once"
+     "read": "checked"
     },
     {
      "label": "Policy 3.46 Contract Initiation Review",
@@ -7408,7 +7446,7 @@
      "quote": "the system we use to place our small purchases",
      "cite": null,
      "url": "https://www.ridemetro.org/about/business-to-business/procurement-opportunities",
-     "read": "once"
+     "read": "checked"
     }
    ],
    "disagreements": [],
@@ -7469,7 +7507,7 @@
      "url": "https://www.ridemetro.org/about/business-to-business/procurement-opportunities",
      "dated": null,
      "saved_as": "research/documents/houston/metropolitan-transit-authority-of-harris-county-me-procurement-opportunities-web-page.html",
-     "read": "once"
+     "read": "checked"
     },
     {
      "label": "Second source: links",
@@ -8100,7 +8138,7 @@
      "quote": "a member in good standing of multiple local governmental purchasing cooperatives",
      "cite": null,
      "url": "https://www.thewoodlandstownship-tx.gov/Departments/Finance/Purchasing-Procurement/Cooperative-Purchasing",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:twt-board",
@@ -8113,7 +8151,7 @@
      "quote": "by policy must approve any expenditure over $75,000 in annual operating funds or $100,000 in Capital",
      "cite": null,
      "url": "https://www.thewoodlandstownship-tx.gov/Departments/Finance/Purchasing-Procurement",
-     "read": "once"
+     "read": "checked"
     }
    ],
    "disagreements": [],
@@ -8253,14 +8291,14 @@
      "url": "https://www.thewoodlandstownship-tx.gov/Departments/Finance/Purchasing-Procurement/Cooperative-Purchasing",
      "dated": null,
      "saved_as": "research/documents/houston/the-woodlands-township-cooperative-purchasing.html",
-     "read": "once"
+     "read": "checked"
     },
     {
      "label": "The Woodlands Township Purchasing and Procurement page",
      "url": "https://www.thewoodlandstownship-tx.gov/Departments/Finance/Purchasing-Procurement",
      "dated": null,
      "saved_as": "research/documents/houston/the-woodlands-township-purchasing-and-procurement-web-page.html",
-     "read": "once"
+     "read": "checked"
     },
     {
      "label": "Another page to save by hand",

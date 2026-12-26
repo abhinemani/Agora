@@ -13,41 +13,122 @@
     "people": 2340211
    },
    "local": {
-    "status": "not_found",
-    "read_on": null,
-    "looked_on": "2026-12-25",
-    "found": "The county's own purchasing limits didn't turn up. Its procedure for federal money is here, and names no dollar limit."
+    "status": "read",
+    "read_on": "2026-12-26",
+    "looked_on": null,
+    "found": null
    },
    "limits": [
     {
      "amount": "Under $10,000",
      "from": 0,
-     "needs": "No state bid",
+     "needs": "No quotes needed",
      "set_by": [
-      "state"
+      "local"
      ],
      "approver": null
     },
     {
      "amount": "From $10,000, up to $50,000",
      "from": 10000,
-     "needs": "3 quotes",
+     "needs": "Three quotes",
      "set_by": [
-      "state"
+      "state",
+      "local"
      ],
-     "approver": null
+     "approver": "County executive"
     },
     {
      "amount": "Over $50,000",
      "from": 50000,
      "needs": "A formal bid",
      "set_by": [
-      "state"
+      "state",
+      "local"
      ],
-     "approver": null
+     "approver": "County executive"
     }
    ],
-   "local_rules": [],
+   "local_rules": [
+    {
+     "id": "policy:kng-small",
+     "topic": "amount",
+     "text": "Under $10,000, a county office can buy directly. The amount counts everything alike bought from one supplier in a calendar year.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "\"Direct Buy\" means a total purchase of less than $10,000 per cost center/org of like goods and/or services with the same supplier within a calendar year.",
+     "cite": null,
+     "url": "https://kingcounty.gov/-/media/king-county/depts/executive-services/policies/documents/con-7-24-1-ep.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:kng-coop",
+     "topic": "contract",
+     "text": "The county can use other governments' contracts and co-ops. Its procurement office approves each request.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "P&P will approve or reject all requests to piggyback upon contracts awarded by other government entities as part of or through any cooperative purchasing agreements",
+     "cite": null,
+     "url": "https://kingcounty.gov/-/media/king-county/depts/executive-services/policies/documents/con-7-24-1-ep.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:kng-federal",
+     "topic": "amount",
+     "text": "The county's exemptions from competition don't cover federal money, except where the federal rules allow it.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "These exemptions do not apply to federally funded procurements, unless one of the noncompetitive procurement circumstances apply per 2 CFR 200.320(c).",
+     "cite": null,
+     "url": "https://kingcounty.gov/-/media/king-county/depts/executive-services/policies/documents/con-7-24-1-ep.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:kng-three",
+     "topic": "amount",
+     "text": "From $10,000 to $50,000, the county asks at least three suppliers for quotes or proposals.",
+     "from": 10000,
+     "above": false,
+     "quotes": 3,
+     "approver": null,
+     "quote": "“Informal Solicitation” means a procurement method of directly soliciting competitive quotes or proposals from at least three suppliers from a list maintained by P&P",
+     "cite": null,
+     "url": "https://kingcounty.gov/-/media/king-county/depts/executive-services/policies/documents/con-7-24-1-ep.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:kng-executive",
+     "topic": "approve",
+     "text": "The county executive awards contracts from $10,000 to $50,000 without advertising.",
+     "from": 10000,
+     "above": false,
+     "quotes": null,
+     "approver": "County executive",
+     "quote": "services, except professional services and public works, valued between ten thousand […] dollars and fifty thousand dollars",
+     "cite": null,
+     "url": "https://aqua.kingcounty.gov/Council/Clerk/OldOrdsMotions/Ordinance 18594.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:kng-formal",
+     "topic": "amount",
+     "text": "Over $50,000, the county runs a formal solicitation.",
+     "from": 50000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "Purchases greater than $50,000 a. The Formal Solicitation procedure is required.",
+     "cite": null,
+     "url": "https://kingcounty.gov/-/media/king-county/depts/executive-services/policies/documents/con-7-24-1-ep.pdf",
+     "read": "checked"
+    }
+   ],
    "disagreements": [],
    "coops": [
     {
@@ -91,23 +172,26 @@
    },
    "documents": [
     {
-     "label": "Its purchasing page",
-     "url": "https://kingcounty.gov/about/policies/aep/contractingaep/CON782EP.aspx",
-     "dated": null,
-     "saved_as": "research/documents/seattle/king-county-procurement-procedures-using-federal-funds-con-7-8-2-ep.html",
-     "read": "not_opened"
+     "label": "King County Procurement of Goods and Services, policy CON 7-24-1-EP",
+     "url": "https://kingcounty.gov/-/media/king-county/depts/executive-services/policies/documents/con-7-24-1-ep.pdf",
+     "dated": "May 6, 2026",
+     "saved_as": "seed/rules/source/wa-king-county-procurement-of-goods-and-services-con-7-24-1-ep-2026.pdf",
+     "read": "checked"
+    },
+    {
+     "label": "King County Ordinance 18594, on Code section 2.93.050",
+     "url": "https://aqua.kingcounty.gov/Council/Clerk/OldOrdsMotions/Ordinance 18594.pdf",
+     "dated": "October 30, 2017",
+     "saved_as": "research/documents/seattle/king-county-ordinance-18594.pdf",
+     "read": "checked"
     }
    ],
    "waiting": null,
-   "notes": [],
+   "notes": [
+    "The amounts leave out tax and count shipping and later changes."
+   ],
    "missing": [
-    "King County's purchasing page. The county's own purchasing limits didn't turn up. Its procedure for federal money is here, and names no dollar limit.",
-    "Purchasing policy or manual",
-    "Court or board orders on purchasing",
-    "Who can sign and approve, by amount",
-    "The vote or agreement to use each co-op",
-    "Rules for spending federal grants",
-    "Purchasing card policy"
+    "Who approves a contract over $50,000."
    ],
    "law": {
     "as": "WA county",
@@ -678,10 +762,10 @@
      "above": false,
      "quotes": null,
      "approver": null,
-     "quote": "Another government may buy for Sound Transit under that government's own law, in place of these rules.",
+     "quote": "Work, goods, or services acquired for Sound Transit by a government in the manner prescribed by the provisions of applicable law, charter, or regulation of such government is authorized in lieu of the conditions of this section 2.11.",
      "cite": null,
      "url": "https://soundtransit.org/st_sharepoint/download/sites/PRDA/FinalRecords/2023/Resolution%20R2023-30.pdf",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:snd-formal",
@@ -704,10 +788,10 @@
      "above": true,
      "quotes": null,
      "approver": "Board committee",
-     "quote": "Committees up to $50 million.",
+     "quote": "The standing Board committees with delegated responsibility for transaction approvals are authorized to award, execute, and modify contracts within their areas of delegated responsibility when the contract value does not exceed $50,000,000, excluding taxes.",
      "cite": null,
      "url": "https://soundtransit.org/st_sharepoint/download/sites/PRDA/FinalRecords/2023/Resolution%20R2023-30.pdf",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:snd-board",

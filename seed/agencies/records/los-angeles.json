@@ -549,7 +549,7 @@
      "quote": "Board of Supervisor approval is required when the annual aggregate cost exceeds $200,000.",
      "cite": null,
      "url": "https://pw.oc.gov/sites/ocpw/files/import/data/files/117159.pdf",
-     "read": "once"
+     "read": "checked"
     }
    ],
    "disagreements": [],
@@ -606,7 +606,7 @@
      "url": "https://pw.oc.gov/sites/ocpw/files/import/data/files/117159.pdf",
      "dated": "2020",
      "saved_as": "research/documents/los-angeles/county-of-orange-design-and-construction-procurement-policy-manual.pdf",
-     "read": "once"
+     "read": "checked"
     },
     {
      "label": "2021 Contract Policy Manual",
@@ -734,7 +734,7 @@
      "quote": "No bidding required.",
      "cite": null,
      "url": "https://www.longbeach.gov/globalassets/edo/talent--workforce/policies/procurement-of-equipment/AttachmentA",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:lbc-quotes",
@@ -765,15 +765,15 @@
     {
      "id": "policy:lbc-council",
      "topic": "approve",
-     "text": "The city council approves purchases over $200,000.",
+     "text": "The city council approves purchases over $200,000. From $100,000, it also approves one that drew fewer than three bids, or a protest.",
      "from": 200000,
      "above": true,
      "quotes": null,
      "approver": "City council",
-     "quote": "City Council approval is required.",
+     "quote": "If a protest is received, product/service cannot be procured through ITB/RFP, or less than 3 bids/proposals are received, City Council approval is required.",
      "cite": null,
      "url": "https://www.longbeach.gov/globalassets/edo/talent--workforce/policies/procurement-of-equipment/AttachmentA",
-     "read": "once"
+     "read": "checked"
     }
    ],
    "disagreements": [],
@@ -845,7 +845,7 @@
      "url": "https://www.longbeach.gov/globalassets/edo/talent--workforce/policies/procurement-of-equipment/AttachmentA",
      "dated": "August 25, 2015",
      "saved_as": "research/documents/los-angeles/city-of-long-beach-purchasing-division-guidelines-revised-august-25-2015.pdf",
-     "read": "once"
+     "read": "checked"
     },
     {
      "label": "City of Long Beach announcement on local preference",
@@ -1659,7 +1659,7 @@
      "quote": "may be made after obtaining three written quotations",
      "cite": null,
      "url": "https://ggcity.org/sites/default/files/doing-business-with-the-city-rev-11-march-2024.pdf",
-     "read": "once"
+     "read": "checked"
     }
    ],
    "disagreements": [],
@@ -1698,7 +1698,7 @@
      "url": "https://ggcity.org/sites/default/files/doing-business-with-the-city-rev-11-march-2024.pdf",
      "dated": "March 4, 2024",
      "saved_as": "research/documents/los-angeles/city-of-garden-grove-doing-business-with-the-city.pdf",
-     "read": "once"
+     "read": "checked"
     },
     {
      "label": "City code and charter on purchasing",
@@ -2308,7 +2308,7 @@
      "quote": "the inflation adjusted bid threshold will increase by $4,300, from $114,800 to $119,100.",
      "cite": null,
      "url": "https://www.lacoe.edu/content/dam/lacoeedu/bulletin/7088.pdf",
-     "read": "once"
+     "read": "checked"
     }
    ],
    "disagreements": [],
@@ -2387,7 +2387,7 @@
      "url": "https://www.lacoe.edu/content/dam/lacoeedu/bulletin/7088.pdf",
      "dated": "2026",
      "saved_as": "seed/rules/source/ca-los-angeles-county-education-school-bid-threshold-bulletin-7088.pdf",
-     "read": "once"
+     "read": "checked"
     },
     {
      "label": "Another page to save by hand",
@@ -2964,7 +2964,7 @@
      "quote": "The duties of purchasing for board approval shall be centralized under a director of purchasing.",
      "cite": null,
      "url": "https://do.auhsd.us/41006_Purchasing_Procedures.pdf",
-     "read": "once"
+     "read": "checked"
     }
    ],
    "disagreements": [],
@@ -2992,7 +2992,7 @@
      "url": "https://do.auhsd.us/41006_Purchasing_Procedures.pdf",
      "dated": "February 1993",
      "saved_as": "research/documents/los-angeles/anaheim-union-high-school-district-purchasing-procedures.pdf",
-     "read": "once"
+     "read": "checked"
     }
    ],
    "waiting": {
@@ -3571,7 +3571,7 @@
      "quote": "procedures that the Purchasing Agent deems appropriate",
      "cite": null,
      "url": "https://lacsd.org/home/showpublisheddocument/12916/638567209046500000",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:lsd-coop",
@@ -3584,7 +3584,7 @@
      "quote": "available through an existing governmental purchasing cooperative",
      "cite": null,
      "url": "https://lacsd.org/home/showpublisheddocument/12916/638567209046500000",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:lsd-three",
@@ -3597,7 +3597,7 @@
      "quote": "shall solicit bids or proposals from a minimum of three vendors, if available",
      "cite": null,
      "url": "https://lacsd.org/home/showpublisheddocument/12916/638567209046500000",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:lsd-formal",
@@ -3610,7 +3610,7 @@
      "quote": "solicit bids or proposals by formal invitation",
      "cite": null,
      "url": "https://lacsd.org/home/showpublisheddocument/12916/638567209046500000",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:lsd-board",
@@ -3623,7 +3623,7 @@
      "quote": "Board approval shall be obtained before any purchase order is issued",
      "cite": null,
      "url": "https://lacsd.org/home/showpublisheddocument/12916/638567209046500000",
-     "read": "once"
+     "read": "checked"
     }
    ],
    "disagreements": [],
@@ -3651,7 +3651,7 @@
      "url": "https://lacsd.org/home/showpublisheddocument/12916/638567209046500000",
      "dated": "April 2024",
      "saved_as": "research/documents/los-angeles/los-angeles-county-sanitation-districts-purchasing-policy.pdf",
-     "read": "once"
+     "read": "checked"
     }
    ],
    "waiting": {
@@ -3710,7 +3710,7 @@
      "quote": "Only the Director of Supply Chain Services or an action of the Board of Water and Power Commissioners",
      "cite": null,
      "url": "https://www.ladwp.com/doing-business-ladwp/vendors-and-bidders/overview-procurement-process",
-     "read": "once"
+     "read": "checked"
     }
    ],
    "disagreements": [],
@@ -3738,7 +3738,7 @@
      "url": "https://www.ladwp.com/doing-business-ladwp/vendors-and-bidders/overview-procurement-process",
      "dated": null,
      "saved_as": "research/documents/los-angeles/los-angeles-department-of-water-and-power-overview-of-the-procurement-process.html",
-     "read": "once"
+     "read": "checked"
     }
    ],
    "waiting": {
@@ -4130,7 +4130,7 @@
      "quote": "A Micro-Purchase is an informal method of procuring goods and services with a value of $5,000 or under.",
      "cite": null,
      "url": "https://cammnet.octa.net/files/OCTA CAMM Procurement Policy Manual.pdf",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:octa-coop",
@@ -4143,7 +4143,7 @@
      "quote": "CAMM will make the determination to purchase goods and services from other public agencies",
      "cite": null,
      "url": "https://cammnet.octa.net/files/OCTA CAMM Procurement Policy Manual.pdf",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:octa-quotes",
@@ -4156,7 +4156,7 @@
      "quote": "For those purchases of $5,001 to $100,000, the Request for Quotes (RFQ) process may be used.",
      "cite": null,
      "url": "https://cammnet.octa.net/files/OCTA CAMM Procurement Policy Manual.pdf",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:octa-formal",
@@ -4169,7 +4169,7 @@
      "quote": "For those purchases of $5,001 to $100,000, the Request for Quotes (RFQ) process may be used.",
      "cite": null,
      "url": "https://cammnet.octa.net/files/OCTA CAMM Procurement Policy Manual.pdf",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:octa-board",
@@ -4182,7 +4182,7 @@
      "quote": "All procurements that exceed, or will exceed, $500,000 require approval by the Authority's Board of Directors.",
      "cite": null,
      "url": "https://cammnet.octa.net/files/OCTA CAMM Procurement Policy Manual.pdf",
-     "read": "once"
+     "read": "checked"
     }
    ],
    "disagreements": [],
@@ -4210,7 +4210,7 @@
      "url": "https://cammnet.octa.net/files/OCTA CAMM Procurement Policy Manual.pdf",
      "dated": "May 2026",
      "saved_as": "research/documents/los-angeles/orange-county-transportation-authority-camm-procurement-policy-manual.pdf",
-     "read": "once"
+     "read": "checked"
     },
     {
      "label": "Purchasing card policy",
@@ -4419,6 +4419,19 @@
      "read": "checked"
     },
     {
+     "id": "policy:scg-coop",
+     "topic": "contract",
+     "text": "The association can buy on an agreement another government has already competed.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "SCAG is authorized to procure goods and services by using an Intergovernmental Agreement (Master Service Agreements – MSA’s). The goods and services procured under an MSA were previously competitively procured by another governmental entity.",
+     "cite": null,
+     "url": "https://sp.scag.ca.gov/sites/default/files/2024-09/contracts_manual.pdf",
+     "read": "checked"
+    },
+    {
      "id": "policy:scg-three",
      "topic": "amount",
      "text": "Over $10,000 and under $50,000, the association runs an informal solicitation and tries for three quotes.",
@@ -4499,7 +4512,6 @@
    },
    "notes": [],
    "missing": [
-    "The exact words on using another agency's agreement, in section 7.4.",
     "Another page to save by hand. Save by hand. Found by search, not read. The site's reader rules were not checked"
    ],
    "law": {

@@ -193,7 +193,7 @@
      "quote": "one verbal quote",
      "cite": null,
      "url": "https://osceola.org/files/assets/county/v/1/doing-business/bids-amp-solicitations/documents/092623_procurement-authority-thresholds-and-guidelines-signed-09-26-2023.pdf",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:osc-quotes",
@@ -206,7 +206,7 @@
      "quote": "with an advertised period of at least 2 weeks.",
      "cite": null,
      "url": "https://osceola.org/files/assets/county/v/1/doing-business/bids-amp-solicitations/documents/092623_procurement-authority-thresholds-and-guidelines-signed-09-26-2023.pdf",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:osc-manager",
@@ -219,7 +219,7 @@
      "quote": "The County Manager has authority for all thresholds less than $150,000.",
      "cite": null,
      "url": "https://osceola.org/files/assets/county/v/1/doing-business/bids-amp-solicitations/documents/092623_procurement-authority-thresholds-and-guidelines-signed-09-26-2023.pdf",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:osc-formal",
@@ -232,7 +232,7 @@
      "quote": "submittal of sealed bids/proposals",
      "cite": null,
      "url": "https://osceola.org/files/assets/county/v/1/doing-business/bids-amp-solicitations/documents/092623_procurement-authority-thresholds-and-guidelines-signed-09-26-2023.pdf",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:osc-board",
@@ -245,7 +245,7 @@
      "quote": "Must be approved by BOCC.",
      "cite": null,
      "url": "https://osceola.org/files/assets/county/v/1/doing-business/bids-amp-solicitations/documents/092623_procurement-authority-thresholds-and-guidelines-signed-09-26-2023.pdf",
-     "read": "once"
+     "read": "checked"
     }
    ],
    "disagreements": [],
@@ -284,7 +284,7 @@
      "url": "https://osceola.org/files/assets/county/v/1/doing-business/bids-amp-solicitations/documents/092623_procurement-authority-thresholds-and-guidelines-signed-09-26-2023.pdf",
      "dated": "September 26, 2023",
      "saved_as": "research/documents/orlando/osceola-county-procurement-authority-thresholds-and-guidelines.pdf",
-     "read": "once"
+     "read": "checked"
     }
    ],
    "waiting": null,
@@ -611,15 +611,15 @@
     {
      "id": "policy:lnx-small",
      "topic": "amount",
-     "text": "At $3,000 or less, LYNX needs no quotes, but the price must be fair.",
+     "text": "At $3,000 or less, LYNX needs no formal competition. The price must be fair, and purchases are spread among vendors.",
      "from": null,
      "above": false,
      "quotes": null,
      "approver": null,
-     "quote": "Purchases of $3,000 or less need no quotes, but the price must be fair and buys should be spread across vendors.",
+     "quote": "$3,000.00 or less Does not require formal competitive process but does require that purchases generally be distributed among vendors and that the price be fair and reasonable in the opinion of the Authority.",
      "cite": null,
      "url": "https://www.golynx.com/core/fileparse.php/150273/urlt/AdminRule4_ProcurementContractAministration.pdf",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:lnx-ceo",
@@ -650,7 +650,7 @@
     {
      "id": "policy:lnx-two",
      "topic": "amount",
-     "text": "Over $3,000 and up to $50,000, LYNX gets two or more written quotes.",
+     "text": "Over $3,000 and up to $50,000, LYNX generally gets two or more quotes, by phone or email.",
      "from": 3000,
      "above": true,
      "quotes": 2,
@@ -658,7 +658,7 @@
      "quote": "Generally a Request for Quotation which would require two or more quotes",
      "cite": null,
      "url": "https://www.golynx.com/core/fileparse.php/150273/urlt/AdminRule4_ProcurementContractAministration.pdf",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:lnx-formal",
@@ -681,10 +681,10 @@
      "above": true,
      "quotes": null,
      "approver": "Governing Board",
-     "quote": "The CEO approves contracts of $150,000 or less. The Governing Board approves contracts above that.",
+     "quote": "every Contract is a Major Contract requiring approval by the Governing Board, unless otherwise provided in these Administrative Rules.",
      "cite": null,
      "url": "https://www.golynx.com/core/fileparse.php/150273/urlt/AdminRule4_ProcurementContractAministration.pdf",
-     "read": "once"
+     "read": "checked"
     }
    ],
    "disagreements": [],
@@ -712,7 +712,7 @@
      "url": "https://www.golynx.com/core/fileparse.php/150273/urlt/AdminRule4_ProcurementContractAministration.pdf",
      "dated": "May 22, 2014",
      "saved_as": "research/documents/orlando/lynx-central-florida-regional-transportation-autho-administrative-rule-4-procurement-and-contract-administration.pdf",
-     "read": "once"
+     "read": "checked"
     }
    ],
    "waiting": null,

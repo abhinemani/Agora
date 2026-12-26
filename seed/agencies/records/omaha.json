@@ -279,7 +279,7 @@
      "quote": "Purchases under $15,000 can be made in the open market.",
      "cite": null,
      "url": "https://www.sarpy.gov/270/Purchasing",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:sar-coop",
@@ -292,7 +292,7 @@
      "quote": "the price has been set by a cooperative agreement",
      "cite": null,
      "url": "https://www.sarpy.gov/270/Purchasing",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:sar-three",
@@ -305,7 +305,7 @@
      "quote": "Purchases between $15,000 - $70,000 require the requesting department to seek 3 informal quotes.",
      "cite": null,
      "url": "https://www.sarpy.gov/270/Purchasing",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:sar-formal",
@@ -318,7 +318,7 @@
      "quote": "Cumulative County purchases over $70,000 require sealed bids.",
      "cite": null,
      "url": "https://www.sarpy.gov/270/Purchasing",
-     "read": "once"
+     "read": "checked"
     }
    ],
    "disagreements": [],
@@ -368,7 +368,7 @@
      "url": "https://www.sarpy.gov/270/Purchasing",
      "dated": null,
      "saved_as": "research/documents/omaha/sarpy-county-purchasing-page.html",
-     "read": "once"
+     "read": "checked"
     }
    ],
    "waiting": null,

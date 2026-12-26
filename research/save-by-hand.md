@@ -250,7 +250,6 @@ If there is time for only a few, save these, from the top.
 - [ ] [Palm Beach State College: Purchasing 101, requisition and buying guide](https://www.palmbeachstate.edu/purchasing/documents/purchasing-101-requisition-buying-guide.pdf), Miami. The documents folder is barred to readers
 - [ ] [Palm Beach State College: employees.pbsc.edu](https://employees.pbsc.edu/procurement/purchasing/index.php), Miami. Needs a college sign-in
 - [ ] [Metro Nashville Public Schools: Procurement department page](https://www.mnps.org/about/departments/doing-business-with-mnps/procurement), Nashville. The site refused (403)
-- [ ] [Nassau County: Office of Purchasing](https://www.nassaucountyny.gov/744/Purchasing), New York. The site bars automated reading (robots rules)
 - [ ] [City of Omaha: Douglas County Purchasing home](https://www.douglascountypurchasing.org/), Omaha. Site refused the file here; open it in a browser
 - [ ] [Douglas County: Purchasing process page, Douglas County Purchasing Department](https://www.douglascountypurchasing.org/frequently-asked-questions/70-q-what-is-the-purchasing-process-for-the-douglas-county-purchasing-department), Omaha. Site refused the page here; open it in a browser
 - [ ] [Chandler Unified School District: Vendor Guide for Understanding AZ Procurement Practices](https://www.cusd80.com/fs/resource-manager/view/dfde85c7-4467-4912-922b-6338d40ee4cc), Phoenix. The site refused (403)
@@ -610,6 +609,7 @@ If there is time for only a few, save these, from the top.
 - [ ] [Metro Nashville Public Schools: Become a Registered Vendor](https://www.mnps.org/departments/procurement/become-a-registered-vendor), Nashville. The site refused (403)
 - [ ] [Metro Nashville Public Schools: Current Contracts](https://www.mnps.org/departments/procurement/current-contracts), Nashville. The site refused (403)
 - [ ] [Williamson County: Purchasing section 5 (2017)](https://public.destinyhosted.com/wilcodocs/2017/COM/20170711_1324/17566%5FSection%205%2Epdf), Nashville. Site's robots file disallows automated reading
+- [ ] [Nassau County: Office of Purchasing](https://www.nassaucountyny.gov/744/Purchasing), New York. The site bars automated reading (robots rules)
 - [ ] [Nassau County: Procurement Compliance](https://www.nassaucountyny.gov/4276/Procurement-Compliance), New York. The site bars automated reading (robots rules)
 - [ ] [Nassau County: Purchasing page](https://nassaucountyny.gov/1884/Purchasing), New York. The site bars automated reading (robots rules)
 - [ ] [NYS Procurement Council: Discretionary Purchasing Guidelines, 2024, revised August 2025](https://ogs.ny.gov/system/files/documents/2025/08/2024-nys-discretionary-purchasing-guidelines-revised-august-2025-for-posting.pdf), New York. The site refused (403)

@@ -137,7 +137,7 @@ export const RULE_LIMIT_CASES: Case[] = [
       is<S>("Houston: none to $3,000, three quotes to $100,000, then a bid, with the council from $50,000", (v) => /^Up to \$3,000: No quotes needed/.test(v.houston!) && /Over \$50,000, up to \$100,000: Three quotes \(local, City council\)/.test(v.houston!) && /Over \$100,000: A formal bid/.test(v.houston!)),
       is<S>("no bid line claimed for the City of Los Angeles, whose code nobody has read", (v) => !/formal bid/.test(v.angeles!) && /unread/.test(v.angeles!)),
       is<S>("Pasadena in California has its own figures, and Pasadena in Texas has only the state's", (v) => /From \$75,000, up to \$250,000: A formal bid/.test(v.pasadena!) && /\(state,/.test(v.namesake!) && !/local/.test(v.namesake!)),
-      is<S>("Chicago's bid line is $250,000, and Miami's is $25,000", (v) => /Over \$250,000: A formal bid \(local/.test(v.chicago!) && /Over \$25,000: A formal bid \(local/.test(v.miami!)),
+      is<S>("Chicago's bid line is $250,000, and Miami's is $25,000", (v) => /Over \$250,000: A formal bid \(local/.test(v.chicago!) && /Over \$25,000, up to \$50,000: A formal bid \(local, City manager\)/.test(v.miami!) && /Over \$50,000[^;]*: A formal bid \(local, City commission\)/.test(v.miami!)),
       is<S>("DeKalb County, Georgia: three quotes, then five, then a bid, and nothing lent to the one in Illinois", (v) => /under \$25,000: Three quotes/.test(v.dekalb!) && /up to \$50,000: Five quotes/.test(v.dekalb!) && v.illinois === "undefined"),
       is<S>("Frisco ISD's handbook, with its board from $100,000", (v) => /\$100,000 or more: A formal bid \(state\+local, Board of trustees\)/.test(v.frisco!)),
       is<S>("a group of districts isn't taken for a county", (v) => v.plural === "special_district"),
@@ -302,7 +302,7 @@ export const RULE_LIMIT_CASES: Case[] = [
       return {
         kaufman: at("TX", "Kaufman County")!.rules.filter((r) => r.kind === "quotes" || r.kind === "formal").map((r) => `${r.from}:${r.quotes ?? r.kind}`).join(" "),
         dart: ["tx.dallas-area-rapid-transit"].map((k) => ladder(k).rungs.map((r) => `${rungAmount(r)}: ${r.need}`).join("; ")).join(),
-        chatgpt: [["TX", "Kaufman County"], ["TX", "City of Irving"], ["TX", "Dallas Area Rapid Transit"], ["AZ", "Town of Gilbert"], ["AZ", "City of Peoria"], ["AZ", "City of Avondale"]].filter(([st, n]) => !/read once, by ChatGPT/i.test(notes(st, n)) || at(st, n)!.rules.some((r) => r.source.how !== "once")).join("; "),
+        chatgpt: [["TX", "Kaufman County"], ["TX", "City of Irving"], ["TX", "Dallas Area Rapid Transit"], ["AZ", "City of Peoria"], ["AZ", "City of Avondale"]].filter(([st, n]) => !/read once, by ChatGPT/i.test(notes(st, n)) || at(st, n)!.rules.some((r) => r.source.how !== "once")).join("; "),
         gilbert: notes("AZ", "Town of Gilbert"),
         centennial: notes("CO", "City of Centennial"),
         repeated: ids.filter((x, i) => ids.indexOf(x) !== i).join(),
@@ -322,6 +322,29 @@ export const RULE_LIMIT_CASES: Case[] = [
       is<S>("Waco is read; El Paso County isn't, keeps Texas law, and says what was tried", (v) => v.texas === "true,false" && /returned an error/.test(v.elPaso!)),
       is<S>("Indianapolis asks for quotes to $150,000 and bids above", (v) => /^(\d+:quotes ){2,}150000:formal$/.test(v.indianapolis!)),
       is<S>("no two governments share a rule id, and a metro area can cross a state line", (v) => v.repeated === "" && v.across === "Kansas City; Portland"),
+    ],
+  },
+  {
+    id: "buy.guard.found-documents",
+    task: "rules_read",
+    title: "Agencies whose limits were found in a saved document answer from it, and a body with a county's name isn't the county",
+    canned: {},
+    run: async () => {
+      const steps = (state: string, name: string) => (heldPolicy({ state, name })?.rules ?? []).filter((r) => r.kind !== "approval" && r.from !== null && r.kind !== "federal").map((r) => `${r.above ? ">" : ""}${r.from}:${r.quotes ?? r.kind}`).join(" ");
+      return {
+        king: steps("WA", "King County"),
+        nassau: steps("NY", "Nassau County"),
+        beach: steps("VA", "City of Virginia Beach"),
+        beachSays: heldPolicy({ state: "VA", name: "City of Virginia Beach" })?.missing.join(" ") ?? "",
+        authority: steps("TX", "Grayson County Regional Mobility Authority"),
+        grayson: String(heldPolicy({ state: "TX", name: "Grayson County" })?.agency ?? "none"),
+      };
+    },
+    expect: [
+      is<S>("King County: direct under $10,000, three quotes to $50,000, formal above", (v) => v.king === "0:discretion 10000:3 >50000:formal"),
+      is<S>("Nassau County: one quote, three, three in writing, sealed bids from $10,000", (v) => v.nassau === "0:1 500:3 3000:3 10000:formal"),
+      is<S>("Virginia Beach's amounts, with a line saying they aren't from a city site", (v) => v.beach === "0:discretion 30000:quotes >100000:formal" && /aren't on a city site/.test(v.beachSays!)),
+      is<S>("the mobility authority has its own rules, and Grayson County none", (v) => v.authority === "0:discretion >50000:formal" && v.grayson === "none"),
     ],
   },
   {

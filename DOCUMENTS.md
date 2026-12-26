@@ -2,7 +2,7 @@
 
 The laws, codes, manuals, policies and contract papers Agora has collected, and the research done on them. Written by `npm run index:documents` from the README beside each set, so change those and run it again.
 
-**813 documents**, 722 of them read for a rule or a contract, and **304 research files**. **1639 more** were saved from the research's links and [nobody has read them yet](#saved-and-not-read-yet).
+**814 documents**, 722 of them read for a rule or a contract, and **304 research files**. **1639 more** were saved from the research's links and [nobody has read them yet](#saved-and-not-read-yet).
 
 What couldn't be stored, with its link and the reason, is under [Not kept here](seed/rules/source/README.md#not-kept-here).
 
@@ -57,7 +57,7 @@ What couldn't be stored, with its link and the reason, is under [Not kept here](
 | [Utah](#utah) | 10 | 8 | 1 |
 | [Vermont](#vermont) | 2 | 2 | 0 |
 | [Virginia](#virginia) | 7 | 6 | 2 |
-| [Washington](#washington) | 17 | 14 | 2 |
+| [Washington](#washington) | 18 | 14 | 2 |
 | [West Virginia](#west-virginia) | 11 | 11 | 0 |
 | [Wisconsin](#wisconsin) | 14 | 13 | 2 |
 | [Wyoming](#wyoming) | 13 | 12 | 1 |
@@ -1706,6 +1706,7 @@ What each file is, who made it and how far to trust it: [research/README.md](res
 
 ### King County
 
+- [Washington, King County: King County, Procurement of Goods and Services, policy CON 7-24-1-EP (May 6, 2026)](seed/rules/source/wa-king-county-procurement-of-goods-and-services-con-7-24-1-ep-2026.pdf) ([official source](https://kingcounty.gov/-/media/king-county/depts/executive-services/policies/documents/con-7-24-1-ep.pdf)). Not yet used by a rule
 - [Washington, Seattle: King County, Procurement Procedures Using Federal Funds (CON 7-8-2 EP). The web page, saved as a PDF](seed/rules/source/wa-king-county-procurement-procedures-using-federal-funds.pdf) ([official source](https://kingcounty.gov/about/policies/aep/contractingaep/CON782EP.aspx))
 
 ## West Virginia

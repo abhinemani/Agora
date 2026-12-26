@@ -13,18 +13,36 @@
     "people": 454808
    },
    "local": {
-    "status": "not_found",
-    "read_on": null,
-    "looked_on": "2026-12-25",
-    "found": "No city document with limits turned up. Slides on a contractor's site, undated, say the city takes quotes under $100,000 and formal bids above it. Ask the city to confirm."
+    "status": "read",
+    "read_on": "2026-12-26",
+    "looked_on": null,
+    "found": null
    },
    "limits": [
     {
-     "amount": "Up to $200,000",
+     "amount": "Under $30,000",
      "from": 0,
-     "needs": "No state bid",
+     "needs": "No quotes needed",
      "set_by": [
-      "state"
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "From $30,000, up to $100,000",
+     "from": 30000,
+     "needs": "Quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $100,000, up to $200,000",
+     "from": 100000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
      ],
      "approver": null
     },
@@ -33,12 +51,53 @@
      "from": 200000,
      "needs": "A formal bid",
      "set_by": [
-      "state"
+      "state",
+      "local"
      ],
      "approver": null
     }
    ],
-   "local_rules": [],
+   "local_rules": [
+    {
+     "id": "policy:vab-small",
+     "topic": "amount",
+     "text": "Under $5,000, the city makes a small purchase for best value.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Small Purchase < $5,000 Best value",
+     "cite": null,
+     "url": "https://visualmedia.jacobs.com/VB-Virtual-Room/content/Presentations/pdf/9-Procurement.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:vab-quotes",
+     "topic": "amount",
+     "text": "From $30,000 to $100,000, the city asks for quotes, and the lowest cost wins. The slides give no number.",
+     "from": 30000,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Request for Quote (RFQ) $30,000–$100,000 Lowest cost",
+     "cite": null,
+     "url": "https://visualmedia.jacobs.com/VB-Virtual-Room/content/Presentations/pdf/9-Procurement.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:vab-formal",
+     "topic": "amount",
+     "text": "Over $100,000, the city takes bids or formal proposals.",
+     "from": 100000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "Invitation to Bid (ITB) > $100,000 Lowest cost",
+     "cite": null,
+     "url": "https://visualmedia.jacobs.com/VB-Virtual-Room/content/Presentations/pdf/9-Procurement.pdf",
+     "read": "checked"
+    }
+   ],
    "disagreements": [],
    "coops": [
     {
@@ -82,23 +141,20 @@
    },
    "documents": [
     {
-     "label": "Its purchasing page",
-     "url": "https://finance.virginiabeach.gov/swam-business/vendor-information-and-opportunities",
+     "label": "How to Do Business with the City of Virginia Beach, slides on a contractor's site",
+     "url": "https://visualmedia.jacobs.com/VB-Virtual-Room/content/Presentations/pdf/9-Procurement.pdf",
      "dated": null,
-     "saved_as": "research/documents/virginia-beach-norfolk/city-of-virginia-beach-vendor-information-and-opportunities.html",
-     "read": "not_opened"
+     "saved_as": "research/documents/virginia-beach-norfolk/city-of-virginia-beach-how-to-do-business-with-the-city-of-virginia-beach-slides-not-on-a-cit.pdf",
+     "read": "checked"
     }
    ],
    "waiting": null,
    "notes": [],
    "missing": [
-    "City of Virginia Beach's purchasing page. No city document with limits turned up. Slides on a contractor's site, undated, say the city takes quotes under $100,000 and formal bids above it. Ask the city to confirm.",
-    "Purchasing policy or manual",
-    "City code and charter on purchasing",
-    "Who can sign and approve, by amount",
-    "The vote or agreement to use each co-op",
-    "Rules for spending federal grants",
-    "Purchasing card policy"
+    "A city document with these amounts. The slides aren't on a city site and have no date, so ask the city to confirm.",
+    "The step from $5,000 to $30,000, except that a small, women-owned or minority-owned business can be bought from on a quote.",
+    "Who approves.",
+    "Whether the city can use co-ops."
    ],
    "law": {
     "as": "VA municipality",

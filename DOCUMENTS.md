@@ -2,7 +2,7 @@
 
 The laws, codes, manuals, policies and contract papers Agora has collected, and the research done on them. Written by `npm run index:documents` from the README beside each set, so change those and run it again.
 
-**603 documents**, 512 of them read for a rule or a contract, and **218 research files**.
+**622 documents**, 531 of them read for a rule or a contract, and **218 research files**.
 
 What couldn't be stored, with its link and the reason, is under [Not kept here](seed/rules/source/README.md#not-kept-here).
 
@@ -11,7 +11,7 @@ What couldn't be stored, with its link and the reason, is under [Not kept here](
 | [Federal](#federal) | 17 | 14 | 0 |
 | [Alabama](#alabama) | 7 | 7 | 0 |
 | [Alaska](#alaska) | 10 | 4 | 0 |
-| [Arizona](#arizona) | 35 | 30 | 9 |
+| [Arizona](#arizona) | 50 | 45 | 9 |
 | [Arkansas](#arkansas) | 19 | 18 | 1 |
 | [California](#california) | 6 | 5 | 2 |
 | [Colorado](#colorado) | 52 | 49 | 8 |
@@ -53,7 +53,7 @@ What couldn't be stored, with its link and the reason, is under [Not kept here](
 | [South Carolina](#south-carolina) | 6 | 5 | 2 |
 | [South Dakota](#south-dakota) | 2 | 2 | 0 |
 | [Tennessee](#tennessee) | 9 | 9 | 1 |
-| [Texas](#texas) | 96 | 86 | 20 |
+| [Texas](#texas) | 100 | 90 | 20 |
 | [Utah](#utah) | 9 | 7 | 1 |
 | [Vermont](#vermont) | 2 | 2 | 0 |
 | [Virginia](#virginia) | 5 | 4 | 1 |
@@ -334,7 +334,22 @@ What each file is, who made it and how far to trust it: [research/README.md](res
 
 ## Arizona
 
+- [Arizona Revised Statutes § 11-254.01, county purchasing](seed/rules/source/az-ars-11-00254-01.htm) ([official source](https://www.azleg.gov/ars/11/00254-01.htm))
+- [Arizona Revised Statutes § 11-951, what a public agency is](seed/rules/source/az-ars-11-00951.htm) ([official source](https://www.azleg.gov/ars/11/00951.htm))
+- [Arizona Revised Statutes § 11-952, agreements between public agencies](seed/rules/source/az-ars-11-00952.htm) ([official source](https://www.azleg.gov/ars/11/00952.htm))
+- [Arizona Revised Statutes § 34-201, bids for public works](seed/rules/source/az-ars-34-00201.htm) ([official source](https://www.azleg.gov/ars/34/00201.htm))
+- [Arizona Revised Statutes § 34-603, construction and design services](seed/rules/source/az-ars-34-00603.htm) ([official source](https://www.azleg.gov/ars/34/00603.htm))
+- [Arizona Revised Statutes § 34-604, several job-order contracts from one procurement](seed/rules/source/az-ars-34-00604.htm) ([official source](https://www.azleg.gov/ars/34/00604.htm))
+- [Arizona Revised Statutes § 34-605, job-order contracting](seed/rules/source/az-ars-34-00605.htm) ([official source](https://www.azleg.gov/ars/34/00605.htm))
+- [Arizona Revised Statutes § 35-394, contracts and forced labor of Uyghurs](seed/rules/source/az-ars-35-00394.htm) ([official source](https://www.azleg.gov/ars/35/00394.htm))
+- [Arizona Revised Statutes § 41-2535, small purchases (web page)](seed/rules/source/az-ars-41-02535.htm) ([official source](https://www.azleg.gov/ars/41/02535.htm))
+- [Arizona Revised Statutes § 41-2631, definitions for shared purchasing](seed/rules/source/az-ars-41-02631.htm) ([official source](https://www.azleg.gov/ars/41/02631.htm))
+- [Arizona Revised Statutes § 41-2632, cooperative purchasing](seed/rules/source/az-ars-41-02632.htm) ([official source](https://www.azleg.gov/ars/41/02632.htm))
+- [Arizona Revised Statutes § 41-2634, what a shared purchase satisfies](seed/rules/source/az-ars-41-02634.htm) ([official source](https://www.azleg.gov/ars/41/02634.htm))
+- [Arizona Revised Statutes § 41-2636, buying from nonprofits and correctional industries](seed/rules/source/az-ars-41-02636.htm) ([official source](https://www.azleg.gov/ars/41/02636.htm))
 - [Arizona Revised Statutes § 41-2535](seed/rules/source/az-ars-41-2535.pdf) ([official source](https://www.azleg.gov/ars/41/02535.htm))
+- [Arizona Revised Statutes § 48-4857, bids by one kind of special district](seed/rules/source/az-ars-48-04857.htm) ([official source](https://www.azleg.gov/ars/48/04857.htm))
+- [Arizona Revised Statutes § 48-5122, regional public transportation authorities](seed/rules/source/az-ars-48-05122.htm) ([official source](https://www.azleg.gov/ars/48/05122.htm))
 - [Arizona: Arizona Auditor General, Uniform System of Financial Records for Arizona School Districts, includes purchasing rules (2026)](seed/rules/source/az-auditor-general-uniform-system-of-financial-records-for-arizona-school-2026.pdf) ([official source](https://www.azauditor.gov/sites/default/files/2026-06/USFR63025_0_0.pdf))
 - [Arizona, Phoenix: Housing Authority of Maricopa County, board minutes (2025)](seed/rules/source/az-maricopa-county-housing-authority-minutes-2025.pdf) ([official source](https://maricopahousing.org/wp-content/uploads/2025/12/2025-Archived-BOC-Minutes.pdf)). Not yet used by a rule
 - [Arizona: Auditor General, school districts' financial records compliance questionnaire (fiscal year 2025)](seed/rules/source/az-usfr-compliance-questionnaire-2025.pdf) ([official source](https://www.azauditor.gov/sites/default/files/2025-09/FY_2025_USFR_Compliance_Questionnaire.pdf)). Not yet used by a rule
@@ -1038,12 +1053,14 @@ What each file is, who made it and how far to trust it: [research/README.md](res
 - [Texas Government Code, chapter 2269. Rests on it: TX-WORKS-01](seed/rules/source/tx-gov-code-2269.pdf) ([official source](https://tcss.legis.texas.gov/resources/GV/htm/GV.2269.htm))
 - [Texas Government Code, chapter 791. Rests on it: TX-INTER-01 to 04](seed/rules/source/tx-gov-code-791.pdf) ([official source](https://tcss.legis.texas.gov/resources/GV/htm/GV.791.htm))
 - [Texas Senate Research Center, analysis of H.B. 2223 (2011). It names Dallas Area Rapid Transit and the Fort Worth Transportation Authority as buying under chapter 452](seed/rules/source/tx-hb-2223-analysis-2011.pdf) ([official source](https://capitol.texas.gov/tlodocs/82R/analysis/pdf/HB02223E.pdf))
+- [Texas Health and Safety Code, chapter 281 (Hospital districts)](seed/rules/source/tx-health-code-281.pdf) ([official source](https://tcss.legis.texas.gov/resources/HS/pdf/HS.281.pdf))
 - [Texas, Dallas-Fort Worth: JPS Health Network, board agenda (May 8, 2025)](seed/rules/source/tx-jps-health-board-agenda-2025-05-08.pdf) ([official source](https://www.jpshealthnet.org/sites/default/files/2025-05/Board-of-Managers-meeting-agenda-May-8-2025.pdf)). Not yet used by a rule
 - [Texas, Dallas-Fort Worth: JPS Health Network, board minutes (April 10, 2025)](seed/rules/source/tx-jps-health-board-minutes-2025-04-10.pdf) ([official source](https://www.jpshealthnet.org/sites/default/files/2026-01/Board-of-Managers-meeting-minutes-April-10-2025.pdf)). Not yet used by a rule
 - [Texas: Legislature, Water Code Ch 49 - Water Districts General Law (no date seen)](seed/rules/source/tx-legislature-water-code-ch-49-water-districts-general-law.pdf) ([official source](https://tcss.legis.texas.gov/resources/WA/pdf/WA.49.pdf))
 - [Texas Local Government Code, chapter 252. Rests on it: TX-CITY-01 to 07](seed/rules/source/tx-local-gov-code-252.pdf) ([official source](https://tcss.legis.texas.gov/resources/LG/htm/LG.252.htm))
 - [Texas Local Government Code, chapter 262. Rests on it: TX-COUNTY-01 to 03](seed/rules/source/tx-local-gov-code-262.pdf) ([official source](https://tcss.legis.texas.gov/resources/LG/htm/LG.262.htm))
 - [Texas Local Government Code, chapter 271. Rests on it: TX-COOP-01 to 04](seed/rules/source/tx-local-gov-code-271.pdf) ([official source](https://tcss.legis.texas.gov/resources/LG/htm/LG.271.htm))
+- [Texas Local Government Code, chapter 391 (Councils of governments)](seed/rules/source/tx-local-gov-code-391.pdf) ([official source](https://tcss.legis.texas.gov/resources/LG/pdf/LG.391.pdf))
 - [Texas, Dallas-Fort Worth: North Texas Tollway Authority, How to Do Business (November 10, 2026)](seed/rules/source/tx-ntta-how-to-do-business-2026.pdf) ([official source](https://www.ntta.org/sites/default/files/2026-12/How%20to%20Do%20Business%20with%20NTTA%2011.10.26.pdf))
 - [Texas, Dallas-Fort Worth: North Texas Tollway Authority, procurement policy](seed/rules/source/tx-ntta-procurement-policy.pdf) ([official source](https://www.ntta.org/sites/default/files/2022-10/Procurement%20Policy.pdf))
 - [Texas, Dallas-Fort Worth: North Texas Tollway Authority, notice to vendors (November 19, 2025)](seed/rules/source/tx-ntta-vendor-notice-2025.pdf) ([official source](https://www.ntta.org/sites/default/files/2025-11/Notice%20to%20Vendors%20re%20DMWSBE%20and%20SB%20Program_11.19.25.pdf)). Not yet used by a rule
@@ -1051,6 +1068,8 @@ What each file is, who made it and how far to trust it: [research/README.md](res
 - [Texas, Dallas-Fort Worth: Parkland Health, Purchasing Practices and Procedures Manual, revision 2 (2023)](seed/rules/source/tx-parkland-purchasing-manual-2023.pdf) ([official source](https://www.parklandhealth.org/Uploads/public/documents/PDFs/Dallas%20County%20Hospital%20District%20Purchasing%20Practices%20Manual%20V2%202023.pdf))
 - [Texas Comptroller, Procurement and Contract Management Guide, version 4.0, for state agencies. A text copy of the official PDF, not the PDF itself. Rests on it: TX-STATE-01 and 02](seed/rules/source/tx-procurement-contract-guide-v4.txt) ([official source](https://comptroller.texas.gov/purchasing/publications/procurement-contract.php))
 - [Texas Senate Research Center, analysis of S.B. 948 (2013). It names the Denton County Transportation Authority as working under chapter 460](seed/rules/source/tx-sb-948-analysis-2013.pdf) ([official source](https://capitol.texas.gov/tlodocs/83R/analysis/pdf/SB00948I.pdf))
+- [Texas Transportation Code, chapter 22 (County and municipal airports)](seed/rules/source/tx-transportation-code-22.pdf) ([official source](https://tcss.legis.texas.gov/resources/TN/pdf/TN.22.pdf))
+- [Texas Transportation Code, chapter 366 (Regional tollway authorities)](seed/rules/source/tx-transportation-code-366.pdf) ([official source](https://tcss.legis.texas.gov/resources/TN/pdf/TN.366.pdf))
 - [Texas Transportation Code, chapter 452 (Regional transportation authorities)](seed/rules/source/tx-transportation-code-452.pdf) ([official source](https://tcss.legis.texas.gov/resources/TN/pdf/TN.452.pdf))
 - [Texas Transportation Code, chapter 460 (Coordinated county transportation authorities)](seed/rules/source/tx-transportation-code-460.pdf) ([official source](https://tcss.legis.texas.gov/resources/TN/pdf/TN.460.pdf))
 - [Texas, Dallas-Fort Worth: Trinity Metro, board packet (September 26, 2022)](seed/rules/source/tx-trinity-metro-board-packet-2022-09-26.pdf) ([official source](https://ridetrinitymetro.org/wp-content/uploads/2022/09/Board-Packet-September-26-2022.pdf)). Not yet used by a rule

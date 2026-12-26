@@ -3,7 +3,7 @@
 // comes from canBuy() (lib/can-buy.ts), and membership from membershipsOf(): this only puts them in order. Server only.
 
 import type { Answer } from "./answers";
-import { contractsOf, HELD_CONTRACTS, type HeldContract } from "./agency-contracts";
+import { canOffer, contractsOf, HELD_CONTRACTS, type HeldContract } from "./agency-contracts";
 import { limitsFor } from "./buy-routes";
 import { canBuy } from "./can-buy";
 import { catalogCoopHits, catalogContract } from "./catalog";
@@ -68,7 +68,7 @@ export async function waysToGet(db: Db, q: { asker: Asker; item: string; words?:
   const live = (end: string | null) => !end || end >= today();
 
   const own = held.contracts
-    .filter((c) => live(c.end) && covers(c.covers, words) >= MATCH)
+    .filter((c) => canOffer(c) && covers(c.covers, words) >= MATCH)
     .slice(0, 4)
     .map((contract) => ({ contract, check: contract.status === "proposed" ? "It was on an agenda, and nobody has checked the vote. Ask purchasing whether it passed." : contract.end ? null : "Its end date isn't on file. Ask purchasing whether it is still in force." }));
 
@@ -101,7 +101,7 @@ export async function waysToGet(db: Db, q: { asker: Asker; item: string; words?:
   });
 
   const others = buyer ? await similarContracts(db, buyer, item, null, 3) : [];
-  const neighbors = HELD_CONTRACTS.filter((c) => c.others_may_use === "yes" && live(c.end) && !held.contracts.includes(c) && covers(c.covers, words) >= MATCH).slice(0, 3);
+  const neighbors = HELD_CONTRACTS.filter((c) => c.others_may_use === "yes" && c.agency.startsWith(`${asker.state.toLowerCase()}-`) && canOffer(c) && !held.contracts.includes(c) && covers(c.covers, words) >= MATCH).slice(0, 3);
   return { own, caution: held.caution, shared, more: Math.max(0, ranked.length - shown.length), others, neighbors };
 }
 

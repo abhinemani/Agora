@@ -1284,7 +1284,7 @@ Documents and web pages the research links to, kept as they were on the day. No 
 
 - [City of Arlington: Procurement Policy](research/documents/dallas-fort-worth/city-of-arlington-procurement-policy.pdf) ([where it came from](https://www.arlingtontx.gov/files/assets/city/v/3/finance/documents/financial-transparency/contracts-and-procurement/procurement-policy.pdf))
 - [City of Grand Prairie: City of Grand Prairie Suppliers' Guide (2026), with Financial Management Policies, August 5, 2025](research/documents/dallas-fort-worth/city-of-grand-prairie-city-of-grand-prairie-suppliers-guide-2026-with-financial-management-p.pdf) ([where it came from](https://www.gptx.org/files/sharedassets/public/v/1/departments/purchasing/documents/purchasing-web-documents-09-22-26/city-of-grand-prairie-supplier-guide-2026.pdf))
-- [City of Grand Prairie: Second source, named in the notes](research/documents/dallas-fort-worth/city-of-grand-prairie-second-source-named-in-the-notes.pdf) ([where it came from](https://www.gptx.org/files/sharedassets/public/v/2/departments/finance/documents/financial-management-policies-2025.pdf))
+- [City of Grand Prairie: Second source, named in the notes](research/documents/dallas-fort-worth/city-of-grand-prairie-financial-management-policies-2025.pdf) ([where it came from](https://www.gptx.org/files/sharedassets/public/v/2/departments/finance/documents/financial-management-policies-2025.pdf))
 
 ### Delaware
 
@@ -1293,10 +1293,10 @@ Documents and web pages the research links to, kept as they were on the day. No 
 
 ### Denver
 
-- [Arapahoe County: To save by hand](research/documents/denver/arapahoe-county-to-save-by-hand.pdf) ([where it came from](https://www.arapahoeco.gov/files/sharedassets/city/v/1/finance/documents/2027-recommended-budget-updated.pdf))
-- [Commerce City: To save by hand](research/documents/denver/commerce-city-to-save-by-hand.pdf) ([where it came from](https://www.c3gov.com/files/assets/city/v/1/fd-finance-department/documents/budgets/2025-adopted-budget-01272025.pdf))
+- [Arapahoe County: To save by hand](research/documents/denver/arapahoe-county-2027-recommended-budget-updated.pdf) ([where it came from](https://www.arapahoeco.gov/files/sharedassets/city/v/1/finance/documents/2027-recommended-budget-updated.pdf))
+- [Commerce City: To save by hand](research/documents/denver/commerce-city-2025-adopted-budget-01272025.pdf) ([where it came from](https://www.c3gov.com/files/assets/city/v/1/fd-finance-department/documents/budgets/2025-adopted-budget-01272025.pdf))
 - [Lakewood: Doing Business with the City of Lakewood](research/documents/denver/lakewood-doing-business-with-the-city-of-lakewood.pdf) ([where it came from](https://www.lakewoodco.gov/files/assets/public/v/3/finance/pdfs/doing-business-with-the-city-of-lakewood-july-2026.pdf))
-- [Lakewood: To save by hand](research/documents/denver/lakewood-to-save-by-hand.pdf) ([where it came from](https://www.lakewoodco.gov/files/assets/public/v/1/city-clerks-office/pdfs/city-council-ordinances/2022/o-2022-15.pdf))
+- [Lakewood: To save by hand](research/documents/denver/lakewood-o-2022-15.pdf) ([where it came from](https://www.lakewoodco.gov/files/assets/public/v/1/city-clerks-office/pdfs/city-council-ordinances/2022/o-2022-15.pdf))
 - [Littleton: Ordinance No. 33, Series 2023: repealing and reenacting Title 1, Chapter 15 of the City Code, Purchasing and Contracts (first-reading text)](research/documents/denver/littleton-ordinance-no-33-series-2023-repealing-and-reenacting-title-1-chapter-1.pdf) ([where it came from](https://www.littletonco.gov/files/sharedassets/public/v/1/legal-notices/2023-city-clerk/o-33-2023-repealing-and-reenacting-title-1-chapter-15-of-the-city-code_1st-reading.pdf))
 - [South Suburban Parks and Recreation: 2027 Budget: Authority to Contract and Procure; Bidding Requirements](research/documents/denver/south-suburban-parks-and-recreation-2027-budget-authority-to-contract-and-procure-bidding-requirements.pdf) ([where it came from](https://www.ssprd.org/Portals/0/Accounting/2027-Budget.pdf))
 

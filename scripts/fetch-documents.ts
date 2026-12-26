@@ -138,7 +138,7 @@ async function take(r: Cells): Promise<Cells> {
     room -= body.length;
     const folder = join(OUT, slug(r.metro || r.state || "national", 40));
     mkdirSync(folder, { recursive: true });
-    const name = [slug(r.agency, 50), slug(r.document || basename(at.pathname), 70)].filter(Boolean).join("-") || hash.slice(0, 12);
+    const name = [slug(r.agency, 50), slug(/^(to save by hand|second source|main document|source|link|$)/i.test(r.document) ? basename(at.pathname).replace(/\.\w+$/, "") : r.document, 70)].filter(Boolean).join("-") || hash.slice(0, 12);
     let file = join(folder, `${name}.${kind}`);
     if (existsSync(file)) file = join(folder, `${name}-${hash.slice(0, 6)}.${kind}`);
     writeFileSync(file, body);

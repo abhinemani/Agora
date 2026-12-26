@@ -25511,6 +25511,70 @@
    "asks": null
   },
   {
+   "id": "hartf-state",
+   "state": "CT",
+   "gov": "City of Hartford",
+   "entity": null,
+   "use": "rule",
+   "path": "state",
+   "name": "State and other governments’ contracts, City of Hartford",
+   "covers": "Hartford can piggyback on state and other governments’ contracts instead of bidding.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Get three quotes from vendors on the state contract.",
+     "quote": "Obtain three (3) price quotes from vendors on the state contract list",
+     "cite": "Procurement Regulations"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "allowed in lieu of the Competitive Solicitation process, unless identified as a set- aside",
+   "cite": "Procurement Regulations",
+   "source": {
+    "label": "City of Hartford Procurement Regulations, summary",
+    "url": "https://www.hartfordct.gov/files/assets/public/v/1/finance/procurement/procurement-documents/procurement_regulations.pdf",
+    "dated": null
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "hartf-coop",
+   "state": "CT",
+   "gov": "City of Hartford",
+   "entity": null,
+   "use": "rule",
+   "path": "coop",
+   "name": "Co-op contracts, City of Hartford",
+   "covers": "Hartford can use a co-op contract instead of bidding.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "The purchasing agent finds it is in the city’s best interest.",
+    "quote": "determined, by the Purchasing Agent, to be in the best interest of the city",
+    "cite": "Procurement Regulations"
+   },
+   "papers": [],
+   "quote": "allowed in lieu of the Competitive Solicitation process, if such contract has been determined, by the Purchasing Agent, to be in the best interest of the city",
+   "cite": "Procurement Regulations",
+   "source": {
+    "label": "City of Hartford Procurement Regulations, summary",
+    "url": "https://www.hartfordct.gov/files/assets/public/v/1/finance/procurement/procurement-documents/procurement_regulations.pdf",
+    "dated": null
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
    "id": "wdc-small",
    "state": "DC",
    "gov": null,
@@ -31093,6 +31157,142 @@
    "asks": null
   },
   {
+   "id": "pbgar-coop",
+   "state": "FL",
+   "gov": "City of Palm Beach Gardens",
+   "entity": null,
+   "use": "rule",
+   "path": "coop",
+   "name": "Co-op contracts, City of Palm Beach Gardens",
+   "covers": "Palm Beach Gardens can join other governments’ purchases and co-ops for the public sector.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Above the city manager’s limit, the City Council approves.",
+     "quote": "any purchase more than the City Manager’s contracting authority shall require City Council approval",
+     "cite": "Procurement Manual, Cooperative Purchasing"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "piggyback contracts meeting the competitive solicitation requirements of the City’s applicable ordinance",
+   "cite": "Procurement Manual, Cooperative Purchasing",
+   "source": {
+    "label": "City of Palm Beach Gardens Procurement Policy and Procedures Manual",
+    "url": "https://www.pbgfl.gov/DocumentCenter/View/22084/Procurement-Policy-and-Procedures-Manual--082025",
+    "dated": "August 2025"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "pbgar-piggyback",
+   "state": "FL",
+   "gov": "City of Palm Beach Gardens",
+   "entity": null,
+   "use": "rule",
+   "path": "piggyback",
+   "name": "Another government’s contract, City of Palm Beach Gardens",
+   "covers": "Palm Beach Gardens can piggyback on a contract the state, a county or another city competed.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Name the contract in the papers sent for review.",
+     "quote": "shall specifically identify the contract being piggybacked",
+     "cite": "Procurement Manual, Piggybacking"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Piggybacking State, County or another municipality’s competitively solicited bid is permitted",
+   "cite": "Procurement Manual, Piggybacking",
+   "source": {
+    "label": "City of Palm Beach Gardens Procurement Policy and Procedures Manual",
+    "url": "https://www.pbgfl.gov/DocumentCenter/View/22084/Procurement-Policy-and-Procedures-Manual--082025",
+    "dated": "August 2025"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "pbgar-sole",
+   "state": "FL",
+   "gov": "City of Palm Beach Gardens",
+   "entity": null,
+   "use": "rule",
+   "path": "sole_source",
+   "name": "Only one supplier, City of Palm Beach Gardens",
+   "covers": "Palm Beach Gardens can buy from one source after its procurement office checks the market.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "The department signs a justification.",
+     "quote": "Upon receipt of a signed justification for a sole source purchase",
+     "cite": "Procurement Manual, Sole Sources"
+    }
+   ],
+   "limits": [],
+   "approver": {
+    "text": "The procurement office decides.",
+    "quote": "the Procurement Management Office shall decide, through a review of the material and appropriate market research",
+    "cite": "Procurement Manual, Sole Sources"
+   },
+   "papers": [],
+   "quote": "if the sole source is justified",
+   "cite": "Procurement Manual, Sole Sources",
+   "source": {
+    "label": "City of Palm Beach Gardens Procurement Policy and Procedures Manual",
+    "url": "https://www.pbgfl.gov/DocumentCenter/View/22084/Procurement-Policy-and-Procedures-Manual--082025",
+    "dated": "August 2025"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "pbgar-emergency",
+   "state": "FL",
+   "gov": "City of Palm Beach Gardens",
+   "entity": null,
+   "use": "rule",
+   "path": "emergency",
+   "name": "Emergencies, City of Palm Beach Gardens",
+   "covers": "Palm Beach Gardens can award a contract of any size when there is a clear and present danger.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Above the city manager’s limit, the City Council ratifies it.",
+     "quote": "the City Manager shall present the circumstances to the City Council for its ratification via resolution",
+     "cite": "Procurement Manual, Authority to award emergency purchases"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "a contract may be awarded regardless of the amount of expenditure",
+   "cite": "Procurement Manual, Authority to award emergency purchases",
+   "source": {
+    "label": "City of Palm Beach Gardens Procurement Policy and Procedures Manual",
+    "url": "https://www.pbgfl.gov/DocumentCenter/View/22084/Procurement-Policy-and-Procedures-Manual--082025",
+    "dated": "August 2025"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
    "id": "ga-change",
    "state": "GA",
    "gov": null,
@@ -32381,6 +32581,184 @@
     "label": "State Road and Tollway Authority Procurement Policy",
     "url": "https://srta.ga.gov/wp-content/uploads/2026/02/State-Road-and-Tollway-Authority-SRTA-Procurement-Policy.pdf",
     "dated": null
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "stonc-sole",
+   "state": "GA",
+   "gov": "City of Stonecrest",
+   "entity": null,
+   "use": "rule",
+   "path": "sole_source",
+   "name": "Only one supplier, City of Stonecrest",
+   "covers": "Stonecrest can use a sole source when its City Council finds the policy’s conditions are met.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "The department files the form and gets written approval first.",
+     "quote": "A Sole/Single Source Procurement Justification Form and supporting documentation is required. Departments must receive written approval prior to obtaining such goods.",
+     "cite": "Purchasing Policy § VII, Sole Source"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "The Governing Authority may authorize the use of Sole Source Procurement only if it determines that such use fully complies with the requirements stated herein.",
+   "cite": "Purchasing Policy § VII, Sole Source",
+   "source": {
+    "label": "City of Stonecrest Purchasing Policy",
+    "url": "https://www.stonecrestga.gov/DocumentCenter/View/1165/Purchasing-Policy-3-24-25-PDF",
+    "dated": "March 10, 2025"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "stonc-emergency",
+   "state": "GA",
+   "gov": "City of Stonecrest",
+   "entity": null,
+   "use": "rule",
+   "path": "emergency",
+   "name": "Emergencies, City of Stonecrest",
+   "covers": "Stonecrest can buy in an emergency, with as much competition as the moment allows.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "File the emergency form.",
+     "quote": "An Emergency Procurement Justification Form is required with supporting documentation.",
+     "cite": "Purchasing Policy § VII, Emergency"
+    }
+   ],
+   "limits": [],
+   "approver": {
+    "text": "The city manager decides whether it is an emergency.",
+    "quote": "The City Manager shall make the determination when an Emergency exists.",
+    "cite": "Purchasing Policy § VII, Emergency"
+   },
+   "papers": [],
+   "quote": "Such emergency procurements shall be made with as much competition as is practicable under the circumstances.",
+   "cite": "Purchasing Policy § VII, Emergency",
+   "source": {
+    "label": "City of Stonecrest Purchasing Policy",
+    "url": "https://www.stonecrestga.gov/DocumentCenter/View/1165/Purchasing-Policy-3-24-25-PDF",
+    "dated": "March 10, 2025"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "stonc-piggyback",
+   "state": "GA",
+   "gov": "City of Stonecrest",
+   "entity": null,
+   "use": "rule",
+   "path": "piggyback",
+   "name": "Another government’s contract, City of Stonecrest",
+   "covers": "Stonecrest can piggyback on another government’s contract.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "The contract or its bid allows others to use it.",
+     "quote": "includes the language that permits piggybacking purchase granting the use of their contract",
+     "cite": "Purchasing Policy § VII, Piggyback"
+    },
+    {
+     "text": "Above the city manager’s limit, the City Council approves.",
+     "quote": "award authority will require City Council approval",
+     "cite": "Purchasing Policy, Purchasing thresholds"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "goods, services, or construction items may be obtained through piggybacking",
+   "cite": "Purchasing Policy § VII, Piggyback",
+   "source": {
+    "label": "City of Stonecrest Purchasing Policy",
+    "url": "https://www.stonecrestga.gov/DocumentCenter/View/1165/Purchasing-Policy-3-24-25-PDF",
+    "dated": "March 10, 2025"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "sandy-emergency",
+   "state": "GA",
+   "gov": "City of Sandy Springs",
+   "entity": null,
+   "use": "rule",
+   "path": "emergency",
+   "name": "Emergencies, City of Sandy Springs",
+   "covers": "Sandy Springs can negotiate directly when health, safety, public property or essential services are at imminent risk.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Compete it as far as practicable.",
+     "quote": "with as much competition as is practicable under the circumstances",
+     "cite": "Emergency Procurement (C)(2)"
+    }
+   ],
+   "limits": [],
+   "approver": {
+    "text": "The city manager or a designee.",
+    "quote": "who shall obtain the approval of the City Manager or designee",
+    "cite": "Emergency Procurement (C)(2)"
+   },
+   "papers": [],
+   "quote": "The City may acquire Goods and Services by directly negotiating Award pursuant to an Emergency Procurement.",
+   "cite": "Emergency Procurement (C)",
+   "source": {
+    "label": "City of Sandy Springs Financial Management Policy, purchasing chapters",
+    "url": "https://up.sandyspringsga.gov/sites/default/files/2025-07/COSS%20Financial%20Management%20Policy%20-%20Final%20Copy%201.pdf",
+    "dated": "June 17, 2025"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "barrw-emergency",
+   "state": "GA",
+   "gov": "Barrow County",
+   "entity": null,
+   "use": "rule",
+   "path": "emergency",
+   "name": "Emergencies, Barrow County",
+   "covers": "Barrow County departments can buy in an emergency with a number from the purchasing office.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "After hours, buy it, then send the paperwork as soon as the emergency is over.",
+     "quote": "the department head or elected official may make the purchase and, immediately upon the resolution of the emergency, prepare a purchase requisition",
+     "cite": "Policy § 1-5"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "shall contact the purchasing office and obtain an emergency purchase order number",
+   "cite": "Policy § 1-5",
+   "source": {
+    "label": "Barrow County Purchasing and Procurement Policy",
+    "url": "https://barrowga.org/251/Purchasing-Policy-PDF",
+    "dated": "April 25, 2023"
    },
    "how": "official",
    "asks": null
@@ -37421,6 +37799,203 @@
     "label": "City of Meridian Procurement Policy",
     "url": "https://hansen8train.meridiancity.org/media/laamqtjn/procurement-policy-12-9-2024-final.pdf",
     "dated": "December 9, 2024"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "boisc-coop",
+   "state": "ID",
+   "gov": "Boise County",
+   "entity": null,
+   "use": "rule",
+   "path": "coop",
+   "name": "Co-op contracts, Boise County",
+   "covers": "Boise County can buy through co-ops its commissioners approved: Idaho state contracts, NASPO and Sourcewell.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "The county commissioners approve.",
+     "quote": "With approval of the BOCC",
+     "cite": "Procurement Manual, Cooperative Purchasing/Piggyback Contracts"
+    },
+    {
+     "text": "The prosecuting attorney gets the contract papers.",
+     "quote": "All contract documentation must be submitted to the Prosecuting Attorney to ensure compliance with Idaho Statutes.",
+     "cite": "Procurement Manual, Cooperative Purchasing/Piggyback Contracts"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "the County may purchase goods and services when they are participants in cooperative purchasing agreements",
+   "cite": "Procurement Manual, Cooperative Purchasing/Piggyback Contracts",
+   "source": {
+    "label": "Boise County Procurement Policy and Procedure Manual",
+    "url": "https://www.boisecounty.us/wp-content/uploads/2023/01/Res-2023-01-Procurement-Policy-Procedure-Manual.pdf",
+    "dated": "2023"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "boisc-sole",
+   "state": "ID",
+   "gov": "Boise County",
+   "entity": null,
+   "use": "rule",
+   "path": "sole_source",
+   "name": "Only one supplier, Boise County",
+   "covers": "Boise County can buy without bids once its commissioners declare there is only one vendor.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Publish it 14 days before the award.",
+     "quote": "calendar days prior to the award of the contract to allow for objections to be made to the sole source procurement",
+     "cite": "Procurement Manual, Sole Source"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "in a public meeting that there is only one vendor for the property",
+   "cite": "Procurement Manual, Sole Source",
+   "source": {
+    "label": "Boise County Procurement Policy and Procedure Manual",
+    "url": "https://www.boisecounty.us/wp-content/uploads/2023/01/Res-2023-01-Procurement-Policy-Procedure-Manual.pdf",
+    "dated": "2023"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "boisc-emergency",
+   "state": "ID",
+   "gov": "Boise County",
+   "entity": null,
+   "use": "rule",
+   "path": "emergency",
+   "name": "Emergencies, Boise County",
+   "covers": "Boise County can spend what an emergency takes without formal bids.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "The county commissioners declare the emergency.",
+    "quote": "upon making the declaration of emergency",
+    "cite": "Procurement Manual, Emergency Purchases"
+   },
+   "papers": [],
+   "quote": "can expend any sum required to purchase property or services without",
+   "cite": "Procurement Manual, Emergency Purchases",
+   "source": {
+    "label": "Boise County Procurement Policy and Procedure Manual",
+    "url": "https://www.boisecounty.us/wp-content/uploads/2023/01/Res-2023-01-Procurement-Policy-Procedure-Manual.pdf",
+    "dated": "2023"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "boisc-software",
+   "state": "ID",
+   "gov": "Boise County",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Support for software it already bid, Boise County",
+   "covers": "Boise County doesn’t have to bid upkeep, support and licenses for a system it bid by law.",
+   "things": [
+    "software maintenance",
+    "software support",
+    "software license renewal"
+   ],
+   "min": null,
+   "max": null,
+   "only": "Only for a system that was itself bid by law",
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Procurement of software maintenance, support and licenses of an existing system or platform that was bid in compliance with the law is exempt from bidding requirements.",
+   "cite": "Procurement Manual, item 11",
+   "source": {
+    "label": "Boise County Procurement Policy and Procedure Manual",
+    "url": "https://www.boisecounty.us/wp-content/uploads/2023/01/Res-2023-01-Procurement-Policy-Procedure-Manual.pdf",
+    "dated": "2023"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "boisc-heavy",
+   "state": "ID",
+   "gov": "Boise County",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Heavy equipment repair, Boise County",
+   "covers": "Boise County doesn’t have to bid repairs to heavy equipment.",
+   "things": [
+    "heavy equipment repair"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "The County is not required to obtain bids to repair heavy equipment.",
+   "cite": "Procurement Manual, item 12",
+   "source": {
+    "label": "Boise County Procurement Policy and Procedure Manual",
+    "url": "https://www.boisecounty.us/wp-content/uploads/2023/01/Res-2023-01-Procurement-Policy-Procedure-Manual.pdf",
+    "dated": "2023"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "boisc-used",
+   "state": "ID",
+   "gov": "Boise County",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Used property, Boise County",
+   "covers": "Boise County doesn’t have to bid used personal property.",
+   "things": [
+    "used equipment"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "At an auction, the commissioners approve first.",
+     "quote": "Used equipment may be procured at an auction if pre-authorized by the Board of County Commissioners.",
+     "cite": "Procurement Manual, item 13"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "It is not required to obtain bids for used personal property.",
+   "cite": "Procurement Manual, item 13",
+   "source": {
+    "label": "Boise County Procurement Policy and Procedure Manual",
+    "url": "https://www.boisecounty.us/wp-content/uploads/2023/01/Res-2023-01-Procurement-Policy-Procedure-Manual.pdf",
+    "dated": "2023"
    },
    "how": "official",
    "asks": null
@@ -56573,6 +57148,294 @@
    "asks": "These amounts come from the state’s 2025 agreement with one agency. Check your agency’s own agreement with the State Procurement Services Division."
   },
   {
+   "id": "billp-sole",
+   "state": "MT",
+   "gov": "City of Billings",
+   "entity": null,
+   "use": "rule",
+   "path": "sole_source",
+   "name": "Only one supplier, City of Billings",
+   "covers": "Billings can award without competition when there is only one source.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "The department director says so in writing.",
+     "quote": "determines in writing that there is only one source for the required supply or service item",
+     "cite": "Purchasing Procedures § B.9.1"
+    },
+    {
+     "text": "Over $80,000, the City Council still approves.",
+     "quote": "approval by Council will still be required for sole source procurement in excess of $80,000",
+     "cite": "Purchasing Procedures § B.9.3"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "a contract may be awarded for a supply or service without competition when there is only one source for the supply or service item",
+   "cite": "Purchasing Procedures § B.9.1",
+   "source": {
+    "label": "City of Billings Purchasing Procedures",
+    "url": "https://billingsmt.gov/DocumentCenter/View/53808/2025-PURCHASING-PROCEDURES",
+    "dated": "June 2025"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "billp-state",
+   "state": "MT",
+   "gov": "City of Billings",
+   "entity": null,
+   "use": "rule",
+   "path": "state",
+   "name": "State of Montana contracts, City of Billings",
+   "covers": "Billings can buy on the State of Montana’s term contracts without more competition.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "Council approval and a contract may still be needed.",
+     "quote": "However, Council approval and a contract may still be required.",
+     "cite": "Purchasing Procedures § D.1"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "City staff may utilize term contracts listed by the State without further competition.",
+   "cite": "Purchasing Procedures § D.1",
+   "source": {
+    "label": "City of Billings Purchasing Procedures",
+    "url": "https://billingsmt.gov/DocumentCenter/View/53808/2025-PURCHASING-PROCEDURES",
+    "dated": "June 2025"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "billp-coop",
+   "state": "MT",
+   "gov": "City of Billings",
+   "entity": null,
+   "use": "rule",
+   "path": "coop",
+   "name": "Co-op contracts, City of Billings",
+   "covers": "Billings can buy through a co-op it belongs to, such as NASPO ValuePoint, Sourcewell or OMNIA Partners, when that saves money.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "The city is a member, and the purchasing agent approved joining.",
+     "quote": "must be made through established cooperative purchasing organizations, of which the City is a member",
+     "cite": "Purchasing Procedures § D.1"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "may be utilized with another government entity or use of state contracts without additional bids or advertisements when done so at a savings to the City",
+   "cite": "Purchasing Procedures § D.1",
+   "source": {
+    "label": "City of Billings Purchasing Procedures",
+    "url": "https://billingsmt.gov/DocumentCenter/View/53808/2025-PURCHASING-PROCEDURES",
+    "dated": "June 2025"
+   },
+   "how": "official",
+   "asks": "Is the city a member of this co-op?"
+  },
+  {
+   "id": "billp-emergency",
+   "state": "MT",
+   "gov": "City of Billings",
+   "entity": null,
+   "use": "rule",
+   "path": "emergency",
+   "name": "Emergencies, City of Billings",
+   "covers": "Billings can use an emergency contract signed by the city administrator.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Over $80,000, the City Council declares the emergency by resolution.",
+     "quote": "Emergency purchases in excess of $80,000 require the City Council by resolution to declare the emergency",
+     "cite": "Purchasing Procedures § D.6"
+    }
+   ],
+   "limits": [],
+   "approver": {
+    "text": "The city administrator or a designee signs.",
+    "quote": "will be signed by the City Administrator or designee",
+    "cite": "Purchasing Procedures § D.6"
+   },
+   "papers": [],
+   "quote": "All emergency contracts and/or documentation will be signed by the City Administrator or designee",
+   "cite": "Purchasing Procedures § D.6",
+   "source": {
+    "label": "City of Billings Purchasing Procedures",
+    "url": "https://billingsmt.gov/DocumentCenter/View/53808/2025-PURCHASING-PROCEDURES",
+    "dated": "June 2025"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "missc-emergency",
+   "state": "MT",
+   "gov": "Missoula County",
+   "entity": null,
+   "use": "rule",
+   "path": "emergency",
+   "name": "Emergencies, Missoula County",
+   "covers": "Missoula County can buy when something sudden needs action at once.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Buy only what the emergency needs, and compete it as far as practical.",
+     "quote": "Competition to the extent practical shall be obtained",
+     "cite": "Purchasing Policy, Exceptions B"
+    },
+    {
+     "text": "Tell the county commissioners and the auditor as soon as possible.",
+     "quote": "The Board of County Commissioners and the County Auditor shall be notified as soon as possible about the need for emergency purchases",
+     "cite": "Purchasing Policy, Exceptions B"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "due to the sudden and unexpected situation that requires immediate action",
+   "cite": "Purchasing Policy, Exceptions B",
+   "source": {
+    "label": "Missoula County Purchasing Policy",
+    "url": "https://www.missoulacounty.us/media/yi4p4wko/purchasing-policy-20222.pdf",
+    "dated": "2022"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "missc-sole",
+   "state": "MT",
+   "gov": "Missoula County",
+   "entity": null,
+   "use": "rule",
+   "path": "sole_source",
+   "name": "Only one supplier, Missoula County",
+   "covers": "Missoula County can buy from one source when nothing else fits, parts must match or a grant names the equipment.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Over $20,000, the county auditor approves the form first.",
+     "quote": "For sole source purchases over $20,000, the department shall complete a sole source justification form prior to purchase and submit it to the County Auditor for approval.",
+     "cite": "Purchasing Policy, Exceptions C"
+    }
+   ],
+   "limits": [
+    {
+     "text": "No longer than five years.",
+     "quote": "No sole source contract may be longer than a five-year term.",
+     "cite": "Purchasing Policy, Exceptions C"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "There is only one acceptable or suitable source for the supply or service item",
+   "cite": "Purchasing Policy, Exceptions C",
+   "source": {
+    "label": "Missoula County Purchasing Policy",
+    "url": "https://www.missoulacounty.us/media/yi4p4wko/purchasing-policy-20222.pdf",
+    "dated": "2022"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "yellc-coop",
+   "state": "MT",
+   "gov": "Yellowstone County",
+   "entity": null,
+   "use": "rule",
+   "path": "coop",
+   "name": "Co-op and government contracts, Yellowstone County",
+   "covers": "Yellowstone County can use agreements with Montana, its local governments or other states’ governments without its own procurement.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "The purchasing agent checks how the contract was bought.",
+     "quote": "Procurement Requirements must be properly verified by the Purchasing Agent before using a Contract obtained through an authorized purchasing cooperative.",
+     "cite": "Purchasing Policy, Cooperative Purchasing"
+    }
+   ],
+   "limits": [
+    {
+     "text": "Stay within your own approval limit.",
+     "quote": "Use of cooperative purchasing agreements are not to exceed employee approval limits.",
+     "cite": "Purchasing Policy, Cooperative Purchasing"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "an agreement for Cooperative Purchasing may be entered into without procurement",
+   "cite": "Purchasing Policy, Cooperative Purchasing",
+   "source": {
+    "label": "Yellowstone County Purchasing Policy, resolution 25-139",
+    "url": "https://www.yellowstonecountymt.gov/BOCCDocs/2025/BOCCREG/20251230_1525/15899_Yellowstone_County_Purchasing_Policy_25-139.pdf",
+    "dated": "2025"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "yellc-sole",
+   "state": "MT",
+   "gov": "Yellowstone County",
+   "entity": null,
+   "use": "rule",
+   "path": "sole_source",
+   "name": "Only one supplier, Yellowstone County",
+   "covers": "Yellowstone County can buy from one source when only one fits or it must match what the county has.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "The department head and the purchasing agent sign the form.",
+    "quote": "Department Head Signature Date Purchasing Agent Signature Date",
+    "cite": "Purchasing Policy, Sole Source Procurement Justification Form"
+   },
+   "papers": [],
+   "quote": "There is only one source for the supply or service item.",
+   "cite": "Purchasing Policy, Sole Source Procurement Justification Form",
+   "source": {
+    "label": "Yellowstone County Purchasing Policy, resolution 25-139",
+    "url": "https://www.yellowstonecountymt.gov/BOCCDocs/2025/BOCCREG/20251230_1525/15899_Yellowstone_County_Purchasing_Policy_25-139.pdf",
+    "dated": "2025"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
    "id": "nc-small-1",
    "state": "NC",
    "gov": null,
@@ -65471,6 +66334,115 @@
     "label": "City of Albuquerque Procurement Manual",
     "url": "https://www.cabq.gov/dfa/documents/city-of-albuquerque-procurement-manual_final-oct2025.pdf",
     "dated": "October 2025"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "abcwa-sole",
+   "state": "NM",
+   "gov": "Albuquerque Bernalillo County Water Utility Authority",
+   "entity": null,
+   "use": "rule",
+   "path": "sole_source",
+   "name": "Only one supplier, Albuquerque Bernalillo County Water Utility Authority",
+   "covers": "The authority can award to a sole source when nothing similar can do the job.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "The purchasing office posts it online at least 15 days before.",
+     "quote": "At least fifteen calendar days before a Sole Source Contract is awarded, the Central Purchasing Office shall post notice of the intent to award",
+     "cite": "Rules Governing Procurement, Sole Source"
+    }
+   ],
+   "limits": [],
+   "approver": {
+    "text": "The purchasing office decides in writing.",
+    "quote": "shall include its written Determination in the procurement file",
+    "cite": "Rules Governing Procurement, Sole Source"
+   },
+   "papers": [],
+   "quote": "Construction cannot meet the intended purpose of the Contract",
+   "cite": "Rules Governing Procurement, Sole Source",
+   "source": {
+    "label": "Rules Governing Procurement for the Albuquerque Bernalillo County Water Utility Authority",
+    "url": "https://www.abcwua.org/wp-content/uploads/Builders_Info/Water_Authority_Purchasing_Rules_Eff070118.pdf",
+    "dated": "July 1, 2018"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "abcwa-emergency",
+   "state": "NM",
+   "gov": "Albuquerque Bernalillo County Water Utility Authority",
+   "entity": null,
+   "use": "rule",
+   "path": "emergency",
+   "name": "Emergencies, Albuquerque Bernalillo County Water Utility Authority",
+   "covers": "The authority can buy when normal methods can’t meet a serious threat to government, property, health or safety.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Post it online within three business days of the award.",
+     "quote": "Within three business days of awarding an emergency procurement Contract, the Central Purchasing Office shall post on its web site the notice",
+     "cite": "Rules Governing Procurement, Emergency Procurements"
+    }
+   ],
+   "limits": [
+    {
+     "text": "Not for heavy road equipment.",
+     "quote": "Emergency procurements shall not include the purchase or lease purchase of heavy road equipment.",
+     "cite": "Rules Governing Procurement, Emergency Procurements"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "cannot be met through normal procurement methods and the lack of which would seriously threaten",
+   "cite": "Rules Governing Procurement, Emergency Procurements",
+   "source": {
+    "label": "Rules Governing Procurement for the Albuquerque Bernalillo County Water Utility Authority",
+    "url": "https://www.abcwua.org/wp-content/uploads/Builders_Info/Water_Authority_Purchasing_Rules_Eff070118.pdf",
+    "dated": "July 1, 2018"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "abcwa-coop",
+   "state": "NM",
+   "gov": "Albuquerque Bernalillo County Water Utility Authority",
+   "entity": null,
+   "use": "rule",
+   "path": "coop",
+   "name": "Co-op agreements, Albuquerque Bernalillo County Water Utility Authority",
+   "covers": "The authority can join a co-op agreement with a state agency or another public buyer, in New Mexico or outside it.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Each government’s board approved the agreement.",
+     "quote": "in accordance with an agreement entered into and approved by the governing authority of each",
+     "cite": "Rules Governing Procurement, Cooperative Procurement"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "The Water Authority may participate in, sponsor or administer a Cooperative Procurement agreement",
+   "cite": "Rules Governing Procurement, Cooperative Procurement",
+   "source": {
+    "label": "Rules Governing Procurement for the Albuquerque Bernalillo County Water Utility Authority",
+    "url": "https://www.abcwua.org/wp-content/uploads/Builders_Info/Water_Authority_Purchasing_Rules_Eff070118.pdf",
+    "dated": "July 1, 2018"
    },
    "how": "official",
    "asks": null
@@ -77421,6 +78393,111 @@
     "label": "Charleston County Procurement Ordinance",
     "url": "https://charlestoncounty.org/departments/procurement/files/ProcurementOrdinance.pdf?v2",
     "dated": "May 10, 2022"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "gvlcity-sole",
+   "state": "SC",
+   "gov": "City of Greenville",
+   "entity": null,
+   "use": "rule",
+   "path": "sole_source",
+   "name": "Only one supplier, City of Greenville",
+   "covers": "Greenville can buy from one source after a real search for competition.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "Convenience isn’t a reason.",
+     "quote": "Convenience alone cannot be used as a justification for sole-source procurement.",
+     "cite": "Finance 4 § 2.4(F)"
+    }
+   ],
+   "approver": {
+    "text": "The purchasing division. Over $25,000 the chief financial officer too, and over $50,000 the city manager too.",
+    "quote": "exceeding $25,000, the CFO shall also approve the procurement; for those exceeding $50,000, the City Manager shall additionally approve the procurement",
+    "cite": "Finance 4 § 2.4(F)"
+   },
+   "papers": [],
+   "quote": "Sole source purchases are allowed but must be well justified, including documented verification that a good faith search for competition has been made.",
+   "cite": "Finance 4 § 2.4(F)",
+   "source": {
+    "label": "City of Greenville Administrative Procedures Manual, Finance 4, Procurement",
+    "url": "https://www.greenvillesc.gov/asset/84af6046-9877-4092-8cfe-96a6b508055b",
+    "dated": "June 8, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "gvlcity-emergency",
+   "state": "SC",
+   "gov": "City of Greenville",
+   "entity": null,
+   "use": "rule",
+   "path": "emergency",
+   "name": "Emergencies, City of Greenville",
+   "covers": "A Greenville department head can skip the policy when health, safety or welfare is under immediate threat.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Send purchasing the reasons, the vendor and the cost in writing.",
+     "quote": "determination of the basis for the emergency, vendor selection, product/service procured, and cost",
+     "cite": "Finance 4 § 2.4(G)"
+    }
+   ],
+   "limits": [],
+   "approver": {
+    "text": "The department head. Over $50,000, the city manager approves the written reasons.",
+    "quote": "the purchase exceeds $50,000, the written determination will be forwarded to the City Manager for approval",
+    "cite": "Finance 4 § 2.4(G)"
+   },
+   "papers": [],
+   "quote": "a department head may authorize their department to make emergency procurements that do not comply with this policy",
+   "cite": "Finance 4 § 2.4(G)",
+   "source": {
+    "label": "City of Greenville Administrative Procedures Manual, Finance 4, Procurement",
+    "url": "https://www.greenvillesc.gov/asset/84af6046-9877-4092-8cfe-96a6b508055b",
+    "dated": "June 8, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "gvlcity-coop",
+   "state": "SC",
+   "gov": "City of Greenville",
+   "entity": null,
+   "use": "rule",
+   "path": "coop",
+   "name": "State, federal and co-op contracts, City of Greenville",
+   "covers": "Greenville can order from federal, state and co-op contracts without more bids or quotes.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "The purchasing division approves the request.",
+    "quote": "These requests must be approved by the Purchasing Division",
+    "cite": "Finance 4 § 2.4(E)"
+   },
+   "papers": [],
+   "quote": "Requesting departments are authorized to request purchases through available Federal/GSA, State and cooperative purchasing agreements.",
+   "cite": "Finance 4 § 2.4(E)",
+   "source": {
+    "label": "City of Greenville Administrative Procedures Manual, Finance 4, Procurement",
+    "url": "https://www.greenvillesc.gov/asset/84af6046-9877-4092-8cfe-96a6b508055b",
+    "dated": "June 8, 2026"
    },
    "how": "official",
    "asks": null
@@ -91166,6 +92243,832 @@
    "asks": null
   },
   {
+   "id": "parkh-exempt",
+   "state": "TX",
+   "gov": "Parkland Health & Hospital System",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Organs, blood and perishable food, Parkland",
+   "covers": "Parkland doesn’t have to compete blood products, heart valves, human organs or perishable food.",
+   "things": [
+    "blood",
+    "blood products",
+    "heart valves",
+    "perishable food"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Skin, marrow, blood and blood products, heart valves, and other human organs",
+   "cite": "Manual § 3-205.02(3)",
+   "source": {
+    "label": "Dallas County Hospital District Purchasing Practices and Procedure Manual",
+    "url": "https://www.parklandhealth.org/Uploads/public/documents/PDFs/Dallas%20County%20Hospital%20District%20Purchasing%20Practices%20Manual%20V2%202023.pdf",
+    "dated": "May 17, 2023"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "parkh-impractical",
+   "state": "TX",
+   "gov": "Parkland Health & Hospital System",
+   "entity": null,
+   "use": "rule",
+   "path": "special",
+   "name": "No practical competition, Parkland",
+   "covers": "Parkland can skip competition when no usable bid came in, or no fair specification can be written.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": "Only where competition isn’t practical",
+   "conditions": [
+    {
+     "text": "One of the manual’s reasons fits, such as a repair whose size isn’t known.",
+     "quote": "the contract is for maintenance, repairs, or inspections where the exact nature or amount is not known",
+     "cite": "Manual § 3-205.02(2)"
+    },
+    {
+     "text": "A record goes to the board each quarter.",
+     "quote": "The record for each sole source shall be submitted as an information item to the Board of Managers of the District quarterly.",
+     "cite": "Manual § 3-205.04"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "It is impracticable to obtain competition.",
+   "cite": "Manual § 3-205.02(2)",
+   "source": {
+    "label": "Dallas County Hospital District Purchasing Practices and Procedure Manual",
+    "url": "https://www.parklandhealth.org/Uploads/public/documents/PDFs/Dallas%20County%20Hospital%20District%20Purchasing%20Practices%20Manual%20V2%202023.pdf",
+    "dated": "May 17, 2023"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "parkh-emergency",
+   "state": "TX",
+   "gov": "Parkland Health & Hospital System",
+   "entity": null,
+   "use": "rule",
+   "path": "emergency",
+   "name": "Emergencies, Parkland",
+   "covers": "Parkland can buy without waiting for competition when health, property or its operations are at risk.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Buy only what the emergency needs.",
+     "quote": "shall be limited to the property/products, services, or construction items necessary to meet the emergency",
+     "cite": "Manual § 3-206.03"
+    },
+    {
+     "text": "Compete it as far as practical.",
+     "quote": "such competition as is practicable shall be obtained",
+     "cite": "Manual § 3-206.04"
+    }
+   ],
+   "limits": [],
+   "approver": {
+    "text": "The chief executive officer or a designee.",
+    "quote": "the Chief Executive Officer or his designee may under this section make or authorize others to make procurements in emergency conditions",
+    "cite": "Manual § 3-206.01"
+   },
+   "papers": [],
+   "quote": "make or authorize others to make procurements in emergency conditions for which unusual and compelling circumstances will not permit the delay incident to competition",
+   "cite": "Manual § 3-206.01",
+   "source": {
+    "label": "Dallas County Hospital District Purchasing Practices and Procedure Manual",
+    "url": "https://www.parklandhealth.org/Uploads/public/documents/PDFs/Dallas%20County%20Hospital%20District%20Purchasing%20Practices%20Manual%20V2%202023.pdf",
+    "dated": "May 17, 2023"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "planoi-sole",
+   "state": "TX",
+   "gov": "Plano Independent School District",
+   "entity": null,
+   "use": "rule",
+   "path": "sole_source",
+   "name": "Only one supplier, Plano ISD",
+   "covers": "Plano ISD can buy without competition when nothing else serves the purpose and only one source sells it.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Over $50,000, the school board approves first.",
+     "quote": "Sole source purchases over $50,000 will require School Board approval prior to the transaction.",
+     "cite": "Purchasing Manual, Sole Source"
+    }
+   ],
+   "limits": [
+    {
+     "text": "Not for mainframe computers and attachments over $15,000.",
+     "quote": "Sole source does not apply to mainframe data-processing equipment and peripheral attachments with a single item purchase price in excess of $15,000.",
+     "cite": "Purchasing Manual, Sole Source"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "there must be no other like items available for purchase that would serve the same purpose or function and there must be only one source for the product",
+   "cite": "Purchasing Manual, Sole Source",
+   "source": {
+    "label": "Plano ISD Purchasing Manual",
+    "url": "https://resources.finalsite.net/images/v1748037525/pisdedu/pehfra6obhbtdxv5tdky/planoisdpurchasingmanual.pdf",
+    "dated": "June 2024"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "planoi-emergency",
+   "state": "TX",
+   "gov": "Plano Independent School District",
+   "entity": null,
+   "use": "rule",
+   "path": "emergency",
+   "name": "Emergencies, Plano ISD",
+   "covers": "Plano ISD can repair or replace destroyed or failed property without the usual methods if its board agrees.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "The board of trustees approves first.",
+    "quote": "Use of the exception to competitive procurement is only available with prior Board of Trustees approval.",
+    "cite": "Purchasing Manual, Emergency Procurement"
+   },
+   "papers": [],
+   "quote": "then contracts for the replacement or repair of the equipment or portion of the school facility may be made by a method other than the methods required by this section",
+   "cite": "Purchasing Manual, Emergency Procurement",
+   "source": {
+    "label": "Plano ISD Purchasing Manual",
+    "url": "https://resources.finalsite.net/images/v1748037525/pisdedu/pehfra6obhbtdxv5tdky/planoisdpurchasingmanual.pdf",
+    "dated": "June 2024"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "planoi-coop",
+   "state": "TX",
+   "gov": "Plano Independent School District",
+   "entity": null,
+   "use": "rule",
+   "path": "coop",
+   "name": "Co-op contracts, Plano ISD",
+   "covers": "Plano ISD can buy through a co-op, and that meets the bidding law.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Purchasing has approved the vendor for use through that co-op.",
+     "quote": "Has been reviewed and approved by purchasing for use through a purchasing cooperative or interlocal agreement",
+     "cite": "Purchasing Manual, Approved vendors"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "If the district participates in a cooperative purchasing program, it satisfies any law requiring it to seek competitive bids.",
+   "cite": "Purchasing Manual, Cooperative Purchasing",
+   "source": {
+    "label": "Plano ISD Purchasing Manual",
+    "url": "https://resources.finalsite.net/images/v1748037525/pisdedu/pehfra6obhbtdxv5tdky/planoisdpurchasingmanual.pdf",
+    "dated": "June 2024"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "midlp-sole",
+   "state": "TX",
+   "gov": "City of Midland",
+   "entity": null,
+   "use": "rule",
+   "path": "sole_source",
+   "name": "Only one supplier, City of Midland",
+   "covers": "Midland can buy from the only vendor that can supply the need.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Purchases where only one vendor can supply the requirement must include a Sole Source Justification Form.",
+   "cite": "Policy P-100, Sole source",
+   "source": {
+    "label": "City of Midland Purchasing Policy P-100",
+    "url": "https://midlandtexas.gov/DocumentCenter/View/10772/Purchasing-Policy-Rev-081225",
+    "dated": "September 1, 2025"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "midlp-coop",
+   "state": "TX",
+   "gov": "City of Midland",
+   "entity": null,
+   "use": "rule",
+   "path": "coop",
+   "name": "Approved co-ops, City of Midland",
+   "covers": "Midland can buy through a co-op on its purchasing division’s list.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "The co-op is on the city’s list.",
+     "quote": "Staff is not allowed to use non-approved purchasing cooperatives.",
+     "cite": "Policy P-100, Cooperative Purchasing Programs"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "The Purchasing Division has a list of authorized purchasing cooperatives.",
+   "cite": "Policy P-100, Cooperative Purchasing Programs",
+   "source": {
+    "label": "City of Midland Purchasing Policy P-100",
+    "url": "https://midlandtexas.gov/DocumentCenter/View/10772/Purchasing-Policy-Rev-081225",
+    "dated": "September 1, 2025"
+   },
+   "how": "official",
+   "asks": "Is this co-op on the city’s list?"
+  },
+  {
+   "id": "midlp-emergency",
+   "state": "TX",
+   "gov": "City of Midland",
+   "entity": null,
+   "use": "rule",
+   "path": "emergency",
+   "name": "Emergencies, City of Midland",
+   "covers": "Midland department directors can buy what an emergency needs.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Send the reasons to the purchasing manager within two working days.",
+     "quote": "This documentation shall be submitted to the Purchasing Manager within two working days.",
+     "cite": "Policy P-100, Emergency Purchases"
+    },
+    {
+     "text": "At $100,000 or more, the City Council ratifies it.",
+     "quote": "Emergency purchases of $100,000.00 or more shall be submitted to Council for ratification.",
+     "cite": "Policy P-100, Emergency Purchases"
+    }
+   ],
+   "limits": [],
+   "approver": {
+    "text": "The general services director up to $30,000, and the city manager above it.",
+    "quote": "approved by the General Services Director for amounts of up to $30,000.00, and for amounts above $30,000.00 by the City Manager",
+    "cite": "Policy P-100, Emergency Purchases"
+   },
+   "papers": [],
+   "quote": "may make such purchases or obligations as necessary",
+   "cite": "Policy P-100, Emergency Purchases",
+   "source": {
+    "label": "City of Midland Purchasing Policy P-100",
+    "url": "https://midlandtexas.gov/DocumentCenter/View/10772/Purchasing-Policy-Rev-081225",
+    "dated": "September 1, 2025"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "pearl-emergency",
+   "state": "TX",
+   "gov": "City of Pearland",
+   "entity": null,
+   "use": "rule",
+   "path": "emergency",
+   "name": "Emergencies, City of Pearland",
+   "covers": "Pearland’s emergency purchases are exempt from bids.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "It is something unforeseen that has to be fixed at once.",
+     "quote": "a situation arises that is unforeseen and must be remedied immediately",
+     "cite": "Procurement Policy § 12.02"
+    },
+    {
+     "text": "Over $3,000, tell Finance and attach the emergency form.",
+     "quote": "The Department should notify Finance of the purchase and attach an approved emergency justification form",
+     "cite": "Procurement Policy § 12.02"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Pursuant to State law, emergency purchases are exempt from the bidding process.",
+   "cite": "Procurement Policy § 12.02",
+   "source": {
+    "label": "City of Pearland Procurement Policy",
+    "url": "https://pearlandtx.gov/home/showpublisheddocument/33773/638251818501400000",
+    "dated": "2023"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "pearl-sole",
+   "state": "TX",
+   "gov": "City of Pearland",
+   "entity": null,
+   "use": "rule",
+   "path": "sole_source",
+   "name": "Only one supplier, City of Pearland",
+   "covers": "Pearland doesn’t have to bid items only one source has because of a patent, copyright, secret process or natural monopoly.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Over $50,000, the city manager reviews it and the City Council approves.",
+     "quote": "Sole source purchases greater than $50,000 must be reviewed by the City Manager or his/her designee and approved by City Council.",
+     "cite": "Procurement Policy § 12.03"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "competitive bidding requirements do not apply to items that are available from only one source due to patents, copyrights, secret processes, or natural monopolies",
+   "cite": "Procurement Policy § 12.03",
+   "source": {
+    "label": "City of Pearland Procurement Policy",
+    "url": "https://pearlandtx.gov/home/showpublisheddocument/33773/638251818501400000",
+    "dated": "2023"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "galvp-coop",
+   "state": "TX",
+   "gov": "City of Galveston",
+   "entity": null,
+   "use": "rule",
+   "path": "coop",
+   "name": "Co-op contracts, City of Galveston",
+   "covers": "Galveston can buy through the co-ops it belongs to, or join another government’s agreement.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Ask purchasing which co-ops are available.",
+     "quote": "please contact Purchasing for a list of current programs available",
+     "cite": "Purchasing Policy, Cooperative Purchases"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "The City of Galveston belongs to several different Purchasing Cooperatives. These may be used to purchase goods and services for the City.",
+   "cite": "Purchasing Policy, Cooperative Purchases",
+   "source": {
+    "label": "City of Galveston Purchasing Policy",
+    "url": "https://galvestontx.gov/DocumentCenter/View/18367/Purchasing-Policy-Updated-for-2024",
+    "dated": "December 21, 2023"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "galvp-sole",
+   "state": "TX",
+   "gov": "City of Galveston",
+   "entity": null,
+   "use": "rule",
+   "path": "sole_source",
+   "name": "Only one supplier, City of Galveston",
+   "covers": "Galveston can buy from one source once the reason is in writing and purchasing approves.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "With federal money, check the price and cost first.",
+     "quote": "Departments shall perform price/cost analysis on all federal funded sole source purchases prior to the purchase",
+     "cite": "Purchasing Policy, Sole Source Purchases with Federal Dollars"
+    }
+   ],
+   "limits": [],
+   "approver": {
+    "text": "Purchasing approves before the order.",
+    "quote": "must obtain approval from Purchasing before a purchase order number is issued authorizing the purchase",
+    "cite": "Purchasing Policy, Sole Source"
+   },
+   "papers": [],
+   "quote": "Such items may be purchased from a sole/single source without competitive bidding only after the department head obtains written documentation of the sole/single source justification.",
+   "cite": "Purchasing Policy, Sole Source",
+   "source": {
+    "label": "City of Galveston Purchasing Policy",
+    "url": "https://galvestontx.gov/DocumentCenter/View/18367/Purchasing-Policy-Updated-for-2024",
+    "dated": "December 21, 2023"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "galvp-emergency",
+   "state": "TX",
+   "gov": "City of Galveston",
+   "entity": null,
+   "use": "rule",
+   "path": "emergency",
+   "name": "Emergencies, City of Galveston",
+   "covers": "Galveston can buy fast to keep city services going or protect public health and safety.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "In working hours, call purchasing right away.",
+     "quote": "The using department will immediately notify Purchasing by telephone",
+     "cite": "Purchasing Policy, Emergency Purchases"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Emergency purchases are those needed to avoid interruption in City Services or to protect public health and safety.",
+   "cite": "Purchasing Policy, Emergency Purchases",
+   "source": {
+    "label": "City of Galveston Purchasing Policy",
+    "url": "https://galvestontx.gov/DocumentCenter/View/18367/Purchasing-Policy-Updated-for-2024",
+    "dated": "December 21, 2023"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "moccp-coop",
+   "state": "TX",
+   "gov": "City of Missouri City",
+   "entity": null,
+   "use": "rule",
+   "path": "coop",
+   "name": "Co-op contracts, City of Missouri City",
+   "covers": "Missouri City can buy through co-ops, and that meets the state’s bidding law.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Purchasing confirms the agreement is in place.",
+     "quote": "Using departments are requested to contact the Purchasing Division to determine that proper Interlocal Contracts are in place",
+     "cite": "Procurement Policy § 3-106"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Purchases of goods and services through co-ops satisfy any state law requiring the City to seek competitive bids for the purchase of the goods or services.",
+   "cite": "Procurement Policy § 3-106",
+   "source": {
+    "label": "City of Missouri City Procurement Policy",
+    "url": "https://missouricitytx.gov/DocumentCenter/View/6808/Purchasing-Policy-30117?bidId=",
+    "dated": "March 1, 2017"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "rosen-coop",
+   "state": "TX",
+   "gov": "City of Rosenberg",
+   "entity": null,
+   "use": "rule",
+   "path": "coop",
+   "name": "Co-op contracts, City of Rosenberg",
+   "covers": "Rosenberg can buy through co-ops, and that meets the state’s bidding law.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Procurement confirms the agreement is in place.",
+     "quote": "Using departments are requested to contact the Procurement Department to determine that proper Interlocal Contracts are in place",
+     "cite": "Procurement Policies § 3-106"
+    },
+    {
+     "text": "Over $50,000, procurement takes a closer look at the value.",
+     "quote": "Cooperative procurement requests over $50,000 shall receive extra analysis",
+     "cite": "Procurement Policies § 3-106"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Purchases of goods and services through co-ops satisfy any state law requiring the City to seek competitive bids for the purchase of the goods or services.",
+   "cite": "Procurement Policies § 3-106",
+   "source": {
+    "label": "City of Rosenberg Procurement Policies and Procedures",
+    "url": "https://rosenbergtx.gov/DocumentCenter/View/5668/Procurement-Policy---May-7-2024?bidId=",
+    "dated": "May 7, 2024"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "rosen-emergency",
+   "state": "TX",
+   "gov": "City of Rosenberg",
+   "entity": null,
+   "use": "rule",
+   "path": "emergency",
+   "name": "Emergencies, City of Rosenberg",
+   "covers": "Rosenberg’s emergency purchases are exempt from its standard steps if they meet the state’s exemption.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Emergency purchases are exempt from standard procurement procedures and must qualify for exemption as outlined in LGC 252.022.",
+   "cite": "Procurement Policies, Definitions",
+   "source": {
+    "label": "City of Rosenberg Procurement Policies and Procedures",
+    "url": "https://rosenbergtx.gov/DocumentCenter/View/5668/Procurement-Policy---May-7-2024?bidId=",
+    "dated": "May 7, 2024"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "freep-emergency",
+   "state": "TX",
+   "gov": "City of Freeport",
+   "entity": null,
+   "use": "rule",
+   "path": "emergency",
+   "name": "Emergencies, City of Freeport",
+   "covers": "A Freeport department head can go ahead with an emergency purchase.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "At $3,000 or more, send Finance and the city manager the reasons and invoices.",
+     "quote": "If the cost is $3,000 or more, the Department Head shall send a confirmation requisition",
+     "cite": "Purchasing Policy, Emergency"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "In an emergency, the Department Head may proceed with an emergency acquisition.",
+   "cite": "Purchasing Policy, Emergency",
+   "source": {
+    "label": "City of Freeport Purchasing Policy",
+    "url": "https://www.freeporttx.gov/media/pdf/Financial%20Documents/Policy%20Docs/Purchasing%20Policy%202025.pdf",
+    "dated": "November 3, 2025"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "freep-coop",
+   "state": "TX",
+   "gov": "City of Freeport",
+   "entity": null,
+   "use": "rule",
+   "path": "coop",
+   "name": "State and co-op contracts, City of Freeport",
+   "covers": "Freeport can buy through state contracts and co-ops such as H-GAC to meet the bidding law.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "The City Council approved the agreement.",
+     "quote": "The City Council must approve interlocal contracts or agreements with other political subdivisions of this state",
+     "cite": "Purchasing Policy, Interlocal Contracts and Cooperative Purchasing"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "The City of Freeport may satisfy the competitive bid requirement of state law by purchasing goods and services through any of the following, including but not limited to",
+   "cite": "Purchasing Policy, Interlocal Contracts and Cooperative Purchasing",
+   "source": {
+    "label": "City of Freeport Purchasing Policy",
+    "url": "https://www.freeporttx.gov/media/pdf/Financial%20Documents/Policy%20Docs/Purchasing%20Policy%202025.pdf",
+    "dated": "November 3, 2025"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "katyi-sole",
+   "state": "TX",
+   "gov": "Katy Independent School District",
+   "entity": null,
+   "use": "rule",
+   "path": "sole_source",
+   "name": "Only one supplier, Katy ISD",
+   "covers": "Katy ISD can buy a patented item, a book, a utility or a captive part from its only source.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "The vendor signs a sole source affidavit.",
+     "quote": "Vendors claiming sole source status will be asked to provide a written and signed Sole Source Affidavit",
+     "cite": "Purchasing Procedures Manual, Sole Source"
+    }
+   ],
+   "limits": [
+    {
+     "text": "Not for mainframe computers and attachments at $15,000 or more.",
+     "quote": "These exceptions do not apply to main-frame data-processing equipment and peripheral attachments with a single-item purchase price of $15,000 or more.",
+     "cite": "Purchasing Procedures Manual, Sole Source"
+    }
+   ],
+   "approver": {
+    "text": "The purchasing department.",
+    "quote": "Sole source purchases with state and local funds must be approved by the Purchasing Department.",
+    "cite": "Purchasing Procedures Manual, Sole Source"
+   },
+   "papers": [],
+   "quote": "An item for which competition is precluded because of the existence of a patent, copyright, secret process, or monopoly",
+   "cite": "Purchasing Procedures Manual, Sole Source",
+   "source": {
+    "label": "Katy ISD Purchasing Procedures Manual",
+    "url": "https://resources.finalsite.net/images/v1788120556/katyisdorg/zw29xrv9e7sl5p0m6izr/purchasing_procedures_manual.pdf",
+    "dated": "August 30, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "katyi-coop",
+   "state": "TX",
+   "gov": "Katy Independent School District",
+   "entity": null,
+   "use": "rule",
+   "path": "coop",
+   "name": "Co-op contracts, Katy ISD",
+   "covers": "Katy ISD can use a co-op’s contract if the co-op competed it.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Both boards approved the agreement.",
+     "quote": "The interlocal agreement must be authorized by the governing body of each contracting party.",
+     "cite": "Purchasing Procedures Manual, Cooperative Purchasing and Purchasing Alliance Contracts"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Such contracts, if competitively procured by the cooperative administration or a purchasing alliance member, satisfy the requirements under Education Code, Section 44.031",
+   "cite": "Purchasing Procedures Manual, Cooperative Purchasing and Purchasing Alliance Contracts",
+   "source": {
+    "label": "Katy ISD Purchasing Procedures Manual",
+    "url": "https://resources.finalsite.net/images/v1788120556/katyisdorg/zw29xrv9e7sl5p0m6izr/purchasing_procedures_manual.pdf",
+    "dated": "August 30, 2026"
+   },
+   "how": "official",
+   "asks": "Has the board approved this co-op?"
+  },
+  {
+   "id": "gregg-sole",
+   "state": "TX",
+   "gov": "Gregg County",
+   "entity": null,
+   "use": "rule",
+   "path": "sole_source",
+   "name": "Only one supplier, Gregg County",
+   "covers": "Gregg County can buy from the only source once its purchasing agent states there is only one.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "Commissioners court considers and approves it.",
+    "quote": "The statement will be submitted for consideration and approval by the",
+    "cite": "Purchasing Manual, Sole Source Goods and Services"
+   },
+   "papers": [],
+   "quote": "Sole source goods and services require a statement from the Purchasing Agent as to the existence of only one source",
+   "cite": "Purchasing Manual, Sole Source Goods and Services",
+   "source": {
+    "label": "Gregg County Purchasing Manual",
+    "url": "https://greggcounty.texas.gov/assets/main/purchasing/purchasing-manual-adopted-2021.pdf",
+    "dated": "2021"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "gregg-coop",
+   "state": "TX",
+   "gov": "Gregg County",
+   "entity": null,
+   "use": "rule",
+   "path": "coop",
+   "name": "Co-op contracts, Gregg County",
+   "covers": "Gregg County can join a co-op with another government, and buying through it meets the bidding law.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "A local government that purchases goods or services under this subchapter satisfies any state law requiring the local government to seek competitive bids for purchase of goods or services.",
+   "cite": "Purchasing Manual, Cooperative Purchasing",
+   "source": {
+    "label": "Gregg County Purchasing Manual",
+    "url": "https://greggcounty.texas.gov/assets/main/purchasing/purchasing-manual-adopted-2021.pdf",
+    "dated": "2021"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "gregg-dir",
+   "state": "TX",
+   "gov": "Gregg County",
+   "entity": null,
+   "use": "rule",
+   "path": "state",
+   "name": "State technology contracts, Gregg County",
+   "covers": "Gregg County can buy computer equipment through Texas DIR and its vendors.",
+   "things": [
+    "computers",
+    "laptops",
+    "computer equipment"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Get a purchase order before anything is delivered.",
+     "quote": "retrieve a purchase order by the Purchasing Agent before any goods are delivered",
+     "cite": "Purchasing Manual, State Purchasing Programs"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "The County may purchase computer-related equipment through the DIR and its contracted vendors.",
+   "cite": "Purchasing Manual, State Purchasing Programs",
+   "source": {
+    "label": "Gregg County Purchasing Manual",
+    "url": "https://greggcounty.texas.gov/assets/main/purchasing/purchasing-manual-adopted-2021.pdf",
+    "dated": "2021"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
    "id": "ut-building-small",
    "state": "UT",
    "gov": null,
@@ -99806,6 +101709,81 @@
    },
    "how": "official",
    "asks": "The limit was $1,000 until July 1, 2025."
+  },
+  {
+   "id": "cheyp-emergency",
+   "state": "WY",
+   "gov": "City of Cheyenne",
+   "entity": null,
+   "use": "rule",
+   "path": "emergency",
+   "name": "Emergencies, City of Cheyenne",
+   "covers": "Cheyenne’s mayor can authorize purchases past the usual limits when the public is at risk.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "The emergency is real now, not one that might come.",
+     "quote": "the emergency is present, immediate and existing",
+     "cite": "Purchasing Policy, Emergency Procurement"
+    },
+    {
+     "text": "Compete it as far as practicable.",
+     "quote": "with such competition as is practicable under the circumstances",
+     "cite": "Purchasing Policy, Emergency Procurement"
+    }
+   ],
+   "limits": [],
+   "approver": {
+    "text": "The mayor.",
+    "quote": "the Mayor may authorize purchases of goods or services exceeding the prescribed limits",
+    "cite": "Purchasing Policy, Emergency Procurement"
+   },
+   "papers": [],
+   "quote": "the Mayor may authorize purchases of goods or services exceeding the prescribed limits of these Purchasing Procedures",
+   "cite": "Purchasing Policy, Emergency Procurement",
+   "source": {
+    "label": "City of Cheyenne Purchasing Policy",
+    "url": "https://www.cheyennecity.org/files/sharedassets/public/v/1/departments/city-treasurer/purchasing/city-of-cheyenne-purchasing-policy.pdf",
+    "dated": "May 2023"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "cheyp-sole",
+   "state": "WY",
+   "gov": "City of Cheyenne",
+   "entity": null,
+   "use": "rule",
+   "path": "sole_source",
+   "name": "Only one supplier, City of Cheyenne",
+   "covers": "Cheyenne can buy from a sole or single source with a written justification.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Over $75,000, extra approval steps apply.",
+     "quote": "must follow additional procedures from the approval process",
+     "cite": "Purchasing Policy, Sole/Single Source"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "The Purchasing Manager reserves the right to research the sole/single source to confirm there are no other vendors on the open market that can provide the goods or services.",
+   "cite": "Purchasing Policy, Sole/Single Source",
+   "source": {
+    "label": "City of Cheyenne Purchasing Policy",
+    "url": "https://www.cheyennecity.org/files/sharedassets/public/v/1/departments/city-treasurer/purchasing/city-of-cheyenne-purchasing-policy.pdf",
+    "dated": "May 2023"
+   },
+   "how": "official",
+   "asks": null
   }
  ],
  "missing": [

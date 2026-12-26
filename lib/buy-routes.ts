@@ -97,6 +97,8 @@ export function routesOf(state: string, gov: string | null, entity: EntityType |
   const routes = DATA.routes.filter((r) => r.state === code && r.gov === gov && (gov !== null || !entity || !r.entity || r.entity === entity));
   return gov === null && entity === "school_district" ? forSchoolDistrict(routes) : routes;
 }
+/** Every record on file, for every state. */
+export const allRoutes = (): readonly BuyRoute[] => DATA.routes;
 export const missingFor = (state: string, gov: string | null) => DATA.missing.filter((m) => m.state === state.toUpperCase() && m.gov === gov).map((m) => m.text);
 /** Whether state law, as Agora read it, sets a dollar limit for goods. Where it doesn't, the city's or county's own rules do.
  * Wisconsin's figures for goods bind its towns, and leave cities and villages to their own rules. */

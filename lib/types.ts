@@ -382,6 +382,8 @@ export interface PolicyRule {
   who?: string | null;
   /** The approver is an elected body, so it takes a vote. */
   elected?: boolean;
+  /** Where it only matters on one kind of route: a co-op's contract, or the agency's own competition. */
+  route?: "coop" | "open";
   text: string;
   quote: string | null;
   source: RuleSource;

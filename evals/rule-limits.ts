@@ -7,7 +7,7 @@ import { INDEX_FILE, documentIndex } from "../scripts/document-index-build";
 import { allRoutes, deepStates, fitRoutes, limitsFor, localGovs, missingFor, routesOf, waysFor } from "../lib/buy-routes";
 import { ceilingOf, rulesFor, stateFigure } from "../lib/buying-rules";
 import { homeRuleDoubt, homeRuleIn, homeRuleOf, homeRuleStates } from "../lib/home-rule";
-import { LOCAL_POLICIES } from "../lib/local-rules";
+import { heldPolicy, LOCAL_POLICIES } from "../lib/local-rules";
 import { agenciesIn, METROS, readIn } from "../lib/metros";
 import { factIds } from "../lib/route-facts";
 import { askerFor, askerOf, askersIn, ladderOf, rungAmount, stackOf, type Ladder } from "../lib/rule-lanes";
@@ -45,6 +45,43 @@ const named = (name: string, state: string, entity_type: EntityType = "municipal
 const lines = (l: Ladder) => l.rungs.map((r) => `${rungAmount(r)}: ${r.title} (${r.by.join("+") || "unread"}, ${r.approver?.who ?? "approver not on file"})`).join("\n");
 
 export const RULE_LIMIT_CASES: Case[] = [
+  {
+    id: "limits.guard.elsewhere",
+    task: "rules_read",
+    title: "Governments outside the three metros, and four states' own agencies, answer from what was read, and say what wasn't",
+    canned: {},
+    run: async () => {
+      const head = (name: string, state: string, entity: EntityType = "municipality") => {
+        const l = ladderOf({ asker: named(name, state, entity)!, ...LOOK });
+        return `${l.head} ${l.note}`;
+      };
+      const agency = (state: string) => {
+        const l = ladderOf({ asker: askersIn(state).find((a) => a.entity === "state_agency")!, ...LOOK });
+        return `${l.head} ${l.note}`;
+      };
+      const more = LOCAL_POLICIES.filter((p) => !p.metro);
+      return {
+        portland: head("City of Portland", "OR"),
+        borough: head("Matanuska-Susitna Borough", "AK", "county"),
+        charleston: head("Charleston County", "SC", "county"),
+        sameName: [heldPolicy({ name: "Wayne County", state: "OH" }), heldPolicy({ name: "City of Portland", state: "ME" }), heldPolicy({ name: "Greenville County", state: "NC" })].map((p) => p?.agency ?? "unread").join(),
+        jersey: String(heldPolicy({ name: "Matanuska-Susitna Borough", state: "NJ" })?.agency),
+        wisconsin: agency("WI"),
+        alaska: agency("AK"),
+        connecticut: agency("CT"),
+        unlisted: more.filter((p) => !p.missing.length && !p.notes.length && p.agency !== "Greenville County").map((p) => p.agency).join(),
+        unsourced: more.flatMap((p) => p.rules).filter((r) => !r.quote || !r.source.url?.startsWith("https://")).map((r) => r.id).join(),
+      };
+    },
+    expect: [
+      is<S>("Portland's own $250,000 line for goods", (v) => /up to \$25,000 without quotes/.test(v.portland!) && /Over \$250,000, it takes a formal bid/.test(v.portland!)),
+      is<S>("an Alaska borough answered as a county, from its own guide", (v) => /three quotes/.test(v.borough!) && /Over \$25,000/.test(v.borough!) && v.jersey === "undefined"),
+      is<S>("no bid limit claimed where a county's ordinance leaves it to rules nobody has read", (v) => /hasn't read in full/.test(v.charleston!)),
+      is<S>("no other state's government of the same name to borrow these rules", (v) => v.sameName === "unread,unread,unread"),
+      is<S>("a limit for each state's own agencies", (v) => /no bid up to \$5,000/.test(v.wisconsin!) && [v.alaska, v.connecticut].every((x) => /Over \$100,000, it asks for a formal bid/.test(x!))),
+      is<S>("a source and a quote behind every line", (v) => v.unsourced === "" && v.unlisted === ""),
+    ],
+  },
   {
     id: "limits.guard.oklahoma",
     task: "rules_read",
@@ -398,8 +435,8 @@ export const RULE_LIMIT_CASES: Case[] = [
         unnamed: chair(gov("Madison", "WI"), 5_000, "wi-t-small-1"),
         board: `${chair(board, 20_000, "al-small")} ${chair(board, 20_000, "al-sch-small")}`,
         boardAnswer: `${ask(board, "office chairs", 35_000).kind} ${ask(board, "office chairs", 45_000).answer}`,
-        home: ask(gov("City of Albuquerque", "NM"), "office chairs", 90_000).answer,
-        homeNote: ask(gov("City of Albuquerque", "NM"), "office chairs", 90_000).notes.join(" "),
+        home: ask(gov("City of Las Cruces", "NM"), "office chairs", 90_000).answer,
+        homeNote: ask(gov("City of Las Cruces", "NM"), "office chairs", 90_000).notes.join(" "),
         third: chair(gov("Erie County", "PA", "county", 270_000), 12_000, "pa-county-small"),
         second: chair(gov("Allegheny County", "PA", "county", 1_258_000), 12_000, "pa-county-small"),
         lancaster: chair(gov("Lancaster County", "PA", "county", 560_000), 12_000, "pa-county-small"),
@@ -434,7 +471,7 @@ export const RULE_LIMIT_CASES: Case[] = [
       return {
         irving: big(gov("City of Irving", "TX", "municipality", 258_000)),
         texasCounty: big(county("Collin County", "TX")),
-        santaFe: big(gov("City of Santa Fe", "NM")),
+        lasCruces: big(gov("City of Las Cruces", "NM")),
         roswell: big(gov("City of Roswell", "NM")),
         losAlamos: homeRuleOf(county("Los Alamos County", "NM")),
         charleston: big(gov("City of Charleston", "WV"), works),
@@ -462,7 +499,7 @@ export const RULE_LIMIT_CASES: Case[] = [
     },
     expect: [
       is<S>("a Texas city's charter may control, so its no is a probably, and a Texas county's is firm", (v) => v.irving!.startsWith("Probably not without a bid") && /hasn't confirmed whether this one does/.test(v.irving!) && v.texasCounty!.startsWith("Not without a bid")),
-      is<S>("New Mexico's official list settles it: Santa Fe is on it and Roswell isn't", (v) => /^Probably not.*has home rule/.test(v.santaFe!) && v.roswell!.startsWith("Not without a bid") && v.losAlamos === "yes"),
+      is<S>("New Mexico's official list settles it: Las Cruces is on it and Roswell isn't", (v) => /^Probably not.*has home rule/.test(v.lasCruces!) && v.roswell!.startsWith("Not without a bid") && v.losAlamos === "yes"),
       is<S>("bidding law holds in West Virginia, Iowa, South Dakota and Minnesota whatever a charter says", (v) => v.ames === "firm" && [v.charleston, v.rapid, v.duluth].every((x) => x!.startsWith("Not without a bid"))),
       is<S>("Longmont has home rule, Weld County has it, and Larimer County doesn't", (v) => /^Probably not.*has home rule/.test(v.longmont!) && v.weld === "yes" && v.larimer === "firm"),
       is<S>("the lists Illinois and Pennsylvania keep are matched by name and kind, and a township's name alone isn't proof", (v) => v.naperville === "yes" && v.saint === "yes" && v.smallIllinois === "no" && v.pennsylvania === "yes possible no yes possible" && /has home rule/.test(v.allentown!)),

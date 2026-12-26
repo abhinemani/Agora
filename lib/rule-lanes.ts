@@ -6,7 +6,7 @@ import { govSlug, limitsFor } from "./buy-routes";
 import { bandFor, federalMicro, reaches, ruleAt, rulesAt, rulesFor, rulesOwner, stepAt, type ItemLimits, type RuleSet } from "./buying-rules";
 import { findGovernment, getGovernment, peopleIn } from "./directory";
 import { homeRuleIn, homeRuleOf } from "./home-rule";
-import { heldPolicy, LOCAL_POLICIES, stateLaw } from "./local-rules";
+import { heldPolicy, LOCAL_POLICIES, localGap, stateLaw } from "./local-rules";
 import { AS, aGov, plainFlags, theGov, type AsKind } from "./route-words";
 import { READ_ONCE, ruleMap, ruleSteps, type RuleLine, type RuleMap } from "./rule-map";
 import { stateRule } from "./state-rules";
@@ -53,7 +53,10 @@ export interface Asker {
   population?: number | null;
 }
 
-const KIND: Record<string, string> = { municipality: "city", county: "county", school_district: "school district" };
+const KIND: Record<string, string> = { municipality: "city", county: "county", school_district: "school district", special_district: "special district", higher_education: "college" };
+
+/** The kinds the state laws on file speak to. A water, transit or college district is answered once its own rules are read. */
+const BY_LAW = new Set<EntityType>(["municipality", "county", "school_district"]);
 
 /** Everyone the page can answer for: the governments whose rules are read, and any city, county or school district of a state. */
 export function askersIn(code: string): Asker[] {
@@ -67,9 +70,10 @@ export function askersIn(code: string): Asker[] {
 export function askerOf(key: string): Asker | null {
   if (!key.startsWith("gov_")) return askersIn(key.slice(0, 2).toUpperCase()).find((x) => x.key === key.toLowerCase()) ?? null;
   const g = getGovernment(key);
-  if (!g || !KIND[g.entity_type] || !stateRule(g.state)) return null;
+  if (!g || !stateRule(g.state)) return null;
   const held = heldPolicy({ name: g.name, state: g.state });
   if (held) return askerOf(`${g.state.toLowerCase()}.${govSlug(held.agency)}`);
+  if (!BY_LAW.has(g.entity_type)) return null;
   return { key: g.id, state: g.state, name: g.name, said: theGov(g.name), entity: g.entity_type, read: false, named: true, population: g.entity_type === "school_district" ? null : (g.population ?? null) };
 }
 
@@ -78,7 +82,7 @@ export function askerOf(key: string): Asker | null {
 export function askerFor(b: Buyer): Asker | null {
   const g = findGovernment(b);
   const known = g ? askerOf(g.id) : null;
-  if (known || !KIND[b.entity_type] || !stateRule(b.state)) return known;
+  if (known || !BY_LAW.has(b.entity_type) || !stateRule(b.state)) return known;
   return { key: "", state: b.state, name: b.name, said: theGov(b.name), entity: b.entity_type, read: false, named: true, population: b.population };
 }
 
@@ -292,9 +296,11 @@ export function ladderOf(q: { asker: Asker; grant: boolean; coop: boolean }): La
   const see = (total: number) => stackOf({ asker, item: "", total, grant, coop });
   const first = see(1);
   const policy = heldPolicy({ name: asker.name, state: asker.state });
+  const sought = policy ? null : localGap(asker.state, asker.name);
   const quotesUnread = Boolean(policy && !policy.rules.some((r) => r.kind === "quotes" && r.from !== null));
+  const bidUnread = Boolean(policy && !policy.rules.some((r) => r.kind === "formal" && r.from !== null));
   const cuts = [
-    ...first.lanes.flatMap((l) => l.spans.filter((s) => s.from > 0 && !(quotesUnread && l.id === "local" && s.need === "quotes")).map((s) => ({ from: s.from, above: s.above }))),
+    ...first.lanes.flatMap((l) => l.spans.filter((s) => s.from > 0 && !(bidUnread && l.id === "local" && s.need === "formal") && !(quotesUnread && l.id === "local" && s.need === "quotes")).map((s) => ({ from: s.from, above: s.above }))),
     ...(policy?.rules ?? []).filter((r) => r.kind === "approval" && r.from).map((r) => ({ from: r.from!, above: r.above })),
   ].sort((a, b) => a.from - b.from || Number(a.above) - Number(b.above));
   const starts = [{ from: 0, above: false }, ...cuts].filter((c, i, all) => !i || c.from !== all[i - 1].from || c.above !== all[i - 1].above);
@@ -302,7 +308,7 @@ export function ladderOf(q: { asker: Asker; grant: boolean; coop: boolean }): La
   starts.forEach((c, i) => {
     const next = starts[i + 1] ?? null;
     const s = see(!next ? c.from * 2 || 1 : next.from === c.from ? c.from : (c.from + next.from) / 2);
-    const r = rungOf(s, c, next, quotesUnread, coop, state);
+    const r = rungOf(s, c, next, { quotes: quotesUnread, bid: bidUnread }, coop, state);
     const last = rungs.at(-1);
     if (last && last.title === r.title && last.need === r.need && last.text === r.text && last.by.join() === r.by.join() && last.approver?.who === r.approver?.who) Object.assign(last, { to: r.to, through: r.through });
     else rungs.push(r);
@@ -315,7 +321,7 @@ export function ladderOf(q: { asker: Asker; grant: boolean; coop: boolean }): La
   const head = headOf(asker, state, rungs, grant, coop);
   if (shared) for (const r of rungs) r.doubt = null;
   const silent = !asker.read && first.lanes[1].status === "silent";
-  return { asker, state, rungs, doubt: shared, lanes: first.lanes, research: silent ? { quotes: plainFlags(row.quotes), formal_bid: plainFlags(row.formal_bid), source: plainFlags(row.threshold_source) } : null, coop: coop ? see(1_000_000).map.lines.filter((l) => /coop/.test(l.id) && (l.layer === "agency" || l.layer === "state")) : [], ...head, missing: [...(policy ? policy.missing : [`${cap(whose(asker.said))} own purchasing rules: where quotes and bids start, and who approves.`]), ...(policy && gap && !coop ? [gap.to === null ? "Who approves a purchase, at any amount." : `Who approves a purchase ${gap.through ? "of" : "under"} ${usd(gap.to)}${gap.through ? " or less" : ""}.`] : [])] };
+  return { asker, state, rungs, doubt: shared, lanes: first.lanes, research: silent ? { quotes: plainFlags(row.quotes), formal_bid: plainFlags(row.formal_bid), source: plainFlags(row.threshold_source) } : null, coop: coop ? see(1_000_000).map.lines.filter((l) => /coop/.test(l.id) && (l.layer === "agency" || l.layer === "state")) : [], ...head, missing: [...(policy ? policy.missing : [`${cap(whose(asker.said))} own purchasing rules: where quotes and bids start, and who approves.${sought ? ` Agora looked on ${day(sought.looked_on)}. ${sought.found}` : ""}`]), ...(policy && gap && !coop ? [gap.to === null ? "Who approves a purchase, at any amount." : `Who approves a purchase ${gap.through ? "of" : "under"} ${usd(gap.to)}${gap.through ? " or less" : ""}.`] : [])] };
 }
 
 /** "Up to $3,000", "Over $3,000, up to $100,000", "$50,000 or more". */
@@ -327,14 +333,16 @@ export function rungAmount(r: Pick<Rung, "from" | "above" | "to" | "through">): 
   return `${r.above ? "Over" : "From"} ${usd(r.from)}, ${end}`;
 }
 
-function rungOf(s: Stack, c: { from: number; above: boolean }, next: { from: number; above: boolean } | null, quotesUnread: boolean, coop: boolean, state: string): Rung {
+function rungOf(s: Stack, c: { from: number; above: boolean }, next: { from: number; above: boolean } | null, unread: { quotes: boolean; bid: boolean }, coop: boolean, state: string): Rung {
   const { asker, lanes, map } = s;
   const [fed, law, local] = lanes;
-  const blank = asker.read && quotesUnread && s.settled !== "formal";
+  // Where the government's own line hasn't been found, its lane says nothing here, and a law on file still does.
+  const noBid = asker.read && unread.bid && s.settled === "formal";
+  const blank = noBid || (asker.read && unread.quotes && s.settled !== "formal");
   // An unread government gets what the law alone asks for. The engine's typical figures stay out of a list of limits.
   const known = lanes.map((l) => (l === local && blank ? null : l.need)).filter((n): n is Need => n !== null);
   const strictest = known.sort((a, b) => RANK[b] - RANK[a])[0] ?? null;
-  const own: Need | null = asker.read ? (blank ? (fed.need === "quotes" ? "quotes" : null) : fed.need === "quotes" && s.settled === "none" ? "quotes" : s.settled) : strictest;
+  const own: Need | null = noBid ? strictest === "formal" ? "formal" : null : asker.read ? (blank ? (fed.need === "quotes" ? "quotes" : null) : fed.need === "quotes" && s.settled === "none" ? "quotes" : s.settled) : strictest;
   const setters = lanes.filter((l) => own !== null && own !== "none" && l.need === own && !(l === local && blank));
   const by = setters.length ? setters : own === "none" ? (local.need === "none" ? [local] : law.need === "none" ? [law] : [fed]) : [];
   const approval = map.approver_known ? map.lines.find((l) => l.layer === "approval") : undefined;
@@ -346,7 +354,7 @@ function rungOf(s: Stack, c: { from: number; above: boolean }, next: { from: num
     : own === "quotes" ? { title: local.need === "quotes" && !blank ? s.map.method.replace(/^No quotes needed$/, "Quotes") : law.need === "quotes" ? law.asks : "Quotes, or a bid", text: says?.why ?? "" }
     : own === "none" && asker.read ? { title: "No quotes needed", text: says?.why ?? "" }
     : own === "none" ? { title: law.need === "none" ? "No state bid" : "No quotes for the grant", text: `${says?.why ?? ""} ${cap(whose(asker.said))} own limit may be lower.` }
-    : blank ? { title: "Ask whether quotes are needed", text: `No formal bid at this size. Agora hasn't read where ${rulesName(asker)} starts asking for quotes.` }
+    : blank && !noBid ? { title: "Ask whether quotes are needed", text: `No formal bid at this size. Agora hasn't read where ${rulesName(asker)} starts asking for quotes.` }
     : { title: "Ask purchasing", text: `Agora found no ${state} dollar limit for this, and hasn't read the ${kind}'s own.` };
   const onContract = {
     title: own === null ? "Ask purchasing" : "Order from the contract",
@@ -360,6 +368,7 @@ function rungOf(s: Stack, c: { from: number; above: boolean }, next: { from: num
     approver: approval ? { who: map.approver, vote: map.vote, text: approval.text, source: approval.source } : null,
   };
 }
+const day = (d: string) => new Date(`${d}T12:00:00Z`).toLocaleDateString("en-US", { month: "long", day: "numeric", year: "numeric", timeZone: "UTC" });
 const rulesName = (a: Asker) => a.name.replace(/^(City and County|City|Town) of /, "");
 
 function headOf(asker: Asker, state: string, rungs: Rung[], grant: boolean, coop: boolean): { head: string; note: string } {
@@ -384,5 +393,7 @@ function headOf(asker: Asker, state: string, rungs: Rung[], grant: boolean, coop
   if (!asker.read) return free ? { head: say(`${some}${state} law asks for no bid ${free}.`), note: `${bidAt ? `${bidAt}, it asks for a formal bid.` : ""}${maybe}${unread}`.trim() } : { head: "Agora can't say yet.", note: `It found no dollar limit in ${state} law for everyday goods, so ${whose(asker.said)} own rules decide, and Agora hasn't read them.` };
   const after = bidAt ? `${bidAt}, it takes a formal bid, or a contract someone has already bid.` : "";
   if (free) return { head: say(`${lead ? asker.said : me} can buy ${free} without quotes.`), note: `Above that, it asks for quotes. ${after}` };
+  if (!bid) return { head: say(`${lead ? asker.said : me} has rules Agora hasn't read in full.`), note: "What was found is below. Ask purchasing for the rest." };
+  if (rungs[0].need === "quotes") return { head: say(`${lead ? asker.said : me} can buy ${bid.above ? "up to" : "under"} ${usd(bid.from)} without a formal bid.`), note: `It asks for ${/^(One|Two|Three|Four) quotes?$/.test(rungs[0].title) ? `at least ${rungs[0].title.toLowerCase()}` : "quotes"}, however small the purchase. ${after}` };
   return { head: say(`${lead ? asker.said : me} can buy ${bid ? `${bid.above ? "up to" : "under"} ${usd(bid.from)}` : ""} without a formal bid.`), note: `Agora hasn't read where it starts asking for quotes. ${after}` };
 }

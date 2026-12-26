@@ -2652,7 +2652,7 @@ export const CASES: Case[] = [
         const problem = rulesProblem(rulesFromPolicy(p).rules);
         if (problem) bad.push(`${p.agency}: ${problem}`);
         for (const r of p.rules) {
-          if (!r.quote && r.source.how !== "excerpt") bad.push(`${r.id} has no quote`);
+          if (!r.quote && r.source.how !== "excerpt" && r.source.how !== "once") bad.push(`${r.id} has no quote`);
           if (!r.source.url) bad.push(`${r.id} has no address`);
         }
       }

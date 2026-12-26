@@ -73,7 +73,7 @@ const cite = (s: RuleSource, quote: string | null): CheckSource => ({ label: s.d
 const unread = (r: PolicyRule) => r.source.how === "excerpt";
 /** Said beside a rule Agora's research read and nobody has opened a second time. */
 export const READ_ONCE = "Agora read this once and hasn't checked it a second time.";
-const flagged = (r: PolicyRule) => (unread(r) ? `${r.text} Agora saw this only in a search result, so check it before relying on it.` : r.source.how === "once" ? `${r.text} ${READ_ONCE}` : r.text);
+const flagged = (r: PolicyRule) => (unread(r) ? `${r.text} Agora saw this only in a search result, so check it before relying on it.` : r.source.how === "once" ? `${r.text} ${r.quote ? READ_ONCE : "Agora read this once and didn't keep the exact words, so check it before relying on it."}` : r.text);
 
 export function ruleMap(f: RuleFacts): RuleMap {
   const { total } = f;
@@ -154,7 +154,7 @@ export function ruleMap(f: RuleFacts): RuleMap {
   }
 
   // 5. Who signs. An approval written for co-op purchases only counts on one.
-  const reached = total === null ? [] : (policy?.rules ?? []).filter((r) => r.kind === "approval" && reaches(total, r.from!, r.above) && (f.route === "coop" ? r.route !== "open" : !coopOnly(r))).sort((a, b) => b.from! - a.from!);
+  const reached = total === null ? [] : (policy?.rules ?? []).filter((r) => r.kind === "approval" && reaches(total, r.from!, r.above) && (f.route === "coop" ? r.route !== "open" : !coopOnly(r))).sort((a, b) => b.from! - a.from! || Number(b.above) - Number(a.above));
   const top = reached[0] ?? null;
   const vote = Boolean(top?.elected);
   const approver = policy ? (top?.who ?? "Purchasing") : band.approver;

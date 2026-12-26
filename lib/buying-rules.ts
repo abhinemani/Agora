@@ -26,6 +26,8 @@ export interface RuleSet extends BuyingRules {
   policy?: Policy;
   /** The figures the policy doesn't give, where a typical one stands in. */
   assumed?: Threshold[];
+  /** Whose bid figure stands in for one the policy doesn't give: a law's, by name. */
+  bid_by?: string;
   /** What the rules on file say about this very purchase (limitsFor in lib/buy-routes.ts), already worked into the figures. */
   limits?: ItemLimits;
 }
@@ -156,7 +158,12 @@ export const ceilingOf = (l: ItemLimits) => edge(Math.max(...l.steps.map((s) => 
 function withLimits(rules: RuleSet, limits: ItemLimits | null): RuleSet {
   if (!limits || rules.basis === "agency" || rules.basis === "demo") return rules;
   // A read government keeps its own amounts, but a law on how a profession is chosen still binds it.
-  if (rules.basis === "read" && limits.whose === "law") return limits.closed ? { ...rules, limits: { ...limits, steps: [], sure: false, doubt: null, exempt: null, coop: null } } : rules;
+  if (rules.basis === "read" && limits.whose === "law") {
+    // Where its own bid line hasn't been found, the law's stands in before a typical one.
+    const cap = rules.assumed?.includes("bid") && limits.steps.length ? ceilingOf(limits) : null;
+    const own = cap ? { ...rules, bid_threshold: Math.max(cap.from, rules.quote_threshold), above: { quotes: rules.above?.quotes ?? false, bid: cap.above }, bid_by: limits.name } : rules;
+    return limits.closed ? { ...own, limits: { ...limits, steps: [], sure: false, doubt: null, exempt: null, coop: null } } : own;
+  }
   if ((rules.basis === "read") !== (limits.whose === "own")) return rules;
   if (!limits.steps.length) return { ...rules, limits };
   const bid = ceilingOf(limits);
@@ -216,7 +223,7 @@ export const fromPhrase = (from: number, above = false) => (above ? `over ${mone
 
 /** The last written rule of a kind that an amount has reached. */
 export const ruleAt = (policy: Policy | undefined, kind: PolicyRule["kind"], total: number): PolicyRule | null =>
-  policy?.rules.filter((r) => r.kind === kind && r.from !== null && reaches(total, r.from, r.above)).sort((a, b) => b.from! - a.from!)[0] ?? null;
+  policy?.rules.filter((r) => r.kind === kind && r.from !== null && reaches(total, r.from, r.above)).sort((a, b) => b.from! - a.from! || Number(b.above) - Number(a.above))[0] ?? null;
 
 /** The same rules, with the number of quotes a written policy asks for at this amount. */
 export function rulesAt(rules: RuleSet, total: number | null): RuleSet {
@@ -258,8 +265,8 @@ function writtenBand(total: number, rules: RuleSet, onContract: boolean): BandRu
   const { policy, assumed = [], above } = rules;
   const who = rulesOwner(rules);
   const approver = ruleAt(policy, "approval", total)?.who ?? "Purchasing";
-  const said = (kind: PolicyRule["kind"], gap: Threshold, or: string) => ruleAt(policy, kind, total)?.text ?? (assumed.includes(gap) ? `Agora hasn't found ${who}'s figure here, so a typical one is used. ${or}` : or);
-  if (reaches(total, rules.bid_threshold, above?.bid)) return { band: "formal", text: said("formal", "bid", `A formal bid is typical at ${fromPhrase(rules.bid_threshold, above?.bid)}.`), approver };
+  const said = (kind: PolicyRule["kind"], gap: Threshold, or: string) => ruleAt(policy, kind, total)?.text ?? (assumed.includes(gap) ? `Agora hasn't found ${who}'s figure here, so ${gap === "bid" && rules.bid_by ? `${rules.bid_by}'s` : "a typical one"} is used. ${or}` : or);
+  if (reaches(total, rules.bid_threshold, above?.bid)) return { band: "formal", text: said("formal", "bid", `${rules.bid_by ? "A formal bid starts" : "A formal bid is typical"} at ${fromPhrase(rules.bid_threshold, above?.bid)}.`), approver };
   if (!reaches(total, rules.quote_threshold, above?.quotes)) return { band: "quick_buy", text: said("discretion", "quotes", `Quotes start at ${fromPhrase(rules.quote_threshold, above?.quotes)}.`), approver };
   if (onContract) return { band: "contract_po", text: `${who}'s formal bids start at ${fromPhrase(rules.bid_threshold, above?.bid)}, and a contract already in place covers this order.`, approver };
   return { band: "quotes", text: said("quotes", "quotes", `Quotes are typical at ${fromPhrase(rules.quote_threshold, above?.quotes)}.`), approver };

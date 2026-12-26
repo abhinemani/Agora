@@ -7,6 +7,7 @@
 // A new government goes here only with its document read and quoted. Anyone else's rules are read on /rules
 // (lib/policy-read.ts) and kept with the agency's settings. Client-safe.
 
+import { DFW_GAPS, DFW_POLICIES } from "./local-rules-dfw";
 import type { Buyer, EntityType, Policy, PolicyRule, RuleSource } from "./types";
 
 const READ_ON = "2026-12-25";
@@ -45,6 +46,15 @@ export interface LocalPolicy extends Policy {
   metro: "Dallas" | "Denver" | "Phoenix";
   /** The document that carries most of it. */
   main: RuleSource;
+}
+
+/** A government whose rules were looked for and not found: what was tried, and the page a person can open. */
+export interface LocalGap {
+  agency: string;
+  state: string;
+  looked_on: string;
+  found: string;
+  url: string;
 }
 
 /** All of them, in the order the page lists them. */
@@ -102,7 +112,7 @@ export const LOCAL_POLICIES: LocalPolicy[] = [
       { id: "arl-council", kind: "approval", from: 100_000, above: true, who: "City council", elected: true, text: "The city council approves every purchase over $100,000.", quote: "City Council approval, which is required for all purchases greater than $100,000.", source: ARLINGTON },
       { id: "arl-coop", kind: "coop", from: null, above: false, text: "The city council approves each new co-op agreement. Over $100,000, the procurement office compares prices among co-ops first.", quote: "Before entering into any new agreement, the O.P. researches and recommends cooperatives to City Council for approval.", source: ARLINGTON },
     ],
-    missing: ["Who approves a purchase of $3,000 or less.", "Which co-ops the city council has approved. The city's contract list shows 89 contracts made through one."],
+    missing: ["Which co-ops the city council has approved. The city's contract list shows 89 contracts made through one."],
     notes: ["Two older pages on the city's site still give $50,000 as the bid limit: its purchasing questions and answers, and its 2024 Procurement Manual. Agora uses the policy, which is newer and matches the state's current figure."],
   },
   {
@@ -144,6 +154,7 @@ export const LOCAL_POLICIES: LocalPolicy[] = [
     missing: ["Which co-ops the county has signed agreements with."],
     notes: ["For a co-op contract of exactly $100,000, one section sends it to the Commissioners Court and another only above $100,000. Agora uses the stricter one."],
   },
+  ...DFW_POLICIES,
   {
     agency: "City and County of Denver", state: "CO", entity: "municipality", metro: "Denver", read_on: READ_ON, main: DENVER_CODE,
     rules: [
@@ -237,13 +248,18 @@ export const STATE_LAW: Record<string, StateLaw[]> = {
   ],
 };
 
-const plain = (s: string) => s.toLowerCase().replace(/^(the )?(city and county|city|town|county) of /, "").replace(/[^a-z ]/g, "").replace(/\s+/g, " ").trim().replace(/^ft /, "fort ");
+const plain = (s: string) => s.toLowerCase().replace(/^(the )?(city and county|city|town|county) of /, "").replace(/[^a-z ]/g, "").replace(/\s+/g, " ").trim().replace(/^ft /, "fort ").replace(/ independent school district$/, " isd");
+/** "Dallas County", and not "Denton County Transportation Authority". */
+const isCounty = (name: string) => /\bcounty\b/i.test(name) && !/^city and county/i.test(name) && !/\b(district|authority|college|hospital|department|office|isd|mud)\b/i.test(name);
 
 /** The held policy for a government, by its name and state together: there is a Dallas County in five states. */
 export function heldPolicy(b: Partial<Pick<Buyer, "name" | "state">> | null | undefined): LocalPolicy | null {
   if (!b?.name || !b.state) return null;
-  const county = /\bcounty\b/i.test(b.name) && !/^city and county/i.test(b.name);
+  const county = isCounty(b.name);
   return LOCAL_POLICIES.find((p) => p.state === b.state && (p.entity === "county") === county && plain(p.agency) === plain(b.name!)) ?? null;
 }
+
+/** What Agora tried for a government whose rules it hasn't read, or null where nobody has looked. */
+export const localGap = (state: string, name: string): LocalGap | null => DFW_GAPS.find((g) => g.state === state && plain(g.agency) === plain(name)) ?? null;
 
 export const stateLaw = (state: string | null | undefined, entity: EntityType): StateLaw[] => (STATE_LAW[state ?? ""] ?? []).filter((r) => !r.entities || r.entities.includes(entity));

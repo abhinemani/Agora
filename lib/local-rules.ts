@@ -8,7 +8,7 @@
 // (lib/policy-read.ts) and kept with the agency's settings. Client-safe.
 
 import accepted from "@/seed/rules/accepted.json";
-import { HANDOFF_GAPS, HANDOFF_POLICIES } from "./local-rules-handoff";
+import { HANDOFF_POLICIES } from "./local-rules-handoff";
 import { DFW_GAPS, DFW_POLICIES } from "./local-rules-dfw";
 import { METRO_GAPS, METRO_POLICIES } from "./local-rules-metros";
 import { METRO_MORE_GAPS, METRO_MORE_POLICIES } from "./local-rules-metros-more";
@@ -457,7 +457,7 @@ export function heldPolicy(b: Partial<Pick<Buyer, "name" | "state">> | null | un
 
 /** What Agora tried for a government whose rules it hasn't read, or null where nobody has looked. */
 // One whose rules have been read since leaves the list by itself.
-export const LOCAL_GAPS: LocalGap[] = [...DFW_GAPS, ...WEST_GAPS, ...METRO_GAPS, ...METRO_MORE_GAPS, ...METRO_FINAL_GAPS, ...TEXAS_GAPS, ...HANDOFF_GAPS].filter((g) => !heldPolicy({ state: g.state, name: g.agency }));
+export const LOCAL_GAPS: LocalGap[] = [...DFW_GAPS, ...WEST_GAPS, ...METRO_GAPS, ...METRO_MORE_GAPS, ...METRO_FINAL_GAPS, ...TEXAS_GAPS].filter((g) => !heldPolicy({ state: g.state, name: g.agency }));
 export const localGap = (state: string, name: string): LocalGap | null => LOCAL_GAPS.find((g) => g.state === state && plain(g.agency) === plain(name)) ?? null;
 
 /** One state's lines for one kind of government, as they stood on a day when one is given. */

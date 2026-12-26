@@ -19,9 +19,7 @@ const GREGG = read("Gregg County Purchasing Policies and Procedures Manual", "ht
 const GREGG_WEB = read("Gregg County, How to do business", "https://greggcounty.texas.gov/departments/purchasing/how-to-do-business", null);
 const TAYLOR = read("Taylor County Policy and Procedures Manual", "https://www.taylorcounty.texas.gov/DocumentCenter/View/1604", "December 1, 2026");
 const NUECES = read("Nueces County Purchasing Policy and Procedures Manual", "https://nuecesco.com/home/showpublisheddocument/22459/636966439092930000", "February 7, 2018");
-const BURLESON = read("City of Burleson Council Policy 36, Purchasing Policy", "https://burlesontx.com/DocumentCenter/View/35754/Policy-36---Purchasing-Policy-rev-10-16-2023", "October 16, 2023");
 const LEWISVILLE = read("City of Lewisville, How to do business", "https://www.cityoflewisville.com/city-hall/city-departments/purchasing/how-to-do-business", null);
-const DEER_VALLEY = read("Deer Valley Unified School District guideline, Purchasing and Requisitions", "https://portal.dvusd.org/cms/browser/file/secure/45022", "March 7, 2023");
 const MILWAUKEE_COUNTY = read("Milwaukee County Administrative Manual, procedure 15.01", "https://county.milwaukee.gov/files/county/administrative-services/AMOP/Chapter-15--CBDP/15.01---Contracting-Administration-Process.pdf", "July 21, 2026");
 const WMATA = read("WMATA Procurement and Materials Best Practices Manual, revision 10", "https://www.wmata.com/content/dam/wmata-com/migrated-assets/business/procurement/upload/best-practices-manual.pdf", "May 28, 2026");
 const WMATA_BOARD = read("WMATA board, procurement activity concurrence", "https://www.wmata.com/content/dam/wmata-com/migrated-assets/about/board/meetings/board-pdfs/upload/3a-procurement-activity-concurrence.pdf", "January 29, 2026");
@@ -154,20 +152,6 @@ export const FOUND_POLICIES: LocalPolicy[] = [
     notes: ["The state's own bidding line rose to $100,000 on September 1, 2025. Ask whether this one has."],
   },
   {
-    agency: "City of Burleson", state: "TX", entity: "municipality", metro: "Dallas", read_on: "2026-12-26", main: BURLESON,
-    rules: [
-      { id: "brl-small", kind: "discretion", from: 0, above: false, text: "Under $10,000, the department picks the vendor and enters a requisition. City cards are for purchases under $3,000.", quote: "The ordering Division selects the vendor and enters a requisition in the automated procurement system.", source: BURLESON },
-      { id: "brl-three", kind: "quotes", from: 10_000, above: false, quotes: 3, text: "From $10,000 to $50,000, the city gets three or more quotes. Two replies of no quote count as one.", quote: "Purchases totaling $10,000 to $50,000 will require three or more quotes.", source: BURLESON },
-      { id: "brl-formal", kind: "formal", from: 50_000, above: true, text: "Over $50,000, the city takes sealed bids, proposals or qualifications, unless state law exempts the purchase.", quote: "requisitions for item(s) whose aggregate total cost is more than $50,000 must be processed as a competitive solicitations", source: BURLESON },
-      { id: "brl-manager", kind: "approval", from: 0, above: false, who: "City manager", text: "The city manager can approve purchases up to $50,000.", quote: "Authority for purchasing goods and services is delegated to the City Manager provided the purchase does not exceed $50,000.", source: BURLESON },
-      { id: "brl-council", kind: "approval", from: 50_000, above: true, who: "City council", elected: true, text: "The city council approves anything over $50,000 before a purchase order is issued.", quote: "All requisitions over $50,000 will require approval by Council prior to purchase order being issued.", source: BURLESON },
-      { id: "brl-coop", kind: "coop", step: "Attach proof that the co-op's price is competitive with the market.", from: 50_000, above: true, text: "A co-op quote over $50,000 needs written proof that the price is competitive with the market.", quote: "Cooperative quotes that exceed $50,000 must also be accompanied by documentation of steps taken to provide assurance that the cooperative price is competitive with current market pricing.", source: BURLESON },
-      { id: "brl-ila", kind: "coop", step: "Show the signed interlocal agreement with this co-op.", from: null, above: false, text: "Co-op contracts are used through an interlocal agreement, which the city manager can sign.", quote: "Cooperative, Joint, and Piggybacking contracts are available for use through signed interlocal agreements.", source: BURLESON },
-    ],
-    missing: [],
-    notes: ["Purchases over $25,000 are reported to the city council each month.", "The state's own bidding line rose to $100,000 on September 1, 2025. Ask whether this one has."],
-  },
-  {
     agency: "City of Lewisville", state: "TX", entity: "municipality", metro: "Dallas", read_on: "2026-12-26", main: LEWISVILLE,
     rules: [
       { id: "lew-verbal", kind: "quotes", from: 0, above: false, quotes: null, text: "Up to $1,000, the city takes quotes by phone or in person.", quote: "Verbal quotations are taken for items valued up to $1,000.", source: LEWISVILLE },
@@ -176,15 +160,6 @@ export const FOUND_POLICIES: LocalPolicy[] = [
     ],
     missing: ["What the city asks for between $1,000 and $3,000, and how many written quotes it wants.", "Who approves at each amount, and the city's rule on co-ops."],
     notes: ["This is the city's web page. Its written policy wasn't found.", "The state's own bidding line rose to $100,000 on September 1, 2025. Ask whether this one has."],
-  },
-  {
-    agency: "Deer Valley Unified School District 97", state: "AZ", entity: "school_district", metro: "Phoenix", read_on: "2026-12-26", main: DEER_VALLEY,
-    rules: [
-      { id: "dv-three", kind: "quotes", from: 10_000, above: false, quotes: 3, text: "From $10,000 and under $100,000, the district gets at least three written quotes.", quote: "Written price quotations will be requested from at least three vendors for expenditures of at least $10,000 but less than $100,000.", source: DEER_VALLEY },
-      { id: "dv-formal", kind: "formal", from: 100_000, above: false, text: "At $100,000 or more, the district takes sealed bids or proposals. Similar items bought across the district in a year count together.", quote: "Sealed bids or proposals will be requested for expenditures of $100,000 or more.", source: DEER_VALLEY },
-    ],
-    missing: ["Who approves at each amount."],
-    notes: ["The guideline follows the state's school district procurement rules, and applies when neither the warehouse nor an approved contract has the item."],
   },
   {
     agency: "Milwaukee County", state: "WI", entity: "county", metro: "Milwaukee", read_on: "2026-12-26", main: MILWAUKEE_COUNTY,

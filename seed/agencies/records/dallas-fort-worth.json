@@ -15209,9 +15209,9 @@
    ],
    "local_rules": [
     {
-     "id": "policy:brl-small",
+     "id": "policy:bur-small",
      "topic": "amount",
-     "text": "Under $10,000, the department picks the vendor and enters a requisition. City cards are for purchases under $3,000.",
+     "text": "Under $10,000, the division picks the vendor and enters a requisition.",
      "from": null,
      "above": false,
      "quotes": null,
@@ -15222,9 +15222,9 @@
      "read": "checked"
     },
     {
-     "id": "policy:brl-manager",
+     "id": "policy:bur-manager",
      "topic": "approve",
-     "text": "The city manager can approve purchases up to $50,000.",
+     "text": "The city manager approves purchases up to $50,000, and the purchasing manager acts for the city manager.",
      "from": null,
      "above": false,
      "quotes": null,
@@ -15235,48 +15235,48 @@
      "read": "checked"
     },
     {
-     "id": "policy:brl-ila",
+     "id": "policy:bur-coop",
      "topic": "contract",
-     "text": "Co-op contracts are used through an interlocal agreement, which the city manager can sign.",
+     "text": "The city can use co-op, joint and piggyback contracts through a signed interlocal agreement, which the city manager can sign.",
      "from": null,
      "above": false,
      "quotes": null,
      "approver": null,
-     "quote": "Cooperative, Joint, and Piggybacking contracts are available for use through signed interlocal agreements.",
+     "quote": "Cooperative, Joint, and Piggybacking contracts are available for use through signed interlocal agreements. Interlocal agreements can be signed by the City Manager.",
      "cite": null,
      "url": "https://burlesontx.com/DocumentCenter/View/35754/Policy-36---Purchasing-Policy-rev-10-16-2023",
      "read": "checked"
     },
     {
-     "id": "policy:brl-three",
+     "id": "policy:bur-quotes",
      "topic": "amount",
-     "text": "From $10,000 to $50,000, the city gets three or more quotes. Two replies of no quote count as one.",
+     "text": "From $10,000 to $50,000, Burleson gets three or more quotes. Two vendors who decline to quote count as one quote.",
      "from": 10000,
      "above": false,
      "quotes": 3,
      "approver": null,
-     "quote": "Purchases totaling $10,000 to $50,000 will require three or more quotes.",
+     "quote": "Purchases totaling $10,000 to $50,000 will require three or more quotes. Two no quotes returned equal one quote.",
      "cite": null,
      "url": "https://burlesontx.com/DocumentCenter/View/35754/Policy-36---Purchasing-Policy-rev-10-16-2023",
      "read": "checked"
     },
     {
-     "id": "policy:brl-formal",
+     "id": "policy:bur-formal",
      "topic": "amount",
-     "text": "Over $50,000, the city takes sealed bids, proposals or qualifications, unless state law exempts the purchase.",
+     "text": "Over $50,000, Burleson takes sealed bids or proposals, unless state law exempts the purchase.",
      "from": 50000,
      "above": true,
      "quotes": null,
      "approver": null,
-     "quote": "requisitions for item(s) whose aggregate total cost is more than $50,000 must be processed as a competitive solicitations",
+     "quote": "Except as otherwise exempted by applicable state law, requisitions for item(s) whose aggregate total cost is more than $50,000 must be processed as a competitive solicitations",
      "cite": null,
      "url": "https://burlesontx.com/DocumentCenter/View/35754/Policy-36---Purchasing-Policy-rev-10-16-2023",
      "read": "checked"
     },
     {
-     "id": "policy:brl-council",
+     "id": "policy:bur-council",
      "topic": "approve",
-     "text": "The city council approves anything over $50,000 before a purchase order is issued.",
+     "text": "The city council approves over $50,000 before a purchase order goes out.",
      "from": 50000,
      "above": true,
      "quotes": null,
@@ -15287,9 +15287,9 @@
      "read": "checked"
     },
     {
-     "id": "policy:brl-coop",
+     "id": "policy:bur-coop-price",
      "topic": "contract",
-     "text": "A co-op quote over $50,000 needs written proof that the price is competitive with the market.",
+     "text": "A co-op quote over $50,000 needs written proof of the steps taken to check that its price is competitive.",
      "from": 50000,
      "above": true,
      "quotes": null,
@@ -15430,7 +15430,7 @@
    },
    "documents": [
     {
-     "label": "City of Burleson Council Policy 36, Purchasing Policy",
+     "label": "Burleson City Council Policy 36, Purchasing Policy",
      "url": "https://burlesontx.com/DocumentCenter/View/35754/Policy-36---Purchasing-Policy-rev-10-16-2023",
      "dated": "October 16, 2023",
      "saved_as": "research/documents/dallas-fort-worth/city-of-burleson-council-policy-36-purchasing-policy-rev-10-16-2023.pdf",
@@ -15439,10 +15439,12 @@
    ],
    "waiting": null,
    "notes": [
-    "Purchases over $25,000 are reported to the city council each month.",
-    "The state's own bidding line rose to $100,000 on September 1, 2025. Ask whether this one has."
+    "This is the October 2023 policy, and the city changed it in March 2025. State law has asked for a bid only above $100,000 since September 1, 2025, so the city's $50,000 line may have moved. Ask purchasing.",
+    "Purchases over $25,000 are reported to the city council each month."
    ],
-   "missing": [],
+   "missing": [
+    "The March 2025 version of this policy. The research found that the city changed it then, and Agora has only the October 2023 one."
+   ],
    "law": {
     "as": "TX municipality",
     "state": {
@@ -19643,10 +19645,21 @@
    },
    "limits": [
     {
-     "amount": "Under $50,000",
+     "amount": "Under $3,000",
      "from": 0,
-     "needs": "Not on file: ask purchasing",
-     "set_by": [],
+     "needs": "No quotes needed",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "From $3,000, under $50,000",
+     "from": 3000,
+     "needs": "Three quotes",
+     "set_by": [
+      "local"
+     ],
      "approver": null
     },
     {
@@ -19656,7 +19669,7 @@
      "set_by": [
       "local"
      ],
-     "approver": null
+     "approver": "Executive board"
     },
     {
      "amount": "Over $100,000",
@@ -19666,22 +19679,74 @@
       "state",
       "local"
      ],
-     "approver": null
+     "approver": "Executive board"
     }
    ],
    "local_rules": [
     {
+     "id": "policy:ntc-small",
+     "topic": "amount",
+     "text": "Under $3,000, the council needs no quotes, but staff make a good-faith effort to get the best price.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Quotes are not required, but good faith effort is required in obtaining best possible price",
+     "cite": null,
+     "url": "https://nctcog.org/Agency-Administration/Purchasing",
+     "read": "checked"
+    },
+    {
+     "id": "policy:ntc-coop",
+     "topic": "contract",
+     "text": "The council can buy products on a State of Texas or co-op contract at any amount without its own bid.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "NCTCOG has the option of purchasing products that are on State of Texas or cooperative purchasing contracts. If this method is chosen, the bidding process is not necessary regardless of the dollar amount.",
+     "cite": null,
+     "url": "https://nctcog.org/Agency-Administration/Purchasing",
+     "read": "checked"
+    },
+    {
+     "id": "policy:ntc-quotes",
+     "topic": "amount",
+     "text": "From $3,000 to $49,999, the council gets at least three competitive written bids. The same page also says quotes can be taken by phone, so ask which it wants.",
+     "from": 3000,
+     "above": false,
+     "quotes": 3,
+     "approver": null,
+     "quote": "At least three (3) competitive written bids are required",
+     "cite": null,
+     "url": "https://nctcog.org/Agency-Administration/Purchasing",
+     "read": "checked"
+    },
+    {
      "id": "policy:ntc-formal",
      "topic": "amount",
-     "text": "At $50,000 or more, the council takes sealed bids with a newspaper notice.",
+     "text": "At $50,000 or more, the council takes sealed bids or proposals, with a newspaper notice.",
      "from": 50000,
      "above": false,
      "quotes": null,
      "approver": null,
-     "quote": "Some exceptions may apply to the above bidding thresholds.",
+     "quote": "Sealed bids or proposals are for purchases expected to be $50,000 or more.",
      "cite": null,
      "url": "https://nctcog.org/Agency-Administration/Purchasing",
-     "read": "once"
+     "read": "checked"
+    },
+    {
+     "id": "policy:ntc-board",
+     "topic": "approve",
+     "text": "The executive board awards sealed bids and proposals at one of its regular meetings.",
+     "from": 50000,
+     "above": false,
+     "quotes": null,
+     "approver": "Executive board",
+     "quote": "Sealed bidding process requiring Executive Board approval and advertising in newspapers",
+     "cite": null,
+     "url": "https://nctcog.org/Agency-Administration/Purchasing",
+     "read": "checked"
     }
    ],
    "disagreements": [],
@@ -19789,7 +19854,7 @@
      "url": "https://nctcog.org/Agency-Administration/Purchasing",
      "dated": "December 13, 2026",
      "saved_as": "research/documents/dallas-fort-worth/nctcog-nctcog-purchasing-page.html",
-     "read": "once"
+     "read": "checked"
     }
    ],
    "waiting": null,
@@ -19797,8 +19862,8 @@
     "The page still says $50,000. State law has asked for a bid only above $100,000 since September 1, 2025. The council's lower figure decides until it changes it."
    ],
    "missing": [
-    "Its own words on smaller purchases. The research read its page as asking for three quotes from $3,000 to $49,999, a good-faith effort to find the best price below that, and the executive board's approval from $50,000. Follow those until the council says otherwise.",
-    "Its own words on co-ops. The research read the page as letting state and co-op contracts be used at any amount without a bid.",
+    "Whether the executive board also votes on a co-op purchase of $50,000 or more. The page ties its vote to sealed bids.",
+    "Who approves under $50,000.",
     "The council's purchasing policy itself."
    ],
    "law": {

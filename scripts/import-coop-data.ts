@@ -133,6 +133,8 @@ interface Evidence {
   m?: string;
   /** Source URL, for agency-published and purchase evidence. */
   u?: string;
+  /** Also on the co-op's own published list. */
+  l?: 1;
 }
 interface Purchase {
   date: string;
@@ -252,8 +254,10 @@ function entityFor(name: string, state: string, from: string, label = "", status
 
 function addCoop(e: Entity, ev: Evidence) {
   const have = e.coops.get(ev.c);
-  if (!have || RANK[ev.e] > RANK[have.e]) e.coops.set(ev.c, { ...have, ...ev, m: ev.m ?? have?.m });
-  else if (ev.m && !have.m) have.m = ev.m;
+  // Being on the co-op's own list is a fact of its own, so stronger evidence never hides it.
+  const l = ev.l || ev.e === "roster" || have?.l || have?.e === "roster" ? 1 : undefined;
+  if (!have || RANK[ev.e] > RANK[have.e]) e.coops.set(ev.c, { ...have, ...ev, m: ev.m ?? have?.m, l });
+  else Object.assign(have, { m: have.m ?? ev.m, l });
 }
 function addRoute(e: Entity, route: string, ev: MembershipEvidence) {
   const have = e.routes.get(route);
@@ -1041,7 +1045,8 @@ const rows = [...entities.values()].filter((e) => !e.private).map((e) => {
     pt: e.parent ? { i: live(e.parent).id, n: display(live(e.parent)) } : undefined,
     pop: e.fed.census?.population,
     enr: e.fed.census?.enrollment,
-    p: [...e.coops.values()],
+    // "roster" already says it is on the list, so the mark is kept only where other evidence took its place.
+    p: [...e.coops.values()].map((p) => (p.e === "roster" ? { ...p, l: undefined } : p)),
     r: e.routes.size ? Object.fromEntries(e.routes) : undefined,
     x: e.dir ?? undefined,
     b: e.purchases.length ? e.purchases : undefined,

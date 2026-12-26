@@ -4,6 +4,7 @@
 // Server-only.
 
 import { issueToken, mayEmail, staffAt, userById, type User } from "./auth";
+import { actingProblem } from "./membership";
 import { appUrl, sendEmail } from "./email";
 import { wayBack } from "./way-back";
 
@@ -41,7 +42,8 @@ export function tellPurchasing(agency: string | null | undefined, from: User | n
   if (!agency) return;
   later(async () => {
     for (const u of await staffAt(agency, "procurement")) {
-      if (u.id === from?.id) continue;
+      // Only people who could answer it.
+      if (u.id === from?.id || actingProblem(u, u.agency)) continue;
       await sendEmail({ to: u.email, subject: n.subject, lines: [`Hello ${u.name},`, ...n.lines], action: { label: n.label, url: `${appUrl()}${n.path}` } });
     }
   });

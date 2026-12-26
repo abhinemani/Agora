@@ -2,7 +2,7 @@
 
 The laws, codes, manuals, policies and contract papers Agora has collected, and the research done on them. Written by `npm run index:documents` from the README beside each set, so change those and run it again.
 
-**603 documents**, 512 of them read for a rule or a contract, and **220 research files**. **49 more** were saved from the research's links and [nobody has read them yet](#saved-and-not-read-yet).
+**603 documents**, 512 of them read for a rule or a contract, and **221 research files**. **64 more** were saved from the research's links and [nobody has read them yet](#saved-and-not-read-yet).
 
 What couldn't be stored, with its link and the reason, is under [Not kept here](seed/rules/source/README.md#not-kept-here).
 
@@ -76,6 +76,7 @@ What each file is, who made it and how far to trust it: [research/README.md](res
 - [agora-notes/state-files-compared.md](research/agora-notes/state-files-compared.md)
 - [agora-notes/txshare-pages.md](research/agora-notes/txshare-pages.md)
 - [document-links.csv](research/document-links.csv)
+- [download-results/2026-12-26-run-51904864811.csv](research/download-results/2026-12-26-run-51904864811.csv)
 - [download-results/2026-12-26-states-and-coops.csv](research/download-results/2026-12-26-states-and-coops.csv)
 - [handoff-2026-12-26/agencies.csv](research/handoff-2026-12-26/agencies.csv)
 - [handoff-2026-12-26/claude-code-to-do-list.md](research/handoff-2026-12-26/claude-code-to-do-list.md)
@@ -1279,16 +1280,32 @@ Documents and web pages the research links to, kept as they were on the day. No 
 
 - [General Statutes Chapter 58: State purchasing law including cooperative purchasing 4a-53](research/documents/connecticut/general-statutes-chapter-58-state-purchasing-law-including-cooperative-purchasing-4a-53.html) ([where it came from](https://www.cga.ct.gov/current/pub/chap_058.htm))
 
+### Dallas fort worth
+
+- [City of Arlington: Procurement Policy](research/documents/dallas-fort-worth/city-of-arlington-procurement-policy.pdf) ([where it came from](https://www.arlingtontx.gov/files/assets/city/v/3/finance/documents/financial-transparency/contracts-and-procurement/procurement-policy.pdf))
+- [City of Grand Prairie: City of Grand Prairie Suppliers' Guide (2026), with Financial Management Policies, August 5, 2025](research/documents/dallas-fort-worth/city-of-grand-prairie-city-of-grand-prairie-suppliers-guide-2026-with-financial-management-p.pdf) ([where it came from](https://www.gptx.org/files/sharedassets/public/v/1/departments/purchasing/documents/purchasing-web-documents-09-22-26/city-of-grand-prairie-supplier-guide-2026.pdf))
+- [City of Grand Prairie: Second source, named in the notes](research/documents/dallas-fort-worth/city-of-grand-prairie-second-source-named-in-the-notes.pdf) ([where it came from](https://www.gptx.org/files/sharedassets/public/v/2/departments/finance/documents/financial-management-policies-2025.pdf))
+
 ### Delaware
 
 - [Government Support Services: Small purchase thresholds and procedures](research/documents/delaware/government-support-services-small-purchase-thresholds-and-procedures.html) ([where it came from](https://mymarketplace.delaware.gov/agencies/spp.shtml))
 - [Title 29 Ch 69: State procurement code chapter](research/documents/delaware/title-29-ch-69-state-procurement-code-chapter.html) ([where it came from](https://delcode.delaware.gov/title29/c069/))
+
+### Denver
+
+- [Arapahoe County: To save by hand](research/documents/denver/arapahoe-county-to-save-by-hand.pdf) ([where it came from](https://www.arapahoeco.gov/files/sharedassets/city/v/1/finance/documents/2027-recommended-budget-updated.pdf))
+- [Commerce City: To save by hand](research/documents/denver/commerce-city-to-save-by-hand.pdf) ([where it came from](https://www.c3gov.com/files/assets/city/v/1/fd-finance-department/documents/budgets/2025-adopted-budget-01272025.pdf))
+- [Lakewood: Doing Business with the City of Lakewood](research/documents/denver/lakewood-doing-business-with-the-city-of-lakewood.pdf) ([where it came from](https://www.lakewoodco.gov/files/assets/public/v/3/finance/pdfs/doing-business-with-the-city-of-lakewood-july-2026.pdf))
+- [Lakewood: To save by hand](research/documents/denver/lakewood-to-save-by-hand.pdf) ([where it came from](https://www.lakewoodco.gov/files/assets/public/v/1/city-clerks-office/pdfs/city-council-ordinances/2022/o-2022-15.pdf))
+- [Littleton: Ordinance No. 33, Series 2023: repealing and reenacting Title 1, Chapter 15 of the City Code, Purchasing and Contracts (first-reading text)](research/documents/denver/littleton-ordinance-no-33-series-2023-repealing-and-reenacting-title-1-chapter-1.pdf) ([where it came from](https://www.littletonco.gov/files/sharedassets/public/v/1/legal-notices/2023-city-clerk/o-33-2023-repealing-and-reenacting-title-1-chapter-15-of-the-city-code_1st-reading.pdf))
+- [South Suburban Parks and Recreation: 2027 Budget: Authority to Contract and Procure; Bidding Requirements](research/documents/denver/south-suburban-parks-and-recreation-2027-budget-authority-to-contract-and-procure-bidding-requirements.pdf) ([where it came from](https://www.ssprd.org/Portals/0/Accounting/2027-Budget.pdf))
 
 ### Federal
 
 - [Acquisition.gov: Table of effective dates for micro-purchase and simplified acquisition thresholds](research/documents/federal/acquisition-gov-table-of-effective-dates-for-micro-purchase-and-simplified-acquisition.html) ([where it came from](https://www.acquisition.gov/tableofeffectivedatesforMPTandSAT))
 - [GSA Multiple Award Schedule: Cooperative Purchasing, Disaste: GSAM subpart 538.70](research/documents/federal/gsa-multiple-award-schedule-cooperative-purchasing-gsam-subpart-538-70.html) ([where it came from](https://www.acquisition.gov/gsam/subpart-538.70))
 - [GSA Multiple Award Schedule: Cooperative Purchasing, Disaste: GSAR 552.238-80 Industrial Funding Fee](research/documents/federal/gsa-multiple-award-schedule-cooperative-purchasing-gsar-552-238-80-industrial-funding-fee.pdf) ([where it came from](https://www.acquisition.gov/node/58496/printable/pdf))
+- [Sourcewell: FTA Chief Counsel letter on Minnesota CPV contract](research/documents/federal/sourcewell-fta-chief-counsel-letter-on-minnesota-cpv-contract.pdf) ([where it came from](https://www.transit.dot.gov/sites/fta.dot.gov/files/docs/MinnesotaDecision_0.pdf))
 
 ### Florida
 
@@ -1329,6 +1346,10 @@ Documents and web pages the research links to, kept as they were on the day. No 
 
 ### National
 
+- [1GPA (1 Government Procurement Alliance): 1GPA letter of compliance, 2 CFR 200 and FEMA](research/documents/national/1gpa-1-government-procurement-alliance-1gpa-letter-of-compliance-2-cfr-200-and-fema.pdf) ([where it came from](https://1gpa.org/wp-content/uploads/2023/01/Letter-of-Compliance-2-CFR-Part-200-and-FEMA.pdf))
+- [E&I Cooperative Services: E&I EDGAR and Uniform Guidance letter](research/documents/national/e-and-i-cooperative-services-e-and-i-edgar-and-uniform-guidance-letter.pdf) ([where it came from](https://www.eandi.org/wp-content/uploads/EI_EDGAR_Uniform_Guidance_Compliance_Letter_5.18.pdf))
+- [Equalis Group: Equalis legal authority, lead agencies](research/documents/national/equalis-group-equalis-legal-authority-lead-agencies.pdf) ([where it came from](https://crcpl.libnet.info/frontend-images/pdfs/crcpl/Legal-Equalis-Group-Legal-Authority-Lead-Agencies-1.pdf))
+- [Equalis Group: Equalis overview, public sector compliance](research/documents/national/equalis-group-equalis-overview-public-sector-compliance.pdf) ([where it came from](https://www.mascotmedia.net/wp-content/uploads/2021/02/Collateral-Equalis-Group-Overview-Public-Sector-Compliance.pdf))
 - [NASPO ValuePoint: Data Communications portfolio](research/documents/national/naspo-valuepoint-data-communications-portfolio.html) ([where it came from](https://www.naspovaluepoint.org/portfolios/data-communications-2019-2026/))
 - [NASPO ValuePoint: Equipment Rental portfolio](research/documents/national/naspo-valuepoint-equipment-rental-portfolio.html) ([where it came from](https://www.naspovaluepoint.org/portfolios/equipment-rental-services-standard-emergency/))
 - [NASPO ValuePoint: Facilities Maintenance and Industrial Supplies portfolio](research/documents/national/naspo-valuepoint-facilities-maintenance-and-industrial-supplies-portfolio.html) ([where it came from](https://www.naspovaluepoint.org/portfolios/facilities-mro-industrial-supplies/))
@@ -1374,6 +1395,7 @@ Documents and web pages the research links to, kept as they were on the day. No 
 - [BuyBoard (The Local Government Purchasing Cooperative): BuyBoard advisory: Purchasing with Federal Funds](research/documents/texas/buyboard-the-local-government-purchasing-cooperati-buyboard-advisory-purchasing-with-federal-funds.pdf) ([where it came from](https://assets-us-01.kc-usercontent.com:443/37044744-256f-009a-8039-e00bdaabaf39/77344d0f-0969-4ad9-8fce-fafdf5fd9ad3/BuyBoard%20Advisory-Purchasing%20with%20Federal%20Funds.%20v.1.05.2026.pdf))
 - [BuyBoard (The Local Government Purchasing Cooperative): BuyBoard Interlocal Participation Agreement (Texas)](research/documents/texas/buyboard-the-local-government-purchasing-cooperati-buyboard-interlocal-participation-agreement-texas.pdf) ([where it came from](https://assets-us-01.kc-usercontent.com:443/37044744-256f-009a-8039-e00bdaabaf39/e06a3b0a-2f78-412f-9139-cd8fe3745bb7/Interlocal%20Participation%20Agreement.pdf))
 - [BuyBoard (The Local Government Purchasing Cooperative): City of Dallas Procurement Accountability Report](research/documents/texas/buyboard-the-local-government-purchasing-cooperati-city-of-dallas-procurement-accountability-report.pdf) ([where it came from](https://dallascityhall.com/government/citymanager/Documents/Council%20Materials/Procurement%20Accountability%20Report%20April%202026.pdf))
+- [Choice Partners: Choice Partners Procurement Process](research/documents/texas/choice-partners-choice-partners-procurement-process.pdf) ([where it came from](https://www.choicepartners.org/assets/uploads/files/CP%20Procurement%20Process_032923%281%29.pdf))
 - [Local governments (statewide): Dallas City Council annotated agenda, October 22, 2025](research/documents/texas/local-governments-statewide-dallas-city-council-annotated-agenda-october-22-2025.pdf) ([where it came from](https://citysecretary2.dallascityhall.com/pdf/CC2025/102225AN.pdf))
 - [Texas DIR Cooperative Contracts (technology): City of Dallas annotated council agenda](research/documents/texas/texas-dir-cooperative-contracts-technology-city-of-dallas-annotated-council-agenda.pdf) ([where it came from](https://citysecretary2.dallascityhall.com/pdf/CC2025/121025AN.pdf))
 

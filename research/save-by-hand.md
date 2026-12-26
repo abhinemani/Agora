@@ -2,8 +2,9 @@
 
 These sites bar automated reading, ask for a sign-in or show a person check, so Agora never downloads them. Open each one, save the page or file, and attach it in the project. Written by `npm run index:links`.
 
-## Start here: 24 that a rule or an agency's page in Agora already names
+## Start here: 25 that a rule or an agency's page in Agora already names
 
+- [ ] [Arlington ISD: Board of Trustees 2025-26 Handbook (consent agenda list), with the purchasing web page. No purchasing manual found.](https://www.aisd.net/wp-content/files/Arlington-ISD-Board-Trustees-Handbook-2025-26.pdf), Dallas-Fort Worth. The site refused (403)
 - [ ] [Dallas College: pol.tasb.org](https://pol.tasb.org/Policy/Download/358?filename=CF%28LOCAL%29.html&title=PURCHASING+AND+ACQUISITION), Dallas-Fort Worth. The policy host pol.tasb.org refused the page. A person can open and save it.
 - [ ] [Dallas ISD: pol.tasb.org](https://pol.tasb.org/Policy/Download/361?filename=CH%28LOCAL%29.html&title=PURCHASING+AND+ACQUISITION), Dallas-Fort Worth. The policy host pol.tasb.org refused the page. A person can open and save it.
 - [ ] [DART (Dallas Area Rapid Transit): dart.org](https://www.dart.org/docs/default-source/procurement/dartprocurementregulations.pdf), Dallas-Fort Worth. The regulations. The site's robots file bars automated reading of this folder. Save the whole PDF and check that it includes the August 26, 2025 changes.
@@ -29,7 +30,7 @@ These sites bar automated reading, ask for a sign-in or show a person check, so 
 - [ ] [Arizona Fire and Medical Authority: Not found](https://www.afma.az.gov/), Phoenix. the site's robots file bars Claude; a person can look for the procurement policy, for example in the August 10, 2023 Governance and Legislative Committee packet
 - [ ] [Deer Valley Unified School District: portal.dvusd.org](https://portal.dvusd.org/cms/browser/file/secure/44279), Phoenix. Finance and Accounting Handbook; the site's robots file bars Claude, so it was skipped
 
-## The other 338, most useful first
+## The other 341, most useful first
 
 - [ ] [City of Allen: cityofallen.org](https://www.cityofallen.org/departments/finance/purchasing/index.php), Dallas-Fort Worth. Robots file could not be read; it redirects to a host that refuses automated readers
 - [ ] [City of Irving: irvingtx.gov](https://irvingtx.gov/purchasing), Dallas-Fort Worth. City purchasing page. The site bars Claude's readers; save by hand.
@@ -42,9 +43,12 @@ These sites bar automated reading, ask for a sign-in or show a person check, so 
 - [ ] [Castle Rock: crgov.com](https://www.crgov.com/1675/Contract-with-the-Town), Denver. Page refused (client error); the town's page on contracting
 - [ ] [Lakewood: lakewood.municipal.codes](https://lakewood.municipal.codes/), Denver. Robots file disallows automated reading
 - [ ] [School District 27J: sd27j.org](https://www.sd27j.org/departments/finances/procurement/sole-source), Denver. Disallowed by the site's robots file
+- [ ] [Chandler Unified School District: Vendor Guide for Understanding AZ Procurement Practices](https://www.cusd80.com/fs/resource-manager/view/dfde85c7-4467-4912-922b-6338d40ee4cc), Phoenix. The site refused (403)
+- [ ] [Paradise Valley Unified School District: PVUSD Terms, Conditions and Instructions (purchase order terms)](https://www.pvschools.net/fs/resource-manager/view/3073020b-322d-44a2-8a26-5ded1caec7e3), Phoenix. The site refused (403)
 - [ ] [OMNIA Partners, Public Sector: OMNIA and Region 4](https://www.omniapartners.com/resources/public-sector-resources/contracting-process/region-4), National. A web page. Not saved yet
 - [ ] [General Municipal Law 103: Local government competitive bidding law](https://nysenate.gov/legislation/laws/GMU/103), New York. A web page, with no file to download
 - [ ] [Pennsylvania Bulletin: Notice 26-1830 likely 2027 bid thresholds (unconfirmed, page not opened)](https://www.pacodeandbulletin.gov/secure/pabulletin/data/vol56/56-50/1830.html), Pennsylvania. A web page, with no file to download
+- [ ] [Equalis Group: Equalis agreement (City of Schertz packet)](https://public.destinyhosted.com/scherdocs/2023/CC/20230815_530/2523_Agreement-Equalis-Group-Master-Intergovernmental-Cooperative-Purchasing-2023.05.22.pdf), Texas. The site's robots.txt bars this page
 - [ ] [Texas SmartBuy Membership Program (Comptroller term contract: Comptroller, membership forms page](https://comptroller.texas.gov/purchasing/members/forms/), Texas. A web page. Not saved yet
 - [ ] [Texas SmartBuy Membership Program (Comptroller term contract: Comptroller, membership program page](https://comptroller.texas.gov/purchasing/members/), Texas. A web page. Not saved yet
 - [ ] [Texas SmartBuy Membership Program (Comptroller term contract: Comptroller, new members page](https://comptroller.texas.gov/purchasing/members/new-members.php), Texas. A web page. Not saved yet

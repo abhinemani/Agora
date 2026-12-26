@@ -8,6 +8,8 @@ import type { RuleSource } from "./types";
 
 const doc = (label: string, url: string, dated: string | null, how: RuleSource["how"]): RuleSource => ({ label, url, dated, how });
 
+const once = (label: string, url: string, dated: string | null): RuleSource => doc(label, url, dated, "once");
+
 export const DFW_POLICIES: LocalPolicy[] = [
   {
     agency: "City of Frisco", state: "TX", entity: "municipality", metro: "Dallas", read_on: "2026-12-26", main: doc("City of Frisco purchasing page", "https://www.friscotexas.gov/197/Purchasing", null, "official"),
@@ -311,12 +313,24 @@ export const DFW_POLICIES: LocalPolicy[] = [
     missing: [],
     notes: ["The policy dates from 2020. The authority's November 2026 vendor guide repeats the same amounts."],
   },
+  {
+    agency: "Kaufman County", state: "TX", entity: "county", metro: "Dallas", read_on: "2026-12-26", main: once("Kaufman County Purchasing Policies and Procedures Manual", "https://www.kaufmancounty.net/DocumentCenter/View/9910/Kaufman-County-Purchasing-Policy---121625", "December 16, 2025"),
+    rules: [
+      { id: "kfm-one", kind: "quotes", from: 1_000, above: false, quotes: 1, text: "From $1,000 to $14,999, the county gets one written quote. Under $1,000, there is no requisition.", quote: "1 written quote", source: once("Kaufman County Purchasing Policies and Procedures Manual", "https://www.kaufmancounty.net/DocumentCenter/View/9910/Kaufman-County-Purchasing-Policy---121625", "December 16, 2025") },
+      { id: "kfm-two", kind: "quotes", from: 15_000, above: false, quotes: 2, text: "From $15,000 to $49,999, the county gets two written quotes, or one from a co-op.", quote: "2 written quotes", source: once("Kaufman County Purchasing Policies and Procedures Manual", "https://www.kaufmancounty.net/DocumentCenter/View/9910/Kaufman-County-Purchasing-Policy---121625", "December 16, 2025") },
+      { id: "kfm-three", kind: "quotes", from: 50_000, above: false, quotes: 3, text: "From $50,000 to $100,000, the county gets three written quotes, or one from a co-op.", quote: "3 written quotes", source: once("Kaufman County Purchasing Policies and Procedures Manual", "https://www.kaufmancounty.net/DocumentCenter/View/9910/Kaufman-County-Purchasing-Policy---121625", "December 16, 2025") },
+      { id: "kfm-formal", kind: "formal", from: 100_000, above: true, text: "Over $100,000, the county runs a formal solicitation or uses an existing co-op contract. Purchases of the same kind across the county in a year count together.", quote: "Procurements exceeding $100,000", source: once("Kaufman County Purchasing Policies and Procedures Manual", "https://www.kaufmancounty.net/DocumentCenter/View/9910/Kaufman-County-Purchasing-Policy---121625", "December 16, 2025") },
+      { id: "kfm-court", kind: "approval", from: 100_000, above: true, who: "Commissioners Court", elected: true, text: "Over $100,000, the Commissioners Court approves. Up to that, the purchasing agent can buy without it.", quote: "without specific approval", source: once("Kaufman County Purchasing Policies and Procedures Manual", "https://www.kaufmancounty.net/DocumentCenter/View/9910/Kaufman-County-Purchasing-Policy---121625", "December 16, 2025") },
+      { id: "kfm-coop", kind: "coop", from: null, above: false, text: "One co-op quote can take the place of two or three quotes. Over $100,000, the Commissioners Court approves a co-op purchase first.", quote: "1 purchasing cooperative quote", source: once("Kaufman County Purchasing Policies and Procedures Manual", "https://www.kaufmancounty.net/DocumentCenter/View/9910/Kaufman-County-Purchasing-Policy---121625", "December 16, 2025") },
+    ],
+    missing: ["Whether a purchase under $1,000 needs a quote. The manual says only that it needs no requisition."],
+    notes: ["Read once, by ChatGPT. Agora couldn't open the document to check the words.", "The manual's heading says $100,000 and above for bids, and its sentence says over $100,000. Ask about a purchase of exactly $100,000."],
+  },
 ];
 
 export const DFW_GAPS: LocalGap[] = [
   { agency: "City of Lewisville", state: "TX", looked_on: "2026-12-25", found: "The city's purchasing pages returned an error, and no posted policy was found.", url: "https://www.cityoflewisville.com/city-hall/city-departments/purchasing/how-to-do-business" },
-  { agency: "Johnson County", state: "TX", looked_on: "2026-12-25", found: "Its page says bids are advertised and the Commissioners Court awards them, and gives no amounts. No policy is posted.", url: "https://www.johnsoncountytx.org/departments/purchasing/bidding-procedures" },
-  { agency: "Kaufman County", state: "TX", looked_on: "2026-12-26", found: "Its purchasing policy of December 16, 2025 is posted, but the site turns automated readers away. A person can save it.", url: "https://kaufmancounty.net/DocumentCenter/View/9910/Kaufman-County-Purchasing-Policy---121625" },
+  { agency: "Johnson County", state: "TX", looked_on: "2026-12-25", found: "Its page says bids are advertised and the Commissioners Court awards them, and gives no amounts. ChatGPT found a 2026 amendment that raises the bidding line from $50,000 to $100,000, but not whether it was adopted.", url: "https://www.johnsoncountytx.org/departments/purchasing/bidding-procedures" },
   { agency: "Parker County", state: "TX", looked_on: "2026-12-26", found: "A news site reports that the commissioners raised the bid line to $100,000 on August 25, 2025. The county's own policy wasn't read, because its site turns automated readers away.", url: "https://www.parkercountytx.gov/135/Doing-Business-with-the-County" },
   { agency: "Rockwall County", state: "TX", looked_on: "2026-12-25", found: "Its page posts bids and awards, and gives no amounts. No policy is posted.", url: "https://www.rockwallcountytexas.com/811/Requests-for-BidsProposals" },
   { agency: "Tarrant County Hospital District dba JPS Health Network", state: "TX", looked_on: "2026-12-25", found: "Board agendas show contracts approved, and no policy or amount was found.", url: "https://www.jpshealthnet.org/sites/default/files/2025-05/Board-of-Managers-meeting-agenda-May-8-2025.pdf" },

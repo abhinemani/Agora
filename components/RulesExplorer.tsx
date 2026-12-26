@@ -97,9 +97,10 @@ export function RulesExplorer() {
         <DirectorySearch label="Which government is buying?" placeholder="Type a city, county or school district" onPick={(g) => pick({ name: g.name, state: g.state, entity_type: g.entity_type, population: null, domain: g.domain, directory_id: g.id })} />
         <div className="mt-4 space-y-2">
           <p className={label}>Or one Agora has already read</p>
-          {METRO_NAMES.map((m) => (
-            <div key={m} className="flex flex-wrap items-center gap-2">
-              <span className="w-full text-ui-3xs text-base-dark sm:w-28">{m} area</span>
+          {METRO_NAMES.filter((m) => LOCAL_POLICIES.some((p) => p.metro === m)).map((m) => (
+            <details key={m}>
+              <summary className="flex min-h-[44px] cursor-pointer items-center text-ui-xs font-bold text-ink">{m} area</summary>
+              <div className="flex flex-wrap items-center gap-2 pb-2">
               {LOCAL_POLICIES.filter((p) => p.metro === m).map((p) => {
                 const on = p.agency === who.name && p.state === who.state;
                 return (
@@ -108,7 +109,8 @@ export function RulesExplorer() {
                   </button>
                 );
               })}
-            </div>
+              </div>
+            </details>
           ))}
         </div>
         </div>

@@ -5,7 +5,7 @@
 import { gaps, ruleFrom } from "./policy-read";
 import { acceptedIn, type FoundFile, type FoundRule } from "./found-rules";
 import type { LocalPolicy } from "./local-rules";
-import { agenciesIn, METROS } from "./metros";
+import { agenciesIn, inStates, METROS } from "./metros";
 import { flat } from "./quote-text";
 import type { PolicyRule, RuleKind, RuleSource } from "./types";
 
@@ -43,7 +43,7 @@ export function policyOf(f: FoundFile): LocalPolicy | null {
     return line && typeof line !== "string" ? [line] : [];
   });
   if (!rules.some((r) => r.kind === "quotes" || r.kind === "formal")) return null;
-  const metro = METROS.find((m) => m.state === f.state && rowsIn(m.id).has(f.id))?.policy ?? null;
+  const metro = METROS.find((m) => inStates(m).includes(f.state) && rowsIn(m.id).has(f.id))?.policy ?? null;
   const left = f.wanted.filter((w) => w.status !== "read").map((w) => `${w.name}.`);
   return { agency: f.agency, state: f.state, entity: f.entity, metro, read_on: f.read_on, main: rules.find((r) => r.kind === "quotes" || r.kind === "formal")!.source, rules, missing: [...gaps(rules), ...left], notes: [] };
 }

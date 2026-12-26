@@ -10,7 +10,7 @@ import { getGovernment } from "./directory";
 import { foundFor, type Wanted } from "./found-rules";
 import { heldPolicy, localGap, stateLaw } from "./local-rules";
 import { membershipsOf, shownToBelong } from "./memberships";
-import { agenciesIn, METROS, readIn, type Metro } from "./metros";
+import { agenciesIn, inStates, METROS, readIn, type Metro } from "./metros";
 import { askerOf, stackOf, type LaneId } from "./rule-lanes";
 import { rulesReaching, type StackedRule } from "./rulebook";
 import type { EntityType, PolicyRule } from "./types";
@@ -25,6 +25,8 @@ export interface RegionAgency {
   /** The key /what-can-i-buy answers for, or null where it can't yet. */
   key: string | null;
   name: string;
+  /** Its state: a metro area can cross a line. */
+  in: string;
   entity: EntityType;
   kind: string;
   size: number;
@@ -94,19 +96,19 @@ export function gapsOf(state: string, name: string, entity: EntityType): RegionA
   return [...first, ...kinds.map((k) => ({ name: k.name, holds: k.holds, url: null, why: null }))];
 }
 
-function agency(m: Metro, a: { id: string | null; name: string; entity: EntityType; size: number; kind?: string }, local: string[]): RegionAgency {
-  const held = heldPolicy({ name: a.name, state: m.state });
-  const found = foundFor(m.state, held?.agency ?? a.name);
+function agency(m: Metro, a: { id: string | null; name: string; state: string; entity: EntityType; size: number; kind?: string }, local: string[]): RegionAgency {
+  const held = heldPolicy({ name: a.name, state: a.state });
+  const found = foundFor(a.state, held?.agency ?? a.name);
   const waiting = found?.rules.filter((r) => !r.review).length ?? 0;
-  const mine = membershipsOf({ name: a.name, state: m.state, entity: a.entity });
+  const mine = membershipsOf({ name: a.name, state: a.state, entity: a.entity });
   const state = STATE_READ.includes(a.entity) && a.kind === undefined;
-  const key = held ? `${m.state.toLowerCase()}.${govSlug(held.agency)}` : state ? a.id : null;
+  const key = held ? `${a.state.toLowerCase()}.${govSlug(held.agency)}` : state ? a.id : null;
   return {
     key: key && askerOf(key) ? key : null,
-    name: a.name, entity: a.entity, kind: a.kind ?? KIND[a.entity] ?? "District", size: a.size, state,
+    name: a.name, in: a.state, entity: a.entity, kind: a.kind ?? KIND[a.entity] ?? "District", size: a.size, state,
     regional: mine.filter((r) => local.includes(r.coop.id) && shownToBelong(r)).map((r) => r.coop.name),
     local: held ? "read" : waiting ? "check" : "unread", waiting,
-    gaps: gapsOf(m.state, a.name, a.entity),
+    gaps: gapsOf(a.state, a.name, a.entity),
   };
 }
 
@@ -120,7 +122,7 @@ export function regionOf(id: string): Region | null {
   const all = agenciesIn(m);
   const own = groups.flatMap((g) => (g.id ? [g.id] : []));
   // Every membership once: which lists name which agencies.
-  const rows = all.map((a) => membershipsOf({ name: a.name, state: m.state, entity: a.entity }));
+  const rows = all.map((a) => membershipsOf({ name: a.name, state: a.state, entity: a.entity }));
   const count = new Map<string, { name: string; listed: number; of: number; list: boolean; unseen: number }>();
   for (const r of rows.flat()) {
     const c = count.get(r.coop.id) ?? { name: r.coop.name, listed: 0, of: 0, list: false, unseen: 0 };
@@ -140,7 +142,7 @@ export function regionOf(id: string): Region | null {
     agencies: top.map((a) => agency(m, a, own)),
     bodies: bodies.map((b) => {
       const g = getGovernment(b.directory);
-      return { ...agency(m, { id: b.directory, name: g?.name ?? b.name, entity: g?.entity_type ?? "special_district", size: 0, kind: b.kind }, own), name: b.name };
+      return { ...agency(m, { id: b.directory, name: g?.name ?? b.name, state: g?.state ?? m.state, entity: g?.entity_type ?? "special_district", size: 0, kind: b.kind }, own), name: b.name };
     }),
     groups: groups.map((g) => {
       const c = g.id ? count.get(g.id) : undefined;
@@ -155,7 +157,7 @@ export function regionOf(id: string): Region | null {
 /** The same purchase in each agency whose own rules are read. */
 export function outcomesIn(m: Metro, total: number, grant: boolean, coop = false): Outcome[] {
   return readIn(m).flatMap((p) => {
-    const asker = askerOf(`${m.state.toLowerCase()}.${govSlug(p.agency)}`);
+    const asker = askerOf(`${p.state.toLowerCase()}.${govSlug(p.agency)}`);
     if (!asker) return [];
     const s = stackOf({ asker, item: "", total, grant, coop });
     return [{ key: asker.key, name: asker.name, takes: s.takes.title, word: s.answer.word, who: s.map.approver_known ? s.map.approver : null, vote: s.map.approver_known && s.map.vote, why: s.winner.replace(/, so see the note below\./, "."), decides: s.decides }];
@@ -168,22 +170,24 @@ export function lineUp(m: Metro): LineUp[] {
     // A step for one route only, such as a co-op purchase, isn't where everything starts.
     const first = (test: (r: PolicyRule) => boolean) => p.rules.filter((r) => test(r) && r.from !== null && r.route !== "coop").sort((a, b) => a.from! - b.from!)[0];
     const q = first((r) => r.kind === "quotes"), b = first((r) => r.kind === "formal"), v = first((r) => r.kind === "approval" && Boolean(r.elected));
-    return { key: `${m.state.toLowerCase()}.${govSlug(p.agency)}`, name: p.agency, quotes: q?.from ?? null, bid: b?.from ?? null, vote: v?.from ?? null, above: { quotes: q?.above ?? false, bid: b?.above ?? false, vote: v?.above ?? false }, coop: p.rules.find((r) => r.kind === "coop")?.text ?? null };
+    return { key: `${p.state.toLowerCase()}.${govSlug(p.agency)}`, name: p.agency, quotes: q?.from ?? null, bid: b?.from ?? null, vote: v?.from ?? null, above: { quotes: q?.above ?? false, bid: b?.above ?? false, vote: v?.above ?? false }, coop: p.rules.find((r) => r.kind === "coop")?.text ?? null };
   });
 }
 /** The state's own bid line for cities and for counties, where one is read. */
 export const stateLines = (m: Metro) =>
-  (["municipality", "county"] as const).flatMap((e) => {
-    const r = stateLaw(m.state, e).find((x) => x.kind === "formal");
-    return r?.from ? [{ who: e === "county" ? "a county" : "a city", from: r.from, above: r.above }] : [];
-  });
+  inStates(m).flatMap((state) =>
+    (["municipality", "county"] as const).flatMap((e) => {
+      const r = stateLaw(state, e).find((x) => x.kind === "formal");
+      return r?.from ? [{ state, who: e === "county" ? "a county" : "a city", from: r.from, above: r.above }] : [];
+    }),
+  );
 
 /** Every rule on file in a region: the federal ones, the state's for each kind of agency, and each read agency's own. A rule
  * that reaches cities and counties alike is there once. */
 export function rulesIn(m: Metro): StackedRule[] {
   const out = new Map<string, StackedRule>();
-  for (const entity of ["municipality", "county", "school_district"] as const) for (const r of rulesReaching({ state: m.state, name: null, entity, population: null }).rules) if (!out.has(r.key)) out.set(r.key, r);
-  for (const p of readIn(m)) for (const r of rulesReaching({ state: m.state, name: p.agency, entity: p.entity, population: null }).rules) if (r.layer === "local" && !out.has(r.key)) out.set(r.key, r);
+  for (const state of inStates(m)) for (const entity of ["municipality", "county", "school_district"] as const) for (const r of rulesReaching({ state, name: null, entity, population: null }).rules) if (!out.has(r.key)) out.set(r.key, r);
+  for (const p of readIn(m)) for (const r of rulesReaching({ state: p.state, name: p.agency, entity: p.entity, population: null }).rules) if (r.layer === "local" && !out.has(r.key)) out.set(r.key, r);
   return [...out.values()];
 }
 

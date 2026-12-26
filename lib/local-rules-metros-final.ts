@@ -30,7 +30,10 @@ export const METRO_FINAL_POLICIES: LocalPolicy[] = [
       { id: "max-coop", kind: "coop", from: null, above: false, text: "The authority can use another agency's contract, and treats it the same as its own bid. It uses state MiDEAL contracts only for vehicles in passenger service.", quote: "MiDeal contracts may be considered for revenue vehicles only.", source: read("MAX Purchasing Policy & Manual, Rev 17", "https://catchamax.org/wp-content/uploads/2025/11/Procurement-Policy-Rev-17.pdf", "November 24, 2025") },
     ],
     missing: [],
-    notes: ["Holland, Michigan, is the authority's home. Earlier research filed this manual under Birmingham, Alabama, whose transit agency also calls itself MAX."],
+    notes: [
+      "The authority checks each supplier against the federal exclusion list (SAM.gov) before it awards.",
+      "At $250,000 or more, the authority prepares its own cost estimate first.",
+      "Holland, Michigan, is the authority's home. Earlier research filed this manual under Birmingham, Alabama, whose transit agency also calls itself MAX."],
   },
   {
     agency: "City of Fresno", state: "CA", entity: "municipality", metro: "Fresno", read_on: "2026-12-26", main: read("City of Fresno Purchasing Handbook, fiscal year 2026", "https://www.fresno.gov/wp-content/uploads/2025/07/Purchasing-Handbook-FY26-10w870.pdf", "July 2025"),
@@ -96,7 +99,10 @@ export const METRO_FINAL_POLICIES: LocalPolicy[] = [
       { id: "mat-board", kind: "approval", from: 100_000, above: false, who: "Board", text: "The board approves purchases of $100,000 or more.", quote: "Approve all purchases of $100,000.00 or greater by awarding contracts and contract amendments", source: read("MATA Procurement Manual", "https://www.matatransit.com/assets/2/6/MATA_Procurement_Manual-Policy-Final_4.2.26.pdf", "April 2, 2026") },
     ],
     missing: ["MATA's detailed terms for joint purchases and government price schedules, which its manual lists as methods."],
-    notes: [],
+    notes: [
+      "A contract runs five years at most.",
+      "A change order over $50,000, or over 10%, goes to the chief executive.",
+    ],
   },
   {
     agency: "Henrico County", state: "VA", entity: "county", metro: "Richmond", read_on: "2026-12-26", main: read("Henrico County Code, chapter 16, Public Procurement", "https://henrico.gov/pdfs/countyattorney/Chpt016PublicProcurement.pdf", "May 29, 2024"),
@@ -192,16 +198,22 @@ export const METRO_FINAL_POLICIES: LocalPolicy[] = [
     notes: [],
   },
   {
-    agency: "Louisville Metro Government", aka: ["Louisville/Jefferson County Metro Government", "Louisville Jefferson County Metro Government"], state: "KY", entity: "municipality", metro: "Louisville", read_on: "2026-12-26", main: read("Louisville Metro Procurement Policy & Manual, Revision 8", "https://louisvilleky.gov/sites/default/files/2026-06/Procurement%20Policy%20Manual%20202606.pdf", "July 2026"),
+    agency: "Louisville Metro Government", aka: ["Louisville/Jefferson County Metro Government", "Louisville Jefferson County Metro Government"], state: "KY", entity: "municipality", metro: "Louisville", read_on: "2026-12-26", main: read("Louisville Metro Procurement Policy & Manual, Revision 9", "https://louisvilleky.gov/sites/default/files/2026-06/Procurement%20Policy%20Manual%20202606.pdf", "August 2026"),
     rules: [
-      { id: "lou-small", kind: "discretion", from: 0, above: false, text: "Up to $7,500, a department can buy from the supplier of its choice.", quote: "may make non-contract purchases of goods and services not to exceed $7,500 from the supplier of choice", source: read("Louisville Metro Procurement Policy & Manual, Revision 8", "https://louisvilleky.gov/sites/default/files/2026-06/Procurement%20Policy%20Manual%20202606.pdf", "July 2026") },
-      { id: "lou-three", kind: "quotes", from: 7_500, above: true, quotes: 3, text: "Over $7,500 and up to $50,000, a department gets at least three quotes.", quote: "A minimum of three (3) quotes are required for goods and services between $7,501 and $50,000.", source: read("Louisville Metro Procurement Policy & Manual, Revision 8", "https://louisvilleky.gov/sites/default/files/2026-06/Procurement%20Policy%20Manual%20202606.pdf", "July 2026") },
-      { id: "lou-formal", kind: "formal", from: 50_000, above: true, text: "Over $50,000 in a fiscal year, the city takes bids or proposals, or uses an approved state or co-op contract.", quote: "All purchases exceeding $50,000 in a fiscal year shall be made using one of the following four methods", source: read("Louisville Metro Procurement Policy & Manual, Revision 8", "https://louisvilleky.gov/sites/default/files/2026-06/Procurement%20Policy%20Manual%20202606.pdf", "July 2026") },
-      { id: "lou-coop", kind: "coop", from: null, above: false, text: "The city can use state and co-op contracts, once purchasing checks the competition, the price and the terms.", quote: "It is a best practice to consider the use of cooperative procurement contracts, on a case-by-case basis.", source: read("Louisville Metro Procurement Policy & Manual, Revision 8", "https://louisvilleky.gov/sites/default/files/2026-06/Procurement%20Policy%20Manual%20202606.pdf", "July 2026") },
-      { id: "lou-federal", kind: "federal", from: 0, above: false, text: "With federal money, the manual uses the federal limits of $15,000 and $350,000, and the city's stricter ones still apply.", quote: "does not exceed the micro-purchase threshold (currently $15,000)", source: read("Louisville Metro Procurement Policy & Manual, Revision 8", "https://louisvilleky.gov/sites/default/files/2026-06/Procurement%20Policy%20Manual%20202606.pdf", "July 2026") },
+      { id: "lou-small", kind: "discretion", from: 0, above: false, text: "Up to $7,500, a department can buy from the supplier of its choice.", quote: "may make non-contract purchases of goods and services not to exceed $7,500 from the supplier of choice", source: read("Louisville Metro Procurement Policy & Manual, Revision 9", "https://louisvilleky.gov/sites/default/files/2026-06/Procurement%20Policy%20Manual%20202606.pdf", "August 2026") },
+      { id: "lou-three", kind: "quotes", from: 7_500, above: true, quotes: 3, text: "Over $7,500 and up to $50,000, a department gets at least three quotes.", quote: "A minimum of three (3) quotes are required for goods and services between $7,501 and $50,000.", source: read("Louisville Metro Procurement Policy & Manual, Revision 9", "https://louisvilleky.gov/sites/default/files/2026-06/Procurement%20Policy%20Manual%20202606.pdf", "August 2026") },
+      { id: "lou-formal", kind: "formal", from: 50_000, above: true, text: "Over $50,000 in a fiscal year, the city takes bids or proposals, or uses an approved state or co-op contract.", quote: "All purchases exceeding $50,000 in a fiscal year shall be made using one of the following four methods", source: read("Louisville Metro Procurement Policy & Manual, Revision 9", "https://louisvilleky.gov/sites/default/files/2026-06/Procurement%20Policy%20Manual%20202606.pdf", "August 2026") },
+      { id: "lou-coop", kind: "coop", from: null, above: false, text: "The city can use state and co-op contracts, once purchasing checks the competition, the price and the terms.", quote: "It is a best practice to consider the use of cooperative procurement contracts, on a case-by-case basis.", source: read("Louisville Metro Procurement Policy & Manual, Revision 9", "https://louisvilleky.gov/sites/default/files/2026-06/Procurement%20Policy%20Manual%20202606.pdf", "August 2026") },
+      { id: "lou-federal", kind: "federal", from: 0, above: false, text: "With federal money, the manual uses the federal limits of $15,000 and $350,000, and the city's stricter ones still apply.", quote: "does not exceed the micro-purchase threshold (currently $15,000)", source: read("Louisville Metro Procurement Policy & Manual, Revision 9", "https://louisvilleky.gov/sites/default/files/2026-06/Procurement%20Policy%20Manual%20202606.pdf", "August 2026") },
     ],
     missing: ["Who approves a competitively bid contract. The Metro Council approves non-competitive contracts over $50,000."],
-    notes: [],
+    notes: [
+      "Metro Technology Services reviews every technology purchase first.",
+      "A supplier paid more than $50,000 a year must first be prequalified by the Human Relations Commission.",
+      "Of three quotes, the department tries to get one from the city’s list of certified firms.",
+      "A contract runs one year, with up to four one-year renewals.",
+      "The county attorney reviews each contract.",
+    ],
   },
   {
     agency: "Shelby County", state: "TN", entity: "county", metro: "Memphis", read_on: "2026-12-26", main: once("Shelby County Bidding Procedures page", "https://www.shelbycountytn.gov/202/Bidding-Procedures", null),

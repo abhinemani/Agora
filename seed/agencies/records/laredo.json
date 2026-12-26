@@ -451,6 +451,45 @@
      "read": "checked"
     },
     {
+     "id": "route:ltmix-piggyback",
+     "topic": "contract",
+     "text": "Laredo’s transit agency can use another Texas agency’s contract when it allows assignment.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Piggybacking is permissible when the solicitation is with other Texas entities and the",
+     "cite": "Section 1, 22(5)",
+     "url": "https://cityoflaredo.com/home/showpublisheddocument/1856/638106011492000000",
+     "read": "checked"
+    },
+    {
+     "id": "route:ltmix-state",
+     "topic": "contract",
+     "text": "Laredo’s transit agency can buy through state and local government agreements.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "LTMI will use available state and local intergovernmental agreements for",
+     "cite": "Section 1, 22(1)",
+     "url": "https://cityoflaredo.com/home/showpublisheddocument/1856/638106011492000000",
+     "read": "checked"
+    },
+    {
+     "id": "route:ltmix-onebid",
+     "topic": "special",
+     "text": "Laredo’s transit agency can award after a single bid, once it works out why only one came.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "After solicitation of a number of sources, competition is determined inadequate after",
+     "cite": "Section 1, 31(c)",
+     "url": "https://cityoflaredo.com/home/showpublisheddocument/1856/638106011492000000",
+     "read": "checked"
+    },
+    {
      "id": "policy:ltmi-phone",
      "topic": "amount",
      "text": "From $1,000 to $50,000, three quotes. They can be by phone up to $2,500, and are in writing above that.",
@@ -521,6 +560,10 @@
    ],
    "waiting": null,
    "notes": [
+    "A purchase over $35 needs a purchase order first.",
+    "Every purchase, whatever its price, needs a written look at whether the price is fair.",
+    "A contract for buses or bus parts can run five years at most.",
+    "With federal money, no supplier can be favored for being local.",
     "Laredo Transit Management runs El Metro for the City of Laredo. Its policy puts federal transit rules and state law ahead of the city's."
    ],
    "missing": [

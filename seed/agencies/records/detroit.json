@@ -162,6 +162,58 @@
      "read": "checked"
     },
     {
+     "id": "route:wayx-professional",
+     "topic": "exempt",
+     "text": "A Wayne County department can hire professionals itself, by asking for qualifications rather than bids.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "physicians, expert witnesses \"or other professional services\" as defined below in",
+     "cite": "§ 120-37",
+     "url": "https://www.waynecountymi.gov/files/content/mainsite/v/12/government/departments/management-budget/procurement/procurement-ordinance.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:wayx-unsolicited",
+     "topic": "special",
+     "text": "Wayne County can take an unsolicited offer that saves money.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The County Commission approves it.",
+     "quote": "presents Wayne County with an unsolicited cost-savings proposal",
+     "cite": "§ 120-34",
+     "url": "https://www.waynecountymi.gov/files/content/mainsite/v/12/government/departments/management-budget/procurement/procurement-ordinance.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:wayx-budget",
+     "topic": "special",
+     "text": "The purchasing director can award without competition when bidding has no real chance of doing what the budget calls for.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "If the Purchasing Director determines, in writing, that there is no reasonable likelihood of",
+     "cite": "§ 120-39",
+     "url": "https://www.waynecountymi.gov/files/content/mainsite/v/12/government/departments/management-budget/procurement/procurement-ordinance.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:wayx-negotiate",
+     "topic": "special",
+     "text": "Wayne County can negotiate when bids are unreasonable or over budget and there is no time to bid again.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "that time or other circumstances will not permit the delay required to resolicit",
+     "cite": "§ 120-31(n)",
+     "url": "https://www.waynecountymi.gov/files/content/mainsite/v/12/government/departments/management-budget/procurement/procurement-ordinance.pdf",
+     "read": "checked"
+    },
+    {
      "id": "policy:way-quotes",
      "topic": "amount",
      "text": "Over $5,000 and up to $50,000, it asks at least three suppliers for quotes.",
@@ -253,6 +305,11 @@
    ],
    "waiting": null,
    "notes": [
+    "CHECK FIRST: the ordinance says these raised dollar limits end on September 30, 2026 unless the County Commission acts (§ 120-263). Agora hasn’t seen whether it did.",
+    "The Department of Technology must recommend every technology purchase in writing (§ 120-41.1).",
+    "The limits count everything bought from one business for the same kind of thing in a fiscal year (§ 120-125).",
+    "Contracts over five years, and agreements with other governments, always need the County Commission.",
+    "A co-op must be on the Commission’s approved list, and more than $150,000 a year through one co-op by one department needs the Commission.",
     "Co-op purchases over $10,000 are reported to the County Commission every quarter."
    ],
    "missing": [],

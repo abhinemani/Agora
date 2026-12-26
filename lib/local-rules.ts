@@ -131,7 +131,13 @@ export const LOCAL_POLICIES: LocalPolicy[] = [
       { id: "fw-coop", kind: "coop", step: "Get the City Manager's Office waiver before ordering, and attach it with the co-op checklist. Without it the answer is not yet.", from: 3_000, above: true, text: "A co-op purchase over $3,000 takes a co-op requisition, with a waiver from the City Manager's Office attached and a completed checklist.", quote: "an attached copy of the waiver from the City Manager's Office authorizing use of the Co-op", source: FORT_WORTH },
     ],
     missing: ["How many quotes Fort Worth wants from $3,000 to $100,000. The regulation leaves the steps to the Purchasing Division.", "Which co-ops the city has approved."],
-    notes: ["The regulation says it is due for review in June 2026. The copy on the city's site was still revision 5 on December 26, 2026."],
+    notes: [
+      "The IT director approves every technology purchase (§ V.C).",
+      "Before buying training or classes for $3,000 to $100,000, the department asks the chief procurement officer whether bids are needed (§ V.A.b.5).",
+      "Food needs the department director’s approval, can’t cost more per person than the federal lunch rate, and can’t be for routine meetings (§ V.E).",
+      "A purchase can grow by no more than 25%, and one bought on informal quotes can never pass $100,000.",
+      "This regulation doesn’t cover public works.",
+      "The regulation says it is due for review in June 2026. The copy on the city's site was still revision 5 on December 26, 2026."],
   },
   {
     agency: "City of Arlington", state: "TX", entity: "municipality", metro: "Dallas", read_on: "2026-12-25", main: ARLINGTON,
@@ -188,7 +194,12 @@ export const LOCAL_POLICIES: LocalPolicy[] = [
       { id: "dnc-coop", kind: "coop", step: "Attach the co-op's quote to the requisition. Purchasing compares prices among co-ops.", from: null, above: false, text: "The county may buy through a co-op. The Director of Purchasing can sign the co-op agreements, Purchasing compares prices among co-ops, and the co-op's quote goes in with the requisition.", quote: "The Director of Purchasing has authority to execute interlocal cooperative purchase agreements, satisfying competitive bid requirements, in compliance with statutes and as determined to be the best value and in the best interest of Denton County.", source: DENTON_COUNTY },
     ],
     missing: ["Which co-ops the county has signed agreements with."],
-    notes: ["For a co-op contract of exactly $100,000, one section sends it to the Commissioners Court and another only above $100,000. Agora uses the stricter one."],
+    notes: [
+      "The county’s technology department approves every technology purchase.",
+      "Professional services over $100,000 need a formal request for qualifications.",
+      "Requests for budgeted capital items are due July 1, and other requisitions September 15.",
+      "A change order can’t raise a contract by more than 25%.",
+      "For a co-op contract of exactly $100,000, one section sends it to the Commissioners Court and another only above $100,000. Agora uses the stricter one."],
   },
   ...DFW_POLICIES,
   ...HANDOFF_POLICIES,
@@ -203,7 +214,11 @@ export const LOCAL_POLICIES: LocalPolicy[] = [
       { id: "tar-coop", kind: "coop", from: null, above: false, text: "The county buys from state contracts and co-ops, and the award is in writing.", quote: "The award of any contract from the State contracts catalog including the Department of Information Resources (DIR) as well as Purchasing Cooperatives including but not limited to, BuyBoard, and the Omnia Partners, Public Sector shall be in writing", source: TARRANT },
     ],
     missing: ["Which co-op agreements the Commissioners Court has approved."],
-    notes: ["The county keeps its own $50,000 line for formal bids. State law has asked for them only above $100,000 since September 1, 2025. Both apply, so the county's lower figure decides.", "A purchase under an interlocal agreement with another government doesn't go to the Commissioners Court, whatever it costs (section 12.4.1). The manual keeps that apart from a co-op's contract, which does over $50,000."],
+    notes: [
+      "The county adds up everything it buys of one kind in a year, across all departments, to see if it passes $50,000.",
+      "A former county employee involved in a bid within two years of leaving has to say so.",
+      "A change order can’t raise a contract by more than 25%.",
+      "The county keeps its own $50,000 line for formal bids. State law has asked for them only above $100,000 since September 1, 2025. Both apply, so the county's lower figure decides.", "A purchase under an interlocal agreement with another government doesn't go to the Commissioners Court, whatever it costs (section 12.4.1). The manual keeps that apart from a co-op's contract, which does over $50,000."],
   },
   {
     agency: "City of Anna", state: "TX", entity: "municipality", metro: "Dallas", read_on: "2026-12-26", main: ANNA,
@@ -233,7 +248,12 @@ export const LOCAL_POLICIES: LocalPolicy[] = [
       { id: "add-coop-sign", kind: "approval", from: 0, above: false, who: "Purchasing manager", route: "coop", text: "The purchasing manager can buy budgeted goods or services from a co-op without another council vote.", quote: "Purchase budgeted goods or services from a cooperative or off another entities competitively bid contract without further Council approval.", source: ADDISON },
     ],
     missing: ["How many quotes the town wants from $3,000 to $50,000.", "Whether the town has raised its $50,000 figure since the state raised its own to $100,000 on September 1, 2025."],
-    notes: ["The manual is from fiscal year 2023, before the state raised its figure. The town's lower figure stands until it changes it."],
+    notes: [
+      "The Information Services department starts every technology purchase.",
+      "From $3,000 to $50,000, the department invites at least two historically underutilized businesses from Dallas County.",
+      "Professional services over $50,000 go to the town council, and are opened to other firms again every five years.",
+      "A change order over $50,000, or over 25%, goes to the town council.",
+      "The manual is from fiscal year 2023, before the state raised its figure. The town's lower figure stands until it changes it."],
   },
   {
     agency: "Tarrant County College", state: "TX", entity: "higher_education", metro: "Dallas", read_on: "2026-12-26", main: TCC,
@@ -248,7 +268,11 @@ export const LOCAL_POLICIES: LocalPolicy[] = [
       { id: "tcc-coop", kind: "coop", step: "Show the interlocal agreement with this co-op that the board approved.", from: null, above: false, text: "The college may use a co-op or another local government's contract once the board has approved the interlocal agreement.", quote: "All inter-local agreements require Board approval.", source: TCC },
     ],
     missing: ["Which interlocal agreements the board has approved.", "Texas's own buying law for colleges. Agora has it for school districts (Education Code § 44.031) and hasn't checked which parts reach a community college."],
-    notes: ["The manual says its co-op route is for purchases under $250,000, and in another place that the board can approve one above that."],
+    notes: [
+      "The Technology Review Board clears technology purchases.",
+      "Furniture goes through the college’s interior design manager.",
+      "A purchasing card is limited to $1,500 a purchase and $5,000 a month.",
+      "The manual says its co-op route is for purchases under $250,000, and in another place that the board can approve one above that."],
   },
   {
     agency: "City and County of Denver", state: "CO", entity: "municipality", metro: "Denver", read_on: READ_ON, main: DENVER_CODE,

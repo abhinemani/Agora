@@ -78,7 +78,13 @@ export const METRO_POLICIES: LocalPolicy[] = [
       { id: "mcy-council", kind: "approval", from: 50_000, above: true, who: "City council", elected: true, text: "The city council approves any request over $50,000.", quote: "any request over $50,000 must be presented to City Council for approval prior to transacting a purchase.", source: read("City of Missouri City Procurement Policy", "https://missouricitytx.gov/DocumentCenter/View/6808/Purchasing-Policy-30117?bidId=", "March 1, 2017") },
     ],
     missing: ["A newer policy than this one, from 2017."],
-    notes: [],
+    notes: [
+      "From $3,000 to $49,999 the city contacts at least two historically underutilized businesses.",
+      "An assistant city manager signs up to $25,000, and the city manager from $25,001 to $49,999.99.",
+      "The technology director approves every technology purchase first (§ 3-114).",
+      "Change orders over $50,000 in all go to the city council, and none can add more than 25%.",
+      "Contracts run two years, with up to three one-year renewals.",
+    ],
   },
   {
     agency: "City of Rosenberg", state: "TX", entity: "municipality", metro: "Houston", read_on: "2026-12-26", main: read("City of Rosenberg Procurement Policies and Procedures", "https://rosenbergtx.gov/DocumentCenter/View/5668/Procurement-Policy---May-7-2024?bidId=", "May 7, 2024"),
@@ -299,12 +305,17 @@ export const METRO_POLICIES: LocalPolicy[] = [
   {
     agency: "Port of Houston Authority", aka: ["Port Houston"], state: "TX", entity: "special_district", metro: "Houston", read_on: "2026-12-26", main: read("Port Houston Procurement Manual", "https://porthouston.com/wp-content/uploads/2024/11/Procurement-Manual-11-6-24.pdf", "November 6, 2024"),
     rules: [
+      { id: "pha-one", kind: "quotes", from: 0, above: false, quotes: 1, text: "Up to $25,000, a department asks at least one supplier for a written quote, or posts the request openly.", quote: "requesting department must provide a written request for quote to at least one potential Vendor", source: read("Port Houston Procurement Manual", "https://porthouston.com/wp-content/uploads/2024/11/Procurement-Manual-11-6-24.pdf", "November 6, 2024") },
+      { id: "pha-three", kind: "quotes", from: 25_000, above: true, quotes: 3, text: "Over $25,000 and up to $100,000, a department posts the request openly. With Procurement Services' approval, it can ask at least three suppliers instead.", quote: "request for quote to at least three potential Vendors (if available)", source: read("Port Houston Procurement Manual", "https://porthouston.com/wp-content/uploads/2024/11/Procurement-Manual-11-6-24.pdf", "November 6, 2024") },
       { id: "pha-formal", kind: "formal", from: 100_000, above: false, text: "At $100,000 or more, Port Houston uses formal bids or proposals. Below that it uses informal ones.", quote: "Formal methods are required when the value of the purchase is estimated to be $100,000 or greater.", source: read("Port Houston Procurement Procedures page", "https://porthouston.com/business/strategic-sourcing/procedures/", null) },
       { id: "pha-commission", kind: "approval", from: 100_000, above: true, who: "Port commission", text: "The port commission approves any change or amendment over $100,000.", quote: "any change order or amendment in excess of $100,000 must be approved by the Port Commission.", source: read("Port Houston Procurement Manual", "https://porthouston.com/wp-content/uploads/2024/11/Procurement-Manual-11-6-24.pdf", "November 6, 2024") },
       { id: "pha-coop", kind: "coop", from: null, above: false, text: "Port Houston can buy through co-ops, and names GSA and H-GAC as examples.", quote: "Cooperative Purchasing Program (Coop) is a method whereby Port Houston may make certain purchases", source: read("Port Houston Procurement Procedures page", "https://porthouston.com/business/strategic-sourcing/procedures/", null) },
     ],
-    missing: ["How many quotes a smaller purchase needs."],
-    notes: [],
+    missing: [],
+    notes: [
+      "Every new agreement with another government needs the port commission, whatever it costs (§ 5.3(6)).",
+      "For a co-op purchase over $100,000, the department gets three written quotes unless that’s impractical, and the port commission approves (§ 10.4.1).",
+    ],
   },
   {
     agency: "San Jacinto River Authority", state: "TX", entity: "special_district", metro: "Houston", read_on: "2026-12-26", main: read("San Jacinto River Authority Procurement Policy, Resolution 2026-R-02", "https://www.sjra.net/wp-content/uploads/2026/06/Procurement-Policy-Resolution-2026-R-02.pdf", "February 26, 2026"),
@@ -480,16 +491,21 @@ export const METRO_POLICIES: LocalPolicy[] = [
     ],
   },
   {
-    agency: "McHenry County", state: "IL", entity: "county", metro: "Chicago", read_on: "2026-12-25", main: read("McHenry County Purchasing Ordinance", "https://mchenrycountyil.gov/departments/purchasing/purchasing-ordinance", "November 1, 2023"),
+    agency: "McHenry County", state: "IL", entity: "county", metro: "Chicago", read_on: "2026-12-25", main: read("McHenry County Purchasing Ordinance", "https://mchenrycountyil.gov/departments/purchasing/purchasing-ordinance", "March 30, 2026"),
     rules: [
-      { id: "mch-small", kind: "discretion", from: 0, above: false, text: "Under $5,000, the department head decides.", quote: "can be made at Department Head discretion", source: read("McHenry County Purchasing Ordinance", "https://mchenrycountyil.gov/departments/purchasing/purchasing-ordinance", "November 1, 2023") },
-      { id: "mch-quotes", kind: "quotes", from: 5_000, above: false, quotes: 3, text: "From $5,000 to $30,000, the county gets three quotes.", quote: "require that three (3) Quotations be obtained", source: read("McHenry County Purchasing Ordinance", "https://mchenrycountyil.gov/departments/purchasing/purchasing-ordinance", "November 1, 2023") },
-      { id: "mch-formal", kind: "formal", from: 30_000, above: true, text: "Over $30,000, the county takes competitive sealed bids.", quote: "where the total cost exceeds $30,000 shall be subject to competitive sealed bidding", source: read("McHenry County Purchasing Ordinance", "https://mchenrycountyil.gov/departments/purchasing/purchasing-ordinance", "November 1, 2023") },
-      { id: "mch-board", kind: "approval", from: 30_000, above: true, who: "County board", elected: true, text: "The county board approves purchases over $30,000.", quote: "Such purchases require a Resolution brought forth by the Liaison Committee and the Finance & Audit Committee for Board approval.", source: read("McHenry County Purchasing Ordinance", "https://mchenrycountyil.gov/departments/purchasing/purchasing-ordinance", "November 1, 2023") },
-      { id: "mch-coop", kind: "coop", from: null, above: false, text: "The county can join a co-op under the state's joint purchasing act.", quote: "Subject to 30 ILCS 525, commonly known as the Illinois Governmental Joint Purchasing Act", source: read("McHenry County Purchasing Ordinance", "https://mchenrycountyil.gov/departments/purchasing/purchasing-ordinance", "November 1, 2023") },
+      { id: "mch-small", kind: "discretion", from: 0, above: false, text: "Under $5,000, the department head decides.", quote: "can be made at Department Head discretion", source: read("McHenry County Purchasing Ordinance", "https://mchenrycountyil.gov/departments/purchasing/purchasing-ordinance", "March 30, 2026") },
+      { id: "mch-quotes", kind: "quotes", from: 5_000, above: false, quotes: 3, text: "From $5,000 to $30,000, the county gets three quotes.", quote: "require that three (3) Quotations be obtained", source: read("McHenry County Purchasing Ordinance", "https://mchenrycountyil.gov/departments/purchasing/purchasing-ordinance", "March 30, 2026") },
+      { id: "mch-formal", kind: "formal", from: 30_000, above: true, text: "Over $30,000, the county takes competitive sealed bids.", quote: "where the total cost exceeds $30,000 shall be subject to competitive sealed bidding", source: read("McHenry County Purchasing Ordinance", "https://mchenrycountyil.gov/departments/purchasing/purchasing-ordinance", "March 30, 2026") },
+      { id: "mch-board", kind: "approval", from: 30_000, above: true, who: "County board", elected: true, text: "The county board approves purchases over $30,000.", quote: "Such purchases require a Resolution brought forth by the Liaison Committee and the Finance & Audit Committee for Board approval.", source: read("McHenry County Purchasing Ordinance", "https://mchenrycountyil.gov/departments/purchasing/purchasing-ordinance", "March 30, 2026") },
+      { id: "mch-coop", kind: "coop", from: null, above: false, text: "The county can join a co-op under the state's joint purchasing act.", quote: "Subject to 30 ILCS 525, commonly known as the Illinois Governmental Joint Purchasing Act", source: read("McHenry County Purchasing Ordinance", "https://mchenrycountyil.gov/departments/purchasing/purchasing-ordinance", "March 30, 2026") },
     ],
     missing: [],
-    notes: [],
+    notes: [
+      "Departments send technology requests to the Information Technology Department for guidance first (§ S2-101).",
+      "Everything bought from one supplier in a year is reviewed. Over $30,000 without bids, the county bids it the next year (§ S5-104(3)).",
+      "A change that adds more than 10% to a contract over $30,000 goes back to the county board (§ S9-101).",
+      "Work that changes a county building goes to the county board at any amount (§ S8-105(3)).",
+    ],
   },
   {
     agency: "Chicago Public Schools", aka: ["Board of Education of the City of Chicago", "City of Chicago School District 299"], state: "IL", entity: "school_district", metro: "Chicago", read_on: "2026-12-26", main: read("Chicago Board of Education Rule 7-2", "https://www.cps.edu/sites/cps-policy-rules/board-rules/chapter-7/7-2", "December 14, 2023"),
@@ -514,7 +530,11 @@ export const METRO_POLICIES: LocalPolicy[] = [
       { id: "ccc-coop", kind: "coop", from: null, above: false, text: "The board allows joint buying, including on State of Illinois contracts that permit it.", quote: "The Board has authorized joint procurement when it has been determined to be advantageous to the District under the following circumstances: A. Contracts awarded by agencies of the State of Illinois, if such contracts permit this practice", source: read("City Colleges of Chicago Board Policies and Procedures", "https://www.ccc.edu/departments/Documents/Board%20Office/BOARD%20POLICIES%20AND%20PROCEDURES.pdf", "May 9, 2019") },
     ],
     missing: ["A newer policy than this one, from 2019."],
-    notes: [],
+    notes: [
+      "Any supplier paid more than $25,000 in a year needs the board’s approval.",
+      "An emergency over $25,000 is confirmed by three-quarters of the board.",
+      "The colleges aim for 25% of contract dollars with minority-owned firms and 7% with woman-owned firms.",
+    ],
   },
   {
     agency: "Chicago Transit Authority", state: "IL", entity: "special_district", metro: "Chicago", read_on: "2026-12-26", main: read("CTA Procurement Policies and Procedures, version 7.07", "https://www.transitchicago.com/assets/1/28/CTA_Procurement_Policies_and_Procedures.pdf", "May 7, 2026"),
@@ -527,7 +547,10 @@ export const METRO_POLICIES: LocalPolicy[] = [
       { id: "cta-coop", kind: "coop", from: null, above: false, text: "The CTA can buy on State of Illinois contracts. It can't use another government's contract for services.", quote: "under any contract let by the State of Illinois pursuant to lawful procurement procedures.", source: read("CTA Procurement Policies and Procedures, version 7.07", "https://www.transitchicago.com/assets/1/28/CTA_Procurement_Policies_and_Procedures.pdf", "May 7, 2026") },
     ],
     missing: [],
-    notes: [],
+    notes: [
+      "For small purchases, the buyer asks at least one Disadvantaged Business Enterprise for a quote when possible (§ 10.3).",
+      "A purchase over $3,000 has to go through the Purchasing Department (§ 4.7).",
+    ],
   },
   {
     agency: "Northern Illinois Transit Authority", aka: ["Regional Transportation Authority"], state: "IL", entity: "special_district", metro: "Chicago", read_on: "2026-12-25", main: once("Regional Transportation Authority Procurement Rules and Regulations", "https://www.rtachicago.org/uploads/files/general/About-RTA/Procurement-Rules-Regulations-2025.pdf", "September 2021"),
@@ -634,7 +657,9 @@ export const METRO_POLICIES: LocalPolicy[] = [
       { id: "sdy-coop", kind: "coop", from: null, above: false, text: "The city can use contracts bid by the State of Georgia, national co-ops and other local governments.", quote: "The Purchasing Agent may, independent of the requirements of process described in this section, procure Goods and Services or Construction items through a Contract established through Competitive means by the State of Georgia, national Co- Operatives (i.e.-U.S. Communities), and collaborative purchasing agreements with other local governments when deemed to be in the best interest of the City.", source: read("City of Sandy Springs Financial Management Policy", "https://up.sandyspringsga.gov/sites/default/files/2025-07/COSS%20Financial%20Management%20Policy%20-%20Final%20Copy%201.pdf", "June 17, 2025") },
     ],
     missing: [],
-    notes: [],
+    notes: [
+      "A change order follows the same approval steps, and an extension of 91 days or more goes to the city council.",
+    ],
   },
   {
     agency: "City of Roswell", state: "GA", entity: "municipality", metro: "Atlanta", read_on: "2026-12-25", main: once("City of Roswell Purchasing Policy", "https://roswellgov.com/home/showpublisheddocument/5290/636282904650430000", "April 2015"),
@@ -674,7 +699,12 @@ export const METRO_POLICIES: LocalPolicy[] = [
       { id: "stc-coop", kind: "coop", from: null, above: false, text: "The city can use another government's contract. One above the city manager's limit goes to the council.", quote: "Piggyback Purchases exceeding the City Manager award authority will require City Council approval.", source: read("City of Stonecrest Purchasing Policy", "https://www.stonecrestga.gov/DocumentCenter/View/1165/Purchasing-Policy-3-24-25-PDF", "March 10, 2025") },
     ],
     missing: [],
-    notes: ["For $5,000 to $9,999.99, the policy's table says three quotes by phone and its text says three in writing. Agora uses the stricter one."],
+    notes: [
+      "Technology and media purchases need the communications or technology director first.",
+      "The city council approves every sole source and single source, at any amount.",
+      "From $10,000 the city manager approves too. An emergency of $50,000 or more goes to the council’s next meeting.",
+      "Contracts run one year, with up to four renewals.",
+      "For $5,000 to $9,999.99, the policy's table says three quotes by phone and its text says three in writing. Agora uses the stricter one."],
   },
   {
     agency: "City of Smyrna", state: "GA", entity: "municipality", metro: "Atlanta", read_on: "2026-12-25", main: read("City of Smyrna Purchasing page", "https://www.smyrnaga.gov/departments/departments/finance/purchasing", null),
@@ -711,7 +741,12 @@ export const METRO_POLICIES: LocalPolicy[] = [
       { id: "cly-coop", kind: "coop", from: null, above: false, text: "The county can buy through a co-op. The board approves one over $74,999.99.", quote: "Cooperative purchases where cost is in excess of $74,999.99 or is expected to generate revenue greater than $74,999.99 shall be approved by the board of commissioners.", source: read("Clayton County Purchasing Ordinance, 2017-45", "https://claytoncountyga.gov/wp-content/uploads/2022/05/ClaytonCountyPurchasingOrd.pdf", "June 6, 2017") },
     ],
     missing: [],
-    notes: [],
+    notes: [
+      "The director of central services signs contracts up to $50,000 and the chief operating officer up to $74,999.99. The board approves above that.",
+      "A multi-year contract is counted at the total for all its years.",
+      "A local supplier within 5% of the low bid can match it (§ 2-121).",
+      "The board ratifies an emergency purchase over $74,999.99.",
+    ],
   },
   {
     agency: "Cherokee County", state: "GA", entity: "county", metro: "Atlanta", read_on: "2026-12-26", main: read("Cherokee County, Changes to County Procurement Practices", "https://cherokeecountyga.gov/Procurement/_resources//Procurement-Ordinance-Changes-100K-and-Federal-Grants186.pdf", "February 9, 2022"),
@@ -806,7 +841,11 @@ export const METRO_POLICIES: LocalPolicy[] = [
       { id: "mta-formal", kind: "formal", from: 200_000, above: true, text: "Over $200,000, MARTA takes formal bids or proposals.", quote: "Services, supplies, equipment and material procurements which do not exceed $200,000, the small purchase threshold.", source: read("MARTA Procurement Procedure Manual, revision 4.0", "https://itsmarta.com/uploadedFiles/Procurement%20Procedure%20Manual%20-%20Updated%207.14.26%20REV%203.0.1%20New.pdf", "July 14, 2026") },
     ],
     missing: ["The board's approval line, which is in a separate document on delegated authority."],
-    notes: ["MARTA's bid site says purchases over $100,000 are advertised."],
+    notes: [
+      "Something bought every year, such as software, can’t use the small purchase steps.",
+      "The board hears about a purchase on a federal or Georgia contract one committee cycle before it’s used.",
+      "MARTA’s lawyers review every single-source purchase.",
+      "MARTA's bid site says purchases over $100,000 are advertised."],
   },
   {
     agency: "State Road and Tollway Authority", aka: ["SRTA"], state: "GA", entity: "special_district", metro: "Atlanta", read_on: "2026-12-26", main: read("State Road and Tollway Authority Procurement Policy", "https://srta.ga.gov/wp-content/uploads/2026/02/State-Road-and-Tollway-Authority-SRTA-Procurement-Policy.pdf", null),
@@ -1059,8 +1098,12 @@ export const METRO_POLICIES: LocalPolicy[] = [
       { id: "mhs-formal", kind: "formal", from: null, above: false, text: "The system takes competitive offers at or above a limit its board sets each year, 0.1% of the last year's net patient revenue.", quote: "Board-established threshold amount, equal to 0.1% of the previous fiscal year’s net patient revenue", source: read("Memorial Healthcare System Business and Procurement Code", "https://www.mhs.net/-/media/mhs/files/about-us/rfps/vendor/memorial-business-and-procurement-code.pdf", null) },
       { id: "mhs-coop", kind: "coop", from: null, above: false, text: "The system can use another government's contract that was competitively awarded, at the same price or lower.", quote: "utilizing an existing and competitively awarded Contract of a Government Entity to acquire the same Commodities or Contractual Services as the Government Entity at the same or lower price.", source: read("Memorial Healthcare System Business and Procurement Code", "https://www.mhs.net/-/media/mhs/files/about-us/rfps/vendor/memorial-business-and-procurement-code.pdf", null) },
     ],
-    missing: ["The limit in dollars, which changes each year and isn't in the code.", "Whether a purchase below it needs quotes."],
-    notes: [],
+    missing: ["The limit in dollars. It's 0.1% of the last year's net patient revenue, so it changes each year.", "Whether a purchase below it needs quotes."],
+    notes: [
+      "The bidding limit is 0.1% of the prior year’s net patient revenue, and a contract is measured over five years.",
+      "The board approves a contract that isn’t in the budget only when it costs more than $1,000,000 a year.",
+      "A contract longer than five years needs the board.",
+    ],
   },
   {
     agency: "Broward County Housing Authority", state: "FL", entity: "special_district", metro: "Miami", read_on: "2026-12-26", main: read("Broward County Housing Authority Procurement Policy", "https://bchafl.org/wp-content/uploads/2024/06/BCHA-Procurement-Policy-rev-2-21-23-Final.pdf", "February 21, 2023"),
@@ -1216,7 +1259,12 @@ export const METRO_POLICIES: LocalPolicy[] = [
       { id: "oco-coop", kind: "coop", from: null, above: false, text: "The county can order under a co-op its procurement officer has approved.", quote: "subordinate contracts issued against CPO approved cooperative programs", source: read("Orange County 2026 Contract Policy Manual", "https://cpo.oc.gov/sites/cpo/files/2026-07/2026-Contract-Policy-Manual_July.pdf", "July 24, 2026") },
     ],
     missing: ["The 2026 manual's section on federal money, which wasn't read."],
-    notes: ["Services have their own steps: one written quote up to $75,000 over the contract, and a written solicitation above it.", "The board also approves a goods contract with a single source over $250,000 a year or longer than three years."],
+    notes: [
+      "The board also approves a capital asset from a single source over $75,000, any unbudgeted capital asset over $50,000, and every unbudgeted vehicle (§ 3.2-103).",
+      "A design contract over $200,000 a year goes to the board, and so does a single-source one over $75,000 a year (§ 3.4-105).",
+      "With federal money, the supplier must have an active SAM.gov registration, and where county and grant rules differ the stricter one applies (§ 3.3-125).",
+      "A supplier can’t win on quotes again and again: the last three years of similar contracts count together (§ 3.3-109).",
+      "Services have their own steps: one written quote up to $75,000 over the contract, and a written solicitation above it.", "The board also approves a goods contract with a single source over $250,000 a year or longer than three years."],
   },
   {
     agency: "Los Angeles Unified School District", state: "CA", entity: "school_district", metro: "Los Angeles", read_on: "2026-12-25", main: once("LAUSD Procurement Services Division FAQ", "https://procurement.lausd.org/apps/pages/FAQs", null),
@@ -1392,7 +1440,11 @@ export const METRO_POLICIES: LocalPolicy[] = [
       { id: "scg-coop", kind: "coop", from: null, above: false, text: "The association can buy on an agreement another government has already competed.", quote: "SCAG is authorized to procure goods and services by using an Intergovernmental Agreement (Master Service Agreements – MSA’s). The goods and services procured under an MSA were previously competitively procured by another governmental entity.", source: read("SCAG Contracts Manual", "https://sp.scag.ca.gov/sites/default/files/2024-09/contracts_manual.pdf", "July 2021") },
     ],
     missing: [],
-    notes: [],
+    notes: [
+      "SCAG’s information technology staff approve computer purchases.",
+      "The Regional Council also approves an amendment of $75,000 or more, or of more than 30%.",
+      "A contract on another government’s agreement is bid again after 36 months in all, unless the chief financial officer allows longer.",
+    ],
   },
   // Dallas-Fort Worth
   {

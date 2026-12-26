@@ -62,7 +62,12 @@ export const DENVER_POLICIES: LocalPolicy[] = [
       { id: "cen-formal", kind: "formal", from: 50_000, above: false, text: "At $50,000 or more, the city takes sealed bids or proposals.", quote: "$50,000 and over", source: read("Centennial Administrative Policy 2026-AP-01, draft in the council packet", "https://onbase.centennialco.gov/OnBaseAgendaOnline/Documents/DownloadFileBytes/Regular_City_Council_Meeting_2792_Agenda_Packet_2_17_2026_7_00_00_PM.pdf?documentType=5&isAttachment=True&meetingId=2792", "February 17, 2026") },
     ],
     missing: ["The signed purchasing policy.", "The amount above which the city council approves. The city manager's limit is in the code, which Agora hasn't read."],
-    notes: ["The amounts come from an unsigned draft in the February 17, 2026 council packet, read once by ChatGPT. Ask whether it was adopted."],
+    notes: [
+      "Department directors approve up to $10,000. The purchasing manager joins them up to $50,000, the city manager above $50,000, and the city council above the city manager’s limit in the code (§ 3.0).",
+      "The purchasing manager reviews every purchase over $10,000 before it starts.",
+      "A contract is counted at its total for all its years, without the optional renewals (§ 2.2(c)).",
+      "The policy is read from the council’s packet for February 17, 2026. Agora hasn’t seen the signed copy.",
+      "The amounts come from an unsigned draft in the February 17, 2026 council packet, read once by ChatGPT. Ask whether it was adopted."],
   },
   {
     agency: "City of Boulder", state: "CO", entity: "municipality", metro: "Denver", read_on: "2026-12-25", main: read("City of Boulder Vendor Guide", "https://bouldercolorado.gov/services/vendor-guide", "2026"),

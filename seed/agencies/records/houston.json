@@ -4321,6 +4321,45 @@
      "read": "checked"
     },
     {
+     "id": "route:moccpx-professional",
+     "topic": "exempt",
+     "text": "Missouri City hires professionals on their qualifications, never on bids.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "The following services have been held to be professional services in Texas cases",
+     "cite": "Procurement Policy, § 2-105(G)",
+     "url": "https://missouricitytx.gov/DocumentCenter/View/6808/Purchasing-Policy-30117?bidId=",
+     "read": "checked"
+    },
+    {
+     "id": "route:moccpx-land",
+     "topic": "exempt",
+     "text": "Missouri City can buy land or a right-of-way without bids.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "The purchase of land or right-of-way is exempt from competitive bidding",
+     "cite": "Procurement Policy, § 2-105",
+     "url": "https://missouricitytx.gov/DocumentCenter/View/6808/Purchasing-Policy-30117?bidId=",
+     "read": "checked"
+    },
+    {
+     "id": "route:moccpx-emergency",
+     "topic": "special",
+     "text": "A department director can buy at once in an emergency.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "In an emergency, the department director may proceed with the emergency acquisition",
+     "cite": "Procurement Policy, § 2-105(F)",
+     "url": "https://missouricitytx.gov/DocumentCenter/View/6808/Purchasing-Policy-30117?bidId=",
+     "read": "checked"
+    },
+    {
      "id": "policy:mcy-quotes",
      "topic": "amount",
      "text": "From $3,000 to $49,999, Missouri City asks at least three suppliers for quotes.",
@@ -4481,7 +4520,13 @@
     "passages": 6,
     "file": "seed/rules/found/gov_tx_missouri-city.json"
    },
-   "notes": [],
+   "notes": [
+    "From $3,000 to $49,999 the city contacts at least two historically underutilized businesses.",
+    "An assistant city manager signs up to $25,000, and the city manager from $25,001 to $49,999.99.",
+    "The technology director approves every technology purchase first (§ 3-114).",
+    "Change orders over $50,000 in all go to the city council, and none can add more than 25%.",
+    "Contracts run two years, with up to three one-year renewals."
+   ],
    "missing": [
     "A newer policy than this one, from 2017.",
     "Another page to save by hand. Save by hand. Found by search, not read. The site limits automated reading in places",
@@ -8989,10 +9034,21 @@
    },
    "limits": [
     {
-     "amount": "Under $100,000",
+     "amount": "Up to $25,000",
      "from": 0,
-     "needs": "Not on file: ask purchasing",
-     "set_by": [],
+     "needs": "One quote",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $25,000, under $100,000",
+     "from": 25000,
+     "needs": "Three quotes",
+     "set_by": [
+      "local"
+     ],
      "approver": null
     },
     {
@@ -9015,6 +9071,19 @@
     }
    ],
    "local_rules": [
+    {
+     "id": "policy:pha-one",
+     "topic": "amount",
+     "text": "Up to $25,000, a department asks at least one supplier for a written quote, or posts the request openly.",
+     "from": null,
+     "above": false,
+     "quotes": 1,
+     "approver": null,
+     "quote": "requesting department must provide a written request for quote to at least one potential Vendor",
+     "cite": null,
+     "url": "https://porthouston.com/wp-content/uploads/2024/11/Procurement-Manual-11-6-24.pdf",
+     "read": "checked"
+    },
     {
      "id": "policy:pha-coop",
      "topic": "contract",
@@ -9090,6 +9159,110 @@
      "approver": null,
      "quote": "Schedule 70 (for purchasing Information Technology supplies and services) and Schedule 84",
      "cite": "Procurement Manual § 10.6",
+     "url": "https://porthouston.com/wp-content/uploads/2024/11/Procurement-Manual-11-6-24.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:phoux-check",
+     "topic": "special",
+     "text": "Port Houston can pay for these by check request, without a purchase order.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Publications and Subscriptions (one time annual payment)",
+     "cite": "Procurement Manual, § 2.7.1",
+     "url": "https://porthouston.com/wp-content/uploads/2024/11/Procurement-Manual-11-6-24.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:phoux-blanket",
+     "topic": "amount",
+     "text": "A Port Houston department can make small repeat buys on one open order.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "that allow multiple small purchases (up to $25,000 in a calendar",
+     "cite": "Procurement Manual, § 2.6.2",
+     "url": "https://porthouston.com/wp-content/uploads/2024/11/Procurement-Manual-11-6-24.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:phoux-licensed",
+     "topic": "exempt",
+     "text": "Port Houston picks licensed professionals on skill at any price.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "of professional services only in accordance with Section 2254",
+     "cite": "Procurement Manual, § 3.1.1",
+     "url": "https://porthouston.com/wp-content/uploads/2024/11/Procurement-Manual-11-6-24.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:phoux-personal",
+     "topic": "exempt",
+     "text": "Port Houston can choose a professional directly up to $100,000.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Professional services (Non-A&E) ($0 - $100,000), Direct Selection",
+     "cite": "Procurement Manual, § 5.3(9)",
+     "url": "https://porthouston.com/wp-content/uploads/2024/11/Procurement-Manual-11-6-24.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:phoux-sponsor",
+     "topic": "special",
+     "text": "Port Houston can choose these directly up to $100,000.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "purchase ($0 - $100,000), Direct Selection",
+     "cite": "Procurement Manual, § 5.3(5)",
+     "url": "https://porthouston.com/wp-content/uploads/2024/11/Procurement-Manual-11-6-24.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:phoux-navigation",
+     "topic": "special",
+     "text": "Port Houston can use the state’s navigation project rules for this work.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "items required in connection with a navigation project entered into with the United States",
+     "cite": "Procurement Manual, § 10.8",
+     "url": "https://porthouston.com/wp-content/uploads/2024/11/Procurement-Manual-11-6-24.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:pha-three",
+     "topic": "amount",
+     "text": "Over $25,000 and up to $100,000, a department posts the request openly. With Procurement Services' approval, it can ask at least three suppliers instead.",
+     "from": 25000,
+     "above": true,
+     "quotes": 3,
+     "approver": null,
+     "quote": "request for quote to at least three potential Vendors (if available)",
+     "cite": null,
+     "url": "https://porthouston.com/wp-content/uploads/2024/11/Procurement-Manual-11-6-24.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:phoux-small-firm",
+     "topic": "exempt",
+     "text": "An enrolled small, minority- or woman-owned firm wins when its price is within 10% of the lowest.",
+     "from": 25000,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "S/MWBE price is the lowest price or is within 10% or less of the lowest Bid",
+     "cite": "Procurement Manual, § 5.1(2)",
      "url": "https://porthouston.com/wp-content/uploads/2024/11/Procurement-Manual-11-6-24.pdf",
      "read": "checked"
     },
@@ -9185,17 +9358,17 @@
    },
    "documents": [
     {
-     "label": "Port Houston Procurement Procedures page",
-     "url": "https://porthouston.com/business/strategic-sourcing/procedures/",
-     "dated": null,
-     "saved_as": "research/documents/houston/port-of-houston-authority-port-houston-proposal-process-and-procedures.html",
-     "read": "checked"
-    },
-    {
      "label": "Port Houston Procurement Manual",
      "url": "https://porthouston.com/wp-content/uploads/2024/11/Procurement-Manual-11-6-24.pdf",
      "dated": "November 6, 2024",
      "saved_as": "research/documents/houston/port-of-houston-authority-port-houston-procurement-manual.pdf",
+     "read": "checked"
+    },
+    {
+     "label": "Port Houston Procurement Procedures page",
+     "url": "https://porthouston.com/business/strategic-sourcing/procedures/",
+     "dated": null,
+     "saved_as": "research/documents/houston/port-of-houston-authority-port-houston-proposal-process-and-procedures.html",
      "read": "checked"
     }
    ],
@@ -9203,10 +9376,11 @@
     "passages": 3,
     "file": "seed/rules/found/gov_tx_port-of-houston-authority.json"
    },
-   "notes": [],
-   "missing": [
-    "How many quotes a smaller purchase needs."
+   "notes": [
+    "Every new agreement with another government needs the port commission, whatever it costs (§ 5.3(6)).",
+    "For a co-op purchase over $100,000, the department gets three written quotes unless that’s impractical, and the port commission approves (§ 10.4.1)."
    ],
+   "missing": [],
    "law": {
     "as": "TX special_district",
     "state": {

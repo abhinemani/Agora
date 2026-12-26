@@ -191,6 +191,71 @@
      "read": "checked"
     },
     {
+     "id": "route:lacx-training",
+     "topic": "special",
+     "text": "Los Angeles County needs one bid for training up to $2,500.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "One bid solicitation is required from a qualified source",
+     "cite": "Purchasing Policy and Procedure Manual, § 14.1.3.1",
+     "url": "https://lacounty.gov/wp-content/uploads/2022/03/Purchasing-Policy-and-Procedure-Manual.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:lacx-hospital",
+     "topic": "contract",
+     "text": "The county’s health department can buy medical supplies through the Vizient buying group.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "DHS is authorized to purchase the following material through competitively solicited Vizient",
+     "cite": "Purchasing Policy and Procedure Manual, § 13.9.2",
+     "url": "https://lacounty.gov/wp-content/uploads/2022/03/Purchasing-Policy-and-Procedure-Manual.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:lacx-one-bid",
+     "topic": "special",
+     "text": "Los Angeles County can accept the only bid it gets.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "When only one bid is received on a bid solicitation, the Purchasing Agent may complete the",
+     "cite": "Purchasing Policy and Procedure Manual, § 14.5.1",
+     "url": "https://lacounty.gov/wp-content/uploads/2022/03/Purchasing-Policy-and-Procedure-Manual.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:lacx-bundled",
+     "topic": "special",
+     "text": "Services sold with equipment count as goods, with no Board contract, up to 30% of the cost.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "required when the service component is less than or equal to 30% of the total cost, including all",
+     "cite": "Purchasing Policy and Procedure Manual, § 11.3",
+     "url": "https://lacounty.gov/wp-content/uploads/2022/03/Purchasing-Policy-and-Procedure-Manual.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:lacx-building",
+     "topic": "special",
+     "text": "Los Angeles County’s purchasing agent can order a building job up to $10,000 without public bidding.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "The Purchasing Agent’s authority for public works contracting is $10,000 (materials and labor)",
+     "cite": "Purchasing Policy and Procedure Manual, § 9",
+     "url": "https://lacounty.gov/wp-content/uploads/2022/03/Purchasing-Policy-and-Procedure-Manual.pdf",
+     "read": "checked"
+    },
+    {
      "id": "policy:lac-three",
      "topic": "amount",
      "text": "Over $1,500, the department gets three quotes. One is enough from a certified local small, social or disabled veteran business up to $5,000.",
@@ -240,6 +305,19 @@
      "quote": "A Minimum of two quotes are required from a PPE.",
      "cite": null,
      "url": "https://doingbusiness.lacounty.gov/wp-content/uploads/2018/01/A-0300.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:lacx-preference",
+     "topic": "exempt",
+     "text": "Certified firms get a 15% edge on price in Los Angeles County.",
+     "from": 5000,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "certified PPE will be equal to fifteen percent (15%), of the lowest bid amount",
+     "cite": "Purchasing Policy and Procedure Manual, § 18.1",
+     "url": "https://lacounty.gov/wp-content/uploads/2022/03/Purchasing-Policy-and-Procedure-Manual.pdf",
      "read": "checked"
     },
     {
@@ -391,6 +469,9 @@
     "file": "seed/rules/found/gov_ca_los-angeles-county.json"
    },
    "notes": [
+    "A new lease of equipment needs the Chief Executive Office and the purchasing agent (§ 16.4).",
+    "New software, upgrades and software support over $5,000 need the county’s technology office first (§ 16.10).",
+    "Work the county could do itself but contracts out (Proposition A) goes to the Board at $25,000 or more (§ 10.1).",
     "County agreements come first. Buying the same thing elsewhere is allowed only at a lower price (page 2).",
     "Orders on a county agreement have limits of their own: $250,000 for copiers, and $100,000 for computers and for furniture (page 1).",
     "The county’s manual of March 2019 takes formal bids over $10,000. The 2016 policy lets a department cleared for $15,000 get three quotes up to that amount. Ask the Purchasing Division which one applies between the two."
@@ -799,6 +880,123 @@
      "read": "checked"
     },
     {
+     "id": "route:ocox-utilities",
+     "topic": "exempt",
+     "text": "Orange County pays exclusive local providers without a solicitation.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Utility services: electric, gas, water, telephone",
+     "cite": "Contract Policy Manual, § 3.9-101(2)",
+     "url": "https://cpo.oc.gov/sites/cpo/files/2026-07/2026-Contract-Policy-Manual_July.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:ocox-subscriptions",
+     "topic": "exempt",
+     "text": "Orange County can pay for subscriptions, work-related memberships and event fees without a solicitation.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Publications/Newsprint: Industry related or news periodicals, magazines, trade journals",
+     "cite": "Contract Policy Manual, § 3.9-101(2)",
+     "url": "https://cpo.oc.gov/sites/cpo/files/2026-07/2026-Contract-Policy-Manual_July.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:ocox-legal",
+     "topic": "exempt",
+     "text": "Only the Board of Supervisors picks outside lawyers for Orange County.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The Board of Supervisors chooses, on a request from County Counsel.",
+     "quote": "The Board of Supervisors has sole authority to select outside legal counsel",
+     "cite": "Contract Policy Manual, § 3.3-123",
+     "url": "https://cpo.oc.gov/sites/cpo/files/2026-07/2026-Contract-Policy-Manual_July.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:ocox-local",
+     "topic": "exempt",
+     "text": "Orange County gives certified local small firms and disabled-veteran firms a 5% edge on price.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "granted to a certified bidder pursuant to Section 1.8-102 above shall be equal to five percent (5%)",
+     "cite": "Contract Policy Manual, § 1.8-104(1)",
+     "url": "https://cpo.oc.gov/sites/cpo/files/2026-07/2026-Contract-Policy-Manual_July.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:ocox-growth",
+     "topic": "special",
+     "text": "Orange County can raise a service contract the Board didn’t award by up to 10%.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "not exceed 10% of the original annual contract amount",
+     "cite": "Contract Policy Manual, § 3.3-112(2)",
+     "url": "https://cpo.oc.gov/sites/cpo/files/2026-07/2026-Contract-Policy-Manual_July.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:ocox-growth-goods",
+     "topic": "special",
+     "text": "Orange County can raise a goods contract by up to 30%.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "A contract may not increase by more than 30 percent (30%) of the original contract amount",
+     "cite": "Contract Policy Manual, § 3.1-109(1)",
+     "url": "https://cpo.oc.gov/sites/cpo/files/2026-07/2026-Contract-Policy-Manual_July.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:ocox-used",
+     "topic": "special",
+     "text": "Orange County can buy used equipment without bids when it costs less than $100,000.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "(1) If opportunities arise to procure used equipment, such equipment may be procured without",
+     "cite": "Contract Policy Manual, § 3.2-102",
+     "url": "https://cpo.oc.gov/sites/cpo/files/2026-07/2026-Contract-Policy-Manual_July.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:ocox-design",
+     "topic": "exempt",
+     "text": "Orange County can hire a design firm once for up to $75,000 without competition.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "are considered “one-time” contracts and are not required to be",
+     "cite": "Contract Policy Manual, § 3.4-108(6)",
+     "url": "https://cpo.oc.gov/sites/cpo/files/2026-07/2026-Contract-Policy-Manual_July.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:ocox-building",
+     "topic": "special",
+     "text": "Orange County can negotiate a building project of $75,000 or less, or use a purchase order.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "On projects with a total value of $75,000 or less, or the amount provided by Public Contract Code",
+     "cite": "Contract Policy Manual, § 3.5-105(1)",
+     "url": "https://cpo.oc.gov/sites/cpo/files/2026-07/2026-Contract-Policy-Manual_July.pdf",
+     "read": "checked"
+    },
+    {
      "id": "policy:oco-two",
      "topic": "amount",
      "text": "Over $10,000 and up to $25,000, the county gets two written quotes for goods.",
@@ -961,6 +1159,10 @@
     "file": "seed/rules/found/gov_ca_orange-county.json"
    },
    "notes": [
+    "The board also approves a capital asset from a single source over $75,000, any unbudgeted capital asset over $50,000, and every unbudgeted vehicle (§ 3.2-103).",
+    "A design contract over $200,000 a year goes to the board, and so does a single-source one over $75,000 a year (§ 3.4-105).",
+    "With federal money, the supplier must have an active SAM.gov registration, and where county and grant rules differ the stricter one applies (§ 3.3-125).",
+    "A supplier can’t win on quotes again and again: the last three years of similar contracts count together (§ 3.3-109).",
     "Services have their own steps: one written quote up to $75,000 over the contract, and a written solicitation above it.",
     "The board also approves a goods contract with a single source over $250,000 a year or longer than three years."
    ],
@@ -5615,6 +5817,32 @@
      "read": "checked"
     },
     {
+     "id": "route:scagx-best",
+     "topic": "special",
+     "text": "With its own general funds, SCAG can skip competition when that serves the agency best.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The executive director makes the finding.",
+     "quote": "determination that the purchase was in the best interest of the agency",
+     "cite": "Procurement Policy and Procedures Manual, § 7.3.1(C)(1)",
+     "url": "https://sp.scag.ca.gov/sites/default/files/2024-09/contracts_manual.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:scagx-interagency",
+     "topic": "contract",
+     "text": "SCAG can have another government do the work under an interagency agreement.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "an agency, an interagency agreement is needed",
+     "cite": "Procurement Policy and Procedures Manual, § 7.5",
+     "url": "https://sp.scag.ca.gov/sites/default/files/2024-09/contracts_manual.pdf",
+     "read": "checked"
+    },
+    {
      "id": "policy:scg-three",
      "topic": "amount",
      "text": "Over $10,000 and under $50,000, the association runs an informal solicitation and tries for three quotes.",
@@ -5704,7 +5932,11 @@
     "passages": 7,
     "file": "seed/rules/found/gov_ca_southern-california-association-of-governments.json"
    },
-   "notes": [],
+   "notes": [
+    "SCAG’s information technology staff approve computer purchases.",
+    "The Regional Council also approves an amendment of $75,000 or more, or of more than 30%.",
+    "A contract on another government’s agreement is bid again after 36 months in all, unless the chief financial officer allows longer."
+   ],
    "missing": [
     "Another page to save by hand. Save by hand. Found by search, not read. The site's reader rules were not checked"
    ],

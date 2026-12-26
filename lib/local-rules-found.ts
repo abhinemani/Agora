@@ -107,7 +107,12 @@ export const FOUND_POLICIES: LocalPolicy[] = [
       { id: "cst-hub", kind: "paperwork", from: 3_000, above: true, text: "Between $3,000 and $100,000, the city contacts at least two historically underutilized businesses in Brazos County, in rotation, if there are any.", quote: "the City is required to contact at least two HUBs on a", source: COLLEGE },
     ],
     missing: [],
-    notes: ["The manual names OMNIA Partners, Texas SmartBuy, TXMAS, Texas DIR, BuyBoard, HGACBuy and Choice Partners among the city's co-op agreements."],
+    notes: [
+      "Technology purchases go through the IT department first, and vehicles through Fleet Services.",
+      "Personal services, planning and studies of $50,000 or more need a request for proposals.",
+      "A local bidder within 3% on goods, or 5% on smaller contracts, may win if the council finds it best.",
+      "A renewal can’t raise unit prices more than 10%.",
+      "The manual names OMNIA Partners, Texas SmartBuy, TXMAS, Texas DIR, BuyBoard, HGACBuy and Choice Partners among the city's co-op agreements."],
   },
   {
     agency: "City of El Paso", state: "TX", entity: "municipality", metro: "El Paso", read_on: "2026-12-26", main: EL_PASO,
@@ -248,7 +253,11 @@ export const FOUND_POLICIES: LocalPolicy[] = [
       { id: "epc-coop", kind: "coop", from: null, above: false, step: "Check that the county has joined the co-op, with the Commissioners Court's approval.", text: "Beyond the state's own programs, the county can use a co-op's contract once it has joined that co-op with the Commissioners Court's approval.", quote: "the County must register as a participant in the cooperative as approved by Commissioners Court", source: EL_PASO_COUNTY },
     ],
     missing: [],
-    notes: ["The manual says two things about buying through an agreement with another government: page 28 says it doesn't go to the Commissioners Court, whatever it costs, and page 31 says it does at any amount. Plan for the Commissioners Court's approval until the purchasing agent says which is right.", "The purchasing agent can set aside the steps for purchases under $100,000 when that serves the county."],
+    notes: [
+      "The county’s information technology department reviews every software and hardware purchase.",
+      "Lists of qualified firms are opened to new firms every four years.",
+      "A change order can’t raise a contract by more than 25%, and goes to the Commissioners Court when the total passes $100,000.",
+      "The manual says two things about buying through an agreement with another government: page 28 says it doesn't go to the Commissioners Court, whatever it costs, and page 31 says it does at any amount. Plan for the Commissioners Court's approval until the purchasing agent says which is right.", "The purchasing agent can set aside the steps for purchases under $100,000 when that serves the county."],
   },
   {
     agency: "City of Columbus", state: "OH", entity: "municipality", metro: "Columbus", read_on: "2026-12-26", main: COLUMBUS,
@@ -274,7 +283,11 @@ export const FOUND_POLICIES: LocalPolicy[] = [
       { id: "atlk-state", kind: "coop", from: null, above: false, text: "The authority can buy straight from a State of Georgia contract instead of running its own competition.", quote: "The ATL may acquire products and services directly from State contract vendors in lieu of competitively procuring such products and services itself", source: ATL },
     ],
     missing: ["A newer policy. This one took effect on February 6, 2019."],
-    notes: ["The authority says it is exempt from the State of Georgia's purchasing requirements."],
+    notes: [
+      "Federal supply schedules can be used only for technology and disaster recovery, and only as one of several quotes (§ 1.5.2(c)).",
+      "The executive director signs every contract, and any purchase over $10,000 or with federal transit money goes to the procurement and contracts manager first (§ 2.2.2).",
+      "Contracts normally run no longer than five years.",
+      "The authority says it is exempt from the State of Georgia's purchasing requirements."],
   },
   {
     agency: "Laredo Transit Management", aka: ["El Metro", "Laredo Transit Management Inc."], state: "TX", entity: "special_district", metro: "Laredo", read_on: "2026-12-26", main: LTMI,
@@ -288,6 +301,11 @@ export const FOUND_POLICIES: LocalPolicy[] = [
       { id: "ltmi-coop", kind: "coop", from: null, above: false, text: "Materials and supplies can come from an approved co-op contract, such as H-GAC, BuyBoard or TXMAS.", quote: "Materials and supplies may also be secured utilizing an approved cooperative purchasing contract (i.e. H-GAC, BuyBoard, TXMAS, etc.).", source: LTMI },
     ],
     missing: ["Whether the $50,000 bid limit rose with the state's in 2025. The policy is from 2021."],
-    notes: ["Laredo Transit Management runs El Metro for the City of Laredo. Its policy puts federal transit rules and state law ahead of the city's."],
+    notes: [
+      "A purchase over $35 needs a purchase order first.",
+      "Every purchase, whatever its price, needs a written look at whether the price is fair.",
+      "A contract for buses or bus parts can run five years at most.",
+      "With federal money, no supplier can be favored for being local.",
+      "Laredo Transit Management runs El Metro for the City of Laredo. Its policy puts federal transit rules and state law ahead of the city's."],
   },
 ];

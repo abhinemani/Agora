@@ -262,6 +262,11 @@ export const RULE_LIMIT_CASES: Case[] = [
       const LINES: [string, string, number, number, RegExp][] = [
         ["AL", "office chairs", 39_999, 40_000, /16-13B-1/],
         ["AZ", "office chairs", 100_000, 100_001, /15-213/],
+        ["AR", "office chairs", 27_299, 27_300, /6-21-304/],
+        ["FL", "office chairs", 50_000, 50_001, /6A-1\.012/],
+        ["NE", "roof replacement", 136_000, 136_001, /73-106/],
+        ["PA", "office chairs", 24_499, 24_500, /56 Pa\.B\. 7974/],
+        ["WV", "office chairs", 49_999, 50_000, /8200/],
         ["GA", "roof replacement", 250_000, 250_001, /20-2-520/],
         ["KS", "office chairs", 20_000, 20_001, /72-1151/],
         ["ME", "roof replacement", 250_000, 250_001, /1743-A/],
@@ -286,14 +291,16 @@ export const RULE_LIMIT_CASES: Case[] = [
         // The base in the law has been raised, so a price a little over it is never a firm no.
         moving: ["CA", "MI", "NJ"].map((s) => at(s, "office chairs", s === "MI" ? 25_000 : s === "NJ" ? 20_000 : 60_000).answer).join("; "),
         bus: at("TX", "school buses", 60_000).kind,
+        january: ["2026-12-31", "2027-01-01"].map((on) => ask(gov("Sample School District", "PA", "school_district"), "office chairs", 25_000, {}, on).kind).join(),
         books: `${at("MD", "textbooks", 300_000).answer}; ${at("KS", "janitorial services", 90_000).answer}`,
       };
     },
     expect: [
-      is<S>("fifteen states' school limits hold on both sides, with their own section", (v) => v.wrong === ""),
+      is<S>("twenty states' school limits hold on both sides, with their own section", (v) => v.wrong === ""),
       is<S>("a Massachusetts school district takes quotes at $80,000 where a city needs bids", (v) => v.mass === "quotes purchasing"),
       is<S>("an adjusted base gives no firm no", (v) => v.moving!.split("; ").every((a) => a.startsWith("Probably"))),
       is<S>("a Texas school bus follows its own $20,000 line", (v) => v.bus === "purchasing"),
+      is<S>("Pennsylvania's $24,500 becomes $25,200 on January 1, 2027", (v) => v.january === "purchasing,quotes"),
       is<S>("what a school law exempts by name isn't sent to bid", (v) => v.books!.split("; ").every((a) => a.startsWith("Yes"))),
     ],
   },
@@ -316,7 +323,7 @@ export const RULE_LIMIT_CASES: Case[] = [
             }
         for (const e of ["municipality", "county"] as const) leaked.push(...routesOf(code, null, e).filter((r) => r.entity === "school_district" || r.schools || r.only === UNPROVEN).map((r) => r.id));
       }
-      const unread = ["AR", "IL", "NH", "PA", "WI"];
+      const unread = ["IL", "NH", "WI"];
       return {
         lent: lent.join(),
         shown: shown.join(),

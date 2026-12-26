@@ -2607,7 +2607,7 @@ Columbus,OH,Circleville City Schools,school_district,2095,not_looked,0,OH school
 Columbus,OH,City of Bexley,municipality,12793,not_looked,0,OH municipality,Sourcewell,gov_oh_bexley
 Columbus,OH,City of Canal Winchester,municipality,10060,not_looked,0,OH municipality,Sourcewell,gov_oh_canal-winchester
 Columbus,OH,City of Circleville,municipality,14433,not_looked,0,OH municipality,Sourcewell; HGACBuy,gov_oh_circleville
-Columbus,OH,City of Columbus,municipality,933263,not_found,0,OH municipality,Sourcewell,gov_oh_columbus
+Columbus,OH,City of Columbus,municipality,933263,read,2,OH municipality,Sourcewell,gov_oh_columbus
 Columbus,OH,City of Delaware,municipality,46521,not_looked,0,OH municipality,Sourcewell,gov_oh_delaware
 Columbus,OH,City of Dublin,municipality,49456,not_looked,0,OH municipality,Sourcewell; BuyBoard National; HGACBuy,gov_oh_dublin
 Columbus,OH,City of Gahanna,municipality,35544,not_looked,0,OH municipality,Sourcewell,gov_oh_gahanna
@@ -3717,7 +3717,7 @@ El Paso,TX,City of San Elizario,municipality,10128,not_looked,0,TX municipality,
 El Paso,TX,City of Socorro,municipality,38642,not_looked,0,TX municipality,Sourcewell; BuyBoard; HGACBuy,gov_tx_socorro
 El Paso,TX,Clint ISD,school_district,10260,not_looked,0,TX school_district,Sourcewell; BuyBoard; HGACBuy; Choice Partners; 1GPA,gov_tx_clint-isd
 El Paso,TX,Dell City Independent School District,school_district,72,not_looked,0,TX school_district,Sourcewell; BuyBoard,gov_tx_dell-city-isd
-El Paso,TX,El Paso County,county,875784,not_found,0,TX county,Sourcewell; BuyBoard; HGACBuy; Choice Partners; TXShare; Tarrant County Cooperative Purchasing Program,gov_tx_el-paso-county
+El Paso,TX,El Paso County,county,875784,read,6,TX county,Sourcewell; BuyBoard; HGACBuy; Choice Partners; TXShare; Tarrant County Cooperative Purchasing Program,gov_tx_el-paso-county
 El Paso,TX,El Paso Independent School District,school_district,49139,not_looked,0,TX school_district,Sourcewell; BuyBoard; HGACBuy; Choice Partners; 1GPA; E&I Cooperative Services,gov_tx_el-paso-isd
 El Paso,TX,Fabens ISD,school_district,1908,not_looked,0,TX school_district,Sourcewell; BuyBoard; Choice Partners; 1GPA,gov_tx_fabens-isd
 El Paso,TX,Fort Hancock ISD,school_district,388,not_looked,0,TX school_district,BuyBoard; Choice Partners,gov_tx_ft-hancock-isd

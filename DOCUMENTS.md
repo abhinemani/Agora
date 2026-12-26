@@ -2,7 +2,7 @@
 
 The laws, codes, manuals, policies and contract papers Agora has collected, and the research done on them. Written by `npm run index:documents` from the README beside each set, so change those and run it again.
 
-**727 documents**, 636 of them read for a rule or a contract, and **299 research files**. **1504 more** were saved from the research's links and [nobody has read them yet](#saved-and-not-read-yet).
+**727 documents**, 636 of them read for a rule or a contract, and **300 research files**. **1559 more** were saved from the research's links and [nobody has read them yet](#saved-and-not-read-yet).
 
 What couldn't be stored, with its link and the reason, is under [Not kept here](seed/rules/source/README.md#not-kept-here).
 
@@ -82,6 +82,7 @@ What each file is, who made it and how far to trust it: [research/README.md](res
 - [download-results/2026-12-26-run-51905072805.csv](research/download-results/2026-12-26-run-51905072805.csv)
 - [download-results/2026-12-26-run-51906444239.csv](research/download-results/2026-12-26-run-51906444239.csv)
 - [download-results/2026-12-26-run-51907038621.csv](research/download-results/2026-12-26-run-51907038621.csv)
+- [download-results/2026-12-26-run-51907457676.csv](research/download-results/2026-12-26-run-51907457676.csv)
 - [download-results/2026-12-26-states-and-coops.csv](research/download-results/2026-12-26-states-and-coops.csv)
 - [found-links.csv](research/found-links.csv)
 - [handoff-2026-12-26/agencies.csv](research/handoff-2026-12-26/agencies.csv)
@@ -1700,6 +1701,12 @@ Documents and web pages the research links to, kept as they were on the day. No 
 
 ### Birmingham
 
+- [Birmingham City Schools: Alabama bid laws summary, state education department](research/documents/birmingham/birmingham-city-schools-alabama-bid-laws-summary-state-education-department.pdf) ([where it came from](https://alabamaachieves.org/lea-fiscal-accountability/alabama-bid-laws-summary))
+- [Birmingham City Schools: Board Policies](research/documents/birmingham/birmingham-city-schools-board-policies.html) ([where it came from](https://www.bhamcityschools.org/page/board-policies))
+- [Birmingham City Schools: Finance Department Documents](research/documents/birmingham/birmingham-city-schools-finance-department-documents.html) ([where it came from](https://www.bhamcityschools.org/documents/departments/finance/644041))
+- [Birmingham City Schools: ITB, RFP, RFQ and Addendums](research/documents/birmingham/birmingham-city-schools-itb-rfp-rfq-and-addendums.html) ([where it came from](https://www.bhamcityschools.org/page/itb-rfp-rfq-and-addendums))
+- [Birmingham City Schools: Procurement for federal program directors, state education department](research/documents/birmingham/birmingham-city-schools-procurement-for-federal-program-directors-state-education-department.pdf) ([where it came from](https://alabamaachieves.org/lea-fiscal-accountability/procurement-for-federal-program-directors))
+- [Birmingham City Schools: Purchasing page](research/documents/birmingham/birmingham-city-schools-purchasing-page.html) ([where it came from](https://www.bhamcityschools.org/page/purchasing))
 - [Birmingham-Jefferson County Transit Authority: MAX Purchasing Policy & Manual, Rev 17](research/documents/birmingham/birmingham-jefferson-county-transit-authority-max-purchasing-policy-and-manual-rev-17.pdf) ([where it came from](https://catchamax.org/wp-content/uploads/2025/11/Procurement-Policy-Rev-17.pdf))
 - [Birmingham-Jefferson County Transit Authority: Procurement page](research/documents/birmingham/birmingham-jefferson-county-transit-authority-procurement-page.html) ([where it came from](https://maxtransit.org/procurement/))
 - [Birmingham-Jefferson County Transit Authority: Procurement Policy 14](research/documents/birmingham/birmingham-jefferson-county-transit-authority-procurement-policy-14.pdf) ([where it came from](https://catchamax.org/wp-content/uploads/2023/10/Procurement-Policy-14_Aug-28_2023.pdf))
@@ -1908,6 +1915,7 @@ Documents and web pages the research links to, kept as they were on the day. No 
 - [City of Columbus: 3-Step Process brochure](research/documents/columbus/city-of-columbus-3-step-process-brochure.pdf) ([where it came from](https://www.columbus.gov/files/sharedassets/city/v/3/finance/3-easy-steps-brochure.pdf))
 - [City of Columbus: Purchasing Office and Agency Contacts Guide](research/documents/columbus/city-of-columbus-purchasing-office-and-agency-contacts-guide.pdf) ([where it came from](https://www.columbus.gov/files/sharedassets/city/v/5/finance/contact-list-purchasing-office-and-agency-contact-listing.pdf))
 - [City of Columbus: Purchasing Office page](research/documents/columbus/city-of-columbus-purchasing-office-page.html) ([where it came from](https://www.columbus.gov/Government/Departments/Finance-and-Management/Purchasing-Office))
+- [City of Columbus: Supplier Development Program Manual (weak: may only mention limits)](research/documents/columbus/city-of-columbus-supplier-development-program-manual-weak-may-only-mention-limits.pdf) ([where it came from](https://www.columbus.gov/files/sharedassets/city/v/1/diversity-and-inclusion/2026-odi-supplier-development-program-manual-march-2026.pdf))
 - [City of Columbus: Sustainable Purchasing](research/documents/columbus/city-of-columbus-sustainable-purchasing.html) ([where it came from](https://www.columbus.gov/Government/Departments/Finance-and-Management/Sustainable-Purchasing))
 - [City of Columbus: Vendor Resources](research/documents/columbus/city-of-columbus-vendor-resources.html) ([where it came from](https://www.columbus.gov/Business-Development/Bids-Solicitations/Vendor-Resources))
 - [Columbus Regional Airport Authority: Consultant and Contractor Code of Conduct](research/documents/columbus/columbus-regional-airport-authority-consultant-and-contractor-code-of-conduct.pdf) ([where it came from](https://flycolumbus.com/wp-content/uploads/2023/11/20200821135059-consultant-and-contractor-code-of-conduct.pdf))
@@ -2225,6 +2233,9 @@ Documents and web pages the research links to, kept as they were on the day. No 
 
 ### Fresno
 
+- [City of Clovis: Construction bid list invitation](research/documents/fresno/city-of-clovis-construction-bid-list-invitation.pdf) ([where it came from](https://www.clovisca.gov/Images/Services/Purchasing/Annual-Invitation-for-CUPCCAA-Construction-Bid-List.pdf?t=202507181312550))
+- [City of Clovis: Procurement Ethics Policy](research/documents/fresno/city-of-clovis-procurement-ethics-policy.pdf) ([where it came from](https://www.clovisca.gov/Images/Services/Purchasing/City-of-Clovis-Procurement-Ethics-Policy.pdf?t=202507181312560))
+- [City of Clovis: Purchasing page](research/documents/fresno/city-of-clovis-purchasing-page.html) ([where it came from](https://www.clovisca.gov/services/purchasing/index.php))
 - [City of Fresno: AO 3-1 Citywide Purchasing Policy](research/documents/fresno/city-of-fresno-ao-3-1-citywide-purchasing-policy.pdf) ([where it came from](https://www.fresno.gov/wp-content/uploads/2024/05/AO-3-1-Citywide-Purchasing-Policy.pdf))
 - [City of Fresno: AO 3-1 (older)](research/documents/fresno/city-of-fresno-ao-3-1-older.pdf) ([where it came from](https://www.fresno.gov/wp-content/uploads/2023/04/AO31CityWidePurchasing.pdf))
 - [City of Fresno: AO 3-3 Sole Source Purchases over the Formal Bid Limit](research/documents/fresno/city-of-fresno-ao-3-3-sole-source-purchases-over-the-formal-bid-limit.pdf) ([where it came from](https://www.fresno.gov/wp-content/uploads/2023/04/AO33SoleSourcePurchasesOvertheFormalBidLimit.pdf))
@@ -2255,12 +2266,23 @@ Documents and web pages the research links to, kept as they were on the day. No 
 - [City of Grand Rapids: CCP 600-12 Equal Business Opportunity, Construction](research/documents/grand-rapids/city-of-grand-rapids-ccp-600-12-equal-business-opportunity-construction.pdf) ([where it came from](https://www.grandrapidsmi.gov/media/kauk40b4/ccp-600-12-equal-business-opportunity-construction.pdf))
 - [City of Grand Rapids: CIA and Bid Procurement Policy, updated](research/documents/grand-rapids/city-of-grand-rapids-cia-and-bid-procurement-policy-updated.pdf) ([where it came from](https://www.grandrapidsmi.gov/media/drxbsijx/cia-and-bid-procurement-policy-updated.pdf))
 - [City of Grand Rapids: City Commission Policy 700-09, Delegation of Purchasing Authority](research/documents/grand-rapids/city-of-grand-rapids-city-commission-policy-700-09-delegation-of-purchasing-authority.pdf) ([where it came from](https://www.grandrapidsmi.gov/media/u3vn3are/ccp-700-09-delegation-of-purchasing-authority.pdf))
+- [City of Grand Rapids: Construction project opportunities and bidding](research/documents/grand-rapids/city-of-grand-rapids-construction-project-opportunities-and-bidding.html) ([where it came from](https://www.grandrapidsmi.gov/departments/engineering/partner-with-us/construction-project-opportunities-bidding/))
 - [City of Grand Rapids: Doing Business with the City](research/documents/grand-rapids/city-of-grand-rapids-doing-business-with-the-city.html) ([where it came from](https://www.grandrapidsmi.gov/grow-and-thrive/doing-business-with-the-city/))
+- [City of Grand Rapids: Purchase order terms and conditions](research/documents/grand-rapids/city-of-grand-rapids-purchase-order-terms-and-conditions.pdf) ([where it came from](https://www.grandrapidsmi.gov/media/yegf11bq/grand-rapids-po-terms-and-conditions-052521.pdf))
 - [City of Grand Rapids: Purchasing Department page](research/documents/grand-rapids/city-of-grand-rapids-purchasing-department-page.html) ([where it came from](https://www.grandrapidsmi.gov/Government/Departments/Purchasing))
+- [Grand Rapids Public Schools: Requests for proposals page](research/documents/grand-rapids/grand-rapids-public-schools-business-services-purchasing-page.html) ([where it came from](https://grps.org/departments/facilities/request-for-proposals))
+- [Grand Rapids Public Schools: Policy 3610, Purchasing Goods and Services](research/documents/grand-rapids/grand-rapids-public-schools-policy-3610-purchasing-goods-and-services.pdf) ([where it came from](https://grps-cdn.fxbrt.com/downloads/transparency/other_information/procurement_policy.pdf))
+- [Grand Rapids Public Schools: Policy 3670, Local Contracting](research/documents/grand-rapids/grand-rapids-public-schools-policy-3670-local-contracting.pdf) ([where it came from](https://grps-cdn.fxbrt.com/downloads/facilities__operations/grps_policy_3670_local_contracting.pdf))
 
 ### Greenville
 
+- [City of Greenville: Administrative Procedures Manual, Finance 4, Procurement](research/documents/greenville/city-of-greenville-administrative-procedures-manual-finance-4-procurement.pdf) ([where it came from](https://www.greenvillesc.gov/asset/84af6046-9877-4092-8cfe-96a6b508055b))
+- [City of Greenville: Bids and requests for proposals](research/documents/greenville/city-of-greenville-bids-and-requests-for-proposals.html) ([where it came from](https://www.greenvillesc.gov/bids-requests-for-proposals))
+- [City of Greenville: Purchasing page](research/documents/greenville/city-of-greenville-purchasing-page.html) ([where it came from](https://www.greenvillesc.gov/422/Purchasing?contentId=d88fbe14-91e5-4186-b681-fc86bdc8f353))
 - [Greenville County: Procurement page](research/documents/greenville/greenville-county-procurement-page.html) ([where it came from](https://greenvillecountysc.gov/Procurement/))
+- [Greenville County Schools: Current solicitations](research/documents/greenville/greenville-county-schools-current-solicitations.html) ([where it came from](https://www.greenville.k12.sc.us/Departments/main.asp?titleid=solicitations))
+- [Greenville County Schools: State draft model school district code 2020](research/documents/greenville/greenville-county-schools-state-draft-model-school-district-code-2020.pdf) ([where it came from](https://procurement.sc.gov/files/2020%20Draft%20Model%20School%20District%20Code.pdf))
+- [Greenville County Schools: State model school district procurement code 2021](research/documents/greenville/greenville-county-schools-state-model-school-district-procurement-code-2021.docx) ([where it came from](https://www.procurement.sc.gov/files/Editable%202021%20Model%20School%20District%20Procurement%20Code.docx))
 
 ### Hartford
 
@@ -2426,6 +2448,9 @@ Documents and web pages the research links to, kept as they were on the day. No 
 - [City of Kansas City, Missouri: City document 12686 (title not shown by the search)](research/documents/kansas-city/city-of-kansas-city-missouri-city-document-12686-title-not-shown-by-the-search.pdf) ([where it came from](https://kcmo.gov/home/showpublisheddocument/12686/638485081203900000))
 - [City of Kansas City, Missouri: City document 13021 (title not shown by the search)](research/documents/kansas-city/city-of-kansas-city-missouri-city-document-13021-title-not-shown-by-the-search.pdf) ([where it came from](https://kcmo.gov/home/showpublisheddocument/13021/638551751544830000))
 - [City of Kansas City, Missouri: City document 5768 (title not shown by the search)](research/documents/kansas-city/city-of-kansas-city-missouri-city-document-5768-title-not-shown-by-the-search.pdf) ([where it came from](https://kcmo.gov/home/showpublisheddocument/5768/637356732876430000))
+- [City of Kansas City, Missouri: File 230652, document copy](research/documents/kansas-city/city-of-kansas-city-missouri-file-230652-document-copy.pdf) ([where it came from](https://clerk.kcmo.gov/View.ashx?GUID=FE9E8830-EE2B-45A8-A792-7B8187B95BEC&ID=12210937&M=F))
+- [City of Kansas City, Missouri: Finance, Governance and Public Safety Committee agenda (weak: agenda, not policy)](research/documents/kansas-city/city-of-kansas-city-missouri-finance-governance-and-public-safety-committee-agenda-weak-agenda-not.pdf) ([where it came from](https://clerk.kcmo.gov/View.ashx?GUID=7995A3CA-EE40-457F-80B8-D47485990D89&ID=1204416&M=PA))
+- [City of Kansas City, Missouri: Ordinance 230652, amending Chapter 3 of the Code, Article I, City Contracting Processes](research/documents/kansas-city/city-of-kansas-city-missouri-ordinance-230652-amending-chapter-3-of-the-code-article-i-city-contrac.html) ([where it came from](https://clerk.kcmo.gov/LegislationDetail.aspx?ID=6306332&GUID=C80B9E48-F755-44EC-857C-AB7BD943B458&Options=&Search=&FullText=1))
 - [City of Kansas City, Missouri: Procurement Frequently Asked Questions](research/documents/kansas-city/city-of-kansas-city-missouri-procurement-frequently-asked-questions.html) ([where it came from](https://kcmo.gov/city-hall/departments/general-services/procurement-services/procurement-frequently-asked-questions))
 - [City of Kansas City, Missouri: Procurement Services](research/documents/kansas-city/city-of-kansas-city-missouri-procurement-services.html) ([where it came from](https://www.kcmo.gov/city-hall/departments/general-services/procurement-services))
 - [City of Kansas City, Missouri: What the city buys](research/documents/kansas-city/city-of-kansas-city-missouri-what-the-city-buys.html) ([where it came from](https://bizcare.kcmo.gov/whatthecitybuys))
@@ -2447,6 +2472,7 @@ Documents and web pages the research links to, kept as they were on the day. No 
 ### Las vegas
 
 - [City of Henderson: Purchasing (department page)](research/documents/las-vegas/city-of-henderson-purchasing-department-page.html) ([where it came from](https://www.cityofhenderson.com/government/departments/finance/purchasing))
+- [City of Las Vegas: Purchasing & Contracts](research/documents/las-vegas/city-of-las-vegas-purchasing-and-contracts.html) ([where it came from](https://www.lasvegasnevada.gov/Business/Purchasing/Purchasing-Resources))
 - [City of Las Vegas: Purchasing Resources](research/documents/las-vegas/city-of-las-vegas-purchasing-resources.html) ([where it came from](https://www.lasvegasnevada.gov/Business/Purchasing-Resources))
 - [City of Las Vegas: Purchasing](research/documents/las-vegas/city-of-las-vegas-purchasing.html) ([where it came from](https://www.lasvegasnevada.gov/Business/Purchasing))
 - [Clark County: Doing Business with Clark County (Purchasing and Contracts Division)](research/documents/las-vegas/clark-county-doing-business-with-clark-county-purchasing-and-contracts-division.pdf) ([where it came from](https://www.clarkcountynv.gov/assets/documents/business/business_opportunities/r-doing-business-with-clark-county-presentation-1-22-25-3.pdf))
@@ -2544,6 +2570,7 @@ Documents and web pages the research links to, kept as they were on the day. No 
 - [Jefferson County Public Schools: JCPS policy manual page](research/documents/louisville/jefferson-county-public-schools-jcps-policy-manual-page.html) ([where it came from](https://www.jefferson.kyschools.us/page/jcps-policy-manual))
 - [Jefferson County Public Schools: JCPS Purchasing page](research/documents/louisville/jefferson-county-public-schools-jcps-purchasing-page.html) ([where it came from](https://www.jefferson.kyschools.us/page/purchasing))
 - [Jefferson County Public Schools: Policy and Procedure Manual (linked from the purchasing page)](research/documents/louisville/jefferson-county-public-schools-policy-and-procedure-manual-linked-from-the-purchasing-page.html) ([where it came from](https://policy.ksba.org/Chapter.aspx?distid=56))
+- [Louisville Metro Government: Louisville / Jefferson County Metro Government Procurement Policy & Manual](research/documents/louisville/louisville-metro-government-louisville-jefferson-county-metro-government-procurement-policy-and-ma.pdf) ([where it came from](https://louisvilleky.gov/sites/default/files/2026-06/Procurement%20Policy%20Manual%20202606.pdf))
 - [Transit Authority of River City (TARC): April 2025 Finance Committee packet (came up in searches for the policy)](research/documents/louisville/transit-authority-of-river-city-tarc-april-2025-finance-committee-packet-came-up-in-searches-for-the-policy.pdf) ([where it came from](https://www.ridetarc.org/wp-content/uploads/2025/04/April-Finance-Committee-Meeting-Packet-4.15.2025.pdf))
 - [Transit Authority of River City (TARC): Doing Business with TARC](research/documents/louisville/transit-authority-of-river-city-tarc-doing-business-with-tarc.html) ([where it came from](https://ridetarc.org/?p=687))
 - [Transit Authority of River City (TARC): Resolution 2025-9, Amendment 3 to TARC Procurement Policy](research/documents/louisville/transit-authority-of-river-city-tarc-resolution-2025-9-amendment-3-to-tarc-procurement-policy.pdf) ([where it came from](https://www.ridetarc.org/wp-content/uploads/2025/06/Resolution-2025-9-Procurement-Policy-2025.pdf))
@@ -2870,6 +2897,11 @@ Documents and web pages the research links to, kept as they were on the day. No 
 - [EMBARK (Central Oklahoma Transportation and Parking Authority): Procurement Opportunities page](research/documents/oklahoma-city/embark-central-oklahoma-transportation-and-parking-procurement-opportunities-page.html) ([where it came from](https://www.embarkok.com/procurement-opportunities))
 - [Oklahoma County: County Purchasing page](research/documents/oklahoma-city/oklahoma-county-county-purchasing-page.html) ([where it came from](https://oklahomacounty.org/Departments/Purchasing))
 
+### Omaha
+
+- [Sarpy County: County Purchasing Act, Nebraska statute 23-3101 (state law)](research/documents/omaha/sarpy-county-county-purchasing-act-nebraska-statute-23-3101-state-law.html) ([where it came from](https://nebraskalegislature.gov/laws/statutes.php?statute=23-3101))
+- [Sarpy County: Purchasing page](research/documents/omaha/sarpy-county-purchasing-page.html) ([where it came from](https://www.sarpy.gov/270/Purchasing))
+
 ### Oregon
 
 - [Department of Administrative Services: Oregon Procurement Manual](research/documents/oregon/department-of-administrative-services-oregon-procurement-manual.html) ([where it came from](https://www.oregon.gov/das/OPM/Pages/intro.aspx))
@@ -2888,6 +2920,9 @@ Documents and web pages the research links to, kept as they were on the day. No 
 - [LYNX (Central Florida Regional Transportation Authority): Administrative Rules and Policies page](research/documents/orlando/lynx-central-florida-regional-transportation-autho-administrative-rules-and-policies-page.html) ([where it came from](https://golynx.com/corporate-info/administrative-rules-policies.stml))
 - [LYNX (Central Florida Regional Transportation Authority): Procurement page](research/documents/orlando/lynx-central-florida-regional-transportation-autho-procurement-page.html) ([where it came from](https://golynx.com/corporate-info/doing-business/procurement))
 - [LYNX (Central Florida Regional Transportation Authority): Unsolicited Proposals](research/documents/orlando/lynx-central-florida-regional-transportation-autho-unsolicited-proposals.pdf) ([where it came from](https://www.golynx.com/core/fileparse.php/143255/urlt/UnsolicitedProposals.pdf))
+- [Orange County FL: Doing Business with the Orange County Board of County Commissioners](research/documents/orlando/orange-county-fl-doing-business-with-the-orange-county-board-of-county-commissioners.pdf) ([where it came from](https://www.ocfl.net/Portals/0/Library/Vendor%20Services/docs/DoingBusinessWithOrangeCo-CERT.pdf))
+- [Orange County FL: Procurement Procedures Manual (previous revision)](research/documents/orlando/orange-county-fl-procurement-procedures-manual-previous-revision-second-host.pdf) ([where it came from](https://www.orangecountyfl.net/Portals/0/resource%20library/vendor%20services/Procurement%20Procedures%20Manual.pdf))
+- [Orange County FL: Procurement Procedures Manual](research/documents/orlando/orange-county-fl-procurement-procedures-manual.pdf) ([where it came from](https://www.orangecountyfl.net/Portals/0/resource%20library/vendor%20services/Procedures%20Manual%20-%20REV%2012.26%20FINAL.pdf))
 - [Orange County FL: SBE Policies](research/documents/orlando/orange-county-fl-sbe-policies.pdf) ([where it came from](https://www.ocfl.net/Portals/0/Library/Vendor%20Services/docs/OCBDD%20SBE%20Policies%20Approved%20March%202026.pdf))
 - [Orange County FL: Vendor Protest Procedures Ordinance](research/documents/orlando/orange-county-fl-vendor-protest-procedures-ordinance.pdf) ([where it came from](https://ocfl.net/Portals/0/resource%20library/vendor%20services/Vendor%20Protest%20Procedures%20Ordinance-CERT.pdf))
 - [Orange County FL: Vendor Services page](research/documents/orlando/orange-county-fl-vendor-services-page.html) ([where it came from](https://ocfl.net/VendorServices.aspx))
@@ -2910,8 +2945,10 @@ Documents and web pages the research links to, kept as they were on the day. No 
 ### Philadelphia
 
 - [City of Philadelphia: Best Value Guidelines](research/documents/philadelphia/city-of-philadelphia-best-value-guidelines.pdf) ([where it came from](https://www.phila.gov/media/20170628154308/Best-Value-Guidelines-FINAL.pdf))
+- [City of Philadelphia: Bid on a Public Works contract](research/documents/philadelphia/city-of-philadelphia-bid-on-a-public-works-contract.html) ([where it came from](https://www.phila.gov/services/business-self-employment/bidding-on-a-city-contract/bid-on-a-public-works-contract/))
 - [City of Philadelphia: Bid on a supplies, equipment and non-professional services contract](research/documents/philadelphia/city-of-philadelphia-bid-on-a-supplies-equipment-and-non-professional-services-contract.html) ([where it came from](https://www.phila.gov/services/business-self-employment/bid-on-a-supplies-equipment-and-non-professional-services-contract/))
 - [City of Philadelphia: Commodities FAQ](research/documents/philadelphia/city-of-philadelphia-commodities-faq.html) ([where it came from](https://www.phila.gov/contracts/data/commodities/faq/))
+- [City of Philadelphia: Introducing the Local Business Purchasing Initiative](research/documents/philadelphia/city-of-philadelphia-introducing-the-local-business-purchasing-initiative.html) ([where it came from](https://www.phila.gov/2020-06-17-introducing-the-local-business-purchasing-initiative/))
 - [City of Philadelphia: Local bidding preference regulations](research/documents/philadelphia/city-of-philadelphia-local-bidding-preference-regulations.pdf) ([where it came from](https://www.phila.gov/media/20190906153957/LBE-regulations-relating-to-local-bidding-preferences.pdf))
 - [City of Philadelphia: Rules of the Road handout](research/documents/philadelphia/city-of-philadelphia-rules-of-the-road-handout.pdf) ([where it came from](https://www.phila.gov/media/20190806095834/Rules-of-the-Road-Handout_2019.pdf))
 - [City of Philadelphia: Types of contracts](research/documents/philadelphia/city-of-philadelphia-types-of-contracts.html) ([where it came from](https://phila.gov/departments/procurement-department/contracts-information/types-of-contracts))
@@ -3016,9 +3053,12 @@ Documents and web pages the research links to, kept as they were on the day. No 
 - [Allegheny County: Purchasing and Supplies](research/documents/pittsburgh/allegheny-county-purchasing-and-supplies.html) ([where it came from](https://www.alleghenycounty.us/Projects-and-Initiatives/Doing-Business-with-Allegheny-County-Bids-and-Solicitations/Purchasing-and-Supplies))
 - [City of Pittsburgh: Beacon FAQs](research/documents/pittsburgh/city-of-pittsburgh-beacon-faqs.html) ([where it came from](https://www.pittsburghpa.gov/Business-Development/Procurement/Beacon-FAQs))
 - [City of Pittsburgh: City Buying Plan](research/documents/pittsburgh/city-of-pittsburgh-city-buying-plan.html) ([where it came from](https://www.pittsburghpa.gov/Business-Development/Procurement/City-Buying-Plan))
+- [City of Pittsburgh: City Contracting & Waiver Procedures (City Controller special report)](research/documents/pittsburgh/city-of-pittsburgh-city-contracting-and-waiver-procedures-city-controller-special-report.pdf) ([where it came from](https://www.pittsburghpa.gov/files/assets/city/v/1/controller/documents/25256_waivers__contracts_report_final_with_cover_1.pdf))
 - [City of Pittsburgh: Procurement (department page)](research/documents/pittsburgh/city-of-pittsburgh-management-and-budget-procurement.html) ([where it came from](https://www.pittsburghpa.gov/Business-Development/Procurement))
 - [City of Pittsburgh: NIGP report summary](research/documents/pittsburgh/city-of-pittsburgh-nigp-report-summary.pdf) ([where it came from](https://www.pittsburghpa.gov/files/assets/city/v/1/mayor/documents/executive-orders/nigp_report_summary.pdf))
+- [City of Pittsburgh: Performance Audit, OMB Bureau of Procurement](research/documents/pittsburgh/city-of-pittsburgh-performance-audit-omb-bureau-of-procurement.pdf) ([where it came from](https://www.pittsburghpa.gov/files/assets/city/v/1/controller/documents/performance-audits/5872_office_of_management_and_budget_-_bureau_of_procurement_may_2019.pdf))
 - [City of Pittsburgh: Procurement Resources](research/documents/pittsburgh/city-of-pittsburgh-procurement-resources.html) ([where it came from](https://www.pittsburghpa.gov/Business-Development/Procurement/Procurement-Resources))
+- [City of Pittsburgh: Procurement session info packet, Registration Instructions](research/documents/pittsburgh/city-of-pittsburgh-procurement-session-info-packet-registration-instructions.pdf) ([where it came from](https://www.pittsburghpa.gov/files/assets/city/v/1/procurement/documents/13096_session-info-packet-1.pdf))
 - [Pittsburgh Regional Transit: Business Resources](research/documents/pittsburgh/pittsburgh-regional-transit-business-resources.html) ([where it came from](https://www.rideprt.org/business-resources/))
 - [Pittsburgh Regional Transit](research/documents/pittsburgh/pittsburgh-regional-transit.html) ([where it came from](https://www.rideprt.org/link/42b0694b36d64af692c60ca012d9b726.aspx))
 
@@ -3065,6 +3105,10 @@ Documents and web pages the research links to, kept as they were on the day. No 
 
 ### Richmond
 
+- [Chesterfield County: Chesterfield County Procurement Manual, August 2026 Edition](research/documents/richmond/chesterfield-county-chesterfield-county-procurement-manual-august-2026-edition.pdf) ([where it came from](https://www.chesterfield.gov/DocumentCenter/View/4712/Chesterfield-County-Procurement-Manual-PDF))
+- [City of Richmond: City Auditor report 2013-02, Procurement Services (old)](research/documents/richmond/city-of-richmond-city-auditor-report-2013-02-procurement-services-old.pdf) ([where it came from](https://www.rva.gov/sites/default/files/Auditor/documents/2013/13-02_ProcurementServicesReport.pdf))
+- [City of Richmond: City Auditor report 2019-13, Split Purchases](research/documents/richmond/city-of-richmond-city-auditor-report-2019-13-split-purchases.pdf) ([where it came from](https://www.rva.gov/sites/default/files/2019-09/2019-13_SplitPurchasesAudit.pdf))
+- [City of Richmond: City Auditor report 2023-07, Procurement Services](research/documents/richmond/city-of-richmond-city-auditor-report-2023-07-procurement-services.pdf) ([where it came from](http://rva.gov/sites/default/files/2022-12/2023-07%20Procurement%20Services%2012.2.22.pdf))
 - [City of Richmond: Procurement Services, About Us](research/documents/richmond/city-of-richmond-procurement-services-about-us.html) ([where it came from](https://rva.gov/procurement-services/about-us))
 - [City of Richmond: Procurement Services home](research/documents/richmond/city-of-richmond-procurement-services-home.html) ([where it came from](https://rva.gov/node/448))
 - [City of Richmond: Purchase Terms and Conditions](research/documents/richmond/city-of-richmond-purchase-terms-and-conditions.pdf) ([where it came from](https://rva.gov/sites/default/files/2019-09/PurchaseTermsAndConditions.pdf))
@@ -3074,6 +3118,8 @@ Documents and web pages the research links to, kept as they were on the day. No 
 - [Henrico County: Miscellaneous purchasing documents](research/documents/richmond/henrico-county-miscellaneous-purchasing-documents.html) ([where it came from](https://henrico.gov/finance/divisions/purchasing/misc-purchasing-documents))
 - [Henrico County: Purchasing Division page](research/documents/richmond/henrico-county-purchasing-division-page.html) ([where it came from](https://henrico.gov/finance/divisions/purchasing/))
 - [Henrico County: Purchasing FAQ](research/documents/richmond/henrico-county-purchasing-faq.html) ([where it came from](https://henrico.us/finance/divisions/purchasing/frequently-asked-questions/))
+- [Richmond Public Schools: Procurement & Property Management web page](research/documents/richmond/richmond-public-schools-procurement-and-property-management-web-page.html) ([where it came from](https://www.rvaschools.net/procurement))
+- [Richmond Public Schools: Vendor Information](research/documents/richmond/richmond-public-schools-vendor-information.html) ([where it came from](https://www.rvaschools.net/vendor-information))
 
 ### Riverside san bernardino
 
@@ -3249,6 +3295,7 @@ Documents and web pages the research links to, kept as they were on the day. No 
 - [City of St. Louis: Instructions to Bidders, general](research/documents/st-louis/city-of-st-louis-instructions-to-bidders-general.html) ([where it came from](https://www.stlouis-mo.gov/government/departments/supply/instructions-bidders.cfm))
 - [City of St. Louis: Living Wage Ordinance](research/documents/st-louis/city-of-st-louis-living-wage-ordinance.html) ([where it came from](https://www.stlouis-mo.gov/government/departments/supply/documents/st-louis-living-wage-ordinance.cfm))
 - [City of St. Louis: Ordinance 69431, Local Preference](research/documents/st-louis/city-of-st-louis-ordinance-69431-local-preference.html) ([where it came from](https://www.stlouis-mo.gov/government/departments/supply/documents/ordinance-No-69431-local-preference.cfm))
+- [City of St. Louis: Procurement of Professional Services Agreements for Public Works](research/documents/st-louis/city-of-st-louis-procurement-of-professional-services-agreements-for-public-works.html) ([where it came from](https://www.stlouis-mo.gov/government/departments/public-service/documents/policies-procedures-psa-procurement.cfm))
 - [City of St. Louis: Quotes and Contracts, City Treasurer](research/documents/st-louis/city-of-st-louis-quotes-and-contracts-city-treasurer.pdf) ([where it came from](https://www.stltreasurer.org/wp-content/uploads/2020/08/QUOTES-AND-CONTRACTS.pdf))
 - [City of St. Louis: Right to Audit Clause](research/documents/st-louis/city-of-st-louis-right-to-audit-clause.html) ([where it came from](https://www.stlouis-mo.gov/government/departments/supply/documents/right-to-audit.cfm))
 - [City of St. Louis: SLATE Purchasing and Procurement Procedures (landing page)](research/documents/st-louis/city-of-st-louis-slate-purchasing-and-procurement-procedures-landing-page.html) ([where it came from](https://www.stlouis-mo.gov/government/departments/slate/documents/01-purchasing-policy-and-procurement-procedures.cfm))
@@ -3306,6 +3353,16 @@ Documents and web pages the research links to, kept as they were on the day. No 
 - [TXMAS, Texas Multiple Award Schedule (Comptroller): Tex. Gov't Code 2155.502 (public.law copy)](research/documents/texas/txmas-texas-multiple-award-schedule-comptroller-tex-gov-t-code-2155-502-public-law-copy.html) ([where it came from](https://texas.public.law/statutes/tex._gov't_code_section_2155.502))
 - [TXMAS, Texas Multiple Award Schedule (Comptroller): TXMAS Quote Order Process](research/documents/texas/txmas-texas-multiple-award-schedule-comptroller-txmas-quote-order-process.pdf) ([where it came from](https://spdedu.cpa.texas.gov/wp-content/uploads/2023/01/V_6.2022_TXMAS-Quote-Order-Process-2022.pdf))
 
+### Tucson
+
+- [City of Tucson: About Procurement](research/documents/tucson/city-of-tucson-about-procurement.html) ([where it came from](https://www.tucsonaz.gov/Departments/Business-Services-Department/Procurement/About-Procurement))
+- [City of Tucson: City Code supplement 108 proof](research/documents/tucson/city-of-tucson-city-code-supplement-108-proof.pdf) ([where it came from](https://www.tucsonaz.gov/files/sharedassets/public/v/1/government/city-clerks-office/documents/supp108_proof.pdf))
+- [City of Tucson: Procurement main page](research/documents/tucson/city-of-tucson-procurement-main-page.html) ([where it came from](https://www.tucsonaz.gov/Departments/Business-Services-Department/Procurement))
+- [Pima Association of Governments: PAG Procurement Policy, Revision 2016](research/documents/tucson/pima-association-of-governments-pag-procurement-policy-revision-2016.pdf) ([where it came from](https://pagregion.com/wp-content/docs/pag/2020/12/PAGProcurementGuidelines2016-03-31.pdf))
+- [Pima Community College: AP 4.01.03, Contracts, draft](research/documents/tucson/pima-community-college-ap-4-01-03-contracts-draft.pdf) ([where it came from](https://mail.pima.edu/about-pima/leadership-policies/policies/board-policies/docs-bp-04/ap-4-01-03-draft-9-23-25.pdf))
+- [Pima Community College: AP 4.01.03, Contracts](research/documents/tucson/pima-community-college-ap-4-01-03-contracts.pdf) ([where it came from](https://mail.pima.edu/about-pima/leadership-policies/policies/administrative-procedures/docs-ap-04/ap-4-01-03.pdf))
+- [Pima County: How to Participate in the Pima County Procurement Process](research/documents/tucson/pima-county-how-to-participate-in-the-pima-county-procurement-process.pdf) ([where it came from](https://oldcms.pima.gov/UserFiles/Servers/Server_6/File/Government/Procurement/Vendor%20Relations/rHowToDoBusinessWithPC_4.2019.pdf))
+
 ### Tulsa
 
 - [City of Broken Arrow: Logistics Division page (no limits on it)](research/documents/tulsa/city-of-broken-arrow-logistics-division-page-no-limits-on-it.html) ([where it came from](https://brokenarrowok.gov/business/purchasing-division))
@@ -3323,6 +3380,7 @@ Documents and web pages the research links to, kept as they were on the day. No 
 
 - [City of Chesapeake: A Guide to Procurement Information and Opportunities](research/documents/virginia-beach-norfolk/city-of-chesapeake-a-guide-to-procurement-information-and-opportunities.pdf) ([where it came from](https://chesapeakeva.biz/wp-content/uploads/2024/12/Guide-to-Procurement-Opportunities.pdf))
 - [City of Norfolk: Norfolk Purchasing page](research/documents/virginia-beach-norfolk/city-of-norfolk-norfolk-purchasing-page.html) ([where it came from](https://norfolk.gov/4593/Purchasing))
+- [City of Virginia Beach: How to do Business with the City of Virginia Beach (slides, not on a city site)](research/documents/virginia-beach-norfolk/city-of-virginia-beach-how-to-do-business-with-the-city-of-virginia-beach-slides-not-on-a-cit.pdf) ([where it came from](https://visualmedia.jacobs.com/VB-Virtual-Room/content/Presentations/pdf/9-Procurement.pdf))
 - [City of Virginia Beach: Supplier Services](research/documents/virginia-beach-norfolk/city-of-virginia-beach-supplier-services.html) ([where it came from](https://finance.virginiabeach.gov/purchasing/supplier-services))
 - [City of Virginia Beach: Vendor Information and Opportunities](research/documents/virginia-beach-norfolk/city-of-virginia-beach-vendor-information-and-opportunities.html) ([where it came from](https://finance.virginiabeach.gov/swam-business/vendor-information-and-opportunities))
 - [Hampton Roads Transit: Procurement Policy and Procedures Manual, PRO-001 Rev. 16](research/documents/virginia-beach-norfolk/hampton-roads-transit-procurement-policy-and-procedures-manual-pro-001-rev-16.pdf) ([where it came from](https://gohrt.com/wp-content/uploads/2021/10/PRO-001-Procurement-Policy-and-Procedures-Manual-Rev.-16.pdf))
@@ -3354,3 +3412,7 @@ Documents and web pages the research links to, kept as they were on the day. No 
 - [Prince George's County: Procurement Operating Policies and Procedures (an Authority, not the county government)](research/documents/washington-dc/prince-george-s-county-procurement-operating-policies-and-procedures-an-authority-not-the-cou.pdf) ([where it came from](https://www.princegeorgescountymd.gov/sites/default/files/media-document/Procurement%20Policy.pdf))
 - [Prince George's County: Solicitation attachments](research/documents/washington-dc/prince-george-s-county-solicitation-attachments.pdf) ([where it came from](https://www.princegeorgescountymd.gov/sites/default/files/SOLICITATION-ATTACHMENTS.pdf))
 - [Prince George's County: What is the County's small procurement threshold? (county FAQ)](research/documents/washington-dc/prince-george-s-county-what-is-the-county-s-small-procurement-threshold-county-faq.html) ([where it came from](https://www.princegeorgescountymd.gov/faq/contract-administration-procurement-central-services/what-countys-small-procurement-threshold))
+- [Washington Metropolitan Area Transit Authority (WMATA): Board, Procurement Activity Concurrence](research/documents/washington-dc/washington-metropolitan-area-transit-authority-wma-board-procurement-activity-concurrence.pdf) ([where it came from](https://www.wmata.com/content/dam/wmata-com/migrated-assets/about/board/meetings/board-pdfs/upload/3a-procurement-activity-concurrence.pdf))
+- [Washington Metropolitan Area Transit Authority (WMATA): Board, Procurement Process Update](research/documents/washington-dc/washington-metropolitan-area-transit-authority-wma-board-procurement-process-update.pdf) ([where it came from](https://www.wmata.com/content/dam/wmata-com/migrated-assets/about/board/meetings/board-pdfs/upload/20200709-exec-4a-procurement-process-update.pdf))
+- [Washington Metropolitan Area Transit Authority (WMATA): Federal Terms and Conditions](research/documents/washington-dc/washington-metropolitan-area-transit-authority-wma-federal-terms-and-conditions.pdf) ([where it came from](https://www.wmata.com/content/dam/wmata-com/business/Procurement/Federal-Terms-and-Conditions_051926.pdf))
+- [Washington Metropolitan Area Transit Authority (WMATA): Procurement and Materials Best Practices Manual](research/documents/washington-dc/washington-metropolitan-area-transit-authority-wma-procurement-and-materials-best-practices-manual.pdf) ([where it came from](https://www.wmata.com/content/dam/wmata-com/migrated-assets/business/procurement/upload/best-practices-manual.pdf))

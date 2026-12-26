@@ -1317,6 +1317,56 @@
   },
   "mts-small-2": {
    "quotes": 3
+  },
+  "oco-services": {
+   "quotes": 1,
+   "buys": "services"
+  },
+  "jhs-small-once": {
+   "quotes": 0
+  },
+  "ocf-small-business": {
+   "quotes": 0
+  },
+  "fno-services": {
+   "quotes": 3,
+   "buys": "services"
+  },
+  "kss-quotes": {
+   "quotes": 3
+  },
+  "ohs-quotes": {
+   "quotes": 2
+  },
+  "kys-services": {
+   "quotes": 3
+  },
+  "sac-svc-quotes": {
+   "quotes": 3
+  },
+  "sac-pub-quotes": {
+   "quotes": 3
+  },
+  "sac-pro-quotes": {
+   "quotes": 3
+  },
+  "cin-mac-mid": {
+   "quotes": 3
+  },
+  "sac-svc-small": {
+   "quotes": 0
+  },
+  "sac-pub-small": {
+   "quotes": 0
+  },
+  "sac-pro-small": {
+   "quotes": 0
+  },
+  "cas-cmas": {
+   "quotes": 3
+  },
+  "cas-cmas-small": {
+   "quotes": 0
   }
  },
  "only": {

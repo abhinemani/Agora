@@ -284,6 +284,225 @@
      "not": []
     }
    }
+  },
+  {
+   "id": "gov_mi_macatawa-area-express-transportation-authority",
+   "name": "Macatawa Area Express Transportation Authority",
+   "also_called": [
+    "Macatawa Area Express"
+   ],
+   "jurisdiction": {
+    "state": "MI",
+    "kind": "special_district",
+    "county": "Ottawa",
+    "metro": "Grand Rapids",
+    "people": null
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-26",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Under $10,000",
+     "from": 0,
+     "needs": "No quotes needed",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "From $10,000, up to $50,000",
+     "from": 10000,
+     "needs": "Three quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $50,000, under $250,000",
+     "from": 50000,
+     "needs": "Three quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": "MAX Board"
+    },
+    {
+     "amount": "$250,000 or more",
+     "from": 250000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": "MAX Board"
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:max-small",
+     "topic": "amount",
+     "text": "Under $10,000, the authority needs no quotes if the price is fair and reasonable. From $1,000, the director or deputy approves first.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "may be made without obtaining competitive quotations",
+     "cite": null,
+     "url": "https://catchamax.org/wp-content/uploads/2025/11/Procurement-Policy-Rev-17.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:max-coop",
+     "topic": "contract",
+     "text": "The authority can use another agency's contract, and treats it the same as its own bid. It uses state MiDEAL contracts only for vehicles in passenger service.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "MiDeal contracts may be considered for revenue vehicles only.",
+     "cite": null,
+     "url": "https://catchamax.org/wp-content/uploads/2025/11/Procurement-Policy-Rev-17.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:mae-state",
+     "topic": "contract",
+     "text": "The authority can use MiDEAL contracts for buses and other vehicles in passenger service only.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "MiDeal contracts may be considered for revenue vehicles only.",
+     "cite": "Manual, geographic preference",
+     "url": "https://catchamax.org/wp-content/uploads/2025/11/Procurement-Policy-Rev-17.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:mae-piggyback",
+     "topic": "contract",
+     "text": "The authority can use another government's contract, and handles it like its own bid.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The board approves at $250,000 or more.",
+     "quote": "Your Agency may be able to take advantage of existing contracts awarded by other governmental entities for goods/services which you currently need.",
+     "cite": "Manual, Method 4",
+     "url": "https://catchamax.org/wp-content/uploads/2025/11/Procurement-Policy-Rev-17.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:mae-emergency",
+     "topic": "special",
+     "text": "The executive director can authorize an emergency purchase without a purchase order.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "an emergency purchase may be authorized by the Executive Director or designee without obtaining a Purchase Order.",
+     "cite": "Manual, Emergency Purchases",
+     "url": "https://catchamax.org/wp-content/uploads/2025/11/Procurement-Policy-Rev-17.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:max-quotes",
+     "topic": "amount",
+     "text": "From $10,000 to $250,000, the authority asks three or more suppliers for quotes, without advertising.",
+     "from": 10000,
+     "above": false,
+     "quotes": 3,
+     "approver": null,
+     "quote": "Small purchases are not advertised and are a direct solicitation through a Request for Quote (RFQ) to three or more qualified vendors.",
+     "cite": null,
+     "url": "https://catchamax.org/wp-content/uploads/2025/11/Procurement-Policy-Rev-17.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:max-board",
+     "topic": "approve",
+     "text": "The board approves purchases over $50,000 before any quote is accepted.",
+     "from": 50000,
+     "above": true,
+     "quotes": null,
+     "approver": "MAX Board",
+     "quote": "Purchases with an estimated cost over $50,000 will require board approval prior to accepting any quotes received",
+     "cite": null,
+     "url": "https://catchamax.org/wp-content/uploads/2025/11/Procurement-Policy-Rev-17.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:max-formal",
+     "topic": "amount",
+     "text": "At $250,000 or more, the authority takes bids or proposals.",
+     "from": 250000,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "For purchases of $250,000 or more, the MAX Executive Director and MAX Executive Committee must approve the purchase prior to developing a Request for Proposal (RFP) or Invitation for Bid (IFB).",
+     "cite": null,
+     "url": "https://catchamax.org/wp-content/uploads/2025/11/Procurement-Policy-Rev-17.pdf",
+     "read": "checked"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 222647",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "MITN Purchasing Cooperative",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the member list MITN Purchasing Cooperative publishes",
+       "url": "https://www.fhgov.com/media/uimjdnvf/mitn-purchasing-cooperative-members-2025-updated.pdf",
+       "as_of": "2026-12-07"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "MAX Purchasing Policy & Manual, Rev 17",
+     "url": "https://catchamax.org/wp-content/uploads/2025/11/Procurement-Policy-Rev-17.pdf",
+     "dated": "November 24, 2025",
+     "saved_as": "research/documents/birmingham/birmingham-jefferson-county-transit-authority-max-purchasing-policy-and-manual-rev-17.pdf",
+     "read": "checked"
+    }
+   ],
+   "waiting": null,
+   "notes": [
+    "Holland, Michigan, is the authority's home. Earlier research filed this manual under Birmingham, Alabama, whose transit agency also calls itself MAX."
+   ],
+   "missing": [],
+   "law": {
+    "as": "MI special_district",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
   }
  ]
 }

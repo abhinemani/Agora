@@ -214,7 +214,7 @@ export function fitRoutes(all: BuyRoute[], item: string, total: number | null, a
     else if (bar) put("closed", bar.why);
     else if (only === "goods" && kind !== "goods" && !named) put(factsOf(r).buys ? "closed" : "if", factsOf(r).buys ? "Goods, not services" : `Written for goods, so check that it covers ${kind === "service" ? "a service" : "building work"}`);
     else if (factsOf(r).buys === "works" && kind === "service") put("closed", "Building work and goods, not services");
-    else if (only === "services" && kind === "goods") put("closed", "Services, not goods");
+    else if (only === "services" && kind === "goods" && !named) put("closed", "Services, not goods");
     else if (passed && r.path === "small" && !r.things.length) put("closed", "This has its own, lower limit");
     else if (building && r.path === "small" && !r.things.length && !COVERS_WORK.test(r.covers)) put("closed", "Construction has its own rules");
     else if (doubt) put("if", doubt);

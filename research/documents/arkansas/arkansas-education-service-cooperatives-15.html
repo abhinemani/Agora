@@ -1,0 +1,791 @@
+
+
+<!DOCTYPE html>
+
+<html lang="en">
+<head><meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta http-equiv="X-UA-Compatible" content="IE=Edge" /><title>
+	County List - COOP : Districts : ADE Data Center
+</title><link href="/statewide/Content/css?v=yshYwcRNWNkPQNNIsqizcbEdMKg6txzoaFNCDKPt6Og1" rel="stylesheet"/>
+<link href="../../favicon.ico" rel="shortcut icon" type="image/x-icon" /><link href="https://fonts.googleapis.com/css?family=Muli" rel="stylesheet" /><link href="https://adedata.arkansas.gov/Content/adc-main-navbar.css" rel="stylesheet" />
+    
+    
+</head>
+<body>
+    
+<div class="aspNetHidden">
+
+
+
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+<div class="aspNetHidden">
+
+	
+	
+</div>
+        
+
+        <div id="MainNavbar">
+            <nav class="navbar navbar-expand-xl navbar-light bg-light">
+                <div class="container-fluid">
+                    <a class="navbar-brand" href="https://adedata.arkansas.gov/">
+                        <img src="https://adedata.arkansas.gov/Content/img/adc-logo-color.jpg" />
+                    </a>
+                    <button class="navbar-toggler collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#MainNavbarLinks" aria-controls="MainNavbarLinks" aria-expanded="false" aria-label="Toggle navigation">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+                    
+<div id="MainNavbarLinks" class="collapse navbar-collapse">
+    <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link icon-navbar icon-hdr-home" href="https://adedata.arkansas.gov/">Home</a></li>
+                    <li class="nav-item"><a class="nav-link icon-navbar icon-hdr-calendar" href="https://adedata.arkansas.gov/calendar">Calendar</a></li>
+                    <li class="nav-item"><a class="nav-link icon-navbar icon-hdr-newsroom" href="https://adedata.arkansas.gov/newsroom">Newsroom</a></li>
+                    <li class="nav-item"><a class="nav-link icon-navbar icon-hdr-profile" href="https://adedata.arkansas.gov/ark12">Arkansas K-12 Profile</a></li>
+                    <li class="nav-item"><a class="nav-link icon-navbar icon-hdr-aboutus" href="https://adedata.arkansas.gov/findus">Find Us</a></li>
+                    <li class="nav-item"><a id="NavBarSearch" class="nav-link icon-navbar icon-hdr-search" href="https://adedata.arkansas.gov/home/searchMainPage">App Search</a></li>
+                    <li class="nav-item"><a class="nav-link icon-navbar icon-hdr-stats" href="https://adedata.arkansas.gov/appstats">App Stats</a></li>
+                    <li class="nav-item"><a class="nav-link icon-navbar icon-hdr-app-dashboard" href="https://apps.ade.arkansas.gov/">App Dashboard</a></li>
+                <li class="nav-item dropdown">
+                    <a id="NavBarDirectory" href="#" class="nav-link dropdown-toggle icon-navbar icon-hdr-directory" data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false">Directory <span class="caret"></span></a>
+                    <div class="dropdown-menu" aria-labelledby="NavBarDirectory">
+                            <a class="dropdown-item" id="NavBarDirectory" href="https://adedata.arkansas.gov/aed">ADE Employees Directory</a>
+                            <a class="dropdown-item" id="NavBarDirectory" href="https://adedata.arkansas.gov/spd">School Personnel Directory</a>
+                            <a class="dropdown-item" id="NavBarDirectory" href="https://adedata.arkansas.gov/lea">School Locator</a>
+                            <a class="dropdown-item" id="NavBarDirectory" href="https://adedata.arkansas.gov/nid">NCES ID Directory</a>
+                            <a class="dropdown-item" id="NavBarDirectory" href="https://scr.ade.arkansas.gov/">Statewide Community Resources Portal</a>
+                    </div>
+                </li>
+    </ul>
+</div>
+
+                </div>
+            </nav>
+        </div>
+        <div id="STWSecondNavBar">
+            <nav class="navbar navbar-expand-xl navbar-dark bg-dark">
+                <div class="container-fluid">
+                    <a class="navbar-brand" href="/">Statewide Information System Reports</a>
+                    <button class="navbar-toggler collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#STWNavbarLinks" aria-controls="STWNavbarLinks" aria-expanded="false" aria-label="Toggle navigation">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+                    <div class="collapse navbar-collapse" id="STWNavbarLinks">
+                        <ul class="navbar-nav">
+                            <li class="nav-item">
+                                <a href="/" class="nav-link">Home</a>
+                            </li>
+                            <li class="nav-item dropdown">
+                                <a class="nav-link dropdown-toggle" id="subNavACTReports" role="button" data-bs-toggle="dropdown" aria-expanded="false" href="#">ACT Report</a>
+                                <ul class="dropdown-menu" aria-labelledby="subNavACTReports">
+                                    <li><a href="../ACT/State.aspx" class="dropdown-item">State</a></li>
+                                    <li><a href="../ACT/District.aspx" class="dropdown-item">District</a></li>
+                                    <li><a href="../ACT/College.aspx" class="dropdown-item">College</a></li>
+                                    <li><a href="../ACT/HighSchool.aspx" class="dropdown-item">High School</a></li>
+                                </ul>
+                            </li>
+                            <li class="nav-item dropdown">
+                                <a class="nav-link dropdown-toggle" id="subNavARCReports" role="button" data-bs-toggle="dropdown" aria-expanded="false" href="#">ARC Reports</a>
+                                <ul class="dropdown-menu" aria-labelledby="subNavARCReports">
+                                    <li><a href="../ARC/DistrictReports.aspx" class="dropdown-item">District/School Reports</a></li>
+                                    <li><a href="../ARC/State.aspx" class="dropdown-item">State Reports</a></li>
+                                    <li><a href="../ARC/AmoReports.aspx" class="dropdown-item">AMO Reports</a></li>
+                                    <li><a href="../ARC/PreReports.aspx" class="dropdown-item">ESSA School Index</a></li>
+                                    <li><a href="../ARC/grade.aspx" class="dropdown-item">Letter Grade Reports</a></li>
+                                    <li><a href="../ARC/priorfocus.aspx" class="dropdown-item">Priority/Focus School Reports</a></li>
+                                    <li><a href="../ARC/academic.aspx" class="dropdown-item">Academic Distress Reports</a></li>
+                                </ul>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </nav>
+        </div>
+
+        <div class="content-wrapper">
+            <div id="SideNavSection">
+                <ul class="side-nav-list">
+                    <li class="side-nav-list-item">
+                        <a href="../../Default.aspx" class="nav-list-item-link">
+                            <span class="list-item-link-icon"><i class="fas fa-home"></i></span>
+                            <span class="list-item-link-name">Home</span>
+                        </a>
+                    </li>
+                    <li class="side-nav-list-item">
+                        <a href="https://adedata.arkansas.gov/drra/" class="nav-list-item-link">
+                            <span class="list-item-link-icon"><i class="fas fa-file-signature"></i></span>
+                            <span class="list-item-link-name">Data Request</span>
+                        </a>
+                    </li>
+                </ul>
+                <section class="side-nav-filter">
+                    <h4>Report Categories</h4>
+                    <div id="SearchReport">
+                        <p id="SearchInput">
+                            
+                        </p>
+                        <select class="form-select" id="ddl_reportType">
+                            <option value="all">All</option>
+                            <option value="state">State</option>
+                            <option value="county">Counties</option>
+                            <option value="district">Districts</option>
+                            <option value="school">Schools</option>
+                            <option value="cycle_summaries">Cycle</option>
+                            <option value="misc_reports">Misc</option>
+                        </select>
+                    </div>
+                </section>
+                <ul class="side-nav-list">
+                    <li class="side-nav-list-item">
+                        <a id="list-state" class="nav-list-item-link" data-report-category="state">
+                            <span class="list-item-link-icon"><i class="fas fa-landmark"></i></span>
+                            <span class="list-item-link-name">State</span>
+                        </a>
+                        <div id="list-items-state" class="NoDisplay">
+                            <ul class="stateLinks subnav-list" id="stateLinks">
+                                <li class="subnav-list-item"><a href="../State/ADAADMADTMagnet.aspx" id="StateADAADMADTMagnet">ADA-ADM-ADT &amp; Avg ADA-ADM-ADT - Magnet</a></li>
+                                <li class="subnav-list-item"><a href="../State/ADAADMADTMToMReceived.aspx" id="StateADAADMADTMToMReceived">ADA-ADM-ADT &amp; Avg ADA-ADM-ADT - M to M (Received)</a></li>
+                                <li class="subnav-list-item"><a href="../State/ADAADMADTall.aspx" id="StateADAADMADTall">ADA-ADM-ADT &amp; Avg ADA-ADM-ADT - Regular and Magnet</a></li>
+                                <li class="subnav-list-item"><a href="../State/ADAADMADTRegular.aspx" id="StateADAADMADTRegular">ADA-ADM-ADT &amp; Avg ADA-ADM-ADT - Regular w/o Magnet</a></li>
+
+                                <li class="subnav-list-item"><a href="../State/ADAMagnet.aspx" id="StateADAMagnet">ADA &amp; Avg ADA - Magnet</a></li>
+                                <li class="subnav-list-item"><a href="../State/ADAMToMReceived.aspx" id="StateADAMToMReceived">ADA &amp; Avg ADA - M to M (Received)</a></li>
+                                <li class="subnav-list-item"><a href="../State/ADAall.aspx" id="StateADAall">ADA &amp; Avg ADA - Regular and Magnet</a></li>
+                                <li class="subnav-list-item"><a href="../State/ADARegular.aspx" id="StateADARegular">ADA &amp; Avg ADA - Regular w/o Magnet</a></li>
+
+                                <li class="subnav-list-item"><a href="../State/ADMMagnet.aspx" id="StateADMMagnet">ADM &amp; Avg ADM - Magnet</a></li>
+                                <li class="subnav-list-item"><a href="../State/ADMMToMReceived.aspx" id="StateADMMToMReceived">ADM &amp; Avg ADM - M to M (Received)</a></li>
+                                <li class="subnav-list-item"><a href="../State/ADMall.aspx" id="StateADMall">ADM &amp; Avg ADM - Regular and Magnet</a></li>
+                                <li class="subnav-list-item"><a href="../State/ADMRegular.aspx" id="StateADMRegular">ADM &amp; Avg ADM - Regular w/o Magnet</a></li>
+
+                                <li class="subnav-list-item"><a href="../State/ADTMagnet.aspx" id="StateADTMagnet">ADT &amp; Avg ADT - Magnet</a></li>
+                                <li class="subnav-list-item"><a href="../State/ADTMToMReceived.aspx" id="StateADTMToMReceived">ADT &amp; Avg ADT - M to M (Received)</a></li>
+                                <li class="subnav-list-item"><a href="../State/ADTall.aspx" id="StateADTall">ADT &amp; Avg ADT - Regular and Magnet</a></li>
+                                <li class="subnav-list-item"><a href="../State/ADTRegular.aspx" id="StateADTRegular">ADT &amp; Avg ADT - Regular w/o Magnet</a></li>
+
+                                <li class="subnav-list-item"><a href="../State/BusCapacity.aspx" id="StateBusCapacity">Bus Capacity</a></li>
+                                <li class="subnav-list-item"><a href="../State/BusFiscal.aspx" id="StateBusFiscal">Bus Fiscal</a></li>
+                                <li class="subnav-list-item"><a href="../State/BusModel.aspx" id="StateBusModel">Bus Model</a></li>
+                                <li class="subnav-list-item"><a href="../State/BusSupplementalTransportation.aspx" id="StateBusSupplementalTransportation">Bus Supplemental Transportation</a></li>
+                                <li class="subnav-list-item"><a href="../State/CertifiedStaff.aspx" id="StateCertifiedStaff">Certified Staff</a></li>
+                                <li class="subnav-list-item"><a href="../State/CertifiedStaffByRace.aspx" id="StateCertifiedStaffByRace">Certified Staff by Race</a></li>
+                                <li class="subnav-list-item"><a href="../State/CertifiedTeacher.aspx" id="StateCertifiedTeacher">Certified Teacher Only</a></li>
+                                <li class="subnav-list-item"><a href="../State/CertifiedTeacherByRace.aspx" id="StateCertifiedTeacherByRace">Certified Teacher by Race</a></li>
+                                <li class="subnav-list-item"><a href="../State/ClassifiedStaff.aspx" id="StateClassifiedStaff">Classified Staff</a></li>
+                                <li class="subnav-list-item"><a href="../State/ClassifiedStaffByRace.aspx" id="StateClassifiedStaffByRace">Classified Staff by Race</a></li>
+
+                                <li class="subnav-list-item"><a href="../State/CoopDistrictSchoolList.aspx" id="StateCoopDistrictSchoolList">Coop District School List</a></li>
+                                <li class="subnav-list-item"><a href="../State/CoopList.aspx" id="StateCoopList">Coop List</a></li>
+
+                                <li class="subnav-list-item"><a href="../State/DisciplinaryActions.aspx" id="StateDisciplinaryActions">Disciplinary Actions</a></li>
+                                <li class="subnav-list-item"><a href="../State/DisciplinaryInfractions.aspx" id="StateDisciplinaryInfractions">Disciplinary Infractions</a></li>
+
+                                <li class="subnav-list-item"><a href="../State/DistrictList.aspx" id="StateDistrictList">District List</a></li>
+                                <li class="subnav-list-item"><a href="../State/DropsWithdrawalsByReason.aspx" id="StateDropsWithdrawalsByReason">Dropouts &amp; Withdrawals by Reason</a></li>
+                                <li class="subnav-list-item"><a href="../State/EnrollmentByGrade.aspx" id="StateEnrollmentByGrade">Enrollment by Grade</a></li>
+                                <li class="subnav-list-item"><a href="../State/EnrollmentByGradeSpan.aspx" id="StateEnrollmentByGradeSpan">Enrollment by Grade Span</a></li>
+                                <li class="subnav-list-item"><a href="../State/EnrollmentByRace.aspx" id="StateEnrollmentByRace">Enrollment by Race</a></li>
+                                <li class="subnav-list-item"><a href="../State/EnrollmentByRaceGender.aspx" id="StateEnrollmentByRaceGender">Enrollment by Race &amp; Gender</a></li>
+                                <li class="subnav-list-item"><a href="../State/EnrollmentByRaceGradeLevel.aspx" id="StateEnrollmentByRaceGradeLevel">Enrollment by Race &amp; Grade Level</a></li>
+                                <li class="subnav-list-item"><a href="../State/EnrollmentCount.aspx" id="StateenrollmentCount">Enrollment Count</a></li>
+
+                                
+                                <li class="subnav-list-item"><a href="../State/StudentCountAP.aspx" id="StateStudentCountAP">Enrollment - AP</a></li>
+
+                                <li class="subnav-list-item"><a href="../State/StudentCountCareerTech.aspx" id="StateStudentCountCareerTech">Enrollment - Career &amp; Technical</a></li>
+                                <li class="subnav-list-item"><a href="../State/StudentCountComputerApp.aspx" id="StateStudentCountComputerApp">Enrollment - Computer Applications</a></li>
+                                <li class="subnav-list-item"><a href="../State/StudentCountComputerScience.aspx" id="StateStudentCountComputerScience">Enrollment - Computer Science</a></li>
+                                <li class="subnav-list-item"><a href="../State/StudentCountConcurrentCredit.aspx" id="StateStudentCountConcurrentCredit">Enrollment - Concurrent Credit</a></li>
+                                <li class="subnav-list-item"><a href="../State/StudentCountEnglish.aspx" id="StateStudentCountEnglish">Enrollment - English</a></li>
+                                <li class="subnav-list-item"><a href="../State/StudentCountFineArts.aspx" id="StateStudentCountFineArts">Enrollment - Fine Arts</a></li>
+                                <li class="subnav-list-item"><a href="../State/StudentCountForeignLanguage.aspx" id="StateStudentCountForeignLanguage">Enrollment - Foreign Language</a></li>
+                                <li class="subnav-list-item"><a href="../State/StudentCountHealthAndPE.aspx" id="StateStudentCountHealthAndPE">Enrollment - Health &amp; P.E.</a></li>
+                                <li class="subnav-list-item"><a href="../State/StudentCountIB.aspx" id="StateStudentCountIB">Enrollment - IB</a></li>
+                                <li class="subnav-list-item"><a href="../State/StudentCountMath.aspx" id="StateStudentCountMath">Enrollment - Mathematics</a></li>
+                                <li class="subnav-list-item"><a href="../State/StudentCountMiscCredit.aspx" id="StateStudentCountMiscCredit">Enrollment - Miscellaneous Credit</a></li>
+                                <li class="subnav-list-item"><a href="../State/StudentCountNonCredit.aspx" id="StateStudentCountNonCredit">Enrollment - Non-Credit Activities</a></li>
+                                <li class="subnav-list-item"><a href="../State/StudentCountScience.aspx" id="StateStudentCountScience">Enrollment - Science</a></li>
+                                <li class="subnav-list-item"><a href="../State/StudentCountSocialStudies.aspx" id="StateStudentCountSocialStudies">Enrollment - Social Studies</a></li>
+                                <li class="subnav-list-item"><a href="../State/StudentCountSpecialistPrograms.aspx" id="StateStudentCountSpecialistPrograms">Enrollment - Specialist Programs</a></li>
+
+                                <li class="subnav-list-item"><a href="../State/FreeReducedPaidLunch.aspx" id="StateFreeReducedPaidLunch">Free/Reduced/Paid Lunch Counts</a></li>
+
+                                <li class="subnav-list-item"><a href="../State/GiftTalented.aspx" id="StateGiftTalented">Gifted &amp; Talented</a></li>
+
+                                <li class="subnav-list-item"><a href="../State/GoodCause.aspx" id="StateGoodCause">Good Cause</a></li>
+
+                                <li class="subnav-list-item"><a href="../State/Graduates.aspx" id="StateGraduates">Graduates</a></li>
+                                <li class="subnav-list-item"><a href="../State/Homeless.aspx" id="StateHomeless">Homeless</a></li>
+                                <li class="subnav-list-item"><a href="../State/HomelessByType.aspx" id="StateHomelessByType">Homeless By Type</a></li>
+                                <li class="subnav-list-item"><a href="../State/MasterListCoopCountyDistrictSchool.aspx" id="StateMasterListCoopCountyDistrictSchool">Master List - Coop, County, District, School</a></li>
+
+                                <li class="subnav-list-item"><a href="../State/Retention.aspx" id="StateRetention">Retention</a></li>
+
+                                <li class="subnav-list-item"><a href="../State/SchoolChoice.aspx" id="StateSchoolChoice">School Choice</a></li>
+                                <li class="subnav-list-item"><a href="../State/SchoolChoiceByRace.aspx" id="StateSchoolChoiceByRace">School Choice by Race</a></li>
+                                <li class="subnav-list-item"><a href="../State/SchoolChoiceByRaceGender.aspx" id="StateSchoolChoiceByRaceGender">School Choice by Race &amp; Gender</a></li>
+                                <li class="subnav-list-item"><a href="../State/SchoolChoiceByType.aspx" id="StateSchoolChoiceByType">School Choice by Type</a></li>
+                                <li class="subnav-list-item"><a href="../State/SchoolList.aspx" id="StateSchoolList">School List</a></li>
+                                <li class="subnav-list-item"><a href="../State/StateProfile.aspx" id="StateStateProfile">State Profile</a></li>
+                                <li class="subnav-list-item"><a href="../State/SchoolChoiceEligibility.aspx" id="StateSchoolChoiceEligibility">School Choice Eligibility</a></li>
+                            </ul>
+                        </div>
+                    </li>
+                    <li class="side-nav-list-item">
+                        <a id="list-county" class="nav-list-item-link" data-report-category="county">
+                            <span class="list-item-link-icon"><i class="fas fa-map-marked-alt"></i></span>
+                            <span class="list-item-link-name">Counties</span>
+                        </a>
+                        <div id="list-items-county" class="NoDisplay">
+                            <ul class="countyLinks subnav-list" id="countyLinks">
+                                <li class="subnav-list-item"><a href="../Counties/ADAADMADTMagnet.aspx" id="CountiesADAADMADTMagnet">ADA-ADM-ADT &amp; Avg ADA-ADM-ADT - Magnet</a></li>
+                                <li class="subnav-list-item"><a href="../Counties/ADAADMADTMToMReceived.aspx" id="CountiesADAADMADTMToMReceived">ADA-ADM-ADT &amp; Avg ADA-ADM-ADT - M to M (Received)</a></li>
+                                <li class="subnav-list-item"><a href="../Counties/ADAADMADTall.aspx" id="CountiesADAADMADTall">ADA-ADM-ADT &amp; Avg ADA-ADM-ADT - Regular and Magnet</a></li>
+                                <li class="subnav-list-item"><a href="../Counties/ADAADMADTRegular.aspx" id="CountiesADAADMADTRegular">ADA-ADM-ADT &amp; Avg ADA-ADM-ADT - Regular w/o Magnet</a></li>
+
+                                <li class="subnav-list-item"><a href="../Counties/ADAMagnet.aspx" id="CountiesADAMagnet">ADA &amp; ADA Magnet</a></li>
+                                <li class="subnav-list-item"><a href="../Counties/ADAMToMReceived.aspx" id="CountiesADAMToMReceived">ADA &amp; ADA M to M (Received)</a></li>
+                                <li class="subnav-list-item"><a href="../Counties/ADAall.aspx" id="CountiesADAall">ADA &amp; Avg ADA - Regular and Magnet</a></li>
+                                <li class="subnav-list-item"><a href="../Counties/ADARegular.aspx" id="CountiesADARegular">ADA &amp; ADA Regular w/o Magnet</a></li>
+
+                                <li class="subnav-list-item"><a href="../Counties/ADMMagnet.aspx" id="CountiesADMMagnet">ADM &amp; ADM Magnet</a></li>
+                                <li class="subnav-list-item"><a href="../Counties/ADMMToMReceived.aspx" id="CountiesADMMToMReceived">ADM &amp; ADM M to M (Received)</a></li>
+                                <li class="subnav-list-item"><a href="../Counties/ADMall.aspx" id="CountiesADMall">ADM &amp; Avg ADM - Regular and Magnet</a></li>
+                                <li class="subnav-list-item"><a href="../Counties/ADMRegular.aspx" id="CountiesADMRegular">ADM &amp; ADM Regular w/o Magnet</a></li>
+
+                                <li class="subnav-list-item"><a href="../Counties/ADTMagnet.aspx" id="CountiesADTMagnet">ADT &amp; ADT Magnet</a></li>
+                                <li class="subnav-list-item"><a href="../Counties/ADTMToMReceived.aspx" id="CountiesADTMToMReceived">ADT &amp; ADT M to M (Received)</a></li>
+                                <li class="subnav-list-item"><a href="../Counties/ADTall.aspx" id="CountiesADTall">ADT &amp; Avg ADT - Regular and Magnet</a></li>
+                                <li class="subnav-list-item"><a href="../Counties/ADTRegular.aspx" id="CountiesADTRegular">ADT &amp; ADT Regular w/o Magnet</a></li>
+
+                                <li class="subnav-list-item"><a href="../Counties/BusCapacity.aspx" id="CountiesBusCapacity">Bus Capacity</a></li>
+                                <li class="subnav-list-item"><a href="../Counties/BusFiscal.aspx" id="CountiesBusFiscal">Bus Fiscal</a></li>
+                                <li class="subnav-list-item"><a href="../Counties/BusModel.aspx" id="CountiesBusModel">Bus Model</a></li>
+                                <li class="subnav-list-item"><a href="../Counties/BusSupplementalTransportation.aspx" id="CountiesBusSupplementalTransportation">Bus Supplemental Transportation</a></li>
+                                <li class="subnav-list-item"><a href="../Counties/CertifiedStaff.aspx" id="CountiesCertifiedStaff">Certified Staff</a></li>
+                                <li class="subnav-list-item"><a href="../Counties/CertifiedStaffByRace.aspx" id="CountiesCertifiedStaffByRace">Certified Staff by Race</a></li>
+                                <li class="subnav-list-item"><a href="../Counties/CertifiedTeacher.aspx" id="CountiesCertifiedTeacher">Certified Teacher Only</a></li>
+                                <li class="subnav-list-item"><a href="../Counties/CertifiedTeacherByRace.aspx" id="CountiesCertifiedTeacherByRace">Certified Teacher Only by Race</a></li>
+                                <li class="subnav-list-item"><a href="../Counties/ClassifiedStaff.aspx" id="CountiesClassifiedStaff">Classified Staff</a></li>
+                                <li class="subnav-list-item"><a href="../Counties/ClassifiedStaffByRace.aspx" id="CountiesClassifiedStaffByRace">Classified Staff by Race</a></li>
+
+                                <li class="subnav-list-item"><a href="../Counties/CountyList.aspx" id="CountiesCountyList">County List</a></li>
+                                <li class="subnav-list-item"><a href="../Counties/CountyListCoop.aspx" id="CountiesCountyListCoop">County List - Coop</a></li>
+                                <li class="subnav-list-item"><a href="../Counties/CountyListDistrict.aspx" id="CountiesCountyListDistrict">County List - District</a></li>
+                                <li class="subnav-list-item"><a href="../Counties/CountyListSchool.aspx" id="CountiesCountyListSchool">County List - School</a></li>
+
+                                <li class="subnav-list-item"><a href="../Counties/DisciplinaryActions.aspx" id="CountiesDisciplinaryActions">Disciplinary Actions</a></li>
+                                <li class="subnav-list-item"><a href="../Counties/DisciplinaryInfractions.aspx" id="CountiesDisciplinaryInfractions">Disciplinary Infractions</a></li>
+                                <li class="subnav-list-item"><a href="../Counties/DropsWithdrawalsByReason.aspx" id="CountiesDropsWithdrawalsByReason">Dropouts &amp; Withdrawals by Reason</a></li>
+                                <li class="subnav-list-item"><a href="../Counties/EnrollmentByGrade.aspx" id="CountiesEnrollmentByGrade">Enrollment by Grade</a></li>
+                                <li class="subnav-list-item"><a href="../Counties/EnrollmentByGradeSpan.aspx" id="CountiesEnrollmentByGradeSpan">Enrollment by Grade Span</a></li>
+                                <li class="subnav-list-item"><a href="../Counties/EnrollmentByRace.aspx" id="CountiesEnrollmentByRace">Enrollment by Race</a></li>
+                                <li class="subnav-list-item"><a href="../Counties/EnrollmentByRaceGender.aspx" id="CountiesEnrollmentByRaceGender">Enrollment by Race &amp; Gender</a></li>
+                                <li class="subnav-list-item"><a href="../Counties/EnrollmentByRaceGradeLevel.aspx" id="CountiesEnrollmentByRaceGradeLevel">Enrollment by Race &amp; Grade Level</a></li>
+                                <li class="subnav-list-item"><a href="../Counties/EnrollmentCount.aspx" id="CountiesEnrollmentCount">Enrollment Count</a></li>
+
+                                <li class="subnav-list-item"><a href="../Counties/FreeReducedPaidLunch.aspx" id="CountiesFreeReducedPaidLunch">Free/Reduced/Paid Lunch Counts</a></li>
+                                <li class="subnav-list-item"><a href="../Counties/Graduates.aspx" id="CountiesGraduates">Graduates</a></li>
+                                <li class="subnav-list-item"><a href="../Counties/Homeless.aspx" id="CountiesHomeless">Homeless</a></li>
+
+                                <li class="subnav-list-item"><a href="../Counties/HomelessByType.aspx" id="CountiesHomelessByType">Homeless By Type</a></li>
+
+                                <li class="subnav-list-item"><a href="../Counties/PovertyIndex.aspx" id="CountiesPovertyIndex">Poverty Index</a></li>
+                                <li class="subnav-list-item"><a href="../Counties/Retention.aspx" id="CountiesRetention">Retention</a></li>
+                                <li class="subnav-list-item"><a href="../Counties/SchoolChoice.aspx" id="CountiesSchoolChoice">School Choice</a></li>
+                                <li class="subnav-list-item"><a href="../Counties/SchoolChoiceByRace.aspx" id="CountiesSchoolChoiceByRace">School Choice by Race</a></li>
+                                <li class="subnav-list-item"><a href="../Counties/SchoolChoiceByRaceGender.aspx" id="CountiesSchoolChoiceByRaceGender">School Choice by Race &amp; Gender</a></li>
+                                <li class="subnav-list-item"><a href="../Counties/SchoolChoiceByType.aspx" id="CountiesSchoolChoiceByType">School Choice by Type</a></li>
+                                <li class="subnav-list-item"><a href="../Counties/StudentHomeLanguage.aspx" id="CountiesStudentHomeLanguage">Student Home Language</a></li>
+                                <li class="subnav-list-item"><a href="../Counties/StudentStatusCounts.aspx" id="CountiesStudentStatusCounts">Student Status Counts</a></li>
+                            </ul>
+                        </div>
+                    </li>
+                    <li class="side-nav-list-item">
+                        <a id="list-district" class="nav-list-item-link" data-report-category="district">
+                            <span class="list-item-link-icon"><i class="fas fa-building"></i></span>
+                            <span class="list-item-link-name">Districts</span>
+                        </a>
+                        <div id="list-items-district" class="NoDisplay">
+                            <ul class="districtLinks subnav-list" id="districtLinks">
+                                <li class="subnav-list-item"><a href="ADAADMADTMagnet.aspx" id="DistrictsADAADMADTMagnet">ADA-ADM-ADT &amp; Avg ADA-ADM-ADT - Magnet</a></li>
+                                <li class="subnav-list-item"><a href="ADAADMADTMToMReceived.aspx" id="DistrictsADAADMADTMToMReceived">ADA-ADM-ADT &amp; Avg ADA-ADM-ADT - M to M (Received)</a></li>
+                                <li class="subnav-list-item"><a href="ADAADMADTall.aspx" id="DistrictsADAADMADTall">ADA-ADM-ADT &amp; Avg ADA-ADM-ADT - Regular and Magnet</a></li>
+                                <li class="subnav-list-item"><a href="ADAADMADTRegular.aspx" id="DistrictsADAADMADTRegular">ADA-ADM-ADT &amp; Avg ADA-ADM-ADT - Regular w/o Magnet</a></li>
+
+                                <li class="subnav-list-item"><a href="ADAMagnet.aspx" id="DistrictsADAMagnet">ADA &amp; ADA Magnet</a></li>
+                                <li class="subnav-list-item"><a href="ADAMToMReceived.aspx" id="DistrictsADAMToMReceived">ADA &amp; ADA M to M (Received)</a></li>
+                                <li class="subnav-list-item"><a href="ADAall.aspx" id="DistrictsADAall">ADA &amp; Avg ADA - Regular and Magnet</a></li>
+                                <li class="subnav-list-item"><a href="ADARegular.aspx" id="DistrictsADARegular">ADA &amp; ADA Regular w/o Magnet</a></li>
+
+                                <li class="subnav-list-item"><a href="ADMMagnet.aspx" id="DistrictsADMMagnet">ADM &amp; ADM Magnet</a></li>
+                                <li class="subnav-list-item"><a href="ADMMToMReceived.aspx" id="DistrictsADMMToMReceived">ADM &amp; ADM M to M (Received)</a></li>
+                                <li class="subnav-list-item"><a href="ADMall.aspx" id="DistrictsADMall">ADM &amp; Avg ADM - Regular and Magnet</a></li>
+                                <li class="subnav-list-item"><a href="ADMRegular.aspx" id="DistrictsADMRegular">ADM &amp; ADM Regular w/o Magnet</a></li>
+
+                                <li class="subnav-list-item"><a href="ADTMagnet.aspx" id="DistrictsADTMagnet">ADT &amp; ADT Magnet</a></li>
+                                <li class="subnav-list-item"><a href="ADTMToMReceived.aspx" id="DistrictsADTMToMReceived">ADT &amp; ADT M to M (Received)</a></li>
+                                <li class="subnav-list-item"><a href="ADTall.aspx" id="DistrictsADTall">ADT &amp; Avg ADT - Regular and Magnet</a></li>
+                                <li class="subnav-list-item"><a href="ADTRegular.aspx" id="DistrictsADTRegular">ADT &amp; ADT Regular w/o Magnet</a></li>
+
+                                <li class="subnav-list-item"><a href="ABCPreSchool.aspx" id="DistrictsABCPreSchool">ABC Pre-School</a></li>
+                                <li class="subnav-list-item"><a href="BusCapacity.aspx" id="DistrictsBusCapacity">Bus Capacity</a></li>
+                                <li class="subnav-list-item"><a href="BusFiscal.aspx" id="DistrictsBusFiscal">Bus Fiscal</a></li>
+                                <li class="subnav-list-item"><a href="BusModel.aspx" id="DistrictsBusModel">Bus Model</a></li>
+                                <li class="subnav-list-item"><a href="BusSupplementalTransportation.aspx" id="DistrictsBusSupplementalTransportation">Bus Supplemental Transportation</a></li>
+                                <li class="subnav-list-item"><a href="CertifiedPersonnel.aspx" id="DistrictsCertifiedPersonnel">Certified Personnel</a></li>
+                                <li class="subnav-list-item"><a href="CertifiedStaff.aspx" id="DistrictsCertifiedStaff">Certified Staff</a></li>
+                                <li class="subnav-list-item"><a href="CertifiedStaffByRace.aspx" id="DistrictsCertifiedStaffByRace">Certified Staff by Race</a></li>
+                                <li class="subnav-list-item"><a href="CertifiedTeacher.aspx" id="DistrictsCertifiedTeacher">Certified Teacher Only</a></li>
+                                <li class="subnav-list-item"><a href="CertifiedTeacherByRace.aspx" id="DistrictsCertifiedTeacherByRace">Certified Teacher Only by Race</a></li>
+                                <li class="subnav-list-item"><a href="ClassifiedPersonnel.aspx" id="DistrictsClassifiedPersonnel">Classified Personnel</a></li>
+                                <li class="subnav-list-item"><a href="ClassifiedStaff.aspx" id="DistrictsClassifiedStaff">Classified Staff</a></li>
+                                <li class="subnav-list-item"><a href="ClassifiedStaffByRace.aspx" id="DistrictsClassifiedStaffByRace">Classified Staff by Race</a></li>
+                                <li class="subnav-list-item"><a href="CountyListCoop.aspx" id="DistrictsCountyListCoop">County List - Coop</a></li>
+
+                                <li class="subnav-list-item"><a href="DisciplinaryActions.aspx" id="DistrictsDisciplinaryActions">Disciplinary Actions</a></li>
+                                <li class="subnav-list-item"><a href="DisciplinaryInfractions.aspx" id="DistrictsDisciplinaryInfractions">Disciplinary Infractions</a></li>
+                                <li class="subnav-list-item"><a href="DropsWithdrawalsByReason.aspx" id="DistrictsDropsWithdrawalsByReason">Dropouts &amp; Withdrawals by Reason</a></li>
+                                <li class="subnav-list-item"><a href="EnrollmentByGrade.aspx" id="DistrictsEnrollmentByGrade">Enrollment by Grade</a></li>
+                                <li class="subnav-list-item"><a href="EnrollmentByGradeChoice.aspx" id="DistrictsEnrollmentByGradeChoice">Enrollment by Grade (Choice)</a></li>
+                                <li class="subnav-list-item"><a href="EnrollmentByGradeSpan.aspx" id="DistrictsEnrollmentByGradeSpan">Enrollment by Grade Span</a></li>
+                                <li class="subnav-list-item"><a href="EnrollmentByRace.aspx" id="DistrictsEnrollmentByRace">Enrollment by Race</a></li>
+                                <li class="subnav-list-item"><a href="EnrollmentByRaceGender.aspx" id="DistrictsEnrollmentByRaceGender">Enrollment by Race and Gender</a></li>
+                                <li class="subnav-list-item"><a href="EnrollmentByRaceGradeLevel.aspx" id="DistrictsEnrollmentByRaceGradeLevel">Enrollment by Race &amp; Grade Level</a></li>
+                                <li class="subnav-list-item"><a href="EnrollmentCount.aspx" id="DistrictsEnrollmentCount">Enrollment Count</a></li>
+
+                                <li class="subnav-list-item"><a href="StudentCountAP.aspx" id="DistrictsStudentCountAP">Enrollment - AP</a></li>
+                                <li class="subnav-list-item"><a href="StudentCountCareerTech.aspx" id="DistrictsStudentCountCareerTech">Enrollment - Career And Technical</a></li>
+                                <li class="subnav-list-item"><a href="StudentCountComputerApp.aspx" id="DistrictsStudentCountComputerApp">Enrollment - Computer Applications</a></li>
+                                <li class="subnav-list-item"><a href="StudentCountComputerScience.aspx" id="DistrictsStudentCountComputerScience">Enrollment - Computer Science</a></li>
+                                <li class="subnav-list-item"><a href="StudentCountConcurrentCredit.aspx" id="DistrictStudentCountConcurrentCredit">Enrollment - Concurrent Credit</a></li>
+                                <li class="subnav-list-item"><a href="StudentCountEnglish.aspx" id="DistrictsStudentCountEnglish">Enrollment - English</a></li>
+                                <li class="subnav-list-item"><a href="StudentCountFineArts.aspx" id="DistrictsStudentCountFineArts">Enrollment - Fine Arts</a></li>
+                                <li class="subnav-list-item"><a href="StudentCountForeignLanguage.aspx" id="DistrictsStudentCountForeignLanguage">Enrollment - Foreign Language</a></li>
+                                <li class="subnav-list-item"><a href="StudentCountHealthAndPE.aspx" id="DistrictsStudentCountHealthAndPE">Enrollment - Health And P.E.</a></li>
+                                <li class="subnav-list-item"><a href="StudentCountIB.aspx" id="DistrictsStudentCountIB">Enrollment - IB</a></li>
+                                <li class="subnav-list-item"><a href="StudentCountMath.aspx" id="DistrictsStudentCountMath">Enrollment - Mathematics</a></li>
+                                <li class="subnav-list-item"><a href="StudentCountMiscCredit.aspx" id="DistrictsStudentCountMiscCredit">Enrollment - Miscellaneous Credit</a></li>
+                                <li class="subnav-list-item"><a href="StudentCountNonCredit.aspx" id="DistrictsStudentCountNonCredit">Enrollment - Non Credit Activities</a></li>
+                                <li class="subnav-list-item"><a href="StudentCountScience.aspx" id="DistrictsStudentCountScience">Enrollment - Science</a></li>
+                                <li class="subnav-list-item"><a href="StudentCountSocialStudies.aspx" id="DistrictsStudentCountSocialStudies">Enrollment - Social Studies</a></li>
+                                <li class="subnav-list-item"><a href="StudentCountSpecialistPrograms.aspx" id="DistrictsStudentCountSpecialistPrograms">Enrollment - Specialist Programs</a></li>
+
+                                <li class="subnav-list-item"><a href="Equity.aspx" id="DistrictsEquity">Equity</a></li>
+                                <li class="subnav-list-item"><a href="FederalCoordinatorList.aspx" id="DistrictsFederalCoordinatorList">Federal Program Coordinator List</a></li>
+                                <li class="subnav-list-item"><a href="FinanceBuildingLosses.aspx" id="DistrictsFinanceBuildingLosses">Finance - Building Losses</a></li>
+                                <li class="subnav-list-item"><a href="FinanceProgramsAgencies.aspx" id="DistrictsFinanceProgramsAgencies">Finance - Programs, Other Agencies</a></li>
+                                <li class="subnav-list-item"><a href="FinancePropertyValues.aspx" id="DistrictsFinancePropertyValues">Finance - Property Values</a></li>
+                                <li class="subnav-list-item"><a href="FinanceUnderpayments.aspx" id="DistrictsFinanceUnderpayments">Finance - Underpayments</a></li>
+                                <li class="subnav-list-item"><a href="FireSafety.aspx" id="DistrictsFireSafety">Fire Safety</a></li>
+                                <li class="subnav-list-item"><a href="FreeReducedPaidLunch.aspx" id="DistrictsFreeReducedPaidLunch">Free/Reduced/Paid Lunch Counts</a></li>
+                                
+                                <li class="subnav-list-item"><a href="GoodCause.aspx" id="DistrictsGoodCause">Good Cause</a></li>
+                                <li class="subnav-list-item"><a href="GiftTalented.aspx" id="DistrictsGiftTalented">Gifted &amp; Talented</a></li>
+
+
+                                <li class="subnav-list-item"><a href="Graduates.aspx" id="DistrictsGraduates">Graduates</a></li>
+                                <li class="subnav-list-item"><a href="Homeless.aspx" id="DistrictsHomeless">Homeless</a></li>
+                                <li class="subnav-list-item"><a href="HomelessByType.aspx" id="DistrictsHomelessByType">Homeless By Type</a></li>
+                                <li class="subnav-list-item"><a href="Retention.aspx" id="DistrictsRetention">Retention</a></li>
+                                <li class="subnav-list-item"><a href="SchoolChoice.aspx" id="DistrictsSchoolChoice">School Choice</a></li>
+                                <li class="subnav-list-item"><a href="SchoolChoiceByRace.aspx" id="DistrictsSchoolChoiceByRace">School Choice by Race</a></li>
+                                <li class="subnav-list-item"><a href="SchoolChoiceByRaceGender.aspx" id="DistrictsSchoolChoiceByRaceGender">School Choice by Race &amp; Gender</a></li>
+                                <li class="subnav-list-item"><a href="SchoolChoiceByType.aspx" id="DistrictsSchoolChoiceByType">School Choice by Type</a></li>
+                                <li class="subnav-list-item"><a href="StudentHomeLanguage.aspx" id="DistrictsStudentHomeLanguage">Student Home Language</a></li>
+                                <li class="subnav-list-item"><a href="StudentStatus.aspx" id="DistrictsStudentStatus">Student Status</a></li>
+                                <li class="subnav-list-item"><a href="SuperintendentContactList.aspx" id="DistrictsSuperintendentContactList">Superintendent Contact List</a></li>
+                            </ul>
+                        </div>
+                    </li>
+                    <li class="side-nav-list-item">
+                        <a id="list-school" class="nav-list-item-link" data-report-category="school">
+                            <span class="list-item-link-icon"><i class="fas fa-school"></i></span>
+                            <span class="list-item-link-name">Schools</span>
+                        </a>
+                        <div id="list-items-school" class="NoDisplay">
+                            <ul class="schoolLinks subnav-list" id="schoolLinks">
+                                <li class="subnav-list-item"><a href="../Schools/ABCPreSchool.aspx" id="SchoolsABCPreSchool">ABC Pre-School</a></li>
+
+                                <li class="subnav-list-item"><a href="../Schools/ADAADMADTMagnet.aspx" id="SchoolsADAADMADTMagnet">ADA-ADM-ADT &amp; Avg ADA-ADM-ADT - Magnet</a></li>
+                                <li class="subnav-list-item"><a href="../Schools/ADAADMADTMToMReceived.aspx" id="SchoolsADAADMADTMToMReceived">ADA-ADM-ADT &amp; Avg ADA-ADM-ADT - M to M (Received)</a></li>
+                                <li class="subnav-list-item"><a href="../Schools/ADAADMADTall.aspx" id="SchoolsADAADMADTall">ADA-ADM-ADT &amp; Avg ADA-ADM-ADT - Regular and Magnet</a></li>
+                                <li class="subnav-list-item"><a href="../Schools/ADAADMADTRegular.aspx" id="SchoolsADAADMADTRegular">ADA-ADM-ADT &amp; Avg ADA-ADM-ADT - Regular w/o Magnet</a></li>
+
+                                <li class="subnav-list-item"><a href="../Schools/ADAMagnet.aspx" id="SchoolsADAMagnet">ADA &amp; ADA Magnet</a></li>
+                                <li class="subnav-list-item"><a href="../Schools/ADAMToMReceived.aspx" id="SchoolsADAMToMReceived">ADA &amp; ADA M to M (Received)</a></li>
+                                <li class="subnav-list-item"><a href="../Schools/ADAall.aspx" id="SchoolsADAall">ADA &amp; Avg ADA - Regular and Magnet</a></li>
+                                <li class="subnav-list-item"><a href="../Schools/ADARegular.aspx" id="SchoolsADARegular">ADA &amp; ADA Regular w/o Magnet</a></li>
+
+                                <li class="subnav-list-item"><a href="../Schools/ADMMagnet.aspx" id="SchoolsADMMagnet">ADM &amp; ADM Magnet</a></li>
+                                <li class="subnav-list-item"><a href="../Schools/ADMMToMReceived.aspx" id="SchoolsADMMToMReceived">ADM &amp; ADM M to M (Received)</a></li>
+                                <li class="subnav-list-item"><a href="../Schools/ADMall.aspx" id="SchoolsADMall">ADM &amp; Avg ADM - Regular and Magnet</a></li>
+                                <li class="subnav-list-item"><a href="../Schools/ADMRegular.aspx" id="SchoolsADMRegular">ADM &amp; ADM Regular w/o Magnet</a></li>
+
+                                <li class="subnav-list-item"><a href="../Schools/ADTMagnet.aspx" id="SchoolsADTMagnet">ADT &amp; ADT Magnet</a></li>
+                                <li class="subnav-list-item"><a href="../Schools/ADTMToMReceived.aspx" id="SchoolsADTMToMReceived">ADT &amp; ADT M to M (Received)</a></li>
+                                <li class="subnav-list-item"><a href="../Schools/ADTall.aspx" id="SchoolADTalls">ADT &amp; Avg ADT - Regular and Magnet</a></li>
+                                <li class="subnav-list-item"><a href="../Schools/ADTRegular.aspx" id="SchoolsADTRegular">ADT &amp; ADT Regular w/o Magnet</a></li>
+
+                                <li class="subnav-list-item"><a href="../Schools/AlternativeSchools.aspx" id="SchoolsAlternativeSchools">Alternative Schools</a></li>
+                                <li class="subnav-list-item"><a href="../Schools/CertifiedStaff.aspx" id="SchoolsCertifiedStaff">Certified Staff</a></li>
+                                <li class="subnav-list-item"><a href="../Schools/CertifiedStaffByRace.aspx" id="SchoolsCertifiedStaffByRace">Certified Staff by Race</a></li>
+                                <li class="subnav-list-item"><a href="../Schools/CertifiedTeacher.aspx" id="SchoolsCertifiedTeacher">Certified Teachers Only</a></li>
+                                <li class="subnav-list-item"><a href="../Schools/CertifiedTeacherByRace.aspx" id="SchoolsCertifiedTeacherByRace">Certified Teacher Only by Race</a></li>
+                                <li class="subnav-list-item"><a href="../Schools/CharterSchools.aspx" id="SchoolsCharterSchools">Charter Schools</a></li>
+                                <li class="subnav-list-item"><a href="../Schools/ClassifiedStaff.aspx" id="SchoolsClassifiedStaff">Classified Staff</a></li>
+                                <li class="subnav-list-item"><a href="../Schools/ClassifiedStaffByRace.aspx" id="SchoolsClassifiedStaffByRace">Classified Staff by Race</a></li>
+                                <li class="subnav-list-item"><a href="../Schools/Defibrillator.aspx" id="SchoolsDefibrillator">Defibrillator</a></li>
+                                <li class="subnav-list-item"><a href="../Schools/EnrollmentByGrade.aspx" id="SchoolsEnrollmentByGrade">Enrollment by Grade</a></li>
+                                <li class="subnav-list-item"><a href="../Schools/EnrollmentByGradeSpan.aspx" id="SchoolsEnrollmentByGradeSpan">Enrollment by Grade Span</a></li>
+                                <li class="subnav-list-item"><a href="../Schools/EnrollmentByRace.aspx" id="SchoolsEnrollmentByRace">Enrollment by Race</a></li>
+                                <li class="subnav-list-item"><a href="../Schools/EnrollmentByRaceGender.aspx" id="SchoolsEnrollmentByRaceGender">Enrollment by Race and Gender</a></li>
+                                <li class="subnav-list-item"><a href="../Schools/EnrollmentByRaceGradeLevel.aspx" id="SchoolsEnrollmentByRaceGradeLevel">Enrollment by Race &amp; Grade Level</a></li>
+                                <li class="subnav-list-item"><a href="../Schools/EnrollmentCount.aspx" id="SchoolsEnrollmentCount">Enrollment Count</a></li>
+                                <li class="subnav-list-item"><a href="../Schools/FireDrills.aspx" id="SchoolsFireDrills">Fire Drills Held</a></li>
+                                <li class="subnav-list-item"><a href="../Schools/FireSafety.aspx" id="SchoolsFireSafety">Fire Safety</a></li>
+                                <li class="subnav-list-item"><a href="../Schools/Homeless.aspx" id="SchoolsHomeless">Homeless</a></li>
+
+                                <li class="subnav-list-item"><a href="../Schools/HomelessByType.aspx" id="SchoolsHomelessByType">Homeless By Type</a></li>
+                                <li class="subnav-list-item"><a href="../Schools/ListofFirstandLastDayofSchool.aspx" id="SchoolsListofFirstandLastDayofSchool">District and School List of First and Last Day of School</a></li>
+                                <li class="subnav-list-item"><a href="../Schools/MagnetSchools.aspx" id="SchoolsMagnetSchools">Magnet Schools</a></li>
+
+                                <li class="subnav-list-item"><a href="../Schools/PrincipalContactList.aspx" id="SchoolsPrincipalContactList">Principal Contact List</a></li>
+                                <li class="subnav-list-item"><a href="../Schools/PrivateSchools.aspx" id="SchoolsPrivateSchools">Private Schools</a></li>
+                                <li class="subnav-list-item"><a href="../Schools/Retention.aspx" id="SchoolsRetention">Retention</a></li>
+
+                                <li class="subnav-list-item"><a href="../Schools/SafetyDrills.aspx" id="SchoolsSafetyDrills">Safety Drills</a></li>
+                                <li class="subnav-list-item"><a href="../Schools/SafetyDrillsStatus.aspx" id="SchoolsSafetyDrillsStatus">Safety Drills Status</a></li>
+
+                                <li class="subnav-list-item"><a href="../Schools/SchoolChoice.aspx" id="SchoolsSchoolChoice">School Choice</a></li>
+                                <li class="subnav-list-item"><a href="../Schools/SchoolChoiceByRace.aspx" id="SchoolsSchoolChoiceByRace">School Choice by Race</a></li>
+                                <li class="subnav-list-item"><a href="../Schools/SchoolChoiceByRaceGender.aspx" id="SchoolsSchoolChoiceByRaceGender">School Choice by Race &amp; Gender</a></li>
+                                <li class="subnav-list-item"><a href="../Schools/SchoolChoiceByType.aspx" id="SchoolsSchoolChoiceByType">School Choice by Type</a></li>
+                                <li class="subnav-list-item"><a href="../Schools/SchoolStatusAllSchools.aspx" id="SchoolsSchoolStatusAllSchools">School Status List</a></li>
+                                <li class="subnav-list-item"><a href="../Schools/SchoolStatusAlternative.aspx" id="SchoolsSchoolStatusAlternative">School Status - Alternative</a></li>
+                                <li class="subnav-list-item"><a href="../Schools/SchoolStatusBlockSchedule.aspx" id="SchoolsSchoolStatusBlockSchedule">School Status - Block Schedule</a></li>
+                                <li class="subnav-list-item"><a href="../Schools/SchoolStatusFederalProgram.aspx" id="SchoolsSchoolStatusFederalProgram">School Status - Federal Program Status</a></li>
+                                <li class="subnav-list-item"><a href="../Schools/SchoolStatusFourDay.aspx" id="SchoolsSchoolStatusFourDay">School Status - Four Day</a></li>
+                                <li class="subnav-list-item"><a href="../Schools/SchoolStatusMagnet.aspx" id="SchoolsSchoolStatusMagnet">School Status - Magnet</a></li>
+                                <li class="subnav-list-item"><a href="../Schools/SchoolStatusNight.aspx" id="SchoolsSchoolStatusNight">School Status - Night</a></li>
+                                <li class="subnav-list-item"><a href="../Schools/SchoolStatusNorthCentral.aspx" id="SchoolsSchoolStatusNorthCentral">School Status - North Central Accreditation</a></li>
+                                <li class="subnav-list-item"><a href="../Schools/SchoolStatusYearRound.aspx" id="SchoolsSchoolStatusYearRound">School Status - Year Round</a></li>
+                                <li class="subnav-list-item"><a href="../Schools/StudentHomeLanguage.aspx" id="SchoolsStudentHomeLanguage">Student Home Language</a></li>
+                                <li class="subnav-list-item"><a href="../Schools/TornadoDrills.aspx" id="SchoolsTornadoDrills">Tornado Drills</a></li>
+                                <li class="subnav-list-item"><a href="../Schools/YearRoundSchools.aspx" id="SchoolsYearRoundSchools">Year-Round Schools</a></li>
+                            </ul>
+                        </div>
+                    </li>
+                    <li class="side-nav-list-item">
+                        <a id="list-cycle-summaries" class="nav-list-item-link" data-report-category="cycle-summaries">
+                            <span class="list-item-link-icon"><i class="fas fa-calendar-alt"></i></span>
+                            <span class="list-item-link-name">Cycle Summaries</span>
+                        </a>
+                        <div id="list-items-cycle-summaries" class="NoDisplay">
+                            <ul class="cycle_summaries subnav-list" id="cycle_summariesLinks">
+                                <li class="subnav-list-item"><a href="../Cycles/DistrictCycle1.aspx" id="CyclesDistrictCycle1">District Cycle 1</a></li>
+                                <li class="subnav-list-item"><a href="../Cycles/DistrictCycle2.aspx" id="CyclesDistrictCycle2">District Cycle 2</a></li>
+                                <li class="subnav-list-item"><a href="../Cycles/DistrictCycle3.aspx" id="CyclesDistrictCycle3">District Cycle 3</a></li>
+                                <li class="subnav-list-item"><a href="../Cycles/DistrictCycle4.aspx" id="CyclesDistrictCycle4">District Cycle 4</a></li>
+                                <li class="subnav-list-item"><a href="../Cycles/DistrictCycle5.aspx" id="CyclesDistrictCycle5">District Cycle 5</a></li>
+                                <li class="subnav-list-item"><a href="../Cycles/DistrictCycle6.aspx" id="CyclesDistrictCycle6">District Cycle 6</a></li>
+                                <li class="subnav-list-item"><a href="../Cycles/DistrictCycle7.aspx" id="CyclesDistrictCycle7">District Cycle 7</a></li>
+                                <li class="subnav-list-item"><a href="../Cycles/SchoolCycle1.aspx" id="CyclesSchoolCycle1">School Cycle 1</a></li>
+                                <li class="subnav-list-item"><a href="../Cycles/SchoolCycle2.aspx" id="CyclesSchoolCycle2">School Cycle 2</a></li>
+                                <li class="subnav-list-item"><a href="../Cycles/SchoolCycle3.aspx" id="CyclesSchoolCycle3">School Cycle 3</a></li>
+                                <li class="subnav-list-item"><a href="../Cycles/SchoolCycle4.aspx" id="CyclesSchoolCycle4">School Cycle 4</a></li>
+                                <li class="subnav-list-item"><a href="../Cycles/SchoolCycle5.aspx" id="CyclesSchoolCycle5">School Cycle 5</a></li>
+                                <li class="subnav-list-item"><a href="../Cycles/SchoolCycle6.aspx" id="CyclesSchoolCycle6">School Cycle 6</a></li>
+                                <li class="subnav-list-item"><a href="../Cycles/SchoolCycle7.aspx" id="CyclesSchoolCycle7">School Cycle 7</a></li>
+
+                            </ul>
+                        </div>
+                    </li>
+                    <li class="side-nav-list-item">
+                        <a id="list-misc-reports" class="nav-list-item-link" data-report-category="misc-reports">
+                            <span class="list-item-link-icon"><i class="fas fa-file-alt"></i></span>
+                            <span class="list-item-link-name">Miscellaneous Reports</span>
+                        </a>
+                        <div id="list-items-misc-reports" class="NoDisplay">
+                            <ul class="misc_reports subnav-list" id="misc_reportsLinks">
+                                <li class="subnav-list-item"><a href="../Adhoc/ChildNutrition.aspx" id="AdhocChildNutrition">Child Nutrition (Audited)</a></li>
+                                <li class="subnav-list-item"><a href="../Adhoc/FinancialRevenue.aspx" id="AdhocFinancialRevenue">Financial Reports</a></li>
+                                <li class="subnav-list-item"><a href="../Adhoc/GraduationRates.aspx" id="AdhocGraduationRates">Graduation Rates</a></li>
+                            </ul>
+                        </div>
+                    </li>
+                </ul>
+                <ul class="side-nav-list">
+                    <li class="side-nav-list-item">
+                        <a id="list-act" class="nav-list-item-link" data-report-category="act">
+                            <span class="list-item-link-icon"><i class="fas fa-folder-open"></i></span>
+                            <span class="list-item-link-name">ACT Reports</span>
+                        </a>
+                        <div id="list-items-act" class="NoDisplay">
+                            <ul class="act_reports subnav-list" id="act_reportsLinks">
+                                <li class="subnav-list-item"><a href="../Act/State.aspx" id="ActState">State</a></li>
+                                <li class="subnav-list-item"><a href="../Act/District.aspx" id="ActDistrict">District</a></li>
+                                <li class="subnav-list-item"><a href="../Act/College.aspx" id="ActCollege">College</a></li>
+                                <li class="subnav-list-item"><a href="../Act/HighSchool.aspx" id="ActHighSchool">High School</a></li>
+                            </ul>
+                        </div>
+                    </li>
+                    <li class="side-nav-list-item">
+                        <a id="list-arc" class="nav-list-item-link" data-report-category="arc">
+                            <span class="list-item-link-icon"><i class="fas fa-folder-open"></i></span>
+                            <span class="list-item-link-name">ARC Reports</span>
+                        </a>
+                        <div id="list-items-arc" class="NoDisplay">
+                            <ul class="act_reports subnav-list" id="arc_reportsLinks">
+                                <li class="subnav-list-item"><a href="../Arc/DistrictReports.aspx" id="ArcDistrictReports">District/School Reports</a></li>
+                                <li class="subnav-list-item"><a href="../Arc/State.aspx" id="ArcState">State Reports</a></li>
+                                <li class="subnav-list-item"><a href="../Arc/AMOReports.aspx" id="ArcAMOReports">AMO Reports</a></li>
+                                <li class="subnav-list-item"><a href="../Arc/PreReports.aspx" id="ArcPreReports">ESSA School Index</a></li>
+                                <li class="subnav-list-item"><a href="../Arc/grade.aspx" id="Arcgrade">Letter Grade Reports</a></li>
+                                <li class="subnav-list-item"><a href="../Arc/priorfocus.aspx" id="Arcpriorfocus">Priority/Focus School Reports</a></li>
+                                <li class="subnav-list-item"><a href="../Arc/academic.aspx" id="Arcacademic">Academic Distress Reports</a></li>
+                            </ul>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+            <div id="ContentSection">
+                <div id="MainContentSection">
+                    <div class="container-fluid">
+                        <div class="row">
+                            <div class="col-12">
+                                <div id="logout_btn_div" class="logout-container">
+                                    
+                                </div>
+                                <div id="TopSearchbar">
+                                    
+                                </div>
+                                <p id="TopSearchBarNote">Note: You can search by enrollment, certified staff, school status, etc.,</p>
+                                <main>
+                                    
+    <section id="ReportPage" class="report-container">
+        <h2 class="report-title-header">
+            County List - COOP
+        </h2>
+        <section class="report-tools">
+            <div class="report-tools-item report-tools-filter">
+                <div id="MainContent_pnlYear" onkeypress="javascript:return WebForm_FireDefaultButton(event, &#39;MainContent_btnSearch&#39;)">
+	
+                    <div class="report-filter">
+                        <span class="report-filter-item report-filter-year">
+                            <select name="ctl00$ctl00$MainContent$ddlYear" onchange="javascript:setTimeout(&#39;__doPostBack(\&#39;ctl00$ctl00$MainContent$ddlYear\&#39;,\&#39;\&#39;)&#39;, 0)" id="MainContent_ddlYear" class="form-select">
+		<option selected="selected" value="37">2026 -  2027</option>
+		<option value="36">2025 -  2026</option>
+		<option value="35">2024 -  2025</option>
+		<option value="34">2023 -  2024</option>
+		<option value="33">2022 -  2023</option>
+		<option value="32">2021 -  2022</option>
+		<option value="31">2020 -  2021</option>
+		<option value="30">2019 -  2020</option>
+		<option value="29">2018 -  2019</option>
+		<option value="28">2017 -  2018</option>
+		<option value="27">2016 -  2017</option>
+		<option value="26">2015 -  2016</option>
+		<option value="25">2014 -  2015</option>
+		<option value="24">2013 -  2014</option>
+		<option value="23">2012 -  2013</option>
+		<option value="22">2011 -  2012</option>
+		<option value="21">2010 -  2011</option>
+		<option value="20">2009 -  2010</option>
+		<option value="19">2008 -  2009</option>
+		<option value="18">2007 -  2008</option>
+		<option value="17">2006 -  2007</option>
+		<option value="16">2005 -  2006</option>
+		<option value="15">2004 -  2005</option>
+
+	</select>
+                        </span>
+                        <span class="report-filter-item report-filter-search">
+                            
+                        </span>
+                        <div class="report-filter-item report-filter-action">
+                            <a id="MainContent_btnSearch" class="btn btn-primary" href="javascript:__doPostBack(&#39;ctl00$ctl00$MainContent$btnSearch&#39;,&#39;&#39;)"><i class="fas fa-search"></i></a>
+                        </div>
+                    </div>
+                
+</div>
+            </div>
+            <div class="report-tools-item report-tools-download">
+                <div class="download-item">
+                    <a id="MainContent_lnkXlsx" href="javascript:__doPostBack(&#39;ctl00$ctl00$MainContent$lnkXlsx&#39;,&#39;&#39;)"><img src="../../Content/img/export-excel.png" id="MainContent_download_excel" alt="excel-icon" /></a>
+                </div>
+                <div class="download-item">
+                    <a id="MainContent_lnkPdf" href="javascript:__doPostBack(&#39;ctl00$ctl00$MainContent$lnkPdf&#39;,&#39;&#39;)"><img src="../../Content/img/export-pdf.png" id="MainContent_download_pdf" alt="pdf-icon" /></a>
+                </div>
+                <div class="download-item">
+                    <a id="MainContent_lnkCsv" href="javascript:__doPostBack(&#39;ctl00$ctl00$MainContent$lnkCsv&#39;,&#39;&#39;)"><img src="../../Content/img/export-csv.png" id="MainContent_download_csv" alt="csv-icon" /></a>
+                </div>
+                <div class="download-item">
+                    <a id="MainContent_lnkXml" href="javascript:__doPostBack(&#39;ctl00$ctl00$MainContent$lnkXml&#39;,&#39;&#39;)"><img src="../../Content/img/export-xml.png" id="MainContent_download_xml" alt="xml-icon" /></a>
+                </div>
+                <div class="download-item">
+                    <button type="button" class="btn btn-success" data-bs-toggle="modal" data-bs-target="#ShareReportModal">
+                        <i class="fas fa-share"></i>&nbsp;Share
+                    </button>
+                    
+                </div>
+            </div>
+        </section>
+    </section>
+    <section>
+        <div id="data">
+            
+    <div>
+	<table cellspacing="0" rules="all" border="1" id="MainContent_report_GridView1" style="border-collapse:collapse;">
+		<tr class="header">
+			<th scope="col">DISTRICT LEA</th><th scope="col">DISTRICT NAME</th><th scope="col">COUNTY CODE</th><th scope="col">COUNTY</th><th scope="col">COOP LEA</th><th scope="col">COOP NAME</th>
+		</tr><tr>
+			<td>5301000</td><td>EAST END SCHOOL DISTRICT</td><td>53</td><td>PERRY</td><td>1520000</td><td>ARCH FORD EDUCATION SERVICE COOPERATIVE</td>
+		</tr><tr class="alt">
+			<td>5303000</td><td>PERRYVILLE SCHOOL DISTRICT</td><td>53</td><td>PERRY</td><td>1520000</td><td>ARCH FORD EDUCATION SERVICE COOPERATIVE</td>
+		</tr><tr>
+			<td>5440700</td><td>DELTA PREPARATORY SCHOOLS</td><td>54</td><td>PHILLIPS</td><td>5420000</td><td>GREAT RIVERS EDUCATION SERVICE COOPERATIVE</td>
+		</tr><tr class="alt">
+			<td>5602000</td><td>HARRISBURG SCHOOL DISTRICT</td><td>56</td><td>POINSETT</td><td>5620000</td><td>CROWLEY&#39;S RIDGE EDUCATIONAL SERVICE COOPERATIVE</td>
+		</tr><tr>
+			<td>5605000</td><td>TRUMANN SCHOOL DISTRICT</td><td>56</td><td>POINSETT</td><td>5620000</td><td>CROWLEY&#39;S RIDGE EDUCATIONAL SERVICE COOPERATIVE</td>
+		</tr><tr class="alt">
+			<td>5707000</td><td>COSSATOT RIVER SCHOOL DISTRICT</td><td>57</td><td>POLK</td><td>6720000</td><td>DEQUEEN MENA EDUCATION SERVICE COOPERATIVE</td>
+		</tr><tr>
+			<td>5801000</td><td>ATKINS SCHOOL DISTRICT</td><td>58</td><td>POPE</td><td>1520000</td><td>ARCH FORD EDUCATION SERVICE COOPERATIVE</td>
+		</tr><tr class="alt">
+			<td>5802000</td><td>DOVER SCHOOL DISTRICT</td><td>58</td><td>POPE</td><td>1520000</td><td>ARCH FORD EDUCATION SERVICE COOPERATIVE</td>
+		</tr><tr>
+			<td>5804000</td><td>POTTSVILLE SCHOOL DISTRICT</td><td>58</td><td>POPE</td><td>1520000</td><td>ARCH FORD EDUCATION SERVICE COOPERATIVE</td>
+		</tr><tr class="alt">
+			<td>5805000</td><td>RUSSELLVILLE SCHOOL DISTRICT</td><td>58</td><td>POPE</td><td>1520000</td><td>ARCH FORD EDUCATION SERVICE COOPERATIVE</td>
+		</tr>
+	</table>
+</div>
+
+            
+        </div>
+        <div class="data-pager">
+            <div class="data-pager-item">
+                <span id="MainContent_pgrReport">
+                                <a id="MainContent_pgrReport_ctl00_lnkFirst" href="/statewide/reportlist/Districts/CountyListCoop.aspx?pagesize=&amp;year=&amp;search=&amp;page=1">« First</a>
+                            <a href="/statewide/reportlist/Districts/CountyListCoop.aspx?page=10">...</a>&nbsp;<a href="/statewide/reportlist/Districts/CountyListCoop.aspx?page=11">11</a>&nbsp;<span>12</span>&nbsp;<a href="/statewide/reportlist/Districts/CountyListCoop.aspx?page=13">13</a>&nbsp;<a href="/statewide/reportlist/Districts/CountyListCoop.aspx?page=14">14</a>&nbsp;<a href="/statewide/reportlist/Districts/CountyListCoop.aspx?page=15">15</a>&nbsp;<a href="/statewide/reportlist/Districts/CountyListCoop.aspx?page=16">16</a>&nbsp;<a href="/statewide/reportlist/Districts/CountyListCoop.aspx?page=17">17</a>&nbsp;<a href="/statewide/reportlist/Districts/CountyListCoop.aspx?page=18">18</a>&nbsp;<a href="/statewide/reportlist/Districts/CountyListCoop.aspx?page=19">19</a>&nbsp;<a href="/statewide/reportlist/Districts/CountyListCoop.aspx?page=20">20</a>&nbsp;&nbsp;<a href="/statewide/reportlist/Districts/CountyListCoop.aspx?page=21">...</a>&nbsp;
+                                <a id="MainContent_pgrReport_ctl02_lnkLast" href="/statewide/reportlist/Districts/CountyListCoop.aspx?pagesize=&amp;year=&amp;search=&amp;page=27">Last »</a>
+                            </span>
+            </div>
+            <div class="data-pager-item">
+                <div id="MainContent_pnlPageSize">
+	
+                    <span class="page-size-container">
+                        <span class="page-size-label">
+                            <label for="MainContent_ddlPageSize" id="MainContent_lblPageSize">Items per page:</label>
+                        </span>
+                        <span class="page-size-dropdown">
+                            <select name="ctl00$ctl00$MainContent$ddlPageSize" onchange="javascript:setTimeout(&#39;__doPostBack(\&#39;ctl00$ctl00$MainContent$ddlPageSize\&#39;,\&#39;\&#39;)&#39;, 0)" id="MainContent_ddlPageSize" class="form-select">
+		<option selected="selected" value="10">10</option>
+		<option value="50">50</option>
+		<option value="100">100</option>
+
+	</select>
+                        </span>
+                    </span>
+                
+</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Modal -->
+    <div class="modal fade" id="ShareReportModal" tabindex="-1" aria-labelledby="ShareReportModalLabel" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="ShareReportModalLabel">Share Report</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div id="modal-form-input">
+                        <div class="form-group has-feedback ">
+                            <label class="control-label" for="yourName">Your Name</label>
+                            
+                            <span data-val-controltovalidate="yourName" data-val-errormessage="Please enter a value." id="MainContent_requiredName" class="text-danger" data-val="true" data-val-evaluationfunction="RequiredFieldValidatorEvaluateIsValid" data-val-initialvalue="" style="visibility:hidden;">Please provide a name</span>
+                        </div>
+                        <div class="form-group">
+                            <label for="yourEmail">Your E-mail Address</label>
+                            
+                            <span data-val-controltovalidate="yourEmail" data-val-errormessage="Invalid Email Format" id="MainContent_regexEmailValid" class="text-danger" data-val="true" data-val-evaluationfunction="RegularExpressionValidatorEvaluateIsValid" data-val-validationexpression="\w+([-+.]\w+)*@\w+([-.]\w+)*\.\w+([-.]\w+)*" style="visibility:hidden;">Invalid Email Format</span>
+                            <span data-val-controltovalidate="yourEmail" data-val-errormessage="Please enter a value." id="MainContent_RequiredEmail" class="text-danger" data-val="true" data-val-evaluationfunction="RequiredFieldValidatorEvaluateIsValid" data-val-initialvalue="" style="visibility:hidden;">Please provide your e-mail</span>
+                        </div>
+                        <div class="form-group">
+                            <label for="recipientEmail">Recipient E-mail Address</label>
+                            
+                            <span data-val-controltovalidate="recipientEmail" data-val-errormessage="Invalid Email Format" id="MainContent_RegularExpressionValidator1" class="text-danger" data-val="true" data-val-evaluationfunction="RegularExpressionValidatorEvaluateIsValid" data-val-validationexpression="^(\s*;?\s*[0-9a-zA-Z]([-.\w]*[0-9a-zA-Z])*@([0-9a-zA-Z][-\w]*[0-9a-zA-Z]\.)+[a-zA-Z]{2,9})+\s*$" style="visibility:hidden;">Invalid Email Format</span>
+                            <span data-val-controltovalidate="recipientEmail" data-val-errormessage="Please enter a value." id="MainContent_RequiredrecipientEmail" class="text-danger" data-val="true" data-val-evaluationfunction="RequiredFieldValidatorEvaluateIsValid" data-val-initialvalue="" style="visibility:hidden;">Please provide recipient e-mail</span>
+                        </div>
+                        <div class="form-group">
+                            <label for="emailMessage">Message to Recipient </label>
+                            <textarea cols="4" id="emailMessage" class="form-control" placeholder="(optional)"></textarea>
+                        </div>
+                        <div class="form-group">
+                            <div class="g-recaptcha" data-sitekey="6Ldm2V0UAAAAACAIcQENewCoFAYVgFF-HITtiB1V" data-callback="testCaptcha" data-expired-callback="recaptchaExpired"></div>
+                            <button id="submitEmail" class="btn btn-success disabled" onclick="shareReport(event)"><i class="fas fa-envelope"></i>&nbsp;Share Report</button>
+                        </div>
+                    </div>
+                    <!--modal-input-form-->
+                    <div id="modal-success" class="NoDisplay">
+                        <p class="alert alert-success">Email was sent successfully!</p>
+                    </div>
+                    <div id="modal-failure" class="NoDisplay">
+                        <p class="alert alert-danger">Email was not sent!</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    
+    
+
+                                </main>
+                                <footer>
+                                    <p>
+                                        <a href="https://dese.ade.arkansas.gov/">
+                                            <img src="../../Content/img/DESE-Logo-with-Type.png" />
+                                        </a>
+                                    </p>
+                                    <address>
+                                        Arkansas Department of Education<br>
+                                        Four Capitol Mall, Little Rock, AR 72201<br>
+                                        Copyright ©
+                                        2026. All rights reserved.
+                                    </address>
+                                    <p>
+                                        <span id="version">Version 3.0</span>
+                                    </p>
+                                </footer>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </form>
+
+        
+
+
+
+    
+
+
+</body>
+</html>

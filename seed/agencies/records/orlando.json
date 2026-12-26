@@ -17,34 +17,243 @@
    },
    "local": {
     "status": "read",
-    "read_on": "2026-12-25",
+    "read_on": "2026-12-26",
     "looked_on": null,
     "found": null
    },
    "limits": [
     {
-     "amount": "Any amount",
+     "amount": "Up to $10,000",
      "from": 0,
+     "needs": "No quotes needed",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $10,000, up to $190,000",
+     "from": 10000,
      "needs": "Three quotes",
      "set_by": [
       "local"
      ],
      "approver": null
+    },
+    {
+     "amount": "Over $190,000, up to $500,000",
+     "from": 190000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $500,000",
+     "from": 500000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": "Board of County Commissioners"
     }
    ],
    "local_rules": [
     {
-     "id": "policy:ocf-quotes",
+     "id": "policy:ocf-small",
      "topic": "amount",
-     "text": "Up to $100,000, departments can get quotes from at least three vendors, one of them a minority- or women-owned business.",
+     "text": "Up to $10,000, the county buys on the open market with or without competition.",
      "from": null,
      "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Purchases up to $10,000 procured on the open market with or without competition.",
+     "cite": null,
+     "url": "https://www.orangecountyfl.net/Portals/0/resource%20library/vendor%20services/Procedures%20Manual%20-%20REV%2012.26%20FINAL.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:ocf-coop",
+     "topic": "contract",
+     "text": "The county can use contracts that other governments and co-ops awarded by competition. The procurement division approves each contract first.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Approval shall be at the contract level and not at the cooperative entity or agency level.",
+     "cite": null,
+     "url": "https://www.orangecountyfl.net/Portals/0/resource%20library/vendor%20services/Procedures%20Manual%20-%20REV%2012.26%20FINAL.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:ocf-nonprofits",
+     "topic": "exempt",
+     "text": "Agreements with nonprofit organizations or governments need no competition.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The chief procurement official authorizes each exemption.",
+     "quote": "Agreements between the Board and non-profit organizations or governmental entities including the procurement, transfer, sale or exchange of goods and/or services.",
+     "cite": "Manual § 10, Competition Exemptions A",
+     "url": "https://www.orangecountyfl.net/Portals/0/resource%20library/vendor%20services/Procedures%20Manual%20-%20REV%2012.26%20FINAL.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:ocf-dues",
+     "topic": "exempt",
+     "text": "The county's ordinance exempts dues, subscriptions, advertisements, postage, expert witnesses, legal and medical services, art, and job training from competition.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The chief procurement official authorizes each exemption.",
+     "quote": "Procurement of dues and memberships in trade or professional organizations; accreditations; subscriptions for periodicals; advertisements; postage; paralegal services, expert witnesses, court reporters and specialized legal services",
+     "cite": "Manual § 10, Competition Exemptions B",
+     "url": "https://www.orangecountyfl.net/Portals/0/resource%20library/vendor%20services/Procedures%20Manual%20-%20REV%2012.26%20FINAL.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:ocf-utilities",
+     "topic": "exempt",
+     "text": "Water, sewer, gas, phone, internet and electric service need no competition.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The chief procurement official authorizes each exemption.",
+     "quote": "Utility services, including, but not limited to, water, sewer, gas, telephone, data, voice, fiber optic, internet and electrical utilities.",
+     "cite": "Manual § 10, Competition Exemptions I",
+     "url": "https://www.orangecountyfl.net/Portals/0/resource%20library/vendor%20services/Procedures%20Manual%20-%20REV%2012.26%20FINAL.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:ocf-resale",
+     "topic": "exempt",
+     "text": "Items bought to resell to the public need no competition.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The chief procurement official authorizes each exemption.",
+     "quote": "Items purchased for resale to the general public.",
+     "cite": "Manual § 10, Competition Exemptions G",
+     "url": "https://www.orangecountyfl.net/Portals/0/resource%20library/vendor%20services/Procedures%20Manual%20-%20REV%2012.26%20FINAL.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:ocf-coop-contract",
+     "topic": "contract",
+     "text": "A contract that a co-op or purchasing association awarded by competition can replace the county's own.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The chief procurement official authorizes each exemption.",
+     "quote": "Contracts competitively awarded by any local, state, or national governmental agency, cooperative procurement organizations or procurement associations.",
+     "cite": "Manual § 10, Competition Exemptions H",
+     "url": "https://www.orangecountyfl.net/Portals/0/resource%20library/vendor%20services/Procedures%20Manual%20-%20REV%2012.26%20FINAL.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:ocf-piggyback",
+     "topic": "contract",
+     "text": "The county can buy from another government's active contract.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The procurement division approves the contract first.",
+     "quote": "Piggyback purchases may also be made against contracts from other governmental entities provided the following criteria are met:",
+     "cite": "Manual § 10, Alternate Contract Sources C",
+     "url": "https://www.orangecountyfl.net/Portals/0/resource%20library/vendor%20services/Procedures%20Manual%20-%20REV%2012.26%20FINAL.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:ocf-state-contract",
+     "topic": "contract",
+     "text": "The county can buy any amount from a State of Florida contract without bidding.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The chief procurement official authorizes each exemption.",
+     "quote": "Purchases in any amount may be made against established State of Florida, and Federal GSA contracts without bidding, provided they are in the best interest of the County.",
+     "cite": "Manual § 10, Alternate Contract Sources B",
+     "url": "https://www.orangecountyfl.net/Portals/0/resource%20library/vendor%20services/Procedures%20Manual%20-%20REV%2012.26%20FINAL.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:ocf-gsa",
+     "topic": "contract",
+     "text": "The county can buy any amount from a federal GSA contract without bidding, if the contract is open to the county.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The chief procurement official authorizes each exemption.",
+     "quote": "Purchases in any amount may be made against established State of Florida, and Federal GSA contracts without bidding, provided they are in the best interest of the County.",
+     "cite": "Manual § 10, Alternate Contract Sources B",
+     "url": "https://www.orangecountyfl.net/Portals/0/resource%20library/vendor%20services/Procedures%20Manual%20-%20REV%2012.26%20FINAL.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:ocf-small-business",
+     "topic": "amount",
+     "text": "The county can agree a price directly with a small business it has certified, below its bid limit.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "The county may negotiate a reasonable price directly with a certified small business enterprise provided the procurement is less than the formal solicitation threshold.",
+     "cite": "County Code § 17-326(d), in Manual § 10",
+     "url": "https://www.orangecountyfl.net/Portals/0/resource%20library/vendor%20services/Procedures%20Manual%20-%20REV%2012.26%20FINAL.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:ocf-emergency",
+     "topic": "special",
+     "text": "Competition can be waived when the emergency calls for it.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "Over the bid limit, only the chief procurement official authorizes it.",
+     "quote": "the Chief Procurement Official shall have authority to waive competition requirements when the nature of the emergency dictates such action.",
+     "cite": "Manual, Emergency Procurements",
+     "url": "https://www.orangecountyfl.net/Portals/0/resource%20library/vendor%20services/Procedures%20Manual%20-%20REV%2012.26%20FINAL.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:ocf-quotes",
+     "topic": "amount",
+     "text": "Over $10,000 and up to $190,000, the county gets at least three written quotes.",
+     "from": 10000,
+     "above": true,
      "quotes": 3,
      "approver": null,
-     "quote": "up to $100,000, from at least three (3) vendors",
+     "quote": "procured via soliciting a minimum of three (3) written quotes from selected vendors.",
      "cite": null,
-     "url": "https://www.ocfl.net/Portals/0/resource%20library/vendor%20services/ProceduresManualwExhibitsREV1120-Final-CERT.pdf",
-     "read": "once"
+     "url": "https://www.orangecountyfl.net/Portals/0/resource%20library/vendor%20services/Procedures%20Manual%20-%20REV%2012.26%20FINAL.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:ocf-formal",
+     "topic": "amount",
+     "text": "Over $190,000, the procurement division takes formal bids or proposals. With federal money, the line is $250,000.",
+     "from": 190000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "All requirements exceeding $190,000 are acquired through this process",
+     "cite": null,
+     "url": "https://www.orangecountyfl.net/Portals/0/resource%20library/vendor%20services/Procedures%20Manual%20-%20REV%2012.26%20FINAL.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:ocf-board",
+     "topic": "approve",
+     "text": "Over $500,000, the Board of County Commissioners approves. That covers bids, emergencies, sole sources and exemptions.",
+     "from": 500000,
+     "above": true,
+     "quotes": null,
+     "approver": "Board of County Commissioners",
+     "quote": "Applicable to solicitations, emergencies, sole sources and exemptions over $500,000.",
+     "cite": null,
+     "url": "https://www.orangecountyfl.net/Portals/0/resource%20library/vendor%20services/Procedures%20Manual%20-%20REV%2012.26%20FINAL.pdf",
+     "read": "checked"
     }
    ],
    "disagreements": [],
@@ -113,20 +322,18 @@
    "documents": [
     {
      "label": "Orange County Procurement Procedures Manual",
-     "url": "https://www.ocfl.net/Portals/0/resource%20library/vendor%20services/ProceduresManualwExhibitsREV1120-Final-CERT.pdf",
-     "dated": "January 27, 2022",
-     "saved_as": null,
-     "read": "once"
+     "url": "https://www.orangecountyfl.net/Portals/0/resource%20library/vendor%20services/Procedures%20Manual%20-%20REV%2012.26%20FINAL.pdf",
+     "dated": "December 1, 2026",
+     "saved_as": "research/documents/orlando/orange-county-fl-procurement-procedures-manual.pdf",
+     "read": "checked"
     }
    ],
    "waiting": null,
    "notes": [
-    "The $100,000 comes from the 2022 manual. The December 2026 manual still asks for three quotes, now with one from a certified small business, and leaves the amounts to an exhibit nobody has read."
+    "The county raised its bid line from $150,000 to $190,000 in September 2025, for inflation. A 2022 manual had quotes only up to $100,000.",
+    "Buying on another government's contract isn't allowed with federal grant money."
    ],
-   "missing": [
-    "The amount above which formal bids are required, and the Board of County Commissioners' approval line. The manual points to its exhibits and the county's procurement ordinance.",
-    "Whether the county can use co-ops."
-   ],
+   "missing": [],
    "law": {
     "as": "FL county",
     "state": {

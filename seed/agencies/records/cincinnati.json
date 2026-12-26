@@ -263,6 +263,19 @@
      "read": "checked"
     },
     {
+     "id": "route:cin-mac-small",
+     "topic": "special",
+     "text": "Where Cincinnati has a contract with several suppliers, an order up to $5,000 goes to the next one in turn.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "At this level orders may be assigned to awardees under a MAC via an equitable rotation basis.",
+     "cite": "Multiple-Award Contracting Policy § E(a)(i)",
+     "url": "https://www.cincinnati-oh.gov/purchasing/purchasing-resources/multiple-award-contracting/multiple-award-contracting-policy/",
+     "read": "checked"
+    },
+    {
      "id": "policy:cin-quotes",
      "topic": "amount",
      "text": "Over $5,000 and up to $50,000, Cincinnati gets two or three quotes, asking certified small businesses first.",
@@ -276,6 +289,19 @@
      "read": "checked"
     },
     {
+     "id": "route:cin-mac-mid",
+     "topic": "special",
+     "text": "Where Cincinnati has a contract with several suppliers, an order up to $50,000 needs prices from three of them.",
+     "from": 5000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "If more than three firms have received awards under the MAC, quotes or proposals will be solicited from three awardees under the MAC based on rotation.",
+     "cite": "Multiple-Award Contracting Policy § E(a)(ii)",
+     "url": "https://www.cincinnati-oh.gov/purchasing/purchasing-resources/multiple-award-contracting/multiple-award-contracting-policy/",
+     "read": "checked"
+    },
+    {
      "id": "policy:cin-formal",
      "topic": "amount",
      "text": "At $50,000 or more, Cincinnati takes sealed bids or proposals.",
@@ -286,6 +312,19 @@
      "quote": "If the estimate of the contract value is $50,000 or more",
      "cite": null,
      "url": "https://www.cincinnati-oh.gov/purchasing/purchasing-resources/procurement-manual/",
+     "read": "checked"
+    },
+    {
+     "id": "route:cin-mac-large",
+     "topic": "special",
+     "text": "Where Cincinnati has a contract with several suppliers, an order over $50,000 needs prices from all of them.",
+     "from": 50000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "Quotes or proposals will be solicited from all awardees under the MAC for every order issued against the MAC in excess of $50,000.",
+     "cite": "Multiple-Award Contracting Policy § E(a)(iii)",
+     "url": "https://www.cincinnati-oh.gov/purchasing/purchasing-resources/multiple-award-contracting/multiple-award-contracting-policy/",
      "read": "checked"
     },
     {
@@ -338,6 +377,13 @@
      "url": "https://www.cincinnati-oh.gov/purchasing/purchasing-resources/procurement-manual/",
      "dated": "February 16, 2016",
      "saved_as": "research/documents/cincinnati/city-of-cincinnati-city-of-cincinnati-procurement-manual.pdf",
+     "read": "checked"
+    },
+    {
+     "label": "City of Cincinnati Multiple-Award Contracting Policy",
+     "url": "https://www.cincinnati-oh.gov/purchasing/purchasing-resources/multiple-award-contracting/multiple-award-contracting-policy/",
+     "dated": "January 28, 2016",
+     "saved_as": "research/documents/cincinnati/city-of-cincinnati-multiple-award-contracting-policy.pdf",
      "read": "checked"
     }
    ],

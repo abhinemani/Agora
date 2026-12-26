@@ -1,0 +1,714 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+	<meta charset="utf-8" />
+<meta http-equiv="X-UA-Compatible" content="IE=edge" />
+
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>NJ Division of Purchase and Property - Manager Program</title>
+<meta name="Keywords" content="NJ Division of Purchase and Property" />
+<meta name="Description" content="NJ Division of Purchase and Property" />
+	
+	
+	<link rel="stylesheet" href="/nj/design/bootstrap/css/bootstrap.min.css" />
+	<!--/nj/design/css/bootstrap.min.css-->
+		
+	<link href="/nj/design/css/sonj-components.css?v=2025.03.06" rel="stylesheet" type="text/css" />
+
+	<link href="/nj/design/css/site-base.css?v=2022.04.06" rel="stylesheet" type="text/css" />
+	
+	<link rel="stylesheet" type="text/css" href="/nj/design/util/slick/slick.css" />
+
+	<link rel="stylesheet" type="text/css" href="/nj/design/util/slick/slick-theme.css" />
+
+	<link href="/treasury/assets/css/treas-base.css?v=11" rel="stylesheet" type="text/css"  />
+<link href="/treasury/assets/govicons/css/govicons.min.css" rel="stylesheet" type="text/css">
+<link href="/treasury/assets/govicons2/css/govicons.min.css" rel="stylesheet" type="text/css">
+<link href="/treasury/assets/fonts/themify-icons/themify-icons.css" rel="stylesheet" type="text/css">
+<link href="/treasury/assets/fontawesome-642/css/fontawesome.css" rel="stylesheet">
+<link href="/treasury/assets/fontawesome-642/css/brands.css" rel="stylesheet">
+<link href="/treasury/assets/fontawesome-642/css/solid.css" rel="stylesheet">
+<div class="container-fluid">
+		<a id="back-to-top" href="#" class="btn btn-lg back-to-top" role="button" title=""><i class="fas fa-chevron-up"></i><br>Back<br>to top</a>
+	
+</div>
+		<link rel="stylesheet" type="text/css" href="/treasury/assets/datatable4/DataTables-1.10.18/css/jquery.dataTables.css"/>
+<link rel="stylesheet" type="text/css" href="/treasury/assets/datatable4/AutoFill-2.3.0/css/autoFill.dataTables.min.css"/>
+<link rel="stylesheet" type="text/css" href="/treasury/assets/datatable4/Buttons-1.5.2/css/buttons.dataTables.css"/>
+<link rel="stylesheet" type="text/css" href="/treasury/assets/datatable4/ColReorder-1.5.0/css/colReorder.dataTables.css"/>
+<link rel="stylesheet" type="text/css" href="/treasury/assets/datatable4/FixedColumns-3.2.5/css/fixedColumns.dataTables.css"/>
+<link rel="stylesheet" type="text/css" href="/treasury/assets/datatable4/FixedHeader-3.1.4/css/fixedHeader.dataTables.css"/>
+<link rel="stylesheet" type="text/css" href="/treasury/assets/datatable4/KeyTable-2.4.0/css/keyTable.dataTables.css"/>
+<link rel="stylesheet" type="text/css" href="/treasury/assets/datatable4/Responsive-2.2.2/css/responsive.dataTables.css"/>
+<link rel="stylesheet" type="text/css" href="/treasury/assets/datatable4/RowGroup-1.0.3/css/rowGroup.dataTables.css"/>
+<link rel="stylesheet" type="text/css" href="/treasury/assets/datatable4/RowReorder-1.2.4/css/rowReorder.dataTables.css"/>
+<link rel="stylesheet" type="text/css" href="/treasury/assets/datatable4/Scroller-1.5.0/css/scroller.dataTables.css"/>
+<link rel="stylesheet" type="text/css" href="/treasury/assets/datatable4/Select-1.2.6/css/select.dataTables.css"/>	
+
+<link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.3.1/css/all.css" integrity="sha384-mzrmE5qonljUremFsqc01SB46JvROS7bZs3IO2EmfFsd15uHvIt+Y8vEf7N7fWAU" crossorigin="anonymous">
+	
+<style type="text/css">
+	
+    <style type="text/css">
+table.display tbody tr:nth-child(even):hover td{
+    background-color: #d6e2f1 !important;
+}
+
+table.display tbody tr:nth-child(odd):hover td {
+    background-color: #d6e2f1 !important;
+}
+</style>
+
+</head>
+	
+<body data-pnav="home">
+		
+	<style>
+header.sonj li.sonj-translate >a{background: #ffffff;color:#000000!important;border-radius: .25rem;}
+header.sonj li.sonj-translate >a{color:#000000!important}
+p.disclaimer {color:#fff!important;}
+p.disclaimer >a{color:#fff!important;}
+</style>
+
+
+<header class="sonj  ">
+<div class="row justify-content-center no-gutters mx-0 px-1">
+		<div id="logo" class="col-sm-8 col-lg-4 col-xl-4">
+			<h1 class="my-2"><a href="https://nj.gov/" title="Go to NJ.gov Home"><img src="/nj/design/images/state_seal_white.png" alt="State of New Jersey Seal" title="Go to  The State of New Jersey Website">Official Site of The State of New Jersey</a></h1>
+		</div>
+		<div class=" col-sm-4 col-lg-6 col-xl-6">
+		  <div class="gov-bar text-right d-none d-lg-block"><a href="https://nj.gov/governor/" target="_blank" title="go to governor website">Governor Mikie Sherrill &bull; Lt. Governor Shirley U. Emehelu</a> </div>
+		  <ul  class="my-sm-2 my-lg-0 social statewide text-right">
+			  <li class="sonj-translate px-md-3" style="border-right:0">
+			  								<a href="#" class="" style="padding: 2px 5px; font-weight: 400;">Translate <i class="fas fa-language fa-lg"></i></a>
+			  							<div class="drop px-4 pb-3">
+			  			<div id="translate-widget-container"></div>
+			  				
+			  		<p class="disclaimer pt-3 pb-0 text-left">
+					<!--The State of NJ site may include optional links, information, services, and content from third-party websites for user convenience, such as language translation services. These translation tools are free online services that provide language translations. Users are informed that neither the State of NJ site nor its operators review or endorse any services, information, or content from third-party links.<br>
+							-->
+							<a href="https://www.nj.gov/nj/about/translator/" target="_blank">Translation Disclaimer <i class="fas fa-link"></i></a></p>
+			  				<button type="button" role="button" aria-label="Close" class="pl-0 btn btn-link float-left drop-close"  style="color:#fff"><i class="fas fa-times-circle"></i> close</button>
+			  							</div>
+						</li>
+			<li class="d-none d-lg-inline"><a href="https://nj.gov" title="go to nj state website">NJ.gov</a></li>
+			<li class="d-none d-lg-inline"><a href="https://nj.gov/nj/gov/njgov/alphaserv.html" title="go to page to check NJ services">Services</a></li>
+			<li class="d-none d-lg-inline"><a href="https://nj.gov/nj/gov/deptserv/" title="view list of all the NJ Agencies">Agencies</a></li>
+			<li><a href="https://www.nj.gov/faqs/" aria-label="Frequently asked questions" title="Visit Frequently asked questions website"><span aria-hidden="true">FAQs</span><span class="sr-only">Frequently Asked Questions</span></a>
+
+
+			<!-- Add sign up header menu item -->
+						<li class="sonj-updates">
+							<a href="https://nj.gov/subscribe/" id="updates-label"  role="button" title="subscribe to get updates from NJe">Get Updates <i class="fas fa-envelope fa-lg"></i></a>
+							<div class="drop px-4 pb-3 pt-3 text-left">
+
+								
+								<div class="global-signup-header pb-5"></div>
+								<button type="button" class="pl-0 btn btn-link drop-close" style="color:#fff" role="button" aria-label="Close"><i class="fas fa-times-circle"></i> close</button>
+							</div>
+			</li>
+			<li class="sonj-search">
+				<a href="https://nj.gov/search/" id="search-label"  role="button" >Search <i class="fas fa-search"></i></a>
+				<div class="drop px-4 pb-3">
+
+					
+						<div class="input-group pt-4"><label for="qt" class="visuallyhidden sr-only">Search: </label>
+							
+							<div class="input-group-append">
+								<button type="submit" class="input-group-text" aria-label="Submit Search" role="button" aria-label="Submit"><i class="fas fa-search fa-lg"></i></button>
+							</div>
+						</div>
+					</form>
+					<button type="button" class="pl-0 btn btn-link float-left drop-close"  style="color:#fff" role="button" aria-label="Close"><i class="fas fa-times-circle"></i> close</button>
+				</div>
+			</li>
+		  </ul>
+		</div>
+		</div>
+	  </header>
+	<div class="container-fluid treas-nav">
+  <div class="row justify-content-center ">
+    <div id="" class="col-12 col-xl-10">
+      <nav class="navbar diasabled-navbar-expand-lg navbar-dark x-bg-light px-0 justify-content-between"> 
+        <!-- <a class="navbar-brand" href="#">Navbar</a> -->
+        <h2 class="navbar-brand x-mr-auto diasbled-d-lg-none" href="#"><a href="//www.nj.gov/treasury/index.shtml" style="text-decoration: none" class="text-white">NJ Treasury</a></h2>
+        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation"> <span class="navbar-toggler-icon"></span></button>
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+          <ul class="navbar-nav mr-auto x-nav-pills">
+            <li class="nav-item pr-4"> <a class="nav-link" href="//www.nj.gov/treasury/">Treasury <i class="fas fa-home"></i></a> </li>
+            <li class="nav-item pr-4" data-pnav="legal"> <a class="nav-link" href="/treasury/divisions-agencies.shtml">Divisions/Agencies</a></li>  
+
+              
+            <li class="nav-item pr-4" data-pnav="legal"> <a class="nav-link" href="/treasury/legalnotices.shtml">Legal Notices</a></li>
+        
+             <li class="nav-item pr-4" data-pnav="legal"> <a class="nav-link" href="/treasury/news.shtml">Press Releases</a></li> 
+              
+              
+              
+              	  <li class="nav-item dropdown pr-4">
+        <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+          Media
+          </a>
+        <ul class="dropdown-menu" aria-labelledby="navbarDropdown PressReleases">
+			<div class="d-flex p-1">
+			  <div class="p-1">
+				<li><a class="dropdown-item" href="/treasury/media/index.shtml">Media Toolkits</a></li>
+				<li><a class="dropdown-item" href="/treasury/videos.shtml">Videos</a></li>
+                  <li><a class="dropdown-item" href="/treasury/treasury-explains.shtml">Treasury Explains</a></li>
+                  <li><a class="dropdown-item" href="/treasury/treasury250.shtml">Celebrating Treasury's Semiquincentennial</a></li>
+			  </div>
+			 </div>
+          </ul>
+      </li>
+              
+                      	  <li class="nav-item dropdown pr-4">
+        <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+          Job Opportunities
+          </a>
+        <ul class="dropdown-menu" aria-labelledby="navbarDropdown PressReleases">
+			<div class="d-flex p-1">
+			  <div class="p-1">
+				<li><a class="dropdown-item" href="/treasury/administration/job-op/index.shtml">Job Opportunities</a></li>
+				<li><a class="dropdown-item" href="/treasury/administration/job-op/intern-recruit.shtml">Internship Opportunities</a></li>
+                  
+			  </div>
+			 </div>
+          </ul>
+      </li>
+              
+
+              
+            <li class="nav-item pr-4" data-pnav="education"> <a class="nav-link leave-njgov" href="https://njfinlit.enrich.org/" target="_blank">Financial Wellness Education</a></li>
+              
+            <li class="nav-item pr-4" data-pnav="contact"> <a class="nav-link" href="/treasury/administration/workforce-engagement/index.shtml">Workforce Engagement</a></li>
+            <li class="nav-item pr-4"> <a class="nav-link" href="/treasury/assets/contact/contact-treas.shtml">Contact Us</a></li>
+          </ul>
+        </div>
+      </nav>
+    </div>
+  </div>
+</div>
+
+	<!-- Empty until activated See "Active" example -->
+
+	<div class="container-fluid alert alert-danger dept-alert" role="alert" id="{DEPT-CODE}-alert"> 
+	  <div class="row justify-content-center">
+		<div id="" class="col-sm-12 col-lg-12 col-xl-10">
+				
+			<div class="wrapper mb-3"><h5 align="center">Please be advised that DORES has received the following notification from the New Jersey Cybersecurity & Communications Integration Cell (NJCCIC).</h5>
+                
+                <h6>It has been reported that phishing emails are being sent by external parties to other external recipients while disguising the sender address to appear as though the emails originate from the Department of Treasury.
+Please exercise caution when opening emails claiming to be from the Department of Treasury and verify the sender's email address before responding, clicking links, or opening attachments.
+
+</h6>
+               
+                
+
+
+		  </div>
+		</div>
+	  </div>
+	</div>
+
+    <div role="region" aria-label="title">
+	<div class="container-fluid d-none d-lg-block">
+		<div class="row justify-content-center ">
+			<div id="site-name" class="department col-12 col-xl-10 py-3">
+				<h2 class=""><span class="align-middle department"> Division of Purchase and Property</span></h2>
+			</div>
+		</div>
+	</div>
+</div>
+	<div class="container-fluid treas-nav"> 
+	<div class="row justify-content-center">
+		<div id="" class="col-12 col-xl-10">
+<nav class="navbar navbar-expand-lg navbar-dark x-bg-light px-0 justify-content-between">
+  <!-- <a class="navbar-brand" href="#">Navbar</a> -->
+  <h2 class="navbar-brand x-mr-auto d-lg-none" href="//www.nj.gov/treasury/purchase/">Purchase and Property</h2>
+  <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent2" aria-controls="navbarSupportedContent2" aria-expanded="false" aria-label="Toggle navigation">
+    <span class="navbar-toggler-icon"></span>
+  </button>
+
+  <div class="collapse navbar-collapse" id="navbarSupportedContent2">
+    <ul class="navbar-nav mr-auto x-nav-pills">
+      <li class="nav-item pr-4">
+        <a class="nav-link" href="/treasury/purchase/index.shtml">Purchase and Property <i class="fas fa-home"></i></a></li>
+		
+		      	   	      	   		<li class="nav-item dropdown pr-4">
+        <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+          Vendor Information</a>
+        <ul class="dropdown-menu" aria-labelledby="navbarDropdown Vendor Information">
+                <li><a class="dropdown-item" href="/treasury/purchase/AdminCode.shtml">Administrative Code</a></li>
+				  <li><a class="dropdown-item" href="/treasury/purchase/directions.shtml">Directions</a></li>
+				  <li><a class="dropdown-item" href="/treasury/purchase/bid_op_sites.shtml">Other NJ Bid Opportunity Sites</a></li> 
+			    <li><a class="dropdown-item" href="/treasury/contract_compliance/index.shtml"> EEO Compliance</a></li>
+	            <li><a class="dropdown-item" href="/treasury/purchase/execorder134.shtml">Political Contributions Compliance</a></li>
+					   <li><a class="dropdown-item" href="/treasury/purchase/chapter92.shtml">Service Contract Requirements</a></li>                     
+        </ul>
+   	   		<li class="nav-item dropdown pr-4">
+        <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+          Agency Information </a>
+        <ul class="dropdown-menu" aria-labelledby="navbarDropdown Agency Information">
+			<div class="d-flex p-1">
+			  <div class="p-1">
+				    <li><a class="dropdown-item" href="/treasury/purchase/agency_reference_guides.shtml" target="_blank">Agency Reference Guides (State use only) </a></li>
+				  <li><a class="dropdown-item" href="#">Agency Thresholds</a>
+			       <ul class="" style="list-style: none;">
+			 <li><a class="dropdown-item" href="/treasury/purchase/adjpubbid052yr.shtml">Agency Thresholds-2 Years</a></a></li>
+			  <li><a class="dropdown-item" href="/treasury/purchase/adjpubbid05.shtml">Agency Thresholds-5 Years</a></li>
+                  <li><a class="dropdown-item" href="https://www.nj.gov/infobank/circular/cir26-02-DPP.pdf" target="_blank">DPA Threshold <i class="fa fa-file-pdf text-pdf"></i></a></li></ul>
+			   <li><a class="dropdown-item" href="/treasury/purchase/pdf/Chapter25List.pdf" target="_blank">Chapter 25 <i class="fa fa-file-pdf text-pdf"></i></a></li>
+			   <li><a class="dropdown-item" href="https://www.nj.gov/infobank/circular/" target="_blank">Circular Letters</a></li>
+			<li><a class="dropdown-item" href="/treasury/purchase/commcode.shtml">Commodity Codes</a></li> 
+				<li><a class="dropdown-item" href="/treasury/purchase/Federally-BasedContracts.shtml">Federally-Based Contracts</a></li>  
+				  <li><a class="dropdown-item" href="/treasury/purchase/pcard.shtml">Purchasing Cards</a></li>
+				 <li><a class="dropdown-item" href="/treasury/purchase/scm.shtml">State Contract Manager</a></li> 
+                 
+			 </ul>
+		  </li>
+			<li class="nav-item dropdown pr-4">
+        <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+          Cooperative Purchasing</a>
+        <ul class="dropdown-menu" aria-labelledby="navbarDropdown Cooperative Purchasing">
+			<div class="d-flex p-1">
+			  <div class="p-1">
+				  <li><a class="dropdown-item" href="/treasury/purchase/coop_agency.shtml">Cooperative Purchasing</a></li>
+				  <li><a class="dropdown-item" href="/treasury/purchase/bid_op_sites.shtml">Other NJ Bid Opportunity Sites</a>  
+				  <li><a class="dropdown-item" href="/treasury/assets/contact/purchase/coop_purchase_contactus.shtml">Contact Cooperative Purchasing</a></li>
+  					<li><a class="dropdown-item" href="/treasury/purchase/cooperativefaqs.shtml">Frequently Asked Questions</a></li>
+        </ul>
+      	   		<li class="nav-item dropdown pr-4">
+        <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+          Public Information</a>
+        <ul class="dropdown-menu" aria-labelledby="navbarDropdown Public Information">
+			<div class="d-flex p-1">
+			  <div class="p-1">
+				  <li><a class="dropdown-item" href="/treasury/purchase/solesourcewaivers.shtml">Approved Sole Source Waivers</a></li>
+				  <li><a class="dropdown-item" href="/treasury/purchase/ethics.shtml">Business Ethics Guide</a></li>
+                 <li><a class="dropdown-item" href="/treasury/purchase/doingbusiness.shtml">Doing Business</a></li>
+				  <li><a class="dropdown-item" href="/treasury/purchase/fads.shtml">Final Agency Decisions </a></li>
+				  <li><a class="dropdown-item" href="/treasury/purchase/vendorfaqs.shtml">Frequently Asked Questions</a></li>
+				  <li><a class="dropdown-item" href="/treasury/news-sandy.shtml">Integrity Monitor</a></li>	
+        </ul>
+			    <li class="nav-item pr-4">
+		       <a class="nav-link" href="/treasury/purchase/forms.shtml">Forms</a></li>
+			<li class="nav-item dropdown pr-4">
+        <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+          Distribution &amp; Support Services</a>
+        <ul class="dropdown-menu" aria-labelledby="navbarDropdown Distribution and Support Services">
+			<div class="d-flex p-1">
+			  <div class="p-1">
+				  <li><a class="dropdown-item" href="/treasury/dss/index.shtml">DSS Home Page</a></li>
+				  <li><a class="dropdown-item" href="/treasury/dss/csdssauc.shtml">Auction Information</a></li>
+					  <li><a class="dropdown-item" href="/treasury/dss/newsletter.shtml">Auction Newsletter</a></li>
+       				<li><a class="dropdown-item" href="/treasury/dss/aucdirs.shtml">Directions</a></li>
+				  	
+        </ul>	
+ <li class="nav-item pr-4">
+		       <a class="nav-link" href="/treasury/assets/contact/purchase/contact-purchase.shtml">Contact DPP</a></li>
+		          
+              </ul>
+	        </li>
+<!--       <li class="nav-item pr-4">Outreach Events {PDF}</li>	-->
+	  </ul>
+  </div>
+</nav>
+		</div>
+	</div>
+</div>
+	
+	<div class="x-container-fluid d-none d-sm-inline sticky-social">
+	<!--
+	<div class="row justify-content-end">
+		<div class="col-sm-1 p-0">
+	-->
+			
+		<!--
+		</div>
+	</div>
+	-->
+</div>
+
+
+	<!-- Empty until activated See "Active" example -->
+	<div class="container-fluid alert" role="alert" id="{DEPT-CODE}-alert" style="background-color: #fff1d0"><!-- ID can/should be used in Cookie to keep this alert closed --> 
+	  <div class="row justify-content-center">
+		<div id="" class="col-sm-12 col-lg-12 col-xl-10">
+				
+			<div class="wrapper ml-5 text-center">
+				<h4><a href="/treasury/purchase/pdf/Emergency-Contracts.pdf" target="_blank">Emergency Contracts</a> <i class="fa fa-file-pdf text-pdf"></i> </h4>
+			</div>
+		</div>
+	  </div>
+	</div>
+	<div class="container-fluid alert alert-info dept-alert mb-3">
+		<div class="row justify-content-center">
+		<div id="" class="col-sm-12 col-lg-12 col-xl-10">
+				
+			<div class="wrapper ml-5 text-center">
+				<h5><a href="/treasury/purchase/pdf/Disaster-details.pdf" target="_blank">New Jersey Stand-by Debris Contracts</a> <i class="fas fa-file-pdf text-pdf"></i></h5>
+			</div>
+		</div>
+	</div>
+	</div>	
+		
+	
+<!--  Press Releases --> 	
+	<div class="container-fluid background-white"> 
+			<div class="row x-no-gutters justify-content-center">
+				<div class="col-lg-10 col-xl-10">
+		
+			<nav aria-label="breadcrumb" role="navigation" class="breadnav hidden-sm-down">
+    		  <ol class="breadcrumb mt-0 ml-0  w-100">
+    		     <li class="breadcrumb-item"><a href="index.shtml">Home</a>
+   		      <li class="breadcrumb-item">Cooperative Purchasing</ol>
+    		  <h3>Cooperative Purchasing</h3><br>
+    		  
+    		  
+    		    The Cooperative Purchasing Program, established by legislation is the program through which the State extends specific State contracts to eligible local buying units. Cooperative Purchasing is a collaborative effort to obtain benefits in pricing, product quality and contract process efficiencies for public purchasing entities throughout the State of New Jersey.<br><br>
+	
+    		<strong> What Are The Benefits Of The Cooperative Purchasing Program?</strong><br><br>
+
+
+    		  <strong>BUYING POWER</strong> Save money by using contracts that provide for volume driven cost reductions. By adding your purchases to the State’s contract, the State gains even more leverage to get the best prices and product values. <br>
+
+    		  <br>
+<strong>SOLICITATION PROCESS CONVENIENCE</strong> Why reinvent the wheel. Save staff time and related expenses, such as advertising, printing and mailing, by using State specifications/contracts, designed by professionals who have experience and expertise with the products and services sought. Use of State contracts also ensures compliance with new State regulations such as “pay to play”. A purchase can be made by simply issuing a purchase order to the State contract vendor.
+    		 <br><br>
+
+ <strong>QUALIFIED VENDORS AND PRODUCT FLEXIBILITY</strong> A broad selection of goods and services is offered through qualified approved vendors. Many State contracts have multiple contractors to help expedite delivery needs throughout the State. 
+    		  <br><br>
+
+<strong>COMMUNICATIONS UPDATES</strong> Registrants, below, will receive regular e-updates about specific contract awards and specification development opportunities, and other helpful news on cooperative purchasing. 
+    		 <br><br>
+
+ <strong>Who May Use State Cooperative Purchasing Contracts?  </strong><br>
+The Public Purchasing Entities listed below are eligible to use State Cooperative Purchasing Contracts.
+<ul>
+				<li>Municipalities <br></li>
+<li>Counties</li>
+<li>School Districts </li>
+<li>Volunteer Fire Departments</li>
+<li>Volunteer First Aid and Rescue Squads</li>
+<li>County and State Colleges</li>
+<li>Independent Authorities</li>
+<li>Quasi-State Agencies </li>
+<li>Independent Institutions of Higher Education </li></ul>
+<br>
+
+
+
+If you are one of these entities and would like to receive important cooperative purchasing news and updates, please send your request to: njcooperative.purchasing@treas.nj.gov
+
+<br>
+<br>
+Within the email please make sure to provide:  <br>
+Name:
+                                                                                       <br>
+Title:
+<br>
+Telephone Number: 
+<br>
+Email Address:
+<br>
+Organization Name:  
+                     
+<br>
+<br>
+To search for existing State purchasing contracts, visit <a href="https://www.njstart.gov/bso/">NJSTART</a><br>
+<br>
+<strong>
+
+Distribution And Support Services Purchasing Opportunities</strong><br>
+<br>
+ Distribution and Support Services (DSS) maintains and operates a   central facility for purchasing and distributing goods throughout the State of   New Jersey, which is available to government purchasing agencies. DSS provides   expertise in quality assurance and specification development. By buying in bulk   and distributing to State agencies and other public purchasing agencies, DSS   provides significant savings to all of its government customers and to New   Jersey taxpayers. Order forms and price lists are now available on-line through   the e-portal for those who are registered. <br>
+<br>
+
+                      View <a href="/treasury/dss/index.shtml">DSS website</a><br>
+
+                      <br>
+
+                      The DSS   Customer Service Unit can be reached at 609-530-3308. <br><br>
+
+                  
+              
+              <strong> Vendor Complaints</strong><br>
+<br>
+
+<TR>
+  <TD height="64" vAlign="top">The Contract Compliance &amp; Administration Unit   (CCAU) acts as the arbiter of formal complaints filed by State agencies and   Cooperative Purchasing Entities against contractors that allegedly fail to   comply with the terms, conditions and specification of the awarded   contract. Additional information and complaint forms are available on the <a href="forms.shtml">DPP   website</a>.<br>
+<br>
+
+              
+              <strong>Contact Us </strong><br>
+<br>
+
+<a href="/treasury/assets/contact/purchase/coop_purchase_contactus.shtml">Contact Cooperative Purchasing</a> with questions or information requests.
+                  </TR>
+                
+              
+              &nbsp;
+    		  
+    		    </div>
+    		    </div></div>
+    		  
+    		  <p align="center">
+<div align="center"><br>Last Updated:    Tuesday, 04/15/25 </div>		
+		<footer class="footer site" >
+			
+<div class="container-fluid background-footer-content">
+  <div class="row x-no-gutters justify-content-center my-3">
+    <div class="col-lg-8 col-xl-8">
+      <div class="card-deck">
+        <div class="card text-center border-white" style="background-color: #284259"> 
+			<a href="//www.nj.gov/treasury/business.shtml"><img src="//www.nj.gov/treasury/assets/img/biz-mobile-footer.jpg" alt="Biz Mobile Solutions" class="rounded img-fluid max-width"/></a> </div>
+		  
+        <div class="card text-center"> <a href="//nj.gov/treasury/public_finance/p3.shtml"><img src="//www.nj.gov/treasury/assets/img/p3.jpg" alt="Public Private Partnership P3" class="rounded img-fluid max-width"/></a> </div>
+		  
+        <div class="card text-center"> <a href="https://nj.gov/getcoverednj/"><img src="//www.nj.gov/treasury/assets/img/getcoverednj.jpg" alt=" Get Covered NJ" class="rounded img-fluid max-width"/></a> </div>
+		  
+        <div class="card text-center border-white" style="background-color: #000106"> <a href="https://njfinlit.enrich.org/" target="_blank" class="leave-njgov"><img src="//www.nj.gov/treasury/assets/img/FinLitBottomLine.png" alt=" NJFinLit" class="rounded img-fluid max-width"/></a> </div>
+		  
+      </div>
+    </div>
+  </div>
+</div>
+
+		<div class="container-fluid"> 
+			<div class="row x-no-gutters justify-content-center">
+				<div class="col-lg-6 col-xl-6">
+					<h3><a href="//www.nj.gov/treasury/purchase/">Purchase</a></h3>
+<style>
+
+</style>
+					<div class="columned">
+							<ul>
+								<li><h5><a href="/treasury/purchase/index.shtml">Home</a></h5></li>
+							</ul>
+
+							<ul>
+								<li><h5><a href="">Vendor Information</a></h5>
+									<ul class="d-none d-md-flex">
+										<li><a href="/treasury/purchase/AdminCode.shtml">Administrative Code</a></li>
+									<li><a href="/treasury/purchase/directions.shtml" target="_blank">Directions</a></li>
+									<li><a href="/treasury/purchase/bid_op_sites.shtml">Other NJ Bid Opportunity Sites</a></li>
+									<li><a href="/treasury/contract_compliance/index.shtml"> EEO Compliance</a></li>
+									<li><a href="/treasury/purchase/execorder134.shtml">Political Contributions Compliance</a></li>
+									<li><a href="/treasury/purchase/chapter92.shtml">Service Contract Requirements</a></li>
+								  </ul>
+								</li>
+							</ul>
+
+							<ul>
+								<li><h5><a href="">Agency Information</a></h5>
+									<ul class="d-none d-md-flex">
+										<li><a href="#">Agency Thresholds</a>
+											<ul>
+												<li><a href="/treasury/purchase/adjpubbid052yr.shtml">Agency Thresholds-2 Years</a></li>
+												<li><a href="/treasury/purchase/adjpubbid05.shtml">Agency Thresholds-5 Years</a></li>
+												<li><a href="https://www.nj.gov/infobank/circular/cir26-02-DPP.pdf" target="_blank">DPA Threshold <i class="fa fa-file-pdf text-white"></i></a></li>											
+											</ul>
+										</li>
+										<li><a href="/treasury/purchase/pdf/Chapter25List.pdf" target="_blank">Chapter 25 <i class="fa fa-file-pdf text-white"></i></a></li>
+										<li><a href="https://www.nj.gov/infobank/circular/circindx.htm" target="_blank">Circular Letters</a></li>
+										<li><a href="/treasury/purchase/commcode.shtml">Commodity Codes</a></li> 
+										<li><a href="/treasury/purchase/Federally-BasedContracts.shtml">Federally-Based Contracts</a></li>
+										<li><a href="/treasury/purchase/pcard.shtml">Purchasing Cards</a></li>
+                                      	<li><a href="/treasury/purchase/scm.shtml" target="_blank">State Contract Manager</a></li>
+									</ul>
+								</li>
+							</ul>
+
+							<ul>
+								<li><h5><a href="">Cooperative Purchasing</a></h5>
+											<ul class="d-none d-md-flex">
+					  			    <li><a href="/treasury/purchase/coop_agency.shtml">Cooperative Purchasing Home Page</a></li>
+									<li><a href="/treasury/purchase/bid_op_sites.shtml">Other NJ Bid Opportunity Sites</a></li>
+									<li><a href="/treasury/assets/contact/purchase/coop_purchase_contactus.shtml">Contact Cooperative Purchasing</a></li>
+									<li><a href="/treasury/purchase/cooperativefaqs.shtml">Cooperative FAQ</a></li>
+									</ul>
+								</li>
+							</ul>
+
+							<ul>
+								<li><h5>Public Information</h5>
+									<ul class="d-none d-md-flex">
+										<li><a href="/treasury/purchase/solesourcewaivers.shtml">Approved Sole Source Waivers</a></li>
+					  			     	<li><a href="/treasury/purchase/ethics.shtml">Business Ethics Guide</a></li>
+										<li><a href="/treasury/purchase/doingbusiness.shtml">Doing Business</a></li>
+										<li><a href="/treasury/purchase/fads.shtml">Final Agency Decisions</a>	</li>
+										<li><a href="/treasury/purchase/vendorfaqs.shtml" target="_blank">Frequently Asked Questions</a></li>
+										<li><a href="/treasury/news-sandy.shtml">Integrity Monitor</a></li>
+									</ul>
+								</li>
+							</ul>
+
+							<ul>
+								<li><h5><a href="/treasury/purchase/forms.shtml">Forms</a></h5>
+								</li>
+							</ul>
+
+							<ul>
+								<li><h5><a href="/treasury/dss/index.shtml">Distribution &amp; Support Services</a></h5>
+									<ul>
+										<li><a href="/treasury/dss/index.shtml">DSS Home Page</a></li>
+										<li><a href="/treasury/dss/csdssauc.shtml">Auction Information</a></li>
+										<li><a href="/treasury/dss/newsletter.shtml">Auction Newsletter</a></li>
+										<li><a href="/treasury/dss/aucdirs.shtml">Directions</a></li>
+										
+									</ul>
+								</li>
+							</ul>
+									<ul>
+								<li><h5><a href="/treasury/assets/contact/purchase/contact-purchase.shtml">Contact DPP</a></h5>
+								</li>
+							</ul>
+										<ul class="statewide d-inline-block">
+									<li><h5>Rules &amp; Authority</h5></li>
+									<li><a href="//www.nj.gov/treasury/rulesamend.shtml">Proposed Rules</a></li>
+									<li><a href="//www.nj.gov/treasury/reports.shtml">Reports</a></li>
+									<li><a href="//www.nj.gov/treasury/assets/contact/contact-treascomments.shtml">Rule Comments</a></li>
+									<li><a href="//www.nj.gov/treasury/purchase/rules.shtml">Rule e-Notification</a></li>
+									<li><a href="//www.nj.gov/treasury/statutes.shtml">Statutes & Rules</a></li>
+							</ul>
+						
+						
+			</div>
+				</div>
+				 <div class="col-lg-2 col-xl-2">
+					
+<h3>Treasury</h3>
+<ul class="statewide d-inline-block float-left mr-1 mr-sm-5 mr-lg-0">
+  <li><a href="//www.nj.gov/treasury/">State Treasurer - Aaron Binder</a></li>
+  <li><a href="//www.nj.gov/treasury/">Treasury Home</a></li>
+  <li><a href="//www.nj.gov/treasury/legalnotices.shtml">Legal Notices</a></li>
+  <li><a href="//www.nj.gov/treasury/news.shtml">Press Releases</a></li>
+  <li><a href="//www.nj.gov/treasury/socialmedia.shtml">Moderation Policy</a></li>
+  <li><a href="//www.nj.gov/treasury/administration/job-op/index.shtml">Job Opportunities</a></li>
+  <li><a href="//njfinlit.enrich.org/">Financial Wellness Education</a></li>    
+  <li><a href="//www.nj.gov/treasury/assets/contact/contact-treas.shtml">Contact Treasury</a></li>
+</ul>
+
+				</div>
+				<div class="col-lg-2 col-xl-2">
+										<h3>Statewide</h3>
+					<ul class="statewide d-inline-block float-left mr-1 mr-sm-5 mr-lg-0">
+							<li><a href="//www.nj.gov/governor/" aria-label="Governor Mikie Sherrill:Statewide">Governor Mikie Sherrill</a></li>
+								<li><a href="//www.nj.gov/governor/" aria-label="Lt. Governor :Statewide">Lt. Governor Shirley U. Emehelu</a></li>
+							<li><a href="//www.nj.gov">NJ.gov</a></li>
+							<li><a href="/nj/gov/deptserv/alphaserv.shtml">Services</a></li>
+							<li><a href="/nj/gov/deptserv/">Agencies</a></li>
+							<li><a href="//www.nj.gov/faqs/" aria-label="FAQs:Statewide">FAQs</a></li>
+							<li><a href="/nj/feedback.shtml">Contact Us</a></li>
+							<li><a href="/nj/privacy.shtml">Privacy Notice</a></li>
+							<li><a href="/nj/legal.shtml">Legal Statement &amp; Disclaimers </a></li>
+							<li><a href="/nj/accessibility.shtml">Accessibility Statement</a></li>
+					</ul>
+					<img src="/nj/design/images/digital-nj.png" alt=" Digital NJ Logo (the letters N and J with the sillouette of the state of New Jersey knocked out)" class="digital-nj img-fluid max-width  float-left "/>
+				</div>
+			</div>
+		</div>
+	</footer>
+	 
+		<footer class="sonj" >
+		<div class="container-fluid"> 
+			<div class="row no-gutters justify-content-center">
+				<div class="col-sm-3 col-xl-2">
+	<a href="//www.nj.gov/treasury/administration/grau/" class="mb-4 mr-4 d-inline-block  float-left"><img src="//nj.gov/nj/design/images/opra.png"  alt="Open Public Records Act (OPRA)" class="opra" /></a>
+
+										<div class="row col">
+						<a href="https://my.nj.gov/" class="mb-4 d-inline-block float-left">
+							<img src="/nj/design/images/myNJ.png"  alt="My New Jersey Portal" class="mynj" height="38" />
+						</a>
+					</div> 
+				</div>
+				<div class="col-sm-9 col-xl-8  text-right">
+					
+					Copyright &copy; State of New Jersey, 1996-					
+					
+					
+				    <noscript>
+						2019</noscript>
+					Department of the Treasury<br>
+				  Division of Purchase &amp; Property<br>
+				  Procurement Bureau<br>
+				  P. O. Box 230<br>
+			    Trenton, NJ 08625-0230				</div>
+			</div>
+			<div class="row no-gutters justify-content-center">
+				<div class="col-12 col-xl-10  text-right">Site Maintained by Division of Revenue and Enterprise Services</div>
+			</div>
+		</div>
+	</footer>
+	 
+	
+
+	<!-- HTML5 shim and Respond.js for IE8 support of HTML5 elements and media queries -->
+	<!--[if lt IE 9]>
+			
+			
+	<![endif]-->
+	<!-- Bootstrap core JavaScript -->
+	<!-- ================================================== -->
+	
+	<!-- /nj/design/js/jquery-3.3.1.min.js --> 
+	
+	<!-- /nj/design/js/bootstrap.bundle.min.js -->
+	<!-- new addition --> 
+	
+	
+	<!-- Font Awesome -->
+	
+	<!----> <!-- integrity="sha384-8iPTk2s/jMVj81dnzb/iFR2sdA7u06vHJyyLlAd4snFpCl/SnyUjRrbdJsw1pGIl" crossorigin="anonymous"></script>-->
+	<!-- IE10 viewport hack for Surface/desktop Windows 8 bug -->
+	
+	
+	
+
+	
+	
+	
+	
+	
+	
+	
+	
+
+	<link rel="stylesheet" href="//cdnjs.cloudflare.com/ajax/libs/highlight.js/9.12.0/styles/default.min.css">
+
+ 
+	<!-- jQuery --> 
+
+
+
+
+<!-- NEW SITEIMPROVE SCRIPT -->
+
+ 
+
+   
+ 
+	
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+		
+<!-- jQuery --> 
+<!-- Bootstrap Core JavaScript --> 
+	 
+</body>
+</html>

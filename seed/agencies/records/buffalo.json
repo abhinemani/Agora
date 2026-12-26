@@ -611,6 +611,84 @@
      "read": "checked"
     },
     {
+     "id": "route:nft-state",
+     "topic": "contract",
+     "text": "The authority can award on a state or county contract price with no more competition.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Contracts may be awarded based on the state or county contract price without additional competitive procedures.",
+     "cite": "Article 16",
+     "url": "https://metro.nfta.com/sites/default/files/DocLibMediaFileUpload/Procurement%20Info/Procurement%20Guidelines%202024.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:nft-gsa",
+     "topic": "contract",
+     "text": "The authority can award on a federal contract price where GSA allows it.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Contracts may be awarded based on the federal contract price when allowed by the GSA.",
+     "cite": "Article 16",
+     "url": "https://metro.nfta.com/sites/default/files/DocLibMediaFileUpload/Procurement%20Info/Procurement%20Guidelines%202024.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:nft-small-firms",
+     "topic": "exempt",
+     "text": "The board can waive competition to buy from a small business or a certified minority- or women-owned one, or to buy recycled goods, up to $500,000.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The board waives competition by a two-thirds vote of those present.",
+     "quote": "the Board may waive competition for the purchase of goods or services from small business concerns or those certified as minority or women-owned business enterprises, or goods or technology that are recycled or remanufactured, in an amount not-to-exceed $500,000.00",
+     "cite": "Article 25.A",
+     "url": "https://metro.nfta.com/sites/default/files/DocLibMediaFileUpload/Procurement%20Info/Procurement%20Guidelines%202024.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:nft-veterans",
+     "topic": "exempt",
+     "text": "The board can waive competition to buy from a certified business owned by a disabled veteran, up to $750,000.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "the Board may waive competition for the purchase of commodities or services from certified SDVOBs in an amount not to exceed $750,000",
+     "cite": "Article 25.B",
+     "url": "https://metro.nfta.com/sites/default/files/DocLibMediaFileUpload/Procurement%20Info/Procurement%20Guidelines%202024.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:nft-professional",
+     "topic": "exempt",
+     "text": "Professional services are competed, unless the board waives it.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "The selection of professional service contractors shall be on a competitive basis, except that the Board may waive competition by a two-thirds vote of the Members in attendance",
+     "cite": "Article 18.C",
+     "url": "https://metro.nfta.com/sites/default/files/DocLibMediaFileUpload/Procurement%20Info/Procurement%20Guidelines%202024.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:nft-emergency",
+     "topic": "special",
+     "text": "Senior staff can declare an emergency and award at once.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "Department heads approve up to $14,999, the executive director up to $150,000, and the Board's chair above that.",
+     "quote": "are authorized to declare an emergency or exigency and to make awards not to exceed Fourteen Thousand Nine Hundred Ninety-Nine Dollars ($14,999), per occurrence",
+     "cite": "Article 23.A",
+     "url": "https://metro.nfta.com/sites/default/files/DocLibMediaFileUpload/Procurement%20Info/Procurement%20Guidelines%202024.pdf",
+     "read": "checked"
+    },
+    {
      "id": "policy:nft-quotes",
      "topic": "amount",
      "text": "From $5,000 to $50,000, the authority gets at least three written quotes.",
@@ -688,6 +766,13 @@
      "url": "https://elements.nfta.com/media/stpatulz/procurement-guidelines-of-nfta-and-nftm-effective-4-24-24.pdf",
      "dated": "April 24, 2024",
      "saved_as": "research/documents/buffalo/niagara-frontier-transportation-authority-procurement-guidelines-of-nfta-and-nftm.pdf",
+     "read": "checked"
+    },
+    {
+     "label": "Niagara Frontier Transportation Authority Procurement Guidelines",
+     "url": "https://metro.nfta.com/sites/default/files/DocLibMediaFileUpload/Procurement%20Info/Procurement%20Guidelines%202024.pdf",
+     "dated": "April 24, 2024",
+     "saved_as": "research/documents/buffalo/niagara-frontier-transportation-authority-procurement-guidelines-2024-metro-site-copy.pdf",
      "read": "checked"
     }
    ],

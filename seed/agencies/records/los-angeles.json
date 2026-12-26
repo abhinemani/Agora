@@ -734,6 +734,71 @@
      "read": "checked"
     },
     {
+     "id": "route:oco-services",
+     "topic": "amount",
+     "text": "A service that costs $75,000 or less over the contract's life needs one written quote, not a solicitation.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Contracts $75,000 or less over Minimum of one written quote",
+     "cite": "Manual § 3.3-109(1)(a)",
+     "url": "https://cpo.oc.gov/sites/cpo/files/2026-07/2026-Contract-Policy-Manual_July.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:oco-sole",
+     "topic": "special",
+     "text": "A purchase can skip competition when clear and convincing evidence shows only one source.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The board of supervisors approves goods over $250,000 a year, and services or equipment over $75,000.",
+     "quote": "A Sole Source procurement may only be used when there is clear and convincing evidence that only one source exists to fulfill the County’s requirements",
+     "cite": "Manual § 4.5-101(1)",
+     "url": "https://cpo.oc.gov/sites/cpo/files/2026-07/2026-Contract-Policy-Manual_July.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:oco-emergency",
+     "topic": "special",
+     "text": "Bidding can be waived when residents' welfare is at stake or the county would suffer serious hardship.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The county procurement officer or the department's purchasing agent waives bidding. Over $200,000, the department reports a service to the board of supervisors afterward.",
+     "quote": "these requirements may be waived by the County Procurement Officer or Deputy Procurement Agent",
+     "cite": "Manual §§ 3.1-113, 3.3-122",
+     "url": "https://cpo.oc.gov/sites/cpo/files/2026-07/2026-Contract-Policy-Manual_July.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:oco-coop-contract",
+     "topic": "contract",
+     "text": "The county can use another public body's contract, with its prices and terms.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The board of supervisors approves at the same amounts as any other purchase.",
+     "quote": "The County Procurement Office may authorize and make use of cooperative contracts and programs including the pricing, terms and conditions of the contract of another public entity",
+     "cite": "Manual § 4.7-104(1)",
+     "url": "https://cpo.oc.gov/sites/cpo/files/2026-07/2026-Contract-Policy-Manual_July.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:oco-opportunity",
+     "topic": "special",
+     "text": "The county can move fast on goods for sale far below the usual price.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "An “Opportunity Buy” is a situation where necessary commodities are for sale at significantly",
+     "cite": "Manual § 3.1-119",
+     "url": "https://cpo.oc.gov/sites/cpo/files/2026-07/2026-Contract-Policy-Manual_July.pdf",
+     "read": "checked"
+    },
+    {
      "id": "policy:oco-two",
      "topic": "amount",
      "text": "Over $10,000 and up to $25,000, the county gets two written quotes for goods.",
@@ -762,14 +827,14 @@
     {
      "id": "policy:oco-board",
      "topic": "approve",
-     "text": "The board of supervisors approves service contracts over $200,000 a year, by a 2020 manual.",
+     "text": "The board of supervisors approves a service contract worth more than $200,000 in any year, and a single-source one over $75,000 a year or three years.",
      "from": 200000,
      "above": true,
      "quotes": null,
      "approver": "Board of supervisors",
-     "quote": "Board of Supervisor approval is required when the annual aggregate cost exceeds $200,000.",
+     "quote": "service contracts and/or revenue generating contracts where for any year of the contract, the annual value to any one contractor exceeds $200,000",
      "cite": null,
-     "url": "https://pw.oc.gov/sites/ocpw/files/import/data/files/117159.pdf",
+     "url": "https://cpo.oc.gov/sites/cpo/files/2026-07/2026-Contract-Policy-Manual_July.pdf",
      "read": "checked"
     }
    ],
@@ -856,11 +921,11 @@
      "read": "checked"
     },
     {
-     "label": "Orange County public works design manual",
+     "label": "Design and Construction Procurement Policy Manual",
      "url": "https://pw.oc.gov/sites/ocpw/files/import/data/files/117159.pdf",
-     "dated": "2020",
+     "dated": "2020-07-28",
      "saved_as": "research/documents/los-angeles/county-of-orange-design-and-construction-procurement-policy-manual.pdf",
-     "read": "checked"
+     "read": "once"
     },
     {
      "label": "2021 Contract Policy Manual",
@@ -896,10 +961,11 @@
     "file": "seed/rules/found/gov_ca_orange-county.json"
    },
    "notes": [
+    "Services have their own steps: one written quote up to $75,000 over the contract, and a written solicitation above it.",
     "The board also approves a goods contract with a single source over $250,000 a year or longer than three years."
    ],
    "missing": [
-    "The 2026 manual's sections on services and federal money, which weren't read.",
+    "The 2026 manual's section on federal money, which wasn't read.",
     "Another page to save by hand. Save by hand. Found by search, not read. Site rules could not be read or bar it (unreachable)",
     "Another page to save by hand. Save by hand. Found by search, not read. The site's reader rules were not checked"
    ],
@@ -4639,6 +4705,97 @@
      "approver": null,
      "quote": "CAMM will make the determination to purchase goods and services from other public agencies",
      "cite": null,
+     "url": "https://cammnet.octa.net/files/OCTA CAMM Procurement Policy Manual.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:octa-sole",
+     "topic": "special",
+     "text": "A purchase can skip competition when only one source has the item, when asking several sources brought too little competition, or when the original maker is the only source of a part.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The chief executive or the purchasing managers approve up to $100,000. The board approves more.",
+     "quote": "The item is available only from a single source.",
+     "cite": "Policy Manual V.E.1",
+     "url": "https://cammnet.octa.net/files/OCTA CAMM Procurement Policy Manual.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:octa-emergency",
+     "topic": "special",
+     "text": "A department can buy directly when life or property is at stake, or a critical service would stop at once.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The purchasing managers approve it.",
+     "quote": "a purchase immediately necessary for the preservation of life or property, or, to prevent an immediate termination of a critical Authority function or activity",
+     "cite": "Policy Manual II.O.2(b)",
+     "url": "https://cammnet.octa.net/files/OCTA CAMM Procurement Policy Manual.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:octa-coop-contract",
+     "topic": "contract",
+     "text": "The authority can buy from other public agencies, including on the state's CMAS contracts and the County of Orange's.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The board approves over $500,000.",
+     "quote": "CAMM will make the determination to purchase goods and services from other public agencies when it is in the best interest of the Authority to do so.",
+     "cite": "Policy Manual VI.D.1",
+     "url": "https://cammnet.octa.net/files/OCTA CAMM Procurement Policy Manual.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:octa-piggyback",
+     "topic": "contract",
+     "text": "The authority can take over contract options from another public agency.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "The Authority may acquire contract options through assignment by another public agency, also known as “piggybacking,”",
+     "cite": "Policy Manual VII.L",
+     "url": "https://cammnet.octa.net/files/OCTA CAMM Procurement Policy Manual.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:octa-state",
+     "topic": "contract",
+     "text": "The authority can order straight from a supplier on California's or the federal government's price schedules, without bids.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "the Authority may make these purchases directly from the vendors without competitive bidding",
+     "cite": "Policy Manual VII.L.2",
+     "url": "https://cammnet.octa.net/files/OCTA CAMM Procurement Policy Manual.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:octa-design",
+     "topic": "exempt",
+     "text": "These are competed, and judged on skill alone. Only the top firm's price is looked at.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "A&E services must be competitively solicited and evaluated based solely on technical merit",
+     "cite": "Policy Manual VII.D.2",
+     "url": "https://cammnet.octa.net/files/OCTA CAMM Procurement Policy Manual.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:octa-insurance",
+     "topic": "exempt",
+     "text": "A broker can market and buy insurance for the authority.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "The Authority may contract for services that are marketed by brokers, including but not limited to, property insurance policies and health insurance related policies.",
+     "cite": "Policy Manual VII.J",
      "url": "https://cammnet.octa.net/files/OCTA CAMM Procurement Policy Manual.pdf",
      "read": "checked"
     },

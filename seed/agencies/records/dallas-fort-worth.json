@@ -15414,6 +15414,45 @@
      "read": "checked"
     },
     {
+     "id": "route:bur-professional",
+     "topic": "exempt",
+     "text": "Burleson hires architects, engineers, accountants and other licensed professionals on qualifications, not bids.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Personal and professional services are exempted from the competitive bidding process and are procured through the use of Request for Qualification (RFQ) documents.",
+     "cite": "Procurement Procedures § 3.6",
+     "url": "https://www.burlesontx.com/DocumentCenter/View/26789",
+     "read": "checked"
+    },
+    {
+     "id": "route:bur-sole",
+     "topic": "special",
+     "text": "Burleson can skip bids for something only one source sells.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Sole-source purchases are items that are available from only one source because of patents, copyrights, secret processes, or natural monopolies",
+     "cite": "Procurement Procedures § 3.16",
+     "url": "https://www.burlesontx.com/DocumentCenter/View/26789",
+     "read": "checked"
+    },
+    {
+     "id": "route:bur-emergency",
+     "topic": "special",
+     "text": "Burleson can skip bids after a calamity, to protect health or safety, or to fix unforeseen damage to equipment or property.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The city manager agrees in writing.",
+     "quote": "A procurement necessary because of unforeseen damage to public machinery, equipment or other property.",
+     "cite": "Procurement Procedures § 3.13(c)",
+     "url": "https://www.burlesontx.com/DocumentCenter/View/26789",
+     "read": "checked"
+    },
+    {
      "id": "policy:bur-quotes",
      "topic": "amount",
      "text": "From $10,000 to $50,000, Burleson gets three or more quotes. Two vendors who decline to quote count as one quote.",
@@ -15611,6 +15650,13 @@
      "url": "https://burlesontx.com/DocumentCenter/View/35754/Policy-36---Purchasing-Policy-rev-10-16-2023",
      "dated": "October 16, 2023",
      "saved_as": "research/documents/dallas-fort-worth/city-of-burleson-council-policy-36-purchasing-policy-rev-10-16-2023.pdf",
+     "read": "checked"
+    },
+    {
+     "label": "City of Burleson Procurement Procedures",
+     "url": "https://www.burlesontx.com/DocumentCenter/View/26789",
+     "dated": "February 14, 2022",
+     "saved_as": "research/documents/dallas-fort-worth/city-of-burleson-procurement-procedures.pdf",
      "read": "checked"
     }
    ],

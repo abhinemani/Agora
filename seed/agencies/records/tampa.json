@@ -60,6 +60,110 @@
    ],
    "local_rules": [
     {
+     "id": "policy:hlb-small",
+     "topic": "amount",
+     "text": "Up to $10,000, no competition is needed, though staff compare prices where they can.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Small purchases of $10,000.00 or less shall not require competition",
+     "cite": null,
+     "url": "https://hcfl.gov/businesses/doing-business-with-hillsborough/vendors/procurement-policy/procurement-policy-chapter-3-source-selection-and-contract-formation/3-201-to-3-203",
+     "read": "checked"
+    },
+    {
+     "id": "route:hlb-sole",
+     "topic": "special",
+     "text": "Hillsborough County can skip competition when only one source can reasonably supply the item.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The director of procurement decides.",
+     "quote": "a contract may be awarded for a supply, service, or construction item without competition when the Director of Procurement determines in writing that there is only one reasonable source",
+     "cite": "Procurement Policy § 3-205",
+     "url": "https://hcfl.gov/businesses/doing-business-with-hillsborough/vendors/procurement-policy/procurement-policy-chapter-3-source-selection-and-contract-formation/3-201-to-3-203",
+     "read": "checked"
+    },
+    {
+     "id": "route:hlb-emergency",
+     "topic": "special",
+     "text": "Hillsborough County can buy at any amount in an emergency.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The county administrator or the director of procurement authorizes it.",
+     "quote": "emergency procurements in any amount when there exists an immediate or impending threat to public health, welfare, safety, or when the timely protection or preservation of public property would not be possible",
+     "cite": "Procurement Policy § 3-206(1)",
+     "url": "https://hcfl.gov/businesses/doing-business-with-hillsborough/vendors/procurement-policy/procurement-policy-chapter-3-source-selection-and-contract-formation/3-201-to-3-203",
+     "read": "checked"
+    },
+    {
+     "id": "route:hlb-renewal",
+     "topic": "exempt",
+     "text": "Hillsborough County can renew a software license and its support without competition.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The director of procurement decides, in writing.",
+     "quote": "Renewal of software licenses and associated proprietary maintenance and/or support services.",
+     "cite": "Procurement Policy § 3-208(1)(f)",
+     "url": "https://hcfl.gov/businesses/doing-business-with-hillsborough/vendors/procurement-policy/procurement-policy-chapter-3-source-selection-and-contract-formation/3-201-to-3-203",
+     "read": "checked"
+    },
+    {
+     "id": "route:hlb-governments",
+     "topic": "contract",
+     "text": "Hillsborough County can buy from another government or under an agreement with one without competition.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The director of procurement decides, in writing.",
+     "quote": "Goods and/or services provided by other government entities (cities, counties, states, colleges, universities, political subdivisions, etc.) and/or through interlocal, and intergovernmental agreements.",
+     "cite": "Procurement Policy § 3-208(1)(n)",
+     "url": "https://hcfl.gov/businesses/doing-business-with-hillsborough/vendors/procurement-policy/procurement-policy-chapter-3-source-selection-and-contract-formation/3-201-to-3-203",
+     "read": "checked"
+    },
+    {
+     "id": "route:hlb-secondhand",
+     "topic": "exempt",
+     "text": "Hillsborough County can buy used vehicles and equipment from another government without competition.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The director of procurement decides, in writing.",
+     "quote": "Purchases of secondhand vehicles, equipment, materials, and supplies from any federal, state, or local governmental unit or agency.",
+     "cite": "Procurement Policy § 3-208(1)(cc)",
+     "url": "https://hcfl.gov/businesses/doing-business-with-hillsborough/vendors/procurement-policy/procurement-policy-chapter-3-source-selection-and-contract-formation/3-201-to-3-203",
+     "read": "checked"
+    },
+    {
+     "id": "route:hlb-media",
+     "topic": "exempt",
+     "text": "Hillsborough County can buy library books and media straight from the publisher without competition.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The director of procurement decides, in writing.",
+     "quote": "Purchase of library books, reference books and materials, electronic books, audio books",
+     "cite": "Procurement Policy § 3-208(1)(x)",
+     "url": "https://hcfl.gov/businesses/doing-business-with-hillsborough/vendors/procurement-policy/procurement-policy-chapter-3-source-selection-and-contract-formation/3-201-to-3-203",
+     "read": "checked"
+    },
+    {
+     "id": "route:hlb-ads",
+     "topic": "exempt",
+     "text": "Hillsborough County can buy advertising and public notices without competition.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The director of procurement decides, in writing.",
+     "quote": "Advertising including, but not limited to, meeting notices, advertisement for solicitations, employment offerings, marketing campaigns",
+     "cite": "Procurement Policy § 3-208(1)(o)",
+     "url": "https://hcfl.gov/businesses/doing-business-with-hillsborough/vendors/procurement-policy/procurement-policy-chapter-3-source-selection-and-contract-formation/3-201-to-3-203",
+     "read": "checked"
+    },
+    {
      "id": "policy:hlb-quotes",
      "topic": "amount",
      "text": "Over $10,000 and up to $50,000, the county posts an invitation to quote.",
@@ -142,6 +246,13 @@
    },
    "documents": [
     {
+     "label": "Hillsborough County Procurement Policy, chapter 3",
+     "url": "https://hcfl.gov/businesses/doing-business-with-hillsborough/vendors/procurement-policy/procurement-policy-chapter-3-source-selection-and-contract-formation/3-201-to-3-203",
+     "dated": null,
+     "saved_as": "research/documents/tampa/hillsborough-county-procurement-policy-3-201-to-3-203.html",
+     "read": "checked"
+    },
+    {
      "label": "Hillsborough County Procurement Procedures, chapter 5",
      "url": "https://hcfl.gov/businesses/doing-business-with-hillsborough/vendors/procurement-procedures/procurement-procedures-chapter-5-price-based-procurement",
      "dated": "October 14, 2026",
@@ -159,8 +270,7 @@
    "waiting": null,
    "notes": [],
    "missing": [
-    "What a purchase of $10,000 or less needs.",
-    "The county's co-op rules, in chapter 10, and its federal money rules, in chapter 17."
+    "The county's co-op rules, in chapter 10 of its procedures."
    ],
    "law": {
     "as": "FL county",

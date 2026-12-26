@@ -46,7 +46,7 @@ const rows = new Map<string, Cells & { from: string }>();
 const counts: Record<string, { links: number; saved: number }> = {};
 for (const f of files) {
   const name = basename(f.file);
-  const list = /^Source documents - all links.*\.json$/.test(name) ? "json" : /^(source|downloads)-list\.csv$|_documents\.csv$/.test(name) ? "csv" : /Documents to download\.tsv$/.test(name) ? "tsv" : null;
+  const list = /^Source documents - all links.*\.json$/.test(name) ? "json" : /^(source|downloads)-list\.csv$|_documents\.csv$|^Sources\.csv$/.test(name) ? "csv" : /Documents to download\.tsv$/.test(name) ? "tsv" : null;
   if (!list || seen.has(f.kept_at)) continue;
   seen.add(f.kept_at);
   const entries: Cells[] =

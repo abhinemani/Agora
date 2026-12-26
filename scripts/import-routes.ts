@@ -28,6 +28,8 @@ interface Line {
 }
 interface Raw {
   gov: string;
+  /** Needed only where governments in two states share the name. */
+  state?: string;
   id: string;
   path: string;
   name: string;
@@ -76,7 +78,7 @@ const PAGE_LINES = /^\f?(.*Page \d+ of \d+|\s*(Page )?\d+|\s*(TITLE II - REVISED
 /** Printed in columns, so its layout would run them together. */
 const COLUMNS = /(^|\/)us-(2|23)-cfr-|us-fta-circulars-notice|us-fta-circular-delay|wi-(chapter|administrative-code)-/;
 const pdfText = (file: string) => {
-  const text = execFileSync("pdftotext", [...(COLUMNS.test(file) ? [] : ["-layout"]), file, "-"], { encoding: "utf8", maxBuffer: 1 << 26, stdio: ["ignore", "pipe", "ignore"] }).replace(PAGE_LINES, "");
+  const text = execFileSync("pdftotext", [...(COLUMNS.test(file) ? [] : ["-layout"]), file, "-"], { encoding: "utf8", maxBuffer: 1 << 26, stdio: ["ignore", "pipe", "ignore"] }).replace(/\u200b/g, "").replace(PAGE_LINES, "");
   // Georgia prints a number beside every line of a bill.
   if (/^\s*\d+ +LC \d+ \d+/m.test(text)) return text.replace(/^ *\d{1,3} +/gm, "");
   // So does Mississippi, with a footer on every page.
@@ -93,10 +95,18 @@ const plainText = (file: string) => {
   if (/\.html?$/.test(file)) return unmarked(text, " ");
   return file.endsWith(".xml") ? text.replace(/<[^>]*>/g, " ") : text;
 };
+/** Bills and ordinances number their lines, and the numbers fall inside sentences. The words are kept both with and without them. */
+const unnumbered = (text: string) => {
+  const lines = text.split("\n").filter((l) => l.trim());
+  const numbered = /^\s*\d{1,2}(?=\s|$)/;
+  return lines.length > 40 && lines.filter((l) => numbered.test(l)).length > lines.length * 0.6 ? `${text}\n${lines.map((l) => l.replace(numbered, "")).join("\n")}` : text;
+};
+/** Idaho's code breaks words at the end of a line. The words are kept both as printed and joined up. */
+const unbroken = (text: string) => ((text.match(/[a-z]-\n\s*[a-z]/g)?.length ?? 0) > 40 ? `${text}\n${text.replace(/([a-z])-\n\s*(?=[a-z])/g, "$1")}` : text);
 const textOf = (file: string) => {
   if (!texts.has(file)) {
     const at = docs.map((d) => join(d, file)).find((p) => existsSync(p));
-    texts.set(file, at ? flat(at.endsWith(".pdf") ? pdfText(at) : plainText(at)) : null);
+    texts.set(file, at ? flat(at.endsWith(".pdf") ? unbroken(unnumbered(pdfText(at))) : plainText(at)) : null);
   }
   return texts.get(file);
 };
@@ -138,7 +148,10 @@ for (const f of readdirSync(folder).filter((x) => x.endsWith(".json") && x !== "
     const at = r.gov.match(/^(.+?)(?: (cities|counties|schools|water districts|special districts|state agencies|colleges))?$/)!;
     const wide = STATES[at[1]] ? at : null;
     const agency = NAMES[r.gov] ?? r.gov;
-    const local = LOCAL_POLICIES.find((p) => p.agency === agency);
+    // Two states can each have an Orange County, so a shared name needs the record's own state.
+    const named = LOCAL_POLICIES.filter((p) => p.agency === agency && (!raw.state || p.state === raw.state));
+    const local = named[0];
+    if (!wide && new Set(named.map((p) => p.state)).size > 1) bad.push(`${r.id}: ${r.gov} is in ${[...new Set(named.map((p) => p.state))].join(" and ")}; give the record a state`);
     if (!wide && !local) bad.push(`${r.id}: no such government, ${r.gov}`);
     if (r.how !== "excerpt") {
       for (const l of [r, ...r.conditions, ...r.limits, ...r.papers, ...(r.approver ? [r.approver] : [])]) {

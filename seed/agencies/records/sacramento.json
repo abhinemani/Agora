@@ -250,7 +250,7 @@
     {
      "id": "policy:sac-small",
      "topic": "amount",
-     "text": "Up to $15,000, goods need no set number of quotes.",
+     "text": "Up to $15,000, nothing Sacramento buys needs a set number of quotes. The policies for goods, services and building work all say so.",
      "from": null,
      "above": false,
      "quotes": null,
@@ -274,9 +274,87 @@
      "read": "checked"
     },
     {
+     "id": "route:sac-svc-small",
+     "topic": "amount",
+     "text": "Sacramento staff can choose who does a service of $15,000 or less, with no set number of quotes.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The department’s contracts manager approves how it was bought.",
+     "quote": "Micropurchasing (Procurement of non-professional services at a cost of $15,000 or less) does not require competitive bidding",
+     "cite": "Non-Professional Services § 2.1(A)",
+     "url": "https://www.cityofsacramento.gov/content/dam/portal/city-government/policies-procedures/NonProfessionalServices.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:sac-svc-sole",
+     "topic": "special",
+     "text": "Sacramento can skip bids for a service when, after a good-faith search, only one source can do it.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The department head and the procurement manager approve it.",
+     "quote": "When the services are only available from a sole or single source based on that source’s unique capabilities.",
+     "cite": "Non-Professional Services § 3.1(B)(3)(ii)",
+     "url": "https://www.cityofsacramento.gov/content/dam/portal/city-government/policies-procedures/NonProfessionalServices.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:sac-svc-coop",
+     "topic": "contract",
+     "text": "Sacramento can buy services through a co-op or another agency’s contract that was competitively bid.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "The Contracts Manager may obtain services through competitively procured cooperative purchasing agreements or by piggybacking off of other public agencies’ competitive contracts without separate competitive bidding by the City.",
+     "cite": "Non-Professional Services § 3.1(B)(5)",
+     "url": "https://www.cityofsacramento.gov/content/dam/portal/city-government/policies-procedures/NonProfessionalServices.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:sac-svc-emergency",
+     "topic": "special",
+     "text": "Sacramento can skip bids for a service when an emergency makes bidding impractical.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The department head approves that it is an emergency.",
+     "quote": "When emergency conditions render competitive bidding impractical, and the determination of an emergency is approved by the department head.",
+     "cite": "Non-Professional Services § 3.1(B)(4)",
+     "url": "https://www.cityofsacramento.gov/content/dam/portal/city-government/policies-procedures/NonProfessionalServices.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:sac-pub-small",
+     "topic": "amount",
+     "text": "Sacramento staff can choose the contractor for public project work of $15,000 or less.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The department’s contracts manager approves how it was bought.",
+     "quote": "Micropurchasing (the procurement of public project work at a cost of $15,000 or less) does not require competitive bidding",
+     "cite": "Public Projects § 2.1(A)",
+     "url": "https://www.cityofsacramento.gov/content/dam/portal/city-government/policies-procedures/PublicProjectsPolicy.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:sac-pro-small",
+     "topic": "amount",
+     "text": "Sacramento staff can choose a professional firm for $15,000 or less, without a request for proposals.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The department’s contracts manager approves how it was bought.",
+     "quote": "the procurement of professional services at a cost of $15,000 or less) does not require the use of an RFQ or RFP",
+     "cite": "Professional Services § 2.1(A)",
+     "url": "https://www.cityofsacramento.gov/content/dam/portal/city-government/policies-procedures/ProfessionalServicesPolicy.pdf",
+     "read": "checked"
+    },
+    {
      "id": "policy:sac-three",
      "topic": "amount",
-     "text": "Over $15,000 and up to $100,000, Sacramento asks at least three suppliers for quotes.",
+     "text": "Over $15,000 and up to $100,000, Sacramento asks at least three suppliers for quotes. At least one is local, unless none can do it.",
      "from": 15000,
      "above": true,
      "quotes": 3,
@@ -287,9 +365,48 @@
      "read": "checked"
     },
     {
+     "id": "route:sac-svc-quotes",
+     "topic": "amount",
+     "text": "Sacramento asks at least three contractors for a service in this range.",
+     "from": 15000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "The Project Manager shall be responsible for soliciting at least three prospective contractors, unless the Contracts Manager documents that the non-professional services are not reasonably available from at least three contractors.",
+     "cite": "Non-Professional Services § 2.2(A)",
+     "url": "https://www.cityofsacramento.gov/content/dam/portal/city-government/policies-procedures/NonProfessionalServices.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:sac-pub-quotes",
+     "topic": "amount",
+     "text": "Sacramento asks at least three contractors to bid on public project work in this range.",
+     "from": 15000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "The Project Manager shall be responsible for soliciting bids from at least three (3) prospective contractors",
+     "cite": "Public Projects § 2.2(A)",
+     "url": "https://www.cityofsacramento.gov/content/dam/portal/city-government/policies-procedures/PublicProjectsPolicy.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:sac-pro-quotes",
+     "topic": "amount",
+     "text": "Sacramento asks at least three professional firms in this range. A formal request isn’t required.",
+     "from": 15000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "if a formal solicitation is not used, the Project Manager shall be responsible for soliciting at least three (3) prospective professional service providers",
+     "cite": "Professional Services § 2.2(A)",
+     "url": "https://www.cityofsacramento.gov/content/dam/portal/city-government/policies-procedures/ProfessionalServicesPolicy.pdf",
+     "read": "checked"
+    },
+    {
      "id": "policy:sac-formal",
      "topic": "amount",
-     "text": "Over $100,000, goods need advertised bids.",
+     "text": "Over $100,000, goods, services and building work are advertised for bids or proposals.",
      "from": 100000,
      "above": true,
      "quotes": null,
@@ -427,13 +544,32 @@
      "dated": "September 1, 2026",
      "saved_as": "research/documents/sacramento/city-of-sacramento-procurement-of-goods-policy.pdf",
      "read": "checked"
+    },
+    {
+     "label": "City of Sacramento, Non-Professional Services policy",
+     "url": "https://www.cityofsacramento.gov/content/dam/portal/city-government/policies-procedures/NonProfessionalServices.pdf",
+     "dated": "September 1, 2026",
+     "saved_as": "research/documents/sacramento/city-of-sacramento-non-professional-services.pdf",
+     "read": "checked"
+    },
+    {
+     "label": "City of Sacramento, Public Projects policy",
+     "url": "https://www.cityofsacramento.gov/content/dam/portal/city-government/policies-procedures/PublicProjectsPolicy.pdf",
+     "dated": "September 1, 2026",
+     "saved_as": "research/documents/sacramento/city-of-sacramento-public-projects-policy.pdf",
+     "read": "checked"
+    },
+    {
+     "label": "City of Sacramento, Professional Services policy",
+     "url": "https://www.cityofsacramento.gov/content/dam/portal/city-government/policies-procedures/ProfessionalServicesPolicy.pdf",
+     "dated": "September 1, 2026",
+     "saved_as": "research/documents/sacramento/city-of-sacramento-professional-services-policy.pdf",
+     "read": "checked"
     }
    ],
    "waiting": null,
    "notes": [],
-   "missing": [
-    "The city's separate policies for services and public projects. This one covers goods."
-   ],
+   "missing": [],
    "law": {
     "as": "CA municipality",
     "state": {

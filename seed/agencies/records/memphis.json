@@ -554,7 +554,7 @@
    },
    "limits": [
     {
-     "amount": "Up to $10,000",
+     "amount": "Up to $25,000",
      "from": 0,
      "needs": "Three quotes",
      "set_by": [
@@ -563,8 +563,8 @@
      "approver": null
     },
     {
-     "amount": "Over $10,000, under $100,000",
-     "from": 10000,
+     "amount": "Over $25,000, under $100,000",
+     "from": 25000,
      "needs": "A formal bid",
      "set_by": [
       "local"
@@ -585,14 +585,14 @@
     {
      "id": "policy:msc-three",
      "topic": "amount",
-     "text": "Up to $10,000, the district gets at least three quotes where it can.",
+     "text": "Up to $25,000, the district gets at least three quotes where it can.",
      "from": null,
      "above": false,
      "quotes": 3,
      "approver": null,
-     "quote": "A minimum of three (3) competitive quotes in the open market is required",
+     "quote": "All purchases of less than twenty-five thousand dollars ($25,000) may be made in the open market without newspaper notice, but shall, whenever possible, be based upon at least three (3) quotes.",
      "cite": null,
-     "url": "https://www.scsk12.org/procurement/uploads/resources/2015/Procurement%20Threshold%20Amounts%20for%20Purchases.pdf",
+     "url": "https://scsk12.org/procurement/files/2021/Procurement Services Manual v 09.01.21 - wAppendices.pdf?PID=1152",
      "read": "checked"
     },
     {
@@ -609,16 +609,81 @@
      "read": "checked"
     },
     {
+     "id": "route:msc-coop-contract",
+     "topic": "contract",
+     "text": "A co-op contract that a Tennessee local government bid is an exception to bidding.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Purchases of supplies, equipment, and services under a competitive bid issued by any municipality, county, utility district, or other local governmental unit of the state for the District (the “procuring entity”), such as applicable purchasing co-operatives",
+     "cite": "Policy 2006, Exceptions To Competitive Bidding 5",
+     "url": "https://scsk12.org/procurement/files/2021/Procurement Services Manual v 09.01.21 - wAppendices.pdf?PID=1152",
+     "read": "checked"
+    },
+    {
+     "id": "route:msc-other-school",
+     "topic": "contract",
+     "text": "The district can buy equipment on the terms of another Tennessee school district's bid.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Purchases of equipment under the same terms of a legal bid initiated by any other Local Education Agency (LEA) in Tennessee.",
+     "cite": "Policy 2006, Exceptions To Competitive Bidding 4",
+     "url": "https://scsk12.org/procurement/files/2021/Procurement Services Manual v 09.01.21 - wAppendices.pdf?PID=1152",
+     "read": "checked"
+    },
+    {
+     "id": "route:msc-professional",
+     "topic": "exempt",
+     "text": "Professional services are chosen on skill and integrity, not by bids.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "shall not be based upon competitive bids but shall be awarded on the basis of recognized expertise, competence and integrity or other unique qualities.",
+     "cite": "Policy 2006, Exceptions To Competitive Bidding 1",
+     "url": "https://scsk12.org/procurement/files/2021/Procurement Services Manual v 09.01.21 - wAppendices.pdf?PID=1152",
+     "read": "checked"
+    },
+    {
+     "id": "route:msc-sole",
+     "topic": "special",
+     "text": "Goods or services from a sole or single source are an exception to bidding.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Purchases of goods or contracts for services from sole source and single source providers",
+     "cite": "Policy 2006, Exceptions To Competitive Bidding 3",
+     "url": "https://scsk12.org/procurement/files/2021/Procurement Services Manual v 09.01.21 - wAppendices.pdf?PID=1152",
+     "read": "checked"
+    },
+    {
+     "id": "route:msc-emergency",
+     "topic": "special",
+     "text": "An approved emergency purchase can be made without a purchase order.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The director of purchasing or the superintendent's designee approves it.",
+     "quote": "may be made without a purchase order; however, these purchases shall be documented in accordance with procedures established by the Purchasing Department and approved by the Superintendent.",
+     "cite": "Policy 2006, Emergency Purchases",
+     "url": "https://scsk12.org/procurement/files/2021/Procurement Services Manual v 09.01.21 - wAppendices.pdf?PID=1152",
+     "read": "checked"
+    },
+    {
      "id": "policy:msc-formal",
      "topic": "amount",
-     "text": "Over $10,000, the district takes competitive bids.",
-     "from": 10000,
+     "text": "Over $25,000, the district takes competitive bids.",
+     "from": 25000,
      "above": true,
      "quotes": null,
      "approver": null,
-     "quote": "A purchase of goods and services in excess of $10,000 must be competitively bid.",
+     "quote": "A purchase in excess of $25,000 must be competitively bid.",
      "cite": null,
-     "url": "https://www.scsk12.org/procurement/uploads/resources/2015/Procurement%20Threshold%20Amounts%20for%20Purchases.pdf",
+     "url": "https://scsk12.org/procurement/files/2021/Procurement Services Manual v 09.01.21 - wAppendices.pdf?PID=1152",
      "read": "checked"
     },
     {
@@ -629,13 +694,15 @@
      "above": false,
      "quotes": null,
      "approver": "School board",
-     "quote": "For Board approval of $100,000 or more",
+     "quote": "Board approval is required for the purchase of items costing $100,000 or more.",
      "cite": null,
-     "url": "https://www.scsk12.org/procurement/uploads/resources/2015/Procurement%20Threshold%20Amounts%20for%20Purchases.pdf",
+     "url": "https://scsk12.org/procurement/files/2021/Procurement Services Manual v 09.01.21 - wAppendices.pdf?PID=1152",
      "read": "checked"
     }
    ],
-   "disagreements": [],
+   "disagreements": [
+    "The district's March 2021 threshold sheet and 2020 questions page start competitive bids above $10,000. Its procurement manual, revised September 1, 2021, starts them above $25,000."
+   ],
    "coops": [
     {
      "name": "Sourcewell",
@@ -700,6 +767,13 @@
    },
    "documents": [
     {
+     "label": "Memphis-Shelby County Schools Procurement Services Manual",
+     "url": "https://scsk12.org/procurement/files/2021/Procurement Services Manual v 09.01.21 - wAppendices.pdf?PID=1152",
+     "dated": "September 1, 2021",
+     "saved_as": "research/documents/memphis/memphis-shelby-county-schools-procurement-services-manual-with-appendices.pdf",
+     "read": "checked"
+    },
+    {
      "label": "Memphis-Shelby County Schools Procurement Threshold Amounts",
      "url": "https://www.scsk12.org/procurement/uploads/resources/2015/Procurement%20Threshold%20Amounts%20for%20Purchases.pdf",
      "dated": "March 19, 2021",
@@ -709,7 +783,7 @@
    ],
    "waiting": null,
    "notes": [
-    "The sheet is from March 2021. Ask whether its amounts have changed."
+    "An older sheet, from March 2021, puts the bid line at $10,000. The September 2021 manual says $25,000. Ask the procurement office which one it uses today."
    ],
    "missing": [
     "Who approves under $100,000."

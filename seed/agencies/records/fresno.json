@@ -158,7 +158,7 @@
      "approver": null
     },
     {
-     "amount": "From $5,000, up to $100,000",
+     "amount": "From $5,000, under $50,000",
      "from": 5000,
      "needs": "Three quotes",
      "set_by": [
@@ -167,17 +167,26 @@
      "approver": null
     },
     {
-     "amount": "Over $100,000, up to $172,000",
+     "amount": "From $50,000, up to $100,000",
+     "from": 50000,
+     "needs": "Quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $100,000, up to $177,000",
      "from": 100000,
-     "needs": "Three quotes",
+     "needs": "Quotes",
      "set_by": [
       "local"
      ],
      "approver": "City council"
     },
     {
-     "amount": "Over $172,000",
-     "from": 172000,
+     "amount": "Over $177,000",
+     "from": 177000,
      "needs": "A formal bid",
      "set_by": [
       "local"
@@ -196,7 +205,7 @@
      "approver": null,
      "quote": "One-time purchases under $5,000 may be made directly by departments using good business judgment.",
      "cite": null,
-     "url": "https://www.fresno.gov/wp-content/uploads/2025/08/Purchasing-Handbook-FY26-10w955.pdf",
+     "url": "https://www.fresno.gov/wp-content/uploads/2025/07/Purchasing-Handbook-FY26-10w870.pdf",
      "read": "checked"
     },
     {
@@ -209,47 +218,125 @@
      "approver": null,
      "quote": "must be reviewed and approved by the Purchasing Manager prior to",
      "cite": null,
-     "url": "https://www.fresno.gov/wp-content/uploads/2025/08/Purchasing-Handbook-FY26-10w955.pdf",
+     "url": "https://www.fresno.gov/wp-content/uploads/2025/07/Purchasing-Handbook-FY26-10w870.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:fno-coop-contract",
+     "topic": "contract",
+     "text": "The purchasing manager can join cooperative purchasing agreements. The city names state, federal, NASPO, OMNIA Partners and Sourcewell contracts as sources.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The purchasing manager reviews and approves it first.",
+     "quote": "The Fresno Municipal Code allows the Purchasing Manager to engage in cooperative purchasing agreements and piggyback purchases.",
+     "cite": "Handbook § 5",
+     "url": "https://www.fresno.gov/wp-content/uploads/2025/07/Purchasing-Handbook-FY26-10w870.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:fno-piggyback",
+     "topic": "contract",
+     "text": "The city can buy on another agency's contract.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The purchasing manager reviews and approves it first.",
+     "quote": "The Fresno Municipal Code allows the Purchasing Manager to engage in cooperative purchasing agreements and piggyback purchases.",
+     "cite": "Handbook § 5",
+     "url": "https://www.fresno.gov/wp-content/uploads/2025/07/Purchasing-Handbook-FY26-10w870.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:fno-services",
+     "topic": "amount",
+     "text": "A simple, one-time service under $50,000 can be bought on competitive quotes instead of proposals.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Departments may obtain competitive quotes for simple, one-time services under $50,000 as an alternative to conducting an RFP.",
+     "cite": "Handbook, Non-Professional Services",
+     "url": "https://www.fresno.gov/wp-content/uploads/2025/07/Purchasing-Handbook-FY26-10w870.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:fno-unique",
+     "topic": "special",
+     "text": "A service can go to one provider whose skills or experience others lack.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The city manager approves each one.",
+     "quote": "In the event that there is a service provider with unique skills, experience, fitness, familiarity or other factors enabling it to perform the proposed services, a uniquely qualified finding may be used.",
+     "cite": "Handbook, Uniquely Qualified",
+     "url": "https://www.fresno.gov/wp-content/uploads/2025/07/Purchasing-Handbook-FY26-10w870.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:fno-emergency",
+     "topic": "special",
+     "text": "The city can buy at once to protect life, health, safety or property.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "Purchasing approves every emergency purchase first.",
+     "quote": "Emergency procurement is permitted when immediate action is necessary to preserve life, health, safety, or City property, and competitive procurement procedures would cause unacceptable delay.",
+     "cite": "Handbook, Emergency Purchases",
+     "url": "https://www.fresno.gov/wp-content/uploads/2025/07/Purchasing-Handbook-FY26-10w870.pdf",
      "read": "checked"
     },
     {
      "id": "policy:fno-three",
      "topic": "amount",
-     "text": "From $5,000 to $50,000, the city gets three written quotes.",
+     "text": "From $5,000 to $50,000, the city gets three written quotes and takes the lowest.",
      "from": 5000,
      "above": false,
      "quotes": 3,
      "approver": null,
      "quote": "Three quotes must be obtained, not just requested.",
      "cite": null,
-     "url": "https://www.fresno.gov/wp-content/uploads/2025/08/Purchasing-Handbook-FY26-10w955.pdf",
+     "url": "https://www.fresno.gov/wp-content/uploads/2025/07/Purchasing-Handbook-FY26-10w870.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:fno-informal",
+     "topic": "amount",
+     "text": "From $50,000 up to $177,000, the purchasing division runs an informal bid for goods. A service in that range takes an informal request for proposals up to $100,000, and a formal one above it.",
+     "from": 50000,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Once Purchasing receives specifications, 2-3 weeks from bidding to award by Purchasing",
+     "cite": null,
+     "url": "https://www.fresno.gov/wp-content/uploads/2025/07/Purchasing-Handbook-FY26-10w870.pdf",
      "read": "checked"
     },
     {
      "id": "policy:fno-council",
      "topic": "approve",
-     "text": "The city council approves contracts for services over $100,000.",
+     "text": "The city council approves contracts for services over $100,000. For goods and public works, it approves over the formal bid limit.",
      "from": 100000,
      "above": true,
      "quotes": null,
      "approver": "City council",
      "quote": "All contracts for services exceeding $100,000 must be approved by the City Council",
      "cite": null,
-     "url": "https://www.fresno.gov/wp-content/uploads/2025/08/Purchasing-Handbook-FY26-10w955.pdf",
+     "url": "https://www.fresno.gov/wp-content/uploads/2025/07/Purchasing-Handbook-FY26-10w870.pdf",
      "read": "checked"
     },
     {
      "id": "policy:fno-formal",
      "topic": "amount",
-     "text": "Over $172,000, the city takes formal bids for goods and public works. That is the August 2024 figure, and it resets each July.",
-     "from": 172000,
+     "text": "Over $177,000, the city takes formal bids for goods and public works. That is the July 2025 figure, and it resets each July.",
+     "from": 177000,
      "above": true,
      "quotes": null,
      "approver": null,
-     "quote": "Formal = greater than $172,000*",
+     "quote": "Formal Bid Limit for purchases of product, equipment, and public work of improvement projects is $177,000.",
      "cite": null,
-     "url": "https://www.fresno.gov/wp-content/uploads/2025/08/Purchasing-Handbook-FY26-10w955.pdf",
-     "read": "once"
+     "url": "https://www.fresno.gov/wp-content/uploads/2025/07/Purchasing-Handbook-FY26-10w870.pdf",
+     "read": "checked"
     }
    ],
    "disagreements": [],
@@ -318,20 +405,19 @@
    "documents": [
     {
      "label": "City of Fresno Purchasing Handbook, fiscal year 2026",
-     "url": "https://www.fresno.gov/wp-content/uploads/2025/08/Purchasing-Handbook-FY26-10w955.pdf",
+     "url": "https://www.fresno.gov/wp-content/uploads/2025/07/Purchasing-Handbook-FY26-10w870.pdf",
      "dated": "July 2025",
-     "saved_as": "research/documents/fresno/city-of-fresno-purchasing-handbook-fy-2026.pdf",
+     "saved_as": "research/documents/fresno/city-of-fresno-purchasing-handbook-fy26-july-2025-upload.pdf",
      "read": "checked"
     }
    ],
    "waiting": null,
    "notes": [
-    "The July 2025 handbook asks for formal proposals for services over $50,000, other than professional ones. An August 2024 guide says over $100,000.",
+    "A department can keep one open purchase order a year with a supplier, up to $10,000.",
     "Local businesses get a 5% bid preference, except where federal or state money pays."
    ],
    "missing": [
-    "The city's formal bid limit as reset in July 2025 and July 2026.",
-    "Who approves goods by amount."
+    "The city's formal bid limit as reset in July 2026."
    ],
    "law": {
     "as": "CA municipality",

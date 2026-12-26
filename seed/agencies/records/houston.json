@@ -4763,7 +4763,6 @@
      "from": 100000,
      "needs": "A formal bid",
      "set_by": [
-      "state",
       "local"
      ],
      "approver": null
@@ -4795,6 +4794,71 @@
      "cite": null,
      "url": "https://cms.hccs.edu/media/hccsedu/content-assets/documents/about-us/departments-amp-offices/Procurement-Guideline-No.13-Cooperative-Contracts.pdf",
      "read": "once"
+    },
+    {
+     "id": "route:hcc-state",
+     "topic": "contract",
+     "text": "The college can buy on contracts the state already bid. That counts as competitive bidding.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "State Contract is compliant with state law requiring HCC to seek competitive bids for the purchase of an item.",
+     "cite": "Manual § 6.C",
+     "url": "https://www.hccs.edu/media/hccsedu/content-assets/documents/about-us/departments--offices/Procurement-Operations-Procedures-Manual-SE-Rv.1-(003)_8.23.2026-(1).pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:hcc-interlocal",
+     "topic": "contract",
+     "text": "The college can use another local government's competitively bid contract through an interlocal agreement. That covers the state's technology contracts too.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The chancellor approves contracts under $500,000.",
+     "quote": "allows local governments to purchase goods and services using contracts from other local governments, councils of governments, the state or state agencies that have been competitively procured.",
+     "cite": "Manual § 6.A.2",
+     "url": "https://www.hccs.edu/media/hccsedu/content-assets/documents/about-us/departments--offices/Procurement-Operations-Procedures-Manual-SE-Rv.1-(003)_8.23.2026-(1).pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:hcc-direct",
+     "topic": "exempt",
+     "text": "The college pays these directly, without a purchase order or quotes.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "the following types of purchases have been determined can be paid for using the direct payment process.",
+     "cite": "Manual § 3, Allowable Direct Payments",
+     "url": "https://www.hccs.edu/media/hccsedu/content-assets/documents/about-us/departments--offices/Procurement-Operations-Procedures-Manual-SE-Rv.1-(003)_8.23.2026-(1).pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:hcc-sole",
+     "topic": "special",
+     "text": "A purchase can go to one supplier when it needs something no other supplier can provide.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "that is unique to the requested product or service that cannot be provided by any other vendor",
+     "cite": "Manual § 5.A.1",
+     "url": "https://www.hccs.edu/media/hccsedu/content-assets/documents/about-us/departments--offices/Procurement-Operations-Procedures-Manual-SE-Rv.1-(003)_8.23.2026-(1).pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:hcc-emergency",
+     "topic": "special",
+     "text": "An emergency can bypass the usual process.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The head of procurement decides. Where the purchase would need state bidding, the board decides.",
+     "quote": "The second type is a situation that requires immediate action that may bypass local procurement requirements, but does not bypass any state requirement.",
+     "cite": "Manual § 5.B.1",
+     "url": "https://www.hccs.edu/media/hccsedu/content-assets/documents/about-us/departments--offices/Procurement-Operations-Procedures-Manual-SE-Rv.1-(003)_8.23.2026-(1).pdf",
+     "read": "checked"
     },
     {
      "id": "policy:hcc-one",
@@ -4966,6 +5030,13 @@
      "dated": "May 20, 2026",
      "saved_as": null,
      "read": "once"
+    },
+    {
+     "label": "Houston Community College Procurement Operations Procedures Manual",
+     "url": "https://www.hccs.edu/media/hccsedu/content-assets/documents/about-us/departments--offices/Procurement-Operations-Procedures-Manual-SE-Rv.1-(003)_8.23.2026-(1).pdf",
+     "dated": "September 1, 2026",
+     "saved_as": "research/documents/houston/houston-community-college-system-procurement-operations-procedures-manual-cover-dated-september-1-2026.pdf",
+     "read": "checked"
     }
    ],
    "waiting": {

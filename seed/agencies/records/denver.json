@@ -8260,7 +8260,7 @@
    },
    "local": {
     "status": "read",
-    "read_on": "2026-12-25",
+    "read_on": "2026-12-26",
     "looked_on": null,
     "found": null
    },
@@ -8322,8 +8322,8 @@
      "approver": null,
      "quote": "Small purchases up to $5,000 shall be made in a commercially prudent manner but do not require a competitive process.",
      "cite": null,
-     "url": "https://douglaspublic.ic-board.com/attachments/5e382bbf-ed0d-4868-ab43-5065f5d05d7f.pdf",
-     "read": "once"
+     "url": "https://resources.finalsite.net/images/v1717077663/dcsdk12org/eawsogvicfd7lfn26ht3/DJDistrictPurchasing0124.pdf",
+     "read": "checked"
     },
     {
      "id": "policy:dsd-staff",
@@ -8348,8 +8348,60 @@
      "approver": null,
      "quote": "If purchases are made in cooperation with federal, state, other local government units, other school districts or other approved cooperative purchasing organizations when it is in the best economic interest of the district as determined by the superintendent or designee.",
      "cite": null,
-     "url": "https://douglaspublic.ic-board.com/attachments/5e382bbf-ed0d-4868-ab43-5065f5d05d7f.pdf",
-     "read": "once"
+     "url": "https://resources.finalsite.net/images/v1717077663/dcsdk12org/eawsogvicfd7lfn26ht3/DJDistrictPurchasing0124.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:dsd-sole",
+     "topic": "special",
+     "text": "The district can go to one supplier to keep things uniform or meet a technical need.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The director of strategic sourcing authorizes it.",
+     "quote": "because of the need to maintain uniformity or to satisfy certain technical requirements, it may be appropriate to seek a product or service from a single source.",
+     "cite": "Policy DJ, Sole Source",
+     "url": "https://resources.finalsite.net/images/v1717077663/dcsdk12org/eawsogvicfd7lfn26ht3/DJDistrictPurchasing0124.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:dsd-professional",
+     "topic": "exempt",
+     "text": "The district can hire a skilled professional without a competition.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The director of strategic sourcing authorizes it.",
+     "quote": "If the service is a professional service that requires a high degree of professional skill such as engineering and architectural services, professional management or educational consulting, legal services, medical services, technology services",
+     "cite": "Policy DJ, Sole Source, item 2",
+     "url": "https://resources.finalsite.net/images/v1717077663/dcsdk12org/eawsogvicfd7lfn26ht3/DJDistrictPurchasing0124.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:dsd-parts",
+     "topic": "exempt",
+     "text": "The district can skip a competition for something that must work with a system it already has.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The director of strategic sourcing authorizes it.",
+     "quote": "If a particular product or service is required to maintain interchangeability or compatibility as part of an existing system.",
+     "cite": "Policy DJ, Sole Source, item 4",
+     "url": "https://resources.finalsite.net/images/v1717077663/dcsdk12org/eawsogvicfd7lfn26ht3/DJDistrictPurchasing0124.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:dsd-emergency",
+     "topic": "special",
+     "text": "The district can buy at any amount in an emergency.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The employee managing the emergency authorizes it.",
+     "quote": "the employee managing the emergency shall have the authority to authorize the purchase of necessary goods or services in the open market regardless of the amount of the expenditure.",
+     "cite": "Policy DJ, Emergency purchases",
+     "url": "https://resources.finalsite.net/images/v1717077663/dcsdk12org/eawsogvicfd7lfn26ht3/DJDistrictPurchasing0124.pdf",
+     "read": "checked"
     },
     {
      "id": "policy:dsd-one",
@@ -8361,8 +8413,8 @@
      "approver": null,
      "quote": "$5,001 to $10,000 - Purchases in which the estimated total of goods or services falls within this range shall require one written quote.",
      "cite": null,
-     "url": "https://douglaspublic.ic-board.com/attachments/5e382bbf-ed0d-4868-ab43-5065f5d05d7f.pdf",
-     "read": "once"
+     "url": "https://resources.finalsite.net/images/v1717077663/dcsdk12org/eawsogvicfd7lfn26ht3/DJDistrictPurchasing0124.pdf",
+     "read": "checked"
     },
     {
      "id": "policy:dsd-three",
@@ -8374,8 +8426,8 @@
      "approver": null,
      "quote": "$10,001 to $50,000 - Purchases in which the estimated total of goods or services falls within this range shall require three written quotes.",
      "cite": null,
-     "url": "https://douglaspublic.ic-board.com/attachments/5e382bbf-ed0d-4868-ab43-5065f5d05d7f.pdf",
-     "read": "once"
+     "url": "https://resources.finalsite.net/images/v1717077663/dcsdk12org/eawsogvicfd7lfn26ht3/DJDistrictPurchasing0124.pdf",
+     "read": "checked"
     },
     {
      "id": "policy:dsd-formal",
@@ -8387,8 +8439,8 @@
      "approver": null,
      "quote": "$50,001 to $500,000 - Purchases in which the estimated total cost of the goods or services falls within this range shall require a formal competitive process (RFQ or RFP).",
      "cite": null,
-     "url": "https://douglaspublic.ic-board.com/attachments/5e382bbf-ed0d-4868-ab43-5065f5d05d7f.pdf",
-     "read": "once"
+     "url": "https://resources.finalsite.net/images/v1717077663/dcsdk12org/eawsogvicfd7lfn26ht3/DJDistrictPurchasing0124.pdf",
+     "read": "checked"
     },
     {
      "id": "policy:dsd-board",
@@ -8400,8 +8452,8 @@
      "approver": "Board of Education",
      "quote": "$500,000 and greater - In addition to the formal competitive process (RFQ or RFP), the Board shall approve all single contractual purchase obligations of $500,000 or greater, and all purchases with an aggregated annual amount payable to a single vendor of $500,000 or greater.",
      "cite": null,
-     "url": "https://douglaspublic.ic-board.com/attachments/5e382bbf-ed0d-4868-ab43-5065f5d05d7f.pdf",
-     "read": "once"
+     "url": "https://resources.finalsite.net/images/v1717077663/dcsdk12org/eawsogvicfd7lfn26ht3/DJDistrictPurchasing0124.pdf",
+     "read": "checked"
     }
    ],
    "disagreements": [],
@@ -8481,8 +8533,15 @@
    "documents": [
     {
      "label": "Douglas County School District Policy DJ",
+     "url": "https://resources.finalsite.net/images/v1717077663/dcsdk12org/eawsogvicfd7lfn26ht3/DJDistrictPurchasing0124.pdf",
+     "dated": "January 24, 2023",
+     "saved_as": "research/documents/denver/douglas-county-school-district-douglas-county-school-district-policy-dj.pdf",
+     "read": "checked"
+    },
+    {
+     "label": "Douglas County School District Policy DJA",
      "url": "https://douglaspublic.ic-board.com/attachments/5e382bbf-ed0d-4868-ab43-5065f5d05d7f.pdf",
-     "dated": "August 20, 2019",
+     "dated": "September 4, 2019",
      "saved_as": null,
      "read": "once"
     }
@@ -8492,7 +8551,7 @@
     "file": "seed/rules/found/gov_co_douglas-county-school-district-re-1.json"
    },
    "notes": [
-    "The district lists a newer version of this policy, dated January 24, 2023, that Agora couldn't find. Check the amounts against it."
+    "The amounts are the January 24, 2023 version's, the same as in 2019. For construction, operation and maintenance, three quotes are enough up to $100,000, unless federal money pays."
    ],
    "missing": [],
    "law": {

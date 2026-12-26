@@ -113,7 +113,7 @@ export const LOCAL_POLICIES: LocalPolicy[] = [
       { id: "phx-coop", kind: "coop", from: null, above: false, text: "Using another government's contract takes an approved Determination Memo.", quote: "In accordance with Administrative Regulation 3.10, standard competition was waived as a result of an approved Determination Memo based on the following reason: Special Circumstances Alternative Competition.", source: PHOENIX_AGENDA },
     ],
     missing: ["The amount where Phoenix starts asking for quotes, and how many."],
-    notes: ["The charter says $5,000, adjusted over time, and its note points to City Code § 2-4(b) for today's amount. That section now says less than $32,000, but speaks of settling claims, so confirm the figure with the city. City Code § 43-10 lets one yearly ordinance authorize contracts up to $250,000."],
+    notes: ["The charter says $5,000, adjusted over time, and its note points to City Code § 2-4(b) for today's amount. That section now says less than $32,000. It speaks of settling claims, and a council report of October 7, 2026 applies the same amount to a contract. City Code § 43-10 lets one yearly ordinance authorize contracts up to $250,000."],
   },
   {
     agency: "Maricopa County", state: "AZ", entity: "county", metro: "Phoenix", read_on: READ_ON, main: MARICOPA,

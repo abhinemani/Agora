@@ -678,7 +678,7 @@ function catalogDetail(db: Db, c: CatalogContract, itemQuery: string): ContractD
     steps: steps({ program, number: c.number, supplier, kind, access, priced: priced.length, computed: computed.length, in_agora: false, hasLink, state: c.state_contract ? { code: c.state_contract.state, name: program, coop_program: TRX_PROGRAM[c.state_contract.state]?.coop_program ?? "state's cooperative purchasing program", solicitation: c.state_contract.solicitation, locals: c.state_contract.locals, preferred: c.state_contract.preferred } : undefined }),
     provenance: c.state_contract
       ? `From ${possessive(program)} public list of active contracts, retrieved ${longDate(idx.state_retrieved?.[c.coop] ?? idx.retrieved)}. ${c.state_contract.participants ? "Who may use it is the contract's own list of participating jurisdictions, read from its price list." : `Whether a contract is open to local governments is the state's own "NJ Cooperative Purchasing" flag on the contract.`}`
-      : `From ${possessive(program)} public contract directory, retrieved ${longDate(idx.retrieved)}. Terms and eligibility aren't independently verified.`,
+      : `From ${possessive(program)} public contract directory, retrieved ${longDate(idx.state_retrieved?.[c.coop] ?? idx.retrieved)}. Terms and eligibility aren't independently verified.`,
     related: (idx.contractsBySupplier.get(c.supplier) ?? [])
       .filter((x) => x.id !== c.id && !(x.end && x.end < today()))
       .slice(0, 6)

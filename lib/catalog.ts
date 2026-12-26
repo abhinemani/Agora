@@ -128,6 +128,7 @@ interface Index {
   retrieved: string;
   /** Each state contract's awarded line prices, stashed lines included, for the price-sheet check (lib/price-check.ts). */
   awarded?: Record<string, [string, number][]>;
+  /** When each source other than the November capture was read, by program name: the state programs and TXShare. */
   state_retrieved?: Record<string, string>;
   suppliers: CatalogSupplier[];
   contracts: CatalogContract[];

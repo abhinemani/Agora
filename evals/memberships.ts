@@ -1,10 +1,13 @@
 // Guard cases for the co-op table and the contracts agencies hold: the facts stay apart, a lead never counts as a yes, a
 // name missing from a list is never read as "not a member", and a short contract list is never read as a full one.
 
+import { catalogIndex } from "../lib/catalog";
 import { contractsOf, CONTRACT_LISTS, hasEnded, HELD_CONTRACTS } from "../lib/agency-contracts";
 import { getGovernment } from "../lib/directory";
 import { FACTS, MEMBER_LISTS, MEMBERSHIP_DATA, membershipsOf, metroAgencies, shownToBelong, type MembershipRow } from "../lib/memberships";
+import { programOf } from "../lib/shared-routes";
 import type { EntityType } from "../lib/types";
+import txshare from "../seed/catalog/source/txshare/contracts.json";
 import type { Case, Check } from "./cases";
 
 const is = <T>(what: string, test: (v: T) => boolean): Check => (r) => (test(r.result as T) ? null : `expected ${what}`);
@@ -83,6 +86,27 @@ export const MEMBERSHIP_CASES: Case[] = [
       is<Record<string, ReturnType<typeof contractsOf>>>("the water district's contracts open to other agencies", (v) => v.water.contracts.length === 88 && v.water.contracts.every((c) => c.others_may_use === "yes" && c.supplier && c.number && c.end)),
       is<unknown>("a proposed contract never to read as approved", () => HELD_CONTRACTS.every((c) => !/vote not (checked|shown)/.test(c.vote) || c.status !== "approved")),
       is<unknown>("a link on every contract and list, and none called complete", () => [...HELD_CONTRACTS, ...CONTRACT_LISTS].every((c) => /^https:\/\//.test(c.url)) && CONTRACT_LISTS.every((l) => l.complete !== "complete")),
+    ],
+  },
+  {
+    id: "memberships.guard.txshare",
+    task: "rules_read",
+    title: "TXShare offers only its own current contracts, with no price, and its member list is matched with care",
+    canned: {},
+    run: async () => ({ dallas: of("City of Dallas"), county: of("Denton County", "TX", "county"), denver: of("City and County of Denver", "CO"), reno: of("City of Reno"), lakeside: of("City of Lakeside") }),
+    expect: [
+      is<Rows>("Dallas, Denton County and Denver to be on TXShare's list", (v) => [v.dallas, v.county, v.denver].every((r) => row(r, "coop_txshare")?.listed.status === "yes")),
+      is<Rows>("a name two Texas cities share to stay a lead", (v) => row(v.reno, "coop_txshare")?.listed.status === "lead"),
+      is<Rows>("a city the list doesn't name to be not found, never called a non-member", (v) => row(v.lakeside, "coop_txshare")?.listed.status === "not_found"),
+      is<unknown>("every match on the list to be in the directory", () => MEMBER_LISTS.coop_txshare.members.length === 369 && MEMBER_LISTS.coop_txshare.members.every((m) => !m.id || getGovernment(m.id))),
+      is<unknown>("only contracts whose page shows them as current", () => {
+        const status = new Map(txshare.contracts.map((c) => [c.url, c.status]));
+        const held = catalogIndex().contracts.filter((c) => c.coop === "TXShare");
+        return held.length === 486 && held.every((c) => c.url && status.get(c.url) === "Current by its page's date" && c.number && c.coop_id === "coop_txshare" && !c.state_contract);
+      }),
+      is<unknown>("no TXShare price, since nobody has opened its price sheets", () => catalogIndex().offerings.every((o) => o.coop !== "TXShare")),
+      is<unknown>("Sourcewell's suppliers never listed as TXShare's", () => catalogIndex().contracts.every((c) => c.coop !== "TXShare" || !/sourcewell/i.test(catalogIndex().supplierById.get(c.supplier)?.name ?? ""))),
+      is<unknown>("its contracts to follow Texas's legal routes", () => programOf("TX", "coop_txshare")?.id === "txshare"),
     ],
   },
 ];

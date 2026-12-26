@@ -1,0 +1,17 @@
+{
+ "source": "https://www.txshare.org/available-contracts",
+ "retrieved": "2026-12-26",
+ "read": 565,
+ "contracts": 486,
+ "awards": 64,
+ "suppliers": 318,
+ "documents": 2817,
+ "numbers_from_file_names": 182,
+ "left_out": {
+  "No end date shown": 1,
+  "Ended by its page's date": 61,
+  "Page missing": 4,
+  "Check end date": 3,
+  "Sourcewell contract, not TXShare's own": 10
+ }
+}

@@ -28,6 +28,7 @@ const ABOUT: Record<string, { tagline: string; website: string }> = {
   coop_tips: { tagline: "The Interlocal Purchasing System, a purchasing cooperative run by Region 8 Education Service Center in Texas.", website: "https://www.tips-usa.com" },
   coop_buyboard: { tagline: "The Local Government Purchasing Cooperative, administered by the Texas Association of School Boards.", website: "https://www.buyboard.com" },
   coop_hgacbuy: { tagline: "The cooperative purchasing program of the Houston-Galveston Area Council, a Texas regional council of governments.", website: "https://www.hgacbuy.org" },
+  coop_txshare: { tagline: "The purchasing cooperative of the North Central Texas Council of Governments, a regional council in the Dallas–Fort Worth area.", website: "https://www.txshare.org" },
   coop_choice: { tagline: "The purchasing cooperative of the Harris County Department of Education in Texas.", website: "https://www.choicepartners.org" },
   coop_omnia: { tagline: "A national cooperative purchasing organization for public agencies.", website: "https://www.omniapartners.com" },
   coop_peppm: { tagline: "A national technology purchasing program run by the Central Susquehanna Intermediate Unit, a Pennsylvania education service agency.", website: "https://www.peppm.org" },
@@ -206,6 +207,11 @@ function stepsFor(s: ProgramSummary): string[] {
     return [
       "NASPO ValuePoint contracts reach local governments through their state: a state signs a participating addendum for each award, and its public entities may then buy under it, usually without a bid of their own. Each contract page shows which states have signed.",
       "Read the state's addendum for any limits, then order from the supplier under the master agreement and addendum numbers on your own purchase order.",
+    ];
+  if (s.coop_id === "coop_txshare")
+    return [
+      "Check whether your agency is on TXShare's list of participating organizations. If it isn't, sign TXShare's interlocal agreement, from its membership page. TXShare says it is for counties, cities and towns, districts and other political subdivisions, and nonprofits that provide governmental services, and that membership costs nothing.",
+      "Read the contract's documents, confirm that your state's law and your own rules allow the purchase, then order from the supplier under the TXShare contract number.",
     ];
   return [
     `Check that your agency is a member of ${s.name}, or register with it. Most cooperatives let any public agency join; the co-op's site has the terms.`,

@@ -26,6 +26,7 @@
     "import:ny": "tsx scripts/import-ny.ts",
     "import:epc": "tsx scripts/import-epc.ts",
     "import:oregon": "tsx scripts/import-oregon.ts",
+    "import:txshare": "tsx scripts/import-txshare.ts",
     "import:doctext": "tsx scripts/import-doctext.ts",
     "import:doc-prices": "NODE_USE_ENV_PROXY=1 tsx scripts/import-doc-prices.ts",
     "import:catalog-coops": "tsx scripts/import-catalog.ts",

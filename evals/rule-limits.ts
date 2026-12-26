@@ -7,7 +7,7 @@ import { INDEX_FILE, documentIndex } from "../scripts/document-index-build";
 import { allRoutes, deepStates, fitRoutes, limitsFor, localGovs, missingFor, routesOf, waysFor } from "../lib/buy-routes";
 import { ceilingOf, rulesFor, stateFigure } from "../lib/buying-rules";
 import { homeRuleDoubt, homeRuleIn, homeRuleOf, homeRuleStates } from "../lib/home-rule";
-import { LOCAL_POLICIES } from "../lib/local-rules";
+import { LOCAL_POLICIES, heldPolicy } from "../lib/local-rules";
 import { agenciesIn, METROS, readIn } from "../lib/metros";
 import { factIds } from "../lib/route-facts";
 import { askerFor, askerOf, askersIn, ladderOf, rungAmount, stackOf, type Ladder } from "../lib/rule-lanes";
@@ -112,7 +112,8 @@ export const RULE_LIMIT_CASES: Case[] = [
         littleton: ladder("co.city-of-littleton").note,
         valleywise: lines(ladder("az.valleywise-health")),
         renamed: [named("Jefferson County Public Library", "CO", "special_district"), named("Denver Regional Transportation District", "CO", "special_district"), named("Central Arizona Water Conservation District", "AZ", "special_district")].map((a) => a?.name).join("; "),
-        bidCells: ["az.valleywise-health", "co.city-of-arvada", "co.south-metro-fire-rescue", "tx.parkland-health-hospital-system"].filter((k) => ladder(k).grid.rows.find((r) => r.id === "local")!.cells.some((c) => c.need === "formal")).join(),
+        ellis: heldPolicy({ name: "Ellis County", state: "TX" })!.rules.filter((r) => r.kind === "quotes" || r.kind === "formal").map((r) => `${r.kind}:${r.from}:${r.quotes ?? ""}`).join(" "),
+        bidCells: ["az.valleywise-health", "co.city-of-arvada", "co.south-metro-fire-rescue", "co.centennial-water-and-sanitation-district", "tx.parkland-health-hospital-system"].filter((k) => ladder(k).grid.rows.find((r) => r.id === "local")!.cells.some((c) => c.need === "formal")).join(),
         golden: ladder("gov_co_golden").missing.join(),
         dentonCounty: lines(ladder("gov_tx_denton-county")),
         county: lines(ladder("tx.dallas-county")),
@@ -149,6 +150,7 @@ export const RULE_LIMIT_CASES: Case[] = [
       is<S>("Littleton's quote step is left to an unposted policy, and the page says it's unread", (v) => /hasn't read where it starts asking for quotes/.test(v.littleton!)),
       is<S>("Valleywise's quote steps go on past the typical bid line, to $250,000, and nothing is filled in above that", (v) => /Over \$100,000, up to \$250,000: Three quotes/.test(v.valleywise!) && /Over \$250,000: Ask purchasing/.test(v.valleywise!)),
       is<S>("a district is found by the name the directory uses, and a county's library isn't answered as the county", (v) => v.renamed === "Jefferson County Public Library; Regional Transportation District; Central Arizona Project"),
+      is<S>("Ellis County follows its September 2025 manual: one quote to $12,500, two to $100,000, then bids", (v) => v.ellis === "quotes:0:1 quotes:12500:2 formal:100000:"),
       is<S>("where no bid line was found, the picture shows no formal bid either", (v) => v.bidCells === ""),
       is<S>("Golden is unread, and the page says what was tried", (v) => /turns automated readers away/.test(v.golden!)),
       is<S>("a transit authority with a county in its name isn't answered as the county", (v) => v.dcta === "tx.denton-county-transportation-authority"),
@@ -158,7 +160,7 @@ export const RULE_LIMIT_CASES: Case[] = [
       is<S>("New Jersey's higher limit is said to be a second one, and its own law asks for quotes before a grant does", (v) => /Above that, New Jersey law does/.test(v.jerseyCity!) && /higher limit too, \$53,000\. Only with a qualified/.test(v.jerseyCity!)),
       is<S>("a saved agency finds its own rules by name, and a university gets no answer", (v) => v.cityName === "tx.city-of-dallas" && v.university === "null"),
       is<S>("every state and kind has an unbroken list of amounts", (v) => v.broken === "" && v.gaps === ""),
-      is<S>("each metro's read governments are found in its list", (v) => v.metros === "Dallas–Fort Worth 35 35 true; Denver 35 35 true; Phoenix 19 19 true"),
+      is<S>("each metro's read governments are found in its list", (v) => v.metros === "Dallas–Fort Worth 35 35 true; Denver 36 36 true; Phoenix 19 19 true"),
       is<S>("one purchase names the layer that decides", (v) => v.decides === "local, state+local, federal, state"),
       is<S>("an architect is chosen on qualifications, not sent to a bid", (v) => v.architect === "Not on price alone"),
     ],

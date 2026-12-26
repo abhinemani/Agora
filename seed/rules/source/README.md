@@ -1,8 +1,12 @@
-# The laws and codes a person saved
+# The laws, codes and policies behind the rules
 
-These PDFs were saved by a person from the official sites on December 24 and 25, 2026, because the sites don't let automated readers in or couldn't be reached from the build machine. `scripts/import-routes.ts` checks each quotation in `seed/rules/routes.json` against the document it came from. Most of the states' PDFs are the page's text with the layout simplified. Alaska's and Kansas's were made from the states' web pages because neither offers an official PDF, and Denver's §§ 20-61 to 20-69 were converted from the Word file on the code site. They show the law on the day it was saved, so check the source before relying on a figure. Older editions say so in the list.
+Every document the rules rest on that could be saved is kept here. The first table holds the ones a person saved, the second the ones downloaded from the sites that allow it.
 
-The repository is public, so read each document for personal details before adding it here. The ones below name only officials in their public role, such as the signatures on a Tennessee act.
+## Saved by a person
+
+A person saved these PDFs from the official sites on December 24 and 25, 2026, because the sites don't let automated readers in or couldn't be reached from the build machine. `scripts/import-routes.ts` checks each quotation in `seed/rules/routes.json` against the document it came from. Most of the states' PDFs are the page's text with the layout simplified. Alaska's and Kansas's were made from the states' web pages because neither offers an official PDF, and Denver's §§ 20-61 to 20-69 were converted from the Word file on the code site. They show the law on the day it was saved, so check the source before relying on a figure. Older editions say so in the list.
+
+The repository is public, so read each document for personal details, such as a private person's home address, before adding it here. People named in the ones below appear in a public role or on a public record: officials and their signatures, a business's agent, a speaker at a council meeting.
 
 | File | What it is | Source |
 |---|---|---|
@@ -12,6 +16,7 @@ The repository is public, so read each document for personal details before addi
 | `ar-act-756-2009.pdf` | Arkansas Act 756 of 2009. Its section 23 has § 14-58-104 as it stood then. The records now rest on Act 435 of 2021 and Act 107 of 2025, which wrote today's list | https://labor.arkansas.gov/wp-content/uploads/act756_2009.pdf |
 | `ar-bid-threshold-2025.pdf` | Arkansas notice raising the $35,000 bid limit to $42,921 from January 1, 2025 | https://dfa.arkansas.gov/wp-content/uploads/01012025_adjustment_notice.pdf |
 | `ar-legislative-audit-city-laws-2026.pdf` | Arkansas Legislative Audit, laws on city accounts and purchasing, December 2026 | https://arklegaudit.gov/docs/Compliance_Report_Ark_Code_Ann_014-58-101.pdf |
+| `ar-osp.pdf` | Arkansas Office of State Procurement, procurement laws and rules, 2026 | https://sas.arkansas.gov/wp-content/uploads/Procurement-Laws-and-Rules-Compilation-2026v.pdf |
 | `aurora-city-code-2-670.pdf` | Aurora City Code, § 2-670 | https://aurora.municipal.codes/Code/2-670 |
 | `aurora-city-code-2-671.pdf` | Aurora City Code, § 2-671 | https://aurora.municipal.codes/ |
 | `aurora-city-code-2-672.pdf` | Aurora City Code, § 2-672 | https://aurora.municipal.codes/Code/2-672 |
@@ -20,6 +25,7 @@ The repository is public, so read each document for personal details before addi
 | `aurora-city-code-2-676.pdf` | Aurora City Code, § 2-676 | https://aurora.municipal.codes/Code/2-676 |
 | `aurora-city-code-2-679.pdf` | Aurora City Code, § 2-679 | https://aurora.municipal.codes/Code/2-679 |
 | `dallas-city-code-ch-2-art-iv.pdf` | Dallas City Code, chapter 2, article IV | https://codelibrary.amlegal.com/codes/dallas/latest/overview |
+| `denver-code-20-61-to-20-69.docx` | The Word file from the code site that `denver-code-20-61-to-20-69.pdf` was made from | https://library.municode.com/co/denver/codes/code_of_ordinances?nodeId=TITIIREMUCO_CH20FI_ARTIVCOPUCO_DIV2PU |
 | `denver-code-20-61-to-20-69.pdf` | Denver Code of Ordinances, §§ 20-61 to 20-69. Converted from the Word file the code site offers | https://library.municode.com/co/denver/codes/code_of_ordinances?nodeId=TITIIREMUCO_CH20FI_ARTIVCOPUCO_DIV2PU |
 | `denver-code-ch-20.pdf` | Denver Code of Ordinances, chapter 20 (from § 20-64.5) | https://library.municode.com/co/denver/codes/code_of_ordinances |
 | `ga-hb-137-2025.pdf` | Georgia House Bill 137 (2025), as passed: the current § 36-91-22(a) and (g) | https://www.legis.ga.gov/api/legislation/document/20252026/238483 |
@@ -41,7 +47,10 @@ The repository is public, so read each document for personal details before addi
 | `ks-stat-19-260b.pdf` | Kansas Statutes 19-260b. Made from the state's web text | https://ksrevisor.gov/statutes/chapters/ch19/019_002_0060b.html |
 | `ks-stat-75-3317.pdf` | Kansas Statutes 75-3317. Made from the state's web text | https://ksrevisor.gov/statutes/chapters/ch75/075_033_0017.html |
 | `ks-stat-75-3740.pdf` | Kansas Statutes 75-3740. Made from the state's web text | https://ksrevisor.gov/statutes/chapters/ch75/075_037_0040.html |
+| `ms-auditor-purchase-law-summary-2022.pdf` | Mississippi State Auditor, Purchase Law Summary, July 1, 2022 | https://www.osa.ms.gov/ |
 | `ms-hb-579-2026-title-31-ch-7.pdf` | Mississippi Code, title 31, chapter 7, taken from House Bill 579 of 2026. The bill died; it reprinted the law as it stood in January 2026 | https://billstatus.ls.state.ms.us/documents/2026/pdf/HB/0500-0599/HB0579IN.pdf |
+| `ms-hb-579-2026.pdf` | Mississippi House Bill 579 of 2026, all 596 pages | https://billstatus.ls.state.ms.us/documents/2026/pdf/HB/0500-0599/HB0579IN.pdf |
+| `ms-purchasing-certification-manual-2018.pdf` | Mississippi Purchasing Certification Program manual, revised September 2018. An older edition, so check a figure before relying on it | https://www.dfa.ms.gov/ |
 | `nh-rsa-28.pdf` | New Hampshire RSA Chapter 28 (County Commissioners) | https://gc.nh.gov/rsa/html/ii/28/28-mrg.htm |
 | `nh-rsa-53-a.pdf` | New Hampshire RSA Chapter 53-A (Agreements Between Government Units) | https://gc.nh.gov/rsa/html/III/53-A/53-A-mrg.htm |
 | `nm-stat-13-1.pdf` | New Mexico Statutes (NMSA 1978, unannotated), Chapter 13, Article 1 (Procurement) | https://nmonesource.com/nmos/nmsa-unanno/en/item/18513/index.do#!fragment/zoupio-_Toc233805081/BQCwhgziBcwM |
@@ -86,7 +95,134 @@ The repository is public, so read each document for personal details before addi
 | `wi-stat-66-0131.pdf` | Wisconsin Statutes § 66.0131 | https://docs.legis.wisconsin.gov/statutes/statutes/66/i/0131 |
 | `wi-stat-66-0901.pdf` | Wisconsin Statutes § 66.0901 | https://docs.legis.wisconsin.gov/statutes/statutes/66/ix/0901 |
 
-Two documents were read and quoted but aren't kept here, because their publishers reserve all rights. Only the words of the law are quoted. To check those records again, save the first as `ar-osp.pdf` and the text of §§ 14-22-101 to 14-22-108 from the second as `ar-county.txt`, in a folder outside the repository, and pass that folder to the importer as well.
+## Downloaded from the official sites
 
-- [Arkansas procurement laws and rules, 2026](https://sas.arkansas.gov/wp-content/uploads/Procurement-Laws-and-Rules-Compilation-2026v.pdf), Office of State Procurement
-- [Arkansas public library laws, 2025 edition](https://media.ark.org/statelibrary/AR-Public-Library-Laws-Annotated-2025-2026.pdf), State Library
+These were downloaded on December 25 and 26, 2026, from sites whose robots rules allow it. (Aurora's file host has no readable robots file.) Each is the site's own file, unchanged. Most are linked from a rule or a state's summary; a few were read as background.
+
+| File | What it is | Source |
+|---|---|---|
+| `al-sb-196-2026.pdf` | Alabama Senate Bill 196 (2026), enrolled | https://alison.legislature.state.al.us/files/pdf/SearchableInstruments/2026RS/SB196-enr.pdf |
+| `al-sb-75-2026-amendment.pdf` | Alabama Senate Bill 75 (2026), a floor amendment | https://alison.legislature.state.al.us/files/pdf/SearchableInstruments/2026RS/SL6QB75-1.pdf |
+| `ar-act-107-2025.pdf` | Arkansas Act 107 of 2025 | https://arkleg.state.ar.us/Home/FTPDocument?path=%2FACTS%2F2025R%2FPublic%2FACT107.pdf |
+| `ar-act-208-2023.pdf` | Arkansas Act 208 of 2023 | https://arkleg.state.ar.us/Home/FTPDocument?path=%2FACTS%2F2023R%2FPublic%2FACT208.pdf |
+| `ar-act-435-2021.pdf` | Arkansas Act 435 of 2021 | https://arkleg.state.ar.us/Home/FTPDocument?path=%2FACTS%2F2021R%2FPublic%2FACT435.pdf |
+| `ar-preparing-for-audit-2025.pdf` | Arkansas Legislative Audit, Preparing for a Legislative Audit, December 2025 | https://arklegaudit.gov/docs/Prep_For_Audit.pdf |
+| `ar-school-finance-guide-2026-27.pdf` | Arkansas Department of Education, Tier 1 school finance guide, 2026-2027 | https://dese.ade.arkansas.gov/Files/Tier_I_Resource_Guide_for_2026-2027_FAS.pdf |
+| `aurora-purchasing-policy-2024.pdf` | City of Aurora, purchasing policy (BPM 2-08), January 31, 2024 | https://cdnsm5-hosted.civiclive.com/UserFiles/Servers/Server_1881137/File/Business%20Services/Purchasing%20Services/WCAG_BPM%202-08%20Purchasing%20Policy%20Effective%2001%2031%202024.pdf |
+| `co-constitution-2024.pdf` | Colorado Constitution, 2024 edition | https://leg.colorado.gov/sites/default/files/images/olls/crs2024-title-00.pdf |
+| `co-crs-title-08-2024.pdf` | Colorado Revised Statutes 2024, title 8 (Labor and industry) | https://content.leg.colorado.gov/sites/default/files/images/olls/crs2024-title-08.pdf |
+| `co-crs-title-17-2024.pdf` | Colorado Revised Statutes 2024, title 17 (Corrections) | https://content.leg.colorado.gov/sites/default/files/images/olls/crs2024-title-17.pdf |
+| `co-crs-title-22-2024.pdf` | Colorado Revised Statutes 2024, title 22 (Education) | https://content.leg.colorado.gov/sites/default/files/images/olls/crs2024-title-22.pdf |
+| `co-crs-title-24-2024.pdf` | Colorado Revised Statutes 2024, title 24 (Government, state) | https://content.leg.colorado.gov/sites/default/files/images/olls/crs2024-title-24.pdf |
+| `co-crs-title-29-2024.pdf` | Colorado Revised Statutes 2024, title 29 (Government, local) | https://content.leg.colorado.gov/sites/default/files/images/olls/crs2024-title-29.pdf |
+| `co-crs-title-30-2024.pdf` | Colorado Revised Statutes 2024, title 30 (Government, county) | https://content.leg.colorado.gov/sites/default/files/images/olls/crs2024-title-30.pdf |
+| `co-crs-title-31-2024.pdf` | Colorado Revised Statutes 2024, title 31 (Government, municipal) | https://content.leg.colorado.gov/sites/default/files/images/olls/crs2024-title-31.pdf |
+| `co-crs-title-38-2024.pdf` | Colorado Revised Statutes 2024, title 38 (Property) | https://content.leg.colorado.gov/sites/default/files/images/olls/crs2024-title-38.pdf |
+| `co-crs-title-43-2024.pdf` | Colorado Revised Statutes 2024, title 43 (Transportation) | https://content.leg.colorado.gov/sites/default/files/images/olls/crs2024-title-43.pdf |
+| `co-local-government-handbook-2023.pdf` | Colorado Legislative Council, Local Government Handbook, 2023 | https://content.leg.colorado.gov/sites/default/files/local_gov_hb_web_0.pdf |
+| `ct-municipal-acts-2025.pdf` | Connecticut Office of Legislative Research, 2025 Acts Affecting Municipalities | https://www.cga.ct.gov/2025/rpt/pdf/2025-R-0095.pdf |
+| `ct-municipal-acts-2026.pdf` | Connecticut Office of Legislative Research, 2026 Acts Affecting Municipalities | https://www.cga.ct.gov/2026/rpt/pdf/2026-R-0084.pdf |
+| `dallas-audit-purchasing-cards-2025.pdf` | City of Dallas, Audit of Purchasing Card Usage, December 30, 2025 | https://dallascityhall.com/departments/auditor/DCH%20Documents/Final%20Report%20Audit%20of%20Purchasing%20Card_20251230.pdf |
+| `dallas-availability-disparity-study-2020.pdf` | City of Dallas, Availability and Disparity Study, July 31, 2020 | https://dallascityhall.com/departments/communication-outreach-marketing/DCH%20Documents/availability-disparity-study.pdf |
+| `dallas-county-purchasing-manual-2022.pdf` | Dallas County Purchasing Manual, as revised in 2022 | https://www.dallascounty.org/Assets/uploads/docs/purchasing/Purchasing-Manual-Revised-2022.pdf |
+| `dallas-ordinance-33255.pdf` | Dallas Ordinance 33255, amending chapter 2 (a scan) | https://files.amlegal.com/pdffiles/Dallas/33255.pdf |
+| `dallas-park-board-contracting-briefing-2016.pdf` | Dallas Park and Recreation Board, briefing on contracts and amendments, February 18, 2016 | https://dallascityhall.com/government/meetings/DCH%20Documents/park-board/Briefing_021816%20Consultant%20and%20Contractor%20Procurement%20and%20Contract%20Amendments.pdf |
+| `dallas-procurement-accountability-report-2026-10.pdf` | City of Dallas, monthly procurement accountability report, October 2026 | https://dallascityhall.com/government/citymanager/Documents/Council%20Materials/Monthly%20Procurement%20Accountability%20Report%20-%20Information%20as%20of%20October%2031,%202026.pdf |
+| `de-budget-accounting-manual-ch-5.pdf` | Delaware Budget and Accounting Policy, chapter 5 (Procurement) | https://budget.delaware.gov/accounting-manual/documents/chapter05.pdf?ver=1105 |
+| `de-buying-for-the-state-guide-2025.pdf` | Delaware, Buying for the State Guide, December 5, 2025 | https://mymarketplace.delaware.gov/documents/buying-for-the-state-guide.pdf |
+| `de-laws-vol-84-ch-105.pdf` | Laws of Delaware, volume 84, chapter 105 | https://legis.delaware.gov/SessionLaws/Chapter/GetPdfDocument?fileAttachmentId=628835 |
+| `denver-executive-order-8-2025.pdf` | Denver Executive Order 8, November 18, 2025 | https://www.denvergov.org/files/assets/public/v/1/executive-orders/documents/xo8_executed-11.18.2025.pdf |
+| `denver-executive-order-8-memo-a-2025.pdf` | Denver Executive Order 8, Memorandum A (2025) | https://www.denvergov.org/files/assets/public/v/1/executive-orders/documents/2025/xo8-memo-a-2025-final-10k-po-threshold-increasedatesign.pdf |
+| `denver-executive-order-8-memo-c.pdf` | Denver Executive Order 8, Memorandum C (a scan) | https://www.denvergov.org/files/assets/public/v/1/executive-orders/documents/xo8-memorandum-c_1.pdf |
+| `denver-fiscal-rule-8-1.pdf` | Denver Fiscal Accountability Rule 8.1 (Goods and related services) | https://www.denvergov.org/files/assets/public/v/1/finance/documents/fiscal-accountability/chapter-8-procurement-process/rule_8_1_procurement_of_goods_and_services_related_to_goods.pdf |
+| `denver-purchasing-policy-manual-2017.pdf` | Denver Procurement Policy and Procedure Manual, September 20, 2017 | https://www.denvergov.org/content/dam/denvergov/Portals/573/documents/Purchasing%20Policy%20Manual%2009202017.pdf |
+| `hi-procurement-circular-2026-02.pdf` | Hawaii Procurement Circular 2026-02, on small purchases | https://spo.hawaii.gov/wp-content/uploads/2023/04/PC-2026-02_Act-262-SLH-2025-Relating-to-Small-Purchases_072125-signed-1.pdf |
+| `ia-code-11-6.pdf` | Iowa Code § 11.6 | https://www.legis.iowa.gov/docs/code/11.6.pdf |
+| `ia-code-309-40.pdf` | Iowa Code § 309.40 | https://www.legis.iowa.gov/docs/code/309.40.pdf |
+| `ia-code-309-40a.pdf` | Iowa Code § 309.40A | https://www.legis.iowa.gov/docs/code/309.40A.pdf |
+| `ia-code-309-41.pdf` | Iowa Code § 309.41 | https://www.legis.iowa.gov/docs/code/309.41.pdf |
+| `ia-code-314-1.pdf` | Iowa Code § 314.1 | https://www.legis.iowa.gov/docs/code/314.1.pdf |
+| `ia-code-331-301.pdf` | Iowa Code § 331.301 | https://www.legis.iowa.gov/docs/code/331.301.pdf |
+| `ia-code-331-341.pdf` | Iowa Code § 331.341 | https://www.legis.iowa.gov/docs/code/331.341.pdf |
+| `ia-code-364-6.pdf` | Iowa Code § 364.6 | https://www.legis.iowa.gov/docs/code/364.6.pdf |
+| `ia-code-384-103.pdf` | Iowa Code § 384.103 | https://www.legis.iowa.gov/docs/code/384.103.pdf |
+| `ia-code-8a-311.pdf` | Iowa Code § 8A.311 | https://www.legis.iowa.gov/docs/code/8A.311.pdf |
+| `ia-code-8a-311a.pdf` | Iowa Code § 8A.311A | https://www.legis.iowa.gov/docs/code/8A.311A.pdf |
+| `ia-code-904-815.pdf` | Iowa Code § 904.815 | https://www.legis.iowa.gov/docs/code/904.815.pdf |
+| `ia-code-ch-26.pdf` | Iowa Code, chapter 26 (Public construction bidding) | https://www.legis.iowa.gov/docs/code/26.pdf |
+| `ia-code-ch-28e.pdf` | Iowa Code, chapter 28E (Joint exercise of governmental powers) | https://www.legis.iowa.gov/docs/code/28E.pdf |
+| `ia-code-ch-364.pdf` | Iowa Code, chapter 364 (Powers and duties of cities) | https://www.legis.iowa.gov/docs/code/364.pdf |
+| `ia-code-ch-73.pdf` | Iowa Code, chapter 73 (Preferences) | https://www.legis.iowa.gov/docs/code/73.pdf |
+| `in-sboa-cities-towns-bulletin-2025-09.pdf` | Indiana State Board of Accounts, Cities and Towns Bulletin, September 2025 | https://www.in.gov/sboa/files/September-2025_Cities-and-Towns.pdf |
+| `in-sboa-special-districts-bulletin-2026-06.pdf` | Indiana State Board of Accounts, Special District Bulletin, June 2026 | https://www.in.gov/sboa/files/Special%20Districts%20June%202026%20Bulletin_final.pdf |
+| `jefferson-county-co-procurement-policy.pdf` | Jefferson County, Colorado, Procurement Policy | https://www.jeffco.us/DocumentCenter/View/302/Procurement-Policy-PDF |
+| `jefferson-county-co-procurement-procedures.pdf` | Jefferson County, Colorado, Procurement Procedures | https://www.jeffco.us/DocumentCenter/View/303/Purchasing-Procedure-PDF |
+| `ky-acts-2026-ch-39.pdf` | Kentucky Acts of 2026, chapter 39 (House Bill 392) | https://apps.legislature.ky.gov/law/acts/26RS/documents/0039.pdf |
+| `la-public-bid-law-faq-2026.pdf` | Louisiana Legislative Auditor, Public Bid Law FAQ, revised August 2026 | https://app.lla.state.la.us/llala.nsf/87BD5C74CB17E03686257AB8006F37DE/$FILE/Public%20Bid%20Law%20FAQ.pdf |
+| `maricopa-county-procedures-manual-2024.pdf` | Maricopa County Procurement Code, Article 5 Procedures Manual, July 2024 | https://www.maricopa.gov/DocumentCenter/View/41108/OPS-Article-5-Operating-Procedures-PDF?bidId= |
+| `maricopa-county-procurement-code-2021.pdf` | Maricopa County Procurement Code, revised February 24, 2021 | https://www.maricopa.gov/DocumentCenter/View/8358/Maricopa-County-Procurement-Code-PDF |
+| `md-ch-781-2025.pdf` | Laws of Maryland 2025, chapter 781 (House Bill 490) | https://mgaleg.maryland.gov/2025RS/Chapters_noln/CH_781_hb0490t.pdf |
+| `md-education-5-112.pdf` | Maryland Code, Education § 5-112 | https://mgaleg.maryland.gov/2026RS/Statute_Web/ged/5-112.pdf |
+| `md-hb-447-2023-fiscal-note.pdf` | Maryland House Bill 447 (2023), fiscal note | https://mgaleg.maryland.gov/2023RS/fnotes/bil_0007/hb0447.pdf |
+| `md-state-finance-13-110.pdf` | Maryland Code, State Finance and Procurement § 13-110 | https://mgaleg.maryland.gov/2026RS/Statute_Web/gsf/13-110.pdf |
+| `mi-mcl-18-1263.pdf` | Michigan Compiled Laws § 18.1263 | https://www.legislature.mi.gov/documents/mcl/pdf/mcl-18-1263.pdf |
+| `mi-mcl-380-1274.pdf` | Michigan Compiled Laws § 380.1274 | https://www.legislature.mi.gov/documents/mcl/pdf/MCL-380-1274.pdf |
+| `mn-stat-471-345.pdf` | Minnesota Statutes § 471.345 (Uniform Municipal Contracting Law), 2026 | https://www.revisor.mn.gov/statutes/cite/471.345/pdf |
+| `ms-procurement-manual-2026.pdf` | Mississippi Procurement Manual, effective September 8, 2026 | https://www.dfa.ms.gov/sites/default/files/Office%20of%20Purchasing,%20Travel%20and%20Fleet%20Home/Resources%20Manuals%20Guidelines/Procurement%20Manual%20Effective%209.8.2026.pdf |
+| `nd-code-11-09-1.pdf` | North Dakota Century Code, chapter 11-09.1 (Home rule counties) | https://ndlegis.gov/cencode/t11c09-1.pdf |
+| `nd-code-11-11.pdf` | North Dakota Century Code, chapter 11-11 (Board of county commissioners) | https://ndlegis.gov/cencode/t11c11.pdf |
+| `nd-code-12-48.pdf` | North Dakota Century Code, chapter 12-48 (Employment of inmates) | https://ndlegis.gov/cencode/t12c48.pdf |
+| `nd-code-15-1-09.pdf` | North Dakota Century Code, chapter 15.1-09 (School boards) | https://ndlegis.gov/cencode/t15-1c09.pdf |
+| `nd-code-24-05.pdf` | North Dakota Century Code, chapter 24-05 (County roads) | https://ndlegis.gov/cencode/t24c05.pdf |
+| `nd-code-24-08.pdf` | North Dakota Century Code, chapter 24-08 (Bridges) | https://ndlegis.gov/cencode/t24c08.pdf |
+| `nd-code-25-16-2.pdf` | North Dakota Century Code, chapter 25-16.2 (Work activity center contracts) | https://ndlegis.gov/cencode/t25c16-2.pdf |
+| `nd-code-40-05-1.pdf` | North Dakota Century Code, chapter 40-05.1 (Home rule in cities) | https://ndlegis.gov/cencode/t40c05-1.pdf |
+| `nd-code-40-05.pdf` | North Dakota Century Code, chapter 40-05 (Powers of municipalities) | https://ndlegis.gov/cencode/t40c05.pdf |
+| `nd-code-40-22.pdf` | North Dakota Century Code, chapter 40-22 (Improvements by special assessment) | https://ndlegis.gov/cencode/t40c22.pdf |
+| `nd-code-40-49.pdf` | North Dakota Century Code, chapter 40-49 (Parks and park districts) | https://ndlegis.gov/cencode/t40c49.pdf |
+| `nd-code-44-08.pdf` | North Dakota Century Code, chapter 44-08 (Miscellaneous provisions) | https://ndlegis.gov/cencode/t44c08.pdf |
+| `nd-code-48-01-2.pdf` | North Dakota Century Code, chapter 48-01.2 (Public improvement bids and contracts) | https://ndlegis.gov/cencode/t48c01-2.pdf |
+| `nd-code-48-05.pdf` | North Dakota Century Code, chapter 48-05 (General regulations) | https://ndlegis.gov/cencode/t48c05.pdf |
+| `nd-code-54-40-3.pdf` | North Dakota Century Code, chapter 54-40.3 (Joint powers agreements) | https://ndlegis.gov/cencode/t54c40-3.pdf |
+| `nd-code-54-44-4.pdf` | North Dakota Century Code, chapter 54-44.4 (State purchasing practices) | https://ndlegis.gov/cencode/t54c44-4.pdf |
+| `ne-school-bid-requirements-2025.pdf` | Nebraska Department of Education, school district bid requirements, September 25, 2025 | https://www.education.ne.gov/wp-content/uploads/2025/09/SchDistBidReqDoc_9-25-2025.pdf |
+| `nj-lfn-2025-08.pdf` | New Jersey Local Finance Notice 2025-08, on bidding thresholds | https://www.nj.gov/dca/dlgs/lfns/2025/2025-08.pdf |
+| `nj-threshold-tables-2025.pdf` | New Jersey, tables of local and school contracting thresholds, July 2025 | https://www.nj.gov/dca/dlgs/programs/lpcl_docs/Contracting%20Threshold%20Tables.pdf |
+| `nm-home-rule-municipalities.pdf` | New Mexico Legislature, list of home rule municipalities | https://www.nmlegis.gov/Publications/handbook/home_rule_municipalities_24.pdf |
+| `ny-comptroller-piggybacking.pdf` | New York State Comptroller, on the piggybacking law | https://www.osc.ny.gov/localgov/pubs/piggybackinglaw.pdf |
+| `ok-senate-session-highlights-2022.pdf` | Oklahoma Senate, 2022 session highlights | https://www.oksenate.gov/sites/default/files/2023-11/2022%20Session%20Highlights_0.pdf |
+| `ok-senate-session-overview-2021.pdf` | Oklahoma Senate, 2021 session overview | https://www.oksenate.gov/sites/default/files/2022-08/2021%20Session%20Overview.pdf |
+| `ok-title-11-2019.pdf` | Oklahoma Statutes, title 11 (Cities and towns), 2019 copy | https://www.oksenate.gov/sites/default/files/2019-12/os11.pdf |
+| `ok-title-19-2019.pdf` | Oklahoma Statutes, title 19 (Counties), 2019 copy | https://www.oksenate.gov/sites/default/files/2019-12/os19.pdf |
+| `ok-title-57-2019.pdf` | Oklahoma Statutes, title 57 (Prisons), 2019 copy | https://www.oksenate.gov/sites/default/files/2019-12/os57.pdf |
+| `ok-title-61-2019.pdf` | Oklahoma Statutes, title 61 (Public buildings and public works), 2019 copy | https://www.oksenate.gov/sites/default/files/2019-12/os61.pdf |
+| `ok-title-62-2019.pdf` | Oklahoma Statutes, title 62 (Public finance), 2019 copy | https://www.oksenate.gov/sites/default/files/2019-12/os62.pdf |
+| `ok-title-74-2019.pdf` | Oklahoma Statutes, title 74 (State government), 2019 copy | https://www.oksenate.gov/sites/default/files/2019-12/os74.pdf |
+| `pa-commonwealth-court-1748-cd-2016.pdf` | Commonwealth Court of Pennsylvania, No. 1748 C.D. 2016, July 20, 2017 | https://www.pacourts.us/assets/opinions/Commonwealth/out/1748CD16_7-20-17.pdf |
+| `pa-home-rule-guide.pdf` | Pennsylvania, Home Rule in Pennsylvania, twelfth edition | https://dced.pa.gov/download/home-rule-pa-pdf/?wpdmdl=57752 |
+| `phoenix-council-agenda-2026-06-03.pdf` | Phoenix City Council, formal agenda, June 3, 2026 | https://www.phoenix.gov/content/dam/phoenix/cityclerksite/city-council-meeting-files/2026/6-3-2026%20Formal%20AGENDA%20-FINAL.pdf |
+| `phoenix-council-agenda-2026-10-07.pdf` | Phoenix City Council, formal agenda, October 7, 2026 | https://www.phoenix.gov/content/dam/phoenix/cityclerksite/city-council-meeting-files/2026/10-7-26%20Formal%20AGENDA-FINAL.pdf |
+| `phoenix-council-minutes-2023-06-28.pdf` | Phoenix City Council, formal minutes, June 28, 2023 | https://www.phoenix.gov/cityclerksite/City%20Council%20Meeting%20Files/6-28-23%20Formal%20Minutes%20Final.pdf |
+| `phoenix-council-minutes-2024-06-12.pdf` | Phoenix City Council, formal minutes, June 12, 2024 | https://www.phoenix.gov/content/dam/phoenix/cityclerksite/city-council-meeting-files/2024/6-12-24%20Formal%20Minutes-FINAL.pdf |
+| `phoenix-council-minutes-2025-06-18.pdf` | Phoenix City Council, formal minutes, June 18, 2025 | https://www.phoenix.gov/content/dam/phoenix/cityclerksite/city-council-meeting-files/2025/6-18-25%20Formal%20Minutes-FINAL.pdf |
+| `phoenix-transit-procurement-policy.pdf` | Phoenix Public Transit Department, procurement policy for third-party contracting | https://www.phoenix.gov/content/dam/phoenix/publictransitsite/documents/City_of_Phoenix_Procurement_Policy_for_Third-Party_Contracting.pdf |
+| `ut-code-63g-6a-103.pdf` | Utah Code § 63G-6a-103, the version replaced on October 14, 2025 | https://le.utah.gov/xcode/Title63g/Chapter6a/C63G-6a-S103_2025050720250507.pdf |
+| `ut-sb-164-2026.pdf` | Utah Senate Bill 164 (2026), enrolled | https://le.utah.gov/Session/2026/bills/enrolled/SB0164.pdf |
+| `vt-league-model-purchasing-policy.pdf` | Vermont League of Cities and Towns, model purchasing policy | https://www.vlct.org/node/346 |
+| `wv-policy-8200-2017.pdf` | West Virginia Board of Education Policy 8200, purchasing manual for local education agencies | https://wvde.us/sites/default/files/2017/10/Policy8200_with_Cover.pdf |
+| `wy-constitution.pdf` | Wyoming Constitution | https://wyoleg.gov/statutes/compress/title97.pdf |
+| `wy-school-facilities-procurement-2025.pdf` | Wyoming, school facilities procurement requirements, August 2025 | https://wyoleg.gov/InterimCommittee/2025/SSF-2025082009-01_SchoolFacilitiesProcurementRequirements.pdf |
+| `wy-stat-title-07.pdf` | Wyoming Statutes, title 7 (Criminal procedure) | https://wyoleg.gov/statutes/compress/title07.pdf |
+| `wy-stat-title-09.pdf` | Wyoming Statutes, title 9 (Administration of the government) | https://wyoleg.gov/statutes/compress/title09.pdf |
+| `wy-stat-title-15.pdf` | Wyoming Statutes, title 15 (Cities and towns) | https://wyoleg.gov/statutes/compress/title15.pdf |
+| `wy-stat-title-16.pdf` | Wyoming Statutes, title 16 (City, county, state and local powers) | https://wyoleg.gov/statutes/compress/title16.pdf |
+| `wy-stat-title-18.pdf` | Wyoming Statutes, title 18 (Counties) | https://wyoleg.gov/statutes/compress/title18.pdf |
+| `wy-stat-title-21.pdf` | Wyoming Statutes, title 21 (Education) | https://wyoleg.gov/statutes/compress/title21.pdf |
+| `wy-stat-title-24.pdf` | Wyoming Statutes, title 24 (Highways) | https://wyoleg.gov/statutes/compress/title24.pdf |
+
+## Not kept here
+
+- [Arkansas public library laws, 2025 edition](https://media.ark.org/statelibrary/AR-Public-Library-Laws-Annotated-2025-2026.pdf), State Library: a private publisher wrote its notes and reserves all rights, so only the words of the law are quoted. To check those records again, save the text of §§ 14-22-101 to 14-22-108 as `ar-county.txt` in a folder outside the repository, and pass that folder to the importer as well.
+- [Phoenix council agenda, March 4, 2026](https://www.phoenix.gov/content/dam/phoenix/cityclerksite/city-council-meeting-files/2026/3-4-26%20Formal%20Agenda%20-FINAL.pdf): lists homeowners by name with their home addresses.
+- [Dallas administrative actions, October 2026](https://dallascityhall.com/departments/procurement/DCH%20Documents/Oct2026_admin-actions.pdf): signed vendor paperwork with private people's signatures and contact details.
+- Documents on sites that bar automated reading or couldn't be reached. Their links are on the rules themselves.

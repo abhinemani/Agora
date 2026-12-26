@@ -5,7 +5,9 @@
 import { deepStates, fitRoutes, limitsFor, localGovs, missingFor, routesOf, waysFor } from "../lib/buy-routes";
 import { ceilingOf, rulesFor } from "../lib/buying-rules";
 import { homeRuleDoubt, homeRuleIn, homeRuleOf, homeRuleStates } from "../lib/home-rule";
+import { agenciesIn, METROS, readIn } from "../lib/metros";
 import { factIds } from "../lib/route-facts";
+import { askerFor, askerOf, askersIn, ladderOf, rungAmount, stackOf, type Ladder } from "../lib/rule-lanes";
 import { SCHOOL_LAWS, UNPROVEN } from "../lib/school-reach";
 import type { Who } from "../lib/route-facts";
 import { ruleMap } from "../lib/rule-map";
@@ -31,7 +33,58 @@ const TACOMA = gov("City of Tacoma", "WA");
 type V = Record<string, ReturnType<typeof decide>>;
 type S = Record<string, string | undefined>;
 
+/** "What can I buy?" for one government, as lines: the amount, what it takes, whose rule, who approves. */
+const LOOK = { grant: false, coop: false };
+const ladder = (key: string, x = {}) => ladderOf({ asker: askerOf(key)!, ...LOOK, ...x });
+const named = (name: string, state: string, entity_type: EntityType = "municipality") => askerFor({ name, state, entity_type, population: null });
+const lines = (l: Ladder) => l.rungs.map((r) => `${rungAmount(r)}: ${r.title} (${r.by.join("+") || "unread"}, ${r.approver?.who ?? "approver not on file"})`).join("\n");
+
 export const RULE_LIMIT_CASES: Case[] = [
+  {
+    id: "buy.guard.ladder",
+    task: "rules_read",
+    title: "What can I buy? gives each amount, whose rule sets it and who approves, and never fills in what nobody has read",
+    canned: {},
+    run: async () => {
+      const every = allStateRules().flatMap((s) => askersIn(s.code)).flatMap((asker) => [false, true].flatMap((grant) => [false, true].map((coop) => ({ asker, l: ladderOf({ asker, grant, coop }) }))));
+      const metro = METROS.flatMap((m) => agenciesIn(m).filter((g) => !g.read).slice(0, 40)).map((g) => ({ asker: askerOf(g.id)!, l: ladderOf({ asker: askerOf(g.id)!, ...LOOK }) }));
+      const all = [...every, ...metro];
+      const which = (test: (x: (typeof all)[number]) => boolean) => [...new Set(all.filter(test).map((x) => x.asker.key))].join();
+      return {
+        dallas: lines(ladder("tx.city-of-dallas")),
+        jefferson: lines(ladder("co.jefferson-county")),
+        jeffersonGrant: lines(ladder("co.jefferson-county", { grant: true })),
+        phoenix: lines(ladder("az.city-of-phoenix")),
+        fortWorth: `${ladder("gov_tx_ft-worth").head}\n${lines(ladder("gov_tx_ft-worth"))}`,
+        county: lines(ladder("tx.dallas-county")),
+        countyCoop: lines(ladder("tx.dallas-county", { coop: true })),
+        madison: ladderOf({ asker: named("City of Madison", "WI")!, ...LOOK }).head,
+        jerseyCity: JSON.stringify([ladderOf({ asker: named("City of Jersey City", "NJ")!, grant: true, coop: false })].map((l) => [l.note, l.doubt])),
+        cityName: named("City of Dallas", "TX")!.key,
+        university: String(named("Rutgers University", "NJ", "higher_education")),
+        typical: which(({ asker, l }) => !asker.read && l.rungs.some((r) => r.approver || (r.need !== null && !r.sources.length))),
+        broken: which(({ l }) => /undefined|NaN|null law/.test(JSON.stringify(l.rungs) + l.head + l.note)),
+        gaps: which(({ l }) => l.rungs[0].from !== 0 || l.rungs.at(-1)!.to !== null || l.rungs.some((r, i) => i > 0 && r.from !== l.rungs[i - 1].to)),
+        metros: METROS.map((m) => `${m.name} ${readIn(m).length} ${agenciesIn(m).filter((g) => g.read).length} ${agenciesIn(m).length > 50}`).join("; "),
+        decides: ([["tx.city-of-dallas", 45_000], ["tx.city-of-dallas", 150_000], ["co.city-of-aurora", 20_000, true], ["gov_tx_ft-worth", 150_000]] as [string, number, boolean?][]).map(([key, total, grant = false]) => stackOf({ asker: askerOf(key)!, item: "office chairs", total, grant, coop: false }).decides.join("+")).join(", "),
+        architect: stackOf({ asker: askerOf("tx.city-of-dallas")!, item: "architect", total: 150_000, ...LOOK }).verdict.answer,
+      };
+    },
+    expect: [
+      is<S>("Dallas: $3,000, $100,000 and $300,000, with the approvers it has on file", (v) => v.dallas === "Up to $3,000: No quotes needed (local, approver not on file)\nOver $3,000, up to $100,000: Three quotes (local, approver not on file)\nOver $100,000, up to $300,000: A formal bid (state+local, City manager, by administrative action)\nOver $300,000: A formal bid (state+local, City council)"),
+      is<S>("a grant brings Jefferson County's $25,000 down to $15,000, by the federal rule", (v) => /^Up to \$25,000: No quotes needed \(local, Division director\)/.test(v.jefferson!) && /^Up to \$15,000: No quotes.*\nOver \$15,000, up to \$25,000: Quotes, or a bid \(federal/.test(v.jeffersonGrant!)),
+      is<S>("Phoenix's unread quote line is said to be unread", (v) => /^Under \$32,000: Ask whether quotes are needed \(unread/.test(v.phoenix!)),
+      is<S>("an unread city gets state law alone, never a typical figure", (v) => /^Texas law asks for no bid up to \$100,000\./.test(v.fortWorth!) && v.fortWorth!.split("\n").length === 3 && v.typical === ""),
+      is<S>("a vote written for co-op purchases shows only on one", (v) => !/Commissioners/.test(v.county!) && /Over \$50,000, up to \$100,000.*Commissioners Court/.test(v.countyCoop!)),
+      is<S>("a limit written for towns isn't given to a city", (v) => v.madison === "Agora can't say yet."),
+      is<S>("New Jersey's higher limit is said to be a second one, and its own law asks for quotes before a grant does", (v) => /Above that, New Jersey law does/.test(v.jerseyCity!) && /higher limit too, \$53,000\. Only with a qualified/.test(v.jerseyCity!)),
+      is<S>("a saved agency finds its own rules by name, and a university gets no answer", (v) => v.cityName === "tx.city-of-dallas" && v.university === "null"),
+      is<S>("every state and kind has an unbroken list of amounts", (v) => v.broken === "" && v.gaps === ""),
+      is<S>("each metro's read governments are found in its list", (v) => v.metros === "Dallas–Fort Worth 2 2 true; Denver 3 3 true; Phoenix 2 2 true"),
+      is<S>("one purchase names the layer that decides", (v) => v.decides === "local, state+local, federal, state"),
+      is<S>("an architect is chosen on qualifications, not sent to a bid", (v) => v.architect === "Not on price alone"),
+    ],
+  },
   {
     id: "limits.guard.state-first",
     task: "rules_read",

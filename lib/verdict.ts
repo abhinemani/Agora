@@ -222,7 +222,7 @@ export function decide(f: VerdictFacts): Verdict {
   // What is being bought can decide it before the price does: a thing the rules name, one they keep out of small
   // purchases, or one they have chosen on qualifications.
   const { closed, exempt } = rules.limits ?? {};
-  const byThing = closed && (kind === "staff" || kind === "quotes") && !(f.quotes?.chosen && !/qualifications/.test(closed.why));
+  const byThing = closed && (kind === "staff" || kind === "quotes" || (kind === "purchasing" && !onContract && band.band === "formal" && /qualifications/.test(closed.why))) && !(f.quotes?.chosen && !/qualifications/.test(closed.why));
   if (byThing) {
     kind = "act_first";
     reason = `${closed.why}. ${closed.text.replace(/^Not [^.]+\. /, "")}`;

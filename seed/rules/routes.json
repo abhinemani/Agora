@@ -37446,6 +37446,148 @@
    "asks": null
   },
   {
+   "id": "atlk-state",
+   "state": "GA",
+   "gov": "Atlanta-region Transit Link Authority",
+   "entity": null,
+   "use": "rule",
+   "path": "state",
+   "name": "Georgia state contracts, Atlanta-region Transit Link Authority",
+   "covers": "The authority can buy from State of Georgia contracts instead of holding its own competition, at any price.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "With federal transit money, the vendor signs the federal clauses.",
+     "quote": "the ATL shall be required to have the State contract vendor sign the applicable FTA Clauses and certifications",
+     "cite": "Procurement and Contracting Policy § 1.6.2(f)"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "The ATL may acquire products and services directly from State contract vendors in lieu of competitively procuring such products and services itself",
+   "cite": "Procurement and Contracting Policy § 1.6.2(f)",
+   "source": {
+    "label": "Atlanta-region Transit Link Authority Procurement and Contracting Policy",
+    "url": "https://atltransit.ga.gov/wp-content/uploads/2019/04/ATL-Procurement-Policy-Clean-2-6-19.pdf",
+    "dated": "February 6, 2019"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "atlk-professional",
+   "state": "GA",
+   "gov": "Atlanta-region Transit Link Authority",
+   "entity": null,
+   "use": "rule",
+   "path": "professional",
+   "name": "Professional services, Atlanta-region Transit Link Authority",
+   "covers": "The authority’s policy exempts personal and professional services from bids and proposals.",
+   "things": [
+    "architect",
+    "engineer",
+    "attorney",
+    "auditor",
+    "consultant"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Only when no federal transit money pays for it.",
+     "quote": "that do not involve the use of Federal Transit Administration funds are hereby declared exempt from competitive bidding or competitive proposals",
+     "cite": "Procurement and Contracting Policy § 1.2"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Personal or professional services",
+   "cite": "Procurement and Contracting Policy § 1.2",
+   "source": {
+    "label": "Atlanta-region Transit Link Authority Procurement and Contracting Policy",
+    "url": "https://atltransit.ga.gov/wp-content/uploads/2019/04/ATL-Procurement-Policy-Clean-2-6-19.pdf",
+    "dated": "February 6, 2019"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "atlk-sole",
+   "state": "GA",
+   "gov": "Atlanta-region Transit Link Authority",
+   "entity": null,
+   "use": "rule",
+   "path": "sole_source",
+   "name": "Only one supplier, Atlanta-region Transit Link Authority",
+   "covers": "The authority can buy without competition where its sole source tests are met.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Only when no federal transit money pays for it.",
+     "quote": "that do not involve the use of Federal Transit Administration funds are hereby declared exempt from competitive bidding or competitive proposals",
+     "cite": "Procurement and Contracting Policy § 1.2"
+    }
+   ],
+   "limits": [],
+   "approver": {
+    "text": "The executive director signs the justification.",
+    "quote": "include a cost analysis and be signed by the ATL Executive Director",
+    "cite": "Procurement and Contracting Policy § 1.6.10(c)"
+   },
+   "papers": [],
+   "quote": "Sole source purchases or acquisitions that meet the sole source justification requirements of this Policy",
+   "cite": "Procurement and Contracting Policy § 1.2",
+   "source": {
+    "label": "Atlanta-region Transit Link Authority Procurement and Contracting Policy",
+    "url": "https://atltransit.ga.gov/wp-content/uploads/2019/04/ATL-Procurement-Policy-Clean-2-6-19.pdf",
+    "dated": "February 6, 2019"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "atlk-emergency",
+   "state": "GA",
+   "gov": "Atlanta-region Transit Link Authority",
+   "entity": null,
+   "use": "rule",
+   "path": "emergency",
+   "name": "Emergencies, Atlanta-region Transit Link Authority",
+   "covers": "The authority can make emergency purchases without bids or proposals.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Only when no federal transit money pays for it.",
+     "quote": "that do not involve the use of Federal Transit Administration funds are hereby declared exempt from competitive bidding or competitive proposals",
+     "cite": "Procurement and Contracting Policy § 1.2"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Emergency purchases",
+   "cite": "Procurement and Contracting Policy § 1.2",
+   "source": {
+    "label": "Atlanta-region Transit Link Authority Procurement and Contracting Policy",
+    "url": "https://atltransit.ga.gov/wp-content/uploads/2019/04/ATL-Procurement-Policy-Clean-2-6-19.pdf",
+    "dated": "February 6, 2019"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
    "id": "hi-small-goods",
    "state": "HI",
    "gov": null,
@@ -55415,6 +55557,93 @@
    "asks": null
   },
   {
+   "id": "blcp-coop",
+   "state": "MD",
+   "gov": "Baltimore County",
+   "entity": null,
+   "use": "rule",
+   "path": "coop",
+   "name": "Co-op contracts, Baltimore County",
+   "covers": "Baltimore County can use competitively bid co-op contracts and open contracts offered to local governments.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "The county signs its own contract with the supplier.",
+     "quote": "the County shall have its own separate and distinct contract from the other parties",
+     "cite": "Division of Purchasing page, definitions"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "A joint or multiple party, competitively bid procurement with public or private purchasing units",
+   "cite": "Division of Purchasing page, definitions",
+   "source": {
+    "label": "Baltimore County Division of Purchasing",
+    "url": "https://www.baltimorecountymd.gov/departments/budfin/purchasing",
+    "dated": null
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "blcp-sole",
+   "state": "MD",
+   "gov": "Baltimore County",
+   "entity": null,
+   "use": "rule",
+   "path": "sole_source",
+   "name": "Only one supplier, Baltimore County",
+   "covers": "Baltimore County can award without competition when only one supplier has it.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "can only be purchased from one supplier or for which only one source exists",
+   "cite": "Division of Purchasing page, definitions",
+   "source": {
+    "label": "Baltimore County Division of Purchasing",
+    "url": "https://www.baltimorecountymd.gov/departments/budfin/purchasing",
+    "dated": null
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "blcp-emergency",
+   "state": "MD",
+   "gov": "Baltimore County",
+   "entity": null,
+   "use": "rule",
+   "path": "emergency",
+   "name": "Emergencies, Baltimore County",
+   "covers": "Baltimore County can buy at once to protect life, health or safety.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "the immediate purchase of commodities or services essential to protect the life, health or safety of the public",
+   "cite": "Division of Purchasing page, definitions",
+   "source": {
+    "label": "Baltimore County Division of Purchasing",
+    "url": "https://www.baltimorecountymd.gov/departments/budfin/purchasing",
+    "dated": null
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
    "id": "mek-small-1",
    "state": "ME",
    "gov": null,
@@ -57075,6 +57304,56 @@
     "label": "Wayne County Airport Authority Procurement and Contracting Ordinance",
     "url": "https://cdn.metroairport.com/uploads/Procurement%20and%20Contracting%20Ordinance%20Revisions%20RES%2026-93.pdf",
     "dated": "July 15, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "grrap-professional",
+   "state": "MI",
+   "gov": "City of Grand Rapids",
+   "entity": null,
+   "use": "rule",
+   "path": "professional",
+   "name": "Professional services, City of Grand Rapids",
+   "covers": "Grand Rapids chooses professional services on qualifications and best value, not on price alone.",
+   "things": [
+    "architect",
+    "engineer",
+    "auditor",
+    "planner",
+    "attorney",
+    "actuary",
+    "trainer"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Send a written statement of what is needed to enough qualified firms to get competing offers.",
+     "quote": "as will assure that the City will receive competitive submissions and obtain the best value",
+     "cite": "Administrative Policy 73-09, requirement 3"
+    },
+    {
+     "text": "The approver writes down the process used and that the price is reasonable.",
+     "quote": "shall document the competitive process used and make a finding that the price contained in a contract entered into pursuant to this policy is a reasonable price",
+     "cite": "Administrative Policy 73-09, requirement 3"
+    }
+   ],
+   "limits": [],
+   "approver": {
+    "text": "Department directors up to $5,000, the city manager and purchasing agent up to $10,000, then the City Commission.",
+    "quote": "Contracts in excess of $10,000 shall be approved by the City Commission.",
+    "cite": "Administrative Policy 73-09, requirement 1"
+   },
+   "papers": [],
+   "quote": "criteria beyond price and references",
+   "cite": "Administrative Policy 73-09",
+   "source": {
+    "label": "City of Grand Rapids Administrative Policy 73-09, Professional Services Contracting",
+    "url": "https://www.grandrapidsmi.gov/media/sfyd4c1p/adp-73-09-professional-services-contracting.pdf",
+    "dated": "March 9, 2010"
    },
    "how": "official",
    "asks": null
@@ -77113,6 +77392,116 @@
     "label": "City of Cincinnati Multiple-Award Contracting Policy",
     "url": "https://www.cincinnati-oh.gov/purchasing/purchasing-resources/multiple-award-contracting/multiple-award-contracting-policy/",
     "dated": "January 28, 2016"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "cinci-emergency",
+   "state": "OH",
+   "gov": "City of Cincinnati",
+   "entity": null,
+   "use": "rule",
+   "path": "emergency",
+   "name": "Emergencies, City of Cincinnati",
+   "covers": "Cincinnati can buy without its usual process to avert a threat to public health, safety or welfare.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Get as much competition as is practical.",
+     "quote": "with as much competition as is practical under the circumstances",
+     "cite": "Procurement Manual, Emergency Purchases, page 32"
+    },
+    {
+     "text": "The department director writes a memorandum on why it is an emergency and why this vendor.",
+     "quote": "the Department Director must submit in writing a memorandum justifying the nature of the emergency",
+     "cite": "Procurement Manual, Emergency Purchases, page 32"
+    }
+   ],
+   "limits": [],
+   "approver": {
+    "text": "The chief procurement officer up to $50,000. Above that, the city solicitor and city manager too.",
+    "quote": "For emergency purchases in excess of $50,000, the approvals of the City Solicitor and City Manager are also required",
+    "cite": "Procurement Manual, Emergency Purchases, page 32"
+   },
+   "papers": [],
+   "quote": "an emergency purchase is any acquisition of supplies, services, construction or demolition made in order to avert a threat to the public health, safety and/or welfare",
+   "cite": "Procurement Manual, Emergency Purchases, page 32",
+   "source": {
+    "label": "City of Cincinnati Procurement Manual",
+    "url": "https://www.cincinnati-oh.gov/purchasing/purchasing-resources/procurement-manual/",
+    "dated": "February 16, 2016"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "cinci-sole",
+   "state": "OH",
+   "gov": "City of Cincinnati",
+   "entity": null,
+   "use": "rule",
+   "path": "sole_source",
+   "name": "Only one supplier, City of Cincinnati",
+   "covers": "Cincinnati can buy without competition when only one vendor can supply it.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "The department first checks the market for anything that does the same job.",
+     "quote": "must first determine whether any functionally equivalent goods or services are available by conducting thorough independent market research",
+     "cite": "Procurement Manual, Single Available Source and Sole Source Purchases, pages 33 and 34"
+    }
+   ],
+   "limits": [],
+   "approver": {
+    "text": "The chief procurement officer and the city manager.",
+    "quote": "to the Chief Procurement Officer and the City Manager for approval",
+    "cite": "Procurement Manual, Single Available Source and Sole Source Purchases, pages 33 and 34"
+   },
+   "papers": [],
+   "quote": "A sole source purchase is one in which only one vendor is capable of supplying the commodity or service.",
+   "cite": "Procurement Manual, Single Available Source and Sole Source Purchases, pages 33 and 34",
+   "source": {
+    "label": "City of Cincinnati Procurement Manual",
+    "url": "https://www.cincinnati-oh.gov/purchasing/purchasing-resources/procurement-manual/",
+    "dated": "February 16, 2016"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "cinci-single",
+   "state": "OH",
+   "gov": "City of Cincinnati",
+   "entity": null,
+   "use": "rule",
+   "path": "special",
+   "name": "One vendor for good reason, City of Cincinnati",
+   "covers": "Cincinnati can choose one vendor when others exist, if there is a strong reason, such as keeping a warranty.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": "Only with a substantial reason to choose that vendor",
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "The chief procurement officer and the city manager.",
+    "quote": "to the Chief Procurement Officer and the City Manager for approval",
+    "cite": "Procurement Manual, Single Available Source and Sole Source Purchases, pages 33 and 34"
+   },
+   "papers": [],
+   "quote": "for substantially valid reasons it is in the best interest of the City to procure from a particular vendor",
+   "cite": "Procurement Manual, Single Available Source and Sole Source Purchases, pages 33 and 34",
+   "source": {
+    "label": "City of Cincinnati Procurement Manual",
+    "url": "https://www.cincinnati-oh.gov/purchasing/purchasing-resources/procurement-manual/",
+    "dated": "February 16, 2016"
    },
    "how": "official",
    "asks": null
@@ -100547,6 +100936,103 @@
     "label": "Fort Bend County Purchasing Manual",
     "url": "https://agendalink.fortbendcountytx.gov/docs/2021/CCTR/20210706_3518/46148%5Fpurchasing%5Fmanual%2E7%2E6%2E21%2Epdf",
     "dated": "July 6, 2021"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "ltmi-coops",
+   "state": "TX",
+   "gov": "Laredo Transit Management",
+   "entity": null,
+   "use": "rule",
+   "path": "coop",
+   "name": "Co-op contracts, Laredo Transit Management",
+   "covers": "Laredo’s transit agency can buy materials and supplies through an approved co-op contract, such as H-GAC, BuyBoard or TXMAS.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "Over $50,000, the city council as the Laredo Mass Transit Board.",
+    "quote": "All purchases, contracts and change orders exceeding $50,000.00.",
+    "cite": "Purchasing and Procurement Policy, section 1(B)"
+   },
+   "papers": [],
+   "quote": "Materials and supplies may also be secured utilizing an approved cooperative purchasing contract (i.e. H-GAC, BuyBoard, TXMAS, etc.).",
+   "cite": "Purchasing and Procurement Policy, section 1(B)",
+   "source": {
+    "label": "Laredo Transit Management Purchasing and Procurement Policy, revision 4",
+    "url": "https://cityoflaredo.com/home/showpublisheddocument/1856/638106011492000000",
+    "dated": "October 28, 2021"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "ltmi-sole",
+   "state": "TX",
+   "gov": "Laredo Transit Management",
+   "entity": null,
+   "use": "rule",
+   "path": "sole_source",
+   "name": "Only one supplier, Laredo Transit Management",
+   "covers": "Laredo’s transit agency can buy without competition when only one responsible source can meet the need.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Check the proposed costs in detail.",
+     "quote": "verifying the proposed cost data, the projections of the data, and the evaluation of the specific elements of costs and profit, is required",
+     "cite": "Purchasing and Procurement Policy, section 31"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "available from only one responsible source, and no other supplies or services will satisfy its requirements",
+   "cite": "Purchasing and Procurement Policy, section 31",
+   "source": {
+    "label": "Laredo Transit Management Purchasing and Procurement Policy, revision 4",
+    "url": "https://cityoflaredo.com/home/showpublisheddocument/1856/638106011492000000",
+    "dated": "October 28, 2021"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "ltmi-emergency",
+   "state": "TX",
+   "gov": "Laredo Transit Management",
+   "entity": null,
+   "use": "rule",
+   "path": "emergency",
+   "name": "Emergencies, Laredo Transit Management",
+   "covers": "Laredo’s transit agency can skip competition when an emergency can’t wait for it.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Check the proposed costs in detail.",
+     "quote": "verifying the proposed cost data, the projections of the data, and the evaluation of the specific elements of costs and profit, is required",
+     "cite": "Purchasing and Procurement Policy, section 31"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "The public exigency or emergency for the requirement will not permit a delay resulting from competitive solicitation",
+   "cite": "Purchasing and Procurement Policy, section 31",
+   "source": {
+    "label": "Laredo Transit Management Purchasing and Procurement Policy, revision 4",
+    "url": "https://cityoflaredo.com/home/showpublisheddocument/1856/638106011492000000",
+    "dated": "October 28, 2021"
    },
    "how": "official",
    "asks": null

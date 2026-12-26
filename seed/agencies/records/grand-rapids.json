@@ -62,6 +62,19 @@
      "read": "checked"
     },
     {
+     "id": "route:grrap-professional",
+     "topic": "exempt",
+     "text": "Grand Rapids chooses professional services on qualifications and best value, not on price alone.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "Department directors up to $5,000, the city manager and purchasing agent up to $10,000, then the City Commission.",
+     "quote": "criteria beyond price and references",
+     "cite": "Administrative Policy 73-09",
+     "url": "https://www.grandrapidsmi.gov/media/sfyd4c1p/adp-73-09-professional-services-contracting.pdf",
+     "read": "checked"
+    },
+    {
      "id": "policy:grr-informal",
      "topic": "amount",
      "text": "Over $500 and up to $50,000, the city takes informal bids or written quotes.",
@@ -127,12 +140,20 @@
      "dated": null,
      "saved_as": "research/documents/grand-rapids/city-of-grand-rapids-doing-business-with-the-city.html",
      "read": "checked"
+    },
+    {
+     "label": "City of Grand Rapids Administrative Policy 73-09, Professional Services Contracting",
+     "url": "https://www.grandrapidsmi.gov/media/sfyd4c1p/adp-73-09-professional-services-contracting.pdf",
+     "dated": "March 9, 2010",
+     "saved_as": "research/documents/grand-rapids/city-of-grand-rapids-adp-73-09-professional-services-contracting.pdf",
+     "read": "checked"
     }
    ],
    "waiting": null,
    "notes": [
     "The page shows no date.",
-    "A 1999 policy, 700-09, lets trained staff buy goods up to $2,500 on the lowest quote."
+    "City Commission Policy 700-09, last changed in October 2015, lets trained staff buy goods up to $2,500 on the lowest quote.",
+    "A district the city helps run, such as a corridor improvement authority, follows its own policy: three quotes from $1,000 and bids over $15,000."
    ],
    "missing": [
     "Which method applies from $10,000 to $50,000. The page is unclear.",

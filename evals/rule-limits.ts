@@ -1102,6 +1102,29 @@ export const RULE_LIMIT_CASES: Case[] = [
     ],
   },
   {
+    id: "limits.guard.state-agencies-twelve",
+    task: "rules_read",
+    title: "Twelve more states' agencies get their own exceptions, their cities don't, and Maryland's emergency line holds",
+    canned: {},
+    run: async () => {
+      const at = (st: string, item: string, total: number, id: string, entity: Who["entity"] = "state_agency") => fitOf(gov(`Example Agency of ${st}`, st, entity), item, total, id)?.fit ?? "none";
+      const sole = { AL: "als", HI: "his", MD: "mds", MS: "mss", NJ: "njs", NY: "nys", PA: "pas" };
+      const shared = { HI: "his-coop", MD: "mds-coop-approval", MI: "mis-coop", NJ: "njs-coop-join", NY: "nys-piggyback", NE: "nes-coop", CO: "cos-coop", IL: "ils-coop" };
+      return {
+        sole: Object.entries(sole).filter(([st, p]) => !/^(if|open)$/.test(at(st, "office chairs", 200_000, `${p}-sole`))).map(([st]) => st).join(),
+        cities: Object.entries(sole).filter(([st, p]) => at(st, "office chairs", 200_000, `${p}-sole`, "municipality") !== "none").map(([st]) => st).join(),
+        shared: Object.entries(shared).filter(([st, id]) => { const f = fitOf(gov(`Example Agency of ${st}`, st, "state_agency"), "office chairs", 200_000, id); return !f || f.fit === "closed" || !f.asks; }).map(([st]) => st).join(),
+        maryland: [50_000, 50_001].map((n) => at("MD", "generator", n, "mds-emergency")).join(),
+      };
+    },
+    expect: [
+      is<S>("a sole source rule in each state, never plainly closed", (v) => v.sole === ""),
+      is<S>("no state agency rule for a city", (v) => v.cities === ""),
+      is<S>("a shared contract is on offer in each state, always with its question", (v) => v.shared === ""),
+      is<S>("Maryland's emergency rule starts above $50,000", (v) => /^closed,(if|open)$/.test(v.maryland!)),
+    ],
+  },
+  {
     id: "limits.guard.saved-documents-four",
     task: "rules_read",
     title: "Meridian, Hillsborough County and Douglas County's schools answer from their own policies on each side of their lines",

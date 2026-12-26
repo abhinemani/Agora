@@ -777,7 +777,7 @@ export const METRO_POLICIES: LocalPolicy[] = [
       { id: "arc-small", kind: "discretion", from: 0, above: false, text: "Up to $5,000, a purchase follows the accounts payable steps, and no competition is described.", quote: "The purchase of any item not requiring a Purchase Order and $ 5,000.00 or below in value shall comply with the Accounts Payable procedures.", source: read("Atlanta Regional Commission Purchasing and Procurement Policy", "https://procurement.atlantaregional.org/wp-content/uploads/2026/01/Purchasing-Procurement-Policy.pdf", "July 1, 2021") },
       { id: "arc-quotes", kind: "quotes", from: 5_000, above: true, quotes: null, text: "Over $5,000 and up to $25,000, ordinary goods follow the purchasing guidelines. The number of quotes wasn't found.", quote: "The purchase of ordinary goods between $ 5,000.01 and $ 25,000.00, or those under $ 5,000.01 requiring a purchase order, shall comply with the purchasing guidelines.", source: read("Atlanta Regional Commission Purchasing and Procurement Policy", "https://procurement.atlantaregional.org/wp-content/uploads/2026/01/Purchasing-Procurement-Policy.pdf", "July 1, 2021") },
     ],
-    missing: ["Rules above $25,000. They are in separate contracting guidelines.", "The board's approval line, and whether the commission can use co-ops."],
+    missing: ["Rules above $25,000. They are in chapters IV and V of the policy, and the copy the commission posts stops at page 13, before them.", "The board's approval line, and whether the commission can use co-ops."],
     notes: [],
   },
   // Miami

@@ -914,7 +914,7 @@ Boston,NH,Town of Hampton Falls,municipality,2396,not_looked,0,NH municipality,S
 Boston,NH,Town of Kensington,municipality,2095,not_looked,0,NH municipality,Sourcewell,gov_nh_kensington
 Boston,NH,Town of Kingston,municipality,6293,not_looked,0,NH municipality,Sourcewell,gov_nh_kingston
 Boston,NH,Town of Lee,municipality,4586,not_looked,0,NH municipality,Sourcewell,gov_nh_lee
-Boston,NH,Town of Londonderry,municipality,27101,read,13,NH municipality,Sourcewell,gov_nh_londonderry
+Boston,NH,Town of Londonderry,municipality,27101,read,16,NH municipality,Sourcewell,gov_nh_londonderry
 Boston,NH,Town of Madbury,municipality,1945,not_looked,0,NH municipality,Sourcewell,gov_nh_madbury
 Boston,NH,Town of Middleton,municipality,1857,not_looked,0,NH municipality,Sourcewell,gov_nh_middleton
 Boston,NH,Town of Milton,municipality,4572,not_looked,0,NH municipality,Sourcewell,gov_nh_milton
@@ -1467,7 +1467,7 @@ Chicago,IL,Oak Park Elementary School District 97,school_district,5596,not_looke
 Chicago,IL,Oak Park and River Forest High School District 200,school_district,3256,not_looked,0,IL school_district,Sourcewell; BuyBoard National,gov_il_oak-park-and-river-forest-high-school-district-200
 Chicago,IL,Orland School District 135,school_district,5201,not_looked,0,IL school_district,Sourcewell; BuyBoard National; E&I Cooperative Services,gov_il_orland-school-district-135
 Chicago,IL,Oswego Community School District 308,school_district,16851,not_looked,0,IL school_district,Sourcewell; E&I Cooperative Services,gov_il_oswego-community-school-district-308
-Chicago,IL,Pace Bus,special_district,,read,7,IL special_district,Sourcewell,gov_il_pace-bus
+Chicago,IL,Pace Bus,special_district,,read,26,IL special_district,Sourcewell,gov_il_pace-bus
 Chicago,IL,Palatine Community Consolidated School District 15,school_district,11184,not_looked,0,IL school_district,Sourcewell,gov_il_palatine-community-consolidated-school-district-15
 Chicago,IL,Palos Community Consolidated School District 118,school_district,2116,not_looked,0,IL school_district,Sourcewell,gov_il_palos-community-consolidated-school-district-118
 Chicago,IL,Palos Heights School District 128,school_district,791,not_looked,0,IL school_district,Sourcewell; Choice Partners,gov_il_palos-heights-school-district-128
@@ -3309,7 +3309,7 @@ Denver,CO,Bennett School District 29J,school_district,1645,not_looked,0,CO schoo
 Denver,CO,Big Sandy School District 100J,school_district,328,not_looked,0,CO school_district,Sourcewell,gov_co_big-sandy-school-district-100j
 Denver,CO,Boulder County,county,330262,read,3,CO county,Sourcewell; BuyBoard National; HGACBuy; CPV Cooperative Purchasing Venture,gov_co_boulder-county
 Denver,CO,Byers School District 32J,school_district,6456,not_looked,0,CO school_district,Sourcewell,gov_co_byers-school-district-32j
-Denver,CO,Centennial Water and Sanitation District,special_district,,read,7,CO special_district,Sourcewell,gov_co_centennial-water-and-sanitation-district
+Denver,CO,Centennial Water and Sanitation District,special_district,,read,10,CO special_district,Sourcewell,gov_co_centennial-water-and-sanitation-district
 Denver,CO,Cherry Creek School District,school_district,51808,read,4,CO school_district,Sourcewell; BuyBoard National; E&I Cooperative Services; CPV Cooperative Purchasing Venture; KCDA (King County Directors' Association),gov_co_cherry-creek-school-district
 Denver,CO,City and County of Broomfield,municipality,78323,read,4,CO municipality,Sourcewell; BuyBoard National; HGACBuy; E&I Cooperative Services,gov_co_broomfield
 Denver,CO,City and County of Denver,municipality,729019,read,41,CO municipality,Texas DIR contracts; Sourcewell; BuyBoard National; HGACBuy; TXShare; CPV Cooperative Purchasing Venture,gov_co_denver
@@ -3342,7 +3342,7 @@ Denver,CO,City of Wheat Ridge,municipality,31999,read,5,CO municipality,Sourcewe
 Denver,CO,Clear Creek County,county,9076,not_looked,0,CO county,Sourcewell; BuyBoard National,gov_co_clear-creek-county
 Denver,CO,Clear Creek School District RE-1,school_district,652,not_looked,0,CO school_district,Sourcewell,gov_co_clear-creek-school-district-re-1
 Denver,CO,Deer Trail School District 26J,school_district,361,not_looked,0,CO school_district,Sourcewell,gov_co_deer-trail-school-district-26j
-Denver,CO,Denver Health and Hospital Authority,special_district,,read,8,CO special_district,,gov_co_denver-health-and-hospital-authority
+Denver,CO,Denver Health and Hospital Authority,special_district,,read,11,CO special_district,,gov_co_denver-health-and-hospital-authority
 Denver,CO,Denver Housing Authority,special_district,,read,3,CO special_district,Sourcewell; CPV Cooperative Purchasing Venture,gov_co_denver-housing-authority
 Denver,CO,Denver Public Schools,school_district,88258,read,2,CO school_district,Sourcewell; BuyBoard National; HGACBuy; Choice Partners; E&I Cooperative Services,gov_co_denver-public-schools
 Denver,CO,Denver Regional Council of Governments,special_district,,read,8,CO special_district,,co.denver-regional-council-of-governments
@@ -5270,7 +5270,7 @@ Los Angeles,CA,Los Angeles County,county,9757179,read,17,CA county,Sourcewell,go
 Los Angeles,CA,Los Angeles County Development Authority,special_district,,read,1,CA special_district,Sourcewell,gov_ca_los-angeles-county-development-authority
 Los Angeles,CA,Los Angeles County Metropolitan Transportation Authority,special_district,,read,2,CA special_district,Washington DES Cooperative contracts (users outside Washington); Sourcewell,gov_ca_los-angeles-county-metropolitan-transportation-authority
 Los Angeles,CA,Los Angeles County Office of Education,school_district,1597,not_looked,0,CA school_district,Sourcewell; Choice Partners; Education Technology Joint Powers Authority (Ed Tech JPA),gov_ca_los-angeles-county-office-of-education
-Los Angeles,CA,Los Angeles County Sanitation Districts,special_district,,read,8,CA special_district,Sourcewell,gov_ca_los-angeles-county-sanitation-districts
+Los Angeles,CA,Los Angeles County Sanitation Districts,special_district,,read,12,CA special_district,Sourcewell,gov_ca_los-angeles-county-sanitation-districts
 Los Angeles,CA,Los Angeles Department of Water and Power,special_district,,read,1,CA special_district,Sourcewell,gov_ca_los-angeles-department-of-water-and-power
 Los Angeles,CA,Los Angeles Unified School District,school_district,419929,read,1,CA school_district,Texas DIR contracts; Sourcewell; HGACBuy; Choice Partners; E&I Cooperative Services; CPV Cooperative Purchasing Venture,gov_ca_los-angeles-usd
 Los Angeles,CA,Los Nietos School District,school_district,1251,not_looked,0,CA school_district,Sourcewell; Super Co-Op Joint Powers Authority,gov_ca_los-nietos-school-district
@@ -8010,7 +8010,7 @@ Orlando,FL,Lake County,county,444204,not_looked,0,FL county,Sourcewell; BuyBoard
 Orlando,FL,Lake County School District,school_district,48285,not_looked,0,FL school_district,Sourcewell; Choice Partners; Bay Area Schools Purchasing Consortium (BASPC),gov_fl_lake-county-school-district
 Orlando,FL,Orange County,county,1533646,read,15,FL county,Texas DIR contracts; NASPO ValuePoint; Sourcewell; BuyBoard National; HGACBuy,gov_fl_orange-county
 Orlando,FL,Orange County Public Schools,school_district,206815,not_found,0,FL school_district,Sourcewell; BuyBoard National; HGACBuy; Choice Partners; E&I Cooperative Services,gov_fl_orange-county-public-schools
-Orlando,FL,Osceola County,county,468058,read,5,FL county,Sourcewell; BuyBoard National,gov_fl_osceola-county
+Orlando,FL,Osceola County,county,468058,read,23,FL county,Sourcewell; BuyBoard National,gov_fl_osceola-county
 Orlando,FL,Osceola County School District,school_district,74289,not_looked,0,FL school_district,Sourcewell; E&I Cooperative Services; Bay Area Schools Purchasing Consortium (BASPC),gov_fl_osceola-county-school-district
 Orlando,FL,Seminole County,county,494605,not_looked,0,FL county,Sourcewell; BuyBoard National; CPV Cooperative Purchasing Venture,gov_fl_seminole-county
 Orlando,FL,Seminole County Public Schools,school_district,65443,not_looked,0,FL school_district,Sourcewell; BuyBoard National; Choice Partners; E&I Cooperative Services; Bay Area Schools Purchasing Consortium (BASPC); Cooperative Purchasing Connection (CPC),gov_fl_seminole-county-public-schools

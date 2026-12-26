@@ -2087,15 +2087,15 @@
    },
    "limits": [
     {
-     "amount": "Up to $50,000",
+     "amount": "Up to $20,000",
      "from": 0,
      "needs": "Not on file: ask purchasing",
      "set_by": [],
      "approver": null
     },
     {
-     "amount": "Over $50,000, up to $80,000",
-     "from": 50000,
+     "amount": "Over $20,000, up to $80,000",
+     "from": 20000,
      "needs": "Not on file: ask purchasing",
      "set_by": [],
      "approver": "Board of County Commissioners"
@@ -2180,12 +2180,12 @@
     {
      "id": "policy:yel-board",
      "topic": "approve",
-     "text": "Over $50,000, the Board of County Commissioners approves.",
-     "from": 50000,
+     "text": "The commissioners approve a contract over $20,000, or one longer than a year.",
+     "from": 20000,
      "above": true,
      "quotes": null,
      "approver": "Board of County Commissioners",
-     "quote": "Any individual expenditures exceeding $50,000 shall be submitted to the Board of County Commissioners for approval.",
+     "quote": "The contract is in excess of $20,000",
      "cite": null,
      "url": "https://www.yellowstonecountymt.gov/BOCCDocs/2025/BOCCREG/20251230_1525/15899_Yellowstone_County_Purchasing_Policy_25-139.pdf",
      "read": "checked"
@@ -2234,7 +2234,9 @@
    ],
    "waiting": null,
    "notes": [
-    "For a building project the commissioners already approved, the finance director may approve up to $50,000."
+    "Goods or services the commissioners approved in the budget, under $80,000, don't need their approval again. Neither do routine operating and maintenance contracts (sections F and M).",
+    "For a building project the commissioners already approved, the finance director may approve up to $50,000.",
+    "Architects and engineers go through bids or proposals over $50,000. Technology goes to the county's technology office for review first."
    ],
    "missing": [
     "Whether the county asks for quotes under $80,000."

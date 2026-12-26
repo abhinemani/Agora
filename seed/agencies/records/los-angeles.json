@@ -4322,6 +4322,58 @@
      "read": "checked"
     },
     {
+     "id": "route:lacsr-emergency",
+     "topic": "special",
+     "text": "The districts can act at once to repair or protect facilities, or to protect health, property or the environment.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The purchasing agent. The board confirms anything over $100,000 afterward.",
+     "quote": "It is necessary to repair, restore, replace, or protect District facilities or prevent or correct damage caused by District operations",
+     "cite": "Purchasing Policy § 3.1(a)",
+     "url": "https://lacsd.org/home/showpublisheddocument/12916/638567209046500000",
+     "read": "checked"
+    },
+    {
+     "id": "route:lacsr-deadline",
+     "topic": "special",
+     "text": "The districts can skip bids when a construction or repair date can’t be met and the delay would cost more than bidding saves.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The purchasing agent decides.",
+     "quote": "Construction or repair completion dates cannot be met, and delays will lead to costs that exceed possible savings from following the bid requirements.",
+     "cite": "Purchasing Policy § 2.5(b)",
+     "url": "https://lacsd.org/home/showpublisheddocument/12916/638567209046500000",
+     "read": "checked"
+    },
+    {
+     "id": "route:lacsr-used",
+     "topic": "exempt",
+     "text": "The districts can buy used equipment without bids when waiting for the next board meeting would lose the savings.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "The Purchasing Agent may purchase used equipment without following the bid procedures in this Policy",
+     "cite": "Purchasing Policy § 2.13",
+     "url": "https://lacsd.org/home/showpublisheddocument/12916/638567209046500000",
+     "read": "checked"
+    },
+    {
+     "id": "route:lacsr-engineers",
+     "topic": "exempt",
+     "text": "The districts hire architects, engineers, surveyors and construction managers on competence and qualifications.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "shall be selected based on demonstrated competence and on the professional qualifications necessary for the satisfactory performance of the services required",
+     "cite": "Purchasing Policy § 2.12",
+     "url": "https://lacsd.org/home/showpublisheddocument/12916/638567209046500000",
+     "read": "checked"
+    },
+    {
      "id": "policy:lsd-three",
      "topic": "amount",
      "text": "Over $5,000 and up to $50,000, the districts ask at least three suppliers.",

@@ -1139,6 +1139,102 @@ export const RULE_LIMIT_CASES: Case[] = [
     ],
   },
   {
+    id: "limits.guard.state-agencies-by-law",
+    task: "rules_read",
+    title: "More states' agencies get their own exceptions, their cities don't, and Maryland's emergency line holds",
+    canned: {},
+    run: async () => {
+      const at = (st: string, item: string, total: number, id: string, entity: Who["entity"] = "state_agency") => fitOf(gov(`Example Agency of ${st}`, st, entity), item, total, id)?.fit ?? "none";
+      const sole = { AL: "als", HI: "his", MD: "mds", MS: "mss", NJ: "njs", NY: "nys", PA: "pas", OR: "ors", NC: "ncs" };
+      const shared = { HI: "his-coop", MD: "mds-coop-approval", MI: "mis-coop", NJ: "njs-coop-join", NY: "nys-piggyback", NE: "nes-coop", CO: "cos-coop", IL: "ils-coop", OR: "ors-coop", CT: "cts-coop", FL: "fls-coop", OK: "oks-coop", TN: "tns-coop", MT: "mts-coop", KY: "kys-coop", AZ: "azs-coop", NC: "ncs-coop" };
+      return {
+        sole: Object.entries(sole).filter(([st, p]) => !/^(if|open)$/.test(at(st, "office chairs", 200_000, `${p}-sole`))).map(([st]) => st).join(),
+        cities: Object.entries(sole).filter(([st, p]) => at(st, "office chairs", 200_000, `${p}-sole`, "municipality") !== "none").map(([st]) => st).join(),
+        shared: Object.entries(shared).filter(([st, id]) => { const f = fitOf(gov(`Example Agency of ${st}`, st, "state_agency"), "office chairs", 200_000, id); return !f || f.fit === "closed" || !f.asks; }).map(([st]) => st).join(),
+        dakota: at("SD", "office chairs", 200_000, "sds-shared"),
+        maryland: [50_000, 50_001].map((n) => at("MD", "generator", n, "mds-emergency")).join(),
+      };
+    },
+    expect: [
+      is<S>("a sole source rule in each state, never plainly closed", (v) => v.sole === ""),
+      is<S>("no state agency rule for a city", (v) => v.cities === ""),
+      is<S>("a shared contract is on offer in each state, always with its question", (v) => v.shared === ""),
+      is<S>("a South Dakota agency can use a contract another government bid", (v) => /^(if|open)$/.test(v.dakota!)),
+      is<S>("Maryland's emergency rule starts above $50,000", (v) => /^closed,(if|open)$/.test(v.maryland!)),
+    ],
+  },
+  {
+    id: "limits.guard.state-manuals",
+    task: "rules_read",
+    title: "California's services rules, Rhode Island's three quotes and Michigan schools' current limit answer from the state's own documents",
+    canned: {},
+    run: async () => {
+      const at = (st: string, item: string, total: number, id: string, entity: Who["entity"] = "state_agency") => fitOf(gov(`Example Agency of ${st}`, st, entity), item, total, id)?.fit ?? "none";
+      return {
+        services: [19_000, 20_000].map((n) => at("CA", "janitorial services", n, "cas-services")).join(),
+        training: [50_000, 50_001].map((n) => at("CA", "staff training", n, "cas-training")).join(),
+        city: at("CA", "staff training", 20_000, "cas-training", "municipality"),
+        rhode: [10_000, 10_001].map((n) => at("RI", "office chairs", n, "ris-quotes")).join(),
+        works: [25_000, 25_001].map((n) => at("RI", "roof replacement", n, "ris-works")).join(),
+        michigan: String(fitOf(gov("Example School District", "MI", "school_district"), "office chairs", 30_000, "mi-sch-small")?.covers),
+      };
+    },
+    expect: [
+      is<S>("a California department buys services under $20,000 on one quote", (v) => /^(if|open),closed$/.test(v.services!)),
+      is<S>("and an existing course up to $50,000", (v) => /^(if|open),closed$/.test(v.training!)),
+      is<S>("a California city doesn't get the state's rule", (v) => v.city === "none"),
+      is<S>("Rhode Island's three quotes reach $10,000", (v) => /^(if|open),closed$/.test(v.rhode!)),
+      is<S>("and $25,000 for building work", (v) => /^(if|open),closed$/.test(v.works!)),
+      is<S>("Michigan schools use the state's $31,321", (v) => v.michigan!.includes("$31,321")),
+    ],
+  },
+  {
+    id: "limits.guard.state-laws-2026",
+    task: "rules_read",
+    title: "Nebraska's power districts, a Florida county's lawyer and an Alaska school's building work answer from the law, and only there",
+    canned: {},
+    run: async () => {
+      const at = (name: string, st: string, entity: Who["entity"], item: string, total: number, id: string) => fitOf(gov(name, st, entity), item, total, id)?.fit ?? "none";
+      return {
+        power: [750_000, 750_001].map((n) => at("Example Public Power District", "NE", "special_district", "transformers", n, "ned-power-small")).join(),
+        sewer: [49_999, 50_000].map((n) => at("Milwaukee Metropolitan Sewerage District", "WI", "special_district", "office chairs", n, "wid-sewer-small")).join(),
+        other: at("Example Sanitary District", "WI", "special_district", "office chairs", 20_000, "wid-sewer-small"),
+        water: at("Example Water District", "NE", "special_district", "transformers", 100_000, "ned-power-small"),
+        lawyer: [at("Example County", "FL", "county", "legal services", 100_000, "flc-attorney"), at("Example County", "FL", "county", "office chairs", 100_000, "flc-attorney")].join(),
+        alaska: [100_000, 100_001].map((n) => at("Example School District", "AK", "school_district", "roof replacement", n, "ak-sch-works")).join(),
+      };
+    },
+    expect: [
+      is<S>("a Nebraska power district buys up to $750,000 without sealed bids", (v) => /^(if|open),closed$/.test(v.power!)),
+      is<S>("Milwaukee's sewerage district takes bids from $50,000, and the figure is its alone", (v) => /^(if|open),closed$/.test(v.sewer!) && /^(none|closed)$/.test(v.other!)),
+      is<S>("a Nebraska water district doesn't get that figure", (v) => /^(none|closed)$/.test(v.water!)),
+      is<S>("a Florida county's lawyer may need no bids, and its chairs aren't lawyers", (v) => /^if,(none|closed)$/.test(v.lawyer!)),
+      is<S>("an Alaska school's building work stops at $100,000", (v) => /^(if|open),closed$/.test(v.alaska!)),
+    ],
+  },
+  {
+    id: "limits.guard.saved-documents-five",
+    task: "rules_read",
+    title: "Osceola County's exceptions hold, and Brookhaven answers from its 2023 policy, not its 2020 one",
+    canned: {},
+    run: async () => {
+      const at = (name: string, st: string, item: string, total: number, id: string, entity: Who["entity"] = "municipality") => fitOf(gov(name, st, entity), item, total, id)?.fit ?? "none";
+      return {
+        emergency: at("City of Brookhaven", "GA", "generator", 100_000, "brkhv-emergency"),
+        formal: /50000\b/.test(JSON.stringify(rulesFor({ agency_settings: [] }, { name: "City of Brookhaven", state: "GA" }))) ? "2020" : "2023",
+        renewal: [at("Osceola County", "FL", "software license renewal", 200_000, "osc-software", "county"), at("Osceola County", "FL", "office chairs", 200_000, "osc-software", "county")].join(),
+        shared: at("Osceola County", "FL", "office chairs", 200_000, "osc-share", "county"),
+        neighbor: at("Orange County", "FL", "office chairs", 200_000, "osc-share", "county"),
+      };
+    },
+    expect: [
+      is<S>("no $50,000 line is left from the 2020 policy", (v) => v.formal === "2023"),
+      is<S>("an emergency needs no bids at $100,000", (v) => /^(if|open)$/.test(v.emergency!)),
+      is<S>("a software renewal, and never chairs", (v) => /^(if|open),none$/.test(v.renewal!)),
+      is<S>("a co-op is on offer in Osceola and not next door", (v) => v.shared !== "none" && v.shared !== "closed" && v.neighbor === "none"),
+    ],
+  },
+  {
     id: "limits.guard.saved-documents-four",
     task: "rules_read",
     title: "Meridian, Hillsborough County and Douglas County's schools answer from their own policies on each side of their lines",
@@ -1219,6 +1315,7 @@ export const RULE_LIMIT_CASES: Case[] = [
         professional: [at("City of Grand Rapids", "MI", "architect", 40_000, "grrap-professional"), at("City of Grand Rapids", "MI", "office chairs", 40_000, "grrap-professional")].join(),
         state: at("Atlanta-region Transit Link Authority", "GA", "office chairs", 400_000, "atlk-state", "special_district"),
         approver: ruleMap({ rules: rulesFor({ agency_settings: [] }, { name: "Galveston County", state: "TX" }), state: "TX", entity: "county", row: null, total: 20_000, route: "open_market", funding: "no" }).lines.filter((l) => l.layer === "approval").map((l) => l.text).join(" "),
+        pace: [at("Pace Suburban Bus", "IL", "bus", 900_000, "pacep-buses", "special_district"), at("Pace Suburban Bus", "IL", "office chairs", 900_000, "pacep-buses", "special_district")].join(),
         elsewhere: [at("City of Atlanta", "GA", "office chairs", 400_000, "atlk-state"), at("City of Laredo", "TX", "office chairs", 90_000, "ltmi-coops"), at("City of Baltimore", "MD", "office chairs", 90_000, "blcp-coop")].join(),
       };
     },
@@ -1226,6 +1323,7 @@ export const RULE_LIMIT_CASES: Case[] = [
       is<S>("an architect, and never chairs", (v) => /^(if|open),none$/.test(v.professional!)),
       is<S>("a Georgia state contract at any price", (v) => /^(if|open)$/.test(v.state!)),
       is<S>("a technology office is never the approver for everything in Galveston County", (v) => !/technology/i.test(v.approver!)),
+      is<S>("Pace may negotiate for a bus with conditions, and never for chairs", (v) => v.pace === "if,none"),
       is<S>("never the city around the transit agency or the county", (v) => v.elsewhere === "none,none,none"),
     ],
   },

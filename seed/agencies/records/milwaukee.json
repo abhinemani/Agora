@@ -826,7 +826,26 @@
     "looked_on": "2026-12-25",
     "found": "No purchasing rules with dollar limits were found for the district."
    },
-   "limits": null,
+   "limits": [
+    {
+     "amount": "Under $50,000",
+     "from": 0,
+     "needs": "No state bid",
+     "set_by": [
+      "state"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "$50,000 or more",
+     "from": 50000,
+     "needs": "A formal bid",
+     "set_by": [
+      "state"
+     ],
+     "approver": null
+    }
+   ],
    "local_rules": [],
    "disagreements": [],
    "coops": [

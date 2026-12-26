@@ -318,4 +318,73 @@ export const COMBINE_CASES: Case[] = [
       is<{ page: string }>("the page gives the same no", (v) => v.page === "No"),
     ],
   },
+  {
+    id: "combine.guard.school-meals",
+    task: "rules_read",
+    title: "Federal school meal money brings its own rules to food and to meal companies, and to nothing else",
+    canned: {},
+    run: async () => ({
+      milk: buy(SCHOOL, "milk", 60_000, { money: "federal" }),
+      local: buy(SCHOOL, "milk", 60_000),
+      city: buy(CITY, "milk", 60_000, { money: "federal" }),
+      food: buy(SCHOOL, "food", 60_000, { money: "federal" }),
+      company: buy(SCHOOL, "food service management", 60_000, { money: "federal" }),
+      chairs: buy(SCHOOL, "office chairs", 60_000, { money: "federal" }),
+    }),
+    expect: [
+      is<B>("the limit on foreign food on a school's milk", (v) => has(v.milk!, /limit on foreign food/)),
+      is<B>("not with local money, for a city, or for chairs", (v) => ![v.local!, v.city!, v.chairs!].some((b) => has(b, /^School meal/))),
+      is<B>("the state's review only for a company that runs the meals", (v) => has(v.company!, /the state checks the contract/) && !has(v.milk!, /the state checks the contract/)),
+      is<B>("food itself doesn't bring the company's rules", (v) => !has(v.food!, /School meal companies/)),
+    ],
+  },
+  {
+    id: "combine.guard.supplier-laws",
+    task: "rules_read",
+    title: "State laws on which suppliers and products are allowed add a step where they apply, and only there",
+    canned: {},
+    run: async () => {
+      const at = (state: string, entity: EntityType, item: string, amount: number, on = DAY) => buy({ state, name: `Example of ${state}`, entity, population: null }, item, amount, { on });
+      return {
+        florida: at("FL", "county", "office chairs", 100_000), under: at("FL", "county", "office chairs", 99_999),
+        drone: at("MS", "municipality", "drones", 20_000), chairs: at("MS", "municipality", "office chairs", 20_000),
+        nebraska: at("NE", "state_agency", "drones", 20_000), january: at("NE", "state_agency", "drones", 20_000, "2027-01-01"),
+        software: at("NE", "school_district", "software", 20_000), ohio: at("OH", "state_agency", "office chairs", 20_000), city: at("OH", "municipality", "office chairs", 20_000),
+        texas: at("TX", "municipality", "drones", 20_000),
+      };
+    },
+    expect: [
+      is<B>("Florida's boycott list starts at $100,000", (v) => has(v.florida!, /Israel boycott list/) && !has(v.under!, /Israel boycott list/)),
+      is<B>("Mississippi's American-made rule reaches drones and not chairs", (v) => has(v.drone!, /American-made drones/) && !has(v.chairs!, /American-made drones/)),
+      is<B>("Nebraska's list binds a state agency from January 1, 2027", (v) => !has(v.nebraska!, /Only drones on/) && has(v.january!, /Only drones on/)),
+      is<B>("a Nebraska school asks a software seller for its certification", (v) => has(v.software!, /foreign adversary/)),
+      is<B>("Ohio's required programs come first for its agencies, not its cities", (v) => has(v.ohio!, /required programs/) && !has(v.city!, /required programs/)),
+      is<B>("no state's rule reaches another state", (v) => !has(v.texas!, /American-made|secure list|foreign adversary/)),
+    ],
+  },
+  {
+    id: "combine.guard.state-guides",
+    task: "rules_read",
+    title: "What a state's guides and opinions say about co-ops, bonds and building work is shown where it applies",
+    canned: {},
+    run: async () => {
+      const at = (state: string, entity: EntityType, item: string, amount: number, x: Partial<Purchase> = {}) => buy({ state, name: `Example of ${state}`, entity, population: null }, item, amount, { on: DAY, ...x });
+      const coop = through("Sourcewell");
+      return {
+        roof: at("OH", "municipality", "roof replacement", 200_000, coop), chairs: at("OH", "municipality", "office chairs", 200_000, coop),
+        washington: at("WA", "municipality", "office chairs", 200_000, coop), own: at("WA", "municipality", "office chairs", 200_000), modular: at("CA", "school_district", "modular classrooms", 200_000, coop),
+        bond: at("NH", "municipality", "roof replacement", 35_000), under: at("NH", "municipality", "roof replacement", 34_999),
+        connecticut: at("CT", "municipality", "roof replacement", 1_000_001), million: at("CT", "municipality", "roof replacement", 1_000_000),
+        montana: at("MT", "county", "roof replacement", 200_000),
+      };
+    },
+    expect: [
+      is<B>("Ohio's co-op law stops at construction", (v) => line(v.roof!, "ohx-coop-works") && !line(v.chairs!, "ohx-coop-works") && v.roof!.answer.word !== "Yes"),
+      is<B>("a Washington city signs an agreement with the government whose contract it uses", (v) => has(v.washington!, /agreement with the government whose contract/) && !has(v.own!, /agreement with the government whose contract/)),
+      is<B>("a caution about a contract doesn't close it", (v) => v.washington!.answer.word !== "No" && v.modular!.answer.word !== "No" && line(v.modular!, "cax-modular")),
+      is<B>("New Hampshire's bond starts at $35,000", (v) => has(v.bond!, /bond on New Hampshire/) && !has(v.under!, /bond on New Hampshire/)),
+      is<B>("Connecticut's approved builders start above $1,000,000", (v) => has(v.connecticut!, /state-approved builder/) && !has(v.million!, /state-approved builder/)),
+      is<B>("Montana asks bidders about conflicts", (v) => has(v.montana!, /Conflicts disclosed/)),
+    ],
+  },
 ];

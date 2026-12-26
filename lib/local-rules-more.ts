@@ -189,13 +189,17 @@ export const MORE_POLICIES: LocalPolicy[] = [
     agency: "Yellowstone County", state: "MT", entity: "county", metro: null, read_on: "2026-12-26", main: YELLOWSTONE,
     rules: [
       { id: "yel-formal", kind: "formal", from: 80_000, above: true, text: "Over $80,000, the county follows Montana's bidding law.", quote: "Purchases exceeding $80,000, in line with MCA limits.", source: YELLOWSTONE },
-      { id: "yel-board", kind: "approval", from: 50_000, above: true, who: "Board of County Commissioners", elected: true, text: "Over $50,000, the Board of County Commissioners approves.", quote: "Any individual expenditures exceeding $50,000 shall be submitted to the Board of County Commissioners for approval.", source: YELLOWSTONE },
+      { id: "yel-board", kind: "approval", from: 20_000, above: true, who: "Board of County Commissioners", elected: true, text: "The commissioners approve a contract over $20,000, or one longer than a year.", quote: "The contract is in excess of $20,000", source: YELLOWSTONE },
       { id: "yel-coop", kind: "coop", from: null, above: false, text: "The county may buy from a government's contract without bidding, as Montana law allows. Staff can't go over their own approval limits.", quote: "an agreement for Cooperative Purchasing may be entered into without procurement with", source: YELLOWSTONE },
       { id: "yel-sole", kind: "paperwork", from: 10_000, above: true, text: "Over $10,000 with no bid or proposals, the department fills in a sole source form.", quote: "if the purchase of goods/services exceeds $10,000, and no competitive bid or proposal process is used, a Sole Source Procurement Justification Form", source: YELLOWSTONE },
       { id: "yel-rte", kind: "paperwork", from: 5000, above: false, text: "Equipment of $5,000 or more that lasts a year needs a request to expend.", quote: "for all requests (costing $5,000 or more with a useful life of at least one year)", source: YELLOWSTONE },
     ],
     missing: ["Whether the county asks for quotes under $80,000."],
-    notes: ["For a building project the commissioners already approved, the finance director may approve up to $50,000."],
+    notes: [
+      "Goods or services the commissioners approved in the budget, under $80,000, don't need their approval again. Neither do routine operating and maintenance contracts (sections F and M).",
+      "For a building project the commissioners already approved, the finance director may approve up to $50,000.",
+      "Architects and engineers go through bids or proposals over $50,000. Technology goes to the county's technology office for review first.",
+    ],
   },
   {
     agency: "Missoula County", state: "MT", entity: "county", metro: null, read_on: "2026-12-26", main: MISSOULA_COUNTY,

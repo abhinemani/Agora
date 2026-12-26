@@ -894,6 +894,45 @@
      "read": "checked"
     },
     {
+     "id": "route:londr-utilities",
+     "topic": "exempt",
+     "text": "Londonderry can pay utility bills outside its purchasing steps.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Utility bills",
+     "cite": "Purchasing Policy, section IV.B(1)",
+     "url": "https://londonderrynh.gov/DocumentCenter/View/2450/TC-910-Purchasing-Policy-PDF",
+     "read": "checked"
+    },
+    {
+     "id": "route:londr-maintenance",
+     "topic": "exempt",
+     "text": "Londonderry can maintain and repair office equipment, vehicles and other equipment outside its purchasing steps.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Vehicle and equipment maintenance and repairs",
+     "cite": "Purchasing Policy, section IV.B(4) and (5)",
+     "url": "https://londonderrynh.gov/DocumentCenter/View/2450/TC-910-Purchasing-Policy-PDF",
+     "read": "checked"
+    },
+    {
+     "id": "route:londr-waiver",
+     "topic": "special",
+     "text": "Londonderry’s purchasing agent can waive advertised bids.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The purchasing agent, after talking to the town manager.",
+     "quote": "The Purchasing Agent may waive advertised competitive selection requirements after consultation with the Town Manager.",
+     "cite": "Purchasing Policy, section V.A(k)",
+     "url": "https://londonderrynh.gov/DocumentCenter/View/2450/TC-910-Purchasing-Policy-PDF",
+     "read": "checked"
+    },
+    {
      "id": "policy:lond-verbal",
      "topic": "amount",
      "text": "Over $2,500, it gets three quotes. They can be spoken up to $5,000.",

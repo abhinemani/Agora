@@ -68,6 +68,7 @@ To add a package: `npm run store:research -- <folder>`, look at any email addres
 | `documents-not-stored.md` | Documents linked but not saved then, with the reason | Some have been saved since: DOCUMENTS.md is current |
 | `north-texas-findings.md` | What search results said about 11 North Texas agencies | Leads only: none of those documents had been opened |
 | `txshare-pages.md` | TXShare's 80 contract categories and 442 supplier pages, from its sitemap | Shows a page exists, not that its contract is current |
+| `state-files-compared.md` | The 50 state files set against Agora's rules: what was added, what couldn't be opened, and where they differed | Agora's own reading. The official source was opened for each addition |
 | `sites-to-allow.txt` | Sites that hold documents still to collect | A list |
 | `download-results.json`, `download-results-owner-folder.csv` | What each download attempt returned | A log |
 

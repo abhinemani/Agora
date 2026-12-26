@@ -2,7 +2,7 @@
 
 The laws, codes, manuals, policies and contract papers Agora has collected, and the research done on them. Written by `npm run index:documents` from the README beside each set, so change those and run it again.
 
-**589 documents**, 498 of them read for a rule or a contract, and **217 research files**.
+**603 documents**, 512 of them read for a rule or a contract, and **218 research files**.
 
 What couldn't be stored, with its link and the reason, is under [Not kept here](seed/rules/source/README.md#not-kept-here).
 
@@ -11,14 +11,14 @@ What couldn't be stored, with its link and the reason, is under [Not kept here](
 | [Federal](#federal) | 17 | 14 | 0 |
 | [Alabama](#alabama) | 7 | 7 | 0 |
 | [Alaska](#alaska) | 10 | 4 | 0 |
-| [Arizona](#arizona) | 34 | 29 | 9 |
+| [Arizona](#arizona) | 35 | 30 | 9 |
 | [Arkansas](#arkansas) | 19 | 18 | 1 |
-| [California](#california) | 5 | 4 | 2 |
+| [California](#california) | 6 | 5 | 2 |
 | [Colorado](#colorado) | 52 | 49 | 8 |
 | [Connecticut](#connecticut) | 6 | 3 | 0 |
 | [Delaware](#delaware) | 7 | 6 | 1 |
 | [District of Columbia](#district-of-columbia) | 4 | 1 | 0 |
-| [Florida](#florida) | 4 | 3 | 0 |
+| [Florida](#florida) | 7 | 6 | 0 |
 | [Georgia](#georgia) | 8 | 6 | 1 |
 | [Hawaii](#hawaii) | 8 | 6 | 0 |
 | [Idaho](#idaho) | 5 | 5 | 1 |
@@ -34,12 +34,12 @@ What couldn't be stored, with its link and the reason, is under [Not kept here](
 | [Michigan](#michigan) | 6 | 5 | 1 |
 | [Minnesota](#minnesota) | 7 | 4 | 0 |
 | [Mississippi](#mississippi) | 9 | 8 | 0 |
-| [Missouri](#missouri) | 1 | 1 | 0 |
+| [Missouri](#missouri) | 5 | 5 | 0 |
 | [Montana](#montana) | 5 | 4 | 3 |
 | [Nebraska](#nebraska) | 3 | 3 | 0 |
 | [Nevada](#nevada) | 4 | 2 | 2 |
 | [New Hampshire](#new-hampshire) | 4 | 4 | 2 |
-| [New Jersey](#new-jersey) | 9 | 5 | 0 |
+| [New Jersey](#new-jersey) | 11 | 7 | 0 |
 | [New Mexico](#new-mexico) | 11 | 6 | 3 |
 | [New York](#new-york) | 6 | 2 | 0 |
 | [North Carolina](#north-carolina) | 3 | 3 | 0 |
@@ -50,7 +50,7 @@ What couldn't be stored, with its link and the reason, is under [Not kept here](
 | [Pennsylvania](#pennsylvania) | 13 | 9 | 1 |
 | [Puerto Rico](#puerto-rico) | 4 | 3 | 0 |
 | [Rhode Island](#rhode-island) | 3 | 2 | 0 |
-| [South Carolina](#south-carolina) | 5 | 4 | 2 |
+| [South Carolina](#south-carolina) | 6 | 5 | 2 |
 | [South Dakota](#south-dakota) | 2 | 2 | 0 |
 | [Tennessee](#tennessee) | 9 | 9 | 1 |
 | [Texas](#texas) | 96 | 86 | 20 |
@@ -60,7 +60,7 @@ What couldn't be stored, with its link and the reason, is under [Not kept here](
 | [Washington](#washington) | 13 | 10 | 1 |
 | [West Virginia](#west-virginia) | 11 | 11 | 0 |
 | [Wisconsin](#wisconsin) | 12 | 11 | 0 |
-| [Wyoming](#wyoming) | 11 | 10 | 1 |
+| [Wyoming](#wyoming) | 13 | 12 | 1 |
 
 ## Research and analysis
 
@@ -73,6 +73,7 @@ What each file is, who made it and how far to trust it: [research/README.md](res
 - [agora-notes/download-results.json](research/agora-notes/download-results.json)
 - [agora-notes/north-texas-findings.md](research/agora-notes/north-texas-findings.md)
 - [agora-notes/sites-to-allow.txt](research/agora-notes/sites-to-allow.txt)
+- [agora-notes/state-files-compared.md](research/agora-notes/state-files-compared.md)
 - [agora-notes/txshare-pages.md](research/agora-notes/txshare-pages.md)
 - [document-links.csv](research/document-links.csv)
 - [handoff-2026-12-26/agencies.csv](research/handoff-2026-12-26/agencies.csv)
@@ -333,6 +334,7 @@ What each file is, who made it and how far to trust it: [research/README.md](res
 
 ## Arizona
 
+- [Arizona Revised Statutes § 41-2535](seed/rules/source/az-ars-41-2535.pdf) ([official source](https://www.azleg.gov/ars/41/02535.htm))
 - [Arizona: Arizona Auditor General, Uniform System of Financial Records for Arizona School Districts, includes purchasing rules (2026)](seed/rules/source/az-auditor-general-uniform-system-of-financial-records-for-arizona-school-2026.pdf) ([official source](https://www.azauditor.gov/sites/default/files/2026-06/USFR63025_0_0.pdf))
 - [Arizona, Phoenix: Housing Authority of Maricopa County, board minutes (2025)](seed/rules/source/az-maricopa-county-housing-authority-minutes-2025.pdf) ([official source](https://maricopahousing.org/wp-content/uploads/2025/12/2025-Archived-BOC-Minutes.pdf)). Not yet used by a rule
 - [Arizona: Auditor General, school districts' financial records compliance questionnaire (fiscal year 2025)](seed/rules/source/az-usfr-compliance-questionnaire-2025.pdf) ([official source](https://www.azauditor.gov/sites/default/files/2025-09/FY_2025_USFR_Compliance_Questionnaire.pdf)). Not yet used by a rule
@@ -424,6 +426,7 @@ What each file is, who made it and how far to trust it: [research/README.md](res
 
 - [**OLD: dated 2016, so check for a newer one.** California, Los Angeles: County of Los Angeles, Purchasing Policy A-0300 Departmental Authority and dollar limits (2016)](seed/rules/source/ca-county-los-angeles-purchasing-policy-a-0300-departmental-authority-and-dollar-2016.pdf) ([official source](https://doingbusiness.lacounty.gov/wp-content/uploads/2018/01/A-0300.pdf))
 - [**OLD: dated 2004, so check for a newer one.** California, Los Angeles: County of Los Angeles, Purchasing Policy M-1100 Bid Protest (2004)](seed/rules/source/ca-county-los-angeles-purchasing-policy-m-1100-bid-protest-2004.pdf) ([official source](https://doingbusiness.lacounty.gov/wp-content/uploads/2018/01/M-1100.pdf)). Not yet used by a rule
+- [California Department of Education, school bid threshold letter, December 3, 2026](seed/rules/source/ca-education-school-bid-threshold-letter-2026-12-03.pdf) ([official source](https://www.cde.ca.gov/fg/ac/co/bidthreshold2026.asp))
 - [California: State Controller CUCCAC, Uniform Construction Cost Accounting Manual for local agencies, 2025 edition, copy on City of Ojai site (2025)](seed/rules/source/ca-state-controller-cuccac-uniform-construction-cost-accounting-manual-for-local-agencies-2025.pdf) ([official source](https://ojai.ca.gov/DocumentCenter/View/2715/cuccac-manual-2025-edition))
 
 ### City of San Diego
@@ -547,6 +550,9 @@ What each file is, who made it and how far to trust it: [research/README.md](res
 - [Florida: Florida Department of Financial Services, Reference guide for state expenditures (no date seen)](seed/rules/source/fl-financial-services-reference-guide-for-state-expenditures.pdf) ([official source](https://www.myfloridacfo.com/docs-sf/accounting-and-auditing-libraries/manuals/agencies/reference-guide-for-state-expenditures.pdf)). Not yet used by a rule
 - [Florida, Miami: Miami-Dade County, Implementing Order 3-38 procurement procedures (no date seen)](seed/rules/source/fl-miami-dade-county-implementing-order-3-38-procurement-procedures.pdf) ([official source](https://documents.miamidade.gov/ao-io/IO/IO-03-38.pdf))
 - [Florida, Miami: Miami-Dade County, Procurement Guidance and Best Practices Manual (no date seen)](seed/rules/source/fl-miami-dade-county-procurement-guidance-and-best-practices-manual.pdf) ([official source](https://www.miamidade.gov/resources/strategic-procurement/documents/procurement-guidance-and-best-practices-manual.pdf))
+- [Florida Statutes 2026, § 189.053](seed/rules/source/fl-stat-189-053.pdf) ([official source](https://www.flsenate.gov/Laws/Statutes/2026/189.053))
+- [Florida Statutes 2026, § 287.017](seed/rules/source/fl-stat-287-017.pdf) ([official source](https://www.flsenate.gov/Laws/Statutes/2026/287.017))
+- [Florida Statutes 2026, § 287.057](seed/rules/source/fl-stat-287-057.pdf) ([official source](https://www.flsenate.gov/Laws/Statutes/2026/287.057))
 - [Florida: Florida State Board of Education Rule 6A-1.012, School district purchasing rule including cooperative buying, St Johns County Schools copy (no date seen)](seed/rules/source/fl-state-board-education-rule-school-district-purchasing-rule-including-cooperative-buying-st.pdf) ([official source](https://www.stjohns.k12.fl.us/purchasing/wp-content/uploads/sites/30/2026/02/Florida-State-Board-of-Education-Rule-6A-1.012.pdf))
 
 ## Georgia
@@ -741,6 +747,10 @@ What each file is, who made it and how far to trust it: [research/README.md](res
 ## Missouri
 
 - [**OLD: dated 2018, so check for a newer one.** Missouri: Office of Administration, Cooperative procurement program manual for local governments (2018)](seed/rules/source/mo-administration-cooperative-procurement-program-manual-for-local-governments-2018.pdf) ([official source](https://oa.mo.gov/sites/default/files/cooperative-procurement-program-manual.pdf))
+- [Revised Statutes of Missouri, § 34.040](seed/rules/source/mo-rsmo-34-040.pdf) ([official source](https://revisor.mo.gov/main/OneSection.aspx?section=34.040))
+- [Revised Statutes of Missouri, § 34.044](seed/rules/source/mo-rsmo-34-044.pdf) ([official source](https://revisor.mo.gov/main/OneSection.aspx?section=34.044))
+- [Revised Statutes of Missouri, § 34.045](seed/rules/source/mo-rsmo-34-045.pdf) ([official source](https://revisor.mo.gov/main/OneSection.aspx?section=34.045))
+- [Revised Statutes of Missouri, § 34.046](seed/rules/source/mo-rsmo-34-046.pdf) ([official source](https://revisor.mo.gov/main/OneSection.aspx?section=34.046))
 
 ## Montana
 
@@ -802,6 +812,8 @@ What each file is, who made it and how far to trust it: [research/README.md](res
 - [New Jersey: Division of Purchase and Property, Circular 26-09-DPP waivers of advertising (2026)](seed/rules/source/nj-purchase-property-circular-26-09-dpp-waivers-of-advertising-2026.pdf) ([official source](https://nj.gov/infobank/circular/cir26-09-DPP.pdf))
 - [New Jersey: Division of Purchase and Property, State purchasing rules NJAC 17-12 (no date seen)](seed/rules/source/nj-purchase-property-state-purchasing-rules-njac-17-12.pdf) ([official source](https://nj.gov/treasury/purchase/pdf/NJAC1712.pdf))
 - [New Jersey, tables of local and school contracting thresholds, July 2025](seed/rules/source/nj-threshold-tables-2025.pdf) ([official source](https://www.nj.gov/dca/dlgs/programs/lpcl_docs/Contracting%20Threshold%20Tables.pdf))
+- [New Jersey Treasury, public bidding thresholds, two-year schedule, July 2025](seed/rules/source/nj-treasury-bid-thresholds-2-year-2025.pdf) ([official source](https://www.nj.gov/treasury/purchase/adjpubbid052yr.shtml))
+- [New Jersey Treasury, public bidding thresholds, five-year schedule, July 1, 2025](seed/rules/source/nj-treasury-bid-thresholds-5-year-2025.pdf) ([official source](https://www.nj.gov/treasury/purchase/adjpubbid05.shtml))
 
 ## New Mexico
 
@@ -959,6 +971,7 @@ What each file is, who made it and how far to trust it: [research/README.md](res
 
 ## South Carolina
 
+- [South Carolina Code, title 11, chapter 35 (Consolidated Procurement Code)](seed/rules/source/sc-code-title-11-chapter-35-consolidated-procurement-code-2026.pdf) ([official source](https://www.scstatehouse.gov/code/t11c035.php))
 - [South Carolina: SC Code of Regulations Chapter 19, Procurement regulations 19-445 within Chapter 19 regulations (no date seen)](seed/rules/source/sc-sc-code-regulations-chapter-procurement-regulations-19-445-within-chapter-19-regulations.pdf) ([official source](http://www.scstatehouse.gov/coderegs/Chapter%2019.pdf))
 - [South Carolina: SC Division of Procurement Services, Model School District Procurement Code 2021 compared to state code and regulations (2021)](seed/rules/source/sc-sc-procurement-services-model-school-district-procurement-code-2021-compared-to.pdf) ([official source](https://www.procurement.sc.gov/files/Redline%202021%20MSDC%20compared%20to%20Procurement%20Code%20and%20Regs.pdf))
 - [South Carolina: SC Division of Procurement Services, Table of legal exemptions from the procurement code (2025)](seed/rules/source/sc-sc-procurement-services-table-of-legal-exemptions-from-the-procurement-code-2025.pdf) ([official source](https://procurement.sc.gov/files/20250912_Legal_Exemption_Table_FINAL_.pdf)). Not yet used by a rule
@@ -1234,6 +1247,7 @@ What each file is, who made it and how far to trust it: [research/README.md](res
 - [Wyoming: Administration and Information, Procurement and Contracting White Paper (2019)](seed/rules/source/wy-administration-information-procurement-and-contracting-white-paper-2019.pdf) ([official source](https://wyoleg.gov/InterimCommittee/2019/02-201907092-01_Whitepaper-ProcurementContracting_Final_20190708v.2.pdf)). Not yet used by a rule
 - [Wyoming Constitution](seed/rules/source/wy-constitution.pdf) ([official source](https://wyoleg.gov/statutes/compress/title97.pdf))
 - [Wyoming, school facilities procurement requirements, August 2025](seed/rules/source/wy-school-facilities-procurement-2025.pdf) ([official source](https://wyoleg.gov/InterimCommittee/2025/SSF-2025082009-01_SchoolFacilitiesProcurementRequirements.pdf))
+- [Wyoming Senate File 46 (2025), enrolled, on water, irrigation and sewer district bids](seed/rules/source/wy-sf-46-2025.pdf) ([official source](https://www.wyoleg.gov/2025/Enroll/SF0046.pdf))
 - [Wyoming Statutes, title 7 (Criminal procedure)](seed/rules/source/wy-stat-title-07.pdf) ([official source](https://wyoleg.gov/statutes/compress/title07.pdf))
 - [Wyoming Statutes, title 9 (Administration of the government)](seed/rules/source/wy-stat-title-09.pdf) ([official source](https://wyoleg.gov/statutes/compress/title09.pdf))
 - [Wyoming Statutes, title 15 (Cities and towns)](seed/rules/source/wy-stat-title-15.pdf) ([official source](https://wyoleg.gov/statutes/compress/title15.pdf))
@@ -1241,6 +1255,7 @@ What each file is, who made it and how far to trust it: [research/README.md](res
 - [Wyoming Statutes, title 18 (Counties)](seed/rules/source/wy-stat-title-18.pdf) ([official source](https://wyoleg.gov/statutes/compress/title18.pdf))
 - [Wyoming Statutes, title 21 (Education)](seed/rules/source/wy-stat-title-21.pdf) ([official source](https://wyoleg.gov/statutes/compress/title21.pdf))
 - [Wyoming Statutes, title 24 (Highways)](seed/rules/source/wy-stat-title-24.pdf) ([official source](https://wyoleg.gov/statutes/compress/title24.pdf))
+- [Wyoming Statutes, title 41 (Water)](seed/rules/source/wy-stat-title-41.pdf) ([official source](https://wyoleg.gov/statutes/compress/title41.pdf))
 
 ### City of Cheyenne
 

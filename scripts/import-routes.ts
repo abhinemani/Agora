@@ -57,7 +57,7 @@ interface Reach extends Line {
   nots: string[];
 }
 const STATES: Record<string, string> = Object.fromEntries(allStateRules().map((s) => [s.state, s.code]));
-const ENTITY: Record<string, string> = { cities: "municipality", counties: "county", schools: "school_district", "water districts": "special_district", "special districts": "special_district", "state agencies": "state_agency" };
+const ENTITY: Record<string, string> = { cities: "municipality", counties: "county", schools: "school_district", "water districts": "special_district", "special districts": "special_district", "state agencies": "state_agency", colleges: "higher_education" };
 /** Research files for one metro area; the others are named for their state's code. */
 const METROS: Record<string, string> = { dallas: "TX", denver: "CO", phoenix: "AZ" };
 const NAMES: Record<string, string> = { Phoenix: "City of Phoenix", Denver: "City and County of Denver", Dallas: "City of Dallas", Aurora: "City of Aurora" };
@@ -129,7 +129,7 @@ for (const f of readdirSync(folder).filter((x) => x.endsWith(".json") && x !== "
     const r = { ...raw, ...edit };
     if (seen.has(r.id)) bad.push(`${r.id}: used twice`);
     seen.add(r.id);
-    const at = r.gov.match(/^(.+?)(?: (cities|counties|schools|water districts|special districts|state agencies))?$/)!;
+    const at = r.gov.match(/^(.+?)(?: (cities|counties|schools|water districts|special districts|state agencies|colleges))?$/)!;
     const wide = STATES[at[1]] ? at : null;
     const agency = NAMES[r.gov] ?? r.gov;
     const local = LOCAL_POLICIES.find((p) => p.agency === agency);

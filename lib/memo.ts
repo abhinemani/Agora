@@ -59,8 +59,8 @@ const stop = (s: string) => s.trim().replace(/[.\s]*$/, ".");
 const sentences = (s: string) => cap(s.replace(/(\byet\. )([a-z])/g, (_, a, b) => a + b.toUpperCase()));
 const cap = (s: string) => s.replace(/^./, (c) => c.toUpperCase());
 const day = (d: string) => new Date(d).toLocaleDateString("en-US", { month: "long", day: "numeric", year: "numeric" });
-/** "40 folding tables", "a submersible drone". */
-export const amountOf = (n: number, item: string) => (n <= 1 ? (/s$|^(an?|the|one)\b/i.test(item) ? item : `${/^[aeiou]/i.test(item) ? "an" : "a"} ${item}`) : `${n.toLocaleString("en-US")} ${/[^s]s$/i.test(item) ? "" : "× "}${item}`);
+/** "40 folding tables", "a submersible drone", "office furniture". */
+export const amountOf = (n: number, item: string) => (n <= 1 ? (/s$|(furniture|equipment|software|hardware|clothing|paper|fuel|gasoline|diesel|gravel|asphalt|concrete|salt|training|maintenance|work|repair|cleaning|landscaping|consulting|insurance|lumber|signage|fencing|lighting|flooring|roofing|paving|food|ink|toner|paint|mulch|sand)$|^(an?|the|one)\b/i.test(item) ? item : `${/^[aeiou]/i.test(item) ? "an" : "a"} ${item}`) : `${n.toLocaleString("en-US")} ${/[^s]s$/i.test(item) ? "" : "× "}${item}`);
 
 /** One full stop, after a name like "National Furniture Co." too. */
 const askOf = (p: Packet) => stop(request(p));
@@ -71,7 +71,7 @@ function request(p: Packet): string {
   const from = p.route.supplier ? ` from ${p.route.supplier}` : "";
   const on = p.route.contract ? ` on ${p.route.contract}` : "";
   const at = p.route.total !== null ? ` for ${usd(p.route.total)}` : "";
-  if (v.kind === "quotes" && v.cover !== "open" && / if it costs /.test(v.answer)) return `Get a price for ${what}. The amount decides how it is bought.`;
+  if (v.small) return v.amount === null ? `Get one price for ${what}, ${v.small.limit}.` : `Buy ${what} from ${v.small.from}, for about ${usd(v.amount)}.`;
   if (v.cover === "none" || (v.kind === "purchasing" && v.cover === "off_contract")) return `Start a solicitation for ${what}.`;
   if (v.cover === "join" && v.kind !== "quotes") return `Decide whether ${p.agency?.name ?? "the agency"} can use ${v.join?.coop ?? "this contract"} to buy ${what}${from}.`;
   if (v.kind === "quotes") {
@@ -81,6 +81,7 @@ function request(p: Packet): string {
   }
   const buy = p.route.total === null ? `use of ${p.route.contract ?? "this route"} for ${what}${from}, at a price still to be quoted` : `${what}${from}${on}${at}`;
   if (v.kind === "staff") return `Order ${what}${from}${on}${at}.`;
+  if (v.gate) return `Confirm this contract meets ${v.gate}'s condition, then approve ${buy}.`;
   if (p.request.funding === "yes") return `Confirm the federal terms, then approve ${buy}.`;
   if (p.request.funding === "not_sure") return `Confirm what money pays, then approve ${buy}.`;
   return `Approve ${buy}.`;
@@ -91,8 +92,8 @@ export function memoOf(p: Packet): Memo {
   const d = p.request.details ?? {};
   const map = p.map;
   const total = p.route.total;
-  const starting = v.cover === "none" || (v.kind === "purchasing" && v.cover === "off_contract");
-  const unchosen = v.kind === "quotes" && v.cover !== "open";
+  const starting = (!v.small && v.cover === "none") || (v.kind === "purchasing" && v.cover === "off_contract");
+  const unchosen = v.small !== null || (v.kind === "quotes" && v.cover !== "open");
   const said = (value: string | null | undefined) => ({ value: value ?? "", blank: !value });
   const agency = p.agency?.name ?? "The agency";
   const demo = Boolean(p.check?.lines.some((l) => /demo/i.test(l.source?.label ?? "")));
@@ -100,9 +101,9 @@ export function memoOf(p: Packet): Memo {
   const facts: MemoFact[] = [
     { label: "What it's for", ...said(d.purpose) },
     { label: "Supplier", value: starting || unchosen ? "To be chosen" : (p.route.supplier ?? "To be chosen") },
-    { label: "Contract", value: starting ? "None fits" : unchosen && v.cover === "join" ? "None in place" : `${p.route.contract ?? "None"}${demo ? " (an invented record, for demonstration)" : ""}` },
-    ...(p.relied ? [{ label: "Allowed by", value: `${p.relied.name} (${p.relied.gov ?? "state law"}, ${p.relied.cite})${total === null && p.relied.max !== null ? ", if the price fits" : ""}` }] : []),
-    { label: "Price basis", value: total === null ? "No price on file" : p.price_basis },
+    { label: "Contract", value: starting ? "None fits" : v.small ? "None needed" : unchosen && v.cover === "join" ? "None in place" : `${p.route.contract ?? "None"}${demo ? " (an invented record, for demonstration)" : ""}` },
+    ...(p.relied ? [{ label: "Allowed by", value: `${p.relied.name} (${p.relied.gov ?? "state law"}, ${p.relied.cite})${v.amount === null && p.relied.max !== null ? ", if the price fits" : ""}` }] : []),
+    { label: "Price basis", value: total !== null ? p.price_basis : v.amount_stated ? "The requester's own figure" : "No price on file" },
     { label: "Needed by", ...said(d.needed_by ?? p.request.needed_by) },
     { label: "Deliver to", ...said(d.deliver_to) },
     { label: "Grant or federal money", ...said(p.request.funding && FUNDED[p.request.funding]) },
@@ -115,7 +116,7 @@ export function memoOf(p: Packet): Memo {
 
   const blanks = facts.filter((f) => f.blank && f.label !== "Grant or federal money").map((f) => f.label.charAt(0).toLowerCase() + f.label.slice(1));
   const unknowns = [
-    ...(total === null && !p.unknowns.some((u) => /^What this will cost/.test(u)) ? ["What it will cost. Agora holds no price for it."] : []),
+    ...(total === null && !v.amount_stated && !p.unknowns.some((u) => /^What this will cost/.test(u)) ? ["What it will cost. Agora holds no price for it."] : []),
     ...(!p.request.funding ? ["Whether grant or federal money pays for it. That can change the rules."] : p.request.funding === "not_sure" ? ["Whether grant or federal money pays for it. The requester isn't sure."] : []),
     ...(blanks.length ? [`From the requester: ${blanks.join(", ")}.`] : []),
     ...(p.agency ? [] : ["Which agency is buying. The rules here are typical ones until it is known."]),
@@ -143,8 +144,8 @@ export function memoOf(p: Packet): Memo {
     from: [p.made_by ?? d.from, (p.made_by ?? d.from) && p.request.department].filter(Boolean).join(", ") || null,
     date: day(p.built_at),
     ask: askOf(p),
-    cost: total === null ? null : unchosen && !p.quotes ? `About ${usd(total)}` : usd(total),
-    cost_note: total === null ? "The price comes from a quote or a bid." : unchosen && !p.quotes ? "At the one price on file. The quotes set the final cost." : null,
+    cost: total === null ? (v.amount_stated ? `About ${usd(v.amount!)}` : null) : unchosen && !p.quotes ? `About ${usd(total)}` : usd(total),
+    cost_note: v.amount_stated ? "The requester's own figure. The order sets the final cost." : total === null ? "The price comes from a quote or a bid." : unchosen && !p.quotes ? "At the one price on file. The quotes set the final cost." : null,
     facts,
     why: `${v.answer}. ${stop(v.reason)}`,
     first,

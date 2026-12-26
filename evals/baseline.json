@@ -170,7 +170,11 @@
     "verdict.guard.threshold-changes-it": "pass",
     "verdict.live.chairs": "pass",
     "verdict.live.one-unpriced": "pass",
-    "verdict.live.tables": "pass"
+    "verdict.live.tables": "pass",
+    "answers.guard.stated-amount": "pass",
+    "answers.guard.typed-price": "pass",
+    "answers.guard.state-condition": "pass",
+    "answers.guard.everyday-thing": "pass"
   },
   "rates": {
     "answer.live.facts-cached": "3/3",

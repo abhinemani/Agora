@@ -289,6 +289,19 @@ const top = (steps: { max: number | null }[]) => Math.max(...steps.map((s) => s.
 /** Who a figure is for, as a caution beside it. */
 const reachText = (only: string) => (/^(cit|count|villag|borough|third)/i.test(only) ? `This figure is for ${only[0].toLowerCase()}${only.slice(1)}. Check that it covers this one.` : `${only}.`);
 
+/** The condition on using a co-op's contract, when every rule on file that allows one has a condition. */
+function coopLimit(fits: FittedRoute[]): ItemLimits["coop"] {
+  const shared = fits.filter((f) => (f.path === "coop" || f.path === "piggyback") && f.fit !== "closed");
+  if (!shared.length || shared.some((f) => f.fit === "open")) return null;
+  // A rule written for co-ops speaks before one on using another government's contract.
+  const ways = shared.some((f) => f.path === "coop") ? shared.filter((f) => f.path === "coop") : shared;
+  // A rule that only has steps to take comes before one that limits which contracts count.
+  const f = ways.find((w) => !w.doubt && w.first.length) ?? ways.find((w) => factsOf(w).head) ?? ways[0];
+  const text = f.doubt ? `${f.doubt.replace(/\.$/, "")}.` : f.first.map((l) => `${l.text.replace(/\.$/, "")}.`).join(" ");
+  if (!text) return null;
+  return { why: f.name, text, cite: f.cite, quote: f.quote, label: f.source.label, url: f.source.url, head: f.doubt ? (factsOf(f).head ?? null) : null };
+}
+
 /** What the rules say about the size of a purchase of this thing: the government's own where they treat it apart from
  * everything else, or its state's where its own haven't been read. The verdict follows these before any typical figure.
  * Null when nothing on file bears on it. */
@@ -326,6 +339,7 @@ export function limitsFor(who: Who, item: string, on = today()): ItemLimits | nu
     doubt: steps.length ? doubt : null,
     closed: barred ? line(barred, barred.bars, barred.why) : skilled ? line(skilled, null, "Chosen on qualifications first, not on price") : null,
     exempt: exempt ? line(exempt, null, exempt.name) : null,
+    coop: coopLimit(waysFor(who, item, null, on).fits),
   };
   // No record gives this government a figure for goods, or none written for schools: the 50-state research sometimes does.
   // It is never sure, and never stands in where a record says this government is left out.
@@ -344,5 +358,5 @@ export function limitsFor(who: Who, item: string, on = today()): ItemLimits | nu
       out.doubt = `This is a figure from Agora's 50-state research, not read from the law itself.`;
     }
   }
-  return out.steps.length || out.closed || out.exempt ? out : null;
+  return out.steps.length || out.closed || out.exempt || out.coop ? out : null;
 }

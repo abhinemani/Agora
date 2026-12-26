@@ -11,6 +11,7 @@ import { countWord, offContractLimit, rulesFor } from "./buying-rules";
 import type { Buyer, Category, Contract, Db, Listing, ParsedRequest, PeerPurchase, Request, Solicitation, Source, Supplier } from "./types";
 import type { CatalogProductHit } from "./catalog";
 import { checkEligibility, defaultVariant, familyOf, SOURCEWELL_TYLER_NOTES } from "./vehicles";
+import { withoutAmount } from "./stated-amount";
 import { settingsFor } from "./agency";
 import { canSponsor, listingVisible, sponsoredFor } from "./suppliers";
 import { coopOf, isContractLevelUrl, linksOut, membershipsFor, onCoopContract } from "./coops";
@@ -230,6 +231,7 @@ function itemPhrase(text: string) {
 }
 
 export function offlineParse(text: string, db: Db): Omit<ParsedRequest, "est_total"> {
+  text = withoutAmount(text);
   const qtyNum = text.match(/\b(\d[\d,]*)\b(?!\s*(st|nd|rd|th)\b)/);
   const qtyWord = text.toLowerCase().match(/\b(a|an|one|two|three|four|five|six|ten|twelve|twenty|dozen)\b/);
   // Whichever comes first wins: "two 24 inch monitors" is 2, "40 folding tables" is 40.

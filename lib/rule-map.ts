@@ -113,6 +113,10 @@ export function ruleMap(f: RuleFacts): RuleMap {
   if (f.route === "coop" && policy && !coop) add("agency", "coop-unread", "Using a co-op", "confirm", `Agora hasn't read what ${who}'s own rules say about co-ops.`);
   if (f.route === "coop" && !policy && rules.coop_signoff) add("agency", "coop-signoff", "Using a co-op", "needed", `${who} wants purchasing's sign-off first.`);
 
+  // What the record says has to be true of a co-op's contract. The verdict leads with it, so the map never calls it met.
+  const cond = f.route === "coop" && !coop ? limits?.coop : null;
+  if (cond) add(limits!.whose === "own" ? "agency" : "state", "coop-condition", "Condition on co-op contracts", "confirm", cond.text, { label: `${cond.label}, ${cond.cite}`, url: cond.url, quote: cond.quote });
+
   // 2. The state's.
   const stateFormal = laws.find((r) => r.kind === "formal");
   if (stateFormal && total !== null) {

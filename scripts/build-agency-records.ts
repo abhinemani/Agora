@@ -8,7 +8,7 @@
 //
 // Nothing is typed in here or decided here. Run it after changing the rules, the co-ops or the contracts.
 
-import { mkdirSync, readdirSync, rmSync, writeFileSync } from "node:fs";
+import { mkdirSync, readdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import { agencyRecord, sharedRule, type AgencyAt, type AgencyRecord } from "../lib/agency-record";
 import { govSlug } from "../lib/buy-routes";
@@ -23,7 +23,9 @@ import type { EntityType } from "../lib/types";
 import { csv, readTable } from "./research-tables";
 
 const OUT = "seed/agencies/records";
-const saved = new Map(readTable("research/document-links.csv").filter((r) => r.kept_at).map((r) => [r.link, r.kept_at]));
+// Papers are kept in two places: the ones the rules rest on, listed in their README, and the downloaded ones, listed in document-links.csv.
+const papers = [...readFileSync("seed/rules/source/README.md", "utf8").matchAll(/^\| `([^`]+)` \|.*\| (https?:\S+) \|$/gm)].map((m): [string, string] => [m[2]!, `seed/rules/source/${m[1]!}`]);
+const saved = new Map([...papers, ...readTable("research/document-links.csv").filter((r) => r.kept_at).map((r): [string, string] => [r.link!, r.kept_at!])]);
 const shared = new Map<string, StackedRule>();
 
 const kinds = new Map<string, { state_rules: string[]; federal_rules: string[] }>();

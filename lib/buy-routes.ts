@@ -263,7 +263,7 @@ export function waysFor(who: Who, item: string, total: number | null, on = today
   const fits = [...local.fits, ...state.fits.filter((f) => !has.has(f.path))];
   return { fits: sorted(fits), read: own.length > 0 };
 }
-const lawFor = (who: Who) => routesOf(who.state, null, who.entity);
+const lawFor = (who: Who) => (who.name && heldPolicy({ name: who.name, state: who.state })?.apart ? [] : routesOf(who.state, null, who.entity));
 
 /** The one way in a purchase rests on, for the memo: what the rules name first, then the kind of contract it uses, or the
  * small-purchase rule its amount falls under. Null when nothing Agora has read opens it. A route with something left to

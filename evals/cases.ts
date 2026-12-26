@@ -1933,7 +1933,7 @@ export const CASES: Case[] = [
       };
     },
     expect: [
-      is<Places>("each place's own names", (v) => v.askers.join(" / ") === "a District of Columbia agency; a District of Columbia public school / a Puerto Rico municipality; a Puerto Rico government agency"),
+      is<Places>("each place's own names", (v) => v.askers.join(" / ") === "the Washington Metropolitan Area Transit Authority; a District of Columbia agency; a District of Columbia public school / a Puerto Rico municipality; a Puerto Rico government agency"),
       is<Places>("the District takes quotes through $100,000, and its one-vendor level is something to check", (v) => v.dc[0]["wdc-small"] === "if" && v.dc[1]["wdc-quotes"] === "open" && v.dc[2]["wdc-quotes"] === "closed"),
       is<Places>("a Puerto Rico municipality takes quotes through $100,000", (v) => v.chairs === "open,closed"),
       is<Places>("a Puerto Rico agency's one-quote and three-quote steps", (v) => v.agency === "open open,closed open,closed closed"),

@@ -133,32 +133,60 @@
     "people": 489265
    },
    "local": {
-    "status": "not_found",
-    "read_on": null,
-    "looked_on": "2026-12-26",
-    "found": "Five searches found no city purchasing policy. Douglas County Purchasing also buys for the city, and its site refused the page."
+    "status": "read",
+    "read_on": "2026-12-26",
+    "looked_on": null,
+    "found": null
    },
    "limits": [
     {
-     "amount": "Up to $100",
+     "amount": "Up to $50,000",
      "from": 0,
-     "needs": "No state bid",
+     "needs": "Quotes",
      "set_by": [
-      "state"
+      "local"
      ],
      "approver": null
     },
     {
-     "amount": "Over $100",
-     "from": 100,
+     "amount": "Over $50,000",
+     "from": 50000,
      "needs": "A formal bid",
      "set_by": [
-      "state"
+      "state",
+      "local"
      ],
      "approver": null
     }
    ],
-   "local_rules": [],
+   "local_rules": [
+    {
+     "id": "policy:oma-quotes",
+     "topic": "amount",
+     "text": "Under $50,000, the purchasing department may ask for written quotes. Some special cases still need a formal bid.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "The Purchasing Department may elect to obtain written quotes for some expenses under $50,000.",
+     "cite": null,
+     "url": "https://onebiz.cityofomaha.org/register-as-a-vendor-page",
+     "read": "checked"
+    },
+    {
+     "id": "policy:oma-formal",
+     "topic": "amount",
+     "text": "Over $50,000, the city takes formal written bids.",
+     "from": 50000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "The Purchasing Department is required to obtain formal written bids in special circumstances under $50,000 and for all expenses over that threshold.",
+     "cite": null,
+     "url": "https://onebiz.cityofomaha.org/register-as-a-vendor-page",
+     "read": "checked"
+    }
+   ],
    "disagreements": [],
    "coops": [
     {
@@ -180,23 +208,21 @@
    },
    "documents": [
     {
-     "label": "Its purchasing page",
-     "url": "https://www.douglascountypurchasing.org/",
+     "label": "City of Omaha, Register as a Vendor page",
+     "url": "https://onebiz.cityofomaha.org/register-as-a-vendor-page",
      "dated": null,
-     "saved_as": null,
-     "read": "not_opened"
+     "saved_as": "research/documents/omaha/city-of-omaha-register-as-a-vendor-page.html",
+     "read": "checked"
     }
    ],
    "waiting": null,
-   "notes": [],
+   "notes": [
+    "The page has no date. Douglas County Purchasing also buys for the city."
+   ],
    "missing": [
-    "City of Omaha's purchasing page. Five searches found no city purchasing policy. Douglas County Purchasing also buys for the city, and its site refused the page.",
-    "Purchasing policy or manual",
-    "City code and charter on purchasing",
-    "Who can sign and approve, by amount",
-    "The vote or agreement to use each co-op",
-    "Rules for spending federal grants",
-    "Purchasing card policy"
+    "What amount needs the city council. The page says only that its approval may be needed after a bid.",
+    "The city's rule on co-ops.",
+    "The purchasing policy itself."
    ],
    "law": {
     "as": "NE municipality",
@@ -279,7 +305,7 @@
      "quote": "Purchases under $15,000 can be made in the open market.",
      "cite": null,
      "url": "https://www.sarpy.gov/270/Purchasing",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:sar-coop",
@@ -292,7 +318,7 @@
      "quote": "the price has been set by a cooperative agreement",
      "cite": null,
      "url": "https://www.sarpy.gov/270/Purchasing",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:sar-three",
@@ -305,7 +331,7 @@
      "quote": "Purchases between $15,000 - $70,000 require the requesting department to seek 3 informal quotes.",
      "cite": null,
      "url": "https://www.sarpy.gov/270/Purchasing",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:sar-formal",
@@ -318,7 +344,7 @@
      "quote": "Cumulative County purchases over $70,000 require sealed bids.",
      "cite": null,
      "url": "https://www.sarpy.gov/270/Purchasing",
-     "read": "once"
+     "read": "checked"
     }
    ],
    "disagreements": [],
@@ -368,7 +394,7 @@
      "url": "https://www.sarpy.gov/270/Purchasing",
      "dated": null,
      "saved_as": "research/documents/omaha/sarpy-county-purchasing-page.html",
-     "read": "once"
+     "read": "checked"
     }
    ],
    "waiting": null,

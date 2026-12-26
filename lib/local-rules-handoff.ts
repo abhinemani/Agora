@@ -7,19 +7,19 @@
 import type { LocalPolicy } from "./local-rules";
 import type { RuleSource } from "./types";
 
+const read = (label: string, url: string, dated: string | null): RuleSource => ({ label, url, dated, how: "official" });
 const once = (label: string, url: string, dated: string | null): RuleSource => ({ label, url, dated, how: "once" });
-const checked = (label: string, url: string, dated: string | null): RuleSource => ({ label, url, dated, how: "official" });
 const READ = "2026-12-26";
 
 const IRVING = once("Doing Business with Irving", "https://irvingtx.gov/doing-business-with-irving", null);
 const IRVING_CODE = once("Irving City Code, chapter 16, § 16-27(2)", "https://ecode360.com/45598597", null);
 const RICHARDSON = once("Doing Business with the City of Richardson", "https://www.cor.net/departments/purchasing/doing-business-with-the-city", null);
-const NCTCOG = checked("NCTCOG Purchasing page", "https://nctcog.org/Agency-Administration/Purchasing", "December 13, 2026");
-const BURLESON = checked("Burleson City Council Policy 36, Purchasing Policy", "https://burlesontx.com/DocumentCenter/View/35754/Policy-36---Purchasing-Policy-rev-10-16-2023", "October 16, 2023");
-const DEER_VALLEY = checked("Deer Valley Unified School District, purchasing guideline", "https://portal.dvusd.org/cms/browser/file/secure/45022", "March 7, 2023");
+const NCTCOG = read("NCTCOG Purchasing page", "https://nctcog.org/Agency-Administration/Purchasing", "December 13, 2026");
+const BURLESON = read("Burleson City Council Policy 36, Purchasing Policy", "https://burlesontx.com/DocumentCenter/View/35754/Policy-36---Purchasing-Policy-rev-10-16-2023", "October 16, 2023");
+const DEER_VALLEY = read("Deer Valley Unified School District, purchasing guideline", "https://portal.dvusd.org/cms/browser/file/secure/45022", "March 7, 2023");
 const DART = once("DART board presentation on its Procurement Regulations, chapters 5 to 11", "https://dartorgcmsblob.dart.org/prod/docs/default-source/about-dart/(item-16)-dpr-mods-chapters-5-11_board-presentation.pdf?sfvrsn=e60ffae1_1", "August 27, 2024");
-const LONGMONT = once("City of Longmont, Procurement Process", "https://longmontcolorado.gov/purchasing-and-contracts/procurement-process/", null);
-const CASTLE_ROCK = checked("Castle Rock Ordinance 2022-015, on Code section 3.02.060", "https://mcclibraryfunctions.azurewebsites.us/api/ordinanceDownload/18037/1175951/pdf", "August 16, 2022");
+const LONGMONT = read("City of Longmont, Procurement Process", "https://longmontcolorado.gov/purchasing-and-contracts/procurement-process/", null);
+const CASTLE_ROCK = read("Castle Rock Ordinance 2022-015, on Code section 3.02.060", "https://mcclibraryfunctions.azurewebsites.us/api/ordinanceDownload/18037/1175951/pdf", "August 16, 2022");
 const AVONDALE = once("City of Avondale, Solicitation Types Explained", "https://www.avondaleaz.gov/government/departments/finance-budget/procurement/solicitation-types", null);
 const MARICOPA_30 = once("Maricopa City Code, section 3.65.030", "https://maricopa.municipal.codes/MCC/3.65.030", "November 17, 2026");
 const MARICOPA_50 = once("Maricopa City Code, section 3.65.050", "https://maricopa.municipal.codes/MCC/3.65.050", "November 17, 2026");
@@ -110,7 +110,7 @@ export const HANDOFF_POLICIES: LocalPolicy[] = [
       { id: "bur-coop-price", kind: "coop", step: "Attach proof that the co-op price is competitive with the current market.", from: 50_000, above: true, text: "A co-op quote over $50,000 needs written proof of the steps taken to check that its price is competitive.", quote: "Cooperative quotes that exceed $50,000 must also be accompanied by documentation of steps taken to provide assurance that the cooperative price is competitive with current market pricing.", source: BURLESON },
     ],
     missing: ["The March 2025 version of this policy. The research found that the city changed it then, and Agora has only the October 2023 one."],
-    notes: ["This is the October 2023 policy, and the city changed it in March 2025. State law has asked for a bid only above $100,000 since September 1, 2025, so the city's $50,000 line may have moved. Ask purchasing."],
+    notes: ["This is the October 2023 policy, and the city changed it in March 2025. State law has asked for a bid only above $100,000 since September 1, 2025, so the city's $50,000 line may have moved. Ask purchasing.", "Purchases over $25,000 are reported to the city council each month."],
   },
   {
     agency: "Deer Valley Unified School District 97", state: "AZ", entity: "school_district", aka: ["Deer Valley Unified School District", "Deer Valley USD 97"], metro: "Phoenix", read_on: READ, main: DEER_VALLEY,

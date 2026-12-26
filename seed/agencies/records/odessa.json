@@ -13,32 +13,117 @@
     "people": 170022
    },
    "local": {
-    "status": "not_found",
-    "read_on": null,
-    "looked_on": "2026-12-26",
-    "found": "A document called Procurement Policies and Procedures was found and not opened yet."
+    "status": "read",
+    "read_on": "2026-12-26",
+    "looked_on": null,
+    "found": null
    },
    "limits": [
     {
-     "amount": "Up to $100,000",
+     "amount": "Under $5,000",
      "from": 0,
-     "needs": "No state bid",
+     "needs": "No quotes needed",
      "set_by": [
-      "state"
+      "local"
      ],
      "approver": null
+    },
+    {
+     "amount": "From $5,000, under $50,000",
+     "from": 5000,
+     "needs": "Three quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "From $50,000, up to $100,000",
+     "from": 50000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": "Commissioners Court"
     },
     {
      "amount": "Over $100,000",
      "from": 100000,
      "needs": "A formal bid",
      "set_by": [
-      "state"
+      "state",
+      "local"
      ],
-     "approver": null
+     "approver": "Commissioners Court"
     }
    ],
-   "local_rules": [],
+   "local_rules": [
+    {
+     "id": "policy:ect-small",
+     "topic": "amount",
+     "text": "Under $5,000, no bids are needed. A purchase order is needed from $500.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "a. Less than $5,000: • Requires purchase order if over $499.99 • Does not require bids",
+     "cite": null,
+     "url": "https://newtools.cira.state.tx.us/upload/page/7969/docs/Purchasing/Procurement%20Policies%20and%20Procedures.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:ect-three",
+     "topic": "amount",
+     "text": "From $5,000 to $49,999.99, the county sends written specifications and gets three written responses, or buys through a co-op.",
+     "from": 5000,
+     "above": false,
+     "quotes": 3,
+     "approver": null,
+     "quote": "• Requires written specifications to vendors • Requires three written responses, or • May be purchased through a cooperative bid",
+     "cite": null,
+     "url": "https://newtools.cira.state.tx.us/upload/page/7969/docs/Purchasing/Procurement%20Policies%20and%20Procedures.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:ect-formal",
+     "topic": "amount",
+     "text": "At $50,000 or more, the county takes formal bids or proposals on specifications the Commissioners Court approved.",
+     "from": 50000,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Requires Formal Competitive bid/proposal specifications approved by Court",
+     "cite": null,
+     "url": "https://newtools.cira.state.tx.us/upload/page/7969/docs/Purchasing/Procurement%20Policies%20and%20Procedures.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:ect-court",
+     "topic": "approve",
+     "text": "The Commissioners Court approves purchases of $50,000 or more.",
+     "from": 50000,
+     "above": false,
+     "quotes": null,
+     "approver": "Commissioners Court",
+     "quote": "Requires Commissioner’s Court approval for purchase",
+     "cite": null,
+     "url": "https://newtools.cira.state.tx.us/upload/page/7969/docs/Purchasing/Procurement%20Policies%20and%20Procedures.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:ect-coop",
+     "topic": "contract",
+     "text": "A co-op purchase of $50,000 or more needs no bids of its own if the Commissioners Court approves it.",
+     "from": 50000,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Professional Services and Cooperative bids are exempt from Competitive bidding, if approved by Commissioner’s Court.",
+     "cite": null,
+     "url": "https://newtools.cira.state.tx.us/upload/page/7969/docs/Purchasing/Procurement%20Policies%20and%20Procedures.pdf",
+     "read": "checked"
+    }
+   ],
    "disagreements": [],
    "coops": [
     {
@@ -126,23 +211,19 @@
    },
    "documents": [
     {
-     "label": "Its purchasing page",
+     "label": "Ector County Procurement Policies and Procedures",
      "url": "https://newtools.cira.state.tx.us/upload/page/7969/docs/Purchasing/Procurement%20Policies%20and%20Procedures.pdf",
      "dated": null,
      "saved_as": "research/documents/odessa/ector-county-procurement-policies-and-procedures.pdf",
-     "read": "not_opened"
+     "read": "checked"
     }
    ],
    "waiting": null,
-   "notes": [],
+   "notes": [
+    "The state's own bidding line rose to $100,000 on September 1, 2025. Ask whether this one has."
+   ],
    "missing": [
-    "Ector County's purchasing page. A document called Procurement Policies and Procedures was found and not opened yet.",
-    "Purchasing policy or manual",
-    "Court or board orders on purchasing",
-    "Who can sign and approve, by amount",
-    "The vote or agreement to use each co-op",
-    "Rules for spending federal grants",
-    "Purchasing card policy"
+    "The date of the policy."
    ],
    "law": {
     "as": "TX county",
@@ -151,6 +232,195 @@
      "not": [
       "route:txk-golf"
      ]
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_tx_odessa",
+   "name": "City of Odessa",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "TX",
+    "kind": "municipality",
+    "county": "Ector/Midland",
+    "metro": "Odessa",
+    "people": 119748
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-26",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Up to $3,000",
+     "from": 0,
+     "needs": "No quotes needed",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $3,000, under $100,000",
+     "from": 3000,
+     "needs": "Quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Exactly $100,000",
+     "from": 100000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $100,000",
+     "from": 100000,
+     "needs": "A formal bid",
+     "set_by": [
+      "state",
+      "local"
+     ],
+     "approver": null
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:ode-one",
+     "topic": "amount",
+     "text": "Purchases of $3,000 or less can rest on one quote. Purchasing cards are for $1,000 or less.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "The Purchasing Department may make purchases of $3,000 or less on the basis of one (1) quotation.",
+     "cite": null,
+     "url": "https://www.odessa-tx.gov/263/Purchasing",
+     "read": "checked"
+    },
+    {
+     "id": "policy:ode-quotes",
+     "topic": "amount",
+     "text": "From $3,001 to $99,999, the purchasing department gets enough quotes to show the price is competitive. The page sets no number.",
+     "from": 3000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "The Purchasing Department makes purchases of $3,001 to $99,999 on the basis of sufficient quotations to ensure competitive pricing.",
+     "cite": null,
+     "url": "https://www.odessa-tx.gov/263/Purchasing",
+     "read": "checked"
+    },
+    {
+     "id": "policy:ode-formal",
+     "topic": "amount",
+     "text": "At $100,000 or more, the city follows the state's competitive bidding law.",
+     "from": 100000,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Purchases of 100,000 or more are made in accordance with competitive bid requirements as defined by State Law.",
+     "cite": null,
+     "url": "https://www.odessa-tx.gov/263/Purchasing",
+     "read": "checked"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 27953",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "BuyBoard",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the BuyBoard Texas member list",
+       "url": "https://app.buyboard.com/Reports/CurrentCustomers_TX.pdf",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "HGACBuy",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the HGACBuy member list",
+       "url": "https://www.hgacbuy.org",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "Tarrant County Cooperative Purchasing Program",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Tarrant County list of participating entities as \"City of Odessa\"",
+       "url": "https://www.tarrantcountytx.gov/content/dam/main/purchasing/Cooperative_Purchasing/ParticipatingEntities.pdf",
+       "as_of": "2026-11"
+      }
+     }
+    },
+    {
+     "name": "Texas DIR contracts",
+     "facts": {
+      "bought": {
+       "status": "yes",
+       "proof": "Suppliers reported $2,584,854 of sales to it, September 2025 to September 2026",
+       "url": "https://data.texas.gov/resource/a743-wj72.json",
+       "as_of": "2026-09"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "City of Odessa Purchasing page",
+     "url": "https://www.odessa-tx.gov/263/Purchasing",
+     "dated": null,
+     "saved_as": "research/documents/odessa/city-of-odessa-purchasing-web-page.html",
+     "read": "checked"
+    }
+   ],
+   "waiting": null,
+   "notes": [
+    "This is the city's web page. Its written policy wasn't found."
+   ],
+   "missing": [
+    "How many quotes the city wants from $3,001 to $99,999.",
+    "Who approves at each amount, and the city's rule on co-ops."
+   ],
+   "law": {
+    "as": "TX municipality",
+    "state": {
+     "more": [],
+     "not": []
     },
     "federal": {
      "more": [],

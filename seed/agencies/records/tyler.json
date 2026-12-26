@@ -13,32 +13,174 @@
     "people": 249091
    },
    "local": {
-    "status": "not_found",
-    "read_on": null,
-    "looked_on": "2026-12-26",
-    "found": "Only the purchasing department's page was found, and it wasn't opened."
+    "status": "read",
+    "read_on": "2026-12-26",
+    "looked_on": null,
+    "found": null
    },
    "limits": [
     {
-     "amount": "Up to $100,000",
+     "amount": "Under $1,000",
      "from": 0,
-     "needs": "No state bid",
+     "needs": "No quotes needed",
      "set_by": [
-      "state"
+      "local"
      ],
-     "approver": null
+     "approver": "County purchasing agent"
+    },
+    {
+     "amount": "From $1,000, under $5,000",
+     "from": 1000,
+     "needs": "Three quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": "County purchasing agent"
+    },
+    {
+     "amount": "From $5,000, under $10,000",
+     "from": 5000,
+     "needs": "Three quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": "County purchasing agent"
+    },
+    {
+     "amount": "From $10,000, up to $50,000",
+     "from": 10000,
+     "needs": "Quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": "County purchasing agent"
+    },
+    {
+     "amount": "Over $50,000, up to $100,000",
+     "from": 50000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": "Commissioners court"
     },
     {
      "amount": "Over $100,000",
      "from": 100000,
      "needs": "A formal bid",
      "set_by": [
-      "state"
+      "state",
+      "local"
      ],
-     "approver": null
+     "approver": "Commissioners court"
     }
    ],
-   "local_rules": [],
+   "local_rules": [
+    {
+     "id": "policy:smh-small",
+     "topic": "amount",
+     "text": "Under $1,000 in twelve months, the county buys from a vendor it has already approved.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "county must solicit previously approved vendors and purchase from that vendor.",
+     "cite": null,
+     "url": "https://www.smith-county.com/DocumentCenter/View/1752/Purchasing-Manual-PDF",
+     "read": "checked"
+    },
+    {
+     "id": "policy:smh-agent",
+     "topic": "approve",
+     "text": "The purchasing agent approves contracts under the state's bid limit, which was $50,000 when the manual was written.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "County purchasing agent",
+     "quote": "the purchasing agent must approve all contracts under the statutory limit.",
+     "cite": null,
+     "url": "https://www.smith-county.com/DocumentCenter/View/1752/Purchasing-Manual-PDF",
+     "read": "checked"
+    },
+    {
+     "id": "policy:smh-coop",
+     "topic": "contract",
+     "text": "The county can join a co-op with other local governments. Buying through one meets the state's bidding law.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "A local government may participate in a cooperative purchasing program with another local government or a local cooperative organization",
+     "cite": null,
+     "url": "https://www.smith-county.com/DocumentCenter/View/1752/Purchasing-Manual-PDF",
+     "read": "checked"
+    },
+    {
+     "id": "policy:smh-phone",
+     "topic": "amount",
+     "text": "From $1,000 and under $5,000, the county gets three prices by phone.",
+     "from": 1000,
+     "above": false,
+     "quotes": 3,
+     "approver": null,
+     "quote": "the county must document price quoted from at least three (3) previously established vendors.",
+     "cite": null,
+     "url": "https://www.smith-county.com/DocumentCenter/View/1752/Purchasing-Manual-PDF",
+     "read": "checked"
+    },
+    {
+     "id": "policy:smh-written",
+     "topic": "amount",
+     "text": "From $5,000 and under $10,000, it gets three written quotes.",
+     "from": 5000,
+     "above": false,
+     "quotes": 3,
+     "approver": null,
+     "quote": "the county must obtain written price quotations from at least three (3) previously established vendors.",
+     "cite": null,
+     "url": "https://www.smith-county.com/DocumentCenter/View/1752/Purchasing-Manual-PDF",
+     "read": "checked"
+    },
+    {
+     "id": "policy:smh-request",
+     "topic": "amount",
+     "text": "From $10,000 and under $50,000, the purchasing department sends out a request for quotes and opens them. The manual gives no number.",
+     "from": 10000,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "the Purchasing Department will send out Request for Quotation forms with the specifications, date needed, quantity, etc.",
+     "cite": null,
+     "url": "https://www.smith-county.com/DocumentCenter/View/1752/Purchasing-Manual-PDF",
+     "read": "checked"
+    },
+    {
+     "id": "policy:smh-formal",
+     "topic": "amount",
+     "text": "Over $50,000, the county takes competitive bids or proposals.",
+     "from": 50000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "Purchases Over $50,000.00 There are two primary types of solicited purchases - competitive bidding and competitive proposals.",
+     "cite": null,
+     "url": "https://www.smith-county.com/DocumentCenter/View/1752/Purchasing-Manual-PDF",
+     "read": "checked"
+    },
+    {
+     "id": "policy:smh-court",
+     "topic": "approve",
+     "text": "The commissioners court approves every contract over that limit. The state has since raised it to $100,000, so ask which one the county uses.",
+     "from": 50000,
+     "above": true,
+     "quotes": null,
+     "approver": "Commissioners court",
+     "quote": "The commissioners’ court must approve all contracts exceeding the statutory limit",
+     "cite": null,
+     "url": "https://www.smith-county.com/DocumentCenter/View/1752/Purchasing-Manual-PDF",
+     "read": "checked"
+    }
+   ],
    "disagreements": [],
    "coops": [
     {
@@ -115,24 +257,18 @@
    },
    "documents": [
     {
-     "label": "Its purchasing page",
-     "url": "https://smithcounty.prod.govaccess.org/government/departments/purchasing",
-     "dated": null,
-     "saved_as": null,
-     "read": "not_opened"
+     "label": "Smith County Purchasing Policies and Procedures Manual",
+     "url": "https://www.smith-county.com/DocumentCenter/View/1752/Purchasing-Manual-PDF",
+     "dated": "October 26, 2021",
+     "saved_as": "research/documents/tyler/smith-county-purchasing-manual.pdf",
+     "read": "checked"
     }
    ],
    "waiting": null,
-   "notes": [],
-   "missing": [
-    "Smith County's purchasing page. Only the purchasing department's page was found, and it wasn't opened.",
-    "Purchasing policy or manual",
-    "Court or board orders on purchasing",
-    "Who can sign and approve, by amount",
-    "The vote or agreement to use each co-op",
-    "Rules for spending federal grants",
-    "Purchasing card policy"
+   "notes": [
+    "The manual was last revised on October 26, 2021. State law has asked for a bid only above $100,000 since September 1, 2025. The county's lower figure decides until it changes it."
    ],
+   "missing": [],
    "law": {
     "as": "TX county",
     "state": {

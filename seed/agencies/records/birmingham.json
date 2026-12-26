@@ -547,7 +547,7 @@
      "quote": "may be made without obtaining competitive quotations",
      "cite": null,
      "url": "https://catchamax.org/wp-content/uploads/2025/11/Procurement-Policy-Rev-17.pdf",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:max-coop",
@@ -560,7 +560,7 @@
      "quote": "these shall treated the same as an RFP",
      "cite": null,
      "url": "https://catchamax.org/wp-content/uploads/2025/11/Procurement-Policy-Rev-17.pdf",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:max-quotes",
@@ -573,7 +573,7 @@
      "quote": "Small purchases are not advertised and are a direct solicitation through a Request for Quote (RFQ).",
      "cite": null,
      "url": "https://catchamax.org/wp-content/uploads/2025/11/Procurement-Policy-Rev-17.pdf",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:max-board",
@@ -586,20 +586,20 @@
      "quote": "Purchases with an estimated cost over $50,000 will require board approval prior to accepting any quotes received.",
      "cite": null,
      "url": "https://catchamax.org/wp-content/uploads/2025/11/Procurement-Policy-Rev-17.pdf",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:max-formal",
      "topic": "amount",
-     "text": "At $250,000 or more, the authority takes bids or proposals.",
+     "text": "At $250,000 or more, the authority takes bids or proposals. Its executive director and executive committee approve before one is written.",
      "from": 250000,
      "above": false,
      "quotes": null,
      "approver": null,
-     "quote": "Purchases of $250,000 or more must be approved by the MAX Board prior to acceptance.",
+     "quote": "For purchases of $250,000 or more, the MAX Executive Director and MAX Executive Committee must approve the purchase prior to developing a Request for Proposal (RFP)",
      "cite": null,
      "url": "https://catchamax.org/wp-content/uploads/2025/11/Procurement-Policy-Rev-17.pdf",
-     "read": "once"
+     "read": "checked"
     }
    ],
    "disagreements": [],
@@ -627,7 +627,7 @@
      "url": "https://catchamax.org/wp-content/uploads/2025/11/Procurement-Policy-Rev-17.pdf",
      "dated": "November 24, 2025",
      "saved_as": "research/documents/birmingham/birmingham-jefferson-county-transit-authority-max-purchasing-policy-and-manual-rev-17.pdf",
-     "read": "once"
+     "read": "checked"
     }
    ],
    "waiting": null,

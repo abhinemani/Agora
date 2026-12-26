@@ -57,10 +57,10 @@
      "above": false,
      "quotes": 1,
      "approver": null,
-     "quote": "$25 to $3,000: one written cost quotation, at department discretion.",
+     "quote": "A written cost quotation shall be obtained before any purchase and shall be maintained by the requesting department.",
      "cite": null,
      "url": "https://www.monroecounty.gov/files/purch/MC%20Procurement%20Policy%202024.pdf",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:mnr-coop",
@@ -73,7 +73,7 @@
      "quote": "federal, state, county or political subdivision contracts",
      "cite": null,
      "url": "https://www.monroecounty.gov/files/purch/MC%20Procurement%20Policy%202024.pdf",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:mnr-three",
@@ -86,7 +86,7 @@
      "quote": "at least three (3) legitimate and competitive written quotations",
      "cite": null,
      "url": "https://www.monroecounty.gov/files/purch/MC%20Procurement%20Policy%202024.pdf",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:mnr-formal",
@@ -99,7 +99,7 @@
      "quote": "Purchase and public works contracts that exceed $20,000 shall be procured through sealed public bid.",
      "cite": null,
      "url": "https://www.monroecounty.gov/files/purch/MC%20Procurement%20Policy%202024.pdf",
-     "read": "once"
+     "read": "checked"
     }
    ],
    "disagreements": [],
@@ -138,7 +138,7 @@
      "url": "https://www.monroecounty.gov/files/purch/MC%20Procurement%20Policy%202024.pdf",
      "dated": "September 20, 2024",
      "saved_as": "research/documents/rochester/monroe-county-monroe-county-procurement-policy.pdf",
-     "read": "once"
+     "read": "checked"
     }
    ],
    "waiting": null,
@@ -321,7 +321,7 @@
      "quote": "Obtain competition for other purchases - written quotes, telephone quotes, etc.",
      "cite": null,
      "url": "https://cityofrochester.gov/purchasinglaw",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:roc-agent",
@@ -334,7 +334,7 @@
      "quote": "Shall be the only City official to purchase or lease materials, supplies, equipment, public works, and contractual services.",
      "cite": null,
      "url": "https://cityofrochester.gov/purchasinglaw",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:roc-formal",
@@ -347,7 +347,7 @@
      "quote": "Advertise for written, sealed bids on any purchase of goods or services costing more than $20,000 in annual requirements.",
      "cite": null,
      "url": "https://cityofrochester.gov/purchasinglaw",
-     "read": "once"
+     "read": "checked"
     }
    ],
    "disagreements": [],
@@ -386,7 +386,7 @@
      "url": "https://cityofrochester.gov/purchasinglaw",
      "dated": null,
      "saved_as": "research/documents/rochester/city-of-rochester-purchasing-law-page-state-law-and-city-code-8a-summary.html",
-     "read": "once"
+     "read": "checked"
     }
    ],
    "waiting": null,

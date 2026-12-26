@@ -65,10 +65,10 @@
      "above": false,
      "quotes": null,
      "approver": "Procurement director",
-     "quote": "The Procurement Director may award the rest.",
+     "quote": "All other contracts (i.e. contracts less than $250,000 per year and a term less than five years) may be awarded by the Procurement Director.",
      "cite": null,
      "url": "https://oldcms.pima.gov/UserFiles/Servers/Server_6/File/Government/Procurement/Vendor%20Relations/rHowToDoBusinessWithPC_4.2019.pdf",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:pma-quotes",
@@ -81,7 +81,7 @@
      "quote": "For Procurements that result in a contract amount of less than $100,000 for the term of the contract",
      "cite": null,
      "url": "https://oldcms.pima.gov/UserFiles/Servers/Server_6/File/Government/Procurement/Vendor%20Relations/rHowToDoBusinessWithPC_4.2019.pdf",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:pma-board",
@@ -94,7 +94,7 @@
      "quote": "contract awards greater than $250,000 per year, or for terms of five years or greater",
      "cite": null,
      "url": "https://oldcms.pima.gov/UserFiles/Servers/Server_6/File/Government/Procurement/Vendor%20Relations/rHowToDoBusinessWithPC_4.2019.pdf",
-     "read": "once"
+     "read": "checked"
     }
    ],
    "disagreements": [],
@@ -155,7 +155,7 @@
      "url": "https://oldcms.pima.gov/UserFiles/Servers/Server_6/File/Government/Procurement/Vendor%20Relations/rHowToDoBusinessWithPC_4.2019.pdf",
      "dated": "April 2019",
      "saved_as": "research/documents/tucson/pima-county-how-to-participate-in-the-pima-county-procurement-process.pdf",
-     "read": "once"
+     "read": "checked"
     }
    ],
    "waiting": null,
@@ -667,7 +667,7 @@
      "quote": "may obtain three quotes or may opt to sole source the purchase",
      "cite": null,
      "url": "https://pagregion.com/wp-content/docs/pag/2020/12/PAGProcurementGuidelines2016-03-31.pdf",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:pag-coop",
@@ -680,7 +680,7 @@
      "quote": "may purchase materials or services from existing contracts of other governmental entities",
      "cite": null,
      "url": "https://pagregion.com/wp-content/docs/pag/2020/12/PAGProcurementGuidelines2016-03-31.pdf",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:pag-director",
@@ -690,10 +690,10 @@
      "above": false,
      "quotes": null,
      "approver": "Executive director",
-     "quote": "The Executive Director approves purchases of $500 or more.",
+     "quote": "Purchases more than or equal to $500.00 will require the approval of the Executive Director",
      "cite": null,
      "url": "https://pagregion.com/wp-content/docs/pag/2020/12/PAGProcurementGuidelines2016-03-31.pdf",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:pag-three",
@@ -706,7 +706,7 @@
      "quote": "should obtain written price quotations from three or more qualified vendors if possible",
      "cite": null,
      "url": "https://pagregion.com/wp-content/docs/pag/2020/12/PAGProcurementGuidelines2016-03-31.pdf",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:pag-formal",
@@ -719,7 +719,7 @@
      "quote": "more than $50,000",
      "cite": null,
      "url": "https://pagregion.com/wp-content/docs/pag/2020/12/PAGProcurementGuidelines2016-03-31.pdf",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:pag-council",
@@ -729,10 +729,10 @@
      "above": true,
      "quotes": null,
      "approver": "Regional Council",
-     "quote": "The Regional Council or the RTA Board approves procurements expected to exceed $50,000",
+     "quote": "The Regional Council or RTA Board shall approve procurements that are expected to exceed $50,000.",
      "cite": null,
      "url": "https://pagregion.com/wp-content/docs/pag/2020/12/PAGProcurementGuidelines2016-03-31.pdf",
-     "read": "once"
+     "read": "checked"
     }
    ],
    "disagreements": [],
@@ -760,7 +760,7 @@
      "url": "https://pagregion.com/wp-content/docs/pag/2020/12/PAGProcurementGuidelines2016-03-31.pdf",
      "dated": "March 2016",
      "saved_as": "research/documents/tucson/pima-association-of-governments-pag-procurement-policy-revision-2016.pdf",
-     "read": "once"
+     "read": "checked"
     }
    ],
    "waiting": null,

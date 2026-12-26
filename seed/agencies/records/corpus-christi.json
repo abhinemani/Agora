@@ -13,32 +13,113 @@
     "people": 353125
    },
    "local": {
-    "status": "not_found",
-    "read_on": null,
-    "looked_on": "2026-12-26",
-    "found": "The document opened holds only purchase order terms, with no buying limits."
+    "status": "read",
+    "read_on": "2026-12-26",
+    "looked_on": null,
+    "found": null
    },
    "limits": [
     {
-     "amount": "Up to $100,000",
+     "amount": "Under $5,000",
      "from": 0,
-     "needs": "No state bid",
+     "needs": "No quotes needed",
      "set_by": [
-      "state"
+      "local"
      ],
      "approver": null
+    },
+    {
+     "amount": "From $5,000, under $25,000",
+     "from": 5000,
+     "needs": "Three quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "From $25,000, under $50,000",
+     "from": 25000,
+     "needs": "Three quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": "Commissioners Court"
+    },
+    {
+     "amount": "From $50,000, up to $100,000",
+     "from": 50000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": "Commissioners Court"
     },
     {
      "amount": "Over $100,000",
      "from": 100000,
      "needs": "A formal bid",
      "set_by": [
-      "state"
+      "state",
+      "local"
      ],
-     "approver": null
+     "approver": "Commissioners Court"
     }
    ],
-   "local_rules": [],
+   "local_rules": [
+    {
+     "id": "policy:nue-coop",
+     "topic": "contract",
+     "text": "The Commissioners Court approves an agreement with each co-op before the county uses it.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "The Commissioners Court approves an interlocal agreement acknowledging the terms and conditions for using each cooperative",
+     "cite": null,
+     "url": "https://nuecesco.com/home/showpublisheddocument/22459/636966439092930000",
+     "read": "checked"
+    },
+    {
+     "id": "policy:nue-three",
+     "topic": "amount",
+     "text": "From $5,000 to $49,999, the department gets three quotes.",
+     "from": 5000,
+     "above": false,
+     "quotes": 3,
+     "approver": null,
+     "quote": "The process begins with the department obtaining three quotes from vendors for a purchase between $5,000 and $49,999.",
+     "cite": null,
+     "url": "https://nuecesco.com/home/showpublisheddocument/22459/636966439092930000",
+     "read": "checked"
+    },
+    {
+     "id": "policy:nue-court",
+     "topic": "approve",
+     "text": "From $25,000, the Commissioners Court approves the purchase at a public meeting.",
+     "from": 25000,
+     "above": false,
+     "quotes": null,
+     "approver": "Commissioners Court",
+     "quote": "Purchases between $25,000 and $49,999 shall be forwarded to the Purchasing Agent so that a recommendation for the purchase can be presented to Commissioners Court at a noticed meeting for approval.",
+     "cite": null,
+     "url": "https://nuecesco.com/home/showpublisheddocument/22459/636966439092930000",
+     "read": "checked"
+    },
+    {
+     "id": "policy:nue-formal",
+     "topic": "amount",
+     "text": "At $50,000 or more, the county takes competitive bids or proposals.",
+     "from": 50000,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Competitively Solicited Purchases Exceeding $50,000 There are two types of solicited purchases",
+     "cite": null,
+     "url": "https://nuecesco.com/home/showpublisheddocument/22459/636966439092930000",
+     "read": "checked"
+    }
+   ],
    "disagreements": [],
    "coops": [
     {
@@ -115,23 +196,19 @@
    },
    "documents": [
     {
-     "label": "Its purchasing page",
-     "url": "https://nuecesco.com/home/showpublisheddocument/31423/638531989855830000",
-     "dated": null,
-     "saved_as": "research/documents/corpus-christi/nueces-county-nueces-county-purchase-order-standard-terms-and-conditions.pdf",
-     "read": "not_opened"
+     "label": "Nueces County Purchasing Policy and Procedures Manual",
+     "url": "https://nuecesco.com/home/showpublisheddocument/22459/636966439092930000",
+     "dated": "February 7, 2018",
+     "saved_as": "research/documents/corpus-christi/nueces-county-nueces-county-document-22459-title-not-shown-from-purchasing-manual-se.pdf",
+     "read": "checked"
     }
    ],
    "waiting": null,
-   "notes": [],
+   "notes": [
+    "The state's own bidding line rose to $100,000 on September 1, 2025. Ask whether this one has."
+   ],
    "missing": [
-    "Nueces County's purchasing page. The document opened holds only purchase order terms, with no buying limits.",
-    "Purchasing policy or manual",
-    "Court or board orders on purchasing",
-    "Who can sign and approve, by amount",
-    "The vote or agreement to use each co-op",
-    "Rules for spending federal grants",
-    "Purchasing card policy"
+    "The manual in force now. This one was revised in 2018, and came attached to a yearly financial report."
    ],
    "law": {
     "as": "TX county",
@@ -195,7 +272,7 @@
      "quote": "when it plans to make an expenditure of more than $100,000 in city funds",
      "cite": null,
      "url": "https://www.corpuschristitx.gov/department-directory/finance-procurement/contracts-and-procurement/supplier-portal-information/",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:crp-council",
@@ -208,7 +285,7 @@
      "quote": "All contracts over $100,000 are taken to the City Council for consideration.",
      "cite": null,
      "url": "https://www.corpuschristitx.gov/department-directory/finance-procurement/contracts-and-procurement/supplier-portal-information/",
-     "read": "once"
+     "read": "checked"
     }
    ],
    "disagreements": [],
@@ -269,7 +346,7 @@
      "url": "https://www.corpuschristitx.gov/department-directory/finance-procurement/contracts-and-procurement/supplier-portal-information/",
      "dated": null,
      "saved_as": "research/documents/corpus-christi/city-of-corpus-christi-supplier-portal-information-web-page.html",
-     "read": "once"
+     "read": "checked"
     }
    ],
    "waiting": null,

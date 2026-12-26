@@ -858,7 +858,7 @@
     "status": "not_found",
     "read_on": null,
     "looked_on": "2026-12-25",
-    "found": "No procurement manual or dollar limit turned up."
+    "found": "Its procurement page was read and gives no dollar limit. No procurement manual turned up."
    },
    "limits": null,
    "local_rules": [],
@@ -895,16 +895,16 @@
    "documents": [
     {
      "label": "Its purchasing page",
-     "url": "https://www.septa.org/procurement/",
+     "url": "https://www5.septa.org/business/procurement/",
      "dated": null,
-     "saved_as": null,
+     "saved_as": "research/documents/philadelphia/southeastern-pennsylvania-transportation-authority-procurement-page.html",
      "read": "not_opened"
     }
    ],
    "waiting": null,
    "notes": [],
    "missing": [
-    "Southeastern Pennsylvania Transportation Authority's purchasing page. No procurement manual or dollar limit turned up.",
+    "Southeastern Pennsylvania Transportation Authority's purchasing page. Its procurement page was read and gives no dollar limit. No procurement manual turned up.",
     "Purchasing policy or manual",
     "The law that set it up, and its board's rules",
     "Who can sign and approve, by amount",

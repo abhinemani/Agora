@@ -640,10 +640,10 @@
      "above": false,
      "quotes": null,
      "approver": "Chief executive officer",
-     "quote": "The CEO approves awards.",
+     "quote": "The CEO will approve or reject the recommendation based upon information provided by the evaluation committee",
      "cite": null,
      "url": "https://www.sandag.org/-/media/SANDAG/Documents/PDF/about/about-SANDAG/bylaws-and-policies/board-policy-no-016.pdf",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:sndg-three",

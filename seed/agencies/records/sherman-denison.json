@@ -16,7 +16,7 @@
     "status": "not_found",
     "read_on": null,
     "looked_on": "2026-12-26",
-    "found": "The county purchasing office's page was found and not opened yet."
+    "found": "The county purchasing office's page gives no limits. A policy code on the county's site belongs to its Regional Mobility Authority, a separate body."
    },
    "limits": [
     {
@@ -136,7 +136,7 @@
    "waiting": null,
    "notes": [],
    "missing": [
-    "Grayson County's purchasing page. The county purchasing office's page was found and not opened yet.",
+    "Grayson County's purchasing page. The county purchasing office's page gives no limits. A policy code on the county's site belongs to its Regional Mobility Authority, a separate body.",
     "Purchasing policy or manual",
     "Court or board orders on purchasing",
     "Who can sign and approve, by amount",
@@ -298,6 +298,168 @@
     "state": {
      "more": [],
      "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_tx_grayson-county-regional-mobility-authority",
+   "name": "Grayson County Regional Mobility Authority",
+   "also_called": [
+    "GCRMA"
+   ],
+   "jurisdiction": {
+    "state": "TX",
+    "kind": "special_district",
+    "county": "Grayson",
+    "metro": "Sherman–Denison",
+    "people": null
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-26",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Up to $50,000",
+     "from": 0,
+     "needs": "Not on file: ask purchasing",
+     "set_by": [],
+     "approver": null
+    },
+    {
+     "amount": "Over $50,000",
+     "from": 50000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": "Board of directors"
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:gcr-small",
+     "topic": "amount",
+     "text": "Up to $50,000, the executive director decides how to buy goods and services.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "The Authority may procure general goods and services costing $50,000 or less by such method and on such terms as the executive director determines to be in the best interests of the Authority.",
+     "cite": null,
+     "url": "https://www.co.grayson.tx.us/upload/page/0348/docs/Comprehensive_Policy_Code_Approved_10.02.2023.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:gcr-coop",
+     "topic": "contract",
+     "text": "The authority can join co-ops with other local governments.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "the Authority may participate in one or more cooperative purchasing programs with local governments or local cooperative programs.",
+     "cite": null,
+     "url": "https://www.co.grayson.tx.us/upload/page/0348/docs/Comprehensive_Policy_Code_Approved_10.02.2023.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:gcr-formal",
+     "topic": "amount",
+     "text": "Over $50,000, the authority takes competitive bids or sealed proposals.",
+     "from": 50000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "General goods and services costing more than $50,000 shall be procured using competitive bidding or competitive sealed proposals.",
+     "cite": null,
+     "url": "https://www.co.grayson.tx.us/upload/page/0348/docs/Comprehensive_Policy_Code_Approved_10.02.2023.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:gcr-board",
+     "topic": "approve",
+     "text": "The board approves every purchase over $50,000, by resolution.",
+     "from": 50000,
+     "above": true,
+     "quotes": null,
+     "approver": "Board of directors",
+     "quote": "Every procurement of general goods and services costing more than $50,000 shall require the approval of the board, evidenced by a resolution adopted by the board.",
+     "cite": null,
+     "url": "https://www.co.grayson.tx.us/upload/page/0348/docs/Comprehensive_Policy_Code_Approved_10.02.2023.pdf",
+     "read": "checked"
+    }
+   ],
+   "disagreements": [],
+   "coops": [],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Grayson County Regional Mobility Authority Policy Code",
+     "url": "https://www.co.grayson.tx.us/upload/page/0348/docs/Comprehensive_Policy_Code_Approved_10.02.2023.pdf",
+     "dated": "October 2, 2023",
+     "saved_as": "research/documents/sherman-denison/grayson-county-comprehensive-policy-code.pdf",
+     "read": "checked"
+    }
+   ],
+   "waiting": null,
+   "notes": [
+    "This authority is separate from Grayson County, whose own purchasing policy hasn't been found."
+   ],
+   "missing": [],
+   "law": {
+    "as": "TX special_district",
+    "state": {
+     "more": [],
+     "not": [
+      "extra:txwx-split",
+      "extra:txwx-bonds",
+      "extra:txwx-retain",
+      "extra:txhx-own",
+      "extra:txhx-approval",
+      "extra:txtx-own",
+      "extra:txtx-works",
+      "extra:txrx-serve",
+      "extra:txax-consent",
+      "extra:txrt-rules",
+      "route:txw-small",
+      "route:txw-emergency",
+      "route:txw-auction",
+      "route:txw-services",
+      "route:txw-source",
+      "route:txw-power",
+      "route:txw-storm",
+      "route:txt-small",
+      "route:txt-source",
+      "route:txt-emergency",
+      "route:txt-services",
+      "route:txt-county-small",
+      "route:txt-county-source",
+      "route:txt-county-emergency",
+      "route:txt-county-services",
+      "route:txt-county-power",
+      "route:txt-county-auction",
+      "route:txr-small",
+      "route:txr-source",
+      "route:txr-emergency",
+      "route:txr-services",
+      "route:txa-small",
+      "route:txa-revenue",
+      "route:txa-furniture",
+      "route:txw-three",
+      "extra:txwx-deposit",
+      "extra:txwx-notice"
+     ]
     },
     "federal": {
      "more": [],

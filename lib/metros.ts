@@ -146,7 +146,10 @@ function inArea(m: Metro, { state, counties, also }: Area): MetroAgency[] {
   return rows
     .filter((r) => (KINDS.includes(r.entity_type) && r.ids?.census) || held(r.name))
     .filter((r) => {
-      if (held(r.name)?.metro === m.policy) return true;
+      const home = held(r.name)?.metro;
+      if (home === m.policy) return true;
+      // One read already belongs to its own metro alone, even where its land crosses into the next one, as Odessa's does.
+      if (home) return false;
       if (also.some((x) => r.id === `gov_${state.toLowerCase()}_${x}`)) return true;
       if (r.entity_type === "county") return counties.some((c) => /\b(county|parish)\b/i.test(r.name) && same(r.name, c));
       return (r.county ?? "").split("/").some((c) => counties.some((x) => same(x, c.trim())));

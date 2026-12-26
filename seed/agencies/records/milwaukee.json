@@ -13,18 +13,36 @@
     "people": 924740
    },
    "local": {
-    "status": "not_found",
-    "read_on": null,
-    "looked_on": "2026-12-25",
-    "found": "No purchasing rules with dollar limits were found for the county."
+    "status": "read",
+    "read_on": "2026-12-26",
+    "looked_on": null,
+    "found": null
    },
    "limits": [
     {
-     "amount": "Up to $50,000",
+     "amount": "Under $10,000",
      "from": 0,
-     "needs": "No state bid",
+     "needs": "No quotes needed",
      "set_by": [
-      "state"
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "From $10,000, under $25,000",
+     "from": 10000,
+     "needs": "Three quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "From $25,000, up to $50,000",
+     "from": 25000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
      ],
      "approver": null
     },
@@ -33,12 +51,66 @@
      "from": 50000,
      "needs": "A formal bid",
      "set_by": [
-      "state"
+      "state",
+      "local"
      ],
      "approver": null
     }
    ],
-   "local_rules": [],
+   "local_rules": [
+    {
+     "id": "policy:mkc-small",
+     "topic": "amount",
+     "text": "Under $10,000 for goods and general services, the department decides how to buy. For professional services that holds up to $49,999.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Under $10,000 Procuring department discretion",
+     "cite": null,
+     "url": "https://county.milwaukee.gov/files/county/administrative-services/AMOP/Chapter-15--CBDP/15.01---Contracting-Administration-Process.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:mkc-coop",
+     "topic": "contract",
+     "text": "The county can buy on contracts that another government or an association already competed. The county's procurement office keeps its co-op agreements.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Purchases made through existing competitive solicitations that were performed by other units of government or association memberships.",
+     "cite": null,
+     "url": "https://county.milwaukee.gov/files/county/administrative-services/AMOP/Chapter-15--CBDP/15.01---Contracting-Administration-Process.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:mkc-three",
+     "topic": "amount",
+     "text": "From $10,000 to $24,999 for goods and general services, the county asks for three quotes.",
+     "from": 10000,
+     "above": false,
+     "quotes": 3,
+     "approver": null,
+     "quote": "Three (3) quotes must be solicited",
+     "cite": null,
+     "url": "https://county.milwaukee.gov/files/county/administrative-services/AMOP/Chapter-15--CBDP/15.01---Contracting-Administration-Process.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:mkc-formal",
+     "topic": "amount",
+     "text": "From $25,000 for goods and general services, the county takes sealed bids. From $50,000 it can ask for proposals instead. Professional services need a request for proposals from $50,000.",
+     "from": 25000,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "$25,000 to $49,999 Sealed bids required",
+     "cite": null,
+     "url": "https://county.milwaukee.gov/files/county/administrative-services/AMOP/Chapter-15--CBDP/15.01---Contracting-Administration-Process.pdf",
+     "read": "checked"
+    }
+   ],
    "disagreements": [],
    "coops": [
     {
@@ -93,23 +165,20 @@
    },
    "documents": [
     {
-     "label": "Its purchasing page",
-     "url": "https://county.milwaukee.gov/EN/Businesses/Doing-Business-with-the-County/First-Steps-in-Doing-Business-with-Milwaukee-County",
-     "dated": null,
-     "saved_as": "research/documents/milwaukee/milwaukee-county-first-steps-in-doing-business-with-milwaukee-county.html",
-     "read": "not_opened"
+     "label": "Milwaukee County Administrative Manual, procedure 15.01",
+     "url": "https://county.milwaukee.gov/files/county/administrative-services/AMOP/Chapter-15--CBDP/15.01---Contracting-Administration-Process.pdf",
+     "dated": "July 21, 2026",
+     "saved_as": "research/documents/milwaukee/milwaukee-county-amop-15-01-contracting-administration-process.pdf",
+     "read": "checked"
     }
    ],
    "waiting": null,
-   "notes": [],
+   "notes": [
+    "Some contracts need a county board vote, depending on the kind, the money and the length.",
+    "Health and human services, behavioral health and public works follow their own amounts for some services."
+   ],
    "missing": [
-    "Milwaukee County's purchasing page. No purchasing rules with dollar limits were found for the county.",
-    "Purchasing policy or manual",
-    "Court or board orders on purchasing",
-    "Who can sign and approve, by amount",
-    "The vote or agreement to use each co-op",
-    "Rules for spending federal grants",
-    "Purchasing card policy"
+    "The county board's approval amounts, in the manual's appendix A."
    ],
    "law": {
     "as": "WI county",

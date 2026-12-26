@@ -93,7 +93,7 @@ const byHand = all.filter((r) => r.saved === "no" && sortLink(r.link, r.reason) 
 const txshare = byHand.filter((r) => new URL(r.link).hostname.endsWith("txshare.org"));
 const listed = byHand.filter((r) => !txshare.includes(r)).sort((a, b) => score(b) - score(a));
 const first = listed.filter((r) => score(r) >= 6);
-const row = (r: Cells) => `- [ ] [${[r.agency, r.document].filter(Boolean).join(": ").replace(/[[\]]/g, "") || r.link}](${r.link.replaceAll("(", "%28").replaceAll(")", "%29").replaceAll(" ", "%20")})${r.metro || r.state ? `, ${r.metro || r.state}` : ""}`;
+const row = (r: Cells) => `- [ ] [${[r.agency, /^to save by hand$/i.test(r.document) ? new URL(r.link).hostname.replace(/^www\./, "") : r.document].filter(Boolean).join(": ").replace(/[[\]]/g, "") || r.link}](${r.link.replaceAll("(", "%28").replaceAll(")", "%29").replaceAll(" ", "%20")})${r.metro || r.state ? `, ${r.metro || r.state}` : ""}. ${r.reason.replace(/^A person has to save it\.\s*/, "")}`;
 writeFileSync("research/save-by-hand.md", [
   "# Documents a person has to save",
   "",

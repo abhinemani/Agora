@@ -1874,6 +1874,19 @@
      "read": "checked"
     },
     {
+     "id": "route:pbsch-piggyback",
+     "topic": "contract",
+     "text": "The district can use another agency’s contract instead of its own solicitation.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "Purchasing staff decide.",
+     "quote": "to utilize in lieu of performing the competitive solicitation by the District if in the best interest of the District",
+     "cite": "Purchasing Manual, chapter 3",
+     "url": "https://resources.finalsite.net/images/v1782902760/palmbeachschoolsorg/ur5iuclqusjvxnzsyeph/Chapter3requirementsthresholds.pdf",
+     "read": "checked"
+    },
+    {
      "id": "policy:pbs-three",
      "topic": "amount",
      "text": "From $5,000 to $50,000, the district gets three quotes. From $10,000 the purchasing office asks for them online.",

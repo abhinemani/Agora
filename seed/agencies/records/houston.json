@@ -747,6 +747,19 @@
    ],
    "local_rules": [
     {
+     "id": "route:fbctm-emergency",
+     "topic": "special",
+     "text": "Fort Bend County can use an expedited order when equipment is down or public health, safety or welfare is at extreme risk.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "also be used for extreme emergency cases involving public health, safety,",
+     "cite": "Purchasing Manual § 5.3.1",
+     "url": "https://agendalink.fortbendcountytx.gov/docs/2021/CCTR/20210706_3518/46148%5Fpurchasing%5Fmanual%2E7%2E6%2E21%2Epdf",
+     "read": "checked"
+    },
+    {
      "id": "policy:fbc-formal",
      "topic": "amount",
      "text": "The manual calls $50,000 the county's bid limit.",
@@ -8742,6 +8755,45 @@
      "approver": null,
      "quote": "Purchases of goods or services under an approved interlocal agreement or cooperative purchasing program shall be conducted in accordance with Texas Government Code Chapters 791 & 792 and shall satisfy the Authority's 2 Procurement Policy February 26, 2026 requirement to seek competitive bids or proposals.",
      "cite": null,
+     "url": "https://www.sjra.net/wp-content/uploads/2026/06/Procurement-Policy-Resolution-2026-R-02.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:sjrap-sole",
+     "topic": "special",
+     "text": "The authority doesn’t have to compete something with one source, or that must match equipment it has.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "purchases for which a specific single source is required to maintain compatibility or standardization with existing equipment or systems",
+     "cite": "Procurement Policy, Exemptions from Competitive Procurement",
+     "url": "https://www.sjra.net/wp-content/uploads/2026/06/Procurement-Policy-Resolution-2026-R-02.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:sjrap-coop",
+     "topic": "contract",
+     "text": "The authority can use an approved co-op or agreement with another government to meet its bidding rule.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Purchases of goods or services under an approved interlocal agreement or cooperative purchasing program",
+     "cite": "Procurement Policy, Exemptions from Competitive Procurement",
+     "url": "https://www.sjra.net/wp-content/uploads/2026/06/Procurement-Policy-Resolution-2026-R-02.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:sjrap-security",
+     "topic": "exempt",
+     "text": "The authority can buy security or surveillance systems for its facilities without competing them.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "is exempt from competitive solicitation, if the General Manager finds that doing so would compromise the safety and security of Authority facilities or residents",
+     "cite": "Procurement Policy, Exemptions from Competitive Procurement",
      "url": "https://www.sjra.net/wp-content/uploads/2026/06/Procurement-Policy-Resolution-2026-R-02.pdf",
      "read": "checked"
     },

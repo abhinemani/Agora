@@ -16297,6 +16297,19 @@
      "read": "checked"
     },
     {
+     "id": "route:garli-sole",
+     "topic": "special",
+     "text": "Garland ISD can skip the usual methods for a patented item, a book, a utility or a captive part.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "an item for which competition is precluded because of a patent, copyright, secret process, or monopoly",
+     "cite": "Section 10, Sole Source",
+     "url": "https://garlandisd.net/media/17868/download",
+     "read": "checked"
+    },
+    {
      "id": "policy:gisd-committee",
      "topic": "approve",
      "text": "A review committee looks at new purchase requests of $5,000 or more.",

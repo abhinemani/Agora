@@ -1816,6 +1816,58 @@
      "read": "checked"
     },
     {
+     "id": "route:dougg-state",
+     "topic": "contract",
+     "text": "Douglas County can buy from an existing state or federal contract without its own bids, at any price.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "without utilizing the bid procedures established herein",
+     "cite": "County Code § 9-25(f)",
+     "url": "https://douglascountyga.gov/DocumentCenter/View/1958/01-06-2009-Adopted-Revisions-to-the-Purchasing-Section-of-the-Code-of-Ordinances-PDF",
+     "read": "checked"
+    },
+    {
+     "id": "route:dougg-professional",
+     "topic": "exempt",
+     "text": "Douglas County’s bidding rules don’t cover services that need particular knowledge or technical skill.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "A majority of the commissioners.",
+     "quote": "The provisions of this article are not applicable to professional services",
+     "cite": "County Code § 9-28(i)",
+     "url": "https://douglascountyga.gov/DocumentCenter/View/1958/01-06-2009-Adopted-Revisions-to-the-Purchasing-Section-of-the-Code-of-Ordinances-PDF",
+     "read": "checked"
+    },
+    {
+     "id": "route:dougg-sole",
+     "topic": "special",
+     "text": "Douglas County can skip bids when only one source can supply it.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The Board of Commissioners.",
+     "quote": "equipment is available through only one (1) source or supplier",
+     "cite": "County Code § 9-25(e)",
+     "url": "https://douglascountyga.gov/DocumentCenter/View/1958/01-06-2009-Adopted-Revisions-to-the-Purchasing-Section-of-the-Code-of-Ordinances-PDF",
+     "read": "checked"
+    },
+    {
+     "id": "route:dougg-emergency",
+     "topic": "special",
+     "text": "Douglas County can buy in an emergency nobody could foresee, at any price.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The county manager or administrator.",
+     "quote": "made necessary by situations which could not be anticipated by the department head",
+     "cite": "County Code § 9-26(a)",
+     "url": "https://douglascountyga.gov/DocumentCenter/View/1958/01-06-2009-Adopted-Revisions-to-the-Purchasing-Section-of-the-Code-of-Ordinances-PDF",
+     "read": "checked"
+    },
+    {
      "id": "policy:dga-three",
      "topic": "amount",
      "text": "Over $1,000 and up to $50,000, the county gets three quotes. From $1,501 they are in writing.",
@@ -1889,6 +1941,13 @@
      "url": "https://douglascountyga.gov/DocumentCenter/View/1185",
      "dated": "January 2017",
      "saved_as": "research/documents/atlanta/douglas-county-douglas-county-purchasing-department-general-information.pdf",
+     "read": "checked"
+    },
+    {
+     "label": "Douglas County, revisions to the purchasing article of its code",
+     "url": "https://douglascountyga.gov/DocumentCenter/View/1958/01-06-2009-Adopted-Revisions-to-the-Purchasing-Section-of-the-Code-of-Ordinances-PDF",
+     "dated": null,
+     "saved_as": "research/documents/atlanta/douglas-county-adopted-revisions-to-the-purchasing-section-of-the-code-of-ordinances.pdf",
      "read": "checked"
     }
    ],
@@ -3517,7 +3576,7 @@
    },
    "local": {
     "status": "read",
-    "read_on": "2026-12-25",
+    "read_on": "2026-12-26",
     "looked_on": null,
     "found": null
    },
@@ -3532,7 +3591,7 @@
      "approver": null
     },
     {
-     "amount": "From $2,500, up to $50,000",
+     "amount": "From $2,500, under $10,000",
      "from": 2500,
      "needs": "Three quotes",
      "set_by": [
@@ -3541,8 +3600,17 @@
      "approver": null
     },
     {
-     "amount": "Over $50,000",
-     "from": 50000,
+     "amount": "From $10,000, up to $100,000",
+     "from": 10000,
+     "needs": "Three quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": "City manager or chief financial officer"
+    },
+    {
+     "amount": "Over $100,000",
+     "from": 100000,
      "needs": "A formal bid",
      "set_by": [
       "local"
@@ -3554,15 +3622,15 @@
     {
      "id": "policy:bkh-small",
      "topic": "amount",
-     "text": "Under $2,500, no competitive process is needed.",
+     "text": "Under $2,500, no competitive process is needed. A department director approves.",
      "from": null,
      "above": false,
      "quotes": null,
      "approver": null,
      "quote": "These purchases do not require a competitive bid process.",
      "cite": null,
-     "url": "https://www.brookhavenga.gov/sites/default/files/fileattachments/finance/page/2311/cob-_purchasing_policy_revised_march2020.pdf",
-     "read": "once"
+     "url": "https://www.brookhavenga.gov/DocumentCenter/View/850/2023-Purchasing-Policy-PDF",
+     "read": "checked"
     },
     {
      "id": "policy:bkh-coop",
@@ -3574,47 +3642,125 @@
      "approver": null,
      "quote": "Purchases under these contracts may be made without public advertisement or competitive bidding",
      "cite": null,
-     "url": "https://www.brookhavenga.gov/sites/default/files/fileattachments/finance/page/2311/cob-_purchasing_policy_revised_march2020.pdf",
-     "read": "once"
+     "url": "https://www.brookhavenga.gov/DocumentCenter/View/850/2023-Purchasing-Policy-PDF",
+     "read": "checked"
+    },
+    {
+     "id": "route:brkhv-contracts",
+     "topic": "contract",
+     "text": "Brookhaven can use federal, state, county and co-op contracts without its own bids.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Purchases under these contracts may be made without public advertisement or competitive bidding if the contracts were originally competitively bid.",
+     "cite": "Purchasing Policy, Special Types of Purchase Transactions",
+     "url": "https://www.brookhavenga.gov/DocumentCenter/View/850/2023-Purchasing-Policy-PDF",
+     "read": "checked"
+    },
+    {
+     "id": "route:brkhv-vehicles",
+     "topic": "contract",
+     "text": "Brookhaven buys all its vehicles from Georgia’s statewide contract.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The city manager, within the budget the council approved.",
+     "quote": "All vehicles will be purchased using the Georgia Statewide Contract.",
+     "cite": "Purchasing Policy, Special Types of Purchase Transactions",
+     "url": "https://www.brookhavenga.gov/DocumentCenter/View/850/2023-Purchasing-Policy-PDF",
+     "read": "checked"
+    },
+    {
+     "id": "route:brkhv-maker",
+     "topic": "special",
+     "text": "Brookhaven doesn’t need bids to buy from the original manufacturer when no other source has it.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "Over $50,000, the mayor and council.",
+     "quote": "Competitive bids are not required for purchases when the purchase is made from the original equipment manufacturer (OEM) and other sources are not available.",
+     "cite": "Purchasing Policy, Special Types of Purchase Transactions",
+     "url": "https://www.brookhavenga.gov/DocumentCenter/View/850/2023-Purchasing-Policy-PDF",
+     "read": "checked"
+    },
+    {
+     "id": "route:brkhv-sole",
+     "topic": "special",
+     "text": "Brookhaven can buy from the only source with a written statement.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "Over $100,000, the mayor and council.",
+     "quote": "a written statement verifying the Supplier is the only source",
+     "cite": "Purchasing Policy, Special Types of Purchase Transactions",
+     "url": "https://www.brookhavenga.gov/DocumentCenter/View/850/2023-Purchasing-Policy-PDF",
+     "read": "checked"
+    },
+    {
+     "id": "route:brkhv-emergency",
+     "topic": "special",
+     "text": "Brookhaven can buy up to $100,000 without bids when health, safety or an essential service is at risk.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The city manager, before you buy.",
+     "quote": "shall have the authority to purchase necessary goods and services with values up to $100,000 without competitive bidding",
+     "cite": "Purchasing Policy, Special Types of Purchase Transactions",
+     "url": "https://www.brookhavenga.gov/DocumentCenter/View/850/2023-Purchasing-Policy-PDF",
+     "read": "checked"
     },
     {
      "id": "policy:bkh-quotes",
      "topic": "amount",
-     "text": "From $2,500 to $49,999, Brookhaven gets quotes from at least three suppliers. From $10,000 they are in writing.",
+     "text": "From $2,500 to $99,999, Brookhaven gets quotes from at least three suppliers. From $10,000 they are in writing.",
      "from": 2500,
      "above": false,
      "quotes": 3,
      "approver": null,
      "quote": "Written quotes from at least three (3) suppliers are required.",
      "cite": null,
-     "url": "https://www.brookhavenga.gov/sites/default/files/fileattachments/finance/page/2311/cob-_purchasing_policy_revised_march2020.pdf",
-     "read": "once"
+     "url": "https://www.brookhavenga.gov/DocumentCenter/View/850/2023-Purchasing-Policy-PDF",
+     "read": "checked"
+    },
+    {
+     "id": "policy:bkh-manager",
+     "topic": "approve",
+     "text": "From $10,000 to $99,999, the city manager or the chief financial officer gives final approval.",
+     "from": 10000,
+     "above": false,
+     "quotes": null,
+     "approver": "City manager or chief financial officer",
+     "quote": "Final approval from the City Manager and/or Chief Financial Officer is required.",
+     "cite": null,
+     "url": "https://www.brookhavenga.gov/DocumentCenter/View/850/2023-Purchasing-Policy-PDF",
+     "read": "checked"
     },
     {
      "id": "policy:bkh-formal",
      "topic": "amount",
-     "text": "Over $50,000, Brookhaven takes formal sealed bids.",
-     "from": 50000,
+     "text": "Over $100,000, Brookhaven takes formal sealed bids.",
+     "from": 100000,
      "above": true,
      "quotes": null,
      "approver": null,
-     "quote": "The Formal Sealed Bid process is required for all solicitations with a value greater than $50,000",
+     "quote": "The Formal Sealed Bid process is required for all solicitations with a value greater than $100,000",
      "cite": null,
-     "url": "https://www.brookhavenga.gov/sites/default/files/fileattachments/finance/page/2311/cob-_purchasing_policy_revised_march2020.pdf",
-     "read": "once"
+     "url": "https://www.brookhavenga.gov/DocumentCenter/View/850/2023-Purchasing-Policy-PDF",
+     "read": "checked"
     },
     {
      "id": "policy:bkh-council",
      "topic": "approve",
-     "text": "The mayor and council approve an award over $50,000.",
-     "from": 50000,
+     "text": "The mayor and council approve an award over $100,000.",
+     "from": 100000,
      "above": true,
      "quotes": null,
      "approver": "Mayor and council",
-     "quote": "the bid award recommendation must be approved by the Mayor and Council.",
+     "quote": "recommendation must be approved by the Mayor and Council.",
      "cite": null,
-     "url": "https://www.brookhavenga.gov/sites/default/files/fileattachments/finance/page/2311/cob-_purchasing_policy_revised_march2020.pdf",
-     "read": "once"
+     "url": "https://www.brookhavenga.gov/DocumentCenter/View/850/2023-Purchasing-Policy-PDF",
+     "read": "checked"
     }
    ],
    "disagreements": [],
@@ -3650,8 +3796,15 @@
    "documents": [
     {
      "label": "City of Brookhaven Purchasing Policy",
+     "url": "https://www.brookhavenga.gov/DocumentCenter/View/850/2023-Purchasing-Policy-PDF",
+     "dated": "February 2023",
+     "saved_as": "research/documents/atlanta/city-of-brookhaven-purchasing-policy-revised-february-2023.pdf",
+     "read": "checked"
+    },
+    {
+     "label": "City of Brookhaven Purchasing Policy",
      "url": "https://www.brookhavenga.gov/sites/default/files/fileattachments/finance/page/2311/cob-_purchasing_policy_revised_march2020.pdf",
-     "dated": "March 2020",
+     "dated": "Revised March 2020",
      "saved_as": null,
      "read": "once"
     }
@@ -3660,7 +3813,9 @@
     "passages": 9,
     "file": "seed/rules/found/gov_ga_brookhaven.json"
    },
-   "notes": [],
+   "notes": [
+    "An older policy, of March 2020, set the bid limit at $50,000. The city's February 2023 policy raised it to $100,000."
+   ],
    "missing": [],
    "law": {
     "as": "GA municipality",
@@ -4178,6 +4333,45 @@
      "read": "checked"
     },
     {
+     "id": "route:hadcg-coop",
+     "topic": "contract",
+     "text": "The authority can use state or local co-op agreements for common supplies, equipment or services.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "HADC may enter into State and/or local cooperative or intergovernmental agreements to purchase or use common supplies, equipment, or services.",
+     "cite": "Procurement Policy, Cooperative Purchasing",
+     "url": "http://www.dekalbhousing.org/pdfs/hadc_procurement_policy_nonfederal.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:hadcg-sole",
+     "topic": "special",
+     "text": "The authority can buy without competition when a good faith look finds only one source.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The contracting officer, in writing.",
+     "quote": "The item is available only from a single source, based on a good faith review of available sources",
+     "cite": "Procurement Policy, Noncompetitive Proposals",
+     "url": "http://www.dekalbhousing.org/pdfs/hadc_procurement_policy_nonfederal.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:hadcg-emergency",
+     "topic": "special",
+     "text": "The authority can buy without competition when health, safety or property is seriously threatened.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The contracting officer, in writing.",
+     "quote": "An emergency exists that seriously threatens the public health, welfare, or safety, or endangers property",
+     "cite": "Procurement Policy, Noncompetitive Proposals",
+     "url": "http://www.dekalbhousing.org/pdfs/hadc_procurement_policy_nonfederal.pdf",
+     "read": "checked"
+    },
+    {
      "id": "policy:hdc-three",
      "topic": "amount",
      "text": "Over $2,000 and up to $100,000, the authority gets at least three quotes.",
@@ -4242,6 +4436,13 @@
      "url": "http://www.dekalbhousing.org/pdfs/hadc_procurement_policy.pdf",
      "dated": "November 17, 2010",
      "saved_as": "research/documents/atlanta/housing-authority-of-dekalb-county-hadc-procurement-policy-federally-funded.pdf",
+     "read": "checked"
+    },
+    {
+     "label": "Housing Authority of DeKalb County Procurement Policy, non-federal funds, Resolution 4774",
+     "url": "http://www.dekalbhousing.org/pdfs/hadc_procurement_policy_nonfederal.pdf",
+     "dated": "September 27, 2013",
+     "saved_as": "research/documents/atlanta/housing-authority-of-dekalb-county-procurement-policy-non-federal-funds.pdf",
      "read": "checked"
     }
    ],

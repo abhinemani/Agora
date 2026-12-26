@@ -62,6 +62,32 @@
      "cite": null,
      "url": "https://cameroncountytx.gov/wp-content/uploads/2022/10/12-Procurement-Subject-to-Federal-Funding-Revised.pdf",
      "read": "checked"
+    },
+    {
+     "id": "route:camer-sole",
+     "topic": "special",
+     "text": "Cameron County can buy from a sole source with signed letters from the department, the vendor and purchasing.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "From $15,000, commissioners court approves.",
+     "quote": "under $15,000 Sole Source letter Department Head, Vendor, Purchasing Agent.",
+     "cite": "Purchasing Manual § 12",
+     "url": "https://cameroncountytx.gov/wp-content/uploads/2022/10/12-Procurement-Subject-to-Federal-Funding-Revised.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:camer-emergency",
+     "topic": "special",
+     "text": "Cameron County can buy fast to stop a health or safety problem from growing.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "Over $15,000, commissioners court approves or ratifies it.",
+     "quote": "whenever time is crucial in preventing an escalating health and safety concern",
+     "cite": "Purchasing Manual § 12",
+     "url": "https://cameroncountytx.gov/wp-content/uploads/2022/10/12-Procurement-Subject-to-Federal-Funding-Revised.pdf",
+     "read": "checked"
     }
    ],
    "disagreements": [],

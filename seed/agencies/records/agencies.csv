@@ -93,7 +93,7 @@ Atlanta,GA,City of Bostwick,municipality,400,not_looked,0,GA municipality,,gov_g
 Atlanta,GA,City of Bowdon,municipality,2238,not_looked,0,GA municipality,Sourcewell,gov_ga_bowdon
 Atlanta,GA,City of Braswell,municipality,368,not_looked,0,GA municipality,Sourcewell,gov_ga_braswell
 Atlanta,GA,City of Bremen,municipality,7647,not_looked,0,GA municipality,Sourcewell,gov_ga_bremen
-Atlanta,GA,City of Brookhaven,municipality,59370,read,5,GA municipality,Sourcewell; HGACBuy,gov_ga_brookhaven
+Atlanta,GA,City of Brookhaven,municipality,59370,read,11,GA municipality,Sourcewell; HGACBuy,gov_ga_brookhaven
 Atlanta,GA,City of Buchanan,municipality,956,not_looked,0,GA municipality,Sourcewell,gov_ga_buchanan
 Atlanta,GA,City of Buford,municipality,18642,not_looked,0,GA municipality,Sourcewell,gov_ga_buford
 Atlanta,GA,City of Canton,municipality,38049,not_looked,0,GA municipality,Sourcewell,gov_ga_canton
@@ -216,7 +216,7 @@ Atlanta,GA,Dawson County,county,33748,not_looked,0,GA county,Sourcewell; BuyBoar
 Atlanta,GA,Dawson County School District,school_district,4069,not_looked,0,GA school_district,Sourcewell; BuyBoard National,gov_ga_dawson-county-school-district
 Atlanta,GA,DeKalb County,county,770307,read,6,GA county,Texas DIR contracts; Sourcewell; BuyBoard National; HGACBuy,gov_ga_dekalb-county
 Atlanta,GA,DeKalb County School District,school_district,91398,read,4,GA school_district,Sourcewell; Choice Partners; E&I Cooperative Services,gov_ga_dekalb-county-school-district
-Atlanta,GA,Douglas County,county,151887,read,3,GA county,Sourcewell; BuyBoard National; HGACBuy,gov_ga_douglas-county
+Atlanta,GA,Douglas County,county,151887,read,7,GA county,Sourcewell; BuyBoard National; HGACBuy,gov_ga_douglas-county
 Atlanta,GA,Douglas County School District,school_district,25770,not_looked,0,GA school_district,Sourcewell,gov_ga_douglas-county-school-district
 Atlanta,GA,Fayette County,county,125107,not_found,0,GA county,Sourcewell,gov_ga_fayette-county
 Atlanta,GA,Fayette County Public Schools,school_district,19869,not_looked,0,GA school_district,Sourcewell; E&I Cooperative Services,gov_ga_fayette-county-public-schools
@@ -234,7 +234,7 @@ Atlanta,GA,Heard County,county,12119,not_looked,0,GA county,Sourcewell; HGACBuy,
 Atlanta,GA,Heard County School District,school_district,2264,not_looked,0,GA school_district,Sourcewell,gov_ga_heard-county-school-district
 Atlanta,GA,Henry County,county,259315,not_looked,0,GA county,Texas DIR contracts; Sourcewell; BuyBoard National; HGACBuy,gov_ga_henry-county
 Atlanta,GA,Henry County Schools,school_district,43258,not_looked,0,GA school_district,Sourcewell; BuyBoard National; Choice Partners; E&I Cooperative Services; CPV Cooperative Purchasing Venture,gov_ga_henry-county-schools
-Atlanta,GA,Housing Authority of Dekalb County,special_district,,read,5,GA special_district,Sourcewell,gov_ga_housing-authority-of-dekalb-county
+Atlanta,GA,Housing Authority of Dekalb County,special_district,,read,8,GA special_district,Sourcewell,gov_ga_housing-authority-of-dekalb-county
 Atlanta,GA,Jasper County,county,17219,not_looked,0,GA county,Sourcewell,gov_ga_jasper-county
 Atlanta,GA,Jasper County Charter School System,school_district,2620,not_looked,0,GA school_district,Sourcewell,gov_ga_jasper-county-charter-school-system
 Atlanta,GA,Lumpkin County,county,36016,not_looked,0,GA county,Sourcewell,gov_ga_lumpkin-county
@@ -939,7 +939,7 @@ Boston,NH,Town of Windham,municipality,16208,not_looked,0,NH municipality,Source
 Boston,NH,Windham School District,school_district,3002,not_looked,0,NH school_district,Sourcewell; Nashua Region Electricity Supply Aggregation,gov_nh_windham-school-district
 Boston,NH,Winnacunnet Cooperative School District,school_district,1061,not_looked,0,NH school_district,,gov_nh_winnacunnet-cooperative-school-district
 Brownsville–Harlingen,TX,Brownsville ISD,school_district,37065,not_looked,0,TX school_district,Sourcewell; BuyBoard; HGACBuy; Choice Partners,gov_tx_brownsville-isd
-Brownsville–Harlingen,TX,Cameron County,county,431874,read,2,TX county,Sourcewell; BuyBoard; HGACBuy; Choice Partners; 1GPA; Tarrant County Cooperative Purchasing Program,gov_tx_cameron-county
+Brownsville–Harlingen,TX,Cameron County,county,431874,read,4,TX county,Sourcewell; BuyBoard; HGACBuy; Choice Partners; 1GPA; Tarrant County Cooperative Purchasing Program,gov_tx_cameron-county
 Brownsville–Harlingen,TX,City of Brownsville,municipality,191967,read,5,TX municipality,Sourcewell; BuyBoard; HGACBuy; TXShare,gov_tx_brownsville
 Brownsville–Harlingen,TX,City of Harlingen,municipality,72234,not_looked,0,TX municipality,Sourcewell; BuyBoard; HGACBuy; Choice Partners; TXShare; Tarrant County Cooperative Purchasing Program,gov_tx_harlingen
 Brownsville–Harlingen,TX,City of La Feria,municipality,7036,not_looked,0,TX municipality,Sourcewell; BuyBoard; HGACBuy; Choice Partners; Tarrant County Cooperative Purchasing Program,gov_tx_la-feria
@@ -2579,7 +2579,7 @@ College Station–Bryan,TX,City of Bremond,municipality,883,not_looked,0,TX muni
 College Station–Bryan,TX,City of Bryan,municipality,91541,not_looked,0,TX municipality,Sourcewell; BuyBoard; HGACBuy; Choice Partners; Tarrant County Cooperative Purchasing Program,gov_tx_bryan
 College Station–Bryan,TX,City of Caldwell,municipality,4820,not_looked,0,TX municipality,Sourcewell; BuyBoard; HGACBuy,gov_tx_caldwell
 College Station–Bryan,TX,City of Calvert,municipality,991,not_looked,0,TX municipality,HGACBuy,gov_tx_calvert
-College Station–Bryan,TX,City of College Station,municipality,128023,read,6,TX municipality,Sourcewell; BuyBoard; HGACBuy; Choice Partners,gov_tx_college-station
+College Station–Bryan,TX,City of College Station,municipality,128023,read,9,TX municipality,Sourcewell; BuyBoard; HGACBuy; Choice Partners,gov_tx_college-station
 College Station–Bryan,TX,City of Franklin,municipality,1792,not_looked,0,TX municipality,Sourcewell; BuyBoard,gov_tx_franklin
 College Station–Bryan,TX,City of Hearne,municipality,4641,not_looked,0,TX municipality,Sourcewell; BuyBoard; HGACBuy,gov_tx_hearne
 College Station–Bryan,TX,City of Kurten,municipality,406,not_looked,0,TX municipality,,gov_tx_kurten
@@ -3182,7 +3182,7 @@ Dallas–Fort Worth,TX,Forney ISD,school_district,17002,not_looked,0,TX school_d
 Dallas–Fort Worth,TX,Fort Worth Independent School District,school_district,71060,read,4,TX school_district,Choice Partners; Sourcewell; BuyBoard; HGACBuy; 1GPA; Tarrant County Cooperative Purchasing Program; Educational Purchasing Cooperative of North Texas; E&I Cooperative Services; Central Texas Purchasing Alliance,gov_tx_ft-worth-isd
 Dallas–Fort Worth,TX,Fort Worth Transportation Authority,special_district,,read,4,TX special_district,Sourcewell; BuyBoard; HGACBuy; Tarrant County Cooperative Purchasing Program; CPV Cooperative Purchasing Venture,gov_tx_ft-worth-transportation-authority
 Dallas–Fort Worth,TX,Frisco Independent School District,school_district,66698,read,6,TX school_district,Sourcewell; BuyBoard; HGACBuy; Choice Partners; 1GPA; Tarrant County Cooperative Purchasing Program; Collin County Governmental Purchasers Forum; Educational Purchasing Cooperative of North Texas; E&I Cooperative Services; Central Texas Purchasing Alliance; Region 6 EPIC6,gov_tx_frisco-isd
-Dallas–Fort Worth,TX,Garland ISD,school_district,51659,read,7,TX school_district,BuyBoard; 1GPA; Sourcewell; HGACBuy; Choice Partners; Educational Purchasing Cooperative of North Texas; Central Texas Purchasing Alliance,gov_tx_garland-isd
+Dallas–Fort Worth,TX,Garland ISD,school_district,51659,read,8,TX school_district,BuyBoard; 1GPA; Sourcewell; HGACBuy; Choice Partners; Educational Purchasing Cooperative of North Texas; Central Texas Purchasing Alliance,gov_tx_garland-isd
 Dallas–Fort Worth,TX,Garner Independent School District,school_district,365,not_looked,0,TX school_district,Sourcewell; BuyBoard; Choice Partners; TXShare; E&I Cooperative Services,gov_tx_garner-isd
 Dallas–Fort Worth,TX,Grand Prairie Independent School District,school_district,26638,not_looked,0,TX school_district,Sourcewell; BuyBoard; HGACBuy; Choice Partners; 1GPA; Tarrant County Cooperative Purchasing Program; Educational Purchasing Cooperative of North Texas; E&I Cooperative Services; Central Texas Purchasing Alliance,gov_tx_grand-prairie-isd
 Dallas–Fort Worth,TX,Grandview ISD,school_district,1428,not_looked,0,TX school_district,Sourcewell; BuyBoard; Choice Partners; 1GPA,gov_tx_grandview-isd
@@ -3369,7 +3369,7 @@ Denver,CO,Platte Canyon School District,school_district,740,not_looked,0,CO scho
 Denver,CO,School District No. C-2 in the county of Elbert and State of,school_district,342,not_looked,0,CO school_district,,gov_co_school-district-no-c-2-in-county-of-elbert-and-state-of
 Denver,CO,Sheridan School District 2,school_district,1058,not_looked,0,CO school_district,Sourcewell; BuyBoard National,gov_co_sheridan-school-district-2
 Denver,CO,South Metro Fire Rescue,special_district,,read,2,CO special_district,Sourcewell; HGACBuy,gov_co_south-metro-fire-rescue
-Denver,CO,South Suburban Park and Recreation District,special_district,,read,5,CO special_district,Sourcewell,gov_co_south-suburban-park-and-recreation-district
+Denver,CO,South Suburban Park and Recreation District,special_district,,read,10,CO special_district,Sourcewell,gov_co_south-suburban-park-and-recreation-district
 Denver,CO,Strasburg School District 31J,school_district,1187,not_looked,0,CO school_district,Sourcewell,gov_co_strasburg-school-district-31j
 Denver,CO,Town of Alma,municipality,316,not_looked,0,CO municipality,Sourcewell,gov_co_alma
 Denver,CO,Town of Bennett,municipality,3916,not_looked,0,CO municipality,Sourcewell,gov_co_bennett
@@ -4286,7 +4286,7 @@ Houston,TX,Devers ISD,school_district,185,not_looked,0,TX school_district,BuyBoa
 Houston,TX,Dickinson Independent School District,school_district,12592,not_looked,0,TX school_district,Sourcewell; BuyBoard; HGACBuy; Choice Partners; 1GPA; E&I Cooperative Services; Central Texas Purchasing Alliance; Region 6 EPIC6,gov_tx_dickinson-isd
 Houston,TX,East Chambers ISD,school_district,1563,not_looked,0,TX school_district,Sourcewell; BuyBoard; HGACBuy; Choice Partners; Region 6 EPIC6,gov_tx_east-chambers-isd-903
 Houston,TX,Excel Academy,school_district,234,not_looked,0,TX school_district,,gov_tx_excel-academy
-Houston,TX,Fort Bend County,county,958434,read,2,TX county,Sourcewell; BuyBoard; HGACBuy; Choice Partners; Tarrant County Cooperative Purchasing Program,gov_tx_ft-bend-county
+Houston,TX,Fort Bend County,county,958434,read,3,TX county,Sourcewell; BuyBoard; HGACBuy; Choice Partners; Tarrant County Cooperative Purchasing Program,gov_tx_ft-bend-county
 Houston,TX,Fort Bend Independent School District,school_district,80206,not_found,0,TX school_district,Sourcewell; BuyBoard; HGACBuy; Choice Partners; E&I Cooperative Services; Central Texas Purchasing Alliance; Region 6 EPIC6,gov_tx_ft-bend-isd
 Houston,TX,Friendswood Independent School District,school_district,6210,not_looked,0,TX school_district,Sourcewell; BuyBoard; HGACBuy; Choice Partners; 1GPA; E&I Cooperative Services; Region 6 EPIC6,gov_tx_friendswood-isd
 Houston,TX,Galena Park ISD,school_district,21105,not_found,0,TX school_district,Sourcewell; BuyBoard; HGACBuy; Choice Partners; 1GPA; Central Texas Purchasing Alliance; Region 6 EPIC6,gov_tx_galena-park-isd
@@ -4329,7 +4329,7 @@ Houston,TX,"Quintana, City of, TX",municipality,25,not_looked,0,TX municipality,
 Houston,TX,Royal Independent School District,school_district,2729,not_looked,0,TX school_district,Sourcewell; BuyBoard; HGACBuy; Choice Partners,gov_tx_royal-isd
 Houston,TX,San Jacinto Community College District,higher_education,24397,read,6,TX higher_education,Sourcewell; BuyBoard; HGACBuy; Choice Partners; Tarrant County Cooperative Purchasing Program; E&I Cooperative Services,gov_tx_san-jacinto-college-district
 Houston,TX,San Jacinto County,county,29326,not_looked,0,TX county,Sourcewell; BuyBoard; HGACBuy; Choice Partners,gov_tx_san-jacinto-county
-Houston,TX,San Jacinto River Authority,special_district,,read,4,TX special_district,Sourcewell; BuyBoard; HGACBuy; Choice Partners,gov_tx_san-jacinto-river-authority
+Houston,TX,San Jacinto River Authority,special_district,,read,7,TX special_district,Sourcewell; BuyBoard; HGACBuy; Choice Partners,gov_tx_san-jacinto-river-authority
 Houston,TX,Santa Fe Independent School District,school_district,4397,not_looked,0,TX school_district,Sourcewell; BuyBoard; HGACBuy; Choice Partners; 1GPA; E&I Cooperative Services; Central Texas Purchasing Alliance; Region 6 EPIC6,gov_tx_santa-fe-isd
 Houston,TX,Sealy Independent School District,school_district,3002,not_looked,0,TX school_district,Sourcewell; BuyBoard; HGACBuy; Choice Partners; E&I Cooperative Services; Central Texas Purchasing Alliance; Region 6 EPIC6,gov_tx_sealy-isd
 Houston,TX,Sheldon Independent School District,school_district,11028,not_looked,0,TX school_district,Sourcewell; BuyBoard; HGACBuy; Choice Partners; E&I Cooperative Services; Region 6 EPIC6,gov_tx_sheldon-isd
@@ -5183,7 +5183,7 @@ Los Angeles,CA,City of Orange,municipality,137941,not_looked,0,CA municipality,S
 Los Angeles,CA,City of Palmdale,municipality,162536,not_looked,0,CA municipality,Sourcewell; BuyBoard National; HGACBuy; Choice Partners,gov_ca_palmdale
 Los Angeles,CA,City of Palos Verdes Estates,municipality,12668,not_looked,0,CA municipality,Sourcewell,gov_ca_palos-verdes-estates
 Los Angeles,CA,City of Paramount,municipality,51169,not_looked,0,CA municipality,Sourcewell,gov_ca_paramount
-Los Angeles,CA,City of Pasadena,municipality,137195,read,4,CA municipality,Sourcewell; HGACBuy; CPV Cooperative Purchasing Venture,gov_ca_pasadena
+Los Angeles,CA,City of Pasadena,municipality,137195,read,7,CA municipality,Sourcewell; HGACBuy; CPV Cooperative Purchasing Venture,gov_ca_pasadena
 Los Angeles,CA,City of Pico Rivera,municipality,59363,not_looked,0,CA municipality,Sourcewell; BuyBoard National; HGACBuy,gov_ca_pico-rivera
 Los Angeles,CA,City of Placentia,municipality,53395,not_looked,0,CA municipality,NASPO ValuePoint; Sourcewell; BuyBoard National; HGACBuy,gov_ca_placentia
 Los Angeles,CA,City of Pomona,municipality,147966,not_looked,0,CA municipality,Sourcewell; BuyBoard National; HGACBuy; E&I Cooperative Services,gov_ca_pomona
@@ -5777,7 +5777,7 @@ Miami,FL,Palm Beach County Housing Authority,special_district,,read,4,FL special
 Miami,FL,Palm Beach Metropolitan Planning Organization dba Palm Beach Transporation Planning Agency,special_district,,read,5,FL special_district,Sourcewell,gov_fl_palm-beach-metropolitan-planning-organization-dba-palm-beach
 Miami,FL,Palm Beach State College,higher_education,24369,not_found,0,FL higher_education,Sourcewell; BuyBoard National; HGACBuy; Choice Partners; E&I Cooperative Services,gov_fl_palm-beach-state-college
 Miami,FL,Port Everglades Authority,special_district,,not_found,0,FL special_district,Sourcewell,gov_fl_port-everglades-authority
-Miami,FL,School District of Palm Beach County,school_district,189777,read,4,FL school_district,Sourcewell; BuyBoard National; HGACBuy; Choice Partners; E&I Cooperative Services,gov_fl_palm-beach-county-school-district
+Miami,FL,School District of Palm Beach County,school_district,189777,read,5,FL school_district,Sourcewell; BuyBoard National; HGACBuy; Choice Partners; E&I Cooperative Services,gov_fl_palm-beach-county-school-district
 Miami,FL,Solid Waste Authority of Palm Beach County,special_district,,not_found,0,FL special_district,HGACBuy; Southeast Florida Governmental Purchasing Cooperative Group,gov_fl_solid-waste-authority-of-palm-beach-county
 Miami,FL,South Broward Hospital District,special_district,,read,5,FL special_district,,gov_fl_south-broward-hospital-district
 Miami,FL,South Florida Water Management District,special_district,,read,4,FL special_district,Miami-Dade County User Access Program; Sourcewell; Southeast Florida Governmental Purchasing Cooperative Group,gov_fl_south-florida-water-management-district
@@ -8608,7 +8608,7 @@ Phoenix,AZ,Cave Creek Unified School District 93,school_district,4214,not_looked
 Phoenix,AZ,Central Arizona Valley Institute of Technology,school_district,52,not_looked,0,AZ school_district,Sourcewell; Mohave Educational Services Cooperative; SAVE (Strategic Alliance for Volume Expenditures),gov_az_central-arizona-valley-institute-of-technology
 Phoenix,AZ,Central Arizona Water Conservation District,special_district,,read,4,AZ special_district,Sourcewell; HGACBuy; 1GPA; SAVE (Strategic Alliance for Volume Expenditures),gov_az_central-arizona-water-conservation-district
 Phoenix,AZ,Chandler Unified School District 80,school_district,42832,read,5,AZ school_district,1GPA; Sourcewell; Mohave Educational Services Cooperative; SAVE (Strategic Alliance for Volume Expenditures),gov_az_chandler-usd-80
-Phoenix,AZ,City of Apache Junction,municipality,44309,read,7,AZ municipality,Sourcewell; HGACBuy; 1GPA; CPV Cooperative Purchasing Venture; Mohave Educational Services Cooperative; SAVE (Strategic Alliance for Volume Expenditures),gov_az_apache-junction
+Phoenix,AZ,City of Apache Junction,municipality,44309,read,14,AZ municipality,Sourcewell; HGACBuy; 1GPA; CPV Cooperative Purchasing Venture; Mohave Educational Services Cooperative; SAVE (Strategic Alliance for Volume Expenditures),gov_az_apache-junction
 Phoenix,AZ,City of Avondale,municipality,96609,read,6,AZ municipality,Mohave Educational Services Cooperative; Sourcewell; BuyBoard National; HGACBuy; 1GPA; TXShare; CPV Cooperative Purchasing Venture; SAVE (Strategic Alliance for Volume Expenditures),gov_az_avondale
 Phoenix,AZ,City of Buckeye,municipality,114334,read,5,AZ municipality,ASPIN (food buying program of Mohave Educational Services Cooperative); Sourcewell; BuyBoard National; HGACBuy; 1GPA; Mohave Educational Services Cooperative; SAVE (Strategic Alliance for Volume Expenditures),gov_az_buckeye
 Phoenix,AZ,City of Casa Grande,municipality,68927,read,2,AZ municipality,Texas DIR contracts; Sourcewell; BuyBoard National; HGACBuy; 1GPA; E&I Cooperative Services; Mohave Educational Services Cooperative; SAVE (Strategic Alliance for Volume Expenditures),gov_az_casa-grande
@@ -8656,7 +8656,7 @@ Phoenix,AZ,Maricopa County,county,4673096,read,50,AZ county,Texas DIR contracts;
 Phoenix,AZ,Maricopa County Community College District,higher_education,101472,read,5,AZ higher_education,1GPA; E&I Cooperative Services; Sourcewell; SAVE (Strategic Alliance for Volume Expenditures),gov_az_maricopa-county-community-college-district
 Phoenix,AZ,Maricopa County Regional School District 509,school_district,83,not_looked,0,AZ school_district,Sourcewell; 1GPA; Mohave Educational Services Cooperative,gov_az_maricopa-county-regional-school-district-509
 Phoenix,AZ,Maricopa County Regional Special Services District,school_district,,not_looked,0,AZ school_district,,gov_az_maricopa-county-regional-special-services-district
-Phoenix,AZ,Maricopa County Special Health Care District dba Valleywise Health,special_district,,read,7,AZ special_district,Sourcewell; Choice Partners,gov_az_maricopa-county-special-health-care-district-dba-valleywise-
+Phoenix,AZ,Maricopa County Special Health Care District dba Valleywise Health,special_district,,read,15,AZ special_district,Sourcewell; Choice Partners,gov_az_maricopa-county-special-health-care-district-dba-valleywise-
 Phoenix,AZ,Maricopa Unified School District No. 20,school_district,9225,not_looked,0,AZ school_district,ASPIN (food buying program of Mohave Educational Services Cooperative); Sourcewell; Choice Partners; 1GPA; E&I Cooperative Services; Mohave Educational Services Cooperative; SAVE (Strategic Alliance for Volume Expenditures),gov_az_maricopa-usd-20
 Phoenix,AZ,Maricopa Water District,special_district,,not_found,0,AZ special_district,Sourcewell; Mohave Educational Services Cooperative,gov_az_maricopa-water-district
 Phoenix,AZ,Mary C. O’Brien Accommodation School District,school_district,197,not_looked,0,AZ school_district,ASPIN (food buying program of Mohave Educational Services Cooperative); Mohave Educational Services Cooperative,gov_az_mary-c-o-brien-accommodation-school-district
@@ -8673,7 +8673,7 @@ Phoenix,AZ,Paradise Valley Unified School District,school_district,27034,checkin
 Phoenix,AZ,Pendergast Elementary School District 92,school_district,8251,not_looked,0,AZ school_district,Sourcewell; 1GPA; Mohave Educational Services Cooperative; SAVE (Strategic Alliance for Volume Expenditures),gov_az_pendergast-elementary-school-district-92
 Phoenix,AZ,Peoria Unified School District 11,school_district,35466,not_found,0,AZ school_district,ASPIN (food buying program of Mohave Educational Services Cooperative); Sourcewell; Choice Partners; 1GPA; Mohave Educational Services Cooperative; SAVE (Strategic Alliance for Volume Expenditures),gov_az_peoria-usd-11
 Phoenix,AZ,Phoenix Elementary School District 1,school_district,5034,not_looked,0,AZ school_district,ASPIN (food buying program of Mohave Educational Services Cooperative); Sourcewell; 1GPA; Mohave Educational Services Cooperative; SAVE (Strategic Alliance for Volume Expenditures),gov_az_phoenix-elem-sd-1
-Phoenix,AZ,Phoenix Mesa Gateway Airport Authority,special_district,,read,6,AZ special_district,Sourcewell; BuyBoard National; HGACBuy; 1GPA; CPV Cooperative Purchasing Venture; Mohave Educational Services Cooperative; SAVE (Strategic Alliance for Volume Expenditures),gov_az_phoenix-mesa-gateway-airport
+Phoenix,AZ,Phoenix Mesa Gateway Airport Authority,special_district,,read,15,AZ special_district,Sourcewell; BuyBoard National; HGACBuy; 1GPA; CPV Cooperative Purchasing Venture; Mohave Educational Services Cooperative; SAVE (Strategic Alliance for Volume Expenditures),gov_az_phoenix-mesa-gateway-airport
 Phoenix,AZ,Phoenix Union High School District,school_district,26753,not_found,0,AZ school_district,ASPIN (food buying program of Mohave Educational Services Cooperative); Sourcewell; BuyBoard National; Choice Partners; 1GPA; Mohave Educational Services Cooperative; SAVE (Strategic Alliance for Volume Expenditures),gov_az_phoenix-uhsd-210
 Phoenix,AZ,Picacho Elementary School District 33,school_district,140,not_looked,0,AZ school_district,ASPIN (food buying program of Mohave Educational Services Cooperative); Sourcewell; 1GPA; Mohave Educational Services Cooperative; SAVE (Strategic Alliance for Volume Expenditures),gov_az_picacho-elementary-school-district-33
 Phoenix,AZ,Pinal County,county,513862,read,7,AZ county,Sourcewell; BuyBoard National; HGACBuy; Choice Partners; 1GPA; Mohave Educational Services Cooperative; SAVE (Strategic Alliance for Volume Expenditures); TXShare; CPV Cooperative Purchasing Venture,gov_az_pinal-county
@@ -8705,7 +8705,7 @@ Phoenix,AZ,Town of Guadalupe,municipality,5197,not_looked,0,AZ municipality,Sour
 Phoenix,AZ,Town of Kearny,municipality,1898,not_looked,0,AZ municipality,Sourcewell; Mohave Educational Services Cooperative,gov_az_kearny
 Phoenix,AZ,Town of Mammoth,municipality,1181,not_looked,0,AZ municipality,,gov_az_mammoth
 Phoenix,AZ,Town of Paradise Valley,municipality,12523,not_looked,0,AZ municipality,Sourcewell; BuyBoard National; HGACBuy; 1GPA; Mohave Educational Services Cooperative; SAVE (Strategic Alliance for Volume Expenditures),gov_az_paradise-valley
-Phoenix,AZ,Town of Queen Creek,municipality,83781,read,7,AZ municipality,Sourcewell; BuyBoard National; HGACBuy; 1GPA; E&I Cooperative Services; Mohave Educational Services Cooperative; SAVE (Strategic Alliance for Volume Expenditures),gov_az_queen-creek
+Phoenix,AZ,Town of Queen Creek,municipality,83781,read,21,AZ municipality,Sourcewell; BuyBoard National; HGACBuy; 1GPA; E&I Cooperative Services; Mohave Educational Services Cooperative; SAVE (Strategic Alliance for Volume Expenditures),gov_az_queen-creek
 Phoenix,AZ,Town of San Tan Valley,municipality,99894,not_looked,0,AZ municipality,Sourcewell; Mohave Educational Services Cooperative,gov_az_san-tan-valley
 Phoenix,AZ,Town of Superior,municipality,2682,not_looked,0,AZ municipality,Sourcewell; 1GPA; Mohave Educational Services Cooperative; SAVE (Strategic Alliance for Volume Expenditures),gov_az_superior
 Phoenix,AZ,Town of Wickenburg,municipality,8301,not_looked,0,AZ municipality,Sourcewell; HGACBuy; 1GPA; Mohave Educational Services Cooperative; SAVE (Strategic Alliance for Volume Expenditures),gov_az_wickenburg

@@ -137,7 +137,7 @@ export function RegionShares({ region: r }: { region: Region }) {
         <h2 className={h2}>What is read, and what is missing</h2>
         <p className="mt-1 max-w-[62ch] text-body-sm text-base-darker">Each layer, agency by agency: ✓ is on file, – isn&apos;t. Regional means a local co-op names it. Open one to see which documents to find.</p>
         {([
-          ["Own rules not read yet, largest first", r.agencies.filter((a) => a.local !== "read"), null],
+          ["The largest whose own rules aren't read yet", r.agencies.filter((a) => a.local !== "read"), null],
           ["Own rules read", r.agencies.filter((a) => a.local === "read"), null],
           ["Regional bodies", r.bodies, "Councils of governments, transit, water, colleges and other districts. Each one buys under rules of its own."],
         ] as const).map(([name, list, note]) => (

@@ -1074,4 +1074,27 @@ export const RULE_LIMIT_CASES: Case[] = [
       is<S>("no state agency rule for a city", (v) => /^(none|closed),(none|closed)$/.test(v.cities!)),
     ],
   },
+  {
+    id: "limits.guard.city-policies",
+    task: "rules_read",
+    title: "Sacramento's services and building work, Burleson's exceptions and Cincinnati's shared contracts answer as written",
+    canned: {},
+    run: async () => {
+      const at = (name: string, st: string, item: string, total: number, id: string) => fitOf(gov(name, st), item, total, id)?.fit ?? "none";
+      return {
+        services: [15_000, 15_001].map((n) => at("City of Sacramento", "CA", "janitorial services", n, "sac-svc-small")).join(),
+        quotes: [15_001, 100_000, 100_001].map((n) => at("City of Sacramento", "CA", "janitorial services", n, "sac-svc-quotes")).join(),
+        goods: at("City of Sacramento", "CA", "office chairs", 10_000, "sac-svc-small"),
+        architect: at("City of Burleson", "TX", "architect", 90_000, "bur-professional"),
+        shared: at("City of Cincinnati", "OH", "office chairs", 4_000, "cin-mac-small"),
+      };
+    },
+    expect: [
+      is<S>("a Sacramento service at the buyer's choice up to $15,000", (v) => /^(if|open),closed$/.test(v.services!)),
+      is<S>("three quotes over $15,000 and up to $100,000", (v) => /^(if|open),(if|open),closed$/.test(v.quotes!)),
+      is<S>("no service rule for chairs", (v) => v.goods === "none"),
+      is<S>("a Burleson architect without bids", (v) => /^(if|open)$/.test(v.architect!)),
+      is<S>("a shared Cincinnati contract never shown as simply open", (v) => v.shared === "if"),
+    ],
+  },
 ];

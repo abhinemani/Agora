@@ -1340,6 +1340,27 @@
   },
   "kys-services": {
    "quotes": 3
+  },
+  "sac-svc-quotes": {
+   "quotes": 3
+  },
+  "sac-pub-quotes": {
+   "quotes": 3
+  },
+  "sac-pro-quotes": {
+   "quotes": 3
+  },
+  "cin-mac-mid": {
+   "quotes": 3
+  },
+  "sac-svc-small": {
+   "quotes": 0
+  },
+  "sac-pub-small": {
+   "quotes": 0
+  },
+  "sac-pro-small": {
+   "quotes": 0
   }
  },
  "only": {

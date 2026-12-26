@@ -14208,6 +14208,400 @@
    "asks": null
   },
   {
+   "id": "sac-svc-small",
+   "state": "CA",
+   "gov": "City of Sacramento",
+   "entity": null,
+   "use": "rule",
+   "path": "small",
+   "name": "Services up to $15,000",
+   "covers": "Sacramento staff can choose who does a service of $15,000 or less, with no set number of quotes.",
+   "things": [
+    "janitorial services",
+    "tree trimming",
+    "pest control",
+    "window washing",
+    "carpet cleaning",
+    "landscape maintenance",
+    "vehicle repair",
+    "pressure washing"
+   ],
+   "min": null,
+   "max": 15000,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Any price quote is in writing.",
+     "quote": "Price quotations must be written.",
+     "cite": "Non-Professional Services § 2.1(C)"
+    }
+   ],
+   "limits": [
+    {
+     "text": "Don’t split a purchase.",
+     "quote": "prohibits splitting or separating into smaller units any requirement for non-professional services",
+     "cite": "Non-Professional Services § 1(A)"
+    }
+   ],
+   "approver": {
+    "text": "The department’s contracts manager approves how it was bought.",
+    "quote": "provided that the Contracts Manager shall approve the procurement process",
+    "cite": "Non-Professional Services § 2.1(A)"
+   },
+   "papers": [],
+   "quote": "Micropurchasing (Procurement of non-professional services at a cost of $15,000 or less) does not require competitive bidding",
+   "cite": "Non-Professional Services § 2.1(A)",
+   "source": {
+    "label": "City of Sacramento, Non-Professional Services policy",
+    "url": "https://www.cityofsacramento.gov/content/dam/portal/city-government/policies-procedures/NonProfessionalServices.pdf",
+    "dated": "September 1, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "sac-svc-quotes",
+   "state": "CA",
+   "gov": "City of Sacramento",
+   "entity": null,
+   "use": "rule",
+   "path": "small",
+   "name": "Services over $15,000, up to $100,000",
+   "covers": "Sacramento asks at least three contractors for a service in this range.",
+   "things": [
+    "janitorial services",
+    "tree trimming",
+    "pest control",
+    "window washing",
+    "carpet cleaning",
+    "landscape maintenance",
+    "vehicle repair",
+    "pressure washing"
+   ],
+   "min": 15000.01,
+   "max": 100000,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Ask at least one local business, unless none can do it.",
+     "quote": "at least one of the bids solicited must be from a local business unless the Project Manager documents",
+     "cite": "Non-Professional Services § 2.2(B)"
+    }
+   ],
+   "limits": [
+    {
+     "text": "Don’t split a purchase.",
+     "quote": "prohibits splitting or separating into smaller units any requirement for non-professional services",
+     "cite": "Non-Professional Services § 1(A)"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "The Project Manager shall be responsible for soliciting at least three prospective contractors, unless the Contracts Manager documents that the non-professional services are not reasonably available from at least three contractors.",
+   "cite": "Non-Professional Services § 2.2(A)",
+   "source": {
+    "label": "City of Sacramento, Non-Professional Services policy",
+    "url": "https://www.cityofsacramento.gov/content/dam/portal/city-government/policies-procedures/NonProfessionalServices.pdf",
+    "dated": "September 1, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "sac-svc-sole",
+   "state": "CA",
+   "gov": "City of Sacramento",
+   "entity": null,
+   "use": "rule",
+   "path": "sole_source",
+   "name": "Only one source, services",
+   "covers": "Sacramento can skip bids for a service when, after a good-faith search, only one source can do it.",
+   "things": [
+    "janitorial services",
+    "tree trimming",
+    "pest control",
+    "window washing",
+    "carpet cleaning",
+    "landscape maintenance",
+    "vehicle repair",
+    "pressure washing"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Explain why no other source will do.",
+     "quote": "an explanation as to why no other source of supply will be suitable or acceptable to meet the need",
+     "cite": "Non-Professional Services § 3.1(B)(3)(ii)(2)"
+    }
+   ],
+   "limits": [
+    {
+     "text": "At $250,000 or more, the council votes, and two-thirds must agree.",
+     "quote": "The City Council determines on a 2/3 vote that it is in the best interest of the City to use an alternative method",
+     "cite": "Non-Professional Services § 3.2(D)(3)"
+    },
+    {
+     "text": "It may not work with state or federal money.",
+     "quote": "may not be valid if certain state or federal funds are used",
+     "cite": "Non-Professional Services § 3.1(A)"
+    }
+   ],
+   "approver": {
+    "text": "The department head and the procurement manager approve it.",
+    "quote": "must be approved by the department head and Procurement Manager",
+    "cite": "Non-Professional Services § 3.1(B)(3)"
+   },
+   "papers": [],
+   "quote": "When the services are only available from a sole or single source based on that source’s unique capabilities.",
+   "cite": "Non-Professional Services § 3.1(B)(3)(ii)",
+   "source": {
+    "label": "City of Sacramento, Non-Professional Services policy",
+    "url": "https://www.cityofsacramento.gov/content/dam/portal/city-government/policies-procedures/NonProfessionalServices.pdf",
+    "dated": "September 1, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "sac-svc-coop",
+   "state": "CA",
+   "gov": "City of Sacramento",
+   "entity": null,
+   "use": "rule",
+   "path": "coop",
+   "name": "Co-op and other agencies’ contracts, services",
+   "covers": "Sacramento can buy services through a co-op or another agency’s contract that was competitively bid.",
+   "things": [
+    "janitorial services",
+    "tree trimming",
+    "pest control",
+    "window washing",
+    "carpet cleaning",
+    "landscape maintenance",
+    "vehicle repair",
+    "pressure washing"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "The council still approves $250,000 or more.",
+     "quote": "do not affect the requirement for City Council to approve of all contracts for $250,000 or more",
+     "cite": "Non-Professional Services § 3.2(B)"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "The Contracts Manager may obtain services through competitively procured cooperative purchasing agreements or by piggybacking off of other public agencies’ competitive contracts without separate competitive bidding by the City.",
+   "cite": "Non-Professional Services § 3.1(B)(5)",
+   "source": {
+    "label": "City of Sacramento, Non-Professional Services policy",
+    "url": "https://www.cityofsacramento.gov/content/dam/portal/city-government/policies-procedures/NonProfessionalServices.pdf",
+    "dated": "September 1, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "sac-svc-emergency",
+   "state": "CA",
+   "gov": "City of Sacramento",
+   "entity": null,
+   "use": "rule",
+   "path": "emergency",
+   "name": "Emergencies, services",
+   "covers": "Sacramento can skip bids for a service when an emergency makes bidding impractical.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "The department head approves that it is an emergency.",
+    "quote": "the determination of an emergency is approved by the department head",
+    "cite": "Non-Professional Services § 3.1(B)(4)"
+   },
+   "papers": [],
+   "quote": "When emergency conditions render competitive bidding impractical, and the determination of an emergency is approved by the department head.",
+   "cite": "Non-Professional Services § 3.1(B)(4)",
+   "source": {
+    "label": "City of Sacramento, Non-Professional Services policy",
+    "url": "https://www.cityofsacramento.gov/content/dam/portal/city-government/policies-procedures/NonProfessionalServices.pdf",
+    "dated": "September 1, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "sac-pub-small",
+   "state": "CA",
+   "gov": "City of Sacramento",
+   "entity": null,
+   "use": "rule",
+   "path": "small",
+   "name": "Building work up to $15,000",
+   "covers": "Sacramento staff can choose the contractor for public project work of $15,000 or less.",
+   "things": [
+    "building construction",
+    "remodel",
+    "roof replacement",
+    "roof repair",
+    "street paving",
+    "sewer construction"
+   ],
+   "min": null,
+   "max": 15000,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Any price quote is in writing.",
+     "quote": "Price quotations must be written.",
+     "cite": "Public Projects § 2.1(C)"
+    }
+   ],
+   "limits": [],
+   "approver": {
+    "text": "The department’s contracts manager approves how it was bought.",
+    "quote": "provided that the Contracts Manager shall approve the procurement process",
+    "cite": "Public Projects § 2.1(A)"
+   },
+   "papers": [],
+   "quote": "Micropurchasing (the procurement of public project work at a cost of $15,000 or less) does not require competitive bidding",
+   "cite": "Public Projects § 2.1(A)",
+   "source": {
+    "label": "City of Sacramento, Public Projects policy",
+    "url": "https://www.cityofsacramento.gov/content/dam/portal/city-government/policies-procedures/PublicProjectsPolicy.pdf",
+    "dated": "September 1, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "sac-pub-quotes",
+   "state": "CA",
+   "gov": "City of Sacramento",
+   "entity": null,
+   "use": "rule",
+   "path": "small",
+   "name": "Building work over $15,000, up to $100,000",
+   "covers": "Sacramento asks at least three contractors to bid on public project work in this range.",
+   "things": [
+    "building construction",
+    "remodel",
+    "roof replacement",
+    "roof repair",
+    "street paving",
+    "sewer construction"
+   ],
+   "min": 15000.01,
+   "max": 100000,
+   "only": null,
+   "conditions": [
+    {
+     "text": "The lowest responsible bidder gets the work.",
+     "quote": "Contract award shall be made to the lowest responsive and responsible bidder",
+     "cite": "Public Projects § 2.2(D)"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "The Project Manager shall be responsible for soliciting bids from at least three (3) prospective contractors",
+   "cite": "Public Projects § 2.2(A)",
+   "source": {
+    "label": "City of Sacramento, Public Projects policy",
+    "url": "https://www.cityofsacramento.gov/content/dam/portal/city-government/policies-procedures/PublicProjectsPolicy.pdf",
+    "dated": "September 1, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "sac-pro-small",
+   "state": "CA",
+   "gov": "City of Sacramento",
+   "entity": null,
+   "use": "rule",
+   "path": "small",
+   "name": "Professional services up to $15,000",
+   "covers": "Sacramento staff can choose a professional firm for $15,000 or less, without a request for proposals.",
+   "things": [
+    "architect",
+    "engineering services",
+    "auditors",
+    "consultants",
+    "land surveying",
+    "it consultants",
+    "attorneys"
+   ],
+   "min": null,
+   "max": 15000,
+   "only": null,
+   "conditions": [
+    {
+     "text": "The price quote is in writing.",
+     "quote": "Price quotations shall be written.",
+     "cite": "Professional Services § 2.1(D)"
+    }
+   ],
+   "limits": [],
+   "approver": {
+    "text": "The department’s contracts manager approves how it was bought.",
+    "quote": "provided that the Contracts Manager shall approve the procurement process",
+    "cite": "Professional Services § 2.1(A)"
+   },
+   "papers": [],
+   "quote": "the procurement of professional services at a cost of $15,000 or less) does not require the use of an RFQ or RFP",
+   "cite": "Professional Services § 2.1(A)",
+   "source": {
+    "label": "City of Sacramento, Professional Services policy",
+    "url": "https://www.cityofsacramento.gov/content/dam/portal/city-government/policies-procedures/ProfessionalServicesPolicy.pdf",
+    "dated": "September 1, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "sac-pro-quotes",
+   "state": "CA",
+   "gov": "City of Sacramento",
+   "entity": null,
+   "use": "rule",
+   "path": "small",
+   "name": "Professional services over $15,000, up to $100,000",
+   "covers": "Sacramento asks at least three professional firms in this range. A formal request isn’t required.",
+   "things": [
+    "architect",
+    "engineering services",
+    "auditors",
+    "consultants",
+    "land surveying",
+    "it consultants",
+    "attorneys"
+   ],
+   "min": 15000.01,
+   "max": 100000,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "if a formal solicitation is not used, the Project Manager shall be responsible for soliciting at least three (3) prospective professional service providers",
+   "cite": "Professional Services § 2.2(A)",
+   "source": {
+    "label": "City of Sacramento, Professional Services policy",
+    "url": "https://www.cityofsacramento.gov/content/dam/portal/city-government/policies-procedures/ProfessionalServicesPolicy.pdf",
+    "dated": "September 1, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
    "id": "den-g-pcard",
    "state": "CO",
    "gov": "City and County of Denver",
@@ -63524,6 +63918,110 @@
    "asks": null
   },
   {
+   "id": "cin-mac-small",
+   "state": "OH",
+   "gov": "City of Cincinnati",
+   "entity": null,
+   "use": "rule",
+   "path": "special",
+   "name": "Orders up to $5,000 on a shared city contract",
+   "covers": "Where Cincinnati has a contract with several suppliers, an order up to $5,000 goes to the next one in turn.",
+   "things": [],
+   "min": null,
+   "max": 5000,
+   "only": "Only where the city has a contract with several suppliers",
+   "conditions": [
+    {
+     "text": "The city has a contract for this with several suppliers.",
+     "quote": "A multiple-award contract (MAC) is a type of indefinite-quantity or indefinite-scope contract which is awarded to several contractors from a single solicitation.",
+     "cite": "Multiple-Award Contracting Policy § A"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "At this level orders may be assigned to awardees under a MAC via an equitable rotation basis.",
+   "cite": "Multiple-Award Contracting Policy § E(a)(i)",
+   "source": {
+    "label": "City of Cincinnati Multiple-Award Contracting Policy",
+    "url": "https://www.cincinnati-oh.gov/purchasing/purchasing-resources/multiple-award-contracting/multiple-award-contracting-policy/",
+    "dated": "January 28, 2016"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "cin-mac-mid",
+   "state": "OH",
+   "gov": "City of Cincinnati",
+   "entity": null,
+   "use": "rule",
+   "path": "special",
+   "name": "Orders over $5,000 on a shared city contract",
+   "covers": "Where Cincinnati has a contract with several suppliers, an order up to $50,000 needs prices from three of them.",
+   "things": [],
+   "min": 5000.01,
+   "max": 50000,
+   "only": "Only where the city has a contract with several suppliers",
+   "conditions": [
+    {
+     "text": "The city has a contract for this with several suppliers.",
+     "quote": "A multiple-award contract (MAC) is a type of indefinite-quantity or indefinite-scope contract which is awarded to several contractors from a single solicitation.",
+     "cite": "Multiple-Award Contracting Policy § A"
+    },
+    {
+     "text": "With three suppliers or fewer, ask them all.",
+     "quote": "If there are three firms or less, quotes or proposals will be solicited from all awardees",
+     "cite": "Multiple-Award Contracting Policy § E(a)(ii)"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "If more than three firms have received awards under the MAC, quotes or proposals will be solicited from three awardees under the MAC based on rotation.",
+   "cite": "Multiple-Award Contracting Policy § E(a)(ii)",
+   "source": {
+    "label": "City of Cincinnati Multiple-Award Contracting Policy",
+    "url": "https://www.cincinnati-oh.gov/purchasing/purchasing-resources/multiple-award-contracting/multiple-award-contracting-policy/",
+    "dated": "January 28, 2016"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "cin-mac-large",
+   "state": "OH",
+   "gov": "City of Cincinnati",
+   "entity": null,
+   "use": "rule",
+   "path": "special",
+   "name": "Orders over $50,000 on a shared city contract",
+   "covers": "Where Cincinnati has a contract with several suppliers, an order over $50,000 needs prices from all of them.",
+   "things": [],
+   "min": 50000.01,
+   "max": null,
+   "only": "Only where the city has a contract with several suppliers",
+   "conditions": [
+    {
+     "text": "The city has a contract for this with several suppliers.",
+     "quote": "A multiple-award contract (MAC) is a type of indefinite-quantity or indefinite-scope contract which is awarded to several contractors from a single solicitation.",
+     "cite": "Multiple-Award Contracting Policy § A"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Quotes or proposals will be solicited from all awardees under the MAC for every order issued against the MAC in excess of $50,000.",
+   "cite": "Multiple-Award Contracting Policy § E(a)(iii)",
+   "source": {
+    "label": "City of Cincinnati Multiple-Award Contracting Policy",
+    "url": "https://www.cincinnati-oh.gov/purchasing/purchasing-resources/multiple-award-contracting/multiple-award-contracting-policy/",
+    "dated": "January 28, 2016"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
    "id": "ok-small-quotes",
    "state": "OK",
    "gov": null,
@@ -81445,6 +81943,125 @@
     "label": "Houston Community College Procurement Operations Procedures Manual",
     "url": "https://www.hccs.edu/media/hccsedu/content-assets/documents/about-us/departments--offices/Procurement-Operations-Procedures-Manual-SE-Rv.1-(003)_8.23.2026-(1).pdf",
     "dated": "September 1, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "bur-professional",
+   "state": "TX",
+   "gov": "City of Burleson",
+   "entity": null,
+   "use": "rule",
+   "path": "professional",
+   "name": "Professional services",
+   "covers": "Burleson hires architects, engineers, accountants and other licensed professionals on qualifications, not bids.",
+   "things": [
+    "architect",
+    "engineering services",
+    "land surveying",
+    "accounting services",
+    "real estate appraisal"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Agree the price with the highest-ranked firm.",
+     "quote": "Highest ranking respondent enters negotiations with the City in order to find a mutually approved professional services agreement.",
+     "cite": "Procurement Procedures § 3.6(b)"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Personal and professional services are exempted from the competitive bidding process and are procured through the use of Request for Qualification (RFQ) documents.",
+   "cite": "Procurement Procedures § 3.6",
+   "source": {
+    "label": "City of Burleson Procurement Procedures",
+    "url": "https://www.burlesontx.com/DocumentCenter/View/26789",
+    "dated": "February 14, 2022"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "bur-sole",
+   "state": "TX",
+   "gov": "City of Burleson",
+   "entity": null,
+   "use": "rule",
+   "path": "sole_source",
+   "name": "Only one source",
+   "covers": "Burleson can skip bids for something only one source sells.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Send purchasing a written justification before buying.",
+     "quote": "a detailed written justification must be provided to the Purchasing Division in advance for review and approval",
+     "cite": "Procurement Procedures § 3.16"
+    },
+    {
+     "text": "Get a letter from the vendor. It is good for a year.",
+     "quote": "A sole source letter from the vendor, on that company’s letterhead, stating why the item being purchased is sole-source.",
+     "cite": "Procurement Procedures § 3.17(b)"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Sole-source purchases are items that are available from only one source because of patents, copyrights, secret processes, or natural monopolies",
+   "cite": "Procurement Procedures § 3.16",
+   "source": {
+    "label": "City of Burleson Procurement Procedures",
+    "url": "https://www.burlesontx.com/DocumentCenter/View/26789",
+    "dated": "February 14, 2022"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "bur-emergency",
+   "state": "TX",
+   "gov": "City of Burleson",
+   "entity": null,
+   "use": "rule",
+   "path": "emergency",
+   "name": "Emergencies",
+   "covers": "Burleson can skip bids after a calamity, to protect health or safety, or to fix unforeseen damage to equipment or property.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "The council ratifies one over $50,000 at its next meeting.",
+     "quote": "for ratification if the expenditure is in excess of $50,000",
+     "cite": "Procurement Procedures § 3.15"
+    },
+    {
+     "text": "Running out of stock isn’t an emergency.",
+     "quote": "Typical examples of emergencies created through negligence are depletion of stock due to neglect",
+     "cite": "Procurement Procedures § 3.14"
+    }
+   ],
+   "approver": {
+    "text": "The city manager agrees in writing.",
+    "quote": "The City Manager must give written consent to issue the purchase order once the cost is determined.",
+    "cite": "Procurement Procedures § 3.14"
+   },
+   "papers": [],
+   "quote": "A procurement necessary because of unforeseen damage to public machinery, equipment or other property.",
+   "cite": "Procurement Procedures § 3.13(c)",
+   "source": {
+    "label": "City of Burleson Procurement Procedures",
+    "url": "https://www.burlesontx.com/DocumentCenter/View/26789",
+    "dated": "February 14, 2022"
    },
    "how": "official",
    "asks": null

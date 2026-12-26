@@ -197,7 +197,7 @@ export const RULE_READER_CASES: Case[] = [
     expect: [
       is<{ twice: number; lost: string[]; odd: number }[]>("no rule lost or repeated, and the agency pages' own answers", (v) => v.length === 3 && v.every((m) => !m.twice && !m.lost.length && !m.odd)),
       is<{ region: Region }[]>("every agency not read lists what to find, and no regional body is called read", (v) => v.every((m) => m.region.agencies.every((a) => a.local === "read" || a.gaps.length > 0) && m.region.bodies.every((b) => b.local !== "read" && b.gaps.length > 0 && !b.state))),
-      is<{ id: string; at75: Outcome[] }[]>("Dallas and Dallas County part ways at $75,000", (v) => new Set(v[0].at75.map((o) => o.takes)).size === 2 && v[0].at75.some((o) => o.vote)),
+      is<{ id: string; at75: Outcome[] }[]>("Dallas and Dallas County part ways at $75,000", (v) => v[0].at75.find((o) => o.key === "tx.city-of-dallas")!.takes === "Three quotes" && v[0].at75.find((o) => o.key === "tx.dallas-county")!.vote),
     ],
   },
 ];

@@ -83,21 +83,21 @@ The repository is public, so read each document for personal details, such as a 
 | `tn-mtas-purchasing-guide-2026.pdf` | Purchasing guide for Tennessee cities, University of Tennessee, December 2026 | https://www.mtas.tennessee.edu/reference/purchasing |
 | `tn-public-chapter-403-2013.pdf` | Tennessee Public Chapter 403 of 2013 (a scan, read against its page images) | https://publications.tnsosfiles.com/acts/108/pub/pc0403.pdf |
 | `tn-public-chapter-513-2024.pdf` | Tennessee Public Chapter 513 of 2024 (a scan) | https://legiscan.com/TN/text/HB0284/id/2961191/Tennessee-2023-HB0284-Chaptered.pdf |
-| `tx-ed-code-44.pdf` | Texas Education Code, chapter 44 (School district purchasing) | https://statutes.capitol.texas.gov/Docs/ED/htm/ED.44.htm |
+| `tx-ed-code-44.pdf` | Texas Education Code, chapter 44 (School district purchasing). Rests on it: TX-SCHOOL-01 to 05 | https://statutes.capitol.texas.gov/Docs/ED/htm/ED.44.htm |
 | `tx-gov-code-2155.pdf` | Texas Government Code, chapter 2155 (State purchasing: general rules) | https://statutes.capitol.texas.gov/Docs/GV/htm/GV.2155.htm |
 | `tx-gov-code-2156.pdf` | Texas Government Code, chapter 2156 (State purchasing methods) | https://statutes.capitol.texas.gov/Docs/GV/htm/GV.2156.htm |
-| `tx-gov-code-2157.pdf` | Texas Government Code, chapter 2157 (Automated information systems and DIR contracts) | https://statutes.capitol.texas.gov/Docs/GV/htm/GV.2157.htm |
+| `tx-gov-code-2157.pdf` | Texas Government Code, chapter 2157 (Automated information systems and DIR contracts). Rests on it: TX-COOP-05 | https://statutes.capitol.texas.gov/Docs/GV/htm/GV.2157.htm |
 | `tx-gov-code-2158.pdf` | Texas Government Code, chapter 2158 (Miscellaneous state purchasing) | https://statutes.capitol.texas.gov/Docs/GV/htm/GV.2158.htm |
-| `tx-gov-code-2254.pdf` | Texas Government Code, chapter 2254 (Professional and consulting services) | https://statutes.capitol.texas.gov/Docs/GV/htm/GV.2254.htm |
+| `tx-gov-code-2254.pdf` | Texas Government Code, chapter 2254 (Professional and consulting services). Rests on it: TX-PROF-01 | https://statutes.capitol.texas.gov/Docs/GV/htm/GV.2254.htm |
 | `tx-gov-code-2261.pdf` | Texas Government Code, chapter 2261 (State contracting standards and oversight) | https://statutes.capitol.texas.gov/Docs/GV/htm/GV.2261.htm |
 | `tx-gov-code-2262.pdf` | Texas Government Code, chapter 2262 (Statewide contract management) | https://statutes.capitol.texas.gov/Docs/GV/htm/GV.2262.htm |
-| `tx-gov-code-2269.pdf` | Texas Government Code, chapter 2269 | https://tcss.legis.texas.gov/resources/GV/htm/GV.2269.htm |
-| `tx-gov-code-791.pdf` | Texas Government Code, chapter 791 | https://tcss.legis.texas.gov/resources/GV/htm/GV.791.htm |
-| `tx-local-gov-code-252.pdf` | Texas Local Government Code, chapter 252 | https://tcss.legis.texas.gov/resources/LG/htm/LG.252.htm |
-| `tx-local-gov-code-262.pdf` | Texas Local Government Code, chapter 262 | https://tcss.legis.texas.gov/resources/LG/htm/LG.262.htm |
-| `tx-local-gov-code-271.pdf` | Texas Local Government Code, chapter 271 | https://tcss.legis.texas.gov/resources/LG/htm/LG.271.htm |
-| `tx-procurement-contract-guide-v4.txt` | Texas Comptroller, Procurement and Contract Management Guide, version 4.0, for state agencies. A text copy of the official PDF, not the PDF itself | https://comptroller.texas.gov/purchasing/publications/procurement-contract.php |
-| `tx-water-code-49.txt` | Texas Water Code, chapter 49 (Water districts). A text copy of the official PDF, not the PDF itself | https://statutes.capitol.texas.gov/Docs/WA/htm/WA.49.htm |
+| `tx-gov-code-2269.pdf` | Texas Government Code, chapter 2269. Rests on it: TX-WORKS-01 | https://tcss.legis.texas.gov/resources/GV/htm/GV.2269.htm |
+| `tx-gov-code-791.pdf` | Texas Government Code, chapter 791. Rests on it: TX-INTER-01 to 04 | https://tcss.legis.texas.gov/resources/GV/htm/GV.791.htm |
+| `tx-local-gov-code-252.pdf` | Texas Local Government Code, chapter 252. Rests on it: TX-CITY-01 to 07 | https://tcss.legis.texas.gov/resources/LG/htm/LG.252.htm |
+| `tx-local-gov-code-262.pdf` | Texas Local Government Code, chapter 262. Rests on it: TX-COUNTY-01 to 03 | https://tcss.legis.texas.gov/resources/LG/htm/LG.262.htm |
+| `tx-local-gov-code-271.pdf` | Texas Local Government Code, chapter 271. Rests on it: TX-COOP-01 to 04 | https://tcss.legis.texas.gov/resources/LG/htm/LG.271.htm |
+| `tx-procurement-contract-guide-v4.txt` | Texas Comptroller, Procurement and Contract Management Guide, version 4.0, for state agencies. A text copy of the official PDF, not the PDF itself. Rests on it: TX-STATE-01 and 02 | https://comptroller.texas.gov/purchasing/publications/procurement-contract.php |
+| `tx-water-code-49.txt` | Texas Water Code, chapter 49 (Water districts). A text copy of the official PDF, not the PDF itself. Rests on it: TX-WATER-01 to 03 | https://statutes.capitol.texas.gov/Docs/WA/htm/WA.49.htm |
 | `wi-stat-59-52-29.pdf` | Wisconsin Statutes § 59.52(29) | https://docs.legis.wisconsin.gov/statutes/statutes/59/V/52/29/a |
 | `wi-stat-60-47.pdf` | Wisconsin Statutes § 60.47 | https://docs.legis.wisconsin.gov/statutes/statutes/60/vi/47 |
 | `wi-stat-61-54.pdf` | Wisconsin Statutes § 61.54 | https://docs.legis.wisconsin.gov/statutes/statutes/61/54 |

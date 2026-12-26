@@ -45,6 +45,11 @@ export interface OffRamp {
   loud: boolean;
 }
 
+/** Products matched by their words, and every one was judged not to be what was asked for. The results page answers these
+ * from contracts and solicitations, as it does when the catalog has nothing at all. After the first turn, filters are the
+ * person's own answers, and removing one may bring something back. */
+export const noneFit = (s: Pick<DiveState, "items" | "set_aside" | "filters">, first: boolean) => !s.items.length && Boolean(s.set_aside?.length) && (first || !s.filters.length);
+
 const usd = (n: number) => `$${Math.round(n).toLocaleString("en-US")}`;
 
 /** Which way out to recommend. A quote under a contract the buyer can already use is the least work; without one,

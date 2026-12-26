@@ -2,13 +2,13 @@
 
 The laws, codes, manuals, policies and contract papers Agora has collected, and the research done on them. Written by `npm run index:documents` from the README beside each set, so change those and run it again.
 
-**581 documents**, 281 of them read for a rule or a contract, and **35 research files**.
+**588 documents**, 288 of them read for a rule or a contract, and **35 research files**.
 
 What couldn't be stored, with its link and the reason, is under [Not kept here](seed/rules/source/README.md#not-kept-here).
 
 | Place | Documents | Used so far | Local governments |
 |---|---|---|---|
-| [Federal](#federal) | 15 | 8 | 0 |
+| [Federal](#federal) | 17 | 10 | 0 |
 | [Alabama](#alabama) | 7 | 4 | 0 |
 | [Alaska](#alaska) | 10 | 1 | 0 |
 | [Arizona](#arizona) | 34 | 20 | 9 |
@@ -53,7 +53,7 @@ What couldn't be stored, with its link and the reason, is under [Not kept here](
 | [South Carolina](#south-carolina) | 5 | 0 | 2 |
 | [South Dakota](#south-dakota) | 2 | 0 | 0 |
 | [Tennessee](#tennessee) | 9 | 5 | 1 |
-| [Texas](#texas) | 91 | 59 | 20 |
+| [Texas](#texas) | 96 | 64 | 20 |
 | [Utah](#utah) | 9 | 2 | 1 |
 | [Vermont](#vermont) | 2 | 1 | 0 |
 | [Virginia](#virginia) | 5 | 0 | 1 |
@@ -117,6 +117,8 @@ What each file is, who made it and how far to trust it: [research/README.md](res
 - [Federal: FEMA, Information Bulletin 552 purchasing threshold increases (2025)](seed/rules/source/us-fema-information-bulletin-552-purchasing-threshold-increases-2025.pdf) ([official source](https://www.fema.gov/sites/default/files/documents/fema_gpd_ib_552_purchasing_threshold_increases.pdf)). Not yet used by a rule
 - [Federal: FEMA, PDAT Field Manual (2021)](seed/rules/source/us-fema-pdat-field-manual-2021.pdf) ([official source](https://www.fema.gov/sites/default/files/documents/fema_PDAT-field-manual_102021.pdf)). Not yet used by a rule
 - [Federal: FEMA, Procurement Under Grants Policy Guide (2026)](seed/rules/source/us-fema-procurement-under-grants-policy-guide-2026.pdf) ([official source](https://www.fema.gov/sites/default/files/documents/fema_gpd_procurement-under-grants-policy-guide_fiscal-year-2026.pdf))
+- [Federal Transit Administration, Circular 4220.1G, Third Party Contracting Guidance (January 17, 2025). Saved by a person: the site turns automated readers away. Rests on it: US-FTA-01](seed/rules/source/us-fta-circular-4220-1g-2025.pdf) ([official source](https://www.transit.dot.gov/regulations-and-guidance/fta-circulars/third-party-contracting-guidance))
+- [Federal Transit Administration, notice moving the circular's start to March 20, 2025, 90 Fed. Reg. 9492 (February 12, 2025)](seed/rules/source/us-fta-circular-delay-2025.pdf) ([official source](https://www.govinfo.gov/content/pkg/FR-2025-02-12/pdf/2025-02519.pdf))
 - [Federal Transit Administration, notice on its procurement circular, 90 Fed. Reg. 4845 (January 16, 2025); that page only](seed/rules/source/us-fta-circulars-notice-2025.pdf) ([official source](https://www.govinfo.gov/content/pkg/FR-2025-01-16/pdf/2025-00992.pdf))
 - [Federal: HUD, Notice PIH 2026-08 procurement thresholds for tribal grantees (2026)](seed/rules/source/us-hud-notice-pih-2026-08-procurement-thresholds-for-tribal.pdf) ([official source](https://www.hud.gov/sites/default/files/hudclips/documents/PIH-2026-08.pdf)). Not yet used by a rule
 - [Federal: HUD, Procurement Handbook for Public Housing Agencies 7460.8 Rev 3 (2026)](seed/rules/source/us-hud-procurement-handbook-for-public-housing-agencies-7460-8-2026.pdf) ([official source](https://www.hud.gov/sites/default/files/documents/PHA-Procurement-Handbook.pdf))
@@ -828,6 +830,7 @@ What each file is, who made it and how far to trust it: [research/README.md](res
 - [Texas, Dallas-Fort Worth: Collin College, board policy CF (LOCAL) (September 23, 2025)](seed/rules/source/tx-collin-college-policy-cf-local-2025.pdf) ([official source](https://www.collin.edu/hr/boardpolicies/september-2025/cflocal-approved-9-23-25.pdf)). Not yet used by a rule
 - [Texas Education Code, chapter 44 (School district purchasing). Rests on it: TX-SCHOOL-01 to 05](seed/rules/source/tx-ed-code-44.pdf) ([official source](https://statutes.capitol.texas.gov/Docs/ED/htm/ED.44.htm))
 - [Texas, Dallas-Fort Worth: Fort Worth ISD, procurement training for administrators (September 2026)](seed/rules/source/tx-fort-worth-isd-procurement-training-2026.pdf) ([official source](https://resources.finalsite.net/images/v1789579029/fwisdorg/mu8er0fss5csgexc89qx/POFirst_AdministratorTraining_9-14-2026_1.pdf)). Not yet used by a rule
+- [Texas Government Code, chapter 2054 (Information resources). Rests on it: route F, the state's technology contracts, by section 2054.0565](seed/rules/source/tx-gov-code-2054.pdf) ([official source](https://tcss.legis.texas.gov/resources/GV/pdf/GV.2054.pdf))
 - [Texas Government Code, chapter 2155 (State purchasing: general rules)](seed/rules/source/tx-gov-code-2155.pdf) ([official source](https://statutes.capitol.texas.gov/Docs/GV/htm/GV.2155.htm))
 - [Texas Government Code, chapter 2156 (State purchasing methods)](seed/rules/source/tx-gov-code-2156.pdf) ([official source](https://statutes.capitol.texas.gov/Docs/GV/htm/GV.2156.htm))
 - [Texas Government Code, chapter 2157 (Automated information systems and DIR contracts). Rests on it: TX-COOP-05](seed/rules/source/tx-gov-code-2157.pdf) ([official source](https://statutes.capitol.texas.gov/Docs/GV/htm/GV.2157.htm))
@@ -837,6 +840,7 @@ What each file is, who made it and how far to trust it: [research/README.md](res
 - [Texas Government Code, chapter 2262 (Statewide contract management)](seed/rules/source/tx-gov-code-2262.pdf) ([official source](https://statutes.capitol.texas.gov/Docs/GV/htm/GV.2262.htm))
 - [Texas Government Code, chapter 2269. Rests on it: TX-WORKS-01](seed/rules/source/tx-gov-code-2269.pdf) ([official source](https://tcss.legis.texas.gov/resources/GV/htm/GV.2269.htm))
 - [Texas Government Code, chapter 791. Rests on it: TX-INTER-01 to 04](seed/rules/source/tx-gov-code-791.pdf) ([official source](https://tcss.legis.texas.gov/resources/GV/htm/GV.791.htm))
+- [Texas Senate Research Center, analysis of H.B. 2223 (2011). It names Dallas Area Rapid Transit and the Fort Worth Transportation Authority as buying under chapter 452](seed/rules/source/tx-hb-2223-analysis-2011.pdf) ([official source](https://capitol.texas.gov/tlodocs/82R/analysis/pdf/HB02223E.pdf))
 - [Texas, Dallas-Fort Worth: JPS Health Network, board agenda (May 8, 2025)](seed/rules/source/tx-jps-health-board-agenda-2025-05-08.pdf) ([official source](https://www.jpshealthnet.org/sites/default/files/2025-05/Board-of-Managers-meeting-agenda-May-8-2025.pdf)). Not yet used by a rule
 - [Texas, Dallas-Fort Worth: JPS Health Network, board minutes (April 10, 2025)](seed/rules/source/tx-jps-health-board-minutes-2025-04-10.pdf) ([official source](https://www.jpshealthnet.org/sites/default/files/2026-01/Board-of-Managers-meeting-minutes-April-10-2025.pdf)). Not yet used by a rule
 - [Texas: Legislature, Water Code Ch 49 - Water Districts General Law (no date seen)](seed/rules/source/tx-legislature-water-code-ch-49-water-districts-general-law.pdf) ([official source](https://tcss.legis.texas.gov/resources/WA/pdf/WA.49.pdf))
@@ -849,6 +853,9 @@ What each file is, who made it and how far to trust it: [research/README.md](res
 - [Texas, Dallas-Fort Worth: Parkland Health, budget packet (November 17, 2026)](seed/rules/source/tx-parkland-budget-packet-2026-11-17.pdf) ([official source](https://www.parklandhealth.org/Uploads/Public/Documents/PDFs/BOM/2026/2026-11-17%20Budget%20Packet.pdf)). Not yet used by a rule
 - [Texas, Dallas-Fort Worth: Parkland Health, Purchasing Practices and Procedures Manual, revision 2 (2023)](seed/rules/source/tx-parkland-purchasing-manual-2023.pdf) ([official source](https://www.parklandhealth.org/Uploads/public/documents/PDFs/Dallas%20County%20Hospital%20District%20Purchasing%20Practices%20Manual%20V2%202023.pdf)). Not yet used by a rule
 - [Texas Comptroller, Procurement and Contract Management Guide, version 4.0, for state agencies. A text copy of the official PDF, not the PDF itself. Rests on it: TX-STATE-01 and 02](seed/rules/source/tx-procurement-contract-guide-v4.txt) ([official source](https://comptroller.texas.gov/purchasing/publications/procurement-contract.php))
+- [Texas Senate Research Center, analysis of S.B. 948 (2013). It names the Denton County Transportation Authority as working under chapter 460](seed/rules/source/tx-sb-948-analysis-2013.pdf) ([official source](https://capitol.texas.gov/tlodocs/83R/analysis/pdf/SB00948I.pdf))
+- [Texas Transportation Code, chapter 452 (Regional transportation authorities)](seed/rules/source/tx-transportation-code-452.pdf) ([official source](https://tcss.legis.texas.gov/resources/TN/pdf/TN.452.pdf))
+- [Texas Transportation Code, chapter 460 (Coordinated county transportation authorities)](seed/rules/source/tx-transportation-code-460.pdf) ([official source](https://tcss.legis.texas.gov/resources/TN/pdf/TN.460.pdf))
 - [Texas, Dallas-Fort Worth: Trinity Metro, board packet (September 26, 2022)](seed/rules/source/tx-trinity-metro-board-packet-2022-09-26.pdf) ([official source](https://ridetrinitymetro.org/wp-content/uploads/2022/09/Board-Packet-September-26-2022.pdf)). Not yet used by a rule
 - [Texas, Dallas-Fort Worth: Trinity Metro, board packet (October 20, 2025)](seed/rules/source/tx-trinity-metro-board-packet-2025-10-20.pdf) ([official source](https://ridetrinitymetro.org/wp-content/uploads/2025/10/Board-Packet-October-20-2025_FINAL.pdf)). Not yet used by a rule
 - [Texas, Dallas-Fort Worth: Trinity Metro, committee packet with proposed procurement policy changes (February 14, 2022)](seed/rules/source/tx-trinity-metro-procurement-policy-changes-2022.pdf) ([official source](https://ridetrinitymetro.org/wp-content/uploads/2022/02/Planning-Ops-Marketing-Packet-Feb-14-2022.pdf)). Not yet used by a rule

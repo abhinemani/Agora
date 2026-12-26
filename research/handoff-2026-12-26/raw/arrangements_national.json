@@ -1,0 +1,1836 @@
+[
+ {
+  "id": "tx-dir",
+  "arrangement": "Texas DIR Cooperative Contracts (technology)",
+  "lead_agency": "Texas Department of Information Resources (state agency); it awards the contracts itself",
+  "type": "state contract open to political subdivisions",
+  "who_may_join": "State agencies, cities, counties, special districts, other political subdivisions, public education, others listed by DIR.",
+  "what_to_sign": "No membership or agreement found for Texas local governments. The buyer sends a purchase order citing the DIR contract number. Out-of-state bodies need an interstate cooperation contract.",
+  "who_signs": "Whoever has authority to issue the local government's own purchase order. No DIR signature needed for Texas customers, as far as the pages show.",
+  "legal_basis_cited": "Tex. Gov't Code 2054.0565 (contract use by political subdivisions; satisfies competitive-bid laws). DIR's thresholds page cites 2157.068. City attorneys' 2026 slides place DIR under Loc. Gov't Code ch. 271 subch. D instead.",
+  "fee": "DIR administrative fee capped at 2% for the programme; the current rate and who remits it are not stated on the fee page. No membership fee found.",
+  "scope_in": "Technology hardware, software, services, cloud and telecom under DIR contracts.",
+  "scope_out": "Non-technology goods and services. The state-agency price-request steps and dollar caps do not apply to local governments, K-12 or higher education.",
+  "federal_money_terms": "DIR pages read say nothing on federal funds. FTA has said a state's own competitively awarded schedule may be used if FTA clauses and certifications go in with the first order and the file shows full and open competition with no in-state preference (FAQ 2013, 2015).",
+  "compliance_duty": "Not stated by DIR on the pages read. City attorneys' slides: the city is responsible for its own compliance.",
+  "member_evidence": "Dallas County 2026-08-18: Carahsoft software via DIR-CPO-5687. City of Dallas 2025-12-10: items 9, 51, 52. City of Arlington lists DIR as supplier on IT 26-0180 (2026-04-07).",
+  "quotes": [
+   {
+    "text": "The following thresholds only apply for State Agencies and do not apply to other customer types, such as local governments,",
+    "where": "DIR Procurement Professional's Guide, thresholds"
+   },
+   {
+    "text": "May not enter into a contract through the DIR cooperative contracts program to purchase a commodity item.",
+    "where": "DIR guide, row Over $10 Million (state agencies)"
+   },
+   {
+    "text": "A political subdivision that purchases an item or service using a contract under this section satisfies any other law",
+    "where": "Gov't Code 2054.0565(b)"
+   },
+   {
+    "text": "an administrative fee cap of 2 percent for the Cooperative Contracts Program.",
+    "where": "DIR Administrative Fees page"
+   }
+  ],
+  "my_reading": "The state-agency ladder (direct award to $50,000; 3 quotes to $1M; 6 quotes to $5M; optional with 6 quotes to $10M; barred above $10M for commodity items) is good practice for a city or county but not binding. Section 2054.0565 stands on its own, so the SmartBuy resolution under 271.083 does not appear to be needed for DIR. The city attorneys' slides group the two together, so a local attorney should confirm. Local policy or charter may still ask for quotes.",
+  "sources": [
+   {
+    "title": "DIR Procurement Professional's Guide",
+    "url": "https://dir.texas.gov/it-solutions-and-services/buying-through-dir/procurement-professionals-guide-dir",
+    "locator": "threshold table (read twice)",
+    "doc_date": "not shown",
+    "read_date": "2026-12-26",
+    "read_level": "read"
+   },
+   {
+    "title": "DIR Customer Eligibility",
+    "url": "https://dir.texas.gov/it-solutions-and-services/customer-eligibility",
+    "locator": "local government entry",
+    "doc_date": "not shown",
+    "read_date": "2026-12-26",
+    "read_level": "read"
+   },
+   {
+    "title": "DIR Administrative Fees",
+    "url": "https://dir.texas.gov/about-dir/administrative-fees",
+    "locator": "Cooperative Contracts",
+    "doc_date": "not shown",
+    "read_date": "2026-12-26",
+    "read_level": "read"
+   },
+   {
+    "title": "DIR contract page DIR-CPO-5647",
+    "url": "https://dir.texas.gov/contracts/dir-cpo-5647",
+    "locator": "customer list, how to order",
+    "doc_date": "not shown",
+    "read_date": "2026-12-26",
+    "read_level": "read"
+   },
+   {
+    "title": "Tex. Gov't Code 2054.0565 (public.law copy of statute)",
+    "url": "https://texas.public.law/statutes/tex._gov't_code_section_2054.0565",
+    "locator": "2054.0565(a),(b)",
+    "doc_date": "last amended eff. 2007-09-01; site verified 2025-05-26",
+    "read_date": "2026-12-26",
+    "read_level": "read"
+   },
+   {
+    "title": "FTA FAQ: State Procurement Schedules",
+    "url": "https://www.transit.dot.gov/procurement/third-party-procurement/state-procurement-schedules",
+    "locator": "answers posted January 2013, October 2015",
+    "doc_date": "answers 2013-2015",
+    "read_date": "2026-12-26",
+    "read_level": "read"
+   },
+   {
+    "title": "Texas City Attorneys Association summer 2026 slides, cooperative purchasing (White, Gomez)",
+    "url": "https://texascityattorneys.org/wp-content/uploads/2026/06/17-SUM26-PDF-Tortured-Procurement-Department-Cooperative-Purchasing-White-Gomez.pdf",
+    "locator": "slides 4, 5, 7, 11-13",
+    "doc_date": "2026-06 (from URL)",
+    "read_date": "2026-12-26",
+    "read_level": "read"
+   },
+   {
+    "title": "Dallas County Commissioners Court agenda",
+    "url": "https://www.dallascounty.org/Assets/uploads/docs/county-clerk/official-legal-notices/08-18-2026%20Dallas%20County%20Commissioners%20Court%20Agenda.pdf",
+    "locator": "section K items 2-8",
+    "doc_date": "2026-08-18",
+    "read_date": "2026-12-26",
+    "read_level": "read"
+   },
+   {
+    "title": "City of Dallas annotated council agenda",
+    "url": "https://citysecretary2.dallascityhall.com/pdf/CC2025/121025AN.pdf",
+    "locator": "items 8, 9, 21, 51, 52, 82",
+    "doc_date": "2025-12-10",
+    "read_date": "2026-12-26",
+    "read_level": "read"
+   },
+   {
+    "title": "City of Arlington goods and services contracts list",
+    "url": "https://www.arlingtontx.gov/files/assets/city/v/2/finance/documents/purchasing/goods-services-contracts.pdf",
+    "locator": "row IT 26-0180",
+    "doc_date": "not shown",
+    "read_date": "2026-12-26",
+    "read_level": "read"
+   }
+  ],
+  "unconfirmed": [
+   "Current DIR fee rate per contract and who remits it",
+   "Any DIR statement on federal funds or 2 CFR 200",
+   "Text of Gov't Code 2157.068 after the 2025 session, source of the $5M-$10M tier (not opened)"
+  ]
+ },
+ {
+  "id": "tx-smartbuy",
+  "arrangement": "Texas SmartBuy Membership Program (Comptroller term contracts)",
+  "lead_agency": "Texas Comptroller of Public Accounts, Statewide Procurement Division",
+  "type": "state contract with paid membership",
+  "who_may_join": "Cities, counties, school districts, education service centres, utility and special districts, junior colleges, housing/port/transit authorities, councils of government and others listed.",
+  "what_to_sign": "Member application with $100, plus (by statute) a governing-body resolution filed with the Comptroller. The Comptroller posts a resolution form.",
+  "who_signs": "Governing body adopts the resolution and names an official to act for it. The posted form itself could not be read.",
+  "legal_basis_cited": "Loc. Gov't Code 271.081-271.083; members page also lists Gov't Code 791.003, 2155.202, 2175.001, 2175.004.",
+  "fee": "$100 a year, paid by the member, non-refundable per the renewal guide.",
+  "scope_in": "Statewide term contracts, TXMAS contracts, and per a 2025 Collin County order the state charge-card contract (which needed its own member addendum).",
+  "scope_out": "Not stated on the pages read. Technology sits with DIR.",
+  "federal_money_terms": "Members page is silent. See TXMAS for the Comptroller's funding warning.",
+  "compliance_duty": "By statute the member is responsible for paying the vendor and for the vendor's compliance with delivery and quality terms.",
+  "member_evidence": "Collin County order 2025-692-07-14 uses SmartBuy contract 976-M4-3292. McKinney ISD list (2024) shows State of Texas membership at $100 a year.",
+  "quotes": [
+   {
+    "text": "by filing with the commission a resolution adopted by the governing body of the local government",
+    "where": "Loc. Gov't Code 271.083(a)"
+   },
+   {
+    "text": "any state law requiring the local government to seek competitive bids for the purchase of the item.",
+    "where": "Loc. Gov't Code 271.083(b)"
+   },
+   {
+    "text": "include a check for the $100 annual membership fee.",
+    "where": "Comptroller, new members page"
+   },
+   {
+    "text": "be responsible for the vendor’s compliance with all conditions of delivery and quality of the purchased item.",
+    "where": "Loc. Gov't Code 271.083(a)(4)"
+   }
+  ],
+  "my_reading": "This is the one state programme that is truly closed without a formal act: resolution, application, fee. The statute covers buying 'an item' under a state contract; whether pure services purchases get the same bid-law credit is worth a local attorney's look. A lapse of more than two years means a new resolution.",
+  "sources": [
+   {
+    "title": "Tex. Loc. Gov't Code 271.083 (public.law copy of statute)",
+    "url": "https://texas.public.law/statutes/tex._local_gov't_code_section_271.083",
+    "locator": "271.083(a),(b)",
+    "doc_date": "last amended eff. 2009-09-01; site verified 2025-05-26",
+    "read_date": "2026-12-26",
+    "read_level": "read"
+   },
+   {
+    "title": "Comptroller, new members page",
+    "url": "https://comptroller.texas.gov/purchasing/members/new-members.php",
+    "locator": "eligibility list, step to join",
+    "doc_date": "not shown",
+    "read_date": "2026-12-26",
+    "read_level": "read"
+   },
+   {
+    "title": "Comptroller, membership program page",
+    "url": "https://comptroller.texas.gov/purchasing/members/",
+    "locator": "statutes list",
+    "doc_date": "not shown",
+    "read_date": "2026-12-26",
+    "read_level": "read"
+   },
+   {
+    "title": "Comptroller, membership forms page",
+    "url": "https://comptroller.texas.gov/purchasing/members/forms/",
+    "locator": "forms list",
+    "doc_date": "not shown",
+    "read_date": "2026-12-26",
+    "read_level": "read"
+   },
+   {
+    "title": "Texas SmartBuy Membership Renewal Payment guide (Hidalgo County packet)",
+    "url": "https://public.destinyhosted.com/hidaldocs/2026/CC/20260331_5321/102825_Texas_SmartBuy_Membership_Renewal_Payment_guide.pdf",
+    "locator": "fee, renewal",
+    "doc_date": "2025-10-28 (from file name)",
+    "read_date": "2026-12-26",
+    "read_level": "read"
+   },
+   {
+    "title": "Collin County court order 2025-692-07-14",
+    "url": "https://eagenda.collincountytx.gov/docs/2025/CC/20250714_3107/58265%5F692%20%2D%2058265%2Epdf",
+    "locator": "order",
+    "doc_date": "2025-07-14",
+    "read_date": "2026-12-26",
+    "read_level": "read"
+   },
+   {
+    "title": "McKinney ISD, Cooperatives and Purchasing Groups",
+    "url": "https://www.mckinneyisd.net/wp-content/uploads/2024/02/Cooperatives-and-Purchasing-Groups-022724.pdf",
+    "locator": "table",
+    "doc_date": "2024-02-27",
+    "read_date": "2026-12-26",
+    "read_level": "read"
+   }
+  ],
+  "unconfirmed": [
+   "Wording of the Comptroller's resolution and proof-of-eligibility PDFs (returned as unreadable data)"
+  ]
+ },
+ {
+  "id": "tx-txmas",
+  "arrangement": "TXMAS, Texas Multiple Award Schedule (Comptroller)",
+  "lead_agency": "Texas Comptroller; each contract sits on a base contract already bid by GSA or another government",
+  "type": "state schedule adapted from other governments' contracts",
+  "who_may_join": "State agencies and Texas SmartBuy members.",
+  "what_to_sign": "Nothing beyond SmartBuy membership.",
+  "who_signs": "See SmartBuy.",
+  "legal_basis_cited": "Gov't Code 2155.502 (schedule built from federal or other government awards); local use through Loc. Gov't Code 271.083.",
+  "fee": "$100 SmartBuy membership. Contractors may build a SmartBuy administrative fee of 1.5228% into the price (June 2022 guide).",
+  "scope_in": "Non-IT goods and services on adapted base contracts.",
+  "scope_out": "Information technology, job order contracts, engineering, consulting, interior design and other professional services under Gov't Code ch. 2254.",
+  "federal_money_terms": "Comptroller will not advise whether a purchase is allowable under a grant; FEMA or the other federal body decides.",
+  "compliance_duty": "On the customer, stated outright.",
+  "member_evidence": "Collin County minutes of 2019-10-21 list purchases on TXMAS 18-23vo2 and 18-51.",
+  "quotes": [
+   {
+    "text": "Customers must determine whether their purchases meet the requirements imposed based on their source of funding.",
+    "where": "Comptroller TXMAS page"
+   },
+   {
+    "text": "The Comptroller's office cannot advise whether a particular purchase will be allowable",
+    "where": "Comptroller TXMAS page"
+   },
+   {
+    "text": "adapts existing, competitively awarded, governmental contracts",
+    "where": "Comptroller TXMAS page"
+   },
+   {
+    "text": "If the contract is GSA-based, enter the GSA contract number in GSA eLibrary.",
+    "where": "TXMAS Quote Order Process, June 2022"
+   }
+  ],
+  "my_reading": "TXMAS is a second-hand contract by design: check which base contract sits underneath and whether it is still live. For federal money, the original competition is the base contract's, not the Comptroller's.",
+  "sources": [
+   {
+    "title": "Comptroller TXMAS page",
+    "url": "https://comptroller.texas.gov/purchasing/contracts/txmas/",
+    "locator": "exclusions, best value, disaster recovery (read twice)",
+    "doc_date": "not shown",
+    "read_date": "2026-12-26",
+    "read_level": "read"
+   },
+   {
+    "title": "Tex. Gov't Code 2155.502 (public.law copy)",
+    "url": "https://texas.public.law/statutes/tex._gov't_code_section_2155.502",
+    "locator": "(a),(c),(e)",
+    "doc_date": "last amended eff. 2019-09-01",
+    "read_date": "2026-12-26",
+    "read_level": "read"
+   },
+   {
+    "title": "TXMAS Quote Order Process",
+    "url": "https://spdedu.cpa.texas.gov/wp-content/uploads/2023/01/V_6.2022_TXMAS-Quote-Order-Process-2022.pdf",
+    "locator": "base contract, fee, quotes",
+    "doc_date": "2022-06",
+    "read_date": "2026-12-26",
+    "read_level": "read"
+   },
+   {
+    "title": "Comptroller statewide contracts page",
+    "url": "https://www.comptroller.texas.gov/purchasing/contracts/",
+    "locator": "TXMAS paragraph",
+    "doc_date": "not shown",
+    "read_date": "2026-12-26",
+    "read_level": "read"
+   },
+   {
+    "title": "Tex. Loc. Gov't Code 271.083 (public.law copy of statute)",
+    "url": "https://texas.public.law/statutes/tex._local_gov't_code_section_271.083",
+    "locator": "271.083(a),(b)",
+    "doc_date": "last amended eff. 2009-09-01; site verified 2025-05-26",
+    "read_date": "2026-12-26",
+    "read_level": "read"
+   },
+   {
+    "title": "Collin County Commissioners Court minutes of 2019-10-21 (filed by order 2020-605-07-06)",
+    "url": "https://eagenda.collincountytx.gov/docs/2020/CC/20200706_2499/48644_605%20-%2048644.pdf",
+    "locator": "consent agenda items",
+    "doc_date": "2019-10-21",
+    "read_date": "2026-12-26",
+    "read_level": "read"
+   }
+  ],
+  "unconfirmed": [
+   "Current TXMAS fee rate after 2022",
+   "TXMAS FAQ (2020), terms and conditions (April 2024) and the Comptroller's FEMA cooperative PDF could not be read"
+  ]
+ },
+ {
+  "id": "gsa-coop",
+  "arrangement": "GSA Multiple Award Schedule: Cooperative Purchasing, Disaster Purchasing, Public Health Emergencies",
+  "lead_agency": "U.S. General Services Administration",
+  "type": "federal supply schedule open to state and local governments for limited uses",
+  "who_may_join": "State and local governments as defined in 40 U.S.C. 502(c)(3), including instrumentalities such as public schools and water authorities.",
+  "what_to_sign": "No membership found. Put GSA's recommended order language and the MAS contract number on the order or request for quote.",
+  "who_signs": "The buyer's own purchasing authority. The GSA vendor may decline the order.",
+  "legal_basis_cited": "40 U.S.C. 502(c) and (d); GSAM 538.7002; for Texas, Loc. Gov't Code 271.103.",
+  "fee": "No buyer fee found. GSA's Industrial Funding Fee, currently 0.75%, is inside the schedule price and remitted by the contractor.",
+  "scope_in": "Any time: only the Information Technology category and the Security and Protection category (items flagged COOP). Disaster purchasing: supplies or services for disaster preparedness, response, or recovery from a declared major disaster or an attack. Public health: federal grant spending during a declared emergency.",
+  "scope_out": "Other categories outside disaster or public-health authority. No resale or personal use.",
+  "federal_money_terms": "FEMA says non-state buyers meet full and open competition if they follow GSA ordering procedures, but still need an independent estimate, a cost or price analysis, small and minority business steps, and required clauses added through eBuy (GSA Advantage cannot add them).",
+  "compliance_duty": "On the buyer: GSA says to follow GSA ordering steps, local rules and the granting agency's rules when using grant money.",
+  "member_evidence": "City of Dallas 2025-12-10 item 51: Forrester Research through a GSA cooperative agreement.",
+  "quotes": [
+   {
+    "text": "are limited to those available under the Information Technology Category, and the Security and Protection Category",
+    "where": "GSAM 538.7002-1"
+   },
+   {
+    "text": "of the United States General Services Administration to the extent permitted by federal law.",
+    "where": "Loc. Gov't Code 271.103(a)"
+   },
+   {
+    "text": "MAS contractors can accept or decline Cooperative Purchasing, Disaster Purchasing, PHE, and 1122 orders",
+    "where": "GSA, More about our programs"
+   },
+   {
+    "text": "If you are using grant money, you must follow the ordering and competitive procedures",
+    "where": "GSA, More about our programs"
+   },
+   {
+    "text": "Offerors must include the IFF in their prices.",
+    "where": "GSAR 552.238-80 basic clause"
+   }
+  ],
+  "my_reading": "271.103 gives the Texas bid-law pass only as far as federal law lets a local government in, so a Dallas-area city cannot use a GSA furniture or vehicle schedule on an ordinary day. The 'preparedness' limb of disaster purchasing is broader than people assume, but the file should say what preparedness need it meets. Texas gets some non-IT GSA pricing indirectly through TXMAS.",
+  "sources": [
+   {
+    "title": "GSAM subpart 538.70",
+    "url": "https://www.acquisition.gov/gsam/subpart-538.70",
+    "locator": "538.7002-1 to -3, 538.7002-10, 538.7003 (read twice)",
+    "doc_date": "not shown",
+    "read_date": "2026-12-26",
+    "read_level": "read"
+   },
+   {
+    "title": "Tex. Loc. Gov't Code 271.103 (public.law copy of statute)",
+    "url": "https://texas.public.law/statutes/tex._local_gov't_code_section_271.103",
+    "locator": "271.103(a),(b)",
+    "doc_date": "eff. 1997-06-18; site verified 2025-05-26",
+    "read_date": "2026-12-26",
+    "read_level": "read"
+   },
+   {
+    "title": "GSA Cooperative Purchasing Program page",
+    "url": "https://www.gsa.gov/buy-through-us/purchasing-programs/programs-for-state-and-local-governments/cooperative-purchasing-program",
+    "locator": "categories, order language",
+    "doc_date": "updated 2026-12-18",
+    "read_date": "2026-12-26",
+    "read_level": "read"
+   },
+   {
+    "title": "GSA, More about our state and local programs",
+    "url": "https://www.gsa.gov/buy-through-us/purchasing-programs/programs-for-state-and-local-governments/more-about-our-programs",
+    "locator": "shared terms",
+    "doc_date": "updated 2026-02-11",
+    "read_date": "2026-12-26",
+    "read_level": "read"
+   },
+   {
+    "title": "GSA eligibility: state and local",
+    "url": "https://www.gsa.gov/policy-regulations/policy/acquisition-policy/eligibility-determinations/state-and-local",
+    "locator": "who is eligible",
+    "doc_date": "updated 2026-09-04",
+    "read_date": "2026-12-26",
+    "read_level": "read"
+   },
+   {
+    "title": "FEMA fact sheet: Purchasing Under a FEMA Award Using the GSA Schedule",
+    "url": "https://fema.gov/fact-sheet/purchasing-under-fema-award-using-gsa-schedule",
+    "locator": "non-state entities",
+    "doc_date": "not shown",
+    "read_date": "2026-12-26",
+    "read_level": "read"
+   },
+   {
+    "title": "GSAR 552.238-80 Industrial Funding Fee",
+    "url": "https://www.acquisition.gov/node/58496/printable/pdf",
+    "locator": "basic clause",
+    "doc_date": "not shown",
+    "read_date": "2026-12-26",
+    "read_level": "read"
+   },
+   {
+    "title": "GSA VSC, IFF rates",
+    "url": "https://vsc.gsa.gov/drupal/node/203",
+    "locator": "MAS rate",
+    "doc_date": "not shown",
+    "read_date": "2026-12-26",
+    "read_level": "read"
+   },
+   {
+    "title": "City of Dallas annotated council agenda",
+    "url": "https://citysecretary2.dallascityhall.com/pdf/CC2025/121025AN.pdf",
+    "locator": "items 8, 9, 21, 51, 52, 82",
+    "doc_date": "2025-12-10",
+    "read_date": "2026-12-26",
+    "read_level": "read"
+   }
+  ],
+  "unconfirmed": [
+   "What FTA Circular 4220.1G ch. V sec. 8 (Federal Supply Schedules, p. V-32) says about local recipients: the file is cut off before chapter V"
+  ]
+ },
+ {
+  "id": "gsa-1122",
+  "arrangement": "1122 Program (counter-drug, homeland security, emergency response equipment)",
+  "lead_agency": "Federal (Defense, with GSA as a source); a State Point of Contact runs it in each state",
+  "type": "federal procurement channel",
+  "who_may_join": "States and units of local government as defined in 10 U.S.C. 281(d), only if the state has a certified point of contact.",
+  "what_to_sign": "Orders go through the State Point of Contact, who checks the use and the money.",
+  "who_signs": "State Point of Contact places the order.",
+  "legal_basis_cited": "10 U.S.C. 281 (formerly 381); GSAM 538.7002-10.",
+  "fee": "Not found.",
+  "scope_in": "Equipment suitable for counter-drug, homeland security and emergency response. MAS items and vehicles through GSA.",
+  "scope_out": "Anything else. GSA calls it the most limiting option.",
+  "federal_money_terms": "Not found.",
+  "compliance_duty": "State contact validates approved use and funding.",
+  "member_evidence": "None found for Dallas-Fort Worth.",
+  "quotes": [
+   {
+    "text": "Your state must have a certified SPOC to buy through 1122.",
+    "where": "GSA 1122 page"
+   },
+   {
+    "text": "should contact their designated State point of contact.",
+    "where": "GSAM 538.7002-10"
+   }
+  ],
+  "my_reading": "Treat as unavailable until the Texas point of contact is confirmed.",
+  "sources": [
+   {
+    "title": "GSA 1122 Program page",
+    "url": "https://www.gsa.gov/buy-through-us/purchasing-programs/programs-for-state-and-local-governments/1122-program",
+    "locator": "participation, ordering",
+    "doc_date": "updated 2026-02-18",
+    "read_date": "2026-12-26",
+    "read_level": "read"
+   },
+   {
+    "title": "GSAM subpart 538.70",
+    "url": "https://www.acquisition.gov/gsam/subpart-538.70",
+    "locator": "538.7002-10",
+    "doc_date": "not shown",
+    "read_date": "2026-12-26",
+    "read_level": "read"
+   },
+   {
+    "title": "GSA, Purchasing Resources for State and Local Governments",
+    "url": "https://gsa.gov/system/files/Purchasing%20Resources%20and%20Support%20for%20State%20and%20Local%20Governments.pdf",
+    "locator": "program comparison",
+    "doc_date": "not shown",
+    "read_date": "2026-12-26",
+    "read_level": "read"
+   }
+  ],
+  "unconfirmed": [
+   "Whether Texas has an active certified State Point of Contact and which agency it is (one search, nothing found)"
+  ]
+ },
+ {
+  "id": "hgacbuy",
+  "arrangement": "HGACBuy",
+  "lead_agency": "Houston-Galveston Area Council (Texas regional planning commission); its board awards all contracts",
+  "type": "regional council cooperative, usable statewide and nationally",
+  "who_may_join": "State agencies, counties, municipalities, special districts, other political subdivisions, and nonprofits that provide government services.",
+  "what_to_sign": "Interlocal Contract (ILC), sent by Adobe Sign and countersigned by H-GAC. Renews each year on its own.",
+  "who_signs": "Chief elected or appointed official (signature block); H-GAC Executive Director.",
+  "legal_basis_cited": "Gov't Code ch. 791; contracts bid under Loc. Gov't Code ch. 252. City attorneys' slides also cite Loc. Gov't Code 252.022(a)(12)(C), the exemption for buying through a regional planning commission.",
+  "fee": "No dues. Order processing charge paid by the contractor, except motor vehicles, where it is charged to the customer, collected by the contractor.",
+  "scope_in": "Public safety, public works, motor vehicles, emergency services and communications, professional consulting and temporary staff.",
+  "scope_out": "No engineering or architecture through a purchasing cooperative (791.011(h)). Tex. Gov't Code 791.011(j): over $50,000 of construction-related goods or services through a fee-funded purchasing cooperative needs a written certificate from a person the local government designates, saying plans and specifications are not required or are already prepared. 791.011(h): no engineering or architectural services through a purchasing cooperative.",
+  "federal_money_terms": "HGACBuy says its bidding follows federal rules. But for its pre-qualified contractor pools, a member spending FEMA or other federal money outside an emergency must get its own quotes and also let contractors who are not on the list bid. FTA in 2011 rejected the HGAC catalogue model for buses, and in 2012 barred open-ended co-op contracts without quantities or federal clauses. FEMA separately tells non-state buyers to use any co-op with caution, do their own cost or price analysis, and document how the purchase met federal rules.",
+  "compliance_duty": "On the customer, stated in the handbook, including cost or price analysis above the simplified acquisition threshold.",
+  "member_evidence": "McKinney ISD list (2024), no fee, interlocal. No city or county example opened.",
+  "quotes": [
+   {
+    "text": "members must also allow other interested contractors not on the pre-qualified list to submit a bid",
+    "where": "HGACBuy Procurement Guidance Sheet, 2019-08-29"
+   },
+   {
+    "text": "Customers must conduct their own competition to finalize the procurement process.",
+    "where": "HGACBuy Handbook Part II sec. 3"
+   },
+   {
+    "text": "the Order Processing Charge is levied on the Customer, collected by Contractor, and remitted to H-GAC by Contractor.",
+    "where": "HGACBuy Handbook Part III, motor vehicles"
+   },
+   {
+    "text": "HGAC did not advertise for a finite number of vehicles.",
+    "where": "FTA FAQ, Cooperative Purchase, posted June 2011"
+   },
+   {
+    "text": "grantees may not use cooperative purchasing organizations that award open - ended contracts",
+    "where": "FTA FAQ, Cooperative Purchase, answer posted January 2012"
+   }
+  ],
+  "my_reading": "Good for locally funded trucks and equipment. For federal money it depends on the contract type: a firm-price contract is closer to ready, a pre-qualified pool is only a starting list. The 2011 FTA answer predates the FAST Act and Circular 4220.1G, but nothing found withdraws it.",
+  "sources": [
+   {
+    "title": "HGACBuy Procurement Guidance Sheet (Federal Compliance)",
+    "url": "https://www.hgacbuy.org/getmedia/8ca98ae9-601b-4041-9536-33483c9aeb9a/HGACBuy-Procurement-Guidance-Sheet",
+    "locator": "member solicitation, federal funding (read twice)",
+    "doc_date": "2019-08-29",
+    "read_date": "2026-12-26",
+    "read_level": "read"
+   },
+   {
+    "title": "HGACBuy Contractor and Customer Handbook",
+    "url": "https://hgacbuy.org/getmedia/de0540b4-3aa8-435d-b76c-57d5fd1b36c0/HGACBuy-Contractor-and-Customer-Handbook.pdf",
+    "locator": "Part II secs. 2-5; Part III (read twice)",
+    "doc_date": "v. 12.29.20",
+    "read_date": "2026-12-26",
+    "read_level": "read"
+   },
+   {
+    "title": "HGACBuy ILC form, sample terms",
+    "url": "https://hgacbuy.org/media/hgacbuy/ilc-form/documents/ILC-Form-2019.pdf",
+    "locator": "Preamble, arts. 1, 2, 4, 6",
+    "doc_date": "2019 (from file name)",
+    "read_date": "2026-12-26",
+    "read_level": "read"
+   },
+   {
+    "title": "HGACBuy, Become an End User",
+    "url": "https://hgacbuy.org/join/become-an-end-user",
+    "locator": "eligibility, signing",
+    "doc_date": "not shown",
+    "read_date": "2026-12-26",
+    "read_level": "read"
+   },
+   {
+    "title": "HGACBuy Program Statutes",
+    "url": "https://www.hgacbuy.org/program-statutes",
+    "locator": "statutes",
+    "doc_date": "not shown",
+    "read_date": "2026-12-26",
+    "read_level": "read"
+   },
+   {
+    "title": "HGACBuy FAQ",
+    "url": "https://hgacbuy.org/about/frequently-asked-questions",
+    "locator": "dues",
+    "doc_date": "not shown",
+    "read_date": "2026-12-26",
+    "read_level": "read"
+   },
+   {
+    "title": "HGACBuy OMB Uniform Guidance page",
+    "url": "https://www.hgacbuy.org/omb",
+    "locator": "member duties",
+    "doc_date": "not shown",
+    "read_date": "2026-12-26",
+    "read_level": "read"
+   },
+   {
+    "title": "HGACBuy FEMA funding guidance",
+    "url": "https://www.hgacbuy.org/resources/fema-funding-guidance",
+    "locator": "main text",
+    "doc_date": "not shown",
+    "read_date": "2026-12-26",
+    "read_level": "read"
+   },
+   {
+    "title": "HGACBuy Supplier Fact Sheet 2025-26",
+    "url": "https://www.hgacbuy.org/getmedia/b6fab922-f2e6-48f7-a2f4-0180a59bf196/HGACBuy-Supplier-Fact-Sheet-2025-26.pdf",
+    "locator": "board award, fee",
+    "doc_date": "2025-26",
+    "read_date": "2026-12-26",
+    "read_level": "read"
+   },
+   {
+    "title": "FTA FAQ: Cooperative Purchase",
+    "url": "https://www.transit.dot.gov/procurement/third-party-procurement/cooperative-purchase",
+    "locator": "answers posted June 2011, January 2012, January 2015",
+    "doc_date": "answers 2011-2015",
+    "read_date": "2026-12-26",
+    "read_level": "read"
+   },
+   {
+    "title": "Texas Government Code ch. 791 (Texas Legislature PDF)",
+    "url": "https://tcss.legis.texas.gov/resources/GV/pdf/GV.791.pdf",
+    "locator": "791.003(4), 791.011(d),(h),(j), 791.025",
+    "doc_date": "791.011 last amended eff. 2013-09-01 as shown",
+    "read_date": "2026-12-26",
+    "read_level": "read"
+   },
+   {
+    "title": "Texas City Attorneys Association summer 2026 slides, cooperative purchasing (White, Gomez)",
+    "url": "https://texascityattorneys.org/wp-content/uploads/2026/06/17-SUM26-PDF-Tortured-Procurement-Department-Cooperative-Purchasing-White-Gomez.pdf",
+    "locator": "slides 4, 5, 7, 11-13",
+    "doc_date": "2026-06 (from URL)",
+    "read_date": "2026-12-26",
+    "read_level": "read"
+   },
+   {
+    "title": "McKinney ISD, Cooperatives and Purchasing Groups",
+    "url": "https://www.mckinneyisd.net/wp-content/uploads/2024/02/Cooperatives-and-Purchasing-Groups-022724.pdf",
+    "locator": "table",
+    "doc_date": "2024-02-27",
+    "read_date": "2026-12-26",
+    "read_level": "read"
+   },
+   {
+    "title": "FEMA, Cooperative Purchasing Program page",
+    "url": "https://fema.gov/vi/assistance/public/tools-resources/cooperative-purchasing-program",
+    "locator": "main text",
+    "doc_date": "not shown",
+    "read_date": "2026-12-26",
+    "read_level": "read"
+   }
+  ],
+  "unconfirmed": [
+   "Order processing charge percentage",
+   "Which current HGACBuy contracts are pre-qualified pools"
+  ]
+ },
+ {
+  "id": "buyboard",
+  "arrangement": "BuyBoard (The Local Government Purchasing Cooperative)",
+  "lead_agency": "The Local Government Purchasing Cooperative, an administrative agency of its members, run with the Texas Association of School Boards",
+  "type": "Texas local government cooperative",
+  "who_may_join": "All Texas local governments and political subdivisions. School districts, education cooperatives, community colleges and appraisal districts must also be TASB members.",
+  "what_to_sign": "Interlocal Participation Agreement; a model board resolution is attached.",
+  "who_signs": "Authorized representative; the member warrants that its governing body authorized joining.",
+  "legal_basis_cited": "Gov't Code ch. 791 and Loc. Gov't Code 271.101 et seq.",
+  "fee": "Joining is free. Vendors pay up to 2% of the purchase price; the agreement says members never pay the vendor fee.",
+  "scope_in": "Goods, services and construction-related trades awarded by BuyBoard.",
+  "scope_out": "No architecture or engineering. BuyBoard covers only what it awarded; anything extra is a separate purchase. Tex. Gov't Code 791.011(j): over $50,000 of construction-related goods or services through a fee-funded purchasing cooperative needs a written certificate from a person the local government designates, saying plans and specifications are not required or are already prepared. 791.011(h): no engineering or architectural services through a purchasing cooperative.",
+  "federal_money_terms": "January 2026 advisory: vendor certification forms go into every proposal invitation, but members should not rely on any general claim that a co-op, contract or vendor is 'compliant'. BuyBoard does no cost or price analysis. It points to FEMA's cautions. No FTA statement in it. FEMA separately tells non-state buyers to use any co-op with caution, do their own cost or price analysis, and document how the purchase met federal rules.",
+  "compliance_duty": "On the federal award recipient, stated outright.",
+  "member_evidence": "Collin County order 2025-598-06-23, BuyBoard 710-23. City of Dallas 2025-12-10 items 8 and 21.",
+  "quotes": [
+   {
+    "text": "relying on any general statement that a purchasing cooperative, contract, or vendor is \"compliant\"",
+    "where": "BuyBoard, Purchasing with Federal Funds advisory v. 1.05.2026, p. 2"
+   },
+   {
+    "text": "may be up to two percent (2%) of the purchase price paid by Cooperative Members.",
+    "where": "Interlocal Participation Agreement II.5"
+   },
+   {
+    "text": "YOU MAY NOT PROCURE ARCHITECTURAL OR ENGINEERING SERVICES THROUGH A BUYBOARD CONTRACT.",
+    "where": "BuyBoard construction advisory p. 2"
+   },
+   {
+    "text": "must designate a person to certify in writing that the project does not require the preparation of plans",
+    "where": "BuyBoard construction advisory p. 3"
+   }
+  ],
+  "my_reading": "The clearest member guidance of the group. Its own advisory answers the question a listing badge would dodge: 'EDGAR-ready' describes the solicitation, not the member's purchase.",
+  "sources": [
+   {
+    "title": "BuyBoard advisory: Purchasing with Federal Funds",
+    "url": "https://assets-us-01.kc-usercontent.com:443/37044744-256f-009a-8039-e00bdaabaf39/77344d0f-0969-4ad9-8fce-fafdf5fd9ad3/BuyBoard%20Advisory-Purchasing%20with%20Federal%20Funds.%20v.1.05.2026.pdf",
+    "locator": "pp. 1-3, Appendix A (read twice)",
+    "doc_date": "2026-01-05",
+    "read_date": "2026-12-26",
+    "read_level": "read"
+   },
+   {
+    "title": "BuyBoard Interlocal Participation Agreement (Texas)",
+    "url": "https://assets-us-01.kc-usercontent.com:443/37044744-256f-009a-8039-e00bdaabaf39/e06a3b0a-2f78-412f-9139-cd8fe3745bb7/Interlocal%20Participation%20Agreement.pdf",
+    "locator": "Recitals, II.4, II.5, II.10, III.2",
+    "doc_date": "form revised 2008-01-23",
+    "read_date": "2026-12-26",
+    "read_level": "read"
+   },
+   {
+    "title": "BuyBoard construction-related advisory",
+    "url": "https://www.buyboard.com/Vendor/documents/buyboard_construction-related_advisory.pdf",
+    "locator": "pp. 2-4",
+    "doc_date": "revised 2017-01-17",
+    "read_date": "2026-12-26",
+    "read_level": "read"
+   },
+   {
+    "title": "BuyBoard, How to Join (Texas)",
+    "url": "https://www.buyboard.com/texas/how-to-join",
+    "locator": "who may join, cost",
+    "doc_date": "not shown",
+    "read_date": "2026-12-26",
+    "read_level": "read"
+   },
+   {
+    "title": "Texas Government Code ch. 791 (Texas Legislature PDF)",
+    "url": "https://tcss.legis.texas.gov/resources/GV/pdf/GV.791.pdf",
+    "locator": "791.003(4), 791.011(d),(h),(j), 791.025",
+    "doc_date": "791.011 last amended eff. 2013-09-01 as shown",
+    "read_date": "2026-12-26",
+    "read_level": "read"
+   },
+   {
+    "title": "Collin County court order 2025-598-06-23",
+    "url": "https://eagenda.collincountytx.gov/docs/2025/CC/20250623_3102/58226%5F598%20%2D%2058226%2Epdf",
+    "locator": "order",
+    "doc_date": "2025-06-23",
+    "read_date": "2026-12-26",
+    "read_level": "read"
+   },
+   {
+    "title": "City of Dallas annotated council agenda",
+    "url": "https://citysecretary2.dallascityhall.com/pdf/CC2025/121025AN.pdf",
+    "locator": "items 8, 9, 21, 51, 52, 82",
+    "doc_date": "2025-12-10",
+    "read_date": "2026-12-26",
+    "read_level": "read"
+   },
+   {
+    "title": "City of Dallas Procurement Accountability Report",
+    "url": "https://dallascityhall.com/government/citymanager/Documents/Council%20Materials/Procurement%20Accountability%20Report%20April%202026.pdf",
+    "locator": "body",
+    "doc_date": "April 2026",
+    "read_date": "2026-12-26",
+    "read_level": "read"
+   },
+   {
+    "title": "FEMA, Cooperative Purchasing Program page",
+    "url": "https://fema.gov/vi/assistance/public/tools-resources/cooperative-purchasing-program",
+    "locator": "main text",
+    "doc_date": "not shown",
+    "read_date": "2026-12-26",
+    "read_level": "read"
+   }
+  ],
+  "unconfirmed": [
+   "Whether a 2008 agreement form is still the one signed today (it is the one linked now)"
+  ]
+ },
+ {
+  "id": "tips",
+  "arrangement": "TIPS (The Interlocal Purchasing System)",
+  "lead_agency": "Region 8 Education Service Center (Texas)",
+  "type": "education service center cooperative",
+  "who_may_join": "Public entities and qualifying nonprofits; Texas bodies use the Texas interlocal, not the online agreement for other states.",
+  "what_to_sign": "Texas Interlocal Agreement.",
+  "who_signs": "Authorized signer; form says the entity's governing board must approve.",
+  "legal_basis_cited": "Gov't Code ch. 791; Educ. Code 8.002.",
+  "fee": "No member fee in the agreement; TIPS collects fees from vendors (rate not stated).",
+  "scope_in": "Goods, services and construction (TIPS has a construction section).",
+  "scope_out": "Tex. Gov't Code 791.011(j): over $50,000 of construction-related goods or services through a fee-funded purchasing cooperative needs a written certificate from a person the local government designates, saying plans and specifications are not required or are already prepared. 791.011(h): no engineering or architectural services through a purchasing cooperative.",
+  "federal_money_terms": "2020 letter lists contracts one by one and marks a vendor 'No' where it is not EDGAR compliant. TIPS does no cost or price analysis at $250,000 or more. No FTA statement found. FEMA separately tells non-state buyers to use any co-op with caution, do their own cost or price analysis, and document how the purchase met federal rules.",
+  "compliance_duty": "On the member, stated outright.",
+  "member_evidence": "Dallas County 2026-08-18: TIPS 230105 (cameras) and 24010402 (fence). City of Dallas April 2026 report: HVAC controls. Collin County 2021-01-11: TIPS 200105.",
+  "quotes": [
+   {
+    "text": "It is always up to the TIPS Member entity to ensure that TIPS practices meet their needs for any procurement.",
+    "where": "TIPS Information Guidance, introduction"
+   },
+   {
+    "text": "this TIPS certification cannot relieve Members of federal requirements that cannot reasonably be performed by cooperatives.",
+    "where": "TIPS EDGAR Compliance Document 2020"
+   },
+   {
+    "text": "The state of Texas requires an Interlocal Agreement be approved by the respective entities governing board.",
+    "where": "TIPS Texas Interlocal Agreement"
+   }
+  ],
+  "my_reading": "Federal readiness at TIPS is a contract-by-contract, vendor-by-vendor flag, so a 'TIPS' tag alone is not enough.",
+  "sources": [
+   {
+    "title": "TIPS Texas Interlocal Agreement",
+    "url": "https://tipsweb-prod.s3.us-east-2.amazonaws.com/assets/documents/docs/Texas_Interlocal_Agreement.pdf",
+    "locator": "whole form (tips-usa.com redirects here)",
+    "doc_date": "revised 2017-02-27",
+    "read_date": "2026-12-26",
+    "read_level": "read"
+   },
+   {
+    "title": "TIPS EDGAR Compliance Document 2020",
+    "url": "https://tipsweb-prod.s3.us-east-2.amazonaws.com/assets/documents/docs/EDGAR%20Compliance%20Document%202020.pdf",
+    "locator": "letter (tips-usa.com redirects here)",
+    "doc_date": "2020",
+    "read_date": "2026-12-26",
+    "read_level": "read"
+   },
+   {
+    "title": "TIPS Information Guidance, Entities Purchasing",
+    "url": "https://tipsweb-prod.s3.us-east-2.amazonaws.com/assets/documents/docs/edgar/TIPS_Information_Guidance_Entities_Purchasing.pdf",
+    "locator": "introduction (tips-usa.com redirects here)",
+    "doc_date": "not shown",
+    "read_date": "2026-12-26",
+    "read_level": "read"
+   },
+   {
+    "title": "TIPS, other states' entities",
+    "url": "https://www.tips-usa.com/membership/other-states-entities",
+    "locator": "agreement terms",
+    "doc_date": "not shown",
+    "read_date": "2026-12-26",
+    "read_level": "read"
+   },
+   {
+    "title": "TIPS FAQ",
+    "url": "https://tips-usa.com/faq.cfm",
+    "locator": "lead agency",
+    "doc_date": "not shown",
+    "read_date": "2026-12-26",
+    "read_level": "read"
+   },
+   {
+    "title": "Texas Government Code ch. 791 (Texas Legislature PDF)",
+    "url": "https://tcss.legis.texas.gov/resources/GV/pdf/GV.791.pdf",
+    "locator": "791.003(4), 791.011(d),(h),(j), 791.025",
+    "doc_date": "791.011 last amended eff. 2013-09-01 as shown",
+    "read_date": "2026-12-26",
+    "read_level": "read"
+   },
+   {
+    "title": "Dallas County Commissioners Court agenda",
+    "url": "https://www.dallascounty.org/Assets/uploads/docs/county-clerk/official-legal-notices/08-18-2026%20Dallas%20County%20Commissioners%20Court%20Agenda.pdf",
+    "locator": "section K items 2-8",
+    "doc_date": "2026-08-18",
+    "read_date": "2026-12-26",
+    "read_level": "read"
+   },
+   {
+    "title": "City of Dallas Procurement Accountability Report",
+    "url": "https://dallascityhall.com/government/citymanager/Documents/Council%20Materials/Procurement%20Accountability%20Report%20April%202026.pdf",
+    "locator": "body",
+    "doc_date": "April 2026",
+    "read_date": "2026-12-26",
+    "read_level": "read"
+   },
+   {
+    "title": "Collin County minutes of 2021-01-11",
+    "url": "https://eagenda.collincountytx.gov/docs/2021/CC/20210201_2591/49735_107%20-%2049735.pdf",
+    "locator": "consent item",
+    "doc_date": "2021-01-11",
+    "read_date": "2026-12-26",
+    "read_level": "read"
+   },
+   {
+    "title": "FEMA, Cooperative Purchasing Program page",
+    "url": "https://fema.gov/vi/assistance/public/tools-resources/cooperative-purchasing-program",
+    "locator": "main text",
+    "doc_date": "not shown",
+    "read_date": "2026-12-26",
+    "read_level": "read"
+   }
+  ],
+  "unconfirmed": [
+   "Vendor fee rate",
+   "Whether the 2017 form and 2020 letter are the current versions",
+   "FAQ answers (page shows questions only)"
+  ]
+ },
+ {
+  "id": "choice-partners",
+  "arrangement": "Choice Partners",
+  "lead_agency": "Harris County Department of Education; its board of trustees awards contracts in public meetings",
+  "type": "Texas education agency cooperative",
+  "who_may_join": "Schools, colleges, municipalities, counties, state agencies and nonprofits.",
+  "what_to_sign": "Interlocal contract with HCDE; registration for access.",
+  "who_signs": "Organization and governing board of the governmental entity.",
+  "legal_basis_cited": "Gov't Code title 7 (ch. 791); Loc. Gov't Code chs. 252, 262, 271; Educ. Code 44.031; job order contracting under Gov't Code ch. 2269.",
+  "fee": "Members pay nothing. Vendors pay a small percentage set in their contract.",
+  "scope_in": "Facilities, building trades, job order contracting and other goods and services.",
+  "scope_out": "Tex. Gov't Code 791.011(j): over $50,000 of construction-related goods or services through a fee-funded purchasing cooperative needs a written certificate from a person the local government designates, saying plans and specifications are not required or are already prepared. 791.011(h): no engineering or architectural services through a purchasing cooperative.",
+  "federal_money_terms": "Says it follows 2 CFR 200 for every procurement so members may spend federal money on any of its contracts. No FTA statement found. FEMA separately tells non-state buyers to use any co-op with caution, do their own cost or price analysis, and document how the purchase met federal rules.",
+  "compliance_duty": "No plain statement of the member's residual federal duty found on the pages read.",
+  "member_evidence": "Collin County minutes of 2019-10-21: Choice Partners 18-072KC-06. McKinney ISD list (2024).",
+  "quotes": [
+   {
+    "text": "to ensure that Choice members may use Choice Partners' cooperative contracts when using federal funds.",
+    "where": "Choice Partners FAQ 5"
+   },
+   {
+    "text": "There is no charge to client members to join Choice Partners.",
+    "where": "Choice Partners FAQ 4"
+   },
+   {
+    "text": "Organizations and governing boards of governmental entities shall sign an interlocal contract,",
+    "where": "Choice Partners FAQ 10"
+   },
+   {
+    "text": "Contracts are solely awarded by the HCDE Board of Trustees at a public meeting",
+    "where": "CP Procurement Process sec. 6"
+   }
+  ],
+  "my_reading": "The broadest federal-readiness claim of the group, and the one with the least said about what the member must still do. 2 CFR 200 still leaves the cost or price analysis and the grant's own clauses to the buyer.",
+  "sources": [
+   {
+    "title": "Choice Partners FAQ",
+    "url": "https://www.choicepartners.org/frequently-asked-questions",
+    "locator": "FAQs 3-6, 8, 10, 14 (read twice)",
+    "doc_date": "not shown",
+    "read_date": "2026-12-26",
+    "read_level": "read"
+   },
+   {
+    "title": "Choice Partners Procurement Process",
+    "url": "https://www.choicepartners.org/assets/uploads/files/CP%20Procurement%20Process_032923(1).pdf",
+    "locator": "secs. 2c, 6, 7",
+    "doc_date": "2023-03-29 (from file name)",
+    "read_date": "2026-12-26",
+    "read_level": "read"
+   },
+   {
+    "title": "Choice Partners, All-in-One Cooperative",
+    "url": "https://www.choicepartners.org/all-in-one-cooperative",
+    "locator": "who may join",
+    "doc_date": "not shown",
+    "read_date": "2026-12-26",
+    "read_level": "read"
+   },
+   {
+    "title": "Texas Government Code ch. 791 (Texas Legislature PDF)",
+    "url": "https://tcss.legis.texas.gov/resources/GV/pdf/GV.791.pdf",
+    "locator": "791.003(4), 791.011(d),(h),(j), 791.025",
+    "doc_date": "791.011 last amended eff. 2013-09-01 as shown",
+    "read_date": "2026-12-26",
+    "read_level": "read"
+   },
+   {
+    "title": "Collin County Commissioners Court minutes of 2019-10-21 (filed by order 2020-605-07-06)",
+    "url": "https://eagenda.collincountytx.gov/docs/2020/CC/20200706_2499/48644_605%20-%2048644.pdf",
+    "locator": "consent agenda items",
+    "doc_date": "2019-10-21",
+    "read_date": "2026-12-26",
+    "read_level": "read"
+   },
+   {
+    "title": "McKinney ISD, Cooperatives and Purchasing Groups",
+    "url": "https://www.mckinneyisd.net/wp-content/uploads/2024/02/Cooperatives-and-Purchasing-Groups-022724.pdf",
+    "locator": "table",
+    "doc_date": "2024-02-27",
+    "read_date": "2026-12-26",
+    "read_level": "read"
+   },
+   {
+    "title": "FEMA, Cooperative Purchasing Program page",
+    "url": "https://fema.gov/vi/assistance/public/tools-resources/cooperative-purchasing-program",
+    "locator": "main text",
+    "doc_date": "not shown",
+    "read_date": "2026-12-26",
+    "read_level": "read"
+   }
+  ],
+  "unconfirmed": [
+   "Interlocal form text and vendor fee percentage"
+  ]
+ },
+ {
+  "id": "sourcewell",
+  "arrangement": "Sourcewell",
+  "lead_agency": "Sourcewell, a Minnesota service cooperative and local government unit; it bids and awards itself",
+  "type": "out-of-state government cooperative",
+  "who_may_join": "Government and education bodies anywhere, plus eligible nonprofits.",
+  "what_to_sign": "Free participation agreement, or a joint-powers or interlocal agreement.",
+  "who_signs": "Not stated on the pages read.",
+  "legal_basis_cited": "Minn. Stat. 123A.21 and 471.59. For Texas buyers, Loc. Gov't Code 271.102 allows a co-op 'of this state or another state'.",
+  "fee": "Free to join. Suppliers pay an administrative fee; a 2019 solicitation called 2% typical.",
+  "scope_in": "Vehicles, heavy equipment, fleet cards, facilities, technology and more.",
+  "scope_out": "Tex. Gov't Code 791.011(j): over $50,000 of construction-related goods or services through a fee-funded purchasing cooperative needs a written certificate from a person the local government designates, saying plans and specifications are not required or are already prepared. 791.011(h): no engineering or architectural services through a purchasing cooperative. Whether (j) reaches a contract joined under ch. 271 rather than ch. 791 is not settled by the text.",
+  "federal_money_terms": "No current general statement on federal suitability found. FTA money: FTA said on 2025-01-16 that interstate purchasing schedules are generally ineligible for FTA funding, and that buying across state lines from cooperative procurement contracts is allowed only for rolling stock and related equipment. FTA also ruled in 2013 that a Minnesota state schedule could not be used by out-of-state transit buyers. FEMA separately tells non-state buyers to use any co-op with caution, do their own cost or price analysis, and document how the purchase met federal rules.",
+  "compliance_duty": "On the participating agency, stated outright, including specific funding requirements.",
+  "member_evidence": "City of Dallas 2025-12-10 item 82: Sourcewell 010720-AXN. Collin County order of 2024-07-08: 070121-JHN; 2021 minutes: 080620-WEX.",
+  "quotes": [
+   {
+    "text": "Each participating entity is responsible for determining whether and how it may use a Sourcewell-awarded contract.",
+    "where": "Sourcewell compliance and legal page"
+   },
+   {
+    "text": "Sourcewell is funded by administrative fees paid by suppliers.",
+    "where": "Reference Guide 09/25 p. 5"
+   },
+   {
+    "text": "or another state or with a local cooperative organization of this state or another state.",
+    "where": "Loc. Gov't Code 271.102(a)"
+   },
+   {
+    "text": "Interstate purchasing schedules generally are ineligible for FTA funding",
+    "where": "90 Fed. Reg. 4845 (FR 2025-00992)"
+   },
+   {
+    "text": "FTA declines to extend the use of interstate cooperative procurement contracts to non-rolling stock purchases.",
+    "where": "90 Fed. Reg. 4845 (FR 2025-00992)"
+   },
+   {
+    "text": "FTA grantees located outside of a State's borders are not permitted to purchase from that State's schedule.",
+    "where": "FTA Chief Counsel letter, 2013-07-08"
+   }
+  ],
+  "my_reading": "Fine for local money in Texas under 271.102. For a transit agency or a city spending FTA money, treat as unsuitable unless it is rolling stock or related equipment bought from a contract that meets FAST Act section 3019. The FTA statements name interstate schedules in general, not Sourcewell.",
+  "sources": [
+   {
+    "title": "Sourcewell compliance and legal",
+    "url": "https://sourcewell-mn.gov/compliance-legal",
+    "locator": "participating agency duty",
+    "doc_date": "not shown",
+    "read_date": "2026-12-26",
+    "read_level": "read"
+   },
+   {
+    "title": "Sourcewell Cooperative Purchasing Reference Guide",
+    "url": "https://www.sourcewell-mn.gov/sites/default/files/2025-10-29/CP_Reference_Guide_0925_web.pdf",
+    "locator": "pp. 3, 5",
+    "doc_date": "2025-09",
+    "read_date": "2026-12-26",
+    "read_level": "read"
+   },
+   {
+    "title": "Sourcewell establishment, authority and governance",
+    "url": "https://www.sourcewell-mn.gov/sites/default/files/2026-02-05/SW-EstAuthGOVCPJP_Jan2026.pdf",
+    "locator": "pp. 1-2",
+    "doc_date": "2026-01",
+    "read_date": "2026-12-26",
+    "read_level": "read"
+   },
+   {
+    "title": "Sourcewell RFP 050819 Scoreboards",
+    "url": "https://files.sourcewell.org/public/Shared%20Documents/Solicitations/General/050819-10279/Solicitation%20Documents/RFP%20050819%20Scoreboards_1.pdf",
+    "locator": "6.29.4 fee",
+    "doc_date": "2019",
+    "read_date": "2026-12-26",
+    "read_level": "read"
+   },
+   {
+    "title": "Sourcewell FAQ",
+    "url": "https://www.sourcewell-mn.gov/frequently-asked-questions",
+    "locator": "disclaimer; answers not shown",
+    "doc_date": "not shown",
+    "read_date": "2026-12-26",
+    "read_level": "read"
+   },
+   {
+    "title": "Tex. Loc. Gov't Code 271.102 (public.law copy of statute)",
+    "url": "https://texas.public.law/statutes/tex._local_gov't_code_section_271.102",
+    "locator": "271.102(a)-(c)",
+    "doc_date": "amended eff. 2015-05-29; site verified 2025-05-26",
+    "read_date": "2026-12-26",
+    "read_level": "read"
+   },
+   {
+    "title": "FTA, notice of final circulars incl. 4220.1G, Federal Register",
+    "url": "https://govinfo.gov/content/pkg/FR-2025-01-16/pdf/2025-00992.pdf",
+    "locator": "p. 4845, Chapter V responses",
+    "doc_date": "2025-01-16",
+    "read_date": "2026-12-26",
+    "read_level": "read"
+   },
+   {
+    "title": "FTA Chief Counsel letter on Minnesota CPV contract",
+    "url": "https://www.transit.dot.gov/sites/fta.dot.gov/files/docs/MinnesotaDecision_0.pdf",
+    "locator": "conclusion",
+    "doc_date": "2013-07-08",
+    "read_date": "2026-12-26",
+    "read_level": "read"
+   },
+   {
+    "title": "City of Dallas annotated council agenda",
+    "url": "https://citysecretary2.dallascityhall.com/pdf/CC2025/121025AN.pdf",
+    "locator": "items 8, 9, 21, 51, 52, 82",
+    "doc_date": "2025-12-10",
+    "read_date": "2026-12-26",
+    "read_level": "read"
+   },
+   {
+    "title": "Collin County court order, chiller rental",
+    "url": "https://eagenda.collincountytx.gov/docs/2024/CC/20240708_2980/56239_623%20-%2056239.pdf",
+    "locator": "order",
+    "doc_date": "2024-07-08",
+    "read_date": "2026-12-26",
+    "read_level": "read"
+   },
+   {
+    "title": "Collin County minutes of 2021-07-12",
+    "url": "https://eagenda.collincountytx.gov/docs/2021/CC/20210802_2667/50646_740%20-%2050646.pdf",
+    "locator": "consent item",
+    "doc_date": "2021-07-12",
+    "read_date": "2026-12-26",
+    "read_level": "read"
+   },
+   {
+    "title": "FEMA, Cooperative Purchasing Program page",
+    "url": "https://fema.gov/vi/assistance/public/tools-resources/cooperative-purchasing-program",
+    "locator": "main text",
+    "doc_date": "not shown",
+    "read_date": "2026-12-26",
+    "read_level": "read"
+   }
+  ],
+  "unconfirmed": [
+   "Sourcewell's own answer on federal funds (FAQ answers do not load)",
+   "Text of the participation agreement"
+  ]
+ },
+ {
+  "id": "omnia",
+  "arrangement": "OMNIA Partners, Public Sector",
+  "lead_agency": "OMNIA is a private company. A lead public agency bids each contract, e.g. Region 4 Education Service Center (Texas)",
+  "type": "privately run national co-op with public lead agencies",
+  "who_may_join": "States, cities, counties, schools, nonprofits and others that register.",
+  "what_to_sign": "Master Intergovernmental Cooperative Purchasing Agreement, accepted by online registration or by signature.",
+  "who_signs": "Not named; online registration alone makes it effective.",
+  "legal_basis_cited": "Agreement cites the buyer's own federal, state and local law, no Texas section. City attorneys' slides place it under Loc. Gov't Code ch. 271 subch. F.",
+  "fee": "No cost to agencies. Supplier fee not stated in what was read.",
+  "scope_in": "Wide: facilities, roofing job order work, HVAC, supplies, technology, security.",
+  "scope_out": "Tex. Gov't Code 791.011(j): over $50,000 of construction-related goods or services through a fee-funded purchasing cooperative needs a written certificate from a person the local government designates, saying plans and specifications are not required or are already prepared. 791.011(h): no engineering or architectural services through a purchasing cooperative. Whether (j) reaches a subch. F contract is not settled by the text.",
+  "federal_money_terms": "Says most lead agencies plan for federal and grant rules, and tells the buyer to check each contract's documents. FTA money: FTA said on 2025-01-16 that interstate purchasing schedules are generally ineligible for FTA funding, and that buying across state lines from cooperative procurement contracts is allowed only for rolling stock and related equipment. Whether a Region 4 (Texas) contract used by a Texas agency counts as interstate is not addressed. FEMA separately tells non-state buyers to use any co-op with caution, do their own cost or price analysis, and document how the purchase met federal rules.",
+  "compliance_duty": "On the agency: OMNIA disclaims any assurance.",
+  "member_evidence": "Dallas County 2026-08-18: OMNIA 2023003495. City of Dallas April 2026 report. Collin County minutes 2019-10-21: R150801.",
+  "quotes": [
+   {
+    "text": "OMNIA Partners does not provide any assurances to participating agencies that the processes utilized by lead agencies meet",
+    "where": "OMNIA federal and grant funding page"
+   },
+   {
+    "text": "Your entity should review the contract documents to verify it encompasses the necessary language your entity needs.",
+    "where": "OMNIA federal and grant funding page"
+   },
+   {
+    "text": "by either registering on the OMNIA Partners website",
+    "where": "OMNIA MICPA, preamble"
+   },
+   {
+    "text": "Interstate purchasing schedules generally are ineligible for FTA funding",
+    "where": "90 Fed. Reg. 4845 (FR 2025-00992)"
+   }
+  ],
+  "my_reading": "Two checks per contract: who the lead agency was, and whether its solicitation carried federal clauses. Click-through registration sits awkwardly with 791.011(d)(1), which wants governing-body approval of an interlocal; under 271.102 an agreement 'may' be signed. Get local sign-off on record either way.",
+  "sources": [
+   {
+    "title": "OMNIA federal and grant funding page",
+    "url": "https://www.omniapartners.com/resources/public-sector-resources/federal-grant-funding",
+    "locator": "disclaimer (read twice)",
+    "doc_date": "not shown",
+    "read_date": "2026-12-26",
+    "read_level": "read"
+   },
+   {
+    "title": "OMNIA MICPA (Tillamook County packet)",
+    "url": "https://www.tillamookcounty.gov/sites/default/files/fileattachments/board_of_county_commissioners/meeting/87783/10._micpa_2023.01.30_1.pdf",
+    "locator": "preamble, paras. 2, 10, 12",
+    "doc_date": "2023-01-30 (from file name)",
+    "read_date": "2026-12-26",
+    "read_level": "read"
+   },
+   {
+    "title": "OMNIA agency FAQ sheet",
+    "url": "https://info.businessolver.com/hubfs/OMNIA/OMNIA%20Partners%20Public%20Sector%20FAQ%20Sheet_AgencyFacing_Rebranded.pdf",
+    "locator": "cost, eligibility",
+    "doc_date": "not shown",
+    "read_date": "2026-12-26",
+    "read_level": "read"
+   },
+   {
+    "title": "Region 4 ESC RFP 23-04 summary (Collin County packet)",
+    "url": "https://eagenda.collincountytx.gov/docs/2025/CC/20250811_3124/58491%5FR230402%5FRL%5FNRP%5FRoofing%5F%5F%5FJOC%5FEXS%2Epdf",
+    "locator": "lead agency, federal certifications",
+    "doc_date": "2025-08-11 packet",
+    "read_date": "2026-12-26",
+    "read_level": "read"
+   },
+   {
+    "title": "OMNIA and Region 4",
+    "url": "https://www.omniapartners.com/resources/public-sector-resources/contracting-process/region-4",
+    "locator": "lead agency role",
+    "doc_date": "not shown",
+    "read_date": "2026-12-26",
+    "read_level": "read"
+   },
+   {
+    "title": "FTA, notice of final circulars incl. 4220.1G, Federal Register",
+    "url": "https://govinfo.gov/content/pkg/FR-2025-01-16/pdf/2025-00992.pdf",
+    "locator": "p. 4845, Chapter V responses",
+    "doc_date": "2025-01-16",
+    "read_date": "2026-12-26",
+    "read_level": "read"
+   },
+   {
+    "title": "Texas Government Code ch. 791 (Texas Legislature PDF)",
+    "url": "https://tcss.legis.texas.gov/resources/GV/pdf/GV.791.pdf",
+    "locator": "791.003(4), 791.011(d),(h),(j), 791.025",
+    "doc_date": "791.011 last amended eff. 2013-09-01 as shown",
+    "read_date": "2026-12-26",
+    "read_level": "read"
+   },
+   {
+    "title": "Tex. Loc. Gov't Code 271.102 (public.law copy of statute)",
+    "url": "https://texas.public.law/statutes/tex._local_gov't_code_section_271.102",
+    "locator": "271.102(a)-(c)",
+    "doc_date": "amended eff. 2015-05-29; site verified 2025-05-26",
+    "read_date": "2026-12-26",
+    "read_level": "read"
+   },
+   {
+    "title": "Texas City Attorneys Association summer 2026 slides, cooperative purchasing (White, Gomez)",
+    "url": "https://texascityattorneys.org/wp-content/uploads/2026/06/17-SUM26-PDF-Tortured-Procurement-Department-Cooperative-Purchasing-White-Gomez.pdf",
+    "locator": "slides 4, 5, 7, 11-13",
+    "doc_date": "2026-06 (from URL)",
+    "read_date": "2026-12-26",
+    "read_level": "read"
+   },
+   {
+    "title": "Dallas County Commissioners Court agenda",
+    "url": "https://www.dallascounty.org/Assets/uploads/docs/county-clerk/official-legal-notices/08-18-2026%20Dallas%20County%20Commissioners%20Court%20Agenda.pdf",
+    "locator": "section K items 2-8",
+    "doc_date": "2026-08-18",
+    "read_date": "2026-12-26",
+    "read_level": "read"
+   },
+   {
+    "title": "City of Dallas Procurement Accountability Report",
+    "url": "https://dallascityhall.com/government/citymanager/Documents/Council%20Materials/Procurement%20Accountability%20Report%20April%202026.pdf",
+    "locator": "body",
+    "doc_date": "April 2026",
+    "read_date": "2026-12-26",
+    "read_level": "read"
+   },
+   {
+    "title": "Collin County Commissioners Court minutes of 2019-10-21 (filed by order 2020-605-07-06)",
+    "url": "https://eagenda.collincountytx.gov/docs/2020/CC/20200706_2499/48644_605%20-%2048644.pdf",
+    "locator": "consent agenda items",
+    "doc_date": "2019-10-21",
+    "read_date": "2026-12-26",
+    "read_level": "read"
+   },
+   {
+    "title": "FEMA, Cooperative Purchasing Program page",
+    "url": "https://fema.gov/vi/assistance/public/tools-resources/cooperative-purchasing-program",
+    "locator": "main text",
+    "doc_date": "not shown",
+    "read_date": "2026-12-26",
+    "read_level": "read"
+   }
+  ],
+  "unconfirmed": [
+   "OMNIA's supplier fee",
+   "OMNIA's Texas legal citation (its state page shows none)"
+  ]
+ },
+ {
+  "id": "1gpa",
+  "arrangement": "1GPA (1 Government Procurement Alliance)",
+  "lead_agency": "Named lead agencies bid each contract. Exhibit A (2021) lists Deer Park ISD in Texas, Portland Public Schools, and Arizona bodies; 1GPA administers",
+  "type": "privately administered co-op with public lead agencies",
+  "who_may_join": "School districts, charter and private schools, universities and colleges, and other public bodies.",
+  "what_to_sign": "Membership Agreement, which serves as the interlocal for governmental bodies.",
+  "who_signs": "Authorized signer of the participating entity.",
+  "legal_basis_cited": "Interlocal or intergovernmental agreement in general terms; bids follow the lead agency's own state law.",
+  "fee": "Free. Vendor fee not stated in what was read.",
+  "scope_in": "Not read in detail.",
+  "scope_out": "Tex. Gov't Code 791.011(j): over $50,000 of construction-related goods or services through a fee-funded purchasing cooperative needs a written certificate from a person the local government designates, saying plans and specifications are not required or are already prepared. 791.011(h): no engineering or architectural services through a purchasing cooperative.",
+  "federal_money_terms": "May 2023 letter says every procurement follows the Uniform Guidance, vendors certify, and FEMA terms are covered. No FTA mention. FTA money: FTA said on 2025-01-16 that interstate purchasing schedules are generally ineligible for FTA funding, and that buying across state lines from cooperative procurement contracts is allowed only for rolling stock and related equipment. FEMA separately tells non-state buyers to use any co-op with caution, do their own cost or price analysis, and document how the purchase met federal rules.",
+  "compliance_duty": "On the member, stated outright.",
+  "member_evidence": "McKinney ISD list (2024). No Dallas-Fort Worth city or county example found.",
+  "quotes": [
+   {
+    "text": "the 1GPA member is ultimately responsible for compliance with certain applicable requirements",
+    "where": "1GPA letter, 2023-05-10"
+   },
+   {
+    "text": "There shall be no charge to the Participating Entity for membership in 1GPA.",
+    "where": "1GPA Membership Agreement"
+   },
+   {
+    "text": "1GPA shall conduct all procurement in strict accordance with the procurement laws applicable to the Lead Agency.",
+    "where": "1GPA Membership Agreement (Galveston ISD, 2022)"
+   }
+  ],
+  "my_reading": "Check the lead agency on each contract. An Arizona-led contract was bid under Arizona law; Texas lets a local government join, but a grant file should show that competition.",
+  "sources": [
+   {
+    "title": "1GPA letter of compliance, 2 CFR 200 and FEMA",
+    "url": "https://1gpa.org/wp-content/uploads/2023/01/Letter-of-Compliance-2-CFR-Part-200-and-FEMA.pdf",
+    "locator": "letter",
+    "doc_date": "2023-05-10",
+    "read_date": "2026-12-26",
+    "read_level": "read"
+   },
+   {
+    "title": "1GPA membership agreement",
+    "url": "https://1gpa.org/membership-agreement/print-agreement/",
+    "locator": "para. 3.5, fee",
+    "doc_date": "not shown",
+    "read_date": "2026-12-26",
+    "read_level": "read"
+   },
+   {
+    "title": "1GPA membership agreement, Galveston ISD",
+    "url": "https://meetings.boardbook.org/Documents/DownloadPDF/ba97636a-de30-4830-be81-95716eb758f3?org=1941",
+    "locator": "agreement, Exhibit A",
+    "doc_date": "2022-03-30",
+    "read_date": "2026-12-26",
+    "read_level": "read"
+   },
+   {
+    "title": "1GPA FAQ",
+    "url": "https://1gpa.org/about-us/faq/",
+    "locator": "who may join, cost",
+    "doc_date": "not shown",
+    "read_date": "2026-12-26",
+    "read_level": "read"
+   },
+   {
+    "title": "Texas Government Code ch. 791 (Texas Legislature PDF)",
+    "url": "https://tcss.legis.texas.gov/resources/GV/pdf/GV.791.pdf",
+    "locator": "791.003(4), 791.011(d),(h),(j), 791.025",
+    "doc_date": "791.011 last amended eff. 2013-09-01 as shown",
+    "read_date": "2026-12-26",
+    "read_level": "read"
+   },
+   {
+    "title": "Tex. Loc. Gov't Code 271.102 (public.law copy of statute)",
+    "url": "https://texas.public.law/statutes/tex._local_gov't_code_section_271.102",
+    "locator": "271.102(a)-(c)",
+    "doc_date": "amended eff. 2015-05-29; site verified 2025-05-26",
+    "read_date": "2026-12-26",
+    "read_level": "read"
+   },
+   {
+    "title": "FTA, notice of final circulars incl. 4220.1G, Federal Register",
+    "url": "https://govinfo.gov/content/pkg/FR-2025-01-16/pdf/2025-00992.pdf",
+    "locator": "p. 4845, Chapter V responses",
+    "doc_date": "2025-01-16",
+    "read_date": "2026-12-26",
+    "read_level": "read"
+   },
+   {
+    "title": "McKinney ISD, Cooperatives and Purchasing Groups",
+    "url": "https://www.mckinneyisd.net/wp-content/uploads/2024/02/Cooperatives-and-Purchasing-Groups-022724.pdf",
+    "locator": "table",
+    "doc_date": "2024-02-27",
+    "read_date": "2026-12-26",
+    "read_level": "read"
+   },
+   {
+    "title": "FEMA, Cooperative Purchasing Program page",
+    "url": "https://fema.gov/vi/assistance/public/tools-resources/cooperative-purchasing-program",
+    "locator": "main text",
+    "doc_date": "not shown",
+    "read_date": "2026-12-26",
+    "read_level": "read"
+   }
+  ],
+  "unconfirmed": [
+   "Current list of Texas lead agencies"
+  ]
+ },
+ {
+  "id": "naspo",
+  "arrangement": "NASPO ValuePoint",
+  "lead_agency": "A lead state per portfolio, e.g. Kentucky (maintenance supplies, equipment rental), Utah (data communications)",
+  "type": "states' cooperative; access depends on a participating addendum",
+  "who_may_join": "Depends on the state. Local bodies can usually buy from a statewide addendum; without one, a local body needs the state chief procurement official's approval or non-objection.",
+  "what_to_sign": "Nothing if a Texas statewide addendum covers local bodies. Otherwise the local body signs its own Participating Addendum with the supplier.",
+  "who_signs": "State central procurement office, or the local body with state approval.",
+  "legal_basis_cited": "None for Texas in what was read.",
+  "fee": "No buyer membership or registration fee. Suppliers pay an administrative fee set per portfolio.",
+  "scope_in": "Texas has state addenda for equipment rental (United Rentals) and maintenance supplies (Fastenal, MSC, Grainger).",
+  "scope_out": "Data communications: no Texas state addendum, only one local one (Hays County).",
+  "federal_money_terms": "Not addressed on the pages read. FTA money: FTA said on 2025-01-16 that interstate purchasing schedules are generally ineligible for FTA funding, and that buying across state lines from cooperative procurement contracts is allowed only for rolling stock and related equipment. FEMA separately tells non-state buyers to use any co-op with caution, do their own cost or price analysis, and document how the purchase met federal rules.",
+  "compliance_duty": "Not stated on the pages read.",
+  "member_evidence": "None found for Dallas-Fort Worth.",
+  "quotes": [
+   {
+    "text": "No state PAs available for Texas.",
+    "where": "NASPO ValuePoint, Data Communications portfolio"
+   },
+   {
+    "text": "There is no buyer membership, registration process, or membership fee.",
+    "where": "NASPO ValuePoint FAQ"
+   },
+   {
+    "text": "local entities and political subdivisions typically may purchase from that PA.",
+    "where": "NASPO ValuePoint FAQ"
+   },
+   {
+    "text": "NASPO ValuePoint collects an administrative fee from suppliers based on portfolio sales.",
+    "where": "NASPO ValuePoint supplier FAQ"
+   }
+  ],
+  "my_reading": "Never list NASPO as open to a Texas city in general. It is portfolio by portfolio and supplier by supplier. Whether using Texas's addendum also requires SmartBuy membership is likely but not confirmed.",
+  "sources": [
+   {
+    "title": "NASPO ValuePoint FAQ",
+    "url": "https://naspovaluepoint.org/faq/",
+    "locator": "local use, PA, lead state, fee",
+    "doc_date": "not shown",
+    "read_date": "2026-12-26",
+    "read_level": "read"
+   },
+   {
+    "title": "Who can use NASPO ValuePoint contracts",
+    "url": "https://www.naspovaluepoint.org/faq/who-can-use-naspo-valuepoint-contracts/",
+    "locator": "eligibility",
+    "doc_date": "not shown",
+    "read_date": "2026-12-26",
+    "read_level": "read"
+   },
+   {
+    "title": "Data Communications portfolio",
+    "url": "https://www.naspovaluepoint.org/portfolios/data-communications-2019-2026/",
+    "locator": "Texas section",
+    "doc_date": "not shown",
+    "read_date": "2026-12-26",
+    "read_level": "read"
+   },
+   {
+    "title": "Equipment Rental portfolio",
+    "url": "https://www.naspovaluepoint.org/portfolios/equipment-rental-services-standard-emergency/",
+    "locator": "Texas section",
+    "doc_date": "not shown",
+    "read_date": "2026-12-26",
+    "read_level": "read"
+   },
+   {
+    "title": "Facilities Maintenance and Industrial Supplies portfolio",
+    "url": "https://www.naspovaluepoint.org/portfolios/facilities-mro-industrial-supplies/",
+    "locator": "Texas section",
+    "doc_date": "not shown",
+    "read_date": "2026-12-26",
+    "read_level": "read"
+   },
+   {
+    "title": "NASPO PA Process",
+    "url": "https://www.naspovaluepoint.org/wp-content/uploads/2026/07/NVP_PA_Process.pdf",
+    "locator": "individual entity PA",
+    "doc_date": "2026-07 (from URL)",
+    "read_date": "2026-12-26",
+    "read_level": "read"
+   },
+   {
+    "title": "FAQs for Suppliers",
+    "url": "https://www.naspovaluepoint.org/faqs-for-suppliers/",
+    "locator": "administrative fee",
+    "doc_date": "not shown",
+    "read_date": "2026-12-26",
+    "read_level": "read"
+   },
+   {
+    "title": "FTA, notice of final circulars incl. 4220.1G, Federal Register",
+    "url": "https://govinfo.gov/content/pkg/FR-2025-01-16/pdf/2025-00992.pdf",
+    "locator": "p. 4845, Chapter V responses",
+    "doc_date": "2025-01-16",
+    "read_date": "2026-12-26",
+    "read_level": "read"
+   },
+   {
+    "title": "FEMA, Cooperative Purchasing Program page",
+    "url": "https://fema.gov/vi/assistance/public/tools-resources/cooperative-purchasing-program",
+    "locator": "main text",
+    "doc_date": "not shown",
+    "read_date": "2026-12-26",
+    "read_level": "read"
+   }
+  ],
+  "unconfirmed": [
+   "Text of the Texas addenda and which local bodies they cover",
+   "Texas's Eligible Entity Participation summary"
+  ]
+ },
+ {
+  "id": "goodbuy",
+  "arrangement": "GoodBuy Purchasing Cooperative",
+  "lead_agency": "Education Service Center, Region 2 (Texas)",
+  "type": "education service center cooperative",
+  "who_may_join": "Texas local governments, including counties and school districts (members seen in agreements).",
+  "what_to_sign": "Interlocal Participation Agreement, with a governing-body resolution (Hidalgo County copy).",
+  "who_signs": "Authorized representative; both governing boards approve.",
+  "legal_basis_cited": "Gov't Code 791.001 et seq.; Educ. Code 8.002 and 44.031(a)(4).",
+  "fee": "No membership fee. Vendor fee not found.",
+  "scope_in": "Not read in detail.",
+  "scope_out": "Tex. Gov't Code 791.011(j): over $50,000 of construction-related goods or services through a fee-funded purchasing cooperative needs a written certificate from a person the local government designates, saying plans and specifications are not required or are already prepared. 791.011(h): no engineering or architectural services through a purchasing cooperative.",
+  "federal_money_terms": "Agreement does not mention EDGAR or 2 CFR 200. No FTA statement found. FEMA separately tells non-state buyers to use any co-op with caution, do their own cost or price analysis, and document how the purchase met federal rules.",
+  "compliance_duty": "On the member, who decides whether its own procurement rules are met. Older county form also required monthly purchase reports.",
+  "member_evidence": "Search result shows a Collin County page in the member directory (search only; page could not be read).",
+  "quotes": [
+   {
+    "text": "There is no fee for Program Membership.",
+    "where": "GoodBuy agreement, Galveston ISD copy"
+   },
+   {
+    "text": "all applicable local, state and federal procurement law",
+    "where": "GoodBuy agreement, Galveston ISD copy"
+   }
+  ],
+  "my_reading": "Usable, but ask for contract-level federal documents; nothing readable makes a federal claim.",
+  "sources": [
+   {
+    "title": "GoodBuy Interlocal Participation Agreement (Galveston ISD)",
+    "url": "https://meetings.boardbook.org/Documents/DownloadPDF/322c215d-7609-4123-bd1e-1c6f73bddf39?org=1941",
+    "locator": "agreement",
+    "doc_date": "not shown",
+    "read_date": "2026-12-26",
+    "read_level": "read"
+   },
+   {
+    "title": "GoodBuy agreement (Hidalgo County packet)",
+    "url": "https://public.destinyhosted.com/hidaldocs/2019/CC/20190827_3366/71801_Goodbuy%20Agreement.pdf",
+    "locator": "agreement, poor scan",
+    "doc_date": "2019-08-27 packet",
+    "read_date": "2026-12-26",
+    "read_level": "read"
+   },
+   {
+    "title": "GoodBuy governmental interlocal (Webb County packet)",
+    "url": "https://agenda.webbcountytx.gov:8085/docs/2019/REG/20191028_898/9770_Good%20Buy%20Governmental%20Interlocal%20Agreement.pdf",
+    "locator": "member duties",
+    "doc_date": "2019-10-28 packet",
+    "read_date": "2026-12-26",
+    "read_level": "read"
+   },
+   {
+    "title": "Texas Government Code ch. 791 (Texas Legislature PDF)",
+    "url": "https://tcss.legis.texas.gov/resources/GV/pdf/GV.791.pdf",
+    "locator": "791.003(4), 791.011(d),(h),(j), 791.025",
+    "doc_date": "791.011 last amended eff. 2013-09-01 as shown",
+    "read_date": "2026-12-26",
+    "read_level": "read"
+   },
+   {
+    "title": "GoodBuy directory: Collin County Purchasing",
+    "url": "https://goodbuy.esc2.net/node/921",
+    "locator": "listing title only",
+    "doc_date": "not shown",
+    "read_date": "2026-12-26",
+    "read_level": "search only"
+   },
+   {
+    "title": "FEMA, Cooperative Purchasing Program page",
+    "url": "https://fema.gov/vi/assistance/public/tools-resources/cooperative-purchasing-program",
+    "locator": "main text",
+    "doc_date": "not shown",
+    "read_date": "2026-12-26",
+    "read_level": "read"
+   }
+  ],
+  "unconfirmed": [
+   "GoodBuy's own site could not be reached (robots file error), so fee, federal position and Collin County membership are open"
+  ]
+ },
+ {
+  "id": "equalis",
+  "arrangement": "Equalis Group",
+  "lead_agency": "Region 10 Education Service Center (Texas) is the primary lead agency; also an Ohio council of governments",
+  "type": "privately administered co-op with public lead agencies",
+  "who_may_join": "Public agencies, nonprofits and businesses that register or sign.",
+  "what_to_sign": "Master Intergovernmental Cooperative Purchasing Agreement, by signature or online registration.",
+  "who_signs": "Authorized signer (Denton ISD: board president, 2021).",
+  "legal_basis_cited": "Region 10 authority: Educ. Code 8.001, 8.051 and Gov't Code 791.011.",
+  "fee": "No dues. Agreement says standard administrative fees are 2% or less.",
+  "scope_in": "Not read in detail; HVAC solicitations by Region 10 appeared in search.",
+  "scope_out": "Tex. Gov't Code 791.011(j): over $50,000 of construction-related goods or services through a fee-funded purchasing cooperative needs a written certificate from a person the local government designates, saying plans and specifications are not required or are already prepared. 791.011(h): no engineering or architectural services through a purchasing cooperative.",
+  "federal_money_terms": "Agreement and overview say nothing specific on 2 CFR 200. FTA not mentioned. FTA money: FTA said on 2025-01-16 that interstate purchasing schedules are generally ineligible for FTA funding, and that buying across state lines from cooperative procurement contracts is allowed only for rolling stock and related equipment. FEMA separately tells non-state buyers to use any co-op with caution, do their own cost or price analysis, and document how the purchase met federal rules.",
+  "compliance_duty": "Purchases follow the member's own federal, state and local rules; Equalis tells agencies to have counsel confirm eligibility.",
+  "member_evidence": "Denton ISD agreement dated 2021-02-23. McKinney ISD list (2024).",
+  "quotes": [
+   {
+    "text": "Equalis Group's standard Administrative Fees are two percent (2%) or less.",
+    "where": "Equalis agreement sec. 7 (Schertz packet)"
+   },
+   {
+    "text": "Region 10 ESC has an agreement with Equalis Group to serve as the Primary Lead Agency",
+    "where": "Region 10 ESC page"
+   }
+  ],
+  "my_reading": "A Region 10-led contract is Texas-bid, so it is in-state for a Dallas-area buyer; the Ohio-led ones are not. (That Region 10 serves the Dallas area is general knowledge, not checked here.)",
+  "sources": [
+   {
+    "title": "Region 10 ESC, Equalis Purchasing Cooperative",
+    "url": "https://region10.org/programs/equalis-purchasing-cooperative",
+    "locator": "lead agency",
+    "doc_date": "not shown",
+    "read_date": "2026-12-26",
+    "read_level": "read"
+   },
+   {
+    "title": "Equalis agreement (City of Schertz packet)",
+    "url": "https://public.destinyhosted.com/scherdocs/2023/CC/20230815_530/2523_Agreement-Equalis-Group-Master-Intergovernmental-Cooperative-Purchasing-2023.05.22.pdf",
+    "locator": "preamble, secs. 2, 7, 17",
+    "doc_date": "2023-05-22",
+    "read_date": "2026-12-26",
+    "read_level": "read"
+   },
+   {
+    "title": "Equalis agreement, Denton ISD",
+    "url": "https://meetings.boardbook.org/Documents/DownloadPDF/8e92b022-c363-432f-98e1-2ef6a9c63f1a?org=949",
+    "locator": "paras. 2, 15",
+    "doc_date": "2021-02-23",
+    "read_date": "2026-12-26",
+    "read_level": "read"
+   },
+   {
+    "title": "Equalis legal authority, lead agencies",
+    "url": "https://crcpl.libnet.info/frontend-images/pdfs/crcpl/Legal-Equalis-Group-Legal-Authority-Lead-Agencies-1.pdf",
+    "locator": "Region 10",
+    "doc_date": "2022",
+    "read_date": "2026-12-26",
+    "read_level": "read"
+   },
+   {
+    "title": "Equalis overview, public sector compliance",
+    "url": "https://www.mascotmedia.net/wp-content/uploads/2021/02/Collateral-Equalis-Group-Overview-Public-Sector-Compliance.pdf",
+    "locator": "lead agencies, fee",
+    "doc_date": "2021",
+    "read_date": "2026-12-26",
+    "read_level": "read"
+   },
+   {
+    "title": "Texas Government Code ch. 791 (Texas Legislature PDF)",
+    "url": "https://tcss.legis.texas.gov/resources/GV/pdf/GV.791.pdf",
+    "locator": "791.003(4), 791.011(d),(h),(j), 791.025",
+    "doc_date": "791.011 last amended eff. 2013-09-01 as shown",
+    "read_date": "2026-12-26",
+    "read_level": "read"
+   },
+   {
+    "title": "FTA, notice of final circulars incl. 4220.1G, Federal Register",
+    "url": "https://govinfo.gov/content/pkg/FR-2025-01-16/pdf/2025-00992.pdf",
+    "locator": "p. 4845, Chapter V responses",
+    "doc_date": "2025-01-16",
+    "read_date": "2026-12-26",
+    "read_level": "read"
+   },
+   {
+    "title": "McKinney ISD, Cooperatives and Purchasing Groups",
+    "url": "https://www.mckinneyisd.net/wp-content/uploads/2024/02/Cooperatives-and-Purchasing-Groups-022724.pdf",
+    "locator": "table",
+    "doc_date": "2024-02-27",
+    "read_date": "2026-12-26",
+    "read_level": "read"
+   },
+   {
+    "title": "FEMA, Cooperative Purchasing Program page",
+    "url": "https://fema.gov/vi/assistance/public/tools-resources/cooperative-purchasing-program",
+    "locator": "main text",
+    "doc_date": "not shown",
+    "read_date": "2026-12-26",
+    "read_level": "read"
+   }
+  ],
+  "unconfirmed": [
+   "Equalis's current federal-funds statement (its FAQ page would not load)"
+  ]
+ },
+ {
+  "id": "pca",
+  "arrangement": "Purchasing Cooperative of America (PCA)",
+  "lead_agency": "Region 3 Education Service Center administered it in a 2017 interlocal; 2023 and 2026 papers name only PCA",
+  "type": "privately administered Texas co-op",
+  "who_may_join": "Government agencies, K-12 through university, nonprofits.",
+  "what_to_sign": "PCA interlocal agreement plus a membership resolution.",
+  "who_signs": "Authorized signer (Collin County: Purchasing Agent, authorized by Commissioners Court).",
+  "legal_basis_cited": "Gov't Code ch. 791 and Loc. Gov't Code ch. 271 subch. F.",
+  "fee": "Free to members; vendors pay PCA.",
+  "scope_in": "Goods and services; range not read.",
+  "scope_out": "Tex. Gov't Code 791.011(j): over $50,000 of construction-related goods or services through a fee-funded purchasing cooperative needs a written certificate from a person the local government designates, saying plans and specifications are not required or are already prepared. 791.011(h): no engineering or architectural services through a purchasing cooperative.",
+  "federal_money_terms": "Agreement has only a general promise to follow federal law. No 2 CFR 200 or FTA statement found. FEMA separately tells non-state buyers to use any co-op with caution, do their own cost or price analysis, and document how the purchase met federal rules.",
+  "compliance_duty": "Shared general clause; nothing plain on the member's residual duty.",
+  "member_evidence": "Collin County joined 2026-02-16 (order 2026-204-02-16, citing Loc. Gov't Code 271.102). Denton ISD signed with Region 3 in 2017.",
+  "quotes": [
+   {
+    "text": "There is no fee to the PCA Member to join or use PCA contracts.",
+    "where": "PCA interlocal, Williamson County 2023"
+   },
+   {
+    "text": "approves the application to join the Purchasing Cooperative of America.",
+    "where": "Collin County order 2026-204-02-16"
+   },
+   {
+    "text": "Administer the Purchasing Cooperative of America cooperative purchasing program.",
+    "where": "Region 3 ESC interlocal ILC 6-2017"
+   }
+  ],
+  "my_reading": "A live example of a co-op whose public lead agency is hard to see. Ask which government awarded each contract before relying on it: both 791.025 and 271.102 depend on dealing with a government or an organization of governments.",
+  "sources": [
+   {
+    "title": "PCA interlocal (Williamson County packet)",
+    "url": "https://public.destinyhosted.com/wilcomindocs/2023/COM/20230808_1772/1669%5F17%2E32209%5FPCA%5FILA%5F%2Epdf",
+    "locator": "fee, legal basis, duties",
+    "doc_date": "2023-08-08 packet",
+    "read_date": "2026-12-26",
+    "read_level": "read"
+   },
+   {
+    "title": "Region 3 ESC interlocal ILC 6-2017 with Denton ISD",
+    "url": "https://meetings.boardbook.org/Documents/DownloadPDF/bff7e562-2765-40ce-8782-ca27b7002bac?org=949",
+    "locator": "role, legal basis",
+    "doc_date": "2017-08-08",
+    "read_date": "2026-12-26",
+    "read_level": "read"
+   },
+   {
+    "title": "Collin County court order 2026-204-02-16",
+    "url": "https://eagenda.collincountytx.gov/docs/2026/CC/20260216_3176/59573%5F204%20%2D%2059573%2Epdf",
+    "locator": "order",
+    "doc_date": "2026-02-16",
+    "read_date": "2026-12-26",
+    "read_level": "read"
+   },
+   {
+    "title": "PCA membership resolution form (Collin County packet)",
+    "url": "https://eagenda.collincountytx.gov/docs/2026/CC/20260216_3176/59573%5FPCA%5FMembership%5FResolution%5FForm%2Epdf",
+    "locator": "authority, signer",
+    "doc_date": "2026-02-16 packet",
+    "read_date": "2026-12-26",
+    "read_level": "read"
+   },
+   {
+    "title": "PCA listing, County Progress",
+    "url": "https://countyprogress.com/market-place/purchasing-cooperative-of-america/",
+    "locator": "member types",
+    "doc_date": "not shown",
+    "read_date": "2026-12-26",
+    "read_level": "read"
+   },
+   {
+    "title": "Texas Government Code ch. 791 (Texas Legislature PDF)",
+    "url": "https://tcss.legis.texas.gov/resources/GV/pdf/GV.791.pdf",
+    "locator": "791.003(4), 791.011(d),(h),(j), 791.025",
+    "doc_date": "791.011 last amended eff. 2013-09-01 as shown",
+    "read_date": "2026-12-26",
+    "read_level": "read"
+   },
+   {
+    "title": "Tex. Loc. Gov't Code 271.102 (public.law copy of statute)",
+    "url": "https://texas.public.law/statutes/tex._local_gov't_code_section_271.102",
+    "locator": "271.102(a)-(c)",
+    "doc_date": "amended eff. 2015-05-29; site verified 2025-05-26",
+    "read_date": "2026-12-26",
+    "read_level": "read"
+   },
+   {
+    "title": "FEMA, Cooperative Purchasing Program page",
+    "url": "https://fema.gov/vi/assistance/public/tools-resources/cooperative-purchasing-program",
+    "locator": "main text",
+    "doc_date": "not shown",
+    "read_date": "2026-12-26",
+    "read_level": "read"
+   }
+  ],
+  "unconfirmed": [
+   "Current lead public agency",
+   "Any federal-funds position"
+  ]
+ },
+ {
+  "id": "eandi",
+  "arrangement": "E&I Cooperative Services",
+  "lead_agency": "E&I itself (member-owned nonprofit); some contracts were bid by a lead public agency",
+  "type": "education-only nonprofit cooperative",
+  "who_may_join": "Higher education and K-12. Its pages do not list cities or counties.",
+  "what_to_sign": "Free membership; voting membership costs a one-time $5 share.",
+  "who_signs": "Not stated.",
+  "legal_basis_cited": "None for Texas in what was read.",
+  "fee": "Free, no minimum use.",
+  "scope_in": "Education purchasing.",
+  "scope_out": "No sign that cities or counties are eligible.",
+  "federal_money_terms": "2018 lawyer's letter: E&I believes its procurement complies with the rules.",
+  "compliance_duty": "On the member, stated in the letter.",
+  "member_evidence": "McKinney ISD list (2024). Named on Frisco ISD's cooperatives page, which does not say the district is a member.",
+  "quotes": [
+   {
+    "text": "exclusively focused on serving the education community.",
+    "where": "E&I member FAQ"
+   },
+   {
+    "text": "Members are responsible for their individual compliance.",
+    "where": "E&I EDGAR letter"
+   },
+   {
+    "text": "competitively solicited by a Lead Public Agency in accordance with government purchasing regulations.",
+    "where": "E&I member FAQ"
+   }
+  ],
+  "my_reading": "School districts only. E&I is not itself a government, so for a Texas school district the safer contracts are the ones a lead public agency bid.",
+  "sources": [
+   {
+    "title": "E&I member FAQ",
+    "url": "https://www.eandi.org/member-center/frequently-asked-questions/",
+    "locator": "membership, lead public agency",
+    "doc_date": "not shown",
+    "read_date": "2026-12-26",
+    "read_level": "read"
+   },
+   {
+    "title": "E&I EDGAR and Uniform Guidance letter",
+    "url": "https://www.eandi.org/wp-content/uploads/EI_EDGAR_Uniform_Guidance_Compliance_Letter_5.18.pdf",
+    "locator": "conclusion",
+    "doc_date": "2018-05 (from file name)",
+    "read_date": "2026-12-26",
+    "read_level": "read"
+   },
+   {
+    "title": "E&I membership article",
+    "url": "https://www.eandi.org/resources/ei-blog/procurement-savings-gpo-membership/",
+    "locator": "focus, cost",
+    "doc_date": "not shown",
+    "read_date": "2026-12-26",
+    "read_level": "read"
+   },
+   {
+    "title": "McKinney ISD, Cooperatives and Purchasing Groups",
+    "url": "https://www.mckinneyisd.net/wp-content/uploads/2024/02/Cooperatives-and-Purchasing-Groups-022724.pdf",
+    "locator": "table",
+    "doc_date": "2024-02-27",
+    "read_date": "2026-12-26",
+    "read_level": "read"
+   },
+   {
+    "title": "Frisco ISD purchasing cooperatives page",
+    "url": "https://friscoisd.org/departments/procurement/becoming-a-vendor/purchasing-cooperatives",
+    "locator": "list",
+    "doc_date": "not shown",
+    "read_date": "2026-12-26",
+    "read_level": "read"
+   }
+  ],
+  "unconfirmed": [
+   "A flat statement that cities are excluded"
+  ]
+ }
+]

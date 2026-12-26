@@ -2,6 +2,8 @@
 // figures that change on a date, which governments a rule reaches, and conditions still to be confirmed. The governments
 // are real and the purchases are made up.
 
+import { readFileSync } from "node:fs";
+import { INDEX_FILE, documentIndex } from "../scripts/document-index-build";
 import { allRoutes, deepStates, fitRoutes, limitsFor, localGovs, missingFor, routesOf, waysFor } from "../lib/buy-routes";
 import { ceilingOf, rulesFor, stateFigure } from "../lib/buying-rules";
 import { homeRuleDoubt, homeRuleIn, homeRuleOf, homeRuleStates } from "../lib/home-rule";
@@ -43,6 +45,20 @@ const named = (name: string, state: string, entity_type: EntityType = "municipal
 const lines = (l: Ladder) => l.rungs.map((r) => `${rungAmount(r)}: ${r.title} (${r.by.join("+") || "unread"}, ${r.approver?.who ?? "approver not on file"})`).join("\n");
 
 export const RULE_LIMIT_CASES: Case[] = [
+  {
+    id: "documents.guard.index",
+    task: "rules_read",
+    title: "Every document and research file held is described, and in the one list by state and agency",
+    canned: {},
+    run: async () => {
+      const { text, problems } = documentIndex();
+      return { problems: problems.join("; "), current: String(readFileSync(INDEX_FILE, "utf8") === text) };
+    },
+    expect: [
+      is<S>("no file left out of its README", (v) => v.problems === ""),
+      is<S>("DOCUMENTS.md to be current (npm run index:documents)", (v) => v.current === "true"),
+    ],
+  },
   {
     id: "limits.guard.az-co-2026",
     task: "rules_read",

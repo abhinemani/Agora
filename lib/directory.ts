@@ -108,13 +108,27 @@ export function getGovernment(id: string | undefined | null): DirectoryGovernmen
 /** Every government the directory lists in a state. */
 export const directoryRows = (state: string): DirectoryGovernment[] => load().rows.filter((r) => r.s === state).map(toGovernment);
 
+/** "city" for "City of Middleton", "" for a name that doesn't say. Wisconsin has a City of Middleton and a Town of Middleton. */
+const kindOf = (n: string) => /^(city|town|village|borough|township|county) of |\b(county|township|borough)$/i.exec(n)?.[0].toLowerCase().replace(" of", "").trim() ?? "";
+
+/** The web domains of the government with this name in this state. It goes by the name alone, not by an id or a website a visitor
+ * sent, and answers with none when the name could mean more than one government. */
+export function governmentDomains(buyer: Pick<Buyer, "name" | "state">): string[] {
+  const name = buyer.name.trim().toLowerCase();
+  const key = entityKey(buyer.name);
+  const kind = kindOf(buyer.name);
+  const inState = load().rows.filter((r) => r.s === buyer.state);
+  const exact = inState.filter((r) => r.n.toLowerCase() === name);
+  const found = exact.length ? exact : key ? inState.filter((r) => [r.n, ...r.a].some((n) => entityKey(n) === key && (!kind || !kindOf(n) || kindOf(n) === kind))) : [];
+  return found.length === 1 ? [found[0].d, ...(found[0].ds ?? [])].map(normalizeDomain).filter(Boolean) : [];
+}
+
 /** How many people a government serves: as the buyer gave it, or as the directory has it under the same kind of name. */
 export function peopleIn(buyer: Pick<Buyer, "name" | "state" | "domain" | "directory_id"> & { population?: number | null }): number | null {
   if (buyer.population) return buyer.population;
   const g = findGovernment(buyer);
-  // Wisconsin has a City of Middleton and a Town of Middleton: only the one that was named counts.
-  const kind = (n: string) => /^(city|town|village|borough|township|county) of |\b(county|township|borough)$/i.exec(n)?.[0].toLowerCase().trim() ?? "";
-  return g && (!kind(buyer.name) || !kind(g.name) || kind(buyer.name) === kind(g.name)) ? (g.population ?? null) : null;
+  // Only the one that was named counts.
+  return g && (!kindOf(buyer.name) || !kindOf(g.name) || kindOf(buyer.name) === kindOf(g.name)) ? (g.population ?? null) : null;
 }
 
 /** The directory's record for this agency: by its directory id, then its website, then its name within its state. */

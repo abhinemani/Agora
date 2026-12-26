@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { useEffect, useMemo, useState } from "react";
+import { ActButton } from "@/components/ActButton";
 import { useStore } from "@/components/store";
 import { Badge, Button, Card, Loading, PageTitle, money } from "@/components/ui";
 import { nextStep, ORDER_STATUS, STEPS, lineListing, lineSupplier } from "@/lib/orders";
@@ -9,7 +10,7 @@ import type { Order, OrderStatus } from "@/lib/types";
 
 /** Every order in the agency on one table: who asked, who it's for, where it stands, what's next. */
 export default function OrdersOversight() {
-  const { db, act, role, setRole } = useStore();
+  const { db, role, setRole } = useStore();
   const [q, setQ] = useState("");
   const [dept, setDept] = useState("");
   const [status, setStatus] = useState<"" | "open" | OrderStatus>("");
@@ -167,11 +168,11 @@ export default function OrdersOversight() {
                   </td>
                   <td className="px-4 py-3 text-right">
                     {o.status === "pending_approval" ? (
-                      <Button onClick={() => act("approveOrder", { orderId: o.id })}>Approve PO</Button>
+                      <ActButton action="approveOrder" args={{ orderId: o.id }}>Approve PO</ActButton>
                     ) : next ? (
-                      <Button variant="secondary" onClick={() => act("advanceOrder", { orderId: o.id })}>
+                      <ActButton variant="secondary" action="advanceOrder" args={{ orderId: o.id }}>
                         {next.action}
-                      </Button>
+                      </ActButton>
                     ) : (
                       <span className="text-xs text-emerald-700">Closed</span>
                     )}

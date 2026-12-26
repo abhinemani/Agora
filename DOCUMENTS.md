@@ -287,7 +287,7 @@ What each file is, who made it and how far to trust it: [research/README.md](res
 - [received/metro-research-loose-files/denver-buying-rules-by-agency.json](research/received/metro-research-loose-files/denver-buying-rules-by-agency.json)
 - [received/metro-research-loose-files/phoenix-buying-rules-by-agency.json](research/received/metro-research-loose-files/phoenix-buying-rules-by-agency.json)
 - [save-by-hand.md](research/save-by-hand.md)
-- [What each agency's documents were found to say](seed/rules/found/): 312 agencies, waiting for a person to check
+- [What each agency's documents were found to say](seed/rules/found/): 289 agencies, waiting for a person to check
 - [The 50-state cooperative purchasing research](seed/states/source/)
 - [The co-op directory's sources and member lists](seed/coops/source/)
 - [The contract catalog's sources](seed/catalog/source/README.md)

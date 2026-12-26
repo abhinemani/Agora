@@ -29,6 +29,10 @@ export interface FoundDoc {
   unread_parts: number;
   /** Set when somebody's research quoted it (scripts/load-research.ts), and not the reader. */
   by?: "research";
+  /** Set when it isn't the rule itself: a draft, or an audit or a briefing that describes one. It doesn't fill a gap. */
+  standing?: "draft" | "describes";
+  /** The agency's own policies it names, by number (lib/found-checks.ts). */
+  names?: string[];
 }
 export interface FoundRule extends ReadRule {
   doc: string;
@@ -77,8 +81,10 @@ export function mergeFound(had: FoundFile | null, now: FoundFile): FoundFile {
   const fresh = new Set(now.rules.map((r) => r.id));
   const docs = new Map([...had.docs, ...now.docs].map((d) => [d.id, d]));
   const wanted = new Map([...had.wanted, ...now.wanted].map((w) => [w.kind, w]));
-  // Something read or found once stays so, whatever a later search turns up.
-  for (const w of had.wanted) if (RANK.indexOf(w.status) < RANK.indexOf(wanted.get(w.kind)!.status)) wanted.set(w.kind, w);
+  // Something read or found once stays so, whatever a later search turns up. Read means one of the documents still is it.
+  const held = (w: Wanted) => w.status !== "read" || w.kind.startsWith("named:") || [...docs.values()].some((d) => d.kind === w.kind && !d.standing);
+  for (const w of had.wanted) if (!wanted.has(w.kind)) wanted.set(w.kind, w);
+  for (const w of had.wanted) if (held(w) && RANK.indexOf(w.status) < RANK.indexOf(wanted.get(w.kind)!.status)) wanted.set(w.kind, w);
   return {
     ...now,
     docs: [...docs.values()],

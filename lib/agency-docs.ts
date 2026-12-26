@@ -53,7 +53,11 @@ export interface Gathered {
 }
 
 /** What to search for: the documents an earlier look didn't read, or all of them when nobody has looked. */
-export const toSeek = (entity: EntityType, wanted: Wanted[] = []): Kind[] => wantedFor(entity).filter((k) => wanted.find((w) => w.kind === k.kind)?.status !== "read");
+export const toSeek = (entity: EntityType, wanted: Wanted[] = []): Kind[] => [
+  // A policy that the agency's own papers name is the surest thing to ask for.
+  ...wanted.filter((w) => w.kind.startsWith("named:") && w.status !== "read").map((w) => ({ kind: w.kind, name: w.name, holds: "The agency's own papers name it", like: /$^/ })),
+  ...wantedFor(entity).filter((k) => wanted.find((w) => w.kind === k.kind)?.status !== "read"),
+];
 
 /** Look for the documents an agency's rules are in that nobody has read, and open the ones that can be opened. `wanted` is
  * its gap list (seed/rules/found/). An address already known to need a person isn't tried again. */
@@ -96,9 +100,9 @@ export async function gatherDocs(who: Pick<Buyer, "name" | "state" | "domain"> &
 const whyShut = (code: string) => (code === "url_not_allowed" ? "The site doesn't let a program read it, so a person has to save it." : code === "content_too_large" ? "The file is too long to open this way." : "It didn't open.");
 
 /** Every document on the list, read, found or missing. `leads` is null when nobody has searched. */
-export function wantedNow(entity: EntityType, docs: Pick<FoundDoc, "kind" | "url">[], leads: Gathered["leads"] | null): Wanted[] {
+export function wantedNow(entity: EntityType, docs: Pick<FoundDoc, "kind" | "url" | "standing">[], leads: Gathered["leads"] | null): Wanted[] {
   return wantedFor(entity).map((k): Wanted => {
-    const read = docs.find((d) => d.kind === k.kind);
+    const read = docs.find((d) => d.kind === k.kind && !d.standing);
     if (read) return { kind: k.kind, name: k.name, status: "read", url: read.url, why: null };
     if (!leads) return { kind: k.kind, name: k.name, status: "unsearched", url: null, why: "Nobody has looked for it yet." };
     // One a site barred is the surest lead: the search chose to open it.

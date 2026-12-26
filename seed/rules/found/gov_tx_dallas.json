@@ -3,7 +3,7 @@
  "agency": "City of Dallas",
  "state": "TX",
  "entity": "municipality",
- "read_on": "2026-12-25",
+ "read_on": "2026-12-26",
  "docs": [
   {
    "id": "acc4256a",
@@ -21,7 +21,8 @@
     "In no event may a weapon be sold for less than $25. If a weapon is sold under this section for less than its fair market value, the difference between the purchase price and the fair market value shall be considered as part of the officer’s agreed compensation for services provided to the city."
    ],
    "dropped": 0,
-   "unread_parts": 0
+   "unread_parts": 0,
+   "names": []
   },
   {
    "id": "ff9f9a66",
@@ -36,7 +37,8 @@
    "unturned": [],
    "dropped": 0,
    "unread_parts": 0,
-   "by": "research"
+   "by": "research",
+   "names": []
   },
   {
    "id": "8af7ddf8",
@@ -51,7 +53,8 @@
    "unturned": [],
    "dropped": 0,
    "unread_parts": 0,
-   "by": "research"
+   "by": "research",
+   "names": []
   },
   {
    "id": "8c67d089",
@@ -66,10 +69,2030 @@
    "unturned": [],
    "dropped": 0,
    "unread_parts": 0,
-   "by": "research"
+   "by": "research",
+   "names": []
+  },
+  {
+   "id": "f4aee2e3",
+   "label": "DRIVE vendor policy",
+   "url": "https://dallascityhall.com/departments/procurement/Documents/DRIVE%20Policy.pdf",
+   "file": "tx-dallas-drive-vendor-policy.pdf",
+   "sha": "2eefaf8530f915dd",
+   "chars": 20575,
+   "dated": null,
+   "read_on": "2026-12-26",
+   "kind": "manual",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "names": []
+  },
+  {
+   "id": "1eeeda3f",
+   "label": "Living Wage Policy, revised draft in the September 8, 2026 memo to the city council",
+   "url": "https://dallascityhall.com/government/citymanager/Documents/FY25-26%20Memos/Combined%20Memos_09032026.pdf",
+   "file": null,
+   "sha": "a77ae634a8d78202",
+   "chars": 9110,
+   "dated": null,
+   "read_on": "2026-12-26",
+   "kind": "manual",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "standing": "draft",
+   "names": []
+  },
+  {
+   "id": "2822025d",
+   "label": "Competitive Bid Threshold Increase and Code Alignment, council briefing",
+   "url": "https://dallascityhall.com/government/citymanager/Documents/Council%20Materials/Competitive-Bid-Threshold-Increase-&-Code-Alignment.pdf",
+   "file": "tx-dallas-bid-threshold-increase.pdf",
+   "sha": "f3c91f406131e322",
+   "chars": 23057,
+   "dated": "October 1, 2025",
+   "read_on": "2026-12-26",
+   "kind": "signers",
+   "unturned": [
+    "FY 2024 Contract Activity FY 2024 CITY COUNCIL ACTIONS % OF TOTAL CONTRACT VOLUME BY CATEGORY $0 - 100,000 $100,000 - 500,000 $500,000 - 1,000,000 $1,000,000 - 5,000,000 $5,000,000 - 10,000,000 >$10,000,000 2% 0% 4% 5% 6% 7% Category Definition 7% 18% 25% Subset of professional services directly A&E Services 44% tied t…",
+    "Value @ Various Thresholds 99.9% 99.3% 98.7% 98.1% 97.5% 96.8% 96.5% 95.7% 95.3% 100% 94.9% 92% 90% 90.1% 80% 76% 70% 66% 69.0% 60% 58% 53% 50% 47% 45% 41% 39% 37% 40% 30% 23% 20% 10% 5% 0% 0% 0.0% $100,000 $200,000 $300,000 $400,000 $500,000 $600,000 $700,000 $800,000 $900,000 $1,000,000 $2,000,000 $10,000,000 >$10,00…",
+    "Value @ $500K Threshold $26,426,626 , 2% Typical Contracts: • Vehicle equipment & parts • Emergency response supplies 53% 47% • Utility accessories & parts • Maintenance Services • Software $1,040,226,115 , 98% < $500K > $500K FY 2024 CITY COUNCIL ACTIONS – Architecture, Engineering & Construction Services FY 2024 Cont…",
+    "Value @ Various Thresholds 100% 97% 99.6% 98.8% 98.1% 97.6% 97.5% 97.3% 97.1% 96.9% 94.7% 100% 90% 88% 87.0% 80% 72% 70% 61% 60% 55% 54% 52% 50% 50% 50% 40% 40% 30% 25% 20% 10% 0% 0% 0.0% $100,000 $200,000 $300,000 $400,000 $500,000 $600,000 $700,000 $800,000 $900,000 $1,000,000 $2,000,000 $6,000,000 >$6,000,000 Volume…",
+    "Value @ $1M Threshold $21,671,116 , 3% Typical Contracts: • Playground & Parks Infrastructure • Street & Utility 50% 50% Maintenance • Site Preparation & Design $682,071,289 , 97% • Engineering Services < $1M > $1M Administrative Contract Threshold Administrative Actions align with the City’s efforts to operate at the …",
+    "Value @ Various Thresholds 100.0% 98% 99.9% 100% 100% 98.9% 96.4% 94.2% 92.9% 92.5% 91.7% 90.9% 90% 84% 87.4% 80% 70% 60% 58% 50% 40% 40% 32% 30% 30% 26% 23% 20% 16% 10% 0% 0% 0.0% $100,000 $200,000 $300,000 $400,000 $500,000 $600,000 $700,000 $800,000 $900,000 $2,000,000 >$2,000,000 Volume Value FY 2024 CITY COUNCIL A…",
+    "Value @ Various Thresholds 100%100.0% 100% 96% 99.9% 99.8% 99.8% 99.6% 99.5% 99.5% 99.5% 99.5% 99.3% 97.5% 92% 90% 90% 85% 89.7% 83% 83% 83% 83% 81% 80% 69% 70% 60% 50% 48% 40% 30% 20% 10% 0% 0% 0.0% $100,000 $200,000 $300,000 $400,000 $500,000 $600,000 $700,000 $800,000 $900,000 $1,000,000 $2,000,000 $6,000,000 >$6,00…",
+    "Value @ Various Thresholds 99.9% 99.6% 99.2% 99.0% 98.6% 98.3% 97.8% 97.6% 100% 98.2% 97.2% 93.3% 90% 90.0% 83% 80% 82.0% 70% 70% 60% 60% 57% 52% 50% 48% 47% 43% 42% 40% 40% 30% 21% 20% 12% 10% 5% 0% 0% 0.0% $100,000 $200,000 $300,000 $400,000 $500,000 $600,000 $700,000 $800,000 $900,000 $1,000,000 $2,000,000 $5,000,00…",
+    "Value @ Various Thresholds 100% 99.1% 98.3% 97.3% 96.6% 96% 95.5% 95.0% 94.0% 93.2% 92.9% 90% 86.9% 79% 80% 75.2% 70% 68% 59% 60% 54% 60.1% 50% 47% 45% 41% 40% 38% 36% 30% 24% 20% 13% 10% 6% 0% 0% 0.0% $100,000 $200,000 $300,000 $400,000 $500,000 $600,000 $700,000 $800,000 $900,000 $1,000,000 $2,000,000 $5,000,000 $10,…",
+    "At the current approval threshold of $100k, the City Council currently reviews 92% of all formal procurements, and 99.9% of all contract value.",
+    "Procurements for more than $500k cover 98% of all contract value, but only 59% of all formal procurements.",
+    "Earlier this year, San Antonio implemented a major charter change raising the city manager’s contract approval authority from $50,000 to $1,000,000 for professional services and construction contracts, and up to $2,500,000 for goods and supplies.",
+    "In December 2018, the Charlotte City Council raised the approval threshold from $100,000 to $500,000. This reform was spurred by a 2017 internal audit, which found that the $100,000- $500,000 routine “consent agenda” contracts were almost always approved unanimously, yet each stretched the council agenda and added 4-6 …",
+    "In the first year of implementation (2019), 184 contracts were awarded in the $100,000 - $500,000 range, and were executed under the new procurement process.",
+    "In June 2023, the Phoenix City Council approved increasing the formal procurement threshold from $100,000 to $250,000. The city's goal was to reduce administrative burdens and free up Council time for larger, more strategic spending decisions.",
+    "The city estimates that raising the threshold to $250,000 will reduce procurement timelines by 2-4 weeks per contract.",
+    "In parallel, Phoenix implemented random audits of city contracts under $250,000, ensuring compliance with procurement policies."
+   ],
+   "dropped": 2,
+   "unread_parts": 0,
+   "standing": "describes",
+   "names": []
+  },
+  {
+   "id": "e68a94b2",
+   "label": "Audit of Purchasing Card Usage",
+   "url": "https://dallascityhall.com/departments/auditor/DCH%20Documents/Final%20Report%20Audit%20of%20Purchasing%20Card_20251230.pdf",
+   "file": "dallas-audit-purchasing-cards-2025.pdf",
+   "sha": "d9c1ddd4fcd98c97",
+   "chars": 23252,
+   "dated": "December 30, 2025",
+   "read_on": "2026-12-26",
+   "kind": "card",
+   "unturned": [
+    "The Public Purpose Doctrine and the Basics of Borrowing, Depositories, and Investments,” presented at the Eighteenth Annual Riley Fletcher Basic Municipal Law Seminar, Dallas, Texas, February 9, 2018. FINAL REPORT – FOR PUBLIC USE 6 Audit of Purchasing Card Usage Exhibit 1: Transactions Not Identifable as Public Purpos…",
+    "Four departments (15 percent) purchased computer accessories such as keyboards, flash drives, and headphones for approximately $1,751. Non-compliance with existing administrative directives and the absence of updated or comprehensive guidance reduces the effectiveness of internal controls over purchase card usage.",
+    "During the audit period of October 1, 2022, through December 31, 2024, the City made approximately 59,098 purchases totaling $27.7 million.",
+    "Exhibit 2: Sample of Number of Transactions and Purchase Amount by Department Number of Sampled Total Dollar Value of Department Transactions Sampled Transactions Dallas Police 37 $205,433 Park and Recreation 5 9,062 Aviation 15 13,690 Convention and Event Services 15 40,685 Transportation and Public Works 10 13,690 Wa…"
+   ],
+   "dropped": 0,
+   "unread_parts": 0,
+   "standing": "describes",
+   "names": [
+    "Administrative Directive 4-15"
+   ]
   }
  ],
  "rules": [
+  {
+   "id": "df95747a31",
+   "does": "exempts",
+   "about": "fit",
+   "name": "DRIVE applies over $100,000",
+   "says": "The DRIVE Policy applies to contracts for goods, construction, architecture and engineering, professional services and other general services over $100,000.",
+   "quote": "The DRIVE Policy applies to all contracts for goods, construction, architecture & engineering, professional services, and other general services over $100,000, with particular focus on contracts with subcontracting opportunities.",
+   "lead": null,
+   "cite": "1.2. Applicability & Scope",
+   "amount": {
+    "from": 100000,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [
+    "goods",
+    "construction",
+    "architecture & engineering",
+    "professional services",
+    "other general services"
+   ],
+   "doubts": [],
+   "doc": "f4aee2e3",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "521741765c",
+   "does": "exempts",
+   "about": "exempt",
+   "name": "Competitive procurement exempt contracts",
+   "says": "The DRIVE Policy does not apply to contracts that are exempt from competitive procurement.",
+   "quote": "Contracts exempt from competitive procurement1;",
+   "lead": "The Policy does not apply to:",
+   "cite": "1.2.1",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [],
+   "doc": "f4aee2e3",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "78931cf5d6",
+   "does": "exempts",
+   "about": "exempt",
+   "name": "First Look contracts under $100,000",
+   "says": "The DRIVE Policy does not apply to contracts under $100,000 that are subject to the First Look Program.",
+   "quote": "Contracts less than $100,000 subject to the First Look Program;",
+   "lead": "The Policy does not apply to:",
+   "cite": "1.2.2",
+   "amount": {
+    "from": null,
+    "above": false,
+    "to": 100000,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [],
+   "doc": "f4aee2e3",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "7a561a2339",
+   "does": "exempts",
+   "about": "contract",
+   "name": "Interlocal or cooperative contracts",
+   "says": "The DRIVE Policy does not apply to contracts awarded through interlocal or cooperative purchasing agreements.",
+   "quote": "Contracts awarded via an Interlocal or Cooperative purchasing agreements; and",
+   "lead": "The Policy does not apply to:",
+   "cite": "1.2.3",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [],
+   "doc": "f4aee2e3",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "a62d321909",
+   "does": "exempts",
+   "about": "exempt",
+   "name": "Federal or state mandated contracts",
+   "says": "The DRIVE Policy does not apply to contracts funded by federal or state sources that mandate different requirements.",
+   "quote": "Contracts funded through federal or state funding sources that mandate different requirements.",
+   "lead": "The Policy does not apply to:",
+   "cite": "1.2.4",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": true,
+   "things": [],
+   "doubts": [],
+   "doc": "f4aee2e3",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "3f0dd31072",
+   "does": "conflict",
+   "about": "fit",
+   "name": "Federal and state law governs",
+   "says": "Where contracts involve federal or state funds, the City must comply with applicable federal and state laws and regulations.",
+   "quote": "Where contracts involve federal or state funds, the City shall comply with applicable federal and state laws and regulations.",
+   "lead": null,
+   "cite": "1.2.4",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": true,
+   "things": [],
+   "doubts": [],
+   "doc": "f4aee2e3",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "b040a348a2",
+   "does": "requires",
+   "about": "fit",
+   "name": "First Look under $100,000",
+   "says": "City departments must follow the First Look Program requirements for solicitations under $100,000.",
+   "quote": "Adhere to the requirements of the First Look Program for solicitations under $100,000.",
+   "lead": null,
+   "cite": "3.2.2",
+   "amount": {
+    "from": null,
+    "above": false,
+    "to": 100000,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [],
+   "doc": "f4aee2e3",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "410cc4adbe",
+   "does": "requires",
+   "about": "paper",
+   "name": "SBE requirements in solicitations",
+   "says": "City departments must include SBE requirements in solicitations.",
+   "quote": "Include SBE requirements in solicitations.",
+   "lead": null,
+   "cite": "3.2.1",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [],
+   "doc": "f4aee2e3",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "059f4f7550",
+   "does": "adds",
+   "about": "amount",
+   "name": "SBE evaluation points over $100,000",
+   "says": "The Business Enterprise Hub grants evaluation points for SBE participation in responses to proposals estimated at more than $100,000.",
+   "quote": "Grant evaluation points to encourage meaningful inclusion of SBE participation in response to proposals estimated to be more than $100,000.",
+   "lead": null,
+   "cite": "3.1.9",
+   "amount": {
+    "from": 100000,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Business Enterprise Hub isn't named in its words."
+   ],
+   "doc": "f4aee2e3",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "d34f0c6afd",
+   "does": "adds",
+   "about": "amount",
+   "name": "Up to 20 preference points",
+   "says": "Where the law permits, solicitations may include up to 20 evaluation points for SBE utilization, local economic impact and engagement.",
+   "quote": "Where permitted by law, solicitations may include up to 20 evaluation points allocated as follows:",
+   "lead": null,
+   "cite": "5.2. Evaluation Preference Points",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [],
+   "doc": "f4aee2e3",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "f87cf5670c",
+   "does": "adds",
+   "about": "amount",
+   "name": "Contract-specific SBE goals",
+   "says": "The Business Enterprise Hub sets contract-specific SBE goals starting from category benchmarks and may maintain, increase, reduce or eliminate the goal.",
+   "quote": "BEH shall first reference the annual Contract Category Benchmark for the specific contract category when setting contract-specific participation goals, and then shall also have the authority to maintain, increase, reduce, or eliminate such goal",
+   "lead": null,
+   "cite": "5.1.2",
+   "amount": null,
+   "quotes": null,
+   "approver": "BEH",
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [],
+   "doc": "f4aee2e3",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "2f8351ea36",
+   "does": "adds",
+   "about": "paper",
+   "name": "Good faith effort documentation",
+   "says": null,
+   "quote": "When SBE participation targets are not met, vendors must show Good Faith Efforts by providing the following documentation:",
+   "lead": null,
+   "cite": "5.3. Good Faith Effort (GFE)",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [],
+   "doc": "f4aee2e3",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "5f21289071",
+   "does": "forbids",
+   "about": "amount",
+   "name": "No self-performance to avoid subcontracting",
+   "says": "Self-performance may not be used to avoid subcontracting or limit reasonable opportunities for other certified SBEs.",
+   "quote": "Self-performance may not be used to avoid subcontracting or limit reasonable opportunities for other certified SBEs.",
+   "lead": null,
+   "cite": "5.1.3",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [],
+   "doc": "f4aee2e3",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "ea42c00ee0",
+   "does": "requires",
+   "about": "amount",
+   "name": "Goods SBE benchmark",
+   "says": "The aspirational annual SBE participation benchmark for goods is 33%.",
+   "quote": "Goods: 33%",
+   "lead": "The City shall maintain Contract Category SBE Participation Benchmarks that serve as aspirational goals for each procurement category.",
+   "cite": "5.1.1.1",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [
+    "Goods"
+   ],
+   "doubts": [],
+   "doc": "f4aee2e3",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "54dab383c4",
+   "does": "requires",
+   "about": "amount",
+   "name": "Construction SBE benchmark",
+   "says": "The aspirational annual SBE participation benchmark for construction services is 33%.",
+   "quote": "Construction Services: 33%",
+   "lead": "The City shall maintain Contract Category SBE Participation Benchmarks that serve as aspirational goals for each procurement category.",
+   "cite": "5.1.1.2",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [
+    "Construction Services"
+   ],
+   "doubts": [],
+   "doc": "f4aee2e3",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "42accc226d",
+   "does": "requires",
+   "about": "amount",
+   "name": "A&E SBE benchmark",
+   "says": "The aspirational annual SBE participation benchmark for architectural and engineering services is 34%.",
+   "quote": "Architectural & Engineering Services: 34%",
+   "lead": "The City shall maintain Contract Category SBE Participation Benchmarks that serve as aspirational goals for each procurement category.",
+   "cite": "5.1.1.3",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [
+    "Architectural & Engineering Services"
+   ],
+   "doubts": [],
+   "doc": "f4aee2e3",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "5324a31b1b",
+   "does": "requires",
+   "about": "amount",
+   "name": "Professional services SBE benchmark",
+   "says": "The aspirational annual SBE participation benchmark for professional services is 38%.",
+   "quote": "Professional Services: 38%",
+   "lead": "The City shall maintain Contract Category SBE Participation Benchmarks that serve as aspirational goals for each procurement category.",
+   "cite": "5.1.1.4",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [
+    "Professional Services"
+   ],
+   "doubts": [],
+   "doc": "f4aee2e3",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "df42b0c3dc",
+   "does": "requires",
+   "about": "amount",
+   "name": "Other services SBE benchmark",
+   "says": "The aspirational annual SBE participation benchmark for other services is 30%.",
+   "quote": "Other Services: 30%",
+   "lead": "The City shall maintain Contract Category SBE Participation Benchmarks that serve as aspirational goals for each procurement category.",
+   "cite": "5.1.1.5",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [
+    "Other Services"
+   ],
+   "doubts": [],
+   "doc": "f4aee2e3",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "120c428791",
+   "does": "forbids",
+   "about": "amount",
+   "name": "No bundling to limit subcontracting",
+   "says": "Prime contractors must not bundle or structure work to increase self-performance at the expense of subcontracting opportunities.",
+   "quote": "Primes must not bundle or structure work to increase self-performance at the expense of subcontracting opportunities.",
+   "lead": null,
+   "cite": "5.1.3",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [],
+   "doc": "f4aee2e3",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "12f3986195",
+   "does": "adds",
+   "about": "paper",
+   "name": "Notify SBEs before closing",
+   "says": "As Good Faith Effort documentation, vendors must show notice to SBEs of subcontract opportunities at least 7 business days before bid closing.",
+   "quote": "Notification to SBEs of subcontract opportunities at least 7 business days before bid closing using multiple channels such as emails, phone calls, and electronic bidding sites.",
+   "lead": "When SBE participation targets are not met, vendors must show Good Faith Efforts by providing the following documentation:",
+   "cite": "5.3.1",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [],
+   "doc": "f4aee2e3",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "12146bd185",
+   "does": "adds",
+   "about": "special",
+   "name": "SBE substitution approval",
+   "says": "Substituting, removing, or reducing the scope of an SBE subcontractor requires prior written approval, good cause, and a certified SBE replacement supported by documented GFE.",
+   "quote": "Substitution, removal, or reduction in scope of an SBE subcontractor requires prior written approval. Requests must demonstrate good cause.",
+   "lead": null,
+   "cite": "6.2. Substitution of SBE Subcontractors",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [],
+   "doc": "f4aee2e3",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "9c889f41ea",
+   "does": "adds",
+   "about": "paper",
+   "name": "Prime contractor participation reports",
+   "says": "Prime contractors must submit periodic reports documenting payments to certified SBEs and the status of SBE commitments.",
+   "quote": "Prime contractors shall submit periodic participation reports documenting all payments made to certified SBEs and the status of SBE commitments.",
+   "lead": null,
+   "cite": "6.1. Reporting by Prime Contractor",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [],
+   "doc": "f4aee2e3",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "dea7633a97",
+   "does": "adds",
+   "about": "paper",
+   "name": "Final utilization report",
+   "says": "A final utilization report is required, and final payment may be withheld until it is verified.",
+   "quote": "A final utilization report is required; final payment may be withheld until verified.",
+   "lead": null,
+   "cite": "6.1.6",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [],
+   "doc": "f4aee2e3",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "70e3c1fabd",
+   "does": "adds",
+   "about": "special",
+   "name": "First Look informal solicitations",
+   "says": "The First Look Program gives small business enterprises priority access to informal solicitation opportunities and early visibility into upcoming procurement needs.",
+   "quote": "First Look Program – Provides SBEs priority access to informal solicitation opportunities and early visibility into upcoming procurement needs.",
+   "lead": "The City of Dallas shall support small business development through a coordinated set of capacity-building initiatives designed to expand readiness, competitiveness, and long-term sustainability of SBEs. Capacity- building activities under the DRIVE Program may include, but are not limited to:",
+   "cite": "5.4.1",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [],
+   "doc": "f4aee2e3",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "f447b867dd",
+   "does": "adds",
+   "about": "paper",
+   "name": "Report loss of certification",
+   "says": "Prime contractors must report an SBE subcontractor's loss of certification within five business days.",
+   "quote": "Loss of certification must be reported within five (5) business days.",
+   "lead": "Prime contractors shall submit periodic participation reports documenting all payments made to certified SBEs and the status of SBE commitments.",
+   "cite": "6.1.5",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [],
+   "doc": "f4aee2e3",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "266ccb3f26",
+   "does": "requires",
+   "about": "special",
+   "name": "Certified SBE replacements",
+   "says": "Replacement subcontractors for a substituted SBE must also be certified SBEs, supported by documented good faith efforts.",
+   "quote": "Replacement subcontractors must also be certified SBEs, supported by documented GFE.",
+   "lead": null,
+   "cite": "6.2",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [],
+   "doc": "f4aee2e3",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "767eed6f55",
+   "does": "requires",
+   "about": "amount",
+   "name": "Living Wage coverage threshold",
+   "says": "The policy applies to competitively solicited general service contracts whose estimated value exceeds $300,000, are labor-intensive, and have labor as the primary purpose.",
+   "quote": "The estimated contract value exceeds $300,000;",
+   "lead": "The Living Wage Policy applies to competitively solicited general service contracts that satisfy all the following criteria:",
+   "cite": "1.3.1",
+   "amount": {
+    "from": 300000,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "open",
+   "federal": false,
+   "things": [
+    "labor-intensive general services"
+   ],
+   "doubts": [
+    "The document is a draft. Find out whether it was adopted."
+   ],
+   "doc": "1eeeda3f",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "dafac7cb94",
+   "does": "exempts",
+   "about": "exempt",
+   "name": "Exempt from competitive procurement",
+   "says": "Contracts exempt from competitive procurement under Texas Local Government Code Section 252.022 are not covered.",
+   "quote": "Contracts that are exempt from competitive procurement under Section 252.022 of the Texas Local Government Code.",
+   "lead": "The Living Wage Policy does not apply to:",
+   "cite": "1.4.1",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "The document is a draft. Find out whether it was adopted."
+   ],
+   "doc": "1eeeda3f",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "1bc0a4b152",
+   "does": "exempts",
+   "about": "contract",
+   "name": "Interlocal or cooperative contracts",
+   "says": "Contracts awarded through an interlocal or cooperative purchasing agreement are not covered.",
+   "quote": "Contracts awarded via an Interlocal or Cooperative purchasing agreement.",
+   "lead": "The Living Wage Policy does not apply to:",
+   "cite": "1.4.2",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "The document is a draft. Find out whether it was adopted."
+   ],
+   "doc": "1eeeda3f",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "ab26091af6",
+   "does": "exempts",
+   "about": "special",
+   "name": "Emergency procurements",
+   "says": "Emergency procurements are not covered by the policy.",
+   "quote": "Emergency procurements",
+   "lead": "The Living Wage Policy does not apply to:",
+   "cite": "1.4.3",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "The document is a draft. Find out whether it was adopted."
+   ],
+   "doc": "1eeeda3f",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "d40dfad423",
+   "does": "exempts",
+   "about": "exempt",
+   "name": "Grant-funded conflicts",
+   "says": "Grant-funded contracts where federal or state requirements conflict are not covered.",
+   "quote": "Grant-funded contracts where federal/state requirements conflict.",
+   "lead": "The Living Wage Policy does not apply to:",
+   "cite": "1.4.4",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": true,
+   "things": [],
+   "doubts": [
+    "The document is a draft. Find out whether it was adopted."
+   ],
+   "doc": "1eeeda3f",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "0051934597",
+   "does": "exempts",
+   "about": "exempt",
+   "name": "Construction services",
+   "says": "Construction contracts, governed by Davis-Bacon prevailing wage requirements, are not covered.",
+   "quote": "Contracts for construction services, governed by the Davis-Bacon Prevailing Wage requirements as adopted by the Dallas City Council (Resolution No. 21- 0907).",
+   "lead": "The Living Wage Policy does not apply to:",
+   "cite": "1.4.5",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [
+    "construction services"
+   ],
+   "doubts": [
+    "The document is a draft. Find out whether it was adopted."
+   ],
+   "doc": "1eeeda3f",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "bf6385618c",
+   "does": "forbids",
+   "about": "approve",
+   "name": "Limits on administrative updates",
+   "says": "Administrative updates may not change the contract threshold, the wage methodology, or Council-approved policy provisions.",
+   "quote": "Administrative updates shall not modify:",
+   "lead": null,
+   "cite": "2.2",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "The document is a draft. Find out whether it was adopted."
+   ],
+   "doc": "1eeeda3f",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "ad27257d40",
+   "does": "requires",
+   "about": "amount",
+   "name": "Living Wage rate",
+   "says": "The Living Wage is set at $23.06 per hour for solicitations issued on or after October 1, 2026, and stays until Council amends it.",
+   "quote": "The Living Wage for covered contracts shall be established at $23.06 per hour for solicitations issued on or after October 1, 2026.",
+   "lead": null,
+   "cite": "3.3",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "The document is a draft. Find out whether it was adopted."
+   ],
+   "doc": "1eeeda3f",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "3089cb6389",
+   "does": "forbids",
+   "about": "approve",
+   "name": "No annual adjustment",
+   "says": "The Office of Procurement Services may not apply an annual adjustment to the Living Wage without further City Council action.",
+   "quote": "The OƯice of Procurement Services shall not implement an annual adjustment to the Living Wage without further City Council action.",
+   "lead": null,
+   "cite": "3.3",
+   "amount": null,
+   "quotes": null,
+   "approver": "City Council",
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "The document is a draft. Find out whether it was adopted."
+   ],
+   "doc": "1eeeda3f",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "b18874cc56",
+   "does": "requires",
+   "about": "paper",
+   "name": "Wage stated in solicitation",
+   "says": "The applicable Living Wage must be identified in each covered solicitation and applies for the contract term, including renewals.",
+   "quote": "The applicable Living Wage shall be identified in each covered solicitation and shall remain in eƯect for the term of the resulting contract, including any renewal options.",
+   "lead": null,
+   "cite": "3.3",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "open",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "The document is a draft. Find out whether it was adopted."
+   ],
+   "doc": "1eeeda3f",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "59164494dd",
+   "does": "requires",
+   "about": "paper",
+   "name": "Subcontractor compliance",
+   "says": "Contractors must require first-tier subcontractors to comply with the Living Wage.",
+   "quote": "Require first-tier subcontractors to comply with the Living Wage.",
+   "lead": "Contractors providing services on covered solicitations shall be required to:",
+   "cite": "4.1.2",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "open",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "The document is a draft. Find out whether it was adopted."
+   ],
+   "doc": "1eeeda3f",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "53ab5691c0",
+   "does": "adds",
+   "about": "paper",
+   "name": "Zip code employee report",
+   "says": "Contractors must report residential zip codes and numbers of employees affected by the wage floor, on set dates for the contract term.",
+   "quote": "shall be required to provide the buyer the residential zip code and respective number of employees directly impacted by the wage floor requirement ten days after Council approval and on January 1st, but not later than January 31st, for the term of the contract.",
+   "lead": null,
+   "cite": "4.2",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "The document is a draft. Find out whether it was adopted."
+   ],
+   "doc": "1eeeda3f",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "6a53637f4c",
+   "does": "requires",
+   "about": "amount",
+   "name": "Competitive solicitation scope",
+   "says": null,
+   "quote": "The Living Wage Policy applies to competitively solicited general service contracts that satisfy all the following criteria:",
+   "lead": null,
+   "cite": "1.3. Applicability & Scope",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "open",
+   "federal": false,
+   "things": [
+    "labor-intensive general services"
+   ],
+   "doubts": [
+    "$300,000 isn't in its words.",
+    "The document is a draft. Find out whether it was adopted."
+   ],
+   "doc": "1eeeda3f",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "a7d98188b7",
+   "does": "exempts",
+   "about": "exempt",
+   "name": "Professional services exempt",
+   "says": "The policy does not generally apply to professional services.",
+   "quote": "3.1.1. Professional Services",
+   "lead": "This policy does not generally apply to:",
+   "cite": "3.1. Exempted Service Categories",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [
+    "Professional Services"
+   ],
+   "doubts": [
+    "The document is a draft. Find out whether it was adopted."
+   ],
+   "doc": "1eeeda3f",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "af73da4890",
+   "does": "exempts",
+   "about": "exempt",
+   "name": "Architectural engineering exempt",
+   "says": "The policy does not generally apply to architectural and engineering services.",
+   "quote": "3.1.2. Architectural & Engineering Services",
+   "lead": "This policy does not generally apply to:",
+   "cite": "3.1. Exempted Service Categories",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [
+    "Architectural & Engineering Services"
+   ],
+   "doubts": [
+    "The document is a draft. Find out whether it was adopted."
+   ],
+   "doc": "1eeeda3f",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "3b7a02252a",
+   "does": "exempts",
+   "about": "exempt",
+   "name": "Planning services exempt",
+   "says": "The policy does not generally apply to planning services.",
+   "quote": "3.1.3. Planning Services",
+   "lead": "This policy does not generally apply to:",
+   "cite": "3.1. Exempted Service Categories",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [
+    "Planning Services"
+   ],
+   "doubts": [
+    "The document is a draft. Find out whether it was adopted."
+   ],
+   "doc": "1eeeda3f",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "9fd3561b71",
+   "does": "exempts",
+   "about": "exempt",
+   "name": "Consulting services exempt",
+   "says": "The policy does not generally apply to consulting services.",
+   "quote": "3.1.4. Consulting Services",
+   "lead": "This policy does not generally apply to:",
+   "cite": "3.1. Exempted Service Categories",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [
+    "Consulting Services"
+   ],
+   "doubts": [
+    "The document is a draft. Find out whether it was adopted."
+   ],
+   "doc": "1eeeda3f",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "3cbf9e0405",
+   "does": "exempts",
+   "about": "exempt",
+   "name": "Construction services exempt",
+   "says": "The policy does not generally apply to construction services.",
+   "quote": "3.1.5. Construction Services",
+   "lead": "This policy does not generally apply to:",
+   "cite": "3.1. Exempted Service Categories",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [
+    "Construction Services"
+   ],
+   "doubts": [
+    "The document is a draft. Find out whether it was adopted."
+   ],
+   "doc": "1eeeda3f",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "5544a1f152",
+   "does": "exempts",
+   "about": "exempt",
+   "name": "Goods and commodities exempt",
+   "says": "The policy does not generally apply to goods and commodities.",
+   "quote": "3.1.6. Goods and Commodities",
+   "lead": "This policy does not generally apply to:",
+   "cite": "3.1. Exempted Service Categories",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [
+    "Goods and Commodities"
+   ],
+   "doubts": [
+    "The document is a draft. Find out whether it was adopted."
+   ],
+   "doc": "1eeeda3f",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "6c204d860b",
+   "does": "exempts",
+   "about": "exempt",
+   "name": "Software and subscriptions exempt",
+   "says": "The policy does not generally apply to software, SaaS and subscription services.",
+   "quote": "3.1.7. Software, SaaS and subscription services",
+   "lead": "This policy does not generally apply to:",
+   "cite": "3.1. Exempted Service Categories",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [
+    "Software, SaaS and subscription services"
+   ],
+   "doubts": [
+    "The document is a draft. Find out whether it was adopted."
+   ],
+   "doc": "1eeeda3f",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "1eaf9a0145",
+   "does": "exempts",
+   "about": "exempt",
+   "name": "Insurance and risk exempt",
+   "says": "The policy does not generally apply to insurance and risk management.",
+   "quote": "3.1.8. Insurance & Risk Management",
+   "lead": "This policy does not generally apply to:",
+   "cite": "3.1. Exempted Service Categories",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [
+    "Insurance & Risk Management"
+   ],
+   "doubts": [
+    "The document is a draft. Find out whether it was adopted."
+   ],
+   "doc": "1eeeda3f",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "66d9e0295f",
+   "does": "exempts",
+   "about": "exempt",
+   "name": "Financial administrative exempt",
+   "says": "The policy does not generally apply to financial and administrative services.",
+   "quote": "3.1.9. Financial & Administrative Services",
+   "lead": "This policy does not generally apply to:",
+   "cite": "3.1. Exempted Service Categories",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [
+    "Financial & Administrative Services"
+   ],
+   "doubts": [
+    "The document is a draft. Find out whether it was adopted."
+   ],
+   "doc": "1eeeda3f",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "63c62a771e",
+   "does": "exempts",
+   "about": "exempt",
+   "name": "Testing and inspection exempt",
+   "says": "The policy does not generally apply to testing, laboratory and inspection services.",
+   "quote": "3.1.10. Testing, Laboratory & Inspection Services",
+   "lead": "This policy does not generally apply to:",
+   "cite": "3.1. Exempted Service Categories",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [
+    "Testing, Laboratory & Inspection Services"
+   ],
+   "doubts": [
+    "The document is a draft. Find out whether it was adopted."
+   ],
+   "doc": "1eeeda3f",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "baf702a67c",
+   "does": "exempts",
+   "about": "exempt",
+   "name": "Equipment rental exempt",
+   "says": "The policy does not generally apply to equipment rental services.",
+   "quote": "3.1.11. Equipment Rental Services",
+   "lead": "This policy does not generally apply to:",
+   "cite": "3.1. Exempted Service Categories",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [
+    "Equipment Rental Services"
+   ],
+   "doubts": [
+    "The document is a draft. Find out whether it was adopted."
+   ],
+   "doc": "1eeeda3f",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "cdfa40dbb7",
+   "does": "exempts",
+   "about": "exempt",
+   "name": "Concessions exempt",
+   "says": "The policy does not generally apply to concessions.",
+   "quote": "3.1.12. Concessions",
+   "lead": "This policy does not generally apply to:",
+   "cite": "3.1. Exempted Service Categories",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [
+    "Concessions"
+   ],
+   "doubts": [
+    "The document is a draft. Find out whether it was adopted."
+   ],
+   "doc": "1eeeda3f",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "b7fdb7db18",
+   "does": "adds",
+   "about": "fit",
+   "name": "Covered service categories",
+   "says": "The policy applies to the listed service categories, which OPS may update administratively.",
+   "quote": "This policy applies to the following services. OPS may administratively update covered service categories as service delivery models evolve.",
+   "lead": null,
+   "cite": "3.2. Covered Service Categories",
+   "amount": null,
+   "quotes": null,
+   "approver": "OPS",
+   "way": "any",
+   "federal": false,
+   "things": [
+    "Janitorial and Custodial Services",
+    "Security Guard Services",
+    "Landscaping and Grounds Maintenance",
+    "Facility Maintenance and Building Services",
+    "Automotive Maintenance",
+    "Ground Transportation"
+   ],
+   "doubts": [
+    "The document is a draft. Find out whether it was adopted."
+   ],
+   "doc": "1eeeda3f",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "1aeeba9e54",
+   "does": "adds",
+   "about": "approve",
+   "name": "Administrative authority",
+   "says": "The Assistant Director/Purchasing Agent administers the policy and may update covered service categories.",
+   "quote": "2.1.2. Update covered service categories",
+   "lead": "The Assistant Director/Purchasing Agent, or successor position designated by the City Manager, shall administer the Living Wage Policy. The designee may:",
+   "cite": "2.1 Administrative Authority",
+   "amount": null,
+   "quotes": null,
+   "approver": "Assistant Director/Purchasing Agent",
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "The document is a draft. Find out whether it was adopted."
+   ],
+   "doc": "1eeeda3f",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "716ecd3bb8",
+   "does": "adds",
+   "about": "paper",
+   "name": "Wage review by Council",
+   "says": "City Council must review the Living Wage Policy at least once every two years.",
+   "quote": "The Living Wage Policy shall be reviewed by City Council at least once every two (2) years to",
+   "lead": null,
+   "cite": "3.4. Review",
+   "amount": null,
+   "quotes": null,
+   "approver": "City Council",
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "The document is a draft. Find out whether it was adopted."
+   ],
+   "doc": "1eeeda3f",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "479fb7d08e",
+   "does": "requires",
+   "about": "amount",
+   "name": "Formal solicitation over $100,000",
+   "says": "Under the new state law threshold, formal solicitations are required only when an expenditure exceeds $100,000.",
+   "quote": "Formal Solicitations are only required if an expenditure exceeds $100,000",
+   "lead": null,
+   "cite": "SB 1173 - Overview",
+   "amount": {
+    "from": 100000,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "open",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "The document describes this rule and isn't the rule itself, so it may be out of date."
+   ],
+   "doc": "2822025d",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "19c2d1a67f",
+   "does": "adds",
+   "about": "amount",
+   "name": "Expanded HUB requirements",
+   "says": "State law expanded HUB requirements for purchases between $3,000 and $100,000.",
+   "quote": "Expanded HUB requirements for purchases between $3,000 and $100,000",
+   "lead": null,
+   "cite": "SB 1173 - Overview",
+   "amount": {
+    "from": 3000,
+    "above": false,
+    "to": 100000,
+    "through": true
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "The document describes this rule and isn't the rule itself, so it may be out of date."
+   ],
+   "doc": "2822025d",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "0adbe621d9",
+   "does": "exempts",
+   "about": "approve",
+   "name": "Small general change orders",
+   "says": "Change orders to a general goods and services contract under $50,000 may be approved administratively.",
+   "quote": "Change orders to a general goods and services contract of <$50,000 may be approved administratively.",
+   "lead": "SB1173 did not change the existing requirements for Change Orders",
+   "cite": "Change Orders – No Legislative Change",
+   "amount": {
+    "from": null,
+    "above": false,
+    "to": 50000,
+    "through": false
+   },
+   "quotes": null,
+   "approver": "administratively",
+   "way": "any",
+   "federal": false,
+   "things": [
+    "general goods and services contract"
+   ],
+   "doubts": [
+    "The document describes this rule and isn't the rule itself, so it may be out of date."
+   ],
+   "doc": "2822025d",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "9ed6d259a0",
+   "does": "exempts",
+   "about": "approve",
+   "name": "Small construction change orders",
+   "says": "Change orders to a facility construction contract under $100,000 may be approved administratively.",
+   "quote": "Change orders to a facility construction contract of <$100,000 may be approved administratively.",
+   "lead": "SB1173 did not change the existing requirements for Change Orders",
+   "cite": "Change Orders – No Legislative Change",
+   "amount": {
+    "from": null,
+    "above": false,
+    "to": 100000,
+    "through": false
+   },
+   "quotes": null,
+   "approver": "administratively",
+   "way": "any",
+   "federal": false,
+   "things": [
+    "facility construction contract"
+   ],
+   "doubts": [
+    "The document describes this rule and isn't the rule itself, so it may be out of date."
+   ],
+   "doc": "2822025d",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "a4cab7f518",
+   "does": "forbids",
+   "about": "special",
+   "name": "25% change order limit",
+   "says": "No contract may be increased or decreased by more than 25% of the original contract.",
+   "quote": "No contract may be increased or decreased by more than 25% of the original contract.",
+   "lead": "SB1173 did not change the existing requirements for Change Orders",
+   "cite": "Change Orders – No Legislative Change",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "The document describes this rule and isn't the rule itself, so it may be out of date."
+   ],
+   "doc": "2822025d",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "7b17252eda",
+   "does": "adds",
+   "about": "approve",
+   "name": "JOC task order Council approval",
+   "says": "Job, task or purchase orders under a Job Order Contract exceeding $500,000 must be approved by City Council.",
+   "quote": "Job, Tasks or Purchase Orders under a Job Order Contract exceeding $500,000 must be approved by City Council",
+   "lead": null,
+   "cite": "Other Contract Thresholds – JOC Task Orders",
+   "amount": {
+    "from": 500000,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": "City Council",
+   "way": "own_contract",
+   "federal": false,
+   "things": [
+    "Job Order Contract"
+   ],
+   "doubts": [
+    "The document describes this rule and isn't the rule itself, so it may be out of date."
+   ],
+   "doc": "2822025d",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "3aa1f4089b",
+   "does": "exempts",
+   "about": "approve",
+   "name": "Economic incentives administrative award",
+   "says": "Incentive offers valued at or below $1 million for projects in Target Areas may be awarded by Administrative Action.",
+   "quote": "Incentive offers valued at or below $1 million for projects in Target Areas",
+   "lead": "In January 2023 City Council amended the City of Dallas’ Economic Development Policy to allow for certain incentives to be awarded via Administrative Action:",
+   "cite": "Other Contract Thresholds – Economic Incentives",
+   "amount": null,
+   "quotes": null,
+   "approver": "Administrative Action",
+   "way": "any",
+   "federal": false,
+   "things": [
+    "economic incentives"
+   ],
+   "doubts": [
+    "$1,000,000 isn't in its words.",
+    "The document describes this rule and isn't the rule itself, so it may be out of date."
+   ],
+   "doc": "2822025d",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "2ae86ad340",
+   "does": "exempts",
+   "about": "approve",
+   "name": "As-of-right tax abatements",
+   "says": "As-of-right tax abatements for certain projects in Target Areas may be awarded by Administrative Action.",
+   "quote": "As-of-right tax abatements for certain projects in Target Areas",
+   "lead": "In January 2023 City Council amended the City of Dallas’ Economic Development Policy to allow for certain incentives to be awarded via Administrative Action:",
+   "cite": "Other Contract Thresholds – Economic Incentives",
+   "amount": null,
+   "quotes": null,
+   "approver": "Administrative Action",
+   "way": "any",
+   "federal": false,
+   "things": [
+    "tax abatements"
+   ],
+   "doubts": [
+    "The document describes this rule and isn't the rule itself, so it may be out of date."
+   ],
+   "doc": "2822025d",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "080e51392e",
+   "does": "requires",
+   "about": "amount",
+   "name": "Raise bid threshold to $100,000",
+   "says": null,
+   "quote": "Raise the thresholds for when a City contracts must be competitively bid from $50,000 to $100,000, as allowed by state law",
+   "lead": null,
+   "cite": "Proposed Chapter 2 Amendments",
+   "amount": {
+    "from": 100000,
+    "above": false,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "open",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "The document describes this rule and isn't the rule itself, so it may be out of date."
+   ],
+   "doc": "2822025d",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "f1eb71a5c9",
+   "does": "adds",
+   "about": "approve",
+   "name": "Council review above admin threshold",
+   "says": "Council will continue to review and approve contracts above the administrative action threshold.",
+   "quote": "Contracts above the administrative action threshold",
+   "lead": "Council will continue to review and approve",
+   "cite": "Proposed Chapter 2 Amendments",
+   "amount": null,
+   "quotes": null,
+   "approver": "Council",
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "The document describes this rule and isn't the rule itself, so it may be out of date."
+   ],
+   "doc": "2822025d",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "fd3399a5f6",
+   "does": "adds",
+   "about": "approve",
+   "name": "Council review of change orders",
+   "says": "Council will continue to review and approve change orders exceeding the legal threshold.",
+   "quote": "Change orders exceeding the legal threshold",
+   "lead": "Council will continue to review and approve",
+   "cite": "Proposed Chapter 2 Amendments",
+   "amount": null,
+   "quotes": null,
+   "approver": "Council",
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "The document describes this rule and isn't the rule itself, so it may be out of date."
+   ],
+   "doc": "2822025d",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "2b952c6d7f",
+   "does": "adds",
+   "about": "approve",
+   "name": "Council review of ID/IQ contracts",
+   "says": "Council will continue to review and approve indefinite delivery and indefinite quantity contracts.",
+   "quote": "Indefinite delivery and indefinite quantity contracts",
+   "lead": "Council will continue to review and approve",
+   "cite": "Proposed Chapter 2 Amendments",
+   "amount": null,
+   "quotes": null,
+   "approver": "Council",
+   "way": "any",
+   "federal": false,
+   "things": [
+    "indefinite delivery and indefinite quantity contracts"
+   ],
+   "doubts": [
+    "The document describes this rule and isn't the rule itself, so it may be out of date."
+   ],
+   "doc": "2822025d",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "09e9d945c8",
+   "does": "adds",
+   "about": "approve",
+   "name": "Council review of high-visibility procurements",
+   "says": "Council will continue to review and approve procurements with high visibility or significant community impact.",
+   "quote": "Procurements with high-visibility or significant community impact",
+   "lead": "Council will continue to review and approve",
+   "cite": "Proposed Chapter 2 Amendments",
+   "amount": null,
+   "quotes": null,
+   "approver": "Council",
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "The document describes this rule and isn't the rule itself, so it may be out of date."
+   ],
+   "doc": "2822025d",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "6afe36a091",
+   "does": "requires",
+   "about": "approve",
+   "name": "Council approval above threshold",
+   "says": "The City Council must approve contracts above the administrative action threshold; the Council will continue to review and approve them.",
+   "quote": "Contracts above the administrative action threshold",
+   "lead": "Council will continue to review and approve",
+   "cite": "Proposed Chapter 2 Amendments",
+   "amount": null,
+   "quotes": null,
+   "approver": "Council",
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "The document describes this rule and isn't the rule itself, so it may be out of date."
+   ],
+   "doc": "2822025d",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "1aa70eeb22",
+   "does": "requires",
+   "about": "amount",
+   "name": "Formal bidding over $50,000",
+   "says": "For goods or services over $50,000, Texas law mandates a formal procurement process with competitive bidding.",
+   "quote": "Currently, when a City department identifies a need for goods or services over $50,000, Texas law mandates a formal procurement process, requiring competitive bidding.",
+   "lead": null,
+   "cite": "Council's Oversight Role and Procurement Timelines",
+   "amount": {
+    "from": 50000,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "open",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "The document describes this rule and isn't the rule itself, so it may be out of date.",
+    "Agora holds $100,000 for this, from City of Dallas ordinance amending Code §§ 2-30 to 2-32 (October 8, 2025). Find out which one is in force."
+   ],
+   "doc": "2822025d",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "3eef35085a",
+   "does": "adds",
+   "about": "approve",
+   "name": "Council approval over $100,000",
+   "says": "A procurement exceeding $100,000 requires Dallas City Council approval.",
+   "quote": "If the procurement exceeds $100,000, Dallas City Council approval is required.",
+   "lead": null,
+   "cite": "Council's Oversight Role and Procurement Timelines",
+   "amount": {
+    "from": 100000,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": "Dallas City Council",
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "The document describes this rule and isn't the rule itself, so it may be out of date.",
+    "Agora holds $300,000 for this, from City of Dallas ordinance amending Code §§ 2-30 to 2-32 (October 8, 2025). Find out which one is in force."
+   ],
+   "doc": "2822025d",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "cec937b7b9",
+   "does": "exempts",
+   "about": "amount",
+   "name": "Card purchases up to $3,000",
+   "says": "The purchasing card program lets employees use commercial cards for small purchases of $3,000 or less of goods or services, air travel and hotel stays needed for business.",
+   "quote": "provides employees with commercial credit cards to use for small dollar value purchases ($3,000 or less) of goods and/or services, air travel, and hotel accommodations necessary for business purposes.",
+   "lead": null,
+   "cite": "Executive Summary",
+   "amount": {
+    "from": null,
+    "above": false,
+    "to": 3000,
+    "through": true
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "state_contract",
+   "federal": false,
+   "things": [
+    "goods",
+    "services",
+    "air travel",
+    "hotel accommodations"
+   ],
+   "doubts": [
+    "The document describes this rule and isn't the rule itself, so it may be out of date."
+   ],
+   "doc": "e68a94b2",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "8a82f6a212",
+   "does": "requires",
+   "about": "fit",
+   "name": "Public purpose required",
+   "says": "Purchases made with a purchasing card must be for an authorized public purpose.",
+   "quote": "The objective of this audit was to determine if departments are using purchasing cards for authorized public purposes.",
+   "lead": null,
+   "cite": "Executive Summary",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "The document describes this rule and isn't the rule itself, so it may be out of date."
+   ],
+   "doc": "e68a94b2",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "da5e5232a6",
+   "does": "requires",
+   "about": "contract",
+   "name": "Use master agreements",
+   "says": "The audit lists not using a master agreement as an example of failing to comply with an administrative directive requirement.",
+   "quote": "Not using a master agreement; five departments, 19 percent.",
+   "lead": "The following are examples where an administrative directive requirement was not complied with and the number of departments that had the purchasing activity.",
+   "cite": "Observation B: Administrative Directive Non-Compliance Analysis",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "The document describes this rule and isn't the rule itself, so it may be out of date."
+   ],
+   "doc": "e68a94b2",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "3f4c024537",
+   "does": "forbids",
+   "about": "amount",
+   "name": "No split transactions",
+   "says": "Performing a split transaction is listed as non-compliance with an administrative directive requirement.",
+   "quote": "Performing a split transaction; five departments, 19 percent.",
+   "lead": "The following are examples where an administrative directive requirement was not complied with and the number of departments that had the purchasing activity.",
+   "cite": "Observation B: Administrative Directive Non-Compliance Analysis",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "The document describes this rule and isn't the rule itself, so it may be out of date."
+   ],
+   "doc": "e68a94b2",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "035d92a081",
+   "does": "adds",
+   "about": "paper",
+   "name": "Monthly transaction log",
+   "says": "Not keeping a monthly transaction log is listed as non-compliance with an administrative directive requirement.",
+   "quote": "No monthly transaction log; five departments, 19 percent.",
+   "lead": "The following are examples where an administrative directive requirement was not complied with and the number of departments that had the purchasing activity.",
+   "cite": "Observation B: Administrative Directive Non-Compliance Analysis",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "The document describes this rule and isn't the rule itself, so it may be out of date."
+   ],
+   "doc": "e68a94b2",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "850ae1300b",
+   "does": "adds",
+   "about": "paper",
+   "name": "Travel request or reimbursement form",
+   "says": "Lacking an approved travel request or reimbursement form is listed as non-compliance with an administrative directive requirement.",
+   "quote": "Lack of an approved travel request or reimbursement form; five departments, 19 percent.",
+   "lead": "The following are examples where an administrative directive requirement was not complied with and the number of departments that had the purchasing activity.",
+   "cite": "Observation B: Administrative Directive Non-Compliance Analysis",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [
+    "travel"
+   ],
+   "doubts": [
+    "The document describes this rule and isn't the rule itself, so it may be out of date."
+   ],
+   "doc": "e68a94b2",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "aeb07b614d",
+   "does": "forbids",
+   "about": "exempt",
+   "name": "No flight insurance",
+   "says": "Purchase of flight insurance is listed as non-compliance with an administrative directive requirement.",
+   "quote": "Purchase of flight insurance; four departments, 15 percent.",
+   "lead": "The following are examples where an administrative directive requirement was not complied with and the number of departments that had the purchasing activity.",
+   "cite": "Observation B: Administrative Directive Non-Compliance Analysis",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [
+    "flight insurance"
+   ],
+   "doubts": [
+    "The document describes this rule and isn't the rule itself, so it may be out of date."
+   ],
+   "doc": "e68a94b2",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "21af781f19",
+   "does": "forbids",
+   "about": "exempt",
+   "name": "No sales tax charged",
+   "says": "Being charged sales tax is listed as non-compliance with an administrative directive requirement.",
+   "quote": "Being charged sales tax; one department, 4 percent.",
+   "lead": "The following are examples where an administrative directive requirement was not complied with and the number of departments that had the purchasing activity.",
+   "cite": "Observation B: Administrative Directive Non-Compliance Analysis",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "The document describes this rule and isn't the rule itself, so it may be out of date."
+   ],
+   "doc": "e68a94b2",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "540d683a35",
+   "does": "requires",
+   "about": "fit",
+   "name": "Use City procurement process",
+   "says": "Not using the City's procurement process is listed as non-compliance with an administrative directive requirement.",
+   "quote": "Not using the City’s procurement process; one department, 4 percent.",
+   "lead": "The following are examples where an administrative directive requirement was not complied with and the number of departments that had the purchasing activity.",
+   "cite": "Observation B: Administrative Directive Non-Compliance Analysis",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "The document describes this rule and isn't the rule itself, so it may be out of date."
+   ],
+   "doc": "e68a94b2",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "b3aa6cd7d0",
+   "does": "adds",
+   "about": "approve",
+   "name": "IT approval for accessories",
+   "says": "City policy calls for Information and Technology Services approval before computer accessories are purchased.",
+   "quote": "Conform with the City’s policy regarding Information and Technology Services approval before purchasing computer accessories.",
+   "lead": null,
+   "cite": "B.4",
+   "amount": null,
+   "quotes": null,
+   "approver": "Information and Technology Services",
+   "way": "any",
+   "federal": false,
+   "things": [
+    "computer accessories"
+   ],
+   "doubts": [
+    "The document describes this rule and isn't the rule itself, so it may be out of date."
+   ],
+   "doc": "e68a94b2",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "e12dd031a9",
+   "does": "requires",
+   "about": "amount",
+   "name": "Small-dollar card purchases",
+   "says": "The purchasing card program is for small-dollar purchases of goods and services of $3,000 or less, plus air travel and hotel for official City business.",
+   "quote": "Purchasing Card Program provides employees with commercial credit cards used for small-dollar purchases of goods and services ($3,000 or less), as well as air travel and hotel accommodations necessary for official City business.",
+   "lead": null,
+   "cite": "Background",
+   "amount": {
+    "from": null,
+    "above": false,
+    "to": 3000,
+    "through": true
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "state_contract",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "The document describes this rule and isn't the rule itself, so it may be out of date."
+   ],
+   "doc": "e68a94b2",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "0aa8c1ed5e",
+   "does": "adds",
+   "about": "paper",
+   "name": "Monthly transaction log",
+   "says": "Each cardholder must document all purchases on a monthly transaction log and reconcile the statement against it with supporting receipts.",
+   "quote": "Each cardholder is required to document all purchases on a monthly transaction log and reconcile their monthly credit card statement against the log with supporting purchase receipts.",
+   "lead": null,
+   "cite": "Background",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "The document describes this rule and isn't the rule itself, so it may be out of date."
+   ],
+   "doc": "e68a94b2",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "d620ed1c53",
+   "does": "adds",
+   "about": "approve",
+   "name": "Supervisor and coordinator review",
+   "says": "The reconciled statement with receipts is reviewed by the cardholder's supervisor and the department Purchasing Card Coordinator.",
+   "quote": "The reconciled statement, with supporting receipts, is reviewed by the cardholder’s supervisor and the designated department Purchasing Card Coordinator to ensure the transaction log is complete and accurate.",
+   "lead": null,
+   "cite": "Background",
+   "amount": null,
+   "quotes": null,
+   "approver": "cardholder’s supervisor and the designated department Purchasing Card Coordinator",
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "The document describes this rule and isn't the rule itself, so it may be out of date."
+   ],
+   "doc": "e68a94b2",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
   {
    "id": "b67a48819e",
    "about": "amount",
@@ -2383,15 +4406,15 @@
    "kind": "code",
    "name": "City code and charter on purchasing",
    "status": "read",
-   "url": "https://files.amlegal.com/pdffiles/Dallas/33255.pdf",
+   "url": "https://codelibrary.amlegal.com/codes/dallas/latest/dallas_tx/0-0-0-134138",
    "why": null
   },
   {
    "kind": "signers",
    "name": "Who can sign and approve, by amount",
-   "status": "missing",
+   "status": "unsearched",
    "url": null,
-   "why": "Nothing turned up on the agency's own site or in its published code."
+   "why": "Agora holds a paper about it, and not the document."
   },
   {
    "kind": "coop",
@@ -2410,9 +4433,23 @@
   {
    "kind": "card",
    "name": "Purchasing card policy",
-   "status": "missing",
+   "status": "unsearched",
    "url": null,
-   "why": "Nothing turned up on the agency's own site or in its published code."
+   "why": "Agora holds a paper about it, and not the document."
+  },
+  {
+   "kind": "named:administrative directive 4-05",
+   "name": "Administrative Directive 4-05",
+   "status": "unsearched",
+   "url": null,
+   "why": "Named in \"the list of what Agora couldn't find\"."
+  },
+  {
+   "kind": "named:administrative directive 4-15",
+   "name": "Administrative Directive 4-15",
+   "status": "unsearched",
+   "url": null,
+   "why": "Named in \"Audit of Purchasing Card Usage\"."
   }
  ]
 }

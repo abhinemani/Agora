@@ -3,6 +3,7 @@
 //
 //   npm run analyze -- --agency gov_tx_plano --find                      start from its gap list, look for those documents online and read them
 //   npm run analyze -- --agency gov_tx_dallas --doc "manual|Label|https://…|dallas-….pdf"   read a kept copy (repeatable)
+//   npm run analyze -- --agency gov_tx_dallas --recheck                  no reading, no cost: mark drafts, out-of-date figures and gaps again
 //   … --dry                                                              say what it would read and cost, and stop
 //   … --max 3                                                            stop before spending more than $3 (2 by default)
 //
@@ -18,7 +19,9 @@ import { gatherDocs, kindOf, toSeek, wantedNow, type Gathered } from "../lib/age
 import { aiRecords } from "../lib/ai-log";
 import { getGovernment } from "../lib/directory";
 import { readBuffer } from "../lib/doc-fetch";
+import { namedIn, namedWanted, standingOf, withDoubts } from "../lib/found-checks";
 import { compare, foundPath, heldLines, mergeFound, type FoundDoc, type FoundFile, type FoundRule } from "../lib/found-rules";
+import { heldPolicy } from "../lib/local-rules";
 import { flat } from "../lib/quote-text";
 import { readAllRules } from "../lib/rule-reader";
 
@@ -66,6 +69,25 @@ async function textOf(path: string): Promise<string> {
   if (has("find") && has("dry")) console.log("A search costs about $0.30, and each document it opens about $0.05 for ten pages.");
   const path = foundPath(gov.id);
   const had = existsSync(path) ? (JSON.parse(readFileSync(path, "utf8")) as FoundFile) : null;
+  const law = heldPolicy(who);
+  // What the rules on file say wasn't found may name a policy too.
+  const listed = { label: "the list of what Agora couldn't find", url: null, names: namedIn((law?.missing ?? []).map((m) => `${m} (purchasing)`).join(" ")) };
+  if (has("recheck")) {
+    if (!had) throw new Error(`Nothing has been found for ${gov.name} yet.`);
+    const docs: FoundDoc[] = [];
+    for (const d of had.docs) {
+      const text = d.file && existsSync(join("seed/rules/source", d.file)) ? await textOf(join("seed/rules/source", d.file)) : "";
+      docs.push({ ...d, standing: standingOf(d.label, text) ?? undefined, names: text ? namedIn(text) : (d.names ?? []) });
+    }
+    const rules = had.rules.map((r) => withDoubts(r, docs.find((d) => d.id === r.doc) ?? {}, law));
+    // A document that turned out not to be the rule leaves its place on the list open again.
+    const real = (kind: string) => docs.some((d) => d.kind === kind && !d.standing);
+    const wanted = had.wanted.filter((w) => !w.kind.startsWith("named:")).map((w) => (w.status === "read" && !real(w.kind) ? { ...w, status: "unsearched" as const, url: null, why: "Agora holds a paper about it, and not the document." } : w));
+    const out = { ...had, docs, rules, wanted: [...wanted, ...namedWanted([listed, ...docs], had.wanted.some((w) => w.kind.startsWith("named:") && w.status === "missing"))] };
+    writeFileSync(path, `${JSON.stringify(out, null, 1)}\n`);
+    console.log(`${rules.filter((r) => r.doubts.length).length} of ${rules.length} rules carry a doubt. Still to find: ${toSeek(gov.entity_type, out.wanted).map((k) => k.name).join("; ") || "nothing"}.`);
+    return;
+  }
   if (has("find")) console.log(`Still to find for ${gov.name}: ${toSeek(gov.entity_type, had?.wanted).map((k) => k.name).join("; ") || "nothing"}.`);
   let gathered: Gathered | null = null;
   if (has("find") && !has("dry")) {
@@ -111,9 +133,9 @@ async function textOf(path: string): Promise<string> {
     }
     const doc = createHash("sha256").update(s.url ?? s.file ?? s.label).digest("hex").slice(0, 8);
     const kind = s.kind === "other" ? (kindOf(who.entity, s.label, s.url) ?? "other") : s.kind;
-    docs.push({ id: doc, label: s.label, url: s.url, file: s.file, sha: createHash("sha256").update(flat(s.text)).digest("hex").slice(0, 16), chars: s.text.length, dated: r.dated, read_on: today(), kind, unturned: r.unturned, dropped: r.dropped.length, unread_parts: r.unread });
-    rules.push(...r.rules.filter((x) => !rules.some((y) => y.id === x.id)).map((x) => ({ ...x, doc, review: null, seen_on: today() })));
-    console.log(`${s.label}: ${r.rules.length} rules (${r.rules.filter((x) => x.doubts.length).length} with a doubt), ${r.dropped.length} thrown out, ${r.unturned.length} sentences with an amount in no rule${r.unread ? `, ${r.unread} of ${r.parts} parts unread` : ""}.`);
+    docs.push({ id: doc, label: s.label, url: s.url, file: s.file, sha: createHash("sha256").update(flat(s.text)).digest("hex").slice(0, 16), chars: s.text.length, dated: r.dated, read_on: today(), kind, unturned: r.unturned, dropped: r.dropped.length, unread_parts: r.unread, standing: standingOf(s.label, s.text) ?? undefined, names: namedIn(s.text) });
+    rules.push(...r.rules.filter((x) => !rules.some((y) => y.id === x.id)).map((x) => withDoubts({ ...x, doc, review: null, seen_on: today() }, docs[docs.length - 1], law)));
+    console.log(`${s.label}${docs[docs.length - 1].standing === "draft" ? " [a draft]" : docs[docs.length - 1].standing ? " [describes the rules]" : ""}: ${r.rules.length} rules (${rules.filter((x) => x.doc === doc && x.doubts.length).length} with a doubt), ${r.dropped.length} thrown out, ${r.unturned.length} sentences with an amount in no rule${r.unread ? `, ${r.unread} of ${r.parts} parts unread` : ""}.`);
     // What is on file from this same document says how well the reading went.
     const page = flat(s.text);
     const held = heldLines(who).filter((h) => page.includes(flat(h.quote)));
@@ -123,7 +145,7 @@ async function textOf(path: string): Promise<string> {
     }
   }
   const read = [...(had?.docs ?? []), ...docs];
-  const now: FoundFile = { id: gov.id, agency: gov.name, state: gov.state, entity: gov.entity_type, read_on: today(), docs, rules, wanted: wantedNow(gov.entity_type, read, gathered?.leads ?? null) };
+  const now: FoundFile = { id: gov.id, agency: gov.name, state: gov.state, entity: gov.entity_type, read_on: today(), docs, rules, wanted: [...wantedNow(gov.entity_type, read, gathered?.leads ?? null), ...namedWanted([listed, ...read], Boolean(gathered), gathered?.leads)] };
   const out = mergeFound(had, now);
   mkdirSync(dirname(path), { recursive: true });
   writeFileSync(path, `${JSON.stringify(out, null, 1)}\n`);

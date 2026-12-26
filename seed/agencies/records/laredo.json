@@ -312,6 +312,269 @@
      "not": []
     }
    }
+  },
+  {
+   "id": "tx.laredo-transit-management",
+   "name": "Laredo Transit Management",
+   "also_called": [
+    "El Metro",
+    "Laredo Transit Management Inc."
+   ],
+   "jurisdiction": {
+    "state": "TX",
+    "kind": "special_district",
+    "county": null,
+    "metro": "Laredo",
+    "people": null
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-26",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Under $1,000",
+     "from": 0,
+     "needs": "No quotes needed",
+     "set_by": [
+      "local"
+     ],
+     "approver": "Purchasing agent"
+    },
+    {
+     "amount": "From $1,000, up to $7,000",
+     "from": 1000,
+     "needs": "Three quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": "Purchasing agent"
+    },
+    {
+     "amount": "Over $7,000, up to $50,000",
+     "from": 7000,
+     "needs": "Three quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": "City manager"
+    },
+    {
+     "amount": "Over $50,000",
+     "from": 50000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": "City council, as the Laredo Mass Transit Board"
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:ltmi-small",
+     "topic": "amount",
+     "text": "Under $1,000, purchasing uses its own judgment on the best price.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Purchased at the best price based on the personal judgment of Purchasing.",
+     "cite": null,
+     "url": "https://cityoflaredo.com/home/showpublisheddocument/1856/638106011492000000",
+     "read": "checked"
+    },
+    {
+     "id": "policy:ltmi-agent",
+     "topic": "approve",
+     "text": "The purchasing agent approves up to $2,500, and the finance director up to $7,000.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "Purchasing agent",
+     "quote": "Purchasing Agent - All purchases to $2,500.00, with the exception of all capital outlay purchases.",
+     "cite": null,
+     "url": "https://cityoflaredo.com/home/showpublisheddocument/1856/638106011492000000",
+     "read": "checked"
+    },
+    {
+     "id": "policy:ltmi-coop",
+     "topic": "contract",
+     "text": "Materials and supplies can come from an approved co-op contract, such as H-GAC, BuyBoard or TXMAS.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Materials and supplies may also be secured utilizing an approved cooperative purchasing contract (i.e. H-GAC, BuyBoard, TXMAS, etc.).",
+     "cite": null,
+     "url": "https://cityoflaredo.com/home/showpublisheddocument/1856/638106011492000000",
+     "read": "checked"
+    },
+    {
+     "id": "route:ltmi-coops",
+     "topic": "contract",
+     "text": "Laredo’s transit agency can buy materials and supplies through an approved co-op contract, such as H-GAC, BuyBoard or TXMAS.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "Over $50,000, the city council as the Laredo Mass Transit Board.",
+     "quote": "Materials and supplies may also be secured utilizing an approved cooperative purchasing contract (i.e. H-GAC, BuyBoard, TXMAS, etc.).",
+     "cite": "Purchasing and Procurement Policy, section 1(B)",
+     "url": "https://cityoflaredo.com/home/showpublisheddocument/1856/638106011492000000",
+     "read": "checked"
+    },
+    {
+     "id": "route:ltmi-sole",
+     "topic": "special",
+     "text": "Laredo’s transit agency can buy without competition when only one responsible source can meet the need.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "available from only one responsible source, and no other supplies or services will satisfy its requirements",
+     "cite": "Purchasing and Procurement Policy, section 31",
+     "url": "https://cityoflaredo.com/home/showpublisheddocument/1856/638106011492000000",
+     "read": "checked"
+    },
+    {
+     "id": "route:ltmi-emergency",
+     "topic": "special",
+     "text": "Laredo’s transit agency can skip competition when an emergency can’t wait for it.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "The public exigency or emergency for the requirement will not permit a delay resulting from competitive solicitation",
+     "cite": "Purchasing and Procurement Policy, section 31",
+     "url": "https://cityoflaredo.com/home/showpublisheddocument/1856/638106011492000000",
+     "read": "checked"
+    },
+    {
+     "id": "policy:ltmi-phone",
+     "topic": "amount",
+     "text": "From $1,000 to $50,000, three quotes. They can be by phone up to $2,500, and are in writing above that.",
+     "from": 1000,
+     "above": false,
+     "quotes": 3,
+     "approver": null,
+     "quote": "Written quotations must be obtained from at least three different suppliers.",
+     "cite": null,
+     "url": "https://cityoflaredo.com/home/showpublisheddocument/1856/638106011492000000",
+     "read": "checked"
+    },
+    {
+     "id": "policy:ltmi-manager",
+     "topic": "approve",
+     "text": "The city manager or a designee approves from $7,001 to $50,000.",
+     "from": 7000,
+     "above": true,
+     "quotes": null,
+     "approver": "City manager",
+     "quote": "City Manager (or designee) - All purchases and change order between $7,001.00 to",
+     "cite": null,
+     "url": "https://cityoflaredo.com/home/showpublisheddocument/1856/638106011492000000",
+     "read": "checked"
+    },
+    {
+     "id": "policy:ltmi-formal",
+     "topic": "amount",
+     "text": "Over $50,000, sealed bids are advertised.",
+     "from": 50000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "Formal bid process required; required advertisement for competitive sealed bids.",
+     "cite": null,
+     "url": "https://cityoflaredo.com/home/showpublisheddocument/1856/638106011492000000",
+     "read": "checked"
+    },
+    {
+     "id": "policy:ltmi-board",
+     "topic": "approve",
+     "text": "The city council, sitting as the transit board, approves anything over $50,000.",
+     "from": 50000,
+     "above": true,
+     "quotes": null,
+     "approver": "City council, as the Laredo Mass Transit Board",
+     "quote": "All purchases, contracts and change orders exceeding $50,000.00.",
+     "cite": null,
+     "url": "https://cityoflaredo.com/home/showpublisheddocument/1856/638106011492000000",
+     "read": "checked"
+    }
+   ],
+   "disagreements": [],
+   "coops": [],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Laredo Transit Management Purchasing and Procurement Policy, revision 4",
+     "url": "https://cityoflaredo.com/home/showpublisheddocument/1856/638106011492000000",
+     "dated": "October 28, 2021",
+     "saved_as": "research/documents/laredo/city-of-laredo-city-of-laredo-document-1856-title-not-shown.pdf",
+     "read": "checked"
+    }
+   ],
+   "waiting": null,
+   "notes": [
+    "Laredo Transit Management runs El Metro for the City of Laredo. Its policy puts federal transit rules and state law ahead of the city's."
+   ],
+   "missing": [
+    "Whether the $50,000 bid limit rose with the state's in 2025. The policy is from 2021."
+   ],
+   "law": {
+    "as": "TX special_district",
+    "state": {
+     "more": [],
+     "not": [
+      "extra:txwx-split",
+      "extra:txwx-bonds",
+      "extra:txwx-retain",
+      "extra:txhx-own",
+      "extra:txhx-approval",
+      "extra:txtx-own",
+      "extra:txtx-works",
+      "extra:txrx-serve",
+      "extra:txax-consent",
+      "extra:txrt-rules",
+      "route:txw-small",
+      "route:txw-emergency",
+      "route:txw-auction",
+      "route:txw-services",
+      "route:txw-source",
+      "route:txw-power",
+      "route:txw-storm",
+      "route:txt-small",
+      "route:txt-source",
+      "route:txt-emergency",
+      "route:txt-services",
+      "route:txt-county-small",
+      "route:txt-county-source",
+      "route:txt-county-emergency",
+      "route:txt-county-services",
+      "route:txt-county-power",
+      "route:txt-county-auction",
+      "route:txr-small",
+      "route:txr-source",
+      "route:txr-emergency",
+      "route:txr-services",
+      "route:txa-small",
+      "route:txa-revenue",
+      "route:txa-furniture",
+      "route:txw-three",
+      "extra:txwx-deposit",
+      "extra:txwx-notice"
+     ]
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
   }
  ]
 }

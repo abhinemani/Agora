@@ -276,6 +276,45 @@
      "read": "checked"
     },
     {
+     "id": "route:cinci-emergency",
+     "topic": "special",
+     "text": "Cincinnati can buy without its usual process to avert a threat to public health, safety or welfare.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The chief procurement officer up to $50,000. Above that, the city solicitor and city manager too.",
+     "quote": "an emergency purchase is any acquisition of supplies, services, construction or demolition made in order to avert a threat to the public health, safety and/or welfare",
+     "cite": "Procurement Manual, Emergency Purchases, page 32",
+     "url": "https://www.cincinnati-oh.gov/purchasing/purchasing-resources/procurement-manual/",
+     "read": "checked"
+    },
+    {
+     "id": "route:cinci-sole",
+     "topic": "special",
+     "text": "Cincinnati can buy without competition when only one vendor can supply it.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The chief procurement officer and the city manager.",
+     "quote": "A sole source purchase is one in which only one vendor is capable of supplying the commodity or service.",
+     "cite": "Procurement Manual, Single Available Source and Sole Source Purchases, pages 33 and 34",
+     "url": "https://www.cincinnati-oh.gov/purchasing/purchasing-resources/procurement-manual/",
+     "read": "checked"
+    },
+    {
+     "id": "route:cinci-single",
+     "topic": "special",
+     "text": "Cincinnati can choose one vendor when others exist, if there is a strong reason, such as keeping a warranty.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The chief procurement officer and the city manager.",
+     "quote": "for substantially valid reasons it is in the best interest of the City to procure from a particular vendor",
+     "cite": "Procurement Manual, Single Available Source and Sole Source Purchases, pages 33 and 34",
+     "url": "https://www.cincinnati-oh.gov/purchasing/purchasing-resources/procurement-manual/",
+     "read": "checked"
+    },
+    {
      "id": "policy:cin-quotes",
      "topic": "amount",
      "text": "Over $5,000 and up to $50,000, Cincinnati gets two or three quotes, asking certified small businesses first.",

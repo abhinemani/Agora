@@ -65,6 +65,7 @@ Amarillo,TX,Wildorado Independent School District,school_district,215,not_looked
 Atlanta,GA,Atlanta Housing Authority,special_district,,not_found,0,GA special_district,Sourcewell,gov_ga_atlanta-housing-authority
 Atlanta,GA,Atlanta Public Schools,school_district,49660,not_looked,0,GA school_district,Sourcewell; BuyBoard National; Choice Partners; 1GPA; E&I Cooperative Services,gov_ga_atlanta-public-schools
 Atlanta,GA,Atlanta Regional Commission,special_district,,read,2,GA special_district,Sourcewell,gov_ga_atlanta-regional-commission
+Atlanta,GA,Atlanta-region Transit Link Authority,special_district,,read,10,GA special_district,,ga.atlanta-region-transit-link-authority
 Atlanta,GA,Barrow County,county,96294,read,6,GA county,Sourcewell,gov_ga_barrow-county
 Atlanta,GA,Barrow County School District,school_district,15277,not_looked,0,GA school_district,Sourcewell; E&I Cooperative Services,gov_ga_barrow-county-school-district
 Atlanta,GA,Bartow County,county,117508,not_looked,0,GA county,Sourcewell; HGACBuy,gov_ga_bartow-county
@@ -365,7 +366,7 @@ Austin,TX,Wimberly Independent School District 905,school_district,2700,not_look
 Baltimore,MD,Anne Arundel County,county,602350,read,10,MD county,Texas DIR contracts; NASPO ValuePoint; Sourcewell; BuyBoard National; CPV Cooperative Purchasing Venture; Baltimore Regional Cooperative Purchasing Committee (BRCPC),gov_md_anne-arundel-county
 Baltimore,MD,Anne Arundel County Public Schools,school_district,84346,not_looked,0,MD school_district,NASPO ValuePoint; Sourcewell; BuyBoard National; HGACBuy; E&I Cooperative Services; Baltimore Regional Cooperative Purchasing Committee (BRCPC); Maryland Education Enterprise Consortium (MEEC),gov_md_anne-arundel-county-public-schools
 Baltimore,MD,Baltimore City Public Schools,school_district,75811,not_found,0,MD school_district,Sourcewell; BuyBoard National; HGACBuy; Choice Partners; 1GPA; E&I Cooperative Services; Baltimore Regional Cooperative Purchasing Committee (BRCPC); Maryland Education Enterprise Consortium (MEEC),gov_md_baltimore-city-public-schools
-Baltimore,MD,Baltimore County,county,852425,read,1,MD county,Miami-Dade County User Access Program; Texas DIR contracts; NASPO ValuePoint; Sourcewell; CPV Cooperative Purchasing Venture; Baltimore Regional Cooperative Purchasing Committee (BRCPC),gov_md_baltimore-county
+Baltimore,MD,Baltimore County,county,852425,read,8,MD county,Miami-Dade County User Access Program; Texas DIR contracts; NASPO ValuePoint; Sourcewell; CPV Cooperative Purchasing Venture; Baltimore Regional Cooperative Purchasing Committee (BRCPC),gov_md_baltimore-county
 Baltimore,MD,Baltimore County Public Schools,school_district,110275,not_looked,0,MD school_district,Sourcewell; BuyBoard National; HGACBuy; Choice Partners; E&I Cooperative Services; Baltimore Regional Cooperative Purchasing Committee (BRCPC); Maryland Education Enterprise Consortium (MEEC),gov_md_baltimore-county-public-school
 Baltimore,MD,Carroll County,county,177108,not_looked,0,MD county,Sourcewell; BuyBoard National; Choice Partners; CPV Cooperative Purchasing Venture; Baltimore Regional Cooperative Purchasing Committee (BRCPC),gov_md_carroll-county
 Baltimore,MD,Carroll County Public Schools,school_district,26123,not_looked,0,MD school_district,Sourcewell; HGACBuy; Baltimore Regional Cooperative Purchasing Committee (BRCPC); Maryland Education Enterprise Consortium (MEEC),gov_md_carroll-county-public-schools
@@ -2087,7 +2088,7 @@ Cincinnati,OH,Cincinnati Public Schools,school_district,34860,not_found,0,OH sch
 Cincinnati,OH,City of Blue Ash,municipality,13616,not_looked,0,OH municipality,Sourcewell; HGACBuy,gov_oh_blue-ash
 Cincinnati,OH,City of Carlisle,municipality,5855,not_looked,0,OH municipality,Sourcewell,gov_oh_carlisle
 Cincinnati,OH,City of Cheviot,municipality,8640,not_looked,0,OH municipality,Sourcewell,gov_oh_cheviot
-Cincinnati,OH,City of Cincinnati,municipality,314915,read,8,OH municipality,Sourcewell; HGACBuy,gov_oh_cincinnati
+Cincinnati,OH,City of Cincinnati,municipality,314915,read,11,OH municipality,Sourcewell; HGACBuy,gov_oh_cincinnati
 Cincinnati,OH,City of Deer Park,municipality,5437,not_looked,0,OH municipality,Sourcewell,gov_oh_deer-park
 Cincinnati,OH,City of Fairfield,municipality,45094,not_looked,0,OH municipality,Sourcewell; BuyBoard National,gov_oh_fairfield
 Cincinnati,OH,City of Forest Park,municipality,20033,not_looked,0,OH municipality,Sourcewell; HGACBuy,gov_oh_forest-park
@@ -3820,7 +3821,7 @@ Grand Rapids,MI,City of Coopersville,municipality,4856,not_looked,0,MI municipal
 Grand Rapids,MI,City of East Grand Rapids,municipality,11616,not_looked,0,MI municipality,Sourcewell,gov_mi_east-grand-rapids
 Grand Rapids,MI,City of Ferrysburg,municipality,2963,not_looked,0,MI municipality,Sourcewell,gov_mi_ferrysburg
 Grand Rapids,MI,City of Grand Haven,municipality,11045,not_looked,0,MI municipality,Sourcewell; MITN Purchasing Cooperative,gov_mi_grand-haven
-Grand Rapids,MI,City of Grand Rapids,municipality,200117,read,4,MI municipality,Sourcewell,gov_mi_grand-rapids
+Grand Rapids,MI,City of Grand Rapids,municipality,200117,read,5,MI municipality,Sourcewell,gov_mi_grand-rapids
 Grand Rapids,MI,City of Grandville,municipality,17094,not_looked,0,MI municipality,Sourcewell; MITN Purchasing Cooperative,gov_mi_grandville
 Grand Rapids,MI,City of Greenville,municipality,9110,not_looked,0,MI municipality,Sourcewell; MITN Purchasing Cooperative,gov_mi_greenville
 Grand Rapids,MI,City of Hastings,municipality,7513,not_looked,0,MI municipality,Sourcewell,gov_mi_hastings
@@ -4801,7 +4802,7 @@ Kansas City,MO,City of Henrietta,municipality,273,not_looked,0,MO municipality,S
 Kansas City,MO,City of Higginsville,municipality,4789,not_looked,0,MO municipality,Sourcewell; BuyBoard National,gov_mo_higginsville
 Kansas City,MO,City of Hume,municipality,288,not_looked,0,MO municipality,,gov_mo_hume
 Kansas City,MO,City of Independence,municipality,121629,not_looked,0,MO municipality,Sourcewell; BuyBoard National; HGACBuy; 1GPA; CPV Cooperative Purchasing Venture,gov_mo_independence
-Kansas City,MO,City of Kansas City,municipality,516032,read,2,MO municipality,Texas DIR contracts; Sourcewell; BuyBoard National; HGACBuy; CPV Cooperative Purchasing Venture,gov_mo_kansas-city
+Kansas City,MO,City of Kansas City,municipality,516032,read,5,MO municipality,Texas DIR contracts; Sourcewell; BuyBoard National; HGACBuy; CPV Cooperative Purchasing Venture,gov_mo_kansas-city
 Kansas City,MO,City of Kearney,municipality,11215,not_looked,0,MO municipality,Sourcewell; BuyBoard National; HGACBuy,gov_mo_kearney
 Kansas City,MO,City of Kidder,municipality,272,not_looked,0,MO municipality,,gov_mo_kidder
 Kansas City,MO,City of Kingston,municipality,295,not_looked,0,MO municipality,Sourcewell,gov_mo_kingston
@@ -5020,6 +5021,7 @@ Laredo,TX,City of Laredo,municipality,261260,read,1,TX municipality,Sourcewell; 
 Laredo,TX,City of Rio Bravo,municipality,4436,not_looked,0,TX municipality,BuyBoard; HGACBuy,gov_tx_rio-bravo
 Laredo,TX,Hale Center Independent School District,school_district,586,not_looked,0,TX school_district,Sourcewell; BuyBoard; Region 6 EPIC6,gov_tx_hale-center-isd
 Laredo,TX,Laredo Independent School District,school_district,20592,not_looked,0,TX school_district,Sourcewell; BuyBoard; HGACBuy; Choice Partners; Central Texas Purchasing Alliance; Region 6 EPIC6,gov_tx_laredo-isd
+Laredo,TX,Laredo Transit Management,special_district,,read,10,TX special_district,,tx.laredo-transit-management
 Laredo,TX,United ISD,school_district,41203,not_looked,0,TX school_district,Sourcewell; BuyBoard; HGACBuy; Choice Partners; 1GPA; Central Texas Purchasing Alliance,gov_tx_united-isd
 Laredo,TX,Webb CISD,school_district,256,not_looked,0,TX school_district,BuyBoard; HGACBuy; Choice Partners; Tarrant County Cooperative Purchasing Program,gov_tx_webb-consolidated-independent-school-district
 Laredo,TX,Webb County,county,272823,not_found,0,TX county,Sourcewell; BuyBoard; HGACBuy; Choice Partners; 1GPA,gov_tx_webb-county

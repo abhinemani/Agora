@@ -20,21 +20,126 @@
    },
    "limits": [
     {
-     "amount": "Up to $25,000",
+     "amount": "Up to $5,000",
      "from": 0,
-     "needs": "Not on file: ask purchasing",
-     "set_by": [],
+     "needs": "No quotes needed",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $5,000, up to $25,000",
+     "from": 5000,
+     "needs": "Quotes",
+     "set_by": [
+      "local"
+     ],
      "approver": null
     },
     {
      "amount": "Over $25,000",
      "from": 25000,
-     "needs": "Not on file: ask purchasing",
-     "set_by": [],
+     "needs": "A formal bid",
+     "set_by": [
+      "state",
+      "local"
+     ],
      "approver": "County council"
     }
    ],
    "local_rules": [
+    {
+     "id": "policy:blc-small",
+     "topic": "amount",
+     "text": "Up to $2,500 is a small purchase, and up to $5,000 is an open market purchase.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Small purchase Up to $2,500",
+     "cite": null,
+     "url": "https://www.baltimorecountymd.gov/departments/budfin/purchasing",
+     "read": "checked"
+    },
+    {
+     "id": "policy:blc-coop",
+     "topic": "contract",
+     "text": "The county can use a co-op contract that was competitively bid. It signs its own separate contract.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "In each instance, the County shall have its own separate and distinct contract from the other parties.",
+     "cite": null,
+     "url": "https://www.baltimorecountymd.gov/departments/budfin/purchasing",
+     "read": "checked"
+    },
+    {
+     "id": "route:blcp-coop",
+     "topic": "contract",
+     "text": "Baltimore County can use competitively bid co-op contracts and open contracts offered to local governments.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "A joint or multiple party, competitively bid procurement with public or private purchasing units",
+     "cite": "Division of Purchasing page, definitions",
+     "url": "https://www.baltimorecountymd.gov/departments/budfin/purchasing",
+     "read": "checked"
+    },
+    {
+     "id": "route:blcp-sole",
+     "topic": "special",
+     "text": "Baltimore County can award without competition when only one supplier has it.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "can only be purchased from one supplier or for which only one source exists",
+     "cite": "Division of Purchasing page, definitions",
+     "url": "https://www.baltimorecountymd.gov/departments/budfin/purchasing",
+     "read": "checked"
+    },
+    {
+     "id": "route:blcp-emergency",
+     "topic": "special",
+     "text": "Baltimore County can buy at once to protect life, health or safety.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "the immediate purchase of commodities or services essential to protect the life, health or safety of the public",
+     "cite": "Division of Purchasing page, definitions",
+     "url": "https://www.baltimorecountymd.gov/departments/budfin/purchasing",
+     "read": "checked"
+    },
+    {
+     "id": "policy:blc-quotes",
+     "topic": "amount",
+     "text": "From $5,000.01 to $15,000, the county asks for quotations.",
+     "from": 5000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "Request for Quotation (RFQ) $5,000.01 to $15,000",
+     "cite": null,
+     "url": "https://www.baltimorecountymd.gov/departments/budfin/purchasing",
+     "read": "checked"
+    },
+    {
+     "id": "policy:blc-formal",
+     "topic": "amount",
+     "text": "Over $25,000, the county takes bids or proposals.",
+     "from": 25000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "Request for Bid (RFB) Over $25,000",
+     "cite": null,
+     "url": "https://www.baltimorecountymd.gov/departments/budfin/purchasing",
+     "read": "checked"
+    },
     {
      "id": "policy:blc-council",
      "topic": "approve",
@@ -142,6 +247,13 @@
    },
    "documents": [
     {
+     "label": "Baltimore County Division of Purchasing",
+     "url": "https://www.baltimorecountymd.gov/departments/budfin/purchasing",
+     "dated": null,
+     "saved_as": "research/documents/baltimore/baltimore-county-division-of-purchasing.html",
+     "read": "checked"
+    },
+    {
      "label": "Baltimore County Purchasing Division, Vendor Resources",
      "url": "https://www.baltimorecountymd.gov/departments/budfin/purchasing/vendor-resources",
      "dated": null,
@@ -155,7 +267,8 @@
     "The county belongs to the Baltimore Regional Cooperative Purchasing Committee."
    ],
    "missing": [
-    "Quote and bid amounts. The page names the division's policies but doesn't link to them."
+    "What a purchase from $15,000 to $25,000 needs. The county's table skips it.",
+    "How many quotes the county wants."
    ],
    "law": {
     "as": "MD county",

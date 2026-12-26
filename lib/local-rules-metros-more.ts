@@ -379,9 +379,13 @@ export const METRO_MORE_POLICIES: LocalPolicy[] = [
   {
     agency: "Baltimore County", state: "MD", entity: "county", metro: "Baltimore", read_on: "2026-12-25", main: read("Baltimore County Purchasing Division, Vendor Resources", "https://www.baltimorecountymd.gov/departments/budfin/purchasing/vendor-resources", null),
     rules: [
+      { id: "blc-small", kind: "discretion", from: 0, above: false, text: "Up to $2,500 is a small purchase, and up to $5,000 is an open market purchase.", quote: "Small purchase Up to $2,500", source: read("Baltimore County Division of Purchasing", "https://www.baltimorecountymd.gov/departments/budfin/purchasing", null) },
+      { id: "blc-quotes", kind: "quotes", from: 5_000, above: true, quotes: null, text: "From $5,000.01 to $15,000, the county asks for quotations.", quote: "Request for Quotation (RFQ) $5,000.01 to $15,000", source: read("Baltimore County Division of Purchasing", "https://www.baltimorecountymd.gov/departments/budfin/purchasing", null) },
+      { id: "blc-formal", kind: "formal", from: 25_000, above: true, text: "Over $25,000, the county takes bids or proposals.", quote: "Request for Bid (RFB) Over $25,000", source: read("Baltimore County Division of Purchasing", "https://www.baltimorecountymd.gov/departments/budfin/purchasing", null) },
+      { id: "blc-coop", kind: "coop", from: null, above: false, step: "Sign the county's own contract with the supplier.", text: "The county can use a co-op contract that was competitively bid. It signs its own separate contract.", quote: "In each instance, the County shall have its own separate and distinct contract from the other parties.", source: read("Baltimore County Division of Purchasing", "https://www.baltimorecountymd.gov/departments/budfin/purchasing", null) },
       { id: "blc-council", kind: "approval", from: 25_000, above: true, who: "County council", elected: true, text: "The county council approves a service contract worth more than $25,000 in a year, or one longer than two years.", quote: "For contracts exceeding $25,000 in value for any single year", source: read("Baltimore County Purchasing Division, Vendor Resources", "https://www.baltimorecountymd.gov/departments/budfin/purchasing/vendor-resources", null) },
     ],
-    missing: ["Quote and bid amounts. The page names the division's policies but doesn't link to them."],
+    missing: ["What a purchase from $15,000 to $25,000 needs. The county's table skips it.", "How many quotes the county wants."],
     notes: ["The council's line is for services only.", "The county belongs to the Baltimore Regional Cooperative Purchasing Committee."],
   },
   {
@@ -1014,7 +1018,7 @@ export const METRO_MORE_GAPS: LocalGap[] = [
   { agency: "Duval County Public Schools", state: "FL", looked_on: "2026-12-25", found: "No purchasing policy with dollar limits turned up. The district's purchasing page is here.", url: "https://www.duvalschools.org/page/purchasing/" },
   { agency: "Jacksonville Electric Authority", state: "FL", looked_on: "2026-12-25", found: "The utility's procurement code, from May 27, 2025, is on a site that checks for a person.", url: "https://www.jea.com/About/Procurement/Procurement_Code_2025_w_Resolution_5_27_25" },
   // Kansas City
-  { agency: "Johnson County", state: "KS", looked_on: "2026-12-25", found: "The county's purchasing page gives no limits. Its supplier manual is on a site closed to automated readers.", url: "https://public.powerdms.com/JohnsonCDC/tree" },
+  { agency: "Johnson County", state: "KS", looked_on: "2026-12-25", found: "The county's purchasing page gives no limits. Its supplier manual is on a site closed to automated readers. An old copy of its purchasing policy, with no date, is saved: quotes from $10,000 and public bids from $50,000. It is too old to rely on.", url: "https://public.powerdms.com/JohnsonCDC/tree" },
   { agency: "Kansas City Public Schools", state: "MO", looked_on: "2026-12-25", found: "No purchasing rules with dollar limits were found for the district.", url: "https://www.kcpublicschools.org/about/departments/business-finance/purchasing" },
   { agency: "Kansas City Area Transportation Authority", state: "MO", looked_on: "2026-12-25", found: "No purchasing rules with dollar limits were found for the authority.", url: "https://ridekc.org/kcata/business-procurement/" },
   // Las Vegas

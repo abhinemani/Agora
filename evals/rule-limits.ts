@@ -1304,4 +1304,23 @@ export const RULE_LIMIT_CASES: Case[] = [
       is<S>("the city never borrows the county's food rule", (v) => v.cityNotCounty === "none"),
     ],
   },
+  {
+    id: "limits.guard.own-exceptions-from-the-list",
+    task: "rules_read",
+    title: "Exceptions from the listed documents stay with their own agency",
+    canned: {},
+    run: async () => {
+      const at = (name: string, st: string, item: string, total: number, id: string, entity: Who["entity"] = "municipality") => fitOf(gov(name, st, entity), item, total, id)?.fit ?? "none";
+      return {
+        professional: [at("City of Grand Rapids", "MI", "architect", 40_000, "grrap-professional"), at("City of Grand Rapids", "MI", "office chairs", 40_000, "grrap-professional")].join(),
+        state: at("Atlanta-region Transit Link Authority", "GA", "office chairs", 400_000, "atlk-state", "special_district"),
+        elsewhere: [at("City of Atlanta", "GA", "office chairs", 400_000, "atlk-state"), at("City of Laredo", "TX", "office chairs", 90_000, "ltmi-coops"), at("City of Baltimore", "MD", "office chairs", 90_000, "blcp-coop")].join(),
+      };
+    },
+    expect: [
+      is<S>("an architect, and never chairs", (v) => /^(if|open),none$/.test(v.professional!)),
+      is<S>("a Georgia state contract at any price", (v) => /^(if|open)$/.test(v.state!)),
+      is<S>("never the city around the transit agency or the county", (v) => v.elsewhere === "none,none,none"),
+    ],
+  },
 ];

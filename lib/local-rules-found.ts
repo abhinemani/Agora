@@ -28,6 +28,8 @@ const WMATA_BOARD = read("WMATA board, procurement activity concurrence", "https
 const TARC = read("TARC Procurement Policy, in the board's April 2025 packet", "https://www.ridetarc.org/wp-content/uploads/2025/04/April-Finance-Committee-Meeting-Packet-4.15.2025.pdf", "April 23, 2025");
 const CAPMETRO = read("CapMetro vendor guide", "https://capmetro.org/vendors", null);
 const EAST_SIDE = read("East Side Union High School District Purchasing page", "https://esuhsd.org/Community/Purchasing", "2026");
+const ATL = read("Atlanta-region Transit Link Authority Procurement and Contracting Policy", "https://atltransit.ga.gov/wp-content/uploads/2019/04/ATL-Procurement-Policy-Clean-2-6-19.pdf", "February 6, 2019");
+const LTMI = read("Laredo Transit Management Purchasing and Procurement Policy, revision 4", "https://cityoflaredo.com/home/showpublisheddocument/1856/638106011492000000", "October 28, 2021");
 
 export const FOUND_POLICIES: LocalPolicy[] = [
   {
@@ -239,5 +241,32 @@ export const FOUND_POLICIES: LocalPolicy[] = [
     ],
     missing: ["Chapter 329 of the city code, which holds the full rules. It is on a site closed to automated readers.", "What the smallest purchases need, who approves, and the rule on co-ops."],
     notes: ["These lines come from the city's manual for its small business program, which describes how the city buys. The code itself hasn't been read.", "City Council must approve spending over $100,000 on one of the city's own term contracts, by section 329.19(g) of the code, as cited in the City Bulletin of December 12, 2026."],
+  },
+  {
+    agency: "Atlanta-region Transit Link Authority", aka: ["The ATL"], state: "GA", entity: "special_district", metro: "Atlanta", read_on: "2026-12-26", main: ATL,
+    rules: [
+      { id: "atlk-micro", kind: "discretion", from: 0, above: false, text: "Up to $10,000, the authority buys without quotes. Someone writes down why the price is fair.", quote: "The ATL may acquire products and services valued at $10,000 or less without obtaining competitive quotations.", source: ATL },
+      { id: "atlk-quotes", kind: "quotes", from: 10_000, above: true, quotes: 2, text: "Over $10,000 and up to $250,000, the authority gets two price quotes. Without federal transit money, it can skip them up to $24,999.99.", quote: "For small purchases two (2) price quotes shall be an adequate number of qualified sources.", source: ATL },
+      { id: "atlk-formal", kind: "formal", from: 250_000, above: true, text: "Over $250,000, the authority takes sealed bids or competitive proposals.", quote: "Large purchases are those purchases of products and services that cost greater than $250,000.", source: ATL },
+      { id: "atlk-director", kind: "approval", from: 0, above: false, who: "Department director", text: "The director of the department that pays, or the executive director, approves up to $250,000.", quote: "Small purchases must be approved in writing by one of the following ATL employees: (1) Executive Director (2) Director of the ATL Department that will fund the products or services being acquired.", source: ATL },
+      { id: "atlk-executive", kind: "approval", from: 250_000, above: true, who: "Executive director", text: "The executive director approves anything over $250,000 and can't hand that on.", quote: "Large purchases must be approved in writing by the ATL Executive Director.", source: ATL },
+      { id: "atlk-state", kind: "coop", from: null, above: false, text: "The authority can buy straight from a State of Georgia contract instead of running its own competition.", quote: "The ATL may acquire products and services directly from State contract vendors in lieu of competitively procuring such products and services itself", source: ATL },
+    ],
+    missing: ["A newer policy. This one took effect on February 6, 2019."],
+    notes: ["The authority says it is exempt from the State of Georgia's purchasing requirements."],
+  },
+  {
+    agency: "Laredo Transit Management", aka: ["El Metro", "Laredo Transit Management Inc."], state: "TX", entity: "special_district", metro: "Laredo", read_on: "2026-12-26", main: LTMI,
+    rules: [
+      { id: "ltmi-small", kind: "discretion", from: 0, above: false, text: "Under $1,000, purchasing uses its own judgment on the best price.", quote: "Purchased at the best price based on the personal judgment of Purchasing.", source: LTMI },
+      { id: "ltmi-phone", kind: "quotes", from: 1_000, above: false, quotes: 3, text: "From $1,000 to $50,000, three quotes. They can be by phone up to $2,500, and are in writing above that.", quote: "Written quotations must be obtained from at least three different suppliers.", source: LTMI },
+      { id: "ltmi-formal", kind: "formal", from: 50_000, above: true, text: "Over $50,000, sealed bids are advertised.", quote: "Formal bid process required; required advertisement for competitive sealed bids.", source: LTMI },
+      { id: "ltmi-agent", kind: "approval", from: 0, above: false, who: "Purchasing agent", text: "The purchasing agent approves up to $2,500, and the finance director up to $7,000.", quote: "Purchasing Agent - All purchases to $2,500.00, with the exception of all capital outlay purchases.", source: LTMI },
+      { id: "ltmi-manager", kind: "approval", from: 7_000, above: true, who: "City manager", text: "The city manager or a designee approves from $7,001 to $50,000.", quote: "City Manager (or designee) - All purchases and change order between $7,001.00 to", source: LTMI },
+      { id: "ltmi-board", kind: "approval", from: 50_000, above: true, who: "City council, as the Laredo Mass Transit Board", elected: true, text: "The city council, sitting as the transit board, approves anything over $50,000.", quote: "All purchases, contracts and change orders exceeding $50,000.00.", source: LTMI },
+      { id: "ltmi-coop", kind: "coop", from: null, above: false, text: "Materials and supplies can come from an approved co-op contract, such as H-GAC, BuyBoard or TXMAS.", quote: "Materials and supplies may also be secured utilizing an approved cooperative purchasing contract (i.e. H-GAC, BuyBoard, TXMAS, etc.).", source: LTMI },
+    ],
+    missing: ["Whether the $50,000 bid limit rose with the state's in 2025. The policy is from 2021."],
+    notes: ["Laredo Transit Management runs El Metro for the City of Laredo. Its policy puts federal transit rules and state law ahead of the city's."],
   },
 ];

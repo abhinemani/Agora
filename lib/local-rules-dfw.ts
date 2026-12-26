@@ -261,7 +261,7 @@ export const DFW_POLICIES: LocalPolicy[] = [
       { id: "trw-coop", kind: "coop", from: null, above: false, text: "The district can use co-ops to meet its bidding rules, through the purchasing department.", quote: "TRWD may use local government cooperative purchasing programs created in accordance with state law to satisfy its competitive bidding requirements. All matters relating to or purchases made through a cooperative purchasing program should be handled by the Purchasing Department.", source: doc("Tarrant Regional Water District Purchasing and Procurement Policy", "https://www.trwd.com/wp-content/uploads/2025/12/201-Board-Approved-Purchasing-Policy.pdf", "January 1, 2026", "official") },
     ],
     missing: ["What the district asks for at $25,000 or less. The policy starts above that."],
-    notes: ["A water district follows Water Code chapter 49, not the $100,000 limit for cities and counties."],
+    notes: ["Highly technical equipment, goods or services over $50,000 are bought through a co-op, a request for proposals or sealed bids.", "A water district follows Water Code chapter 49, not the $100,000 limit for cities and counties."],
   },
   {
     agency: "Trinity River Authority of Texas", state: "TX", entity: "special_district", metro: "Dallas", read_on: "2026-12-25", main: doc("Trinity River Authority purchasing page", "https://trinityra.org/doing_business_with_us/purchasing.php", null, "once"),

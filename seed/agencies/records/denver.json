@@ -9482,6 +9482,32 @@
      "read": "checked"
     },
     {
+     "id": "route:nglnp-recreation",
+     "topic": "exempt",
+     "text": "Northglenn doesn’t have to solicit offers from contractors who provide recreation services.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Contracts for the services of contractors providing recreation services",
+     "cite": "Purchasing Policy, Professional Service Agreements",
+     "url": "https://webdocs.northglenn.org/file/94602/packet/Cr-184.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:nglnp-utilities",
+     "topic": "exempt",
+     "text": "Northglenn doesn’t have to solicit offers for gas, electricity, phone or other utilities with one source.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Natural gas, electricity, local telephone service, and other utilities where such utility is available from only one source.",
+     "cite": "Purchasing Policy, Professional Service Agreements",
+     "url": "https://webdocs.northglenn.org/file/94602/packet/Cr-184.pdf",
+     "read": "checked"
+    },
+    {
      "id": "policy:nor-quotes",
      "topic": "amount",
      "text": "From $10,000 to $24,999, it asks at least three vendors for formal quotes, whenever possible.",

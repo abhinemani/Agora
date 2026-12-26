@@ -2997,7 +2997,7 @@ Dallas–Fort Worth,TX,City of Alvord,municipality,1594,not_looked,0,TX municipa
 Dallas–Fort Worth,TX,City of Anna,municipality,31986,read,10,TX municipality,Sourcewell; BuyBoard; HGACBuy; Choice Partners; TXShare; Tarrant County Cooperative Purchasing Program; Collin County Governmental Purchasers Forum; CPV Cooperative Purchasing Venture,gov_tx_anna
 Dallas–Fort Worth,TX,City of Annetta South,municipality,703,not_looked,0,TX municipality,Sourcewell,gov_tx_annetta-south
 Dallas–Fort Worth,TX,City of Argyle,municipality,6294,not_looked,0,TX municipality,Sourcewell; BuyBoard; HGACBuy; TXShare; Tarrant County Cooperative Purchasing Program,gov_tx_argyle
-Dallas–Fort Worth,TX,City of Arlington,municipality,403672,read,10,TX municipality,Sourcewell; BuyBoard; HGACBuy; TXShare; Tarrant County Cooperative Purchasing Program,gov_tx_arlington
+Dallas–Fort Worth,TX,City of Arlington,municipality,403672,read,11,TX municipality,Sourcewell; BuyBoard; HGACBuy; TXShare; Tarrant County Cooperative Purchasing Program,gov_tx_arlington
 Dallas–Fort Worth,TX,City of Aubrey,municipality,8843,not_looked,0,TX municipality,Sourcewell; BuyBoard; HGACBuy; Tarrant County Cooperative Purchasing Program,gov_tx_aubrey
 Dallas–Fort Worth,TX,City of Aurora,municipality,1618,not_looked,0,TX municipality,Sourcewell; BuyBoard,gov_tx_aurora
 Dallas–Fort Worth,TX,City of Azle,municipality,15046,not_looked,0,TX municipality,Sourcewell; BuyBoard; HGACBuy; TXShare; Tarrant County Cooperative Purchasing Program,gov_tx_azle
@@ -3092,7 +3092,7 @@ Dallas–Fort Worth,TX,City of Maypearl,municipality,971,not_looked,0,TX municip
 Dallas–Fort Worth,TX,City of McKinney,municipality,227526,read,5,TX municipality,BuyBoard; HGACBuy; Sourcewell; Choice Partners; TXShare; Tarrant County Cooperative Purchasing Program; Collin County Governmental Purchasers Forum,gov_tx_mckinney
 Dallas–Fort Worth,TX,City of McLendon-Chisholm,municipality,5291,not_looked,0,TX municipality,Sourcewell; BuyBoard,gov_tx_mclendon-chisholm
 Dallas–Fort Worth,TX,City of Melissa,municipality,26194,not_looked,0,TX municipality,Sourcewell; BuyBoard; HGACBuy; TXShare; Tarrant County Cooperative Purchasing Program,gov_tx_melissa
-Dallas–Fort Worth,TX,City of Mesquite,municipality,150140,read,8,TX municipality,Sourcewell; BuyBoard; HGACBuy; Choice Partners; TXShare; Tarrant County Cooperative Purchasing Program,gov_tx_mesquite
+Dallas–Fort Worth,TX,City of Mesquite,municipality,150140,read,9,TX municipality,Sourcewell; BuyBoard; HGACBuy; Choice Partners; TXShare; Tarrant County Cooperative Purchasing Program,gov_tx_mesquite
 Dallas–Fort Worth,TX,City of Midlothian,municipality,44104,not_looked,0,TX municipality,Sourcewell; BuyBoard; HGACBuy; TXShare; Tarrant County Cooperative Purchasing Program,gov_tx_midlothian
 Dallas–Fort Worth,TX,City of Milford,municipality,801,not_looked,0,TX municipality,Sourcewell; BuyBoard,gov_tx_milford
 Dallas–Fort Worth,TX,City of Millsap,municipality,422,not_looked,0,TX municipality,Sourcewell,gov_tx_millsap
@@ -3113,7 +3113,7 @@ Dallas–Fort Worth,TX,City of Paradise,municipality,765,not_looked,0,TX municip
 Dallas–Fort Worth,TX,City of Pecan Hill,municipality,748,not_looked,0,TX municipality,Sourcewell; BuyBoard,gov_tx_pecan-hill
 Dallas–Fort Worth,TX,City of Pelican Bay,municipality,2674,not_looked,0,TX municipality,Sourcewell; BuyBoard; HGACBuy; Tarrant County Cooperative Purchasing Program,gov_tx_pelican-bay
 Dallas–Fort Worth,TX,City of Pilot Point,municipality,6771,not_looked,0,TX municipality,Sourcewell; BuyBoard; HGACBuy; TXShare,gov_tx_pilot-point
-Dallas–Fort Worth,TX,City of Plano,municipality,293286,read,7,TX municipality,BuyBoard; HGACBuy; Sourcewell; Choice Partners; TXShare; Tarrant County Cooperative Purchasing Program; Collin County Governmental Purchasers Forum,gov_tx_plano
+Dallas–Fort Worth,TX,City of Plano,municipality,293286,read,13,TX municipality,BuyBoard; HGACBuy; Sourcewell; Choice Partners; TXShare; Tarrant County Cooperative Purchasing Program; Collin County Governmental Purchasers Forum,gov_tx_plano
 Dallas–Fort Worth,TX,City of Post Oak Bend,municipality,943,not_looked,0,TX municipality,Sourcewell; BuyBoard,gov_tx_post-oak-bend
 Dallas–Fort Worth,TX,City of Princeton,municipality,37019,not_looked,0,TX municipality,Sourcewell; BuyBoard; HGACBuy; Choice Partners; TXShare; Tarrant County Cooperative Purchasing Program; Collin County Governmental Purchasers Forum,gov_tx_princeton
 Dallas–Fort Worth,TX,City of Red Oak,municipality,19365,not_looked,0,TX municipality,Sourcewell; BuyBoard; HGACBuy; Choice Partners; TXShare; Tarrant County Cooperative Purchasing Program,gov_tx_red-oak
@@ -3251,7 +3251,7 @@ Dallas–Fort Worth,TX,Sunnyvale ISD,school_district,2317,not_looked,0,TX school
 Dallas–Fort Worth,TX,Tarrant County,county,2230708,read,16,TX county,BuyBoard; Sourcewell; HGACBuy; Choice Partners; TXShare,gov_tx_tarrant-county
 Dallas–Fort Worth,TX,Tarrant County College District,higher_education,41472,read,9,TX higher_education,Sourcewell; BuyBoard; HGACBuy; Choice Partners; 1GPA; TXShare; Tarrant County Cooperative Purchasing Program; E&I Cooperative Services,gov_tx_tarrant-county-college
 Dallas–Fort Worth,TX,Tarrant County Hospital District dba JPS Health Network,special_district,,checking,0,TX special_district,Sourcewell,gov_tx_tarrant-county-hospital-district-dba-jps-health-network
-Dallas–Fort Worth,TX,Tarrant Regional Water District,special_district,,read,10,TX special_district,BuyBoard; Tarrant County Cooperative Purchasing Program; Sourcewell; HGACBuy; TXShare,gov_tx_tarrant-regional-water-district
+Dallas–Fort Worth,TX,Tarrant Regional Water District,special_district,,read,15,TX special_district,BuyBoard; Tarrant County Cooperative Purchasing Program; Sourcewell; HGACBuy; TXShare,gov_tx_tarrant-regional-water-district
 Dallas–Fort Worth,TX,Terrell Independent School District,school_district,5255,not_looked,0,TX school_district,Sourcewell; HGACBuy; Choice Partners; 1GPA; Tarrant County Cooperative Purchasing Program; Educational Purchasing Cooperative of North Texas; Central Texas Purchasing Alliance; Region 6 EPIC6; ESC Region 7 Purchasing Cooperative,gov_tx_terrell-isd
 Dallas–Fort Worth,TX,Town of Addison,municipality,17257,read,9,TX municipality,Sourcewell; BuyBoard; HGACBuy; Choice Partners; TXShare; Tarrant County Cooperative Purchasing Program,gov_tx_addison
 Dallas–Fort Worth,TX,Town of Annetta,municipality,3473,not_looked,0,TX municipality,Sourcewell; BuyBoard; HGACBuy; TXShare,gov_tx_annetta
@@ -3334,7 +3334,7 @@ Denver,CO,City of Lakewood,municipality,156868,read,4,CO municipality,Texas DIR 
 Denver,CO,City of Littleton,municipality,44879,read,7,CO municipality,Texas DIR contracts; Sourcewell; HGACBuy,gov_co_littleton
 Denver,CO,City of Lone Tree,municipality,14061,not_found,0,CO municipality,Sourcewell,gov_co_lone-tree
 Denver,CO,City of Longmont,municipality,99818,read,4,CO municipality,Sourcewell; BuyBoard National; HGACBuy; 1GPA,gov_co_longmont
-Denver,CO,City of Northglenn,municipality,38287,read,12,CO municipality,Sourcewell; HGACBuy,gov_co_northglenn
+Denver,CO,City of Northglenn,municipality,38287,read,14,CO municipality,Sourcewell; HGACBuy,gov_co_northglenn
 Denver,CO,City of Sheridan,municipality,5932,not_looked,0,CO municipality,Sourcewell,gov_co_sheridan
 Denver,CO,City of Thornton,municipality,146689,read,4,CO municipality,Texas DIR contracts; Sourcewell; BuyBoard National; HGACBuy; Choice Partners; 1GPA; CPV Cooperative Purchasing Venture,gov_co_thornton
 Denver,CO,City of Westminster,municipality,115302,read,4,CO municipality,Sourcewell; BuyBoard National; HGACBuy; CPV Cooperative Purchasing Venture,gov_co_westminster
@@ -4291,7 +4291,7 @@ Houston,TX,Fort Bend County,county,958434,read,3,TX county,Sourcewell; BuyBoard;
 Houston,TX,Fort Bend Independent School District,school_district,80206,not_found,0,TX school_district,Sourcewell; BuyBoard; HGACBuy; Choice Partners; E&I Cooperative Services; Central Texas Purchasing Alliance; Region 6 EPIC6,gov_tx_ft-bend-isd
 Houston,TX,Friendswood Independent School District,school_district,6210,not_looked,0,TX school_district,Sourcewell; BuyBoard; HGACBuy; Choice Partners; 1GPA; E&I Cooperative Services; Region 6 EPIC6,gov_tx_friendswood-isd
 Houston,TX,Galena Park ISD,school_district,21105,not_found,0,TX school_district,Sourcewell; BuyBoard; HGACBuy; Choice Partners; 1GPA; Central Texas Purchasing Alliance; Region 6 EPIC6,gov_tx_galena-park-isd
-Houston,TX,Galveston County,county,367407,read,6,TX county,Sourcewell; BuyBoard; HGACBuy; Choice Partners; TXShare; Tarrant County Cooperative Purchasing Program,gov_tx_galveston-county
+Houston,TX,Galveston County,county,367407,read,5,TX county,Sourcewell; BuyBoard; HGACBuy; Choice Partners; TXShare; Tarrant County Cooperative Purchasing Program,gov_tx_galveston-county
 Houston,TX,Galveston ISD,school_district,6446,not_looked,0,TX school_district,Sourcewell; BuyBoard; HGACBuy; TIPS; OMNIA Partners; Choice Partners; 1GPA; Region 6 EPIC6; Equalis Group,gov_tx_galveston-isd
 Houston,TX,Goose Creek CISD,school_district,24108,not_looked,0,TX school_district,Sourcewell; BuyBoard; HGACBuy; Choice Partners; 1GPA; E&I Cooperative Services; Central Texas Purchasing Alliance; Region 6 EPIC6,gov_tx_goose-creek-cisd
 Houston,TX,Hardin Independent School District,school_district,1239,not_looked,0,TX school_district,Sourcewell; BuyBoard; HGACBuy; Choice Partners,gov_tx_hardin-isd
@@ -5312,7 +5312,7 @@ Los Angeles,CA,South Orange County Community College District,higher_education,2
 Los Angeles,CA,South Pasadena Unified,school_district,4687,not_looked,0,CA school_district,Super Co-Op Joint Powers Authority,gov_ca_south-pasadena-unified
 Los Angeles,CA,South Whittier School District,school_district,2272,not_looked,0,CA school_district,Sourcewell; Super Co-Op Joint Powers Authority,gov_ca_south-whittier-school-district
 Los Angeles,CA,Southern California Association of Governments,special_district,,read,8,CA special_district,Sourcewell,gov_ca_southern-california-association-of-governments
-Los Angeles,CA,Southern California Regional Rail Authority/MetroLink,special_district,,read,8,CA special_district,Sourcewell,gov_ca_southern-california-regional-rail-authority-metrolink
+Los Angeles,CA,Southern California Regional Rail Authority/MetroLink,special_district,,read,12,CA special_district,Sourcewell,gov_ca_southern-california-regional-rail-authority-metrolink
 Los Angeles,CA,Sulphur Springs Union School District,school_district,5211,not_looked,0,CA school_district,Sourcewell,gov_ca_sulphur-springs-union-school-district
 Los Angeles,CA,Temple City Unified School District,school_district,5253,not_looked,0,CA school_district,Sourcewell; Education Technology Joint Powers Authority (Ed Tech JPA); Super Co-Op Joint Powers Authority,gov_ca_temple-city-usd
 Los Angeles,CA,Torrance Unified School District,school_district,22109,not_looked,0,CA school_district,Sourcewell; BuyBoard National; E&I Cooperative Services; Education Technology Joint Powers Authority (Ed Tech JPA); Super Co-Op Joint Powers Authority,gov_ca_torrance-usd
@@ -5772,7 +5772,7 @@ Miami,FL,Miami Dade College,higher_education,39139,read,2,FL higher_education,So
 Miami,FL,Miami Dade County Public School District,school_district,335500,not_found,0,FL school_district,Miami-Dade County User Access Program; Sourcewell; BuyBoard National; E&I Cooperative Services,gov_fl_miami-dade-county-public-school-district
 Miami,FL,Miami International Airport (Miami-Dade Aviation Department),special_district,,not_found,0,FL special_district,,fl.miami-international-airport-miami-dade-aviation-department
 Miami,FL,Miami Parking Authority,special_district,,not_found,0,FL special_district,Miami-Dade County User Access Program; Sourcewell,gov_fl_miami-parking-authority
-Miami,FL,Miami-Dade County,county,2838461,read,10,FL county,Texas DIR contracts; NASPO ValuePoint; Sourcewell; BuyBoard National; Choice Partners; CPV Cooperative Purchasing Venture,gov_fl_miami-dade-county
+Miami,FL,Miami-Dade County,county,2838461,read,11,FL county,Texas DIR contracts; NASPO ValuePoint; Sourcewell; BuyBoard National; Choice Partners; CPV Cooperative Purchasing Venture,gov_fl_miami-dade-county
 Miami,FL,Miami-Dade Transit (Department of Transportation and Public Works),special_district,,not_found,0,FL special_district,,fl.miami-dade-transit-department-of-transportation-and-public-works
 Miami,FL,Palm Beach County,county,1582055,read,4,FL county,Sourcewell; CPV Cooperative Purchasing Venture,gov_fl_palm-beach-county
 Miami,FL,Palm Beach County Housing Authority,special_district,,read,4,FL special_district,E&I Cooperative Services,gov_fl_palm-beach-county-housing-authority

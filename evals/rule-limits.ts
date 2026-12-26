@@ -1218,12 +1218,14 @@ export const RULE_LIMIT_CASES: Case[] = [
       return {
         professional: [at("City of Grand Rapids", "MI", "architect", 40_000, "grrap-professional"), at("City of Grand Rapids", "MI", "office chairs", 40_000, "grrap-professional")].join(),
         state: at("Atlanta-region Transit Link Authority", "GA", "office chairs", 400_000, "atlk-state", "special_district"),
+        approver: ruleMap({ rules: rulesFor({ agency_settings: [] }, { name: "Galveston County", state: "TX" }), state: "TX", entity: "county", row: null, total: 20_000, route: "open_market", funding: "no" }).lines.filter((l) => l.layer === "approval").map((l) => l.text).join(" "),
         elsewhere: [at("City of Atlanta", "GA", "office chairs", 400_000, "atlk-state"), at("City of Laredo", "TX", "office chairs", 90_000, "ltmi-coops"), at("City of Baltimore", "MD", "office chairs", 90_000, "blcp-coop")].join(),
       };
     },
     expect: [
       is<S>("an architect, and never chairs", (v) => /^(if|open),none$/.test(v.professional!)),
       is<S>("a Georgia state contract at any price", (v) => /^(if|open)$/.test(v.state!)),
+      is<S>("a technology office is never the approver for everything in Galveston County", (v) => !/technology/i.test(v.approver!)),
       is<S>("never the city around the transit agency or the county", (v) => v.elsewhere === "none,none,none"),
     ],
   },

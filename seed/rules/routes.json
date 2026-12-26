@@ -18561,6 +18561,138 @@
    "asks": null
   },
   {
+   "id": "metrl-single",
+   "state": "CA",
+   "gov": "Southern California Regional Rail Authority",
+   "entity": null,
+   "use": "rule",
+   "path": "sole_source",
+   "name": "Only one supplier, Metrolink",
+   "covers": "Metrolink can skip competition at any cost when only one source has the item, or a patent, follow-on contract or failed competition leaves one.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Staff check that it meets the definition and that the price is reasonable.",
+     "quote": "the Authority must perform a cost or price analysis to determine the reasonableness of the price of the sole source",
+     "cite": "Policies § 6(C)"
+    }
+   ],
+   "limits": [],
+   "approver": {
+    "text": "The chief executive up to $500,000. The board above that.",
+    "quote": "The Board will approve the award of all agreements, leases, options, amendments, or change orders for equipment, supplies, materials, services or construction when the total contract amount exceeds $500,000",
+    "cite": "Policies § 3(B)"
+   },
+   "papers": [],
+   "quote": "The item is only available from one source.",
+   "cite": "Policies § 6(C)",
+   "source": {
+    "label": "Metrolink Procurement and Contracting Policies",
+    "url": "https://metrolinktrains.com/globalassets/about/dbe/contract-documents/procurement-and-contracting-policies-rev-2026-04-01.pdf",
+    "dated": "April 1, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "metrl-market",
+   "state": "CA",
+   "gov": "Southern California Regional Rail Authority",
+   "entity": null,
+   "use": "rule",
+   "path": "special",
+   "name": "Cheaper on the open market, Metrolink",
+   "covers": "After rejecting every bid, Metrolink’s board can buy supplies, equipment or materials on the open market.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": "Only after every bid was rejected",
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "Two-thirds of the board, finding the price is lower.",
+    "quote": "the Board determines by a two-thirds vote that supplies, equipment, and materials may be purchased at a lower price in the open market",
+    "cite": "Policies § 6(B)"
+   },
+   "papers": [],
+   "quote": "the Board may proceed to direct the purchase be made in the open market",
+   "cite": "Policies § 6(B)",
+   "source": {
+    "label": "Metrolink Procurement and Contracting Policies",
+    "url": "https://metrolinktrains.com/globalassets/about/dbe/contract-documents/procurement-and-contracting-policies-rev-2026-04-01.pdf",
+    "dated": "April 1, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "metrl-prototype",
+   "state": "CA",
+   "gov": "Southern California Regional Rail Authority",
+   "entity": null,
+   "use": "rule",
+   "path": "special",
+   "name": "Prototypes, Metrolink",
+   "covers": "Metrolink’s board can buy prototype equipment or changes for testing without competition.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": "Only prototypes to test",
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "Two-thirds of all board members.",
+    "quote": "upon a finding by two-thirds vote of all members of the Board",
+    "cite": "Policies § 6(D)"
+   },
+   "papers": [],
+   "quote": "the Board may direct the procurement of prototype equipment or modifications in an amount sufficient to conduct and evaluate operational testing",
+   "cite": "Policies § 6(D)",
+   "source": {
+    "label": "Metrolink Procurement and Contracting Policies",
+    "url": "https://metrolinktrains.com/globalassets/about/dbe/contract-documents/procurement-and-contracting-policies-rev-2026-04-01.pdf",
+    "dated": "April 1, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "metrl-engineers",
+   "state": "CA",
+   "gov": "Southern California Regional Rail Authority",
+   "entity": null,
+   "use": "rule",
+   "path": "professional",
+   "name": "Architects and engineers, Metrolink",
+   "covers": "Metrolink hires architects, engineers, surveyors and construction managers on qualifications, at any price.",
+   "things": [
+    "architect",
+    "engineering services",
+    "land surveying",
+    "construction management",
+    "environmental services"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Such contracts must be awarded on the basis of demonstrated competence and qualifications",
+   "cite": "Policies § 5(B)(ii)(a)",
+   "source": {
+    "label": "Metrolink Procurement and Contracting Policies",
+    "url": "https://metrolinktrains.com/globalassets/about/dbe/contract-documents/procurement-and-contracting-policies-rev-2026-04-01.pdf",
+    "dated": "April 1, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
    "id": "den-g-pcard",
    "state": "CO",
    "gov": "City and County of Denver",
@@ -29286,6 +29418,73 @@
    "asks": null
   },
   {
+   "id": "nglnp-recreation",
+   "state": "CO",
+   "gov": "City of Northglenn",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Recreation services, City of Northglenn",
+   "covers": "Northglenn doesn’t have to solicit offers from contractors who provide recreation services.",
+   "things": [
+    "recreation instructor",
+    "recreation services"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "The recreation department still advertises these contracts.",
+     "quote": "will advertise for all recreation service contracts",
+     "cite": "Purchasing Policy, Professional Service Agreements"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Contracts for the services of contractors providing recreation services",
+   "cite": "Purchasing Policy, Professional Service Agreements",
+   "source": {
+    "label": "City of Northglenn Purchasing Policy, resolution CR-184",
+    "url": "https://webdocs.northglenn.org/file/94602/packet/Cr-184.pdf",
+    "dated": "December 9, 2024"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "nglnp-utilities",
+   "state": "CO",
+   "gov": "City of Northglenn",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Utilities, City of Northglenn",
+   "covers": "Northglenn doesn’t have to solicit offers for gas, electricity, phone or other utilities with one source.",
+   "things": [
+    "electricity",
+    "natural gas",
+    "telephone service"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Natural gas, electricity, local telephone service, and other utilities where such utility is available from only one source.",
+   "cite": "Purchasing Policy, Professional Service Agreements",
+   "source": {
+    "label": "City of Northglenn Purchasing Policy, resolution CR-184",
+    "url": "https://webdocs.northglenn.org/file/94602/packet/Cr-184.pdf",
+    "dated": "December 9, 2024"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
    "id": "ct-small",
    "state": "CT",
    "gov": null,
@@ -35528,6 +35727,43 @@
     "label": "School District of Palm Beach County Purchasing Manual, chapter 3",
     "url": "https://resources.finalsite.net/images/v1782902760/palmbeachschoolsorg/ur5iuclqusjvxnzsyeph/Chapter3requirementsthresholds.pdf",
     "dated": "June 29, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "miad-waiver",
+   "state": "FL",
+   "gov": "Miami-Dade County",
+   "entity": null,
+   "use": "rule",
+   "path": "special",
+   "name": "A bid waiver, Miami-Dade County",
+   "covers": "Miami-Dade County can skip formal bids when a waiver is in its best interest.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": "Only when a waiver is in the county’s best interest",
+   "conditions": [
+    {
+     "text": "The department writes down why skipping bids is in the county’s interest and what market research it did.",
+     "quote": "the reason waiver of the competitive process is in the County’s best interest, the market research that has been performed to support such actions",
+     "cite": "Implementing Order 3-38, Justification for Bid Waivers and Sole Source Acquisitions"
+    }
+   ],
+   "limits": [],
+   "approver": {
+    "text": "The purchasing department up to $250,000. The Board of County Commissioners above that.",
+    "quote": "Formal competition may be waived by the SPD for expenditures up to $250,000 and by the Board of County Commissioners for awards greater than that amount.",
+    "cite": "Implementing Order 3-38, Bid Waivers"
+   },
+   "papers": [],
+   "quote": "A bid waiver is a purchase of a good or service without formal competitive bidding when it is determined to be in the best interest of the County.",
+   "cite": "Implementing Order 3-38, Bid Waivers",
+   "source": {
+    "label": "Miami-Dade County Implementing Order 3-38",
+    "url": "https://documents.miamidade.gov/ao-io/IO/IO-03-38.pdf",
+    "dated": "April 11, 2025"
    },
    "how": "official",
    "asks": null
@@ -101033,6 +101269,474 @@
     "label": "Laredo Transit Management Purchasing and Procurement Policy, revision 4",
     "url": "https://cityoflaredo.com/home/showpublisheddocument/1856/638106011492000000",
     "dated": "October 28, 2021"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "planp-sole",
+   "state": "TX",
+   "gov": "City of Plano",
+   "entity": null,
+   "use": "rule",
+   "path": "sole_source",
+   "name": "Only one supplier, City of Plano",
+   "covers": "Plano can buy without bids where only one source has it, such as patented items, utilities or captive replacement parts.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Email the procurement representative, with a copy to the department director, before relying on the exemption.",
+     "quote": "the department must contact their procurement representative via email with copy to their Department Director detailing the exemption requested",
+     "cite": "Policy 330.000, section VI(A)"
+    }
+   ],
+   "limits": [],
+   "approver": {
+    "text": "Over $100,000, the City Council approves or ratifies it.",
+    "quote": "If an exempt purchase is greater than $100,000, the department must prepare the proper documentation to have the expenditure approved or ratified.",
+    "cite": "Policy 330.000, section VI(B)"
+   },
+   "papers": [],
+   "quote": "A procurement of items that are available from only one source",
+   "cite": "Policy 330.000, section VI(C)(g)",
+   "source": {
+    "label": "City of Plano Policy 330.000, Procurement of Goods and Services",
+    "url": "https://content.civicplus.com/api/assets/74e2899d-9052-43db-9f37-856b40cd9b25",
+    "dated": "September 1, 2023"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "planp-emergency",
+   "state": "TX",
+   "gov": "City of Plano",
+   "entity": null,
+   "use": "rule",
+   "path": "emergency",
+   "name": "Emergencies, City of Plano",
+   "covers": "Plano can skip bids after a public calamity, to protect health or safety, or after unforeseen damage.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "For unforeseen damage over $3,000, email procurement by the next working day.",
+     "quote": "at the earliest available opportunity but no later than the next working day, the department must contact their procurement representative",
+     "cite": "Policy 330.000, section XI(E)"
+    }
+   ],
+   "limits": [],
+   "approver": {
+    "text": "Over $100,000, the City Council approves or ratifies it.",
+    "quote": "If an exempt purchase is greater than $100,000, the department must prepare the proper documentation to have the expenditure approved or ratified.",
+    "cite": "Policy 330.000, section VI(B)"
+   },
+   "papers": [],
+   "quote": "A procurement necessary to preserve or protect the public health or safety of the municipality’s residents",
+   "cite": "Policy 330.000, section VI(C)(a) to (c)",
+   "source": {
+    "label": "City of Plano Policy 330.000, Procurement of Goods and Services",
+    "url": "https://content.civicplus.com/api/assets/74e2899d-9052-43db-9f37-856b40cd9b25",
+    "dated": "September 1, 2023"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "planp-professional",
+   "state": "TX",
+   "gov": "City of Plano",
+   "entity": null,
+   "use": "rule",
+   "path": "professional",
+   "name": "Professional services, City of Plano",
+   "covers": "Plano hires licensed professionals on competence and qualifications, not bids.",
+   "things": [
+    "architect",
+    "engineering services",
+    "land surveying",
+    "accounting services",
+    "real estate appraisal"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Over $50,000, run a competitive selection. It is optional below that.",
+     "quote": "A competitive process is required for Professional Service Contracts greater than $50,000.",
+     "cite": "Policy 330.000, section XII(A)"
+    }
+   ],
+   "limits": [],
+   "approver": {
+    "text": "Over $100,000, the City Council approves or ratifies it.",
+    "quote": "If an exempt purchase is greater than $100,000, the department must prepare the proper documentation to have the expenditure approved or ratified.",
+    "cite": "Policy 330.000, section VI(B)"
+   },
+   "papers": [],
+   "quote": "they must be awarded on the basis of demonstrated competence and qualifications",
+   "cite": "Policy 330.000, section XII",
+   "source": {
+    "label": "City of Plano Policy 330.000, Procurement of Goods and Services",
+    "url": "https://content.civicplus.com/api/assets/74e2899d-9052-43db-9f37-856b40cd9b25",
+    "dated": "September 1, 2023"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "planp-auction",
+   "state": "TX",
+   "gov": "City of Plano",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Auctions and other governments’ goods, City of Plano",
+   "covers": "Plano can buy goods without bids at a licensed auction, or from another Texas government or a federal agency.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": "Only goods sold at auction, at a going out of business sale, or by another government",
+   "conditions": [
+    {
+     "text": "Email the procurement representative, with a copy to the department director, before relying on the exemption.",
+     "quote": "the department must contact their procurement representative via email with copy to their Department Director detailing the exemption requested",
+     "cite": "Policy 330.000, section VI(A)"
+    }
+   ],
+   "limits": [],
+   "approver": {
+    "text": "Over $100,000, the City Council approves or ratifies it.",
+    "quote": "If an exempt purchase is greater than $100,000, the department must prepare the proper documentation to have the expenditure approved or ratified.",
+    "cite": "Policy 330.000, section VI(B)"
+   },
+   "papers": [],
+   "quote": "At an auction by a state licensed auctioneer",
+   "cite": "Policy 330.000, section VI(C)(l)",
+   "source": {
+    "label": "City of Plano Policy 330.000, Procurement of Goods and Services",
+    "url": "https://content.civicplus.com/api/assets/74e2899d-9052-43db-9f37-856b40cd9b25",
+    "dated": "September 1, 2023"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "planp-electricity",
+   "state": "TX",
+   "gov": "City of Plano",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Electricity, City of Plano",
+   "covers": "Plano can buy electricity without bids.",
+   "things": [
+    "electricity"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Email the procurement representative, with a copy to the department director, before relying on the exemption.",
+     "quote": "the department must contact their procurement representative via email with copy to their Department Director detailing the exemption requested",
+     "cite": "Policy 330.000, section VI(A)"
+    }
+   ],
+   "limits": [],
+   "approver": {
+    "text": "Over $100,000, the City Council approves or ratifies it.",
+    "quote": "If an exempt purchase is greater than $100,000, the department must prepare the proper documentation to have the expenditure approved or ratified.",
+    "cite": "Policy 330.000, section VI(B)"
+   },
+   "papers": [],
+   "quote": "Electricity; or",
+   "cite": "Policy 330.000, section VI(C)(o)",
+   "source": {
+    "label": "City of Plano Policy 330.000, Procurement of Goods and Services",
+    "url": "https://content.civicplus.com/api/assets/74e2899d-9052-43db-9f37-856b40cd9b25",
+    "dated": "September 1, 2023"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "planp-advertising",
+   "state": "TX",
+   "gov": "City of Plano",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Advertising, City of Plano",
+   "covers": "Plano can buy advertising without bids, except legal notices.",
+   "things": [
+    "advertising"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Email the procurement representative, with a copy to the department director, before relying on the exemption.",
+     "quote": "the department must contact their procurement representative via email with copy to their Department Director detailing the exemption requested",
+     "cite": "Policy 330.000, section VI(A)"
+    }
+   ],
+   "limits": [],
+   "approver": {
+    "text": "Over $100,000, the City Council approves or ratifies it.",
+    "quote": "If an exempt purchase is greater than $100,000, the department must prepare the proper documentation to have the expenditure approved or ratified.",
+    "cite": "Policy 330.000, section VI(B)"
+   },
+   "papers": [],
+   "quote": "Advertising, other than legal notices.",
+   "cite": "Policy 330.000, section VI(C)(p)",
+   "source": {
+    "label": "City of Plano Policy 330.000, Procurement of Goods and Services",
+    "url": "https://content.civicplus.com/api/assets/74e2899d-9052-43db-9f37-856b40cd9b25",
+    "dated": "September 1, 2023"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "arlp-professional",
+   "state": "TX",
+   "gov": "City of Arlington",
+   "entity": null,
+   "use": "rule",
+   "path": "professional",
+   "name": "Professional services, City of Arlington",
+   "covers": "Arlington hires licensed professionals on competence and qualifications, not bids.",
+   "things": [
+    "architect",
+    "engineering services",
+    "land surveying",
+    "accounting services",
+    "real estate appraisal"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Architects, engineers and land surveyors go through a posted request for qualifications at any price, and other licensed professionals over $100,000.",
+     "quote": "all services for architecture, engineering, and land surveying, regardless of amount, shall be procured using the Request for Qualifications (RFQ) process",
+     "cite": "Procurement Policy § 5.8"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "award must be based off demonstrated competence and qualifications to perform the services, at a fair and reasonable price",
+   "cite": "Procurement Policy § 5.8",
+   "source": {
+    "label": "City of Arlington Procurement Policy",
+    "url": "https://www.arlingtontx.gov/files/assets/city/v/3/finance/documents/financial-transparency/contracts-and-procurement/procurement-policy.pdf",
+    "dated": "September 16, 2025"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "trwdp-emergency",
+   "state": "TX",
+   "gov": "Tarrant Regional Water District",
+   "entity": null,
+   "use": "rule",
+   "path": "emergency",
+   "name": "Emergencies, Tarrant Regional Water District",
+   "covers": "The district can negotiate short contracts for repairs when an emergency threatens health or a serious loss.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Follow Water Code § 49.274.",
+     "quote": "TRWD shall comply with all requirements of Texas Water Code § 49.274 regarding such contracts.",
+     "cite": "Purchasing and Procurement Policy § 201.13"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "TRWD may negotiate limited duration contracts to make the necessary repairs",
+   "cite": "Purchasing and Procurement Policy § 201.13",
+   "source": {
+    "label": "Tarrant Regional Water District Purchasing and Procurement Policy",
+    "url": "https://www.trwd.com/wp-content/uploads/2025/12/201-Board-Approved-Purchasing-Policy.pdf",
+    "dated": "January 1, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "trwdp-electricity",
+   "state": "TX",
+   "gov": "Tarrant Regional Water District",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Electricity, Tarrant Regional Water District",
+   "covers": "The district can buy electricity for its own use without bids.",
+   "things": [
+    "electricity"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "The Construction and Operations Committee, if the contract’s term gets longer.",
+    "quote": "Any energy procurement that extends the term of the contract shall require approval of the Construction and Operations Committee.",
+    "cite": "Purchasing and Procurement Policy § 201.16"
+   },
+   "papers": [],
+   "quote": "TRWD is not required to advertise or seek competitive bids for the purchase of electricity for use by the District.",
+   "cite": "Purchasing and Procurement Policy § 201.13",
+   "source": {
+    "label": "Tarrant Regional Water District Purchasing and Procurement Policy",
+    "url": "https://www.trwd.com/wp-content/uploads/2025/12/201-Board-Approved-Purchasing-Policy.pdf",
+    "dated": "January 1, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "trwdp-stormwater",
+   "state": "TX",
+   "gov": "Tarrant Regional Water District",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Construction storm water services, Tarrant Regional Water District",
+   "covers": "The district doesn’t have to bid services for meeting construction storm water rules, such as erosion control and permits.",
+   "things": [
+    "storm water compliance",
+    "erosion control"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "contracts for services related to compliance with a state or federal construction storm water requirement",
+   "cite": "Purchasing and Procurement Policy § 201.13",
+   "source": {
+    "label": "Tarrant Regional Water District Purchasing and Procurement Policy",
+    "url": "https://www.trwd.com/wp-content/uploads/2025/12/201-Board-Approved-Purchasing-Policy.pdf",
+    "dated": "January 1, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "trwdp-auction",
+   "state": "TX",
+   "gov": "Tarrant Regional Water District",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Auctions, Tarrant Regional Water District",
+   "covers": "The district can buy equipment, materials or machinery at a public auction.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": "Only at an auction open to the public",
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "TRWD may purchase equipment, materials, or machinery at an auction that is open to the public.",
+   "cite": "Purchasing and Procurement Policy § 201.13",
+   "source": {
+    "label": "Tarrant Regional Water District Purchasing and Procurement Policy",
+    "url": "https://www.trwd.com/wp-content/uploads/2025/12/201-Board-Approved-Purchasing-Policy.pdf",
+    "dated": "January 1, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "trwdp-professional",
+   "state": "TX",
+   "gov": "Tarrant Regional Water District",
+   "entity": null,
+   "use": "rule",
+   "path": "professional",
+   "name": "Professional services, Tarrant Regional Water District",
+   "covers": "The district hires licensed professionals on competence and qualifications, not bids.",
+   "things": [
+    "architect",
+    "engineering services",
+    "land surveying",
+    "accounting services",
+    "real estate appraisal",
+    "attorney",
+    "financial advisor"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Over $25,000 for a new project, ask the firms on the district’s list for that service for proposals.",
+     "quote": "shall be sent a request for proposal for any contract award for a new project which is expected to exceed $25,000",
+     "cite": "Purchasing and Procurement Policy § 201.9.2"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "award a contract on the basis of demonstrated competence and qualifications to perform the services and for a fair and reasonable price",
+   "cite": "Purchasing and Procurement Policy § 201.9.2",
+   "source": {
+    "label": "Tarrant Regional Water District Purchasing and Procurement Policy",
+    "url": "https://www.trwd.com/wp-content/uploads/2025/12/201-Board-Approved-Purchasing-Policy.pdf",
+    "dated": "January 1, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "mesqp-professional",
+   "state": "TX",
+   "gov": "City of Mesquite",
+   "entity": null,
+   "use": "rule",
+   "path": "professional",
+   "name": "Professional services, City of Mesquite",
+   "covers": "Mesquite hires licensed professionals on competence and qualifications, not bids.",
+   "things": [
+    "architect",
+    "engineering services",
+    "land surveying",
+    "accounting services",
+    "real estate appraisal"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "must be obtained based on demonstrated competence and qualification and not based on competitive bids",
+   "cite": "Procurement Procedures, professional services",
+   "source": {
+    "label": "City of Mesquite Procurement Procedures",
+    "url": "https://intranet.cityofmesquite.com/DocumentCenter/View/3652/Procurement-Procedures",
+    "dated": "September 12, 2025"
    },
    "how": "official",
    "asks": null

@@ -16,3 +16,10 @@ export const asKind = (s: string): AsKind => (s === "county" || s === "school" ?
 /** "Under $10,000" for a limit written as 9999.99, and "Up to $25,000" for a round one. */
 export const capText = (max: number) => (max % 1 ? `Under ${usd(Math.ceil(max))}` : `Up to ${usd(max)}`);
 export const floorText = (min: number) => (min % 1 ? `Over ${usd(Math.floor(min))}` : `From ${usd(min)}`);
+
+/** Whose rule a way to buy rests on, for the tag at its top. A local one is named for the kind of government. */
+export const ruleOf = (gov: string | null) => (!gov ? "State law" : /\bcounty\b|\bparish\b/i.test(gov) ? "County rule" : /school|district/i.test(gov) ? "District rule" : "City rule");
+
+/** How well a line of the state research is sourced, in words. The research writes these as [mirror], [secondary] and so on. */
+const FLAG: Record<string, string> = { mirror: "unofficial copy", secondary: "second-hand source", unverified: "not confirmed", "currency unconfirmed": "may have changed since" };
+export const plainFlags = (text: string) => text.replace(/\[(mirror|secondary|unverified|currency unconfirmed)\b([^\]]*)\]/g, (_, flag: string, rest: string) => `(${FLAG[flag]}${rest})`);

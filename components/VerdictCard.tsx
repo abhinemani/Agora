@@ -2,13 +2,14 @@
 
 // One verdict on how a request is bought, with the reason, the rule that decided it and what happens next. The same
 // card leads the home page's shortlist, the results page and the packet; the logic is lib/verdict.ts. On the first two it
-// also shows what Agora has done and the one step left (lib/legwork.ts), and folds the rule and the runners-up.
+// also shows the rule, what Agora has done and the one step left (lib/legwork.ts), and folds what comes next and the runners-up.
 
 import Link from "next/link";
 import { useState, type ReactNode } from "react";
 import type { Legwork } from "@/lib/legwork";
 import type { PaperworkKind } from "@/lib/paperwork";
 import type { FundingAnswer } from "@/lib/types";
+import { plainFlags } from "@/lib/route-words";
 import type { RankedOther, Verdict, VerdictKind } from "@/lib/verdict";
 
 const label = "eyebrow";
@@ -25,8 +26,8 @@ const STEP = "mt-3 flex min-h-[52px] w-full items-center justify-center bg-prima
 
 function Done({ children }: { children: ReactNode }) {
   return (
-    <li className="grid grid-cols-[1.25rem_minmax(0,1fr)] gap-2.5">
-      <svg aria-hidden="true" viewBox="0 0 20 20" className="mt-0.5 h-5 w-5 text-success-dark">
+    <li className="flex items-center gap-1.5">
+      <svg aria-hidden="true" viewBox="0 0 20 20" className="h-4 w-4 shrink-0 text-success-dark">
         <path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" strokeWidth="3" />
       </svg>
       <div className="min-w-0">{children}</div>
@@ -91,8 +92,8 @@ export function VerdictCard({
   const rule = (
     <dl className="mt-4 grid gap-x-8 gap-y-3 md:grid-cols-2">
       <div>
-        <dt className={`${label} text-base-dark`}>The rule</dt>
-        <dd className="mt-1 text-sm text-ink">{v.rule}</dd>
+        <dt className={`${label} text-base-dark`}>{work ? "Who approves" : "The rule"}</dt>
+        {!work && <dd className="mt-1 text-sm text-ink">{v.rule}</dd>}
         <dd className="mt-0.5 text-ui-3xs text-base-dark">
           Approved by: {v.approver}. {v.rule_basis}
         </dd>
@@ -138,7 +139,13 @@ export function VerdictCard({
         <h2 className="mt-2 font-heading text-heading-lg font-bold leading-tight text-ink">{v.answer}</h2>
         <p className="mt-1.5 max-w-[68ch] text-body-sm leading-relaxed text-ink">{v.reason}</p>
 
-        {work ? null : rule}
+        {work ? (
+          <p data-deciding-rule className="mt-3 max-w-[68ch] border-l-4 border-primary-light pl-3 text-ui-xs text-base-darker">
+            <strong className="text-ink">The rule.</strong> {v.rule}
+          </p>
+        ) : (
+          rule
+        )}
 
         {(v.notes.length > 0 || v.state_warnings.length > 0) && (
           <div className="mt-4 space-y-2 border-l-4 border-warning-dark bg-warning-lighter px-3 py-2.5 text-ui-2xs text-ink">
@@ -147,7 +154,7 @@ export function VerdictCard({
             ))}
             {v.state_warnings.map((w) => (
               <p key={w.text}>
-                <strong>Check with purchasing.</strong> {w.text} State research says: “{w.state_text}” Source: {w.source}. Not legal advice.
+                <strong>Check with purchasing.</strong> {w.text} State research says: “{plainFlags(w.state_text)}” Source: {plainFlags(w.source)}. Not legal advice.
               </p>
             ))}
           </div>
@@ -156,26 +163,20 @@ export function VerdictCard({
 
       {work && (
         <>
-          <div className="border-t border-base-lighter px-5 py-4">
+          <div className="border-t border-base-lighter px-5 py-3">
             <h3 className={`${label} text-success-darker`}>Agora has done this</h3>
-            <ul className="mt-2.5 space-y-2.5 text-body-sm text-ink">
-              {work.done.map((d) => (
+            <ul className="mt-1.5 flex flex-wrap gap-x-5 gap-y-1 text-ui-xs text-ink">
+              {[...work.done, "Drafted the paperwork"].map((d) => (
                 <Done key={d}>{d}</Done>
               ))}
-              <Done>
-                Drafted the paperwork
-                <span className="mt-2 flex flex-wrap gap-2">
-                  {work.papers.map((d) => (
-                    <button key={d.kind} type="button" disabled={busy} onClick={() => work.onPaper(d.kind)} className="inline-flex min-h-[44px] items-center gap-2 border border-base-light bg-white px-3 text-left text-ui-xs font-bold text-primary hover:border-primary disabled:opacity-60">
-                      <svg aria-hidden="true" viewBox="0 0 16 20" className="h-5 w-4 shrink-0" fill="none" stroke="currentColor" strokeWidth="1.5">
-                        <path d="M1 1h9l5 5v13H1zM10 1v5h5M4 10h8M4 13h8M4 16h5" />
-                      </svg>
-                      {d.label}
-                    </button>
-                  ))}
-                </span>
-              </Done>
             </ul>
+            <p className="mt-1 flex flex-wrap gap-x-5">
+              {work.papers.map((d) => (
+                <button key={d.kind} type="button" disabled={busy} onClick={() => work.onPaper(d.kind)} className="inline-flex min-h-[44px] items-center text-left text-ui-xs font-bold text-primary underline underline-offset-2 hover:text-primary-dark disabled:opacity-60">
+                  {d.label}
+                </button>
+              ))}
+            </p>
           </div>
           <div data-step={work.step.to} className="bg-primary-lighter px-5 py-4">
             <h3 className={`${label} text-primary-darker`}>One step left</h3>
@@ -229,7 +230,7 @@ export function VerdictCard({
       {work && (
         <details className="group border-t border-base-lighter">
           <summary className="flex min-h-[48px] cursor-pointer list-none items-center justify-between gap-3 px-5 text-ui-xs font-bold text-primary [&::-webkit-details-marker]:hidden">
-            The rule and the other options
+            {others.length ? "What happens next, and the other options" : "What happens next"}
             <span aria-hidden="true" className="text-body-md group-open:rotate-45">
               +
             </span>

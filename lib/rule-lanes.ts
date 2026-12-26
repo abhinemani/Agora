@@ -7,7 +7,7 @@ import { bandFor, federalMicro, reaches, ruleAt, rulesAt, rulesFor, rulesOwner, 
 import { findGovernment, getGovernment, peopleIn } from "./directory";
 import { homeRuleIn, homeRuleOf } from "./home-rule";
 import { heldPolicy, LOCAL_POLICIES, stateLaw } from "./local-rules";
-import { AS, aGov, theGov, type AsKind } from "./route-words";
+import { AS, aGov, plainFlags, theGov, type AsKind } from "./route-words";
 import { ruleMap, ruleSteps, type RuleLine, type RuleMap } from "./rule-map";
 import { stateRule } from "./state-rules";
 import type { Buyer, CheckSource, EntityType } from "./types";
@@ -315,7 +315,7 @@ export function ladderOf(q: { asker: Asker; grant: boolean; coop: boolean }): La
   const head = headOf(asker, state, rungs, grant, coop);
   if (shared) for (const r of rungs) r.doubt = null;
   const silent = !asker.read && first.lanes[1].status === "silent";
-  return { asker, state, rungs, doubt: shared, lanes: first.lanes, research: silent ? { quotes: row.quotes, formal_bid: row.formal_bid, source: row.threshold_source } : null, coop: coop ? see(1_000_000).map.lines.filter((l) => /coop/.test(l.id) && (l.layer === "agency" || l.layer === "state")) : [], ...head, missing: [...(policy ? policy.missing : [`${cap(whose(asker.said))} own purchasing rules: where quotes and bids start, and who approves.`]), ...(policy && gap && !coop ? [gap.to === null ? "Who approves a purchase, at any amount." : `Who approves a purchase ${gap.through ? "of" : "under"} ${usd(gap.to)}${gap.through ? " or less" : ""}.`] : [])] };
+  return { asker, state, rungs, doubt: shared, lanes: first.lanes, research: silent ? { quotes: plainFlags(row.quotes), formal_bid: plainFlags(row.formal_bid), source: plainFlags(row.threshold_source) } : null, coop: coop ? see(1_000_000).map.lines.filter((l) => /coop/.test(l.id) && (l.layer === "agency" || l.layer === "state")) : [], ...head, missing: [...(policy ? policy.missing : [`${cap(whose(asker.said))} own purchasing rules: where quotes and bids start, and who approves.`]), ...(policy && gap && !coop ? [gap.to === null ? "Who approves a purchase, at any amount." : `Who approves a purchase ${gap.through ? "of" : "under"} ${usd(gap.to)}${gap.through ? " or less" : ""}.`] : [])] };
 }
 
 /** "Up to $3,000", "Over $3,000, up to $100,000", "$50,000 or more". */

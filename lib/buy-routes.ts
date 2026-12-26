@@ -5,7 +5,7 @@
 
 import data from "@/seed/rules/routes.json";
 import { tokens } from "./assistant";
-import { capText, floorText } from "./route-words";
+import { capText, floorText, plainFlags } from "./route-words";
 import { stateFigure, type ItemLimits, type LimitStep } from "./buying-rules";
 import { isRealBuyer } from "./demo";
 import { homeRuleDoubt } from "./home-rule";
@@ -263,12 +263,14 @@ const lawFor = (who: Who) => routesOf(who.state, null, who.entity);
  * small-purchase rule its amount falls under. Null when nothing Agora has read opens it. A route with something left to
  * confirm counts, because the memo lists what that is. */
 export function reliedOn(who: Who, item: string, total: number | null, by: "state" | "coop" | "own" | "open_market"): FittedRoute | null {
-  const fits = waysFor(who, item, total).fits.filter((f) => f.fit === "open" || (f.fit === "if" && !f.doubt && f.first.length > 0 && /^First: /.test(f.why)));
+  const all = waysFor(who, item, total).fits;
+  const fits = all.filter((f) => f.fit === "open" || (f.fit === "if" && !f.doubt && f.first.length > 0 && /^First: /.test(f.why)));
   const at = (...paths: RoutePath[]) => paths.map((p) => fits.find((f) => f.path === p)).find(Boolean) ?? null;
   const named = fits.find((f) => BY_NAME.has(f.path)) ?? null;
   if (by === "own") return null;
   if (by === "state") return named ?? at("state", "piggyback");
-  if (by === "coop") return named ?? at("coop", "piggyback");
+  // The law on co-ops, with its condition still to be met, and never a rule on some other government's contract in its place.
+  if (by === "coop") return named ?? at("coop") ?? all.find((f) => f.path === "coop" && f.fit === "if" && factsOf(f).head) ?? at("piggyback");
   return named ?? at("small");
 }
 
@@ -354,9 +356,9 @@ export function limitsFor(who: Who, item: string, on = today()): ItemLimits | nu
     const bid = stateFigure(rule.formal_bid, who.entity);
     if (bid !== null) {
       const quotes = stateFigure(rule.quotes, who.entity);
-      const from = { cite: rule.threshold_source, quote: null, label: "Agora's 50-state research", url: "/data" };
+      const from = { cite: plainFlags(rule.threshold_source), quote: null, label: "Agora's 50-state research", url: "/data" };
       const at = (n: number) => n - 0.01;
-      const line = `Agora's 50-state research on ${rule.state} gives, for formal bids: ${rule.formal_bid}.`;
+      const line = `Agora's 50-state research on ${rule.state} gives, for formal bids: ${plainFlags(rule.formal_bid)}.`;
       out.steps = quotes !== null && quotes < bid ? [{ from: null, max: at(quotes), quotes: 0, text: line, ...from }, { from: quotes, max: at(bid), quotes: "some", text: line, ...from }] : [{ from: null, max: at(bid), quotes: 0, text: line, ...from }];
       out.doubt = `This is a figure from Agora's 50-state research, not read from the law itself.`;
     }

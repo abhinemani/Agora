@@ -38,7 +38,7 @@ export function MemoFile({ packet: p, drafts, example = false }: { packet: Packe
       const file = new File([await memoBlob(p, drafts, example)], name, { type: DOCX });
       if (how === "word") return save(file, name);
       const m = memoOf(p);
-      const email = { subject: `Decision needed: ${m.title}`, body: ["Hello,", "", m.ask, m.why, "", `The memo is attached, with the rules, the options and what isn't known yet.`, "", "Thank you,", p.made_by ?? p.request.details?.from ?? "[Your name]"].join("\n") };
+      const email = { subject: m.record ? `Purchase record: ${m.title}` : `Decision needed: ${m.title}`, body: ["Hello,", "", m.ask, m.why, "", m.record ? "The record is attached, with the rule that allows it." : "The memo is attached, with the rules, the options and what isn't known yet.", "", "Thank you,", p.made_by ?? p.request.details?.from ?? "[Your name]"].join("\n") };
       if (shares) return await navigator.share({ files: [file], title: email.subject, text: email.body });
       const { draftEml } = await import("@/lib/brief-eml");
       save(new Blob([draftEml(email, { name, data: new Uint8Array(await file.arrayBuffer()) })], { type: "message/rfc822" }), name.replace(/docx$/, "eml"));
@@ -52,7 +52,7 @@ export function MemoFile({ packet: p, drafts, example = false }: { packet: Packe
     <>
       {!example && (
         <Button disabled={busy !== null} onClick={() => make("email")}>
-          {busy === "email" ? "Attaching the memo" : "Email the memo"}
+          {busy === "email" ? "Attaching it" : memoOf(p).record ? "Email the record" : "Email the memo"}
         </Button>
       )}
       <Button variant="secondary" disabled={busy !== null} onClick={() => make("word")}>

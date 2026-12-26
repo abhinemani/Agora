@@ -29,6 +29,9 @@ export const PAPERWORK_LABEL: Record<PaperworkKind, string> = {
   solicitation_brief: "Solicitation brief",
 };
 
+/** What a paper is called: a small purchase has a record for the file, not a memo asking for a decision. */
+export const paperLabel = (kind: PaperworkKind, v: { small?: Verdict["small"] }) => (kind === "memo" && v.small ? "Purchase record" : PAPERWORK_LABEL[kind]);
+
 /** What the packet holds for a verdict: the document that moves it forward, then the memo. */
 export function packetKinds(v: Pick<Verdict, "kind" | "cover" | "total" | "join"> & { small?: Verdict["small"] }): PaperworkKind[] {
   if (v.small) return v.kind === "staff" ? ["memo"] : ["quote_request", "memo"];

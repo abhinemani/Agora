@@ -34,11 +34,10 @@ export function PacketView({ packet: p, byline, tools, details, drafts, review }
         {tools && <div className="flex flex-wrap items-center gap-3">{tools}</div>}
         <p className="text-ui-2xs text-base-dark">{byline}</p>
       </div>
-      {details}
-
       {/* A copy shared before the memo was built keeps what it had. */}
-      {p.map ? <MemoSheet packet={p} status={status} /> : <VerdictCard verdict={p.verdict} funding={p.request.funding} others={p.others.map(({ label, why }) => ({ label, why }))} />}
+      {p.map ? <MemoSheet packet={p} status={status} details={details} /> : <VerdictCard verdict={p.verdict} funding={p.request.funding} others={p.others.map(({ label, why }) => ({ label, why }))} />}
       {!p.map && status}
+      {!p.map && details}
       {p.agreement?.on_file && <AgreementOnFile coop={p.agreement.coop} agreement={p.agreement.on_file} />}
       {review}
 

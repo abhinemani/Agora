@@ -3,6 +3,7 @@
 // fetched here and no model is asked, though a brief the model has already written is reused. No line says Yes without a
 // source, and a line that needs a document says Not confirmed when none can be read. Server-only.
 
+import { plainFlags } from "./route-words";
 import { catalogContract } from "./catalog";
 import { contractDetail, type ContractDetail } from "./contracts";
 import { mask, pagesOnFile, writtenBrief } from "./docs";
@@ -213,7 +214,7 @@ export function checkLines(db: Db, c: ContractDetail, pages: Text): CheckLine[] 
   else if (ownOnly) out.push(line("state", label, "yes", `${who}'s own contract, so no authority to use another agency's is needed.`, record));
   else if (st === buyer.state && isTrxState(st) && c.access === "open") out.push(line("state", label, "yes", `A ${rule.state} state contract, open to local governments through ${TRX_PROGRAM[st]?.coop_program ?? "the state's cooperative purchasing program"}.`, record));
   else {
-    const src: CheckSource = { label: `Agora's state research, ${rule.researched}. Not legal advice`, url: "/data", quote: rule.authority };
+    const src: CheckSource = { label: `Agora's state research, ${rule.researched}. Not legal advice`, url: "/data", quote: plainFlags(rule.authority) };
     // Only an express statute with no gate counts as Yes, and never for construction, which most states treat apart.
     const clear = rule.tier >= 4 && /^express/i.test(rule.authority) && !/unverified|unconfirmed/i.test(rule.authority) && !rule.construction;
     out.push(line("state", label, clear ? "yes" : "unconfirmed", clear ? `${rule.tier_label}.` : `${rule.tier_label}. ${rule.construction ? "Construction usually has rules of its own. " : ""}Purchasing should confirm.`, src));

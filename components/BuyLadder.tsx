@@ -93,7 +93,7 @@ export function BuyLadder({ ladder, grant, coop, grantHref, coopHref, keep }: { 
       {ladder.research && (
         <section data-buy-research>
           <h2 className={h2}>What Agora&apos;s research on {ladder.state} says</h2>
-          <p className="mt-1 max-w-[62ch] text-body-sm text-base-darker">Notes on state law, not yet read line by line. The flags say how well each is sourced.</p>
+          <p className="mt-1 max-w-[62ch] text-body-sm text-base-darker">Notes on state law, not yet read line by line.</p>
           <dl className="mt-3 space-y-3 border border-base-light bg-white px-4 py-4 text-ui-xs leading-relaxed text-ink sm:px-6">
             <div>
               <dt className="font-bold">Quotes</dt>

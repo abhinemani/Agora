@@ -25,7 +25,8 @@ import * as A from "../lib/actions";
 import type { AiRecord, Outcome, Task } from "../lib/ai-log";
 import { buildResults, offlineParse, parseRequest, tokens, titleNames } from "../lib/assistant";
 import type { Request } from "../lib/types";
-import { getDb } from "../lib/db";
+import { getDb, inScope } from "../lib/db";
+import type { User } from "../lib/auth";
 import { conflictsWith, diveSearch, type DiveItem, type DiveState } from "../lib/dive";
 
 import { catalogAwardedPrices, catalogCoopHits, catalogIndex } from "../lib/catalog";
@@ -2737,6 +2738,76 @@ export const CASES: Case[] = [
       }
     },
     expect: [is<Record<string, string>>("saved for the one agency", (v) => /Select it/.test(v.wrongAgency) && /Keep at least/.test(v.empty) && v.one === "bid" && v.both === "agency 5000 60000 0" && v.elsewhere === "typical")],
+  },
+  {
+    id: "membership.guard.acting",
+    task: "rules_read",
+    title: "Approving for a real agency, or changing its records, takes a confirmed address on its own domain; the demo's agencies take any account",
+    canned: {},
+    run: async () => {
+      const db = getDb();
+      const account = (email: string, verified = true): User => ({ id: `usr_eval_${email}`, email, name: "Eval", role: "procurement", agency: null, verified, granted_admin: false, disabled: false });
+      const dallas: Buyer = { name: "City of Dallas", state: "TX", entity_type: "municipality", population: 1_300_000 };
+      const riverbend: Buyer = { name: "City of Riverbend", state: "OR", entity_type: "municipality", population: 58_000 };
+      const staff = account("staff@dallas.gov");
+      const other = account("someone@example.net");
+      const as = <T>(buyer: Buyer, user: User | null, fn: () => T) => inScope({ buyer, user, visitor: null }, fn);
+      const said = async (fn: () => unknown) => {
+        try {
+          await fn();
+          return "done";
+        } catch (e) {
+          return (e as Error).message;
+        }
+      };
+      const rules = { ...rulesFor({ agency_settings: [] }, { name: "Town of Example", state: "CO" }), quote_threshold: 5_000, quick_buy_limit: 5_000 };
+      const save = (buyer: Buyer, user: User | null) => as(buyer, user, () => said(() => A.setBuyingRules({ rules })));
+      const coop = db.coops[0].id;
+      const was = { settings: db.agency_settings, orders: db.orders, carts: db.carts, requests: db.requests, memberships: db.memberships };
+      try {
+        const sent = await as(dallas, other, async () => {
+          const { request } = await A.createRequest("25 laptops for city staff");
+          return A.sendToPurchasing({ requestId: request.id });
+        });
+        const decide = (buyer: Buyer, user: User) => as(buyer, user, () => said(() => A.decideRequest({ requestId: sent.id, answer: "returned", reply: "Say who they are for." })));
+        const order = { ...db.orders[0], id: "EVAL-1", status: "pending_approval" as const, agency: dallas.name, agency_state: "TX", user_id: other.id, events: [] };
+        const cart = { ...(db.carts[0] ?? {}), id: "cart_eval", agency: dallas.name, agency_state: "TX", status: "pending" as const, lines: [], created_by: "Eval", user_id: other.id, holder: "Eval", order_ids: [], created_at: "", updated_at: "" };
+        db.orders = [order, ...db.orders];
+        db.carts = [cart, ...db.carts];
+        return {
+          refused: await Promise.all([
+            save(dallas, null),
+            save(dallas, other),
+            save(dallas, account("staff@dallas.gov", false)),
+            save(dallas, account("staff@notdallas.gov")),
+            save(dallas, account("staff@dallas.gov.example.net")),
+            // The website and the directory id a browser sends don't count.
+            save({ ...dallas, domain: "example.net", directory_id: "x" }, other),
+            save({ ...dallas, state: "GA" }, staff),
+            decide(dallas, other),
+            decide({ ...dallas, state: "GA" }, account("staff@dallasga.gov")),
+            as(dallas, other, () => said(() => A.approveOrder("EVAL-1"))),
+            as(riverbend, other, () => said(() => A.approveOrder("EVAL-1"))),
+            as(dallas, other, () => said(() => A.approveCart("cart_eval"))),
+            as(dallas, other, () => said(() => A.rejectCart({ cartId: "cart_eval", reason: "No" }))),
+            as(dallas, other, () => said(() => A.setMembership({ coopId: coop, op: "add" }))),
+            as(dallas, other, () => said(() => A.setPlan("paid"))),
+            as(dallas, other, () => said(() => A.importRegister([], "register.csv"))),
+          ]),
+          staff: [await decide(dallas, staff), await save(dallas, staff), await as(dallas, staff, () => said(() => A.approveOrder("EVAL-1")))],
+          namesake: await save({ ...dallas, state: "GA" }, account("staff@dallasga.gov")),
+          demo: [await save(riverbend, account("anyone@example.net", false)), await save(riverbend, null)],
+        };
+      } finally {
+        Object.assign(db, { agency_settings: was.settings, orders: was.orders, carts: was.carts, requests: was.requests, memberships: was.memberships });
+      }
+    },
+    expect: [
+      is<{ refused: string[] }>("every one refused, for who is asking", (v) => v.refused.every((x) => /^(Sign in first|Confirm your email|Only someone at|That belongs to)/.test(x))),
+      is<{ staff: string[] }>("the agency's own confirmed staff can", (v) => v.staff.every((x) => x === "done")),
+      is<{ namesake: string }>("a same-named agency in another state can't write over the rules", (v) => /another state/.test(v.namesake)),
+      is<{ demo: string[] }>("the demo's agencies take any account, and still need one", (v) => v.demo[0] === "done" && v.demo[1] === "Sign in first."),
+    ],
   },
   {
     id: "rules.live.read",

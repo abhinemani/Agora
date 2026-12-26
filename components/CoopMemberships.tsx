@@ -3,6 +3,7 @@
 import { useState } from "react";
 import { membershipsFor } from "@/lib/coops";
 import { useStore } from "./store";
+import { ErrorNote } from "./ui";
 
 /** What a detected membership rests on, weakest to strongest (see /data). */
 const EVIDENCE = { list: "on a member list", roster: "on published roster", agency: "agency lists it", purchase: "bought through it" } as const;
@@ -18,6 +19,7 @@ export function CoopMemberships({ onChange }: { onChange?: () => void }) {
   const { db, act } = useStore();
   const [adding, setAdding] = useState(false);
   const [busy, setBusy] = useState(false);
+  const [error, setError] = useState<string | null>(null);
   const buyer = db?.session.buyer;
   if (!db || !buyer) return null;
   const mine = membershipsFor(db, buyer.name);
@@ -25,10 +27,15 @@ export function CoopMemberships({ onChange }: { onChange?: () => void }) {
 
   const run = async (coopId: string, op: "confirm" | "add" | "remove") => {
     setBusy(true);
-    await act("setMembership", { coopId, op });
+    setError(null);
+    try {
+      await act("setMembership", { coopId, op });
+      onChange?.();
+    } catch (e) {
+      setError((e as Error).message);
+    }
     setBusy(false);
     setAdding(false);
-    onChange?.();
   };
 
   return (
@@ -81,6 +88,7 @@ export function CoopMemberships({ onChange }: { onChange?: () => void }) {
             + Add a co-op
           </button>
         ))}
+      <ErrorNote message={error} />
     </div>
   );
 }

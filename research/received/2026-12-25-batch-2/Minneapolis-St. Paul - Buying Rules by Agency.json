@@ -1,0 +1,576 @@
+{
+ "metro": "Minneapolis-St. Paul",
+ "read_date": "2026-12-26",
+ "federal_and_state": [
+  {
+   "layer": "Federal",
+   "covers": "No quotes needed",
+   "rule": "$15,000 or less. An agency may certify its own limit up to $50,000 each year, in writing, if it meets the rule's conditions and state or local law allows it.",
+   "citation": "2 CFR 200.320(a)(1); amount from FAR 2.101, effective October 1, 2025",
+   "link": "https://www.law.cornell.edu/cfr/text/2/200.320"
+  },
+  {
+   "layer": "Federal",
+   "covers": "Quotes",
+   "rule": "Above $15,000 to $350,000: price or rate quotes from an adequate number of qualified sources",
+   "citation": "2 CFR 200.320(a)(2); amount from FAR 2.101",
+   "link": "https://www.federalregister.gov/documents/2025/08/27/2025-16412/"
+  },
+  {
+   "layer": "Federal",
+   "covers": "Formal",
+   "rule": "Above $350,000: public notice and formal competition",
+   "citation": "2 CFR 200.320(b)",
+   "link": "https://www.law.cornell.edu/cfr/text/2/200.320"
+  },
+  {
+   "layer": "Federal",
+   "covers": "Contracts already in place",
+   "rule": "Agencies are encouraged to use intergovernmental and inter-entity agreements, and documented use of them meets the federal competition rules",
+   "citation": "2 CFR 200.318(e)",
+   "link": "https://www.law.cornell.edu/cfr/text/2/200.318"
+  },
+  {
+   "layer": "Federal",
+   "covers": "When it applies",
+   "rule": "Only when the purchase uses federal grant money, including money passed through a state. The agency follows its own written rules and the federal ones, so the stricter line decides.",
+   "citation": "2 CFR 200.318(a)",
+   "link": "https://www.law.cornell.edu/cfr/text/2/200.318"
+  },
+  {
+   "layer": "Minnesota",
+   "covers": "Cities, counties, towns, school districts and other political subdivisions",
+   "rule": "Quotes or open market up to $25,000. Two or more quotes or sealed bids above $25,000 and up to $175,000. Sealed bids above $175,000.",
+   "citation": "Minn. Stat. 471.345, subds. 1 and 3 to 5, 2026 edition",
+   "link": "https://www.revisor.mn.gov/statutes/cite/471.345"
+  },
+  {
+   "layer": "Minnesota",
+   "covers": "Same",
+   "rule": "Above $25,000, the buyer must consider the state cooperative contracts first. National cooperative contracts for goods may be used without a bid.",
+   "citation": "Minn. Stat. 471.345, subd. 15, 2026 edition",
+   "link": "https://www.revisor.mn.gov/statutes/cite/471.345"
+  },
+  {
+   "layer": "Minnesota",
+   "covers": "Same",
+   "rule": "The bid law names goods, rentals, construction, repair and maintenance. It does not list professional or other services.",
+   "citation": "Rules page, read December 26, 2026",
+   "link": "https://agora.ethoslabs.us/rules/mn"
+  },
+  {
+   "layer": "Minnesota",
+   "covers": "To check in the state record",
+   "rule": "A separate rule allows county and town rentals up to $60,000 on two or more quotes, and the law does not reconcile it with the general limits.",
+   "citation": "Read December 26, 2026",
+   "link": "https://agora.ethoslabs.us/rules/mn"
+  },
+  {
+   "layer": "Minnesota",
+   "covers": "To check in the state record",
+   "rule": "The rules page says the limits have not changed since 2018, and no later change was found.",
+   "citation": "Read December 26, 2026",
+   "link": "https://agora.ethoslabs.us/rules/mn"
+  }
+ ],
+ "agencies": [
+  {
+   "metro": "Minneapolis-St. Paul",
+   "agency": "City of Minneapolis",
+   "type": "city",
+   "county": "Hennepin",
+   "completeness": "Partial",
+   "contracts_it_can_use": "Not found",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": 5000,
+   "no_quote_rule": "Purchases under $5,000 need no quotes. Departments have discretion.",
+   "quote_rule": "Above $5,000 up to $175,000: informal request for quote or request for proposal, with at least two quotes or proposals when possible.",
+   "formal_bid_starts_at": 175000,
+   "formal_rule": "Contracts over $175,000: formal sealed call for bids for goods, general services and construction; a request for proposals for professional services.",
+   "elected_or_board_approval_above": null,
+   "who_approves": "Not found",
+   "exceptions": "Not found",
+   "local_preference": "No formal local preference stated. The Target Market Program focuses on small businesses in a 13-county area.",
+   "local_document_on_federal_money": "Prevailing wage (Davis-Bacon) applies to federally funded construction above $2,000. No federal purchasing limits given.",
+   "state_rule": "Up to $25,000, quotes or an open market purchase are allowed. Above $25,000 and up to $175,000, use two or more quotes or sealed bids. Above $175,000, sealed bids are required. Above $25,000 the buyer must first consider the state's cooperative contracts, and may use a national co-op for goods. The law does not name services.",
+   "which_rule_decides_local_money": "State and local rules match: formal at about $175,000. Below that, the local quote and approval rules decide.",
+   "with_federal_grant_money": "Quotes above $5,000: the local rule is stricter than the federal $15,000. Formal at about $175,000: stricter than the federal $350,000.",
+   "document_title": "A Guide to Doing Business with the City of Minneapolis",
+   "document_number": "",
+   "effective_or_revision_date": "July 2024",
+   "source_link": "https://www.minneapolismn.gov/media/-www-content-assets/documents/Doing-Business-with-the-City-Guide_July-2024_Final.pdf",
+   "read_date": "2026-12-26",
+   "pages_cited": "8, 7",
+   "not_confirmed": [
+    "who approves",
+    "co-op rules",
+    "council approval dollar line"
+   ],
+   "notes": "This is the city's vendor guide, not the internal policy.",
+   "document_has_personal_details": true,
+   "exact_quotes": [
+    {
+     "topic": "Formal bid",
+     "section": "",
+     "page": "8",
+     "text": "Contracts over $175,000:",
+     "link": "https://www.minneapolismn.gov/media/-www-content-assets/documents/Doing-Business-with-the-City-Guide_July-2024_Final.pdf"
+    },
+    {
+     "topic": "Quotes",
+     "section": "",
+     "page": "8",
+     "text": "A minimum of two quotes or proposals are needed when possible.",
+     "link": "https://www.minneapolismn.gov/media/-www-content-assets/documents/Doing-Business-with-the-City-Guide_July-2024_Final.pdf"
+    },
+    {
+     "topic": "Local preference",
+     "section": "",
+     "page": "7",
+     "text": "TMP has a local small business focus due to its 13-county geography.",
+     "link": "https://www.minneapolismn.gov/media/-www-content-assets/documents/Doing-Business-with-the-City-Guide_July-2024_Final.pdf"
+    }
+   ],
+   "save_by_hand": []
+  },
+  {
+   "metro": "Minneapolis-St. Paul",
+   "agency": "City of Saint Paul",
+   "type": "city",
+   "county": "Ramsey",
+   "completeness": "Partial",
+   "contracts_it_can_use": "Not found",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": null,
+   "no_quote_rule": "Departments may buy small items directly with a procurement card, limit $2,500. The page does not say if quotes are needed there.",
+   "quote_rule": "Less than $175,000: at least two quotes.",
+   "formal_bid_starts_at": 175000,
+   "formal_rule": "$175,000 or more: formal, sealed, competitive bidding under state law 471.345.",
+   "elected_or_board_approval_above": null,
+   "who_approves": "Not found",
+   "exceptions": "Not found",
+   "local_preference": "Not found",
+   "local_document_on_federal_money": "Not found",
+   "state_rule": "Up to $25,000, quotes or an open market purchase are allowed. Above $25,000 and up to $175,000, use two or more quotes or sealed bids. Above $175,000, sealed bids are required. Above $25,000 the buyer must first consider the state's cooperative contracts, and may use a national co-op for goods. The law does not name services.",
+   "which_rule_decides_local_money": "State and local rules match: formal at about $175,000. Below that, the local quote and approval rules decide.",
+   "with_federal_grant_money": "Quotes: local start not found; needed above $15,000 at the latest. Formal at about $175,000: stricter than the federal $350,000.",
+   "document_title": "Bidding (City of Saint Paul procurement page)",
+   "document_number": "",
+   "effective_or_revision_date": "January 5, 2026",
+   "source_link": "https://www.stpaul.gov/departments/human-rights-equal-economic-opportunity/procurement/bidding",
+   "read_date": "2026-12-26",
+   "pages_cited": "",
+   "not_confirmed": [
+    "who approves",
+    "co-op rules",
+    "council approval dollar line"
+   ],
+   "notes": "City code chapter and the purchasing procedures page were found but not read.",
+   "document_has_personal_details": true,
+   "exact_quotes": [
+    {
+     "topic": "Formal bid",
+     "section": "Bid Limits",
+     "page": "",
+     "text": "Bid amounts of $175,000 or more",
+     "link": "https://www.stpaul.gov/departments/human-rights-equal-economic-opportunity/procurement/bidding"
+    },
+    {
+     "topic": "Quotes",
+     "section": "Bid Limits",
+     "page": "",
+     "text": "must receive at least two quotes",
+     "link": "https://www.stpaul.gov/departments/human-rights-equal-economic-opportunity/procurement/bidding"
+    },
+    {
+     "topic": "No-quote limit",
+     "section": "Small Purchases",
+     "page": "",
+     "text": "limit: $2,500",
+     "link": "https://www.stpaul.gov/departments/human-rights-equal-economic-opportunity/procurement/bidding"
+    }
+   ],
+   "save_by_hand": [
+    {
+     "link": "https://saintpaul.municipal.codes/CCO/4.15.040",
+     "reason": "code site does not allow automated reading"
+    }
+   ]
+  },
+  {
+   "metro": "Minneapolis-St. Paul",
+   "agency": "Hennepin County",
+   "type": "county",
+   "county": "Hennepin",
+   "completeness": "Partial",
+   "contracts_it_can_use": "Not found",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": null,
+   "no_quote_rule": "Not found",
+   "quote_rule": "Not found",
+   "formal_bid_starts_at": null,
+   "formal_rule": "The county's own statute says bids estimated at $10,000 or more must be sealed and publicly noticed. It also makes the county follow the state municipal contracting law, section 471.345, which sets the working limits. The county's current working limit was not confirmed on a county page, so no single number is recorded.",
+   "elected_or_board_approval_above": null,
+   "who_approves": "The county administrator awards to the lowest bid meeting specifications. The board acts on awards to other than the lowest bid and ratifies emergency purchases. No board dollar line in the statute.",
+   "exceptions": "Emergency purchases, with board ratification. Direct solicitation of certified small or veteran-owned businesses for contracts up to $500,000.",
+   "local_preference": "No local preference in the statute.",
+   "local_document_on_federal_money": "Not found",
+   "state_rule": "Up to $25,000, quotes or an open market purchase are allowed. Above $25,000 and up to $175,000, use two or more quotes or sealed bids. Above $175,000, sealed bids are required. Above $25,000 the buyer must first consider the state's cooperative contracts, and may use a national co-op for goods. The law does not name services.",
+   "which_rule_decides_local_money": "Not settled: the local formal limit was not found. State law sets the line at $175,000, and the agency may be stricter.",
+   "with_federal_grant_money": "Can't be worked out until the local limits are found. Federal lines: quotes above $15,000, formal above $350,000.",
+   "document_title": "Minnesota Statutes 383B.145, Competitive Bidding (Hennepin County's own purchasing statute)",
+   "document_number": "383B.145",
+   "effective_or_revision_date": "2025",
+   "source_link": "https://www.revisor.mn.gov/statutes/2025/2025-10-19%2013:31:46+00:00/cite/383B.145/pdf",
+   "read_date": "2026-12-26",
+   "pages_cited": "2",
+   "not_confirmed": [
+    "no-quote limit",
+    "quote rules",
+    "co-op rules",
+    "current formal limit on a county page",
+    "board dollar line"
+   ],
+   "notes": "Do not read $10,000 as the county's day-to-day formal bid limit without checking a county page. Purchases also fall under 471.345.",
+   "document_has_personal_details": false,
+   "exact_quotes": [
+    {
+     "topic": "Formal bid",
+     "section": "Subd. 7",
+     "page": "2",
+     "text": "All bids estimated to cost $10,000 or more shall be sealed.",
+     "link": "https://www.revisor.mn.gov/statutes/2025/2025-10-19%2013:31:46+00:00/cite/383B.145/pdf"
+    },
+    {
+     "topic": "Who approves",
+     "section": "Subd. 8",
+     "page": "2",
+     "text": "The administrator shall award the contract to the lowest bid meeting specifications.",
+     "link": "https://www.revisor.mn.gov/statutes/2025/2025-10-19%2013:31:46+00:00/cite/383B.145/pdf"
+    }
+   ],
+   "save_by_hand": []
+  },
+  {
+   "metro": "Minneapolis-St. Paul",
+   "agency": "Minneapolis Public Schools",
+   "type": "school district",
+   "county": "Hennepin",
+   "completeness": "Rules not found",
+   "contracts_it_can_use": "Not found",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": null,
+   "no_quote_rule": "Not found",
+   "quote_rule": "Not found",
+   "formal_bid_starts_at": null,
+   "formal_rule": "Not found",
+   "elected_or_board_approval_above": null,
+   "who_approves": "Not found",
+   "exceptions": "Not found",
+   "local_preference": "Not found",
+   "local_document_on_federal_money": "Not found",
+   "state_rule": "Up to $25,000, quotes or an open market purchase are allowed. Above $25,000 and up to $175,000, use two or more quotes or sealed bids. Above $175,000, sealed bids are required. Above $25,000 the buyer must first consider the state's cooperative contracts, and may use a national co-op for goods. The law does not name services.",
+   "which_rule_decides_local_money": "Not settled: the local formal limit was not found. State law sets the line at $175,000, and the agency may be stricter.",
+   "with_federal_grant_money": "Can't be worked out until the local limits are found. Federal lines: quotes above $15,000, formal above $350,000.",
+   "document_title": "Minneapolis Public Schools procurement site (policy not found)",
+   "document_number": "",
+   "effective_or_revision_date": "",
+   "source_link": "https://procurement.mpls.k12.mn.us/Home",
+   "read_date": "2026-12-26",
+   "pages_cited": "",
+   "not_confirmed": [
+    "no-quote limit",
+    "quote rules",
+    "formal bid limit",
+    "who approves",
+    "co-op rules",
+    "governing policy document"
+   ],
+   "notes": "No district purchasing policy with dollar limits was found in two searches. The procurement site was found but not opened (call limit reached).",
+   "document_has_personal_details": false,
+   "exact_quotes": [],
+   "save_by_hand": []
+  },
+  {
+   "metro": "Minneapolis-St. Paul",
+   "agency": "Metropolitan Council (Metro Transit)",
+   "type": "regional council",
+   "county": "",
+   "completeness": "Complete",
+   "contracts_it_can_use": "Joint purchasing agreements satisfy its competition rules. On transit money, only the state's cooperative contract program is allowed.",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": 10000,
+   "no_quote_rule": "$10,000 or below is a micro purchase; staff pick a vendor using good business judgment. The micro purchase limit is $25,000 for vendors in its small business program (MCUB).",
+   "quote_rule": "$10,001 to $175,000: at least three documented quotes for goods and general services.",
+   "formal_bid_starts_at": 175000,
+   "formal_rule": "Above $175,000: formal invitation for bid for goods and construction; formal request for proposals for professional services.",
+   "elected_or_board_approval_above": 500000,
+   "who_approves": "Council approval above $500,000 for goods, general services and professional services, and above $10,000,000 for construction.",
+   "exceptions": "Not found",
+   "local_preference": "Small business (MCUB) select and preference programs apply on locally funded purchases. No geographic preference stated.",
+   "local_document_on_federal_money": "Federal funds need a cost estimate file step (CIM). No federal dollar limits in the matrix. The matrix says the FTA prohibits cooperatives except the state program.",
+   "state_rule": "The Minnesota rules page does not cover this kind of agency, so its state bid limit was not checked. The local bid law, 471.345, covers political subdivisions with a $175,000 bid limit, but some agencies have their own law.",
+   "which_rule_decides_local_money": "Local rule: formal at about $175,000. The Minnesota limit for this kind of agency was not checked.",
+   "with_federal_grant_money": "Quotes above $10,000: the local rule is stricter than the federal $15,000. Formal at about $175,000: stricter than the federal $350,000.",
+   "document_title": "Metropolitan Council Procurement Matrix",
+   "document_number": "",
+   "effective_or_revision_date": "Rev. January 2024",
+   "source_link": "https://content.govdelivery.com/attachments/MNORGMETC/2024/01/09/file_attachments/2740417/How_to_Purchase_Matrix_2024.pdf",
+   "read_date": "2026-12-26",
+   "pages_cited": "1",
+   "not_confirmed": [],
+   "notes": "",
+   "document_has_personal_details": false,
+   "exact_quotes": [
+    {
+     "topic": "Formal bid",
+     "section": "",
+     "page": "1",
+     "text": "Greater than $175,000",
+     "link": "https://content.govdelivery.com/attachments/MNORGMETC/2024/01/09/file_attachments/2740417/How_to_Purchase_Matrix_2024.pdf"
+    },
+    {
+     "topic": "Quotes",
+     "section": "",
+     "page": "1",
+     "text": "at least three documented quotes",
+     "link": "https://content.govdelivery.com/attachments/MNORGMETC/2024/01/09/file_attachments/2740417/How_to_Purchase_Matrix_2024.pdf"
+    },
+    {
+     "topic": "Co-ops and other governments' contracts",
+     "section": "",
+     "page": "1",
+     "text": "Procurements made through Joint Purchasing Agreements satisfy the Council's competitive procurement requirements.",
+     "link": "https://content.govdelivery.com/attachments/MNORGMETC/2024/01/09/file_attachments/2740417/How_to_Purchase_Matrix_2024.pdf"
+    },
+    {
+     "topic": "Federal money",
+     "section": "",
+     "page": "1",
+     "text": "The FTA prohibits using any cooperatives except the State Circular, which is the State CPV.",
+     "link": "https://content.govdelivery.com/attachments/MNORGMETC/2024/01/09/file_attachments/2740417/How_to_Purchase_Matrix_2024.pdf"
+    }
+   ],
+   "save_by_hand": []
+  }
+ ],
+ "coop_memberships": [],
+ "documents": [
+  {
+   "agency": "City of Minneapolis",
+   "document": "A Guide to Doing Business with the City of Minneapolis",
+   "date": "July 2024",
+   "link": "https://www.minneapolismn.gov/media/-www-content-assets/documents/Doing-Business-with-the-City-Guide_July-2024_Final.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "Yes: check before posting"
+  },
+  {
+   "agency": "City of Minneapolis",
+   "document": "Doing Business with the City Guide, Sept 2023",
+   "date": "Sept 2023",
+   "link": "https://www.minneapolismn.gov/media/-www-content-assets/documents/Doing-Business-with-the-City-Guide_Sept-2023.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Minneapolis",
+   "document": "Doing Business with the City (web guide)",
+   "date": "",
+   "link": "https://www.minneapolismn.gov/business-services/doing-business-with-the-city/doing-business-guide",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Minneapolis",
+   "document": "Competitive Bidding Requirements",
+   "date": "",
+   "link": "https://www2.minneapolismn.gov/media/content-assets/www2-documents/departments/Competitive-Bidding-Requirements.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Save by hand. Found by search, not read. The site's reader rules were not checked",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Minneapolis",
+   "document": "City purchasing document (wcmsp-222526)",
+   "date": "",
+   "link": "https://www2.minneapolismn.gov/media/content-assets/www2-documents/departments/wcmsp-222526.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Save by hand. Found by search, not read. The site's reader rules were not checked",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Minneapolis",
+   "document": "Construction Contract Amendment Policy",
+   "date": "",
+   "link": "https://www.minneapolismn.gov/government/charter-and-code-of-ordinances/city-policies/construction-contract-amendment-policy",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Minneapolis",
+   "document": "Construction Contract Amendment Procedures",
+   "date": "",
+   "link": "https://www.minneapolismn.gov/government/charter-and-code-of-ordinances/city-policies/construction-contract-amendment-policy/procedures",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Saint Paul",
+   "document": "Bidding (City of Saint Paul procurement page)",
+   "date": "January 5, 2026",
+   "link": "https://www.stpaul.gov/departments/human-rights-equal-economic-opportunity/procurement/bidding",
+   "kind": "Web page",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "Yes: check before posting"
+  },
+  {
+   "agency": "City of Saint Paul",
+   "document": "311.20 Purchasing and requisitioning procedures",
+   "date": "",
+   "link": "https://www.stpaul.gov/books/31120-purchasing-and-requisitioning-procedures",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Saint Paul",
+   "document": "Bidding, bonding and insurance",
+   "date": "",
+   "link": "https://stpaul.gov/departments/human-rights-equal-economic-opportunity/procurement/bidding-bonding-and-insurance",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Saint Paul",
+   "document": "Who can sign contracts",
+   "date": "",
+   "link": "https://stpaul.gov/departments/city-attorney/civil/contract-signatures",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Saint Paul",
+   "document": "City code 4.15.040",
+   "date": "",
+   "link": "https://saintpaul.municipal.codes/CCO/4.15.040",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Code site does not allow automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Hennepin County",
+   "document": "Minnesota Statutes 383B.145, Competitive Bidding (Hennepin County's own purchasing statute)",
+   "date": "2025",
+   "link": "https://www.revisor.mn.gov/statutes/2025/2025-10-19%2013:31:46+00:00/cite/383B.145/pdf",
+   "kind": "Web page",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Hennepin County",
+   "document": "Becoming a vendor for the county",
+   "date": "",
+   "link": "https://www.hennepincounty.gov/services/business-support/contracting-county/becoming-a-vendor-for-the-county",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Found by search, not read. The site's reader rules were not checked",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Hennepin County",
+   "document": "Contracting with Hennepin County",
+   "date": "",
+   "link": "https://hennepin.us/business/work-with-henn-co/contracting-with-hennepin-county",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Found by search, not read. The site's reader rules were not checked",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Hennepin County",
+   "document": "Instructions to Bidders",
+   "date": "2021",
+   "link": "https://www.hennepin.us/-/media/hennepinus/business/work-with-hennepin-county/contracting-with-hennepin/instructions-to-bidders-2021.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Save by hand. Found by search, not read. The site's reader rules were not checked",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Hennepin County",
+   "document": "Standard Terms and Conditions",
+   "date": "12/1/2021",
+   "link": "https://www.hennepin.us/-/media/hennepinus/business/work-with-hennepin-county/docs-a-l/standard-terms-conditions-12-1-21.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Save by hand. Found by search, not read. The site's reader rules were not checked",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Hennepin County",
+   "document": "Contracting with diverse vendors",
+   "date": "",
+   "link": "https://www.hennepin.us/business/work-with-henn-co/contracting-with-diverse-vendors",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Found by search, not read. The site's reader rules were not checked",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Hennepin County",
+   "document": "State Auditor: 2026 county bidding and contract requirements",
+   "date": "2026",
+   "link": "https://www.auditor.state.mn.us/media/jdlfty1p/2026-county-bidding-and-contract-requirements.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Save by hand. Found by search, not read. The site's reader rules were not checked",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Minneapolis Public Schools",
+   "document": "Minneapolis Public Schools procurement site (policy not found)",
+   "date": "",
+   "link": "https://procurement.mpls.k12.mn.us/Home",
+   "kind": "Web page",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Minneapolis Public Schools",
+   "document": "State Auditor: school district bidding section",
+   "date": "",
+   "link": "https://www.auditor.state.mn.us/media/j4pgbcua/schooldistrictssection04.docx",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Found by search, not read. The site's reader rules were not checked",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Metropolitan Council (Metro Transit)",
+   "document": "Metropolitan Council Procurement Matrix",
+   "date": "Rev. January 2024",
+   "link": "https://content.govdelivery.com/attachments/MNORGMETC/2024/01/09/file_attachments/2740417/How_to_Purchase_Matrix_2024.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Metropolitan Council (Metro Transit)",
+   "document": "What We Buy and How We Buy It",
+   "date": "",
+   "link": "https://metrocouncil.org/About-Us/What-We-Do/DoingBusiness/Contracts-Procurement/What-We-Buy-and-How-We-Buy-It.aspx",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Found by search, not read. The site's reader rules were not checked",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Metropolitan Council (Metro Transit)",
+   "document": "Fleet Management Procedures for Procurement",
+   "date": "",
+   "link": "https://metrocouncil.org/Transportation/Services/Regional-Vehicle-Fleet-Policy/Fleet-Management-Procedures-for-Procurement.aspx",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Found by search, not read. The site's reader rules were not checked",
+   "personal_details": "None seen in the parts read"
+  }
+ ]
+}

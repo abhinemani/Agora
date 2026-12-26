@@ -1,0 +1,686 @@
+{
+ "metro": "Detroit",
+ "read_date": "2026-12-26",
+ "federal_and_state": [
+  {
+   "layer": "Federal",
+   "covers": "No quotes needed",
+   "rule": "$15,000 or less. An agency may certify its own limit up to $50,000 each year, in writing, if it meets the rule's conditions and state or local law allows it.",
+   "citation": "2 CFR 200.320(a)(1); amount from FAR 2.101, effective October 1, 2025",
+   "link": "https://www.law.cornell.edu/cfr/text/2/200.320"
+  },
+  {
+   "layer": "Federal",
+   "covers": "Quotes",
+   "rule": "Above $15,000 to $350,000: price or rate quotes from an adequate number of qualified sources",
+   "citation": "2 CFR 200.320(a)(2); amount from FAR 2.101",
+   "link": "https://www.federalregister.gov/documents/2025/08/27/2025-16412/"
+  },
+  {
+   "layer": "Federal",
+   "covers": "Formal",
+   "rule": "Above $350,000: public notice and formal competition",
+   "citation": "2 CFR 200.320(b)",
+   "link": "https://www.law.cornell.edu/cfr/text/2/200.320"
+  },
+  {
+   "layer": "Federal",
+   "covers": "Contracts already in place",
+   "rule": "Agencies are encouraged to use intergovernmental and inter-entity agreements, and documented use of them meets the federal competition rules",
+   "citation": "2 CFR 200.318(e)",
+   "link": "https://www.law.cornell.edu/cfr/text/2/200.318"
+  },
+  {
+   "layer": "Federal",
+   "covers": "When it applies",
+   "rule": "Only when the purchase uses federal grant money, including money passed through a state. The agency follows its own written rules and the federal ones, so the stricter line decides.",
+   "citation": "2 CFR 200.318(a)",
+   "link": "https://www.law.cornell.edu/cfr/text/2/200.318"
+  },
+  {
+   "layer": "Michigan",
+   "covers": "Cities and counties",
+   "rule": "No state dollar limit for goods and services. Charter or policy decides.",
+   "citation": "Rules page, researched November 13, 2026",
+   "link": "https://agora.ethoslabs.us/rules/mi"
+  },
+  {
+   "layer": "Michigan",
+   "covers": "School districts",
+   "rule": "Bids are required at $31,321 or more for supplies, equipment and building work in fiscal year 2026.",
+   "citation": "MCL 380.1267 and 380.1274; state letter of October 2, 2025",
+   "link": "https://www.michigan.gov/mde/-/media/Project/Websites/mde/OFM/State-Aid/Chad/Thresholds-for-Competitive-Bids-Posting.pdf"
+  },
+  {
+   "layer": "Michigan",
+   "covers": "School districts",
+   "rule": "The limit for fiscal year 2026 to 2027 is reported as $32,306.",
+   "citation": "Clark Hill law firm notice, second-hand",
+   "link": "https://www.clarkhill.com/news-events/news/michigan-school-bidding-threshold-2026-27/"
+  },
+  {
+   "layer": "Michigan",
+   "covers": "School districts",
+   "rule": "Food bought in one transaction needs bids only at $100,000 or more.",
+   "citation": "MCL 380.1274(5); read December 26, 2026",
+   "link": "https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-380-1274"
+  },
+  {
+   "layer": "Michigan",
+   "covers": "Cities",
+   "rule": "Road building work above $100,000 must be bid unless the city finds another method serves the public.",
+   "citation": "MCL 247.661c(2); read December 25, 2026",
+   "link": "https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-247-661c"
+  },
+  {
+   "layer": "Michigan",
+   "covers": "School districts",
+   "rule": "Purchases through the state's MiDEAL program need no bid.",
+   "citation": "MCL 380.1274(4); read December 26, 2026",
+   "link": "https://agora.ethoslabs.us/rules/mi"
+  },
+  {
+   "layer": "Michigan",
+   "covers": "To check in the state record",
+   "rule": "The $32,306 school limit for 2026 to 2027 comes from a law firm. The state letter that could be opened still shows $31,321.",
+   "citation": "Read December 26, 2026",
+   "link": "https://agora.ethoslabs.us/rules/mi"
+  },
+  {
+   "layer": "Michigan",
+   "covers": "To check in the state record",
+   "rule": "The statute prints an old base figure of $20,959, which is not the current limit.",
+   "citation": "Read December 26, 2026",
+   "link": "https://agora.ethoslabs.us/rules/mi"
+  }
+ ],
+ "agencies": [
+  {
+   "metro": "Detroit",
+   "agency": "City of Detroit",
+   "type": "city",
+   "county": "Wayne",
+   "completeness": "Partial",
+   "contracts_it_can_use": "Not found",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": 2000,
+   "no_quote_rule": "City range: $0 to $2,000. Federal micro-purchase: up to $10,000.",
+   "quote_rule": "City range: $2,001 to $9,999 needs three quotes. Federal small purchase: $10,001 to $250,000 needs at least two.",
+   "formal_bid_starts_at": 10000,
+   "formal_rule": "The city requires a competitive bid at $10,000 or more. The federal formal bid rule starts above $250,000.",
+   "elected_or_board_approval_above": 25000,
+   "who_approves": "City Council approval at $25,000 or more. Contracts over $750,000 go on the Mayor's FRC agenda. The Chief Procurement Officer's signature executes the contract.",
+   "exceptions": "Not found",
+   "local_preference": "Not allowed when federal funds are used.",
+   "local_document_on_federal_money": "Federal simplified acquisition threshold is given as $250,000, micro-purchase as $10,000. Independent cost estimates above $10,000.",
+   "state_rule": "Michigan sets no dollar limit for city goods and services. Charter or policy decides. The state's extended purchasing program is open to local units (MCL 18.1263). Joint buying needs an interlocal agreement.",
+   "which_rule_decides_local_money": "Local rule: formal at about $10,000. Michigan sets no dollar limit for city goods and services. Charter or policy decides.",
+   "with_federal_grant_money": "Quotes above $2,000: the local rule is stricter than the federal $15,000. Formal at about $10,000: stricter than the federal $350,000.",
+   "document_title": "Procurement Planning and Management for HUD-Funded Programs",
+   "document_number": "",
+   "effective_or_revision_date": "Adopted January 5, 2022, last amended June 23, 2026",
+   "source_link": "https://detroitmi.gov/sites/detroitmi.localhost/files/2026-08/Procurement%20Planning%20and%20Management%20for%20HUD-Funded%20Programs_0.pdf",
+   "read_date": "2026-12-26",
+   "pages_cited": "27, 46, 6",
+   "not_confirmed": [
+    "co-op rules",
+    "the city procurement ordinance as adopted",
+    "local preference on city money"
+   ],
+   "notes": "This procedure covers HUD-funded buying and states the city limits beside the federal ones. The city's own procurement ordinance (Chapter 17) was found only as an October 2021 draft and was not opened, so check these limits against it. its robots.txt gave a client error (no readable rules); the document itself opened.",
+   "document_has_personal_details": false,
+   "exact_quotes": [
+    {
+     "topic": "Formal bid",
+     "section": "Definitions",
+     "page": "27",
+     "text": "the City requires a competitive bid for all purchases equal to or greater than $10,000",
+     "link": "https://detroitmi.gov/sites/detroitmi.localhost/files/2026-08/Procurement%20Planning%20and%20Management%20for%20HUD-Funded%20Programs_0.pdf"
+    },
+    {
+     "topic": "No-quote limit",
+     "section": "Exhibit H",
+     "page": "46",
+     "text": "No quotes necessary",
+     "link": "https://detroitmi.gov/sites/detroitmi.localhost/files/2026-08/Procurement%20Planning%20and%20Management%20for%20HUD-Funded%20Programs_0.pdf"
+    },
+    {
+     "topic": "Quotes",
+     "section": "Exhibit H",
+     "page": "46",
+     "text": "Requires three quotes",
+     "link": "https://detroitmi.gov/sites/detroitmi.localhost/files/2026-08/Procurement%20Planning%20and%20Management%20for%20HUD-Funded%20Programs_0.pdf"
+    },
+    {
+     "topic": "Who approves",
+     "section": "Exhibit H",
+     "page": "46",
+     "text": "Requires City Council Approval",
+     "link": "https://detroitmi.gov/sites/detroitmi.localhost/files/2026-08/Procurement%20Planning%20and%20Management%20for%20HUD-Funded%20Programs_0.pdf"
+    },
+    {
+     "topic": "Local preference",
+     "section": "Policy item 5",
+     "page": "6",
+     "text": "Geographical preferences may NOT be used in procurement where federal funds are being used",
+     "link": "https://detroitmi.gov/sites/detroitmi.localhost/files/2026-08/Procurement%20Planning%20and%20Management%20for%20HUD-Funded%20Programs_0.pdf"
+    }
+   ],
+   "save_by_hand": []
+  },
+  {
+   "metro": "Detroit",
+   "agency": "Wayne County",
+   "type": "county",
+   "county": "Wayne",
+   "completeness": "Partial",
+   "contracts_it_can_use": "Not found",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": 5000,
+   "no_quote_rule": "$5,000 or less is exempt from competition.",
+   "quote_rule": "Over $5,000 to $50,000: informal quotes from at least three vendors whenever possible.",
+   "formal_bid_starts_at": 50000,
+   "formal_rule": "Over $50,000 for goods and services, over $100,000 for construction: formal RFP, IFB or RFQ.",
+   "elected_or_board_approval_above": 50000,
+   "who_approves": "The County Commission reviews and approves goods and services contracts over $50,000 and construction over $100,000. The County Executive executes contracts.",
+   "exceptions": "Not found",
+   "local_preference": "Not found",
+   "local_document_on_federal_money": "Not found",
+   "state_rule": "Michigan sets no dollar limit for county goods and services. Charter or policy decides. The state's extended purchasing program is open to local units (MCL 18.1263). Joint buying needs an interlocal agreement.",
+   "which_rule_decides_local_money": "Local rule: formal at about $50,000. Michigan sets no dollar limit for county goods and services. Charter or policy decides.",
+   "with_federal_grant_money": "Quotes above $5,000: the local rule is stricter than the federal $15,000. Formal at about $50,000: stricter than the federal $350,000.",
+   "document_title": "Procurement FAQs",
+   "document_number": "",
+   "effective_or_revision_date": "",
+   "source_link": "https://www.waynecountymi.gov/Government/Departments/Management-Budget/Procurement/FAQs",
+   "read_date": "2026-12-26",
+   "pages_cited": "web page",
+   "not_confirmed": [
+    "co-op rules",
+    "the ordinance text",
+    "local preference",
+    "federal money rules"
+   ],
+   "notes": "Taken from the county's own FAQ page, which describes the Procurement Ordinance. The ordinance itself was not found in the search. The page has no date. Certified diversity businesses get a price evaluation credit.",
+   "document_has_personal_details": false,
+   "exact_quotes": [
+    {
+     "topic": "No-quote limit",
+     "section": "How do you solicit goods and services?",
+     "page": "web page",
+     "text": "The Wayne County Procurement Ordinance exempts small purchases of $5,000 or less from the competitive solicitation process.",
+     "link": "https://www.waynecountymi.gov/Government/Departments/Management-Budget/Procurement/FAQs"
+    },
+    {
+     "topic": "Quotes",
+     "section": "",
+     "page": "web page",
+     "text": "all informal quotations greater than $5,000 are made on a competitive basis",
+     "link": "https://www.waynecountymi.gov/Government/Departments/Management-Budget/Procurement/FAQs"
+    },
+    {
+     "topic": "Formal bid",
+     "section": "",
+     "page": "web page",
+     "text": "are used for the purchase of goods and services in excess of $50,000",
+     "link": "https://www.waynecountymi.gov/Government/Departments/Management-Budget/Procurement/FAQs"
+    },
+    {
+     "topic": "Who approves",
+     "section": "",
+     "page": "web page",
+     "text": "retains the authority to review and approve contracts for goods and services in excess of $50,000 and construction in excess of $100,000",
+     "link": "https://www.waynecountymi.gov/Government/Departments/Management-Budget/Procurement/FAQs"
+    }
+   ],
+   "save_by_hand": []
+  },
+  {
+   "metro": "Detroit",
+   "agency": "Oakland County",
+   "type": "county",
+   "county": "Oakland",
+   "completeness": "Rules not found",
+   "contracts_it_can_use": "Not found",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": null,
+   "no_quote_rule": "Not found",
+   "quote_rule": "Not found",
+   "formal_bid_starts_at": null,
+   "formal_rule": "Not found",
+   "elected_or_board_approval_above": null,
+   "who_approves": "Not found",
+   "exceptions": "Not found",
+   "local_preference": "Not found",
+   "local_document_on_federal_money": "Not found",
+   "state_rule": "Michigan sets no dollar limit for county goods and services. Charter or policy decides. The state's extended purchasing program is open to local units (MCL 18.1263). Joint buying needs an interlocal agreement.",
+   "which_rule_decides_local_money": "Not settled: the local formal limit was not found, and it is the rule that decides.",
+   "with_federal_grant_money": "Can't be worked out until the local limits are found. Federal lines: quotes above $15,000, formal above $350,000.",
+   "document_title": "Purchasing Policies and Procedures",
+   "document_number": "",
+   "effective_or_revision_date": "",
+   "source_link": "https://oakgov.com/government/purchasing/about-us/policies-procedures",
+   "read_date": "2026-12-26",
+   "pages_cited": "",
+   "not_confirmed": [
+    "no-quote limit",
+    "quote rules",
+    "formal bid limit",
+    "who approves",
+    "co-op rules"
+   ],
+   "notes": "No limits recorded. The documents were found but not opened, because the site's rules file sits on another host that was not read before the call limit.",
+   "document_has_personal_details": false,
+   "exact_quotes": [],
+   "save_by_hand": [
+    {
+     "link": "https://oakgov.com/government/purchasing/about-us/policies-procedures",
+     "reason": "search result; oakgov.com sends its rules file to another host that was not read, so not opened"
+    },
+    {
+     "link": "https://www.oakgov.com/government/purchasing/g2g-marketplace/contracts/cooperative-purchasing-program",
+     "reason": "search result; oakgov.com sends its rules file to another host that was not read, so not opened"
+    },
+    {
+     "link": "https://oakgov.com/home/showpublisheddocument/10646/638066278615870000",
+     "reason": "search result; oakgov.com sends its rules file to another host that was not read, so not opened"
+    },
+    {
+     "link": "https://oakgov.com/home/showpublisheddocument/10650/638066282917700000",
+     "reason": "search result; oakgov.com sends its rules file to another host that was not read, so not opened"
+    },
+    {
+     "link": "https://oakgov.com/home/showpublisheddocument/10652/638066284109970000",
+     "reason": "search result; oakgov.com sends its rules file to another host that was not read, so not opened"
+    },
+    {
+     "link": "https://oakgov.com/home/showpublisheddocument/10658/638066290186930000",
+     "reason": "search result; oakgov.com sends its rules file to another host that was not read, so not opened"
+    },
+    {
+     "link": "https://oakgov.com/home/showpublisheddocument/10662/638066291084230000",
+     "reason": "search result; oakgov.com sends its rules file to another host that was not read, so not opened"
+    },
+    {
+     "link": "https://oakgov.com/home/showpublisheddocument/10664/638066291859230000",
+     "reason": "search result; oakgov.com sends its rules file to another host that was not read, so not opened"
+    },
+    {
+     "link": "https://oakgov.com/home/showpublisheddocument/10666/638066292403970000",
+     "reason": "search result; oakgov.com sends its rules file to another host that was not read, so not opened"
+    },
+    {
+     "link": "https://oakgov.com/home/showpublisheddocument/10668/638066292976270000",
+     "reason": "search result; oakgov.com sends its rules file to another host that was not read, so not opened"
+    }
+   ]
+  },
+  {
+   "metro": "Detroit",
+   "agency": "Detroit Public Schools Community District",
+   "type": "school district",
+   "county": "Wayne",
+   "completeness": "Partial",
+   "contracts_it_can_use": "The Board encourages joint agreements with other governmental units to save money.",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": null,
+   "no_quote_rule": "Not found",
+   "quote_rule": "Not found",
+   "formal_bid_starts_at": null,
+   "formal_rule": "Not found",
+   "elected_or_board_approval_above": null,
+   "who_approves": "Not found",
+   "exceptions": "In an emergency the Superintendent may buy without prior approval and must notify the Board right after. Emergency school repairs up to $500,000.",
+   "local_preference": "The Board encourages use of local vendors when other considerations are equal.",
+   "local_document_on_federal_money": "The Superintendent must keep a system that follows the federal award rules. No dollar amounts are given.",
+   "state_rule": "Bids are required at a figure the state adjusts each year. It is reported as $32,306 for 2026 to 2027, after $31,321 in fiscal year 2026. State law sets no quote tier below it. MiDEAL state contracts need no bid. Whether a national co-op's bid counts is not settled.",
+   "which_rule_decides_local_money": "Not settled: the local formal limit was not found. State law sets the line at $32,306, and the agency may be stricter.",
+   "with_federal_grant_money": "Can't be worked out until the local limits are found. Federal lines: quotes above $15,000, formal above $350,000.",
+   "document_title": "Policy 6320, Purchasing",
+   "document_number": "po6320",
+   "effective_or_revision_date": "February 2, 2018",
+   "source_link": "https://resources.finalsite.net/images/v1727223153/detroitk12org/efjbksyjh5foughldpav/po6320_purchasing.pdf",
+   "read_date": "2026-12-26",
+   "pages_cited": "no page number",
+   "not_confirmed": [
+    "no-quote limit",
+    "quote rules",
+    "formal bid limit",
+    "who approves",
+    "DPSCD Procurement Manual"
+   ],
+   "notes": "The policy gives no routine dollar limits. It points to a DPSCD Procurement Manual, which the search did not find.",
+   "document_has_personal_details": false,
+   "exact_quotes": [
+    {
+     "topic": "Exceptions",
+     "section": "Emergency Purchases",
+     "page": "no page number",
+     "text": "make emergency purchases of up to $500,000 for school repair",
+     "link": "https://resources.finalsite.net/images/v1727223153/detroitk12org/efjbksyjh5foughldpav/po6320_purchasing.pdf"
+    },
+    {
+     "topic": "Co-ops and other governments' contracts",
+     "section": "Cooperative Purchasing",
+     "page": "no page number",
+     "text": "seek advantages in savings that may accrue to this District through joint agreements",
+     "link": "https://resources.finalsite.net/images/v1727223153/detroitk12org/efjbksyjh5foughldpav/po6320_purchasing.pdf"
+    },
+    {
+     "topic": "Local preference",
+     "section": "Local Purchasing",
+     "page": "no page number",
+     "text": "strongly encourages the use of local vendors and suppliers",
+     "link": "https://resources.finalsite.net/images/v1727223153/detroitk12org/efjbksyjh5foughldpav/po6320_purchasing.pdf"
+    }
+   ],
+   "save_by_hand": []
+  },
+  {
+   "metro": "Detroit",
+   "agency": "Wayne County Airport Authority",
+   "type": "airport",
+   "county": "Wayne",
+   "completeness": "Complete",
+   "contracts_it_can_use": "Cooperative purchase arrangements need no solicitation if the other entity got its pricing through competitive solicitation. Contracts where all parties are public agencies are also exempt.",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": 50000,
+   "no_quote_rule": "Competitive solicitation is not required for contracts of $50,000 or less. No separate quote steps are set in the ordinance text.",
+   "quote_rule": "A Solicitation for Quotations may be used where total cost will not exceed $100,000.",
+   "formal_bid_starts_at": 50000,
+   "formal_rule": "Competitive solicitation is generally required over $50,000. Between $50,000 and $100,000 it can be a Solicitation for Quotations instead of a full bid.",
+   "elected_or_board_approval_above": 250000,
+   "who_approves": "The Authority Board approves competitively solicited contracts at $250,000. The CEO may approve lower amounts, senior staff up to $50,000, the Procurement Administrator up to $10,000.",
+   "exceptions": "Not found",
+   "local_preference": "2% credit for veteran-owned businesses based in the ten-county Air Trade Area.",
+   "local_document_on_federal_money": "Federally funded contracts must follow 49 CFR 18.36. An exhibit lists added terms over $2,000, $10,000, $25,000 and $100,000.",
+   "state_rule": "The Michigan rules page does not cover this kind of agency, so its state bid limit was not checked.",
+   "which_rule_decides_local_money": "Local rule: formal at about $50,000. The Michigan limit for this kind of agency was not checked.",
+   "with_federal_grant_money": "Quotes above $15,000, not $50,000, unless the agency has certified a higher federal limit in writing (up to $50,000). Formal at about $50,000: stricter than the federal $350,000.",
+   "document_title": "Procurement and Contracting Ordinance",
+   "document_number": "Resolution 26-93",
+   "effective_or_revision_date": "July 15, 2026",
+   "source_link": "https://cdn.metroairport.com/uploads/Procurement%20and%20Contracting%20Ordinance%20Revisions%20RES%2026-93.pdf",
+   "read_date": "2026-12-26",
+   "pages_cited": "6, E-8, 15, 8, 12",
+   "not_confirmed": [],
+   "notes": "Used in place of SMART, whose own policy did not show in the search. The cover says effective July 15, 2026, but Article VII Section 6 says September 17, 2025. The last part of the file (about 20,000 characters) was not read. its robots.txt gave a client error (no readable rules); the document itself opened.",
+   "document_has_personal_details": false,
+   "exact_quotes": [
+    {
+     "topic": "Formal bid",
+     "section": "Art. III Sec. 1(A)",
+     "page": "6",
+     "text": "any contract that may provide for the Airport Authority to pay or receive in excess of $50,000",
+     "link": "https://cdn.metroairport.com/uploads/Procurement%20and%20Contracting%20Ordinance%20Revisions%20RES%2026-93.pdf"
+    },
+    {
+     "topic": "Quotes",
+     "section": "Exhibit E Sec. III(A)",
+     "page": "E-8",
+     "text": "the total costs of which will not exceed $100,000",
+     "link": "https://cdn.metroairport.com/uploads/Procurement%20and%20Contracting%20Ordinance%20Revisions%20RES%2026-93.pdf"
+    },
+    {
+     "topic": "Who approves",
+     "section": "Art. V Sec. 1(A)(2)",
+     "page": "15",
+     "text": "$250,000 - Contracts procured through Competitive Solicitation",
+     "link": "https://cdn.metroairport.com/uploads/Procurement%20and%20Contracting%20Ordinance%20Revisions%20RES%2026-93.pdf"
+    },
+    {
+     "topic": "Co-ops and other governments' contracts",
+     "section": "Art. III Sec. 1(B)(8)",
+     "page": "8",
+     "text": "obtained pricing through Competitive Solicitation",
+     "link": "https://cdn.metroairport.com/uploads/Procurement%20and%20Contracting%20Ordinance%20Revisions%20RES%2026-93.pdf"
+    },
+    {
+     "topic": "Local preference",
+     "section": "Art. IV Sec. 1(G)",
+     "page": "12",
+     "text": "A 2% equalization credit will be available for Veteran-Owned Businesses with Headquarters located in the Air Trade Area",
+     "link": "https://cdn.metroairport.com/uploads/Procurement%20and%20Contracting%20Ordinance%20Revisions%20RES%2026-93.pdf"
+    }
+   ],
+   "save_by_hand": []
+  }
+ ],
+ "coop_memberships": [],
+ "documents": [
+  {
+   "agency": "City of Detroit",
+   "document": "Procurement Planning and Management for HUD-Funded Programs",
+   "date": "Adopted January 5, 2022, last amended June 23, 2026",
+   "link": "https://detroitmi.gov/sites/detroitmi.localhost/files/2026-08/Procurement%20Planning%20and%20Management%20for%20HUD-Funded%20Programs_0.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Detroit",
+   "document": "Chapter 17 Draft",
+   "date": "October 29, 2021",
+   "link": "https://detroitmi.gov/sites/detroitmi.localhost/files/2021-10/CHAPTER%2017%20Draft%2010-29-21.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Detroit",
+   "document": "Finance Directive 2018-101-020, Contracting and Procurement",
+   "date": "2018",
+   "link": "https://training.detroitmi.gov/sites/training.detroitmi/files/2018-10/2018-101-020Contracting%20and%20Procurement.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Save by hand. Found by search, not read. The site's reader rules were not checked",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Detroit",
+   "document": "200-FIN Revisions",
+   "date": "June 17, 2026",
+   "link": "https://detroitmi.gov/sites/detroitmi.localhost/files/2026-09/200-FIN%20Revisions%20%5BvF-1%5D%20-%206.17.2026.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Detroit",
+   "document": "SOP Procurement Planning and Management for HUD-Funded Programs",
+   "date": "November 2023",
+   "link": "https://detroitmi.gov/sites/detroitmi.localhost/files/2023-11/SOP%20Procurement%20Planning%20and%20Management%20for%20HUD-Funded%20Programs.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Detroit",
+   "document": "Contracting with the City of Detroit, Step by Step",
+   "date": "",
+   "link": "https://detroitmi.gov/index%2Ephp/departments/office-chief-financial-officer/ocfo-divisions/office-contracting-and-procurement/contracting-city-detroit-step-step",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Detroit",
+   "document": "Office of Contracting and Procurement",
+   "date": "",
+   "link": "https://detroitmi.gov/OCP",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Wayne County",
+   "document": "Procurement FAQs",
+   "date": "",
+   "link": "https://www.waynecountymi.gov/Government/Departments/Management-Budget/Procurement/FAQs",
+   "kind": "Web page",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Wayne County",
+   "document": "Procurement FAQs, older site",
+   "date": "",
+   "link": "https://WWW.WAYNECOUNTY.COM/departments/mb/procurement/faqs.aspx",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Found by search, not read. The site's reader rules were not checked",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Wayne County",
+   "document": "Doing Business with Wayne County",
+   "date": "May 25, 2023",
+   "link": "https://detroitmi.gov/sites/detroitmi.localhost/files/2023-06/Doing%20Business%20with%20Wayne%20County%205-25-2023%20v2.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Oakland County",
+   "document": "Purchasing Policies and Procedures",
+   "date": "",
+   "link": "https://oakgov.com/government/purchasing/about-us/policies-procedures",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Search result; oakgov.com sends its rules file to another host that was not read, so not opened",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Oakland County",
+   "document": "Cooperative Purchasing Program",
+   "date": "",
+   "link": "https://www.oakgov.com/government/purchasing/g2g-marketplace/contracts/cooperative-purchasing-program",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Search result; oakgov.com sends its rules file to another host that was not read, so not opened",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Oakland County",
+   "document": "County purchasing document 10646",
+   "date": "",
+   "link": "https://oakgov.com/home/showpublisheddocument/10646/638066278615870000",
+   "kind": "PDF",
+   "how_to_get_it": "Save by hand. Search result; oakgov.com sends its rules file to another host that was not read, so not opened",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Oakland County",
+   "document": "County purchasing document 10650",
+   "date": "",
+   "link": "https://oakgov.com/home/showpublisheddocument/10650/638066282917700000",
+   "kind": "PDF",
+   "how_to_get_it": "Save by hand. Search result; oakgov.com sends its rules file to another host that was not read, so not opened",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Oakland County",
+   "document": "County purchasing document 10652",
+   "date": "",
+   "link": "https://oakgov.com/home/showpublisheddocument/10652/638066284109970000",
+   "kind": "PDF",
+   "how_to_get_it": "Save by hand. Search result; oakgov.com sends its rules file to another host that was not read, so not opened",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Oakland County",
+   "document": "County purchasing document 10658",
+   "date": "",
+   "link": "https://oakgov.com/home/showpublisheddocument/10658/638066290186930000",
+   "kind": "PDF",
+   "how_to_get_it": "Save by hand. Search result; oakgov.com sends its rules file to another host that was not read, so not opened",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Oakland County",
+   "document": "County purchasing document 10662",
+   "date": "",
+   "link": "https://oakgov.com/home/showpublisheddocument/10662/638066291084230000",
+   "kind": "PDF",
+   "how_to_get_it": "Save by hand. Search result; oakgov.com sends its rules file to another host that was not read, so not opened",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Oakland County",
+   "document": "County purchasing document 10664",
+   "date": "",
+   "link": "https://oakgov.com/home/showpublisheddocument/10664/638066291859230000",
+   "kind": "PDF",
+   "how_to_get_it": "Save by hand. Search result; oakgov.com sends its rules file to another host that was not read, so not opened",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Oakland County",
+   "document": "County purchasing document 10666",
+   "date": "",
+   "link": "https://oakgov.com/home/showpublisheddocument/10666/638066292403970000",
+   "kind": "PDF",
+   "how_to_get_it": "Save by hand. Search result; oakgov.com sends its rules file to another host that was not read, so not opened",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Oakland County",
+   "document": "County purchasing document 10668",
+   "date": "",
+   "link": "https://oakgov.com/home/showpublisheddocument/10668/638066292976270000",
+   "kind": "PDF",
+   "how_to_get_it": "Save by hand. Search result; oakgov.com sends its rules file to another host that was not read, so not opened",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Detroit Public Schools Community District",
+   "document": "Policy 6320, Purchasing",
+   "date": "February 2, 2018",
+   "link": "https://resources.finalsite.net/images/v1727223153/detroitk12org/efjbksyjh5foughldpav/po6320_purchasing.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Detroit Public Schools Community District",
+   "document": "Procurement Department page",
+   "date": "",
+   "link": "https://www.detroitk12.org/Page/8999",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Detroit Public Schools Community District",
+   "document": "Letter to Potential Suppliers",
+   "date": "August 26, 2022",
+   "link": "https://www.detroitk12.org/cms/lib/MI50000060/Centricity/Domain/4019/Letter to Potential Suppliers 8.26.2022.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Wayne County Airport Authority",
+   "document": "Procurement and Contracting Ordinance",
+   "date": "July 15, 2026",
+   "link": "https://cdn.metroairport.com/uploads/Procurement%20and%20Contracting%20Ordinance%20Revisions%20RES%2026-93.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Wayne County Airport Authority",
+   "document": "Procurement and Contracting Ordinance",
+   "date": "August 2022",
+   "link": "https://www.MetroAirport.com/sites/default/files/business_documents/policies_ordinances/Procurement & Contracting Ordinance August 2022.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Save by hand. Found by search, not read. The site's reader rules were not checked",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Wayne County Airport Authority",
+   "document": "WCAA Procurement and Contracting Ordinance",
+   "date": "2014",
+   "link": "https://www.MetroAirport.com/sites/default/files/business_documents/10_21_2014WCAA_Procurement_and_Contracting_Ordinance_rev_9_19_14.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Save by hand. Found by search, not read. The site's reader rules were not checked",
+   "personal_details": "None seen in the parts read"
+  }
+ ]
+}

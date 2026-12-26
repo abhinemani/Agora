@@ -1,0 +1,449 @@
+{
+ "metro": "Indianapolis",
+ "read_date": "2026-12-26",
+ "federal_and_state": [
+  {
+   "layer": "Federal",
+   "covers": "No quotes needed",
+   "rule": "$15,000 or less. An agency may certify its own limit up to $50,000 each year, in writing, if it meets the rule's conditions and state or local law allows it.",
+   "citation": "2 CFR 200.320(a)(1); amount from FAR 2.101, effective October 1, 2025",
+   "link": "https://www.law.cornell.edu/cfr/text/2/200.320"
+  },
+  {
+   "layer": "Federal",
+   "covers": "Quotes",
+   "rule": "Above $15,000 to $350,000: price or rate quotes from an adequate number of qualified sources",
+   "citation": "2 CFR 200.320(a)(2); amount from FAR 2.101",
+   "link": "https://www.federalregister.gov/documents/2025/08/27/2025-16412/"
+  },
+  {
+   "layer": "Federal",
+   "covers": "Formal",
+   "rule": "Above $350,000: public notice and formal competition",
+   "citation": "2 CFR 200.320(b)",
+   "link": "https://www.law.cornell.edu/cfr/text/2/200.320"
+  },
+  {
+   "layer": "Federal",
+   "covers": "Contracts already in place",
+   "rule": "Agencies are encouraged to use intergovernmental and inter-entity agreements, and documented use of them meets the federal competition rules",
+   "citation": "2 CFR 200.318(e)",
+   "link": "https://www.law.cornell.edu/cfr/text/2/200.318"
+  },
+  {
+   "layer": "Federal",
+   "covers": "When it applies",
+   "rule": "Only when the purchase uses federal grant money, including money passed through a state. The agency follows its own written rules and the federal ones, so the stricter line decides.",
+   "citation": "2 CFR 200.318(a)",
+   "link": "https://www.law.cornell.edu/cfr/text/2/200.318"
+  },
+  {
+   "layer": "Indiana",
+   "covers": "Cities, towns, counties and schools",
+   "rule": "Supplies under $50,000 follow the small purchase policy. Three quotes from $50,000 to under $150,000. Formal bids at $150,000 or more.",
+   "citation": "IC 5-22-8-2 and 5-22-8-3; read December 25, 2026",
+   "link": "https://iga.in.gov/ic/2026/Title_5.html"
+  },
+  {
+   "layer": "Indiana",
+   "covers": "Cities, towns, counties and schools",
+   "rule": "Services have no state dollar limit. The buyer may use any procedure it finds fit.",
+   "citation": "IC 5-22-6-1 and 5-22-6-2; read December 25, 2026",
+   "link": "https://iga.in.gov/ic/2026/Title_5.html"
+  },
+  {
+   "layer": "Indiana",
+   "covers": "Cities, towns and counties",
+   "rule": "Public works need formal bids at $300,000 or more. Three invited quotes apply below that.",
+   "citation": "IC 36-1-12-4.7 and 36-1-12-5; read December 25, 2026",
+   "link": "https://iga.in.gov/ic/2026/Title_36.html"
+  },
+  {
+   "layer": "Indiana",
+   "covers": "Special districts",
+   "rule": "The state board gives the same supply limits: small purchase policy under $50,000, three quotes, then bids at $150,000 or more.",
+   "citation": "State Board of Accounts bulletin, June 2026",
+   "link": "https://www.in.gov/sboa/files/Special%20Districts%20June%202026%20Bulletin_final.pdf"
+  },
+  {
+   "layer": "Indiana",
+   "covers": "Cities and towns",
+   "rule": "A cooperative contract may be used only if its original bid fully met Indiana law. The state board advises a written attorney opinion.",
+   "citation": "IC 5-22-4-7; State Board of Accounts bulletin, September 2025",
+   "link": "https://www.in.gov/sboa/files/September-2025_Cities-and-Towns.pdf"
+  },
+  {
+   "layer": "Indiana",
+   "covers": "To check in the state record",
+   "rule": "One section of the statute says not more than $150,000 for quotes and another says less than. The stricter reading is used, so exactly $150,000 goes to bid.",
+   "citation": "Read December 26, 2026",
+   "link": "https://agora.ethoslabs.us/rules/in"
+  },
+  {
+   "layer": "Indiana",
+   "covers": "To check in the state record",
+   "rule": "The school figures are listed as the same as the city figures and were not checked separately.",
+   "citation": "Read December 26, 2026",
+   "link": "https://agora.ethoslabs.us/rules/in"
+  }
+ ],
+ "agencies": [
+  {
+   "metro": "Indianapolis",
+   "agency": "City of Indianapolis and Marion County",
+   "type": "city and county",
+   "county": "Marion",
+   "completeness": "Rules not found",
+   "contracts_it_can_use": "Not found",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": null,
+   "no_quote_rule": "Not found",
+   "quote_rule": "Not found",
+   "formal_bid_starts_at": null,
+   "formal_rule": "Not found",
+   "elected_or_board_approval_above": null,
+   "who_approves": "Not found",
+   "exceptions": "Not found",
+   "local_preference": "Not found",
+   "local_document_on_federal_money": "Not found",
+   "state_rule": "Supplies under $50,000 follow the buyer's small purchase policy. From $50,000 to under $150,000, ask three suppliers for quotes. At $150,000 or more, formal bids are required. Services have no state dollar limit. Co-op contracts are safe only if the original bid met Indiana law.",
+   "which_rule_decides_local_money": "Not settled: the local formal limit was not found. State law sets the line at $150,000, and the agency may be stricter.",
+   "with_federal_grant_money": "Can't be worked out until the local limits are found. Federal lines: quotes above $15,000, formal above $350,000.",
+   "document_title": "",
+   "document_number": "",
+   "effective_or_revision_date": "",
+   "source_link": "",
+   "read_date": "2026-12-26",
+   "pages_cited": "",
+   "not_confirmed": [
+    "no-quote limit",
+    "quote rules",
+    "formal bid limit",
+    "who approves",
+    "co-op rules",
+    "governing document"
+   ],
+   "notes": "The city's contract bidding page was opened, but its text did not come through. No purchasing policy showed in two searches.",
+   "document_has_personal_details": false,
+   "exact_quotes": [],
+   "save_by_hand": [
+    {
+     "link": "https://www.indy.gov/activity/the-contract-bidding-process",
+     "reason": "page text only loads in a normal browser"
+    }
+   ]
+  },
+  {
+   "metro": "Indianapolis",
+   "agency": "Hamilton County, Indiana",
+   "type": "county",
+   "county": "Hamilton",
+   "completeness": "Rules not found",
+   "contracts_it_can_use": "Not found",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": null,
+   "no_quote_rule": "Not found",
+   "quote_rule": "Not found",
+   "formal_bid_starts_at": null,
+   "formal_rule": "Not found",
+   "elected_or_board_approval_above": null,
+   "who_approves": "Not found",
+   "exceptions": "Not found",
+   "local_preference": "Not found",
+   "local_document_on_federal_money": "Not found",
+   "state_rule": "Supplies under $50,000 follow the buyer's small purchase policy. From $50,000 to under $150,000, ask three suppliers for quotes. At $150,000 or more, formal bids are required. Services have no state dollar limit. Co-op contracts are safe only if the original bid met Indiana law.",
+   "which_rule_decides_local_money": "Not settled: the local formal limit was not found. State law sets the line at $150,000, and the agency may be stricter.",
+   "with_federal_grant_money": "Can't be worked out until the local limits are found. Federal lines: quotes above $15,000, formal above $350,000.",
+   "document_title": "",
+   "document_number": "",
+   "effective_or_revision_date": "",
+   "source_link": "",
+   "read_date": "2026-12-26",
+   "pages_cited": "",
+   "not_confirmed": [
+    "no-quote limit",
+    "quote rules",
+    "formal bid limit",
+    "who approves",
+    "co-op rules",
+    "governing document"
+   ],
+   "notes": "Two searches showed no purchasing policy or county page, so nothing was opened.",
+   "document_has_personal_details": false,
+   "exact_quotes": [],
+   "save_by_hand": []
+  },
+  {
+   "metro": "Indianapolis",
+   "agency": "Indianapolis Public Schools",
+   "type": "school district",
+   "county": "Marion",
+   "completeness": "Rules not found",
+   "contracts_it_can_use": "Not found",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": null,
+   "no_quote_rule": "Not found",
+   "quote_rule": "Not found",
+   "formal_bid_starts_at": null,
+   "formal_rule": "Not found",
+   "elected_or_board_approval_above": null,
+   "who_approves": "Not found",
+   "exceptions": "Not found",
+   "local_preference": "Not found",
+   "local_document_on_federal_money": "Not found",
+   "state_rule": "Supplies under $50,000 follow the buyer's small purchase policy. From $50,000 to under $150,000, ask three suppliers for quotes. At $150,000 or more, formal bids are required. Services have no state dollar limit. Co-op contracts are safe only if the original bid met Indiana law.",
+   "which_rule_decides_local_money": "Not settled: the local formal limit was not found. State law sets the line at $150,000, and the agency may be stricter.",
+   "with_federal_grant_money": "Can't be worked out until the local limits are found. Federal lines: quotes above $15,000, formal above $350,000.",
+   "document_title": "",
+   "document_number": "",
+   "effective_or_revision_date": "",
+   "source_link": "",
+   "read_date": "2026-12-26",
+   "pages_cited": "",
+   "not_confirmed": [
+    "no-quote limit",
+    "quote rules",
+    "formal bid limit",
+    "who approves",
+    "co-op rules",
+    "governing document"
+   ],
+   "notes": "Two searches showed no purchasing policy. Only the district's business page showed, and it was not opened.",
+   "document_has_personal_details": false,
+   "exact_quotes": [],
+   "save_by_hand": []
+  },
+  {
+   "metro": "Indianapolis",
+   "agency": "IndyGo (Indianapolis Public Transportation Corporation)",
+   "type": "transit",
+   "county": "Marion",
+   "completeness": "Partial",
+   "contracts_it_can_use": "Not found",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": null,
+   "no_quote_rule": "Not found",
+   "quote_rule": "The slides name four sizes: micro up to $2,999, small $3,000 to $49,999, large $50,000 to $99,999, and large $100,000 and above. They do not say how many quotes each needs.",
+   "formal_bid_starts_at": null,
+   "formal_rule": "Not found",
+   "elected_or_board_approval_above": null,
+   "who_approves": "The slides say some contracts must go to the Board of Directors, likely the $100,000 and above tier, but the exact line is not clear.",
+   "exceptions": "Not found",
+   "local_preference": "Not found",
+   "local_document_on_federal_money": "Its procurement page says it follows U.S. DOT and Federal Transit Administration contracting rules. No amounts given.",
+   "state_rule": "The Indiana rules page does not cover this kind of agency, so its state bid limit was not checked.",
+   "which_rule_decides_local_money": "Not settled: the local formal limit was not found, and it is the rule that decides.",
+   "with_federal_grant_money": "Can't be worked out until the local limits are found. Federal lines: quotes above $15,000, formal above $350,000.",
+   "document_title": "Doing Business with IndyGo in 2021 (vendor webinar slides)",
+   "document_number": "",
+   "effective_or_revision_date": "2021",
+   "source_link": "https://www.indygo.net/wp-content/uploads/2021/06/Doing-Business-with-IndyGo-in-2021..pdf",
+   "read_date": "2026-12-26",
+   "pages_cited": "slide 7",
+   "not_confirmed": [
+    "no-quote limit",
+    "formal bid limit",
+    "co-op rules",
+    "governing document",
+    "local preference"
+   ],
+   "notes": "These are training slides, not the policy. The slides do not say which size starts formal sealed bids. IndyGo's procurement and regulations pages were also read and give no limits.",
+   "document_has_personal_details": false,
+   "exact_quotes": [
+    {
+     "topic": "Quotes",
+     "section": "",
+     "page": "slide 7",
+     "text": "Small ($3,000 - $49,999)",
+     "link": "https://www.indygo.net/wp-content/uploads/2021/06/Doing-Business-with-IndyGo-in-2021..pdf"
+    },
+    {
+     "topic": "Federal money",
+     "section": "",
+     "page": "",
+     "text": "must abide by the rules and regulations of the United States Department of Transportation",
+     "link": "https://www.indygo.net/?p=379075"
+    }
+   ],
+   "save_by_hand": []
+  },
+  {
+   "metro": "Indianapolis",
+   "agency": "Indianapolis Airport Authority",
+   "type": "airport",
+   "county": "Marion",
+   "completeness": "Rules not found",
+   "contracts_it_can_use": "Not found",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": null,
+   "no_quote_rule": "Not found",
+   "quote_rule": "Not found",
+   "formal_bid_starts_at": null,
+   "formal_rule": "Not found",
+   "elected_or_board_approval_above": null,
+   "who_approves": "Not found",
+   "exceptions": "Not found",
+   "local_preference": "Not found",
+   "local_document_on_federal_money": "Not found",
+   "state_rule": "The Indiana rules page does not cover this kind of agency, so its state bid limit was not checked.",
+   "which_rule_decides_local_money": "Not settled: the local formal limit was not found, and it is the rule that decides.",
+   "with_federal_grant_money": "Can't be worked out until the local limits are found. Federal lines: quotes above $15,000, formal above $350,000.",
+   "document_title": "",
+   "document_number": "",
+   "effective_or_revision_date": "",
+   "source_link": "",
+   "read_date": "2026-12-26",
+   "pages_cited": "",
+   "not_confirmed": [
+    "no-quote limit",
+    "quote rules",
+    "formal bid limit",
+    "who approves",
+    "co-op rules",
+    "governing document"
+   ],
+   "notes": "The search showed no purchasing policy, only a help page for its bid system, which was not opened. City of Carmel was also searched and showed no policy.",
+   "document_has_personal_details": false,
+   "exact_quotes": [],
+   "save_by_hand": []
+  }
+ ],
+ "coop_memberships": [],
+ "documents": [
+  {
+   "agency": "City of Indianapolis and Marion County",
+   "document": "The Contract Bidding Process",
+   "date": "",
+   "link": "https://www.indy.gov/activity/the-contract-bidding-process",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Page text only loads in a normal browser",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Indianapolis and Marion County",
+   "document": "Purchasing Division",
+   "date": "",
+   "link": "https://www.indy.gov/agency/office-of-finance-and-management-purchasing-division",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Indianapolis and Marion County",
+   "document": "City and County Contracts",
+   "date": "",
+   "link": "https://www.indy.gov/activity/city-and-county-contracts",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Indianapolis and Marion County",
+   "document": "Find Bid Opportunities",
+   "date": "",
+   "link": "https://www.indy.gov/activity/find-bid-opportunities",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Indianapolis Public Schools",
+   "document": "Finance & Doing Business with IPS",
+   "date": "",
+   "link": "https://www.myips.org/central-services/finance-doing-business-with-ips",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Found by search, not read. The site's reader rules were not checked",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "IndyGo (Indianapolis Public Transportation Corporation)",
+   "document": "Doing Business with IndyGo in 2021 (vendor webinar slides)",
+   "date": "2021",
+   "link": "https://www.indygo.net/wp-content/uploads/2021/06/Doing-Business-with-IndyGo-in-2021..pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "IndyGo (Indianapolis Public Transportation Corporation)",
+   "document": "Procurement page",
+   "date": "2026-03-17",
+   "link": "https://www.indygo.net/?p=379075",
+   "kind": "Web page",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "IndyGo (Indianapolis Public Transportation Corporation)",
+   "document": "Procurement regulations page",
+   "date": "2025-08-20",
+   "link": "https://www.indygo.net/procurement/procurement-regulations/",
+   "kind": "Web page",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "IndyGo (Indianapolis Public Transportation Corporation)",
+   "document": "Terms, Conditions and Rules page",
+   "date": "",
+   "link": "https://www.indygo.net/procurement/terms-conditions-and-rules/",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "IndyGo (Indianapolis Public Transportation Corporation)",
+   "document": "Purchase Order Terms and Conditions",
+   "date": "",
+   "link": "https://www.indygo.net/wp-content/uploads/2019/06/IndyGo_Purchase_Order_Terms_and_Conditions.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "IndyGo (Indianapolis Public Transportation Corporation)",
+   "document": "Federally Required Third Party Contract Clauses",
+   "date": "",
+   "link": "https://www.indygo.net/wp-content/uploads/2019/06/Federally_Required_Third_Party_Contract_Clauses.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "IndyGo (Indianapolis Public Transportation Corporation)",
+   "document": "Bid Protest Procedure",
+   "date": "2022-03-14",
+   "link": "https://www.indygo.net/wp-content/uploads/2022/04/Protest-Procedure-rev-3.14.22.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "IndyGo (Indianapolis Public Transportation Corporation)",
+   "document": "Responsible Bidder Policy",
+   "date": "",
+   "link": "https://www.indygo.net/wp-content/uploads/2019/06/Responsible-Bidder-Policy-signed.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Indianapolis Airport Authority",
+   "document": "Online Solicitation Management System FAQ",
+   "date": "",
+   "link": "https://www.ind.com/business/faq-solicitation-system",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Found by search, not read. The site's reader rules were not checked",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Indianapolis Airport Authority",
+   "document": "City of Carmel: Bid Opportunities",
+   "date": "",
+   "link": "https://www.carmel.in.gov/government/clerk-of-the-city/bid-opportunities",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Found by search, not read. The site's reader rules were not checked",
+   "personal_details": "None seen in the parts read"
+  }
+ ]
+}

@@ -1,0 +1,96 @@
+{
+ "rows": [
+  [
+   "Alabama",
+   "Cities, counties and their utility boards",
+   "Sealed bids are required at $30,000 or more. Below that, buy on the open market.",
+   "Ala. Code 41-16-50 and 41-16-54; Act 2023-135; state handbook, February 2025",
+   "https://alaleg.gov/files/pdf/eopa/publications/county-local-bid.pdf"
+  ],
+  [
+   "Alabama",
+   "School boards",
+   "Sealed bids are required at $40,000 or more.",
+   "Ala. Code 16-13B-1; state handbook, February 2025",
+   "https://alaleg.gov/files/pdf/eopa/publications/county-local-bid.pdf"
+  ],
+  [
+   "Alabama",
+   "Water, sewer, gas and electric systems",
+   "Routine operating supplies are exempt if the system used no tax money or government appropriations this fiscal year.",
+   "Ala. Code 41-16-51(b)(7); state handbook, February 2025",
+   "https://alaleg.gov/files/pdf/eopa/publications/county-local-bid.pdf"
+  ],
+  [
+   "Alabama",
+   "Public hospitals and nursing homes",
+   "Purchases for hospitals and nursing homes run by government boards are exempt.",
+   "Ala. Code 41-16-51(b)(5); state handbook, February 2025",
+   "https://alaleg.gov/files/pdf/eopa/publications/county-local-bid.pdf"
+  ],
+  [
+   "Alabama",
+   "Cities, counties and schools",
+   "National cooperative contracts may be used if the Examiners of Public Accounts approved the bid process. State and GSA contracts may be used at no more than their price.",
+   "Ala. Code 41-16-51(a)(16) to (18) and 16-13B-2; read December 26, 2026",
+   "https://agora.ethoslabs.us/rules/al"
+  ],
+  [
+   "Alabama",
+   "Cities and counties",
+   "Public works up to $100,000 need no sealed bid.",
+   "Ala. Code 39-2-2; read December 25, 2026",
+   "https://agora.ethoslabs.us/rules/al"
+  ],
+  [
+   "Alabama",
+   "To check in the state record",
+   "The $30,000 limit may rise with inflation from October 1, 2027, and the school limit may be indexed then too.",
+   "Read December 26, 2026",
+   "https://agora.ethoslabs.us/rules/al"
+  ],
+  [
+   "Alabama",
+   "To check in the state record",
+   "The rules page does not confirm that state law asks for no quotes below the bid limit.",
+   "Read December 26, 2026",
+   "https://agora.ethoslabs.us/rules/al"
+  ]
+ ],
+ "types": {
+  "city": {
+   "text": "Sealed bids are required at $30,000 or more. State law asks for no quotes below that. State contracts may be used. National co-op contracts may be used only if the state Examiners of Public Accounts approved the bid process (41-16-51).",
+   "formal": 30000
+  },
+  "county": {
+   "text": "Sealed bids are required at $30,000 or more. State law asks for no quotes below that. State contracts may be used. National co-op contracts may be used only if the state Examiners of Public Accounts approved the bid process (41-16-51).",
+   "formal": 30000
+  },
+  "city and county": {
+   "text": "Sealed bids are required at $30,000 or more. State law asks for no quotes below that. State contracts may be used. National co-op contracts may be used only if the state Examiners of Public Accounts approved the bid process (41-16-51).",
+   "formal": 30000
+  },
+  "school district": {
+   "text": "Sealed bids are required at $40,000 or more. State law asks for no quotes below that. State contracts may be used. National co-op contracts need approval of the bid process by the state Examiners of Public Accounts (16-13B-2).",
+   "formal": 40000
+  },
+  "water": {
+   "text": "City and county water, sewer and utility boards must bid at $30,000 or more. Routine operating supplies are exempt if the system used no tax money or appropriations this fiscal year. State law asks for no quotes below that. State contracts may be used. National co-op contracts may be used only if the state Examiners of Public Accounts approved the bid process (41-16-51).",
+   "formal": 30000
+  },
+  "hospital": {
+   "text": "Purchases for public hospitals run by government boards are exempt from the local bid law (41-16-51(b)(5)). The hospital's own policy decides.",
+   "formal": null,
+   "nolimit": "Alabama exempts public hospitals from the local bid law. The hospital's own policy decides."
+  },
+  "default": {
+   "text": "The Alabama rules page does not cover this kind of agency, so its state bid limit was not checked.",
+   "formal": null,
+   "nolimit": "The Alabama limit for this kind of agency was not checked."
+  }
+ },
+ "flags": [
+  "The $30,000 limit may rise with inflation from October 1, 2027, and the school limit may be indexed then too.",
+  "The rules page does not confirm that state law asks for no quotes below the bid limit."
+ ]
+}

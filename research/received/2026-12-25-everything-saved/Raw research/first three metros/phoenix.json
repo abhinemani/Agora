@@ -1,0 +1,344 @@
+[
+ {
+  "agency": "Valley Metro (Regional Public Transportation Authority and Valley Metro Rail)",
+  "found": true,
+  "no_price_comparison_up_to": null,
+  "formal_bid_starts_at": 350000,
+  "elected_or_board_approval_above": 350000,
+  "no_quote_limit": "Not stated in plain words. The boards adopted the Federal Transit Administration's micro-purchase limit on May 21, 2026 ($15,000 in the chart staff showed). What a buyer must do below it was not found. A January 2025 audit shows an older $5,000 micro-purchase limit for agency credit cards.",
+  "quotes_rule": "$15,000 to $350,000 is the 'simplified acquisition' band adopted May 21, 2026. How many quotes it takes was not found.",
+  "formal_rule": "Above $350,000, the federal simplified acquisition limit, which the boards adopted for both legal entities on May 21, 2026. It moves when the federal limit moves. The documents read call this the simplified acquisition limit and do not spell out the words 'formal bid'.",
+  "approver": "$350,000 or higher: the board approves and the CEO signs (new contracts, amendments, change orders and task orders). $15,000 to $350,000: the CEO signs and reports to the board afterward. Agreements with other governments: the board, at any amount. Before May 21, 2026 the CEO's limit was $50,000 for the Regional Public Transportation Authority and for joint items, and $150,000 for Valley Metro Rail.",
+  "coops": "Yes. Valley Metro buys through other governments' contracts, including State of Arizona contracts. Per its July 2024 audit memo, buyers have started adding a short contract with Valley Metro's own terms and insurance requirements. Board packets show that normal competition is waived by an approved 'Determination Memo' for a co-op purchase.",
+  "exceptions": "A co-op contract was handled with competition waived by an approved Determination Memo. Other exceptions not found.",
+  "federal_rule": "The boards took the Federal Transit Administration's own limits as the agency's limits: micro-purchase $15,000 and simplified acquisition $350,000 as of May 2026.",
+  "doc_title": "Joint Boards of Directors packet, June 18, 2026 (holds the May 21, 2026 minutes with the vote), and the May 21, 2026 packet, item 6",
+  "doc_url": "https://vulcan-production.nyc3.cdn.digitaloceanspaces.com/events/downloads/06-june-board-meeting-packet.pdf",
+  "doc_date": "Vote May 21, 2026; new manual planned for July 1, 2026",
+  "doc_number": "",
+  "note": "Found in board packets and minutes, not in the policy itself. On May 21, 2026 the boards voted unanimously to adopt the federal limits for both legal entities. A quarterly report says the changes go into a new Joint Procurement Manual 'effective approximately July 1, 2026', and that staff were still finalizing it with lawyers, so confirm the manual is in force. That report gives the vote date as June 21, 2026; the minutes say May 21. The chart's rows were read from a scrambled slide, so check the slide by eye. Still missing: the manual, the number of quotes, and the rule under $15,000.",
+  "personal_info": true,
+  "quotes": [
+   {
+    "topic": "Formal bid",
+    "section": "Joint Boards minutes, May 21, 2026, item 6 (in the June 18, 2026 board packet)",
+    "page": "18",
+    "text": "2) ADOPT THE FEDERAL TRANSIT ADMINISTRATION MICRO-PURCHASE AND SIMPLIFIED ACQUISITION THRESHOLDS, AS AMENDED, UNIFIED ACROSS LEGAL ENTITIES",
+    "link": "https://vulcan-production.nyc3.cdn.digitaloceanspaces.com/events/downloads/06-june-board-meeting-packet.pdf"
+   },
+   {
+    "topic": "Who approves",
+    "section": "Item 6 slides, delegation of authority chart, new contract award",
+    "page": "slide 5",
+    "text": "$350,000 or higher",
+    "link": "https://vulcan-production.nyc3.cdn.digitaloceanspaces.com/events/downloads/05-may-board-meeting-packet.pdf"
+   },
+   {
+    "topic": "Who approves",
+    "section": "Item 6 slides, delegation of authority chart, new contract award",
+    "page": "slide 5",
+    "text": "CEO executes contract",
+    "link": "https://vulcan-production.nyc3.cdn.digitaloceanspaces.com/events/downloads/05-may-board-meeting-packet.pdf"
+   },
+   {
+    "topic": "Quotes",
+    "section": "Item 6 slides, delegation of authority chart, simplified acquisition",
+    "page": "slide 5",
+    "text": "$15,000 to $350,000",
+    "link": "https://vulcan-production.nyc3.cdn.digitaloceanspaces.com/events/downloads/05-may-board-meeting-packet.pdf"
+   },
+   {
+    "topic": "Who approves",
+    "section": "Item 6 slides, delegation of authority chart, simplified acquisition",
+    "page": "slide 5",
+    "text": "CEO executes, reports to Board",
+    "link": "https://vulcan-production.nyc3.cdn.digitaloceanspaces.com/events/downloads/05-may-board-meeting-packet.pdf"
+   },
+   {
+    "topic": "Who approves",
+    "section": "Item 6 slides, delegation of authority chart, intergovernmental agreements",
+    "page": "slide 5",
+    "text": "Any dollar value",
+    "link": "https://vulcan-production.nyc3.cdn.digitaloceanspaces.com/events/downloads/05-may-board-meeting-packet.pdf"
+   },
+   {
+    "topic": "Who approves",
+    "section": "Joint Boards minutes, May 21, 2026, item 6 (in the June 18, 2026 board packet)",
+    "page": "18",
+    "text": "4) ROUTE ON CALL, TASK ORDER, AND JOB ORDER CONTRACT AWARDS ABOVE THE SIMPLIFIED ACQUISITION THRESHOLD, TO THE RELEVANT BOARD'S CONSENT AGENDA.",
+    "link": "https://vulcan-production.nyc3.cdn.digitaloceanspaces.com/events/downloads/06-june-board-meeting-packet.pdf"
+   },
+   {
+    "topic": "Who approves",
+    "section": "Joint Boards minutes, May 21, 2026, item 6 (in the June 18, 2026 board packet), the old limits",
+    "page": "14",
+    "text": "at Valley Metro RPTA on a delegated authority works with a $50,000 limit",
+    "link": "https://vulcan-production.nyc3.cdn.digitaloceanspaces.com/events/downloads/06-june-board-meeting-packet.pdf"
+   },
+   {
+    "topic": "Who approves",
+    "section": "Joint Boards minutes, May 21, 2026, item 6 (in the June 18, 2026 board packet), the old limits",
+    "page": "14-15",
+    "text": "Valley Metro Rail works with a $150,000 limit and if it's a joint item, then it reverts back to the RPTA lower $50,000 limit,",
+    "link": "https://vulcan-production.nyc3.cdn.digitaloceanspaces.com/events/downloads/06-june-board-meeting-packet.pdf"
+   },
+   {
+    "topic": "Formal bid",
+    "section": "FY26 fourth-quarter report, streamline procurement practices",
+    "page": "3",
+    "text": "These changes will be incorporated into the new Joint Procurement Manual, effective approximately July 1, 2026.",
+    "link": "https://vulcan-production.nyc3.cdn.digitaloceanspaces.com/pages/downloads/about/agency/quarterly-reports/2700728451-fy26-q4-quarterly-report_final_ada._sb.pdf"
+   },
+   {
+    "topic": "Formal bid",
+    "section": "FY26 fourth-quarter report, finance and procurement highlights",
+    "page": "13",
+    "text": "Staff is working with Legal and outside counsel to finalize the Joint Procurement Manual.",
+    "link": "https://vulcan-production.nyc3.cdn.digitaloceanspaces.com/pages/downloads/about/agency/quarterly-reports/2700728451-fy26-q4-quarterly-report_final_ada._sb.pdf"
+   },
+   {
+    "topic": "Federal money",
+    "section": "FY26 fourth-quarter report, streamline procurement practices",
+    "page": "3",
+    "text": "Adopted the FTA micro-purchase and simplified acquisition limits, as amended.",
+    "link": "https://vulcan-production.nyc3.cdn.digitaloceanspaces.com/pages/downloads/about/agency/quarterly-reports/2700728451-fy26-q4-quarterly-report_final_ada._sb.pdf"
+   },
+   {
+    "topic": "No quotes",
+    "section": "Internal Audit Report 25-03, credit card audit, January 3, 2025",
+    "page": "6",
+    "text": "Any single purchase exceeding $5,000 (micro-purchase limit) without Division Head and Contracts and Procurement written",
+    "link": "https://vulcan-production.nyc3.cdn.digitaloceanspaces.com/pages/downloads/about/boards-directors/internal-audit/reports/report-no.-25-03_credit-card-transactions-audit.pdf"
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "Internal Audit Memo 24-05, July 12, 2024, section III",
+    "page": "4",
+    "text": "short contracts that coincide with cooperative agreements",
+    "link": "https://vulcan-production.nyc3.cdn.digitaloceanspaces.com/pages/downloads/about/boards-directors/internal-audit/reports/memo-no.-24-05-procurement-process-review.pdf"
+   },
+   {
+    "topic": "Exceptions",
+    "section": "Joint Boards agenda, June 18, 2026, item 4D",
+    "page": "executive summary",
+    "text": "standard competition was waived as a result of an approved Determination Memo and processed as a cooperative contract.",
+    "link": "https://vulcan-production.nyc3.cdn.digitaloceanspaces.com/events/downloads/06-june-board-meeting-packet.pdf"
+   }
+  ],
+  "not_found": [
+   "Joint Procurement Manual (July 2026)",
+   "number of quotes between $15,000 and $350,000",
+   "rule under $15,000",
+   "local preference"
+  ],
+  "blocked": [
+   {
+    "link": "https://www.valleymetro.org/about/working-valley-metro/contracts-and-procurement/contracts-and-procurement-faq",
+    "reason": "page opens without its text; save it by hand, and look there or ask Valley Metro for the new Joint Procurement Manual (July 2026)"
+   }
+  ],
+  "read": [
+   {
+    "title": "Joint Boards of Directors packet, June 18, 2026 (first part)",
+    "link": "https://vulcan-production.nyc3.cdn.digitaloceanspaces.com/events/downloads/06-june-board-meeting-packet.pdf",
+    "date": "2026-06"
+   },
+   {
+    "title": "Joint Boards of Directors packet, May 21, 2026",
+    "link": "https://vulcan-production.nyc3.cdn.digitaloceanspaces.com/events/downloads/05-may-board-meeting-packet.pdf",
+    "date": "2026-05"
+   },
+   {
+    "title": "FY26 Q4 quarterly report",
+    "link": "https://vulcan-production.nyc3.cdn.digitaloceanspaces.com/pages/downloads/about/agency/quarterly-reports/2700728451-fy26-q4-quarterly-report_final_ada._sb.pdf",
+    "date": "2026"
+   },
+   {
+    "title": "Joint Boards packet, March 24, 2022 (first part)",
+    "link": "https://drupal-space.nyc3.cdn.digitaloceanspaces.com/s3fs-public/uploads/event-resources/march_board_packet.pdf",
+    "date": "2022-03"
+   },
+   {
+    "title": "Joint Boards packet, November 13, 2025 (first part)",
+    "link": "https://vulcan-production.nyc3.cdn.digitaloceanspaces.com/events/downloads/11-november-board-meeting-packet.pdf",
+    "date": "2025-11"
+   },
+   {
+    "title": "Joint Boards packet, March 20, 2025 (first part)",
+    "link": "https://vulcan-production.nyc3.cdn.digitaloceanspaces.com/events/downloads/03---march-board-meeting-packet-1741977766.pdf",
+    "date": "2025-03"
+   },
+   {
+    "title": "Internal Audit Report 24-03, contract change orders and contract authority",
+    "link": "https://vulcan-production.nyc3.cdn.digitaloceanspaces.com/pages/downloads/about/boards-directors/internal-audit/reports/report-no.-24-03-contract-change-order-and-contract-authority-audit-report---march-2024.pdf",
+    "date": "2024-03-27"
+   },
+   {
+    "title": "Internal Audit Report 25-09, contract change orders",
+    "link": "https://vulcan-production.nyc3.cdn.digitaloceanspaces.com/pages/downloads/about/boards-directors/internal-audit/reports/report-no.-25-09-contract-change-orders-audit.pdf",
+    "date": "2025-08-20"
+   },
+   {
+    "title": "Internal Audit Report 25-03, credit card transactions",
+    "link": "https://vulcan-production.nyc3.cdn.digitaloceanspaces.com/pages/downloads/about/boards-directors/internal-audit/reports/report-no.-25-03_credit-card-transactions-audit.pdf",
+    "date": "2025-01-03"
+   },
+   {
+    "title": "Internal Audit Memo 24-05, procurement process review",
+    "link": "https://vulcan-production.nyc3.cdn.digitaloceanspaces.com/pages/downloads/about/boards-directors/internal-audit/reports/memo-no.-24-05-procurement-process-review.pdf",
+    "date": "2024-07-12"
+   }
+  ]
+ },
+ {
+  "agency": "City of Casa Grande",
+  "found": true,
+  "formal_bid_starts_at": 25000,
+  "elected_or_board_approval_above": 25000,
+  "formal_rule": "Over $25,000: the city must take bids and award to the lowest responsible bidder, unless the law allows another method.",
+  "approver": "City Council approves purchases over $25,000. The budget book says the City Charter requires this.",
+  "exceptions": "An alternative method can be used when the law specifically authorizes it. Dollar-free exceptions such as sole source and emergencies were not found.",
+  "doc_title": "FY2026 Budget Book (Budgetary Principles; Financial Policies, Procurement)",
+  "doc_url": "https://casagrandeaz.gov/DocumentCenter/View/6431/CoCG-FY26-Budget-Book",
+  "doc_date": "Fiscal year 2026; its calendar lists adoption for June 16, 2025",
+  "doc_number": "",
+  "note": "Found in the city's budget book, not in the purchasing code itself (City Code Chapter 3.04, on a site closed to automated readers). The city's fiscal 2012 budget says the same thing in nearly the same words, so the limit is long-standing. The fiscal 2027 budget book is posted, but its text came out unreadable, so check whether the limit changed. Still missing: the no-quote limit, quote rules, co-op rules, local preference and federal limits.",
+  "personal_info": false,
+  "quotes": [
+   {
+    "topic": "Formal bid",
+    "section": "Basis of Budgeting, Budgetary Principles",
+    "page": "38-39",
+    "text": "The City is required to obtain and award bids to the lowest responsible bidder for items costing over $25,000.",
+    "link": "https://casagrandeaz.gov/DocumentCenter/View/6431/CoCG-FY26-Budget-Book"
+   },
+   {
+    "topic": "Who approves",
+    "section": "Basis of Budgeting, Budgetary Principles",
+    "page": "38-39",
+    "text": "The City Charter requires City Council to approve purchases exceeding the cost of twenty-five thousand dollars ($25,000).",
+    "link": "https://casagrandeaz.gov/DocumentCenter/View/6431/CoCG-FY26-Budget-Book"
+   },
+   {
+    "topic": "Formal bid",
+    "section": "Financial Policies, Procurement",
+    "page": "45",
+    "text": "The City of Casa Grande purchasing policy provides for the purchase, directly or indirectly, through a bid process for expenditures greater than $25,000.",
+    "link": "https://casagrandeaz.gov/DocumentCenter/View/6431/CoCG-FY26-Budget-Book"
+   },
+   {
+    "topic": "Exceptions",
+    "section": "Financial Policies, Procurement",
+    "page": "45",
+    "text": "The lowest responsible and responsive bidder is awarded the purchase, except when an alternative method of procurement is specifically authorized by law.",
+    "link": "https://casagrandeaz.gov/DocumentCenter/View/6431/CoCG-FY26-Budget-Book"
+   },
+   {
+    "topic": "Formal bid",
+    "section": "Fiscal 2011-2012 annual budget, Budgetary Principles (older, same rule)",
+    "page": "14",
+    "text": "The City is required to obtain and award bids to the lowest responsible bidder for items costing over $25,000.",
+    "link": "https://casagrandeaz.gov/Archive/ViewFile/Item/109"
+   }
+  ],
+  "not_found": [
+   "no-quote limit",
+   "quote rules",
+   "co-op rules",
+   "local preference",
+   "federal grant limits",
+   "City Code Chapter 3.04 text"
+  ],
+  "blocked": [
+   {
+    "link": "https://codelibrary.amlegal.com/codes/casagrande/latest/casagrande_az/0-0-0-1120",
+    "reason": "closed to automated readers; save City Code Chapter 3.04 (purchasing) by hand"
+   },
+   {
+    "link": "https://casagrandeaz.gov/DocumentCenter/View/6200/FY-2027-Annual-Budget-PDF",
+    "reason": "text came out unreadable; open by hand and check the $25,000 sentences under Budgetary Principles and Procurement"
+   },
+   {
+    "link": "https://public.destinyhosted.com/casagdocs/2025/CCREG/20250505_2606/AGENDApacket__05-05-25_0712_2604.pdf",
+    "reason": "the agenda host's robots file bars automated readers; council packets are kept there"
+   }
+  ],
+  "read": [
+   {
+    "title": "FY2026 Budget Book (first part)",
+    "link": "https://casagrandeaz.gov/DocumentCenter/View/6431/CoCG-FY26-Budget-Book",
+    "date": "FY2026"
+   },
+   {
+    "title": "2011-2012 Annual Budget (first part)",
+    "link": "https://casagrandeaz.gov/Archive/ViewFile/Item/109",
+    "date": "FY2012"
+   },
+   {
+    "title": "FY 2024 Single Audit Report",
+    "link": "https://casagrandeaz.gov/DocumentCenter/View/3074/FY-2024-Single-Audit-Report",
+    "date": "2024-06-30"
+   }
+  ]
+ },
+ {
+  "agency": "Town of Gilbert",
+  "found": false,
+  "elected_or_board_approval_above": 150000,
+  "quotes_rule": "Dollar amount not found. A newspaper reports that the council raised it on December 15, 2026.",
+  "approver": "Town Council approves contracts over $150,000, raised from $100,000 by a 7-0 vote on December 15, 2026. This comes from a newspaper report, not a town document.",
+  "doc_title": "Gilbert raises thresholds for town purchasing approvals (Gilbert Independent, newspaper)",
+  "doc_url": "https://www.yourvalley.net/gilbert-independent/stories/gilbert-raises-thresholds-for-town-purchasing-approvals,750202",
+  "doc_date": "Reports a vote on December 15, 2026",
+  "doc_number": "",
+  "note": "The council-approval figure comes from a local newspaper, not an official source, because the town's website and its agenda host could not be opened. The vote was 11 days before this was read, and the visible part gives no start date, so the change may not be in force yet; until then the limit is $100,000. The rest of the story is for members only. A person should save the town's December 15, 2026 agenda item and ordinance. Still missing: where a formal bid starts, the quote limits and the co-op rules.",
+  "personal_info": false,
+  "quotes": [
+   {
+    "topic": "Who approves",
+    "section": "Newspaper report of the December 15, 2026 council vote",
+    "page": "web page",
+    "text": "The council voted 7-0 Dec. 15 to amend its purchasing regulations, raising the threshold for contracts requiring council approval from $100,000 to $150,000",
+    "link": "https://www.yourvalley.net/gilbert-independent/stories/gilbert-raises-thresholds-for-town-purchasing-approvals,750202"
+   },
+   {
+    "topic": "Quotes",
+    "section": "Newspaper report of the December 15, 2026 council vote",
+    "page": "web page",
+    "text": "and increasing the dollar amount at which town staff must obtain competitive quotes.",
+    "link": "https://www.yourvalley.net/gilbert-independent/stories/gilbert-raises-thresholds-for-town-purchasing-approvals,750202"
+   }
+  ],
+  "not_found": [
+   "formal bid limit",
+   "quote dollar amounts",
+   "no-quote limit",
+   "co-op rules",
+   "exceptions",
+   "local preference",
+   "federal grant limits",
+   "start date of the December 2026 change"
+  ],
+  "blocked": [
+   {
+    "link": "https://www.gilbertaz.gov/departments/finance-mgmt-services/purchasing-division/purchasing-faqs",
+    "reason": "the site's robots file could not be read; open the page and save the answers on quotes, bids, co-ops and who signs"
+   },
+   {
+    "link": "https://gilbert.granicus.com/GeneratedAgendaViewer.php?view_id=6&clip_id=559",
+    "reason": "the agenda host bars automated readers; on this host save the December 15, 2026 council item amending the purchasing code, with its ordinance and staff report"
+   },
+   {
+    "link": "https://www.yourvalley.net/gilbert-independent/stories/gilbert-raises-thresholds-for-town-purchasing-approvals,750202",
+    "reason": "the rest of the story needs a membership"
+   }
+  ],
+  "read": [
+   {
+    "title": "Gilbert raises thresholds for town purchasing approvals (newspaper, visible part)",
+    "link": "https://www.yourvalley.net/gilbert-independent/stories/gilbert-raises-thresholds-for-town-purchasing-approvals,750202",
+    "date": "2026-12"
+   }
+  ]
+ }
+]

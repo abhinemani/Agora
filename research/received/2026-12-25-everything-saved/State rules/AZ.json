@@ -1,0 +1,71 @@
+{
+ "rows": [
+  [
+   "Arizona",
+   "Cities",
+   "No state dollar limit for goods and services. The city code decides.",
+   "Rules page, researched November 13, 2026",
+   "https://agora.ethoslabs.us/rules/az"
+  ],
+  [
+   "Arizona",
+   "Counties",
+   "Sealed bids are required above $10,000. The board may adopt a $100,000 limit.",
+   "A.R.S. 11-254.01; read December 26, 2026",
+   "https://www.azleg.gov/ars/11/00254-01.htm"
+  ],
+  [
+   "Arizona",
+   "School districts",
+   "Sealed bids or proposals are required above $100,000. Quotes apply below that under State Board rules, starting at $15,000 by a second-hand source.",
+   "A.R.S. 15-213(A)(1); Auditor General slides, June 2026",
+   "https://www.azleg.gov/ars/15/00213.htm"
+  ],
+  [
+   "Arizona",
+   "Any public buyer",
+   "May use another public agency's contract through a cooperative agreement. Its own rules still apply.",
+   "A.R.S. 41-2632; read December 26, 2026",
+   "https://www.azleg.gov/ars/41/02632.htm"
+  ],
+  [
+   "Arizona",
+   "To check in the state record",
+   "The $15,000 start for school quotes comes from Auditor General slides. The State Board rule was not read.",
+   "Read December 26, 2026",
+   "https://agora.ethoslabs.us/rules/az"
+  ],
+  [
+   "Arizona",
+   "To check in the state record",
+   "House Bill 2482 (2026), on school procurement, was vetoed, so it changed nothing.",
+   "Read December 26, 2026",
+   "https://agora.ethoslabs.us/rules/az"
+  ]
+ ],
+ "types": {
+  "city": {
+   "text": "Arizona sets no dollar limit for city goods and services. The city code decides. Governments may use another public agency's contract through a cooperative agreement (A.R.S. 41-2632).",
+   "formal": null,
+   "nolimit": "Arizona sets no dollar limit for city goods and services. The city code decides."
+  },
+  "county": {
+   "text": "Sealed bids are required above $10,000, or above $100,000 if the county board adopted that limit. Governments may use another public agency's contract through a cooperative agreement (A.R.S. 41-2632).",
+   "formal": null,
+   "nolimit": "Counties must bid above $10,000, or above $100,000 if the board adopted that limit."
+  },
+  "school district": {
+   "text": "Sealed bids or proposals are required above $100,000. Quotes are used below that, starting at $15,000 by a second-hand source. Governments may use another public agency's contract through a cooperative agreement (A.R.S. 41-2632). State Board rules add a due diligence step.",
+   "formal": 100000
+  },
+  "default": {
+   "text": "The Arizona rules page does not cover this kind of agency, so its state bid limit was not checked.",
+   "formal": null,
+   "nolimit": "The Arizona limit for this kind of agency was not checked."
+  }
+ },
+ "flags": [
+  "The $15,000 start for school quotes comes from Auditor General slides. The State Board rule was not read.",
+  "House Bill 2482 (2026), on school procurement, was vetoed, so it changed nothing."
+ ]
+}

@@ -1,0 +1,2768 @@
+[
+ {
+  "metro": "Atlanta-Sandy Springs-Roswell, GA",
+  "agency": "City of Atlanta",
+  "type": "city",
+  "county": "Fulton",
+  "state": "GA",
+  "doc_title": "Performance Audit: Annual Contract Administration (city auditor, restating the code)",
+  "doc_url": "https://citycouncil.atlantaga.gov/home/showpublisheddocument/322/636274285223000000",
+  "doc_date": "March 2017",
+  "doc_number": "File 16.09",
+  "read_date": "2026-12-26",
+  "limits": {
+   "no_quote_max": null,
+   "formal_from": 100000,
+   "board_above": 100000,
+   "old": true
+  },
+  "no_quote_limit": "No written no-quote figure confirmed. A 2017 city audit says department heads could make total single orders of $20,000 or less themselves.",
+  "quotes_rule": "not found: the audit describes a small purchase limit of $20,000 per department per vendor per year in 2017, but not how many quotes. The January 2022 code copy points to small purchases up to $100,000 under section 2-1190, which could not be opened.",
+  "formal_rule": "The city code, as published in January 2022, treats purchases up to $100,000 as small purchases under section 2-1190. Formal sealed bids or proposals start above that.",
+  "approver": "Service contracts over $100,000 need City Council approval before award. Annual contracts for commodities do not (2017 audit).",
+  "coops": "City code lets the chief procurement officer join a cooperative purchasing agreement. In 2017 a cooperative contract worth more than $20,000 needed prior City Council authorization. Check the current figure in the code.",
+  "exceptions": "Sole source is allowed without competition when the chief procurement officer determines there is only one source. The code also has a special procurement route.",
+  "local_preference": "not found: a May 2019 procurement slide deck says the city had a local preference program for bids and was working to extend it to proposals. No percentage was given.",
+  "federal_rule": "not found in the documents that opened",
+  "note": "Rests on a 2017 audit and a January 2022 copy of one code division. The $20,000 small purchase figure in the audit is older than the $100,000 in the code copy, so use $100,000 and check section 2-1190. Second source: https://atlantaga.gov/home/showpublisheddocument/53767/637774046506270000",
+  "personal_info": false,
+  "copyright": "",
+  "quotes": [
+   {
+    "topic": "Formal bid",
+    "section": "Sec. 2-1467, definition of eligible project",
+    "page": "26",
+    "text": "small purchases not exceeding $100,000.00 under section 2-1190.",
+    "link": "https://atlantaga.gov/home/showpublisheddocument/53767/637774046506270000"
+   },
+   {
+    "topic": "No-quote limit",
+    "section": "Background",
+    "page": "2",
+    "text": "total single orders costing less than or equal to $20,000",
+    "link": "https://citycouncil.atlantaga.gov/home/showpublisheddocument/322/636274285223000000"
+   },
+   {
+    "topic": "Who approves",
+    "section": "Background",
+    "page": "1",
+    "text": "must be legislatively approved by City Council before they can be awarded",
+    "link": "https://citycouncil.atlantaga.gov/home/showpublisheddocument/322/636274285223000000"
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "Findings",
+    "page": "13",
+    "text": "City code allows the chief procurement officer to participate in a cooperative purchasing agreement",
+    "link": "https://citycouncil.atlantaga.gov/home/showpublisheddocument/322/636274285223000000"
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "Findings",
+    "page": "13",
+    "text": "amounts where the estimated value of a contract exceeds $20,000 must receive prior authorization from the City Council",
+    "link": "https://citycouncil.atlantaga.gov/home/showpublisheddocument/322/636274285223000000"
+   },
+   {
+    "topic": "Exceptions",
+    "section": "Background",
+    "page": "2-3",
+    "text": "Sole source procurements can be awarded without competition when the chief procurement officer determines",
+    "link": "https://citycouncil.atlantaga.gov/home/showpublisheddocument/322/636274285223000000"
+   }
+  ],
+  "not_found": [
+   "Current text of code sections 2-1188 to 2-1192 and 2-1601 (hosted on a site that bars reading)",
+   "Number of quotes",
+   "Micro-purchase figure set in the 2019 reform"
+  ],
+  "documents": [
+   {
+    "title": "Performance Audit: Annual Contract Administration",
+    "date": "March 2017",
+    "link": "https://citycouncil.atlantaga.gov/home/showpublisheddocument/322/636274285223000000",
+    "how": "Read here; opens for anyone"
+   },
+   {
+    "title": "City code, Chapter 2, Article X, Division 12: Equal Business Opportunity Program",
+    "date": "January 4, 2022 copy",
+    "link": "https://atlantaga.gov/home/showpublisheddocument/53767/637774046506270000",
+    "how": "Read here; opens for anyone"
+   },
+   {
+    "title": "Legislative and Policy Changes (Procurement Reform Round II), May",
+    "date": "May 2019",
+    "link": "https://citycouncil.atlantaga.gov/home/showpublisheddocument/1790/636947367576170000",
+    "how": "Read here; opens for anyone"
+   },
+   {
+    "title": "Legislative and Policy Changes (Procurement Reform Round II), August",
+    "date": "August 14, 2019",
+    "link": "https://citycouncil.atlantaga.gov/home/showpublisheddocument/1937/637013867614200000",
+    "how": "Read here; opens for anyone"
+   },
+   {
+    "title": "Department of Procurement FEC update",
+    "date": "October 30, 2024",
+    "link": "https://citycouncil.atlantaga.gov/home/showpublisheddocument/16065/638658779309970000",
+    "how": "Read here; opens for anyone"
+   },
+   {
+    "title": "Department of Procurement page",
+    "date": "",
+    "link": "https://www.atlantaga.gov/government/departments/procurement",
+    "how": "Read here; opens for anyone"
+   }
+  ],
+  "blocked": []
+ },
+ {
+  "metro": "Atlanta-Sandy Springs-Roswell, GA",
+  "agency": "Fulton County",
+  "type": "county",
+  "county": "Fulton",
+  "state": "GA",
+  "doc_title": "Purchasing Standard Operating Procedures",
+  "doc_url": "https://fultoncountyga.gov/-/media/Departments/Purchasing-and-Contract-Compliance/Purchasing-SOP-Standard-Operating-Procedures-5-14-24.pdf",
+  "doc_date": "File dated May 14, 2024; cover says revised July 12, 2022",
+  "doc_number": "",
+  "read_date": "2026-12-26",
+  "limits": {
+   "no_quote_max": 5000,
+   "formal_from": 100000,
+   "board_above": null,
+   "old": false
+  },
+  "no_quote_limit": "No bids or quotes are required from $0.01 to $5,000. Competition should be sought when practical. The purchasing card covers buys up to $2,500.",
+  "quotes_rule": "From $5,000 up to $100,000, Purchasing issues an electronic request for quotes.",
+  "formal_rule": "Above $100,000, a formal sealed invitation to bid or request for proposals is required. Solicitations of $100,000 or more must be advertised in the Georgia Procurement Registry.",
+  "approver": "Formal contracts go to the Board of Commissioners with an award recommendation. The Board approves every sole source buy at any price and every intergovernmental agreement. The dollar line for other Board awards was not in the part that could be read.",
+  "coops": "The county may buy from State of Georgia statewide contracts, piggyback on another government's contract, and join cooperative purchasing agreements. For a piggyback the Chief Purchasing Agent must confirm it was competitively procured, is in the county's best interest, and that the other government's purchasing official gives permission.",
+  "exceptions": "Sole source needs a written finding that only one source exists, five business days on the county bid board, and Board of Commissioners approval at any price. Emergencies need County Manager approval, with competition where possible.",
+  "local_preference": "not found in chapters 1 to 4 and the start of the next part; the file is longer than could be read",
+  "federal_rule": "not found in the part that could be read",
+  "note": "The file name says May 14, 2024, while the cover says revised July 12, 2022. Reading stopped part way because the file is long.",
+  "personal_info": false,
+  "copyright": "",
+  "quotes": [
+   {
+    "topic": "No-quote limit",
+    "section": "2.3",
+    "page": "13",
+    "text": "No bids or quotes required; however, competition should be obtained whenever practical.",
+    "link": "https://fultoncountyga.gov/-/media/Departments/Purchasing-and-Contract-Compliance/Purchasing-SOP-Standard-Operating-Procedures-5-14-24.pdf"
+   },
+   {
+    "topic": "Quotes",
+    "section": "2.3.2",
+    "page": "15",
+    "text": "range between $5,000.00 up to $100,000.00.",
+    "link": "https://fultoncountyga.gov/-/media/Departments/Purchasing-and-Contract-Compliance/Purchasing-SOP-Standard-Operating-Procedures-5-14-24.pdf"
+   },
+   {
+    "topic": "Formal bid",
+    "section": "2.3",
+    "page": "13",
+    "text": "greater than $100,000 Formal sealed Invitation to Bid or Request for Proposal.",
+    "link": "https://fultoncountyga.gov/-/media/Departments/Purchasing-and-Contract-Compliance/Purchasing-SOP-Standard-Operating-Procedures-5-14-24.pdf"
+   },
+   {
+    "topic": "Who approves",
+    "section": "4.4",
+    "page": "38",
+    "text": "forwards a recommendation to the Board of Commissioners (BOC) for award of the subject contract",
+    "link": "https://fultoncountyga.gov/-/media/Departments/Purchasing-and-Contract-Compliance/Purchasing-SOP-Standard-Operating-Procedures-5-14-24.pdf"
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "1.2.3",
+    "page": "7",
+    "text": "Purchasing may participate in, sponsor, conduct or administer a cooperative purchasing agreement",
+    "link": "https://fultoncountyga.gov/-/media/Departments/Purchasing-and-Contract-Compliance/Purchasing-SOP-Standard-Operating-Procedures-5-14-24.pdf"
+   },
+   {
+    "topic": "Exceptions",
+    "section": "2.3.7",
+    "page": "18-19",
+    "text": "All sole source procurements must be approved by the Board of Commissioners regardless of price.",
+    "link": "https://fultoncountyga.gov/-/media/Departments/Purchasing-and-Contract-Compliance/Purchasing-SOP-Standard-Operating-Procedures-5-14-24.pdf"
+   }
+  ],
+  "not_found": [
+   "Board dollar line for ordinary awards",
+   "Local preference",
+   "Federal grant rules"
+  ],
+  "documents": [
+   {
+    "title": "Purchasing Standard Operating Procedures",
+    "date": "File dated May 14, 2024",
+    "link": "https://fultoncountyga.gov/-/media/Departments/Purchasing-and-Contract-Compliance/Purchasing-SOP-Standard-Operating-Procedures-5-14-24.pdf",
+    "how": "Read here; opens for anyone"
+   },
+   {
+    "title": "Purchasing and Contract Compliance page",
+    "date": "",
+    "link": "https://www.fultoncountyga.gov/inside-fulton-county/fulton-county-departments/purchasing-and-contract-compliance",
+    "how": "Found by search, not opened"
+   },
+   {
+    "title": "Bid opportunities page",
+    "date": "",
+    "link": "https://www.fultoncountyga.gov/Inside-Fulton-County/Fulton-County-Departments/Purchasing-and-Contract-Compliance/Bid-Opportunities",
+    "how": "Found by search, not opened"
+   }
+  ],
+  "blocked": []
+ },
+ {
+  "metro": "Atlanta-Sandy Springs-Roswell, GA",
+  "agency": "DeKalb County",
+  "type": "county",
+  "county": "DeKalb",
+  "state": "GA",
+  "doc_title": "DeKalb County Purchasing Policy",
+  "doc_url": "https://www.dekalbcountyga.gov/sites/default/files/2019-03/2014%20Purchasing%20Policy%20Final.pdf",
+  "doc_date": "August 6, 2014",
+  "doc_number": "",
+  "read_date": "2026-12-26",
+  "limits": {
+   "no_quote_max": 5000,
+   "formal_from": 50000,
+   "board_above": 100000,
+   "old": true
+  },
+  "no_quote_limit": "The policy never states a no-quote limit. Quotes first appear at $5,000, so smaller buys need none by its wording.",
+  "quotes_rule": "$5,000 to under $25,000: three telephone quotes, handled by the department. $25,000 to $50,000: at least five written quotes, through Purchasing.",
+  "formal_rule": "Formal sealed bids or proposals are required above $50,000 in cost, or above $100,000 in revenue.",
+  "approver": "The Board of Commissioners approves all awards above $100,000, including bids, proposals, sole source and cooperative buys. The Chief Executive Officer signs contracts.",
+  "coops": "The county may join cooperative purchases. State and federal contracts may be used above $50,000 without a sealed solicitation, on the policy's conditions. Cooperative buys above $100,000 need Board of Commissioners approval.",
+  "exceptions": "Sole source must be authorized by the Purchasing Director, with Board approval above $100,000. Emergency buys of $100,000 or more must be ratified by the Board.",
+  "local_preference": "On a tie bid, the award goes to the local firm if only one bidder is based in the county. On proposals, a local firm gets two extra points.",
+  "federal_rule": "The policy yields to federal and state funding terms, and grant spending otherwise follows the policy. It gives no separate federal dollar limits.",
+  "note": "A county audit published in May 2026 says this 2014 policy is still the one in use and calls it outdated. Audit: https://dekalbcountyga.gov/sites/default/files/2026-05/FINAL%20REPORT-Audit%20of%20Low%20Bid%20Procurement%20%20Report%20No.-%202024-0237-PC_0.pdf",
+  "personal_info": false,
+  "copyright": "",
+  "quotes": [
+   {
+    "topic": "Quotes",
+    "section": "Part 3, VI.E.1",
+    "page": "21",
+    "text": "Three telephone quotations are required for purchases where cost is $5,000.00 or greater but less than $25,000.00.",
+    "link": "https://www.dekalbcountyga.gov/sites/default/files/2019-03/2014%20Purchasing%20Policy%20Final.pdf"
+   },
+   {
+    "topic": "Quotes",
+    "section": "Part 3, VI.F",
+    "page": "21",
+    "text": "A minimum of five (5) written quotations is required unless adequate source supply is not available.",
+    "link": "https://www.dekalbcountyga.gov/sites/default/files/2019-03/2014%20Purchasing%20Policy%20Final.pdf"
+   },
+   {
+    "topic": "Formal bid",
+    "section": "Part 3, VI.A",
+    "page": "20",
+    "text": "Procurements that involve amounts less than $50,000.00 do not require a formal sealed bid/proposal process.",
+    "link": "https://www.dekalbcountyga.gov/sites/default/files/2019-03/2014%20Purchasing%20Policy%20Final.pdf"
+   },
+   {
+    "topic": "Formal bid",
+    "section": "Audit summary",
+    "page": "4",
+    "text": "more than $50,000, and/or revenue of more than $100,000",
+    "link": "https://dekalbcountyga.gov/sites/default/files/2026-05/FINAL%20REPORT-Audit%20of%20Low%20Bid%20Procurement%20%20Report%20No.-%202024-0237-PC_0.pdf"
+   },
+   {
+    "topic": "Who approves",
+    "section": "Part 3, V.H.2",
+    "page": "19",
+    "text": "The Governing Authority shall approve all awards where cost or revenue is in excess of $100,000.00.",
+    "link": "https://www.dekalbcountyga.gov/sites/default/files/2019-03/2014%20Purchasing%20Policy%20Final.pdf"
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "Part 3, II.F",
+    "page": "12",
+    "text": "The County may participate in a cooperative purchase for the acquisition of commodities, supplies and services",
+    "link": "https://www.dekalbcountyga.gov/sites/default/files/2019-03/2014%20Purchasing%20Policy%20Final.pdf"
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "Part 3, II.G",
+    "page": "13",
+    "text": "Purchases exceeding $50,000.00 may be made without formal sealed solicitations provided",
+    "link": "https://www.dekalbcountyga.gov/sites/default/files/2019-03/2014%20Purchasing%20Policy%20Final.pdf"
+   },
+   {
+    "topic": "Exceptions",
+    "section": "Part 3, II.E",
+    "page": "12",
+    "text": "Emergency purchases of $100,000.00 or greater must be ratified by official action of the Governing Authority",
+    "link": "https://www.dekalbcountyga.gov/sites/default/files/2019-03/2014%20Purchasing%20Policy%20Final.pdf"
+   },
+   {
+    "topic": "Local preference",
+    "section": "Part 3, V.H.1",
+    "page": "19",
+    "text": "two (2) additional points will be added to the graded average score of any local firm.",
+    "link": "https://www.dekalbcountyga.gov/sites/default/files/2019-03/2014%20Purchasing%20Policy%20Final.pdf"
+   },
+   {
+    "topic": "Federal money",
+    "section": "Part 1, X",
+    "page": "7",
+    "text": "The expenditure of grant funds is subject to the requirements of this policy",
+    "link": "https://www.dekalbcountyga.gov/sites/default/files/2019-03/2014%20Purchasing%20Policy%20Final.pdf"
+   }
+  ],
+  "not_found": [
+   "A stated no-quote limit",
+   "Separate federal dollar limits"
+  ],
+  "documents": [
+   {
+    "title": "DeKalb County Purchasing Policy",
+    "date": "August 6, 2014",
+    "link": "https://www.dekalbcountyga.gov/sites/default/files/2019-03/2014%20Purchasing%20Policy%20Final.pdf",
+    "how": "Read here; opens for anyone"
+   },
+   {
+    "title": "Audit of Low Bid Procurement, Report 2024-0237-PC",
+    "date": "Published May 2026",
+    "link": "https://dekalbcountyga.gov/sites/default/files/2026-05/FINAL%20REPORT-Audit%20of%20Low%20Bid%20Procurement%20%20Report%20No.-%202024-0237-PC_0.pdf",
+    "how": "Read here; opens for anyone"
+   },
+   {
+    "title": "Audit of Emergency Procurement, Report IA-2024-0243-PC",
+    "date": "Published May 2026",
+    "link": "https://dekalbcountyga.gov/sites/default/files/2026-05/Audit%20of%20Emergency%20Procurement%20-%20Final%20Report%20No.%20IA-2024-0243-PC.pdf",
+    "how": "Found by search, not opened"
+   },
+   {
+    "title": "Purchasing Policy Amendment 1: public-private partnerships",
+    "date": "March 31, 2026",
+    "link": "https://www.dekalbcountyga.gov/sites/default/files/2026-04/Policy%20Amdt%201%20-%20P3%20Policy%20Final%203.31.26.pdf",
+    "how": "Found by search, not opened"
+   },
+   {
+    "title": "Audit of Purchasing Policy, Report 2017-008-PC",
+    "date": "",
+    "link": "https://www.dekalbcountyga.gov/sites/default/files/user3255/OIIA%20-%20Purchasing%20Policy%20Audit%20%20Final%20Report.pdf",
+    "how": "Found by search, not opened"
+   },
+   {
+    "title": "Follow-up on the Purchasing Policy audit",
+    "date": "",
+    "link": "https://www.dekalbcountyga.gov/sites/default/files/users/user3663/Follow-up%20on%20the%20Audit%20of%20DeKalb%20County%20Purchasing%20Policy%20Report%20No.%202017-008-PC.pdf",
+    "how": "Found by search, not opened"
+   },
+   {
+    "title": "Audit of Informal and Formal Procurement, Report 2017-007-PC",
+    "date": "",
+    "link": "https://www.dekalbcountyga.gov/sites/default/files/user3255/OIIA%20Informal%20and%20Formal%20Procurement%20Final%20Audit%20Report%20No.%202017-007-PC%20.pdf",
+    "how": "Found by search, not opened"
+   },
+   {
+    "title": "Audit of Low Bid Procurement, Report 2017-004-PC",
+    "date": "",
+    "link": "https://www.dekalbcountyga.gov/sites/default/files/user3210/Low%20Bid%20%20Audit%20Report%202017-004-PC%20-%20Final%20Report.pdf",
+    "how": "Found by search, not opened"
+   },
+   {
+    "title": "Audit of Sole Source Procurement",
+    "date": "",
+    "link": "https://www.dekalbcountyga.gov/sites/default/files/user3255/OIIA%20Sole%20Source%20Procurement%20Process%20Final%20%20Audit%20Report.pdf",
+    "how": "Found by search, not opened"
+   },
+   {
+    "title": "Purchasing and Contracting page",
+    "date": "",
+    "link": "https://dekalbcountyga.gov/departments/purchasing-and-contracting",
+    "how": "Found by search, not opened"
+   },
+   {
+    "title": "Purchasing frequently asked questions",
+    "date": "",
+    "link": "https://www.dekalbcountyga.gov/node/560",
+    "how": "Found by search, not opened"
+   }
+  ],
+  "blocked": []
+ },
+ {
+  "metro": "Atlanta-Sandy Springs-Roswell, GA",
+  "agency": "Gwinnett County",
+  "type": "county",
+  "county": "Gwinnett",
+  "state": "GA",
+  "doc_title": "",
+  "doc_url": "",
+  "doc_date": "",
+  "doc_number": "",
+  "read_date": "2026-12-26",
+  "limits": {
+   "no_quote_max": null,
+   "formal_from": null,
+   "board_above": null,
+   "old": false
+  },
+  "no_quote_limit": "not found: the county site bars Claude, so its purchasing documents were not opened",
+  "quotes_rule": "not found, same reason",
+  "formal_rule": "not found, same reason",
+  "approver": "not found, same reason",
+  "coops": "not found, same reason",
+  "exceptions": "not found, same reason",
+  "local_preference": "not found, same reason",
+  "federal_rule": "not found, same reason",
+  "note": "",
+  "personal_info": false,
+  "copyright": "",
+  "quotes": [],
+  "not_found": [
+   "All limits: county site bars reading"
+  ],
+  "documents": [
+   {
+    "title": "Gwinnett County Business Opportunities Manual",
+    "date": "",
+    "link": "https://www.gwinnettcounty.com/documents/d/gwinnett-county/gwinnett-county-business-opportunities-manual-pdf",
+    "how": "Save by hand: its robots file bars Claude"
+   },
+   {
+    "title": "Quote instructions page",
+    "date": "",
+    "link": "https://www.gwinnettcounty.com/government/departments/financial-services/purchasing/documents-forms/general-bidding/instructions",
+    "how": "Save by hand: its robots file bars Claude"
+   }
+  ],
+  "blocked": [
+   {
+    "link": "https://www.gwinnettcounty.com/documents/d/gwinnett-county/gwinnett-county-business-opportunities-manual-pdf",
+    "reason": "Site robots file names ClaudeBot as barred"
+   },
+   {
+    "link": "https://www.gwinnettcounty.com/government/departments/financial-services/purchasing/documents-forms/general-bidding/instructions",
+    "reason": "Site robots file names ClaudeBot as barred"
+   }
+  ]
+ },
+ {
+  "metro": "Atlanta-Sandy Springs-Roswell, GA",
+  "agency": "Cobb County",
+  "type": "county",
+  "county": "Cobb",
+  "state": "GA",
+  "doc_title": "",
+  "doc_url": "",
+  "doc_date": "",
+  "doc_number": "",
+  "read_date": "2026-12-26",
+  "limits": {
+   "no_quote_max": null,
+   "formal_from": null,
+   "board_above": null,
+   "old": false
+  },
+  "no_quote_limit": "not found: the county site bars Claude, so its purchasing documents were not opened",
+  "quotes_rule": "not found: the county site bars Claude, so its purchasing documents were not opened",
+  "formal_rule": "not found: the county site bars Claude, so its purchasing documents were not opened",
+  "approver": "not found: the county site bars Claude, so its purchasing documents were not opened",
+  "coops": "not found: the county site bars Claude, so its purchasing documents were not opened",
+  "exceptions": "not found: the county site bars Claude, so its purchasing documents were not opened",
+  "local_preference": "not found: the county site bars Claude, so its purchasing documents were not opened",
+  "federal_rule": "not found: the county site bars Claude, so its purchasing documents were not opened",
+  "note": "The county keeps its files on a separate storage host. They were left unopened because the county's own site bars Claude.",
+  "personal_info": false,
+  "copyright": "",
+  "quotes": [],
+  "not_found": [
+   "All limits: county site bars reading"
+  ],
+  "documents": [
+   {
+    "title": "Policy for Procurement of Professional Services",
+    "date": "November 14, 2023",
+    "link": "https://s3.amazonaws.com/cobbcounty.org.if-us-east-1/s3fs-public/2025-01/Policy_for_Procurement_of_Professional_Services_FINAL_111423.pdf",
+    "how": "Save by hand: county robots file bars Claude and all PDFs"
+   },
+   {
+    "title": "Chapter 2 code changes, public hearing 2 draft",
+    "date": "November 2025",
+    "link": "https://s3.amazonaws.com/cobbcounty.org.if-us-east-1/s3fs-public/2025-11/2025%20Nov%20Chapter%202%20PH2%20Draft.pdf",
+    "how": "Save by hand: county robots file bars Claude and all PDFs"
+   },
+   {
+    "title": "Purchasing Policy for Procurement of Professional Services (earlier)",
+    "date": "March 2021 upload",
+    "link": "https://s3.us-west-2.amazonaws.com/cobbcounty.org.if-us-west-2/prod/2021-03/Purchasing-Policy-for-Procurement-of-Professional-Services_0.pdf",
+    "how": "Save by hand: county robots file bars Claude and all PDFs"
+   },
+   {
+    "title": "Procurement Services page",
+    "date": "",
+    "link": "https://cobbcounty.org/procurement-services",
+    "how": "Save by hand: county robots file bars Claude and all PDFs"
+   },
+   {
+    "title": "Purchasing frequently asked questions",
+    "date": "",
+    "link": "https://cobbcounty.org/node/339",
+    "how": "Save by hand: county robots file bars Claude and all PDFs"
+   },
+   {
+    "title": "Purchasing mission page",
+    "date": "",
+    "link": "https://cobbcounty.org/node/340",
+    "how": "Save by hand: county robots file bars Claude and all PDFs"
+   }
+  ],
+  "blocked": [
+   {
+    "link": "https://s3.amazonaws.com/cobbcounty.org.if-us-east-1/s3fs-public/2025-01/Policy_for_Procurement_of_Professional_Services_FINAL_111423.pdf",
+    "reason": "County robots file names ClaudeBot, Claude-Web and anthropic-ai as barred"
+   },
+   {
+    "link": "https://s3.amazonaws.com/cobbcounty.org.if-us-east-1/s3fs-public/2025-11/2025%20Nov%20Chapter%202%20PH2%20Draft.pdf",
+    "reason": "County robots file names ClaudeBot, Claude-Web and anthropic-ai as barred"
+   },
+   {
+    "link": "https://s3.us-west-2.amazonaws.com/cobbcounty.org.if-us-west-2/prod/2021-03/Purchasing-Policy-for-Procurement-of-Professional-Services_0.pdf",
+    "reason": "County robots file names ClaudeBot, Claude-Web and anthropic-ai as barred"
+   },
+   {
+    "link": "https://cobbcounty.org/procurement-services",
+    "reason": "County robots file names ClaudeBot, Claude-Web and anthropic-ai as barred"
+   },
+   {
+    "link": "https://cobbcounty.org/node/339",
+    "reason": "County robots file names ClaudeBot, Claude-Web and anthropic-ai as barred"
+   },
+   {
+    "link": "https://cobbcounty.org/node/340",
+    "reason": "County robots file names ClaudeBot, Claude-Web and anthropic-ai as barred"
+   }
+  ]
+ },
+ {
+  "metro": "Atlanta-Sandy Springs-Roswell, GA",
+  "agency": "Clayton County",
+  "type": "county",
+  "county": "Clayton",
+  "state": "GA",
+  "doc_title": "Clayton County Purchasing Ordinance (Code Chapter 2, Article IV)",
+  "doc_url": "https://claytoncountyga.gov/wp-content/uploads/2022/05/ClaytonCountyPurchasingOrd.pdf",
+  "doc_date": "Adopted June 6, 2017; posted May 2022",
+  "doc_number": "Ord. 2017-45",
+  "read_date": "2026-12-26",
+  "limits": {
+   "no_quote_max": null,
+   "formal_from": 75000,
+   "board_above": 75000,
+   "old": true
+  },
+  "no_quote_limit": "not found: the ordinance lets user departments buy up to $5,000 themselves, but still asks for verbal or written quotes from three or more suppliers",
+  "quotes_rule": "Up to $5,000: departments get verbal or written quotes from three or more suppliers. Up to $74,999.99: at least three quotes unless there are not enough suppliers.",
+  "formal_rule": "A competitive sealed process is required when the cost is expected to be above $74,999.99.",
+  "approver": "The Board of Commissioners approves bid awards, sole source buys and other purchases above $74,999.99.",
+  "coops": "Cooperative purchases are allowed. The ordinance has a separate rule for those above $74,999.99 (section 2-119), in line with its Board approval line.",
+  "exceptions": "Sole source is allowed when only one supplier can fill the need, with Board approval above $74,999.99. Emergency buys above $74,999.99 need Board ratification. Professional services do not need a competitive process.",
+  "local_preference": "A local vendor within five percent of the low bid from an out-of-county bidder gets preference.",
+  "federal_rule": "A competitive process is used for grant funds whenever feasible (section 2-142). No separate federal dollar limits were seen.",
+  "note": "The ordinance dates from 2017. Reading stopped part way through the last section because the file is long. The file has no page numbers.",
+  "personal_info": false,
+  "copyright": "",
+  "quotes": [
+   {
+    "topic": "Quotes",
+    "section": "2-115(a)",
+    "page": "not shown",
+    "text": "with a minimum of three quotes required unless adequate source supply is not available.",
+    "link": "https://claytoncountyga.gov/wp-content/uploads/2022/05/ClaytonCountyPurchasingOrd.pdf"
+   },
+   {
+    "topic": "Quotes",
+    "section": "2-115(d)(1)",
+    "page": "not shown",
+    "text": "verbal and/or written quotes from three or more suppliers",
+    "link": "https://claytoncountyga.gov/wp-content/uploads/2022/05/ClaytonCountyPurchasingOrd.pdf"
+   },
+   {
+    "topic": "Formal bid",
+    "section": "2-113(a)",
+    "page": "not shown",
+    "text": "Any commodity, good or service that is expected to cost in excess of $74,999.99",
+    "link": "https://claytoncountyga.gov/wp-content/uploads/2022/05/ClaytonCountyPurchasingOrd.pdf"
+   },
+   {
+    "topic": "Who approves",
+    "section": "2-116",
+    "page": "not shown",
+    "text": "The board of commissioners shall approve all purchases where cost is in excess of $74,999.99",
+    "link": "https://claytoncountyga.gov/wp-content/uploads/2022/05/ClaytonCountyPurchasingOrd.pdf"
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "2-119",
+    "page": "not shown",
+    "text": "Cooperative purchases where cost is in excess of $74,999.99",
+    "link": "https://claytoncountyga.gov/wp-content/uploads/2022/05/ClaytonCountyPurchasingOrd.pdf"
+   },
+   {
+    "topic": "Exceptions",
+    "section": "2-118",
+    "page": "not shown",
+    "text": "All emergencies where cost is in excess of $74,999.99 shall require ratification by the board of commissioners",
+    "link": "https://claytoncountyga.gov/wp-content/uploads/2022/05/ClaytonCountyPurchasingOrd.pdf"
+   },
+   {
+    "topic": "Local preference",
+    "section": "2-121(b)",
+    "page": "not shown",
+    "text": "within five percent of the low bid submitted by any out-of-county bidder.",
+    "link": "https://claytoncountyga.gov/wp-content/uploads/2022/05/ClaytonCountyPurchasingOrd.pdf"
+   },
+   {
+    "topic": "Federal money",
+    "section": "2-142",
+    "page": "not shown",
+    "text": "A competitive process for the expenditure of grant funds shall be used whenever feasible",
+    "link": "https://claytoncountyga.gov/wp-content/uploads/2022/05/ClaytonCountyPurchasingOrd.pdf"
+   }
+  ],
+  "not_found": [
+   "A no-quote limit"
+  ],
+  "documents": [
+   {
+    "title": "Clayton County Purchasing Ordinance",
+    "date": "Adopted June 6, 2017",
+    "link": "https://claytoncountyga.gov/wp-content/uploads/2022/05/ClaytonCountyPurchasingOrd.pdf",
+    "how": "Read here; opens for anyone"
+   },
+   {
+    "title": "Ordinance 2007-54",
+    "date": "2007",
+    "link": "https://claytoncountyga.gov/download/39/2007/25829/2007-54.pdf",
+    "how": "Found by search, not opened"
+   },
+   {
+    "title": "Procurement office page",
+    "date": "",
+    "link": "https://claytoncountyga.gov/?p=9912",
+    "how": "Found by search, not opened"
+   }
+  ],
+  "blocked": []
+ },
+ {
+  "metro": "Atlanta-Sandy Springs-Roswell, GA",
+  "agency": "City of Sandy Springs",
+  "type": "city",
+  "county": "Fulton",
+  "state": "GA",
+  "doc_title": "City of Sandy Springs Financial Management Policy (purchasing chapters)",
+  "doc_url": "https://up.sandyspringsga.gov/sites/default/files/2025-07/COSS%20Financial%20Management%20Policy%20-%20Final%20Copy%201.pdf",
+  "doc_date": "June 17, 2025",
+  "doc_number": "",
+  "read_date": "2026-12-26",
+  "limits": {
+   "no_quote_max": 5000,
+   "formal_from": 100000,
+   "board_above": 200000,
+   "old": false
+  },
+  "no_quote_limit": "Goods and services below $5,000 may be bought without competition (section 6.D says not over $5,000).",
+  "quotes_rule": "Above that, up to $100,000, get written quotes from at least three vendors.",
+  "formal_rule": "Purchases above $100,000 must go through a formal bidding process.",
+  "approver": "The City Manager or designee approves purchases in the quote range. City Council approves every purchase above $200,000.",
+  "coops": "The city may buy through a contract set up competitively by the State of Georgia and other contracts listed in section 6.F.",
+  "exceptions": "Sole source is for goods or services limited to one source. Emergency buys are for an imminent threat.",
+  "local_preference": "The city buys locally when available. For federally funded engineering work, in-state or local preference may not be used.",
+  "federal_rule": "Federal and state procurement policy overrides the city's purchasing rules on grant-funded buys.",
+  "note": "Page numbers come from the document's table of contents.",
+  "personal_info": false,
+  "copyright": "",
+  "quotes": [
+   {
+    "topic": "No-quote limit",
+    "section": "6.D",
+    "page": "29",
+    "text": "when the dollar value of the purchase does not exceed $5,000",
+    "link": "https://up.sandyspringsga.gov/sites/default/files/2025-07/COSS%20Financial%20Management%20Policy%20-%20Final%20Copy%201.pdf"
+   },
+   {
+    "topic": "Quotes",
+    "section": "5.B",
+    "page": "25",
+    "text": "Written quotes must be obtained from at least three (3) Vendors",
+    "link": "https://up.sandyspringsga.gov/sites/default/files/2025-07/COSS%20Financial%20Management%20Policy%20-%20Final%20Copy%201.pdf"
+   },
+   {
+    "topic": "Formal bid",
+    "section": "5.B",
+    "page": "25",
+    "text": "Purchases exceeding $100,000 must go through a formal bidding process",
+    "link": "https://up.sandyspringsga.gov/sites/default/files/2025-07/COSS%20Financial%20Management%20Policy%20-%20Final%20Copy%201.pdf"
+   },
+   {
+    "topic": "Who approves",
+    "section": "5.C",
+    "page": "25",
+    "text": "All purchases exceeding $200,000 shall be approved by the City Council.",
+    "link": "https://up.sandyspringsga.gov/sites/default/files/2025-07/COSS%20Financial%20Management%20Policy%20-%20Final%20Copy%201.pdf"
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "6.F",
+    "page": "30",
+    "text": "through a Contract established through Competitive means by the State of Georgia",
+    "link": "https://up.sandyspringsga.gov/sites/default/files/2025-07/COSS%20Financial%20Management%20Policy%20-%20Final%20Copy%201.pdf"
+   },
+   {
+    "topic": "Exceptions",
+    "section": "6.A",
+    "page": "28",
+    "text": "Sole Source Procurement is used when Goods or Services are limited to one source",
+    "link": "https://up.sandyspringsga.gov/sites/default/files/2025-07/COSS%20Financial%20Management%20Policy%20-%20Final%20Copy%201.pdf"
+   },
+   {
+    "topic": "Local preference",
+    "section": "4.B.4",
+    "page": "23",
+    "text": "the City shall purchase locally, when available",
+    "link": "https://up.sandyspringsga.gov/sites/default/files/2025-07/COSS%20Financial%20Management%20Policy%20-%20Final%20Copy%201.pdf"
+   },
+   {
+    "topic": "Federal money",
+    "section": "7.A.3",
+    "page": "31",
+    "text": "Federal and State Procurement policy supersedes City purchasing requirements",
+    "link": "https://up.sandyspringsga.gov/sites/default/files/2025-07/COSS%20Financial%20Management%20Policy%20-%20Final%20Copy%201.pdf"
+   }
+  ],
+  "not_found": [],
+  "documents": [
+   {
+    "title": "Financial Management Policy",
+    "date": "June 17, 2025",
+    "link": "https://up.sandyspringsga.gov/sites/default/files/2025-07/COSS%20Financial%20Management%20Policy%20-%20Final%20Copy%201.pdf",
+    "how": "Read here; opens for anyone"
+   },
+   {
+    "title": "City procurements page",
+    "date": "",
+    "link": "https://sandyspringsga.gov/city-procurements",
+    "how": "Read here; opens for anyone"
+   },
+   {
+    "title": "Procurement portal",
+    "date": "",
+    "link": "https://sandysprings.bonfirehub.com/portal",
+    "how": "Found by search, not opened"
+   }
+  ],
+  "blocked": []
+ },
+ {
+  "metro": "Atlanta-Sandy Springs-Roswell, GA",
+  "agency": "City of Roswell",
+  "type": "city",
+  "county": "Fulton",
+  "state": "GA",
+  "doc_title": "City of Roswell Purchasing Policy",
+  "doc_url": "https://roswellgov.com/home/showpublisheddocument/5290/636282904650430000",
+  "doc_date": "Revised April 2015",
+  "doc_number": "",
+  "read_date": "2026-12-26",
+  "limits": {
+   "no_quote_max": 2500,
+   "formal_from": 75000,
+   "board_above": null,
+   "old": true
+  },
+  "no_quote_limit": "Purchases of $2,500 or less may be made without competition.",
+  "quotes_rule": "$2,500 to $75,000: at least three written quotes where possible. The department agent gets them up to $25,000 and the purchasing agent above that.",
+  "formal_rule": "Above $75,000, the purchasing agent uses a formal procurement process.",
+  "approver": "The City Administrator reviews and approves requisitions above $25,000. The policy sets no dollar line for Mayor and Council.",
+  "coops": "The purchasing agent may buy, without a separate bid, through contracts set up competitively by the State of Georgia, national co-ops and other local governments, when it is in the city's best interest.",
+  "exceptions": "Sole source needs a written justification and approval. Emergency buys need the City Administrator's finding and a written basis from the department head.",
+  "local_preference": "A local vendor's bid wins if it is within two percent of a non-local bid. This does not cover construction, professional services, federally funded projects or online reverse auctions.",
+  "federal_rule": "Federal and state procurement rules override the city's rules on grant buys.",
+  "note": "The policy is from 2015 and may have been replaced. No newer one was found.",
+  "personal_info": false,
+  "copyright": "",
+  "quotes": [
+   {
+    "topic": "No-quote limit",
+    "section": "IV.D",
+    "page": "22",
+    "text": "when the dollar value of the purchase does not exceed $2,500",
+    "link": "https://roswellgov.com/home/showpublisheddocument/5290/636282904650430000"
+   },
+   {
+    "topic": "Quotes",
+    "section": "III",
+    "page": "19",
+    "text": "the purchasing agent shall obtain, where possible, at least three written quotes.",
+    "link": "https://roswellgov.com/home/showpublisheddocument/5290/636282904650430000"
+   },
+   {
+    "topic": "Formal bid",
+    "section": "III",
+    "page": "19",
+    "text": "For goods and services above $75,000, the purchasing agent will use a formal procurement process.",
+    "link": "https://roswellgov.com/home/showpublisheddocument/5290/636282904650430000"
+   },
+   {
+    "topic": "Who approves",
+    "section": "II",
+    "page": "16",
+    "text": "Review and approve all requisitions above $25,000. (City Administrator)",
+    "link": "https://roswellgov.com/home/showpublisheddocument/5290/636282904650430000"
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "IV.E",
+    "page": "22",
+    "text": "The Purchasing Agent may, independent of the requirements of bid process of this article, procure",
+    "link": "https://roswellgov.com/home/showpublisheddocument/5290/636282904650430000"
+   },
+   {
+    "topic": "Exceptions",
+    "section": "IV.C",
+    "page": "21",
+    "text": "when the City Administrator determines that an Emergency Situation exists",
+    "link": "https://roswellgov.com/home/showpublisheddocument/5290/636282904650430000"
+   },
+   {
+    "topic": "Local preference",
+    "section": "Definitions, item 36",
+    "page": "12",
+    "text": "A local vendor's bid will be awarded if the bid is within two percent (2%) of the non-local vendor's bid",
+    "link": "https://roswellgov.com/home/showpublisheddocument/5290/636282904650430000"
+   },
+   {
+    "topic": "Federal money",
+    "section": "V",
+    "page": "23",
+    "text": "Both federal and state procurement policy supersedes City of Roswell's purchasing requirements",
+    "link": "https://roswellgov.com/home/showpublisheddocument/5290/636282904650430000"
+   }
+  ],
+  "not_found": [
+   "A Mayor and Council dollar line",
+   "A policy newer than 2015"
+  ],
+  "documents": [
+   {
+    "title": "City of Roswell Purchasing Policy",
+    "date": "Revised April 2015",
+    "link": "https://roswellgov.com/home/showpublisheddocument/5290/636282904650430000",
+    "how": "Read here; opens for anyone"
+   },
+   {
+    "title": "Purchasing page",
+    "date": "",
+    "link": "https://roswellgov.com/government/departments/finance/purchasing",
+    "how": "Read here; opens for anyone"
+   },
+   {
+    "title": "City document found with the purchasing search, contents not checked",
+    "date": "",
+    "link": "https://roswellgov.com/home/showpublisheddocument/594/637679044573330000",
+    "how": "Found by search, not opened"
+   },
+   {
+    "title": "Justification for other than full and open competition form",
+    "date": "",
+    "link": "https://form.jotform.com/91334585740157",
+    "how": "Found by search, not opened"
+   }
+  ],
+  "blocked": []
+ },
+ {
+  "metro": "Atlanta-Sandy Springs-Roswell, GA",
+  "agency": "City of Johns Creek",
+  "type": "city",
+  "county": "Fulton",
+  "state": "GA",
+  "doc_title": "",
+  "doc_url": "",
+  "doc_date": "",
+  "doc_number": "",
+  "read_date": "2026-12-26",
+  "limits": {
+   "no_quote_max": null,
+   "formal_from": null,
+   "board_above": null,
+   "old": false
+  },
+  "no_quote_limit": "not found: the city site bars Claude, so its purchasing policy was not opened",
+  "quotes_rule": "not found: the city site bars Claude, so its purchasing policy was not opened",
+  "formal_rule": "not found: the city site bars Claude, so its purchasing policy was not opened",
+  "approver": "not found: the city site bars Claude, so its purchasing policy was not opened",
+  "coops": "not found: the city site bars Claude, so its purchasing policy was not opened",
+  "exceptions": "not found: the city site bars Claude, so its purchasing policy was not opened",
+  "local_preference": "not found: the city site bars Claude, so its purchasing policy was not opened",
+  "federal_rule": "not found: the city site bars Claude, so its purchasing policy was not opened",
+  "note": "",
+  "personal_info": false,
+  "copyright": "",
+  "quotes": [],
+  "not_found": [
+   "All limits: city site bars reading"
+  ],
+  "documents": [
+   {
+    "title": "City of Johns Creek Purchasing Policy",
+    "date": "Posted March 2024",
+    "link": "https://johnscreekga.gov/app/uploads/2024/03/purchasing-policy.pdf",
+    "how": "Save by hand: the city's robots file bars Claude"
+   }
+  ],
+  "blocked": [
+   {
+    "link": "https://johnscreekga.gov/app/uploads/2024/03/purchasing-policy.pdf",
+    "reason": "Site robots file names ClaudeBot, Claude-Web and anthropic-ai as barred"
+   }
+  ]
+ },
+ {
+  "metro": "Atlanta-Sandy Springs-Roswell, GA",
+  "agency": "Gwinnett County Public Schools",
+  "type": "school district",
+  "county": "Gwinnett",
+  "state": "GA",
+  "doc_title": "GCPS Purchasing Procedure",
+  "doc_url": "https://www.gcpsk12.org/about-us/divisions-and-teams/business-and-finance/bids-purchasing-opportunities/gcps-purchasing-policy-procedure/purchasing-procedure",
+  "doc_date": "Effective September 8, 2021; last reviewed August 4, 2023",
+  "doc_number": "",
+  "read_date": "2026-12-26",
+  "limits": {
+   "no_quote_max": null,
+   "formal_from": 100000,
+   "board_above": 1000000,
+   "old": false
+  },
+  "no_quote_limit": "No amount is fully free of quotes. Up to $25,000, one or more written or electronic quotes should be obtained.",
+  "quotes_rule": "Up to $25,000: one or more quotes. $25,001 to $100,000: two or more written or electronic quotes.",
+  "formal_rule": "At $100,001 or more, buy from an existing bid or get two or more sealed bids. The procedure says state law requires sealed bids at $100,000 or more.",
+  "approver": "Department heads, principals and cardholders: $5,000 or less. Chief Financial Officer: $100,001 to $500,000. Superintendent: $500,001 to $1,000,000. Board of Education: above $1,000,000.",
+  "coops": "The district may buy from an existing contract or bid of another local, state or federal agency. State of Georgia and GSA contracts are named as sources.",
+  "exceptions": "Textbooks, subscriptions, software and similar listed items need only the Purchasing Director's approval at any amount. A sole source buy stays within normal approval limits. Emergency buys above $1,000,000 may go ahead with the Superintendent's approval and are reported to the Board.",
+  "local_preference": "No local preference appears in the procedure.",
+  "federal_rule": "The procedure covers federal money along with other funds. It gives no separate federal limits.",
+  "note": "The procedure cites a state law figure of $100,000 for sealed bids.",
+  "personal_info": false,
+  "copyright": "",
+  "quotes": [
+   {
+    "topic": "No-quote limit",
+    "section": "Up to $25,000",
+    "page": "not shown",
+    "text": "One or more written or electronic commerce quotations should be obtained",
+    "link": "https://www.gcpsk12.org/about-us/divisions-and-teams/business-and-finance/bids-purchasing-opportunities/gcps-purchasing-policy-procedure/purchasing-procedure"
+   },
+   {
+    "topic": "Quotes",
+    "section": "$25,001 to $100,000",
+    "page": "not shown",
+    "text": "requires two or more written or electronic commerce quotations.",
+    "link": "https://www.gcpsk12.org/about-us/divisions-and-teams/business-and-finance/bids-purchasing-opportunities/gcps-purchasing-policy-procedure/purchasing-procedure"
+   },
+   {
+    "topic": "Formal bid",
+    "section": "$100,001 or more",
+    "page": "not shown",
+    "text": "shall be made from existing bids or upon two or more sealed bids.",
+    "link": "https://www.gcpsk12.org/about-us/divisions-and-teams/business-and-finance/bids-purchasing-opportunities/gcps-purchasing-policy-procedure/purchasing-procedure"
+   },
+   {
+    "topic": "Formal bid",
+    "section": "State law",
+    "page": "not shown",
+    "text": "State law requires competitive sealed bids for purchase of items and construction contracts totaling $100,000 or more.",
+    "link": "https://www.gcpsk12.org/about-us/divisions-and-teams/business-and-finance/bids-purchasing-opportunities/gcps-purchasing-policy-procedure/purchasing-procedure"
+   },
+   {
+    "topic": "Who approves",
+    "section": "Approval limits",
+    "page": "not shown",
+    "text": "exceeding a value of $1,000,000 shall be submitted to the Board for approval.",
+    "link": "https://www.gcpsk12.org/about-us/divisions-and-teams/business-and-finance/bids-purchasing-opportunities/gcps-purchasing-policy-procedure/purchasing-procedure"
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "Existing contracts",
+    "page": "not shown",
+    "text": "Items from an existing contract or bid from another local, state, or federal governmental agency",
+    "link": "https://www.gcpsk12.org/about-us/divisions-and-teams/business-and-finance/bids-purchasing-opportunities/gcps-purchasing-policy-procedure/purchasing-procedure"
+   },
+   {
+    "topic": "Exceptions",
+    "section": "Sole source",
+    "page": "not shown",
+    "text": "Purchases from the only known source or sole distributor may be made within approval limits",
+    "link": "https://www.gcpsk12.org/about-us/divisions-and-teams/business-and-finance/bids-purchasing-opportunities/gcps-purchasing-policy-procedure/purchasing-procedure"
+   }
+  ],
+  "not_found": [],
+  "documents": [
+   {
+    "title": "GCPS Purchasing Procedure",
+    "date": "Last reviewed August 4, 2023",
+    "link": "https://www.gcpsk12.org/about-us/divisions-and-teams/business-and-finance/bids-purchasing-opportunities/gcps-purchasing-policy-procedure/purchasing-procedure",
+    "how": "Read here; opens for anyone"
+   },
+   {
+    "title": "GCPS Purchasing Policy and Procedure page",
+    "date": "",
+    "link": "https://www.gcpsk12.org/about-us/divisions-and-teams/business-and-finance/bids-purchasing-opportunities/gcps-purchasing-policy-procedure",
+    "how": "Found by search, not opened"
+   },
+   {
+    "title": "Instructions and Conditions",
+    "date": "",
+    "link": "https://www.gcpsk12.org/about-us/divisions-and-teams/business-and-finance/bids-purchasing-opportunities/instructions-and-conditions",
+    "how": "Found by search, not opened"
+   },
+   {
+    "title": "Bids and purchasing opportunities page",
+    "date": "",
+    "link": "https://www.gcpsk12.org/about-us/divisions-and-teams/business-and-finance/bids-purchasing-opportunities",
+    "how": "Found by search, not opened"
+   },
+   {
+    "title": "Older policy page",
+    "date": "",
+    "link": "https://data.gwinnett.k12.ga.us/polproc.nsf/WebPages/8525684E004E2C298525826B00531414",
+    "how": "Found by search, not opened"
+   }
+  ],
+  "blocked": []
+ },
+ {
+  "metro": "Atlanta-Sandy Springs-Roswell, GA",
+  "agency": "Cobb County School District",
+  "type": "school district",
+  "county": "Cobb",
+  "state": "GA",
+  "doc_title": "Cobb County School District Purchasing Regulations, FY27",
+  "doc_url": "https://media.cobbk12.org/media/WWWCobb/medialib/purchasingregulationsfy27.2e93e8131493.pdf",
+  "doc_date": "Revised April 2026",
+  "doc_number": "",
+  "read_date": "2026-12-26",
+  "limits": {
+   "no_quote_max": 10000,
+   "formal_from": 100000,
+   "board_above": 200000,
+   "old": false
+  },
+  "no_quote_limit": "Purchases under $10,000 that are not on an existing contract need no multiple quotes.",
+  "quotes_rule": "$10,000 to $99,999.99, not on an existing contract, goes through the quote process.",
+  "formal_rule": "$100,000 or more, not on an existing contract, needs a formal invitation for bids or request for proposals.",
+  "approver": "The Board of Education approves bid and proposal awards above $200,000. Only the Superintendent may commit Board funds to an outside agency.",
+  "coops": "The district may join or use cooperative and piggyback agreements. Buyers compare bid prices with statewide contracts and other government cooperative contracts.",
+  "exceptions": "Sole or single source, and emergencies of unusual and compelling urgency.",
+  "local_preference": "Preference to an in-county vendor is one of the listed factors (section VIII.A.28).",
+  "federal_rule": "With federal money, buys of $10,000 to $250,000 without open competition must cite the right exception. At $250,000 or more a formal solicitation is required.",
+  "note": "",
+  "personal_info": false,
+  "copyright": "",
+  "quotes": [
+   {
+    "topic": "No-quote limit",
+    "section": "VII.A.1",
+    "page": "15",
+    "text": "Purchases less than $10,000 and not already on an existing contract may be accomplished without multiple quotes.",
+    "link": "https://media.cobbk12.org/media/WWWCobb/medialib/purchasingregulationsfy27.2e93e8131493.pdf"
+   },
+   {
+    "topic": "Quotes",
+    "section": "VII.A.2",
+    "page": "15",
+    "text": "Purchases from $10,000 to $99,999.99 and not already on an existing contract",
+    "link": "https://media.cobbk12.org/media/WWWCobb/medialib/purchasingregulationsfy27.2e93e8131493.pdf"
+   },
+   {
+    "topic": "Formal bid",
+    "section": "VII.A.3",
+    "page": "15",
+    "text": "Purchases of $100,000 or more that are not already on an existing contract require Procurement to issue a formal IFB or RFP.",
+    "link": "https://media.cobbk12.org/media/WWWCobb/medialib/purchasingregulationsfy27.2e93e8131493.pdf"
+   },
+   {
+    "topic": "Who approves",
+    "section": "VII.A.3",
+    "page": "15",
+    "text": "Board approval is required for the award of IFBs/RFPs greater than $200,000",
+    "link": "https://media.cobbk12.org/media/WWWCobb/medialib/purchasingregulationsfy27.2e93e8131493.pdf"
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "VIII.E",
+    "page": "33",
+    "text": "may participate in, sponsor, conduct, or administer a cooperative/piggyback purchasing agreement",
+    "link": "https://media.cobbk12.org/media/WWWCobb/medialib/purchasingregulationsfy27.2e93e8131493.pdf"
+   },
+   {
+    "topic": "Exceptions",
+    "section": "VII.B.1",
+    "page": "16",
+    "text": "Sole/Single Source Purchase - When supplies or services are readily available from one responsible source.",
+    "link": "https://media.cobbk12.org/media/WWWCobb/medialib/purchasingregulationsfy27.2e93e8131493.pdf"
+   },
+   {
+    "topic": "Local preference",
+    "section": "VIII.A.28",
+    "page": "28",
+    "text": "Preference to an in-county vendor;",
+    "link": "https://media.cobbk12.org/media/WWWCobb/medialib/purchasingregulationsfy27.2e93e8131493.pdf"
+   },
+   {
+    "topic": "Federal money",
+    "section": "VII.A.4.c",
+    "page": "15",
+    "text": "Purchases at the Simplified Acquisition Threshold of $250,000 or more require a formal solicitation",
+    "link": "https://media.cobbk12.org/media/WWWCobb/medialib/purchasingregulationsfy27.2e93e8131493.pdf"
+   }
+  ],
+  "not_found": [],
+  "documents": [
+   {
+    "title": "Purchasing Regulations, FY27",
+    "date": "Revised April 2026",
+    "link": "https://media.cobbk12.org/media/WWWCobb/medialib/purchasingregulationsfy27.2e93e8131493.pdf",
+    "how": "Read here; opens for anyone"
+   },
+   {
+    "title": "Purchasing Regulations, earlier edition",
+    "date": "",
+    "link": "https://media.cobbk12.org/media/WWWCobb/medialib/purchasingregulations.6949cc99573.pdf",
+    "how": "Found by search, not opened"
+   },
+   {
+    "title": "How to do business: vendor handbook FY24",
+    "date": "",
+    "link": "https://media.cobbk12.org/media/WWWCobb/medialib/howtodobizvendorhandbook-fy24.55a4a699888.pdf",
+    "how": "Found by search, not opened"
+   },
+   {
+    "title": "Procurement newsletter 2025",
+    "date": "2025",
+    "link": "https://media.cobbk12.org/media/WWWCobb/medialib/2025-newsletter.06446f109887.pdf",
+    "how": "Found by search, not opened"
+   }
+  ],
+  "blocked": []
+ },
+ {
+  "metro": "Atlanta-Sandy Springs-Roswell, GA",
+  "agency": "DeKalb County School District",
+  "type": "school district",
+  "county": "DeKalb",
+  "state": "GA",
+  "doc_title": "Doing Business with DeKalb County School District (vendor seminar)",
+  "doc_url": "https://dekalbschoolsga.blob.core.windows.net/wpcontent/2024/10/2024-Oct-11-2024-Vendor-Seminar-Presentation-Doing-Business-w-DCSD-Final.pdf",
+  "doc_date": "October 11, 2024",
+  "doc_number": "",
+  "read_date": "2026-12-26",
+  "limits": {
+   "no_quote_max": 5000,
+   "formal_from": 100000,
+   "board_above": 100000,
+   "old": false
+  },
+  "no_quote_limit": "The slides start quotes at $5,000.01, so buys of $5,000 or less fall below the quote range.",
+  "quotes_rule": "$5,000.01 to $99,999.99 needs two written quotes.",
+  "formal_rule": "$100,000 or more goes through a written competitive sealed bid or a competitive request for proposals (Board Policy DJE).",
+  "approver": "Full solicitations of $100,000 or more must be approved by the Board. Long independent contractor agreements above $50,000 also need Board approval.",
+  "coops": "not found in the vendor slides",
+  "exceptions": "not found in the vendor slides",
+  "local_preference": "not found in the vendor slides",
+  "federal_rule": "not found in the vendor slides",
+  "note": "Taken from vendor slides that cite Board Policy DJE. The slides have no page numbers. The policy itself was not found by search.",
+  "personal_info": true,
+  "copyright": "",
+  "quotes": [
+   {
+    "topic": "Quotes",
+    "section": "Slide: Purchasing Goods and Services",
+    "page": "not shown",
+    "text": "$5,000.01 to $99,999.99 - must have 2 written quotes.",
+    "link": "https://dekalbschoolsga.blob.core.windows.net/wpcontent/2024/10/2024-Oct-11-2024-Vendor-Seminar-Presentation-Doing-Business-w-DCSD-Final.pdf"
+   },
+   {
+    "topic": "Formal bid",
+    "section": "Slide: Bids and Solicitations",
+    "page": "not shown",
+    "text": "$100,000.00 or more shall be awarded through a written competitive sealed bid process.",
+    "link": "https://dekalbschoolsga.blob.core.windows.net/wpcontent/2024/10/2024-Oct-11-2024-Vendor-Seminar-Presentation-Doing-Business-w-DCSD-Final.pdf"
+   },
+   {
+    "topic": "Who approves",
+    "section": "Slide: Full Solicitation Process - $100,000+",
+    "page": "not shown",
+    "text": "Must be approved by the Board.",
+    "link": "https://dekalbschoolsga.blob.core.windows.net/wpcontent/2024/10/2024-Oct-11-2024-Vendor-Seminar-Presentation-Doing-Business-w-DCSD-Final.pdf"
+   },
+   {
+    "topic": "Who approves",
+    "section": "Slide: Contracts",
+    "page": "not shown",
+    "text": "Over $50,000 must be approved by Board at monthly meeting and prepared two months ahead.",
+    "link": "https://dekalbschoolsga.blob.core.windows.net/wpcontent/2024/10/2024-Oct-11-2024-Vendor-Seminar-Presentation-Doing-Business-w-DCSD-Final.pdf"
+   }
+  ],
+  "not_found": [
+   "Board Policy DJE itself",
+   "Co-op rules",
+   "Federal rules"
+  ],
+  "documents": [
+   {
+    "title": "Doing Business vendor seminar 2024",
+    "date": "October 11, 2024",
+    "link": "https://dekalbschoolsga.blob.core.windows.net/wpcontent/2024/10/2024-Oct-11-2024-Vendor-Seminar-Presentation-Doing-Business-w-DCSD-Final.pdf",
+    "how": "Read here; opens for anyone"
+   },
+   {
+    "title": "Doing Business vendor seminar 2023",
+    "date": "October 13, 2023",
+    "link": "https://dekalbschoolsga.blob.core.windows.net/wpcontent/2023/10/Oct-13-23-Seminar-Presentation-Doing-Business-with-DeKalb-County-School-District.pdf",
+    "how": "Found by search, not opened"
+   },
+   {
+    "title": "District purchasing page",
+    "date": "",
+    "link": "https://www.dekalbschoolsga.org/?p=36814",
+    "how": "Found by search, not opened"
+   }
+  ],
+  "blocked": []
+ },
+ {
+  "metro": "Atlanta-Sandy Springs-Roswell, GA",
+  "agency": "Metropolitan Atlanta Rapid Transit Authority (MARTA)",
+  "type": "transit",
+  "county": "Fulton",
+  "state": "GA",
+  "doc_title": "MARTA Procurement Procedure Manual",
+  "doc_url": "https://itsmarta.com/uploadedFiles/Procurement%20Procedure%20Manual%20-%20Updated%207.14.26%20REV%203.0.1%20New.pdf",
+  "doc_date": "July 14, 2026 (Rev. 4.0 on the cover)",
+  "doc_number": "",
+  "read_date": "2026-12-26",
+  "limits": {
+   "no_quote_max": null,
+   "formal_from": 200000,
+   "board_above": null,
+   "old": false
+  },
+  "no_quote_limit": "not found: the manual has a micro-purchase procedure (section 11.1), but the part that could be read stops before it",
+  "quotes_rule": "Small purchases are services, supplies, equipment and materials that do not exceed $200,000. MARTA sends requests for quotes to recommended vendors for these.",
+  "formal_rule": "Above the $200,000 small purchase threshold, formal methods apply: advertised sealed bids or proposals. The bid site says solicitations above $100,000 are advertised.",
+  "approver": "The Board of Directors or the General Manager/CEO, or a delegate, awards contracts. Dollar limits are in a separate Delegations of Authority document, which was not found.",
+  "coops": "State contracts and GSA schedules can be used. The manual covers state and local government purchasing schedules in section 12.6, which was past the part that could be read. Such buys do not need a pre-solicitation notice (section 4.2.1).",
+  "exceptions": "Sole source and single source buys need a justification memorandum approved by Legal Services. Emergency buys are in section 12.5, past the part that could be read.",
+  "local_preference": "not found in the part that could be read",
+  "federal_rule": "Purchases must meet the Federal Transit Administration's master agreement and federal grant rules (2 CFR 200). Notices follow what the funding source requires.",
+  "note": "Three copies of the manual are posted. The file named 10.2.26 REV 3.5 shows an issue date of June 5, 2026 inside, so the July 14, 2026 file is cited here. All three give $200,000. Bid site: https://martabid.marta.net/Default.aspx",
+  "personal_info": false,
+  "copyright": "",
+  "quotes": [
+   {
+    "topic": "Quotes",
+    "section": "Definitions, Small Purchases",
+    "page": "not shown",
+    "text": "Services, supplies, equipment and material procurements which do not exceed $200,000, the small purchase threshold.",
+    "link": "https://itsmarta.com/uploadedFiles/Procurement%20Procedure%20Manual%20-%20Updated%207.14.26%20REV%203.0.1%20New.pdf"
+   },
+   {
+    "topic": "Quotes",
+    "section": "Home page",
+    "page": "not shown",
+    "text": "For solicitations less than $200K",
+    "link": "https://martabid.marta.net/Default.aspx"
+   },
+   {
+    "topic": "Formal bid",
+    "section": "Home page",
+    "page": "not shown",
+    "text": "For solicitations greater than $100K",
+    "link": "https://martabid.marta.net/Default.aspx"
+   },
+   {
+    "topic": "Who approves",
+    "section": "Definitions, Award",
+    "page": "not shown",
+    "text": "The action by the Board of Directors or the General Manager/CEO, or his/her delegate",
+    "link": "https://itsmarta.com/uploadedFiles/Procurement%20Procedure%20Manual%20-%20Updated%207.14.26%20REV%203.0.1%20New.pdf"
+   },
+   {
+    "topic": "Exceptions",
+    "section": "Definitions, Sole Source Contract",
+    "page": "not shown",
+    "text": "A Justification memorandum is required and must be approved by Legal Services.",
+    "link": "https://itsmarta.com/uploadedFiles/Procurement%20Procedure%20Manual%20-%20Updated%207.14.26%20REV%203.0.1%20New.pdf"
+   },
+   {
+    "topic": "Federal money",
+    "section": "1.3(B)",
+    "page": "not shown",
+    "text": "by periodic review of the FTA Master Agreement and 2 CFR 200.",
+    "link": "https://itsmarta.com/uploadedFiles/Procurement%20Procedure%20Manual%20-%20Updated%207.14.26%20REV%203.0.1%20New.pdf"
+   }
+  ],
+  "not_found": [
+   "Micro-purchase limit",
+   "Board dollar line (Delegations of Authority)",
+   "Local preference"
+  ],
+  "documents": [
+   {
+    "title": "Procurement Procedure Manual, July 14, 2026",
+    "date": "July 14, 2026",
+    "link": "https://itsmarta.com/uploadedFiles/Procurement%20Procedure%20Manual%20-%20Updated%207.14.26%20REV%203.0.1%20New.pdf",
+    "how": "Read here; opens for anyone"
+   },
+   {
+    "title": "Procurement Procedure Manual, file named 10.2.26 REV 3.5",
+    "date": "File dated October 2, 2026",
+    "link": "https://itsmarta.com/uploadedFiles/Procurement-Procedure-Manual-Updated-10.2.26-REV-3.5.pdf",
+    "how": "Read here; opens for anyone"
+   },
+   {
+    "title": "Procurement Procedure Manual, June 5, 2026",
+    "date": "June 5, 2026",
+    "link": "https://itsmarta.com/uploadedfiles/Procurement-Procedure-Manual-Updated-6.5.26-REV-3.0.pdf",
+    "how": "Read here; opens for anyone"
+   },
+   {
+    "title": "Contracts and Procurement Procedure Manual, Rev. 9",
+    "date": "September 3, 2020",
+    "link": "https://itsmarta.com/uploadedfiles/MARTA%20CPM%20Procedure%20Manual%20-%20Updated%2009-03-2020%20-%20REV%209.pdf",
+    "how": "Read here; opens for anyone"
+   },
+   {
+    "title": "Bid Protest Procedures",
+    "date": "",
+    "link": "https://itsmarta.com/uploadedfiles/Bid%20Protest%20Procedure.pdf",
+    "how": "Found by search, not opened"
+   },
+   {
+    "title": "MARTA bid site",
+    "date": "",
+    "link": "https://martabid.marta.net/Default.aspx",
+    "how": "Read here; opens for anyone"
+   },
+   {
+    "title": "Code of Ethics",
+    "date": "October 10, 2024",
+    "link": "https://www.itsmarta.com/uploadedFiles/More/About_MARTA/Code%20of%20Ethics%2010-10-24.pdf",
+    "how": "Found by search, not opened"
+   },
+   {
+    "title": "Contractor Conflict of Interest Guidance",
+    "date": "",
+    "link": "https://itsmarta.com/uploadedFiles/MARTA%20Contractor%20Conflict%20of%20Interest%20Guidance.pdf",
+    "how": "Found by search, not opened"
+   }
+  ],
+  "blocked": []
+ },
+ {
+  "metro": "Atlanta-Sandy Springs-Roswell, GA",
+  "agency": "Cherokee County",
+  "type": "county",
+  "county": "Cherokee",
+  "state": "GA",
+  "doc_title": "Ordinance Update: Changes to County Procurement Practices",
+  "doc_url": "https://cherokeecountyga.gov/Procurement/_resources//Procurement-Ordinance-Changes-100K-and-Federal-Grants186.pdf",
+  "doc_date": "February 9, 2022",
+  "doc_number": "",
+  "read_date": "2026-12-26",
+  "limits": {
+   "no_quote_max": null,
+   "formal_from": 100000,
+   "board_above": 25000,
+   "old": true
+  },
+  "no_quote_limit": "No amount is fully free of quotes. Up to $2,500, one quote and a check that the price is reasonable.",
+  "quotes_rule": "Above $2,500: three quotes, with award to the lowest-priced firm that can do the work.",
+  "formal_rule": "Large purchases, which need the formal process, start above $100,000. It was above $25,000 before 2022. Procurement still manages proposals, engineering and construction above $25,000.",
+  "approver": "The Board of Commissioners approves actions above $25,000.",
+  "coops": "not found in the two documents read",
+  "exceptions": "not found in the two documents read",
+  "local_preference": "not found in the two documents read",
+  "federal_rule": "Purchases with federal grants take a 48-item checklist, two extra forms and extra terms and conditions, handled by Procurement.",
+  "note": "An older vendor slide deck (March 2021) still shows $1,500 for three quotes and $25,000 for formal bids. The 2022 update is newer and is used here. Older deck: https://cherokeecountyga.gov/Procurement/_resources//Doing-Business-with-Cherokee-County-Power-Point-Rev0321.pdf",
+  "personal_info": false,
+  "copyright": "",
+  "quotes": [
+   {
+    "topic": "No-quote limit",
+    "section": "Micro-Procurements",
+    "page": "not shown",
+    "text": "Is $2,500, 1 quote, reasonable assessment of pricing required",
+    "link": "https://cherokeecountyga.gov/Procurement/_resources//Procurement-Ordinance-Changes-100K-and-Federal-Grants186.pdf"
+   },
+   {
+    "topic": "Quotes",
+    "section": "Micro-Procurements",
+    "page": "not shown",
+    "text": ">$2,500, 3 quotes and award to the lowest priced quoting organization",
+    "link": "https://cherokeecountyga.gov/Procurement/_resources//Procurement-Ordinance-Changes-100K-and-Federal-Grants186.pdf"
+   },
+   {
+    "topic": "Formal bid",
+    "section": "Large Procurement",
+    "page": "not shown",
+    "text": "Is Over $100,000.",
+    "link": "https://cherokeecountyga.gov/Procurement/_resources//Procurement-Ordinance-Changes-100K-and-Federal-Grants186.pdf"
+   },
+   {
+    "topic": "Who approves",
+    "section": "Large Procurement",
+    "page": "not shown",
+    "text": "BOC Still Approves actions >$25,000",
+    "link": "https://cherokeecountyga.gov/Procurement/_resources//Procurement-Ordinance-Changes-100K-and-Federal-Grants186.pdf"
+   }
+  ],
+  "not_found": [
+   "Procurement ordinance text itself",
+   "Co-op rules",
+   "Local preference"
+  ],
+  "documents": [
+   {
+    "title": "Ordinance Update: Changes to County Procurement Practices",
+    "date": "February 9, 2022",
+    "link": "https://cherokeecountyga.gov/Procurement/_resources//Procurement-Ordinance-Changes-100K-and-Federal-Grants186.pdf",
+    "how": "Read here; opens for anyone"
+   },
+   {
+    "title": "Doing Business with Cherokee County",
+    "date": "March 2021",
+    "link": "https://cherokeecountyga.gov/Procurement/_resources//Doing-Business-with-Cherokee-County-Power-Point-Rev0321.pdf",
+    "how": "Read here; opens for anyone"
+   },
+   {
+    "title": "Standard solicitation terms and forms",
+    "date": "January 13, 2023",
+    "link": "https://cherokeecountyga.gov/Procurement/_resources//Cherokee-County-Standard-Solicitation-TCs-FormsRev-1132023.pdf",
+    "how": "Found by search, not opened"
+   },
+   {
+    "title": "Standard solicitation terms and forms, earlier",
+    "date": "March 1, 2021",
+    "link": "https://cherokeecountyga.gov/Procurement/_resources/Cherokee-County-Standard-Solicitation-TCs-Formsupdated-03012021.pdf",
+    "how": "Found by search, not opened"
+   },
+   {
+    "title": "Supplier Code of Ethical Conduct",
+    "date": "June 8, 2017",
+    "link": "https://cherokeecountyga.gov/Procurement/_resources/documents/Vendor-Resources/SupplierCodeofEthicalConductApproved06082017.pdf",
+    "how": "Found by search, not opened"
+   },
+   {
+    "title": "Procurement terms and conditions page",
+    "date": "",
+    "link": "https://cherokeega.com/Procurement/Procurement-Terms-Conditions",
+    "how": "Found by search, not opened"
+   }
+  ],
+  "blocked": []
+ },
+ {
+  "metro": "Atlanta-Sandy Springs-Roswell, GA",
+  "agency": "Forsyth County",
+  "type": "county",
+  "county": "Forsyth",
+  "state": "GA",
+  "doc_title": "Forsyth County Procurement Policies and Procedures",
+  "doc_url": "https://forsythco.com/DepartmentsOffices/Procurement/PoliciesProcedures",
+  "doc_date": "April 28, 2015; vendor handbook updated October 1, 2019",
+  "doc_number": "",
+  "read_date": "2026-12-26",
+  "limits": {
+   "no_quote_max": 2500,
+   "formal_from": 50000,
+   "board_above": 50000,
+   "old": true
+  },
+  "no_quote_limit": "$2,500 or less has no formal quote rule. Procurement staff use their judgment on the source.",
+  "quotes_rule": "$2,500 to $10,000: at least two verbal quotes. $10,000 to $50,000: written quotes from three bidders.",
+  "formal_rule": "$50,000 or more goes through competitive sealed bids.",
+  "approver": "The Board of Commissioners approves purchases of $50,000 or greater. The Procurement Department makes the award below that. Sheriff purchases are handled separately.",
+  "coops": "State contracts are available to the county but not mandatory. They need no Board approval when used to justify a source.",
+  "exceptions": "The Board reviews sole source buys of $35,000 or more. Emergency buys of $15,000 or more need Board ratification.",
+  "local_preference": "Only for tied bids: the award goes to the Forsyth County bidder if just one of the tied bidders is local. Otherwise a coin toss.",
+  "federal_rule": "The county may depart from its procedures when a federal or state grant condition requires it.",
+  "note": "The policy is from 2015 and the handbook from 2019. The policy says over $50,000 and the handbook says $50,000 or greater for the Board line. Handbook: https://forsythco.com/DepartmentsOffices/Procurement/Handbook",
+  "personal_info": false,
+  "copyright": "",
+  "quotes": [
+   {
+    "topic": "No-quote limit",
+    "section": "Handbook",
+    "page": "not shown",
+    "text": "the Procurement staff will use its best judgment as to source.",
+    "link": "https://forsythco.com/DepartmentsOffices/Procurement/Handbook"
+   },
+   {
+    "topic": "Quotes",
+    "section": "Handbook",
+    "page": "not shown",
+    "text": "purchases of goods and services between $10,000 and $50,000",
+    "link": "https://forsythco.com/DepartmentsOffices/Procurement/Handbook"
+   },
+   {
+    "topic": "Formal bid",
+    "section": "Sealed bids",
+    "page": "not shown",
+    "text": "Any commodity which is expected to cost $50,000 or more shall be acquired through the competitive sealed bid process",
+    "link": "https://forsythco.com/DepartmentsOffices/Procurement/PoliciesProcedures"
+   },
+   {
+    "topic": "Who approves",
+    "section": "Board approval",
+    "page": "not shown",
+    "text": "All procurements in excess of $50,000 will be presented to the Board of Commissioners for approval prior to award",
+    "link": "https://forsythco.com/DepartmentsOffices/Procurement/PoliciesProcedures"
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "State contracts",
+    "page": "not shown",
+    "text": "These contracts are available to counties for use but are not mandatory.",
+    "link": "https://forsythco.com/DepartmentsOffices/Procurement/PoliciesProcedures"
+   },
+   {
+    "topic": "Exceptions",
+    "section": "Sole source",
+    "page": "not shown",
+    "text": "The Board of Commissioners shall review all sole source purchases where cost is $35,000 or greater",
+    "link": "https://forsythco.com/DepartmentsOffices/Procurement/PoliciesProcedures"
+   },
+   {
+    "topic": "Local preference",
+    "section": "Tied bids",
+    "page": "not shown",
+    "text": "the bid shall be awarded to the Forsyth County bidder if only one",
+    "link": "https://forsythco.com/DepartmentsOffices/Procurement/PoliciesProcedures"
+   },
+   {
+    "topic": "Federal money",
+    "section": "Grant conditions",
+    "page": "not shown",
+    "text": "if required as a condition to receiving funds from the government of the United Sates or the State of Georgia",
+    "link": "https://forsythco.com/DepartmentsOffices/Procurement/PoliciesProcedures"
+   }
+  ],
+  "not_found": [],
+  "documents": [
+   {
+    "title": "Procurement Policies and Procedures",
+    "date": "April 28, 2015",
+    "link": "https://forsythco.com/DepartmentsOffices/Procurement/PoliciesProcedures",
+    "how": "Read here; opens for anyone"
+   },
+   {
+    "title": "Procurement Handbook for vendors",
+    "date": "October 1, 2019",
+    "link": "https://forsythco.com/DepartmentsOffices/Procurement/Handbook",
+    "how": "Read here; opens for anyone"
+   },
+   {
+    "title": "Procurement page",
+    "date": "",
+    "link": "https://www.forsythco.com/DepartmentsOffices/Procurement",
+    "how": "Found by search, not opened"
+   }
+  ],
+  "blocked": []
+ },
+ {
+  "metro": "Atlanta-Sandy Springs-Roswell, GA",
+  "agency": "Douglas County",
+  "type": "county",
+  "county": "Douglas",
+  "state": "GA",
+  "doc_title": "Douglas County Purchasing Department, General Information",
+  "doc_url": "https://douglascountyga.gov/DocumentCenter/View/1185",
+  "doc_date": "January 2017",
+  "doc_number": "",
+  "read_date": "2026-12-26",
+  "limits": {
+   "no_quote_max": null,
+   "formal_from": 50000,
+   "board_above": 50000,
+   "old": true
+  },
+  "no_quote_limit": "No amount is free of quotes. $0 to $1,000 needs one quote.",
+  "quotes_rule": "$1,001 to about $1,500: three telephone or written quotes. $1,501 to $25,000: three written quotes. $25,001 to $50,000: three written quotes answering a county request for quotes.",
+  "formal_rule": "$50,001 and over needs sealed bids or proposals.",
+  "approver": "Up to $2,500: Purchasing Director. Up to $10,000: County Administrator or one Commissioner. $10,000 to $24,999.99: County Administrator with one or more Commissioners, or three Commissioners. $25,000 to $50,000: County Administrator and three Commissioners. $50,001 and over: a majority of three Commissioners after bidding.",
+  "coops": "not found in this guide",
+  "exceptions": "Sole source needs the Purchasing Director, the County Attorney, and the County Administrator or Commissioners for the dollar level.",
+  "local_preference": "not found in this guide",
+  "federal_rule": "not found in this guide",
+  "note": "The guide is from 2017. It lists $1,501 in two quote bands.",
+  "personal_info": false,
+  "copyright": "",
+  "quotes": [
+   {
+    "topic": "Quotes",
+    "section": "At-A-Glance, item 2",
+    "page": "not shown",
+    "text": "three written quotes",
+    "link": "https://douglascountyga.gov/DocumentCenter/View/1185"
+   },
+   {
+    "topic": "Formal bid",
+    "section": "At-A-Glance, item 2e",
+    "page": "not shown",
+    "text": "Sealed Bids/Proposals",
+    "link": "https://douglascountyga.gov/DocumentCenter/View/1185"
+   },
+   {
+    "topic": "Exceptions",
+    "section": "At-A-Glance, item 4",
+    "page": "not shown",
+    "text": "Purchasing Director, County Attorney",
+    "link": "https://douglascountyga.gov/DocumentCenter/View/1185"
+   }
+  ],
+  "not_found": [
+   "Co-op rules",
+   "Local preference",
+   "Federal rules"
+  ],
+  "documents": [
+   {
+    "title": "Purchasing Department General Information",
+    "date": "January 2017",
+    "link": "https://douglascountyga.gov/DocumentCenter/View/1185",
+    "how": "Read here; opens for anyone"
+   },
+   {
+    "title": "Adopted Revisions to the Purchasing Section of the Code of Ordinances",
+    "date": "January 6, 2009",
+    "link": "https://douglascountyga.gov/DocumentCenter/View/1958/01-06-2009-Adopted-Revisions-to-the-Purchasing-Section-of-the-Code-of-Ordinances-PDF",
+    "how": "Found by search, not opened"
+   },
+   {
+    "title": "Second county purchasing document",
+    "date": "",
+    "link": "https://douglascountyga.gov/DocumentCenter/View/765",
+    "how": "Found by search, not opened"
+   }
+  ],
+  "blocked": []
+ },
+ {
+  "metro": "Atlanta-Sandy Springs-Roswell, GA",
+  "agency": "Barrow County",
+  "type": "county",
+  "county": "Barrow",
+  "state": "GA",
+  "doc_title": "Barrow County Purchasing and Procurement Policy",
+  "doc_url": "https://barrowga.org/251/Purchasing-Policy-PDF",
+  "doc_date": "April 25, 2023",
+  "doc_number": "",
+  "read_date": "2026-12-26",
+  "limits": {
+   "no_quote_max": null,
+   "formal_from": 25000,
+   "board_above": 25000,
+   "old": false
+  },
+  "no_quote_limit": "Below $3,000, buy from an approved vendor on telephone or informal written quotes. The policy names no amount that needs no quote at all.",
+  "quotes_rule": "$3,000 to $24,999.99: written quotes from at least two approved vendors.",
+  "formal_rule": "$25,000 or more needs a competitive sealed bid or proposal.",
+  "approver": "The County Manager approves contracts under $25,000. The Board of Commissioners approves $25,000 or more.",
+  "coops": "State of Georgia contracts are available to the county but not mandatory.",
+  "exceptions": "The purchasing office may name an item sole source and must keep the reasons on file. In an emergency the County Manager has unlimited spending authority to manage it.",
+  "local_preference": "On bids of $25,000 or more, a local vendor within four percent of the lowest bid may be offered the chance to match it.",
+  "federal_rule": "Engineering contracts with federal highway money follow a qualifications-based process where price may not be scored (Appendix A).",
+  "note": "",
+  "personal_info": false,
+  "copyright": "",
+  "quotes": [
+   {
+    "topic": "Quotes",
+    "section": "1-7(3)",
+    "page": "4-5",
+    "text": "written quotations from at least two approved vendors must be submitted",
+    "link": "https://barrowga.org/251/Purchasing-Policy-PDF"
+   },
+   {
+    "topic": "No-quote limit",
+    "section": "1-7(2)",
+    "page": "4",
+    "text": "Small purchases with a value of less than $3,000.00 may be made from approved vendors",
+    "link": "https://barrowga.org/251/Purchasing-Policy-PDF"
+   },
+   {
+    "topic": "Formal bid",
+    "section": "1-7(4)",
+    "page": "5",
+    "text": "shall be subject to competitive sealed bid or competitive sealed proposal",
+    "link": "https://barrowga.org/251/Purchasing-Policy-PDF"
+   },
+   {
+    "topic": "Who approves",
+    "section": "1-8(4)",
+    "page": "7",
+    "text": "Contracts of $25,000.00 or more must be approved by the Board of Commissioners",
+    "link": "https://barrowga.org/251/Purchasing-Policy-PDF"
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "1-7(1)(a)",
+    "page": "4",
+    "text": "These contracts are available to Barrow County for use but are not mandatory.",
+    "link": "https://barrowga.org/251/Purchasing-Policy-PDF"
+   },
+   {
+    "topic": "Exceptions",
+    "section": "1-11",
+    "page": "7",
+    "text": "The purchasing office shall be authorized to designate any item as a sole source item.",
+    "link": "https://barrowga.org/251/Purchasing-Policy-PDF"
+   },
+   {
+    "topic": "Local preference",
+    "section": "1-20(2)",
+    "page": "10",
+    "text": "does not exceed four percent (4%) more than the lowest responsive and responsible bidder",
+    "link": "https://barrowga.org/251/Purchasing-Policy-PDF"
+   },
+   {
+    "topic": "Federal money",
+    "section": "Appendix A, III(B)",
+    "page": "13",
+    "text": "Price shall not be used as a factor in the evaluation, ranking, and selection phase.",
+    "link": "https://barrowga.org/251/Purchasing-Policy-PDF"
+   }
+  ],
+  "not_found": [],
+  "documents": [
+   {
+    "title": "Purchasing and Procurement Policy",
+    "date": "April 25, 2023",
+    "link": "https://barrowga.org/251/Purchasing-Policy-PDF",
+    "how": "Read here; opens for anyone"
+   }
+  ],
+  "blocked": []
+ },
+ {
+  "metro": "Atlanta-Sandy Springs-Roswell, GA",
+  "agency": "City of Brookhaven",
+  "type": "city",
+  "county": "DeKalb",
+  "state": "GA",
+  "doc_title": "City of Brookhaven Purchasing Policy",
+  "doc_url": "https://www.brookhavenga.gov/sites/default/files/fileattachments/finance/page/2311/cob-_purchasing_policy_revised_march2020.pdf",
+  "doc_date": "Revised March 2020",
+  "doc_number": "",
+  "read_date": "2026-12-26",
+  "limits": {
+   "no_quote_max": 2500,
+   "formal_from": 50000,
+   "board_above": 50000,
+   "old": true
+  },
+  "no_quote_limit": "Below $2,500 there is no competitive process. The department director approves.",
+  "quotes_rule": "$2,500 to $9,999: informal quotes from at least three suppliers. $10,000 to $49,999: written quotes from at least three suppliers.",
+  "formal_rule": "Solicitations above $50,000 need the formal sealed bid process.",
+  "approver": "$10,000 to $49,999: City Manager or Chief Financial Officer. Above $50,000: Mayor and Council.",
+  "coops": "The city may buy without advertising or bidding from cooperative, federal, state and county contracts that were competitively bid. The contract number and co-op name go on the requisition, and normal approval limits still apply. All vehicles are bought on the Georgia statewide contract. U.S. Communities and DeKalb County are given as examples.",
+  "exceptions": "Sole source needs a written statement, with Mayor and Council approval above $50,000. Emergency buys up to $50,000 need the City Manager's prior approval. Above that, Council affirms them at its next meeting.",
+  "local_preference": "The city gives reasonable preference to goods made in Georgia. No city vendor preference was seen.",
+  "federal_rule": "Federal and state grant rules override the city's rules when grant money is used.",
+  "note": "",
+  "personal_info": false,
+  "copyright": "",
+  "quotes": [
+   {
+    "topic": "No-quote limit",
+    "section": "Purchasing Thresholds",
+    "page": "10",
+    "text": "These purchases do not require a competitive bid process.",
+    "link": "https://www.brookhavenga.gov/sites/default/files/fileattachments/finance/page/2311/cob-_purchasing_policy_revised_march2020.pdf"
+   },
+   {
+    "topic": "Quotes",
+    "section": "Purchasing Thresholds",
+    "page": "10",
+    "text": "Written quotes from at least three (3) suppliers are required.",
+    "link": "https://www.brookhavenga.gov/sites/default/files/fileattachments/finance/page/2311/cob-_purchasing_policy_revised_march2020.pdf"
+   },
+   {
+    "topic": "Formal bid",
+    "section": "The Formal Sealed Bid Process",
+    "page": "15",
+    "text": "The Formal Sealed Bid process is required for all solicitations with a value greater than $50,000",
+    "link": "https://www.brookhavenga.gov/sites/default/files/fileattachments/finance/page/2311/cob-_purchasing_policy_revised_march2020.pdf"
+   },
+   {
+    "topic": "Who approves",
+    "section": "Purchasing Thresholds",
+    "page": "11",
+    "text": "the bid award recommendation must be approved by the Mayor and Council.",
+    "link": "https://www.brookhavenga.gov/sites/default/files/fileattachments/finance/page/2311/cob-_purchasing_policy_revised_march2020.pdf"
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "Cooperative Procurement",
+    "page": "12",
+    "text": "Purchases under these contracts may be made without public advertisement or competitive bidding",
+    "link": "https://www.brookhavenga.gov/sites/default/files/fileattachments/finance/page/2311/cob-_purchasing_policy_revised_march2020.pdf"
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "Cooperative Procurement",
+    "page": "12",
+    "text": "All vehicles will be purchased using the Georgia Statewide Contract.",
+    "link": "https://www.brookhavenga.gov/sites/default/files/fileattachments/finance/page/2311/cob-_purchasing_policy_revised_march2020.pdf"
+   },
+   {
+    "topic": "Exceptions",
+    "section": "Sole Source",
+    "page": "13",
+    "text": "Approval is required by Mayor and Council for all purchases over $50,000.00.",
+    "link": "https://www.brookhavenga.gov/sites/default/files/fileattachments/finance/page/2311/cob-_purchasing_policy_revised_march2020.pdf"
+   },
+   {
+    "topic": "Local preference",
+    "section": "State Purchasing",
+    "page": "23",
+    "text": "the City of Brookhaven will give, to a reasonable extent, preference to supplies, materials, equipment",
+    "link": "https://www.brookhavenga.gov/sites/default/files/fileattachments/finance/page/2311/cob-_purchasing_policy_revised_march2020.pdf"
+   },
+   {
+    "topic": "Federal money",
+    "section": "Federal and State Funding",
+    "page": "26",
+    "text": "Both federal and state procurement supersedes the purchasing requirements of the City",
+    "link": "https://www.brookhavenga.gov/sites/default/files/fileattachments/finance/page/2311/cob-_purchasing_policy_revised_march2020.pdf"
+   }
+  ],
+  "not_found": [],
+  "documents": [
+   {
+    "title": "City of Brookhaven Purchasing Policy",
+    "date": "Revised March 2020",
+    "link": "https://www.brookhavenga.gov/sites/default/files/fileattachments/finance/page/2311/cob-_purchasing_policy_revised_march2020.pdf",
+    "how": "Read here; opens for anyone"
+   },
+   {
+    "title": "Purchasing card policy",
+    "date": "October 17, 2015",
+    "link": "https://www.brookhavenga.gov/sites/default/files/fileattachments/transparency/page/20331/brookhaven_pcardpolicyapproved10172015.pdf",
+    "how": "Found by search, not opened"
+   },
+   {
+    "title": "Purchasing page",
+    "date": "",
+    "link": "https://brookhavenga.gov/finance/page/purchasing",
+    "how": "Found by search, not opened"
+   }
+  ],
+  "blocked": []
+ },
+ {
+  "metro": "Atlanta-Sandy Springs-Roswell, GA",
+  "agency": "Atlanta Regional Commission",
+  "type": "regional council",
+  "county": "Fulton",
+  "state": "GA",
+  "doc_title": "Purchasing and Procurement Policy",
+  "doc_url": "https://procurement.atlantaregional.org/wp-content/uploads/2026/01/Purchasing-Procurement-Policy.pdf",
+  "doc_date": "Effective May 1, 2018; revised July 1, 2021",
+  "doc_number": "",
+  "read_date": "2026-12-26",
+  "limits": {
+   "no_quote_max": 5000,
+   "formal_from": null,
+   "board_above": null,
+   "old": true
+  },
+  "no_quote_limit": "$5,000 or below follows the accounts payable procedures, with no competition step described.",
+  "quotes_rule": "Ordinary goods from $5,000.01 to $25,000 follow the purchasing guidelines. The number of quotes was not found.",
+  "formal_rule": "not found: goods above $25,000 follow separate contracting guidelines, which were not in this document",
+  "approver": "A Group Executive or Center Director authorizes ordinary goods in the purchasing band. The Executive Director runs the policy. No Board dollar line is given.",
+  "coops": "A purchasing card may be used above $5,000 only when buying from a State Contract or after a competitive process. No wider co-op rule was found.",
+  "exceptions": "Sole source is described as a noncompetitive process that must meet reasons set out in policy. Those reasons were not listed.",
+  "local_preference": "State or local geographic preference may not be used in evaluating bids, except where federal law requires or encourages it.",
+  "federal_rule": "Grantor requirements override the consultant and subgrant procedures. The policy lists costs that federal funds may not cover.",
+  "note": "",
+  "personal_info": false,
+  "copyright": "",
+  "quotes": [
+   {
+    "topic": "No-quote limit",
+    "section": "Part I",
+    "page": "4",
+    "text": "$ 5,000.00 or below in value shall comply with the Accounts Payable procedures.",
+    "link": "https://procurement.atlantaregional.org/wp-content/uploads/2026/01/Purchasing-Procurement-Policy.pdf"
+   },
+   {
+    "topic": "Quotes",
+    "section": "Part I",
+    "page": "4",
+    "text": "The purchase of ordinary goods between $ 5,000.01 and $ 25,000.00.",
+    "link": "https://procurement.atlantaregional.org/wp-content/uploads/2026/01/Purchasing-Procurement-Policy.pdf"
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "Chapter II, Part II, item 4",
+    "page": "11",
+    "text": "from a State Contract",
+    "link": "https://procurement.atlantaregional.org/wp-content/uploads/2026/01/Purchasing-Procurement-Policy.pdf"
+   },
+   {
+    "topic": "Local preference",
+    "section": "Part VI, Section Two",
+    "page": "8",
+    "text": "state or local geographic preferences in evaluating bids",
+    "link": "https://procurement.atlantaregional.org/wp-content/uploads/2026/01/Purchasing-Procurement-Policy.pdf"
+   },
+   {
+    "topic": "Federal money",
+    "section": "Part I",
+    "page": "4",
+    "text": "shall be superseded by any grantor requirements.",
+    "link": "https://procurement.atlantaregional.org/wp-content/uploads/2026/01/Purchasing-Procurement-Policy.pdf"
+   }
+  ],
+  "not_found": [
+   "Contracting guidelines above $25,000",
+   "Board dollar line"
+  ],
+  "documents": [
+   {
+    "title": "Purchasing and Procurement Policy",
+    "date": "Revised July 1, 2021",
+    "link": "https://procurement.atlantaregional.org/wp-content/uploads/2026/01/Purchasing-Procurement-Policy.pdf",
+    "how": "Read here; opens for anyone"
+   },
+   {
+    "title": "Procurement transparency page",
+    "date": "",
+    "link": "https://procurement.atlantaregional.org/about/",
+    "how": "Found by search, not opened"
+   },
+   {
+    "title": "Procurement Department page",
+    "date": "",
+    "link": "https://atlantaregional.org/about-arc/procurement-department/",
+    "how": "Found by search, not opened"
+   },
+   {
+    "title": "ARC contract requirements",
+    "date": "",
+    "link": "https://atlantaregional.org/wp-content/uploads/arc-contract-requirements.pdf",
+    "how": "Found by search, not opened"
+   },
+   {
+    "title": "Disadvantaged Business Enterprise program plan 2025, draft",
+    "date": "2025",
+    "link": "https://cdn.atlantaregional.org/wp-content/uploads/arc-dbe-program-plan-2025-draft2.pdf",
+    "how": "Found by search, not opened"
+   },
+   {
+    "title": "Standards of ethical conduct, draft",
+    "date": "",
+    "link": "https://cdn.atlantaregional.org/wp-content/uploads/standards-of-ethical-conduct-draft-1.pdf",
+    "how": "Found by search, not opened"
+   }
+  ],
+  "blocked": []
+ },
+ {
+  "metro": "Atlanta-Sandy Springs-Roswell, GA",
+  "agency": "Housing Authority of the City of Atlanta (Atlanta Housing)",
+  "type": "housing",
+  "county": "Fulton",
+  "state": "GA",
+  "doc_title": "Amended and Restated Statement of Corporate Policies",
+  "doc_url": "https://www.atlantahousing.org/wp-content/uploads/2020/07/Exhibit-26-11-A-Amended-and-Restated-SCP-March-2026-Clean.pdf",
+  "doc_date": "March 25, 2026",
+  "doc_number": "",
+  "read_date": "2026-12-26",
+  "limits": {
+   "no_quote_max": null,
+   "formal_from": null,
+   "board_above": null,
+   "old": false
+  },
+  "no_quote_limit": "not found: searched for the procurement policy; the Statement of Corporate Policies does not give buying limits in the part read",
+  "quotes_rule": "not found, same search",
+  "formal_rule": "not found, same search",
+  "approver": "For housing partners and investments, the Board of Commissioners approves the selection before a commitment is issued. No dollar line for ordinary buying was found.",
+  "coops": "not found",
+  "exceptions": "For assisted housing partners, the authority may change its selection process and pick a partner without a competitive solicitation.",
+  "local_preference": "not found",
+  "federal_rule": "not found",
+  "note": "This document covers housing partners and assistance, not ordinary purchasing.",
+  "personal_info": false,
+  "copyright": "",
+  "quotes": [
+   {
+    "topic": "Who approves",
+    "section": "2.3",
+    "page": "18",
+    "text": "Upon approval of a selected opportunity by the AH Board of Commissioners",
+    "link": "https://www.atlantahousing.org/wp-content/uploads/2020/07/Exhibit-26-11-A-Amended-and-Restated-SCP-March-2026-Clean.pdf"
+   },
+   {
+    "topic": "Exceptions",
+    "section": "2.3",
+    "page": "18",
+    "text": "Alternatively, AH may, in its discretion, modify its selection process",
+    "link": "https://www.atlantahousing.org/wp-content/uploads/2020/07/Exhibit-26-11-A-Amended-and-Restated-SCP-March-2026-Clean.pdf"
+   }
+  ],
+  "not_found": [
+   "Procurement policy",
+   "All buying limits"
+  ],
+  "documents": [
+   {
+    "title": "Statement of Corporate Policies",
+    "date": "March 25, 2026",
+    "link": "https://www.atlantahousing.org/wp-content/uploads/2020/07/Exhibit-26-11-A-Amended-and-Restated-SCP-March-2026-Clean.pdf",
+    "how": "Read here; opens for anyone"
+   }
+  ],
+  "blocked": []
+ },
+ {
+  "metro": "Atlanta-Sandy Springs-Roswell, GA",
+  "agency": "Grady Health System (Fulton-DeKalb Hospital Authority)",
+  "type": "hospital",
+  "county": "Fulton",
+  "state": "GA",
+  "doc_title": "Supplier page",
+  "doc_url": "https://www.gradyhealth.org/suppliers/",
+  "doc_date": "",
+  "doc_number": "",
+  "read_date": "2026-12-26",
+  "limits": {
+   "no_quote_max": null,
+   "formal_from": null,
+   "board_above": null,
+   "old": false
+  },
+  "no_quote_limit": "not found: two searches; the supplier page gives no buying limits",
+  "quotes_rule": "not found, same search",
+  "formal_rule": "not found, same search",
+  "approver": "not found, same search",
+  "coops": "not found, same search",
+  "exceptions": "not found, same search",
+  "local_preference": "No bid preference is stated. The page encourages suppliers to get small or local business certifications.",
+  "federal_rule": "not found",
+  "note": "Suppliers must register with the hospital's credentialing service before they can be used.",
+  "personal_info": false,
+  "copyright": "",
+  "quotes": [
+   {
+    "topic": "Local preference",
+    "section": "Supplier page",
+    "page": "not shown",
+    "text": "we encourage suppliers who qualify for small or local business certifications to acquire them",
+    "link": "https://www.gradyhealth.org/suppliers/"
+   }
+  ],
+  "not_found": [
+   "Procurement policy",
+   "All buying limits"
+  ],
+  "documents": [
+   {
+    "title": "Supplier page",
+    "date": "",
+    "link": "https://www.gradyhealth.org/suppliers/",
+    "how": "Read here; opens for anyone"
+   },
+   {
+    "title": "Terms and Conditions",
+    "date": "",
+    "link": "https://www.gradyhealth.org/wp-content/uploads/GHS-Terms-and-Conditions.pdf",
+    "how": "Found by search, not opened"
+   },
+   {
+    "title": "Grady Project Manual, Volume 2",
+    "date": "",
+    "link": "https://www.gradyhealth.org/wp-content/uploads/2019/03/Grady-Project-Manual-Vol.-2.pdf",
+    "how": "Found by search, not opened"
+   },
+   {
+    "title": "Grady Project Manual, Volume 4",
+    "date": "",
+    "link": "https://www.gradyhealth.org/wp-content/uploads/Grady-Project-Manual-Vol.-4.pdf",
+    "how": "Found by search, not opened"
+   }
+  ],
+  "blocked": []
+ },
+ {
+  "metro": "Atlanta-Sandy Springs-Roswell, GA",
+  "agency": "City of Marietta",
+  "type": "city",
+  "county": "Cobb",
+  "state": "GA",
+  "doc_title": "Proposals and Bids page",
+  "doc_url": "https://mariettaga.gov/365/Proposals-Bids",
+  "doc_date": "Notice effective August 1, 2024",
+  "doc_number": "",
+  "read_date": "2026-12-26",
+  "limits": {
+   "no_quote_max": null,
+   "formal_from": null,
+   "board_above": null,
+   "old": false
+  },
+  "no_quote_limit": "not found: the city's purchasing pages give no dollar limits and no policy came up in search",
+  "quotes_rule": "not found, same search",
+  "formal_rule": "not found, same search",
+  "approver": "not found, same search",
+  "coops": "not found, same search",
+  "exceptions": "not found, same search",
+  "local_preference": "not found, same search",
+  "federal_rule": "not found",
+  "note": "The city has posted its solicitations on BidNet Direct since August 1, 2024.",
+  "personal_info": false,
+  "copyright": "",
+  "quotes": [],
+  "not_found": [
+   "Purchasing policy",
+   "All buying limits"
+  ],
+  "documents": [
+   {
+    "title": "Proposals and Bids page",
+    "date": "",
+    "link": "https://mariettaga.gov/365/Proposals-Bids",
+    "how": "Read here; opens for anyone"
+   },
+   {
+    "title": "E-procurement announcement and instructions",
+    "date": "2024",
+    "link": "https://mariettaga.gov/DocumentCenter/View/16489",
+    "how": "Found by search, not opened"
+   },
+   {
+    "title": "Purchasing Division frequently asked questions",
+    "date": "",
+    "link": "https://mariettaga.gov/372/Purchasing-Division-FAQs",
+    "how": "Found by search, not opened"
+   },
+   {
+    "title": "Vendor Registration",
+    "date": "",
+    "link": "https://mariettaga.gov/360/Vendor-Registration",
+    "how": "Found by search, not opened"
+   }
+  ],
+  "blocked": []
+ },
+ {
+  "metro": "Atlanta-Sandy Springs-Roswell, GA",
+  "agency": "State Road and Tollway Authority (SRTA)",
+  "type": "toll road",
+  "county": "Fulton",
+  "state": "GA",
+  "doc_title": "SRTA Procurement Policy",
+  "doc_url": "https://srta.ga.gov/wp-content/uploads/2026/02/State-Road-and-Tollway-Authority-SRTA-Procurement-Policy.pdf",
+  "doc_date": "Undated; posted February 2026",
+  "doc_number": "",
+  "read_date": "2026-12-26",
+  "limits": {
+   "no_quote_max": 10000,
+   "formal_from": 250000,
+   "board_above": null,
+   "old": false
+  },
+  "no_quote_limit": "$10,000 or less may be bought without competitive quotes.",
+  "quotes_rule": "Above $10,000 and up to $250,000: price quotes from at least two qualified sources.",
+  "formal_rule": "Above $250,000 is a large purchase. Sealed bids are the preferred method for construction above that figure.",
+  "approver": "The Executive Director approves large purchases in writing. Division directors may sign contracts under $100,000. The policy gives no Board dollar line.",
+  "coops": "State of Georgia contracts may be used but are not required. Staff must explain why if they skip one. Piggybacking on another government's contract is allowed with conditions, including prior written approval of the agency that issued it.",
+  "exceptions": "Sole source needs a justification signed by the Executive Director. Emergency buys are exempt from competitive bids. Poor planning is not a reason.",
+  "local_preference": "The policy has no local preference.",
+  "federal_rule": "The policy covers state money and state money mixed with federal money. Some sole source rules differ when no federal money is involved.",
+  "note": "A state authority based in Atlanta that runs the metro area's toll lanes.",
+  "personal_info": false,
+  "copyright": "",
+  "quotes": [
+   {
+    "topic": "No-quote limit",
+    "section": "3.1(c)",
+    "page": "13",
+    "text": "SRTA may acquire products and services valued at $10,000 or less without obtaining competitive quotations.",
+    "link": "https://srta.ga.gov/wp-content/uploads/2026/02/State-Road-and-Tollway-Authority-SRTA-Procurement-Policy.pdf"
+   },
+   {
+    "topic": "Quotes",
+    "section": "3.2(c)",
+    "page": "13",
+    "text": "Price or rate quotations must be obtained from at least two (2) qualified sources.",
+    "link": "https://srta.ga.gov/wp-content/uploads/2026/02/State-Road-and-Tollway-Authority-SRTA-Procurement-Policy.pdf"
+   },
+   {
+    "topic": "Formal bid",
+    "section": "3.3(a)",
+    "page": "14",
+    "text": "Large purchases are those purchases of products and services that cost greater than $250,000.",
+    "link": "https://srta.ga.gov/wp-content/uploads/2026/02/State-Road-and-Tollway-Authority-SRTA-Procurement-Policy.pdf"
+   },
+   {
+    "topic": "Who approves",
+    "section": "3.3(b)",
+    "page": "14",
+    "text": "Large purchases must be approved in writing by the SRTA Executive Director.",
+    "link": "https://srta.ga.gov/wp-content/uploads/2026/02/State-Road-and-Tollway-Authority-SRTA-Procurement-Policy.pdf"
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "2.2(b)",
+    "page": "8",
+    "text": "SRTA is not required to purchase from State contracts",
+    "link": "https://srta.ga.gov/wp-content/uploads/2026/02/State-Road-and-Tollway-Authority-SRTA-Procurement-Policy.pdf"
+   },
+   {
+    "topic": "Exceptions",
+    "section": "3.10(a)(2)",
+    "page": "19",
+    "text": "When SRTA requires products or services available from only one responsible source",
+    "link": "https://srta.ga.gov/wp-content/uploads/2026/02/State-Road-and-Tollway-Authority-SRTA-Procurement-Policy.pdf"
+   },
+   {
+    "topic": "Federal money",
+    "section": "1.3",
+    "page": "4",
+    "text": "State funds or a combination of State and federal funds (if applicable).",
+    "link": "https://srta.ga.gov/wp-content/uploads/2026/02/State-Road-and-Tollway-Authority-SRTA-Procurement-Policy.pdf"
+   }
+  ],
+  "not_found": [],
+  "documents": [
+   {
+    "title": "SRTA Procurement Policy",
+    "date": "Posted February 2026",
+    "link": "https://srta.ga.gov/wp-content/uploads/2026/02/State-Road-and-Tollway-Authority-SRTA-Procurement-Policy.pdf",
+    "how": "Read here; opens for anyone"
+   },
+   {
+    "title": "Atlanta-region Transit Link Authority procurement policy",
+    "date": "February 6, 2019",
+    "link": "https://atltransit.ga.gov/wp-content/uploads/2019/04/ATL-Procurement-Policy-Clean-2-6-19.pdf",
+    "how": "Found by search, not opened"
+   }
+  ],
+  "blocked": []
+ },
+ {
+  "metro": "Atlanta-Sandy Springs-Roswell, GA",
+  "agency": "City of Dunwoody",
+  "type": "city",
+  "county": "DeKalb",
+  "state": "GA",
+  "doc_title": "",
+  "doc_url": "",
+  "doc_date": "",
+  "doc_number": "",
+  "read_date": "2026-12-26",
+  "limits": {
+   "no_quote_max": null,
+   "formal_from": null,
+   "board_above": null,
+   "old": false
+  },
+  "no_quote_limit": "not found: search returned solicitations that refer to a City of Dunwoody Purchasing Policy, but not the policy",
+  "quotes_rule": "not found, same search",
+  "formal_rule": "not found, same search",
+  "approver": "not found, same search",
+  "coops": "not found, same search",
+  "exceptions": "not found, same search",
+  "local_preference": "not found, same search",
+  "federal_rule": "not found",
+  "note": "",
+  "personal_info": false,
+  "copyright": "",
+  "quotes": [],
+  "not_found": [
+   "City of Dunwoody Purchasing Policy",
+   "All buying limits"
+  ],
+  "documents": [
+   {
+    "title": "RFQ 24-05 HVAC replacement (refers to the city purchasing policy)",
+    "date": "September 2024",
+    "link": "https://www.dunwoodyga.gov/home/showpublisheddocument/3577/638604547909570000",
+    "how": "Read here; opens for anyone"
+   },
+   {
+    "title": "City document found with the purchasing search, contents not checked",
+    "date": "",
+    "link": "https://www.dunwoodyga.gov/home/showpublisheddocument/1421/637502340004670000",
+    "how": "Found by search, not opened"
+   },
+   {
+    "title": "City document found with the purchasing search, contents not checked (2)",
+    "date": "",
+    "link": "https://www.dunwoodyga.gov/home/showpublisheddocument/4209/638983367249170000",
+    "how": "Found by search, not opened"
+   },
+   {
+    "title": "City document found with the purchasing search, contents not checked (3)",
+    "date": "",
+    "link": "https://dunwoodyga.gov/home/showpublisheddocument/2106/637795880791600000",
+    "how": "Found by search, not opened"
+   }
+  ],
+  "blocked": []
+ },
+ {
+  "metro": "Atlanta-Sandy Springs-Roswell, GA",
+  "agency": "City of Stonecrest",
+  "type": "city",
+  "county": "DeKalb",
+  "state": "GA",
+  "doc_title": "Purchasing Policy of the City of Stonecrest",
+  "doc_url": "https://www.stonecrestga.gov/DocumentCenter/View/1165/Purchasing-Policy-3-24-25-PDF",
+  "doc_date": "Revised March 10, 2025",
+  "doc_number": "",
+  "read_date": "2026-12-26",
+  "limits": {
+   "no_quote_max": null,
+   "formal_from": 50000,
+   "board_above": 50000,
+   "old": false
+  },
+  "no_quote_limit": "Below $5,000 no purchase order is needed, but staff should still get at least one verbal or written quote.",
+  "quotes_rule": "$5,000 to $9,999.99: three quotes. $10,000 to $49,999.99: an informal solicitation run by Procurement.",
+  "formal_rule": "$50,000 and above needs a full solicitation package.",
+  "approver": "Below $5,000: Department Director. $5,000 to $49,999.99: Department Director, Finance Director as needed, and the Procurement Official. $50,000 and above: City Council.",
+  "coops": "Piggyback and cooperative buys are allowed. A piggyback above the City Manager's award authority needs City Council approval.",
+  "exceptions": "Sole source is allowed when only one source can meet the need. Emergencies are sudden events that need immediate action. The Procurement Official may waive the quote rule on a written justification.",
+  "local_preference": "Only for tied bids: goods made in Georgia, then a bidder with an office in the city.",
+  "federal_rule": "Federal and state procurement rules override the city's rules.",
+  "note": "The policy table says three verbal quotes for $5,000 to $9,999.99, while its text says three written quotes. Reading stopped part way because the file is long.",
+  "personal_info": false,
+  "copyright": "",
+  "quotes": [
+   {
+    "topic": "No-quote limit",
+    "section": "V(2)(A)",
+    "page": "28",
+    "text": "Within this threshold amount, End Users can obtain at least one quote/estimate/proposal written or verbal.",
+    "link": "https://www.stonecrestga.gov/DocumentCenter/View/1165/Purchasing-Policy-3-24-25-PDF"
+   },
+   {
+    "topic": "Quotes",
+    "section": "V(2)(B)",
+    "page": "28",
+    "text": "A minimum of three written quotes/estimates/proposals are required.",
+    "link": "https://www.stonecrestga.gov/DocumentCenter/View/1165/Purchasing-Policy-3-24-25-PDF"
+   },
+   {
+    "topic": "Formal bid",
+    "section": "VI(2)",
+    "page": "31",
+    "text": "Purchases from $50,000 and greater a Solicitation Request Package is required.",
+    "link": "https://www.stonecrestga.gov/DocumentCenter/View/1165/Purchasing-Policy-3-24-25-PDF"
+   },
+   {
+    "topic": "Who approves",
+    "section": "V",
+    "page": "30",
+    "text": "City Council must approve the purchase.",
+    "link": "https://www.stonecrestga.gov/DocumentCenter/View/1165/Purchasing-Policy-3-24-25-PDF"
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "V",
+    "page": "27",
+    "text": "Piggyback Purchases exceeding the City Manager award authority will require City Council approval.",
+    "link": "https://www.stonecrestga.gov/DocumentCenter/View/1165/Purchasing-Policy-3-24-25-PDF"
+   },
+   {
+    "topic": "Local preference",
+    "section": "VI(2)(A)(18)(iii)",
+    "page": "37",
+    "text": "a tie Bidder having an office within the limits of the City would be recommended to the City Council.",
+    "link": "https://www.stonecrestga.gov/DocumentCenter/View/1165/Purchasing-Policy-3-24-25-PDF"
+   },
+   {
+    "topic": "Federal money",
+    "section": "V(2)(F)",
+    "page": "30",
+    "text": "Both federal and state procurement supersedes the purchasing requirements of the City.",
+    "link": "https://www.stonecrestga.gov/DocumentCenter/View/1165/Purchasing-Policy-3-24-25-PDF"
+   }
+  ],
+  "not_found": [],
+  "documents": [
+   {
+    "title": "Purchasing Policy",
+    "date": "March 10, 2025",
+    "link": "https://www.stonecrestga.gov/DocumentCenter/View/1165/Purchasing-Policy-3-24-25-PDF",
+    "how": "Read here; opens for anyone"
+   }
+  ],
+  "blocked": []
+ },
+ {
+  "metro": "Atlanta-Sandy Springs-Roswell, GA",
+  "agency": "City of Smyrna",
+  "type": "city",
+  "county": "Cobb",
+  "state": "GA",
+  "doc_title": "City of Smyrna Purchasing page",
+  "doc_url": "https://www.smyrnaga.gov/departments/departments/finance/purchasing",
+  "doc_date": "",
+  "doc_number": "",
+  "read_date": "2026-12-26",
+  "limits": {
+   "no_quote_max": 5000,
+   "formal_from": 100000,
+   "board_above": 100000,
+   "old": false
+  },
+  "no_quote_limit": "The quote rule starts at $5,000, so smaller buys fall below it.",
+  "quotes_rule": "$5,000 to $99,999.99 needs at least three quotes, unless a competitive price is available from a state, county or cooperative contract.",
+  "formal_rule": "Above $100,000 needs a competitive sealed bid process.",
+  "approver": "Mayor and Council approve awards above $100,000.",
+  "coops": "State, county and cooperative contracts may be used in place of three quotes when the price is competitive.",
+  "exceptions": "not found on the page",
+  "local_preference": "The city has a Local Supplier Preference Policy with a certification form. The percentage was not found.",
+  "federal_rule": "not found on the page",
+  "note": "",
+  "personal_info": false,
+  "copyright": "",
+  "quotes": [
+   {
+    "topic": "Quotes",
+    "section": "Purchasing page",
+    "page": "not shown",
+    "text": "All purchases between $5,000 - $99,999.99 require a minimum of three quotes",
+    "link": "https://www.smyrnaga.gov/departments/departments/finance/purchasing"
+   },
+   {
+    "topic": "Formal bid",
+    "section": "Purchasing page",
+    "page": "not shown",
+    "text": "Purchases over $100,000 require a competitive sealed bid process and awards are approved by Mayor and Council.",
+    "link": "https://www.smyrnaga.gov/departments/departments/finance/purchasing"
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "Purchasing page",
+    "page": "not shown",
+    "text": "unless the product or service can be purchased at a competitive price from state, county, or cooperative contracts.",
+    "link": "https://www.smyrnaga.gov/departments/departments/finance/purchasing"
+   }
+  ],
+  "not_found": [
+   "Direct link to the Smyrna Purchasing Policy, which the page names",
+   "Local preference percentage"
+  ],
+  "documents": [
+   {
+    "title": "Purchasing page",
+    "date": "",
+    "link": "https://www.smyrnaga.gov/departments/departments/finance/purchasing",
+    "how": "Read here; opens for anyone"
+   },
+   {
+    "title": "Bids and proposals archive",
+    "date": "",
+    "link": "https://www.smyrnaga.gov/departments/departments/finance/purchasing/bids-proposals-archive",
+    "how": "Found by search, not opened"
+   }
+  ],
+  "blocked": []
+ },
+ {
+  "metro": "Atlanta-Sandy Springs-Roswell, GA",
+  "agency": "Fayette County",
+  "type": "county",
+  "county": "Fayette",
+  "state": "GA",
+  "doc_title": "Fayette County Purchasing page",
+  "doc_url": "https://fayettecountyga.gov/departments/purchasing/index.php",
+  "doc_date": "",
+  "doc_number": "",
+  "read_date": "2026-12-26",
+  "limits": {
+   "no_quote_max": null,
+   "formal_from": null,
+   "board_above": null,
+   "old": false
+  },
+  "no_quote_limit": "not found: the purchasing page gives no dollar limits",
+  "quotes_rule": "not found, same page",
+  "formal_rule": "not found, same page",
+  "approver": "not found, same page",
+  "coops": "not found, same page",
+  "exceptions": "not found, same page",
+  "local_preference": "not found, same page",
+  "federal_rule": "not found",
+  "note": "",
+  "personal_info": false,
+  "copyright": "",
+  "quotes": [],
+  "not_found": [
+   "Purchasing policy",
+   "All buying limits"
+  ],
+  "documents": [
+   {
+    "title": "Purchasing page",
+    "date": "",
+    "link": "https://fayettecountyga.gov/departments/purchasing/index.php",
+    "how": "Read here; opens for anyone"
+   },
+   {
+    "title": "Procedures Governing Vendor Protests",
+    "date": "",
+    "link": "https://fayettecountyga.gov/Documents/Departments/Purchasing/VendorProtestProcedures.pdf",
+    "how": "Found by search, not opened"
+   },
+   {
+    "title": "Federal grants: procurement of recovered materials",
+    "date": "",
+    "link": "https://fayettecountyga.gov/Documents/Departments/Purchasing/uniform-administrative-requirements.pdf",
+    "how": "Found by search, not opened"
+   },
+   {
+    "title": "Vendors page",
+    "date": "",
+    "link": "https://fayettecountyga.gov/purchasing/vendors",
+    "how": "Found by search, not opened"
+   }
+  ],
+  "blocked": []
+ },
+ {
+  "metro": "Atlanta-Sandy Springs-Roswell, GA",
+  "agency": "Fulton County Schools",
+  "type": "school district",
+  "county": "Fulton",
+  "state": "GA",
+  "doc_title": "Contracting Department page",
+  "doc_url": "https://www.fultonschools.org/contracting",
+  "doc_date": "",
+  "doc_number": "",
+  "read_date": "2026-12-26",
+  "limits": {
+   "no_quote_max": null,
+   "formal_from": null,
+   "board_above": null,
+   "old": false
+  },
+  "no_quote_limit": "not found on the contracting page; Board Policy DJE is linked but was not opened",
+  "quotes_rule": "not found, same reason",
+  "formal_rule": "not found, same reason",
+  "approver": "not found, same reason",
+  "coops": "not found, same reason",
+  "exceptions": "not found, same reason",
+  "local_preference": "not found, same reason",
+  "federal_rule": "not found, same reason",
+  "note": "",
+  "personal_info": false,
+  "copyright": "",
+  "quotes": [],
+  "not_found": [
+   "Limits in Board Policy DJE"
+  ],
+  "documents": [
+   {
+    "title": "Contracting Department page",
+    "date": "",
+    "link": "https://www.fultonschools.org/contracting",
+    "how": "Read here; opens for anyone"
+   },
+   {
+    "title": "Board Policy DJE: Purchasing",
+    "date": "",
+    "link": "https://www.boarddocs.com/ga/fcss/Board.nsf/goto?open&id=8SNQ8B680B92#",
+    "how": "Found by search, not opened"
+   },
+   {
+    "title": "Annual Contracts",
+    "date": "",
+    "link": "https://www.fultonschools.org/fs/resource-manager/view/bcda27b2-860a-4f5d-a4e4-19bf81b3f6da",
+    "how": "Found by search, not opened"
+   },
+   {
+    "title": "Purchase Order Terms and Conditions",
+    "date": "",
+    "link": "https://www.fultonschools.org/fs/resource-manager/view/d06688c4-efc1-4742-b454-232c1604a045",
+    "how": "Found by search, not opened"
+   }
+  ],
+  "blocked": []
+ },
+ {
+  "metro": "Atlanta-Sandy Springs-Roswell, GA",
+  "agency": "Housing Authority of DeKalb County",
+  "type": "housing",
+  "county": "DeKalb",
+  "state": "GA",
+  "doc_title": "HADC Procurement Policy (federally funded)",
+  "doc_url": "http://www.dekalbhousing.org/pdfs/hadc_procurement_policy.pdf",
+  "doc_date": "November 17, 2010",
+  "doc_number": "Resolution 4646",
+  "read_date": "2026-12-26",
+  "limits": {
+   "no_quote_max": 2000,
+   "formal_from": 100000,
+   "board_above": null,
+   "old": true
+  },
+  "no_quote_limit": "Purchases of $2,000 or less use the micro-purchase procedure.",
+  "quotes_rule": "Above $2,000 and up to $100,000: at least three quotes.",
+  "formal_rule": "Contracts above the $100,000 small purchase threshold use sealed bids or another formal method.",
+  "approver": "The Executive Director approves purchase orders from $25,001 to $250,000. The Board of Commissioners pre-approves procurement actions; its exact dollar line should be checked in the policy (page 14).",
+  "coops": "The authority may enter into state or local cooperative or intergovernmental agreements to buy.",
+  "exceptions": "Sole source is allowed only when competition is not feasible. Emergencies must seriously threaten public health, welfare or safety.",
+  "local_preference": "Geographic restrictions are not allowed unless federal law requires or encourages them.",
+  "federal_rule": "This is the policy for federal money. It follows HUD rules in force in 2010 (24 CFR 85.36). A separate policy covers non-federal money.",
+  "note": "The policy is from 2010 and rests on federal limits that have since changed.",
+  "personal_info": false,
+  "copyright": "",
+  "quotes": [
+   {
+    "topic": "No-quote limit",
+    "section": "Micro Purchase Procedures",
+    "page": "4",
+    "text": "For any purchases not exceeding $2,000, the HADC will use the micro purchase procedure.",
+    "link": "http://www.dekalbhousing.org/pdfs/hadc_procurement_policy.pdf"
+   },
+   {
+    "topic": "Quotes",
+    "section": "Small Purchase Procedures",
+    "page": "4",
+    "text": "Under small purchase procedures, the HADC shall obtain a minimum of three (3) quotes.",
+    "link": "http://www.dekalbhousing.org/pdfs/hadc_procurement_policy.pdf"
+   },
+   {
+    "topic": "Formal bid",
+    "section": "Sealed Bids",
+    "page": "4",
+    "text": "Sealed bidding shall be used for all contracts that exceed the small purchase threshold",
+    "link": "http://www.dekalbhousing.org/pdfs/hadc_procurement_policy.pdf"
+   },
+   {
+    "topic": "Who approves",
+    "section": "Purchase Orders",
+    "page": "3",
+    "text": "$25,001.00 - $250,000.00 Executive Director",
+    "link": "http://www.dekalbhousing.org/pdfs/hadc_procurement_policy.pdf"
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "Cooperative Purchasing",
+    "page": "8",
+    "text": "The HADC may enter into State and/or local cooperative or intergovernmental agreements",
+    "link": "http://www.dekalbhousing.org/pdfs/hadc_procurement_policy.pdf"
+   }
+  ],
+  "not_found": [
+   "Exact Board dollar line"
+  ],
+  "documents": [
+   {
+    "title": "Procurement Policy, federally funded",
+    "date": "November 17, 2010",
+    "link": "http://www.dekalbhousing.org/pdfs/hadc_procurement_policy.pdf",
+    "how": "Read here; opens for anyone"
+   },
+   {
+    "title": "Procurement Policy, non-federal funds",
+    "date": "",
+    "link": "http://www.dekalbhousing.org/pdfs/hadc_procurement_policy_nonfederal.pdf",
+    "how": "Found by search, not opened"
+   },
+   {
+    "title": "Doing Business with HADC",
+    "date": "",
+    "link": "https://www.dekalbhousing.org/about-us/doing-business-with-hadc.php",
+    "how": "Read here; opens for anyone"
+   },
+   {
+    "title": "Section 3 Guide",
+    "date": "",
+    "link": "https://www.dekalbhousing.org/uploads/About-Us/Doing-Business-with-HADC/Manuals-and-Forms/HADC_Section%203%20Guide_appendices.pdf",
+    "how": "Found by search, not opened"
+   }
+  ],
+  "blocked": []
+ },
+ {
+  "metro": "Atlanta-Sandy Springs-Roswell, GA",
+  "agency": "Rockdale County",
+  "type": "county",
+  "county": "Rockdale",
+  "state": "GA",
+  "doc_title": "",
+  "doc_url": "",
+  "doc_date": "",
+  "doc_number": "",
+  "read_date": "2026-12-26",
+  "limits": {
+   "no_quote_max": null,
+   "formal_from": null,
+   "board_above": null,
+   "old": false
+  },
+  "no_quote_limit": "not found: the county site bars Claude",
+  "quotes_rule": "not found: the county site bars Claude",
+  "formal_rule": "not found: the county site bars Claude",
+  "approver": "not found: the county site bars Claude",
+  "coops": "not found: the county site bars Claude",
+  "exceptions": "not found: the county site bars Claude",
+  "local_preference": "not found: the county site bars Claude",
+  "federal_rule": "not found: the county site bars Claude",
+  "note": "",
+  "personal_info": false,
+  "copyright": "",
+  "quotes": [],
+  "not_found": [
+   "All limits: county site bars reading"
+  ],
+  "documents": [
+   {
+    "title": "County policies page",
+    "date": "",
+    "link": "https://rockdalecountyga.gov/county-policies",
+    "how": "Save by hand: its robots file bars Claude"
+   },
+   {
+    "title": "Procurement division bid opportunities",
+    "date": "",
+    "link": "https://rockdalecountyga.gov/procurement-division-bid-opportunities",
+    "how": "Save by hand: its robots file bars Claude"
+   },
+   {
+    "title": "Equal Business Opportunity presentation",
+    "date": "July 2024",
+    "link": "https://rockdalecountyga.gov/wp-content/uploads/2024/07/EBO-Power-Point-Presentation.pdf",
+    "how": "Save by hand: its robots file bars Claude"
+   }
+  ],
+  "blocked": [
+   {
+    "link": "https://rockdalecountyga.gov/county-policies",
+    "reason": "Site robots file names ClaudeBot, anthropic-ai and Claude-Web as barred"
+   }
+  ]
+ }
+]

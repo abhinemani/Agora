@@ -1,0 +1,64 @@
+{
+ "rows": [
+  [
+   "Connecticut",
+   "Cities and towns",
+   "No statewide limit. A local ordinance may waive sealed bids only up to an amount of $35,000 or less.",
+   "C.G.S. 7-148v(a); Public Act 25-92",
+   "https://www.cga.ct.gov/current/pub/chap_098.htm"
+  ],
+  [
+   "Connecticut",
+   "Boards of education",
+   "No state limit for ordinary goods and services was found. Town or board policy decides.",
+   "C.G.S. chapters 170 and 173; read December 26, 2026",
+   "https://agora.ethoslabs.us/rules/ct"
+  ],
+  [
+   "Connecticut",
+   "School building projects",
+   "State-assisted building work under $10,000 may go ahead without bids.",
+   "C.G.S. 10-287(b)(1)",
+   "https://www.cga.ct.gov/current/pub/chap_173.htm"
+  ],
+  [
+   "Connecticut",
+   "Cities and towns",
+   "May buy from vendors on contracts of other states, Connecticut local governments, nonprofits or public purchasing groups.",
+   "C.G.S. 7-148v(b); read December 26, 2026",
+   "https://www.cga.ct.gov/current/pub/chap_098.htm"
+  ],
+  [
+   "Connecticut",
+   "To check in the state record",
+   "The rules page gives October 1, 2025 as the start of the $35,000 ceiling in one place and says the date is not confirmed in another.",
+   "Read December 26, 2026",
+   "https://agora.ethoslabs.us/rules/ct"
+  ]
+ ],
+ "types": {
+  "city": {
+   "text": "Connecticut sets no single bid limit for cities and towns. Where local law calls for sealed bids, an ordinance may waive them only up to $35,000. Cities and towns may use contracts of other governments and public purchasing groups (C.G.S. 7-148v).",
+   "formal": null,
+   "nolimit": "Connecticut sets no single bid limit. A city ordinance may waive sealed bids only up to $35,000."
+  },
+  "school district": {
+   "text": "No state limit for ordinary school goods and services was found. Town or board policy decides. It is not confirmed that the city contract-sharing law covers school boards.",
+   "formal": null,
+   "nolimit": "No Connecticut limit for ordinary school goods and services was found. Town or board policy decides."
+  },
+  "county": {
+   "text": "No state purchasing limit for counties was found on the rules page.",
+   "formal": null,
+   "nolimit": "No Connecticut county limit was found."
+  },
+  "default": {
+   "text": "The Connecticut rules page does not cover this kind of agency, so its state bid limit was not checked.",
+   "formal": null,
+   "nolimit": "The Connecticut limit for this kind of agency was not checked."
+  }
+ },
+ "flags": [
+  "The rules page gives October 1, 2025 as the start of the $35,000 ceiling in one place and says the date is not confirmed in another."
+ ]
+}

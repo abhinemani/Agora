@@ -1,0 +1,117 @@
+{
+ "rows": [
+  [
+   "California",
+   "Cities",
+   "No state dollar limit for goods and services. Local policy decides.",
+   "Rules page, researched November 13, 2026",
+   "https://agora.ethoslabs.us/rules/ca"
+  ],
+  [
+   "California",
+   "Counties",
+   "No state dollar limit for supplies. The county ordinance governs. A purchasing agent may contract for services up to $200,000 a year per contractor in counties of 200,000 people or more.",
+   "Gov. Code 25502, 25502.5, 54202; read December 26, 2026",
+   "https://agora.ethoslabs.us/rules/ca"
+  ],
+  [
+   "California",
+   "School districts",
+   "Bids are required above $119,100 for goods, repairs and non-construction services through December 31, 2026. The limit rises to $123,500 on January 1, 2027.",
+   "Pub. Contract Code 20111(a); state letter of December 3, 2026",
+   "https://www.cde.ca.gov/fg/ac/co/bidthreshold2026.asp"
+  ],
+  [
+   "California",
+   "School districts",
+   "Bids are required above $15,000 for building work. This limit is not adjusted.",
+   "Pub. Contract Code 20111(b); state letter of December 3, 2026",
+   "https://www.cde.ca.gov/fg/ac/co/bidthreshold2026.asp"
+  ],
+  [
+   "California",
+   "Cities, counties and schools",
+   "State contracts may be used without another bid.",
+   "Pub. Contract Code 10298, 10299; read December 26, 2026",
+   "https://agora.ethoslabs.us/rules/ca"
+  ],
+  [
+   "California",
+   "School districts",
+   "A board may buy goods from another public agency's contract on the same terms if it finds that is in the district's best interest. Services and construction are not covered.",
+   "Pub. Contract Code 20118; read December 26, 2026",
+   "https://agora.ethoslabs.us/rules/ca"
+  ],
+  [
+   "California",
+   "County hospitals",
+   "A county purchasing agent may buy medical supplies, equipment and professional services for a county hospital without bids if the budget includes the money.",
+   "Pub. Contract Code 20131(c); read December 26, 2026",
+   "https://agora.ethoslabs.us/rules/ca"
+  ],
+  [
+   "California",
+   "Community college districts",
+   "A separate section sets a bid limit that is adjusted each year. The 2027 figure was not yet announced on December 11, 2026.",
+   "Pub. Contract Code 20651(a); Lozano Smith notice, December 11, 2026",
+   "https://www.lozanosmith.com/news-clientnewsbriefdetail.php?news_id=3531"
+  ],
+  [
+   "California",
+   "To check in the state record",
+   "The rules page shows only the 2026 school limit of $119,100 and says the 2027 figure was not read. The state education department's letter of December 3, 2026 sets $123,500 from January 1, 2027.",
+   "Read December 26, 2026",
+   "https://agora.ethoslabs.us/rules/ca"
+  ],
+  [
+   "California",
+   "To check in the state record",
+   "The current inflation-adjusted figure for service contracts in counties under 200,000 people was not found.",
+   "Read December 26, 2026",
+   "https://agora.ethoslabs.us/rules/ca"
+  ],
+  [
+   "California",
+   "To check in the state record",
+   "No state law that lets cities or counties use another government's contract was found on the rules page. Their authority rests on local ordinance.",
+   "Read December 26, 2026",
+   "https://agora.ethoslabs.us/rules/ca"
+  ]
+ ],
+ "types": {
+  "city": {
+   "text": "California sets no dollar limit for city goods and services. The city's own purchasing code decides quotes and bids. Cities, counties and schools may buy from state contracts without its own bid (Public Contract Code 10298 and 10299).",
+   "formal": null,
+   "nolimit": "California sets no dollar limit for city goods and services. The city's own code decides."
+  },
+  "city and county": {
+   "text": "California sets no dollar limit for city or county supplies. The local code decides quotes and bids. Cities, counties and schools may buy from state contracts without its own bid (Public Contract Code 10298 and 10299).",
+   "formal": null,
+   "nolimit": "California sets no dollar limit for city or county supplies. The local code decides."
+  },
+  "county": {
+   "text": "California sets no dollar limit for county supplies. The county ordinance decides. Large counties may let the purchasing agent sign service contracts up to $200,000 a year per contractor. Cities, counties and schools may buy from state contracts without its own bid (Public Contract Code 10298 and 10299).",
+   "formal": null,
+   "nolimit": "California sets no dollar limit for county supplies. The county ordinance decides."
+  },
+  "school district": {
+   "text": "Bids are required above $119,100 for goods and non-construction services in 2026, and above $123,500 from January 1, 2027. State law sets no quote tier. A board may use another public agency's contract for goods (Public Contract Code 20118), and may use state contracts.",
+   "formal": 119100
+  },
+  "college district": {
+   "text": "Community college districts have their own bid limit, adjusted each year (Public Contract Code 20651). The 2027 figure was not yet announced on December 11, 2026. The current figure was not read at an official source.",
+   "formal": null,
+   "nolimit": "The current California community college bid limit was not confirmed."
+  },
+  "default": {
+   "text": "The California rules page does not cover this kind of agency, so its state bid limit was not checked.",
+   "formal": null,
+   "nolimit": "The California limit for this kind of agency was not checked."
+  }
+ },
+ "flags": [
+  "The rules page shows only the 2026 school limit of $119,100 and says the 2027 figure was not read. The state education department's letter of December 3, 2026 sets $123,500 from January 1, 2027.",
+  "The current inflation-adjusted figure for service contracts in counties under 200,000 people was not found.",
+  "No state law that lets cities or counties use another government's contract was found on the rules page. Their authority rests on local ordinance."
+ ]
+}

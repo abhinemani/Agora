@@ -1,0 +1,3317 @@
+{
+ "metro": "Chicago",
+ "read_date": "2026-12-26",
+ "federal_and_state": [
+  {
+   "layer": "Federal",
+   "covers": "No quotes needed",
+   "rule": "$15,000 or less. An agency may certify its own limit up to $50,000 each year, in writing, if it meets the rule's conditions and state or local law allows it.",
+   "citation": "2 CFR 200.320(a)(1); amount from FAR 2.101, effective October 1, 2025",
+   "link": "https://www.law.cornell.edu/cfr/text/2/200.320"
+  },
+  {
+   "layer": "Federal",
+   "covers": "Quotes",
+   "rule": "Above $15,000 to $350,000: price or rate quotes from an adequate number of qualified sources",
+   "citation": "2 CFR 200.320(a)(2); amount from FAR 2.101",
+   "link": "https://www.federalregister.gov/documents/2025/08/27/2025-16412/"
+  },
+  {
+   "layer": "Federal",
+   "covers": "Formal",
+   "rule": "Above $350,000: public notice and formal competition",
+   "citation": "2 CFR 200.320(b)",
+   "link": "https://www.law.cornell.edu/cfr/text/2/200.320"
+  },
+  {
+   "layer": "Federal",
+   "covers": "Contracts already in place",
+   "rule": "Agencies are encouraged to use intergovernmental and inter-entity agreements, and documented use of them meets the federal competition rules",
+   "citation": "2 CFR 200.318(e)",
+   "link": "https://www.law.cornell.edu/cfr/text/2/200.318"
+  },
+  {
+   "layer": "Federal",
+   "covers": "When it applies",
+   "rule": "Only when the purchase uses federal grant money, including money passed through a state. The agency follows its own written rules and the federal ones, so the stricter line decides.",
+   "citation": "2 CFR 200.318(a)",
+   "link": "https://www.law.cornell.edu/cfr/text/2/200.318"
+  },
+  {
+   "layer": "Illinois",
+   "covers": "Cities under 500,000 people",
+   "rule": "No state dollar limit for supplies. City ordinance sets it. Public works above $25,000 must be bid.",
+   "citation": "65 ILCS 5/8-9-1 and 8-9-2; read December 25, 2026",
+   "link": "https://agora.ethoslabs.us/rules/il"
+  },
+  {
+   "layer": "Illinois",
+   "covers": "Counties under 2,000,000 people",
+   "rule": "Bids are required above $30,000 for services, materials, equipment and supplies, other than professional services. For computers, software and phones the limit is $35,000.",
+   "citation": "55 ILCS 5/5-1022; read December 25, 2026",
+   "link": "https://agora.ethoslabs.us/rules/il"
+  },
+  {
+   "layer": "Illinois",
+   "covers": "School districts",
+   "rule": "Bids are required above $35,000 for supplies, materials and work.",
+   "citation": "105 ILCS 5/10-20.21(a), as shown in House Bill 476, 104th General Assembly",
+   "link": "https://my.ilga.gov/ftp/legislation/104/HB/10400HB0476eng.htm"
+  },
+  {
+   "layer": "Illinois",
+   "covers": "Any governmental unit",
+   "rule": "May buy from state contracts without breaking its own bid rules.",
+   "citation": "30 ILCS 525/4.2; read December 26, 2026",
+   "link": "https://agora.ethoslabs.us/rules/il"
+  },
+  {
+   "layer": "Illinois",
+   "covers": "Any governmental unit",
+   "rule": "Governments may buy together on one advertised competitive solicitation.",
+   "citation": "30 ILCS 525/2 to 525/5; read December 26, 2026",
+   "link": "https://agora.ethoslabs.us/rules/il"
+  },
+  {
+   "layer": "Illinois",
+   "covers": "To check in the state record",
+   "rule": "Two 2026 bills (Senate Bills 3109 and 3428) would raise the $30,000 county limit to $40,000 or $60,000. The copies read were bill drafts, and whether either passed was not confirmed.",
+   "citation": "Read December 26, 2026",
+   "link": "https://agora.ethoslabs.us/rules/il"
+  },
+  {
+   "layer": "Illinois",
+   "covers": "To check in the state record",
+   "rule": "The school limit of $35,000 comes from a bill that prints the section, not from the official code page, which could not be opened.",
+   "citation": "Read December 26, 2026",
+   "link": "https://agora.ethoslabs.us/rules/il"
+  },
+  {
+   "layer": "Illinois",
+   "covers": "To check in the state record",
+   "rule": "Chicago and Cook County bid limits were not read.",
+   "citation": "Read December 26, 2026",
+   "link": "https://agora.ethoslabs.us/rules/il"
+  },
+  {
+   "layer": "Illinois",
+   "covers": "To check in the state record",
+   "rule": "The rules page shows no start date for any Illinois limit.",
+   "citation": "Read December 26, 2026",
+   "link": "https://agora.ethoslabs.us/rules/il"
+  }
+ ],
+ "agencies": [
+  {
+   "metro": "Chicago",
+   "agency": "City of Chicago",
+   "type": "city",
+   "county": "Cook",
+   "completeness": "Partial",
+   "contracts_it_can_use": "City code section 2-92-649 lets the Chief Procurement Officer sign a new city contract based on another contract for the same goods or services (a reference contract). The department head must send a memo that justifies it, and it cannot be used if the city already has a contract for the same thing.",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": null,
+   "no_quote_rule": "Not found: the city guides read do not name an amount below which no quotes are needed. City code chapter 2-92 may set one but could not be read.",
+   "quote_rule": "Buys up to $250,000 can use the small order process, run through the city's eProcurement system without a public advertisement. No number of quotes was found.",
+   "formal_bid_starts_at": 250000,
+   "formal_rule": "Buys over $250,000 go through a formal bid. Bid notices run in a newspaper at least ten days before bids are due.",
+   "elected_or_board_approval_above": null,
+   "who_approves": "The Department of Procurement Services, led by the Chief Procurement Officer, is the contracting authority. No City Council dollar line was found.",
+   "exceptions": "Sole source requests go to the Non-Competitive Review Board and are posted for three weeks. Emergency contracts up to $1,000,000 can be made without advertising or bidding.",
+   "local_preference": "Bid incentives lower a bid on paper for comparison only. An earlier edition of the guide gives city-based manufacturers up to 2% and city-based businesses 4%, rising to 6% and 8% if hiring and neighborhood conditions are met.",
+   "local_document_on_federal_money": "No dollar limits for federal money were found. The guide says more laws may apply when state or federal agencies fund the contract.",
+   "state_rule": "Illinois sets no dollar limit for city supplies. City ordinance decides. Public works above $25,000 must be bid in cities under 500,000 people. Cities may use state contracts and joint bids under 30 ILCS 525.",
+   "which_rule_decides_local_money": "Local rule: formal at about $250,000. Illinois sets no dollar limit for city supplies. City ordinance decides.",
+   "with_federal_grant_money": "Quotes: local start not found; needed above $15,000 at the latest. Formal at about $250,000: stricter than the federal $350,000.",
+   "document_title": "Procurement Fundamentals (workshop slides)",
+   "document_number": "",
+   "effective_or_revision_date": "April 11, 2023",
+   "source_link": "https://www.chicago.gov/content/dam/city/depts/dps/Workshops/PROCUREMENT%20FUNDAMENTALS_CourtneyDelGiudice_4112023.pdf",
+   "read_date": "2026-12-26",
+   "pages_cited": "slide 15, slide 16, 28, slide 7, 1, web page, 9, 6",
+   "not_confirmed": [
+    "The amount below which no quotes are needed",
+    "How many quotes a small order needs",
+    "City Council approval line",
+    "Small order rules in the August 2023 guide: the site refused that file"
+   ],
+   "notes": "City pages disagree. The 2022 guide (https://www.chicago.gov/content/dam/city/depts/dps/RulesRegulations/ResourceGuide_ProcurementFundamentals_FINAL_2022.pdf) and the April 2023 slides say small orders run up to $250,000. An earlier guide (https://www.chicago.gov/content/dam/city/depts/dps/Outreach/1-ResourceGuide-Procurement%20Fundamentals_FINAL.pdf) and the overview page (https://www.chicago.gov/city/en/depts/dps/supp_info/overview_of_the_contractingprocess.html) still say $100,000, and the 2022 guide also repeats the older $100,000 line for formal bidding on page 6. The newer $250,000 figure is used. The 2022 guide gives the emergency limit as $1,000,000, the earlier guide $500,000. The reference contract policy is dated June 2, 2015.",
+   "document_has_personal_details": false,
+   "exact_quotes": [
+    {
+     "topic": "Quotes",
+     "section": "Small Orders",
+     "page": "slide 15",
+     "text": "Procurement of goods or services (<$250,000)",
+     "link": "https://www.chicago.gov/content/dam/city/depts/dps/Workshops/PROCUREMENT%20FUNDAMENTALS_CourtneyDelGiudice_4112023.pdf"
+    },
+    {
+     "topic": "Formal bid",
+     "section": "Formal bid solicitation",
+     "page": "slide 16",
+     "text": "Formal bid solicitation (> $250,000)",
+     "link": "https://www.chicago.gov/content/dam/city/depts/dps/Workshops/PROCUREMENT%20FUNDAMENTALS_CourtneyDelGiudice_4112023.pdf"
+    },
+    {
+     "topic": "Quotes",
+     "section": "Small orders",
+     "page": "28",
+     "text": "For procurements with an estimated cost of no more than $250,000, a small order procurement process can be used.",
+     "link": "https://www.chicago.gov/content/dam/city/depts/dps/RulesRegulations/ResourceGuide_ProcurementFundamentals_FINAL_2022.pdf"
+    },
+    {
+     "topic": "Who approves",
+     "section": "Department overview",
+     "page": "slide 7",
+     "text": "DPS is the contracting authority for the procurement of goods and services for the City of Chicago.",
+     "link": "https://www.chicago.gov/content/dam/city/depts/dps/Workshops/PROCUREMENT%20FUNDAMENTALS_CourtneyDelGiudice_4112023.pdf"
+    },
+    {
+     "topic": "Co-ops and other governments' contracts",
+     "section": "Reference Contract Policy",
+     "page": "1",
+     "text": "If a City contract for the same goods or services already exists, a reference contract cannot be used as the basis for entering into a new City contract.",
+     "link": "https://www.chicago.gov/content/dam/city/depts/dps/RulesRegulations/ReferenceContractPolicy.pdf"
+    },
+    {
+     "topic": "Exceptions",
+     "section": "Emergency Contracts",
+     "page": "web page",
+     "text": "in an amount not in excess of $1,000,000 without advertising or competitive bidding.",
+     "link": "https://chicago.gov/city/en/depts/dps/provdrs/contract/svcs/emergency_contracts.html"
+    },
+    {
+     "topic": "Exceptions",
+     "section": "Non-Competitive Review Board",
+     "page": "28",
+     "text": "All requests to award sole source contracts must be reviewed and approved by the NCRB",
+     "link": "https://www.chicago.gov/content/dam/city/depts/dps/RulesRegulations/ResourceGuide_ProcurementFundamentals_FINAL_2022.pdf"
+    },
+    {
+     "topic": "Local preference",
+     "section": "Bid incentives",
+     "page": "9",
+     "text": "A bid incentive is an artificial price reduction of a bid for the purposes of bid evaluation only.",
+     "link": "https://www.chicago.gov/content/dam/city/depts/dps/RulesRegulations/ResourceGuide_ProcurementFundamentals_FINAL_2022.pdf"
+    },
+    {
+     "topic": "Federal money",
+     "section": "Laws",
+     "page": "6",
+     "text": "When contracts are funded through state or federal agencies, additional laws and regulations may apply",
+     "link": "https://www.chicago.gov/content/dam/city/depts/dps/RulesRegulations/ResourceGuide_ProcurementFundamentals_FINAL_2022.pdf"
+    }
+   ],
+   "save_by_hand": [
+    {
+     "link": "https://www.chicago.gov/content/dam/city/depts/dps/Outreach/Resource%20Guide_ProcurementFundamentals_Aug2023_FINAL.pdf",
+     "reason": "the site refused the August 2023 guide to an AI reader"
+    },
+    {
+     "link": "https://codelibrary.amlegal.com/codes/chicago/latest/chicago_il/0-0-0-2600902",
+     "reason": "city code chapter 2-92; the code host bars AI readers"
+    },
+    {
+     "link": "https://codelibrary.amlegal.com/codes/chicago/latest/chicago_il/0-0-0-2601954",
+     "reason": "city code chapter 2-92; the code host bars AI readers"
+    }
+   ]
+  },
+  {
+   "metro": "Chicago",
+   "agency": "City of Aurora",
+   "type": "city",
+   "county": "Kane",
+   "completeness": "Partial",
+   "contracts_it_can_use": "Not found on the city pages read.",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": null,
+   "no_quote_rule": "Not found: even buys under $500 are awarded on a written quote.",
+   "quote_rule": "Under $500, one written quote is enough. From $5,000 to $24,999, the purchasing office runs an informal solicitation. The page skips $500 to $5,000.",
+   "formal_bid_starts_at": 25000,
+   "formal_rule": "Goods and services over $25,000 need a formal solicitation with sealed offers.",
+   "elected_or_board_approval_above": 25000,
+   "who_approves": "The City Council confirms formal awards. The procurement division alone can award smaller buys.",
+   "exceptions": "Only the Mayor can declare an emergency.",
+   "local_preference": "Not found on the city pages read.",
+   "local_document_on_federal_money": "Not found on the city pages read.",
+   "state_rule": "Illinois sets no dollar limit for city supplies. City ordinance decides. Public works above $25,000 must be bid in cities under 500,000 people. Cities may use state contracts and joint bids under 30 ILCS 525.",
+   "which_rule_decides_local_money": "Local rule: formal at about $25,000. Illinois sets no dollar limit for city supplies. City ordinance decides.",
+   "with_federal_grant_money": "Quotes: local start not found; needed above $15,000 at the latest. Formal at about $25,000: stricter than the federal $350,000.",
+   "document_title": "City Purchasing: Frequently Asked Questions",
+   "document_number": "",
+   "effective_or_revision_date": "web page, no date",
+   "source_link": "https://www.aurora.il.us/Property-Business/City-Purchasing/Frequently-Asked-Questions",
+   "read_date": "2026-12-26",
+   "pages_cited": "web page",
+   "not_confirmed": [
+    "Rules between $500 and $5,000",
+    "Use of other governments' contracts",
+    "The city code on purchasing"
+   ],
+   "notes": "The city spans Kane, DuPage, Kendall and Will counties. These limits come from a help page, not the city code.",
+   "document_has_personal_details": false,
+   "exact_quotes": [
+    {
+     "topic": "No-quote limit",
+     "section": "FAQ",
+     "page": "web page",
+     "text": "Goods and Services less than $500 can be awarded based upon a written quote.",
+     "link": "https://www.aurora.il.us/Property-Business/City-Purchasing/Frequently-Asked-Questions"
+    },
+    {
+     "topic": "Quotes",
+     "section": "FAQ",
+     "page": "web page",
+     "text": "Goods and Services exceeding $5,000 but less than $24,999",
+     "link": "https://www.aurora.il.us/Property-Business/City-Purchasing/Frequently-Asked-Questions"
+    },
+    {
+     "topic": "Formal bid",
+     "section": "FAQ",
+     "page": "web page",
+     "text": "Goods and Services exceeding $25,000",
+     "link": "https://www.aurora.il.us/Property-Business/City-Purchasing/Frequently-Asked-Questions"
+    },
+    {
+     "topic": "Who approves",
+     "section": "FAQ",
+     "page": "web page",
+     "text": "The award must be confirmed through City Council.",
+     "link": "https://www.aurora.il.us/Property-Business/City-Purchasing/Frequently-Asked-Questions"
+    },
+    {
+     "topic": "Exceptions",
+     "section": "FAQ",
+     "page": "web page",
+     "text": "An emergency can only be declared an emergency by the Mayor.",
+     "link": "https://www.aurora.il.us/Property-Business/City-Purchasing/Frequently-Asked-Questions"
+    }
+   ],
+   "save_by_hand": []
+  },
+  {
+   "metro": "Chicago",
+   "agency": "City of Naperville",
+   "type": "city",
+   "county": "DuPage",
+   "completeness": "Partial",
+   "contracts_it_can_use": "The city opens some of its own contracts to other Illinois governments under 30 ILCS 525. Its rules for using others' contracts were not found.",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": null,
+   "no_quote_rule": "Not found on the city page. The purchasing policy is in the city code.",
+   "quote_rule": "Not found on the city page.",
+   "formal_bid_starts_at": 35000,
+   "formal_rule": "Formal contracts over $35,000 are advertised at least ten days before bids open.",
+   "elected_or_board_approval_above": null,
+   "who_approves": "Not found on the city page.",
+   "exceptions": "Not found",
+   "local_preference": "Not found",
+   "local_document_on_federal_money": "Not found",
+   "state_rule": "Illinois sets no dollar limit for city supplies. City ordinance decides. Public works above $25,000 must be bid in cities under 500,000 people. Cities may use state contracts and joint bids under 30 ILCS 525.",
+   "which_rule_decides_local_money": "Local rule: formal at about $35,000. Illinois sets no dollar limit for city supplies. City ordinance decides.",
+   "with_federal_grant_money": "Quotes: local start not found; needed above $15,000 at the latest. Formal at about $35,000: stricter than the federal $350,000.",
+   "document_title": "Purchasing and Bids",
+   "document_number": "",
+   "effective_or_revision_date": "web page, no date",
+   "source_link": "https://www.naperville.il.us/bidsrfps",
+   "read_date": "2026-12-26",
+   "pages_cited": "web page",
+   "not_confirmed": [
+    "No-quote limit",
+    "Quote rules",
+    "City Council approval line",
+    "Local preference"
+   ],
+   "notes": "The city code and purchasing policy sit on a host that bars AI readers. The city is in DuPage and Will counties.",
+   "document_has_personal_details": false,
+   "exact_quotes": [
+    {
+     "topic": "Formal bid",
+     "section": "Bid notices",
+     "page": "web page",
+     "text": "all formal contracts over $35,000",
+     "link": "https://www.naperville.il.us/bidsrfps"
+    }
+   ],
+   "save_by_hand": [
+    {
+     "link": "https://library.municode.com/il/naperville/codes/code_of_ordinances?nodeId=TIT1AD_CH9MUFI_ARTBPUPOGU",
+     "reason": "the code host bars AI readers"
+    }
+   ]
+  },
+  {
+   "metro": "Chicago",
+   "agency": "City of Joliet",
+   "type": "city",
+   "county": "Will",
+   "completeness": "Partial",
+   "contracts_it_can_use": "Not found on the city pages.",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": null,
+   "no_quote_rule": "Not found on the city pages.",
+   "quote_rule": "Not found on the city pages.",
+   "formal_bid_starts_at": 25000,
+   "formal_rule": "Buys over $25,000 go through a formal bid, opened and read in public.",
+   "elected_or_board_approval_above": 25000,
+   "who_approves": "The Joliet City Council makes bid awards.",
+   "exceptions": "Not found on the city pages.",
+   "local_preference": "On bids over $20,000, a prequalified local bidder within 2% of the lowest outside bid, and no more than $20,000 above it, can match that price and win. A local bidder must have had a place of business in Will, Grundy or Kendall County for 12 months.",
+   "local_document_on_federal_money": "The local preference does not apply if any part of the contract is paid with money from outside the city, such as grants. No other federal rules were found.",
+   "state_rule": "Illinois sets no dollar limit for city supplies. City ordinance decides. Public works above $25,000 must be bid in cities under 500,000 people. Cities may use state contracts and joint bids under 30 ILCS 525.",
+   "which_rule_decides_local_money": "Local rule: formal at about $25,000. Illinois sets no dollar limit for city supplies. City ordinance decides.",
+   "with_federal_grant_money": "Quotes: local start not found; needed above $15,000 at the latest. Formal at about $25,000: stricter than the federal $350,000.",
+   "document_title": "Purchasing Division page",
+   "document_number": "",
+   "effective_or_revision_date": "web page, no date",
+   "source_link": "https://joliet.gov/government/departments/finance/purchasing",
+   "read_date": "2026-12-26",
+   "pages_cited": "web page",
+   "not_confirmed": [
+    "No-quote limit",
+    "Quote rules",
+    "Use of other governments' contracts"
+   ],
+   "notes": "The local bidder page is at https://joliet.gov/government/departments/finance/purchasing/prequalification-local-bidder and cites city code sections 2-444(b) and 2-447(g). The city code itself was not read.",
+   "document_has_personal_details": true,
+   "exact_quotes": [
+    {
+     "topic": "Formal bid",
+     "section": "Purchasing",
+     "page": "web page",
+     "text": "Purchases exceeding $25,000 are completed through a formal bidding process.",
+     "link": "https://joliet.gov/government/departments/finance/purchasing"
+    },
+    {
+     "topic": "Who approves",
+     "section": "Purchasing",
+     "page": "web page",
+     "text": "Bid awards are made by the Joliet City Council.",
+     "link": "https://joliet.gov/government/departments/finance/purchasing"
+    },
+    {
+     "topic": "Local preference",
+     "section": "2-447(g)",
+     "page": "web page",
+     "text": "within two (2) percent of the lowest non-local qualified bidder",
+     "link": "https://joliet.gov/government/departments/finance/purchasing/prequalification-local-bidder"
+    }
+   ],
+   "save_by_hand": []
+  },
+  {
+   "metro": "Chicago",
+   "agency": "City of Elgin",
+   "type": "city",
+   "county": "Kane",
+   "completeness": "Partial",
+   "contracts_it_can_use": "Not found on the city page. Title 5 of the city code covers it but could not be read.",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": 1000,
+   "no_quote_rule": "Buys under $1,000 need only good business practice.",
+   "quote_rule": "From $1,000 to $4,999.99, get two verbal quotes. From $5,000 to $24,999.99, get three written quotes.",
+   "formal_bid_starts_at": 25000,
+   "formal_rule": "Buys over $25,000 go out as a formal bid through the purchasing department.",
+   "elected_or_board_approval_above": 25000,
+   "who_approves": "The City Council authorizes awards after a formal bid.",
+   "exceptions": "Not found on the city page.",
+   "local_preference": "Not found on the city page.",
+   "local_document_on_federal_money": "Not found on the city page.",
+   "state_rule": "Illinois sets no dollar limit for city supplies. City ordinance decides. Public works above $25,000 must be bid in cities under 500,000 people. Cities may use state contracts and joint bids under 30 ILCS 525.",
+   "which_rule_decides_local_money": "Local rule: formal at about $25,000. Illinois sets no dollar limit for city supplies. City ordinance decides.",
+   "with_federal_grant_money": "Quotes above $1,000: the local rule is stricter than the federal $15,000. Formal at about $25,000: stricter than the federal $350,000.",
+   "document_title": "Bids and Requests for Proposals",
+   "document_number": "",
+   "effective_or_revision_date": "web page, no date",
+   "source_link": "https://elginil.gov/93/Bids-Request-for-Proposals",
+   "read_date": "2026-12-26",
+   "pages_cited": "web page",
+   "not_confirmed": [
+    "Use of other governments' contracts",
+    "Exceptions",
+    "Local preference"
+   ],
+   "notes": "The city is in Kane and Cook counties. The city code is on a host that bars AI readers.",
+   "document_has_personal_details": false,
+   "exact_quotes": [
+    {
+     "topic": "No-quote limit",
+     "section": "Purchasing",
+     "page": "web page",
+     "text": "Departments use good business practices for purchases under $1,000.00.",
+     "link": "https://elginil.gov/93/Bids-Request-for-Proposals"
+    },
+    {
+     "topic": "Quotes",
+     "section": "Purchasing",
+     "page": "web page",
+     "text": "Obtain two verbal quotes for purchases between $1,000.00 and $4,999.99.",
+     "link": "https://elginil.gov/93/Bids-Request-for-Proposals"
+    },
+    {
+     "topic": "Quotes",
+     "section": "Purchasing",
+     "page": "web page",
+     "text": "Obtain three written quotes for purchases between $5,000.00 and $24,999.99.",
+     "link": "https://elginil.gov/93/Bids-Request-for-Proposals"
+    },
+    {
+     "topic": "Formal bid",
+     "section": "Purchasing",
+     "page": "web page",
+     "text": "Issue a formal bid, through the Purchasing Department, for purchases over $25,000.00.",
+     "link": "https://elginil.gov/93/Bids-Request-for-Proposals"
+    },
+    {
+     "topic": "Who approves",
+     "section": "Purchasing",
+     "page": "web page",
+     "text": "an additional two to four weeks before an award is authorized by the City Council.",
+     "link": "https://elginil.gov/93/Bids-Request-for-Proposals"
+    }
+   ],
+   "save_by_hand": [
+    {
+     "link": "https://library.municode.com/il/elgin/codes/code_of_ordinances?nodeId=MUCO_TIT5PR",
+     "reason": "the code host bars AI readers"
+    }
+   ]
+  },
+  {
+   "metro": "Chicago",
+   "agency": "City of Evanston",
+   "type": "city",
+   "county": "Cook",
+   "completeness": "Partial",
+   "contracts_it_can_use": "Not found.",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": null,
+   "no_quote_rule": "Not found.",
+   "quote_rule": "Not found.",
+   "formal_bid_starts_at": 25000,
+   "formal_rule": "Sealed bids are used when a contract is expected to pass the city's formal bid limit of $25,000.",
+   "elected_or_board_approval_above": 25000,
+   "who_approves": "The City Council awards formal bids.",
+   "exceptions": "Not found.",
+   "local_preference": "The City Council may award to an Evanston firm if its bid is within 5% of the lowest outside bid.",
+   "local_document_on_federal_money": "Not found.",
+   "state_rule": "Illinois sets no dollar limit for city supplies. City ordinance decides. Public works above $25,000 must be bid in cities under 500,000 people. Cities may use state contracts and joint bids under 30 ILCS 525.",
+   "which_rule_decides_local_money": "Local rule: formal at about $25,000. Illinois sets no dollar limit for city supplies. City ordinance decides.",
+   "with_federal_grant_money": "Quotes: local start not found; needed above $15,000 at the latest. Formal at about $25,000: stricter than the federal $350,000.",
+   "document_title": "Bid documents for Bid 24-65 (states the city's purchasing rules)",
+   "document_number": "Bid 24-65",
+   "effective_or_revision_date": "November 14, 2024",
+   "source_link": "https://cityofevanston.org/home/showpublisheddocument/97979/638671086830070000",
+   "read_date": "2026-12-26",
+   "pages_cited": "",
+   "not_confirmed": [
+    "A purchasing policy or manual",
+    "No-quote limit",
+    "Quote rules"
+   ],
+   "notes": "These rules come from a bid package, because no standalone purchasing policy that could be opened was found. Other city bid files found by search: https://cityofevanston.org/home/showpublisheddocument/98095/638677184075652481",
+   "document_has_personal_details": false,
+   "exact_quotes": [
+    {
+     "topic": "Formal bid",
+     "section": "Bid method",
+     "page": "not shown",
+     "text": "when it is anticipated that the amount of the resulting contract will be in excess of its formal bid limit of $25,000.",
+     "link": "https://cityofevanston.org/home/showpublisheddocument/97979/638671086830070000"
+    },
+    {
+     "topic": "Local preference",
+     "section": "26",
+     "page": "not shown",
+     "text": "within five (5%) percent of the low bid of a non-Evanston firm.",
+     "link": "https://cityofevanston.org/home/showpublisheddocument/97979/638671086830070000"
+    }
+   ],
+   "save_by_hand": []
+  },
+  {
+   "metro": "Chicago",
+   "agency": "Village of Schaumburg",
+   "type": "city",
+   "county": "Cook",
+   "completeness": "Partial",
+   "contracts_it_can_use": "The village uses the State of Illinois Joint Purchasing Agreement and municipal cooperatives.",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": null,
+   "no_quote_rule": "Not found on the village page.",
+   "quote_rule": "Buys under $20,000 use quotes, a fast competitive process. The number of quotes was not found.",
+   "formal_bid_starts_at": 20000,
+   "formal_rule": "Buys over $20,000 go to formal bids or proposals. Professional services contracts do too, whatever the amount.",
+   "elected_or_board_approval_above": null,
+   "who_approves": "Not found on the village page.",
+   "exceptions": "Special circumstances such as emergencies are exempt.",
+   "local_preference": "Not found on the village page.",
+   "local_document_on_federal_money": "Not found on the village page.",
+   "state_rule": "Illinois sets no dollar limit for city supplies. City ordinance decides. Public works above $25,000 must be bid in cities under 500,000 people. Cities may use state contracts and joint bids under 30 ILCS 525.",
+   "which_rule_decides_local_money": "Local rule: formal at about $20,000. Illinois sets no dollar limit for city supplies. City ordinance decides.",
+   "with_federal_grant_money": "Quotes: local start not found; needed above $15,000 at the latest. Formal at about $20,000: stricter than the federal $350,000.",
+   "document_title": "Procurement Processes",
+   "document_number": "",
+   "effective_or_revision_date": "web page, no date",
+   "source_link": "https://www.villageofschaumburg.com/government/finance/bids-and-proposals/procurement-processes",
+   "read_date": "2026-12-26",
+   "pages_cited": "web page",
+   "not_confirmed": [
+    "Village Board approval line",
+    "No-quote limit"
+   ],
+   "notes": "",
+   "document_has_personal_details": false,
+   "exact_quotes": [
+    {
+     "topic": "Formal bid",
+     "section": "Bid/Proposal",
+     "page": "web page",
+     "text": "Includes expenditures in excess of $20,000",
+     "link": "https://www.villageofschaumburg.com/government/finance/bids-and-proposals/procurement-processes"
+    },
+    {
+     "topic": "Quotes",
+     "section": "Quotations",
+     "page": "web page",
+     "text": "For purchases of less than $20,000 using a fast track competitive process",
+     "link": "https://www.villageofschaumburg.com/government/finance/bids-and-proposals/procurement-processes"
+    },
+    {
+     "topic": "Co-ops and other governments' contracts",
+     "section": "Joint purchasing",
+     "page": "web page",
+     "text": "Includes the State of Illinois Joint Purchasing Agreement and Municipal Cooperatives",
+     "link": "https://www.villageofschaumburg.com/government/finance/bids-and-proposals/procurement-processes"
+    },
+    {
+     "topic": "Exceptions",
+     "section": "Exceptions",
+     "page": "web page",
+     "text": "unless special circumstances exist such as emergencies",
+     "link": "https://www.villageofschaumburg.com/government/finance/bids-and-proposals/procurement-processes"
+    }
+   ],
+   "save_by_hand": []
+  },
+  {
+   "metro": "Chicago",
+   "agency": "Cook County",
+   "type": "county",
+   "county": "Cook",
+   "completeness": "Partial",
+   "contracts_it_can_use": "A piggyback or reference agreement and a group or consortium purchase are both listed as methods without a new bid. For a consortium, the County Board must have approved the membership.",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": 25000,
+   "no_quote_rule": "Buys under $25,000 do not need a competitive process. The limit went up from $15,000 on April 15, 2025.",
+   "quote_rule": "Not found: the county pages name no separate quote step between small purchases and competitive methods.",
+   "formal_bid_starts_at": 25000,
+   "formal_rule": "Buys of $25,000 or more use a competitive method (invitation for bids, request for proposals or qualifications, or job order contracting) unless a named exception applies. The step up to sealed bids inside that range was not found.",
+   "elected_or_board_approval_above": null,
+   "who_approves": "The Office of the Chief Procurement Officer runs county buying. The County Board line was not found on a page that could be opened. It is in Chapter 34, Article IV of the county code.",
+   "exceptions": "Listed non-competitive methods are piggyback or reference agreement, sole source, consortium or group purchase, emergency, and small purchase. The Chief Procurement Officer judges emergencies.",
+   "local_preference": "Not found on the pages read.",
+   "local_document_on_federal_money": "Not found on the pages read.",
+   "state_rule": "In counties under 2,000,000 people, bids are required above $30,000 for goods and most services, and above $35,000 for computers and phones. Cook County has its own rules, which were not read. Counties may use state contracts and joint bids under 30 ILCS 525.",
+   "which_rule_decides_local_money": "Local rule: formal at about $25,000. Counties other than Cook must bid above $30,000. Cook County sets its own limit.",
+   "with_federal_grant_money": "Quotes above $15,000, not $25,000, unless the agency has certified a higher federal limit in writing (up to $50,000). Formal at about $25,000: stricter than the federal $350,000.",
+   "document_title": "The Procurement Process (Office of the Chief Procurement Officer)",
+   "document_number": "",
+   "effective_or_revision_date": "web page, no date; limit effective April 15, 2025",
+   "source_link": "https://www.cookcountyil.gov/service/procurement-process",
+   "read_date": "2026-12-26",
+   "pages_cited": "web page",
+   "not_confirmed": [
+    "County Board approval line",
+    "Quote rules above $25,000",
+    "Local preference percentage",
+    "Federal grant buying rules"
+   ],
+   "notes": "The county code could not be read because its host bars AI readers, so the board line and any quote rules need checking there. The change notice is at https://content.govdelivery.com/accounts/ILCOOK/bulletins/3db8dfd.",
+   "document_has_personal_details": false,
+   "exact_quotes": [
+    {
+     "topic": "No-quote limit",
+     "section": "Small Purchase",
+     "page": "web page",
+     "text": "Procurements less than $25,000 do not require a competitive process.",
+     "link": "https://www.cookcountyil.gov/service/procurement-process"
+    },
+    {
+     "topic": "No-quote limit",
+     "section": "Notice",
+     "page": "web page",
+     "text": "contracts over $25,000 - up from $15,000",
+     "link": "https://content.govdelivery.com/accounts/ILCOOK/bulletins/3db8dfd"
+    },
+    {
+     "topic": "Co-ops and other governments' contracts",
+     "section": "Consortium/Group Procurement",
+     "page": "web page",
+     "text": "the Board has approved the membership or participation",
+     "link": "https://www.cookcountyil.gov/service/procurement-process"
+    },
+    {
+     "topic": "Exceptions",
+     "section": "Emergency",
+     "page": "web page",
+     "text": "in the reasonable opinion of the CPO, for the best interests of the County",
+     "link": "https://www.cookcountyil.gov/service/procurement-process"
+    },
+    {
+     "topic": "Who approves",
+     "section": "Governing rule",
+     "page": "web page",
+     "text": "The OCPO operates daily according to Chapter 34, Article IV of the Cook County Code of Ordinances.",
+     "link": "https://www.cookcountyil.gov/sites/g/files/ywwepo161/files/documents/2024-05/Doing%20Business%20With%20Cook%20County%20-%20May%202024%20PDF_0.pdf"
+    }
+   ],
+   "save_by_hand": []
+  },
+  {
+   "metro": "Chicago",
+   "agency": "Will County",
+   "type": "county",
+   "county": "Will",
+   "completeness": "Partial",
+   "contracts_it_can_use": "The ordinance has a section on cooperative use of supplies and services (9-103). Its terms were not found on the page.",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": null,
+   "no_quote_rule": "Not found on the part of the page read.",
+   "quote_rule": "Not found on the part of the page read.",
+   "formal_bid_starts_at": 10000,
+   "formal_rule": "The web copy says open competitive bidding applies above $10,000, by sealed bid, with notice at least 12 days before opening. This looks like an old figure, so check the current county code.",
+   "elected_or_board_approval_above": null,
+   "who_approves": "Awards go to the lowest responsible bidder unless the County Board directs otherwise. No board dollar line was found.",
+   "exceptions": "Named exceptions include competitive proposals (3-103), non-competitive buys (3-104) and emergencies (3-106).",
+   "local_preference": "Not found.",
+   "local_document_on_federal_money": "Not found.",
+   "state_rule": "In counties under 2,000,000 people, bids are required above $30,000 for goods and most services, and above $35,000 for computers and phones. Cook County has its own rules, which were not read. Counties may use state contracts and joint bids under 30 ILCS 525.",
+   "which_rule_decides_local_money": "Local rule: formal at about $10,000. Counties other than Cook must bid above $30,000. Cook County sets its own limit. The local document is old, so confirm it.",
+   "with_federal_grant_money": "Quotes: local start not found; needed above $15,000 at the latest. Formal at about $10,000: stricter than the federal $350,000.",
+   "document_title": "Purchasing Process (web copy of the purchasing ordinance)",
+   "document_number": "",
+   "effective_or_revision_date": "web page, no date",
+   "source_link": "https://willcounty.gov/County-Offices/Administration/Purchasing/Purchasing-Process",
+   "read_date": "2026-12-26",
+   "pages_cited": "web page",
+   "not_confirmed": [
+    "Current bid limit in chapter 41 of the county code",
+    "Quote rules",
+    "Board approval line"
+   ],
+   "notes": "The current county code, chapter 41 (Purchasing Code), sits on a host that bars AI readers. The $10,000 figure may be out of date.",
+   "document_has_personal_details": false,
+   "exact_quotes": [
+    {
+     "topic": "Formal bid",
+     "section": "Bidding",
+     "page": "web page",
+     "text": "for amounts in excess of $10,000.",
+     "link": "https://willcounty.gov/County-Offices/Administration/Purchasing/Purchasing-Process"
+    },
+    {
+     "topic": "Formal bid",
+     "section": "Contract awards",
+     "page": "web page",
+     "text": "All contracts of the County shall be awarded by competitively sealed bidding.",
+     "link": "https://willcounty.gov/County-Offices/Administration/Purchasing/Purchasing-Process"
+    },
+    {
+     "topic": "Who approves",
+     "section": "Award",
+     "page": "web page",
+     "text": "lowest responsible bidder, unless otherwise directed by County Board.",
+     "link": "https://willcounty.gov/County-Offices/Administration/Purchasing/Purchasing-Process"
+    }
+   ],
+   "save_by_hand": [
+    {
+     "link": "https://codelibrary.amlegal.com/codes/willcounty/latest/willcounty_il/0-0-0-52464",
+     "reason": "county code chapter 41, Purchasing Code; the code host bars AI readers"
+    },
+    {
+     "link": "https://codelibrary.amlegal.com/codes/willcounty/latest/willcounty_il/0-0-0-52558",
+     "reason": "county code chapter 41, Purchasing Code; the code host bars AI readers"
+    },
+    {
+     "link": "https://codelibrary.amlegal.com/codes/willcounty/latest/willcounty_il/0-0-0-52595",
+     "reason": "county code chapter 41, Purchasing Code; the code host bars AI readers"
+    },
+    {
+     "link": "https://codelibrary.amlegal.com/codes/willcounty/latest/willcounty_il/0-0-0-52653",
+     "reason": "county code chapter 41, Purchasing Code; the code host bars AI readers"
+    }
+   ]
+  },
+  {
+   "metro": "Chicago",
+   "agency": "Kane County",
+   "type": "county",
+   "county": "Kane",
+   "completeness": "Complete",
+   "contracts_it_can_use": "Buying through another government agency is allowed without the county's own bid if the state's attorney writes that it is authorized by law. State contracts can be used without breaking the bid rules.",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": 10000,
+   "no_quote_rule": "Buys under $10,000 need no quotes but should be spread fairly among suppliers.",
+   "quote_rule": "From $10,000 to under $30,000, get at least three quotes.",
+   "formal_bid_starts_at": 30000,
+   "formal_rule": "Buys of $30,000 or more need sealed bids or a reverse auction, with at least ten days' notice. Professional services of $30,000 or more need a request for proposals.",
+   "elected_or_board_approval_above": 30000,
+   "who_approves": "No one person can commit the county above $30,000. Bid awards go through the using department's committee and the executive committee or the County Board.",
+   "exceptions": "Sole source, professional services and emergencies are the main exceptions. An emergency buy of $30,000 or more needs a signed affidavit to the County Board Chairman.",
+   "local_preference": "Not found: the ordinance has no local preference.",
+   "local_document_on_federal_money": "Buys with federal or state money follow the law or grant that comes with it. Sections 2-235 and 2-239 add rules for federal awards.",
+   "state_rule": "In counties under 2,000,000 people, bids are required above $30,000 for goods and most services, and above $35,000 for computers and phones. Cook County has its own rules, which were not read. Counties may use state contracts and joint bids under 30 ILCS 525.",
+   "which_rule_decides_local_money": "Local rule: formal at about $30,000. Counties other than Cook must bid above $30,000. Cook County sets its own limit.",
+   "with_federal_grant_money": "Quotes above $10,000: the local rule is stricter than the federal $15,000. Formal at about $30,000: stricter than the federal $350,000.",
+   "document_title": "Kane County Procurement Ordinance",
+   "document_number": "Ord. 15-364, amended by 21-538, 22-144 and 23-340",
+   "effective_or_revision_date": "December 8, 2015; amended through August 8, 2023",
+   "source_link": "https://kanecountyil.gov/Documents/Purchasing/Purchasing%20Ordinance.pdf",
+   "read_date": "2026-12-26",
+   "pages_cited": "not numbered, 4-1",
+   "not_confirmed": [],
+   "notes": "The finance policy on departmental purchasing (https://www.kanecountyil.gov/Documents/Finance%20Department/Finance%20and%20Budget%20Policies/04-Departmental%20Purchasing%20Policies.pdf), amended May 14, 2024, uses the same $10,000 and $30,000 lines.",
+   "document_has_personal_details": false,
+   "exact_quotes": [
+    {
+     "topic": "No-quote limit",
+     "section": "2-212A1",
+     "page": "not numbered",
+     "text": "less than ten thousand dollars ($10,000.00).",
+     "link": "https://kanecountyil.gov/Documents/Purchasing/Purchasing%20Ordinance.pdf"
+    },
+    {
+     "topic": "Quotes",
+     "section": "2-212A2",
+     "page": "not numbered",
+     "text": "at least three (3) quotations have been obtained prior to selection.",
+     "link": "https://kanecountyil.gov/Documents/Purchasing/Purchasing%20Ordinance.pdf"
+    },
+    {
+     "topic": "Formal bid",
+     "section": "2-212A",
+     "page": "not numbered",
+     "text": "is established at the level of thirty thousand dollars ($30,000.00)",
+     "link": "https://kanecountyil.gov/Documents/Purchasing/Purchasing%20Ordinance.pdf"
+    },
+    {
+     "topic": "Who approves",
+     "section": "Departmental Purchasing Policies",
+     "page": "4-1",
+     "text": "No one person shall have the authority to enter into a contract or commit the resources of",
+     "link": "https://www.kanecountyil.gov/Documents/Finance%20Department/Finance%20and%20Budget%20Policies/04-Departmental%20Purchasing%20Policies.pdf"
+    },
+    {
+     "topic": "Co-ops and other governments' contracts",
+     "section": "2-221A",
+     "page": "not numbered",
+     "text": "through any governmental agency without complying with the requirements of subsection 2-214A",
+     "link": "https://kanecountyil.gov/Documents/Purchasing/Purchasing%20Ordinance.pdf"
+    },
+    {
+     "topic": "Exceptions",
+     "section": "2-217A",
+     "page": "not numbered",
+     "text": "An emergency purchase equaling or exceeding thirty thousand dollars ($30,000.00) may be authorized without bidding",
+     "link": "https://kanecountyil.gov/Documents/Purchasing/Purchasing%20Ordinance.pdf"
+    },
+    {
+     "topic": "Federal money",
+     "section": "2-206B",
+     "page": "not numbered",
+     "text": "Procurements involving federal or state funding will be subject to any applicable law, regulation or grant.",
+     "link": "https://kanecountyil.gov/Documents/Purchasing/Purchasing%20Ordinance.pdf"
+    }
+   ],
+   "save_by_hand": []
+  },
+  {
+   "metro": "Chicago",
+   "agency": "McHenry County",
+   "type": "county",
+   "county": "McHenry",
+   "completeness": "Complete",
+   "contracts_it_can_use": "The county may join cooperative agreements under the Governmental Joint Purchasing Act, and may buy from other public units outside the bid rules.",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": 5000,
+   "no_quote_rule": "Buys under $5,000 are up to the department head.",
+   "quote_rule": "From $5,000 to $30,000, get three quotes. The lowest acceptable quote wins.",
+   "formal_bid_starts_at": 30000,
+   "formal_rule": "Goods, services, equipment and construction over $30,000 need competitive sealed bids, with notice at least ten days before opening.",
+   "elected_or_board_approval_above": 30000,
+   "who_approves": "The County Board approves contracts over $30,000 by resolution after two committees recommend them. The Board Chairman or the Director of Purchasing signs contracts from $5,000 to $30,000.",
+   "exceptions": "Exceptions include a single source, used equipment, auctions, legal services and emergencies. An emergency over $30,000 needs a confirming resolution.",
+   "local_preference": "Not found in the part read.",
+   "local_document_on_federal_money": "Buys with state or federal money must follow the mandatory laws that come with it.",
+   "state_rule": "In counties under 2,000,000 people, bids are required above $30,000 for goods and most services, and above $35,000 for computers and phones. Cook County has its own rules, which were not read. Counties may use state contracts and joint bids under 30 ILCS 525.",
+   "which_rule_decides_local_money": "Local rule: formal at about $30,000. Counties other than Cook must bid above $30,000. Cook County sets its own limit.",
+   "with_federal_grant_money": "Quotes above $5,000: the local rule is stricter than the federal $15,000. Formal at about $30,000: stricter than the federal $350,000.",
+   "document_title": "McHenry County Purchasing Ordinance",
+   "document_number": "",
+   "effective_or_revision_date": "revised November 1, 2023",
+   "source_link": "https://mchenrycountyil.gov/departments/purchasing/purchasing-ordinance",
+   "read_date": "2026-12-26",
+   "pages_cited": "web page",
+   "not_confirmed": [
+    "Local preference (the last part of the ordinance was not read)"
+   ],
+   "notes": "A September 2023 county slide deck (https://mchenrycountyil.gov/home/showpublisheddocument/113519/638319299436500000) still showed $3,000 as the no-quote line and said a rise to $5,000 was under review. The November 2023 ordinance is newer and says $5,000.",
+   "document_has_personal_details": true,
+   "exact_quotes": [
+    {
+     "topic": "No-quote limit",
+     "section": "5-103(1)",
+     "page": "web page",
+     "text": "can be made at Department Head discretion",
+     "link": "https://mchenrycountyil.gov/departments/purchasing/purchasing-ordinance"
+    },
+    {
+     "topic": "Quotes",
+     "section": "5-103(2)",
+     "page": "web page",
+     "text": "require that three (3) Quotations be obtained",
+     "link": "https://mchenrycountyil.gov/departments/purchasing/purchasing-ordinance"
+    },
+    {
+     "topic": "Formal bid",
+     "section": "3-101",
+     "page": "web page",
+     "text": "where the total cost exceeds $30,000 shall be subject to competitive sealed bidding",
+     "link": "https://mchenrycountyil.gov/departments/purchasing/purchasing-ordinance"
+    },
+    {
+     "topic": "Who approves",
+     "section": "5-101(2)",
+     "page": "web page",
+     "text": "Purchases over $30,000 must be authorized by the County Board.",
+     "link": "https://mchenrycountyil.gov/departments/purchasing/purchasing-ordinance"
+    },
+    {
+     "topic": "Co-ops and other governments' contracts",
+     "section": "10-101",
+     "page": "web page",
+     "text": "Subject to 30 ILCS 525, commonly known as the Illinois Governmental Joint Purchasing Act",
+     "link": "https://mchenrycountyil.gov/departments/purchasing/purchasing-ordinance"
+    },
+    {
+     "topic": "Exceptions",
+     "section": "1-102",
+     "page": "web page",
+     "text": "does not apply to the Procurement of legal Services.",
+     "link": "https://mchenrycountyil.gov/departments/purchasing/purchasing-ordinance"
+    },
+    {
+     "topic": "Federal money",
+     "section": "1-102",
+     "page": "web page",
+     "text": "When the Procurement involves the expenditure of State or Federal assistance or Contract funds",
+     "link": "https://mchenrycountyil.gov/departments/purchasing/purchasing-ordinance"
+    }
+   ],
+   "save_by_hand": [
+    {
+     "link": "https://codelibrary.amlegal.com/codes/mchenrycounty/latest/mchenrycounty_il/0-0-0-27401",
+     "reason": "county code on purchasing; the code host bars AI readers"
+    },
+    {
+     "link": "https://codelibrary.amlegal.com/codes/mchenrycounty/latest/mchenrycounty_il/0-0-0-27497",
+     "reason": "county code on purchasing; the code host bars AI readers"
+    },
+    {
+     "link": "https://codelibrary.amlegal.com/codes/mchenrycounty/latest/mchenrycounty_il/0-0-0-27723",
+     "reason": "county code on purchasing; the code host bars AI readers"
+    },
+    {
+     "link": "https://codelibrary.amlegal.com/codes/mchenrycounty/latest/mchenrycounty_il/0-0-0-27735",
+     "reason": "county code on purchasing; the code host bars AI readers"
+    }
+   ]
+  },
+  {
+   "metro": "Chicago",
+   "agency": "Chicago Public Schools (Board of Education of the City of Chicago)",
+   "type": "school district",
+   "county": "Cook",
+   "completeness": "Complete",
+   "contracts_it_can_use": "Board Rule 7-4 lets the Chief Procurement Officer approve buying from another government's contract if that contract was bid in a way that substantially meets these rules and a separate Board contract is signed first. Purchasing cooperatives and the Illinois School Purchasing Network are allowed too. Over $500,000 a year needs the Board.",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": 35000,
+   "no_quote_rule": "With non-federal money, three quotes are optional up to $35,000, bought on a purchase order. With federal money they are optional only up to $10,000.",
+   "quote_rule": "With federal money, three quotes are required from $10,000.01 to $35,000. Items that need not be bid but cost over $35,000 need at least three written quotes.",
+   "formal_bid_starts_at": 35000,
+   "formal_rule": "Items that can be bid need sealed competitive bids above $35,000. Notice runs in a newspaper at least ten days before bids are due.",
+   "elected_or_board_approval_above": 500000,
+   "who_approves": "The Chief Procurement Officer approves $35,001 to $500,000 a year. The Board approves anything over $500,000 a year. Principals can approve up to $10,000.",
+   "exceptions": "Listed exceptions include professional services, perishable food, single-source goods, data processing and phone equipment, and repair work up to $50,000. Emergencies outside normal approval need a three-quarters Board vote. Sole source over $35,000 goes to a committee and is posted three weeks.",
+   "local_preference": "Not found in the rules or the manual.",
+   "local_document_on_federal_money": "The manual follows 2 CFR 200.320: up to $10,000 may be bought without quotes if spread fairly among suppliers, and three quotes are needed from $10,000.01 to $35,000.",
+   "state_rule": "Bids are required above $35,000 for supplies, materials and work, or a lower limit set by the board. State law sets no quote tier. Districts may use state contracts and joint bids under 30 ILCS 525.",
+   "which_rule_decides_local_money": "State and local rules match: formal at about $35,000. Below that, the local quote and approval rules decide.",
+   "with_federal_grant_money": "Quotes above $15,000, not $35,000, unless the agency has certified a higher federal limit in writing (up to $50,000). Formal at about $35,000: stricter than the federal $350,000.",
+   "document_title": "Board Rule 7-2 and the 2024 Procurement Manual",
+   "document_number": "Board Report 23-1214-RU2",
+   "effective_or_revision_date": "rules adopted December 14, 2023; manual January 2024",
+   "source_link": "https://www.cps.edu/sites/cps-policy-rules/board-rules/chapter-7/7-2",
+   "read_date": "2026-12-26",
+   "pages_cited": "web page, 12",
+   "not_confirmed": [
+    "Local preference"
+   ],
+   "notes": "The web page's own description still says $25,000, but the rule text says $35,000 and the manual agrees. A bid notice detail: the page lists the December rule as both 2023 and 2024. The manual is at https://cps.edu/globalassets/cps-pages/procurement/external-procurement-manual-2024-.pdf and Rule 7-4 is at https://cps.edu/sites/cps-policy-rules/board-rules/chapter-7/7-4.",
+   "document_has_personal_details": false,
+   "exact_quotes": [
+    {
+     "topic": "Formal bid",
+     "section": "Rule 7-2",
+     "page": "web page",
+     "text": "all contracts for the purchases of supplies, materials or work in excess of $35,000",
+     "link": "https://www.cps.edu/sites/cps-policy-rules/board-rules/chapter-7/7-2"
+    },
+    {
+     "topic": "Who approves",
+     "section": "Rule 7-2",
+     "page": "web page",
+     "text": "All contracts and purchases of Biddable Items in excess of $500,000 per year must be approved by the Board.",
+     "link": "https://www.cps.edu/sites/cps-policy-rules/board-rules/chapter-7/7-2"
+    },
+    {
+     "topic": "No-quote limit",
+     "section": "4.1",
+     "page": "12",
+     "text": "shall be completed via a Purchase Order",
+     "link": "https://cps.edu/globalassets/cps-pages/procurement/external-procurement-manual-2024-.pdf"
+    },
+    {
+     "topic": "Co-ops and other governments' contracts",
+     "section": "Rule 7-4",
+     "page": "web page",
+     "text": "shall substantially comply with the competitive procurement requirements of these Rules.",
+     "link": "https://cps.edu/sites/cps-policy-rules/board-rules/chapter-7/7-4"
+    },
+    {
+     "topic": "Co-ops and other governments' contracts",
+     "section": "Rule 7-4",
+     "page": "web page",
+     "text": "those purchases over $500,000 per year require Board approval.",
+     "link": "https://cps.edu/sites/cps-policy-rules/board-rules/chapter-7/7-4"
+    },
+    {
+     "topic": "Exceptions",
+     "section": "Rule 7-2",
+     "page": "web page",
+     "text": "involving an expenditure not to exceed $50,000",
+     "link": "https://www.cps.edu/sites/cps-policy-rules/board-rules/chapter-7/7-2"
+    }
+   ],
+   "save_by_hand": []
+  },
+  {
+   "metro": "Chicago",
+   "agency": "City Colleges of Chicago",
+   "type": "college district",
+   "county": "Cook",
+   "completeness": "Complete, older document",
+   "contracts_it_can_use": "The policy names two purchasing consortiums, ICCSPC and US Communities, and allows joint buying when it helps the district. Consortium buys are exempt from bidding but are reported to the Board each month.",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": 1000,
+   "no_quote_rule": "Buys under $1,000 need no competition, though comparing prices is advised.",
+   "quote_rule": "From $1,000 to under $2,500, get three price quotes. From $2,500 to $25,000, get three written quotes, one from a minority-owned or woman-owned business.",
+   "formal_bid_starts_at": 25000,
+   "formal_rule": "Single buys over $25,000 need formal competitive bidding.",
+   "elected_or_board_approval_above": 25000,
+   "who_approves": "The Board approves buys from one vendor over $25,000 in a fiscal year. The Chancellor can approve contracts of $25,000 or less.",
+   "exceptions": "Exceptions include price changes up to 10% of the contract, single projects up to $15,000, and emergencies approved by three-quarters of the Board.",
+   "local_preference": "Not found. The policy only asks for reports on spending with vendors in Chicago.",
+   "local_document_on_federal_money": "The district says it will follow federal law to stay eligible for federal aid. No separate limits were found.",
+   "state_rule": "The Illinois rules page does not cover this kind of agency, so its state bid limit was not checked.",
+   "which_rule_decides_local_money": "Local rule: formal at about $25,000. The Illinois limit for this kind of agency was not checked. The local document is old, so confirm it.",
+   "with_federal_grant_money": "Quotes above $1,000: the local rule is stricter than the federal $15,000. Formal at about $25,000: stricter than the federal $350,000.",
+   "document_title": "Board Policies and Procedures",
+   "document_number": "",
+   "effective_or_revision_date": "revised May 9, 2019",
+   "source_link": "https://www.ccc.edu/departments/Documents/Board%20Office/BOARD%20POLICIES%20AND%20PROCEDURES.pdf",
+   "read_date": "2026-12-26",
+   "pages_cited": "",
+   "not_confirmed": [
+    "An edition newer than 2019"
+   ],
+   "notes": "This edition dates from 2019. Newer policies may have different limits. US Communities is now part of another cooperative, so check the name before use.",
+   "document_has_personal_details": false,
+   "exact_quotes": [
+    {
+     "topic": "No-quote limit",
+     "section": "2.2",
+     "page": "not shown",
+     "text": "Competitive bidding is not required.",
+     "link": "https://www.ccc.edu/departments/Documents/Board%20Office/BOARD%20POLICIES%20AND%20PROCEDURES.pdf"
+    },
+    {
+     "topic": "Quotes",
+     "section": "2.2",
+     "page": "not shown",
+     "text": "Informal competitive bidding is required and therefore each user department must obtain three written bid quotations",
+     "link": "https://www.ccc.edu/departments/Documents/Board%20Office/BOARD%20POLICIES%20AND%20PROCEDURES.pdf"
+    },
+    {
+     "topic": "Formal bid",
+     "section": "2.3",
+     "page": "not shown",
+     "text": "In accordance with State Law, all single purchases exceeding $25,000 require competitive bidding.",
+     "link": "https://www.ccc.edu/departments/Documents/Board%20Office/BOARD%20POLICIES%20AND%20PROCEDURES.pdf"
+    },
+    {
+     "topic": "Who approves",
+     "section": "2.4",
+     "page": "not shown",
+     "text": "All purchases from a single vendor exceeding $25,000 during a fiscal year must be approved by the Board.",
+     "link": "https://www.ccc.edu/departments/Documents/Board%20Office/BOARD%20POLICIES%20AND%20PROCEDURES.pdf"
+    },
+    {
+     "topic": "Co-ops and other governments' contracts",
+     "section": "2.5",
+     "page": "not shown",
+     "text": "The Board has authorized joint procurement when it has been determined to be advantageous",
+     "link": "https://www.ccc.edu/departments/Documents/Board%20Office/BOARD%20POLICIES%20AND%20PROCEDURES.pdf"
+    },
+    {
+     "topic": "Exceptions",
+     "section": "2.3.4(D)",
+     "page": "not shown",
+     "text": "not in excess of 10% of the contract price",
+     "link": "https://www.ccc.edu/departments/Documents/Board%20Office/BOARD%20POLICIES%20AND%20PROCEDURES.pdf"
+    },
+    {
+     "topic": "Federal money",
+     "section": "2.6.1(A)",
+     "page": "not shown",
+     "text": "the District will comply with federal law and regulations and take all necessary steps to",
+     "link": "https://www.ccc.edu/departments/Documents/Board%20Office/BOARD%20POLICIES%20AND%20PROCEDURES.pdf"
+    }
+   ],
+   "save_by_hand": []
+  },
+  {
+   "metro": "Chicago",
+   "agency": "Chicago Transit Authority",
+   "type": "transit",
+   "county": "Cook",
+   "completeness": "Partial",
+   "contracts_it_can_use": "The CTA can buy from State of Illinois contracts, from a public cooperative purchasing organization, and from other governments' contracts that allow it. Piggybacking is not allowed for services or for open-ended quantity contracts. Joint buys with Illinois governments are allowed.",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": null,
+   "no_quote_rule": "Not found: the policy names no amount below which no competition is needed. Buys up to $40,000 are to be competed whenever possible.",
+   "quote_rule": "Buys up to $40,000 follow an informal competitive process. The number of quotes was not found.",
+   "formal_bid_starts_at": 40000,
+   "formal_rule": "Goods, services and construction over $40,000 must be competitively bid and publicly advertised.",
+   "elected_or_board_approval_above": null,
+   "who_approves": "Purchasing managers can sign up to $20,000, general managers up to $40,000 and the vice president of purchasing up to $50,000. The president's level goes up to $250,000 for professional services and $100,000 for sole source. The Board line for bid contracts was not found.",
+   "exceptions": "Sole source, emergency or public urgency, and state contract buys are listed. Emergency buys need no public notice.",
+   "local_preference": "The policy bars in-state or local geographic preferences in the federal section.",
+   "local_document_on_federal_money": "Contracts paid with Federal Transit Administration money must carry the federal clauses, and advance payments need written approval first.",
+   "state_rule": "The Illinois rules page does not cover this kind of agency, so its state bid limit was not checked.",
+   "which_rule_decides_local_money": "Local rule: formal at about $40,000. The Illinois limit for this kind of agency was not checked.",
+   "with_federal_grant_money": "Quotes: local start not found; needed above $15,000 at the latest. Formal at about $40,000: stricter than the federal $350,000.",
+   "document_title": "CTA Procurement Policies and Procedures, Version 7.07",
+   "document_number": "Version 7.07",
+   "effective_or_revision_date": "May 7, 2026",
+   "source_link": "https://www.transitchicago.com/assets/1/28/CTA_Procurement_Policies_and_Procedures.pdf",
+   "read_date": "2026-12-26",
+   "pages_cited": "30, 5, 4, 33, 32, 28",
+   "not_confirmed": [
+    "A no-competition limit",
+    "How many quotes are needed",
+    "The Board line for bid contracts"
+   ],
+   "notes": "All contracts over $10,000 are reported to the Board. Other pages checked: https://transitchicago.com/procurement/regulations-and-policies",
+   "document_has_personal_details": false,
+   "exact_quotes": [
+    {
+     "topic": "Formal bid",
+     "section": "4.1(B)",
+     "page": "30",
+     "text": "that exceed $40,000 will comply with the Competitive Bidding and Public Advertisement requirements",
+     "link": "https://www.transitchicago.com/assets/1/28/CTA_Procurement_Policies_and_Procedures.pdf"
+    },
+    {
+     "topic": "Quotes",
+     "section": "4.1(C)",
+     "page": "30",
+     "text": "All contracts or purchase orders that do not exceed $40,000 will be awarded competitively whenever possible",
+     "link": "https://www.transitchicago.com/assets/1/28/CTA_Procurement_Policies_and_Procedures.pdf"
+    },
+    {
+     "topic": "Who approves",
+     "section": "1.7(C)",
+     "page": "5",
+     "text": "may authorize and execute contracts up to a maximum of $50,000.",
+     "link": "https://www.transitchicago.com/assets/1/28/CTA_Procurement_Policies_and_Procedures.pdf"
+    },
+    {
+     "topic": "Co-ops and other governments' contracts",
+     "section": "1.4(H)",
+     "page": "4",
+     "text": "under any contract let by the State of Illinois pursuant to lawful procurement procedures.",
+     "link": "https://www.transitchicago.com/assets/1/28/CTA_Procurement_Policies_and_Procedures.pdf"
+    },
+    {
+     "topic": "Co-ops and other governments' contracts",
+     "section": "4.4(A)",
+     "page": "33",
+     "text": "Piggybacking is not permitted for contracts for services.",
+     "link": "https://www.transitchicago.com/assets/1/28/CTA_Procurement_Policies_and_Procedures.pdf"
+    },
+    {
+     "topic": "Exceptions",
+     "section": "4.3(B)",
+     "page": "32",
+     "text": "Public Notice of Emergency or Public Exigency contracts is not required.",
+     "link": "https://www.transitchicago.com/assets/1/28/CTA_Procurement_Policies_and_Procedures.pdf"
+    },
+    {
+     "topic": "Local preference",
+     "section": "3.12",
+     "page": "28",
+     "text": "the use of statutorily or administratively imposed in-State or local geographical preferences",
+     "link": "https://www.transitchicago.com/assets/1/28/CTA_Procurement_Policies_and_Procedures.pdf"
+    },
+    {
+     "topic": "Federal money",
+     "section": "3.15(A)",
+     "page": "28",
+     "text": "All FTA-funded contracts must contain the appropriate Federal contract",
+     "link": "https://www.transitchicago.com/assets/1/28/CTA_Procurement_Policies_and_Procedures.pdf"
+    }
+   ],
+   "save_by_hand": []
+  },
+  {
+   "metro": "Chicago",
+   "agency": "Northern Illinois Transit Authority (formerly the Regional Transportation Authority)",
+   "type": "transit",
+   "county": "Cook",
+   "completeness": "Complete, older document",
+   "contracts_it_can_use": "Piggyback buys are allowed on an existing, publicly bid contract with another government agency. Joint buys with Illinois governments must follow the Governmental Joint Purchasing Act.",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": 10000,
+   "no_quote_rule": "Buys of $10,000 or less need just one quote.",
+   "quote_rule": "Up to $100,000, competitive quotes should come from at least three sources.",
+   "formal_bid_starts_at": 100000,
+   "formal_rule": "Bids or proposals are used when the contract is expected to be over $100,000. Construction over $40,000 must be publicly bid.",
+   "elected_or_board_approval_above": 100000,
+   "who_approves": "The Executive Director can sign up to $100,000. The Board approves everything over $100,000 and every emergency contract.",
+   "exceptions": "Sole source and agreements between governments are exempt. The Executive Director and the Chairman can declare an emergency, which the Board must then ratify.",
+   "local_preference": "Not found: the rules say every vendor gets an equal chance.",
+   "local_document_on_federal_money": "Buys paid in whole or part with federal money must follow the federal rules in Article 7.",
+   "state_rule": "The Illinois rules page does not cover this kind of agency, so its state bid limit was not checked.",
+   "which_rule_decides_local_money": "Local rule: formal at about $100,000. The Illinois limit for this kind of agency was not checked. The local document is old, so confirm it.",
+   "with_federal_grant_money": "Quotes above $10,000: the local rule is stricter than the federal $15,000. Formal at about $100,000: stricter than the federal $350,000.",
+   "document_title": "RTA Procurement Rules and Regulations",
+   "document_number": "",
+   "effective_or_revision_date": "September 2021 on the cover; posted as the 2025 file",
+   "source_link": "https://www.rtachicago.org/uploads/files/general/About-RTA/Procurement-Rules-Regulations-2025.pdf",
+   "read_date": "2026-12-26",
+   "pages_cited": "10, 8, 14, 9, 11",
+   "not_confirmed": [
+    "Figures in the August 28, 2026 update"
+   ],
+   "notes": "The agency became the Northern Illinois Transit Authority in 2026. An updated set of rules dated August 28, 2026 is posted, but only as a Word file that could not be read here: https://nita.illinois.gov/uploads/files/general/About-RTA/Updated-8.28.26-Procurement-Rules-Regulations-2025.docx. Check it before relying on these figures.",
+   "document_has_personal_details": false,
+   "exact_quotes": [
+    {
+     "topic": "No-quote limit",
+     "section": "6.2",
+     "page": "10",
+     "text": "Contracts that do not exceed $10,000 may be executed after receiving at least one (1) quote.",
+     "link": "https://www.rtachicago.org/uploads/files/general/About-RTA/Procurement-Rules-Regulations-2025.pdf"
+    },
+    {
+     "topic": "Quotes",
+     "section": "5.2",
+     "page": "8",
+     "text": "Competitive quotes should be solicited from at least three (3) sources",
+     "link": "https://www.rtachicago.org/uploads/files/general/About-RTA/Procurement-Rules-Regulations-2025.pdf"
+    },
+    {
+     "topic": "Formal bid",
+     "section": "5.3",
+     "page": "8",
+     "text": "IFBs are used when the Contract value is expected to be greater than $100,000",
+     "link": "https://www.rtachicago.org/uploads/files/general/About-RTA/Procurement-Rules-Regulations-2025.pdf"
+    },
+    {
+     "topic": "Who approves",
+     "section": "10.1",
+     "page": "14",
+     "text": "All Contracts valued greater than $100,000 require Board approval.",
+     "link": "https://www.rtachicago.org/uploads/files/general/About-RTA/Procurement-Rules-Regulations-2025.pdf"
+    },
+    {
+     "topic": "Co-ops and other governments' contracts",
+     "section": "5.7",
+     "page": "9",
+     "text": "existing, publicly solicited Contract with another government agency",
+     "link": "https://www.rtachicago.org/uploads/files/general/About-RTA/Procurement-Rules-Regulations-2025.pdf"
+    },
+    {
+     "topic": "Exceptions",
+     "section": "6.1",
+     "page": "9",
+     "text": "Where the goods or services are economically procurable from only one source.",
+     "link": "https://www.rtachicago.org/uploads/files/general/About-RTA/Procurement-Rules-Regulations-2025.pdf"
+    },
+    {
+     "topic": "Federal money",
+     "section": "7.1",
+     "page": "11",
+     "text": "any procurement which will be funded in whole or in part with federal funds",
+     "link": "https://www.rtachicago.org/uploads/files/general/About-RTA/Procurement-Rules-Regulations-2025.pdf"
+    }
+   ],
+   "save_by_hand": [
+    {
+     "link": "https://nita.illinois.gov/uploads/files/general/About-RTA/Updated-8.28.26-Procurement-Rules-Regulations-2025.docx",
+     "reason": "a Word file that could not be read as text here"
+    }
+   ]
+  },
+  {
+   "metro": "Chicago",
+   "agency": "Pace Suburban Bus",
+   "type": "transit",
+   "county": "Cook",
+   "completeness": "Complete",
+   "contracts_it_can_use": "Cooperative buys are exempt from bidding when the other government used competitive bidding. The State of Illinois Joint Purchasing Program is a named example. Joint buys led by another government are exempt too.",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": 10000,
+   "no_quote_rule": "Micro-purchases go up to $10,000. The Pace page does not say how many quotes they need.",
+   "quote_rule": "Small purchases up to $250,000 are made by quotes sent by email, phone or the supplier portal.",
+   "formal_bid_starts_at": 250000,
+   "formal_rule": "Goods and services over $250,000 must be bid or go through competitive proposals. Construction-related services start at $40,000.",
+   "elected_or_board_approval_above": 500000,
+   "who_approves": "The Executive Director signs bid contracts from $250,001 to $500,000. The Board approves bid contracts over $500,000 and proposal contracts over $250,000. Sole source over $150,000 also needs the Board.",
+   "exceptions": "Exemptions include legal services, emergencies found in writing, buys the Board finds unsuited to bidding (non-federal money only), and buses bought by negotiation with a two-thirds Board vote.",
+   "local_preference": "Not found. Negotiated bus buys can weigh goods made or services provided in Illinois.",
+   "local_document_on_federal_money": "Federally funded buys must follow 2 CFR part 200 and Federal Transit Administration Circular 4220.1F.",
+   "state_rule": "The Illinois rules page does not cover this kind of agency, so its state bid limit was not checked.",
+   "which_rule_decides_local_money": "Local rule: formal at about $250,000. The Illinois limit for this kind of agency was not checked.",
+   "with_federal_grant_money": "Quotes above $10,000: the local rule is stricter than the federal $15,000. Formal at about $250,000: stricter than the federal $350,000.",
+   "document_title": "Ordinance SBD 23-74, Public Bidding Regulations",
+   "document_number": "SBD 23-74",
+   "effective_or_revision_date": "adopted October 18, 2023, effective October 24, 2023",
+   "source_link": "https://www.pacebus.com/sites/default/files/2024-03/SBD%2023-74%20Ordinance%20Public%20Bidding%20Regulations%20rev.pdf",
+   "read_date": "2026-12-26",
+   "pages_cited": "web page, 4, 9, 6, 5, 3",
+   "not_confirmed": [
+    "An ordinance behind the $350,000 figure on the Pace guide page"
+   ],
+   "notes": "Two Pace pages disagree. The doing business guide (https://pacebus.com/guide-doing-business-pace) now says bids start above $350,000 and quotes apply at $350,000 or less. The types of solicitations page (https://pacebus.com/types-solicitations) and the 2023 ordinance say $250,000. The ordinance is used here because it is the formal rule. Ask Pace whether a newer ordinance raised it.",
+   "document_has_personal_details": false,
+   "exact_quotes": [
+    {
+     "topic": "Exceptions",
+     "section": "Sole source",
+     "page": "web page",
+     "text": "approval by Pace's Board of Directors if the contract is over $150,000.",
+     "link": "https://pacebus.com/guide-doing-business-pace"
+    },
+    {
+     "topic": "Formal bid",
+     "section": "3.01",
+     "page": "4",
+     "text": "involving a cost of more than $250,000, or construction-related services",
+     "link": "https://www.pacebus.com/sites/default/files/2024-03/SBD%2023-74%20Ordinance%20Public%20Bidding%20Regulations%20rev.pdf"
+    },
+    {
+     "topic": "Formal bid",
+     "section": "Guide",
+     "page": "web page",
+     "text": "must be accomplished by free and open bidding via the Invitation for Bid (IFB) or Request for Proposal (RFP) process.",
+     "link": "https://pacebus.com/guide-doing-business-pace"
+    },
+    {
+     "topic": "Who approves",
+     "section": "5.02(c)",
+     "page": "9",
+     "text": "after Board approval if the contract is more than $500,000",
+     "link": "https://www.pacebus.com/sites/default/files/2024-03/SBD%2023-74%20Ordinance%20Public%20Bidding%20Regulations%20rev.pdf"
+    },
+    {
+     "topic": "Co-ops and other governments' contracts",
+     "section": "3.05(t)",
+     "page": "6",
+     "text": "cooperative purchases, including a contract awarded utilizing a schedule",
+     "link": "https://www.pacebus.com/sites/default/files/2024-03/SBD%2023-74%20Ordinance%20Public%20Bidding%20Regulations%20rev.pdf"
+    },
+    {
+     "topic": "Exceptions",
+     "section": "3.05(c)",
+     "page": "5",
+     "text": "non-federally funded procurements for which the Board determines that",
+     "link": "https://www.pacebus.com/sites/default/files/2024-03/SBD%2023-74%20Ordinance%20Public%20Bidding%20Regulations%20rev.pdf"
+    },
+    {
+     "topic": "Federal money",
+     "section": "1.01",
+     "page": "3",
+     "text": "adhere to the requirements specified in 2 C.F.R. part 200",
+     "link": "https://www.pacebus.com/sites/default/files/2024-03/SBD%2023-74%20Ordinance%20Public%20Bidding%20Regulations%20rev.pdf"
+    }
+   ],
+   "save_by_hand": []
+  },
+  {
+   "metro": "Chicago",
+   "agency": "DuPage Airport Authority",
+   "type": "airport",
+   "county": "DuPage",
+   "completeness": "Complete",
+   "contracts_it_can_use": "Buys from contracts awarded through a joint purchasing alliance are exempt from the authority's own competition.",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": 1999.99,
+   "no_quote_rule": "Buys up to $1,999.99 need no competitive quotes.",
+   "quote_rule": "Between $2,000 and $29,999.99, competitive quotes apply. The number of quotes was not found.",
+   "formal_bid_starts_at": 30000,
+   "formal_rule": "Contracts over $29,999.99 go through formal bids. An invitation for bids is the preferred method.",
+   "elected_or_board_approval_above": 30000,
+   "who_approves": "The Executive Director approves contracts from $5,000 to under $30,000 and all sole source and emergency buys. The Board of Commissioners approves contracts over $29,999.99.",
+   "exceptions": "Sole source and unusual, urgent need are named exceptions.",
+   "local_preference": "The authority aims to buy from qualified local bidders. The preference does not apply to work paid with certain outside grant money.",
+   "local_document_on_federal_money": "Buys with federal or state grant money must follow the grant rules.",
+   "state_rule": "The Illinois rules page does not cover this kind of agency, so its state bid limit was not checked.",
+   "which_rule_decides_local_money": "Local rule: formal at about $30,000. The Illinois limit for this kind of agency was not checked.",
+   "with_federal_grant_money": "Quotes above $1,999.99: the local rule is stricter than the federal $15,000. Formal at about $30,000: stricter than the federal $350,000.",
+   "document_title": "DuPage Airport Authority Procurement Code",
+   "document_number": "",
+   "effective_or_revision_date": "January 17, 2024 (in the file name)",
+   "source_link": "https://dupageairport.gov/wp-content/uploads/2024/01/DAAProcurementCode011724.pdf",
+   "read_date": "2026-12-26",
+   "pages_cited": "4, 5, 8, 10, 26",
+   "not_confirmed": [
+    "How many quotes are needed"
+   ],
+   "notes": "No adoption date was seen in the text. The date comes from the file name.",
+   "document_has_personal_details": false,
+   "exact_quotes": [
+    {
+     "topic": "No-quote limit",
+     "section": "6-4",
+     "page": "4",
+     "text": "The maximum dollar amount for a requirement that does not require competitive quotes ($1,999.99).",
+     "link": "https://dupageairport.gov/wp-content/uploads/2024/01/DAAProcurementCode011724.pdf"
+    },
+    {
+     "topic": "Formal bid",
+     "section": "6-4",
+     "page": "5",
+     "text": "The process used for soliciting and awarding contracts that exceed $29,999.99.",
+     "link": "https://dupageairport.gov/wp-content/uploads/2024/01/DAAProcurementCode011724.pdf"
+    },
+    {
+     "topic": "Who approves",
+     "section": "6-5-3",
+     "page": "8",
+     "text": "The Board of Commissioners shall approve all Contracts that exceed $29,999.99.",
+     "link": "https://dupageairport.gov/wp-content/uploads/2024/01/DAAProcurementCode011724.pdf"
+    },
+    {
+     "topic": "Co-ops and other governments' contracts",
+     "section": "6-8(c)",
+     "page": "10",
+     "text": "Purchases made off of Contracts awarded through a joint purchasing alliance",
+     "link": "https://dupageairport.gov/wp-content/uploads/2024/01/DAAProcurementCode011724.pdf"
+    },
+    {
+     "topic": "Exceptions",
+     "section": "6-8(i)",
+     "page": "10",
+     "text": "Unusual and compelling urgency - an unusual and compelling urgency precludes full and open competition",
+     "link": "https://dupageairport.gov/wp-content/uploads/2024/01/DAAProcurementCode011724.pdf"
+    },
+    {
+     "topic": "Local preference",
+     "section": "6-18-39",
+     "page": "26",
+     "text": "it shall be the policy of the Authority to procure goods and services from qualified local bidders",
+     "link": "https://dupageairport.gov/wp-content/uploads/2024/01/DAAProcurementCode011724.pdf"
+    },
+    {
+     "topic": "Federal money",
+     "section": "6-2-1",
+     "page": "not shown",
+     "text": "When procurement involves the expenditure of federal and/or state grants funds,",
+     "link": "https://dupageairport.gov/wp-content/uploads/2024/01/DAAProcurementCode011724.pdf"
+    }
+   ],
+   "save_by_hand": []
+  },
+  {
+   "metro": "Chicago",
+   "agency": "Metropolitan Water Reclamation District of Greater Chicago",
+   "type": "water",
+   "county": "Cook",
+   "completeness": "Partial",
+   "contracts_it_can_use": "Not found on the pages read.",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": null,
+   "no_quote_rule": "Not found: the page gives no amount below which no quotes are needed.",
+   "quote_rule": "Buys of $60,000 or less can go through an informal process with a quotation request form sent by the buyer.",
+   "formal_bid_starts_at": 60000,
+   "formal_rule": "Buys over $60,000 for goods and services need free and open competitive bidding.",
+   "elected_or_board_approval_above": 60000,
+   "who_approves": "The Board of Commissioners awards formal contracts before they start.",
+   "exceptions": "Emergency, sole source and negotiated contracts are named. Emergency contracts can be awarded without advertising, pending Board approval.",
+   "local_preference": "Not found on the pages read.",
+   "local_document_on_federal_money": "Not found on the pages read.",
+   "state_rule": "The Illinois rules page does not cover this kind of agency, so its state bid limit was not checked.",
+   "which_rule_decides_local_money": "Local rule: formal at about $60,000. The Illinois limit for this kind of agency was not checked.",
+   "with_federal_grant_money": "Quotes: local start not found; needed above $15,000 at the latest. Formal at about $60,000: stricter than the federal $350,000.",
+   "document_title": "How the MWRD Procures Goods and Services",
+   "document_number": "",
+   "effective_or_revision_date": "web page, no date",
+   "source_link": "https://mwrd.org/doing-business/procurement-and-materials-management/how-mwrd-procures-goods-and-services",
+   "read_date": "2026-12-26",
+   "pages_cited": "web page, not numbered",
+   "not_confirmed": [
+    "A no-quote limit",
+    "Use of other governments' contracts",
+    "Local preference",
+    "Federal rules"
+   ],
+   "notes": "The February 2025 quick guide (https://mwrd.org/sites/default/files/2025-02/Procurement_Quick_Guide_250220.pdf) still says the Board awards goods over $25,000 and services over $10,000. The web page, which names the newer bidding portal, says $60,000 and is used here.",
+   "document_has_personal_details": false,
+   "exact_quotes": [
+    {
+     "topic": "Quotes",
+     "section": "Informal purchases",
+     "page": "web page",
+     "text": "all purchases of $60,000 or less for commodities and services, may be bid in the open competitive market",
+     "link": "https://mwrd.org/doing-business/procurement-and-materials-management/how-mwrd-procures-goods-and-services"
+    },
+    {
+     "topic": "Formal bid",
+     "section": "Formal contracts",
+     "page": "web page",
+     "text": "all purchases exceeding $60,000 for commodities and services are bid by free and open competitive bidding",
+     "link": "https://mwrd.org/doing-business/procurement-and-materials-management/how-mwrd-procures-goods-and-services"
+    },
+    {
+     "topic": "Who approves",
+     "section": "Step 5",
+     "page": "not numbered",
+     "text": "The MWRD's Board of Commissioners must approve formal contracts and purchase orders before they are awarded.",
+     "link": "https://mwrd.org/sites/default/files/2025-02/Procurement_Quick_Guide_250220.pdf"
+    },
+    {
+     "topic": "Exceptions",
+     "section": "Emergency",
+     "page": "web page",
+     "text": "contracts may be awarded, without formal advertisement, pending approval by the Board of Commissioners.",
+     "link": "https://mwrd.org/doing-business/procurement-and-materials-management/how-mwrd-procures-goods-and-services"
+    }
+   ],
+   "save_by_hand": []
+  },
+  {
+   "metro": "Chicago",
+   "agency": "Cook County Health",
+   "type": "hospital",
+   "county": "Cook",
+   "completeness": "Complete, older document",
+   "contracts_it_can_use": "A contract from a comparable government may be used at a price at least as good. Group purchasing organizations need System Board approval of membership. Joint buying and use of Cook County contracts are allowed, with System Board approval at $150,000 or more.",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": 5000,
+   "no_quote_rule": "Buys under $5,000 from one vendor in a fiscal year need no competitive method.",
+   "quote_rule": "From $5,000 to under $150,000, bids may be asked for through a website notice.",
+   "formal_bid_starts_at": 150000,
+   "formal_rule": "Competitive bids are required when the estimated price is $150,000 or more. The notice must be up at least five days.",
+   "elected_or_board_approval_above": 150000,
+   "who_approves": "The System Board approves contracts of $150,000 or more, and same-vendor buys that add up to $150,000 in a fiscal year. The CEO or a designee approves smaller ones.",
+   "exceptions": "Sole source is allowed when there is only one workable source, with a letter of reasons. The CEO can approve an emergency buy, reported to the Finance Committee within five business days.",
+   "local_preference": "A local business can win if its bid is no more than 2% above the lowest bid. A 5% veteran-owned business preference is also listed.",
+   "local_document_on_federal_money": "If federal money pays and federal rules require it, the contract must require federal prevailing wages. No separate federal limits were found.",
+   "state_rule": "The Illinois rules page does not cover this kind of agency, so its state bid limit was not checked.",
+   "which_rule_decides_local_money": "Local rule: formal at about $150,000. The Illinois limit for this kind of agency was not checked. The local document is old, so confirm it.",
+   "with_federal_grant_money": "Quotes above $5,000: the local rule is stricter than the federal $15,000. Formal at about $150,000: stricter than the federal $350,000.",
+   "document_title": "Cook County Health and Hospitals System Procurement Policy",
+   "document_number": "",
+   "effective_or_revision_date": "October 27, 2011",
+   "source_link": "https://cookcountyhealth.org/wp-content/uploads/CCHHS-Procurement-Policy-1.pdf",
+   "read_date": "2026-12-26",
+   "pages_cited": "13, 11, 8, 15, 19, 17",
+   "not_confirmed": [
+    "A policy newer than 2011"
+   ],
+   "notes": "This policy dates from 2011 and may have been replaced. A newer one was not found.",
+   "document_has_personal_details": false,
+   "exact_quotes": [
+    {
+     "topic": "No-quote limit",
+     "section": "2.3",
+     "page": "13",
+     "text": "less than $5,000 in the same fiscal year",
+     "link": "https://cookcountyhealth.org/wp-content/uploads/CCHHS-Procurement-Policy-1.pdf"
+    },
+    {
+     "topic": "Formal bid",
+     "section": "2.2",
+     "page": "11",
+     "text": "$150,000 or more",
+     "link": "https://cookcountyhealth.org/wp-content/uploads/CCHHS-Procurement-Policy-1.pdf"
+    },
+    {
+     "topic": "Who approves",
+     "section": "1.2",
+     "page": "8",
+     "text": "All Contracts for Purchases of $150,000.00 or more shall be approved by the System Board.",
+     "link": "https://cookcountyhealth.org/wp-content/uploads/CCHHS-Procurement-Policy-1.pdf"
+    },
+    {
+     "topic": "Co-ops and other governments' contracts",
+     "section": "2.9",
+     "page": "15",
+     "text": "subject to System Board approval if the amount applicable to the System is $150,000 or greater.",
+     "link": "https://cookcountyhealth.org/wp-content/uploads/CCHHS-Procurement-Policy-1.pdf"
+    },
+    {
+     "topic": "Exceptions",
+     "section": "2.7",
+     "page": "15",
+     "text": "only one feasible source for the item or service.",
+     "link": "https://cookcountyhealth.org/wp-content/uploads/CCHHS-Procurement-Policy-1.pdf"
+    },
+    {
+     "topic": "Local preference",
+     "section": "5.1",
+     "page": "19",
+     "text": "does not exceed the Bid of the lowest Responsive and Responsible Bidder by more than 2%.",
+     "link": "https://cookcountyhealth.org/wp-content/uploads/CCHHS-Procurement-Policy-1.pdf"
+    },
+    {
+     "topic": "Federal money",
+     "section": "3.3",
+     "page": "17",
+     "text": "if a Procurement will be paid for using federal funds",
+     "link": "https://cookcountyhealth.org/wp-content/uploads/CCHHS-Procurement-Policy-1.pdf"
+    }
+   ],
+   "save_by_hand": []
+  },
+  {
+   "metro": "Chicago",
+   "agency": "Lake County Health Department and Community Health Center",
+   "type": "hospital",
+   "county": "Lake",
+   "completeness": "Complete",
+   "contracts_it_can_use": "The department may join, sponsor or run a cooperative purchasing agreement under the Governmental Joint Purchasing Act.",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": 5000,
+   "no_quote_rule": "Below $5,000, whether to get quotes is up to the department.",
+   "quote_rule": "From $5,000 to $30,000, get three quotes whenever possible.",
+   "formal_bid_starts_at": 30000,
+   "formal_rule": "Buys over $30,000, or several buys in a year likely to pass $30,000, go to sealed bids or an electronic reverse auction. A separate $35,000 line also appears in section 4-101. Notice runs at least 12 days before opening.",
+   "elected_or_board_approval_above": 30000,
+   "who_approves": "The Materials Manager is the purchasing agent. The Board of Health acts on contracts of $30,000 or more, and the Deputy Executive Director signs them.",
+   "exceptions": "Bidding can be skipped for a single source or a contract that does not suit bidding. The Executive Director can make emergency buys, reported to the Board of Health at $30,000 or more.",
+   "local_preference": "Proposals can earn 2 extra points under section 4-101(1), and a certified minority-owned business may be preferred when all else is equal. The exact group that earns the 2 points should be checked in the text.",
+   "local_document_on_federal_money": "Buys with state or federal money follow 2 CFR 200.317 to 200.326.",
+   "state_rule": "The Illinois rules page does not cover this kind of agency, so its state bid limit was not checked.",
+   "which_rule_decides_local_money": "Local rule: formal at about $30,000. The Illinois limit for this kind of agency was not checked.",
+   "with_federal_grant_money": "Quotes above $5,000: the local rule is stricter than the federal $15,000. Formal at about $30,000: stricter than the federal $350,000.",
+   "document_title": "Lake County Health Department Purchasing Ordinance",
+   "document_number": "",
+   "effective_or_revision_date": "adopted June 22, 2011; amended through October 28, 2026",
+   "source_link": "https://www.lakecountyil.gov/DocumentCenter/View/4447",
+   "read_date": "2026-12-26",
+   "pages_cited": "4, 13, 16, 26, 20, 5",
+   "not_confirmed": [
+    "Which buys use the $35,000 line"
+   ],
+   "notes": "This is the Health Department's own ordinance, separate from the county's. Section 4-101 names both $30,000 and $35,000. Check which type of buy each covers.",
+   "document_has_personal_details": false,
+   "exact_quotes": [
+    {
+     "topic": "Quotes",
+     "section": "Quick Reference Guide",
+     "page": "4",
+     "text": "Purchases between $5,000 - $30,000",
+     "link": "https://www.lakecountyil.gov/DocumentCenter/View/4447"
+    },
+    {
+     "topic": "No-quote limit",
+     "section": "Quick Reference Guide",
+     "page": "4",
+     "text": "Quotes at department discretion",
+     "link": "https://www.lakecountyil.gov/DocumentCenter/View/4447"
+    },
+    {
+     "topic": "Formal bid",
+     "section": "4-101",
+     "page": "13",
+     "text": "in excess of $30,000 or where multiple purchases within a year are likely to exceed $30,000",
+     "link": "https://www.lakecountyil.gov/DocumentCenter/View/4447"
+    },
+    {
+     "topic": "Who approves",
+     "section": "4-102(16)(b)",
+     "page": "16",
+     "text": "shall present a recommendation on the award of a contract of $30,000 or more",
+     "link": "https://www.lakecountyil.gov/DocumentCenter/View/4447"
+    },
+    {
+     "topic": "Co-ops and other governments' contracts",
+     "section": "10-101",
+     "page": "26",
+     "text": "may either participate in, sponsor, conduct, or administer a cooperative purchasing agreement",
+     "link": "https://www.lakecountyil.gov/DocumentCenter/View/4447"
+    },
+    {
+     "topic": "Exceptions",
+     "section": "6-102",
+     "page": "20",
+     "text": "There is only one source for the required goods, service, or construction item.",
+     "link": "https://www.lakecountyil.gov/DocumentCenter/View/4447"
+    },
+    {
+     "topic": "Local preference",
+     "section": "4-101(1)",
+     "page": "13",
+     "text": "An additional 2 points will be awarded in the RFP evaluation scoring criteria",
+     "link": "https://www.lakecountyil.gov/DocumentCenter/View/4447"
+    },
+    {
+     "topic": "Federal money",
+     "section": "1-102",
+     "page": "5",
+     "text": "the procurement standards under the Federal Uniform Guidance under 2 CFR 200.317 - 326",
+     "link": "https://www.lakecountyil.gov/DocumentCenter/View/4447"
+    }
+   ],
+   "save_by_hand": []
+  },
+  {
+   "metro": "Chicago",
+   "agency": "Chicago Housing Authority",
+   "type": "housing",
+   "county": "Cook",
+   "completeness": "Rules not found",
+   "contracts_it_can_use": "Not found",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": null,
+   "no_quote_rule": "Not found: the authority's site bars AI readers from every page, so its 2022 policy has to be opened by hand.",
+   "quote_rule": "Not found",
+   "formal_bid_starts_at": null,
+   "formal_rule": "Not found",
+   "elected_or_board_approval_above": null,
+   "who_approves": "Not found",
+   "exceptions": "Not found",
+   "local_preference": "Not found",
+   "local_document_on_federal_money": "Not found",
+   "state_rule": "The Illinois rules page does not cover this kind of agency, so its state bid limit was not checked.",
+   "which_rule_decides_local_money": "Not settled: the local formal limit was not found, and it is the rule that decides.",
+   "with_federal_grant_money": "Can't be worked out until the local limits are found. Federal lines: quotes above $15,000, formal above $350,000.",
+   "document_title": "CHA Procurement Policy (not read)",
+   "document_number": "",
+   "effective_or_revision_date": "November 2022 in the file name",
+   "source_link": "",
+   "read_date": "2026-12-26",
+   "pages_cited": "",
+   "not_confirmed": [
+    "All limits: the policy sits on a site that bars AI readers"
+   ],
+   "notes": "The site's robots file names ClaudeBot as barred from the whole site. A joint presentation on the city's site gives no purchase limits: https://www.chicago.gov/content/dam/city/depts/dps/Outreach/2020VF_110520_Doing%20Business%20With%20Sister%20Agencies_Final.pdf",
+   "document_has_personal_details": false,
+   "exact_quotes": [],
+   "save_by_hand": [
+    {
+     "link": "https://thecha.org/sites/default/files/2024-09/2022ProcurementPolicy_11.22_BoardApprovedPolicies.pdf",
+     "reason": "the site bars AI readers"
+    },
+    {
+     "link": "https://thecha.org/sites/default/files/2025-01/DiversityInclusionRequirements-1.23-Procurement.pdf",
+     "reason": "the site bars AI readers"
+    }
+   ]
+  },
+  {
+   "metro": "Chicago",
+   "agency": "Chicago Park District",
+   "type": "special district",
+   "county": "Cook",
+   "completeness": "Partial",
+   "contracts_it_can_use": "The Director of Purchasing may join another government's contract. The price cannot be higher than in that contract.",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": null,
+   "no_quote_rule": "Not found with certainty: the marked-up text runs the old and new figures together where the quote range starts.",
+   "quote_rule": "Three competitive written quotes are needed between the lower and upper limits in section D.1.a, and the lowest acceptable quote wins. The dollar limits could not be read with certainty.",
+   "formal_bid_starts_at": null,
+   "formal_rule": "Sealed bids with public notice are needed above the limit in section D.1.b(1). That number prints as \"$520,000\", which may be an old and a new figure joined together, so it is not recorded.",
+   "elected_or_board_approval_above": 200000,
+   "who_approves": "The General Superintendent can enter contracts up to $200,000. The Board approves those over $200,000. Emergency spending is capped at $500,000.",
+   "exceptions": "Exceptions include emergencies, sole source, professional services, insurance, catering, and goods or services bought from another government.",
+   "local_preference": "In a tie, a bidder in the city is preferred over one outside it.",
+   "local_document_on_federal_money": "Buys with federal or state money must follow the mandatory rules that come with it.",
+   "state_rule": "The Illinois rules page does not cover this kind of agency, so its state bid limit was not checked.",
+   "which_rule_decides_local_money": "Not settled: the local formal limit was not found, and it is the rule that decides.",
+   "with_federal_grant_money": "Can't be worked out until the local limits are found. Federal lines: quotes above $15,000, formal above $350,000.",
+   "document_title": "Chicago Park District Code, Chapter XI, Purchasing and Contracting",
+   "document_number": "",
+   "effective_or_revision_date": "January 2023 revision marked up with September 2026 changes",
+   "source_link": "https://www.chicagoparkdistrict.com/media/49521/download?inline",
+   "read_date": "2026-12-26",
+   "pages_cited": "15, 11, 35, 17, 22, 2",
+   "not_confirmed": [
+    "Quote range and sealed bid limit: the numbers are garbled in the redline"
+   ],
+   "notes": "The posted file is a redline with changes dated September 2026, and some changes are marked as introduced, not adopted. An older copy from May 2015 (https://www.chicagoparkdistrict.com/sites/default/files/documents/page/CPD_Code_Chpt_11.pdf) used $10,000 for sealed bids and $100,000 for the Superintendent. Ask the Park District for a clean copy.",
+   "document_has_personal_details": false,
+   "exact_quotes": [
+    {
+     "topic": "Formal bid",
+     "section": "D.1.b(1)",
+     "page": "15",
+     "text": "will exceed $520,000.",
+     "link": "https://www.chicagoparkdistrict.com/media/49521/download?inline"
+    },
+    {
+     "topic": "Who approves",
+     "section": "C.2.a",
+     "page": "11",
+     "text": "where the contract value or change order does not exceed $200,000.",
+     "link": "https://www.chicagoparkdistrict.com/media/49521/download?inline"
+    },
+    {
+     "topic": "Quotes",
+     "section": "D.1.a",
+     "page": "15",
+     "text": "three competitive written quotations are obtained.",
+     "link": "https://www.chicagoparkdistrict.com/media/49521/download?inline"
+    },
+    {
+     "topic": "Co-ops and other governments' contracts",
+     "section": "D.7.a",
+     "page": "35",
+     "text": "may use Cooperative Purchasing to join in another governmental entity's contract.",
+     "link": "https://www.chicagoparkdistrict.com/media/49521/download?inline"
+    },
+    {
+     "topic": "Exceptions",
+     "section": "D.1.b(2)",
+     "page": "17",
+     "text": "for goods or services procured from another government entity or agency.",
+     "link": "https://www.chicagoparkdistrict.com/media/49521/download?inline"
+    },
+    {
+     "topic": "Local preference",
+     "section": "D.1.b(12)(a)",
+     "page": "22",
+     "text": "the City bidder shall be preferred over bidders with their place of business not in the City.",
+     "link": "https://www.chicagoparkdistrict.com/media/49521/download?inline"
+    },
+    {
+     "topic": "Federal money",
+     "section": "A.1",
+     "page": "2",
+     "text": "When the procurement involves the expenditure of Federal or State assistance or contract funds",
+     "link": "https://www.chicagoparkdistrict.com/media/49521/download?inline"
+    }
+   ],
+   "save_by_hand": []
+  }
+ ],
+ "coop_memberships": [
+  {
+   "agency": "No agency here confirmed",
+   "coop": "Suburban Purchasing Cooperative (SPC)",
+   "evidence": "Serves or may serve this area",
+   "proof": "Run by the Northwest Municipal Conference with the DuPage Mayors and Managers Conference, the South Suburban Mayors and Managers Association and the Will County Governmental League. Together they stand for 145 municipalities and townships. Northeastern Illinois Who can use it: Any public agency under the Illinois Governmental Joint Purchasing Act, plus nonprofits that qualify under section 45-35 of the Illinois Procurement Code. There are no membership dues.",
+   "exact_words": "All public agencies as defined by the Illinois Governmental Joint Purchasing Act",
+   "source": "About the Suburban Purchasing Cooperative",
+   "source_date": "web page, no date",
+   "link": "https://nwmc-cog.org/suburban-purchasing-cooperative/about-suburban-purchasing-cooperative-spc/",
+   "read_date": "2026-12-26"
+  },
+  {
+   "agency": "No agency here confirmed",
+   "coop": "Sourcewell, through the SPC alliance",
+   "evidence": "Serves or may serve this area",
+   "proof": "The SPC Governing Board offers all Sourcewell contracts under an interlocal agreement that runs through June 30, 2027. Illinois Who can use it: SPC members, SPC-member counties and all Illinois municipalities, after a free Sourcewell application.",
+   "exact_words": "SPC members, SPC-member counties and all Illinois municipalities",
+   "source": "SPC/Sourcewell Program Alliance",
+   "source_date": "web page, no date",
+   "link": "https://nwmc-cog.org/suburban-purchasing-cooperative/spc-sourcewell-program-alliance",
+   "read_date": "2026-12-26"
+  }
+ ],
+ "documents": [
+  {
+   "agency": "City of Chicago",
+   "document": "Procurement Fundamentals (workshop slides)",
+   "date": "April 11, 2023",
+   "link": "https://www.chicago.gov/content/dam/city/depts/dps/Workshops/PROCUREMENT%20FUNDAMENTALS_CourtneyDelGiudice_4112023.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Chicago",
+   "document": "Procurement Fundamentals Resource Guide 2022",
+   "date": "2022",
+   "link": "https://www.chicago.gov/content/dam/city/depts/dps/RulesRegulations/ResourceGuide_ProcurementFundamentals_FINAL_2022.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Chicago",
+   "document": "Reference Contract Policy",
+   "date": "June 2, 2015",
+   "link": "https://www.chicago.gov/content/dam/city/depts/dps/RulesRegulations/ReferenceContractPolicy.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Chicago",
+   "document": "Non-competitive procurement and sole source page",
+   "date": "",
+   "link": "https://chicago.gov/city/en/depts/dps/provdrs/contract/svcs/non-competitive_procurement.html",
+   "kind": "Web page",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Chicago",
+   "document": "Emergency contracts page",
+   "date": "",
+   "link": "https://chicago.gov/city/en/depts/dps/provdrs/contract/svcs/emergency_contracts.html",
+   "kind": "Web page",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Chicago",
+   "document": "Overview of the contracting process",
+   "date": "",
+   "link": "https://www.chicago.gov/city/en/depts/dps/supp_info/overview_of_the_contractingprocess.html",
+   "kind": "Web page",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Chicago",
+   "document": "Procurement Fundamentals Resource Guide (earlier edition)",
+   "date": "",
+   "link": "https://www.chicago.gov/content/dam/city/depts/dps/Outreach/1-ResourceGuide-Procurement%20Fundamentals_FINAL.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Chicago",
+   "document": "Rules, regulations and ordinances list",
+   "date": "",
+   "link": "https://chicago.gov/city/en/depts/dps/provdrs/comp.html",
+   "kind": "Web page",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Chicago",
+   "document": "Reference Contract Policy page, rules portal",
+   "date": "",
+   "link": "https://www.chicago.gov/city/en/depts/dol/rules-and-regulations-portal/reference-contract-policy.html",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Chicago",
+   "document": "Reference Contract Policy, rules portal copy",
+   "date": "",
+   "link": "https://www.chicago.gov/content/dam/city/depts/dol/rulesandregs/ReferenceContractPolicy.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Chicago",
+   "document": "Small order terms and conditions, standard",
+   "date": "August 10, 2016",
+   "link": "https://www.chicago.gov/content/dam/city/depts/dps/RulesRegulations/SmallOrders_TC_Standard_08102016.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Chicago",
+   "document": "Small order terms and conditions, blanket",
+   "date": "August 10, 2016",
+   "link": "https://www.chicago.gov/content/dam/city/depts/dps/RulesRegulations/SmallOrders_TC_Blanket_08102016.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Chicago",
+   "document": "Professional services rules",
+   "date": "June 5, 2012",
+   "link": "https://www.chicago.gov/dam/city/depts/dps/RulesRegulations/ProServePSArev6512.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Chicago",
+   "document": "Doing Business with the City of Chicago",
+   "date": "",
+   "link": "https://www.chicago.gov/content/dam/city/depts/dps/Outreach/DPSDoingBusinessWiththeCityofChicago.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Chicago",
+   "document": "Department of Procurement Services overview poster",
+   "date": "May 10, 2021",
+   "link": "https://chicago.gov/content/dam/city/depts/dps/Outreach/11x17_DPS%20Overview_051021.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Chicago",
+   "document": "Contract administration page",
+   "date": "",
+   "link": "https://chicago.gov/city/en/depts/dps/provdrs/contract.html",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Chicago",
+   "document": "Procurement Fundamentals: Doing Business with the City",
+   "date": "February 26, 2019",
+   "link": "https://www.chicago.gov/content/dam/city/depts/dps/Workshops/PROCUREMENT%20FUNDAMENTALS%20DOING%20BUSINESS%20WITH%20THE%20CITY_022619.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Chicago",
+   "document": "Linked document (not opened)",
+   "date": "",
+   "link": "https://www.chicago.gov/content/dam/city/depts/dps/Outreach/Resource%20Guide_ProcurementFundamentals_Aug2023_FINAL.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Save by hand. The site refused the August 2023 guide to an AI reader",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Chicago",
+   "document": "Linked document (not opened)",
+   "date": "",
+   "link": "https://codelibrary.amlegal.com/codes/chicago/latest/chicago_il/0-0-0-2600902",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. City code chapter 2-92; the code host bars AI readers",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Chicago",
+   "document": "Linked document (not opened)",
+   "date": "",
+   "link": "https://codelibrary.amlegal.com/codes/chicago/latest/chicago_il/0-0-0-2601954",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. City code chapter 2-92; the code host bars AI readers",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Aurora",
+   "document": "City Purchasing: Frequently Asked Questions",
+   "date": "web page, no date",
+   "link": "https://www.aurora.il.us/Property-Business/City-Purchasing/Frequently-Asked-Questions",
+   "kind": "Web page",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Aurora",
+   "document": "About City Procurement",
+   "date": "",
+   "link": "https://www.aurora.il.us/Property-Business/City-Purchasing/About-City-Procurement",
+   "kind": "Web page",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Aurora",
+   "document": "Purchasing responsibilities",
+   "date": "",
+   "link": "https://www.aurora.il.us/Property-Business/City-Purchasing/Responsibilities",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Aurora",
+   "document": "City Purchasing page",
+   "date": "",
+   "link": "https://www.aurora.il.us/Property-Business/City-Purchasing",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Naperville",
+   "document": "Purchasing and Bids",
+   "date": "web page, no date",
+   "link": "https://www.naperville.il.us/bidsrfps",
+   "kind": "Web page",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Naperville",
+   "document": "Commodity purchase terms",
+   "date": "",
+   "link": "https://www.naperville.il.us/DocumentCenter/View/1368",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Naperville",
+   "document": "Service purchase terms",
+   "date": "",
+   "link": "https://www.naperville.il.us/DocumentCenter/View/1369",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Naperville",
+   "document": "Work terms and conditions",
+   "date": "August 28, 2019",
+   "link": "https://il-naperville.civicplus.com/DocumentCenter/View/456/Work-Terms-and-Conditions-Effective-August-28-2019-PDF",
+   "kind": "PDF",
+   "how_to_get_it": "Save by hand. Found by search, not read. The site's reader rules were not checked",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Naperville",
+   "document": "Code of Ethics",
+   "date": "",
+   "link": "https://www.naperville.il.us/DocumentCenter/View/458/Code-of-Ethics-PDF",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Naperville",
+   "document": "Vendor setup instructions",
+   "date": "",
+   "link": "https://www.naperville.il.us/DocumentCenter/View/461/Step-by-Step-Instructions-PDF",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Naperville",
+   "document": "Ordinance 18-061, prevailing wage",
+   "date": "June 19, 2018",
+   "link": "https://www.naperville.il.us/DocumentCenter/View/460/Ordinance-No-18-061-PDF",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Naperville",
+   "document": "Procurement code and purchasing policies",
+   "date": "",
+   "link": "https://library.municode.com/il/naperville/codes/code_of_ordinances?nodeId=TIT1AD_CH9MUFI_ARTBPUPOGU",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. The code host bars AI readers",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Joliet",
+   "document": "Purchasing Division page",
+   "date": "web page, no date",
+   "link": "https://joliet.gov/government/departments/finance/purchasing",
+   "kind": "Web page",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "Yes: check before posting"
+  },
+  {
+   "agency": "City of Joliet",
+   "document": "Local bidder prequalification",
+   "date": "",
+   "link": "https://joliet.gov/government/departments/finance/purchasing/prequalification-local-bidder",
+   "kind": "Web page",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "Yes: check before posting"
+  },
+  {
+   "agency": "City of Joliet",
+   "document": "Bidding process",
+   "date": "",
+   "link": "https://www.joliet.gov/Government/Departments/Finance/Purchasing/Bidding-Process",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Joliet",
+   "document": "Responsible bidder notice",
+   "date": "",
+   "link": "https://www.joliet.gov/Government/Departments/Finance/Purchasing/Responsible-Bidder-Notice",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Joliet",
+   "document": "Special provisions and general conditions",
+   "date": "",
+   "link": "https://www.joliet.gov/Government/Departments/Finance/Purchasing/Special-Provisions-General-Conditions",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Joliet",
+   "document": "Purchasing ethics",
+   "date": "",
+   "link": "https://www.joliet.gov/Government/Departments/Finance/Purchasing/Ethics",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Joliet",
+   "document": "Responsible bidder ordinance",
+   "date": "",
+   "link": "https://www.joliet.gov/home/showpublisheddocument/1526/635762764455870000",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Joliet",
+   "document": "Ethics ordinance and inspector general compliance",
+   "date": "",
+   "link": "https://www.joliet.gov/home/showpublisheddocument/11264/636186149725770000",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Elgin",
+   "document": "Bids and Requests for Proposals",
+   "date": "web page, no date",
+   "link": "https://elginil.gov/93/Bids-Request-for-Proposals",
+   "kind": "Web page",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Elgin",
+   "document": "Municipal Code Title 5, procurement",
+   "date": "",
+   "link": "https://library.municode.com/il/elgin/codes/code_of_ordinances?nodeId=MUCO_TIT5PR",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. The code host bars AI readers",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Evanston",
+   "document": "Bid documents for Bid 24-65 (states the city's purchasing rules)",
+   "date": "November 14, 2024",
+   "link": "https://cityofevanston.org/home/showpublisheddocument/97979/638671086830070000",
+   "kind": "PDF",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Evanston",
+   "document": "City bid package 70764",
+   "date": "",
+   "link": "https://cityofevanston.org/home/showpublisheddocument/70764/637836538333470000",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Evanston",
+   "document": "City bid package 88898",
+   "date": "",
+   "link": "https://cityofevanston.org/home/showpublisheddocument/88898/638162863176070000",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Evanston",
+   "document": "City bid package 89268",
+   "date": "",
+   "link": "https://cityofevanston.org/home/showpublisheddocument/89268/638181237107270000",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Evanston",
+   "document": "City bid package 96836",
+   "date": "",
+   "link": "https://cityofevanston.org/home/showpublisheddocument/96836/638616621631700000",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Evanston",
+   "document": "City bid package 97794",
+   "date": "",
+   "link": "https://cityofevanston.org/home/showpublisheddocument/97794/638659065654830000",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Evanston",
+   "document": "City bid package 98095",
+   "date": "",
+   "link": "https://cityofevanston.org/home/showpublisheddocument/98095/638677184075652481",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Village of Schaumburg",
+   "document": "Procurement Processes",
+   "date": "web page, no date",
+   "link": "https://www.villageofschaumburg.com/government/finance/bids-and-proposals/procurement-processes",
+   "kind": "Web page",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Village of Schaumburg",
+   "document": "General terms and conditions",
+   "date": "",
+   "link": "https://www.villageofschaumburg.com/government/finance/bids-and-proposals/general-terms-and-conditions",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Cook County",
+   "document": "The Procurement Process (Office of the Chief Procurement Officer)",
+   "date": "web page, no date; limit effective April 15, 2025",
+   "link": "https://www.cookcountyil.gov/service/procurement-process",
+   "kind": "Web page",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Cook County",
+   "document": "Direct Pay Limit notice",
+   "date": "April 2025",
+   "link": "https://content.govdelivery.com/accounts/ILCOOK/bulletins/3db8dfd",
+   "kind": "Web page",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Cook County",
+   "document": "Doing Business With Cook County",
+   "date": "May 2024",
+   "link": "https://www.cookcountyil.gov/sites/g/files/ywwepo161/files/documents/2024-05/Doing%20Business%20With%20Cook%20County%20-%20May%202024%20PDF_0.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Cook County",
+   "document": "Office of the Chief Procurement Officer",
+   "date": "",
+   "link": "https://www.cookcountyil.gov/procurement",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Cook County",
+   "document": "Procurement data and information",
+   "date": "",
+   "link": "https://www.cookcountyil.gov/service/procurement-data-information",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Cook County",
+   "document": "FY24 Annual Diversity Report",
+   "date": "April 2025",
+   "link": "https://www.cookcountyil.gov/sites/g/files/ywwepo161/files/documents/2025-04/FY24%20Annual%20Diversity%20Report.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Cook County",
+   "document": "FY23 Annual Buying Plan",
+   "date": "2023",
+   "link": "https://www.cookcountyil.gov/sites/g/files/ywwepo161/files/documents/2023-03/FY23%20Annual%20Buying%20Plan.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Cook County",
+   "document": "2021 Annual Report",
+   "date": "2021",
+   "link": "https://www.cookcountyil.gov/sites/g/files/ywwepo161/files/documents/2022-05/CC-OCPO%202021%20Annual%20Report_Download.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Cook County",
+   "document": "2017 Buying Plan",
+   "date": "2017",
+   "link": "https://www.cookcountyil.gov/sites/g/files/ywwepo161/files/cc_buying_manual_final_interactive_rev12.8.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Will County",
+   "document": "Purchasing Process (web copy of the purchasing ordinance)",
+   "date": "web page, no date",
+   "link": "https://willcounty.gov/County-Offices/Administration/Purchasing/Purchasing-Process",
+   "kind": "Web page",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Will County",
+   "document": "Purchasing ordinances and items page",
+   "date": "",
+   "link": "https://willcounty.gov/County-Offices/Administration/Purchasing/Purchasing-Ordinances-Items",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Found by search, not read. The site limits automated reading in places",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Will County",
+   "document": "Purchasing main page",
+   "date": "",
+   "link": "https://willcounty.gov/County-Offices/Administration/Purchasing",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Found by search, not read. The site limits automated reading in places",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Will County",
+   "document": "Linked document (not opened)",
+   "date": "",
+   "link": "https://codelibrary.amlegal.com/codes/willcounty/latest/willcounty_il/0-0-0-52464",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. County code chapter 41, Purchasing Code; the code host bars AI readers",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Will County",
+   "document": "Linked document (not opened)",
+   "date": "",
+   "link": "https://codelibrary.amlegal.com/codes/willcounty/latest/willcounty_il/0-0-0-52558",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. County code chapter 41, Purchasing Code; the code host bars AI readers",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Will County",
+   "document": "Linked document (not opened)",
+   "date": "",
+   "link": "https://codelibrary.amlegal.com/codes/willcounty/latest/willcounty_il/0-0-0-52595",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. County code chapter 41, Purchasing Code; the code host bars AI readers",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Will County",
+   "document": "Linked document (not opened)",
+   "date": "",
+   "link": "https://codelibrary.amlegal.com/codes/willcounty/latest/willcounty_il/0-0-0-52653",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. County code chapter 41, Purchasing Code; the code host bars AI readers",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Kane County",
+   "document": "Kane County Procurement Ordinance",
+   "date": "December 8, 2015; amended through August 8, 2023",
+   "link": "https://kanecountyil.gov/Documents/Purchasing/Purchasing%20Ordinance.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Kane County",
+   "document": "Departmental Purchasing Policies",
+   "date": "May 14, 2024",
+   "link": "https://www.kanecountyil.gov/Documents/Finance%20Department/Finance%20and%20Budget%20Policies/04-Departmental%20Purchasing%20Policies.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Kane County",
+   "document": "Procurement Card Policies",
+   "date": "",
+   "link": "https://www.kanecountyil.gov/Documents/Finance%20Department/Finance%20and%20Budget%20Policies/16-Procurement%20Card%20Policies.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Kane County",
+   "document": "Disbursement Policies",
+   "date": "",
+   "link": "https://www.kanecountyil.gov/Documents/Finance%20Department/Finance%20and%20Budget%20Policies/05-Disbursement%20Policies.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Kane County",
+   "document": "Purchasing FAQ",
+   "date": "",
+   "link": "https://kanecountyil.gov/Documents/Purchasing/Frequently%20Asked%20Questions.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Kane County",
+   "document": "Purchasing terms",
+   "date": "",
+   "link": "https://www.kanecountyil.gov/Documents/Purchasing/Terms.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Kane County",
+   "document": "Purchasing department page",
+   "date": "",
+   "link": "https://www.kanecountyil.gov/Pages/purchasing.aspx",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Kane County",
+   "document": "Purchasing presentation to the committee of the whole",
+   "date": "2012",
+   "link": "https://kanecountyil.gov/Documents/Purchasing/2012%20Purchasing%20COW%20Presentation.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Kane County",
+   "document": "Resolution 23-340, responsible bidder rules for public works",
+   "date": "August 8, 2023",
+   "link": "https://kdot.kanecountyil.gov/PublishingImages/Pages/Purchasing-Bids/Res.%2023-340%20Amending%20Chapter%202%20Article%20VI%20Division%203%20of%20the%20Kane%20County%20Code%20to%20Establish%20Responsible%20Bidder%20Requirements%20on%20Public%20Works%20Projects%208-8-2023.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Save by hand. Found by search, not read. The site's reader rules were not checked",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "McHenry County",
+   "document": "McHenry County Purchasing Ordinance",
+   "date": "revised November 1, 2023",
+   "link": "https://mchenrycountyil.gov/departments/purchasing/purchasing-ordinance",
+   "kind": "Web page",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "Yes: check before posting"
+  },
+  {
+   "agency": "McHenry County",
+   "document": "Doing Business with McHenry County slides",
+   "date": "September 22, 2023",
+   "link": "https://mchenrycountyil.gov/home/showpublisheddocument/113519/638319299436500000",
+   "kind": "PDF",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "Yes: check before posting"
+  },
+  {
+   "agency": "McHenry County",
+   "document": "County purchasing document 104657",
+   "date": "",
+   "link": "https://mchenrycountyil.gov/home/showpublisheddocument/104657/637648766154400000",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "McHenry County",
+   "document": "County purchasing document 105144",
+   "date": "",
+   "link": "https://mchenrycountyil.gov/home/showpublisheddocument/105144/637685275170770000",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "McHenry County",
+   "document": "County purchasing document 110992",
+   "date": "",
+   "link": "https://mchenrycountyil.gov/home/showpublisheddocument/110992/638139745927070000",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "McHenry County",
+   "document": "County purchasing document 111817",
+   "date": "",
+   "link": "https://www.mchenrycountyil.gov/home/showpublisheddocument/111817/638176665329970000",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "McHenry County",
+   "document": "County purchasing document 38256",
+   "date": "",
+   "link": "https://mchenrycountyil.gov/home/showpublisheddocument/38256/635548469343070000",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "McHenry County",
+   "document": "Doing business with McHenry County page",
+   "date": "",
+   "link": "https://www.mchenrycountyil.gov/departments/purchasing/doing-business-with-mchenry-county",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "McHenry County",
+   "document": "Linked document (not opened)",
+   "date": "",
+   "link": "https://codelibrary.amlegal.com/codes/mchenrycounty/latest/mchenrycounty_il/0-0-0-27401",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. County code on purchasing; the code host bars AI readers",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "McHenry County",
+   "document": "Linked document (not opened)",
+   "date": "",
+   "link": "https://codelibrary.amlegal.com/codes/mchenrycounty/latest/mchenrycounty_il/0-0-0-27497",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. County code on purchasing; the code host bars AI readers",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "McHenry County",
+   "document": "Linked document (not opened)",
+   "date": "",
+   "link": "https://codelibrary.amlegal.com/codes/mchenrycounty/latest/mchenrycounty_il/0-0-0-27723",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. County code on purchasing; the code host bars AI readers",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "McHenry County",
+   "document": "Linked document (not opened)",
+   "date": "",
+   "link": "https://codelibrary.amlegal.com/codes/mchenrycounty/latest/mchenrycounty_il/0-0-0-27735",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. County code on purchasing; the code host bars AI readers",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Chicago Public Schools (Board of Education of the City of Chicago)",
+   "document": "Board Rule 7-2 and the 2024 Procurement Manual",
+   "date": "rules adopted December 14, 2023; manual January 2024",
+   "link": "https://www.cps.edu/sites/cps-policy-rules/board-rules/chapter-7/7-2",
+   "kind": "Web page",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Chicago Public Schools (Board of Education of the City of Chicago)",
+   "document": "External Procurement Manual",
+   "date": "January 2024",
+   "link": "https://cps.edu/globalassets/cps-pages/procurement/external-procurement-manual-2024-.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Chicago Public Schools (Board of Education of the City of Chicago)",
+   "document": "Board Rule 7-4: purchases through other governments and cooperatives",
+   "date": "",
+   "link": "https://cps.edu/sites/cps-policy-rules/board-rules/chapter-7/7-4",
+   "kind": "Web page",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Chicago Public Schools (Board of Education of the City of Chicago)",
+   "document": "Procurement policies page",
+   "date": "",
+   "link": "https://www.cps.edu/procurement/procurement-policies/",
+   "kind": "Web page",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Chicago Public Schools (Board of Education of the City of Chicago)",
+   "document": "Board Report amending Chapter 7",
+   "date": "December 14, 2023",
+   "link": "https://www.cpsboe.org/content/actions/2023_12/23-1214-RU2.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Chicago Public Schools (Board of Education of the City of Chicago)",
+   "document": "Board Report amending Rule 7-2",
+   "date": "April 26, 2023",
+   "link": "https://www.cpsboe.org/content/actions/2023_04/23-0426-RU3.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Chicago Public Schools (Board of Education of the City of Chicago)",
+   "document": "Board Rule 7-1",
+   "date": "",
+   "link": "https://cps.edu/sites/cps-policy-rules/board-rules/chapter-7/7-1",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Chicago Public Schools (Board of Education of the City of Chicago)",
+   "document": "Board Rule 7-7",
+   "date": "",
+   "link": "https://www.cps.edu/sites/cps-policy-rules/board-rules/chapter-7/7-7/",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Chicago Public Schools (Board of Education of the City of Chicago)",
+   "document": "Board Rule 7-13",
+   "date": "",
+   "link": "https://www.cps.edu/sites/cps-policy-rules/board-rules/chapter-7/7-13/",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Chicago Public Schools (Board of Education of the City of Chicago)",
+   "document": "Board Rule 7-14",
+   "date": "",
+   "link": "https://www.cps.edu/sites/cps-policy-rules/board-rules/chapter-7/7-14/",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Chicago Public Schools (Board of Education of the City of Chicago)",
+   "document": "Goods and Services Contracts Policy",
+   "date": "",
+   "link": "https://www.cps.edu/sites/cps-policy-rules/policies/400/401/401-18/",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Chicago Public Schools (Board of Education of the City of Chicago)",
+   "document": "Construction Contracts Policy",
+   "date": "",
+   "link": "https://www.cps.edu/sites/cps-policy-rules/policies/400/401/401-17/",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Chicago Public Schools (Board of Education of the City of Chicago)",
+   "document": "Debarment Policy",
+   "date": "",
+   "link": "https://www.cps.edu/sites/cps-policy-rules/policies/400/401/401-6/",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Chicago Public Schools (Board of Education of the City of Chicago)",
+   "document": "Policy 401-22",
+   "date": "",
+   "link": "https://www.cps.edu/sites/cps-policy-rules/policies/400/401/401-22/",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Chicago Public Schools (Board of Education of the City of Chicago)",
+   "document": "How to become a vendor",
+   "date": "",
+   "link": "https://www.cps.edu/procurement/how-to-become-a-vendor/",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Chicago Public Schools (Board of Education of the City of Chicago)",
+   "document": "Procurement glossary",
+   "date": "",
+   "link": "https://www.cps.edu/procurement/glossary/",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Chicago Public Schools (Board of Education of the City of Chicago)",
+   "document": "Procurement Manual 2022",
+   "date": "2022",
+   "link": "https://www.cps.edu/globalassets/cps-pages/procurement/procurement-manual-2022.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City Colleges of Chicago",
+   "document": "Board Policies and Procedures",
+   "date": "revised May 9, 2019",
+   "link": "https://www.ccc.edu/departments/Documents/Board%20Office/BOARD%20POLICIES%20AND%20PROCEDURES.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City Colleges of Chicago",
+   "document": "Finance Operational Board Policy",
+   "date": "December 1, 2016",
+   "link": "https://www.ccc.edu/departments_Documents_Finance-Documents_Finance-Operational-Board-Policy-12.01.2016.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City Colleges of Chicago",
+   "document": "Business and Procurement Services",
+   "date": "",
+   "link": "https://www.ccc.edu/?p=28426",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Chicago Transit Authority",
+   "document": "CTA Procurement Policies and Procedures, Version 7.07",
+   "date": "May 7, 2026",
+   "link": "https://www.transitchicago.com/assets/1/28/CTA_Procurement_Policies_and_Procedures.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Chicago Transit Authority",
+   "document": "Procurement regulations and policies page",
+   "date": "",
+   "link": "https://transitchicago.com/procurement/regulations-and-policies",
+   "kind": "Web page",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Chicago Transit Authority",
+   "document": "Procurement process page",
+   "date": "",
+   "link": "https://lapi.transitchicago.com/procurement/process",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Found by search, not read. The site's reader rules were not checked",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Chicago Transit Authority",
+   "document": "Procurement FAQ",
+   "date": "",
+   "link": "https://lapi.transitchicago.com/procurement/faq/",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Found by search, not read. The site's reader rules were not checked",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Chicago Transit Authority",
+   "document": "CTA Buying Plan",
+   "date": "",
+   "link": "https://lapi.transitchicago.com/assets/1/6/CTA_Buying_Plan.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Save by hand. Found by search, not read. The site's reader rules were not checked",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Chicago Transit Authority",
+   "document": "Published suspensions and debarments",
+   "date": "",
+   "link": "https://www.transitchicago.com/assets/1/28/CTA_Published_Suspensions_and_Debarment.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Chicago Transit Authority",
+   "document": "Code of Ethics Ordinance",
+   "date": "2011",
+   "link": "https://www.transitchicago.com/assets/1/6/ethics_code_2011_withappendix.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Chicago Transit Authority",
+   "document": "Minimum Wage Regulations",
+   "date": "",
+   "link": "https://www.transitchicago.com/assets/1/6/CTA_Minimum_Wage_Regulations.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Chicago Transit Authority",
+   "document": "DBE Policy Statement",
+   "date": "2016",
+   "link": "https://www.transitchicago.com/assets/1/28/DBE_Program_Plan_Policy_Statement_2016.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Northern Illinois Transit Authority (formerly the Regional Transportation Authority)",
+   "document": "RTA Procurement Rules and Regulations",
+   "date": "September 2021 on the cover; posted as the 2025 file",
+   "link": "https://www.rtachicago.org/uploads/files/general/About-RTA/Procurement-Rules-Regulations-2025.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Northern Illinois Transit Authority (formerly the Regional Transportation Authority)",
+   "document": "NITA Procurement Rules and Regulations, updated",
+   "date": "August 28, 2026",
+   "link": "https://nita.illinois.gov/uploads/files/general/About-RTA/Updated-8.28.26-Procurement-Rules-Regulations-2025.docx",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. A Word file that could not be read as text here",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Northern Illinois Transit Authority (formerly the Regional Transportation Authority)",
+   "document": "Doing business page",
+   "date": "",
+   "link": "https://nita.illinois.gov/about-nita/doing-business",
+   "kind": "Web page",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Northern Illinois Transit Authority (formerly the Regional Transportation Authority)",
+   "document": "Bid Protest Procedures",
+   "date": "",
+   "link": "https://nita.illinois.gov/uploads/files/general/About-RTA/Bid-Protest-Procedures.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Northern Illinois Transit Authority (formerly the Regional Transportation Authority)",
+   "document": "Terms and Conditions for Purchase Order",
+   "date": "August 28, 2026",
+   "link": "https://nita.illinois.gov/uploads/files/general/About-RTA/Updated-8.28.26_PO-Terms-and-Conditions_Rev-3.1-2025.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Northern Illinois Transit Authority (formerly the Regional Transportation Authority)",
+   "document": "Vendor certifications and assurances",
+   "date": "",
+   "link": "https://nita.illinois.gov/uploads/files/general/About-RTA/NITA_Vendor-Contractor-Certifications-and-Assurances.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Northern Illinois Transit Authority (formerly the Regional Transportation Authority)",
+   "document": "Annual Procurement Plan",
+   "date": "2025",
+   "link": "https://nita.illinois.gov/uploads/files/general/About-RTA/2025-Annual-Buying-Plan_Ext1.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Northern Illinois Transit Authority (formerly the Regional Transportation Authority)",
+   "document": "DBE Program",
+   "date": "September 2026",
+   "link": "https://nita.illinois.gov/uploads/files/general/About-RTA/NITA-DBE-Program-September-2026.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Northern Illinois Transit Authority (formerly the Regional Transportation Authority)",
+   "document": "Supplier Portal Guide",
+   "date": "2025",
+   "link": "https://nita.illinois.gov/uploads/files/general/About-RTA/RTA-Supplier-Portal-Management-Guide-2025.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Northern Illinois Transit Authority (formerly the Regional Transportation Authority)",
+   "document": "Board By-Laws",
+   "date": "",
+   "link": "https://nita.illinois.gov/uploads/files/general/About-RTA/16-RTA-Board-By-Laws.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Pace Suburban Bus",
+   "document": "Ordinance SBD 23-74, Public Bidding Regulations",
+   "date": "adopted October 18, 2023, effective October 24, 2023",
+   "link": "https://www.pacebus.com/sites/default/files/2024-03/SBD%2023-74%20Ordinance%20Public%20Bidding%20Regulations%20rev.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Pace Suburban Bus",
+   "document": "Guide to doing business with Pace",
+   "date": "",
+   "link": "https://pacebus.com/guide-doing-business-pace",
+   "kind": "Web page",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Pace Suburban Bus",
+   "document": "Types of solicitations",
+   "date": "",
+   "link": "https://pacebus.com/types-solicitations",
+   "kind": "Web page",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Pace Suburban Bus",
+   "document": "Purchasing page",
+   "date": "",
+   "link": "https://pacebus.com/purchasing-landing",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Pace Suburban Bus",
+   "document": "Pace procurement form PC-02-B",
+   "date": "June 2020",
+   "link": "https://www.pacebus.com/sites/default/files/2020-06/PC-02-B.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Pace Suburban Bus",
+   "document": "Pace procurement form PC-02-C",
+   "date": "June 2020",
+   "link": "https://www.pacebus.com/sites/default/files/2020-06/PC-02-C.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Pace Suburban Bus",
+   "document": "Pace procurement form PC-13",
+   "date": "June 2020",
+   "link": "https://www.pacebus.com/sites/default/files/2020-06/PC-13.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Pace Suburban Bus",
+   "document": "Pace procurement form PC-16-A",
+   "date": "June 2020",
+   "link": "https://www.pacebus.com/sites/default/files/2020-06/PC-16-A.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Pace Suburban Bus",
+   "document": "Pace procurement form PC-16-B",
+   "date": "June 2020",
+   "link": "https://www.pacebus.com/sites/default/files/2020-06/PC-16-B.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Pace Suburban Bus",
+   "document": "Pace procurement form MM-01",
+   "date": "June 2020",
+   "link": "https://www.pacebus.com/sites/default/files/2020-06/MM-01.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "DuPage Airport Authority",
+   "document": "DuPage Airport Authority Procurement Code",
+   "date": "January 17, 2024 (in the file name)",
+   "link": "https://dupageairport.gov/wp-content/uploads/2024/01/DAAProcurementCode011724.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "DuPage Airport Authority",
+   "document": "Procurement page",
+   "date": "",
+   "link": "https://dupageairport.gov/doing-business/procurement",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Metropolitan Water Reclamation District of Greater Chicago",
+   "document": "How the MWRD Procures Goods and Services",
+   "date": "web page, no date",
+   "link": "https://mwrd.org/doing-business/procurement-and-materials-management/how-mwrd-procures-goods-and-services",
+   "kind": "Web page",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Metropolitan Water Reclamation District of Greater Chicago",
+   "document": "Procurement Quick Guide",
+   "date": "February 2025",
+   "link": "https://mwrd.org/sites/default/files/2025-02/Procurement_Quick_Guide_250220.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Metropolitan Water Reclamation District of Greater Chicago",
+   "document": "Procurement Quick Guide",
+   "date": "March 2022",
+   "link": "https://mwrd.org/sites/default/files/documents/ProcurementQuickGuide_220314.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Metropolitan Water Reclamation District of Greater Chicago",
+   "document": "Procurement department page",
+   "date": "",
+   "link": "https://mwrd.org/doing-business/procurement-and-materials-management",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Metropolitan Water Reclamation District of Greater Chicago",
+   "document": "Procurement FAQ",
+   "date": "",
+   "link": "https://mwrd.org/procurement-and-materials-management-frequently-asked-questions",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Metropolitan Water Reclamation District of Greater Chicago",
+   "document": "Selling to the MWRD",
+   "date": "",
+   "link": "https://www.mwrd.org/doing-business/procurement-and-materials-management/selling-mwrd",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Metropolitan Water Reclamation District of Greater Chicago",
+   "document": "Purchasing document 2859",
+   "date": "",
+   "link": "https://mwrd.org/media/2859",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Metropolitan Water Reclamation District of Greater Chicago",
+   "document": "Purchasing document 15326",
+   "date": "",
+   "link": "https://www.mwrd.org/media/15326",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Cook County Health",
+   "document": "Cook County Health and Hospitals System Procurement Policy",
+   "date": "October 27, 2011",
+   "link": "https://cookcountyhealth.org/wp-content/uploads/CCHHS-Procurement-Policy-1.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Cook County Health",
+   "document": "Cook County Health page on procurement",
+   "date": "",
+   "link": "https://cookcountyhealth.org/?p=4886",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Lake County Health Department and Community Health Center",
+   "document": "Lake County Health Department Purchasing Ordinance",
+   "date": "adopted June 22, 2011; amended through October 28, 2026",
+   "link": "https://www.lakecountyil.gov/DocumentCenter/View/4447",
+   "kind": "PDF",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Chicago Housing Authority",
+   "document": "CHA Board Approved Procurement Policy",
+   "date": "November 2022",
+   "link": "https://thecha.org/sites/default/files/2024-09/2022ProcurementPolicy_11.22_BoardApprovedPolicies.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Save by hand. The site bars AI readers",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Chicago Housing Authority",
+   "document": "Diversity and inclusion requirements",
+   "date": "January 2023",
+   "link": "https://thecha.org/sites/default/files/2025-01/DiversityInclusionRequirements-1.23-Procurement.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Save by hand. The site bars AI readers",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Chicago Housing Authority",
+   "document": "Doing Business With Sister Agencies",
+   "date": "November 5, 2020",
+   "link": "https://www.chicago.gov/content/dam/city/depts/dps/Outreach/2020VF_110520_Doing%20Business%20With%20Sister%20Agencies_Final.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Chicago Housing Authority",
+   "document": "Doing Business With Sister Agencies: PBC and CHA",
+   "date": "",
+   "link": "https://www.chicago.gov/content/dam/city/depts/dps/Outreach/WE%20ARE%20FAMILY%20DOING%20BUSINESS%20WITH%20SISTER%20AGENCIES_PBC_CHA.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Chicago Park District",
+   "document": "Chicago Park District Code, Chapter XI, Purchasing and Contracting",
+   "date": "January 2023 revision marked up with September 2026 changes",
+   "link": "https://www.chicagoparkdistrict.com/media/49521/download?inline",
+   "kind": "PDF",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Chicago Park District",
+   "document": "Park District Code, Chapter XI, older copy",
+   "date": "May 2015",
+   "link": "https://www.chicagoparkdistrict.com/sites/default/files/documents/page/CPD_Code_Chpt_11.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Chicago Park District",
+   "document": "Purchasing page",
+   "date": "",
+   "link": "https://www.chicagoparkdistrict.com/purchasing",
+   "kind": "Web page",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Chicago Park District",
+   "document": "Park District Code page",
+   "date": "",
+   "link": "https://www.chicagoparkdistrict.com/chicago-park-district-code",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Chicago Park District",
+   "document": "Purchasing process and forms",
+   "date": "",
+   "link": "https://www.chicagoparkdistrict.com/purchasing-process-and-forms",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Chicago Park District",
+   "document": "Rules, regulations and procedures",
+   "date": "",
+   "link": "https://www.chicagoparkdistrict.com/rules-regulations-procedures",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Chicago Park District",
+   "document": "Pre-qualified pools",
+   "date": "",
+   "link": "https://www.chicagoparkdistrict.com/pre-qualified-pools",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Chicago Park District",
+   "document": "Purchasing process overview",
+   "date": "",
+   "link": "https://stage20.chicagoparkdistrict.com/sites/default/files/images/page/PURCHASING_PROCESS_OVERVIEW1.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Save by hand. Found by search, not read. The site's reader rules were not checked",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Chicago Park District",
+   "document": "Glossary of purchasing terms",
+   "date": "",
+   "link": "https://stage20.chicagoparkdistrict.com/sites/default/files/images/page/GLOSSARY_OF_PURCHASING_TERMS1.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Save by hand. Found by search, not read. The site's reader rules were not checked",
+   "personal_details": "None seen in the parts read"
+  }
+ ]
+}

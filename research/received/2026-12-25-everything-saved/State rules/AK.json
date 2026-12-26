@@ -1,0 +1,69 @@
+{
+ "rows": [
+  [
+   "Alaska",
+   "Cities and boroughs",
+   "No state dollar limit for goods and services. The local code decides.",
+   "Rules page, researched November 13, 2026",
+   "https://agora.ethoslabs.us/rules/ak"
+  ],
+  [
+   "Alaska",
+   "School districts",
+   "No state dollar limit for goods and services. Board policy decides.",
+   "AS 14.14.060(h); read December 26, 2026",
+   "https://agora.ethoslabs.us/rules/ak"
+  ],
+  [
+   "Alaska",
+   "School districts",
+   "State-aided school construction above $100,000 needs competitive sealed bids.",
+   "4 AAC 31.080",
+   "https://www.law.cornell.edu/regulations/alaska/4-AAC-31.080"
+  ],
+  [
+   "Alaska",
+   "Local governments",
+   "May use state contracts opened to local units and join cooperative purchases by agreement.",
+   "AS 36.30.700 to 36.30.790; read December 25, 2026",
+   "https://agora.ethoslabs.us/rules/ak"
+  ],
+  [
+   "Alaska",
+   "To check in the state record",
+   "The rules page marks the school goods rule as unverified.",
+   "Read December 26, 2026",
+   "https://agora.ethoslabs.us/rules/ak"
+  ]
+ ],
+ "types": {
+  "city": {
+   "text": "Alaska sets no dollar limit for local goods and services. The local code decides. Local governments may use state contracts opened to them and may join cooperative agreements (AS 36.30.700).",
+   "formal": null,
+   "nolimit": "Alaska sets no dollar limit for local goods and services. The local code decides."
+  },
+  "county": {
+   "text": "Alaska sets no dollar limit for local goods and services. The local code decides. Local governments may use state contracts opened to them and may join cooperative agreements (AS 36.30.700).",
+   "formal": null,
+   "nolimit": "Alaska sets no dollar limit for local goods and services. The local code decides."
+  },
+  "city and county": {
+   "text": "Alaska sets no dollar limit for local goods and services. The local code decides. Local governments may use state contracts opened to them and may join cooperative agreements (AS 36.30.700).",
+   "formal": null,
+   "nolimit": "Alaska sets no dollar limit for local goods and services. The local code decides."
+  },
+  "school district": {
+   "text": "Alaska leaves school goods and services limits to the board. State-aided school construction above $100,000 needs sealed bids. Co-op use by schools is inferred from the same state law (AS 36.30.700).",
+   "formal": null,
+   "nolimit": "Alaska sets no dollar limit for school goods and services. Board policy decides."
+  },
+  "default": {
+   "text": "The Alaska rules page does not cover this kind of agency, so its state bid limit was not checked.",
+   "formal": null,
+   "nolimit": "The Alaska limit for this kind of agency was not checked."
+  }
+ },
+ "flags": [
+  "The rules page marks the school goods rule as unverified."
+ ]
+}

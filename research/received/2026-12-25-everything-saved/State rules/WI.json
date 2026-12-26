@@ -1,0 +1,101 @@
+{
+ "rows": [
+  [
+   "Wisconsin",
+   "Cities and villages",
+   "No state limit for goods and services was found. The local ordinance decides. Public construction needs bids above $50,000, or $25,000 for road work.",
+   "Wis. Stat. 62.15 and 61.54, as amended by 2025 Act 188, effective April 5, 2026",
+   "https://docs.legis.wisconsin.gov/statutes/statutes/62/i/15"
+  ],
+  [
+   "Wisconsin",
+   "Towns",
+   "Materials, supplies and public construction need bids above $50,000. Public notice from $10,000 to $50,000.",
+   "Wis. Stat. 60.47, as amended by 2025 Act 188, effective April 5, 2026",
+   "https://docs.legis.wisconsin.gov/statutes/statutes/60/vi/47"
+  ],
+  [
+   "Wisconsin",
+   "Counties",
+   "Public work, including supplies and materials for it: no notice or bids up to $10,000, published notice or a prequalified bidder from $10,000 to $50,000, and formal bids above $50,000.",
+   "Wis. Stat. 59.52(29), as amended by 2025 Act 188, effective April 5, 2026",
+   "https://docs.legis.wisconsin.gov/statutes/statutes/59/V/52/29/a"
+  ],
+  [
+   "Wisconsin",
+   "Metropolitan sewerage districts",
+   "Commission work and purchases of supplies and materials need bids from $50,000, up from $20,000.",
+   "Wis. Stat. 200.47(2), as amended by 2025 Act 188, effective April 5, 2026",
+   "https://content.govdelivery.com/attachments/WIGOV/2026/04/03/file_attachments/3606403/ab217.pdf"
+  ],
+  [
+   "Wisconsin",
+   "School districts",
+   "No general state limit was found. Board policy decides. The page marks this as not confirmed.",
+   "Page reading, November 13, 2026",
+   "https://agora.ethoslabs.us/rules/wi"
+  ],
+  [
+   "Wisconsin",
+   "All local buyers: other governments",
+   "A local government may buy from another unit of government, including the state and federal governments, without bids. The law does not say whether that covers a vendor under another government's contract.",
+   "Wis. Stat. 66.0131(2)",
+   "https://docs.legis.wisconsin.gov/statutes/statutes/66/i/0131"
+  ],
+  [
+   "To check in the state record",
+   "Wisconsin",
+   "The $50,000 limits took effect April 5, 2026 (2025 Act 188). Local documents written before then may show the old $25,000, and road work stays at $25,000.",
+   "Checked December 26, 2026",
+   "https://agora.ethoslabs.us/rules/wi"
+  ],
+  [
+   "To check in the state record",
+   "Wisconsin",
+   "The county limit is for public work, including supplies and materials for it. Whether it reaches everyday goods and services should be confirmed.",
+   "Checked December 26, 2026",
+   "https://agora.ethoslabs.us/rules/wi"
+  ],
+  [
+   "To check in the state record",
+   "Wisconsin",
+   "The bill text raises the sewerage district limit to $50,000, but a law firm summary says sanitary districts did not get the change.",
+   "Checked December 26, 2026",
+   "https://agora.ethoslabs.us/rules/wi"
+  ],
+  [
+   "To check in the state record",
+   "Wisconsin",
+   "The page could not open chapter 120, so school district rules are not confirmed.",
+   "Checked December 26, 2026",
+   "https://agora.ethoslabs.us/rules/wi"
+  ]
+ ],
+ "types": {
+  "city": {
+   "text": "Wisconsin sets no dollar limit for city goods and services that the page could find. Only public construction has one, at $50,000. Local governments may buy from another government without bids (Wis. Stat. 66.0131(2)). Whether that covers a vendor under another government's contract is not settled.",
+   "formal": null,
+   "nolimit": "Wisconsin sets no dollar limit for city goods and services; its $50,000 line is for construction."
+  },
+  "county": {
+   "text": "Wisconsin counties need formal bids above $50,000 for public work, including its supplies and materials. Published notice is needed from $10,000. Local governments may buy from another government without bids (Wis. Stat. 66.0131(2)). Whether that covers a vendor under another government's contract is not settled.",
+   "formal": 50000
+  },
+  "school district": {
+   "text": "No general Wisconsin bid limit for school districts was found, but this was not confirmed. Board policy decides. Local governments may buy from another government without bids (Wis. Stat. 66.0131(2)). Whether that covers a vendor under another government's contract is not settled.",
+   "formal": null,
+   "nolimit": "No general Wisconsin bid limit for school districts was found."
+  },
+  "default": {
+   "text": "Wisconsin state law for this kind of agency was not checked. The page covers cities, villages, towns, counties and school districts.",
+   "formal": null,
+   "nolimit": "No Wisconsin state dollar limit for this kind of agency was checked."
+  }
+ },
+ "flags": [
+  "The $50,000 limits took effect April 5, 2026 (2025 Act 188). Local documents written before then may show the old $25,000, and road work stays at $25,000.",
+  "The county limit is for public work, including supplies and materials for it. Whether it reaches everyday goods and services should be confirmed.",
+  "The bill text raises the sewerage district limit to $50,000, but a law firm summary says sanitary districts did not get the change.",
+  "The page could not open chapter 120, so school district rules are not confirmed."
+ ]
+}

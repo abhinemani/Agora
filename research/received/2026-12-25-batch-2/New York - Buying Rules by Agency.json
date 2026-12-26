@@ -1,0 +1,856 @@
+{
+ "metro": "New York",
+ "read_date": "2026-12-26",
+ "federal_and_state": [
+  {
+   "layer": "Federal",
+   "covers": "No quotes needed",
+   "rule": "$15,000 or less. An agency may certify its own limit up to $50,000 each year, in writing, if it meets the rule's conditions and state or local law allows it.",
+   "citation": "2 CFR 200.320(a)(1); amount from FAR 2.101, effective October 1, 2025",
+   "link": "https://www.law.cornell.edu/cfr/text/2/200.320"
+  },
+  {
+   "layer": "Federal",
+   "covers": "Quotes",
+   "rule": "Above $15,000 to $350,000: price or rate quotes from an adequate number of qualified sources",
+   "citation": "2 CFR 200.320(a)(2); amount from FAR 2.101",
+   "link": "https://www.federalregister.gov/documents/2025/08/27/2025-16412/"
+  },
+  {
+   "layer": "Federal",
+   "covers": "Formal",
+   "rule": "Above $350,000: public notice and formal competition",
+   "citation": "2 CFR 200.320(b)",
+   "link": "https://www.law.cornell.edu/cfr/text/2/200.320"
+  },
+  {
+   "layer": "Federal",
+   "covers": "Contracts already in place",
+   "rule": "Agencies are encouraged to use intergovernmental and inter-entity agreements, and documented use of them meets the federal competition rules",
+   "citation": "2 CFR 200.318(e)",
+   "link": "https://www.law.cornell.edu/cfr/text/2/200.318"
+  },
+  {
+   "layer": "Federal",
+   "covers": "When it applies",
+   "rule": "Only when the purchase uses federal grant money, including money passed through a state. The agency follows its own written rules and the federal ones, so the stricter line decides.",
+   "citation": "2 CFR 200.318(a)",
+   "link": "https://www.law.cornell.edu/cfr/text/2/200.318"
+  },
+  {
+   "layer": "New York",
+   "covers": "Cities, towns, counties, school districts and districts within them",
+   "rule": "Sealed bids for purchases above $20,000, counted over 12 months. Public work above $35,000.",
+   "citation": "General Municipal Law 103(1), text of July 3, 2026",
+   "link": "https://www.nysenate.gov/legislation/laws/GMU/103"
+  },
+  {
+   "layer": "New York",
+   "covers": "The same buyers: quotes",
+   "rule": "The state sets no quote amounts. Each buyer must adopt its own written policy for purchases below the bid limit.",
+   "citation": "General Municipal Law 104-b",
+   "link": "https://agora.ethoslabs.us/rules/ny"
+  },
+  {
+   "layer": "New York",
+   "covers": "School districts: New York food",
+   "rule": "Orders of $150,000 or less of New York food can skip bids.",
+   "citation": "General Municipal Law 103(9)",
+   "link": "https://www.nysenate.gov/legislation/laws/GMU/103"
+  },
+  {
+   "layer": "New York",
+   "covers": "The same buyers: other governments' contracts",
+   "rule": "Goods and related installation or repair may be bought from a contract let by the federal government, any state or another local government, if it was awarded by low bid or best value and opened to others. This power ends June 30, 2027 unless renewed. State contracts are open for purchases above $500.",
+   "citation": "General Municipal Law 103(16) and 104",
+   "link": "https://www.nysenate.gov/legislation/laws/GMU/103"
+  },
+  {
+   "layer": "To check in the state record",
+   "covers": "New York",
+   "rule": "The power to use other governments' contracts (section 103(16)) ends June 30, 2027 unless it is renewed.",
+   "citation": "Checked December 26, 2026",
+   "link": "https://agora.ethoslabs.us/rules/ny"
+  },
+  {
+   "layer": "To check in the state record",
+   "covers": "New York",
+   "rule": "New York City follows its charter and Procurement Policy Board rules as well. The page did not read them.",
+   "citation": "Checked December 26, 2026",
+   "link": "https://agora.ethoslabs.us/rules/ny"
+  },
+  {
+   "layer": "New Jersey",
+   "covers": "Cities, towns and counties with a qualified purchasing agent",
+   "rule": "Two quotes, if practicable, from $7,950. Formal bids above $53,000.",
+   "citation": "N.J.S.A. 40A:11-3; LFN 2025-08, effective July 1, 2025",
+   "link": "https://www.nj.gov/dca/dlgs/lfns/2025/2025-08.pdf"
+  },
+  {
+   "layer": "New Jersey",
+   "covers": "Cities, towns and counties without a qualified purchasing agent",
+   "rule": "Two quotes, if practicable, from $2,625. Formal bids above $17,500.",
+   "citation": "N.J.S.A. 40A:11-3; LFN 2025-08, effective July 1, 2025",
+   "link": "https://www.nj.gov/dca/dlgs/lfns/2025/2025-08.pdf"
+  },
+  {
+   "layer": "New Jersey",
+   "covers": "School districts",
+   "rule": "With a qualified purchasing agent: quotes from $7,950 and formal bids above $53,000. Without one: quotes from $5,850 and formal bids above $39,000.",
+   "citation": "N.J.S.A. 18A:18A-3; LFN 2025-08, effective July 1, 2025",
+   "link": "https://www.nj.gov/dca/dlgs/lfns/2025/2025-08.pdf"
+  },
+  {
+   "layer": "New Jersey",
+   "covers": "County colleges",
+   "rule": "Formal bids above $44,900. The notice gives no quotes figure.",
+   "citation": "N.J.S.A. 18A:64A-25.3; LFN 2025-08, effective July 1, 2025",
+   "link": "https://www.nj.gov/dca/dlgs/lfns/2025/2025-08.pdf"
+  },
+  {
+   "layer": "New Jersey",
+   "covers": "State colleges",
+   "rule": "Formal bids above $119,800 for purchases that are not public works, and above $42,600 for public works.",
+   "citation": "N.J.S.A. 18A:64-54; LFN 2025-08, effective July 1, 2025",
+   "link": "https://www.nj.gov/dca/dlgs/lfns/2025/2025-08.pdf"
+  },
+  {
+   "layer": "New Jersey",
+   "covers": "Local governments and school districts: co-ops",
+   "rule": "National co-op contracts are allowed if the use is shown to save money after service, material and delivery charges. State guidance asks for a resolution and at least 10 days' notice above the bid limit. Public works is excluded except through a co-op bid by a New Jersey government. Members of a state-approved cooperative pricing system may buy at its prices.",
+   "citation": "N.J.S.A. 52:34-6.2(b)(3), 40A:11-11 and 40A:11-12; LFN 2012-10",
+   "link": "https://agora.ethoslabs.us/rules/nj"
+  },
+  {
+   "layer": "To check in the state record",
+   "covers": "New Jersey",
+   "rule": "The page's school sections use an old base of $17,500 and $25,000. The state notice gives $39,000 without a qualified purchasing agent and $53,000 with one, effective July 1, 2025.",
+   "citation": "Checked December 26, 2026",
+   "link": "https://agora.ethoslabs.us/rules/nj"
+  },
+  {
+   "layer": "To check in the state record",
+   "covers": "New Jersey",
+   "rule": "The page calls it unsettled whether the $17,500 limit was adjusted. The state notice lists $17,500 as the limit in force from July 1, 2025.",
+   "citation": "Checked December 26, 2026",
+   "link": "https://agora.ethoslabs.us/rules/nj"
+  },
+  {
+   "layer": "To check in the state record",
+   "covers": "New Jersey",
+   "rule": "The state notice lists no separate figure for authorities, transit or water agencies.",
+   "citation": "Checked December 26, 2026",
+   "link": "https://agora.ethoslabs.us/rules/nj"
+  }
+ ],
+ "agencies": [
+  {
+   "metro": "New York",
+   "agency": "City of New York",
+   "type": "city",
+   "county": "New York, Kings, Queens, Bronx, Richmond (NY)",
+   "completeness": "Partial",
+   "contracts_it_can_use": "Not found",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": null,
+   "no_quote_rule": "Not found",
+   "quote_rule": "For M/WBE noncompetitive small purchases, get at least three price quotes from M/WBE vendors or record why not.",
+   "formal_bid_starts_at": 100000,
+   "formal_rule": "Small purchases are those of not more than 100,000 dollars. Above that the small purchase method does not apply.",
+   "elected_or_board_approval_above": null,
+   "who_approves": "All necessary approvals must be in place before a purchase order or contract is issued. The text does not name who.",
+   "exceptions": "M/WBE firms can be hired without formal competition up to the City Charter maximum, which the notice says rose from 500,000 to 1,000,000 dollars. Not for human services.",
+   "local_preference": "Not found",
+   "local_document_on_federal_money": "Not found",
+   "state_rule": "New York requires sealed bids for purchases above $20,000 and public work above $35,000. Below that, the buyer's own written policy sets the quotes (General Municipal Law 104-b). Goods and some services may be bought from another government's contract that was open to others, through June 30, 2027 unless renewed. State and county contracts are open too.",
+   "which_rule_decides_local_money": "Check this one: the local document says $100,000, above the state's $20,000. The state line decides unless a home-rule power or another law sets it aside.",
+   "with_federal_grant_money": "Quotes: local start not found; needed above $15,000 at the latest. Formal at about $100,000: stricter than the federal $350,000.",
+   "document_title": "Procurement Policy Board Rules, Section 3-08 Small Purchases (Notice of Adoption)",
+   "document_number": "9 RCNY 3-08",
+   "effective_or_revision_date": "2023 (adoption date left blank in the file)",
+   "source_link": "https://www.nyc.gov/assets/mocs/downloads/Regulations/PPB/PPBRule3-08.pdf",
+   "read_date": "2026-12-26",
+   "pages_cited": "",
+   "not_confirmed": [
+    "no-quote limit",
+    "co-op rules",
+    "micropurchase amount",
+    "federal grant rules",
+    "local preference"
+   ],
+   "notes": "The adoption notice does not print the micropurchase amount. The full rule book (PPBRules.pdf) is longer than the reader shows, so Section 3-08 there was not read. Later amendment papers from 2024 and 2025 were found and not opened. Check the full rule book before use.",
+   "document_has_personal_details": false,
+   "exact_quotes": [
+    {
+     "topic": "Formal bid",
+     "section": "3-08(a)",
+     "page": "",
+     "text": "Small purchases are those procurements in value of not more than $100,000.",
+     "link": "https://www.nyc.gov/assets/mocs/downloads/Regulations/PPB/PPBRule3-08.pdf"
+    },
+    {
+     "topic": "Exceptions",
+     "section": "3-08(c)(1)(iv)",
+     "page": "",
+     "text": "the maximum amount authorized pursuant to paragraph (1) of subdivision (i) of section 311 of the Charter",
+     "link": "https://www.nyc.gov/assets/mocs/downloads/Regulations/PPB/PPBRule3-08.pdf"
+    },
+    {
+     "topic": "Exceptions",
+     "section": "Statement of Basis",
+     "page": "",
+     "text": "from $500,000 to $1,000,000",
+     "link": "https://www.nyc.gov/assets/mocs/downloads/Regulations/PPB/PPBRule3-08.pdf"
+    },
+    {
+     "topic": "Who approves",
+     "section": "3-08(d)(1)",
+     "page": "",
+     "text": "all necessary approvals have been obtained",
+     "link": "https://www.nyc.gov/assets/mocs/downloads/Regulations/PPB/PPBRule3-08.pdf"
+    }
+   ],
+   "save_by_hand": [
+    {
+     "link": "https://codelibrary.amlegal.com/codes/newyorkcity/latest/NYCrules/0-0-0-21971",
+     "reason": "this code site is not read by our tools"
+    }
+   ]
+  },
+  {
+   "metro": "New York",
+   "agency": "City of Jersey City",
+   "type": "city",
+   "county": "Hudson (NJ)",
+   "completeness": "Partial",
+   "contracts_it_can_use": "Not found",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": null,
+   "no_quote_rule": "Not found",
+   "quote_rule": "Not found",
+   "formal_bid_starts_at": 53000,
+   "formal_rule": "The city posts quotes, bids and proposals on its online bid site for all bids valued over 53,000 dollars.",
+   "elected_or_board_approval_above": null,
+   "who_approves": "Purchasing agents award contracts to vendors on behalf of the city. No council line shown.",
+   "exceptions": "Not found",
+   "local_preference": "Supports minority owned, woman owned and local businesses wherever possible. No percent shown.",
+   "local_document_on_federal_money": "Not found",
+   "state_rule": "New Jersey cities need formal bids above $53,000 with a qualified purchasing agent, or $17,500 without one. Two quotes are needed from $7,950 or $2,625. Buyers may use national co-op contracts if they show it saves money, New Jersey cooperative pricing systems they belong to, and state contracts (N.J.S.A. 52:34-6.2, 40A:11-11 and 40A:11-12).",
+   "which_rule_decides_local_money": "Local rule: formal at about $53,000. With a qualified purchasing agent the state line is $53,000. Without one it is $17,500.",
+   "with_federal_grant_money": "Quotes: local start not found; needed above $15,000 at the latest. Formal at about $53,000: stricter than the federal $350,000.",
+   "document_title": "Division of Purchasing (web page)",
+   "document_number": "",
+   "effective_or_revision_date": "no date shown",
+   "source_link": "https://www.jerseycitynj.gov/purchasing",
+   "read_date": "2026-12-26",
+   "pages_cited": "",
+   "not_confirmed": [
+    "no-quote limit",
+    "quote rules",
+    "co-op rules",
+    "council dollar line",
+    "federal grant rules"
+   ],
+   "notes": "The web page gives the 53,000 dollar figure for posting bids and does not describe sealed bids. The page has a Purchasing FAQs PDF and a contract flowchart, not opened. The city code is on a code site our tools do not read.",
+   "document_has_personal_details": false,
+   "exact_quotes": [
+    {
+     "topic": "Formal bid",
+     "section": "Contracting Opportunities (Public Contracts)",
+     "page": "",
+     "text": "for all bids valued over $53,000.",
+     "link": "https://www.jerseycitynj.gov/purchasing"
+    },
+    {
+     "topic": "Who approves",
+     "section": "Welcome to the Division of Purchasing!",
+     "page": "",
+     "text": "award contracts to vendors on behalf of the city",
+     "link": "https://www.jerseycitynj.gov/purchasing"
+    },
+    {
+     "topic": "Local preference",
+     "section": "Welcome to the Division of Purchasing!",
+     "page": "",
+     "text": "We support minority-owned, woman-owned, and local businesses wherever possible.",
+     "link": "https://www.jerseycitynj.gov/purchasing"
+    }
+   ],
+   "save_by_hand": []
+  },
+  {
+   "metro": "New York",
+   "agency": "Hudson County",
+   "type": "county",
+   "county": "Hudson (NJ)",
+   "completeness": "Rules not found",
+   "contracts_it_can_use": "Not found",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": null,
+   "no_quote_rule": "Not found",
+   "quote_rule": "Not found",
+   "formal_bid_starts_at": null,
+   "formal_rule": "Not found",
+   "elected_or_board_approval_above": null,
+   "who_approves": "Not found",
+   "exceptions": "Not found",
+   "local_preference": "Not found",
+   "local_document_on_federal_money": "Not found",
+   "state_rule": "New Jersey counties need formal bids above $53,000 with a qualified purchasing agent, or $17,500 without one. Two quotes are needed from $7,950 or $2,625. Buyers may use national co-op contracts if they show it saves money, New Jersey cooperative pricing systems they belong to, and state contracts (N.J.S.A. 52:34-6.2, 40A:11-11 and 40A:11-12).",
+   "which_rule_decides_local_money": "Not settled: the local formal limit was not found, and it is the rule that decides.",
+   "with_federal_grant_money": "Can't be worked out until the local limits are found. Federal lines: quotes above $15,000, formal above $350,000.",
+   "document_title": "",
+   "document_number": "",
+   "effective_or_revision_date": "",
+   "source_link": "",
+   "read_date": "2026-12-26",
+   "pages_cited": "",
+   "not_confirmed": [
+    "no-quote limit",
+    "quote rules",
+    "formal bid limit",
+    "who approves",
+    "co-op rules"
+   ],
+   "notes": "One search showed no county purchasing document. It showed only the community college's policy and state guides. No second try was made because of the call limit.",
+   "document_has_personal_details": false,
+   "exact_quotes": [],
+   "save_by_hand": []
+  },
+  {
+   "metro": "New York",
+   "agency": "Nassau County",
+   "type": "county",
+   "county": "Nassau (NY)",
+   "completeness": "Rules not found",
+   "contracts_it_can_use": "Not found",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": null,
+   "no_quote_rule": "Not found",
+   "quote_rule": "Not found",
+   "formal_bid_starts_at": null,
+   "formal_rule": "Not found",
+   "elected_or_board_approval_above": null,
+   "who_approves": "Not found",
+   "exceptions": "Not found",
+   "local_preference": "Not found",
+   "local_document_on_federal_money": "Not found",
+   "state_rule": "New York requires sealed bids for purchases above $20,000 and public work above $35,000. Below that, the buyer's own written policy sets the quotes (General Municipal Law 104-b). Goods and some services may be bought from another government's contract that was open to others, through June 30, 2027 unless renewed. State and county contracts are open too.",
+   "which_rule_decides_local_money": "Not settled: the local formal limit was not found. State law sets the line at $20,000, and the agency may be stricter.",
+   "with_federal_grant_money": "Can't be worked out until the local limits are found. Federal lines: quotes above $15,000, formal above $350,000.",
+   "document_title": "",
+   "document_number": "",
+   "effective_or_revision_date": "",
+   "source_link": "",
+   "read_date": "2026-12-26",
+   "pages_cited": "",
+   "not_confirmed": [
+    "no-quote limit",
+    "quote rules",
+    "formal bid limit",
+    "who approves",
+    "co-op rules"
+   ],
+   "notes": "The county site bars automated reading, so nothing was opened. Look at the purchasing pages and document 51212 by hand.",
+   "document_has_personal_details": false,
+   "exact_quotes": [],
+   "save_by_hand": [
+    {
+     "link": "https://www.nassaucountyny.gov/744/Purchasing",
+     "reason": "the site bars automated reading (robots rules)"
+    },
+    {
+     "link": "https://nassaucountyny.gov/1884/Purchasing",
+     "reason": "the site bars automated reading (robots rules)"
+    },
+    {
+     "link": "https://www.nassaucountyny.gov/4276/Procurement-Compliance",
+     "reason": "the site bars automated reading (robots rules)"
+    },
+    {
+     "link": "https://www.nassaucountyny.gov/DocumentCenter/View/51212",
+     "reason": "the site bars automated reading (robots rules)"
+    }
+   ]
+  },
+  {
+   "metro": "New York",
+   "agency": "New York City Department of Education",
+   "type": "school district",
+   "county": "New York, Kings, Queens, Bronx, Richmond (NY)",
+   "completeness": "Rules not found",
+   "contracts_it_can_use": "Not found",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": null,
+   "no_quote_rule": "Not found",
+   "quote_rule": "Not found",
+   "formal_bid_starts_at": null,
+   "formal_rule": "Not found",
+   "elected_or_board_approval_above": null,
+   "who_approves": "Not found",
+   "exceptions": "Not found",
+   "local_preference": "Not found",
+   "local_document_on_federal_money": "Not found",
+   "state_rule": "New York requires sealed bids for purchases above $20,000 and public work above $35,000. Below that, the buyer's own written policy sets the quotes (General Municipal Law 104-b). Goods and some services may be bought from another government's contract that was open to others, through June 30, 2027 unless renewed. State and county contracts are open too.",
+   "which_rule_decides_local_money": "Not settled: the local formal limit was not found. State law sets the line at $20,000, and the agency may be stricter.",
+   "with_federal_grant_money": "Can't be worked out until the local limits are found. Federal lines: quotes above $15,000, formal above $350,000.",
+   "document_title": "",
+   "document_number": "",
+   "effective_or_revision_date": "",
+   "source_link": "",
+   "read_date": "2026-12-26",
+   "pages_cited": "",
+   "not_confirmed": [
+    "no-quote limit",
+    "quote rules",
+    "formal bid limit",
+    "who approves",
+    "co-op rules"
+   ],
+   "notes": "One search did not show the department's Procurement Policy and Procedures. Only its vendor page came up, not opened. No second try was made because of the call limit.",
+   "document_has_personal_details": false,
+   "exact_quotes": [],
+   "save_by_hand": []
+  },
+  {
+   "metro": "New York",
+   "agency": "Metropolitan Transportation Authority",
+   "type": "transit",
+   "county": " (NY)",
+   "completeness": "Partial",
+   "contracts_it_can_use": "May ride a contract of another public authority, GSA, New York State, New York City or Nassau County if the Board documents the reason.",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": null,
+   "no_quote_rule": "Not found",
+   "quote_rule": "No quote tiers in this document. For awards of 1.0 million dollars or less the Authorized Officer sets the steps, which should be competitive where practicable.",
+   "formal_bid_starts_at": 1000000,
+   "formal_rule": "Competitive bidding above 1 million dollars. Ads run in the state contract reporter at least 15 business days before bids are due.",
+   "elected_or_board_approval_above": 1000000,
+   "who_approves": "Authorized Officers approve general contracts. Awards without competition over 1 million dollars need a Board resolution passed by two thirds of members. Change orders over 1 million need the Board. Those over 250,000 need the Authority President, chief procurement officer or designee.",
+   "exceptions": "Not found",
+   "local_preference": "For rail cars, transit cars and buses, proposals may be scored on goods or services from within New York State.",
+   "local_document_on_federal_money": "The document's small business program can be used on federally funded public work up to 5 million dollars. Its 1.5 million set-aside leaves out federally funded contracts.",
+   "state_rule": "New York state law for this kind of agency was not checked. The bid law covers political subdivisions and districts within them, but transit and other state authorities follow other laws.",
+   "which_rule_decides_local_money": "Local rule: formal at about $1,000,000. No New York state dollar limit for this kind of agency was checked.",
+   "with_federal_grant_money": "Quotes: local start not found; needed above $15,000 at the latest. Formal above $350,000, the federal line.",
+   "document_title": "All Agency General Contract Procurement Guidelines",
+   "document_number": "",
+   "effective_or_revision_date": "2025-05-28",
+   "source_link": "https://www.mta.info/document/50901",
+   "read_date": "2026-12-26",
+   "pages_cited": "2, 11, 4",
+   "not_confirmed": [
+    "no-quote limit",
+    "no-quote amount"
+   ],
+   "notes": "The board line of 1 million is for awards without competition and for change orders, not for every competitive award. A separate services guideline may exist in the other MTA links, not opened.",
+   "document_has_personal_details": false,
+   "exact_quotes": [
+    {
+     "topic": "Quotes",
+     "section": "Art. II.B",
+     "page": "2",
+     "text": "estimated to involve the expenditure of $1.0 million or less",
+     "link": "https://www.mta.info/document/50901"
+    },
+    {
+     "topic": "Formal bid",
+     "section": "Art. III.B",
+     "page": "2",
+     "text": "estimated to involve the expenditure in excess of $1 million",
+     "link": "https://www.mta.info/document/50901"
+    },
+    {
+     "topic": "Who approves",
+     "section": "Art. VIII.A",
+     "page": "11",
+     "text": "exceed $1 million",
+     "link": "https://www.mta.info/document/50901"
+    },
+    {
+     "topic": "Local preference",
+     "section": "Art. III.B.6.a",
+     "page": "4",
+     "text": "the use of goods produced or services provided within the State of New York",
+     "link": "https://www.mta.info/document/50901"
+    }
+   ],
+   "save_by_hand": []
+  },
+  {
+   "metro": "New York",
+   "agency": "Port Authority of New York and New Jersey",
+   "type": "port",
+   "county": " (NY)",
+   "completeness": "Partial",
+   "contracts_it_can_use": "Not found",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": null,
+   "no_quote_rule": "Not found",
+   "quote_rule": "Informal bids without public advertising may be used, depending on the need and estimated cost. No dollar tiers shown. The Commodities and Services group handles buys over 5,000 dollars.",
+   "formal_bid_starts_at": null,
+   "formal_rule": "Not found",
+   "elected_or_board_approval_above": null,
+   "who_approves": "The Chief Procurement Officer has overall responsibility and may enter into contracts. No board dollar line shown.",
+   "exceptions": "Not found",
+   "local_preference": "The guide stresses use of local, M/WBE and SDVOB firms where applicable.",
+   "local_document_on_federal_money": "DBE rules apply to projects with federal money. No dollar limit shown.",
+   "state_rule": "New York state law for this kind of agency was not checked. The bid law covers political subdivisions and districts within them, but transit and other state authorities follow other laws.",
+   "which_rule_decides_local_money": "Not settled: the local formal limit was not found, and it is the rule that decides.",
+   "with_federal_grant_money": "Can't be worked out until the local limits are found. Federal lines: quotes above $15,000, formal above $350,000.",
+   "document_title": "A Guide to Procurement at the Port Authority of New York and New Jersey",
+   "document_number": "",
+   "effective_or_revision_date": "no date shown",
+   "source_link": "https://www.panynj.gov/content/dam/port-authority/pdfs/become-a-vendor/guide-to-procurement.pdf",
+   "read_date": "2026-12-26",
+   "pages_cited": "9, 4, 7, 11",
+   "not_confirmed": [
+    "no-quote limit",
+    "formal bid limit",
+    "co-op rules"
+   ],
+   "notes": "The guide uses public bidding whenever practical but gives no dollar figure where it starts. Also covers New Jersey.",
+   "document_has_personal_details": false,
+   "exact_quotes": [
+    {
+     "topic": "Quotes",
+     "section": "",
+     "page": "9",
+     "text": "depending on the nature of the requirement and the estimated cost",
+     "link": "https://www.panynj.gov/content/dam/port-authority/pdfs/become-a-vendor/guide-to-procurement.pdf"
+    },
+    {
+     "topic": "Quotes",
+     "section": "",
+     "page": "4",
+     "text": "in excess of $5,000",
+     "link": "https://www.panynj.gov/content/dam/port-authority/pdfs/become-a-vendor/guide-to-procurement.pdf"
+    },
+    {
+     "topic": "Who approves",
+     "section": "",
+     "page": "7",
+     "text": "has overall responsibility for procurements",
+     "link": "https://www.panynj.gov/content/dam/port-authority/pdfs/become-a-vendor/guide-to-procurement.pdf"
+    },
+    {
+     "topic": "Local preference",
+     "section": "",
+     "page": "11",
+     "text": "continues to emphasize the use of local, M/WBE and SDVOB firms, where applicable",
+     "link": "https://www.panynj.gov/content/dam/port-authority/pdfs/become-a-vendor/guide-to-procurement.pdf"
+    }
+   ],
+   "save_by_hand": []
+  }
+ ],
+ "coop_memberships": [],
+ "documents": [
+  {
+   "agency": "City of New York",
+   "document": "Procurement Policy Board Rules, Section 3-08 Small Purchases (Notice of Adoption)",
+   "date": "2023 (adoption date left blank in the file)",
+   "link": "https://www.nyc.gov/assets/mocs/downloads/Regulations/PPB/PPBRule3-08.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of New York",
+   "document": "Procurement Policy Board Rules, full book",
+   "date": "",
+   "link": "https://www.nyc.gov/assets/mocs/downloads/Regulations/PPB/PPBRules.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of New York",
+   "document": "PPB Amendments, Micropurchases",
+   "date": "",
+   "link": "https://www.nyc.gov/assets/mocs/downloads/Regulations/PPB/PPB_Amendments_Micropurchases.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of New York",
+   "document": "Micropurchases Amendment Rule",
+   "date": "",
+   "link": "https://www.nyc.gov/assets/mocs/downloads/Regulations/PPB/MicropurchasesAmendmentRule.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of New York",
+   "document": "Notice of Adoption, M/WBE Noncompetitive Small Purchase",
+   "date": "",
+   "link": "https://www.nyc.gov/assets/mocs/downloads/Regulations/PPB/NoticeOfAdoption_MWBENoncompetitiveSmallPurchaseProvisions.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of New York",
+   "document": "Notice, M/WBE NCSP",
+   "date": "",
+   "link": "https://www.nyc.gov/assets/mocs/downloads/Regulations/PPB/NoticeMWBENCSP.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of New York",
+   "document": "Notice, NCSP name change",
+   "date": "",
+   "link": "https://nyc.gov/assets/mocs/downloads/Regulations/PPB/NoticeNCSPNameChange.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of New York",
+   "document": "Notice, sole source",
+   "date": "",
+   "link": "https://www.nyc.gov/assets/mocs/downloads/Regulations/PPB/NoticeSoleSource.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of New York",
+   "document": "PPB Agenda",
+   "date": "2025-08-13",
+   "link": "https://www.nyc.gov/assets/mocs/downloads/Regulations/PPB/PPBAgenda3_20250813.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of New York",
+   "document": "Procurement Policy Board page",
+   "date": "",
+   "link": "https://www.nyc.gov/ppb",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of New York",
+   "document": "Rules in the online code",
+   "date": "",
+   "link": "https://codelibrary.amlegal.com/codes/newyorkcity/latest/NYCrules/0-0-0-21971",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. This code site is not read by our tools",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of New York",
+   "document": "Comptroller Directive 24, Agency Purchasing Controls",
+   "date": "",
+   "link": "https://comptroller.nyc.gov/wp-content/uploads/documents/Directie-24-Agency-Purchasing-Controls.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Save by hand. Found by search, not read. The site's reader rules were not checked",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Jersey City",
+   "document": "Division of Purchasing (web page)",
+   "date": "no date shown",
+   "link": "https://www.jerseycitynj.gov/purchasing",
+   "kind": "Web page",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Jersey City",
+   "document": "Purchasing page (city hall, finance)",
+   "date": "",
+   "link": "https://jerseycitynj.gov/cityhall/finance/purchasing",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Jersey City",
+   "document": "Public Contracts",
+   "date": "",
+   "link": "https://www.jerseycitynj.gov/publiccontracts",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Nassau County",
+   "document": "Office of Purchasing",
+   "date": "",
+   "link": "https://www.nassaucountyny.gov/744/Purchasing",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. The site bars automated reading (robots rules)",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Nassau County",
+   "document": "Purchasing page",
+   "date": "",
+   "link": "https://nassaucountyny.gov/1884/Purchasing",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. The site bars automated reading (robots rules)",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Nassau County",
+   "document": "Procurement Compliance",
+   "date": "",
+   "link": "https://www.nassaucountyny.gov/4276/Procurement-Compliance",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. The site bars automated reading (robots rules)",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Nassau County",
+   "document": "County document 51212",
+   "date": "",
+   "link": "https://www.nassaucountyny.gov/DocumentCenter/View/51212",
+   "kind": "PDF",
+   "how_to_get_it": "Save by hand. The site bars automated reading (robots rules)",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Nassau County",
+   "document": "Formal Solicitation Board",
+   "date": "",
+   "link": "https://app.nassaucountyny.gov/Purchasing/eProc",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Found by search, not read. The site's reader rules were not checked",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Nassau County",
+   "document": "Older purchasing page",
+   "date": "",
+   "link": "https://archive.nassaucountyny.gov/agencies/Purchasing/index.html",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Found by search, not read. The site's reader rules were not checked",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "New York City Department of Education",
+   "document": "Vendors page",
+   "date": "",
+   "link": "https://infohub.nyced.org/in-our-schools/working-with-the-doe/vendors",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Found by search, not read. The site's reader rules were not checked",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Metropolitan Transportation Authority",
+   "document": "All Agency General Contract Procurement Guidelines",
+   "date": "2025-05-28",
+   "link": "https://www.mta.info/document/50901",
+   "kind": "Web page",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Metropolitan Transportation Authority",
+   "document": "MTA document 50906",
+   "date": "",
+   "link": "https://mta.info/document/50906",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Metropolitan Transportation Authority",
+   "document": "MTA document 135256",
+   "date": "",
+   "link": "https://mta.info/document/135256",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Metropolitan Transportation Authority",
+   "document": "MTA document 186846",
+   "date": "",
+   "link": "https://www.mta.info/document/186846",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Metropolitan Transportation Authority",
+   "document": "MTA document 208011",
+   "date": "",
+   "link": "https://www.mta.info/document/208011",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Metropolitan Transportation Authority",
+   "document": "MTA document 79461",
+   "date": "",
+   "link": "https://new.mta.info/document/79461",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Found by search, not read. The site's reader rules were not checked",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Metropolitan Transportation Authority",
+   "document": "MTA document 108251",
+   "date": "",
+   "link": "https://new.mta.info/document/108251",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Found by search, not read. The site's reader rules were not checked",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Port Authority of New York and New Jersey",
+   "document": "A Guide to Procurement at the Port Authority of New York and New Jersey",
+   "date": "no date shown",
+   "link": "https://www.panynj.gov/content/dam/port-authority/pdfs/become-a-vendor/guide-to-procurement.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Port Authority of New York and New Jersey",
+   "document": "Guide to Procurement (older address)",
+   "date": "",
+   "link": "https://www.panynj.gov/business-opportunities/pdf/guide-to-procurement.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Port Authority of New York and New Jersey",
+   "document": "Procurement process, websites and portals",
+   "date": "",
+   "link": "https://www.panynj.gov:443/content/dam/port-authority/business-opportunities/procurement-process-websites-and-portals.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Port Authority of New York and New Jersey",
+   "document": "Bidding and Understanding Construction Contracts",
+   "date": "",
+   "link": "https://www.panynj.gov/business-opportunities/pdf/Understanding-Construction-Contracts.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Port Authority of New York and New Jersey",
+   "document": "PA3764B",
+   "date": "",
+   "link": "https://www.panynj.gov/content/dam/port-authority/pdfs/PA3764B.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  }
+ ]
+}

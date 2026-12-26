@@ -1,0 +1,565 @@
+{
+ "metro": "Buffalo",
+ "read_date": "2026-12-26",
+ "federal_and_state": [
+  {
+   "layer": "Federal",
+   "covers": "No quotes needed",
+   "rule": "$15,000 or less. An agency may certify its own limit up to $50,000 each year, in writing, if it meets the rule's conditions and state or local law allows it.",
+   "citation": "2 CFR 200.320(a)(1); amount from FAR 2.101, effective October 1, 2025",
+   "link": "https://www.law.cornell.edu/cfr/text/2/200.320"
+  },
+  {
+   "layer": "Federal",
+   "covers": "Quotes",
+   "rule": "Above $15,000 to $350,000: price or rate quotes from an adequate number of qualified sources",
+   "citation": "2 CFR 200.320(a)(2); amount from FAR 2.101",
+   "link": "https://www.federalregister.gov/documents/2025/08/27/2025-16412/"
+  },
+  {
+   "layer": "Federal",
+   "covers": "Formal",
+   "rule": "Above $350,000: public notice and formal competition",
+   "citation": "2 CFR 200.320(b)",
+   "link": "https://www.law.cornell.edu/cfr/text/2/200.320"
+  },
+  {
+   "layer": "Federal",
+   "covers": "Contracts already in place",
+   "rule": "Agencies are encouraged to use intergovernmental and inter-entity agreements, and documented use of them meets the federal competition rules",
+   "citation": "2 CFR 200.318(e)",
+   "link": "https://www.law.cornell.edu/cfr/text/2/200.318"
+  },
+  {
+   "layer": "Federal",
+   "covers": "When it applies",
+   "rule": "Only when the purchase uses federal grant money, including money passed through a state. The agency follows its own written rules and the federal ones, so the stricter line decides.",
+   "citation": "2 CFR 200.318(a)",
+   "link": "https://www.law.cornell.edu/cfr/text/2/200.318"
+  },
+  {
+   "layer": "New York",
+   "covers": "Cities, towns, counties, school districts and districts within them",
+   "rule": "Sealed bids for purchases above $20,000, counted over 12 months. Public work above $35,000.",
+   "citation": "General Municipal Law 103(1), text of July 3, 2026",
+   "link": "https://www.nysenate.gov/legislation/laws/GMU/103"
+  },
+  {
+   "layer": "New York",
+   "covers": "The same buyers: quotes",
+   "rule": "The state sets no quote amounts. Each buyer must adopt its own written policy for purchases below the bid limit.",
+   "citation": "General Municipal Law 104-b",
+   "link": "https://agora.ethoslabs.us/rules/ny"
+  },
+  {
+   "layer": "New York",
+   "covers": "School districts: New York food",
+   "rule": "Orders of $150,000 or less of New York food can skip bids.",
+   "citation": "General Municipal Law 103(9)",
+   "link": "https://www.nysenate.gov/legislation/laws/GMU/103"
+  },
+  {
+   "layer": "New York",
+   "covers": "The same buyers: other governments' contracts",
+   "rule": "Goods and related installation or repair may be bought from a contract let by the federal government, any state or another local government, if it was awarded by low bid or best value and opened to others. This power ends June 30, 2027 unless renewed. State contracts are open for purchases above $500.",
+   "citation": "General Municipal Law 103(16) and 104",
+   "link": "https://www.nysenate.gov/legislation/laws/GMU/103"
+  },
+  {
+   "layer": "To check in the state record",
+   "covers": "New York",
+   "rule": "The power to use other governments' contracts (section 103(16)) ends June 30, 2027 unless it is renewed.",
+   "citation": "Checked December 26, 2026",
+   "link": "https://agora.ethoslabs.us/rules/ny"
+  },
+  {
+   "layer": "To check in the state record",
+   "covers": "New York",
+   "rule": "New York City follows its charter and Procurement Policy Board rules as well. The page did not read them.",
+   "citation": "Checked December 26, 2026",
+   "link": "https://agora.ethoslabs.us/rules/ny"
+  }
+ ],
+ "agencies": [
+  {
+   "metro": "Buffalo",
+   "agency": "City of Buffalo",
+   "type": "city",
+   "county": "Erie",
+   "completeness": "Partial",
+   "contracts_it_can_use": "Not found",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": null,
+   "no_quote_rule": "Not found",
+   "quote_rule": "Informal bids ask for quotations on goods and services expected to cost under $20,000. No number of quotes is given.",
+   "formal_bid_starts_at": 20000,
+   "formal_rule": "Formal bids are used for goods and services expected to cost over $20,000, and are advertised in The Buffalo News.",
+   "elected_or_board_approval_above": null,
+   "who_approves": "Not found",
+   "exceptions": "Not found",
+   "local_preference": "The city says it is committed to buying from local vendors when possible, without giving up price or quality. No percentage is given.",
+   "local_document_on_federal_money": "Not found",
+   "state_rule": "New York requires sealed bids for purchases above $20,000 and public work above $35,000. Below that, the buyer's own written policy sets the quotes (General Municipal Law 104-b). Goods and some services may be bought from another government's contract that was open to others, through June 30, 2027 unless renewed. State and county contracts are open too.",
+   "which_rule_decides_local_money": "State and local rules match: formal at about $20,000. Below that, the local quote and approval rules decide.",
+   "with_federal_grant_money": "Quotes: local start not found; needed above $15,000 at the latest. Formal at about $20,000: stricter than the federal $350,000.",
+   "document_title": "Division of Purchase (web page)",
+   "document_number": "",
+   "effective_or_revision_date": "",
+   "source_link": "https://www.buffalony.gov/179/Division-of-Purchase",
+   "read_date": "2026-12-26",
+   "pages_cited": "",
+   "not_confirmed": [
+    "no-quote limit",
+    "who approves",
+    "co-op rules",
+    "federal money rules",
+    "the charter or code text"
+   ],
+   "notes": "This is a web page with no date, not the city charter or code.",
+   "document_has_personal_details": false,
+   "exact_quotes": [
+    {
+     "topic": "Formal bid",
+     "section": "Our Process",
+     "page": "",
+     "text": "Formal Bids request quotations for goods and services with a projected cost of over $20,000.",
+     "link": "https://www.buffalony.gov/179/Division-of-Purchase"
+    },
+    {
+     "topic": "Quotes",
+     "section": "Our Process",
+     "page": "",
+     "text": "Informal bids request quotations for goods and services with a projected cost of under $20,000.",
+     "link": "https://www.buffalony.gov/179/Division-of-Purchase"
+    },
+    {
+     "topic": "Local preference",
+     "section": "Buy Local Initiative",
+     "page": "",
+     "text": "the City of Buffalo is committed to buying from local vendors.",
+     "link": "https://www.buffalony.gov/179/Division-of-Purchase"
+    }
+   ],
+   "save_by_hand": [
+    {
+     "link": "https://ecode360.com/8067710",
+     "reason": "on a code site we do not open; save by hand"
+    }
+   ]
+  },
+  {
+   "metro": "Buffalo",
+   "agency": "Town of Amherst",
+   "type": "city",
+   "county": "Erie",
+   "completeness": "Complete",
+   "contracts_it_can_use": "County contracts are allowed under state law (GML 103(3)). Piggybacking needs a contract made available to other governments, and contracts awarded to several vendors are not allowed. GSA contracts may be used.",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": null,
+   "no_quote_rule": "None stated. Purchases of $5,000 or less and public works of $7,500 or less need only verbal quotes.",
+   "quote_rule": "Purchases: $5,001 to $10,000 needs one written quote; $10,001 to $20,000 needs two. Public works: $7,501 to $15,000 needs one written quote; $15,001 to $35,000 needs two.",
+   "formal_bid_starts_at": 20000,
+   "formal_rule": "Sealed bids are required for purchases over $20,000 and public works over $35,000. Professional services over $50,000 need an RFP or RFQ.",
+   "elected_or_board_approval_above": null,
+   "who_approves": "Department heads have purchasing authority. The Town Board approves professional services of $50,000 or less, sole source purchases, and vehicles and equipment before purchase.",
+   "exceptions": "Not found",
+   "local_preference": "Not found",
+   "local_document_on_federal_money": "Purchases of $3,000 or more under federal contracts must follow the Federal Acquisition Regulations. Grant limits are not covered.",
+   "state_rule": "New York requires sealed bids for purchases above $20,000 and public work above $35,000. Below that, the buyer's own written policy sets the quotes (General Municipal Law 104-b). Goods and some services may be bought from another government's contract that was open to others, through June 30, 2027 unless renewed. State and county contracts are open too.",
+   "which_rule_decides_local_money": "State and local rules match: formal at about $20,000. Below that, the local quote and approval rules decide.",
+   "with_federal_grant_money": "Quotes: local start not found; needed above $15,000 at the latest. Formal at about $20,000: stricter than the federal $350,000.",
+   "document_title": "Town of Amherst Procurement Policy, January 2026",
+   "document_number": "Resolution 2026-53",
+   "effective_or_revision_date": "2026-01-05",
+   "source_link": "https://amherst.ny.us/pdf/purchasing/260106_procurement.pdf",
+   "read_date": "2026-12-26",
+   "pages_cited": "7, 9, 6",
+   "not_confirmed": [
+    "local preference: none in the policy"
+   ],
+   "notes": "This is a town; it is filed under city because the list has no town type. The chart on page 7 says $5,000 or less but page 8 says under $5,000.",
+   "document_has_personal_details": false,
+   "exact_quotes": [
+    {
+     "topic": "Formal bid",
+     "section": "Chart",
+     "page": "7",
+     "text": "Over $20,000 (GML 103)",
+     "link": "https://amherst.ny.us/pdf/purchasing/260106_procurement.pdf"
+    },
+    {
+     "topic": "No-quote limit",
+     "section": "Chart",
+     "page": "7",
+     "text": "$5,000 or less",
+     "link": "https://amherst.ny.us/pdf/purchasing/260106_procurement.pdf"
+    },
+    {
+     "topic": "Who approves",
+     "section": "Sole source",
+     "page": "9",
+     "text": "require Town Board approval",
+     "link": "https://amherst.ny.us/pdf/purchasing/260106_procurement.pdf"
+    },
+    {
+     "topic": "Co-ops and other governments' contracts",
+     "section": "Piggybacking",
+     "page": "6",
+     "text": "made available for use by other governmental entities",
+     "link": "https://amherst.ny.us/pdf/purchasing/260106_procurement.pdf"
+    },
+    {
+     "topic": "Co-ops and other governments' contracts",
+     "section": "Piggybacking",
+     "page": "7",
+     "text": "contracts awarded to multiple vendors are not allowable",
+     "link": "https://amherst.ny.us/pdf/purchasing/260106_procurement.pdf"
+    },
+    {
+     "topic": "Federal money",
+     "section": "GSA",
+     "page": "6",
+     "text": "For purchases of $3,000 or more, you must follow Federal Acquisition Regulations",
+     "link": "https://amherst.ny.us/pdf/purchasing/260106_procurement.pdf"
+    }
+   ],
+   "save_by_hand": []
+  },
+  {
+   "metro": "Buffalo",
+   "agency": "Erie County",
+   "type": "county",
+   "county": "Erie",
+   "completeness": "Partial",
+   "contracts_it_can_use": "Not found",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": null,
+   "no_quote_rule": "Not found",
+   "quote_rule": "Informal bids under $20,000. The county wants at least three vendor quotations whenever possible, from its vendor list.",
+   "formal_bid_starts_at": 20000,
+   "formal_rule": "Formal bids are used for goods and services expected to cost over $20,000. They are posted online and advertised in The Buffalo News.",
+   "elected_or_board_approval_above": null,
+   "who_approves": "Not found",
+   "exceptions": "Not found",
+   "local_preference": "Not found",
+   "local_document_on_federal_money": "Not found",
+   "state_rule": "New York requires sealed bids for purchases above $20,000 and public work above $35,000. Below that, the buyer's own written policy sets the quotes (General Municipal Law 104-b). Goods and some services may be bought from another government's contract that was open to others, through June 30, 2027 unless renewed. State and county contracts are open too.",
+   "which_rule_decides_local_money": "State and local rules match: formal at about $20,000. Below that, the local quote and approval rules decide.",
+   "with_federal_grant_money": "Quotes: local start not found; needed above $15,000 at the latest. Formal at about $20,000: stricter than the federal $350,000.",
+   "document_title": "Our Process, Division of Purchase (web page)",
+   "document_number": "",
+   "effective_or_revision_date": "",
+   "source_link": "https://www3.erie.gov/purchasing/our-process",
+   "read_date": "2026-12-26",
+   "pages_cited": "",
+   "not_confirmed": [
+    "no-quote limit",
+    "who approves",
+    "co-op rules",
+    "local preference",
+    "federal money rules",
+    "governing policy"
+   ],
+   "notes": "This is a web page with no date. No written purchasing policy was found.",
+   "document_has_personal_details": false,
+   "exact_quotes": [
+    {
+     "topic": "Formal bid",
+     "section": "Formal bids",
+     "page": "",
+     "text": "over $20000.00.",
+     "link": "https://www3.erie.gov/purchasing/our-process"
+    },
+    {
+     "topic": "Quotes",
+     "section": "Informal bids",
+     "page": "",
+     "text": "Whenever possible, we wish to have at least three vendor quotations.",
+     "link": "https://www3.erie.gov/purchasing/our-process"
+    }
+   ],
+   "save_by_hand": []
+  },
+  {
+   "metro": "Buffalo",
+   "agency": "Buffalo Public Schools",
+   "type": "school district",
+   "county": "Erie",
+   "completeness": "Rules not found",
+   "contracts_it_can_use": "Not found",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": null,
+   "no_quote_rule": "Not found",
+   "quote_rule": "Not found",
+   "formal_bid_starts_at": null,
+   "formal_rule": "Not found",
+   "elected_or_board_approval_above": null,
+   "who_approves": "Not found",
+   "exceptions": "Not found",
+   "local_preference": "Not found",
+   "local_document_on_federal_money": "Not found",
+   "state_rule": "New York requires sealed bids for purchases above $20,000 and public work above $35,000. Below that, the buyer's own written policy sets the quotes (General Municipal Law 104-b). Goods and some services may be bought from another government's contract that was open to others, through June 30, 2027 unless renewed. State and county contracts are open too.",
+   "which_rule_decides_local_money": "Not settled: the local formal limit was not found. State law sets the line at $20,000, and the agency may be stricter.",
+   "with_federal_grant_money": "Can't be worked out until the local limits are found. Federal lines: quotes above $15,000, formal above $350,000.",
+   "document_title": "",
+   "document_number": "",
+   "effective_or_revision_date": "",
+   "source_link": "",
+   "read_date": "2026-12-26",
+   "pages_cited": "",
+   "not_confirmed": [
+    "no-quote limit",
+    "quote rules",
+    "formal bid limit",
+    "who approves",
+    "co-op rules",
+    "governing purchasing document",
+    "local preference",
+    "federal money rules"
+   ],
+   "notes": "No limits found. The Purchase division page opened gives no dollar amounts and links to no policy.",
+   "document_has_personal_details": false,
+   "exact_quotes": [],
+   "save_by_hand": []
+  },
+  {
+   "metro": "Buffalo",
+   "agency": "Niagara Frontier Transportation Authority",
+   "type": "transit",
+   "county": "Erie",
+   "completeness": "Complete",
+   "contracts_it_can_use": "State Office of General Services and county contract prices count as competitive prices. Federal GSA contracts may be used when GSA allows it.",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": 5000,
+   "no_quote_rule": "Purchases up to $5,000 may be made without quotes, if the price is judged fair and reasonable.",
+   "quote_rule": "From $5,000 to under $50,000, at least three written quotes must be solicited.",
+   "formal_bid_starts_at": 50000,
+   "formal_rule": "Contracts of $50,000 or more use formal bidding and must be published in the New York State Contract Reporter.",
+   "elected_or_board_approval_above": 150000,
+   "who_approves": "The Executive Director or a designee may award from $50,000 to $150,000. The Board approves contracts over $150,000 and those longer than one year.",
+   "exceptions": "Not found",
+   "local_preference": "None on federal money: FAA and FTA prohibit in-state or local preferences, except for architects and engineers.",
+   "local_document_on_federal_money": "A cost or price analysis is needed for every procurement with FAA or FTA money. No federal dollar limits are given.",
+   "state_rule": "New York state law for this kind of agency was not checked. The bid law covers political subdivisions and districts within them, but transit and other state authorities follow other laws.",
+   "which_rule_decides_local_money": "Local rule: formal at about $50,000. No New York state dollar limit for this kind of agency was checked.",
+   "with_federal_grant_money": "Quotes above $5,000: the local rule is stricter than the federal $15,000. Formal at about $50,000: stricter than the federal $350,000.",
+   "document_title": "Procurement Guidelines of NFTA and NFTM",
+   "document_number": "",
+   "effective_or_revision_date": "2024-04-24",
+   "source_link": "https://elements.nfta.com/media/stpatulz/procurement-guidelines-of-nfta-and-nftm-effective-4-24-24.pdf",
+   "read_date": "2026-12-26",
+   "pages_cited": "28, 27, 14, 29",
+   "not_confirmed": [],
+   "notes": "The authority also runs the Buffalo airport. The last part of the file, about 10 percent, was not read. Older versions from 2020 and before are also online.",
+   "document_has_personal_details": false,
+   "exact_quotes": [
+    {
+     "topic": "No-quote limit",
+     "section": "Art. 15(C)(ii)",
+     "page": "28",
+     "text": "Purchases up to Five Thousand Dollars ($5,000.00) may be made without quotes.",
+     "link": "https://elements.nfta.com/media/stpatulz/procurement-guidelines-of-nfta-and-nftm-effective-4-24-24.pdf"
+    },
+    {
+     "topic": "Quotes",
+     "section": "Art. 15(C)(ii)",
+     "page": "28",
+     "text": "At least three (3) written quotes must be solicited.",
+     "link": "https://elements.nfta.com/media/stpatulz/procurement-guidelines-of-nfta-and-nftm-effective-4-24-24.pdf"
+    },
+    {
+     "topic": "Formal bid",
+     "section": "Art. 15(B)",
+     "page": "27",
+     "text": "equal to or in excess of Fifty Thousand Dollars ($50,000.00).",
+     "link": "https://elements.nfta.com/media/stpatulz/procurement-guidelines-of-nfta-and-nftm-effective-4-24-24.pdf"
+    },
+    {
+     "topic": "Who approves",
+     "section": "Art. 1(A)",
+     "page": "14",
+     "text": "greater than One Hundred Fifty Thousand Dollars ($150,000.00).",
+     "link": "https://elements.nfta.com/media/stpatulz/procurement-guidelines-of-nfta-and-nftm-effective-4-24-24.pdf"
+    },
+    {
+     "topic": "Co-ops and other governments' contracts",
+     "section": "Art. 16",
+     "page": "28",
+     "text": "The State Office of General Services contract prices and County contract prices are deemed competitive prices.",
+     "link": "https://elements.nfta.com/media/stpatulz/procurement-guidelines-of-nfta-and-nftm-effective-4-24-24.pdf"
+    },
+    {
+     "topic": "Local preference",
+     "section": "Art. 17(C)",
+     "page": "29",
+     "text": "prohibit the use of in-State or local geographical preferences.",
+     "link": "https://elements.nfta.com/media/stpatulz/procurement-guidelines-of-nfta-and-nftm-effective-4-24-24.pdf"
+    },
+    {
+     "topic": "Federal money",
+     "section": "Art. 17(D)",
+     "page": "29",
+     "text": "in connection with every procurement action",
+     "link": "https://elements.nfta.com/media/stpatulz/procurement-guidelines-of-nfta-and-nftm-effective-4-24-24.pdf"
+    }
+   ],
+   "save_by_hand": []
+  }
+ ],
+ "coop_memberships": [],
+ "documents": [
+  {
+   "agency": "City of Buffalo",
+   "document": "Division of Purchase (web page)",
+   "date": "",
+   "link": "https://www.buffalony.gov/179/Division-of-Purchase",
+   "kind": "Web page",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Buffalo",
+   "document": "Buffalo code chapter shown by search (check that it is the purchasing chapter)",
+   "date": "",
+   "link": "https://ecode360.com/8067710",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. On a code site we do not open; save by hand",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Town of Amherst",
+   "document": "Town of Amherst Procurement Policy, January 2026",
+   "date": "2026-01-05",
+   "link": "https://amherst.ny.us/pdf/purchasing/260106_procurement.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Town of Amherst",
+   "document": "Town of Amherst Procurement Policy (earlier)",
+   "date": "2024",
+   "link": "https://amherst.ny.us:443/pdf/purchasing/240130_procurement.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Erie County",
+   "document": "Our Process, Division of Purchase (web page)",
+   "date": "",
+   "link": "https://www3.erie.gov/purchasing/our-process",
+   "kind": "Web page",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Erie County",
+   "document": "Purchasing page (node 71)",
+   "date": "",
+   "link": "https://www3.erie.gov/purchasing/node/71",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Buffalo Public Schools",
+   "document": "Purchase division page",
+   "date": "",
+   "link": "https://www.buffaloschools.org/o/dept-purchase/page/purchase",
+   "kind": "Web page",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Buffalo Public Schools",
+   "document": "Purchase department bids",
+   "date": "",
+   "link": "https://www.buffaloschools.org/purchasedept/bids",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Buffalo Public Schools",
+   "document": "Purchase Department",
+   "date": "",
+   "link": "https://www.buffaloschools.org/purchase_business",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Buffalo Public Schools",
+   "document": "Purchase department resources",
+   "date": "",
+   "link": "https://buffaloschools.org/documents/departments/finance--office/purchase-department/resources/486114",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Buffalo Public Schools",
+   "document": "Doing Business with BPS",
+   "date": "",
+   "link": "https://www.buffaloschools.org/o/dept-family-and-community-engagement/page/doing-business-with-bps/",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Niagara Frontier Transportation Authority",
+   "document": "Procurement Guidelines of NFTA and NFTM",
+   "date": "2024-04-24",
+   "link": "https://elements.nfta.com/media/stpatulz/procurement-guidelines-of-nfta-and-nftm-effective-4-24-24.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Niagara Frontier Transportation Authority",
+   "document": "Procurement Guidelines 2024 (Metro site copy)",
+   "date": "2024",
+   "link": "https://metro.nfta.com/sites/default/files/DocLibMediaFileUpload/Procurement%20Info/Procurement%20Guidelines%202024.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Save by hand. Found by search, not read. The site's reader rules were not checked",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Niagara Frontier Transportation Authority",
+   "document": "Procurement Guidelines amendment",
+   "date": "2020-04-23",
+   "link": "https://cms.nfta.com/media/f25nt4kx/procurement-guidelines-amendment-final-4-23-2020.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Save by hand. Found by search, not read. The site's reader rules were not checked",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Niagara Frontier Transportation Authority",
+   "document": "Procurement Guidelines (older)",
+   "date": "",
+   "link": "https://elements.nfta.com/media/1817/procurement-guidelines.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Niagara Frontier Transportation Authority",
+   "document": "Doing business with the NFTA",
+   "date": "",
+   "link": "https://nfta.com/doing-business/procurement/doing-business-with-the-nfta",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Found by search, not read. The site's reader rules were not checked",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Niagara Frontier Transportation Authority",
+   "document": "Procurement FAQs",
+   "date": "",
+   "link": "https://elements.nfta.com/departments/procurement/faq-s",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  }
+ ]
+}

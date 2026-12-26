@@ -1,0 +1,134 @@
+[
+ {
+  "coop": "HGACBuy (Houston-Galveston Area Council)",
+  "serves": "Texas and other states; run from Houston",
+  "who_can_use": "Any local government or non-profit whose state law allows it, after signing an interlocal contract. No cost to join. The buyer sends its purchase order to the contractor, and H-GAC issues an order confirmation.",
+  "members_seen": [
+   "Harris County Hospital District (Harris Health)",
+   "The Woodlands Township",
+   "City of Freeport"
+  ],
+  "evidence": "Agency documents name it: a Harris Health Board item, the Woodlands co-op list and the Freeport purchasing policy.",
+  "quote": "Any local government or non-profit organization may participate in the Program if their state law allows.",
+  "source_title": "HGACBuy Contractor and Customer Handbook",
+  "source_date": "12/29/2020",
+  "link": "https://hgacbuy.org/getmedia/de0540b4-3aa8-435d-b76c-57d5fd1b36c0/HGACBuy-Contractor-and-Customer-Handbook.pdf",
+  "read_date": "2026-12-26"
+ },
+ {
+  "coop": "BuyBoard (Local Government Purchasing Cooperative)",
+  "serves": "Texas",
+  "who_can_use": "Texas local governments that join. The join page was not read.",
+  "members_seen": [
+   "City of Houston",
+   "City of Pasadena",
+   "City of Pearland",
+   "City of Sugar Land",
+   "City of League City",
+   "City of Conroe",
+   "City of Baytown",
+   "City of Missouri City",
+   "City of Rosenberg",
+   "City of Galveston",
+   "Harris County",
+   "Fort Bend County",
+   "Montgomery County",
+   "Brazoria County",
+   "Galveston County",
+   "Houston Independent School District",
+   "Cypress-Fairbanks Independent School District",
+   "Katy Independent School District",
+   "Fort Bend Independent School District",
+   "Conroe Independent School District",
+   "Clear Creek Independent School District",
+   "Humble Independent School District",
+   "Lone Star College System",
+   "Harris County Hospital District (Harris Health)",
+   "Metropolitan Transit Authority of Harris County (METRO)"
+  ],
+  "evidence": "The co-op's own customer list names these agencies.",
+  "quote": "",
+  "source_title": "BuyBoard Customers - Texas",
+  "source_date": "12/25/2026",
+  "link": "https://app.buyboard.com/Reports/CurrentCustomers_TX.pdf",
+  "read_date": "2026-12-26"
+ },
+ {
+  "coop": "Choice Partners (Harris County Department of Education)",
+  "serves": "Texas and nationwide; run from Houston",
+  "who_can_use": "not read yet",
+  "members_seen": [
+   "The Woodlands Township",
+   "Houston Community College System"
+  ],
+  "evidence": "Named in the Township co-op list and the HCC co-op guideline.",
+  "quote": "school district cooperatives (BuyBoard, TIPS, Choice Partners, etc.)",
+  "source_title": "HCC Procurement Guideline No. 13",
+  "source_date": "05/20/2026",
+  "link": "https://cms.hccs.edu/media/hccsedu/content-assets/documents/about-us/departments-amp-offices/Procurement-Guideline-No.13-Cooperative-Contracts.pdf",
+  "read_date": "2026-12-26"
+ },
+ {
+  "coop": "TIPS (The Interlocal Purchasing System)",
+  "serves": "Nationwide; run by a Texas education service center",
+  "who_can_use": "not read yet",
+  "members_seen": [
+   "The Woodlands Township",
+   "Houston Community College System",
+   "Harris County Hospital District (Harris Health)"
+  ],
+  "evidence": "A Harris Health Board item, the Township co-op list and the HCC guideline name it.",
+  "quote": "The Interlocal Purchasing System (TIPS)",
+  "source_title": "Harris Health Board packet",
+  "source_date": "12/14/2026",
+  "link": "https://www.harrishealth.org/about-us-hh/board/Documents/2026/Board%20Documents/Packets/12.14.26_non-confidential_board_packet_v2.pdf",
+  "read_date": "2026-12-26"
+ },
+ {
+  "coop": "OMNIA Partners",
+  "serves": "Nationwide",
+  "who_can_use": "not read",
+  "members_seen": [
+   "The Woodlands Township",
+   "Harris County Hospital District (Harris Health)"
+  ],
+  "evidence": "A Harris Health Board item and the Township co-op list name it.",
+  "quote": "OMNIA 23-6692-05",
+  "source_title": "Harris Health Board packet",
+  "source_date": "12/14/2026",
+  "link": "https://www.harrishealth.org/about-us-hh/board/Documents/2026/Board%20Documents/Packets/12.14.26_non-confidential_board_packet_v2.pdf",
+  "read_date": "2026-12-26"
+ },
+ {
+  "coop": "Sourcewell",
+  "serves": "Nationwide",
+  "who_can_use": "not read",
+  "members_seen": [
+   "The Woodlands Township",
+   "Houston Community College System"
+  ],
+  "evidence": "The Township co-op list and the HCC guideline name it.",
+  "quote": "BuyBoard, TIPS, Sourcewell, E&I, etc.",
+  "source_title": "HCC Procurement Guideline No. 13",
+  "source_date": "05/20/2026",
+  "link": "https://cms.hccs.edu/media/hccsedu/content-assets/documents/about-us/departments-amp-offices/Procurement-Guideline-No.13-Cooperative-Contracts.pdf",
+  "read_date": "2026-12-26"
+ },
+ {
+  "coop": "Texas DIR cooperative contracts",
+  "serves": "Texas",
+  "who_can_use": "not read",
+  "members_seen": [
+   "Harris County Hospital District (Harris Health)",
+   "Houston Community College System",
+   "The Woodlands Township",
+   "San Jacinto River Authority"
+  ],
+  "evidence": "Harris Health Board items, the HCC guideline, the SJRA manual and the Township co-op list name it.",
+  "quote": "State of Texas Department of Information Resources (DIR) Cooperative Contract",
+  "source_title": "Harris Health Board packet",
+  "source_date": "12/14/2026",
+  "link": "https://www.harrishealth.org/about-us-hh/board/Documents/2026/Board%20Documents/Packets/12.14.26_non-confidential_board_packet_v2.pdf",
+  "read_date": "2026-12-26"
+ }
+]

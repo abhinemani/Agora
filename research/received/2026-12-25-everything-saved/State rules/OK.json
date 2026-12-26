@@ -1,0 +1,79 @@
+{
+ "rows": [
+  [
+   "Oklahoma",
+   "Cities",
+   "No state dollar limit for goods and services was found. The charter or ordinance decides.",
+   "Page reading, November 13, 2026",
+   "https://agora.ethoslabs.us/rules/ok"
+  ],
+  [
+   "Oklahoma",
+   "Counties",
+   "The county purchasing agent may buy without bids up to $25,000 on one purchase order. Above that the county bid steps apply. A 2026 law lets counties use quotes for some smaller purchases from November 1, 2026.",
+   "19 O.S. 1501(A)(3)(a), limit raised from $15,000 in 2021; HB 3416 (2026)",
+   "https://www.okhouse.gov/posts/news-20260521_1"
+  ],
+  [
+   "Oklahoma",
+   "School districts",
+   "No state limit for ordinary goods and services was found. Board policy decides.",
+   "Page reading, November 13, 2026",
+   "https://agora.ethoslabs.us/rules/ok"
+  ],
+  [
+   "Oklahoma",
+   "All local buyers: co-ops",
+   "Local governments may use co-op or other governments' contracts under a written agreement. Counties may use national programs that were competitively bid. State contracts are open unless the contract says otherwise.",
+   "61 O.S. 139, 19 O.S. 1501(A)(3)(p) and 74 O.S. 85.12(C)",
+   "https://www.oksenate.gov/sites/default/files/2019-12/os61.pdf"
+  ],
+  [
+   "To check in the state record",
+   "Oklahoma",
+   "The page says HB 3418 (2026) changed county limits. The state House says HB 3416 is the county quotes law, in effect November 1, 2026. It says HB 3418 changes the construction bidding law from November 1, 2027.",
+   "Checked December 26, 2026",
+   "https://agora.ethoslabs.us/rules/ok"
+  ],
+  [
+   "To check in the state record",
+   "Oklahoma",
+   "The new county quote amounts were not found. The state legislature's bill site bars automated reading.",
+   "Checked December 26, 2026",
+   "https://agora.ethoslabs.us/rules/ok"
+  ],
+  [
+   "To check in the state record",
+   "Oklahoma",
+   "Most of the page's Oklahoma law was read from the 2019 edition, so the figures need a check against current law.",
+   "Checked December 26, 2026",
+   "https://agora.ethoslabs.us/rules/ok"
+  ]
+ ],
+ "types": {
+  "city": {
+   "text": "Oklahoma sets no dollar limit for city goods and services that the page could find. The charter or ordinance decides. Co-op contracts are allowed under a written agreement (61 O.S. 139).",
+   "formal": null,
+   "nolimit": "Oklahoma sets no dollar limit for city goods and services."
+  },
+  "county": {
+   "text": "Oklahoma counties may buy without bids up to $25,000 on one purchase order. A 2026 law (HB 3416) adds a quotes step for some smaller purchases from November 1, 2026. Co-op and national program contracts are allowed (61 O.S. 139 and 19 O.S. 1501).",
+   "formal": 25000
+  },
+  "school district": {
+   "text": "Oklahoma sets no dollar limit for ordinary school goods and services that the page could find. Board policy decides. Co-op contracts are allowed under a written agreement (61 O.S. 139).",
+   "formal": null,
+   "nolimit": "Oklahoma sets no dollar limit for ordinary school goods and services."
+  },
+  "default": {
+   "text": "Oklahoma state law for this kind of agency was not checked. The page covers cities, counties and school districts.",
+   "formal": null,
+   "nolimit": "No Oklahoma state dollar limit for this kind of agency was checked."
+  }
+ },
+ "flags": [
+  "The page says HB 3418 (2026) changed county limits. The state House says HB 3416 is the county quotes law, in effect November 1, 2026. It says HB 3418 changes the construction bidding law from November 1, 2027.",
+  "The new county quote amounts were not found. The state legislature's bill site bars automated reading.",
+  "Most of the page's Oklahoma law was read from the 2019 edition, so the figures need a check against current law."
+ ]
+}

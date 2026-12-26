@@ -1,0 +1,1847 @@
+[
+{
+"name": "Addison",
+"group": "Cities and towns",
+"outside_texas": "Not marked"
+},
+{
+"name": "Aledo",
+"group": "Cities and towns",
+"outside_texas": "Not marked"
+},
+{
+"name": "Allen",
+"group": "Cities and towns",
+"outside_texas": "Not marked"
+},
+{
+"name": "Alpine",
+"group": "Cities and towns",
+"outside_texas": "Not marked"
+},
+{
+"name": "Anna",
+"group": "Cities and towns",
+"outside_texas": "Not marked"
+},
+{
+"name": "Annetta",
+"group": "Cities and towns",
+"outside_texas": "Not marked"
+},
+{
+"name": "Argyle",
+"group": "Cities and towns",
+"outside_texas": "Not marked"
+},
+{
+"name": "Arlington",
+"group": "Cities and towns",
+"outside_texas": "Not marked"
+},
+{
+"name": "Athens",
+"group": "Cities and towns",
+"outside_texas": "Not marked"
+},
+{
+"name": "Austin",
+"group": "Cities and towns",
+"outside_texas": "Not marked"
+},
+{
+"name": "Alvarado",
+"group": "Cities and towns",
+"outside_texas": "Not marked"
+},
+{
+"name": "Avondale, AZ",
+"group": "Cities and towns",
+"outside_texas": "Yes, as marked"
+},
+{
+"name": "Azle",
+"group": "Cities and towns",
+"outside_texas": "Not marked"
+},
+{
+"name": "Baltimore, MD",
+"group": "Cities and towns",
+"outside_texas": "Yes, as marked"
+},
+{
+"name": "Bartonville",
+"group": "Cities and towns",
+"outside_texas": "Not marked"
+},
+{
+"name": "Bay City",
+"group": "Cities and towns",
+"outside_texas": "Not marked"
+},
+{
+"name": "Baytown",
+"group": "Cities and towns",
+"outside_texas": "Not marked"
+},
+{
+"name": "Bedford",
+"group": "Cities and towns",
+"outside_texas": "Not marked"
+},
+{
+"name": "Bellaire",
+"group": "Cities and towns",
+"outside_texas": "Not marked"
+},
+{
+"name": "Benbrook",
+"group": "Cities and towns",
+"outside_texas": "Not marked"
+},
+{
+"name": "Big Spring",
+"group": "Cities and towns",
+"outside_texas": "Not marked"
+},
+{
+"name": "Blue Mound",
+"group": "Cities and towns",
+"outside_texas": "Not marked"
+},
+{
+"name": "Boerne",
+"group": "Cities and towns",
+"outside_texas": "Not marked"
+},
+{
+"name": "Boise, ID",
+"group": "Cities and towns",
+"outside_texas": "Yes, as marked"
+},
+{
+"name": "Bonham",
+"group": "Cities and towns",
+"outside_texas": "Not marked"
+},
+{
+"name": "Boynton Beach, FL",
+"group": "Cities and towns",
+"outside_texas": "Yes, as marked"
+},
+{
+"name": "Bowie",
+"group": "Cities and towns",
+"outside_texas": "Not marked"
+},
+{
+"name": "Bridgeport",
+"group": "Cities and towns",
+"outside_texas": "Not marked"
+},
+{
+"name": "Brownsville",
+"group": "Cities and towns",
+"outside_texas": "Not marked"
+},
+{
+"name": "Brownwood",
+"group": "Cities and towns",
+"outside_texas": "Not marked"
+},
+{
+"name": "Buda",
+"group": "Cities and towns",
+"outside_texas": "Not marked"
+},
+{
+"name": "Bunker Hill Village",
+"group": "Cities and towns",
+"outside_texas": "Not marked"
+},
+{
+"name": "Burleson",
+"group": "Cities and towns",
+"outside_texas": "Not marked"
+},
+{
+"name": "Burnet",
+"group": "Cities and towns",
+"outside_texas": "Not marked"
+},
+{
+"name": "Carrollton",
+"group": "Cities and towns",
+"outside_texas": "Not marked"
+},
+{
+"name": "Cedar Hill",
+"group": "Cities and towns",
+"outside_texas": "Not marked"
+},
+{
+"name": "Cedar Park",
+"group": "Cities and towns",
+"outside_texas": "Not marked"
+},
+{
+"name": "Celina",
+"group": "Cities and towns",
+"outside_texas": "Not marked"
+},
+{
+"name": "Cleburne",
+"group": "Cities and towns",
+"outside_texas": "Not marked"
+},
+{
+"name": "Clinton, MO",
+"group": "Cities and towns",
+"outside_texas": "Yes, as marked"
+},
+{
+"name": "Clute",
+"group": "Cities and towns",
+"outside_texas": "Not marked"
+},
+{
+"name": "Colleyville",
+"group": "Cities and towns",
+"outside_texas": "Not marked"
+},
+{
+"name": "Commerce",
+"group": "Cities and towns",
+"outside_texas": "Not marked"
+},
+{
+"name": "Conroe",
+"group": "Cities and towns",
+"outside_texas": "Not marked"
+},
+{
+"name": "Converse",
+"group": "Cities and towns",
+"outside_texas": "Not marked"
+},
+{
+"name": "Coppell",
+"group": "Cities and towns",
+"outside_texas": "Not marked"
+},
+{
+"name": "Copperas Cove",
+"group": "Cities and towns",
+"outside_texas": "Not marked"
+},
+{
+"name": "Corinth",
+"group": "Cities and towns",
+"outside_texas": "Not marked"
+},
+{
+"name": "Corsicana",
+"group": "Cities and towns",
+"outside_texas": "Not marked"
+},
+{
+"name": "Crowley",
+"group": "Cities and towns",
+"outside_texas": "Not marked"
+},
+{
+"name": "Dallas",
+"group": "Cities and towns",
+"outside_texas": "Not marked"
+},
+{
+"name": "Deer Park",
+"group": "Cities and towns",
+"outside_texas": "Not marked"
+},
+{
+"name": "Deerfield Beach, FL",
+"group": "Cities and towns",
+"outside_texas": "Yes, as marked"
+},
+{
+"name": "Del Rio",
+"group": "Cities and towns",
+"outside_texas": "Not marked"
+},
+{
+"name": "Denison",
+"group": "Cities and towns",
+"outside_texas": "Not marked"
+},
+{
+"name": "Denton",
+"group": "Cities and towns",
+"outside_texas": "Not marked"
+},
+{
+"name": "Denver, CO",
+"group": "Cities and towns",
+"outside_texas": "Yes, as marked"
+},
+{
+"name": "DeSoto",
+"group": "Cities and towns",
+"outside_texas": "Not marked"
+},
+{
+"name": "Donna",
+"group": "Cities and towns",
+"outside_texas": "Not marked"
+},
+{
+"name": "Double Oak",
+"group": "Cities and towns",
+"outside_texas": "Not marked"
+},
+{
+"name": "Duncanville",
+"group": "Cities and towns",
+"outside_texas": "Not marked"
+},
+{
+"name": "Eagle Pass",
+"group": "Cities and towns",
+"outside_texas": "Not marked"
+},
+{
+"name": "Ennis",
+"group": "Cities and towns",
+"outside_texas": "Not marked"
+},
+{
+"name": "Euless",
+"group": "Cities and towns",
+"outside_texas": "Not marked"
+},
+{
+"name": "Evans, CO",
+"group": "Cities and towns",
+"outside_texas": "Yes, as marked"
+},
+{
+"name": "Fairview",
+"group": "Cities and towns",
+"outside_texas": "Not marked"
+},
+{
+"name": "Farmers Branch",
+"group": "Cities and towns",
+"outside_texas": "Not marked"
+},
+{
+"name": "Fate",
+"group": "Cities and towns",
+"outside_texas": "Not marked"
+},
+{
+"name": "Fayetteville, AR",
+"group": "Cities and towns",
+"outside_texas": "Yes, as marked"
+},
+{
+"name": "Ferris",
+"group": "Cities and towns",
+"outside_texas": "Not marked"
+},
+{
+"name": "Flower Mound",
+"group": "Cities and towns",
+"outside_texas": "Not marked"
+},
+{
+"name": "Forest Hill",
+"group": "Cities and towns",
+"outside_texas": "Not marked"
+},
+{
+"name": "Forney",
+"group": "Cities and towns",
+"outside_texas": "Not marked"
+},
+{
+"name": "Fort Myers",
+"group": "Cities and towns",
+"outside_texas": "Not marked"
+},
+{
+"name": "Fort Stockton",
+"group": "Cities and towns",
+"outside_texas": "Not marked"
+},
+{
+"name": "Fort Worth",
+"group": "Cities and towns",
+"outside_texas": "Not marked"
+},
+{
+"name": "Freeport",
+"group": "Cities and towns",
+"outside_texas": "Not marked"
+},
+{
+"name": "Friendswood",
+"group": "Cities and towns",
+"outside_texas": "Not marked"
+},
+{
+"name": "Frisco",
+"group": "Cities and towns",
+"outside_texas": "Not marked"
+},
+{
+"name": "Gainesville",
+"group": "Cities and towns",
+"outside_texas": "Not marked"
+},
+{
+"name": "Galveston",
+"group": "Cities and towns",
+"outside_texas": "Not marked"
+},
+{
+"name": "Garland",
+"group": "Cities and towns",
+"outside_texas": "Not marked"
+},
+{
+"name": "Gatesville",
+"group": "Cities and towns",
+"outside_texas": "Not marked"
+},
+{
+"name": "Georgetown",
+"group": "Cities and towns",
+"outside_texas": "Not marked"
+},
+{
+"name": "Godley",
+"group": "Cities and towns",
+"outside_texas": "Not marked"
+},
+{
+"name": "Granbury",
+"group": "Cities and towns",
+"outside_texas": "Not marked"
+},
+{
+"name": "Grand Prairie",
+"group": "Cities and towns",
+"outside_texas": "Not marked"
+},
+{
+"name": "Grandview",
+"group": "Cities and towns",
+"outside_texas": "Not marked"
+},
+{
+"name": "Grapevine",
+"group": "Cities and towns",
+"outside_texas": "Not marked"
+},
+{
+"name": "Greenville",
+"group": "Cities and towns",
+"outside_texas": "Not marked"
+},
+{
+"name": "Gun Barrel City",
+"group": "Cities and towns",
+"outside_texas": "Not marked"
+},
+{
+"name": "Haltom City",
+"group": "Cities and towns",
+"outside_texas": "Not marked"
+},
+{
+"name": "Harker Heights",
+"group": "Cities and towns",
+"outside_texas": "Not marked"
+},
+{
+"name": "Harlingen",
+"group": "Cities and towns",
+"outside_texas": "Not marked"
+},
+{
+"name": "Highland Park",
+"group": "Cities and towns",
+"outside_texas": "Not marked"
+},
+{
+"name": "Horizon City",
+"group": "Cities and towns",
+"outside_texas": "Not marked"
+},
+{
+"name": "Houston",
+"group": "Cities and towns",
+"outside_texas": "Not marked"
+},
+{
+"name": "Humble",
+"group": "Cities and towns",
+"outside_texas": "Not marked"
+},
+{
+"name": "Huntsville",
+"group": "Cities and towns",
+"outside_texas": "Not marked"
+},
+{
+"name": "Hurst",
+"group": "Cities and towns",
+"outside_texas": "Not marked"
+},
+{
+"name": "Hutto",
+"group": "Cities and towns",
+"outside_texas": "Not marked"
+},
+{
+"name": "Irving",
+"group": "Cities and towns",
+"outside_texas": "Not marked"
+},
+{
+"name": "Jacksboro",
+"group": "Cities and towns",
+"outside_texas": "Not marked"
+},
+{
+"name": "Jacksonville",
+"group": "Cities and towns",
+"outside_texas": "Not marked"
+},
+{
+"name": "Jasper, GA",
+"group": "Cities and towns",
+"outside_texas": "Yes, as marked"
+},
+{
+"name": "Joshua",
+"group": "Cities and towns",
+"outside_texas": "Not marked"
+},
+{
+"name": "Justin",
+"group": "Cities and towns",
+"outside_texas": "Not marked"
+},
+{
+"name": "Kansas City, KS",
+"group": "Cities and towns",
+"outside_texas": "Yes, as marked"
+},
+{
+"name": "Keene",
+"group": "Cities and towns",
+"outside_texas": "Not marked"
+},
+{
+"name": "Keller",
+"group": "Cities and towns",
+"outside_texas": "Not marked"
+},
+{
+"name": "Kennedale",
+"group": "Cities and towns",
+"outside_texas": "Not marked"
+},
+{
+"name": "Kilgore",
+"group": "Cities and towns",
+"outside_texas": "Not marked"
+},
+{
+"name": "La Marque",
+"group": "Cities and towns",
+"outside_texas": "Not marked"
+},
+{
+"name": "La Porte",
+"group": "Cities and towns",
+"outside_texas": "Not marked"
+},
+{
+"name": "Lake Worth",
+"group": "Cities and towns",
+"outside_texas": "Not marked"
+},
+{
+"name": "Lampasas",
+"group": "Cities and towns",
+"outside_texas": "Not marked"
+},
+{
+"name": "Lancaster",
+"group": "Cities and towns",
+"outside_texas": "Not marked"
+},
+{
+"name": "Las Cruces, NM",
+"group": "Cities and towns",
+"outside_texas": "Yes, as marked"
+},
+{
+"name": "Lawrence, KS",
+"group": "Cities and towns",
+"outside_texas": "Yes, as marked"
+},
+{
+"name": "League City",
+"group": "Cities and towns",
+"outside_texas": "Not marked"
+},
+{
+"name": "Lebanon, MO",
+"group": "Cities and towns",
+"outside_texas": "Yes, as marked"
+},
+{
+"name": "Lewisville",
+"group": "Cities and towns",
+"outside_texas": "Not marked"
+},
+{
+"name": "Little Elm",
+"group": "Cities and towns",
+"outside_texas": "Not marked"
+},
+{
+"name": "Longview",
+"group": "Cities and towns",
+"outside_texas": "Not marked"
+},
+{
+"name": "Los Fresnos",
+"group": "Cities and towns",
+"outside_texas": "Not marked"
+},
+{
+"name": "Los Lunas, NM",
+"group": "Cities and towns",
+"outside_texas": "Yes, as marked"
+},
+{
+"name": "Louisville, KY",
+"group": "Cities and towns",
+"outside_texas": "Yes, as marked"
+},
+{
+"name": "Lubbock",
+"group": "Cities and towns",
+"outside_texas": "Not marked"
+},
+{
+"name": "Lucas",
+"group": "Cities and towns",
+"outside_texas": "Not marked"
+},
+{
+"name": "Magnolia",
+"group": "Cities and towns",
+"outside_texas": "Not marked"
+},
+{
+"name": "Manchester",
+"group": "Cities and towns",
+"outside_texas": "Not marked"
+},
+{
+"name": "Mansfield",
+"group": "Cities and towns",
+"outside_texas": "Not marked"
+},
+{
+"name": "Marble Falls",
+"group": "Cities and towns",
+"outside_texas": "Not marked"
+},
+{
+"name": "Marshall",
+"group": "Cities and towns",
+"outside_texas": "Not marked"
+},
+{
+"name": "McAllen",
+"group": "Cities and towns",
+"outside_texas": "Not marked"
+},
+{
+"name": "McKinney",
+"group": "Cities and towns",
+"outside_texas": "Not marked"
+},
+{
+"name": "Melissa",
+"group": "Cities and towns",
+"outside_texas": "Not marked"
+},
+{
+"name": "Mesquite",
+"group": "Cities and towns",
+"outside_texas": "Not marked"
+},
+{
+"name": "Midlothian",
+"group": "Cities and towns",
+"outside_texas": "Not marked"
+},
+{
+"name": "Mineral Wells",
+"group": "Cities and towns",
+"outside_texas": "Not marked"
+},
+{
+"name": "Missouri City",
+"group": "Cities and towns",
+"outside_texas": "Not marked"
+},
+{
+"name": "Modesto, CA",
+"group": "Cities and towns",
+"outside_texas": "Yes, as marked"
+},
+{
+"name": "Monahans",
+"group": "Cities and towns",
+"outside_texas": "Not marked"
+},
+{
+"name": "Montclair, NJ",
+"group": "Cities and towns",
+"outside_texas": "Yes, as marked"
+},
+{
+"name": "Murphy",
+"group": "Cities and towns",
+"outside_texas": "Not marked"
+},
+{
+"name": "Nacogdoches",
+"group": "Cities and towns",
+"outside_texas": "Not marked"
+},
+{
+"name": "Navarro",
+"group": "Cities and towns",
+"outside_texas": "Not marked"
+},
+{
+"name": "Nederland",
+"group": "Cities and towns",
+"outside_texas": "Not marked"
+},
+{
+"name": "New Braunfels",
+"group": "Cities and towns",
+"outside_texas": "Not marked"
+},
+{
+"name": "New Fairview",
+"group": "Cities and towns",
+"outside_texas": "Not marked"
+},
+{
+"name": "Newport News, VA",
+"group": "Cities and towns",
+"outside_texas": "Yes, as marked"
+},
+{
+"name": "North Richland Hills",
+"group": "Cities and towns",
+"outside_texas": "Not marked"
+},
+{
+"name": "Novi, MI",
+"group": "Cities and towns",
+"outside_texas": "Yes, as marked"
+},
+{
+"name": "Ovilla",
+"group": "Cities and towns",
+"outside_texas": "Not marked"
+},
+{
+"name": "Palestine",
+"group": "Cities and towns",
+"outside_texas": "Not marked"
+},
+{
+"name": "Paris",
+"group": "Cities and towns",
+"outside_texas": "Not marked"
+},
+{
+"name": "Parker",
+"group": "Cities and towns",
+"outside_texas": "Not marked"
+},
+{
+"name": "Pasadena",
+"group": "Cities and towns",
+"outside_texas": "Not marked"
+},
+{
+"name": "Pflugerville",
+"group": "Cities and towns",
+"outside_texas": "Not marked"
+},
+{
+"name": "Philadelphia, PA",
+"group": "Cities and towns",
+"outside_texas": "Yes, as marked"
+},
+{
+"name": "Pilot Point",
+"group": "Cities and towns",
+"outside_texas": "Not marked"
+},
+{
+"name": "Piqua, OH",
+"group": "Cities and towns",
+"outside_texas": "Yes, as marked"
+},
+{
+"name": "Plainview",
+"group": "Cities and towns",
+"outside_texas": "Not marked"
+},
+{
+"name": "Plano",
+"group": "Cities and towns",
+"outside_texas": "Not marked"
+},
+{
+"name": "Port Arthur",
+"group": "Cities and towns",
+"outside_texas": "Not marked"
+},
+{
+"name": "Port Orange, FL",
+"group": "Cities and towns",
+"outside_texas": "Yes, as marked"
+},
+{
+"name": "Princeton",
+"group": "Cities and towns",
+"outside_texas": "Not marked"
+},
+{
+"name": "Prosper",
+"group": "Cities and towns",
+"outside_texas": "Not marked"
+},
+{
+"name": "Red Oak",
+"group": "Cities and towns",
+"outside_texas": "Not marked"
+},
+{
+"name": "Reno",
+"group": "Cities and towns",
+"outside_texas": "Not marked"
+},
+{
+"name": "Richardson",
+"group": "Cities and towns",
+"outside_texas": "Not marked"
+},
+{
+"name": "Richland Hills",
+"group": "Cities and towns",
+"outside_texas": "Not marked"
+},
+{
+"name": "Richmond, VA",
+"group": "Cities and towns",
+"outside_texas": "Yes, as marked"
+},
+{
+"name": "Roanoke",
+"group": "Cities and towns",
+"outside_texas": "Not marked"
+},
+{
+"name": "Rockport",
+"group": "Cities and towns",
+"outside_texas": "Not marked"
+},
+{
+"name": "Rockwall",
+"group": "Cities and towns",
+"outside_texas": "Not marked"
+},
+{
+"name": "Rolla, MO",
+"group": "Cities and towns",
+"outside_texas": "Yes, as marked"
+},
+{
+"name": "Rosenburg",
+"group": "Cities and towns",
+"outside_texas": "Not marked"
+},
+{
+"name": "Rowlett",
+"group": "Cities and towns",
+"outside_texas": "Not marked"
+},
+{
+"name": "Royse City",
+"group": "Cities and towns",
+"outside_texas": "Not marked"
+},
+{
+"name": "Sachse",
+"group": "Cities and towns",
+"outside_texas": "Not marked"
+},
+{
+"name": "Saginaw",
+"group": "Cities and towns",
+"outside_texas": "Not marked"
+},
+{
+"name": "Salem, MA",
+"group": "Cities and towns",
+"outside_texas": "Yes, as marked"
+},
+{
+"name": "Salisbury, MD",
+"group": "Cities and towns",
+"outside_texas": "Yes, as marked"
+},
+{
+"name": "Samson Park",
+"group": "Cities and towns",
+"outside_texas": "Not marked"
+},
+{
+"name": "San Benito",
+"group": "Cities and towns",
+"outside_texas": "Not marked"
+},
+{
+"name": "Sanger",
+"group": "Cities and towns",
+"outside_texas": "Not marked"
+},
+{
+"name": "San Marcos",
+"group": "Cities and towns",
+"outside_texas": "Not marked"
+},
+{
+"name": "Sedona, AZ",
+"group": "Cities and towns",
+"outside_texas": "Yes, as marked"
+},
+{
+"name": "Seguin",
+"group": "Cities and towns",
+"outside_texas": "Not marked"
+},
+{
+"name": "Schertz",
+"group": "Cities and towns",
+"outside_texas": "Not marked"
+},
+{
+"name": "Scottsdale, AZ",
+"group": "Cities and towns",
+"outside_texas": "Yes, as marked"
+},
+{
+"name": "Seabrook",
+"group": "Cities and towns",
+"outside_texas": "Not marked"
+},
+{
+"name": "Selma",
+"group": "Cities and towns",
+"outside_texas": "Not marked"
+},
+{
+"name": "Sherman",
+"group": "Cities and towns",
+"outside_texas": "Not marked"
+},
+{
+"name": "Silsbee",
+"group": "Cities and towns",
+"outside_texas": "Not marked"
+},
+{
+"name": "Smithfield, RI",
+"group": "Cities and towns",
+"outside_texas": "Yes, as marked"
+},
+{
+"name": "Southlake",
+"group": "Cities and towns",
+"outside_texas": "Not marked"
+},
+{
+"name": "Springfield, OR",
+"group": "Cities and towns",
+"outside_texas": "Yes, as marked"
+},
+{
+"name": "Stephenville",
+"group": "Cities and towns",
+"outside_texas": "Not marked"
+},
+{
+"name": "Sugarland",
+"group": "Cities and towns",
+"outside_texas": "Not marked"
+},
+{
+"name": "Sulphur Springs",
+"group": "Cities and towns",
+"outside_texas": "Not marked"
+},
+{
+"name": "Sunnyvale",
+"group": "Cities and towns",
+"outside_texas": "Not marked"
+},
+{
+"name": "Temple",
+"group": "Cities and towns",
+"outside_texas": "Not marked"
+},
+{
+"name": "Texarkana",
+"group": "Cities and towns",
+"outside_texas": "Not marked"
+},
+{
+"name": "The Colony",
+"group": "Cities and towns",
+"outside_texas": "Not marked"
+},
+{
+"name": "The Woodlands",
+"group": "Cities and towns",
+"outside_texas": "Not marked"
+},
+{
+"name": "Tomball",
+"group": "Cities and towns",
+"outside_texas": "Not marked"
+},
+{
+"name": "Trophy Club",
+"group": "Cities and towns",
+"outside_texas": "Not marked"
+},
+{
+"name": "Tyler",
+"group": "Cities and towns",
+"outside_texas": "Not marked"
+},
+{
+"name": "University Park",
+"group": "Cities and towns",
+"outside_texas": "Not marked"
+},
+{
+"name": "Venus",
+"group": "Cities and towns",
+"outside_texas": "Not marked"
+},
+{
+"name": "Victoria",
+"group": "Cities and towns",
+"outside_texas": "Not marked"
+},
+{
+"name": "Waco",
+"group": "Cities and towns",
+"outside_texas": "Not marked"
+},
+{
+"name": "Watauga",
+"group": "Cities and towns",
+"outside_texas": "Not marked"
+},
+{
+"name": "Waxahachie",
+"group": "Cities and towns",
+"outside_texas": "Not marked"
+},
+{
+"name": "Weatherford",
+"group": "Cities and towns",
+"outside_texas": "Not marked"
+},
+{
+"name": "Webster",
+"group": "Cities and towns",
+"outside_texas": "Not marked"
+},
+{
+"name": "Wentzville, MO",
+"group": "Cities and towns",
+"outside_texas": "Yes, as marked"
+},
+{
+"name": "Westlake",
+"group": "Cities and towns",
+"outside_texas": "Not marked"
+},
+{
+"name": "West University Place",
+"group": "Cities and towns",
+"outside_texas": "Not marked"
+},
+{
+"name": "Whitesborro",
+"group": "Cities and towns",
+"outside_texas": "Not marked"
+},
+{
+"name": "White Settlement",
+"group": "Cities and towns",
+"outside_texas": "Not marked"
+},
+{
+"name": "Wichita Falls",
+"group": "Cities and towns",
+"outside_texas": "Not marked"
+},
+{
+"name": "Willow Park",
+"group": "Cities and towns",
+"outside_texas": "Not marked"
+},
+{
+"name": "Winchester, CT",
+"group": "Cities and towns",
+"outside_texas": "Yes, as marked"
+},
+{
+"name": "Wylie",
+"group": "Cities and towns",
+"outside_texas": "Not marked"
+},
+{
+"name": "Albernale, VA",
+"group": "Counties",
+"outside_texas": "Yes, as marked"
+},
+{
+"name": "Bastrop",
+"group": "Counties",
+"outside_texas": "Not marked"
+},
+{
+"name": "Brazoria",
+"group": "Counties",
+"outside_texas": "Not marked"
+},
+{
+"name": "Brazos",
+"group": "Counties",
+"outside_texas": "Not marked"
+},
+{
+"name": "Burnet",
+"group": "Counties",
+"outside_texas": "Not marked"
+},
+{
+"name": "Castro",
+"group": "Counties",
+"outside_texas": "Not marked"
+},
+{
+"name": "Cherokee",
+"group": "Counties",
+"outside_texas": "Not marked"
+},
+{
+"name": "Clayton, GA",
+"group": "Counties",
+"outside_texas": "Yes, as marked"
+},
+{
+"name": "Cochise, AZ",
+"group": "Counties",
+"outside_texas": "Yes, as marked"
+},
+{
+"name": "Collin",
+"group": "Counties",
+"outside_texas": "Not marked"
+},
+{
+"name": "Comal",
+"group": "Counties",
+"outside_texas": "Not marked"
+},
+{
+"name": "Cooke",
+"group": "Counties",
+"outside_texas": "Not marked"
+},
+{
+"name": "Denton",
+"group": "Counties",
+"outside_texas": "Not marked"
+},
+{
+"name": "Denver, CO",
+"group": "Counties",
+"outside_texas": "Yes, as marked"
+},
+{
+"name": "Dorchester",
+"group": "Counties",
+"outside_texas": "Not marked"
+},
+{
+"name": "Ector",
+"group": "Counties",
+"outside_texas": "Not marked"
+},
+{
+"name": "Ellis",
+"group": "Counties",
+"outside_texas": "Not marked"
+},
+{
+"name": "El Paso",
+"group": "Counties",
+"outside_texas": "Not marked"
+},
+{
+"name": "El Paso, CO",
+"group": "Counties",
+"outside_texas": "Yes, as marked"
+},
+{
+"name": "Erath",
+"group": "Counties",
+"outside_texas": "Not marked"
+},
+{
+"name": "Fannin",
+"group": "Counties",
+"outside_texas": "Not marked"
+},
+{
+"name": "Galveston",
+"group": "Counties",
+"outside_texas": "Not marked"
+},
+{
+"name": "Gonzalez",
+"group": "Counties",
+"outside_texas": "Not marked"
+},
+{
+"name": "Grayson",
+"group": "Counties",
+"outside_texas": "Not marked"
+},
+{
+"name": "Guadalupe",
+"group": "Counties",
+"outside_texas": "Not marked"
+},
+{
+"name": "Harrison",
+"group": "Counties",
+"outside_texas": "Not marked"
+},
+{
+"name": "Harris",
+"group": "Counties",
+"outside_texas": "Not marked"
+},
+{
+"name": "Hays",
+"group": "Counties",
+"outside_texas": "Not marked"
+},
+{
+"name": "Henrico, VA",
+"group": "Counties",
+"outside_texas": "Yes, as marked"
+},
+{
+"name": "Hood",
+"group": "Counties",
+"outside_texas": "Not marked"
+},
+{
+"name": "Horry, SC",
+"group": "Counties",
+"outside_texas": "Yes, as marked"
+},
+{
+"name": "Hunt",
+"group": "Counties",
+"outside_texas": "Not marked"
+},
+{
+"name": "Irion",
+"group": "Counties",
+"outside_texas": "Not marked"
+},
+{
+"name": "Jasper",
+"group": "Counties",
+"outside_texas": "Not marked"
+},
+{
+"name": "Jefferson, KY",
+"group": "Counties",
+"outside_texas": "Yes, as marked"
+},
+{
+"name": "Johnson",
+"group": "Counties",
+"outside_texas": "Not marked"
+},
+{
+"name": "Kaufman",
+"group": "Counties",
+"outside_texas": "Not marked"
+},
+{
+"name": "Kendall",
+"group": "Counties",
+"outside_texas": "Not marked"
+},
+{
+"name": "Kerr",
+"group": "Counties",
+"outside_texas": "Not marked"
+},
+{
+"name": "Lamar",
+"group": "Counties",
+"outside_texas": "Not marked"
+},
+{
+"name": "Limestone",
+"group": "Counties",
+"outside_texas": "Not marked"
+},
+{
+"name": "Louden, VA",
+"group": "Counties",
+"outside_texas": "Yes, as marked"
+},
+{
+"name": "Lubbock",
+"group": "Counties",
+"outside_texas": "Not marked"
+},
+{
+"name": "Maricopa, AZ",
+"group": "Counties",
+"outside_texas": "Yes, as marked"
+},
+{
+"name": "McLennan",
+"group": "Counties",
+"outside_texas": "Not marked"
+},
+{
+"name": "Navarro",
+"group": "Counties",
+"outside_texas": "Not marked"
+},
+{
+"name": "Parker",
+"group": "Counties",
+"outside_texas": "Not marked"
+},
+{
+"name": "Pinal, AZ",
+"group": "Counties",
+"outside_texas": "Yes, as marked"
+},
+{
+"name": "Polk",
+"group": "Counties",
+"outside_texas": "Not marked"
+},
+{
+"name": "Potter",
+"group": "Counties",
+"outside_texas": "Not marked"
+},
+{
+"name": "Randall",
+"group": "Counties",
+"outside_texas": "Not marked"
+},
+{
+"name": "Sarasota, FL",
+"group": "Counties",
+"outside_texas": "Yes, as marked"
+},
+{
+"name": "Somervell",
+"group": "Counties",
+"outside_texas": "Not marked"
+},
+{
+"name": "Tarrant",
+"group": "Counties",
+"outside_texas": "Not marked"
+},
+{
+"name": "Taylor",
+"group": "Counties",
+"outside_texas": "Not marked"
+},
+{
+"name": "Tulsa",
+"group": "Counties",
+"outside_texas": "Yes, as marked"
+},
+{
+"name": "Tyler",
+"group": "Counties",
+"outside_texas": "Not marked"
+},
+{
+"name": "Victoria",
+"group": "Counties",
+"outside_texas": "Not marked"
+},
+{
+"name": "Washington",
+"group": "Counties",
+"outside_texas": "Not marked"
+},
+{
+"name": "Wharton",
+"group": "Counties",
+"outside_texas": "Not marked"
+},
+{
+"name": "Williamson",
+"group": "Counties",
+"outside_texas": "Not marked"
+},
+{
+"name": "Wise",
+"group": "Counties",
+"outside_texas": "Not marked"
+},
+{
+"name": "Wyandotte, KS",
+"group": "Counties",
+"outside_texas": "Yes, as marked"
+},
+{
+"name": "Yoakum",
+"group": "Counties",
+"outside_texas": "Not marked"
+},
+{
+"name": "Argyle ISD",
+"group": "Special districts",
+"outside_texas": "Not marked"
+},
+{
+"name": "Amarillo Junior College",
+"group": "Special districts",
+"outside_texas": "Not marked"
+},
+{
+"name": "Angelo State University",
+"group": "Special districts",
+"outside_texas": "Not marked"
+},
+{
+"name": "Aransas County Navigation District",
+"group": "Special districts",
+"outside_texas": "Not marked"
+},
+{
+"name": "Association of Central Oklahoma Governments (ACOG)",
+"group": "Special districts",
+"outside_texas": "Not marked"
+},
+{
+"name": "Austin Transit Partnership LGC",
+"group": "Special districts",
+"outside_texas": "Not marked"
+},
+{
+"name": "Azle ISD",
+"group": "Special districts",
+"outside_texas": "Not marked"
+},
+{
+"name": "Bay Area Air Quality Management District",
+"group": "Special districts",
+"outside_texas": "Not marked"
+},
+{
+"name": "Brazos County Council of Governments",
+"group": "Special districts",
+"outside_texas": "Not marked"
+},
+{
+"name": "Brazos River Authority",
+"group": "Special districts",
+"outside_texas": "Not marked"
+},
+{
+"name": "Brownsville Public Utilities Board",
+"group": "Special districts",
+"outside_texas": "Not marked"
+},
+{
+"name": "Cameron County Department of Transportation",
+"group": "Special districts",
+"outside_texas": "Not marked"
+},
+{
+"name": "Canadian River Municipal Water Authority",
+"group": "Special districts",
+"outside_texas": "Not marked"
+},
+{
+"name": "Childcare Associates",
+"group": "Special districts",
+"outside_texas": "Not marked"
+},
+{
+"name": "Central Puget Sound Regional Transit Authority",
+"group": "Special districts",
+"outside_texas": "Yes, as marked"
+},
+{
+"name": "Chicago Metropolitan Agency for Planning",
+"group": "Special districts",
+"outside_texas": "Yes, as marked"
+},
+{
+"name": "Cisco College",
+"group": "Special districts",
+"outside_texas": "Not marked"
+},
+{
+"name": "Collin County Community College",
+"group": "Special districts",
+"outside_texas": "Not marked"
+},
+{
+"name": "Curantis Group, LLC",
+"group": "Special districts",
+"outside_texas": "Not marked"
+},
+{
+"name": "Dallas Area Rapid Transit (DART)",
+"group": "Special districts",
+"outside_texas": "Not marked"
+},
+{
+"name": "Dallas County Utility and Reclamation District (DCURD)",
+"group": "Special districts",
+"outside_texas": "Not marked"
+},
+{
+"name": "Dallas/Fort Worth Airport",
+"group": "Special districts",
+"outside_texas": "Not marked"
+},
+{
+"name": "Delaware Valley Regional Planning Commission (DVRPC)",
+"group": "Special districts",
+"outside_texas": "Yes, as marked"
+},
+{
+"name": "Denton County Transportation Authority",
+"group": "Special districts",
+"outside_texas": "Not marked"
+},
+{
+"name": "District of Columbia Government",
+"group": "Special districts",
+"outside_texas": "Yes, as marked"
+},
+{
+"name": "Dual Origin LLC",
+"group": "Special districts",
+"outside_texas": "Not marked"
+},
+{
+"name": "East Texas Council of Governments",
+"group": "Special districts",
+"outside_texas": "Not marked"
+},
+{
+"name": "El Paso Water Utilities Public Service Board",
+"group": "Special districts",
+"outside_texas": "Not marked"
+},
+{
+"name": "Englewood Water District, FL",
+"group": "Special districts",
+"outside_texas": "Yes, as marked"
+},
+{
+"name": "Florida Department of Management Services",
+"group": "Special districts",
+"outside_texas": "Yes, as marked"
+},
+{
+"name": "Florida Highway Safety and Motor Vehicles",
+"group": "Special districts",
+"outside_texas": "Yes, as marked"
+},
+{
+"name": "Garner ISD",
+"group": "Special districts",
+"outside_texas": "Not marked"
+},
+{
+"name": "Golden Gate Bridge and Highway Authority",
+"group": "Special districts",
+"outside_texas": "Yes, as marked"
+},
+{
+"name": "Gulf Coast Center",
+"group": "Special districts",
+"outside_texas": "Not marked"
+},
+{
+"name": "Gun Barrel City Police Department",
+"group": "Special districts",
+"outside_texas": "Not marked"
+},
+{
+"name": "Harlingen Waterworks Systems",
+"group": "Special districts",
+"outside_texas": "Not marked"
+},
+{
+"name": "Harris County Hospital District",
+"group": "Special districts",
+"outside_texas": "Not marked"
+},
+{
+"name": "Howard Community College, MD",
+"group": "Special districts",
+"outside_texas": "Yes, as marked"
+},
+{
+"name": "Howard County Public School System",
+"group": "Special districts",
+"outside_texas": "Not marked"
+},
+{
+"name": "Jacksboro ISD",
+"group": "Special districts",
+"outside_texas": "Not marked"
+},
+{
+"name": "Lake Cities Municipal Utility Authority",
+"group": "Special districts",
+"outside_texas": "Not marked"
+},
+{
+"name": "Lansing Community College, MI",
+"group": "Special districts",
+"outside_texas": "Yes, as marked"
+},
+{
+"name": "Lubbock County Hospital District",
+"group": "Special districts",
+"outside_texas": "Not marked"
+},
+{
+"name": "McAllen ISD",
+"group": "Special districts",
+"outside_texas": "Not marked"
+},
+{
+"name": "Metrocare Services",
+"group": "Special districts",
+"outside_texas": "Not marked"
+},
+{
+"name": "Metropolitan Council of Minnesota",
+"group": "Special districts",
+"outside_texas": "Yes, as marked"
+},
+{
+"name": "Montgomery Central Appraisal District (MCAD)",
+"group": "Special districts",
+"outside_texas": "Not marked"
+},
+{
+"name": "Natalia ISD",
+"group": "Special districts",
+"outside_texas": "Not marked"
+},
+{
+"name": "New Jersey Transit Corporation",
+"group": "Special districts",
+"outside_texas": "Yes, as marked"
+},
+{
+"name": "New York Office of General Services",
+"group": "Special districts",
+"outside_texas": "Not marked"
+},
+{
+"name": "North Central Texas Emergency Communications District",
+"group": "Special districts",
+"outside_texas": "Not marked"
+},
+{
+"name": "North Texas Municipal Water District",
+"group": "Special districts",
+"outside_texas": "Not marked"
+},
+{
+"name": "Parker County Hospital District",
+"group": "Special districts",
+"outside_texas": "Not marked"
+},
+{
+"name": "Permian Basin Community Centers for MHMR",
+"group": "Special districts",
+"outside_texas": "Not marked"
+},
+{
+"name": "Port of Beaumont",
+"group": "Special districts",
+"outside_texas": "Not marked"
+},
+{
+"name": "Port of Harlingen Authority",
+"group": "Special districts",
+"outside_texas": "Not marked"
+},
+{
+"name": "Port of Portland, OR",
+"group": "Special districts",
+"outside_texas": "Yes, as marked"
+},
+{
+"name": "Richardson ISD",
+"group": "Special districts",
+"outside_texas": "Not marked"
+},
+{
+"name": "Sabine-Neches Navigation District",
+"group": "Special districts",
+"outside_texas": "Not marked"
+},
+{
+"name": "Sabine River Authority of Texas",
+"group": "Special districts",
+"outside_texas": "Not marked"
+},
+{
+"name": "Santa Clara Valley Water District",
+"group": "Special districts",
+"outside_texas": "Yes, as marked"
+},
+{
+"name": "Salem Area Mass Transit District",
+"group": "Special districts",
+"outside_texas": "Yes, as marked"
+},
+{
+"name": "Southwest Ohio Regional Transit Authority",
+"group": "Special districts",
+"outside_texas": "Yes, as marked"
+},
+{
+"name": "Spindletop Center",
+"group": "Special districts",
+"outside_texas": "Not marked"
+},
+{
+"name": "Suburban Mobility Authority for Regional Transportation",
+"group": "Special districts",
+"outside_texas": "Yes, as marked"
+},
+{
+"name": "Tampa Bay Water",
+"group": "Special districts",
+"outside_texas": "Yes, as marked"
+},
+{
+"name": "Tarrant County 9-1-1 Emergency Assistance District",
+"group": "Special districts",
+"outside_texas": "Not marked"
+},
+{
+"name": "Tarrant County College District",
+"group": "Special districts",
+"outside_texas": "Not marked"
+},
+{
+"name": "Tarrant Regional Water District",
+"group": "Special districts",
+"outside_texas": "Not marked"
+},
+{
+"name": "Texas A&M University System",
+"group": "Special districts",
+"outside_texas": "Not marked"
+},
+{
+"name": "Trinity River Authority of Texas",
+"group": "Special districts",
+"outside_texas": "Not marked"
+},
+{
+"name": "Unified Government of Wyandotte Co./Kansas City, KS",
+"group": "Special districts",
+"outside_texas": "Yes, as marked"
+},
+{
+"name": "University of North Texas",
+"group": "Special districts",
+"outside_texas": "Not marked"
+},
+{
+"name": "Upper Guadalupe River Authority",
+"group": "Special districts",
+"outside_texas": "Not marked"
+},
+{
+"name": "Upper Trinity Regional Water District",
+"group": "Special districts",
+"outside_texas": "Not marked"
+},
+{
+"name": "Weatherford ISD",
+"group": "Special districts",
+"outside_texas": "Not marked"
+},
+{
+"name": "Western Upper Peninsula Health Department",
+"group": "Special districts",
+"outside_texas": "Yes, as marked"
+},
+{
+"name": "West Kerr Chamber of Commerce",
+"group": "Special districts",
+"outside_texas": "Not marked"
+}
+]

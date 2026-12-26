@@ -1,0 +1,487 @@
+{
+ "metro": "Oklahoma City",
+ "read_date": "2026-12-26",
+ "federal_and_state": [
+  {
+   "layer": "Federal",
+   "covers": "No quotes needed",
+   "rule": "$15,000 or less. An agency may certify its own limit up to $50,000 each year, in writing, if it meets the rule's conditions and state or local law allows it.",
+   "citation": "2 CFR 200.320(a)(1); amount from FAR 2.101, effective October 1, 2025",
+   "link": "https://www.law.cornell.edu/cfr/text/2/200.320"
+  },
+  {
+   "layer": "Federal",
+   "covers": "Quotes",
+   "rule": "Above $15,000 to $350,000: price or rate quotes from an adequate number of qualified sources",
+   "citation": "2 CFR 200.320(a)(2); amount from FAR 2.101",
+   "link": "https://www.federalregister.gov/documents/2025/08/27/2025-16412/"
+  },
+  {
+   "layer": "Federal",
+   "covers": "Formal",
+   "rule": "Above $350,000: public notice and formal competition",
+   "citation": "2 CFR 200.320(b)",
+   "link": "https://www.law.cornell.edu/cfr/text/2/200.320"
+  },
+  {
+   "layer": "Federal",
+   "covers": "Contracts already in place",
+   "rule": "Agencies are encouraged to use intergovernmental and inter-entity agreements, and documented use of them meets the federal competition rules",
+   "citation": "2 CFR 200.318(e)",
+   "link": "https://www.law.cornell.edu/cfr/text/2/200.318"
+  },
+  {
+   "layer": "Federal",
+   "covers": "When it applies",
+   "rule": "Only when the purchase uses federal grant money, including money passed through a state. The agency follows its own written rules and the federal ones, so the stricter line decides.",
+   "citation": "2 CFR 200.318(a)",
+   "link": "https://www.law.cornell.edu/cfr/text/2/200.318"
+  },
+  {
+   "layer": "Oklahoma",
+   "covers": "Cities",
+   "rule": "No state dollar limit for goods and services was found. The charter or ordinance decides.",
+   "citation": "Page reading, November 13, 2026",
+   "link": "https://agora.ethoslabs.us/rules/ok"
+  },
+  {
+   "layer": "Oklahoma",
+   "covers": "Counties",
+   "rule": "The county purchasing agent may buy without bids up to $25,000 on one purchase order. Above that the county bid steps apply. A 2026 law lets counties use quotes for some smaller purchases from November 1, 2026.",
+   "citation": "19 O.S. 1501(A)(3)(a), limit raised from $15,000 in 2021; HB 3416 (2026)",
+   "link": "https://www.okhouse.gov/posts/news-20260521_1"
+  },
+  {
+   "layer": "Oklahoma",
+   "covers": "School districts",
+   "rule": "No state limit for ordinary goods and services was found. Board policy decides.",
+   "citation": "Page reading, November 13, 2026",
+   "link": "https://agora.ethoslabs.us/rules/ok"
+  },
+  {
+   "layer": "Oklahoma",
+   "covers": "All local buyers: co-ops",
+   "rule": "Local governments may use co-op or other governments' contracts under a written agreement. Counties may use national programs that were competitively bid. State contracts are open unless the contract says otherwise.",
+   "citation": "61 O.S. 139, 19 O.S. 1501(A)(3)(p) and 74 O.S. 85.12(C)",
+   "link": "https://www.oksenate.gov/sites/default/files/2019-12/os61.pdf"
+  },
+  {
+   "layer": "To check in the state record",
+   "covers": "Oklahoma",
+   "rule": "The page says HB 3418 (2026) changed county limits. The state House says HB 3416 is the county quotes law, in effect November 1, 2026. It says HB 3418 changes the construction bidding law from November 1, 2027.",
+   "citation": "Checked December 26, 2026",
+   "link": "https://agora.ethoslabs.us/rules/ok"
+  },
+  {
+   "layer": "To check in the state record",
+   "covers": "Oklahoma",
+   "rule": "The new county quote amounts were not found. The state legislature's bill site bars automated reading.",
+   "citation": "Checked December 26, 2026",
+   "link": "https://agora.ethoslabs.us/rules/ok"
+  },
+  {
+   "layer": "To check in the state record",
+   "covers": "Oklahoma",
+   "rule": "Most of the page's Oklahoma law was read from the 2019 edition, so the figures need a check against current law.",
+   "citation": "Checked December 26, 2026",
+   "link": "https://agora.ethoslabs.us/rules/ok"
+  }
+ ],
+ "agencies": [
+  {
+   "metro": "Oklahoma City",
+   "agency": "City of Oklahoma City",
+   "type": "city",
+   "county": "Oklahoma",
+   "completeness": "Partial",
+   "contracts_it_can_use": "State contracts: the Purchasing Agent can authorize them under $50,000. Joint buying with other governments is allowed when their bid steps substantially match the city's, and Council must approve over $50,000 first. The city can also buy from bid contracts of its public trusts (sections 6.12 and 6.13).",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": null,
+   "no_quote_rule": "Not found",
+   "quote_rule": "Open market purchases come in two groups, under $5,000 and $5,000 to $50,000. The quote rules for each are in sections 8.3 and 8.4 (pages 29 to 30), which could not be read here.",
+   "formal_bid_starts_at": 50000,
+   "formal_rule": "Over $50,000 per unit or in total needs a formal contract, with bids sent in and opened electronically.",
+   "elected_or_board_approval_above": 50000,
+   "who_approves": "City Council awards formal contracts over $50,000 and only the Mayor and City Clerk can sign them. The Purchasing Agent can sign at $50,000 or less with the Finance Director's approval.",
+   "exceptions": "Not found",
+   "local_preference": "Only breaks a tie: with equal price and specifications the local vendor wins (section 6.5).",
+   "local_document_on_federal_money": "Not found",
+   "state_rule": "Oklahoma sets no dollar limit for city goods and services that the page could find. The charter or ordinance decides. Co-op contracts are allowed under a written agreement (61 O.S. 139).",
+   "which_rule_decides_local_money": "Local rule: formal at about $50,000. Oklahoma sets no dollar limit for city goods and services.",
+   "with_federal_grant_money": "Quotes: local start not found; needed above $15,000 at the latest. Formal at about $50,000: stricter than the federal $350,000.",
+   "document_title": "Purchasing Policies and Procedures Manual",
+   "document_number": "",
+   "effective_or_revision_date": "2023-02",
+   "source_link": "https://okc.gov/home/showpublisheddocument/43734/638582033015030000",
+   "read_date": "2026-12-26",
+   "pages_cited": "19, 1, 25, 23",
+   "not_confirmed": [
+    "no-quote limit",
+    "wording of the small purchase quote rules",
+    "grant rules in section 11.6"
+   ],
+   "notes": "Two links on the city site carry this manual with the same February 2023 date.",
+   "document_has_personal_details": false,
+   "exact_quotes": [
+    {
+     "topic": "Formal bid",
+     "section": "6.1",
+     "page": "19",
+     "text": "exceed $50,000 per unit or in the aggregate",
+     "link": "https://okc.gov/home/showpublisheddocument/43734/638582033015030000"
+    },
+    {
+     "topic": "Who approves",
+     "section": "1.1",
+     "page": "1",
+     "text": "The Oklahoma City Council is the only body that can award and approve formal contracts exceeding the amount established by Council.",
+     "link": "https://okc.gov/home/showpublisheddocument/19843/638229501594270000"
+    },
+    {
+     "topic": "Co-ops and other governments' contracts",
+     "section": "6.12",
+     "page": "25",
+     "text": "shall have the authority to join with other units of government in cooperative purchasing plans",
+     "link": "https://okc.gov/home/showpublisheddocument/43734/638582033015030000"
+    },
+    {
+     "topic": "Local preference",
+     "section": "6.5(a)",
+     "page": "23",
+     "text": "the contract shall be awarded to a local vendor",
+     "link": "https://okc.gov/home/showpublisheddocument/43734/638582033015030000"
+    }
+   ],
+   "save_by_hand": []
+  },
+  {
+   "metro": "Oklahoma City",
+   "agency": "City of Norman",
+   "type": "city",
+   "county": "Cleveland",
+   "completeness": "Rules not found",
+   "contracts_it_can_use": "Not found",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": null,
+   "no_quote_rule": "Not found",
+   "quote_rule": "Not found",
+   "formal_bid_starts_at": null,
+   "formal_rule": "Not found",
+   "elected_or_board_approval_above": null,
+   "who_approves": "Not found",
+   "exceptions": "Not found",
+   "local_preference": "Not found",
+   "local_document_on_federal_money": "Not found",
+   "state_rule": "Oklahoma sets no dollar limit for city goods and services that the page could find. The charter or ordinance decides. Co-op contracts are allowed under a written agreement (61 O.S. 139).",
+   "which_rule_decides_local_money": "Not settled: the local formal limit was not found, and it is the rule that decides.",
+   "with_federal_grant_money": "Can't be worked out until the local limits are found. Federal lines: quotes above $15,000, formal above $350,000.",
+   "document_title": "Bids, RFPs and RFQs page",
+   "document_number": "",
+   "effective_or_revision_date": "",
+   "source_link": "https://www.normanok.gov/businesses/bids-rfps-rfqs",
+   "read_date": "2026-12-26",
+   "pages_cited": "",
+   "not_confirmed": [
+    "no-quote limit",
+    "quote rules",
+    "formal bid limit",
+    "who approves",
+    "co-op rules",
+    "a purchasing policy"
+   ],
+   "notes": "The page lists open bids only. No purchasing policy was found.",
+   "document_has_personal_details": false,
+   "exact_quotes": [],
+   "save_by_hand": []
+  },
+  {
+   "metro": "Oklahoma City",
+   "agency": "Oklahoma County",
+   "type": "county",
+   "county": "Oklahoma",
+   "completeness": "Partial",
+   "contracts_it_can_use": "Not found",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": null,
+   "no_quote_rule": "Not found",
+   "quote_rule": "If no bids come in, the Purchasing Director may ask three or more vendors for telephone quotes. No dollar tiers shown.",
+   "formal_bid_starts_at": null,
+   "formal_rule": "Not found",
+   "elected_or_board_approval_above": null,
+   "who_approves": "County Commissioners sign the award letter. No dollar line shown.",
+   "exceptions": "Not found",
+   "local_preference": "Not found",
+   "local_document_on_federal_money": "Not found",
+   "state_rule": "Oklahoma counties may buy without bids up to $25,000 on one purchase order. A 2026 law (HB 3416) adds a quotes step for some smaller purchases from November 1, 2026. Co-op and national program contracts are allowed (61 O.S. 139 and 19 O.S. 1501).",
+   "which_rule_decides_local_money": "Not settled: the local formal limit was not found. State law sets the line at $25,000, and the agency may be stricter.",
+   "with_federal_grant_money": "Can't be worked out until the local limits are found. Federal lines: quotes above $15,000, formal above $350,000.",
+   "document_title": "Bidding Guidelines",
+   "document_number": "",
+   "effective_or_revision_date": "",
+   "source_link": "https://oklahomacounty.org/Portals/0/Bidding%20Guidelines_OklahomaCounty-Purchasing_1.pdf",
+   "read_date": "2026-12-26",
+   "pages_cited": "",
+   "not_confirmed": [
+    "no-quote limit",
+    "formal bid limit",
+    "co-op rules",
+    "dollar limits"
+   ],
+   "notes": "The guidelines have no date and no dollar limits. Oklahoma counties buy under state law, explained in the Oklahoma State University county purchasing handbook, which was found but not opened.",
+   "document_has_personal_details": false,
+   "exact_quotes": [
+    {
+     "topic": "Quotes",
+     "section": "Procedures, Bid Selection",
+     "page": "",
+     "text": "the Purchasing Director may solicit telephone quotes from three or more vendors selected at random",
+     "link": "https://oklahomacounty.org/Portals/0/Bidding%20Guidelines_OklahomaCounty-Purchasing_1.pdf"
+    },
+    {
+     "topic": "Who approves",
+     "section": "Notice of Award",
+     "page": "",
+     "text": "A notice of award letter signed by the Oklahoma County Commissioners will be furnished to each successful bidder.",
+     "link": "https://oklahomacounty.org/Portals/0/Bidding%20Guidelines_OklahomaCounty-Purchasing_1.pdf"
+    }
+   ],
+   "save_by_hand": []
+  },
+  {
+   "metro": "Oklahoma City",
+   "agency": "Oklahoma City Public Schools",
+   "type": "school district",
+   "county": "Oklahoma",
+   "completeness": "Partial",
+   "contracts_it_can_use": "Not found",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": null,
+   "no_quote_rule": "Not found",
+   "quote_rule": "Not found",
+   "formal_bid_starts_at": 250000,
+   "formal_rule": "Purchasing runs a formal request or bid for purchases over $250,000 and construction over $50,000.",
+   "elected_or_board_approval_above": null,
+   "who_approves": "Only the Purchasing Department can commit the district. No board dollar line shown.",
+   "exceptions": "Not found",
+   "local_preference": "Not found",
+   "local_document_on_federal_money": "Not found",
+   "state_rule": "Oklahoma sets no dollar limit for ordinary school goods and services that the page could find. Board policy decides. Co-op contracts are allowed under a written agreement (61 O.S. 139).",
+   "which_rule_decides_local_money": "Local rule: formal at about $250,000. Oklahoma sets no dollar limit for ordinary school goods and services.",
+   "with_federal_grant_money": "Quotes: local start not found; needed above $15,000 at the latest. Formal at about $250,000: stricter than the federal $350,000.",
+   "document_title": "Purchasing page (Policy C-11 and Regulation C-11-R1)",
+   "document_number": "",
+   "effective_or_revision_date": "",
+   "source_link": "https://www.okcps.org/Page/320",
+   "read_date": "2026-12-26",
+   "pages_cited": "",
+   "not_confirmed": [
+    "no-quote limit",
+    "quote rules",
+    "co-op rules",
+    "Policy C-11 and Regulation C-11-R1 text"
+   ],
+   "notes": "The page has no date. It names Regulation C-11-R1 for the details, which was not found.",
+   "document_has_personal_details": false,
+   "exact_quotes": [
+    {
+     "topic": "Formal bid",
+     "section": "Purchasing",
+     "page": "",
+     "text": "for construction in excess of $50,000 and for purchases in excess of $250,000.",
+     "link": "https://www.okcps.org/Page/320"
+    },
+    {
+     "topic": "Who approves",
+     "section": "Purchasing, Policy C-11",
+     "page": "",
+     "text": "The Purchasing Department operates as the exclusive authority to obligate the District",
+     "link": "https://www.okcps.org/Page/320"
+    }
+   ],
+   "save_by_hand": [
+    {
+     "link": "https://www.okcps.org/cms/lib/OK01913268/Centricity/Domain/108/FY26%20BOY%20Financial%20Training%20-%20Purchasing.pdf",
+     "reason": "the site returned an error to this reader"
+    }
+   ]
+  },
+  {
+   "metro": "Oklahoma City",
+   "agency": "EMBARK (Central Oklahoma Transportation and Parking Authority)",
+   "type": "transit",
+   "county": "Oklahoma",
+   "completeness": "Rules not found",
+   "contracts_it_can_use": "Not found",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": null,
+   "no_quote_rule": "Not found",
+   "quote_rule": "Not found",
+   "formal_bid_starts_at": null,
+   "formal_rule": "Not found",
+   "elected_or_board_approval_above": null,
+   "who_approves": "Not found",
+   "exceptions": "Not found",
+   "local_preference": "Not found",
+   "local_document_on_federal_money": "Not found",
+   "state_rule": "Oklahoma state law for this kind of agency was not checked. The page covers cities, counties and school districts.",
+   "which_rule_decides_local_money": "Not settled: the local formal limit was not found, and it is the rule that decides.",
+   "with_federal_grant_money": "Can't be worked out until the local limits are found. Federal lines: quotes above $15,000, formal above $350,000.",
+   "document_title": "Procurement Opportunities page",
+   "document_number": "",
+   "effective_or_revision_date": "",
+   "source_link": "https://www.embarkok.com/procurement-opportunities",
+   "read_date": "2026-12-26",
+   "pages_cited": "",
+   "not_confirmed": [
+    "no-quote limit",
+    "quote rules",
+    "formal bid limit",
+    "who approves",
+    "co-op rules",
+    "a procurement policy"
+   ],
+   "notes": "No EMBARK purchasing policy was found. It is a public trust of Oklahoma City; the city manual mentions trust contracts but does not name EMBARK.",
+   "document_has_personal_details": false,
+   "exact_quotes": [],
+   "save_by_hand": []
+  }
+ ],
+ "coop_memberships": [],
+ "documents": [
+  {
+   "agency": "City of Oklahoma City",
+   "document": "Purchasing Policies and Procedures Manual",
+   "date": "2023-02",
+   "link": "https://okc.gov/home/showpublisheddocument/43734/638582033015030000",
+   "kind": "PDF",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Oklahoma City",
+   "document": "Purchasing Policies and Procedures Manual, second link",
+   "date": "2023-02",
+   "link": "https://okc.gov/home/showpublisheddocument/19843/638229501594270000",
+   "kind": "PDF",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Oklahoma City",
+   "document": "How to Do Business with the City",
+   "date": "",
+   "link": "https://www.okc.gov/departments/finance/bids-auctions-and-sales/how-to-do-business-with-the-city",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Norman",
+   "document": "Bids, RFPs and RFQs page",
+   "date": "",
+   "link": "https://www.normanok.gov/businesses/bids-rfps-rfqs",
+   "kind": "Web page",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Oklahoma County",
+   "document": "Bidding Guidelines",
+   "date": "",
+   "link": "https://oklahomacounty.org/Portals/0/Bidding%20Guidelines_OklahomaCounty-Purchasing_1.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Oklahoma County",
+   "document": "County Purchasing page",
+   "date": "",
+   "link": "https://oklahomacounty.org/Departments/Purchasing",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Oklahoma County",
+   "document": "Purchasing Handbook for Oklahoma Counties, Chapter Four, methods and procedures",
+   "date": "",
+   "link": "https://extension.okstate.edu/programs/county-government-training-program/purchasing-handbook-for-oklahoma-counties/chapter-four/chapter-four-purchasing-methods-and-procedures",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Found by search, not read. The site's reader rules were not checked",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Oklahoma County",
+   "document": "Purchasing Handbook for Oklahoma Counties (PDF)",
+   "date": "2024",
+   "link": "https://extension.okstate.edu/programs/county-government-training-program/site-files/docs/purchasing-handbook-1-230-2024-a.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Save by hand. Found by search, not read. The site's reader rules were not checked",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Oklahoma County",
+   "document": "Purchasing Handbook for Oklahoma Counties (PDF)",
+   "date": "2022",
+   "link": "https://extension.okstate.edu/programs/county-government-training-program/site-files/docs/2022-county-purchasing-handbook.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Save by hand. Found by search, not read. The site's reader rules were not checked",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Oklahoma City Public Schools",
+   "document": "Purchasing page (Policy C-11 and Regulation C-11-R1)",
+   "date": "",
+   "link": "https://www.okcps.org/Page/320",
+   "kind": "Web page",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Oklahoma City Public Schools",
+   "document": "FY26 financial training, Purchasing",
+   "date": "2025",
+   "link": "https://www.okcps.org/cms/lib/OK01913268/Centricity/Domain/108/FY26%20BOY%20Financial%20Training%20-%20Purchasing.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Save by hand. The site returned an error to this reader",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Oklahoma City Public Schools",
+   "document": "FY25 financial training, Purchasing",
+   "date": "2024",
+   "link": "https://www.okcps.org/cms/lib/OK01913268/Centricity//Domain/108/Presentations/FY25%20BOY%20Financial%20Training%20%20Purchasing.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Oklahoma City Public Schools",
+   "document": "Second district page",
+   "date": "",
+   "link": "https://www.okcps.org/Page/3068",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "EMBARK (Central Oklahoma Transportation and Parking Authority)",
+   "document": "Procurement Opportunities page",
+   "date": "",
+   "link": "https://www.embarkok.com/procurement-opportunities",
+   "kind": "Web page",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "EMBARK (Central Oklahoma Transportation and Parking Authority)",
+   "document": "DBE Policy",
+   "date": "2014-03-13",
+   "link": "https://www.embarkok.com/assets/documents/PROGRAMS-MMPLUSHP/DBE-Policy-20140313.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Save by hand. Found by search, not read. The site's reader rules were not checked",
+   "personal_details": "None seen in the parts read"
+  }
+ ]
+}

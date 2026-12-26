@@ -1,0 +1,82 @@
+{
+ "rows": [
+  [
+   "Tennessee",
+   "Cities, counties, school districts, utility districts and other local governments with central purchasing and a full-time purchasing agent",
+   "The governing body may set the bid limit as high as $50,000. Three written quotes, when possible, above 40% of the limit ($20,000 at the top figure).",
+   "T.C.A. 12-3-1212, as amended by Pub. Ch. 513 (2024)",
+   "https://ctas.tennessee.edu/eli/sealed-competitive-bids-and-public-advertising-threshold"
+  ],
+  [
+   "Tennessee",
+   "The same buyers without a full-time purchasing agent",
+   "The bid limit can be no higher than $25,000. Three written quotes above 40% of the limit ($10,000 at the top figure).",
+   "T.C.A. 12-3-1212, as amended by Pub. Ch. 513 (2024)",
+   "https://ctas.tennessee.edu/eli/sealed-competitive-bids-and-public-advertising-threshold"
+  ],
+  [
+   "Tennessee",
+   "Cities and counties with charters or private acts",
+   "Some follow their own rules, including Nashville and Davidson County and Knox County. Their figures are not on the page.",
+   "Page reading, December 2026",
+   "https://agora.ethoslabs.us/rules/tn"
+  ],
+  [
+   "Tennessee",
+   "Cities and counties: co-ops",
+   "State contracts, federal contracts and other Tennessee governments' contracts may be used. National co-op master agreements need a resolution. Most new vehicles, fuel and construction are excluded.",
+   "T.C.A. 12-3-1201 to 12-3-1205",
+   "https://agora.ethoslabs.us/rules/tn"
+  ],
+  [
+   "To check in the state record",
+   "Tennessee",
+   "The page treats the school limit as a building rule only. The state university's county guide lists school districts and utility districts under the same $25,000 and $50,000 caps for all purchases.",
+   "Checked December 26, 2026",
+   "https://agora.ethoslabs.us/rules/tn"
+  ],
+  [
+   "To check in the state record",
+   "Tennessee",
+   "The page read much of the Tennessee code from old or second-hand copies.",
+   "Checked December 26, 2026",
+   "https://agora.ethoslabs.us/rules/tn"
+  ]
+ ],
+ "types": {
+  "city": {
+   "text": "Tennessee cities need formal bids above $50,000 with central purchasing and a full-time purchasing agent, or $25,000 without. Three written quotes are needed above 40% of the limit, which is $20,000 or $10,000. State contracts, other Tennessee governments' contracts, and co-op master agreements are allowed, with limits on vehicles, fuel and construction (T.C.A. 12-3-1201 to 12-3-1205).",
+   "formal": null,
+   "nolimit": "Tennessee caps the line at $50,000 with central purchasing and a full-time purchasing agent, and at $25,000 without."
+  },
+  "county": {
+   "text": "Tennessee counties need formal bids above $50,000 with central purchasing and a full-time purchasing agent, or $25,000 without. Three written quotes are needed above 40% of the limit, which is $20,000 or $10,000. Some counties follow their own charter or private act. State contracts, other Tennessee governments' contracts, and co-op master agreements are allowed, with limits on vehicles, fuel and construction (T.C.A. 12-3-1201 to 12-3-1205).",
+   "formal": null,
+   "nolimit": "Tennessee caps the line at $50,000 with central purchasing and a full-time purchasing agent, and at $25,000 without."
+  },
+  "city and county": {
+   "text": "Metro governments, such as Nashville and Davidson County, follow their own charter. Their figures are not on the page. The general Tennessee caps are $50,000 with a full-time purchasing agent and $25,000 without.",
+   "formal": null,
+   "nolimit": "Metro governments follow their own charter."
+  },
+  "school district": {
+   "text": "Tennessee school districts need formal bids above $50,000 with central purchasing and a full-time purchasing agent, or $25,000 without. Three written quotes are needed above 40% of the limit, which is $20,000 or $10,000. The page found no source that confirms schools may use national co-op agreements.",
+   "formal": null,
+   "nolimit": "Tennessee caps the line at $50,000 with central purchasing and a full-time purchasing agent, and at $25,000 without."
+  },
+  "water": {
+   "text": "Tennessee utility districts need formal bids above $50,000 with central purchasing and a full-time purchasing agent, or $25,000 without. Three written quotes are needed above 40% of the limit, which is $20,000 or $10,000. ",
+   "formal": null,
+   "nolimit": "Tennessee caps the line at $50,000 with central purchasing and a full-time purchasing agent, and at $25,000 without."
+  },
+  "default": {
+   "text": "Tennessee state law for this kind of agency was not checked. The page covers cities, counties and school districts. The county guide says the $25,000 and $50,000 caps also reach other local governments.",
+   "formal": null,
+   "nolimit": "No Tennessee state dollar limit for this kind of agency was checked."
+  }
+ },
+ "flags": [
+  "The page treats the school limit as a building rule only. The state university's county guide lists school districts and utility districts under the same $25,000 and $50,000 caps for all purchases.",
+  "The page read much of the Tennessee code from old or second-hand copies."
+ ]
+}

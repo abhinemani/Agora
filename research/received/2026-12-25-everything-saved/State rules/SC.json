@@ -1,0 +1,84 @@
+{
+ "rows": [
+  [
+   "South Carolina",
+   "Cities and counties",
+   "The state sets no dollar limits. Each local government must adopt its own purchasing ordinance, and that ordinance sets the figures.",
+   "S.C. Code 11-35-5320 and 11-35-50",
+   "https://www.scstatehouse.gov/code/t11c035.php"
+  ],
+  [
+   "South Carolina",
+   "School districts with budgets above $75 million a year",
+   "No quotes up to $10,000. Three written quotes up to $25,000. Advertised written solicitation up to $100,000. Formal bids above $100,000.",
+   "S.C. Code 11-35-5340 and 11-35-1550",
+   "https://www.scstatehouse.gov/code/t11c035.php"
+  ],
+  [
+   "South Carolina",
+   "School districts with smaller budgets",
+   "The district sets its own code.",
+   "S.C. Code 11-35-5340",
+   "https://www.scstatehouse.gov/code/t11c035.php"
+  ],
+  [
+   "South Carolina",
+   "Special purpose districts",
+   "The local purchasing ordinance or procedures set the figures.",
+   "S.C. Code 11-35-50",
+   "https://agora.ethoslabs.us/rules/sc"
+  ],
+  [
+   "South Carolina",
+   "All local buyers: co-ops",
+   "Any public procurement unit may join or run a cooperative purchasing agreement. Local units may buy from state contracts. Multistate contracts must come from full and open competition.",
+   "S.C. Code 11-35-4810 to 11-35-4880",
+   "https://www.scstatehouse.gov/code/t11c035.php"
+  ],
+  [
+   "To check in the state record",
+   "South Carolina",
+   "The page's summary says the state figures are mostly for cities and counties. Its research says the state sets none for them. The research reading fits the statute.",
+   "Checked December 26, 2026",
+   "https://agora.ethoslabs.us/rules/sc"
+  ],
+  [
+   "To check in the state record",
+   "South Carolina",
+   "The $10,000, $25,000 and $100,000 tiers were read from an unofficial copy.",
+   "Checked December 26, 2026",
+   "https://agora.ethoslabs.us/rules/sc"
+  ]
+ ],
+ "types": {
+  "city": {
+   "text": "South Carolina sets no dollar limit for cities. Each must adopt its own purchasing ordinance. Any public procurement unit may join a cooperative purchasing agreement or buy through the state (S.C. Code 11-35-4810 and 11-35-4820).",
+   "formal": null,
+   "nolimit": "South Carolina sets no dollar limit for cities; the local ordinance decides."
+  },
+  "county": {
+   "text": "South Carolina sets no dollar limit for counties. Each must adopt its own purchasing ordinance. Any public procurement unit may join a cooperative purchasing agreement or buy through the state (S.C. Code 11-35-4810 and 11-35-4820).",
+   "formal": null,
+   "nolimit": "South Carolina sets no dollar limit for counties; the local ordinance decides."
+  },
+  "special district": {
+   "text": "South Carolina sets no dollar limit for special purpose districts. Their own procedures decide. Any public procurement unit may join a cooperative purchasing agreement or buy through the state (S.C. Code 11-35-4810 and 11-35-4820).",
+   "formal": null,
+   "nolimit": "South Carolina sets no dollar limit for special purpose districts."
+  },
+  "school district": {
+   "text": "Districts with budgets above $75 million follow the state code tiers: three quotes above $10,000 and formal bids above $100,000. Smaller districts set their own rules. Any public procurement unit may join a cooperative purchasing agreement or buy through the state (S.C. Code 11-35-4810 and 11-35-4820).",
+   "formal": null,
+   "nolimit": "For districts with budgets above $75 million the state line is $100,000. Smaller districts set their own."
+  },
+  "default": {
+   "text": "South Carolina state law for this kind of agency was not checked. The page covers cities, counties, school districts and special purpose districts.",
+   "formal": null,
+   "nolimit": "No South Carolina state dollar limit for this kind of agency was checked."
+  }
+ },
+ "flags": [
+  "The page's summary says the state figures are mostly for cities and counties. Its research says the state sets none for them. The research reading fits the statute.",
+  "The $10,000, $25,000 and $100,000 tiers were read from an unofficial copy."
+ ]
+}

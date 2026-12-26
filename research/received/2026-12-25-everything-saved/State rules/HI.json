@@ -1,0 +1,81 @@
+{
+ "rows": [
+  [
+   "Hawaii",
+   "Counties and state agencies",
+   "Three quotes from $5,000 to under $15,000. Three written quotes from $15,000 to under $50,000. Electronic system from $50,000 to under $100,000.",
+   "HRS 103D-305; Act 262 (2025), in force July 1, 2025; Procurement Circular 2026-02",
+   "https://spo.hawaii.gov/wp-content/uploads/2023/04/PC-2026-02_Act-262-SLH-2025-Relating-to-Small-Purchases_072125-signed-1.pdf"
+  ],
+  [
+   "Hawaii",
+   "Counties and state agencies",
+   "Formal bids or proposals at $100,000 or more for goods and services, and at $250,000 or more for construction.",
+   "HRS 103D-305; Act 262 (2025); Procurement Circular 2026-02",
+   "https://spo.hawaii.gov/wp-content/uploads/2023/04/PC-2026-02_Act-262-SLH-2025-Relating-to-Small-Purchases_072125-signed-1.pdf"
+  ],
+  [
+   "Hawaii",
+   "Department of Education, water boards and Honolulu's rail authority",
+   "The state procurement circular on these limits is addressed to them as well.",
+   "Procurement Circular 2026-02, July 21, 2025",
+   "https://spo.hawaii.gov/wp-content/uploads/2023/04/PC-2026-02_Act-262-SLH-2025-Relating-to-Small-Purchases_072125-signed-1.pdf"
+  ],
+  [
+   "Hawaii",
+   "Counties",
+   "Joining a cooperative contract needs prior written approval and public notice in Hawaii. Existing contracts may not be joined afterward.",
+   "HRS 103D-802; HAR 3-128-2; read December 26, 2026",
+   "https://agora.ethoslabs.us/rules/hi"
+  ],
+  [
+   "Hawaii",
+   "To check in the state record",
+   "The state circular says its quote steps apply to agencies that choose to adopt the new limits. Which counties did so was not checked.",
+   "Read December 26, 2026",
+   "https://agora.ethoslabs.us/rules/hi"
+  ],
+  [
+   "Hawaii",
+   "To check in the state record",
+   "Parts of the Hawaii procurement code revert to older text in 2027 and 2028.",
+   "Read December 26, 2026",
+   "https://agora.ethoslabs.us/rules/hi"
+  ]
+ ],
+ "types": {
+  "city": {
+   "text": "Formal bids or proposals are required at $100,000 or more for goods and services, and $250,000 for construction. Three quotes are needed from $5,000, three written quotes from $15,000, and the electronic system from $50,000. Joining a co-op contract needs prior approval and public notice in Hawaii, so there is no after-the-fact use of another government's contract.",
+   "formal": 100000
+  },
+  "county": {
+   "text": "Formal bids or proposals are required at $100,000 or more for goods and services, and $250,000 for construction. Three quotes are needed from $5,000, three written quotes from $15,000, and the electronic system from $50,000. Joining a co-op contract needs prior approval and public notice in Hawaii, so there is no after-the-fact use of another government's contract.",
+   "formal": 100000
+  },
+  "city and county": {
+   "text": "Formal bids or proposals are required at $100,000 or more for goods and services, and $250,000 for construction. Three quotes are needed from $5,000, three written quotes from $15,000, and the electronic system from $50,000. Joining a co-op contract needs prior approval and public notice in Hawaii, so there is no after-the-fact use of another government's contract.",
+   "formal": 100000
+  },
+  "school district": {
+   "text": "Formal bids or proposals are required at $100,000 or more for goods and services, and $250,000 for construction. Three quotes are needed from $5,000, three written quotes from $15,000, and the electronic system from $50,000. Joining a co-op contract needs prior approval and public notice in Hawaii, so there is no after-the-fact use of another government's contract.",
+   "formal": 100000
+  },
+  "water": {
+   "text": "Formal bids or proposals are required at $100,000 or more for goods and services, and $250,000 for construction. Three quotes are needed from $5,000, three written quotes from $15,000, and the electronic system from $50,000. Joining a co-op contract needs prior approval and public notice in Hawaii, so there is no after-the-fact use of another government's contract.",
+   "formal": 100000
+  },
+  "transit": {
+   "text": "Formal bids or proposals are required at $100,000 or more for goods and services, and $250,000 for construction. Three quotes are needed from $5,000, three written quotes from $15,000, and the electronic system from $50,000. Joining a co-op contract needs prior approval and public notice in Hawaii, so there is no after-the-fact use of another government's contract.",
+   "formal": 100000
+  },
+  "default": {
+   "text": "The Hawaii rules page does not cover this kind of agency, so its state bid limit was not checked.",
+   "formal": null,
+   "nolimit": "The Hawaii limit for this kind of agency was not checked."
+  }
+ },
+ "flags": [
+  "The state circular says its quote steps apply to agencies that choose to adopt the new limits. Which counties did so was not checked.",
+  "Parts of the Hawaii procurement code revert to older text in 2027 and 2028."
+ ]
+}

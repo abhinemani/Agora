@@ -1,0 +1,71 @@
+{
+ "rows": [
+  [
+   "Maine",
+   "Cities and towns",
+   "No state dollar limit was found. The charter or ordinance decides.",
+   "30-A M.R.S. 3001; researched November 13, 2026",
+   "https://legislature.maine.gov/statutes/30-A/title30-Asec3001.html"
+  ],
+  [
+   "Maine",
+   "Counties",
+   "No bids needed up to $2,500. Oral proposals or bids are allowed above $2,500 and up to $10,000. Written competitive bids are needed above $10,000.",
+   "30-A M.R.S. 124; read December 25, 2026",
+   "https://legislature.maine.gov/statutes/30-A/title30-Asec124.html"
+  ],
+  [
+   "Maine",
+   "School districts",
+   "No state limit for goods and services was found. Construction and major repairs above $250,000 must be bid.",
+   "5 M.R.S. 1743-A; read December 26, 2026",
+   "https://legislature.maine.gov/statutes/5/title5sec1743-A.html"
+  ],
+  [
+   "Maine",
+   "Local governments",
+   "May buy goods through the state Bureau of General Services. Services are not covered.",
+   "5 M.R.S. 1811(8); read December 25, 2026",
+   "https://agora.ethoslabs.us/rules/me"
+  ],
+  [
+   "Maine",
+   "To check in the state record",
+   "Maine's county law calls for competitive bidding above $2,500. The $10,000 figure used here is where oral proposals stop.",
+   "Read December 26, 2026",
+   "https://agora.ethoslabs.us/rules/me"
+  ],
+  [
+   "Maine",
+   "To check in the state record",
+   "The lack of a state limit for cities and towns is marked as not confirmed on the rules page.",
+   "Read December 26, 2026",
+   "https://agora.ethoslabs.us/rules/me"
+  ]
+ ],
+ "types": {
+  "city": {
+   "text": "No Maine dollar limit for city or town goods and services was found. The charter or ordinance decides. Goods may be bought through the state's General Services bureau. No state law on national co-op contracts was found.",
+   "formal": null,
+   "nolimit": "No Maine dollar limit for city goods and services was found. The charter or ordinance decides."
+  },
+  "county": {
+   "text": "Competitive bidding is required above $2,500. Oral proposals are allowed up to $10,000, and more than oral bids are needed above that. Purchases made through the state are exempt.",
+   "formal": 10000
+  },
+  "school district": {
+   "text": "No Maine limit for school goods and services was found. Board policy decides. Construction above $250,000 must be bid. Goods may be bought through the state's General Services bureau.",
+   "formal": null,
+   "nolimit": "No Maine limit for school goods and services was found. Board policy decides."
+  },
+  "default": {
+   "text": "The Maine rules page does not cover this kind of agency, so its state bid limit was not checked.",
+   "formal": null,
+   "nolimit": "The Maine limit for this kind of agency was not checked."
+  }
+ },
+ "flags": [
+  "Maine's county law calls for competitive bidding above $2,500. The $10,000 figure used here is where oral proposals stop.",
+  "The lack of a state limit for cities and towns is marked as not confirmed on the rules page."
+ ]
+}

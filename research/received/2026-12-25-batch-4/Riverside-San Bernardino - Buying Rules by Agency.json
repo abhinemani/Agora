@@ -1,0 +1,733 @@
+{
+ "metro": "Riverside-San Bernardino",
+ "read_date": "2026-12-26",
+ "federal_and_state": [
+  {
+   "layer": "Federal",
+   "covers": "No quotes needed",
+   "rule": "$15,000 or less. An agency may certify its own limit up to $50,000 each year, in writing, if it meets the rule's conditions and state or local law allows it.",
+   "citation": "2 CFR 200.320(a)(1); amount from FAR 2.101, effective October 1, 2025",
+   "link": "https://www.law.cornell.edu/cfr/text/2/200.320"
+  },
+  {
+   "layer": "Federal",
+   "covers": "Quotes",
+   "rule": "Above $15,000 to $350,000: price or rate quotes from an adequate number of qualified sources",
+   "citation": "2 CFR 200.320(a)(2); amount from FAR 2.101",
+   "link": "https://www.federalregister.gov/documents/2025/08/27/2025-16412/"
+  },
+  {
+   "layer": "Federal",
+   "covers": "Formal",
+   "rule": "Above $350,000: public notice and formal competition",
+   "citation": "2 CFR 200.320(b)",
+   "link": "https://www.law.cornell.edu/cfr/text/2/200.320"
+  },
+  {
+   "layer": "Federal",
+   "covers": "Contracts already in place",
+   "rule": "Agencies are encouraged to use intergovernmental and inter-entity agreements, and documented use of them meets the federal competition rules",
+   "citation": "2 CFR 200.318(e)",
+   "link": "https://www.law.cornell.edu/cfr/text/2/200.318"
+  },
+  {
+   "layer": "Federal",
+   "covers": "When it applies",
+   "rule": "Only when the purchase uses federal grant money, including money passed through a state. The agency follows its own written rules and the federal ones, so the stricter line decides.",
+   "citation": "2 CFR 200.318(a)",
+   "link": "https://www.law.cornell.edu/cfr/text/2/200.318"
+  },
+  {
+   "layer": "California",
+   "covers": "Cities",
+   "rule": "No state dollar limit for goods and services. Local policy decides.",
+   "citation": "Rules page, researched November 13, 2026",
+   "link": "https://agora.ethoslabs.us/rules/ca"
+  },
+  {
+   "layer": "California",
+   "covers": "Counties",
+   "rule": "No state dollar limit for supplies. The county ordinance governs. A purchasing agent may contract for services up to $200,000 a year per contractor in counties of 200,000 people or more.",
+   "citation": "Gov. Code 25502, 25502.5, 54202; read December 26, 2026",
+   "link": "https://agora.ethoslabs.us/rules/ca"
+  },
+  {
+   "layer": "California",
+   "covers": "School districts",
+   "rule": "Bids are required above $119,100 for goods, repairs and non-construction services through December 31, 2026. The limit rises to $123,500 on January 1, 2027.",
+   "citation": "Pub. Contract Code 20111(a); state letter of December 3, 2026",
+   "link": "https://www.cde.ca.gov/fg/ac/co/bidthreshold2026.asp"
+  },
+  {
+   "layer": "California",
+   "covers": "School districts",
+   "rule": "Bids are required above $15,000 for building work. This limit is not adjusted.",
+   "citation": "Pub. Contract Code 20111(b); state letter of December 3, 2026",
+   "link": "https://www.cde.ca.gov/fg/ac/co/bidthreshold2026.asp"
+  },
+  {
+   "layer": "California",
+   "covers": "Cities, counties and schools",
+   "rule": "State contracts may be used without another bid.",
+   "citation": "Pub. Contract Code 10298, 10299; read December 26, 2026",
+   "link": "https://agora.ethoslabs.us/rules/ca"
+  },
+  {
+   "layer": "California",
+   "covers": "School districts",
+   "rule": "A board may buy goods from another public agency's contract on the same terms if it finds that is in the district's best interest. Services and construction are not covered.",
+   "citation": "Pub. Contract Code 20118; read December 26, 2026",
+   "link": "https://agora.ethoslabs.us/rules/ca"
+  },
+  {
+   "layer": "California",
+   "covers": "County hospitals",
+   "rule": "A county purchasing agent may buy medical supplies, equipment and professional services for a county hospital without bids if the budget includes the money.",
+   "citation": "Pub. Contract Code 20131(c); read December 26, 2026",
+   "link": "https://agora.ethoslabs.us/rules/ca"
+  },
+  {
+   "layer": "California",
+   "covers": "Community college districts",
+   "rule": "A separate section sets a bid limit that is adjusted each year. The 2027 figure was not yet announced on December 11, 2026.",
+   "citation": "Pub. Contract Code 20651(a); Lozano Smith notice, December 11, 2026",
+   "link": "https://www.lozanosmith.com/news-clientnewsbriefdetail.php?news_id=3531"
+  },
+  {
+   "layer": "California",
+   "covers": "To check in the state record",
+   "rule": "The rules page shows only the 2026 school limit of $119,100 and says the 2027 figure was not read. The state education department's letter of December 3, 2026 sets $123,500 from January 1, 2027.",
+   "citation": "Read December 26, 2026",
+   "link": "https://agora.ethoslabs.us/rules/ca"
+  },
+  {
+   "layer": "California",
+   "covers": "To check in the state record",
+   "rule": "The current inflation-adjusted figure for service contracts in counties under 200,000 people was not found.",
+   "citation": "Read December 26, 2026",
+   "link": "https://agora.ethoslabs.us/rules/ca"
+  },
+  {
+   "layer": "California",
+   "covers": "To check in the state record",
+   "rule": "No state law that lets cities or counties use another government's contract was found on the rules page. Their authority rests on local ordinance.",
+   "citation": "Read December 26, 2026",
+   "link": "https://agora.ethoslabs.us/rules/ca"
+  }
+ ],
+ "agencies": [
+  {
+   "metro": "Riverside-San Bernardino",
+   "agency": "City of Riverside",
+   "type": "city",
+   "county": "Riverside",
+   "completeness": "Complete",
+   "contracts_it_can_use": "Cooperative purchasing is exempt from the competitive process (sections 602(f), 702(f), 802(g)).",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": 10000,
+   "no_quote_rule": "Purchases under $10,000 are exempt from competitive procurement.",
+   "quote_rule": "$50,000 or less may use the informal process, with informal bids from at least three vendors if possible.",
+   "formal_bid_starts_at": 50000,
+   "formal_rule": "Goods and services over $50,000 need formal procurement.",
+   "elected_or_board_approval_above": 100000,
+   "who_approves": "City Manager for goods, services and professional services of $100,000 or less, and construction of $50,000 or less. City Council or a board approves the rest.",
+   "exceptions": "Not found",
+   "local_preference": "A certified local bidder can win if its bid is within 5% of the lowest responsive bid (sections 508(b), 605).",
+   "local_document_on_federal_money": "Federally funded procurements follow 2 CFR 200.317 to 200.327 unless the resolution is stricter. No dollar limits of its own (section 603).",
+   "state_rule": "California sets no dollar limit for city goods and services. The city's own purchasing code decides quotes and bids. Cities, counties and schools may buy from state contracts without its own bid (Public Contract Code 10298 and 10299).",
+   "which_rule_decides_local_money": "Local rule: formal at about $50,000. California sets no dollar limit for city goods and services. The city's own code decides.",
+   "with_federal_grant_money": "Quotes above $10,000: the local rule is stricter than the federal $15,000. Formal at about $50,000: stricter than the federal $350,000.",
+   "document_title": "Resolution No. 24101, Purchasing Resolution Rules and Regulations",
+   "document_number": "24101",
+   "effective_or_revision_date": "2024-03-19",
+   "source_link": "https://www.RiversideCa.gov/finance/investor/pdf/otherreports/Purchasing%20Resolution%2024101%20Searchable%20(1).pdf",
+   "read_date": "2026-12-26",
+   "pages_cited": "25, 24-25, 8, 20, 13, 27",
+   "not_confirmed": [],
+   "notes": "The city's administrative manual section 7 chapters on purchasing were found by search and not opened.",
+   "document_has_personal_details": false,
+   "exact_quotes": [
+    {
+     "topic": "No-quote limit",
+     "section": "602(b)",
+     "page": "25",
+     "text": "When the Procurement involved is less than $10,000.00;",
+     "link": "https://www.RiversideCa.gov/finance/investor/pdf/otherreports/Purchasing%20Resolution%2024101%20Searchable%20(1).pdf"
+    },
+    {
+     "topic": "Quotes",
+     "section": "600(a)",
+     "page": "24-25",
+     "text": "Of $50,000 or less may follow the Informal Procurement process.",
+     "link": "https://www.RiversideCa.gov/finance/investor/pdf/otherreports/Purchasing%20Resolution%2024101%20Searchable%20(1).pdf"
+    },
+    {
+     "topic": "Quotes",
+     "section": "1(s)",
+     "page": "8",
+     "text": "shall obtain Informal Bids from at least three different Persons, if possible.",
+     "link": "https://www.RiversideCa.gov/finance/investor/pdf/otherreports/Purchasing%20Resolution%2024101%20Searchable%20(1).pdf"
+    },
+    {
+     "topic": "Formal bid",
+     "section": "502",
+     "page": "20",
+     "text": "is estimated to be more than Fifty Thousand Dollars ($50,000.00).",
+     "link": "https://www.RiversideCa.gov/finance/investor/pdf/otherreports/Purchasing%20Resolution%2024101%20Searchable%20(1).pdf"
+    },
+    {
+     "topic": "Who approves",
+     "section": "203(a)",
+     "page": "13",
+     "text": "Contracts and purchase orders for Goods, Services, and Professional Services, of $100,000 or less.",
+     "link": "https://www.RiversideCa.gov/finance/investor/pdf/otherreports/Purchasing%20Resolution%2024101%20Searchable%20(1).pdf"
+    },
+    {
+     "topic": "Co-ops and other governments' contracts",
+     "section": "602(f)",
+     "page": "25",
+     "text": "When Cooperative Purchasing is available and undertaken.",
+     "link": "https://www.RiversideCa.gov/finance/investor/pdf/otherreports/Purchasing%20Resolution%2024101%20Searchable%20(1).pdf"
+    },
+    {
+     "topic": "Federal money",
+     "section": "603",
+     "page": "27",
+     "text": "Federally funded Procurements shall follow the applicable CFR provisions",
+     "link": "https://www.RiversideCa.gov/finance/investor/pdf/otherreports/Purchasing%20Resolution%2024101%20Searchable%20(1).pdf"
+    }
+   ],
+   "save_by_hand": []
+  },
+  {
+   "metro": "Riverside-San Bernardino",
+   "agency": "Riverside County",
+   "type": "county",
+   "county": "Riverside",
+   "completeness": "Partial",
+   "contracts_it_can_use": "The Purchasing Agent may use cooperative purchasing, including State contracts and multi-jurisdictional agreements, to get lower prices (section 5(f)). Other governments may use County contracts (section 10).",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": 50000,
+   "no_quote_rule": "The Purchasing Agent may buy up to $50,000 without notice, advertising or competitive bids.",
+   "quote_rule": "Not found",
+   "formal_bid_starts_at": null,
+   "formal_rule": "Not found",
+   "elected_or_board_approval_above": null,
+   "who_approves": "The Purchasing Agent. The Board of Supervisors must approve a purchase over $50,000 made without competitive bids, and any purchase over $5,000 from someone other than the lowest responsive and responsible bidder.",
+   "exceptions": "Category I exceptions are bought by the Purchasing Agent without bids. Category II over $50,000 needs Board approval (section 7).",
+   "local_preference": "Not found",
+   "local_document_on_federal_money": "Not found",
+   "state_rule": "California sets no dollar limit for county supplies. The county ordinance decides. Large counties may let the purchasing agent sign service contracts up to $200,000 a year per contractor. Cities, counties and schools may buy from state contracts without its own bid (Public Contract Code 10298 and 10299).",
+   "which_rule_decides_local_money": "Not settled: the local formal limit was not found, and it is the rule that decides.",
+   "with_federal_grant_money": "Quotes above $15,000, not $50,000, unless the agency has certified a higher federal limit in writing (up to $50,000). Formal: local limit not found; $350,000 at the latest.",
+   "document_title": "Ordinance No. 459 (as amended through 459.6), Establishing Purchasing Policies and Procedures",
+   "document_number": "459.6",
+   "effective_or_revision_date": "2019-02-05",
+   "source_link": "https://rivcocob.org/sites/g/files/aldnop311/files/migrated/wp-content-uploads-2019-02-459.6.pdf",
+   "read_date": "2026-12-26",
+   "pages_cited": "2, 4",
+   "not_confirmed": [
+    "quote rules",
+    "formal bid limit",
+    "purchasing policy manual",
+    "local preference",
+    "federal money rules"
+   ],
+   "notes": "The ordinance does not name a dollar amount for formal sealed bids. It only says bids are not needed up to $50,000. The County purchasing policy manual, which may hold the quote and formal limits, was not found. Effective 2019-03-06.",
+   "document_has_personal_details": false,
+   "exact_quotes": [
+    {
+     "topic": "No-quote limit",
+     "section": "6",
+     "page": "2",
+     "text": "without notice, advertisement or securing competitive bids up to an amount of $50,000.",
+     "link": "https://rivcocob.org/sites/g/files/aldnop311/files/migrated/wp-content-uploads-2019-02-459.6.pdf"
+    },
+    {
+     "topic": "Who approves",
+     "section": "6",
+     "page": "2",
+     "text": "Board of Supervisors approval is required for purchase of any item or service costing more than $50,000",
+     "link": "https://rivcocob.org/sites/g/files/aldnop311/files/migrated/wp-content-uploads-2019-02-459.6.pdf"
+    },
+    {
+     "topic": "Co-ops and other governments' contracts",
+     "section": "5(f)",
+     "page": "2",
+     "text": "Utilize cooperative purchasing arrangements",
+     "link": "https://rivcocob.org/sites/g/files/aldnop311/files/migrated/wp-content-uploads-2019-02-459.6.pdf"
+    },
+    {
+     "topic": "Co-ops and other governments' contracts",
+     "section": "10",
+     "page": "4",
+     "text": "cities or other governmental entities shall be allowed to participate in County purchase contracts",
+     "link": "https://rivcocob.org/sites/g/files/aldnop311/files/migrated/wp-content-uploads-2019-02-459.6.pdf"
+    }
+   ],
+   "save_by_hand": []
+  },
+  {
+   "metro": "Riverside-San Bernardino",
+   "agency": "San Bernardino County",
+   "type": "county",
+   "county": "San Bernardino",
+   "completeness": "Partial",
+   "contracts_it_can_use": "Not found",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": 1000,
+   "no_quote_rule": "Purchases under $1,000 do not need a competitive process.",
+   "quote_rule": "At $5,000 or more, departments must give the Purchasing Agent proof of a competitive process. Below $5,000 they keep the record themselves.",
+   "formal_bid_starts_at": 100000,
+   "formal_rule": "Services, or products with a large service part, above $100,000 a year need a Request for Proposal cleared by the County Executive Officer or designee. No formal amount is given for goods alone.",
+   "elected_or_board_approval_above": 200000,
+   "who_approves": "Purchasing Agent for competitive goods purchases of any amount and services up to $200,000 a year. The Board approves services above $200,000 a year and goods bought without competition above $200,000. Unbudgeted fixed assets of $10,000 a unit or more also go to the Board.",
+   "exceptions": "Not found",
+   "local_preference": "Not found",
+   "local_document_on_federal_money": "State or federal law or grant terms may govern instead. No dollar limits given (section 8.A).",
+   "state_rule": "California sets no dollar limit for county supplies. The county ordinance decides. Large counties may let the purchasing agent sign service contracts up to $200,000 a year per contractor. Cities, counties and schools may buy from state contracts without its own bid (Public Contract Code 10298 and 10299).",
+   "which_rule_decides_local_money": "Local rule: formal at about $100,000. California sets no dollar limit for county supplies. The county ordinance decides. The local document is old, so confirm it.",
+   "with_federal_grant_money": "Quotes above $1,000: the local rule is stricter than the federal $15,000. Formal at about $100,000: stricter than the federal $350,000.",
+   "document_title": "Policy Manual No. 11-04, Procurement of Goods, Supplies, Equipment and Services",
+   "document_number": "11-04",
+   "effective_or_revision_date": "2022-06-28",
+   "source_link": "https://wp.sbcounty.gov/purchasing/wp-content/uploads/sites/3/2017/04/11-04-Remediated_01142026.pdf",
+   "read_date": "2026-12-26",
+   "pages_cited": "3, 2, 4",
+   "not_confirmed": [
+    "co-op rules",
+    "local preference"
+   ],
+   "notes": "The $100,000 formal line is for services only. Policy effective June 28, 2022; the web copy is dated January 2026. The County Code is on a code host we do not open.",
+   "document_has_personal_details": false,
+   "exact_quotes": [
+    {
+     "topic": "No-quote limit",
+     "section": "6.B.ii",
+     "page": "3",
+     "text": "Purchases under $1,000 do not require a competitive process.",
+     "link": "https://wp.sbcounty.gov/purchasing/wp-content/uploads/sites/3/2017/04/11-04-Remediated_01142026.pdf"
+    },
+    {
+     "topic": "Quotes",
+     "section": "6.B.ii",
+     "page": "3",
+     "text": "must be provided to the Purchasing Agent for all purchases of $5,000 or more.",
+     "link": "https://wp.sbcounty.gov/purchasing/wp-content/uploads/sites/3/2017/04/11-04-Remediated_01142026.pdf"
+    },
+    {
+     "topic": "Formal bid",
+     "section": "6.A",
+     "page": "3",
+     "text": "Request for Proposal (RFP)",
+     "link": "https://wp.sbcounty.gov/purchasing/wp-content/uploads/sites/3/2017/04/11-04-Remediated_01142026.pdf"
+    },
+    {
+     "topic": "Who approves",
+     "section": "B.i",
+     "page": "2",
+     "text": "Competitive purchase or rental of personal property in any amount may be approved by the Purchasing Agent.",
+     "link": "https://wp.sbcounty.gov/purchasing/wp-content/uploads/sites/3/2017/04/11-04-Remediated_01142026.pdf"
+    },
+    {
+     "topic": "Who approves",
+     "section": "A.ii",
+     "page": "2",
+     "text": "Any contract that exceeds this amount during a single annual period must be approved by the Board.",
+     "link": "https://wp.sbcounty.gov/purchasing/wp-content/uploads/sites/3/2017/04/11-04-Remediated_01142026.pdf"
+    },
+    {
+     "topic": "Federal money",
+     "section": "8.A",
+     "page": "4",
+     "text": "State or Federal law, or State and Federal grant terms and conditions if applicable, may specifically govern procurement.",
+     "link": "https://wp.sbcounty.gov/purchasing/wp-content/uploads/sites/3/2017/04/11-04-Remediated_01142026.pdf"
+    }
+   ],
+   "save_by_hand": [
+    {
+     "link": "https://codelibrary.amlegal.com/codes/sanbernardino/latest/sanberncty_ca/0-0-0-150658",
+     "reason": "code host, not opened"
+    }
+   ]
+  },
+  {
+   "metro": "Riverside-San Bernardino",
+   "agency": "Corona-Norco Unified School District",
+   "type": "school district",
+   "county": "Riverside",
+   "completeness": "Rules not found",
+   "contracts_it_can_use": "Not found",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": null,
+   "no_quote_rule": "Not found",
+   "quote_rule": "Not found",
+   "formal_bid_starts_at": null,
+   "formal_rule": "Not found",
+   "elected_or_board_approval_above": null,
+   "who_approves": "Not found",
+   "exceptions": "Not found",
+   "local_preference": "Not found",
+   "local_document_on_federal_money": "Not found",
+   "state_rule": "Bids are required above $119,100 for goods and non-construction services in 2026, and above $123,500 from January 1, 2027. State law sets no quote tier. A board may use another public agency's contract for goods (Public Contract Code 20118), and may use state contracts.",
+   "which_rule_decides_local_money": "Not settled: the local formal limit was not found. State law sets the line at $119,100, and the agency may be stricter.",
+   "with_federal_grant_money": "Can't be worked out until the local limits are found. Federal lines: quotes above $15,000, formal above $350,000.",
+   "document_title": "Purchasing page (construction cost accounting act), not opened",
+   "document_number": "",
+   "effective_or_revision_date": "",
+   "source_link": "https://cnusdk12.ss18.sharpschool.com/departments/business_services/purchasing/cupccaa",
+   "read_date": "2026-12-26",
+   "pages_cited": "",
+   "not_confirmed": [
+    "no-quote limit",
+    "quote rules",
+    "formal bid limit",
+    "who approves",
+    "co-op rules",
+    "governing document"
+   ],
+   "notes": "Two searches, one for this district and one for San Bernardino City Unified, showed no purchasing policy with limits. No page of either was opened.",
+   "document_has_personal_details": false,
+   "exact_quotes": [],
+   "save_by_hand": []
+  },
+  {
+   "metro": "Riverside-San Bernardino",
+   "agency": "Omnitrans",
+   "type": "transit",
+   "county": "San Bernardino",
+   "completeness": "Partial",
+   "contracts_it_can_use": "Not found",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": 5000,
+   "no_quote_rule": "Micro-purchases of $5,000 and below need only a fair and reasonable price, with the reason kept on file.",
+   "quote_rule": "$5,001 to $150,000: price or rate quotations, documented and filed.",
+   "formal_bid_starts_at": 150000,
+   "formal_rule": "Above $150,000 a formal competitive process is used.",
+   "elected_or_board_approval_above": 150000,
+   "who_approves": "Board of Directors above $150,000. Small and micro purchases do not need the Board.",
+   "exceptions": "Not found",
+   "local_preference": "Not found",
+   "local_document_on_federal_money": "Names the federal simplified acquisition limit as $250,000. Federally funded construction over $2,000 needs Davis-Bacon and Buy America.",
+   "state_rule": "The California rules page does not cover this kind of agency, so its state bid limit was not checked.",
+   "which_rule_decides_local_money": "Local rule: formal at about $150,000. The California limit for this kind of agency was not checked. The local document is old, so confirm it.",
+   "with_federal_grant_money": "Quotes above $5,000: the local rule is stricter than the federal $15,000. Formal at about $150,000: stricter than the federal $350,000.",
+   "document_title": "Procurement Procedures Manual, Policy 2000, Purchasing Thresholds Policy",
+   "document_number": "2000",
+   "effective_or_revision_date": "2020-10-07",
+   "source_link": "https://intranet.omnitrans.org/sites/default/files/policies-procedures/2000%20Purchasing%20Thresholds.pdf",
+   "read_date": "2026-12-26",
+   "pages_cited": "2, 3, 1",
+   "not_confirmed": [
+    "co-op rules",
+    "local preference"
+   ],
+   "notes": "Hosted on an Omnitrans address named intranet, but it opened without a sign-in. The general policy (Policy 1000) was found and not opened.",
+   "document_has_personal_details": false,
+   "exact_quotes": [
+    {
+     "topic": "Quotes",
+     "section": "2.3.3.4",
+     "page": "2",
+     "text": "Price or rate quotations obtained for small procurements shall be documented and filed",
+     "link": "https://intranet.omnitrans.org/sites/default/files/policies-procedures/2000%20Purchasing%20Thresholds.pdf"
+    },
+    {
+     "topic": "Formal bid",
+     "section": "2.3.4.1.4",
+     "page": "3",
+     "text": "Competitive Bid Process",
+     "link": "https://intranet.omnitrans.org/sites/default/files/policies-procedures/2000%20Purchasing%20Thresholds.pdf"
+    },
+    {
+     "topic": "Who approves",
+     "section": "2.3.2.2, 2.3.3.2",
+     "page": "2",
+     "text": "do not require action by the BOD",
+     "link": "https://intranet.omnitrans.org/sites/default/files/policies-procedures/2000%20Purchasing%20Thresholds.pdf"
+    },
+    {
+     "topic": "Federal money",
+     "section": "1.1",
+     "page": "1",
+     "text": "currently set at $250,000",
+     "link": "https://intranet.omnitrans.org/sites/default/files/policies-procedures/2000%20Purchasing%20Thresholds.pdf"
+    }
+   ],
+   "save_by_hand": []
+  }
+ ],
+ "coop_memberships": [],
+ "documents": [
+  {
+   "agency": "City of Riverside",
+   "document": "Resolution No. 24101, Purchasing Resolution Rules and Regulations",
+   "date": "2024-03-19",
+   "link": "https://www.RiversideCa.gov/finance/investor/pdf/otherreports/Purchasing%20Resolution%2024101%20Searchable%20(1).pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Riverside",
+   "document": "Administrative Manual 07.001",
+   "date": "2024",
+   "link": "https://riversideca.gov/sites/default/files/Internal_Audit/2024/07.001.00.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Riverside",
+   "document": "Administrative Manual 07.003",
+   "date": "2024",
+   "link": "https://riversideca.gov/sites/default/files/Internal_Audit/2024/07.003.00.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Riverside",
+   "document": "Administrative Manual 07.014",
+   "date": "2024",
+   "link": "https://riversideca.gov/sites/default/files/Internal_Audit/2024/07.014.00.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Riverside",
+   "document": "Administrative Manual 07.015",
+   "date": "2024",
+   "link": "https://riversideca.gov/sites/default/files/Internal_Audit/2024/07.015.00.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Riverside",
+   "document": "Administrative Manual 07.002",
+   "date": "2023",
+   "link": "https://www.riversideca.gov/sites/default/files/Internal_Audit/admin-manual/2023/07.002.00.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Riverside",
+   "document": "Administrative Manual 07.003",
+   "date": "2023",
+   "link": "https://RiversideCA.gov/sites/default/files/Internal_Audit/admin-manual/2023/07.003.00.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Riverside",
+   "document": "Administrative Manual 07.007",
+   "date": "2023",
+   "link": "https://RiversideCA.gov/sites/default/files/Internal_Audit/admin-manual/2023/07.007.00.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Riverside",
+   "document": "Administrative Manual 07.008",
+   "date": "2023",
+   "link": "https://RiversideCA.gov/sites/default/files/Internal_Audit/admin-manual/2023/07.008.00.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Riverside",
+   "document": "Administrative Manual 07.009",
+   "date": "2023",
+   "link": "https://RiversideCA.gov/sites/default/files/Internal_Audit/admin-manual/2023/07.009.00.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Riverside",
+   "document": "Administrative Manual 07.011",
+   "date": "2023",
+   "link": "https://RiversideCA.gov/sites/default/files/Internal_Audit/admin-manual/2023/07.011.00.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Riverside",
+   "document": "Administrative Manual 07.016",
+   "date": "2023",
+   "link": "https://RiversideCA.gov/sites/default/files/Internal_Audit/admin-manual/2023/07.016.00.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Riverside County",
+   "document": "Ordinance No. 459 (as amended through 459.6), Establishing Purchasing Policies and Procedures",
+   "date": "2019-02-05",
+   "link": "https://rivcocob.org/sites/g/files/aldnop311/files/migrated/wp-content-uploads-2019-02-459.6.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Riverside County",
+   "document": "Board Policy A-18",
+   "date": "2018-10-23",
+   "link": "https://rivcocob.org/sites/g/files/aldnop311/files/migrated/wp-content-uploads-2018-11-POLICY-A18.revised.10-23-18.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Riverside County",
+   "document": "Board Policy B-11",
+   "date": "2020-03-10",
+   "link": "https://rivcocob.org/sites/g/files/aldnop311/files/migrated/wp-content-uploads-2020-04-POLICY-B11.revised.03.10.20.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Riverside County",
+   "document": "Board Policy B-17 (rescinded)",
+   "date": "2019-05-21",
+   "link": "https://rivcocob.org/sites/g/files/aldnop311/files/migrated/wp-content-uploads-2019-06-POLICY-B17.Rescinded.05-21-19.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "San Bernardino County",
+   "document": "Policy Manual No. 11-04, Procurement of Goods, Supplies, Equipment and Services",
+   "date": "2022-06-28",
+   "link": "https://wp.sbcounty.gov/purchasing/wp-content/uploads/sites/3/2017/04/11-04-Remediated_01142026.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "San Bernardino County",
+   "document": "Standard Practice 11-04 SP1, Best Value Evaluation Process",
+   "date": "2017-02-14",
+   "link": "https://wp.sbcounty.gov/purchasing/wp-content/uploads/sites/3/2017/04/11-04SP1-Remediated_01142026.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "San Bernardino County",
+   "document": "Standard Practice 11-04 SP2",
+   "date": "",
+   "link": "https://wp.sbcounty.gov/purchasing/wp-content/uploads/sites/3/2017/04/11-04SP2-Remediated_01142026.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "San Bernardino County",
+   "document": "Standard Practice 11-04 SP3",
+   "date": "",
+   "link": "https://wp.sbcounty.gov/purchasing/wp-content/uploads/sites/3/2017/04/11-04SP3-Remediated_01142026.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "San Bernardino County",
+   "document": "Standard Practice 11-04 SP4",
+   "date": "",
+   "link": "https://wp.sbcounty.gov/purchasing/wp-content/uploads/sites/3/2017/04/11-04SP4-Remediated_01142026.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "San Bernardino County",
+   "document": "Policy 11-02",
+   "date": "",
+   "link": "https://wp.sbcounty.gov/purchasing/wp-content/uploads/sites/3/2017/04/11-02_Remediated_01142026.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "San Bernardino County",
+   "document": "County Procurement Policies page",
+   "date": "",
+   "link": "https://wp.sbcounty.gov/purchasing/?p=10993",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "San Bernardino County",
+   "document": "How to do Business with San Bernardino County",
+   "date": "2019-08-20",
+   "link": "https://wp.sbcounty.gov/purchasing/wp-content/uploads/sites/3/2021/12/How-to-do-Business-with-San-Bernardino-County-8_20_19-remediated-06242026.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "San Bernardino County",
+   "document": "Purchasing Process (Probation)",
+   "date": "2025-02",
+   "link": "https://probation.sbcounty.gov/wp-content/uploads/sites/128/2025/02/Purchasing-Process.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Save by hand. Found by search, not read. The site's reader rules were not checked",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "San Bernardino County",
+   "document": "Workforce handbook section 13, Procurement",
+   "date": "",
+   "link": "https://workforce.sbcounty.gov/wp-content/uploads/sites/104/WorkforceDevelopmentStaff/HandbooksManualsGuides/Administrative/ADHBSection13-Procurement.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Save by hand. Found by search, not read. The site's reader rules were not checked",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "San Bernardino County",
+   "document": "County Code",
+   "date": "",
+   "link": "https://codelibrary.amlegal.com/codes/sanbernardino/latest/sanberncty_ca/0-0-0-150658",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Code host, not opened",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Corona-Norco Unified School District",
+   "document": "Purchasing page (construction cost accounting act), not opened",
+   "date": "",
+   "link": "https://cnusdk12.ss18.sharpschool.com/departments/business_services/purchasing/cupccaa",
+   "kind": "Web page",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Omnitrans",
+   "document": "Procurement Procedures Manual, Policy 2000, Purchasing Thresholds Policy",
+   "date": "2020-10-07",
+   "link": "https://intranet.omnitrans.org/sites/default/files/policies-procedures/2000%20Purchasing%20Thresholds.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Omnitrans",
+   "document": "Policy 1000, General Procurement Policy",
+   "date": "",
+   "link": "https://intranet.omnitrans.org/sites/default/files/policies-procedures/1000%20General%20Procurement%20Policy.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  }
+ ]
+}

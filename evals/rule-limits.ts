@@ -4,7 +4,7 @@
 
 import { readFileSync } from "node:fs";
 import { INDEX_FILE, documentIndex } from "../scripts/document-index-build";
-import { allRoutes, deepStates, fitRoutes, limitsFor, localGovs, missingFor, routesOf, waysFor } from "../lib/buy-routes";
+import { allRoutes, PATHS, deepStates, fitRoutes, limitsFor, localGovs, missingFor, routesOf, waysFor } from "../lib/buy-routes";
 import { ceilingOf, rulesFor, stateFigure } from "../lib/buying-rules";
 import { homeRuleDoubt, homeRuleIn, homeRuleOf, homeRuleStates } from "../lib/home-rule";
 import { LOCAL_POLICIES, heldPolicy } from "../lib/local-rules";
@@ -224,11 +224,14 @@ export const RULE_LIMIT_CASES: Case[] = [
         county: [25_000, 25_001].map((n) => at(county, "office chairs", n, "okk-small")).join(),
         agency: [25_000, 25_001].map((n) => at(agency, "office chairs", n, "oks-fair")).join(),
         cityGoods: at(city, "office chairs", 5_000, "okk-small"),
+        sole: fitOf(agency, "office chairs", 60_000, "oks-sole")?.path,
+        unknown: allRoutes().filter((r) => !PATHS.some((p) => p.path === r.path)).map((r) => r.id).join(),
         old: allRoutes().filter((r) => r.state === "OK" && /2019/.test(r.source.dated ?? "")).map((r) => r.id).join(),
       };
     },
     expect: [
       is<S>("building work to be negotiated under $10,000 and quoted to $100,000", (v) => v.works === "open,closed,open,open,closed"),
+      is<S>("the only-one-supplier rule to be offered as one, and every record to be a kind the app knows", (v) => v.sole === "sole_source" && v.unknown === ""),
       is<S>("a county to buy up to $25,000 without bids, and a state agency too", (v) => v.county === "open,closed" && v.agency === "open,closed"),
       is<S>("a county's limit never given to a city", (v) => v.cityGoods === "none"),
       is<S>("only the titles nobody has saved since to rest on 2019 text", (v) => v.old === "ok-energy-savings,ok-prison-industry,okc-reverse-auction"),

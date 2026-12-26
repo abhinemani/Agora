@@ -12,6 +12,7 @@
 import { execFileSync } from "node:child_process";
 import { existsSync, readdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
+import { PATHS } from "../lib/buy-routes";
 import { LOCAL_POLICIES } from "../lib/local-rules";
 import { mergeRoutes, type Note, type Removals } from "../lib/route-merge";
 import { allStateRules } from "../lib/state-rules";
@@ -132,6 +133,7 @@ for (const f of readdirSync(folder).filter((x) => x.endsWith(".json") && x !== "
     const { use, ...edit } = REVIEW.edit[raw.id] ?? {};
     const r = { ...raw, ...edit };
     if (seen.has(r.id)) bad.push(`${r.id}: used twice`);
+    if (!PATHS.some((p) => p.path === r.path)) bad.push(`${r.id}: no such path, ${r.path}`);
     seen.add(r.id);
     const at = r.gov.match(/^(.+?)(?: (cities|counties|schools|water districts|special districts|state agencies|colleges))?$/)!;
     const wide = STATES[at[1]] ? at : null;

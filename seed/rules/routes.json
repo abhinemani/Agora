@@ -59309,7 +59309,7 @@
    "gov": null,
    "entity": "state_agency",
    "use": "rule",
-   "path": "sole",
+   "path": "sole_source",
    "name": "Only one supplier for a state agency",
    "covers": "A state agency can buy without bids when only one supplier can provide what it needs.",
    "things": [],

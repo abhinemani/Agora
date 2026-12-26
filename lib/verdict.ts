@@ -199,7 +199,7 @@ export function decide(f: VerdictFacts): Verdict {
   } else if (band.band === "quote_first" || (onContract && unpriced)) {
     kind = "quotes";
     reason = onContract ? `${cap(f.contract ?? "A contract")} covers this with no price on file, so the price comes by quote under that contract.${said ? ` ${Cost} is within what staff can order on one.` : ""}` : `Nothing here has a price on file, so quotes set one.`;
-    next.push(onContract ? `Send the quote request to ${f.supplier ?? "the supplier"}. It is drafted in the packet.` : "Send the drafted quote request to suppliers that sell it.", `With the price in hand: a P-card under ${usd(rules.quick_buy_limit)}, a purchase order above.`);
+    next.push(onContract ? `Send the quote request to ${f.supplier ?? "the supplier"}. It is drafted in the packet.` : "Send the drafted quote request to suppliers that sell it.", said && !said.ceiling && said.total >= rules.quick_buy_limit ? "With the price in hand, it goes on a purchase order." : `With the price in hand: a P-card under ${usd(rules.quick_buy_limit)}, a purchase order above.`);
   } else if (band.band === "quotes") {
     kind = "quotes";
     reason = `No contract covers this, and ${cost} is in the range that needs ${nQuotes}.${uncounted ? ` Agora hasn't read how many, so plan on ${countWord(rules.quotes_required)}, a typical number.` : ""}`;

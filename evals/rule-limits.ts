@@ -1327,4 +1327,30 @@ export const RULE_LIMIT_CASES: Case[] = [
       is<S>("never the city around the transit agency or the county", (v) => v.elsewhere === "none,none,none"),
     ],
   },
+  {
+    id: "limits.guard.own-exceptions-read-in-full",
+    task: "rules_read",
+    title: "Exceptions and approvers from policies read end to end stay with their own agency and their own thing",
+    canned: {},
+    run: async () => {
+      const at = (name: string, st: string, item: string, total: number, id: string, entity: Who["entity"] = "municipality") => fitOf(gov(name, st, entity), item, total, id)?.fit ?? "none";
+      const approver = (name: string, st: string, entity: "county" | "municipality", total: number) =>
+        ruleMap({ rules: rulesFor({ agency_settings: [] }, { name, state: st }), state: st, entity, row: null, total, route: "open_market", funding: "no" }).lines.filter((l) => l.layer === "approval").map((l) => l.text).join(" ");
+      return {
+        fireworks: [at("City of Hialeah", "FL", "fireworks", 60_000, "hiab-fireworks"), at("City of Hialeah", "FL", "office chairs", 60_000, "hiab-fireworks")].join(),
+        auction: [at("Missoula County", "MT", "truck", 140_000, "misscp-auction", "county"), at("Missoula County", "MT", "truck", 160_000, "misscp-auction", "county")].join(),
+        small: [at("South Orange County Community College District", "CA", "office chairs", 90_000, "soccp-small", "school_district"), at("South Orange County Community College District", "CA", "office chairs", 260_000, "soccp-small", "school_district")].join(),
+        elsewhere: [at("Barrow County", "KY", "office chairs", 90_000, "barrp-state", "county"), at("City of Missoula", "MT", "office chairs", 90_000, "misscp-coop")].join(),
+        douglas: approver("Douglas County", "GA", "county", 20_000),
+        colorado: approver("Douglas County", "CO", "county", 20_000),
+      };
+    },
+    expect: [
+      is<S>("fireworks, and never chairs", (v) => /^(if|open),none$/.test(v.fireworks!)),
+      is<S>("an auction only with its condition, and closed at $150,000 or more", (v) => v.auction === "if,closed"),
+      is<S>("a certified small business with conditions, and closed over $250,000", (v) => v.small === "if,closed"),
+      is<S>("never a government of the same name in another state, or the city beside the county", (v) => v.elsewhere === "none,none"),
+      is<S>("Georgia's Douglas County names its approver, and Colorado's never borrows it", (v) => v.douglas!.length > 0 && v.douglas !== v.colorado),
+    ],
+  },
 ];

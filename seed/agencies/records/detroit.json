@@ -283,7 +283,7 @@
     "status": "not_found",
     "read_on": null,
     "looked_on": "2026-12-25",
-    "found": "The county publishes its purchasing policies. The page couldn't be opened from here."
+    "found": "The county posts its purchasing manual in 11 files, listed on this page. The site that holds them couldn't be checked for its rules on programs, so a person has to save them. Section 2300 covers bids and proposals."
    },
    "limits": [
     {
@@ -348,7 +348,7 @@
    "waiting": null,
    "notes": [],
    "missing": [
-    "Oakland County's purchasing page. The county publishes its purchasing policies. The page couldn't be opened from here.",
+    "Oakland County's purchasing page. The county posts its purchasing manual in 11 files, listed on this page. The site that holds them couldn't be checked for its rules on programs, so a person has to save them. Section 2300 covers bids and proposals.",
     "Purchasing policy or manual",
     "Court or board orders on purchasing",
     "Who can sign and approve, by amount",
@@ -539,31 +539,31 @@
    }
   },
   {
-   "id": "gov_mi_detroit-public-schools-community-district",
+   "id": "gov_mi_detroit-public-schools",
    "name": "Detroit Public Schools Community District",
-   "also_called": [],
+   "also_called": [
+    "Detroit Public Schools"
+   ],
    "jurisdiction": {
     "state": "MI",
     "kind": "school_district",
-    "county": "Wayne",
+    "county": null,
     "metro": "Detroit",
-    "people": 48271
+    "people": null
    },
    "local": {
-    "status": "not_found",
-    "read_on": null,
-    "looked_on": "2026-12-25",
-    "found": "The school board's purchasing policy, from February 2, 2018, names no everyday dollar limits. It points to a procurement manual that didn't turn up. It does encourage joint buying with other governments."
+    "status": "read",
+    "read_on": "2026-12-26",
+    "looked_on": null,
+    "found": null
    },
    "limits": [
     {
      "amount": "Under $31,321",
      "from": 0,
-     "needs": "No state bid",
-     "set_by": [
-      "state"
-     ],
-     "approver": null
+     "needs": "Not on file: ask purchasing",
+     "set_by": [],
+     "approver": "Superintendent or a delegate"
     },
     {
      "amount": "$31,321 or more",
@@ -572,32 +572,85 @@
      "set_by": [
       "state"
      ],
-     "approver": null
+     "approver": "Superintendent or a delegate"
     }
    ],
-   "local_rules": [],
+   "local_rules": [
+    {
+     "id": "policy:dpsc-super",
+     "topic": "approve",
+     "text": "The superintendent or a delegate can buy whatever the budget covers.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "Superintendent or a delegate",
+     "quote": "are authorized to purchase all items within the budget allocations.",
+     "cite": null,
+     "url": "https://resources.finalsite.net/images/v1727223153/detroitk12org/efjbksyjh5foughldpav/po6320_purchasing.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:dpsc-coop",
+     "topic": "contract",
+     "text": "The school board encourages buying through joint agreements with other governments.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "The Board encourages the administration to seek advantages in savings that may accrue to this District through joint agreements for the purchase of supplies, equipment, or services",
+     "cite": null,
+     "url": "https://resources.finalsite.net/images/v1727223153/detroitk12org/efjbksyjh5foughldpav/po6320_purchasing.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:dpsd-emergency",
+     "topic": "special",
+     "text": "The superintendent can buy what an emergency needs to keep schools running, without asking the board first.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The superintendent.",
+     "quote": "the Superintendent is authorized to make purchases, without prior approval, of those goods and/or services needed in emergency circumstances",
+     "cite": "Policy 6320",
+     "url": "https://resources.finalsite.net/images/v1727223153/detroitk12org/efjbksyjh5foughldpav/po6320_purchasing.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:dpsd-coop",
+     "topic": "contract",
+     "text": "The district can buy through joint agreements with other governments.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "joint agreements for the purchase of supplies, equipment, or services with the governing body(ies) of other governmental units",
+     "cite": "Policy 6320",
+     "url": "https://resources.finalsite.net/images/v1727223153/detroitk12org/efjbksyjh5foughldpav/po6320_purchasing.pdf",
+     "read": "checked"
+    }
+   ],
    "disagreements": [
     "Michigan's school law prints $20,959 and raises it every year. The state's memo of October 2, 2025 says $31,321 until the next one. Agora's 50-state research found $32,306 for 2026–27, from a second-hand source."
    ],
    "coops": [
     {
-     "name": "Sourcewell",
+     "name": "Choice Partners",
      "facts": {
       "listed": {
        "status": "yes",
-       "proof": "Named on the Sourcewell participating agency list, member 12492",
-       "url": "https://www.sourcewell-mn.gov/become-member/search",
-       "as_of": "2026-11-13"
+       "proof": "Named on the Choice Partners member table",
+       "url": "https://www.choicepartners.org/view-members/",
+       "as_of": "2026-11-14"
       }
      }
     },
     {
-     "name": "BuyBoard National",
+     "name": "E&I Cooperative Services",
      "facts": {
       "listed": {
        "status": "yes",
-       "proof": "Named on the BuyBoard National member list",
-       "url": "https://app.buyboard.com/Reports/CurrentCustomers_National.pdf",
+       "proof": "Named on the E&I member directory",
+       "url": "https://www.eandi.org/member-center/member-locator/",
        "as_of": "2026-11-13"
       }
      }
@@ -610,23 +663,19 @@
    },
    "documents": [
     {
-     "label": "Its purchasing page",
+     "label": "Detroit Public Schools Community District Policy 6320, Purchasing",
      "url": "https://resources.finalsite.net/images/v1727223153/detroitk12org/efjbksyjh5foughldpav/po6320_purchasing.pdf",
-     "dated": null,
+     "dated": "February 2, 2018",
      "saved_as": "research/documents/detroit/detroit-public-schools-community-district-policy-6320-purchasing.pdf",
-     "read": "not_opened"
+     "read": "checked"
     }
    ],
    "waiting": null,
-   "notes": [],
+   "notes": [
+    "If two offers are otherwise equal, the policy strongly encourages the local one."
+   ],
    "missing": [
-    "Detroit Public Schools Community District's purchasing page. The school board's purchasing policy, from February 2, 2018, names no everyday dollar limits. It points to a procurement manual that didn't turn up. It does encourage joint buying with other governments.",
-    "Board policy on purchasing",
-    "Purchasing policy or manual",
-    "Who can sign and approve, by amount",
-    "The vote or agreement to use each co-op",
-    "Rules for spending federal grants",
-    "Purchasing card policy"
+    "Every everyday dollar limit. The policy points to a procurement manual that isn't posted."
    ],
    "law": {
     "as": "MI school_district",

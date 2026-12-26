@@ -1520,6 +1520,58 @@
      "read": "checked"
     },
     {
+     "id": "route:anhp-sole",
+     "topic": "special",
+     "text": "Anaheim can limit a purchase to one source, or to named sources, when the city council agrees.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The city council, at or before it approves the contract.",
+     "quote": "justification therefore shall be presented to the City Council for approval",
+     "cite": "Council Policy 4.0, § 3.D",
+     "url": "https://local.anaheim.net/docs_agend/questys_pub/MG35546/AS35585/AS35588/AI36749/DO36752/DO_36752.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:anhp-waiver",
+     "topic": "special",
+     "text": "Anaheim can skip bids when its purchasing agent finds them impractical or against the city’s interest.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The city council, before the order is placed.",
+     "quote": "if the Purchasing Agent finds it impractical, undesirable, or otherwise not in the City’s best interest to request competitive bids for any specific procurement",
+     "cite": "Council Policy 4.0, § 5",
+     "url": "https://local.anaheim.net/docs_agend/questys_pub/MG35546/AS35585/AS35588/AI36749/DO36752/DO_36752.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:anhp-professional",
+     "topic": "exempt",
+     "text": "Anaheim’s bidding policy doesn’t cover legal or other professional services. They follow Council Policy 4.1.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Any contract for legal or other professional services, or for services as governed by the provisions of City Council Policy 4.1.",
+     "cite": "Council Policy 4.0, § 6.B",
+     "url": "https://local.anaheim.net/docs_agend/questys_pub/MG35546/AS35585/AS35588/AI36749/DO36752/DO_36752.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:anhp-cooperative",
+     "topic": "contract",
+     "text": "Anaheim can use a co-op or another agency’s contract in place of its own bids.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The purchasing agent decides it is in the city’s interest.",
+     "quote": "Such agreements or contracts may be used in lieu of competitive bidding by the City",
+     "cite": "Council Policy 4.0, § 6.F",
+     "url": "https://local.anaheim.net/docs_agend/questys_pub/MG35546/AS35585/AS35588/AI36749/DO36752/DO_36752.pdf",
+     "read": "checked"
+    },
+    {
      "id": "policy:anh-quotes",
      "topic": "amount",
      "text": "Over $10,000 and up to $50,000, Anaheim asks for informal bids, without advertising.",
@@ -1746,6 +1798,32 @@
      "read": "checked"
     },
     {
+     "id": "route:irvg-sole",
+     "topic": "special",
+     "text": "Irvine can skip quotes when a sole source is shown.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "unless there is a substantiated sole source condition",
+     "cite": "Doing Business Guide, Bidding Requirements",
+     "url": "https://cityofirvine.gov/index.php/purchasing/doing-business-guide",
+     "read": "checked"
+    },
+    {
+     "id": "route:irvg-emergency",
+     "topic": "special",
+     "text": "In an emergency outside business hours, Irvine can start the work and issue the purchase order afterward.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "a purchase order may be issued after such work has been performed, if the work is required outside of normal business hours",
+     "cite": "Doing Business Guide, Emergency Transactions",
+     "url": "https://cityofirvine.gov/index.php/purchasing/doing-business-guide",
+     "read": "checked"
+    },
+    {
      "id": "policy:irv-quotes",
      "topic": "amount",
      "text": "Over $60,000, Irvine gets informal quotes or proposals. The guide gives no number.",
@@ -1851,7 +1929,10 @@
     "passages": 4,
     "file": "seed/rules/found/gov_ca_irvine.json"
    },
-   "notes": [],
+   "notes": [
+    "Construction has its own amounts: bids over $75,000.",
+    "A new service contract of $200,000 or more in 12 months carries the city’s minimum wage rule."
+   ],
    "missing": [
     "The city council's approval line.",
     "Another page to save by hand. Save by hand. Found by search, not read. Site rules could not be read or bar it (redirect)",
@@ -1999,7 +2080,10 @@
     "passages": 5,
     "file": "seed/rules/found/gov_ca_santa-clarita.json"
    },
-   "notes": [],
+   "notes": [
+    "A 1991 council resolution bars the city from buying tropical hardwoods and products made from them, unless the council exempts the item.",
+    "On bids and quotes, a local business within 10% of a lower outside offer gets a chance to match it."
+   ],
    "missing": [
     "The city council's approval line for goods and services. For construction it is $220,000.",
     "Whether the city can use co-ops."
@@ -3216,7 +3300,7 @@
     "status": "not_found",
     "read_on": null,
     "looked_on": "2026-12-25",
-    "found": "No written purchasing limits were found."
+    "found": "No written purchasing limits were found. A petty cash rule lets a school buy a few items it needs at once, usually up to $175."
    },
    "limits": [
     {
@@ -3288,7 +3372,7 @@
    "waiting": null,
    "notes": [],
    "missing": [
-    "Garden Grove Unified School District's purchasing page. No written purchasing limits were found.",
+    "Garden Grove Unified School District's purchasing page. No written purchasing limits were found. A petty cash rule lets a school buy a few items it needs at once, usually up to $175.",
     "Purchasing policy or manual. Nothing turned up on the agency's own site or in its published code.",
     "Who can sign and approve, by amount. Save by hand. Found by search, not read. The site's reader rules were not checked",
     "The vote or agreement to use each co-op. Nothing turned up on the agency's own site or in its published code.",
@@ -3429,6 +3513,71 @@
      "approver": "The chancellor, by the board’s delegation.",
      "quote": "is necessary to permit the continuance of existing college classes, or to avoid danger to life or property",
      "cite": "AR-6340, Exceptions G",
+     "url": "https://socccd.edu/sites/default/files/2024-12/6340-AR_Purchasing%20Contracts%20and%20Bids%2012.5.24.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:soccp-materials",
+     "topic": "exempt",
+     "text": "The district can buy library books, films, tests, teaching software and periodicals in any amount without bids.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "in any amount needed for the operation of the colleges without taking estimates or advertising for bids",
+     "cite": "AR 6340, section V, Exceptions (B)",
+     "url": "https://socccd.edu/sites/default/files/2024-12/6340-AR_Purchasing%20Contracts%20and%20Bids%2012.5.24.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:soccp-surplus",
+     "topic": "special",
+     "text": "The district can buy federal surplus property without bids.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "may purchase from the federal government or any agency thereof any surplus property",
+     "cite": "AR 6340, section V, Exceptions (D)",
+     "url": "https://socccd.edu/sites/default/files/2024-12/6340-AR_Purchasing%20Contracts%20and%20Bids%2012.5.24.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:soccp-technology",
+     "topic": "special",
+     "text": "The district can buy computers, software and telecommunications by competitive negotiation in place of formal bids.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "through competitive negotiation rather than the formal bid process",
+     "cite": "AR 6340, section V, Exceptions (E)",
+     "url": "https://socccd.edu/sites/default/files/2024-12/6340-AR_Purchasing%20Contracts%20and%20Bids%2012.5.24.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:soccp-professional",
+     "topic": "exempt",
+     "text": "The district doesn’t have to bid professional services at any price.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The board approves or ratifies every one.",
+     "quote": "While professional services are not subject to bidding requirements",
+     "cite": "AR 6340, section V, Exceptions (F)",
+     "url": "https://socccd.edu/sites/default/files/2024-12/6340-AR_Purchasing%20Contracts%20and%20Bids%2012.5.24.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:soccp-small",
+     "topic": "special",
+     "text": "From $5,000 to $250,000, the district can buy from a certified small or disabled veteran business with quotes from two of them.",
+     "from": 5001,
+     "above": false,
+     "quotes": null,
+     "approver": "The board awards or ratifies it.",
+     "quote": "if the District obtains price quotations from two or",
+     "cite": "AR 6340, section V, Exceptions (C)",
      "url": "https://socccd.edu/sites/default/files/2024-12/6340-AR_Purchasing%20Contracts%20and%20Bids%2012.5.24.pdf",
      "read": "checked"
     },

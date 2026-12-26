@@ -232,7 +232,9 @@
     }
    ],
    "waiting": null,
-   "notes": [],
+   "notes": [
+    "Some things always go through the purchasing department, whatever they cost: vehicles, computers, office supplies, furniture, phones, tools, fuel, insurance, service contracts and design services among them."
+   ],
    "missing": [
     "Which co-ops the county uses."
    ],

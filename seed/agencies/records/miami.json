@@ -672,6 +672,97 @@
      "read": "checked"
     },
     {
+     "id": "route:pbcr-pharma",
+     "topic": "exempt",
+     "text": "County departments can buy medicine and medical supplies they give to patients outside the purchasing code.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "pharmaceuticals and medical supplies to be administered by County departments",
+     "cite": "Substantive Changes: Exemptions",
+     "url": "https://discover.pbc.gov/onecountyonepenny/PDF/FDO_Purchasing_Ordinance_Revisions-February_2024.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:pbcr-software",
+     "topic": "exempt",
+     "text": "The county can buy enhancements to proprietary software it uses outside the purchasing code.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "enhancements to proprietary software",
+     "cite": "Substantive Changes: Exemptions",
+     "url": "https://discover.pbc.gov/onecountyonepenny/PDF/FDO_Purchasing_Ordinance_Revisions-February_2024.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:pbcr-fuel",
+     "topic": "exempt",
+     "text": "The county can try out fuel and energy programs outside the purchasing code.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "pilot programs for fuel/energy",
+     "cite": "Substantive Changes: Exemptions",
+     "url": "https://discover.pbc.gov/onecountyonepenny/PDF/FDO_Purchasing_Ordinance_Revisions-February_2024.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:pbcr-training",
+     "topic": "exempt",
+     "text": "The county can pay for training, conferences and events of a specific kind outside the purchasing code.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The purchasing director.",
+     "quote": "exemptions for training, events, conferences, summits, conventions, conference or programs of specific nature are subject to the approval of the Purchasing Director",
+     "cite": "Substantive Changes: Exemptions",
+     "url": "https://discover.pbc.gov/onecountyonepenny/PDF/FDO_Purchasing_Ordinance_Revisions-February_2024.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:pbcr-subscriptions",
+     "topic": "exempt",
+     "text": "The county can buy subscriptions and copyrighted material outside the purchasing code.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "exemptions for subscriptions and copyrighted material",
+     "cite": "Substantive Changes: Exemptions",
+     "url": "https://discover.pbc.gov/onecountyonepenny/PDF/FDO_Purchasing_Ordinance_Revisions-February_2024.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:pbcr-emergency",
+     "topic": "special",
+     "text": "The county can buy in an emergency, and the county commission approves or confirms a large one.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "The requirements for BCC approval/ratification of Emergency Purchases from $200,000 to $300,000.",
+     "cite": "Substantive Changes: Source Selection",
+     "url": "https://discover.pbc.gov/onecountyonepenny/PDF/FDO_Purchasing_Ordinance_Revisions-February_2024.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:pbcr-sole",
+     "topic": "special",
+     "text": "The county can name a sole source after posting a notice that it means to.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "requirement to post a Notice of Intent to Designate a Sole Source",
+     "cite": "Substantive Changes: Source Selection",
+     "url": "https://discover.pbc.gov/onecountyonepenny/PDF/FDO_Purchasing_Ordinance_Revisions-February_2024.pdf",
+     "read": "checked"
+    },
+    {
      "id": "policy:pbc-formal",
      "topic": "amount",
      "text": "At $150,000 or more, the county takes bids or proposals. The line rose from $100,000 in 2024.",
@@ -1426,6 +1517,201 @@
      "approver": null,
      "quote": "the mayor or the purchasing director, at the request of the mayor, shall provide a minimum of three price quotations in the absence of competitive bidding and advertisement",
      "cite": null,
+     "url": "https://www.hialeahfl.gov/310/Bidding-Guidelines",
+     "read": "checked"
+    },
+    {
+     "id": "route:hiab-professional",
+     "topic": "exempt",
+     "text": "Hialeah can hire consultants, accountants and lawyers without bids.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "competitive bidding is excepted for professional services in the nature of consultants, accountants, and attorneys",
+     "cite": "Bidding Guidelines, Exceptions to Bid",
+     "url": "https://www.hialeahfl.gov/310/Bidding-Guidelines",
+     "read": "checked"
+    },
+    {
+     "id": "route:hiab-sole",
+     "topic": "special",
+     "text": "Hialeah can skip bids when only one supplier provides something.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "sole source providers",
+     "cite": "Bidding Guidelines, Exceptions to Bid",
+     "url": "https://www.hialeahfl.gov/310/Bidding-Guidelines",
+     "read": "checked"
+    },
+    {
+     "id": "route:hiab-emergency",
+     "topic": "special",
+     "text": "Hialeah can skip bids in an emergency that rests on facts.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "emergencies based on objective facts",
+     "cite": "Bidding Guidelines, Exceptions to Bid",
+     "url": "https://www.hialeahfl.gov/310/Bidding-Guidelines",
+     "read": "checked"
+    },
+    {
+     "id": "route:hiab-credit",
+     "topic": "exempt",
+     "text": "Hialeah can arrange credit without bids.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "credit facilities",
+     "cite": "Bidding Guidelines, Exceptions to Bid",
+     "url": "https://www.hialeahfl.gov/310/Bidding-Guidelines",
+     "read": "checked"
+    },
+    {
+     "id": "route:hiab-dues",
+     "topic": "exempt",
+     "text": "Hialeah can pay dues to professional organizations without bids.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "procurement of dues and memberships in professional organizations",
+     "cite": "Bidding Guidelines, Exceptions to Bid",
+     "url": "https://www.hialeahfl.gov/310/Bidding-Guidelines",
+     "read": "checked"
+    },
+    {
+     "id": "route:hiab-fairs",
+     "topic": "exempt",
+     "text": "Hialeah can pay to register for trade and career fairs without bids.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "registration fees for trade and career fairs",
+     "cite": "Bidding Guidelines, Exceptions to Bid",
+     "url": "https://www.hialeahfl.gov/310/Bidding-Guidelines",
+     "read": "checked"
+    },
+    {
+     "id": "route:hiab-subscriptions",
+     "topic": "exempt",
+     "text": "Hialeah can buy periodicals, printed or electronic, without bids.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "subscriptions for electronic or printed periodicals",
+     "cite": "Bidding Guidelines, Exceptions to Bid",
+     "url": "https://www.hialeahfl.gov/310/Bidding-Guidelines",
+     "read": "checked"
+    },
+    {
+     "id": "route:hiab-postage",
+     "topic": "exempt",
+     "text": "Hialeah can buy postage and mailing without bids.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "postage and mailing",
+     "cite": "Bidding Guidelines, Exceptions to Bid",
+     "url": "https://www.hialeahfl.gov/310/Bidding-Guidelines",
+     "read": "checked"
+    },
+    {
+     "id": "route:hiab-utilities",
+     "topic": "exempt",
+     "text": "Hialeah can buy water, sewer, electricity and gas service without bids.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "water, sewer, electrical and gas utility services",
+     "cite": "Bidding Guidelines, Exceptions to Bid",
+     "url": "https://www.hialeahfl.gov/310/Bidding-Guidelines",
+     "read": "checked"
+    },
+    {
+     "id": "route:hiab-training",
+     "topic": "exempt",
+     "text": "Hialeah can buy job training, courses and seminars without bids.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "job-related seminars, courses and/or training",
+     "cite": "Bidding Guidelines, Exceptions to Bid",
+     "url": "https://www.hialeahfl.gov/310/Bidding-Guidelines",
+     "read": "checked"
+    },
+    {
+     "id": "route:hiab-art",
+     "topic": "exempt",
+     "text": "Hialeah can buy art and hire artists without bids.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "artistic services including, but not limited to, works of art or all performing, fine and/or written works of art",
+     "cite": "Bidding Guidelines, Exceptions to Bid",
+     "url": "https://www.hialeahfl.gov/310/Bidding-Guidelines",
+     "read": "checked"
+    },
+    {
+     "id": "route:hiab-events",
+     "topic": "exempt",
+     "text": "Hialeah can hire entertainment for its events without bids.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "entertainment services for city events",
+     "cite": "Bidding Guidelines, Exceptions to Bid",
+     "url": "https://www.hialeahfl.gov/310/Bidding-Guidelines",
+     "read": "checked"
+    },
+    {
+     "id": "route:hiab-fireworks",
+     "topic": "exempt",
+     "text": "Hialeah can buy fireworks for its events without bids.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "fireworks and/or fireworks services for city events",
+     "cite": "Bidding Guidelines, Exceptions to Bid",
+     "url": "https://www.hialeahfl.gov/310/Bidding-Guidelines",
+     "read": "checked"
+    },
+    {
+     "id": "route:hiab-software",
+     "topic": "exempt",
+     "text": "Hialeah can renew licenses, maintenance and upgrades for proprietary software it uses without bids.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "maintenance and/or licensing agreements and/or upgrades to support continued, on-going use of proprietary software",
+     "cite": "Bidding Guidelines, Exceptions to Bid",
+     "url": "https://www.hialeahfl.gov/310/Bidding-Guidelines",
+     "read": "checked"
+    },
+    {
+     "id": "route:hiab-legal",
+     "topic": "exempt",
+     "text": "Hialeah can hire expert witnesses, court reporters and other legal support without bids.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "all legal support services including, but not limited to, special counsel, paralegal, expert witness, jury consultant, legal research, court reporter and/or stenographer",
+     "cite": "Bidding Guidelines, Exceptions to Bid",
      "url": "https://www.hialeahfl.gov/310/Bidding-Guidelines",
      "read": "checked"
     },
@@ -4727,23 +5013,52 @@
    },
    "limits": [
     {
-     "amount": "Any amount",
+     "amount": "Up to $20,000",
      "from": 0,
-     "needs": "Not on file: ask purchasing",
-     "set_by": [],
+     "needs": "One quote",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $20,000, up to $65,000",
+     "from": 20000,
+     "needs": "Three quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $65,000, up to $325,000",
+     "from": 65000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
      "approver": "College president"
+    },
+    {
+     "amount": "Over $325,000",
+     "from": 325000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": "Board of trustees"
     }
    ],
    "local_rules": [
     {
-     "id": "policy:mdcl-president",
-     "topic": "approve",
-     "text": "The college president or a deputy approves purchases over the state's Category Three.",
+     "id": "policy:mdcl-one",
+     "topic": "amount",
+     "text": "Up to the state's Category One, $20,000, the college gets one quote.",
      "from": null,
      "above": false,
-     "quotes": null,
-     "approver": "College president",
-     "quote": "The College President or designee must approve all purchases which exceed Category Three.",
+     "quotes": 1,
+     "approver": null,
+     "quote": "One quote is required for all purchases that do not exceed Category One as specified in Section 287.017.",
      "cite": null,
      "url": "https://www.mdc.edu/procedures/Chapter6/6000.pdf",
      "read": "checked"
@@ -4759,6 +5074,58 @@
      "quote": "the Purchasing Department is authorized to use State contracts, other Florida Community College or University contracts, School Board contracts, and County contracts. This procedure allows the College to waive competitive bidding as these contracts have already been bid.",
      "cite": null,
      "url": "https://mdc.edu/purchasing/procurement-process/",
+     "read": "checked"
+    },
+    {
+     "id": "policy:mdcl-three",
+     "topic": "amount",
+     "text": "Over $20,000 and up to the state's Category Three, $65,000, it gets three quotes.",
+     "from": 20000,
+     "above": true,
+     "quotes": 3,
+     "approver": null,
+     "quote": "Three quotes are required for all purchases which exceed Category One as specified in Section 287.017 but that do not exceed Category Three as specified in Section 287.017.",
+     "cite": null,
+     "url": "https://www.mdc.edu/procedures/Chapter6/6000.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:mdcl-president",
+     "topic": "approve",
+     "text": "The college president or a deputy approves purchases over the state's Category Three, which is $65,000.",
+     "from": 65000,
+     "above": true,
+     "quotes": null,
+     "approver": "College president",
+     "quote": "The College President or designee must approve all purchases which exceed Category Three.",
+     "cite": null,
+     "url": "https://www.mdc.edu/procedures/Chapter6/6000.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:mdcl-formal",
+     "topic": "amount",
+     "text": "Over $65,000, the college takes competitive offers, unless the law makes an exception.",
+     "from": 65000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "competitive solicitations are required when purchasing services and commodities which exceed Category Three as specified in Section 287.017, Florida Statutes, unless an exception is provided by law.",
+     "cite": null,
+     "url": "https://www.mdc.edu/procedures/Chapter6/6000.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:mdcl-trustees",
+     "topic": "approve",
+     "text": "The board of trustees approves awards over the state's Category Five, which is $325,000.",
+     "from": 325000,
+     "above": true,
+     "quotes": null,
+     "approver": "Board of trustees",
+     "quote": "recommendations for awards exceeding Category Five as specified in Section 287.017 shall be approved or rejected by the District Board of Trustees.",
+     "cite": null,
+     "url": "https://www.mdc.edu/procedures/Chapter6/6000.pdf",
      "read": "checked"
     }
    ],
@@ -4834,10 +5201,11 @@
     "passages": 5,
     "file": "seed/rules/found/gov_fl_miami-dade-college.json"
    },
-   "notes": [],
-   "missing": [
-    "Dollar amounts in the college's own words. Its procedure uses the state's purchasing categories: one quote up to Category One, three up to Category Three, and competitive offers above that."
+   "notes": [
+    "The college's procedure names the state's purchasing categories, not dollars. The amounts are the ones in section 287.017 of the Florida Statutes: $20,000, $65,000 and $325,000.",
+    "With federal money, two or more quotes are needed above the federal micro-purchase amount."
    ],
+   "missing": [],
    "law": {
     "as": "FL higher_education",
     "state": {
@@ -6612,6 +6980,19 @@
      "read": "checked"
     },
     {
+     "id": "route:sfwl-leases",
+     "topic": "exempt",
+     "text": "The district can lease an office of less than 5,000 square feet without competition.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Less than 5,000 Sq. Ft.: No competition required",
+     "cite": "Procurement Thresholds and Categories, Office Leases",
+     "url": "https://www.sfwmd.gov/sites/default/files/documents/doing_business_with_the_district.pdf",
+     "read": "checked"
+    },
+    {
      "id": "policy:sfw-three",
      "topic": "amount",
      "text": "Over $50,000 and up to $150,000, the district gets three written quotes.",
@@ -6711,7 +7092,9 @@
     "passages": 3,
     "file": "seed/rules/found/gov_fl_south-florida-water-management-district.json"
    },
-   "notes": [],
+   "notes": [
+    "Construction has lines of its own: no competition up to $100,000, three written quotes up to $300,000, and a formal solicitation above that."
+   ],
    "missing": [
     "Whether the district can use other governments' contracts."
    ],

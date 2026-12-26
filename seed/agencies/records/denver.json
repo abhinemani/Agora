@@ -5835,6 +5835,32 @@
      "read": "checked"
     },
     {
+     "id": "route:lkwb-professional",
+     "topic": "exempt",
+     "text": "Lakewood’s quote and bid steps don’t cover architects, engineers and IT consultants.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Professional services (architect, engineering, IT Consulting) are exempt from above requirements",
+     "cite": "Purchasing Dollar Thresholds",
+     "url": "https://www.lakewoodco.gov/files/assets/public/v/3/finance/pdfs/doing-business-with-the-city-of-lakewood-july-2026.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:lkwb-sole",
+     "topic": "special",
+     "text": "From $12,500 to $84,999, a sole source can take the place of three quotes.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Sole Source; or",
+     "cite": "Purchasing Dollar Thresholds",
+     "url": "https://www.lakewoodco.gov/files/assets/public/v/3/finance/pdfs/doing-business-with-the-city-of-lakewood-july-2026.pdf",
+     "read": "checked"
+    },
+    {
      "id": "policy:lkw-quotes",
      "topic": "amount",
      "text": "From $12,500 to $84,999, Lakewood gets three quotes, or uses a co-op or another agency's contract.",
@@ -7509,6 +7535,45 @@
      "read": "checked"
     },
     {
+     "id": "route:csro-sole",
+     "topic": "special",
+     "text": "Castle Rock can skip quotes and bids when only one supplier will do. The town manager approves it up to $250,000, and the town council above that.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "on the basis of sole source, emergency or unresponsive bidders",
+     "cite": "Municipal Code § 3.02.060(A)",
+     "url": "https://mcclibraryfunctions.azurewebsites.us/api/ordinanceDownload/18037/1175951/pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:csro-emergency",
+     "topic": "special",
+     "text": "Castle Rock can skip quotes and bids in an emergency. The town manager approves it up to $250,000, and the town council above that.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "on the basis of sole source, emergency or unresponsive bidders",
+     "cite": "Municipal Code § 3.02.060(A)",
+     "url": "https://mcclibraryfunctions.azurewebsites.us/api/ordinanceDownload/18037/1175951/pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:csro-unresponsive",
+     "topic": "special",
+     "text": "Castle Rock can skip quotes and bids when no bidder responds properly. The town manager approves it up to $250,000, and the town council above that.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "on the basis of sole source, emergency or unresponsive bidders",
+     "cite": "Municipal Code § 3.02.060(A)",
+     "url": "https://mcclibraryfunctions.azurewebsites.us/api/ordinanceDownload/18037/1175951/pdf",
+     "read": "checked"
+    },
+    {
      "id": "policy:csr-verbal",
      "topic": "amount",
      "text": "Over $1,000 and up to $5,000, the town gets three spoken bids. The town manager can approve fewer for a single source, an emergency or a lack of responsive bidders.",
@@ -7705,6 +7770,19 @@
      "approver": null,
      "quote": "We participate in cooperative purchases open to Broomfield whenever possible.",
      "cite": null,
+     "url": "https://www.broomfield.org/1737/How-to-do-Business-with-Broomfield",
+     "read": "checked"
+    },
+    {
+     "id": "route:brmp-professional",
+     "topic": "exempt",
+     "text": "Broomfield can negotiate with architects, engineers, lawyers and consultants on fair fees and proven skill.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "may be negotiated on the basis of fair and reasonable fees, and demonstrated competency and qualifications",
+     "cite": "Solicitations",
      "url": "https://www.broomfield.org/1737/How-to-do-Business-with-Broomfield",
      "read": "checked"
     },
@@ -11964,6 +12042,19 @@
      "read": "checked"
     },
     {
+     "id": "route:rtdr-sole",
+     "topic": "special",
+     "text": "RTD can go to one source over $250,000 only as an exception it fully documents.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "shall be allowed only on an exceptional and fully documented basis",
+     "cite": "Resolution 10, § D(3)",
+     "url": "https://cdn.rtd-denver.com/image/upload/v1727116932/2022-010_Amended_and_Restated_Delegation_of_Authority_and_Competative_Selection_kmwjh9.pdf",
+     "read": "checked"
+    },
+    {
      "id": "policy:rtd-formal",
      "topic": "amount",
      "text": "Over $250,000, RTD takes written bids or proposals, advertised where that fits.",
@@ -12183,7 +12274,9 @@
     "passages": 9,
     "file": "seed/rules/found/gov_co_denver-regional-transportation-district.json"
    },
-   "notes": [],
+   "notes": [
+    "The board approves some services at any amount: transit security, lobbying, audits, and consultants on major studies. It also approves the scope of the last three before RTD asks for offers."
+   ],
    "missing": [
     "Whether RTD can use co-ops. The resolution doesn't say.",
     "RTD's Procurement Standards Manual, which Agora couldn't find. It may let a small purchase go without quotes."

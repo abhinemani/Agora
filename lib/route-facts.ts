@@ -38,6 +38,8 @@ interface Facts {
   /** The figure on file is a base the law raises: always, or from a date. */
   moves?: boolean | string;
   buys?: "goods" | "services";
+  /** The headline answer when a co-op contract counts only if the record's `only` holds, which Agora can't see. */
+  head?: string;
 }
 
 const RECORDS = data.records as unknown as Record<string, Facts>;

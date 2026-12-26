@@ -30,7 +30,8 @@ export const PAPERWORK_LABEL: Record<PaperworkKind, string> = {
 };
 
 /** What the packet holds for a verdict: the document that moves it forward, then the memo. */
-export function packetKinds(v: Pick<Verdict, "kind" | "cover" | "total" | "join">): PaperworkKind[] {
+export function packetKinds(v: Pick<Verdict, "kind" | "cover" | "total" | "join"> & { small?: Verdict["small"] }): PaperworkKind[] {
+  if (v.small) return v.kind === "staff" ? ["memo"] : ["quote_request", "memo"];
   if (v.kind === "quotes") return ["quote_request", ...(v.cover === "join" ? (["join_note"] as const) : []), "memo"];
   if (v.kind === "act_first" && v.cover === "join") return ["join_note", ...(v.join ? (["participation"] as const) : []), "memo"];
   if (v.cover === "none" || (v.kind === "purchasing" && v.cover === "off_contract")) return ["solicitation_brief", "memo"];
@@ -71,12 +72,17 @@ export function paperworkTemplate(results: Results, plan: Plan, kind: PaperworkK
 export function otherSuppliers(results: Results, lead: string | null, max = 5): { name: string; from: string }[] {
   const out: { name: string; from: string }[] = [];
   const add = (name: string, from: string) => {
-    if (name && name !== lead && out.length < max && !out.some((x) => x.name.toLowerCase() === name.toLowerCase())) out.push({ name, from });
+    const n = name?.toLowerCase();
+    // One company under two names ("... LLC" and "... LLC Member Offer") is asked once.
+    if (n && name !== lead && out.length < max && !out.some((x) => n.startsWith(x.name.toLowerCase()) || x.name.toLowerCase().startsWith(n))) out.push({ name, from });
   };
+  // Whoever sells the thing itself comes before whoever's name or contract only shares a word with it: a company that makes
+  // evacuation chairs isn't who to ask for "a chair".
   for (const s of results.local_suppliers?.hits ?? []) add(s.name, "local supplier");
   for (const o of results.groups.flatMap((g) => g.options)) add(o.supplier.name, o.contract_number ? `holds ${o.vehicle ?? "a contract"} ${o.contract_number}` : "sells it off contract");
+  for (const p of results.catalog_products?.hits ?? []) if (p.kind_match === 1 && p.fit_verdict !== "no") for (const r of p.routes) add(r.supplier, `sells it on ${r.coop}`);
   for (const h of results.coops.hits) add(h.supplier, `holds ${h.coop} ${h.contract_number}`);
-  for (const p of results.catalog_products?.hits ?? []) for (const r of p.routes) add(r.supplier, `sells it on ${r.coop}`);
+  for (const p of results.catalog_products?.hits ?? []) if (p.fit_verdict !== "no") for (const r of p.routes) add(r.supplier, `sells it on ${r.coop}`);
   return out;
 }
 

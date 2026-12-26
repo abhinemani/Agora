@@ -1,5 +1,5 @@
 {
- "about": "What code needs to know about a record in routes.json beyond its text: how many quotes it takes, when its figure changes, and which governments it reaches. Keyed by record id (records) and by the words of `only` (only). Written by a person reading the record. A record with nothing here is read the cautious way: an `only` nobody has described is never called met. See lib/route-facts.ts. `purpose` marks words that narrow a rule to one use or one kind of utility, which says nothing about ordinary purchases.",
+ "about": "What code needs to know about a record in routes.json beyond its text: how many quotes it takes, when its figure changes, and which governments it reaches. Keyed by record id (records) and by the words of `only` (only). Written by a person reading the record. A record with nothing here is read the cautious way: an `only` nobody has described is never called met. See lib/route-facts.ts. `purpose` marks words that narrow a rule to one use or one kind of utility, which says nothing about ordinary purchases. `head` is the headline answer when a contract is covered only if that condition holds, which Agora can't see.",
  "records": {
   "nv-works-1": {
    "quotes": 1
@@ -573,6 +573,30 @@
   },
   "dek-works-quotes": {
    "quotes": 3
+  },
+  "al-coop": {
+   "head": "Only if Alabama's examiners have approved this contract"
+  },
+  "ct-state-agent": {
+   "head": "Only if three or more towns ask for it together"
+  },
+  "il-joint": {
+   "head": "Only as a joint purchase under Illinois law"
+  },
+  "inc-coop": {
+   "head": "Only if the original bid met Indiana law"
+  },
+  "ink-coop": {
+   "head": "Only if the original bid met Indiana law"
+  },
+  "mo-coop": {
+   "head": "Only if Missouri has opened this contract to local governments"
+  },
+  "ms-coop-state": {
+   "head": "Only if Mississippi has opened this contract to every government"
+  },
+  "ut-coop-code": {
+   "head": "Only if this government adopted Utah's procurement code"
   }
  },
  "only": {

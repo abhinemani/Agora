@@ -5,7 +5,7 @@
 // also shows what Agora has done and the one step left (lib/legwork.ts), and folds the rule and the runners-up.
 
 import Link from "next/link";
-import type { ReactNode } from "react";
+import { useState, type ReactNode } from "react";
 import type { Legwork } from "@/lib/legwork";
 import type { PaperworkKind } from "@/lib/paperwork";
 import type { FundingAnswer } from "@/lib/types";
@@ -34,6 +34,37 @@ function Done({ children }: { children: ReactNode }) {
   );
 }
 
+/** The price a person found, for a purchase they can make from anyone. The answer is worked out again for it. */
+function PriceStep({ busy, label: text, onPrice, onQuotes }: { busy: boolean; label: string; onPrice: (total: number) => void; onQuotes?: () => void }) {
+  const [typed, setTyped] = useState("");
+  const total = Number(typed.replace(/[$,\s]/g, ""));
+  const ok = Number.isFinite(total) && total > 0 && total < 1e9;
+  return (
+    <form
+      className="mt-3"
+      onSubmit={(e) => {
+        e.preventDefault();
+        if (ok) onPrice(total);
+      }}
+    >
+      <label htmlFor="price-found" className="block text-ui-xs font-bold text-ink">
+        The total price, in dollars
+      </label>
+      <div className="mt-1 flex max-w-md gap-2">
+        <input id="price-found" name="price" inputMode="decimal" autoComplete="off" value={typed} onChange={(e) => setTyped(e.target.value)} className="min-h-[48px] min-w-0 flex-1 bg-white px-3 text-body-md" />
+        <button type="submit" disabled={busy || !ok} className="min-h-[48px] shrink-0 bg-primary px-4 text-ui-xs font-bold text-white hover:bg-primary-dark active:bg-primary-darker disabled:opacity-60">
+          {text}
+        </button>
+      </div>
+      {onQuotes && (
+        <button type="button" disabled={busy} onClick={onQuotes} className="mt-1 inline-flex min-h-[44px] items-center text-ui-xs font-bold text-primary underline underline-offset-2 hover:text-primary-dark">
+          Or ask suppliers for quotes
+        </button>
+      )}
+    </form>
+  );
+}
+
 export function VerdictCard({
   verdict: v,
   provisional = null,
@@ -53,7 +84,7 @@ export function VerdictCard({
   onFunding?: (a: FundingAnswer) => void;
   busy?: boolean;
   /** What is done and the step left, with what the button and the documents do. Leave out on the packet, which prints everything. */
-  work?: Legwork & { href?: string; onStep?: () => void; onPaper: (kind: PaperworkKind) => void; error?: string | null };
+  work?: Legwork & { href?: string; onStep?: () => void; onPrice?: (total: number) => void; onQuotes?: () => void; onPaper: (kind: PaperworkKind) => void; error?: string | null };
   children?: ReactNode;
 }) {
   const tone = TONE[v.kind];
@@ -149,7 +180,9 @@ export function VerdictCard({
           <div data-step={work.step.to} className="bg-primary-lighter px-5 py-4">
             <h3 className={`${label} text-primary-darker`}>One step left</h3>
             <p className="mt-0.5 font-heading text-heading-md font-bold leading-snug text-ink">{work.step.title}</p>
-            {work.href ? (
+            {work.step.to === "price" && work.onPrice ? (
+              <PriceStep busy={busy} label={work.step.label} onPrice={work.onPrice} onQuotes={work.onQuotes} />
+            ) : work.href ? (
               <Link href={work.href} className={STEP} {...(work.step.to === "site" ? { target: "_blank", rel: "noreferrer" } : {})}>
                 {work.step.label}
               </Link>

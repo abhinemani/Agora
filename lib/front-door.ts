@@ -95,6 +95,8 @@ export interface FrontDoorUrl {
   filters?: DiveFilter[];
   quantity?: number;
   funding?: FundingAnswer;
+  /** The total price the buyer found, when they typed one in. */
+  price?: number;
 }
 
 const b64 = (s: string) => btoa(unescape(encodeURIComponent(s))).replace(/\+/g, "-").replace(/\//g, "_").replace(/=+$/, "");
@@ -107,6 +109,7 @@ export function toSearch(u: FrontDoorUrl): string {
   if (u.quantity && u.quantity > 1) p.set("n", String(u.quantity));
   if (u.filters?.length) p.set("f", b64(JSON.stringify(u.filters)));
   if (u.funding) p.set("fund", u.funding);
+  if (u.price) p.set("price", String(u.price));
   return `?${p.toString()}`;
 }
 
@@ -124,7 +127,8 @@ export function fromSearch(search: string): FrontDoorUrl | null {
   }
   const n = Number(p.get("n"));
   const fund = p.get("fund");
-  return { need: need.slice(0, 300), query: p.get("item")?.slice(0, 200) || undefined, filters, quantity: Number.isFinite(n) && n >= 1 ? Math.floor(n) : undefined, funding: fund === "yes" || fund === "no" || fund === "not_sure" ? fund : undefined };
+  const price = Number(p.get("price"));
+  return { need: need.slice(0, 300), query: p.get("item")?.slice(0, 200) || undefined, filters, quantity: Number.isFinite(n) && n >= 1 ? Math.floor(n) : undefined, funding: fund === "yes" || fund === "no" || fund === "not_sure" ? fund : undefined, price: Number.isFinite(price) && price > 0 && price < 1e9 ? price : undefined };
 }
 
 // Size variants: the same product from the same supplier on the same contract, in different sizes

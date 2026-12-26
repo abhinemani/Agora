@@ -76,7 +76,8 @@ const asked = z.array(z.object({ name: line, isNew: maybe(z.boolean()) })).max(5
 const answer = { declined: maybe(z.boolean()), unitPrice: maybe(amount), delivery: maybe(amount), offering: maybe(line), leadTime: maybe(line), validUntil: maybe(line), note: maybe(words) };
 
 const ACT_INPUT = {
-  createRequest: { text: words, funding: z.unknown().optional() },
+  createRequest: { text: words, funding: z.unknown().optional(), amount: maybe(amount) },
+  setPrice: { ...request, amount: maybe(amount) },
   setFunding: { ...request, answer: z.unknown().optional() },
   setDetails: { ...request, from: maybe(line), department: maybe(line), purpose: maybe(line), needed_by: maybe(line), deliver_to: maybe(line), account_code: maybe(line) },
   purchasePacket: request,

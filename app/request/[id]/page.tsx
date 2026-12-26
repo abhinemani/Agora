@@ -344,7 +344,7 @@ export default function RequestResults() {
       <Link href="/" className="text-sm text-slate hover:text-navy">
         ← New search
       </Link>
-      <RequestSummary request={request} buyer={buyer} counts={counts} onAgency={() => setChanging(!changing)} changing={changing} />
+      <RequestSummary amount={verdict?.amount ?? null} request={request} buyer={buyer} counts={counts} onAgency={() => setChanging(!changing)} changing={changing} />
 
       {changing && <BuyerPicker onDone={() => setChanging(false)} onClose={() => setChanging(false)} />}
 
@@ -383,12 +383,12 @@ export default function RequestResults() {
       {results && plan && verdict && (
         <VerdictCard
           verdict={verdict}
-          provisional={settled ? null : "This holds if the item below is the right one. Confirm it to settle the verdict."}
+          provisional={settled || verdict.small || verdict.amount_stated ? null : "This holds if the item below is the right one. Confirm it to settle the verdict."}
           others={resultsOthers(results, plan, verdict)}
           funding={request.funding ?? null}
           onFunding={(answer: FundingAnswer) => void act("setFunding", { requestId: id, answer }).catch((e) => setError((e as Error).message))}
           busy={stepping}
-          work={{ ...work!, href: stepHref, onStep: () => void toCart(), onPaper: (kind) => router.push(`/request/${id}/packet#draft-${kind}`), error: stepError }}
+          work={{ ...work!, href: stepHref, onStep: () => void toCart(), onPrice: (amount) => void act("setPrice", { requestId: id, amount }).catch((e) => setError((e as Error).message)), onQuotes: () => router.push(`/request/${id}/quotes`), onPaper: (kind) => router.push(`/request/${id}/packet#draft-${kind}`), error: stepError }}
         >
           <Link href={`/request/${id}/packet`} className="inline-flex min-h-[44px] items-center text-ui-xs font-bold text-primary hover:underline">
             Open the purchase packet
@@ -400,7 +400,7 @@ export default function RequestResults() {
           )}
         </VerdictCard>
       )}
-      {results && verdict && <WaysToBuy buyer={buyer} item={p.item} total={verdict.total} />}
+      {results && verdict && <WaysToBuy buyer={buyer} item={p.item} total={verdict.amount} />}
 
       {request.quotes && <QuotesLine quotes={request.quotes} quantity={request.parsed.quantity} />}
 
